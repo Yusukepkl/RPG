@@ -1,0 +1,51 @@
+{
+  "savedAt": "2026-12-18T17:48:00.186Z",
+  "installedVersion": "3.1.0",
+  "registrySnapshot": {
+    "schema": "uvp-update-registry/v1",
+    "installedVersion": "3.1.0",
+    "environment": "development",
+    "createdAt": "2026-12-18T17:45:56.441Z",
+    "updatedAt": "2026-12-18T17:45:56.441Z",
+    "installedComponents": {
+      "public/game.html": {
+        "sha256": "623c5ca6a89b5c170d4413febf1dcd7a141c866e11395e114085722b6c36802d",
+        "size": 1800806
+      }
+    },
+    "intentionalExclusions": [
+      {
+        "id": "EXCL-CM-DATES",
+        "description": "Sistema de datas / Calendário Marítimo / CM / 1522 (substituído por Era Única sem datas)"
+      },
+      {
+        "id": "EXCL-FORCED-TIMESKIP",
+        "description": "Time skips forçados e prazos fixos de Semana/Mês nos eventos"
+      },
+      {
+        "id": "EXCL-AGE-PROGRESSION",
+        "description": "Envelhecimento automático de personagens (agesLocked: true obrigatório)"
+      },
+      {
+        "id": "EXCL-SPOILER-LEAK",
+        "description": "Exposição de authorTruth fora da Mesa Mestre"
+      },
+      {
+        "id": "EXCL-DUP-CODEX-PANELS",
+        "description": "Painéis duplicados legados ocultados pelo UVP_CODEX_HUB"
+      }
+    ],
+    "appliedPackages": [],
+    "history": [],
+    "dataStore": {
+      "schemaVersion": 3,
+      "collections": {},
+      "migrationsApplied": []
+    }
+  },
+  "dataStoreSnapshot": {
+    "schemaVersion": 3,
+    "collections": {},
+    "migrationsApplied": []
+  }
+}

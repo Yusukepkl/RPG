@@ -1,0 +1,178 @@
+{
+  "savedAt": "2026-12-18T18:43:57.347Z",
+  "installedVersion": "3.1.1",
+  "registrySnapshot": {
+    "schema": "uvp-update-registry/v1",
+    "installedVersion": "3.1.1",
+    "environment": "development",
+    "createdAt": "2026-12-18T17:45:56.441Z",
+    "updatedAt": "2026-12-18T18:08:27.739Z",
+    "installedComponents": {
+      "public/game.html": {
+        "sha256": "8c7b6e9a1a9df28439d514edb8956d9b600efa6a60a30c40b8ae1a929629c644"
+      },
+      "src/App.tsx": {
+        "sha256": "6e6ed10911fe2d8196167a22c11ee42ef11a7822ece197fa2127ac7cf049d754",
+        "size": 398
+      }
+    },
+    "intentionalExclusions": [
+      {
+        "id": "EXCL-CM-DATES",
+        "description": "Sistema de datas / Calendário Marítimo / CM / 1522 (substituído por Era Única sem datas)"
+      },
+      {
+        "id": "EXCL-FORCED-TIMESKIP",
+        "description": "Time skips forçados e prazos fixos de Semana/Mês nos eventos"
+      },
+      {
+        "id": "EXCL-AGE-PROGRESSION",
+        "description": "Envelhecimento automático de personagens (agesLocked: true obrigatório)"
+      },
+      {
+        "id": "EXCL-SPOILER-LEAK",
+        "description": "Exposição de authorTruth fora da Mesa Mestre"
+      },
+      {
+        "id": "EXCL-DUP-CODEX-PANELS",
+        "description": "Painéis duplicados legados ocultados pelo UVP_CODEX_HUB"
+      }
+    ],
+    "appliedPackages": [
+      {
+        "id": "PKG-FIX-CP5-311",
+        "version": "3.1.1",
+        "restoreId": "rp-1797617307121-PKG-FIX-CP5-311",
+        "appliedAt": "2026-12-18T18:08:27.739Z"
+      }
+    ],
+    "history": [
+      {
+        "action": "APPLY",
+        "id": "PKG-FIX-CP5-311",
+        "name": "Pacote Oficial de Correções CP5 (Operação Zero Pontas Soltas)",
+        "fromVersion": "3.1.0",
+        "toVersion": "3.1.1",
+        "origin": "Auditoria Histórica CP5 (Operação Zero Pontas Soltas)",
+        "appliedAt": "2026-12-18T18:06:50.914Z",
+        "restoreId": "rp-1797617210282-PKG-FIX-CP5-311",
+        "filesAdded": [],
+        "filesModified": [
+          "public/game.html"
+        ],
+        "filesRemoved": [],
+        "migrations": [
+          {
+            "id": "MIG-CP5-311-001",
+            "status": "applied",
+            "beforeHash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+            "afterHash": "f64152d1efb86ab67a7ffc47d4cb0a6eb63c0066233bf28c0ae17c9e316547f8"
+          }
+        ],
+        "testsSummary": {
+          "dryMigration": 1,
+          "healthOk": true
+        },
+        "integrityHash": "50a79de9f5aad622de32605c5cfaf28c777f20c0cbe8ffb80050998e27cedf01"
+      },
+      {
+        "action": "ROLLBACK",
+        "restoreId": "rp-1797617210282-PKG-FIX-CP5-311",
+        "pkgId": "PKG-FIX-CP5-311",
+        "revertedToVersion": "3.1.0",
+        "reason": "Rollback solicitado/automático",
+        "at": "2026-12-18T18:07:19.852Z",
+        "codeRestoredCount": 1
+      },
+      {
+        "action": "APPLY",
+        "id": "PKG-FIX-CP5-311",
+        "name": "Pacote Oficial de Correções CP5 (Operação Zero Pontas Soltas)",
+        "fromVersion": "3.1.0",
+        "toVersion": "3.1.1",
+        "origin": "Auditoria Histórica CP5 (Operação Zero Pontas Soltas)",
+        "appliedAt": "2026-12-18T18:07:44.504Z",
+        "restoreId": "rp-1797617263864-PKG-FIX-CP5-311",
+        "filesAdded": [],
+        "filesModified": [
+          "public/game.html"
+        ],
+        "filesRemoved": [],
+        "migrations": [
+          {
+            "id": "MIG-CP5-311-001",
+            "status": "applied",
+            "beforeHash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+            "afterHash": "f64152d1efb86ab67a7ffc47d4cb0a6eb63c0066233bf28c0ae17c9e316547f8"
+          }
+        ],
+        "testsSummary": {
+          "dryMigration": 1,
+          "healthOk": true
+        },
+        "integrityHash": "47d761a232fbe5b27cd471c2538d1af3d0644df3fc7605b50228f7d9fe30a853"
+      },
+      {
+        "action": "ROLLBACK",
+        "restoreId": "rp-1797617263864-PKG-FIX-CP5-311",
+        "pkgId": "PKG-FIX-CP5-311",
+        "revertedToVersion": "3.1.0",
+        "reason": "Rollback solicitado/automático",
+        "at": "2026-12-18T18:08:26.103Z",
+        "codeRestoredCount": 1
+      },
+      {
+        "action": "APPLY",
+        "id": "PKG-FIX-CP5-311",
+        "name": "Pacote Oficial de Correções CP5 (Operação Zero Pontas Soltas)",
+        "fromVersion": "3.1.0",
+        "toVersion": "3.1.1",
+        "origin": "Auditoria Histórica CP5 (Operação Zero Pontas Soltas)",
+        "appliedAt": "2026-12-18T18:08:27.739Z",
+        "restoreId": "rp-1797617307121-PKG-FIX-CP5-311",
+        "filesAdded": [],
+        "filesModified": [
+          "public/game.html"
+        ],
+        "filesRemoved": [],
+        "migrations": [
+          {
+            "id": "MIG-CP5-311-001",
+            "status": "applied",
+            "beforeHash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+            "afterHash": "f64152d1efb86ab67a7ffc47d4cb0a6eb63c0066233bf28c0ae17c9e316547f8"
+          }
+        ],
+        "testsSummary": {
+          "dryMigration": 1,
+          "healthOk": true
+        },
+        "integrityHash": "aec534865e046cd6a0ea74d59136afd05d8ff204250de6491ecf90be75c01a7d"
+      }
+    ],
+    "dataStore": {
+      "schemaVersion": 3,
+      "collections": {
+        "_meta": {
+          "cp5RemediationVersion": "3.1.1",
+          "cp5PackageId": "PKG-FIX-CP5-311"
+        }
+      },
+      "migrationsApplied": [
+        "MIG-CP5-311-001"
+      ]
+    }
+  },
+  "dataStoreSnapshot": {
+    "schemaVersion": 3,
+    "collections": {
+      "_meta": {
+        "cp5RemediationVersion": "3.1.1",
+        "cp5PackageId": "PKG-FIX-CP5-311"
+      }
+    },
+    "migrationsApplied": [
+      "MIG-CP5-311-001"
+    ]
+  }
+}

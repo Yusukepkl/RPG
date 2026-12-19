@@ -1,0 +1,383 @@
+{
+  "schema": "uvp-update-registry/v1",
+  "installedVersion": "5.0.0",
+  "environment": "development",
+  "createdAt": "2026-12-18T17:45:56.441Z",
+  "updatedAt": "2026-12-19T13:25:41.266Z",
+  "installedComponents": {
+    "public/game.html": {
+      "sha256": "ad8e55433cc4c0c75e34d0064c6c4734f2403d8e848283176248e1a87326abbe",
+      "size": 56022
+    },
+    "src/App.tsx": {
+      "sha256": "6e6ed10911fe2d8196167a22c11ee42ef11a7822ece197fa2127ac7cf049d754",
+      "size": 398
+    },
+    "public/js/01-state-and-world-catalogs.js": {
+      "sha256": "4f745b5b8bd7c4f5f4103d5752b3319caeb8be03a9af0cc6de136a66f8f355e5",
+      "size": 98966
+    },
+    "public/js/02-rules-and-power-catalogs.js": {
+      "sha256": "180515dff29477c773d9353e3871d34694cb58c8b977c6ded689da01b4ae3f4a",
+      "size": 338297
+    },
+    "public/js/03-rules-authority.js": {
+      "sha256": "2d5bde55753e622d35e9e8044ab4b8d46d6a3f70e47d5158a816f2643c15241b",
+      "size": 408972
+    },
+    "public/js/04-core-engines.js": {
+      "sha256": "fd1d7a2aae6fbae5b03aedbafe9dcc7fad8371263765fb86e7136f718744b5ed",
+      "size": 101838
+    },
+    "public/js/05-systemic-engines-v5.js": {
+      "sha256": "dcfaeae61911b3fd85bc28658bc1397c71b206f12eb4d3e764bfe3d4bea92ffb",
+      "size": 15896
+    },
+    "public/js/06-voice-audio-engine.js": {
+      "sha256": "17d6fab3e0b1289051c3adf7b82368fb9eb2f5540518ec5f3e729a584adb74a2",
+      "size": 69987
+    },
+    "public/js/07-narrative-engine.js": {
+      "sha256": "4e1de87cfc35db65d2b9ecd0361484e5797a347106dd9fa83fe3a3326c5bcf2f",
+      "size": 40577
+    },
+    "public/js/08-ui-renderers.js": {
+      "sha256": "11dca1bf007995080b0112bfcc25075fd4cf34e708dada75cdb48d7e6631242a",
+      "size": 320519
+    },
+    "public/js/09-hubs-and-architecture.js": {
+      "sha256": "bbae013ad8ec7bb1bf5d89106bad3fd8f6a007d1436eee7061a2e827f1ef74c4",
+      "size": 499641
+    },
+    "public/js/10-app-bootstrap.js": {
+      "sha256": "97d09aded4684fa343b7073694161f28ba1bce5377b9f7d0ed92d7657d16c89f",
+      "size": 7152
+    },
+    "public/js/11-expansion-engines-v6.js": {
+      "sha256": "142d4c34b4e8bcb3023c8108b0cae1d167cd265b7eed189f1ed2ae8eaec5e461",
+      "size": 90326
+    },
+    "public/js/12-core-infra-v5.js": {
+      "sha256": "042421e948971868a99a4fca39f69817c6ac81921878ee46f1ae00feb24d5814",
+      "size": 47304
+    },
+    "public/js/13-unified-ui-and-aliases.js": {
+      "sha256": "7e6ee3ee20596097eedf1c1b27c907f61801acadc52de00b1001a5f268fb9c23",
+      "size": 29982
+    }
+  },
+  "intentionalExclusions": [
+    {
+      "id": "EXCL-CM-DATES",
+      "description": "Sistema de datas / Calendário Marítimo / CM / 1522 (substituído por Era Única sem datas)"
+    },
+    {
+      "id": "EXCL-FORCED-TIMESKIP",
+      "description": "Time skips forçados e prazos fixos de Semana/Mês nos eventos"
+    },
+    {
+      "id": "EXCL-AGE-PROGRESSION",
+      "description": "Envelhecimento automático de personagens (agesLocked: true obrigatório)"
+    },
+    {
+      "id": "EXCL-SPOILER-LEAK",
+      "description": "Exposição de authorTruth fora da Mesa Mestre"
+    },
+    {
+      "id": "EXCL-DUP-CODEX-PANELS",
+      "description": "Painéis duplicados legados ocultados pelo UVP_CODEX_HUB"
+    }
+  ],
+  "appliedPackages": [
+    {
+      "id": "PKG-FIX-CP5-311",
+      "version": "3.1.1",
+      "restoreId": "rp-1797617307121-PKG-FIX-CP5-311",
+      "appliedAt": "2026-12-18T18:08:27.739Z"
+    },
+    {
+      "id": "PKG-VOICES-320",
+      "version": "3.2.0",
+      "restoreId": "rp-1797619437315-PKG-VOICES-320",
+      "appliedAt": "2026-12-18T18:43:58.561Z"
+    },
+    {
+      "id": "PKG-ARCH-400",
+      "version": "4.0.0",
+      "restoreId": "rp-1797619894066-PKG-ARCH-400",
+      "appliedAt": "2026-12-18T18:51:34.902Z"
+    },
+    {
+      "id": "PKG-STORY-410",
+      "version": "4.1.0",
+      "restoreId": "rp-1797621922668-PKG-STORY-410",
+      "appliedAt": "2026-12-18T19:25:23.584Z"
+    },
+    {
+      "id": "PKG-REFACTOR-500",
+      "version": "5.0.0",
+      "restoreId": "rp-1797680618671-PKG-REFACTOR-500",
+      "appliedAt": "2026-12-19T11:43:38.671Z"
+    }
+  ],
+  "history": [
+    {
+      "action": "APPLY",
+      "id": "PKG-FIX-CP5-311",
+      "name": "Pacote Oficial de Correções CP5 (Operação Zero Pontas Soltas)",
+      "fromVersion": "3.1.0",
+      "toVersion": "3.1.1",
+      "origin": "Auditoria Histórica CP5 (Operação Zero Pontas Soltas)",
+      "appliedAt": "2026-12-18T18:06:50.914Z",
+      "restoreId": "rp-1797617210282-PKG-FIX-CP5-311",
+      "filesAdded": [],
+      "filesModified": [
+        "public/game.html"
+      ],
+      "filesRemoved": [],
+      "migrations": [
+        {
+          "id": "MIG-CP5-311-001",
+          "status": "applied",
+          "beforeHash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+          "afterHash": "f64152d1efb86ab67a7ffc47d4cb0a6eb63c0066233bf28c0ae17c9e316547f8"
+        }
+      ],
+      "testsSummary": {
+        "dryMigration": 1,
+        "healthOk": true
+      },
+      "integrityHash": "50a79de9f5aad622de32605c5cfaf28c777f20c0cbe8ffb80050998e27cedf01"
+    },
+    {
+      "action": "ROLLBACK",
+      "restoreId": "rp-1797617210282-PKG-FIX-CP5-311",
+      "pkgId": "PKG-FIX-CP5-311",
+      "revertedToVersion": "3.1.0",
+      "reason": "Rollback solicitado/automático",
+      "at": "2026-12-18T18:07:19.852Z",
+      "codeRestoredCount": 1
+    },
+    {
+      "action": "APPLY",
+      "id": "PKG-FIX-CP5-311",
+      "name": "Pacote Oficial de Correções CP5 (Operação Zero Pontas Soltas)",
+      "fromVersion": "3.1.0",
+      "toVersion": "3.1.1",
+      "origin": "Auditoria Histórica CP5 (Operação Zero Pontas Soltas)",
+      "appliedAt": "2026-12-18T18:07:44.504Z",
+      "restoreId": "rp-1797617263864-PKG-FIX-CP5-311",
+      "filesAdded": [],
+      "filesModified": [
+        "public/game.html"
+      ],
+      "filesRemoved": [],
+      "migrations": [
+        {
+          "id": "MIG-CP5-311-001",
+          "status": "applied",
+          "beforeHash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+          "afterHash": "f64152d1efb86ab67a7ffc47d4cb0a6eb63c0066233bf28c0ae17c9e316547f8"
+        }
+      ],
+      "testsSummary": {
+        "dryMigration": 1,
+        "healthOk": true
+      },
+      "integrityHash": "47d761a232fbe5b27cd471c2538d1af3d0644df3fc7605b50228f7d9fe30a853"
+    },
+    {
+      "action": "ROLLBACK",
+      "restoreId": "rp-1797617263864-PKG-FIX-CP5-311",
+      "pkgId": "PKG-FIX-CP5-311",
+      "revertedToVersion": "3.1.0",
+      "reason": "Rollback solicitado/automático",
+      "at": "2026-12-18T18:08:26.103Z",
+      "codeRestoredCount": 1
+    },
+    {
+      "action": "APPLY",
+      "id": "PKG-FIX-CP5-311",
+      "name": "Pacote Oficial de Correções CP5 (Operação Zero Pontas Soltas)",
+      "fromVersion": "3.1.0",
+      "toVersion": "3.1.1",
+      "origin": "Auditoria Histórica CP5 (Operação Zero Pontas Soltas)",
+      "appliedAt": "2026-12-18T18:08:27.739Z",
+      "restoreId": "rp-1797617307121-PKG-FIX-CP5-311",
+      "filesAdded": [],
+      "filesModified": [
+        "public/game.html"
+      ],
+      "filesRemoved": [],
+      "migrations": [
+        {
+          "id": "MIG-CP5-311-001",
+          "status": "applied",
+          "beforeHash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+          "afterHash": "f64152d1efb86ab67a7ffc47d4cb0a6eb63c0066233bf28c0ae17c9e316547f8"
+        }
+      ],
+      "testsSummary": {
+        "dryMigration": 1,
+        "healthOk": true
+      },
+      "integrityHash": "aec534865e046cd6a0ea74d59136afd05d8ff204250de6491ecf90be75c01a7d"
+    },
+    {
+      "action": "APPLY",
+      "id": "PKG-VOICES-320",
+      "name": "Sistema de 1.054 Vozes PT-BR, Narrador Masculino Épico, Jhon & Hiro",
+      "fromVersion": "3.1.1",
+      "toVersion": "3.2.0",
+      "origin": "Solicitação do Usuário — Sistema 1.000+ Vozes PT-BR",
+      "appliedAt": "2026-12-18T18:43:58.561Z",
+      "restoreId": "rp-1797619437315-PKG-VOICES-320",
+      "filesAdded": [],
+      "filesModified": [
+        "public/game.html"
+      ],
+      "filesRemoved": [],
+      "migrations": [
+        {
+          "id": "MIG-VOICES-320-001",
+          "status": "applied",
+          "beforeHash": "f64152d1efb86ab67a7ffc47d4cb0a6eb63c0066233bf28c0ae17c9e316547f8",
+          "afterHash": "f21a36f632e60ba1ddfdee2394f7035869e9fa4de6cdcae1d7497cfef0e3f1a6"
+        }
+      ],
+      "testsSummary": {
+        "dryMigration": 1,
+        "healthOk": true
+      },
+      "integrityHash": "ca81e5f0d54e84e2b15ac221c24186d7f264879b1f8a103abb712e2c4bd6c421"
+    },
+    {
+      "action": "APPLY",
+      "id": "PKG-ARCH-400",
+      "name": "Reestruturação Arquitetural Integral (7 Pilares · Contrato de Poderes · Atlas Editorial)",
+      "fromVersion": "3.2.0",
+      "toVersion": "4.0.0",
+      "origin": "Missão do Usuário — Auditoria, Reestruturação e Organização Arquitetural Integral",
+      "appliedAt": "2026-12-18T18:51:34.902Z",
+      "restoreId": "rp-1797619894066-PKG-ARCH-400",
+      "filesAdded": [],
+      "filesModified": [
+        "public/game.html"
+      ],
+      "filesRemoved": [],
+      "migrations": [
+        {
+          "id": "MIG-ARCH-400-001",
+          "status": "applied",
+          "beforeHash": "f21a36f632e60ba1ddfdee2394f7035869e9fa4de6cdcae1d7497cfef0e3f1a6",
+          "afterHash": "5a096317eb4aafc331e3e87787f649c6d4c44dba7ab92fa402f2bb2b9cf913fe"
+        }
+      ],
+      "testsSummary": {
+        "dryMigration": 1,
+        "healthOk": true
+      },
+      "integrityHash": "fdcf3a21c6a1fb83f1e11f93e9207173f9c03911cf6e04846a37750d8d517655"
+    },
+    {
+      "action": "APPLY",
+      "id": "PKG-STORY-410",
+      "name": "Motor Narrativo Literário & Toponímia Viva (Zero Slop / Meta-Language)",
+      "fromVersion": "4.0.0",
+      "toVersion": "4.1.0",
+      "origin": "Solicitação do Usuário — Narração ruim, escolhas fracas e correção de Bruma #1 / metalinguagem de Arco 1",
+      "appliedAt": "2026-12-18T19:25:23.584Z",
+      "restoreId": "rp-1797621922668-PKG-STORY-410",
+      "filesAdded": [],
+      "filesModified": [
+        "public/game.html"
+      ],
+      "filesRemoved": [],
+      "migrations": [
+        {
+          "id": "MIG-STORY-410-001",
+          "status": "applied",
+          "beforeHash": "5a096317eb4aafc331e3e87787f649c6d4c44dba7ab92fa402f2bb2b9cf913fe",
+          "afterHash": "a672cd7b88652c528ec6bd2af20107c5b32c58289da9d61363a2a4147ab57db3"
+        }
+      ],
+      "testsSummary": {
+        "dryMigration": 1,
+        "healthOk": true
+      },
+      "integrityHash": "ce4d884f011e10d4aa375d420eb57efc795041341f65284787ce4e733372041d"
+    },
+    {
+      "action": "APPLY",
+      "id": "PKG-REFACTOR-500",
+      "name": "Refatoração Arquitetural Modular Integral + Autoridade de Regras + 5 Motores Sistêmicos",
+      "fromVersion": "4.1.0",
+      "toVersion": "5.0.0",
+      "origin": "Missão do Usuário — Refatoração Arquitetural Completa (Botoes, Cenas, Vozes, Painéis, 5 Motores e Regras Antes da Narrativa)",
+      "appliedAt": "2026-12-19T11:43:38.671Z",
+      "restoreId": "rp-1797680618671-PKG-REFACTOR-500",
+      "filesAdded": [
+        "public/js/01-state-and-world-catalogs.js",
+        "public/js/02-rules-and-power-catalogs.js",
+        "public/js/03-rules-authority.js",
+        "public/js/04-core-engines.js",
+        "public/js/05-systemic-engines-v5.js",
+        "public/js/06-voice-audio-engine.js",
+        "public/js/07-narrative-engine.js",
+        "public/js/08-ui-renderers.js",
+        "public/js/09-hubs-and-architecture.js",
+        "public/js/10-app-bootstrap.js"
+      ],
+      "filesModified": [
+        "public/game.html"
+      ],
+      "filesRemoved": [],
+      "migrations": [
+        {
+          "id": "MIG-REFACTOR-500-001",
+          "status": "applied"
+        }
+      ],
+      "integrityHash": "de225b76a6453917f8f9d949d5a3099d12be0827c174136b5221852a324cf44a"
+    }
+  ],
+  "dataStore": {
+    "schemaVersion": 3,
+    "collections": {
+      "_meta": {
+        "cp5RemediationVersion": "3.1.1",
+        "cp5PackageId": "PKG-FIX-CP5-311",
+        "voiceSystemVersion": "3.2.0",
+        "voiceLibraryCount": 1054,
+        "narratorVoiceDefault": "nar-epico-masc",
+        "captainPriorityVoice": "jhon-capitao",
+        "crewKeyPriorityVoice": "kit-hiro",
+        "archVersion": "5.0.0",
+        "pillarsCount": 7,
+        "powerContractVersion": "1.0.0",
+        "narrativeEngineVersion": "5.0.0",
+        "toponymsCount": 2200,
+        "antiMetaScrubberActive": true,
+        "rulesAuthorityVersion": "5.0.0",
+        "systemicEnginesVersion": "5.0.0",
+        "systemicEnginesCount": 5,
+        "externalModulesCount": 13,
+        "temporalPolicy": {
+          "mode": "TIMELESS_SINGLE_ERA",
+          "agesLocked": true,
+          "calendarNumbersBlocked": true,
+          "relativeClockOnly": true,
+          "legacyReferenceScope": "MESA_MESTRE_ONLY",
+          "decidedAt": "2026-12-19"
+        }
+      }
+    },
+    "migrationsApplied": [
+      "MIG-CP5-311-001",
+      "MIG-VOICES-320-001",
+      "MIG-ARCH-400-001",
+      "MIG-STORY-410-001",
+      "MIG-REFACTOR-500-001"
+    ]
+  }
+}

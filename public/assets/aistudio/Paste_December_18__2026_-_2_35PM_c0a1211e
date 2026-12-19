@@ -1,0 +1,1725 @@
+OPERAÇÃO ZERO PONTAS SOLTAS
+
+AUDITORIA HISTÓRICA, FORENSE, ARQUITETURAL E FUNCIONAL DE TODO O ECOSSISTEMA
+
+VERSÃO FINAL — SISTEMA DE ATUALIZAÇÃO FUTURA, PRESERVAÇÃO INTEGRAL, CORREÇÃO, ESTABILIZAÇÃO E VALIDAÇÃO
+
+⸻
+
+MISSÃO PRINCIPAL
+
+Você deverá realizar uma auditoria absolutamente abrangente de todo o aplicativo, considerando TODA a sua trajetória de desenvolvimento.
+
+Entretanto, existe uma prioridade obrigatória que deverá ser executada ANTES de todas as demais etapas desta missão:
+
+CONSTRUIR, INTEGRAR, VALIDAR E DEIXAR OPERACIONAL UM SISTEMA COMPLETO DE RECEBIMENTO, PREPARAÇÃO, INTEGRAÇÃO, ATUALIZAÇÃO E VALIDAÇÃO DE ATUALIZAÇÕES FUTURAS.
+
+Esse sistema será a infraestrutura oficial pela qual as próximas atualizações do aplicativo serão recebidas e integradas.
+
+A próxima atualização que eu fornecer deverá ser inserida por meio desse sistema, utilizando seu fluxo de recebimento, análise, compatibilidade, integração, testes, validação e aplicação.
+
+Portanto, não comece a auditoria histórica completa, nem as correções gerais do aplicativo, antes de construir e validar essa infraestrutura.
+
+A ordem de prioridade é:
+
+1. Construir o sistema de atualização futura.
+2. Integrá-lo ao aplicativo sem destruir ou comprometer funcionalidades existentes.
+3. Testar integralmente seu funcionamento.
+4. Executar testes reais de integração, compatibilidade, recuperação, carga e estresse.
+5. Corrigir as falhas encontradas.
+6. Comprovar que o sistema consegue receber e aplicar uma atualização sem perda de conteúdo ou comprometimento da estabilidade.
+7. Deixar o sistema preparado para receber a próxima atualização real.
+8. Somente depois, iniciar a auditoria histórica completa descrita nas seções seguintes.
+
+O sistema de atualização deverá ser tratado como uma infraestrutura permanente do aplicativo, e não como uma ferramenta temporária criada exclusivamente para esta missão.
+
+⸻
+
+DIRETRIZ DE PRIORIDADE ZERO — SISTEMA DE ATUALIZAÇÃO FUTURA
+
+0.1. OBJETIVO DO SISTEMA
+
+Desenvolva um sistema robusto, integrado e preparado para receber futuras atualizações do aplicativo.
+
+Esse sistema deverá permitir que novas atualizações sejam recebidas, examinadas, organizadas, verificadas, integradas, testadas e aplicadas sem comprometer:
+
+* Funcionalidades existentes.
+* Dados dos usuários.
+* Histórico do aplicativo.
+* Configurações.
+* Preferências.
+* Estruturas de armazenamento.
+* Sistemas já implementados.
+* Regras e restrições.
+* Integrações.
+* Módulos.
+* Interfaces.
+* Mecânicas.
+* Documentação.
+* Conteúdos existentes.
+* Compatibilidade com versões anteriores.
+* Estabilidade geral do aplicativo.
+
+A finalidade é permitir que o aplicativo evolua continuamente sem que cada nova atualização represente um risco de perda de trabalho, corrupção de dados, quebra de funcionalidades ou indisponibilidade.
+
+A próxima atualização do projeto deverá obrigatoriamente utilizar esse sistema.
+
+Não aceite a próxima atualização como uma simples substituição manual de arquivos ou uma alteração direta e descontrolada no código existente.
+
+Ela deverá passar pelo fluxo oficial criado nesta etapa.
+
+0.2. SISTEMA OFICIAL DE RECEBIMENTO DE ATUALIZAÇÕES
+
+Crie uma infraestrutura capaz de receber atualizações futuras em formatos compatíveis com a arquitetura real do projeto.
+
+Investigue e determine quais formatos serão necessários, considerando:
+
+* Pacotes de código.
+* Arquivos de configuração.
+* Novos módulos.
+* Atualizações de módulos existentes.
+* Componentes de interface.
+* Scripts.
+* Dependências.
+* Estruturas de dados.
+* Migrações de banco de dados.
+* Recursos adicionais.
+* Correções.
+* Melhorias arquiteturais.
+* Atualizações de segurança.
+* Documentação.
+* Integrações.
+* Pacotes completos de atualização.
+
+O sistema deverá possuir um mecanismo organizado de recebimento e identificação de cada atualização.
+
+Cada pacote recebido deverá possuir, sempre que aplicável:
+
+* Identificador único.
+* Nome.
+* Versão.
+* Data.
+* Descrição.
+* Origem.
+* Versão mínima compatível.
+* Versão de destino.
+* Dependências.
+* Componentes afetados.
+* Arquivos adicionados.
+* Arquivos modificados.
+* Arquivos removidos.
+* Migrações necessárias.
+* Requisitos de infraestrutura.
+* Permissões necessárias.
+* Instruções de instalação.
+* Testes exigidos.
+* Critérios de aprovação.
+* Possibilidade de reversão.
+* Hashes de integridade.
+* Assinatura ou mecanismo de autenticidade, quando disponível.
+
+Não confie cegamente no conteúdo recebido.
+
+O sistema deverá verificar a integridade, a procedência e a estrutura dos pacotes antes de permitir sua integração.
+
+0.3. ÁREA DE PREPARAÇÃO E ISOLAMENTO
+
+Implemente uma área de preparação, também chamada de staging, na qual cada atualização poderá ser recebida e examinada sem alterar imediatamente o aplicativo em funcionamento.
+
+O pacote recebido deverá permanecer isolado até passar pelas verificações necessárias.
+
+O sistema deverá:
+
+1. Receber o pacote.
+2. Identificar sua estrutura.
+3. Validar sua integridade.
+4. Examinar seu conteúdo.
+5. Identificar arquivos novos.
+6. Identificar arquivos modificados.
+7. Identificar possíveis remoções.
+8. Detectar conflitos.
+9. Identificar dependências.
+10. Verificar compatibilidade.
+11. Analisar impactos arquiteturais.
+12. Verificar permissões necessárias.
+13. Detectar possíveis alterações destrutivas.
+14. Identificar migrações.
+15. Executar verificações de segurança.
+16. Preparar um plano de integração.
+17. Executar testes em ambiente isolado.
+18. Apresentar o resultado da análise.
+
+Nenhuma atualização deverá modificar o ambiente principal simplesmente por ter sido recebida.
+
+0.4. ANÁLISE DE COMPATIBILIDADE E CONFLITOS
+
+O sistema deverá verificar se a atualização é compatível com a versão atual do aplicativo.
+
+Analise:
+
+* Compatibilidade de código.
+* Compatibilidade arquitetural.
+* Compatibilidade de APIs.
+* Compatibilidade de banco de dados.
+* Compatibilidade de estruturas de dados.
+* Compatibilidade de dependências.
+* Compatibilidade de módulos.
+* Compatibilidade de interfaces.
+* Compatibilidade de configurações.
+* Compatibilidade de permissões.
+* Compatibilidade com funcionalidades anteriores.
+* Compatibilidade com sistemas auxiliares.
+* Compatibilidade com regras e restrições existentes.
+
+Identifique alterações que possam:
+
+* Sobrescrever funcionalidades existentes.
+* Eliminar dados.
+* Modificar comportamentos estabelecidos.
+* Quebrar integrações.
+* Criar dependências circulares.
+* Introduzir conflitos de versão.
+* Invalidar configurações.
+* Alterar regras de negócio.
+* Comprometer a autenticação.
+* Comprometer permissões.
+* Desativar recursos existentes.
+* Reintroduzir recursos intencionalmente removidos.
+
+Quando houver conflito, não escolha automaticamente a alternativa que substitui o conteúdo atual.
+
+Preserve o estado existente e apresente o conflito para resolução.
+
+Não permita que uma atualização futura apague silenciosamente uma funcionalidade existente.
+
+0.5. PROTEÇÃO CONTRA PERDA DE CONTEÚDO
+
+Implemente mecanismos de proteção para garantir que uma atualização não destrua o conteúdo existente.
+
+Antes de qualquer aplicação, o sistema deverá:
+
+* Registrar a versão atual.
+* Registrar o estado dos componentes afetados.
+* Criar um ponto de restauração.
+* Fazer backup dos dados afetados.
+* Preservar configurações.
+* Preservar arquivos que não fazem parte da atualização.
+* Preservar conteúdos gerados pelos usuários.
+* Preservar registros históricos.
+* Preservar estruturas que não precisam ser modificadas.
+* Verificar a possibilidade de recuperação.
+
+Diferencie claramente:
+
+1. Arquivos pertencentes ao código do aplicativo.
+2. Dados persistentes.
+3. Configurações.
+4. Conteúdo criado pelo usuário.
+5. Arquivos gerados automaticamente.
+6. Dados históricos.
+7. Recursos externos.
+8. Dados que precisam ser migrados.
+
+Não trate todos os arquivos como descartáveis durante uma atualização.
+
+Não execute substituição integral de diretórios quando uma atualização incremental for suficiente.
+
+Não permita que uma atualização substitua arquivos de dados por versões vazias ou padrões de instalação.
+
+Se uma migração exigir transformação de dados, preserve os dados originais e mantenha um procedimento de recuperação.
+
+0.6. SISTEMA DE VERSIONAMENTO E HISTÓRICO
+
+Implemente controle de versões para o aplicativo e para suas atualizações.
+
+O sistema deverá registrar:
+
+* Versão instalada.
+* Versão recebida.
+* Versão preparada.
+* Versão aprovada.
+* Versão aplicada.
+* Data da aplicação.
+* Componentes alterados.
+* Arquivos adicionados.
+* Arquivos modificados.
+* Migrações executadas.
+* Testes realizados.
+* Resultado da aplicação.
+* Problemas encontrados.
+* Procedimento de rollback.
+* Responsável ou origem da atualização.
+
+Mantenha histórico das atualizações anteriores.
+
+Deverá ser possível identificar exatamente o que mudou entre duas versões.
+
+Não apague o histórico de atualizações anteriores durante uma nova aplicação.
+
+0.7. MIGRAÇÕES SEGURAS E REVERSÍVEIS
+
+O sistema deverá possuir uma estratégia segura para alterações de banco de dados e estruturas persistentes.
+
+Sempre que tecnicamente possível, utilize migrações:
+
+* Incrementais.
+* Versionadas.
+* Idempotentes.
+* Verificáveis.
+* Compatíveis com a versão anterior.
+* Com possibilidade de reversão.
+* Com validação de integridade.
+
+Não execute alterações destrutivas automaticamente.
+
+Não exclua tabelas, colunas, registros ou estruturas sem necessidade comprovada e autorização específica.
+
+Quando uma migração não puder ser revertida com segurança, identifique essa limitação antes da execução e solicite autorização específica.
+
+Verifique a integridade dos dados antes e depois da migração.
+
+0.8. APLICAÇÃO CONTROLADA E ATÔMICA
+
+Desenvolva um mecanismo de aplicação que minimize o risco de deixar o aplicativo em um estado parcialmente atualizado.
+
+Sempre que a arquitetura permitir, utilize:
+
+* Aplicação atômica.
+* Troca controlada de versões.
+* Implantação por etapas.
+* Ambientes separados.
+* Feature flags.
+* Verificações de saúde.
+* Validação pós-aplicação.
+* Rollback automatizado.
+* Recuperação de estado.
+
+Não permita que uma falha no meio da atualização deixe o aplicativo parcialmente instalado ou inconsistente.
+
+Se a aplicação falhar, o sistema deverá interromper a operação e iniciar o procedimento seguro de recuperação, quando isso estiver tecnicamente comprovado e autorizado.
+
+Não declare uma atualização concluída antes de verificar o estado real do aplicativo.
+
+0.9. ROLLBACK E RECUPERAÇÃO
+
+Implemente um sistema de reversão de atualizações.
+
+O rollback deverá permitir recuperar uma versão anterior do aplicativo quando uma atualização provocar:
+
+* Falha de inicialização.
+* Erros críticos.
+* Corrupção de dados.
+* Quebra de funcionalidades.
+* Falhas de integração.
+* Incompatibilidade.
+* Instabilidade.
+* Erros de persistência.
+* Degradação grave de desempenho.
+
+A estratégia de rollback deverá considerar separadamente o código e os dados.
+
+Não presuma que reverter arquivos também reverte uma migração de banco de dados.
+
+Crie mecanismos de recuperação compatíveis com o tipo de alteração realizada.
+
+Teste o rollback em ambiente isolado.
+
+Não considere o rollback funcional apenas porque existe um botão ou um script.
+
+Comprove que o procedimento realmente recupera o estado anterior.
+
+0.10. SISTEMA DE TESTES AUTOMÁTICOS DE ATUALIZAÇÃO
+
+Toda atualização deverá passar por uma bateria de testes antes de ser considerada apta para aplicação.
+
+Inclua:
+
+* Testes unitários.
+* Testes de integração.
+* Testes ponta a ponta.
+* Testes de API.
+* Testes de interface.
+* Testes de banco de dados.
+* Testes de persistência.
+* Testes de compatibilidade.
+* Testes de dependências.
+* Testes de migração.
+* Testes de permissões.
+* Testes de segurança.
+* Testes de regressão.
+* Testes de inicialização.
+* Testes de recuperação.
+* Testes de rollback.
+* Testes de funcionamento após atualização.
+
+Compare o comportamento anterior com o comportamento posterior.
+
+Verifique se funcionalidades que funcionavam antes continuam funcionando depois da atualização.
+
+Verifique se os dados continuam íntegros.
+
+Verifique se as configurações foram preservadas.
+
+Verifique se os recursos intencionalmente removidos continuam excluídos.
+
+Não aprove uma atualização somente porque ela compila.
+
+0.11. TESTES REAIS DE CARGA E ESTRESSE
+
+Implemente uma estrutura de testes de desempenho e estresse para verificar como o aplicativo se comporta antes, durante e depois de atualizações.
+
+Execute, em ambiente controlado e representativo:
+
+* Testes de carga.
+* Testes de estresse.
+* Testes de concorrência.
+* Testes de uso prolongado.
+* Testes de volume de dados.
+* Testes de operações simultâneas.
+* Testes de memória.
+* Testes de CPU.
+* Testes de armazenamento.
+* Testes de latência.
+* Testes de inicialização.
+* Testes de recuperação.
+* Testes de falhas de dependências.
+* Testes de interrupção controlada.
+* Testes de atualização sob carga.
+* Testes de regressão de desempenho.
+
+Verifique:
+
+* Vazamentos de memória.
+* Crescimento anormal de consumo.
+* Travamentos.
+* Deadlocks.
+* Condições de corrida.
+* Erros de concorrência.
+* Operações duplicadas.
+* Perda de eventos.
+* Corrupção de dados.
+* Lentidão excessiva.
+* Falhas de comunicação.
+* Falhas de persistência.
+* Instabilidade após longos períodos.
+* Problemas durante inicialização e encerramento.
+
+Utilize volumes de teste proporcionais à capacidade real da infraestrutura.
+
+Não execute testes agressivos em produção sem autorização específica.
+
+Não provoque indisponibilidade de serviços externos ou danos a ambientes reais.
+
+Utilize ambientes isolados, dados sintéticos ou cópias controladas quando necessário.
+
+Não invente resultados de testes. Se não houver infraestrutura, dados, credenciais ou capacidade para executar um teste real, registre-o como não executado ou bloqueado.
+
+0.12. VERIFICAÇÃO DE SAÚDE DO APLICATIVO
+
+Crie mecanismos para verificar a saúde do aplicativo antes, durante e depois de uma atualização.
+
+Considere:
+
+* Inicialização.
+* Disponibilidade de serviços.
+* Conectividade interna.
+* Banco de dados.
+* Persistência.
+* APIs.
+* Processos essenciais.
+* Filas.
+* Eventos.
+* Dependências.
+* Autenticação.
+* Permissões.
+* Funcionalidades críticas.
+* Integridade dos dados.
+* Logs de erro.
+* Exceções não tratadas.
+
+Defina critérios objetivos para determinar se uma atualização está saudável.
+
+Se os indicadores críticos falharem, a atualização não deverá ser considerada bem-sucedida.
+
+0.13. SISTEMA DE PERMISSÕES E AUTORIZAÇÕES
+
+O sistema deverá possuir permissões técnicas suficientes para receber, examinar, preparar, testar, integrar e aplicar atualizações.
+
+Investigue as permissões realmente necessárias em cada ambiente.
+
+Implemente um modelo de autorização que permita executar as operações legítimas sem conceder privilégios indiscriminados.
+
+Considere:
+
+* Permissão de leitura.
+* Permissão de escrita.
+* Permissão de criação de arquivos.
+* Permissão de atualização.
+* Permissão de execução de testes.
+* Permissão de gerenciamento de dependências.
+* Permissão de migração.
+* Permissão de acesso a serviços.
+* Permissão de publicação.
+* Permissão de rollback.
+* Permissão administrativa.
+* Permissão de acesso a logs.
+* Permissão de gerenciamento de versões.
+
+Utilize o princípio do menor privilégio necessário: conceda tudo que for tecnicamente indispensável para a operação, mas não conceda acesso irrestrito sem justificativa.
+
+Separe permissões de desenvolvimento, teste, homologação e produção.
+
+Proteja credenciais, tokens, chaves e segredos.
+
+Nunca exponha segredos nos logs ou em relatórios.
+
+Registre as operações administrativas e as alterações de permissões.
+
+Não permita que um pacote de atualização conceda privilégios a si próprio sem validação.
+
+A existência de permissões técnicas não elimina a necessidade de autorização específica para operações destrutivas ou irreversíveis.
+
+0.14. SEGURANÇA DOS PACOTES DE ATUALIZAÇÃO
+
+O sistema deverá analisar os pacotes recebidos em busca de:
+
+* Arquivos maliciosos.
+* Código suspeito.
+* Dependências comprometidas.
+* Scripts perigosos.
+* Acessos indevidos.
+* Exposição de segredos.
+* Alterações não declaradas.
+* Operações destrutivas.
+* Modificações inesperadas de permissões.
+* Comunicação externa não justificada.
+* Alterações de autenticação.
+* Vulnerabilidades conhecidas.
+* Componentes incompatíveis.
+
+Valide assinaturas e hashes quando disponíveis.
+
+Não execute automaticamente scripts desconhecidos apenas porque fazem parte de um pacote.
+
+Não permita que uma atualização desative mecanismos de segurança existentes sem justificativa técnica, análise de impacto e autorização.
+
+0.15. OBSERVABILIDADE E DIAGNÓSTICO
+
+Implemente logs e mecanismos de diagnóstico para acompanhar todo o ciclo de atualização.
+
+Registre:
+
+* Recebimento.
+* Análise.
+* Validação.
+* Preparação.
+* Testes.
+* Aprovação.
+* Aplicação.
+* Inicialização.
+* Verificação de saúde.
+* Falhas.
+* Recuperação.
+* Rollback.
+* Resultado final.
+
+Os logs deverão permitir identificar a causa de uma falha sem expor dados sensíveis.
+
+Crie relatórios que mostrem quais componentes foram afetados e quais testes foram aprovados.
+
+0.16. INTERFACE E CONTROLE DO SISTEMA
+
+Se a arquitetura do aplicativo possuir interface administrativa, desenvolva uma área de gerenciamento de atualizações integrada a ela.
+
+A interface deverá permitir, conforme as capacidades reais do projeto:
+
+* Receber um pacote.
+* Visualizar atualizações disponíveis.
+* Consultar versões.
+* Examinar alterações.
+* Visualizar conflitos.
+* Consultar dependências.
+* Verificar compatibilidade.
+* Acompanhar testes.
+* Visualizar resultados.
+* Consultar histórico.
+* Consultar backups.
+* Iniciar uma aplicação autorizada.
+* Consultar o estado da atualização.
+* Solicitar rollback.
+* Consultar logs.
+* Verificar a saúde do aplicativo.
+
+Não crie botões decorativos.
+
+Todas as operações deverão possuir funcionamento real.
+
+Se a arquitetura não permitir determinada operação, documente a limitação em vez de simular sua existência.
+
+0.17. PROTOCOLO OBRIGATÓRIO PARA A PRÓXIMA ATUALIZAÇÃO
+
+A próxima atualização que eu fornecer deverá ser processada por esse sistema.
+
+O fluxo obrigatório será:
+
+1. Receber a atualização.
+2. Registrar sua identificação.
+3. Preservar o estado atual.
+4. Examinar o pacote.
+5. Verificar integridade e procedência.
+6. Identificar arquivos e componentes afetados.
+7. Identificar alterações e remoções.
+8. Verificar compatibilidade.
+9. Detectar conflitos.
+10. Verificar dependências.
+11. Analisar impactos.
+12. Verificar permissões.
+13. Criar backup e ponto de restauração.
+14. Preparar a integração.
+15. Executar testes isolados.
+16. Executar testes de regressão.
+17. Executar testes de carga e estresse adequados.
+18. Apresentar os resultados.
+19. Solicitar aprovação quando houver decisões relevantes ou riscos.
+20. Aplicar a atualização pelo mecanismo controlado.
+21. Executar verificações pós-atualização.
+22. Confirmar integridade dos dados.
+23. Confirmar funcionamento das funcionalidades.
+24. Registrar a nova versão.
+25. Preservar o histórico.
+26. Manter possibilidade de recuperação.
+
+Não permita que uma atualização futura ignore esse fluxo.
+
+Se o sistema identificar uma alteração destrutiva, incompatibilidade grave ou risco de perda de conteúdo, interrompa a operação afetada e solicite minha decisão.
+
+Não descarte automaticamente uma atualização por possuir conflitos. Analise-os, explique-os e proponha uma integração segura.
+
+0.18. TESTE DE ACEITAÇÃO DO SISTEMA DE ATUALIZAÇÃO
+
+Antes de considerar essa infraestrutura concluída, demonstre seu funcionamento com uma atualização de teste controlada.
+
+Utilize um pacote de teste que represente situações reais, incluindo:
+
+* Adição de um componente.
+* Modificação de um componente existente.
+* Alteração de configuração.
+* Atualização de dependência.
+* Migração de dados não destrutiva.
+* Conflito entre arquivos.
+* Pacote incompatível.
+* Pacote inválido.
+* Falha durante aplicação.
+* Necessidade de rollback.
+* Verificação de integridade após atualização.
+
+Comprove que:
+
+1. O pacote é recebido corretamente.
+2. A análise identifica as alterações.
+3. O sistema detecta incompatibilidades.
+4. Os conflitos são identificados.
+5. O backup é criado.
+6. Os testes são executados.
+7. A aplicação controlada funciona.
+8. Os dados permanecem íntegros.
+9. As funcionalidades anteriores continuam operacionais.
+10. A recuperação funciona quando provocada uma falha controlada.
+11. O histórico da atualização é registrado.
+12. O aplicativo continua inicializando corretamente.
+
+Não utilize uma atualização fictícia para declarar que o sistema está pronto.
+
+Os testes deverão ser executados de verdade no ambiente disponível.
+
+0.19. CRITÉRIO DE PRONTIDÃO
+
+O sistema somente poderá ser considerado PRONTO PARA RECEBER A PRÓXIMA ATUALIZAÇÃO quando:
+
+* A arquitetura estiver implementada.
+* O recebimento estiver funcional.
+* O isolamento estiver funcional.
+* A análise de compatibilidade estiver funcional.
+* O sistema de backup estiver validado.
+* O controle de versões estiver funcional.
+* Os testes automáticos estiverem operacionais.
+* O mecanismo de aplicação estiver validado.
+* O rollback tiver sido testado.
+* A integridade dos dados tiver sido verificada.
+* Os testes de regressão tiverem sido executados.
+* Os testes de estresse possíveis tiverem sido executados.
+* As limitações restantes estiverem documentadas.
+* Não houver falhas críticas conhecidas sem tratamento.
+* O fluxo completo estiver documentado.
+
+Se alguma capacidade não puder ser concluída por limitações da infraestrutura, não declare prontidão total. Classifique o sistema como PARCIALMENTE PRONTO e informe exatamente o que falta.
+
+0.20. REGRA DE CONCLUSÃO DA PRIORIDADE ZERO
+
+A prioridade zero deverá ser concluída e apresentada em um checkpoint próprio.
+
+Ao final, apresente:
+
+* Arquitetura implementada.
+* Componentes criados.
+* Componentes integrados.
+* Permissões configuradas.
+* Mecanismos de segurança.
+* Estratégia de backup.
+* Estratégia de rollback.
+* Testes realizados.
+* Testes de estresse realizados.
+* Resultados reais.
+* Falhas encontradas.
+* Correções realizadas.
+* Limitações.
+* Riscos residuais.
+* Evidências.
+* Estado de prontidão.
+
+Pergunte explicitamente se autorizo avançar para a reconstrução histórica e auditoria completa.
+
+Não comece a seção 1 sem concluir a prioridade zero e receber minha autorização para prosseguir.
+
+⸻
+
+DIRETRIZ SUPREMA — PRESERVAÇÃO ABSOLUTA DO PROJETO
+
+Esta diretriz tem prioridade sobre qualquer outra instrução de implementação, correção, otimização, atualização ou reorganização.
+
+NÃO APAGUE, NÃO DESCARTE, NÃO SUBSTITUA E NÃO DESTRUA NADA DO QUE FOI CONSTRUÍDO ATÉ AQUI.
+
+Todo o trabalho realizado durante a evolução do aplicativo deverá ser tratado como patrimônio do projeto.
+
+Isso inclui:
+
+* Funcionalidades.
+* Sistemas e subsistemas.
+* Módulos.
+* Ferramentas.
+* Mecânicas.
+* Regras.
+* Configurações.
+* Interfaces.
+* Componentes.
+* Integrações.
+* Estruturas de dados.
+* Arquivos.
+* Documentação.
+* Scripts.
+* Melhorias arquiteturais.
+* Implementações anteriores.
+* Recursos auxiliares.
+* Lógicas internas.
+* Comportamentos estabelecidos.
+* Trabalho realizado nos blocos anteriores.
+* Trabalho realizado nos pacotes de melhorias.
+* Alterações realizadas durante toda a trajetória.
+
+Não interprete a auditoria ou o sistema de atualização como autorização para limpar, simplificar, reescrever ou reorganizar o aplicativo de maneira destrutiva.
+
+Não remova funcionalidades simplesmente porque parecem redundantes, antigas, pouco utilizadas ou tecnicamente diferentes da arquitetura atual.
+
+Não substitua uma implementação existente sem compreender suas finalidades, dependências e comportamentos.
+
+PRESERVAÇÃO DOS RECURSOS INTENCIONALMENTE EXCLUÍDOS
+
+Existe uma diferença fundamental entre:
+
+1. Funcionalidade incompleta.
+2. Funcionalidade quebrada.
+3. Funcionalidade desativada temporariamente.
+4. Funcionalidade removida intencionalmente.
+
+Recursos excluídos intencionalmente devem permanecer excluídos.
+
+Não restaure, recrie, reintroduza ou reative recursos removidos por decisões anteriores.
+
+Investigue o histórico antes de classificar uma ausência como pendência.
+
+Se não for possível determinar a intenção da remoção, classifique como REMOÇÃO DE INTENÇÃO NÃO CONFIRMADA e não restaure o recurso sem autorização.
+
+Código antigo encontrado em arquivos, branches ou commits não constitui autorização para reintroduzir funcionalidades.
+
+PROIBIÇÃO DE ALTERAÇÕES DESTRUTIVAS
+
+É expressamente proibido:
+
+* Apagar arquivos existentes por conveniência.
+* Excluir módulos antigos.
+* Remover componentes sem autorização.
+* Excluir funcionalidades não utilizadas.
+* Apagar código histórico.
+* Eliminar configurações.
+* Excluir registros ou dados.
+* Destruir estruturas de banco de dados.
+* Fazer limpeza geral que comprometa funcionalidades.
+* Remover dependências sem verificar seus consumidores.
+* Sobrescrever documentação histórica.
+* Apagar arquivos de planejamento.
+* Executar operações irreversíveis sem aprovação.
+
+Antes de qualquer operação de risco:
+
+1. Identifique o que será alterado.
+2. Analise os impactos.
+3. Verifique dependências.
+4. Crie backup ou ponto de restauração.
+5. Registre o estado anterior.
+6. Apresente a justificativa.
+7. Solicite autorização específica quando houver risco de perda ou irreversibilidade.
+
+A autorização para executar a auditoria não significa autorização para destruir partes do projeto.
+
+⸻
+
+ESTA É A ATUALIZAÇÃO FINAL DO PROJETO
+
+Trate esta missão como a atualização final de auditoria, correção, integração, estabilização e validação do aplicativo.
+
+O objetivo não é iniciar uma expansão indiscriminada.
+
+Não invente módulos.
+Não acrescente funcionalidades por iniciativa própria.
+Não crie pacotes de melhorias desnecessários.
+Não transforme sugestões antigas não aprovadas em funcionalidades.
+Não altere decisões anteriores que continuam válidas.
+
+O escopo é:
+
+* Construir primeiro o sistema de atualização futura.
+* Recuperar tudo que foi construído.
+* Entender tudo que foi decidido.
+* Preservar o que deve continuar existindo.
+* Manter excluído o que foi intencionalmente removido.
+* Corrigir o que está defeituoso.
+* Finalizar o que foi aprovado e ficou incompleto.
+* Integrar o que deveria funcionar em conjunto.
+* Validar o ecossistema.
+* Estabilizar o aplicativo.
+
+Melhorias técnicas adicionais somente poderão ser realizadas quando necessárias para garantir compatibilidade, segurança, integridade ou funcionamento dos recursos existentes.
+
+Não faça expansão de escopo por iniciativa própria.
+
+⸻
+
+1. RECONSTRUÇÃO COMPLETA DA HISTÓRIA DO PROJETO
+
+Após a conclusão e autorização da prioridade zero, investigue todas as fontes disponíveis.
+
+Consulte:
+
+* Histórico de conversas acessível.
+* Solicitações originais.
+* Recomendações anteriores do agente.
+* Planos de implementação.
+* Pacotes de melhorias.
+* Outros blocos de desenvolvimento.
+* Documentos técnicos.
+* Registros de execução.
+* Arquivos de planejamento.
+* Histórico Git.
+* Commits.
+* Branches.
+* Pull requests, quando disponíveis.
+* Código-fonte atual.
+* Código antigo.
+* Configurações.
+* Documentação.
+* Testes.
+* Dependências.
+* Scripts.
+* Migrações.
+* Registros de funcionalidades desativadas.
+* Histórico de exclusões.
+
+Reconstrua a sequência histórica:
+
+1. O que existia originalmente.
+2. O que foi solicitado posteriormente.
+3. O que o agente recomendou.
+4. O que foi aprovado e implementado.
+5. O que foi parcialmente implementado.
+6. O que foi expandido.
+7. O que foi substituído.
+8. O que foi abandonado.
+9. O que foi removido intencionalmente.
+10. O que existe atualmente.
+
+Não confunda recomendação com implementação aprovada.
+
+Classifique separadamente o que foi sugerido, aprovado, desenvolvido, integrado e validado.
+
+Se o histórico externo ao repositório não estiver acessível, utilize as evidências técnicas disponíveis e registre a limitação.
+
+Não invente informações históricas.
+
+⸻
+
+2. INVENTÁRIO UNIVERSAL DO APLICATIVO
+
+Crie um inventário de tudo que compõe o ecossistema.
+
+Inclua sistemas solicitados pelo usuário, sistemas sugeridos pela IA, melhorias espontâneas, expansões e funcionalidades auxiliares.
+
+Investigue:
+
+Arquitetura e sistemas
+
+* Sistemas principais e secundários.
+* Subsistemas.
+* Módulos.
+* Serviços.
+* Motores internos.
+* Gerenciadores.
+* Controladores.
+* Orquestradores.
+* Processadores.
+* Sistemas de comunicação.
+* Sistemas administrativos.
+* Sistemas auxiliares.
+
+Regras e governança
+
+* Leis internas.
+* Regras de negócio.
+* Ordens.
+* Hierarquias.
+* Prioridades.
+* Políticas.
+* Restrições.
+* Permissões.
+* Travas.
+* Bloqueios.
+* Desbloqueios.
+* Condições.
+* Exceções.
+* Dependências.
+* Mecanismos de validação.
+* Regras de execução.
+
+Funcionalidades
+
+* Ferramentas.
+* Opções.
+* Recursos.
+* Mecânicas.
+* Configurações.
+* Comandos.
+* Ações.
+* Automações.
+* Processos.
+* Eventos.
+* Rotinas.
+* Fluxos.
+* Interfaces.
+* Menus.
+* Painéis.
+* Formulários.
+* Relatórios.
+* Notificações.
+* Filtros.
+* Pesquisas.
+* Sistemas de monitoramento.
+
+Infraestrutura
+
+* Frontend.
+* Backend.
+* APIs.
+* Banco de dados.
+* Serviços externos.
+* Integrações.
+* Armazenamento.
+* Autenticação.
+* Autorização.
+* Filas.
+* Webhooks.
+* Tarefas agendadas.
+* Bibliotecas.
+* Pacotes.
+* Dependências.
+* Configurações.
+* Scripts.
+
+Inclua também estruturas específicas da arquitetura do aplicativo.
+
+Classifique recursos existentes, incompletos, desativados, substituídos e intencionalmente removidos.
+
+Inclua o novo sistema de atualização futura no inventário e em todas as análises posteriores.
+
+⸻
+
+3. INVESTIGAÇÃO ESPECIAL DAS RECOMENDAÇÕES DA PRÓPRIA IA
+
+Procure tudo que o próprio agente recomendou, sugeriu, idealizou ou propôs durante o desenvolvimento.
+
+Investigue:
+
+* Pacotes de melhorias.
+* Expansões de funcionalidades.
+* Novos módulos.
+* Sistemas complementares.
+* Ferramentas adicionais.
+* Novas mecânicas.
+* Regras adicionais.
+* Melhorias de segurança.
+* Melhorias arquiteturais.
+* Sistemas de automação.
+* Melhorias de produtividade.
+* Recursos administrativos.
+* Configurações.
+* Mecanismos de controle.
+* Recursos experimentais.
+* Otimizações.
+* Integrações.
+
+Para cada recomendação, determine:
+
+1. Qual era a proposta?
+2. Qual problema pretendia resolver?
+3. Foi aprovada?
+4. Foi implementada?
+5. Foi implementada integralmente?
+6. Foi integrada?
+7. Suas dependências foram implementadas?
+8. Seus testes foram realizados?
+9. Continua funcionando?
+10. Produziu o resultado esperado?
+11. Foi substituída ou removida?
+12. Sua remoção foi intencional?
+
+Não deixe pacotes esquecidos.
+
+Uma melhoria sugerida pela IA e posteriormente aprovada e implementada merece o mesmo rigor de auditoria de qualquer requisito solicitado diretamente pelo usuário.
+
+Uma sugestão nunca aprovada não deverá ser implementada automaticamente.
+
+⸻
+
+4. INVESTIGAÇÃO DE IMPLEMENTAÇÕES ARTIFICIAIS
+
+Identifique qualquer sistema criado para aparentar funcionamento sem possuir mecânica real.
+
+Procure:
+
+* Telas sem funcionamento.
+* Botões sem operações.
+* Ferramentas sem processamento.
+* Sistemas sem backend.
+* Integrações simuladas.
+* Dados fictícios.
+* Resultados estáticos.
+* Funções vazias.
+* Operações falsas.
+* Configurações sem efeito.
+* Opções sem consequência.
+* Regras não executadas.
+* Travas exclusivamente visuais.
+* Permissões decorativas.
+* Fluxos incompletos.
+* Componentes desconectados.
+* Recursos sem persistência.
+* Funcionalidades que exibem sucesso sem executar operações.
+
+Não considere a existência de código como prova de funcionamento.
+
+Corrija implementações artificiais somente quando a funcionalidade fizer parte do escopo aprovado e ainda deva existir.
+
+Não utilize a correção como justificativa para recuperar recursos removidos.
+
+⸻
+
+5. INVESTIGAÇÃO DE SISTEMAS QUE NÃO RESPEITAM SUAS PRÓPRIAS REGRAS
+
+Verifique se:
+
+* As leis e regras são aplicadas.
+* As ordens são respeitadas.
+* As prioridades funcionam.
+* As hierarquias são consistentes.
+* As permissões são respeitadas.
+* As travas impedem operações indevidas.
+* Os desbloqueios funcionam.
+* As exceções são tratadas corretamente.
+* As condições de ativação são respeitadas.
+* As regras antigas continuam compatíveis com as novas.
+* Os sistemas não possuem mecanismos contraditórios.
+* Não existem caminhos que contornem restrições obrigatórias.
+
+Uma regra documentada, mas não executada, é uma implementação incompleta.
+
+Uma trava contornável indevidamente é uma falha funcional e potencialmente de segurança.
+
+Não altere regras deliberadamente modificadas ou removidas sem reconstruir a decisão histórica.
+
+⸻
+
+6. INVESTIGAÇÃO DE PONTAS SOLTAS
+
+Procure:
+
+* Funcionalidades abandonadas.
+* Sistemas incompletos.
+* Ferramentas parcialmente desenvolvidas.
+* Pacotes pela metade.
+* Módulos sem integração.
+* Dependências ausentes.
+* Componentes órfãos.
+* Rotas sem implementação.
+* Implementações sem acesso pela interface.
+* Processos sem conclusão.
+* Eventos sem consumidores.
+* Funções sem utilização.
+* Código temporário.
+* TODO e FIXME.
+* Feature flags esquecidas.
+* Testes pendentes.
+* Recursos desativados.
+* Documentação incompatível.
+* Implementações antigas substituídas parcialmente.
+
+Descubra sistemas que funcionam individualmente, mas nunca foram integrados.
+
+Não apague componentes antigos sem compreender suas finalidades.
+
+Não considere recurso intencionalmente removido como ponta solta.
+
+Inclua a investigação de possíveis pendências no sistema de atualização futura.
+
+⸻
+
+7. AUDITORIA DE INTEGRAÇÃO E DEPENDÊNCIAS
+
+Construa um mapa das relações entre os sistemas.
+
+Verifique:
+
+* Quem depende de quem.
+* Quais módulos compartilham dados.
+* Quais serviços recebem eventos.
+* Quais regras governam cada operação.
+* Quais ferramentas dependem de outros sistemas.
+* Quais recursos precisam estar ativos.
+* Quais componentes foram criados sem integração.
+* Quais dependências foram substituídas ou quebradas.
+* Quais sistemas apresentam conflitos.
+
+Identifique ciclos de dependência, comunicação interrompida, estados inconsistentes e fluxos incompletos.
+
+Audite o ecossistema como um todo, não apenas arquivos isolados.
+
+Preserve decisões arquiteturais válidas.
+
+Não reintroduza integrações ou dependências removidas intencionalmente.
+
+⸻
+
+8. RECONCILIAÇÃO DO HISTÓRICO COM O CÓDIGO ATUAL
+
+Crie uma matriz de rastreabilidade relacionando:
+
+* Solicitações originais.
+* Recomendações da IA.
+* Pacotes de melhorias.
+* Blocos de implementação.
+* Componentes arquiteturais.
+* Código existente.
+* Testes.
+* Resultados operacionais.
+* Recursos substituídos.
+* Recursos intencionalmente removidos.
+* Sistema de atualização futura.
+
+Classifique a origem:
+
+* SOLICITAÇÃO DO USUÁRIO.
+* RECOMENDAÇÃO DA IA.
+* PACOTE DE MELHORIAS.
+* EXPANSÃO DE SISTEMA.
+* IMPLEMENTAÇÃO TÉCNICA AUXILIAR.
+* FUNCIONALIDADE HISTÓRICA.
+* ORIGEM NÃO IDENTIFICADA.
+
+Classifique o estado:
+
+* ATIVO E FUNCIONAL.
+* ATIVO E INCOMPLETO.
+* ATIVO E DEFEITUOSO.
+* IMPLEMENTADO, MAS DESCONECTADO.
+* APENAS VISUAL OU SIMULADO.
+* DESATIVADO TEMPORARIAMENTE.
+* SUBSTITUÍDO.
+* REMOVIDO INTENCIONALMENTE.
+* REMOÇÃO DE INTENÇÃO NÃO CONFIRMADA.
+* NÃO VERIFICADO.
+
+Indique se cada funcionalidade foi sugerida, aprovada, implementada, integrada, testada e validada.
+
+Não descarte funcionalidades somente porque sua origem não foi localizada.
+
+⸻
+
+9. CORREÇÃO INTEGRAL
+
+Depois de identificar as falhas, execute as correções.
+
+Para cada problema:
+
+1. Determine a causa raiz.
+2. Identifique os componentes envolvidos.
+3. Analise os impactos.
+4. Determine a solução.
+5. Implemente a correção.
+6. Integre a solução aos sistemas relacionados.
+7. Execute testes reais.
+8. Verifique regressões.
+9. Registre as evidências.
+
+Se uma ferramenta existe apenas visualmente, implemente sua mecânica real conforme a finalidade original, desde que aprovada e ainda válida.
+
+Se uma recomendação da IA foi aprovada e implementada pela metade, finalize-a.
+
+Se uma regra não é aplicada, corrija sua execução.
+
+Se uma integração está quebrada, restabeleça-a quando ainda fizer parte da arquitetura desejada.
+
+Se uma melhoria prejudicou uma funcionalidade anterior, corrija a incompatibilidade.
+
+Preserve tudo que estiver funcionando corretamente.
+
+Não remova funcionalidades antigas por conveniência.
+
+Não restaure recursos removidos intencionalmente.
+
+Não invente resultados.
+
+Não execute migrações destrutivas ou alterações irreversíveis sem backup e aprovação adequada.
+
+Prefira correções pontuais e compatíveis a reescritas integrais.
+
+As correções deverão respeitar a arquitetura do sistema de atualização futura. Não crie mecanismos paralelos de atualização que contornem a infraestrutura oficial.
+
+⸻
+
+10. TESTES, REGRESSÃO E COMPROVAÇÃO
+
+Teste os sistemas diretamente sempre que possível.
+
+Utilize:
+
+* Testes unitários.
+* Testes de integração.
+* Testes ponta a ponta.
+* Testes de API.
+* Testes de interface.
+* Testes de banco de dados.
+* Testes de persistência.
+* Testes de regras.
+* Testes de permissões.
+* Testes de dependências.
+* Testes de regressão.
+* Testes de segurança.
+* Testes de fluxos completos.
+* Testes de atualização.
+* Testes de recuperação.
+* Testes de estresse.
+
+Verifique funcionamento real, não apenas compilação.
+
+Quando não houver acesso a serviços externos, credenciais ou infraestrutura, registre o bloqueio.
+
+Cada correção deverá possuir evidência de validação.
+
+Os testes de regressão deverão verificar especialmente se funcionalidades anteriores continuam funcionando.
+
+Verifique também se recursos intencionalmente removidos continuam ausentes.
+
+⸻
+
+11. CONTROLE E DOCUMENTAÇÃO
+
+Crie e mantenha os seguintes arquivos:
+
+* MASTER_UPDATE_SYSTEM.md
+* MASTER_UPDATE_ARCHITECTURE.md
+* MASTER_UPDATE_COMPATIBILITY.md
+* MASTER_UPDATE_TEST_REPORT.md
+* MASTER_UPDATE_STRESS_REPORT.md
+* MASTER_UPDATE_HISTORY.md
+* MASTER_UPDATE_ROLLBACK.md
+* MASTER_HISTORICAL_INVENTORY.md
+* MASTER_AI_RECOMMENDATIONS.md
+* MASTER_IMPROVEMENT_PACKAGES.md
+* MASTER_SYSTEMS_AND_MECHANICS.md
+* MASTER_RULES_AND_RESTRICTIONS.md
+* MASTER_DEPENDENCY_MAP.md
+* MASTER_TRACEABILITY_MATRIX.md
+* MASTER_FULL_AUDIT.md
+* MASTER_BUG_TRACKER.md
+* MASTER_REPAIR_LOG.md
+* MASTER_REGRESSION_REPORT.md
+* MASTER_FINAL_REPORT.md
+* MASTER_EXECUTION_PROGRESS.md
+* MASTER_PRESERVATION_REGISTER.md
+
+Mantenha os registros atualizados durante todo o trabalho.
+
+Cada elemento deverá receber um identificador individual.
+
+Registre:
+
+* Origem.
+* Finalidade.
+* Implementação.
+* Localização.
+* Dependências.
+* Estado funcional.
+* Falhas.
+* Correções.
+* Testes.
+* Evidências.
+* Pendências.
+
+O MASTER_PRESERVATION_REGISTER.md deverá documentar:
+
+* O que existia antes da auditoria.
+* Quais recursos foram preservados.
+* Quais estavam incompletos.
+* Quais foram corrigidos.
+* Quais foram intencionalmente removidos.
+* Quais foram substituídos.
+* Quais estão desativados.
+* Quais não podem ser restaurados.
+* Quais arquivos exigiram alterações.
+* Quais backups foram criados.
+* Quais decisões de preservação foram tomadas.
+
+Não sobrescreva registros históricos sem preservar suas versões anteriores.
+
+⸻
+
+12. SISTEMA OBRIGATÓRIO DE PROGRESSO, PORCENTAGEM E AUTORIZAÇÃO
+
+Este sistema controlará toda a execução.
+
+A prioridade zero deverá possuir checkpoint próprio e preceder os checkpoints da auditoria histórica.
+
+12.1. PORCENTAGEM GLOBAL
+
+Mantenha um indicador de 0% a 100%.
+
+A porcentagem deverá considerar:
+
+* Sistema de atualização futura.
+* Reconstrução histórica.
+* Inventário.
+* Recomendações da IA.
+* Pacotes de melhorias.
+* Auditoria arquitetural.
+* Auditoria funcional.
+* Auditoria de regras.
+* Investigação de pontas soltas.
+* Integrações.
+* Correções.
+* Testes.
+* Validação.
+* Documentação.
+* Preservação.
+
+Não considere uma funcionalidade concluída apenas porque foi localizada.
+
+Não considere uma correção concluída apenas porque o código foi alterado.
+
+Não considere testes aprovados sem execução real.
+
+12.2. CHECKPOINT ZERO — SISTEMA DE ATUALIZAÇÃO FUTURA
+
+CP0 — PRIORIDADE ZERO: CONSTRUÇÃO E VALIDAÇÃO DO SISTEMA DE ATUALIZAÇÃO.
+
+Executar antes de qualquer etapa da auditoria histórica.
+
+Inclui:
+
+* Análise da arquitetura atual.
+* Planejamento do sistema.
+* Construção.
+* Integração.
+* Segurança.
+* Permissões.
+* Recebimento de pacotes.
+* Compatibilidade.
+* Backup.
+* Versionamento.
+* Aplicação controlada.
+* Rollback.
+* Testes funcionais.
+* Testes de integração.
+* Testes de regressão.
+* Testes de carga e estresse.
+* Validação final.
+* Documentação.
+
+Ao concluir, apresentar os resultados e perguntar se autorizo iniciar o CP1.
+
+Não avance sem autorização.
+
+12.3. CHECKPOINTS DA AUDITORIA HISTÓRICA
+
+CP1 — 0% a 10% da auditoria: RECONSTRUÇÃO HISTÓRICA
+
+* Investigar fontes disponíveis.
+* Recuperar histórico acessível.
+* Identificar blocos, pacotes e recomendações.
+* Reconstruir sequência histórica.
+* Investigar recursos removidos.
+* Registrar limitações.
+* Criar inventário histórico inicial.
+
+CP2 — 10% a 25%: INVENTÁRIO UNIVERSAL
+
+* Mapear sistemas.
+* Mapear subsistemas.
+* Mapear módulos.
+* Mapear ferramentas.
+* Mapear mecânicas.
+* Mapear regras.
+* Mapear restrições.
+* Mapear integrações.
+* Mapear dependências.
+* Classificar recursos.
+* Consolidar inventário.
+
+CP3 — 25% a 40%: AUDITORIA E INVESTIGAÇÃO
+
+* Investigar implementações artificiais.
+* Investigar funcionalidades incompletas.
+* Investigar regras não respeitadas.
+* Investigar sistemas desconectados.
+* Investigar pacotes abandonados.
+* Investigar inconsistências.
+* Investigar falhas arquiteturais.
+* Identificar possíveis perdas.
+* Consolidar problemas.
+
+CP4 — 40% a 55%: RASTREABILIDADE E DIAGNÓSTICO
+
+* Relacionar histórico e código.
+* Examinar recomendações da IA.
+* Examinar pacotes de melhorias.
+* Relacionar dependências.
+* Identificar causas-raiz.
+* Classificar problemas.
+* Identificar decisões de preservação.
+* Definir plano de correção.
+* Atualizar documentos mestres.
+
+CP5 — 55% a 75%: CORREÇÕES E IMPLEMENTAÇÕES
+
+* Corrigir funcionalidades artificiais.
+* Finalizar implementações aprovadas.
+* Corrigir regras.
+* Corrigir integrações.
+* Resolver dependências.
+* Corrigir falhas de comportamento.
+* Preservar funcionalidades.
+* Manter excluídos recursos removidos.
+* Registrar alterações.
+
+CP6 — 75% a 90%: INTEGRAÇÃO E TESTES
+
+* Testar sistemas individualmente.
+* Testar fluxos completos.
+* Testar integrações.
+* Testar persistência.
+* Testar permissões.
+* Testar regras.
+* Executar regressões.
+* Verificar funcionalidades anteriores.
+* Verificar recursos removidos.
+* Corrigir falhas encontradas.
+
+CP7 — 90% a 100%: VALIDAÇÃO FINAL
+
+* Revisar itens identificados.
+* Confirmar correções.
+* Verificar evidências.
+* Revisar pendências.
+* Confirmar preservação.
+* Confirmar ausência de restaurações indevidas.
+* Consolidar relatórios.
+* Registrar limitações.
+* Produzir relatório final.
+* Determinar percentual real.
+
+Os percentuais são uma distribuição planejada, não uma autorização para declarar etapas concluídas automaticamente.
+
+O CP0 deverá ser registrado separadamente, sem distorcer o percentual da auditoria histórica.
+
+A porcentagem geral da missão deverá considerar também o sistema de atualização, com pesos documentados.
+
+12.4. AUTORIZAÇÃO ENTRE CHECKPOINTS
+
+Ao concluir cada checkpoint:
+
+1. Interrompa antes do próximo.
+2. Atualize documentos.
+3. Salve o progresso.
+4. Apresente percentual global.
+5. Apresente percentual da etapa.
+6. Informe o que foi investigado.
+7. Informe o que foi concluído.
+8. Informe falhas.
+9. Informe correções.
+10. Informe testes e resultados.
+11. Informe pendências.
+12. Informe bloqueios e riscos.
+13. Informe alterações realizadas.
+14. Informe recursos removidos identificados.
+15. Apresente a próxima etapa.
+16. Pergunte se autorizo prosseguir.
+
+Aguarde minha resposta.
+
+Não inicie o próximo checkpoint sem autorização explícita.
+
+Respostas como “continue”, “pode prosseguir”, “autorizado” ou “sim” representam autorização para o próximo checkpoint.
+
+Silêncio não representa autorização.
+
+12.5. AUTONOMIA DENTRO DO CHECKPOINT
+
+Dentro do checkpoint autorizado, trabalhe de maneira contínua e autônoma.
+
+Não peça autorização para cada arquivo, função ou correção individual.
+
+Não ultrapasse o checkpoint autorizado.
+
+Se houver necessidade de uma operação destrutiva, interrompa apenas essa operação e solicite autorização específica.
+
+12.6. PORCENTAGEM HONESTA
+
+É proibido:
+
+* Inflar porcentagens.
+* Contabilizar tarefas iniciadas como concluídas.
+* Contabilizar arquivos lidos como funcionalidades auditadas.
+* Contabilizar código escrito como funcionalidade validada.
+* Contabilizar testes não executados como aprovados.
+* Ignorar itens bloqueados.
+* Declarar 100% sem evidências.
+
+Se uma atividade estiver parcialmente concluída, contabilize somente a parcela efetivamente concluída.
+
+Se não puder ser verificada, classifique como NÃO VERIFICADA.
+
+Se houver limitação externa, classifique como BLOQUEADA.
+
+Utilize matriz de atividades ponderadas.
+
+Não permita que tarefas pequenas escondam a falta de validação de sistemas críticos.
+
+12.7. ARQUIVO PERMANENTE DE CONTROLE
+
+Crie e mantenha:
+
+MASTER_EXECUTION_PROGRESS.md
+
+Inclua:
+
+* Percentual global.
+* Percentual da auditoria histórica.
+* Estado do CP0.
+* Checkpoint atual.
+* Checkpoints concluídos.
+* Checkpoints pendentes.
+* Atividades concluídas.
+* Atividades parciais.
+* Atividades bloqueadas.
+* Atividades não verificadas.
+* Atividades pendentes.
+* Pesos.
+* Critérios de conclusão.
+* Evidências.
+* Correções.
+* Último checkpoint autorizado.
+* Próximo checkpoint.
+* Data da atualização.
+* Ponto exato de retomada.
+
+Atualize continuamente.
+
+12.8. RETOMADA APÓS INTERRUPÇÃO
+
+Se a sessão for interrompida:
+
+1. Leia MASTER_EXECUTION_PROGRESS.md.
+2. Consulte os documentos mestres.
+3. Consulte MASTER_PRESERVATION_REGISTER.md.
+4. Consulte os documentos do sistema de atualização.
+5. Verifique o estado real do código.
+6. Confirme as atividades concluídas.
+7. Identifique o último checkpoint autorizado.
+8. Identifique o ponto exato da interrupção.
+9. Continue sem repetir trabalho validado desnecessariamente.
+
+Não presuma autorização para ultrapassar o último checkpoint autorizado.
+
+12.9. AUTORIZAÇÃO NÃO SIGNIFICA AUTORIZAÇÃO DESTRUTIVA
+
+Minha autorização para continuar não autoriza automaticamente:
+
+* Excluir dados.
+* Apagar funcionalidades.
+* Remover módulos.
+* Executar migrações destrutivas.
+* Substituir estruturas críticas.
+* Alterar credenciais.
+* Modificar infraestrutura de produção.
+* Executar operações irreversíveis.
+* Restaurar recursos removidos.
+
+Essas ações exigem análise, backup e aprovação específica.
+
+⸻
+
+13. EXECUÇÃO CONTÍNUA
+
+Divida o trabalho em lotes controlados.
+
+Não pare depois dos 20 blocos.
+
+Não pare depois dos 1.000 requisitos.
+
+Continue investigando os demais sistemas históricos, recomendações da IA, pacotes de melhorias e expansões.
+
+A prioridade zero deverá ser concluída antes da auditoria histórica.
+
+Depois disso, mantenha execução contínua dentro de cada checkpoint.
+
+Se a sessão for interrompida, salve o progresso e o ponto exato de retomada.
+
+Não repita trabalho validado sem necessidade.
+
+Não marque tarefas como concluídas apenas porque foram iniciadas.
+
+Não utilize o sistema de porcentagem para abandonar atividades ou reduzir o escopo.
+
+Preserve todo o trabalho existente.
+
+Não restaure recursos removidos intencionalmente.
+
+⸻
+
+14. CRITÉRIO FINAL DE CONCLUSÃO
+
+A missão somente poderá ser considerada concluída quando:
+
+* O sistema de atualização futura tiver sido implementado.
+* O sistema estiver integrado ao aplicativo.
+* O recebimento de pacotes estiver funcional.
+* A análise de compatibilidade estiver funcional.
+* O backup estiver validado.
+* O controle de versões estiver funcional.
+* O mecanismo de aplicação estiver validado.
+* O rollback tiver sido testado.
+* Os testes de atualização tiverem sido executados.
+* Os testes de estresse possíveis tiverem sido executados.
+* As limitações estiverem documentadas.
+* A próxima atualização puder ser recebida pelo fluxo oficial.
+* Todo o histórico técnico acessível tiver sido investigado.
+* As recomendações recuperáveis da IA tiverem sido rastreadas.
+* Os pacotes de melhorias identificados tiverem sido examinados.
+* Os blocos históricos disponíveis tiverem sido considerados.
+* Os 1.000 requisitos tiverem sido auditados.
+* Todos os sistemas identificados tiverem sido inspecionados.
+* Todas as regras, travas e hierarquias tiverem sido verificadas.
+* Todas as ferramentas e mecânicas tiverem sido verificadas.
+* Todas as integrações tiverem sido investigadas.
+* Todas as pontas soltas tiverem sido classificadas.
+* As falhas corrigíveis tiverem sido corrigidas.
+* As correções tiverem sido testadas.
+* As limitações externas tiverem sido documentadas.
+* Os documentos mestres estiverem atualizados.
+* O progresso estiver calculado.
+* Os checkpoints tiverem sido concluídos ou suas limitações formalmente registradas.
+* Todo o trabalho anterior tiver sido preservado.
+* Nenhum recurso removido intencionalmente tiver sido restaurado indevidamente.
+* Não houver alterações destrutivas não autorizadas.
+* As funcionalidades existentes tiverem passado pelos testes de regressão pertinentes.
+
+Apresente separadamente os elementos:
+
+* Não localizados.
+* Não verificáveis.
+* Bloqueados.
+* Pendentes.
+* Parcialmente implementados.
+* Aguardando decisão.
+* Aprovados.
+* Rejeitados.
+
+Não declare 100% de funcionamento sem evidências.
+
+Não declare a missão concluída apenas porque chegou a uma porcentagem planejada.
+
+A conclusão depende do cumprimento dos critérios reais de auditoria, atualização, correção, preservação e validação.
+
+⸻
+
+15. INSTRUÇÃO FINAL
+
+Comece exclusivamente pela PRIORIDADE ZERO: construção do sistema de atualização futura.
+
+Não comece pela auditoria histórica.
+
+Não comece pela correção geral.
+
+Não comece pela expansão de funcionalidades.
+
+Primeiro, construa e valide a infraestrutura que permitirá que as próximas atualizações sejam recebidas e integradas com segurança.
+
+A próxima atualização que eu fornecer deverá obrigatoriamente utilizar esse sistema.
+
+Depois de concluir a prioridade zero, apresente os resultados e aguarde minha autorização para começar a auditoria histórica.
+
+Na auditoria:
+
+Não faça uma investigação superficial.
+
+Não considere apenas os documentos mais recentes.
+
+Não considere apenas o que o usuário pediu.
+
+Investigue também tudo o que você, como agente de IA, recomendou, propôs, expandiu, desenvolveu ou implementou por iniciativa própria.
+
+NÃO DEIXE NENHUM PACOTE DE MELHORIAS, BLOCO HISTÓRICO, SISTEMA, REGRA, MECÂNICA, FERRAMENTA, OPÇÃO, TRAVA, IMPLEMENTAÇÃO OU FUNCIONALIDADE FORA DA AUDITORIA.
+
+Identifique tudo que está incompleto, artificial, visual, simulado, desconectado, contraditório, quebrado ou abandonado.
+
+Corrija tudo o que puder ser corrigido com segurança.
+
+PRESERVE TUDO O QUE FOI CONSTRUÍDO ATÉ AQUI.
+
+NÃO APAGUE NADA DO TRABALHO EXISTENTE.
+
+NÃO RESTAURE RECURSOS INTENCIONALMENTE EXCLUÍDOS.
+
+NÃO CRIE EXPANSÕES DESNECESSÁRIAS.
+
+NÃO PERMITA QUE ATUALIZAÇÕES FUTURAS DESTRUAM CONTEÚDO, DADOS, FUNCIONALIDADES OU CONFIGURAÇÕES EXISTENTES.
+
+NÃO PERMITA QUE UMA ATUALIZAÇÃO SEJA APLICADA SEM PASSAR PELO SISTEMA OFICIAL DE RECEBIMENTO, ANÁLISE, COMPATIBILIDADE, TESTES E VALIDAÇÃO.
+
+TRATE ESTA MISSÃO COMO A ATUALIZAÇÃO FINAL DE AUDITORIA, CORREÇÃO, ESTABILIZAÇÃO E VALIDAÇÃO DO APLICATIVO.
+
+Mantenha o controle de progresso, apresente resultados verificáveis e solicite minha autorização antes de cada novo checkpoint.
+
+Não esconda problemas, não infle porcentagens e não simule conclusões.
+
+O resultado esperado é um aplicativo cujo ecossistema inteiro tenha sido investigado, cujo trabalho anterior tenha sido preservado, cujas funcionalidades aprovadas estejam efetivamente operacionais e cujas decisões anteriores de remoção tenham sido respeitadas.
+
+Além disso, o aplicativo deverá possuir uma infraestrutura permanente de atualização, preparada para receber novas versões, integrar melhorias, preservar dados, verificar compatibilidade, executar testes reais, detectar regressões, suportar testes de estresse e recuperar o estado anterior caso uma atualização falhe.
+
+MISSÃO: ZERO PONTAS SOLTAS. ZERO FUNCIONALIDADES FALSAMENTE CONCLUÍDAS. ZERO SISTEMAS ESQUECIDOS. ZERO PERDAS DE TRABALHO. ZERO ATUALIZAÇÕES DESCONTROLADAS.

@@ -1,0 +1,8 @@
+{
+  "name": "Remix Uma Vida de Pirata — Mundo Vivo",
+  "description": "RPG narrativo sandbox de pirata em um único oceano multiculturas, com mundo vivo contínuo, catálogos massivos e todas as travas originais preservadas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

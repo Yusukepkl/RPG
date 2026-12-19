@@ -1,0 +1,4353 @@
+// === UVP MODULE 12: INFRAESTRUTURA P0 — EVENT BUS, TRANSAÇÕES ATÔMICAS, GRAFO CAUSAL & UVP_WORLD_CODEX ===
+(function initUvpCoreInfraV5() {
+  'use strict';
+  if (typeof window === 'undefined' || window.UVP_TRANSACTION_ENGINE) return;
+
+  const MAX_TX_HISTORY = 120;
+  const MAX_EVENT_HISTORY = 200;
+  const MAX_SNAPSHOTS = 16;
+  const MAX_CAUSAL_NODES = 250;
+  const MAX_BUS_DEPTH = 8;
+
+  function escHtml(v) {
+    return String(v == null ? '' : v)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  function safeClone(obj) {
+    try {
+      return JSON.parse(JSON.stringify(obj));
+    } catch (err) {
+      recordDiagError('CLONE_FAIL', String((err && err.message) || err));
+      return null;
+    }
+  }
+
+  function applySnapshotInPlace(target, snapshot) {
+    if (!target || typeof target !== 'object' || !snapshot || typeof snapshot !== 'object') return false;
+    // Remove keys not present in snapshot (except protected runtime meta if needed)
+    Object.keys(target).forEach(k => {
+      if (!(k in snapshot)) delete target[k];
+    });
+    Object.keys(snapshot).forEach(k => {
+      target[k] = snapshot[k];
+    });
+    return true;
+  }
+
+  function currentDay() {
+    if (typeof state !== 'undefined' && state) {
+      if (state.enginesV6 && state.enginesV6.worldSim && typeof state.enginesV6.worldSim.day === 'number') {
+        return state.enginesV6.worldSim.day;
+      }
+      if (typeof state.worldDay === 'number') return state.worldDay;
+    }
+    return 1;
+  }
+
+  function ensureInfraState() {
+    if (typeof state === 'undefined' || !state) return null;
+    if (typeof state._uvpTxVersion !== 'number') state._uvpTxVersion = 1;
+    if (!state.txInfra || typeof state.txInfra !== 'object') {
+      state.txInfra = {
+        seqTx: 0,
+        seqEvt: 0,
+        seqNode: 0,
+        transactions: [],
+        idempotencyMap: {},
+        snapshots: [],
+        causalityGraph: {
+          nodes: {},
+          order: [],
+          pending: [],
+          failed: []
+        },
+        eventLog: [],
+        diagErrors: [],
+        deadActors: {},
+        destroyedLocations: {},
+        destroyedVessels: {}
+      };
+    }
+    const ti = state.txInfra;
+    if (!Array.isArray(ti.transactions)) ti.transactions = [];
+    if (!ti.idempotencyMap || typeof ti.idempotencyMap !== 'object') ti.idempotencyMap = {};
+    if (!Array.isArray(ti.snapshots)) ti.snapshots = [];
+    if (!ti.causalityGraph || typeof ti.causalityGraph !== 'object') {
+      ti.causalityGraph = { nodes: {}, order: [], pending: [], failed: [] };
+    }
+    if (!ti.causalityGraph.nodes) ti.causalityGraph.nodes = {};
+    if (!Array.isArray(ti.causalityGraph.order)) ti.causalityGraph.order = [];
+    if (!Array.isArray(ti.causalityGraph.pending)) ti.causalityGraph.pending = [];
+    if (!Array.isArray(ti.causalityGraph.failed)) ti.causalityGraph.failed = [];
+    if (!Array.isArray(ti.eventLog)) ti.eventLog = [];
+    if (!Array.isArray(ti.diagErrors)) ti.diagErrors = [];
+    if (!ti.deadActors) ti.deadActors = {};
+    if (!ti.destroyedLocations) ti.destroyedLocations = {};
+    if (!ti.destroyedVessels) ti.destroyedVessels = {};
+    return ti;
+  }
+
+  function recordDiagError(code, message, detail) {
+    const ti = ensureInfraState();
+    const rec = {
+      at: new Date().toISOString(),
+      day: currentDay(),
+      code: String(code || 'ERR'),
+      message: String(message || 'Erro desconhecido'),
+      detail: detail || null
+    };
+    if (ti) {
+      ti.diagErrors.unshift(rec);
+      if (ti.diagErrors.length > 60) ti.diagErrors.length = 60;
+    }
+    return rec;
+  }
+
+  function safePersistStrict() {
+    if (typeof saveState !== 'function') return { ok: true, skipped: true };
+    try {
+      const res = saveState();
+      if (res === false) return { ok: false, error: 'saveState retornou false' };
+      return { ok: true };
+    } catch (err) {
+      return { ok: false, error: String((err && err.message) || err) };
+    }
+  }
+
+  function safeToast(msg, kind) {
+    if (typeof showToast === 'function') showToast(msg, kind || 'info');
+  }
+
+  // ---------------------------------------------------------------------------
+  // 1. UVP_EVENT_BUS — Barramento Tipado, Idempotente e Protegido Contra Ciclos
+  // ---------------------------------------------------------------------------
+  const listeners = new Map();
+  const processedEventIds = new Set();
+  const busQueue = [];
+  let busDepth = 0;
+  let busDeduped = 0;
+  let busErrors = 0;
+  let busProcessed = 0;
+
+  function on(eventType, handler, opts) {
+    if (!eventType || typeof handler !== 'function') return () => {};
+    const options = opts || {};
+    const list = listeners.get(eventType) || [];
+    const entry = {
+      handler,
+      priority: Number(options.priority || 0),
+      engine: String(options.engine || 'unknown'),
+      maxRetries: Math.max(0, Math.min(2, Number(options.maxRetries || 0)))
+    };
+    list.push(entry);
+    list.sort((a, b) => b.priority - a.priority);
+    listeners.set(eventType, list);
+    return () => off(eventType, handler);
+  }
+
+  function off(eventType, handler) {
+    const list = listeners.get(eventType);
+    if (!list) return;
+    listeners.set(eventType, list.filter(e => e.handler !== handler));
+  }
+
+  function emit(eventType, payload, opts) {
+    const ti = ensureInfraState();
+    const options = opts || {};
+    const evtId = options.id || ('EVT-BUS-' + (ti ? ++ti.seqEvt : (busProcessed + 1)));
+
+    // Idempotency / deduplication guard
+    if (processedEventIds.has(evtId)) {
+      busDeduped += 1;
+      return { ok: true, id: evtId, duplicate: true, handled: 0 };
+    }
+    // Recursion / infinite loop guard
+    if (busDepth >= MAX_BUS_DEPTH) {
+      const errRec = recordDiagError('BUS_RECURSION', 'Profundidade máxima excedida em ' + eventType, { id: evtId, depth: busDepth });
+      busErrors += 1;
+      return { ok: false, id: evtId, error: 'RECURSION_LIMIT', diag: errRec };
+    }
+
+    const envelope = {
+      id: evtId,
+      type: String(eventType || 'generic'),
+      payload: payload || {},
+      sourceEngine: String(options.sourceEngine || 'CORE'),
+      causeId: options.causeId || null,
+      worldDay: typeof options.worldDay === 'number' ? options.worldDay : currentDay(),
+      emittedAt: new Date().toISOString()
+    };
+
+    processedEventIds.add(evtId);
+    if (processedEventIds.size > 1000) {
+      const firstKey = processedEventIds.values().next().value;
+      processedEventIds.delete(firstKey);
+    }
+
+    busQueue.push(envelope);
+    const results = [];
+    const errors = [];
+    busDepth += 1;
+    try {
+      while (busQueue.length > 0) {
+        const cur = busQueue.shift();
+        const handlers = (listeners.get(cur.type) || []).concat(listeners.get('*') || []);
+        for (let i = 0; i < handlers.length; i++) {
+          const entry = handlers[i];
+          let attempt = 0;
+          let done = false;
+          while (!done && attempt <= entry.maxRetries) {
+            try {
+              const out = entry.handler(cur);
+              results.push({ engine: entry.engine, ok: true, output: out });
+              done = true;
+            } catch (err) {
+              attempt += 1;
+              if (attempt > entry.maxRetries) {
+                busErrors += 1;
+                const msg = String((err && err.message) || err);
+                errors.push({ engine: entry.engine, error: msg });
+                recordDiagError('BUS_HANDLER_ERR', 'Falha em ' + cur.type + ' (' + entry.engine + '): ' + msg, { id: cur.id });
+              }
+            }
+          }
+        }
+        busProcessed += 1;
+        if (ti) {
+          ti.eventLog.unshift({
+            id: cur.id,
+            type: cur.type,
+            sourceEngine: cur.sourceEngine,
+            causeId: cur.causeId,
+            worldDay: cur.worldDay,
+            handlersRun: handlers.length,
+            errorsCount: errors.length
+          });
+          if (ti.eventLog.length > MAX_EVENT_HISTORY) ti.eventLog.length = MAX_EVENT_HISTORY;
+        }
+      }
+    } finally {
+      busDepth -= 1;
+    }
+
+    return {
+      ok: errors.length === 0,
+      id: evtId,
+      duplicate: false,
+      handled: results.length,
+      results,
+      errors
+    };
+  }
+
+  function getBusStats() {
+    const ti = ensureInfraState();
+    return {
+      registeredTypes: Array.from(listeners.keys()),
+      processed: busProcessed,
+      deduped: busDeduped,
+      errors: busErrors,
+      depth: busDepth,
+      recentLogSize: ti ? ti.eventLog.length : 0
+    };
+  }
+
+  window.UVP_EVENT_BUS = Object.freeze({
+    version: '5.0.0',
+    on,
+    subscribe: on,
+    off,
+    emit,
+    getHistory: () => { const ti = ensureInfraState(); return ti ? ti.eventLog.slice() : []; },
+    getStats: getBusStats
+  });
+
+  // ---------------------------------------------------------------------------
+  // 2. UVP_TRANSACTION_ENGINE — Transações Atômicas, Rollback & Versionamento
+  // ---------------------------------------------------------------------------
+  const activeTxKeys = new Set();
+  const activeTxLockResources = new Set();
+  const activeTxStack = [];
+  let nestedJoinCount = 0;
+  let legacyBridgeCount = 0;
+
+  function createSnapshot(label) {
+    const ti = ensureInfraState();
+    if (!ti || typeof state === 'undefined' || !state) return null;
+    const snapCopy = safeClone(state);
+    if (!snapCopy) return null;
+    // Strip embedded snapshots inside snapshot to avoid exponential growth
+    if (snapCopy.txInfra && Array.isArray(snapCopy.txInfra.snapshots)) {
+      snapCopy.txInfra.snapshots = [];
+    }
+    const snap = {
+      id: 'SNAP-' + Date.now() + '-' + (ti.snapshots.length + 1),
+      label: String(label || 'Snapshot manual'),
+      day: currentDay(),
+      txVersion: state._uvpTxVersion || 1,
+      createdAt: new Date().toISOString(),
+      data: snapCopy
+    };
+    ti.snapshots.unshift(snap);
+    if (ti.snapshots.length > MAX_SNAPSHOTS) ti.snapshots.length = MAX_SNAPSHOTS;
+    return { id: snap.id, label: snap.label, day: snap.day, txVersion: snap.txVersion };
+  }
+
+  function restoreSnapshot(snapId) {
+    const ti = ensureInfraState();
+    if (!ti) return { ok: false, error: 'Infraestrutura indisponível' };
+    const snap = ti.snapshots.find(s => s.id === snapId);
+    if (!snap || !snap.data) return { ok: false, error: 'Snapshot não encontrado: ' + snapId };
+    const keptSnapshots = ti.snapshots.slice();
+    const cloned = safeClone(snap.data);
+    if (!cloned) return { ok: false, error: 'Falha ao clonar snapshot' };
+    applySnapshotInPlace(state, cloned);
+    ensureInfraState().snapshots = keptSnapshots;
+    safePersistStrict();
+    return { ok: true, restoredId: snapId, day: currentDay(), txVersion: state._uvpTxVersion };
+  }
+
+  function runTransaction(spec) {
+    const ti = ensureInfraState();
+    if (!ti || typeof state === 'undefined' || !state) {
+      return { ok: false, status: 'FAILED', error: 'STATE_UNAVAILABLE' };
+    }
+    const cfg = spec || {};
+    const name = String(cfg.name || 'Operação sem nome');
+    const idemKey = cfg.idempotencyKey ? String(cfg.idempotencyKey) : null;
+    const resources = Array.isArray(cfg.resources) ? cfg.resources.map(String) : [];
+    const engines = Array.isArray(cfg.engines) ? cfg.engines.map(String) : [];
+    const expectedVersion = typeof cfg.expectedVersion === 'number' ? cfg.expectedVersion : null;
+    const txDay = typeof cfg.worldDay === 'number' ? cfg.worldDay : currentDay();
+    const correlationId = cfg.correlationId ? String(cfg.correlationId) : null;
+
+    // Nested transaction join: child engine operations participate in parent atomic scope
+    if (activeTxStack.length > 0 && cfg.forceRoot !== true) {
+      const parent = activeTxStack[activeTxStack.length - 1];
+      nestedJoinCount += 1;
+      engines.forEach(eng => { if (!parent.engines.includes(eng)) parent.engines.push(eng); });
+      if (typeof cfg.validate === 'function') {
+        const vNested = cfg.validate(state);
+        if (vNested && (vNested.ok === false || vNested.allowed === false)) {
+          throw new Error(vNested.error || vNested.reason || vNested.msg || 'Pré-validação recusada');
+        }
+      }
+      const nestedCtx = {
+        txId: parent.txId,
+        correlationId: parent.correlationId,
+        worldDay: txDay,
+        nested: true,
+        queueEvent: (type, payload, opts) => parent.pendingEvents.push({ type, payload, opts: Object.assign({ correlationId: parent.correlationId }, opts || {}) })
+      };
+      const nestedRes = typeof cfg.execute === 'function' ? cfg.execute(nestedCtx) : null;
+      if (nestedRes && nestedRes.ok === false && cfg.throwOnResultFalse !== false) {
+        throw new Error(nestedRes.error || nestedRes.msg || 'Etapa aninhada retornou falha');
+      }
+      return { ok: true, nested: true, status: 'JOINED_PARENT', txId: parent.txId, correlationId: parent.correlationId, version: state._uvpTxVersion, result: nestedRes };
+    }
+
+    // 1. Idempotency check
+    if (idemKey && ti.idempotencyMap[idemKey]) {
+      return {
+        ok: true,
+        duplicate: true,
+        skipped: true,
+        status: 'DUPLICATE_SKIPPED',
+        txId: ti.idempotencyMap[idemKey].txId,
+        result: ti.idempotencyMap[idemKey].result
+      };
+    }
+
+    // 2. Concurrency lock guard
+    if (idemKey && activeTxKeys.has(idemKey)) {
+      return { ok: false, status: 'CONCURRENCY_CONFLICT', error: 'Transação com mesma chave já está em execução.' };
+    }
+    const lockedHit = resources.find(r => activeTxLockResources.has(r));
+    if (lockedHit) {
+      return { ok: false, status: 'CONCURRENCY_CONFLICT', error: 'Recurso bloqueado por outra transação: ' + lockedHit };
+    }
+
+    // 3. Optimistic version check
+    if (expectedVersion !== null && state._uvpTxVersion !== expectedVersion) {
+      return {
+        ok: false,
+        status: 'VERSION_CONFLICT',
+        error: 'Versão esperada ' + expectedVersion + ' diverge da versão atual ' + state._uvpTxVersion
+      };
+    }
+
+    const txId = 'TX-' + (++ti.seqTx);
+    const beforeVersion = state._uvpTxVersion;
+    const beforeSnapshot = safeClone(state);
+    if (!beforeSnapshot) {
+      return { ok: false, status: 'FAILED', txId, error: 'SNAPSHOT_CLONE_FAILED' };
+    }
+    // Keep snapshots shallow inside rollback buffer
+    if (beforeSnapshot.txInfra) beforeSnapshot.txInfra.snapshots = [];
+
+    const txCorrId = correlationId || ('CORR-' + txId);
+    const txLog = {
+      id: txId,
+      correlationId: txCorrId,
+      name,
+      idempotencyKey: idemKey,
+      engines,
+      resources,
+      worldDay: txDay,
+      beforeVersion,
+      afterVersion: beforeVersion,
+      status: 'PENDING',
+      lifecycle: 'RECEBIDA',
+      error: null,
+      compensated: false,
+      startedAt: new Date().toISOString(),
+      finishedAt: null
+    };
+
+    if (idemKey) activeTxKeys.add(idemKey);
+    resources.forEach(r => activeTxLockResources.add(r));
+
+    const keptSnapshots = ti.snapshots.slice();
+    const keptTransactions = ti.transactions.slice();
+    const pendingEvents = [];
+    const stackFrame = { txId, correlationId: txCorrId, engines, pendingEvents };
+    activeTxStack.push(stackFrame);
+
+    try {
+      // 4. Pre-validation
+      txLog.lifecycle = 'VALIDANDO';
+      if (typeof cfg.validate === 'function') {
+        const vRes = cfg.validate(state);
+        if (vRes && (vRes.ok === false || vRes.allowed === false)) {
+          txLog.lifecycle = 'REJEITADA';
+          throw new Error(vRes.error || vRes.reason || vRes.msg || 'Pré-validação recusada');
+        }
+      }
+
+      // 5. Execute mutating steps across engines
+      txLog.lifecycle = 'EXECUTANDO';
+      const ctx = {
+        txId,
+        correlationId: txCorrId,
+        worldDay: txDay,
+        nested: false,
+        queueEvent: (type, payload, opts) => pendingEvents.push({ type, payload, opts: Object.assign({ correlationId: txCorrId }, opts || {}) })
+      };
+      const execResult = typeof cfg.execute === 'function' ? cfg.execute(ctx) : null;
+      if (execResult && execResult.ok === false && cfg.throwOnResultFalse !== false) {
+        txLog.lifecycle = 'REJEITADA';
+        throw new Error(execResult.error || execResult.msg || 'Etapa de execução retornou falha');
+      }
+
+      // 6. Post-condition validation
+      txLog.lifecycle = 'PREPARADA';
+      if (typeof cfg.postCheck === 'function') {
+        const pc = cfg.postCheck(state, execResult);
+        if (pc && pc.ok === false) {
+          throw new Error(pc.error || 'Pós-condição violada');
+        }
+      }
+
+      // 7. Commit version + persistence check
+      state._uvpTxVersion = beforeVersion + 1;
+      txLog.afterVersion = state._uvpTxVersion;
+      txLog.status = 'COMMITTED';
+      txLog.lifecycle = 'CONFIRMADA';
+      txLog.finishedAt = new Date().toISOString();
+
+      const tiNow = ensureInfraState();
+      tiNow.transactions.unshift(txLog);
+      if (tiNow.transactions.length > MAX_TX_HISTORY) tiNow.transactions.length = MAX_TX_HISTORY;
+      if (idemKey) {
+        tiNow.idempotencyMap[idemKey] = { txId, result: execResult, at: txLog.finishedAt };
+      }
+
+      if (cfg.persist !== false) {
+        const pRes = safePersistStrict();
+        if (!pRes.ok && cfg.strictPersist) {
+          throw new Error('PERSISTENCE_FAILED: ' + pRes.error);
+        }
+      }
+
+      // 8. Dispatch queued domain events AFTER commit (exit stack first so listeners can trigger new root txs safely)
+      activeTxStack.pop();
+      pendingEvents.forEach(ev => {
+        window.UVP_EVENT_BUS.emit(ev.type, ev.payload, Object.assign({ causeId: txId, correlationId: txCorrId, worldDay: txDay }, ev.opts));
+      });
+      txLog.lifecycle = 'TOTALMENTE_PROCESSADA';
+
+      return { ok: true, status: 'COMMITTED', lifecycle: txLog.lifecycle, txId, correlationId: txCorrId, version: state._uvpTxVersion, result: execResult };
+    } catch (err) {
+      const errMsg = String((err && err.message) || err);
+      // ATOMIC ROLLBACK
+      applySnapshotInPlace(state, beforeSnapshot);
+      const tiAfter = ensureInfraState();
+      tiAfter.snapshots = keptSnapshots;
+      tiAfter.transactions = keptTransactions;
+
+      let compensated = false;
+      if (typeof cfg.compensate === 'function') {
+        try {
+          cfg.compensate(err);
+          compensated = true;
+        } catch (compErr) {
+          recordDiagError('TX_COMPENSATE_FAIL', String((compErr && compErr.message) || compErr), { txId });
+        }
+      }
+
+      txLog.status = 'ROLLED_BACK';
+      txLog.lifecycle = compensated ? 'COMPENSADA' : 'REJEITADA';
+      txLog.error = errMsg;
+      txLog.compensated = compensated;
+      txLog.finishedAt = new Date().toISOString();
+      tiAfter.transactions.unshift(txLog);
+      if (tiAfter.transactions.length > MAX_TX_HISTORY) tiAfter.transactions.length = MAX_TX_HISTORY;
+      recordDiagError('TX_ROLLBACK', name + ' revertida: ' + errMsg, { txId, correlationId: txCorrId, engines });
+
+      return {
+        ok: false,
+        status: 'ROLLED_BACK',
+        lifecycle: txLog.lifecycle,
+        rolledBack: true,
+        compensated,
+        txId,
+        correlationId: txCorrId,
+        version: state._uvpTxVersion,
+        error: errMsg
+      };
+    } finally {
+      if (activeTxStack[activeTxStack.length - 1] === stackFrame) activeTxStack.pop();
+      if (idemKey) activeTxKeys.delete(idemKey);
+      resources.forEach(r => activeTxLockResources.delete(r));
+    }
+  }
+
+  function getTxStats() {
+    const ti = ensureInfraState();
+    const txs = ti ? ti.transactions : [];
+    return {
+      txVersion: (typeof state !== 'undefined' && state) ? state._uvpTxVersion : 0,
+      total: txs.length,
+      committed: txs.filter(t => t.status === 'COMMITTED').length,
+      rolledBack: txs.filter(t => t.status === 'ROLLED_BACK').length,
+      snapshots: ti ? ti.snapshots.length : 0,
+      nestedJoins: nestedJoinCount,
+      legacyBridged: legacyBridgeCount,
+      activeDepth: activeTxStack.length
+    };
+  }
+
+  window.UVP_TRANSACTION_ENGINE = Object.freeze({
+    version: '5.0.0',
+    run: runTransaction,
+    isInTransaction: () => activeTxStack.length > 0,
+    getActiveTxId: () => activeTxStack.length ? activeTxStack[activeTxStack.length - 1].txId : null,
+    recordLegacyBridge: () => { legacyBridgeCount += 1; return legacyBridgeCount; },
+    createSnapshot,
+    restoreSnapshot,
+    getHistory: () => { const ti = ensureInfraState(); return ti ? ti.transactions.slice() : []; },
+    getStats: getTxStats
+  });
+
+  // ---------------------------------------------------------------------------
+  // 3. UVP_CAUSALITY_ENGINE — Grafo Causal, Consistência Temporal & Fluxos Multi-Motor
+  // ---------------------------------------------------------------------------
+  function wouldCreateCycle(graph, childId, parentId) {
+    if (!parentId || !childId) return false;
+    if (childId === parentId) return true;
+    const visited = new Set();
+    let cur = parentId;
+    while (cur) {
+      if (cur === childId) return true;
+      if (visited.has(cur)) return true;
+      visited.add(cur);
+      const node = graph.nodes[cur];
+      cur = node ? node.parentId : null;
+    }
+    return false;
+  }
+
+  function recordCause(input) {
+    const ti = ensureInfraState();
+    if (!ti) return { ok: false, error: 'STATE_UNAVAILABLE' };
+    const g = ti.causalityGraph;
+    const p = input || {};
+    const nodeId = String(p.id || ('CAU-' + (++ti.seqNode)));
+    const parentId = p.parentId ? String(p.parentId) : null;
+    const worldDay = typeof p.worldDay === 'number' ? p.worldDay : currentDay();
+
+    // Prevent cycles
+    if (parentId && wouldCreateCycle(g, nodeId, parentId)) {
+      recordDiagError('CIRCULAR_DEPENDENCY', 'Ciclo causal bloqueado entre ' + nodeId + ' e ' + parentId);
+      return { ok: false, error: 'CIRCULAR_DEPENDENCY' };
+    }
+
+    // Temporal consistency guard: child event cannot happen BEFORE parent event!
+    if (parentId && g.nodes[parentId] && worldDay < g.nodes[parentId].worldDay) {
+      recordDiagError('TEMPORAL_CONTRADICTION', 'Efeito ' + nodeId + ' (Dia ' + worldDay + ') anterior à causa ' + parentId + ' (Dia ' + g.nodes[parentId].worldDay + ')');
+      return { ok: false, error: 'TEMPORAL_CONTRADICTION' };
+    }
+
+    const node = {
+      id: nodeId,
+      causeId: p.causeId || parentId || nodeId,
+      parentId,
+      derivedIds: [],
+      type: String(p.type || 'EVENT'),
+      label: String(p.label || 'Evento registrado'),
+      worldDay,
+      priority: Number(p.priority || 1),
+      entities: Array.isArray(p.entities) ? p.entities.map(String) : [],
+      engines: Array.isArray(p.engines) ? p.engines.map(String) : [],
+      beforeState: p.beforeState || null,
+      changes: p.changes || null,
+      afterState: p.afterState || null,
+      conditions: p.conditions || null,
+      status: String(p.status || 'CONFIRMED'),
+      recordedAt: new Date().toISOString()
+    };
+
+    g.nodes[nodeId] = node;
+    if (!g.order.includes(nodeId)) g.order.unshift(nodeId);
+    if (parentId && g.nodes[parentId] && !g.nodes[parentId].derivedIds.includes(nodeId)) {
+      g.nodes[parentId].derivedIds.push(nodeId);
+    }
+
+    // Bound memory cleanly without dropping root links
+    if (g.order.length > MAX_CAUSAL_NODES) {
+      const oldest = g.order.pop();
+      delete g.nodes[oldest];
+    }
+
+    return { ok: true, node };
+  }
+
+  function getChain(nodeId) {
+    const ti = ensureInfraState();
+    if (!ti || !ti.causalityGraph.nodes[nodeId]) return null;
+    const g = ti.causalityGraph;
+    const ancestors = [];
+    let cur = g.nodes[nodeId].parentId;
+    const guard = new Set([nodeId]);
+    while (cur && g.nodes[cur] && !guard.has(cur)) {
+      guard.add(cur);
+      ancestors.unshift(g.nodes[cur]);
+      cur = g.nodes[cur].parentId;
+    }
+    const collectDescendants = (id, acc, seen) => {
+      const n = g.nodes[id];
+      if (!n || !Array.isArray(n.derivedIds)) return;
+      n.derivedIds.forEach(did => {
+        if (seen.has(did) || !g.nodes[did]) return;
+        seen.add(did);
+        acc.push(g.nodes[did]);
+        collectDescendants(did, acc, seen);
+      });
+    };
+    const descendants = [];
+    collectDescendants(nodeId, descendants, new Set([nodeId]));
+    return { node: g.nodes[nodeId], ancestors, descendants };
+  }
+
+  function verifyIntegrity() {
+    const ti = ensureInfraState();
+    if (!ti) return { ok: false, issues: ['STATE_UNAVAILABLE'] };
+    const g = ti.causalityGraph;
+    const issues = [];
+    Object.keys(g.nodes).forEach(id => {
+      const n = g.nodes[id];
+      if (n.parentId && g.nodes[n.parentId]) {
+        if (n.worldDay < g.nodes[n.parentId].worldDay) {
+          issues.push('TEMPORAL_INVERSION:' + id + '<' + n.parentId);
+        }
+        if (wouldCreateCycle(g, id, n.parentId)) {
+          issues.push('CYCLE:' + id);
+        }
+      }
+    });
+    return {
+      ok: issues.length === 0,
+      nodeCount: Object.keys(g.nodes).length,
+      pendingCount: g.pending.length,
+      failedCount: g.failed.length,
+      issues
+    };
+  }
+
+  // --- Multi-Engine Atomic Causal Operations (Example A, B, C & Naval Attack) ---
+  function executeNpcDeath(input) {
+    const p = input || {};
+    const npcId = String(p.npcId || '').toUpperCase();
+    const killerId = String(p.killerId || 'PLAYER').toUpperCase();
+    const causeText = String(p.causeText || 'Baixa registrada em confronto');
+    const day = typeof p.worldDay === 'number' ? p.worldDay : currentDay();
+
+    return runTransaction({
+      name: 'Morte de NPC (' + npcId + ')',
+      idempotencyKey: p.idempotencyKey || ('death-' + npcId),
+      engines: ['UVP_COMBAT_RESOLVER', 'UVP_NPC_BRAIN', 'UVP_SOCIAL_MEMORY', 'UVP_WORLD_SIM', 'UVP_DIRECTOR_ENGINE', 'UVP_CAUSALITY_ENGINE'],
+      resources: ['actor:' + npcId],
+      worldDay: day,
+      validate: () => {
+        const ti = ensureInfraState();
+        if (!npcId) return { ok: false, error: 'npcId obrigatório' };
+        if (ti.deadActors[npcId]) return { ok: false, error: npcId + ' já está morto' };
+        return { ok: true };
+      },
+      execute: (tx) => {
+        const ti = ensureInfraState();
+        const v6 = window.UVP_ENGINES_V6 ? window.UVP_ENGINES_V6.ensureState() : null;
+        const actor = v6 && v6.npcs ? v6.npcs[npcId] : null;
+        const locId = actor ? actor.locationId : 'LOC-001';
+
+        ti.deadActors[npcId] = { npcId, killerId, locId, day, causeText };
+        if (actor) {
+          actor.status = 'morto';
+          actor.travelDaysLeft = 0;
+          actor.destinationId = null;
+          actor.lastAction = 'Falecido no Dia ' + day + ': ' + causeText;
+        }
+        syncActorDeath(npcId, { killerId, locId, day, causeText, actorName: actor && actor.name });
+        if (window.UVP_SOCIAL_MEMORY) {
+          window.UVP_SOCIAL_MEMORY.logSocialEvent({ kind: 'traicao', actorId: npcId, locationId: locId, witnessed: true, weight: -20, note: 'Morte registrada: ' + causeText });
+        }
+        if (window.UVP_WORLD_SIM) {
+          window.UVP_WORLD_SIM.pushHeadline(day, locId, 'Boletim de Óbito', npcId + ' caiu em ' + locId + ' (' + causeText + ').');
+        }
+        if (window.UVP_DIRECTOR_ENGINE) {
+          window.UVP_DIRECTOR_ENGINE.recordBeat('politica', 16);
+        }
+        const root = recordCause({ type: 'NPC_DEATH', label: 'Morte de ' + npcId, worldDay: day, entities: [npcId, killerId, locId], engines: ['UVP_COMBAT_RESOLVER', 'UVP_NPC_BRAIN'], changes: { status: 'morto' } });
+        recordCause({ parentId: root.node.id, causeId: root.node.id, type: 'SOCIAL_RIPPLE', label: 'Repercussão social da queda de ' + npcId, worldDay: day, entities: [npcId, locId], engines: ['UVP_SOCIAL_MEMORY', 'UVP_WORLD_SIM'] });
+        recordCause({ parentId: root.node.id, causeId: root.node.id, type: 'DIRECTOR_SHIFT', label: 'Diretor ajustou tensão após baixa de ' + npcId, worldDay: day, entities: [npcId], engines: ['UVP_DIRECTOR_ENGINE'] });
+        tx.queueEvent('NPC_DIED', { npcId, killerId, locId, day }, { sourceEngine: 'UVP_CAUSALITY_ENGINE' });
+        return { ok: true, npcId, locId, causeNodeId: root.node.id };
+      }
+    });
+  }
+
+  function executeIslandDestruction(input) {
+    const p = input || {};
+    const locId = String(p.locId || '').toUpperCase();
+    const causeText = String(p.causeText || 'Catástrofe registrada');
+    const day = typeof p.worldDay === 'number' ? p.worldDay : currentDay();
+
+    return runTransaction({
+      name: 'Destruição de Ilha (' + locId + ')',
+      idempotencyKey: p.idempotencyKey || ('destroy-loc-' + locId),
+      engines: ['UVP_WORLD_SIM', 'UVP_NPC_BRAIN', 'UVP_ECON_ENGINE', 'UVP_VOYAGE_ENGINE', 'UVP_DIRECTOR_ENGINE', 'UVP_CAUSALITY_ENGINE'],
+      resources: ['loc:' + locId],
+      worldDay: day,
+      validate: () => {
+        const ti = ensureInfraState();
+        if (!locId) return { ok: false, error: 'locId obrigatório' };
+        if (ti.destroyedLocations[locId]) return { ok: false, error: locId + ' já consta como destruída' };
+        return { ok: true };
+      },
+      execute: (tx) => {
+        const ti = ensureInfraState();
+        const v6 = window.UVP_ENGINES_V6 ? window.UVP_ENGINES_V6.ensureState() : null;
+        ti.destroyedLocations[locId] = { locId, day, causeText };
+        let relocated = 0;
+        if (v6) {
+          if (v6.econ.islands[locId]) {
+            v6.econ.islands[locId].stocks.water = 0;
+            v6.econ.islands[locId].stocks.rations = 0;
+            v6.econ.islands[locId].priceMod = 2.5;
+            v6.econ.islands[locId].closed = true;
+          }
+          Object.values(v6.npcs).forEach(a => {
+            if (a.status === 'morto') return;
+            if (a.locationId === locId || a.destinationId === locId) {
+              a.locationId = 'LOC-002';
+              a.destinationId = null;
+              a.travelDaysLeft = 0;
+              a.status = 'em campo';
+              a.lastAction = 'Evacuado de ' + locId + ' após destruição no Dia ' + day + '.';
+              relocated += 1;
+            }
+          });
+          if (v6.voyage.active && v6.voyage.active.toLocId === locId) {
+            v6.voyage.active.toLocId = 'LOC-002';
+            v6.voyage.active.incidents.push({ day, text: 'Rota desviada: ' + locId + ' destruída.' });
+          }
+        }
+        syncIslandDestruction(locId, { day, causeText });
+        if (window.UVP_WORLD_SIM) {
+          window.UVP_WORLD_SIM.pushHeadline(day, locId, 'Catástrofe', locId + ' devastada (' + causeText + '). Sobreviventes evacuados.');
+        }
+        if (window.UVP_DIRECTOR_ENGINE) window.UVP_DIRECTOR_ENGINE.recordBeat('respiro', 24);
+        const root = recordCause({ type: 'ISLAND_DESTROYED', label: 'Destruição de ' + locId, worldDay: day, entities: [locId], engines: ['UVP_WORLD_SIM', 'UVP_ECON_ENGINE', 'UVP_NPC_BRAIN', 'UVP_VOYAGE_ENGINE'], changes: { relocated, closed: true } });
+        recordCause({ parentId: root.node.id, causeId: root.node.id, type: 'ECON_SHOCK', label: 'Colapso comercial e bloqueio de rota para ' + locId, worldDay: day, entities: [locId], engines: ['UVP_ECON_ENGINE', 'UVP_VOYAGE_ENGINE'] });
+        tx.queueEvent('ISLAND_DESTROYED', { locId, relocated, day }, { sourceEngine: 'UVP_CAUSALITY_ENGINE' });
+        return { ok: true, locId, relocated, causeNodeId: root.node.id };
+      }
+    });
+  }
+
+  function executeSecretDiscovery(input) {
+    const p = input || {};
+    const mysId = String(p.mysId || 'MYS-001').toUpperCase();
+    const clueText = String(p.clueText || 'Evidência documental descoberta');
+    const source = String(p.source || 'Investigação');
+    const day = typeof p.worldDay === 'number' ? p.worldDay : currentDay();
+
+    return runTransaction({
+      name: 'Descoberta de Segredo (' + mysId + ')',
+      idempotencyKey: p.idempotencyKey || null,
+      engines: ['UVP_MYSTERY_ENGINE', 'UVP_DIRECTOR_ENGINE', 'UVP_CAUSALITY_ENGINE'],
+      resources: ['mys:' + mysId],
+      worldDay: day,
+      execute: (tx) => {
+        const res = window.UVP_MYSTERY_ENGINE ? window.UVP_MYSTERY_ENGINE.collectClue(mysId, clueText, source) : { ok: false, msg: 'Mystery Engine ausente' };
+        if (!res.ok) return res;
+        const pubView = window.UVP_MYSTERY_ENGINE.getPublicMysteryView(mysId);
+        if (window.UVP_DIRECTOR_ENGINE) window.UVP_DIRECTOR_ENGINE.recordBeat('exploracao', 6);
+        const root = recordCause({ type: 'SECRET_CLUE', label: 'Pista segura adicionada em ' + mysId, worldDay: day, entities: [mysId], engines: ['UVP_MYSTERY_ENGINE', 'UVP_DIRECTOR_ENGINE'], changes: { cluesCount: res.cluesCount, antiSpoiler: true } });
+        tx.queueEvent('SECRET_CLUE_FOUND', { mysId, cluesCount: res.cluesCount, day }, { sourceEngine: 'UVP_CAUSALITY_ENGINE' });
+        return { ok: true, mysId, publicView: pubView, causeNodeId: root.node.id };
+      }
+    });
+  }
+
+  function executeNavalAttack(input) {
+    const p = input || {};
+    const orgId = String(p.orgId || 'ORG-001').toUpperCase();
+    const locId = String(p.locId || 'LOC-002').toUpperCase();
+    const day = typeof p.worldDay === 'number' ? p.worldDay : currentDay();
+
+    return runTransaction({
+      name: 'Ataque Naval contra ' + orgId,
+      idempotencyKey: p.idempotencyKey || null,
+      engines: ['UVP_COMBAT_RESOLVER', 'UVP_CRAFT_ENGINE', 'UVP_SOCIAL_MEMORY', 'UVP_ECON_ENGINE', 'UVP_WORLD_SIM', 'UVP_DIRECTOR_ENGINE', 'UVP_CAUSALITY_ENGINE'],
+      resources: ['org:' + orgId, 'loc:' + locId],
+      worldDay: day,
+      execute: (tx) => {
+        const cbt = window.UVP_COMBAT_RESOLVER.resolveTurn({
+          attackerId: 'PLAYER',
+          defenderId: p.defenderId || 'NPC-004',
+          techniqueId: p.techniqueId || 'TEC-001',
+          attackerSystem: p.attackerSystem || 'SYS-008',
+          defenderSystem: p.defenderSystem || 'SYS-001',
+          cancelPower: Boolean(p.cancelPower)
+        });
+        window.UVP_CRAFT_ENGINE.applyWear('hull', 6);
+        const soc = window.UVP_SOCIAL_MEMORY.logSocialEvent({ kind: 'traicao', actorId: p.defenderId || 'NPC-004', locationId: locId, witnessed: true, weight: -14, note: 'Hostilidade naval contra ' + orgId });
+        const v6 = window.UVP_ENGINES_V6.ensureState();
+        v6.econ.contrabandHeat = Math.min(100, v6.econ.contrabandHeat + 12);
+        if (v6.econ.islands[locId]) v6.econ.islands[locId].inspectionRiskPct = Math.min(95, v6.econ.islands[locId].inspectionRiskPct + 15);
+        window.UVP_WORLD_SIM.pushHeadline(day, locId, 'Almirantado', 'Ataque contra embarcação ligada a ' + orgId + ' eleva patrulha em ' + locId + '.');
+        const root = recordCause({ type: 'NAVAL_ATTACK', label: 'Ataque naval contra ' + orgId, worldDay: day, entities: [orgId, locId], engines: ['UVP_COMBAT_RESOLVER', 'UVP_CRAFT_ENGINE'], changes: { physicalDamage: cbt.result.physicalDamageApplied } });
+        recordCause({ parentId: root.node.id, causeId: root.node.id, type: 'SOCIAL_AND_ECON', label: 'Rep. local e fiscalização naval alteradas em ' + locId, worldDay: day, entities: [orgId, locId], engines: ['UVP_SOCIAL_MEMORY', 'UVP_ECON_ENGINE', 'UVP_WORLD_SIM'] });
+        tx.queueEvent('NAVAL_ATTACK_RESOLVED', { orgId, locId, physicalDamage: cbt.result.physicalDamageApplied, day }, { sourceEngine: 'UVP_CAUSALITY_ENGINE' });
+        return { ok: true, combat: cbt.result, social: soc.record, causeNodeId: root.node.id };
+      }
+    });
+  }
+
+  window.UVP_CAUSALITY_ENGINE = Object.freeze({
+    version: '5.0.0',
+    recordCause,
+    getNode: (id) => { const ti = ensureInfraState(); return ti ? (ti.causalityGraph.nodes[id] || null) : null; },
+    getChain,
+    getByEntity: (entId) => {
+      const ti = ensureInfraState();
+      if (!ti) return [];
+      const key = String(entId || '').toUpperCase();
+      return Object.values(ti.causalityGraph.nodes).filter(n => n.entities.includes(key));
+    },
+    getPending: () => { const ti = ensureInfraState(); return ti ? ti.causalityGraph.pending.slice() : []; },
+    verifyIntegrity,
+    executeNpcDeath,
+    executeIslandDestruction,
+    executeSecretDiscovery,
+    executeNavalAttack,
+    renderMesaCausalPanel
+  });
+
+  // ---------------------------------------------------------------------------
+  // 4. UVP_WORLD_CODEX — Fonte Única Unificada, Grafo Navegável & Anti-Spoiler
+  // ---------------------------------------------------------------------------
+  let _codexIndexCache = null;
+  let _codexIndexDbRef = null;
+  let _codexIndexBuildCount = 0;
+
+  function buildCodexIndex(forceRebuild) {
+    const exp = window.UVP_EXPANSAO_COLOSSAL;
+    if (!exp || !exp.db) return { entries: [], byId: new Map(), reverse: new Map(), brokenRefs: [] };
+    const db = exp.db;
+    if (!forceRebuild && _codexIndexCache && _codexIndexDbRef === db) {
+      return _codexIndexCache;
+    }
+    const rawGroups = [
+      { kind: 'LOC', list: db.locations },
+      { kind: 'NPC', list: db.npcs },
+      { kind: 'CHAR', list: db.chars },
+      { kind: 'SYS', list: db.powerSystems },
+      { kind: 'SKL', list: db.passives },
+      { kind: 'TEC', list: db.techniques },
+      { kind: 'ITEM', list: db.items },
+      { kind: 'ORG', list: db.organizations },
+      { kind: 'EVT', list: db.events },
+      { kind: 'MYS', list: db.mysteries }
+    ];
+    const entries = [];
+    const byId = new Map();
+    const reverse = new Map();
+
+    rawGroups.forEach(g => {
+      (g.list || []).forEach(raw => {
+        const id = String(raw.id || '').toUpperCase();
+        const textBlob = JSON.stringify(Object.assign({}, raw, { authorTruth: undefined }));
+        const refs = Array.from(new Set((textBlob.match(/\b(LOC|NPC|CHAR|SYS|SKL|TEC|ITEM|ORG|EVT|MYS)-\d{3}\b/g) || []).filter(r => r !== id)));
+        const entry = {
+          id,
+          name: raw.name || raw.title || raw.question || id,
+          kind: g.kind,
+          sea: raw.sea || 'Oceano Único',
+          summary: raw.summary || raw.description || raw.publicKnowledge || raw.effect || raw.consequences || '',
+          links: refs,
+          reverseLinks: []
+        };
+        entries.push(entry);
+        byId.set(id, entry);
+        reverse.set(id, []);
+      });
+    });
+
+    const brokenRefs = [];
+    entries.forEach(e => {
+      e.links.forEach(target => {
+        if (byId.has(target)) {
+          reverse.get(target).push(e.id);
+        } else {
+          brokenRefs.push({ from: e.id, to: target });
+        }
+      });
+    });
+    entries.forEach(e => { e.reverseLinks = reverse.get(e.id) || []; });
+    _codexIndexBuildCount += 1;
+    _codexIndexDbRef = db;
+    _codexIndexCache = { entries, byId, reverse, brokenRefs, buildCount: _codexIndexBuildCount };
+    return _codexIndexCache;
+  }
+
+  function getCodexEntry(id, ctx) {
+    const idx = buildCodexIndex();
+    const key = String(id || '').toUpperCase();
+    const base = idx.byId.get(key);
+    if (!base) return null;
+    const exp = window.UVP_EXPANSAO_COLOSSAL;
+    const isGm = ctx === 'MESA_MESTRE' && exp && exp.ensureExpansaoState && exp.ensureExpansaoState().gmRevealTruth === true;
+    const status = (exp && typeof exp.getEntityStatus === 'function') ? exp.getEntityStatus(key) : 'rumor';
+    const out = Object.assign({}, base, { discoveryStatus: status, hasAuthorTruth: false });
+    if (key.startsWith('MYS-') && isGm && window.UVP_MYSTERY_ENGINE) {
+      const gm = window.UVP_MYSTERY_ENGINE.getGmMysteryView(key, 'MESA_MESTRE');
+      if (gm && !gm.gmLocked) {
+        out.authorTruth = gm.authorTruth;
+        out.hasAuthorTruth = true;
+      }
+    }
+    return out;
+  }
+
+  function searchCodex(opts) {
+    const p = opts || {};
+    const q = String(p.q || '').trim().toLowerCase();
+    const kind = p.kind ? String(p.kind).toUpperCase() : '';
+    const sea = p.sea ? String(p.sea).toLowerCase() : '';
+    const idx = buildCodexIndex();
+    return idx.entries.filter(e => {
+      if (kind && e.kind !== kind) return false;
+      if (sea && !String(e.sea || '').toLowerCase().includes(sea)) return false;
+      if (q && !(e.id.toLowerCase().includes(q) || String(e.name).toLowerCase().includes(q) || String(e.summary).toLowerCase().includes(q))) return false;
+      return true;
+    });
+  }
+
+  function getCodexAudit() {
+    const idx = buildCodexIndex();
+    const uniqueCount = idx.byId.size;
+    const dupes = idx.entries.length - uniqueCount;
+    const spoilerLeaks = idx.entries.filter(e => 'authorTruth' in e).map(e => e.id);
+    return {
+      ok: dupes === 0 && spoilerLeaks.length === 0 && idx.entries.length === 116,
+      totalEntries: idx.entries.length,
+      uniqueIds: uniqueCount,
+      duplicates: dupes,
+      brokenRefsCount: idx.brokenRefs.length,
+      brokenRefs: idx.brokenRefs,
+      spoilerLeaks,
+      linkedCatalogs: {
+        islands: typeof ALL_ISLANDS !== 'undefined' && Array.isArray(ALL_ISLANDS) ? ALL_ISLANDS.length : 0,
+        items5000: typeof ITEMS_5000 !== 'undefined' && Array.isArray(ITEMS_5000) ? ITEMS_5000.length : 0,
+        eras: typeof WORLD_ERAS_TIMELINE !== 'undefined' && Array.isArray(WORLD_ERAS_TIMELINE) ? WORLD_ERAS_TIMELINE.length : 0
+      }
+    };
+  }
+
+  function getSystemHealthReport() {
+    const names = [
+      'UVP_EVENT_BUS', 'UVP_TRANSACTION_ENGINE', 'UVP_CAUSALITY_ENGINE', 'UVP_WORLD_CODEX',
+      'UVP_WORLD_SIM', 'UVP_COMBAT_RESOLVER', 'UVP_MYSTERY_ENGINE', 'UVP_NPC_BRAIN',
+      'UVP_SOCIAL_MEMORY', 'UVP_ECON_ENGINE', 'UVP_CRAFT_ENGINE', 'UVP_VOYAGE_ENGINE', 'UVP_DIRECTOR_ENGINE'
+    ];
+    const hasV6 = Boolean(window.UVP_ENGINES_V6 && typeof state !== 'undefined' && state && state.enginesV6);
+    const engines = names.map(name => {
+      const obj = window[name];
+      const loaded = Boolean(obj);
+      const initialized = loaded && Boolean(ensureInfraState()) && (!name.startsWith('UVP_WORLD_SIM') || hasV6);
+      const functional = loaded && Object.keys(obj).length >= 3;
+      return {
+        name,
+        loaded,
+        initialized,
+        functional,
+        integrated: initialized && functional,
+        status: loaded && initialized && functional ? 'INTEGRADO' : loaded ? 'CARREGADO' : 'AUSENTE'
+      };
+    });
+    const extNames = ['UVP_LOCATION_PRESENCE_ENGINE', 'UVP_BACKGROUND_ENGINE', 'UVP_PROCEDURAL_ENGINE', 'UVP_VECTOR_MEMORY'];
+    const extendedEngines = extNames
+      .filter(name => Boolean(window[name]))
+      .map(name => ({
+        name,
+        loaded: true,
+        initialized: true,
+        functional: Object.keys(window[name]).length >= 3,
+        integrated: Object.keys(window[name]).length >= 3,
+        status: Object.keys(window[name]).length >= 3 ? 'INTEGRADO' : 'CARREGADO'
+      }));
+    return {
+      ok: engines.every(e => e.integrated),
+      txStats: getTxStats(),
+      busStats: getBusStats(),
+      causality: verifyIntegrity(),
+      codex: getCodexAudit(),
+      worldSync: getWorldSyncReport(),
+      engines,
+      extendedEngines
+    };
+  }
+
+  window.UVP_WORLD_CODEX = Object.freeze({
+    version: '5.0.0',
+    getEntry: getCodexEntry,
+    getRelated: (id) => {
+      const e = getCodexEntry(id);
+      if (!e) return { forward: [], reverse: [] };
+      return { forward: e.links.slice(), reverse: e.reverseLinks.slice() };
+    },
+    search: searchCodex,
+    auditReferences: getCodexAudit,
+    getSystemHealthReport,
+    getCacheStats: () => ({
+      cached: Boolean(_codexIndexCache),
+      buildCount: _codexIndexBuildCount,
+      entries: _codexIndexCache ? _codexIndexCache.entries.length : 0
+    }),
+    invalidateCache: () => {
+      _codexIndexCache = null;
+      _codexIndexDbRef = null;
+      return true;
+    }
+  });
+
+  // ---------------------------------------------------------------------------
+  // 4B. UVP_WORLD_SYNC — Ponte Única de Verdade do Mundo & Event Bus Vivo
+  // ---------------------------------------------------------------------------
+  let syncGuardDepth = 0;
+  let busWired = false;
+  let syncOpsCount = 0;
+
+  function withSyncGuard(fn) {
+    if (syncGuardDepth >= 3) return false;
+    syncGuardDepth += 1;
+    try {
+      syncOpsCount += 1;
+      return fn();
+    } finally {
+      syncGuardDepth -= 1;
+    }
+  }
+
+  function getV6Safe() {
+    if (typeof state === 'undefined' || !state) return null;
+    if (state.enginesV6) return state.enginesV6;
+    if (window.UVP_ENGINES_V6 && typeof window.UVP_ENGINES_V6.ensureState === 'function') {
+      return window.UVP_ENGINES_V6.ensureState();
+    }
+    return null;
+  }
+
+  function getSys5Safe() {
+    if (typeof state === 'undefined' || !state) return null;
+    if (state.sys5Engines) return state.sys5Engines;
+    if (window.UVP_SYSTEMIC_ENGINES && typeof window.UVP_SYSTEMIC_ENGINES.ensureState === 'function') {
+      return window.UVP_SYSTEMIC_ENGINES.ensureState();
+    }
+    return null;
+  }
+
+  function getColossalLocations() {
+    const db = window.UVP_EXPANSAO_COLOSSAL && window.UVP_EXPANSAO_COLOSSAL.db;
+    return (db && Array.isArray(db.locations)) ? db.locations : [];
+  }
+
+  function resolveLocMeta(locOrIsland) {
+    if (!locOrIsland) return null;
+    const locs = getColossalLocations();
+    const raw = typeof locOrIsland === 'string'
+      ? locOrIsland.trim()
+      : String(locOrIsland.locId || locOrIsland.id || locOrIsland.code || locOrIsland.name || '').trim();
+    if (!raw) return null;
+    const upper = raw.toUpperCase();
+    const lower = raw.toLowerCase();
+    const byId = locs.find(l => String(l.id || '').toUpperCase() === upper);
+    if (byId) return byId;
+    const byName = locs.find(l => {
+      const nm = String(l.name || '').toLowerCase();
+      return nm === lower || (lower.length >= 4 && (nm.includes(lower) || lower.includes(nm)));
+    });
+    return byName || null;
+  }
+
+  function isLocationDestroyed(locOrIsland) {
+    const ti = ensureInfraState();
+    if (!ti || !ti.destroyedLocations) return false;
+    const raw = typeof locOrIsland === 'string'
+      ? locOrIsland.trim()
+      : String((locOrIsland && (locOrIsland.locId || locOrIsland.id || locOrIsland.code || locOrIsland.name)) || '').trim();
+    if (!raw) return false;
+    const upper = raw.toUpperCase();
+    if (ti.destroyedLocations[upper]) return true;
+    const mapped = resolveLocMeta(locOrIsland);
+    if (mapped && ti.destroyedLocations[String(mapped.id || '').toUpperCase()]) return true;
+    return false;
+  }
+
+  function isActorDead(actorIdOrName) {
+    const ti = ensureInfraState();
+    const raw = String(actorIdOrName || '').trim();
+    if (!raw || raw.toUpperCase() === 'PLAYER') return false;
+    const key = raw.toUpperCase();
+    if (ti && ti.deadActors && ti.deadActors[key]) return true;
+    const v6 = getV6Safe();
+    if (v6 && v6.npcs && v6.npcs[key] && String(v6.npcs[key].status || '').toLowerCase() === 'morto') return true;
+    if (typeof state !== 'undefined' && state && Array.isArray(state.npcs)) {
+      const hit = state.npcs.find(n => n && (String(n.id || '').toUpperCase() === key || String(n.name || '').trim().toLowerCase() === raw.toLowerCase()));
+      if (hit && (hit.alive === false || /morto|falecid|abatid/i.test(String(hit.status || '')))) return true;
+    }
+    return false;
+  }
+
+  function syncActorDeath(npcId, info) {
+    return withSyncGuard(() => {
+      if (typeof state === 'undefined' || !state) return false;
+      const key = String(npcId || '').toUpperCase();
+      if (!key) return false;
+      const ti = ensureInfraState();
+      const v6 = getV6Safe();
+      const detail = info || (ti && ti.deadActors && ti.deadActors[key]) || {};
+      const actorName = String(detail.actorName || (v6 && v6.npcs && v6.npcs[key] && v6.npcs[key].name) || '').trim();
+
+      // 1. V6 NPC Brain & Combat Vitals
+      if (v6 && v6.npcs && v6.npcs[key]) {
+        v6.npcs[key].status = 'morto';
+        v6.npcs[key].travelDaysLeft = 0;
+        v6.npcs[key].destinationId = null;
+      }
+      if (v6 && v6.combat) {
+        if (!v6.combat.actorVitals || typeof v6.combat.actorVitals !== 'object') v6.combat.actorVitals = {};
+        const prev = v6.combat.actorVitals[key] || { maxHp: 100 };
+        v6.combat.actorVitals[key] = {
+          hp: 0,
+          maxHp: prev.maxHp || 100,
+          status: 'morto',
+          diedDay: detail.day || currentDay()
+        };
+      }
+
+      // 2. Legacy state.npcs
+      if (Array.isArray(state.npcs)) {
+        state.npcs.forEach(n => {
+          if (!n) return;
+          const matchId = String(n.id || '').toUpperCase() === key;
+          const matchName = actorName && String(n.name || '').trim().toLowerCase() === actorName.toLowerCase();
+          if (matchId || matchName) {
+            n.status = 'Morto';
+            n.alive = false;
+            n.note = (n.note ? n.note + ' | ' : '') + 'Falecido no Dia ' + (detail.day || currentDay()) + '.';
+          }
+        });
+      }
+
+      // 3. Remove dead NPCs from recruitCandidates so dead characters cannot be recruited
+      if (Array.isArray(state.recruitCandidates) && state.recruitCandidates.length) {
+        state.recruitCandidates = state.recruitCandidates.filter(rc => {
+          if (!rc) return false;
+          const matchId = String(rc.id || '').toUpperCase() === key;
+          const matchName = actorName && String(rc.name || '').trim().toLowerCase() === actorName.toLowerCase();
+          return !(matchId || matchName);
+        });
+      }
+
+      // 4. Mark dead in crew if applicable
+      if (Array.isArray(state.crew)) {
+        state.crew.forEach(m => {
+          if (!m) return;
+          const matchId = String(m.id || '').toUpperCase() === key;
+          const matchName = actorName && String(m.name || '').trim().toLowerCase() === actorName.toLowerCase();
+          if (matchId || matchName) {
+            m.status = 'Morto';
+            m.alive = false;
+          }
+        });
+      }
+
+      // 5. Systemic diplomacy tension ripple
+      const sys5 = getSys5Safe();
+      if (sys5 && sys5.diplomacy) {
+        sys5.diplomacy.lastEnvoyNote = 'Repercussão da morte de ' + (actorName || key) + ' no Dia ' + (detail.day || currentDay());
+      }
+      return true;
+    });
+  }
+
+  function syncIslandDestruction(locId, info) {
+    return withSyncGuard(() => {
+      if (typeof state === 'undefined' || !state) return false;
+      const key = String(locId || '').toUpperCase();
+      if (!key) return false;
+      const locMeta = resolveLocMeta(key);
+      const locName = locMeta ? locMeta.name : key;
+
+      if (Array.isArray(state.visitedIslands)) {
+        state.visitedIslands.forEach(vi => {
+          if (!vi) return;
+          const match = String(vi.code || '').toUpperCase() === key || String(vi.name || '').toLowerCase() === String(locName).toLowerCase();
+          if (match) {
+            vi.destroyed = true;
+            vi.stance = 'destruída';
+            vi.note = 'Destruída no Dia ' + ((info && info.day) || currentDay()) + '.';
+          }
+        });
+      }
+
+      // If player was anchored on destroyed island, evacuate to LOC-002 (Cais de Ferro / porto seguro)
+      const v6 = getV6Safe();
+      const curLoc = v6 && v6.voyage ? String(v6.voyage.currentLocId || '').toUpperCase() : '';
+      const curName = state.currentIsland ? String(state.currentIsland.name || '').toLowerCase() : '';
+      if (curLoc === key || (locName && curName === String(locName).toLowerCase())) {
+        if (v6 && v6.voyage) v6.voyage.currentLocId = 'LOC-002';
+        syncLocationFromV6('LOC-002');
+      }
+
+      const sys5 = getSys5Safe();
+      if (sys5 && sys5.portEcology) {
+        sys5.portEcology.priceIndex = Number(Math.min(3.0, (sys5.portEcology.priceIndex || 1) + 0.15).toFixed(2));
+        sys5.portEcology.contrabandHeat = Math.min(100, (sys5.portEcology.contrabandHeat || 0) + 8);
+      }
+      return true;
+    });
+  }
+
+  function syncLocationFromV6(locId) {
+    return withSyncGuard(() => {
+      if (typeof state === 'undefined' || !state) return false;
+      const key = String(locId || '').toUpperCase();
+      if (!key || isLocationDestroyed(key)) return false;
+      const locMeta = resolveLocMeta(key);
+      if (!locMeta) return false;
+
+      const sea = locMeta.sea || (state.meta && state.meta.startingSea) || 'East Blue';
+      const catalogHit = (typeof ALL_ISLANDS !== 'undefined' && Array.isArray(ALL_ISLANDS))
+        ? ALL_ISLANDS.find(i => i && (String(i.code || '').toUpperCase() === key || String(i.name || '').toLowerCase() === String(locMeta.name || '').toLowerCase()))
+        : null;
+
+      const islandObj = catalogHit
+        ? Object.assign({}, catalogHit, { locId: key })
+        : {
+            code: key,
+            locId: key,
+            name: locMeta.name,
+            sea: sea,
+            culture: locMeta.culture || 'One Piece (Clássica)',
+            danger: Number(locMeta.danger || 3),
+            stance: locMeta.stance || 'neutra'
+          };
+
+      state.currentIsland = islandObj;
+      if (state.meta) {
+        state.meta.location = islandObj.name;
+        state.meta.startingSea = islandObj.sea;
+      }
+      if (Array.isArray(state.visitedIslands) && !state.visitedIslands.some(v => v && String(v.name || '').toLowerCase() === String(islandObj.name).toLowerCase())) {
+        state.visitedIslands.unshift({
+          code: islandObj.code,
+          name: islandObj.name,
+          sea: islandObj.sea,
+          culture: islandObj.culture,
+          danger: islandObj.danger,
+          stance: islandObj.stance,
+          note: 'Chegada registrada no Dia ' + currentDay() + '.'
+        });
+      }
+      const sys5 = getSys5Safe();
+      if (sys5 && sys5.portEcology && typeof getSeaEconomyMultiplier === 'function') {
+        sys5.portEcology.priceIndex = Number(getSeaEconomyMultiplier(islandObj.sea).toFixed(2));
+      }
+      return true;
+    });
+  }
+
+  function syncLocationFromLegacy(islandObj) {
+    return withSyncGuard(() => {
+      if (typeof state === 'undefined' || !state || !islandObj) return false;
+      const v6 = getV6Safe();
+      if (!v6 || !v6.voyage) return false;
+      const mapped = resolveLocMeta(islandObj);
+      if (mapped && mapped.id && !isLocationDestroyed(mapped.id)) {
+        v6.voyage.currentLocId = mapped.id;
+      }
+      v6.voyage.lastLegacyIsland = {
+        code: islandObj.code || null,
+        name: islandObj.name || null,
+        sea: islandObj.sea || null
+      };
+      return true;
+    });
+  }
+
+  function syncInjuries() {
+    return withSyncGuard(() => {
+      if (typeof state === 'undefined' || !state) return false;
+      const v6 = getV6Safe();
+      if (!Array.isArray(state.injuries)) state.injuries = [];
+      if (!v6 || !v6.combat) return false;
+      if (!Array.isArray(v6.combat.permanentInjuries)) v6.combat.permanentInjuries = [];
+
+      // Legacy -> V6
+      state.injuries.forEach(inj => {
+        const txt = typeof inj === 'string' ? inj : String((inj && (inj.name || inj.title || inj.desc)) || '').trim();
+        if (txt && !v6.combat.permanentInjuries.includes(txt)) {
+          v6.combat.permanentInjuries.push(txt);
+        }
+      });
+
+      // V6 -> Legacy
+      v6.combat.permanentInjuries.forEach(txt => {
+        const clean = String(txt || '').trim();
+        if (!clean) return;
+        const exists = state.injuries.some(inj => {
+          const t = typeof inj === 'string' ? inj : String((inj && (inj.name || inj.title || inj.desc)) || '');
+          return t.trim().toLowerCase() === clean.toLowerCase();
+        });
+        if (!exists) {
+          state.injuries.push({
+            id: 'inj-v6-' + (state.injuries.length + 1),
+            name: clean,
+            severity: 'Permanente',
+            permanent: true,
+            day: currentDay(),
+            source: 'UVP_COMBAT_RESOLVER'
+          });
+        }
+      });
+      return true;
+    });
+  }
+
+  function syncShipHull(source) {
+    return withSyncGuard(() => {
+      if (typeof state === 'undefined' || !state) return false;
+      const v6 = getV6Safe();
+      const sys5 = getSys5Safe();
+      let targetHull = (state.meta && typeof state.meta.hull === 'number') ? state.meta.hull : 100;
+      if (source === 'craft' && v6 && v6.craft && v6.craft.wear && typeof v6.craft.wear.hull === 'number') {
+        targetHull = v6.craft.wear.hull;
+      } else if (source === 'parts' && state.shipParts && typeof state.shipParts.casco === 'number') {
+        targetHull = state.shipParts.casco;
+      }
+      targetHull = Math.max(0, Math.min(100, Math.round(targetHull)));
+
+      if (state.meta) state.meta.hull = targetHull;
+      if (state.shipParts) state.shipParts.casco = targetHull;
+      if (state.shipSystems && state.shipSystems.casco) state.shipSystems.casco.val = targetHull;
+      if (v6 && v6.craft && v6.craft.wear) v6.craft.wear.hull = targetHull;
+      if (sys5 && sys5.naval) {
+        const velaVal = (state.shipSystems && state.shipSystems.vela && typeof state.shipSystems.vela.val === 'number')
+          ? state.shipSystems.vela.val
+          : (v6 && v6.craft && v6.craft.wear ? v6.craft.wear.rigging : 90);
+        sys5.naval.readiness = Math.max(10, Math.min(100, Math.round((targetHull + velaVal) / 2)));
+      }
+      return targetHull;
+    });
+  }
+
+  function syncFatigue(source) {
+    return withSyncGuard(() => {
+      if (typeof state === 'undefined' || !state) return false;
+      const v6 = getV6Safe();
+      const sys5 = getSys5Safe();
+      if (!v6) return false;
+      const combatFat = (v6.combat && typeof v6.combat.playerFatigue === 'number') ? v6.combat.playerFatigue : 0;
+      const voyageFat = (v6.voyage && typeof v6.voyage.crewFatigue === 'number') ? v6.voyage.crewFatigue : 10;
+      const merged = source === 'combat'
+        ? Math.max(voyageFat, Math.round(combatFat * 0.6))
+        : source === 'voyage'
+          ? voyageFat
+          : Math.round((combatFat + voyageFat) / 2);
+
+      if (state.crewMorale) {
+        state.crewMorale.fatigue = Math.max(0, Math.min(100, merged));
+      }
+      if (sys5 && sys5.crewAgency) {
+        sys5.crewAgency.cohesion = Math.max(20, Math.min(100, 95 - Math.round(merged / 3)));
+        sys5.crewAgency.watchEfficiency = Math.max(30, Math.min(100, 100 - Math.round(merged / 2)));
+      }
+      return merged;
+    });
+  }
+
+  function syncInventory(source) {
+    return withSyncGuard(() => {
+      if (typeof state === 'undefined' || !state) return false;
+      const v6 = getV6Safe();
+      if (!Array.isArray(state.shipInventory)) state.shipInventory = [];
+      if (!v6 || !v6.craft || !v6.craft.inventory) return false;
+      const craftInv = v6.craft.inventory;
+
+      if (source === 'craft' || !source) {
+        Object.keys(craftInv).forEach(code => {
+          const qty = Number(craftInv[code] || 0);
+          const idx = state.shipInventory.findIndex(it => it && String(it.id || '').toUpperCase() === code.toUpperCase());
+          if (qty > 0) {
+            const ent = window.UVP_ENGINES_V6 && window.UVP_ENGINES_V6.getEntityReadOnly ? window.UVP_ENGINES_V6.getEntityReadOnly(code) : null;
+            const label = ent ? ent.name : code;
+            if (idx >= 0) {
+              state.shipInventory[idx].qty = qty;
+            } else {
+              state.shipInventory.push({ id: code, item: label, qty, note: 'Sincronizado com Forja/Oficina V6' });
+            }
+          } else if (idx >= 0 && state.shipInventory[idx].note && state.shipInventory[idx].note.indexOf('Sincronizado') >= 0) {
+            state.shipInventory.splice(idx, 1);
+          }
+        });
+      }
+
+      if (source === 'ship') {
+        state.shipInventory.forEach(it => {
+          if (!it || !it.id) return;
+          const key = String(it.id).toUpperCase();
+          if (key in craftInv) {
+            craftInv[key] = Math.max(0, Number(it.qty || 0));
+          }
+        });
+      }
+      return true;
+    });
+  }
+
+  function addItemUnified(spec) {
+    if (typeof state === 'undefined' || !state || !spec) return { ok: false, msg: 'Item inválido' };
+    const id = String(spec.id || ('item-' + Date.now())).trim();
+    const label = String(spec.item || spec.name || id).trim();
+    const qty = Math.max(1, Number(spec.qty || 1));
+    const note = String(spec.note || 'Adquirido em campanha');
+    if (!Array.isArray(state.shipInventory)) state.shipInventory = [];
+    const existing = state.shipInventory.find(it => it && (String(it.id || '').toUpperCase() === id.toUpperCase() || String(it.item || '').toLowerCase() === label.toLowerCase()));
+    if (existing) {
+      existing.qty = Number(existing.qty || 0) + qty;
+    } else {
+      state.shipInventory.push({ id, item: label, qty, note });
+    }
+    const v6 = getV6Safe();
+    if (v6 && v6.craft && v6.craft.inventory) {
+      const upper = id.toUpperCase();
+      if (upper in v6.craft.inventory || upper.startsWith('ITEM-') || upper.startsWith('RESINA-')) {
+        v6.craft.inventory[upper] = Number(v6.craft.inventory[upper] || 0) + qty;
+      }
+    }
+    return { ok: true, id, item: label, qty };
+  }
+
+  function consumeItemUnified(idOrName, qtyToConsume) {
+    if (typeof state === 'undefined' || !state) return { ok: false, msg: 'Estado indisponível' };
+    const need = Math.max(1, Number(qtyToConsume || 1));
+    const raw = String(idOrName || '').trim();
+    const upper = raw.toUpperCase();
+    const lower = raw.toLowerCase();
+    const v6 = getV6Safe();
+    const craftInv = v6 && v6.craft && v6.craft.inventory ? v6.craft.inventory : null;
+    const shipInv = Array.isArray(state.shipInventory) ? state.shipInventory : [];
+
+    const shipIdx = shipInv.findIndex(it => it && (String(it.id || '').toUpperCase() === upper || String(it.item || '').toLowerCase() === lower));
+    const haveShip = shipIdx >= 0 ? Number(shipInv[shipIdx].qty || 0) : 0;
+    const haveCraft = craftInv && typeof craftInv[upper] === 'number' ? Number(craftInv[upper]) : 0;
+    const available = Math.max(haveShip, haveCraft);
+    if (available < need) {
+      return { ok: false, msg: 'Quantidade insuficiente de ' + raw + ' (disponível: ' + available + ', necessário: ' + need + ').' };
+    }
+    if (shipIdx >= 0) {
+      shipInv[shipIdx].qty = Math.max(0, Number(shipInv[shipIdx].qty || 0) - need);
+      if (shipInv[shipIdx].qty === 0) shipInv.splice(shipIdx, 1);
+    }
+    if (craftInv && typeof craftInv[upper] === 'number') {
+      craftInv[upper] = Math.max(0, craftInv[upper] - need);
+    }
+    return { ok: true, id: raw, remaining: Math.max(0, available - need) };
+  }
+
+  function syncReputation(source) {
+    return withSyncGuard(() => {
+      if (typeof state === 'undefined' || !state) return false;
+      const v6 = getV6Safe();
+      const sys5 = getSys5Safe();
+      if (!v6 || !v6.social) return false;
+      const sea = (state.meta && state.meta.startingSea) || 'East Blue';
+      const v6Score = Number((v6.social.globalReputation && v6.social.globalReputation[sea]) || 0);
+      if (Array.isArray(state.regionReputations)) {
+        const reg = state.regionReputations.find(r => r && r.region === sea);
+        if (reg) {
+          if (source === 'social') {
+            reg.score = v6Score;
+            reg.stance = v6Score >= 20 ? 'Temido/Respeitado' : v6Score >= 5 ? 'Notado' : v6Score <= -10 ? 'Hostil' : 'Desconhecido';
+          } else if (source === 'legacy') {
+            v6.social.globalReputation[sea] = Number(reg.score || 0);
+          }
+        }
+      }
+      if (sys5 && sys5.diplomacy) {
+        sys5.diplomacy.regionalInfluence = Number((v6.social.globalReputation && v6.social.globalReputation[sea]) || 0);
+      }
+      return true;
+    });
+  }
+
+  function recoverLivingActorsOnNewDay(daysPassed) {
+    return withSyncGuard(() => {
+      const v6 = getV6Safe();
+      if (!v6 || !v6.combat || !v6.combat.actorVitals) return 0;
+      const ti = ensureInfraState();
+      const deadMap = (ti && ti.deadActors) || {};
+      const heal = Math.max(10, Number(daysPassed || 1) * 25);
+      let healedCount = 0;
+      Object.keys(v6.combat.actorVitals).forEach(aid => {
+        if (deadMap[aid]) return;
+        const vit = v6.combat.actorVitals[aid];
+        if (!vit || vit.status === 'morto') return;
+        if (vit.hp < vit.maxHp) {
+          vit.hp = Math.min(vit.maxHp, vit.hp + heal);
+          if (vit.hp > 0 && vit.status === 'derrotado') vit.status = 'ativo';
+          healedCount += 1;
+        }
+      });
+      return healedCount;
+    });
+  }
+
+  function reconcileAll() {
+    if (typeof state === 'undefined' || !state) return { ok: false };
+    const ti = ensureInfraState();
+    if (ti && ti.deadActors) {
+      Object.keys(ti.deadActors).forEach(aid => syncActorDeath(aid, ti.deadActors[aid]));
+    }
+    syncInjuries();
+    syncShipHull('meta');
+    syncFatigue('voyage');
+    syncReputation('social');
+    return { ok: true, syncOpsCount };
+  }
+
+  function wireEngineBusSubscriptions() {
+    if (busWired) return false;
+    busWired = true;
+
+    on('NPC_DIED', (evt) => {
+      const p = (evt && evt.payload) || {};
+      if (p.npcId) syncActorDeath(p.npcId, p);
+    }, { engine: 'UVP_WORLD_SYNC', priority: 100 });
+
+    on('ISLAND_DESTROYED', (evt) => {
+      const p = (evt && evt.payload) || {};
+      if (p.locId) syncIslandDestruction(p.locId, p);
+    }, { engine: 'UVP_WORLD_SYNC', priority: 100 });
+
+    on('VOYAGE_ARRIVED', (evt) => {
+      const p = (evt && evt.payload) || {};
+      if (p.toLocId) syncLocationFromV6(p.toLocId);
+      syncFatigue('voyage');
+    }, { engine: 'UVP_WORLD_SYNC', priority: 90 });
+
+    on('VOYAGE_DAY_PASSED', () => {
+      syncFatigue('voyage');
+      syncShipHull('craft');
+    }, { engine: 'UVP_WORLD_SYNC', priority: 80 });
+
+    on('COMBAT_TURN_RESOLVED', () => {
+      syncInjuries();
+      syncFatigue('combat');
+    }, { engine: 'UVP_WORLD_SYNC', priority: 90 });
+
+    on('CRAFT_REPAIRED', (evt) => {
+      const p = (evt && evt.payload) || {};
+      if (!p.part || p.part === 'hull') syncShipHull('craft');
+    }, { engine: 'UVP_WORLD_SYNC', priority: 90 });
+
+    on('NAVAL_ACTION_EXECUTED', () => {
+      syncShipHull('meta');
+    }, { engine: 'UVP_WORLD_SYNC', priority: 85 });
+
+    on('MATERIAL_COLLECTED', () => {
+      syncInventory('craft');
+    }, { engine: 'UVP_WORLD_SYNC', priority: 80 });
+
+    on('CRAFT_RECIPE_DONE', () => {
+      syncInventory('craft');
+    }, { engine: 'UVP_WORLD_SYNC', priority: 80 });
+
+    on('SOCIAL_EVENT_LOGGED', () => {
+      syncReputation('social');
+    }, { engine: 'UVP_WORLD_SYNC', priority: 80 });
+
+    on('WORLD_DAYS_ADVANCED', (evt) => {
+      const p = (evt && evt.payload) || {};
+      if (typeof state !== 'undefined' && state && typeof p.day === 'number') {
+        state.worldDay = p.day;
+      }
+      recoverLivingActorsOnNewDay(p.days || 1);
+      if (window.UVP_SYSTEMIC_ENGINES && typeof window.UVP_SYSTEMIC_ENGINES.stepOnWorldPulse === 'function') {
+        window.UVP_SYSTEMIC_ENGINES.stepOnWorldPulse('BUS:WORLD_DAYS_ADVANCED');
+      }
+      syncInjuries();
+    }, { engine: 'UVP_WORLD_SYNC', priority: 85 });
+
+    on('SCENE_ADVANCED', () => {
+      syncInjuries();
+      syncShipHull('meta');
+      syncReputation('legacy');
+    }, { engine: 'UVP_WORLD_SYNC', priority: 75 });
+
+    on('LEGACY_CAUSAL_EVENT_BRIDGED', (evt) => {
+      const p = (evt && evt.payload) || {};
+      if (window.UVP_SOCIAL_MEMORY && typeof window.UVP_SOCIAL_MEMORY.logSocialEvent === 'function' && p.title) {
+        const v6 = getV6Safe();
+        const locId = (v6 && v6.voyage && v6.voyage.currentLocId) || 'LOC-001';
+        window.UVP_SOCIAL_MEMORY.logSocialEvent({
+          kind: 'evento',
+          actorId: 'WORLD',
+          locationId: locId,
+          witnessed: true,
+          weight: 2,
+          note: String(p.title).slice(0, 90)
+        });
+      }
+    }, { engine: 'UVP_WORLD_SYNC', priority: 70 });
+
+    return true;
+  }
+
+  function getWorldSyncReport() {
+    const bus = getBusStats();
+    return {
+      version: '5.1.0',
+      busWired,
+      subscribedEventTypes: bus.registeredTypes.length,
+      syncOpsCount
+    };
+  }
+
+  wireEngineBusSubscriptions();
+
+  window.UVP_WORLD_SYNC = Object.freeze({
+    version: '5.1.0',
+    resolveLocMeta,
+    isLocationDestroyed,
+    isActorDead,
+    syncActorDeath,
+    syncIslandDestruction,
+    syncLocationFromV6,
+    syncLocationFromLegacy,
+    syncInjuries,
+    syncShipHull,
+    syncFatigue,
+    syncInventory,
+    addItemUnified,
+    consumeItemUnified,
+    syncReputation,
+    recoverLivingActorsOnNewDay,
+    reconcileAll,
+    getReport: getWorldSyncReport
+  });
+
+  // ---------------------------------------------------------------------------
+  // 4C. UVP_LOCATION_PRESENCE_ENGINE — Fonte Única da Verdade de Presença Viva
+  // ---------------------------------------------------------------------------
+  function ensurePresenceState(st) {
+    const s = st || (typeof state !== 'undefined' ? state : null);
+    if (!s) return null;
+    if (!s.locationPresence || typeof s.locationPresence !== 'object') {
+      s.locationPresence = { byLocation: {}, seaEncounters: [], lastUpdatedDay: Number(s.worldDay || 1) };
+    }
+    if (!s.locationPresence.byLocation || typeof s.locationPresence.byLocation !== 'object') {
+      s.locationPresence.byLocation = {};
+    }
+    if (!Array.isArray(s.locationPresence.seaEncounters)) {
+      s.locationPresence.seaEncounters = [];
+    }
+    return s.locationPresence;
+  }
+
+  function normLocStr(v) {
+    return String(v || '').trim().toLowerCase();
+  }
+
+  function isGenericLocationLabel(v) {
+    const k = normLocStr(v);
+    return !k || k === 'geral' || k === 'todos' || k === 'desconhecido' || k === 'global' || k === 'mar aberto' || k === 'nenhuma' || k === 'none' || k === 'n/a';
+  }
+
+  function isRumorOrAbsentNpc(npc) {
+    if (!npc || typeof npc !== 'object') return true;
+    const status = normLocStr(npc.status);
+    const name = normLocStr(npc.name);
+    if (npc.alive === false) return true;
+    if (isActorDead(npc.id) || (npc.name && isActorDead(npc.name))) return true;
+    if (/morto|falecid|abatid|em viagem|viajando|ausente|desaparecid/.test(status)) return true;
+    if (status === 'rumor' || /\(rumor\)/i.test(name)) return true;
+    if (Number(npc.travelDaysLeft || 0) > 0) return true;
+    return false;
+  }
+
+  function resolveCurrentLocationContext(st, overrideIsland) {
+    const s = st || (typeof state !== 'undefined' ? state : null);
+    const v6 = s && s.enginesV6 ? s.enginesV6 : getV6Safe();
+    const voyage = v6 && v6.voyage ? v6.voyage : null;
+    const activeVoyage = Boolean(voyage && voyage.active && typeof voyage.active === 'object');
+    const mode = (s && s.meta && s.meta.mode) ? String(s.meta.mode) : 'docked';
+    const isAtSea = mode === 'sea' || activeVoyage;
+
+    const fallbackIsl = (typeof ALL_ISLANDS !== 'undefined' && Array.isArray(ALL_ISLANDS) && ALL_ISLANDS[0])
+      ? ALL_ISLANDS[0]
+      : { code: 'EB-001', name: 'Ilha Inicial', sea: 'East Blue', culture: 'One Piece (Clássica)' };
+    const rawIsl = overrideIsland || (s && s.currentIsland) || fallbackIsl;
+    const islandCode = String(rawIsl.code || '').toUpperCase();
+    const islandName = String(rawIsl.name || (s && s.meta && s.meta.location) || fallbackIsl.name).trim();
+    const sea = String(rawIsl.sea || (s && s.meta && s.meta.startingSea) || 'East Blue').trim();
+
+    // Determina anchorLocId (LOC-001..LOC-012) APENAS quando corresponde de fato à ilha atual
+    let anchorLocId = null;
+    if (rawIsl.locId && /^LOC-\d{3}$/i.test(String(rawIsl.locId))) {
+      anchorLocId = String(rawIsl.locId).toUpperCase();
+    } else {
+      const mapped = resolveLocMeta(rawIsl);
+      if (mapped && mapped.id) {
+        anchorLocId = String(mapped.id).toUpperCase();
+      } else if (voyage && voyage.currentLocId) {
+        const vLoc = String(voyage.currentLocId).toUpperCase();
+        const isStarterDefault = (!s || !s.currentIsland || islandCode === 'EB-001') && vLoc === 'LOC-001';
+        const lastLegacy = voyage.lastLegacyIsland;
+        const legacyOverrode = Boolean(lastLegacy && lastLegacy.code && String(lastLegacy.code).toUpperCase() !== 'EB-001' && String(lastLegacy.code).toUpperCase() === islandCode);
+        if (isStarterDefault && !legacyOverrode) {
+          anchorLocId = vLoc;
+        }
+      }
+    }
+
+    const locationKey = isAtSea
+      ? ('SEA:' + sea.toUpperCase())
+      : (anchorLocId || islandCode || islandName.toUpperCase());
+
+    return {
+      isAtSea,
+      mode: isAtSea ? 'sea' : 'docked',
+      activeVoyage: activeVoyage ? voyage.active : null,
+      island: rawIsl,
+      islandCode,
+      islandName,
+      sea,
+      anchorLocId,
+      locationKey,
+      isDestroyed: !isAtSea && Boolean(isLocationDestroyed(anchorLocId || rawIsl))
+    };
+  }
+
+  function deterministicSlot(seed, count) {
+    if (!count || count <= 1) return 0;
+    const str = String(seed || '0');
+    let h = 2166136261;
+    for (let i = 0; i < str.length; i++) {
+      h ^= str.charCodeAt(i);
+      h = Math.imul(h, 16777619);
+    }
+    return Math.abs(h >>> 0) % count;
+  }
+
+  function matchesIslandStrict(npc, ctx) {
+    if (!npc || !ctx || ctx.isAtSea) return false;
+    const npcLocId = String(npc.locationId || npc.locId || '').trim().toUpperCase();
+    const npcIslandCode = String(npc.islandCode || '').trim().toUpperCase();
+    const npcIsland = String(npc.island || '').trim();
+
+    if (npcLocId && ctx.anchorLocId && npcLocId === ctx.anchorLocId) return true;
+    if (npcIslandCode && ctx.islandCode && npcIslandCode === ctx.islandCode) return true;
+    if (!isGenericLocationLabel(npcIsland)) {
+      const nLow = normLocStr(npcIsland);
+      if (nLow === normLocStr(ctx.islandName)) return true;
+      if (ctx.islandCode && nLow === normLocStr(ctx.islandCode)) return true;
+      if (ctx.anchorLocId) {
+        const meta = resolveLocMeta(ctx.anchorLocId);
+        if (meta && meta.name && nLow === normLocStr(meta.name)) return true;
+      }
+    }
+    return false;
+  }
+
+  function sanitizePublicActor(actor, forGm) {
+    const out = {
+      id: String(actor.id || actor.name || 'npc'),
+      name: String(actor.name || actor.id || 'Desconhecido'),
+      role: String(actor.role || actor.faction || 'Habitante'),
+      faction: String(actor.faction || ''),
+      status: String(actor.status || 'em campo'),
+      source: String(actor.source || 'local'),
+      locationId: String(actor.locationId || ''),
+      subPlaceId: actor.subPlaceId || null,
+      subPlaceName: actor.subPlaceName || null,
+      goal: String(actor.goal || ''),
+      relation: String(actor.relation || 'neutro'),
+      culture: String(actor.culture || '')
+    };
+    if (forGm && actor.secretAgenda) out.secretAgenda = actor.secretAgenda;
+    return out;
+  }
+
+  function getPresenceSnapshot(opts) {
+    const o = opts || {};
+    const s = o.state || (typeof state !== 'undefined' ? state : null);
+    const ctx = resolveCurrentLocationContext(s, o.island || null);
+    const exp = window.UVP_EXPANSAO_COLOSSAL;
+    const gmOn = Boolean(o.forGm && exp && exp.ensureExpansaoState && exp.ensureExpansaoState().gmRevealTruth);
+    const antiSpoiler = !(s && s.locks && s.locks.antiSpoilerFogOfWar === false);
+
+    const crewHere = (s && Array.isArray(s.crew) ? s.crew : [])
+      .filter(c => c && c.alive !== false && !isActorDead(c.id) && !isActorDead(c.name))
+      .map(c => ({
+        id: String(c.id || c.name),
+        name: String(c.name || 'Tripulante'),
+        role: String(c.role || 'Tripulante'),
+        age: c.age || null,
+        status: String(c.status || 'a bordo'),
+        source: 'crew'
+      }));
+
+    const prisonersAboard = (s && Array.isArray(s.prisonersList) ? s.prisonersList : [])
+      .filter(p => p && p.alive !== false && !isActorDead(p.id || p.name))
+      .map(p => ({
+        id: String(p.id || p.name),
+        name: String(p.name || 'Prisioneiro'),
+        role: String(p.role || 'Prisioneiro a bordo'),
+        status: String(p.status || 'detido'),
+        source: 'prisoner'
+      }));
+
+    const seaRumors = [];
+    const seenRumorKeys = new Set();
+    const pushRumor = (entry) => {
+      const rk = String(entry.id || entry.name).toUpperCase();
+      if (seenRumorKeys.has(rk)) return;
+      seenRumorKeys.add(rk);
+      seaRumors.push(entry);
+    };
+
+    // Coleciona rumores/agentes distantes ou em viagem SEM misturar com presença física
+    if (s && Array.isArray(s.npcs)) {
+      s.npcs.forEach(n => {
+        if (!n || n.alive === false || isActorDead(n.id) || isActorDead(n.name)) return;
+        const isRumor = normLocStr(n.status) === 'rumor' || /\(rumor\)/i.test(String(n.name || '')) || isGenericLocationLabel(n.island);
+        if (isRumor) {
+          pushRumor({
+            id: String(n.id || n.name),
+            name: String(n.name),
+            role: String(n.role || 'Figura comentada'),
+            status: 'rumor',
+            where: isGenericLocationLabel(n.island) ? ('Rumores em ' + ctx.sea) : String(n.island),
+            note: String(n.memoryNote || n.summary || 'Apenas rumor distante — não está fisicamente aqui.'),
+            source: 'rumor'
+          });
+        }
+      });
+    }
+
+    const v6 = s && s.enginesV6 ? s.enginesV6 : getV6Safe();
+    if (v6 && v6.npcs) {
+      Object.values(v6.npcs).forEach(a => {
+        if (!a || a.status === 'morto' || isActorDead(a.id) || isActorDead(a.name)) return;
+        if (a.status === 'em viagem' || Number(a.travelDaysLeft || 0) > 0) {
+          pushRumor({
+            id: String(a.id),
+            name: String(a.name || a.id),
+            role: String(a.faction || 'Agente em viagem'),
+            status: 'em viagem',
+            where: 'Em rota para ' + String(a.destinationId || 'outro porto') + ' (' + Number(a.travelDaysLeft || 1) + 'd)',
+            note: String(a.lastAction || 'Em deslocamento marítimo.'),
+            source: 'v6_transit'
+          });
+        }
+      });
+    }
+
+    // Modo EM MAR ABERTO / VIAGEM ATIVA: zero moradores de ilha!
+    if (ctx.isAtSea || ctx.isDestroyed) {
+      const presState = ensurePresenceState(s);
+      const seaEncounters = (presState ? presState.seaEncounters : [])
+        .filter(e => e && e.alive !== false && !isActorDead(e.id || e.name))
+        .map(e => sanitizePublicActor(Object.assign({}, e, { source: 'sea_encounter' }), gmOn));
+      if (s && s.currentScene && s.currentScene.combatState && s.currentScene.combatState.active && s.currentScene.combatState.enemy) {
+        const enemyName = String(s.currentScene.combatState.enemy);
+        if (!seaEncounters.some(e => normLocStr(e.name) === normLocStr(enemyName))) {
+          seaEncounters.push(sanitizePublicActor({
+            id: 'combat-enemy',
+            name: enemyName,
+            role: 'Encontro naval ativo',
+            status: 'em combate',
+            source: 'sea_encounter'
+          }, gmOn));
+        }
+      }
+      return {
+        context: ctx,
+        crewHere,
+        prisonersAboard,
+        presentInSubPlace: [],
+        presentElsewhereOnIsland: [],
+        presentOnIsland: [],
+        seaEncounters,
+        seaRumors: o.includeRumors === false ? [] : seaRumors,
+        counts: {
+          crew: crewHere.length,
+          prisoners: prisonersAboard.length,
+          inSubPlace: 0,
+          elsewhereOnIsland: 0,
+          totalPhysicalNpcs: seaEncounters.length,
+          rumors: seaRumors.length
+        }
+      };
+    }
+
+    // Modo ATRACADO NA ILHA: cruza somente presenças físicas reais e verificadas
+    const presentMap = new Map();
+    const subPlacesList = Array.isArray(o.subPlaces) ? o.subPlaces : [];
+    const activeSubId = o.subPlaceId ? String(o.subPlaceId) : null;
+    const activeSubName = o.subPlaceName ? String(o.subPlaceName) : null;
+
+    const addPhysical = (raw) => {
+      if (!raw) return;
+      const idKey = String(raw.id || raw.name || '').toUpperCase();
+      const nameKey = normLocStr(raw.name);
+      if (!idKey || isActorDead(idKey) || (nameKey && isActorDead(raw.name))) return;
+      if (antiSpoiler && !gmOn && raw.visibility === 'gm_only') return;
+      if (presentMap.has(idKey)) return;
+      for (const existing of presentMap.values()) {
+        if (nameKey && normLocStr(existing.name) === nameKey) return;
+      }
+
+      let assignedSubId = raw.subPlaceId || null;
+      let assignedSubName = raw.subPlaceName || null;
+      if (!assignedSubId && subPlacesList.length > 0) {
+        const idx = deterministicSlot(idKey + '|' + ctx.locationKey, subPlacesList.length);
+        const picked = subPlacesList[idx];
+        if (picked) {
+          assignedSubId = String(picked.id || idx);
+          assignedSubName = String(picked.name || 'Porto');
+        }
+      }
+      presentMap.set(idKey, sanitizePublicActor(Object.assign({}, raw, {
+        subPlaceId: assignedSubId,
+        subPlaceName: assignedSubName
+      }), gmOn));
+    };
+
+    // Fonte 1: UVP_NPC_BRAIN (agentes autônomos estacionados no anchorLocId real da ilha)
+    if (ctx.anchorLocId && window.UVP_NPC_BRAIN && typeof window.UVP_NPC_BRAIN.getAgentsAtLocation === 'function') {
+      const agents = window.UVP_NPC_BRAIN.getAgentsAtLocation(ctx.anchorLocId);
+      agents.forEach(a => {
+        if (!a || isRumorOrAbsentNpc(a)) return;
+        addPhysical({
+          id: a.id,
+          name: a.name || a.id,
+          role: a.role || a.faction || 'Agente local',
+          faction: a.faction || '',
+          status: a.status || 'em campo',
+          locationId: a.locationId,
+          subPlaceId: a.subPlaceId || null,
+          subPlaceName: a.subPlaceName || null,
+          goal: a.goal || '',
+          source: 'npc_brain',
+          secretAgenda: a.secretAgenda || ''
+        });
+      });
+    }
+
+    // Fonte 2: state.npcs explicitamente nesta ilha (rejeita 'Geral', vazio, rumores, mortos e outras ilhas)
+    if (s && Array.isArray(s.npcs)) {
+      s.npcs.forEach(n => {
+        if (!n || isRumorOrAbsentNpc(n)) return;
+        if (!matchesIslandStrict(n, ctx)) return;
+        addPhysical({
+          id: n.id || n.name,
+          name: n.name,
+          role: n.role || 'Morador local',
+          faction: n.faction || n.culture || '',
+          status: n.status || 'ativo',
+          locationId: n.locationId || ctx.anchorLocId || ctx.islandCode,
+          subPlaceId: n.subPlaceId || null,
+          subPlaceName: n.subPlaceName || null,
+          relation: n.relation || 'neutro',
+          culture: n.culture || '',
+          source: 'state_npc',
+          visibility: n.visibility || 'public'
+        });
+      });
+    }
+
+    // Fonte 3: Presenças procedurais/persistidas vinculadas estritamente a esta ilha
+    const presState = ensurePresenceState(s);
+    if (presState && presState.byLocation) {
+      const candidateKeys = Array.from(new Set([ctx.locationKey, ctx.anchorLocId, ctx.islandCode].filter(Boolean)));
+      candidateKeys.forEach(k => {
+        const list = presState.byLocation[k];
+        if (!Array.isArray(list)) return;
+        list.forEach(p => {
+          if (!p || isRumorOrAbsentNpc(p)) return;
+          addPhysical(Object.assign({}, p, { source: p.source || 'procedural_local' }));
+        });
+      });
+    }
+
+    const presentOnIsland = Array.from(presentMap.values());
+    const presentInSubPlace = [];
+    const presentElsewhereOnIsland = [];
+
+    presentOnIsland.forEach(actor => {
+      if (!activeSubId && !activeSubName) {
+        presentInSubPlace.push(actor);
+        return;
+      }
+      const sameSub = (activeSubId && actor.subPlaceId && String(actor.subPlaceId) === activeSubId)
+        || (activeSubName && actor.subPlaceName && normLocStr(actor.subPlaceName) === normLocStr(activeSubName))
+        || (!actor.subPlaceId && !subPlacesList.length);
+      if (sameSub) {
+        presentInSubPlace.push(actor);
+      } else {
+        presentElsewhereOnIsland.push(actor);
+      }
+    });
+
+    return {
+      context: ctx,
+      crewHere,
+      prisonersAboard,
+      presentInSubPlace,
+      presentElsewhereOnIsland,
+      presentOnIsland,
+      seaEncounters: [],
+      seaRumors: o.includeRumors === false ? [] : seaRumors,
+      counts: {
+        crew: crewHere.length,
+        prisoners: prisonersAboard.length,
+        inSubPlace: presentInSubPlace.length,
+        elsewhereOnIsland: presentElsewhereOnIsland.length,
+        totalPhysicalNpcs: presentOnIsland.length,
+        rumors: seaRumors.length
+      }
+    };
+  }
+
+  function registerLocalPresence(locationKey, actorObj, opts) {
+    const key = String(locationKey || '').trim().toUpperCase();
+    if (!key || !actorObj || !actorObj.name) return { ok: false, msg: 'Local ou ator inválido.' };
+    if (isLocationDestroyed(key)) return { ok: false, msg: 'Local destruído não aceita presença.' };
+    if (isActorDead(actorObj.id) || isActorDead(actorObj.name)) return { ok: false, msg: 'Ator morto não pode ser registrado como presente.' };
+
+    const record = {
+      id: String(actorObj.id || ('locp-' + Date.now() + '-' + Math.floor(Math.random() * 999))),
+      name: String(actorObj.name),
+      role: String(actorObj.role || 'Habitante local'),
+      faction: String(actorObj.faction || ''),
+      culture: String(actorObj.culture || ''),
+      status: String(actorObj.status || 'em campo'),
+      relation: String(actorObj.relation || 'neutro'),
+      locationId: key,
+      subPlaceId: actorObj.subPlaceId || null,
+      subPlaceName: actorObj.subPlaceName || null,
+      goal: String(actorObj.goal || ''),
+      visibility: actorObj.visibility === 'gm_only' ? 'gm_only' : 'public',
+      source: String((opts && opts.source) || actorObj.source || 'procedural_local'),
+      addedDay: currentDay()
+    };
+
+    const exec = (tx) => {
+      const ps = ensurePresenceState();
+      if (!ps) return { ok: false, msg: 'Estado indisponível.' };
+      if (!Array.isArray(ps.byLocation[key])) ps.byLocation[key] = [];
+      const idx = ps.byLocation[key].findIndex(x => String(x.id).toUpperCase() === record.id.toUpperCase());
+      if (idx >= 0) ps.byLocation[key][idx] = record;
+      else ps.byLocation[key].push(record);
+      ps.lastUpdatedDay = currentDay();
+      if (tx) tx.queueEvent('PRESENCE_REGISTERED', { locationKey: key, actorId: record.id, name: record.name }, { sourceEngine: 'UVP_LOCATION_PRESENCE_ENGINE' });
+      return { ok: true, actor: record };
+    };
+
+    if (window.UVP_TRANSACTION_ENGINE && typeof window.UVP_TRANSACTION_ENGINE.run === 'function') {
+      const txRes = window.UVP_TRANSACTION_ENGINE.run({
+        name: 'Registrar presença local (' + record.name + ' em ' + key + ')',
+        engines: ['UVP_LOCATION_PRESENCE_ENGINE', 'UVP_WORLD_SYNC'],
+        resources: ['presence:' + key],
+        execute: exec
+      });
+      return txRes.ok ? txRes.result : { ok: false, msg: txRes.error };
+    }
+    return exec(null);
+  }
+
+  function removeLocalPresence(locationKey, actorIdOrName) {
+    const key = String(locationKey || '').trim().toUpperCase();
+    const target = String(actorIdOrName || '').trim().toUpperCase();
+    if (!target) return { ok: false, msg: 'Ator inválido.' };
+    const exec = (tx) => {
+      const ps = ensurePresenceState();
+      if (!ps) return { ok: false };
+      let removed = 0;
+      const keys = key ? [key] : Object.keys(ps.byLocation);
+      keys.forEach(k => {
+        if (!Array.isArray(ps.byLocation[k])) return;
+        const before = ps.byLocation[k].length;
+        ps.byLocation[k] = ps.byLocation[k].filter(x => String(x.id || '').toUpperCase() !== target && String(x.name || '').trim().toUpperCase() !== target);
+        removed += (before - ps.byLocation[k].length);
+      });
+      ps.seaEncounters = ps.seaEncounters.filter(x => String(x.id || '').toUpperCase() !== target && String(x.name || '').trim().toUpperCase() !== target);
+      if (tx && removed > 0) tx.queueEvent('PRESENCE_REMOVED', { locationKey: key || 'ALL', actorId: target, removed }, { sourceEngine: 'UVP_LOCATION_PRESENCE_ENGINE' });
+      return { ok: true, removed };
+    };
+    if (window.UVP_TRANSACTION_ENGINE && typeof window.UVP_TRANSACTION_ENGINE.run === 'function') {
+      const txRes = window.UVP_TRANSACTION_ENGINE.run({
+        name: 'Remover presença local (' + target + ')',
+        engines: ['UVP_LOCATION_PRESENCE_ENGINE'],
+        resources: ['presence:' + (key || 'ALL')],
+        execute: exec
+      });
+      return txRes.ok ? txRes.result : { ok: false, msg: txRes.error };
+    }
+    return exec(null);
+  }
+
+  function pruneInvalidPresences() {
+    const ps = ensurePresenceState();
+    if (!ps) return { pruned: 0 };
+    let pruned = 0;
+    Object.keys(ps.byLocation).forEach(locKey => {
+      if (isLocationDestroyed(locKey)) {
+        pruned += (ps.byLocation[locKey] || []).length;
+        ps.byLocation[locKey] = [];
+        return;
+      }
+      if (!Array.isArray(ps.byLocation[locKey])) return;
+      const before = ps.byLocation[locKey].length;
+      ps.byLocation[locKey] = ps.byLocation[locKey].filter(a => a && !isRumorOrAbsentNpc(a));
+      pruned += (before - ps.byLocation[locKey].length);
+    });
+    const seaBefore = ps.seaEncounters.length;
+    ps.seaEncounters = ps.seaEncounters.filter(a => a && a.alive !== false && !isActorDead(a.id || a.name));
+    pruned += (seaBefore - ps.seaEncounters.length);
+    return { pruned };
+  }
+
+  function auditPresenceConsistency(opts) {
+    const snap = getPresenceSnapshot(opts || {});
+    const issues = [];
+    snap.presentOnIsland.forEach(a => {
+      if (isActorDead(a.id) || isActorDead(a.name)) issues.push('Morto presente: ' + a.id);
+      if (normLocStr(a.status) === 'rumor' || /\(rumor\)/i.test(a.name)) issues.push('Rumor listado como presente: ' + a.name);
+      if (normLocStr(a.status) === 'em viagem') issues.push('Viajante listado como presente: ' + a.id);
+    });
+    if (snap.context.isAtSea && snap.presentOnIsland.length > 0) {
+      issues.push('Moradores de ilha listados em mar aberto');
+    }
+    if (snap.context.isDestroyed && snap.presentOnIsland.length > 0) {
+      issues.push('Presenças em ilha destruída');
+    }
+    return {
+      ok: issues.length === 0,
+      issues,
+      mode: snap.context.mode,
+      locationKey: snap.context.locationKey,
+      counts: snap.counts
+    };
+  }
+
+  function registerSeaEncounter(encounter) {
+    const ps = ensurePresenceState();
+    if (!ps || !encounter || !encounter.name) return { ok: false, reason: 'Encontro naval inválido.' };
+    const id = String(encounter.id || ('sea-enc-' + Date.now())).trim();
+    if (isActorDead(id) || isActorDead(encounter.name)) {
+      return { ok: false, reason: 'Ator morto não pode entrar em encontro naval.' };
+    }
+    const clean = sanitizePublicActor({
+      id,
+      name: String(encounter.name).trim(),
+      role: String(encounter.role || 'Contato naval'),
+      status: String(encounter.threat ? ('Ameaça: ' + encounter.threat) : 'em mar aberto'),
+      alive: true,
+      source: 'procedural',
+      layer: 'sea'
+    });
+    ps.seaEncounters = ps.seaEncounters.filter(x => String(x.id || '').toUpperCase() !== id.toUpperCase());
+    ps.seaEncounters.unshift(clean);
+    if (ps.seaEncounters.length > 20) ps.seaEncounters.length = 20;
+    ps.lastUpdatedDay = Number((typeof state !== 'undefined' && state && state.worldDay) || 1);
+    return { ok: true, encounter: clean };
+  }
+
+  // Inscreve limpeza automática de presença no Event Bus vivo
+  if (window.UVP_EVENT_BUS && typeof window.UVP_EVENT_BUS.on === 'function') {
+    const onPresenceActorDied = (ev) => {
+      const p = (ev && ev.payload) || {};
+      if (p.npcId || p.actorId || p.id) pruneInvalidPresences();
+    };
+    window.UVP_EVENT_BUS.on('NPC_DIED', onPresenceActorDied);
+    window.UVP_EVENT_BUS.on('ACTOR_DIED', onPresenceActorDied);
+    window.UVP_EVENT_BUS.on('ISLAND_DESTROYED', () => {
+      pruneInvalidPresences();
+    });
+  }
+
+  window.UVP_LOCATION_PRESENCE_ENGINE = Object.freeze({
+    version: '7.0.0',
+    ensureState: ensurePresenceState,
+    resolveCurrentContext: resolveCurrentLocationContext,
+    getPresenceSnapshot,
+    registerLocalPresence,
+    registerSeaEncounter,
+    removeLocalPresence,
+    pruneInvalidPresences,
+    auditPresenceConsistency
+  });
+
+  // ---------------------------------------------------------------------------
+  // 4D. UVP_BACKGROUND_ENGINE — Background Vivo Multiculturas (Animes & HQs)
+  //     Preserva 100% da lore existente · Único Oceano (sem multiverso) · Anti-Spoiler
+  // ---------------------------------------------------------------------------
+  const POP_ARCHETYPES_12 = Object.freeze([
+    Object.freeze({
+      id: 'pirata_grand_sea',
+      label: 'Corsários dos Mares Indomáveis (Espírito One Piece)',
+      cultureMatch: /one piece|cl[aá]ssica|pirata|marinha|porto|east blue|grand line/i,
+      origin: 'Tradição náutica da Era Única forjada em rotas de sal, bandeiras livres e pactos de cais.',
+      trait: 'Estética de velame remendado, cicatrizes de tempestade e promessas gravadas no convés.',
+      hook: 'Um mapa de correntes alterado em segredo conecta este ponto a uma disputa por território marítimo.',
+      accent: '#f59e0b',
+      motif: 'Bússola e Velas Negras'
+    }),
+    Object.freeze({
+      id: 'shinobi_selos',
+      label: 'Clãs de Selos & Névoa Costeira (Tradição Shinobi / Naruto)',
+      cultureMatch: /shinobi|naruto|selo|chakra|ninja|folha|n[eé]voa/i,
+      origin: 'Linhagem de arquipélagos de névoa onde mestres gravam selos em tinta vulcânica e aço fino.',
+      trait: 'Pergaminhos selados a cera escura, passo silencioso sobre telhados úmidos e disciplina de chakra real.',
+      hook: 'Um mensageiro de clã desapareceu deixando um selo partido que aponta para arquivos apagados.',
+      accent: '#38bdf8',
+      motif: 'Selo Espiral na Névoa'
+    }),
+    Object.freeze({
+      id: 'feiticaria_maldicoes',
+      label: 'Conventos de Barreiras & Votos (Tradição Jujutsu)',
+      cultureMatch: /jujutsu|maldi[cç]|feiti[cç]|barreira|voto|energia amaldi/i,
+      origin: 'Ordem costeira nascida para conter resíduos emocionais e relíquias seladas sob portos antigos.',
+      trait: 'Talismãs de papel queimado, correntes de ferro negro e votos restritivos com custo físico real.',
+      hook: 'Uma barreira antiga enfraqueceu durante a maré baixa e atraiu coletores do submundo.',
+      accent: '#a855f7',
+      motif: 'Talismã de Contenção'
+    }),
+    Object.freeze({
+      id: 'grimorio_arcano',
+      label: 'Reinos de Grimórios & Torres (Tradição Black Clover)',
+      cultureMatch: /grim[oó]rio|black clover|magia|trevo|arcano|anti-magia/i,
+      origin: 'Arquipélagos de torres de pedra onde grimórios se vinculam à ilha de origem de seus portadores.',
+      trait: 'Encadernações gastas de couro marinho, selos elementais e aço raro capaz de dissipar fluxo.',
+      hook: 'Páginas arrancadas de um grimório antigo surgiram em um leilão portuário sem manifesto.',
+      accent: '#10b981',
+      motif: 'Grimório de Trevo Salgado'
+    }),
+    Object.freeze({
+      id: 'laminas_almas',
+      label: 'Dojôs da Lâmina Espiritual (Tradição Bleach / Espadachins)',
+      cultureMatch: /espadachim|katana|l[aâ]mina|samurai|dojo|bleach|meit/i,
+      origin: 'Escolas isoladas de esgrima onde cada lâmina carrega linhagem de forja e honra severa.',
+      trait: 'Guardas trabalhadas em bronze enegrecido, cortes precisos sem desperdício e silêncio antes do golpe.',
+      hook: 'Um duelo inacabado entre duas escolas de lâmina deixou uma dívida de honra em aberto no porto.',
+      accent: '#e2e8f0',
+      motif: 'Fio de Aço Lunar'
+    }),
+    Object.freeze({
+      id: 'cacadores_nen',
+      label: 'Guildas de Caçadores & Contratos (Tradição Hunter x Hunter)',
+      cultureMatch: /ca[cç]ador|nen|aura|recompensa|contrato|leil[aã]o|guilda/i,
+      origin: 'Associações pragmáticas de rastreadores que negociam acesso a ilhas raras e alvos de alto risco.',
+      trait: 'Credenciais metálicas, juramentos de restrição e leitura tática fria antes de cada emboscada.',
+      hook: 'Um contrato fechado em envelope lacrado oferece coordenadas raras em troca de silêncio absoluto.',
+      accent: '#22c55e',
+      motif: 'Emblema da Licença'
+    }),
+    Object.freeze({
+      id: 'respiracao_forja',
+      label: 'Serras da Respiração & Forja Solar (Tradição Demon Slayer)',
+      cultureMatch: /respira[cç][aã]o|forja|ferreiro|sol|vulc|serra|demon/i,
+      origin: 'Vilarejos de montanha costeira dedicados ao controle de fôlego extremo e minério de escarpa.',
+      trait: 'Lâminas temperadas com brilho mineral distinto, postura firme e ritmo respiratório disciplinado.',
+      hook: 'Uma remessa de minério raro foi interceptada antes de chegar às forjas locais.',
+      accent: '#fb7185',
+      motif: 'Chama da Forja Alta'
+    }),
+    Object.freeze({
+      id: 'artes_marciais_ki',
+      label: 'Ilhas-Templo de Disciplina & Ki (Tradição Dragon Ball)',
+      cultureMatch: /ki|arte marcial|brawler|punho|torneio|templo|ermit/i,
+      origin: 'Escolas marciais de cais e penhascos que rejeitam atalhos e treinam impacto físico puro.',
+      trait: 'Faixas surradas de linho, treino sob maré pesada e leitura instintiva de intenção em combate.',
+      hook: 'Um torneio clandestino de punhos limpos atrai lutadores sem bandeira de três mares.',
+      accent: '#f97316',
+      motif: 'Faixa do Penhasco'
+    }),
+    Object.freeze({
+      id: 'ferro_cicatriz',
+      label: 'Fortalezas do Ferro Negro & Sobrevivência (Tradição Berserk)',
+      cultureMatch: /ferro negro|mercenario|cicatriz|guerra|inferno|gl-013|brutal/i,
+      origin: 'Bastiões de mercenários e sobreviventes de cercos que confiam apenas em aço pesado e resistência.',
+      trait: 'Armaduras remendadas por batalhas reais, espadas largas de liga escura e moral forjada na dor.',
+      hook: 'Sobreviventes de um cerco antigo guardam provas de uma traição militar ainda impune.',
+      accent: '#ef4444',
+      motif: 'Aço Marcado'
+    }),
+    Object.freeze({
+      id: 'alquimia_troca',
+      label: 'Oficinas da Troca Equivalente (Tradição Fullmetal Alchemist)',
+      cultureMatch: /alquimia|invent|manopla|oficina|engenharia|mec[aâ]nic|liga|crista/i,
+      origin: 'Centros técnicos onde artesãos combinam metalurgia naval, cristais e regras estritas de custo material.',
+      trait: 'Círculos gravados em latão, próteses mecânicas de precisão e respeito absoluto ao preço da matéria.',
+      hook: 'Uma liga metálica incompatível com os registros da Marinha circula discretamente nas docas.',
+      accent: '#eab308',
+      motif: 'Engrenagem Alquímica'
+    }),
+    Object.freeze({
+      id: 'linhagem_mutante',
+      label: 'Atóis dos Despertos & Linhagem Rara (Tradição X-Men / Marvel)',
+      cultureMatch: /mutante|x-men|marvel|desperto|heredit|wolverine|logan/i,
+      origin: 'Comunidades insulares de portadores de traços biológicos incomuns que vivem sob vigilância constante.',
+      trait: 'Refúgios camuflados em recifes, solidariedade discreta e resistência contra perseguição institucional.',
+      hook: 'Navios sem bandeira sondam o atol à procura de jovens com traços raros fora do registro oficial.',
+      accent: '#3b82f6',
+      motif: 'Escudo do Atol Oculto'
+    }),
+    Object.freeze({
+      id: 'vigilantes_sombras',
+      label: 'Portos de Detetives & Cartéis Sombrios (Tradição DC / Vertigo)',
+      cultureMatch: /dc|vertigo|detetive|submundo|cartel|anel zero|contrabando|sindicato|espi/i,
+      origin: 'Metrópoles portuárias de névoa onde sindicatos, auditores e investigadores travam guerras silenciosas.',
+      trait: 'Sobretudos gastos pela chuva salina, dossiês codificados e preparo meticuloso sem poderes mágicos.',
+      hook: 'Um livro-caixa codificado liga autoridades portuárias a leilões clandestinos sob o cais.',
+      accent: '#94a3b8',
+      motif: 'Lanterna na Chuva'
+    })
+  ]);
+
+  const _bgCache = new Map();
+  const BG_CACHE_MAX = 2000;
+
+  function sanitizeBgStr(str) {
+    if (!str || typeof str !== 'string') return '';
+    return str
+      .replace(/<[^>]*>/g, '')
+      .replace(/authorTruth/gi, '')
+      .replace(/trueVersion/gi, '')
+      .replace(/\bEXCL-\d+\b/gi, '')
+      .replace(/\b1522\b/g, 'antigamente')
+      .replace(/\bCM\b/g, '')
+      .replace(/timeskip/gi, 'passagem natural')
+      .replace(/multiverso/gi, 'oceano único')
+      .replace(/\s{2,}/g, ' ')
+      .trim();
+  }
+
+  function hashBgKey(str) {
+    let h = 2166136261 >>> 0;
+    const s = String(str || 'uvp');
+    for (let i = 0; i < s.length; i++) {
+      h ^= s.charCodeAt(i);
+      h = Math.imul(h, 16777619) >>> 0;
+    }
+    return h >>> 0;
+  }
+
+  function pickArchetype(entityType, entity) {
+    const e = entity || {};
+    const probe = [
+      e.culture, e.origin, e.originType, e.kind, e.role, e.faction, e.name, e.item, e.title, e.sea, e.method, e.summary, e.background
+    ].filter(Boolean).join(' ');
+    for (let i = 0; i < POP_ARCHETYPES_12.length; i++) {
+      if (POP_ARCHETYPES_12[i].cultureMatch.test(probe)) {
+        return POP_ARCHETYPES_12[i];
+      }
+    }
+    const idx = hashBgKey(entityType + '|' + (e.id || e.code || e.name || e.item || e.title || '0')) % POP_ARCHETYPES_12.length;
+    return POP_ARCHETYPES_12[idx];
+  }
+
+  function buildStructuredBackground(entityType, entity, opts) {
+    const type = String(entityType || 'entity').toLowerCase();
+    const e = entity && typeof entity === 'object' ? entity : { name: String(entity || 'Registro') };
+    const o = opts || {};
+    const exp = window.UVP_EXPANSAO_COLOSSAL;
+    const gmAllowed = Boolean(o.forGm && exp && exp.ensureExpansaoState && exp.ensureExpansaoState().gmRevealTruth === true);
+
+    const keyName = String(e.id || e.code || e.name || e.item || e.title || 'generic').trim();
+    const cacheKey = type + '|' + keyName + '|' + String(e.sea || '') + '|' + String(e.culture || '') + '|' + (gmAllowed ? 'gm' : 'pub');
+    if (!o.noCache && _bgCache.has(cacheKey)) {
+      return _bgCache.get(cacheKey);
+    }
+
+    const arch = pickArchetype(type, e);
+    const displayName = sanitizeBgStr(String(e.name || e.item || e.title || keyName));
+    const sea = sanitizeBgStr(String(e.sea || (typeof state !== 'undefined' && state && state.meta && state.meta.startingSea) || 'East Blue'));
+    const existingRaw = sanitizeBgStr(
+      e.loreSummary || e.background || e.summary || e.description || e.bio || e.desc || e.note || e.rumorNote || ''
+    );
+    const isManopla = /manopla\s+arcana|item-001/i.test(displayName + ' ' + keyName);
+    const isFruit = type === 'fruit' || /akuma no mi|paramecia|logia|zoan/i.test(String(e.type || '') + ' ' + displayName);
+
+    let origin = arch.origin;
+    let signatureTrait = arch.trait;
+    let hook = arch.hook;
+    let loreSummary = existingRaw;
+
+    if (type === 'island' || type === 'location') {
+      const gov = sanitizeBgStr(e.gov || e.authority || 'autoridade costeira');
+      origin = `Na Era Única, ${displayName} (${sea}) consolidou-se sob ${gov} seguindo a tradição de ${arch.label}.`;
+      signatureTrait = e.atmosphere ? sanitizeBgStr(e.atmosphere) : arch.trait;
+      hook = sanitizeBgStr(e.rumorHook || e.currentConflict || arch.hook);
+      loreSummary = existingRaw
+        ? `${existingRaw} Sua identidade local mescla rotas do ${sea} com a estética de ${arch.label}, sempre dentro do mesmo oceano contínuo.`
+        : `${displayName} ergue-se no ${sea} como porto vivo influenciado por ${arch.label}. ${arch.origin}`;
+    } else if (type === 'subplace') {
+      origin = `Setor tradicional erguido na Era Única sob o ritmo local de ${arch.label}.`;
+      signatureTrait = `${sanitizeBgStr(e.role || 'Ponto local')} · ${arch.trait}`;
+      hook = arch.hook;
+      loreSummary = existingRaw
+        ? `${existingRaw} Costumes inspirados em ${arch.label} moldam quem frequenta este ponto.`
+        : `${displayName} concentra encontros, negócios e histórias de ${arch.label}.`;
+    } else if (type === 'weapon' || type === 'item') {
+      const kind = sanitizeBgStr(e.kind || 'Equipamento');
+      const tier = sanitizeBgStr(e.tier || 'comum');
+      const owner = sanitizeBgStr(e.owner || 'origem artesanal');
+      origin = isManopla
+        ? 'Projeto único 1/1 da Inventora (não pronta no Dia 1): engenharia arcana com liga rara e cristais.'
+        : `${kind} (Tier ${tier}) moldado na tradição de ${arch.label} · procedência ligada a ${owner}.`;
+      signatureTrait = isManopla
+        ? 'Peça 1/1 irreplicável; exige receita multicultural completa e manutenção real.'
+        : `Sem personalidade própria; acabamento de ${arch.motif} com desgaste e manutenção reais em campo.`;
+      hook = isManopla
+        ? 'Os componentes raros (ITEM-007 e ITEM-008) dependem de rotas reais e crises econômicas ativas.'
+        : `Rastros de sua forja em ${arch.label} despertam interesse de colecionadores e oficinas locais.`;
+      loreSummary = existingRaw
+        ? `${existingRaw} Carrega traços técnicos de ${arch.label} adaptados às leis físicas do oceano único.`
+        : `${displayName} é um(a) ${kind.toLowerCase()} de linhagem ${arch.label}, valorizado(a) pelo desempenho real sem atalhos.`;
+    } else if (type === 'fruit') {
+      origin = `Fruta raríssima da Era Única em circulação restrita (${sea}); no Mercado Negro atinge 260M–5B B$.`;
+      signatureTrait = 'Concede habilidade única ao preço permanente de perder a natação e fraqueza absoluta a Kairouseki.';
+      hook = 'Qualquer boato confirmado atrai facções rivais, caçadores e atenção imediata da Marinha.';
+      loreSummary = existingRaw
+        ? `${existingRaw} Relatos de navegadores associam seu efeito a lendas de ${arch.label}.`
+        : `${displayName} é uma Akuma no Mi raríssima cercada de meias-verdades nos portos do ${sea}.`;
+    } else if (type === 'npc' || type === 'crew' || type === 'faction') {
+      const role = sanitizeBgStr(e.role || e.faction || 'Figura do oceano');
+      origin = `${displayName} (${role}) forjou sua trajetória na Era Única sob a influência cultural de ${arch.label}.`;
+      signatureTrait = sanitizeBgStr(e.traits || e.personality || arch.trait);
+      hook = sanitizeBgStr(e.goal || e.memoryNote || arch.hook);
+      loreSummary = existingRaw
+        ? `${existingRaw} Sua escola de conduta e combate reflete ${arch.label} dentro do único oceano.`
+        : `${displayName} atua como ${role.toLowerCase()} guiado por código próprio, cicatrizes reais e ambições ligadas a ${arch.label}.`;
+    } else {
+      loreSummary = existingRaw || `${displayName} integra o tecido histórico da Era Única sob influência de ${arch.label}.`;
+    }
+
+    const result = {
+      entityType: type,
+      entityKey: keyName,
+      archetypeId: arch.id,
+      origin: sanitizeBgStr(origin),
+      popInspiration: sanitizeBgStr(arch.label),
+      loreSummary: sanitizeBgStr(loreSummary),
+      signatureTrait: sanitizeBgStr(signatureTrait),
+      hook: sanitizeBgStr(hook),
+      atmospherePalette: {
+        accent: arch.accent,
+        motif: arch.motif
+      }
+    };
+
+    if (gmAllowed) {
+      result.secretLayer = sanitizeBgStr(
+        e.secretLayer || e.authorTruth || `Camada Mestre (${arch.motif}): tensão oculta conectando ${displayName} às cadeias causais da Era Única sem quebrar o único oceano.`
+      );
+    }
+
+    if (!o.noCache) {
+      if (_bgCache.size >= BG_CACHE_MAX) {
+        const firstKey = _bgCache.keys().next().value;
+        if (firstKey !== undefined) _bgCache.delete(firstKey);
+      }
+      _bgCache.set(cacheKey, result);
+    }
+    return result;
+  }
+
+  function getWorldOverviewBackground(opts) {
+    const o = opts || {};
+    const s = o.state || (typeof state !== 'undefined' ? state : null);
+    const sea = (s && s.currentIsland && s.currentIsland.sea) || (s && s.meta && s.meta.startingSea) || 'East Blue';
+    const islName = (s && s.currentIsland && s.currentIsland.name) || (s && s.meta && s.meta.location) || 'Enseada da Bruma Serena';
+    const day = Number((s && s.worldDay) || 1);
+    const baseOverview = (typeof MASSIVE_WORLD_LORE !== 'undefined' && MASSIVE_WORLD_LORE.overview)
+      ? MASSIVE_WORLD_LORE.overview
+      : 'Um único oceano contínuo onde piratas, clãs shinobi, feiticeiros de maldições, portadores de grimórios, espadachins, alquimistas e linhagens mutantes coexistem nas mesmas rotas marítimas.';
+    const bg = buildStructuredBackground('world', {
+      id: 'world-overview-' + sea,
+      name: 'Oceano Único — ' + sea,
+      sea,
+      culture: (s && s.currentIsland && s.currentIsland.culture) || 'One Piece (Clássica)',
+      background: baseOverview
+    }, o);
+    return Object.assign({}, bg, {
+      sea: sanitizeBgStr(sea),
+      currentIslandName: sanitizeBgStr(islName),
+      worldDay: day,
+      pillarsCount: (typeof MASSIVE_WORLD_LORE !== 'undefined' && Array.isArray(MASSIVE_WORLD_LORE.pillars)) ? MASSIVE_WORLD_LORE.pillars.length : 4,
+      archetypesTotal: POP_ARCHETYPES_12.length
+    });
+  }
+
+  function getAppAtmosphere(tabName, opts) {
+    const s = (opts && opts.state) || (typeof state !== 'undefined' ? state : null);
+    const isl = (s && s.currentIsland) || (typeof ALL_ISLANDS !== 'undefined' && ALL_ISLANDS[0]) || { name: 'Enseada da Bruma Serena', sea: 'East Blue', culture: 'One Piece (Clássica)' };
+    const bg = buildStructuredBackground('island', isl, { forGm: false });
+    const weather = sanitizeBgStr((s && s.meta && s.meta.weather) || 'Brisa salgada');
+    return {
+      tab: String(tabName || 'jogar'),
+      sea: sanitizeBgStr(isl.sea || 'East Blue'),
+      islandName: sanitizeBgStr(isl.name || 'Ilha Inicial'),
+      weather,
+      popInspiration: bg.popInspiration,
+      motif: bg.atmospherePalette.motif,
+      accent: bg.atmospherePalette.accent,
+      tagline: `${bg.popInspiration} · ${isl.sea || 'East Blue'} · ${weather}`
+    };
+  }
+
+  function renderCompactBackgroundBadgeHtml(bg) {
+    if (!bg) return '';
+    return '<div class="mt-1.5 pt-1.5 border-t border-slate-800/80 space-y-0.5 text-[10px]">' +
+      '<div class="text-violet-300"><strong>Linhagem Pop/Oceano:</strong> ' + escHtml(bg.popInspiration) + '</div>' +
+      '<div class="text-slate-300"><strong>Origem:</strong> ' + escHtml(bg.origin) + '</div>' +
+      '<div class="text-amber-200/90"><strong>Marca:</strong> ' + escHtml(bg.signatureTrait) + '</div>' +
+      '<div class="text-sky-300/90"><strong>Gancho:</strong> ' + escHtml(bg.hook) + '</div>' +
+    '</div>';
+  }
+
+  function auditBackgroundIntegrity() {
+    const samples = [];
+    if (typeof ALL_ISLANDS !== 'undefined' && ALL_ISLANDS.length) {
+      samples.push(buildStructuredBackground('island', ALL_ISLANDS[0], { forGm: false, noCache: true }));
+    }
+    if (typeof ITEMS_5000 !== 'undefined' && ITEMS_5000.length) {
+      samples.push(buildStructuredBackground('weapon', ITEMS_5000[0], { forGm: false, noCache: true }));
+    }
+    if (typeof state !== 'undefined' && state && Array.isArray(state.npcs) && state.npcs.length) {
+      samples.push(buildStructuredBackground('npc', state.npcs[0], { forGm: false, noCache: true }));
+    }
+    if (typeof state !== 'undefined' && state && Array.isArray(state.fruits) && state.fruits.length) {
+      samples.push(buildStructuredBackground('fruit', state.fruits[0], { forGm: false, noCache: true }));
+    }
+    samples.push(getWorldOverviewBackground({ forGm: false, noCache: true }));
+
+    const issues = [];
+    const exclRe = /\b1522\b|\bCM\b|timeskip|multiverso|authorTruth|trueVersion/i;
+    samples.forEach(s => {
+      if (!s.origin || !s.popInspiration || !s.loreSummary || !s.signatureTrait || !s.hook) {
+        issues.push('Campos públicos incompletos em ' + s.entityKey);
+      }
+      if ('secretLayer' in s) {
+        issues.push('Vazamento de secretLayer em camada pública: ' + s.entityKey);
+      }
+      const blob = [s.origin, s.popInspiration, s.loreSummary, s.signatureTrait, s.hook].join(' ');
+      if (exclRe.test(blob)) {
+        issues.push('Regressão EXCL/spoiler detectada em ' + s.entityKey);
+      }
+    });
+
+    return {
+      ok: issues.length === 0,
+      checked: samples.length,
+      archetypesCount: POP_ARCHETYPES_12.length,
+      cacheSize: _bgCache.size,
+      issues
+    };
+  }
+
+  window.UVP_BACKGROUND_ENGINE = Object.freeze({
+    version: '7.0.0',
+    getArchetypes: () => POP_ARCHETYPES_12,
+    enrichEntity: buildStructuredBackground,
+    getWorldOverviewBackground,
+    getAppAtmosphere,
+    renderCompactBackgroundBadgeHtml,
+    auditBackgroundIntegrity,
+    clearCache: () => { _bgCache.clear(); return true; }
+  });
+
+  // ---------------------------------------------------------------------------
+  // 4E. UVP_PROCEDURAL_ENGINE — Motor de Geração Procedural Vivo & Contextual
+  // ---------------------------------------------------------------------------
+  function hashProc32(str) {
+    let h = 2166136261 >>> 0;
+    const s = String(str || '');
+    for (let i = 0; i < s.length; i++) {
+      h ^= s.charCodeAt(i);
+      h = Math.imul(h, 16777619) >>> 0;
+    }
+    return h >>> 0;
+  }
+
+  function makePrng(seed) {
+    let a = (seed >>> 0) || 1337;
+    return function nextFloat() {
+      a = (a + 0x6D2B79F5) >>> 0;
+      let t = Math.imul(a ^ (a >>> 15), 1 | a);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+
+  function pickPrng(rng, arr) {
+    if (!Array.isArray(arr) || !arr.length) return null;
+    return arr[Math.floor(rng() * arr.length) % arr.length];
+  }
+
+  function ensureProceduralState() {
+    if (typeof state === 'undefined' || !state) return null;
+    if (!state.proceduralWorld || typeof state.proceduralWorld !== 'object') {
+      state.proceduralWorld = {
+        version: '7.0.0',
+        seed: hashProc32((state.meta && state.meta.startingSea || 'East Blue') + '|' + (state.meta && state.meta.location || 'Ilha Inicial')),
+        seq: 0,
+        crewCandidates: [],
+        localNpcs: [],
+        encounters: [],
+        contracts: [],
+        items: [],
+        islandHooks: [],
+        history: []
+      };
+    }
+    const pw = state.proceduralWorld;
+    if (!Array.isArray(pw.crewCandidates)) pw.crewCandidates = [];
+    if (!Array.isArray(pw.localNpcs)) pw.localNpcs = [];
+    if (!Array.isArray(pw.encounters)) pw.encounters = [];
+    if (!Array.isArray(pw.contracts)) pw.contracts = [];
+    if (!Array.isArray(pw.items)) pw.items = [];
+    if (!Array.isArray(pw.islandHooks)) pw.islandHooks = [];
+    if (!Array.isArray(pw.history)) pw.history = [];
+    if (typeof pw.seq !== 'number') pw.seq = 0;
+    return pw;
+  }
+
+  const PROC_FIRST_NAMES = Object.freeze([
+    'Renji', 'Kuroda', 'Haruka', 'Dante', 'Valéria', 'Goro', 'Yuki', 'Breno', 'Talia', 'Kenji',
+    'Naomi', 'Caio', 'Riku', 'Serena', 'Makai', 'Zara', 'Hideo', 'Lorena', 'Kaito', 'Ayla',
+    'Ronan', 'Satsuki', 'Vitor', 'Mei', 'Orin', 'Nadia', 'Daiki', 'Clara', 'Jiro', 'Erika'
+  ]);
+  const PROC_EPITHETS = Object.freeze([
+    'da Maré Cortada', 'Olho de Bronze', 'do Cais Velho', 'Mão de Ferro', 'Vento de Sal',
+    'dos Selos Frios', 'da Quilha Brava', 'Passo Silencioso', 'da Vela Negra', 'da Brasa Viva',
+    'Lâmina de Cinza', 'da Âncora Curta', 'Fio de Prata', 'do Farol Quebrado', 'da Corrente Sul'
+  ]);
+  const PROC_CREW_ROLES = Object.freeze([
+    { role: 'Carpinteiro Naval', combatant: false, voice: 'Henrique Valente', timbre: 'Grave firme de oficina' },
+    { role: 'Cozinheiro de Bordo', combatant: false, voice: 'Breno Costa', timbre: 'Caloroso e ritmado' },
+    { role: 'Médico / Boticário', combatant: false, voice: 'Camila Duarte', timbre: 'Calmo e preciso' },
+    { role: 'Timoneiro', combatant: false, voice: 'Rafael Tavares', timbre: 'Rápido de convés' },
+    { role: 'Vigia / Batedor', combatant: false, voice: 'Diego Nogueira', timbre: 'Baixo e atento' },
+    { role: 'Músico / Cronista', combatant: false, voice: 'Lívia Prado', timbre: 'Melódico e expressivo' },
+    { role: 'Alquimista de Convés', combatant: false, voice: 'Beatriz Lins', timbre: 'Curioso e analítico' },
+    { role: 'Especialista de Combate', combatant: true, voice: 'César Alencar', timbre: 'Seco e incisivo' },
+    { role: 'Artífice de Pólvora', combatant: true, voice: 'Marcos Brandão', timbre: 'Rouco e direto' }
+  ]);
+  const PROC_LOCAL_ROLES = Object.freeze([
+    'Estivador veterano', 'Ferreira de cais', 'Cartógrafo errante', 'Mercadora de especiarias',
+    'Ex-marinheiro aposentado', 'Vigia de farol', 'Selo-mestre itinerante', 'Alquimista de porto',
+    'Mensageiro de guilda', 'Curandeira local', 'Armeiro de beco', 'Cronista de taverna'
+  ]);
+  const PROC_SEA_ENCOUNTERS = Object.freeze([
+    { title: 'Corveta Corsária à Espreita', role: 'Corsários oportunistas', threat: 'Médio', kind: 'naval' },
+    { title: 'Patrulha Costeira da Marinha', role: 'Inspeção de manifesto', threat: 'Médio-Alto', kind: 'marinha' },
+    { title: 'Cargueiro com Vela Rasgada', role: 'Navio mercante em apuros', threat: 'Baixo', kind: 'socorro' },
+    { title: 'Cardume de Reis dos Mares Jovens', role: 'Fauna marinha territorial', threat: 'Alto', kind: 'bestiario' },
+    { title: 'Balsa Clandestina do Anel Zero', role: 'Contrabandistas silenciosos', threat: 'Médio', kind: 'contrabando' }
+  ]);
+  const PROC_DOCK_ENCOUNTERS = Object.freeze([
+    { title: 'Disputa de Taxa no Cais', role: 'Cobradores portuários vs estivadores', threat: 'Baixo-Médio', kind: 'social' },
+    { title: 'Informante Encapuzado da Taverna', role: 'Pista viva sobre rota ou facção', threat: 'Baixo', kind: 'misterio' },
+    { title: 'Emboscada de Caçadores de Recompensa', role: 'Bando local em busca de novatos', threat: 'Médio', kind: 'combate' },
+    { title: 'Leilão Relâmpago de Sucata Rara', role: 'Peças e mapas de procedência duvidosa', threat: 'Baixo', kind: 'economia' },
+    { title: 'Rixa entre Clãs Visitantes', role: 'Tensão cultural de dois mares', threat: 'Médio-Alto', kind: 'conflito' }
+  ]);
+  const PROC_ITEM_TEMPLATES = Object.freeze([
+    { baseName: 'Sabre de Aço Salgado', kind: 'Espada', basePrice: 18500, tier: 'D', note: 'Lâmina temperada contra maresia.' },
+    { baseName: 'Luneta de Latão Duplo', kind: 'Instrumento', basePrice: 12000, tier: 'D', note: 'Amplia leitura de bandeiras na neblina.' },
+    { baseName: 'Cinto de Selos de Contenção', kind: 'Acessório', basePrice: 32000, tier: 'C', note: 'Inspirado em escolas shinobi e de feitiçaria portuária.' },
+    { baseName: 'Pistola de Pederneira Reforçada', kind: 'Arma de Fogo', basePrice: 24000, tier: 'C', note: 'Disparo firme em convés molhado.' },
+    { baseName: 'Frasco de Pó Alquímico Selado', kind: 'Consumível', basePrice: 9500, tier: 'D', note: 'Cria cortina de fumaça densa ou cauteriza cortes.' },
+    { baseName: 'Bússola de Corrente Fria', kind: 'Navegação', basePrice: 41000, tier: 'B', note: 'Aponta variações bruscas de correnteza costeira.' },
+    { baseName: 'Manopla de Couro e Bronze Comum', kind: 'Luva de Combate', basePrice: 16000, tier: 'D', note: 'Proteção física comum para brawler (não é artefato arcano).' }
+  ]);
+
+  function getProceduralContextSnapshot(opts) {
+    const o = opts || {};
+    const s = o.state || (typeof state !== 'undefined' ? state : null);
+    const isl = (s && s.currentIsland) || (typeof ALL_ISLANDS !== 'undefined' && ALL_ISLANDS[0]) || { code: 'EB-001', name: 'Enseada da Bruma Serena', sea: 'East Blue', tier: 'E', culture: 'One Piece (Clássica)' };
+    const sea = String(o.sea || isl.sea || (s && s.meta && s.meta.startingSea) || 'East Blue');
+    const islandCode = String(o.islandCode || isl.code || 'EB-001');
+    const islandName = String(o.islandName || isl.name || (s && s.meta && s.meta.location) || 'Ilha Inicial');
+    const islandTier = String(isl.tier || 'E');
+    const islandCulture = String(isl.culture || 'One Piece (Clássica)');
+    const v6 = (s && s.enginesV6) || {};
+    const isAtSea = Boolean((s && s.meta && s.meta.mode === 'sea') || (v6.voyage && v6.voyage.active));
+    const worldDay = Number((s && s.worldDay) || 1);
+    const sceneNumber = Number((s && s.meta && s.meta.sceneNumber) || 0);
+    const weather = String((s && s.meta && s.meta.weather) || 'Brisa salgada');
+    const crew = (s && Array.isArray(s.crew)) ? s.crew : [];
+    const filledRoles = crew.map(m => String(m.role || '').toLowerCase());
+    const currentCombatants = 1 + crew.filter(m => m && (m.combatant === true || /espadachim|atirador|combatente|lutador|brawler/i.test(String(m.role || '')))).length;
+    const maxCombatants = Number((s && s.captainCanon && s.captainCanon.maxCombatants) || 4);
+    const top3Order = (s && s.captainCanon && Array.isArray(s.captainCanon.recruitOrder)) ? s.captainCanon.recruitOrder.slice(0, 3) : [];
+    const nextRequiredTop3 = crew.length < 3 ? (top3Order[crew.length] || null) : null;
+    const recruitPhase = crew.length < 3 ? 'locked-top3' : 'free-4-to-12';
+
+    const seaMult = (typeof SEA_ECONOMY_MULTIPLIERS !== 'undefined' && SEA_ECONOMY_MULTIPLIERS[sea]) ? Number(SEA_ECONOMY_MULTIPLIERS[sea]) : 1;
+    const activeEvents = [];
+    if (window.UVP_EXPANSAO_COLOSSAL && typeof window.UVP_EXPANSAO_COLOSSAL.getActiveEventIds === 'function') {
+      try { activeEvents.push(...window.UVP_EXPANSAO_COLOSSAL.getActiveEventIds()); } catch (e) { /* safe */ }
+    }
+    const strikeMult = activeEvents.includes('EVT-004') ? 1.25 : 1;
+    const econMultiplier = Number((seaMult * strikeMult).toFixed(2));
+
+    let localReputation = 0;
+    let globalReputation = Number((s && s.reputation && s.reputation.global) || 0);
+    if (window.UVP_SOCIAL_MEMORY && typeof window.UVP_SOCIAL_MEMORY.getReputation === 'function') {
+      try {
+        const rep = window.UVP_SOCIAL_MEMORY.getReputation(islandCode);
+        if (rep && typeof rep.local === 'number') localReputation = rep.local;
+        if (rep && typeof rep.global === 'number') globalReputation = rep.global;
+      } catch (e) { /* fallback */ }
+    }
+
+    const deadCount = Object.keys((s && s.txInfra && s.txInfra.deadActors) || {}).length;
+    const presSnap = (window.UVP_LOCATION_PRESENCE_ENGINE && typeof window.UVP_LOCATION_PRESENCE_ENGINE.getPresenceSnapshot === 'function')
+      ? window.UVP_LOCATION_PRESENCE_ENGINE.getPresenceSnapshot({ subPlaceId: o.subPlaceId, subPlaceName: o.subPlaceName })
+      : null;
+
+    let vectorHint = '';
+    if (window.UVP_VECTOR_MEMORY && typeof window.UVP_VECTOR_MEMORY.search === 'function') {
+      try {
+        const hits = window.UVP_VECTOR_MEMORY.search(islandName + ' ' + sea + ' ' + islandCulture, { topK: 2, forGm: false });
+        if (Array.isArray(hits) && hits.length) {
+          vectorHint = hits.map(h => h.title || h.id).filter(Boolean).join(' · ');
+        }
+      } catch (e) {
+        vectorHint = '';
+      }
+    }
+
+    const pw = ensureProceduralState();
+    const seq = pw ? pw.seq : 0;
+    const seedStr = [
+      sea, islandCode, islandTier, islandCulture, isAtSea ? 'sea' : 'docked',
+      worldDay, sceneNumber, crew.length, localReputation, activeEvents.join(','),
+      o.kind || 'gen', o.salt || '', seq
+    ].join('|');
+
+    return {
+      sea,
+      islandCode,
+      islandName,
+      islandTier,
+      islandCulture,
+      subPlaceId: o.subPlaceId || (presSnap && presSnap.context && presSnap.context.subPlaceId) || '',
+      subPlaceName: o.subPlaceName || (presSnap && presSnap.context && presSnap.context.subPlaceName) || '',
+      mode: isAtSea ? 'sea' : 'docked',
+      isAtSea,
+      worldDay,
+      sceneNumber,
+      weather,
+      crewCount: crew.length,
+      crewNames: crew.map(m => m.name),
+      filledRoles,
+      currentCombatants,
+      maxCombatants,
+      recruitPhase,
+      nextRequiredTop3,
+      econMultiplier,
+      localReputation,
+      globalReputation,
+      activeEvents,
+      deadCount,
+      activePresenceCount: presSnap ? (Array.isArray(presSnap.presentOnIsland) ? presSnap.presentOnIsland.length : (presSnap.counts ? Number(presSnap.counts.totalPhysicalNpcs || 0) : 0)) : 0,
+      vectorHint,
+      contextSeed: hashProc32(seedStr)
+    };
+  }
+
+  function runProcTx(name, idempotencyKey, fn, persist) {
+    if (persist === false) return { ok: true, result: fn(null) };
+    const txEng = window.UVP_TRANSACTION_ENGINE;
+    if (txEng && typeof txEng.run === 'function') {
+      const txRes = txEng.run({
+        name,
+        idempotencyKey,
+        engines: ['UVP_PROCEDURAL_ENGINE', 'UVP_BACKGROUND_ENGINE', 'UVP_LOCATION_PRESENCE_ENGINE', 'UVP_WORLD_SYNC'],
+        resources: ['procedural:world'],
+        throwOnResultFalse: true,
+        execute: fn
+      });
+      return txRes;
+    }
+    const r = fn(null);
+    if (typeof saveState === 'function') saveState();
+    return { ok: Boolean(r && r.ok !== false), result: r };
+  }
+
+  function generateCrewCandidate(opts) {
+    const o = opts || {};
+    const ctx = getProceduralContextSnapshot(Object.assign({}, o, { kind: 'crew' }));
+    const pw = ensureProceduralState();
+    const rng = makePrng(ctx.contextSeed);
+
+    if (ctx.crewCount >= 12) {
+      return { ok: false, reason: 'Tripulação já atingiu o limite máximo de 12 membros.' };
+    }
+
+    const executeGen = (tx) => {
+      if (!Array.isArray(state.recruitCandidates)) state.recruitCandidates = [];
+      let candidate = null;
+
+      if (ctx.crewCount < 3 && ctx.nextRequiredTop3) {
+        // Trava de ordem SOMENTE nos 3 primeiros: 1º Kaelen -> 2º Tavio -> 3º Sora
+        const req = ctx.nextRequiredTop3;
+        const alreadyListed = state.recruitCandidates.find(c => String(c.name || '').toLowerCase() === String(req.name).toLowerCase());
+        if (alreadyListed) {
+          return { ok: true, reused: true, candidate: alreadyListed, recruitPhase: 'locked-top3' };
+        }
+        const bg = window.UVP_BACKGROUND_ENGINE
+          ? window.UVP_BACKGROUND_ENGINE.enrichEntity('crew', { id: 'top3-' + req.order, name: req.name, role: req.role, culture: ctx.islandCulture, summary: req.ref }, { forGm: false })
+          : null;
+        candidate = {
+          id: 'canon-top3-' + req.order + '-' + req.name.toLowerCase().replace(/[^a-z0-9]+/g, '-'),
+          name: req.name,
+          role: req.role,
+          age: req.age,
+          lockedAge: req.age,
+          combatant: Boolean(req.combatant),
+          orderLocked: true,
+          requiredOrder: req.order,
+          voiceActor: req.order === 1 ? 'Lucas Ferraz' : (req.order === 2 ? 'Rafael Tavares' : 'Camila Duarte'),
+          timbre: req.order === 1 ? 'Firme e contido' : (req.order === 2 ? 'Ágil e preciso' : 'Claro e observador'),
+          cost: 0,
+          culture: ctx.islandCulture,
+          islandCode: ctx.islandCode,
+          islandName: ctx.islandName,
+          source: 'procedural-canon-top3',
+          procedural: true,
+          popInspiration: bg ? bg.popInspiration : '',
+          bgOrigin: bg ? bg.origin : '',
+          bgHook: bg ? bg.hook : '',
+          loreSummary: bg ? bg.loreSummary : req.ref,
+          generatedDay: ctx.worldDay
+        };
+      } else {
+        // A partir do 4º membro (#4-#12): ordem LIVRE / ALEATÓRIA / ORGÂNICA
+        const minaInCrewOrPool =
+          (state.crew || []).some(m => /mina\s+forja/i.test(String(m.name || ''))) ||
+          state.recruitCandidates.some(c => /mina\s+forja/i.test(String(c.name || '')));
+        const shouldOfferMina = !minaInCrewOrPool && (o.preferMina === true || (o.preferMina !== false && rng() < 0.28));
+
+        if (shouldOfferMina) {
+          const minaCanon = (state.captainCanon && Array.isArray(state.captainCanon.optionalCanonAllies) && state.captainCanon.optionalCanonAllies[0]) || {
+            id: 'canon-mina-forja-fina', name: 'Mina Forja-Fina', age: 19, role: 'Inventora', combatant: false, ref: 'Criadora canônica do protótipo da Manopla Arcana (ITEM-001, 1/1).'
+          };
+          const bg = window.UVP_BACKGROUND_ENGINE
+            ? window.UVP_BACKGROUND_ENGINE.enrichEntity('crew', { id: minaCanon.id, name: minaCanon.name, role: minaCanon.role, culture: 'Alquimia/Espada (Outras)', summary: minaCanon.ref }, { forGm: false })
+            : null;
+          candidate = {
+            id: 'proc-mina-forja-fina',
+            name: minaCanon.name,
+            role: minaCanon.role,
+            age: 19,
+            lockedAge: 19,
+            combatant: false,
+            orderLocked: false,
+            fixedOrder: false,
+            voiceActor: 'Beatriz Lins',
+            timbre: 'Vivo e técnico de oficina',
+            cost: 0,
+            culture: ctx.islandCulture,
+            islandCode: ctx.islandCode,
+            islandName: ctx.islandName,
+            source: 'procedural-canon-free',
+            procedural: true,
+            popInspiration: bg ? bg.popInspiration : '',
+            bgOrigin: bg ? bg.origin : '',
+            bgHook: bg ? bg.hook : '',
+            loreSummary: bg ? bg.loreSummary : minaCanon.ref,
+            generatedDay: ctx.worldDay
+          };
+        } else {
+          // Escolhe papel ainda não coberto + respeita maxCombatants = 4
+          const canBeCombatant = ctx.currentCombatants < ctx.maxCombatants;
+          const eligibleRoles = PROC_CREW_ROLES.filter(r => (canBeCombatant || !r.combatant) && !ctx.filledRoles.some(fr => fr.includes(r.role.toLowerCase().split(' ')[0])));
+          const rolePool = eligibleRoles.length ? eligibleRoles : PROC_CREW_ROLES.filter(r => canBeCombatant || !r.combatant);
+          const pickedRole = pickPrng(rng, rolePool) || PROC_CREW_ROLES[0];
+          const first = pickPrng(rng, PROC_FIRST_NAMES);
+          const ep = pickPrng(rng, PROC_EPITHETS);
+          const fullName = first + ' ' + ep;
+          const age = 18 + Math.floor(rng() * 14);
+          pw.seq += 1;
+          const pid = 'PROC-CREW-' + ctx.islandCode + '-' + pw.seq;
+          const rawCost = Math.round((3500 + Math.floor(rng() * 6500)) * ctx.econMultiplier);
+          const bg = window.UVP_BACKGROUND_ENGINE
+            ? window.UVP_BACKGROUND_ENGINE.enrichEntity('crew', {
+              id: pid,
+              name: fullName,
+              role: pickedRole.role,
+              sea: ctx.sea,
+              culture: ctx.islandCulture,
+              summary: `${fullName} atua em ${ctx.islandName} (${ctx.sea}) como ${pickedRole.role.toLowerCase()} sem Akuma no Mi.`
+            }, { forGm: false })
+            : null;
+          candidate = {
+            id: pid,
+            name: fullName,
+            role: pickedRole.role,
+            age,
+            lockedAge: age,
+            combatant: Boolean(pickedRole.combatant && canBeCombatant),
+            orderLocked: false,
+            fixedOrder: false,
+            hasFruit: false,
+            voiceActor: pickedRole.voice,
+            timbre: pickedRole.timbre,
+            cost: rawCost,
+            culture: ctx.islandCulture,
+            islandCode: ctx.islandCode,
+            islandName: ctx.islandName,
+            source: 'procedural',
+            procedural: true,
+            popInspiration: bg ? bg.popInspiration : '',
+            bgOrigin: bg ? bg.origin : '',
+            bgHook: bg ? bg.hook : '',
+            loreSummary: bg ? bg.loreSummary : '',
+            generatedDay: ctx.worldDay
+          };
+        }
+      }
+
+      // Garante que não entra ator morto
+      if (window.UVP_WORLD_SYNC && window.UVP_WORLD_SYNC.isActorDead(candidate.id)) {
+        return { ok: false, reason: 'Candidato bloqueado por óbito irreversível.' };
+      }
+
+      pw.seq += 1;
+      pw.crewCandidates.unshift(candidate);
+      if (pw.crewCandidates.length > 40) pw.crewCandidates.length = 40;
+      if (!state.recruitCandidates.some(c => c.id === candidate.id || c.name === candidate.name)) {
+        state.recruitCandidates.unshift(candidate);
+      }
+      if (typeof enforceLockedAges === 'function') enforceLockedAges();
+
+      // Registra presença física na ilha atual se atracado
+      if (!ctx.isAtSea && window.UVP_LOCATION_PRESENCE_ENGINE && typeof window.UVP_LOCATION_PRESENCE_ENGINE.registerLocalPresence === 'function') {
+        window.UVP_LOCATION_PRESENCE_ENGINE.registerLocalPresence(ctx.islandCode, {
+          id: candidate.id,
+          name: candidate.name,
+          role: candidate.role + ' (Candidato)',
+          subPlaceId: ctx.subPlaceId || '',
+          subPlaceName: ctx.subPlaceName || 'Cais Principal',
+          source: 'procedural'
+        });
+      }
+
+      pw.history.unshift({ atDay: ctx.worldDay, kind: 'crew', id: candidate.id, label: candidate.name + ' (' + candidate.role + ')', islandCode: ctx.islandCode });
+      if (pw.history.length > 80) pw.history.length = 80;
+
+      if (window.UVP_CAUSALITY_ENGINE) {
+        window.UVP_CAUSALITY_ENGINE.recordCause({
+          type: 'PROCEDURAL_CREW_CANDIDATE',
+          label: 'Candidato procedural gerado: ' + candidate.name + ' (' + candidate.role + ')',
+          worldDay: ctx.worldDay,
+          entities: [candidate.id, ctx.islandCode],
+          engines: ['UVP_PROCEDURAL_ENGINE', 'UVP_BACKGROUND_ENGINE', 'UVP_LOCATION_PRESENCE_ENGINE']
+        });
+      }
+      if (tx) tx.queueEvent('PROCEDURAL_ENTITY_CREATED', { kind: 'crew', id: candidate.id, name: candidate.name, islandCode: ctx.islandCode }, { sourceEngine: 'UVP_PROCEDURAL_ENGINE' });
+      return { ok: true, candidate, recruitPhase: ctx.recruitPhase };
+    };
+
+    const r = runProcTx('Geração Procedural de Candidato', 'proc-crew-' + ctx.contextSeed + '-' + (o.salt || pw.seq), executeGen, o.persist);
+    return r.ok ? (r.result || { ok: true }) : { ok: false, reason: r.error || 'Falha na geração procedural de candidato.' };
+  }
+
+  function generateLocalNpc(opts) {
+    const o = opts || {};
+    const ctx = getProceduralContextSnapshot(Object.assign({}, o, { kind: 'npc' }));
+    if (ctx.isAtSea && !o.allowAtSea) {
+      return { ok: false, reason: 'Em mar aberto não é possível gerar moradores de ilha — use generateEncounter().' };
+    }
+    const pw = ensureProceduralState();
+    const rng = makePrng(ctx.contextSeed);
+
+    const executeGen = (tx) => {
+      pw.seq += 1;
+      const id = 'PROC-NPC-' + ctx.islandCode + '-' + pw.seq;
+      const name = pickPrng(rng, PROC_FIRST_NAMES) + ' ' + pickPrng(rng, PROC_EPITHETS);
+      const role = pickPrng(rng, PROC_LOCAL_ROLES);
+      const age = 19 + Math.floor(rng() * 38);
+      const bg = window.UVP_BACKGROUND_ENGINE
+        ? window.UVP_BACKGROUND_ENGINE.enrichEntity('npc', {
+          id,
+          name,
+          role,
+          sea: ctx.sea,
+          culture: ctx.islandCulture,
+          summary: `${name} vive e trabalha em ${ctx.islandName} (${ctx.sea}) sob a cultura ${ctx.islandCulture}.`
+        }, { forGm: false })
+        : null;
+      const npc = {
+        id,
+        name,
+        role,
+        age,
+        lockedAge: age,
+        alive: true,
+        status: 'ativo',
+        islandCode: ctx.islandCode,
+        island: ctx.islandName,
+        sea: ctx.sea,
+        culture: ctx.islandCulture,
+        subPlaceId: ctx.subPlaceId || '',
+        subPlaceName: ctx.subPlaceName || 'Cais Principal',
+        popInspiration: bg ? bg.popInspiration : '',
+        bgOrigin: bg ? bg.origin : '',
+        bgHook: bg ? bg.hook : '',
+        loreSummary: bg ? bg.loreSummary : '',
+        procedural: true,
+        generatedDay: ctx.worldDay
+      };
+
+      pw.localNpcs.unshift(npc);
+      if (pw.localNpcs.length > 80) pw.localNpcs.length = 80;
+      if (typeof enforceLockedAges === 'function') enforceLockedAges();
+
+      if (window.UVP_LOCATION_PRESENCE_ENGINE && typeof window.UVP_LOCATION_PRESENCE_ENGINE.registerLocalPresence === 'function') {
+        window.UVP_LOCATION_PRESENCE_ENGINE.registerLocalPresence(ctx.islandCode, {
+          id: npc.id,
+          name: npc.name,
+          role: npc.role,
+          subPlaceId: npc.subPlaceId,
+          subPlaceName: npc.subPlaceName,
+          source: 'procedural'
+        });
+      }
+      pw.history.unshift({ atDay: ctx.worldDay, kind: 'npc', id: npc.id, label: npc.name + ' (' + npc.role + ')', islandCode: ctx.islandCode });
+      if (pw.history.length > 80) pw.history.length = 80;
+
+      if (window.UVP_CAUSALITY_ENGINE) {
+        window.UVP_CAUSALITY_ENGINE.recordCause({
+          type: 'PROCEDURAL_NPC_CREATED',
+          label: 'NPC local gerado em ' + ctx.islandName + ': ' + npc.name,
+          worldDay: ctx.worldDay,
+          entities: [npc.id, ctx.islandCode],
+          engines: ['UVP_PROCEDURAL_ENGINE', 'UVP_LOCATION_PRESENCE_ENGINE', 'UVP_BACKGROUND_ENGINE']
+        });
+      }
+      if (tx) tx.queueEvent('PROCEDURAL_ENTITY_CREATED', { kind: 'npc', id: npc.id, name: npc.name, islandCode: ctx.islandCode }, { sourceEngine: 'UVP_PROCEDURAL_ENGINE' });
+      return { ok: true, npc };
+    };
+
+    const r = runProcTx('Geração Procedural de NPC Local', 'proc-npc-' + ctx.contextSeed + '-' + (o.salt || pw.seq), executeGen, o.persist);
+    return r.ok ? (r.result || { ok: true }) : { ok: false, reason: r.error || 'Falha na geração procedural de NPC.' };
+  }
+
+  function generateEncounter(opts) {
+    const o = opts || {};
+    const ctx = getProceduralContextSnapshot(Object.assign({}, o, { kind: 'encounter' }));
+    const pw = ensureProceduralState();
+    const rng = makePrng(ctx.contextSeed);
+
+    const executeGen = (tx) => {
+      pw.seq += 1;
+      const tpl = ctx.isAtSea ? pickPrng(rng, PROC_SEA_ENCOUNTERS) : pickPrng(rng, PROC_DOCK_ENCOUNTERS);
+      const id = 'PROC-ENC-' + (ctx.isAtSea ? 'SEA' : ctx.islandCode) + '-' + pw.seq;
+      const bg = window.UVP_BACKGROUND_ENGINE
+        ? window.UVP_BACKGROUND_ENGINE.enrichEntity(ctx.isAtSea ? 'faction' : 'subplace', {
+          id,
+          name: tpl.title,
+          role: tpl.role,
+          sea: ctx.sea,
+          culture: ctx.islandCulture,
+          summary: `${tpl.title} em ${ctx.isAtSea ? ('mar aberto do ' + ctx.sea) : ctx.islandName}: ${tpl.role}.`
+        }, { forGm: false })
+        : null;
+      const encounter = {
+        id,
+        title: tpl.title,
+        role: tpl.role,
+        kind: tpl.kind,
+        threat: tpl.threat,
+        mode: ctx.mode,
+        sea: ctx.sea,
+        islandCode: ctx.isAtSea ? null : ctx.islandCode,
+        islandName: ctx.isAtSea ? ('Mar aberto — ' + ctx.sea) : ctx.islandName,
+        subPlaceName: ctx.isAtSea ? 'Rota marítima' : (ctx.subPlaceName || 'Cais Principal'),
+        popInspiration: bg ? bg.popInspiration : '',
+        bgHook: bg ? bg.hook : '',
+        loreSummary: bg ? bg.loreSummary : '',
+        status: 'ativo',
+        generatedDay: ctx.worldDay
+      };
+
+      pw.encounters.unshift(encounter);
+      if (pw.encounters.length > 60) pw.encounters.length = 60;
+
+      if (ctx.isAtSea && window.UVP_LOCATION_PRESENCE_ENGINE && typeof window.UVP_LOCATION_PRESENCE_ENGINE.registerSeaEncounter === 'function') {
+        window.UVP_LOCATION_PRESENCE_ENGINE.registerSeaEncounter({
+          id: encounter.id,
+          name: encounter.title,
+          role: encounter.role,
+          threat: encounter.threat
+        });
+      }
+
+      pw.history.unshift({ atDay: ctx.worldDay, kind: 'encounter', id: encounter.id, label: encounter.title, islandCode: ctx.islandCode });
+      if (pw.history.length > 80) pw.history.length = 80;
+      if (tx) tx.queueEvent('PROCEDURAL_ENTITY_CREATED', { kind: 'encounter', id: encounter.id, title: encounter.title, mode: ctx.mode }, { sourceEngine: 'UVP_PROCEDURAL_ENGINE' });
+      return { ok: true, encounter };
+    };
+
+    const r = runProcTx('Geração Procedural de Encontro', 'proc-enc-' + ctx.contextSeed + '-' + (o.salt || pw.seq), executeGen, o.persist);
+    return r.ok ? (r.result || { ok: true }) : { ok: false, reason: r.error || 'Falha na geração procedural de encontro.' };
+  }
+
+  function generateContract(opts) {
+    const o = opts || {};
+    const ctx = getProceduralContextSnapshot(Object.assign({}, o, { kind: 'contract' }));
+    const pw = ensureProceduralState();
+    const rng = makePrng(ctx.contextSeed);
+
+    const executeGen = (tx) => {
+      pw.seq += 1;
+      const id = 'PROC-QST-' + ctx.islandCode + '-' + pw.seq;
+      const targets = ['Escolta de carga selada', 'Rastreamento de contrabandistas', 'Resgate de mapa náutico', 'Mediação de dívida de doca', 'Coleta de minério costeiro'];
+      const title = pickPrng(rng, targets) + ' em ' + ctx.islandName;
+      const payout = Math.round((6000 + Math.floor(rng() * 14000)) * ctx.econMultiplier);
+      const bg = window.UVP_BACKGROUND_ENGINE
+        ? window.UVP_BACKGROUND_ENGINE.enrichEntity('island', {
+          id,
+          name: title,
+          sea: ctx.sea,
+          culture: ctx.islandCulture,
+          summary: `Contrato local emitido em ${ctx.islandName} (${ctx.sea}) com pagamento de ${payout.toLocaleString('pt-BR')} B$.`
+        }, { forGm: false })
+        : null;
+      const contract = {
+        id,
+        title,
+        category: 'Contrato Procedural',
+        isMain: false,
+        status: 'ativa',
+        progressPct: 10,
+        islandCode: ctx.islandCode,
+        island: ctx.islandName,
+        sea: ctx.sea,
+        payoutBerries: payout,
+        econMultiplier: ctx.econMultiplier,
+        popInspiration: bg ? bg.popInspiration : '',
+        nextStep: bg ? bg.hook : 'Investigar o contratante no cais local.',
+        origin: 'Quadro de contratos de ' + ctx.islandName + ' (Dia ' + ctx.worldDay + ')',
+        impact: 'Rende ' + payout.toLocaleString('pt-BR') + ' B$ e altera reputação local.',
+        generatedDay: ctx.worldDay,
+        procedural: true
+      };
+
+      pw.contracts.unshift(contract);
+      if (pw.contracts.length > 50) pw.contracts.length = 50;
+      if (o.addToQuests !== false && Array.isArray(state.quests) && !state.quests.some(q => q.id === contract.id)) {
+        state.quests.push(contract);
+      }
+      pw.history.unshift({ atDay: ctx.worldDay, kind: 'contract', id: contract.id, label: contract.title, islandCode: ctx.islandCode });
+      if (pw.history.length > 80) pw.history.length = 80;
+      if (tx) tx.queueEvent('PROCEDURAL_ENTITY_CREATED', { kind: 'contract', id: contract.id, title: contract.title, islandCode: ctx.islandCode }, { sourceEngine: 'UVP_PROCEDURAL_ENGINE' });
+      return { ok: true, contract };
+    };
+
+    const r = runProcTx('Geração Procedural de Contrato', 'proc-qst-' + ctx.contextSeed + '-' + (o.salt || pw.seq), executeGen, o.persist);
+    return r.ok ? (r.result || { ok: true }) : { ok: false, reason: r.error || 'Falha na geração procedural de contrato.' };
+  }
+
+  function generateProceduralItem(opts) {
+    const o = opts || {};
+    const ctx = getProceduralContextSnapshot(Object.assign({}, o, { kind: 'item' }));
+    const pw = ensureProceduralState();
+    const rng = makePrng(ctx.contextSeed);
+
+    const executeGen = (tx) => {
+      pw.seq += 1;
+      const tpl = pickPrng(rng, PROC_ITEM_TEMPLATES);
+      const id = 'PROC-ITEM-' + ctx.islandCode + '-' + pw.seq;
+      const isFruit = Boolean(o.allowBlackMarketFruit === true);
+      const price = isFruit
+        ? (260000000 + Math.floor(rng() * 1400000000)) // Piso canônico 260M–5B B$
+        : Math.round(tpl.basePrice * ctx.econMultiplier);
+      const itemName = isFruit
+        ? ('Fruta Rara de Leilão Clandestino (' + ctx.sea + ')')
+        : (tpl.baseName + ' de ' + ctx.islandName);
+      // Trava inegociável: NUNCA duplica Manopla Arcana (ITEM-001 1/1)
+      if (/manopla\s+(arcana|do\s+rei|prot[óo]tipo)/i.test(itemName)) {
+        return { ok: false, reason: 'Bloqueado: ITEM-001 Manopla Arcana é única 1/1.' };
+      }
+      const bg = window.UVP_BACKGROUND_ENGINE
+        ? window.UVP_BACKGROUND_ENGINE.enrichEntity(isFruit ? 'fruit' : 'weapon', {
+          id,
+          name: itemName,
+          kind: isFruit ? 'Akuma no Mi' : tpl.kind,
+          tier: isFruit ? 'SS' : tpl.tier,
+          sea: ctx.sea,
+          culture: ctx.islandCulture,
+          background: tpl.note
+        }, { forGm: false })
+        : null;
+      const item = {
+        id,
+        name: itemName,
+        kind: isFruit ? 'Akuma no Mi' : tpl.kind,
+        tier: isFruit ? 'SS' : tpl.tier,
+        price,
+        sea: ctx.sea,
+        islandCode: ctx.islandCode,
+        isFruit,
+        popInspiration: bg ? bg.popInspiration : '',
+        bgOrigin: bg ? bg.origin : '',
+        signatureTrait: bg ? bg.signatureTrait : '',
+        bgHook: bg ? bg.hook : '',
+        loreSummary: bg ? bg.loreSummary : tpl.note,
+        procedural: true,
+        generatedDay: ctx.worldDay
+      };
+
+      pw.items.unshift(item);
+      if (pw.items.length > 60) pw.items.length = 60;
+      pw.history.unshift({ atDay: ctx.worldDay, kind: 'item', id: item.id, label: item.name, islandCode: ctx.islandCode });
+      if (pw.history.length > 80) pw.history.length = 80;
+      if (tx) tx.queueEvent('PROCEDURAL_ENTITY_CREATED', { kind: 'item', id: item.id, name: item.name, islandCode: ctx.islandCode }, { sourceEngine: 'UVP_PROCEDURAL_ENGINE' });
+      return { ok: true, item };
+    };
+
+    const r = runProcTx('Geração Procedural de Item/Arma', 'proc-item-' + ctx.contextSeed + '-' + (o.salt || pw.seq), executeGen, o.persist);
+    return r.ok ? (r.result || { ok: true }) : { ok: false, reason: r.error || 'Falha na geração procedural de item.' };
+  }
+
+  function generateIslandHook(opts) {
+    const o = opts || {};
+    const ctx = getProceduralContextSnapshot(Object.assign({}, o, { kind: 'hook' }));
+    const pw = ensureProceduralState();
+    const rng = makePrng(ctx.contextSeed);
+
+    const executeGen = (tx) => {
+      pw.seq += 1;
+      const id = 'PROC-HOOK-' + ctx.islandCode + '-' + pw.seq;
+      const patterns = [
+        `Marinheiros sussurram sobre um mapa cortado ao meio escondido perto de ${ctx.islandName}.`,
+        `Uma guilda ligada a ${ctx.islandCulture} procura intermediários discretos no porto.`,
+        `O preço de provisões oscilou (x${ctx.econMultiplier}) após um navio chegar sem bandeira no cais.`,
+        `Um veterano afirma ter visto marcas de combate de outro mar nos rochedos de ${ctx.islandName}.`
+      ];
+      const text = pickPrng(rng, patterns);
+      const bg = window.UVP_BACKGROUND_ENGINE
+        ? window.UVP_BACKGROUND_ENGINE.enrichEntity('island', { id, name: ctx.islandName, sea: ctx.sea, culture: ctx.islandCulture, summary: text }, { forGm: false })
+        : null;
+      const hookObj = {
+        id,
+        islandCode: ctx.islandCode,
+        islandName: ctx.islandName,
+        sea: ctx.sea,
+        text,
+        popInspiration: bg ? bg.popInspiration : '',
+        bgHook: bg ? bg.hook : '',
+        generatedDay: ctx.worldDay,
+        procedural: true
+      };
+      pw.islandHooks.unshift(hookObj);
+      if (pw.islandHooks.length > 50) pw.islandHooks.length = 50;
+      if (tx) tx.queueEvent('PROCEDURAL_ENTITY_CREATED', { kind: 'hook', id: hookObj.id, islandCode: ctx.islandCode }, { sourceEngine: 'UVP_PROCEDURAL_ENGINE' });
+      return { ok: true, hook: hookObj };
+    };
+
+    const r = runProcTx('Geração Procedural de Gancho Local', 'proc-hook-' + ctx.contextSeed + '-' + (o.salt || pw.seq), executeGen, o.persist);
+    return r.ok ? (r.result || { ok: true }) : { ok: false, reason: r.error || 'Falha na geração procedural de gancho.' };
+  }
+
+  function getProceduralSummary() {
+    const pw = ensureProceduralState();
+    const ctx = getProceduralContextSnapshot({});
+    return {
+      version: '7.0.0',
+      recruitPhase: ctx.recruitPhase,
+      nextRequiredTop3: ctx.nextRequiredTop3 ? ctx.nextRequiredTop3.name : null,
+      counts: {
+        crewCandidates: pw ? pw.crewCandidates.length : 0,
+        localNpcs: pw ? pw.localNpcs.length : 0,
+        encounters: pw ? pw.encounters.length : 0,
+        contracts: pw ? pw.contracts.length : 0,
+        items: pw ? pw.items.length : 0,
+        islandHooks: pw ? pw.islandHooks.length : 0
+      },
+      totalGenerated: pw ? pw.history.length : 0,
+      currentIsland: ctx.islandName,
+      mode: ctx.mode,
+      econMultiplier: ctx.econMultiplier
+    };
+  }
+
+  function auditProceduralIntegrity() {
+    const pw = ensureProceduralState();
+    const issues = [];
+    const seenIds = new Set();
+    const exclRe = /\b1522\b|\bCM\b|timeskip|multiverso|authorTruth|trueVersion|secretLayer/i;
+    const allBuckets = pw ? [
+      ...pw.crewCandidates,
+      ...pw.localNpcs,
+      ...pw.encounters,
+      ...pw.contracts,
+      ...pw.items,
+      ...pw.islandHooks
+    ] : [];
+
+    allBuckets.forEach(item => {
+      if (!item || !item.id) { issues.push('Entidade procedural sem ID.'); return; }
+      if (seenIds.has(item.id)) issues.push('ID procedural duplicado: ' + item.id);
+      seenIds.add(item.id);
+      if (window.UVP_WORLD_SYNC && window.UVP_WORLD_SYNC.isActorDead(item.id)) {
+        issues.push('Ator morto ainda ativo no pool procedural: ' + item.id);
+      }
+      if (/manopla\s+(arcana|do\s+rei|prot[óo]tipo)/i.test(String(item.name || ''))) {
+        issues.push('Violação de unicidade ITEM-001 em item procedural: ' + item.id);
+      }
+      if (item.isFruit && Number(item.price || 0) < 260000000) {
+        issues.push('Akuma no Mi procedural abaixo do piso canônico 260M B$: ' + item.id);
+      }
+      if (exclRe.test(JSON.stringify(item))) {
+        issues.push('Regressão EXCL/spoiler em entidade procedural: ' + item.id);
+      }
+    });
+
+    return {
+      ok: issues.length === 0,
+      checked: allBuckets.length,
+      issues
+    };
+  }
+
+  // Limpeza automática quando um ator morre ou uma ilha é destruída
+  if (window.UVP_EVENT_BUS && typeof window.UVP_EVENT_BUS.on === 'function') {
+    const onProcActorDied = (ev) => {
+      const deadId = String(ev && ev.payload && (ev.payload.npcId || ev.payload.actorId || ev.payload.id) || '').toUpperCase();
+      if (!deadId) return;
+      const pw = ensureProceduralState();
+      if (pw) {
+        pw.localNpcs = pw.localNpcs.filter(n => String(n.id || '').toUpperCase() !== deadId);
+        pw.crewCandidates = pw.crewCandidates.filter(c => String(c.id || '').toUpperCase() !== deadId);
+      }
+      if (typeof state !== 'undefined' && state && Array.isArray(state.recruitCandidates)) {
+        state.recruitCandidates = state.recruitCandidates.filter(c => String(c.id || '').toUpperCase() !== deadId);
+      }
+    };
+    window.UVP_EVENT_BUS.on('NPC_DIED', onProcActorDied);
+    window.UVP_EVENT_BUS.on('ACTOR_DIED', onProcActorDied);
+    window.UVP_EVENT_BUS.on('ISLAND_DESTROYED', (ev) => {
+      const locKey = String(ev && ev.payload && (ev.payload.locId || ev.payload.islandCode) || '').toUpperCase();
+      if (!locKey) return;
+      const pw = ensureProceduralState();
+      if (pw) {
+        pw.localNpcs = pw.localNpcs.filter(n => String(n.islandCode || '').toUpperCase() !== locKey);
+        pw.encounters = pw.encounters.filter(e => String(e.islandCode || '').toUpperCase() !== locKey);
+      }
+    });
+  }
+
+  window.UVP_PROCEDURAL_ENGINE = Object.freeze({
+    version: '7.0.0',
+    ensureState: ensureProceduralState,
+    getContextSnapshot: getProceduralContextSnapshot,
+    generateCrewCandidate,
+    generateLocalNpc,
+    generateEncounter,
+    generateContract,
+    generateProceduralItem,
+    generateIslandHook,
+    getProceduralSummary,
+    auditProceduralIntegrity
+  });
+
+  // ---------------------------------------------------------------------------
+  // 4F. UVP_VECTOR_MEMORY — Memória Vetorial Unificada (TF-IDF + 3-grams + BM25 + RRF)
+  //     Anti-Spoiler (public vs gm_only) · Decaimento Temporal · Testemunha · Sync Event Bus
+  // ---------------------------------------------------------------------------
+  const VEC_STOPWORDS = new Set([
+    'a', 'o', 'e', 'de', 'da', 'do', 'das', 'dos', 'em', 'no', 'na', 'nos', 'nas',
+    'um', 'uma', 'uns', 'umas', 'com', 'sem', 'por', 'para', 'que', 'se', 'ao', 'aos',
+    'as', 'os', 'ou', 'como', 'mais', 'menos', 'muito', 'muita', 'seu', 'sua', 'seus',
+    'suas', 'ele', 'ela', 'eles', 'elas', 'isso', 'isto', 'esse', 'essa', 'este', 'esta',
+    'foi', 'ser', 'sao', 'ter', 'tem', 'sobre', 'entre', 'apos', 'ate', 'onde', 'quando'
+  ]);
+
+  function vecNormText(str) {
+    return String(str || '')
+      .toLowerCase()
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '');
+  }
+
+  function vecTokenizeTerms(text) {
+    const raw = vecNormText(text).split(/[^a-z0-9_-]+/);
+    const out = [];
+    for (let i = 0; i < raw.length; i++) {
+      const tok = raw[i];
+      if (!tok || tok.length < 2) continue;
+      if (VEC_STOPWORDS.has(tok)) continue;
+      out.push(tok);
+      // Separa também tokens compostos por hífen/underscore (ex: ITEM-001 -> item, 001; segredo_alfa -> segredo, alfa)
+      if (tok.includes('-') || tok.includes('_')) {
+        const parts = tok.split(/[-_]+/);
+        for (let j = 0; j < parts.length; j++) {
+          if (parts[j].length >= 2 && !VEC_STOPWORDS.has(parts[j])) out.push(parts[j]);
+        }
+      }
+    }
+    return out;
+  }
+
+  function vecExtractFeatures(text) {
+    const terms = vecTokenizeTerms(text);
+    const tf = Object.create(null);
+    for (let i = 0; i < terms.length; i++) {
+      const w = terms[i];
+      tf[w] = (tf[w] || 0) + 1;
+      // Character 3-grams para recall semântico/morfológico
+      if (w.length >= 4 && w.length <= 24) {
+        for (let c = 0; c <= w.length - 3; c++) {
+          const ng = '~' + w.slice(c, c + 3);
+          tf[ng] = (tf[ng] || 0) + 0.35;
+        }
+      }
+    }
+    return { terms, tf, len: terms.length };
+  }
+
+  const _vecStore = {
+    docs: [],
+    byId: new Map(),
+    df: Object.create(null),
+    idf: Object.create(null),
+    avgDocLen: 1,
+    dirty: true,
+    rebuildCount: 0,
+    incrementalUpserts: 0,
+    lastBuildMs: 0,
+    lastSyncReason: 'init',
+    lastStateSig: ''
+  };
+
+  function computeVecStateSignature() {
+    if (typeof state === 'undefined' || !state) return '';
+    const m = state.meta || {};
+    const pw = state.proceduralWorld || {};
+    const ti = state.txInfra || {};
+    const v6 = state.enginesV6 || {};
+    return [
+      state.worldDay || 1,
+      m.sceneNumber || 0,
+      m.location || '',
+      (state.crew || []).length,
+      (state.npcs || []).length,
+      (state.quests || []).length,
+      (state.rumors || []).length,
+      (state.rumors && state.rumors[0] ? String(state.rumors[0].spreadVersion || '').slice(0, 18) : ''),
+      (state.journal || []).length,
+      (state.sceneArchive || []).length,
+      (state.shipInventory || []).length,
+      (state.fruits || []).length,
+      Object.keys(ti.deadActors || {}).length,
+      (ti.causalityGraph && ti.causalityGraph.order ? ti.causalityGraph.order.length : 0),
+      pw.seq || 0,
+      (v6.social && Array.isArray(v6.social.events) ? v6.social.events.length : 0)
+    ].join('|');
+  }
+
+  function sanitizeVecPublicText(txt) {
+    return String(txt || '')
+      .replace(/\b1522\b/g, 'tempos antigos')
+      .replace(/\bCM\b/g, 'Era Única')
+      .replace(/timeskip/gi, 'passagem natural')
+      .replace(/multiverso/gi, 'único oceano')
+      .replace(/authorTruth|trueVersion|secretLayer/gi, '')
+      .trim();
+  }
+
+  function buildCorpusDocuments() {
+    if (typeof state === 'undefined' || !state) return [];
+    const docs = [];
+    const curDay = Number(state.worldDay || 1);
+    const curSea = String((state.currentIsland && state.currentIsland.sea) || (state.meta && state.meta.startingSea) || 'East Blue');
+    const curIslCode = String((state.currentIsland && state.currentIsland.code) || '');
+
+    const addDoc = (d) => {
+      if (!d || !d.id) return;
+      const visibility = d.visibility === 'gm_only' ? 'gm_only' : 'public';
+      const rawTitle = String(d.title || d.id).slice(0, 140);
+      const rawText = String(d.text || '').slice(0, 900);
+      const title = visibility === 'public' ? sanitizeVecPublicText(rawTitle) : rawTitle;
+      const text = visibility === 'public' ? sanitizeVecPublicText(rawText) : rawText;
+      if (!title && !text) return;
+      docs.push({
+        id: String(d.id),
+        domain: String(d.domain || 'geral'),
+        kind: String(d.kind || 'Registro'),
+        layer: String(d.layer || 'memoria'),
+        visibility,
+        owner: String(d.owner || 'Mundo'),
+        witnesses: Array.isArray(d.witnesses) && d.witnesses.length ? d.witnesses.map(String) : [String(d.owner || 'Mundo')],
+        locationId: String(d.locationId || ''),
+        sea: String(d.sea || ''),
+        worldDay: typeof d.worldDay === 'number' ? d.worldDay : curDay,
+        importance: Math.max(1, Math.min(5, Number(d.importance || 3))),
+        title,
+        text
+      });
+    };
+
+    // 1. Cena atual, arquivo de cenas e diário de campanha
+    if (state.currentScene) {
+      const scText = [state.currentScene.premise || '']
+        .concat((state.currentScene.paragraphs || []).slice(0, 4).map(p => (p && p.text) || ''))
+        .join(' ');
+      addDoc({
+        id: 'scene:current:' + state.currentScene.id,
+        domain: 'scenes',
+        kind: 'Cena',
+        layer: 'curta',
+        owner: 'Tripulação',
+        locationId: curIslCode,
+        sea: curSea,
+        worldDay: curDay,
+        importance: 5,
+        title: 'Cena ' + state.currentScene.id + ': ' + (state.currentScene.title || ''),
+        text: scText
+      });
+    }
+    (state.sceneArchive || []).slice(0, 80).forEach((s, i) => {
+      addDoc({
+        id: 'scene:arc:' + (s.id || i),
+        domain: 'scenes',
+        kind: 'Cena Arquivada',
+        layer: 'media',
+        owner: 'Tripulação',
+        worldDay: Number(s.day || curDay),
+        importance: 4,
+        title: (s.id || ('Cena ' + (i + 1))) + ': ' + (s.title || ''),
+        text: (s.text || '') + ' ' + (s.choice ? ('Escolha: ' + s.choice) : '')
+      });
+    });
+    (state.journal || []).slice(0, 80).forEach((j, i) => {
+      addDoc({
+        id: 'journal:' + i + ':' + (j.scene || 0),
+        domain: 'scenes',
+        kind: 'Diário',
+        layer: 'media',
+        owner: 'Tripulação',
+        worldDay: Number(j.day || curDay),
+        importance: 4,
+        title: 'Cena ' + (j.scene || 0),
+        text: (j.decision || '') + ' ' + (j.consequence || '')
+      });
+    });
+
+    // 2. Tripulação, ordem canônica e diários individuais
+    (state.crew || []).forEach((m, i) => {
+      addDoc({
+        id: 'crew:' + (m.id || i),
+        domain: 'crew',
+        kind: 'Tripulante',
+        layer: 'memoria',
+        owner: m.name || 'Tripulação',
+        witnesses: ['Mundo', 'Tripulação', m.name || 'Tripulação'],
+        importance: 5,
+        title: (m.name || 'Tripulante') + ' (' + (m.role || '') + ')',
+        text: [m.role, m.culture, m.popInspiration, m.personality, m.bio, m.voiceActor].filter(Boolean).join(' ')
+      });
+    });
+    (state.recruitCandidates || []).forEach((rc, i) => {
+      addDoc({
+        id: 'candidate:' + (rc.id || i),
+        domain: 'crew',
+        kind: 'Candidato',
+        layer: 'curta',
+        owner: 'Mundo',
+        locationId: rc.islandCode || curIslCode,
+        importance: 3,
+        title: (rc.name || 'Candidato') + ' (' + (rc.role || '') + ')',
+        text: [rc.role, rc.culture, rc.popInspiration, rc.loreSummary, rc.bgHook].filter(Boolean).join(' ')
+      });
+    });
+    Object.entries(state.crewDiaries || {}).forEach(([cname, entries]) => {
+      (entries || []).slice(0, 15).forEach((e, idx) => {
+        addDoc({
+          id: 'diary:' + cname + ':' + idx,
+          domain: 'crew',
+          kind: 'Diário de Bordo',
+          layer: 'media',
+          owner: cname,
+          witnesses: [cname, 'Tripulação'],
+          worldDay: Number((e && e.day) || curDay),
+          importance: 4,
+          title: 'Diário de ' + cname,
+          text: typeof e === 'string' ? e : ((e && e.text) || '')
+        });
+      });
+    });
+
+    // 3. NPCs (state.npcs + UVP_ENGINES_V6.npcs + mortes causais)
+    (state.npcs || []).forEach((n, i) => {
+      const dead = n.alive === false || (window.UVP_WORLD_SYNC && window.UVP_WORLD_SYNC.isActorDead(n.id || n.name));
+      addDoc({
+        id: 'npc:' + (n.id || i),
+        domain: 'npcs',
+        kind: 'NPC',
+        layer: 'longa',
+        owner: 'Mundo',
+        witnesses: ['Mundo', n.name || ''],
+        locationId: n.island || '',
+        importance: dead ? 4 : 3,
+        title: n.name || 'NPC',
+        text: [n.role, n.culture, n.status, dead ? 'MORTO falecido baixa irreversível' : 'vivo', n.island, n.summary, n.memoryNote].filter(Boolean).join(' ')
+      });
+    });
+    const v6Npcs = (state.enginesV6 && state.enginesV6.npcs) || {};
+    Object.values(v6Npcs).forEach(a => {
+      if (!a || !a.id) return;
+      addDoc({
+        id: 'agent:' + a.id,
+        domain: 'npcs',
+        kind: 'Agente Vivo',
+        layer: 'curta',
+        owner: 'Mundo',
+        witnesses: ['Mundo', a.name || a.id],
+        locationId: a.locationId || '',
+        importance: a.status === 'morto' ? 5 : 4,
+        title: a.id + ' · ' + (a.name || a.id),
+        text: [a.faction, a.locationId, a.status, a.goal, a.lastAction].filter(Boolean).join(' ')
+      });
+    });
+    const deadActors = (state.txInfra && state.txInfra.deadActors) || {};
+    Object.values(deadActors).forEach(da => {
+      if (!da || !da.npcId) return;
+      addDoc({
+        id: 'death:' + da.npcId,
+        domain: 'causality',
+        kind: 'Óbito Causal',
+        layer: 'longa',
+        owner: 'Mundo',
+        locationId: da.locId || '',
+        worldDay: Number(da.day || curDay),
+        importance: 5,
+        title: 'Morte irreversível de ' + da.npcId,
+        text: [da.npcId, da.locId, da.causeText, 'morto falecido óbito irreversível'].filter(Boolean).join(' ')
+      });
+    });
+
+    // 4. Story cards, facções, missões, rumores (SEPARAÇÃO ESTRITA public vs gm_only!), notícias Morgans
+    (state.storyCards || []).forEach((c, i) => {
+      addDoc({
+        id: 'card:' + (c.id || i),
+        domain: 'lore',
+        kind: 'Story Card',
+        layer: 'memoria',
+        importance: 4,
+        title: c.title || 'Card',
+        text: (c.keys || '') + ' ' + (c.text || '')
+      });
+    });
+    (state.factions || []).forEach((f, i) => {
+      addDoc({
+        id: 'fac:' + (f.id || i),
+        domain: 'factions',
+        kind: 'Facção',
+        layer: 'longa',
+        sea: f.region || '',
+        importance: 3,
+        title: f.name || 'Facção',
+        text: [f.culture, f.region, f.relation, f.lastAction].filter(Boolean).join(' ')
+      });
+    });
+    (state.quests || []).forEach((q, i) => {
+      addDoc({
+        id: 'quest:' + (q.id || i),
+        domain: 'quests',
+        kind: 'Missão',
+        layer: 'media',
+        owner: q.owner || 'Tripulação',
+        locationId: q.islandCode || q.island || '',
+        importance: q.isMain ? 5 : 4,
+        title: q.title || 'Missão',
+        text: [q.category, q.status, q.island, q.nextStep, q.impact, q.linkedNpc, q.linkedItem, q.popInspiration].filter(Boolean).join(' ')
+      });
+    });
+    (state.rumors || []).forEach((r, i) => {
+      // Camada pública: APENAS spreadVersion / text público
+      const pubTxt = [r.spreadVersion || r.text || '', r.source || ''].filter(Boolean).join(' ');
+      if (pubTxt) {
+        addDoc({
+          id: 'rumor:pub:' + (r.id || i),
+          domain: 'social',
+          kind: 'Rumor',
+          layer: 'media',
+          visibility: 'public',
+          importance: 3,
+          title: r.source || r.title || 'Rumor',
+          text: pubTxt
+        });
+      }
+      // Camada GM-only: trueVersion isolado e jamais exposto ao jogador!
+      if (r.trueVersion) {
+        addDoc({
+          id: 'rumor:gm:' + (r.id || i),
+          domain: 'social',
+          kind: 'Rumor',
+          layer: 'memoria',
+          visibility: 'gm_only',
+          importance: 5,
+          title: (r.source || r.title || 'Rumor') + ' (Verdade do Autor)',
+          text: String(r.trueVersion)
+        });
+      }
+    });
+    (state.morgansNews || []).slice(0, 30).forEach((n, i) => {
+      addDoc({
+        id: 'news:' + (n.id || i),
+        domain: 'social',
+        kind: 'Jornal Morgans',
+        layer: 'media',
+        worldDay: Number(n.day || curDay),
+        importance: 4,
+        title: n.headline || n.title || 'Notícia',
+        text: [n.body || n.text || '', n.scope || ''].filter(Boolean).join(' ')
+      });
+    });
+
+    // 5. Ilha atual + visitadas + 116 entidades da Expansão Colossal (public vs gm_only!)
+    if (state.currentIsland) {
+      const ci = state.currentIsland;
+      const ibg = window.UVP_BACKGROUND_ENGINE ? window.UVP_BACKGROUND_ENGINE.enrichEntity('island', ci, { forGm: false }) : null;
+      addDoc({
+        id: 'island:current:' + (ci.code || ci.name),
+        domain: 'islands',
+        kind: 'Ilha Atual',
+        layer: 'curta',
+        locationId: ci.code || '',
+        sea: ci.sea || curSea,
+        importance: 5,
+        title: (ci.name || 'Ilha Atual') + ' (' + (ci.sea || curSea) + ')',
+        text: [ci.code, ci.sea, ci.culture, ci.islandType, ci.gov, ibg ? (ibg.popInspiration + ' ' + ibg.origin + ' ' + ibg.hook) : ''].filter(Boolean).join(' ')
+      });
+    }
+    if (typeof ALL_ISLANDS !== 'undefined' && Array.isArray(state.visitedIslands) && state.visitedIslands.length) {
+      const vSet = new Set(state.visitedIslands);
+      ALL_ISLANDS.filter(isl => vSet.has(isl.code)).slice(0, 40).forEach(isl => {
+        addDoc({
+          id: 'island:vis:' + isl.code,
+          domain: 'islands',
+          kind: 'Ilha Visitada',
+          layer: 'longa',
+          locationId: isl.code,
+          sea: isl.sea || '',
+          importance: 4,
+          title: isl.name + ' (' + isl.sea + ')',
+          text: [isl.code, isl.culture, isl.islandType, isl.tier].filter(Boolean).join(' ')
+        });
+      });
+    }
+    if (window.UVP_EXPANSAO_COLOSSAL && window.UVP_EXPANSAO_COLOSSAL.db) {
+      const db = window.UVP_EXPANSAO_COLOSSAL.db;
+      const groups = [
+        ['locations', 'Ilha-Âncora', 'islands'],
+        ['organizations', 'Organização', 'factions'],
+        ['chars', 'Personagem Original', 'npcs'],
+        ['npcs', 'NPC Canônico', 'npcs'],
+        ['items', 'Artefato/Item', 'items'],
+        ['powerSystems', 'Sistema de Poder', 'powers'],
+        ['techniques', 'Técnica', 'powers'],
+        ['events', 'Evento Vivo', 'world'],
+        ['mysteries', 'Mistério', 'mysteries']
+      ];
+      groups.forEach(([key, kindLabel, dom]) => {
+        const list = Array.isArray(db[key]) ? db[key] : [];
+        list.forEach(ent => {
+          if (!ent || !ent.id) return;
+          const pubSummary = ent.publicKnowledge || ent.publicSummary || ent.summary || ent.ideology || ent.description || ent.consequences || ent.question || '';
+          addDoc({
+            id: 'exp:pub:' + ent.id,
+            domain: dom,
+            kind: kindLabel,
+            layer: 'memoria',
+            visibility: 'public',
+            locationId: ent.sea ? ent.id : '',
+            sea: ent.sea || '',
+            importance: 4,
+            title: ent.id + ' · ' + (ent.name || ent.title || ent.question || ent.id),
+            text: [ent.id, ent.sea, ent.role, ent.rarity, pubSummary].filter(Boolean).join(' ')
+          });
+          if (ent.authorTruth || ent.secretLayer) {
+            addDoc({
+              id: 'exp:gm:' + ent.id,
+              domain: dom,
+              kind: kindLabel + ' (Verdade GM)',
+              layer: 'memoria',
+              visibility: 'gm_only',
+              importance: 5,
+              title: ent.id + ' · Verdade do Autor',
+              text: String(ent.authorTruth || ent.secretLayer)
+            });
+          }
+        });
+      });
+    }
+
+    // 6. Inventário, frutas, mercado negro, lore geral
+    (state.shipInventory || []).forEach((it, i) => {
+      addDoc({
+        id: 'inv:' + (it.id || i),
+        domain: 'items',
+        kind: 'Inventário',
+        layer: 'curta',
+        owner: 'Tripulação',
+        importance: 3,
+        title: it.item || it.name || 'Item',
+        text: [it.item, it.name, it.kind, it.owner, it.note].filter(Boolean).join(' ')
+      });
+    });
+    (state.fruits || []).forEach((fr, i) => {
+      addDoc({
+        id: 'fruit:' + (fr.id || i),
+        domain: 'powers',
+        kind: 'Akuma no Mi',
+        layer: 'memoria',
+        importance: 4,
+        title: fr.name || 'Akuma no Mi',
+        text: [fr.type, fr.status, fr.sea, fr.cost, fr.rumorNote, fr.desc].filter(Boolean).join(' ')
+      });
+    });
+    if (typeof MASSIVE_WORLD_LORE !== 'undefined' && MASSIVE_WORLD_LORE.overview) {
+      addDoc({
+        id: 'lore:world:overview',
+        domain: 'lore',
+        kind: 'Lore do Mundo',
+        layer: 'memoria',
+        importance: 4,
+        title: 'Era Única — Oceano Único Multiculturas',
+        text: MASSIVE_WORLD_LORE.overview + ' ' + (MASSIVE_WORLD_LORE.pillars || []).map(p => p.title + ' ' + p.text).join(' ')
+      });
+    }
+
+    // 7. Grafo causal + Entidades do Motor Procedural (UVP_PROCEDURAL_ENGINE)
+    const cg = state.txInfra && state.txInfra.causalityGraph;
+    if (cg && Array.isArray(cg.order)) {
+      cg.order.slice(0, 60).forEach(nid => {
+        const n = cg.nodes && cg.nodes[nid];
+        if (!n) return;
+        addDoc({
+          id: 'cause:' + n.id,
+          domain: 'causality',
+          kind: 'Cadeia Causal',
+          layer: 'longa',
+          worldDay: Number(n.worldDay || curDay),
+          importance: 4,
+          title: n.type + ' · ' + (n.label || n.id),
+          text: [n.type, n.label, (n.entities || []).join(' '), (n.engines || []).join(' ')].filter(Boolean).join(' ')
+        });
+      });
+    }
+    const pw = state.proceduralWorld;
+    if (pw && typeof pw === 'object') {
+      (pw.localNpcs || []).forEach(n => addDoc({
+        id: 'proc:' + n.id, domain: 'procedural', kind: 'NPC Procedural', layer: 'curta',
+        locationId: n.islandCode || '', sea: n.sea || '', worldDay: n.generatedDay || curDay, importance: 4,
+        title: n.name + ' (' + n.role + ')',
+        text: [n.island, n.subPlaceName, n.culture, n.popInspiration, n.loreSummary, n.bgHook].filter(Boolean).join(' ')
+      }));
+      (pw.encounters || []).forEach(e => addDoc({
+        id: 'proc:' + e.id, domain: 'procedural', kind: 'Encontro Procedural', layer: 'curta',
+        locationId: e.islandCode || '', sea: e.sea || '', worldDay: e.generatedDay || curDay, importance: 4,
+        title: e.title + ' (' + e.mode + ')',
+        text: [e.role, e.threat, e.islandName, e.popInspiration, e.loreSummary, e.bgHook].filter(Boolean).join(' ')
+      }));
+      (pw.contracts || []).forEach(c => addDoc({
+        id: 'proc:' + c.id, domain: 'procedural', kind: 'Contrato Procedural', layer: 'media',
+        locationId: c.islandCode || '', sea: c.sea || '', worldDay: c.generatedDay || curDay, importance: 4,
+        title: c.title,
+        text: [c.island, c.nextStep, c.impact, c.popInspiration].filter(Boolean).join(' ')
+      }));
+      (pw.items || []).forEach(it => addDoc({
+        id: 'proc:' + it.id, domain: 'procedural', kind: 'Item Procedural', layer: 'media',
+        locationId: it.islandCode || '', sea: it.sea || '', worldDay: it.generatedDay || curDay, importance: 3,
+        title: it.name,
+        text: [it.kind, it.tier, it.popInspiration, it.bgOrigin, it.loreSummary, it.bgHook].filter(Boolean).join(' ')
+      }));
+      (pw.islandHooks || []).forEach(h => addDoc({
+        id: 'proc:' + h.id, domain: 'procedural', kind: 'Gancho Procedural', layer: 'curta',
+        locationId: h.islandCode || '', sea: h.sea || '', worldDay: h.generatedDay || curDay, importance: 3,
+        title: 'Gancho em ' + h.islandName,
+        text: [h.text, h.popInspiration, h.bgHook].filter(Boolean).join(' ')
+      }));
+    }
+
+    return docs;
+  }
+
+  function finalizeIndexVectors(docs) {
+    const t0 = (typeof performance !== 'undefined' && performance.now) ? performance.now() : Date.now();
+    const df = Object.create(null);
+    let totalLen = 0;
+
+    const prepared = docs.map(d => {
+      const feat = vecExtractFeatures(d.title + ' ' + d.text + ' ' + d.kind + ' ' + d.domain);
+      totalLen += feat.len;
+      for (const k in feat.tf) {
+        df[k] = (df[k] || 0) + 1;
+      }
+      return Object.assign({}, d, { _tf: feat.tf, _len: feat.len, _norm: 1 });
+    });
+
+    const N = Math.max(1, prepared.length);
+    const idf = Object.create(null);
+    for (const k in df) {
+      idf[k] = Math.log(1 + (N - df[k] + 0.5) / (df[k] + 0.5));
+    }
+
+    for (let i = 0; i < prepared.length; i++) {
+      const d = prepared[i];
+      let sumSq = 0;
+      for (const k in d._tf) {
+        const w = Math.log(1 + d._tf[k]) * (idf[k] || 0.1);
+        sumSq += w * w;
+      }
+      d._norm = Math.sqrt(sumSq) || 1;
+    }
+
+    _vecStore.docs = prepared;
+    _vecStore.byId = new Map(prepared.map(d => [d.id, d]));
+    _vecStore.df = df;
+    _vecStore.idf = idf;
+    _vecStore.avgDocLen = Math.max(1, totalLen / N);
+    _vecStore.dirty = false;
+    _vecStore.rebuildCount += 1;
+    _vecStore.lastBuildMs = Number((((typeof performance !== 'undefined' && performance.now) ? performance.now() : Date.now()) - t0).toFixed(2));
+    _vecStore.lastStateSig = computeVecStateSignature();
+
+    if (typeof state !== 'undefined' && state) {
+      state.vectorMemoryMeta = {
+        version: '7.0.0',
+        docCount: prepared.length,
+        publicCount: prepared.filter(d => d.visibility === 'public').length,
+        gmOnlyCount: prepared.filter(d => d.visibility === 'gm_only').length,
+        vocabSize: Object.keys(df).length,
+        rebuildCount: _vecStore.rebuildCount,
+        incrementalUpserts: _vecStore.incrementalUpserts,
+        lastBuildMs: _vecStore.lastBuildMs,
+        lastSyncReason: _vecStore.lastSyncReason
+      };
+    }
+    return prepared.length;
+  }
+
+  function rebuildVectorIndex(reason) {
+    _vecStore.lastSyncReason = String(reason || 'manual');
+    const docs = buildCorpusDocuments();
+    return finalizeIndexVectors(docs);
+  }
+
+  function ensureVectorFresh() {
+    const sig = computeVecStateSignature();
+    if (_vecStore.dirty || !_vecStore.docs.length || sig !== _vecStore.lastStateSig) {
+      rebuildVectorIndex(_vecStore.dirty ? _vecStore.lastSyncReason : 'state-changed');
+    }
+  }
+
+  function upsertVectorDocument(doc) {
+    if (!doc || !doc.id) return false;
+    ensureVectorFresh();
+    const visibility = doc.visibility === 'gm_only' ? 'gm_only' : 'public';
+    const title = visibility === 'public' ? sanitizeVecPublicText(doc.title || doc.id) : String(doc.title || doc.id);
+    const text = visibility === 'public' ? sanitizeVecPublicText(doc.text || '') : String(doc.text || '');
+    const feat = vecExtractFeatures(title + ' ' + text + ' ' + (doc.kind || '') + ' ' + (doc.domain || ''));
+    const N = Math.max(1, _vecStore.docs.length + 1);
+    let sumSq = 0;
+    for (const k in feat.tf) {
+      if (!_vecStore.df[k]) {
+        _vecStore.df[k] = 1;
+        _vecStore.idf[k] = Math.log(1 + (N - 0.5) / 1.5);
+      }
+      const w = Math.log(1 + feat.tf[k]) * (_vecStore.idf[k] || 0.5);
+      sumSq += w * w;
+    }
+    const entry = {
+      id: String(doc.id),
+      domain: String(doc.domain || 'dynamic'),
+      kind: String(doc.kind || 'Memória'),
+      layer: String(doc.layer || 'curta'),
+      visibility,
+      owner: String(doc.owner || 'Mundo'),
+      witnesses: Array.isArray(doc.witnesses) && doc.witnesses.length ? doc.witnesses.map(String) : [String(doc.owner || 'Mundo')],
+      locationId: String(doc.locationId || ''),
+      sea: String(doc.sea || ''),
+      worldDay: typeof doc.worldDay === 'number' ? doc.worldDay : Number((typeof state !== 'undefined' && state && state.worldDay) || 1),
+      importance: Math.max(1, Math.min(5, Number(doc.importance || 3))),
+      title,
+      text,
+      _tf: feat.tf,
+      _len: feat.len,
+      _norm: Math.sqrt(sumSq) || 1
+    };
+    const existingIdx = _vecStore.docs.findIndex(x => x.id === entry.id);
+    if (existingIdx >= 0) _vecStore.docs[existingIdx] = entry;
+    else _vecStore.docs.push(entry);
+    _vecStore.byId.set(entry.id, entry);
+    _vecStore.incrementalUpserts += 1;
+    if (typeof state !== 'undefined' && state && state.vectorMemoryMeta) {
+      state.vectorMemoryMeta.docCount = _vecStore.docs.length;
+      state.vectorMemoryMeta.incrementalUpserts = _vecStore.incrementalUpserts;
+    }
+    return true;
+  }
+
+  function searchVectorMemory(query, opts) {
+    const o = opts || {};
+    const qStr = String(query || '').trim();
+    if (!qStr) return [];
+    ensureVectorFresh();
+
+    const qFeat = vecExtractFeatures(qStr);
+    const qKeys = Object.keys(qFeat.tf);
+    if (!qKeys.length) return [];
+
+    const allowGm = Boolean(o.forGm === true || o.includeHiddenTruth === true);
+    const witness = o.witness ? String(o.witness).trim() : '';
+    const domainFilter = o.domain ? String(o.domain).trim().toLowerCase() : '';
+    const topK = Math.max(1, Math.min(40, Number(o.topK || 10)));
+    const curDay = Number((typeof state !== 'undefined' && state && state.worldDay) || 1);
+    const boostLoc = String(o.locationId || '').toLowerCase();
+    const boostSea = String(o.sea || '').toLowerCase();
+
+    // Vetor TF-IDF da consulta
+    let qNormSq = 0;
+    const qVec = Object.create(null);
+    for (let i = 0; i < qKeys.length; i++) {
+      const k = qKeys[i];
+      const w = Math.log(1 + qFeat.tf[k]) * (_vecStore.idf[k] || 1.2);
+      qVec[k] = w;
+      qNormSq += w * w;
+    }
+    const qNorm = Math.sqrt(qNormSq) || 1;
+    const k1 = 1.5;
+    const b = 0.75;
+    const avgLen = _vecStore.avgDocLen || 1;
+
+    const scored = [];
+    for (let i = 0; i < _vecStore.docs.length; i++) {
+      const d = _vecStore.docs[i];
+      if (!allowGm && d.visibility === 'gm_only') continue;
+      if (domainFilter && d.domain.toLowerCase() !== domainFilter) continue;
+      if (witness && d.owner !== 'Mundo' && d.owner !== witness && !(d.witnesses || []).includes(witness)) continue;
+
+      let dot = 0;
+      let bm25 = 0;
+      for (let j = 0; j < qKeys.length; j++) {
+        const k = qKeys[j];
+        const dtf = d._tf[k];
+        if (!dtf) continue;
+        const idf = _vecStore.idf[k] || 0.5;
+        dot += qVec[k] * (Math.log(1 + dtf) * idf);
+        if (k[0] !== '~') {
+          bm25 += idf * ((dtf * (k1 + 1)) / (dtf + k1 * (1 - b + b * (d._len / avgLen))));
+        }
+      }
+      const cosine = dot / (qNorm * d._norm);
+      if (cosine <= 0.015 && bm25 <= 0.05) continue;
+
+      const dayAge = Math.max(0, curDay - Number(d.worldDay || curDay));
+      const temporalDecay = Math.exp(-0.018 * dayAge);
+      const locBoost = (boostLoc && d.locationId && d.locationId.toLowerCase() === boostLoc) ? 1.18 : 1;
+      const seaBoost = (boostSea && d.sea && d.sea.toLowerCase() === boostSea) ? 1.08 : 1;
+      scored.push({ doc: d, cosine, bm25, temporalDecay, contextBoost: locBoost * seaBoost });
+    }
+
+    if (!scored.length) return [];
+
+    // Reciprocal Rank Fusion (RRF) entre cosseno vetorial TF-IDF+3grams e BM25 lexical
+    const byVec = scored.slice().sort((a, b) => b.cosine - a.cosine);
+    const byBm25 = scored.slice().sort((a, b) => b.bm25 - a.bm25);
+    const rrfMap = new Map();
+    byVec.forEach((x, idx) => rrfMap.set(x.doc.id, (rrfMap.get(x.doc.id) || 0) + 1 / (60 + idx)));
+    byBm25.forEach((x, idx) => rrfMap.set(x.doc.id, (rrfMap.get(x.doc.id) || 0) + 1 / (60 + idx)));
+
+    return scored
+      .map(x => {
+        const rrf = rrfMap.get(x.doc.id) || 0;
+        const finalScore = ((rrf * 35) + (x.cosine * 0.85) + Math.min(1, x.bm25 / 12) * 0.45) * (0.78 + 0.22 * x.temporalDecay) * (0.85 + 0.05 * x.doc.importance) * x.contextBoost;
+        return {
+          id: x.doc.id,
+          domain: x.doc.domain,
+          kind: x.doc.kind,
+          layer: x.doc.layer,
+          visibility: x.doc.visibility,
+          owner: x.doc.owner,
+          locationId: x.doc.locationId,
+          sea: x.doc.sea,
+          worldDay: x.doc.worldDay,
+          title: x.doc.title,
+          text: x.doc.text,
+          cosine: Number(x.cosine.toFixed(4)),
+          bm25: Number(x.bm25.toFixed(4)),
+          score: Number(finalScore.toFixed(4))
+        };
+      })
+      .sort((a, b) => b.score - a.score)
+      .slice(0, topK);
+  }
+
+  function retrieveContextForScene(opts) {
+    const o = opts || {};
+    const s = o.state || (typeof state !== 'undefined' ? state : null);
+    if (!s) return [];
+    const isl = s.currentIsland || {};
+    const activeQ = (s.quests || []).find(q => q && q.status === 'ativa');
+    const crewStr = (s.crew || []).slice(0, 4).map(c => c.name).join(' ');
+    const queryParts = [
+      o.query || '',
+      isl.name || (s.meta && s.meta.location) || '',
+      isl.sea || (s.meta && s.meta.startingSea) || '',
+      isl.culture || '',
+      activeQ ? activeQ.title : '',
+      crewStr
+    ].filter(Boolean).join(' ');
+
+    // Camada narrativa é SEMPRE anti-spoiler (forGm: false)
+    return searchVectorMemory(queryParts, {
+      forGm: false,
+      includeHiddenTruth: false,
+      locationId: isl.code || '',
+      sea: isl.sea || '',
+      topK: Number(o.topK || 5)
+    });
+  }
+
+  function getVectorMemoryStats() {
+    ensureVectorFresh();
+    return {
+      version: '7.0.0',
+      docCount: _vecStore.docs.length,
+      publicCount: _vecStore.docs.filter(d => d.visibility === 'public').length,
+      gmOnlyCount: _vecStore.docs.filter(d => d.visibility === 'gm_only').length,
+      vocabSize: Object.keys(_vecStore.df).length,
+      rebuildCount: _vecStore.rebuildCount,
+      incrementalUpserts: _vecStore.incrementalUpserts,
+      lastBuildMs: _vecStore.lastBuildMs,
+      lastSyncReason: _vecStore.lastSyncReason
+    };
+  }
+
+  function auditVectorMemoryIntegrity() {
+    ensureVectorFresh();
+    const issues = [];
+    const pubDocs = _vecStore.docs.filter(d => d.visibility === 'public');
+    const exclRe = /\b1522\b|\bCM\b|timeskip|multiverso|authorTruth|trueVersion|secretLayer/i;
+    pubDocs.forEach(d => {
+      if (exclRe.test(d.title + ' ' + d.text)) {
+        issues.push('Vazamento EXCL/spoiler em documento público: ' + d.id);
+      }
+    });
+    // Verifica que busca pública nunca devolve doc gm_only
+    const gmProbe = searchVectorMemory('Verdade do Autor', { forGm: false, topK: 10 });
+    if (gmProbe.some(h => h.visibility === 'gm_only')) {
+      issues.push('Consulta pública retornou documento gm_only!');
+    }
+    return {
+      ok: issues.length === 0,
+      docCount: _vecStore.docs.length,
+      publicCount: pubDocs.length,
+      gmOnlyCount: _vecStore.docs.length - pubDocs.length,
+      vocabSize: Object.keys(_vecStore.df).length,
+      issues
+    };
+  }
+
+  // Sincronização incremental em tempo real via UVP_EVENT_BUS
+  if (window.UVP_EVENT_BUS && typeof window.UVP_EVENT_BUS.on === 'function') {
+    const syncEvents = [
+      'SCENE_ADVANCED', 'ISLAND_CHANGED', 'CREW_RECRUITED', 'NPC_DIED', 'ACTOR_DIED',
+      'ISLAND_DESTROYED', 'PROCEDURAL_ENTITY_CREATED', 'SECRET_DISCOVERED',
+      'VOYAGE_STARTED', 'VOYAGE_ARRIVED', 'DAY_ADVANCED', 'ITEM_CRAFTED', 'ECONOMY_UPDATED'
+    ];
+    syncEvents.forEach(evName => {
+      window.UVP_EVENT_BUS.on(evName, (ev) => {
+        _vecStore.dirty = true;
+        _vecStore.lastSyncReason = evName;
+        const p = (ev && ev.payload) || {};
+        if (evName === 'PROCEDURAL_ENTITY_CREATED' && p.id) {
+          upsertVectorDocument({
+            id: 'proc:' + p.id,
+            domain: 'procedural',
+            kind: 'Procedural (' + (p.kind || 'entidade') + ')',
+            layer: 'curta',
+            visibility: 'public',
+            locationId: p.islandCode || '',
+            importance: 4,
+            title: p.name || p.title || p.id,
+            text: [p.kind, p.name, p.title, p.islandCode, p.mode].filter(Boolean).join(' ')
+          });
+        } else if (evName === 'NPC_DIED' && p.npcId) {
+          upsertVectorDocument({
+            id: 'death:' + p.npcId,
+            domain: 'causality',
+            kind: 'Óbito Causal',
+            layer: 'longa',
+            visibility: 'public',
+            locationId: p.locId || '',
+            importance: 5,
+            title: 'Morte irreversível de ' + p.npcId,
+            text: p.npcId + ' morreu em ' + (p.locId || 'mar') + ' morto falecido óbito irreversível'
+          });
+        }
+      });
+    });
+  }
+
+  window.UVP_VECTOR_MEMORY = Object.freeze({
+    version: '7.0.0',
+    rebuildIndex: rebuildVectorIndex,
+    upsertDocument: upsertVectorDocument,
+    search: searchVectorMemory,
+    retrieveContextForScene,
+    getStats: getVectorMemoryStats,
+    auditIntegrity: auditVectorMemoryIntegrity,
+    markDirty: (reason) => { _vecStore.dirty = true; _vecStore.lastSyncReason = String(reason || 'dirty'); }
+  });
+
+  // ---------------------------------------------------------------------------
+  // 5. PAINEL DE AUDITORIA CAUSAL & SAÚDE NA MESA DO MESTRE
+  // ---------------------------------------------------------------------------
+  function renderMesaCausalPanel(container) {
+    if (!container) return;
+    const ti = ensureInfraState();
+    if (!ti) return;
+    const health = getSystemHealthReport();
+    const recentTx = ti.transactions.slice(0, 6);
+    const recentNodes = ti.causalityGraph.order.slice(0, 6).map(id => ti.causalityGraph.nodes[id]).filter(Boolean);
+
+    let host = container.querySelector('#uvp-causal-audit-host');
+    if (!host) {
+      host = document.createElement('div');
+      host.id = 'uvp-causal-audit-host';
+      container.appendChild(host);
+    }
+
+    host.innerHTML =
+      '<div class="card p-4 mt-4 border-sky-500/40 space-y-3 text-xs">' +
+        '<div class="flex flex-wrap items-center justify-between gap-2">' +
+          '<div>' +
+            '<div class="text-[11px] text-sky-300/80">Infraestrutura P0 · Transações Atômicas · Grafo Causal · Event Bus</div>' +
+            '<h3 class="font-display text-sm font-semibold text-sky-200">Auditoria Causal e Integridade Global</h3>' +
+          '</div>' +
+          '<div class="flex flex-wrap gap-1.5">' +
+            '<button type="button" id="cau-btn-audit" class="px-2.5 py-1 rounded bg-sky-500/20 border border-sky-400/40 text-sky-200">Auditar grafo causal</button>' +
+            '<button type="button" id="cau-btn-attack" class="px-2.5 py-1 rounded bg-amber-500/20 border border-amber-400/40 text-amber-200">Testar cadeia naval</button>' +
+            '<button type="button" id="cau-btn-rollback" class="px-2.5 py-1 rounded bg-rose-500/20 border border-rose-400/40 text-rose-200">Testar rollback seguro</button>' +
+          '</div>' +
+        '</div>' +
+        '<div class="grid md:grid-cols-4 gap-2 text-[11px] tabular-nums">' +
+          '<div class="p-2 rounded bg-slate-950 border border-slate-800">Transações: <strong>' + health.txStats.committed + '</strong> OK · ' + health.txStats.rolledBack + ' revertidas (v' + health.txStats.txVersion + ')</div>' +
+          '<div class="p-2 rounded bg-slate-950 border border-slate-800">Event Bus: <strong>' + health.busStats.processed + '</strong> processados · ' + health.busStats.deduped + ' dedup</div>' +
+          '<div class="p-2 rounded bg-slate-950 border border-slate-800">Grafo causal: <strong>' + health.causality.nodeCount + '</strong> nós · ' + (health.causality.ok ? 'íntegro' : 'alerta') + '</div>' +
+          '<div class="p-2 rounded bg-slate-950 border border-slate-800">Códex único: <strong>' + health.codex.uniqueIds + '/116</strong> · ' + health.codex.brokenRefsCount + ' refs órfãs</div>' +
+        '</div>' +
+        '<div class="grid md:grid-cols-2 gap-3">' +
+          '<div class="p-3 rounded bg-slate-950 border border-slate-800 space-y-1 max-h-44 overflow-y-auto scroll-thin">' +
+            '<div class="font-semibold text-slate-200 mb-1">Histórico de transações</div>' +
+            (recentTx.length
+              ? recentTx.map(t => '<div class="text-[11px] text-slate-300"><strong>' + escHtml(t.id) + '</strong> · ' + escHtml(t.status) + ' · ' + escHtml(t.name) + '</div>').join('')
+              : '<div class="text-[11px] text-slate-500">Nenhuma transação registrada nesta sessão.</div>') +
+          '</div>' +
+          '<div class="p-3 rounded bg-slate-950 border border-slate-800 space-y-1 max-h-44 overflow-y-auto scroll-thin">' +
+            '<div class="font-semibold text-slate-200 mb-1">Cadeias causais recentes</div>' +
+            (recentNodes.length
+              ? recentNodes.map(n => '<div class="text-[11px] text-slate-300"><strong>' + escHtml(n.id) + '</strong> (Dia ' + n.worldDay + ') · ' + escHtml(n.label) + (n.parentId ? ' ← ' + escHtml(n.parentId) : '') + '</div>').join('')
+              : '<div class="text-[11px] text-slate-500">Nenhuma cadeia causal registrada ainda.</div>') +
+          '</div>' +
+        '</div>' +
+      '</div>';
+
+    const bAudit = host.querySelector('#cau-btn-audit');
+    const bAtk = host.querySelector('#cau-btn-attack');
+    const bRb = host.querySelector('#cau-btn-rollback');
+    if (bAudit) bAudit.onclick = () => {
+      const rep = verifyIntegrity();
+      safeToast('Grafo causal: ' + rep.nodeCount + ' nós · ' + (rep.ok ? 'sem contradições.' : rep.issues.join(', ')), rep.ok ? 'ok' : 'err');
+      renderMesaCausalPanel(container);
+    };
+    if (bAtk) bAtk.onclick = () => {
+      const r = executeNavalAttack({ orgId: 'ORG-001', locId: 'LOC-002' });
+      safeToast(r.ok ? ('Cadeia naval confirmada (' + r.txId + ').') : ('Revertida: ' + r.error), r.ok ? 'ok' : 'err');
+      renderMesaCausalPanel(container);
+    };
+    if (bRb) bRb.onclick = () => {
+      const b0 = state.meta.berries;
+      const r = runTransaction({
+        name: 'Teste controlado de rollback',
+        engines: ['UVP_TRANSACTION_ENGINE'],
+        execute: () => { state.meta.berries = 0; throw new Error('Falha simulada para validar rollback'); }
+      });
+      safeToast('Rollback ' + (r.rolledBack && state.meta.berries === b0 ? 'comprovado — saldo preservado.' : 'com divergência.'), r.rolledBack ? 'ok' : 'err');
+      renderMesaCausalPanel(container);
+    };
+  }
+})();

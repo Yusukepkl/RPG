@@ -1,0 +1,274 @@
+{
+  "capturedAt": "2026-12-19T20:24:18.231Z",
+  "sourceHtmlSha256": "1719761de7beaa522d5aab0a678b854968cd4210484b2091c00212226cbcf984",
+  "characterization": {
+    "locksCount": 76,
+    "locksKeys": [
+      "anotherCrewUnderPressure",
+      "antiInfiniteArc",
+      "antiRepeatMixVoiceLock",
+      "antiSpoilerFogOfWar",
+      "arcFiniteWithProgress",
+      "autoArcSnapshotDiffLock",
+      "autonomyBeforeDecision",
+      "bankSeparatedFromCodex",
+      "calmSeaRarePowersEarly",
+      "canonCharactersKeepOriginalLore",
+      "captainCanonAndNavigatorWeekFriend",
+      "captainPlaysNoDice",
+      "choicePremiseRequired",
+      "combatantNotLockedToRole",
+      "conquerorsHakiWeakBurstInEastBlue",
+      "crewActsBeforeDecision",
+      "crewNameLockedFantasmaDasChamas",
+      "crewRelationGraphLock",
+      "crewStaminaAndFreeWill",
+      "crewStartsEmptyAllJoinInStory",
+      "delayedConsequenceLock",
+      "dialogueAlwaysProgressesQuest",
+      "dossierFactsOnlyNoRumors",
+      "dossierReadOnlyNoManualEdit",
+      "explicitRiskBeforeChoice",
+      "freshCoherentChoiceLock",
+      "grandLineLockedUntilReady",
+      "grandLineOpenHighDifficulty",
+      "hakiLearnedLaterArc",
+      "hashChainedLedgerEvents",
+      "initialRecruitOrderLocked",
+      "layeredMemoryWitnessFilter",
+      "lifeBetweenCrewEveryScene",
+      "livingBountyPoster",
+      "maxCrew12MaxCombat4",
+      "morningNewspaperBatched",
+      "narratorDictatesEvents",
+      "noDiceCombat",
+      "noEarlyHaki",
+      "noInitialShip",
+      "noManualDocking",
+      "noManualFruitAdd",
+      "noManualJujutsuAdd",
+      "noManualJutsuAdd",
+      "noManualPowerSystemAdd",
+      "noManualPowerUnlock",
+      "noManualPrisonerAdd",
+      "noPlayerHelp",
+      "noPlotArmor",
+      "noRemoteDuelOrSeatClaim",
+      "noTimeSkipWithoutOrder",
+      "noUniversalPowerNullification",
+      "noUnsolicitedTimeSkip",
+      "notEveryCrewHasFruit",
+      "ordinaryPirateNoProphecy",
+      "persistentInjuryLock",
+      "playerReadOnlyWorld",
+      "protectedRareEncounter",
+      "relationNeverRegresses",
+      "revealedNameUpdatesSameSheet",
+      "rookiesNoEarlyFame",
+      "rumorOrganizedAdvancing",
+      "sameWorldNoMultiverse",
+      "santaIreneNoCloseArc",
+      "sceneAudioQueueLock",
+      "seaEconomyScalingLock",
+      "seatTakeoverRequiresProximityAndVictory",
+      "shichibukaiRequiresMarineInvite",
+      "shipNameLockedLavender",
+      "singleTimelineNeverErase",
+      "supernovaEqualEvolution",
+      "supernovaMax3PlayerMax2Rivals",
+      "uniqueEnergyGauntletOnlyOne",
+      "uniquePtBrVoicePerChar",
+      "voiceLockUnique",
+      "worldAliveNoPlotArmor"
+    ],
+    "agesLocked": true,
+    "islandsCount": 2200,
+    "sampleIslands": [
+      {
+        "code": "EB-001",
+        "name": "Enseada da Bruma Serena",
+        "sea": "East Blue",
+        "danger": 1
+      },
+      {
+        "code": "EB-002",
+        "name": "Cabo da Baleia Velho",
+        "sea": "East Blue",
+        "danger": 2
+      },
+      {
+        "code": "EB-003",
+        "name": "Recife de Prata Alto",
+        "sea": "East Blue",
+        "danger": 3
+      },
+      {
+        "code": "EB-004",
+        "name": "Ilha do Crepúsculo Branca",
+        "sea": "East Blue",
+        "danger": 4
+      },
+      {
+        "code": "EB-005",
+        "name": "Atol do Marinheiro Negro",
+        "sea": "East Blue",
+        "danger": 5
+      }
+    ],
+    "itemsCount": 5000,
+    "sampleItems": [
+      {
+        "id": "IT-0001",
+        "name": "Katana Kusanagi (Lâmina Shinobi)",
+        "unique": false
+      },
+      {
+        "id": "IT-0002",
+        "name": "Katana das Trevas",
+        "unique": false
+      },
+      {
+        "id": "IT-0003",
+        "name": "Martelo do Trovão (Mjölnir-Inspirado)",
+        "unique": false
+      },
+      {
+        "id": "IT-0004",
+        "name": "Escudo Redondo de Vibranium",
+        "unique": false
+      },
+      {
+        "id": "IT-0005",
+        "name": "Batarangue de Aço Negro (Lote)",
+        "unique": false
+      }
+    ],
+    "manoplaFound": false,
+    "manoplaUnique": false,
+    "charactersCount": 2000,
+    "sampleChars": [
+      {
+        "id": "CH-0001",
+        "name": "Sasuke Uchiha"
+      },
+      {
+        "id": "CH-0002",
+        "name": "Satoru Gojo"
+      },
+      {
+        "id": "CH-0003",
+        "name": "Yami Sukehiro"
+      },
+      {
+        "id": "CH-0004",
+        "name": "Logan (Wolverine)"
+      },
+      {
+        "id": "CH-0005",
+        "name": "Naruto Uzumaki"
+      }
+    ],
+    "fruitsCount": 376,
+    "jutsusCount": 3085,
+    "jujutsuCount": 120,
+    "universalCount": 60,
+    "voicesCount": 1054,
+    "pillarsSnapshot": [
+      {
+        "id": "jogar",
+        "defaultTab": "jogar",
+        "subtabs": [
+          "jogar",
+          "local"
+        ]
+      },
+      {
+        "id": "campanha",
+        "defaultTab": "missoes",
+        "subtabs": [
+          "missoes"
+        ]
+      },
+      {
+        "id": "mundo",
+        "defaultTab": "mundo",
+        "subtabs": [
+          "mundo"
+        ]
+      },
+      {
+        "id": "tripulacao",
+        "defaultTab": "tripulacao",
+        "subtabs": [
+          "tripulacao"
+        ]
+      },
+      {
+        "id": "poderes",
+        "defaultTab": "poderes",
+        "subtabs": [
+          "poderes"
+        ]
+      },
+      {
+        "id": "enciclopedia",
+        "defaultTab": "codex",
+        "subtabs": [
+          "codex",
+          "dossie",
+          "banco",
+          "mecanicas"
+        ]
+      },
+      {
+        "id": "mesa",
+        "defaultTab": "mesa",
+        "subtabs": [
+          "mesa"
+        ]
+      }
+    ],
+    "providersSnapshot": [
+      {
+        "id": "fruits",
+        "count": 376
+      },
+      {
+        "id": "jutsus",
+        "count": 3085
+      },
+      {
+        "id": "jujutsu",
+        "count": 120
+      },
+      {
+        "id": "universal_powers",
+        "count": 60
+      },
+      {
+        "id": "techniques_styles",
+        "count": 90
+      }
+    ],
+    "openOptsCount": 3,
+    "openTitle": "O Cais da Névoa e o Eco do Casco Negro",
+    "scene2": {
+      "id": 1,
+      "optionsCount": 4,
+      "paragraphsCount": 8,
+      "hasNoMetaArc1": true
+    },
+    "batteryPassed": 52,
+    "batteryTotal": 52,
+    "auditErrors": 0,
+    "expAuditPassed": 13,
+    "expAuditTotal": 13,
+    "dayAdvanced": true,
+    "v5Checks": {
+      "hasRulesAuth": true,
+      "rulesBlockedInvalidAction": true,
+      "hasSys5": true,
+      "audioQueueMultiParagraphs": true
+    }
+  }
+}

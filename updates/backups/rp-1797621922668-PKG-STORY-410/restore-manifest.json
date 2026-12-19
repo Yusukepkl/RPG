@@ -1,0 +1,16 @@
+{
+  "restoreId": "rp-1797621922668-PKG-STORY-410",
+  "pkgId": "PKG-STORY-410",
+  "createdAt": "2026-12-18T19:25:22.694Z",
+  "previousVersion": "4.0.0",
+  "codeFiles": [
+    {
+      "path": "public/game.html",
+      "existed": true,
+      "sha256": "a9c084d605340177ce6f6d0a57a624e28ee59e33b69534d852fda2b4f13c2993"
+    }
+  ],
+  "dataBackupPath": "updates/backups/rp-1797621922668-PKG-STORY-410/data-backup.json",
+  "codeBackupSha256": "9a8298aa2cc000b3e280faf4df822e0144567577102903110c7ddd376d1d2e3f",
+  "dataBackupSha256": "93520e92fefae9967c66d7c26bbd5bef009fd0fcbf405df1dce919b1805fb202"
+}

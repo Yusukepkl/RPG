@@ -1,0 +1,270 @@
+{
+  "label": "before",
+  "measuredAt": "2026-12-18T18:49:23.496Z",
+  "publicGameHtml": {
+    "sha256": "2be0bd5040267162317f947d77e48e86fccf1127714af953c31af72ac63e4174",
+    "lines": 26869,
+    "bytes": 1849014,
+    "scriptBlocks": 5
+  },
+  "navigation": {
+    "mainNavCount": 10,
+    "mainNavTabs": [
+      {
+        "id": "jogar",
+        "label": "Jogar"
+      },
+      {
+        "id": "missoes",
+        "label": "Missões"
+      },
+      {
+        "id": "mundo",
+        "label": "Mundo Vivo"
+      },
+      {
+        "id": "tripulacao",
+        "label": "Tripulação/Navio"
+      },
+      {
+        "id": "codex",
+        "label": "Códex (2.2k/5k)"
+      },
+      {
+        "id": "banco",
+        "label": "Banco Geral"
+      },
+      {
+        "id": "local",
+        "label": "Local Atual"
+      },
+      {
+        "id": "mecanicas",
+        "label": "Mecânicas"
+      },
+      {
+        "id": "dossie",
+        "label": "Dossiês"
+      },
+      {
+        "id": "mesa",
+        "label": "Mesa Mestre"
+      }
+    ],
+    "legacyTabsInDom": 10,
+    "pillarTabsInDom": 0,
+    "navigationLevels": 3,
+    "subtabsMeasured": {
+      "tripSubtabs": 7,
+      "localSubtabs": 3,
+      "mundoSubtabs": 3,
+      "dossieSubtabs": 3,
+      "mesaSubtabs": 5,
+      "codexHubCats": 10,
+      "total": 31
+    }
+  },
+  "codeStructure": {
+    "topLevelFunctions": 389,
+    "renderFunctions": 31,
+    "disconnectedRenderFunctions": [],
+    "potentialDuplicatePairs": [
+      [
+        "renderTripulacao",
+        "renderTripulacaoV2"
+      ],
+      [
+        "renderLocal",
+        "renderLocalV2"
+      ],
+      [
+        "renderMundo",
+        "renderMundoAtlasSection"
+      ],
+      [
+        "renderJogar",
+        "renderJogarExperienceOverlay"
+      ],
+      [
+        "renderCodex",
+        "UVP_CODEX_HUB"
+      ],
+      [
+        "renderMesa",
+        "renderVideoMesaUpgradeBlocks"
+      ]
+    ],
+    "uvpNamespacesCount": 50,
+    "uvpNamespaces": [
+      "UVP_A11Y",
+      "UVP_A11Y_EXT",
+      "UVP_ARCH",
+      "UVP_ATLAS",
+      "UVP_ATLAS_EXT",
+      "UVP_AUDIO",
+      "UVP_AUDIO_EXT",
+      "UVP_CAUSAL_BUS",
+      "UVP_CODEX",
+      "UVP_CODEX_EXT",
+      "UVP_CODEX_HUB",
+      "UVP_COMBAT",
+      "UVP_COMBAT_EXT",
+      "UVP_CREW",
+      "UVP_CREW_EXT",
+      "UVP_DESIGN",
+      "UVP_DESIGN_EXT",
+      "UVP_DIAG",
+      "UVP_DIAG_EXT",
+      "UVP_EXPANSAO_COLOSSAL",
+      "UVP_EXT",
+      "UVP_GM",
+      "UVP_GM_EXT",
+      "UVP_HUB",
+      "UVP_JOGAR",
+      "UVP_JOGAR_EXT",
+      "UVP_LOCAL",
+      "UVP_LOCAL_EXT",
+      "UVP_LORE_ATLAS",
+      "UVP_MEGA_UPGRADE",
+      "UVP_MEGA_UPGRADE_V2",
+      "UVP_MOBILE",
+      "UVP_MOBILE_EXT",
+      "UVP_NARRATOR_V3",
+      "UVP_PERF",
+      "UVP_PERF_EXT",
+      "UVP_PROG",
+      "UVP_PROG_EXT",
+      "UVP_QUALITY_META",
+      "UVP_RENDER_FORCE",
+      "UVP_SEC",
+      "UVP_SEC_EXT",
+      "UVP_STORE",
+      "UVP_STORE_EXT",
+      "UVP_TTS",
+      "UVP_TTS_EXT",
+      "UVP_UPDATE_SYSTEM",
+      "UVP_VISUAL_DIRECTOR_V3",
+      "UVP_WORLD",
+      "UVP_WORLD_EXT"
+    ],
+    "srcFilesCount": 4,
+    "scriptFilesCount": 5,
+    "hasServerTs": true
+  },
+  "runtimeBoot": {
+    "runtimeErrors": 0,
+    "locksCount": 76,
+    "auditOk": true,
+    "auditScore": "13/13 (100%)",
+    "loreAntiSpoilerOk": true
+  },
+  "vmMetrics": {
+    "version": "3.2.0",
+    "locksCount": 76,
+    "agesLocked": true,
+    "stateKeysCount": 98,
+    "archInstalled": false,
+    "archPillars": [],
+    "archTotalSubtabs": 31,
+    "subtabsMeasured": {
+      "tripSubtabs": 7,
+      "localSubtabs": 3,
+      "mundoSubtabs": 3,
+      "dossieSubtabs": 3,
+      "mesaSubtabs": 5,
+      "codexHubCats": 10,
+      "total": 31
+    },
+    "powerRegistryInstalled": false,
+    "powerProviders": [],
+    "powerSystems": {
+      "fruitsTotal": 376,
+      "mythicFruits200": 200,
+      "canonFruits140": 141,
+      "jutsusCatalog3000": 3085,
+      "jutsusCanonCore": 112,
+      "jujutsuCatalog": 120,
+      "universalPowers": 60,
+      "powerEngine50": 50,
+      "expPowerSystems": 8,
+      "expPassives": 8,
+      "expTechniques": 24,
+      "expNullificationRows": 7,
+      "legacyInteractionMatrix": 6,
+      "dupFruits": {
+        "total": 376,
+        "unique": 376,
+        "dups": 0
+      },
+      "dupJutsus": {
+        "total": 3085,
+        "unique": 3085,
+        "dups": 0
+      },
+      "dupJujutsu": {
+        "total": 120,
+        "unique": 120,
+        "dups": 0
+      },
+      "dupItems5000": {
+        "total": 5000,
+        "unique": 5000,
+        "dups": 0
+      },
+      "dupChars2000": {
+        "total": 2000,
+        "unique": 2000,
+        "dups": 0
+      },
+      "dupVoices": {
+        "total": 1054,
+        "unique": 1054,
+        "dups": 0
+      },
+      "dupIslands": {
+        "total": 2200,
+        "unique": 2200,
+        "dups": 0
+      }
+    },
+    "entities": {
+      "islands": 2200,
+      "anchorLocations": 12,
+      "routes": 9,
+      "items5000": 5000,
+      "iconicItems": 13,
+      "expItems": 18,
+      "relics": 40,
+      "characters2000": 2000,
+      "canonCoreChars": 10,
+      "expChars": 2,
+      "npcsState": 6,
+      "expNpcs": 14,
+      "livingCrews": 600,
+      "supernovaCrews": 10,
+      "organizations": 10,
+      "events": 10,
+      "antagonists": 6,
+      "mysteries": 60,
+      "eras": 6,
+      "glossary": 6,
+      "bestiary": 60,
+      "voicesPtBr": 1054,
+      "adventureRules33": 33,
+      "systemsBase24": 24,
+      "systemsActive": 7,
+      "systemsPartial": 0,
+      "projectsIntegrated16": 16,
+      "appFunctions9": 9,
+      "rpg100": 100,
+      "improvements50": 50,
+      "proPack50": 50,
+      "appDb50": 50,
+      "mobilePro100": 100,
+      "roadmap500": 10,
+      "chronicle500": 10
+    },
+    "hasPlaceholderStrings": false,
+    "consistency": null
+  }
+}

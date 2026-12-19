@@ -1,0 +1,1924 @@
+// === UVP MODULE 11: 9 MOTORES ESPECIALIZADOS (P0–P3) SOBRE UVP_EXPANSAO_COLOSSAL (v6.0.0) ===
+(function initUvpExpansionEnginesV6() {
+  'use strict';
+  if (typeof window === 'undefined' || window.UVP_ENGINES_V6) return;
+
+  // ---------------------------------------------------------------------------
+  // 0. UTILIDADES, DETERMINISMO & ACESSO SOMENTE-LEITURA A UVP_EXPANSAO_COLOSSAL
+  // ---------------------------------------------------------------------------
+  const SEA_MULT = Object.freeze({
+    'East Blue': 1,
+    'West Blue': 1.35,
+    'South Blue': 1.4,
+    'North Blue': 1.5,
+    'Grand Line': 2.8,
+    'Novo Mundo': 6.5
+  });
+
+  function escHtml(v) {
+    return String(v == null ? '' : v)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  function deepFreezeCheck(obj, seen) {
+    if (!obj || typeof obj !== 'object') return obj;
+    const s = seen || new WeakSet();
+    if (s.has(obj)) return obj;
+    s.add(obj);
+    if (!Object.isFrozen(obj)) Object.freeze(obj);
+    Object.keys(obj).forEach(k => deepFreezeCheck(obj[k], s));
+    return obj;
+  }
+
+  function getExp() {
+    return (typeof window !== 'undefined' && window.UVP_EXPANSAO_COLOSSAL) ? window.UVP_EXPANSAO_COLOSSAL : null;
+  }
+
+  function getDb() {
+    const exp = getExp();
+    if (!exp || !exp.db) return null;
+    if (!Object.isFrozen(exp.db)) deepFreezeCheck(exp.db);
+    return exp.db;
+  }
+
+  function getEntityReadOnly(id) {
+    const db = getDb();
+    if (!db || !id) return null;
+    const key = String(id).trim().toUpperCase();
+    const groups = [
+      db.locations, db.npcs, db.chars, db.powerSystems, db.passives,
+      db.techniques, db.items, db.organizations, db.events, db.mysteries
+    ];
+    for (let i = 0; i < groups.length; i++) {
+      const list = groups[i];
+      if (!Array.isArray(list)) continue;
+      const found = list.find(item => String(item.id || '').toUpperCase() === key);
+      if (found) return found;
+    }
+    return null;
+  }
+
+  function detHash(str) {
+    let h = 2166136261 >>> 0;
+    const s = String(str || '');
+    for (let i = 0; i < s.length; i++) {
+      h ^= s.charCodeAt(i);
+      h = Math.imul(h, 16777619) >>> 0;
+    }
+    return (h >>> 0) / 4294967296;
+  }
+
+  function detRand(salt) {
+    if (typeof uvpRand === 'function') return uvpRand(String(salt || 'v6'));
+    const day = (typeof state !== 'undefined' && state && state.worldDay) || 1;
+    const sc = (typeof state !== 'undefined' && state && state.sceneCount) || 1;
+    return detHash('uvp-v6|' + day + '|' + sc + '|' + String(salt || ''));
+  }
+
+  function clamp(v, lo, hi) {
+    return Math.max(lo, Math.min(hi, Number.isFinite(Number(v)) ? Number(v) : lo));
+  }
+
+  function getSeaMult(sea) {
+    if (typeof getSeaEconomyMultiplier === 'function') {
+      const m = Number(getSeaEconomyMultiplier(sea));
+      if (Number.isFinite(m) && m > 0) return m;
+    }
+    return SEA_MULT[sea] || 1;
+  }
+
+  function parseLocId(raw) {
+    const m = String(raw || '').match(/LOC-\d{3}/i);
+    return m ? m[0].toUpperCase() : 'LOC-001';
+  }
+
+  function parseDays(raw) {
+    const s = String(raw || '');
+    const m = s.match(/(\d+)/);
+    if (m) return Math.max(1, parseInt(m[1], 10));
+    if (/vertical|rara/i.test(s)) return 8;
+    return 4;
+  }
+
+  function safeSave() {
+    if (typeof saveState === 'function') return saveState();
+    return true;
+  }
+
+  function recordCauseSafe(type, label, worldDay, entities, engines) {
+    if (typeof window !== 'undefined' && window.UVP_CAUSALITY_ENGINE && typeof window.UVP_CAUSALITY_ENGINE.recordCause === 'function') {
+      window.UVP_CAUSALITY_ENGINE.recordCause({ type, label, worldDay, entities: entities || [], engines: engines || [] });
+    }
+  }
+
+  function runTx(name, engines, fn, opts) {
+    if (typeof window !== 'undefined' && window.UVP_TRANSACTION_ENGINE && typeof window.UVP_TRANSACTION_ENGINE.run === 'function') {
+      let lastOut = null;
+      const cfg = opts || {};
+      const txRes = window.UVP_TRANSACTION_ENGINE.run({
+        name,
+        engines,
+        idempotencyKey: cfg.idempotencyKey || null,
+        correlationId: cfg.correlationId || null,
+        strictPersist: cfg.strictPersist === true,
+        throwOnResultFalse: true,
+        execute: (tx) => {
+          lastOut = fn(tx);
+          return lastOut;
+        }
+      });
+      if (txRes && txRes.ok) {
+        return txRes.result !== undefined ? txRes.result : lastOut;
+      }
+      if (lastOut && typeof lastOut === 'object' && lastOut.ok === false) return lastOut;
+      return { ok: false, msg: (txRes && txRes.error) || 'Transação revertida.', rolledBack: true, txId: txRes && txRes.txId };
+    }
+    return fn(null);
+  }
+
+  function safeLedger(tag, msg) {
+    if (typeof addLedger === 'function') addLedger(tag, msg);
+  }
+
+  function safeToast(msg, kind) {
+    if (typeof showToast === 'function') showToast(msg, kind || 'info');
+  }
+
+  function safeUpdateHeader() {
+    if (typeof updateHeader === 'function') updateHeader();
+  }
+
+  function rulesGateCheck(actionLabel, meta) {
+    if (typeof window !== 'undefined' && window.UVP_RULES_AUTHORITY && typeof window.UVP_RULES_AUTHORITY.validateAction === 'function') {
+      const res = window.UVP_RULES_AUTHORITY.validateAction(actionLabel, meta || {});
+      if (res && res.allowed === false) return res;
+    }
+    return { allowed: true };
+  }
+
+  // Canonical 5-axis ratings for NPC-001..014 & CHAR-001..002 (PD, HT, EI, RV, IP)
+  const AXIS_SCORE = Object.freeze({ 'E': 18, 'E+': 25, 'D': 34, 'D+': 42, 'C': 50, 'C+': 58, 'B': 68, 'B+': 75, 'A': 84, 'A+': 90, 'S': 97 });
+  const ACTOR_AXES = Object.freeze({
+    'PLAYER': { PD: 'D', HT: 'D+', EI: 'C', RV: 'C', IP: 'E+' },
+    'NPC-001': { PD: 'E', HT: 'D', EI: 'B', RV: 'D', IP: 'C' },
+    'NPC-002': { PD: 'E', HT: 'D', EI: 'A+', RV: 'D+', IP: 'S' },
+    'NPC-003': { PD: 'C+', HT: 'A', EI: 'A', RV: 'C+', IP: 'B+' },
+    'NPC-004': { PD: 'D+', HT: 'C', EI: 'C+', RV: 'C', IP: 'C' },
+    'NPC-005': { PD: 'C', HT: 'B', EI: 'B+', RV: 'B', IP: 'A' },
+    'NPC-006': { PD: 'E+', HT: 'C', EI: 'B+', RV: 'D', IP: 'B' },
+    'NPC-007': { PD: 'D', HT: 'B+', EI: 'A+', RV: 'C', IP: 'A' },
+    'NPC-008': { PD: 'C+', HT: 'A', EI: 'B', RV: 'B', IP: 'D+' },
+    'NPC-009': { PD: 'B', HT: 'A', EI: 'A', RV: 'B+', IP: 'B' },
+    'NPC-010': { PD: 'D', HT: 'B', EI: 'A', RV: 'C+', IP: 'C' },
+    'NPC-011': { PD: 'E', HT: 'A', EI: 'B+', RV: 'C', IP: 'C+' },
+    'NPC-012': { PD: 'B+', HT: 'A', EI: 'A', RV: 'A', IP: 'A' },
+    'NPC-013': { PD: 'C', HT: 'C+', EI: 'B+', RV: 'B', IP: 'C+' },
+    'NPC-014': { PD: 'C', HT: 'A', EI: 'A', RV: 'C+', IP: 'B+' },
+    'CHAR-001': { PD: 'C', HT: 'B', EI: 'B', RV: 'C+', IP: 'C' },
+    'CHAR-002': { PD: 'D+', HT: 'A+', EI: 'A+', RV: 'C', IP: 'C+' }
+  });
+
+  const INITIAL_ACTOR_STATE = Object.freeze([
+    { id: 'NPC-001', loc: 'LOC-001', goal: 'Manter rotas de salga e evitar penhora' },
+    { id: 'NPC-002', loc: 'LOC-002', goal: 'Auditar desvios de ORG-001 e conter ORG-003' },
+    { id: 'NPC-003', loc: 'LOC-003', goal: 'Proteger os pergaminhos selados da Noite da Tinta' },
+    { id: 'NPC-004', loc: 'LOC-001', goal: 'Cumprir inspeção extraordinária sem deflagrar revolta' },
+    { id: 'NPC-005', loc: 'LOC-004', goal: 'Negociar fim da greve da forja e proteger ITEM-007' },
+    { id: 'NPC-006', loc: 'LOC-002', goal: 'Sobreviver após o Cais de Vidro e liquidar estoques do Anel Zero' },
+    { id: 'NPC-007', loc: 'LOC-005', goal: 'Impedir censura aos arquivos das Três Bibliotecas' },
+    { id: 'NPC-008', loc: 'LOC-003', goal: 'Decifrar a liga da lâmina Quebra-Eco (ITEM-004)' },
+    { id: 'NPC-009', loc: 'LOC-006', goal: 'Manter equilíbrio da Doutrina da Cinza Medida' },
+    { id: 'NPC-010', loc: 'LOC-005', goal: 'Rastrear anomalia da bússola de dois ponteiros (ITEM-006)' },
+    { id: 'NPC-011', loc: 'LOC-004', goal: 'Obter filtros pulmonares e ervas medicinais' },
+    { id: 'NPC-012', loc: 'LOC-007', goal: 'Sustentar a quarentena da Fenda Rubra (GL-013)' },
+    { id: 'NPC-013', loc: 'LOC-008', goal: 'Preservar sigilo do Refúgio de Raiz-Dura' },
+    { id: 'NPC-014', loc: 'LOC-009', goal: 'Vigiar cristais de carga (ITEM-008) contra contrabandistas' },
+    { id: 'CHAR-001', loc: 'LOC-002', goal: 'Reunir a outra metade do diário da frota do irmão' },
+    { id: 'CHAR-002', loc: 'LOC-012', goal: 'Ocultar o protótipo da Manopla 1/1 e orientar Mina Forja-Fina' }
+  ]);
+
+  // ---------------------------------------------------------------------------
+  // ESTADO MUTÁVEL ISOLADO: state.enginesV6
+  // ---------------------------------------------------------------------------
+  function buildDefaultV6State() {
+    const db = getDb();
+    const locations = (db && Array.isArray(db.locations)) ? db.locations : [];
+    const mysteries = (db && Array.isArray(db.mysteries)) ? db.mysteries : [];
+    const events = (db && Array.isArray(db.events)) ? db.events : [];
+
+    // Stocks per island LOC-001..012
+    const islandStocks = {};
+    locations.forEach((loc, idx) => {
+      const sea = loc.sea || 'East Blue';
+      islandStocks[loc.id] = {
+        locId: loc.id,
+        name: loc.name,
+        sea: sea,
+        baseMult: getSeaMult(sea),
+        priceMod: 1.0,
+        tariffPct: loc.sea === 'West Blue' ? 6 : loc.sea === 'East Blue' ? 5 : loc.sea === 'Novo Mundo' ? 14 : 9,
+        inspectionRiskPct: loc.id === 'LOC-001' ? 28 : loc.id === 'LOC-007' ? 85 : 20 + ((idx * 7) % 35),
+        org003Presence: ['LOC-001', 'LOC-002', 'LOC-004', 'LOC-012'].includes(loc.id) ? 35 + ((idx * 11) % 30) : 10,
+        stocks: {
+          water: 80 - ((idx * 5) % 25),
+          rations: 75 - ((idx * 7) % 25),
+          steel: loc.id === 'LOC-004' ? 95 : 55 - ((idx * 3) % 20),
+          powder: 60 - ((idx * 6) % 25),
+          resin: loc.id === 'LOC-003' ? 90 : 12,
+          medicine: loc.id === 'LOC-008' ? 85 : 42,
+          alloy: loc.id === 'LOC-004' ? 3 : 0,
+          crystal: loc.id === 'LOC-009' ? 3 : 0
+        }
+      };
+    });
+
+    // NPC/CHAR autonomous state
+    const actors = {};
+    INITIAL_ACTOR_STATE.forEach(a => {
+      const ent = getEntityReadOnly(a.id);
+      actors[a.id] = {
+        id: a.id,
+        name: ent ? ent.name : a.id,
+        locationId: a.loc,
+        destinationId: null,
+        travelDaysLeft: 0,
+        goal: a.goal,
+        powerLevel: AXIS_SCORE[(ACTOR_AXES[a.id] && ACTOR_AXES[a.id].PD) || 'D'] || 35,
+        evolutions: [],
+        defeats: [],
+        status: 'em campo',
+        lastAction: 'Posição inicial estabelecida no Dia 1.',
+        lastDay: 1
+      };
+    });
+
+    // Mystery knowledge (zero authorTruth stored here!)
+    const mysteryState = {};
+    mysteries.forEach(m => {
+      const requiredRefs = String(m.links || '').match(/[A-Z]+-\d{3}/g) || [];
+      mysteryState[m.id] = {
+        id: m.id,
+        question: m.question,
+        requiredLinks: requiredRefs,
+        discoveredClues: m.id === 'MYS-005'
+          ? [{ text: 'Rumores de divergência contábil em LOC-002 (NPC-002 mantém o cofre fechado).', source: 'Balança de Prata', day: 1 }]
+          : [],
+        linkedInsights: [],
+        status: m.initialStatus || 'Oculto',
+        crossReferenced: false
+      };
+    });
+
+    // Events schedule
+    const eventState = {};
+    events.forEach((ev, idx) => {
+      eventState[ev.id] = {
+        id: ev.id,
+        title: ev.title,
+        sea: ev.sea || 'East Blue',
+        locRef: ev.locRef || 'LOC-001',
+        status: 'pendente',
+        triggerDay: 2 + (idx * 2),
+        firedDay: null,
+        offScreen: false,
+        resolutionNote: ''
+      };
+    });
+
+    return {
+      version: '6.0.0',
+      worldSim: {
+        day: (typeof state !== 'undefined' && state && state.worldDay) ? Number(state.worldDay) : 1,
+        tickCount: 0,
+        lastReason: 'Inicialização Era Única',
+        events: eventState,
+        headlines: [
+          { day: 1, scope: 'East Blue', source: 'Boletim Portuário', text: 'Sal-Frio aguarda inspeção de rotina sob supervisão da Tenente Marisa Corrêa (NPC-004).' }
+        ],
+        steelSurchargeActive: false
+      },
+      combat: {
+        turnCount: 0,
+        playerStamina: 100,
+        playerFatigue: 0,
+        playerMental: 100,
+        permanentInjuries: [],
+        actorVitals: {},
+        history: []
+      },
+      mysteries: mysteryState,
+      npcs: actors,
+      social: {
+        records: [],
+        localReputation: { 'LOC-001': 5 },
+        globalReputation: { 'East Blue': 2, 'West Blue': 0, 'South Blue': 0, 'North Blue': 0, 'Grand Line': 0, 'Novo Mundo': 0 },
+        worldAwarenessPct: 3
+      },
+      econ: {
+        islands: islandStocks,
+        insurancePolicies: [],
+        contrabandHeat: 8,
+        inspections: [],
+        counterfeitChecks: [],
+        strikeActiveEvt004: false
+      },
+      craft: {
+        wear: { hull: 96, weapons: 92, rigging: 95 },
+        inventory: { 'ITEM-007': 0, 'ITEM-008': 0, 'RESINA-LOC-003': 0, 'ITEM-015': 1 },
+        crafted: [],
+        gauntlet: {
+          id: 'ITEM-001',
+          uniqueCount: 1,
+          maxInstances: 1,
+          stage: 0,
+          stageNames: [
+            '0 — Protótipo descartado em LOC-012',
+            '1 — Núcleo estabilizado (ITEM-007)',
+            '2 — Revestimento vedado (Resina de LOC-003)',
+            '3 — Carga ressonante (ITEM-008)',
+            '4 — Manopla Arcana 1/1 Ativa'
+          ],
+          unlockedBlueprint: false,
+          history: []
+        }
+      },
+      voyage: {
+        currentLocId: 'LOC-001',
+        active: null,
+        completed: [],
+        crewFatigue: 10
+      },
+      director: {
+        recentBeats: ['exploracao'],
+        tension: 28,
+        lastRecommendation: {
+          beat: 'exploracao',
+          reason: 'Abertura realista no East Blue com tensão controlada.',
+          respectInjuries: false
+        },
+        sceneCountSynced: 0
+      }
+    };
+  }
+
+  function ensureState() {
+    if (typeof state === 'undefined' || !state) return null;
+    if (!state.enginesV6 || typeof state.enginesV6 !== 'object') {
+      state.enginesV6 = buildDefaultV6State();
+    }
+    const v = state.enginesV6;
+    const def = buildDefaultV6State();
+    ['worldSim', 'combat', 'mysteries', 'npcs', 'social', 'econ', 'craft', 'voyage', 'director'].forEach(k => {
+      if (!v[k] || typeof v[k] !== 'object') v[k] = def[k];
+    });
+    if (!v.econ.islands || !Object.keys(v.econ.islands).length) v.econ.islands = def.econ.islands;
+    if (!v.npcs || !Object.keys(v.npcs).length) v.npcs = def.npcs;
+    if (!v.mysteries || !Object.keys(v.mysteries).length) v.mysteries = def.mysteries;
+    if (!v.worldSim.events || !Object.keys(v.worldSim.events).length) v.worldSim.events = def.worldSim.events;
+    if (!v.craft.gauntlet) v.craft.gauntlet = def.craft.gauntlet;
+    // Always mirror current campaign day without touching locked ages
+    if (typeof state.worldDay === 'number' && state.worldDay > v.worldSim.day) {
+      v.worldSim.day = state.worldDay;
+    }
+    return v;
+  }
+
+  // ---------------------------------------------------------------------------
+  // 1. UVP_WORLD_SIM (P0 — Relógio Mundial & Simulação Off-Screen)
+  // ---------------------------------------------------------------------------
+  function pushHeadline(day, scope, source, text) {
+    const v = ensureState();
+    if (!v) return;
+    const entry = { day, scope, source, text };
+    v.worldSim.headlines.unshift(entry);
+    if (v.worldSim.headlines.length > 24) v.worldSim.headlines.length = 24;
+    if (Array.isArray(state.morgansNews)) {
+      state.morgansNews.unshift({ day, scope: scope || 'mundo', source: source || 'Simulação Mundial', headline: text });
+      if (state.morgansNews.length > 40) state.morgansNews.length = 40;
+    }
+  }
+
+  function triggerEvent(evtId, opts) {
+    const v = ensureState();
+    if (!v) return { ok: false, msg: 'Estado indisponível.' };
+    const options = opts || {};
+    const ent = getEntityReadOnly(evtId);
+    const evState = v.worldSim.events[evtId];
+    if (!ent || !evState) return { ok: false, msg: 'Evento não encontrado: ' + evtId };
+    if (evState.status === 'concluido' && !options.force) {
+      return { ok: false, msg: evtId + ' já foi concluído.' };
+    }
+    const playerPresent = v.voyage.currentLocId === ent.locRef;
+    evState.status = 'ativo';
+    evState.firedDay = v.worldSim.day;
+    evState.offScreen = !playerPresent;
+    evState.resolutionNote = playerPresent ? 'Ocorreu com o jogador no local.' : 'Ocorreu fora de tela (simulação autônoma).';
+
+    // Synchronize legacy expansion state safely
+    const exp = getExp();
+    if (exp && typeof exp.ensureExpansaoState === 'function') {
+      const k = exp.ensureExpansaoState();
+      if (k) {
+        k.activatedEvents[evtId] = true;
+        if (typeof exp.discoverEntity === 'function') {
+          exp.discoverEntity(evtId, 'rumor', playerPresent ? 'Presenciado em porto' : 'Boletim do Relógio Mundial');
+        }
+      }
+    }
+
+    // Real systemic ripples from events
+    if (evtId === 'EVT-004') {
+      v.econ.strikeActiveEvt004 = true;
+      v.worldSim.steelSurchargeActive = true;
+      if (v.econ.islands['LOC-004']) {
+        v.econ.islands['LOC-004'].priceMod = 1.25;
+        v.econ.islands['LOC-004'].stocks.steel = Math.max(15, v.econ.islands['LOC-004'].stocks.steel - 35);
+      }
+    } else if (evtId === 'EVT-001' && v.econ.islands['LOC-001']) {
+      v.econ.islands['LOC-001'].inspectionRiskPct = Math.min(90, v.econ.islands['LOC-001'].inspectionRiskPct + 25);
+      v.econ.contrabandHeat = Math.min(100, v.econ.contrabandHeat + 10);
+    } else if (evtId === 'EVT-002' && v.econ.islands['LOC-002']) {
+      v.econ.islands['LOC-002'].tariffPct = Math.min(20, v.econ.islands['LOC-002'].tariffPct + 4);
+    } else if (evtId === 'EVT-008' && v.econ.islands['LOC-009']) {
+      v.econ.islands['LOC-009'].stocks.crystal = Math.max(1, v.econ.islands['LOC-009'].stocks.crystal - 1);
+    } else if (evtId === 'EVT-009') {
+      v.econ.contrabandHeat = Math.min(100, v.econ.contrabandHeat + 14);
+    }
+
+    const modeTxt = playerPresent ? 'NO LOCAL' : 'FORA DE TELA';
+    const headline = `${ent.id} — ${ent.title} (${modeTxt}): ${ent.consequences || 'Repercussões em curso nos portos vizinhos.'}`;
+    pushHeadline(v.worldSim.day, ent.sea || 'Oceano', 'Relógio Mundial', headline);
+    if (window.UVP_EVENT_BUS) {
+      window.UVP_EVENT_BUS.emit('WORLD_EVENT_FIRED', { evtId, sea: ent.sea, locRef: ent.locRef, offScreen: !playerPresent, day: v.worldSim.day }, { sourceEngine: 'UVP_WORLD_SIM' });
+    }
+    if (window.UVP_CAUSALITY_ENGINE) {
+      window.UVP_CAUSALITY_ENGINE.recordCause({ type: 'WORLD_EVENT', label: ent.id + ' — ' + ent.title, worldDay: v.worldSim.day, entities: [evtId, ent.locRef].filter(Boolean), engines: ['UVP_WORLD_SIM', 'UVP_ECON_ENGINE'] });
+    }
+    safeLedger('WORLD-SIM', `Dia ${v.worldSim.day}: ${ent.id} disparado (${modeTxt}).`);
+    return { ok: true, eventId: evtId, offScreen: !playerPresent, headline };
+  }
+
+  function advanceDays(days, reason) {
+    const v = ensureState();
+    if (!v) return { ok: false, msg: 'Estado indisponível.' };
+    const gate = rulesGateCheck('Avançar dias no relógio mundial', { reason: reason || 'world-sim' });
+    if (!gate.allowed) return { ok: false, msg: gate.reason || 'Bloqueado pelas regras.' };
+
+    const count = clamp(parseInt(days, 10) || 1, 1, 30);
+    const eventsTriggered = [];
+    const voyageNotes = [];
+    const npcNotes = [];
+
+    return runTx('Avançar relógio mundial (+' + count + 'd)', ['UVP_WORLD_SIM', 'UVP_NPC_BRAIN', 'UVP_ECON_ENGINE', 'UVP_VOYAGE_ENGINE'], (tx) => {
+      for (let i = 0; i < count; i++) {
+        v.worldSim.day += 1;
+        v.worldSim.tickCount += 1;
+        v.worldSim.lastReason = String(reason || 'Avanço autônomo');
+        if (typeof state.worldDay === 'number') state.worldDay = v.worldSim.day;
+        // Preserve locked ages invariant strictly
+        if (typeof enforceLockedAges === 'function') enforceLockedAges();
+
+        // 1. Trigger eligible EVT-001..010 autonomously
+        Object.keys(v.worldSim.events).forEach(evId => {
+          const es = v.worldSim.events[evId];
+          if (es.status === 'pendente' && v.worldSim.day >= es.triggerDay) {
+            const r = triggerEvent(evId, {});
+            if (r.ok) eventsTriggered.push(r);
+          }
+        });
+
+        // 2. Step autonomous NPCs & rivals off-screen
+        const nRes = window.UVP_NPC_BRAIN.stepDay(v.worldSim.day);
+        if (nRes && nRes.notes && nRes.notes.length) npcNotes.push.apply(npcNotes, nRes.notes);
+
+        // 3. Shift island stocks & prices
+        window.UVP_ECON_ENGINE.stepDay(v.worldSim.day);
+
+        // 4. Advance active voyage if sailing
+        if (v.voyage.active) {
+          const vr = window.UVP_VOYAGE_ENGINE.advanceVoyageDay();
+          if (vr && vr.msg) voyageNotes.push(vr.msg);
+        }
+      }
+
+      recordCauseSafe('WORLD_DAYS_ADVANCED', `Relógio mundial avançou +${count}d (Dia ${v.worldSim.day})`, v.worldSim.day, [], ['UVP_WORLD_SIM', 'UVP_NPC_BRAIN', 'UVP_ECON_ENGINE', 'UVP_VOYAGE_ENGINE']);
+      if (tx) tx.queueEvent('WORLD_DAYS_ADVANCED', { days: count, day: v.worldSim.day, eventsCount: eventsTriggered.length }, { sourceEngine: 'UVP_WORLD_SIM' });
+      else safeSave();
+      safeUpdateHeader();
+      return {
+        ok: true,
+        day: v.worldSim.day,
+        daysAdvanced: count,
+        eventsTriggered,
+        npcNotes: npcNotes.slice(0, 6),
+        voyageNotes
+      };
+    });
+  }
+
+  function renderMundoWorldSimPanel(container) {
+    if (!container) return;
+    const v = ensureState();
+    if (!v) return;
+    const activeEvts = Object.values(v.worldSim.events).filter(e => e.status === 'ativo');
+    const pendingEvts = Object.values(v.worldSim.events).filter(e => e.status === 'pendente');
+    const econBrief = window.UVP_ECON_ENGINE.getIslandEconomy(v.voyage.currentLocId);
+    const activeNpcTrips = Object.values(v.npcs).filter(a => a.status === 'em viagem').slice(0, 4);
+
+    let host = container.querySelector('#uvp-v6-worldsim-host');
+    if (!host) {
+      host = document.createElement('div');
+      host.id = 'uvp-v6-worldsim-host';
+      container.insertBefore(host, container.firstChild || null);
+    }
+
+    host.innerHTML =
+      '<div class="card p-4 space-y-3 border-slate-700/80 text-xs">' +
+        '<div class="flex flex-wrap items-center justify-between gap-3">' +
+          '<div>' +
+            '<div class="text-[11px] text-slate-400">Relógio Mundial · Era Única · Idades travadas</div>' +
+            '<h3 class="font-display text-base font-semibold text-amber-200">Simulação Off-Screen e Manchetes</h3>' +
+          '</div>' +
+          '<div class="flex flex-wrap items-center gap-2">' +
+            '<span class="font-mono tabular-nums text-slate-200 px-2 py-1 border border-slate-700 rounded">Dia ' + v.worldSim.day + '</span>' +
+            '<button type="button" id="v6-ws-day1" class="px-3 py-1.5 rounded bg-amber-500/20 border border-amber-400/50 text-amber-100 whitespace-nowrap">Avançar 1 dia</button>' +
+            '<button type="button" id="v6-ws-day3" class="px-3 py-1.5 rounded bg-slate-800 border border-slate-600 text-slate-200 whitespace-nowrap">Avançar 3 dias</button>' +
+          '</div>' +
+        '</div>' +
+        '<div class="grid md:grid-cols-3 gap-3">' +
+          '<div class="p-3 rounded bg-slate-950 border border-slate-800 space-y-1.5">' +
+            '<div class="font-semibold text-slate-200">Manchetes recentes</div>' +
+            v.worldSim.headlines.slice(0, 4).map(h =>
+              '<div class="text-[11px] text-slate-300 border-b border-slate-800/70 pb-1 last:border-0">' +
+                '<span class="font-mono text-amber-300/90 tabular-nums">Dia ' + h.day + '</span> · ' +
+                '<span class="text-slate-400">' + escHtml(h.scope) + '</span><br>' + escHtml(h.text) +
+              '</div>'
+            ).join('') +
+          '</div>' +
+          '<div class="p-3 rounded bg-slate-950 border border-slate-800 space-y-1.5">' +
+            '<div class="font-semibold text-slate-200">Eventos ativos (' + activeEvts.length + ') · Próximos (' + pendingEvts.length + ')</div>' +
+            (activeEvts.length
+              ? activeEvts.slice(0, 4).map(e =>
+                  '<div class="text-[11px] text-slate-300">' +
+                    '<strong>' + escHtml(e.id) + '</strong> · ' + escHtml(e.title) +
+                    '<div class="text-slate-400">' + escHtml(e.sea) + ' · ' + (e.offScreen ? 'Fora de tela' : 'No local') + ' · Dia ' + e.firedDay + '</div>' +
+                  '</div>'
+                ).join('')
+              : '<div class="text-[11px] text-slate-400">Nenhum evento ativo ainda. Avance o relógio para simular EVT-001..010.</div>') +
+          '</div>' +
+          '<div class="p-3 rounded bg-slate-950 border border-slate-800 space-y-1.5">' +
+            '<div class="font-semibold text-slate-200">Economia & Rivais em movimento</div>' +
+            '<div class="text-[11px] text-slate-300 tabular-nums">Porto atual: <strong>' + escHtml(econBrief ? econBrief.locId : 'LOC-001') + '</strong> · índice ' + (econBrief ? econBrief.effectiveMult : 1) + '×' + (v.econ.strikeActiveEvt004 ? ' · Aço +25% (EVT-004)' : '') + '</div>' +
+            (activeNpcTrips.length
+              ? activeNpcTrips.map(a => '<div class="text-[11px] text-slate-400">' + escHtml(a.id + ' ' + a.name) + ': ' + escHtml(a.locationId) + ' → ' + escHtml(a.destinationId) + ' (' + a.travelDaysLeft + 'd)</div>').join('')
+              : '<div class="text-[11px] text-slate-400">16 agentes acompanhando metas locais nos portos.</div>') +
+          '</div>' +
+        '</div>' +
+      '</div>';
+
+    const b1 = host.querySelector('#v6-ws-day1');
+    const b3 = host.querySelector('#v6-ws-day3');
+    if (b1) b1.onclick = () => {
+      const res = advanceDays(1, 'Ação na aba Mundo');
+      safeToast(res.ok ? ('Relógio avançou para o Dia ' + res.day + (res.eventsTriggered.length ? ' · ' + res.eventsTriggered.length + ' evento(s) disparado(s)' : '')) : res.msg, res.ok ? 'ok' : 'err');
+      if (typeof renderAll === 'function') renderAll();
+    };
+    if (b3) b3.onclick = () => {
+      const res = advanceDays(3, 'Simulação 3 dias (aba Mundo)');
+      safeToast(res.ok ? ('Dia ' + res.day + ' · ' + res.eventsTriggered.length + ' evento(s) · ' + res.npcNotes.length + ' movimento(s) de NPC.') : res.msg, res.ok ? 'ok' : 'err');
+      if (typeof renderAll === 'function') renderAll();
+    };
+  }
+
+  window.UVP_WORLD_SIM = Object.freeze({
+    version: '6.0.0',
+    priority: 'P0',
+    advanceDays,
+    triggerEvent,
+    pushHeadline,
+    getState: () => { const v = ensureState(); return v ? v.worldSim : null; },
+    getHeadlines: () => { const v = ensureState(); return v ? v.worldSim.headlines.slice() : []; },
+    renderMundoPanel: renderMundoWorldSimPanel
+  });
+
+  // ---------------------------------------------------------------------------
+  // 2. UVP_COMBAT_RESOLVER (P0 — 5 Eixos PD/HT/EI/RV/IP & Matriz VOL05)
+  // ---------------------------------------------------------------------------
+  function getInterference(atkSysId, defSysId) {
+    const db = getDb();
+    if (!db || !Array.isArray(db.nullificationMatrix)) return { found: false, rule: 'Sem matriz carregada.', cancelsActiveSource: false, preservesPhysicalDamage: true };
+    const atkKey = String(atkSysId || 'SYS-001').toUpperCase();
+    const defKey = String(defSysId || 'SYS-002').toUpperCase();
+    const row = db.nullificationMatrix.find(r => String(r.system || '').toUpperCase().startsWith(atkKey));
+    const colKey = (db.matrixCols || []).find(c => String(c || '').toUpperCase().includes(defKey)) || (db.matrixCols || [])[0];
+    const rule = (row && row.interactions && row.interactions[colKey]) ? row.interactions[colKey] : 'Interação indireta — terreno, fadiga e impacto físico decidem o turno.';
+    const cancelsActiveSource = /anula|cancela|interrompe|suprime|desativa|bloqueia|corta/i.test(rule) && !/n[ãa]o cancela|sem anula[çc][ãa]o|n[ãa]o desliga/i.test(rule);
+    return {
+      found: Boolean(row),
+      attackerSystem: atkKey,
+      defenderSystem: defKey,
+      rule,
+      cancelsActiveSource,
+      preservesPhysicalDamage: true
+    };
+  }
+
+  function getActorAxes(actorId) {
+    const id = String(actorId || 'PLAYER').toUpperCase();
+    const letters = ACTOR_AXES[id] || ACTOR_AXES.PLAYER;
+    return {
+      id,
+      letters: Object.assign({}, letters),
+      scores: {
+        PD: AXIS_SCORE[letters.PD] || 40,
+        HT: AXIS_SCORE[letters.HT] || 40,
+        EI: AXIS_SCORE[letters.EI] || 40,
+        RV: AXIS_SCORE[letters.RV] || 40,
+        IP: AXIS_SCORE[letters.IP] || 40
+      }
+    };
+  }
+
+  function getActorVitals(actorId) {
+    const v = ensureState();
+    const id = String(actorId || 'PLAYER').toUpperCase();
+    if (!v) return { id, hp: 100, maxHp: 100, status: 'ativo' };
+    if (!v.combat.actorVitals || typeof v.combat.actorVitals !== 'object') v.combat.actorVitals = {};
+    if (!v.combat.actorVitals[id]) {
+      const axes = getActorAxes(id);
+      const maxHp = Math.max(80, Math.round(axes.scores.RV * 2.2));
+      const isDead = Boolean(window.UVP_WORLD_SYNC && window.UVP_WORLD_SYNC.isActorDead(id));
+      v.combat.actorVitals[id] = {
+        hp: isDead ? 0 : maxHp,
+        maxHp,
+        status: isDead ? 'morto' : 'ativo'
+      };
+    }
+    return Object.assign({ id }, v.combat.actorVitals[id]);
+  }
+
+  function resolveTurn(input) {
+    const v = ensureState();
+    if (!v) return { ok: false, msg: 'Estado indisponível.' };
+    const p = input || {};
+    const atk = getActorAxes(p.attackerId || 'PLAYER');
+    const def = getActorAxes(p.defenderId || 'NPC-004');
+    const tech = getEntityReadOnly(p.techniqueId || 'TEC-001');
+    const atkSys = String(p.attackerSystem || (tech && tech.systemRef) || 'SYS-008').toUpperCase();
+    const defSys = String(p.defenderSystem || 'SYS-005').toUpperCase();
+    const cancelPower = Boolean(p.cancelPower);
+    const environmentBonus = clamp(p.environmentBonus || 0, -10, 20);
+    const surpriseBonus = p.surprise ? 14 : 0;
+    const baseFatigueCost = tech ? 12 : 8;
+
+    // 0. Gate real na Autoridade de Regras (bloqueia atores mortos, travas canônicas e estamina estrita)
+    const gate = rulesGateCheck('Turno de combate: ' + atk.id + ' vs ' + def.id, {
+      attackerId: atk.id,
+      defenderId: def.id,
+      staminaCost: atk.id === 'PLAYER' ? baseFatigueCost : 0,
+      strictStamina: Boolean(p.strictStamina)
+    });
+    if (gate && gate.allowed === false) {
+      return {
+        ok: false,
+        blockedByRule: gate.blockedByRule || 'RULES_GATE',
+        msg: gate.reason || 'Ação de combate bloqueada pela Autoridade de Regras.'
+      };
+    }
+
+    return runTx('Turno de combate (' + atk.id + '→' + def.id + ')', ['UVP_COMBAT_RESOLVER', 'UVP_CRAFT_ENGINE', 'UVP_DIRECTOR_ENGINE'], (tx) => {
+      if (!v.combat.actorVitals || typeof v.combat.actorVitals !== 'object') v.combat.actorVitals = {};
+      if (!v.combat.actorVitals[def.id]) {
+        const defMaxHp = Math.max(80, Math.round(def.scores.RV * 2.2));
+        v.combat.actorVitals[def.id] = { hp: defMaxHp, maxHp: defMaxHp, status: 'ativo' };
+      }
+
+      // 1. Physiological cost applied FIRST
+      const mentalCost = (atkSys === 'SYS-001' || atkSys === 'SYS-004' || atkSys === 'SYS-005') ? 10 : 4;
+      if (atk.id === 'PLAYER') {
+        v.combat.playerFatigue = clamp(v.combat.playerFatigue + baseFatigueCost, 0, 100);
+        v.combat.playerStamina = clamp(v.combat.playerStamina - baseFatigueCost, 0, 100);
+        v.combat.playerMental = clamp(v.combat.playerMental - mentalCost, 0, 100);
+      }
+
+      // 2. PHASE 1 — Compute & commit PHYSICAL/STRUCTURAL damage (IRREVERSIBLE)
+      const rawOffense = (atk.scores.PD * 0.40) + (atk.scores.HT * 0.30) + (atk.scores.EI * 0.20) + environmentBonus + surpriseBonus;
+      const rawDefense = (def.scores.RV * 0.45) + (def.scores.HT * 0.30) + (def.scores.EI * 0.25);
+      const fatiguePenalty = atk.id === 'PLAYER' ? Math.round(v.combat.playerFatigue * 0.15) : 0;
+      const physicalDamageApplied = Math.max(4, Math.round(12 + (rawOffense - rawDefense) * 0.45 - fatiguePenalty));
+
+      // Weapon wear reflects real physical clash
+      if (window.UVP_CRAFT_ENGINE) window.UVP_CRAFT_ENGINE.applyWear('weapons', 2);
+
+      // Possible permanent injury on heavy hit or high exhaustion
+      let newInjury = null;
+      if (physicalDamageApplied >= 34 || (atk.id === 'PLAYER' && v.combat.playerFatigue >= 85)) {
+        newInjury = 'Cicatriz/distensão tática (Dia ' + v.worldSim.day + ' · ' + (tech ? tech.name : 'combate físico') + ')';
+        if (v.combat.permanentInjuries.length < 8 && !v.combat.permanentInjuries.includes(newInjury)) {
+          v.combat.permanentInjuries.push(newInjury);
+        }
+        if (window.UVP_DIRECTOR_ENGINE) window.UVP_DIRECTOR_ENGINE.syncInjury(newInjury);
+        if (window.UVP_WORLD_SYNC) window.UVP_WORLD_SYNC.syncInjuries();
+      }
+
+      // 3. PHASE 2 — Interference Matrix (VOL05): cancelling mana/flux ONLY stops active energy/source; NEVER undoes Phase 1 damage!
+      const matrix = getInterference(defSys, atkSys);
+      let sourceCancelled = false;
+      let residualEnergyDamage = 0;
+      const isEnergySys = ['SYS-002', 'SYS-003', 'SYS-004', 'SYS-005'].includes(atkSys);
+
+      if (cancelPower && (matrix.cancelsActiveSource || isEnergySys)) {
+        sourceCancelled = true;
+        residualEnergyDamage = 0; // active flux interrupted
+      } else if (isEnergySys) {
+        residualEnergyDamage = Math.max(2, Math.round(physicalDamageApplied * 0.35));
+      }
+
+      const totalDamage = physicalDamageApplied + residualEnergyDamage; // physicalDamageApplied strictly preserved!
+
+      // 4. Commit real HP reduction and defeat / lethal outcome on defender
+      const defVital = v.combat.actorVitals[def.id];
+      const hpBefore = defVital.hp;
+      defVital.hp = Math.max(0, defVital.hp - totalDamage);
+      let defenderDefeated = false;
+      let defenderKilled = false;
+      if (defVital.hp === 0) {
+        defenderDefeated = true;
+        defVital.status = p.lethal ? 'morto' : 'derrotado';
+        if (v.npcs && v.npcs[def.id]) {
+          if (!Array.isArray(v.npcs[def.id].defeats)) v.npcs[def.id].defeats = [];
+          v.npcs[def.id].defeats.unshift({ day: v.worldSim.day, by: atk.id, lethal: Boolean(p.lethal) });
+          v.npcs[def.id].lastAction = (p.lethal ? 'Abatido' : 'Derrotado') + ' em combate por ' + atk.id + ' no Dia ' + v.worldSim.day + '.';
+        }
+        if (p.lethal && def.id !== 'PLAYER' && window.UVP_CAUSALITY_ENGINE && typeof window.UVP_CAUSALITY_ENGINE.executeNpcDeath === 'function') {
+          const deathRes = window.UVP_CAUSALITY_ENGINE.executeNpcDeath({
+            npcId: def.id,
+            killerId: atk.id,
+            causeText: 'Abatido em combate (' + (tech ? tech.name : 'golpe letal') + ')',
+            worldDay: v.worldSim.day
+          });
+          defenderKilled = Boolean(deathRes && deathRes.ok);
+        }
+      }
+
+      v.combat.turnCount += 1;
+      const record = {
+        turn: v.combat.turnCount,
+        day: v.worldSim.day,
+        attackerId: atk.id,
+        defenderId: def.id,
+        technique: tech ? (tech.id + ' · ' + tech.name) : 'Golpe básico',
+        axesUsed: ['PD', 'HT', 'EI', 'RV', 'IP'],
+        attackerAxes: atk.letters,
+        defenderAxes: def.letters,
+        physiologicalCost: { fatigue: baseFatigueCost, mental: mentalCost },
+        physicalDamageApplied,
+        residualEnergyDamage,
+        totalDamage,
+        defenderHpBefore: hpBefore,
+        defenderHpAfter: defVital.hp,
+        defenderMaxHp: defVital.maxHp,
+        defenderDefeated,
+        defenderKilled,
+        sourceCancelled,
+        physicalDamagePreserved: true,
+        undoPhysicalAttempted: false,
+        matrixRule: matrix.rule,
+        newInjury
+      };
+      v.combat.history.unshift(record);
+      if (v.combat.history.length > 20) v.combat.history.length = 20;
+
+      if (window.UVP_DIRECTOR_ENGINE) window.UVP_DIRECTOR_ENGINE.recordBeat('combate', 18);
+      if (window.UVP_WORLD_SYNC) window.UVP_WORLD_SYNC.syncFatigue('combat');
+      safeLedger('COMBATE-V6', `Turno ${record.turn}: ${atk.id}→${def.id} (${record.technique}) · físico=${physicalDamageApplied} (preservado) · HP alvo=${defVital.hp}/${defVital.maxHp} · fluxo cancelado=${sourceCancelled ? 'sim' : 'não'}.`);
+      recordCauseSafe('COMBAT_TURN', `Turno ${record.turn}: ${atk.id}→${def.id} (físico ${physicalDamageApplied}, HP ${defVital.hp}/${defVital.maxHp})`, v.worldSim.day, [atk.id, def.id, tech && tech.id].filter(Boolean), ['UVP_COMBAT_RESOLVER', 'UVP_CRAFT_ENGINE', 'UVP_DIRECTOR_ENGINE']);
+      if (tx) tx.queueEvent('COMBAT_TURN_RESOLVED', { turn: record.turn, attackerId: atk.id, defenderId: def.id, physicalDamageApplied, totalDamage, defenderHpAfter: defVital.hp, defenderDefeated, defenderKilled, sourceCancelled }, { sourceEngine: 'UVP_COMBAT_RESOLVER' });
+      else safeSave();
+      return { ok: true, result: record };
+    });
+  }
+
+  function restPlayer() {
+    const v = ensureState();
+    if (!v) return;
+    runTx('Descanso do capitão', ['UVP_COMBAT_RESOLVER', 'UVP_DIRECTOR_ENGINE'], (tx) => {
+      v.combat.playerFatigue = clamp(v.combat.playerFatigue - 30, 0, 100);
+      v.combat.playerStamina = clamp(v.combat.playerStamina + 30, 0, 100);
+      v.combat.playerMental = clamp(v.combat.playerMental + 25, 0, 100);
+      if (window.UVP_DIRECTOR_ENGINE) window.UVP_DIRECTOR_ENGINE.recordBeat('respiro', -16);
+      if (window.UVP_WORLD_SYNC) window.UVP_WORLD_SYNC.syncFatigue('combat');
+      if (tx) tx.queueEvent('PLAYER_RESTED', { fatigue: v.combat.playerFatigue, stamina: v.combat.playerStamina }, { sourceEngine: 'UVP_COMBAT_RESOLVER' });
+      else safeSave();
+      return { ok: true };
+    });
+  }
+
+  window.UVP_COMBAT_RESOLVER = Object.freeze({
+    version: '6.0.0',
+    priority: 'P0',
+    axes: ['PD', 'HT', 'EI', 'RV', 'IP'],
+    getActorAxes,
+    getActorVitals,
+    getInterference,
+    resolveTurn,
+    restPlayer,
+    getHistory: () => { const v = ensureState(); return v ? v.combat.history.slice() : []; }
+  });
+
+  // ---------------------------------------------------------------------------
+  // 3. UVP_MYSTERY_ENGINE (P1 — Epistêmico, Verdade do Autor vs. Jogador)
+  // ---------------------------------------------------------------------------
+  function getPublicMysteryView(mysId) {
+    const v = ensureState();
+    const ent = getEntityReadOnly(mysId);
+    if (!v || !ent) return null;
+    const ms = v.mysteries[mysId] || { discoveredClues: [], linkedInsights: [], status: ent.initialStatus || 'Oculto', crossReferenced: false };
+    // STRICT ANTI-SPOILER: never include authorTruth!
+    return {
+      id: ent.id,
+      question: ent.question,
+      publicKnowledge: ent.publicKnowledge,
+      status: ms.status,
+      discoveredClues: ms.discoveredClues.slice(),
+      linkedInsights: ms.linkedInsights.slice(),
+      crossReferenced: ms.crossReferenced,
+      hasAuthorTruth: false
+    };
+  }
+
+  function getGmMysteryView(mysId, contextTag) {
+    const pub = getPublicMysteryView(mysId);
+    if (!pub) return null;
+    const exp = getExp();
+    const gmFlag = exp && typeof exp.ensureExpansaoState === 'function' && exp.ensureExpansaoState().gmRevealTruth === true;
+    if (contextTag !== 'MESA_MESTRE' || !gmFlag) {
+      return Object.assign({}, pub, { authorTruth: null, gmLocked: true });
+    }
+    const ent = getEntityReadOnly(mysId);
+    return Object.assign({}, pub, { authorTruth: ent ? ent.authorTruth : null, gmLocked: false, hasAuthorTruth: true });
+  }
+
+  function collectClue(mysId, clueText, source) {
+    const v = ensureState();
+    if (!v || !v.mysteries[mysId]) return { ok: false, msg: 'Mistério inválido: ' + mysId };
+    return runTx('Coleta de pista (' + mysId + ')', ['UVP_MYSTERY_ENGINE'], (tx) => {
+      const ms = v.mysteries[mysId];
+      const clean = String(clueText || '').trim();
+      if (!clean) return { ok: false, msg: 'Texto de pista vazio.' };
+      if (ms.discoveredClues.some(c => c.text === clean)) {
+        return { ok: false, msg: 'Pista já registrada em ' + mysId + '.' };
+      }
+      ms.discoveredClues.push({ text: clean, source: String(source || 'Investigação'), day: v.worldSim.day });
+      if (ms.status === 'Oculto') ms.status = 'Em andamento';
+      const exp = getExp();
+      if (exp && typeof exp.discoverEntity === 'function') exp.discoverEntity(mysId, 'investigacao', source || 'Pista coletada');
+      safeLedger('MISTERIO-V6', `Pista reunida em ${mysId}: ${clean}`);
+      recordCauseSafe('CLUE_COLLECTED', `Pista reunida em ${mysId}`, v.worldSim.day, [mysId], ['UVP_MYSTERY_ENGINE']);
+      if (tx) tx.queueEvent('CLUE_COLLECTED', { mysId, cluesCount: ms.discoveredClues.length }, { sourceEngine: 'UVP_MYSTERY_ENGINE' });
+      else safeSave();
+      return { ok: true, cluesCount: ms.discoveredClues.length };
+    });
+  }
+
+  function crossReference(mysId) {
+    const v = ensureState();
+    if (!v || !v.mysteries[mysId]) return { ok: false, msg: 'Mistério inválido.' };
+    return runTx('Cruzamento epistêmico (' + mysId + ')', ['UVP_MYSTERY_ENGINE'], (tx) => {
+      const ms = v.mysteries[mysId];
+      if (ms.discoveredClues.length < 2) {
+        return { ok: false, msg: 'Pistas insuficientes para cruzar (' + ms.discoveredClues.length + '/2). Névoa de guerra preservada.' };
+      }
+      const ent = getEntityReadOnly(mysId);
+      const insight = 'Conexão confirmada entre ' + ms.discoveredClues.length + ' pistas (vínculos: ' + ((ent && ent.links) || 'arquivos locais') + '). A verdade final permanece velada até verificação direta.';
+      if (!ms.linkedInsights.includes(insight)) ms.linkedInsights.push(insight);
+      ms.crossReferenced = true;
+      ms.status = 'Cruzado';
+      safeLedger('MISTERIO-V6', `Cruzamento seguro realizado em ${mysId} (antiSpoilerFogOfWar preservado).`);
+      recordCauseSafe('MYSTERY_CROSSED', `Cruzamento seguro em ${mysId}`, v.worldSim.day, [mysId], ['UVP_MYSTERY_ENGINE']);
+      if (tx) tx.queueEvent('MYSTERY_CROSSED', { mysId, status: ms.status }, { sourceEngine: 'UVP_MYSTERY_ENGINE' });
+      else safeSave();
+      return { ok: true, insight, hasAuthorTruth: false };
+    });
+  }
+
+  function listPublicMysteries() {
+    const db = getDb();
+    if (!db || !Array.isArray(db.mysteries)) return [];
+    return db.mysteries.map(m => getPublicMysteryView(m.id)).filter(Boolean);
+  }
+
+  window.UVP_MYSTERY_ENGINE = Object.freeze({
+    version: '6.0.0',
+    priority: 'P1',
+    antiSpoilerFogOfWar: true,
+    getPublicMysteryView,
+    getGmMysteryView,
+    listPublicMysteries,
+    collectClue,
+    crossReference
+  });
+
+  // ---------------------------------------------------------------------------
+  // 4. UVP_NPC_BRAIN (P1 — Agenda Autônoma de NPC-001..014, CHAR-001 e CHAR-002)
+  // ---------------------------------------------------------------------------
+  const LOC_IDS = ['LOC-001', 'LOC-002', 'LOC-003', 'LOC-004', 'LOC-005', 'LOC-006', 'LOC-007', 'LOC-008', 'LOC-009', 'LOC-010', 'LOC-011', 'LOC-012'];
+
+  function stepNpcDay(day) {
+    const v = ensureState();
+    if (!v) return { ok: false, notes: [] };
+    const notes = [];
+    const ids = Object.keys(v.npcs);
+
+    ids.forEach((id, idx) => {
+      const a = v.npcs[id];
+      // Dead actors never move or act again (temporal/causal consistency)
+      if (a.status === 'morto' || (state.txInfra && state.txInfra.deadActors && state.txInfra.deadActors[id])) {
+        a.status = 'morto';
+        a.travelDaysLeft = 0;
+        a.destinationId = null;
+        return;
+      }
+      const isLocDestroyed = (loc) => {
+        const k = String(loc || '').toUpperCase();
+        if (!k) return false;
+        if (state.txInfra && state.txInfra.destroyedLocations && state.txInfra.destroyedLocations[k]) return true;
+        if (window.UVP_WORLD_SYNC && typeof window.UVP_WORLD_SYNC.isLocationDestroyed === 'function' && window.UVP_WORLD_SYNC.isLocationDestroyed(k)) return true;
+        return false;
+      };
+      if (a.travelDaysLeft > 0) {
+        if (a.destinationId && isLocDestroyed(a.destinationId)) {
+          a.destinationId = null;
+          a.travelDaysLeft = 0;
+          a.status = 'em campo';
+          a.lastAction = 'Cancelou viagem: destino interditado/destruído.';
+          a.lastDay = day;
+          return;
+        }
+        a.travelDaysLeft -= 1;
+        if (a.travelDaysLeft === 0 && a.destinationId) {
+          a.locationId = a.destinationId;
+          a.destinationId = null;
+          a.status = 'em campo';
+          a.lastAction = 'Chegou em ' + a.locationId + ' no Dia ' + day + '.';
+          notes.push(id + ' (' + a.name + ') chegou em ' + a.locationId);
+        }
+        a.lastDay = day;
+        return;
+      }
+
+      const roll = detRand('npc|' + id + '|' + day + '|' + idx);
+      // Travel chance (~22%)
+      if (roll < 0.22) {
+        const destIdx = Math.floor(detRand('dest|' + id + '|' + day) * LOC_IDS.length);
+        const nextLoc = LOC_IDS[destIdx];
+        if (nextLoc && nextLoc !== a.locationId && !isLocDestroyed(nextLoc)) {
+          a.destinationId = nextLoc;
+          a.travelDaysLeft = 1 + (Math.floor(detRand('td|' + id + '|' + day) * 3));
+          a.status = 'em viagem';
+          a.lastAction = 'Partiu de ' + a.locationId + ' rumo a ' + nextLoc + ' (' + a.travelDaysLeft + 'd).';
+          notes.push(id + ' zarpou para ' + nextLoc);
+        }
+      } else if (roll > 0.90) {
+        // Off-screen evolution
+        a.powerLevel = Math.min(99, a.powerLevel + 2);
+        const evTxt = 'Evolução fora de tela no Dia ' + day + ' (nível ' + a.powerLevel + ').';
+        a.evolutions.push(evTxt);
+        a.lastAction = evTxt;
+        notes.push(id + ' evoluiu fora de tela');
+      } else if (roll > 0.84 && roll <= 0.90) {
+        // Off-screen setback/defeat
+        const dfTxt = 'Derrota/contratempo fora de tela em ' + a.locationId + ' (Dia ' + day + ').';
+        a.defeats.push(dfTxt);
+        a.status = 'recuperação';
+        a.lastAction = dfTxt;
+        notes.push(id + ' sofreu revés em ' + a.locationId);
+      } else {
+        a.status = 'em campo';
+        a.lastAction = 'Avançou objetivo em ' + a.locationId + ': ' + a.goal;
+      }
+      a.lastDay = day;
+    });
+
+    return { ok: true, notes };
+  }
+
+  function getAgentsAtLocation(locId) {
+    const v = ensureState();
+    if (!v) return [];
+    const target = String(locId || '').toUpperCase();
+    return Object.values(v.npcs).filter(a => a.locationId === target);
+  }
+
+  window.UVP_NPC_BRAIN = Object.freeze({
+    version: '6.0.0',
+    priority: 'P1',
+    stepDay: stepNpcDay,
+    getAgentsAtLocation,
+    getAllAgents: () => { const v = ensureState(); return v ? Object.values(v.npcs) : []; },
+    getAgent: (id) => { const v = ensureState(); return (v && v.npcs[id]) ? v.npcs[id] : null; }
+  });
+
+  // ---------------------------------------------------------------------------
+  // 5. UVP_SOCIAL_MEMORY (P1 — Favores, Dívidas, Traições, Promessas & Rep Local/Global)
+  // ---------------------------------------------------------------------------
+  function logSocialEvent(input) {
+    const v = ensureState();
+    if (!v) return { ok: false, msg: 'Estado indisponível.' };
+    const p = input || {};
+    const validTypes = ['favor', 'divida', 'traicao', 'promessa'];
+    const kind = validTypes.includes(p.kind) ? p.kind : 'favor';
+    const locId = String(p.locationId || v.voyage.currentLocId || 'LOC-001').toUpperCase();
+    const locEnt = getEntityReadOnly(locId);
+    const sea = String(p.sea || (locEnt && locEnt.sea) || 'East Blue');
+    const witnessed = p.witnessed !== false;
+    const weight = clamp(p.weight || (kind === 'traicao' ? -18 : kind === 'favor' ? 12 : kind === 'divida' ? -8 : 6), -40, 40);
+
+    return runTx('Registro social (' + kind + ')', ['UVP_SOCIAL_MEMORY'], (tx) => {
+      const rec = {
+        id: 'SOC-' + (v.social.records.length + 1),
+        day: v.worldSim.day,
+        kind,
+        actorId: String(p.actorId || 'NPC-001').toUpperCase(),
+        locationId: locId,
+        sea,
+        weight,
+        witnessed,
+        scope: 'local', // NEVER jumps directly to global without propagation!
+        note: String(p.note || (kind + ' registrado em ' + locId)),
+        resolved: false
+      };
+      v.social.records.unshift(rec);
+      if (v.social.records.length > 60) v.social.records.length = 60;
+
+      v.social.localReputation[locId] = clamp((v.social.localReputation[locId] || 0) + weight, -100, 100);
+      if (witnessed) {
+        v.social.worldAwarenessPct = clamp(v.social.worldAwarenessPct + 1, 0, 100);
+      }
+
+      safeLedger('SOCIAL-V6', `${rec.id} (${kind}) em ${locId} · ${witnessed ? 'testemunhado' : 'secreto'} · escopo=${rec.scope}.`);
+      recordCauseSafe('SOCIAL_EVENT', `${rec.id} (${kind}) em ${locId}`, v.worldSim.day, [rec.actorId, locId], ['UVP_SOCIAL_MEMORY']);
+      if (tx) tx.queueEvent('SOCIAL_EVENT_LOGGED', { id: rec.id, kind, locId, witnessed, scope: rec.scope }, { sourceEngine: 'UVP_SOCIAL_MEMORY' });
+      else safeSave();
+      return { ok: true, record: rec, localRep: v.social.localReputation[locId], worldAwarenessPct: v.social.worldAwarenessPct };
+    });
+  }
+
+  function propagateRumor(recordId) {
+    const v = ensureState();
+    if (!v) return { ok: false, msg: 'Estado indisponível.' };
+    return runTx('Propagação de rumor (' + recordId + ')', ['UVP_SOCIAL_MEMORY'], (tx) => {
+      const rec = v.social.records.find(r => r.id === recordId);
+      if (!rec) return { ok: false, msg: 'Registro social não encontrado.' };
+      if (!rec.witnessed) {
+        return { ok: false, localOnly: true, msg: 'Sem testemunhas — o ato permanece estritamente local.' };
+      }
+      rec.scope = 'global';
+      const decayed = Math.round(rec.weight * 0.45);
+      v.social.globalReputation[rec.sea] = clamp((v.social.globalReputation[rec.sea] || 0) + decayed, -100, 100);
+      v.social.worldAwarenessPct = clamp(v.social.worldAwarenessPct + 3, 0, 100);
+      recordCauseSafe('RUMOR_PROPAGATED', `Rumor ${rec.id} alcançou ${rec.sea}`, v.worldSim.day, [rec.actorId, rec.locationId], ['UVP_SOCIAL_MEMORY']);
+      if (tx) tx.queueEvent('RUMOR_PROPAGATED', { id: rec.id, sea: rec.sea, globalRep: v.social.globalReputation[rec.sea] }, { sourceEngine: 'UVP_SOCIAL_MEMORY' });
+      else safeSave();
+      return { ok: true, scope: 'global', sea: rec.sea, globalRep: v.social.globalReputation[rec.sea] };
+    });
+  }
+
+  window.UVP_SOCIAL_MEMORY = Object.freeze({
+    version: '6.0.0',
+    priority: 'P1',
+    logSocialEvent,
+    propagateRumor,
+    getReputationView: (locId, sea) => {
+      const v = ensureState();
+      if (!v) return { local: 0, global: 0, worldAwarenessPct: 0, records: [] };
+      const lId = String(locId || v.voyage.currentLocId || 'LOC-001').toUpperCase();
+      const s = sea || (getEntityReadOnly(lId) && getEntityReadOnly(lId).sea) || 'East Blue';
+      return {
+        locationId: lId,
+        sea: s,
+        local: v.social.localReputation[lId] || 0,
+        global: v.social.globalReputation[s] || 0,
+        worldAwarenessPct: v.social.worldAwarenessPct,
+        records: v.social.records.slice(0, 12)
+      };
+    }
+  });
+
+  // ---------------------------------------------------------------------------
+  // 6. UVP_ECON_ENGINE (P2 — SEA_ECONOMY_MULTIPLIERS, ORG-001, ORG-003, ITEM-015)
+  // ---------------------------------------------------------------------------
+  function stepEconDay(day) {
+    const v = ensureState();
+    if (!v) return;
+    Object.values(v.econ.islands).forEach((isl, idx) => {
+      const drift = (Math.floor(detRand('econ|' + isl.locId + '|' + day + '|' + idx) * 7) - 3);
+      isl.stocks.water = clamp(isl.stocks.water + drift, 10, 100);
+      isl.stocks.rations = clamp(isl.stocks.rations + drift, 10, 100);
+      isl.stocks.powder = clamp(isl.stocks.powder - Math.abs(drift % 2), 10, 100);
+      const scarcityMod = isl.stocks.rations < 35 ? 1.15 : 1.0;
+      const strikeMod = (isl.locId === 'LOC-004' && v.econ.strikeActiveEvt004) ? 1.25 : 1.0;
+      isl.priceMod = Number((scarcityMod * strikeMod).toFixed(2));
+    });
+    v.econ.contrabandHeat = clamp(v.econ.contrabandHeat - 1, 0, 100);
+  }
+
+  function getIslandEconomy(locId) {
+    const v = ensureState();
+    if (!v) return null;
+    const isl = v.econ.islands[String(locId || v.voyage.currentLocId || 'LOC-001').toUpperCase()];
+    if (!isl) return null;
+    const baseMult = getSeaMult(isl.sea);
+    const effectiveMult = Number((baseMult * isl.priceMod).toFixed(2));
+    const insuranceRatePct = clamp(Math.round(2 + (baseMult >= 2.8 ? 4 : baseMult >= 1.5 ? 2 : baseMult > 1 ? 1 : 0)), 2, 6);
+    return Object.assign({}, isl, {
+      baseMult,
+      effectiveMult,
+      insuranceRatePct,
+      steelPriceExample: Math.round(85000 * effectiveMult * (v.econ.strikeActiveEvt004 ? 1.25 : 1))
+    });
+  }
+
+  function buyInsuranceOrg001(locId, cargoValueBerries) {
+    const v = ensureState();
+    if (!v) return { ok: false, msg: 'Estado indisponível.' };
+    return runTx('Seguro marítimo ORG-001', ['UVP_ECON_ENGINE'], (tx) => {
+      const econ = getIslandEconomy(locId);
+      if (!econ) return { ok: false, msg: 'Porto inválido.' };
+      const val = Math.max(10000, Number(cargoValueBerries || 100000));
+      const ratePct = econ.insuranceRatePct; // strictly 2%..6%
+      const premium = Math.round(val * (ratePct / 100));
+      if ((state.meta.berries || 0) < premium) return { ok: false, msg: 'Saldo insuficiente para prêmio ORG-001 (' + premium.toLocaleString('pt-BR') + ' B$).' };
+      state.meta.berries -= premium;
+      const policy = {
+        id: 'SEG-' + (v.econ.insurancePolicies.length + 1),
+        issuer: 'ORG-001',
+        locId: econ.locId,
+        insuredValue: val,
+        ratePct,
+        premium,
+        day: v.worldSim.day,
+        active: true
+      };
+      v.econ.insurancePolicies.unshift(policy);
+      safeLedger('ECON-ORG001', `Apólice ${policy.id} (${ratePct}% · prêmio ${premium.toLocaleString('pt-BR')} B$) emitida em ${econ.locId}.`);
+      recordCauseSafe('ECON_INSURANCE', `Apólice ${policy.id} emitida em ${econ.locId}`, v.worldSim.day, ['ORG-001', econ.locId], ['UVP_ECON_ENGINE']);
+      if (tx) tx.queueEvent('ECON_INSURANCE_BOUGHT', { policyId: policy.id, locId: econ.locId, premium }, { sourceEngine: 'UVP_ECON_ENGINE' });
+      else safeSave();
+      safeUpdateHeader();
+      return { ok: true, policy };
+    });
+  }
+
+  function runNavalInspection(locId, manifestDeclared) {
+    const v = ensureState();
+    if (!v) return { ok: false, msg: 'Estado indisponível.' };
+    return runTx('Inspeção naval portuária', ['UVP_ECON_ENGINE'], (tx) => {
+      const econ = getIslandEconomy(locId);
+      if (!econ) return { ok: false, msg: 'Porto inválido.' };
+      const risk = clamp(econ.inspectionRiskPct + (manifestDeclared ? -20 : 25) + Math.round(v.econ.contrabandHeat * 0.3), 5, 98);
+      const rollPct = Math.floor(detRand('insp|' + econ.locId + '|' + v.worldSim.day) * 100);
+      const caught = !manifestDeclared && rollPct < risk;
+      const fine = caught ? Math.round(45000 * econ.effectiveMult) : 0;
+      if (caught && state.meta && typeof state.meta.berries === 'number') {
+        state.meta.berries = Math.max(0, state.meta.berries - fine);
+        v.econ.contrabandHeat = clamp(v.econ.contrabandHeat + 15, 0, 100);
+      }
+      const result = { day: v.worldSim.day, locId: econ.locId, manifestDeclared: Boolean(manifestDeclared), riskPct: risk, caught, fine };
+      v.econ.inspections.unshift(result);
+      safeLedger('ADUANA-V6', `${econ.locId}: inspeção naval (${caught ? 'MULTADA em ' + fine.toLocaleString('pt-BR') + ' B$' : 'liberada'}).`);
+      recordCauseSafe('ECON_INSPECTION', `${econ.locId}: inspeção (${caught ? 'multa' : 'liberada'})`, v.worldSim.day, [econ.locId], ['UVP_ECON_ENGINE']);
+      if (tx) tx.queueEvent('ECON_INSPECTION_RUN', result, { sourceEngine: 'UVP_ECON_ENGINE' });
+      else safeSave();
+      safeUpdateHeader();
+      return { ok: true, result };
+    });
+  }
+
+  function inspectItemForCounterfeit(itemId, useExpert) {
+    const v = ensureState();
+    if (!v) return { ok: false, msg: 'Estado indisponível.' };
+    return runTx('Perícia de falsificação', ['UVP_ECON_ENGINE', 'UVP_MYSTERY_ENGINE'], (tx) => {
+      const key = String(itemId || 'ITEM-015').toUpperCase();
+      const isFake = key === 'ITEM-015';
+      const detected = isFake && (useExpert !== false || detRand('fake|' + v.worldSim.day) > 0.35);
+      const msg = isFake
+        ? (detected
+            ? 'Falsificação detectada! ITEM-015 ("Fruta Pintada") — lacre incompatível vinculado à rede ORG-003.'
+            : 'Exame inconclusivo sem perito; recomenda-se nova checagem em ORG-001 (LOC-002).')
+        : 'Item ' + key + ' autenticado sem vestígios da rede ORG-003.';
+      const rec = { day: v.worldSim.day, itemId: key, isFake, detected, msg };
+      v.econ.counterfeitChecks.unshift(rec);
+      if (detected && window.UVP_MYSTERY_ENGINE) {
+        window.UVP_MYSTERY_ENGINE.collectClue('MYS-007', 'Vestígio de lacre falso (ITEM-015) ligado à ORG-003.', 'Autenticação portuária');
+      }
+      safeLedger('ORG003-CHECK', msg);
+      recordCauseSafe('ITEM_AUTHENTICATED', msg, v.worldSim.day, [key, 'ORG-003'], ['UVP_ECON_ENGINE', 'UVP_MYSTERY_ENGINE']);
+      if (tx) tx.queueEvent('ITEM_AUTHENTICATED', rec, { sourceEngine: 'UVP_ECON_ENGINE' });
+      else safeSave();
+      return { ok: true, result: rec };
+    });
+  }
+
+  window.UVP_ECON_ENGINE = Object.freeze({
+    version: '6.0.0',
+    priority: 'P2',
+    seaMultipliers: SEA_MULT,
+    stepDay: stepEconDay,
+    getIslandEconomy,
+    buyInsuranceOrg001,
+    runNavalInspection,
+    inspectItemForCounterfeit
+  });
+
+  // ---------------------------------------------------------------------------
+  // 7. UVP_CRAFT_ENGINE (P2 — Desgaste, Receitas Multiculturais & Manopla 1/1)
+  // ---------------------------------------------------------------------------
+  function applyWear(part, amount) {
+    const v = ensureState();
+    if (!v) return;
+    const key = ['hull', 'weapons', 'rigging'].includes(part) ? part : 'hull';
+    v.craft.wear[key] = clamp(v.craft.wear[key] - Math.max(1, Number(amount || 3)), 10, 100);
+    if (key === 'hull') {
+      if (state.meta && typeof state.meta.hull === 'number') {
+        state.meta.hull = Math.min(state.meta.hull, v.craft.wear.hull);
+      }
+      if (window.UVP_WORLD_SYNC) window.UVP_WORLD_SYNC.syncShipHull('craft');
+    }
+  }
+
+  function repairPart(part) {
+    const v = ensureState();
+    if (!v) return { ok: false, msg: 'Estado indisponível.' };
+    return runTx('Reparo de ' + String(part || 'hull'), ['UVP_CRAFT_ENGINE', 'UVP_ECON_ENGINE'], (tx) => {
+      const key = ['hull', 'weapons', 'rigging'].includes(part) ? part : 'hull';
+      const econ = window.UVP_ECON_ENGINE.getIslandEconomy(v.voyage.currentLocId);
+      const cost = Math.round(18000 * (econ ? econ.effectiveMult : 1));
+      if ((state.meta.berries || 0) < cost) return { ok: false, msg: 'Saldo insuficiente para reparo (' + cost.toLocaleString('pt-BR') + ' B$).' };
+      state.meta.berries -= cost;
+      v.craft.wear[key] = clamp(v.craft.wear[key] + 20, 0, 100);
+      if (key === 'hull') {
+        if (state.meta) state.meta.hull = v.craft.wear.hull;
+        if (window.UVP_WORLD_SYNC) window.UVP_WORLD_SYNC.syncShipHull('craft');
+      }
+      safeLedger('FORJA-V6', `Manutenção de ${key} (+20%, custo ${cost.toLocaleString('pt-BR')} B$).`);
+      recordCauseSafe('CRAFT_REPAIR', `Manutenção de ${key} (-${cost} B$)`, v.worldSim.day, [v.voyage.currentLocId], ['UVP_CRAFT_ENGINE', 'UVP_ECON_ENGINE']);
+      if (tx) tx.queueEvent('CRAFT_REPAIRED', { part: key, value: v.craft.wear[key], cost }, { sourceEngine: 'UVP_CRAFT_ENGINE' });
+      else safeSave();
+      safeUpdateHeader();
+      return { ok: true, part: key, value: v.craft.wear[key], cost };
+    });
+  }
+
+  function craftMulticulturalGauntletRecipe() {
+    const v = ensureState();
+    if (!v) return { ok: false, msg: 'Estado indisponível.' };
+    return runTx('Forja multicultural da Manopla 1/1', ['UVP_CRAFT_ENGINE'], (tx) => {
+      const inv = v.craft.inventory;
+      const has7 = (inv['ITEM-007'] || 0) >= 1;
+      const has8 = (inv['ITEM-008'] || 0) >= 1;
+      const hasRes = (inv['RESINA-LOC-003'] || 0) >= 1;
+      if (!has7 || !has8 || !hasRes) {
+        return {
+          ok: false,
+          missing: { 'ITEM-007': !has7, 'ITEM-008': !has8, 'RESINA-LOC-003': !hasRes },
+          msg: 'Receita exige ITEM-007 (liga de LOC-004) + ITEM-008 (cristal de LOC-009) + resina de LOC-003.'
+        };
+      }
+      inv['ITEM-007'] -= 1;
+      inv['ITEM-008'] -= 1;
+      inv['RESINA-LOC-003'] -= 1;
+      v.craft.gauntlet.unlockedBlueprint = true;
+      v.craft.crafted.unshift({ day: v.worldSim.day, recipe: 'Liga ITEM-007 + Cristal ITEM-008 + Resina LOC-003', output: 'Componente de Manopla (1/1)' });
+      if (window.UVP_WORLD_SYNC) window.UVP_WORLD_SYNC.syncInventory('craft');
+      safeLedger('FORJA-V6', 'Receita multicultural concluída — pronto para evoluir estágio da ITEM-001 (1/1).');
+      recordCauseSafe('CRAFT_RECIPE', 'Receita multicultural concluída (ITEM-001 1/1)', v.worldSim.day, ['ITEM-001', 'ITEM-007', 'ITEM-008', 'LOC-003'], ['UVP_CRAFT_ENGINE']);
+      if (tx) tx.queueEvent('CRAFT_RECIPE_DONE', { itemId: 'ITEM-001' }, { sourceEngine: 'UVP_CRAFT_ENGINE' });
+      else safeSave();
+      return { ok: true, msg: 'Receita multicultural concluída! Estágio seguinte da Manopla 1/1 liberado.' };
+    });
+  }
+
+  function evolveGauntlet1of1(targetStage) {
+    const v = ensureState();
+    if (!v) return { ok: false, msg: 'Estado indisponível.' };
+    return runTx('Evolução da Manopla 1/1', ['UVP_CRAFT_ENGINE'], (tx) => {
+      const g = v.craft.gauntlet;
+      // Enforce absolute 1/1 canon lock
+      g.uniqueCount = 1;
+      g.maxInstances = 1;
+      const wanted = (typeof targetStage === 'number') ? targetStage : g.stage + 1;
+      if (wanted > g.stage + 1) {
+        return { ok: false, blockedByLock: true, msg: 'Evolução travada: não é permitido pular estágios da Manopla Arcana 1/1.' };
+      }
+      if (wanted <= g.stage) {
+        return { ok: false, msg: 'Manopla já atingiu esse estágio.' };
+      }
+      if (g.stage >= 4) {
+        return { ok: false, msg: 'ITEM-001 (1/1) já está no estágio máximo.' };
+      }
+      if (wanted === 4 && !g.unlockedBlueprint) {
+        return { ok: false, blockedByLock: true, msg: 'Estágio final exige concluir a receita ITEM-007 + ITEM-008 + resina de LOC-003.' };
+      }
+      g.stage = wanted;
+      g.history.unshift({ day: v.worldSim.day, stage: g.stage, label: g.stageNames[g.stage] });
+      safeLedger('MANOPLA-1/1', `ITEM-001 evoluiu para estágio ${g.stage}: ${g.stageNames[g.stage]} (unicidade 1/1 preservada).`);
+      recordCauseSafe('GAUNTLET_EVOLVED', `ITEM-001 estágio ${g.stage}`, v.worldSim.day, ['ITEM-001'], ['UVP_CRAFT_ENGINE']);
+      if (tx) tx.queueEvent('GAUNTLET_EVOLVED', { stage: g.stage, uniqueCount: 1 }, { sourceEngine: 'UVP_CRAFT_ENGINE' });
+      else safeSave();
+      return { ok: true, stage: g.stage, uniqueCount: 1, label: g.stageNames[g.stage] };
+    });
+  }
+
+  function attemptDuplicateGauntlet() {
+    return { ok: false, blockedByLock: true, uniqueCount: 1, msg: 'Trava canônica ativa: ITEM-001 (Manopla Arcana) é estritamente única (1/1).' };
+  }
+
+  function collectMaterial(matId) {
+    const v = ensureState();
+    if (!v) return { ok: false };
+    return runTx('Coleta de material (' + matId + ')', ['UVP_CRAFT_ENGINE'], (tx) => {
+      const allowed = ['ITEM-007', 'ITEM-008', 'RESINA-LOC-003'];
+      if (!allowed.includes(matId)) return { ok: false, msg: 'Material inválido.' };
+      v.craft.inventory[matId] = (v.craft.inventory[matId] || 0) + 1;
+      if (window.UVP_WORLD_SYNC) window.UVP_WORLD_SYNC.syncInventory('craft');
+      if (tx) tx.queueEvent('MATERIAL_COLLECTED', { matId, qty: v.craft.inventory[matId] }, { sourceEngine: 'UVP_CRAFT_ENGINE' });
+      else safeSave();
+      return { ok: true, matId, qty: v.craft.inventory[matId] };
+    });
+  }
+
+  window.UVP_CRAFT_ENGINE = Object.freeze({
+    version: '6.0.0',
+    priority: 'P2',
+    applyWear,
+    repairPart,
+    collectMaterial,
+    craftMulticulturalGauntletRecipe,
+    evolveGauntlet1of1,
+    attemptDuplicateGauntlet,
+    getState: () => { const v = ensureState(); return v ? v.craft : null; }
+  });
+
+  // ---------------------------------------------------------------------------
+  // 8. UVP_VOYAGE_ENGINE (P2 — Logística, Consumo Água/Comida, Fadiga & Rotas)
+  // ---------------------------------------------------------------------------
+  function getStructuredRoutes() {
+    const db = getDb();
+    const raw = (db && Array.isArray(db.routes)) ? db.routes : [];
+    const list = [];
+    raw.forEach((r, idx) => {
+      const fromId = parseLocId(r.from);
+      const toId = parseLocId(r.to);
+      const days = parseDays(r.travelTime);
+      const weatherRisk = /extrema/i.test(r.difficulty) ? 55 : /alta/i.test(r.difficulty) ? 35 : /m[ée]dia/i.test(r.difficulty) ? 20 : 12;
+      const ambushRisk = /novo mundo|extrema/i.test(r.difficulty) ? 45 : /pirataria|alta/i.test(r.difficulty) ? 30 : 14;
+      list.push({ id: 'RT-' + (idx + 1), fromId, toId, days, difficulty: r.difficulty, cargo: r.cargo, weatherRiskPct: weatherRisk, ambushRiskPct: ambushRisk });
+      // Safe return leg
+      list.push({ id: 'RT-' + (idx + 1) + 'R', fromId: toId, toId: fromId, days, difficulty: r.difficulty, cargo: r.cargo, weatherRiskPct: weatherRisk, ambushRiskPct: ambushRisk });
+    });
+    return list;
+  }
+
+  function planVoyage(fromLocId, toLocId) {
+    const f = String(fromLocId || 'LOC-001').toUpperCase();
+    const t = String(toLocId || 'LOC-012').toUpperCase();
+    const routes = getStructuredRoutes();
+    const found = routes.find(r => r.fromId === f && r.toId === t);
+    const days = found ? found.days : 7;
+    const crewCount = Math.max(1, Array.isArray(state.crew) ? state.crew.length : 1);
+    const waterNeeded = days * Math.max(4, Math.round(crewCount * 3));
+    const foodNeeded = days * Math.max(4, Math.round(crewCount * 3));
+    const weatherRiskPct = found ? found.weatherRiskPct : 28;
+    const ambushRiskPct = found ? found.ambushRiskPct : 22;
+    const econ = window.UVP_ECON_ENGINE.getIslandEconomy(t);
+    return {
+      fromLocId: f,
+      toLocId: t,
+      days,
+      difficulty: found ? found.difficulty : 'Rota aberta',
+      cargo: found ? found.cargo : 'Carga mista',
+      waterNeeded,
+      foodNeeded,
+      fatigueEstimate: days * 6,
+      weatherRiskPct,
+      ambushRiskPct,
+      suggestedInsurancePct: econ ? econ.insuranceRatePct : 3
+    };
+  }
+
+  function startVoyage(fromLocId, toLocId, withInsurance) {
+    const v = ensureState();
+    if (!v) return { ok: false, msg: 'Estado indisponível.' };
+    const destKey = String(toLocId || '').toUpperCase();
+    const gate = rulesGateCheck('Partida de viagem para ' + destKey, { toLocId: destKey, fromLocId: fromLocId || v.voyage.currentLocId });
+    if (gate && gate.allowed === false) {
+      return {
+        ok: false,
+        blockedByCausality: gate.blockedByRule === 'CAUSALITY-LOC-DESTROYED',
+        blockedByRule: gate.blockedByRule || 'RULES_GATE',
+        msg: gate.reason || ('Destino interditado: ' + destKey)
+      };
+    }
+    return runTx('Partida de viagem', ['UVP_VOYAGE_ENGINE', 'UVP_ECON_ENGINE'], (tx) => {
+      if (v.voyage.active) return { ok: false, msg: 'Já existe uma viagem em andamento para ' + v.voyage.active.toLocId + '.' };
+      if (state.txInfra && state.txInfra.destroyedLocations && state.txInfra.destroyedLocations[destKey]) {
+        return { ok: false, blockedByCausality: true, msg: 'Destino interditado: ' + destKey + ' foi destruída.' };
+      }
+      const plan = planVoyage(fromLocId || v.voyage.currentLocId, toLocId);
+      v.voyage.active = {
+        fromLocId: plan.fromLocId,
+        toLocId: plan.toLocId,
+        totalDays: plan.days,
+        daysRemaining: plan.days,
+        waterPerDay: Math.max(3, Math.round(plan.waterNeeded / plan.days)),
+        foodPerDay: Math.max(3, Math.round(plan.foodNeeded / plan.days)),
+        weatherRiskPct: plan.weatherRiskPct,
+        ambushRiskPct: plan.ambushRiskPct,
+        insured: Boolean(withInsurance),
+        incidents: [],
+        startedDay: v.worldSim.day
+      };
+      if (withInsurance) {
+        const insRes = window.UVP_ECON_ENGINE.buyInsuranceOrg001(plan.fromLocId, 120000);
+        if (insRes && insRes.ok === false) return insRes;
+      }
+      safeLedger('VIAGEM-V6', `Partida: ${plan.fromLocId} → ${plan.toLocId} (${plan.days} dias · risco clima ${plan.weatherRiskPct}%).`);
+      recordCauseSafe('VOYAGE_DEPARTED', `Partida ${plan.fromLocId} → ${plan.toLocId}`, v.worldSim.day, [plan.fromLocId, plan.toLocId], ['UVP_VOYAGE_ENGINE', 'UVP_ECON_ENGINE']);
+      if (tx) tx.queueEvent('VOYAGE_DEPARTED', { fromLocId: plan.fromLocId, toLocId: plan.toLocId, days: plan.days }, { sourceEngine: 'UVP_VOYAGE_ENGINE' });
+      else safeSave();
+      return { ok: true, voyage: v.voyage.active };
+    });
+  }
+
+  function advanceVoyageDay() {
+    const v = ensureState();
+    if (!v || !v.voyage.active) return { ok: false, msg: 'Nenhuma viagem ativa.' };
+    return runTx('Avanço diário de viagem', ['UVP_VOYAGE_ENGINE', 'UVP_CRAFT_ENGINE'], (tx) => {
+      const vg = v.voyage.active;
+      // Real water/food consumption & fatigue
+      if (state.survivalState) {
+        state.survivalState.water = clamp((state.survivalState.water || 100) - vg.waterPerDay, 0, 100);
+        state.survivalState.rations = clamp((state.survivalState.rations || 100) - vg.foodPerDay, 0, 100);
+      }
+      if (state.meta && typeof state.meta.supplies === 'number') {
+        state.meta.supplies = clamp(state.meta.supplies - Math.ceil(vg.foodPerDay / 2), 0, 100);
+      }
+      v.voyage.crewFatigue = clamp(v.voyage.crewFatigue + 6, 0, 100);
+
+      // Deterministic weather/ambush check
+      let incident = '';
+      const wRoll = Math.floor(detRand('vw|' + vg.toLocId + '|' + v.worldSim.day) * 100);
+      const aRoll = Math.floor(detRand('va|' + vg.toLocId + '|' + v.worldSim.day) * 100);
+      if (wRoll < vg.weatherRiskPct) {
+        incident = 'Borrasca de travessia (-4% casco)';
+        window.UVP_CRAFT_ENGINE.applyWear('hull', 4);
+        vg.incidents.push({ day: v.worldSim.day, text: incident });
+      } else if (aRoll < vg.ambushRiskPct) {
+        incident = 'Tentativa de emboscada costeira (-3% velame)';
+        window.UVP_CRAFT_ENGINE.applyWear('rigging', 3);
+        vg.incidents.push({ day: v.worldSim.day, text: incident });
+      }
+
+      vg.daysRemaining = Math.max(0, vg.daysRemaining - 1);
+      let msg = `Viagem ${vg.fromLocId}→${vg.toLocId}: ${vg.daysRemaining}d restante(s)` + (incident ? ' · ' + incident : '');
+      const arrived = vg.daysRemaining === 0;
+      if (arrived) {
+        v.voyage.currentLocId = vg.toLocId;
+        const done = Object.assign({}, vg, { arrivedDay: v.worldSim.day });
+        v.voyage.completed.unshift(done);
+        v.voyage.active = null;
+        if (window.UVP_WORLD_SYNC) window.UVP_WORLD_SYNC.syncLocationFromV6(done.toLocId);
+        msg = `Chegada confirmada em ${done.toLocId} (Dia ${v.worldSim.day})!`;
+        pushHeadline(v.worldSim.day, 'Rota', 'Diário de Bordo', msg);
+        recordCauseSafe('VOYAGE_ARRIVED', msg, v.worldSim.day, [done.fromLocId, done.toLocId], ['UVP_VOYAGE_ENGINE']);
+      }
+      if (window.UVP_WORLD_SYNC) window.UVP_WORLD_SYNC.syncFatigue('voyage');
+      if (tx) tx.queueEvent(arrived ? 'VOYAGE_ARRIVED' : 'VOYAGE_DAY_PASSED', { fromLocId: vg.fromLocId, toLocId: vg.toLocId, arrived, incident }, { sourceEngine: 'UVP_VOYAGE_ENGINE' });
+      else safeSave();
+      return { ok: true, msg, arrived };
+    });
+  }
+
+  window.UVP_VOYAGE_ENGINE = Object.freeze({
+    version: '6.0.0',
+    priority: 'P2',
+    getRoutes: getStructuredRoutes,
+    planVoyage,
+    startVoyage,
+    advanceVoyageDay,
+    getState: () => { const v = ensureState(); return v ? v.voyage : null; }
+  });
+
+  // ---------------------------------------------------------------------------
+  // 9. UVP_DIRECTOR_ENGINE (P3 — Direção Narrativa, Pacing & Ferimentos Fixos)
+  // ---------------------------------------------------------------------------
+  const BEATS = ['exploracao', 'politica', 'respiro', 'combate'];
+
+  function classifyBeatFromLabel(label) {
+    const s = String(label || '').toLowerCase();
+    if (/atac|combate|luta|golpe|duelo|canh[õo]es|emboscad/i.test(s)) return 'combate';
+    if (/negoci|acordo|almirante|conselho|suborn|imposto|tratado|lei|pol[íi]tica/i.test(s)) return 'politica';
+    if (/descans|taverna|dormir|curar|respiro|conversa calma|reparar/i.test(s)) return 'respiro';
+    return 'exploracao';
+  }
+
+  function recordBeat(beat, tensionDelta) {
+    const v = ensureState();
+    if (!v) return null;
+    const b = BEATS.includes(beat) ? beat : 'exploracao';
+    v.director.recentBeats.push(b);
+    if (v.director.recentBeats.length > 8) v.director.recentBeats.shift();
+    v.director.tension = clamp(v.director.tension + Number(tensionDelta || 0), 0, 100);
+    return recommendNextBeat();
+  }
+
+  function syncInjury(injuryText) {
+    const v = ensureState();
+    if (!v) return;
+    if (injuryText && !v.combat.permanentInjuries.includes(injuryText)) {
+      v.combat.permanentInjuries.push(injuryText);
+    }
+    recommendNextBeat();
+  }
+
+  function recommendNextBeat() {
+    const v = ensureState();
+    if (!v) return null;
+    const recent = v.director.recentBeats;
+    const last = recent[recent.length - 1] || '';
+    const lastTwoSame = recent.length >= 2 && recent[recent.length - 1] === recent[recent.length - 2];
+    const hasInjuries = v.combat.permanentInjuries.length > 0;
+
+    let chosen = 'exploracao';
+    let reason = 'Equilíbrio padrão entre descoberta e ritmo.';
+
+    if (hasInjuries && v.director.tension >= 60) {
+      chosen = 'respiro';
+      reason = 'Tensão elevada com ferimentos permanentes ativos — priorizar respiro tático sem apagar cicatrizes.';
+    } else if (v.director.tension >= 75) {
+      chosen = 'respiro';
+      reason = 'Alívio de pacing após sequência intensa.';
+    } else {
+      // Anti-repetition pick
+      const candidates = BEATS.filter(b => b !== last && !(lastTwoSame && b === last));
+      if (hasInjuries) {
+        const safeCands = candidates.filter(b => b !== 'combate');
+        chosen = safeCands[0] || 'politica';
+        reason = 'Evitando repetição e reduzindo combate direto por causa de ferimentos permanentes.';
+      } else {
+        chosen = candidates[v.director.sceneCountSynced % candidates.length] || 'politica';
+        reason = 'Alternância automática após "' + (last || 'abertura') + '" para evitar repetição.';
+      }
+    }
+
+    const rec = {
+      beat: chosen,
+      tension: v.director.tension,
+      respectInjuries: hasInjuries,
+      injuriesCount: v.combat.permanentInjuries.length,
+      reason
+    };
+    v.director.lastRecommendation = rec;
+    return rec;
+  }
+
+  window.UVP_DIRECTOR_ENGINE = Object.freeze({
+    version: '6.0.0',
+    priority: 'P3',
+    beats: BEATS.slice(),
+    classifyBeatFromLabel,
+    recordBeat,
+    syncInjury,
+    recommendNextBeat,
+    getState: () => { const v = ensureState(); return v ? v.director : null; }
+  });
+
+  // ---------------------------------------------------------------------------
+  // PAINÉIS INTEGRADOS NAS ABAS (LOCAL, MECÂNICAS, JOGAR, MESA MESTRE)
+  // ---------------------------------------------------------------------------
+  function renderLocalV6Panel(container) {
+    if (!container) return;
+    const v = ensureState();
+    if (!v) return;
+    const econ = window.UVP_ECON_ENGINE.getIslandEconomy(v.voyage.currentLocId);
+    const routes = window.UVP_VOYAGE_ENGINE.getRoutes().filter(r => r.fromId === v.voyage.currentLocId);
+    const activeV = v.voyage.active;
+
+    let host = container.querySelector('#uvp-v6-local-host');
+    if (!host) {
+      host = document.createElement('div');
+      host.id = 'uvp-v6-local-host';
+      container.appendChild(host);
+    }
+
+    const routeOpts = routes.length
+      ? routes.map(r => '<option value="' + escHtml(r.toId) + '">' + escHtml(r.toId) + ' (' + r.days + 'd · clima ' + r.weatherRiskPct + '%)</option>').join('')
+      : '<option value="LOC-002">LOC-002 (7d)</option><option value="LOC-001">LOC-001 (7d)</option>';
+
+    host.innerHTML =
+      '<div class="card p-4 mt-4 border-slate-700/80 space-y-3 text-xs">' +
+        '<div class="flex flex-wrap items-center justify-between gap-2">' +
+          '<div>' +
+            '<div class="text-[11px] text-slate-400">Economia Portuária · ORG-001 · ORG-003 · Logística de Rotas</div>' +
+            '<h3 class="font-display text-sm font-semibold text-amber-200">Porto ' + escHtml(econ.locId + ' — ' + econ.name) + '</h3>' +
+          '</div>' +
+          '<div class="font-mono tabular-nums text-[11px] text-slate-300">' + escHtml(econ.sea) + ' · ' + econ.effectiveMult + '× · Seguro ORG-001 ' + econ.insuranceRatePct + '% · Imposto ' + econ.tariffPct + '%</div>' +
+        '</div>' +
+        '<div class="grid md:grid-cols-2 gap-3">' +
+          '<div class="p-3 rounded bg-slate-950 border border-slate-800 space-y-2">' +
+            '<div class="font-semibold text-slate-200">Estoque, Aduana e Falsificação (ITEM-015)</div>' +
+            '<div class="text-[11px] text-slate-300 tabular-nums">Água ' + econ.stocks.water + ' · Rações ' + econ.stocks.rations + ' · Aço ' + econ.stocks.steel + ' · Pólvora ' + econ.stocks.powder + ' · Resina ' + econ.stocks.resin + '</div>' +
+            '<div class="text-[11px] text-slate-400">Risco inspeção naval: ' + econ.inspectionRiskPct + '% · Presença ORG-003: ' + econ.org003Presence + '% · Calor: ' + v.econ.contrabandHeat + '%</div>' +
+            '<div class="flex flex-wrap gap-1.5">' +
+              '<button type="button" id="v6-econ-ins" class="px-2.5 py-1 rounded bg-sky-500/20 border border-sky-400/40 text-sky-200">Seguro ORG-001 (' + econ.insuranceRatePct + '%)</button>' +
+              '<button type="button" id="v6-econ-insp" class="px-2.5 py-1 rounded bg-slate-800 border border-slate-600 text-slate-200">Passar inspeção</button>' +
+              '<button type="button" id="v6-econ-fake" class="px-2.5 py-1 rounded bg-rose-500/20 border border-rose-400/40 text-rose-200">Autenticar ITEM-015</button>' +
+            '</div>' +
+          '</div>' +
+          '<div class="p-3 rounded bg-slate-950 border border-slate-800 space-y-2">' +
+            '<div class="font-semibold text-slate-200">Planejamento e Viagem Real</div>' +
+            (activeV
+              ? '<div class="text-[11px] text-emerald-200">Em viagem: ' + escHtml(activeV.fromLocId + ' → ' + activeV.toLocId) + ' (' + activeV.daysRemaining + 'd restantes · fadiga ' + v.voyage.crewFatigue + '%)</div>' +
+                '<button type="button" id="v6-voy-step" class="px-2.5 py-1 rounded bg-emerald-500/20 border border-emerald-400/40 text-emerald-200">Avançar 1 dia de viagem</button>'
+              : '<div class="flex flex-wrap items-center gap-2">' +
+                  '<select id="v6-voy-dest" class="bg-slate-900 border border-slate-700 rounded px-2 py-1 text-slate-200">' + routeOpts + '</select>' +
+                  '<button type="button" id="v6-voy-start" class="px-2.5 py-1 rounded bg-emerald-500/20 border border-emerald-400/40 text-emerald-200">Iniciar viagem</button>' +
+                '</div>' +
+                '<div class="text-[11px] text-slate-400">Fadiga da tripulação: ' + v.voyage.crewFatigue + '% · Últimas rotas: ' + v.voyage.completed.length + '</div>') +
+          '</div>' +
+        '</div>' +
+      '</div>';
+
+    const bIns = host.querySelector('#v6-econ-ins');
+    const bInsp = host.querySelector('#v6-econ-insp');
+    const bFake = host.querySelector('#v6-econ-fake');
+    const bStart = host.querySelector('#v6-voy-start');
+    const bStep = host.querySelector('#v6-voy-step');
+    if (bIns) bIns.onclick = () => { const r = buyInsuranceOrg001(econ.locId, 120000); safeToast(r.ok ? ('Seguro ' + r.policy.id + ' ativo (' + r.policy.ratePct + '%).') : r.msg, r.ok ? 'ok' : 'err'); renderLocalV6Panel(container); };
+    if (bInsp) bInsp.onclick = () => { const r = runNavalInspection(econ.locId, true); safeToast('Inspeção: ' + (r.result.caught ? 'multa aplicada.' : 'carga liberada.'), r.result.caught ? 'err' : 'ok'); renderLocalV6Panel(container); };
+    if (bFake) bFake.onclick = () => { const r = inspectItemForCounterfeit('ITEM-015', true); safeToast(r.result.msg, r.result.detected ? 'ok' : 'info'); renderLocalV6Panel(container); };
+    if (bStart) bStart.onclick = () => {
+      const sel = host.querySelector('#v6-voy-dest');
+      const r = startVoyage(econ.locId, sel ? sel.value : 'LOC-002', false);
+      safeToast(r.ok ? ('Viagem iniciada para ' + r.voyage.toLocId + ' (' + r.voyage.daysRemaining + 'd).') : r.msg, r.ok ? 'ok' : 'err');
+      renderLocalV6Panel(container);
+    };
+    if (bStep) bStep.onclick = () => {
+      const r = advanceDays(1, 'Dia de viagem');
+      safeToast((r.voyageNotes && r.voyageNotes[0]) || ('Dia ' + r.day), 'ok');
+      renderLocalV6Panel(container);
+    };
+  }
+
+  function renderMecanicasV6Panel(container) {
+    if (!container) return;
+    const v = ensureState();
+    if (!v) return;
+    const lastTurn = v.combat.history[0] || null;
+    const g = v.craft.gauntlet;
+    const mysList = listPublicMysteries().slice(0, 4);
+
+    let host = container.querySelector('#uvp-v6-mecanicas-host');
+    if (!host) {
+      host = document.createElement('div');
+      host.id = 'uvp-v6-mecanicas-host';
+      container.appendChild(host);
+    }
+
+    host.innerHTML =
+      '<div class="card p-4 mt-4 border-slate-700/80 space-y-3 text-xs">' +
+        '<div>' +
+          '<div class="text-[11px] text-slate-400">Combate Tático VOL05 · Forja & Manopla 1/1 · Quadro de Mistérios</div>' +
+          '<h3 class="font-display text-sm font-semibold text-sky-200">Motores de Resolução, Oficina e Investigação</h3>' +
+        '</div>' +
+        '<div class="grid md:grid-cols-3 gap-3">' +
+          // Combat Resolver
+          '<div class="p-3 rounded bg-slate-950 border border-slate-800 space-y-2">' +
+            '<div class="font-semibold text-slate-200">Combate (PD · HT · EI · RV · IP)</div>' +
+            '<div class="text-[11px] text-slate-400 tabular-nums">Vigor ' + v.combat.playerStamina + '% · Fadiga ' + v.combat.playerFatigue + '% · Mental ' + v.combat.playerMental + '%</div>' +
+            '<div class="flex flex-wrap gap-1.5">' +
+              '<button type="button" id="v6-cbt-run" class="px-2.5 py-1 rounded bg-amber-500/20 border border-amber-400/50 text-amber-100">Resolver turno (cancelar fluxo)</button>' +
+              '<button type="button" id="v6-cbt-rest" class="px-2.5 py-1 rounded bg-slate-800 border border-slate-600 text-slate-200">Descansar</button>' +
+            '</div>' +
+            (lastTurn
+              ? '<div class="text-[11px] text-slate-300 border-t border-slate-800 pt-1.5">Turno ' + lastTurn.turn + ': dano físico <strong>' + lastTurn.physicalDamageApplied + '</strong> (preservado) · fluxo cancelado: ' + (lastTurn.sourceCancelled ? 'sim' : 'não') + '</div>'
+              : '<div class="text-[11px] text-slate-500">Nenhum turno resolvido ainda.</div>') +
+          '</div>' +
+          // Forge & ITEM-001 1/1
+          '<div class="p-3 rounded bg-slate-950 border border-slate-800 space-y-2">' +
+            '<div class="font-semibold text-slate-200">Forja, Desgaste & ITEM-001 (1/1)</div>' +
+            '<div class="text-[11px] text-slate-300 tabular-nums">Casco ' + v.craft.wear.hull + '% · Armas ' + v.craft.wear.weapons + '% · Velame ' + v.craft.wear.rigging + '%</div>' +
+            '<div class="text-[11px] text-slate-400 tabular-nums">ITEM-007: ' + (v.craft.inventory['ITEM-007'] || 0) + ' · ITEM-008: ' + (v.craft.inventory['ITEM-008'] || 0) + ' · Resina LOC-003: ' + (v.craft.inventory['RESINA-LOC-003'] || 0) + '</div>' +
+            '<div class="text-[11px] text-amber-200">' + escHtml(g.stageNames[g.stage]) + '</div>' +
+            '<div class="flex flex-wrap gap-1.5">' +
+              '<button type="button" id="v6-crf-rep" class="px-2.5 py-1 rounded bg-sky-500/20 border border-sky-400/40 text-sky-200">Reparar casco</button>' +
+              '<button type="button" id="v6-crf-rec" class="px-2.5 py-1 rounded bg-emerald-500/20 border border-emerald-400/40 text-emerald-200">Forjar receita 7+8+resina</button>' +
+              '<button type="button" id="v6-crf-evo" class="px-2.5 py-1 rounded bg-slate-800 border border-slate-600 text-slate-200">Evoluir 1/1</button>' +
+            '</div>' +
+          '</div>' +
+          // Mystery Engine (anti-spoiler)
+          '<div class="p-3 rounded bg-slate-950 border border-slate-800 space-y-2">' +
+            '<div class="font-semibold text-slate-200">Mistérios (Névoa de guerra ativa)</div>' +
+            mysList.map(m =>
+              '<div class="text-[11px] text-slate-300 flex items-center justify-between gap-2">' +
+                '<span><strong>' + escHtml(m.id) + '</strong> · ' + escHtml(m.status) + ' (' + m.discoveredClues.length + ' pistas)</span>' +
+                '<button type="button" data-mys-clue="' + escHtml(m.id) + '" class="px-2 py-0.5 rounded bg-slate-800 border border-slate-700 text-slate-200 text-[10px]">+ Pista</button>' +
+              '</div>'
+            ).join('') +
+            '<button type="button" id="v6-mys-cross" class="px-2.5 py-1 rounded bg-indigo-500/20 border border-indigo-400/40 text-indigo-200">Cruzar MYS-005</button>' +
+          '</div>' +
+        '</div>' +
+      '</div>';
+
+    const bRun = host.querySelector('#v6-cbt-run');
+    const bRest = host.querySelector('#v6-cbt-rest');
+    const bRep = host.querySelector('#v6-crf-rep');
+    const bRec = host.querySelector('#v6-crf-rec');
+    const bEvo = host.querySelector('#v6-crf-evo');
+    const bCross = host.querySelector('#v6-mys-cross');
+    if (bRun) bRun.onclick = () => {
+      const r = resolveTurn({ attackerId: 'PLAYER', defenderId: 'NPC-004', techniqueId: 'TEC-001', attackerSystem: 'SYS-005', defenderSystem: 'SYS-001', cancelPower: true });
+      safeToast('Turno ' + r.result.turn + ': físico ' + r.result.physicalDamageApplied + ' preservado mesmo com fluxo cancelado.', 'ok');
+      renderMecanicasV6Panel(container);
+    };
+    if (bRest) bRest.onclick = () => { restPlayer(); safeToast('Fadiga reduzida; ferimentos permanentes permanecem.', 'info'); renderMecanicasV6Panel(container); };
+    if (bRep) bRep.onclick = () => { const r = repairPart('hull'); safeToast(r.ok ? ('Casco reparado para ' + r.value + '%.') : r.msg, r.ok ? 'ok' : 'err'); renderMecanicasV6Panel(container); };
+    if (bRec) bRec.onclick = () => { const r = craftMulticulturalGauntletRecipe(); safeToast(r.msg, r.ok ? 'ok' : 'err'); renderMecanicasV6Panel(container); };
+    if (bEvo) bEvo.onclick = () => { const r = evolveGauntlet1of1(); safeToast(r.ok ? ('Evoluído: ' + r.label) : r.msg, r.ok ? 'ok' : 'err'); renderMecanicasV6Panel(container); };
+    if (bCross) bCross.onclick = () => { const r = crossReference('MYS-005'); safeToast(r.ok ? r.insight : r.msg, r.ok ? 'ok' : 'err'); renderMecanicasV6Panel(container); };
+    host.querySelectorAll('[data-mys-clue]').forEach(btn => {
+      btn.onclick = () => {
+        const id = btn.getAttribute('data-mys-clue');
+        const r = collectClue(id, 'Indício de campo coletado no Dia ' + v.worldSim.day + ' em ' + v.voyage.currentLocId, 'Investigação');
+        safeToast(r.ok ? ('Pista adicionada em ' + id + '.') : r.msg, r.ok ? 'ok' : 'info');
+        renderMecanicasV6Panel(container);
+      };
+    });
+  }
+
+  function renderJogarV6Strip(container) {
+    if (!container) return;
+    const v = ensureState();
+    if (!v) return;
+    const rec = recommendNextBeat();
+    const rep = window.UVP_SOCIAL_MEMORY.getReputationView(v.voyage.currentLocId);
+
+    let host = container.querySelector('#uvp-v6-jogar-host');
+    if (!host) {
+      host = document.createElement('div');
+      host.id = 'uvp-v6-jogar-host';
+      container.appendChild(host);
+    }
+
+    host.innerHTML =
+      '<div class="card p-3 border-slate-800 flex flex-wrap items-center justify-between gap-2 text-xs">' +
+        '<div class="text-slate-300">' +
+          '<strong class="text-amber-200">Direção de cena:</strong> ' + escHtml(rec.beat) + ' · tensão ' + rec.tension + '% · ' +
+          '<span class="text-slate-400">Reputação local (' + escHtml(rep.locationId) + '): ' + rep.local + ' · global (' + escHtml(rep.sea) + '): ' + rep.global + ' · conhecimento mundial ' + rep.worldAwarenessPct + '%</span>' +
+        '</div>' +
+        '<div class="text-[11px] text-slate-400">' +
+          (rec.respectInjuries ? ('Ferimentos permanentes ativos: ' + rec.injuriesCount + ' · ') : '') + escHtml(rec.reason) +
+        '</div>' +
+      '</div>';
+  }
+
+  function renderMesaV6Panel(container) {
+    if (!container) return;
+    const v = ensureState();
+    if (!v) return;
+    const exp = getExp();
+    const gmOn = Boolean(exp && exp.ensureExpansaoState && exp.ensureExpansaoState().gmRevealTruth);
+    const allAgents = Object.values(v.npcs);
+
+    let host = container.querySelector('#uvp-v6-mesa-host');
+    if (!host) {
+      host = document.createElement('div');
+      host.id = 'uvp-v6-mesa-host';
+      container.appendChild(host);
+    }
+
+    host.innerHTML =
+      '<div class="card p-4 mt-4 border-amber-500/40 space-y-3 text-xs">' +
+        '<div class="flex flex-wrap items-center justify-between gap-2">' +
+          '<div>' +
+            '<div class="text-[11px] text-amber-300/80">Área exclusiva do Mestre · Verdade do Autor protegida fora desta aba</div>' +
+            '<h3 class="font-display text-sm font-semibold text-amber-200">Painel Mestre dos 9 Motores (P0–P3)</h3>' +
+          '</div>' +
+          '<div class="flex flex-wrap gap-1.5">' +
+            '<button type="button" id="v6-gm-evt4" class="px-2.5 py-1 rounded bg-rose-500/20 border border-rose-400/40 text-rose-200">Disparar EVT-004</button>' +
+            '<button type="button" id="v6-gm-day" class="px-2.5 py-1 rounded bg-amber-500/20 border border-amber-400/40 text-amber-200">Simular +1 dia</button>' +
+          '</div>' +
+        '</div>' +
+        '<div class="grid md:grid-cols-2 gap-3">' +
+          '<div class="p-3 rounded bg-slate-950 border border-slate-800 space-y-1 max-h-48 overflow-y-auto scroll-thin">' +
+            '<div class="font-semibold text-slate-200 mb-1">Agenda autônoma (' + allAgents.length + ' agentes)</div>' +
+            allAgents.map(a =>
+              '<div class="text-[11px] text-slate-300"><strong>' + escHtml(a.id) + '</strong> ' + escHtml(a.name) + ' · ' + escHtml(a.locationId) + ' (' + escHtml(a.status) + ')</div>'
+            ).join('') +
+          '</div>' +
+          '<div class="p-3 rounded bg-slate-950 border border-slate-800 space-y-1 max-h-48 overflow-y-auto scroll-thin">' +
+            '<div class="font-semibold text-slate-200 mb-1">Verdade do Autor (' + (gmOn ? 'REVELADA NA MESA' : 'Oculta — ative acima') + ')</div>' +
+            ['MYS-001', 'MYS-005', 'MYS-008'].map(id => {
+              const gmView = getGmMysteryView(id, 'MESA_MESTRE');
+              return '<div class="text-[11px] text-slate-300"><strong>' + id + '</strong>: ' + escHtml(gmView && !gmView.gmLocked ? gmView.authorTruth : '[Protegido pela névoa de guerra]') + '</div>';
+            }).join('') +
+          '</div>' +
+        '</div>' +
+      '</div>';
+
+    const bEvt4 = host.querySelector('#v6-gm-evt4');
+    const bDay = host.querySelector('#v6-gm-day');
+    if (bEvt4) bEvt4.onclick = () => { const r = triggerEvent('EVT-004', { force: true }); safeToast(r.ok ? 'EVT-004 disparado (+25% aço em LOC-004).' : r.msg, r.ok ? 'ok' : 'err'); if (typeof renderAll === 'function') renderAll(); };
+    if (bDay) bDay.onclick = () => { const r = advanceDays(1, 'Mesa Mestre'); safeToast('Dia ' + r.day + ' simulado.', 'ok'); if (typeof renderAll === 'function') renderAll(); };
+  }
+
+  // ---------------------------------------------------------------------------
+  // ORQUESTRADOR UNIFICADO (UVP_ENGINES_V6)
+  // ---------------------------------------------------------------------------
+  function stepOnWorldPulse(sourceLabel) {
+    const v = ensureState();
+    if (!v) return null;
+    const targetDay = (typeof state !== 'undefined' && state && typeof state.worldDay === 'number')
+      ? state.worldDay
+      : v.worldSim.day;
+    v.worldSim.day = targetDay;
+    v.worldSim.tickCount += 1;
+    v.worldSim.lastReason = String(sourceLabel || 'Pulso do Mundo Vivo');
+    if (typeof enforceLockedAges === 'function') enforceLockedAges();
+    const eventsTriggered = [];
+    Object.keys(v.worldSim.events).forEach(evId => {
+      const es = v.worldSim.events[evId];
+      if (es.status === 'pendente' && v.worldSim.day >= es.triggerDay) {
+        const r = triggerEvent(evId, {});
+        if (r.ok) eventsTriggered.push(r);
+      }
+    });
+    const npcRes = window.UVP_NPC_BRAIN.stepDay(v.worldSim.day);
+    window.UVP_ECON_ENGINE.stepDay(v.worldSim.day);
+    const curSceneNum = (typeof state !== 'undefined' && state && state.meta) ? state.meta.sceneNumber : -1;
+    const alreadyAdvancedThisScene = v.voyage && v.voyage._lastSceneAdvanced === curSceneNum;
+    const voyageNote = (v.voyage.active && !alreadyAdvancedThisScene) ? window.UVP_VOYAGE_ENGINE.advanceVoyageDay() : null;
+    return { ok: true, day: v.worldSim.day, eventsTriggered, npcNotes: (npcRes && npcRes.notes) || [], voyageNote };
+  }
+
+  function stepOnScene(sceneNumber, label, meta) {
+    const v = ensureState();
+    if (!v) return null;
+    const beat = classifyBeatFromLabel(label);
+    const delta = beat === 'combate' ? 14 : beat === 'politica' ? 5 : beat === 'respiro' ? -12 : 2;
+    v.director.sceneCountSynced = Number(sceneNumber || v.director.sceneCountSynced + 1);
+    const rec = recordBeat(beat, delta);
+    // Log minor local awareness on significant social choice (somente com NPC vivo e sem duplicar engineAction.social)
+    const alreadyLoggedSocial = Boolean(meta && meta.engineAction && meta.engineAction.type === 'social');
+    if (beat === 'politica' && !alreadyLoggedSocial) {
+      const deadMap = (typeof state !== 'undefined' && state && state.txInfra && state.txInfra.deadActors) || {};
+      const livingAtLoc = Object.values(v.npcs || {}).find(a => a && a.locationId === v.voyage.currentLocId && a.status !== 'morto' && !deadMap[a.id])
+        || Object.values(v.npcs || {}).find(a => a && a.status !== 'morto' && !deadMap[a.id]);
+      if (livingAtLoc) {
+        logSocialEvent({ kind: 'favor', actorId: livingAtLoc.id, locationId: v.voyage.currentLocId, witnessed: true, weight: 4, note: 'Cena ' + sceneNumber + ': ' + String(label || '').slice(0, 60) });
+      }
+    }
+    return rec;
+  }
+
+  function selfAudit() {
+    const db = getDb();
+    const frozenOk = Boolean(db && Object.isFrozen(db) && Object.isFrozen(db.locations) && Object.isFrozen(db.items) && Object.isFrozen(db.mysteries));
+    const counts = db ? {
+      LOC: db.locations.length, NPC: db.npcs.length, CHAR: db.chars.length,
+      SYS: db.powerSystems.length, SKL: db.passives.length, TEC: db.techniques.length,
+      ITEM: db.items.length, ORG: db.organizations.length, EVT: db.events.length, MYS: db.mysteries.length
+    } : {};
+    const totalEntities = Object.values(counts).reduce((a, b) => a + b, 0);
+    return {
+      ok: frozenOk && totalEntities === 116,
+      version: '6.0.0',
+      frozenReadOnly: frozenOk,
+      totalEntities,
+      counts,
+      enginesReady: [
+        'UVP_WORLD_SIM', 'UVP_COMBAT_RESOLVER', 'UVP_MYSTERY_ENGINE',
+        'UVP_NPC_BRAIN', 'UVP_SOCIAL_MEMORY', 'UVP_ECON_ENGINE',
+        'UVP_CRAFT_ENGINE', 'UVP_VOYAGE_ENGINE', 'UVP_DIRECTOR_ENGINE'
+      ].filter(name => Boolean(window[name]))
+    };
+  }
+
+  window.UVP_ENGINES_V6 = Object.freeze({
+    version: '6.0.0',
+    ensureState,
+    getEntityReadOnly,
+    stepOnWorldPulse,
+    stepOnScene,
+    selfAudit,
+    renderMundoWorldSimPanel,
+    renderLocalV6Panel,
+    renderMecanicasV6Panel,
+    renderJogarV6Strip,
+    renderMesaV6Panel
+  });
+})();

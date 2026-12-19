@@ -1,0 +1,29 @@
+{
+  "installedVersion": "4.1.0",
+  "dataStore": {
+    "schemaVersion": 3,
+    "collections": {
+      "_meta": {
+        "cp5RemediationVersion": "3.1.1",
+        "cp5PackageId": "PKG-FIX-CP5-311",
+        "voiceSystemVersion": "3.2.0",
+        "voiceLibraryCount": 1054,
+        "narratorVoiceDefault": "nar-epico-masc",
+        "captainPriorityVoice": "jhon-capitao",
+        "crewKeyPriorityVoice": "kit-hiro",
+        "archVersion": "4.0.0",
+        "pillarsCount": 7,
+        "powerContractVersion": "1.0.0",
+        "narrativeEngineVersion": "4.1.0",
+        "toponymsCount": 2200,
+        "antiMetaScrubberActive": true
+      }
+    },
+    "migrationsApplied": [
+      "MIG-CP5-311-001",
+      "MIG-VOICES-320-001",
+      "MIG-ARCH-400-001",
+      "MIG-STORY-410-001"
+    ]
+  }
+}

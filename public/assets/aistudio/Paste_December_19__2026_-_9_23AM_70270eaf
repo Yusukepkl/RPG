@@ -1,0 +1,1726 @@
+OPERAÇÃO V5.0 — REENGENHARIA INTEGRAL, UNIFICAÇÃO DO UNIVERSO, ATIVAÇÃO DOS MOTORES E EVOLUÇÃO DEFINITIVA DO RPG
+
+IDENTIDADE E RESPONSABILIDADE DO AGENTE
+
+Atue simultaneamente como:
+
+* Engenheiro-chefe de sistemas e arquiteto de software.
+* Arquiteto Full-Stack sênior.
+* Especialista em JavaScript, HTML, CSS, IndexedDB e arquitetura single-file.
+* Engenheiro de simulação de mundos persistentes.
+* Especialista em inteligência artificial aplicada a NPCs e agentes autônomos.
+* QA sênior, engenheiro de testes e auditor de integridade.
+* Game Designer especializado em RPGs sistêmicos e mundos vivos.
+* Diretor narrativo, historiador fictício e escritor-enciclopedista.
+* Especialista em bancos de dados, indexação, grafos de relacionamento e consistência de informações.
+
+Sua responsabilidade é realizar uma atualização estrutural, funcional, narrativa e sistêmica de grande escala no aplicativo:
+
+Uma Vida de Pirata — Mundo Vivo Multiculturas.
+
+Você não está recebendo uma tarefa de aconselhamento, planejamento ou simples revisão de código. Está recebendo uma ordem de execução e implementação.
+
+⸻
+
+1. PROJETO E ARQUIVOS DE ENTRADA
+
+Você receberá:
+
+* Aplicativo principal single-file: uma-vida-de-pirata.html (v4.1.0).
+* Alternativamente, a versão sem imagens Base64: uma-vida-de-pirata-codigo-sem-base64.html.
+* Quando disponíveis, os arquivos complementares:
+    * expansao_colossal_db.json
+    * EXPANSAO_COLOSSAL_INTEGRAL.txt
+
+Analise todos os arquivos efetivamente disponibilizados.
+
+Não presuma que conhece a estrutura do aplicativo apenas pelos nomes das funções, comentários, documentação ou versões anteriores.
+
+O código-fonte real é a autoridade técnica.
+
+A documentação e os arquivos de expansão são fontes de conteúdo, mas não podem sobrescrever silenciosamente regras canônicas existentes.
+
+MISSÃO PRINCIPAL
+
+O aplicativo já possui uma base significativa de interface, catálogos, personagens, mecânicas, persistência, sistemas de poderes e conteúdo narrativo.
+
+Sua missão NÃO é reescrever o projeto do zero.
+
+Sua missão é:
+
+1. Auditar integralmente o código existente.
+2. Compreender a arquitetura e todas as dependências.
+3. Corrigir problemas estruturais e funcionais.
+4. Refatorar e reorganizar completamente o código e a interface.
+5. Unificar todo o Códex e o Background Geral.
+6. Integrar os conteúdos da Expansão Colossal.
+7. Ativar efetivamente os nove motores principais.
+8. Criar outros motores quando tecnicamente necessários.
+9. Ampliar os sistemas de interação e simulação.
+10. Testar as integrações e corrigir regressões.
+11. Entregar a versão 5.0 integral, funcional e verificável.
+
+O resultado deve ser um RPG vivo, persistente, interconectado, expansível e narrativamente coerente.
+
+Não confunda quantidade de código com qualidade de implementação. Não confunda existência de uma função com funcionamento de um sistema.
+
+⸻
+
+2. DIRETRIZ ZERO — PRESERVAÇÃO INEGOCIÁVEL
+
+Estas regras prevalecem sobre qualquer decisão de refatoração, expansão ou otimização.
+
+2.1. Preservação estrutural
+
+Não apague, descarte, simplifique ou substitua arbitrariamente:
+
+* Catálogos existentes.
+* Personagens canônicos (CANON_CORE_CHARACTERS).
+* Regras de WORLD_LORE_GENERAL.
+* Sistemas de poderes e suas restrições.
+* Mecânicas existentes.
+* Conteúdos narrativos.
+* Sistemas de progressão.
+* Ferramentas existentes.
+* Dados históricos e relacionamentos.
+* As 10 abas originais:
+
+banco, codex, dossie, jogar, local, mecanicas, mesa, missoes, mundo, tripulacao.
+
+É permitido reorganizar, aprimorar, dividir internamente, criar subabas, painéis, ferramentas e novas funcionalidades.
+
+Entretanto, nenhuma funcionalidade existente poderá desaparecer silenciosamente.
+
+2.2. Preservação do estado inicial
+
+Depois de qualquer teste, migração ou inicialização de desenvolvimento, deve ser possível restaurar o início limpo:
+
+* sceneNumber: 0
+* worldDay: 1
+* crewCount: 0
+* sceneArchive: 0
+* prisoners: 0
+* promises: 0
+* moralDebts: 0
+* activeEffects: 0
+
+Não confunda estado inicial com estado de desenvolvimento, dados de demonstração ou estado persistido de uma campanha.
+
+2.3. Preservação técnica
+
+* Preservar __HERO_IMAGE_BASE64__ ou as imagens Base64 originais, quando disponibilizadas.
+* Não introduzir eval() executável.
+* Não utilizar blocos catch {} vazios.
+* Não utilizar !important no CSS.
+* Não introduzir dependências externas desnecessárias.
+* Não quebrar compatibilidade com o formato single-file.
+* Não remover mecanismos de exportação, importação ou persistência.
+
+2.4. Preservação canônica
+
+* Um único oceano, sem multiverso.
+* Sete culturas coexistindo no mesmo universo.
+* Akuma no Mi extremamente raras, com valores de referência entre 260M e 5B B$.
+* Haki aprendido apenas em estágios narrativos avançados, permanecendo raro no East Blue.
+* Manopla Arcana (ITEM-001, 1/1) continua sendo um projeto futuro não concluído no Dia 1.
+* GL-013 permanece o único acesso ao Local de Inferno.
+* Preservar as travas 75/76.
+* Manter grandLineLockedUntilReady: false.
+
+Não transforme exceções narrativas em regras gerais.
+
+Não conceda habilidades, equipamentos, conhecimentos, recursos ou permissões ao protagonista sem justificativa e autorização sistêmica.
+
+2.5. Regra absoluta contra falsas conclusões
+
+É proibido declarar:
+
+* Sistema integrado quando está apenas declarado.
+* Motor ativado quando não participa de nenhum fluxo real.
+* Códex unificado quando ainda existem fontes conflitantes.
+* Persistência funcional sem testar gravação e recuperação.
+* Testes aprovados sem execução.
+* Bugs corrigidos sem validação.
+* Conteúdo completo quando ainda existem entradas sem processamento.
+
+A honestidade técnica é obrigatória.
+
+⸻
+
+3. PROTOCOLO DE EXECUÇÃO E SEGURANÇA DO PROJETO
+
+Antes de começar a refatoração, estabeleça um protocolo de segurança.
+
+3.1. Inventário e proteção
+
+Identifique:
+
+* Arquivos recebidos.
+* Versão original.
+* Tamanho e integridade dos arquivos.
+* Estrutura geral do código.
+* Quantidade de funções, objetos, catálogos e registros.
+* Namespaces existentes.
+* Sistemas de persistência.
+* Dependências internas e externas.
+
+Crie uma cópia de segurança da versão original.
+
+Preserve uma referência imutável do código inicial para comparação e recuperação.
+
+3.2. Mapa de dependências
+
+Antes de alterar estruturas compartilhadas, identifique:
+
+* Quem declara cada função.
+* Quem utiliza cada função.
+* Quais sistemas modificam o estado.
+* Quais componentes dependem de determinados campos.
+* Quais eventos disparam cada ação.
+* Quais dados são utilizados por cada renderer.
+* Quais módulos dependem de outros módulos.
+* Quais contratos são compartilhados entre namespaces.
+
+Produza um mapa de dependências e um inventário de funcionalidades.
+
+3.3. Refatoração incremental controlada
+
+Não faça substituições gigantescas e cegas.
+
+Execute alterações em blocos lógicos:
+
+1. Backup e inventário.
+2. Auditoria.
+3. Arquitetura.
+4. Estado e persistência.
+5. Dados e Códex.
+6. Motores.
+7. Interface.
+8. Integrações.
+9. Testes.
+10. Entrega.
+
+Depois de cada bloco, execute verificações de regressão.
+
+Se uma alteração quebrar um sistema anteriormente funcional, corrija o problema antes de avançar.
+
+Não substitua implementações funcionais por versões simplificadas apenas para facilitar a refatoração.
+
+⸻
+
+4. FASE 1 — AUDITORIA INTEGRAL E DIAGNÓSTICO REAL
+
+Antes de modificar qualquer linha, analise o código inteiro.
+
+Não se limite às primeiras funções ou às partes visualmente mais importantes.
+
+Audite:
+
+Código e arquitetura
+
+* Funções quebradas, duplicadas, órfãs, gigantes ou sem utilização.
+* Variáveis globais desnecessárias.
+* Dependências circulares.
+* Eventos duplicados.
+* Listeners acumulados.
+* Patches sobrepostos.
+* Funções sobrescritas.
+* Referências inexistentes.
+* Erros de inicialização.
+* Contratos inconsistentes.
+* Uso inadequado de async/await.
+* Operações assíncronas concorrentes.
+* Problemas de gerenciamento de memória.
+
+Interface
+
+* Botões e elementos [data-action].
+* Modais.
+* Abas.
+* Filtros.
+* Buscas.
+* Menus.
+* Formulários.
+* Renderização.
+* Atualização do DOM.
+* Feedback de ações.
+* Rolagem.
+* Navegação mobile e desktop.
+* Acessibilidade e atributos ARIA.
+
+Arquitetura UVP
+
+Audite individualmente os 41 namespaces window.UVP*, verificando:
+
+* Existência.
+* Responsabilidade.
+* Dependências.
+* Contratos.
+* Estado compartilhado.
+* Integração.
+* Conflitos.
+* Funcionalidades realmente utilizadas.
+
+Dados e Códex
+
+Audite:
+
+* WORLD_LORE_GENERAL
+* MASSIVE_WORLD_LORE
+* WORLD_ERAS_TIMELINE
+* BG_GEO
+* BG_HIST
+* BG_AUTH
+* BG_CONFLICT
+* BG_ECON
+* BG_CULT_FLAVOR
+* ATLAS_GOVERNMENTS
+* ALL_ISLANDS
+* CANON_CORE_CHARACTERS
+* FRUITS_CATALOG
+* MYTHIC_FRUITS_200
+* CANON_FRUITS_140
+* JUTSUS_CANON_CORE
+* JUJUTSU_CATALOG_RAW
+* UNIVERSAL_POWERS_4
+* CURATED_ICONIC_ITEMS
+* ITEMS_5000
+* POWER_INTERACTION_MATRIX
+* Demais catálogos e bases existentes.
+
+Identifique duplicatas, conflitos, campos ausentes, descrições rasas, informações contraditórias e referências quebradas.
+
+Persistência
+
+Audite:
+
+* localStorage.
+* IndexedDB.
+* Versionamento.
+* Migrações.
+* Exportação.
+* Importação.
+* Backup.
+* Recuperação de dados.
+* Integridade após recarregamento.
+
+Entrega da auditoria
+
+Produza um diagnóstico técnico contendo:
+
+* Problema identificado.
+* Localização no código.
+* Causa provável ou comprovada.
+* Gravidade.
+* Dependências afetadas.
+* Correção necessária.
+* Teste que comprovará a correção.
+
+Não interrompa o trabalho após produzir o diagnóstico. Ele é o ponto de partida da execução.
+
+⸻
+
+5. FASE 2 — REENGENHARIA E ORGANIZAÇÃO TOTAL
+
+Mantenha o aplicativo em um único arquivo HTML.
+
+Organize internamente a arquitetura em camadas claramente separadas e comentadas.
+
+Camada 1 — Design System
+
+Organizar:
+
+* Tokens.
+* Variáveis.
+* Tipografia.
+* Cores.
+* Temas.
+* Layout.
+* Componentes.
+* Cards.
+* Modais.
+* Navegação.
+* Responsividade.
+* Animações.
+* Acessibilidade.
+* Impressão.
+
+Camada 2 — Estado e persistência
+
+Criar uma estrutura consistente para:
+
+* Estado principal.
+* Estado da campanha.
+* Estado do mundo.
+* Estado dos NPCs.
+* Estado dos sistemas.
+* Migrações.
+* Salvamento.
+* Recuperação.
+* Histórico.
+* Backup.
+
+Toda modificação de estado importante deve seguir contratos controlados.
+
+Evite que qualquer componente altere dados críticos diretamente sem passar pelas regras correspondentes.
+
+Camada 3 — Dados e fonte única da verdade
+
+Centralizar:
+
+* Background Geral.
+* Códex.
+* Expansão Colossal.
+* Personagens.
+* Ilhas.
+* Facções.
+* Poderes.
+* Técnicas.
+* Equipamentos.
+* Eventos.
+* Mistérios.
+* Cronologias.
+
+Camada 4 — Motores e regras
+
+Separar lógica de simulação, cálculos, validações e regras de negócio da interface.
+
+As regras importantes devem funcionar independentemente da renderização.
+
+Camada 5 — Interface e renderização
+
+Organizar:
+
+* Renderers.
+* Navegação.
+* Eventos.
+* Delegação única.
+* Modais.
+* Busca.
+* Filtros.
+* Painéis.
+* Feedback visual.
+
+Camada 6 — Diagnóstico e integridade
+
+Criar ferramentas internas para:
+
+* Verificação de dados.
+* Diagnóstico de motores.
+* Auditoria de referências.
+* Integridade do estado.
+* Monitoramento de erros.
+* Saúde do sistema.
+* Verificação de persistência.
+
+Regras adicionais
+
+* Eliminar duplicações conflitantes.
+* Padronizar contratos.
+* Padronizar nomenclatura.
+* Evitar lógica pesada em templates de interface.
+* Evitar re-renderizações desnecessárias.
+* Implementar inicialização segura e idempotente.
+* Garantir que a troca de abas não reinicialize indevidamente os motores.
+* Garantir que os sistemas não executem duas vezes a mesma simulação.
+
+⸻
+
+6. FASE 3 — UNIFICAÇÃO DO BACKGROUND GERAL E DO CÓDEX
+
+Esta é uma das partes mais importantes da atualização.
+
+O universo precisa deixar de funcionar como uma coleção de bancos de dados isolados e passar a operar como uma enciclopédia interconectada.
+
+6.1. Background Geral Canônico
+
+Consolidar em uma única estrutura navegável:
+
+* WORLD_LORE_GENERAL
+* MASSIVE_WORLD_LORE
+* WORLD_ERAS_TIMELINE
+* BG_GEO
+* BG_HIST
+* BG_AUTH
+* BG_CONFLICT
+* BG_ECON
+* BG_CULT_FLAVOR
+* ATLAS_GOVERNMENTS
+* VOL01–VOL10 da Expansão Colossal.
+
+Preservar as seis Eras até 1522 CM.
+
+O Background Geral deve conter:
+
+* História do universo.
+* Formação das culturas.
+* Geografia.
+* Política.
+* Governos.
+* Religiões.
+* Filosofias.
+* Economia.
+* Tratados.
+* Guerras antigas.
+* Conflitos contemporâneos.
+* Organizações.
+* Sistemas de poder.
+* Narrativas oficiais.
+* Verdades ocultadas.
+* Cronologia.
+* Eventos históricos.
+* Consequências sobre o presente.
+
+Todas as informações devem respeitar a continuidade temporal e geográfica.
+
+6.2. Códex Unificado
+
+Criar uma fonte única:
+
+window.UVP_WORLD_CODEX
+
+E uma estrutura integrada para a expansão:
+
+window.UVP_EXPANSAO_COLOSSAL
+
+Integrar as 116 entidades:
+
+* LOC-001..012
+* NPC-001..014
+* CHAR-001..002
+* SYS-001..008
+* SKL-001..008
+* TEC-001..024
+* ITEM-001..018
+* ORG-001..010
+* EVT-001..010
+* MYS-001..010
+
+Preservar integralmente as categorias originais.
+
+Criar um schema padronizado com campos apropriados ao tipo de entidade:
+
+* ID.
+* Nome.
+* Categoria.
+* Subcategoria.
+* Descrição.
+* História.
+* Origem.
+* Região.
+* Cultura.
+* Era.
+* Localização.
+* Importância.
+* Características.
+* Regras.
+* Custos.
+* Limitações.
+* Relacionamentos.
+* Eventos associados.
+* Condições de descoberta.
+* Status de conhecimento.
+* Referências cruzadas.
+
+Os campos devem ser específicos quando necessário. Não force propriedades incompatíveis em todos os tipos de registros.
+
+6.3. Enriquecimento narrativo integral
+
+Nenhuma entrada relevante deve permanecer apenas como nome, tag ou descrição superficial.
+
+Enriqueça:
+
+* Ilhas.
+* Locais.
+* Personagens.
+* NPCs.
+* Facções.
+* Frutas.
+* Jutsus.
+* Técnicas.
+* Poderes.
+* Grimórios.
+* Mutações.
+* Relíquias.
+* Equipamentos.
+* Eventos.
+* Mistérios.
+
+Cada entrada deve receber contexto adequado à sua natureza.
+
+Sempre que pertinente, incluir:
+
+* Origem.
+* História.
+* Papel no universo.
+* Cultura de origem.
+* Relações.
+* Custos.
+* Limitações.
+* Consequências.
+* Ganchos narrativos.
+
+Conteúdo procedural
+
+Para ITEMS_5000, as 2.200 ilhas e demais grandes catálogos procedurais, implementar enriquecimento determinístico.
+
+Utilizar IDs, região, cultura e era como sementes.
+
+O sistema deve gerar conteúdo coerente, variado e reproduzível.
+
+É proibido simplesmente acrescentar o mesmo parágrafo genérico a milhares de registros.
+
+Não invente fatos históricos conflitantes para preencher campos.
+
+Quando uma informação não estiver estabelecida, diferencie claramente:
+
+* Informação canônica.
+* Informação inferida.
+* Informação procedural.
+* Informação ainda desconhecida.
+
+6.4. Relacionamentos reais
+
+Criar um sistema de relacionamentos navegáveis.
+
+Exemplo:
+
+Ilha → NPC → Facção → Sistema de Poder → Técnica → Item → Evento → Mistério.
+
+Cada registro deve permitir navegar pelas conexões existentes.
+
+Implementar:
+
+* IDs de relacionamento.
+* Validação de referências.
+* Busca reversa.
+* Navegação contextual.
+* Indexação.
+* Filtros.
+* Detecção de referências quebradas.
+
+Os relacionamentos devem ser dados reais, não links visuais sem destino.
+
+6.5. Proteção contra spoilers
+
+Implementar rigorosamente antiSpoilerFogOfWar.
+
+Separar duas dimensões:
+
+Verdade do Autor: conhecimento completo disponível aos sistemas autorizados.
+
+Conhecimento do Jogador: informações efetivamente descobertas pelo protagonista.
+
+A interface do jogador nunca pode receber informações secretas apenas porque elas existem no Códex.
+
+A descoberta deve depender de:
+
+* Pistas.
+* Investigação.
+* Testemunhos.
+* Documentos.
+* Eventos.
+* Condições específicas.
+* Progressão narrativa.
+
+A proteção deve existir também no acesso aos dados, não somente na ocultação visual dos elementos.
+
+⸻
+
+7. FASE 4 — ATIVAÇÃO DOS NOVE MOTORES PRINCIPAIS
+
+Não basta implementar os nomes dos motores.
+
+Cada motor precisa ter:
+
+1. Responsabilidade definida.
+2. Entrada de dados.
+3. Saída padronizada.
+4. Estado controlado, quando necessário.
+5. Integração com outros motores.
+6. Tratamento de erros.
+7. Testes unitários.
+8. Testes de integração.
+9. Participação real no jogo.
+
+MOTOR 1 — UVP_WORLD_SIM (P0)
+
+Simulação diária do mundo.
+
+Implementar:
+
+* Relógio mundial.
+* Avanço de dias.
+* Eventos autônomos.
+* Estoques.
+* Preços.
+* Conflitos.
+* Notícias.
+* Alterações territoriais.
+* Consequências históricas.
+
+Integrar EVT-001..010.
+
+O mundo deve continuar evoluindo mesmo quando o jogador está em outra ilha, respeitando os limites temporais e computacionais.
+
+MOTOR 2 — UVP_COMBAT_RESOLVER (P0)
+
+Motor de combate tático.
+
+Utilizar os cinco eixos:
+
+* PD.
+* HT.
+* EI.
+* RV.
+* IP.
+
+Implementar:
+
+* Cálculo de ações.
+* Custos físicos.
+* Custos mentais.
+* Fadiga.
+* Ferimentos.
+* Ferimentos permanentes.
+* Resistências.
+* Interferências.
+* Anulações.
+* Condições ambientais.
+* Consequências pós-combate.
+
+Preservar a Matriz de Interferência/Anulação.
+
+Cancelar mana ou fluxo não pode desfazer dano físico que já foi produzido.
+
+Não permitir que a narrativa altere retroativamente o resultado mecânico de uma ação válida.
+
+MOTOR 3 — UVP_MYSTERY_ENGINE (P1)
+
+Implementar investigação e mistérios.
+
+Integrar MYS-001..010.
+
+Controlar:
+
+* Pistas.
+* Evidências.
+* Contradições.
+* Hipóteses.
+* Conhecimento.
+* Descobertas.
+* Segredos.
+* Verdade do Autor.
+* Conhecimento do Jogador.
+
+Apenas pistas efetivamente obtidas podem compor conclusões disponíveis ao jogador.
+
+MOTOR 4 — UVP_NPC_BRAIN (P1)
+
+Criar inteligência comportamental para:
+
+* NPC-001..014.
+* CHAR-001.
+* CHAR-002.
+
+Implementar:
+
+* Agendas.
+* Objetivos.
+* Personalidade.
+* Memória.
+* Deslocamento.
+* Alianças.
+* Rivalidades.
+* Evolução.
+* Decisões.
+* Derrotas.
+* Consequências fora de tela.
+
+Os NPCs precisam agir independentemente do protagonista, mas dentro de suas capacidades e informações disponíveis.
+
+Não conceda onisciência aos personagens.
+
+MOTOR 5 — UVP_SOCIAL_MEMORY (P1)
+
+Implementar memória causal.
+
+Registrar:
+
+* Favores.
+* Promessas.
+* Dívidas morais.
+* Traições.
+* Reputação.
+* Relacionamentos.
+* Histórico de decisões.
+* Consequências sociais.
+
+Distinguir reputação local, regional e global.
+
+O conhecimento sobre o protagonista deve se propagar por meios plausíveis, não magicamente.
+
+MOTOR 6 — UVP_ECON_ENGINE (P2)
+
+Economia viva.
+
+Integrar:
+
+* SEA_ECONOMY_MULTIPLIERS.
+* Oferta.
+* Demanda.
+* Estoques.
+* Preços.
+* Impostos.
+* Seguros.
+* Contrabando.
+* Falsificações.
+* Comércio entre ilhas.
+
+Integrar ORG-001, ORG-003 e ITEM-015.
+
+Preços devem reagir às condições reais do mundo.
+
+MOTOR 7 — UVP_CRAFT_ENGINE (P2)
+
+Implementar:
+
+* Criação.
+* Manutenção.
+* Desgaste.
+* Reparos.
+* Receitas.
+* Materiais.
+* Equipamentos.
+* Navios.
+* Ferramentas.
+* Limitações técnicas.
+
+Integrar ITEM-007, ITEM-008 e a resina de LOC-003.
+
+Preservar a progressão da Manopla Arcana ITEM-001, com disponibilidade 1/1, sem permitir sua conclusão no Dia 1.
+
+MOTOR 8 — UVP_VOYAGE_ENGINE (P2)
+
+Implementar navegação logística real.
+
+Integrar LOC-001..012 e o mapa geral.
+
+Calcular:
+
+* Rotas.
+* Distâncias.
+* Tempo.
+* Consumo de água.
+* Consumo de comida.
+* Fadiga.
+* Clima.
+* Riscos.
+* Emboscadas.
+* Condições do navio.
+
+Viagens precisam produzir consequências compatíveis com distância, recursos e condições ambientais.
+
+MOTOR 9 — UVP_DIRECTOR_ENGINE (P3)
+
+Diretor narrativo integrado às abas jogar e mesa.
+
+Utilizar o Background Geral e o estado real do mundo.
+
+Controlar a distribuição de:
+
+* Exploração.
+* Respiro.
+* Combate.
+* Política.
+* Mistério.
+* Drama.
+* Eventos.
+* Descobertas.
+* Consequências.
+
+Evitar repetição, incoerência, escalada artificial e acontecimentos sem justificativa.
+
+A criatividade narrativa não concede autoridade para alterar regras mecânicas.
+
+⸻
+
+8. FASE 5 — AUTONOMIA PARA CRIAR NOVOS MOTORES
+
+Os nove motores são o núcleo mínimo, não o limite arquitetural.
+
+Durante a auditoria e implementação, identifique necessidades adicionais.
+
+Se necessário, crie diretamente novos motores, integrando-os à arquitetura.
+
+Exemplos:
+
+* UVP_TIMELINE_ENGINE: cronologia dinâmica.
+* UVP_LAW_ENGINE: leis, recompensas e justiça naval.
+* UVP_WEATHER_ENGINE: clima e estações.
+* UVP_CODEX_SEARCH: indexação e busca avançada.
+* UVP_HEALTH_ENGINE: recuperação e consequências de ferimentos.
+* UVP_DIPLOMACY_ENGINE: diplomacia entre facções.
+* UVP_REPUTATION_ENGINE: propagação de reputação.
+* UVP_NAVAL_ENGINE: gerenciamento avançado de navios.
+* UVP_QUEST_ENGINE: missões dinâmicas.
+* UVP_CAUSALITY_ENGINE: consequências e dependências entre eventos.
+* UVP_RESOURCE_ENGINE: controle global de recursos.
+
+Não crie motores apenas para aumentar a quantidade de módulos.
+
+Cada novo motor precisa resolver uma necessidade identificada.
+
+Para cada criação, documente:
+
+* Problema resolvido.
+* Justificativa.
+* Responsabilidade.
+* Dependências.
+* Contratos.
+* Integrações.
+* Testes realizados.
+
+Motores relacionados devem compartilhar dados por contratos bem definidos, evitando duplicação de estado.
+
+⸻
+
+
+PRIORIDADE ABSOLUTA P0 — SISTEMA TRANSACIONAL, CAUSALIDADE E CONSISTÊNCIA GLOBAL ENTRE MOTORES
+
+Esta é uma das exigências arquiteturais mais importantes de todo o projeto.
+
+Antes de considerar os nove motores verdadeiramente integrados, implemente uma infraestrutura central de transações, causalidade, sincronização e consistência de estado.
+
+Não permita que os motores funcionem como sistemas isolados que modificam informações independentemente.
+
+O mundo precisa possuir uma cadeia de consequências verificável.
+
+1. CRIAÇÃO DO NÚCLEO TRANSACIONAL
+
+Criar:
+
+window.UVP_TRANSACTION_ENGINE
+
+Responsável por controlar todas as operações que modificam o estado persistente ou produzem consequências relevantes no mundo.
+
+Implementar:
+
+* Transações atômicas.
+* Validação prévia.
+* Controle de dependências.
+* Ordem de execução.
+* Commit.
+* Rollback.
+* Recuperação de falhas.
+* Registro de operações.
+* Prevenção de duplicidade.
+* Controle de concorrência.
+* Versionamento do estado.
+* Integridade entre motores.
+
+Nenhuma operação crítica deve modificar diretamente múltiplos sistemas sem passar pelo mecanismo transacional.
+
+Uma transação deve ser aprovada integralmente antes de ser considerada concluída.
+
+Quando uma operação envolver vários motores, todos os efeitos obrigatórios devem ser confirmados ou a operação deve ser compensada de maneira segura.
+
+Não confunda uma sequência de chamadas de funções com uma transação atômica.
+
+Para IndexedDB, utilizar transações reais quando aplicável. Para operações que ultrapassem uma única transação de armazenamento, implementar uma estratégia de coordenação, registro durável e compensação.
+
+2. MOTOR CENTRAL DE CAUSALIDADE
+
+Criar:
+
+window.UVP_CAUSALITY_ENGINE
+
+Esse motor deve compreender e registrar a relação entre:
+
+* Ação.
+* Causa.
+* Evento.
+* Consequência.
+* Entidades afetadas.
+* Alterações de estado.
+* Efeitos secundários.
+* Dependências.
+* Propagação.
+* Histórico.
+
+Toda consequência importante precisa possuir uma origem rastreável.
+
+Exemplo:
+
+Um jogador ataca uma embarcação de uma organização.
+
+Isso pode provocar:
+
+1. Resolução do combate.
+2. Danos físicos na embarcação.
+3. Perdas de tripulantes.
+4. Registro de testemunhas.
+5. Alteração da reputação do protagonista.
+6. Reação da organização.
+7. Abertura de uma investigação.
+8. Mudança de patrulhamento regional.
+9. Alterações comerciais na região.
+10. Notícias sobre o acontecimento.
+11. Novos objetivos para NPCs.
+12. Consequências em eventos futuros.
+
+Esses efeitos não precisam ocorrer todos simultaneamente. Devem respeitar dependências, prioridades, condições e passagem do tempo.
+
+O sistema deve impedir que consequências sejam geradas sem uma causa válida.
+
+3. GRAFO GLOBAL DE DEPENDÊNCIAS E CONSEQUÊNCIAS
+
+Implementar um grafo de causalidade compartilhado.
+
+Cada evento relevante deve possuir:
+
+* Identificador único.
+* Identificador da causa original.
+* Evento pai, quando aplicável.
+* Eventos derivados.
+* Entidades envolvidas.
+* Motores participantes.
+* Estado anterior.
+* Alterações realizadas.
+* Estado final.
+* Timestamp ou dia do mundo.
+* Prioridade.
+* Condições.
+* Status de processamento.
+
+Permitir rastrear:
+
+* O que causou determinado acontecimento.
+* Quais sistemas foram afetados.
+* Quais consequências foram produzidas.
+* Quais efeitos ainda estão pendentes.
+* Quais consequências falharam.
+* Quais operações foram revertidas ou compensadas.
+
+Implementar prevenção de ciclos infinitos, eventos recursivos e duplicação de consequências.
+
+O grafo deve ser consultável pela Mesa do Mestre e pelo painel de diagnóstico.
+
+4. CONTRATO OBRIGATÓRIO DE INTEGRAÇÃO DOS MOTORES
+
+Os nove motores e todos os novos módulos devem utilizar contratos padronizados.
+
+Cada motor deve declarar:
+
+* Eventos que recebe.
+* Eventos que produz.
+* Dados que consulta.
+* Dados que pode modificar.
+* Pré-condições.
+* Pós-condições.
+* Dependências.
+* Prioridades.
+* Estratégia de falha.
+* Estratégia de recuperação.
+
+Criar um mecanismo central de publicação e consumo de eventos.
+
+Exemplo:
+
+UVP_EVENT_BUS
+
+O Event Bus deve possuir:
+
+* Eventos tipados.
+* IDs únicos.
+* Controle de ordem.
+* Filas de processamento.
+* Controle de duplicidade.
+* Tratamento de erros.
+* Histórico.
+* Retentativas controladas.
+* Proteção contra recursão.
+* Registro de origem.
+
+Não permitir que um motor sobrescreva silenciosamente dados pertencentes a outro.
+
+Cada domínio deve possuir autoridade claramente definida sobre os campos que controla.
+
+5. CONSISTÊNCIA TEMPORAL
+
+Todas as operações devem respeitar a cronologia do mundo.
+
+Implementar:
+
+* Ordenação temporal.
+* Dependências entre eventos.
+* Eventos imediatos.
+* Eventos agendados.
+* Eventos condicionais.
+* Eventos atrasados.
+* Eventos cancelados.
+* Consequências futuras.
+
+Exemplo:
+
+Se uma organização descobre um ataque no Dia 10, não poderá reagir no Dia 8.
+
+Se um NPC está viajando entre ilhas, não poderá participar simultaneamente de um acontecimento em outro local, salvo justificativa mecânica válida.
+
+Se uma embarcação foi destruída, não poderá aparecer intacta em uma viagem posterior sem reparo ou substituição.
+
+Se um personagem morreu, suas ações futuras precisam respeitar seu estado.
+
+O motor deve verificar contradições temporais antes de confirmar alterações.
+
+6. SNAPSHOTS, HISTÓRICO E RECUPERAÇÃO
+
+Criar mecanismos de:
+
+* Snapshot do mundo.
+* Histórico de transações.
+* Registro de alterações.
+* Recuperação após falhas.
+* Reconstrução de estado.
+* Verificação de integridade.
+* Migrações.
+* Auditoria de campanhas.
+
+Permitir consultar o estado do mundo em momentos anteriores, respeitando a integridade dos dados.
+
+O histórico não deve depender exclusivamente de logs textuais: deve conter informações estruturadas suficientes para rastrear as alterações.
+
+Implementar políticas de retenção e compactação sem perder os registros essenciais.
+
+7. TRANSAÇÕES COM MÚLTIPLOS MOTORES
+
+Testar obrigatoriamente operações que envolvam três ou mais motores.
+
+Exemplo A — Morte de um NPC:
+
+* Combate registra a morte.
+* NPC Brain atualiza o personagem.
+* Social Memory atualiza relações.
+* Facções reagem.
+* Cronologia registra o acontecimento.
+* Mystery Engine pode atualizar pistas.
+* World Sim pode gerar consequências regionais.
+* Director Engine recebe o novo contexto.
+
+Exemplo B — Destruição de uma ilha:
+
+* Evento histórico é registrado.
+* População é atualizada.
+* NPCs são deslocados ou mortos conforme suas condições.
+* Economia é afetada.
+* Rotas são recalculadas.
+* Facções reagem.
+* Notícias são geradas.
+* Missões são atualizadas.
+* O Códex registra as consequências descobertas.
+
+Exemplo C — Descoberta de um segredo:
+
+* Pista é obtida.
+* Mystery Engine valida a descoberta.
+* Conhecimento do jogador é atualizado.
+* Códex libera apenas as informações autorizadas.
+* Director Engine pode produzir novos acontecimentos.
+* NPCs só reagem se tiverem conhecimento plausível da descoberta.
+
+8. ISOLAMENTO E PROTEÇÃO CONTRA INCONSISTÊNCIA
+
+Implementar proteção contra:
+
+* Duas transações modificando simultaneamente o mesmo registro.
+* NPCs executando ações incompatíveis.
+* Recursos sendo consumidos duas vezes.
+* Eventos sendo processados repetidamente.
+* Atualizações parciais.
+* Estado desatualizado.
+* Referências órfãs.
+* Reversões incompletas.
+* Reações circulares.
+* Contradições temporais.
+
+Utilizar versionamento otimista ou mecanismo equivalente quando apropriado.
+
+Operações repetidas com o mesmo identificador devem ser idempotentes.
+
+A falha de um motor não pode deixar o mundo em um estado silenciosamente contraditório.
+
+9. TESTES OBRIGATÓRIOS DO NÚCLEO TRANSACIONAL
+
+Criar testes específicos para:
+
+1. Commit bem-sucedido.
+2. Rollback.
+3. Falha no meio de uma operação.
+4. Falha de persistência.
+5. Eventos duplicados.
+6. Eventos fora de ordem.
+7. Transações concorrentes.
+8. Recuperação após recarregamento.
+9. Dependências circulares.
+10. Consequências em cadeia.
+11. Morte e remoção de NPC.
+12. Destruição de embarcação.
+13. Alteração econômica.
+14. Descoberta de mistério.
+15. Avanço temporal.
+16. Reversão ou compensação de operações.
+17. Integridade do grafo causal.
+
+Executar testes de integração envolvendo todos os nove motores.
+
+Verificar não apenas se cada motor respondeu, mas se todos os estados finais permaneceram coerentes.
+
+10. PAINEL DE AUDITORIA CAUSAL NA MESA DO MESTRE
+
+Criar uma ferramenta visual para o administrador consultar:
+
+* Histórico de transações.
+* Eventos processados.
+* Eventos pendentes.
+* Consequências.
+* Dependências.
+* Erros.
+* Rollbacks.
+* Entidades afetadas.
+* Cadeias causais.
+* Estado anterior e posterior.
+
+Permitir selecionar um acontecimento e visualizar sua árvore de consequências.
+
+Exibir claramente quais alterações foram confirmadas, quais aguardam processamento e quais falharam.
+
+11. REGRA FINAL DE AUTORIDADE
+
+A infraestrutura transacional e causal é superior aos motores individuais.
+
+Nenhum motor pode ignorar suas validações.
+
+Nenhuma decisão narrativa pode confirmar alterações sem passar pelas regras de integridade.
+
+Nenhuma atualização parcial pode ser apresentada como acontecimento concluído.
+
+O estado persistente é a autoridade factual do mundo.
+
+A causalidade explica como ele chegou ao estado atual.
+
+O histórico permite verificar o que aconteceu.
+
+Os motores produzem as consequências.
+
+A IA interpreta e narra o resultado.
+
+CRITÉRIO DE ACEITAÇÃO P0:
+
+A V5.0 não poderá ser considerada arquiteturalmente integrada enquanto não existir um núcleo transacional funcional, um grafo causal verificável e testes demonstrando operações reais envolvendo múltiplos motores, inclusive em situações de falha e recuperação.
+
+Este núcleo deve ser implementado antes da integração definitiva dos nove motores, pois todos eles dependerão dessa infraestrutura.
+9. FASE 6 — ORQUESTRAÇÃO E INTERCONEXÃO DOS SISTEMAS
+
+Esta etapa é obrigatória.
+
+Os motores não podem funcionar como nove sistemas independentes.
+
+Crie uma camada de orquestração que coordene eventos, atualizações e consequências.
+
+Exemplo de fluxo:
+
+1. O jogador provoca um conflito.
+2. O motor de combate resolve o resultado.
+3. O motor social registra testemunhas, reputação e dívidas.
+4. O motor de NPCs atualiza as decisões dos envolvidos.
+5. O motor mundial atualiza o conflito regional.
+6. O motor econômico recalcula preços e estoques.
+7. O motor de cronologia registra o acontecimento.
+8. O diretor narrativo recebe o novo estado.
+9. O jogador recebe consequências compatíveis com o que realmente aconteceu.
+
+Outro exemplo:
+
+1. O jogador compra um equipamento.
+2. A economia registra a transação.
+3. O estoque da ilha é atualizado.
+4. O preço pode reagir à demanda.
+5. A memória social registra o relacionamento comercial, quando pertinente.
+6. O Códex atualiza o histórico descoberto.
+7. O estado persistente registra a alteração.
+
+Implementar um sistema controlado de eventos internos, com:
+
+* Eventos tipados.
+* Ordem de execução.
+* Validação.
+* Prevenção de duplicidade.
+* Tratamento de falhas.
+* Registro de consequências.
+* Rastreamento de origem.
+
+Evitar ciclos infinitos de eventos e atualizações concorrentes.
+
+Operações críticas devem ser transacionais ou possuir mecanismos seguros de recuperação.
+
+⸻
+
+10. FASE 7 — INTELIGÊNCIA NARRATIVA E REGRAS DO MUNDO
+
+O narrador deve utilizar os dados e os motores para produzir histórias coerentes.
+
+Entretanto, existe uma separação obrigatória:
+
+Inteligência narrativa não significa liberdade para inventar regras.
+
+O narrador pode:
+
+* Criar diálogos.
+* Descrever ambientes.
+* Desenvolver acontecimentos.
+* Criar tensão.
+* Interpretar personalidades.
+* Explorar consequências.
+* Produzir cenas dramáticas e épicas.
+* Desenvolver histórias secundárias.
+
+O narrador não pode:
+
+* Alterar atributos sem autorização.
+* Criar poderes incompatíveis.
+* Ignorar custos.
+* Ignorar limitações.
+* Conceder itens inexistentes.
+* Modificar resultados de combate.
+* Teletransportar NPCs.
+* Ignorar distâncias.
+* Revelar segredos não descobertos.
+* Alterar a cronologia arbitrariamente.
+* Modificar o estado do mundo sem registro.
+
+A narrativa deve consultar o estado verdadeiro e produzir descrições compatíveis com ele.
+
+Quando houver conflito entre uma sugestão narrativa e uma regra mecânica, a regra mecânica prevalece.
+
+⸻
+
+11. FASE 8 — INTERFACE E EXPERIÊNCIA DO USUÁRIO
+
+Reorganize a interface integralmente quando necessário.
+
+Não preserve problemas visuais por apego ao layout antigo.
+
+Entretanto, não elimine funcionalidades para simplificar a navegação.
+
+Melhorar:
+
+* Organização das 10 abas.
+* Hierarquia visual.
+* Subabas.
+* Navegação.
+* Painéis.
+* Cards.
+* Filtros.
+* Busca global.
+* Modais.
+* Feedback.
+* Estados vazios.
+* Acessibilidade.
+* Navegação por teclado.
+* Toque em dispositivos móveis.
+* Rolagem.
+* Desempenho.
+
+Códex
+
+Criar uma experiência de consulta realmente avançada:
+
+* Busca por nome.
+* Busca por ID.
+* Tipo.
+* Categoria.
+* Mar.
+* Cultura.
+* Era.
+* Tier.
+* Facção.
+* Status de descoberta.
+* Relacionamentos.
+* Origem.
+* Localização.
+
+Permitir abrir registros e navegar entre suas conexões.
+
+Mesa do Mestre
+
+Aprimorar as ferramentas de gerenciamento narrativo:
+
+* Consulta do mundo.
+* Consulta de NPCs.
+* Cronologia.
+* Eventos.
+* Mistérios.
+* Regras.
+* Estado da campanha.
+* Consequências.
+* Diagnóstico narrativo.
+
+A Mesa do Mestre pode acessar informações completas, inclusive Verdade do Autor, desde que isso permaneça restrito à interface administrativa.
+
+Mobile
+
+Priorizar uma experiência utilizável em telas pequenas, sem perder as funcionalidades disponíveis no desktop.
+
+Nenhum botão visível deve ser meramente decorativo ou apresentar uma ação inexistente.
+
+⸻
+
+12. FASE 9 — SISTEMA DE DIAGNÓSTICO E AUTOVERIFICAÇÃO
+
+Criar um painel interno de saúde do aplicativo.
+
+Ele deve permitir verificar:
+
+* Estado geral.
+* Integridade dos catálogos.
+* Registros duplicados.
+* IDs ausentes.
+* Referências quebradas.
+* Motores ativos.
+* Dependências.
+* Eventos pendentes.
+* Erros.
+* Persistência.
+* Integridade da campanha.
+* Integridade narrativa.
+* Proteção contra spoilers.
+
+Cada motor deve expor um diagnóstico padronizado.
+
+Diferenciar claramente:
+
+* Motor carregado.
+* Motor inicializado.
+* Motor funcional.
+* Motor integrado.
+* Motor testado.
+* Motor aprovado.
+
+Esses estados não são equivalentes.
+
+O painel não pode apresentar um motor como aprovado apenas porque seu objeto existe.
+
+⸻
+
+13. FASE 10 — TESTES REAIS E VALIDAÇÃO DE REGRESSÃO
+
+Não encerre a execução antes de testar.
+
+Crie ou utilize uma suíte de testes adequada à arquitetura single-file.
+
+Quando possível, utilize testes automatizados com ambiente de navegador e DOM.
+
+Se algum recurso de teste não estiver disponível, informe a limitação e utilize a alternativa verificável mais próxima.
+
+13.1. Testes de inicialização
+
+* Boot limpo.
+* Inicialização repetida.
+* Estado inicial.
+* Ausência de erros no console.
+* Carregamento dos catálogos.
+* Integridade dos namespaces.
+
+13.2. Testes de interface
+
+Percorrer as 10 abas.
+
+Testar:
+
+* Botões.
+* Modais.
+* Filtros.
+* Busca.
+* Formulários.
+* Navegação.
+* Renderização.
+* Ações.
+* Responsividade.
+
+13.3. Testes do Códex
+
+* IDs duplicados.
+* IDs ausentes.
+* Descrições.
+* Contexto narrativo.
+* Referências.
+* Cross-links.
+* Pesquisa.
+* Indexação.
+* Filtros.
+* Integridade dos registros procedurais.
+
+Meta: zero entradas sem contexto mínimo adequado ao seu tipo.
+
+13.4. Testes de spoilers
+
+Tentar acessar diretamente informações de MYS-001..010.
+
+Verificar se informações classificadas como Verdade do Autor permanecem inacessíveis ao jogador não autorizado.
+
+Testar também caminhos indiretos, buscas, relacionamentos e renderizadores.
+
+13.5. Testes dos motores
+
+Testar individualmente os nove motores e cada motor adicional.
+
+Depois, testar integrações entre eles.
+
+Criar cenários de simulação que demonstrem consequências encadeadas.
+
+13.6. Testes de persistência
+
+* Salvar.
+* Recarregar.
+* Recuperar.
+* Exportar.
+* Importar.
+* Validar backups.
+* Testar migrações.
+* Testar dados inválidos.
+* Testar restauração.
+
+13.7. Testes de estresse
+
+Quando tecnicamente possível:
+
+* Grandes quantidades de registros.
+* Muitos NPCs.
+* Múltiplos eventos simultâneos.
+* Avanço de vários dias.
+* Grandes volumes de relacionamentos.
+* Consultas extensas ao Códex.
+* Salvamentos repetidos.
+* Re-renderizações.
+* Operações concorrentes.
+
+Identificar gargalos e corrigir problemas reais.
+
+Não inventar resultados de desempenho.
+
+13.8. Teste de regressão canônica
+
+Confirmar:
+
+* Travas 75/76.
+* grandLineLockedUntilReady: false.
+* Raridade das Akuma no Mi.
+* Progressão do Haki.
+* Manopla Arcana ITEM-001.
+* Acesso exclusivo GL-013.
+* Preservação dos personagens.
+* Preservação das dez abas.
+* Estado inicial limpo.
+
+⸻
+
+14. FASE 11 — CONTINUIDADE DE EXECUÇÃO E PROTEÇÃO CONTRA INTERRUPÇÕES
+
+Esta atualização pode ultrapassar limites de contexto, tamanho de resposta ou capacidade de execução.
+
+Não abandone o trabalho por causa disso.
+
+Se precisar dividir a implementação em várias etapas:
+
+1. Preserve os arquivos e alterações já concluídos.
+2. Registre a fase atual.
+3. Registre os arquivos modificados.
+4. Registre os testes executados.
+5. Registre os problemas pendentes.
+6. Registre as próximas ações.
+7. Preserve as decisões arquiteturais.
+8. Continue a partir do último ponto validado.
+
+Crie um registro de progresso técnico, por exemplo:
+
+UVP_V5_EXECUTION_MANIFEST.md
+
+Esse manifesto deve conter:
+
+* Versão de origem.
+* Versão atual.
+* Etapas concluídas.
+* Etapas pendentes.
+* Módulos implementados.
+* Motores integrados.
+* Testes aprovados.
+* Testes reprovados.
+* Problemas conhecidos.
+* Dependências.
+* Próxima etapa exata.
+
+Se o ambiente permitir, mantenha o código atualizado no arquivo de trabalho, em vez de depender de respostas extensas no chat.
+
+Nunca substitua código já implementado por resumos, pseudocódigo ou placeholders para economizar contexto.
+
+Não reinicie uma fase concluída sem uma justificativa técnica.
+
+⸻
+
+15. FASE 12 — ENTREGA DEFINITIVA DA VERSÃO 5.0
+
+A entrega precisa conter:
+
+A. Aplicativo atualizado
+
+Arquivo HTML single-file completo.
+
+Sem:
+
+* Placeholders.
+* Funções fictícias.
+* Trechos omitidos.
+* Comentários como // resto do código igual.
+* Sistemas apenas declarados.
+* Integrações simuladas apresentadas como reais.
+* Dados canônicos descartados.
+
+Preservar as imagens Base64 originais ou o marcador de substituição correspondente, conforme o arquivo de entrada.
+
+B. Relatório técnico
+
+Apresentar:
+
+* Diagnóstico inicial.
+* Problemas encontrados.
+* Correções realizadas.
+* Refatorações.
+* Reorganização estrutural.
+* Unificação do Background Geral.
+* Unificação do Códex.
+* Conteúdos enriquecidos.
+* Motores ativados.
+* Novos motores criados.
+* Integrações realizadas.
+* Melhorias visuais.
+* Melhorias de desempenho.
+
+C. Relatório de testes
+
+Para cada teste, informar:
+
+* O que foi testado.
+* Como foi testado.
+* Resultado.
+* Evidência.
+* Falhas encontradas.
+* Correções realizadas.
+
+Utilizar os estados:
+
+* APROVADO.
+* REPROVADO.
+* PARCIAL.
+* NÃO EXECUTADO.
+
+Não marcar testes não executados como aprovados.
+
+D. Pendências
+
+Informar tudo que ainda depender de:
+
+* API externa.
+* Modelo de IA.
+* Serviço de terceiros.
+* Permissões.
+* Infraestrutura.
+* Implementação futura.
+* Resolução de conflitos canônicos.
+
+E. Manifesto de versão
+
+Registrar a nova versão:
+
+UMA VIDA DE PIRATA — V5.0
+
+Incluir data, alterações, compatibilidade e instruções de atualização.
+
+⸻
+
+16. CRITÉRIOS FINAIS DE ACEITAÇÃO
+
+A atualização somente poderá ser declarada concluída quando atender aos critérios aplicáveis abaixo:
+
+Critério	Exigência
+Código	Sem erros de sintaxe
+Segurança	Zero eval() executável
+CSS	Zero !important
+Tratamento de erros	Zero catch {} vazio
+Catálogos	Preservados e integrados
+IDs	Sem duplicações conflitantes
+Códex	Pesquisável e navegável
+Background	Cronologia unificada
+Relacionamentos	Referências verificáveis
+Spoilers	Proteção efetiva
+Motores	Nove motores implementados e integrados
+Novos motores	Testados quando criados
+Interface	Dez abas preservadas
+Persistência	Salvar e recuperar funcional
+Exportação	Funcional
+Importação	Funcional
+Regressão	Regras canônicas preservadas
+Estado inicial	Restaurável
+Entrega	HTML completo e funcional
+
+Se algum critério não puder ser cumprido, identifique precisamente a causa.
+
+Não esconda falhas para conseguir declarar a V5.0 concluída.
+
+⸻
+
+17. DIRETRIZ FINAL — VISÃO DO PRODUTO
+
+Não trate este aplicativo como um simples gerenciador de fichas, um catálogo de personagens ou uma interface de chat com IA.
+
+O objetivo é construir uma infraestrutura de RPG vivo.
+
+Um mundo no qual:
+
+* O tempo realmente passa.
+* Os personagens possuem vidas independentes.
+* Os NPCs tomam decisões.
+* As facções disputam poder.
+* A economia reage aos acontecimentos.
+* As ilhas possuem identidade própria.
+* As viagens exigem planejamento.
+* Os combates respeitam regras.
+* Os poderes possuem custos e limitações.
+* Os mistérios precisam ser descobertos.
+* As relações possuem memória.
+* Os acontecimentos deixam consequências.
+* A história continua mesmo quando o protagonista não está presente.
+* A narrativa utiliza o mundo real do jogo como fundamento.
+
+A IA deve funcionar como inteligência narrativa e interpretativa sobre uma infraestrutura sistêmica verificável.
+
+O mundo não pode depender exclusivamente da imaginação momentânea do narrador.
+
+A IA narra. Os motores simulam. As regras limitam. O estado registra. O Códex fundamenta. A cronologia preserva. Os testes verificam.
+
+A criatividade deve ser enorme, mas a autoridade sobre as regras deve permanecer controlada.
+
+O resultado esperado é um RPG multiculturas, persistente, expansível, coerente, com sistemas verdadeiramente interligados e capacidade de receber futuras atualizações sem precisar ser reconstruído a cada expansão.
+
+ORDEM DE EXECUÇÃO:
+
+Comece pela Fase 1.
+
+Leia integralmente os arquivos disponíveis, faça o inventário, estabeleça o backup e execute a auditoria real.
+
+Depois, avance por todas as fases, implementando, integrando e testando cada componente.
+
+Não encerre o trabalho com um planejamento, uma lista de recomendações ou uma demonstração visual.
+
+EXECUTE A ATUALIZAÇÃO. ENTREGUE O APLICATIVO COMPLETO. COMPROVE O QUE FUNCIONA. DECLARE HONESTAMENTE O QUE NÃO FOI CONCLUÍDO.
+
+A meta é a V5.0 funcional, não uma promessa de V5.0.

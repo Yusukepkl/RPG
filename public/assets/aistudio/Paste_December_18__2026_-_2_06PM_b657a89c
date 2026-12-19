@@ -1,0 +1,2158 @@
+================================================================================
+VOL01_AUDITORIA_E_DIAGNOSTICO.md
+VOLUME 01 — AUDITORIA E DIAGNÓSTICO DO UNIVERSO
+Operação: Expansão Colossal do Universo — Uma Vida de Pirata (Mundo Vivo Multiculturas)
+Data de Auditoria: Ano 1522 do Calendário Marítimo (build v4.1.0, ⁠sha256: 96613017493f⁠)
+Fonte Primária Auditada: ⁠uma-vida-de-pirata-codigo-sem-base64.html⁠ (⁠1.231.380⁠ caracteres de código puro, ⁠20.560⁠ linhas, ⁠76⁠ catálogos de nível superior, ⁠41⁠ namespaces ⁠window.UVP*⁠)
+Diretriz Zero: Preservação absoluta do cânone, cronologia, travas (⁠75/76⁠, ⁠grandLineLockedUntilReady: false⁠) e início limpo (⁠sceneNumber: 0⁠, ⁠worldDay: 1⁠, ⁠crewCount: 0⁠, ⁠sceneArchive: 0⁠, ⁠prisoners: 0⁠).
+1. Estado Atual Consolidado do Universo
+O projeto opera sobre uma premissa singular e extremamente coesa: um único oceano contínuo, sem multiverso. Todas as tradições de poder e culturas coexistem fisicamente no mesmo planeta sob o Calendário Marítimo (Ano 1522 — Era das Rotas Abertas).
+1.1 Macrogeografia Canônica Existente
+Zona
+Cota Procedural (SEA_QUOTAS)
+Prefixo
+Tier
+Multiplicador Econômico
+Soberania / Perfil Canônico
+East Blue
+350 ilhas
+EB
+E–C
+1.0x
+Marinha & conselhos locais; mar mais calmo, poderes raros
+West Blue
+350 ilhas
+WB
+E–B
+1.35x
+Famílias mercantes & contrabandistas; leilões discretos
+North Blue
+350 ilhas
+NB
+D–B
+1.5x
+Clãs fechados & bases navais; mares frios, selo e lâmina
+South Blue
+350 ilhas
+SB
+D–B
+1.4x
+Independentes & rotas de guerra; ferro e artilharia
+Grand Line
+400 ilhas
+GL
+C–S
+2.8x
+Clima anômalo, zonas de guerra, GL-013 (Fenda Rubra)
+Novo Mundo
+400 ilhas
+NM
+A–SSS
+6.5x
+Domínio Yonkou, choque de lendas e fronteiras instáveis
+
+Locais Especiais Canônicos: Ilhas do Céu (acima das nuvens densas), Ilhas Secretas (apagadas das cartas náuticas), Ilhas Lendárias (envoltas em mito) e um único Local de Inferno, acessível exclusivamente pela Ilha-Portal da Fenda Rubra (⁠GL-013⁠).
+1.2 As 7 Culturas Integradas (Mesmo Planeta)
+1. One Piece (Clássica) — Pirataria, Marinha, Governo Mundial, Shichibukai (7 assentos), Yonkou (4 imperadores), Pior Geração (10 tripulações Supernova distintas), Akuma no Mi e Haki.
+2. Shinobi (Naruto) — Arquipélagos de clãs antigos, chakra, selos, genjutsu e técnicas elementais.
+3. Feitiçaria / Maldições (Jujutsu) — Ilhas de energia amaldiçoada, barreiras, maldições e domínios espaciais.
+4. Grimório / Magia (Black Clover) — Reinos de magia elemental, grimórios e anti-magia.
+5. Mutante / Linhagem (X-Men) — Fatores biológicos raros, regeneração e linhagens perseguidas ou isoladas.
+6. Vigília / Heroica (Marvel/DC) — Facções urbanas de vigilância, proteção cívica e tecnologia arcana.
+7. Alquimia / Espada (Outras) — Tradições de lâmina, ciência empírica e forja especial.
+1.3 Sistemas e Regras Inegociáveis (Travas Canônicas)
+￼ Equilíbrio de Poderes (⁠POWER_INTERACTION_MATRIX⁠): Nenhum sistema anula completamente outro. Haki é aprendido bem pra frente em arcos avançados (raro no East Blue) e pode afetar maldições nas ilhas Jujutsu.
+￼ Economia de Raridades: Akuma no Mi são raríssimas em circulação (⁠260M⁠ a ⁠5B B$⁠ no Mercado Negro). A única Manopla Arcana de Energia (⁠1/1⁠) é um projeto futuro da Inventora.
+￼ Núcleo de Personagens Canônicos (⁠CANON_CORE_CHARACTERS⁠): Mantidos com história primal intacta dentro deste mesmo mundo (ex.: ⁠CH-0001⁠ Sasuke Uchiha, ⁠CH-0002⁠ Satoru Gojo, ⁠CH-0003⁠ Yami Sukehiro, ⁠CH-0004⁠ Logan, ⁠CH-0005⁠ Naruto Uzumaki).
+￼ Progressão Política Real: Assento Shichibukai exige convite oficial por feitos, fama e poder; título Yonkou exige proximidade física e vitória real.
+2. Diagnóstico Detalhado: O Que Existe vs. Lacunas Reais
+Dimensão
+O que já está sólido
+Lacuna / Potencial Inexplorado
+Cronologia (WORLD_ERAS_TIMELINE)
+Apenas 3 entradas genéricas (Era da Travessia, Era das Bandeiras, Era Atual).
+Falta profundidade secular: guerras esquecidas, tratados quebrados, o que criou a GL-013, e por que as 7 culturas se mantiveram sem se fundir totalmente até o Ano 1522.
+Geografia (SEA_QUOTAS / BG_GEO)
+2.200 códigos procedurais gerados por combinação (ISL_A + ISL_B).
+Faltam ilhas âncora nomeadas e detalhadas (fichas completas de 30 campos) com ecossistemas extremos, dialetos, rotas exatas e conflitos ativos.
+População (CANON_CORE_CHARACTERS)
+Foco em figuras lendárias de alto tier (S a SSS).
+Faltam NPCs intermediários e civis independentes (mercadores, juízes navais, médicos, contrabandistas, inventores, informantes, clérigos) que façam o mundo girar sem o protagonista.
+Poderes & Anulação
+UNIVERSAL_POWERS_4 e POWER_INTERACTION_MATRIX dão boas diretrizes gerais.
+Falta mecânica causal de anulação (ex.: diferença entre cancelar fluxo vs. desfazer dano físico já causado), custos fisiológicos cumulativos e riscos de uso.
+Técnicas & Árvores
+JUTSUS_CANON_CORE e JUJUTSU_CATALOG_RAW existem como catálogos.
+Faltam técnicas originais multiculturais (híbridas ou de fronteira), árvores de evolução conquistadas por treino/trauma e contramedidas táticas claras.
+Itens & Relíquias
+CURATED_ICONIC_ITEMS e ITEMS_5000 cobrem volume e utilidade.
+Faltam relíquias históricas únicas com linhagem de proprietários, preço político e impacto direto em mistérios/facções.
+Organizações & Política
+Governo Mundial, Marinha, Shichibukai, Yonkou e Pior Geração.
+Faltam instituições intermediárias (bancos de câmbio oceânicos, sindicatos de cartógrafos, ordens médicas neutras, irmandades de anti-magia, máfias portuárias).
+Mistérios de Longo Prazo
+Menção à GL-013, Ilhas Secretas e Manopla 1/1.
+Falta uma rede formal de mistérios (MYS-*) separando rigorosamente Verdade do Autor vs. Conhecimento dos Personagens.
+
+3. Possíveis Conflitos Estruturais Identificados
+ID Conflito
+Descrição
+Solução Compatível com a Continuidade
+CONF-01
+Coexistência de Ano 1522 (em MASSIVE_WORLD_LORE) com Era Atual (Dia 1+) (em WORLD_ERAS_TIMELINE).
+Consolidar que o Dia 1 da campanha corresponde ao início da estação das monções do Ano 1522 do Calendário Marítimo.
+CONF-02
+Risco de personagens SSS (Gojo, Naruto) tornarem o East Blue irrelevante ou resolverem crises globais instantaneamente.
+Instituir a Doutrina do Equilíbrio de Dissipação: disputas diplomáticas, pactos de não-agressão entre clãs, distância logística real e ameaças de natureza política/econômica impedem intervenções unilaterais.
+CONF-03
+Terminologia mista entre One Piece, Shinobi, Jujutsu, Grimório e Mutante em economia única (B$).
+Explicar via Tratado da Balança de Prata (Ano 1318): uma liga de bancos marítimos padronizou o B$ como moeda de conversão portuária, enquanto terras fechadas ainda usam moedas locais (Koban, Selos de Osso, Escudos de Ferro).
+CONF-04
+GL-013 (Ilha-Portal da Fenda Rubra) é citada em WORLD_LORE_GENERAL, mas sem histórico de quem a vigia ou por que o acesso é único.
+Desenvolver LOC-007 (Cidadela da Fenda Rubra), ORG-004 (Ordem dos Guardiões da Cinza) e o mistério MYS-001 sem revelar tudo aos jogadores no Dia 1.
+
+4. Prioridades de Expansão (Ordem de Execução)
+1. P0 — Fundamentos & Continuidade: Mitologia de 6 Eras (⁠VOL02⁠), Matriz de Anulação Mecânica (⁠VOL05⁠) e Preservação de Travas.
+2. P1 — Mundo Físico & Social: 12 novas localidades com 30 campos (⁠VOL03⁠), 16 personagens/NPCs originais independentes (⁠VOL04⁠) e 10 organizações (⁠VOL08⁠).
+3. P2 — Sistemas & Arsenal: 24 técnicas + 8 habilidades (⁠VOL06⁠) e 18 itens/relíquias (⁠VOL07⁠).
+4. P3 — Mundo Vivo & Enciclopédia: Eventos paralelos, antagonistas, drama psicológico, 10 mistérios com separação Verdade/Conhecimento, economia prática (⁠VOL09⁠), índice mestre e Matriz de Consistência (⁠VOL10⁠).
+================================================================================
+VOL02_MITOLOGIA_E_HISTORIA.md
+VOLUME 02 — MITOLOGIA, ERAS HISTÓRICAS E TEOLOGIAS DO ÚNICO OCEANO
+Calendário Oficial: Calendário Marítimo (⁠CM⁠), onde o Dia 1 da campanha inicia na estação das monções do Ano 1522 CM.
+Regra de Continuidade: Nenhum evento abaixo invalida ⁠WORLD_ERAS_TIMELINE⁠ — as três eras canônicas existentes são detalhadas e antecedidas por três eras antigas registradas apenas em fragmentos arqueológicos, ruínas e tradições orais.
+1. As Seis Eras do Único Oceano
+Era I — Era do Abismo Silencioso (antes de 0 CM)
+￼ Natureza: Período pré-cartográfico. As correntes da Grand Line ainda não tinham faróis nem bússolas fixas. As populações viviam em platôs basálticos, ilhas flutuantes de calcário e arquipélagos isolados por tempestades magnéticas permanentes.
+￼ Cosmologia da Origem (Três Versões Contraditórias):
+￼ Versão Naval (Governo Mundial): O oceano sempre existiu; as ilhas emergiram como dádiva de ordem natural, e os mares devem ser unificados sob lei escrita.
+￼ Versão dos Monges da Maré Cinza (⁠ORG-007⁠): O mundo já foi um continente único quebrado por Sete Campanários de Ressonância que cederam à pressão de uma energia negativa primordial — e a Fenda Rubra (⁠GL-013⁠) é a última cicatriz aberta.
+￼ Versão dos Clãs do Vento Antigo (Arquipélago Shinobi): A terra não afundou por castigo, mas para separar linhagens que haviam aprendido a dobrar a própria vontade sobre a matéria (chakra, energia amaldiçoada e grimórios arcaicos).
+￼ Consequência no Ano 1522: Cada facção justifica sua soberania usando sua própria versão da origem. Arqueólogos que tentam comparar sedimentos entre ⁠GL-013⁠ e as Ilhas do Céu frequentemente desaparecem ou têm suas cartas confiscadas.
+Era II — Era das Coroas de Sal (0 CM – 612 CM)
+￼ Marco Fundador: A primeira navegação completa de farol em farol entre o East Blue e o South Blue, instituindo o Ano ⁠0 CM⁠ (também lembrada como o início remoto da ⁠Era da Travessia⁠).
+￼ Civilizações Desaparecidas:
+￼ República de Talassa-Vidro (antigo West Blue): Mestres em óptica solar e espelhos marítimos capazes de sinalizar a 40 milhas náuticas. Desapareceu em ⁠411 CM⁠ após uma maré negra vitrificar seus estaleiros (⁠MYS-003⁠).
+￼ Dinastia Koryo do Gelo (North Blue): Governava fortalezas flutuantes presas a icebergs por selos rúnicos. Caiu em ⁠589 CM⁠ durante uma guerra civil entre herdeiros de lâmina e herdeiros de selo.
+￼ Catástrofe da Primeira Ruptura (⁠612 CM⁠): Um pulso magnético invertido afundou a capital mercante de Ouroboros do Sul e fechou por 90 anos o corredor direto entre o South Blue e a Grand Line, originando o mito da Corrente que Não Devolve.
+Era III — Era da Travessia e dos Tratados de Farol (613 CM – 1180 CM)
+(Expansão direta da entrada canônica ⁠Era da Travessia⁠ em ⁠WORLD_ERAS_TIMELINE⁠)
+￼ Tratado dos Quatro Faróis (⁠790 CM⁠): Acordo entre navegadores clássicos, clãs shinobi costeiros e enclaves de grimório que estabeleceu portos neutros de reparo e água doce.
+￼ A Guerra dos Cem Selos (⁠942 CM – 978 CM⁠): Conflito esquecido nos livros oficiais do East Blue. Uma aliança de feiticeiros renegados tentou transformar a Fenda Rubra (⁠GL-013⁠) em um corredor permanente de travessia para contornar a Grand Line. O resultado foi uma praga de maldições marítimas que exterminou 14 ilhas de médio porte.
+￼ Desfecho & Consequência Atual: Para encerrar a guerra, nasceu a Ordem dos Guardiões da Cinza (⁠ORG-004⁠), que selou as entradas secundárias do Inferno e tornou ⁠GL-013⁠ o único portal conhecido. A memória oficial foi suavizada para evitar pânico e expedições gananciosas.
+Era IV — Era das Bandeiras (1181 CM – 1485 CM)
+(Expansão direta da entrada canônica ⁠Era das Bandeiras⁠ em ⁠WORLD_ERAS_TIMELINE⁠)
+￼ Ascensão das Grandes Frotas: A expansão comercial gerou impostos sufocantes nos Quatro Blues. Piratas deixaram de ser apenas saqueadores locais e formaram confederações inteiras.
+￼ Tratado da Balança de Prata (⁠1318 CM⁠): A liga de banqueiros de Porto de Cobre (⁠LOC-002⁠) padronizou o ⁠B$⁠ (Belli-Prata) como moeda universal de portos reconhecidos, criando as bases do câmbio atual (⁠1.0x⁠ no East Blue até ⁠6.5x⁠ no Novo Mundo).
+￼ A Noite da Tinta Queimada (⁠1439 CM⁠): Um ataque atribuído a piratas desconhecidos destruiu a Biblioteca Cartográfica Central do North Blue. Na verdade (Verdade Interna — ver ⁠MYS-004⁠), foi uma operação encoberta de limpeza documental ligada ao Governo Mundial para apagar coordenadas de três Ilhas Secretas e relatórios sobre fatores mutantes hereditários.
+￼ Consolidação dos Equilíbrios: Para conter a escalada no Novo Mundo, consolidou-se o tripé institucional: Marinha/QG, os 7 assentos Shichibukai e a vigilância contra os 4 Imperadores Yonkou.
+Era V — Era da Tempestade Fria (1486 CM – 1520 CM)
+￼ Período imediatamente anterior à campanha atual. Nenhum grande império caiu, mas três eventos moldaram o tabuleiro de ⁠1522 CM⁠:
+1. Revolta do Ferro Salgado (⁠1498 CM⁠, South Blue): Trabalhadores de fundições derrubaram o duque local e fundaram a Guilda da Forja Livre (⁠ORG-005⁠), encarecendo o preço de canhões e aço naval no mundo inteiro.
+2. O Incidente do Cais de Vidro (⁠1511 CM⁠, West Blue): Um leilão clandestino de uma suposta Akuma no Mi terminou com a morte de 3 capitães e o sumiço da fruta — alimentando boatos de falsificações alquímicas no Mercado Negro.
+3. O Silêncio das Três Luas (⁠1519 CM⁠, Grand Line): Durante 81 dias, os sinos de vigília de ⁠GL-013⁠ tocaram sem vento nem embarcações visíveis. A Ordem da Cinza dobrou suas patrulhas e fechou seus arquivos ao público.
+Era VI — Era das Rotas Abertas (1521 CM – 1522 CM / Dia 1+)
+(Corresponde diretamente à ⁠Era Atual⁠ canônica)
+￼ As correntes sazonais do ano ⁠1522 CM⁠ abriram janelas de travessia incomuns entre os Quatro Blues e a Grand Line, impulsionando a Pior Geração (10 tripulações Supernova distintas), o contrabando de armas e a procura desesperada por mapas não adulterados.
+￼ No East Blue: A vida cotidiana ainda parece calma e distante dos mitos do Novo Mundo. Haki é quase lenda de taverna, Akuma no Mi são raridades comentadas em voz baixa, e o preço de um navio inteiro vale menos do que uma fração de uma fruta rara no Mercado Negro (⁠260M⁠ a ⁠5B B$⁠).
+2. Religiões, Filosofias e Crenças Originais
+Crença / Filosofia
+Região Forte
+Núcleo Doutrinário
+Impacto Prático na Sociedade
+Culto da Maré Única
+East Blue & Ilhas Costeiras
+O mar não perdoa dívidas; quem salva um náufrago compra um dia de vento limpo.
+Códigos rígidos de hospitalidade em faróis e tabernas; quebrar asilo marítimo gera boicote portuário.
+Doutrina da Cinza Medida
+GL-013 e enclaves de feitiçaria
+O medo humano alimenta fendas invisíveis; emoção extrema sem disciplina abre portas para o Inferno.
+Rituais de silêncio obrigatório ao anoitecer; uso de incensos minerais supressores de estresse.
+Caminho da Lâmina Muda
+North Blue (clãs de selo/espada)
+A palavra desperdiça o corte; uma técnica perfeita não anuncia seu nome nem sua intenção.
+Duelos sem testemunhas e escrita encriptada em placas de ardósia.
+Filosofia do Grimório Aberto
+Reinos de Grimório (Grand Line)
+O conhecimento trancado apodrece em tirania; todo feitiço deve ter preço claro e cópia auditável.
+Disputas acirradas contra o Governo Mundial sobre censura de livros antigos.
+Pacto do Sangue Mutável
+Enclaves mutantes isolados
+A diferença biológica é adaptação ao oceano, não maldição; o erro é tentar uniformizar o corpo humano.
+Redes clandestinas de abrigo e resgate contra caçadores de recompensas especializados.
+
+3. Narrativas Oficiais Manipuladas (Separando Propaganda de Fato)
+1. Mito Oficial: "A Ilha-Portal da Fenda Rubra (⁠GL-013⁠) é apenas um vulcão instável sem valor estratégico."
+Realidade: É o único acesso conhecido ao Local de Inferno e concentra uma anomalia capaz de interagir com energia amaldiçoada e barreiras antigas.
+2. Mito Oficial: "Todos os fatores mutantes são efeitos colaterais de doenças raras vindas do lixo pirata."
+Realidade: Linhagens mutantes antecedem a Era das Bandeiras e possuem origem genética natural rara, temida por elites que não conseguem monopolizá-las.
+3. Mito Oficial: "A Biblioteca do North Blue queimou em um saque pirata comum em 1439 CM."
+Realidade: A ordem de incineração partiu de um conselho secreto para ocultar rotas de três Ilhas Secretas e documentos da Guerra dos Cem Selos.
+4. Tecnologias Perdidas e Relíquias Históricas Conectadas
+￼ Espelhos de Talassa (⁠ITEM-005⁠): Lentes solares da Era II capazes de transmitir mensagens ópticas por dezenas de milhas sem usar ondas detectáveis pela Marinha.
+￼ Sino de Cinza Baixa: Campânulas fundidas em liga de ferro negro que vibram quando há concentração anômala de energia amaldiçoada a menos de 200 metros.
+￼ Bússolas de Dois Ponteiros: Instrumentos antigos que apontam simultaneamente para o norte magnético da ilha atual e para uma distorção fixa próxima à ⁠GL-013⁠ — confiscados automaticamente em portos navais.
+================================================================================
+VOL03_GEOGRAFIA_E_ILHAS.md
+VOLUME 03 — EXPANSÃO GEOGRÁFICA E FICHAS COMPLETAS DE LOCALIDADES (⁠LOC-001⁠ a ⁠LOC-012⁠)
+Cada localidade abaixo expande o mundo sem substituir as 2.200 cotas procedurais (⁠EB⁠, ⁠WB⁠, ⁠NB⁠, ⁠SB⁠, ⁠GL⁠, ⁠NM⁠). Todas funcionam como ilhas-âncora nomeadas com rotas reais, economia alinhada a ⁠SEA_ECONOMY_MULTIPLIERS⁠ e os 30 campos geográficos obrigatórios.
+LOC-001 — Ilha de Sal-Frio (East Blue · Tier E–D)
+￼ Nome: Ilha de Sal-Frio (nome local: Branco-Velho)
+￼ Localização: Setor nordeste do East Blue, 2,5 dias de navegação a favor do vento a partir das rotas costeiras iniciais.
+￼ Dimensões aproximadas: 14 km × 8 km (formato de meia-lua).
+￼ Clima: Temperado frio úmido; neblina salina nas manhãs e ventos constantes do leste.
+￼ Geografia: Falésias brancas de sal calcificado ao norte, baía abrigada ao sul e salinas em terraços.
+￼ Ecossistema: Estuarino e costeiro de água fria.
+￼ Fauna: Gaivotas-de-ferro, caranguejos de casca pálida, focas costeiras e cardumes de arenque azul.
+￼ Flora: Pinheiros anões retorcidos, erva-salobra comestível e musgo de pedra usado como isolante térmico.
+￼ Recursos naturais: Sal marinho puro, calcário branco, peixe defumado e madeira de baixa resistência.
+￼ Recursos econômicos: Produção de conservas de peixe para navios mercantes, cobrança de ancoragem e secagem de cordas.
+￼ População: ~4.200 habitantes (pescadores, salineiros, artesãos e uma pequena guarnição naval).
+￼ Civilização predominante: One Piece (Clássica), com uma pequena família exilada de tradição Alquimia/Espada.
+￼ Cultura: Sobriedade, poucas palavras e respeito absoluto ao pagamento de dívidas em peixe ou sal.
+￼ Costumes: Toda embarcação que ancora após o pôr do sol deixa um saco pequeno de grãos ou sal na capela do píer.
+￼ Arquitetura: Casas baixas de pedra caiada com telhados de ardósia inclinados e varais de secagem elevados.
+￼ Religião: Culto da Maré Única.
+￼ Idiomas / particularidades linguísticas: Idioma comum com gírias curtas de medição de vento ("maré de osso", "vela muda").
+￼ Estrutura política: Conselho de 5 salineiros eleitos anualmente sob supervisão formal de um tenente da Marinha.
+￼ Governo: Cívico-mercante, subordinado às taxas do East Blue (⁠1.0x⁠).
+￼ Autoridades: Síndico Breno Halvar e Tenente Marisa Corrêa (⁠NPC-004⁠).
+￼ Forças militares: 18 marinheiros com mosquetes antigos e 1 chalupa de patrulha.
+￼ Organizações presentes: Marinha (destacamento menor) e células discretas da Rede do Lacre de Chumbo (⁠ORG-003⁠).
+￼ Comércio: Sal em sacas, peixe salgado, lona remendada, chá amargo e mapas costeiros comuns.
+￼ Atividades ilegais: Desembarque noturno de caixas sem manifesto tributário em cavernas de maré baixa.
+￼ Problemas sociais: Atraso no pagamento de frete pelos mercadores de passagem e falta de médico cirurgião.
+￼ Conflitos internos: Os salineiros jovens querem cobrar pedágio maior de navios piratas disfarçados; os velhos temem retaliação naval.
+￼ Ameaças externas: Bando pirata oportunista de pequeno porte rondando a rota sul e aumento de impostos extraordinários.
+￼ História da região: Fundada em ⁠812 CM⁠ como posto de abastecimento de sal para o Tratado dos Quatro Faróis; nunca foi palco de grandes batalhas, o que a mantém pacata e ideal como início realista.
+￼ Personagens relevantes: ⁠NPC-001⁠ (Dário Mendonça, mercador) e ⁠NPC-004⁠ (Tenente Marisa Corrêa).
+￼ Segredos locais: Um depósito submerso sob o píer velho guarda uma carta selada da Noite da Tinta Queimada (⁠1439 CM⁠) (⁠MYS-004⁠).
+￼ Locais de interesse: Farol do Osso Branco, Salinas em Escada, Taberna do Gancho Molhado e Capela da Maré.
+￼ Possíveis acontecimentos narrativos: Inspeção surpresa da Marinha; tempestade que bloqueia a saída por 48 horas; chegada de um médico fugitivo procurando barco discreto.
+LOC-002 — Porto de Cobre (West Blue · Tier D–C)
+￼ Nome: Porto de Cobre (sede histórica do Tratado da Balança de Prata)
+￼ Localização: Estuário central do West Blue, nó de 7 rotas comerciais intercontinentais.
+￼ Dimensões aproximadas: Cidade portuária em ilha circular de 22 km de diâmetro.
+￼ Clima: Subtropical seco com brisa morna e noites úmidas de nevoeiro alaranjado pela poeira metálica.
+￼ Geografia: Anfiteatro natural de morros vermelhos cercado por cais em anéis concêntricos.
+￼ Ecossistema: Urbano-marítimo com manguezais artificiais de contenção de maré.
+￼ Fauna: Pelícanos de bico largo, cães de doca e ratos-de-casco.
+￼ Flora: Palmeiras costeiras, arbustos de especiaria vermelha e trepadeiras de sombra nos mercados.
+￼ Recursos naturais: Veios menores de cobre e estanho, argila refratária e água subterrânea salobra.
+￼ Recursos econômicos: Câmbio financeiro, seguros marítimos, leilões legais e clandestinos, estaleiros médios.
+￼ População: ~95.000 habitantes permanentes (chega a 130.000 em época de feira).
+￼ Civilização predominante: One Piece (Clássica) com presença constante de mercadores de todas as 7 culturas.
+￼ Cultura: Pragmatismo comercial; um contrato assinado com selo de cera vale mais que um juramento de sangue.
+￼ Costumes: Toda transação acima de ⁠500.000 B$⁠ exige uma testemunha de balança (árbitro neutro registrado).
+￼ Arquitetura: Sobrados de tijolo ocre, arcadas de ferro batido e telhados verdes de cobre oxidado.
+￼ Religião: Plural (Culto da Maré Única nos cais e templos laicos da precisão numérica).
+￼ Idiomas / particularidades linguísticas: Comum enriquecido por termos contábeis ("juro de âncora", "prata fria").
+￼ Estrutura política: República oligárquica dirigida pelo Conselho da Balança de Prata (⁠ORG-001⁠).
+￼ Governo: Cidades-Estado mercantis sob tratado de neutralidade fiscal (⁠1.35x⁠).
+￼ Autoridades: Alta Tesoureira Verena Lacerda (⁠NPC-002⁠) e Capitão da Guarda Portuária Túlio Ramos.
+￼ Forças militares: 600 guardas civis pagos com rifles de precisão e 6 fragatas de escolta.
+￼ Organizações presentes: ⁠ORG-001⁠, ⁠ORG-003⁠ (Rede do Lacre de Chumbo), agentes disfarçados da Marinha e corretores de leilão.
+￼ Comércio: Tudo que é legal — madeira tratada, especiarias, bússolas, remédios, armas de defesa e títulos de dívida.
+￼ Atividades ilegais: Leilões subterrâneos no Anel Zero (armas raras, mapas rasgados e boatos de frutas falsificadas).
+￼ Problemas sociais: Endividamento predatório de estivadores e desigualdade brutal entre os anéis altos e as docas alagadiças.
+￼ Conflitos internos: Disputa entre bancos tradicionais e novos financiadores que lucram com seguro de navios piratas.
+￼ Ameaças externas: Pressão do Governo Mundial por listas de correntistas e infiltração de espiões de Yonkou.
+￼ História da região: Em ⁠1318 CM⁠, sediou o tratado que padronizou o ⁠B$⁠. Em ⁠1511 CM⁠, abrigou o infame Incidente do Cais de Vidro.
+￼ Personagens relevantes: ⁠NPC-002⁠ (Verena Lacerda), ⁠NPC-006⁠ (Kiko Ferraz, leiloeiro clandestino) e ⁠CHAR-001⁠ (quando em trânsito comercial).
+￼ Segredos locais: O cofre central guarda um livro-caixa provando que um alto oficial naval financia piratas para justificar aumento de orçamento militar (⁠MYS-005⁠).
+￼ Locais de interesse: Casa da Balança, Mercado do Cobre Verde, Cais de Vidro (parcialmente interditado) e Arquivo de Seguros.
+￼ Possíveis acontecimentos narrativos: Corrida bancária local; leilão de um fragmento de Espelho de Talassa (⁠ITEM-005⁠); assassinato de um auditor antes de abrir o livro-caixa.
+LOC-003 — Arquipélago de Névoa-Tinta (North Blue · Tier C–B)
+￼ Nome: Arquipélago de Névoa-Tinta
+￼ Localização: Cinturão setentrional do North Blue, envolto em correntes gélidas de encontro térmico.
+￼ Dimensões aproximadas: 7 ilhas escarpadas distribuídas ao longo de 60 km de canais estreitos.
+￼ Clima: Frio oceânico com neve leve no inverno e neblina espessa 240 dias por ano.
+￼ Geografia: Fiordes negros, pontes suspensas de madeira petrificada e vilarejos esculpidos em paredões.
+￼ Ecossistema: Boreal insular e abissal nos canais profundos.
+￼ Fauna: Corvos marinhos silenciosos, baleias de barbatanas claras e enguias elétricas de água gelada.
+￼ Flora: Cedros escuros, líquens prateados e raiz-de-ferro usada em tintas de selo.
+￼ Recursos naturais: Pedra-ardósia fina, resina impermeável, tinta mineral para selos shinobi e peixe de óleo denso.
+￼ Recursos econômicos: Produção de pergaminhos impermeáveis, manutenção de espadas frias e serviços de escolta discreta.
+￼ População: ~26.000 habitantes divididos entre 7 clãs costeiros.
+￼ Civilização predominante: Shinobi (Naruto) mesclada com famílias da cultura Alquimia/Espada.
+￼ Cultura: Disciplina silenciosa, valorização de acordos escritos e desprezo por ostentação barulhenta.
+￼ Costumes: Visitantes devem entregar uma faixa de pano na entrada da vila; a cor indica intenção (branca = comércio, cinza = busca de saber, vermelha = desafio).
+￼ Arquitetura: Torres baixas de madeira enegrecida, telhados duplos para neve e pisos ocos de alerta acústico.
+￼ Religião: Caminho da Lâmina Muda.
+￼ Idiomas / particularidades linguísticas: Comum + dialeto de sinais de mão usado por barqueiros em meio à neblina.
+￼ Estrutura política: Assembleia dos Sete Clãs; cada ilha administra seu canal e sua própria lei penal.
+￼ Governo: Clânico confederado (⁠1.5x⁠ multiplicador econômico).
+￼ Autoridades: Anciã Kaori Takeda (⁠NPC-003⁠).
+￼ Forças militares: Patrulheiros de canal com técnicas de ocultação, cordas de aço e lâminas leves.
+￼ Organizações presentes: ⁠ORG-002⁠ (Guilda da Pena Cinza — escribas e cartógrafos) e emissários discretos da Marinha.
+￼ Comércio: Tintas especiais, pergaminhos de selamento básico, agasalhos impermeáveis e lâminas de aço frio.
+￼ Atividades ilegais: Venda de identidades falsas e transporte clandestino de fugitivos políticos.
+￼ Problemas sociais: Queda demográfica entre os jovens que fogem do isolamento rígido dos clãs.
+￼ Conflitos internos: Dois clãs disputam o direito de explorar uma gruta onde existem restos da Dinastia Koryo do Gelo.
+￼ Ameaças externas: Tentativas do Governo Mundial de catalogar e taxar os selos impermeáveis.
+￼ História da região: Sobreviveu intacta à queda da Dinastia Koryo (⁠589 CM⁠), mas perdeu parte de sua memória na Noite da Tinta Queimada (⁠1439 CM⁠).
+￼ Personagens relevantes: ⁠NPC-003⁠ (Kaori Takeda) e ⁠NPC-008⁠ (Renji Sato, ferreiro de lâminas frias).
+￼ Segredos locais: Um dos 7 canais esconde uma câmera seca onde cópias carbonizadas da biblioteca de ⁠1439 CM⁠ foram seladas (⁠MYS-004⁠).
+￼ Locais de interesse: Ponte dos Sete Nós, Forja do Vapor Branco, Arquivo de Ardósia e Poço da Neve Muda.
+￼ Possíveis acontecimentos narrativos: Mediação de disputa entre dois clãs; sabotagem das tintas de selo antes de uma monção; infiltração de um caçador buscando um mutante abrigado na névoa.
+LOC-004 — Cidadela da Forja Salgada (South Blue · Tier C–B)
+￼ Nome: Cidadela da Forja Salgada
+￼ Localização: Estreito meridional do South Blue, passagem obrigatória entre fundições e o corredor da Grand Line.
+￼ Dimensões aproximadas: Ilha vulcânica extinta de 31 km × 19 km.
+￼ Clima: Seco, ventoso e quente próximo às chaminés industriais; noites frias de fuligem limpa.
+￼ Geografia: Cratera central aterrada com escória de ferro, cais reforçados de basalto e trilhos inclinados de minério.
+￼ Ecossistema: Vulcânico-industrial degradado nas encostas, rico em recifes metálicos no mar aberto.
+￼ Fauna: Cabras-de-cinza, morcegos de galeria e peixes-martelo atraídos pelo calor submarino.
+￼ Flora: Cactos de seiva oleosa e arbustos resistentes a enxofre.
+￼ Recursos naturais: Minério de ferro denso, carvão de veios profundos e enxofre bruto.
+￼ Recursos econômicos: Fundição de canhões, correntes de âncora, chapas navais e caldeiras.
+￼ População: ~68.000 habitantes (ferreiros, estivadores, engenheiros e ex-soldados).
+￼ Civilização predominante: One Piece (Clássica) + Alquimia/Espada.
+￼ Cultura: Orgulho operário extremo; nobreza hereditária é tratada com hostilidade aberta.
+￼ Costumes: Cada navio comprado ou reparado recebe um selo numerado gravado na quilha com o nome do mestre forjador.
+￼ Arquitetura: Galpões de alvenaria escura, guindastes de bronze e pontes de treliça ligando a cratera ao porto.
+￼ Religião: Secularismo prático com veneração cívica aos fundadores da revolta de ⁠1498 CM⁠.
+￼ Idiomas / particularidades linguísticas: Jargão técnico de metalurgia ("ferro frio", "rebarba de covarde").
+￼ Estrutura política: República sindical controlada pela Guilda da Forja Livre (⁠ORG-005⁠).
+￼ Governo: Independente com pactos de não-agressão comercial (⁠1.4x⁠).
+￼ Autoridades: Mestre-Diretor Heitor Viana (⁠NPC-005⁠).
+￼ Forças militares: Milícia operária de 900 atiradores com artilharia pesada fixa nos paredões.
+￼ Organizações presentes: ⁠ORG-005⁠, compradores navais anônimos e contrabandistas de pólvora.
+￼ Comércio: Aço naval, canhões, arados, ferramentas de estaleiro, pólvora refinada e armaduras leves.
+￼ Atividades ilegais: Desvio de lotes de ferro de grau militar para frotas independentes da Grand Line.
+￼ Problemas sociais: Doenças respiratórias pela fuligem e escassez de alimentos frescos (100% importados).
+￼ Conflitos internos: Uma ala radical defende armar abertamente movimentos revolucionários; a maioria quer apenas manter contratos rentáveis.
+￼ Ameaças externas: Bloqueios intermitentes da Marinha para forçar redução no preço de blindagens.
+￼ História da região: Palco da Revolta do Ferro Salgado (⁠1498 CM⁠), quando fundidores expulsaram o duque aristocrata sem apoio pirata nem da Marinha.
+￼ Personagens relevantes: ⁠NPC-005⁠ (Heitor Viana) e ⁠NPC-011⁠ (Dona Sílvia Rocha, médica pneumologista).
+￼ Segredos locais: Um veio profundo abaixo da cratera revelou uma liga metálica que ressoa fracamente sob energia cinética e não enferruja (⁠ITEM-007⁠).
+￼ Locais de interesse: Grande Alto-Forno da Cratera, Hospital do Vento Limpo, Mercado de Sucata de Guerra e Píer das Correntes.
+￼ Possíveis acontecimentos narrativos: Greve de estivadores por atraso de grãos; inspeção disfarçada para comprar canhões; colapso parcial da galeria inferior expondo ruínas antigas.
+LOC-005 — Escarpa das Três Bibliotecas (Grand Line · Tier B–A)
+￼ Nome: Escarpa das Três Bibliotecas (cidade vertical esculpida em torre de calcário)
+￼ Localização: Primeiro terço da Grand Line, em zona de corrente ascendente e maré previsível apenas duas vezes por semana.
+￼ Dimensões aproximadas: Pilar rochoso de 4,5 km de largura e 1,8 km de altura acima do nível do mar.
+￼ Clima: Estratificado — úmido e tropical na base, temperado no meio e seco/frio no cume.
+￼ Geografia: Cidade inteiramente vertical dividida em 3 níveis conectados por elevadores de contrapeso hidráulico.
+￼ Ecossistema: Vertical (mangue na base, floresta de nuvem no meio, rocha nua e águias no topo).
+￼ Fauna: Águias-de-lente, macacos carregadores de roldana e peixes voadores na arrebentação.
+￼ Flora: Cipós-cabo, ervas alucinógenas reguladas e cedros anões no topo.
+￼ Recursos naturais: Calcário branco, argila para tintas permanentes e água da chuva purificada em cisternas de altitude.
+￼ Recursos econômicos: Restauração de mapas, encadernação, ensino técnico, consultoria de grimórios e leilão de teses.
+￼ População: ~38.000 habitantes (estudiosos, aprendizes, técnicos de roldana e guardas de arquivo).
+￼ Civilização predominante: Grimório/Magia (Black Clover) em coexistência com acadêmicos clássicos.
+￼ Cultura: Filosofia do Grimório Aberto — conhecimento escondido é considerado crime cívico.
+￼ Costumes: Nenhuma chama aberta acima do nível 2; leitura noturna é feita com lâmpadas de óleo filtrado ou cristais de luz fraca.
+￼ Arquitetura: Galerias cavadas direto na rocha, pontes em arco estreitas e cúpulas de bronze no topo.
+￼ Religião: Culto laico à memória escrita.
+￼ Idiomas / particularidades linguísticas: Comum + léxico de catalogação arquivística e magia elemental.
+￼ Estrutura política: Diretório das Três Cátedras (Água, Pedra e Selo).
+￼ Governo: Tecnocracia neutra (⁠2.8x⁠).
+￼ Autoridades: Reitora Beatriz Alencar (⁠NPC-007⁠).
+￼ Forças militares: 240 sentinelas com grimórios de contenção e barreiras de vento contra queda.
+￼ Organizações presentes: ⁠ORG-002⁠ (Guilda da Pena Cinza), diplomatas e caçadores de conhecimento proibido.
+￼ Comércio: Mapas corrigidos, tintas raras, óculos de precisão, manuais técnicos e cópias de tratados.
+￼ Atividades ilegais: Roubo de páginas arrancadas de grimórios antigos e falsificação de selos de autenticidade.
+￼ Problemas sociais: Atraso no envio de comida na maré baixa e discriminação sutil contra moradores da base.
+￼ Conflitos internos: Debates ferozes sobre entregar ou não cópias da Guerra dos Cem Selos a diplomatas do Governo Mundial.
+￼ Ameaças externas: Espiões que desejam incendiar ou sabotar os elevadores hidráulicos para isolar o topo.
+￼ História da região: Erguida entre ⁠1020 CM⁠ e ⁠1150 CM⁠ por sobreviventes da Guerra dos Cem Selos que juraram nunca mais deixar a história ser apagada.
+￼ Personagens relevantes: ⁠NPC-007⁠ (Beatriz Alencar) e ⁠NPC-010⁠ (Tomás Nogueira, cartógrafo renegado).
+￼ Segredos locais: Uma quarta biblioteca selada abaixo do nível do mar preserva mapas de duas Ilhas Secretas anteriores ao Ano ⁠0 CM⁠ (⁠MYS-002⁠).
+￼ Locais de interesse: Elevador do Pêndulo Grande, Salão dos Grimórios Emprestados, Observatório do Vento e Cais da Maré Dupla.
+￼ Possíveis acontecimentos narrativos: Queda sabotada de um elevador; leilão de um pergaminho contraditório sobre a ⁠GL-013⁠; debate público que expõe um espião.
+LOC-006 — Atol de Cinza-Branca (Grand Line · Tier B–A)
+￼ Nome: Atol de Cinza-Branca
+￼ Localização: Cinturão intermediário da Grand Line, zona de baixa visibilidade próxima a correntes de energia amaldiçoada.
+￼ Dimensões aproximadas: Anel de coral petrificado de 19 km de diâmetro com lagoa interna cinzenta.
+￼ Clima: Nublado quase permanente, ar morno e sem brisa forte; silêncio acústico estranho na lagoa.
+￼ Geografia: Areia branca misturada com cinza vulcânica antiga, toriis de pedra quebrados e palafitas sobre a água rasa.
+￼ Ecossistema: Laguna de salinidade variável e mangue cinzento.
+￼ Fauna: Garças cegas, caranguejos de casca lisa e pequenas criaturas aquáticas bioluminescentes.
+￼ Flora: Juncos prateados, raízes retorcidas de lótus-cinza e fungos luminosos.
+￼ Recursos naturais: Cinza mineral filtrante, conchas acústicas e madeira salgada resistente ao apodrecimento.
+￼ Recursos econômicos: Purificação de água, comércio de amuletos de contenção simples e hospedagem de curta estadia.
+￼ População: ~8.500 habitantes (artesãos, monges e exilados de ilhas Jujutsu).
+￼ Civilização predominante: Feitiçaria / Maldições (Jujutsu).
+￼ Cultura: Doutrina da Cinza Medida — falar alto ao anoitecer é visto como irresponsabilidade grave.
+￼ Costumes: Visitantes recebem um sino de barro para avisar sua posição em caso de nevoeiro energético.
+￼ Arquitetura: Casas de madeira escura suspensas, paredes de papel reforçado e santuários circulares nas pontas do atol.
+￼ Religião: Doutrina da Cinza Medida.
+￼ Idiomas / particularidades linguísticas: Comum + termos técnicos de barreiras ("véu raso", "eco podre").
+￼ Estrutura política: Conselho monástico liderado pelos Monges da Maré Cinza (⁠ORG-007⁠).
+￼ Governo: Teocrático-funcional, fechado a exércitos externos (⁠2.8x⁠).
+￼ Autoridades: Abade-Guardião Haruki Nishi (⁠NPC-009⁠)
+￼ Forças militares: 90 exorcistas/sentinelas de barreira treinados em contenção e evacuação.
+￼ Organizações presentes: ⁠ORG-007⁠ e ⁠ORG-004⁠ (emissários da Fenda Rubra).
+￼ Comércio: Incenso mineral, sinos de alerta, ervas calmantes e talismãs de baixa duração.
+￼ Atividades ilegais: Caçadores clandestinos roubando sedimentos da lagoa para vender no Mercado Negro como "pó anti-maldição".
+￼ Problemas sociais: Pesadelos recorrentes na população sempre que os sinos de ⁠GL-013⁠ vibram à distância.
+￼ Conflitos internos: Novatos querem expandir as barreiras para proteger visitantes; anciãos avisam que isso enfraquece o selo central.
+￼ Ameaças externas: Aumento inexplicável de pequenas maldições de água salgada desde ⁠1519 CM⁠.
+￼ História da região: Servindo como posto avançado desde a Guerra dos Cem Selos (⁠942–978 CM⁠), sobreviveu ao custo de isolamento rigoroso.
+￼ Personagens relevantes: ⁠NPC-009⁠ (Abade Haruki Nishi).
+￼ Segredos locais: O fundo da lagoa esconde o alicerce submerso de um dos Sete Campanários de Ressonância da Era I (⁠MYS-001⁠).
+￼ Locais de interesse: Santuário do Sino Rachado, Lagoa Muda, Docas do Silêncio e Jardim de Lótus-Cinza.
+￼ Possíveis acontecimentos narrativos: Uma neblina que desorienta emoções; resgate de náufragos que cruzaram um véu acidental; vibração súbita do sino anunciando movimento próximo a ⁠GL-013⁠.
+LOC-007 — Cidadela da Fenda Rubra (⁠GL-013⁠ — Expansão Canônica)
+￼ Nome: Cidadela da Fenda Rubra (expansão direta da canônica ⁠GL-013 — Ilha-Portal da Fenda Rubra⁠)
+￼ Localização: Ponto isolado da Grand Line fora das rotas comerciais oficiais, marcada como "vulcão instável" nos mapas do Governo Mundial.
+￼ Dimensões aproximadas: 11 km × 11 km em cratera cercada por recifes de obsidiana.
+￼ Clima: Árido quente, céu avermelhado ao entardecer e rajadas secas carregando cinza escura.
+￼ Geografia: Cone truncado de obsidiana e basalto; no centro, uma fenda vertical de luz rubra pulsante selada por anéis de ferro negro.
+￼ Ecossistema: Extremo e estéril fora das cisternas artificiais.
+￼ Fauna: Escorpiões de cinza e aves carniceiras que nunca atravessam o perímetro interno da cratera.
+￼ Flora: Quase inexistente (musgo resistente ao calor nas sombras das muralhas).
+￼ Recursos naturais: Obsidiana densa, ferro negro vulcânico e enxofre cristalizado.
+￼ Recursos econômicos: Nenhum comércio público; mantida por fundos secretos e tributos antigos de tratados.
+￼ População: ~1.400 guardiões, escribas e ferreiros de selo (zero civis turistas).
+￼ Civilização predominante: Sincretismo de Feitiçaria (Jujutsu), Alquimia/Espada e Selos Shinobi.
+￼ Cultura: Vigilância ascética, turnos rígidos de silêncio e proibição de curiosidade sem autorização.
+￼ Costumes: Toda ferramenta usada perto da fenda é numerada e pesada antes e depois de cada turno.
+￼ Arquitetura: Fortificações concêntricas de basalto sem janelas externas e correntes pesadas ligando pilares de ferro negro.
+￼ Religião: Doutrina da Cinza Medida (ramo militarizado).
+￼ Idiomas / particularidades linguísticas: Código numérico curto para relatar vibrações da fenda ("Pulso Zero", "Sino Três").
+￼ Estrutura política: Comando da Ordem dos Guardiões da Cinza (⁠ORG-004⁠).
+￼ Governo: Fortificação de quarentena autônoma.
+￼ Autoridades: Comandante-Vigia Íris Monteiro (⁠NPC-012⁠).
+￼ Forças militares: 500 sentinelas veteranos, barreiras de camada tripla e artilharia de ferro negro.
+￼ Organizações presentes: ⁠ORG-004⁠ (e observadores raros da Marinha em nível de Almirantado).
+￼ Comércio: Inexistente — abastecimento feito por comboio trimestral selado.
+￼ Atividades ilegais: Traficantes tentam subornar marinheiros de apoio para contrabandear fragmentos de obsidiana da fenda.
+￼ Problemas sociais: Exaustão psicológica severa dos sentinelas após O Silêncio das Três Luas (⁠1519 CM⁠).
+￼ Conflitos internos: Parte da guarda quer pedir reforço público aos reinos vizinhos; a liderança teme que isso atraia piratas e ambiciosos até o portal.
+￼ Ameaças externas: Incursões de fanáticos e expedições de alto nível em busca do Local de Inferno.
+￼ História da região: Selada em ⁠978 CM⁠ no fim da Guerra dos Cem Selos. Em ⁠1519 CM⁠, seus sinos tocaram por 81 dias sem explicação.
+￼ Personagens relevantes: ⁠NPC-012⁠ (Íris Monteiro).
+￼ Segredos locais: A fenda não se abriu "para o mal" — ela é uma válvula de alívio construída na Era I; se for totalmente fechada à força, o acúmulo rompe em outra ilha aleatória (⁠MYS-001⁠).
+￼ Locais de interesse: Anel de Ferro Negro, Arquivo de Chumbo, Pátio dos Três Sinos e Píer de Quarentena.
+￼ Possíveis acontecimentos narrativos: Chegada forçada por tempestade; tentativa de invasão por uma facção extremista; falha temporária de um dos pilares de ferro.
+LOC-008 — Refúgio de Raiz-Dura (Ilha Secreta · Tier B)
+￼ Nome: Refúgio de Raiz-Dura (Ilha Secreta ausente das cartas náuticas oficiais)
+￼ Localização: Oculta atrás de uma faixa de neblina perene entre o West Blue e a entrada da Grand Line.
+￼ Dimensões aproximadas: 9 km × 6 km, coberta por copa fechada que impede visualização aérea.
+￼ Clima: Úmido ameno, sombra constante sob árvores de 90 metros de altura.
+￼ Geografia: Floresta gigantesca sobre solo esponjoso de raízes entrelaçadas com lagos de água doce filtrada.
+￼ Ecossistema: Florestal fechado de dossel alto.
+￼ Fauna: Corujas gigantes silenciosas, cervos malhados e insetos indicadores de veneno.
+￼ Flora: Árvores de madeira flexível (raiz-dura), ervas cicatrizantes e frutas amargas nutritivas.
+￼ Recursos naturais: Ervas medicinais raras, madeira leve à prova de umidade e água limpa.
+￼ Recursos econômicos: Autossuficiência local e trocas silenciosas com barcos confiáveis.
+￼ População: ~1.100 moradores (principalmente linhagens mutantes e familiares fugitivos).
+￼ Civilização predominante: Mutante / Linhagem (X-Men).
+￼ Cultura: Pacto do Sangue Mutável — proteção mútua acima de origem ou passado.
+￼ Costumes: Ninguém usa o sobrenome de nascença dentro do refúgio.
+￼ Arquitetura: Passarelas e casas em plataformas nas copas, desmontáveis em menos de 4 horas em caso de emergência.
+￼ Religião: Plural, sem templos formais.
+￼ Idiomas / particularidades linguísticas: Comum + assobios imitando aves locais para alertas de perímetro.
+￼ Estrutura política: Assembleia comunitária rotativa.
+￼ Governo: Comunidade autônoma escondida.
+￼ Autoridades: Coordenador Davi Cardoso (⁠NPC-013⁠).
+￼ Forças militares: Patrulha furtiva de 45 voluntários usando conhecimento do terreno e fatores biológicos moderados.
+￼ Organizações presentes: ⁠ORG-006⁠ (Rede do Abrigo Verde).
+￼ Comércio: Apenas escambo discreto de suprimentos médicos e roupas.
+￼ Atividades ilegais: Tecnicamente considerada "ilegal" por caçadores de recompensas que tentam capturar mutantes para leilões clandestinos.
+￼ Problemas sociais: Escassez de ferro e dificuldade em evacuar crianças/idosos se a ilha for descoberta.
+￼ Conflitos internos: Jovens querem sair e enfrentar os perseguidores; mais velhos defendem o anonimato absoluto.
+￼ Ameaças externas: Caçadores contratados por colecionadores do Novo Mundo e vazamento acidental de rota.
+￼ História da região: Fundada em ⁠1441 CM⁠, logo após a Noite da Tinta Queimada, quando um cartógrafo apagou a ilha do mapa oficial para salvar os refugiados.
+￼ Personagens relevantes: ⁠NPC-013⁠ (Davi Cardoso) e ⁠NPC-011⁠ (conexão médica ocasional).
+￼ Segredos locais: Uma caverna nas raízes guarda um exemplar intacto do diário do cartógrafo que apagou a ilha em ⁠1441 CM⁠ (⁠MYS-004⁠).
+￼ Locais de interesse: Árvore do Sino de Madeira, Enfermaria das Folhas, Píer Falso e Clareira da Assembleia.
+￼ Possíveis acontecimentos narrativos: Chegada de um ferido pedindo abrigo; dilema de entregar ou não uma rota falsa a um perseguidor; descoberta de uma nova linhagem mutante em uma criança náufraga.
+LOC-009 — Nuvem-de-Âmbar (Ilha do Céu · Tier A)
+￼ Nome: Nuvem-de-Âmbar
+￼ Localização: Camada superior de nuvens densas acima da zona equatorial da Grand Line.
+￼ Dimensões aproximadas: Arquipélago aéreo de 3 ilhas flutuantes ligadas por cabos de fibra leve (~16 km no total).
+￼ Clima: Ar rarefeito, sol intenso durante o dia e frio cortante à noite; trovoadas secas ocasionais.
+￼ Geografia: Bancos de nuvem compactada sobre rochas de âmbar leve e lagos de condensação.
+￼ Ecossistema: Aéreo raro, adaptado à baixa pressão.
+￼ Fauna: Arraias-do-vento, falcões dourados e besouros produtores de resina luminosa.
+￼ Flora: Árvores-balão e trigo aéreo de grão claro.
+￼ Recursos naturais: Resina de âmbar-leve, conchas de vento e cristais de carga estática moderada.
+￼ Recursos econômicos: Produção de lentes leves, instrumentos de navegação aérea e remédios contra vertigem.
+￼ População: ~11.000 habitantes.
+￼ Civilização predominante: Alquimia/Espada + One Piece (Clássica) (povo celeste isolado).
+￼ Cultura: Hospitalidade curiosa mas desconfiada de armas de pólvora (risco de fogo em gás de altitude).
+￼ Costumes: Visitantes de baixo devem deixar barris de pólvora selados na doca externa antes de entrar na vila.
+￼ Arquitetura: Torres brancas curvas, velas tensionadas entre postes e pisos treliçados para reduzir peso.
+￼ Religião: Veneração dos ventos antigos.
+￼ Idiomas / particularidades linguísticas: Comum com pronúncia pausada e metáforas de pressão atmosférica.
+￼ Estrutura política: Conselho de Pilotos e Anciãos.
+￼ Governo: Autônomo acima da jurisdição naval comum (⁠2.8x⁠).
+￼ Autoridades: Mestra-Navegadora Clarice Ventura (⁠NPC-014⁠).
+￼ Forças militares: Esquadra de planadores leves armados com dardos de pressão e redes.
+￼ Organizações presentes: Observadores da ⁠ORG-002⁠ (Guilda da Pena Cinza).
+￼ Comércio: Ótica fina, instrumentos de altitude, resinas e mapas das correntes superiores.
+￼ Atividades ilegais: Contrabando de cristais de carga para inventores clandestinos no mar de baixo.
+￼ Problemas sociais: Diminuição gradual da densidade da nuvem principal nas últimas duas décadas.
+￼ Conflitos internos: Disputa entre permanecer isolados ou abrir comércio formal com o mar abaixo para financiar reparos.
+￼ Ameaças externas: Tempestades anômalas que empurram navios piratas para a altura errada e cobiça por seus cristais.
+￼ História da região: Atestada desde a Era I como um possível ponto de observação dos antigos Sete Campanários de Ressonância.
+￼ Personagens relevantes: ⁠NPC-014⁠ (Clarice Ventura).
+￼ Segredos locais: Um pilar de pedra escondido sob a ilha central vibra em sincronia exata com ⁠GL-013⁠ (⁠MYS-001⁠).
+￼ Locais de interesse: Porto das Velas Brancas, Torre da Lente de Âmbar, Lago do Espelho Celeste e Depósito de Pólvora Externa.
+￼ Possíveis acontecimentos narrativos: Queda de um cabo de sustentação; leilão de uma bússola de dois ponteiros; avistamento de sombra gigantesca abaixo do mar de nuvens.
+LOC-010 — Bastilha de Escória (Novo Mundo · Tier S)
+￼ Nome: Bastilha de Escória
+￼ Localização: Fronteira de atrito no Novo Mundo entre dois territórios contestados (zona de transição para poder Yonkou).
+￼ Dimensões aproximadas: 28 km × 17 km, cercada por recifes de vidro vulcânico.
+￼ Clima: Instável e extremo — manhãs escaldantes alternando com chuvas de cinza morna.
+￼ Geografia: Fortaleza portuária erguida sobre restos de navios afundados e concreto vulcânico escuro.
+￼ Ecossistema: Urbano-bélico severo com águas turvas de ferro.
+￼ Fauna: Tubarões-de-ferrugem nos recifes e gaivotas agressivas de porto.
+￼ Flora: Quase ausente; pequenas hortas hidropônicas mantidas em terraços protegidos.
+￼ Recursos naturais: Sucata metálica de guerras passadas e vidro vulcânico cortante.
+￼ Recursos econômicos: Reparos de emergência para grandes frotas, comércio de informações de combate e resgate naval (⁠6.5x⁠).
+￼ População: ~42.000 habitantes (mercenários, ferreiros de guerra, desertores e corretores).
+￼ Civilização predominante: Mista (One Piece, Vigília/Heroica, Mutante, Shinobi).
+￼ Cultura: Lei do respeito prático — fama falsa não dura uma noite no cais.
+￼ Costumes: Duelos só são aceitos fora do perímetro das docas de reparo; quem quebra a regra perde acesso à água doce.
+￼ Arquitetura: Cascos de galeões fundidos em muralhas, guindastes pesados e lampiões de óleo verde.
+￼ Religião: Pragmática (cada tripulação mantém seus próprios amuletos).
+￼ Idiomas / particularidades linguísticas: Calão internacional de guerra e pirataria.
+￼ Estrutura política: Protetorado frágil mantido por um consórcio de capitães-mercadores e a Companhia do Albatroz Negro (⁠ORG-008⁠).
+￼ Governo: Zona armada de cessar-fogo comercial.
+￼ Autoridades: Marechal de Doca Vítor Andrade (ver ⁠VOL10⁠ / antagonista indireto).
+￼ Forças militares: 1.200 mercenários contratados e canhões de longo alcance nas muralhas.
+￼ Organizações presentes: ⁠ORG-008⁠, informantes da ⁠ORG-003⁠, olheiros da Marinha e batedores de Supernovas.
+￼ Comércio: Reparos caros, víveres a preço inflacionado (⁠6.5x⁠), armas pesadas e notícias frescas do Novo Mundo.
+￼ Atividades ilegais: Apostas de vida e morte em arenas fechadas, tráfico de mapas adulterados e leilões discretos.
+￼ Problemas sociais: Violência recorrente, escassez de remédios de qualidade e inflação brutal para quem não tem patrono.
+￼ Conflitos internos: Disputa entre facções que desejam se aliar a um Yonkou e aquelas que lucram mais mantendo a neutralidade armada.
+￼ Ameaças externas: Incursões de frotas da Pior Geração e ataques de teste de grandes potências.
+￼ História da região: Erguida em ⁠1470 CM⁠ sobre o cemitério de uma batalha naval gigantesca da Era das Bandeiras.
+￼ Personagens relevantes: ⁠ORG-008⁠ e visitantes de alto tier em trânsito.
+￼ Segredos locais: Um dos galeões fundidos na base da muralha contém um cofre de chumbo com registros originais sobre o verdadeiro custo de um assento Shichibukai (⁠MYS-006⁠).
+￼ Locais de interesse: Muralha dos Sete Cascos, Doca do Fio Vermelho, Taverna do Albatroz e Arena de Ferro Molhado.
+￼ Possíveis acontecimentos narrativos: Quebra temporária do cessar-fogo; oferta de contrato suicida; duelo entre dois rivais em evolução.
+LOC-011 — Oasis de Marfim (Deserto de Areia-Sal · West Blue · Tier C)
+￼ Nome: Oásis de Marfim (ilha desértica continental)
+￼ Localização: Limite oeste do West Blue, afastada 5 dias das rotas principais de ⁠LOC-002⁠.
+￼ Dimensões aproximadas: 48 km × 32 km, maior parte composta por dunas de areia esbranquiçada e crosta de sal.
+￼ Clima: Árido extremo (44°C de dia, 6°C à noite).
+￼ Geografia: Um único lago profundo alimentado por lençol freático cercado por muralhas de adobe polido.
+￼ Ecossistema: Oásis insular cercado por deserto costeiro.
+￼ Fauna: Camelídeos anões, serpentes de areia e falcões claros.
+￼ Flora: Tamareiras gigantes, cactos-cisterna e plantas medicinais de raiz profunda.
+￼ Recursos naturais: Água mineral, vidro natural de areia fina, tâmaras e sal cristalino.
+￼ Recursos econômicos: Ponto único de abastecimento hídrico na travessia oeste; produção de vidro óptico.
+￼ População: ~19.000 habitantes.
+￼ Civilização predominante: One Piece (Clássica) com influência de Alquimia/Espada.
+￼ Cultura: Código sagrado da água — roubar água de cisterna é punido mais severamente do que roubar ouro.
+￼ Costumes: Visitantes são recebidos com meio copo de água salobra e meio copo de água doce antes de qualquer negociação.
+￼ Arquitetura: Torres de adobe com túneis subterrâneos de resfriamento e pátios internos sombreados.
+￼ Religião: Culto da Maré Única (adaptado à água subterrânea).
+￼ Idiomas / particularidades linguísticas: Comum com expressões ligadas a poços, sede e miragens.
+￼ Estrutura política: Guardiões do Poço Central (dinastia cívica eleita).
+￼ Governo: Independente com tratados de comércio com ⁠LOC-002⁠ (⁠1.35x⁠).
+￼ Autoridades: Conselho das Águas Claras.
+￼ Forças militares: 160 cavaleiros/sentinelas leves e arqueiros nas muralhas de adobe.
+￼ Organizações presentes: ⁠ORG-001⁠ (filial de câmbio) e caravanas de vidro óptico.
+￼ Comércio: Água, vidro fino, frutas secas, tecidos leves e lentes de navegação.
+￼ Atividades ilegais: Desvio clandestino de água por túneis antigos e venda de mapas falsos para o deserto.
+￼ Problemas sociais: Queda lenta do nível do lençol freático nos últimos 10 anos.
+￼ Conflitos internos: Os produtores de vidro querem cavar poços mais fundos; os guardiões temem salinizar o oásis inteiro.
+￼ Ameaças externas: Tempestades de areia que soterram o porto e piratas que exigem tributo em água.
+￼ História da região: Construída sobre ruínas da República de Talassa-Vidro (⁠411 CM⁠), cuja técnica de lentes ainda sobrevive parcialmente ali.
+￼ Personagens relevantes: Mercadores de vidro em trânsito com ⁠LOC-002⁠.
+￼ Segredos locais: Uma galeria subterrânea sob o poço principal guarda restos da maré negra vitrificada de ⁠411 CM⁠ (⁠MYS-003⁠).
+￼ Locais de interesse: Cisterna das Sete Arcadas, Fornos de Vidro Branco, Mercado do Entardecer e Ruínas da Lente Partida.
+￼ Possíveis acontecimentos narrativos: Crise hídrica súbita; expedição às ruínas vitrificadas; mediação entre mercadores e guardiões.
+LOC-012 — Baía dos Cascos Mortos (East Blue / Fronteira Calm Belt · Tier D–C)
+￼ Nome: Baía dos Cascos Mortos
+￼ Localização: Limite sul do East Blue, próximo às águas paradas e nevoeiro baixo.
+￼ Dimensões aproximadas: Lagoa costeira em ferradura com 7 km de extensão e cemitério de navios encalhados.
+￼ Clima: Úmido parado, calor abafado e raras rajadas de vento.
+￼ Geografia: Areia escura, mangues baixos e mais de 60 cascos de madeira apodrecendo parcialmente submersos.
+￼ Ecossistema: Manguezal denso com águas rasas.
+￼ Fauna: Crocodilos de água salobra, garças cinzentas e mosquitos transmissores de febre leve.
+￼ Flora: Mangue vermelho e musgo pendurado em mastros inclinados.
+￼ Recursos naturais: Madeira reaproveitada, cordas salvas, ferros antigos e ervas antipiréticas.
+￼ Recursos econômicos: Desmanche naval, venda de peças usadas e abrigo temporário para barcos avariados.
+￼ População: ~950 moradores permanentes (sucateiros, carpinteiros pobres e desertores).
+￼ Civilização predominante: One Piece (Clássica).
+￼ Cultura: Sobrevivência pragmática e desconfiança de fardas brilhantes.
+￼ Costumes: Quem salva uma peça de ferro de um casco velho marca seu símbolo com giz vermelho; ninguém mexe na marca alheia.
+￼ Arquitetura: Palafitas tortas feitas com tábuas de navios naufragados e velas velhas como telhado.
+￼ Religião: Crenças populares de mar.
+￼ Idiomas / particularidades linguísticas: Comum arrastado com apelidos para cada naufrágio.
+￼ Estrutura política: Informal (respeito aos carpinteiros mais antigos).
+￼ Governo: Sem governo formal; raramente patrulhada pela Marinha (⁠1.0x⁠).
+￼ Autoridades: Mestre Sucateiro Geraldo Pimentel.
+￼ Forças militares: Nenhuma regular (apenas armadilhas rústicas de corda nos canais).
+￼ Organizações presentes: Contrabandistas eventuais da ⁠ORG-003⁠.
+￼ Comércio: Pregos, tábuas, polias usadas, lanternas e botes de remendo.
+￼ Atividades ilegais: Receptação de peças roubadas e esconderijo breve para fugitivos do East Blue.
+￼ Problemas sociais: Febres sazonais, isolamento e falta de suprimentos básicos.
+￼ Conflitos internos: Disputa entre moradores que querem cooperar com a Marinha para ganhar um posto de saúde e aqueles que temem perder a liberdade.
+￼ Ameaças externas: Tempestades de maré alta que rearranjam os cascos e afundam palafitas.
+￼ História da região: Começou como cemitério de navios após a ⁠Era das Bandeiras⁠; nunca teve batalha gloriosa, apenas restos do mar.
+￼ Personagens relevantes: Sucateiros e contrabandistas locais; conexão indireta com ⁠NPC-001⁠.
+￼ Segredos locais: Um pequeno bote lacrado no fundo do mangue contém o esboço inicial de um dispositivo de energia arcana descartado há 20 anos (antecedente conceitual da Manopla Arcana 1/1, ⁠MYS-008⁠).
+￼ Locais de interesse: Casco do Almirante Torto, Canal de Lama Negra, Oficina das Polias e Docas de Giz Vermelho.
+￼ Possíveis acontecimentos narrativos: Busca por peças urgentes para reparo; emboscada em canal estreito; descoberta de um diário de bordo esquecido.
+Tabela de Rotas, Distâncias e Riscos Interligados
+Origem
+Destino
+Tempo Médio (velas boas)
+Dificuldade
+Carga / Interesse Principal
+LOC-001 (Sal-Frio)
+LOC-012 (Cascos Mortos)
+3 dias
+Baixa (East Blue)
+Peças navais usadas e sal
+LOC-001 (Sal-Frio)
+LOC-002 (Porto de Cobre)
+9 dias (com passagem)
+Média
+Conservas de peixe ↔ câmbio B$
+LOC-002 (Porto de Cobre)
+LOC-011 (Oásis de Marfim)
+5 dias
+Média (seca/pirataria)
+Lentes ópticas e água
+LOC-002 (Porto de Cobre)
+LOC-003 (Névoa-Tinta)
+12 dias
+Média-Alta (frio/neblina)
+Tintas de selo e pergaminhos
+LOC-004 (Forja Salgada)
+LOC-005 (Três Bibliotecas)
+11 dias (entrada GL)
+Alta (correntes GL)
+Aço/blindagem ↔ mapas
+LOC-005 (Três Bibliotecas)
+LOC-006 (Cinza-Branca)
+6 dias
+Alta (anomalia)
+Pesquisas ↔ amuletos de contenção
+LOC-006 (Cinza-Branca)
+LOC-007 (GL-013)
+4 dias (restrito)
+Extrema (quarentena)
+Suprimentos selados
+LOC-005 (Três Bibliotecas)
+LOC-009 (Nuvem-de-Âmbar)
+Vertical (corrente rara)
+Extrema (altitude)
+Instrumentos celestes
+LOC-005 (Três Bibliotecas)
+LOC-010 (Bastilha de Escória)
+16 dias (travessia NM)
+Extrema (Novo Mundo)
+Reparos, notícias e risco Yonkou
+
+================================================================================
+VOL04_PERSONAGENS_E_NPCS.md
+VOLUME 04 — PERSONAGENS E NPCs INDEPENDENTES (⁠NPC-001⁠ a ⁠NPC-014⁠ · ⁠CHAR-001⁠ a ⁠CHAR-002⁠)
+Todos os personagens abaixo são originais e coexistem sem substituir ou alterar ⁠CANON_CORE_CHARACTERS⁠ (⁠CH-0001⁠ Sasuke, ⁠CH-0002⁠ Satoru Gojo, ⁠CH-0003⁠ Yami, ⁠CH-0004⁠ Logan, ⁠CH-0005⁠ Naruto). Nenhum deles trata os protagonistas como centro do universo: cada um persegue objetivos próprios, pode viajar, falhar, mudar de lado ou morrer fora de tela.
+NPC-001 — Dário Mendonça (Comerciante de Sal e Conservas)
+1. Nome completo: Dário Afonso Mendonça | 2. Idade: 48 anos
+2. Aparência: Baixo, ombros largos, barba grisalha aparada, cicatriz fina na palma esquerda de cabo de âncora.
+3. Vestimentas: Casaco de lã grossa cor de chumbo, avental de couro salgado e boina de marinheiro gasta.
+4. Características marcantes: Sempre bate duas vezes com o polegar na balança antes de pesar qualquer mercadoria.
+5. Personalidade: Desconfiado no primeiro minuto, justo no segundo, teimoso quando sente que estão tentando passá-lo para trás.
+6. Temperamento: Calmo e irônico, raramente eleva a voz.
+7. Valores: Palavra dada, pontualidade e respeito ao trabalho braçal.
+8. Crenças: Culto da Maré Única.
+9. Medos: Ficar preso em terra sem barco ou perder a licença portuária por causa de dívidas alheias.
+10. Ambições: Comprar uma segunda escuna de carga para aposentar o joelho ruim em terra.
+11. Objetivos imediatos: Cobrar uma fatura atrasada de ⁠140.000 B$⁠ de um atravessador em ⁠LOC-002⁠.
+12. Objetivos de longo prazo: Consolidar uma rota própria de conservas entre ⁠LOC-001⁠ e ⁠LOC-012⁠.
+13. História pessoal: Começou carregando caixas aos 14 anos; sobreviveu a dois naufrágios menores no East Blue.
+14. Passado familiar: Esposa falecida há 7 anos por febre; filha única estuda contabilidade em ⁠LOC-002⁠.
+15. Relações: Amigo cético de ⁠NPC-004⁠ (Tenente Marisa); mantém negócios cautelosos com ⁠NPC-006⁠ (Kiko).
+16. Alianças: Cooperativa de Salineiros de ⁠LOC-001⁠.
+17. Rivalidades: Um mercador de peixe congelado que usa pesos adulterados.
+18. Segredos: Já transportou duas caixas sem rótulo para a ⁠ORG-003⁠ sem abrir, mas suspeita que eram mapas roubados.
+19. Contradições internas: Detesta piratas, mas às vezes vende sal para navios suspeitos porque precisa pagar a faculdade da filha.
+20. Competências: Avaliação de carga, leitura de clima costeiro, negociação e carpintaria básica de casco.
+21. Fraquezas: Joelho esquerdo lesionado e recusa obstinada em usar crédito bancário abusivo.
+22. Combate: Apenas autodefesa com porrete de madeira pesada (Tier E).
+23. Equipamentos: Balança de latão, livro-caixa impermeável e canivete de corda.
+24. Poderes: Nenhum.
+25. Reputação: Excelente entre pescadores do East Blue; irrelevante fora dele.
+26. Recursos: 1 escuna velha, depósito pequeno em ⁠LOC-001⁠ e ⁠420.000 B$⁠ em caixa.
+27. Influência: Local moderada (consegue adiar ou acelerar um despacho de carga em ⁠LOC-001⁠).
+28. Situação atual: Preparando carregamento em ⁠LOC-001⁠ para seguir rumo a ⁠LOC-002⁠.
+29. Possíveis desenvolvimentos: Pode virar fonte confiável de notícias comerciais, pedir escolta contra piratas menores ou ser intimado pela Marinha sobre as caixas sem rótulo.
+NPC-002 — Verena Lacerda (Alta Tesoureira de Porto de Cobre)
+1. Nome completo: Verena Beatriz Lacerda | 2. Idade: 41 anos
+2. Aparência: Alta, pele morena clara, olhar atento, cabelos castanhos presos com dois grampos de cobre.
+3. Vestimentas: Terno longo azul-petróleo com botões de cobre oxidado e luvas finas de seda cinza.
+4. Características marcantes: Corrige mentalmente qualquer soma falada em voz alta antes mesmo de pegar o ábaco.
+5. Personalidade: Analítica, polida, impiedosa contra ineficiência e silenciosamente protetora da estabilidade civil.
+6. Temperamento: Frio e controlado mesmo sob ameaça direta.
+7. Valores: Equilíbrio fiscal, previsibilidade jurídica e soberania de ⁠LOC-002⁠.
+8. Crenças: Secularista pragmática.
+9. Medos: Um colapso bancário que entregue ⁠LOC-002⁠ a tropas diretas do Governo Mundial ou a um Yonkou.
+10. Ambições: Reformar o Tratado da Balança de Prata para reduzir juros predatórios sobre estivadores.
+11. Objetivos imediatos: Descobrir quem vazou cópias parciais do livro-caixa secreto do porto (⁠MYS-005⁠).
+12. Objetivos de longo prazo: Garantir que a próxima geração de bancos oceânicos seja auditável por todas as culturas.
+13. História pessoal: Filha de um escrivão naval pobre; subiu na ⁠ORG-001⁠ desmontando fraudes de câmbio.
+14. Passado familiar: Um irmão desapareceu em ⁠1511 CM⁠ durante o Incidente do Cais de Vidro.
+15. Relações: Desconfia de ⁠NPC-006⁠ (leiloeiro); respeita a disciplina de ⁠NPC-007⁠ (Beatriz Alencar).
+16. Alianças: Conselho da Balança de Prata (⁠ORG-001⁠).
+17. Rivalidades: Banqueteiros/financiadores que lucram segurando cargas de piratas.
+18. Segredos: Guarda em cofre privado o livro-caixa provando desvio naval (⁠MYS-005⁠).
+19. Contradições internas: Defende a lei acima de tudo, mas já ocultou um crime financeiro menor para evitar pânico no mercado.
+20. Competências: Auditoria forense, diplomacia, criptografia numérica e gestão de crises.
+21. Fraquezas: Excesso de confiança na lógica — subestima decisões impulsivas ou movidas por fanatismo.
+22. Combate: Não combatente (protegida por guarda portuária e pistoleiros contratados).
+23. Equipamentos: Sinete oficial de cobre, relógio de bolso preciso e pistola compacta de tiro único.
+24. Poderes: Nenhum.
+25. Reputação: Temida e respeitada no West Blue e entre mercadores da Grand Line.
+26. Recursos: Acesso a cofres institucionais, rede de mensageiros rápidos e propriedade no anel alto de ⁠LOC-002⁠.
+27. Influência: Alta no plano financeiro regional (pode congelar crédito de qualquer frota).
+28. Situação atual: Sob pressão discreta de auditores do Governo Mundial.
+29. Possíveis desenvolvimentos: Pode contratar discretamente investigadores externos, sobreviver a um atentado político ou fugir com o livro-caixa se ⁠LOC-002⁠ cair.
+NPC-003 — Anciã Kaori Takeda (Representante Shinobi de Névoa-Tinta)
+1. Nome completo: Kaori Takeda | 2. Idade: 63 anos
+2. Aparência: Magra, postura reta, cabelos brancos presos por agulha de ardósia, olhos escuros calmos.
+3. Vestimentas: Haori cinza-escuro impermeabilizado com resina de pinheiro e sandálias de corda tratada.
+4. Características marcantes: Nunca entra em sala sem deixar a porta entreaberta por exatamente um palmo.
+5. Personalidade: Austera, paciente, profundamente observadora e avessa a promessas vazias.
+6. Temperamento: Sereno, quase imóvel — transmite pressão apenas pelo silêncio.
+7. Valores: Preservação da memória dos clãs e equilíbrio entre tradição e sobrevivência.
+8. Crenças: Caminho da Lâmina Muda.
+9. Medos: Ver os jovens de ⁠LOC-003⁠ abandonarem as ilhas e os arquivos de selo se perderem para sempre.
+10. Ambições: Unificar o acesso aos canais de ⁠LOC-003⁠ sem desencadear guerra entre os 7 clãs.
+11. Objetivos imediatos: Impedir que o clã mais impetuoso abra à força a gruta da Dinastia Koryo.
+12. Objetivos de longo prazo: Treinar um sucessor capaz de negociar com a Grand Line sem vender os segredos de selamento.
+13. História pessoal: Sobreviveu a três escaramuças costeiras durante a juventude; perdeu o marido em uma missão de escolta naval.
+14. Passado familiar: Descendente de escribas sobreviventes de ⁠1439 CM⁠.
+15. Relações: Mentora distante de ⁠NPC-008⁠ (ferreiro Renji); troca cartas codificadas com ⁠NPC-007⁠.
+16. Alianças: Assembleia dos Sete Clãs e contato limitado com ⁠ORG-002⁠.
+17. Rivalidades: Líder da facção jovem expansionista em ⁠LOC-003⁠.
+18. Segredos: Conhece a localização exata da câmara seca onde restam cópias da biblioteca queimada em ⁠1439 CM⁠ (⁠MYS-004⁠).
+19. Contradições internas: Pregava isolamento total, mas sabe que sem comércio externo a ilha morre em duas gerações.
+20. Competências: Selamento avançado, leitura de mentira por respiração, tática de neblina e diplomacia fria.
+21. Fraquezas: Pulmões fragilizados pelo ar gelado de décadas e lealdade excessiva aos protocolos antigos.
+22. Combate: Shinobi veterana de contenção/restrição (Tier B+; perigosa em ambiente fechado/neblina).
+23. Equipamentos: Agulhas de ardósia seladas, pergaminhos impermeáveis e sino de alerta silencioso.
+24. Poderes: ⁠SYS-003⁠ (Chakra/Selos — nível especialista em Fuinjutsu defensivo).
+25. Reputação: Lenda discreta no North Blue; desconhecida no East Blue.
+26. Recursos: Acesso a cofres de pergaminho e fidelidade de ~40 patrulheiros.
+27. Influência: Alta dentro do North Blue clânico.
+28. Situação atual: Tentando conter vazamentos internos sobre a câmara submersa.
+29. Possíveis desenvolvimentos: Pode entregar uma cópia parcial do arquivo de ⁠1439 CM⁠ sob juramento, ou cair em traição interna caso os jovens rompam o acordo.
+NPC-004 — Tenente Marisa Corrêa (Oficial da Marinha em Sal-Frio)
+1. Nome completo: Marisa Helena Corrêa | 2. Idade: 29 anos
+2. Aparência: Altura média, pele parda, cabelos curtos presos sob quepe naval, pequeno corte cicatrizado no queixo.
+3. Vestimentas: Uniforme padrão da Marinha do East Blue, bem cuidado apesar da maresia.
+4. Características marcantes: Lê o diário de inspeção em voz baixa enquanto caminha pelo píer.
+5. Personalidade: Conscienciosa, cansada de burocracia, corajosa e dividida entre o dever e a realidade local.
+6. Temperamento: Objetivo e firme, mas acolhedor com civis comuns.
+7. Valores: Proteção de civis inocentes acima de glória ou promoção fácil.
+8. Crenças: Justiça protetiva moderada.
+9. Medos: Descobrir que suas ordens vêm de superiores corrompidos e não ter força para desobedecer.
+10. Ambições: Conseguir verba para um posto médico real em ⁠LOC-001⁠.
+11. Objetivos imediatos: Identificar quem está desembarcando caixas sem manifesto na maré baixa.
+12. Objetivos de longo prazo: Chegar a Capitã sem perder a integridade moral.
+13. História pessoal: Ingressou na Marinha para sustentar os pais pescadores após uma tempestade destruir o barco da família.
+14. Passado familiar: Família simples de vila costeira próxima ao East Blue central.
+15. Relações: Respeito mútuo com ⁠NPC-001⁠ (Dário); correspondência fria com o comando regional.
+16. Alianças: Marinha (guarnição de ⁠LOC-001⁠).
+17. Rivalidades: Um inspetor superior que só aparece para cobrar taxas extras.
+18. Segredos: Já ignorou propositalmente um carregamento ilegal de remédios porque sabia que eram para uma criança doente.
+19. Contradições internas: Acredita na lei escrita, mas já percebeu que ela falha no cais real.
+20. Competências: Tiro de mosquete, comando de patrulha, investigação básica e disciplina náutica.
+21. Fraquezas: Pouca experiência contra usuários de poderes raros (Akuma no Mi, chakra, etc.).
+22. Combate: Soldado disciplinada (Tier D).
+23. Equipamentos: Mosquete naval, sabre regulamentar, apito de comando e caderno de patrulha.
+24. Poderes: Nenhum.
+25. Reputação: Estimada pela população de ⁠LOC-001⁠; ignorada pelo QG.
+26. Recursos: 18 marinheiros sob seu comando e 1 chalupa pequena.
+27. Influência: Local moderada em ⁠LOC-001⁠.
+28. Situação atual: Em alerta após boatos de contrabando ligado à ⁠ORG-003⁠.
+29. Possíveis desenvolvimentos: Pode evoluir para aliada recorrente da justiça, pedir transferência ou romper silenciosamente com o comando corrupto.
+NPC-005 — Mestre-Diretor Heitor Viana (Líder da Forja Livre)
+1. Nome completo: Heitor Augusto Viana | 2. Idade: 52 anos
+2. Aparência: Alto, antebraços grossos marcados por queimaduras antigas, óculos de proteção presos na testa.
+3. Vestimentas: Camisa de algodão pesado sem mangas sob avental de couro com rebites de bronze.
+4. Características marcantes: Testa a têmpera de qualquer lâmina ou chapa batendo uma moeda de cobre contra ela.
+5. Personalidade: Direto, barulhento quando irritado, profundamente orgulhoso dos operários e alérgico a bajulação.
+6. Temperamento: Colérico em discussões políticas, paciente em questões de engenharia.
+7. Valores: Autonomia operária, qualidade de forja e solidariedade de classe.
+8. Crenças: Secularismo prático.
+9. Medos: Ver ⁠LOC-004⁠ voltar às mãos de um duque ou ser anexada à força pela Marinha.
+10. Ambições: Transformar a liga metálica rara da cratera (⁠ITEM-007⁠) em blindagem pública acessível a navios mercantes.
+11. Objetivos imediatos: Garantir um carregamento de grãos frescos antes que a greve do píer paralise os fornos.
+12. Objetivos de longo prazo: Consolidar aliança comercial permanente entre ⁠LOC-004⁠ e ⁠LOC-002⁠.
+13. História pessoal: Foi um dos líderes da Revolta do Ferro Salgado em ⁠1498 CM⁠, perdendo o irmão mais novo no confronto.
+14. Passado familiar: Três gerações de ferreiros sem título.
+15. Relações: Amigo leal de ⁠NPC-011⁠ (Dra. Sílvia); desconfiança pragmática em relação a ⁠NPC-002⁠.
+16. Alianças: Guilda da Forja Livre (⁠ORG-005⁠).
+17. Rivalidades: Facção radical interna que quer doar armas para guerras externas.
+18. Segredos: Esconde uma amostra bruta do metal anômalo da cratera em sua oficina pessoal.
+19. Contradições internas: Odeia senhores de guerra, mas vende canhões para qualquer comprador que pague em grãos ou ⁠B$⁠ limpo.
+20. Competências: Metalurgia pesada, logística industrial, estratégia defensiva de cerco e liderança sindical.
+21. Fraquezas: Problemas respiratórios crônicos agravados pela fuligem e dificuldade em delegar decisões.
+22. Combate: Força física bruta de ferreiro veterano com marreta de cabo curto (Tier C).
+23. Equipamentos: Marreta de forja, óculos de bronze e apito de turno da cratera.
+24. Poderes: Nenhum.
+25. Reputação: Grande respeitabilidade no South Blue; visto como obstáculo por setores do Governo Mundial.
+26. Recursos: Controle indireto dos maiores alto-fornos do South Blue e 900 milicianos.
+27. Influência: Alta no mercado mundial de aço naval e pólvora.
+28. Situação atual: Negociando preço de blindagens sob ameaça de bloqueio naval.
+29. Possíveis desenvolvimentos: Pode se tornar patrono industrial de quem resolver a crise de grãos ou enfrentar um golpe interno dentro da própria guilda.
+NPC-006 — Kiko Ferraz (Leiloeiro Clandestino do Anel Zero)
+1. Nome completo: Francisco "Kiko" Ferraz | 2. Idade: 36 anos
+2. Aparência: Magro, sorriso fácil, cabelos oleosos penteados para trás, um brinco de ouro pequeno na orelha direita.
+3. Vestimentas: Colete de veludo bordô gasto, camisa branca solta e anéis falsos misturados com um verdadeiro.
+4. Características marcantes: Fala baixo demais em ambientes ruidosos para obrigar o interlocutor a se inclinar.
+5. Personalidade: Charmoso, oportunista, covarde diante de violência real e brilhante em ler desespero alheio.
+6. Temperamento: Nervoso sob silêncio longo; sempre tenta preencher o ar com piadas secas.
+7. Valores: Lucro líquido e continuar vivo amanhã.
+8. Crenças: Nenhuma fixa; superstitiona moedas dobradas.
+9. Medos: Ser pego tanto pela Marinha quanto pelos donos verdadeiros das falsificações que repassa.
+10. Ambições: Juntar ⁠30.000.000 B$⁠, mudar de rosto/nome e abrir uma pousada legal no East Blue.
+11. Objetivos imediatos: Desovar um lote suspeito de "frutas raras" (falsificações alquímicas) antes que descubram.
+12. Objetivos de longo prazo: Sair da órbita do ⁠Anel Zero⁠ vivo.
+13. História pessoal: Ex-escrivão expulso de banco por adulterar recibos; sobreviveu vendendo boatos confiáveis.
+14. Passado familiar: Nunca conheceu o pai; mãe costureira no cais alagadiço de ⁠LOC-002⁠.
+15. Relações: Deve favores à ⁠ORG-003⁠; tenta evitar cruzar com ⁠NPC-002⁠.
+16. Alianças: Rede informal de atravessadores e informantes portuários.
+17. Rivalidades: Caçadores de fraude e um leiloeiro rival do West Blue.
+18. Segredos: Sobreviveu ao Incidente do Cais de Vidro (⁠1511 CM⁠) porque saiu 10 minutos antes após receber um bilhete anônimo (⁠MYS-007⁠).
+19. Contradições internas: Trai informações com facilidade, mas ainda envia metade do lucro para a mãe doente em segredo.
+20. Competências: Falsificação de lacres, avaliação rápida de raridades, fuga urbana e leitura emocional.
+21. Fraquezas: Pânico sob ameaça física direta e vício em apostas de dados.
+22. Combate: Nenhum (corre e joga pó de cal nos olhos).
+23. Equipamentos: Lupa de bolso, três passaportes falsos e pequeno vidro de fumaça irritante.
+24. Poderes: Nenhum.
+25. Reputação: Conhecido como "fonte útil mas venenosa" no submundo do West Blue.
+26. Recursos: ⁠1.800.000 B$⁠ escondidos em três cofres alugados e rede de garotos de recado.
+27. Influência: Submundo local de ⁠LOC-002⁠.
+28. Situação atual: Tentando descobrir quem mandou o bilhete que salvou sua vida em ⁠1511 CM⁠.
+29. Possíveis desenvolvimentos: Pode ser peça-chave de um escândalo no ⁠Anel Zero⁠, informante arrependido ou vítima de queima de arquivo.
+NPC-007 — Reitora Beatriz Alencar (Diretório das Três Cátedras)
+1. Nome completo: Beatriz Solange Alencar | 2. Idade: 45 anos
+2. Aparência: Elegante, pele oliva, óculos de aro fino dourado, postura impecável de professora veterana.
+3. Vestimentas: Toga prática azul-noite com bolsos internos para pergaminhos e cinto de couro com grimório discreto.
+4. Características marcantes: Bate levemente com a ponta da pena no livro sempre que detecta uma falácia lógica.
+5. Personalidade: Curiosa, rigorosa, generosa com mentes sinceras e cortante com censores.
+6. Temperamento: Equilibrado, com paixão contida quando o assunto é história antiga.
+7. Valores: Filosofia do Grimório Aberto — acesso livre ao conhecimento com responsabilidade ética.
+8. Crenças: Culto laico à memória escrita.
+9. Medos: Repetição da Noite da Tinta Queimada na ⁠LOC-005⁠.
+10. Ambições: Catalogar completamente os registros anteriores a ⁠0 CM⁠ antes de morrer.
+11. Objetivos imediatos: Proteger a quarta biblioteca submersa de agentes infiltrados.
+12. Objetivos de longo prazo: Criar uma cópia distribuída em 3 continentes para tornar a censura impossível.
+13. História pessoal: Começou como aprendiz limpando poeira no nível 1 de ⁠LOC-005⁠; descobriu uma rota esquecida para ⁠LOC-009⁠.
+14. Passado familiar: Família de encadernadores tradicionais.
+15. Relações: Correspondência cifrada com ⁠NPC-003⁠ (Kaori) e respeito distante por ⁠NPC-002⁠ (Verena).
+16. Alianças: ⁠ORG-002⁠ (Guilda da Pena Cinza).
+17. Rivalidades: Censores secretos do Governo Mundial e traficantes de páginas arrancadas.
+18. Segredos: Possui um fragmento traduzido do mapa de duas Ilhas Secretas da Era I (⁠MYS-002⁠).
+19. Contradições internas: Defende transparência total, mas mantém a quarta biblioteca escondida até dos próprios alunos.
+20. Competências: Magia de contenção/luz, paleografia, línguas antigas e administração acadêmica.
+21. Fraquezas: Hesitação em usar força letal mesmo contra espiões perigosos.
+22. Combate: Magia defensiva e selos de papel (Tier B).
+23. Equipamentos: Grimório de Três Folhas (arquivo e contenção), lente de aumento e chave hidráulica de nível.
+24. Poderes: ⁠SYS-005⁠ (Grimório/Magia — especialidade em preservação, luz e barreiras leves).
+25. Reputação: Uma das maiores eruditas vivas da Grand Line.
+26. Recursos: Acesso aos arquivos de ⁠LOC-005⁠ e respeito de centenas de ex-alunos espalhados pelos mares.
+27. Influência: Alta no meio acadêmico, diplomático e cartográfico.
+28. Situação atual: Investigando a queda suspeita de um elevador hidráulico no mês passado.
+29. Possíveis desenvolvimentos: Pode se tornar fonte essencial sobre ⁠GL-013⁠ e as Ilhas Secretas, ou precisar ser resgatada de uma operação encoberta.
+NPC-008 — Renji Sato (Ferreiro de Lâminas Frias)
+1. Nome completo: Renji Sato | 2. Idade: 34 anos
+2. Aparência: Alto e seco, cabelo preto desgrenhado, uma queimadura fina no pescoço e mãos cheias de calos.
+3. Vestimentas: Casaco curto sem mangas sobre malha térmica escura.
+4. Características marcantes: Passa a ponta do dedo perto da lâmina sem tocá-la para ouvir a vibração do aço.
+5. Personalidade: Lacônico, exigente, leal a poucos e profundamente incomodado com o desperdício de bom metal.
+6. Temperamento: Calado e focado.
+7. Valores: Perfeição técnica e utilidade real acima de enfeites.
+8. Crenças: Caminho da Lâmina Muda.
+9. Medos: Forjar uma arma excepcional que acabe usada para massacre de inocentes.
+10. Ambições: Descobrir como combinar aço frio de ⁠LOC-003⁠ com a liga da cratera de ⁠LOC-004⁠.
+11. Objetivos imediatos: Recusar um pedido lucrativo mas suspeito de um mercenário do Novo Mundo.
+12. Objetivos de longo prazo: Criar uma única lâmina capaz de suportar condução de chakra sem fissurar.
+13. História pessoal: Aprendeu forja aos 15 anos; quase perdeu a mão esquerda em um acidente de têmpera.
+14. Passado familiar: Filho de uma artesã de tintas e de um barqueiro morto na neblina.
+15. Relações: Respeita ⁠NPC-003⁠ (Kaori); troca cartas técnicas com engenheiros de ⁠LOC-004⁠.
+16. Alianças: Independente dentro da comunidade de ⁠LOC-003⁠.
+17. Rivalidades: Colecionadores que tratam espadas como joias de parede.
+18. Segredos: Guarda o molde de uma lâmina quebrada antiga que parece anular parcialmente energia residual (⁠ITEM-004⁠).
+19. Contradições internas: Rejeita a violência, mas sua arte só existe para aprimorar instrumentos de corte.
+20. Competências: Metalurgia fina, avaliação de espadas raras, manejo básico de katana e química de têmpera.
+21. Fraquezas: Pouco tato social e teimosia em vender apenas para quem julga digno.
+22. Combate: Esgrimista técnico de defesa (Tier C+).
+23. Equipamentos: Martelo de balanceamento, pedras de amolar raras e katana simples de aço frio.
+24. Poderes: ⁠SYS-003⁠ (fluxo mínimo de chakra usado apenas para testar tensão do aço).
+25. Reputação: Cultuada entre espadachins do North Blue.
+26. Recursos: Oficina pequena na encosta de ⁠LOC-003⁠ e reservas limitadas de aço fino.
+27. Influência: Técnica (nichada).
+28. Situação atual: Pesquisando ligas com resistência a choque energético.
+29. Possíveis desenvolvimentos: Pode forjar ou reparar armas únicas sob condições narrativas exigentes.
+NPC-009 — Abade Haruki Nishi (Líder de Cinza-Branca)
+1. Nome completo: Haruki Nishi | 2. Idade: 58 anos
+2. Aparência: Calvo, rosto marcado por rugas de cansaço, colar de contas de barro escuro no pescoço.
+3. Vestimentas: Túnica cinza de linho pesado sem adornos.
+4. Características marcantes: Antes de responder perguntas difíceis, conta três segundos em silêncio absoluto.
+5. Personalidade: Compassivo, severo consigo mesmo e realisticamente pessimista sobre ambição humana.
+6. Temperamento: Pacífico e firme.
+7. Valores: Contenção emocional, proteção dos frágeis e vigilância silenciosa.
+8. Crenças: Doutrina da Cinza Medida.
+9. Medos: Que os sinos de ⁠LOC-006⁠ e ⁠GL-013⁠ parem de sincronizar, sinalizando ruptura fora do portal principal.
+10. Ambições: Formar novos monges que não enlouqueçam com o peso da vigilância.
+11. Objetivos imediatos: Conter o aumento de maldições aquáticas ao redor da lagoa de ⁠LOC-006⁠.
+12. Objetivos de longo prazo: Descobrir se há como estabilizar o Campanário submerso sem destruí-lo.
+13. História pessoal: Treinou como exorcista na juventude; viu um colega perder a sanidade ao tentar destruir uma fenda secundária.
+14. Passado familiar: Órfão criado no santuário de ⁠LOC-006⁠.
+15. Relações: Alinhado com ⁠NPC-012⁠ (Íris Monteiro) em ⁠GL-013⁠.
+16. Alianças: Monges da Maré Cinza (⁠ORG-007⁠).
+17. Rivalidades: Traficantes que roubam cinza filtrante da lagoa.
+18. Segredos: Sabe que a lagoa esconde um alicerce da Era I ligado diretamente à ⁠GL-013⁠ (⁠MYS-001⁠).
+19. Contradições internas: Prega paz mental, mas esconde o pânico crescente desde O Silêncio das Três Luas (⁠1519 CM⁠).
+20. Competências: Barreiras Jujutsu defensivas, acalmamento emocional, cura paliativa e história de selos.
+21. Fraquezas: Saúde debilitada e recusa absoluta em usar energia amaldiçoada para ataque letal contra humanos.
+22. Combate: Especialista em contenção e véus (Tier A defensivo; B ofensivo).
+23. Equipamentos: Sino de cinza baixa e incenso mineral de contenção.
+24. Poderes: ⁠SYS-004⁠ (Energia Amaldiçoada — barreiras e supressão de área).
+25. Reputação: Venerado nas ilhas de feitiçaria da Grand Line.
+26. Recursos: Mosteiro de ⁠LOC-006⁠ e 90 sentinelas monges.
+27. Influência: Espiritual e tática na zona central da Grand Line.
+28. Situação atual: Reforçando rituais noturnos após vibrações anômalas recentes.
+29. Possíveis desenvolvimentos: Pode orientar personagens sobre como resistir a maldições ou sacrificar o próprio selo para conter uma brecha.
+NPC-010 — Tomás Nogueira (Cartógrafo Renegado)
+1. Nome completo: Tomás Eduardo Nogueira | 2. Idade: 39 anos
+2. Aparência: Olheiras profundas, dedos manchados de nanquim azul, jaqueta remendada cheia de tubos de couro.
+3. Vestimentas: Colete de explorador com bolsos para bússolas e botas impermeáveis gastas.
+4. Características marcantes: Desenha correntes marítimas com o dedo no ar enquanto pensa.
+5. Personalidade: Brilhante, irônico, um pouco paranoico e ferozmente apaixonado por mapas verdadeiros.
+6. Temperamento: Agitado quando contrariado sobre geografia.
+7. Valores: Precisão cartográfica acima de qualquer interesse estatal.
+8. Crenças: Ceticismo empírico.
+9. Medos: Ser silenciado como seu antigo mentor após comparar mapas pré-⁠1439 CM⁠.
+10. Ambições: Mapear a rota segura completa entre as 3 Ilhas Secretas conhecidas por boatos.
+11. Objetivos imediatos: Conseguir tinta mineral de ⁠LOC-003⁠ e financiamento para uma travessia curta.
+12. Objetivos de longo prazo: Publicar um Atlas Verdadeiro livre de censura.
+13. História pessoal: Foi expulso de uma agência cartográfica oficial após se recusar a apagar uma pequena ilha do desenho.
+14. Passado familiar: Sem família próxima viva.
+15. Relações: Protegido discretamente por ⁠NPC-007⁠ (Beatriz); evita qualquer agente naval.
+16. Alianças: Colaborador independente da ⁠ORG-002⁠.
+17. Rivalidades: Cartógrafos oficiais que vendem mapas truncados.
+18. Segredos: Possui metade de uma coordenada riscada apontando para uma ilha próxima ao ⁠Calm Belt⁠ (⁠MYS-002⁠).
+19. Contradições internas: Quer que o mundo inteiro saiba a verdade, mas vende cópias parciais para pagar comida.
+20. Competências: Navegação celestial, leitura de correntes anômalas, desenho técnico e sobrevivência marítima.
+21. Fraquezas: Pobreza crônica, insônia e tendência a falar demais quando empolgado.
+22. Combate: Muito baixo (pistola velha e conhecimento de fuga).
+23. Equipamentos: Sextante de latão, bússola de dois ponteiros (escondida!) e tubos impermeáveis.
+24. Poderes: Nenhum.
+25. Reputação: "Louco ou gênio" entre navegadores da Grand Line.
+26. Recursos: Apenas seus mapas e cerca de ⁠90.000 B$⁠.
+27. Influência: Informacional (valioso para quem deseja navegar fora das rotas oficiais).
+28. Situação atual: Escondido entre os níveis 1 e 2 de ⁠LOC-005⁠.
+29. Possíveis desenvolvimentos: Pode ser contratado como navegador temporário, capturado por rivais ou revelar a coordenada decisiva de um arco inteiro.
+NPC-011 — Dra. Sílvia Rocha (Médica da Forja Salgada)
+1. Nome completo: Sílvia Regina Rocha | 2. Idade: 47 anos
+2. Aparência: Robusta, cabelos grisalhos em coque apertado, mãos firmes, jaleco manchado de ervas medicinais.
+3. Vestimentas: Jaleco de linho cinza sobre vestido escuro funcional e bolsa médica pesada.
+4. Características marcantes: Não faz discurso moral — primeiro costura o corte, depois pergunta quem você é.
+5. Personalidade: Direta, empática, exausta mas inquebrável sob pressão.
+6. Temperamento: Objetivo e firme; fica furiosa com negligência médica.
+7. Valores: Vida humana acima de bandeira, recompensa ou espécie/linhagem.
+8. Crenças: Ética médica neutra (⁠ORG-009⁠).
+9. Medos: Ficar sem antibióticos naturais durante uma epidemia respiratória em ⁠LOC-004⁠.
+10. Ambições: Montar um banco de ervas frescas fora da fumaça da cratera.
+11. Objetivos imediatos: Conseguir uma entrega de ervas raras de ⁠LOC-008⁠ (Refúgio de Raiz-Dura) sem comprometer o sigilo do refúgio.
+12. Objetivos de longo prazo: Treinar 12 jovens cirurgiões para espalhar clínicas neutras pelos Blues.
+13. História pessoal: Trabalhou em navios-hospital antes de se fixar em ⁠LOC-004⁠ logo após ⁠1498 CM⁠.
+14. Passado familiar: Filha de farmacêutica.
+15. Relações: Amiga de ⁠NPC-005⁠ (Heitor) e elo médico confidencial com ⁠NPC-013⁠ (Davi Cardoso).
+16. Alianças: Ordem da Cruz de Sal (⁠ORG-009⁠).
+17. Rivalidades: Mercadores que especulam sobre remédios em épocas de crise.
+18. Segredos: Já tratou ferimentos biológicos incomuns de mutantes fugitivos sem registrar nome no prontuário.
+19. Contradições internas: Defende neutralidade absoluta, mas odeia abertamente quem recusa tratamento aos operários.
+20. Competências: Cirurgia de campo, toxicologia, farmacologia de ervas e gestão de triagem.
+21. Fraquezas: Sobrecarga física constante e recusa em abandonar pacientes mesmo sob ataque.
+22. Combate: Nenhum (defesa com bisturi/sedativos apenas em último caso).
+23. Equipamentos: Maleta cirúrgica completa, frascos de anestésico e caderno de ervas.
+24. Poderes: Nenhum.
+25. Reputação: Quase intocável no South Blue — até piratas costumam respeitar sua bandeira médica.
+26. Recursos: Clínica simples em ⁠LOC-004⁠ e estoque variável de remédios.
+27. Influência: Moral e humanitária muito alta.
+28. Situação atual: Enfrentando escassez sazonal de ervas limpas.
+29. Possíveis desenvolvimentos: Pode pedir ajuda discreta para buscar suprimentos ou cuidar de ferimentos permanentes graves na tripulação.
+NPC-012 — Comandante-Vigia Íris Monteiro (Guardiã de ⁠GL-013⁠)
+1. Nome completo: Íris Helena Monteiro | 2. Idade: 38 anos
+2. Aparência: Olhar duro, cabelos pretos curtos, cicatriz de queimadura no antebraço direito, postura de soldado de elite.
+3. Vestimentas: Casaco longo preto-basalto com insígnia de cinza da ⁠ORG-004⁠ e bracelete de ferro negro.
+4. Características marcantes: Sempre verifica o relógio de pulso a cada 15 minutos — hábito das rondas de quarentena.
+5. Personalidade: Disciplinada, exausta, implacável com imprudência e silenciosamente leal ao seu pelotão.
+6. Temperamento: Rígido, raramente demonstra alívio.
+7. Valores: Dever silencioso: o mundo dorme tranquilo porque alguém segura a porta.
+8. Crenças: Doutrina da Cinza Medida (ramo marcial).
+9. Medos: Que o próximo Silêncio das Três Luas abra uma fenda definitiva.
+10. Ambições: Transferir a vigília de forma segura para uma nova geração sem perdas em massa.
+11. Objetivos imediatos: Auditar o comboio trimestral de suprimentos e barrar tentativas de suborno.
+12. Objetivos de longo prazo: Entender a engenharia exata da válvula da Era I (⁠MYS-001⁠).
+13. História pessoal: Serviu 16 anos na guarda de ⁠GL-013⁠; assumiu o comando após o antecessor perder a sanidade em ⁠1519 CM⁠.
+14. Passado familiar: Cortou laços civis para proteger a família de chantagem.
+15. Relações: Alinhamento estrito com ⁠NPC-009⁠ (Abade Haruki).
+16. Alianças: Ordem dos Guardiões da Cinza (⁠ORG-004⁠).
+17. Rivalidades: Extremistas e curiosos armados que tentam forçar entrada no portal.
+18. Segredos: Conhece o relatório confidencial dizendo que selar ⁠GL-013⁠ à força causaria erupção em outra ilha (⁠MYS-001⁠).
+19. Contradições internas: Obedece ao sigilo imposto pelo protocolo, mas sabe que sem ajuda externa o efetivo não dura outra década.
+20. Competências: Comando militar de quarentena, combate tático contra maldições, uso de ferro negro e contenção.
+21. Fraquezas: Privação crônica de sono e desconfiança imediata de qualquer visitante.
+22. Combate: Veterana de elite (Tier A).
+23. Equipamentos: Lança curta de ferro negro, bracelete supressor de vibração e selos de alerta.
+24. Poderes: ⁠SYS-004⁠ (controle defensivo avançado) + ⁠SYS-001⁠ (Haki básico de observação em desenvolvimento — raro fora do Novo Mundo).
+25. Reputação: Quase desconhecida do público geral; respeitada no alto escalão da Marinha.
+26. Recursos: 500 sentinelas e fortificações completas de ⁠GL-013⁠.
+27. Influência: Crítica sobre o único acesso ao Local de Inferno.
+28. Situação atual: Em vigilância máxima após vibrações leves no Pátio dos Três Sinos.
+29. Possíveis desenvolvimentos: Pode testar a maturidade de visitantes antes de permitir aproximação ou pedir apoio em uma emergência catastrófica.
+NPC-013 — Davi Cardoso (Coordenador do Refúgio de Raiz-Dura)
+1. Nome completo: Davi Lucas Cardoso | 2. Idade: 37 anos
+2. Aparência: Altura mediana, ombros fortes, barba curta, olhos cor de âmbar claro.
+3. Vestimentas: Roupas verdes e marrons camufladas em fibra leve, botas silenciosas.
+4. Características marcantes: Escuta o som das folhas antes de responder a qualquer abordagem na mata.
+5. Personalidade: Protetor, cauteloso, firme nas reuniões mas gentil com crianças e feridos.
+6. Temperamento: Paciente e desconfiado de forasteiros.
+7. Valores: Dignidade, anonimato seguro e liberdade para quem nasceu diferente.
+8. Crenças: Pacto do Sangue Mutável.
+9. Medos: Um traidor interno ou rastreador revelar ⁠LOC-008⁠ a caçadores de recompensas.
+10. Ambições: Garantir que as crianças mutantes do refúgio cresçam sem medo de serem caçadas como troféus.
+11. Objetivos imediatos: Negociar uma remessa discreta de ferro e remédios sem deixar rastro de rota.
+12. Objetivos de longo prazo: Criar uma segunda rota de evacuação marítima de emergência.
+13. História pessoal: Fugiu de uma perseguição no West Blue aos 19 anos; encontrou ⁠LOC-008⁠ por acidente em uma tempestade.
+14. Passado familiar: Perdeu contato com os pais para não colocá-los em perigo.
+15. Relações: Contato de confiança com ⁠NPC-011⁠ (Dra. Sílvia).
+16. Alianças: Rede do Abrigo Verde (⁠ORG-006⁠).
+17. Rivalidades: Mercenários e colecionadores clandestinos do Novo Mundo.
+18. Segredos: Guarda o diário de ⁠1441 CM⁠ do cartógrafo que apagou ⁠LOC-008⁠ dos mapas oficiais (⁠MYS-004⁠).
+19. Contradições internas: Quer viver em paz, mas sabe que treinar jovens para lutar pode ser inevitável.
+20. Competências: Camuflagem em floresta, tática de emboscada não-letal, primeiros socorros e liderança comunitária.
+21. Fraquezas: Falta de recursos metálicos e aversão a expor aliados fora do refúgio.
+22. Combate: Lutador ágil de emboscada (Tier B).
+23. Equipamentos: Arco recurvo silencioso, apito imitador de coruja e faca de mato.
+24. Poderes: ⁠SYS-006⁠ (Fator Mutante moderado: percepção acústica ampliada + resistência física leve; sem poder destrutivo exagerado).
+25. Reputação: Inexistente no mundo aberto (e ele quer que continue assim).
+26. Recursos: 45 voluntários e toda a rede de passarelas de ⁠LOC-008⁠.
+27. Influência: Comunitária local.
+28. Situação atual: Monitorando boatos de um caçador especializado rondando o West Blue.
+29. Possíveis desenvolvimentos: Pode se tornar abrigo seguro temporário para fugitivos ou precisar evacuar toda a vila às pressas.
+NPC-014 — Mestra-Navegadora Clarice Ventura (Nuvem-de-Âmbar)
+1. Nome completo: Clarice Sofia Ventura | 2. Idade: 44 anos
+2. Aparência: Baixa e atlética, pele bronzeada pelo sol de altitude, cabelos castanho-claros cortados no ombro.
+3. Vestimentas: Jaqueta de voo branca e dourada com cintos de segurança e óculos de lente âmbar.
+4. Características marcantes: Solta uma fita fina de pano no ar toda vez que sai de uma sala para sentir a direção da corrente.
+5. Personalidade: Prática, espirituosa, ousada em voo e severa com quem desperdiça equipamento de segurança.
+6. Temperamento: Otimista realista.
+7. Valores: Equilíbrio aéreo, curiosidade responsável e cuidado comunitário.
+8. Crenças: Veneração dos ventos antigos.
+9. Medos: A perda contínua de densidade da nuvem principal colapsar parte da cidade de ⁠LOC-009⁠.
+10. Ambições: Mapear as correntes ascendentes que conectam ⁠LOC-009⁠ a outras Ilhas do Céu.
+11. Objetivos imediatos: Estancar o contrabando de cristais de carga antes que enfraqueçam a sustentação da ilha central.
+12. Objetivos de longo prazo: Firmar comércio controlado com o mar abaixo sem perder autonomia política.
+13. História pessoal: Foi a mais jovem piloto de planador de ⁠LOC-009⁠ a atravessar uma tempestade seca inteira sozinha.
+14. Passado familiar: Família tradicional de construtores de velas celestes.
+15. Relações: Troca cartas aéreas ocasionais com ⁠NPC-007⁠ (Beatriz Alencar).
+16. Alianças: Conselho de Pilotos de ⁠LOC-009⁠.
+17. Rivalidades: Contrabandistas de cristais e facção isolacionista extrema.
+18. Segredos: Encontrou o pilar oculto sob ⁠LOC-009⁠ que vibra em sincronia com ⁠GL-013⁠ (⁠MYS-001⁠).
+19. Contradições internas: Ama a pureza do céu isolado, mas admite que precisa da tecnologia do mar de baixo para sobreviver.
+20. Competências: Voo em planador, leitura de pressão atmosférica, óptica e coordenação de resgate.
+21. Fraquezas: Dificuldade de respirar em ar muito úmido/pesado ao nível do mar.
+22. Combate: Mobilidade aérea e dardos de pressão (Tier B).
+23. Equipamentos: Planador dobrável de fibra leve, lentes de âmbar e corda de resgate.
+24. Poderes: Nenhum sobrenatural (maestria técnica e equipamento celeste).
+25. Reputação: Celebridade local acima das nuvens; mito para marinheiros abaixo.
+26. Recursos: Esquadra de planadores e reservas controladas de resina de âmbar.
+27. Influência: Alta nas Ilhas do Céu.
+28. Situação atual: Investigando a queda de densidade da nuvem leste.
+29. Possíveis desenvolvimentos: Pode servir de ponte aérea rara ou requisitar ajuda para estabilizar o pilar oculto.
+CHAR-001 — Caio Valença (Rival / Capitão Independente em Ascensão)
+1. Nome completo: Caio Henrique Valença | 2. Idade: 24 anos
+2. Aparência: Alto, cabelos negros desalinhados, jaqueta escura com gola levantada e marca fina de queimadura no pulso esquerdo.
+3. Vestimentas: Sobretudo marítimo leve, botas de couro gasto e espada curta presa na transversal.
+4. Características marcantes: Sorri de canto quando percebe que está em desvantagem numérica — força o rival a hesitar.
+5. Personalidade: Estratégico, orgulhoso sem ser tolo, curioso sobre história antiga e seletivo sobre quem confia.
+6. Temperamento: Calculista em público, impulsivo apenas quando ferem sua tripulação.
+7. Valores: Liberdade própria sem se curvar a imperadores ou almirantes; desprezo por crueldade gratuita contra civis.
+8. Crenças: Pragmatismo do mar.
+9. Medos: Repetir o erro do irmão mais velho, que morreu tentando cruzar a Grand Line sem preparo nem informação.
+10. Ambições: Mapear rotas independentes e conquistar nome real sem virar peça de Yonkou nem cão de Shichibukai.
+11. Objetivos imediatos: Reunir suprimentos em ⁠LOC-002⁠ e validar um mapa parcial da entrada da Grand Line.
+12. Objetivos de longo prazo: Descobrir o que causou o naufrágio da frota do irmão perto da fronteira do Novo Mundo.
+13. História pessoal: Começou como imediato de um pequeno barco mercante no South Blue; formou seu próprio bando pequeno aos 22 anos.
+14. Passado familiar: Família de carpinteiros navais; irmão desaparecido há 4 anos.
+15. Relações: Conhece ⁠NPC-005⁠ de vista; mantém respeito competitivo com outros capitães independentes.
+16. Alianças: Pequena tripulação leal (6 pessoas, nenhuma lendária).
+17. Rivalidades: Capitães da Pior Geração e caçadores que tentam lucrar em cima de sua reputação crescente.
+18. Segredos: Guarda um fragmento de diário náutico apontando para ⁠LOC-010⁠ (Bastilha de Escória).
+19. Contradições internas: Quer independência absoluta, mas reconhece que vai precisar de alianças temporárias para sobreviver ao Novo Mundo.
+20. Competências: Navegação tática, leitura rápida de terreno, esgrima ágil e blefe político.
+21. Fraquezas: Orgulho em pedir recuo quando ainda há chance de vitória parcial; pouca resistência a técnicas espaciais/mentais.
+22. Combate: Rival escalável (começa Tier C e evolui organicamente por treinamento e cicatrizes reais).
+23. Equipamentos: Espada de bom aço temperado, luneta antiga e diário do irmão.
+24. Poderes: Nenhum no início (candidato futuro a Haki básico apenas em arcos avançados, nunca grátis).
+25. Reputação: Recompensa inicial modesta em crescimento fora do East Blue.
+26. Recursos: 1 brigue bem cuidado e fundos apertados.
+27. Influência: Pequena e crescente.
+28. Situação atual: Navegando entre o West Blue e a entrada da Grand Line.
+29. Possíveis desenvolvimentos: Pode ser aliado circunstancial, rival recorrente, ou acabar derrotado e transformado por uma perda séria longe da câmera.
+CHAR-002 — Helena Mourão (A Inventora Itinerante — Elo da Manopla 1/1)
+1. Nome completo: Helena Duarte Mourão | 2. Idade: 27 anos
+2. Aparência: Estatura média, olhos atentos sempre cheios de reflexo de lupa, manchas de graxa e tinta na bochecha.
+3. Vestimentas: Avental técnico cheio de compartimentos sobre calça reforçada e luvas isolantes de couro.
+4. Características marcantes: Desmonta fechaduras ou relógios alheios distraidamente enquanto conversa — depois remonta mais rápido do que antes.
+5. Personalidade: Brilhante, teimosa, idealista com limites práticos e horrorizada com armas de destruição indiscriminada.
+6. Temperamento: Energético quando fala de engenharia; gélido quando tentam roubar seu trabalho.
+7. Valores: Autoria, segurança de quem usa suas invenções e curiosidade disciplinada.
+8. Crenças: Ciência aplicada como ponte entre culturas.
+9. Medos: Que sua pesquisa de contenção energética vire arma de guerra nas mãos de um império ou Yonkou.
+10. Ambições: Concluir com segurança seu projeto único da Manopla Arcana (⁠ITEM-001⁠ — 1/1, projeto futuro canônico).
+11. Objetivos imediatos: Encontrar uma liga metálica estável (como o veio de ⁠LOC-004⁠) e cristais de carga de ⁠LOC-009⁠ sem chamar atenção militar.
+12. Objetivos de longo prazo: Entender como diferentes sistemas (chakra, energia amaldiçoada, magia) dissipam calor em condutores metálicos.
+13. História pessoal: Estudou em ⁠LOC-005⁠ por 3 anos; saiu antes de concluir a tese quando percebeu que um patrocinador queria transformar sua pesquisa em artilharia.
+14. Passado familiar: Filha de relojoeiros do East Blue.
+15. Relações: Ex-aluna respeitada por ⁠NPC-007⁠ (Beatriz Alencar); contato cauteloso com ⁠NPC-008⁠ (Renji).
+16. Alianças: Independente (evita se vincular a facções).
+17. Rivalidades: Engenheiros mercenários que tentam copiar seus rascunhos.
+18. Segredos: Deixou propositalmente um protótipo falho descartado em ⁠LOC-012⁠ (Baía dos Cascos Mortos) há anos — ver ⁠MYS-008⁠.
+19. Contradições internas: Quer criar algo único que mude a história da engenharia, mas morre de medo das consequências políticas dessa criação.
+20. Competências: Mecânica fina, química de ligas, eletrônica/energia arcana básica e improviso de campo.
+21. Fraquezas: Pouquíssima resistência física; esquece de dormir e comer durante projetos críticos.
+22. Combate: Não combatente (usa pequenos dispositivos de distração/fumaça apenas para fugir).
+23. Equipamentos: Bolsa de ferramentas de precisão, lupa dupla e caderno de esquemas cifrado.
+24. Poderes: ⁠SYS-007⁠ (Tecnologia Arcana — ainda em fase teórica/protótipo no Ano ⁠1522 CM⁠).
+25. Reputação: Quase anônima hoje; potencial de virar figura central em arcos avançados.
+26. Recursos: Oficinas temporárias alugadas e economias modestas.
+27. Influência: Potencial científico enorme, política quase nula no Dia 1.
+28. Situação atual: Viajando entre portos secundários reunindo componentes sem usar o nome real.
+29. Possíveis desenvolvimentos: Seu arco acompanha a criação futura e rigorosa da única Manopla Arcana (⁠1/1⁠), preservando integralmente a trava canônica de que ela não está pronta no início da campanha.
+================================================================================
+VOL05_SISTEMAS_DE_PODER_E_ANULACAO.md
+VOLUME 05 — SISTEMAS DE PODER, ESCALONAMENTO E MECÂNICAS DE ANULAÇÃO (⁠SYS-001⁠ a ⁠SYS-008⁠)
+Regra Canônica Fundamental (⁠MASSIVE_WORLD_LORE⁠ & ⁠POWER_INTERACTION_MATRIX⁠): Nenhum sistema anula completamente outro. Toda interferência possui causa mecânica clara, limite, custo fisiológico/mental e contramedida.
+1. Catálogo Estrutural dos 8 Sistemas
+SYS-001 — Haki (Vontade Manifestada)
+￼ Origem / Natureza: Ambição humana refinada em três manifestações (⁠Observação⁠, ⁠Armamento⁠, ⁠Rei⁠), conforme ⁠UNIVERSAL_POWERS_4⁠.
+￼ Aquisição & Treino: Despertar tardio por pressão extrema, combate real ou mentoria severa. Extremamente raro no East Blue — trava canônica preservada.
+￼ Limites & Custos: Desgaste mental contínuo (Observação cai sob pânico), exaustão física (Armamento desliga ao esgotar vigor), risco de desmaio em choque de vontades.
+￼ Interação Especial: Permite tocar o corpo real de Logias e afetar maldições em ilhas Jujutsu em arcos avançados (por acoplar vontade espiritual ao impacto).
+￼ O que NÃO faz: Não anula magia elemental de Grimório, chakra Shinobi já materializado nem regeneração biológica mutante.
+SYS-002 — Akuma no Mi (Frutas do Diabo — Raridade Extrema)
+￼ Origem / Natureza: Anomalia botânica/oceânica que altera a fisiologia do usuário em uma das 3 classes (Paramecia, Zoan, Logia).
+￼ Aquisição: Raríssima em circulação, ainda mais rara em eventos e quase incomprável no Mercado Negro (⁠260M⁠ a ⁠5B B$⁠). Uma fruta por pessoa.
+￼ Custos & Fraquezas Inegociáveis: Perda absoluta de natação (afundamento em água do mar), enfraquecimento severo ao contato com ⁠Kairouseki⁠, e vulnerabilidade a Haki de Armamento.
+￼ O que NÃO faz: Não cancela energia amaldiçoada, selos shinobi ou anti-magia.
+SYS-003 — Chakra & Artes Shinobi
+￼ Origem / Natureza: Combinação disciplinada de energia física corporal e energia espiritual treinada em clãs (ex.: ⁠LOC-003⁠).
+￼ Categorias: Taijutsu, Ninjutsu elemental, Genjutsu sensorial e Fuinjutsu (selamento).
+￼ Limites & Custos: Reserva finita (exaustão severa leva a colapso); selos exigem tempo de execução, mãos livres e foco.
+￼ Interação Mecânica: Fuinjutsu consegue restringir circulação interna ou prender objetos, mas não apaga efeitos físicos já causados (como um incêndio ou lâmina em queda).
+SYS-004 — Energia Amaldiçoada & Feitiçaria (Jujutsu)
+￼ Origem / Natureza: Energia negativa condensada a partir de emoções humanas densas (medo, ressentimento, luto), comum em ⁠LOC-006⁠ e ao redor de ⁠GL-013⁠.
+￼ Categorias: Reforço corporal, técnicas inatas, barreiras/véus, reversão energética e expansões de domínio (extremamente raras).
+￼ Limites & Custos: Esgotamento mental e sangramento nasal/exaustão em técnicas complexas; risco psicológico grave quando emoções saem de controle.
+￼ Interação Mecânica: Barreiras filtram energia e som, mas podem ser quebradas por força bruta extrema ou atravessadas por Haki avançado em condições de foco.
+SYS-005 — Grimórios & Magia Elemental / Anti-Magia
+￼ Origem / Natureza: Canalização simbólica de mana através de grimórios registrados (tradição forte em ⁠LOC-005⁠).
+￼ Categorias: Elemental (água, vento, fogo, terra, trevas), criação, suporte, selos de arquivo e Anti-Magia (raríssima).
+￼ Limites & Custos: O grimório físico é vulnerável (perdê-lo ou danificá-lo bloqueia feitiços complexos); feitiços exigem encantamento e espaço.
+￼ Interação Mecânica: Anti-Magia cancela mana ativa e feitiços em execução, mas não desfaz dano físico ou momentum de uma rocha já arremessada por magia antes da anulação.
+SYS-006 — Fatores Mutantes (Linhagens Biológicas)
+￼ Origem / Natureza: Variações genéticas naturais hereditárias ou latentes, perseguidas por preconceito ou interesse de colecionadores (refúgio em ⁠LOC-008⁠).
+￼ Categorias: Sensorial, regenerativa, metabólica, cinética e adaptativa.
+￼ Limites & Custos: Carga calórica elevada, dor real (regeneração não elimina dor!), fraquezas biológicas específicas (som agudo, veneno metabólico, exaustão).
+￼ Interação Mecânica: Como é biológica e não espiritual/energética, não é desligada por Anti-Magia nem por selos de mana/chakra comuns.
+SYS-007 — Tecnologia Arcana & Engenharia de Precisão
+￼ Origem / Natureza: Dispositivos híbridos de metalurgia fina, cristais de carga (⁠LOC-009⁠) e dissipadores (ex.: projeto futuro da Manopla Arcana 1/1, ⁠CHAR-002⁠).
+￼ Limites & Custos: Superaquecimento, manutenção constante, dependência de peças raras e risco de falha catastrófica sob sobrecarga.
+￼ Interação Mecânica: Excelente para medir, canalizar ou desviar pulsos, mas vulnerável a água salgada profunda, corrosão e danos mecânicos simples.
+SYS-008 — Disciplina Marcial & Alquimia de Campo (Sub-sistema complementar)
+￼ Origem / Natureza: Síntese não-sobrenatural de esgrima (⁠LOC-003⁠), metalurgia (⁠LOC-004⁠), ótica (⁠LOC-011⁠) e compostos químicos simples (fumaça, cal, neutralizantes ácidos).
+￼ Função Estratégica: Permite que personagens sem poderes sobrenaturais (⁠NPC-004⁠, ⁠NPC-005⁠, ⁠NPC-008⁠, ⁠NPC-011⁠, ⁠CHAR-001⁠) vençam oponentes mais poderosos via preparação, ambiente, terreno e contramedida.
+2. Matriz Completa de Interferência & Anulação Mecânica
+Sistema Atuante ↓ / Alvo →
+SYS-001 Haki
+SYS-002 Akuma no Mi
+SYS-003 Chakra
+SYS-004 Jujutsu
+SYS-005 Grimório
+SYS-006 Mutante
+SYS-007 Tech Arcana
+SYS-001 Haki
+Duelo direto de vontade/vigor
+Anula intangibilidade Logia no ponto de impacto
+Sem anulação direta; lê intenção de ataque
+Afeta maldições em arcos avançados
+Resiste a pressão; não cancela mana
+Não desliga mutação; fere corpo físico
+Pode danificar carcaça por impacto
+SYS-002 Akuma
+Exige nível superior p/ romper Haki
+Varia por elemento/física
+Compete em campo aberto
+Efeito físico vale; maldições resistem a dano puro
+Compete em área e ambiente
+Afeta corpo biológico
+Pode corroer/sobrecarregar
+SYS-003 Chakra
+Clones/genjutsu desafiam foco
+Não anula fruto; sela uso se imobilizar
+Duelo de reserva e selo
+Selos retardam avanço de barreiras
+Ninjutsu elemental compete com mana
+Genjutsu afeta sentidos biológicos
+Descarga elétrica desregula circuitos
+SYS-004 Jujutsu
+Emoção intensa perturba Observação
+Não anula fruto
+Distorce percepção local
+Contramedida via domínio/véu simples
+Véus bloqueiam linhas de visão mágica
+Maldições ferem quem não tem proteção
+Interferência energética gera ruído
+SYS-005 Grimório
+Não anula Haki; disputa resistência
+Magia de água é mortal contra usuários
+Magia elemental disputa espaço
+Luz/contenção atrasa maldições fracas
+Anti-Magia corta mana ativa
+Não desliga fator genético
+Cristais amplificam feitiços
+SYS-006 Mutante
+Instinto dribla leitura previsível
+Varia conforme adaptação
+Regeneração aguenta atrito
+Vulnerável se não houver proteção espiritual
+Não é afetado por Anti-Magia
+Conflito biológico direto
+Resiste a choque conforme traço
+SYS-007 Tech
+Mede padrão respiratório
+Kairouseki / água pressurizada
+Interfere em sinais sonoros
+Sino de Cinza detecta proximidade
+Isola cristais de mana
+Armadilhas físicas/venenos
+Curto-circuito mútuo
+
+Regra de Ouro da Anulação Não-Arbitrária:
+1. Cancelar a fonte (ex.: cortar mana com Anti-Magia ou interromper selo Shinobi) não apaga o efeito físico já produzido (calor, onda de choque, água caindo, lâmina em movimento).
+2. Tocar o corpo real (ex.: Haki contra Logia) exige contato físico ou projeção avançada e só dura enquanto o revestimento estiver sustentado.
+3. Neutralizar um poder nunca substitui inteligência tática: ambiente, fadiga, surpresa e terreno continuam decidindo lutas.
+3. Escalonamento Multidimensional (Separando Poder de Periculosidade)
+Em vez de um número único ingênuo, qualquer personagem ou ameaça é avaliado em 5 eixos independentes:
+1. Poder Destrutivo (⁠PD⁠): Capacidade de quebrar estruturas/navios em confronto aberto.
+2. Habilidade Técnica (⁠HT⁠): Precisão, controle, economia de custo e leitura de timing.
+3. Estratégia & Inteligência (⁠EI⁠): Preparação prévia, uso de terreno, armadilhas e conhecimento de fraquezas.
+4. Resistência & Vigor (⁠RV⁠): Duração sustentável em combate prolongado ou sob clima hostil.
+5. Influência Política/Logística (⁠IP⁠): Capacidade de mobilizar navios, bancos, governos, leis ou bloqueios.
+Exemplo prático: ⁠NPC-002⁠ (Verena Lacerda) tem ⁠PD: E⁠, mas ⁠EI: A+⁠ e ⁠IP: S⁠ — ela pode paralisar a frota de um pirata de ⁠PD: A⁠ congelando seu crédito e suprimentos em ⁠LOC-002⁠ sem disparar um único tiro.
+================================================================================
+VOL06_HABILIDADES_TECNICAS_E_EVOLUCOES.md
+VOLUME 06 — HABILIDADES PASSIVAS (⁠SKL-001⁠ a ⁠SKL-008⁠), TÉCNICAS (⁠TEC-001⁠ a ⁠TEC-024⁠) E ÁRVORES DE EVOLUÇÃO
+Nenhuma técnica extraordinária é gratuita: todas têm requisitos, alcance, duração, custo, limitação, contramedida e risco de uso.
+1. Habilidades Passivas e Estruturais (⁠SKL-001⁠ a ⁠SKL-008⁠)
+ID
+Nome
+Sistema
+Efeito Real
+Condição / Limitação
+Evolução Possível
+SKL-001
+Pulso da Maré Fria
+SYS-008
+Reduz em 20% a perda de equilíbrio em convés molhado ou tempestade.
+Exige 6 meses de embarque real.
+Pé de Chumbo Naval (resistência a ondas de choque laterais).
+SKL-002
+Respiração de Ardósia
+SYS-003
+Diminui visibilidade do vapor de respiração em clima frio (LOC-003).
+Quebra se o usuário correr em sprint.
+Silêncio Térmico (oculta também som leve de passos).
+SKL-003
+Olhar de Balança
+SYS-008
+Estima valor, pureza e fraude evidente em contratos/metais em 30 segundos.
+Não detecta magia ou maldições ocultas.
+Auditoria de Relíquias (reconhece falsificação alquímica).
+SKL-004
+Memória Acústica de Copa
+SYS-006
+Distingue direção de passos e galhos quebrados a até 80m em floresta.
+Inútil em tempestades barulhentas ou explosões.
+Eco Direcional (funciona em cavernas fechadas).
+SKL-005
+Mente de Cinza Baixa
+SYS-004
+Reduz em 35% a suscetibilidade a medo induzido por maldições fracas.
+Cessa sob privação severa de sono (>48h).
+Âncora de Silêncio (estende proteção a 1 aliado próximo).
+SKL-006
+Têmpera Intuitiva
+SYS-008
+Detecta microfissuras em aço/equipamento antes que quebre em batalha.
+Requer toque direto ou escuta próxima.
+Ressonância de Liga (avalia compatibilidade com chakra/mana).
+SKL-007
+Indexação de Grimório
+SYS-005
+Reduz tempo de busca de página em 40% durante combate.
+Exige organização manual prévia.
+Leitura Dupla (prepara segundo feitiço defensivo mentalmente).
+SKL-008
+Serenidade de Convés
+SYS-001
+Pré-requisito para manter Haki de Observação sem entrar em pânico.
+Desenvolvida apenas sob pressão real recorrente.
+Foco Estável (recupera leitura 1 turno mais rápido após susto).
+
+2. Catálogo de 24 Técnicas Originais (⁠TEC-001⁠ a ⁠TEC-024⁠)
+Ofensivas & Pressão
+￼ TEC-001 — Corte de Quilhal (⁠SYS-008⁠ · Alquimia/Espada)
+￼ Descrição: Golpe descendente inclinado que aproveita peso do ombro e borda fina para rachar escudos de madeira.
+￼ Requisitos: Espada bem balanceada + postura firme. | Alcance: Corpo a corpo (2m). | Duração: Instantânea.
+￼ Custo: Fadiga moderada no antebraço. | Limitação: Exposição lateral se errar o alvo.
+￼ Contramedida: Desvio em diagonal curta. | Evolução: Fenda de Amura (requer 1 ano de treino com lâmina pesada).
+￼ Risco: Estresse no pulso contra aço espesso.
+￼ TEC-002 — Arpão de Sal Negro (⁠SYS-003⁠ · Shinobi)
+￼ Descrição: Projétil de aço revestido com fluxo breve de chakra elétrico para atravessar couro molhado.
+￼ Requisitos: Controle básico de natureza relâmpago + cabo de aço. | Alcance: 18m. | Duração: 1 impacto.
+￼ Custo: Reserva média de chakra. | Limitação: Pede 2 segundos de preparo visível.
+￼ Contramedida: Isolamento com madeira seca ou corte da linha condutora. | Evolução: Rede Voltaica de Canal.
+￼ Risco: Choque de retorno se o usuário estiver descalço em água salgada.
+￼ TEC-003 — Pulso de Cinza Densa (⁠SYS-004⁠ · Jujutsu)
+￼ Descrição: Onda curta de energia amaldiçoada condensada que empurra alvos fracos e apaga chamas comuns.
+￼ Requisitos: Treino de contenção (⁠LOC-006⁠). | Alcance: 6m em cone. | Duração: Instantânea.
+￼ Custo: Desgaste mental leve e queda de foco. | Limitação: Quase ineficaz contra inimigos blindados com Haki ou alta massa.
+￼ Contramedida: Avançar pela borda lateral ou absorver com barreira simples. | Evolução: Sino de Repercussão.
+￼ Risco: Tontura se repetida 3 vezes em menos de 1 minuto.
+￼ TEC-004 — Lança de Vidro Solar (⁠SYS-005⁠ · Grimório)
+￼ Descrição: Concentra luz refletida por cristal em feixe estreito perfurante.
+￼ Requisitos: Grimório elemental de luz/vento + céu claro ou lente (⁠LOC-011⁠). | Alcance: 35m. | Duração: 1 segundo.
+￼ Custo: Mana moderada. | Limitação: Falha completamente em neblina espessa (⁠LOC-003⁠) ou noite fechada sem fonte de luz.
+￼ Contramedida: Cortina de fumaça ou cal. | Evolução: Prisma Tríplice.
+￼ Risco: Cegueira temporária do próprio conjurador se olhar direto para o foco.
+￼ TEC-005 — Impacto de Maré Fechada (⁠SYS-001⁠ · Haki — Avançado)
+￼ Descrição: Projeção curta de Armamento invisível que transmite impacto 15cm além do escudo adversário.
+￼ Requisitos: Haki de Armamento Estágio 2 consolidado (somente arcos avançados). | Alcance: 0,5m. | Duração: Instantânea.
+￼ Custo: Alto consumo de vigor. | Limitação: Exige calma corporal perfeita; ineficaz fora de alcance corpo a corpo.
+￼ Contramedida: Combate à distância e fintas que gastem o timing. | Evolução: Ruptura Interna.
+￼ Risco: Exaustão imediata após uso consecutivo.
+￼ TEC-006 — Disparo de Pressão de Âmbar (⁠SYS-007⁠ · Tech Celeste)
+￼ Descrição: Dardo disparado por ar comprimido com cápsula de resina de ⁠LOC-009⁠.
+￼ Requisitos: Equipamento de ⁠LOC-009⁠. | Alcance: 25m. | Duração: Instantânea.
+￼ Custo: 1 carga de resina por tiro. | Limitação: Desvio forte em ventos laterais.
+￼ Contramedida: Cobertura metálica ou desvio lateral. | Evolução: Besta de Dupla Câmara.
+￼ Risco: Vazamento no tubo se sofrer impacto direto.
+Defensivas & Contenção
+￼ TEC-007 — Véu de Ardósia (⁠SYS-004⁠ · Jujutsu)
+￼ Descrição: Barreira fina semiesférica que silencia ruídos internos e bloqueia maldições de grau baixo.
+￼ Requisitos: Talismã de cinza + fala calma de ativação. | Alcance: Raio de 12m. | Duração: 10 minutos.
+￼ Custo: Energia contínua média. | Limitação: Qualquer impacto físico acima de canhão leve racha o véu.
+￼ Contramedida: Fogo concentrado em um único ponto da cúpula. | Evolução: Véu Duplo de Quarentena (⁠LOC-007⁠).
+￼ Risco: Fadiga mental aguda ao cair à força.
+￼ TEC-008 — Selo de Mão Trancada (⁠SYS-003⁠ · Fuinjutsu)
+￼ Descrição: Tira de pergaminho impermeável que reduz em 50% a circulação de chakra no membro tocado.
+￼ Requisitos: Tinta mineral de ⁠LOC-003⁠ + toque direto por 1 segundo. | Alcance: Contato. | Duração: 5 minutos ou até rasgar o papel.
+￼ Custo: Reserva baixa de chakra. | Limitação: Não funciona contra ⁠SYS-006⁠ (mutantes biológicos) nem ⁠SYS-001⁠ (Haki).
+￼ Contramedida: Arrancar o selo ou cortar o papel antes de aderir. | Evolução: Lacre de Quatro Pontos.
+￼ Risco: Se aplicado errado, sela a própria mão do usuário.
+￼ TEC-009 — Muralha de Papel Duro (⁠SYS-005⁠ · Grimório)
+￼ Descrição: Empilha dezenas de páginas endurecidas por mana para barrar flechas e estilhaços.
+￼ Requisitos: Grimório aberto + mana baixa. | Alcance: 2m à frente. | Duração: 3 segundos.
+￼ Custo: Mana moderada; risco de rasgar páginas se exceder limite. | Limitação: Fraca contra fogo contínuo.
+￼ Contramedida: Chamas ou ataque que contorne pelas laterais. | Evolução: Códex de Escudo.
+￼ Risco: Perda permanente de 1 página do grimório se destruída por corte real.
+￼ TEC-010 — Postura de Âncora Baixa (⁠SYS-008⁠ · Marcial)
+￼ Descrição: Distribui centro de gravidade usando joelhos dobrados e apoio de calcanhar para resistir a empurrão.
+￼ Requisitos: Treino de convés. | Alcance: Pessoal. | Duração: Contínua enquanto parado.
+￼ Custo: Zero mobilidade durante a postura. | Limitação: Vulnerável a ataques verticais ou flanco.
+￼ Contramedida: Arremesso de areia ou ataque pelas costas. | Evolução: Giro de Contragolpe.
+￼ Risco: Sobrecarga no joelho em impactos pesados.
+￼ TEC-011 — Cortina de Cal Seca (⁠SYS-008⁠ · Alquimia)
+￼ Descrição: Ampola simples que gera nuvem branca densa, cegando inimigos e quebrando feitiços dependentes de luz (⁠TEC-004⁠).
+￼ Requisitos: 1 frasco de cal preparada. | Alcance: Raio de 5m. | Duração: 20 segundos (sem vento forte).
+￼ Custo: 1 item consumível. | Limitação: Irritação nos olhos do próprio usuário sem proteção.
+￼ Contramedida: Vento forte ou percepção auditiva/Haki de Observação. | Evolução: Mistura Oleosa de Sombra.
+￼ Risco: Inútil em chuva pesada.
+Mobilidade, Furtividade & Percepção
+￼ TEC-012 — Passo de Corda Molhada (⁠SYS-003⁠ · Shinobi)
+￼ Descrição: Concentra energia mínima na sola para correr sobre cordas, mastros e beirais escorregadios sem ruído.
+￼ Requisitos: Treino de equilíbrio com chakra. | Alcance: Pessoal. | Duração: 30 segundos contínuos.
+￼ Custo: Baixo. | Limitação: Quebra instantaneamente se o usuário sofrer golpe lateral.
+￼ Contramedida: Vibração na corda ou rajada de vento. | Evolução: Corrida de Espuma (segundos breves sobre água rasa).
+￼ Risco: Queda brusca em perda de foco.
+￼ TEC-013 — Deslize de Brisa Alta (⁠SYS-007⁠ · Tech Celeste)
+￼ Descrição: Manobra rápida com planador dobrável de ⁠LOC-009⁠ para cruzar vãos entre telhados ou navios.
+￼ Requisitos: Planador de fibra + vento mínimo. | Alcance: Até 60m descendente. | Duração: 15 segundos.
+￼ Custo: Desgaste das correias. | Limitação: Alvo fácil para arqueiros em céu limpo.
+￼ Contramedida: Dardos ou fogo de cobertura. | Evolução: Mergulho Silencioso.
+￼ Risco: Queda fatal se o cabo rasgar.
+￼ TEC-014 — Escuta de Casco (⁠SYS-008⁠ · Marcial/Navegação)
+￼ Descrição: Apoia a palma e o ouvido na madeira ou pedra para detectar passos e contagem aproximada de pessoas no compartimento abaixo.
+￼ Requisitos: Ambiente relativamente calmo. | Alcance: 10m através de madeira/pedra fina. | Duração: Contínua.
+￼ Custo: Vulnerável enquanto concentrado. | Limitação: Falha contra alvos flutuando ou usando ⁠TEC-012⁠.
+￼ Contramedida: Ruído de distração (ex.: sino ou água corrente). | Evolução: Leitura de Peso de Carga.
+￼ Risco: Dano auditivo se alguém bater forte na tábua.
+￼ TEC-015 — Leitura de Intenção Curta (⁠SYS-001⁠ · Observação — Avançado)
+￼ Descrição: Antecipa em meio segundo o primeiro movimento de um atacante próximo.
+￼ Requisitos: ⁠SKL-008⁠ + Haki de Observação Estágio 2. | Alcance: 15m. | Duração: Contínua sob calma.
+￼ Custo: Fadiga mental rápida. | Limitação: Inútil contra ataques aleatórios sem intenção consciente ou emoção em pânico.
+￼ Contramedida: Finta dupla sem alvo fixo ou explosão em área. | Evolução: Visão do Futuro (raríssima, nível ⁠SSS⁠/Yonkou).
+￼ Risco: Dor de cabeça aguda após 5 minutos intensos.
+￼ TEC-016 — Sombra de Dossel (⁠SYS-006⁠ · Mutante/Furtividade)
+￼ Descrição: Controle respiratório e batimento cardíaco reduzido (usado por patrulhas de ⁠LOC-008⁠) que dificulta detecção visual e auditiva em mata fechada.
+￼ Requisitos: Fator sensorial/metabólico leve + treino de terreno. | Alcance: Pessoal. | Duração: Até 4 minutos parado.
+￼ Custo: Fadiga física leve depois. | Limitação: Falha em campo aberto ou luz direta.
+￼ Contramedida: Cães de faro ou varredura em área. | Evolução: Inércia de Predador.
+￼ Risco: Tontura ao levantar rápido.
+Restrição, Suporte, Combinação & Proibidas
+￼ TEC-017 — Corrente de Ferro Negro (⁠SYS-004⁠ + ⁠SYS-008⁠ · ⁠LOC-007⁠)
+￼ Descrição: Lança correntes de ferro vulcânico tratadas com incenso mineral para imobilizar manifestações amaldiçoadas leves.
+￼ Requisitos: Bracelete de ferro negro + treinamento da ⁠ORG-004⁠. | Alcance: 8m. | Duração: Até quebrar/soltar.
+￼ Custo: Esforço físico alto. | Limitação: Pesada e lenta contra inimigos muito rápidos.
+￼ Contramedida: Cortar o elo de fixação ou esquivar em distância. | Evolução: Anel de Três Sinos.
+￼ Risco: Queimadura de atrito nas mãos sem luva.
+￼ TEC-018 — Sutura de Triagem Rápida (⁠SYS-008⁠ · Medicina)
+￼ Descrição: Estanca sangramento grave em menos de 40 segundos com grampos e erva cauterizante de ⁠LOC-008⁠.
+￼ Requisitos: Kit cirúrgico + ervas limpas. | Alcance: Contato. | Duração: Estabilização por 6 horas (exige repouso real depois!).
+￼ Custo: 1 dose de erva. | Limitação: Não cura ossos quebrados nem remove venenos raros.
+￼ Contramedida: Interrupção física durante aplicação. | Evolução: Estabilização de Choque Interno.
+￼ Risco: Infecção se aplicada com lâmina suja.
+￼ TEC-019 — Corte de Eco Falso (⁠SYS-003⁠ · Genjutsu Tático)
+￼ Descrição: Pequena perturbação sonora que faz um adversário ouvir passos vindo da esquerda enquanto o golpe vem da direita.
+￼ Requisitos: Concentração fina de chakra. | Alcance: 10m. | Duração: 1 segundo.
+￼ Custo: Baixo. | Limitação: Não engana inimigos surdos, usuários de ⁠TEC-015⁠ calmos ou quem fecha os sentidos.
+￼ Contramedida: Confiar na visão direta ou golpear em varredura. | Evolução: Coro da Neblina.
+￼ Risco: Nulo (falha simplesmente desperdiça a abertura).
+￼ TEC-020 — Dissipação de Mana em Arco (⁠SYS-005⁠ · Anti-Magia Rara)
+￼ Descrição: Arco curto de lâmina que corta o fluxo de mana de um feitiço ativo, desfazendo-o antes de atingir o alvo.
+￼ Requisitos: Afinidade raríssima com Anti-Magia + espada adequada. | Alcance: 2,5m. | Duração: Instantânea.
+￼ Custo: Alto impacto nos ombros. | Limitação: Não cancela dano físico já gerado (ex.: pedra já em queda continua caindo!).
+￼ Contramedida: Ataques físicos, armas de pólvora ou magia indireta que lance objetos sólidos. | Evolução: Corte de Silêncio Absoluto.
+￼ Risco: Desequilíbrio muscular se acertar no vazio.
+￼ TEC-021 — Sincronia de Dois Navios (⁠SYS-008⁠ · Tática Naval)
+￼ Descrição: Manobra coordenada com bandeiras ou espelhos (⁠ITEM-005⁠) para encurralar uma embarcação inimiga em pinça.
+￼ Requisitos: 2 capitães/timoneiros treinados em código comum. | Alcance: Linha de visão. | Duração: 10 minutos.
+￼ Custo: Risco de colisão própria se o vento mudar. | Limitação: Falha em neblina densa.
+￼ Contramedida: Cortina de fumaça ou atacar o navio sinalizador primeiro. | Evolução: Malha de Três Pontas.
+￼ Risco: Perda de leme em manobra brusca.
+￼ TEC-022 — Reversão de Cansaço (Experimental) (⁠SYS-007⁠ · Tech Arcana — Projeto Futuro)
+￼ Descrição: Descarga controlada de cristal de carga que alivia dormência muscular em um braço por 30 segundos.
+￼ Requisitos: Protótipo de ⁠CHAR-002⁠ (não disponível no Dia 1). | Alcance: Pessoal. | Duração: 30s.
+￼ Custo: Superaquecimento imediato do dispositivo. | Limitação: Dobro de fadiga muscular após acabar o efeito.
+￼ Contramedida: Aguardar o colapso de fadiga. | Evolução: Integrada futuramente à Manopla Arcana (⁠ITEM-001⁠).
+￼ Risco: Queimadura grave se o cristal rachar.
+￼ TEC-023 — Técnica Proibida: Lacre do Sino Rachado (⁠SYS-004⁠ · Jujutsu — Proibida)
+￼ Descrição: Transfere à força toda a energia negativa de uma sala pequena para um único objeto de ferro negro, encerrando o ataque de uma maldição menor.
+￼ Requisitos: Conhecimento restrito da ⁠ORG-007⁠ + sino de ferro negro. | Alcance: 15m. | Duração: Instantânea.
+￼ Custo: Desmaio ou hemorragia nasal grave; o objeto racha e não pode ser reusado.
+￼ Limitação: Se a maldição exceder a capacidade do metal, o sino explode espalhando fragmentos amaldiçoados.
+￼ Contramedida: Evacuar a sala antes da ressonância final. | Evolução: Sem evolução segura conhecida.
+￼ Risco: Cicatriz permanente no sistema nervoso energético.
+￼ TEC-024 — Combinação: Neblina & Lente (⁠SYS-003⁠ + ⁠SYS-008⁠ · Tática Híbrida)
+￼ Descrição: Cria cortina de neblina baixa com chakra/cal enquanto um aliado em posição elevada usa lente de âmbar (⁠LOC-009⁠) para sinalizar o alvo oculto.
+￼ Requisitos: Dois combatentes sincronizados + equipamento óptico. | Alcance: Até 100m de coordenação. | Duração: 2 minutos.
+￼ Custo: Consumo baixo de ambos. | Limitação: Quebra se o observador perder ângulo elevado.
+￼ Contramedida: Forçar combate interno fechado. | Evolução: Cerco da Fenda Cega.
+￼ Risco: Fogo amigo se a comunicação por sinal falhar.
+3. Exemplo de Árvore de Evolução Conquistada (Sem Atalhos)
+￼ Trilha da Guarda da Lâmina Fria (⁠LOC-003⁠): ⁠SKL-002⁠ (Respiração de Ardósia) → ⁠TEC-012⁠ (Passo de Corda Molhada) → ⁠TEC-008⁠ (Selo de Mão Trancada) → ⁠TEC-002⁠ (Arpão de Sal Negro) — exige tempo real de treino, tinta mineral e combate real, nunca desbloqueio instantâneo.
+￼ Trilha da Vigília da Cinza (⁠LOC-006⁠ / ⁠LOC-007⁠): ⁠SKL-005⁠ (Mente de Cinza Baixa) → ⁠TEC-007⁠ (Véu de Ardósia) → ⁠TEC-017⁠ (Corrente de Ferro Negro) → (apenas sob crise) ⁠TEC-023⁠ (Lacre do Sino Rachado).
+================================================================================
+VOL07_ITENS_ARMAS_E_RELIQUIAS.md
+VOLUME 07 — ARMAS, EQUIPAMENTOS, ARTEFATOS E RELÍQUIAS (⁠ITEM-001⁠ a ⁠ITEM-018⁠)
+Todos os itens abaixo respeitam as travas canônicas: Akuma no Mi permanecem raríssimas (⁠260M⁠ a ⁠5B B$⁠) e a Manopla Arcana (⁠ITEM-001⁠, ⁠1/1⁠) é um projeto futuro de ⁠CHAR-002⁠, não existente como item pronto no Dia 1.
+ITEM-001 — Manopla Arcana de Energia (Única ⁠1/1⁠ — Projeto Futuro Canônico)
+￼ Origem: Projeto pessoal de engenharia em desenvolvimento por ⁠CHAR-002⁠ (Helena Mourão).
+￼ História: Nasceu de um estudo teórico sobre dissipação de energia entre culturas distintas; um rascunho falho foi descartado em ⁠LOC-012⁠ (⁠MYS-008⁠).
+￼ Criador: ⁠CHAR-002⁠ (ainda incompleta em ⁠1522 CM⁠).
+￼ Material: Liga anômala de ⁠LOC-004⁠ (⁠ITEM-007⁠) + microcristais de carga de ⁠LOC-009⁠ + isolante de resina de ⁠LOC-003⁠.
+￼ Aparência: Luva articulada de latão escurecido com condutores embutidos no dorso (no estágio conceitual).
+￼ Função: Canalizar, amortecer e redirecionar pulsos energéticos curtos sem depender de Akuma no Mi.
+￼ Funcionamento: Absorve impacto cinético/energético em capacitor fino e libera em pulso curto direcional.
+￼ Capacidades: Potencial único em arcos avançados (⁠TEC-022⁠), mas nula em campo no Dia 1.
+￼ Limitações: Superaquecimento rápido, recarga lenta e falha total se imersa em água salgada profunda.
+￼ Durabilidade: Experimental — requer manutenção técnica após cada descarga pesada.
+￼ Raridade: Única (⁠1/1⁠ no mundo inteiro — trava canônica absoluta).
+￼ Valor econômico: Inestimável (não existe à venda; geraria guerra silenciosa se vazasse).
+￼ Condições de utilização: Calibração exata ao antebraço do usuário + bateria de resina íntegra.
+￼ Compatibilidade: Compatível com ⁠SYS-007⁠ e ⁠SYS-008⁠; não anula Haki nem Akuma no Mi diretamente.
+￼ Riscos: Queimadura elétrica grave em caso de trinca no cristal.
+￼ Formas de obtenção: Somente via arco longo junto a ⁠CHAR-002⁠, reunindo ⁠ITEM-007⁠ e cristais celestes em estágios avançados.
+￼ Proprietários anteriores: Nenhum (nunca concluída).
+￼ Relevância histórica: Peça central da tensão entre ciência neutra e militarização política (⁠MYS-008⁠).
+ITEM-002 — Lâmina de Aço Frio Neblina-Cinza
+￼ Origem: ⁠LOC-003⁠ (Arquipélago de Névoa-Tinta) | Criador: Mestre antigo do clã de ⁠NPC-008⁠.
+￼ História: Usada na escolta silenciosa de tratados durante a Era IV.
+￼ Material: Aço temperado em água gelada com pó de ardósia. | Aparência: Katana fina de fio acinzentado fosco (sem reflexo).
+￼ Função: Combate de precisão e condução limpa de chakra elétrico leve.
+￼ Funcionamento: Reduz vibração harmônica ao cortar cordas ou armaduras leves.
+￼ Capacidades: Facilita ⁠TEC-002⁠ e ⁠TEC-001⁠. | Limitações: Pode trincar contra impacto brutal de martelo gigante.
+￼ Durabilidade: Alta (se mantida seca e oleada). | Raridade: Rara. | Valor econômico: ⁠2.400.000 B$⁠ (⁠1.5x⁠ no North Blue).
+￼ Condições de uso: Técnica mínima de esgrima. | Compatibilidade: ⁠SYS-003⁠ e ⁠SYS-008⁠.
+￼ Riscos: Nenhum sobrenatural. | Obtenção: Encomenda rara com ⁠NPC-008⁠ ou recompensa de clã.
+￼ Proprietários anteriores: Três batedores da Ponte dos Sete Nós. | Relevância: Símbolo de prestígio silencioso no North Blue.
+ITEM-003 — Sino de Cinza Baixa (Instrumento de Contenção)
+￼ Origem: ⁠LOC-006⁠ / ⁠LOC-007⁠ | Criador: Ferreiros da ⁠ORG-004⁠ e ⁠ORG-007⁠.
+￼ História: Fundido a partir dos mesmos moldes usados na Guerra dos Cem Selos (⁠942–978 CM⁠).
+￼ Material: Ferro negro vulcânico + incenso mineral. | Aparência: Sino de mão fosco, sem polimento, com três riscos na borda.
+￼ Função: Alerta precoce de presença amaldiçoada.
+￼ Funcionamento: Vibra em frequência grave quando energia negativa acima de grau baixo se aproxima a menos de 200m.
+￼ Capacidades: Detecta anomalias invisíveis em neblina; catalisador obrigatório de ⁠TEC-023⁠ (uso único se quebrado).
+￼ Limitações: Não diferencia aliados de inimigos amaldiçoados; fica mudo em tempestades magnéticas fortes.
+￼ Durabilidade: Média (quebra permanentemente se usado em ⁠TEC-023⁠). | Raridade: Incomum / Restrita.
+￼ Valor econômico: ⁠1.100.000 B$⁠ (venda controlada). | Condições de uso: Treinamento básico de escuta calma.
+￼ Compatibilidade: ⁠SYS-004⁠ e ⁠SYS-008⁠. | Riscos: Atrai atenção se tocado alto perto de ⁠GL-013⁠.
+￼ Obtenção: Empréstimo oficial da ⁠ORG-004⁠/⁠ORG-007⁠ ou mercado clandestino. | Proprietários anteriores: Sentinelas de quarentena.
+￼ Relevância: Elo físico direto com os sinos de ⁠1519 CM⁠ (⁠MYS-001⁠).
+ITEM-004 — Fragmento de Lâmina Quebra-Eco (Relíquia Incompleta)
+￼ Origem: Desconhecida (anterior a ⁠1180 CM⁠) | Criador: Mestre anônimo da Era III.
+￼ História: Encontrado quebrado perto de ⁠LOC-003⁠; hoje guardado em segredo por ⁠NPC-008⁠.
+￼ Material: Liga escura porosa que não reflete calor. | Aparência: Ponta de espada de 24 cm cheia de microcanais.
+￼ Função: Dissipa pequenas concentrações de energia residual ao tocar.
+￼ Funcionamento: Absorve parte de um feitiço de nível baixo ou resíduo de selo e aquece rapidamente.
+￼ Capacidades: Base conceitual para futura forja rara (⁠TEC-020⁠ em escala reduzida).
+￼ Limitações: Incompleta — não serve como espada de duelo real hoje.
+￼ Durabilidade: Frágil nos veios antigos. | Raridade: Única (relíquia fragmentada). | Valor econômico: ⁠18.000.000 B$⁠ para colecionadores.
+￼ Condições de uso: Estudo metalúrgico avançado. | Compatibilidade: ⁠SYS-005⁠ (anti-magia) / ⁠SYS-008⁠.
+￼ Riscos: Queima a pele após absorver energia demais. | Obtenção: Somente via arco narrativo com ⁠NPC-008⁠.
+￼ Proprietários anteriores: Desconhecidos. | Relevância: Sugere que versões antigas de dissipação precedem o Ano ⁠1180 CM⁠ (⁠MYS-009⁠).
+ITEM-005 — Espelho Óptico de Talassa (Relíquia da Era II)
+￼ Origem: Antiga República de Talassa-Vidro (⁠411 CM⁠, hoje sob ⁠LOC-011⁠). | Criador: Mestres ópticos de Talassa.
+￼ História: Sobreviveu à maré negra vitrificada; um único exemplar funcional está guardado longe de leilões.
+￼ Material: Vidro solar puro + moldura de cobre oxidado. | Aparência: Disco côncavo de 30 cm em tripé dobrável.
+￼ Função: Transmissão óptica de sinais cifrados a até 40 milhas náuticas sem usar som nem rádio.
+￼ Funcionamento: Concentra luz solar ou de lampião especial em feixe estreito.
+￼ Capacidades: Potencializa ⁠TEC-021⁠ (sincronia naval) e sinalização indetectável pela Marinha comum.
+￼ Limitações: Inútil em tempestade, nevoeiro fechado ou sem linha de visão limpa.
+￼ Durabilidade: Baixa contra queda ou pedradas. | Raridade: Relíquia extremamente rara. | Valor econômico: ⁠25.000.000 B$⁠ em leilão do Anel Zero.
+￼ Condições de uso: Conhecimento de código luminoso. | Compatibilidade: ⁠SYS-008⁠ / amplifica ⁠TEC-004⁠.
+￼ Riscos: Pode ser detectado à noite por navios com luneta de alto alcance. | Obtenção: Leilão em ⁠LOC-002⁠ ou expedição às ruínas de ⁠LOC-011⁠.
+￼ Proprietários anteriores: Frota diplomática de Talassa-Vidro. | Relevância: Conecta ⁠LOC-011⁠ e ⁠LOC-002⁠ (⁠MYS-003⁠).
+ITEM-006 — Bússola de Dois Ponteiros
+￼ Origem: Era II / Era III (confiscada em portos navais). | Criador: Cartógrafos anônimos pré-Tratado.
+￼ História: Um exemplar contrabandeado está escondido na mochila de ⁠NPC-010⁠ (Tomás Nogueira).
+￼ Material: Latão envelhecido, vidro grosso e agulha dupla de magnetita. | Aparência: Bússola comum, mas com segundo ponteiro vermelho finíssimo.
+￼ Função: O ponteiro branco aponta para a próxima ilha magnética; o vermelho aponta sempre para a distorção de ⁠GL-013⁠.
+￼ Limitações: Oscila de forma enlouquecedora a menos de 5 milhas da ⁠GL-013⁠.
+￼ Durabilidade: Média. | Raridade: Muito rara (ilegal em portos da Marinha). | Valor econômico: ⁠9.500.000 B$⁠ no mercado clandestino.
+￼ Condições de uso: Leitura básica de navegação. | Compatibilidade: Universal.
+￼ Riscos: Porte resulta em detenção imediata em inspeção naval rigorosa. | Obtenção: Negociação com ⁠NPC-010⁠ ou achado em ruínas.
+￼ Proprietários anteriores: Mentor falecido de ⁠NPC-010⁠. | Relevância: Prova física de que ⁠GL-013⁠ é um eixo magnético antigo (⁠MYS-001⁠).
+ITEM-007 — Lingote de Liga da Cratera Salgada
+￼ Origem: Veio profundo sob ⁠LOC-004⁠ (Cidadela da Forja Salgada). | Criador: Mineral natural refinado sob supervisão de ⁠NPC-005⁠.
+￼ História: Descoberto há 3 anos durante escavação de emergência; mantido em segredo por ⁠NPC-005⁠.
+￼ Material: Ferro denso mesclado a mineral raro não-oxidável. | Aparência: Barra pesada cinza-azulada que nunca enferruja mesmo em salmoura pura.
+￼ Função: Matéria-prima excepcional para blindagem leve ou carcaça de precisão (⁠ITEM-001⁠).
+￼ Capacidades: Absorve pequenas vibrações cinéticas sem deformar.
+￼ Limitações: Muito difícil de fundir (exige o alto-forno central de ⁠LOC-004⁠).
+￼ Durabilidade: Muito alta. | Raridade: Raríssima (apenas alguns quilos extraídos). | Valor econômico: ⁠6.000.000 B$⁠ por kg (não vendido publicamente).
+￼ Condições de uso: Forja especializada (⁠NPC-005⁠ ou ⁠NPC-008⁠). | Compatibilidade: ⁠SYS-007⁠ e ⁠SYS-008⁠.
+￼ Riscos: Extração descontrolada ameaça estabilidade da galeria inferior de ⁠LOC-004⁠. | Obtenção: Missão de confiança junto a ⁠NPC-005⁠.
+￼ Proprietários anteriores: Nenhum (recém-descoberto). | Relevância: Componente essencial futuro da Manopla Arcana (⁠ITEM-001⁠).
+ITEM-008 — Cristal de Carga de Âmbar Celeste
+￼ Origem: ⁠LOC-009⁠ (Nuvem-de-Âmbar). | Criador: Formação natural de altitude.
+￼ História: Extraído com extremo cuidado para não desestabilizar as nuvens da ilha central.
+￼ Material: Resina fóssil carregada estaticamente. | Aparência: Prisma translúcido amarelo-mel quente ao toque.
+￼ Função: Alimenta lentes ópticas, dardos de pressão (⁠TEC-006⁠) e protótipos de ⁠SYS-007⁠.
+￼ Limitações: Perde carga gradualmente fora de altitude ou em contato direto com água salgada.
+￼ Durabilidade: Baixa se trincado. | Raridade: Rara. | Valor econômico: ⁠4.200.000 B$⁠ no mar de baixo (⁠2.8x⁠ GL).
+￼ Condições de uso: Estojo isolante seco. | Compatibilidade: ⁠SYS-007⁠, ⁠SYS-005⁠.
+￼ Riscos: Descarga estática se quebrado dentro de depósito de pólvora! | Obtenção: Comércio regulado ou contrabando em ⁠LOC-009⁠.
+￼ Proprietários anteriores: Conselho de Pilotos. | Relevância: Segundo componente crítico futuro de ⁠ITEM-001⁠.
+ITEM-009 — Grimório de Três Folhas (Edição de Arquivo)
+￼ Origem: ⁠LOC-005⁠ (Escarpa das Três Bibliotecas). | Criador: Escrito por arquivistas da ⁠ORG-002⁠.
+￼ História: Padrão usado por sentinelas acadêmicos; exemplares são rastreados por selo de cera.
+￼ Material: Pergaminho tratado contra umidade + capa de couro azul. | Aparência: Livro médio com fecho de latão.
+￼ Função: Canaliza magia básica de luz, preservação e barreira (⁠TEC-009⁠).
+￼ Limitações: Pede afinidade mágica mínima (⁠SYS-005⁠); queima se molhado em óleo ácido.
+￼ Durabilidade: Média. | Raridade: Incomum na Grand Line; raríssima no East Blue. | Valor econômico: ⁠3.500.000 B$⁠ (proibido vender sem registro).
+￼ Condições de uso: Estudo formal em ⁠LOC-005⁠. | Compatibilidade: ⁠SYS-005⁠.
+￼ Riscos: Perda de páginas reduz poder disponível. | Obtenção: Afiliação/missão em ⁠LOC-005⁠.
+￼ Proprietários anteriores: Ex-bibliotecários. | Relevância: Representa a Filosofia do Grimório Aberto.
+ITEM-010 — Rolo de Pergaminho Impermeável de Ardósia
+￼ Origem: ⁠LOC-003⁠. | Criador: Artesãos da tinta de raiz-de-ferro.
+￼ História: Base logística dos selos shinobi em mar aberto.
+￼ Material: Fibra tratada com resina de pinheiro. | Aparência: Cilindro preto fosco leve.
+￼ Função: Armazena mensagens cifradas, mapas ou selos de contenção (⁠TEC-008⁠) sem borrar na chuva.
+￼ Limitações: Só suporta selos de nível baixo a médio (selos supremos rasgam a fibra).
+￼ Durabilidade: Alta contra água; baixa contra fogo direto. | Raridade: Incomum. | Valor econômico: ⁠85.000 B$⁠ por unidade.
+￼ Condições de uso: Tinta mineral compatível. | Compatibilidade: ⁠SYS-003⁠.
+￼ Riscos: Nulo. | Obtenção: Comércio em ⁠LOC-003⁠ ou ⁠LOC-002⁠.
+￼ Proprietários anteriores: Genérico. | Relevância: Permite diplomacia e espionagem em tempestades.
+ITEM-011 — Kit Cirúrgico de Triagem da Cruz de Sal
+￼ Origem: ⁠ORG-009⁠ (⁠LOC-004⁠). | Criador: ⁠NPC-011⁠ e aprendizes.
+￼ História: Padronizado após a revolta de ⁠1498 CM⁠ para salvar operários feridos.
+￼ Material: Lona impermeável, bisturis de aço limpo, grampos e 4 doses de erva de ⁠LOC-008⁠.
+￼ Aparência: Bolsa dobrável com cruz branca bordada em círculo de sal.
+￼ Função: Habilita ⁠TEC-018⁠ (sutura de triagem rápida) e tratamento de infecção simples.
+￼ Limitações: Não cura fraturas múltiplas, venenos letais ou maldições.
+￼ Durabilidade: 4 usos antes de reposição. | Raridade: Comum em portos grandes; vital no mar. | Valor econômico: ⁠180.000 B$⁠.
+￼ Condições de uso: Conhecimento médico básico. | Compatibilidade: Universal.
+￼ Riscos: Infecção se usado sem esterilizar. | Obtenção: Farmácias e clínicas da ⁠ORG-009⁠.
+￼ Proprietários anteriores: N/A. | Relevância: Pilar da sobrevivência realista de longo prazo.
+ITEM-012 — Planador Dobrável de Fibra Celeste
+￼ Origem: ⁠LOC-009⁠. | Criador: Mestres veleros de altitude (⁠NPC-014⁠).
+￼ História: Usado em resgates e patrulha entre as 3 ilhas flutuantes.
+￼ Material: Bambu celeste leve + lona resinada. | Aparência: Mochila cilíndrica que se abre em asas de 3,6m.
+￼ Função: Habilita ⁠TEC-013⁠ (deslize de brisa alta).
+￼ Limitações: Não permite voo sustentado sem corrente ascendente; vulnerável a rajadas cruzadas.
+￼ Durabilidade: Média (checar cabos a cada uso). | Raridade: Rara. | Valor econômico: ⁠5.200.000 B$⁠.
+￼ Condições de uso: Treinamento de equilíbrio aéreo. | Compatibilidade: ⁠SYS-007⁠ / ⁠SYS-008⁠.
+￼ Riscos: Queda grave em caso de ruptura. | Obtenção: ⁠LOC-009⁠ ou leilão muito raro.
+￼ Proprietários anteriores: Patrulha aérea. | Relevância: Mobilidade vertical estratégica.
+ITEM-013 — Bracelete Supressor de Vibração (Ferro Negro)
+￼ Origem: ⁠LOC-007⁠ (⁠GL-013⁠). | Criador: ⁠ORG-004⁠.
+￼ História: Equipamento padrão dos vigias de quarentena após ⁠1519 CM⁠.
+￼ Material: Ferro negro vulcânico + forro de couro grosso. | Aparência: Pulseira pesada escura com trava de parafuso.
+￼ Função: Amortece tremores energéticos leves nos punhos ao segurar ⁠TEC-017⁠.
+￼ Limitações: Pesa 1,8 kg cada; reduz levemente velocidade de golpes rápidos.
+￼ Durabilidade: Muito alta. | Raridade: Restrita. | Valor econômico: ⁠2.900.000 B$⁠ (proibido vender fora de ⁠GL-013⁠).
+￼ Condições de uso: Autorização da ⁠ORG-004⁠. | Compatibilidade: ⁠SYS-004⁠ / ⁠SYS-008⁠.
+￼ Riscos: Fadiga muscular em uso prolongado. | Obtenção: Somente via serviço ou vínculo em ⁠LOC-007⁠.
+￼ Proprietários anteriores: Sentinelas de quarentena. | Relevância: Marca visual imediata dos Guardiões da Cinza.
+ITEM-014 — Ampola de Cal Seca Alquímica
+￼ Origem: Comércio de ⁠LOC-002⁠ / ⁠LOC-004⁠. | Criador: Boticários urbanos.
+￼ História: Truque antigo de contrabandistas para escapar de patrulhas.
+￼ Material: Vidro fino + cal refinada e sal seco. | Aparência: Esfera branca pequena com tampão de cera.
+￼ Função: Habilita ⁠TEC-011⁠ (cortina cegante e bloqueio de ⁠TEC-004⁠).
+￼ Limitações: Uso único; inútil sob chuva forte.
+￼ Durabilidade: 1 uso (frágil no bolso). | Raridade: Comum. | Valor econômico: ⁠12.000 B$⁠ por unidade.
+￼ Condições de uso: Nenhum. | Compatibilidade: ⁠SYS-008⁠.
+￼ Riscos: Irritação ocular no lançador. | Obtenção: Mercados comuns e becos.
+￼ Proprietários anteriores: Genérico. | Relevância: Exemplo de contramedida barata contra poderes vistosos.
+ITEM-015 — Frasco de "Fruta Pintada" (Falsificação do Anel Zero)
+￼ Origem: Mercado clandestino do West Blue (⁠LOC-002⁠). | Criador: Falsificadores desconhecidos ligados ao ⁠Incidente do Cais de Vidro⁠ (⁠1511 CM⁠).
+￼ História: Usado para aplicar golpes em piratas gananciosos desesperados por poder fácil.
+￼ Material: Fruta tropical desidratada + tinta mineral + extrato amargo indutor de febre.
+￼ Aparência: Quase idêntica a uma Akuma no Mi rara à meia-luz; espirais ligeiramente assimétricas.
+￼ Função: Nenhuma real — causa apenas náusea severa por 12 horas!
+￼ Limitações: Facilmente desmascarada por ⁠SKL-003⁠ (Auditoria de Relíquias) ou teste de corte.
+￼ Durabilidade: Perecível em 3 semanas. | Raridade: Fraude recorrente. | Valor econômico: Custo ⁠40.000 B$⁠ / revendida por golpes de ⁠5M–80M B$⁠.
+￼ Condições de uso: Engano puro. | Compatibilidade: Nenhuma.
+￼ Riscos: Violência fatal contra o vendedor se descoberta. | Obtenção: ⁠NPC-006⁠ / leilões duvidosos.
+￼ Proprietários anteriores: Vítimas variadas. | Relevância: Reforça que Akuma no Mi genuínas são raríssimas (⁠MYS-007⁠).
+ITEM-016 — Algema de Kairouseki Curto (Militar)
+￼ Origem: Arsenaís de alto nível da Marinha. | Criador: Forjas governamentais.
+￼ História: Recurso estritamente controlado para contenção de usuários de Akuma no Mi.
+￼ Material: Aço reforçado com liga de pedra do mar. | Aparência: Algema cinza opaca com chave tubular única.
+￼ Função: Enfraquece imediatamente usuários de ⁠SYS-002⁠ por contato direto.
+￼ Limitações: Não afeta usuários de Haki puro, chakra, energia amaldiçoada, magia ou mutantes.
+￼ Durabilidade: Extrema. | Raridade: Muito rara / restrita. | Valor econômico: ⁠14.000.000 B$⁠ no Mercado Negro.
+￼ Condições de uso: Chave compatível. | Compatibilidade: Anti-⁠SYS-002⁠.
+￼ Riscos: Exaustão do portador se não for cuidadoso (no caso de também ser usuário). | Obtenção: Missões de alto escalão naval ou captura.
+￼ Proprietários anteriores: Marinha. | Relevância: Mostra os limites práticos de cada sistema.
+ITEM-017 — Sextante de Precisão Estrela-Dura
+￼ Origem: ⁠LOC-002⁠ / ⁠LOC-005⁠. | Criador: Mestres relojoeiros do West Blue.
+￼ História: Instrumento de elite usado por navegadores que evitam depender apenas de bússolas.
+￼ Material: Latão escovado + lente fina de ⁠LOC-011⁠. | Aparência: Instrumento angular em caixa de mogno acolchoada.
+￼ Função: Permite navegação astronômica confiável mesmo sob interferência magnética da Grand Line.
+￼ Limitações: Exige céu parcialmente visível ao amanhecer/anoitecer.
+￼ Durabilidade: Alta (se mantido na caixa). | Raridade: Incomum. | Valor econômico: ⁠950.000 B$⁠.
+￼ Condições de uso: Habilidade de navegação. | Compatibilidade: Universal.
+￼ Riscos: Nulo. | Obtenção: Lojas especializadas em ⁠LOC-002⁠ e ⁠LOC-005⁠.
+￼ Proprietários anteriores: N/A. | Relevância: Ferramenta vital para explorar fora das rotas oficiais.
+ITEM-018 — Caderno-Chave da Noite da Tinta Queimada (Relíquia Documental)
+￼ Origem: Biblioteca do North Blue (⁠1439 CM⁠). | Criador: Arquivista anônimo.
+￼ História: Um dos poucos índices salvos antes do incêndio de ⁠1439 CM⁠; menciona três Ilhas Secretas por código numérico.
+￼ Material: Papel de linho carbonizado nas bordas + encadernação de ferro fino.
+￼ Aparência: Caderno pequeno com metade das folhas chamuscadas e anotações em código.
+￼ Função: Chave de leitura para cruzar mapas de ⁠LOC-003⁠, ⁠LOC-005⁠ e ⁠LOC-008⁠.
+￼ Limitações: Escrito em cifra antiga — inutilizável sem ajuda de ⁠NPC-003⁠ ou ⁠NPC-007⁠.
+￼ Durabilidade: Muito frágil. | Raridade: Única (⁠1/1⁠). | Valor econômico: Inestimável para historiadores e alvo de censura fatal do Governo Mundial.
+￼ Condições de uso: Decifração acadêmica. | Compatibilidade: Informacional.
+￼ Riscos: Perseguição imediata por agentes secretos se exposto. | Obtenção: Arco avançado ligando ⁠LOC-001⁠, ⁠LOC-003⁠ e ⁠LOC-008⁠.
+￼ Proprietários anteriores: Oculto em camadas desde ⁠1439 CM⁠. | Relevância: Peça central de ⁠MYS-004⁠.
+================================================================================
+VOL08_ORGANIZACOES_E_POLITICA.md
+VOLUME 08 — ORGANIZAÇÕES, FACÇÕES E POLÍTICA GLOBAL (⁠ORG-001⁠ a ⁠ORG-010⁠)
+Estas 10 organizações operam ao lado dos pilares canônicos existentes (Governo Mundial, Marinha, 7 Shichibukai, 4 Yonkou e 10 tripulações Supernova da Pior Geração), preenchendo a malha econômica, científica, espiritual e clandestina do mundo vivo.
+ORG-001 — Conselho da Balança de Prata
+￼ Ideologia: Estabilidade financeira acima de bandeiras ideológicas.
+￼ Objetivos: Manter o ⁠B$⁠ forte, arbitrar seguros marítimos e evitar anexação direta de ⁠LOC-002⁠.
+￼ História: Fundado em ⁠1318 CM⁠ no Tratado da Balança de Prata.
+￼ Hierarquia: 9 Cadeiras de Banco → Alta Tesoureira → Auditores → Testemunhas de Balança.
+￼ Liderança: ⁠NPC-002⁠ (Verena Lacerda). | Integrantes relevantes: Corretores e guardas civis.
+￼ Recursos: Reservas metálicas, arquivos de seguro e 6 fragatas. | Territórios: ⁠LOC-002⁠ e agências em ⁠LOC-011⁠.
+￼ Poder econômico: Muito Alto (S). | Poder militar: Moderado (C). | Influência política: Alta (A).
+￼ Relações diplomáticas: Cordial tenso com a Marinha; pragmático com ⁠ORG-005⁠.
+￼ Inimigos: Caloteiros armados e agiotas piratas. | Aliados: Mercadores legais dos Quatro Blues.
+￼ Segredos: Livro-caixa provando desvio naval (⁠MYS-005⁠).
+￼ Conflitos internos: Bancos tradicionais vs. financiadores oportunistas de frotas piratas.
+￼ Métodos: Bloqueio de crédito, embargo de seguro e arbitragem jurídica.
+￼ Planos futuros: Auditar rotas de seguro para a Grand Line e blindar ⁠LOC-002⁠ contra intervenção externa.
+ORG-002 — Guilda da Pena Cinza
+￼ Ideologia: "O conhecimento trancado apodrece; a cópia salva a história."
+￼ Objetivos: Preservar mapas reais, catalogar línguas antigas e impedir outro incêndio como o de ⁠1439 CM⁠.
+￼ História: Surgiu entre ⁠1020–1150 CM⁠ na fundação de ⁠LOC-005⁠.
+￼ Hierarquia: Reitoria das Três Cátedras → Arquivistas Sêniores → Escribas → Mensageiros.
+￼ Liderança: ⁠NPC-007⁠ (Beatriz Alencar). | Integrantes relevantes: ⁠NPC-010⁠ (colaborador renegado).
+￼ Recursos: Acervos únicos, tintas de ⁠LOC-003⁠ e prestígio diplomático. | Territórios: ⁠LOC-005⁠ e células em ⁠LOC-003⁠/⁠LOC-009⁠.
+￼ Poder econômico: Moderado (B). | Poder militar: Baixo-Moderado (C, foco defensivo). | Influência política: Alta no campo informacional (A).
+￼ Relações: Disputa silenciosa com censores do Governo Mundial; diálogo com ⁠ORG-007⁠.
+￼ Inimigos: Queimadores de arquivo e traficantes de páginas de grimório. | Aliados: Universidades livres.
+￼ Segredos: Quarta biblioteca submersa sob ⁠LOC-005⁠ (⁠MYS-002⁠).
+￼ Conflitos internos: Publicar tudo imediatamente vs. esconder parte para evitar destruição em massa.
+￼ Métodos: Cópias redundantes cifradas em 3 mares diferentes.
+￼ Planos futuros: Descodificar o caderno-chave de ⁠1439 CM⁠ (⁠ITEM-018⁠).
+ORG-003 — Rede do Lacre de Chumbo
+￼ Ideologia: O lucro está no espaço vazio entre a lei e a necessidade.
+￼ Objetivos: Controlar contrabando de mapas, documentos falsos, peças raras e fugas discretas.
+￼ História: Nasceu de ex-atravessadores após o aumento de impostos na Era IV.
+￼ Hierarquia: Células estanques ("Lacres") sem sede fixa conhecida.
+￼ Liderança: Desconhecida publicamente (rumores apontam 3 corretores no West Blue). | Integrantes: ⁠NPC-006⁠ (colaborador de ponta).
+￼ Recursos: Cofres distribuídos, barcos pequenos rápidos e subornos portuários. | Territórios: Presente de forma invisível em ⁠LOC-001⁠, ⁠LOC-002⁠, ⁠LOC-012⁠.
+￼ Poder econômico: Alto no submundo (A). | Poder militar: Baixo (D; usa emboscada/envenenamento). | Influência política: Moderada e oculta (B).
+￼ Relações: Evita confronto direto com Almirantes e Yonkou.
+￼ Inimigos: ⁠NPC-004⁠ (localmente), inspetores incorruptíveis e facções rivais do Anel Zero. | Aliados: Corretores corrompidos.
+￼ Segredos: Possui pelo menos um informante pago dentro de um comando regional da Marinha (⁠MYS-005⁠).
+￼ Conflitos internos: Vendedores de falsificações (⁠ITEM-015⁠) prejudicam a credibilidade dos documentos verdadeiros da rede.
+￼ Métodos: Mensagens seladas sem remetente, caixas sem rótulo e rotas de maré baixa.
+￼ Planos futuros: Lucrar com o aumento do fluxo de Supernovas em ⁠1522 CM⁠.
+ORG-004 — Ordem dos Guardiões da Cinza
+￼ Ideologia: "O mundo dorme porque nós seguramos a porta."
+￼ Objetivos: Vigiar ⁠GL-013⁠ (Cidadela da Fenda Rubra) e impedir incursões amadoras ou extremistas ao Local de Inferno.
+￼ História: Fundada em ⁠978 CM⁠, imediatamente após a Guerra dos Cem Selos.
+￼ Hierarquia: Comandante-Vigia → Capitães de Anel → Ferreiros de Ferro Negro → Sentinelas.
+￼ Liderança: ⁠NPC-012⁠ (Íris Monteiro). | Integrantes: ~1.400 pessoas (500 combatentes).
+￼ Recursos: Muralhas concêntricas, ferro negro vulcânico e fundos de tratados antigos. | Territórios: ⁠LOC-007⁠ (⁠GL-013⁠).
+￼ Poder econômico: Restrito (mantido por quarentena). | Poder militar: Alto em defesa fixa (A+). | Influência política: Alta apenas no alto escalão naval (B+).
+￼ Relações: Cooperação tensa com a Marinha; aliança espiritual com ⁠ORG-007⁠.
+￼ Inimigos: Cultistas fanáticos e expedições ilegais. | Aliados: ⁠ORG-007⁠.
+￼ Segredos: Sabe que fechar ⁠GL-013⁠ à força criaria erupção em outra ilha (⁠MYS-001⁠).
+￼ Conflitos internos: Pedir reforço público vs. manter sigilo total para não atrair curiosos.
+￼ Métodos: Quarentena rígida, turnos cronometrados e selos de ferro negro.
+￼ Planos futuros: Estabilizar as vibrações iniciadas no Silêncio das Três Luas (⁠1519 CM⁠).
+ORG-005 — Guilda da Forja Livre
+￼ Ideologia: Quem molda o ferro não se curva a duques nem a almirantes.
+￼ Objetivos: Preservar independência industrial de ⁠LOC-004⁠ e garantir segurança alimentar aos operários.
+￼ História: Fundada após a Revolta do Ferro Salgado (⁠1498 CM⁠).
+￼ Hierarquia: Assembleia de Mestres → Diretor-Geral → Sindicatos de Alto-Forno → Milícia Operária.
+￼ Liderança: ⁠NPC-005⁠ (Heitor Viana). | Integrantes: Milhares de trabalhadores + 900 milicianos.
+￼ Recursos: Alto-fornos, ferro, carvão e pólvora. | Territórios: ⁠LOC-004⁠.
+￼ Poder econômico: Muito Alto no setor bélico/naval (A). | Poder militar: Alto em defesa de ilha (A-). | Influência política: Alta no South Blue (A).
+￼ Relações: Negocia duro com a Marinha e com ⁠ORG-001⁠.
+￼ Inimigos: Aristocracia deposta e especuladores de grãos. | Aliados: ⁠ORG-009⁠ (⁠NPC-011⁠).
+￼ Segredos: Guarda amostras da liga anômala ⁠ITEM-007⁠.
+￼ Conflitos internos: Ala neutra comercial vs. ala radical que quer armar revoltas externas.
+￼ Métodos: Controle de cota de aço, embargos e defesa por artilharia fixa.
+￼ Planos futuros: Negociar pacto permanente de grãos e proteger o veio profundo da cratera.
+ORG-006 — Rede do Abrigo Verde
+￼ Ideologia: Sobreviver juntos sem pedir permissão a quem nos teme.
+￼ Objetivos: Proteger linhagens mutantes perseguidas, manter rotas discretas de abrigo e educar crianças sem trauma.
+￼ História: Articulada em ⁠1441 CM⁠ em torno de ⁠LOC-008⁠.
+￼ Hierarquia: Horizontal / comunitária rotativa.
+￼ Liderança: ⁠NPC-013⁠ (Davi Cardoso). | Integrantes: ~1.100 moradores + poucos contatos externos.
+￼ Recursos: Conhecimento florestal, ervas medicinais e rede de silêncio. | Territórios: ⁠LOC-008⁠ (Ilha Secreta).
+￼ Poder econômico: Mínimo (D). | Poder militar: Baixo em campo aberto, forte em emboscada na mata (B-). | Influência política: Invisível (E).
+￼ Relações: Confiança limitada com ⁠NPC-011⁠ (⁠ORG-009⁠).
+￼ Inimigos: Caçadores de mutantes e leiloeiros clandestinos. | Aliados: Poucos capitães humanitários de passagem.
+￼ Segredos: Diário de ⁠1441 CM⁠ (⁠MYS-004⁠).
+￼ Conflitos internos: Manter anonimato total vs. se preparar para defender abertamente novos perseguidos.
+￼ Métodos: Desmontagem rápida de moradias, rotas falsas e assobios de alerta.
+￼ Planos futuros: Construir rota de evacuação secundária em caso de vazamento.
+ORG-007 — Monges da Maré Cinza
+￼ Ideologia: Doutrina da Cinza Medida — domínio emocional é a primeira barreira contra o abismo.
+￼ Objetivos: Monitorar energia amaldiçoada na Grand Line e apoiar espiritualmente ⁠GL-013⁠.
+￼ História: Remonta à Era I/III (preserva lendas dos Sete Campanários).
+￼ Hierarquia: Abade-Guardião → Anciãos de Barreira → Exorcistas → Aprendizes.
+￼ Liderança: ⁠NPC-009⁠ (Haruki Nishi). | Integrantes: ~90 exorcistas + população monástica.
+￼ Recursos: Lagoa filtrante, sinos de cinza e ervas calmantes. | Territórios: ⁠LOC-006⁠.
+￼ Poder econômico: Baixo (D). | Poder militar: Alto em defesa/contenção (A defensivo). | Influência política: Respeito religioso/tático local (B).
+￼ Relações: Aliança histórica com ⁠ORG-004⁠.
+￼ Inimigos: Traficantes de sedimento da lagoa e maldições emergentes. | Aliados: ⁠ORG-004⁠ e ⁠ORG-002⁠.
+￼ Segredos: Alicerce submerso do Campanário da Era I sob a lagoa (⁠MYS-001⁠).
+￼ Conflitos internos: Expansão de barreiras para visitantes vs. foco no selo central.
+￼ Métodos: Rituais de silêncio, véus (⁠TEC-007⁠) e alerta acústico.
+￼ Planos futuros: Descobrir por que as maldições aquáticas aumentaram desde ⁠1519 CM⁠.
+ORG-008 — Companhia do Albatroz Negro
+￼ Ideologia: A guerra é cara; quem vende reparo e trégua governa o intervalo entre batalhas.
+￼ Objetivos: Manter ⁠LOC-010⁠ como porto neutro lucrativo no Novo Mundo.
+￼ História: Fundada em ⁠1470 CM⁠ sobre o cemitério de galeões.
+￼ Hierarquia: Consórcio de 5 Capitães-Mercadores → Marechal de Doca → Mercenários.
+￼ Liderança: Marechal Vítor Andrade (ver ⁠VOL09⁠ — antagonista pragmático).
+￼ Recursos: 1.200 mercenários, sucata pesada e estoque de víveres inflacionados (⁠6.5x⁠). | Territórios: ⁠LOC-010⁠.
+￼ Poder econômico: Alto (A). | Poder militar: Alto (A). | Influência política: Alta em fronteiras contestadas do Novo Mundo (A-).
+￼ Relações: Joga todos os Yonkou e Supernovas uns contra os outros com equilíbrio calculado.
+￼ Inimigos: Qualquer bando que viole o cessar-fogo das docas. | Aliados: Fornecedores oportunistas.
+￼ Segredos: Cofre de chumbo com registros sobre o custo real de um convite Shichibukai (⁠MYS-006⁠).
+￼ Conflitos internos: Facção pró-aliança Yonkou vs. facção pró-neutralidade armada.
+￼ Métodos: Contratos de proteção, corte imediato de água doce para infratores e leilão de informações.
+￼ Planos futuros: Sobreviver à onda de Supernovas de ⁠1522 CM⁠ sem ser engolida por nenhum imperador.
+ORG-009 — Ordem da Cruz de Sal
+￼ Ideologia: A ferida não pergunta de que bandeira veio a bala.
+￼ Objetivos: Oferecer cirurgia neutra e medicamentos acessíveis em ilhas pobres ou afetadas por guerra.
+￼ História: Criada há 24 anos por antigos médicos navais desiludidos.
+￼ Hierarquia: Rede leve de clínicas autônomas sem exército.
+￼ Liderança: Coordenadora regional ⁠NPC-011⁠ (Dra. Sílvia Rocha).
+￼ Recursos: Conhecimento médico, respeito popular e doações. | Territórios: Clínicas em ⁠LOC-004⁠ e postos menores em 3 Blues.
+￼ Poder econômico: Baixo (D). | Poder militar: Zero (E). | Influência política: Poder moral alto (B+).
+￼ Relações: Respeitada inclusive por piratas pragmáticos.
+￼ Inimigos: Especuladores de remédio e comandantes que atacam hospitais. | Aliados: ⁠ORG-005⁠ e contato discreto com ⁠ORG-006⁠.
+￼ Segredos: Mantém prontuários anônimos protegendo mutantes e desertores feridos.
+￼ Conflitos internos: Falta crônica de ervas limpas e dinheiro.
+￼ Métodos: Diplomacia humanitária, triagem e sigilo absoluto.
+￼ Planos futuros: Formar 12 novos cirurgiões de campo.
+ORG-010 — Vigílias do Farol Urbano (Cultura Vigília / Heroica)
+￼ Ideologia: Nem todo tirano navega sob bandeira preta; alguém precisa vigiar o cais à noite.
+￼ Objetivos: Conter crimes violentos, extorsões e tráfico em portos grandes onde a Marinha fecha os olhos.
+￼ História: Pequenas ligas urbanas nascidas em cidades portuárias do West Blue e Grand Line.
+￼ Hierarquia: Células urbanas pequenas sem comando central unificado.
+￼ Liderança: Descentralizada (ver ⁠VOL09⁠ — vigilante ambíguo Bruno/Sombra do Cais).
+￼ Recursos: Equipamento leve, cordas, máscaras e apoio popular silencioso. | Territórios: Distritos portuários densos (ex.: anéis baixos de ⁠LOC-002⁠).
+￼ Poder econômico: Baixo (D). | Poder militar: Baixo-Moderado (C, tático urbano). | Influência política: Popular/informal (C+).
+￼ Relações: Malvista por autoridades oficiais e caçada por criminosos.
+￼ Inimigos: Máfias portuárias, extorsionários e oficiais corruptos. | Aliados: Comerciantes pequenos e famílias do cais.
+￼ Segredos: Parte das informações vem de ex-soldados desiludidos.
+￼ Conflitos internos: Justiça preventiva vs. risco de virar linchamento fora da lei.
+￼ Métodos: Patrulha noturna, sabotagem de cargas ilícitas e exposição pública de provas.
+￼ Planos futuros: Desmontar um esquema de extorsão ligado ao Anel Zero em ⁠LOC-002⁠.
+================================================================================
+VOL09_EVENTOS_ANTAGONISTAS_DRAMA_MISTERIOS_ECONOMIA.md
+VOLUME 09 — EVENTOS PARALELOS, ANTAGONISTAS, DRAMA PSICOLÓGICO, MISTÉRIOS E ECONOMIA
+Cobre integralmente as Fases 9, 10, 11, 12 e 13 do protocolo mestre.
+PARTE A — 10 EVENTOS E HISTÓRIAS PARALELAS (⁠EVT-001⁠ a ⁠EVT-010⁠)
+(Acontecem em paralelo no mundo vivo, com ou sem a presença dos protagonistas)
+ID
+Evento
+Momento / Local
+Participantes
+Causas & Interesses
+Consequências & Repercussões
+EVT-001
+Inspecão Extraordinária de Sal-Frio
+Semana 2 · LOC-001
+Marinha regional, NPC-004, NPC-001
+Busca por cargas sem manifesto ligadas à ORG-003.
+Atraso no envio de sal, tensão civil e possível descoberta de documentos antigos no píer velho.
+EVT-002
+Corrida Bancária do Cobre Verde
+Mês 2 · LOC-002
+ORG-001, NPC-002, credores
+Boato (plantado) de que um banco financiou frota pirata derrotada.
+Juros disparam +15% no West Blue; abre brecha para investigação de MYS-005.
+EVT-003
+Abertura Ilegal da Gruta Koryo
+Mês 3 · LOC-003
+Facção jovem clânica vs. NPC-003
+Busca de antigas lâminas/selos da Dinastia Koryo do Gelo.
+Risco de ruptura interna entre os 7 clãs e vazamento de MYS-004.
+EVT-004
+Greve das Chaminés Apagadas
+Mês 2 · LOC-004
+ORG-005, NPC-005, mercadores de grãos
+Atraso prolongado de navios de alimento após bloqueio naval discreto.
+Preço de aço naval e canhões sobe +25% em todo o South Blue e Grand Line.
+EVT-005
+Sabotagem do Elevador do Pêndulo
+Mês 4 · LOC-005
+Espiões censores vs. NPC-007
+Tentativa de isolar o topo enquanto roubam traduções da Era I.
+Suspensão de consultas acadêmicas por 14 dias e caça a infiltrados.
+EVT-006
+Maré de Sinos em Cinza-Branca
+Mês 5 · LOC-006 e LOC-007
+ORG-007, ORG-004, NPC-009, NPC-012
+Ressonância simultânea de GL-013 e do Campanário submerso.
+Aumento de maldições aquáticas fracas na rota central da Grand Line.
+EVT-007
+Caçada ao Fantasma da Raiz
+Mês 4 · West Blue / LOC-008
+Caçador especializado vs. ORG-006
+Oferta alta de colecionador do Novo Mundo por "espécime mutante raro".
+NPC-013 precisa mudar rotas e acionar contato emergencial com NPC-011.
+EVT-008
+Queda do Cabo Leste
+Mês 6 · LOC-009
+NPC-014, contrabandistas
+Enfraquecimento da nuvem após extração ilegal de cristais de carga.
+Alerta estrutural aéreo e abertura rara de comércio controlado com LOC-005.
+EVT-009
+Leilão da "Fruta Gêmea"
+Mês 3 · LOC-002 (Anel Zero)
+NPC-006, capitães desesperados
+Venda fraudulenta de ITEM-015 disfarçada de Akuma no Mi verdadeira.
+Confronto letal no cais caso a fraude seja descoberta em público.
+EVT-010
+Quebra de Trégua na Doca do Fio Vermelho
+Mês 8 · LOC-010
+Dois capitães Supernova, ORG-008
+Disputa de orgulho e informação sobre rota de um Yonkou.
+Corte imediato de água doce para ambos os bandos; reajuste de preços no Novo Mundo (6.5x → 7.2x local temporário).
+
+PARTE B — 6 ANTAGONISTAS, RIVAIS E AMEAÇAS COMPLEXAS
+1. Comodoro Artur Vilela (Ameaça Institucional / Política · ⁠PD: B⁠ · ⁠IP: S⁠)
+￼ Motivação: Ordem absoluta a qualquer custo + ambição de subir ao Almirantado.
+￼ Perigo Real: Cria crises artificiais de contrabando (e é ligado indiretamente a ⁠MYS-005⁠) para justificar verba e aumentar controle militar no West e East Blue. Acredita genuinamente que o fim justifica os meios.
+￼ Autonomia: Pode ser promovido, rebaixado ou traído pelo próprio conselho que serve.
+2. Marechal de Doca Vítor Andrade (Antagonista Pragmático · ⁠LOC-010⁠ · ⁠PD: A⁠ · ⁠IP: A+⁠)
+￼ Motivação: Sobrevivência econômica da ⁠ORG-008⁠ e recusa em dobrar joelhos a qualquer Yonkou.
+￼ Perigo Real: Não odeia os protagonistas — apenas os esmagaria friamente se ameaçarem o cessar-fogo lucrativo de ⁠LOC-010⁠.
+3. Renata "Agulha" Mendes (Caçadora de Mutantes / Mercenária · ⁠PD: B+⁠ · ⁠EI: A⁠)
+￼ Motivação: Dívida familiar gigantesca + pragmatismo cínico (trata pessoas como contratos numerados).
+￼ Perigo Real: Estuda rotinas, venenos leves e emboscadas; não luta de frente quando pode capturar dormindo.
+4. Kuroda Takeshi (Extremista da Lâmina Muda · ⁠LOC-003⁠ · ⁠PD: A-⁠ · ⁠HT: A⁠)
+￼ Motivação: Ressentimento contra o isolamento estagnado de ⁠LOC-003⁠; acredita que só abrindo a gruta Koryo e vendendo força os clãs voltam a ser temidos.
+￼ Perigo Real: Carismático entre jovens frustrados; ameaça quebrar a paz de séculos em ⁠LOC-003⁠ sem ajuda externa.
+5. Irmão Caelo (Fanático da Ruptura · Ameaça Ideológica/Espiritual · ⁠PD: B⁠ · ⁠EI: A⁠)
+￼ Motivação: Interpretação distorcida da Doutrina da Cinza — acredita que forçar o fechamento total de ⁠GL-013⁠ salvará o mundo, ignorando que isso provocará erupção catastrófica em outra ilha (⁠MYS-001⁠).
+￼ Perigo Real: Disposto ao sacrifício próprio; extremamente difícil de dissuadir com dinheiro ou ameaça.
+6. Sombra do Cais (Vigilante Ambíguo · ⁠ORG-010⁠ · ⁠PD: C+⁠ · ⁠EI: A-⁠)
+￼ Motivação: Proteger moradores pobres do cais de ⁠LOC-002⁠ contra extorsão.
+￼ Perigo Real: Pode virar rival temporário se julgar que uma tripulação recém-chegada trouxe violência para seu bairro — mesmo que tenha boas intenções.
+PARTE C — EXPANSÃO DRAMÁTICA, EMOCIONAL E PSICOLÓGICA
+Temas orgânicos que emergem naturalmente das fichas reais (zero drama forçado):
+￼ O peso do dever silencioso (⁠NPC-012⁠ & ⁠NPC-009⁠): Vigiar ⁠GL-013⁠ sem reconhecimento, vendo colegas perderem a sanidade em ⁠1519 CM⁠.
+￼ Idealismo vs. fome real (⁠NPC-004⁠ & ⁠NPC-001⁠): Uma tenente honesta que fecha os olhos para remédio contrabandeado; um mercador honesto que vende sal para barcos suspeitos porque paga os estudos da filha.
+￼ Conhecimento como arma (⁠CHAR-002⁠): A inventora brilhante que prefere esconder ou descartar um projeto genial (⁠LOC-012⁠) a vê-lo usado para massacre.
+￼ Preço da memória (⁠NPC-003⁠ & ⁠NPC-007⁠): Esconder parte da verdade para salvá-la da destruição — traindo o próprio ideal de transparência total.
+￼ Consequência irreversível de escolhas: Ferimentos permanentes (⁠persistentInjuryLock⁠), dívidas morais (⁠moralDebts⁠), traição de confiança bancária e rupturas familiares não desaparecem no próximo capítulo.
+PARTE D — REDE DE 10 MISTÉRIOS INTERCONECTADOS (⁠MYS-001⁠ a ⁠MYS-010⁠)
+(Separação rigorosa: Verdade do Autor ≠ Conhecimento dos Personagens)
+ID
+Pergunta Central
+Verdade do Autor (Interna)
+Conhecimento Atual dos Personagens
+Pistas & Ligações
+Estado
+MYS-001
+O que é de fato a Fenda Rubra (GL-013) e por que os sinos tocaram em 1519 CM?
+É uma válvula de alívio construída na Era I ligada aos Sete Campanários (LOC-006, LOC-009). Selá-la à força rompe outra ilha aleatória.
+O público acha que é "vulcão instável". Só NPC-012 e NPC-009 conhecem partes do risco.
+ITEM-003, ITEM-006, EVT-006.
+Oculto
+MYS-002
+Onde estão as Ilhas Secretas apagadas dos mapas antigos?
+Três coordenadas sobreviveram dispersas entre LOC-005 (4ª biblioteca), LOC-003 e LOC-008.
+Apenas boatos de taverna e fragmentos rasgados com NPC-010 e NPC-007.
+ITEM-018, EVT-005.
+Oculto
+MYS-003
+O que causou a maré negra vitrificada de Talassa-Vidro (411 CM)?
+Uma reação térmica descontrolada entre espelhos ópticos antigos e uma falha energética costeira — não uma arma divina.
+Lendas falam em "maldição solar". Restos estão sob LOC-011.
+ITEM-005, LOC-011.
+Oculto
+MYS-004
+Quem mandou incendiar a Biblioteca do North Blue em 1439 CM?
+Um conselho secreto ligado ao Governo Mundial para apagar registros de Ilhas Secretas e fatores mutantes.
+Versão oficial culpa "piratas desconhecidos". Só o caderno-chave prova o oposto.
+ITEM-018, NPC-003, NPC-013.
+Oculto
+MYS-005
+Quem financia operações clandestinas de piratas usando verba naval?
+O grupo do Comodoro Artur Vilela para inflar orçamento militar e justificar endurecimento político.
+NPC-002 suspeita e guarda o livro-caixa em cofre; ninguém provou publicamente.
+EVT-002, ORG-001, ORG-003.
+Em andamento
+MYS-006
+Qual é o custo oculto exigido para receber um convite Shichibukai?
+Além de feitos/fama reais, existem cláusulas confidenciais de "neutralização seletiva" que comprometem a autonomia do pirata.
+Boatos vagos no Novo Mundo; registro físico selado sob LOC-010.
+LOC-010, ORG-008.
+Oculto
+MYS-007
+Quem avisou NPC-006 para sair 10 minutos antes do Incidente do Cais de Vidro (1511 CM)?
+Um antigo auditor de ORG-001 que queria usar Kiko vivo como testemunha futura — e desapareceu logo depois.
+NPC-006 não faz ideia de quem salvou sua vida.
+ITEM-015, EVT-009.
+Oculto
+MYS-008
+O que é o protótipo descartado na Baía dos Cascos Mortos (LOC-012)?
+O primeiro teste falho da Manopla Arcana (ITEM-001, 1/1), descartado por CHAR-002 para impedir vazamento militar.
+Sucateiros acham que é "motor de relógio velho".
+LOC-012, ITEM-001, CHAR-002.
+Oculto
+MYS-009
+Quem forjou a lâmina Quebra-Eco (ITEM-004) antes de 1180 CM?
+Um armeiro da Era III que descobriu uma técnica perdida de dissipação de mana/energia residual antes dos grimórios modernos.
+Apenas NPC-008 estuda o fragmento sem saber sua origem real.
+ITEM-004, NPC-008.
+Oculto
+MYS-010
+O que afundou a frota do irmão de CHAR-001 (Caio Valença)?
+Uma emboscada dupla na fronteira do Novo Mundo misturando tempestade súbita e fogo de artilharia de uma tripulação rival não identificada.
+CHAR-001 possui apenas metade do diário de bordo.
+CHAR-001, LOC-010.
+Em andamento
+
+PARTE E — ECONOMIA, RECURSOS E VIDA COTIDIANA (⁠B$⁠ — Base ⁠SEA_ECONOMY_MULTIPLIERS⁠)
+1. Moeda e Câmbio Local
+￼ Moeda universal portuária: ⁠B$⁠ (Belli-Prata, padronizada em ⁠1318 CM⁠).
+￼ Multiplicadores canônicos preservados: East Blue ⁠1.0x⁠ | West Blue ⁠1.35x⁠ | South Blue ⁠1.4x⁠ | North Blue ⁠1.5x⁠ | Grand Line ⁠2.8x⁠ | Novo Mundo ⁠6.5x⁠.
+￼ Moedas regionais secundárias (convertidas no cais): Koban de Ferro (clãs Shinobi em ⁠LOC-003⁠), Vales de Sal (⁠LOC-001⁠), Títulos de Balança (⁠LOC-002⁠).
+2. Tabela de Custo de Vida Cotidiano (Referência Base ⁠1.0x⁠ no East Blue)
+Item / Serviço
+East Blue (1.0x)
+West Blue (1.35x)
+Grand Line (2.8x)
+Novo Mundo (6.5x)
+Refeição simples de porto
+180 B$
+243 B$
+504 B$
+1.170 B$
+Pernoite em estalagem modesta
+900 B$
+1.215 B$
+2.520 B$
+5.850 B$
+Suprimentos básicos (1 semana / pessoa)
+3.200 B$
+4.320 B$
+8.960 B$
+20.800 B$
+Reparo leve de casco
+85.000 B$
+114.750 B$
+238.000 B$
+552.500 B$
+Kit médico ITEM-011
+180.000 B$
+243.000 B$
+504.000 B$
+1.170.000 B$
+Suborno pequeno de cais (alto risco)
+45.000 B$
+60.750 B$
+126.000 B$
+292.500 B$
+Akuma no Mi (Mercado Negro — Canônico)
+Raríssima (260M–5B B$)
+260M–5B B$
+260M–5B B$
+260M–5B B$
+
+3. Regras Econômicas de Mundo Vivo
+￼ Escassez real: Se ⁠EVT-004⁠ (greve em ⁠LOC-004⁠) dispara, aço e canhões encarecem ⁠+25%⁠ até ser resolvida.
+￼ Impostos e seguros: ⁠ORG-001⁠ cobra ⁠2%⁠ a ⁠6%⁠ de seguro marítimo em rotas do West Blue; cargas sem manifesto pagam multa ou são confiscadas.
+￼ Trabalho honesto vs. risco: Um marinheiro comum ganha ~⁠28.000 B$⁠ por mês — o que deixa claro o abismo econômico entre o cotidiano realista e as fortunas lendárias do Novo Mundo.
+================================================================================
+VOL10_BACKGROUND_GERAL_INTERCONEXOES_E_AUDITORIA.md
+VOLUME 10 — BACKGROUND GERAL, REDE DE INTERCONEXÕES E VALIDAÇÃO FINAL DE CONSISTÊNCIA
+Enciclopédia central consolidada da Operação: Expansão Colossal do Universo (Uma Vida de Pirata — Mundo Vivo Multiculturas, Ano ⁠1522 CM⁠).
+1. Índice Mestre de Identificadores Únicos (Zero Duplicatas)
+Prefixo
+Categoria
+Faixa Criada
+Quantidade
+Volume Principal
+LOC-
+Localidades e Ilhas-Âncora
+LOC-001 a LOC-012
+12
+VOL03
+NPC-
+NPCs Independentes
+NPC-001 a NPC-014
+14
+VOL04
+CHAR-
+Personagens/Rivais Originais
+CHAR-001 a CHAR-002
+2
+VOL04
+SYS-
+Sistemas de Poder & Regras
+SYS-001 a SYS-008
+8
+VOL05
+SKL-
+Habilidades Passivas
+SKL-001 a SKL-008
+8
+VOL06
+TEC-
+Técnicas Originais
+TEC-001 a TEC-024
+24
+VOL06
+ITEM-
+Armas, Itens e Relíquias
+ITEM-001 a ITEM-018
+18
+VOL07
+ORG-
+Organizações e Facções
+ORG-001 a ORG-010
+10
+VOL08
+EVT-
+Eventos e Histórias Paralelas
+EVT-001 a EVT-010
+10
+VOL09
+MYS-
+Mistérios Interconectados
+MYS-001 a MYS-010
+10
+VOL09
+TOTAL
+Entidades Estruturadas Únicas
+—
+116
+VOL01–VOL10
+
+(Mais ⁠CH-0001⁠..⁠CH-0005⁠ e as ⁠2.200⁠ ilhas procedurais canônicas preservadas intactas no jogo.)
+2. Grafo de Interconexões Causais (Exemplos-Chave)
+1. Cadeia da Fenda Rubra (⁠MYS-001⁠):
+⁠Era I (Sete Campanários)⁠ → ⁠Guerra dos Cem Selos (942–978 CM)⁠ → cria ⁠ORG-004⁠ em ⁠LOC-007⁠ (⁠GL-013⁠) e fortalece ⁠ORG-007⁠ em ⁠LOC-006⁠ → conecta-se ao pilar oculto sob ⁠LOC-009⁠ (⁠NPC-014⁠) → gera vibrações em ⁠1519 CM⁠ e ⁠EVT-006⁠ → rastreada por ⁠ITEM-003⁠ (Sino) e ⁠ITEM-006⁠ (Bússola de Dois Ponteiros com ⁠NPC-010⁠) → ameaçada pelo fanático Irmão Caelo.
+2. Cadeia da Noite da Tinta Queimada (⁠MYS-004⁠):
+⁠1439 CM (incêndio no North Blue)⁠ → apaga ⁠LOC-008⁠ (criando ⁠ORG-006⁠, ⁠NPC-013⁠ em ⁠1441 CM⁠) → deixa ⁠ITEM-018⁠ (Caderno-Chave) disperso entre ⁠LOC-001⁠ (píer velho), ⁠LOC-003⁠ (⁠NPC-003⁠) e ⁠LOC-005⁠ (⁠NPC-007⁠ / ⁠ORG-002⁠) → ameaçado por ⁠EVT-003⁠ e ⁠EVT-005⁠.
+3. Cadeia da Manopla Arcana ⁠1/1⁠ (⁠MYS-008⁠):
+⁠CHAR-002⁠ (Helena Mourão) descarta protótipo falho em ⁠LOC-012⁠ → busca liga rara ⁠ITEM-007⁠ em ⁠LOC-004⁠ (⁠NPC-005⁠ / ⁠ORG-005⁠, afetada por ⁠EVT-004⁠) + cristais ⁠ITEM-008⁠ em ⁠LOC-009⁠ (afetada por ⁠EVT-008⁠) → mantendo a trava canônica de que ⁠ITEM-001⁠ não existe pronta no Dia 1.
+4. Cadeia Financeira e Corrupção Naval (⁠MYS-005⁠):
+⁠Tratado da Balança de Prata (1318 CM)⁠ → consolida ⁠ORG-001⁠ em ⁠LOC-002⁠ (⁠NPC-002⁠) → alvo de desvio pelo Comodoro Artur Vilela usando ⁠ORG-003⁠ e ⁠NPC-006⁠ → gera ⁠EVT-002⁠ e se cruza com ⁠ITEM-015⁠ (⁠EVT-009⁠ / ⁠MYS-007⁠) e ⁠ORG-010⁠.
+3. Glossário Essencial
+￼ ⁠CM⁠ (Calendário Marítimo): Sistema oficial de datação; o Dia 1 da campanha ocorre em ⁠1522 CM⁠.
+￼ ⁠B$⁠ (Belli-Prata): Moeda portuária unificada em ⁠1318 CM⁠, escalonada por ⁠SEA_ECONOMY_MULTIPLIERS⁠.
+￼ Anel Zero: Submundo clandestino de leilões sob os cais de ⁠LOC-002⁠.
+￼ Ferro Negro: Liga vulcânica de ⁠LOC-007⁠ usada para conter energia amaldiçoada.
+￼ Doutrina da Cinza Medida: Filosofia segundo a qual descontrole emocional alimenta anomalias energéticas.
+￼ Sete Campanários de Ressonância: Estruturas mitológicas da Era I associadas à estabilização energética planetária (⁠MYS-001⁠).
+4. Matriz de Consistência e Auditoria Final (Fase 18)
+Verificação
+Severidade Potencial
+Resultado Auditado
+Status / Ação
+Preservação de CANON_CORE_CHARACTERS e WORLD_LORE_GENERAL
+CRÍTICO
+0 substituições, 0 resets, 0 contradições com o único oceano sem multiverso.
+APROVADO
+Preservação de trava da Manopla Arcana 1/1
+CRÍTICO
+ITEM-001 explicitamente marcada como projeto futuro incompleto no Dia 1.
+APROVADO
+Preservação de raridade de Akuma no Mi (260M–5B B$)
+CRÍTICO
+Nenhuma fruta distribuída gratuitamente; fraude ITEM-015 reforça a raridade.
+APROVADO
+Colisão de nomes entre personagens novos e canônicos
+ALTO
+Detectado e corrigido durante redação do VOL03/VOL04: Abade de LOC-006 fixado como Haruki Nishi (NPC-009), evitando colisão com CH-0002 Satoru Gojo.
+CORRIGIDO
+Cronologia (Ano 1522 CM vs. Dia 1+)
+MODERADO
+Harmonizado em CONF-01: Dia 1 inicia na estação das monções de 1522 CM.
+APROVADO
+Escalonamento de ameaça (PD vs. EI vs. IP)
+MODERADO
+NPCs civis (NPC-001, NPC-002, NPC-011) preservam força realista e relevância alta via economia/saúde/política.
+APROVADO
+Separação Verdade do Autor vs. Conhecimento
+ALTO
+Todos os 10 mistérios (MYS-001..010) trazem colunas distintas para verdade interna e saber conhecido.
+APROVADO
+Unicidade de IDs e integridade de referências cruzadas
+BAIXO
+Auditado programaticamente via expansao_colossal_db.json (116 IDs únicos, 0 duplicatas).
+APROVADO
+
+5. Relatório de Preservação & Próximos Passos Opcionais
+￼ O que foi criado: 10 volumes estruturados (⁠VOL01⁠ a ⁠VOL10⁠) + base JSON validada (⁠expansao_colossal_db.json⁠), totalizando 116 entidades originais interconectadas (⁠12⁠ ilhas, ⁠16⁠ personagens/NPCs, ⁠8⁠ sistemas, ⁠8⁠ passivas, ⁠24⁠ técnicas, ⁠18⁠ itens/relíquias, ⁠10⁠ organizações, ⁠10⁠ eventos, ⁠10⁠ mistérios).
+￼ O que permaneceu 100% intocado: ⁠uma-vida-de-pirata.html⁠ (build v4.1.0, ⁠991/1000⁠, ⁠16/16⁠ suítes verdes, ⁠sha256: 96613017493f⁠), início limpo e travas canônicas.
+￼ Pendente opcional (não executado silenciosamente): injetar essas 116 entidades diretamente como um novo catálogo ⁠window.UVP_EXPANSAO_COLOSSAL⁠ no HTML do jogo (somente se você desejar integrá-las ao Códex jogável).

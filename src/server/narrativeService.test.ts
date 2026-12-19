@@ -1,0 +1,134 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {
+  NARRATIVE_MODEL,
+  generateAiNarration,
+  isGeminiConfigured,
+  resetNarrateRateLimits,
+  sanitizeAiNarration,
+  sanitizeNarrativeText,
+  validateNarrateRequest,
+} from './narrativeService';
+
+test('sanitizeNarrativeText removes HTML, spoilers, and EXCL-001..005 tokens', () => {
+  const dirty = '<script>alert(1)</script> Em 1522 CM após timeskip no multiverso, authorTruth trueVersion EXCL-001 apareceu.';
+  const clean = sanitizeNarrativeText(dirty);
+  assert.equal(clean.includes('<script>'), false);
+  assert.equal(/\b1522\b/.test(clean), false);
+  assert.equal(/\bCM\b/.test(clean), false);
+  assert.equal(/timeskip/i.test(clean), false);
+  assert.equal(/authorTruth/i.test(clean), false);
+  assert.equal(/trueVersion/i.test(clean), false);
+  assert.equal(/EXCL-001/i.test(clean), false);
+  assert.equal(clean.includes('único oceano'), true);
+});
+
+test('validateNarrateRequest rejects invalid payloads and GM secret fields', () => {
+  assert.equal(validateNarrateRequest(null).ok, false);
+  assert.equal(validateNarrateRequest({ captainName: 'Kairo' }).ok, false);
+  const gmAttempt = validateNarrateRequest({
+    captainName: 'Kairo',
+    location: 'Enseada da Bruma Serena',
+    authorTruth: 'Segredo proibido',
+  });
+  assert.equal(gmAttempt.ok, false);
+
+  const valid = validateNarrateRequest({
+    captainName: 'Kairo',
+    location: 'Enseada da Bruma Serena',
+    worldDay: 4,
+    sceneNumber: 2,
+    liveNpcNames: ['Bram', 'Kora'],
+    hull: 150,
+  });
+  assert.equal(valid.ok, true);
+  if (valid.ok) {
+    assert.equal(valid.data.hull, 100);
+    assert.deepEqual(valid.data.liveNpcNames, ['Bram', 'Kora']);
+  }
+});
+
+test('isGeminiConfigured treats empty and placeholder keys as unconfigured', () => {
+  assert.equal(isGeminiConfigured({}), false);
+  assert.equal(isGeminiConfigured({ GEMINI_API_KEY: 'MY_GEMINI_API_KEY' }), false);
+  assert.equal(isGeminiConfigured({ GEMINI_API_KEY: 'short' }), false);
+  assert.equal(isGeminiConfigured({ GEMINI_API_KEY: 'real-server-key-value-12345' }), true);
+});
+
+test('generateAiNarration returns honest 503 when GEMINI_API_KEY is absent', async () => {
+  resetNarrateRateLimits();
+  const res = await generateAiNarration(
+    { captainName: 'Kairo', location: 'Enseada da Bruma Serena' },
+    { env: {}, clientKey: 'test-unconfigured' }
+  );
+  assert.equal(res.ok, false);
+  assert.equal(res.status, 503);
+  assert.equal(res.code, 'AI_NOT_CONFIGURED');
+});
+
+test('generateAiNarration calls Interactions API contract with gemini-helium + store:false and sanitizes output', async () => {
+  resetNarrateRateLimits();
+  const capturedCalls: Record<string, unknown>[] = [];
+  const res = await generateAiNarration(
+    {
+      captainName: 'Kairo',
+      location: 'Enseada da Bruma Serena',
+      sea: 'East Blue',
+      worldDay: 3,
+      sceneNumber: 2,
+      liveNpcNames: ['Mestre Daro'],
+    },
+    {
+      clientKey: 'test-valid',
+      createInteraction: async (params) => {
+        capturedCalls.push(params);
+        return {
+          output_text: JSON.stringify({
+            atmosphericParagraph: '<b>Bruma</b> cobre o cais em 1522 CM enquanto Mestre Daro observa a maré.',
+            captainLine: 'Ninguém recua diante da ressaca!',
+            worldHook: 'Rumores falam de navios sem bandeira sem authorTruth.',
+          }),
+        };
+      },
+    }
+  );
+  assert.equal(res.ok, true);
+  assert.equal(res.status, 200);
+  assert.equal(res.model, NARRATIVE_MODEL);
+  assert.equal(capturedCalls.length, 1);
+  assert.equal(capturedCalls[0].model, 'gemini-helium');
+  assert.equal(capturedCalls[0].store, false);
+  assert.ok(res.narration);
+  assert.equal(res.narration!.atmosphericParagraph.includes('<b>'), false);
+  assert.equal(/\b1522\b/.test(res.narration!.atmosphericParagraph), false);
+  assert.equal(/authorTruth/i.test(res.narration!.worldHook), false);
+});
+
+test('generateAiNarration handles malformed JSON and rate limiting cleanly', async () => {
+  resetNarrateRateLimits();
+  const badJson = await generateAiNarration(
+    { captainName: 'Kairo', location: 'Enseada da Bruma Serena' },
+    {
+      clientKey: 'test-bad-json',
+      createInteraction: async () => ({ output_text: 'not-valid-json' }),
+    }
+  );
+  assert.equal(badJson.ok, false);
+  assert.equal(badJson.status, 502);
+  assert.equal(badJson.code, 'MALFORMED_AI_JSON');
+
+  // Verify sanitizeAiNarration rejects incomplete payload
+  assert.equal(sanitizeAiNarration({ atmosphericParagraph: 'only one field' }), null);
+
+  // Verify rate limit triggers after 20 requests in window
+  resetNarrateRateLimits();
+  let lastStatus = 200;
+  for (let i = 0; i < 21; i += 1) {
+    const r = await generateAiNarration(
+      { captainName: 'Kairo', location: 'Enseada da Bruma Serena' },
+      { env: {}, clientKey: 'burst-client' }
+    );
+    lastStatus = r.status;
+  }
+  assert.equal(lastStatus, 429);
+});

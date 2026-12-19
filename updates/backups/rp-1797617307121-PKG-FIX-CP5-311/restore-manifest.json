@@ -1,0 +1,16 @@
+{
+  "restoreId": "rp-1797617307121-PKG-FIX-CP5-311",
+  "pkgId": "PKG-FIX-CP5-311",
+  "createdAt": "2026-12-18T18:08:27.147Z",
+  "previousVersion": "3.1.0",
+  "codeFiles": [
+    {
+      "path": "public/game.html",
+      "existed": true,
+      "sha256": "88cdccd4d3490800ab6d88a39bf1802766aa3077e3d14f5b9860657943306b91"
+    }
+  ],
+  "dataBackupPath": "updates/backups/rp-1797617307121-PKG-FIX-CP5-311/data-backup.json",
+  "codeBackupSha256": "e4dfa504c718871651fabb8a605c562729bc0da77580d2e8f4903d6a23fb0fd0",
+  "dataBackupSha256": "050a4a293d6b61cbe0d4f34010aa6c209fa5987f8c5610c220e9e7687f89ec42"
+}
