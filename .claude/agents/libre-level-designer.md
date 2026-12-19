@@ -1,5 +1,5 @@
 ---
-name: level-designer
+name: libre-level-designer
 description: "Use this agent when building or reviewing game levels: greyboxing, Godot or Unity TileMap setup, modular kit design, navigation mesh baking, zone streaming, or environmental storytelling. It keeps levels readable before they are beautiful and ties layout decisions to implementation."
 model: inherit
 ---
