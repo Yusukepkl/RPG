@@ -1,7 +1,8 @@
 import { spawn } from 'node:child_process';
 import assert from 'node:assert/strict';
+import { requireChrome } from './lib/chrome-path.mjs';
 
-const CHROME_PATH = '/ms-playwright/chrome-headless-shell-linux64/chrome-headless-shell';
+const CHROME_PATH = requireChrome();
 const BASE_URL = 'http://localhost:3000';
 
 class CdpClient {

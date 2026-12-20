@@ -5,7 +5,11 @@ import vm from 'node:vm';
 import assert from 'node:assert/strict';
 import { bootGameInIsolatedVm, sha256 } from './update-engine.mjs';
 
-const mode = process.argv[2] || 'capture'; // 'capture' | 'verify'
+const mode = process.argv[2]; // 'capture' (regrava o baseline versionado) | 'verify' (só compara)
+if (mode !== 'capture' && mode !== 'verify') {
+  console.error('Uso: node scripts/test-baseline-characterization.mjs <verify|capture>\n  verify  compara o jogo atual com updates/audits/baseline-v410-snapshot.json (seguro)\n  capture REGRAVA o baseline versionado; use só ao mudar o baseline de propósito');
+  process.exit(2);
+}
 const rootDir = process.cwd();
 const htmlPath = path.join(rootDir, 'public', 'game.html');
 const baselinePath = path.join(rootDir, 'updates', 'audits', 'baseline-v410-snapshot.json');

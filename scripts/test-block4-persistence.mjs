@@ -8,9 +8,10 @@ import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
 import { spawn } from 'node:child_process';
+import { requireChrome } from './lib/chrome-path.mjs';
 
 const ROOT = process.cwd();
-const CHROME_PATH = '/ms-playwright/chrome-headless-shell-linux64/chrome-headless-shell';
+const CHROME_PATH = requireChrome();
 const MODULES = [
   '01-state-and-world-catalogs.js',
   '02-rules-and-power-catalogs.js',
