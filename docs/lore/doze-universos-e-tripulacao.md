@@ -365,9 +365,9 @@ uma segunda função). A subclasse pode ser outra classe: `Cozinheiro/Combatente
 
 | # | Classe | O que faz a bordo | Subclasses sugeridas | Afinidades que combinam |
 |---|---|---|---|---|
-| 1 | **Capitão** | Decide o rumo, negocia, segura o moral | Estrategista, Diplomata, Corpo a Corpo, Carismático | Haki (Conquistador), Ki, Reiatsu |
+| 1 | **Capitão** | Decide o rumo, negocia, segura o moral | Estrategista, Diplomata, Corpo a Corpo, Carismático (ou qualquer outra classe: Capitão/Espadachim) | Haki (Conquistador), Ki, Reiatsu |
 | 2 | **Combatente** | Linha de frente nas abordagens | Espadachim, Lutador, Brutamontes, Duelista | Reiatsu, Respiração, Ferro Negro, Ki |
-| 3 | **Atirador** | Fogo à distância e artilharia | Franco-atirador, Artilheiro, Arqueiro, Arcano | Mana, Fator Mutante (rajada), Arsenal |
+| 3 | **Atirador** | Fogo à distância e artilharia | Franco-atirador, Artilheiro, Arqueiro, Arcano, Sabotador | Mana, Fator Mutante (rajada), Arsenal |
 | 4 | **Navegador** | Rota, mapas, clima e correntes | Meteorologista, Cartógrafo, Astrônomo | Chakra (vento/água), Mana, Haki (Observação) |
 | 5 | **Inventor** | Engenhos, armas e protótipos | Engenheiro, Armeiro, Alquimista, Artífice de Pólvora | Alquimia, Arsenal, Fator Mutante (magnetismo) |
 | 6 | **Carpinteiro Naval** | Casco, mastros e reparos | Mestre de Casco, Forjador, Calafate | Alquimia, Ferro Negro |
@@ -376,7 +376,7 @@ uma segunda função). A subclasse pode ser outra classe: `Cozinheiro/Combatente
 | 9 | **Timoneiro** | Manobra, abordagem e fuga | Piloto de Tempestade, Amarrador, Abordador | Chakra, Nen, Haki |
 | 10 | **Vigia** | Batedor, espião e sentinela | Batedor, Infiltrador, Sentinela, Caçador | Nen (Zetsu/En), Haki (Observação), Arsenal |
 | 11 | **Músico** | Moral, crônica, voz da tripulação | Cronista, Diplomata, Bardo de Guerra | Mana, Reiatsu (kidō recitado), Nen |
-| 12 | **Especialista** | Uma função que só esse tripulante tem | Arqueólogo, Exorcista, Detetive, Selador, Caçador de Recompensas | Qualquer uma |
+| 12 | **Especialista** | Uma função que só esse tripulante tem | Arqueólogo, Exorcista, Detetive, Selador, Estrategista, Caçador de Recompensas | Qualquer uma |
 
 **Regras de classe para o narrador:**
 
@@ -404,7 +404,45 @@ uma segunda função). A subclasse pode ser outra classe: `Cozinheiro/Combatente
    (nunca muitos), que a prosa mostra antes do número.
 6. **Respeita o estágio?** Nada acima do estágio atual sem treino em cena.
 
-## 7. Fontes consultadas
+## 7. Proposta: tripulantes e bandos ajustados à lore
+
+Tabela para a auditoria aplicar nos dados (`hydrateCanonRulesAndSupernovas` e
+`buildDefaultSupernovaCrews` em `02-rules-and-power-catalogs.js`, `CREW_PERSONAS`
+em `07-narrative-engine.js`). Os nomes ficam iguais: só mudam classe, tradição e
+afinidade. Quem tem Akuma no Mi nos dados mantém a fruta e ganha uma afinidade
+ao lado, como na criação do jogador.
+
+### 7.1 Tripulantes conhecidos do jogador (sem ordem de entrada)
+
+| Atual | Novo valor | Motivo de lore |
+|---|---|---|
+| Kaelen Vento-Cortado · Espadachim · ref. "Yasuo (League of Legends)" | `Combatente/Espadachim` · Clãs de Selos (Naruto) · afinidade Chakra (vento) | League of Legends não é um dos 12 universos. Lâmina de vento e muralha cabem nas técnicas Lâmina de Vento e Muralha de Terra do chakra. |
+| Tavio Mira-Certa · Atirador · "Atirador Arcano" | `Atirador/Arcano` · Reinos de Grimórios (Black Clover) · afinidade Mana | O título "Arcano" pede mana; a manopla da Mina vira o foco que molda o disparo, no lugar de um grimório. |
+| Sora Maré-Alta · Navegadora | `Navegador/Meteorologista` · Corsários (One Piece) · afinidade Haki (Observação) | "Aquela que Enganou o Mar" combina com ler intenções e o próprio mar antes de todos. |
+| Mina Forja-Fina · Inventora | `Inventor/Alquimista` · Oficinas da Troca Equivalente (FMA) · afinidade Alquimia | A manopla protótipo nasce de transmutação; explica por que ela vira ameaça ao Governo. |
+| Hiro · Tripulante-Chave · Navegação & Apoio | `Timoneiro/Amarrador` · sem afinidade | Já cuida de leme e amarras nas falas; não precisa de poder. |
+
+Os títulos futuros (alcunhas) continuam como ganchos, não como eventos travados.
+
+### 7.2 Bandos rivais (as 10 tripulações jovens)
+
+| Bando (id) | Tripulante: classe atual → Classe/Subclasse | Tradição e afinidade | Motivo de lore |
+|---|---|---|---|
+| Corsários da Lâmina Cinza (`sn-01`) | Riven Kael: Capitão/Duelista → `Capitão/Duelista` · Dante Vesper: Imediato/Estrategista → `Especialista/Estrategista` | Dojôs da Lâmina Espiritual (Bleach) · Reiatsu | Ex-duelistas de arquipélago: esgrima com lâmina de nome próprio. |
+| Bando do Selo Carmesim (`sn-02`) | Renzo Kuro: Capitão/Shinobi Naval → `Capitão/Selador` · Aya Shinkai: Apoio → `Especialista/Selador` | Clãs de Selos (Naruto) · Chakra; Aya mantém a Paramecia | O texto já diz "ilha de cultura shinobi". |
+| Matilha de Bronze (`sn-03`) | Bram Orlov: Capitão/Lutador → `Capitão/Lutador` | Ilhas-Templo de Ki (Dragon Ball) · Ki | Boxe de ferro e convés: ki como disciplina de operário. |
+| Filhos do Eclipse (`sn-04`) | Nyxia Sol: Capitã/Ocultista → `Capitão/Exorcista` · Corvo Bell: Atirador → `Atirador/Franco-atirador` | Conventos de Barreiras (Jujutsu) · Energia Amaldiçoada; Nyxia mantém a Paramecia | Navegam à noite atrás de artefatos: maldições e barreiras. |
+| Galeão dos Sete Nós (`sn-05`) | Ciro Valen: Capitão/Oficial Desertor → `Capitão/Estrategista` | Corsários (One Piece) · Haki | Desertor da Marinha: aprendeu Haki no serviço. |
+| Bruma de Esmeralda (`sn-06`) | Lira Maren: Capitã/Espadachim → `Capitão/Espadachim` · Vex Hallow: Alquimista/Combatente → `Inventor/Combatente` | Guildas de Caçadores (HxH) · Nen (Zetsu para infiltração); Vex: Alquimia + mantém a Zoan | Espionagem e fuga casam com fechar a aura. |
+| Fornalha do Sul (`sn-07`) | Krag Ferreiro: Capitão/Mestre de Martelo → `Capitão/Brutamontes` · Tessa Brasa: Artilheira/Engenheira → `Atirador/Artilheiro` | Fortalezas do Ferro Negro (Berserk) · Vontade de Ferro | "Armas artesanais e combate físico acima de fruta" é o Ferro Negro. |
+| Coroa Quebrada (`sn-08`) | Alec Draven: Capitão/Guerreiro → `Capitão/Combatente` | Serras da Respiração (Demon Slayer) · Respiração | Nobres rebeldes com sabre: formas de espada treinadas em família. |
+| Sereias da Fenda (`sn-09`) | Naiara Costa: Capitã/Navegadora-Combatente → `Capitão/Navegador` · Orin Sal: Vigia/Atirador → `Vigia/Atirador` | Atóis dos Despertos (X-Men) · Fator Mutante (respirar e enxergar no fundo) | Mergulho onde barcos comuns afundam pede um dom do corpo. |
+| Rouxinóis de Pólvora (`sn-10`) | Juno Faísca: Capitã/Lutadora → `Capitão/Lutador` · Bento Mirante: Atirador/Sabotador → `Atirador/Sabotador` | Portos de Detetives (DC) · Arsenal do Vigilante | Pólvora, fumaça e ricochete são equipamento, não energia. |
+
+Assim os 10 bandos cobrem 10 tradições diferentes. Mana (Black Clover) e Alquimia
+(FMA) aparecem na tripulação do jogador (Tavio e Mina), e Vex também usa Alquimia.
+
+## 8. Fontes consultadas
 
 Os textos acima são paráfrases próprias. Nenhum trecho foi copiado das obras ou
 das wikis. Para conferir detalhes, consulte:
