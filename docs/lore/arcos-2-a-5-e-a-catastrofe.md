@@ -184,7 +184,7 @@ acontecem sempre:
 | C7 | O bando escapa da região do arco 5. | O navio sai do arquipélago com o bando; o custo varia (navio avariado, ferimentos de até 5 dias, um tripulante que não é Supernova pode ser capturado e virar gancho de resgate). |
 | C8 | A verdade fica escondida como mistério. | Entrada `MYS` dinâmica com a verdade só para o mestre, até o jogador descobrir. |
 
-**Leitura adotada (em aberto num card de decisão):** a catástrofe é armação
+**Decidido pelo Jhon (2026-12-20, 08:22):** a catástrofe é armação
 (C1, C2), e a entrada na Pior Geração vem do ato real do capitão (C3). Assim valem
 as duas decisões já tomadas: "não é culpa do bando" e "entra na Pior Geração por
 algo que fizer contra o Governo".
