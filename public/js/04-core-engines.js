@@ -334,10 +334,8 @@ function pulseLivingWorld(sourceLabel = 'manual') {
     const living = (adv.livingWorld && adv.livingWorld[adv.livingWorld.length - 1]) || {};
     res = Object.assign({ ok: true }, living, { worldDay: state.worldDay });
   } else {
-    // Sem o módulo 11 (testes isolados): avança o relógio aqui mesmo.
-    state.worldDay += 1;
-    res = stepLivingWorldDay(src, null);
-    if (typeof saveState === 'function') saveState();
+    // advanceDays (módulo 11) é o único comando de tempo; sem ele o dia não avança.
+    return { ok: false, error: 'Relógio mundial (UVP_WORLD_SIM) indisponível.' };
   }
   if (!res.triggeredRandom) {
     updateHeader();
@@ -675,7 +673,28 @@ function advanceCrewStaminaAndFreeWill() {
   });
 }
 
+/**
+ * Refaz o índice da memória vetorial e grava o resumo em state.vectorIndex, dentro de uma
+ * transação (junta-se à do chamador, se houver).
+ * @returns {number} quantos documentos foram indexados
+ */
 function syncVectorMemory() {
+  if (typeof window !== 'undefined' && window.UVP_TRANSACTION_ENGINE && typeof window.UVP_TRANSACTION_ENGINE.run === 'function') {
+    let count = 0;
+    window.UVP_TRANSACTION_ENGINE.run({
+      name: 'Sincronizar memória vetorial',
+      engines: ['UVP_VECTOR_MEMORY'],
+      execute: () => { count = _syncVectorMemoryInTx(); return true; }
+    });
+    return count;
+  }
+  const count = _syncVectorMemoryInTx();
+  saveState();
+  return count;
+}
+
+/** Corpo de syncVectorMemory; só chamado dentro da transação dela (ou sem motor, em teste isolado). */
+function _syncVectorMemoryInTx() {
   ensureVideoIntegrationState();
   if (typeof window !== 'undefined' && window.UVP_VECTOR_MEMORY && typeof window.UVP_VECTOR_MEMORY.rebuildIndex === 'function') {
     const count = window.UVP_VECTOR_MEMORY.rebuildIndex('syncVectorMemory');
@@ -692,7 +711,6 @@ function syncVectorMemory() {
       importance: d.importance || 3
     }));
     addLedger('MEMORIA', `Memória Vetorial Unificada (UVP_VECTOR_MEMORY v${stats.version}) sincronizada: ${count} documentos (${stats.publicCount} públicos · ${stats.gmOnlyCount} GM · ${stats.vocabSize} termos).`);
-    saveState();
     return count;
   }
   const docs = [];
@@ -718,7 +736,6 @@ function syncVectorMemory() {
   (state.npcs || []).forEach(n => push('longa', 'personagem', n.name, n.name, `${n.role || ''} ${n.culture || ''} ${n.memoryNote || ''}`, 3));
   state.vectorIndex = docs;
   addLedger('MEMORIA', `Índice vetorial sincronizado (fallback): ${docs.length} documentos.`);
-  saveState();
   return docs.length;
 }
 

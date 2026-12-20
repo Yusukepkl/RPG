@@ -11,8 +11,8 @@
     { id: 'diplomacy', title: 'Diplomacia, Facções & Reputação Regional', desc: 'Relógios de facção, repercussão no Morgans e postura das ilhas.' }
   ]);
 
-  function ensureState() {
-    if (typeof state === 'undefined' || !state) return null;
+  /** Valores iniciais das 5 fatias (save novo ou save antigo sem alguma delas). */
+  function fillMissingSlices() {
     if (!state.sys5Engines || typeof state.sys5Engines !== 'object') {
       state.sys5Engines = {};
     }
@@ -22,12 +22,49 @@
     if (!e.oceanWeather) e.oceanWeather = { barometricHpa: 1013, windKnots: 12, currentDirection: 'Nordeste', hazardLevel: 'Baixo', stormTimer: 0 };
     if (!e.crewAgency) e.crewAgency = { cohesion: 82, watchEfficiency: 90, lastAutonomousAct: 'Vigília revezada sem incidentes', unresolvedTension: 0 };
     if (!e.diplomacy) e.diplomacy = { activeTreaties: 0, bountyHeatTier: 1, regionalInfluence: 8, lastEnvoyNote: 'Nenhuma comitiva formal ainda' };
-    // Calor alfandegário é o mesmo do motor de economia (UVP_SLICES, módulo 01).
-    if (typeof UVP_SLICES !== 'undefined') UVP_SLICES.install(state);
-    return e;
+    return true;
   }
 
+  /**
+   * Fatias dos 5 motores (state.sys5Engines). Só escreve quando falta alguma, e então
+   * como estado derivado dentro de transação (junta-se à do chamador, se houver).
+   * @returns {object|null} state.sys5Engines
+   */
+  function ensureState() {
+    if (typeof state === 'undefined' || !state) return null;
+    const cur = state.sys5Engines;
+    const complete = cur && typeof cur === 'object' && cur.naval && cur.portEcology && cur.oceanWeather && cur.crewAgency && cur.diplomacy;
+    if (!complete) {
+      const eng = window.UVP_TRANSACTION_ENGINE;
+      if (eng && typeof eng.run === 'function') {
+        eng.run({ name: 'Motores sistêmicos: fatias iniciais', engines: ['UVP_SYSTEMIC_ENGINES'], derived: true, persist: false, execute: fillMissingSlices });
+      } else {
+        fillMissingSlices();
+      }
+    }
+    // Calor alfandegário é o mesmo do motor de economia (UVP_SLICES, módulo 01).
+    if (typeof UVP_SLICES !== 'undefined') UVP_SLICES.install(state);
+    return state.sys5Engines;
+  }
+
+  /**
+   * Roda um passo dos motores dentro de transação: junta-se à do chamador (cena e relógio
+   * já abrem uma) ou abre a sua quando chamado sozinho. Devolve o que o passo devolver.
+   */
+  function runStepTx(name, fn) {
+    const eng = window.UVP_TRANSACTION_ENGINE;
+    if (!eng || typeof eng.run !== 'function') return fn();
+    let out = null;
+    eng.run({ name, engines: ['UVP_SYSTEMIC_ENGINES'], execute: () => { out = fn(); return true; } });
+    return out;
+  }
+
+  /** Passo dos 5 motores por cena (chamado por advanceScene, módulo 07). */
   function stepOnScene(sceneNumber, label, meta) {
+    return runStepTx('Motores sistêmicos: cena ' + Number(sceneNumber || 1), () => stepOnSceneInTx(sceneNumber, label, meta));
+  }
+
+  function stepOnSceneInTx(sceneNumber, label, meta) {
     const e = ensureState();
     if (!e) return null;
     const n = Number(sceneNumber || 1);
@@ -86,12 +123,15 @@
     return e;
   }
 
+  /** Passo dos 5 motores por dia (chamado por stepLivingWorldDay, dentro de advanceDays). */
   function stepOnWorldPulse(sourceLabel) {
-    const e = ensureState();
-    if (!e) return null;
-    e.oceanWeather.currentDirection = ['Nordeste', 'Sudeste', 'Noroeste', 'Oeste'][(state.worldDay || 1) % 4];
-    e.portEcology.contrabandHeat = Math.max(0, e.portEcology.contrabandHeat - 2);
-    return e;
+    return runStepTx('Motores sistêmicos: dia (' + String(sourceLabel || 'mundo') + ')', () => {
+      const e = ensureState();
+      if (!e) return null;
+      e.oceanWeather.currentDirection = ['Nordeste', 'Sudeste', 'Noroeste', 'Oeste'][(state.worldDay || 1) % 4];
+      e.portEcology.contrabandHeat = Math.max(0, e.portEcology.contrabandHeat - 2);
+      return e;
+    });
   }
 
   function runSysTx(name, engines, fn, opts) {

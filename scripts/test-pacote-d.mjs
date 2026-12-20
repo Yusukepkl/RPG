@@ -7,6 +7,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
+import { installTxWriteGuard, summarizeWrites } from './lib/tx-write-guard.mjs';
 
 const ROOT = process.cwd();
 const MODULES = [
@@ -101,7 +102,7 @@ function boot(opts = {}) {
       removeItem: (k) => { storage.delete(k); }
     },
     indexedDB,
-    document: { body: makeEl(), head: makeEl(), documentElement: makeEl(), addEventListener() {}, getElementById: () => null, querySelector: () => null, querySelectorAll: () => [], createElement: makeEl },
+    document: { body: makeEl(), head: makeEl(), documentElement: makeEl(), addEventListener() {}, getElementById: () => makeEl(), querySelector: () => null, querySelectorAll: () => [], createElement: makeEl },
     location: { href: 'http://localhost:3000/game.html', pathname: '/game.html', search: '' },
     navigator: { userAgent: 'node-test-pacote-d' },
     fetch: async () => ({ ok: true, json: async () => ({}) }),
@@ -115,6 +116,17 @@ function boot(opts = {}) {
   vm.createContext(sb);
   for (const [name, code] of SOURCES) vm.runInContext(code, sb, { filename: name });
   const run = (code) => vm.runInContext(code, sb);
+  // Mesma hidratação de dados que o boot real faz no DOMContentLoaded (10-app-bootstrap.js).
+  run(`
+    if (typeof ensureItemsCatalog === 'function') ensureItemsCatalog();
+    if (typeof hydrateCanonRulesAndSupernovas === 'function') hydrateCanonRulesAndSupernovas();
+    if (typeof hydrateAllProfiles === 'function') hydrateAllProfiles();
+    ensureVideoIntegrationState();
+    ensureLongCampaignSystems();
+    UVP_SYSTEMIC_ENGINES.ensureState();
+    UVP_ENGINES_V6.ensureState();
+    if (window.UVP_WORLD_SYNC && typeof UVP_WORLD_SYNC.reconcileAll === 'function') UVP_WORLD_SYNC.reconcileAll();
+  `);
   return { sb, run, storage, idbBacking, indexedDB };
 }
 
@@ -268,6 +280,120 @@ await test('D1-08', 'Duplicar e exportar slot usam o formato único (envelope re
   assert.equal(env.run('UVP_STORE.exportAllSlotsBundle().slots.length'), 2);
   const bad = await env.run('UVP_STORE.duplicateSlot(2, 1)');
   assert.equal(bad.ok, false);
+});
+
+// ---------------------------------------------------------------------------
+// D2. Fatias com dono único sobrevivem ao save único
+// ---------------------------------------------------------------------------
+await test('D2-01', 'Depois de salvar e carregar o slot, os campos antigos continuam espelhos do dono', async () => {
+  const env = boot();
+  env.run(`state.meta.hull = 61; state.meta.supplies = 44; state.survivalState.water = 52; saveToCampaignSlot(1);`);
+  await flush(env);
+  env.run(`state.meta.hull = 99; state.meta.supplies = 99;`);
+  const res = await env.run('loadFromCampaignSlot(1)');
+  assert.equal(res.ok, true);
+  const snap = env.run(`({
+    hull: state.enginesV6.craft.wear.hull, metaHull: state.meta.hull, casco: state.shipParts.casco,
+    supplies: state.meta.supplies, rations: state.survivalState.rations, water: state.survivalState.water,
+    hullIsMirror: typeof Object.getOwnPropertyDescriptor(state.meta, 'hull').get === 'function'
+  })`);
+  assert.equal(snap.hull, 61);
+  assert.equal(snap.metaHull, 61);
+  assert.equal(snap.casco, 61);
+  assert.equal(snap.supplies, 44);
+  assert.equal(snap.rations, 44);
+  assert.equal(snap.water, 52);
+  assert.equal(snap.hullIsMirror, true);
+  env.run('state.shipParts.casco = 30');
+  assert.equal(env.run('state.enginesV6.craft.wear.hull'), 30, 'escrever no espelho grava no dono');
+});
+
+await test('D2-02', 'O envelope do slot grava o valor do dono (não o acessor) e o checksum confere', async () => {
+  const env = boot();
+  env.run('state.meta.hull = 47; saveToCampaignSlot(3);');
+  const envl = JSON.parse(env.storage.get('uvp_slot_3'));
+  assert.equal(envl.payload.enginesV6.craft.wear.hull, 47);
+  assert.equal(envl.payload.meta.hull, 47);
+  assert.equal(env.run('_uvpComputeFnv1a')(JSON.stringify(envl.payload)), envl.checksum);
+});
+
+await test('D2-03', 'Mapa único: a viagem parte da ilha atual (NOT_HERE) e o arco 1 trava o mar inicial', async () => {
+  const env = boot();
+  const here = env.run('state.islandCode');
+  const res = env.run(`UVP_VOYAGE_ENGINE.startVoyage('LOC-002', 'LOC-012', false)`);
+  assert.equal(res.ok, false);
+  assert.equal(res.code, 'NOT_HERE');
+  assert.equal(env.run('state.islandCode'), here, 'recusa não move o navio');
+  const landmarks = env.run('ATLAS_LANDMARKS.map(l => l.locId)');
+  assert.ok(landmarks.includes('LOC-001') && landmarks.includes('LOC-012'));
+  assert.equal(env.run(`state.enginesV6.voyage.currentLocId === state.islandCode || typeof state.enginesV6.voyage.currentLocId === 'string'`), true);
+});
+
+// ---------------------------------------------------------------------------
+// D3. Escritas de 04 e 05 dentro de transação
+// ---------------------------------------------------------------------------
+// A renderização (08/09) ainda cria estado e é o passo 12 da auditoria (PR F); aqui ela
+// é desligada para medir só o que 04 e 05 escrevem.
+await test('D3-01', 'Pulso, evento vivo, briga, memória vetorial e passos dos 5 motores só escrevem em transação', async () => {
+  const env = boot();
+  env.run(`state.meta.berries = 500000; renderAll = function () {}; updateHeader = function () {};`);
+  const guard = installTxWriteGuard(vm, env.sb, { ignore: [/^state\._uvpTxVersion$/, /^state\.txInfra(\.|$)/, /^state\.rulesAuditLog(\.|$)/, /^state\.timeControl(\.|$)/] });
+  const W = env.sb.window;
+  const actions = [
+    ['pulso autorizado (x3)', () => { for (let i = 0; i < 3; i++) env.run(`pulseLivingWorld('manual-autorizado')`); }],
+    ['pulso automático com a trava de tempo', () => env.run(`pulseLivingWorld('automático')`)],
+    ['relógio +5 dias', () => env.run(`UVP_WORLD_SIM.advanceDays(5, 'teste')`)],
+    ['evento vivo aleatório', () => env.run(`triggerRandomLivingEvent('teste')`)],
+    ['briga na tripulação', () => env.run('triggerCrewClash()')],
+    ['memória vetorial', () => env.run('syncVectorMemory()')],
+    ['5 motores: save antigo sem as fatias', () => {
+      W.UVP_TRANSACTION_ENGINE.run({ name: 'teste: save antigo', engines: ['TEST'], persist: false, execute: () => { env.run('delete state.sys5Engines'); return true; } });
+      W.UVP_SYSTEMIC_ENGINES.ensureState();
+    }],
+    ['5 motores: passo de cena chamado sozinho', () => W.UVP_SYSTEMIC_ENGINES.stepOnScene(3, 'combate no porto', {})],
+    ['5 motores: passo de dia chamado sozinho', () => W.UVP_SYSTEMIC_ENGINES.stepOnWorldPulse('teste')],
+    ['cena completa', () => env.run(`advanceScene('Teste', 'ok', { silentRender: true })`)]
+  ];
+  const leaks = [];
+  for (const [name, fn] of actions) {
+    guard.reset();
+    fn();
+    const w = guard.writes();
+    if (w.length) leaks.push(name + ': ' + summarizeWrites(w).slice(0, 4).join(' | '));
+  }
+  guard.uninstall();
+  assert.deepEqual(leaks, []);
+});
+
+await test('D3-02', 'Ensure dos 5 motores sobre save completo não muda a versão nem o histórico', async () => {
+  const env = boot();
+  env.run('UVP_SYSTEMIC_ENGINES.ensureState()');
+  const v0 = env.run('state._uvpTxVersion');
+  const h0 = env.run('UVP_TRANSACTION_ENGINE.getHistory().length');
+  env.run('UVP_SYSTEMIC_ENGINES.ensureState(); UVP_SYSTEMIC_ENGINES.getCompactBrief();');
+  env.run('delete state.sys5Engines.diplomacy; UVP_SYSTEMIC_ENGINES.ensureState();');
+  assert.equal(env.run('state._uvpTxVersion'), v0, 'fatia derivada não sobe a versão');
+  assert.equal(env.run('UVP_TRANSACTION_ENGINE.getHistory().length'), h0);
+  assert.equal(env.run('state.sys5Engines.diplomacy.activeTreaties'), 0);
+});
+
+await test('D3-03', 'Sem o relógio único (módulo 11) o pulso recusa, em vez de avançar o dia por fora', async () => {
+  const env = boot();
+  const day = env.run('state.worldDay');
+  env.sb.__sim = env.sb.window.UVP_WORLD_SIM;
+  env.run('window.UVP_WORLD_SIM = undefined');
+  const res = env.run(`pulseLivingWorld('manual-autorizado')`);
+  env.run('window.UVP_WORLD_SIM = __sim');
+  assert.equal(res.ok, false);
+  assert.equal(env.run('state.worldDay'), day);
+});
+
+await test('D3-04', 'Passo de cena dos 5 motores numa transação que falha é revertido', async () => {
+  const env = boot();
+  const before = env.run('JSON.stringify(state.sys5Engines)');
+  const res = env.run(`UVP_TRANSACTION_ENGINE.run({ name: 'teste', engines: ['TEST'], execute: () => { UVP_SYSTEMIC_ENGINES.stepOnScene(9, 'combate e abordagem', {}); throw new Error('falha simulada'); } })`);
+  assert.equal(res.ok, false);
+  assert.equal(env.run('JSON.stringify(state.sys5Engines)'), before);
 });
 
 const failed = results.filter(r => !r.ok);
