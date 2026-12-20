@@ -446,7 +446,7 @@
         : null;
       bodyHtml = health
         ? '<div class="space-y-2.5">' +
-            '<div class="text-[11px] text-slate-300 tabular-nums">Códex unificado: <strong>' + health.codex.uniqueIds + '/116</strong> · Referências órfãs: ' + health.codex.brokenRefsCount + ' · Spoilers públicos: ' + health.codex.spoilerLeaks.length + ' · Auditoria: <strong>' + escHtml(audLabel) + '</strong> · Travas: <strong>' + escHtml(locksLabel) + '</strong> · Idades: <strong>' + agesLabel + '</strong></div>' +
+            '<div class="text-[11px] text-slate-300 tabular-nums">Códex unificado: <strong>' + health.codex.uniqueIds + '/' + health.codex.totalEntries + '</strong> · Referências órfãs: ' + health.codex.brokenRefsCount + ' · Spoilers públicos: ' + health.codex.spoilerLeaks.length + ' · Auditoria: <strong>' + escHtml(audLabel) + '</strong> · Travas: <strong>' + escHtml(locksLabel) + '</strong> · Idades: <strong>' + agesLabel + '</strong></div>' +
             '<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-1.5">' +
               list.map(e => '<div class="p-2 rounded bg-slate-950 border border-slate-800 flex items-center justify-between text-[11px]"><span class="text-slate-200 font-mono truncate">' + escHtml(e.name) + '</span><span class="' + (e.integrated ? 'text-emerald-300' : 'text-amber-300') + '">' + escHtml(e.status) + '</span></div>').join('') +
             '</div>' +

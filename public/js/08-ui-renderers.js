@@ -1216,7 +1216,7 @@ function renderCodex() {
       <div class="flex flex-wrap items-center justify-between gap-2">
         <div>
           <h2 class="font-display text-lg font-bold text-amber-200">Códex de ${ALL_ISLANDS.length.toLocaleString('pt-BR')} Ilhas (Mesmo Mundo)</h2>
-          <p class="text-xs text-slate-400">Inclui ilhas de culturas Naruto, Jujutsu, Black Clover, X-Men e Heroicas — todas como rumor até visita.</p>
+          <p class="text-xs text-slate-400">Ilhas das 12 tradições do mundo único, com rank preso à faixa da região. Só Ilhas Secretas e Lendárias ficam como rumor até a visita.</p>
         </div>
         <div class="flex flex-wrap gap-2">
           <select id="codex-sea" class="px-2 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-xs text-slate-100">
@@ -3153,7 +3153,7 @@ function renderIslandDeepBackgroundHtml(m) {
 
 function renderMundoAtlasSection() {
   const islands = (typeof ALL_ISLANDS !== 'undefined') ? ALL_ISLANDS : [];
-  const seas = ['East Blue','North Blue','South Blue','West Blue','Grand Line','Novo Mundo'];
+  const seas = MAP_SEAS.slice();
   const seaCounts = {};
   seas.forEach(s => { seaCounts[s] = islands.filter(i => i.sea === s).length; });
 
@@ -3214,6 +3214,7 @@ function renderMundoAtlasSection() {
               <div class="flex flex-wrap items-center gap-1 text-[10px]">
                 <span class="pill !py-0 !px-1.5 ${m.visited ? 'bg-emerald-500/20 text-emerald-200' : 'bg-slate-800 text-slate-300'}">${esc(m.statusTag)}</span>
                 <span class="pill !py-0 !px-1.5 bg-slate-800 text-amber-200">Perigo ${m.danger}/5</span>
+                <span class="pill !py-0 !px-1.5 bg-slate-800 text-sky-200">Rank ${esc(m.tier || 'E')}</span>
                 <span class="pill !py-0 !px-1.5 bg-sky-500/15 text-sky-200">${esc(m.posture)}</span>
               </div>
               <div class="font-bold text-slate-100 text-sm">${esc(m.name)}</div>

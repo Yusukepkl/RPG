@@ -699,7 +699,29 @@ function hydrateCanonRulesAndSupernovas() {
   }
   applySupernovaLoreClasses(state.supernovaCrews);
   if (Array.isArray(state.fruits)) applyRankScaleToCatalogs([state.fruits]);
+  migrateLegacyCultures(state);
   if (!Array.isArray(state.quests)) state.quests = [];
+}
+
+/**
+ * Troca os nomes antigos de cultura (7 culturas) pelas 12 tradições em listas salvas.
+ * @param {object} st estado do jogo
+ * @returns {number} quantos registros mudaram
+ */
+function migrateLegacyCultures(st) {
+  if (!st || typeof normalizeCulture !== 'function') return 0;
+  let n = 0;
+  const fix = (o, key) => {
+    if (!o || typeof o[key] !== 'string' || !LEGACY_CULTURE_MAP[o[key]]) return;
+    o[key] = LEGACY_CULTURE_MAP[o[key]];
+    n++;
+  };
+  ['factions', 'otherCrews', 'npcs', 'crew', 'visitedIslands'].forEach(k => {
+    if (Array.isArray(st[k])) st[k].forEach(o => { fix(o, 'culture'); fix(o, 'origin'); });
+  });
+  ['shichibukai', 'yonkou', 'admirals'].forEach(k => { if (Array.isArray(st[k])) st[k].forEach(o => fix(o, 'origin')); });
+  if (st.currentIsland) fix(st.currentIsland, 'culture');
+  return n;
 }
 
 /**
@@ -862,7 +884,8 @@ function enrichIslandMetadata(isl) {
   const revealed = (typeof isIslandRevealed === 'function') ? isIslandRevealed(isl.code) : visited;
   const sea = isl.sea || 'East Blue';
   const baseDanger = sea === 'Novo Mundo' ? 4 : sea === 'Grand Line' ? 3 : 1;
-  const danger = Math.min(5, Math.max(1, Number(isl.danger || (baseDanger + (h % (sea === 'East Blue' ? 2 : 3))))));
+  // O perigo da ilha vai de 1 a 10 no catálogo; o atlas mostra em 5 estrelas (East Blue fica em 1–3, Novo Mundo em 4–5).
+  const danger = isl.danger ? Math.min(5, Math.max(1, Math.ceil(Number(isl.danger) / 2))) : Math.min(5, baseDanger + (h % (sea === 'East Blue' ? 2 : 3)));
   const corruption = 15 + (h % 75);
   const prosperity = 20 + ((h >>> 3) % 70);
   const gov = isl.government || ATLAS_GOVERNMENTS[(h >>> 5) % ATLAS_GOVERNMENTS.length];

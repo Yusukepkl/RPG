@@ -988,7 +988,7 @@
     const dupes = idx.entries.length - uniqueCount;
     const spoilerLeaks = idx.entries.filter(e => 'authorTruth' in e).map(e => e.id);
     return {
-      ok: dupes === 0 && spoilerLeaks.length === 0 && idx.entries.length === 116,
+      ok: dupes === 0 && spoilerLeaks.length === 0 && idx.entries.length === ((window.UVP_EXPANSAO_COLOSSAL && window.UVP_EXPANSAO_COLOSSAL.entityTotal) || 0),
       totalEntries: idx.entries.length,
       uniqueIds: uniqueCount,
       duplicates: dupes,
@@ -1305,7 +1305,7 @@
             locId: key,
             name: locMeta.name,
             sea: sea,
-            culture: locMeta.culture || 'One Piece (Clássica)',
+            culture: locMeta.culture || 'Corsários (One Piece)',
             danger: Number(locMeta.danger || 3),
             stance: locMeta.stance || 'neutra'
           };
@@ -1768,7 +1768,7 @@
 
     const fallbackIsl = (typeof ALL_ISLANDS !== 'undefined' && Array.isArray(ALL_ISLANDS) && ALL_ISLANDS[0])
       ? ALL_ISLANDS[0]
-      : { code: 'EB-001', name: 'Ilha Inicial', sea: 'East Blue', culture: 'One Piece (Clássica)' };
+      : { code: 'EB-001', name: 'Ilha Inicial', sea: 'East Blue', culture: 'Corsários (One Piece)' };
     const rawIsl = overrideIsland || (s && s.currentIsland) || fallbackIsl;
     const islandCode = String(rawIsl.code || '').toUpperCase();
     const islandName = String(rawIsl.name || (s && s.meta && s.meta.location) || fallbackIsl.name).trim();
@@ -2430,6 +2430,17 @@
 
   function pickArchetype(entityType, entity) {
     const e = entity || {};
+    // Tradição declarada vence a busca por palavras: CULTURES e POP_ARCHETYPES_12 seguem a mesma ordem
+    // dos 12 universos, e e.tradition pode ser o rótulo da cultura ou o id do sistema de poder.
+    if (typeof CULTURES !== 'undefined') {
+      const label = [e.tradition, e.culture].find(x => typeof x === 'string' && CULTURES.includes(x));
+      if (label && POP_ARCHETYPES_12[CULTURES.indexOf(label)]) return POP_ARCHETYPES_12[CULTURES.indexOf(label)];
+    }
+    if (e.tradition && typeof POWER_SYSTEMS_12 !== 'undefined') {
+      const sys = POWER_SYSTEMS_12.find(s => s.id === e.tradition);
+      const arch = sys ? POP_ARCHETYPES_12.find(a => a.id === sys.tradition) : null;
+      if (arch) return arch;
+    }
     const probe = [
       e.culture, e.origin, e.originType, e.kind, e.role, e.faction, e.name, e.item, e.title, e.sea, e.method, e.summary, e.background
     ].filter(Boolean).join(' ');
@@ -2563,7 +2574,7 @@
       id: 'world-overview-' + sea,
       name: 'Oceano Único — ' + sea,
       sea,
-      culture: (s && s.currentIsland && s.currentIsland.culture) || 'One Piece (Clássica)',
+      culture: (s && s.currentIsland && s.currentIsland.culture) || 'Corsários (One Piece)',
       background: baseOverview
     }, o);
     return Object.assign({}, bg, {
@@ -2577,7 +2588,7 @@
 
   function getAppAtmosphere(tabName, opts) {
     const s = (opts && opts.state) || (typeof state !== 'undefined' ? state : null);
-    const isl = (s && s.currentIsland) || (typeof ALL_ISLANDS !== 'undefined' && ALL_ISLANDS[0]) || { name: 'Enseada da Bruma Serena', sea: 'East Blue', culture: 'One Piece (Clássica)' };
+    const isl = (s && s.currentIsland) || (typeof ALL_ISLANDS !== 'undefined' && ALL_ISLANDS[0]) || { name: 'Enseada da Bruma Serena', sea: 'East Blue', culture: 'Corsários (One Piece)' };
     const bg = buildStructuredBackground('island', isl, { forGm: false });
     const weather = sanitizeBgStr((s && s.meta && s.meta.weather) || 'Brisa salgada');
     return {
@@ -2762,12 +2773,12 @@
   function getProceduralContextSnapshot(opts) {
     const o = opts || {};
     const s = o.state || (typeof state !== 'undefined' ? state : null);
-    const isl = (s && s.currentIsland) || (typeof ALL_ISLANDS !== 'undefined' && ALL_ISLANDS[0]) || { code: 'EB-001', name: 'Enseada da Bruma Serena', sea: 'East Blue', tier: 'E', culture: 'One Piece (Clássica)' };
+    const isl = (s && s.currentIsland) || (typeof ALL_ISLANDS !== 'undefined' && ALL_ISLANDS[0]) || { code: 'EB-001', name: 'Enseada da Bruma Serena', sea: 'East Blue', tier: 'E', culture: 'Corsários (One Piece)' };
     const sea = String(o.sea || isl.sea || (s && s.meta && s.meta.startingSea) || 'East Blue');
     const islandCode = String(o.islandCode || isl.code || 'EB-001');
     const islandName = String(o.islandName || isl.name || (s && s.meta && s.meta.location) || 'Ilha Inicial');
     const islandTier = String(isl.tier || 'E');
-    const islandCulture = String(isl.culture || 'One Piece (Clássica)');
+    const islandCulture = String(isl.culture || 'Corsários (One Piece)');
     const v6 = (s && s.enginesV6) || {};
     const isAtSea = Boolean((s && s.meta && s.meta.mode === 'sea') || (v6.voyage && v6.voyage.active));
     const worldDay = Number((s && s.worldDay) || 1);
@@ -2913,7 +2924,7 @@
           };
           const minaLore = (typeof knownAllyLoreClass === 'function') ? knownAllyLoreClass(minaCanon.name) : null;
           const bg = window.UVP_BACKGROUND_ENGINE
-            ? window.UVP_BACKGROUND_ENGINE.enrichEntity('crew', { id: minaCanon.id, name: minaCanon.name, role: minaCanon.role, culture: 'Alquimia/Espada (Outras)', summary: minaCanon.ref }, { forGm: false })
+            ? window.UVP_BACKGROUND_ENGINE.enrichEntity('crew', { id: minaCanon.id, name: minaCanon.name, role: minaCanon.role, culture: 'Oficinas da Troca (Fullmetal Alchemist)', summary: minaCanon.ref }, { forGm: false })
             : null;
           candidate = {
             id: 'proc-mina-forja-fina',
@@ -3818,7 +3829,7 @@
       });
     });
 
-    // 5. Ilha atual + visitadas + 116 entidades da Expansão Colossal (public vs gm_only!)
+    // 5. Ilha atual + visitadas + entidades da Expansão Colossal (public vs gm_only!)
     if (state.currentIsland) {
       const ci = state.currentIsland;
       const ibg = window.UVP_BACKGROUND_ENGINE ? window.UVP_BACKGROUND_ENGINE.enrichEntity('island', ci, { forGm: false }) : null;
@@ -4351,7 +4362,7 @@
           '<div class="p-2 rounded bg-slate-950 border border-slate-800">Transações: <strong>' + health.txStats.committed + '</strong> OK · ' + health.txStats.rolledBack + ' revertidas (v' + health.txStats.txVersion + ')</div>' +
           '<div class="p-2 rounded bg-slate-950 border border-slate-800">Event Bus: <strong>' + health.busStats.processed + '</strong> processados · ' + health.busStats.deduped + ' dedup</div>' +
           '<div class="p-2 rounded bg-slate-950 border border-slate-800">Grafo causal: <strong>' + health.causality.nodeCount + '</strong> nós · ' + (health.causality.ok ? 'íntegro' : 'alerta') + '</div>' +
-          '<div class="p-2 rounded bg-slate-950 border border-slate-800">Códex único: <strong>' + health.codex.uniqueIds + '/116</strong> · ' + health.codex.brokenRefsCount + ' refs órfãs</div>' +
+          '<div class="p-2 rounded bg-slate-950 border border-slate-800">Códex único: <strong>' + health.codex.uniqueIds + '/' + health.codex.totalEntries + '</strong> · ' + health.codex.brokenRefsCount + ' refs órfãs</div>' +
         '</div>' +
         '<div class="grid md:grid-cols-2 gap-3">' +
           '<div class="p-3 rounded bg-slate-950 border border-slate-800 space-y-1 max-h-44 overflow-y-auto scroll-thin">' +

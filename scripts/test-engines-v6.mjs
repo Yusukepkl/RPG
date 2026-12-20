@@ -86,12 +86,12 @@ function check(name, fn) {
   console.log('PASS:', name);
 }
 
-// 0. Base UVP_EXPANSAO_COLOSSAL frozen & 116 entities
-check('BASE UVP_EXPANSAO_COLOSSAL frozen (116 entities)', () => {
+// 0. Base UVP_EXPANSAO_COLOSSAL frozen & 118 entities (14 LOC com Homens-Peixe e Inferno)
+check('BASE UVP_EXPANSAO_COLOSSAL frozen (118 entities)', () => {
   const audit = sandbox.window.UVP_ENGINES_V6.selfAudit();
   assert.equal(audit.ok, true, 'selfAudit failed: ' + JSON.stringify(audit));
   assert.equal(audit.frozenReadOnly, true);
-  assert.equal(audit.totalEntities, 116);
+  assert.equal(audit.totalEntities, 118);
   assert.equal(audit.enginesReady.length, 9);
   const expAudit = sandbox.window.UVP_EXPANSAO_COLOSSAL.auditExpansao();
   assert.equal(expAudit.ok, true, 'expAudit failed: ' + JSON.stringify(expAudit.checks.filter(c => !c.ok)));

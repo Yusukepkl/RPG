@@ -31,14 +31,19 @@ function stepLivingWorldDay(sourceLabel = 'manual', tx = null) {
     if ((state.worldDay + idx) % 2 === 0) {
       c.power = Math.min(99, (c.power || 50) + 1);
       c.bounty = (c.bounty || 0) + 10000000;
-      c.tier = c.power >= 92 ? 'SSS' : c.power >= 84 ? 'SS' : c.power >= 74 ? 'S' : c.power >= 60 ? 'A' : c.power >= 48 ? 'B' : 'C';
     }
+    // Rank natural pelo poder; o rank mostrado fica na faixa do mar onde o bando está (REGION_DIFFICULTY).
+    const naturalTier = c.power >= 92 ? 'SSS' : c.power >= 84 ? 'SS' : c.power >= 74 ? 'S' : c.power >= 60 ? 'A' : c.power >= 48 ? 'B' : c.power >= 34 ? 'C' : c.power >= 24 ? 'D' : 'E';
+    c.tier = clampRankToRegion(naturalTier, c.sea);
     if ((state.worldDay + idx) % 4 === 0) {
       const gained = (state.worldDay % 2 === 0);
       c.members = Math.max(2, (c.members || 5) + (gained ? 1 : -1));
       c.status = gained ? `Recrutou 1 novo membro (${c.members} trip.).` : `Perdeu/saiu 1 membro após conflito (${c.members} trip.).`;
     } else if (c.clock === 0) {
-      c.sea = seasList[(state.worldDay + idx) % seasList.length];
+      // Só muda para um mar cuja faixa de rank comporta o bando (um bando do Novo Mundo não desce ao East Blue).
+      const fits = seasList.filter(sea => { const r = regionRankRange(sea); const i = RANK_TIERS.indexOf(naturalTier); return i >= RANK_TIERS.indexOf(r.min) && i <= RANK_TIERS.indexOf(r.max); });
+      if (fits.length) c.sea = fits[(state.worldDay + idx) % fits.length];
+      c.tier = clampRankToRegion(naturalTier, c.sea);
       c.status = `Mudou de rota para ${c.sea} (${c.tier}).`;
     } else {
       c.status = `Ativa em ${c.sea} · Poder ${c.power} (${c.tier}).`;

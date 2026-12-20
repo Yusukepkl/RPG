@@ -141,7 +141,7 @@ function runAudit() {
   if (new Set(actors).size !== actors.length) errors.push('Voz duplicada detectada.');
   const activeQ = state.quests.filter(q => q.status === 'ativa').length;
   if (activeQ > state.arc.activeMissionCap) errors.push(`Teto anti-arco-infinito excedido (${activeQ}/10).`);
-  if (ALL_ISLANDS.length !== 2200) errors.push(`Códex de ilhas fora de 2.200 (${ALL_ISLANDS.length}).`);
+  if (ALL_ISLANDS.length !== ISLANDS_TOTAL) errors.push(`Códex de ilhas fora de ${ISLANDS_TOTAL} (${ALL_ISLANDS.length}).`);
   // #2 Contradiction detector: dead NPC cannot be marked as eligible or reappear after death
   const deadNames = state.npcs.filter(n => n.alive === false).map(n => n.name.toLowerCase());
   for (const sc of (state.sceneHistory || []).slice(0, 1)) {
@@ -350,7 +350,7 @@ function run10SceneAuditBattery(reason = 'manual') {
   hydrateAllProfiles();
   const audit = runAudit();
   const checks = [
-    { name: 'Ilhas únicas (2.200)', ok: ALL_ISLANDS.length === 2200 && new Set(ALL_ISLANDS.map(i => i.name)).size === 2200 },
+    { name: `Ilhas únicas (${ISLANDS_TOTAL})`, ok: ALL_ISLANDS.length === ISLANDS_TOTAL && new Set(ALL_ISLANDS.map(i => i.name)).size === ISLANDS_TOTAL },
     { name: 'Personagens (2.000 · fatos concretos)', ok: CHARACTERS_2000.length === 2000 && CHARACTERS_2000.every(c => c.verifiedFactsOnly) },
     { name: 'Itens & Armas (5.000 · 0 personalidade)', ok: ITEMS_5000.length === 5000 && ITEMS_5000.every(i => !('personality' in i)) },
     { name: 'Manopla de energia no catálogo', ok: ITEMS_5000.some(i => i.kind === 'Manopla') },

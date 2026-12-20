@@ -12,7 +12,9 @@
     'South Blue': 1.4,
     'North Blue': 1.5,
     'Grand Line': 2.8,
-    'Novo Mundo': 6.5
+    'Ilha dos Homens-Peixe': 3.4,
+    'Novo Mundo': 6.5,
+    'Inferno': 9
   });
 
   function escHtml(v) {
@@ -220,7 +222,7 @@
         sea: sea,
         baseMult: getSeaMult(sea),
         priceMod: 1.0,
-        tariffPct: loc.sea === 'West Blue' ? 6 : loc.sea === 'East Blue' ? 5 : loc.sea === 'Novo Mundo' ? 14 : 9,
+        tariffPct: loc.sea === 'West Blue' ? 6 : loc.sea === 'East Blue' ? 5 : loc.sea === 'Novo Mundo' ? 14 : loc.sea === 'Inferno' ? 0 : 9,
         inspectionRiskPct: loc.id === 'LOC-001' ? 28 : loc.id === 'LOC-007' ? 85 : 20 + ((idx * 7) % 35),
         org003Presence: ['LOC-001', 'LOC-002', 'LOC-004', 'LOC-012'].includes(loc.id) ? 35 + ((idx * 11) % 30) : 10,
         stocks: {
@@ -1030,7 +1032,9 @@
   // ---------------------------------------------------------------------------
   // 4. UVP_NPC_BRAIN (P1 — Agenda Autônoma de NPC-001..014, CHAR-001 e CHAR-002)
   // ---------------------------------------------------------------------------
-  const LOC_IDS = ['LOC-001', 'LOC-002', 'LOC-003', 'LOC-004', 'LOC-005', 'LOC-006', 'LOC-007', 'LOC-008', 'LOC-009', 'LOC-010', 'LOC-011', 'LOC-012'];
+  // Destinos possíveis da agenda dos NPCs: todo local da superfície (o Inferno não entra na rotina de ninguém).
+  const LOC_IDS = Object.freeze(((getDb() && Array.isArray(getDb().locations)) ? getDb().locations : [])
+    .filter(l => l.region !== 'Inferno').map(l => l.id));
 
   function stepNpcDay(day) {
     const v = ensureState();
@@ -2883,7 +2887,7 @@
     } : {};
     const totalEntities = Object.values(counts).reduce((a, b) => a + b, 0);
     return {
-      ok: frozenOk && totalEntities === 116,
+      ok: frozenOk && totalEntities === (getExp() && getExp().entityTotal),
       version: '6.0.0',
       frozenReadOnly: frozenOk,
       totalEntities,

@@ -98,7 +98,7 @@ const characterization = JSON.parse(JSON.stringify(vm.runInContext(`(() => {
 assert.equal(boot.runtimeErrors.length, 0, 'Boot runtime errors: ' + JSON.stringify(boot.runtimeErrors));
 assert.equal(characterization.locksCount, EXPECTED_CANON_LOCKS);
 assert.equal(characterization.agesLocked, true);
-assert.equal(characterization.islandsCount, 2200);
+assert.equal(characterization.islandsCount, 2202); // 4 Blues + Grand Line + Novo Mundo + Ilha dos Homens-Peixe + Inferno
 assert.equal(characterization.itemsCount, 5000);
 assert.equal(characterization.charactersCount, 2000);
 assert.ok(characterization.batteryPassed >= 51, `Expected >=51 battery checks, got ${characterization.batteryPassed}`);

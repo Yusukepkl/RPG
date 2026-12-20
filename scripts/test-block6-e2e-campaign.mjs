@@ -473,7 +473,7 @@ try {
     assert.equal(res.integrityOk, true, 'Grafo causal deve permanecer 100% íntegro após estresse');
     assert.equal(res.enginesCount, 13);
     assert.equal(res.codexCached, true);
-    assert.equal(res.codexEntries, 116);
+    assert.equal(res.codexEntries, 118);
   });
 
   // =========================================================================

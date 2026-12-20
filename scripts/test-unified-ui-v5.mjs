@@ -220,7 +220,7 @@ t('04. renderMesa remove hosts legados e renderiza todos os 4 segmentos', () => 
     assert.ok(host.innerHTML.length > 100, `segmento ${seg} vazio`);
     assert.equal(sb.window.UVP_UNIFIED_PANELS.getActiveSegments().mesa, seg);
     if (seg === 'saude') {
-      assert.match(host.innerHTML, /116/);
+      assert.match(host.innerHTML, /118/);
       assert.match(host.innerHTML, /Era Única sem datas/);
       assert.match(host.innerHTML, /Nota Histórica de Cronologia/);
       assert.match(host.innerHTML, /1522 CM/);
