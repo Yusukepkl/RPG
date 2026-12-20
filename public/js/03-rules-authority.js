@@ -9765,6 +9765,17 @@ function purgeFictionalTestScenes() {
       }
     }
 
+    // 14. Uso de poder (POWER_USE): a técnica tem de ser do capitão, do estágio dele e caber na energia.
+    if (meta.actionType === 'POWER_USE' && meta.techniqueId) {
+      const pe = (typeof window !== 'undefined') ? window.UVP_POWER_ENGINE : null;
+      if (pe && typeof pe.checkTechnique === 'function') {
+        const chk = pe.checkTechnique(meta.techniqueId, { fruitSuppressed: Boolean(meta.fruitSuppressed) });
+        if (!chk.ok) violations.push({ code: chk.blockedByRule || 'POWER-USE', msg: chk.msg });
+      } else {
+        violations.push({ code: 'POWER-ENGINE-MISSING', msg: 'Motor de poderes indisponível: uso de técnica não pode ser validado.' });
+      }
+    }
+
     const ok = violations.length === 0;
     const entry = {
       at: new Date().toISOString(),

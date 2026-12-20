@@ -1896,6 +1896,69 @@ function fullRereadIntegration() {
       '</div>'
   });
 
+  /**
+   * Provedor dos 12 sistemas de poder (um por universo do mundo único) e da Akuma no Mi.
+   * Os registros são as técnicas de POWER_SYSTEMS_12 e AKUMA_POWER_SYSTEM (02); a regra de
+   * quem afeta quem vem de POWER_NATURE_MATRIX e é aplicada pelo UVP_POWER_ENGINE (11).
+   */
+  registerProvider({
+    id: 'power_systems_12',
+    label: 'Sistemas de Poder (12 afinidades + Akuma no Mi)',
+    shortLabel: 'Afinidades',
+    domainType: 'Afinidade do personagem com estágios de domínio',
+    energySource: 'Reserva própria de cada sistema (sobe com o estágio)',
+    schemaFields: ['id', 'name', 'systemLabel', 'universe', 'nature', 'stage', 'cost', 'kind', 'power', 'note'],
+    rulesSummary: 'Na criação: 1 afinidade, ou 1 fruta + 1 afinidade. A técnica exige estágio e energia. Nenhum poder anula todos os outros: o efeito depende da natureza da energia (ex.: Haki fere maldição, chakra não).',
+    filterALabel: 'Sistema',
+    filterBLabel: 'Estágio',
+    isBuiltIn: true,
+    getRecords: () => {
+      const out = [];
+      const systems = (typeof POWER_SYSTEMS_12 !== 'undefined' && Array.isArray(POWER_SYSTEMS_12)) ? POWER_SYSTEMS_12 : [];
+      systems.forEach(sys => (sys.techniques || []).forEach(t => out.push(Object.assign({
+        systemId: sys.id, systemLabel: sys.label, universe: sys.universe, nature: t.natureOverride || sys.nature
+      }, t))));
+      if (typeof AKUMA_POWER_SYSTEM !== 'undefined' && AKUMA_POWER_SYSTEM && AKUMA_POWER_SYSTEM.techniquesByType) {
+        Object.keys(AKUMA_POWER_SYSTEM.techniquesByType).forEach(type => (AKUMA_POWER_SYSTEM.techniquesByType[type] || []).forEach(t => out.push(Object.assign({
+          systemId: 'akuma_no_mi', systemLabel: 'Akuma no Mi (' + type + ')', universe: 'One Piece',
+          nature: (AKUMA_POWER_SYSTEM.natureByType && AKUMA_POWER_SYSTEM.natureByType[type]) || 'MATERIA'
+        }, t))));
+      }
+      return out;
+    },
+    getFilterAOptions: () => ['Todos'].concat(((typeof POWER_SYSTEMS_12 !== 'undefined') ? POWER_SYSTEMS_12 : []).map(s => s.label), ['Akuma no Mi']),
+    getFilterBOptions: () => ['Todos', '1', '2', '3', '4', '5'],
+    matchFilterA: (r, val) => val === 'Todos' || norm(r.systemLabel).includes(norm(val)),
+    matchFilterB: (r, val) => val === 'Todos' || String(r.stage) === String(val),
+    toCombatAdapter: (r) => ({
+      providerId: 'power_systems_12',
+      id: r.id,
+      name: r.name,
+      category: r.systemLabel + ' · ' + r.kind,
+      tier: 'Estágio ' + r.stage,
+      cost: r.cost + ' de energia',
+      limit: 'Exige estágio ' + r.stage + ' de domínio'
+    }),
+    renderCard: (r) =>
+      '<div class="uvp-pwr-card">' +
+        '<div class="flex items-start justify-between gap-2">' +
+          '<div class="font-semibold text-slate-100 leading-snug">' + escHtml(r.name) + '</div>' +
+          '<span class="font-mono text-xs text-amber-300 shrink-0">Estágio ' + escHtml(String(r.stage)) + '</span>' +
+        '</div>' +
+        '<div class="uvp-pwr-meta">' +
+          '<span class="font-mono">' + escHtml(r.id) + '</span><span aria-hidden="true">·</span>' +
+          '<span>' + escHtml(r.systemLabel) + '</span><span aria-hidden="true">·</span>' +
+          '<span>' + escHtml(r.universe) + '</span><span aria-hidden="true">·</span>' +
+          '<span>' + escHtml(r.kind) + '</span>' +
+        '</div>' +
+        '<div class="text-xs text-slate-300 leading-relaxed">' + escHtml(r.note || '') + '</div>' +
+        '<div class="text-[11px] text-slate-400 space-y-1 pt-1.5 border-t border-slate-800/70">' +
+          '<div><strong class="text-slate-300">Custo:</strong> ' + escHtml(String(r.cost)) + ' de energia' + (r.power ? ' · <strong class="text-slate-300">Força:</strong> ' + escHtml(String(r.power)) : '') + '</div>' +
+          '<div><strong class="text-slate-300">Natureza:</strong> ' + escHtml(r.nature) + '</div>' +
+        '</div>' +
+      '</div>'
+  });
+
   function renderOverviewHtml(list) {
     const totalRecords = list.reduce((sum, p) => sum + p.count, 0);
     const matrix = getRelationshipMatrix();

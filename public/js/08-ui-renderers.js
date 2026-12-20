@@ -759,10 +759,10 @@ function renderMundo() {
     <div class="card p-4 space-y-3 border-violet-500/40">
       <div class="flex flex-wrap items-center justify-between gap-2">
         <div>
-          <h3 class="font-display text-base font-bold text-violet-200">Interação de Poderes & Regra do Haki (Nenhum Poder Anula o Outro)</h3>
-          <p class="text-[11px] text-slate-400">No começo (East Blue, mar mais calmo), todos esses poderes são <strong>raros</strong>. O <strong>Haki</strong> só é aprendido bem pra frente em um arco em que se torne necessário.</p>
+          <h3 class="font-display text-base font-bold text-violet-200">Interação de Poderes (nenhum poder anula todos os outros)</h3>
+          <p class="text-[11px] text-slate-400">O efeito de um golpe depende da <strong>natureza da energia</strong>: espírito fere maldição, força da natureza não. Cada anulação é específica (Kairouseki só desliga fruta, Anti-Magia só corta magia).</p>
         </div>
-        <span class="pill bg-violet-500/20 text-violet-200">Travado na Mesa Mestre</span>
+        <span class="pill bg-violet-500/20 text-violet-200">Regra aplicada no combate</span>
       </div>
       <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-2 text-xs">
         ${POWER_INTERACTION_MATRIX.map(p => `
