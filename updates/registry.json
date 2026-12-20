@@ -3,7 +3,7 @@
   "installedVersion": "5.0.0",
   "environment": "development",
   "createdAt": "2026-12-18T17:45:56.441Z",
-  "updatedAt": "2026-12-20T01:10:20.896Z",
+  "updatedAt": "2026-12-20T01:11:21.230Z",
   "installedComponents": {
     "public/game.html": {
       "sha256": "1719761de7beaa522d5aab0a678b854968cd4210484b2091c00212226cbcf984",
@@ -22,8 +22,8 @@
       "size": 371353
     },
     "public/js/03-rules-authority.js": {
-      "sha256": "601da5663073a2d80ca265715fecfeaefc29cdef2a807c2c1a80e18a99ff35ef",
-      "size": 419801
+      "sha256": "ff2e4af88789090f60639d674502add07450fff454f1f58968a1011df67752dc",
+      "size": 245154
     },
     "public/js/04-core-engines.js": {
       "sha256": "76d870413a28161a325d6c52abdd15559557e0d8c425488aeaae68110f429cd3",
@@ -42,12 +42,12 @@
       "size": 71121
     },
     "public/js/08-ui-renderers.js": {
-      "sha256": "ab62e47eea5613f7490a66f2a3803b2b100fc174c137724b8238c8927aae5c8b",
-      "size": 349208
+      "sha256": "6532f2fcc6f86ee7d150ebc9f01a498ea8b812520fb18b93a412ac406dbd9bbb",
+      "size": 348992
     },
     "public/js/09-hubs-and-architecture.js": {
-      "sha256": "8018248d64492adaf94e9ec80d50f0bbb0013b9cd8b6b19fb85257345abf6ac3",
-      "size": 504801
+      "sha256": "502544b5cb7b080b1c6e80957919d44b809fd4277e4437d647c554c1b475e159",
+      "size": 505422
     },
     "public/js/10-app-bootstrap.js": {
       "sha256": "5b7e4369213b9b29e30a9f12c0c73ceecd02c37c708c5cce193981ecc1499fcd",
@@ -62,8 +62,8 @@
       "size": 190155
     },
     "public/js/13-unified-ui-and-aliases.js": {
-      "sha256": "0509f83f91e2cc37f6f88ba93a5d79ec5c4068115ff19e346e43f196e37f6fa8",
-      "size": 41053
+      "sha256": "2818a2166655ba8f2ce9ac3de7d262f80827dc2c5fe86a7f85ec5377d069888c",
+      "size": 41272
     }
   },
   "intentionalExclusions": [
