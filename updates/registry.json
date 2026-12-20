@@ -6,8 +6,8 @@
   "updatedAt": "2026-12-20T01:11:21.230Z",
   "installedComponents": {
     "public/game.html": {
-      "sha256": "1719761de7beaa522d5aab0a678b854968cd4210484b2091c00212226cbcf984",
-      "size": 56349
+      "sha256": "19dbe59176479c8345c05e2738c03661c82e65d9dfe6db0862895a3facd1a546",
+      "size": 60741
     },
     "src/App.tsx": {
       "sha256": "6e6ed10911fe2d8196167a22c11ee42ef11a7822ece197fa2127ac7cf049d754",
@@ -42,8 +42,8 @@
       "size": 84059
     },
     "public/js/08-ui-renderers.js": {
-      "sha256": "5b536b956a6769f34b008154eee07a4eb4f96e829c3b34301ab97342d5be3396",
-      "size": 347812
+      "sha256": "fa262898d67824c272d84c6376cd00258ac45e29d208f2b78a7d3b1489c91c15",
+      "size": 347828
     },
     "public/js/09-hubs-and-architecture.js": {
       "sha256": "ee3fc9d5d7d0113cf3c534150cbfb7c8053b7af07b6e904ce2fd6234ab0babe9",

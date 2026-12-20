@@ -10,7 +10,8 @@ mundo; este diz **como contar**.
 > [`mapa-e-ilhas.md`](mapa-e-ilhas.md).
 >
 > **Ponto de partida:** a gravação de tela do Jhon de 2026-12-17 (cena do caçador,
-> da boia dos três círculos e da Tainá). Ela já tem a voz certa: prosa curta, no
+> da boia dos três círculos e da Tainá) e as regras de narração e de vozes do jogo
+> anterior (`/mnt/project-files/auditoria/jogo-anterior/`, vídeos 1 e 7). Ela já tem a voz certa: prosa curta, no
 > presente, com a tripulação agindo e falando. Este guia mantém essa base e corrige
 > o que ainda soa como sistema falando (seção 7).
 
@@ -75,6 +76,13 @@ Cada parágrafo de narração segue três tempos, nesta ordem:
 | Fala de tripulante ou NPC | 1 a 2 frases, até 30 palavras |
 | Falas por cena | até 3 tripulantes; nunca o mesmo duas vezes seguidas |
 | Gancho do mundo (`worldHook`) | 1 frase, algo que dá para investigar |
+
+**Em toda cena, um tripulante além do capitão está sob pressão** (ferido,
+discordando, devendo, com medo, com pressa). É o que faz o bando parecer vivo.
+
+**Risco e preço aparecem antes da escolha.** A prosa deixa claro o que cada caminho
+arrisca, e as opções mostram isso nos campos de risco e preço. O jogador nunca
+descobre o custo só depois.
 
 Alterne frase curta e frase longa. Uma frase de três palavras depois de uma longa é
 o soco da cena ("O Jhon não pisca.").
@@ -162,6 +170,7 @@ jeito de abrir a frase e um tamanho. O narrador a mantém igual a cena toda.
 Regras:
 
 - Chame "capitão" no máximo uma vez por fala e não em toda fala.
+- Humor e provocação entre eles, no meio da tensão, são parte da voz do bando.
 - Discordância é bem-vinda. Um bando vivo discorda do capitão, com respeito ou sem.
 - Tripulante age antes de falar. A fala comenta o que ele já fez.
 - Nada de explicar o próprio motivo em voz de sistema ("Faço isso por iniciativa
@@ -195,6 +204,22 @@ spoiler: "No cais, alguém já pergunta por um bote sem luz que passou na virada
 maré." Nunca "Algo terrível se aproxima".
 
 ---
+
+### 6.5 O que a interface mostra, não a prosa
+
+- **Objetivo:** fica no cartão de objetivo da cena, claro e curto, e vem do estado
+  (missão ativa), não de roteiro. A prosa não repete o cartão nem o que as abas já
+  mostram.
+- **A tripulação agiu por conta própria:** o cartão com *Decidiu*, *Por quê*,
+  *Resultado* e *Custo* carrega a explicação. A prosa só mostra o gesto.
+- **Falas** aparecem em balões com retrato e nome de quem fala.
+
+### 6.6 Vozes faladas (TTS)
+
+- Uma voz por personagem, sempre a mesma. Duas pessoas nunca dividem voz.
+- O narrador tem voz reservada, que nenhum personagem usa.
+- Só vozes em português do Brasil.
+- Personagem novo ganha uma voz livre que combine com ele, sem tirar a de outro.
 
 ## 7. Antes e depois (a partir do vídeo)
 
@@ -254,6 +279,7 @@ timeskip, HP, XP, nível, rank, estágio, buff, cooldown, porcentagem, "arco", "
 3. Algum número que não sai da boca de um personagem?
 4. O capitão fez só o que o jogador escolheu?
 5. Cada fala traz informação, opção, custo ou atrito?
-6. Aparece algo do mundo andando sem o jogador?
-7. O tom bate com o `directorBeat` e com a região?
-8. O poder apareceu pela assinatura sensorial antes do nome?
+6. Aparece algo do mundo andando sem o jogador, e um tripulante sob pressão?
+7. O risco de cada caminho ficou claro antes da escolha?
+8. O tom bate com o `directorBeat` e com a região?
+9. O poder apareceu pela assinatura sensorial antes do nome?
