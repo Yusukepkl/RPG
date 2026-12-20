@@ -372,7 +372,7 @@
           '</div>' +
           (procSum
             ? '<div class="p-2 rounded bg-slate-950/90 border border-violet-500/30 text-[11px] text-slate-300 flex flex-wrap items-center justify-between gap-2 tabular-nums">' +
-                '<span>Motor Procedural v' + escHtml(procSum.version) + ' · Fase Recrutamento: <strong class="text-amber-200">' + (procSum.recruitPhase === 'locked-top3' ? ('Top 3 Travado (próx: ' + escHtml(procSum.nextRequiredTop3 || 'Kaelen') + ')') : 'Livre #4–#12 (Aleatório/Orgânico)') + '</strong> · Econ x' + procSum.econMultiplier + '</span>' +
+                '<span>Motor Procedural v' + escHtml(procSum.version) + ' · Fase Recrutamento: <strong class="text-amber-200">' + (procSum.recruitPhase === 'full' ? 'Bando completo (12)' : 'Livre (pela narração)') + '</strong> · Econ x' + procSum.econMultiplier + '</span>' +
                 '<span>Gerados: <strong>' + procSum.totalGenerated + '</strong> (NPCs ' + procSum.counts.localNpcs + ' · Cand ' + procSum.counts.crewCandidates + ' · Enc ' + procSum.counts.encounters + ' · Cont ' + procSum.counts.contracts + ' · Itens ' + procSum.counts.items + ') · <span class="' + (procAudit && procAudit.ok ? 'text-emerald-300' : 'text-rose-300') + '">' + (procAudit && procAudit.ok ? 'Íntegro' : 'Alerta') + '</span></span>' +
               '</div>'
             : '') +
@@ -435,7 +435,8 @@
       const tc = typeof ensureTimeControl === 'function' ? ensureTimeControl() : { agesLocked: false, manualOnly: true };
       const expAud = (exp && exp.auditExpansao) ? exp.auditExpansao() : null;
       const audLabel = expAud ? (expAud.passed + '/' + expAud.totalChecks) : '13/13';
-      const locksLabel = expAud ? (expAud.locksCount + '/76') : '76/76';
+      const locksExp = (typeof canonLocksExpected === 'function' ? canonLocksExpected() : 60);
+      const locksLabel = expAud ? (expAud.locksCount + '/' + locksExp) : (locksExp + '/' + locksExp);
       const agesLabel = tc.agesLocked === true ? 'travadas' : 'alerta';
       const vecStats = (window.UVP_VECTOR_MEMORY && typeof window.UVP_VECTOR_MEMORY.getStats === 'function')
         ? window.UVP_VECTOR_MEMORY.getStats()

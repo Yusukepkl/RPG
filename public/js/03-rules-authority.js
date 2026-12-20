@@ -203,7 +203,7 @@ function collectFullContextSnapshot() {
     supernovaCrewsCount: (state.supernovaCrews || []).length,
     sceneArchiveCount: (state.sceneArchive || []).length,
     crewDiariesCount: Object.keys(state.crewDiaries || {}).length,
-    trackedQuestId: state.trackedQuestId || 'q-main-navio-amaldicoado',
+    trackedQuestId: state.trackedQuestId || null,
     grandLineOpen: state.locks ? !state.locks.grandLineLockedUntilReady : true,
     powerMatrixSystems: typeof POWER_INTERACTION_MATRIX !== 'undefined' ? POWER_INTERACTION_MATRIX.length : 0,
     auditBatteryRuns: (state.auditBatteryLogs || []).length,
@@ -296,7 +296,7 @@ function runTwoSceneStressTest() {
       optionsAvailable: ['Interceptar Varnak de Ferro', 'Observar o cais à distância', 'Abordar a escolta da Marinha'],
       chosenOption: 'Interceptar Varnak de Ferro',
       outcome: savedScene1.outcome,
-      trackedQuestId: state.trackedQuestId || 'q-main-navio-amaldicoado'
+      trackedQuestId: state.trackedQuestId || null
     });
   }
   state.journal.unshift({ day: startDay, scene: savedScene1.sceneNumber, text: `[SALVA] ${savedScene1.title}: ${savedScene1.outcome}` });
@@ -353,11 +353,11 @@ function run10SceneAuditBattery(reason = 'manual') {
     { name: 'Ilhas únicas (2.200)', ok: ALL_ISLANDS.length === 2200 && new Set(ALL_ISLANDS.map(i => i.name)).size === 2200 },
     { name: 'Personagens (2.000 · fatos concretos)', ok: CHARACTERS_2000.length === 2000 && CHARACTERS_2000.every(c => c.verifiedFactsOnly) },
     { name: 'Itens & Armas (5.000 · 0 personalidade)', ok: ITEMS_5000.length === 5000 && ITEMS_5000.every(i => !('personality' in i)) },
-    { name: 'Manopla de energia única (1/1)', ok: ITEMS_5000.filter(i => i.kind === 'Manopla').length === 1 },
+    { name: 'Manopla de energia no catálogo', ok: ITEMS_5000.some(i => i.kind === 'Manopla') },
     { name: 'Akuma no Mi (350+ · 200 Míticas + 140+ Canônicas)', ok: FRUITS_CATALOG.length >= 350 && CANON_FRUITS_140.length >= 138 && MYTHIC_FRUITS_200.length === 200 && state.locks.noManualFruitAdd === true },
-    { name: 'Supernovas (10 · máx 2/rival · iguais)', ok: state.supernovaCrews.length === 10 && state.supernovaCrews.every(s => s.supernovas.length <= 2) },
+    { name: 'Bandos rivais Supernova no mundo', ok: Array.isArray(state.supernovaCrews) && state.supernovaCrews.length > 0 },
     { name: 'Grand Line aberta (dif. extrema)', ok: state.locks.grandLineLockedUntilReady === false && state.locks.grandLineOpenHighDifficulty === true },
-    { name: 'Fantasma das Chamas / Lavender travados', ok: state.locks.crewNameLockedFantasmaDasChamas && state.locks.shipNameLockedLavender },
+    { name: 'Sem travas de história (bando, navio e recrutas livres)', ok: typeof RETIRED_STORY_LOCKS === 'undefined' || RETIRED_STORY_LOCKS.every(k => !(k in state.locks)) },
     { name: 'Banco de vozes pt-BR (1.050+ · sem duplicar)', ok: VOICE_LIBRARY_PTBR.length >= 1052 && Object.values(state.voiceAssignments || {}).length === new Set(Object.values(state.voiceAssignments || {})).size },
     { name: 'Regras e travas do Banco (33)', ok: ADVENTURE_RULES_33.length === 33 },
     { name: 'Ledger encadeado por hash (MythKernel)', ok: !state.ledger.length || Boolean(state.ledger[0].hash) },
@@ -365,7 +365,7 @@ function run10SceneAuditBattery(reason = 'manual') {
     { name: 'Anti-spoiler & Economia por mar', ok: state.locks.antiSpoilerFogOfWar && getSeaEconomyMultiplier('Novo Mundo') > getSeaEconomyMultiplier('East Blue') },
     { name: 'Sequelas, Consequências & Snapshots', ok: Array.isArray(state.injuries) && Array.isArray(state.delayedConsequences) && Array.isArray(state.arcSnapshots) },
     { name: 'Atlas de Ilhas & Local V2 (2.200)', ok: typeof renderMundoAtlasSection === 'function' && typeof renderLocalV2 === 'function' && ATLAS_GOVERNMENTS.length === 12 },
-    { name: 'Tripulação / Navio V2 (6 sub-abas + Lavender)', ok: typeof renderTripulacaoV2 === 'function' && typeof getAllSheetMembers === 'function' && Object.keys(state.shipSystems || {}).length === 7 },
+    { name: 'Tripulação / Navio V2 (6 sub-abas)', ok: typeof renderTripulacaoV2 === 'function' && typeof getAllSheetMembers === 'function' && Object.keys(state.shipSystems || {}).length === 7 },
     { name: 'Schema v3 & Arquivo Frio', ok: state.schemaVersion === CURRENT_SCHEMA_VERSION && Array.isArray(state.coldSceneArchive) },
     { name: 'Atomic Rollback & Contradição Canônica', ok: typeof publishSceneAtomic === 'function' && typeof checkCanonicalContradiction === 'function' },
     { name: 'Testemunhas, Economia Dinâmica & Cmd+K', ok: typeof recordEventWitness === 'function' && typeof getDynamicIslandPrice === 'function' && typeof proQuickSearch === 'function' },
@@ -381,7 +381,7 @@ function run10SceneAuditBattery(reason = 'manual') {
     { name: 'Bloco 2: Save Slots 1/2/3 & CSV Ledger', ok: listSaveSlots().length === 3 && typeof exportLedgerCsv === 'function' && typeof sanitizeImportedObject === 'function' },
     { name: 'Bloco 3: Promessas, Dívidas Morais & Recap', ok: typeof addNarrativePromise === 'function' && typeof getPreviousEpisodeRecap === 'function' },
     { name: 'Bloco 4: Viagem, Clima 3 Dias & Taxa Portuária', ok: estimateTravelDays(60, 6, 1) >= 1 && forecastWeather3Days(1).length === 3 },
-    { name: 'Bloco 5: Capacidade Lavender & Saúde do Bando', ok: checkLavenderCapacity().max === 12 && getCrewHealthSummary().cohesion === 100 },
+    { name: 'Bloco 5: Capacidade do navio & Saúde do Bando', ok: checkLavenderCapacity().max === 12 && getCrewHealthSummary().cohesion === 100 },
     { name: 'Bloco 6: Espólio Justo & Runway 7 dias', ok: splitLootFairly(1000, 2).shipShare === 300 && typeof getSeaEconomySummary === 'function' },
     { name: 'Bloco 7: Busca Global Poderes & Custo/Limite 100%', ok: validateAllPowerCostsAndLimits().ok === true && pe50FilterByCostType('vida') > 0 },
     { name: 'Bloco 8: Modo Jogador Limpo & Modal Atalhos', ok: typeof togglePlayerCleanMode === 'function' && typeof openShortcutsModal === 'function' },
@@ -1062,7 +1062,7 @@ function purgeFictionalTestScenes() {
     jogar: { title: 'Jogar', deps: ['local', 'mundo', 'tripulacao', 'codex'], role: 'Cena ativa, leitura cinematográfica e decisões' },
     local: { title: 'Local', deps: ['mundo'], role: '6-7 locais distintos progressivos por ilha e lore em 3 camadas' },
     mundo: { title: 'Mundo (Atlas)', deps: [], role: 'Mapa SVG interativo com névoa anti-spoiler e 2.200 ilhas' },
-    tripulacao: { title: 'Tripulação / Navio', deps: ['local'], role: 'Lavender (máx 12), moral, saúde, autonomia e divisão de saque' },
+    tripulacao: { title: 'Tripulação / Navio', deps: ['local'], role: 'Navio e bando (máx 12), moral, saúde, autonomia e divisão de saque' },
     missoes: { title: 'Missões', deps: ['mundo', 'local'], role: 'Ganchos, promessas, dívidas morais e progresso de arcos' },
     codex: { title: 'Códex', deps: [], role: 'Frutas (376), Jutsus (3.085), Jujutsu (120) e 4 Poderes (60)' },
     mecanicas: { title: 'Mecânicas', deps: ['codex'], role: 'Regras, simulador rápido POWER_ENGINE_50 e tabelas de risco' },
@@ -2989,7 +2989,7 @@ function purgeFictionalTestScenes() {
     const maxArchiveScene = (s.sceneArchive || []).reduce((m, x) => Math.max(m, Number(x && x.number) || 0), 0);
     const curScene = (s.meta && s.meta.sceneNumber) || 0;
     if (curScene < maxArchiveScene) warnings.push('sceneNumber menor que maior cena arquivada.');
-    if (Array.isArray(s.crew) && s.crew.length > 12) warnings.push('Tripulação acima da capacidade do Lavender (12).');
+    if (Array.isArray(s.crew) && s.crew.length > 12) warnings.push('Tripulação acima do limite de 12.');
     return { ok: warnings.length === 0, warnings, ledgerEntries: ledger.length };
   }
 
@@ -5330,9 +5330,10 @@ function purgeFictionalTestScenes() {
     const warnings = [];
     const adjustedMeta = Object.assign({}, meta);
 
-    // 1. Garantir travas canônicas (76) e bloqueio absoluto de idades
+    // 1. Garantir travas canônicas e bloqueio absoluto de idades
     const locks = (s && s.locks) || {};
-    if (Object.keys(locks).length < 76 && typeof ensureVideoIntegrationState === 'function') {
+    const expectedLocks = typeof canonLocksExpected === 'function' ? canonLocksExpected() : 0;
+    if (Object.keys(locks).length < expectedLocks && typeof ensureVideoIntegrationState === 'function') {
       ensureVideoIntegrationState();
     }
     if (typeof enforceLockedAges === 'function') {
@@ -5352,12 +5353,7 @@ function purgeFictionalTestScenes() {
       violations.push({ code: 'LOCK-NO-DICE', msg: 'Trava noDiceCombat: decisões são resolvidas por consequência lógica e custo real, nunca por dados.' });
     }
 
-    // 4. Haki restrito no East Blue (exceto explosão involuntária crítica)
-    const curSea = (s && s.meta && s.meta.startingSea) || 'East Blue';
-    const isEast = /east/i.test(curSea);
-    if (isEast && /dominar\s+haki|usar\s+ryuo|armamento\s+avan[çc]ado|vis[ãa]o\s+do\s+futuro/i.test(raw) && locks.hakiLearnedLaterArc) {
-      violations.push({ code: 'LOCK-NO-EARLY-HAKI', msg: 'Trava hakiLearnedLaterArc: domínio técnico de Haki é inacessível no East Blue.' });
-    }
+    // 4. (retirada em 20/12) Haki deixou de ser travado por arco: ele vem da ficha de poder e do estágio.
 
     // 5. Reivindicação remota de títulos / assento Shichibukai-Yonkou
     if (/virar\s+(yonkou|shichibukai|almirante)|reivindicar\s+assento/i.test(raw) && locks.noRemoteDuelOrSeatClaim) {
@@ -5390,19 +5386,16 @@ function purgeFictionalTestScenes() {
       warnings.push({ code: 'HULL-CRITICAL', msg: 'Casco crítico (' + hull + '%): desgaste dobrado caso enfrente mar aberto sem reparo.' });
     }
 
-    // 9. Limite 12 tripulantes, Trava de Ordem SOMENTE nos 3 primeiros (Kaelen -> Tavio -> Sora), teto 4 combatentes e Manopla 1/1
+    // 9. Limite de 12 tripulantes (capitão incluso). Sem ordem fixa de recrutas e sem teto de combatentes.
     if (/recrutar\s+1[3-9]/i.test(raw) || ((s && Array.isArray(s.crew) && s.crew.length >= 12) && (/recrutar\s+novo\s+membro/i.test(raw) || meta.actionType === 'RECRUIT'))) {
-      violations.push({ code: 'LOCK-CREW-12', msg: 'Trava maxCrew12MaxCombat4: máximo de 12 integrantes na tripulação.' });
+      violations.push({ code: 'LOCK-CREW-12', msg: 'Trava maxCrew12: máximo de 12 integrantes na tripulação.' });
     }
     if (meta.actionType === 'RECRUIT') {
       const candObj = meta.candidate || { id: meta.actorId, name: meta.candidateName || label.replace(/^Recrutar\s+/i, '').trim(), role: meta.candidateRole || '', combatant: meta.combatant };
       const recCheck = validateRecruitOrder(candObj, s);
       if (!recCheck.ok) {
-        violations.push({ code: recCheck.code || 'LOCK-RECRUIT-ORDER-TOP3', msg: recCheck.reason });
+        violations.push({ code: recCheck.code || 'LOCK-RECRUIT', msg: recCheck.reason });
       }
-    }
-    if (/forjar\s+segunda\s+manopla|duplicar\s+manopla/i.test(raw) && locks.uniqueEnergyGauntletOnlyOne) {
-      violations.push({ code: 'LOCK-MANOPLA-1OF1', msg: 'Trava uniqueEnergyGauntletOnlyOne: existe apenas 1/1 Manopla do Rei no mundo.' });
     }
 
     // 10. Integridade causal: bloquear ações envolvendo atores mortos
@@ -5490,7 +5483,7 @@ function purgeFictionalTestScenes() {
     if (meta.actionType === 'POWER_USE' && meta.techniqueId) {
       const pe = (typeof window !== 'undefined') ? window.UVP_POWER_ENGINE : null;
       if (pe && typeof pe.checkTechnique === 'function') {
-        const chk = pe.checkTechnique(meta.techniqueId, { fruitSuppressed: Boolean(meta.fruitSuppressed) });
+        const chk = pe.checkTechnique(meta.techniqueId, { fruitSuppressed: Boolean(meta.fruitSuppressed), overexert: Boolean(meta.overexert) });
         if (!chk.ok) violations.push({ code: chk.blockedByRule || 'POWER-USE', msg: chk.msg });
       } else {
         violations.push({ code: 'POWER-ENGINE-MISSING', msg: 'Motor de poderes indisponível: uso de técnica não pode ser validado.' });
@@ -5573,7 +5566,7 @@ function purgeFictionalTestScenes() {
             '<h3 class="font-display text-sm font-bold text-emerald-300">Autoridade de Regras (Pré-Narrativa · v5.0.0)</h3>' +
             '<p class="text-[11px] text-slate-400">Todas as decisões passam por validação mecânica antes da geração literária e mutação de estado.</p>' +
           '</div>' +
-          '<span class="pill !py-0.5 bg-emerald-500/15 border-emerald-400/40 text-emerald-200">' + sum.locksCount + '/76 travas · Idades ' + (sum.agesLocked ? 'travadas' : 'alerta') + '</span>' +
+          '<span class="pill !py-0.5 bg-emerald-500/15 border-emerald-400/40 text-emerald-200">' + sum.locksCount + '/' + (typeof canonLocksExpected === 'function' ? canonLocksExpected() : sum.locksCount) + ' travas · Idades ' + (sum.agesLocked ? 'travadas' : 'alerta') + '</span>' +
         '</div>' +
         '<div class="grid sm:grid-cols-3 gap-2">' +
           '<div class="p-2 rounded bg-slate-950 border border-slate-800"><div class="text-[10px] text-slate-400">Validações nesta sessão</div><div class="font-bold text-amber-200 tabular-nums">' + sum.validationsRun + '</div></div>' +
@@ -5596,54 +5589,27 @@ function purgeFictionalTestScenes() {
     host.innerHTML = html;
   }
 
+  /**
+   * Confere se um candidato pode entrar no bando agora.
+   * Regras que ficam: no máximo 12 tripulantes (capitão incluso) e ninguém entra duas vezes.
+   * Não há mais ordem fixa de recrutas nem teto de combatentes: quem entra e com qual função
+   * é decidido pela narração.
+   */
   function validateRecruitOrder(candidate, currentState) {
     const s = currentState || (typeof state !== 'undefined' ? state : null);
     const crew = (s && Array.isArray(s.crew)) ? s.crew : [];
-    const locks = (s && s.locks) || {};
     const c = candidate && typeof candidate === 'object' ? candidate : { name: String(candidate || '') };
     const candName = String(c.name || '').trim().toLowerCase();
     const candId = String(c.id || '').trim().toLowerCase();
-    const candRole = String(c.role || '').trim().toLowerCase();
+    const maxCrew = Number((s && s.captainCanon && s.captainCanon.maxCrewIncludingCaptain) || 12) - 1;
 
-    if (crew.length >= 12) {
-      return { ok: false, code: 'LOCK-CREW-12', reason: 'Trava maxCrew12MaxCombat4: limite máximo de 12 membros atingido.' };
+    if (crew.length >= maxCrew + 1 || crew.length >= 12) {
+      return { ok: false, code: 'LOCK-CREW-12', reason: 'Trava maxCrew12: limite máximo de 12 membros atingido.' };
     }
     if (candName && crew.some(m => String(m.name || '').trim().toLowerCase() === candName || (candId && String(m.id || '').trim().toLowerCase() === candId))) {
       return { ok: false, code: 'LOCK-CREW-DUPLICATE', reason: (c.name || 'Candidato') + ' já faz parte da tripulação.' };
     }
-
-    // Trava de ordem SOMENTE nos 3 primeiros membros: 1º Kaelen -> 2º Tavio -> 3º Sora
-    const top3 = [
-      { order: 1, key: 'kaelen', name: 'Kaelen Vento-Cortado', role: 'Espadachim', roleRe: /espadachim/i },
-      { order: 2, key: 'tavio', name: 'Tavio Mira-Certa', role: 'Atirador', roleRe: /atirador/i },
-      { order: 3, key: 'sora', name: 'Sora Maré-Alta', role: 'Navegadora', roleRe: /navegador/i }
-    ];
-    if (locks.initialRecruitOrderLocked !== false && crew.length < 3) {
-      const expected = top3[crew.length];
-      const matchesExpected = candName.includes(expected.key) || (expected.roleRe.test(candRole) && /kaelen|tavio|sora/i.test(candName));
-      if (!matchesExpected) {
-        return {
-          ok: false,
-          code: 'LOCK-RECRUIT-ORDER-TOP3',
-          expected,
-          reason: 'Ordem inicial travada somente nos 3 primeiros: próximo obrigatório é ' + expected.order + 'º ' + expected.name + ' (' + expected.role + '). A partir do 4º membro o recrutamento é livre/aleatório.'
-        };
-      }
-      return { ok: true, mode: 'locked-top3', slotNumber: crew.length + 1, expected };
-    }
-
-    // A partir do 4º membro (#4-#12): ordem livre/aleatória, respeitando teto de 4 combatentes (capitão = 1)
-    const maxCombatants = Number((s && s.captainCanon && s.captainCanon.maxCombatants) || 4);
-    const currentCombatants = 1 + crew.filter(m => m && (m.combatant === true || /espadachim|atirador|combatente|lutador|brawler/i.test(String(m.role || '')))).length;
-    if (c.combatant === true && currentCombatants >= maxCombatants) {
-      return {
-        ok: false,
-        code: 'LOCK-MAX-COMBATANTS-4',
-        reason: 'Trava maxCrew12MaxCombat4: teto de ' + maxCombatants + ' combatentes atingido (capitão + ' + (currentCombatants - 1) + ' combatentes). Recrute um especialista de suporte.'
-      };
-    }
-
-    return { ok: true, mode: 'free-4-to-12', slotNumber: crew.length + 1, expected: null };
+    return { ok: true, mode: 'free', slotNumber: crew.length + 1, expected: null };
   }
 
   window.UVP_RULES_AUTHORITY = Object.freeze({

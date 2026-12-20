@@ -86,53 +86,70 @@ function setCurrentIsland(islandObj) {
 
 const HERO_BANNER_URI = "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201280%20420%22%20preserveAspectRatio%3D%22xMidYMid%20slice%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22sky%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23050812%22%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%2242%25%22%20stop-color%3D%22%230f1d33%22%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%2272%25%22%20stop-color%3D%22%233a2926%22%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%2290%25%22%20stop-color%3D%22%23b4692c%22%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23e59e41%22%2F%3E%0A%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%3CradialGradient%20id%3D%22sun%22%20cx%3D%2268%25%22%20cy%3D%2268%25%22%20r%3D%2228%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23fff0b8%22%20stop-opacity%3D%220.95%22%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%2230%25%22%20stop-color%3D%22%23f59e0b%22%20stop-opacity%3D%220.55%22%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23b45309%22%20stop-opacity%3D%220%22%2F%3E%0A%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22sea%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%231e293b%22%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%2230%25%22%20stop-color%3D%22%230c1a2e%22%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23040810%22%2F%3E%0A%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22shimmer%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%220%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23f59e0b%22%20stop-opacity%3D%220%22%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%2250%25%22%20stop-color%3D%22%23fbbf24%22%20stop-opacity%3D%220.45%22%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23f59e0b%22%20stop-opacity%3D%220%22%2F%3E%0A%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%3C%2Fdefs%3E%0A%20%20%3Crect%20width%3D%221280%22%20height%3D%22305%22%20fill%3D%22url(%23sky)%22%2F%3E%0A%20%20%3Ccircle%20cx%3D%22870%22%20cy%3D%22285%22%20r%3D%22210%22%20fill%3D%22url(%23sun)%22%2F%3E%0A%20%20%3Cg%20fill%3D%22%23f8fafc%22%20opacity%3D%220.55%22%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22110%22%20cy%3D%2248%22%20r%3D%221.4%22%2F%3E%3Ccircle%20cx%3D%22240%22%20cy%3D%2282%22%20r%3D%221.1%22%2F%3E%3Ccircle%20cx%3D%22380%22%20cy%3D%2236%22%20r%3D%221.5%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22520%22%20cy%3D%2270%22%20r%3D%221%22%2F%3E%3Ccircle%20cx%3D%22640%22%20cy%3D%2232%22%20r%3D%221.3%22%2F%3E%3Ccircle%20cx%3D%22790%22%20cy%3D%2264%22%20r%3D%221.2%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22960%22%20cy%3D%2240%22%20r%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%221140%22%20cy%3D%2274%22%20r%3D%221.2%22%2F%3E%3Ccircle%20cx%3D%221210%22%20cy%3D%2238%22%20r%3D%221%22%2F%3E%0A%20%20%3C%2Fg%3E%0A%20%20%3Cpath%20d%3D%22M0%20245%20Q120%20205%20260%20232%20T540%20220%20T820%20236%20T1100%20218%20L1280%20238%20L1280%20305%20L0%20305Z%22%20fill%3D%22%230d1726%22%20opacity%3D%220.65%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M0%20272%20Q90%20238%20190%20264%20L265%20256%20Q310%20210%20340%20268%20L510%20276%20Q620%20260%20720%20282%20L1000%20272%20Q1120%20228%201190%20264%20L1280%20272%20L1280%20305%20L0%20305Z%22%20fill%3D%22%23070d18%22%2F%3E%0A%20%20%3Crect%20y%3D%22290%22%20width%3D%221280%22%20height%3D%22130%22%20fill%3D%22url(%23sea)%22%2F%3E%0A%20%20%3Cellipse%20cx%3D%22870%22%20cy%3D%22306%22%20rx%3D%22190%22%20ry%3D%2211%22%20fill%3D%22url(%23shimmer)%22%2F%3E%0A%20%20%3Cellipse%20cx%3D%22870%22%20cy%3D%22326%22%20rx%3D%22135%22%20ry%3D%227%22%20fill%3D%22url(%23shimmer)%22%20opacity%3D%220.7%22%2F%3E%0A%20%20%3Cellipse%20cx%3D%22870%22%20cy%3D%22350%22%20rx%3D%2285%22%20ry%3D%225%22%20fill%3D%22url(%23shimmer)%22%20opacity%3D%220.45%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M0%20330%20Q180%20315%20360%20332%20T720%20328%20T1080%20335%20T1280%20324%20L1280%20420%20L0%20420Z%22%20fill%3D%22%2306101f%22%20opacity%3D%220.8%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M0%20368%20Q210%20352%20420%20370%20T840%20365%20T1280%20372%20L1280%20420%20L0%20420Z%22%20fill%3D%22%2303070e%22%2F%3E%0A%20%20%3Cg%20transform%3D%22translate(230%2C220)%22%20fill%3D%22%23050912%22%3E%0A%20%20%20%20%3Cpath%20d%3D%22M0%2068%20L138%2068%20L120%2088%20L22%2088%20Z%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M120%2068%20L152%2054%20L132%2076%20Z%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2264%22%20y%3D%226%22%20width%3D%224%22%20height%3D%2264%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M68%2012%20Q108%2032%2068%2058%20Z%22%20fill%3D%22%23182235%22%20opacity%3D%220.9%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M64%2016%20Q26%2036%2064%2056%20Z%22%20fill%3D%22%23121b2b%22%20opacity%3D%220.9%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M64%206%20Q82%202%2092%208%20Q76%2013%2064%2011%20Z%22%20fill%3D%22%23f59e0b%22%20opacity%3D%220.85%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22122%22%20cy%3D%2264%22%20r%3D%223%22%20fill%3D%22%23fbbf24%22%2F%3E%0A%20%20%3C%2Fg%3E%0A%20%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%231e293b%22%20stroke-width%3D%222%22%20opacity%3D%220.75%22%3E%0A%20%20%20%20%3Cpath%20d%3D%22M740%20165%20Q752%20154%20762%20164%20Q772%20154%20784%20165%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M810%20142%20Q819%20134%20826%20141%20Q833%20134%20842%20142%22%2F%3E%0A%20%20%3C%2Fg%3E%0A%3C%2Fsvg%3E";
 
-function buildOpeningScene1(cap, chosenFruit, chosenAffinity) {
+/**
+ * Cena 1 neutra: o capitão no cais da ilha inicial, sem bando, navio ou recruta pré-definidos.
+ * As opções são caminhos abertos (ouvir o porto, procurar trabalho ou companhia, sentir o próprio poder);
+ * quem entra na tripulação e o que acontece depois vem das escolhas e da narração.
+ * @param {string} cap nome do capitão
+ * @param {string} chosenFruit fruta escolhida ('Tipo — Nome') ou '' sem fruta
+ * @param {string} chosenAffinity rótulo da afinidade (ex.: 'Haki')
+ * @param {{age?: number, description?: string}} [profile] idade e descrição da criação
+ */
+function buildOpeningScene1(cap, chosenFruit, chosenAffinity, profile) {
   const startIsl = (typeof ALL_ISLANDS !== 'undefined' && ALL_ISLANDS[0]) ? ALL_ISLANDS[0] : { name: 'Enseada da Bruma Serena', sea: 'East Blue', culture: 'Portuária', danger: 2, stance: 'Neutra' };
   const islName = startIsl.name || 'Enseada da Bruma Serena';
+  const sea = startIsl.sea || 'East Blue';
   const snap = (typeof collectFullContextSnapshot === 'function') ? collectFullContextSnapshot() : null;
+  const pr = profile || {};
+  const ageText = Number(pr.age) > 0 ? `${Number(pr.age)} anos` : '';
+  const desc = String(pr.description || '').trim();
+  const fruitName = String(chosenFruit || '').includes('—') ? String(chosenFruit).split('—').slice(1).join('—').trim() : String(chosenFruit || '').trim();
+  const powerLine = fruitName
+    ? `O poder de ${chosenAffinity || 'sua afinidade'} pulsa junto com algo novo no corpo: a ${fruitName}, que ainda responde de um jeito que ${cap} não domina.`
+    : `O poder de ${chosenAffinity || 'sua afinidade'} ainda é mais instinto que técnica, mas já responde quando ${cap} precisa.`;
   return {
     id: 1,
-    title: 'O Cais da Névoa e o Eco do Casco Negro',
-    premise: `${cap} (17 anos) contempla o horizonte salgado de ${islName}. Sem navio próprio ainda, corre nas docas o rumor de um misterioso casco negro ancorado na enseada norte e de marinheiros habilidosos que recusam bandeiras comuns.`,
+    title: `O primeiro dia em ${islName}`,
+    premise: `${cap}${ageText ? ` (${ageText})` : ''} está no cais de ${islName}, sem navio e sem bando. O porto segue a própria vida: mercadores, guardas e forasteiros, cada um com seus planos.`,
     readSnapshot: snap,
     paragraphs: [
-      { speaker: 'Narrador', emotion: 'Atmosférico & Épico', text: `A maré da manhã quebra de encontro aos esteios de madeira carcomida de ${islName}. O cheiro forte de maresia, peixe defumado e piche se mistura à neblina rasteira do East Blue. Nenhum estivador nota o jovem moreno de 17 anos ajustando as faixas de linho em torno dos nós dos dedos — seu rosto ainda não estampa os cartazes da Marinha.` },
-      { speaker: cap, emotion: 'Confiante e desafiador', text: `"Sentiu o vento virando? Quem passa a vida inteira no cais morre com cheiro de madeira podre. Tem um casco abandonado na enseada norte e gente talentosa por aí que ainda não sabe que vai navegar comigo. Vamos até o fim!"` },
-      { speaker: 'Narrador', emotion: 'Tensão crescente', text: `Pelas vielas estreitas que sobem das docas, patrulhas da guarda costeira aumentam as revistas a barcos miúdos. Seu domínio de ${chosenAffinity} ainda é puro reflexo de sobrevivência, e os mistérios da fruta ${chosenFruit} aguardam ocultos sob a névoa do quebra-mar.` }
+      { speaker: 'Narrador', emotion: 'Atmosférico', text: `A maré da manhã bate nos esteios do cais de ${islName}. Cheiro de sal, peixe defumado e piche; a névoa baixa do ${sea} ainda não se desfez.${desc ? ` Entre estivadores e pescadores, ${cap} passa quase despercebido: ${desc}` : ` Ninguém ali conhece ${cap}.`}` },
+      { speaker: cap, emotion: 'Decidido', text: `"Um navio, gente de confiança e o mar inteiro pela frente. Começa hoje."` },
+      { speaker: 'Narrador', emotion: 'Tensão crescente', text: `Patrulhas da guarda costeira revistam barcos pequenos e as tavernas fervem de boatos. ${powerLine}` }
     ],
     autonomousActions: [
-      { who: 'Cais de ' + islName, role: 'Mundo Vivo', action: 'Estivadores apressam o descarregamento temendo apreensões da guarda costeira após rumores de contrabandistas na baía.', cost: 'Vigilância redobrada nas tavernas.' },
-      { who: 'Guarnição Costeira', role: 'Facção', action: 'Dois marinheiros inspecionam saveiros à procura de armas não registradas e forasteiros sem salvo-conduto.', cost: 'Risco de abordagem caso haja tumulto.' }
+      { who: 'Cais de ' + islName, role: 'Mundo Vivo', action: 'Estivadores apressam o descarregamento com medo de apreensões da guarda costeira.', cost: 'Vigilância redobrada nas tavernas.' },
+      { who: 'Guarnição Costeira', role: 'Facção', action: 'Dois guardas inspecionam saveiros atrás de armas sem registro e forasteiros sem salvo-conduto.', cost: 'Risco de abordagem caso haja tumulto.' }
     ],
     options: [
       {
-        id: 'opt-cais-espadachim',
-        label: 'Avançar até o quebra-mar e observar o espadachim solitário',
-        rumo: 'Observação & Aliança',
-        prioridade: 'Reconhecimento de lâmina',
-        risco: 'Atenção de guardas e capangas do porto',
-        preco: 'Paciência e aproximação cautelosa',
-        outcome: `${cap} caminha em direção às pedras úmidas do quebra-mar de ${islName}, atento à silhueta do espadachim que treina cortes contra a maresia.`,
-        suppliesDelta: -2
-      },
-      {
-        id: 'opt-ouvir-boatos',
-        label: 'Buscar informantes na taverna sobre o navio negro abandonado',
-        rumo: 'Investigação Marítima',
-        prioridade: 'Segredo do Casco Negro',
-        risco: 'Espiões e ouvidos atentos da Marinha',
-        preco: 'Alguns trocados de cerveja salobra',
-        outcome: `${cap} senta-se num canto da taverna portuária, filtrando os mexericos de pescadores até pescar pistas sólidas sobre a embarcação ancorada na névoa.`,
+        id: 'opt-ouvir-porto',
+        label: 'Ouvir o porto na taverna: boatos, trabalhos e quem está procurando tripulação',
+        rumo: 'Investigação',
+        prioridade: 'Informação',
+        risco: 'Ouvidos atentos da guarda',
+        preco: 'Alguns trocados de bebida',
+        outcome: `${cap} senta num canto da taverna de ${islName} e filtra conversas de pescadores e marinheiros até achar uma pista que valha seguir.`,
         suppliesDelta: -1
       },
       {
-        id: 'opt-treinar-beco',
-        label: 'Subir ao promontório rochoso e mapear correntes e patrulhas',
-        rumo: 'Estratégia & Rota',
-        prioridade: 'Visão de longo alcance',
-        risco: 'Vento cortante nas escarpas abertas',
-        preco: 'Tempo da manhã e esforço físico',
-        outcome: `${cap} sobe as escarpas de ${islName}, memorizando cada canal de saída e o posicionamento das chalupas de guarda antes de dar seu próximo passo.`,
+        id: 'opt-procurar-companhia',
+        label: 'Andar pelo cais atrás de gente capaz que esteja sem rumo',
+        rumo: 'Encontro',
+        prioridade: 'Possíveis aliados',
+        risco: 'Nem todo mundo quer ser encontrado',
+        preco: 'Tempo e paciência',
+        outcome: `${cap} percorre docas, oficinas e becos de ${islName}, reparando em quem trabalha bem, quem briga bem e quem parece não ter para onde ir.`,
+        suppliesDelta: -2
+      },
+      {
+        id: 'opt-testar-poder',
+        label: 'Subir ao promontório, treinar o próprio poder e mapear correntes e patrulhas',
+        rumo: 'Treino e rota',
+        prioridade: 'Conhecer o próprio limite',
+        risco: 'Vento cortante e olhos curiosos',
+        preco: 'A manhã e algum esforço',
+        outcome: `${cap} sobe as escarpas de ${islName}, testa até onde o próprio poder vai e memoriza canais de saída e a posição das chalupas da guarda.`,
         suppliesDelta: -3
       }
     ]
@@ -192,7 +209,6 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       .replace(/Arco\s*1/gi, 'Origem no Leste')
       .replace(/Arco\s*2/gi, 'A Grande Rota')
       .replace(/canônico\s*(\(\d+\/\d+\))?/gi, 'da lenda')
-      .replace(/futuro\s*Lavender/gi, 'lendário navio negro')
       .replace(/vaga\s*#\d+/gi, 'posto de bordo')
       .replace(/\s{2,}/g, ' ')
       .trim();
@@ -200,7 +216,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
 
   const CAP_VOICES = {
     combat: [
-      "Mantenham a guarda alta e o sangue fervendo! Se eles acham que o Fantasma das Chamas vai recuar de um combate limpo, estão prestes a aprender da pior maneira!",
+      "Mantenham a guarda alta e o sangue fervendo! Se eles acham que a gente vai recuar de um combate limpo, estão prestes a aprender da pior maneira!",
       "Ninguém dá as costas agora! O mar só respeita quem encara o perigo nos olhos. Vamos mostrar do que nossos punhos são capazes!",
       "Sentiram a pressão do ar? É exatamente aí que o combate começa. Firmeza nos pés e olho no líder deles!"
     ],
@@ -216,43 +232,43 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     ],
     diplomatic: [
       "Nem tudo se resolve no soco. Quem sabe negociar compra a rota inteira sem gastar pólvora. Deixem que eu falo primeiro.",
-      "Mantenham a postura ereta. Eles precisam entender que o Fantasma das Chamas cumpre palavra de marinheiro, mas não aceita trapaça de ninguém.",
+      "Mantenham a postura ereta. Eles precisam entender que a gente cumpre palavra de marinheiro, mas não aceita trapaça de ninguém.",
       "Uma boa aliança nas docas vale mais do que dez canhões enferrujados. Vamos ouvir a proposta deles com atenção redobrada."
     ],
     bold: [
       "É disso que eu tô falando! Se fosse pra navegar em água morna eu tinha ficado na praia. Solta as amarras que o horizonte é nosso!",
-      "Disseram que era impossível? Ótimo, então vai ter graça! O Fantasma das Chamas vai escrever o próprio nome na história desses mares!",
+      "Disseram que era impossível? Ótimo, então vai ter graça! A gente vai escrever o próprio nome na história desses mares!",
       "Quem tiver medo de tempestade que procure um abrigo de pescador. Aqui a gente vai até o fim do mundo se for preciso!"
     ]
   };
 
   const CREW_PERSONAS = {
-    Kaelen: {
-      role: 'Espadachim · 19a',
+    Espadachim: {
+      match: /espad|combat|lutad/i,
       dialogues: [
         "A lâmina só corta o que o olho enxerga com clareza, Capitão. Se vierem de frente, eu abro o caminho antes que alcancem o convés.",
         "O aço da minha espada tá inquieto com essa névoa. Deixa os batedores avançarem; no primeiro movimento falso, eu respondo.",
         "Vento de popa e terreno aberto. É tudo o que um espadachim precisa pra não deixar ninguém passar da nossa linha de guarda."
       ]
     },
-    Tavio: {
-      role: 'Atirador · 18a',
+    Atirador: {
+      match: /atirad|franco|arqueir/i,
       dialogues: [
         "Pólvora seca e linha de visada limpa. Já marquei três pontos de fuga caso a patrulha decida cercar o beco do mercado.",
         "Se qualquer sentinela da torre piscar torto na nossa direção, o projétil chega antes do grito de alarme, Capitão.",
         "O vento tá com desvio de três nós pra bombordo. Minha mira compensa a maresia, mas não fiquem na minha linha de tiro!"
       ]
     },
-    Sora: {
-      role: 'Navegadora · 20a',
+    Navegador: {
+      match: /naveg/i,
       dialogues: [
         "A pressão barométrica despencou nos últimos minutos e a correnteza lateral tá puxando pro recife submerso. Ouçam a maré antes de dar essa ordem!",
         "Esse canal não tá em nenhuma carta náutica comum da Marinha. Se seguirmos pela fenda entre as falésias, cortamos metade da distância.",
         "As gaivotas tão voando baixo demais. Vem borrasca pesada antes do anoitecer. Precisamos de fondeadouro seguro agora!"
       ]
     },
-    Hiro: {
-      role: 'Tripulante-Chave · Navegação & Apoio',
+    Apoio: {
+      match: /timone|carpint|apoio|vigia|marinheir/i,
       dialogues: [
         "Leme alinhado e rota firme, Capitão. Enquanto o senhor mantiver os olhos no horizonte, eu garanto que esse barco não sai do curso.",
         "Conferi as amarras e a escora mestra. O casco aguenta a ressaca se mantivermos a proa apontada pro canal largo.",
@@ -265,7 +281,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     const mottos = [
       "O mar pertence aos que têm coragem de içar velas na tempestade.",
       "Nenhuma correnteza segura a vontade de quem nasceu pra ser livre.",
-      "O Fantasma das Chamas não recua diante de cartaz nem de armada naval.",
+      "Quem navega comigo não recua diante de cartaz nem de armada naval.",
       "Cada ilha é um desafio novo; cada aliado, um irmão de convés.",
       "Enquanto houver vento soprando e horizonte à frente, a gente avança."
     ];
@@ -535,11 +551,12 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     ];
 
     if (sideCrew) {
-      const pData = CREW_PERSONAS[sideCrew.name];
+      // Falas por função (classe), nunca por nome fixo: qualquer tripulante que a narração trouxer serve.
+      const pData = Object.values(CREW_PERSONAS).find(pp => pp.match.test(String(sideCrew.role || '')));
       if (pData) {
         const line = pData.dialogues[sceneNumber % pData.dialogues.length];
         paragraphs.push({
-          speaker: `${sideCrew.name} (${pData.role})`,
+          speaker: `${sideCrew.name} (${sideCrew.role})`,
           emotion: 'Alerta e leal',
           text: `"${line}"`
         });
@@ -1073,10 +1090,10 @@ function advanceScene(label, outcome, meta = {}) {
       optionsAvailable: Array.isArray(prevSceneObj.options) ? prevSceneObj.options.map(o => o.label || String(o)) : [],
       chosenOption: label || 'Continuação narrativa',
       outcome: outcome || 'Cena avançada conforme a história.',
-      trackedQuestId: state.trackedQuestId || 'q-main-navio-amaldicoado'
+      trackedQuestId: state.trackedQuestId || null
     });
 
-    // Progresso garantido da missão/arco seguido (trava dialogueAlwaysProgressesQuest)
+    // Progresso da missão seguida (a missão vem da narração; não há missão principal fixa)
     const trackedQ = (state.quests || []).find(q => q.id === state.trackedQuestId && q.status === 'ativa')
       || (state.quests || []).find(q => q.isMain && q.status === 'ativa');
     if (trackedQ) {

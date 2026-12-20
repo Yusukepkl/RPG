@@ -4,6 +4,7 @@
  * e Certificação Final dos 12 Critérios de Aceitação em Chromium Real + Express Live.
  */
 import assert from 'node:assert/strict';
+import { EXPECTED_CANON_LOCKS } from './lib/canon-locks.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { spawn } from 'node:child_process';
@@ -187,7 +188,7 @@ try {
   // =========================================================================
   // E2E-02: Início Limpo Canônico & Invariantes Preservados
   // =========================================================================
-  await test('E2E-02: Início limpo (Dia 1, Cena 0, contadores zerados) e travas canônicas 76/76 + 13/13 motores', async () => {
+  await test('E2E-02: Início limpo (Dia 1, Cena 0, contadores zerados) e travas canônicas completas + 13/13 motores', async () => {
     await cdp.send('Emulation.setDeviceMetricsOverride', { width: 1440, height: 900, deviceScaleFactor: 1, mobile: false });
     await navigateAndWaitReady(`${BASE_URL}/game.html`);
     const clean = await cdp.eval(`(async () => {
@@ -226,11 +227,11 @@ try {
     assert.equal(clean.promises, 0);
     assert.equal(clean.moralDebts, 0);
     assert.equal(clean.activeEffects, 0);
-    assert.equal(clean.locksCount, 76);
+    assert.equal(clean.locksCount, EXPECTED_CANON_LOCKS);
     assert.equal(clean.grandLineLocked, false);
     assert.equal(clean.sameWorldNoMultiverse, true);
     assert.equal(clean.agesLocked, true);
-    assert.equal(clean.schemaVersion, 3);
+    assert.equal(clean.schemaVersion, 4);
     assert.equal(clean.enginesCount, 13);
     assert.equal(clean.healthOk, true);
     assert.equal(clean.hasHeroBanner, true);
@@ -515,7 +516,7 @@ try {
     assert.equal(afterF5.berries, before.berries);
     assert.equal(afterF5.npc001Dead, true, 'NPC-001 continua morto após F5');
     assert.equal(afterF5.injuryPresent, true, 'Ferimento permanente preservado após F5');
-    assert.equal(afterF5.locksCount, 76);
+    assert.equal(afterF5.locksCount, EXPECTED_CANON_LOCKS);
     assert.equal(afterF5.agesLocked, true);
     assert.equal(afterF5.integrityOk, true);
     assert.ok(afterF5.causesCount >= before.causesCount);

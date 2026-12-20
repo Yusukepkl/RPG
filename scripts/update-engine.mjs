@@ -655,8 +655,8 @@ export function createUpdateWorkspace(rootDir = process.cwd()) {
         const vmRes = bootGameInIsolatedVm(gameHtml, { publicDir: path.join(rootDir, 'public') });
         checks.push({
           id: 'HLTH-VM-BOOT',
-          ok: vmRes.runtimeErrors.length === 0 && vmRes.auditOk && vmRes.locksCount === 76 && vmRes.loreAntiSpoilerOk,
-          detail: `runtimeErrors=${vmRes.runtimeErrors.length} · locks=${vmRes.locksCount}/76 · audit=${vmRes.auditScore}`
+          ok: vmRes.runtimeErrors.length === 0 && vmRes.auditOk && vmRes.locksCount === vmRes.locksExpected && vmRes.loreAntiSpoilerOk,
+          detail: `runtimeErrors=${vmRes.runtimeErrors.length} · locks=${vmRes.locksCount}/${vmRes.locksExpected} · audit=${vmRes.auditScore}`
         });
       } catch (err) {
         checks.push({ id: 'HLTH-VM-BOOT', ok: false, detail: err.message });
@@ -902,6 +902,7 @@ export function bootGameInIsolatedVm(html, options = {}) {
       const audit = window.UVP_EXPANSAO_COLOSSAL?.auditExpansao ? window.UVP_EXPANSAO_COLOSSAL.auditExpansao() : { ok: false, passed: 0, totalChecks: 0, pct: 0 };
       return {
         locksCount: Object.keys(state.locks || {}).length,
+        locksExpected: typeof canonLocksExpected === 'function' ? canonLocksExpected() : -1,
         auditOk: !!audit.ok,
         auditScore: audit.passed + '/' + audit.totalChecks + ' (' + audit.pct + '%)',
         loreAntiSpoilerOk: !!(window.UVP_LORE_ATLAS?.auditAntiSpoiler?.()?.ok),

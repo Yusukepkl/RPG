@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 import fs from 'node:fs';
+import { EXPECTED_CANON_LOCKS } from './lib/canon-locks.mjs';
 import path from 'node:path';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
@@ -95,7 +96,7 @@ const characterization = JSON.parse(JSON.stringify(vm.runInContext(`(() => {
 })()`, boot.sandbox)));
 
 assert.equal(boot.runtimeErrors.length, 0, 'Boot runtime errors: ' + JSON.stringify(boot.runtimeErrors));
-assert.equal(characterization.locksCount, 76);
+assert.equal(characterization.locksCount, EXPECTED_CANON_LOCKS);
 assert.equal(characterization.agesLocked, true);
 assert.equal(characterization.islandsCount, 2200);
 assert.equal(characterization.itemsCount, 5000);

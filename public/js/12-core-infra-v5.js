@@ -2776,10 +2776,10 @@
     const crew = (s && Array.isArray(s.crew)) ? s.crew : [];
     const filledRoles = crew.map(m => String(m.role || '').toLowerCase());
     const currentCombatants = 1 + crew.filter(m => m && (m.combatant === true || /espadachim|atirador|combatente|lutador|brawler/i.test(String(m.role || '')))).length;
-    const maxCombatants = Number((s && s.captainCanon && s.captainCanon.maxCombatants) || 4);
-    const top3Order = (s && s.captainCanon && Array.isArray(s.captainCanon.recruitOrder)) ? s.captainCanon.recruitOrder.slice(0, 3) : [];
-    const nextRequiredTop3 = crew.length < 3 ? (top3Order[crew.length] || null) : null;
-    const recruitPhase = crew.length < 3 ? 'locked-top3' : 'free-4-to-12';
+    const maxCombatants = 12; // sem teto de combatentes; só o limite de 12 do bando
+    // Sem ordem fixa de recrutas (retirada em 20/12): quem entra vem da narração e do mundo.
+    const nextRequiredTop3 = null;
+    const recruitPhase = crew.length >= 11 ? 'full' : 'free';
 
     const seaMult = (typeof SEA_ECONOMY_MULTIPLIERS !== 'undefined' && SEA_ECONOMY_MULTIPLIERS[sea]) ? Number(SEA_ECONOMY_MULTIPLIERS[sea]) : 1;
     const activeEvents = [];
@@ -2888,41 +2888,8 @@
       if (!Array.isArray(state.recruitCandidates)) state.recruitCandidates = [];
       let candidate = null;
 
-      if (ctx.crewCount < 3 && ctx.nextRequiredTop3) {
-        // Trava de ordem SOMENTE nos 3 primeiros: 1º Kaelen -> 2º Tavio -> 3º Sora
-        const req = ctx.nextRequiredTop3;
-        const alreadyListed = state.recruitCandidates.find(c => String(c.name || '').toLowerCase() === String(req.name).toLowerCase());
-        if (alreadyListed) {
-          return { ok: true, reused: true, candidate: alreadyListed, recruitPhase: 'locked-top3' };
-        }
-        const bg = window.UVP_BACKGROUND_ENGINE
-          ? window.UVP_BACKGROUND_ENGINE.enrichEntity('crew', { id: 'top3-' + req.order, name: req.name, role: req.role, culture: ctx.islandCulture, summary: req.ref }, { forGm: false })
-          : null;
-        candidate = {
-          id: 'canon-top3-' + req.order + '-' + req.name.toLowerCase().replace(/[^a-z0-9]+/g, '-'),
-          name: req.name,
-          role: req.role,
-          age: req.age,
-          lockedAge: req.age,
-          combatant: Boolean(req.combatant),
-          orderLocked: true,
-          requiredOrder: req.order,
-          voiceActor: req.order === 1 ? 'Lucas Ferraz' : (req.order === 2 ? 'Rafael Tavares' : 'Camila Duarte'),
-          timbre: req.order === 1 ? 'Firme e contido' : (req.order === 2 ? 'Ágil e preciso' : 'Claro e observador'),
-          cost: 0,
-          culture: ctx.islandCulture,
-          islandCode: ctx.islandCode,
-          islandName: ctx.islandName,
-          source: 'procedural-canon-top3',
-          procedural: true,
-          popInspiration: bg ? bg.popInspiration : '',
-          bgOrigin: bg ? bg.origin : '',
-          bgHook: bg ? bg.hook : '',
-          loreSummary: bg ? bg.loreSummary : req.ref,
-          generatedDay: ctx.worldDay
-        };
-      } else {
-        // A partir do 4º membro (#4-#12): ordem LIVRE / ALEATÓRIA / ORGÂNICA
+      {
+        // Recrutamento livre e orgânico: qualquer vaga, qualquer ordem (máx. 12 com o capitão).
         const minaInCrewOrPool =
           (state.crew || []).some(m => /mina\s+forja/i.test(String(m.name || ''))) ||
           state.recruitCandidates.some(c => /mina\s+forja/i.test(String(c.name || '')));
@@ -2959,7 +2926,7 @@
             generatedDay: ctx.worldDay
           };
         } else {
-          // Escolhe papel ainda não coberto + respeita maxCombatants = 4
+          // Escolhe papel ainda não coberto (qualquer um pode ser combatente)
           const canBeCombatant = ctx.currentCombatants < ctx.maxCombatants;
           const eligibleRoles = PROC_CREW_ROLES.filter(r => (canBeCombatant || !r.combatant) && !ctx.filledRoles.some(fr => fr.includes(r.role.toLowerCase().split(' ')[0])));
           const rolePool = eligibleRoles.length ? eligibleRoles : PROC_CREW_ROLES.filter(r => canBeCombatant || !r.combatant);

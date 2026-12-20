@@ -9,6 +9,7 @@
  *   #btn-sv-resupply, #btn-sv-day e importação de save em #import-json-file.
  */
 import fs from 'node:fs';
+import { EXPECTED_CANON_LOCKS } from './lib/canon-locks.mjs';
 import path from 'node:path';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
@@ -644,7 +645,7 @@ try {
     assert.equal(res.integrity, true);
   });
 
-  await test('B6. #import-json-file rejeita JSON inválido sem corromper estado e importa JSON válido com snapshot + re-hidratação + travas 76/76', async () => {
+  await test('B6. #import-json-file rejeita JSON inválido sem corromper estado e importa JSON válido com snapshot + re-hidratação + travas canônicas', async () => {
     const res = await cdp.eval(`(async () => {
       const inp = document.getElementById('import-json-file');
       const beforeCaptain = state.meta.captainName;
@@ -690,7 +691,7 @@ try {
     assert.equal(res.untouchedAfterBad, true, 'JSON inválido não pode corromper estado');
     assert.equal(res.captain, 'Capitão Importado');
     assert.equal(res.berries, 777777);
-    assert.equal(res.locksCount, 76);
+    assert.equal(res.locksCount, EXPECTED_CANON_LOCKS);
     assert.equal(res.grandLineLockPreserved, true, 'Trava canônica grandLineLockedUntilReady=false deve ser preservada');
     assert.equal(res.agesLocked, true);
     assert.equal(res.hullSynced, true, 'UVP_WORLD_SYNC.reconcileAll() deve reconciliar casco após importação');

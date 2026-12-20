@@ -4,6 +4,7 @@
  * Slots Transacionais e Auto-Recuperação Automática via IndexedDB (VM Node + Chromium CDP real).
  */
 import assert from 'node:assert/strict';
+import { EXPECTED_CANON_LOCKS } from './lib/canon-locks.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
@@ -238,7 +239,7 @@ async function test(name, fn) {
 // PARTE A: TESTES DETERMINÍSTICOS EM VM NODE
 // =========================================================================
 
-await test('1. Migração segura de schema legado (v1 -> v3) preserva progresso, 76 travas canônicas e 13 motores', () => {
+await test('1. Migração segura de schema legado (v1 -> v3) preserva progresso, travas canônicas e 13 motores', () => {
   const sb = createSandbox();
   const stateRefBefore = vm.runInContext('state', sb);
   const legacyV1Save = {
@@ -285,7 +286,7 @@ await test('1. Migração segura de schema legado (v1 -> v3) preserva progresso,
   })`, Object.assign(sb, { __ref: stateRefBefore }));
 
   assert.equal(check.sameRef, true, 'state deve ser atualizado in-place sem quebrar referências');
-  assert.equal(check.schemaVersion, 3, 'schemaVersion deve ser mantido em 3');
+  assert.equal(check.schemaVersion, 4, 'schemaVersion deve ser 4');
   assert.equal(check.migratedFrom, 1, 'schemaMigratedFrom deve registrar origem v1');
   assert.equal(check.worldDay, 9);
   assert.equal(check.sceneNumber, 4);
@@ -299,7 +300,7 @@ await test('1. Migração segura de schema legado (v1 -> v3) preserva progresso,
   assert.equal(check.agesLocked, true, 'agesLocked deve ser restaurado para true');
   assert.equal(check.grandLineLocked, false, 'grandLineLockedUntilReady deve permanecer false');
   assert.equal(check.sameWorldNoMultiverse, true, 'trava canônica sameWorldNoMultiverse preservada');
-  assert.ok(check.locksCount >= 75, 'todas as travas canônicas preservadas');
+  assert.equal(check.locksCount, EXPECTED_CANON_LOCKS, 'todas as travas canônicas preservadas');
   assert.equal(check.enginesHealthCount, 13, 'health.engines.length deve permanecer 13');
 });
 

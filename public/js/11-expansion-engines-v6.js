@@ -734,8 +734,16 @@
       // 0b. Técnica de poder: gasta energia e valida estágio antes de qualquer dano.
       let powerUse = null;
       let interaction = null;
+      // Lesão ativa do capitão tira força do golpe (a maior penalidade da parte usada, não a soma).
+      // Medida antes da técnica: a lesão de forçar além do limite pesa a partir do próximo golpe.
+      const penaltyOf = (stat) => (atk.id === 'PLAYER' && typeof getInjuryPenalty === 'function') ? getInjuryPenalty('Capitão', stat).multiplier : 1;
+      const injuryPenalty = { forca: penaltyOf('forca') };
+      const ovrParts = (powerData().tuning.overexertion || {}).partByKind || {};
       if (powerTech) {
-        powerUse = useTechnique(powerTech.tech.id, { fruitSuppressed: Boolean(p.fruitSuppressed) });
+        const techStat = (typeof INJURY_RULES !== 'undefined' && INJURY_RULES.statByPart[ovrParts[powerTech.tech.kind] || 'corpo']) || 'resistencia';
+        injuryPenalty[techStat] = penaltyOf(techStat);
+        injuryPenalty._techStat = techStat;
+        powerUse = useTechnique(powerTech.tech.id, { fruitSuppressed: Boolean(p.fruitSuppressed), overexert: Boolean(p.overexert) });
         if (!powerUse || !powerUse.ok) return powerUse || { ok: false, msg: 'Técnica recusada.' };
         const defPowerSys = p.defenderPower ? String(p.defenderPower).toLowerCase() : LEGACY_SYS_TO_POWER[defSys] || null;
         interaction = resolveInteraction({
@@ -767,20 +775,34 @@
       // Corpo que o golpe não toca (Logia sem Haki, maldição sem espírito) não recebe dano físico.
       const physicalDamageApplied = (interaction && interaction.touches === false)
         ? 0
-        : Math.max(4, Math.round(12 + (rawOffense - rawDefense) * 0.45 - fatiguePenalty));
+        : Math.max(4, Math.round((12 + (rawOffense - rawDefense) * 0.45 - fatiguePenalty) * injuryPenalty.forca));
 
       // Weapon wear reflects real physical clash
       if (window.UVP_CRAFT_ENGINE) window.UVP_CRAFT_ENGINE.applyWear('weapons', 2);
 
-      // Possible permanent injury on heavy hit or high exhaustion
+      // Ferimentos: quem apanha forte se machuca por alguns dias; só golpe extremo deixa sequela permanente.
+      // Atacar com o capitão exausto distende o corpo (lesão leve/moderada, nunca permanente).
+      const injTune = (typeof COMBAT_INJURY_TUNING !== 'undefined') ? COMBAT_INJURY_TUNING : { temporaryAt: 34, graveAt: 50, permanentAt: 70, exhaustionAt: 85 };
+      const victimName = def.id === 'PLAYER' ? 'Capitão' : def.id;
       let newInjury = null;
-      if (physicalDamageApplied >= 34 || (atk.id === 'PLAYER' && v.combat.playerFatigue >= 85)) {
-        newInjury = 'Cicatriz/distensão tática (Dia ' + v.worldSim.day + ' · ' + (tech ? tech.name : 'combate físico') + ')';
-        if (v.combat.permanentInjuries.length < 8 && !v.combat.permanentInjuries.includes(newInjury)) {
-          v.combat.permanentInjuries.push(newInjury);
+      const injuries = [];
+      if (typeof addInjury === 'function') {
+        if (physicalDamageApplied >= injTune.permanentAt) {
+          const label = 'Sequela de golpe extremo (' + (tech ? tech.name : 'combate físico') + ')';
+          injuries.push(addInjury(victimName, label, { part: 'tronco', severity: 'permanente', cause: 'COMBAT_EXTREME' }));
+          if (def.id === 'PLAYER') {
+            newInjury = label + ' · Dia ' + v.worldSim.day;
+            if (v.combat.permanentInjuries.length < 8 && !v.combat.permanentInjuries.includes(newInjury)) v.combat.permanentInjuries.push(newInjury);
+            if (window.UVP_DIRECTOR_ENGINE) window.UVP_DIRECTOR_ENGINE.syncInjury(newInjury);
+          }
+        } else if (physicalDamageApplied >= injTune.temporaryAt) {
+          const sev = physicalDamageApplied >= injTune.graveAt ? 'grave' : 'moderada';
+          injuries.push(addInjury(victimName, 'Golpe pesado (' + (tech ? tech.name : 'combate físico') + ')', { part: 'tronco', severity: sev, cause: 'COMBAT_HIT' }));
         }
-        if (window.UVP_DIRECTOR_ENGINE) window.UVP_DIRECTOR_ENGINE.syncInjury(newInjury);
-        if (window.UVP_WORLD_SYNC) window.UVP_WORLD_SYNC.syncInjuries();
+        if (atk.id === 'PLAYER' && v.combat.playerFatigue >= injTune.exhaustionAt) {
+          injuries.push(addInjury('Capitão', 'Distensão por exaustão', { part: 'braço', severity: 'moderada', cause: 'COMBAT_EXHAUSTION' }));
+        }
+        if (injuries.length && window.UVP_WORLD_SYNC) window.UVP_WORLD_SYNC.syncInjuries();
       }
 
       // 3. PHASE 2 — Interference Matrix (VOL05): cancelling mana/flux ONLY stops active energy/source; NEVER undoes Phase 1 damage!
@@ -792,7 +814,7 @@
       if (powerUse) {
         // Dano de energia da técnica × regra de natureza; o estágio soma 10% por nível acima de 1.
         const stageMult = 1 + (Math.max(1, powerUse.stage) - 1) * 0.1;
-        residualEnergyDamage = Math.max(0, Math.round((powerUse.technique.power || 0) * stageMult * interaction.multiplier));
+        residualEnergyDamage = Math.max(0, Math.round((powerUse.technique.power || 0) * stageMult * interaction.multiplier * injuryPenalty[injuryPenalty._techStat]));
         sourceCancelled = Boolean(interaction.cancelsDefenderPower);
       } else if (cancelPower && (matrix.cancelsActiveSource || isEnergySys)) {
         sourceCancelled = true;
@@ -852,7 +874,9 @@
         physicalDamagePreserved: true,
         undoPhysicalAttempted: false,
         matrixRule: matrix.rule,
-        newInjury
+        newInjury,
+        injuries: injuries.map(inj => ({ target: inj.target, label: inj.label, part: inj.part, severity: inj.severity, daysRemaining: inj.daysRemaining })),
+        injuryPenalty: Object.keys(injuryPenalty).filter(k => k !== '_techStat').reduce((o, k) => { o[k] = injuryPenalty[k]; return o; }, {})
       };
       v.combat.history.unshift(record);
       if (v.combat.history.length > 20) v.combat.history.length = 20;
@@ -2245,10 +2269,11 @@
       return { ok: false, msg: found.tech.name + ' exige estágio ' + found.tech.stage + '; o capitão está no estágio ' + st.stage + ' (' + st.label + ').', blockedByRule: 'POWER-STAGE' };
     }
     const energy = Number(ps.energy[found.systemId] || 0);
-    if (energy < found.tech.cost) {
-      return { ok: false, msg: 'Energia insuficiente para ' + found.tech.name + ' (' + energy + '/' + found.tech.cost + ').', blockedByRule: 'POWER-ENERGY' };
+    const overexert = energy < found.tech.cost;
+    if (overexert && !o.overexert) {
+      return { ok: false, msg: 'Energia insuficiente para ' + found.tech.name + ' (' + energy + '/' + found.tech.cost + '). Forçar além do limite causa uma lesão de alguns dias.', blockedByRule: 'POWER-ENERGY' };
     }
-    return { ok: true, found, ps, energy };
+    return { ok: true, found, ps, energy, overexert };
   }
 
   /**
@@ -2259,11 +2284,21 @@
   function useTechnique(techId, opts) {
     const chk = checkTechnique(techId, opts);
     if (!chk.ok) return chk;
-    const { found, ps, energy } = chk;
-    const gate = rulesGateCheck('Usar técnica ' + found.tech.name, { actionType: 'POWER_USE', techniqueId: found.tech.id, systemId: found.systemId, fruitSuppressed: Boolean(opts && opts.fruitSuppressed) });
+    const { found, ps, energy, overexert } = chk;
+    const gate = rulesGateCheck('Usar técnica ' + found.tech.name, { actionType: 'POWER_USE', techniqueId: found.tech.id, systemId: found.systemId, fruitSuppressed: Boolean(opts && opts.fruitSuppressed), overexert: Boolean(opts && opts.overexert) });
     if (gate && gate.allowed === false) return { ok: false, msg: gate.reason || 'Bloqueado pela Autoridade de Regras.', blockedByRule: gate.blockedByRule || 'RULES_GATE' };
     return runTx('Técnica: ' + found.tech.name, ['UVP_POWER_ENGINE'], (tx) => {
-      ps.energy[found.systemId] = energy - found.tech.cost;
+      ps.energy[found.systemId] = Math.max(0, energy - found.tech.cost);
+      const ovr = powerData().tuning.overexertion || {};
+      const part = (ovr.partByKind && ovr.partByKind[found.tech.kind]) || 'corpo';
+      let injury = null;
+      if (typeof addInjury === 'function') {
+        if (overexert) {
+          injury = addInjury('Capitão', 'Esforço além do limite: ' + found.tech.name, { part, severity: ovr.severity || 'moderada', cause: 'POWER_OVEREXERT' });
+        } else if ((found.tech.selfDamage || 0) >= (ovr.selfInjuryAt || 10)) {
+          injury = addInjury('Capitão', 'Custo de ' + found.tech.name, { part, severity: ovr.selfInjurySeverity || 'leve', cause: 'POWER_SELF_DAMAGE' });
+        }
+      }
       const stage = gainMastery(ps, found.systemId, powerData().tuning.xpPerTechniqueUse, tx);
       ps.lastTechnique = { id: found.tech.id, name: found.tech.name, systemId: found.systemId, day: (state && state.worldDay) || 1 };
       if (found.tech.selfDamage && window.UVP_ENGINES_V6) {
@@ -2279,7 +2314,9 @@
         nature: found.tech.natureOverride || systemNature(found.systemId, ps.fruit),
         element: found.tech.element || (found.systemId === 'akuma_no_mi' && ps.fruit ? ps.fruit.element : null),
         stage,
-        energyLeft: ps.energy[found.systemId]
+        energyLeft: ps.energy[found.systemId],
+        overexert: Boolean(overexert),
+        injury
       };
     });
   }
@@ -2354,9 +2391,6 @@
       const days = Math.max(1, Number((evt && evt.payload && evt.payload.days) || 1));
       regenEnergy(powerData().tuning.energyRegenPerDay * days);
     }, { engine: 'UVP_POWER_ENGINE', priority: 60 });
-    window.UVP_EVENT_BUS.on('WORLD_PULSE_COMPLETED', () => {
-      regenEnergy(powerData().tuning.energyRegenPerDay);
-    }, { engine: 'UVP_POWER_ENGINE', priority: 60 });
     window.UVP_EVENT_BUS.on('PLAYER_RESTED', () => {
       regenEnergy(powerData().tuning.energyRegenOnRest);
     }, { engine: 'UVP_POWER_ENGINE', priority: 60 });
@@ -2381,6 +2415,168 @@
     getNarrativeSummary,
     describeInteractionRules,
     legacySystemToPower: (sysId) => LEGACY_SYS_TO_POWER[String(sysId || '').toUpperCase()] || null
+  });
+
+  // ---------------------------------------------------------------------------
+  // CRIAÇÃO RÁPIDA DE PERSONAGEM (UVP_CHARACTER_CREATION)
+  // Nome, idade, descrição curta e poder (1 afinidade, ou 1 fruta + 1 afinidade).
+  // Sem bando, navio, capítulo ou recrutas prontos: tudo isso vem da narração.
+  // ---------------------------------------------------------------------------
+  function creationRules() {
+    return (typeof CREATION_RULES !== 'undefined') ? CREATION_RULES : {
+      nameMax: 40, ageMin: 14, ageMax: 60, ageDefault: 18, descriptionMax: 280, fruitDrawPerType: 3,
+      fruitTypes: ['Logia', 'Paramecia', 'Zoan'],
+      powerModes: { fruta_e_afinidade: { fruit: true }, so_afinidade: { fruit: false } }
+    };
+  }
+
+  /** Número aleatório em [0, 1) com a fonte de entropia do navegador quando houver. */
+  function secureRandom() {
+    const c = (typeof window !== 'undefined' && window.crypto) || (typeof crypto !== 'undefined' ? crypto : null);
+    if (c && typeof c.getRandomValues === 'function') {
+      const buf = new Uint32Array(1);
+      c.getRandomValues(buf);
+      return buf[0] / 4294967296;
+    }
+    return Math.random();
+  }
+
+  function fruitPoolByType(type) {
+    const src = type === 'Logia' ? (typeof _MYTHIC_LOGIA_65 !== 'undefined' ? _MYTHIC_LOGIA_65 : [])
+      : type === 'Zoan' ? (typeof _MYTHIC_ZOAN_70 !== 'undefined' ? _MYTHIC_ZOAN_70 : [])
+        : (typeof _MYTHIC_PARAMECIA_65 !== 'undefined' ? _MYTHIC_PARAMECIA_65 : []);
+    return src.map(([name, desc]) => ({ name, desc, type }));
+  }
+
+  /**
+   * Sorteia as frutas oferecidas na criação: fruitDrawPerType de cada tipo, sem repetir.
+   * @param {() => number} [rand] gerador em [0,1) (testes passam um fixo); padrão: crypto.
+   * @returns {{Logia: object[], Paramecia: object[], Zoan: object[]}}
+   */
+  function drawFruitOptions(rand) {
+    const rnd = typeof rand === 'function' ? rand : secureRandom;
+    const rules = creationRules();
+    const out = {};
+    rules.fruitTypes.forEach(type => {
+      const pool = fruitPoolByType(type).slice();
+      const picked = [];
+      while (picked.length < rules.fruitDrawPerType && pool.length) {
+        const idx = Math.min(pool.length - 1, Math.floor(rnd() * pool.length));
+        picked.push(pool.splice(idx, 1)[0]);
+      }
+      out[type] = picked.map(f => ({ name: f.name, desc: f.desc, type: f.type, value: f.type + ' — ' + f.name }));
+    });
+    return out;
+  }
+
+  /**
+   * Confere os dados da criação. A fruta, se houver, tem de estar entre as sorteadas.
+   * @returns {{ok:true, data:object}|{ok:false, errors:string[]}}
+   */
+  function validateCreation(input, draw) {
+    const rules = creationRules();
+    const p = input || {};
+    const errors = [];
+    const name = String(p.name || '').replace(/[<>]/g, '').trim().slice(0, rules.nameMax);
+    if (!name) errors.push('Digite o nome do capitão.');
+    const age = Math.round(Number(p.age));
+    if (!Number.isFinite(age) || age < rules.ageMin || age > rules.ageMax) errors.push('Idade entre ' + rules.ageMin + ' e ' + rules.ageMax + ' anos.');
+    const description = String(p.description || '').replace(/[<>]/g, '').replace(/\s+/g, ' ').trim();
+    if (description.length > rules.descriptionMax) errors.push('Descrição com no máximo ' + rules.descriptionMax + ' caracteres.');
+    const mode = rules.powerModes[p.mode] ? p.mode : 'so_afinidade';
+    const sys = getSystem(p.affinityId);
+    if (!sys || sys.id === 'akuma_no_mi') errors.push('Escolha uma afinidade entre os 12 sistemas de poder.');
+    let fruit = null;
+    if (rules.powerModes[mode].fruit) {
+      const offered = draw ? Object.values(draw).flat().map(f => f.value) : null;
+      if (!p.fruit) errors.push('Escolha uma das Akuma no Mi sorteadas, ou mude para "só afinidade".');
+      else if (offered && !offered.includes(String(p.fruit))) errors.push('Essa fruta não está entre as sorteadas.');
+      else fruit = String(p.fruit);
+    }
+    if (errors.length) return { ok: false, errors };
+    return { ok: true, data: { name, age, description, mode, affinityId: sys.id, affinityLabel: sys.label, fruit } };
+  }
+
+  /**
+   * Começa a campanha com a ficha criada. Uma transação só (idempotente: duplo clique não duplica).
+   * @param {object} input {name, age, description, mode, affinityId, fruit}
+   * @param {object} [draw] frutas sorteadas mostradas ao jogador (para conferir a escolha)
+   */
+  function startCampaign(input, draw) {
+    const v = validateCreation(input, draw);
+    if (!v.ok) return { ok: false, msg: v.errors[0], errors: v.errors };
+    const d = v.data;
+    if (typeof state === 'undefined' || !state) return { ok: false, msg: 'Estado indisponível.' };
+    const execStart = (tx) => {
+      state.started = true;
+      state.meta.captainName = d.name;
+      state.meta.captainAge = d.age;
+      state.meta.crewName = '';
+      state.meta.shipName = '';
+      const openingIsland = (typeof ALL_ISLANDS !== 'undefined' && ALL_ISLANDS[0]) ? ALL_ISLANDS[0] : null;
+      state.meta.startingSea = openingIsland ? openingIsland.sea : 'East Blue';
+      state.meta.location = openingIsland ? openingIsland.name : 'Enseada da Bruma Serena';
+      if (openingIsland) {
+        state.currentIsland = Object.assign({}, openingIsland);
+        if (!Array.isArray(state.visitedIslands)) state.visitedIslands = [];
+        if (!state.visitedIslands.some(x => x.name && x.name.toLowerCase() === openingIsland.name.toLowerCase())) {
+          state.visitedIslands.unshift({ code: openingIsland.code, name: openingIsland.name, sea: openingIsland.sea, culture: openingIsland.culture, danger: openingIsland.danger, stance: openingIsland.stance, note: 'Ilha inicial (Dia 1).' });
+        }
+        if (window.UVP_WORLD_SYNC && typeof window.UVP_WORLD_SYNC.syncLocationFromLegacy === 'function') window.UVP_WORLD_SYNC.syncLocationFromLegacy(openingIsland);
+      }
+      if (state.arc) { state.arc.name = 'Começo da jornada'; state.arc.activePoint = 1; }
+      state.meta.sceneNumber = 1;
+      state.meta.objective = 'Livre: a história segue as escolhas do capitão.';
+
+      if (!state.captainCanon || typeof state.captainCanon !== 'object') state.captainCanon = {};
+      const cc = state.captainCanon;
+      cc.name = d.name;
+      cc.age = d.age;
+      cc.appearance = d.description;
+      cc.description = d.description;
+      cc.powerMode = d.mode;
+      cc.fruitDraw = draw ? JSON.parse(JSON.stringify(draw)) : null;
+      // A idade é escolhida aqui e fica travada daqui em diante (enforceLockedAges).
+      if (state.timeControl && state.timeControl.ageSnapshot) {
+        state.timeControl.ageSnapshot['captainCanon:age'] = d.age;
+        state.timeControl.ageSnapshot['meta:captainAge'] = d.age;
+      }
+      const sheet = setupPowerSheet({ affinityId: d.affinityId, fruit: d.fruit });
+      if (!sheet || !sheet.ok) throw new Error((sheet && sheet.msg) || 'Ficha de poder recusada.');
+
+      const powerText = d.fruit ? (d.affinityLabel + ' + ' + d.fruit) : d.affinityLabel;
+      if (!state.crewDiaries || typeof state.crewDiaries !== 'object') state.crewDiaries = {};
+      state.crewDiaries[d.name] = [{ day: state.worldDay || 1, scene: 1, text: 'Dia 1: ' + d.name + ' (' + d.age + ' anos) começa a jornada. Poder: ' + powerText + '.' }];
+      if (typeof ensureVoicePriorityCasting === 'function') ensureVoicePriorityCasting(true);
+      state.currentScene = buildOpeningScene1(d.name, d.fruit || '', d.affinityLabel, { age: d.age, description: d.description });
+      if (!Array.isArray(state.journal)) state.journal = [];
+      state.journal.unshift({ day: state.worldDay || 1, scene: 1, text: 'Início de ' + d.name + ' (' + d.age + ' anos). Poder: ' + powerText + '.' });
+      if (typeof addLedger === 'function') addLedger('INÍCIO', d.name + ' iniciou a jornada (' + powerText + ').');
+      if (window.UVP_CAUSALITY_ENGINE && typeof window.UVP_CAUSALITY_ENGINE.recordCause === 'function') {
+        window.UVP_CAUSALITY_ENGINE.recordCause({ type: 'CAMPAIGN_STARTED', label: 'Início da campanha: ' + d.name, worldDay: state.worldDay || 1, entities: ['PLAYER', state.meta.location || 'East Blue'], engines: ['UVP_NARRATOR', 'UVP_WORLD_SYNC'] });
+      }
+      if (tx) tx.queueEvent('CAMPAIGN_STARTED', { captain: d.name, age: d.age, affinity: d.affinityId, fruit: d.fruit, location: state.meta.location }, { sourceEngine: 'UVP_NARRATOR' });
+      else if (typeof saveState === 'function') saveState();
+      return { ok: true };
+    };
+    const txEng = window.UVP_TRANSACTION_ENGINE;
+    if (txEng && typeof txEng.run === 'function') {
+      const res = txEng.run({ name: 'Início da campanha (' + d.name + ')', idempotencyKey: 'campaign-start-scene-1', engines: ['UVP_NARRATOR', 'UVP_WORLD_SYNC', 'UVP_POWER_ENGINE'], resources: ['campaign:start'], execute: execStart });
+      if (res && res.duplicate) return { ok: true, duplicate: true, data: d };
+      if (!res || !res.ok) return { ok: false, msg: 'Falha ao iniciar campanha: ' + ((res && res.error) || 'revertido') };
+      return { ok: true, data: d };
+    }
+    execStart(null);
+    return { ok: true, data: d };
+  }
+
+  window.UVP_CHARACTER_CREATION = Object.freeze({
+    version: '1.0.0',
+    rules: () => creationRules(),
+    drawFruitOptions,
+    validateCreation,
+    startCampaign,
+    listAffinities: () => powerData().systems.map(s => ({ id: s.id, label: s.label, universe: s.universe, nature: s.nature, summary: s.summary, weakness: s.weakness }))
   });
 
   // ---------------------------------------------------------------------------

@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import { EXPECTED_CANON_LOCKS } from './lib/canon-locks.mjs';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
 
@@ -107,7 +108,7 @@ check('B3-01', 'listSaveSlots() lê uvp_slot_* e fallback legado ${STORAGE_KEY}_
   assert.equal(s2.info.day, 22);
 });
 
-check('B3-02', 'Sanitização e re-hidratação de slot preservam 76/76 travas e agesLocked (contrato .bload-btn)', () => {
+check('B3-02', 'Sanitização e re-hidratação de slot preservam travas canônicas e agesLocked (contrato .bload-btn)', () => {
   const res = vm.runInContext(`(() => {
     const raw = localStorage.getItem(STORAGE_KEY + '_slot_2') || localStorage.getItem('uvp_slot_2');
     const secRes = window.UVP_SEC.sanitizeImportJson(raw, state.locks);
@@ -138,7 +139,7 @@ check('B3-02', 'Sanitização e re-hidratação de slot preservam 76/76 travas e
   assert.equal(res.ok, true);
   assert.equal(res.okSave, true);
   assert.equal(res.day, 22);
-  assert.equal(res.locks, 76);
+  assert.equal(res.locks, EXPECTED_CANON_LOCKS);
   assert.equal(res.noPlotArmor, true);
   assert.equal(res.agesLocked, true);
   assert.equal(res.hasSys5, true);
@@ -176,7 +177,7 @@ check('B3-03', 'Recarga F5 simulada preserva estado confirmado, dia, berries e t
   assert.equal(reloaded.day, preDay);
   assert.equal(reloaded.berries, preBerries);
   assert.equal(reloaded.txV, preTxV);
-  assert.equal(reloaded.locks, 76);
+  assert.equal(reloaded.locks, EXPECTED_CANON_LOCKS);
   assert.equal(reloaded.agesLocked, true);
 });
 
@@ -199,7 +200,7 @@ check('B3-04', 'JSON corrompido no localStorage é recuperado com segurança sem
     }
   })()`, sbCorrupt);
   assert.equal(res.ok, true, res.error || 'Falha na recuperação de JSON corrompido');
-  assert.equal(res.locks, 76);
+  assert.equal(res.locks, EXPECTED_CANON_LOCKS);
   assert.ok(res.day >= 1);
 });
 
@@ -374,7 +375,7 @@ check('B8-04', 'Estresse de 56 operações mistas (comércio→viagem→combate�
   assert.equal(integrity.ok, true, `Integridade causal falhou: ${JSON.stringify(integrity)}`);
 });
 
-check('B8-05', 'Invariantes canônicos globais após estresse (13/13, 76/76 travas, agesLocked, 0 leaks)', () => {
+check('B8-05', 'Invariantes canônicos globais após estresse (13/13, travas canônicas, agesLocked, 0 leaks)', () => {
   const res = vm.runInContext(`(() => {
     const audit = window.UVP_EXPANSAO_COLOSSAL.auditExpansao();
     const tabs = ['jogar', 'missoes', 'mundo', 'tripulacao', 'codex', 'banco', 'local', 'mecanicas', 'dossie'];
@@ -408,7 +409,7 @@ check('B8-05', 'Invariantes canônicos globais após estresse (13/13, 76/76 trav
   assert.equal(res.auditPassed, 13);
   assert.equal(res.auditTotal, 13);
   assert.equal(res.auditPct, 100);
-  assert.equal(res.locksCount, 76);
+  assert.equal(res.locksCount, EXPECTED_CANON_LOCKS);
   assert.equal(res.agesLocked, true);
   assert.equal(res.temporalMode, 'TIMELESS_SINGLE_ERA');
   assert.equal(res.leaks.length, 0, `Vazamentos encontrados: ${res.leaks.join(', ')}`);

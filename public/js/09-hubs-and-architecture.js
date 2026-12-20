@@ -568,7 +568,7 @@
     const posters = [];
     const capName = (state.meta && state.meta.captainName) || 'Capitão';
     const capBounty = (state.meta && (state.meta.totalBounty ?? state.meta.bounty)) || 0;
-    posters.push({ name: capName, role: 'Fantasma das Chamas', bounty: capBounty, note: capBounty > 0 ? 'Cartaz oficial registrado' : 'Ainda sem recompensa (novato)' });
+    posters.push({ name: capName, role: crewDisplayName(), bounty: capBounty, note: capBounty > 0 ? 'Cartaz oficial registrado' : 'Ainda sem recompensa (novato)' });
     safeArray(state.bountyBoard).slice(0, 3).forEach(b => {
       posters.push({ name: b.target || b.name, role: b.sea || 'Mar desconhecido', bounty: b.reward || 0, note: b.status || 'ativo' });
     });
@@ -1618,7 +1618,7 @@
       title: 'Rotas Abertas (Agora)',
       tone: 'Aventura, Mistério & Drama',
       publicSummary: 'Uma nova geração de estreantes e Supernovas disputa o horizonte sob o olhar atento do mundo.',
-      confirmedLore: 'Com rotas comerciais instáveis e dez tripulações Supernova crescendo em paralelo, cada decisão local repercute em meses de viagem. No East Blue, longe dos olhos da elite, o jovem capitão do futuro bando Fantasma das Chamas inicia sua travessia sem navio e sem fama.',
+      confirmedLore: 'Com rotas comerciais instáveis e dez tripulações Supernova crescendo em paralelo, cada decisão local repercute em meses de viagem. No East Blue, longe dos olhos da elite, um jovem capitão sem nome conhecido começa a travessia sem navio e sem fama.',
       relicsLeft: ['Log Poses Recalibrados', 'Cartazes de Estreantes'],
       culturesBorn: ['Nova Geração', 'Mercados Clandestinos'],
       mysteryHook: 'Quem chegará primeiro aos segredos adormecidos entre a Grand Line e o Novo Mundo?'
@@ -1710,7 +1710,7 @@
   const LEGENDS_MYTHS_30 = Object.freeze([
     { id: 'leg-01', title: 'O Farol Zero', sea: 'Grand Line', eraRef: 'era-02', rumorSummary: 'Um farol que acende antes de grandes guerras.', confirmedLore: 'Construído pelos Arquitetos de Bronze para guiar frotas durante tempestades magnéticas; seu desligamento marcou o fim da Memória Antiga.' },
     { id: 'leg-02', title: 'A Noite das Três Marés', sea: 'East Blue', eraRef: 'era-01', rumorSummary: 'Três marés seguidas sem vazante teriam afundado uma capital antiga.', confirmedLore: 'Registro raro em pedras portuárias indica tremor submarino no leste, abrindo os canais onde hoje passam os barcos iniciais.' },
-    { id: 'leg-03', title: 'O Navio Amaldiçoado do East Blue', sea: 'East Blue', eraRef: 'era-07', rumorSummary: 'Fala-se de um casco abandonado onde ninguém passa a noite.', confirmedLore: 'Embarcação ligada ao destino inicial do bando Fantasma das Chamas e ao futuro Lavender — guarda segredos e uma fruta rara do Arco 1.' },
+    { id: 'leg-03', title: 'O Navio Amaldiçoado do East Blue', sea: 'East Blue', eraRef: 'era-07', rumorSummary: 'Fala-se de um casco abandonado onde ninguém passa a noite.', confirmedLore: 'Embarcação antiga do East Blue que guarda segredos e, dizem, uma fruta rara escondida no porão.' },
     { id: 'leg-04', title: 'O Limiar da Fenda Rubra', sea: 'Grand Line', eraRef: 'era-03', rumorSummary: 'Dizem que existe apenas uma porta para o Inferno em todo o oceano.', confirmedLore: 'Localizada exclusivamente na ilha GL-013 (Ilha-Portal da Fenda Rubra). Nenhuma outra rota comprovada leva até lá.' },
     { id: 'leg-05', title: 'A Ilha Que Anda Contra o Vento', sea: 'Novo Mundo', eraRef: 'era-01', rumorSummary: 'Navegadores juram ver uma costa sumindo sempre que mudam a vela.', confirmedLore: 'Combinação de corrente termal e névoa densa sobre um dorso rochoso antigo — frequentemente confundida com a Tartaruga-Relicário.' },
     { id: 'leg-06', title: 'O Pacto das Sete Lanternas', sea: 'West Blue', eraRef: 'era-05', rumorSummary: 'Sete vigílias juraram proteger portos sem nunca revelar o rosto.', confirmedLore: 'Acordo informal nascido nos tempos das vigílias ocultas; seus herdeiros ainda agem como vigias anônimos contra o submundo.' },
@@ -1742,7 +1742,7 @@
 
   // -------------------- 4. RELÍQUIAS & ITENS COM HISTÓRIA (40) --------------------
   const RELIC_CHRONICLES_40 = Object.freeze([
-    { id: 'rel-01', name: 'Manopla Arcana (1/1)', category: 'Relíquia Única', originEra: 'era-02', sea: 'Grand Line', rumorSummary: 'Uma única manopla de metal antigo capaz de canalizar forças distintas.', confirmedLore: 'Protótipo irreproduzível dos Arquitetos de Bronze — trava de unicidade 1/1 preservada no cânone e ligada à Inventora de 19 anos.', burdenCost: 'Exige calibração, energia e gera desgaste real ao usuário.' },
+    { id: 'rel-01', name: 'Manopla Arcana', category: 'Relíquia Rara', originEra: 'era-02', sea: 'Grand Line', rumorSummary: 'Uma única manopla de metal antigo capaz de canalizar forças distintas.', confirmedLore: 'Protótipo dos Arquitetos de Bronze; poucas forjas sabem sequer por onde começar a copiá-lo.', burdenCost: 'Exige calibração, energia e gera desgaste real ao usuário.' },
     { id: 'rel-02', name: 'Bússola de Vidro Lunar', category: 'Navegação', originEra: 'era-02', sea: 'Grand Line', rumorSummary: 'Aponta para ilhas ocultas apenas em noites claras.', confirmedLore: 'Lente mineral gravada com ângulos de maré pré-Log Pose.', burdenCost: 'Fragilidade extrema em tempestades.' },
     { id: 'rel-03', name: 'Katana Maré-Negra', category: 'Arma', originEra: 'era-04', sea: 'East Blue', rumorSummary: 'Lâmina fosca que não reflete fogo nem lua.', confirmedLore: 'Forjada com areia ferrosa para duelos noturnos contra guardas de cais.', burdenCost: 'Exige óleo mineral frequente para não trincar.' },
     { id: 'rel-04', name: 'Selo de Ferro do Farol Zero', category: 'Chave Antiga', originEra: 'era-02', sea: 'Grand Line', rumorSummary: 'Um medalhão pesado sem brasão de reino.', confirmedLore: 'Autorização física usada pelos técnicos do Grande Relógio Oceânico.', burdenCost: 'Atrai atenção imediata de caçadores de relíquias.' },
@@ -1835,7 +1835,7 @@
     ['Arquitetos de Bronze', 'Memória', 'Antigos construtores de faróis solares, engenharia submarina e relíquias raras.'],
     ['Tempos das Cinzas', 'Lenda', 'Memória sombria ligada à abertura do único portal para o Inferno em GL-013.'],
     ['Fenda Rubra (GL-013)', 'Local', 'Única ilha-portal conhecida para o Inferno deste oceano; proibida em cartas comuns.'],
-    ['Manopla Arcana (1/1)', 'Relíquia', 'Artefato irreproduzível da Memória Antiga ligado ao arco da Inventora de 19 anos.'],
+    ['Manopla Arcana', 'Relíquia', 'Artefato raro da Memória Antiga que canaliza forças distintas.'],
     ['Voto de Contenção', 'Poder', 'Pacto restritivo que troca liberdade ou fôlego por precisão contra maldições.'],
     ['Tinta Cinza', 'Cultura', 'Pigmento mineral usado pela Ordem dos Selos Ocultos em pergaminhos de memória.'],
     ['Sal de Farol', 'Economia', 'Cristal pesado que repele umidade densa e ajuda a detectar espíritos de cais.'],
@@ -1851,13 +1851,13 @@
     ['Convite Shichibukai', 'Política', 'Acesso aos 7 assentos exige exclusivamente convite oficial da Marinha por feitos e poder.'],
     ['Trono Yonkou', 'Política', 'Disputa entre 4 Imperadores exige proximidade física e vitória real em cena.'],
     ['Pior Geração (Supernovas)', 'Política', '10 tripulações estreantes que evoluem em paralelo pelo oceano.'],
-    ['Fantasma das Chamas', 'Bando', 'Futuro nome canônico da tripulação liderada pelo Capitão de 17 anos.'],
-    ['Lavender', 'Navio', 'Futuro navio canônico a ser conquistado no Arco 1 (início sem navio).'],
+    ['Bando', 'Tripulação', 'Grupo pirata sob um capitão; o nome nasce da história e dos feitos, não de uma lista.'],
+    ['Navio do bando', 'Navio', 'Comprado, conquistado ou achado: cada bando consegue o seu do jeito que a história permitir.'],
     ['Mercado Negro', 'Economia', 'Rede clandestina restrita a ilhas sem lei, portos ocultos e submundo.'],
     ['Kairouseki', 'Economia', 'Pedra rara do mar que neutraliza usuários de Akuma no Mi em contato físico.'],
     ['Log Pose', 'Navegação', 'Bússola magnética indispensável para navegar na Grand Line e Novo Mundo.'],
     ['Maré Vermelha', 'Navegação', 'Fenômeno raro de pressão atmosférica associado às proximidades de GL-013.'],
-    ['Corpo a Corpo', 'Combate', 'Base física inicial do Capitão (17a), distinta de Akuma no Mi e de profissões.'],
+    ['Corpo a Corpo', 'Combate', 'Base física de qualquer lutador, distinta de Akuma no Mi e de profissões.'],
     ['Eco de Escolha', 'Sistema', 'Consequência atrasada que retorna cenas ou dias depois conforme o histórico real.'],
     ['Ledger Encadeado', 'Sistema', 'Registro histórico imutável com hash FNV-1a para evitar contradições.'],
     ['Selo de Cera Imperial', 'Política', 'Marca oficial usada em documentos de alto nível do Governo Mundial.'],
@@ -1895,12 +1895,12 @@
 
   // -------------------- 7. MISTÉRIOS (18), JURAMENTOS (12) & SEGREDOS (20) --------------------
   const MYSTERIES_SEED_18 = Object.freeze([
-    { id: 'mys-01', title: 'O Navio Amaldiçoado do Leste', sea: 'East Blue', eraRef: 'era-07', progress: 15, rumorSummary: 'Um casco vazio balança na enseada sem jamais afundar.', confirmedLore: 'Ponto central do Arco 1 ligado ao futuro Lavender e à fruta destinada ao Capitão.' },
+    { id: 'mys-01', title: 'O Navio Amaldiçoado do Leste', sea: 'East Blue', eraRef: 'era-07', progress: 15, rumorSummary: 'Um casco vazio balança na enseada sem jamais afundar.', confirmedLore: 'Casco que resiste ao mar sem tripulação; quem o investigar encontra pistas de quem o abandonou.' },
     { id: 'mys-02', title: 'O Eco do Farol Zero', sea: 'Grand Line', eraRef: 'era-02', progress: 0, rumorSummary: 'Um sinal de bronze pulsa uma vez por ano em lugar nenhum.', confirmedLore: 'Relacionado ao desligamento deliberado da rede solar da Memória Antiga.' },
     { id: 'mys-03', title: 'As Nove Páginas Arrancadas', sea: 'North Blue', eraRef: 'era-05', progress: 0, rumorSummary: 'O Almanaque do Norte pula nove ilhas sem explicar por quê.', confirmedLore: 'Arquivos confidenciais sobre despertares biológicos dos tempos das vigílias.' },
     { id: 'mys-04', title: 'O Preço do Sino de GL-013', sea: 'Grand Line', eraRef: 'era-03', progress: 0, rumorSummary: 'Por que o portal da Fenda Rubra só abre em certas marés?', confirmedLore: 'Ligado diretamente ao único acesso ao Inferno existente neste oceano.' },
-    { id: 'mys-05', title: 'A Semana Esquecida de Infância', sea: 'East Blue', eraRef: 'era-07', progress: 10, rumorSummary: 'Dois futuros aliados dividiram uma semana inteira sem saber o passado um do outro.', confirmedLore: 'Elo canônico entre o Capitão e a Navegadora de 20 anos (revelação orgânica na história).' },
-    { id: 'mys-06', title: 'A Oficina da Manopla 1/1', sea: 'Grand Line', eraRef: 'era-02', progress: 0, rumorSummary: 'Quem forjou uma arma que nenhuma outra forja consegue copiar?', confirmedLore: 'Conectada à Inventora de 19 anos e ao legado dos Arquitetos de Bronze.' },
+    { id: 'mys-05', title: 'A Semana Esquecida do Porto', sea: 'East Blue', eraRef: 'era-07', progress: 10, rumorSummary: 'Uma semana inteira some dos registros do porto do leste, e ninguém lembra o que fez nela.', confirmedLore: 'Ligada a uma névoa que apaga lembranças recentes de quem dorme no cais.' },
+    { id: 'mys-06', title: 'A Oficina da Manopla', sea: 'Grand Line', eraRef: 'era-02', progress: 0, rumorSummary: 'Quem forjou uma arma que nenhuma outra forja consegue copiar?', confirmedLore: 'Conectada ao legado dos Arquitetos de Bronze.' },
     { id: 'mys-07', title: 'O Grimório Sem Dono', sea: 'West Blue', eraRef: 'era-04', progress: 0, rumorSummary: 'Um livro desapareceu de um cofre trancado sem sinal de arrombamento.', confirmedLore: 'Provoca desconfiança aberta entre as Ordens do Grimório e portos vizinhos.' },
     { id: 'mys-08', title: 'A Edição em Branco do Morgans', sea: 'Grand Line', eraRef: 'era-06', progress: 0, rumorSummary: 'Cem anos atrás uma edição saiu sem uma única linha.', confirmedLore: 'Encobrimento político de confronto envolvendo altas patentes.' },
     { id: 'mys-09', title: 'O Guardião de Pedra que Rejeita Mentiras', sea: 'South Blue', eraRef: 'era-04', progress: 0, rumorSummary: 'Uma ruína sela suas portas sempre que um nobre entra.', confirmedLore: 'Mecanismo antigo da Serpente-Runa de Pedra.' },
@@ -1922,7 +1922,7 @@
     { id: 'oath-04', title: 'Silêncio dos Despertos', sea: 'North Blue', status: 'rumor', rumorSummary: 'Nunca expor o nome de outro portador de mutação sem consentimento.', confirmedLore: 'Regra de sobrevivência do Refúgio dos Despertos.' },
     { id: 'oath-05', title: 'Selo de Ferro do Convento', sea: 'Grand Line', status: 'rumor', rumorSummary: 'Não abrir o sino de GL-013 fora da maré prevista.', confirmedLore: 'Proteção espiritual acordada na Era das Cinzas.' },
     { id: 'oath-06', title: 'Palavra da Guilda Honrada', sea: 'East Blue', status: 'rumor', rumorSummary: 'Cumprir o contrato sem ferir civis desarmados.', confirmedLore: 'Linha divisória entre caçadores veteranos e mercenários.' },
-    { id: 'oath-07', title: 'Juramento do Navio Lavender', sea: 'East Blue', status: 'futuro', rumorSummary: 'Cuidar do futuro navio como membro vivo do bando.', confirmedLore: 'Desperta após a conquista do navio no Arco 1.' },
+    { id: 'oath-07', title: 'Juramento do Primeiro Navio', sea: 'East Blue', status: 'futuro', rumorSummary: 'Cuidar do primeiro navio como membro vivo do bando.', confirmedLore: 'Desperta quando o bando consegue o próprio navio.' },
     { id: 'oath-08', title: 'Pacto da Tinta Cinza', sea: 'West Blue', status: 'rumor', rumorSummary: 'Nunca rasgar uma página verdadeira de registro histórico.', confirmedLore: 'Regra dos escribas da Ordem dos Selos Ocultos.' },
     { id: 'oath-09', title: 'Código de Escolta das Nuvens', sea: 'Grand Line', status: 'rumor', rumorSummary: 'Guiar perdidos de volta ao mar baixo antes da tempestade.', confirmedLore: 'Tradição das Ilhas do Céu.' },
     { id: 'oath-10', title: 'Promessa do Espelho Frio', sea: 'North Blue', status: 'rumor', rumorSummary: 'Lembrar o nome verdadeiro de cada companheiro caído.', confirmedLore: 'Costume funerário das tripulações do norte.' },
@@ -2686,7 +2686,7 @@
     const discoveredCount = all.filter(x => getEntityStatus(x.id) !== 'hidden').length;
 
     const checks = [
-      { id: 'VOL01', label: 'VOL01 — Travas canônicas & baseline (76/76)', ok: locksCount >= 75 && grandLineOk, detail: locksCount + ' travas · grandLineLockedUntilReady=' + String(locksObj.grandLineLockedUntilReady) },
+      { id: 'VOL01', label: 'VOL01 — Travas canônicas & baseline', ok: locksCount >= (typeof canonLocksExpected === 'function' ? canonLocksExpected() : 60) && grandLineOk, detail: locksCount + ' travas · grandLineLockedUntilReady=' + String(locksObj.grandLineLockedUntilReady) },
       { id: 'VOL02', label: 'VOL02 — Era Única (6 memórias unificadas), religiões & propaganda', ok: erasOk && DB.religions.length >= 4 && DB.propaganda.length === 3, detail: DB.eras.length + ' eras · ' + DB.religions.length + ' tradições · ' + DB.propaganda.length + ' mitos' },
       { id: 'VOL03', label: 'VOL03 — 12 Ilhas-Âncora (LOC-001..012) & rotas', ok: DB.locations.length === 12 && DB.routes.length >= 8, detail: DB.locations.length + ' LOC · ' + DB.routes.length + ' rotas' },
       { id: 'VOL04', label: 'VOL04 — 14 NPCs + 2 CHAR (Helena mentora -> Mina 19a; Haruki != Gojo)', ok: DB.npcs.length === 14 && DB.chars.length === 2 && helenaOk && harukiOk, detail: DB.npcs.length + ' NPC · ' + DB.chars.length + ' CHAR' },
@@ -4113,7 +4113,7 @@
     {
       id: 'tripulacao',
       label: 'Tripulação',
-      desc: 'Capitão, equipe, vozes e navio Lavender',
+      desc: 'Capitão, equipe, vozes e navio',
       defaultTab: 'tripulacao',
       subtabs: [
         { tab: 'tripulacao', label: 'Fichas, Vozes e Navio' }
@@ -4167,9 +4167,9 @@
   });
 
   const LAYERS = Object.freeze([
-    { id: 'regras', label: 'Regras e Integridade', desc: '76 travas canônicas, idades travadas, exclusões EXCL-001..005 e validadores.' },
+    { id: 'regras', label: 'Regras e Integridade', desc: 'Travas canônicas, idades travadas, exclusões EXCL-001..005 e validadores.' },
     { id: 'dados', label: 'Dados Permanentes', desc: 'Catálogos imutáveis independentes (Ilhas, Itens, Personagens, Vozes e Poderes).' },
-    { id: 'estado', label: 'Estado Vivo', desc: 'Campanha, sessão, recursos do Lavender, relações e histórico encadeado.' },
+    { id: 'estado', label: 'Estado Vivo', desc: 'Campanha, sessão, recursos do navio, relações e histórico encadeado.' },
     { id: 'interface', label: 'Interface Modular', desc: '7 pilares claros, subabas contextuais e tema Atlas Náutico Editorial.' },
     { id: 'ia', label: 'Consulta e Áudio Seguro', desc: 'Busca anti-spoiler, motor local de vozes PT-BR (/api/tts) e ganchos narrativos.' }
   ]);
@@ -4251,9 +4251,10 @@
 
     // Check locks & agesLocked
     const locksCount = (typeof state !== 'undefined' && state && state.locks) ? Object.keys(state.locks).length : 0;
-    const locksOk = locksCount === 76;
-    checks.push({ name: 'Travas Canônicas', ok: locksOk, total: locksCount, expected: 76 });
-    if (!locksOk) issues.push('Travas canônicas: ' + locksCount + ' != 76');
+    const locksExpected = (typeof canonLocksExpected === 'function' ? canonLocksExpected() : 60);
+    const locksOk = locksCount === locksExpected;
+    checks.push({ name: 'Travas Canônicas', ok: locksOk, total: locksCount, expected: locksExpected });
+    if (!locksOk) issues.push('Travas canônicas: ' + locksCount + ' != ' + locksExpected);
 
     // Check voice assignments uniqueness (no duplicated character owner, no orphaned voice ID)
     const vSet = new Set(((typeof VOICE_LIBRARY_PTBR !== 'undefined' && Array.isArray(VOICE_LIBRARY_PTBR)) ? VOICE_LIBRARY_PTBR : []).map(v => v.id));

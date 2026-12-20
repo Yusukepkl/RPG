@@ -252,6 +252,7 @@ t('PWR-11: balanceamento — por estágio, nenhum sistema passa 1,6x outro e os 
         const atk = sys.techniques.filter(t => t.stage <= stage && t.power > 0 && t.kind === 'ataque').sort((a, b) => b.power - a.power)[0];
         state.enginesV6.combat.actorVitals = {};
         state.enginesV6.combat.playerFatigue = 0;
+        state.injuries = [];
         const res = cr.resolveTurn({ attackerId: 'PLAYER', defenderId: target, powerTechniqueId: atk ? atk.id : undefined });
         const rec = res.result || res;
         rows.push({ sys: sys.id, stage, tech: atk ? atk.id : null, total: rec.totalDamage, hp: rec.defenderMaxHp });

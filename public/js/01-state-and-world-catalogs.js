@@ -5,7 +5,62 @@
 // são ILHAS E CULTURAS deste mesmo mundo One Piece (zero multiverso).
 // =========================================================================
 const STORAGE_KEY = 'uma_vida_de_pirata_mundo_vivo_v2';
-const CURRENT_SCHEMA_VERSION = 3;
+const CURRENT_SCHEMA_VERSION = 4;
+
+/**
+ * Travas de história retiradas em 20/12 (pedido do Jhon): ordem fixa de recrutas, nomes fixos de
+ * bando e navio, capítulos e arcos fixos, supernovas, Manopla única, Haki só tarde e poderes raros
+ * no começo. A história agora flui pela narração. migrateStateSchema apaga estas chaves de saves antigos.
+ */
+const RETIRED_STORY_LOCKS = Object.freeze(["antiInfiniteArc", "noEarlyHaki", "santaIreneNoCloseArc", "arcFiniteWithProgress", "dialogueAlwaysProgressesQuest", "noInitialShip", "initialRecruitOrderLocked", "supernovaMax3PlayerMax2Rivals", "supernovaEqualEvolution", "uniqueEnergyGauntletOnlyOne", "hakiLearnedLaterArc", "calmSeaRarePowersEarly", "crewNameLockedFantasmaDasChamas", "shipNameLockedLavender", "captainCanonAndNavigatorWeekFriend", "conquerorsHakiWeakBurstInEastBlue"]);
+
+/** Trava renomeada: o teto de 4 combatentes saiu; o limite de 12 tripulantes fica. */
+const RENAMED_LOCKS = Object.freeze({ maxCrew12MaxCombat4: 'maxCrew12' });
+
+/** Travas de campanha longa (aplicadas por ensureLongCampaignSystems). */
+const LONG_CAMPAIGN_LOCKS = Object.freeze({
+  antiSpoilerFogOfWar: true,
+  persistentInjuryLock: true,
+  seaEconomyScalingLock: true,
+  delayedConsequenceLock: true,
+  crewRelationGraphLock: true,
+  sceneAudioQueueLock: true,
+  autoArcSnapshotDiffLock: true
+});
+
+/** Nome do bando para telas e textos; vazio até a narração (ou o jogador) dar um nome. */
+function crewDisplayName(st) {
+  const s = st || (typeof state !== 'undefined' ? state : null);
+  return (s && s.meta && String(s.meta.crewName || '').trim()) || 'Bando sem nome';
+}
+
+/** Nome do capitão para telas e textos (o que o jogador escolheu na criação). */
+function captainDisplayName(st) {
+  const s = st || (typeof state !== 'undefined' ? state : null);
+  return (s && s.meta && String(s.meta.captainName || '').trim()) || 'Capitão';
+}
+
+/** Nome do navio para telas e textos; o capitão começa sem navio próprio. */
+function shipDisplayName(st) {
+  const s = st || (typeof state !== 'undefined' ? state : null);
+  return (s && s.meta && String(s.meta.shipName || '').trim()) || 'Sem navio próprio';
+}
+
+let _uvpCanonLocksExpected = 0;
+/**
+ * Quantas travas canônicas um estado completo deve ter: as do estado vazio, as de campanha longa
+ * e as do contrato narrativo (06). Fonte única para telas, auditorias e testes (antes era 76 fixo).
+ */
+function canonLocksExpected() {
+  if (_uvpCanonLocksExpected) return _uvpCanonLocksExpected;
+  const keys = new Set(Object.keys(createEmptyState().locks || {}));
+  Object.keys(LONG_CAMPAIGN_LOCKS).forEach(k => keys.add(k));
+  if (typeof NARRATIVE_CONTRACT_LOCKS !== 'undefined') Object.keys(NARRATIVE_CONTRACT_LOCKS).forEach(k => keys.add(k));
+  else return keys.size;
+  _uvpCanonLocksExpected = keys.size;
+  return _uvpCanonLocksExpected;
+}
+
 const VIRTUAL_PAGE_SIZE = 24;
 const PRO_IDB_NAME = 'uma-vida-de-pirata-db';
 const PRO_IDB_STORE = 'saves';
@@ -300,29 +355,20 @@ function createEmptyState() {
     ledger: [],
     journal: [],
     locks: {
-      antiInfiniteArc: true,
       autonomyBeforeDecision: true,
       choicePremiseRequired: true,
       noDiceCombat: true,
       voiceLockUnique: true,
       relationNeverRegresses: true,
-      noEarlyHaki: true,
       noTimeSkipWithoutOrder: true,
-      santaIreneNoCloseArc: true,
       sameWorldNoMultiverse: true,
       grandLineLockedUntilReady: false,
       noPlotArmor: true,
       playerReadOnlyWorld: true,
       narratorDictatesEvents: true,
       noPlayerHelp: true,
-      arcFiniteWithProgress: true,
-      dialogueAlwaysProgressesQuest: true,
-      noInitialShip: true,
-      initialRecruitOrderLocked: true,
-      maxCrew12MaxCombat4: true,
+      maxCrew12: true,
       notEveryCrewHasFruit: true,
-      supernovaMax3PlayerMax2Rivals: true,
-      supernovaEqualEvolution: true,
       noRemoteDuelOrSeatClaim: true,
       seatTakeoverRequiresProximityAndVictory: true,
       shichibukaiRequiresMarineInvite: true,
@@ -333,7 +379,6 @@ function createEmptyState() {
       dossierReadOnlyNoManualEdit: true,
       canonCharactersKeepOriginalLore: true,
       dossierFactsOnlyNoRumors: true,
-      uniqueEnergyGauntletOnlyOne: true,
       grandLineOpenHighDifficulty: true,
       noManualDocking: true,
       noManualFruitAdd: true,
@@ -342,16 +387,10 @@ function createEmptyState() {
       noManualJujutsuAdd: true,
       noManualPowerSystemAdd: true,
       noManualPowerUnlock: true,
-      hakiLearnedLaterArc: true,
-      noUniversalPowerNullification: true,
-      calmSeaRarePowersEarly: true,
-      crewNameLockedFantasmaDasChamas: true,
-      shipNameLockedLavender: true,
-      captainCanonAndNavigatorWeekFriend: true,
-      conquerorsHakiWeakBurstInEastBlue: true
+      noUniversalPowerNullification: true
     },
     shipSystems: {
-      casco: { label: 'Casco e junta', val: 100, note: 'Estrutura principal da Lavender.', next: 'Conferir calafetagem em porto seguro.' },
+      casco: { label: 'Casco e junta', val: 100, note: 'Estrutura principal do navio.', next: 'Conferir calafetagem em porto seguro.' },
       vela: { label: 'Vela e verga', val: 100, note: 'Velame principal e amarrações.', next: 'Revisar nós e vergas antes de tempestade.' },
       mantimentos: { label: 'Mantimentos', val: 100, note: 'Rações secas e provisões de bordo.', next: 'Reabastecer conforme o mar atual.' },
       agua: { label: 'Água', val: 100, note: 'Barril principal e reserva selada.', next: 'Monitorar consumo em travessias longas.' },
@@ -1117,16 +1156,7 @@ const SEA_ECONOMY_MULTIPLIERS = {
 
 function ensureLongCampaignSystems() {
   if (!state.locks || typeof state.locks !== 'object') state.locks = {};
-  const extraLocks = {
-    antiSpoilerFogOfWar: true,
-    persistentInjuryLock: true,
-    seaEconomyScalingLock: true,
-    delayedConsequenceLock: true,
-    crewRelationGraphLock: true,
-    sceneAudioQueueLock: true,
-    autoArcSnapshotDiffLock: true
-  };
-  Object.entries(extraLocks).forEach(([k, v]) => { if (!(k in state.locks)) state.locks[k] = v; });
+  Object.entries(LONG_CAMPAIGN_LOCKS).forEach(([k, v]) => { if (!(k in state.locks)) state.locks[k] = v; });
   if (!Array.isArray(state.revealedIslands)) state.revealedIslands = [];
   if (!Array.isArray(state.revealedFactions)) state.revealedFactions = ['Marinha', 'Governo Mundial'];
   if (!Array.isArray(state.injuries)) state.injuries = [];
@@ -1510,7 +1540,7 @@ function proDbDelete(key) {
   } catch (e) { return Promise.resolve(false); }
 }
 
-// 2. Schema versioning & automatic migration (idempotente, preservando schemaVersion === 3)
+// 2. Schema versioning & automatic migration (idempotente, até CURRENT_SCHEMA_VERSION)
 function migrateStateSchema(target) {
   if (!target || typeof target !== 'object') return target;
   if (!target.meta || typeof target.meta !== 'object') target.meta = {};
@@ -1545,6 +1575,16 @@ function migrateStateSchema(target) {
     if (!target.immutableFacts || typeof target.immutableFacts !== 'object') target.immutableFacts = {};
     if (!Array.isArray(target.draftMoveHistory)) target.draftMoveHistory = [];
     if (!target.meta.lastSavedAt) target.meta.lastSavedAt = null;
+  }
+  // v4: travas de história retiradas e teto de combatentes removido (idempotente).
+  if (target.locks && typeof target.locks === 'object') {
+    RETIRED_STORY_LOCKS.forEach(k => { delete target.locks[k]; });
+    Object.keys(RENAMED_LOCKS).forEach(oldKey => {
+      if (oldKey in target.locks) {
+        if (!(RENAMED_LOCKS[oldKey] in target.locks)) target.locks[RENAMED_LOCKS[oldKey]] = target.locks[oldKey];
+        delete target.locks[oldKey];
+      }
+    });
   }
   target.schemaVersion = CURRENT_SCHEMA_VERSION;
   return target;

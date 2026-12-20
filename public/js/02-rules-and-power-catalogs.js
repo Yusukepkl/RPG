@@ -59,7 +59,7 @@ const CURATED_ICONIC_ITEMS = [
   { name: 'Espada Grande de Ferro (Guts-Inspirada)', kind: 'Espada Pesada', tier: 'SS', origin: 'Anime', method: 'Lendária escondida', owner: 'Forja Abandonada', bg: 'Bloco colossal de ferro temperado para derrubar até feras blindadas; poucos conseguem erguê-la com uma mão.' },
   { name: 'Katana Enma (Tributo)', kind: 'Katana', tier: 'SS', origin: 'One Piece', method: 'Recompensa heroica', owner: 'Família de Samurai', bg: 'Lâmina exigente que drena a energia de quem a empunha até provar controle total em combate.' },
   { name: 'Machado Storm-Forjado', kind: 'Machado', tier: 'SSS', origin: 'Marvel', method: 'Rumor', owner: 'Não confirmado', bg: 'Apenas relatos fragmentados falam de um machado capaz de abrir tempestades ao cortar o ar.' },
-  { name: 'Manopla Protótipo Arcana (ÚNICA 1/1)', kind: 'Manopla', tier: 'A', origin: 'LoL / Original', method: 'Depende de evento (exclusiva)', owner: 'Reservada: Tavio Mira-Certa (Atirador Arcano) · Criadora: Mina Forja-Fina', bg: 'Única manopla de energia existente no mundo inteiro (1/1). Protótipo criado futuramente pela Inventora para o Atirador Arcano; torna-se ameaça real ao Governo Mundial.' },
+  { name: 'Manopla Protótipo Arcana (ÚNICA 1/1)', kind: 'Manopla', tier: 'A', origin: 'LoL / Original', method: 'Depende de evento (exclusiva)', owner: 'Sem dono · Criadora: Mina Forja-Fina', bg: 'Protótipo de manopla de energia de uma inventora errante. Quem a conquistar vira alvo de interesse do Governo Mundial.' },
   { name: 'Chinelo Dourado da Justiça (MEME)', kind: 'Item Meme', tier: 'E', origin: 'Meme / One Piece', method: 'Prêmio de competição (blackjack)', owner: 'Taverna do Cais', bg: 'Calçado comum de borracha pesada famoso por ter derrubado um valentão de taverna em um arremesso improvável durante uma aposta.' },
   { name: 'Panela de Ferro Indestrutível (MEME)', kind: 'Item Meme', tier: 'C', origin: 'Meme / Anime', method: 'À venda por mercador', owner: 'Feira Portuária', bg: 'Usada originalmente para ensopado de peixe, acabou salvando um cozinheiro de três disparos de pistola sem sequer amassar.' },
   { name: 'Espada de Papelão Sagrado (MEME)', kind: 'Item Meme', tier: 'E', origin: 'Meme', method: 'Prêmio de competição (torneio)', owner: 'Circo Itinerante', bg: 'Troféu irônico entregue ao vencedor de um torneio de blefes; não corta nada, mas arranca risadas até de marinheiros tensos.' }
@@ -539,124 +539,40 @@ function buildDefaultSupernovaCrews() {
   ];
 }
 
+/** Chaves do capitão que só existiam para as travas de história retiradas em 20/12. */
+const RETIRED_CAPTAIN_CANON_KEYS = Object.freeze([
+  'recruitOrder', 'recruitOrderLockCount', 'recruitFreeFromSlot', 'maxCombatants', 'maxPlayerSupernovas',
+  'futureEpithetsCanon', 'optionalCanonAllies', 'futureShipName', 'conquerorsHakiWeakBurstInEastBlue'
+]);
+
+/** As 12 vagas do bando: a 1ª é do capitão; as outras abrem conforme a narração traz tripulantes. */
+function buildOpenShipSlots12() {
+  const slots = [{ slot: 1, category: 'Liderança', role: 'Capitão', holder: 'Você', status: 'Protagonista', effect: 'Liderança geral do bando.' }];
+  for (let n = 2; n <= 12; n++) {
+    slots.push({ slot: n, category: 'Vaga aberta', role: 'Qualquer classe', holder: 'A encontrar', status: 'Entra pela narração', effect: 'Classe e subclasse definidas quando o tripulante entrar.' });
+  }
+  return slots;
+}
+
+/**
+ * Prepara as regras do capitão e os bandos rivais do mundo.
+ * Sem travas de história: nenhuma ordem de recrutamento, nenhum nome fixo de bando ou navio e
+ * nenhuma missão principal pronta. O máximo de 12 tripulantes (capitão incluso) continua.
+ */
 function hydrateCanonRulesAndSupernovas() {
-  if (!state.captainCanon) {
-    state.captainCanon = {
-      age: 17,
-      role: 'Capitão · Combatente Corpo a Corpo',
-      combatStyle: 'Corpo a Corpo (Brawler)',
-      isSupernova: false,
-      hasShip: false,
-      maxCrewIncludingCaptain: 12,
-      maxCombatants: 4,
-      maxPlayerSupernovas: 3,
-      recruitOrderLockCount: 3,
-      recruitFreeFromSlot: 4,
-      recruitOrder: [
-        { order: 1, name: 'Kaelen Vento-Cortado', age: 19, role: 'Espadachim', combatant: true, orderLocked: true, status: 'Obrigatório (1º — ilha inicial)', ref: 'Inspirado em Yasuo (League of Legends) — Caminho do Vento, lâmina rápida e barreira de ar.' },
-        { order: 2, name: 'Tavio Mira-Certa', age: 18, role: 'Atirador', combatant: true, orderLocked: true, status: 'Obrigatório (2º — ilha inicial)', ref: 'Começa como atirador comum de precisão; futuramente recebe Manopla Protótipo Arcana (inspirada em Ezreal/LoL) criada pela Inventora.' },
-        { order: 3, name: 'Sora Maré-Alta', age: 20, role: 'Navegadora', combatant: false, orderLocked: true, status: 'Obrigatório (3º — ilha inicial)', ref: 'Leitura de marés, correntes e céus antes mesmo da conquista do primeiro navio.' }
-      ],
-      optionalCanonAllies: [
-        { id: 'canon-mina-forja-fina', name: 'Mina Forja-Fina', age: 19, role: 'Inventora', combatant: false, fixedOrder: false, minSlot: 4, status: 'Livre a partir da vaga #4 (sem ordem fixa)', ref: 'Criadora canônica do protótipo da Manopla Arcana (ITEM-001, 1/1) para o Atirador; pode entrar em qualquer vaga livre #4–#12 conforme a história ou geração procedural.' }
-      ],
-      futureEpithetsCanon: [
-        { who: 'Você (Capitão, 17a)', role: 'Capitão · Corpo a Corpo', supernova: '1/3 Supernova Futuro', futureTitle: 'Alcunha a conquistar no mar', note: 'Começa novato e desconhecido.' },
-        { who: 'Kaelen Vento-Cortado (19a)', role: 'Espadachim', supernova: '2/3 Supernova Futuro', futureTitle: 'Kaelen da Lâmina Silenciosa', note: 'Evento futuro: massacre às cegas de um dojo inteiro com 1 único sobrevivente que contará a história (gancho para ilha de espadachins/samurais).' },
-        { who: 'Tavio Mira-Certa (18a)', role: 'Atirador', supernova: 'Sem Supernova inicial', futureTitle: 'Atirador Arcano', note: 'Começa atirador comum de mira; ganha o título após receber a manopla protótipo criada pela Inventora.' },
-        { who: 'Mina Forja-Fina (19a)', role: 'Inventora', supernova: 'Elegível (3ª vaga aberta)', futureTitle: 'Prodígio da Manopla (Ameaça ao Governo)', note: 'Ao criar a manopla de energia (mesmo protótipo), torna-se ameaça real ao Governo Mundial pela tecnologia/magia criada. Sem ordem fixa a partir da vaga #4.' },
-        { who: 'Sora Maré-Alta (20a)', role: 'Navegadora', supernova: 'Elegível (3ª vaga aberta)', futureTitle: 'Sora, Aquela que Enganou o Mar', note: 'Evento futuro: feito impossível em perseguição durante tempestade em que ninguém acredita.' },
-        { who: 'Demais vagas (#4–#12 livres)', role: 'Aleatórias / orgânicas pela história', supernova: 'Apenas +1 vaga de Supernova no bando', futureTitle: 'Caldeirão Brabo · Casco de Aço · Agulha Fria · Leme de Chumbo · Ponto Cego · Eco da Maré · Punho de Ferro', note: 'Após os 3 primeiros travados (Kaelen → Tavio → Sora), as demais vagas são livres e orgânicas.' }
-      ],
-      shipSlots12: [
-        { slot: 1, category: 'Liderança (Protagonista)', role: 'Capitão · Corpo a Corpo', holder: 'Você (17a)', status: 'Protagonista (Início)', effect: 'Liderança geral e combate corpo a corpo. (Combatente não travado à profissão.)', secondary: 'Negociação / Estratégia' },
-        { slot: 2, category: '1º Membro (Ordem Travada)', role: 'Espadachim', holder: 'Entra no Arco 1', status: '1º obrigatório na ilha', effect: 'Kaelen Vento-Cortado (19a) · futura alcunha: da Lâmina Silenciosa.', secondary: 'Vigia de Proa' },
-        { slot: 3, category: '2º Membro (Ordem Travada)', role: 'Atirador', holder: 'Entra no Arco 1', status: '2º obrigatório na ilha', effect: 'Tavio Mira-Certa (18a) · futura alcunha: Atirador Arcano.', secondary: 'Artilharia' },
-        { slot: 4, category: '3º Membro (Ordem Travada)', role: 'Navegadora', holder: 'Entra no Arco 1', status: '3º obrigatório na ilha', effect: 'Sora Maré-Alta (20a) · futura alcunha: Aquela que Enganou o Mar.', secondary: 'Meteorologia Naval' },
-        { slot: 5, category: '4º Membro (Livre / Aleatório)', role: 'Livre · Inventora / Carpinteiro / Qualquer função', holder: 'Orgânico ou Mina Forja-Fina (19a)', status: 'Ordem livre após os 3 primeiros', effect: 'Qualquer aliado elegível (incluindo Mina Forja-Fina ou candidato procedural) sem ordem fixa.', secondary: 'Alquimia / Engenharia / Livre' },
-        { slot: 6, category: '5º Membro (Livre / Aleatório)', role: 'Livre · Mecânico Naval / Carpinteiro / Outro', holder: 'A encontrar', status: 'Ordem livre · pode ser combatente', effect: 'Reparo estrutural, leme, casco e melhorias ou papel definido em cena.', secondary: 'Forja de Casco' },
-        { slot: 7, category: '6º Membro (Livre / Aleatório)', role: 'Livre · Cozinheiro(a) / Outro', holder: 'A encontrar', status: 'Ordem livre · pode ser combatente', effect: 'Rações, moral, banquetes e recuperação de estamina.', secondary: 'Conservas' },
-        { slot: 8, category: '7º Membro (Livre / Aleatório)', role: 'Livre · Médico(a) / Boticário(a) / Outro', holder: 'A encontrar', status: 'Ordem livre · pode ser combatente', effect: 'Ferimentos reais, venenos e doenças do mar.', secondary: 'Herbalismo' },
-        { slot: 9, category: '8º Membro (Livre / Aleatório)', role: 'Livre · Timoneiro(a) / Outro', holder: 'A encontrar', status: 'Ordem livre · pode ser combatente', effect: 'Manobras evasivas, fuga e tempestades.', secondary: 'Amarrações' },
-        { slot: 10, category: '9º Membro (Livre / Aleatório)', role: 'Livre · Vigia / Batedor(a) / Outro', holder: 'A encontrar', status: 'Ordem livre · pode ser combatente', effect: 'Alerta de emboscadas, patrulhas e ilhas ocultas.', secondary: 'Furtividade' },
-        { slot: 11, category: '10º Membro (Livre / Aleatório)', role: 'Livre · Músico(a) / Cronista / Outro', holder: 'A encontrar', status: 'Ordem livre · pode ser combatente', effect: 'Moral, resistência a motim e memória do bando.', secondary: 'Diplomacia' },
-        { slot: 12, category: '11º Membro (Livre / Aleatório)', role: 'Livre · Especialista Aberto', holder: 'A encontrar', status: 'Ordem livre · máx. 4 combatentes', effect: 'Classe aberta definida pela história ou motor procedural (máx. 4 combatentes no total).', secondary: 'Livre' }
-      ]
-    };
+  if (!state.captainCanon || typeof state.captainCanon !== 'object') {
+    state.captainCanon = { age: null, role: 'Capitão', hasShip: false, isSupernova: false, maxCrewIncludingCaptain: 12 };
   }
-  // Migração segura de saves antigos que ainda tinham 4 itens em recruitOrder (Mina travada no 4º)
-  if (state.captainCanon) {
-    state.captainCanon.recruitOrderLockCount = 3;
-    state.captainCanon.recruitFreeFromSlot = 4;
-    if (Array.isArray(state.captainCanon.recruitOrder) && state.captainCanon.recruitOrder.length > 3) {
-      const extras = state.captainCanon.recruitOrder.slice(3);
-      state.captainCanon.recruitOrder = state.captainCanon.recruitOrder.slice(0, 3).map((r, idx) => Object.assign({}, r, { order: idx + 1, orderLocked: true }));
-      if (!Array.isArray(state.captainCanon.optionalCanonAllies)) state.captainCanon.optionalCanonAllies = [];
-      extras.forEach(ex => {
-        if (!state.captainCanon.optionalCanonAllies.some(a => a.name === ex.name)) {
-          state.captainCanon.optionalCanonAllies.push({
-            id: 'canon-' + String(ex.name || 'ally').toLowerCase().replace(/[^a-z0-9]+/g, '-'),
-            name: ex.name,
-            age: ex.age || 19,
-            role: String(ex.role || 'Inventora').replace(/\s*\(prevista\)/i, ''),
-            combatant: Boolean(ex.combatant),
-            fixedOrder: false,
-            minSlot: 4,
-            status: 'Livre a partir da vaga #4 (sem ordem fixa)',
-            ref: ex.ref || ''
-          });
-        }
-      });
-    }
-    if (!Array.isArray(state.captainCanon.optionalCanonAllies) || !state.captainCanon.optionalCanonAllies.length) {
-      state.captainCanon.optionalCanonAllies = [
-        { id: 'canon-mina-forja-fina', name: 'Mina Forja-Fina', age: 19, role: 'Inventora', combatant: false, fixedOrder: false, minSlot: 4, status: 'Livre a partir da vaga #4 (sem ordem fixa)', ref: 'Criadora canônica do protótipo da Manopla Arcana (ITEM-001, 1/1) para o Atirador; pode entrar em qualquer vaga livre #4–#12 conforme a história ou geração procedural.' }
-      ];
-    }
+  const cc = state.captainCanon;
+  RETIRED_CAPTAIN_CANON_KEYS.forEach(k => { if (k in cc) delete cc[k]; });
+  if (typeof cc.maxCrewIncludingCaptain !== 'number') cc.maxCrewIncludingCaptain = 12;
+  if (!Array.isArray(cc.shipSlots12) || cc.shipSlots12.some(sl => /Ordem Travada/i.test(String(sl.category || '')))) {
+    cc.shipSlots12 = buildOpenShipSlots12();
   }
-  if (state.captainCanon && !Array.isArray(state.captainCanon.futureEpithetsCanon)) {
-    state.captainCanon.role = 'Capitão · Combatente Corpo a Corpo';
-  }
-  if (state.captainCanon && !Array.isArray(state.captainCanon.shipSlots12)) {
-    state.captainCanon.role = 'Capitão · Combatente Corpo a Corpo';
-    state.captainCanon.combatStyle = 'Corpo a Corpo (Brawler)';
-  }
-  if (!Array.isArray(state.supernovaCrews) || state.supernovaCrews.length !== 10) {
+  if (!Array.isArray(state.supernovaCrews) || !state.supernovaCrews.length) {
     state.supernovaCrews = buildDefaultSupernovaCrews();
   }
-  // Ensure equal progression rule across all 10 Supernova crews
-  const baseProg = Math.min(100, Math.max(18, Math.round(18 + ((state.worldDay || 1) - 1) * 4)));
-  state.supernovaCrews.forEach(sc => {
-    sc.progressPct = baseProg;
-    if (Array.isArray(sc.supernovas) && sc.supernovas.length > 2) sc.supernovas = sc.supernovas.slice(0, 2);
-  });
-  // Ensure main quest #1 (Navio Amaldiçoado) exists with progress bar & crew focus
   if (!Array.isArray(state.quests)) state.quests = [];
-  if (!state.quests.some(q => q.id === 'q-main-navio-amaldicoado')) {
-    state.quests.unshift({
-      id: 'q-main-navio-amaldicoado',
-      title: 'Arco 1 — O Navio Amaldiçoado',
-      category: 'Missão Principal',
-      isMain: true,
-      arcPhase: 'Começo',
-      progressPct: 15,
-      focusCrew: 'Kaelen Vento-Cortado (Espadachim, 19)',
-      status: 'ativa',
-      island: state.meta.location || 'Ilha Inicial',
-      origin: 'Começo da campanha (sem navio · capitão de 17 anos)',
-      nextStep: 'Recrutar os 3 primeiros na ordem obrigatória (1º Kaelen · Espadachim → 2º Tavio · Atirador → 3º Sora · Navegadora); do 4º membro em diante a ordem é livre/aleatória. Depois investigar o rumor do navio “amaldiçoado”.',
-      impact: 'Conquistar e revisitar o primeiro navio real da tripulação para sair da ilha inicial.',
-      deadline: 'Sem limite fixo (arco finito: Começo → Meio → Fim)',
-      linkedNpc: 'Kaelen Vento-Cortado / Tavio Mira-Certa / Sora Maré-Alta',
-      linkedItem: 'Navio “Amaldiçoado” (alvo de conquista)',
-      linkedFaction: 'Rumores do Porto Local',
-      developmentFocus: 'Passado do Espadachim, combate em equipe, técnicas, melhoria, item e preparação para evolução futura (nem toda tripulação tem Akuma no Mi).',
-      progressLog: [{ day: state.worldDay || 1, text: 'Início do Arco 1: capitão (17 anos) ainda sem navio. Toda opção de diálogo progride a missão ou submissão.' }]
-    });
-  }
-  if (!state.trackedQuestId) {
-    state.trackedQuestId = 'q-main-navio-amaldicoado';
-  }
 }
 
 
@@ -665,7 +581,7 @@ function hydrateCanonRulesAndSupernovas() {
 // =========================================================
 const MASSIVE_WORLD_LORE = {
   era: 'Era Única do Oceano — tempo contínuo, sem datas',
-  overview: 'Um único oceano contínuo dividido em Quatro Blues (East, West, North, South), a perigosa Grand Line e o brutal Novo Mundo. Não existe multiverso: culturas shinobi, feiticeiros de energia amaldiçoada, usuários de grimório, mutantes e piratas clássicos coexistem como ilhas, clãs e facções do mesmo planeta.',
+  overview: 'Um único oceano contínuo dividido em Quatro Blues (East, West, North, South), a perigosa Grand Line e o brutal Novo Mundo. Tudo acontece num só mundo: culturas shinobi, feiticeiros de energia amaldiçoada, usuários de grimório, mutantes e piratas clássicos coexistem como ilhas, clãs e facções do mesmo planeta.',
   pillars: [
     { title: 'Geopolítica & Soberania', text: 'Governo Mundial, Marinha (QG + Almirantes), 7 assentos Shichibukai (exige convite oficial por feitos, fama e poder) e 4 Imperadores Yonkou (exige proximidade física + vitória real). A Pior Geração cresce em paralelo em 10 tripulações Supernova distintas.' },
     { title: 'Economia, Mercado Negro & Raridades', text: 'O comércio legítimo gira em torno de suprimentos, madeira, pólvora e mapas. Akuma no Mi são raríssimas em circulação, ainda mais raras em eventos, e quase incompráveis no Mercado Negro (260M a 5B B$). A única manopla de energia existente (1/1) é um projeto futuro da Inventora.' },
@@ -717,10 +633,10 @@ const ADVENTURE_RULES_33 = [
   { id: 20, title: 'Escolha do capitão fresca, clara e coerente', tag: 'trava no código', where: 'publishScene · bateria · brief', desc: 'Toda opção avança o ponto atual com rumo, prioridade, risco e preço distintos; assunto resolvido não volta à mesa e não se reciclam as 3 cenas anteriores.' },
   { id: 21, title: 'Nome revelado atualiza a mesma ficha', tag: 'trava no código', where: 'banco de personagens · Códex', desc: 'Personagem revelado não ganha card duplicado; nome antigo vira histórico da mesma ficha, com rosto, idade, função e arco.' },
   { id: 22, title: 'Passado da tripulação no arco de cada um', tag: 'brief/validação', where: 'ficha · arcos de desenvolvimento', desc: 'Ficha da tripulação não despeja background; o passado de cada um é contado no arco dele, em cena. Habilidade tem origem, domínio, custo, limite e evolução.' },
-  { id: 23, title: 'Impacto não é a fruta', tag: 'regra registrada', where: 'ficha do capitão · cena', desc: 'Técnica de combate corpo a corpo do capitão é separada da Akuma no Mi comida no navio amaldiçoado do Arco 1; não cobra o custo da fruta.' },
-  { id: 24, title: 'Item/poder com custo e limite', tag: 'regra registrada', where: 'ficha · itens · habilidades', desc: 'Manopla de energia é única (1/1) com superaquecimento, falha e limite — reservada ao Atirador Arcano. Nada vira poder grátis.' },
+  { id: 23, title: 'Impacto não é a fruta', tag: 'regra registrada', where: 'ficha do capitão · cena', desc: 'Técnica de combate corpo a corpo do capitão é separada da Akuma no Mi; não cobra o custo da fruta.' },
+  { id: 24, title: 'Item/poder com custo e limite', tag: 'regra registrada', where: 'ficha · itens · habilidades', desc: 'Manopla de energia tem superaquecimento, falha e limite. Nada vira poder grátis.' },
   { id: 25, title: 'Correções de continuidade travadas', tag: 'regra registrada', where: 'brief · relações · cena', desc: 'Recusa é limite do momento, nunca reset; intimidade fica implícita; pactos e escolhas já feitos nunca são desfeitos retroativamente.' },
-  { id: 26, title: 'Idades e traços oficiais', tag: 'regra registrada', where: 'ficha · cartazes · imagens', desc: 'Capitão 17a, Kaelen Vento-Cortado 19a, Tavio Mira-Certa 18a, Sora Maré-Alta 20a (amiga de 1 semana, sem saber o passado um do outro), Mina Forja-Fina 19a.' },
+  { id: 26, title: 'Idades e traços oficiais', tag: 'regra registrada', where: 'ficha · cartazes · imagens', desc: 'A idade do capitão é escolhida na criação e fica fixa; a de cada tripulante fica fixa quando ele entra no bando.' },
   { id: 27, title: 'Sem time skip sem ordem; recuperação custa', tag: 'brief/validação', where: 'cena · status · mundo', desc: 'Dia normal passa cena a cena; salto de tempo só com ordem expressa. Recuperar em ilha segura custa tempo, trabalho, berries e mundo andando.' },
   { id: 28, title: 'Bateria prova sistema em uso real', tag: 'trava no código', where: 'Conferência · bateria completa', desc: 'A cada 10 cenas e no fim do arco, a bateria exige os sistemas funcionando em cena/uso real, não só registro. Erro se corrige e se reporta.' },
   { id: 29, title: 'Encontro raro curto e protegido', tag: 'trava no código', where: 'encontros raros · publishScene', desc: 'Encontro raro dura 2–3 cenas, tem recarga/garantia, pausa e volta ao mesmo ponto, protege o clima e não vira missão infinita nem overpower.' },
@@ -825,7 +741,7 @@ function enrichIslandMetadata(isl) {
     statusTag, corrTier, prospTier,
     whoRules: `${gov} — autoridade efetiva de ${isl.name} sob cultura ${isl.culture || sea}.`,
     whoProfits: `Comércio local, oficinas de amarração e intermediários do porto (${prospTier === 'prosperas' ? 'margem alta' : 'margem apertada'}).`,
-    whoSuffered: visited ? `Quem ficou exposto à movimentação recente da Lavender ou à patrulha.` : `Registrado apenas após a tripulação pisar na ilha.`,
+    whoSuffered: visited ? `Quem ficou exposto à movimentação recente do bando ou à patrulha.` : `Registrado apenas após a tripulação pisar na ilha.`,
     whoGained: visited ? `Quem fechou troca justa, conserto pago ou informação confirmada.` : `Ainda sem passagem registrada.`,
     localRumor: `Há relatos de passagem recente em ${isl.name}, mas sem confirmação oficial de poder ou fruta.`,
     lawAndPunishment: corruption < 35 ? `Regra firme: palavra cumprida e lei tabelada; suborno raramente escapa.` : corruption < 65 ? `Regra negociável: depende de quem vê e de quanto paga.` : `Lei do mais forte: cais caro e favor cobrado depois.`,
@@ -967,7 +883,7 @@ function ensureTripV2State() {
   if (!Array.isArray(state.groupInventory)) state.groupInventory = [];
   if (!state.shipSystems || typeof state.shipSystems !== 'object') {
     state.shipSystems = {
-      casco: { label: 'Casco e junta', val: state.meta.hull || 100, note: 'Estrutura principal da Lavender.', next: 'Conferir calafetagem em porto seguro.' },
+      casco: { label: 'Casco e junta', val: state.meta.hull || 100, note: 'Estrutura principal do navio.', next: 'Conferir calafetagem em porto seguro.' },
       vela: { label: 'Vela e verga', val: 100, note: 'Velame principal e amarrações.', next: 'Revisar nós e vergas antes de tempestade.' },
       mantimentos: { label: 'Mantimentos', val: state.meta.supplies || 100, note: 'Rações secas e provisões de bordo.', next: 'Reabastecer conforme o mar atual.' },
       agua: { label: 'Água', val: 100, note: 'Barril principal e reserva selada.', next: 'Monitorar consumo em travessias longas.' },
@@ -982,16 +898,16 @@ function getAllSheetMembers() {
   const capName = (state.meta && state.meta.captainName) ? state.meta.captainName : 'Capitão';
   const cap = {
     name: capName,
-    epithet: 'Fantasma das Chamas',
+    epithet: crewDisplayName(),
     role: 'Capitão Pirata',
-    age: 17,
+    age: (state.captainCanon && state.captainCanon.age) || null,
     bounty: (state.meta && (state.meta.totalBounty ?? state.meta.bounty)) || 0,
     moral: '+3 · Leal',
     hp: 10, maxHp: 10,
     attrs: { FOR: 11, DES: 12, CON: 11, INT: 10, SAB: 10, CAR: 12 },
-    personality: 'Confiante, brincalhão, bobo no convívio, mas muito sério em combate.',
-    want: 'Liberdade no mar e se tornar o Rei dos Piratas.',
-    limit: 'Jovem comum de 17 anos, sem profecia nem linhagem especial.',
+    personality: (state.captainCanon && state.captainCanon.description) || 'Definida pelas escolhas na história.',
+    want: 'Liberdade no mar.',
+    limit: 'Sem profecia nem linhagem especial: cresce pelo que faz.',
     disagree: 'Escuta a tripulação e respeita limites individuais.',
     isCaptain: true,
     skills: [
@@ -1847,12 +1763,12 @@ const PRO_PACK_50 = [
   { id: 24, group: 'Facções & Mundo Vivo', name: 'Consequência global por recompensa', fn: 'pro50BountyResponseTier', desc: 'Define nível de caça da Marinha conforme a soma das recompensas do bando.' },
   { id: 25, group: 'Facções & Mundo Vivo', name: 'Registro de batalhas fora de tela', fn: 'pro50LogOffscreenClash', desc: 'Armazena confrontos de facções que alteram o mundo longe dos jogadores.' },
 
-  // 6. Tripulação, Moral & Navio Lavender (26-30)
-  { id: 26, group: 'Tripulação & Lavender', name: 'Índice de coesão do bando', fn: 'pro50CalcCrewCohesion', desc: 'Mede união da tripulação (0–100%) considerando moral, fadiga e laços.' },
-  { id: 27, group: 'Tripulação & Lavender', name: 'Detector de risco de motim/deserção', fn: 'pro50MutinyRiskLevel', desc: 'Emite alerta preventivo se a coesão cair abaixo de limites críticos.' },
-  { id: 28, group: 'Tripulação & Lavender', name: 'Escalonador de vigília a bordo', fn: 'pro50BuildWatchRoster', desc: 'Distribui turnos de guarda entre tripulantes presentes no Lavender.' },
-  { id: 29, group: 'Tripulação & Lavender', name: 'Calculadora diária de suprimentos', fn: 'pro50CalcDailySupplyBurn', desc: 'Soma consumo diário real de tripulantes + prisioneiros capturados em cena.' },
-  { id: 30, group: 'Tripulação & Lavender', name: 'Checklist preventivo do Lavender', fn: 'pro50LavenderMaintenanceCheck', desc: 'Sinaliza sistemas do navio abaixo de 75% de integridade operacional.' },
+  // 6. Tripulação, Moral & Navio (26-30)
+  { id: 26, group: 'Tripulação & Navio', name: 'Índice de coesão do bando', fn: 'pro50CalcCrewCohesion', desc: 'Mede união da tripulação (0–100%) considerando moral, fadiga e laços.' },
+  { id: 27, group: 'Tripulação & Navio', name: 'Detector de risco de motim/deserção', fn: 'pro50MutinyRiskLevel', desc: 'Emite alerta preventivo se a coesão cair abaixo de limites críticos.' },
+  { id: 28, group: 'Tripulação & Navio', name: 'Escalonador de vigília a bordo', fn: 'pro50BuildWatchRoster', desc: 'Distribui turnos de guarda entre tripulantes presentes a bordo.' },
+  { id: 29, group: 'Tripulação & Navio', name: 'Calculadora diária de suprimentos', fn: 'pro50CalcDailySupplyBurn', desc: 'Soma consumo diário real de tripulantes + prisioneiros capturados em cena.' },
+  { id: 30, group: 'Tripulação & Navio', name: 'Checklist preventivo do navio', fn: 'pro50LavenderMaintenanceCheck', desc: 'Sinaliza sistemas do navio abaixo de 75% de integridade operacional.' },
 
   // 7. Interface, Acessibilidade & UX (31-35)
   { id: 31, group: 'Interface & Acessibilidade', name: 'Atalhos rápidos de teclado', fn: 'pro50InitKeyboardNav', desc: 'Permite navegar por abas (Alt+1..9) e fechar overlays com Escape.' },
@@ -2059,7 +1975,7 @@ function pro50LogOffscreenClash(summary) {
   return true;
 }
 
-// 26-30: Tripulação & Lavender
+// 26-30: Tripulação & Navio
 function pro50CalcCrewCohesion() {
   const crew = state.crew || [];
   if (!crew.length) return 100;
@@ -2531,7 +2447,7 @@ const POWER_ENGINE_50 = [
   { id: 20, group: 'Jujutsu Kaisen', name: 'Custo de Fala Amaldiçoada & RCT', fn: 'pe50RctDoubleCost', desc: 'Calcula gasto dobrado de energia positiva e dano de garganta.' },
 
   // 5. Haki em Estágios (21-25)
-  { id: 21, group: 'Haki em Estágios', name: 'Gatilho rígido por arco narrativo', fn: 'pe50HakiArcCheck', desc: 'Respeita trava hakiLearnedLaterArc no East Blue.' },
+  { id: 21, group: 'Haki em Estágios', name: 'Haki pela ficha de poder', fn: 'pe50HakiArcCheck', desc: 'Mostra se o capitão tem Haki e em qual estágio de domínio.' },
   { id: 22, group: 'Haki em Estágios', name: 'Restrição de Haki do Rei', fn: 'pe50ConquerorEligible', desc: 'Impede liberação de Haoshoku sem traço inato/evento chave.' },
   { id: 23, group: 'Haki em Estágios', name: 'Degradação em combate longo', fn: 'pe50HakiStaminaDecay', desc: 'Reduz estabilidade de Koka e Visão do Futuro sob exaustão.' },
   { id: 24, group: 'Haki em Estágios', name: 'Interação Ryuo vs. defesas internas', fn: 'pe50RyuoPenetration', desc: 'Calcula penetração contra armaduras mantendo custo contra domínios.' },
@@ -2632,7 +2548,13 @@ function pe50DomainBurnoutTurns(grade) { return grade === 'Grau Especial' ? 3 : 
 function pe50BindingVowPenalty(isMutual) { return isMutual ? 'Punição grave inevitável (perda de poder ou vida)' : 'Perda imediata do bônus obtido'; }
 function pe50BlackFlashZone(hits) { return Number(hits || 0) > 0 ? 'Zona Ativa (+20% precisão energética)' : 'Fora da Zona'; }
 function pe50RctDoubleCost(base) { return Math.round(Number(base || 0) * 2); }
-function pe50HakiArcCheck() { return state && state.locks && state.locks.hakiLearnedLaterArc ? 'Bloqueado até arco de treinamento' : 'Liberado'; }
+function pe50HakiArcCheck() {
+  // Haki não é mais travado por arco: depende de ter a afinidade e do estágio de domínio.
+  const pe = (typeof window !== 'undefined') ? window.UVP_POWER_ENGINE : null;
+  const sheet = pe && typeof pe.getPowerSheet === 'function' ? pe.getPowerSheet() : null;
+  const haki = sheet && sheet.systems ? sheet.systems.find(x => x.id === 'haki') : null;
+  return haki ? ('Liberado · estágio ' + haki.stageLabel) : 'Sem afinidade com Haki';
+}
 function pe50ConquerorEligible(hasInnateTrait) { return Boolean(hasInnateTrait); }
 function pe50HakiStaminaDecay(turns) { return Math.max(20, 100 - Math.max(0, Number(turns || 0)) * 8); }
 function pe50RyuoPenetration(stage) { return Number(stage || 1) >= 4 ? 'Destruição Interna (ignora casca)' : Number(stage || 1) === 3 ? 'Emissão sem contato' : 'Contato direto'; }
@@ -3411,7 +3333,7 @@ function estimatePortFee(sizeClass, bounty) {
   return Math.round(base * risk);
 }
 
-// Bloco 5: Tripulação, NPCs & Navio Lavender (Capacidade, Enfermaria, Munição, Saúde do Bando)
+// Bloco 5: Tripulação, NPCs & Navio (Capacidade, Enfermaria, Munição, Saúde do Bando)
 function checkLavenderCapacity() {
   const used = (state.crew || []).length + (state.prisonersList || []).length;
   return { used, max: APP_CONFIG.lavenderMaxCapacity, overloaded: used > APP_CONFIG.lavenderMaxCapacity };
@@ -3442,7 +3364,7 @@ const BLOCKS_1_TO_5 = {
   b2: { name: 'Banco de Dados & Persistência', status: 'implementado', items: 50 },
   b3: { name: 'Narrativa & Continuidade Viva', status: 'implementado', items: 50 },
   b4: { name: 'Mundo, Atlas & Geografia', status: 'implementado', items: 50 },
-  b5: { name: 'Tripulação, NPCs & Navio Lavender', status: 'implementado', items: 50 }
+  b5: { name: 'Tripulação, NPCs & Navio', status: 'implementado', items: 50 }
 };
 
 
@@ -3753,7 +3675,7 @@ function logCharacterMilestone(charName, title, sceneId) {
   return true;
 }
 
-// Bloco 8: Progressão do Bando, Lavender & Reputação
+// Bloco 8: Progressão do Bando, Navio & Reputação
 function getCrewPhaseByBounty(totalBounty) {
   const b = Number(totalBounty || 0);
   if (b < 10000000) return 'Novato do Porto';
@@ -3786,7 +3708,7 @@ const CHRONICLE_500_BLOCKS = [
   { id: 5, name: 'Narração, Atmosfera & Escrita', items: 50, status: 'ativo' },
   { id: 6, name: 'Diálogo, Escolhas & Tensão', items: 50, status: 'ativo' },
   { id: 7, name: 'Progressão Orgânica & Maestria', items: 50, status: 'ativo' },
-  { id: 8, name: 'Progressão do Bando & Lavender', items: 50, status: 'ativo' },
+  { id: 8, name: 'Progressão do Bando & Navio', items: 50, status: 'ativo' },
   { id: 9, name: 'Progressão de Mundo & Arcos', items: 50, status: 'ativo' },
   { id: 10, name: 'Crônica Viva & Recursos de App', items: 50, status: 'ativo' }
 ];
@@ -3897,6 +3819,37 @@ const POWER_STAGES = Object.freeze([
 ]);
 
 /** Ganho de maestria por uso e por treino, e recuperação de energia. */
+/**
+ * Criação rápida de personagem (pedido do Jhon, 20/12): nome, idade, descrição curta e poder.
+ * Poder = 1 afinidade (um dos 12 sistemas) OU 1 Akuma no Mi + 1 afinidade.
+ * A fruta é escolhida entre fruitDrawPerType opções sorteadas de cada tipo (sorteio real, não fixo).
+ */
+const CREATION_RULES = Object.freeze({
+  nameMax: 40,
+  ageMin: 14,
+  ageMax: 60,
+  ageDefault: 18,
+  descriptionMax: 280,
+  fruitDrawPerType: 3,
+  fruitTypes: Object.freeze(['Logia', 'Paramecia', 'Zoan']),
+  powerModes: Object.freeze({
+    fruta_e_afinidade: Object.freeze({ label: '1 Akuma no Mi + 1 afinidade', fruit: true }),
+    so_afinidade: Object.freeze({ label: 'Só 1 afinidade (sem fruta)', fruit: false })
+  })
+});
+
+/**
+ * Ferimentos de combate: quase todos são lesões de poucos dias (addInjury em 01).
+ * Só um golpe extremo (dano >= permanentAt num único turno) deixa sequela permanente.
+ * exhaustionAt: fadiga do capitão a partir da qual atacar distende o corpo.
+ */
+const COMBAT_INJURY_TUNING = Object.freeze({
+  temporaryAt: 34,
+  graveAt: 50,
+  permanentAt: 70,
+  exhaustionAt: 85
+});
+
 const POWER_TUNING = Object.freeze({
   xpPerTechniqueUse: 6,
   xpPerTrainingScene: 20,
@@ -3904,6 +3857,17 @@ const POWER_TUNING = Object.freeze({
   energyRegenOnRest: 20,
   axisStepScore: 8,
   playerAxesBase: Object.freeze({ PD: 'D', HT: 'D+', EI: 'C', RV: 'C', IP: 'E+' }),
+  /**
+   * Usar técnica sem energia suficiente ("além do limite"): a técnica sai, a energia zera e o
+   * corpo paga com uma lesão temporária de poucos dias (INJURY_RULES em 01) na parte ligada ao tipo
+   * de técnica. selfInjuryAt: custo próprio (selfDamage) a partir do qual a técnica também machuca.
+   */
+  overexertion: Object.freeze({
+    severity: 'moderada',
+    selfInjuryAt: 10,
+    selfInjurySeverity: 'leve',
+    partByKind: Object.freeze({ ataque: 'braço', defesa: 'tronco', mobilidade: 'perna', percepcao: 'cabeça', controle: 'cabeça', suporte: 'energia', cura: 'energia' })
+  }),
   /**
    * Alvos de balanceamento conferidos por scripts/test-power-systems.mjs (PWR-11).
    * Medidos com a melhor técnica de ataque de cada sistema contra um alvo de referência

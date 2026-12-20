@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 import fs from 'node:fs';
+import { EXPECTED_CANON_LOCKS } from './lib/canon-locks.mjs';
 import os from 'node:os';
 import path from 'node:path';
 import vm from 'node:vm';
@@ -399,12 +400,12 @@ record(results.runtimeTests, 'VM 03. Falha simulada + rollback automático e apl
   assert.equal(vmReport.runtimeManualRollbackOk, true);
   return 'Checksums do estado 100% restaurados antes e depois';
 });
-record(results.runtimeTests, 'VM 04. Sub-aba Atualizações na Mesa Mestre + saúde e 76/76 travas intactas', () => {
+record(results.runtimeTests, 'VM 04. Sub-aba Atualizações na Mesa Mestre + saúde e travas canônicas intactas', () => {
   assert.equal(vmReport.mesaTabRendered, true);
   assert.equal(vmReport.healthAfter.ok, true);
-  assert.equal(vmReport.locksCount, 76);
+  assert.equal(vmReport.locksCount, EXPECTED_CANON_LOCKS);
   assert.equal(vmReport.expAudit.ok, true);
-  return `76/76 travas · ${vmReport.expAudit.passed}/${vmReport.expAudit.totalChecks} auditoria`;
+  return `${EXPECTED_CANON_LOCKS}/${EXPECTED_CANON_LOCKS} travas · ${vmReport.expAudit.passed}/${vmReport.expAudit.totalChecks} auditoria`;
 });
 
 results.stressTests.runtime = vmReport.runtimeStress;

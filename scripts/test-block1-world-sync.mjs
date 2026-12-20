@@ -172,8 +172,8 @@ test('2. UVP_RULES_AUTHORITY.validateAction existe e rejeita ações inválidas 
   assert.equal(rDate.blockedByRule, 'EXCL-CM-DATES');
 
   const rHaki = auth.validateAction('Usar Ryuo e dominar Haki no cais', {});
-  assert.equal(rHaki.allowed, false);
-  assert.equal(rHaki.blockedByRule, 'LOCK-NO-EARLY-HAKI');
+  // Travas de arco foram retiradas: Haki não é mais bloqueado por capítulo.
+  assert.notEqual(rHaki.blockedByRule, 'LOCK-NO-EARLY-HAKI');
 
   const rMoney = auth.validateAction('Comprar galeão', { berriesDelta: -999999999, strictCost: true });
   assert.equal(rMoney.allowed, false);
@@ -269,14 +269,17 @@ test('6. Combate reduz HP real do alvo e golpe letal a 0 HP mata NPC causalmente
   assert.equal(afterKill.blockedByRule, 'CAUSALITY-ACTOR-DEAD');
 });
 
-test('7. Ferimentos permanentes sincronizam entre combat.permanentInjuries e state.injuries', () => {
+test('7. Exaustão no combate gera lesão temporária (poucos dias) em state.injuries, nunca sequela permanente', () => {
   vm.runInContext('state.enginesV6.combat.playerFatigue = 85;', sb);
   const t = sb.window.UVP_COMBAT_RESOLVER.resolveTurn({ attackerId: 'PLAYER', defenderId: 'NPC-004', techniqueId: 'TEC-001' });
   assert.equal(t.ok, true);
-  assert.ok(t.result.newInjury);
+  const strain = (t.result.injuries || []).find(i => i.label === 'Distensão por exaustão');
+  assert.ok(strain, 'Atacar exausto deve distender o braço');
+  assert.equal(strain.part, 'braço');
+  assert.ok(strain.daysRemaining >= 1 && strain.daysRemaining <= 5, 'Lesão dura poucos dias: ' + strain.daysRemaining);
+  assert.equal(t.result.newInjury, null, 'Exaustão não deixa sequela permanente');
   const s = vm.runInContext('state', sb);
-  assert.ok(s.enginesV6.combat.permanentInjuries.includes(t.result.newInjury));
-  assert.ok(s.injuries.some(i => (i.name || i) === t.result.newInjury), 'Ferimento deve existir em state.injuries');
+  assert.ok(s.injuries.some(i => i.label === 'Distensão por exaustão' && !i.permanent), 'Ferimento deve existir em state.injuries');
 });
 
 test('8. Viagem V6 sincroniza localização com state.currentIsland e bloqueia ilhas destruídas', () => {

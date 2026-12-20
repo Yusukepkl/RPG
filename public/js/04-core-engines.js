@@ -780,8 +780,8 @@ function buildSessionChecklist() {
 
 function exportCodexMarkdown() {
   const lines = [
-    '# Cofre do Códex — Uma Vida de Pirata (Fantasma das Chamas)',
-    `> Exportado em ${new Date().toLocaleString('pt-BR')} · Navio: Lavender · Dia ${state.worldDay || 1} · Cena ${state.meta.sceneNumber || 0}`,
+    '# Cofre do Códex — Uma Vida de Pirata (' + crewDisplayName() + ')',
+    `> Exportado em ${new Date().toLocaleString('pt-BR')} · Navio: ${shipDisplayName()} · Dia ${state.worldDay || 1} · Cena ${state.meta.sceneNumber || 0}`,
     '',
     '## Tripulação',
     ...((state.crew || []).length ? state.crew.map(c => `- [[${c.name}]] — ${c.role || 'Tripulante'} (${c.age || '?'} anos) · Voz: ${c.voiceActor || 'pt-BR'}`) : ['- Nenhum tripulante recrutado ainda.']),
@@ -811,7 +811,7 @@ function exportWorldPackageJson() {
   const pkg = {
     manifest: {
       format: 'covel-world-package-v1',
-      app: 'Uma Vida de Pirata — Fantasma das Chamas',
+      app: 'Uma Vida de Pirata — ' + crewDisplayName(),
       exportedAt: new Date().toISOString(),
       ledgerHeadHash: state.meta.ledgerHeadHash || '0000000000000000',
       modules: PROJECTS_INTEGRATED_16.map(p => p.name),
@@ -1015,7 +1015,7 @@ function fullRereadIntegration() {
       requiredPermissions: ['read', 'write', 'stage', 'backup', 'migrate', 'apply', 'rollback'],
       installInstructions: 'Validar em staging, rodar testes e aplicar atomicamente.',
       requiredTests: ['manifest', 'security', 'compatibility', 'sandbox-migration', 'health', 'rollback'],
-      approvalCriteria: ['0 conflitos bloqueantes', '76/76 travas preservadas', 'idades travadas'],
+      approvalCriteria: ['0 conflitos bloqueantes', 'todas as travas canônicas preservadas', 'idades travadas'],
       rollbackSupported: true,
       payload: {
         runtimeConfig: { safeNotesEnabled: true, preserveAllData: true },
@@ -1152,11 +1152,11 @@ function fullRereadIntegration() {
     const loreSp = window.UVP_LORE_ATLAS && window.UVP_LORE_ATLAS.auditAntiSpoiler ? window.UVP_LORE_ATLAS.auditAntiSpoiler() : { ok: false, leaks: [] };
     const tc = typeof ensureTimeControl === 'function' ? ensureTimeControl() : { agesLocked: false, manualOnly: true };
     const checks = [
-      { id: 'H-LOCKS', ok: expAud.locksCount >= 75 && state && state.locks && state.locks.grandLineLockedUntilReady === false, label: 'Travas canônicas', detail: expAud.locksCount + '/76 travas íntegras' },
+      { id: 'H-LOCKS', ok: expAud.locksCount >= (typeof canonLocksExpected === 'function' ? canonLocksExpected() : 60) && state && state.locks && state.locks.grandLineLockedUntilReady === false, label: 'Travas canônicas', detail: expAud.locksCount + '/' + (typeof canonLocksExpected === 'function' ? canonLocksExpected() : 60) + ' travas íntegras' },
       { id: 'H-EXP', ok: !!expAud.ok, label: 'Expansão & IDs únicos', detail: expAud.passed + '/' + expAud.totalChecks + ' (' + expAud.pct + '%) · ' + expAud.uniqueIds + '/116 IDs' },
       { id: 'H-AGES', ok: tc.agesLocked === true && tc.manualOnly === false, label: 'Tempo vivo & Idades travadas', detail: 'agesLocked=' + tc.agesLocked + ' · manualOnly=' + tc.manualOnly },
       { id: 'H-SPOILER', ok: !!loreSp.ok, label: 'Blindagem Anti-Spoiler', detail: loreSp.ok ? '0 vazamentos' : (loreSp.leaks.length + ' vazamentos') },
-      { id: 'H-PERSIST', ok: typeof STORAGE_KEY === 'string' && !!state && state.schemaVersion === 3, label: 'Persistência & Schema', detail: 'schemaVersion=' + (state ? state.schemaVersion : '?') + ' · backups=' + st.backups.length }
+      { id: 'H-PERSIST', ok: typeof STORAGE_KEY === 'string' && !!state && state.schemaVersion === CURRENT_SCHEMA_VERSION, label: 'Persistência & Schema', detail: 'schemaVersion=' + (state ? state.schemaVersion : '?') + ' · backups=' + st.backups.length }
     ];
     const ok = checks.every(c => c.ok);
     addLog(st, 'SAUDE', ok ? 'OK' : 'ALERTA', 'Verificação de saúde runtime concluída', { passed: checks.filter(c => c.ok).length, total: checks.length });
@@ -1196,7 +1196,7 @@ function fullRereadIntegration() {
       { name: 'Compatibilidade & Exclusões', ok: a.blockingCount === 0 },
       { name: 'Migração Isolada Não-Destrutiva', ok: migOk },
       { name: 'Isolamento do Save Ativo (0 mutação)', ok: isolationOk },
-      { name: 'Saúde do Ecossistema (76 travas / 13 checks)', ok: health.ok }
+      { name: 'Saúde do Ecossistema (travas canônicas / 13 checks)', ok: health.ok }
     ];
     const allPassed = tests.every(t => t.ok);
     const stFresh = loadStore();
@@ -1875,7 +1875,7 @@ function fullRereadIntegration() {
       (db.passives || []).forEach((p, i) => out.push(Object.assign({ id: p.id || ('PAS-' + (i + 1)), kind: 'Passiva', group: p.system || p.category || 'Atributo' }, p)));
       (db.powerSystems || []).forEach((s, i) => out.push(Object.assign({ id: s.id || ('SYS-' + (i + 1)), kind: 'Sistema', group: s.origin || 'Base', desc: s.summary || s.desc || '' }, s)));
       ((typeof POWER_ENGINE_50 !== 'undefined' && Array.isArray(POWER_ENGINE_50)) ? POWER_ENGINE_50 : []).forEach(e => {
-        out.push({ id: 'PE-' + String(e.id).padStart(2, '0'), kind: 'Motor de Combate', name: e.name, group: e.group || 'Resolução', desc: e.desc || '', cost: 'Automático na cena', limit: 'Submetido às 76 travas' });
+        out.push({ id: 'PE-' + String(e.id).padStart(2, '0'), kind: 'Motor de Combate', name: e.name, group: e.group || 'Resolução', desc: e.desc || '', cost: 'Automático na cena', limit: 'Submetido às travas canônicas' });
       });
       return out;
     },
