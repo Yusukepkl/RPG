@@ -1,4 +1,5 @@
 import { GoogleGenAI } from '@google/genai';
+import { buildNarratorVoiceBlock } from './narratorVoice';
 
 export const NARRATIVE_MODEL = 'gemini-helium';
 const NARRATE_TIMEOUT_MS = 12000;
@@ -163,6 +164,7 @@ export function buildNarrationPrompt(ctx: NarrateRequestPayload): {
     '2. NUNCA revele segredos ocultos de mestre, spoilers futuros, nem altere números de estado (não dê dinheiro, itens ou curas).',
     '3. NUNCA invente ou ressuscite NPCs fora da lista de NPCs vivos fornecida.',
     '4. Responda apenas em JSON válido com atmosphericParagraph (2-3 frases imersivas), captainLine (1 fala curta do capitão) e worldHook (1 frase de gancho do mundo vivo).',
+    buildNarratorVoiceBlock(),
   ].join('\n');
 
   const userPrompt = JSON.stringify({
