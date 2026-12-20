@@ -442,7 +442,124 @@ Os títulos futuros (alcunhas) continuam como ganchos, não como eventos travado
 Assim os 10 bandos cobrem 10 tradições diferentes. Mana (Black Clover) e Alquimia
 (FMA) aparecem na tripulação do jogador (Tavio e Mina), e Vex também usa Alquimia.
 
-## 8. Fontes consultadas
+## 8. Proposta: NPCs prontos ajustados aos 12 universos
+
+O jogo usa um **modelo híbrido**: a narração puxa um NPC pronto quando o lugar e a
+situação combinam, e o motor procedural cria um novo quando nenhum serve. Esta
+seção ajusta os NPCs prontos à lore. A auditoria aplica no código.
+
+### 8.1 Civis e combatentes
+
+**Nem todo NPC tem classe, afinidade ou rank.** A maior parte do mundo é gente
+comum: crianças, idosos, pescadores, estivadores, taberneiros, mercadores,
+funcionários de porto, artesãos, camponeses, monges que nunca lutaram. Um NPC
+civil tem só:
+
+- **Profissão** (ex.: pescadora, leiloeiro, tesoureira, aprendiz de ferreiro).
+- **Tradição de origem**, quando ajuda o tom (uma criança de vila shinobi sabe
+  o que é um selo, mesmo sem chakra treinado). Pode ficar vazia.
+- Personalidade, ambição e segredo, como hoje.
+
+Só NPCs que lutam ou usam poder recebem **Classe/Subclasse, afinidade e rank**. O
+rank segue a escala do jogo:
+
+| Rank | Quem é |
+|---|---|
+| E | Novato ou brigão de porto |
+| D | Lutador treinado comum, soldado raso |
+| C | Veterano local, oficial jovem |
+| B | Referência de uma ilha |
+| A | Nome conhecido num mar inteiro |
+| S | Ameaça de Grand Line |
+| SS | Força do Novo Mundo |
+| SSS | Lenda viva; aparece quase só como rumor |
+
+Afinidade e estágio andam juntos com o rank, sem ser a mesma coisa: rank E a D
+costuma ser estágio 1, C estágio 2, B estágio 3, A e S estágio 4, SS e SSS
+estágio 5. Um NPC pode ter rank alto sem afinidade (força, aço e experiência).
+
+Um civil pode virar combatente pela história (treino, despertar, tragédia). Aí
+ele ganha classe, afinidade e rank, e a mudança fica salva.
+
+### 8.2 NPCs do mundo (`DB.npcs`, `DB.chars` em `09-hubs-and-architecture.js`)
+
+Nomes, idades, personalidades e segredos ficam iguais. Só entram tradição,
+classe, afinidade e rank.
+
+| NPC | Hoje | Tipo | Tradição | Classe/Subclasse | Afinidade | Rank | Motivo de lore |
+|---|---|---|---|---|---|---|---|
+| NPC-001 Dário Mendonça | Comerciante de sal, Sal-Frio | Civil | Corsários (One Piece) | Profissão: comerciante de conservas | — | — | Gente de porto do East Blue. |
+| NPC-002 Verena Lacerda | Tesoureira, Porto de Cobre | Civil | Portos de Detetives (DC) | Profissão: tesoureira | — | — | Porto de contratos e auditoria; o mundo dos cartéis passa pela mesa dela. |
+| NPC-003 Kaori Takeda | Anciã shinobi, Névoa-Tinta | Combatente | Clãs de Selos (Naruto) | Especialista/Selador | Chakra (est. 4) | A | Guardiã de pergaminhos selados. |
+| NPC-004 Marisa Corrêa | Tenente da Marinha | Combatente | Corsários (One Piece) | Combatente/Espadachim | Haki (est. 2, só Observação) | C | Oficial jovem; Haki começando, como pede a regra de Haki tardio. |
+| NPC-005 Heitor Viana | Líder da Forja Livre | Combatente | Serras da Respiração (Demon Slayer) | Carpinteiro Naval/Forjador | Respiração (est. 2) | C | Forja solar e fôlego de operário. |
+| NPC-006 Kiko Ferraz | Leiloeiro do Anel Zero | Civil | Guildas de Caçadores (HxH) | Profissão: leiloeiro clandestino | — | — | Leilões e contratos são o mundo dos caçadores; ele só vende. |
+| NPC-007 Beatriz Alencar | Reitora, Três Bibliotecas | Combatente | Reinos de Grimórios (Black Clover) | Especialista/Arqueólogo | Mana (est. 3) | B | "Filosofia do Grimório Aberto". |
+| NPC-008 Renji Sato | Ferreiro de lâminas frias | Combatente | Dojôs da Lâmina Espiritual (Bleach) | Inventor/Armeiro | Reiatsu (est. 3) | B | Estuda ligas que resistem a choque espiritual (lâmina Quebra-Eco). |
+| NPC-009 Haruki Nishi | Abade de Cinza-Branca | Combatente | Conventos de Barreiras (Jujutsu) | Especialista/Exorcista | Energia Amaldiçoada (est. 4) | A | Rituais noturnos e silêncio ao anoitecer contêm maldições. |
+| NPC-010 Tomás Nogueira | Cartógrafo renegado | Civil | Corsários (One Piece) | Profissão: cartógrafo | — | — | Mapas verdadeiros, sem poder. |
+| NPC-011 Sílvia Rocha | Médica da Forja Salgada | Civil | Oficinas da Troca (FMA) | Profissão: médica | — | — | Usa remédios de alquimistas, mas não transmuta. |
+| NPC-012 Íris Monteiro | Guardiã da Fenda Rubra | Combatente | Fortalezas do Ferro Negro (Berserk) | Vigia/Sentinela | Vontade de Ferro (est. 4) | A | GL-013 e a quarentena pedem aço consagrado e nervos de ferro. |
+| NPC-013 Davi Cardoso | Coordenador de Raiz-Dura | Combatente | Atóis dos Despertos (X-Men) | Especialista/Protetor | Fator Mutante (est. 3, pele endurecida) | B | "Pacto do Sangue Mutável": protege despertos de caçadores. |
+| NPC-014 Clarice Ventura | Mestra-navegadora, Nuvem-de-Âmbar | Combatente | Ilhas-Templo de Ki (Dragon Ball) | Navegador/Piloto de Tempestade | Ki (est. 3, voo curto) | B | Ilha no céu; sentir ki e voar curto salvam quem cai. |
+| CHAR-001 Caio Valença | Capitão rival | Combatente | Corsários (One Piece) | Capitão/Estrategista | Haki (est. 2) | C | Rival em ascensão; cresce junto com o jogador. |
+| CHAR-002 Helena Mourão | Inventora itinerante | Combatente | Oficinas da Troca (FMA) | Inventor/Alquimista | Alquimia (est. 3) | B | Mentora natural da Mina e da manopla. |
+
+### 8.3 Antagonistas (`DB.antagonists`)
+
+| Antagonista | Tradição | Classe/Subclasse | Afinidade | Rank | Motivo |
+|---|---|---|---|---|---|
+| ANT-01 Comodoro Artur Vilela | Corsários (One Piece) | Capitão/Estrategista | Haki (est. 4) | A | Ameaça política da Marinha; a força dele é o cargo. |
+| ANT-02 Marechal de Doca Vítor Andrade | Ilhas-Templo de Ki (Dragon Ball) | Combatente/Lutador | Ki (est. 4) | A | Lei do respeito prático na Bastilha: ganha quem aguenta. |
+| ANT-03 Renata "Agulha" Mendes | Guildas de Caçadores (HxH) | Vigia/Caçador | Nen (est. 4) | A | Caçadora de recompensa que mira despertos. |
+| ANT-04 Kuroda Takeshi | Dojôs da Lâmina Espiritual (Bleach) | Combatente/Espadachim | Reiatsu (est. 4, Shikai) | S | "Lâmina Muda": seita de espadachins escondida na névoa. |
+| ANT-05 Irmão Caelo | Conventos de Barreiras (Jujutsu) | Especialista/Exorcista (renegado) | Energia Amaldiçoada (est. 4) | A | Quer romper barreiras e soltar maldições. |
+| ANT-06 Sombra do Cais | Portos de Detetives (DC) | Vigia/Infiltrador | Arsenal do Vigilante (est. 3) | B | Vigilante ambíguo de beco. |
+
+### 8.4 Figuras de obras existentes (`CANON_CORE_CHARACTERS` e `fig-*`)
+
+Continuam como **convidadas raras**: entram primeiro como rumor e quase nunca
+aparecem em cena. Os textos delas no código devem ser paráfrases curtas, sem
+falas copiadas. `fig-1` a `fig-4` repetem `CH-0001` a `CH-0004`: a proposta é
+deixar uma entrada só por figura.
+
+| Figura | Tradição | Classe/Subclasse | Afinidade | Rank |
+|---|---|---|---|---|
+| CH-0001 Sasuke Uchiha | Clãs de Selos (Naruto) | Combatente/Espadachim | Chakra (est. 5) | SS |
+| CH-0005 Naruto Uzumaki | Clãs de Selos (Naruto) | Capitão/Lutador | Chakra (est. 5) | SSS |
+| CH-0006 Itachi Uchiha | Clãs de Selos (Naruto) | Vigia/Infiltrador | Chakra (est. 5) | SS |
+| CH-0002 Satoru Gojo | Conventos de Barreiras (Jujutsu) | Especialista/Exorcista | Energia Amaldiçoada (est. 5) | SSS |
+| CH-0007 Ryomen Sukuna | Conventos de Barreiras (Jujutsu) | Combatente/Lutador | Energia Amaldiçoada (est. 5) | SSS |
+| CH-0003 Yami Sukehiro | Reinos de Grimórios (Black Clover) | Capitão/Espadachim | Mana (est. 5) | SS |
+| CH-0008 Asta | Reinos de Grimórios (Black Clover) | Combatente/Espadachim | Mana (Anti-Magia, est. 4) | S |
+| CH-0004 Logan | Atóis dos Despertos (X-Men) | Vigia/Caçador | Fator Mutante (est. 4) | S |
+| CH-0009 Shanks | Corsários (One Piece) | Capitão/Espadachim | Haki (est. 5) | SSS |
+| CH-0010 Dracule Mihawk | Corsários (One Piece) | Combatente/Espadachim | Haki (est. 5) | SSS |
+| fig-5 Capitã Vespera (original) | Corsários (One Piece) | Capitão/Duelista | Haki (est. 3) | A |
+| fig-6 Kairo da Forja Negra (original) | Serras da Respiração (Demon Slayer) | Inventor/Armeiro | Respiração (est. 3) | B |
+
+Sete tradições (Bleach, HxH, Demon Slayer, Dragon Ball, Berserk, FMA e DC) não
+têm figura de obra. Elas já estão cobertas pelos NPCs originais de 8.2 e 8.3, então
+não é preciso criar figuras de obra novas.
+
+### 8.5 Gerador procedural (`generateCharacters2000` em `02`)
+
+Hoje ele sorteia só 7 culturas antigas e dá poder a todo mundo. Proposta:
+
+1. **Culturas = as 12 tradições** de `POP_ARCHETYPES_12`, mais "sem tradição"
+   (gente de porto qualquer).
+2. **Cerca de 70% civis**: profissão comum, sem classe, afinidade nem rank.
+   Pool de profissões: criança, aprendiz, idosa, pescador, estivadora,
+   taberneiro, cozinheira de cais, vendedor ambulante, tecelã, carpinteiro,
+   ferreira, lavrador, mensageiro, escriba, monge, curandeira, guarda de cais,
+   marinheiro mercante, faroleira, contrabandista miúdo.
+3. **Cerca de 30% combatentes**: classe e subclasse da seção 5, afinidade da
+   tradição dele (ou nenhuma), técnicas tiradas do estágio certo de
+   `POWER_SYSTEMS_12`, e rank pela tabela de 8.1.
+4. Crianças e idosos são sempre civis na criação. Rank alto (S para cima) só
+   aparece em mares de rank alto (Grand Line e Novo Mundo).
+
+## 9. Fontes consultadas
 
 Os textos acima são paráfrases próprias. Nenhum trecho foi copiado das obras ou
 das wikis. Para conferir detalhes, consulte:
