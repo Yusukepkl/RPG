@@ -6,23 +6,23 @@
      the person has not yet reviewed it. docs/master/ stays the detailed record. -->
 
 ## In your words
-<!-- Empty: the brief was written from the existing game, not from the person's words. Add theirs here when they describe the game. -->
+Um jogo de rpg vivo de pirata baseado em one piece que mistura vários mundos da cultura pop dos animes, dc, marvel e sem multiverso
 
-**Pitch:** Um pirata comum, sem navio e sem tripulação, sobe num único oceano vivo onde Akuma no Mi, Jutsu, Jujutsu, Haki, Nen e Ki convivem, e cada escolha deixa consequências que o mundo lembra. *(inferred (strong))*
+**Pitch:** Um RPG vivo de pirata baseado em One Piece, onde um pirata comum sobe num único oceano que mistura animes, DC e Marvel sem multiverso, e cada escolha deixa consequências que o mundo lembra.
 
-**Genre:** RPG narrativo sandbox em texto, com narrador por IA e voz em PT-BR. *(inferred (strong))*
+**Genre:** RPG vivo de pirata (você disse); narrativo em texto, com narrador por IA e voz em PT-BR *(inferred (strong))*.
 
 **Controls:** clique ou toque nas escolhas da cena e nas abas (Jogar, Campanha, Mundo, Tripulação, Poderes, Enciclopédia, Mesa Mestre). Também há busca global e atalhos de teclado. *(inferred (strong))*
 
 **Question:** Os sistemas (mundo vivo, tripulação, combate, economia, mistérios e narrador) agem juntos de forma coerente, a ponto de cada cena parecer consequência das anteriores? *(provisional)*
 
-**Hooks:** um mundo que age sozinho, antes da sua decisão e entre as cenas (Marinha, Supernovas, jornais, rumores). Combate sem dados, decidido por 5 eixos e com ferimentos que ficam. Poderes de várias culturas pop no mesmo oceano, sem multiverso. *(inferred (strong))*
+**Hooks:** um mundo que age sozinho, antes da sua decisão e entre as cenas (Marinha, Supernovas, jornais, rumores). Combate sem dados, decidido por 5 eixos e com ferimentos que ficam. Animes, DC e Marvel no mesmo oceano, sem multiverso (você disse); o resto *(inferred (strong))*.
 
 **Intent:** soft or no failure, porque a derrota leva à captura (Impel Down) e não a um game over fácil *(from public/js/01, impelDown)* · payoff builds, com a ascensão da fama até Shichibukai ou Yonkou *(from LOCK-24..26)*
 
 ## Look and references
 - Look: interface escura, náutica e editorial, com títulos em serifa dourada, painéis por aba e um palco em SVG com atmosfera por hora, clima e guerra (`UVP_VISUAL_DIRECTOR_V3`). *(inferred (strong))*
-- References: One Piece (o oceano, as eras, os assentos de poder), Naruto, Jujutsu Kaisen e Hunter x Hunter (sistemas de poder), mesas de RPG narrado (o narrador conduz). *(inferred (strong))*
+- References: One Piece (a base: o oceano, as eras, os assentos de poder), animes como Naruto, Jujutsu Kaisen e Hunter x Hunter, DC e Marvel (personagens e poderes trazidos para o mesmo mundo). One Piece, animes, DC e Marvel: você disse; os títulos de anime e o papel de cada um *(inferred (strong))*.
 - View: 2D (texto + SVG) · Camera: nenhuma, é uma interface de abas e cenas.
 
 ## First minute
