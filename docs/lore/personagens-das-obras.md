@@ -89,7 +89,7 @@ na própria ilha até o marco de entrada.
 | Nico Robin | Especialista/Arqueóloga | Akuma Paramecia (est. 3) | B | Grand Line (a serviço de Crocodile) | Marco 10 |
 | Franky | Carpinteiro Naval/Inventor | — (ciborgue) | B | Grand Line (cidade de estaleiros) | Marco 13 |
 | Brook | Músico/Espadachim | Akuma Paramecia (est. 2) | B | Grand Line (navio fantasma na névoa) | Marco 14 |
-| Jinbe | Timoneiro/Lutador | — (homem-peixe) + Haki | A | Ilha dos Homens-Peixe | Marco 21 |
+| Jinbe | Timoneiro/Lutador | — (homem-peixe) + Haki | A | Ilha dos Homens-Peixe | Marco 23 |
 
 **Neutros com o jogador.** Não atacam nem ajudam de graça. A relação muda pelas
 escolhas: pode virar amizade, aliança ou rivalidade, nunca inimizade sem motivo
