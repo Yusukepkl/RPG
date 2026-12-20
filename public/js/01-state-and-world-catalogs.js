@@ -1267,10 +1267,28 @@ function tickInjuriesOnScene() {
   state.injuries = state.injuries.map(normalizeInjuryEntry);
 }
 
+/**
+ * Roda uma reação a evento do barramento dentro de uma transação (snapshot,
+ * rollback). Eventos enfileirados saem depois do commit da transação que os
+ * gerou, então ouvintes que mudam o estado precisam da própria transação.
+ * @param {string} name nome da transação
+ * @param {string[]} engines motores envolvidos
+ * @param {Function} fn trabalho a fazer
+ * @returns {*} o que fn devolver
+ */
+function uvpRunListenerTx(name, engines, fn) {
+  if (typeof window !== 'undefined' && window.UVP_TRANSACTION_ENGINE && typeof window.UVP_TRANSACTION_ENGINE.run === 'function') {
+    let out;
+    window.UVP_TRANSACTION_ENGINE.run({ name, engines, execute: () => { out = fn(); return true; } });
+    return out;
+  }
+  return fn();
+}
+
 if (typeof window !== 'undefined') {
   window.UVP_INJURIES = Object.freeze({ rules: INJURY_RULES, add: addInjury, penalty: getInjuryPenalty, tickDays: tickInjuriesByDays });
   (window.UVP_BUS_PENDING_SUBSCRIPTIONS = window.UVP_BUS_PENDING_SUBSCRIPTIONS || []).push((bus) => {
-    bus.on('WORLD_DAYS_ADVANCED', (evt) => tickInjuriesByDays(((evt && evt.payload) || {}).days || 1), { engine: 'UVP_INJURIES', priority: 80 });
+    bus.on('WORLD_DAYS_ADVANCED', (evt) => uvpRunListenerTx('Lesões: passagem de dias', ['UVP_INJURIES'], () => tickInjuriesByDays(((evt && evt.payload) || {}).days || 1)), { engine: 'UVP_INJURIES', priority: 80 });
   });
 }
 

@@ -1478,15 +1478,15 @@
   const subscribeWorldStepV3 = (bus) => {
     bus.on('WORLD_DAY_STARTED', (evt) => {
       const p = (evt && evt.payload) || {};
-      return stepCausalWorldV3('pulse', null, { stepKey: 'pulse|' + (p.day || state.worldDay || 1) });
+      return uvpRunListenerTx('Passo do mundo V3 (dia)', ['UVP_WORLD_STEP_V3'], () => stepCausalWorldV3('pulse', null, { stepKey: 'pulse|' + (p.day || state.worldDay || 1) }));
     }, { engine: 'UVP_WORLD_STEP_V3', priority: 60 });
     bus.on('SCENE_ADVANCED', (evt) => {
       const p = (evt && evt.payload) || {};
-      return stepCausalWorldV3('scene', null, { stepKey: 'scene|' + (p.sceneNumber || 0) + '|' + (p.day || state.worldDay || 1) });
+      return uvpRunListenerTx('Passo do mundo V3 (cena)', ['UVP_WORLD_STEP_V3'], () => stepCausalWorldV3('scene', null, { stepKey: 'scene|' + (p.sceneNumber || 0) + '|' + (p.day || state.worldDay || 1) }));
     }, { engine: 'UVP_WORLD_STEP_V3', priority: 60 });
     bus.on('WORLD_EVENT_PROPAGATED', (evt) => {
       const p = (evt && evt.payload) || {};
-      const res = stepCausalWorldV3('event', p.event || { kind: p.kind, island: p.island, title: p.title });
+      const res = uvpRunListenerTx('Passo do mundo V3 (evento)', ['UVP_WORLD_STEP_V3'], () => stepCausalWorldV3('event', p.event || { kind: p.kind, island: p.island, title: p.title }));
       syncAtmosphere();
       return res;
     }, { engine: 'UVP_WORLD_STEP_V3', priority: 60 });
