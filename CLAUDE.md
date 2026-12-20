@@ -1,82 +1,15 @@
-# Claude Code Game Studios -- Game Studio Agent Architecture
+# Uma Vida de Pirata: regras principais
 
-Indie game development managed through 49 coordinated Claude Code subagents.
-Each agent owns a specific domain, enforcing separation of concerns and quality.
+1. Antes de qualquer coisa, leia `PROGRESSO.md` (raiz). Toda frente nova ou retomada começa por ele.
+2. Ao fim de cada etapa, atualize `PROGRESSO.md` (no máximo 20 linhas). Use `/salvar` e `/retomar`.
+3. Planeje antes de editar: diga o plano, depois mexa nos arquivos.
+4. Responda em português. Qualidade acima de velocidade: nada de atalho, TODO ou entrega pela metade.
+5. A IA do jogo só escreve prosa; números e estado nunca mudam pela IA.
+6. Jogo: `public/game.html` + `public/js/01..13` (ordem de carga 01..09, 12, 11, 13, 10). Testes: `npm test` (32 suítes), `npx tsc --noEmit`, `npx vite build`.
+7. Depois de mexer em `public/js`, atualize os hashes de `updates/registry.json`. Nunca rode `scripts/test-baseline-characterization.mjs` sem `verify` ou `capture`.
+8. Nunca ponha a chave do Gemini no cliente nem no repositório. Não copie falas das obras.
+9. Commits em Conventional Commits; mudança de UI precisa de screenshot em `production/qa/evidence/`.
 
-## Technology Stack
+Pastas a ignorar (não vasculhar sem motivo): `node_modules/`, `dist/`, `.claude/third_party/`, `.claude/engines/`, `.claude/genres/`, `studio-tests/`, `production/session-logs/`.
 
-- **Engine**: Web (Vite 8.4.4 conforme o bun.lock, TypeScript ^7.0.2; sem biblioteca de jogo — jogo em `public/game.html` + scripts globais em `public/js/`; React em `src/` só embute o jogo num iframe)
-- **Language**: TypeScript (wrapper React e `server.ts`); JavaScript (jogo em `public/js/`, `engine.code_root: public`)
-- **Version Control**: Git with trunk-based development
-- **Build System**: Vite — `bun run build` (scripts do projeto; sem build single-file)
-- **Asset Pipeline**: arquivos estáticos em `public/`, como está
-
-> **Note**: Engine-specialist agents exist for Godot, Unity, and Unreal with
-> dedicated sub-specialists. Use the set matching your engine.
-
-## Project Structure
-
-@.claude/docs/directory-structure.md
-
-## Engine Version Reference
-
-<!-- ENGINE-REFERENCE-IMPORT: the line under this comment is engine-specific,
-     and there is none until an engine is set. /setup-engine, the grow's record
-     step and /project-settings (engine.name) write
-     @docs/engine-reference/<engine>/VERSION.md here for the chosen engine. Skills
-     that need the pinned version read that file on demand either way. -->
-@docs/engine-reference/web/VERSION.md
-
-
-## Technical Preferences
-
-`project.yaml` at the repo root is the primary config store — engine, specialists,
-naming, platform, performance, modes. Skills resolve it via `resolve_config`
-(see `.claude/docs/config-resolution.md`).
-
-`.claude/docs/technical-preferences.md` is the **legacy fallback**, read on demand
-when a key is absent from `project.yaml`. It is not imported here: before
-`/setup-engine` runs it is almost entirely `[TO BE CONFIGURED]` placeholders, and
-after it runs `project.yaml` holds the real values.
-
-## Coordination Rules
-
-@.claude/docs/coordination-rules.md
-
-## Collaboration Protocol
-
-**User-driven collaboration, not autonomous execution.**
-Every task follows: **Question -> Options -> Decision -> Draft -> Approval**
-
-- Agents MUST ask "May I write this to [filepath]?" before using Write/Edit tools
-  (exempt: `active.md` appends, agent memory, a subagent's new file at the path
-  its orchestrating skill named; see `.claude/rules/agent-memory.md`)
-- Agents MUST show drafts or summaries before requesting approval
-- Multi-file changes require explicit approval for the full changeset
-- No commits without user instruction
-- A skipped or dismissed question is not an answer: act on nothing, re-ask in
-  plain text and wait
-- Started outside this file's folder? Warn first: hooks, deny rules and the
-  ask-first mode load only when Claude Code starts here
-
-See `docs/COLLABORATIVE-DESIGN-PRINCIPLE.md` for full protocol and examples.
-
-> **First session?** Say "make me a game" (`/prototype`), or run `/start` to begin
-> the guided onboarding flow.
-
-## Coding Standards
-
-@.claude/docs/coding-standards.md
-
-## Context Management
-
-Read `.claude/docs/context-management.md` on demand — it is a reference, not
-session context. Two of its conventions are load-bearing and cited by name
-elsewhere in the repo, so they are restated here rather than lost:
-
-- **`production/session-state/active.md` is the session checkpoint.** The file is
-  the memory, not the conversation. Read it first after any compaction, crash, or
-  `/clear`.
-- **Helpers in `.claude/scripts/` emit observations, never verdicts.** A script
-  that scores or judges will eventually contradict a mode or override it cannot
-  see. (Cited by `artifact-check.sh` and `adr-dep-graph.sh`.)
+Regras completas do estúdio (agentes, coordenação, padrões de código e de teste): `docs/regras-do-estudio.md`.

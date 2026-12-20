@@ -128,8 +128,107 @@
   let busErrors = 0;
   let busProcessed = 0;
 
+  // ---------------------------------------------------------------------------
+  // CATÁLOGO DE EVENTOS (UVP_EVENT_TYPES, Pacote D)
+  // ---------------------------------------------------------------------------
+  // Todo tipo que passa pelo barramento: quem emite, o que vem no payload e quem ouve.
+  // Ouvinte vazio = evento informativo (fica no histórico do barramento e no diagnóstico).
+  // Emitir ou ouvir tipo fora daqui gera aviso em UVP.diag (uma vez por tipo).
+  // test-pacote-d confere que os ouvintes daqui são os registrados de verdade.
+  const ev = (producer, payload, listeners, label) => Object.freeze({ producer, payload: Object.freeze(payload), listeners: Object.freeze(listeners), label });
+  const UVP_EVENT_TYPES = Object.freeze({
+    CAMPAIGN_STARTED: ev('UVP_NARRATOR', ['captain', 'age', 'classId', 'subclass', 'affinity', 'pendingFruit', 'location'], [], 'Capitão criado; a campanha começou.'),
+    SAVE_RESTORED: ev('UVP_PERSISTENCE', ['source', 'day', 'sceneNumber'], [], 'Save carregado (IndexedDB, recuperação automática).'),
+    SAVE_IMPORTED: ev('UVP_PERSISTENCE', ['source', 'day', 'sceneNumber'], [], 'Save importado de arquivo JSON.'),
+    SCENE_ADVANCED: ev('UVP_NARRATOR', ['sceneNumber', 'day', 'label'], ['UVP_WORLD_STEP_V3', 'UVP_VECTOR_MEMORY'], 'Uma cena terminou.'),
+    WORLD_DAY_STARTED: ev('UVP_WORLD_SIM', ['day', 'source'], ['UVP_WORLD_STEP_V3'], 'Começou um dia do mundo (um por dia, dentro de advanceDays).'),
+    WORLD_PULSE_COMPLETED: ev('UVP_WORLD_SIM', ['day', 'source'], [], 'O pulso do dia terminou (facções, rivais, assentos).'),
+    WORLD_DAYS_ADVANCED: ev('UVP_WORLD_SIM', ['days', 'day', 'eventsCount', 'reason'], ['UVP_INJURIES', 'UVP_POWER_ENGINE', 'UVP_WORLD_SYNC', 'UVP_VECTOR_MEMORY'], 'Lote de dias passou (advanceDays).'),
+    WORLD_EVENT_FIRED: ev('UVP_WORLD_SIM', ['evtId', 'day', 'locRef', 'offScreen'], ['UVP_VECTOR_MEMORY'], 'Evento do banco de lore aconteceu.'),
+    WORLD_EVENT_PROPAGATED: ev('UVP_WORLD_STEP_V3', ['day', 'kind', 'island', 'title', 'event'], ['UVP_WORLD_STEP_V3', 'UVP_WORLD_SYNC'], 'Evento do mundo vivo espalhou consequências.'),
+    LIVING_EVENT_FIRED: ev('UVP_WORLD_SIM', ['kind', 'title', 'result'], [], 'Evento do mundo vivo (pulso).'),
+    TITLE_SEAT_CHANGED: ev('UVP_WORLD_SIM', ['kind', 'name'], [], 'Assento de título mudou de dono.'),
+    CREW_CLASH_RESOLVED: ev('UVP_WORLD_SIM', ['winner', 'loser'], [], 'Duas tripulações rivais se enfrentaram.'),
+    WEATHER_STEP_DONE: ev('UVP_SYSTEMIC_ENGINES', ['weather', 'hull'], [], 'Clima do dia aplicado ao navio.'),
+    ISLAND_CHANGED: ev('UVP_NARRATOR', ['code', 'locId', 'name', 'sea'], ['UVP_VECTOR_MEMORY'], 'O navio chegou a outra ilha do atlas.'),
+    ISLAND_DESTROYED: ev('UVP_CAUSALITY_ENGINE', ['locId', 'day'], ['UVP_WORLD_SYNC', 'UVP_LOCATION_PRESENCE_ENGINE', 'UVP_PROCEDURAL_ENGINE', 'UVP_VECTOR_MEMORY'], 'Ilha destruída (destino interditado).'),
+    VOYAGE_DEPARTED: ev('UVP_VOYAGE_ENGINE', ['fromLocId', 'toLocId', 'fromCode', 'toCode', 'days'], ['UVP_VECTOR_MEMORY'], 'O navio zarpou.'),
+    VOYAGE_DAY_PASSED: ev('UVP_VOYAGE_ENGINE', ['fromLocId', 'toLocId', 'toCode', 'arrived', 'diverted', 'incident'], [], 'Um dia de mar passou na viagem.'),
+    VOYAGE_ARRIVED: ev('UVP_VOYAGE_ENGINE', ['fromLocId', 'toLocId', 'toCode', 'arrived', 'diverted', 'incident'], ['UVP_VECTOR_MEMORY'], 'O navio chegou ao destino.'),
+    NPC_DIED: ev('UVP_CAUSALITY_ENGINE', ['npcId', 'killerId', 'locId', 'day'], ['UVP_WORLD_SYNC', 'UVP_LOCATION_PRESENCE_ENGINE', 'UVP_PROCEDURAL_ENGINE', 'UVP_VECTOR_MEMORY'], 'Morte de NPC (irreversível). ACTOR_DIED é apelido.'),
+    NPC_MET: ev('UVP_NPC_ENGINE', ['npcId', 'islandCode', 'isNew'], [], 'O capitão conheceu um NPC.'),
+    NPC_RELATION_CHANGED: ev('UVP_NPC_ENGINE', ['npcId', 'from', 'to', 'score'], [], 'Relação com um NPC mudou de faixa.'),
+    NPC_BECAME_COMBATANT: ev('UVP_NPC_ENGINE', ['npcId', 'classId', 'rank'], [], 'NPC civil virou combatente.'),
+    RARE_APPEARANCE: ev('UVP_NPC_ENGINE', ['eventId', 'arc', 'day', 'region', 'figures'], [], 'Figura das obras apareceu fora da região (evento raro).'),
+    STRAW_HAT_RELATION_CHANGED: ev('UVP_NPC_ENGINE', ['from', 'to', 'motive'], [], 'Relação com o Bando do Chapéu de Palha mudou.'),
+    PRESENCE_REGISTERED: ev('UVP_LOCATION_PRESENCE_ENGINE', ['actorId', 'name', 'locationKey'], [], 'Personagem registrado no local.'),
+    PRESENCE_REMOVED: ev('UVP_LOCATION_PRESENCE_ENGINE', ['actorId', 'locationKey', 'removed'], [], 'Personagem saiu do local.'),
+    PROCEDURAL_ENTITY_CREATED: ev('UVP_PROCEDURAL_ENGINE', ['id', 'kind', 'name', 'title', 'islandCode', 'mode', 'civil', 'fromBank'], ['UVP_VECTOR_MEMORY'], 'Motor procedural criou NPC, item ou encontro.'),
+    CREW_RECRUITED: ev('UVP_CREW_ENGINE', ['id', 'name', 'role', 'classId', 'subclass', 'cost'], ['UVP_VECTOR_MEMORY'], 'Alguém entrou para o bando.'),
+    CREW_CLASS_CHANGED: ev('UVP_CREW_ENGINE', ['id', 'from', 'to'], [], 'Tripulante trocou de Classe/Subclasse.'),
+    CREW_ACTIVITY_DONE: ev('UVP_SYSTEMIC_ENGINES', ['memberId', 'activityId'], [], 'Tripulante fez uma atividade de bordo.'),
+    COMBAT_TURN_RESOLVED: ev('UVP_COMBAT_RESOLVER', ['turn', 'attackerId', 'defenderId', 'physicalDamageApplied', 'defenderHpAfter', 'defenderDefeated', 'sourceCancelled'], [], 'Um turno de combate foi resolvido.'),
+    PLAYER_RESTED: ev('UVP_COMBAT_RESOLVER', ['fatigue', 'stamina'], ['UVP_POWER_ENGINE'], 'O capitão descansou.'),
+    NAVAL_ATTACK_RESOLVED: ev('UVP_CAUSALITY_ENGINE', ['orgId', 'day', 'physicalDamage'], [], 'Ataque naval contra uma organização.'),
+    NAVAL_ACTION_EXECUTED: ev('UVP_SYSTEMIC_ENGINES', ['kind', 'hull'], [], 'Ação naval (reparo, manobra) feita.'),
+    POWER_SHEET_CREATED: ev('UVP_POWER_ENGINE', ['affinityId', 'fruitType'], [], 'Ficha de poder do capitão criada.'),
+    POWER_TRAINED: ev('UVP_POWER_ENGINE', ['systemId', 'stage'], [], 'Treino de um sistema de poder.'),
+    POWER_STAGE_UP: ev('UVP_POWER_ENGINE', ['systemId', 'stage', 'label'], [], 'Subiu de estágio num sistema de poder.'),
+    POWER_TECHNIQUE_USED: ev('UVP_POWER_ENGINE', ['systemId', 'techniqueId', 'stage', 'cost'], [], 'Técnica usada (custo de energia).'),
+    FRUIT_EATEN: ev('UVP_POWER_ENGINE', ['fruit', 'type', 'reason'], [], 'O capitão comeu uma Akuma no Mi.'),
+    GEAR_ACQUIRED: ev('UVP_EQUIPMENT_ENGINE', ['instId', 'rank', 'source'], [], 'Peça de equipamento ganha.'),
+    GEAR_BOUGHT: ev('UVP_EQUIPMENT_ENGINE', ['itemId', 'locId', 'price'], [], 'Peça comprada na loja do porto.'),
+    GEAR_SOLD: ev('UVP_EQUIPMENT_ENGINE', ['instId', 'value'], [], 'Peça vendida.'),
+    GEAR_EQUIPPED: ev('UVP_EQUIPMENT_ENGINE', ['instId', 'slot', 'previous'], [], 'Peça equipada.'),
+    GEAR_UNEQUIPPED: ev('UVP_EQUIPMENT_ENGINE', ['instId'], [], 'Peça tirada.'),
+    GEAR_REPAIRED: ev('UVP_EQUIPMENT_ENGINE', ['instId', 'cost'], [], 'Peça reparada.'),
+    GEAR_FORGED: ev('UVP_EQUIPMENT_ENGINE', ['instId', 'to', 'rank', 'cost', 'locId'], [], 'Peça forjada no grau seguinte.'),
+    GEAR_CONSUMED: ev('UVP_EQUIPMENT_ENGINE', ['instId', 'restores', 'restored'], [], 'Consumível usado.'),
+    CRAFT_RECIPE_DONE: ev('UVP_CRAFT_ENGINE', ['itemId'], ['UVP_VECTOR_MEMORY'], 'Receita da forja concluída.'),
+    CRAFT_REPAIRED: ev('UVP_CRAFT_ENGINE', ['part', 'cost', 'value'], [], 'Parte do navio reparada.'),
+    MATERIAL_COLLECTED: ev('UVP_CRAFT_ENGINE', ['matId'], [], 'Material de forja coletado.'),
+    GAUNTLET_EVOLVED: ev('UVP_CRAFT_ENGINE', ['stage', 'uniqueCount'], [], 'A manopla 1/1 evoluiu.'),
+    ECON_INSURANCE_BOUGHT: ev('UVP_ECON_ENGINE', ['policyId', 'locId', 'premium'], [], 'Seguro marítimo ORG-001 contratado.'),
+    ECON_INSPECTION_RUN: ev('UVP_ECON_ENGINE', ['day', 'locId', 'manifestDeclared', 'riskPct', 'caught', 'fine'], [], 'Inspeção naval no porto.'),
+    ITEM_AUTHENTICATED: ev('UVP_ECON_ENGINE', ['day', 'itemId', 'isFake', 'detected', 'msg'], [], 'Item conferido contra falsificação.'),
+    PORT_TRADE_EXECUTED: ev('UVP_SYSTEMIC_ENGINES', ['kind', 'priceIndex'], ['UVP_VECTOR_MEMORY'], 'Compra de água ou víveres no porto.'),
+    PORT_RESUPPLY_DONE: ev('UVP_ECON_ENGINE', ['cost'], [], 'Reabastecimento pago no porto.'),
+    BLACK_MARKET_PURCHASE: ev('UVP_ECON_ENGINE', ['lotId', 'item', 'price'], [], 'Compra no mercado negro.'),
+    CLANDESTINE_LOAN_TAKEN: ev('UVP_ECON_ENGINE', ['amount'], [], 'Empréstimo clandestino feito.'),
+    MARINE_HEAT_CHANGED: ev('UVP_SYSTEMIC_ENGINES', ['level', 'method'], [], 'Atenção da Marinha mudou.'),
+    FACTION_TRUCE_NEGOTIATED: ev('UVP_SYSTEMIC_ENGINES', ['faction', 'activeTreaties'], [], 'Trégua com facção negociada.'),
+    SOCIAL_EVENT_LOGGED: ev('UVP_SOCIAL_MEMORY', ['id', 'kind', 'witnessed'], [], 'Favor, dívida, traição ou promessa registrado.'),
+    RUMOR_PROPAGATED: ev('UVP_SOCIAL_MEMORY', ['id', 'sea', 'globalRep'], [], 'Boato se espalhou pelo mar.'),
+    PRISONER_ACTION_DONE: ev('UVP_SOCIAL_MEMORY', ['prId', 'name'], [], 'Ação com prisioneiro.'),
+    CLUE_COLLECTED: ev('UVP_MYSTERY_ENGINE', ['mysId'], [], 'Indício de mistério coletado.'),
+    MYSTERY_CROSSED: ev('UVP_MYSTERY_ENGINE', ['mysId'], [], 'Dois mistérios se cruzaram.'),
+    SECRET_CLUE_FOUND: ev('UVP_CAUSALITY_ENGINE', ['mysId', 'day'], ['UVP_VECTOR_MEMORY'], 'Pista de segredo encontrada.'),
+    ARC1_STARTED: ev('UVP_ARC1', ['rivalCrewId', 'villainyId'], [], 'Arco 1 começou.'),
+    ARC1_MILESTONE: ev('UVP_ARC1', ['id'], [], 'Marco do arco 1 cumprido.'),
+    ARC1_ANTAGONIST: ev('UVP_ARC1', ['npcId', 'villainyId'], [], 'Antagonista do arco 1 apresentado.'),
+    ARC1_COMPLETED: ev('UVP_ARC1', ['day'], [], 'Arco 1 terminou (o bando zarpou).'),
+    RIVAL_RELATION_CHANGED: ev('UVP_ARC1', ['crewId', 'act', 'from', 'to', 'score'], [], 'Relação com a tripulação rival mudou.')
+  });
+  /** Nomes antigos que ainda chegam ao barramento: viram o tipo do catálogo. */
+  const UVP_EVENT_ALIASES = Object.freeze({ ACTOR_DIED: 'NPC_DIED' });
+  const warnedUnknownTypes = new Set();
+
+  /** Tipo canônico (resolve apelido); avisa uma vez em UVP.diag se o tipo não está no catálogo. */
+  function canonicalEventType(eventType, where) {
+    const raw = String(eventType || 'generic');
+    const type = UVP_EVENT_ALIASES[raw] || raw;
+    if (type !== '*' && !UVP_EVENT_TYPES[type] && !warnedUnknownTypes.has(type)) {
+      warnedUnknownTypes.add(type);
+      const msg = 'Tipo de evento fora do catálogo (' + where + '): ' + type;
+      if (window.UVP && window.UVP.diag) window.UVP.diag.log('bus:tipo-desconhecido', new Error(msg));
+      recordDiagError('BUS_UNKNOWN_TYPE', msg, { type, where });
+    }
+    return type;
+  }
+
   function on(eventType, handler, opts) {
     if (!eventType || typeof handler !== 'function') return () => {};
+    eventType = canonicalEventType(eventType, 'on');
     const options = opts || {};
     const list = listeners.get(eventType) || [];
     const entry = {
@@ -145,12 +244,14 @@
   }
 
   function off(eventType, handler) {
+    eventType = UVP_EVENT_ALIASES[eventType] || eventType;
     const list = listeners.get(eventType);
     if (!list) return;
     listeners.set(eventType, list.filter(e => e.handler !== handler));
   }
 
   function emit(eventType, payload, opts) {
+    eventType = canonicalEventType(eventType, 'emit');
     const ti = ensureInfraState();
     const options = opts || {};
     const evtId = options.id || ('EVT-BUS-' + (ti ? ++ti.seqEvt : (busProcessed + 1)));
@@ -246,17 +347,23 @@
       processed: busProcessed,
       deduped: busDeduped,
       errors: busErrors,
+      unknownTypes: Array.from(warnedUnknownTypes),
       depth: busDepth,
       recentLogSize: ti ? ti.eventLog.length : 0
     };
   }
 
+  window.UVP_EVENT_TYPES = UVP_EVENT_TYPES;
   window.UVP_EVENT_BUS = Object.freeze({
     version: '5.1.0',
     on,
     subscribe: on,
     off,
     emit,
+    types: UVP_EVENT_TYPES,
+    aliases: UVP_EVENT_ALIASES,
+    /** Ouvintes registrados agora, por tipo (nomes dos motores), para conferir com o catálogo. */
+    listenerEngines: (type) => (listeners.get(UVP_EVENT_ALIASES[type] || type) || []).map(e => e.engine),
     getHistory: () => { const ti = ensureInfraState(); return ti ? ti.eventLog.slice() : []; },
     getStats: getBusStats
   });
@@ -1970,11 +2077,11 @@
       const p = (ev && ev.payload) || {};
       if (p.npcId || p.actorId || p.id) pruneInvalidPresences();
     };
-    window.UVP_EVENT_BUS.on('NPC_DIED', onPresenceActorDied);
-    window.UVP_EVENT_BUS.on('ACTOR_DIED', onPresenceActorDied);
+    // ACTOR_DIED é apelido de NPC_DIED no barramento (UVP_EVENT_ALIASES): um ouvinte basta.
+    window.UVP_EVENT_BUS.on('NPC_DIED', onPresenceActorDied, { engine: 'UVP_LOCATION_PRESENCE_ENGINE' });
     window.UVP_EVENT_BUS.on('ISLAND_DESTROYED', () => {
       pruneInvalidPresences();
-    });
+    }, { engine: 'UVP_LOCATION_PRESENCE_ENGINE' });
   }
 
   window.UVP_LOCATION_PRESENCE_ENGINE = Object.freeze({
@@ -3176,8 +3283,7 @@
         state.recruitCandidates = state.recruitCandidates.filter(c => String(c.id || '').toUpperCase() !== deadId);
       }
     };
-    window.UVP_EVENT_BUS.on('NPC_DIED', onProcActorDied);
-    window.UVP_EVENT_BUS.on('ACTOR_DIED', onProcActorDied);
+    window.UVP_EVENT_BUS.on('NPC_DIED', onProcActorDied, { engine: 'UVP_PROCEDURAL_ENGINE' });
     window.UVP_EVENT_BUS.on('ISLAND_DESTROYED', (ev) => {
       const locKey = String(ev && ev.payload && (ev.payload.locId || ev.payload.islandCode) || '').toUpperCase();
       if (!locKey) return;
@@ -3185,7 +3291,7 @@
       if (pw) {
         pw.encounters = pw.encounters.filter(e => String(e.islandCode || '').toUpperCase() !== locKey);
       }
-    });
+    }, { engine: 'UVP_PROCEDURAL_ENGINE' });
   }
 
   window.UVP_PROCEDURAL_ENGINE = Object.freeze({
@@ -4000,10 +4106,12 @@
 
   // Sincronização incremental em tempo real via UVP_EVENT_BUS
   if (window.UVP_EVENT_BUS && typeof window.UVP_EVENT_BUS.on === 'function') {
+    // Só tipos do catálogo (UVP_EVENT_TYPES). Antes a lista tinha 5 nomes que ninguém emitia.
     const syncEvents = [
-      'SCENE_ADVANCED', 'ISLAND_CHANGED', 'CREW_RECRUITED', 'NPC_DIED', 'ACTOR_DIED',
-      'ISLAND_DESTROYED', 'PROCEDURAL_ENTITY_CREATED', 'SECRET_DISCOVERED',
-      'VOYAGE_STARTED', 'VOYAGE_ARRIVED', 'DAY_ADVANCED', 'ITEM_CRAFTED', 'ECONOMY_UPDATED'
+      'SCENE_ADVANCED', 'ISLAND_CHANGED', 'CREW_RECRUITED', 'NPC_DIED',
+      'ISLAND_DESTROYED', 'PROCEDURAL_ENTITY_CREATED', 'SECRET_CLUE_FOUND',
+      'VOYAGE_DEPARTED', 'VOYAGE_ARRIVED', 'WORLD_DAYS_ADVANCED', 'CRAFT_RECIPE_DONE', 'PORT_TRADE_EXECUTED',
+      'WORLD_EVENT_FIRED'
     ];
     syncEvents.forEach(evName => {
       window.UVP_EVENT_BUS.on(evName, (ev) => {
@@ -4034,8 +4142,23 @@
             title: 'Morte irreversível de ' + p.npcId,
             text: p.npcId + ' morreu em ' + (p.locId || 'mar') + ' morto falecido óbito irreversível'
           });
+        } else if (evName === 'WORLD_EVENT_FIRED' && p.evtId) {
+          // Evento do mundo vira lembrança pública (a memória vetorial alimenta a narração).
+          const db = window.UVP_EXPANSAO_COLOSSAL && window.UVP_EXPANSAO_COLOSSAL.db;
+          const evt = db && Array.isArray(db.events) ? db.events.find(e => e && e.id === p.evtId) : null;
+          upsertVectorDocument({
+            id: 'worldevt:' + p.evtId + ':' + (p.day || 0),
+            domain: 'world',
+            kind: 'Evento do mundo',
+            layer: 'media',
+            visibility: 'public',
+            locationId: p.locRef || '',
+            importance: p.offScreen ? 3 : 4,
+            title: evt && evt.title ? evt.title : p.evtId,
+            text: [evt && evt.title, evt && evt.consequences, p.locRef, p.offScreen ? 'longe do capitão' : 'perto do capitão'].filter(Boolean).join(' ')
+          });
         }
-      });
+      }, { engine: 'UVP_VECTOR_MEMORY' });
     });
   }
 
