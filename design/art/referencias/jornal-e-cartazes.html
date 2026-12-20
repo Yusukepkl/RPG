@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Referência: jornal e cartazes de procurado</title>
+<!-- Arte de referência de docs/lore/jornal-e-cartazes.md. Não é carregada pelo jogo. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --uvp-sea:#0B1A2A;--uvp-deck:#15283D;--uvp-brass:#D4A24C;--uvp-brass-bright:#F0C674;
+  --uvp-parchment:#EADBB8;--uvp-muted:#9FB3C8;--uvp-blood:#C2453A;--uvp-ink:#2A1D0E;
+  --uvp-rank-c-bg:#23628A;--uvp-rank-c-fg:#E8F2FA;--uvp-rank-b-bg:#5E3F99;--uvp-rank-b-fg:#F1ECFA;
+  --uvp-rank-a-bg:#A8572A;--uvp-rank-a-fg:#FBEEE6;--uvp-rank-ss-bg:#8F2A22;--uvp-rank-ss-fg:#FDE9E4;
+  --uvp-rank-sss-bg:#05070B;--uvp-rank-sss-fg:#F0C674;
+  --f-title:'Cinzel',Georgia,serif;--f-text:'Source Serif 4',Georgia,serif;--f-ui:'Inter',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+body{background:var(--uvp-sea);color:var(--uvp-parchment);font-family:var(--f-ui);padding:32px 24px 48px}
+.wrap{max-width:1280px;margin:0 auto}
+.label{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--uvp-muted);margin:0 0 10px}
+h1.page{font-family:var(--f-title);font-weight:700;font-size:28px;color:var(--uvp-brass);margin-bottom:4px}
+.intro{color:var(--uvp-muted);font-size:14px;margin-bottom:28px;max-width:72ch;line-height:1.5}
+.grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:32px;align-items:start}
+@media (max-width:900px){.grid{grid-template-columns:1fr}}
+
+/* ---------- papel ---------- */
+.paper{background:var(--uvp-parchment);color:var(--uvp-ink);position:relative;
+  background-image:radial-gradient(rgba(42,29,14,.06) 1px,transparent 1.2px),radial-gradient(ellipse at 20% 0%,rgba(255,255,255,.25),transparent 60%),radial-gradient(ellipse at 100% 100%,rgba(120,80,30,.18),transparent 55%);
+  background-size:5px 5px,100% 100%,100% 100%;box-shadow:0 10px 28px rgba(0,0,0,.45);border-radius:2px}
+
+/* ---------- jornal ---------- */
+.news{padding:22px 26px 18px}
+.mast{text-align:center;border-bottom:3px double var(--uvp-ink);padding-bottom:8px}
+.mast .name{font-family:var(--f-title);font-weight:800;font-size:clamp(26px,4.2vw,44px);letter-spacing:.04em;line-height:1}
+.mast .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:12px;letter-spacing:.08em;text-transform:uppercase;border-top:1px solid var(--uvp-ink);margin-top:8px;padding-top:6px;font-variant-numeric:tabular-nums}
+.kicker{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;border:1px solid var(--uvp-ink);padding:2px 6px;margin-bottom:6px}
+.lead{display:grid;grid-template-columns:minmax(0,1fr) 180px;gap:18px;padding:14px 0;border-bottom:1px solid var(--uvp-ink)}
+@media (max-width:560px){.lead{grid-template-columns:1fr}.lead .poster{max-width:200px;margin:0 auto}}
+.lead h2{font-family:var(--f-title);font-weight:800;font-size:clamp(22px,3vw,32px);line-height:1.1;margin-bottom:8px}
+.lead .sub{font-family:var(--f-text);font-style:italic;font-size:17px;line-height:1.4;margin-bottom:10px}
+.lead p,.col p{font-family:var(--f-text);font-size:16px;line-height:1.55}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:0 22px;padding:12px 0;border-bottom:1px solid var(--uvp-ink)}
+@media (max-width:560px){.cols{grid-template-columns:1fr}}
+.col{padding:6px 0}
+.cols .col:first-child{border-right:1px solid rgba(42,29,14,.35);padding-right:22px}
+@media (max-width:560px){.cols .col:first-child{border-right:0;padding-right:0;border-bottom:1px solid rgba(42,29,14,.35);padding-bottom:12px;margin-bottom:6px}}
+.col h3{font-family:var(--f-title);font-weight:700;font-size:19px;line-height:1.2;margin-bottom:6px}
+.gov{border:2px solid var(--uvp-ink);padding:10px 12px;margin-top:10px;background:rgba(42,29,14,.05)}
+.gov .src{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;margin-bottom:4px}
+.gov h4{font-family:var(--f-title);font-size:16px;font-weight:700;line-height:1.25}
+.notes{padding:10px 0;border-bottom:1px solid var(--uvp-ink)}
+.notes h5{font-family:var(--f-title);font-size:14px;font-weight:700;letter-spacing:.08em;margin-bottom:6px}
+.notes li{font-family:var(--f-text);font-size:15px;line-height:1.5;list-style:none;padding-left:14px;position:relative}
+.notes li::before{content:"·";position:absolute;left:2px;font-weight:700}
+.prices{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 14px;font-size:12px;padding-top:8px;font-variant-numeric:tabular-nums;letter-spacing:.04em}
+
+/* ---------- cartaz ---------- */
+.posters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+@media (max-width:420px){.posters{grid-template-columns:1fr;justify-items:center}}
+.poster{aspect-ratio:5/7;width:100%;max-width:300px;min-width:180px;padding:7%;display:flex;flex-direction:column;align-items:center;text-align:center;outline:2px solid var(--uvp-ink);outline-offset:-6px;container-type:inline-size;overflow:hidden}
+.poster .t{font-family:var(--f-title);font-weight:800;font-size:11.6cqw;letter-spacing:.06em;line-height:1;white-space:nowrap}
+.poster .rule{width:100%;height:5px;border-top:1px solid var(--uvp-ink);border-bottom:1px solid var(--uvp-ink);margin:2.5cqw 0 3cqw;position:relative}
+.poster .rule::after{content:"✦";position:absolute;left:50%;top:50%;transform:translate(-50%,-55%);background:var(--uvp-parchment);padding:0 4px;font-size:4cqw}
+.poster .photo{width:100%;aspect-ratio:4/3;border:2px solid var(--uvp-ink);background:#cdb88f;position:relative;overflow:hidden}
+.poster .photo svg{width:100%;height:100%;display:block;filter:sepia(.6)}
+.poster .cond{font-family:var(--f-title);font-weight:700;font-size:6.2cqw;letter-spacing:.12em;margin-top:3cqw}
+.poster .cond.alive{color:var(--uvp-blood)}
+.poster .n{font-family:var(--f-title);font-weight:800;font-size:8.4cqw;line-height:1.05;white-space:nowrap;margin-top:1cqw}
+.poster .nick{font-family:var(--f-text);font-style:italic;font-size:5.6cqw;opacity:.82}
+.poster .old{font-family:var(--f-title);font-size:5cqw;text-decoration:line-through;opacity:.6;margin-top:1.5cqw;font-variant-numeric:tabular-nums}
+.poster .v{font-family:var(--f-title);font-weight:800;font-size:10.5cqw;line-height:1;margin-top:1.5cqw;font-variant-numeric:tabular-nums;white-space:nowrap}
+.poster .ext{font-size:4.2cqw;opacity:.72;margin-top:.8cqw}
+.poster .foot{margin-top:auto;width:100%;display:flex;align-items:center;gap:2.5cqw;font-size:3.9cqw;text-align:left;border-top:1px solid rgba(42,29,14,.45);padding-top:2cqw;line-height:1.3}
+.poster .foot .info{flex:1;min-width:0}
+.poster .foot .seal{width:13cqw;height:13cqw;flex:none;transform:rotate(-8deg)}
+.rank{display:inline-grid;place-items:center;min-width:8.5cqw;height:8.5cqw;padding:0 1.4cqw;font-family:var(--f-ui);font-weight:600;font-size:4.4cqw;border-radius:2px;flex:none}
+.rank.c{background:var(--uvp-rank-c-bg);color:var(--uvp-rank-c-fg)}
+.rank.b{background:var(--uvp-rank-b-bg);color:var(--uvp-rank-b-fg)}
+.rank.d{background:#2F6B4A;color:#E9F5EE}
+.rank.ss{background:var(--uvp-rank-ss-bg);color:var(--uvp-rank-ss-fg);box-shadow:0 0 0 1.5px var(--uvp-brass)}
+.rank.sss{background:var(--uvp-rank-sss-bg);color:var(--uvp-rank-sss-fg);box-shadow:0 0 0 1.5px var(--uvp-brass),0 0 0 3px var(--uvp-rank-sss-bg),0 0 0 4.5px var(--uvp-brass)}
+.poster.brass{box-shadow:0 0 0 3px var(--uvp-brass),0 10px 28px rgba(0,0,0,.45)}
+.poster.brass2{box-shadow:0 0 0 2px var(--uvp-brass),0 0 0 5px var(--uvp-sea),0 0 0 7px var(--uvp-brass),0 10px 28px rgba(0,0,0,.45)}
+.sash{position:absolute;top:6cqw;right:-14cqw;transform:rotate(38deg);z-index:1;background:var(--uvp-ink);color:var(--uvp-parchment);font-family:var(--f-title);font-weight:700;font-size:4.6cqw;letter-spacing:.12em;padding:1.2cqw 18cqw}
+.stamp{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-14deg);border:3px solid var(--uvp-blood);color:var(--uvp-blood);font-family:var(--f-title);font-weight:800;font-size:9cqw;letter-spacing:.1em;padding:1cqw 3cqw;background:rgba(234,219,184,.35);mix-blend-mode:multiply}
+.poster.ns{filter:brightness(.88) sepia(.25)}
+.caption{font-size:12px;color:var(--uvp-muted);margin-top:8px;line-height:1.4;max-width:300px}
+.cell{display:flex;flex-direction:column;align-items:center}
+.legend{margin-top:28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.legend div{background:var(--uvp-deck);border:1px solid #2A3F57;border-radius:12px;padding:12px 14px;font-size:13px;line-height:1.45;color:#C3CFDC}
+.legend b{color:var(--uvp-brass);font-family:var(--f-title);font-weight:700;display:block;margin-bottom:4px}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <!-- Selo do Governo Mundial do jogo: escudo com rosa dos ventos partida em quatro (desenho próprio) -->
+    <symbol id="selo-governo" viewBox="0 0 64 64">
+      <circle cx="32" cy="32" r="29" fill="none" stroke="#C2453A" stroke-width="2.5" stroke-dasharray="2 2.5"/>
+      <path d="M32 9 L50 16 V32 C50 44 42 52 32 56 C22 52 14 44 14 32 V16 Z" fill="none" stroke="#C2453A" stroke-width="2.5"/>
+      <path d="M32 18 L35 32 L32 46 L29 32 Z" fill="#C2453A"/>
+      <path d="M20 32 L32 29 L44 32 L32 35 Z" fill="#C2453A" opacity=".7"/>
+      <line x1="32" y1="14" x2="32" y2="52" stroke="#EADBB8" stroke-width="1.2"/>
+      <line x1="17" y1="32" x2="47" y2="32" stroke="#EADBB8" stroke-width="1.2"/>
+    </symbol>
+    <!-- Silhueta provisória (sem retrato ainda): meio-corpo com chapéu e ponto de interrogação -->
+    <symbol id="silhueta" viewBox="0 0 160 120">
+      <rect width="160" height="120" fill="#d8c49a"/>
+      <path d="M0 95 Q40 88 80 92 T160 90 V120 H0Z" fill="#b9a273"/>
+      <path d="M44 120 C46 92 60 82 80 82 C100 82 114 92 116 120Z" fill="#3a2a16"/>
+      <circle cx="80" cy="58" r="20" fill="#3a2a16"/>
+      <path d="M52 44 Q80 26 108 44 L100 46 Q80 38 60 46Z" fill="#3a2a16"/>
+      <text x="80" y="66" text-anchor="middle" font-family="Cinzel,serif" font-weight="800" font-size="24" fill="#d8c49a">?</text>
+    </symbol>
+    <!-- Retratos de referência, traço simples do jogo (personagens originais) -->
+    <symbol id="ret-capitao" viewBox="0 0 160 120">
+      <rect width="160" height="120" fill="#d6c095"/>
+      <path d="M0 70 H160" stroke="#a88f60" stroke-width="2"/>
+      <path d="M38 120 C40 90 58 80 80 80 C102 80 120 90 122 120Z" fill="#4a3519"/>
+      <path d="M66 80 L80 104 L94 80Z" fill="#d6c095"/>
+      <circle cx="80" cy="56" r="19" fill="#8a6a3d"/>
+      <path d="M48 42 Q80 18 112 42 Q100 40 80 40 Q60 40 48 42Z" fill="#2c1e0c"/>
+      <path d="M60 36 H100 L96 30 Q80 22 64 30Z" fill="#2c1e0c"/>
+      <path d="M70 60 L76 64" stroke="#2c1e0c" stroke-width="2"/>
+      <path d="M86 48 L92 64" stroke="#5e1f18" stroke-width="2.5"/>
+      <path d="M72 66 Q80 70 88 66" stroke="#2c1e0c" stroke-width="2" fill="none"/>
+    </symbol>
+    <symbol id="ret-espadachim" viewBox="0 0 160 120">
+      <rect width="160" height="120" fill="#d3bd90"/>
+      <path d="M118 10 L132 118" stroke="#2c1e0c" stroke-width="4"/>
+      <path d="M40 120 C42 92 60 82 80 82 C100 82 118 92 120 120Z" fill="#33424a"/>
+      <circle cx="80" cy="58" r="18" fill="#8f6f43"/>
+      <path d="M60 52 Q62 30 80 30 Q98 30 100 52 Q96 40 80 40 Q66 40 60 52Z" fill="#1d150a"/>
+      <path d="M62 46 H98" stroke="#5e1f18" stroke-width="4"/>
+      <path d="M72 58 H77 M84 58 H89" stroke="#1d150a" stroke-width="2"/>
+    </symbol>
+    <symbol id="ret-navegadora" viewBox="0 0 160 120">
+      <rect width="160" height="120" fill="#d9c59c"/>
+      <path d="M42 120 C44 94 60 84 80 84 C100 84 116 94 118 120Z" fill="#5a3c22"/>
+      <path d="M56 70 Q54 30 80 30 Q106 30 104 70 Q100 52 80 50 Q60 52 56 70Z" fill="#2a1a0c"/>
+      <circle cx="80" cy="60" r="17" fill="#9a7748"/>
+      <path d="M60 46 Q80 32 100 46" stroke="#2a1a0c" stroke-width="7" fill="none"/>
+      <circle cx="74" cy="60" r="2" fill="#2a1a0c"/><circle cx="86" cy="60" r="2" fill="#2a1a0c"/>
+      <path d="M34 98 L50 88 M34 88 L50 98" stroke="#2c1e0c" stroke-width="2"/>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="wrap">
+  <p class="label">Uma Vida de Pirata · arte de referência</p>
+  <h1 class="page">Jornal e cartazes de procurado</h1>
+  <p class="intro">Referência visual de <code>docs/lore/jornal-e-cartazes.md</code>, na direção Diário de Bordo. Os dois únicos elementos de fundo claro do jogo: papel impresso por gente do mundo. Nomes, ilhas e bandos abaixo são exemplos.</p>
+
+  <div class="grid">
+    <!-- ============ JORNAL ============ -->
+    <section aria-label="Primeira página do jornal">
+      <p class="label">Primeira página · Jornal do Morgans</p>
+      <article class="paper news">
+        <header class="mast">
+          <div class="name">Jornal do Morgans</div>
+          <div class="meta"><span>Edição 47</span><span>Dia 42 · Edição do East Blue</span><span>500 B$</span></div>
+        </header>
+
+        <div class="lead">
+          <div>
+            <span class="kicker">Marinha</span>
+            <h2>Vergonha em Pedra Branca: patrulha derrotada por novatos</h2>
+            <p class="sub">Capitão de patrulha volta ao posto sem a espada; a Marinha promete resposta antes da lua nova.</p>
+            <p>Dezenas de marinheiros, diz o peixeiro, que jura ter visto tudo do telhado. O bando de Rui, chamado nos cais de “Mão de Sal”, desembarcou ao meio-dia e saiu antes da maré virar. Cartazes novos já foram colados no posto.</p>
+          </div>
+          <div class="poster paper" aria-label="Cartaz de Rui Mão de Sal">
+            <div class="t">PROCURADO</div><div class="rule"></div>
+            <div class="photo"><svg><use href="#ret-capitao"/></svg></div>
+            <div class="cond">VIVO OU MORTO</div>
+            <div class="n">RUI</div>
+            <div class="nick">“Mão de Sal”</div>
+            <div class="v">30.000.000 B$</div>
+            <div class="foot"><span class="rank c">C</span><span class="info">East Blue<br>BNT-001 · Dia 42</span><svg class="seal"><use href="#selo-governo"/></svg></div>
+          </div>
+        </div>
+
+        <div class="cols">
+          <div class="col">
+            <span class="kicker">Bandos</span>
+            <h3>Guerra entre a Frota Coral e os Lobos de Quilha fecha rotas do sul</h3>
+            <p>Mercadores esperam no porto até a fumaça baixar. Quem tem carga de sal pede escolta em dobro.</p>
+            <div class="gov">
+              <div class="src">Boletim do Governo Mundial</div>
+              <h4>Patrulha de Pedra Branca recua de forma estratégica; operação segue em andamento</h4>
+            </div>
+          </div>
+          <div class="col">
+            <span class="kicker">Mercado</span>
+            <h3>Preço do sal dispara no East Blue</h3>
+            <p>Quem estocou cedo está rindo. A Folha de Pedra Branca conta três barcos parados por falta de barril.</p>
+            <span class="kicker" style="margin-top:10px">Avistamento</span>
+            <h3>Espadachim lendário avistado no East Blue; ninguém sabe por quê</h3>
+            <p>Ninguém confirma; ninguém desmente.</p>
+          </div>
+        </div>
+
+        <div class="notes">
+          <h5>PELOS CAIS</h5>
+          <ul>
+            <li>Festa da colheita em Vila Funda; a Marinha pede calma.</li>
+            <li>Contrabando de pólvora descoberto no cais de Ponta Seca.</li>
+            <li>Tempestade fecha a rota do norte por três dias.</li>
+          </ul>
+        </div>
+        <div class="prices"><span>Sal · 1.200 B$ o barril ▲</span><span>Madeira · 800 B$ ▼</span><span>Pólvora · 3.400 B$ ▲</span></div>
+      </article>
+    </section>
+
+    <!-- ============ CARTAZES ============ -->
+    <section aria-label="Estados do cartaz">
+      <p class="label">Cartazes · estados e ranks</p>
+      <div class="posters">
+        <div class="cell">
+          <div class="poster paper">
+            <div class="t">PROCURADO</div><div class="rule"></div>
+            <div class="photo"><svg><use href="#ret-espadachim"/></svg><div class="sash">NOVO VALOR</div></div>
+            <div class="cond">VIVO OU MORTO</div>
+            <div class="n">DORA VELASCO</div>
+            <div class="nick">“a Faca do Cais”</div>
+            <div class="old">42.000.000 B$</div>
+            <div class="v">88.000.000 B$</div>
+            <div class="foot"><span class="rank b">B</span><span class="info">Grand Line<br>BNT-014 · Dia 131</span><svg class="seal"><use href="#selo-governo"/></svg></div>
+          </div>
+          <p class="caption">Novo valor: faixa no canto e valor antigo riscado. Rank B, sem moldura.</p>
+        </div>
+
+        <div class="cell">
+          <div class="poster paper brass">
+            <div class="t">PROCURADO</div><div class="rule"></div>
+            <div class="photo"><svg><use href="#ret-navegadora"/></svg></div>
+            <div class="cond alive">SÓ VIVO</div>
+            <div class="n">IARA DO NORTE</div>
+            <div class="nick">“a Bússola Torta”</div>
+            <div class="v">1.900.000.000 B$</div>
+            <div class="ext">um bilhão e novecentos milhões</div>
+            <div class="foot"><span class="rank ss">SS</span><span class="info">Novo Mundo<br>BNT-203 · Dia 640</span><svg class="seal"><use href="#selo-governo"/></svg></div>
+          </div>
+          <p class="caption">Só vivo (condição em sangue). Rank SS: moldura de latão por fora.</p>
+        </div>
+
+        <div class="cell">
+          <div class="poster paper" style="position:relative">
+            <div class="t">PROCURADO</div><div class="rule"></div>
+            <div class="photo" style="position:relative"><svg><use href="#silhueta"/></svg></div>
+            <div class="cond">VIVO OU MORTO</div>
+            <div class="n">TOMÉ DA BRASA</div>
+            <div class="nick">“o Incendiário”</div>
+            <div class="v">6.500.000 B$</div>
+            <div class="foot"><span class="rank d">D</span><span class="info">South Blue<br>BNT-009 · Dia 77</span><svg class="seal"><use href="#selo-governo"/></svg></div>
+            <div class="stamp">CAPTURADO</div>
+          </div>
+          <p class="caption">Capturado: carimbo sobre o retrato. Sem retrato ainda: silhueta da classe.</p>
+        </div>
+
+        <div class="cell">
+          <div class="poster paper brass2 ns" style="position:relative">
+            <div class="t">PROCURADO</div><div class="rule"></div>
+            <div class="photo"><svg><use href="#silhueta"/></svg></div>
+            <div class="cond">VIVO OU MORTO</div>
+            <div class="n">O VELHO DO FAROL</div>
+            <div class="v">4.200.000.000 B$</div>
+            <div class="ext">quatro bilhões e duzentos milhões</div>
+            <div class="foot"><span class="rank sss">SSS</span><span class="info">Novo Mundo<br>BNT-002 · Dia 3</span><svg class="seal"><use href="#selo-governo"/></svg></div>
+          </div>
+          <p class="caption">Rank SSS: moldura dupla. Papel do Novo Mundo, mais escuro. Nome sem alcunha: a linha some.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="legend">
+    <div><b>Papel e tinta</b>Pergaminho #EADBB8 com granulado leve; todo texto em tinta #2A1D0E. Latão só na moldura de rank S, SS e SSS.</div>
+    <div><b>Hierarquia do cartaz</b>Título, retrato, condição, nome, alcunha, valor. O valor é o maior texto depois do título; o nome nunca quebra linha.</div>
+    <div><b>Selo do Governo</b>Desenho próprio do jogo: escudo com rosa dos ventos partida em quatro, carimbado torto em sangue.</div>
+    <div><b>Jornal</b>Cinzel nos títulos, Source Serif 4 no texto, Inter nos dados. Duas colunas no computador, uma no celular. No máximo 6 notícias.</div>
+  </div>
+</div>
+</body>
+</html>
