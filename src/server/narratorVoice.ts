@@ -39,6 +39,7 @@ export const NARRATOR_VOICE_RULES: readonly string[] = Object.freeze([
   'NÚMEROS: só na boca de um personagem que os conhece, e redondos. Vento é "vento firme de través", não nós; comida é "uns nove dias de comida", não porcentagem.',
   'O CAPITÃO É DO JOGADOR: captainLine é a ação recente dita em voz alta, no tom do momento. Não decida, prometa, ameace ou revele nada além dela, e não descreva o que ele sente por dentro.',
   'PODERES: mostre a assinatura no corpo e no ambiente antes do nome da técnica (Haki é pressão no ar; chakra é ar frio na nuca; energia amaldiçoada é cheiro de ferro). Custo vira mão que treme ou braço enfaixado, não número.',
+  'TRIPULAÇÃO: além do capitão, pelo menos um tripulante está sob pressão na cena (ferido, discordando, com medo, com pressa) e age antes de falar. Humor e provocação entre eles cabem no meio da tensão. Não repita o objetivo nem o que a interface já mostra.',
   'MUNDO VIVO: mostre algo acontecendo longe do capitão (patrulha que fecha, boato que corre, preço que sobe). worldHook é uma frase concreta que dá para investigar, sem spoiler e sem "algo terrível se aproxima". Ninguém é salvo de graça: quando dá certo, mostre o preço junto.',
 ]);
 
