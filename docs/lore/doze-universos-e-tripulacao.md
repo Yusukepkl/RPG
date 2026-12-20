@@ -30,6 +30,16 @@ sistema de poder funciona, até onde ele vai e como convive com os outros no
 - **Ninguém tem "universo de origem" na criação.** O jogador escolhe **1 Akuma no Mi
   + 1 afinidade**, ou **só 1 afinidade**. A afinidade é o sistema de poder de uma
   das tradições abaixo. A tradição explica onde ele aprendeu, não de onde ele veio.
+  Na criação ele também escolhe a sua **Classe/Subclasse** (seção 5).
+- **Tudo tem rank** na mesma escala: E, D, C, B, A, S, SS e SSS. Vale para
+  personagens, técnicas, itens e frutas.
+- **O mar dita o perigo.** O mapa é o de One Piece, e cada região tem sua faixa de
+  rank: East Blue é o mais calmo, a Grand Line é perigosa e o Novo Mundo é
+  extremamente perigoso. Regiões, faixas e ilhas estão em
+  [`mapa-e-ilhas.md`](mapa-e-ilhas.md).
+- **Os personagens das obras vivem no mundo**, protagonistas e secundários, cada
+  um ligado a uma região. Catálogo em
+  [`personagens-das-obras.md`](personagens-das-obras.md).
 - **Nenhum poder anula outro por regra geral.** Quem afeta quem depende da
   **natureza da energia** (seção 3). Anulações existem, mas são específicas,
   nomeadas e nunca desfazem dano físico já causado.
@@ -369,9 +379,9 @@ uma segunda função). A subclasse pode ser outra classe: `Cozinheiro/Combatente
 
 | # | Classe | O que faz a bordo | Subclasses sugeridas | Afinidades que combinam |
 |---|---|---|---|---|
-| 1 | **Capitão** | Decide o rumo, negocia, segura o moral | Estrategista, Diplomata, Corpo a Corpo, Carismático (ou qualquer outra classe: Capitão/Espadachim) | Haki (Conquistador), Ki, Reiatsu |
-| 2 | **Combatente** | Linha de frente nas abordagens | Espadachim, Lutador, Brutamontes, Duelista | Reiatsu, Respiração, Ferro Negro, Ki |
-| 3 | **Atirador** | Fogo à distância e artilharia | Franco-atirador, Artilheiro, Arqueiro, Arcano, Sabotador | Mana, Fator Mutante (rajada), Arsenal |
+| 1 | **Capitão** | Decide o rumo, negocia, segura o moral (classe dos capitães NPC; veja a regra 6) | Estrategista, Diplomata, Carismático, Duelista | Haki (Conquistador), Ki, Reiatsu |
+| 2 | **Combatente** | Linha de frente nas abordagens, de perto ou de longe | Espadachim, Atirador, Lutador, Brutamontes, Duelista, Arqueiro, Arcano | Reiatsu, Respiração, Ferro Negro, Ki, Mana, Arsenal |
+| 3 | **Artilheiro** | Canhões do navio, pólvora e batalha naval | Canhoneiro, Mestre de Pólvora, Sabotador, Engenheiro de Armas | Arsenal, Alquimia, Fator Mutante (carga cinética) |
 | 4 | **Navegador** | Rota, mapas, clima e correntes | Meteorologista, Cartógrafo, Astrônomo | Chakra (vento/água), Mana, Haki (Observação) |
 | 5 | **Inventor** | Engenhos, armas e protótipos | Engenheiro, Armeiro, Alquimista, Artífice de Pólvora | Alquimia, Arsenal, Fator Mutante (magnetismo) |
 | 6 | **Carpinteiro Naval** | Casco, mastros e reparos | Mestre de Casco, Forjador, Calafate | Alquimia, Ferro Negro |
@@ -388,14 +398,23 @@ uma segunda função). A subclasse pode ser outra classe: `Cozinheiro/Combatente
    viagem, reparo, comida, cura e moral.
 2. A **subclasse** diz o que ele faz de diferente dos outros da mesma classe. Ela
    pode ser uma segunda classe (`Médico/Combatente`) ou uma especialização
-   (`Atirador/Franco-atirador`).
+   (`Combatente/Atirador`). **Atirador é subclasse de Combatente**: quem atira com
+   arma de mão luta. Quem cuida dos canhões do navio é **Artilheiro**.
 3. A **afinidade** é independente da classe. Um `Cozinheiro/Combatente` pode ter
    Ki, Haki ou nenhuma afinidade. A tabela só sugere combinações que soam bem.
-4. Duas pessoas podem ter a mesma classe; ninguém pode ter duas classes
-   principais. Trocar de classe exige um motivo na história (treino, perda,
-   ferimento).
-5. Não há teto de combatentes. Uma tripulação só de combatentes sofre na viagem:
-   sem navegador, cozinheiro e médico o mar cobra em dias, comida e feridas.
+4. **Sem repetição no bando.** Cada Classe/Subclasse aparece **uma vez só** na
+   tripulação, e **no máximo 2 membros** têm a mesma classe. O capitão conta. Um
+   bando com capitão `Combatente/Lutador` ainda pode ter um braço direito
+   `Combatente/Espadachim`, mas não um terceiro Combatente nem outro
+   `Combatente/Lutador`. Nada de quatro lutadores de perto ou dez atiradores.
+5. Ninguém tem duas classes principais. Trocar de classe exige um motivo na
+   história (treino, perda, ferimento), e a troca respeita a regra 4.
+6. **O jogador é o capitão pelo cargo.** Na criação ele escolhe a própria
+   Classe/Subclasse entre as outras 11 (por exemplo `Combatente/Lutador`), e essa
+   escolha entra na regra 4. A classe **Capitão** fica para capitães NPC, como os
+   dos bandos rivais.
+7. Uma tripulação desequilibrada sofre na viagem: sem navegador, cozinheiro e
+   médico, o mar cobra em dias, comida e feridas.
 
 ## 6. Checklist do narrador ao usar um poder
 
@@ -421,7 +440,7 @@ ao lado, como na criação do jogador.
 | Atual | Novo valor | Motivo de lore |
 |---|---|---|
 | Kaelen Vento-Cortado · Espadachim · ref. "Yasuo (League of Legends)" | `Combatente/Espadachim` · Clãs de Selos (Naruto) · afinidade Chakra (vento) | League of Legends não é um dos 12 universos. Lâmina de vento e muralha cabem nas técnicas Lâmina de Vento e Muralha de Terra do chakra. |
-| Tavio Mira-Certa · Atirador · "Atirador Arcano" | `Atirador/Arcano` · Reinos de Grimórios (Black Clover) · afinidade Mana | O título "Arcano" pede mana; a manopla da Mina vira o foco que molda o disparo, no lugar de um grimório. |
+| Tavio Mira-Certa · Atirador · "Atirador Arcano" | `Combatente/Atirador` · Reinos de Grimórios (Black Clover) · afinidade Mana | O título "Arcano" pede mana; a manopla da Mina vira o foco que molda o disparo, no lugar de um grimório. Atirador agora é subclasse de Combatente. |
 | Sora Maré-Alta · Navegadora | `Navegador/Meteorologista` · Corsários (One Piece) · afinidade Haki (Observação) | "Aquela que Enganou o Mar" combina com ler intenções e o próprio mar antes de todos. |
 | Mina Forja-Fina · Inventora | `Inventor/Alquimista` · Oficinas da Troca Equivalente (FMA) · afinidade Alquimia | A manopla protótipo nasce de transmutação; explica por que ela vira ameaça ao Governo. |
 | Hiro · Tripulante-Chave · Navegação & Apoio | `Timoneiro/Amarrador` · sem afinidade | Já cuida de leme e amarras nas falas; não precisa de poder. |
@@ -435,13 +454,13 @@ Os títulos futuros (alcunhas) continuam como ganchos, não como eventos travado
 | Corsários da Lâmina Cinza (`sn-01`) | Riven Kael: Capitão/Duelista → `Capitão/Duelista` · Dante Vesper: Imediato/Estrategista → `Especialista/Estrategista` | Dojôs da Lâmina Espiritual (Bleach) · Reiatsu | Ex-duelistas de arquipélago: esgrima com lâmina de nome próprio. |
 | Bando do Selo Carmesim (`sn-02`) | Renzo Kuro: Capitão/Shinobi Naval → `Capitão/Selador` · Aya Shinkai: Apoio → `Especialista/Selador` | Clãs de Selos (Naruto) · Chakra; Aya mantém a Paramecia | O texto já diz "ilha de cultura shinobi". |
 | Matilha de Bronze (`sn-03`) | Bram Orlov: Capitão/Lutador → `Capitão/Lutador` | Ilhas-Templo de Ki (Dragon Ball) · Ki | Boxe de ferro e convés: ki como disciplina de operário. |
-| Filhos do Eclipse (`sn-04`) | Nyxia Sol: Capitã/Ocultista → `Capitão/Exorcista` · Corvo Bell: Atirador → `Atirador/Franco-atirador` | Conventos de Barreiras (Jujutsu) · Energia Amaldiçoada; Nyxia mantém a Paramecia | Navegam à noite atrás de artefatos: maldições e barreiras. |
+| Filhos do Eclipse (`sn-04`) | Nyxia Sol: Capitã/Ocultista → `Capitão/Exorcista` · Corvo Bell: Atirador → `Combatente/Atirador` | Conventos de Barreiras (Jujutsu) · Energia Amaldiçoada; Nyxia mantém a Paramecia | Navegam à noite atrás de artefatos: maldições e barreiras. |
 | Galeão dos Sete Nós (`sn-05`) | Ciro Valen: Capitão/Oficial Desertor → `Capitão/Estrategista` | Corsários (One Piece) · Haki | Desertor da Marinha: aprendeu Haki no serviço. |
 | Bruma de Esmeralda (`sn-06`) | Lira Maren: Capitã/Espadachim → `Capitão/Espadachim` · Vex Hallow: Alquimista/Combatente → `Inventor/Combatente` | Guildas de Caçadores (HxH) · Nen (Zetsu para infiltração); Vex: Alquimia + mantém a Zoan | Espionagem e fuga casam com fechar a aura. |
-| Fornalha do Sul (`sn-07`) | Krag Ferreiro: Capitão/Mestre de Martelo → `Capitão/Brutamontes` · Tessa Brasa: Artilheira/Engenheira → `Atirador/Artilheiro` | Fortalezas do Ferro Negro (Berserk) · Vontade de Ferro | "Armas artesanais e combate físico acima de fruta" é o Ferro Negro. |
+| Fornalha do Sul (`sn-07`) | Krag Ferreiro: Capitão/Mestre de Martelo → `Capitão/Brutamontes` · Tessa Brasa: Artilheira/Engenheira → `Artilheiro/Engenheiro de Armas` | Fortalezas do Ferro Negro (Berserk) · Vontade de Ferro | "Armas artesanais e combate físico acima de fruta" é o Ferro Negro. |
 | Coroa Quebrada (`sn-08`) | Alec Draven: Capitão/Guerreiro → `Capitão/Combatente` | Serras da Respiração (Demon Slayer) · Respiração | Nobres rebeldes com sabre: formas de espada treinadas em família. |
 | Sereias da Fenda (`sn-09`) | Naiara Costa: Capitã/Navegadora-Combatente → `Capitão/Navegador` · Orin Sal: Vigia/Atirador → `Vigia/Atirador` | Atóis dos Despertos (X-Men) · Fator Mutante (respirar e enxergar no fundo) | Mergulho onde barcos comuns afundam pede um dom do corpo. |
-| Rouxinóis de Pólvora (`sn-10`) | Juno Faísca: Capitã/Lutadora → `Capitão/Lutador` · Bento Mirante: Atirador/Sabotador → `Atirador/Sabotador` | Portos de Detetives (DC) · Arsenal do Vigilante | Pólvora, fumaça e ricochete são equipamento, não energia. |
+| Rouxinóis de Pólvora (`sn-10`) | Juno Faísca: Capitã/Lutadora → `Capitão/Lutador` · Bento Mirante: Atirador/Sabotador → `Artilheiro/Sabotador` | Portos de Detetives (DC) · Arsenal do Vigilante | Pólvora, fumaça e ricochete são equipamento, não energia. |
 
 Assim os 10 bandos cobrem 10 tradições diferentes. Mana (Black Clover) e Alquimia
 (FMA) aparecem na tripulação do jogador (Tavio e Mina), e Vex também usa Alquimia.
@@ -542,8 +561,9 @@ Hoje ele sorteia só 7 culturas antigas e dá poder a todo mundo. Proposta:
 3. **Cerca de 30% combatentes**: classe e subclasse da seção 5, afinidade da
    tradição dele (ou nenhuma), técnicas tiradas do estágio certo de
    `POWER_SYSTEMS_12`, e rank pela tabela de 8.1.
-4. Crianças e idosos são sempre civis na criação. Rank alto (S para cima) só
-   aparece em mares de rank alto (Grand Line e Novo Mundo).
+4. Crianças e idosos são sempre civis na criação. O rank de cada NPC gerado fica
+   dentro da faixa da região (`REGION_DIFFICULTY`, em
+   [`mapa-e-ilhas.md`](mapa-e-ilhas.md#1-as-regiões)).
 
 ## 9. Fontes consultadas
 
