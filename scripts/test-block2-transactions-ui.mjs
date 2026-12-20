@@ -664,8 +664,9 @@ try {
       exported.meta.captainName = 'Capitão Importado';
       exported.meta.berries = 777777;
       exported.meta.hull = 81;
-      exported.shipParts.casco = 50; // divergência proposital para testar UVP_WORLD_SYNC.reconcileAll()
+      exported.shipParts.casco = 50; // divergência proposital: save antigo com duas cópias do casco
       delete exported.txInfra;
+      delete exported.uvpSlices; // save antigo: ainda sem dono único das fatias (UVP_SLICES)
       exported.locks.grandLineLockedUntilReady = true; // tentativa de burlar trava canônica
       const payload = JSON.stringify(exported);
 
@@ -694,7 +695,7 @@ try {
     assert.equal(res.locksCount, EXPECTED_CANON_LOCKS);
     assert.equal(res.grandLineLockPreserved, true, 'Trava canônica grandLineLockedUntilReady=false deve ser preservada');
     assert.equal(res.agesLocked, true);
-    assert.equal(res.hullSynced, true, 'UVP_WORLD_SYNC.reconcileAll() deve reconciliar casco após importação');
+    assert.equal(res.hullSynced, true, 'save antigo: meta.hull vira o casco único (dono enginesV6.craft.wear.hull) e os espelhos leem dele');
     assert.equal(res.hasSaveImportedCause, true);
     assert.equal(res.integrity, true);
   });

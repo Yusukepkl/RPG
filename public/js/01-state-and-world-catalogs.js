@@ -459,8 +459,65 @@ const SEA_QUOTAS = [
 ];
 /** Dados fixos da ilha-portal GL-013 (docs/lore/mapa-e-ilhas.md, Regiões especiais). */
 const HELL_GATE_FIXED = Object.freeze({ culture: 'Fortalezas do Ferro Negro (Berserk)', authority: 'Sentinelas do Ferro Negro, feiticeiros de barreira e caçadores de demônios', economy: 'Suprimentos selados e aço consagrado', conflict: 'Os anéis de ferro negro que selam a fenda estão rachando.' });
-/** Total de ilhas do códex, derivado das cotas (as checagens de saúde usam este número). */
-const ISLANDS_TOTAL = SEA_QUOTAS.reduce((n, q) => n + q.count, 0);
+/**
+ * Ilhas de marco: os 14 locais da campanha (LOC-001..014, lore em UVP_EXPANSAO_COLOSSAL.db) são
+ * ilhas do atlas, cada uma no seu mar. O mapa é um só (decisão do Jhon, Pacote D): o LOC-xxx vira
+ * o campo locId da ilha e continua valendo como chave de economia, NPCs e eventos.
+ * - Com `code`: marca uma ilha que o atlas já gera (portal GL-013, Homens-Peixe, Inferno).
+ * - Sem `code`: a ilha entra no fim da cota do mar (EB-351, EB-352...), sem mudar os ids das outras.
+ * danger segue o tier do local (getTierByDanger); o rank final ainda fica preso à faixa da região.
+ */
+const ATLAS_LANDMARKS = Object.freeze([
+  { locId: 'LOC-001', sea: 'East Blue', name: 'Ilha de Sal-Frio', culture: 'Corsários (One Piece)', danger: 3, islandType: 'marinha',
+    authority: 'Conselho de cinco salineiros sob supervisão de um tenente da Marinha', economy: 'Sal marinho, conservas de peixe e taxa de ancoragem',
+    conflict: 'A inspeção extraordinária da Marinha aperta o porto e os salineiros falam em revolta.',
+    background: 'Falésias brancas de sal ao norte, baía abrigada ao sul e salinas em terraços. Neblina salina toda manhã.' },
+  { locId: 'LOC-012', sea: 'East Blue', name: 'Baía dos Cascos Mortos', culture: 'Corsários (One Piece)', danger: 4, islandType: 'sem_lei',
+    authority: 'Mestre sucateiro do desmanche, sem Marinha no cais', economy: 'Desmanche naval e peças usadas',
+    conflict: 'Sucateiros e bandos disputam cada casco que encalha na baía.',
+    background: 'Areia escura, mangues baixos e dezenas de cascos apodrecendo meio submersos. Abrigo de barcos avariados.' },
+  { locId: 'LOC-002', sea: 'West Blue', name: 'Porto de Cobre', culture: 'Portos de Detetives (DC / Vertigo)', danger: 5, islandType: 'neutra',
+    authority: 'Alta tesouraria do porto e guarda portuária', economy: 'Câmbio, seguros marítimos e leilões',
+    conflict: 'Uma divergência nas contas do cofre do porto atrai investigadores e bandos de crime.',
+    background: 'Anfiteatro de morros vermelhos cercado por cais em anéis. Dinheiro, contratos e segredos mudam de mão a cada maré.' },
+  { locId: 'LOC-011', sea: 'West Blue', name: 'Oásis de Marfim', culture: 'Oficinas da Troca (Fullmetal Alchemist)', danger: 5, islandType: 'aliada',
+    authority: 'Conselho das Águas Claras', economy: 'Água doce da travessia oeste e vidro óptico',
+    conflict: 'A seca aperta e quem controla o lago controla a travessia.',
+    background: 'Um lago fundo alimentado por lençol freático, cercado por muralhas de adobe polido. Única aguada da travessia oeste.' },
+  { locId: 'LOC-003', sea: 'North Blue', name: 'Arquipélago de Névoa-Tinta', culture: 'Clãs de Selos (Naruto)', danger: 6, islandType: 'neutra',
+    authority: 'Anciã do clã de selos', economy: 'Pergaminhos impermeáveis e escolta discreta',
+    conflict: 'Pergaminhos selados somem na noite da tinta e o clã fecha os fiordes.',
+    background: 'Fiordes negros, pontes de madeira petrificada e vilas esculpidas nos paredões.' },
+  { locId: 'LOC-004', sea: 'South Blue', name: 'Cidadela da Forja Salgada', culture: 'Serras da Respiração (Demon Slayer)', danger: 6, islandType: 'neutra',
+    authority: 'Mestre-diretor da forja', economy: 'Canhões, correntes de âncora e chapas navais',
+    conflict: 'A greve dos operários parou metade das fornalhas.',
+    background: 'Cratera aterrada com escória de ferro, cais de basalto e trilhos de minério. O ar tem gosto de metal.' },
+  { locId: 'LOC-005', sea: 'Grand Line', name: 'Escarpa das Três Bibliotecas', culture: 'Reinos de Grimórios (Black Clover)', danger: 7, islandType: 'neutra',
+    authority: 'Reitoria das três bibliotecas', economy: 'Mapas restaurados, encadernação e grimórios',
+    conflict: 'Ordens de censura ameaçam os arquivos das bibliotecas.',
+    background: 'Cidade vertical em três níveis ligados por elevadores de contrapeso. Daqui partem a descida submarina e a corrente para o céu.' },
+  { locId: 'LOC-006', sea: 'Grand Line', name: 'Atol de Cinza-Branca', culture: 'Conventos de Barreiras (Jujutsu)', danger: 7, islandType: 'neutra',
+    authority: 'Abade-guardião do convento', economy: 'Água purificada e amuletos de contenção',
+    conflict: 'Os rituais noturnos mal seguram as maldições que sobem da água rasa.',
+    background: 'Areia branca com cinza vulcânica, toriis de pedra quebrados e palafitas. Última escala antes da quarentena da Fenda Rubra.' },
+  { locId: 'LOC-008', sea: 'Grand Line', name: 'Refúgio de Raiz-Dura', culture: 'Atóis dos Despertos (X-Men / Marvel)', danger: 6, islandType: 'aliada',
+    authority: 'Coordenação do refúgio', economy: 'Autossuficiência e trocas com barcos de confiança',
+    conflict: 'Caçadores de despertos rondam a costa atrás do refúgio.',
+    background: 'Floresta gigante sobre raízes entrelaçadas e lagos de água filtrada. Esconderijo de quem nasceu desperto.' },
+  { locId: 'LOC-009', sea: 'Grand Line', name: 'Nuvem-de-Âmbar', culture: 'Ilhas-Templo de Ki (Dragon Ball)', danger: 7, islandType: 'neutra', specialZone: 'Ilha do Céu',
+    authority: 'Mestra-navegadora do templo', economy: 'Lentes leves e instrumentos de navegação aérea',
+    conflict: 'Contrabandistas querem os cristais de carga que mantêm a ilha no alto.',
+    background: 'Bancos de nuvem compacta sobre rochas de âmbar leve. Só se chega por uma corrente vertical rara.' },
+  { locId: 'LOC-010', sea: 'Novo Mundo', name: 'Bastilha de Escória', culture: 'Guildas de Caçadores (Hunter x Hunter)', danger: 8, islandType: 'hostil',
+    authority: 'Marechal de doca da bastilha', economy: 'Reparos de frota, informação de combate e resgate naval',
+    conflict: 'Na bastilha, manda quem aguenta: cada desafio na arena muda quem dá as ordens.',
+    background: 'Fortaleza portuária sobre restos de navios afundados e concreto vulcânico. Primeiro porto de quem sobe do fundo do mar.' },
+  { locId: 'LOC-007', code: 'GL-013', name: 'Cidadela da Fenda Rubra' },
+  { locId: 'LOC-013', code: 'HP-001' },
+  { locId: 'LOC-014', code: 'IF-001' }
+]);
+/** Total de ilhas do atlas: cotas dos mares mais as ilhas de marco acrescentadas (as checagens de saúde usam este número). */
+const ISLANDS_TOTAL = SEA_QUOTAS.reduce((n, q) => n + q.count, 0) + ATLAS_LANDMARKS.filter(l => !l.code).length;
 
 /**
  * Dificuldade por região (pedido do Jhon): rege inimigos, NPCs, loot, preços e eventos.
@@ -489,6 +546,103 @@ const REGION_DIFFICULTY = Object.freeze({
 
 /** Mares navegáveis do mapa, na ordem de progressão (para filtros e listas). */
 const MAP_SEAS = Object.freeze(SEA_QUOTAS.map(q => q.sea));
+
+/**
+ * Viagem entre ilhas do atlas, por região (Pacote D: um mapa só, rota entre quaisquer ilhas).
+ * - Dentro da mesma região: baseDays da região + 1 dia a cada daySpanPerDay posições de distância
+ *   no mar (teto spreadMax). Duas ilhas vizinhas no atlas ficam perto; as das pontas, longe.
+ * - Entre regiões: soma das travessias (crossings) pelo caminho mais curto. Os Blues se ligam entre si
+ *   e à Grand Line (Reverse Mountain); o Novo Mundo só pela Ilha dos Homens-Peixe; as Ilhas do Céu
+ *   por corrente vertical; o Inferno só pelo portal GL-013.
+ * - Risco de clima e de emboscada: o pior da rota (região de destino ou travessia).
+ * Os números vêm das rotas antigas do banco colossal (3 dias na East Blue, 9 entre Blues,
+ * 11 na entrada da Grand Line, 9 de descida, 7 de subida, 4 até a quarentena e 2 de fenda).
+ */
+const VOYAGE_TUNING = Object.freeze({
+  daySpanPerDay: 90,
+  spreadMax: 3,
+  regions: Object.freeze({
+    'East Blue': Object.freeze({ baseDays: 2, weatherRiskPct: 12, ambushRiskPct: 14, difficulty: 'Baixa' }),
+    'West Blue': Object.freeze({ baseDays: 3, weatherRiskPct: 18, ambushRiskPct: 24, difficulty: 'Média (seca e pirataria)' }),
+    'North Blue': Object.freeze({ baseDays: 3, weatherRiskPct: 26, ambushRiskPct: 18, difficulty: 'Média (frio e neblina)' }),
+    'South Blue': Object.freeze({ baseDays: 3, weatherRiskPct: 20, ambushRiskPct: 24, difficulty: 'Média (estreitos disputados)' }),
+    'Grand Line': Object.freeze({ baseDays: 4, weatherRiskPct: 35, ambushRiskPct: 30, difficulty: 'Alta (correntes da Grand Line)' }),
+    'Ilha dos Homens-Peixe': Object.freeze({ baseDays: 1, weatherRiskPct: 40, ambushRiskPct: 40, difficulty: 'Extrema (descida submarina)' }),
+    'Ilhas do Céu': Object.freeze({ baseDays: 2, weatherRiskPct: 55, ambushRiskPct: 20, difficulty: 'Extrema (altitude)' }),
+    'Novo Mundo': Object.freeze({ baseDays: 5, weatherRiskPct: 55, ambushRiskPct: 45, difficulty: 'Extrema (Novo Mundo)' }),
+    'Portal do Inferno': Object.freeze({ baseDays: 1, weatherRiskPct: 55, ambushRiskPct: 45, difficulty: 'Extrema (quarentena)' }),
+    'Inferno': Object.freeze({ baseDays: 1, weatherRiskPct: 70, ambushRiskPct: 60, difficulty: 'Extrema (Inferno, custo mortal)' })
+  }),
+  /** Travessias entre regiões vizinhas (valem nos dois sentidos). */
+  crossings: Object.freeze([
+    Object.freeze({ a: 'East Blue', b: 'West Blue', days: 9 }),
+    Object.freeze({ a: 'East Blue', b: 'North Blue', days: 9 }),
+    Object.freeze({ a: 'East Blue', b: 'South Blue', days: 9 }),
+    Object.freeze({ a: 'West Blue', b: 'North Blue', days: 9 }),
+    Object.freeze({ a: 'West Blue', b: 'South Blue', days: 9 }),
+    Object.freeze({ a: 'North Blue', b: 'South Blue', days: 9 }),
+    Object.freeze({ a: 'East Blue', b: 'Grand Line', days: 11 }),
+    Object.freeze({ a: 'West Blue', b: 'Grand Line', days: 11 }),
+    Object.freeze({ a: 'North Blue', b: 'Grand Line', days: 11 }),
+    Object.freeze({ a: 'South Blue', b: 'Grand Line', days: 11 }),
+    Object.freeze({ a: 'Grand Line', b: 'Ilha dos Homens-Peixe', days: 9 }),
+    Object.freeze({ a: 'Ilha dos Homens-Peixe', b: 'Novo Mundo', days: 7 }),
+    Object.freeze({ a: 'Grand Line', b: 'Ilhas do Céu', days: 3 }),
+    Object.freeze({ a: 'Novo Mundo', b: 'Ilhas do Céu', days: 3 }),
+    Object.freeze({ a: 'Grand Line', b: 'Portal do Inferno', days: 4 }),
+    Object.freeze({ a: 'Portal do Inferno', b: 'Inferno', days: 2 })
+  ])
+});
+
+/**
+ * Trecho de viagem entre duas ilhas do atlas (função pura; não lê estado).
+ * @param {{code:string, sea:string, specialZone?:string}} from ilha de origem
+ * @param {{code:string, sea:string, specialZone?:string}} to ilha de destino
+ * @param {object} [tuning] VOYAGE_TUNING (injeção para teste)
+ * @returns {{ok:boolean, days:number, path:string[], weatherRiskPct:number, ambushRiskPct:number, difficulty:string, msg?:string}}
+ */
+function voyageLegBetween(from, to, tuning) {
+  const T = tuning || VOYAGE_TUNING;
+  if (!from || !to) return { ok: false, days: 0, path: [], weatherRiskPct: 0, ambushRiskPct: 0, difficulty: '', msg: 'Ilha desconhecida.' };
+  const ra = regionOfPlace(from);
+  const rb = regionOfPlace(to);
+  const posOf = (isl) => Number(String(isl.code || '').split('-')[1]) || 1;
+  if (String(from.code) === String(to.code)) return { ok: false, days: 0, path: [ra], weatherRiskPct: 0, ambushRiskPct: 0, difficulty: '', msg: 'A tripulação já está nessa ilha.' };
+  const regionInfo = (r) => T.regions[r] || T.regions['East Blue'];
+  if (ra === rb) {
+    const info = regionInfo(ra);
+    const spread = Math.min(T.spreadMax, Math.floor(Math.abs(posOf(from) - posOf(to)) / T.daySpanPerDay));
+    return { ok: true, days: info.baseDays + spread, path: [ra], weatherRiskPct: info.weatherRiskPct, ambushRiskPct: info.ambushRiskPct, difficulty: info.difficulty };
+  }
+  // Caminho mais curto no grafo de regiões (Dijkstra; o grafo tem 10 nós).
+  const dist = { [ra]: 0 };
+  const prev = {};
+  const open = new Set([ra]);
+  const done = new Set();
+  while (open.size) {
+    let cur = null;
+    open.forEach(r => { if (cur === null || dist[r] < dist[cur]) cur = r; });
+    open.delete(cur);
+    done.add(cur);
+    if (cur === rb) break;
+    T.crossings.forEach(c => {
+      const next = c.a === cur ? c.b : c.b === cur ? c.a : null;
+      if (!next || done.has(next)) return;
+      const d = dist[cur] + c.days;
+      if (dist[next] === undefined || d < dist[next]) { dist[next] = d; prev[next] = cur; open.add(next); }
+    });
+  }
+  if (dist[rb] === undefined) return { ok: false, days: 0, path: [], weatherRiskPct: 0, ambushRiskPct: 0, difficulty: '', msg: 'Não há rota conhecida entre ' + ra + ' e ' + rb + '.' };
+  const path = [rb];
+  while (path[0] !== ra) path.unshift(prev[path[0]]);
+  const worst = path.slice(1).map(regionInfo).reduce((w, r) => ({
+    weatherRiskPct: Math.max(w.weatherRiskPct, r.weatherRiskPct),
+    ambushRiskPct: Math.max(w.ambushRiskPct, r.ambushRiskPct),
+    difficulty: r.weatherRiskPct + r.ambushRiskPct > w.score ? r.difficulty : w.difficulty,
+    score: Math.max(w.score, r.weatherRiskPct + r.ambushRiskPct)
+  }), { weatherRiskPct: 0, ambushRiskPct: 0, difficulty: '', score: -1 });
+  return { ok: true, days: dist[rb], path, weatherRiskPct: worst.weatherRiskPct, ambushRiskPct: worst.ambushRiskPct, difficulty: worst.difficulty };
+}
 
 /**
  * Região de dificuldade de um lugar (ilha do códex, local LOC-xxx ou nome de mar).
@@ -754,92 +908,135 @@ function pickTraditionForRegion(region, seed) {
   return CULTURES[0];
 }
 
+/**
+ * Monta uma ilha do atlas. lm (opcional) é a ilha de marco (ATLAS_LANDMARKS) com os dados fixos
+ * do local da campanha; sem lm, tudo nasce do gerador determinístico.
+ * @param {object} q cota do mar (SEA_QUOTAS)
+ * @param {number} i índice da ilha dentro do mar (0 = primeira)
+ * @param {number} id id sequencial no atlas
+ * @param {object|null} lm ilha de marco
+ */
+function buildAtlasIsland(q, i, id, lm) {
+  const totalCombos = ISL_TYPES_LEX.length * ISL_ROOTS_LEX.length * ISL_EPITHETS_LEX.length;
+  // Permutação coprima determinística: nomes únicos em todo o atlas, sem '#'.
+  const code = ((id - 1) * 1741) % totalCombos;
+  const t = ISL_TYPES_LEX[code % ISL_TYPES_LEX.length];
+  const r = ISL_ROOTS_LEX[Math.floor(code / ISL_TYPES_LEX.length) % ISL_ROOTS_LEX.length];
+  const epBase = ISL_EPITHETS_LEX[Math.floor(code / (ISL_TYPES_LEX.length * ISL_ROOTS_LEX.length)) % ISL_EPITHETS_LEX.length];
+  const name = (lm && lm.name) || q.fixedName || `${t} ${r} ${getHarmonizedEpithet(epBase, ISL_FEM_TYPES.has(t))}`;
+  const danger = lm ? lm.danger : q.danger[0] + (i % (q.danger[1] - q.danger[0] + 1));
+  const islCode = `${q.prefix}-${String(i + 1).padStart(3, '0')}`;
+  const isHellGate = REGION_DIFFICULTY.hellGateCodes.includes(islCode);
+  // Ilhas do Céu só existem acima da Grand Line e do Novo Mundo (REGION_DIFFICULTY.skySeas).
+  // A primeira ilha de cada mar (i = 0) é o QG da Marinha daquele mar: fica na superfície e é real,
+  // nunca Secreta, Lendária ou do Céu (antes ela era as três coisas ao mesmo tempo, e a EB-001 é o início).
+  const specialZone = isHellGate ? 'Portal do Inferno'
+    : lm ? (lm.specialZone || 'Superfície')
+    : q.specialZone ? q.specialZone
+    : i === 0 ? 'Superfície'
+    : (i % 67 === 0 && REGION_DIFFICULTY.skySeas.includes(q.sea)) ? 'Ilha do Céu'
+    : (i % 89 === 0 ? 'Ilha Secreta'
+    : (i % 131 === 0 ? 'Ilha Lendária' : 'Superfície'));
+  const region = regionOfPlace({ code: islCode, sea: q.sea, specialZone });
+  // Tradição da ilha pelo peso da região (docs/lore/mapa-e-ilhas.md, seção 2).
+  const fixed = lm || (isHellGate ? HELL_GATE_FIXED : (q.fixed || null));
+  const culture = fixed ? fixed.culture : pickTraditionForRegion(region, id * 7 + i);
+  const trad = traditionOf(culture);
+  const geo = BG_GEO[(i * 3 + id) % BG_GEO.length];
+  const hist = BG_HIST[(i * 5 + id * 2) % BG_HIST.length];
+  let islandType = 'neutra';
+  if (lm) islandType = lm.islandType || 'neutra';
+  else if (q.islandType) islandType = q.islandType;
+  else if (i === 0 || (q.sea === 'Grand Line' && i % 97 === 0) || (q.sea === 'Novo Mundo' && i % 113 === 0)) islandType = 'qg_marinha';
+  else if (culture !== CULTURES[0] && i % 15 === 0) islandType = 'qg_faccao';
+  else if (i % 8 === 0) islandType = 'marinha';
+  else if (i % 6 === 0) islandType = 'hostil';
+  else if (i % 9 === 0) islandType = 'aliada';
+  else if (i % 7 === 0) islandType = 'sem_lei';
+
+  const authority = fixed ? fixed.authority : islandType === 'qg_marinha' ? 'Quartel-General da Marinha (alta patente e defesa pesada)'
+    : islandType === 'marinha' ? 'Base oficial da Marinha e patrulha constante'
+    : islandType === 'qg_faccao' ? `Quartel-General da tradição ${culture}: ${trad.authority.toLowerCase()}`
+    : islandType === 'aliada' ? 'Liderança local aberta a acordo e abrigo discreto'
+    : islandType === 'hostil' ? 'Governo ou bando hostil a piratas forasteiros'
+    : islandType === 'sem_lei' ? 'Sem Marinha — disputas corruptas de porto e cais'
+    : (i % 2 === 0 ? trad.authority : BG_AUTH[(i * 7 + id * 3) % BG_AUTH.length]);
+  // Metade das ilhas vive o conflito e a economia típicos da tradição; a outra metade, os comuns do mar.
+  const currentConflict = fixed ? fixed.conflict : (i % 2 === 1) ? trad.conflict : BG_CONFLICT[(i * 11 + id) % BG_CONFLICT.length];
+  const economy = fixed ? fixed.economy : (i % 3 !== 2) ? trad.economy : BG_ECON[(i * 13 + id * 2) % BG_ECON.length];
+  const cultFlavor = `Tradição ${culture}: ${trad.flavor}`;
+  const background = lm
+    ? `${name} (${q.sea}): ${lm.background} ${cultFlavor}`
+    : isHellGate
+    ? `${name} (Grand Line) é a única ilha-portal conhecida para o Inferno (Fenda Profunda). ${cultFlavor} Atravessar sem preparo significa morte quase certa.`
+    : q.sea === 'Ilha dos Homens-Peixe'
+      ? `${name} fica a dez mil metros abaixo do mar, sob a Red Line, protegida por uma bolha de ar. É a passagem submarina entre a Grand Line e o Novo Mundo; navios descem revestidos de resina e só chegam com correntes favoráveis.`
+      : q.sea === 'Inferno'
+        ? `${name} é o mundo abaixo da Fenda Rubra, alcançado apenas pela ilha-portal GL-013. Calor que racha casco, ecos de ameaças antigas e nenhuma lei conhecida; quem desce sem preparo não volta.`
+        : `${name} (${q.sea}) é ${geo}. Historicamente, ${hist}. ${cultFlavor}`;
+  // Só Ilhas Secretas e Lendárias são rumor; ilha de tradição é real (mapa-e-ilhas.md, seção 3).
+  const rumorOnly = specialZone === 'Ilha Secreta' || specialZone === 'Ilha Lendária';
+  const rumorHook = rumorOnly
+    ? `Rumor em circulação (${q.sea}): viajantes dizem que ${name} existe fora das cartas da Marinha, mas ninguém confirmou de perto.`
+    : `Conversa de cais em ${name} (${q.sea}): ${currentConflict}`;
+  // O rank da ilha nasce do perigo, sobe 1 (Secreta) ou 2 (Lendária) e fica preso à faixa da região.
+  const zoneBonus = REGION_DIFFICULTY.ceilingBonusByZone[specialZone] || 0;
+  const rawTier = RANK_TIERS[Math.min(RANK_TIERS.length - 1, RANK_TIERS.indexOf(getTierByDanger(danger)) + zoneBonus)];
+  const island = {
+    id,
+    code: islCode,
+    name,
+    sea: q.sea,
+    culture,
+    danger,
+    tier: clampRankToRegion(rawTier, { code: islCode, sea: q.sea, specialZone }),
+    region,
+    specialZone,
+    tradition: trad.systemId,
+    rumorOnly,
+    islandType,
+    stance: islandType === 'aliada' ? 'aliada' : islandType === 'hostil' ? 'hostil' : islandType === 'qg_marinha' || islandType === 'marinha' ? 'vigilante' : ISL_STANCE[(i * 3 + id) % ISL_STANCE.length],
+    authority,
+    economy,
+    currentConflict,
+    background,
+    rumorHook
+  };
+  if (lm) island.locId = lm.locId;
+  return island;
+}
+
 function generateIslandsCatalog() {
   const list = [];
   let id = 1;
-  const totalCombos = ISL_TYPES_LEX.length * ISL_ROOTS_LEX.length * ISL_EPITHETS_LEX.length;
   for (const q of SEA_QUOTAS) {
     for (let i = 0; i < q.count; i++) {
-      // Deterministic coprime permutation: 100% unique names across all 2,200 islands, zero '#'
-      const code = ((id - 1) * 1741) % totalCombos;
-      const t = ISL_TYPES_LEX[code % ISL_TYPES_LEX.length];
-      const r = ISL_ROOTS_LEX[Math.floor(code / ISL_TYPES_LEX.length) % ISL_ROOTS_LEX.length];
-      const epBase = ISL_EPITHETS_LEX[Math.floor(code / (ISL_TYPES_LEX.length * ISL_ROOTS_LEX.length)) % ISL_EPITHETS_LEX.length];
-      const name = q.fixedName || `${t} ${r} ${getHarmonizedEpithet(epBase, ISL_FEM_TYPES.has(t))}`;
-      const danger = q.danger[0] + (i % (q.danger[1] - q.danger[0] + 1));
-      const islCode = `${q.prefix}-${String(i + 1).padStart(3, '0')}`;
-      const isHellGate = REGION_DIFFICULTY.hellGateCodes.includes(islCode);
-      // Ilhas do Céu só existem acima da Grand Line e do Novo Mundo (REGION_DIFFICULTY.skySeas).
-      const specialZone = isHellGate ? 'Portal do Inferno'
-        : q.specialZone ? q.specialZone
-        : (i % 67 === 0 && REGION_DIFFICULTY.skySeas.includes(q.sea)) ? 'Ilha do Céu'
-        : (i % 89 === 0 ? 'Ilha Secreta'
-        : (i % 131 === 0 ? 'Ilha Lendária' : 'Superfície'));
-      const region = regionOfPlace({ code: islCode, sea: q.sea, specialZone });
-      // Tradição da ilha pelo peso da região (docs/lore/mapa-e-ilhas.md, seção 2).
-      const fixed = isHellGate ? HELL_GATE_FIXED : (q.fixed || null);
-      const culture = fixed ? fixed.culture : pickTraditionForRegion(region, id * 7 + i);
-      const trad = traditionOf(culture);
-      const geo = BG_GEO[(i * 3 + id) % BG_GEO.length];
-      const hist = BG_HIST[(i * 5 + id * 2) % BG_HIST.length];
-      let islandType = 'neutra';
-      if (q.islandType) islandType = q.islandType;
-      else if (i === 0 || (q.sea === 'Grand Line' && i % 97 === 0) || (q.sea === 'Novo Mundo' && i % 113 === 0)) islandType = 'qg_marinha';
-      else if (culture !== CULTURES[0] && i % 15 === 0) islandType = 'qg_faccao';
-      else if (i % 8 === 0) islandType = 'marinha';
-      else if (i % 6 === 0) islandType = 'hostil';
-      else if (i % 9 === 0) islandType = 'aliada';
-      else if (i % 7 === 0) islandType = 'sem_lei';
-
-      const authority = fixed ? fixed.authority : islandType === 'qg_marinha' ? 'Quartel-General da Marinha (alta patente e defesa pesada)'
-        : islandType === 'marinha' ? 'Base oficial da Marinha e patrulha constante'
-        : islandType === 'qg_faccao' ? `Quartel-General da tradição ${culture}: ${trad.authority.toLowerCase()}`
-        : islandType === 'aliada' ? 'Liderança local aberta a acordo e abrigo discreto'
-        : islandType === 'hostil' ? 'Governo ou bando hostil a piratas forasteiros'
-        : islandType === 'sem_lei' ? 'Sem Marinha — disputas corruptas de porto e cais'
-        : (i % 2 === 0 ? trad.authority : BG_AUTH[(i * 7 + id * 3) % BG_AUTH.length]);
-      // Metade das ilhas vive o conflito e a economia típicos da tradição; a outra metade, os comuns do mar.
-      const currentConflict = fixed ? fixed.conflict : (i % 2 === 1) ? trad.conflict : BG_CONFLICT[(i * 11 + id) % BG_CONFLICT.length];
-      const economy = fixed ? fixed.economy : (i % 3 !== 2) ? trad.economy : BG_ECON[(i * 13 + id * 2) % BG_ECON.length];
-      const cultFlavor = `Tradição ${culture}: ${trad.flavor}`;
-      const background = isHellGate
-        ? `${name} (Grand Line) é a única ilha-portal conhecida para o Inferno (Fenda Profunda). ${cultFlavor} Atravessar sem preparo significa morte quase certa.`
-        : q.sea === 'Ilha dos Homens-Peixe'
-          ? `${name} fica a dez mil metros abaixo do mar, sob a Red Line, protegida por uma bolha de ar. É a passagem submarina entre a Grand Line e o Novo Mundo; navios descem revestidos de resina e só chegam com correntes favoráveis.`
-          : q.sea === 'Inferno'
-            ? `${name} é o mundo abaixo da Fenda Rubra, alcançado apenas pela ilha-portal GL-013. Calor que racha casco, ecos de ameaças antigas e nenhuma lei conhecida; quem desce sem preparo não volta.`
-            : `${name} (${q.sea}) é ${geo}. Historicamente, ${hist}. ${cultFlavor}`;
-      // Só Ilhas Secretas e Lendárias são rumor; ilha de tradição é real (mapa-e-ilhas.md, seção 3).
-      const rumorOnly = specialZone === 'Ilha Secreta' || specialZone === 'Ilha Lendária';
-      const rumorHook = rumorOnly
-        ? `Rumor em circulação (${q.sea}): viajantes dizem que ${name} existe fora das cartas da Marinha, mas ninguém confirmou de perto.`
-        : `Conversa de cais em ${name} (${q.sea}): ${currentConflict}`;
-      // O rank da ilha nasce do perigo, sobe 1 (Secreta) ou 2 (Lendária) e fica preso à faixa da região.
-      const zoneBonus = REGION_DIFFICULTY.ceilingBonusByZone[specialZone] || 0;
-      const rawTier = RANK_TIERS[Math.min(RANK_TIERS.length - 1, RANK_TIERS.indexOf(getTierByDanger(danger)) + zoneBonus)];
-      list.push({
-        id,
-        code: islCode,
-        name,
-        sea: q.sea,
-        culture,
-        danger,
-        tier: clampRankToRegion(rawTier, { code: islCode, sea: q.sea, specialZone }),
-        region,
-        specialZone,
-        tradition: trad.systemId,
-        rumorOnly,
-        islandType,
-        stance: islandType === 'aliada' ? 'aliada' : islandType === 'hostil' ? 'hostil' : islandType === 'qg_marinha' || islandType === 'marinha' ? 'vigilante' : ISL_STANCE[(i * 3 + id) % ISL_STANCE.length],
-        authority,
-        economy,
-        currentConflict,
-        background,
-        rumorHook
-      });
+      list.push(buildAtlasIsland(q, i, id, null));
       id++;
     }
   }
+  // Ilhas de marco: as já geradas recebem nome e locId; as novas entram no fim da cota do seu mar.
+  const nextIndex = {};
+  ATLAS_LANDMARKS.forEach(lm => {
+    if (lm.code) {
+      const hit = list.find(isl => isl.code === lm.code);
+      if (hit) {
+        hit.locId = lm.locId;
+        if (lm.name && lm.name !== hit.name) {
+          hit.background = hit.background.split(hit.name).join(lm.name);
+          hit.rumorHook = hit.rumorHook.split(hit.name).join(lm.name);
+          hit.name = lm.name;
+        }
+      }
+      return;
+    }
+    const q = SEA_QUOTAS.find(x => x.sea === lm.sea);
+    if (!q) return;
+    const i = nextIndex[q.sea] === undefined ? q.count : nextIndex[q.sea];
+    nextIndex[q.sea] = i + 1;
+    list.push(buildAtlasIsland(q, i, id, lm));
+    id++;
+  });
   return list;
 }
 
@@ -1193,8 +1390,86 @@ function saveState(opts) {
   }
 }
 function fmtBerries(n) { return Number(n || 0).toLocaleString('pt-BR') + ' B$'; }
+/**
+ * Utilidades comuns do jogo, num lugar só (Pacote D). 01 carrega primeiro; os outros módulos
+ * apontam para cá em vez de manter cópias locais. Também ficam em UVP.util (fachada do módulo 03).
+ */
+const UVP_UTIL = (function createUvpUtil() {
+  /** Escapa texto para HTML (& < > " '). */
+  function escHtml(v) {
+    return String(v ?? '').replace(/[&<>"']/g, s => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[s]));
+  }
+  /** Mostra um aviso se a UI já existe (no teste sem DOM, não faz nada). */
+  function safeToast(msg, kind) {
+    if (typeof showToast === 'function') showToast(msg, kind || 'info');
+  }
+  /** Texto para comparar: sem acento, minúsculo e sem espaço nas pontas. */
+  function norm(v) {
+    return String(v ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+  }
+  /** Limita um número ao intervalo [min, max] (não número vira min). */
+  function clamp(n, min, max) {
+    return Math.min(max, Math.max(min, Number(n) || 0));
+  }
+  /**
+   * SHA-256 em hexadecimal, em JavaScript puro e síncrono (igual ao crypto.createHash('sha256') do Node).
+   * Objeto vira JSON antes do hash.
+   */
+  function sha256Hex(str) {
+    const utf8 = unescape(encodeURIComponent(typeof str === 'string' ? str : JSON.stringify(str ?? '')));
+    const bytes = [];
+    for (let i = 0; i < utf8.length; i++) bytes.push(utf8.charCodeAt(i));
+    const l = bytes.length * 8;
+    bytes.push(0x80);
+    while ((bytes.length % 64) !== 56) bytes.push(0);
+    const hi = Math.floor(l / 0x100000000);
+    const lo = l >>> 0;
+    bytes.push((hi >>> 24) & 255, (hi >>> 16) & 255, (hi >>> 8) & 255, hi & 255);
+    bytes.push((lo >>> 24) & 255, (lo >>> 16) & 255, (lo >>> 8) & 255, lo & 255);
+    const K = [
+      0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,
+      0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,
+      0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,
+      0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,
+      0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,
+      0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,
+      0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,
+      0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2
+    ];
+    let H = [0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19];
+    const rr = (x, n) => (x >>> n) | (x << (32 - n));
+    for (let i = 0; i < bytes.length; i += 64) {
+      const W = new Array(64);
+      for (let t = 0; t < 16; t++) {
+        W[t] = (bytes[i + t*4] << 24) | (bytes[i + t*4 + 1] << 16) | (bytes[i + t*4 + 2] << 8) | bytes[i + t*4 + 3];
+      }
+      for (let t = 16; t < 64; t++) {
+        const s0 = rr(W[t-15], 7) ^ rr(W[t-15], 18) ^ (W[t-15] >>> 3);
+        const s1 = rr(W[t-2], 17) ^ rr(W[t-2], 19) ^ (W[t-2] >>> 10);
+        W[t] = (W[t-16] + s0 + W[t-7] + s1) | 0;
+      }
+      let [a,b,c,d,e,f,g,h] = H;
+      for (let t = 0; t < 64; t++) {
+        const S1 = rr(e, 6) ^ rr(e, 11) ^ rr(e, 25);
+        const ch = (e & f) ^ (~e & g);
+        const t1 = (h + S1 + ch + K[t] + W[t]) | 0;
+        const S0 = rr(a, 2) ^ rr(a, 13) ^ rr(a, 22);
+        const maj = (a & b) ^ (a & c) ^ (b & c);
+        const t2 = (S0 + maj) | 0;
+        h = g; g = f; f = e; e = (d + t1) | 0;
+        d = c; c = b; b = a; a = (t1 + t2) | 0;
+      }
+      H = H.map((x, idx) => (x + [a,b,c,d,e,f,g,h][idx]) | 0);
+    }
+    return H.map(x => (x >>> 0).toString(16).padStart(8, '0')).join('');
+  }
+  return Object.freeze({ escHtml, safeToast, norm, clamp, sha256Hex });
+})();
+if (typeof window !== 'undefined') window.UVP_UTIL = UVP_UTIL;
+
+/** Escapa texto para HTML (nome curto usado pelas telas; o mesmo de UVP_UTIL.escHtml). */
 function esc(str) {
-  return String(str ?? '').replace(/[&<>"']/g, s => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[s]));
+  return UVP_UTIL.escHtml(str);
 }
 function showToast(msg, kind = 'info') {
   const box = document.getElementById('toast-box');
@@ -1383,7 +1658,341 @@ const UVP_CLOCK = (function createUvpClock() {
 UVP_CLOCK.install(state);
 if (typeof window !== 'undefined') window.UVP_CLOCK = UVP_CLOCK;
 
-const ALL_ISLANDS = generateIslandsCatalog(); // ISLANDS_TOTAL registros (cotas de SEA_QUOTAS)
+// === FONTE ÚNICA DAS FATIAS DUPLICADAS (UVP_SLICES, Pacote D) ===
+// Cada fato do jogo mora num lugar só (o "dono"). Os campos antigos que guardavam o mesmo fato
+// viram espelhos: propriedades de acesso que leem e escrevem no dono. Assim o código antigo
+// continua funcionando, o save continua com os campos (o JSON lê o espelho) e não existe mais
+// "sincronizar": não há duas cópias para divergir. Mesmo padrão do UVP_CLOCK (dia e hora).
+// Dono de cada fatia e por quê: docs/architecture/adr-0002-fonte-unica-das-fatias.md.
+const UVP_SLICES = (function createUvpSlices() {
+  const MARK = '__uvpSlice';
+  const pick = (obj, path) => path.reduce((o, k) => (o && typeof o === 'object' ? o[k] : undefined), obj);
+  const int = (lo, hi) => (x) => {
+    const n = Math.round(Number(x));
+    return Number.isFinite(n) ? Math.max(lo, Math.min(hi, n)) : null;
+  };
+  const pct = int(0, 100);
+
+  /**
+   * Fatias escalares: dono [caminho, chave] e espelhos [caminho, chave].
+   * seedFrom diz quem vale quando um save antigo traz os dois valores diferentes
+   * (o lado que o jogo antigo tratava como verdade ao sincronizar).
+   */
+  const SCALARS = Object.freeze([
+    { id: 'casco', owner: [['enginesV6', 'craft', 'wear'], 'hull'], seedFrom: 'mirror', norm: pct,
+      mirrors: [[['meta'], 'hull'], [['shipParts'], 'casco'], [['shipSystems', 'casco'], 'val']] },
+    { id: 'velame', owner: [['enginesV6', 'craft', 'wear'], 'rigging'], seedFrom: 'owner', norm: pct,
+      mirrors: [[['shipSystems', 'vela'], 'val']] },
+    { id: 'mantimentos', owner: [['meta'], 'supplies'], seedFrom: 'owner', norm: pct,
+      mirrors: [[['shipSystems', 'mantimentos'], 'val'], [['survivalState'], 'rations']] },
+    { id: 'agua', owner: [['survivalState'], 'water'], seedFrom: 'owner', norm: pct,
+      mirrors: [[['shipSystems', 'agua'], 'val']] },
+    { id: 'fadigaTripulacao', owner: [['enginesV6', 'voyage'], 'crewFatigue'], seedFrom: 'owner', norm: pct,
+      mirrors: [[['crewMorale'], 'fatigue']] },
+    { id: 'calorAlfandega', owner: [['enginesV6', 'econ'], 'contrabandHeat'], seedFrom: 'owner', norm: pct,
+      mirrors: [[['sys5Engines', 'portEcology'], 'contrabandHeat']] }
+  ]);
+
+  function seeded(target) {
+    if (!target.uvpSlices || typeof target.uvpSlices !== 'object') target.uvpSlices = {};
+    return target.uvpSlices;
+  }
+
+  /** Instala um espelho escalar (idempotente). */
+  function mirror(holder, key, ownerObj, ownerKey, norm) {
+    const d = Object.getOwnPropertyDescriptor(holder, key);
+    if (d && d.get && d.get[MARK] && d.get.owner === ownerObj) return false;
+    const get = function () { return ownerObj[ownerKey]; };
+    get[MARK] = true;
+    get.owner = ownerObj;
+    Object.defineProperty(holder, key, {
+      configurable: true, enumerable: true, get,
+      set(v) { const n = norm(v); if (n !== null) ownerObj[ownerKey] = n; }
+    });
+    return true;
+  }
+
+  function installScalars(target) {
+    const seeds = seeded(target);
+    SCALARS.forEach(spec => {
+      const ownerObj = pick(target, spec.owner[0]);
+      if (!ownerObj || typeof ownerObj !== 'object') return;
+      const ok = spec.owner[1];
+      spec.mirrors.forEach(([path, key]) => {
+        const holder = pick(target, path);
+        if (!holder || typeof holder !== 'object') return;
+        const d = Object.getOwnPropertyDescriptor(holder, key);
+        const plain = d && 'value' in d ? spec.norm(d.value) : null;
+        const own = spec.norm(ownerObj[ok]);
+        // Primeira vez (save antigo ou estado novo): o 1º espelho com valor decide quando seedFrom
+        // é 'mirror' (o jogo antigo tratava esse campo como verdade); depois, o dono vale.
+        if (!seeds[spec.id] && spec.seedFrom === 'mirror' && plain !== null) { ownerObj[ok] = plain; seeds[spec.id] = 1; }
+        else if (own === null) ownerObj[ok] = plain !== null ? plain : 100;
+        mirror(holder, key, ownerObj, ok, spec.norm);
+      });
+      seeds[spec.id] = 1;
+    });
+  }
+
+  /** Rótulo de postura pela nota de reputação (antes calculado pelo UVP_WORLD_SYNC). */
+  function stanceOf(score) {
+    const n = Number(score) || 0;
+    return n >= 20 ? 'Temido/Respeitado' : n >= 5 ? 'Notado' : n <= -10 ? 'Hostil' : 'Desconhecido';
+  }
+
+  /** Reputação por mar: dono enginesV6.social.globalReputation[mar]; regionReputations[i].score espelha. */
+  function installReputation(target) {
+    const soc = pick(target, ['enginesV6', 'social']);
+    if (!soc || !Array.isArray(target.regionReputations)) return;
+    if (!soc.globalReputation || typeof soc.globalReputation !== 'object') soc.globalReputation = {};
+    const rep = soc.globalReputation;
+    const seeds = seeded(target);
+    target.regionReputations.forEach(entry => {
+      if (!entry || !entry.region) return;
+      const region = String(entry.region);
+      const d = Object.getOwnPropertyDescriptor(entry, 'score');
+      if (d && d.get && d.get[MARK] && d.get.owner === rep) return;
+      const plain = d && 'value' in d ? Number(d.value) : NaN;
+      // O jogo antigo copiava a nota legada para o motor a cada cena: num save antigo, ela vale.
+      if ((!seeds.reputacao && Number.isFinite(plain)) || typeof rep[region] !== 'number') rep[region] = Number.isFinite(plain) ? plain : 0;
+      const get = function () { return rep[region]; };
+      get[MARK] = true;
+      get.owner = rep;
+      Object.defineProperty(entry, 'score', {
+        configurable: true, enumerable: true, get,
+        set(v) { const n = Number(v); if (Number.isFinite(n)) rep[region] = Math.max(-100, Math.min(100, Math.round(n))); }
+      });
+      const sget = function () { return stanceOf(rep[region]); };
+      sget[MARK] = true;
+      Object.defineProperty(entry, 'stance', { configurable: true, enumerable: true, get: sget, set() {} });
+    });
+    seeds.reputacao = 1;
+    // Influência regional do painel sistêmico é a reputação no mar atual (leitura).
+    const dip = pick(target, ['sys5Engines', 'diplomacy']);
+    if (dip) {
+      const dd = Object.getOwnPropertyDescriptor(dip, 'regionalInfluence');
+      if (!(dd && dd.get && dd.get[MARK])) {
+        const iget = function () {
+          const sea = (target.meta && target.meta.startingSea) || 'East Blue';
+          return Number(rep[sea]) || 0;
+        };
+        iget[MARK] = true;
+        Object.defineProperty(dip, 'regionalInfluence', { configurable: true, enumerable: true, get: iget, set() {} });
+      }
+    }
+  }
+
+  /** Ferimento é um registro só (state.injuries); a lista de sequelas do combate é leitura dele. */
+  function permanentLabels(target) {
+    return (Array.isArray(target.injuries) ? target.injuries : [])
+      .filter(inj => inj && typeof inj === 'object' && (inj.permanent || String(inj.severity || '').toLowerCase() === 'permanente')
+        && /^capit/i.test(String(inj.target || 'Capitão')))
+      .map(inj => String(inj.label || inj.name || 'Sequela'));
+  }
+
+  function installInjuries(target) {
+    const combat = pick(target, ['enginesV6', 'combat']);
+    if (!combat) return;
+    const d = Object.getOwnPropertyDescriptor(combat, 'permanentInjuries');
+    if (d && d.get && d.get[MARK]) return;
+    if (!Array.isArray(target.injuries)) target.injuries = [];
+    const absorb = (list) => {
+      // Save antigo: sequela que só existia no combate entra no registro único.
+      (Array.isArray(list) ? list : []).forEach(txt => {
+        const label = String(txt || '').replace(/\s*·\s*Dia\s+\d+\s*$/, '').trim();
+        if (!label || permanentLabels(target).some(l => l.toLowerCase() === label.toLowerCase())) return;
+        target.injuries.push({ id: 'INJ-LEGADO-' + (target.injuries.length + 1), target: 'Capitão', label, part: 'corpo', severity: 'permanente', permanent: true, daysRemaining: null, cause: 'SAVE_ANTIGO' });
+      });
+    };
+    if (d && 'value' in d) absorb(d.value);
+    const get = function () { return permanentLabels(target); };
+    get[MARK] = true;
+    Object.defineProperty(combat, 'permanentInjuries', { configurable: true, enumerable: true, get, set: absorb });
+  }
+
+  /** Materiais da forja são linhas do inventário do navio; craft.inventory é a vista código→quantidade. */
+  const CRAFT_CODE = /^(ITEM|RESINA|MAT)-[A-Z0-9-]+$/;
+  function inventoryView(target) {
+    const list = () => (Array.isArray(target.shipInventory) ? target.shipInventory : (target.shipInventory = []));
+    const find = (code) => list().find(it => it && String(it.id || '').toUpperCase() === code);
+    const label = (code) => {
+      const eng = (typeof window !== 'undefined' && window.UVP_ENGINES_V6 && typeof window.UVP_ENGINES_V6.getEntityReadOnly === 'function')
+        ? window.UVP_ENGINES_V6.getEntityReadOnly(code) : null;
+      return eng && eng.name ? eng.name : code;
+    };
+    const setQty = (code, n) => {
+      const qty = Math.max(0, Math.round(Number(n) || 0));
+      const arr = list();
+      const i = arr.findIndex(it => it && String(it.id || '').toUpperCase() === code);
+      if (i >= 0) { if (qty > 0) arr[i].qty = qty; else arr.splice(i, 1); }
+      else if (qty > 0) arr.push({ id: code, item: label(code), qty, note: 'Material de forja' });
+    };
+    const keys = () => list().filter(it => it && CRAFT_CODE.test(String(it.id || '').toUpperCase())).map(it => String(it.id).toUpperCase());
+    return new Proxy({}, {
+      get(_, k) {
+        if (typeof k !== 'string') return undefined;
+        if (k === 'toJSON') return () => keys().reduce((o, c) => { o[c] = Number(find(c).qty) || 0; return o; }, {});
+        const it = find(k.toUpperCase());
+        return it ? Number(it.qty) || 0 : undefined;
+      },
+      set(_, k, v) { if (typeof k === 'string') setQty(k.toUpperCase(), v); return true; },
+      deleteProperty(_, k) { if (typeof k === 'string') setQty(k.toUpperCase(), 0); return true; },
+      has(_, k) { return typeof k === 'string' && Boolean(find(k.toUpperCase())); },
+      ownKeys() { return keys(); },
+      getOwnPropertyDescriptor(_, k) {
+        const it = typeof k === 'string' ? find(k.toUpperCase()) : null;
+        return it ? { configurable: true, enumerable: true, writable: true, value: Number(it.qty) || 0 } : undefined;
+      }
+    });
+  }
+
+  function installInventory(target) {
+    const craft = pick(target, ['enginesV6', 'craft']);
+    if (!craft) return;
+    const d = Object.getOwnPropertyDescriptor(craft, 'inventory');
+    if (d && d.get && d.get[MARK]) return;
+    const view = inventoryView(target);
+    const absorb = (obj) => {
+      // Save antigo: o maior valor entre as duas cópias vale (nada some do jogador).
+      Object.keys(obj && typeof obj === 'object' ? obj : {}).forEach(code => {
+        const up = String(code).toUpperCase();
+        const n = Number(obj[code]) || 0;
+        if (n > (view[up] || 0)) view[up] = n;
+      });
+    };
+    if (d && 'value' in d) absorb(d.value);
+    const get = function () { return view; };
+    get[MARK] = true;
+    Object.defineProperty(craft, 'inventory', { configurable: true, enumerable: true, get, set: absorb });
+  }
+
+  // --- Local atual: um mapa só (o atlas de ilhas). Dono: state.islandCode (código da ilha). ---
+  // state.currentIsland, meta.location, meta.startingSea (mar atual) e enginesV6.voyage.currentLocId
+  // são leituras dele. Antes, o capitão começava na EB-001 enquanto a viagem dizia LOC-001.
+  let atlas = null;
+  const atlasIdx = { code: new Map(), loc: new Map(), name: new Map() };
+  const islandViews = new Map();
+
+  /**
+   * Registra o atlas (ALL_ISLANDS). Chamado uma vez, logo depois que o atlas é gerado.
+   * @param {object[]} list ilhas do atlas
+   */
+  function setAtlas(list) {
+    atlas = Array.isArray(list) ? list : null;
+    ['code', 'loc', 'name'].forEach(k => atlasIdx[k].clear());
+    islandViews.clear();
+    (atlas || []).forEach(isl => {
+      atlasIdx.code.set(String(isl.code).toUpperCase(), isl);
+      if (isl.locId) atlasIdx.loc.set(String(isl.locId).toUpperCase(), isl);
+      atlasIdx.name.set(String(isl.name).toLowerCase(), isl);
+    });
+  }
+
+  /**
+   * Acha uma ilha do atlas por código (EB-001), local da campanha (LOC-001) ou nome.
+   * Aceita também um objeto de ilha (antigo ou novo).
+   * @param {string|object} ref
+   * @returns {object|null} a ilha do atlas (não copie para gravar: grave o código)
+   */
+  function findIsland(ref) {
+    if (!atlas || ref === null || ref === undefined) return null;
+    if (typeof ref === 'object') return findIsland(ref.code) || findIsland(ref.locId) || findIsland(ref.name);
+    const raw = String(ref).trim();
+    if (!raw) return null;
+    const up = raw.toUpperCase();
+    const loc = up.match(/LOC-\d{3}/);
+    return atlasIdx.code.get(up) || atlasIdx.loc.get(up) || (loc ? atlasIdx.loc.get(loc[0]) : null) || atlasIdx.name.get(raw.toLowerCase()) || null;
+  }
+
+  /** Cópia estável da ilha para leitura em state.currentIsland (uma por código). */
+  function islandView(code) {
+    const isl = atlasIdx.code.get(String(code || '').toUpperCase()) || (atlas && atlas[0]);
+    if (!isl) return null;
+    if (!islandViews.has(isl.code)) islandViews.set(isl.code, Object.assign({}, isl));
+    return islandViews.get(isl.code);
+  }
+
+  function plainValue(holder, key) {
+    const d = holder ? Object.getOwnPropertyDescriptor(holder, key) : null;
+    return d && 'value' in d ? d.value : undefined;
+  }
+
+  function locationAccessor(holder, key, target, read, write) {
+    if (!holder || typeof holder !== 'object') return;
+    const d = Object.getOwnPropertyDescriptor(holder, key);
+    if (d && d.get && d.get[MARK] && d.get.owner === target) return;
+    const get = function () { return read(islandView(target.islandCode)); };
+    get[MARK] = true;
+    get.owner = target;
+    Object.defineProperty(holder, key, { configurable: true, enumerable: true, get, set: write });
+  }
+
+  function installLocation(target) {
+    if (!atlas || !atlas.length) return;
+    const seeds = seeded(target);
+    if (!atlasIdx.code.has(String(target.islandCode || '').toUpperCase())) {
+      // Save antigo ou estado novo: a ilha atual que o jogo mostrava decide; sem ela, a ilha inicial.
+      const from = findIsland(target.islandCode) || findIsland(plainValue(target, 'currentIsland')) || findIsland(plainValue(target.meta, 'location'));
+      target.islandCode = (from || atlas[0]).code;
+    }
+    const moveTo = (ref) => { const isl = findIsland(ref); if (isl) target.islandCode = isl.code; };
+    locationAccessor(target, 'currentIsland', target, isl => isl, moveTo);
+    locationAccessor(target.meta, 'location', target, isl => (isl ? isl.name : ''), moveTo);
+    // O mar atual é o mar da ilha; escrever só o mar não move o navio.
+    locationAccessor(target.meta, 'startingSea', target, isl => (isl ? isl.sea : 'East Blue'), () => {});
+    locationAccessor(pick(target, ['enginesV6', 'voyage']), 'currentLocId', target, isl => (isl ? (isl.locId || isl.code) : 'LOC-001'), moveTo);
+    seeds.local = 1;
+  }
+
+  /**
+   * Instala todos os espelhos que já têm dono no estado. Idempotente e barato: roda no boot, no
+   * ensureState dos motores, depois de carregar save e depois de rollback de transação.
+   * @param {object} target o objeto de estado do jogo
+   */
+  function install(target) {
+    if (!target || typeof target !== 'object') return false;
+    installScalars(target);
+    installReputation(target);
+    installInjuries(target);
+    installInventory(target);
+    installLocation(target);
+    return true;
+  }
+
+  /** Relatório (para teste e diagnóstico): quem é dono de quê e se o espelho está ativo. */
+  function report(target) {
+    const t = target || (typeof state !== 'undefined' ? state : null);
+    if (!t) return [];
+    const out = [];
+    SCALARS.forEach(spec => spec.mirrors.forEach(([path, key]) => {
+      const holder = pick(t, path);
+      const d = holder ? Object.getOwnPropertyDescriptor(holder, key) : null;
+      out.push({ slice: spec.id, owner: spec.owner[0].concat(spec.owner[1]).join('.'), mirror: path.concat(key).join('.'), active: Boolean(d && d.get && d.get[MARK]) });
+    }));
+    const rr = Array.isArray(t.regionReputations) ? t.regionReputations[0] : null;
+    const rd = rr ? Object.getOwnPropertyDescriptor(rr, 'score') : null;
+    out.push({ slice: 'reputacao', owner: 'enginesV6.social.globalReputation[mar]', mirror: 'regionReputations[].score', active: Boolean(rd && rd.get && rd.get[MARK]) });
+    const cd = pick(t, ['enginesV6', 'combat']) ? Object.getOwnPropertyDescriptor(t.enginesV6.combat, 'permanentInjuries') : null;
+    out.push({ slice: 'ferimentos', owner: 'injuries', mirror: 'enginesV6.combat.permanentInjuries', active: Boolean(cd && cd.get && cd.get[MARK]) });
+    const id = pick(t, ['enginesV6', 'craft']) ? Object.getOwnPropertyDescriptor(t.enginesV6.craft, 'inventory') : null;
+    out.push({ slice: 'inventario', owner: 'shipInventory', mirror: 'enginesV6.craft.inventory', active: Boolean(id && id.get && id.get[MARK]) });
+    [['currentIsland', t], ['meta.location', t.meta], ['meta.startingSea', t.meta], ['enginesV6.voyage.currentLocId', pick(t, ['enginesV6', 'voyage'])]].forEach(([name, holder]) => {
+      const key = name.split('.').pop();
+      const d = holder ? Object.getOwnPropertyDescriptor(holder, key) : null;
+      out.push({ slice: 'local', owner: 'islandCode', mirror: name, active: Boolean(d && d.get && d.get[MARK]) });
+    });
+    return out;
+  }
+
+  return Object.freeze({ install, report, stanceOf, setAtlas, findIsland, SCALARS });
+})();
+UVP_SLICES.install(state);
+if (typeof window !== 'undefined') window.UVP_SLICES = UVP_SLICES;
+
+const ALL_ISLANDS = generateIslandsCatalog(); // ISLANDS_TOTAL registros (cotas de SEA_QUOTAS + ilhas de marco)
+// O local atual só existe depois do atlas: registra e instala o espelho de local.
+UVP_SLICES.setAtlas(ALL_ISLANDS);
+UVP_SLICES.install(state);
 let codexFilter = { sea: 'Todas', culture: 'Todas', kind: 'Todas', tier: 'Todos', q: '', page: 1 };
 let speechSynthState = { playing: false, paused: false, rate: 1, index: 0, chunks: [] };
 let autoTickTimer = null;

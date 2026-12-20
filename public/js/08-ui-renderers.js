@@ -1985,8 +1985,8 @@ function renderLocal() {
             <option value="sea" ${state.meta.mode === 'sea' ? 'selected' : ''}>Em mar aberto</option>
           </select>
           <select id="local-pick-island" class="max-w-[210px] px-2.5 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-xs text-slate-100">
-            <option value="">Ir para ilha do Códex...</option>
-            ${ALL_ISLANDS.slice(0, 60).map(i => `<option value="${i.code}">${i.code} — ${esc(i.name)} (${i.sea})</option>`).join('')}
+            <option value="">${state.enginesV6 && state.enginesV6.voyage && state.enginesV6.voyage.active ? 'Navio em viagem' : 'Zarpar para...'}</option>
+            ${(window.UVP_VOYAGE_ENGINE && typeof window.UVP_VOYAGE_ENGINE.suggestDestinations === 'function' ? window.UVP_VOYAGE_ENGINE.suggestDestinations() : []).map(d => `<option value="${esc(d.code)}">${esc(d.name)} · ${esc(d.region)} (${d.days}d)</option>`).join('')}
           </select>
         </div>
       </div>
@@ -2041,10 +2041,12 @@ function renderLocal() {
     saveState(); (typeof renderLocalV2 === 'function' ? renderLocalV2() : renderLocal());
   };
   document.getElementById('local-pick-island').onchange = e => {
+    // Mapa único: escolher ilha zarpa de verdade (dias, água, comida e risco); não teleporta.
     const code = e.target.value;
-    if (!code) return;
-    const found = ALL_ISLANDS.find(i => i.code === code);
-    if (found) setCurrentIsland(found);
+    if (!code || !window.UVP_VOYAGE_ENGINE) return;
+    const r = window.UVP_VOYAGE_ENGINE.startVoyage(null, code, false);
+    if (typeof showToast === 'function') showToast(r.ok ? `Zarpando para ${r.voyage.toName} (${r.voyage.daysRemaining} dia(s) de mar).` : (r.msg || 'Viagem recusada.'), r.ok ? 'ok' : 'err');
+    (typeof renderLocalV2 === 'function' ? renderLocalV2() : renderLocal());
   };
 }
 
@@ -2555,7 +2557,6 @@ function renderMecanicas() {
         state.meta.berries -= lot.price;
         const itemEntry = ensureItemProfile({ id: 'inv-' + lot.id, item: lot.item, kind: lot.kind || 'Mercado Negro', qty: 1, note: 'Comprado no Mercado Negro.', background: lot.background, description: lot.description, traits: lot.traits, historyLog: [...(lot.historyLog || []), { day: state.worldDay, text: 'Adquirido no Mercado Negro.' }] }, lot.item, lot.kind);
         state.shipInventory.unshift(itemEntry);
-        if (typeof window !== 'undefined' && window.UVP_WORLD_SYNC) window.UVP_WORLD_SYNC.syncInventory('ship');
         state.reputationAxes.streetCred += 2;
         state.blackMarketLots.splice(idx, 1);
         addLedger('MERCADO', `Compra clandestina: ${lot.item} (${fmtBerries(lot.price)}).`);
@@ -2704,7 +2705,6 @@ function renderMecanicas() {
         let note = `Dia ${state.worldDay}: ${sv.weather} (-8% água, -7% rações).`;
         if (sv.weather === 'Tempestade Ciclônica') {
           state.meta.hull = Math.max(10, state.meta.hull - 9);
-          if (typeof window !== 'undefined' && window.UVP_WORLD_SYNC) window.UVP_WORLD_SYNC.syncShipHull('meta');
           sv.stormRisk = Math.min(95, sv.stormRisk + 20);
           note += ' Casco -9% pela tempestade!';
         } else if (sv.weather === 'Chuva Forte') {
@@ -2739,7 +2739,7 @@ function renderMecanicas() {
       execute: (tx) => {
         if (state.meta.berries < 3000) return { ok: false, msg: 'Berries insuficientes!' };
         state.meta.berries -= 3000;
-        sv.water = 100; sv.rations = 100;
+        sv.water = 100;
         state.meta.supplies = 100;
         sv.log.unshift(`Dia ${state.worldDay}: Água e rações reabastecidos em 100%.`);
         addLedger('SUPRIMENTOS', 'Reabastecimento completo no porto (-3.000 B$).');

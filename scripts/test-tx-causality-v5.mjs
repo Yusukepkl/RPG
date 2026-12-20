@@ -228,8 +228,10 @@ t('11. Morte de NPC propaga entre 6 motores e impede movimento futuro', () => {
 t('12. Destruição de ilha fecha economia, evacua NPCs e bloqueia rotas', () => {
   const r = sb.window.UVP_CAUSALITY_ENGINE.executeIslandDestruction({ locId: 'LOC-012', causeText: 'Erupção anômala', worldDay: 6 });
   assert.equal(r.ok, true);
+  vm.runInContext("state.enginesV6.voyage.currentLocId = 'LOC-001'", sb); // o navio parte de onde está
   const voy = sb.window.UVP_VOYAGE_ENGINE.startVoyage('LOC-001', 'LOC-012', false);
   assert.equal(voy.ok, false);
+  assert.equal(voy.blockedByCausality, true);
   assert.equal(voy.blockedByCausality, true);
 });
 

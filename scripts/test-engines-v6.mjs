@@ -215,13 +215,13 @@ check('P2 UVP_CRAFT_ENGINE enforces wear, multicultural recipe & ITEM-001 1/1 lo
 // 8. P2 UVP_VOYAGE_ENGINE
 check('P2 UVP_VOYAGE_ENGINE consumes water/food, tracks fatigue & arrives at destination', () => {
   const plan = sandbox.window.UVP_VOYAGE_ENGINE.planVoyage('LOC-001', 'LOC-012');
-  assert.equal(plan.days, 3);
+  assert.equal(plan.days, 2); // ilhas vizinhas na East Blue: VOYAGE_TUNING.regions['East Blue'].baseDays
+  vm.runInContext("state.enginesV6.voyage.currentLocId = 'LOC-001'", sandbox); // o navio parte de onde está
   const w0 = vm.runInContext('state.survivalState.water', sandbox);
   const s = sandbox.window.UVP_VOYAGE_ENGINE.startVoyage('LOC-001', 'LOC-012', false);
   assert.equal(s.ok, true);
-  sandbox.window.UVP_VOYAGE_ENGINE.advanceVoyageDay();
-  sandbox.window.UVP_VOYAGE_ENGINE.advanceVoyageDay();
-  const last = sandbox.window.UVP_VOYAGE_ENGINE.advanceVoyageDay();
+  let last = null;
+  for (let d = 0; d < plan.days; d++) last = sandbox.window.UVP_VOYAGE_ENGINE.advanceVoyageDay();
   assert.equal(last.arrived, true);
   assert.equal(sandbox.window.UVP_VOYAGE_ENGINE.getState().currentLocId, 'LOC-012');
   assert.ok(vm.runInContext('state.survivalState.water', sandbox) < w0);
@@ -231,7 +231,8 @@ check('P2 UVP_VOYAGE_ENGINE consumes water/food, tracks fatigue & arrives at des
 check('P3 UVP_DIRECTOR_ENGINE avoids repetition & respects permanent injuries', () => {
   sandbox.window.UVP_DIRECTOR_ENGINE.recordBeat('combate', 35);
   sandbox.window.UVP_DIRECTOR_ENGINE.recordBeat('combate', 35);
-  sandbox.window.UVP_DIRECTOR_ENGINE.syncInjury('Cicatriz permanente no ombro');
+  vm.runInContext("addInjury('Capitão', 'Cicatriz permanente no ombro', { part: 'ombro', severity: 'permanente' })", sandbox);
+  sandbox.window.UVP_DIRECTOR_ENGINE.syncInjury();
   const rec = sandbox.window.UVP_DIRECTOR_ENGINE.recommendNextBeat();
   assert.equal(rec.respectInjuries, true);
   assert.notEqual(rec.beat, 'combate');

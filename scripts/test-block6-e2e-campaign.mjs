@@ -250,8 +250,8 @@ try {
       // Concede fundos iniciais para seguro marítimo ORG-001 real
       state.meta.berries = 25000;
       const tradeRes = window.UVP_ECON_ENGINE.buyInsuranceOrg001('LOC-001', 120000);
-      // Inicia viagem marítima real e avança 1 dia pela narrativa transacional
-      const vStart = window.UVP_VOYAGE_ENGINE.startVoyage('LOC-001', 'LOC-002', 3);
+      // Inicia viagem marítima real (da ilha atual, dentro do mar inicial) e avança 1 dia pela narrativa
+      const vStart = window.UVP_VOYAGE_ENGINE.startVoyage(null, 'LOC-012', false);
       const waterBefore = state.survivalState ? state.survivalState.water : 100;
       const suppliesBefore = state.meta.supplies;
       const daysBefore = window.UVP_VOYAGE_ENGINE.getState().active.daysRemaining;
@@ -310,7 +310,7 @@ try {
       const hpAfter = window.UVP_COMBAT_RESOLVER.getActorVitals('NPC-001').hp;
 
       // Registra ferimento permanente real
-      state.enginesV6.combat.permanentInjuries.push('Corte profundo no antebraço direito');
+      addInjury('Capitão', 'Corte profundo no antebraço direito', { part: 'braço', severity: 'permanente' });
 
       // Executa morte causal de NPC-001
       const death = window.UVP_CAUSALITY_ENGINE.executeNpcDeath({

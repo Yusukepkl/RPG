@@ -103,7 +103,7 @@ const CREW_COMPOSITION_RULES = Object.freeze({
 });
 
 function crewSubclassKey(classId, subclass) {
-  const norm = (x) => String(x || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim().toLowerCase();
+  const norm = UVP_UTIL.norm;
   return norm(classId) + '/' + norm(subclass);
 }
 
@@ -1330,6 +1330,8 @@ function ensureTripV2State() {
       postos: { label: 'Postos da tripulação', val: 100, note: 'Cada tripulante age por conta própria no seu posto.', next: 'Distribuir conforme o bando crescer.' }
     };
   }
+  // Casco, vela e mantimentos do painel são espelhos dos donos (UVP_SLICES, módulo 01).
+  if (typeof UVP_SLICES !== 'undefined') UVP_SLICES.install(state);
 }
 
 /**
@@ -5920,6 +5922,11 @@ const ARC1_RULES = Object.freeze({
     Object.freeze({ id: 'tesouro', label: 'O tesouro guardado pelo antagonista' }),
     Object.freeze({ id: 'gancho', label: 'Zarpar na maré cheia, para fora do mar inicial' })
   ]),
+  /**
+   * Com o arco 1 ativo, a viagem fica no mar inicial: sair dele é o marco 'gancho' (zarpar na maré
+   * cheia, UVP_ARC1.depart). Navegar entre ilhas do mesmo mar continua livre.
+   */
+  voyageLockedToStartSea: true,
   /** Ritmo em número de cenas: quando o diretor garante que a oportunidade aparece. */
   pacing: Object.freeze({
     rivalLatestScene: 3,        // a rival aparece no máximo na 3ª cena

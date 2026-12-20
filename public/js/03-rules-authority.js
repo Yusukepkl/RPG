@@ -473,16 +473,9 @@ function purgeFictionalTestScenes() {
         .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
         .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
     },
-    normalizeSearch(str) {
-      return String(str || '')
-        .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
-        .toLowerCase().trim();
-    },
-    escapeHtml(str) {
-      return String(str == null ? '' : str)
-        .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
-        .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
-    },
+    // Mesmas funções de UVP_UTIL (módulo 01), com os nomes antigos desta fachada.
+    normalizeSearch: UVP_UTIL.norm,
+    escapeHtml: UVP_UTIL.escHtml,
     result(ok, changed = false, reason = '', data = null) {
       return { ok: Boolean(ok), changed: Boolean(changed), reason: String(reason || ''), data };
     }
@@ -882,6 +875,7 @@ function purgeFictionalTestScenes() {
   // B01-I001: Public frozen namespace facade
   window.UVP = Object.freeze({
     version: '5.0.0',
+    util: UVP_UTIL,
     tabs: VALID_TABS,
     isValidTab,
     createId,
@@ -3513,13 +3507,9 @@ function purgeFictionalTestScenes() {
   }
 
   // B02-I020: SHA-256 opcional via Web Crypto API
+  // O hash é o de UVP_UTIL (JavaScript puro, funciona sem Web Crypto); a assinatura async fica.
   async function sha256Hex(text) {
-    const cryptoObj = (typeof crypto !== 'undefined' && crypto && crypto.subtle) ? crypto : null;
-    if (!cryptoObj) return { ok: false, supported: false, hex: null };
-    const enc = new TextEncoder().encode(String(text || ''));
-    const buf = await cryptoObj.subtle.digest('SHA-256', enc);
-    const hex = Array.from(new Uint8Array(buf)).map((b) => b.toString(16).padStart(2, '0')).join('');
-    return { ok: true, supported: true, hex };
+    return { ok: true, supported: true, hex: UVP_UTIL.sha256Hex(String(text || '')) };
   }
 
   // B02-I022: Validação de unicidade de IDs ao importar coleções críticas
@@ -3674,7 +3664,7 @@ function purgeFictionalTestScenes() {
 
   // B02-I042: Bateria de fuzzing de segurança (XSS / Prototype Pollution / URL)
   function runSecurityFuzzSuite() {
-    const esc = (SEC.escapeAttr || (s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;')));
+    const esc = SEC.escapeAttr || UVP_UTIL.escHtml;
     const safeUrl = (SEC.safeUrl || (u => /^https?:\/\//i.test(String(u)) ? String(u) : ''));
     const deepSan = (SEC.deepSanitize || (o => o));
     const cases = [
@@ -3778,7 +3768,7 @@ function purgeFictionalTestScenes() {
   'use strict';
   const UVP = window.UVP || {};
   const SEC = window.UVP_SEC || {};
-  const esc = (s) => (SEC.escapeAttr ? SEC.escapeAttr(s) : String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;'));
+  const esc = (s) => (SEC.escapeAttr ? SEC.escapeAttr(s) : UVP_UTIL.escHtml(s));
 
   // B03-I004: Modal de erro recuperável (HTML seguro via data-action)
   function buildRecoverableErrorModalHtml(err) {
@@ -4674,7 +4664,7 @@ function purgeFictionalTestScenes() {
   // B05-I040: Ficha imprimível do capitão em HTML limpo
   function buildPrintableCaptainSheetHtml(st) {
     const s = st && typeof st === 'object' ? st : {};
-    const esc = (x) => String(x == null ? '' : x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+    const esc = UVP_UTIL.escHtml;
     const name = esc((s.captain && s.captain.name) || 'Capitão sem nome');
     const day = Number(s.worldDay) || 1;
     const scene = Number(s.sceneNumber) || 0;

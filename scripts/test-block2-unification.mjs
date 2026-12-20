@@ -138,7 +138,7 @@ t('03. Operações aninhadas entram na transação pai (nestedJoins > 0) sem dup
   const beforeJoins = sb.window.UVP_TRANSACTION_ENGINE.getStats().nestedJoins;
   const resFake = sb.window.UVP_ECON_ENGINE.inspectItemForCounterfeit('ITEM-015', true);
   assert.equal(resFake.ok, true);
-  const resVoy = sb.window.UVP_VOYAGE_ENGINE.startVoyage('LOC-001', 'LOC-002', true);
+  const resVoy = sb.window.UVP_VOYAGE_ENGINE.startVoyage(null, 'LOC-002', true);
   assert.equal(resVoy.ok, true);
   const afterJoins = sb.window.UVP_TRANSACTION_ENGINE.getStats().nestedJoins;
   assert.ok(afterJoins >= beforeJoins + 2, `esperava >= ${beforeJoins + 2} nestedJoins, veio ${afterJoins}`);

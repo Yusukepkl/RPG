@@ -17,13 +17,8 @@
     'Inferno': 9
   });
 
-  function escHtml(v) {
-    return String(v == null ? '' : v)
-      .replace(/&/g, '&amp;')
-      .replace(/</g, '&lt;')
-      .replace(/>/g, '&gt;')
-      .replace(/"/g, '&quot;');
-  }
+  // Utilidades comuns: UVP_UTIL (módulo 01).
+  const escHtml = UVP_UTIL.escHtml;
 
   function deepFreezeCheck(obj, seen) {
     if (!obj || typeof obj !== 'object') return obj;
@@ -146,9 +141,7 @@
     if (typeof addLedger === 'function') addLedger(tag, msg);
   }
 
-  function safeToast(msg, kind) {
-    if (typeof showToast === 'function') showToast(msg, kind || 'info');
-  }
+  const safeToast = UVP_UTIL.safeToast;
 
   function safeUpdateHeader() {
     if (typeof updateHeader === 'function') updateHeader();
@@ -352,7 +345,7 @@
       gear: emptyGearState(),
       npcWorld: { strawHat: { relation: 'neutro', history: [] }, rareAppearances: [] },
       voyage: {
-        currentLocId: 'LOC-001',
+        // currentLocId é leitura do local atual (state.islandCode, UVP_SLICES); não mora aqui.
         active: null,
         completed: [],
         crewFatigue: 10
@@ -388,6 +381,8 @@
     // Relógio único: state.worldDay é apelido de v.worldSim.day (UVP_CLOCK, módulo 01).
     // Reinstalar é idempotente e alinha saves antigos em que os dois dias divergiam.
     if (typeof UVP_CLOCK !== 'undefined') UVP_CLOCK.install(state);
+    // Fatias duplicadas: o campo antigo vira espelho do dono (UVP_SLICES, módulo 01).
+    if (typeof UVP_SLICES !== 'undefined') UVP_SLICES.install(state);
     return v;
   }
 
@@ -660,7 +655,7 @@
           '</div>' +
           '<div class="p-3 rounded bg-slate-950 border border-slate-800 space-y-1.5">' +
             '<div class="font-semibold text-slate-200">Economia & Rivais em movimento</div>' +
-            '<div class="text-[11px] text-slate-300 tabular-nums">Porto atual: <strong>' + escHtml(econBrief ? econBrief.locId : 'LOC-001') + '</strong> · índice ' + (econBrief ? econBrief.effectiveMult : 1) + '×' + (v.econ.strikeActiveEvt004 ? ' · Aço +25% (EVT-004)' : '') + '</div>' +
+            '<div class="text-[11px] text-slate-300 tabular-nums">Porto atual: <strong>' + escHtml(econBrief ? econBrief.name : (state.meta.location || '')) + '</strong> · índice ' + (econBrief ? econBrief.effectiveMult : 1) + '×' + (v.econ.strikeActiveEvt004 ? ' · Aço +25% (EVT-004)' : '') + '</div>' +
             (activeNpcTrips.length
               ? activeNpcTrips.map(a => '<div class="text-[11px] text-slate-400">' + escHtml(a.id + ' ' + a.name) + ': ' + escHtml(a.locationId) + ' → ' + escHtml(a.destinationId) + ' (' + a.travelDaysLeft + 'd)</div>').join('')
               : '<div class="text-[11px] text-slate-400">16 agentes acompanhando metas locais nos portos.</div>') +
@@ -885,7 +880,6 @@
           injuries.push(addInjury(victimName, label, { part: 'tronco', severity: 'permanente', cause: 'COMBAT_EXTREME' }));
           if (def.id === 'PLAYER') {
             newInjury = label + ' · Dia ' + v.worldSim.day;
-            if (v.combat.permanentInjuries.length < 8 && !v.combat.permanentInjuries.includes(newInjury)) v.combat.permanentInjuries.push(newInjury);
             if (window.UVP_DIRECTOR_ENGINE) window.UVP_DIRECTOR_ENGINE.syncInjury(newInjury);
           }
         } else if (physicalDamageApplied >= injTune.temporaryAt) {
@@ -895,7 +889,6 @@
         if (atk.id === 'PLAYER' && v.combat.playerFatigue >= injTune.exhaustionAt) {
           injuries.push(addInjury('Capitão', 'Distensão por exaustão', { part: 'braço', severity: 'moderada', cause: 'COMBAT_EXHAUSTION' }));
         }
-        if (injuries.length && window.UVP_WORLD_SYNC) window.UVP_WORLD_SYNC.syncInjuries();
       }
 
       // 3. PHASE 2 — Interference Matrix (VOL05): cancelling mana/flux ONLY stops active energy/source; NEVER undoes Phase 1 damage!
@@ -999,7 +992,6 @@
       if (v.combat.history.length > 20) v.combat.history.length = 20;
 
       if (window.UVP_DIRECTOR_ENGINE) window.UVP_DIRECTOR_ENGINE.recordBeat('combate', 18);
-      if (window.UVP_WORLD_SYNC) window.UVP_WORLD_SYNC.syncFatigue('combat');
       safeLedger('COMBATE-V6', `Turno ${record.turn}: ${atk.id}→${def.id} (${record.technique}) · físico=${physicalDamageApplied} (preservado) · HP alvo=${defVital.hp}/${defVital.maxHp} · fluxo cancelado=${sourceCancelled ? 'sim' : 'não'}.`);
       recordCauseSafe('COMBAT_TURN', `Turno ${record.turn}: ${atk.id}→${def.id} (físico ${physicalDamageApplied}, HP ${defVital.hp}/${defVital.maxHp})`, v.worldSim.day, [atk.id, def.id, tech && tech.id].filter(Boolean), ['UVP_COMBAT_RESOLVER', 'UVP_CRAFT_ENGINE', 'UVP_DIRECTOR_ENGINE']);
       if (tx) tx.queueEvent('COMBAT_TURN_RESOLVED', { turn: record.turn, attackerId: atk.id, defenderId: def.id, physicalDamageApplied, totalDamage, defenderHpAfter: defVital.hp, defenderDefeated, defenderKilled, sourceCancelled }, { sourceEngine: 'UVP_COMBAT_RESOLVER' });
@@ -1016,7 +1008,6 @@
       v.combat.playerStamina = clamp(v.combat.playerStamina + 30, 0, 100);
       v.combat.playerMental = clamp(v.combat.playerMental + 25, 0, 100);
       if (window.UVP_DIRECTOR_ENGINE) window.UVP_DIRECTOR_ENGINE.recordBeat('respiro', -16);
-      if (window.UVP_WORLD_SYNC) window.UVP_WORLD_SYNC.syncFatigue('combat');
       if (tx) tx.queueEvent('PLAYER_RESTED', { fatigue: v.combat.playerFatigue, stamina: v.combat.playerStamina }, { sourceEngine: 'UVP_COMBAT_RESOLVER' });
       else safeSave();
       return { ok: true };
@@ -1245,7 +1236,7 @@
     const validTypes = ['favor', 'divida', 'traicao', 'promessa'];
     const kind = validTypes.includes(p.kind) ? p.kind : 'favor';
     const locId = String(p.locationId || v.voyage.currentLocId || 'LOC-001').toUpperCase();
-    const locEnt = getEntityReadOnly(locId);
+    const locEnt = getEntityReadOnly(locId) || atlasIsland(locId);
     const sea = String(p.sea || (locEnt && locEnt.sea) || 'East Blue');
     const witnessed = p.witnessed !== false;
     const weight = clamp(p.weight || (kind === 'traicao' ? -18 : kind === 'favor' ? 12 : kind === 'divida' ? -8 : 6), -40, 40);
@@ -1309,7 +1300,8 @@
       const v = ensureState();
       if (!v) return { local: 0, global: 0, worldAwarenessPct: 0, records: [] };
       const lId = String(locId || v.voyage.currentLocId || 'LOC-001').toUpperCase();
-      const s = sea || (getEntityReadOnly(lId) && getEntityReadOnly(lId).sea) || 'East Blue';
+      const ent = getEntityReadOnly(lId) || atlasIsland(lId);
+      const s = sea || (ent && ent.sea) || 'East Blue';
       return {
         locationId: lId,
         sea: s,
@@ -1349,10 +1341,59 @@
     return { ok: true, day };
   }
 
+  /**
+   * Economia de partida de uma ilha comum do atlas (as ilhas de marco nascem em buildDefaultV6State).
+   * Determinística pelo id da ilha; impostos e fiscalização seguem o mar e o tipo da ilha.
+   */
+  function atlasEconDefaults(atlasIsl) {
+    const sea = atlasIsl.sea || 'East Blue';
+    const n = Number(atlasIsl.id) || 1;
+    const naval = atlasIsl.islandType === 'marinha' || atlasIsl.islandType === 'qg_marinha';
+    return {
+      locId: String(atlasIsl.locId || atlasIsl.code).toUpperCase(),
+      code: atlasIsl.code,
+      name: atlasIsl.name,
+      sea,
+      baseMult: getSeaMult(sea),
+      priceMod: 1.0,
+      tariffPct: sea === 'West Blue' ? 6 : sea === 'East Blue' ? 5 : sea === 'Novo Mundo' ? 14 : sea === 'Inferno' ? 0 : 9,
+      inspectionRiskPct: naval ? 45 + (n % 20) : atlasIsl.islandType === 'sem_lei' ? 5 : 15 + ((n * 7) % 30),
+      org003Presence: atlasIsl.islandType === 'sem_lei' ? 40 : 10 + ((n * 11) % 20),
+      stocks: {
+        water: 60 + ((n * 5) % 30),
+        rations: 55 + ((n * 7) % 30),
+        steel: 30 + ((n * 3) % 35),
+        powder: 35 + ((n * 6) % 30),
+        resin: 10 + ((n * 2) % 10),
+        medicine: 30 + ((n * 4) % 25),
+        alloy: 0,
+        crystal: 0
+      }
+    };
+  }
+
+  /**
+   * Registro de economia de um lugar (LOC-xxx ou código do atlas). Ler não grava nada;
+   * create=true grava o registro quando uma ação precisa mudar estoque ou risco.
+   * @param {string} key LOC-xxx, código ou nome
+   * @param {boolean} [create]
+   */
+  function islandEconRecord(key, create) {
+    const v = ensureState();
+    if (!v) return null;
+    const atlasIsl = window.UVP_SLICES ? window.UVP_SLICES.findIsland(key) : null;
+    const k = atlasIsl ? String(atlasIsl.locId || atlasIsl.code).toUpperCase() : String(key || '').toUpperCase();
+    if (v.econ.islands[k]) return v.econ.islands[k];
+    if (!atlasIsl) return null;
+    const rec = atlasEconDefaults(atlasIsl);
+    if (create) v.econ.islands[k] = rec;
+    return rec;
+  }
+
   function getIslandEconomy(locId) {
     const v = ensureState();
     if (!v) return null;
-    const isl = v.econ.islands[String(locId || v.voyage.currentLocId || 'LOC-001').toUpperCase()];
+    const isl = islandEconRecord(locId || v.voyage.currentLocId, false);
     if (!isl) return null;
     const baseMult = getSeaMult(isl.sea);
     const effectiveMult = Number((baseMult * isl.priceMod).toFixed(2));
@@ -1452,6 +1493,7 @@
     seaMultipliers: SEA_MULT,
     stepDay: stepEconDay,
     getIslandEconomy,
+    ensureIslandRecord: (key) => islandEconRecord(key, true),
     buyInsuranceOrg001,
     runNavalInspection,
     inspectItemForCounterfeit
@@ -1471,13 +1513,8 @@
     if (!v) return;
     const key = ['hull', 'weapons', 'rigging'].includes(part) ? part : 'hull';
     return runTx('Desgaste de ' + key, ['UVP_CRAFT_ENGINE'], () => {
+      // wear.hull é o dono do casco: meta.hull, shipParts.casco e o painel leem daqui (UVP_SLICES).
       v.craft.wear[key] = clamp(v.craft.wear[key] - Math.max(1, Number(amount || 3)), 10, 100);
-      if (key === 'hull') {
-        if (state.meta && typeof state.meta.hull === 'number') {
-          state.meta.hull = Math.min(state.meta.hull, v.craft.wear.hull);
-        }
-        if (window.UVP_WORLD_SYNC) window.UVP_WORLD_SYNC.syncShipHull('craft');
-      }
       return { ok: true, part: key, wear: v.craft.wear[key] };
     }, { persist: false });
   }
@@ -1494,10 +1531,6 @@
       if ((state.meta.berries || 0) < cost) return { ok: false, msg: 'Saldo insuficiente para reparo (' + cost.toLocaleString('pt-BR') + ' B$).' };
       state.meta.berries -= cost;
       v.craft.wear[key] = clamp(v.craft.wear[key] + gain, 0, 100);
-      if (key === 'hull') {
-        if (state.meta) state.meta.hull = v.craft.wear.hull;
-        if (window.UVP_WORLD_SYNC) window.UVP_WORLD_SYNC.syncShipHull('craft');
-      }
       safeLedger('FORJA-V6', `Manutenção de ${key} (+${gain}%, custo ${cost.toLocaleString('pt-BR')} B$).`);
       recordCauseSafe('CRAFT_REPAIR', `Manutenção de ${key} (-${cost} B$)`, v.worldSim.day, [v.voyage.currentLocId], ['UVP_CRAFT_ENGINE', 'UVP_ECON_ENGINE']);
       if (tx) tx.queueEvent('CRAFT_REPAIRED', { part: key, value: v.craft.wear[key], cost }, { sourceEngine: 'UVP_CRAFT_ENGINE' });
@@ -1527,7 +1560,6 @@
       inv['RESINA-LOC-003'] -= 1;
       v.craft.gauntlet.unlockedBlueprint = true;
       v.craft.crafted.unshift({ day: v.worldSim.day, recipe: 'Liga ITEM-007 + Cristal ITEM-008 + Resina LOC-003', output: 'Componente de Manopla (1/1)' });
-      if (window.UVP_WORLD_SYNC) window.UVP_WORLD_SYNC.syncInventory('craft');
       safeLedger('FORJA-V6', 'Receita multicultural concluída — pronto para evoluir estágio da ITEM-001 (1/1).');
       recordCauseSafe('CRAFT_RECIPE', 'Receita multicultural concluída (ITEM-001 1/1)', v.worldSim.day, ['ITEM-001', 'ITEM-007', 'ITEM-008', 'LOC-003'], ['UVP_CRAFT_ENGINE']);
       if (tx) tx.queueEvent('CRAFT_RECIPE_DONE', { itemId: 'ITEM-001' }, { sourceEngine: 'UVP_CRAFT_ENGINE' });
@@ -1578,7 +1610,6 @@
       const allowed = ['ITEM-007', 'ITEM-008', 'RESINA-LOC-003'];
       if (!allowed.includes(matId)) return { ok: false, msg: 'Material inválido.' };
       v.craft.inventory[matId] = (v.craft.inventory[matId] || 0) + 1;
-      if (window.UVP_WORLD_SYNC) window.UVP_WORLD_SYNC.syncInventory('craft');
       if (tx) tx.queueEvent('MATERIAL_COLLECTED', { matId, qty: v.craft.inventory[matId] }, { sourceEngine: 'UVP_CRAFT_ENGINE' });
       else safeSave();
       return { ok: true, matId, qty: v.craft.inventory[matId] };
@@ -1600,62 +1631,94 @@
   // ---------------------------------------------------------------------------
   // 8. UVP_VOYAGE_ENGINE (P2 — Logística, Consumo Água/Comida, Fadiga & Rotas)
   // ---------------------------------------------------------------------------
+  /** Ilha do atlas por código, LOC-xxx, nome ou objeto (mapa único). */
+  function atlasIsland(ref) {
+    return window.UVP_SLICES ? window.UVP_SLICES.findIsland(ref) : null;
+  }
+  /** Chave de lugar usada por economia, NPCs e eventos: o LOC da ilha de marco ou o código. */
+  function placeKey(isl) {
+    return isl ? String(isl.locId || isl.code).toUpperCase() : '';
+  }
+
+  /**
+   * Rotas conhecidas do banco colossal (lore), com dias e riscos recalculados pelo atlas.
+   * Servem de sugestão; a viagem aceita qualquer par de ilhas do atlas (planVoyage).
+   */
   function getStructuredRoutes() {
     const db = getDb();
     const raw = (db && Array.isArray(db.routes)) ? db.routes : [];
     const list = [];
     raw.forEach((r, idx) => {
-      const fromId = parseLocId(r.from);
-      const toId = parseLocId(r.to);
-      const days = parseDays(r.travelTime);
-      const weatherRisk = /extrema/i.test(r.difficulty) ? 55 : /alta/i.test(r.difficulty) ? 35 : /m[ée]dia/i.test(r.difficulty) ? 20 : 12;
-      const ambushRisk = /novo mundo|extrema/i.test(r.difficulty) ? 45 : /pirataria|alta/i.test(r.difficulty) ? 30 : 14;
-      list.push({ id: 'RT-' + (idx + 1), fromId, toId, days, difficulty: r.difficulty, cargo: r.cargo, weatherRiskPct: weatherRisk, ambushRiskPct: ambushRisk });
-      // Safe return leg
-      list.push({ id: 'RT-' + (idx + 1) + 'R', fromId: toId, toId: fromId, days, difficulty: r.difficulty, cargo: r.cargo, weatherRiskPct: weatherRisk, ambushRiskPct: ambushRisk });
+      const from = atlasIsland(parseLocId(r.from));
+      const to = atlasIsland(parseLocId(r.to));
+      if (!from || !to) return;
+      const leg = voyageLegBetween(from, to);
+      if (!leg.ok) return;
+      const base = { days: leg.days, difficulty: leg.difficulty, cargo: r.cargo, weatherRiskPct: leg.weatherRiskPct, ambushRiskPct: leg.ambushRiskPct };
+      list.push(Object.assign({ id: 'RT-' + (idx + 1), fromId: placeKey(from), toId: placeKey(to), fromName: from.name, toName: to.name }, base));
+      list.push(Object.assign({ id: 'RT-' + (idx + 1) + 'R', fromId: placeKey(to), toId: placeKey(from), fromName: to.name, toName: from.name }, base));
     });
     return list;
   }
 
-  function planVoyage(fromLocId, toLocId) {
-    const f = String(fromLocId || 'LOC-001').toUpperCase();
-    const t = String(toLocId || 'LOC-012').toUpperCase();
-    const routes = getStructuredRoutes();
-    const found = routes.find(r => r.fromId === f && r.toId === t);
+  /**
+   * Plano de viagem entre duas ilhas do atlas (dias e riscos por região, VOYAGE_TUNING),
+   * ajustado pelas funções a bordo (CREW_CLASSES).
+   * @param {string|object} [fromRef] origem (padrão: ilha atual)
+   * @param {string|object} toRef destino: código (EB-012), LOC-xxx, nome ou ilha
+   */
+  function planVoyage(fromRef, toRef) {
+    const from = atlasIsland(fromRef || state.islandCode);
+    const to = atlasIsland(toRef);
+    if (!from || !to) return { ok: false, msg: 'Destino fora do atlas: ' + String(toRef || '?') + '.' };
+    const leg = voyageLegBetween(from, to);
+    if (!leg.ok) return { ok: false, msg: leg.msg };
+    const cargoRoute = getStructuredRoutes().find(r => r.fromId === placeKey(from) && r.toId === placeKey(to));
     // Funções a bordo mudam a travessia: navegador encurta e evita tempo ruim, vigia e timoneiro
     // evitam emboscadas, cozinheiro faz a comida render (CREW_CLASSES, módulo 02).
     const cm = (window.UVP_CREW_ENGINE && typeof window.UVP_CREW_ENGINE.getCrewModifiers === 'function') ? window.UVP_CREW_ENGINE.getCrewModifiers() : null;
     const minDays = (typeof CREW_CLASS_TUNING !== 'undefined') ? CREW_CLASS_TUNING.minVoyageDays : 1;
-    const baseDays = found ? found.days : 7;
+    const baseDays = leg.days;
     const days = Math.max(minDays, Math.round(baseDays * (cm ? cm.voyageDaysMult : 1)));
     const crewCount = Math.max(1, Array.isArray(state.crew) ? state.crew.length : 1);
     const waterNeeded = days * Math.max(4, Math.round(crewCount * 3));
     const foodNeeded = Math.round(days * Math.max(4, Math.round(crewCount * 3)) * (cm ? cm.foodMult : 1));
-    const weatherRiskPct = Math.round((found ? found.weatherRiskPct : 28) * (cm ? cm.weatherRiskMult : 1));
-    const ambushRiskPct = Math.round((found ? found.ambushRiskPct : 22) * (cm ? cm.ambushRiskMult : 1));
-    const econ = window.UVP_ECON_ENGINE.getIslandEconomy(t);
+    const econ = window.UVP_ECON_ENGINE.getIslandEconomy(placeKey(to));
     return {
-      fromLocId: f,
-      toLocId: t,
+      ok: true,
+      fromLocId: placeKey(from),
+      toLocId: placeKey(to),
+      fromCode: from.code,
+      toCode: to.code,
+      fromName: from.name,
+      toName: to.name,
+      path: leg.path,
       days,
-      difficulty: found ? found.difficulty : 'Rota aberta',
-      cargo: found ? found.cargo : 'Carga mista',
+      difficulty: leg.difficulty,
+      cargo: cargoRoute ? cargoRoute.cargo : 'Carga mista',
       waterNeeded,
       foodNeeded,
       baseDays,
       fatigueEstimate: days * Math.max(0, 6 + (cm ? cm.fatiguePerDay : 0)),
-      weatherRiskPct,
-      ambushRiskPct,
+      weatherRiskPct: Math.round(leg.weatherRiskPct * (cm ? cm.weatherRiskMult : 1)),
+      ambushRiskPct: Math.round(leg.ambushRiskPct * (cm ? cm.ambushRiskMult : 1)),
       crewEffects: cm ? cm.activeClasses.map(a => a.label) : [],
       suggestedInsurancePct: econ ? econ.insuranceRatePct : 3
     };
   }
 
-  function startVoyage(fromLocId, toLocId, withInsurance) {
+  /**
+   * Zarpa para uma ilha do atlas. O navio fica no mar até advanceVoyageDay zerar os dias.
+   * @param {string|object} [fromRef] origem (padrão: ilha atual)
+   * @param {string|object} toRef destino
+   * @param {boolean} withInsurance contrata seguro ORG-001
+   */
+  function startVoyage(fromRef, toRef, withInsurance) {
     const v = ensureState();
     if (!v) return { ok: false, msg: 'Estado indisponível.' };
-    const destKey = String(toLocId || '').toUpperCase();
-    const gate = rulesGateCheck('Partida de viagem para ' + destKey, { toLocId: destKey, fromLocId: fromLocId || v.voyage.currentLocId });
+    const dest = atlasIsland(toRef);
+    const destKey = dest ? placeKey(dest) : String(toRef || '').toUpperCase();
+    const gate = rulesGateCheck('Partida de viagem para ' + (dest ? dest.name : destKey), { toLocId: destKey, islandCode: dest ? dest.code : '', fromLocId: placeKey(atlasIsland(fromRef || state.islandCode)) });
     if (gate && gate.allowed === false) {
       return {
         ok: false,
@@ -1664,15 +1727,32 @@
         msg: gate.reason || ('Destino interditado: ' + destKey)
       };
     }
+    // Mapa único: o navio parte de onde está. Origem diferente da ilha atual seria teletransporte.
+    const here = atlasIsland(state.islandCode);
+    const asked = fromRef ? atlasIsland(fromRef) : here;
+    if (!asked || !here || asked.code !== here.code) {
+      return { ok: false, code: 'NOT_HERE', msg: 'O navio está em ' + (here ? here.name : 'lugar desconhecido') + '; a viagem parte daqui.' };
+    }
+    // Arco 1 ativo: sair do mar inicial é o próprio fim do arco (UVP_ARC1.depart na maré cheia).
+    const R1 = typeof ARC1_RULES !== 'undefined' ? ARC1_RULES : null;
+    if (R1 && R1.voyageLockedToStartSea && v.arc1 && v.arc1.status === 'ativo' && dest && here && regionOfPlace(dest) !== regionOfPlace(here)) {
+      return { ok: false, code: 'ARC1_ACTIVE', msg: 'O bando ainda não deixa ' + regionOfPlace(here) + ': o arco 1 termina quando ele zarpa na maré cheia, com os marcos cumpridos.' };
+    }
     return runTx('Partida de viagem', ['UVP_VOYAGE_ENGINE', 'UVP_ECON_ENGINE'], (tx) => {
-      if (v.voyage.active) return { ok: false, msg: 'Já existe uma viagem em andamento para ' + v.voyage.active.toLocId + '.' };
-      if (state.txInfra && state.txInfra.destroyedLocations && state.txInfra.destroyedLocations[destKey]) {
-        return { ok: false, blockedByCausality: true, msg: 'Destino interditado: ' + destKey + ' foi destruída.' };
+      if (v.voyage.active) return { ok: false, msg: 'Já existe uma viagem em andamento para ' + (v.voyage.active.toName || v.voyage.active.toLocId) + '.' };
+      if (window.UVP_WORLD_SYNC && window.UVP_WORLD_SYNC.isLocationDestroyed(dest || destKey)) {
+        return { ok: false, blockedByCausality: true, msg: 'Destino interditado: ' + (dest ? dest.name : destKey) + ' foi destruída.' };
       }
-      const plan = planVoyage(fromLocId || v.voyage.currentLocId, toLocId);
+      const plan = planVoyage(fromRef, toRef);
+      if (!plan.ok) return plan;
       v.voyage.active = {
         fromLocId: plan.fromLocId,
         toLocId: plan.toLocId,
+        fromCode: plan.fromCode,
+        toCode: plan.toCode,
+        fromName: plan.fromName,
+        toName: plan.toName,
+        path: plan.path,
         totalDays: plan.days,
         daysRemaining: plan.days,
         waterPerDay: Math.max(3, Math.round(plan.waterNeeded / plan.days)),
@@ -1687,9 +1767,9 @@
         const insRes = window.UVP_ECON_ENGINE.buyInsuranceOrg001(plan.fromLocId, 120000);
         if (insRes && insRes.ok === false) return insRes;
       }
-      safeLedger('VIAGEM-V6', `Partida: ${plan.fromLocId} → ${plan.toLocId} (${plan.days} dias · risco clima ${plan.weatherRiskPct}%).`);
-      recordCauseSafe('VOYAGE_DEPARTED', `Partida ${plan.fromLocId} → ${plan.toLocId}`, v.worldSim.day, [plan.fromLocId, plan.toLocId], ['UVP_VOYAGE_ENGINE', 'UVP_ECON_ENGINE']);
-      if (tx) tx.queueEvent('VOYAGE_DEPARTED', { fromLocId: plan.fromLocId, toLocId: plan.toLocId, days: plan.days }, { sourceEngine: 'UVP_VOYAGE_ENGINE' });
+      safeLedger('VIAGEM-V6', `Partida: ${plan.fromName} → ${plan.toName} (${plan.days} dias · risco clima ${plan.weatherRiskPct}%).`);
+      recordCauseSafe('VOYAGE_DEPARTED', `Partida ${plan.fromName} → ${plan.toName}`, v.worldSim.day, [plan.fromLocId, plan.toLocId], ['UVP_VOYAGE_ENGINE', 'UVP_ECON_ENGINE']);
+      if (tx) tx.queueEvent('VOYAGE_DEPARTED', { fromLocId: plan.fromLocId, toLocId: plan.toLocId, fromCode: plan.fromCode, toCode: plan.toCode, days: plan.days }, { sourceEngine: 'UVP_VOYAGE_ENGINE' });
       else safeSave();
       return { ok: true, voyage: v.voyage.active };
     });
@@ -1700,14 +1780,10 @@
     if (!v || !v.voyage.active) return { ok: false, msg: 'Nenhuma viagem ativa.' };
     return runTx('Avanço diário de viagem', ['UVP_VOYAGE_ENGINE', 'UVP_CRAFT_ENGINE'], (tx) => {
       const vg = v.voyage.active;
-      // Real water/food consumption & fatigue
-      if (state.survivalState) {
-        state.survivalState.water = clamp((state.survivalState.water || 100) - vg.waterPerDay, 0, 100);
-        state.survivalState.rations = clamp((state.survivalState.rations || 100) - vg.foodPerDay, 0, 100);
-      }
-      if (state.meta && typeof state.meta.supplies === 'number') {
-        state.meta.supplies = clamp(state.meta.supplies - Math.ceil(vg.foodPerDay / 2), 0, 100);
-      }
+      const toName = vg.toName || vg.toLocId;
+      // Água e comida têm um dono cada (survivalState.water e meta.supplies; UVP_SLICES).
+      if (state.survivalState) state.survivalState.water = clamp((state.survivalState.water || 100) - vg.waterPerDay, 0, 100);
+      if (state.meta) state.meta.supplies = clamp((Number(state.meta.supplies) || 100) - vg.foodPerDay, 0, 100);
       const cm = (window.UVP_CREW_ENGINE && typeof window.UVP_CREW_ENGINE.getCrewModifiers === 'function') ? window.UVP_CREW_ENGINE.getCrewModifiers() : null;
       v.voyage.crewFatigue = clamp(v.voyage.crewFatigue + Math.max(0, 6 + (cm ? cm.fatiguePerDay : 0)), 0, 100);
       const wearOf = (n) => Math.max(1, Math.round(n * (cm ? cm.incidentWearMult : 1)));
@@ -1727,29 +1803,62 @@
       }
 
       vg.daysRemaining = Math.max(0, vg.daysRemaining - 1);
-      let msg = `Viagem ${vg.fromLocId}→${vg.toLocId}: ${vg.daysRemaining}d restante(s)` + (incident ? ' · ' + incident : '');
+      let msg = `Viagem para ${toName}: ${vg.daysRemaining}d restante(s)` + (incident ? ' · ' + incident : '');
       const arrived = vg.daysRemaining === 0;
+      let diverted = false;
       if (arrived) {
-        v.voyage.currentLocId = vg.toLocId;
         const done = Object.assign({}, vg, { arrivedDay: v.worldSim.day });
-        v.voyage.completed.unshift(done);
         v.voyage.active = null;
-        if (window.UVP_WORLD_SYNC) window.UVP_WORLD_SYNC.syncLocationFromV6(done.toLocId);
-        msg = `Chegada confirmada em ${done.toLocId} (Dia ${v.worldSim.day})!`;
+        // Chegada é um passo só: o dono do local (state.islandCode) muda em setCurrentIsland.
+        const landed = typeof setCurrentIsland === 'function' ? setCurrentIsland(vg.toCode || vg.toLocId) : { ok: false, msg: 'Chegada indisponível.' };
+        if (landed && landed.ok) {
+          v.voyage.completed.unshift(done);
+          msg = `Chegada confirmada em ${toName} (Dia ${v.worldSim.day})!`;
+          recordCauseSafe('VOYAGE_ARRIVED', msg, v.worldSim.day, [done.fromLocId, done.toLocId], ['UVP_VOYAGE_ENGINE']);
+        } else {
+          diverted = true;
+          done.diverted = true;
+          v.voyage.completed.unshift(done);
+          msg = `${toName} não recebe o navio (${(landed && landed.msg) || 'destino interditado'}). A tripulação volta a ${vg.fromName || vg.fromLocId}.`;
+        }
         pushHeadline(v.worldSim.day, 'Rota', 'Diário de Bordo', msg);
-        recordCauseSafe('VOYAGE_ARRIVED', msg, v.worldSim.day, [done.fromLocId, done.toLocId], ['UVP_VOYAGE_ENGINE']);
       }
-      if (window.UVP_WORLD_SYNC) window.UVP_WORLD_SYNC.syncFatigue('voyage');
-      if (tx) tx.queueEvent(arrived ? 'VOYAGE_ARRIVED' : 'VOYAGE_DAY_PASSED', { fromLocId: vg.fromLocId, toLocId: vg.toLocId, arrived, incident }, { sourceEngine: 'UVP_VOYAGE_ENGINE' });
+      if (tx) tx.queueEvent(arrived && !diverted ? 'VOYAGE_ARRIVED' : 'VOYAGE_DAY_PASSED', { fromLocId: vg.fromLocId, toLocId: vg.toLocId, toCode: vg.toCode || null, arrived: arrived && !diverted, diverted, incident }, { sourceEngine: 'UVP_VOYAGE_ENGINE' });
       else safeSave();
-      return { ok: true, msg, arrived };
+      return { ok: true, msg, arrived: arrived && !diverted, diverted };
     });
+  }
+
+  /**
+   * Destinos sugeridos para o seletor de viagem: as ilhas vizinhas no mesmo mar, as ilhas de marco
+   * e as já visitadas, sem a ilha atual nem as destruídas, em ordem de dias de viagem.
+   * @param {number} [nearCount] quantas vizinhas do mesmo mar entram (padrão 8)
+   * @returns {{code:string, name:string, sea:string, days:number, landmark:boolean, visited:boolean}[]}
+   */
+  function suggestDestinations(nearCount) {
+    const here = atlasIsland(state.islandCode);
+    if (!here || typeof ALL_ISLANDS === 'undefined') return [];
+    const pos = (isl) => Number(String(isl.code).split('-')[1]) || 1;
+    const visited = new Set((state.visitedIslands || []).map(vi => String((vi && vi.code) || '').toUpperCase()));
+    const near = ALL_ISLANDS.filter(isl => isl.sea === here.sea && isl.code !== here.code && !isl.rumorOnly)
+      .sort((a, b) => Math.abs(pos(a) - pos(here)) - Math.abs(pos(b) - pos(here)))
+      .slice(0, Math.max(0, nearCount === undefined ? 8 : nearCount));
+    const pool = new Map();
+    near.concat(ALL_ISLANDS.filter(isl => isl.locId), ALL_ISLANDS.filter(isl => visited.has(isl.code))).forEach(isl => {
+      if (isl.code === here.code || pool.has(isl.code)) return;
+      if (window.UVP_WORLD_SYNC && window.UVP_WORLD_SYNC.isLocationDestroyed(isl)) return;
+      const leg = voyageLegBetween(here, isl);
+      if (!leg.ok) return;
+      pool.set(isl.code, { code: isl.code, name: isl.name, sea: isl.sea, region: isl.region, days: leg.days, landmark: Boolean(isl.locId), visited: visited.has(isl.code) });
+    });
+    return Array.from(pool.values()).sort((a, b) => a.days - b.days || a.name.localeCompare(b.name));
   }
 
   window.UVP_VOYAGE_ENGINE = Object.freeze({
     version: '6.0.0',
     priority: 'P2',
     getRoutes: getStructuredRoutes,
+    suggestDestinations,
     planVoyage,
     startVoyage,
     advanceVoyageDay,
@@ -1779,12 +1888,13 @@
     return recommendNextBeat();
   }
 
-  function syncInjury(injuryText) {
+  /**
+   * Avisa o diretor de uma sequela nova. A sequela já está no registro único (state.injuries,
+   * via addInjury); combat.permanentInjuries só lê de lá (UVP_SLICES).
+   */
+  function syncInjury() {
     const v = ensureState();
     if (!v) return;
-    if (injuryText && !v.combat.permanentInjuries.includes(injuryText)) {
-      v.combat.permanentInjuries.push(injuryText);
-    }
     recommendNextBeat();
   }
 
@@ -1848,7 +1958,7 @@
     const v = ensureState();
     if (!v) return;
     const econ = window.UVP_ECON_ENGINE.getIslandEconomy(v.voyage.currentLocId);
-    const routes = window.UVP_VOYAGE_ENGINE.getRoutes().filter(r => r.fromId === v.voyage.currentLocId);
+    const destinations = suggestDestinations();
     const activeV = v.voyage.active;
 
     let host = container.querySelector('#uvp-v6-local-host');
@@ -1858,16 +1968,14 @@
       container.appendChild(host);
     }
 
-    const routeOpts = routes.length
-      ? routes.map(r => '<option value="' + escHtml(r.toId) + '">' + escHtml(r.toId) + ' (' + r.days + 'd · clima ' + r.weatherRiskPct + '%)</option>').join('')
-      : '<option value="LOC-002">LOC-002 (7d)</option><option value="LOC-001">LOC-001 (7d)</option>';
+    const routeOpts = destinations.map(d => '<option value="' + escHtml(d.code) + '">' + escHtml(d.name + ' · ' + d.region + ' (' + d.days + 'd)') + '</option>').join('');
 
     host.innerHTML =
       '<div class="card p-4 mt-4 border-slate-700/80 space-y-3 text-xs">' +
         '<div class="flex flex-wrap items-center justify-between gap-2">' +
           '<div>' +
             '<div class="text-[11px] text-slate-400">Economia Portuária · ORG-001 · ORG-003 · Logística de Rotas</div>' +
-            '<h3 class="font-display text-sm font-semibold text-amber-200">Porto ' + escHtml(econ.locId + ' — ' + econ.name) + '</h3>' +
+            '<h3 class="font-display text-sm font-semibold text-amber-200">Porto ' + escHtml(econ.name) + '</h3>' +
           '</div>' +
           '<div class="font-mono tabular-nums text-[11px] text-slate-300">' + escHtml(econ.sea) + ' · ' + econ.effectiveMult + '× · Seguro ORG-001 ' + econ.insuranceRatePct + '% · Imposto ' + econ.tariffPct + '%</div>' +
         '</div>' +
@@ -1885,7 +1993,7 @@
           '<div class="p-3 rounded bg-slate-950 border border-slate-800 space-y-2">' +
             '<div class="font-semibold text-slate-200">Planejamento e Viagem Real</div>' +
             (activeV
-              ? '<div class="text-[11px] text-emerald-200">Em viagem: ' + escHtml(activeV.fromLocId + ' → ' + activeV.toLocId) + ' (' + activeV.daysRemaining + 'd restantes · fadiga ' + v.voyage.crewFatigue + '%)</div>' +
+              ? '<div class="text-[11px] text-emerald-200">Em viagem: ' + escHtml((activeV.fromName || activeV.fromLocId) + ' → ' + (activeV.toName || activeV.toLocId)) + ' (' + activeV.daysRemaining + 'd restantes · fadiga ' + v.voyage.crewFatigue + '%)</div>' +
                 '<button type="button" id="v6-voy-step" class="px-2.5 py-1 rounded bg-emerald-500/20 border border-emerald-400/40 text-emerald-200">Avançar 1 dia de viagem</button>'
               : '<div class="flex flex-wrap items-center gap-2">' +
                   '<select id="v6-voy-dest" class="bg-slate-900 border border-slate-700 rounded px-2 py-1 text-slate-200">' + routeOpts + '</select>' +
@@ -1906,8 +2014,9 @@
     if (bFake) bFake.onclick = () => { const r = inspectItemForCounterfeit('ITEM-015', true); safeToast(r.result.msg, r.result.detected ? 'ok' : 'info'); renderLocalV6Panel(container); };
     if (bStart) bStart.onclick = () => {
       const sel = host.querySelector('#v6-voy-dest');
-      const r = startVoyage(econ.locId, sel ? sel.value : 'LOC-002', false);
-      safeToast(r.ok ? ('Viagem iniciada para ' + r.voyage.toLocId + ' (' + r.voyage.daysRemaining + 'd).') : r.msg, r.ok ? 'ok' : 'err');
+      if (!sel || !sel.value) return;
+      const r = startVoyage(null, sel.value, false);
+      safeToast(r.ok ? ('Viagem iniciada para ' + r.voyage.toName + ' (' + r.voyage.daysRemaining + 'd).') : r.msg, r.ok ? 'ok' : 'err');
       renderLocalV6Panel(container);
     };
     if (bStep) bStep.onclick = () => {
@@ -2718,15 +2827,13 @@
       state.meta.crewName = '';
       state.meta.shipName = '';
       const openingIsland = (typeof ALL_ISLANDS !== 'undefined' && ALL_ISLANDS[0]) ? ALL_ISLANDS[0] : null;
-      state.meta.startingSea = openingIsland ? openingIsland.sea : 'East Blue';
-      state.meta.location = openingIsland ? openingIsland.name : 'Enseada da Bruma Serena';
+      // Local atual tem um dono só (state.islandCode); ilha, nome e mar são leituras dele.
       if (openingIsland) {
-        state.currentIsland = Object.assign({}, openingIsland);
+        state.islandCode = openingIsland.code;
         if (!Array.isArray(state.visitedIslands)) state.visitedIslands = [];
         if (!state.visitedIslands.some(x => x.name && x.name.toLowerCase() === openingIsland.name.toLowerCase())) {
           state.visitedIslands.unshift({ code: openingIsland.code, name: openingIsland.name, sea: openingIsland.sea, culture: openingIsland.culture, danger: openingIsland.danger, stance: openingIsland.stance, note: 'Ilha inicial (Dia 1).' });
         }
-        if (window.UVP_WORLD_SYNC && typeof window.UVP_WORLD_SYNC.syncLocationFromLegacy === 'function') window.UVP_WORLD_SYNC.syncLocationFromLegacy(openingIsland);
       }
       if (state.arc) { state.arc.name = 'Começo da jornada'; state.arc.activePoint = 1; }
       state.meta.sceneNumber = 1;
@@ -3296,10 +3403,14 @@
     return v ? String(v.voyage.currentLocId || 'LOC-001').toUpperCase() : 'LOC-001';
   }
 
+  /** Ficha do lugar: a do banco colossal (ilha de marco) ou, para as outras ilhas, a do atlas. */
   function locationEntry(locId) {
     const db = getDb();
     const key = String(locId || '').toUpperCase();
-    return (db && Array.isArray(db.locations)) ? db.locations.find(l => String(l.id).toUpperCase() === key) || null : null;
+    const lore = (db && Array.isArray(db.locations)) ? db.locations.find(l => String(l.id).toUpperCase() === key) || null : null;
+    if (lore) return lore;
+    const isl = atlasIsland(key);
+    return isl ? { id: isl.locId || isl.code, name: isl.name, sea: isl.sea, region: isl.region, tradition: isl.culture } : null;
   }
 
   /** Faixa de rank de um local (LOC-xxx) pela região dele (REGION_DIFFICULTY, módulo 01). */
@@ -3487,7 +3598,8 @@
       const inst = g.items[instId];
       const ratio = Math.max(0, inst.durability) / Math.max(1, inst.maxDurability);
       state.meta.berries -= plan.cost;
-      v.econ.islands[plan.locId].stocks.steel = Math.max(0, v.econ.islands[plan.locId].stocks.steel - plan.steelUse);
+      const port = islandEconRecord(plan.locId, true);
+      port.stocks.steel = Math.max(0, port.stocks.steel - plan.steelUse);
       const from = inst.itemId;
       inst.itemId = plan.next.id;
       inst.rank = plan.next.tier;

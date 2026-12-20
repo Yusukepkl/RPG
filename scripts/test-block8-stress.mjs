@@ -324,7 +324,7 @@ check('B8-04', 'Estresse de 56 operações mistas (comércio→viagem→combate�
     ops++;
     // 2. Viagem
     const [from, to] = routes[cycle % routes.length];
-    const vy = sb.window.UVP_VOYAGE_ENGINE.startVoyage(from, to, true);
+    const vy = sb.window.UVP_VOYAGE_ENGINE.startVoyage(null, to, true); // parte da ilha atual
     if (vy && vy.ok) {
       let guard = 0;
       const engState = sb.window.UVP_ENGINES_V6.ensureState();

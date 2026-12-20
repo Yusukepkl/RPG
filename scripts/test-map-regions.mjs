@@ -76,7 +76,7 @@ t('MAP-04 Ilha dos Homens-Peixe, Portal GL-013 e Inferno existem como lugares', 
     inf: ALL_ISLANDS.find(i => i.code === 'IF-001'),
     names: new Set(ALL_ISLANDS.map(i => i.name)).size
   })`);
-  assert.equal(r.total, 2202);
+  assert.equal(r.total, 2213); // 2202 das cotas + 11 ilhas de marco (LOC) acrescentadas no fim do mar
   assert.equal(r.total, r.expected);
   assert.equal(r.names, r.total, 'nomes únicos');
   assert.equal(r.hp.name, 'Ilha dos Homens-Peixe');

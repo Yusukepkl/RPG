@@ -103,7 +103,7 @@ const ACTIONS = [
   ['economia: abastecimento de água', () => W.UVP_SYSTEMIC_ENGINES.executeTradeAction('water')],
   ['economia: abastecimento de víveres', () => W.UVP_SYSTEMIC_ENGINES.executeTradeAction('supplies')],
   ['economia: reparo naval pago', () => W.UVP_SYSTEMIC_ENGINES.executeNavalAction('repair')],
-  ['viagem: partida', () => W.UVP_VOYAGE_ENGINE.startVoyage('LOC-001', 'LOC-002', false)],
+  ['viagem: partida', () => W.UVP_VOYAGE_ENGINE.startVoyage(null, 'LOC-012', false)],
   ['viagem: dias no mar até chegar', () => { for (let i = 0; i < 8; i++) W.UVP_VOYAGE_ENGINE.advanceVoyageDay(); }],
   ['cena: custos, recompensas e casco', () => vm.runInContext(`advanceScene('Teste', 'ok', { berriesDelta: -100, suppliesDelta: -2, hullDelta: -3, silentRender: true })`, sb)],
   ['cena: combate tipado', () => vm.runInContext(`advanceScene('Luta', 'ok', { engineAction: { type: 'combat', defenderId: 'NPC-004' }, silentRender: true })`, sb)],
@@ -150,14 +150,15 @@ assert.equal(res.ok, false);
 assert.equal(JSON.stringify(vm.runInContext('({ b: state.meta.berries, h: state.meta.hull, w: state.enginesV6.craft.wear })', sb)), before);
 console.log('APROVADO: desgaste dentro de transação que falha é revertido');
 
-// Sincronização de espelhos solta (ouvinte depois do commit) usa transação
-// derivada: protegida por rollback, mas sem mudar a versão nem o histórico.
+// Espelho não é cópia: escrever no campo antigo grava no dono, e reinstalar os espelhos
+// (como depois de carregar um save) não muda a versão nem o histórico.
 const v0 = vm.runInContext('state._uvpTxVersion', sb);
 const h0 = W.UVP_TRANSACTION_ENGINE.getHistory().length;
-W.UVP_WORLD_SYNC.syncShipHull('meta');
+vm.runInContext('UVP_SLICES.install(state)', sb);
 assert.equal(vm.runInContext('state._uvpTxVersion', sb), v0);
 assert.equal(W.UVP_TRANSACTION_ENGINE.getHistory().length, h0);
-console.log('APROVADO: sincronização de espelhos não muda a versão do save');
+assert.equal(vm.runInContext('state.meta.hull === state.enginesV6.craft.wear.hull && state.shipParts.casco === state.enginesV6.craft.wear.hull', sb), true);
+console.log('APROVADO: espelhos do casco leem do dono e reinstalar não muda a versão do save');
 
 guard.uninstall();
 assert.equal(failed, 0, failed + ' ação(ões) escreveram em state fora de transação');

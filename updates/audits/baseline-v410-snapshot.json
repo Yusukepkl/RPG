@@ -1,6 +1,6 @@
 {
-  "capturedAt": "2026-12-20T13:08:32.082Z",
-  "sourceHtmlSha256": "1719761de7beaa522d5aab0a678b854968cd4210484b2091c00212226cbcf984",
+  "capturedAt": "2026-12-20T19:36:53.314Z",
+  "sourceHtmlSha256": "240aad0990851b5ca9081e9a1dcfc4fa8182b75f2cb7279320f88a1630d8621c",
   "characterization": {
     "locksCount": 60,
     "locksKeys": [
@@ -66,7 +66,7 @@
       "worldAliveNoPlotArmor"
     ],
     "agesLocked": true,
-    "islandsCount": 2202,
+    "islandsCount": 2213,
     "sampleIslands": [
       {
         "code": "EB-001",
@@ -246,7 +246,7 @@
     "scene2": {
       "id": 1,
       "optionsCount": 4,
-      "paragraphsCount": 8,
+      "paragraphsCount": 5,
       "hasNoMetaArc1": true
     },
     "batteryPassed": 52,

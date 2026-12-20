@@ -15,8 +15,17 @@ function getCurrentIslandInfo() {
   };
 }
 
-function setCurrentIsland(islandObj) {
-  if (!islandObj) return { ok: false, msg: 'Ilha inválida.' };
+/**
+ * Chegada a uma ilha do atlas (o mapa é um só). Valida a regra e a destruição, grava o dono do
+ * local (state.islandCode, UVP_SLICES) e registra visita, causa e evento numa transação.
+ * Viajar de verdade é UVP_VOYAGE_ENGINE.startVoyage; isto é o passo de chegada.
+ * @param {object|string} islandRef ilha do atlas, código (EB-001), local (LOC-001) ou nome
+ * @returns {{ok:boolean, island?:object, msg?:string, blockedByCausality?:boolean}}
+ */
+function setCurrentIsland(islandRef) {
+  const atlasHit = window.UVP_SLICES ? window.UVP_SLICES.findIsland(islandRef) : null;
+  if (!atlasHit) return { ok: false, msg: 'Ilha fora do atlas.' };
+  const islandObj = atlasHit;
   const locRef = islandObj.locId || islandObj.code || islandObj.name;
   if (window.UVP_RULES_AUTHORITY && typeof window.UVP_RULES_AUTHORITY.validateAction === 'function') {
     const gate = window.UVP_RULES_AUTHORITY.validateAction('Viajar para ' + (islandObj.name || locRef), {
@@ -34,16 +43,11 @@ function setCurrentIsland(islandObj) {
     return { ok: false, blockedByCausality: true, msg };
   }
   const applyIsland = (tx) => {
-    state.currentIsland = { ...islandObj };
-    state.meta.location = islandObj.name;
-    state.meta.startingSea = islandObj.sea;
+    state.islandCode = islandObj.code;
     if (!state.visitedIslands.some(v => v.name.toLowerCase() === islandObj.name.toLowerCase())) {
       state.visitedIslands.unshift({ code: islandObj.code, name: islandObj.name, sea: islandObj.sea, culture: islandObj.culture, danger: islandObj.danger, stance: islandObj.stance, note: `Visitada no Dia ${state.worldDay}.` });
     }
     state.meta.objective = `Explorar ${islandObj.name} (${islandObj.culture}) com risco ${islandObj.danger}/10.`;
-    if (window.UVP_WORLD_SYNC && typeof window.UVP_WORLD_SYNC.syncLocationFromLegacy === 'function') {
-      window.UVP_WORLD_SYNC.syncLocationFromLegacy(islandObj);
-    }
     addLedger('ILHA', `Local atual alterado para ${islandObj.name} (${islandObj.sea} · ${islandObj.culture}).`);
     if (window.UVP_CAUSALITY_ENGINE && typeof window.UVP_CAUSALITY_ENGINE.recordCause === 'function') {
       window.UVP_CAUSALITY_ENGINE.recordCause({
@@ -1206,9 +1210,6 @@ function advanceScene(label, outcome, meta = {}) {
     if (meta.berriesDelta) state.meta.berries = Math.max(0, state.meta.berries + meta.berriesDelta);
     if (meta.hullDelta) {
       state.meta.hull = Math.max(10, Math.min(100, state.meta.hull + meta.hullDelta));
-      if (typeof window !== 'undefined' && window.UVP_WORLD_SYNC && typeof window.UVP_WORLD_SYNC.syncShipHull === 'function') {
-        window.UVP_WORLD_SYNC.syncShipHull('meta');
-      }
     }
 
     // 2B. EXECUÇÃO REAL DE AÇÃO TIPADA DE MOTOR DENTRO DA MESMA TRANSAÇÃO ATÔMICA
@@ -1361,10 +1362,8 @@ function advanceScene(label, outcome, meta = {}) {
 
     // Update reputation slightly in current sea
     const reg = state.regionReputations.find(r => r.region === state.meta.startingSea);
-    if (reg) {
-      reg.score += 1;
-      reg.stance = reg.score >= 5 ? 'Observado' : reg.score >= 2 ? 'Comentado' : 'Desconhecido';
-    }
+    // score é espelho da reputação do motor social; a postura sai da nota (UVP_SLICES.stanceOf).
+    if (reg) reg.score += 1;
 
     // Crew life / routine evolves automatically
     const cap = state.meta.captainName || 'Capitão';
@@ -1384,7 +1383,6 @@ function advanceScene(label, outcome, meta = {}) {
 
     // Wear on ship parts during active navigation
     if (state.shipParts) {
-      state.shipParts.casco = state.meta.hull;
       if (nextScene % 3 === 0) state.shipParts.mastro = Math.max(20, state.shipParts.mastro - 1);
       if (nextScene % 4 === 0) state.shipParts.leme = Math.max(20, state.shipParts.leme - 1);
     }

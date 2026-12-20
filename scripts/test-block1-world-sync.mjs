@@ -194,21 +194,25 @@ test('3. UVP_EVENT_BUS possui inscritos reais e executa handlers em operações 
 
   const rCraft = sb.window.UVP_CRAFT_ENGINE.collectMaterial('ITEM-007');
   assert.equal(rCraft.ok, true);
+  // Coletar material é evento informativo (o inventário tem dono único); avançar o dia tem ouvintes.
+  const rDay = sb.window.UVP_WORLD_SIM.advanceDays(1, 'teste do barramento');
+  assert.equal(rDay.ok, true);
 
   const hist = sb.window.UVP_EVENT_BUS.getHistory();
-  const evt = hist.find(e => e.type === 'MATERIAL_COLLECTED');
-  assert.ok(evt, 'Evento MATERIAL_COLLECTED deve constar no histórico');
+  assert.ok(hist.find(e => e.type === 'MATERIAL_COLLECTED'), 'Evento MATERIAL_COLLECTED deve constar no histórico');
+  const evt = hist.find(e => e.type === 'WORLD_DAYS_ADVANCED');
+  assert.ok(evt, 'Evento WORLD_DAYS_ADVANCED deve constar no histórico');
   assert.ok(evt.handlersRun >= 1, `Esperado handlersRun >= 1, obteve ${evt.handlersRun}`);
 });
 
-test('4. Inventário unificado sincroniza V6 craft.inventory <-> state.shipInventory', () => {
+test('4. Inventário único: craft.inventory é vista de state.shipInventory', () => {
   const s = vm.runInContext('state', sb);
   const hit = s.shipInventory.find(i => i.id === 'ITEM-007');
   assert.ok(hit && hit.qty === 1, 'ITEM-007 coletado no Craft deve aparecer em state.shipInventory');
 
   const c1 = sb.window.UVP_WORLD_SYNC.consumeItemUnified('ITEM-007', 1);
   assert.equal(c1.ok, true);
-  assert.equal(s.enginesV6.craft.inventory['ITEM-007'], 0);
+  assert.equal(s.enginesV6.craft.inventory['ITEM-007'] || 0, 0);
   assert.equal(s.shipInventory.some(i => i.id === 'ITEM-007'), false);
 
   const c2 = sb.window.UVP_WORLD_SYNC.consumeItemUnified('ITEM-007', 1);
@@ -282,7 +286,9 @@ test('7. Exaustão no combate gera lesão temporária (poucos dias) em state.inj
   assert.ok(s.injuries.some(i => i.label === 'Distensão por exaustão' && !i.permanent), 'Ferimento deve existir em state.injuries');
 });
 
-test('8. Viagem V6 sincroniza localização com state.currentIsland e bloqueia ilhas destruídas', () => {
+test('8. Viagem V6 chega pelo local único (state.islandCode) e bloqueia ilhas destruídas', () => {
+  // Mapa único: o navio parte da ilha onde está; coloca o navio em Sal-Frio (LOC-001 = EB-351).
+  vm.runInContext("state.enginesV6.voyage.currentLocId = 'LOC-001'", sb);
   const start = sb.window.UVP_VOYAGE_ENGINE.startVoyage('LOC-001', 'LOC-012', false);
   assert.equal(start.ok, true);
   const s = vm.runInContext('state', sb);
@@ -295,11 +301,13 @@ test('8. Viagem V6 sincroniza localização com state.currentIsland e bloqueia i
   assert.equal(s.currentIsland.locId, 'LOC-012');
   assert.equal(s.meta.location, s.currentIsland.name);
 
-  // Destruir LOC-012 com jogador ancorado lá -> deve evacuar ambos para LOC-002
+  // Destruir LOC-012 com o jogador ancorado lá -> evacua para um porto seguro do mesmo mar
   const dest = sb.window.UVP_CAUSALITY_ENGINE.executeIslandDestruction({ locId: 'LOC-012', causeText: 'Colapso sísmico', worldDay: 5 });
   assert.equal(dest.ok, true);
-  assert.equal(s.enginesV6.voyage.currentLocId, 'LOC-002');
-  assert.equal(s.currentIsland.locId, 'LOC-002');
+  assert.notEqual(s.enginesV6.voyage.currentLocId, 'LOC-012');
+  assert.equal(s.currentIsland.sea, 'East Blue');
+  assert.equal(s.islandCode, s.currentIsland.code, 'Ilha atual e dono do local são o mesmo fato');
+  assert.equal(sb.window.UVP_WORLD_SYNC.isLocationDestroyed(s.currentIsland), false);
 
   // setCurrentIsland legado também deve bloquear ilha destruída
   const legacyBlock = sb.setCurrentIsland({ code: 'LOC-012', name: 'LOC-012', sea: 'East Blue', culture: 'Portuária', danger: 5, stance: 'neutra' });

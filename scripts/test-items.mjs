@@ -313,6 +313,7 @@ t('IT-08: economia — compra na loja do porto, venda pela durabilidade, reparo 
   const r = run(sb, `(() => {
     const eq = window.UVP_EQUIPMENT_ENGINE;
     const v = window.UVP_ENGINES_V6.ensureState();
+    v.voyage.currentLocId = 'LOC-001'; // compra e forja acontecem no porto onde o navio está (Sal-Frio)
     state.meta.berries = 5000000;
     const offer = eq.shopStock('LOC-001').items[0];
     const b0 = state.meta.berries;

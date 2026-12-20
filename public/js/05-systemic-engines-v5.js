@@ -22,6 +22,8 @@
     if (!e.oceanWeather) e.oceanWeather = { barometricHpa: 1013, windKnots: 12, currentDirection: 'Nordeste', hazardLevel: 'Baixo', stormTimer: 0 };
     if (!e.crewAgency) e.crewAgency = { cohesion: 82, watchEfficiency: 90, lastAutonomousAct: 'Vigília revezada sem incidentes', unresolvedTension: 0 };
     if (!e.diplomacy) e.diplomacy = { activeTreaties: 0, bountyHeatTier: 1, regionalInfluence: 8, lastEnvoyNote: 'Nenhuma comitiva formal ainda' };
+    // Calor alfandegário é o mesmo do motor de economia (UVP_SLICES, módulo 01).
+    if (typeof UVP_SLICES !== 'undefined') UVP_SLICES.install(state);
     return e;
   }
 
@@ -74,8 +76,7 @@
     }
 
     // 5. Diplomacy
-    const rep = (state.regionReputations || []).find(r => r.region === sea);
-    e.diplomacy.regionalInfluence = rep ? rep.score : e.diplomacy.regionalInfluence + 1;
+    // regionalInfluence é leitura da reputação no mar atual (UVP_SLICES, módulo 01).
     e.diplomacy.bountyHeatTier = heat;
     if (/acordo|alian[çc]a|estivador|negociar/i.test(lbl)) {
       e.diplomacy.activeTreaties += 1;
@@ -126,12 +127,8 @@
       if (kind === 'repair') {
         if ((state.meta.berries || 0) < 2000) return { ok: false, msg: 'Saldo insuficiente (exige 2.000 B$).' };
         state.meta.berries -= 2000;
+        // Casco tem um dono só (enginesV6.craft.wear.hull); meta.hull é espelho dele.
         state.meta.hull = Math.min(100, (state.meta.hull || 80) + 12);
-        if (state.shipSystems && state.shipSystems.casco) state.shipSystems.casco.val = state.meta.hull;
-        if (window.UVP_CRAFT_ENGINE && typeof window.UVP_CRAFT_ENGINE.getState === 'function') {
-          const cs = window.UVP_CRAFT_ENGINE.getState();
-          if (cs && cs.wear) cs.wear.hull = Math.min(100, Math.max(cs.wear.hull || 0, state.meta.hull));
-        }
         e.naval.readiness = Math.min(100, e.naval.readiness + 10);
         e.naval.lastManeuver = 'Reparo emergencial de calafetagem (+12% casco)';
       } else {
@@ -157,7 +154,6 @@
         if (state.survivalState) state.survivalState.water = Math.min(100, (state.survivalState.water || 70) + 18);
       } else {
         state.meta.supplies = Math.min(100, (state.meta.supplies || 70) + 15);
-        if (state.survivalState) state.survivalState.rations = Math.min(100, (state.survivalState.rations || 70) + 15);
       }
       const msg = 'Abastecimento portuário concluído (-' + unitCost + ' B$, índice ' + e.portEcology.priceIndex + 'x).';
       if (typeof addLedger === 'function') addLedger('PORTO-V5', msg);

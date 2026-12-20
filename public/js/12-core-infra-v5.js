@@ -9,13 +9,8 @@
   const MAX_CAUSAL_NODES = 250;
   const MAX_BUS_DEPTH = 8;
 
-  function escHtml(v) {
-    return String(v == null ? '' : v)
-      .replace(/&/g, '&amp;')
-      .replace(/</g, '&lt;')
-      .replace(/>/g, '&gt;')
-      .replace(/"/g, '&quot;');
-  }
+  // Utilidades comuns: UVP_UTIL (módulo 01).
+  const escHtml = UVP_UTIL.escHtml;
 
   function safeClone(obj) {
     try {
@@ -35,6 +30,8 @@
     Object.keys(snapshot).forEach(k => {
       target[k] = snapshot[k];
     });
+    // O snapshot é JSON puro: os espelhos das fatias voltam a apontar para o dono.
+    if (typeof UVP_SLICES !== 'undefined') UVP_SLICES.install(target);
     return true;
   }
 
@@ -118,9 +115,7 @@
     }
   }
 
-  function safeToast(msg, kind) {
-    if (typeof showToast === 'function') showToast(msg, kind || 'info');
-  }
+  const safeToast = UVP_UTIL.safeToast;
 
   // ---------------------------------------------------------------------------
   // 1. UVP_EVENT_BUS — Barramento Tipado, Idempotente e Protegido Contra Ciclos
@@ -767,11 +762,12 @@
         ti.destroyedLocations[locId] = { locId, day, causeText };
         let relocated = 0;
         if (v6) {
-          if (v6.econ.islands[locId]) {
-            v6.econ.islands[locId].stocks.water = 0;
-            v6.econ.islands[locId].stocks.rations = 0;
-            v6.econ.islands[locId].priceMod = 2.5;
-            v6.econ.islands[locId].closed = true;
+          const port = window.UVP_ECON_ENGINE ? window.UVP_ECON_ENGINE.ensureIslandRecord(locId) : v6.econ.islands[locId];
+          if (port) {
+            port.stocks.water = 0;
+            port.stocks.rations = 0;
+            port.priceMod = 2.5;
+            port.closed = true;
           }
           Object.values(v6.npcs).forEach(a => {
             if (a.status === 'morto') return;
@@ -852,7 +848,8 @@
         const soc = window.UVP_SOCIAL_MEMORY.logSocialEvent({ kind: 'traicao', actorId: p.defenderId || 'NPC-004', locationId: locId, witnessed: true, weight: -14, note: 'Hostilidade naval contra ' + orgId });
         const v6 = window.UVP_ENGINES_V6.ensureState();
         v6.econ.contrabandHeat = Math.min(100, v6.econ.contrabandHeat + 12);
-        if (v6.econ.islands[locId]) v6.econ.islands[locId].inspectionRiskPct = Math.min(95, v6.econ.islands[locId].inspectionRiskPct + 15);
+        const port = window.UVP_ECON_ENGINE.ensureIslandRecord(locId);
+        if (port) port.inspectionRiskPct = Math.min(95, port.inspectionRiskPct + 15);
         window.UVP_WORLD_SIM.pushHeadline(day, locId, 'Almirantado', 'Ataque contra embarcação ligada a ' + orgId + ' eleva patrulha em ' + locId + '.');
         const root = recordCause({ type: 'NAVAL_ATTACK', label: 'Ataque naval contra ' + orgId, worldDay: day, entities: [orgId, locId], engines: ['UVP_COMBAT_RESOLVER', 'UVP_CRAFT_ENGINE'], changes: { physicalDamage: cbt.result.physicalDamageApplied } });
         recordCause({ parentId: root.node.id, causeId: root.node.id, type: 'SOCIAL_AND_ECON', label: 'Rep. local e fiscalização naval alteradas em ' + locId, worldDay: day, entities: [orgId, locId], engines: ['UVP_SOCIAL_MEMORY', 'UVP_ECON_ENGINE', 'UVP_WORLD_SIM'] });
@@ -1127,35 +1124,45 @@
     return (db && Array.isArray(db.locations)) ? db.locations : [];
   }
 
+  /** Ilha do atlas por código, local LOC-xxx, nome ou objeto (mapa único, UVP_SLICES). */
+  function atlasIsland(ref) {
+    return (typeof window !== 'undefined' && window.UVP_SLICES) ? window.UVP_SLICES.findIsland(ref) : null;
+  }
+
+  /**
+   * Ficha de lore (banco colossal) do local da campanha ligado a uma ilha do atlas.
+   * Só ilhas de marco têm ficha; as demais devolvem null.
+   * @param {string|object} locOrIsland LOC-xxx, código, nome ou ilha
+   * @returns {object|null}
+   */
   function resolveLocMeta(locOrIsland) {
     if (!locOrIsland) return null;
-    const locs = getColossalLocations();
+    const isl = atlasIsland(locOrIsland);
+    const raw = typeof locOrIsland === 'string' ? locOrIsland : String(locOrIsland.locId || locOrIsland.id || '');
+    const m = String((isl && isl.locId) || raw).toUpperCase().match(/LOC-\d{3}/);
+    if (!m) return null;
+    return getColossalLocations().find(l => String(l.id || '').toUpperCase() === m[0]) || null;
+  }
+
+  /** Chaves pelas quais um lugar pode estar marcado como destruído (código e LOC). */
+  function placeKeys(locOrIsland) {
     const raw = typeof locOrIsland === 'string'
       ? locOrIsland.trim()
-      : String(locOrIsland.locId || locOrIsland.id || locOrIsland.code || locOrIsland.name || '').trim();
-    if (!raw) return null;
-    const upper = raw.toUpperCase();
-    const lower = raw.toLowerCase();
-    const byId = locs.find(l => String(l.id || '').toUpperCase() === upper);
-    if (byId) return byId;
-    const byName = locs.find(l => {
-      const nm = String(l.name || '').toLowerCase();
-      return nm === lower || (lower.length >= 4 && (nm.includes(lower) || lower.includes(nm)));
-    });
-    return byName || null;
+      : String((locOrIsland && (locOrIsland.locId || locOrIsland.id || locOrIsland.code || locOrIsland.name)) || '').trim();
+    const keys = new Set();
+    if (raw) keys.add(raw.toUpperCase());
+    const isl = atlasIsland(locOrIsland);
+    if (isl) {
+      keys.add(String(isl.code).toUpperCase());
+      if (isl.locId) keys.add(String(isl.locId).toUpperCase());
+    }
+    return keys;
   }
 
   function isLocationDestroyed(locOrIsland) {
     const ti = ensureInfraState();
     if (!ti || !ti.destroyedLocations) return false;
-    const raw = typeof locOrIsland === 'string'
-      ? locOrIsland.trim()
-      : String((locOrIsland && (locOrIsland.locId || locOrIsland.id || locOrIsland.code || locOrIsland.name)) || '').trim();
-    if (!raw) return false;
-    const upper = raw.toUpperCase();
-    if (ti.destroyedLocations[upper]) return true;
-    const mapped = resolveLocMeta(locOrIsland);
-    if (mapped && ti.destroyedLocations[String(mapped.id || '').toUpperCase()]) return true;
+    for (const k of placeKeys(locOrIsland)) if (ti.destroyedLocations[k]) return true;
     return false;
   }
 
@@ -1247,18 +1254,31 @@
     });
   }
 
+  /**
+   * Porto seguro para evacuar quem estava numa ilha destruída: a primeira ilha do mesmo mar,
+   * neutra ou aliada, que não foi destruída (ilhas de marco primeiro).
+   */
+  function safeHarborIn(sea, avoid) {
+    if (typeof ALL_ISLANDS === 'undefined' || !Array.isArray(ALL_ISLANDS)) return null;
+    const ok = (isl) => isl.sea === sea && !avoid.has(String(isl.code).toUpperCase()) && !isLocationDestroyed(isl)
+      && (isl.islandType === 'neutra' || isl.islandType === 'aliada');
+    return ALL_ISLANDS.find(isl => isl.locId && ok(isl)) || ALL_ISLANDS.find(ok) || null;
+  }
+
   function syncIslandDestruction(locId, info) {
     return withSyncGuard(() => {
       if (typeof state === 'undefined' || !state) return false;
       const key = String(locId || '').toUpperCase();
       if (!key) return false;
+      const keys = placeKeys(key);
+      const isl = atlasIsland(key);
       const locMeta = resolveLocMeta(key);
-      const locName = locMeta ? locMeta.name : key;
+      const locName = isl ? isl.name : locMeta ? locMeta.name : key;
 
       if (Array.isArray(state.visitedIslands)) {
         state.visitedIslands.forEach(vi => {
           if (!vi) return;
-          const match = String(vi.code || '').toUpperCase() === key || String(vi.name || '').toLowerCase() === String(locName).toLowerCase();
+          const match = keys.has(String(vi.code || '').toUpperCase()) || String(vi.name || '').toLowerCase() === String(locName).toLowerCase();
           if (match) {
             vi.destroyed = true;
             vi.stance = 'destruída';
@@ -1267,13 +1287,11 @@
         });
       }
 
-      // If player was anchored on destroyed island, evacuate to LOC-002 (Cais de Ferro / porto seguro)
-      const v6 = getV6Safe();
-      const curLoc = v6 && v6.voyage ? String(v6.voyage.currentLocId || '').toUpperCase() : '';
-      const curName = state.currentIsland ? String(state.currentIsland.name || '').toLowerCase() : '';
-      if (curLoc === key || (locName && curName === String(locName).toLowerCase())) {
-        if (v6 && v6.voyage) v6.voyage.currentLocId = 'LOC-002';
-        syncLocationFromV6('LOC-002');
+      // Quem estava ancorado na ilha destruída é levado ao porto seguro mais próximo do mesmo mar.
+      const here = atlasIsland(state.islandCode);
+      if (here && (keys.has(String(here.code).toUpperCase()) || (here.locId && keys.has(String(here.locId).toUpperCase())))) {
+        const harbor = safeHarborIn(here.sea, keys);
+        if (harbor) state.islandCode = harbor.code;
       }
 
       const sys5 = getSys5Safe();
@@ -1285,203 +1303,10 @@
     });
   }
 
-  function syncLocationFromV6(locId) {
-    return withSyncGuard(() => {
-      if (typeof state === 'undefined' || !state) return false;
-      const key = String(locId || '').toUpperCase();
-      if (!key || isLocationDestroyed(key)) return false;
-      const locMeta = resolveLocMeta(key);
-      if (!locMeta) return false;
-
-      const sea = locMeta.sea || (state.meta && state.meta.startingSea) || 'East Blue';
-      const catalogHit = (typeof ALL_ISLANDS !== 'undefined' && Array.isArray(ALL_ISLANDS))
-        ? ALL_ISLANDS.find(i => i && (String(i.code || '').toUpperCase() === key || String(i.name || '').toLowerCase() === String(locMeta.name || '').toLowerCase()))
-        : null;
-
-      const islandObj = catalogHit
-        ? Object.assign({}, catalogHit, { locId: key })
-        : {
-            code: key,
-            locId: key,
-            name: locMeta.name,
-            sea: sea,
-            culture: locMeta.culture || 'Corsários (One Piece)',
-            danger: Number(locMeta.danger || 3),
-            stance: locMeta.stance || 'neutra'
-          };
-
-      state.currentIsland = islandObj;
-      if (state.meta) {
-        state.meta.location = islandObj.name;
-        state.meta.startingSea = islandObj.sea;
-      }
-      if (Array.isArray(state.visitedIslands) && !state.visitedIslands.some(v => v && String(v.name || '').toLowerCase() === String(islandObj.name).toLowerCase())) {
-        state.visitedIslands.unshift({
-          code: islandObj.code,
-          name: islandObj.name,
-          sea: islandObj.sea,
-          culture: islandObj.culture,
-          danger: islandObj.danger,
-          stance: islandObj.stance,
-          note: 'Chegada registrada no Dia ' + currentDay() + '.'
-        });
-      }
-      const sys5 = getSys5Safe();
-      if (sys5 && sys5.portEcology && typeof getSeaEconomyMultiplier === 'function') {
-        sys5.portEcology.priceIndex = Number(getSeaEconomyMultiplier(islandObj.sea).toFixed(2));
-      }
-      return true;
-    });
-  }
-
-  function syncLocationFromLegacy(islandObj) {
-    return withSyncGuard(() => {
-      if (typeof state === 'undefined' || !state || !islandObj) return false;
-      const v6 = getV6Safe();
-      if (!v6 || !v6.voyage) return false;
-      const mapped = resolveLocMeta(islandObj);
-      if (mapped && mapped.id && !isLocationDestroyed(mapped.id)) {
-        v6.voyage.currentLocId = mapped.id;
-      }
-      v6.voyage.lastLegacyIsland = {
-        code: islandObj.code || null,
-        name: islandObj.name || null,
-        sea: islandObj.sea || null
-      };
-      return true;
-    });
-  }
-
-  function syncInjuries() {
-    return withSyncGuard(() => {
-      if (typeof state === 'undefined' || !state) return false;
-      const v6 = getV6Safe();
-      if (!Array.isArray(state.injuries)) state.injuries = [];
-      if (!v6 || !v6.combat) return false;
-      if (!Array.isArray(v6.combat.permanentInjuries)) v6.combat.permanentInjuries = [];
-
-      // Legacy -> V6
-      state.injuries.forEach(inj => {
-        const txt = typeof inj === 'string' ? inj : String((inj && (inj.name || inj.title || inj.desc)) || '').trim();
-        if (txt && !v6.combat.permanentInjuries.includes(txt)) {
-          v6.combat.permanentInjuries.push(txt);
-        }
-      });
-
-      // V6 -> Legacy
-      v6.combat.permanentInjuries.forEach(txt => {
-        const clean = String(txt || '').trim();
-        if (!clean) return;
-        const exists = state.injuries.some(inj => {
-          const t = typeof inj === 'string' ? inj : String((inj && (inj.name || inj.title || inj.desc)) || '');
-          return t.trim().toLowerCase() === clean.toLowerCase();
-        });
-        if (!exists) {
-          state.injuries.push({
-            id: 'inj-v6-' + (state.injuries.length + 1),
-            name: clean,
-            severity: 'Permanente',
-            permanent: true,
-            day: currentDay(),
-            source: 'UVP_COMBAT_RESOLVER'
-          });
-        }
-      });
-      return true;
-    });
-  }
-
-  function syncShipHull(source) {
-    return withSyncGuard(() => {
-      if (typeof state === 'undefined' || !state) return false;
-      const v6 = getV6Safe();
-      const sys5 = getSys5Safe();
-      let targetHull = (state.meta && typeof state.meta.hull === 'number') ? state.meta.hull : 100;
-      if (source === 'craft' && v6 && v6.craft && v6.craft.wear && typeof v6.craft.wear.hull === 'number') {
-        targetHull = v6.craft.wear.hull;
-      } else if (source === 'parts' && state.shipParts && typeof state.shipParts.casco === 'number') {
-        targetHull = state.shipParts.casco;
-      }
-      targetHull = Math.max(0, Math.min(100, Math.round(targetHull)));
-
-      if (state.meta) state.meta.hull = targetHull;
-      if (state.shipParts) state.shipParts.casco = targetHull;
-      if (state.shipSystems && state.shipSystems.casco) state.shipSystems.casco.val = targetHull;
-      if (v6 && v6.craft && v6.craft.wear) v6.craft.wear.hull = targetHull;
-      if (sys5 && sys5.naval) {
-        const velaVal = (state.shipSystems && state.shipSystems.vela && typeof state.shipSystems.vela.val === 'number')
-          ? state.shipSystems.vela.val
-          : (v6 && v6.craft && v6.craft.wear ? v6.craft.wear.rigging : 90);
-        sys5.naval.readiness = Math.max(10, Math.min(100, Math.round((targetHull + velaVal) / 2)));
-      }
-      return targetHull;
-    });
-  }
-
-  function syncFatigue(source) {
-    return withSyncGuard(() => {
-      if (typeof state === 'undefined' || !state) return false;
-      const v6 = getV6Safe();
-      const sys5 = getSys5Safe();
-      if (!v6) return false;
-      const combatFat = (v6.combat && typeof v6.combat.playerFatigue === 'number') ? v6.combat.playerFatigue : 0;
-      const voyageFat = (v6.voyage && typeof v6.voyage.crewFatigue === 'number') ? v6.voyage.crewFatigue : 10;
-      const merged = source === 'combat'
-        ? Math.max(voyageFat, Math.round(combatFat * 0.6))
-        : source === 'voyage'
-          ? voyageFat
-          : Math.round((combatFat + voyageFat) / 2);
-
-      if (state.crewMorale) {
-        state.crewMorale.fatigue = Math.max(0, Math.min(100, merged));
-      }
-      if (sys5 && sys5.crewAgency) {
-        sys5.crewAgency.cohesion = Math.max(20, Math.min(100, 95 - Math.round(merged / 3)));
-        sys5.crewAgency.watchEfficiency = Math.max(30, Math.min(100, 100 - Math.round(merged / 2)));
-      }
-      return merged;
-    });
-  }
-
-  function syncInventory(source) {
-    return withSyncGuard(() => {
-      if (typeof state === 'undefined' || !state) return false;
-      const v6 = getV6Safe();
-      if (!Array.isArray(state.shipInventory)) state.shipInventory = [];
-      if (!v6 || !v6.craft || !v6.craft.inventory) return false;
-      const craftInv = v6.craft.inventory;
-
-      if (source === 'craft' || !source) {
-        Object.keys(craftInv).forEach(code => {
-          const qty = Number(craftInv[code] || 0);
-          const idx = state.shipInventory.findIndex(it => it && String(it.id || '').toUpperCase() === code.toUpperCase());
-          if (qty > 0) {
-            const ent = window.UVP_ENGINES_V6 && window.UVP_ENGINES_V6.getEntityReadOnly ? window.UVP_ENGINES_V6.getEntityReadOnly(code) : null;
-            const label = ent ? ent.name : code;
-            if (idx >= 0) {
-              state.shipInventory[idx].qty = qty;
-            } else {
-              state.shipInventory.push({ id: code, item: label, qty, note: 'Sincronizado com Forja/Oficina V6' });
-            }
-          } else if (idx >= 0 && state.shipInventory[idx].note && state.shipInventory[idx].note.indexOf('Sincronizado') >= 0) {
-            state.shipInventory.splice(idx, 1);
-          }
-        });
-      }
-
-      if (source === 'ship') {
-        state.shipInventory.forEach(it => {
-          if (!it || !it.id) return;
-          const key = String(it.id).toUpperCase();
-          if (key in craftInv) {
-            craftInv[key] = Math.max(0, Number(it.qty || 0));
-          }
-        });
-      }
-      return true;
-    });
-  }
-
+  /**
+   * Põe um item no inventário do navio (o registro único; os materiais da forja são linhas dele
+   * e enginesV6.craft.inventory é só a vista código→quantidade, UVP_SLICES no módulo 01).
+   */
   function addItemUnified(spec) {
     if (typeof state === 'undefined' || !state || !spec) return { ok: false, msg: 'Item inválido' };
     const id = String(spec.id || ('item-' + Date.now())).trim();
@@ -1490,72 +1315,27 @@
     const note = String(spec.note || 'Adquirido em campanha');
     if (!Array.isArray(state.shipInventory)) state.shipInventory = [];
     const existing = state.shipInventory.find(it => it && (String(it.id || '').toUpperCase() === id.toUpperCase() || String(it.item || '').toLowerCase() === label.toLowerCase()));
-    if (existing) {
-      existing.qty = Number(existing.qty || 0) + qty;
-    } else {
-      state.shipInventory.push({ id, item: label, qty, note });
-    }
-    const v6 = getV6Safe();
-    if (v6 && v6.craft && v6.craft.inventory) {
-      const upper = id.toUpperCase();
-      if (upper in v6.craft.inventory || upper.startsWith('ITEM-') || upper.startsWith('RESINA-')) {
-        v6.craft.inventory[upper] = Number(v6.craft.inventory[upper] || 0) + qty;
-      }
-    }
+    if (existing) existing.qty = Number(existing.qty || 0) + qty;
+    else state.shipInventory.push({ id, item: label, qty, note });
     return { ok: true, id, item: label, qty };
   }
 
+  /** Gasta um item do inventário do navio (registro único). */
   function consumeItemUnified(idOrName, qtyToConsume) {
     if (typeof state === 'undefined' || !state) return { ok: false, msg: 'Estado indisponível' };
     const need = Math.max(1, Number(qtyToConsume || 1));
     const raw = String(idOrName || '').trim();
     const upper = raw.toUpperCase();
     const lower = raw.toLowerCase();
-    const v6 = getV6Safe();
-    const craftInv = v6 && v6.craft && v6.craft.inventory ? v6.craft.inventory : null;
     const shipInv = Array.isArray(state.shipInventory) ? state.shipInventory : [];
-
-    const shipIdx = shipInv.findIndex(it => it && (String(it.id || '').toUpperCase() === upper || String(it.item || '').toLowerCase() === lower));
-    const haveShip = shipIdx >= 0 ? Number(shipInv[shipIdx].qty || 0) : 0;
-    const haveCraft = craftInv && typeof craftInv[upper] === 'number' ? Number(craftInv[upper]) : 0;
-    const available = Math.max(haveShip, haveCraft);
+    const idx = shipInv.findIndex(it => it && (String(it.id || '').toUpperCase() === upper || String(it.item || '').toLowerCase() === lower));
+    const available = idx >= 0 ? Number(shipInv[idx].qty || 0) : 0;
     if (available < need) {
       return { ok: false, msg: 'Quantidade insuficiente de ' + raw + ' (disponível: ' + available + ', necessário: ' + need + ').' };
     }
-    if (shipIdx >= 0) {
-      shipInv[shipIdx].qty = Math.max(0, Number(shipInv[shipIdx].qty || 0) - need);
-      if (shipInv[shipIdx].qty === 0) shipInv.splice(shipIdx, 1);
-    }
-    if (craftInv && typeof craftInv[upper] === 'number') {
-      craftInv[upper] = Math.max(0, craftInv[upper] - need);
-    }
-    return { ok: true, id: raw, remaining: Math.max(0, available - need) };
-  }
-
-  function syncReputation(source) {
-    return withSyncGuard(() => {
-      if (typeof state === 'undefined' || !state) return false;
-      const v6 = getV6Safe();
-      const sys5 = getSys5Safe();
-      if (!v6 || !v6.social) return false;
-      const sea = (state.meta && state.meta.startingSea) || 'East Blue';
-      const v6Score = Number((v6.social.globalReputation && v6.social.globalReputation[sea]) || 0);
-      if (Array.isArray(state.regionReputations)) {
-        const reg = state.regionReputations.find(r => r && r.region === sea);
-        if (reg) {
-          if (source === 'social') {
-            reg.score = v6Score;
-            reg.stance = v6Score >= 20 ? 'Temido/Respeitado' : v6Score >= 5 ? 'Notado' : v6Score <= -10 ? 'Hostil' : 'Desconhecido';
-          } else if (source === 'legacy') {
-            v6.social.globalReputation[sea] = Number(reg.score || 0);
-          }
-        }
-      }
-      if (sys5 && sys5.diplomacy) {
-        sys5.diplomacy.regionalInfluence = Number((v6.social.globalReputation && v6.social.globalReputation[sea]) || 0);
-      }
-      return true;
-    });
+    shipInv[idx].qty = available - need;
+    if (shipInv[idx].qty === 0) shipInv.splice(idx, 1);
+    return { ok: true, id: raw, remaining: available - need };
   }
 
   function recoverLivingActorsOnNewDay(daysPassed) {
@@ -1595,10 +1375,9 @@
     if (ti && ti.deadActors) {
       Object.keys(ti.deadActors).forEach(aid => syncActorDeath(aid, ti.deadActors[aid]));
     }
-    syncInjuries();
-    syncShipHull('meta');
-    syncFatigue('voyage');
-    syncReputation('social');
+    // Casco, fadiga, reputação, ferimentos e inventário não se sincronizam mais: são espelhos do
+    // dono (UVP_SLICES). Reinstalar garante os espelhos depois de qualquer carga.
+    if (typeof UVP_SLICES !== 'undefined') UVP_SLICES.install(state);
     return { ok: true, syncOpsCount };
   }
 
@@ -1606,6 +1385,9 @@
     if (busWired) return false;
     busWired = true;
 
+    // Morte e destruição são irreversíveis e se espalham por vários registros (pessoas,
+    // tripulação, candidatos, mapa): aqui só a propagação. Fatias que antes eram copiadas
+    // (casco, fadiga, reputação, ferimentos, inventário) têm dono único (UVP_SLICES).
     on('NPC_DIED', (evt) => {
       const p = (evt && evt.payload) || {};
       if (p.npcId) syncActorDeath(p.npcId, p);
@@ -1616,56 +1398,12 @@
       if (p.locId) syncIslandDestruction(p.locId, p);
     }, { engine: 'UVP_WORLD_SYNC', priority: 100 });
 
-    on('VOYAGE_ARRIVED', (evt) => {
-      const p = (evt && evt.payload) || {};
-      if (p.toLocId) syncLocationFromV6(p.toLocId);
-      syncFatigue('voyage');
-    }, { engine: 'UVP_WORLD_SYNC', priority: 90 });
-
-    on('VOYAGE_DAY_PASSED', () => {
-      syncFatigue('voyage');
-      syncShipHull('craft');
-    }, { engine: 'UVP_WORLD_SYNC', priority: 80 });
-
-    on('COMBAT_TURN_RESOLVED', () => {
-      syncInjuries();
-      syncFatigue('combat');
-    }, { engine: 'UVP_WORLD_SYNC', priority: 90 });
-
-    on('CRAFT_REPAIRED', (evt) => {
-      const p = (evt && evt.payload) || {};
-      if (!p.part || p.part === 'hull') syncShipHull('craft');
-    }, { engine: 'UVP_WORLD_SYNC', priority: 90 });
-
-    on('NAVAL_ACTION_EXECUTED', () => {
-      syncShipHull('meta');
-    }, { engine: 'UVP_WORLD_SYNC', priority: 85 });
-
-    on('MATERIAL_COLLECTED', () => {
-      syncInventory('craft');
-    }, { engine: 'UVP_WORLD_SYNC', priority: 80 });
-
-    on('CRAFT_RECIPE_DONE', () => {
-      syncInventory('craft');
-    }, { engine: 'UVP_WORLD_SYNC', priority: 80 });
-
-    on('SOCIAL_EVENT_LOGGED', () => {
-      syncReputation('social');
-    }, { engine: 'UVP_WORLD_SYNC', priority: 80 });
-
     on('WORLD_DAYS_ADVANCED', (evt) => {
       // O dia já está no relógio único (UVP_CLOCK); os motores sistêmicos já rodaram
       // dia a dia dentro de advanceDays. Aqui só o que depende do lote inteiro.
       const p = (evt && evt.payload) || {};
       recoverLivingActorsOnNewDay(p.days || 1);
-      syncInjuries();
     }, { engine: 'UVP_WORLD_SYNC', priority: 85 });
-
-    on('SCENE_ADVANCED', () => {
-      syncInjuries();
-      syncShipHull('meta');
-      syncReputation('legacy');
-    }, { engine: 'UVP_WORLD_SYNC', priority: 75 });
 
     on('WORLD_EVENT_PROPAGATED', (evt) => {
       const p = (evt && evt.payload) || {};
@@ -1705,15 +1443,8 @@
     isActorDead,
     syncActorDeath,
     syncIslandDestruction,
-    syncLocationFromV6,
-    syncLocationFromLegacy,
-    syncInjuries,
-    syncShipHull,
-    syncFatigue,
-    syncInventory,
     addItemUnified,
     consumeItemUnified,
-    syncReputation,
     recoverLivingActorsOnNewDay,
     reconcileAll,
     getReport: getWorldSyncReport
@@ -1774,24 +1505,9 @@
     const islandName = String(rawIsl.name || (s && s.meta && s.meta.location) || fallbackIsl.name).trim();
     const sea = String(rawIsl.sea || (s && s.meta && s.meta.startingSea) || 'East Blue').trim();
 
-    // Determina anchorLocId (LOC-001..LOC-012) APENAS quando corresponde de fato à ilha atual
-    let anchorLocId = null;
-    if (rawIsl.locId && /^LOC-\d{3}$/i.test(String(rawIsl.locId))) {
-      anchorLocId = String(rawIsl.locId).toUpperCase();
-    } else {
-      const mapped = resolveLocMeta(rawIsl);
-      if (mapped && mapped.id) {
-        anchorLocId = String(mapped.id).toUpperCase();
-      } else if (voyage && voyage.currentLocId) {
-        const vLoc = String(voyage.currentLocId).toUpperCase();
-        const isStarterDefault = (!s || !s.currentIsland || islandCode === 'EB-001') && vLoc === 'LOC-001';
-        const lastLegacy = voyage.lastLegacyIsland;
-        const legacyOverrode = Boolean(lastLegacy && lastLegacy.code && String(lastLegacy.code).toUpperCase() !== 'EB-001' && String(lastLegacy.code).toUpperCase() === islandCode);
-        if (isStarterDefault && !legacyOverrode) {
-          anchorLocId = vLoc;
-        }
-      }
-    }
+    // Mapa único: só ilha de marco do atlas tem local da campanha (LOC-xxx).
+    const atlasHit = atlasIsland(rawIsl);
+    const anchorLocId = atlasHit && atlasHit.locId ? String(atlasHit.locId).toUpperCase() : null;
 
     const locationKey = isAtSea
       ? ('SEA:' + sea.toUpperCase())

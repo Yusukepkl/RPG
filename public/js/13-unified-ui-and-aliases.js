@@ -3,17 +3,10 @@
   'use strict';
   if (typeof window === 'undefined' || window.UVP_UNIFIED_PANELS) return;
 
-  function escHtml(v) {
-    return String(v == null ? '' : v)
-      .replace(/&/g, '&amp;')
-      .replace(/</g, '&lt;')
-      .replace(/>/g, '&gt;')
-      .replace(/"/g, '&quot;');
-  }
+  // Utilidades comuns: UVP_UTIL (módulo 01).
+  const escHtml = UVP_UTIL.escHtml;
 
-  function safeToast(msg, kind) {
-    if (typeof showToast === 'function') showToast(msg, kind || 'info');
-  }
+  const safeToast = UVP_UTIL.safeToast;
 
   // ---------------------------------------------------------------------------
   // 1. REGISTRO OFICIAL DE NOMENCLATURA & ALIASES RETROCOMPATÍVEIS
