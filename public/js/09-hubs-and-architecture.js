@@ -1259,9 +1259,34 @@
     }
   }
 
+  /**
+   * Região do mapa (Art Bible, seção 2) a partir do mar e da ilha da cena.
+   * Devolve a chave usada em html[data-uvp-region] para trocar a luz do fundo.
+   * @param {{sea?: string, islandName?: string, biome?: string}} brief
+   * @returns {string} east-blue | west-blue | north-blue | south-blue | grand-line |
+   *   homens-peixe | ceu | novo-mundo | portal | inferno
+   */
+  function regionKeyV3(brief) {
+    const b = brief || {};
+    const t = (String(b.sea || '') + ' ' + String(b.islandName || '')).toLowerCase();
+    if (t.includes('inferno') && !t.includes('portal')) return 'inferno';
+    if (t.includes('portal') || t.includes('fenda rubra')) return 'portal';
+    if (t.includes('homens-peixe') || t.includes('homens peixe')) return 'homens-peixe';
+    if (t.includes('céu') || t.includes('ceu') || b.biome === 'flutuante') return 'ceu';
+    if (t.includes('novo mundo')) return 'novo-mundo';
+    if (t.includes('grand line')) return 'grand-line';
+    if (t.includes('west')) return 'west-blue';
+    if (t.includes('north')) return 'north-blue';
+    if (t.includes('south')) return 'south-blue';
+    return 'east-blue';
+  }
+
   function syncAtmosphere() {
     ensureV3State();
     const b = buildNarratorBriefV3();
+    if (typeof document !== 'undefined' && document.documentElement && document.documentElement.setAttribute) {
+      document.documentElement.setAttribute('data-uvp-region', regionKeyV3(b));
+    }
     const pal = biomePalette(b.biome, b.phase);
     const wLow = String(b.weather || '').toLowerCase();
     const nextRain = wLow.includes('chuva') || wLow.includes('tempest');
@@ -1518,7 +1543,8 @@
     syncAtmosphere,
     buildParallaxStageV3,
     runVerificationSuiteV3,
-    enhanceMesaPanelV3
+    enhanceMesaPanelV3,
+    regionKeyV3
   });
 
   try {

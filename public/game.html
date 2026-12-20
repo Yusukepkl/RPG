@@ -20,6 +20,8 @@ if (typeof tailwind !== 'undefined') {
           slate: { 50: '#F6F0E2', 100: '#EEE4CE', 200: '#E2D5B8', 300: '#C9C3B3', 400: '#A3AFBE', 500: '#7B8BA0', 600: '#4E627A', 700: '#34485F', 800: '#22364D', 900: '#15283D', 950: '#0B1A2A' },
           amber: { 50: '#FBF5E6', 100: '#F6E8C4', 200: '#F0D79A', 300: '#E8C277', 400: '#D4A24C', 500: '#BF8A35', 600: '#A07028', 700: '#7E561F', 800: '#5E3F18', 900: '#402A10', 950: '#24170A' },
           sky: { 50: '#EAF7F7', 100: '#CDEDEE', 200: '#A2DDDF', 300: '#72C7CA', 400: '#3AA3A8', 500: '#2E8B90', 600: '#237075', 700: '#1C585C', 800: '#154245', 900: '#0E2E31', 950: '#071B1D' },
+          emerald: { 50: '#ECF7F1', 100: '#D2EEDF', 200: '#A9DDC2', 300: '#7CC9A2', 400: '#55B585', 500: '#3FA97A', 600: '#2F8A62', 700: '#256D4E', 800: '#1C523B', 900: '#143A2A', 950: '#0A2118' },
+          violet: { 50: '#F3F0FA', 100: '#E3DCF4', 200: '#CBBDEA', 300: '#AE99DD', 400: '#9479CF', 500: '#7A5BC0', 600: '#6447A3', 700: '#4F3882', 800: '#3B2A61', 900: '#291D44', 950: '#170F28' },
           rose: { 50: '#FDF0EE', 100: '#FADBD6', 200: '#F4B9B0', 300: '#EC9184', 400: '#E0705F', 500: '#C2453A', 600: '#A4372E', 700: '#842B24', 800: '#63201B', 900: '#451612', 950: '#280C0A' }
         },
         fontFamily: {
@@ -164,6 +166,20 @@ if (typeof window !== 'undefined' && !window.lucide) {
   --uvp-blood: #F08A3C;
   --uvp-blood-text: #F08A3C;
 }
+/* Luz por região (Art Bible, seção 2): UVP_VISUAL_DIRECTOR_V3 grava data-uvp-region no <html>. */
+html[data-uvp-region="east-blue"] { --uvp-bg: var(--uvp-region-east-blue); --bg: var(--uvp-region-east-blue); }
+html[data-uvp-region="west-blue"] { --uvp-bg: var(--uvp-region-west-blue); --bg: var(--uvp-region-west-blue); }
+html[data-uvp-region="north-blue"] { --uvp-bg: var(--uvp-region-north-blue); --bg: var(--uvp-region-north-blue); }
+html[data-uvp-region="south-blue"] { --uvp-bg: var(--uvp-region-south-blue); --bg: var(--uvp-region-south-blue); }
+html[data-uvp-region="grand-line"] { --uvp-bg: var(--uvp-region-grand-line); --bg: var(--uvp-region-grand-line); }
+html[data-uvp-region="homens-peixe"] { --uvp-bg: var(--uvp-region-homens-peixe); --bg: var(--uvp-region-homens-peixe); }
+html[data-uvp-region="ceu"] { --uvp-bg: var(--uvp-region-ceu); --bg: var(--uvp-region-ceu); }
+html[data-uvp-region="novo-mundo"] { --uvp-bg: var(--uvp-region-novo-mundo); --bg: var(--uvp-region-novo-mundo); }
+html[data-uvp-region="portal"] { --uvp-bg: var(--uvp-region-portal); --bg: var(--uvp-region-portal); }
+html[data-uvp-region="inferno"] { --uvp-bg: var(--uvp-region-inferno); --bg: var(--uvp-region-inferno); }
+/* Registro do diário de bordo (resultado mecânico da cena, 08 renderJogar) */
+.uvp-logbook { background: rgba(11, 26, 42, 0.72); border: 1px dashed rgba(212, 162, 76, 0.32); border-radius: var(--uvp-radius-paper); color: var(--uvp-ui-text); font-family: var(--uvp-font-ui); }
+.uvp-logbook-title { font-family: var(--uvp-font-display); color: var(--uvp-brass); letter-spacing: 0.08em; }
 /* === /UVP_BRAND_TOKENS === */
   :root {
     --bg-deep: #07121e;
@@ -1120,7 +1136,12 @@ html, body {
   .uvp-brand { font-size: 14px; }
   .uvp-search-inline { display: none; }
   .uvp-pillar-btn { min-height: 44px; padding: 10px 10px; font-size: 12px; }
+  /* UVP_BRAND: no celular as abas ganham uma linha própria e começam pela esquerda,
+     senão o centro do flex com overflow corta "Jogar" e "Campanha". */
+  .uvp-topbar { flex-wrap: wrap; height: auto; padding: 6px 12px 0; row-gap: 0; }
+  .uvp-pillar-nav { order: 3; flex: 1 0 100%; justify-content: flex-start; }
 }
+.uvp-pillar-nav { justify-content: safe center; }
 
 .uvp-cta-primary {
   display: inline-flex;
