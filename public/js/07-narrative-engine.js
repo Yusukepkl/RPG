@@ -140,7 +140,8 @@ function buildOpeningScene1(cap, chosenFruit, chosenAffinity, profile) {
         risco: 'Nem todo mundo quer ser encontrado',
         preco: 'Tempo e paciência',
         outcome: `${cap} percorre docas, oficinas e becos de ${islName}, reparando em quem trabalha bem, quem briga bem e quem parece não ter para onde ir.`,
-        suppliesDelta: -2
+        suppliesDelta: -2,
+        engineAction: { type: 'seek_companion' }
       },
       {
         id: 'opt-testar-poder',
@@ -244,7 +245,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
 
   const CREW_PERSONAS = {
     Espadachim: {
-      match: /espad|combat|lutad/i,
+      classes: ['combatente'], match: /espad|combat|lutad/i,
       dialogues: [
         "A lâmina só corta o que o olho enxerga com clareza, Capitão. Se vierem de frente, eu abro o caminho antes que alcancem o convés.",
         "O aço da minha espada tá inquieto com essa névoa. Deixa os batedores avançarem; no primeiro movimento falso, eu respondo.",
@@ -252,7 +253,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       ]
     },
     Atirador: {
-      match: /atirad|franco|arqueir/i,
+      classes: ['atirador'], match: /atirad|franco|arqueir/i,
       dialogues: [
         "Pólvora seca e linha de visada limpa. Já marquei três pontos de fuga caso a patrulha decida cercar o beco do mercado.",
         "Se qualquer sentinela da torre piscar torto na nossa direção, o projétil chega antes do grito de alarme, Capitão.",
@@ -260,7 +261,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       ]
     },
     Navegador: {
-      match: /naveg/i,
+      classes: ['navegador'], match: /naveg/i,
       dialogues: [
         "A pressão barométrica despencou nos últimos minutos e a correnteza lateral tá puxando pro recife submerso. Ouçam a maré antes de dar essa ordem!",
         "Esse canal não tá em nenhuma carta náutica comum da Marinha. Se seguirmos pela fenda entre as falésias, cortamos metade da distância.",
@@ -268,7 +269,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       ]
     },
     Apoio: {
-      match: /timone|carpint|apoio|vigia|marinheir/i,
+      classes: ['timoneiro', 'carpinteiro', 'vigia'], match: /timone|carpint|apoio|vigia|marinheir/i,
       dialogues: [
         "Leme alinhado e rota firme, Capitão. Enquanto o senhor mantiver os olhos no horizonte, eu garanto que esse barco não sai do curso.",
         "Conferi as amarras e a escora mestra. O casco aguenta a ressaca se mantivermos a proa apontada pro canal largo.",
@@ -552,17 +553,20 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
 
     if (sideCrew) {
       // Falas por função (classe), nunca por nome fixo: qualquer tripulante que a narração trouxer serve.
-      const pData = Object.values(CREW_PERSONAS).find(pp => pp.match.test(String(sideCrew.role || '')));
+      const sideClass = (typeof window !== 'undefined' && window.UVP_CREW_ENGINE) ? window.UVP_CREW_ENGINE.memberClass(sideCrew) : null;
+      const pData = (sideClass && Object.values(CREW_PERSONAS).find(pp => pp.classes.includes(sideClass.classId)))
+        || Object.values(CREW_PERSONAS).find(pp => pp.match.test(String(sideCrew.role || '')));
+      const sideLabel = sideClass ? (sideClass.classLabel + (sideClass.subclass ? '/' + sideClass.subclass : '')) : sideCrew.role;
       if (pData) {
         const line = pData.dialogues[sceneNumber % pData.dialogues.length];
         paragraphs.push({
-          speaker: `${sideCrew.name} (${sideCrew.role})`,
+          speaker: `${sideCrew.name} (${sideLabel})`,
           emotion: 'Alerta e leal',
           text: `"${line}"`
         });
       } else {
         paragraphs.push({
-          speaker: `${sideCrew.name} (${sideCrew.role})`,
+          speaker: `${sideCrew.name} (${sideLabel})`,
           emotion: 'Iniciativa própria',
           text: `"Minha vigília tá garantida, Capitão. Só não podemos esquecer que a maré e as patrulhas lá fora não vão esperar a gente relaxar."`
         });
@@ -732,6 +736,39 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       });
     }
 
+    // Opção E: tripulação pela narração — convidar quem o capitão já conheceu aqui, ou procurar gente capaz.
+    const crewEngine = (typeof window !== 'undefined') ? window.UVP_CREW_ENGINE : null;
+    const crewFull = (state.crew || []).length >= 11;
+    if (!voyageActive && crewEngine && !crewFull) {
+      const met = crewEngine.candidatesHere()[0];
+      if (met) {
+        const fn = crewEngine.crewClassText(met);
+        const cost = Number(met.cost) || 0;
+        options.push({
+          id: `opt-${sceneNumber}-e`,
+          label: `Convidar ${met.name} (${fn}) para o bando`,
+          rumo: 'Tripulação',
+          prioridade: `Uma nova função a bordo: ${fn}`,
+          risco: 'Cada pessoa traz o próprio passado e as próprias dívidas',
+          preco: cost > 0 ? `${cost.toLocaleString('pt-BR')} B$ para acertar as pendências dela` : 'A palavra do capitão',
+          outcome: `${cap} faz o convite a ${met.name} sem promessas fáceis e espera a resposta.`,
+          engineAction: { type: 'recruit', candidateId: met.id, candidateName: met.name }
+        });
+      } else if (sceneNumber % 3 === 0) {
+        options.push({
+          id: `opt-${sceneNumber}-e`,
+          label: `Procurar gente capaz e sem rumo pelo cais de ${loc}`,
+          rumo: 'Encontro',
+          prioridade: 'Possíveis tripulantes',
+          risco: 'Nem todo mundo quer ser encontrado',
+          preco: 'Tempo e paciência',
+          outcome: `${cap} anda por oficinas, docas e tavernas de ${loc} reparando em quem trabalha bem e em quem parece não ter para onde ir.`,
+          suppliesDelta: -1,
+          engineAction: { type: 'seek_companion' }
+        });
+      }
+    }
+
     const autonomousActions = [
       {
         who: sideCrew ? sideCrew.name : cap,
@@ -793,6 +830,9 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       captainName: liveCtx.captain.name,
       affinity: liveCtx.captain.affinity,
       powers: (liveCtx.captain.powers || []).slice(0, 3),
+      crew: (typeof window !== 'undefined' && window.UVP_CREW_ENGINE)
+        ? window.UVP_CREW_ENGINE.describeForNarration().members.slice(0, 11).map(m => sanitizeNarrativeOutput(m.name + ' (' + m.crewClass + ')'))
+        : [],
       location: liveCtx.locationName,
       sea: liveCtx.startingSea,
       worldDay: liveCtx.worldDay,
@@ -973,6 +1013,21 @@ function advanceScene(label, outcome, meta = {}) {
         }
       } else if (ea.type === 'rest_respiro' && window.UVP_COMBAT_RESOLVER && typeof window.UVP_COMBAT_RESOLVER.restPlayer === 'function') {
         window.UVP_COMBAT_RESOLVER.restPlayer();
+      } else if (ea.type === 'seek_companion' && window.UVP_PROCEDURAL_ENGINE && typeof window.UVP_PROCEDURAL_ENGINE.generateCrewCandidate === 'function') {
+        // Andar pelo cais faz o mundo apresentar alguém capaz; entrar no bando é outra cena.
+        const gRes = window.UVP_PROCEDURAL_ENGINE.generateCrewCandidate({ salt: 'cena-' + nextScene });
+        if (gRes && gRes.ok && gRes.candidate) {
+          const c = gRes.candidate;
+          const fn = window.UVP_CREW_ENGINE ? window.UVP_CREW_ENGINE.crewClassText(c) : c.role;
+          resolvedOutcome += ` [Encontro: ${c.name}, ${fn}, ${c.age} anos — ${c.bgHook || c.loreSummary || 'procura um rumo'}.]`;
+        } else if (gRes && gRes.reason) {
+          resolvedOutcome += ` [${gRes.reason}]`;
+        }
+      } else if (ea.type === 'recruit' && ea.candidateId && window.UVP_CREW_ENGINE && typeof window.UVP_CREW_ENGINE.recruitCandidate === 'function') {
+        const rRes = window.UVP_CREW_ENGINE.recruitCandidate(ea.candidateId, { source: 'Cena ' + nextScene });
+        resolvedOutcome += rRes && rRes.ok
+          ? ` [${rRes.member.name} aceita e entra no bando como ${rRes.crewClass}.]`
+          : ` [${ea.candidateName || 'A pessoa'} não entra no bando agora: ${(rRes && rRes.msg) || 'algo impediu'}.]`;
       }
     }
 

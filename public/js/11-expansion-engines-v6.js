@@ -773,12 +773,15 @@
       const rawDefense = (def.scores.RV * 0.45) + (def.scores.HT * 0.30) + (def.scores.EI * 0.25);
       const fatiguePenalty = atk.id === 'PLAYER' ? Math.round(v.combat.playerFatigue * 0.15) : 0;
       // Corpo que o golpe não toca (Logia sem Haki, maldição sem espírito) não recebe dano físico.
+      // Combatentes, atiradores e inventores do bando abrem espaço e cobrem o capitão (teto em CREW_CLASS_TUNING).
+      const crewMods = (atk.id === 'PLAYER' && window.UVP_CREW_ENGINE) ? window.UVP_CREW_ENGINE.getCrewModifiers() : null;
+      const crewSupportMult = 1 + (crewMods ? crewMods.crewSupportPct : 0) / 100;
       const physicalDamageApplied = (interaction && interaction.touches === false)
         ? 0
-        : Math.max(4, Math.round((12 + (rawOffense - rawDefense) * 0.45 - fatiguePenalty) * injuryPenalty.forca));
+        : Math.max(4, Math.round((12 + (rawOffense - rawDefense) * 0.45 - fatiguePenalty) * injuryPenalty.forca * crewSupportMult));
 
-      // Weapon wear reflects real physical clash
-      if (window.UVP_CRAFT_ENGINE) window.UVP_CRAFT_ENGINE.applyWear('weapons', 2);
+      // Weapon wear reflects real physical clash (inventor a bordo cuida das armas)
+      if (window.UVP_CRAFT_ENGINE) window.UVP_CRAFT_ENGINE.applyWear('weapons', Math.max(1, Math.round(2 * (crewMods ? crewMods.weaponWearMult : 1))));
 
       // Ferimentos: quem apanha forte se machuca por alguns dias; só golpe extremo deixa sequela permanente.
       // Atacar com o capitão exausto distende o corpo (lesão leve/moderada, nunca permanente).
@@ -875,6 +878,7 @@
         undoPhysicalAttempted: false,
         matrixRule: matrix.rule,
         newInjury,
+        crewSupportPct: crewMods ? crewMods.crewSupportPct : 0,
         injuries: injuries.map(inj => ({ target: inj.target, label: inj.label, part: inj.part, severity: inj.severity, daysRemaining: inj.daysRemaining })),
         injuryPenalty: Object.keys(injuryPenalty).filter(k => k !== '_techStat').reduce((o, k) => { o[k] = injuryPenalty[k]; return o; }, {})
       };
@@ -962,6 +966,11 @@
         return { ok: false, msg: 'Pista já registrada em ' + mysId + '.' };
       }
       ms.discoveredClues.push({ text: clean, source: String(source || 'Investigação'), day: v.worldSim.day });
+      // Especialista a bordo (arqueólogo, detetive...) tira uma pista a mais da mesma investigação.
+      const cmClue = (window.UVP_CREW_ENGINE && typeof window.UVP_CREW_ENGINE.getCrewModifiers === 'function') ? window.UVP_CREW_ENGINE.getCrewModifiers().clueBonus : 0;
+      for (let b = 1; b <= cmClue; b++) {
+        ms.discoveredClues.push({ text: clean + ' (detalhe notado pelo especialista do bando)', source: 'Especialista a bordo', day: v.worldSim.day });
+      }
       if (ms.status === 'Oculto') ms.status = 'Em andamento';
       const exp = getExp();
       if (exp && typeof exp.discoverEntity === 'function') exp.discoverEntity(mysId, 'investigacao', source || 'Pista coletada');
@@ -1364,20 +1373,22 @@
     return runTx('Reparo de ' + String(part || 'hull'), ['UVP_CRAFT_ENGINE', 'UVP_ECON_ENGINE'], (tx) => {
       const key = ['hull', 'weapons', 'rigging'].includes(part) ? part : 'hull';
       const econ = window.UVP_ECON_ENGINE.getIslandEconomy(v.voyage.currentLocId);
-      const cost = Math.round(18000 * (econ ? econ.effectiveMult : 1));
+      const cm = (window.UVP_CREW_ENGINE && typeof window.UVP_CREW_ENGINE.getCrewModifiers === 'function') ? window.UVP_CREW_ENGINE.getCrewModifiers() : null;
+      const cost = Math.round(18000 * (econ ? econ.effectiveMult : 1) * (cm ? cm.repairCostMult : 1));
+      const gain = 20 + (cm ? Math.round(cm.repairGain) : 0);
       if ((state.meta.berries || 0) < cost) return { ok: false, msg: 'Saldo insuficiente para reparo (' + cost.toLocaleString('pt-BR') + ' B$).' };
       state.meta.berries -= cost;
-      v.craft.wear[key] = clamp(v.craft.wear[key] + 20, 0, 100);
+      v.craft.wear[key] = clamp(v.craft.wear[key] + gain, 0, 100);
       if (key === 'hull') {
         if (state.meta) state.meta.hull = v.craft.wear.hull;
         if (window.UVP_WORLD_SYNC) window.UVP_WORLD_SYNC.syncShipHull('craft');
       }
-      safeLedger('FORJA-V6', `Manutenção de ${key} (+20%, custo ${cost.toLocaleString('pt-BR')} B$).`);
+      safeLedger('FORJA-V6', `Manutenção de ${key} (+${gain}%, custo ${cost.toLocaleString('pt-BR')} B$).`);
       recordCauseSafe('CRAFT_REPAIR', `Manutenção de ${key} (-${cost} B$)`, v.worldSim.day, [v.voyage.currentLocId], ['UVP_CRAFT_ENGINE', 'UVP_ECON_ENGINE']);
       if (tx) tx.queueEvent('CRAFT_REPAIRED', { part: key, value: v.craft.wear[key], cost }, { sourceEngine: 'UVP_CRAFT_ENGINE' });
       else safeSave();
       safeUpdateHeader();
-      return { ok: true, part: key, value: v.craft.wear[key], cost };
+      return { ok: true, part: key, value: v.craft.wear[key], cost, gain };
     });
   }
 
@@ -1496,12 +1507,17 @@
     const t = String(toLocId || 'LOC-012').toUpperCase();
     const routes = getStructuredRoutes();
     const found = routes.find(r => r.fromId === f && r.toId === t);
-    const days = found ? found.days : 7;
+    // Funções a bordo mudam a travessia: navegador encurta e evita tempo ruim, vigia e timoneiro
+    // evitam emboscadas, cozinheiro faz a comida render (CREW_CLASSES, módulo 02).
+    const cm = (window.UVP_CREW_ENGINE && typeof window.UVP_CREW_ENGINE.getCrewModifiers === 'function') ? window.UVP_CREW_ENGINE.getCrewModifiers() : null;
+    const minDays = (typeof CREW_CLASS_TUNING !== 'undefined') ? CREW_CLASS_TUNING.minVoyageDays : 1;
+    const baseDays = found ? found.days : 7;
+    const days = Math.max(minDays, Math.round(baseDays * (cm ? cm.voyageDaysMult : 1)));
     const crewCount = Math.max(1, Array.isArray(state.crew) ? state.crew.length : 1);
     const waterNeeded = days * Math.max(4, Math.round(crewCount * 3));
-    const foodNeeded = days * Math.max(4, Math.round(crewCount * 3));
-    const weatherRiskPct = found ? found.weatherRiskPct : 28;
-    const ambushRiskPct = found ? found.ambushRiskPct : 22;
+    const foodNeeded = Math.round(days * Math.max(4, Math.round(crewCount * 3)) * (cm ? cm.foodMult : 1));
+    const weatherRiskPct = Math.round((found ? found.weatherRiskPct : 28) * (cm ? cm.weatherRiskMult : 1));
+    const ambushRiskPct = Math.round((found ? found.ambushRiskPct : 22) * (cm ? cm.ambushRiskMult : 1));
     const econ = window.UVP_ECON_ENGINE.getIslandEconomy(t);
     return {
       fromLocId: f,
@@ -1511,9 +1527,11 @@
       cargo: found ? found.cargo : 'Carga mista',
       waterNeeded,
       foodNeeded,
-      fatigueEstimate: days * 6,
+      baseDays,
+      fatigueEstimate: days * Math.max(0, 6 + (cm ? cm.fatiguePerDay : 0)),
       weatherRiskPct,
       ambushRiskPct,
+      crewEffects: cm ? cm.activeClasses.map(a => a.label) : [],
       suggestedInsurancePct: econ ? econ.insuranceRatePct : 3
     };
   }
@@ -1575,19 +1593,21 @@
       if (state.meta && typeof state.meta.supplies === 'number') {
         state.meta.supplies = clamp(state.meta.supplies - Math.ceil(vg.foodPerDay / 2), 0, 100);
       }
-      v.voyage.crewFatigue = clamp(v.voyage.crewFatigue + 6, 0, 100);
+      const cm = (window.UVP_CREW_ENGINE && typeof window.UVP_CREW_ENGINE.getCrewModifiers === 'function') ? window.UVP_CREW_ENGINE.getCrewModifiers() : null;
+      v.voyage.crewFatigue = clamp(v.voyage.crewFatigue + Math.max(0, 6 + (cm ? cm.fatiguePerDay : 0)), 0, 100);
+      const wearOf = (n) => Math.max(1, Math.round(n * (cm ? cm.incidentWearMult : 1)));
 
       // Deterministic weather/ambush check
       let incident = '';
       const wRoll = Math.floor(detRand('vw|' + vg.toLocId + '|' + v.worldSim.day) * 100);
       const aRoll = Math.floor(detRand('va|' + vg.toLocId + '|' + v.worldSim.day) * 100);
       if (wRoll < vg.weatherRiskPct) {
-        incident = 'Borrasca de travessia (-4% casco)';
-        window.UVP_CRAFT_ENGINE.applyWear('hull', 4);
+        incident = 'Borrasca de travessia (-' + wearOf(4) + '% casco)';
+        window.UVP_CRAFT_ENGINE.applyWear('hull', wearOf(4));
         vg.incidents.push({ day: v.worldSim.day, text: incident });
       } else if (aRoll < vg.ambushRiskPct) {
-        incident = 'Tentativa de emboscada costeira (-3% velame)';
-        window.UVP_CRAFT_ENGINE.applyWear('rigging', 3);
+        incident = 'Tentativa de emboscada costeira (-' + wearOf(3) + '% velame)';
+        window.UVP_CRAFT_ENGINE.applyWear('rigging', wearOf(3));
         vg.incidents.push({ day: v.worldSim.day, text: incident });
       }
 
@@ -2577,6 +2597,221 @@
     validateCreation,
     startCampaign,
     listAffinities: () => powerData().systems.map(s => ({ id: s.id, label: s.label, universe: s.universe, nature: s.nature, summary: s.summary, weakness: s.weakness }))
+  });
+
+  // ---------------------------------------------------------------------------
+  // TRIPULAÇÃO: CLASSES, RECRUTAMENTO E EFEITOS (UVP_CREW_ENGINE)
+  // Classe/Subclasse de cada tripulante (dados em CREW_CLASSES, módulo 02) e o efeito delas
+  // na viagem, no reparo, na cura, no combate e no moral. Entrar no bando acontece pela cena
+  // (engineAction 'recruit'), sempre dentro de uma transação.
+  // ---------------------------------------------------------------------------
+  function crewClassData() {
+    return {
+      classes: (typeof CREW_CLASSES !== 'undefined') ? CREW_CLASSES : [],
+      tuning: (typeof CREW_CLASS_TUNING !== 'undefined') ? CREW_CLASS_TUNING : { maxCrewSupportPct: 24, subclassAsClassWeight: 0.5, badlyInjuredWeight: 0.5, minVoyageDays: 1 }
+    };
+  }
+
+  function findCrewClass(idOrLabel) {
+    const key = String(idOrLabel || '').trim().toLowerCase();
+    if (!key) return null;
+    return crewClassData().classes.find(c => c.id === key || c.label.toLowerCase() === key) || null;
+  }
+
+  /**
+   * Lê "Classe/Subclasse" ou uma função livre ("Navegadora", "Médico / Boticário") e devolve a classe.
+   * @param {string} text função escrita
+   * @returns {{classId: string, classLabel: string, subclass: string}}
+   */
+  function classifyRole(text) {
+    const raw = String(text || '').trim();
+    const parts = raw.split(/\s*\/\s*/).filter(Boolean);
+    const classes = crewClassData().classes.filter(c => !c.captainOnly);
+    const direct = findCrewClass(parts[0]);
+    const main = (direct && !direct.captainOnly) ? direct
+      : classes.find(c => c.match.test(parts[0] || '')) || classes.find(c => c.match.test(raw)) || findCrewClass('especialista');
+    let subclass = parts.length > 1 ? parts.slice(1).join(' / ') : '';
+    // Função livre vira subclasse só quando diz algo a mais ("Mestre-cuca"); "Timoneira" ou "Navegadora" é a própria classe.
+    const stem = (x) => String(x || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().slice(0, 6);
+    if (!subclass && main && !direct && parts[0] && stem(parts[0]) !== stem(main.label)) subclass = parts[0];
+    return { classId: main.id, classLabel: main.label, subclass };
+  }
+
+  /** Classe guardada no tripulante, ou a lida da função dele (sem gravar nada). */
+  function memberClass(m) {
+    if (!m) return null;
+    const stored = findCrewClass(m.classId);
+    if (stored) return { classId: stored.id, classLabel: stored.label, subclass: String(m.subclass || '') };
+    return classifyRole(m.role);
+  }
+
+  function crewClassText(m) {
+    const c = memberClass(m);
+    return c ? (c.classLabel + (c.subclass ? '/' + c.subclass : '')) : '';
+  }
+
+  function memberWeight(m) {
+    const tuning = crewClassData().tuning;
+    if (!m || m.alive === false || /morto|falecid/i.test(String(m.status || ''))) return 0;
+    const injuries = (typeof state !== 'undefined' && state && Array.isArray(state.injuries)) ? state.injuries : [];
+    const bad = injuries.some(inj => inj && String(inj.target || '') === String(m.name || '') && (inj.severity === 'grave' || inj.permanent));
+    return bad ? tuning.badlyInjuredWeight : 1;
+  }
+
+  /**
+   * Soma os efeitos das classes de quem está a bordo e vivo.
+   * Multiplicadores e bônus de uma classe valem uma vez (o melhor tripulante dela); o apoio
+   * de combate soma por tripulante até o teto. Subclasse que é outra classe conta pela metade.
+   * @returns {object} efeitos prontos para os motores, com `sources` para explicar na tela
+   */
+  function getCrewModifiers() {
+    const { classes, tuning } = crewClassData();
+    const crew = (typeof state !== 'undefined' && state && Array.isArray(state.crew)) ? state.crew : [];
+    const best = {}; // classId -> maior peso
+    let support = 0;
+    const sources = [];
+    crew.forEach(m => {
+      const w = memberWeight(m);
+      if (!w) return;
+      const c = memberClass(m);
+      const contrib = [[c.classId, w]];
+      const subAsClass = c.subclass ? findCrewClass(c.subclass) : null;
+      if (subAsClass && !subAsClass.captainOnly && subAsClass.id !== c.classId) contrib.push([subAsClass.id, w * tuning.subclassAsClassWeight]);
+      contrib.forEach(([cid, weight]) => {
+        const cls = findCrewClass(cid);
+        if (!cls) return;
+        best[cid] = Math.max(best[cid] || 0, weight);
+        if (cls.effects.crewSupportPct) support += cls.effects.crewSupportPct * weight;
+      });
+      sources.push({ name: m.name, crewClass: crewClassText(m), weight: w });
+    });
+    const mods = {
+      voyageDaysMult: 1, weatherRiskMult: 1, ambushRiskMult: 1, foodMult: 1, incidentWearMult: 1,
+      repairCostMult: 1, weaponWearMult: 1, fatiguePerDay: 0, repairGain: 0, injuryHealBonusPerDay: 0,
+      moraleBonus: 0, clueBonus: 0, crewSupportPct: Math.round(Math.min(tuning.maxCrewSupportPct, support)),
+      activeClasses: [], sources
+    };
+    Object.keys(best).forEach(cid => {
+      const cls = classes.find(c => c.id === cid);
+      const w = best[cid];
+      mods.activeClasses.push({ id: cid, label: cls.label, weight: w });
+      Object.entries(cls.effects).forEach(([k, val]) => {
+        if (k === 'crewSupportPct') return;
+        if (/Mult$/.test(k)) mods[k] = Number((mods[k] * (1 - (1 - val) * w)).toFixed(3));
+        else mods[k] = Number((mods[k] + val * w).toFixed(2));
+      });
+    });
+    mods.injuryHealBonusPerDay = Math.floor(mods.injuryHealBonusPerDay);
+    mods.clueBonus = Math.floor(mods.clueBonus);
+    return mods;
+  }
+
+  /**
+   * Leva um candidato que o capitão conheceu na história para o bando (uma transação).
+   * Passa pela Autoridade de Regras (máx. 12, duplicata, custo, ator morto).
+   * @param {string} candidateId id em state.recruitCandidates
+   * @param {{source?: string, classId?: string, subclass?: string}} [opts]
+   */
+  function recruitCandidate(candidateId, opts) {
+    const o = opts || {};
+    const list = (typeof state !== 'undefined' && state && Array.isArray(state.recruitCandidates)) ? state.recruitCandidates : [];
+    const cand = list.find(x => String(x.id) === String(candidateId));
+    if (!cand) return { ok: false, msg: 'Essa pessoa não está entre os encontros da história.' };
+    const rawCost = typeof cand.cost === 'number' ? cand.cost : (Number(String(cand.cost || '0').replace(/[^\d]/g, '')) || 0);
+    const gate = rulesGateCheck('Recrutar ' + cand.name, { actionType: 'RECRUIT', actorId: cand.id, candidate: cand, berriesDelta: rawCost > 0 ? -rawCost : 0, strictCost: rawCost > 0 });
+    if (gate && gate.allowed === false) return { ok: false, msg: gate.reason || 'Recrutamento bloqueado pelas regras.', blockedByRule: gate.blockedByRule || 'RULES_GATE' };
+    return runTx('Recrutamento (' + cand.name + ')', ['UVP_CREW_ENGINE', 'UVP_WORLD_SYNC'], (tx) => {
+      const maxCrew = Number((state.captainCanon && state.captainCanon.maxCrewIncludingCaptain) || 12) - 1;
+      if (state.crew.length >= maxCrew) return { ok: false, msg: 'Tripulação completa (12 contando o capitão).' };
+      const idx = state.recruitCandidates.findIndex(x => String(x.id) === String(candidateId));
+      if (idx === -1) return { ok: false, msg: 'Candidato não encontrado.' };
+      if (rawCost > 0 && (state.meta.berries || 0) < rawCost) return { ok: false, msg: 'Berries insuficientes (' + rawCost + ' B$).' };
+      const rc = state.recruitCandidates.splice(idx, 1)[0];
+      if (rawCost > 0) state.meta.berries -= rawCost;
+      const picked = o.classId ? { classId: (findCrewClass(o.classId) || {}).id, subclass: o.subclass || '' } : null;
+      const lore = (typeof knownAllyLoreClass === 'function') ? knownAllyLoreClass(rc.name) : null;
+      const cls = (picked && picked.classId) ? picked
+        : rc.classId ? { classId: rc.classId, subclass: rc.subclass || '' }
+          : lore ? { classId: lore.classId, subclass: lore.subclass }
+            : classifyRole(rc.role);
+      const age = Number(rc.age || 20);
+      const member = {
+        id: rc.id, name: rc.name, role: rc.role, classId: cls.classId, subclass: cls.subclass || '',
+        affinityId: rc.affinityId || (lore ? lore.affinityId : null), age, lockedAge: age, combatant: Boolean(rc.combatant),
+        voiceActor: rc.voiceActor, timbre: rc.timbre, culture: rc.culture || '', popInspiration: rc.popInspiration || '',
+        joinedDay: (state.worldDay || 1), stamina: 100
+      };
+      state.crew.push(member);
+      if (typeof enforceLockedAges === 'function') enforceLockedAges();
+      if (!Array.isArray(state.playerCrewHistory)) state.playerCrewHistory = [];
+      const label = crewClassText(member);
+      state.playerCrewHistory.unshift({ day: state.worldDay, who: rc.name, event: 'Entrada', detail: 'Entrou no bando como ' + label + (o.source ? ' (' + o.source + ')' : '') + '.' });
+      safeLedger('TRIPULAÇÃO', rc.name + ' entrou no bando como ' + label + (rawCost > 0 ? ' · -' + rawCost + ' B$' : '') + '.');
+      recordCauseSafe('CREW_RECRUITED', 'Recrutamento de ' + rc.name + ' (' + label + ')', state.worldDay || 1, [String(rc.id)], ['UVP_CREW_ENGINE', 'UVP_WORLD_SYNC']);
+      if (tx) tx.queueEvent('CREW_RECRUITED', { id: rc.id, name: rc.name, role: rc.role, classId: member.classId, subclass: member.subclass, cost: rawCost }, { sourceEngine: 'UVP_CREW_ENGINE' });
+      else safeSave();
+      return { ok: true, member: JSON.parse(JSON.stringify(member)), crewClass: label };
+    }, { idempotencyKey: 'recruit-' + candidateId });
+  }
+
+  /**
+   * Troca a classe de um tripulante. Exige um motivo da história (treino, perda, ferimento).
+   * @param {string} memberId id do tripulante
+   * @param {string} classId classe nova
+   * @param {string} subclass subclasse (pode ser outra classe)
+   * @param {string} reason motivo narrativo
+   */
+  function setMemberClass(memberId, classId, subclass, reason) {
+    const why = String(reason || '').trim();
+    if (!why) return { ok: false, msg: 'Trocar de classe precisa de um motivo na história.' };
+    const cls = findCrewClass(classId);
+    if (!cls || cls.captainOnly) return { ok: false, msg: 'Classe inválida: ' + classId };
+    const m = (state.crew || []).find(x => String(x.id) === String(memberId));
+    if (!m) return { ok: false, msg: 'Tripulante não encontrado.' };
+    return runTx('Classe de ' + m.name, ['UVP_CREW_ENGINE'], (tx) => {
+      const before = crewClassText(m);
+      m.classId = cls.id;
+      m.subclass = String(subclass || '').replace(/[<>]/g, '').trim().slice(0, 40);
+      const after = crewClassText(m);
+      if (!Array.isArray(state.playerCrewHistory)) state.playerCrewHistory = [];
+      state.playerCrewHistory.unshift({ day: state.worldDay, who: m.name, event: 'Nova função', detail: before + ' → ' + after + ': ' + why.slice(0, 160) });
+      safeLedger('TRIPULAÇÃO', m.name + ': ' + before + ' → ' + after + '.');
+      if (tx) tx.queueEvent('CREW_CLASS_CHANGED', { id: m.id, from: before, to: after }, { sourceEngine: 'UVP_CREW_ENGINE' });
+      else safeSave();
+      return { ok: true, from: before, to: after };
+    });
+  }
+
+  /** Candidatos que o capitão já conheceu e que estão onde ele está (ou sem lugar marcado). */
+  function candidatesHere() {
+    const v = ensureState();
+    const here = v ? String(v.voyage.currentLocId || '').toUpperCase() : '';
+    const islandCode = (state.currentIsland && (state.currentIsland.code || state.currentIsland.locId)) || '';
+    return (state.recruitCandidates || []).filter(c => c && (!c.islandCode || String(c.islandCode).toUpperCase() === here || String(c.islandCode) === String(islandCode)));
+  }
+
+  /** Resumo curto para a narração e para o prompt (só texto; não muda estado). */
+  function describeForNarration() {
+    const mods = getCrewModifiers();
+    return {
+      members: (state.crew || []).map(m => ({ name: m.name, crewClass: crewClassText(m), affinityId: m.affinityId || null })),
+      missingRoles: crewClassData().classes.filter(c => !c.captainOnly && !mods.activeClasses.some(a => a.id === c.id)).map(c => c.label),
+      crewSupportPct: mods.crewSupportPct
+    };
+  }
+
+  window.UVP_CREW_ENGINE = Object.freeze({
+    version: '1.0.0',
+    listClasses: () => crewClassData().classes.map(c => ({ id: c.id, label: c.label, duty: c.duty, subclasses: c.subclasses.slice(), affinities: c.affinities.slice(), effects: Object.assign({}, c.effects), captainOnly: Boolean(c.captainOnly) })),
+    findClass: findCrewClass,
+    classifyRole,
+    memberClass,
+    crewClassText,
+    getCrewModifiers,
+    recruitCandidate,
+    setMemberClass,
+    candidatesHere,
+    describeForNarration
   });
 
   // ---------------------------------------------------------------------------

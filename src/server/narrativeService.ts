@@ -10,6 +10,8 @@ export interface NarrateRequestPayload {
   affinity: string;
   /** Resumo em texto dos sistemas de poder do capitão (ex.: "Ki (Dragon Ball, estágio Treinado)"). Só prosa. */
   powers: string[];
+  /** Tripulantes no formato "Nome (Classe/Subclasse)", até 11. Só prosa: a IA não muda a tripulação. */
+  crew: string[];
   location: string;
   sea: string;
   worldDay: number;
@@ -126,6 +128,7 @@ export function validateNarrateRequest(
       captainName,
       affinity: sanitizeNarrativeText(obj.affinity || 'Haki', 40) || 'Haki',
       powers: sanitizeStringList(obj.powers, 3, 80),
+      crew: sanitizeStringList(obj.crew, 11, 80),
       location,
       sea: sanitizeNarrativeText(obj.sea || 'East Blue', 40) || 'East Blue',
       worldDay: clampInt(obj.worldDay, 1, 1, 99999),
@@ -172,6 +175,7 @@ export function buildNarrationPrompt(ctx: NarrateRequestPayload): {
     capitão: ctx.captainName,
     afinidade: ctx.affinity,
     poderesDoCapitao: ctx.powers,
+    tripulacao: ctx.crew,
     local: ctx.location,
     mar: ctx.sea,
     diaMundial: ctx.worldDay,

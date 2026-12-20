@@ -15,6 +15,129 @@ const CREW_ACTIVITIES = [
   { id: 'descansar', where: 'Navio/Ilha', label: 'Descansar (trava até próxima cena/dia)', cost: -45, gain: '+45% estamina (não faz outra atividade neste dia)' }
 ];
 
+// =========================================================
+// CLASSES DA TRIPULAÇÃO (Classe/Subclasse) — fonte: docs/lore/doze-universos-e-tripulacao.md, seção 5
+// A classe é a função a bordo e é ela que pesa em viagem, reparo, comida, cura e moral.
+// A subclasse é a especialização ou uma segunda classe (ex.: Cozinheiro/Combatente).
+// A afinidade de poder é independente da classe. Não há teto de combatentes.
+// =========================================================
+
+/**
+ * Efeitos de cada classe nos motores. Todos os números ficam aqui (dados, não código).
+ * - voyageDaysMult / weatherRiskMult / ambushRiskMult / foodMult: multiplicam o plano de viagem.
+ * - fatiguePerDay: soma na fadiga diária do convés durante a viagem (negativo = cansa menos).
+ * - incidentWearMult: multiplica o desgaste de incidentes de viagem.
+ * - repairGain / repairCostMult: reparo do navio (+pontos e custo).
+ * - weaponWearMult: desgaste das armas no combate.
+ * - injuryHealBonusPerDay: dias extras de cura por dia que passa (lesões temporárias de todos a bordo).
+ * - crewSupportPct: apoio no combate do capitão (% de dano físico); soma por membro até o teto.
+ * - moraleBonus: soma na coesão do bando.
+ * - clueBonus: pistas extras ao investigar um mistério.
+ */
+const CREW_CLASSES = Object.freeze([
+  Object.freeze({ id: 'capitao', label: 'Capitão', duty: 'Decide o rumo, negocia e segura o moral.', captainOnly: true,
+    subclasses: Object.freeze(['Estrategista', 'Diplomata', 'Corpo a Corpo', 'Carismático']),
+    affinities: Object.freeze(['haki', 'ki', 'reiatsu']), match: /capit/i, effects: Object.freeze({}) }),
+  Object.freeze({ id: 'combatente', label: 'Combatente', duty: 'Linha de frente nas abordagens.', combatant: true,
+    subclasses: Object.freeze(['Espadachim', 'Lutador', 'Brutamontes', 'Duelista']),
+    affinities: Object.freeze(['reiatsu', 'respiracao', 'ferro_negro', 'ki']),
+    match: /combat|espadach|lutador|brutamont|duelist|guerreir|brawler/i, effects: Object.freeze({ crewSupportPct: 6 }) }),
+  Object.freeze({ id: 'atirador', label: 'Atirador', duty: 'Fogo à distância e artilharia.', combatant: true,
+    subclasses: Object.freeze(['Franco-atirador', 'Artilheiro', 'Arqueiro', 'Arcano', 'Sabotador']),
+    affinities: Object.freeze(['mana', 'fator_mutante', 'arsenal_vigilante']),
+    match: /atirad|artilh|arqueir|franco|pólvora|polvora/i, effects: Object.freeze({ crewSupportPct: 5, ambushRiskMult: 0.9 }) }),
+  Object.freeze({ id: 'navegador', label: 'Navegador', duty: 'Rota, mapas, clima e correntes.',
+    subclasses: Object.freeze(['Meteorologista', 'Cartógrafo', 'Astrônomo']),
+    affinities: Object.freeze(['chakra', 'mana', 'haki']),
+    match: /naveg|cart[oó]graf|meteorolog/i, effects: Object.freeze({ voyageDaysMult: 0.85, weatherRiskMult: 0.6 }) }),
+  Object.freeze({ id: 'inventor', label: 'Inventor', duty: 'Engenhos, armas e protótipos.',
+    subclasses: Object.freeze(['Engenheiro', 'Armeiro', 'Alquimista', 'Artífice de Pólvora']),
+    affinities: Object.freeze(['alquimia', 'arsenal_vigilante', 'fator_mutante']),
+    match: /invent|engenh|armeir|alquim/i, effects: Object.freeze({ weaponWearMult: 0.5, crewSupportPct: 3 }) }),
+  Object.freeze({ id: 'carpinteiro', label: 'Carpinteiro Naval', duty: 'Casco, mastros e reparos.',
+    subclasses: Object.freeze(['Mestre de Casco', 'Forjador', 'Calafate']),
+    affinities: Object.freeze(['alquimia', 'ferro_negro']),
+    match: /carpint|calafat|casco/i, effects: Object.freeze({ repairGain: 10, repairCostMult: 0.7, incidentWearMult: 0.6 }) }),
+  Object.freeze({ id: 'cozinheiro', label: 'Cozinheiro', duty: 'Comida, conservas e moral.',
+    subclasses: Object.freeze(['Combatente', 'Herbalista', 'Mercador de Bordo']),
+    affinities: Object.freeze(['ki', 'respiracao', 'haki']),
+    match: /cozinh|chef/i, effects: Object.freeze({ foodMult: 0.75, fatiguePerDay: -1, moraleBonus: 3 }) }),
+  Object.freeze({ id: 'medico', label: 'Médico', duty: 'Cura, venenos e doenças.',
+    subclasses: Object.freeze(['Boticário', 'Cirurgião', 'Curandeiro Arcano']),
+    affinities: Object.freeze(['mana', 'energia_amaldicoada', 'fator_mutante']),
+    match: /m[eé]dic|botic|cirurgi|curandeir/i, effects: Object.freeze({ injuryHealBonusPerDay: 1 }) }),
+  Object.freeze({ id: 'timoneiro', label: 'Timoneiro', duty: 'Manobra, abordagem e fuga.',
+    subclasses: Object.freeze(['Piloto de Tempestade', 'Amarrador', 'Abordador']),
+    affinities: Object.freeze(['chakra', 'nen', 'haki']),
+    match: /timonei|piloto|leme/i, effects: Object.freeze({ ambushRiskMult: 0.8, incidentWearMult: 0.75, fatiguePerDay: -1 }) }),
+  Object.freeze({ id: 'vigia', label: 'Vigia', duty: 'Batedor, espião e sentinela.',
+    subclasses: Object.freeze(['Batedor', 'Infiltrador', 'Sentinela', 'Caçador']),
+    affinities: Object.freeze(['nen', 'haki', 'arsenal_vigilante']),
+    match: /vigia|batedor|sentinel|infiltr|espi[aã]/i, effects: Object.freeze({ ambushRiskMult: 0.6 }) }),
+  Object.freeze({ id: 'musico', label: 'Músico', duty: 'Moral, crônica e voz da tripulação.',
+    subclasses: Object.freeze(['Cronista', 'Diplomata', 'Bardo de Guerra']),
+    affinities: Object.freeze(['mana', 'reiatsu', 'nen']),
+    match: /m[uú]sic|cronist|bardo/i, effects: Object.freeze({ fatiguePerDay: -2, moraleBonus: 6 }) }),
+  Object.freeze({ id: 'especialista', label: 'Especialista', duty: 'Uma função que só esse tripulante tem.',
+    subclasses: Object.freeze(['Arqueólogo', 'Exorcista', 'Detetive', 'Selador', 'Estrategista', 'Caçador de Recompensas']),
+    affinities: Object.freeze([]),
+    match: /especialist|arque[oó]log|exorcist|detetiv|selador|estrateg|ca[cç]ador de recomp|apoio/i, effects: Object.freeze({ clueBonus: 1 }) })
+]);
+
+/** Regras de soma dos efeitos de classe. */
+const CREW_CLASS_TUNING = Object.freeze({
+  maxCrewSupportPct: 24,        // teto do apoio da tripulação no dano físico do capitão
+  subclassAsClassWeight: 0.5,   // subclasse que é outra classe conta pela metade (ex.: Cozinheiro/Combatente)
+  badlyInjuredWeight: 0.5,      // tripulante com lesão grave ou permanente conta pela metade
+  minVoyageDays: 1
+});
+
+/**
+ * Classe e afinidade dos rivais do mundo (doc de lore, seção 7.2). Os nomes não mudam;
+ * quem tem Akuma no Mi mantém a fruta e ganha a afinidade ao lado.
+ */
+const SUPERNOVA_LORE_CLASSES = Object.freeze({
+  'Riven Kael': { crewClass: 'Capitão/Duelista', affinityId: 'reiatsu' },
+  'Dante Vesper': { crewClass: 'Especialista/Estrategista', affinityId: 'reiatsu' },
+  'Renzo Kuro': { crewClass: 'Capitão/Selador', affinityId: 'chakra' },
+  'Aya Shinkai': { crewClass: 'Especialista/Selador', affinityId: 'chakra' },
+  'Bram Orlov': { crewClass: 'Capitão/Lutador', affinityId: 'ki' },
+  'Nyxia Sol': { crewClass: 'Capitão/Exorcista', affinityId: 'energia_amaldicoada' },
+  'Corvo Bell': { crewClass: 'Atirador/Franco-atirador', affinityId: 'energia_amaldicoada' },
+  'Ciro Valen': { crewClass: 'Capitão/Estrategista', affinityId: 'haki' },
+  'Lira Maren': { crewClass: 'Capitão/Espadachim', affinityId: 'nen' },
+  'Vex Hallow': { crewClass: 'Inventor/Combatente', affinityId: 'alquimia' },
+  'Krag Ferreiro': { crewClass: 'Capitão/Brutamontes', affinityId: 'ferro_negro' },
+  'Tessa Brasa': { crewClass: 'Atirador/Artilheiro', affinityId: 'ferro_negro' },
+  'Alec Draven': { crewClass: 'Capitão/Combatente', affinityId: 'respiracao' },
+  'Naiara Costa': { crewClass: 'Capitão/Navegador', affinityId: 'fator_mutante' },
+  'Orin Sal': { crewClass: 'Vigia/Atirador', affinityId: 'fator_mutante' },
+  'Juno Faísca': { crewClass: 'Capitão/Lutador', affinityId: 'arsenal_vigilante' },
+  'Bento Mirante': { crewClass: 'Atirador/Sabotador', affinityId: 'arsenal_vigilante' }
+});
+
+/** Classe e afinidade dos aliados possíveis que o mundo conhece (doc de lore, seção 7.1). Nenhum é obrigatório. */
+const KNOWN_ALLY_LORE_CLASSES = Object.freeze({
+  'Kaelen Vento-Cortado': { crewClass: 'Combatente/Espadachim', affinityId: 'chakra' },
+  'Tavio Mira-Certa': { crewClass: 'Atirador/Arcano', affinityId: 'mana' },
+  'Sora Maré-Alta': { crewClass: 'Navegador/Meteorologista', affinityId: 'haki' },
+  'Mina Forja-Fina': { crewClass: 'Inventor/Alquimista', affinityId: 'alquimia' },
+  'Hiro': { crewClass: 'Timoneiro/Amarrador', affinityId: null }
+});
+
+/**
+ * Classe e afinidade de lore de um aliado conhecido, pelo nome (seção 7.1 do doc de lore).
+ * @param {string} name nome do aliado
+ * @returns {{classId: string, subclass: string, affinityId: (string|null)}|null}
+ */
+function knownAllyLoreClass(name) {
+  const lore = KNOWN_ALLY_LORE_CLASSES[String(name || '').trim()];
+  if (!lore) return null;
+  const [label, subclass] = lore.crewClass.split('/');
+  const cls = CREW_CLASSES.find(c => c.label === label);
+  return cls ? { classId: cls.id, subclass: subclass || '', affinityId: lore.affinityId } : null;
+}
+
 const RECRUITMENT_EVENTS_30 = [
   { id: 1, type: 'Ilha', title: 'Dívida no cais de madeira', bg: 'Um trabalhador prestes a perder o barco da família precisa de ajuda para quitar ou renegociar uma cobrança injusta antes do pôr do sol.' },
   { id: 2, type: 'Crise', title: 'Resgate no incêndio do armazém', bg: 'Durante um incêndio suspeito no depósito portuário, alguém se recusa a sair sem salvar cadernos ou ferramentas essenciais.' },
@@ -572,7 +695,26 @@ function hydrateCanonRulesAndSupernovas() {
   if (!Array.isArray(state.supernovaCrews) || !state.supernovaCrews.length) {
     state.supernovaCrews = buildDefaultSupernovaCrews();
   }
+  applySupernovaLoreClasses(state.supernovaCrews);
   if (!Array.isArray(state.quests)) state.quests = [];
+}
+
+/**
+ * Dá Classe/Subclasse e afinidade aos rivais que ainda não têm (saves antigos e bandos novos).
+ * Não troca o que já foi definido pela história.
+ * @param {object[]} crews bandos rivais
+ * @returns {number} quantos tripulantes receberam classe
+ */
+function applySupernovaLoreClasses(crews) {
+  let n = 0;
+  (Array.isArray(crews) ? crews : []).forEach(crew => (crew.supernovas || []).forEach(sn => {
+    const lore = SUPERNOVA_LORE_CLASSES[sn.name];
+    if (!lore || sn.crewClass) return;
+    sn.crewClass = lore.crewClass;
+    sn.affinityId = lore.affinityId;
+    n++;
+  }));
+  return n;
 }
 
 
@@ -894,6 +1036,29 @@ function ensureTripV2State() {
   }
 }
 
+/**
+ * Habilidades do capitão na ficha: o poder escolhido na criação (afinidade e fruta, com estágio)
+ * e a luta corpo a corpo. Nada de passado fixo: o resto vem da história.
+ * @returns {object[]}
+ */
+function captainSheetSkills() {
+  const pe = (typeof window !== 'undefined') ? window.UVP_POWER_ENGINE : null;
+  const sheet = pe && typeof pe.getPowerSheet === 'function' ? pe.getPowerSheet() : null;
+  const skills = (sheet ? sheet.systems : []).map(sy => ({
+    name: sy.label,
+    kind: sy.id === 'akuma_no_mi' ? 'Akuma no Mi' : 'Afinidade',
+    status: 'Estágio ' + sy.stage + ' · ' + sy.stageLabel,
+    origin: sy.universe ? 'Tradição do mundo: ' + sy.universe : 'Fruta comida pelo capitão',
+    domain: sy.techniques.filter(t => t.unlocked).map(t => t.name).join(', ') || 'Nenhuma técnica liberada ainda',
+    cost: 'Gasta ' + sy.resource + ' (' + sy.energy + '/' + sy.maxEnergy + ')',
+    limit: sy.weakness || 'Limite revelado em cena.',
+    toEvolve: sy.nextStageXp ? 'Maestria ' + sy.xp + '/' + sy.nextStageXp + ' para o próximo estágio.' : 'Estágio máximo.',
+    now: 'Ativo'
+  }));
+  skills.push({ name: 'Combate Corpo a Corpo', kind: 'Técnica', status: 'Em formação', origin: 'Treino e briga de convés.', domain: 'Base física, separada dos poderes.', cost: 'Fôlego e desgaste físico.', limit: 'Cansaço e lesões reduzem a força.', toEvolve: 'Refinar a luta em cena.', now: 'Ativo' });
+  return skills;
+}
+
 function getAllSheetMembers() {
   const capName = (state.meta && state.meta.captainName) ? state.meta.captainName : 'Capitão';
   const cap = {
@@ -910,24 +1075,14 @@ function getAllSheetMembers() {
     limit: 'Sem profecia nem linhagem especial: cresce pelo que faz.',
     disagree: 'Escuta a tripulação e respeita limites individuais.',
     isCaptain: true,
-    skills: [
-      {
-        name: 'Combate Corpo a Corpo',
-        kind: 'Técnica',
-        status: 'Em formação',
-        origin: 'Infância lutando nas ruas e criado por bandidos.',
-        domain: 'Base física sólida — separada da Akuma no Mi.',
-        cost: 'Fôlego e desgaste físico.',
-        limit: 'Sem Haki confirmado no East Blue.',
-        toEvolve: 'Refinar técnica de luta e leitura de combate.',
-        now: 'Ativo desde o início da campanha.'
-      }
-    ]
+    skills: captainSheetSkills()
   };
+  const crewEngine = (typeof window !== 'undefined') ? window.UVP_CREW_ENGINE : null;
   const recruited = (state.crew || []).map(c => ({
     name: c.name,
     epithet: c.epithet || '',
-    role: c.role || 'Tripulante',
+    role: (crewEngine ? crewEngine.crewClassText(c) : '') || c.role || 'Tripulante',
+    classId: crewEngine ? crewEngine.memberClass(c).classId : null,
     age: c.age || 19,
     bounty: c.bounty || 0,
     moral: c.moral || '+2 · Firme',
@@ -1768,7 +1923,7 @@ const PRO_PACK_50 = [
   { id: 27, group: 'Tripulação & Navio', name: 'Detector de risco de motim/deserção', fn: 'pro50MutinyRiskLevel', desc: 'Emite alerta preventivo se a coesão cair abaixo de limites críticos.' },
   { id: 28, group: 'Tripulação & Navio', name: 'Escalonador de vigília a bordo', fn: 'pro50BuildWatchRoster', desc: 'Distribui turnos de guarda entre tripulantes presentes a bordo.' },
   { id: 29, group: 'Tripulação & Navio', name: 'Calculadora diária de suprimentos', fn: 'pro50CalcDailySupplyBurn', desc: 'Soma consumo diário real de tripulantes + prisioneiros capturados em cena.' },
-  { id: 30, group: 'Tripulação & Navio', name: 'Checklist preventivo do navio', fn: 'pro50LavenderMaintenanceCheck', desc: 'Sinaliza sistemas do navio abaixo de 75% de integridade operacional.' },
+  { id: 30, group: 'Tripulação & Navio', name: 'Checklist preventivo do navio', fn: 'pro50ShipMaintenanceCheck', desc: 'Sinaliza sistemas do navio abaixo de 75% de integridade operacional.' },
 
   // 7. Interface, Acessibilidade & UX (31-35)
   { id: 31, group: 'Interface & Acessibilidade', name: 'Atalhos rápidos de teclado', fn: 'pro50InitKeyboardNav', desc: 'Permite navegar por abas (Alt+1..9) e fechar overlays com Escape.' },
@@ -1980,7 +2135,9 @@ function pro50CalcCrewCohesion() {
   const crew = state.crew || [];
   if (!crew.length) return 100;
   const avg = crew.reduce((s, c) => s + Number(c.morale ?? 80), 0) / crew.length;
-  return Math.max(0, Math.min(100, Math.round(avg)));
+  // Músico e cozinheiro a bordo seguram o moral (CREW_CLASSES.*.moraleBonus).
+  const bonus = (typeof window !== 'undefined' && window.UVP_CREW_ENGINE) ? window.UVP_CREW_ENGINE.getCrewModifiers().moraleBonus : 0;
+  return Math.max(0, Math.min(100, Math.round(avg + bonus)));
 }
 function pro50MutinyRiskLevel() {
   const coh = pro50CalcCrewCohesion();
@@ -1998,7 +2155,7 @@ function pro50CalcDailySupplyBurn() {
   const prisN = (state.prisonersList || []).length;
   return { crew: crewN, prisoners: prisN, dailyUnits: crewN + prisN };
 }
-function pro50LavenderMaintenanceCheck() {
+function pro50ShipMaintenanceCheck() {
   const sys = state.shipSystems || {};
   return Object.entries(sys).filter(([, v]) => Number(v.pct ?? v.integrity ?? 100) < 75).map(([k]) => k);
 }
@@ -3174,7 +3331,7 @@ const APP_CONFIG = Object.freeze({
   maxBackups: 10,
   saveSlots: [1, 2, 3],
   eastBlueMaxRarity: 'Incomum',
-  lavenderMaxCapacity: 12
+  shipMaxCapacity: 12
 });
 
 // Bloco 1: EventBus, SemVer, Formatadores & DeepFreeze
@@ -3204,7 +3361,7 @@ const PRO_PACK_50_REGISTRY = {
   pro50CalcCombatImpact, pro50LogPermanentScar, pro50FruitMasteryStage, pro50JutsuMasteryCost, pro50RecordDefeatLesson,
   pro50SeaInflationIndex, pro50CalcPortTax, pro50RecordPriceSnapshot, pro50CalcTradeSpread, pro50SimulateDebtCompound,
   pro50GetFactionTension, pro50DistortRumor, pro50ListActiveTruces, pro50BountyResponseTier, pro50LogOffscreenClash,
-  pro50CalcCrewCohesion, pro50MutinyRiskLevel, pro50BuildWatchRoster, pro50CalcDailySupplyBurn, pro50LavenderMaintenanceCheck,
+  pro50CalcCrewCohesion, pro50MutinyRiskLevel, pro50BuildWatchRoster, pro50CalcDailySupplyBurn, pro50ShipMaintenanceCheck,
   pro50InitKeyboardNav, pro50ToggleHighContrast, pro50SaveTabFilter, pro50ExplorationProgress, pro50GetBreadcrumb,
   pro50SortAudioPriority, pro50SetVoiceRate, pro50CheckVoiceRepeat, pro50ToggleSpeechPause, pro50LogSpokenLine,
   pro50NormalizeText, pro50CachedSearch, pro50MeasureRenderMs, pro50GetSaveSizeKB, pro50WorldDensityStats,
@@ -3334,12 +3491,9 @@ function estimatePortFee(sizeClass, bounty) {
 }
 
 // Bloco 5: Tripulação, NPCs & Navio (Capacidade, Enfermaria, Munição, Saúde do Bando)
-function checkLavenderCapacity() {
+function checkShipCrewCapacity() {
   const used = (state.crew || []).length + (state.prisonersList || []).length;
-  return { used, max: APP_CONFIG.lavenderMaxCapacity, overloaded: used > APP_CONFIG.lavenderMaxCapacity };
-}
-function estimateRecoveryDays(severity) {
-  return { leve: 1, moderado: 3, grave: 7, critico: 14 }[severity] || 3;
+  return { used, max: APP_CONFIG.shipMaxCapacity, overloaded: used > APP_CONFIG.shipMaxCapacity };
 }
 function getAmmoInventorySummary() {
   const inv = state.shipInventory || [];
@@ -3347,7 +3501,7 @@ function getAmmoInventorySummary() {
   return { cannonballs: count('bal'), powder: count('pólv') + count('polv'), medkits: count('reméd') + count('kit') };
 }
 function getCrewHealthSummary() {
-  const cap = checkLavenderCapacity();
+  const cap = checkShipCrewCapacity();
   const supply = typeof pro50CalcDailySupplyBurn === 'function' ? pro50CalcDailySupplyBurn() : { dailyUnits: cap.used };
   const daysFood = supply.dailyUnits > 0 ? Math.floor(Number(state.meta.supplies || 0) / supply.dailyUnits) : 999;
   return {

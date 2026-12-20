@@ -2720,15 +2720,15 @@
     'Lâmina de Cinza', 'da Âncora Curta', 'Fio de Prata', 'do Farol Quebrado', 'da Corrente Sul'
   ]);
   const PROC_CREW_ROLES = Object.freeze([
-    { role: 'Carpinteiro Naval', combatant: false, voice: 'Henrique Valente', timbre: 'Grave firme de oficina' },
-    { role: 'Cozinheiro de Bordo', combatant: false, voice: 'Breno Costa', timbre: 'Caloroso e ritmado' },
-    { role: 'Médico / Boticário', combatant: false, voice: 'Camila Duarte', timbre: 'Calmo e preciso' },
-    { role: 'Timoneiro', combatant: false, voice: 'Rafael Tavares', timbre: 'Rápido de convés' },
-    { role: 'Vigia / Batedor', combatant: false, voice: 'Diego Nogueira', timbre: 'Baixo e atento' },
-    { role: 'Músico / Cronista', combatant: false, voice: 'Lívia Prado', timbre: 'Melódico e expressivo' },
-    { role: 'Alquimista de Convés', combatant: false, voice: 'Beatriz Lins', timbre: 'Curioso e analítico' },
-    { role: 'Especialista de Combate', combatant: true, voice: 'César Alencar', timbre: 'Seco e incisivo' },
-    { role: 'Artífice de Pólvora', combatant: true, voice: 'Marcos Brandão', timbre: 'Rouco e direto' }
+    { role: 'Carpinteiro Naval', crewClass: 'Carpinteiro Naval/Mestre de Casco', combatant: false, voice: 'Henrique Valente', timbre: 'Grave firme de oficina' },
+    { role: 'Cozinheiro de Bordo', crewClass: 'Cozinheiro/Herbalista', combatant: false, voice: 'Breno Costa', timbre: 'Caloroso e ritmado' },
+    { role: 'Médico / Boticário', crewClass: 'Médico/Boticário', combatant: false, voice: 'Camila Duarte', timbre: 'Calmo e preciso' },
+    { role: 'Timoneiro', crewClass: 'Timoneiro/Piloto de Tempestade', combatant: false, voice: 'Rafael Tavares', timbre: 'Rápido de convés' },
+    { role: 'Vigia / Batedor', crewClass: 'Vigia/Batedor', combatant: false, voice: 'Diego Nogueira', timbre: 'Baixo e atento' },
+    { role: 'Músico / Cronista', crewClass: 'Músico/Cronista', combatant: false, voice: 'Lívia Prado', timbre: 'Melódico e expressivo' },
+    { role: 'Alquimista de Convés', crewClass: 'Inventor/Alquimista', combatant: false, voice: 'Beatriz Lins', timbre: 'Curioso e analítico' },
+    { role: 'Especialista de Combate', crewClass: 'Combatente/Lutador', combatant: true, voice: 'César Alencar', timbre: 'Seco e incisivo' },
+    { role: 'Artífice de Pólvora', crewClass: 'Atirador/Sabotador', combatant: true, voice: 'Marcos Brandão', timbre: 'Rouco e direto' }
   ]);
   const PROC_LOCAL_ROLES = Object.freeze([
     'Estivador veterano', 'Ferreira de cais', 'Cartógrafo errante', 'Mercadora de especiarias',
@@ -2874,14 +2874,26 @@
     return { ok: Boolean(r && r.ok !== false), result: r };
   }
 
+  /**
+   * Classe/Subclasse de um candidato procedural (de PROC_CREW_ROLES) e, às vezes, uma afinidade
+   * que combine com a classe (CREW_CLASSES). O sorteio usa o PRNG do contexto: mesmo lugar, mesmo resultado.
+   */
+  function procCrewClassOf(crewClassText, rng) {
+    const parts = String(crewClassText || 'Especialista').split('/');
+    const classes = (typeof CREW_CLASSES !== 'undefined') ? CREW_CLASSES : [];
+    const cls = classes.find(c => c.label === parts[0]) || classes.find(c => c.id === 'especialista') || { id: 'especialista', affinities: [] };
+    const withAffinity = cls.affinities.length && rng() < 0.6;
+    return { classId: cls.id, subclass: parts[1] || '', affinityId: withAffinity ? pickPrng(rng, cls.affinities) : null };
+  }
+
   function generateCrewCandidate(opts) {
     const o = opts || {};
     const ctx = getProceduralContextSnapshot(Object.assign({}, o, { kind: 'crew' }));
     const pw = ensureProceduralState();
     const rng = makePrng(ctx.contextSeed);
 
-    if (ctx.crewCount >= 12) {
-      return { ok: false, reason: 'Tripulação já atingiu o limite máximo de 12 membros.' };
+    if (ctx.crewCount >= 11) {
+      return { ok: false, reason: 'O bando já tem 12 pessoas contando o capitão.' };
     }
 
     const executeGen = (tx) => {
@@ -2899,6 +2911,7 @@
           const minaCanon = (state.captainCanon && Array.isArray(state.captainCanon.optionalCanonAllies) && state.captainCanon.optionalCanonAllies[0]) || {
             id: 'canon-mina-forja-fina', name: 'Mina Forja-Fina', age: 19, role: 'Inventora', combatant: false, ref: 'Criadora canônica do protótipo da Manopla Arcana (ITEM-001, 1/1).'
           };
+          const minaLore = (typeof knownAllyLoreClass === 'function') ? knownAllyLoreClass(minaCanon.name) : null;
           const bg = window.UVP_BACKGROUND_ENGINE
             ? window.UVP_BACKGROUND_ENGINE.enrichEntity('crew', { id: minaCanon.id, name: minaCanon.name, role: minaCanon.role, culture: 'Alquimia/Espada (Outras)', summary: minaCanon.ref }, { forGm: false })
             : null;
@@ -2911,6 +2924,9 @@
             combatant: false,
             orderLocked: false,
             fixedOrder: false,
+            classId: minaLore ? minaLore.classId : 'inventor',
+            subclass: minaLore ? minaLore.subclass : '',
+            affinityId: minaLore ? minaLore.affinityId : null,
             voiceActor: 'Beatriz Lins',
             timbre: 'Vivo e técnico de oficina',
             cost: 0,
@@ -2934,6 +2950,7 @@
           const first = pickPrng(rng, PROC_FIRST_NAMES);
           const ep = pickPrng(rng, PROC_EPITHETS);
           const fullName = first + ' ' + ep;
+          const procClass = procCrewClassOf(pickedRole.crewClass, rng);
           const age = 18 + Math.floor(rng() * 14);
           pw.seq += 1;
           const pid = 'PROC-CREW-' + ctx.islandCode + '-' + pw.seq;
@@ -2958,6 +2975,9 @@
             orderLocked: false,
             fixedOrder: false,
             hasFruit: false,
+            classId: procClass.classId,
+            subclass: procClass.subclass,
+            affinityId: procClass.affinityId,
             voiceActor: pickedRole.voice,
             timbre: pickedRole.timbre,
             cost: rawCost,

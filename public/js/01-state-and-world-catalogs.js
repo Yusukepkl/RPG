@@ -1280,10 +1280,14 @@ function getInjuryPenalty(target, stat) {
 function tickInjuriesByDays(days) {
   ensureLongCampaignSystems();
   const n = Math.max(1, Math.floor(Number(days) || 1));
+  // Médico a bordo acelera a cura das lesões temporárias (CREW_CLASSES.medico.injuryHealBonusPerDay).
+  const medic = (typeof window !== 'undefined' && window.UVP_CREW_ENGINE && typeof window.UVP_CREW_ENGINE.getCrewModifiers === 'function')
+    ? window.UVP_CREW_ENGINE.getCrewModifiers().injuryHealBonusPerDay : 0;
+  const step = n * (1 + Math.max(0, medic));
   const healed = [];
   state.injuries = state.injuries.map(normalizeInjuryEntry).filter(inj => {
     if (inj.permanent) return true;
-    inj.daysRemaining = Math.max(0, inj.daysRemaining - n);
+    inj.daysRemaining = Math.max(0, inj.daysRemaining - step);
     if (inj.daysRemaining === 0) { healed.push(inj); return false; }
     return true;
   });

@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
   NARRATIVE_MODEL,
+  buildNarrationPrompt,
   generateAiNarration,
   isGeminiConfigured,
   resetNarrateRateLimits,
@@ -63,6 +64,22 @@ test('validateNarrateRequest keeps the captain power summary as short prose only
   }
   const empty = validateNarrateRequest({ captainName: 'Kairo', location: 'Enseada' });
   assert.ok(empty.ok && Array.isArray(empty.data.powers) && empty.data.powers.length === 0);
+});
+
+test('validateNarrateRequest keeps the crew list as short prose (max 11 members)', () => {
+  const crew = Array.from({ length: 14 }, (_, i) => 'Tripulante ' + i + ' (Navegador/Meteorologista)');
+  crew[1] = '<i>Mina</i> (Inventor/Alquimista)';
+  const res = validateNarrateRequest({ captainName: 'Kairo', location: 'Enseada', crew });
+  assert.equal(res.ok, true);
+  if (res.ok) {
+    assert.equal(res.data.crew.length, 11);
+    assert.equal(res.data.crew[0], 'Tripulante 0 (Navegador/Meteorologista)');
+    assert.ok(res.data.crew.every((c) => c.length <= 80 && !c.includes('<')));
+    const prompt = buildNarrationPrompt(res.data);
+    assert.ok(prompt.userPrompt.includes('"tripulacao"'));
+  }
+  const empty = validateNarrateRequest({ captainName: 'Kairo', location: 'Enseada' });
+  assert.ok(empty.ok && Array.isArray(empty.data.crew) && empty.data.crew.length === 0);
 });
 
 test('isGeminiConfigured treats empty and placeholder keys as unconfigured', () => {

@@ -1122,66 +1122,14 @@ function renderTripulacao() {
   `;
   el.querySelectorAll('.rc-accept-btn').forEach(btn => {
     btn.addEventListener('click', () => {
-      const rcId = btn.dataset.rc;
-      const cand = (state.recruitCandidates || []).find(x => String(x.id) === String(rcId));
-      if (!cand) return;
-      const rawCost = typeof cand.cost === 'number'
-        ? cand.cost
-        : Number(String(cand.cost || '0').replace(/[^\d]/g, '')) || 0;
-      if (typeof window !== 'undefined' && window.UVP_RULES_AUTHORITY && typeof window.UVP_RULES_AUTHORITY.validateAction === 'function') {
-        const gate = window.UVP_RULES_AUTHORITY.validateAction('Recrutar ' + cand.name, {
-          actionType: 'RECRUIT',
-          actorId: cand.id,
-          candidate: cand,
-          berriesDelta: rawCost > 0 ? -rawCost : 0,
-          strictCost: rawCost > 0
-        });
-        if (gate && gate.allowed === false) return showToast(gate.reason || 'Recrutamento bloqueado pelas regras.', 'err');
-      }
-      const execRecruit = (tx) => {
-        if (state.crew.length >= 12) return { ok: false, msg: 'Teto da tripulação (12) atingido.' };
-        const idx = state.recruitCandidates.findIndex(x => String(x.id) === String(rcId));
-        if (idx === -1) return { ok: false, msg: 'Candidato não encontrado.' };
-        if (rawCost > 0 && (state.meta.berries || 0) < rawCost) return { ok: false, msg: 'Berries insuficientes (' + rawCost + ' B$).' };
-        const rc = state.recruitCandidates.splice(idx, 1)[0];
-        if (rawCost > 0) state.meta.berries -= rawCost;
-        const memberAge = Number(rc.age || 20);
-        state.crew.push({
-          id: rc.id,
-          name: rc.name,
-          role: rc.role,
-          age: memberAge,
-          lockedAge: memberAge,
-          combatant: Boolean(rc.combatant),
-          voiceActor: rc.voiceActor,
-          timbre: rc.timbre,
-          culture: rc.culture || '',
-          popInspiration: rc.popInspiration || '',
-          stamina: 100
-        });
-        if (typeof enforceLockedAges === 'function') enforceLockedAges();
-        if (!Array.isArray(state.playerCrewHistory)) state.playerCrewHistory = [];
-        state.playerCrewHistory.unshift({ day: state.worldDay, who: rc.name, event: 'Entrada', detail: `Recrutado após evento vivo como ${rc.role}.` });
-        addLedger('TRIPULAÇÃO', `Candidato de evento recrutado: ${rc.name} (${rc.role}${rawCost > 0 ? ' · -' + rawCost + ' B$' : ''}).`);
-        if (typeof window !== 'undefined' && window.UVP_CAUSALITY_ENGINE && typeof window.UVP_CAUSALITY_ENGINE.recordCause === 'function') {
-          window.UVP_CAUSALITY_ENGINE.recordCause({ type: 'CREW_RECRUITED', label: `Recrutamento de ${rc.name} (${rc.role})`, worldDay: state.worldDay || 1, entities: [String(rc.id)], engines: ['UVP_SYSTEMIC_ENGINES', 'UVP_WORLD_SYNC'] });
-        }
-        if (tx) tx.queueEvent('CREW_RECRUITED', { id: rc.id, name: rc.name, role: rc.role, cost: rawCost }, { sourceEngine: 'UVP_SYSTEMIC_ENGINES' });
-        else saveState();
-        return { ok: true, name: rc.name };
-      };
-      let res;
-      if (typeof window !== 'undefined' && window.UVP_TRANSACTION_ENGINE && typeof window.UVP_TRANSACTION_ENGINE.run === 'function') {
-        const txRes = window.UVP_TRANSACTION_ENGINE.run({ name: 'Recrutamento (' + cand.name + ')', idempotencyKey: 'recruit-' + rcId, engines: ['UVP_SYSTEMIC_ENGINES', 'UVP_WORLD_SYNC'], resources: ['crew:roster', 'actor:' + rcId], throwOnResultFalse: true, execute: execRecruit });
-        if (txRes.duplicate) return;
-        res = txRes.ok ? (txRes.result || { ok: true, name: cand.name }) : { ok: false, msg: txRes.error || 'Recrutamento revertido.' };
-      } else {
-        res = execRecruit(null);
-      }
-      if (!res.ok) return showToast(res.msg || 'Não foi possível recrutar.', 'err');
+      // Um só caminho de recrutamento: o motor da tripulação (regras, teto de 12, transação, classe).
+      const ce = (typeof window !== 'undefined') ? window.UVP_CREW_ENGINE : null;
+      if (!ce) return showToast('Motor da tripulação indisponível.', 'err');
+      const res = ce.recruitCandidate(btn.dataset.rc, { source: 'Tripulação' });
+      if (!res || !res.ok) return showToast((res && res.msg) || 'Não foi possível recrutar.', 'err');
       if (typeof updateHeader === 'function') updateHeader();
       (typeof renderTripulacaoV2 === 'function' ? renderTripulacaoV2() : renderTripulacao());
-      showToast(`${res.name} entrou na tripulação!`, 'ok');
+      showToast(`${res.member.name} entrou no bando como ${res.crewClass}.`, 'ok');
     });
   });
     // manual btn-add-crew removed
@@ -3653,6 +3601,63 @@ function renderCrewFullSheetHtml(member) {
   `;
 }
 
+/** Texto curto de um efeito de classe para a tela (dados de CREW_CLASSES). */
+function describeCrewEffect(key, val) {
+  const pct = (m) => Math.round((1 - m) * 100);
+  const map = {
+    voyageDaysMult: v => `viagens ${pct(v)}% mais curtas`,
+    weatherRiskMult: v => `${pct(v)}% menos risco de tempo ruim`,
+    ambushRiskMult: v => `${pct(v)}% menos risco de emboscada`,
+    foodMult: v => `${pct(v)}% menos comida gasta`,
+    incidentWearMult: v => `${pct(v)}% menos dano de incidentes ao navio`,
+    repairCostMult: v => `reparo ${pct(v)}% mais barato`,
+    weaponWearMult: v => `armas se gastam ${pct(v)}% menos`,
+    fatiguePerDay: v => `${Math.abs(v)} de fadiga a menos por dia de mar`,
+    repairGain: v => `+${v}% em cada reparo`,
+    injuryHealBonusPerDay: v => `cada dia conta como ${1 + v} na cura de lesões`,
+    crewSupportPct: v => `+${v}% de dano do capitão no combate`,
+    moraleBonus: v => `+${v} de coesão do bando`,
+    clueBonus: v => `+${v} pista ao investigar mistérios`
+  };
+  return map[key] ? map[key](val) : '';
+}
+
+/** Painel "Funções a bordo": classes ativas, efeitos reais nos motores, funções vagas e pessoas já conhecidas. */
+function renderCrewClassesPanelHtml() {
+  const ce = (typeof window !== 'undefined') ? window.UVP_CREW_ENGINE : null;
+  if (!ce) return '';
+  const mods = ce.getCrewModifiers();
+  const classes = ce.listClasses().filter(c => !c.captainOnly);
+  const active = new Set(mods.activeClasses.map(a => a.id));
+  const met = state.recruitCandidates || [];
+  // Quem cobre a classe: titular (com a subclasse) ou alguém que a tem como subclasse (vale metade).
+  const holders = (cid) => (state.crew || []).map(m => {
+    const mc = ce.memberClass(m);
+    if (!mc) return '';
+    if (mc.classId === cid) return m.name + (mc.subclass ? ' (' + mc.subclass + ')' : '');
+    const sub = mc.subclass ? ce.findClass(mc.subclass) : null;
+    return (sub && sub.id === cid) ? m.name + ' (como subclasse, metade do efeito)' : '';
+  }).filter(Boolean);
+  return `
+    <div class="p-3 rounded-xl bg-slate-950/70 border border-sky-500/30 space-y-2 text-[11px]">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <strong class="text-sky-200 text-xs">Funções a bordo (Classe/Subclasse)</strong>
+        <span class="text-slate-400">Apoio no combate: <strong class="text-amber-200">+${mods.crewSupportPct}%</strong></span>
+      </div>
+      <div id="trip-class-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-1.5">
+        ${classes.map(c => `
+          <div class="p-2 rounded-lg border ${active.has(c.id) ? 'bg-emerald-500/10 border-emerald-400/40' : 'bg-slate-900/70 border-slate-800'}">
+            <div class="flex items-center justify-between gap-1"><strong class="${active.has(c.id) ? 'text-emerald-200' : 'text-slate-300'}">${esc(c.label)}</strong><span class="text-[9px] ${active.has(c.id) ? 'text-emerald-300' : 'text-slate-500'}">${active.has(c.id) ? 'a bordo' : 'vaga'}</span></div>
+            <div class="text-[10px] text-slate-400">${esc(c.duty)}</div>
+            ${holders(c.id).length ? `<div class="text-[10px] text-emerald-200">${esc(holders(c.id).join(', '))}</div>` : ''}
+            <div class="text-[10px] text-sky-300">${Object.entries(c.effects).map(([k, v]) => esc(describeCrewEffect(k, v))).filter(Boolean).join(' · ')}</div>
+          </div>`).join('')}
+      </div>
+      ${met.length ? `<div class="pt-1 border-t border-slate-800 space-y-1"><div class="text-[10px] uppercase font-bold text-amber-300">Gente que o capitão conheceu (${met.length})</div>
+        ${met.slice(0, 6).map(c => `<div class="text-slate-300">• <strong>${esc(c.name)}</strong> · ${esc(ce.crewClassText(c))} · ${esc(c.islandName || 'no caminho')} <span class="text-slate-500">— o convite acontece numa cena, onde a pessoa está.</span></div>`).join('')}</div>` : ''}
+    </div>`;
+}
+
 function renderTripulacaoV2() {
   ensureTripV2State();
   const el = document.getElementById('tab-tripulacao');
@@ -3670,6 +3675,7 @@ function renderTripulacaoV2() {
     bodyHtml = `
       <input id="trip-search-q" type="text" value="${esc(tripSearchQ)}" placeholder="Buscar por nome, função, estado..." class="w-full px-3 py-1.5 rounded-lg bg-slate-950 border border-slate-700 text-xs text-slate-100">
       <div class="p-2 rounded-lg bg-slate-950/80 border border-amber-500/30 text-[11px] text-amber-200"><strong>Somente Leitura:</strong> novos tripulantes entram pela narração, na ordem e na função que a história trouxer. Teto: 12 incluindo o capitão.</div>
+      ${renderCrewClassesPanelHtml()}
       ${picked ? renderCrewFullSheetHtml(picked) : ''}
       <div id="trip-fichas-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
         ${shown.map(m => `

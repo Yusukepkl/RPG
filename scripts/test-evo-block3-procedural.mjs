@@ -115,7 +115,7 @@ async function test(name, fn) {
   }
 }
 
-await test('B3-01: Recrutamento livre (sem ordem fixa, sem teto de combatentes): só o máximo de 12 e duplicatas bloqueiam; idades travadas', () => {
+await test('B3-01: Recrutamento livre (sem ordem fixa, sem teto de combatentes): só o máximo de 12 (com o capitão) e duplicatas bloqueiam; idades travadas', () => {
   const ctx = createBootedVm();
   const res = vm.runInContext(`(() => {
     const ra = window.UVP_RULES_AUTHORITY;
@@ -124,15 +124,16 @@ await test('B3-01: Recrutamento livre (sem ordem fixa, sem teto de combatentes):
     // Qualquer pessoa pode ser a primeira, inclusive um combatente qualquer
     const firstAny = ra.validateRecruitOrder({ name: 'Breno Carpinteiro', role: 'Carpinteiro Naval', combatant: true });
     const names = [];
+    let dup = null;
     for (let i = 0; i < 11; i++) {
+      if (i === 5) dup = ra.validateRecruitOrder({ name: 'Lutador 0', combatant: true });
       const name = 'Lutador ' + i;
       const r = ra.validateRecruitOrder({ name, role: 'Especialista de Combate', combatant: true });
       if (!r.ok) return { failedAt: i, code: r.code };
       state.crew.push({ id: 'c' + i, name, role: 'Especialista de Combate', age: 20 + i, combatant: true });
       names.push(name);
     }
-    const dup = (() => { state.crew.pop(); const r = ra.validateRecruitOrder({ name: 'Lutador 0', combatant: true }); state.crew.push({ id: 'c10', name: 'Lutador 10', age: 30, combatant: true }); return r; })();
-    state.crew.push({ id: 'c11', name: 'Lutador 11', age: 31, combatant: true });
+    // 11 tripulantes + capitão = 12: ninguém mais entra
     const over = ra.validateRecruitOrder({ name: 'Excedente', combatant: false });
     // Trava de idade continua valendo para tripulantes
     enforceLockedAges();
@@ -151,7 +152,7 @@ await test('B3-01: Recrutamento livre (sem ordem fixa, sem teto de combatentes):
   assert.equal(res.failedAt, undefined, 'Nenhum recrutamento livre deve ser bloqueado: ' + res.code);
   assert.equal(res.noOrderKey, true, 'captainCanon não guarda mais ordem fixa nem teto de combatentes');
   assert.equal(res.firstAnyOk, true, 'Primeiro recruta pode ser qualquer pessoa');
-  assert.equal(res.combatants, 12, 'Sem teto de 4 combatentes');
+  assert.equal(res.combatants, 11, 'Sem teto de 4 combatentes: 11 tripulantes combatentes + capitão');
   assert.equal(res.dupCode, 'LOCK-CREW-DUPLICATE');
   assert.equal(res.overOk, false);
   assert.equal(res.overCode, 'LOCK-CREW-12');
