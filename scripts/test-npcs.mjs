@@ -353,6 +353,7 @@ t('NPC-12: save antigo — fig-*, localNpcs, relação em texto e classe Atirado
   assert.equal(r.sasukeStatus, 'rumor');
   assert.equal(r.noFig, true);
   assert.deepEqual([r.ally.relationScore, r.ally.relation], [4, 'aliado']);
+  assert.doesNotMatch(r.ally.name, /Aliado #/, 'contato antigo ganha nome de gente');
   assert.deepEqual([r.rival.relationScore, r.rival.relation], [-2, 'rival']);
   assert.equal(r.moved, true);
   assert.equal(r.noLocal, true);

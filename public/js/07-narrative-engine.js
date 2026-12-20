@@ -215,76 +215,177 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       .trim();
   }
 
+  /**
+   * Fala do capitão quando ainda não há ação escolhida (abertura). Curta, no tom do momento,
+   * sem decidir nada pelo jogador (guia do narrador, seção 6.3). A IA, quando ligada, troca esta
+   * fala pela ação escolhida dita em voz alta (captainLine).
+   */
   const CAP_VOICES = {
-    combat: [
-      "Mantenham a guarda alta e o sangue fervendo! Se eles acham que a gente vai recuar de um combate limpo, estão prestes a aprender da pior maneira!",
-      "Ninguém dá as costas agora! O mar só respeita quem encara o perigo nos olhos. Vamos mostrar do que nossos punhos são capazes!",
-      "Sentiram a pressão do ar? É exatamente aí que o combate começa. Firmeza nos pés e olho no líder deles!"
-    ],
-    investigate: [
-      "Tem cheiro de armadilha no ar, mas também tem rastro de ouro e aço bom. Quem caminha no porto sem olhar as sombras morre antes do meio-dia. Vamos cavar mais fundo.",
-      "O mar não mente pra quem sabe ouvir os pescadores velhos. Guardem as mãos nos cintos, finjam distração e filtrem tudo o que falarem no balcão.",
-      "Cada tábua desse cais guarda um segredo. Vamos juntar essas pistas com calma antes que a guarnição perceba o que estamos procurando."
-    ],
-    nautical: [
-      "Um capitão que não cuida do leme e das amarras naufraga na primeira ressaca. Olho vivo no casco e no cordame, pessoal!",
-      "O vento tá virando a noroeste. Quero cada barril trancado e a comida racionada com cuidado. A gente ainda tem um mar inteiro pra cruzar!",
-      "Respira esse ar salgado. É o mar chamando a gente. Quem tiver cansaço nas pernas que sacuda a poeira, porque a próxima maré não espera ninguém!"
-    ],
-    diplomatic: [
-      "Nem tudo se resolve no soco. Quem sabe negociar compra a rota inteira sem gastar pólvora. Deixem que eu falo primeiro.",
-      "Mantenham a postura ereta. Eles precisam entender que a gente cumpre palavra de marinheiro, mas não aceita trapaça de ninguém.",
-      "Uma boa aliança nas docas vale mais do que dez canhões enferrujados. Vamos ouvir a proposta deles com atenção redobrada."
-    ],
-    bold: [
-      "É disso que eu tô falando! Se fosse pra navegar em água morna eu tinha ficado na praia. Solta as amarras que o horizonte é nosso!",
-      "Disseram que era impossível? Ótimo, então vai ter graça! A gente vai escrever o próprio nome na história desses mares!",
-      "Quem tiver medo de tempestade que procure um abrigo de pescador. Aqui a gente vai até o fim do mundo se for preciso!"
-    ]
+    combat: ["Ninguém corre. Olho no da frente.", "Pés firmes. Quem escorregar, levanta sozinho.", "Eles vieram. Então vamos."],
+    investigate: ["Ouvido aberto e boca fechada.", "Alguém aqui sabe mais do que diz.", "Devagar. O cais fala sozinho se a gente deixar."],
+    nautical: ["Amarra tudo antes da próxima maré.", "Olho no casco e no céu.", "Vento bom não espera ninguém."],
+    diplomatic: ["Eu falo primeiro. Vocês olham as mãos deles.", "Palavra dada vale aqui. Vamos ver a deles.", "Escuta antes de responder."],
+    bold: ["Solta as amarras.", "Bora ver o que tem do outro lado.", "Se fosse fácil, já tinha alguém lá."]
   };
 
+  /**
+   * Voz de cada função a bordo (guia do narrador, seção 6.1): assunto que puxa, jeito de abrir e
+   * tamanho. A subclasse decide primeiro (Combatente/Atirador fala como atirador), depois a classe.
+   * Cada fala traz informação, opção, custo ou atrito, e não chama "capitão" em toda linha.
+   */
   const CREW_PERSONAS = {
-    Espadachim: {
-      classes: ['combatente'], match: /espad|combat|lutad/i,
+    Combatente: {
+      classes: ['combatente'], match: /espad|combat|lutad|brutam|duel|arcano/i, emotion: 'Curto e direto',
       dialogues: [
-        "A lâmina só corta o que o olho enxerga com clareza, Capitão. Se vierem de frente, eu abro o caminho antes que alcancem o convés.",
-        "O aço da minha espada tá inquieto com essa névoa. Deixa os batedores avançarem; no primeiro movimento falso, eu respondo.",
-        "Vento de popa e terreno aberto. É tudo o que um espadachim precisa pra não deixar ninguém passar da nossa linha de guarda."
+        "Dois na escada, um no telhado. Eu fico com a escada.",
+        "Se vierem pelo cais, a saída é a rampa dos barris. Dali ninguém passa.",
+        "Já soltei a bainha. Quem bater primeiro aqui decide a briga."
       ]
     },
     Atirador: {
-      classes: [], match: /atirad|franco|arqueir/i,
+      classes: [], match: /atirad|franco|arqueir/i, emotion: 'Calmo, contando',
       dialogues: [
-        "Pólvora seca e linha de visada limpa. Já marquei três pontos de fuga caso a patrulha decida cercar o beco do mercado.",
-        "Se qualquer sentinela da torre piscar torto na nossa direção, o projétil chega antes do grito de alarme, Capitão.",
-        "O vento tá com desvio de três nós pra bombordo. Minha mira compensa a maresia, mas não fiquem na minha linha de tiro!"
+        "Vento cruzado, vindo de terra. Daqui eu acerto o lampião, não o homem.",
+        "Quatro janelas abertas na rua de cima. Duas têm gente parada demais.",
+        "Tenho tiro pra uma troca, talvez duas. Depois é no braço."
       ]
     },
     Artilheiro: {
-      classes: ['artilheiro'], match: /artilh|canh|p[oó]lvora|sabotad/i,
+      classes: ['artilheiro'], match: /artilh|canh|p[oó]lvora|sabotad/i, emotion: 'Cheiro de pólvora',
       dialogues: [
-        "Canhões de bombordo carregados e pavio seco. Se aquele casco virar a proa pra cá, a primeira salva acerta a linha d'água.",
-        "Guardei a pólvora boa no porão de baixo, longe da maresia. Uma faísca errada e quem afunda somos nós, Capitão.",
-        "Dá pra derrubar o mastro deles sem tocar na carga. Só preciso de dois minutos de rumo firme e ninguém na frente da boca do canhão."
+        "Pavio seco e canhão de bombordo carregado. Se aquele casco virar a proa pra cá, a primeira salva pega na linha d'água.",
+        "Guardei a pólvora boa no porão de baixo, longe da maresia. Uma faísca errada e quem afunda é a gente.",
+        "Dá pra derrubar o mastro deles sem tocar na carga. Só preciso de rumo firme e ninguém na frente da boca do canhão."
       ]
     },
     Navegador: {
-      classes: ['navegador'], match: /naveg/i,
+      classes: ['navegador'], match: /naveg|cart[oó]graf|meteor|astr[oô]nom/i, emotion: 'Impaciente com demora',
       dialogues: [
-        "A pressão barométrica despencou nos últimos minutos e a correnteza lateral tá puxando pro recife submerso. Ouçam a maré antes de dar essa ordem!",
-        "Esse canal não tá em nenhuma carta náutica comum da Marinha. Se seguirmos pela fenda entre as falésias, cortamos metade da distância.",
-        "As gaivotas tão voando baixo demais. Vem borrasca pesada antes do anoitecer. Precisamos de fondeadouro seguro agora!"
+        "A maré vira antes do almoço. Saindo depois, a gente sai contra a corrente e chega de noite.",
+        "Esse canal não tá em carta nenhuma da Marinha. Pela fenda das falésias corta caminho, se o fundo deixar.",
+        "Gaivota voando baixo e céu amarelado. Vem borrasca. Quero abrigo antes de escurecer."
       ]
     },
-    Apoio: {
-      classes: ['timoneiro', 'carpinteiro', 'vigia'], match: /timone|carpint|apoio|vigia|marinheir/i,
+    Inventor: {
+      classes: ['inventor'], match: /invent|engenh|armeir|alquimi/i, emotion: 'Animado',
       dialogues: [
-        "Leme alinhado e rota firme, Capitão. Enquanto o senhor mantiver os olhos no horizonte, eu garanto que esse barco não sai do curso.",
-        "Conferi as amarras e a escora mestra. O casco aguenta a ressaca se mantivermos a proa apontada pro canal largo.",
-        "O mar do leste tem dentes afiados, mas a gente tá pronto pro que der e vier. Dê a ordem e eu executo na hora."
+        "Se eu soldar essa... não, espera. Se eu amarrar a bomba no eixo, o guincho puxa sozinho.",
+        "Me dá uma tarde e aquela sucata vira polia. Duas tardes, vira duas.",
+        "Quebrou? Ótimo. Agora eu sei onde era fraco."
+      ]
+    },
+    Carpinteiro: {
+      classes: ['carpinteiro'], match: /carpint|casco|calafat|forjad/i, emotion: 'Seco',
+      dialogues: [
+        "Ela aguenta mais uma ressaca. Duas, não. A tábua de bombordo tá gemendo desde ontem.",
+        "Calafetei a popa de novo. Ela reclama, mas segura.",
+        "Se for encostar naquele cais de pedra, encosta devagar. Ela não gosta de pedra."
+      ]
+    },
+    Cozinheiro: {
+      classes: ['cozinheiro'], match: /cozinh|chef|mercador de bordo|herbal/i, emotion: 'Mandão e carinhoso',
+      dialogues: [
+        "Ninguém sobe pra vigia sem comer. Ninguém. Pega a tigela.",
+        "O caixa dá pra umas semanas de feijão. Peixe, só se alguém pescar.",
+        "Separei o caldo grosso pra quem vai remar. O resto come pão e não reclama."
+      ]
+    },
+    Medico: {
+      classes: ['medico'], match: /m[eé]dic|cirurg|botic|curand/i, emotion: 'Firme, sem drama',
+      dialogues: [
+        "Senta. Não, não tá tudo bem. Tá sangrando na minha madeira limpa.",
+        "Esse corte fecha em uns dias se você parar de abrir ele toda vez que levanta a espada.",
+        "Quem tá dizendo que dormiu bem tá mentindo. Eu ouvi vocês a noite inteira."
+      ]
+    },
+    Timoneiro: {
+      classes: ['timoneiro'], match: /timone|piloto|amarrad|abordad/i, emotion: 'Poucas palavras',
+      dialogues: [
+        "Canal estreito. Segura todo mundo que eu passo raspando.",
+        "Leme pesado hoje. Tem alga no fundo, ou tem coisa pior.",
+        "Chego pela sombra do farol. Eles só veem a gente quando for tarde."
+      ]
+    },
+    Vigia: {
+      classes: ['vigia'], match: /vigia|batedor|infiltr|sentinel|ca[cç]ador/i, emotion: 'Primeiro o que viu',
+      dialogues: [
+        "Vela sem bandeira a leste. Parada demais pra ser pesca.",
+        "O homem do chapéu cinza passou três vezes pelo mesmo beco. Não é visita.",
+        "Fumaça na ilha de trás. Pouca. Fogueira de quem não quer ser visto."
+      ]
+    },
+    Musico: {
+      classes: ['musico'], match: /m[uú]sic|bardo|cronist/i, emotion: 'Leve, de taverna',
+      dialogues: [
+        "A cidade tá cantando música de despedida. Alguém importante vai embora hoje.",
+        "Toquei na praça e ganhei duas moedas e um boato. O boato vale mais.",
+        "Bando que canta junto briga junto. Hoje à noite tem cantoria, nem que seja desafinada."
+      ]
+    },
+    Especialista: {
+      classes: ['especialista'], match: /especial|arque[oó]log|exorc|detetiv|selad|estrateg/i, emotion: 'Jargão do ofício',
+      dialogues: [
+        "Essa marca na parede não é de agora. Alguém raspou e pintou por cima, mal.",
+        "Já vi esse selo antes. Não aqui. E não terminou bem da outra vez.",
+        "Me dá tempo com isso e eu digo de onde veio. Sem tempo, eu chuto, e chute custa caro."
       ]
     }
   };
+
+  /** Uma frase de imagem por ritmo do diretor (guia, seção 4). */
+  const BEAT_IMAGES = {
+    exploracao: ['A feira do cais já tá no fim e as gaivotas brigam pelo resto.', 'Rede secando no varal e criança correndo descalça entre os barris.', 'O sino do porto bate fora de hora, e ninguém parece estranhar.'],
+    politica: ['O mestre do porto sorri com a boca e conta moeda com os olhos.', 'Na taverna, as conversas baixam meio tom quando o bando entra.', 'Dois guardas fingem não olhar. Olham.'],
+    combate: ['O chão do cais tá molhado e escorrega pior que qualquer golpe.', 'Alguém derruba um lampião, e o óleo acende a ponta de uma rede.', 'A primeira lâmina pega no corrimão e arranca lasca.'],
+    respiro: ['O ensopado tem mais sal que peixe, e ninguém reclama.', 'Alguém afina um violão no convés e ri do próprio erro.', 'A roupa estendida no cordame pinga devagar no assoalho.']
+  };
+
+  /** Uma frase de lugar por região (guia, "Tom por região"). */
+  const REGION_LINES = {
+    'East Blue': 'Cheiro de pão e peixe frito desce da rua de cima.',
+    'West Blue': 'Mercador grita preço em três sotaques no mesmo quarteirão.',
+    'North Blue': 'O frio entra pela gola e ninguém tira o casaco nem dentro da taverna.',
+    'South Blue': 'Martelo de forja ecoa do outro lado da baía o dia inteiro.',
+    'Grand Line': 'A agulha da bússola gira duas vezes e para, como se nada fosse.',
+    'Ilha dos Homens-Peixe': 'A luz chega verde, filtrada pela água lá em cima.',
+    'Ilhas do Céu': 'O ar é fino, e cada respiro custa um pouco mais.',
+    'Novo Mundo': 'Ninguém fala alto aqui.',
+    'Portal do Inferno': 'O calor não seca nada. Só pesa.',
+    'Inferno': 'O calor não seca nada. Só pesa.'
+  };
+
+  /** O mar pelo que se vê, nunca por nós, hPa ou porcentagem. */
+  const HAZARD_LINES = {
+    Baixo: '',
+    Moderado: 'O vento firme já faz a amarra ranger.',
+    Elevado: 'O vento forte deita a fumaça das chaminés de lado.',
+    Borrasca: 'O céu fecha rápido, e os pescadores puxam os botes pra areia.'
+  };
+
+  /**
+   * Um mistério na boca do cais. Título em forma de pergunta vira pergunta de alguém no balcão;
+   * os outros viram assunto. Sempre termina com pontuação certa.
+   */
+  function mysteryAside(title) {
+    const t = sanitizeNarrativeOutput(String(title || '')).trim();
+    if (!t) return '';
+    if (/\?$/.test(t)) return `No balcão, alguém pergunta de novo: ${t.charAt(0).toLowerCase() + t.slice(1)}`;
+    return `No balcão, tem quem ligue isso a ${t.replace(/[.!]+$/, '')}.`;
+  }
+
+  /** Nome do lugar pelo id (LOC-xxx) para a prosa; nunca mostra o código. */
+  function placeNameForProse(locId) {
+    const db = (typeof window !== 'undefined' && window.UVP_EXPANSAO_COLOSSAL && window.UVP_EXPANSAO_COLOSSAL.db) || null;
+    const loc = db && Array.isArray(db.locations) ? db.locations.find(l => l && l.id === locId) : null;
+    return loc && loc.name ? sanitizeNarrativeOutput(loc.name) : 'o próximo porto';
+  }
+
+  /** Região de dificuldade do lugar atual, para o tom (East Blue se não houver dado). */
+  function regionForProse(st) {
+    if (typeof regionOfPlace !== 'function') return 'East Blue';
+    const isl = st && st.currentIsland;
+    return regionOfPlace(isl && (isl.sea || isl.code) ? isl : ((st && st.meta && st.meta.sea) || 'East Blue'));
+  }
 
   function getCaptainMotto(scene) {
     const mottos = [
@@ -305,6 +406,13 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       .replace(/authorTruth/gi, '')
       .replace(/trueVersion/gi, '')
       .replace(/\bEXCL-\d+\b/gi, '')
+      // Códigos internos (NPC-004, EVT-001, MYS-005, LOC-001, GL-013) e marcas de bastidor.
+      .replace(/\s*\((?:NPC|CHAR|ANT|EVT|MYS|LOC|ORG|ITEM|TEC|SKL|SYS|CAN|PROC)-[A-Z0-9-]+\)/g, '')
+      .replace(/\b(?:NPC|CHAR|ANT|EVT|MYS|ORG|ITEM|TEC|SKL|SYS)-\d+\s*[—-]\s*/g, '')
+      .replace(/\b(?:NPC|CHAR|ANT|EVT|MYS|ORG|ITEM|TEC|SKL|SYS)-\d+\b/g, '')
+      .replace(/\s*\((?:NO LOCAL|FORA DE TELA)\)/gi, '')
+      .replace(/\s*\([A-Z]{2}-\d{3}\)/g, '')
+      .replace(/\s+(?:de|da|do|para|em|sobre)\s*([.;,])/g, '$1')
       .replace(/\b1522\b/g, '')
       .replace(/\bCM\b/g, '')
       .replace(/timeskip/gi, '')
@@ -540,21 +648,42 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     }
 
     const capLines = CAP_VOICES[tone] || CAP_VOICES.bold;
+
+    // Imagem, movimento e pressão (guia, seção 3). Sem nós, hPa, porcentagem nem "Dia N".
+    const pickOf = (arr) => arr[Math.abs(Number(sceneNumber) || 0) % arr.length];
+    const region = regionForProse(state);
+    const hazardLine = sysBrief ? (HAZARD_LINES[sysBrief.hazardLevel] || '') : '';
+    const moved = sanitizeNarrativeOutput(outcome);
+    let openingText;
+    if (voyageActive) {
+      const v = liveCtx.voyage;
+      const dest = placeNameForProse(v.toLocId);
+      const pressure = v.water < 30 ? 'Os barris de água já soam ocos quando alguém bate.'
+        : v.food < 30 ? 'A ração encolheu de novo no prato de todo mundo.'
+          : v.daysRemaining <= 1 ? `${dest} deve aparecer antes da próxima maré.`
+            : v.daysRemaining <= 3 ? `Ainda tem uns dias de mar até ${dest}.`
+              : `${dest} ainda tá longe.`;
+      const roughSea = sysBrief && (sysBrief.hazardLevel === 'Elevado' || sysBrief.hazardLevel === 'Borrasca');
+      openingText = [roughSea ? 'Mar aberto, e o tempo virando.' : `${weather} em mar aberto.`, moved, hazardLine || pressure].filter(Boolean).join(' ');
+      if (hazardLine) openingText += ' ' + pressure;
+    } else {
+      const image = pickOf(BEAT_IMAGES[directorBeat] || BEAT_IMAGES.exploracao);
+      // Mar virando manda na abertura; senão o clima da cena e a imagem do momento.
+      const rough = sysBrief && (sysBrief.hazardLevel === 'Elevado' || sysBrief.hazardLevel === 'Borrasca');
+      const sky = rough ? `Tempo virando sobre ${loc}.` : `${weather} sobre ${loc}.`;
+      openingText = [sky, image, moved, hazardLine || REGION_LINES[region] || ''].filter(Boolean).join(' ');
+    }
+
     const capSpeech = capLines[sceneNumber % capLines.length];
-
-    const openingText = voyageActive
-      ? `${weather} em mar aberto a caminho de ${liveCtx.voyage.toLocId} (${liveCtx.voyage.daysRemaining}d restantes · água ${liveCtx.voyage.water}% · rações ${liveCtx.voyage.food}%). ${sanitizeNarrativeOutput(outcome)} As correntes de ${sea.toLowerCase()} empurram o convés no Dia ${worldDay}${sysBrief ? ` com ventos a ${sysBrief.windKnots} nós (${sysBrief.weatherHpa} hPa · risco ${sysBrief.hazardLevel})` : ''}.`
-      : `${weather} sobre as águas de ${loc}. ${sanitizeNarrativeOutput(outcome)} As correntes de ${sea.toLowerCase()} impulsionam a maré do Dia ${worldDay}${sysBrief ? ` com ventos a ${sysBrief.windKnots} nós (${sysBrief.weatherHpa} hPa · risco ${sysBrief.hazardLevel})` : ''}, enquanto o cheiro denso de sal e piche lembra que o oceano não perdoa hesitações.`;
-
     const paragraphs = [
       {
         speaker: 'Narrador',
-        emotion: voyageActive ? 'Travessia em Curso' : 'Atmosférico & Vivo',
+        emotion: voyageActive ? 'Travessia' : 'Chegada',
         text: openingText
       },
       {
         speaker: cap,
-        emotion: 'Firme e determinado',
+        emotion: 'Voz do capitão',
         text: `"${capSpeech}"`
       }
     ];
@@ -571,14 +700,14 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
         const line = pData.dialogues[sceneNumber % pData.dialogues.length];
         paragraphs.push({
           speaker: `${sideCrew.name} (${sideLabel})`,
-          emotion: 'Alerta e leal',
+          emotion: pData.emotion || 'A bordo',
           text: `"${line}"`
         });
       } else {
         paragraphs.push({
           speaker: `${sideCrew.name} (${sideLabel})`,
-          emotion: 'Iniciativa própria',
-          text: `"Minha vigília tá garantida, Capitão. Só não podemos esquecer que a maré e as patrulhas lá fora não vão esperar a gente relaxar."`
+          emotion: 'A bordo',
+          text: `"Fiquei com a vigia. A maré e a patrulha lá fora não esperam a gente descansar."`
         });
       }
     }
@@ -592,11 +721,15 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
           : 'ninguém subestima desconhecidos que chegam com postura firme';
       paragraphs.push({
         speaker: 'Narrador',
-        emotion: 'Presença Viva no Local',
+        emotion: 'No cais',
         // Pessoa conhecida aparece pelo ofício ou pelo jeito de lutar, nunca por facção ou objetivo cru.
         text: (() => {
           const who = (typeof window !== 'undefined' && window.UVP_NPC_ENGINE) ? window.UVP_NPC_ENGINE.presenceLabel(leadNpc.id) : '';
-          return `Nas docas de ${loc}, ${leadNpc.name}${who ? `, ${sanitizeNarrativeOutput(who)},` : ''} cuida da própria vida sem tirar o olho de quem desce do barco. Pelo cais, ${repNote}.`;
+          const rec = (typeof window !== 'undefined' && window.UVP_NPC_ENGINE) ? window.UVP_NPC_ENGINE.findKnown(leadNpc.id) : null;
+          const doing = rec && rec.ageGroup === 'crianca' ? 'corre entre os barris e para só pra espiar quem desce do barco'
+            : rec && rec.kind && rec.kind !== 'civil' ? 'encosta num poste do cais e mede, sem pressa, quem desce do barco'
+              : 'cuida da própria vida sem tirar o olho de quem desce do barco';
+          return `Nas docas de ${loc}, ${leadNpc.name}${who ? `, ${sanitizeNarrativeOutput(who)},` : ''} ${doing}. Pelo cais, ${repNote}.`;
         })()
       });
     }
@@ -605,34 +738,41 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     if (activeInjuries.length > 0) {
       paragraphs.push({
         speaker: 'Narrador',
-        emotion: 'Custo Corporal Real',
-        text: `O peso físico das batalhas não desaparece: ${activeInjuries.slice(0, 2).join(' e ')} ainda cobra cada movimento brusco, exigindo disciplina tática (ritmo sugerido: ${directorBeat}).`
+        emotion: 'O corpo cobra',
+        text: `${sanitizeNarrativeOutput(activeInjuries.slice(0, 2).join(' e ')).replace(/^./, c => c.toUpperCase())} ainda cobra cada movimento brusco. Alguém já deixou atadura limpa do lado da rede, antes de ser pedido.`
       });
     }
 
     if (activeDC) {
       paragraphs.push({
         speaker: 'Narrador',
-        emotion: 'Tensão de Continuidade',
-        text: `As consequências de escolhas anteriores cobram seu preço: ${sanitizeNarrativeOutput(activeDC.title)} reverbera diretamente sobre a posição do grupo, exigindo manobras cuidadosas para evitar um cerco repentino.`
+        emotion: 'Coisa mal resolvida',
+        text: `${sanitizeNarrativeOutput(activeDC.title)} ainda tá no ar. No cais, duas conversas param quando o bando passa.`
       });
     }
 
     if (leadHeadline) {
       paragraphs.push({
         speaker: 'Narrador',
-        emotion: 'Eco do Mundo Vivo',
-        text: `Nas gazetas molhadas de maresia trazidas pelos barcos correios, lê-se a manchete recente: "${leadHeadline}"${activeMystery ? ` — enquanto sussurros no porto ligam o clima tenso ao enigma: ${activeMystery.title}.` : '.'}`
+        emotion: 'Notícia do mar',
+        text: `A gazeta chega molhada no barco do correio: "${sanitizeNarrativeOutput(leadHeadline)}"${activeMystery ? ' ' + mysteryAside(activeMystery.title) : ''}`
       });
     } else if (latestRumor) {
       paragraphs.push({
         speaker: 'Narrador',
-        emotion: 'Murmúrios do Cais',
-        text: `Entre os barris de cerveja da orla, corre o boato sussurrado: "${sanitizeNarrativeOutput(latestRumor.spreadVersion)}"${topFruit ? ` — acompanhado de relatos de luzes anômalas sobre as águas de ${topFruit.name}.` : '.'}`
+        emotion: 'Boato',
+        text: `Entre os barris da orla, corre um boato: "${sanitizeNarrativeOutput(latestRumor.spreadVersion)}" Quem conta já não lembra quem contou primeiro.`
       });
     }
 
     const options = [];
+    // Briga só com quem luta: civil e criança nunca viram alvo de confronto oferecido.
+    const npcEngine = (typeof window !== 'undefined') ? window.UVP_NPC_ENGINE : null;
+    const canFight = (n) => {
+      const rec = npcEngine ? npcEngine.findKnown(n.id) : null;
+      return !rec || (rec.kind !== 'civil' && rec.ageGroup !== 'crianca');
+    };
+    const fightNpc = (leadNpc && canFight(leadNpc)) ? leadNpc : liveNpcs.find(canFight) || null;
 
     // Opção A: Ação contextual conectada ao motor real (Viagem ativa OU Confronto com NPC vivo OU Reconhecimento)
     if (voyageActive) {
@@ -643,20 +783,20 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
         prioridade: `Chegada (${liveCtx.voyage.daysRemaining}d restantes)`,
         risco: 'Consumo de água, rações e incidentes climáticos em alto-mar',
         preco: 'Fadiga de convés e suprimentos diários',
-        outcome: `${cap} orienta o leme através da arrebentação rumo a ${liveCtx.voyage.toLocId}, avançando a travessia sob controle real do motor náutico.`,
+        outcome: `${cap} segura o rumo através da arrebentação, e o barco ganha mais um dia de mar na direção de ${placeNameForProse(liveCtx.voyage.toLocId)}.`,
         engineAction: { type: 'voyage_day' }
       });
-    } else if (leadNpc && (directorBeat === 'combate' || activeInjuries.length === 0)) {
+    } else if (fightNpc && (directorBeat === 'combate' || activeInjuries.length === 0)) {
       options.push({
         id: `opt-${sceneNumber}-a`,
-        label: `Encarar ${leadNpc.name} em confronto direto nas docas de ${loc}`,
+        label: `Encarar ${fightNpc.name} em confronto direto nas docas de ${loc}`,
         rumo: 'Combate Real',
-        prioridade: `Confronto com ${leadNpc.name}`,
+        prioridade: `Confronto com ${fightNpc.name}`,
         risco: 'Fadiga física, dano real e escalada de reputação local',
         preco: 'Desgaste corporal e atenção da guarnição',
-        outcome: `${cap} avança contra ${leadNpc.name} sem recuar, trocando golpes decisivos sob o olhar tenso do cais.`,
+        outcome: `${cap} avança contra ${fightNpc.name} sem recuar, e o cais inteiro para pra olhar.`,
         suppliesDelta: -1,
-        engineAction: { type: 'combat', defenderId: leadNpc.id, defenderName: leadNpc.name, techniqueId: 'TEC-001' }
+        engineAction: { type: 'combat', defenderId: fightNpc.id, defenderName: fightNpc.name, techniqueId: 'TEC-001' }
       });
     } else {
       options.push({
@@ -666,7 +806,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
         prioridade: 'Reconhecimento & Pistas',
         risco: 'Atenção redobrada de batedores e sentinelas costeiras',
         preco: 'Tempo da manhã e possíveis moedas com informantes',
-        outcome: `${cap} move-se com agilidade pelas docas de ${loc}, mapeando a rota dos marinheiros e confirmando pistas essenciais sobre a enseada.`,
+        outcome: `${cap} anda pelas docas de ${loc} reparando em quem carrega o quê, e uma rota de marinheiro começa a fazer sentido.`,
         berriesDelta: -1500,
         suppliesDelta: -2
       });
@@ -683,7 +823,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       prioridade: needsRespiro ? 'Recuperar fôlego sem apagar cicatrizes' : 'Preparo sem concessões',
       risco: 'O tempo passa enquanto rivais se movimentam nas outras ilhas',
       preco: 'Consumo racionado de víveres e manutenção física',
-      outcome: `A tripulação inspeciona cada detalhe das amarras, reforça a estabilidade do casco (+4%) e recupera fôlego com turnos firmes de sentinela.`,
+      outcome: `A tripulação revisa as amarras, prega tábua nova onde o casco gemia e dorme em turnos, um olho aberto por vez.`,
       hullDelta: 4,
       suppliesDelta: -4,
       engineAction: { type: 'rest_respiro' }
@@ -698,7 +838,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
         prioridade: 'Coletar pista real sem atalhos',
         risco: 'Despertar atenção de quem protege o segredo no porto',
         preco: '1.000 B$ em subornos discretos e 2% de suprimentos',
-        outcome: `${cap} cruza testemunhos e marcas de carga nas docas, levantando uma nova pista concreta sobre ${activeMystery.title}.`,
+        outcome: `${cap} cruza testemunhos e marcas de carga nas docas, e uma pista nova aparece. ${mysteryAside(activeMystery.title)}`,
         berriesDelta: -1000,
         suppliesDelta: -2,
         engineAction: { type: 'clue', mysteryId: activeMystery.id, title: activeMystery.title }
@@ -711,7 +851,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
         prioridade: 'Poder & Segredos Navais',
         risco: 'Correntes violentas e possibilidade de emboscada costeira',
         preco: 'Desgaste de velas e cansaço dos remadores',
-        outcome: `O grupo segue os reflexos das águas rumo aos recifes rasos, confrontando a arrebentação para checar a autenticidade dos rumores do porto.`,
+        outcome: `O bando rema rente aos recifes rasos, contra a arrebentação, pra ver com os próprios olhos se o boato do porto tem fundo.`,
         hullDelta: -2,
         suppliesDelta: -3
       });
@@ -726,7 +866,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
         prioridade: `Reputação local (${localRep >= 0 ? '+' : ''}${localRep})`,
         risco: 'Compromisso testemunhado que pode gerar cobrança futura',
         preco: 'Palavra empenhada perante testemunhas do cais',
-        outcome: `${cap} negocia com franqueza ao lado de ${altNpc.name}, conquistando respeito local e construindo memória social real em ${loc}.`,
+        outcome: `${cap} conversa de igual pra igual com ${altNpc.name}, e meia dúzia de testemunhas no cais guarda cada palavra.`,
         suppliesDelta: -1,
         engineAction: {
           type: 'social',
@@ -744,7 +884,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
         prioridade: 'Conexões no submundo',
         risco: 'Desafiar a autoridade dos contrabandistas locais',
         preco: 'Exposição direta em praça aberta',
-        outcome: `${cap} interfere com firmeza na discussão das docas, impondo respeito e ganhando a lealdade de trabalhadores que conhecem todas as saídas secretas da baía.`,
+        outcome: `${cap} entra no meio da discussão das docas, e os estivadores, que conhecem cada saída da baía, passam a cumprimentar o bando.`,
         berriesDelta: 2500,
         suppliesDelta: -1
       });
@@ -787,15 +927,15 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       {
         who: sideCrew ? sideCrew.name : cap,
         role: sideCrew ? sideCrew.role : 'Capitão',
-        action: `Inspecionou o material de bordo, o estado do casco (${state.meta.hull}%) e os barris de provisões (${state.meta.supplies}%).`,
+        action: `Revisou o casco e bateu nos barris de provisão, um por um${Number(state.meta.supplies) < 30 ? ', e não gostou do som' : ''}.`,
         cost: 'Vigília sem trégua contra contrabandistas.',
         link: 'Tripulação/Navio'
       },
       {
         who: leadNpc ? leadNpc.name : (topFac ? topFac.name : 'Movimento Marítimo'),
-        role: leadNpc ? (leadNpc.faction || 'Agente Vivo') : (topFac ? topFac.culture : 'Mundo Vivo'),
+        role: leadNpc ? ((window.UVP_NPC_ENGINE && window.UVP_NPC_ENGINE.presenceLabel(leadNpc.id)) || leadNpc.faction || 'gente do lugar') : (topFac ? topFac.culture : 'o mar'),
         action: leadNpc
-          ? (`Permanece ativo em ${loc}${leadNpc.goal ? ' · objetivo: ' + leadNpc.goal : ''}.`)
+          ? `Segue a própria vida em ${loc}.`
           : (topFac ? topFac.lastAction : 'Saveiros pesqueiros e lanchas de ronda manobram na foz da enseada.'),
         cost: 'Preços oscilam no mercado e patrulhas intensificam revistas.',
         link: 'Mundo Vivo'
@@ -982,6 +1122,9 @@ function advanceScene(label, outcome, meta = {}) {
 
     // 2B. EXECUÇÃO REAL DE AÇÃO TIPADA DE MOTOR DENTRO DA MESMA TRANSAÇÃO ATÔMICA
     let resolvedOutcome = String(outcome || '');
+    // Resultado mecânico (dano, pista, reputação) vai para o registro da cena, não para a prosa:
+    // o narrador não fala número nem nome de sistema (docs/lore/narrador-tom-e-falas.md).
+    const mechNotes = [];
     let actionCombatState = null;
     if (meta && meta.engineAction && typeof window !== 'undefined') {
       const ea = meta.engineAction;
@@ -994,7 +1137,7 @@ function advanceScene(label, outcome, meta = {}) {
         });
         if (cRes && cRes.ok && cRes.result) {
           const r = cRes.result;
-          resolvedOutcome += ` [Combate real: ${r.damage || r.physicalDamageApplied || 0} de impacto em ${ea.defenderName || ea.defenderId}; HP restante ${r.defenderHpAfter}/${r.defenderMaxHp}; fadiga ${r.playerFatigueAfter}%.]`;
+          mechNotes.push(`Combate: ${r.damage || r.physicalDamageApplied || 0} de impacto em ${ea.defenderName || ea.defenderId}; HP restante ${r.defenderHpAfter}/${r.defenderMaxHp}; fadiga ${r.playerFatigueAfter}%.`);
           actionCombatState = {
             active: !r.defenderDefeated,
             enemy: ea.defenderName || ea.defenderId,
@@ -1004,7 +1147,7 @@ function advanceScene(label, outcome, meta = {}) {
             escapePrice: 'Recuo sob pressão'
           };
         } else if (cRes && cRes.blockedByRule) {
-          resolvedOutcome += ` [Ação contida pela regra: ${cRes.msg || cRes.blockedByRule}.]`;
+          mechNotes.push(`Ação contida pela regra: ${cRes.msg || cRes.blockedByRule}.`);
         }
       } else if (ea.type === 'clue' && ea.mysteryId && window.UVP_MYSTERY_ENGINE && typeof window.UVP_MYSTERY_ENGINE.collectClue === 'function') {
         const mRes = window.UVP_MYSTERY_ENGINE.collectClue(
@@ -1013,13 +1156,13 @@ function advanceScene(label, outcome, meta = {}) {
           'Cena ' + nextScene
         );
         if (mRes && mRes.ok) {
-          resolvedOutcome += ` [Mistério atualizado: ${ea.title || ea.mysteryId} — ${mRes.cluesCount || 1} pista(s) registrada(s).]`;
+          mechNotes.push(`Mistério: ${ea.title || ea.mysteryId} — ${mRes.cluesCount || 1} pista(s) registrada(s).`);
         }
       } else if (ea.type === 'voyage_day' && window.UVP_VOYAGE_ENGINE && typeof window.UVP_VOYAGE_ENGINE.advanceVoyageDay === 'function') {
         const vRes = window.UVP_VOYAGE_ENGINE.advanceVoyageDay();
         if (vRes && vRes.ok) {
           if (state.enginesV6 && state.enginesV6.voyage) state.enginesV6.voyage._lastSceneAdvanced = nextScene;
-          if (vRes.msg) resolvedOutcome += ` [${vRes.msg}]`;
+          if (vRes.msg) mechNotes.push(String(vRes.msg));
         }
       } else if (ea.type === 'social' && ea.actorId && window.UVP_SOCIAL_MEMORY && typeof window.UVP_SOCIAL_MEMORY.logSocialEvent === 'function') {
         const sRes = window.UVP_SOCIAL_MEMORY.logSocialEvent({
@@ -1031,7 +1174,7 @@ function advanceScene(label, outcome, meta = {}) {
           note: `Interação na Cena ${nextScene} com ${ea.actorName || ea.actorId}`
         });
         if (sRes && sRes.ok) {
-          resolvedOutcome += ` [Memória Social: reputação local ajustada para ${sRes.localRep >= 0 ? '+' : ''}${sRes.localRep}.]`;
+          mechNotes.push(`Reputação local: ${sRes.localRep >= 0 ? '+' : ''}${sRes.localRep}.`);
         }
       } else if (ea.type === 'rest_respiro' && window.UVP_COMBAT_RESOLVER && typeof window.UVP_COMBAT_RESOLVER.restPlayer === 'function') {
         window.UVP_COMBAT_RESOLVER.restPlayer();
@@ -1041,15 +1184,20 @@ function advanceScene(label, outcome, meta = {}) {
         if (gRes && gRes.ok && gRes.candidate) {
           const c = gRes.candidate;
           const fn = window.UVP_CREW_ENGINE ? window.UVP_CREW_ENGINE.crewClassText(c) : c.role;
-          resolvedOutcome += ` [Encontro: ${c.name}, ${fn}, ${c.age} anos — ${c.bgHook || c.loreSummary || 'procura um rumo'}.]`;
+          mechNotes.push(`Encontro: ${c.name}, ${fn}, ${c.age} anos — ${String(c.bgHook || c.loreSummary || 'procura um rumo').replace(/[.\s]+$/, '')}.`);
+          resolvedOutcome += ` No caminho, ${c.name} chama atenção pelo jeito de trabalhar.`;
         } else if (gRes && gRes.reason) {
-          resolvedOutcome += ` [${gRes.reason}]`;
+          mechNotes.push(String(gRes.reason));
         }
       } else if (ea.type === 'recruit' && ea.candidateId && window.UVP_CREW_ENGINE && typeof window.UVP_CREW_ENGINE.recruitCandidate === 'function') {
         const rRes = window.UVP_CREW_ENGINE.recruitCandidate(ea.candidateId, { source: 'Cena ' + nextScene });
-        resolvedOutcome += rRes && rRes.ok
-          ? ` [${rRes.member.name} aceita e entra no bando como ${rRes.crewClass}.]`
-          : ` [${ea.candidateName || 'A pessoa'} não entra no bando agora: ${(rRes && rRes.msg) || 'algo impediu'}.]`;
+        if (rRes && rRes.ok) {
+          resolvedOutcome += ` ${rRes.member.name} aceita e sobe a bordo com a trouxa nas costas.`;
+          mechNotes.push(`${rRes.member.name} entrou no bando como ${rRes.crewClass}.`);
+        } else {
+          resolvedOutcome += ` ${ea.candidateName || 'A pessoa'} não aceita agora.`;
+          mechNotes.push(`${ea.candidateName || 'A pessoa'} não entra no bando agora: ${(rRes && rRes.msg) || 'algo impediu'}.`);
+        }
       }
     }
 
@@ -1080,7 +1228,7 @@ function advanceScene(label, outcome, meta = {}) {
     const cap = state.meta.captainName || 'Capitão';
     const sideCrew = state.crew.length > 1 ? state.crew[(nextScene % (state.crew.length - 1)) + 1] : null;
     if (sideCrew) {
-      state.crewLife.unshift({ stage: 'combinado', detail: `Cena ${nextScene}: ${sideCrew.name} (${sideCrew.role}) reagiu à decisão com iniciativa própria.` });
+      state.crewLife.unshift({ stage: 'combinado', detail: `${sideCrew.name} (${sideCrew.role}) reagiu à decisão do capitão do próprio jeito.` });
       if (state.crewLife.length > 20) state.crewLife.length = 20;
     } else {
       state.crewRoutines.unshift({ day: state.worldDay, text: `Cena ${nextScene}: ${cap} revisou o navio e manteve vigília sozinho.` });
@@ -1088,7 +1236,7 @@ function advanceScene(label, outcome, meta = {}) {
     }
 
     // Record decision in Diary & full-read audit in Ledger
-    state.journal.unshift({ scene: nextScene, decision: label, consequence: resolvedOutcome });
+    state.journal.unshift({ scene: nextScene, decision: label, consequence: [resolvedOutcome, ...mechNotes].join(' ') });
     addLedger('LEITURA', `Narrador leu todas as abas antes da Cena ${nextScene} (${snap.crewCount} trip., ${snap.factionsCount} facções, ${snap.fruitsCount} frutas, ${snap.rumorsCount} boatos, ${snap.storyCardsCount} cards, ${snap.locksActive} travas).`);
     addLedger('CENA', `Cena ${nextScene}: "${label}" — todas as abas sincronizadas.`);
 
@@ -1125,13 +1273,14 @@ function advanceScene(label, outcome, meta = {}) {
       if (actionCombatState && state.currentScene) {
         state.currentScene.combatState = actionCombatState;
       }
+      if (state.currentScene) state.currentScene.mechanicalNotes = mechNotes.slice(0, 8);
     } else {
       const paragraphs = [
-        { speaker: 'Narrador', emotion: 'calma', text: `${state.meta.weather} sobre as águas de ${state.meta.location}. ${resolvedOutcome} O mar segue em movimento no Dia ${state.worldDay}.` },
-        { speaker: cap, emotion: 'firme', text: `"O vento sopra a nosso favor. Mantenham os olhos bem abertos e as mãos firmes no leme!"` }
+        { speaker: 'Narrador', emotion: 'calma', text: `${state.meta.weather} sobre ${state.meta.location}. ${resolvedOutcome}` },
+        { speaker: cap, emotion: 'firme', text: `"Olho no casco e no céu."` }
       ];
       if (sideCrew) {
-        paragraphs.push({ speaker: sideCrew.name, emotion: 'alerta', text: `"Vigília conferida, Capitão. Estamos prontos para o próximo passo."` });
+        paragraphs.push({ speaker: sideCrew.name, emotion: 'alerta', text: `"Fiquei com a vigia. A maré lá fora não espera."` });
       }
       const options = [
         { id: 'opt-a-' + nextScene, label: `Avançar na exploração das docas e ancoradouros`, rumo: 'Exploração', prioridade: 'Rotas & Pistas', risco: 'Atenção de guardas portuários', preco: 'Tempo e cautela', outcome: `${cap} avança pelas docas mapeando a saída da enseada.`, suppliesDelta: -2 },
@@ -1144,6 +1293,7 @@ function advanceScene(label, outcome, meta = {}) {
         arcPoint: (state.arc && state.arc.activePoint) || 1,
         premise: resolvedOutcome,
         paragraphs,
+        mechanicalNotes: mechNotes.slice(0, 8),
         autonomousActions: [
           { who: sideCrew ? sideCrew.name : cap, role: sideCrew ? sideCrew.role : 'Capitão', action: 'Inspecionou o convés e conferiu os mantimentos.', cost: 'Vigília contínua.' }
         ],
@@ -1224,8 +1374,8 @@ function advanceScene(label, outcome, meta = {}) {
             const bpv = window.UVP_LORE_ATLAS.getPublicView(il.localBeast);
             state.currentScene.paragraphs.push({
               speaker: 'Narrador',
-              emotion: 'Lore do Único Oceano',
-              text: `Eco histórico de ${il.name} (${il.foundingEra}): comenta-se sobre ${bpv.title} nestas águas — ${bpv.summary}`
+              emotion: 'Conversa de velho',
+              text: window.UVP_NARRATIVE_ENGINE.sanitizeNarrativeOutput(`Os velhos de ${il.name} ainda falam de ${bpv.title}. ${bpv.summary}`)
             });
             state.currentScene._loreEcoAdded = true;
           }
@@ -1234,14 +1384,8 @@ function advanceScene(label, outcome, meta = {}) {
       if (window.UVP_EXPANSAO_COLOSSAL) {
         const sea = (state.currentIsland && state.currentIsland.sea) || 'East Blue';
         window.UVP_EXPANSAO_COLOSSAL.revealByWorldContext('Cena ' + nextScene, sea);
-        if (state.currentScene && !state.currentScene._expansaoEcoAdded && Array.isArray(state.currentScene.paragraphs)) {
-          state.currentScene.paragraphs.push({
-            speaker: 'Narrador',
-            emotion: 'Era Única · tempo contínuo',
-            text: window.UVP_EXPANSAO_COLOSSAL.buildNarratorContextNote()
-          });
-          state.currentScene._expansaoEcoAdded = true;
-        }
+        // A nota de contexto da Expansão é para o narrador (com códigos LOC/EVT); não vira prosa.
+        if (state.currentScene) state.currentScene._expansaoEcoAdded = true;
       }
       if (window.UVP_CAUSALITY_ENGINE && typeof window.UVP_CAUSALITY_ENGINE.recordCause === 'function') {
         window.UVP_CAUSALITY_ENGINE.recordCause({

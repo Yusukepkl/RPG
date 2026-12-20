@@ -5714,6 +5714,13 @@ function migrateNpcsToBank(st) {
     st.npcBankSeeded = true;
   }
   kept.forEach(n => {
+    // Saves antigos tinham contatos chamados "Aliado #n": ganham nome de gente (fixo pelo id).
+    if (/^Aliado #\d+$/.test(String(n.name || ''))) {
+      const p = rollProceduralNpc(npcRng('renomear|' + (n.id || n.name)), { place: n.sea || 'East Blue', forceKind: 'civil', ageGroup: 'adulto' });
+      n.memoryNote = String(n.memoryNote || '').split(n.name).join(p.name);
+      n.name = p.name;
+      if (!n.profession) n.profession = p.professionLabel;
+    }
     if (typeof n.relationScore !== 'number' || !isFinite(n.relationScore)) n.relationScore = npcRelationScoreFor(n.relation);
     n.relationScore = clampNpcRelation(n.relationScore);
     n.relation = npcRelationLabel(n.relationScore);

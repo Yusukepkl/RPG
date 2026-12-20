@@ -286,8 +286,9 @@ function renderJogar() {
             </div>
           </div>
           <div class="space-y-3 text-sm leading-relaxed text-slate-200">
-            ${s.paragraphs.map(p => `<div class="pl-3 border-l-2 ${p.speaker === 'Narrador' ? 'border-slate-600' : 'border-amber-400'}"><div class="text-xs font-bold ${p.speaker === 'Narrador' ? 'text-slate-400' : 'text-amber-300'} mb-0.5">${esc(p.speaker)} <span class="font-normal text-[10px] text-slate-500">[${esc(p.emotion)}]</span></div><p>${esc(p.text)}</p></div>`).join('')}
+            ${s.paragraphs.map(p => `<div class="pl-3 border-l-2 ${p.speaker === 'Narrador' ? 'border-slate-600' : 'border-amber-400'}"><div class="text-xs font-bold ${p.speaker === 'Narrador' ? 'text-slate-400' : 'text-amber-300'} mb-0.5">${esc(p.speaker)} <span class="font-normal text-[10px] text-slate-500">[${esc(p.emotion)}]</span></div><p class="${p.speaker === 'Narrador' ? 'uvp-narration' : 'uvp-line'}">${esc(p.text)}</p></div>`).join('')}
           </div>
+          ${Array.isArray(s.mechanicalNotes) && s.mechanicalNotes.length ? `<div class="mt-3 p-2.5 rounded-lg bg-slate-950/70 border border-slate-800 text-[11px] text-slate-400 space-y-0.5"><div class="text-[10px] uppercase tracking-wider font-bold text-slate-500">Registro do diário de bordo</div>${s.mechanicalNotes.map(n => `<div>· ${esc(n)}</div>`).join('')}</div>` : ''}
         </div>
 
         <div class="card p-4 space-y-2">
@@ -357,7 +358,7 @@ function renderJogar() {
     if (st && nv) st.textContent = `Título · ${nv.name}`;
   };
   document.getElementById('btn-voice-play').onclick = () => {
-    const titleChunk = { speaker: 'Narrador (Reservado)', emotion: 'seria', text: `Capítulo ${state.meta.chapter || 1}, cena ${s.id || 1}. ${s.title || ''}.` };
+    const titleChunk = { speaker: 'Narrador (Reservado)', emotion: 'seria', text: `${s.title || ''}.` };
     speechSynthState.chunks = [titleChunk, ...(state.currentScene.paragraphs || [])];
     speechSynthState.rate = Number(document.getElementById('voice-rate').value || 1);
     speechSynthState.playing = true; speechSynthState.paused = false; speechSynthState.index = 0;
