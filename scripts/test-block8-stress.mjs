@@ -91,14 +91,21 @@ function check(id, name, fn) {
 // =========================================================================
 // BLOCO 3 — PERSISTÊNCIA, SLOTS, FALLBACK, CORRUPÇÃO E RELOAD F5
 // =========================================================================
-check('B3-01', 'listSaveSlots() lê uvp_slot_* e fallback legado ${STORAGE_KEY}_slot_*', () => {
+check('B3-01', 'listSaveSlots() lê só uvp_slot_*; o legado ${STORAGE_KEY}_slot_* entra pela migração', () => {
   const saved = vm.runInContext('saveToCampaignSlot(1)', sb);
   assert.equal(saved.ok, true);
   assert.ok(store.has('uvp_slot_1'));
-
   const storageKey = vm.runInContext('STORAGE_KEY', sb);
+  assert.equal(store.has(`${storageKey}_slot_1`), false, 'save novo não grava mais a chave legada');
+
   const slot2Payload = vm.runInContext('JSON.stringify(Object.assign({}, state, { worldDay: 22 }))', sb);
   store.set(`${storageKey}_slot_2`, slot2Payload);
+  assert.equal(vm.runInContext('listSaveSlots()', sb).find(x => x.slot === 2).occupied, false, 'legado não é lido fora da migração');
+
+  const report = vm.runInContext('UVP_PERSISTENCE.migrateLegacySaves()', sb);
+  assert.equal(report.slots.find(x => x.slot === 2).action, 'migrated');
+  assert.equal(store.has(`${storageKey}_slot_2`), false, 'chave legada apagada depois de migrar');
+  assert.equal(JSON.parse(store.get('uvp_slot_2')).__uvpSlotEnvelope, true);
 
   const slots = vm.runInContext('listSaveSlots()', sb);
   const s1 = slots.find(x => x.slot === 1);
@@ -110,7 +117,7 @@ check('B3-01', 'listSaveSlots() lê uvp_slot_* e fallback legado ${STORAGE_KEY}_
 
 check('B3-02', 'Sanitização e re-hidratação de slot preservam travas canônicas e agesLocked (contrato .bload-btn)', () => {
   const res = vm.runInContext(`(() => {
-    const raw = localStorage.getItem(STORAGE_KEY + '_slot_2') || localStorage.getItem('uvp_slot_2');
+    const raw = JSON.stringify(UVP_PERSISTENCE.readSlot(2).payload);
     const secRes = window.UVP_SEC.sanitizeImportJson(raw, state.locks);
     if (!secRes || !secRes.ok || !secRes.data) return { ok: false };
     // Simula restauração com adulteração prévia

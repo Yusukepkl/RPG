@@ -3077,10 +3077,10 @@ let pe50State = { group: 'Todos', q: '', sim: 'dom-vs-simple', nenNat: 'Reforço
 
 const APP_DB_50 = [
   // 1. Arquitetura de Banco de Dados Local (1-5)
-  { id: 1, group: 'Banco de Dados Local', name: 'Driver IndexedDB v2 multi-store', fn: 'adb50OpenDbV2', desc: 'Estrutura lojas scenes, crew, npcs, ledger, islands_delta e config.' },
-  { id: 2, group: 'Banco de Dados Local', name: 'Lojas separadas por domínio', fn: 'adb50GetStoreNames', desc: 'Isola dados narrativos, elenco, catálogo e configuração.' },
+  { id: 1, group: 'Banco de Dados Local', name: 'Banco IndexedDB único', fn: 'adb50DescribeDb', desc: 'Um só banco guarda o save principal, o último save bom e os slots uvp_slot_N.' },
+  { id: 2, group: 'Banco de Dados Local', name: 'Loja única de saves', fn: 'adb50GetStoreNames', desc: 'Todos os saves ficam na loja "saves", com envelope e checksum.' },
   { id: 3, group: 'Banco de Dados Local', name: 'Rastreamento por delta (dirty slices)', fn: 'adb50MarkDirty', desc: 'Marca apenas fatias modificadas em vez de regravar todo o estado.' },
-  { id: 4, group: 'Banco de Dados Local', name: 'Schema versionado & migração', fn: 'adb50CheckSchemaVersion', desc: 'Controla versão v4 do schema e aplica migração segura.' },
+  { id: 4, group: 'Banco de Dados Local', name: 'Schema versionado & migração', fn: 'adb50CheckSchemaVersion', desc: 'Confere a versão do schema do save atual e aplica migração segura.' },
   { id: 5, group: 'Banco de Dados Local', name: 'Transação atômica com rollback', fn: 'adb50AtomicExec', desc: 'Executa mutações críticas restaurando snapshot se ocorrer erro.' },
 
   // 2. Indexação & Busca (6-10)
@@ -3165,23 +3165,24 @@ let adb50FilterGroup = 'Todos';
 let adb50SearchQ = '';
 
 // Implementações (1-50)
-function adb50GetStoreNames() { return ['scenes', 'crew', 'npcs', 'ledger', 'islands_delta', 'config']; }
-function adb50OpenDbV2() {
-  if (typeof indexedDB === 'undefined') return Promise.resolve(null);
-  return new Promise((resolve) => {
-    try {
-      const req = indexedDB.open('uvp_db_v2', 1);
-      req.onupgradeneeded = (e) => {
-        const db = e.target.result;
-        adb50GetStoreNames().forEach(n => { if (!db.objectStoreNames.contains(n)) db.createObjectStore(n); });
-      };
-      req.onsuccess = () => resolve(req.result);
-      req.onerror = () => resolve(null);
-    } catch (e) { resolve(null); }
-  });
+/** Lojas do banco único de saves (UVP_SAVE_KEYS, em 01). */
+function adb50GetStoreNames() { return [UVP_SAVE_KEYS.idbStore]; }
+/** Descreve o banco IndexedDB único e as chaves de save em uso. */
+function adb50DescribeDb() {
+  return {
+    supported: typeof indexedDB !== 'undefined' && Boolean(indexedDB),
+    name: UVP_SAVE_KEYS.idbName,
+    stores: adb50GetStoreNames(),
+    mainKey: UVP_SAVE_KEYS.main,
+    lastGoodKey: UVP_SAVE_KEYS.lastGood,
+    slotKeys: (APP_CONFIG.saveSlots || UVP_SAVE_KEYS.defaultSlots).map(n => UVP_SAVE_KEYS.slot(n))
+  };
 }
 function adb50MarkDirty(slice) { _adb50.dirtySlices.add(String(slice || 'meta')); return _adb50.dirtySlices.size; }
-function adb50CheckSchemaVersion() { return { version: 4, ok: true }; }
+function adb50CheckSchemaVersion() {
+  const current = state && state.schemaVersion ? Number(state.schemaVersion) : 0;
+  return { version: CURRENT_SCHEMA_VERSION, current, ok: current === CURRENT_SCHEMA_VERSION };
+}
 function adb50AtomicExec(fn) {
   const backup = JSON.stringify(state || {});
   try { return { ok: true, result: fn() }; }
@@ -3395,7 +3396,7 @@ function adb50AuditAllDuplicates() {
 
 // Registry explícito (sem eval!)
 const APP_DB_50_REGISTRY = {
-  adb50OpenDbV2, adb50GetStoreNames, adb50MarkDirty, adb50CheckSchemaVersion, adb50AtomicExec,
+  adb50DescribeDb, adb50GetStoreNames, adb50MarkDirty, adb50CheckSchemaVersion, adb50AtomicExec,
   adb50BuildSearchIndex, adb50AsyncChunkFilter, adb50CursorPage, adb50Debounce, adb50RankSearchHits,
   adb50ValidateForeignKeys, adb50ValidateImportJson, adb50VerifyLedgerChain, adb50InitMultiTabGuard, adb50FreezeReadOnlyCatalogs,
   adb50MarkTabDirty, adb50VirtualWindow, adb50Delegate, adb50MemoCount, adb50EnsureLazyIndex,
@@ -3683,37 +3684,12 @@ function sanitizeImportedObject(raw) {
   };
   return clean(obj);
 }
-function listSaveSlots() {
-  if (typeof window !== 'undefined' && window.UVP_PERSISTENCE && typeof window.UVP_PERSISTENCE.listSlots === 'function') {
-    return window.UVP_PERSISTENCE.listSlots();
-  }
-  return APP_CONFIG.saveSlots.map(slot => {
-    let info = null;
-    try {
-      const raw = localStorage.getItem(`uvp_slot_${slot}`) || (typeof STORAGE_KEY !== 'undefined' ? localStorage.getItem(`${STORAGE_KEY}_slot_${slot}`) : null);
-      if (raw) { const d = JSON.parse(raw); info = { day: d.worldDay || 1, scene: d.meta ? d.meta.sceneNumber : 0, kb: Number((raw.length / 1024).toFixed(1)) }; }
-    } catch (e) { if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('storage:slot-list', e); }
-    return { slot, occupied: Boolean(info), info };
-  });
-}
-function saveToCampaignSlot(slot) {
-  if (typeof window !== 'undefined' && window.UVP_PERSISTENCE && typeof window.UVP_PERSISTENCE.saveSlot === 'function') {
-    return window.UVP_PERSISTENCE.saveSlot(slot);
-  }
-  const s = APP_CONFIG.saveSlots.includes(Number(slot)) ? Number(slot) : 1;
-  try {
-    const payload = JSON.stringify(state || {});
-    localStorage.setItem(`uvp_slot_${s}`, payload);
-    state.meta.activeSlot = s;
-    return { ok: true, slot: s, kb: Number((payload.length / 1024).toFixed(1)) };
-  } catch (e) { return { ok: false, error: String(e && e.message || e) }; }
-}
-async function loadFromCampaignSlot(slot) {
-  if (typeof window !== 'undefined' && window.UVP_PERSISTENCE && typeof window.UVP_PERSISTENCE.loadSlot === 'function') {
-    return window.UVP_PERSISTENCE.loadSlot(slot);
-  }
-  return { ok: false, error: 'UVP_PERSISTENCE indisponível' };
-}
+/** Lista os slots de save (delegado a UVP_PERSISTENCE, dono único do formato). */
+function listSaveSlots() { return UVP_PERSISTENCE.listSlots(); }
+/** Grava o estado atual no slot (delegado a UVP_PERSISTENCE). */
+function saveToCampaignSlot(slot) { return UVP_PERSISTENCE.saveSlot(slot); }
+/** Restaura o slot (delegado a UVP_PERSISTENCE). */
+function loadFromCampaignSlot(slot) { return UVP_PERSISTENCE.loadSlot(slot); }
 function exportLedgerCsv() {
   const rows = [['Hash', 'Tipo', 'Resumo']];
   (state.ledger || []).forEach(l => rows.push([l.hash || '', l.type || l.kind || '', String(l.text || l.msg || '').replace(/"/g, '""')]));

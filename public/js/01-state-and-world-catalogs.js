@@ -64,6 +64,29 @@ function canonLocksExpected() {
 const VIRTUAL_PAGE_SIZE = 24;
 const PRO_IDB_NAME = 'uma-vida-de-pirata-db';
 const PRO_IDB_STORE = 'saves';
+/**
+ * Chaves únicas de save (Pacote D). Há um só banco IndexedDB (PRO_IDB_NAME, loja PRO_IDB_STORE)
+ * e um só formato de slot: `uvp_slot_N` com envelope __uvpSlotEnvelope, no localStorage e no
+ * IndexedDB. Os formatos antigos (`<STORAGE_KEY>_slot_N`, `uvp_v4_slot_N` e o banco `uvp_db_v2`)
+ * só são lidos por UVP_PERSISTENCE.migrateLegacySaves(), que os converte e apaga.
+ */
+const UVP_SAVE_KEYS = Object.freeze({
+  main: STORAGE_KEY,
+  lastGood: STORAGE_KEY + '_last_good',
+  preReset: STORAGE_KEY + '_pre_reset',
+  corruptedBackup: STORAGE_KEY + '_corrupted_backup',
+  preResetSnapshot: 'uvp_pre_reset_backup',
+  idbName: PRO_IDB_NAME,
+  idbStore: PRO_IDB_STORE,
+  defaultSlots: Object.freeze([1, 2, 3]),
+  /** Chave única do slot N (localStorage e IndexedDB). */
+  slot(n) { return 'uvp_slot_' + n; },
+  /** Chaves antigas do slot N, lidas só na migração. */
+  legacySlotKeys(n) { return [STORAGE_KEY + '_slot_' + n, 'uvp_v4_slot_' + n]; },
+  /** Bancos IndexedDB antigos, apagados na migração. */
+  legacyIdbNames: Object.freeze(['uvp_db_v2'])
+});
+if (typeof window !== 'undefined') window.UVP_SAVE_KEYS = UVP_SAVE_KEYS;
 const _UVP_PERSISTENCE_BOOT = {
   source: 'init',
   needsIdbRecovery: false,
@@ -1296,7 +1319,7 @@ function loadState() {
     }
     const parsed = JSON.parse(raw);
     if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed) || !parsed.meta || typeof parsed.meta !== 'object') {
-      try { localStorage.setItem(STORAGE_KEY + '_corrupted_backup', raw); _UVP_PERSISTENCE_BOOT.corruptedBackupSaved = true; } catch (bkErr) { if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('storage:corrupt-backup', bkErr); }
+      try { localStorage.setItem(UVP_SAVE_KEYS.corruptedBackup, raw); _UVP_PERSISTENCE_BOOT.corruptedBackupSaved = true; } catch (bkErr) { if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('storage:corrupt-backup', bkErr); }
       _UVP_PERSISTENCE_BOOT.source = 'corrupted_storage';
       _UVP_PERSISTENCE_BOOT.lastError = 'Estrutura raiz ou campo meta ausente no localStorage';
       _UVP_PERSISTENCE_BOOT.needsIdbRecovery = true;
@@ -1315,7 +1338,7 @@ function loadState() {
     try {
       const rawBad = typeof localStorage !== 'undefined' ? localStorage.getItem(STORAGE_KEY) : null;
       if (rawBad != null) {
-        localStorage.setItem(STORAGE_KEY + '_corrupted_backup', rawBad);
+        localStorage.setItem(UVP_SAVE_KEYS.corruptedBackup, rawBad);
         _UVP_PERSISTENCE_BOOT.corruptedBackupSaved = true;
       }
     } catch (bkErr) {
@@ -1378,7 +1401,7 @@ function saveState(opts) {
     if (!skipIdb && typeof proDbSave === 'function') {
       _uvpTrackIdb(proDbSave(STORAGE_KEY, state));
       if (hasProgress) {
-        _uvpTrackIdb(proDbSave(STORAGE_KEY + '_last_good', state));
+        _uvpTrackIdb(proDbSave(UVP_SAVE_KEYS.lastGood, state));
       }
     }
     if (typeof updateLastSavedBadge === 'function') updateLastSavedBadge();
@@ -2589,7 +2612,7 @@ async function restoreFromIndexedDb(opts) {
   let recoveredKey = STORAGE_KEY;
   let saved = await proDbLoad(STORAGE_KEY);
   if (!saved || !saved.meta) {
-    recoveredKey = STORAGE_KEY + '_last_good';
+    recoveredKey = UVP_SAVE_KEYS.lastGood;
     saved = await proDbLoad(recoveredKey);
   }
   if (!saved || !saved.meta) {
@@ -2612,6 +2635,133 @@ async function restoreFromIndexedDb(opts) {
   }
   if (!options.silent && typeof showToast === 'function') showToast('Save restaurado do IndexedDB com travas e motores sincronizados!', 'ok');
   return true;
+}
+
+// --- Slots de save: um só formato (uvp_slot_N + envelope com checksum), Pacote D ---
+/** Lista de slots válidos (APP_CONFIG.saveSlots, ou 1-3 antes de 02 carregar). */
+function _uvpAllowedSlots() {
+  return (typeof APP_CONFIG !== 'undefined' && Array.isArray(APP_CONFIG.saveSlots)) ? APP_CONFIG.saveSlots : UVP_SAVE_KEYS.defaultSlots;
+}
+/** Normaliza o número do slot; um número fora da lista vira o primeiro slot. */
+function _uvpNormalizeSlot(slot) {
+  const allowed = _uvpAllowedSlots();
+  return allowed.includes(Number(slot)) ? Number(slot) : allowed[0];
+}
+/** Monta o envelope de slot (único formato gravado) a partir de um estado. */
+function _uvpBuildSlotEnvelope(slot, stateObj, savedAt) {
+  const payload = JSON.parse(JSON.stringify(stateObj || {}));
+  migrateStateSchema(payload);
+  return {
+    __uvpSlotEnvelope: true,
+    slot,
+    schemaVersion: CURRENT_SCHEMA_VERSION,
+    savedAt: savedAt || new Date().toISOString(),
+    day: Number(payload.worldDay || 1),
+    scene: payload.meta ? Number(payload.meta.sceneNumber || 0) : 0,
+    checksum: _uvpComputeFnv1a(JSON.stringify(payload)),
+    payload
+  };
+}
+/**
+ * Lê um texto de slot. status: 'empty', 'ok' (envelope íntegro), 'legacy' (estado cru antigo, sem
+ * envelope; só a migração o aceita) ou 'corrupt' (JSON inválido, checksum errado ou forma estranha).
+ */
+function _uvpParseSlotRaw(raw) {
+  if (raw == null || raw === '') return { status: 'empty' };
+  try {
+    const parsed = JSON.parse(raw);
+    if (parsed && parsed.__uvpSlotEnvelope === true && parsed.payload && typeof parsed.payload === 'object') {
+      const expected = _uvpComputeFnv1a(JSON.stringify(parsed.payload));
+      if (parsed.checksum && parsed.checksum !== expected) return { status: 'corrupt', reason: 'checksum-mismatch' };
+      return { status: 'ok', envelope: parsed, payload: parsed.payload };
+    }
+    if (parsed && typeof parsed === 'object' && !Array.isArray(parsed) && parsed.meta && typeof parsed.meta === 'object') {
+      return { status: 'legacy', payload: parsed };
+    }
+    return { status: 'corrupt', reason: 'invalid-shape' };
+  } catch (e) {
+    return { status: 'corrupt', reason: 'invalid-json' };
+  }
+}
+function _uvpLsGet(key) {
+  try { return typeof localStorage !== 'undefined' ? localStorage.getItem(key) : null; } catch (e) { return null; }
+}
+function _uvpLsSet(key, value) {
+  try {
+    if (typeof localStorage === 'undefined') return false;
+    localStorage.setItem(key, value);
+    return true;
+  } catch (e) {
+    if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('persistence:ls-set:' + key, e);
+    return false;
+  }
+}
+function _uvpLsRemove(key) {
+  try { if (typeof localStorage !== 'undefined') localStorage.removeItem(key); } catch (e) { /* sem localStorage: nada a remover */ }
+}
+/** Grava um envelope de slot no localStorage e no IndexedDB (mesma chave nos dois). */
+function _uvpWriteSlotEnvelope(envelope) {
+  const key = UVP_SAVE_KEYS.slot(envelope.slot);
+  const serialized = JSON.stringify(envelope);
+  const localStorageOk = _uvpLsSet(key, serialized);
+  const idbPromise = _uvpTrackIdb(proDbSave(key, envelope.payload));
+  return { serialized, localStorageOk, idbPromise };
+}
+/** Apaga um banco IndexedDB antigo; resolve true se apagou ou se não havia o que apagar. */
+function _uvpDeleteLegacyIdb(name) {
+  if (typeof indexedDB === 'undefined' || !indexedDB || typeof indexedDB.deleteDatabase !== 'function') return Promise.resolve(false);
+  return new Promise((resolve) => {
+    try {
+      const req = indexedDB.deleteDatabase(name);
+      req.onsuccess = () => resolve(true);
+      req.onerror = () => resolve(false);
+      req.onblocked = () => resolve(false);
+    } catch (e) { resolve(false); }
+  });
+}
+/**
+ * Migra os saves antigos para o formato único. Idempotente e sem perda:
+ * - slot já no formato único: só apaga as cópias antigas;
+ * - slot com estado cru (sem envelope): ganha envelope;
+ * - slot vazio ou corrompido: usa a primeira cópia antiga íntegra, se houver;
+ * - se nenhuma cópia é íntegra, nada é apagado (a cópia corrompida fica para diagnóstico).
+ * Apaga também o banco IndexedDB antigo `uvp_db_v2`, que nunca recebeu dados.
+ */
+function migrateLegacySaves() {
+  const report = { slots: [], removedKeys: [], legacyIdb: null };
+  _uvpAllowedSlots().forEach((slot) => {
+    const key = UVP_SAVE_KEYS.slot(slot);
+    const legacyKeys = UVP_SAVE_KEYS.legacySlotKeys(slot).filter(k => _uvpLsGet(k) != null);
+    const current = _uvpParseSlotRaw(_uvpLsGet(key));
+    let action = 'none';
+    let source = null;
+    if (current.status === 'ok') {
+      action = legacyKeys.length ? 'cleaned' : 'none';
+    } else if (current.status === 'legacy') {
+      _uvpWriteSlotEnvelope(_uvpBuildSlotEnvelope(slot, current.payload));
+      action = 'wrapped';
+      source = key;
+    } else {
+      for (const k of legacyKeys) {
+        const old = _uvpParseSlotRaw(_uvpLsGet(k));
+        if (old.status === 'ok' || old.status === 'legacy') {
+          _uvpWriteSlotEnvelope(_uvpBuildSlotEnvelope(slot, old.payload, old.envelope ? old.envelope.savedAt : null));
+          action = 'migrated';
+          source = k;
+          break;
+        }
+      }
+      if (action === 'none' && legacyKeys.length) action = 'kept-corrupt';
+    }
+    if (action !== 'kept-corrupt') {
+      legacyKeys.forEach((k) => { _uvpLsRemove(k); report.removedKeys.push(k); });
+    }
+    report.slots.push({ slot, action, source });
+  });
+  report.legacyIdb = Promise.all(UVP_SAVE_KEYS.legacyIdbNames.map(_uvpDeleteLegacyIdb));
+  _uvpTrackIdb(report.legacyIdb);
+  _UVP_PERSISTENCE_BOOT.slotMigration = { slots: report.slots, removedKeys: report.removedKeys.slice() };
+  return report;
 }
 
 let _uvpResolveReady = null;
@@ -2643,7 +2793,7 @@ const UVP_PERSISTENCE = {
           let keyUsed = STORAGE_KEY;
           let candidate = await proDbLoad(STORAGE_KEY);
           if (!candidate || !_uvpHasMeaningfulProgress(candidate)) {
-            keyUsed = STORAGE_KEY + '_last_good';
+            keyUsed = UVP_SAVE_KEYS.lastGood;
             candidate = await proDbLoad(keyUsed);
           }
           if (candidate && _uvpHasMeaningfulProgress(candidate)) {
@@ -2693,139 +2843,84 @@ const UVP_PERSISTENCE = {
     UVP_PERSISTENCE.readyPromise = run;
     return run;
   },
+  migrateLegacySaves,
+  /** Grava o estado atual no slot (formato único, localStorage + IndexedDB). */
   saveSlot(slot) {
-    const allowed = (typeof APP_CONFIG !== 'undefined' && Array.isArray(APP_CONFIG.saveSlots)) ? APP_CONFIG.saveSlots : [1, 2, 3];
-    const s = allowed.includes(Number(slot)) ? Number(slot) : 1;
+    const s = _uvpNormalizeSlot(slot);
     try {
-      const payload = JSON.parse(JSON.stringify(state || {}));
-      migrateStateSchema(payload);
-      const payloadStr = JSON.stringify(payload);
-      const checksum = _uvpComputeFnv1a(payloadStr);
-      const envelope = {
-        __uvpSlotEnvelope: true,
-        slot: s,
-        schemaVersion: CURRENT_SCHEMA_VERSION,
-        savedAt: new Date().toISOString(),
-        day: Number(payload.worldDay || 1),
-        scene: payload.meta ? Number(payload.meta.sceneNumber || 0) : 0,
-        checksum,
-        payload
-      };
-      const serialized = JSON.stringify(envelope);
-      let lsOk = false;
-      try {
-        if (typeof localStorage !== 'undefined') {
-          localStorage.setItem('uvp_slot_' + s, serialized);
-          localStorage.setItem(STORAGE_KEY + '_slot_' + s, serialized);
-          lsOk = true;
-        }
-      } catch (lsErr) {
-        if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('persistence:slot-save-ls', lsErr);
-      }
-      const idbPromise = _uvpTrackIdb(proDbSave('uvp_slot_' + s, payload));
+      const envelope = _uvpBuildSlotEnvelope(s, state);
+      const w = _uvpWriteSlotEnvelope(envelope);
       if (state && state.meta) state.meta.activeSlot = s;
-      return { ok: lsOk || typeof indexedDB !== 'undefined', slot: s, kb: Number((serialized.length / 1024).toFixed(1)), checksum, localStorageOk: lsOk, idbPromise };
+      return { ok: w.localStorageOk || typeof indexedDB !== 'undefined', slot: s, kb: Number((w.serialized.length / 1024).toFixed(1)), checksum: envelope.checksum, localStorageOk: w.localStorageOk, idbPromise: w.idbPromise };
     } catch (e) {
       if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('persistence:slot-save', e);
       return { ok: false, slot: s, error: String((e && e.message) || e) };
     }
   },
+  /** Envelope íntegro do slot no localStorage, ou null (vazio ou corrompido). */
+  readSlot(slot) {
+    const parsed = _uvpParseSlotRaw(_uvpLsGet(UVP_SAVE_KEYS.slot(_uvpNormalizeSlot(slot))));
+    return parsed.status === 'ok' ? parsed.envelope : null;
+  },
+  /** Estado salvo no slot: localStorage íntegro primeiro, depois a cópia do IndexedDB. */
+  async readSlotPayload(slot) {
+    const s = _uvpNormalizeSlot(slot);
+    const parsed = _uvpParseSlotRaw(_uvpLsGet(UVP_SAVE_KEYS.slot(s)));
+    if (parsed.status === 'ok') return { payload: parsed.payload, savedAt: parsed.envelope.savedAt || null, source: 'localStorage', lsCorrupted: false };
+    const idbPayload = await proDbLoad(UVP_SAVE_KEYS.slot(s));
+    const lsCorrupted = parsed.status !== 'empty';
+    if (idbPayload && idbPayload.meta) return { payload: idbPayload, savedAt: null, source: lsCorrupted ? 'indexedDB-fallback' : 'indexedDB', lsCorrupted };
+    return { payload: null, source: null, lsCorrupted };
+  },
   async loadSlot(slot) {
-    const allowed = (typeof APP_CONFIG !== 'undefined' && Array.isArray(APP_CONFIG.saveSlots)) ? APP_CONFIG.saveSlots : [1, 2, 3];
-    const s = allowed.includes(Number(slot)) ? Number(slot) : 1;
-    let candidate = null;
-    let source = null;
-    let lsCorrupted = false;
-    const keysToTry = ['uvp_slot_' + s, STORAGE_KEY + '_slot_' + s];
-    if (typeof localStorage !== 'undefined') {
-      for (const k of keysToTry) {
-        const raw = localStorage.getItem(k);
-        if (!raw) continue;
-        try {
-          const parsed = JSON.parse(raw);
-          if (parsed && parsed.__uvpSlotEnvelope === true && parsed.payload) {
-            const expected = _uvpComputeFnv1a(JSON.stringify(parsed.payload));
-            if (parsed.checksum && parsed.checksum !== expected) {
-              lsCorrupted = true;
-              continue;
-            }
-            candidate = parsed.payload;
-            source = 'localStorage';
-            break;
-          } else if (parsed && parsed.meta) {
-            candidate = parsed;
-            source = 'localStorage-legacy';
-            break;
-          } else {
-            lsCorrupted = true;
-          }
-        } catch (parseErr) {
-          lsCorrupted = true;
-          if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('persistence:slot-parse', parseErr);
-        }
-      }
+    const s = _uvpNormalizeSlot(slot);
+    const found = await UVP_PERSISTENCE.readSlotPayload(s);
+    if (!found.payload) {
+      return { ok: false, slot: s, error: found.lsCorrupted ? ('Slot ' + s + ' corrompido e sem cópia íntegra no IndexedDB.') : ('Slot ' + s + ' vazio.') };
     }
-    if (!candidate) {
-      const idbPayload = await proDbLoad('uvp_slot_' + s);
-      if (idbPayload && idbPayload.meta) {
-        candidate = idbPayload;
-        source = lsCorrupted ? 'indexedDB-fallback' : 'indexedDB';
-      }
-    }
-    if (!candidate) {
-      return { ok: false, slot: s, error: lsCorrupted ? ('Slot ' + s + ' corrompido e sem cópia íntegra no IndexedDB.') : ('Slot ' + s + ' vazio.') };
-    }
-    const res = applyStateTransactional(candidate, {
+    const res = applyStateTransactional(found.payload, {
       snapshotName: 'pre-slot-' + s,
       causeType: 'SLOT_LOADED',
       eventType: 'SAVE_RESTORED',
-      label: 'Restauração do Slot ' + s + ' (' + source + ')',
-      source: 'slot:' + s + ':' + source,
+      label: 'Restauração do Slot ' + s + ' (' + found.source + ')',
+      source: 'slot:' + s + ':' + found.source,
       resource: 'save:slot-' + s,
       forceIdb: true,
       render: true
     });
     if (!res.ok) return { ok: false, slot: s, error: res.error };
     if (state && state.meta) state.meta.activeSlot = s;
-    return { ok: true, slot: s, source, recoveredFromCorruption: lsCorrupted, worldDay: res.worldDay, sceneNumber: res.sceneNumber };
+    return { ok: true, slot: s, source: found.source, recoveredFromCorruption: found.lsCorrupted, worldDay: res.worldDay, sceneNumber: res.sceneNumber };
+  },
+  /** Copia um slot para outro (mesmo formato, data do save original preservada). */
+  async copySlot(fromSlot, toSlot) {
+    const from = _uvpNormalizeSlot(fromSlot);
+    const to = _uvpNormalizeSlot(toSlot);
+    if (from === to || Number(fromSlot) !== from || Number(toSlot) !== to) return { ok: false, reason: 'invalid-slots' };
+    const found = await UVP_PERSISTENCE.readSlotPayload(from);
+    if (!found.payload) return { ok: false, reason: 'empty-source-slot' };
+    const w = _uvpWriteSlotEnvelope(_uvpBuildSlotEnvelope(to, found.payload, found.savedAt));
+    await w.idbPromise;
+    return { ok: w.localStorageOk || typeof indexedDB !== 'undefined', from, to };
   },
   listSlots() {
-    const allowed = (typeof APP_CONFIG !== 'undefined' && Array.isArray(APP_CONFIG.saveSlots)) ? APP_CONFIG.saveSlots : [1, 2, 3];
-    return allowed.map((slot) => {
-      let info = null;
-      let corrupted = false;
-      try {
-        const raw = typeof localStorage !== 'undefined'
-          ? (localStorage.getItem('uvp_slot_' + slot) || localStorage.getItem(STORAGE_KEY + '_slot_' + slot))
-          : null;
-        if (raw) {
-          const parsed = JSON.parse(raw);
-          if (parsed && parsed.__uvpSlotEnvelope === true && parsed.payload) {
-            const expected = _uvpComputeFnv1a(JSON.stringify(parsed.payload));
-            if (parsed.checksum && parsed.checksum !== expected) {
-              corrupted = true;
-            } else {
-              info = { day: parsed.day || parsed.payload.worldDay || 1, scene: parsed.scene || (parsed.payload.meta ? parsed.payload.meta.sceneNumber : 0), kb: Number((raw.length / 1024).toFixed(1)), verified: true, savedAt: parsed.savedAt || null };
-            }
-          } else if (parsed && parsed.meta) {
-            info = { day: parsed.worldDay || 1, scene: parsed.meta.sceneNumber || 0, kb: Number((raw.length / 1024).toFixed(1)), verified: false, savedAt: null };
-          } else {
-            corrupted = true;
-          }
-        }
-      } catch (e) {
-        corrupted = true;
-        if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('storage:slot-list', e);
+    return _uvpAllowedSlots().map((slot) => {
+      const raw = _uvpLsGet(UVP_SAVE_KEYS.slot(slot));
+      const parsed = _uvpParseSlotRaw(raw);
+      if (parsed.status === 'ok') {
+        const env = parsed.envelope;
+        const info = { day: env.day || parsed.payload.worldDay || 1, scene: env.scene || (parsed.payload.meta ? parsed.payload.meta.sceneNumber : 0), kb: Number((raw.length / 1024).toFixed(1)), verified: true, savedAt: env.savedAt || null };
+        return { slot, occupied: true, corrupted: false, info };
       }
-      return { slot, occupied: Boolean(info), corrupted, info };
+      return { slot, occupied: false, corrupted: parsed.status !== 'empty', info: null };
     });
   },
   resetCampaignTransactional() {
     try {
       if (typeof window !== 'undefined' && window.UVP_STORE_EXT && typeof window.UVP_STORE_EXT.createPreResetSnapshot === 'function') {
         const snap = window.UVP_STORE_EXT.createPreResetSnapshot(state, Date.now());
-        if (typeof localStorage !== 'undefined') localStorage.setItem('uvp_pre_reset_backup', JSON.stringify(snap));
-        proDbSave(STORAGE_KEY + '_pre_reset', state);
+        if (typeof localStorage !== 'undefined') localStorage.setItem(UVP_SAVE_KEYS.preResetSnapshot, JSON.stringify(snap));
+        proDbSave(UVP_SAVE_KEYS.preReset, state);
       }
     } catch (e) {
       if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('storage:pre-reset', e);
@@ -2851,7 +2946,7 @@ const UVP_PERSISTENCE = {
     _UVP_PERSISTENCE_BOOT.needsIdbRecovery = false;
     _UVP_PERSISTENCE_BOOT.idbRecoveryPending = false;
     _UVP_PERSISTENCE_BOOT.recoveredFromIdb = false;
-    _uvpTrackIdb(proDbDelete(STORAGE_KEY + '_last_good'));
+    _uvpTrackIdb(proDbDelete(UVP_SAVE_KEYS.lastGood));
     saveState({ forceIdb: true });
     _uvpSafeRefreshUi();
     return { ok: true };
@@ -2867,11 +2962,16 @@ const UVP_PERSISTENCE = {
       idbName: PRO_IDB_NAME,
       schemaVersion: state ? state.schemaVersion : CURRENT_SCHEMA_VERSION,
       expectedSchemaVersion: CURRENT_SCHEMA_VERSION,
-      hasCorruptedBackup: typeof localStorage !== 'undefined' && Boolean(localStorage.getItem(STORAGE_KEY + '_corrupted_backup'))
+      hasCorruptedBackup: typeof localStorage !== 'undefined' && Boolean(localStorage.getItem(UVP_SAVE_KEYS.corruptedBackup))
     });
   }
 };
 if (typeof window !== 'undefined') window.UVP_PERSISTENCE = UVP_PERSISTENCE;
+// Migração única dos saves antigos no boot: depois dela só existe o formato uvp_slot_N.
+try { migrateLegacySaves(); } catch (e) {
+  _UVP_PERSISTENCE_BOOT.lastError = 'migração de slots: ' + String((e && e.message) || e);
+  if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('persistence:slot-migration', e);
+}
 
 // 3. Cold-archive compression (keeps active state lean without deleting facts)
 function archiveColdScenes(keepRecent = 50) {

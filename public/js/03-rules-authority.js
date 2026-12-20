@@ -538,13 +538,14 @@ function purgeFictionalTestScenes() {
   };
 
   // B01-I009 & B01-I032: Centralized StorageAdapter & keys
+  // As chaves de save vêm de UVP_SAVE_KEYS (01), dono único do formato.
   const storageKeys = Object.freeze({
-    main: 'uvp_state_v4',
-    slot1: 'uvp_slot_1',
-    slot2: 'uvp_slot_2',
-    slot3: 'uvp_slot_3',
+    main: UVP_SAVE_KEYS.main,
+    slot1: UVP_SAVE_KEYS.slot(1),
+    slot2: UVP_SAVE_KEYS.slot(2),
+    slot3: UVP_SAVE_KEYS.slot(3),
     prefs: 'uvp_ui_prefs_v1',
-    corruptBackup: 'uvp_corrupted_backup'
+    corruptBackup: UVP_SAVE_KEYS.corruptedBackup
   });
   const _memFallback = new Map();
   const storage = {
@@ -1761,16 +1762,13 @@ function purgeFictionalTestScenes() {
     UVP.storage.setJson(SLOT_META_KEY, all);
     return all[k];
   }
-  function duplicateSlot(fromSlot, toSlot) {
-    const srcKey = UVP.storage.keys['slot' + fromSlot];
-    const dstKey = UVP.storage.keys['slot' + toSlot];
-    if (!srcKey || !dstKey || srcKey === dstKey) return UVP.utils.result(false, false, 'invalid-slots');
-    const raw = UVP.storage.get(srcKey, null);
-    if (!raw) return UVP.utils.result(false, false, 'empty-source-slot');
-    UVP.storage.set(dstKey, raw);
+  /** Copia um slot para outro pelo caminho único de save (UVP_PERSISTENCE.copySlot). */
+  async function duplicateSlot(fromSlot, toSlot) {
+    const res = await window.UVP_PERSISTENCE.copySlot(fromSlot, toSlot);
+    if (!res.ok) return UVP.utils.result(false, false, res.reason || 'copy-failed');
     const meta = getSlotMeta(fromSlot);
     setSlotMeta(toSlot, { name: `${meta.name} (Cópia)`, desc: meta.desc });
-    return UVP.utils.result(true, true, '', { from: fromSlot, to: toSlot });
+    return UVP.utils.result(true, true, '', { from: res.from, to: res.to });
   }
 
   function pushAutoBackup(reason = 'manual', stateObj = null) {
@@ -1829,13 +1827,11 @@ function purgeFictionalTestScenes() {
     };
   }
 
+  /** Pacote de exportação de um slot: o estado salvo e o checksum do envelope único. */
   function exportSlotBundle(slotNum) {
-    const key = UVP.storage.keys['slot' + slotNum];
-    if (!key) return null;
-    const payload = UVP.storage.getJson(key, null);
-    if (!payload) return null;
-    const checksum = window.UVP_SEC ? window.UVP_SEC.computeFnv1a(JSON.stringify(payload)) : 'NO-CHK';
-    return { schemaVersion: '4.1.0', slot: Number(slotNum), meta: getSlotMeta(slotNum), checksum, payload };
+    const envelope = window.UVP_PERSISTENCE.readSlot(slotNum);
+    if (!envelope || envelope.slot !== Number(slotNum)) return null;
+    return { schemaVersion: '4.1.0', slot: envelope.slot, savedAt: envelope.savedAt || null, meta: getSlotMeta(slotNum), checksum: envelope.checksum, payload: envelope.payload };
   }
 
   function exportAllSlotsBundle() {
@@ -3712,7 +3708,7 @@ function purgeFictionalTestScenes() {
   function getSlotStorageKey(slotNum) {
     const n = Math.floor(Number(slotNum) || 1);
     const clamped = Math.max(1, Math.min(3, n));
-    return 'uvp_v4_slot_' + clamped;
+    return UVP_SAVE_KEYS.slot(clamped);
   }
 
   // B02-I049: Verificação de segurança da busca Cmd+K

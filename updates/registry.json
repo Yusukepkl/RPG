@@ -14,16 +14,16 @@
       "size": 398
     },
     "public/js/01-state-and-world-catalogs.js": {
-      "sha256": "81a76435212002bdafb40fde6e6421614b984c25f1a8ab2e4416a25392e157aa",
-      "size": 191841
+      "sha256": "f48f1305c6d0c283ad3b0c7ea8ce7f359066cd2d97e9646fc8a7a6825c0067d3",
+      "size": 197361
     },
     "public/js/02-rules-and-power-catalogs.js": {
-      "sha256": "d73014b36754ee39057774cd4a5f60e3efd1c5176d7e99f3056b4c1bfc80dcf0",
-      "size": 494550
+      "sha256": "1e91ffccd4815f7ed18dab157aec08573ab251377de65f7c90ac0b0d7bd093d1",
+      "size": 493396
     },
     "public/js/03-rules-authority.js": {
-      "sha256": "b42d4e550af5f5743417054af68b968aaed6cd46202a02152cc8a55ab91411a8",
-      "size": 241917
+      "sha256": "70f52e58ccdf1087ee900ffa644581d084d51be8e00b14bab64a969d9e070175",
+      "size": 241946
     },
     "public/js/04-core-engines.js": {
       "sha256": "f7a9b8100d4546cdc074ee60c2ccf6cd6d7503118aaa933d20ae5a35c6c6742f",
