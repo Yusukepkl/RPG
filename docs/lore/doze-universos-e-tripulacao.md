@@ -5,6 +5,10 @@ sistema de poder funciona, até onde ele vai e como convive com os outros no
 **mundo único de One Piece**. Também define as 12 funções da tripulação no formato
 **Classe/Subclasse**.
 
+> **Outros documentos de lore:** [`personagens-das-obras.md`](personagens-das-obras.md)
+> (personagens das obras no mundo) e [`mapa-e-ilhas.md`](mapa-e-ilhas.md) (regiões,
+> perigo e ilhas).
+>
 > **Fonte de verdade dos números:** `POWER_SYSTEMS_12`, `POWER_NATURES`,
 > `POWER_NATURE_MATRIX`, `POWER_NULLIFIERS` e `POWER_STAGES` em
 > `public/js/02-rules-and-power-catalogs.js` (aplicados por `UVP_POWER_ENGINE` em
@@ -516,31 +520,13 @@ classe, afinidade e rank.
 | ANT-05 Irmão Caelo | Conventos de Barreiras (Jujutsu) | Especialista/Exorcista (renegado) | Energia Amaldiçoada (est. 4) | A | Quer romper barreiras e soltar maldições. |
 | ANT-06 Sombra do Cais | Portos de Detetives (DC) | Vigia/Infiltrador | Arsenal do Vigilante (est. 3) | B | Vigilante ambíguo de beco. |
 
-### 8.4 Figuras de obras existentes (`CANON_CORE_CHARACTERS` e `fig-*`)
+### 8.4 Personagens das obras
 
-Continuam como **convidadas raras**: entram primeiro como rumor e quase nunca
-aparecem em cena. Os textos delas no código devem ser paráfrases curtas, sem
-falas copiadas. `fig-1` a `fig-4` repetem `CH-0001` a `CH-0004`: a proposta é
-deixar uma entrada só por figura.
-
-| Figura | Tradição | Classe/Subclasse | Afinidade | Rank |
-|---|---|---|---|---|
-| CH-0001 Sasuke Uchiha | Clãs de Selos (Naruto) | Combatente/Espadachim | Chakra (est. 5) | SS |
-| CH-0005 Naruto Uzumaki | Clãs de Selos (Naruto) | Capitão/Lutador | Chakra (est. 5) | SSS |
-| CH-0006 Itachi Uchiha | Clãs de Selos (Naruto) | Vigia/Infiltrador | Chakra (est. 5) | SS |
-| CH-0002 Satoru Gojo | Conventos de Barreiras (Jujutsu) | Especialista/Exorcista | Energia Amaldiçoada (est. 5) | SSS |
-| CH-0007 Ryomen Sukuna | Conventos de Barreiras (Jujutsu) | Combatente/Lutador | Energia Amaldiçoada (est. 5) | SSS |
-| CH-0003 Yami Sukehiro | Reinos de Grimórios (Black Clover) | Capitão/Espadachim | Mana (est. 5) | SS |
-| CH-0008 Asta | Reinos de Grimórios (Black Clover) | Combatente/Espadachim | Mana (Anti-Magia, est. 4) | S |
-| CH-0004 Logan | Atóis dos Despertos (X-Men) | Vigia/Caçador | Fator Mutante (est. 4) | S |
-| CH-0009 Shanks | Corsários (One Piece) | Capitão/Espadachim | Haki (est. 5) | SSS |
-| CH-0010 Dracule Mihawk | Corsários (One Piece) | Combatente/Espadachim | Haki (est. 5) | SSS |
-| fig-5 Capitã Vespera (original) | Corsários (One Piece) | Capitão/Duelista | Haki (est. 3) | A |
-| fig-6 Kairo da Forja Negra (original) | Serras da Respiração (Demon Slayer) | Inventor/Armeiro | Respiração (est. 3) | B |
-
-Sete tradições (Bleach, HxH, Demon Slayer, Dragon Ball, Berserk, FMA e DC) não
-têm figura de obra. Elas já estão cobertas pelos NPCs originais de 8.2 e 8.3, então
-não é preciso criar figuras de obra novas.
+**Substituído.** Os personagens das obras deixaram de ser só rumor: agora vivem no
+mundo, protagonistas e secundários, cada um com região-base, rank e eventos raros
+de aparição fora dela. O catálogo está em
+[`personagens-das-obras.md`](personagens-das-obras.md). O mapa, as regiões e o
+background das ilhas estão em [`mapa-e-ilhas.md`](mapa-e-ilhas.md).
 
 ### 8.5 Gerador procedural (`generateCharacters2000` em `02`)
 
