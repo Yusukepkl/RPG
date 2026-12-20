@@ -380,8 +380,8 @@ dos mangues (marco 19).
 | 13 | A cidade dos estaleiros e a ilha judicial | Grand Line | O bando enfrenta o governo para resgatar Robin; Franky entra; o navio novo nasce. | Robin, Franky, guerra declarada ao governo |
 | 14 | O navio fantasma | Grand Line | Um senhor da guerra que rouba sombras cai; Brook entra; Kuma aparece. | Brook |
 | 15 | O arquipélago dos mangues | Grand Line | Luffy agride um nobre do mundo; Kuma separa o bando. | Todo o bando separado |
-| 16 | A prisão submarina | Grand Line (prisão) | Luffy invade a grande prisão para salvar o irmão; fuga em massa. | Vários presos soltos |
-| 17 | A ilha das guerreiras | Calm Belt | Luffy passa pela ilha da imperatriz pirata a caminho da prisão. | — |
+| 16 | A ilha das guerreiras | Calm Belt | Luffy passa pela ilha da imperatriz pirata a caminho da prisão. | — |
+| 17 | A prisão submarina | Grand Line (prisão) | Luffy invade a grande prisão para salvar o irmão; fuga em massa. | Vários presos soltos |
 | 18 | A guerra no QG da Marinha | Grand Line (QG) | Guerra total entre Marinha e um imperador; o irmão do Luffy morre. | Mundo inteiro (manchete máxima) |
 | 19 | O reencontro | Grand Line | Depois do treino, o bando se reúne mais forte e parte. | Ranks do bando sobem |
 | 20 | A ilha dos homens-peixe | Ilha dos Homens-Peixe | Golpe de homens-peixe radicais é derrotado. | — |
