@@ -6,8 +6,9 @@ sistema de poder funciona, até onde ele vai e como convive com os outros no
 **Classe/Subclasse**.
 
 > **Outros documentos de lore:** [`personagens-das-obras.md`](personagens-das-obras.md)
-> (personagens das obras no mundo) e [`mapa-e-ilhas.md`](mapa-e-ilhas.md) (regiões,
-> perigo e ilhas).
+> (personagens das obras no mundo), [`mapa-e-ilhas.md`](mapa-e-ilhas.md) (regiões,
+> perigo e ilhas) e [`faccoes-e-bandos.md`](faccoes-e-bandos.md) (facções, agendas e
+> tripulações rivais).
 >
 > **Fonte de verdade dos números:** `POWER_SYSTEMS_12`, `POWER_NATURES`,
 > `POWER_NATURE_MATRIX`, `POWER_NULLIFIERS` e `POWER_STAGES` em
