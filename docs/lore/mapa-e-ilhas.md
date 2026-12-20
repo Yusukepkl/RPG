@@ -21,16 +21,18 @@ cheias de Reis do Mar) cercam a Grand Line dos dois lados.
 | **North Blue** | Um dos quatro mares | Calmo e frio | D a B | Névoa, clãs de selos, dojôs de espada, fortalezas de guerra. |
 | **South Blue** | Um dos quatro mares | Calmo, quente e vulcânico | D a B | Forjas, minas, oficinas de alquimia, serras de caçadores. |
 | **Grand Line (Paraíso)** | Primeira metade da Grand Line | Perigosa | B a S | Clima que mata, Log Pose obrigatório, reinos grandes, Marinha forte. |
-| **Ilha dos Homens-Peixe** | No fundo do mar, sob a Red Line | Perigosa | B a S | Passagem submarina entre as duas metades da Grand Line; reino de homens-peixe e sereias. |
-| **Novo Mundo** | Segunda metade da Grand Line | Extremamente perigoso | S a SSS | Imperadores, lendas, monstros; um erro custa o navio. |
+| **Ilha dos Homens-Peixe** | No fundo do mar, sob a Red Line | Perigosa | B a A | Passagem submarina entre as duas metades da Grand Line; reino de homens-peixe e sereias. |
+| **Novo Mundo** | Segunda metade da Grand Line | Extremamente perigoso | A a SSS | Imperadores, lendas, monstros; um erro custa o navio. |
 | **Ilhas do Céu** | Sobre nuvens densas, acima da Grand Line e do Novo Mundo | Perigosa | B a SS | Povos celestes, templos de ki, ilhas de nuvem; acesso por correntes ascendentes. |
-| **Portal do Inferno** | Ilha GL-013, Fenda Rubra, na Grand Line | Extremo | S a SSS | A única porta conhecida para o Inferno, selada e vigiada. |
-| **Inferno** | Abaixo da Fenda Rubra | Mortal | SSS | Maldições antigas, demônios, apóstolos e almas condenadas. |
+| **Portal do Inferno** | Ilha GL-013, Fenda Rubra, na Grand Line | Extremo | S a SS | A única porta conhecida para o Inferno, selada e vigiada. |
+| **Inferno** | Abaixo da Fenda Rubra | Mortal | SS a SSS | Maldições antigas, demônios, apóstolos e almas condenadas. |
 
 **O Inferno é um lugar deste mundo**, não outro universo. Fica nas profundezas sob a
 Fenda Rubra e só se chega pela ilha-portal. Ninguém volta igual. As Ilhas
 Secretas e Lendárias continuam existindo como tipos especiais de ilha dentro das
-regiões acima.
+regiões acima, com a faixa de rank do mar e teto um ou dois ranks acima.
+
+Essas faixas são as mesmas de `REGION_DIFFICULTY` (Pacote I da auditoria).
 
 ## 2. Onde cada universo tem suas ilhas
 
@@ -122,7 +124,7 @@ Hoje o gerador usa 7 culturas antigas e marca toda ilha que não é de One Piece
   barreira e caçadores de demônios.
 - **Inferno:** terra de cinza e fogo frio sob a fenda. Maldições, demônios e
   apóstolos são nativos; as regras de natureza de energia valem como em qualquer
-  lugar. Só entra quem tem rank S ou mais, e o custo de sair é sempre alto.
+  lugar. Só entra quem tem rank SS ou mais, e o custo de sair é sempre alto.
 
 ## 4. As 12 ilhas prontas (`DB.locations`)
 
@@ -137,7 +139,7 @@ traço cultural.
 | LOC-004 Cidadela da Forja Salgada | South Blue | C–B | Respiração (Demon Slayer) | Forja solar e operários que treinam o fôlego. A médica usa remédios de alquimia. |
 | LOC-005 Escarpa das Três Bibliotecas | Grand Line | B–A | Grimórios (Black Clover) | A filosofia do Grimório Aberto vira a regra de um reino de magos. |
 | LOC-006 Atol de Cinza-Branca | Grand Line | B–A | Conventos (Jujutsu) | O silêncio ao anoitecer existe porque falar alto alimenta maldições. |
-| LOC-007 Cidadela da Fenda Rubra | Portal do Inferno | S–SSS | Ferro Negro (Berserk) | Sentinelas de aço consagrado. O rank sobe de C para S–SSS por ser o portal. |
+| LOC-007 Cidadela da Fenda Rubra | Portal do Inferno | S–SS | Ferro Negro (Berserk) | Sentinelas de aço consagrado. O rank sobe de C para S–SS por ser o portal. |
 | LOC-008 Refúgio de Raiz-Dura | Grand Line | B | Despertos (X-Men) | O Pacto do Sangue Mutável protege despertos de caçadores. |
 | LOC-009 Nuvem-de-Âmbar | Ilhas do Céu | A | Ki (Dragon Ball) | Templo de ki numa ilha de nuvem; o medo de pólvora continua. |
 | LOC-010 Bastilha de Escória | Novo Mundo | S | Caçadores (HxH) | Arena de respeito prático; fama falsa morre no primeiro combate. |

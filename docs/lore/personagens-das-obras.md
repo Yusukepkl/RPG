@@ -15,9 +15,9 @@ citar frases da obra.
 As regiões, o perigo e os ranks de cada uma estão em
 [`mapa-e-ilhas.md`](mapa-e-ilhas.md#1-as-regiões). Em resumo: East Blue é o mar
 mais calmo (E a C); West, North e South Blue são calmos (E a B); a Grand Line
-(Paraíso), a Ilha dos Homens-Peixe e as Ilhas do Céu são perigosas (B a S ou SS);
-o Novo Mundo é extremamente perigoso (S a SSS); o Portal do Inferno e o Inferno
-são mortais (S a SSS).
+(Paraíso) é perigosa (B a S), a Ilha dos Homens-Peixe vai de B a A e as Ilhas do
+Céu de B a SS; o Novo Mundo é extremamente perigoso (A a SSS); o Portal do Inferno
+(S a SS) e o Inferno (SS a SSS) são mortais.
 
 **Regras de lugar:**
 
@@ -62,7 +62,7 @@ para não competir com a tripulação do jogador (decisão a confirmar com o Jho
 | Smoker | Capitão/Combatente | Akuma Logia (est. 3) + Haki | A | Grand Line | Caçador de piratas da Marinha na porta da Grand Line. |
 | Crocodile | Capitão/Estrategista | Akuma Logia (est. 4) | S | Grand Line | Corsário do governo que conspira por um reino do deserto. |
 | Enel | Especialista/Tirano | Akuma Logia (est. 4) | S | Ilhas do Céu | Se diz deus de uma ilha do céu e ouve tudo o que se fala nela. |
-| Jinbe | Timoneiro/Lutador | — (homem-peixe) + Haki (est. 4) | S | Ilha dos Homens-Peixe | Mestre de caratê de homem-peixe, respeitado nos dois lados da Red Line. |
+| Jinbe | Timoneiro/Lutador | — (homem-peixe) + Haki (est. 4) | A | Ilha dos Homens-Peixe | Mestre de caratê de homem-peixe, respeitado nos dois lados da Red Line. |
 | Bartholomew Kuma | Especialista/Combatente | Akuma Paramecia (est. 4) | S | Grand Line | Gigante calado que serve ao governo por motivos ocultos. |
 | Trafalgar Law | Capitão/Médico | Akuma Paramecia (est. 4) + Haki | S | Grand Line | Cirurgião pirata frio, sempre com um plano longo. |
 | Eustass Kid | Capitão/Brutamontes | Akuma Paramecia (est. 4) + Haki | S | Grand Line | Capitão violento que atrai metal e briga. |
