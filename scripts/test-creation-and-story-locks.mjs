@@ -62,7 +62,7 @@ t('CRE-02: validação recusa nome vazio, idade fora da faixa, fruta não sortea
     const cc = window.UVP_CHARACTER_CREATION;
     const draw = cc.drawFruitOptions(${SEEDED_RAND});
     const fruit = draw.Paramecia[0].value;
-    const base = { name: 'Rui', age: 18, description: 'Pescador teimoso.', mode: 'fruta_e_afinidade', affinityId: 'haki', fruit };
+    const base = { name: 'Rui', age: 18, description: 'Pescador teimoso.', classId: 'navegador', subclass: '', mode: 'fruta_e_afinidade', affinityId: 'haki', fruit };
     return {
       ok: cc.validateCreation(base, draw),
       noName: cc.validateCreation(Object.assign({}, base, { name: '  ' }), draw).ok,
@@ -71,7 +71,13 @@ t('CRE-02: validação recusa nome vazio, idade fora da faixa, fruta não sortea
       fakeFruit: cc.validateCreation(Object.assign({}, base, { fruit: 'Logia — Fruta Inventada' }), draw).ok,
       noFruit: cc.validateCreation(Object.assign({}, base, { fruit: '' }), draw).ok,
       akumaAsAffinity: cc.validateCreation(Object.assign({}, base, { affinityId: 'akuma_no_mi' }), draw).ok,
-      onlyAffinity: cc.validateCreation({ name: 'Rui', age: 18, mode: 'so_afinidade', affinityId: 'chakra', fruit: 'ignorada' }, draw),
+      onlyAffinity: cc.validateCreation({ name: 'Rui', age: 18, classId: 'medico', mode: 'so_afinidade', affinityId: 'chakra', fruit: 'ignorada' }, draw),
+      noClass: cc.validateCreation(Object.assign({}, base, { classId: '' }), draw).ok,
+      captainClass: cc.validateCreation(Object.assign({}, base, { classId: 'capitao', subclass: 'Duelista' }), draw).ok,
+      fighterNoSub: cc.validateCreation(Object.assign({}, base, { classId: 'combatente', subclass: '' }), draw).ok,
+      fighterSub: cc.validateCreation(Object.assign({}, base, { classId: 'combatente', subclass: 'Espadachim' }), draw),
+      wrongSub: cc.validateCreation(Object.assign({}, base, { classId: 'navegador', subclass: 'Espadachim' }), draw).ok,
+      classes: cc.listClasses().map(c => c.id),
       longDesc: cc.validateCreation(Object.assign({}, base, { description: 'x'.repeat(cc.rules().descriptionMax + 1) }), draw).ok,
       affinities: cc.listAffinities().length
     };
@@ -87,6 +93,15 @@ t('CRE-02: validação recusa nome vazio, idade fora da faixa, fruta não sortea
   assert.equal(r.onlyAffinity.data.fruit, null, 'modo só afinidade ignora fruta');
   assert.equal(r.longDesc, false);
   assert.equal(r.affinities, 12);
+  // Classe na criação (Pacote A1): uma das 11, nunca Capitão; Combatente pede subclasse da lista.
+  assert.equal(r.noClass, false, 'sem classe não começa');
+  assert.equal(r.captainClass, false, 'Capitão é o cargo, não a classe do jogador');
+  assert.equal(r.fighterNoSub, false, 'Combatente precisa de subclasse');
+  assert.equal(r.fighterSub.ok, true);
+  assert.equal(r.fighterSub.data.subclass, 'Espadachim');
+  assert.equal(r.wrongSub, false, 'subclasse de outra classe é recusada');
+  assert.equal(r.classes.length, 11);
+  assert.ok(!r.classes.includes('capitao'));
 });
 
 t('CRE-03: startCampaign cria ficha neutra (sem bando, navio ou recrutas), idade travada, idempotente', () => {
@@ -95,7 +110,7 @@ t('CRE-03: startCampaign cria ficha neutra (sem bando, navio ou recrutas), idade
     const cc = window.UVP_CHARACTER_CREATION;
     const draw = cc.drawFruitOptions(${SEEDED_RAND});
     const fruit = draw.Zoan[1].value;
-    const input = { name: 'Rui Maré', age: 22, description: 'Ex-arpoador.', mode: 'fruta_e_afinidade', affinityId: 'chakra', fruit };
+    const input = { name: 'Rui Maré', age: 22, description: 'Ex-arpoador.', classId: 'combatente', subclass: 'Espadachim', mode: 'fruta_e_afinidade', affinityId: 'chakra', fruit };
     const first = cc.startCampaign(input, draw);
     const second = cc.startCampaign(input, draw);
     const ps = window.UVP_POWER_ENGINE.getPowerSheet();
@@ -109,6 +124,11 @@ t('CRE-03: startCampaign cria ficha neutra (sem bando, navio ou recrutas), idade
       ageAfterTamper: state.captainCanon.age, metaAgeAfterTamper: state.meta.captainAge,
       description: state.captainCanon.description, powerMode: state.captainCanon.powerMode,
       affinity: ps && ps.affinityId, fruitName: ps && ps.fruit && ps.fruit.name,
+      pendingFruitName: ps && ps.pendingFruit && ps.pendingFruit.name,
+      systems: ps ? ps.systems.map(x => x.id) : [],
+      crewClass: state.captainCanon.crewClass,
+      arc1: window.UVP_ARC1.status() && window.UVP_ARC1.status().status,
+      rival: state.rivalCrew && state.rivalCrew.estado,
       title: state.currentScene && state.currentScene.title,
       journal: state.journal.filter(j => /Início de Rui Maré/.test(j.text)).length,
       retiredKeys: ['recruitOrder', 'maxCombatants', 'futureShipName', 'futureEpithetsCanon'].filter(k => k in state.captainCanon)
@@ -130,7 +150,12 @@ t('CRE-03: startCampaign cria ficha neutra (sem bando, navio ou recrutas), idade
   assert.equal(r.description, 'Ex-arpoador.');
   assert.equal(r.powerMode, 'fruta_e_afinidade');
   assert.equal(r.affinity, 'chakra');
-  assert.ok(r.fruitName, 'fruta escolhida vai para a ficha');
+  assert.ok(!r.fruitName, 'a fruta escolhida não é comida na criação');
+  assert.ok(r.pendingFruitName, 'a fruta escolhida fica guardada para o fim do arco 1');
+  assert.deepEqual(r.systems, ['chakra'], 'até o fim do arco 1 o capitão luta só com a afinidade');
+  assert.equal(r.crewClass, 'Combatente/Espadachim');
+  assert.equal(r.arc1, 'ativo', 'o arco 1 começa junto com a campanha');
+  assert.equal(r.rival, 'rival', 'a tripulação rival já está escolhida, ainda como rival');
   assert.match(r.title, /^O primeiro dia em /);
   assert.deepEqual(r.retiredKeys, []);
 });

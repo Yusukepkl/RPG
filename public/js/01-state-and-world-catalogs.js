@@ -157,7 +157,7 @@ const RANDOM_EVENTS_POOL = [
   // Eventos comuns / ativos no dia a dia do mar (combate, inimigo, tripulante, aliado)
   { kind: 'combate', weight: 26, label: 'Combate', title: 'Choque curto sem dados', desc: 'Um bote hostil ou patrulha menor cruza a rota e exige resposta imediata.', effect: (st) => { if (st.currentScene) { st.currentScene.combatState = { active: true, enemy: 'Escolta menor hostil', position: 'Flanco de bombordo, distância curta', cover: 'Amurada e caixotes', bodyCost: 'Cansaço leve e arranhões', escapePrice: 'Soltar vela e deixar rastro' }; } st.meta.hull = Math.max(20, st.meta.hull - 3); st.meta.berries += 4000; return 'Combate curto registrado (+4.000 B$ de saque, -3% casco)'; } },
   { kind: 'inimigo', weight: 20, label: 'Inimigo', title: 'Olheiro de facção na rota', desc: 'Um vigia observa a bandeira e avisa a facção mais próxima.', effect: (st) => { const f = st.factions[Math.floor(Math.random() * st.factions.length)]; if (f) { f.heat = Math.min(5, f.heat + 1); f.lastAction = `Olheiro marcou atividade no Dia ${st.worldDay}.`; } return `Calor +1 em ${f ? f.name : 'facção'}`; } },
-  { kind: 'tripulante', weight: 18, label: 'Tripulante Novo', title: 'Andarilho buscando embarque', desc: 'Um especialista jovem pede vaga com sonho próprio e limite real.', effect: (st) => { const roles = ['Carpinteiro', 'Navegador', 'Médico', 'Atirador', 'Cozinheiro', 'Espadachim']; const r = roles[Math.floor(Math.random() * roles.length)]; const v = nextUniqueVoice(); if (!st.recruitCandidates) st.recruitCandidates = []; const nm = `Candidato ${r} #${st.recruitCandidates.length + 1}`; st.recruitCandidates.unshift({ id: 'rc-' + Date.now(), name: nm, role: r, voiceActor: v.actor, timbre: v.timbre, cost: 'Consumo de comida e arco pessoal' }); return `Candidato pronto em Tripulação/Navio: ${nm}`; } },
+  { kind: 'tripulante', weight: 18, label: 'Tripulante Novo', title: 'Andarilho buscando embarque', desc: 'Alguém capaz pede vaga com sonho próprio e limite real.', effect: (st) => { const eng = (typeof window !== 'undefined') ? window.UVP_PROCEDURAL_ENGINE : null; if (!eng || typeof eng.generateCrewCandidate !== 'function') return 'Ninguém pediu vaga hoje.'; const r = eng.generateCrewCandidate({ salt: 'mundo-vivo-' + (st.worldDay || 1) }); return (r && r.ok && r.candidate) ? `${r.candidate.name} (${r.candidate.role}) procura embarque; o convite acontece numa cena.` : 'Ninguém com função que caiba no bando pediu vaga.'; } },
   { kind: 'aliado', weight: 14, label: 'Aliado', title: 'Informante discreto', desc: 'Um contato oferece informação útil e entra para a rede do bando.', effect: (st) => {
     // Gente de verdade do lugar (gerador do Pacote N), não "Aliado #n": nome, ofício e relação +4.
     const seq = (st.npcs || []).length + 1;
@@ -1222,9 +1222,34 @@ let state = loadState();
 // apelido: ler devolve o dia do relógio e escrever grava no relógio.
 // Avançar o tempo é feito só por UVP_WORLD_SIM.advanceDays(n, motivo) (módulo 11);
 // pulseLivingWorld (04) apenas chama advanceDays(1).
+// A hora do dia (Pacote A1) mora no mesmo relógio, em worldSim.minute (0..1439).
+// state.sceneTimeHour ("HH:MM") é apelido dela. As horas andam só por
+// UVP_WORLD_SIM.advanceHours, que vira o dia pelo advanceDays ao passar da meia-noite.
 const UVP_CLOCK = (function createUvpClock() {
   // Dia guardado aqui enquanto state.enginesV6 ainda não existe (início do jogo, saves antigos).
   let fallbackDay = 1;
+  // Minuto do dia nas mesmas condições (o jogo começa às 06:00, com a maré da manhã).
+  const START_MINUTE = 6 * 60;
+  let fallbackMinute = START_MINUTE;
+
+  function normalizeMinute(n) {
+    const m = Math.floor(Number(n));
+    return Number.isFinite(m) ? ((m % 1440) + 1440) % 1440 : START_MINUTE;
+  }
+
+  /** "HH:MM" de um minuto do dia. */
+  function formatMinute(m) {
+    const x = normalizeMinute(m);
+    return String(Math.floor(x / 60)).padStart(2, '0') + ':' + String(x % 60).padStart(2, '0');
+  }
+
+  /** Minuto do dia de um texto "HH:MM" (ou null se não for hora). */
+  function parseHour(text) {
+    const mt = String(text || '').match(/^(\d{1,2}):(\d{2})$/);
+    if (!mt) return null;
+    const h = Number(mt[1]), mi = Number(mt[2]);
+    return (h < 24 && mi < 60) ? h * 60 + mi : null;
+  }
 
   function normalizeDay(n) {
     const d = Math.floor(Number(n));
@@ -1244,6 +1269,7 @@ const UVP_CLOCK = (function createUvpClock() {
    */
   function install(target) {
     if (!target || typeof target !== 'object') return false;
+    installHour(target);
     const desc = Object.getOwnPropertyDescriptor(target, 'worldDay');
     if (desc && typeof desc.get === 'function' && desc.get.__uvpClock) return true;
     const current = desc && 'value' in desc ? desc.value : undefined;
@@ -1274,6 +1300,65 @@ const UVP_CLOCK = (function createUvpClock() {
     return true;
   }
 
+  /**
+   * Instala state.sceneTimeHour como apelido de worldSim.minute. Saves antigos guardavam só o
+   * texto da hora: ele vira o minuto inicial do relógio.
+   */
+  function installHour(target) {
+    const desc = Object.getOwnPropertyDescriptor(target, 'sceneTimeHour');
+    if (desc && typeof desc.get === 'function' && desc.get.__uvpClock) return;
+    const legacy = desc && 'value' in desc ? parseHour(desc.value) : null;
+    const ws0 = simClockOf(target);
+    if (ws0 && typeof ws0.minute === 'number' && Number.isFinite(ws0.minute)) fallbackMinute = normalizeMinute(ws0.minute);
+    else if (legacy !== null) fallbackMinute = legacy;
+    if (ws0) ws0.minute = fallbackMinute;
+    const getter = function () {
+      const ws = simClockOf(target);
+      if (ws) {
+        if (typeof ws.minute !== 'number' || !Number.isFinite(ws.minute)) ws.minute = fallbackMinute;
+        fallbackMinute = normalizeMinute(ws.minute);
+      }
+      return formatMinute(fallbackMinute);
+    };
+    getter.__uvpClock = true;
+    Object.defineProperty(target, 'sceneTimeHour', {
+      configurable: true,
+      enumerable: true,
+      get: getter,
+      // Escrita direta de texto só é aceita como migração (hora válida); o tempo anda por advanceHours.
+      set(v) {
+        const m = parseHour(v);
+        if (m === null) return;
+        fallbackMinute = m;
+        const ws = simClockOf(target);
+        if (ws) ws.minute = m;
+      }
+    });
+  }
+
+  /** @returns {number} minuto do dia (0..1439) */
+  function getMinute() {
+    if (typeof state === 'undefined' || !state) return fallbackMinute;
+    install(state);
+    const ws = simClockOf(state);
+    if (ws && typeof ws.minute === 'number') fallbackMinute = normalizeMinute(ws.minute);
+    return fallbackMinute;
+  }
+
+  /**
+   * Põe o relógio num minuto do dia. Só para o advanceHours (módulo 11), reinício e testes.
+   * @param {number} m minuto do dia
+   */
+  function setMinute(m) {
+    fallbackMinute = normalizeMinute(m);
+    if (typeof state !== 'undefined' && state) {
+      install(state);
+      const ws = simClockOf(state);
+      if (ws) ws.minute = fallbackMinute;
+    }
+    return fallbackMinute;
+  }
+
   /** @returns {number} o dia atual do mundo (1 ou mais) */
   function getDay() {
     if (typeof state === 'undefined' || !state) return fallbackDay;
@@ -1293,7 +1378,7 @@ const UVP_CLOCK = (function createUvpClock() {
     return state.worldDay;
   }
 
-  return Object.freeze({ install, getDay, setDay });
+  return Object.freeze({ install, getDay, setDay, getMinute, setMinute, formatMinute, parseHour, START_MINUTE });
 })();
 UVP_CLOCK.install(state);
 if (typeof window !== 'undefined') window.UVP_CLOCK = UVP_CLOCK;

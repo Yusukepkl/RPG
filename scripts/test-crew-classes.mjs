@@ -278,7 +278,11 @@ t('CC-09: procurar companhia pela cena traz candidato com classe; Mina vem com a
       found: found.length, foundClassOk: found.every(c => ids.includes(c.classId)),
       mina: mina.ok ? [mina.candidate.classId, mina.candidate.subclass, mina.candidate.affinityId] : null,
       manyOk: many.length > 0 && many.every(c => ids.includes(c.classId)),
-      affinityOk: many.every(c => c.affinityId === null || CREW_CLASSES.find(k => k.id === c.classId).affinities.includes(c.affinityId))
+      // Candidato é um NPC do Pacote N: a afinidade vem da tradição de origem (ou nenhuma).
+      affinityOk: many.every(c => c.affinityId === null || POWER_SYSTEMS_12.some(sys => sys.id === c.affinityId)),
+      // Todo candidato é uma pessoa conhecida (state.npcs) e cabe no bando pela regra de classes.
+      allKnown: many.every(c => Boolean(window.UVP_NPC_ENGINE.findKnown(c.npcId))),
+      noPlaceholderName: many.every(c => !/#\d|Candidato /.test(c.name))
     };
   })()`);
   assert.ok(r.found >= 1, 'a cena apresenta alguém');
@@ -286,6 +290,8 @@ t('CC-09: procurar companhia pela cena traz candidato com classe; Mina vem com a
   assert.deepEqual(r.mina, ['inventor', 'Alquimista', 'alquimia']);
   assert.equal(r.manyOk, true);
   assert.equal(r.affinityOk, true);
+  assert.equal(r.allKnown, true, 'candidato entra em state.npcs');
+  assert.equal(r.noPlaceholderName, true, 'nada de "Candidato X #n"');
 });
 
 t('CC-10: rivais recebem Classe/Subclasse e afinidade da lore sem apagar o que a história já definiu', () => {
@@ -331,6 +337,74 @@ t('CC-11: narração recebe a tripulação como texto e a ficha mostra Classe/Su
   assert.equal(r.classId, 'navegador');
   assert.equal(r.panel, true);
   assert.equal(r.panelNav, true);
+});
+
+t('CC-12: regra do bando — Classe/Subclasse única e no máximo 2 da mesma classe (o capitão conta)', () => {
+  const sb = boot();
+  const r = run(sb, `(() => {
+    const M = ${MEMBER};
+    state.captainCanon.classId = 'combatente';
+    state.captainCanon.subclass = 'Espadachim';
+    state.crew = [];
+    state.recruitCandidates = [
+      M('c1', 'Duda', 'Combatente/Espadachim', { classId: 'combatente', subclass: 'Espadachim' }),
+      M('c2', 'Lia', 'Combatente/Lutador', { classId: 'combatente', subclass: 'Lutador' }),
+      M('c3', 'Teo', 'Combatente/Atirador', { classId: 'combatente', subclass: 'Atirador' }),
+      M('c4', 'Bia', 'Navegador/Cartógrafo', { classId: 'navegador', subclass: 'Cartógrafo' }),
+      M('c5', 'Rafa', 'Navegador/Cartógrafo', { classId: 'navegador', subclass: 'Cartógrafo' }),
+      M('c6', 'Ivo', 'Capitão/Duelista', { classId: 'capitao', subclass: 'Duelista' })
+    ];
+    const ce = window.UVP_CREW_ENGINE;
+    const sameAsCaptain = ce.recruitCandidate('c1');
+    const second = ce.recruitCandidate('c2');
+    const third = ce.recruitCandidate('c3');
+    const nav = ce.recruitCandidate('c4');
+    const navTwin = ce.recruitCandidate('c5');
+    const captainClass = ce.recruitCandidate('c6');
+    const slots = ce.openClassSlots();
+    const swap = ce.setMemberClass('c4', 'combatente', 'Brutamontes', 'Treino');
+    return {
+      sameAsCaptain: [sameAsCaptain.ok, sameAsCaptain.blockedByRule], second: second.ok,
+      third: [third.ok, third.blockedByRule], nav: nav.ok, navTwin: [navTwin.ok, navTwin.blockedByRule],
+      captainClass: [captainClass.ok, captainClass.blockedByRule],
+      crew: state.crew.map(m => m.name), stillWaiting: state.recruitCandidates.map(c => c.id).sort(),
+      combatenteOpen: slots.some(x => x.classId === 'combatente'),
+      navOpen: (slots.find(x => x.classId === 'navegador') || { subclasses: [] }).subclasses,
+      swap: [swap.ok, swap.blockedByRule]
+    };
+  })()`);
+  assert.deepEqual(r.sameAsCaptain, [false, 'CLASS_SUBCLASS_TAKEN'], 'Combatente/Espadachim já é o capitão');
+  assert.equal(r.second, true, 'segunda pessoa da classe Combatente, com outra subclasse, entra');
+  assert.deepEqual(r.third, [false, 'CLASS_FULL'], 'terceiro Combatente não entra (máximo 2, capitão incluído)');
+  assert.equal(r.nav, true);
+  assert.deepEqual(r.navTwin, [false, 'CLASS_SUBCLASS_TAKEN']);
+  assert.deepEqual(r.captainClass, [false, 'CLASS_CAPTAIN_ONLY']);
+  assert.deepEqual(r.crew, ['Lia', 'Bia']);
+  assert.deepEqual(r.stillWaiting, ['c1', 'c3', 'c5', 'c6'], 'recusado continua como encontro, sem perder nada');
+  assert.equal(r.combatenteOpen, false);
+  assert.deepEqual(r.navOpen, ['Meteorologista', 'Astrônomo']);
+  assert.deepEqual(r.swap, [false, 'CLASS_FULL'], 'trocar de classe também segue a regra');
+});
+
+t('CC-13: a classe do capitão rende a bordo, mas o apoio de combate vem só dos outros', () => {
+  const sb = boot();
+  const r = run(sb, `(() => {
+    state.crew = [];
+    state.captainCanon.classId = null;
+    const none = window.UVP_CREW_ENGINE.getCrewModifiers();
+    state.captainCanon.classId = 'navegador';
+    state.captainCanon.subclass = 'Cartógrafo';
+    const nav = window.UVP_CREW_ENGINE.getCrewModifiers();
+    state.captainCanon.classId = 'combatente';
+    state.captainCanon.subclass = 'Lutador';
+    const fighter = window.UVP_CREW_ENGINE.getCrewModifiers();
+    return { none: none.voyageDaysMult, nav: nav.voyageDaysMult, navWeather: nav.weatherRiskMult, fighterSupport: fighter.crewSupportPct, roster: window.UVP_CREW_ENGINE.crewRoster().map(x => x.classId) };
+  })()`);
+  assert.equal(r.none, 1);
+  assert.equal(r.nav, 0.85, 'capitão Navegador encurta a viagem');
+  assert.equal(r.navWeather, 0.6);
+  assert.equal(r.fighterSupport, 0, 'o capitão não cobre a si mesmo');
+  assert.deepEqual(r.roster, ['combatente']);
 });
 
 console.log(`\n=== PACOTE C2 (CLASSES DA TRIPULAÇÃO): ${passed}/${total} PASSARAM ===`);

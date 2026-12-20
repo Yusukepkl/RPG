@@ -34,7 +34,7 @@ t('NT-01: prosa do Narrador sem números, códigos nem palavras de sistema em v�
   assert.deepEqual(r.runtimeErrors, []);
   const out = JSON.parse(JSON.stringify(vm.runInContext(`(() => {
     const cc = window.UVP_CHARACTER_CREATION;
-    cc.startCampaign({ name: 'Rui Maré', age: 22, description: 'Ex-arpoador.', mode: 'so_afinidade', affinityId: 'haki' }, cc.drawFruitOptions());
+    cc.startCampaign({ name: 'Rui Maré', age: 22, description: 'Ex-arpoador.', classId: 'combatente', subclass: 'Lutador', mode: 'so_afinidade', affinityId: 'haki' }, cc.drawFruitOptions());
     window.UVP_PROCEDURAL_ENGINE.generateLocalNpc({ salt: 'tom-1' });
     state.crew.push({ id: 'tom-c', name: 'Lina', role: 'Navegador/Cartógrafo', classId: 'navegador', subclass: 'Cartógrafo', age: 20 });
     const scenes = [];
@@ -85,7 +85,7 @@ t('NT-03: confronto oferecido nunca mira civil nem criança', () => {
   const r = bootGameInIsolatedVm(html);
   const out = JSON.parse(JSON.stringify(vm.runInContext(`(() => {
     const cc = window.UVP_CHARACTER_CREATION;
-    cc.startCampaign({ name: 'Rui Maré', age: 22, description: 'x', mode: 'so_afinidade', affinityId: 'haki' }, cc.drawFruitOptions());
+    cc.startCampaign({ name: 'Rui Maré', age: 22, description: 'x', classId: 'combatente', subclass: 'Lutador', mode: 'so_afinidade', affinityId: 'haki' }, cc.drawFruitOptions());
     const pe = window.UVP_PROCEDURAL_ENGINE;
     pe.generateLocalNpc({ salt: 'kid', profession: 'crianca' });
     pe.generateLocalNpc({ salt: 'fisher', profession: 'pescador' });

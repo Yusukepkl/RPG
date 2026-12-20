@@ -93,6 +93,58 @@ const CREW_CLASS_TUNING = Object.freeze({
 });
 
 /**
+ * Regra do bando (Jhon, 20/12 02:20): cada Classe/Subclasse aparece uma vez só e no máximo
+ * maxPerClass pessoas dividem a mesma classe. O capitão conta. Vale para o bando do jogador e
+ * para os bandos rivais (faccoes-e-bandos.md, 11.1 regra 4).
+ */
+const CREW_COMPOSITION_RULES = Object.freeze({
+  maxPerClass: 2,
+  uniqueClassSubclass: true
+});
+
+function crewSubclassKey(classId, subclass) {
+  const norm = (x) => String(x || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim().toLowerCase();
+  return norm(classId) + '/' + norm(subclass);
+}
+
+/**
+ * Confere se alguém com essa Classe/Subclasse pode entrar num bando (função pura).
+ * @param {{classId: string, subclass?: string}[]} roster quem já está no bando, capitão incluído
+ * @param {{classId: string, subclass?: string}} cand quem quer entrar
+ * @returns {{ok: true}|{ok: false, code: string, reason: string}}
+ */
+function crewCompositionCheck(roster, cand) {
+  const cls = CREW_CLASSES.find(c => c.id === String((cand && cand.classId) || ''));
+  if (!cls) return { ok: false, code: 'CLASS_UNKNOWN', reason: 'Classe desconhecida.' };
+  if (cls.captainOnly) return { ok: false, code: 'CLASS_CAPTAIN_ONLY', reason: 'O bando já tem capitão; a classe Capitão é de quem comanda outro navio.' };
+  const list = (Array.isArray(roster) ? roster : []).filter(m => m && m.classId);
+  const same = list.filter(m => m.classId === cls.id);
+  const key = crewSubclassKey(cls.id, cand.subclass);
+  if (CREW_COMPOSITION_RULES.uniqueClassSubclass && same.some(m => crewSubclassKey(m.classId, m.subclass) === key)) {
+    const label = cls.label + (cand.subclass ? '/' + cand.subclass : '');
+    return { ok: false, code: 'CLASS_SUBCLASS_TAKEN', reason: 'O bando já tem ' + label + '.' };
+  }
+  if (same.length >= CREW_COMPOSITION_RULES.maxPerClass) {
+    return { ok: false, code: 'CLASS_FULL', reason: 'O bando já tem ' + CREW_COMPOSITION_RULES.maxPerClass + ' ' + cls.label + '.' };
+  }
+  return { ok: true };
+}
+
+/**
+ * Classes e subclasses que ainda cabem no bando (função pura). Subclasse vazia não entra na lista:
+ * quem é gerado pelo mundo nasce sempre com subclasse.
+ * @param {{classId: string, subclass?: string}[]} roster
+ * @returns {{classId: string, label: string, subclasses: string[]}[]}
+ */
+function crewOpenClassSlots(roster) {
+  return CREW_CLASSES.filter(c => !c.captainOnly).map(c => ({
+    classId: c.id,
+    label: c.label,
+    subclasses: c.subclasses.filter(sub => crewCompositionCheck(roster, { classId: c.id, subclass: sub }).ok)
+  })).filter(x => x.subclasses.length);
+}
+
+/**
  * Classe e afinidade dos rivais do mundo (doc de lore, seção 7.2). Os nomes não mudam;
  * quem tem Akuma no Mi mantém a fruta e ganha a afinidade ao lado.
  */
@@ -747,7 +799,14 @@ function createItemWithProfile(name, kind, note) {
 let dossiePage = 1;
 
 
+/** Os 10 bandos jovens do início, já com a ficha de lore (SUPERNOVA_CREW_LORE). */
 function buildDefaultSupernovaCrews() {
+  const crews = buildSupernovaCrewsBase();
+  applySupernovaCrewLore(crews);
+  return crews;
+}
+
+function buildSupernovaCrewsBase() {
   return [
     { id: 'sn-01', name: 'Corsários da Lâmina Cinza', sea: 'East Blue → Grand Line', ship: 'Corte de Prata', motto: 'Quem hesita afunda antes do vento.', hasFruit: false, evolutionStage: 'Estreante (Mesmo Patamar)', progressPct: 18, currentArc: 'Rota de Log Pose Inicial',
       background: 'Formada por ex-duelistas de um arquipélago fronteiriço, evitam chamar atenção da Marinha enquanto acumulam contratos de escolta e batalhas rápidas.',
@@ -819,6 +878,59 @@ function buildDefaultSupernovaCrews() {
   ];
 }
 
+/**
+ * Ficha de lore dos 10 bandos jovens (faccoes-e-bandos.md, 11.1 e 15.2): eles começam pequenos,
+ * na mesma época do jogador, com recompensa de 0 a 10 milhões e capitão rank C (B nas Sereias,
+ * que já estão na entrada da Grand Line). Ninguém é da Pior Geração no arco 1.
+ * startBounty: recompensa inicial por tripulante; legacyStart: o valor antigo, para migrar saves.
+ */
+const SUPERNOVA_CREW_LORE = Object.freeze({
+  'sn-01': { captainRank: 'C', temperamento: 'Duelistas de honra. Não atacam quem não sacou a arma.', agenda: 'Juntar contratos de escolta para pagar a travessia da Grand Line.', pontoFraco: 'Aceita qualquer desafio de duelo, mesmo em desvantagem.', viraAliado: 'O capitão honra um duelo ou um contrato junto com eles.', viraInimigo: 'O capitão ataca pelas costas ou quebra um duelo.',
+    bounties: { 'Riven Kael': [8000000, 115000000], 'Dante Vesper': [5000000, 98000000] } },
+  'sn-02': { captainRank: 'C', temperamento: 'Frios e pontuais. Palavra dada é selo.', agenda: 'Recuperar um pergaminho que um desertor roubou do clã deles.', pontoFraco: 'Cumprem o pacto mesmo quando perdem com ele.', viraAliado: 'Um pacto com o capitão é cumprido dos dois lados.', viraInimigo: 'O capitão quebra um pacto ou vende um pergaminho no mercado negro.',
+    bounties: { 'Renzo Kuro': [9000000, 132000000], 'Aya Shinkai': [6000000, 104000000] } },
+  'sn-03': { captainRank: 'C', temperamento: 'Ex-operários de estaleiro. Ódio a nobre, carinho por pescador.', agenda: 'Atacar comboios de nobres e nunca barco de pesca.', pontoFraco: 'A fragata roubada tem um defeito de projeto que só a Marinha conhece.', viraAliado: 'O capitão enfrenta um nobre junto ou ajuda a consertar a fragata.', viraInimigo: 'O capitão serve um nobre ou entrega um deles à Marinha.',
+    bounties: { 'Bram Orlov': [9500000, 128000000] } },
+  'sn-04': { captainRank: 'C', temperamento: 'Quietos, noturnos, supersticiosos.', agenda: 'Achar relíquias submersas da história apagada.', pontoFraco: 'Uma relíquia amaldiçoada que carregam cobra um preço a cada lua.', viraAliado: 'O capitão divide um achado ou ajuda com a maldição.', viraInimigo: 'O capitão rouba uma relíquia deles.',
+    bounties: { 'Nyxia Sol': [10000000, 145000000], 'Corvo Bell': [4000000, 102000000] } },
+  'sn-05': { captainRank: 'C', temperamento: 'Disciplina de navio de guerra. Pouca graça, muita ordem.', agenda: 'Resgatar presos por dinheiro e, um dia, expor o oficial que o fez desertar.', pontoFraco: 'A Marinha quer Ciro de volta para a corte marcial.', viraAliado: 'O capitão ajuda num resgate ou esconde Ciro de uma patrulha.', viraInimigo: 'O capitão entrega Ciro ou a rota do Galeão à Marinha.',
+    bounties: { 'Ciro Valen': [7000000, 118000000] } },
+  'sn-06': { captainRank: 'C', temperamento: 'Espiões. Vendem informação a quem pagar.', agenda: 'Pagar uma dívida com a Rede do Lacre de Chumbo, feita num porto neutro.', pontoFraco: 'A dívida. Por ela, vendem até amigo.', viraAliado: 'O capitão ajuda a quitar ou limpar a dívida.', viraInimigo: 'O capitão os entrega à Rede.',
+    bounties: { 'Lira Maren': [8500000, 124000000], 'Vex Hallow': [5500000, 109000000] } },
+  'sn-07': { captainRank: 'C', temperamento: 'Brutos e generosos. Respeitam quem trabalha com as mãos.', agenda: 'Roubar minério raro para forjar armas que valham mais que fruta.', pontoFraco: 'Navio pesado e lento; dependem de minério.', viraAliado: 'O capitão troca armas ou serviço de forja com eles.', viraInimigo: 'O capitão humilha a forja deles ou rouba o minério.',
+    bounties: { 'Krag Ferreiro': [9000000, 138000000], 'Tessa Brasa': [3000000, 96000000] } },
+  'sn-08': { captainRank: 'C', temperamento: 'Nobres rebeldes. Discurso alto, coragem de verdade.', agenda: 'Derrubar oligarquias portuárias do North Blue.', pontoFraco: 'A família de Alec quer ele de volta e paga caçador para isso.', viraAliado: 'O capitão derruba um governador corrupto junto.', viraInimigo: 'O capitão protege um nobre contra eles.',
+    bounties: { 'Alec Draven': [10000000, 151000000] } },
+  'sn-09': { captainRank: 'B', temperamento: 'Mergulhadoras. Calmas, práticas, salvam náufrago de qualquer bandeira.', agenda: 'Mapear correntes ocultas e proteger despertos do mar.', pontoFraco: 'São alvo dos caçadores de despertos.', viraAliado: 'O capitão as protege de um caçador.', viraInimigo: 'O capitão vende o mapa de correntes delas.',
+    bounties: { 'Naiara Costa': [10000000, 121000000], 'Orin Sal': [4500000, 94000000] } },
+  'sn-10': { captainRank: 'C', temperamento: 'Barulhentos e audaciosos. Brigam com bando maior por esporte.', agenda: 'Ter o maior cartaz do mar.', pontoFraco: 'O orgulho: caem em armadilha se alguém disser que têm medo.', viraAliado: 'O capitão briga junto contra alguém maior.', viraInimigo: 'O capitão rouba a fama deles numa manchete.',
+    bounties: { 'Juno Faísca': [6000000, 112000000], 'Bento Mirante': [2000000, 99000000] } }
+});
+
+/**
+ * Põe a ficha de lore nos bandos jovens e leva a recompensa à escala do início (uma vez por bando).
+ * Em save antigo, o que o bando já ganhou além do valor inicial antigo continua somado.
+ * @param {object[]} crews state.supernovaCrews
+ * @returns {number} quantos bandos mudaram
+ */
+function applySupernovaCrewLore(crews) {
+  let n = 0;
+  (Array.isArray(crews) ? crews : []).forEach(crew => {
+    const lore = crew && SUPERNOVA_CREW_LORE[crew.id];
+    if (!lore || Number(crew.loreRev) >= 2) return;
+    ['temperamento', 'agenda', 'pontoFraco', 'viraAliado', 'viraInimigo', 'captainRank'].forEach(k => { if (!crew[k]) crew[k] = lore[k]; });
+    (crew.supernovas || []).forEach(m => {
+      const b = lore.bounties[m.name];
+      if (!b) return;
+      const grown = Math.max(0, (Number(m.bounty) || 0) - b[1]);
+      m.bounty = b[0] + grown;
+    });
+    crew.loreRev = 2;
+    n++;
+  });
+  return n;
+}
+
 /** Chaves do capitão que só existiam para as travas de história retiradas em 20/12. */
 const RETIRED_CAPTAIN_CANON_KEYS = Object.freeze([
   'recruitOrder', 'recruitOrderLockCount', 'recruitFreeFromSlot', 'maxCombatants', 'maxPlayerSupernovas',
@@ -853,6 +965,7 @@ function hydrateCanonRulesAndSupernovas() {
     state.supernovaCrews = buildDefaultSupernovaCrews();
   }
   applySupernovaLoreClasses(state.supernovaCrews);
+  applySupernovaCrewLore(state.supernovaCrews);
   if (Array.isArray(state.fruits)) applyRankScaleToCatalogs([state.fruits]);
   migrateLegacyCultures(state);
   migrateRetiredCrewClasses(state);
@@ -4169,6 +4282,9 @@ const CREATION_RULES = Object.freeze({
   descriptionMax: 280,
   fruitDrawPerType: 3,
   fruitTypes: Object.freeze(['Logia', 'Paramecia', 'Zoan']),
+  // O jogador é capitão pelo cargo e escolhe outra das 11 classes (a classe Capitão é de NPC).
+  // Estas classes pedem subclasse na criação; nas outras ela é opcional.
+  subclassRequiredFor: Object.freeze(['combatente']),
   powerModes: Object.freeze({
     fruta_e_afinidade: Object.freeze({ label: '1 Akuma no Mi + 1 afinidade', fruit: true }),
     so_afinidade: Object.freeze({ label: 'Só 1 afinidade (sem fruta)', fruit: false })
@@ -4185,6 +4301,19 @@ const COMBAT_INJURY_TUNING = Object.freeze({
   graveAt: 50,
   permanentAt: 70,
   exhaustionAt: 85
+});
+
+/**
+ * Recuperação do corpo do capitão com o tempo (Pacote A1).
+ * Fadiga, vigor e foco mental voltam por hora passada no relógio único (advanceHours e
+ * advanceDays). Sem isso a fadiga de um combate ficava para sempre e todo golpe caía no
+ * piso de dano. Um turno de golpe básico custa 8 de fadiga e dura 1 hora: com 3 por hora,
+ * a luta longa ainda cansa (+5 por turno), mas uma noite de descanso (8 h) zera 24.
+ */
+const COMBAT_RECOVERY_TUNING = Object.freeze({
+  fatiguePerHour: 3,
+  staminaPerHour: 3,
+  mentalPerHour: 2
 });
 
 // =========================================================
@@ -5295,7 +5424,9 @@ function npcCivilChanceForAdults() {
  * Combatente: Classe/Subclasse, afinidade da tradição (ou nenhuma), rank da faixa do lugar e
  * estágio pelo rank. Crianças e idosos são sempre civis.
  * @param {Function} rnd gerador 0–1 (npcRng)
- * @param {{place: (object|string), culture?: string, forceKind?: ('civil'|'combatente'), profession?: string, ageGroup?: string}} ctx
+ * @param {{place: (object|string), culture?: string, forceKind?: ('civil'|'combatente'), profession?: string, ageGroup?: string,
+ *   classId?: string, subclass?: string, subclassPool?: string[], rankMin?: string, rankMax?: string}} ctx
+ *   classId/subclass/subclassPool pedem uma classe (só para combatente); rankMin/rankMax estreitam a faixa da região
  * @returns {object} perfil pronto para o UVP_NPC_ENGINE gravar
  */
 function rollProceduralNpc(rnd, ctx) {
@@ -5310,7 +5441,7 @@ function rollProceduralNpc(rnd, ctx) {
   }
   if (!group) {
     // Combatente forçado nunca sai criança nem idoso (esses são sempre civis).
-    const groups = c.forceKind === 'combatente' ? T.ageGroups.filter(g => !g.civilOnly) : T.ageGroups;
+    const groups = (c.forceKind === 'combatente' || c.classId) ? T.ageGroups.filter(g => !g.civilOnly) : T.ageGroups;
     const pickedId = npcPickWeighted(rnd, groups.reduce((m, g) => { m[g.id] = g.weight; return m; }, {}));
     group = T.ageGroups.find(g => g.id === pickedId);
   }
@@ -5319,7 +5450,7 @@ function rollProceduralNpc(rnd, ctx) {
   const noTradition = rnd() * 100 < T.noTraditionPct;
   const culture = noTradition ? '' : (c.culture ? normalizeCulture(c.culture) : CULTURES[0]);
   const tradition = culture ? traditionOf(culture) : null;
-  let kind = c.forceKind || (rnd() * 100 < npcCivilChanceForAdults() ? 'civil' : 'combatente');
+  let kind = c.forceKind || (c.classId ? 'combatente' : (rnd() * 100 < npcCivilChanceForAdults() ? 'civil' : 'combatente'));
   if (group.civilOnly || forcedProf) kind = 'civil';
   const names = NPC_NAME_POOLS[(tradition && NPC_NAME_GROUP_BY_SYSTEM[tradition.systemId]) || 'porto'];
   const name = npcPick(rnd, names[gender]) + ' ' + npcPick(rnd, names.last);
@@ -5336,12 +5467,18 @@ function rollProceduralNpc(rnd, ctx) {
     out.professionLabel = gender === 'f' ? prof.f : prof.m;
     return out;
   }
-  const classId = npcPickWeighted(rnd, T.combatantClassWeights);
-  const cls = CREW_CLASSES.find(k => k.id === classId);
+  // Classe pedida pela cena (ex.: o arco 1 precisa de um Navegador) ou sorteada pelo peso.
+  const forcedCls = c.classId ? CREW_CLASSES.find(k => k.id === c.classId) : null;
+  const rolledId = forcedCls ? null : npcPickWeighted(rnd, T.combatantClassWeights);
+  const cls = forcedCls || CREW_CLASSES.find(k => k.id === rolledId);
   out.classId = cls.id;
-  out.subclass = npcPick(rnd, cls.subclasses);
+  out.subclass = (c.subclass && cls.subclasses.includes(c.subclass)) ? c.subclass
+    : npcPick(rnd, Array.isArray(c.subclassPool) && c.subclassPool.length ? c.subclassPool : cls.subclasses);
   out.crewClass = cls.label + '/' + out.subclass;
-  out.rank = rollRank(rnd, range.max, range.min);
+  // Faixa de rank pedida fica dentro da faixa da região.
+  const lo = Math.max(rankIndex(range.min), rankIndex(c.rankMin || range.min));
+  const hi = Math.max(lo, Math.min(rankIndex(range.max), rankIndex(c.rankMax || range.max)));
+  out.rank = rollRank(rnd, RANK_TIERS[hi], RANK_TIERS[lo]);
   if (tradition && rnd() * 100 < T.affinityFromTraditionPct) out.affinityId = tradition.systemId;
   if (rnd() * 100 < T.akumaPct) out.akumaType = npcPickWeighted(rnd, T.akumaTypeWeights);
   out.stage = npcStageForRank(out.rank, Boolean(out.affinityId || out.akumaType));
@@ -5763,4 +5900,165 @@ function migrateRetiredCrewClasses(st) {
   };
   [st.crew, st.recruitCandidates, st.proceduralWorld && st.proceduralWorld.crewCandidates].forEach(list => { if (Array.isArray(list)) list.forEach(fix); });
   return n;
+}
+
+// =============================================================================
+// ARCO 1 COM RESULTADO FIXO (Pacote A1)
+// O caminho, as pessoas e as escolhas variam; os marcos abaixo sempre acontecem.
+// Fonte: adendo A1 da auditoria; faccoes-e-bandos.md, seções 11.2 e 11.3.
+// O diretor (UVP_ARC1, módulo 11) só confere estes marcos no estado e oferece a cena;
+// quem muda o estado são os motores de sempre (tripulação, combate, ficha de poder, itens).
+// =============================================================================
+
+/** Dados do arco 1: marcos, ritmo, antagonista, rival, horas por ação e maré. */
+const ARC1_RULES = Object.freeze({
+  milestones: Object.freeze([
+    Object.freeze({ id: 'rival', label: 'Cruzar com a tripulação rival' }),
+    Object.freeze({ id: 'bracoDireito', label: 'Primeiro companheiro: um Combatente, o braço direito' }),
+    Object.freeze({ id: 'navegador', label: 'Um(a) Navegador(a) a bordo' }),
+    Object.freeze({ id: 'antagonista', label: 'Vencer o antagonista local' }),
+    Object.freeze({ id: 'tesouro', label: 'O tesouro guardado pelo antagonista' }),
+    Object.freeze({ id: 'gancho', label: 'Zarpar na maré cheia, para fora do mar inicial' })
+  ]),
+  /** Ritmo em número de cenas: quando o diretor garante que a oportunidade aparece. */
+  pacing: Object.freeze({
+    rivalLatestScene: 3,        // a rival aparece no máximo na 3ª cena
+    antagonistFromScene: 2,     // o antagonista é apresentado a partir da 2ª cena
+    companionEveryScenes: 2,    // sem o companheiro do marco, alguém da classe aparece a cada 2 cenas
+    confrontMinScene: 4         // o confronto final é oferecido a partir da 4ª cena
+  }),
+  antagonist: Object.freeze({
+    // Abaixo dos capitães de bando jovem (rank C): o East Blue é calmo e o primeiro chefe
+    // cai em poucas cenas de briga, com respiro entre elas (COMBAT_RECOVERY_TUNING).
+    rankMin: 'D',
+    rankMax: 'D',
+    relationScore: -4,
+    role: 'Antagonista local',
+    villainies: Object.freeze([
+      Object.freeze({ id: 'pedagio', text: 'cobra pedágio dos pescadores no cais e afunda o bote de quem não paga' }),
+      Object.freeze({ id: 'armazem', text: 'tomou o armazém do porto e decide quem come quando o peixe some' }),
+      Object.freeze({ id: 'falsa-guarda', text: 'veste farda de guarda costeira sem ser guarda e prende quem quiser' }),
+      Object.freeze({ id: 'contrabando', text: 'usa os barcos de pesca para passar pólvora e ameaça as famílias de quem recusa' }),
+      Object.freeze({ id: 'agiota', text: 'empresta a juros de afogar e cobra com os punhos na frente de todo mundo' }),
+      Object.freeze({ id: 'farol', text: 'apaga o farol nas noites de bruma para os navios baterem nos recifes e saqueia o que sobra' })
+    ])
+  }),
+  /** Bandos jovens que começam em cada Blue (faccoes-e-bandos.md, 11.2). */
+  rivalByBlue: Object.freeze({
+    'East Blue': Object.freeze(['sn-01', 'sn-05', 'sn-10']),
+    'West Blue': Object.freeze(['sn-02', 'sn-06']),
+    'North Blue': Object.freeze(['sn-03', 'sn-08']),
+    'South Blue': Object.freeze(['sn-04', 'sn-07'])
+  }),
+  /** Trilha de relação com a rival (11.3): nota -5..+5; o estado só muda com um ato. */
+  rivalRelation: Object.freeze({ min: -5, max: 5, allyAt: 3, enemyAt: -3 }),
+  /**
+   * Atos que mexem na relação. trust = ato de confiança (pode virar aliada); betrayal = traição ou
+   * humilhação (pode virar inimiga); big = ato grande (tira de inimiga declarada de volta a rival).
+   * Recusar um pedido não é ato: não mexe na nota.
+   */
+  rivalActs: Object.freeze({
+    honrarDuelo: Object.freeze({ delta: 2, trust: true, label: 'honrou um duelo' }),
+    cumprirPacto: Object.freeze({ delta: 2, trust: true, label: 'cumpriu um pacto' }),
+    dividirSaque: Object.freeze({ delta: 1, trust: true, label: 'dividiu o saque' }),
+    salvarCapitao: Object.freeze({ delta: 3, trust: true, big: true, label: 'salvou a vida do capitão rival' }),
+    devolver: Object.freeze({ delta: 2, big: true, label: 'devolveu o que foi tirado' }),
+    disputarLimpo: Object.freeze({ delta: 1, label: 'disputou o mesmo alvo sem trapaça' }),
+    provocar: Object.freeze({ delta: -1, label: 'provocou o bando rival' }),
+    humilhar: Object.freeze({ delta: -2, betrayal: true, label: 'humilhou o bando rival em público' }),
+    trair: Object.freeze({ delta: -3, betrayal: true, label: 'traiu a palavra dada' }),
+    atacarPelasCostas: Object.freeze({ delta: -3, betrayal: true, label: 'atacou pelas costas' })
+  }),
+  /** Horas que cada tipo de ação gasta no relógio (o dia vira à meia-noite pelo relógio único). */
+  hoursByAction: Object.freeze({
+    default: 3, combat: 1, recruit: 1, social: 2, clue: 3, seek_companion: 3,
+    rest_respiro: 8, voyage_day: 24, arc_rival: 2, arc_treasure: 2, arc_depart: 1
+  }),
+  /** Maré: duas cheias por dia, cada uma 25 minutos mais tarde que a do ciclo anterior. */
+  tide: Object.freeze({ firstHighMinute: 6 * 60, periodMinutes: 745, fullWindowMinutes: 90 }),
+  hook: Object.freeze({
+    destination: 'Montanha Reversa',
+    objective: 'Levar o bando até a Montanha Reversa, a porta da Grand Line.',
+    rumor: 'Dizem que quem chega à Montanha Reversa com o mar a favor sobe a corrente até a Grand Line.'
+  })
+});
+
+/**
+ * Estado da maré num instante (função pura).
+ * @param {number} day dia do mundo (1+)
+ * @param {number} minute minuto do dia (0..1439)
+ * @returns {{state: ('cheia'|'vazante'|'baixa'|'enchente'), full: boolean, minutesToFull: number, nextFull: {day: number, minute: number}}}
+ */
+function tideAt(day, minute) {
+  const t = ARC1_RULES.tide;
+  const abs = (Math.max(1, Math.floor(Number(day) || 1)) - 1) * 1440 + Math.max(0, Math.min(1439, Math.floor(Number(minute) || 0)));
+  const phase = (((abs - t.firstHighMinute) % t.periodMinutes) + t.periodMinutes) % t.periodMinutes;
+  const toHigh = phase === 0 ? 0 : t.periodMinutes - phase;
+  const full = phase <= t.fullWindowMinutes || toHigh <= t.fullWindowMinutes;
+  const half = t.periodMinutes / 2;
+  const quarter = t.periodMinutes / 4;
+  const state = full ? 'cheia' : (Math.abs(phase - half) <= quarter / 2 ? 'baixa' : (phase < half ? 'vazante' : 'enchente'));
+  // Próxima janela de cheia: agora (se já está nela) ou o começo da próxima.
+  const nextAbs = full ? abs : abs + toHigh - t.fullWindowMinutes;
+  return { state, full, minutesToFull: full ? 0 : nextAbs - abs, nextFull: { day: Math.floor(nextAbs / 1440) + 1, minute: nextAbs % 1440 } };
+}
+
+/**
+ * Aplica um ato na relação com a rival (função pura; regras de 11.3).
+ * @param {{state: string, score: number}} cur relação atual
+ * @param {string} actId chave de ARC1_RULES.rivalActs
+ * @returns {{ok: boolean, state?: string, score?: number, previous?: string, declared?: boolean, allied?: boolean, msg?: string}}
+ */
+function rivalRelationStep(cur, actId) {
+  const R = ARC1_RULES.rivalRelation;
+  const act = ARC1_RULES.rivalActs[actId];
+  if (!act) return { ok: false, msg: 'Ato desconhecido: ' + actId };
+  const previous = ['rival', 'aliada', 'inimiga'].includes(cur && cur.state) ? cur.state : 'rival';
+  let score = Math.max(R.min, Math.min(R.max, Math.round(Number(cur && cur.score) || 0) + act.delta));
+  let state = previous;
+  if (previous === 'aliada') {
+    // Aliada traída cai direto para inimiga declarada.
+    if (act.betrayal) { state = 'inimiga'; score = Math.min(score, R.enemyAt); }
+  } else if (previous === 'inimiga') {
+    // Só um ato grande devolve a inimiga a rival; nunca pula para aliada.
+    if (act.big) { state = 'rival'; score = Math.max(score, R.enemyAt + 1); }
+    score = Math.min(score, R.allyAt - 1);
+  } else if (score >= R.allyAt && act.trust) {
+    state = 'aliada';
+  } else if (score <= R.enemyAt && act.betrayal) {
+    state = 'inimiga';
+  }
+  return { ok: true, state, score, previous, declared: state === 'inimiga' && previous !== 'inimiga', allied: state === 'aliada' && previous !== 'aliada' };
+}
+
+/**
+ * Escolhe a tripulação rival do arco 1 (função pura; critério de 11.2): bando jovem do mesmo Blue,
+ * capitão com afinidade e classe diferentes das do jogador; empate decidido pela semente.
+ * @param {object[]} crews state.supernovaCrews
+ * @param {string} startingSea Blue onde o jogador começa
+ * @param {{affinityId?: string, classId?: string, subclass?: string}} player
+ * @param {Function} rnd gerador 0–1
+ * @returns {object|null} o bando escolhido
+ */
+function pickArc1Rival(crews, startingSea, player, rnd) {
+  const list = Array.isArray(crews) ? crews : [];
+  const ids = ARC1_RULES.rivalByBlue[startingSea] || ARC1_RULES.rivalByBlue['East Blue'];
+  const pool = ids.map(id => list.find(c => c && c.id === id)).filter(Boolean);
+  if (!pool.length) return null;
+  const p = player || {};
+  const playerClass = CREW_CLASSES.find(c => c.id === p.classId);
+  const norm = (x) => String(x || '').trim().toLowerCase();
+  const scoreOf = (crew) => {
+    const cap = (crew.supernovas || [])[0] || {};
+    const lore = SUPERNOVA_LORE_CLASSES[cap.name] || {};
+    const capSub = String(cap.crewClass || lore.crewClass || '').split('/')[1] || '';
+    let s = 0;
+    if ((cap.affinityId || lore.affinityId) && (cap.affinityId || lore.affinityId) !== p.affinityId) s += 2;
+    if (norm(capSub) !== norm(p.subclass) && (!playerClass || norm(capSub) !== norm(playerClass.label))) s += 1;
+    return s;
+  };
+  const best = Math.max.apply(null, pool.map(scoreOf));
+  const top = pool.filter(c => scoreOf(c) === best);
+  const r = typeof rnd === 'function' ? rnd() : 0;
+  return top[Math.min(top.length - 1, Math.floor(r * top.length))];
 }

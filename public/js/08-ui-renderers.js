@@ -39,9 +39,37 @@ function updateHeader() {
 /** Rascunho da criação de personagem (só tela; vira estado do jogo ao começar a campanha). */
 function newCreationDraft() {
   const r = (typeof CREATION_RULES !== 'undefined') ? CREATION_RULES : { ageDefault: 18 };
-  return { name: '', age: r.ageDefault, description: '', mode: 'fruta_e_afinidade', affinityId: '', fruit: '', draw: null };
+  return { name: '', age: r.ageDefault, description: '', classId: '', subclass: '', mode: 'fruta_e_afinidade', affinityId: '', fruit: '', draw: null };
 }
 let uvpCreationDraft = newCreationDraft();
+
+/**
+ * Cartão do arco 1 na aba Jogar: os marcos (resultado fixo), quem é o antagonista, como está a
+ * relação com o bando rival, a hora e a maré. Só leitura (UVP_ARC1.status).
+ */
+function renderArc1Card() {
+  const A = (typeof window !== 'undefined') ? window.UVP_ARC1 : null;
+  const st = A ? A.status() : null;
+  if (!st) return '';
+  const tideLabel = { cheia: 'Maré cheia', vazante: 'Maré vazando', baixa: 'Maré baixa', enchente: 'Maré enchendo' }[st.tide.state] || 'Maré';
+  const nextFull = st.tide.full ? 'boa para zarpar' : ('cheia no dia ' + st.tide.nextFull.day + ' às ' + (window.UVP_CLOCK ? window.UVP_CLOCK.formatMinute(st.tide.nextFull.minute) : ''));
+  const rivalLabel = st.rival ? ({ rival: 'bando rival', aliada: 'bando aliado', inimiga: 'inimigo declarado' }[st.rival.estado] || 'bando rival') : '';
+  const done = st.milestones.filter(m => m.done).length;
+  return `
+    <div id="uvp-arc1-card" class="card p-3 space-y-2 text-xs border-emerald-500/30">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <span class="font-display text-xs font-bold uppercase tracking-wider text-emerald-200">${st.status === 'concluido' ? 'Arco 1 concluído' : 'Arco 1 · o começo'} <span class="text-slate-400 font-normal normal-case">(${done}/${st.milestones.length})</span></span>
+        <span class="pill bg-sky-500/15 text-sky-200 border-sky-400/35">Dia ${esc(String(st.day))} · ${esc(st.hour)} · ${esc(tideLabel)}, ${esc(nextFull)}</span>
+      </div>
+      <ul class="grid sm:grid-cols-2 gap-x-4 gap-y-1">
+        ${st.milestones.map(m => `<li class="${m.done ? 'text-emerald-200' : 'text-slate-400'}">${m.done ? '✓' : '○'} ${esc(m.label)}${m.done && m.text ? ` <span class="text-slate-500">· ${esc(m.text)}</span>` : ''}</li>`).join('')}
+      </ul>
+      <div class="flex flex-wrap gap-x-4 gap-y-1 border-t border-slate-800/80 pt-1.5 text-[11px]">
+        ${st.antagonist ? `<span><strong class="text-rose-300">Quem manda no cais:</strong> ${esc(st.antagonist.name)}${st.antagonist.beaten ? ' (vencido)' : ''}</span>` : '<span class="text-slate-500">Ninguém mostrou a cara ainda no cais.</span>'}
+        ${st.rival && st.rival.met ? `<span><strong class="text-amber-300">${esc(st.rival.name)}:</strong> ${esc(rivalLabel)}</span>` : '<span class="text-slate-500">O bando rival ainda não apareceu.</span>'}
+      </div>
+    </div>`;
+}
 
 function renderJogar() {
   const el = document.getElementById('tab-jogar');
@@ -61,6 +89,11 @@ function renderJogar() {
     const draft = uvpCreationDraft;
     const affinities = CC.listAffinities();
     if (!draft.affinityId) draft.affinityId = affinities[0] ? affinities[0].id : 'haki';
+    const classes = CC.listClasses();
+    if (!draft.classId) draft.classId = classes[0] ? classes[0].id : '';
+    const pickedClass = classes.find(c => c.id === draft.classId) || null;
+    if (pickedClass && draft.subclass && !pickedClass.subclasses.includes(draft.subclass)) draft.subclass = '';
+    if (pickedClass && pickedClass.subclassRequired && !draft.subclass) draft.subclass = pickedClass.subclasses[0];
     const withFruit = rules.powerModes[draft.mode] && rules.powerModes[draft.mode].fruit;
     if (withFruit && !draft.fruit) draft.fruit = draft.draw.Paramecia && draft.draw.Paramecia[0] ? draft.draw.Paramecia[0].value : '';
     const worldBg = (window.UVP_BACKGROUND_ENGINE && typeof window.UVP_BACKGROUND_ENGINE.getWorldOverviewBackground === 'function')
@@ -77,7 +110,7 @@ function renderJogar() {
             ${worldBg ? `<span class="pill bg-violet-500/20 border-violet-400/40 text-violet-200">${esc(worldBg.archetypesTotal)} Tradições Anime/HQ · Único Oceano</span>` : ''}
           </div>
           <h1 class="font-display text-xl sm:text-2xl font-bold text-white">Seu capitão</h1>
-          <p class="text-xs sm:text-sm text-slate-300 mt-1 max-w-3xl">Nome, idade, uma descrição curta e um poder. O resto (bando, navio, quem entra na tripulação e em qual função) acontece na narração.</p>
+          <p class="text-xs sm:text-sm text-slate-300 mt-1 max-w-3xl">Nome, idade, uma descrição curta, a classe e um poder. O resto (bando, navio, quem entra na tripulação e em qual função) acontece na narração.</p>
         </div>
       </div>
 
@@ -107,7 +140,29 @@ function renderJogar() {
         </div>
 
         <fieldset class="space-y-2">
-          <legend class="text-[11px] font-bold uppercase text-violet-200">4. Poder</legend>
+          <legend class="text-[11px] font-bold uppercase text-emerald-200">4. Classe <span class="normal-case font-normal text-slate-400">(o capitão é o cargo; a classe é o que ele faz a bordo)</span></legend>
+          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2">
+            ${classes.map(c => `
+              <label class="p-2.5 rounded-lg bg-slate-950/80 border ${draft.classId === c.id ? 'border-emerald-400/70' : 'border-slate-800'} hover:border-emerald-400/50 cursor-pointer flex items-start gap-2">
+                <input type="radio" name="init-class" value="${esc(c.id)}" ${draft.classId === c.id ? 'checked' : ''} class="mt-0.5">
+                <div>
+                  <strong class="text-slate-100">${esc(c.label)}</strong>
+                  <div class="text-[10px] text-slate-400 leading-snug">${esc(c.duty)}</div>
+                </div>
+              </label>`).join('')}
+          </div>
+          ${pickedClass ? `
+          <div class="flex flex-wrap items-center gap-2">
+            <label for="init-subclass" class="text-[11px] text-emerald-200">Subclasse${pickedClass.subclassRequired ? '' : ' (opcional)'}:</label>
+            <select id="init-subclass" class="px-2 py-1.5 rounded-lg bg-slate-950 border border-slate-700 text-slate-100 text-xs">
+              ${pickedClass.subclassRequired ? '' : `<option value="" ${draft.subclass ? '' : 'selected'}>Nenhuma</option>`}
+              ${pickedClass.subclasses.map(sub => `<option value="${esc(sub)}" ${draft.subclass === sub ? 'selected' : ''}>${esc(sub)}</option>`).join('')}
+            </select>
+          </div>` : ''}
+        </fieldset>
+
+        <fieldset class="space-y-2">
+          <legend class="text-[11px] font-bold uppercase text-violet-200">5. Poder</legend>
           <div class="flex flex-wrap gap-2">
             ${Object.entries(rules.powerModes).map(([k, m]) => `
               <label class="px-3 py-1.5 rounded-lg border cursor-pointer ${draft.mode === k ? 'bg-violet-500/25 border-violet-400 text-violet-100 font-bold' : 'bg-slate-900 border-slate-700 text-slate-300'}">
@@ -119,7 +174,7 @@ function renderJogar() {
         ${withFruit ? `
         <div class="space-y-2">
           <div class="flex flex-wrap items-center justify-between gap-2">
-            <div class="text-[11px] font-bold uppercase text-violet-200">Akuma no Mi (sorteio: ${rules.fruitDrawPerType} de cada tipo)</div>
+            <div class="text-[11px] font-bold uppercase text-violet-200">Akuma no Mi (sorteio: ${rules.fruitDrawPerType} de cada tipo) <span class="normal-case font-normal text-slate-400">· o capitão só a encontra no fim do arco 1; até lá luta com a afinidade</span></div>
             <button id="btn-reroll-mythic" type="button" class="px-2.5 py-1 rounded-lg bg-violet-500/20 border border-violet-400/50 text-violet-200 text-[10px] font-semibold">↻ Sortear de novo</button>
           </div>
           <div class="grid md:grid-cols-3 gap-2.5">
@@ -170,13 +225,20 @@ function renderJogar() {
       if (a) draft.affinityId = a.value;
       const f = document.querySelector('input[name="init-fruit"]:checked');
       draft.fruit = f ? f.value : (rules.powerModes[draft.mode].fruit ? draft.fruit : '');
+      const c = document.querySelector('input[name="init-class"]:checked');
+      if (c && c.value !== draft.classId) { draft.classId = c.value; draft.subclass = ''; }
+      else {
+        const sub = document.getElementById('init-subclass');
+        if (sub) draft.subclass = sub.value;
+      }
     };
     el.querySelectorAll('input[name="init-power-mode"]').forEach(r => r.addEventListener('change', () => { readDraft(); renderJogar(); }));
+    el.querySelectorAll('input[name="init-class"]').forEach(r => r.addEventListener('change', () => { readDraft(); renderJogar(); }));
     const btnReroll = document.getElementById('btn-reroll-mythic');
     if (btnReroll) btnReroll.onclick = () => { readDraft(); draft.draw = CC.drawFruitOptions(); draft.fruit = ''; renderJogar(); };
     document.getElementById('btn-start-campaign').onclick = () => {
       readDraft();
-      const res = CC.startCampaign({ name: draft.name, age: draft.age, description: draft.description, mode: draft.mode, affinityId: draft.affinityId, fruit: draft.fruit }, draft.draw);
+      const res = CC.startCampaign({ name: draft.name, age: draft.age, description: draft.description, classId: draft.classId, subclass: draft.subclass, mode: draft.mode, affinityId: draft.affinityId, fruit: draft.fruit }, draft.draw);
       if (!res.ok) {
         const errEl = document.getElementById('init-errors');
         if (errEl) errEl.textContent = (res.errors || [res.msg]).join(' ');
@@ -232,7 +294,7 @@ function renderJogar() {
       </div>
       <p class="text-xs text-slate-300 leading-relaxed">${esc((s && s.premise) || 'O mar segue em movimento enquanto o grupo decide o próximo passo.')}</p>
       <div class="space-y-2">
-        ${buildNarrativeBubbleHtml(capDisplay, capMotto, 'Capitão · 17 anos')}
+        ${buildNarrativeBubbleHtml(capDisplay, capMotto, ['Capitão', state.captainCanon && state.captainCanon.crewClass, state.captainCanon && state.captainCanon.age ? state.captainCanon.age + ' anos' : ''].filter(Boolean).join(' · '))}
         ${(state.crew || []).slice(0, 2).map(m => buildNarrativeBubbleHtml(m.name, m.lastActivity || 'Observando as correntes e atento a qualquer movimentação suspeita.', m.role)).join('')}
       </div>
       <div class="p-2.5 rounded-lg bg-slate-900/90 border border-amber-400/35 text-[11px] text-amber-100 flex items-center justify-between gap-2">
@@ -240,7 +302,7 @@ function renderJogar() {
         <span id="jogar-current-sea-label" class="text-[10px] text-slate-400 tabular-nums shrink-0">${esc(currentSeaLabel)}</span>
       </div>
     </div>`;
-  el.innerHTML = `${jqBanner}${vidDialoguePreview}
+  el.innerHTML = `${jqBanner}${vidDialoguePreview}${renderArc1Card()}
     <div class="card p-3 border-amber-500/35 space-y-1.5 text-xs">
       <div class="flex flex-wrap items-center justify-between gap-2">
         <div><span class="text-amber-300 font-bold uppercase tracking-wider">Rumo Atual:</span> <span class="text-slate-100">${esc(state.meta.objective)}</span></div>

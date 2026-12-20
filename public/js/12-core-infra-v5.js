@@ -2718,27 +2718,6 @@
     return pw;
   }
 
-  const PROC_FIRST_NAMES = Object.freeze([
-    'Renji', 'Kuroda', 'Haruka', 'Dante', 'Valéria', 'Goro', 'Yuki', 'Breno', 'Talia', 'Kenji',
-    'Naomi', 'Caio', 'Riku', 'Serena', 'Makai', 'Zara', 'Hideo', 'Lorena', 'Kaito', 'Ayla',
-    'Ronan', 'Satsuki', 'Vitor', 'Mei', 'Orin', 'Nadia', 'Daiki', 'Clara', 'Jiro', 'Erika'
-  ]);
-  const PROC_EPITHETS = Object.freeze([
-    'da Maré Cortada', 'Olho de Bronze', 'do Cais Velho', 'Mão de Ferro', 'Vento de Sal',
-    'dos Selos Frios', 'da Quilha Brava', 'Passo Silencioso', 'da Vela Negra', 'da Brasa Viva',
-    'Lâmina de Cinza', 'da Âncora Curta', 'Fio de Prata', 'do Farol Quebrado', 'da Corrente Sul'
-  ]);
-  const PROC_CREW_ROLES = Object.freeze([
-    { role: 'Carpinteiro Naval', crewClass: 'Carpinteiro Naval/Mestre de Casco', combatant: false, voice: 'Henrique Valente', timbre: 'Grave firme de oficina' },
-    { role: 'Cozinheiro de Bordo', crewClass: 'Cozinheiro/Herbalista', combatant: false, voice: 'Breno Costa', timbre: 'Caloroso e ritmado' },
-    { role: 'Médico / Boticário', crewClass: 'Médico/Boticário', combatant: false, voice: 'Camila Duarte', timbre: 'Calmo e preciso' },
-    { role: 'Timoneiro', crewClass: 'Timoneiro/Piloto de Tempestade', combatant: false, voice: 'Rafael Tavares', timbre: 'Rápido de convés' },
-    { role: 'Vigia / Batedor', crewClass: 'Vigia/Batedor', combatant: false, voice: 'Diego Nogueira', timbre: 'Baixo e atento' },
-    { role: 'Músico / Cronista', crewClass: 'Músico/Cronista', combatant: false, voice: 'Lívia Prado', timbre: 'Melódico e expressivo' },
-    { role: 'Alquimista de Convés', crewClass: 'Inventor/Alquimista', combatant: false, voice: 'Beatriz Lins', timbre: 'Curioso e analítico' },
-    { role: 'Especialista de Combate', crewClass: 'Combatente/Lutador', combatant: true, voice: 'César Alencar', timbre: 'Seco e incisivo' },
-    { role: 'Mestre de Pólvora', crewClass: 'Artilheiro/Mestre de Pólvora', combatant: true, voice: 'Marcos Brandão', timbre: 'Rouco e direto' }
-  ]);
   const PROC_LOCAL_ROLES = Object.freeze([
     'Estivador veterano', 'Ferreira de cais', 'Cartógrafo errante', 'Mercadora de especiarias',
     'Ex-marinheiro aposentado', 'Vigia de farol', 'Selo-mestre itinerante', 'Alquimista de porto',
@@ -2830,7 +2809,9 @@
     const seedStr = [
       sea, islandCode, islandTier, islandCulture, isAtSea ? 'sea' : 'docked',
       worldDay, sceneNumber, crew.length, localReputation, activeEvents.join(','),
-      o.kind || 'gen', o.salt || '', seq
+      o.kind || 'gen', o.salt || '', seq,
+      // Semente da campanha (saves antigos não têm: a string fica igual à de antes).
+      ...((typeof state !== 'undefined' && state && state.meta && state.meta.campaignSeed) ? [state.meta.campaignSeed] : [])
     ].join('|');
 
     return {
@@ -2886,17 +2867,13 @@
   }
 
   /**
-   * Classe/Subclasse de um candidato procedural (de PROC_CREW_ROLES) e, às vezes, uma afinidade
-   * que combine com a classe (CREW_CLASSES). O sorteio usa o PRNG do contexto: mesmo lugar, mesmo resultado.
+   * O mundo apresenta alguém capaz que pode entrar no bando. A pessoa é um NPC de verdade
+   * (fica em state.npcs pelo UVP_NPC_ENGINE) e só é oferecida numa função que ainda cabe no bando
+   * (Classe/Subclasse única, até 2 por classe, capitão incluído). Entrar no bando é outra cena.
+   * @param {{salt?: string, classId?: string, free?: boolean, persist?: boolean, preferMina?: boolean}} [opts]
+   *   classId: a cena pede essa classe (ex.: o arco 1 precisa de um Navegador); free: não cobra para embarcar
+   * @returns {{ok: boolean, candidate?: object, reason?: string}}
    */
-  function procCrewClassOf(crewClassText, rng) {
-    const parts = String(crewClassText || 'Especialista').split('/');
-    const classes = (typeof CREW_CLASSES !== 'undefined') ? CREW_CLASSES : [];
-    const cls = classes.find(c => c.label === parts[0]) || classes.find(c => c.id === 'especialista') || { id: 'especialista', affinities: [] };
-    const withAffinity = cls.affinities.length && rng() < 0.6;
-    return { classId: cls.id, subclass: parts[1] || '', affinityId: withAffinity ? pickPrng(rng, cls.affinities) : null };
-  }
-
   function generateCrewCandidate(opts) {
     const o = opts || {};
     const ctx = getProceduralContextSnapshot(Object.assign({}, o, { kind: 'crew' }));
@@ -2906,112 +2883,104 @@
     if (ctx.crewCount >= 11) {
       return { ok: false, reason: 'O bando já tem 12 pessoas contando o capitão.' };
     }
+    const crewEng = window.UVP_CREW_ENGINE;
+    const slots = crewEng && typeof crewEng.openClassSlots === 'function' ? crewEng.openClassSlots() : [];
+    if (!slots.length) return { ok: false, reason: 'Não sobra função no bando pela regra de classes.' };
+    let slot = null;
+    if (o.classId) {
+      slot = slots.find(x => x.classId === o.classId) || null;
+      if (!slot) return { ok: false, reason: 'O bando não comporta mais essa classe.' };
+    }
 
     const executeGen = (tx) => {
       if (!Array.isArray(state.recruitCandidates)) state.recruitCandidates = [];
+      const pendingIds = new Set(state.recruitCandidates.map(c => c.classId + '/' + (c.subclass || '')));
       let candidate = null;
 
-      {
-        // Recrutamento livre e orgânico: qualquer vaga, qualquer ordem (máx. 12 com o capitão).
-        const minaInCrewOrPool =
-          (state.crew || []).some(m => /mina\s+forja/i.test(String(m.name || ''))) ||
-          state.recruitCandidates.some(c => /mina\s+forja/i.test(String(c.name || '')));
-        const shouldOfferMina = !minaInCrewOrPool && (o.preferMina === true || (o.preferMina !== false && rng() < 0.28));
+      // Mina Forja-Fina (original do jogo) às vezes cruza o caminho, se a função dela couber.
+      const minaKnown = (state.crew || []).some(m => /mina\s+forja/i.test(String(m.name || '')))
+        || state.recruitCandidates.some(c => /mina\s+forja/i.test(String(c.name || '')));
+      const minaFits = !minaKnown && (!crewEng || crewEng.canJoin('inventor', 'Alquimista').ok);
+      const offerMina = !o.classId && minaFits && (o.preferMina === true || (o.preferMina !== false && rng() < 0.28));
 
-        if (shouldOfferMina) {
-          const minaCanon = (state.captainCanon && Array.isArray(state.captainCanon.optionalCanonAllies) && state.captainCanon.optionalCanonAllies[0]) || {
-            id: 'canon-mina-forja-fina', name: 'Mina Forja-Fina', age: 19, role: 'Inventora', combatant: false, ref: 'Criadora canônica do protótipo da Manopla Arcana (ITEM-001, 1/1).'
-          };
-          const minaLore = (typeof knownAllyLoreClass === 'function') ? knownAllyLoreClass(minaCanon.name) : null;
-          const bg = window.UVP_BACKGROUND_ENGINE
-            ? window.UVP_BACKGROUND_ENGINE.enrichEntity('crew', { id: minaCanon.id, name: minaCanon.name, role: minaCanon.role, culture: 'Oficinas da Troca (Fullmetal Alchemist)', summary: minaCanon.ref }, { forGm: false })
-            : null;
-          candidate = {
-            id: 'proc-mina-forja-fina',
-            name: minaCanon.name,
-            role: minaCanon.role,
-            age: 19,
-            lockedAge: 19,
-            combatant: false,
-            orderLocked: false,
-            fixedOrder: false,
-            classId: minaLore ? minaLore.classId : 'inventor',
-            subclass: minaLore ? minaLore.subclass : '',
-            affinityId: minaLore ? minaLore.affinityId : null,
-            voiceActor: 'Beatriz Lins',
-            timbre: 'Vivo e técnico de oficina',
-            cost: 0,
-            culture: ctx.islandCulture,
-            islandCode: ctx.islandCode,
-            islandName: ctx.islandName,
-            source: 'procedural-canon-free',
-            procedural: true,
-            popInspiration: bg ? bg.popInspiration : '',
-            bgOrigin: bg ? bg.origin : '',
-            bgHook: bg ? bg.hook : '',
-            loreSummary: bg ? bg.loreSummary : minaCanon.ref,
-            generatedDay: ctx.worldDay
-          };
-        } else {
-          // Escolhe papel ainda não coberto (qualquer um pode ser combatente)
-          const canBeCombatant = ctx.currentCombatants < ctx.maxCombatants;
-          const eligibleRoles = PROC_CREW_ROLES.filter(r => (canBeCombatant || !r.combatant) && !ctx.filledRoles.some(fr => fr.includes(r.role.toLowerCase().split(' ')[0])));
-          const rolePool = eligibleRoles.length ? eligibleRoles : PROC_CREW_ROLES.filter(r => canBeCombatant || !r.combatant);
-          const pickedRole = pickPrng(rng, rolePool) || PROC_CREW_ROLES[0];
-          const first = pickPrng(rng, PROC_FIRST_NAMES);
-          const ep = pickPrng(rng, PROC_EPITHETS);
-          const fullName = first + ' ' + ep;
-          const procClass = procCrewClassOf(pickedRole.crewClass, rng);
-          const age = 18 + Math.floor(rng() * 14);
-          pw.seq += 1;
-          const pid = 'PROC-CREW-' + ctx.islandCode + '-' + pw.seq;
-          const rawCost = Math.round((3500 + Math.floor(rng() * 6500)) * ctx.econMultiplier);
-          const bg = window.UVP_BACKGROUND_ENGINE
-            ? window.UVP_BACKGROUND_ENGINE.enrichEntity('crew', {
-              id: pid,
-              name: fullName,
-              role: pickedRole.role,
-              sea: ctx.sea,
-              culture: ctx.islandCulture,
-              summary: `${fullName} atua em ${ctx.islandName} (${ctx.sea}) como ${pickedRole.role.toLowerCase()} sem Akuma no Mi.`
-            }, { forGm: false })
-            : null;
-          candidate = {
-            id: pid,
-            name: fullName,
-            role: pickedRole.role,
-            age,
-            lockedAge: age,
-            combatant: Boolean(pickedRole.combatant && canBeCombatant),
-            orderLocked: false,
-            fixedOrder: false,
-            hasFruit: false,
-            classId: procClass.classId,
-            subclass: procClass.subclass,
-            affinityId: procClass.affinityId,
-            voiceActor: pickedRole.voice,
-            timbre: pickedRole.timbre,
-            cost: rawCost,
-            culture: ctx.islandCulture,
-            islandCode: ctx.islandCode,
-            islandName: ctx.islandName,
-            source: 'procedural',
-            procedural: true,
-            popInspiration: bg ? bg.popInspiration : '',
-            bgOrigin: bg ? bg.origin : '',
-            bgHook: bg ? bg.hook : '',
-            loreSummary: bg ? bg.loreSummary : '',
-            generatedDay: ctx.worldDay
-          };
+      let npc = null;
+      if (offerMina) {
+        const lore = (typeof knownAllyLoreClass === 'function') ? knownAllyLoreClass('Mina Forja-Fina') : null;
+        const met = window.UVP_NPC_ENGINE.meet({
+          name: 'Mina Forja-Fina', kind: 'combatente', gender: 'f', age: 19, ageGroup: 'jovem',
+          classId: lore ? lore.classId : 'inventor', subclass: lore ? lore.subclass : 'Alquimista',
+          crewClass: 'Inventor/' + (lore ? lore.subclass : 'Alquimista'), affinityId: lore ? lore.affinityId : 'alquimia',
+          rank: 'D', stage: 1, culture: 'Oficinas da Troca (Fullmetal Alchemist)', region: ctx.sea
+        }, { id: 'proc-mina-forja-fina', island: ctx.islandName, islandCode: ctx.islandCode, sea: ctx.sea, subPlaceName: ctx.subPlaceName || 'Cais Principal' });
+        if (!met || !met.ok) return { ok: false, reason: (met && met.msg) || 'Mina não pôde ser encontrada.' };
+        npc = met.npc;
+        npc.origin = 'Original';
+      } else {
+        // Classe pedida, ou a mais útil: classe que falta a bordo pesa 3, classe repetível pesa 1.
+        if (!slot) {
+          const have = new Set((crewEng ? crewEng.crewRoster() : []).map(r => r.classId));
+          const pool = slots.filter(x => x.subclasses.some(sub => !pendingIds.has(x.classId + '/' + sub)));
+          const usable = pool.length ? pool : slots;
+          const weights = usable.map(x => (have.has(x.classId) ? 1 : 3));
+          let r = rng() * weights.reduce((a, b) => a + b, 0);
+          slot = usable[usable.length - 1];
+          for (let i = 0; i < usable.length; i++) { r -= weights[i]; if (r < 0) { slot = usable[i]; break; } }
         }
+        const subs = slot.subclasses.filter(sub => !pendingIds.has(slot.classId + '/' + sub));
+        const gen = generateLocalNpc({
+          forceKind: 'combatente', classId: slot.classId, subclassPool: subs.length ? subs : slot.subclasses,
+          salt: 'cand-' + (o.salt || pw.seq), allowAtSea: true, subPlaceId: o.subPlaceId, subPlaceName: o.subPlaceName
+        });
+        if (!gen || !gen.ok) return { ok: false, reason: (gen && gen.reason) || 'Ninguém apareceu.' };
+        npc = gen.npc;
       }
 
       // Garante que não entra ator morto
-      if (window.UVP_WORLD_SYNC && window.UVP_WORLD_SYNC.isActorDead(candidate.id)) {
+      if (window.UVP_WORLD_SYNC && window.UVP_WORLD_SYNC.isActorDead(npc.id)) {
         return { ok: false, reason: 'Candidato bloqueado por óbito irreversível.' };
       }
+      const cls = (typeof CREW_CLASSES !== 'undefined') ? CREW_CLASSES.find(c => c.id === npc.classId) : null;
+      const voice = (typeof nextUniqueVoice === 'function')
+        ? nextUniqueVoice({ name: npc.name, role: npc.crewClass, age: npc.age, gender: npc.gender === 'f' ? 'F' : 'M', personality: '' })
+        : { actor: '', timbre: '' };
+      const bg = window.UVP_BACKGROUND_ENGINE
+        ? window.UVP_BACKGROUND_ENGINE.enrichEntity('crew', { id: npc.id, name: npc.name, role: npc.crewClass, sea: ctx.sea, culture: npc.culture || ctx.islandCulture, summary: npc.name + ' vive em ' + ctx.islandName + ' (' + ctx.sea + ') e trabalha como ' + String(npc.crewClass || '').toLowerCase() + '.' }, { forGm: false })
+        : null;
+      // Quem entra por causa da própria história (marco do arco 1, Mina) não cobra para embarcar.
+      const rawCost = (offerMina || o.free === true) ? 0 : Math.round((3500 + Math.floor(rng() * 6500)) * ctx.econMultiplier);
+      candidate = {
+        id: npc.id,
+        npcId: npc.id,
+        name: npc.name,
+        role: npc.crewClass,
+        age: npc.age,
+        lockedAge: npc.age,
+        combatant: Boolean(cls && cls.combatant),
+        orderLocked: false,
+        fixedOrder: false,
+        hasFruit: Boolean(npc.akumaType),
+        classId: npc.classId,
+        subclass: npc.subclass,
+        affinityId: npc.affinityId,
+        rank: npc.rank,
+        voiceActor: voice.actor,
+        timbre: voice.timbre,
+        cost: rawCost,
+        culture: npc.culture || ctx.islandCulture,
+        islandCode: ctx.islandCode,
+        islandName: ctx.islandName,
+        source: offerMina ? 'procedural-canon-free' : 'procedural',
+        procedural: true,
+        popInspiration: bg ? bg.popInspiration : '',
+        bgOrigin: bg ? bg.origin : '',
+        bgHook: bg ? bg.hook : '',
+        loreSummary: bg ? bg.loreSummary : '',
+        generatedDay: ctx.worldDay
+      };
 
       pw.seq += 1;
+      // A mesma pessoa reencontrada não vira um segundo candidato.
+      pw.crewCandidates = pw.crewCandidates.filter(c => !c || c.id !== candidate.id);
       pw.crewCandidates.unshift(candidate);
       if (pw.crewCandidates.length > 40) pw.crewCandidates.length = 40;
       if (!state.recruitCandidates.some(c => c.id === candidate.id || c.name === candidate.name)) {
@@ -3019,15 +2988,11 @@
       }
       if (typeof enforceLockedAges === 'function') enforceLockedAges();
 
-      // Registra presença física na ilha atual se atracado
-      if (!ctx.isAtSea && window.UVP_LOCATION_PRESENCE_ENGINE && typeof window.UVP_LOCATION_PRESENCE_ENGINE.registerLocalPresence === 'function') {
+      // Registra presença física na ilha atual se atracado (o NPC gerado já foi registrado por generateLocalNpc)
+      if (offerMina && !ctx.isAtSea && window.UVP_LOCATION_PRESENCE_ENGINE && typeof window.UVP_LOCATION_PRESENCE_ENGINE.registerLocalPresence === 'function') {
         window.UVP_LOCATION_PRESENCE_ENGINE.registerLocalPresence(ctx.islandCode, {
-          id: candidate.id,
-          name: candidate.name,
-          role: candidate.role + ' (Candidato)',
-          subPlaceId: ctx.subPlaceId || '',
-          subPlaceName: ctx.subPlaceName || 'Cais Principal',
-          source: 'procedural'
+          id: candidate.id, name: candidate.name, role: candidate.role + ' (Candidato)',
+          subPlaceId: ctx.subPlaceId || '', subPlaceName: ctx.subPlaceName || 'Cais Principal', source: 'procedural'
         });
       }
 
@@ -3047,15 +3012,17 @@
       return { ok: true, candidate, recruitPhase: ctx.recruitPhase };
     };
 
-    const r = runProcTx('Geração Procedural de Candidato', 'proc-crew-' + ctx.contextSeed + '-' + (o.salt || pw.seq), executeGen, o.persist);
-    return r.ok ? (r.result || { ok: true }) : { ok: false, reason: r.error || 'Falha na geração procedural de candidato.' };
+    const r = runProcTx('Geração Procedural de Candidato', 'proc-crew-' + ctx.contextSeed + '-' + (o.salt || pw.seq) + '-' + (o.classId || ''), executeGen, o.persist);
+    return r.ok ? (r.result || { ok: true }) : { ok: false, reason: (r.result && r.result.reason) || r.error || 'Falha na geração procedural de candidato.' };
   }
 
   /**
    * Morador ou visitante de uma ilha pelo modelo híbrido (Pacote N): às vezes a cena puxa alguém
    * do banco que mora na região (NPC_BANK); senão o gerador cria um novo (cerca de 70% civis).
    * Todo NPC gerado é um encontro: entra em state.npcs pelo UVP_NPC_ENGINE e fica salvo.
-   * @param {{subPlaceId?: string, subPlaceName?: string, salt?: string, preferBank?: boolean, forceKind?: string, profession?: string, persist?: boolean, allowAtSea?: boolean}} [opts]
+   * @param {{subPlaceId?: string, subPlaceName?: string, salt?: string, preferBank?: boolean, forceKind?: string, profession?: string, persist?: boolean, allowAtSea?: boolean,
+   *   classId?: string, subclass?: string, subclassPool?: string[], rankMin?: string, rankMax?: string}} [opts]
+   *   classId/subclass/subclassPool/rankMin/rankMax: a cena pede uma pessoa de certa classe ou faixa (o banco fica de fora)
    * @returns {{ok: boolean, npc?: object, fromBank?: boolean, reason?: string}}
    */
   function generateLocalNpc(opts) {
@@ -3076,7 +3043,8 @@
       const deadIds = Object.keys((state.txInfra && state.txInfra.deadActors) || {});
       const here = (window.UVP_LOCATION_PRESENCE_ENGINE && typeof window.UVP_LOCATION_PRESENCE_ENGINE.getPresenceSnapshot === 'function')
         ? (window.UVP_LOCATION_PRESENCE_ENGINE.getPresenceSnapshot({}).presentOnIsland || []).map(a => a.id) : [];
-      const tryBank = o.preferBank === true || (!o.forceKind && !o.profession && rng() * 100 < NPC_TUNING.bankPullPct);
+      // Pedido de classe ou de faixa de rank (cena do arco 1) não puxa do banco.
+      const tryBank = o.preferBank === true || (!o.forceKind && !o.profession && !o.classId && rng() * 100 < NPC_TUNING.bankPullPct);
       const bankPick = tryBank ? pickBankResident(rng, { region, locId: ctx.locId, deadIds, excludeIds: here }) : null;
       const at = {
         island: ctx.islandName,
@@ -3091,7 +3059,10 @@
         : window.UVP_NPC_ENGINE.meet(src, where));
       const met = bankPick
         ? register(bankPick, at)
-        : register(rollProceduralNpc(rng, { place: ctx.place || ctx.sea, culture: ctx.islandCulture, forceKind: o.forceKind, profession: o.profession }),
+        : register(rollProceduralNpc(rng, {
+          place: ctx.place || ctx.sea, culture: ctx.islandCulture, forceKind: o.forceKind, profession: o.profession,
+          classId: o.classId, subclass: o.subclass, subclassPool: o.subclassPool, rankMin: o.rankMin, rankMax: o.rankMax
+        }),
           Object.assign({ id: 'PROC-NPC-' + ctx.islandCode + '-' + pw.seq }, at));
       if (!met || !met.ok) return { ok: false, reason: (met && met.msg) || 'Falha ao registrar o NPC.' };
       const npc = met.npc;
@@ -3440,9 +3411,11 @@
     const issues = [];
     const seenIds = new Set();
     const exclRe = /\b1522\b|\bCM\b|timeskip|multiverso|authorTruth|trueVersion|secretLayer/i;
+    // Candidato a tripulante é a mesma pessoa que o NPC conhecido de mesmo id: conta uma vez só.
+    const candidateIds = new Set(pw ? pw.crewCandidates.map(c => c && c.id) : []);
     const allBuckets = pw ? [
       ...pw.crewCandidates,
-      ...(Array.isArray(state.npcs) ? state.npcs : []).filter(n => n && n.procedural && n.alive !== false),
+      ...(Array.isArray(state.npcs) ? state.npcs : []).filter(n => n && n.procedural && n.alive !== false && !candidateIds.has(n.id)),
       ...pw.encounters,
       ...pw.contracts,
       ...pw.items,

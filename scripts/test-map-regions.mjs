@@ -173,7 +173,7 @@ t('MAP-09 outros bandos ficam no rank da região onde atuam', () => {
 t('MAP-10 com o mundo andando, os bandos rivais só ficam em mares que comportam o rank deles', () => {
   const out = run(sb, `(() => {
     const cc = window.UVP_CHARACTER_CREATION;
-    cc.startCampaign({ name: 'Teste Mapa', age: 20, description: '', mode: 'so_afinidade', affinityId: 'haki' }, cc.drawFruitOptions(() => 0.5));
+    cc.startCampaign({ name: 'Teste Mapa', age: 20, description: '', classId: 'navegador', mode: 'so_afinidade', affinityId: 'haki' }, cc.drawFruitOptions(() => 0.5));
     for (let d = 0; d < 24; d++) pulseLivingWorld();
     return state.otherCrews.filter(c => {
       const r = regionRankRange(c.sea); const i = RANK_TIERS.indexOf(c.tier);

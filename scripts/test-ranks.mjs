@@ -25,7 +25,7 @@ const START = (mode, fruitPick) => `(() => {
   const cc = window.UVP_CHARACTER_CREATION;
   const draw = cc.drawFruitOptions(${SEEDED_RAND});
   const fruit = ${fruitPick || "''"};
-  return cc.startCampaign({ name: 'Teste Rank', age: 20, description: '', mode: '${mode}', affinityId: 'haki', fruit: typeof fruit === 'function' ? fruit(draw) : fruit }, draw);
+  return cc.startCampaign({ name: 'Teste Rank', age: 20, description: '', classId: 'combatente', subclass: 'Lutador', mode: '${mode}', affinityId: 'haki', fruit: typeof fruit === 'function' ? fruit(draw) : fruit }, draw);
 })()`;
 
 let passed = 0;
@@ -195,9 +195,11 @@ t('RNK-08: fruta de rank alto se domina mais devagar', () => {
     const sb = boot();
     return run(sb, `(() => {
       const target = MYTHIC_FRUITS_200.find(f => f.tier === '${tier}' && /Paramecia/.test(f.type));
-      const start = window.UVP_CHARACTER_CREATION.startCampaign({ name: 'Teste', age: 20, description: '', mode: 'fruta_e_afinidade', affinityId: 'haki', fruit: 'Paramecia — ' + target.name }, { Paramecia: [{ name: target.name, value: 'Paramecia — ' + target.name, type: 'Paramecia' }], Logia: [], Zoan: [] });
+      const start = window.UVP_CHARACTER_CREATION.startCampaign({ name: 'Teste', age: 20, description: '', classId: 'combatente', subclass: 'Lutador', mode: 'fruta_e_afinidade', affinityId: 'haki', fruit: 'Paramecia — ' + target.name }, { Paramecia: [{ name: target.name, value: 'Paramecia — ' + target.name, type: 'Paramecia' }], Logia: [], Zoan: [] });
+      // A fruta escolhida só é comida no fim do arco 1; aqui o teste a come direto.
+      const eat = window.UVP_POWER_ENGINE.eatPendingFruit('teste de maestria');
       const tr = window.UVP_POWER_ENGINE.trainSystem('akuma_no_mi', 'teste');
-      return { ok: start.ok && tr.ok, xp: tr.xp, rank: window.UVP_POWER_ENGINE.getPowerSheet().fruit.rank };
+      return { ok: start.ok && eat.ok && tr.ok, xp: tr.xp, rank: window.UVP_POWER_ENGINE.getPowerSheet().fruit.rank };
     })()`);
   };
   const s = xpFor('S');

@@ -295,6 +295,7 @@
       version: '6.0.0',
       worldSim: {
         day: (typeof state !== 'undefined' && state && state.worldDay) ? Number(state.worldDay) : 1,
+        minute: (typeof UVP_CLOCK !== 'undefined') ? UVP_CLOCK.getMinute() : 360,
         tickCount: 0,
         lastReason: 'Inicialização Era Única',
         events: eventState,
@@ -530,6 +531,10 @@
         }
       }
 
+      // Dias inteiros passados direto (viagem, descanso longo) também devolvem o corpo do capitão;
+      // advanceHours já recupera as horas dele e avisa para não contar duas vezes.
+      if (!cfg._bodyRecoveredByHours) recoverBodyByHours(count * 24);
+
       recordCauseSafe('WORLD_DAYS_ADVANCED', `Relógio mundial avançou +${count}d (Dia ${v.worldSim.day})`, v.worldSim.day, [], ['UVP_WORLD_SIM', 'UVP_NPC_BRAIN', 'UVP_ECON_ENGINE', 'UVP_VOYAGE_ENGINE']);
       const evtPayload = { days: count, day: v.worldSim.day, eventsCount: eventsTriggered.length, reason: label };
       if (tx) tx.queueEvent('WORLD_DAYS_ADVANCED', evtPayload, { sourceEngine: 'UVP_WORLD_SIM' });
@@ -550,6 +555,57 @@
         livingWorld: livingDays.filter(Boolean)
       };
     });
+  }
+
+  /**
+   * Devolve fadiga, vigor e foco mental ao capitão pelas horas passadas (COMBAT_RECOVERY_TUNING).
+   * Chamado só dentro de transações do relógio. Retorna o quanto mudou.
+   */
+  function recoverBodyByHours(hours) {
+    const v = ensureState();
+    const t = (typeof COMBAT_RECOVERY_TUNING !== 'undefined') ? COMBAT_RECOVERY_TUNING : null;
+    if (!v || !v.combat || !t || !(hours > 0)) return { fatigue: 0, stamina: 0, mental: 0 };
+    const c = v.combat;
+    const before = { f: c.playerFatigue, s: c.playerStamina, m: c.playerMental };
+    c.playerFatigue = clamp(Math.round(c.playerFatigue - t.fatiguePerHour * hours), 0, 100);
+    c.playerStamina = clamp(Math.round(c.playerStamina + t.staminaPerHour * hours), 0, 100);
+    c.playerMental = clamp(Math.round(c.playerMental + t.mentalPerHour * hours), 0, 100);
+    return { fatigue: c.playerFatigue - before.f, stamina: c.playerStamina - before.s, mental: c.playerMental - before.m };
+  }
+
+
+  /**
+   * Passa horas no relógio único. Ao cruzar a meia-noite, o dia vira por advanceDays (uma vez por
+   * dia cruzado), com todos os passos diários do mundo. Tudo numa transação só.
+   * @param {number} hours horas (0,25 a 72; frações viram minutos)
+   * @param {string} reason motivo (rótulo de origem)
+   * @param {{skipVoyageIfSceneAdvanced?: boolean}} [opts] repassado ao advanceDays
+   * @returns {{ok: boolean, day: number, minute: number, hour: string, daysAdvanced: number, msg?: string}}
+   */
+  function advanceHours(hours, reason, opts) {
+    const v = ensureState();
+    if (!v) return { ok: false, msg: 'Estado indisponível.' };
+    const minutes = Math.round(clamp(Number(hours) || 0, 0.25, 72) * 60);
+    const label = String(reason || 'Horas passando');
+    return runTx('Avançar relógio (+' + minutes + 'min)', ['UVP_WORLD_SIM'], () => {
+      const total = UVP_CLOCK.getMinute() + minutes;
+      const days = Math.floor(total / 1440);
+      let dayRes = null;
+      if (days > 0) {
+        dayRes = advanceDays(days, label, Object.assign({}, opts || {}, { _bodyRecoveredByHours: true }));
+        if (!dayRes || !dayRes.ok) throw new Error((dayRes && dayRes.msg) || 'O dia não pôde virar.');
+      }
+      UVP_CLOCK.setMinute(total % 1440);
+      recoverBodyByHours(minutes / 60);
+      v.worldSim.lastReason = label;
+      return { ok: true, day: v.worldSim.day, minute: v.worldSim.minute, hour: UVP_CLOCK.formatMinute(v.worldSim.minute), daysAdvanced: days, dayResult: dayRes };
+    });
+  }
+
+  /** Maré agora, pelo relógio único (tideAt, módulo 02). */
+  function currentTide() {
+    const v = ensureState();
+    return tideAt(v ? v.worldSim.day : 1, UVP_CLOCK.getMinute());
   }
 
   function renderMundoWorldSimPanel(container) {
@@ -630,6 +686,8 @@
     version: '6.0.0',
     priority: 'P0',
     advanceDays,
+    advanceHours,
+    currentTide,
     triggerEvent,
     pushHeadline,
     getState: () => { const v = ensureState(); return v ? v.worldSim : null; },
@@ -890,6 +948,8 @@
           defenderKilled = Boolean(deathRes && deathRes.ok);
         }
       }
+      // Arco 1: vencer o antagonista local é um marco (a cena decide o que vem depois).
+      if (defenderDefeated && atk.id === 'PLAYER') arc1OnDefeat(def.id, Boolean(p.lethal), tx);
       // Saque: o capitão pode tirar uma peça de quem derrotou (rank abaixo do derrotado, teto da região).
       const loot = (defenderDefeated && atk.id === 'PLAYER' && def.id !== 'PLAYER')
         ? lootFrom(def.id, actorRankFromScores(def.scores), v.worldSim.day + '|' + (v.combat.turnCount + 1))
@@ -914,6 +974,7 @@
         defenderHpBefore: hpBefore,
         defenderHpAfter: defVital.hp,
         defenderMaxHp: defVital.maxHp,
+        playerFatigueAfter: v.combat.playerFatigue,
         defenderDefeated,
         defenderKilled,
         sourceCancelled,
@@ -2155,8 +2216,11 @@
     sheetWrite('Ficha de poder: criação', (tx) => {
       if (!state.captainCanon || typeof state.captainCanon !== 'object') state.captainCanon = {};
       const mastery = {}, energy = {};
-      [sys.id].concat(fruit ? ['akuma_no_mi'] : []).forEach(id => { mastery[id] = 0; energy[id] = stageForXp(0).energy; });
-      state.captainCanon.powerSheet = { version: 1, affinityId: sys.id, fruit, mastery, energy, learnedExtra: [], lastTechnique: null };
+      mastery[sys.id] = 0;
+      energy[sys.id] = stageForXp(0).energy;
+      // A fruta escolhida na criação só é comida no fim do arco 1 (eatPendingFruit): até lá o
+      // capitão luta só com a afinidade.
+      state.captainCanon.powerSheet = { version: 1, affinityId: sys.id, fruit: null, pendingFruit: fruit, mastery, energy, learnedExtra: [], lastTechnique: null };
       state.captainCanon.affinity = sys.label;
       state.captainCanon.chosenArc1Fruit = p.fruit ? String(p.fruit) : '';
       if (tx) tx.queueEvent('POWER_SHEET_CREATED', { affinityId: sys.id, fruitType: fruit ? fruit.type : null }, { sourceEngine: 'UVP_POWER_ENGINE' });
@@ -2164,6 +2228,29 @@
     });
     ensurePowerSheet();
     return { ok: true, sheet: getPowerSheet() };
+  }
+
+  /**
+   * O capitão come a Akuma no Mi escolhida na criação (marco do tesouro do arco 1). Uma vez só.
+   * @param {string} reason o que aconteceu na história
+   * @returns {{ok: boolean, fruit?: object, msg?: string}}
+   */
+  function eatPendingFruit(reason) {
+    const ps = ensurePowerSheet();
+    if (!ps) return { ok: false, msg: 'O capitão ainda não tem ficha de poder.' };
+    if (ps.fruit) return { ok: false, msg: 'O capitão já comeu uma Akuma no Mi.' };
+    if (!ps.pendingFruit) return { ok: false, msg: 'Nenhuma fruta escolhida na criação.' };
+    const why = String(reason || '').trim();
+    if (!why) return { ok: false, msg: 'Comer a fruta precisa de um motivo na história.' };
+    return sheetWrite('Ficha de poder: Akuma no Mi', (tx) => {
+      ps.fruit = ps.pendingFruit;
+      ps.pendingFruit = null;
+      ps.mastery.akuma_no_mi = 0;
+      ps.energy.akuma_no_mi = stageForXp(0).energy;
+      ps.fruitEatenDay = Number(state.worldDay) || 1;
+      if (tx) tx.queueEvent('FRUIT_EATEN', { fruit: ps.fruit.name, type: ps.fruit.type, reason: why.slice(0, 120) }, { sourceEngine: 'UVP_POWER_ENGINE' });
+      return { ok: true, fruit: Object.assign({}, ps.fruit) };
+    });
   }
 
   function systemNature(sysId, fruit) {
@@ -2226,7 +2313,8 @@
       };
     });
     const fruit = ps.fruit ? Object.assign({}, ps.fruit, { rank: ps.fruit.rank || fruitRankByName(ps.fruit.name) }) : null;
-    return { affinityId: ps.affinityId, fruit, systems, lastTechnique: ps.lastTechnique };
+    const pendingFruit = ps.pendingFruit ? Object.assign({}, ps.pendingFruit, { rank: ps.pendingFruit.rank || fruitRankByName(ps.pendingFruit.name) }) : null;
+    return { affinityId: ps.affinityId, fruit, pendingFruit, systems, lastTechnique: ps.lastTechnique };
   }
 
   function stepLetter(letter, steps) {
@@ -2492,6 +2580,7 @@
     parseFruit,
     ensurePowerSheet,
     setupPowerSheet,
+    eatPendingFruit,
     getPowerSheet,
     computePlayerAxes,
     resolveInteraction,
@@ -2577,6 +2666,12 @@
     if (!Number.isFinite(age) || age < rules.ageMin || age > rules.ageMax) errors.push('Idade entre ' + rules.ageMin + ' e ' + rules.ageMax + ' anos.');
     const description = String(p.description || '').replace(/[<>]/g, '').replace(/\s+/g, ' ').trim();
     if (description.length > rules.descriptionMax) errors.push('Descrição com no máximo ' + rules.descriptionMax + ' caracteres.');
+    const classes = (typeof CREW_CLASSES !== 'undefined') ? CREW_CLASSES : [];
+    const cls = classes.find(c => c.id === String(p.classId || '') && !c.captainOnly) || null;
+    let subclass = String(p.subclass || '').trim();
+    if (!cls) errors.push('Escolha a classe do capitão (uma das 11; Capitão é o cargo, não a classe).');
+    else if (subclass && !cls.subclasses.includes(subclass)) errors.push('Subclasse inválida para ' + cls.label + '.');
+    else if (!subclass && (rules.subclassRequiredFor || []).includes(cls.id)) errors.push(cls.label + ' precisa de uma subclasse (' + cls.subclasses.join(', ') + ').');
     const mode = rules.powerModes[p.mode] ? p.mode : 'so_afinidade';
     const sys = getSystem(p.affinityId);
     if (!sys || sys.id === 'akuma_no_mi') errors.push('Escolha uma afinidade entre os 12 sistemas de poder.');
@@ -2588,12 +2683,24 @@
       else fruit = String(p.fruit);
     }
     if (errors.length) return { ok: false, errors };
-    return { ok: true, data: { name, age, description, mode, affinityId: sys.id, affinityLabel: sys.label, fruit } };
+    return { ok: true, data: { name, age, description, mode, affinityId: sys.id, affinityLabel: sys.label, fruit, classId: cls.id, classLabel: cls.label, subclass, seed: (typeof p.seed === 'string' && p.seed.trim()) ? p.seed.trim().slice(0, 64) : null } };
+  }
+
+  /** Semente nova de campanha (aleatória do navegador; o nome só entra como sal). */
+  function newCampaignSeed(name) {
+    let rnd = '';
+    try {
+      const c = (typeof crypto !== 'undefined' && crypto && typeof crypto.getRandomValues === 'function') ? crypto : null;
+      if (c) rnd = Array.from(c.getRandomValues(new Uint32Array(2))).map(n => n.toString(36)).join('');
+    } catch (e) { rnd = ''; }
+    if (!rnd) rnd = Math.floor(Math.random() * 0x7fffffff).toString(36) + Date.now().toString(36);
+    return String(name || '').slice(0, 16) + '#' + rnd;
   }
 
   /**
    * Começa a campanha com a ficha criada. Uma transação só (idempotente: duplo clique não duplica).
-   * @param {object} input {name, age, description, mode, affinityId, fruit}
+   * @param {object} input {name, age, description, mode, affinityId, fruit, classId, subclass, seed?}
+   *   seed (opcional) fixa a semente da campanha; sem ela, cada campanha nova sorteia a sua.
    * @param {object} [draw] frutas sorteadas mostradas ao jogador (para conferir a escolha)
    */
   function startCampaign(input, draw) {
@@ -2601,8 +2708,11 @@
     if (!v.ok) return { ok: false, msg: v.errors[0], errors: v.errors };
     const d = v.data;
     if (typeof state === 'undefined' || !state) return { ok: false, msg: 'Estado indisponível.' };
+    // Semente da campanha: duas campanhas com o mesmo nome não encontram as mesmas pessoas.
+    const campaignSeed = d.seed || newCampaignSeed(d.name);
     const execStart = (tx) => {
       state.started = true;
+      state.meta.campaignSeed = campaignSeed;
       state.meta.captainName = d.name;
       state.meta.captainAge = d.age;
       state.meta.crewName = '';
@@ -2629,6 +2739,9 @@
       cc.appearance = d.description;
       cc.description = d.description;
       cc.powerMode = d.mode;
+      cc.classId = d.classId;
+      cc.subclass = d.subclass;
+      cc.crewClass = d.classLabel + (d.subclass ? '/' + d.subclass : '');
       cc.fruitDraw = draw ? JSON.parse(JSON.stringify(draw)) : null;
       // A idade é escolhida aqui e fica travada daqui em diante (enforceLockedAges).
       if (state.timeControl && state.timeControl.ageSnapshot) {
@@ -2638,18 +2751,21 @@
       const sheet = setupPowerSheet({ affinityId: d.affinityId, fruit: d.fruit });
       if (!sheet || !sheet.ok) throw new Error((sheet && sheet.msg) || 'Ficha de poder recusada.');
 
-      const powerText = d.fruit ? (d.affinityLabel + ' + ' + d.fruit) : d.affinityLabel;
+      // A fruta escolhida fica guardada para o fim do arco 1; o diário fala só do que o capitão tem.
+      const powerText = 'afinidade ' + d.affinityLabel + ', classe ' + cc.crewClass;
       if (!state.crewDiaries || typeof state.crewDiaries !== 'object') state.crewDiaries = {};
-      state.crewDiaries[d.name] = [{ day: state.worldDay || 1, scene: 1, text: 'Dia 1: ' + d.name + ' (' + d.age + ' anos) começa a jornada. Poder: ' + powerText + '.' }];
+      state.crewDiaries[d.name] = [{ day: state.worldDay || 1, scene: 1, text: 'Dia 1: ' + d.name + ' (' + d.age + ' anos) começa a jornada: ' + powerText + '.' }];
       if (typeof ensureVoicePriorityCasting === 'function') ensureVoicePriorityCasting(true);
-      state.currentScene = buildOpeningScene1(d.name, d.fruit || '', d.affinityLabel, { age: d.age, description: d.description });
+      const arcRes = arc1Begin(tx);
+      if (!arcRes || !arcRes.ok) throw new Error((arcRes && arcRes.msg) || 'O arco 1 não começou.');
+      state.currentScene = buildOpeningScene1(d.name, '', d.affinityLabel, { age: d.age, description: d.description });
       if (!Array.isArray(state.journal)) state.journal = [];
-      state.journal.unshift({ day: state.worldDay || 1, scene: 1, text: 'Início de ' + d.name + ' (' + d.age + ' anos). Poder: ' + powerText + '.' });
+      state.journal.unshift({ day: state.worldDay || 1, scene: 1, text: 'Início de ' + d.name + ' (' + d.age + ' anos): ' + powerText + '.' });
       if (typeof addLedger === 'function') addLedger('INÍCIO', d.name + ' iniciou a jornada (' + powerText + ').');
       if (window.UVP_CAUSALITY_ENGINE && typeof window.UVP_CAUSALITY_ENGINE.recordCause === 'function') {
         window.UVP_CAUSALITY_ENGINE.recordCause({ type: 'CAMPAIGN_STARTED', label: 'Início da campanha: ' + d.name, worldDay: state.worldDay || 1, entities: ['PLAYER', state.meta.location || 'East Blue'], engines: ['UVP_NARRATOR', 'UVP_WORLD_SYNC'] });
       }
-      if (tx) tx.queueEvent('CAMPAIGN_STARTED', { captain: d.name, age: d.age, affinity: d.affinityId, fruit: d.fruit, location: state.meta.location }, { sourceEngine: 'UVP_NARRATOR' });
+      if (tx) tx.queueEvent('CAMPAIGN_STARTED', { captain: d.name, age: d.age, affinity: d.affinityId, classId: d.classId, subclass: d.subclass, pendingFruit: d.fruit, location: state.meta.location }, { sourceEngine: 'UVP_NARRATOR' });
       else if (typeof saveState === 'function') saveState();
       return { ok: true };
     };
@@ -2670,7 +2786,12 @@
     drawFruitOptions,
     validateCreation,
     startCampaign,
-    listAffinities: () => powerData().systems.map(s => ({ id: s.id, label: s.label, universe: s.universe, nature: s.nature, summary: s.summary, weakness: s.weakness }))
+    listAffinities: () => powerData().systems.map(s => ({ id: s.id, label: s.label, universe: s.universe, nature: s.nature, summary: s.summary, weakness: s.weakness })),
+    /** As 11 classes que o jogador pode ter (Capitão é o cargo dele, não a classe). */
+    listClasses: () => ((typeof CREW_CLASSES !== 'undefined') ? CREW_CLASSES : []).filter(c => !c.captainOnly).map(c => ({
+      id: c.id, label: c.label, duty: c.duty, subclasses: c.subclasses.slice(),
+      subclassRequired: (creationRules().subclassRequiredFor || []).includes(c.id)
+    }))
   });
 
   // ---------------------------------------------------------------------------
@@ -2728,8 +2849,40 @@
     const tuning = crewClassData().tuning;
     if (!m || m.alive === false || /morto|falecid/i.test(String(m.status || ''))) return 0;
     const injuries = (typeof state !== 'undefined' && state && Array.isArray(state.injuries)) ? state.injuries : [];
-    const bad = injuries.some(inj => inj && String(inj.target || '') === String(m.name || '') && (inj.severity === 'grave' || inj.permanent));
+    const who = m.isCaptain ? ['Capitão', String(m.name || '')] : [String(m.name || '')];
+    const bad = injuries.some(inj => inj && who.includes(String(inj.target || '')) && (inj.severity === 'grave' || inj.permanent));
     return bad ? tuning.badlyInjuredWeight : 1;
+  }
+
+  /** O capitão como membro do bando, pela classe escolhida na criação (null em save sem classe). */
+  function captainMember() {
+    const cc = (typeof state !== 'undefined' && state && state.captainCanon) || null;
+    if (!cc || !findCrewClass(cc.classId)) return null;
+    return { id: 'PLAYER', name: (state.meta && state.meta.captainName) || cc.name || 'Capitão', classId: cc.classId, subclass: String(cc.subclass || ''), isCaptain: true };
+  }
+
+  /** Classe/Subclasse de quem está no bando, capitão incluído (para a regra de composição). */
+  function crewRoster() {
+    const crew = (typeof state !== 'undefined' && state && Array.isArray(state.crew)) ? state.crew : [];
+    const alive = crew.filter(m => m && m.alive !== false && !/morto|falecid/i.test(String(m.status || '')));
+    return [captainMember()].concat(alive).filter(Boolean).map(m => {
+      const c = memberClass(m);
+      return { id: m.id, name: m.name, classId: c.classId, subclass: c.subclass, isCaptain: Boolean(m.isCaptain) };
+    });
+  }
+
+  /**
+   * Pode alguém com essa Classe/Subclasse entrar no bando agora? (regra de CREW_COMPOSITION_RULES)
+   * @returns {{ok: boolean, code?: string, reason?: string}}
+   */
+  function canJoin(classId, subclass) {
+    if (typeof crewCompositionCheck !== 'function') return { ok: true };
+    return crewCompositionCheck(crewRoster(), { classId: String(classId || ''), subclass: String(subclass || '') });
+  }
+
+  /** Classes e subclasses que ainda cabem no bando. */
+  function openClassSlots() {
+    return (typeof crewOpenClassSlots === 'function') ? crewOpenClassSlots(crewRoster()) : [];
   }
 
   /**
@@ -2744,7 +2897,9 @@
     const best = {}; // classId -> maior peso
     let support = 0;
     const sources = [];
-    crew.forEach(m => {
+    // A classe do capitão também rende a bordo (navegar, curar, cozinhar), mas ele não "cobre" a si mesmo
+    // no combate: o apoio (crewSupportPct) vem só dos outros.
+    [captainMember()].concat(crew).filter(Boolean).forEach(m => {
       const w = memberWeight(m);
       if (!w) return;
       const c = memberClass(m);
@@ -2755,7 +2910,7 @@
         const cls = findCrewClass(cid);
         if (!cls) return;
         best[cid] = Math.max(best[cid] || 0, weight);
-        if (cls.effects.crewSupportPct) support += cls.effects.crewSupportPct * weight;
+        if (cls.effects.crewSupportPct && !m.isCaptain) support += cls.effects.crewSupportPct * weight;
       });
       sources.push({ name: m.name, crewClass: crewClassText(m), weight: w });
     });
@@ -2800,14 +2955,18 @@
       const idx = state.recruitCandidates.findIndex(x => String(x.id) === String(candidateId));
       if (idx === -1) return { ok: false, msg: 'Candidato não encontrado.' };
       if (rawCost > 0 && (state.meta.berries || 0) < rawCost) return { ok: false, msg: 'Berries insuficientes (' + rawCost + ' B$).' };
-      const rc = state.recruitCandidates.splice(idx, 1)[0];
-      if (rawCost > 0) state.meta.berries -= rawCost;
+      const rc = state.recruitCandidates[idx];
       const picked = o.classId ? { classId: (findCrewClass(o.classId) || {}).id, subclass: o.subclass || '' } : null;
       const lore = (typeof knownAllyLoreClass === 'function') ? knownAllyLoreClass(rc.name) : null;
       const cls = (picked && picked.classId) ? picked
         : rc.classId ? { classId: rc.classId, subclass: rc.subclass || '' }
           : lore ? { classId: lore.classId, subclass: lore.subclass }
             : classifyRole(rc.role);
+      // Regra do bando: Classe/Subclasse única e no máximo 2 da mesma classe (capitão conta).
+      const fit = canJoin(cls.classId, cls.subclass);
+      if (!fit.ok) return { ok: false, msg: fit.reason, blockedByRule: fit.code };
+      state.recruitCandidates.splice(idx, 1);
+      if (rawCost > 0) state.meta.berries -= rawCost;
       const age = Number(rc.age || 20);
       const member = {
         id: rc.id, name: rc.name, role: rc.role, classId: cls.classId, subclass: cls.subclass || '',
@@ -2824,6 +2983,7 @@
       recordCauseSafe('CREW_RECRUITED', 'Recrutamento de ' + rc.name + ' (' + label + ')', state.worldDay || 1, [String(rc.id)], ['UVP_CREW_ENGINE', 'UVP_WORLD_SYNC']);
       if (tx) tx.queueEvent('CREW_RECRUITED', { id: rc.id, name: rc.name, role: rc.role, classId: member.classId, subclass: member.subclass, cost: rawCost }, { sourceEngine: 'UVP_CREW_ENGINE' });
       else safeSave();
+      if (typeof arc1OnRecruit === 'function') arc1OnRecruit(member, tx);
       return { ok: true, member: JSON.parse(JSON.stringify(member)), crewClass: label };
     }, { idempotencyKey: 'recruit-' + candidateId });
   }
@@ -2842,6 +3002,11 @@
     if (!cls || cls.captainOnly) return { ok: false, msg: 'Classe inválida: ' + classId };
     const m = (state.crew || []).find(x => String(x.id) === String(memberId));
     if (!m) return { ok: false, msg: 'Tripulante não encontrado.' };
+    const sub = String(subclass || '').replace(/[<>]/g, '').trim().slice(0, 40);
+    if (typeof crewCompositionCheck === 'function') {
+      const fit = crewCompositionCheck(crewRoster().filter(r => String(r.id) !== String(m.id)), { classId: cls.id, subclass: sub });
+      if (!fit.ok) return { ok: false, msg: fit.reason, blockedByRule: fit.code };
+    }
     return runTx('Classe de ' + m.name, ['UVP_CREW_ENGINE'], (tx) => {
       const before = crewClassText(m);
       m.classId = cls.id;
@@ -2882,6 +3047,10 @@
     memberClass,
     crewClassText,
     getCrewModifiers,
+    captainMember,
+    crewRoster,
+    canJoin,
+    openClassSlots,
     recruitCandidate,
     setMemberClass,
     candidatesHere,
@@ -3773,6 +3942,438 @@
     dossierCard,
     presenceLabel: npcPresenceLabel,
     narrationProfiles
+  });
+
+  // ---------------------------------------------------------------------------
+  // ARCO 1 COM RESULTADO FIXO (UVP_ARC1) — Pacote A1
+  // O caminho, as pessoas e as escolhas variam; os marcos de ARC1_RULES (módulo 02) sempre
+  // acontecem. O diretor não muda número nenhum por conta própria: ele confere os marcos no estado,
+  // garante que a oportunidade apareça na cena e chama os motores de sempre (tripulação, combate,
+  // ficha de poder, itens, relógio). Estado em enginesV6.arc1; a rival fica em state.rivalCrew
+  // (vale depois do arco, faccoes-e-bandos.md 15.2).
+  // ---------------------------------------------------------------------------
+  function arc1Rules() {
+    return (typeof ARC1_RULES !== 'undefined') ? ARC1_RULES : null;
+  }
+
+  function arc1State() {
+    const v = ensureState();
+    return v && v.arc1 && typeof v.arc1 === 'object' ? v.arc1 : null;
+  }
+
+  function arc1Scene() {
+    return Number(state.meta && state.meta.sceneNumber) || 1;
+  }
+
+  function arc1Day() {
+    return Number(state.worldDay) || 1;
+  }
+
+  function arc1Here() {
+    const isl = state.currentIsland || {};
+    return { island: isl.name || (state.meta && state.meta.location) || '', islandCode: isl.code || isl.locId || '', sea: isl.sea || (state.meta && state.meta.startingSea) || 'East Blue' };
+  }
+
+  function arc1Journal(text) {
+    if (!Array.isArray(state.journal)) state.journal = [];
+    state.journal.unshift({ day: arc1Day(), scene: arc1Scene(), text });
+  }
+
+  /** Marca um marco (uma vez). Só o diretor chama, depois de conferir o fato no estado. */
+  function arc1Mark(a, id, data, tx) {
+    if (!a || a.milestones[id]) return false;
+    const day = arc1Day(), scene = arc1Scene();
+    a.milestones[id] = Object.assign({ day, scene }, data || {});
+    const ms = arc1Rules().milestones.find(m => m.id === id);
+    a.log.unshift({ day, scene, text: (ms ? ms.label : id) + (data && data.text ? ': ' + data.text : '') + '.' });
+    if (a.log.length > 30) a.log.length = 30;
+    recordCauseSafe('ARC1_MILESTONE', 'Arco 1: ' + (ms ? ms.label : id), day, [id], ['UVP_ARC1']);
+    if (tx) tx.queueEvent('ARC1_MILESTONE', Object.assign({ id }, data || {}), { sourceEngine: 'UVP_ARC1' });
+    return true;
+  }
+
+  /** Marcos que faltam antes de zarpar (todos menos o próprio gancho). */
+  function arc1Missing(a) {
+    return arc1Rules().milestones.filter(m => m.id !== 'gancho' && !a.milestones[m.id]).map(m => m.id);
+  }
+
+  /**
+   * Começa o arco 1 (dentro da transação do início da campanha). Escolhe a rival pela regra 11.2 e o
+   * tipo de abuso do antagonista pela semente da partida. Em save antigo, confere o que já aconteceu.
+   * @param {object|null} tx transação aberta
+   */
+  function arc1Begin(tx) {
+    const R = arc1Rules();
+    const v = ensureState();
+    if (!R || !v) return { ok: false, msg: 'Regras do arco 1 indisponíveis.' };
+    if (v.arc1 && typeof v.arc1 === 'object') return { ok: true, arc: v.arc1, existing: true };
+    const day = arc1Day();
+    const sea = (state.meta && state.meta.startingSea) || 'East Blue';
+    const cc = state.captainCanon || {};
+    const ps = ensurePowerSheet();
+    const seedKey = String((state.meta && (state.meta.campaignSeed || state.meta.captainName)) || cc.name || '') + '|' + sea + '|' + String((ps && ps.affinityId) || '');
+    const crewPick = (typeof pickArc1Rival === 'function')
+      ? pickArc1Rival(state.supernovaCrews, sea, { affinityId: ps ? ps.affinityId : null, classId: cc.classId, subclass: cc.subclass }, () => detHash('arc1-rival|' + seedKey))
+      : null;
+    const vil = R.antagonist.villainies;
+    const villainy = vil[Math.floor(detHash('arc1-vilania|' + seedKey) * vil.length) % vil.length];
+    v.arc1 = {
+      version: 1, status: 'ativo', startedDay: day, startedScene: arc1Scene(), seedKey,
+      villainyId: villainy.id, antagonist: null, lastCompanionScene: 0, completedDay: null,
+      milestones: { rival: null, bracoDireito: null, navegador: null, antagonista: null, tesouro: null, gancho: null },
+      log: [{ day, scene: arc1Scene(), text: 'Começo da jornada.' }]
+    };
+    if (crewPick && (!state.rivalCrew || typeof state.rivalCrew !== 'object')) {
+      const cap = (crewPick.supernovas || [])[0] || {};
+      state.rivalCrew = {
+        id: crewPick.id, name: crewPick.name, captainName: cap.name || '', captainNpcId: 'RIVAL-' + String(crewPick.id).toUpperCase() + '-CAP',
+        estado: 'rival', nota: 0, met: false, metDay: null, fromArc: 1,
+        history: [{ day, text: 'O bando ainda não cruzou o caminho do capitão.' }]
+      };
+    }
+    // Save antigo (jogo já em andamento): o que o estado já prova conta como marco.
+    const a = v.arc1;
+    (state.crew || []).forEach(m => arc1OnRecruit(m, tx));
+    if (state.rivalCrew && state.rivalCrew.met) arc1Mark(a, 'rival', { crewId: state.rivalCrew.id, text: state.rivalCrew.name }, tx);
+    if (ps && ps.fruit && !ps.pendingFruit && arc1Scene() > 1) a.legacyFruit = ps.fruit.name;
+    if (tx) tx.queueEvent('ARC1_STARTED', { rivalCrewId: state.rivalCrew ? state.rivalCrew.id : null, villainyId: villainy.id }, { sourceEngine: 'UVP_ARC1' });
+    return { ok: true, arc: a };
+  }
+
+  /**
+   * Garante o arco 1 em save de campanha já começada (sem o arco). Escrita derivada: não conta
+   * como ação do jogador e sai igual a cada carga, porque depende só da semente da partida.
+   */
+  function arc1Ensure() {
+    if (!state || !state.started) return null;
+    const existing = arc1State();
+    if (existing) return existing;
+    const txEng = window.UVP_TRANSACTION_ENGINE;
+    if (txEng && typeof txEng.run === 'function' && !(typeof txEng.isInTransaction === 'function' && txEng.isInTransaction())) {
+      txEng.run({ name: 'Arco 1: início (save antigo)', engines: ['UVP_ARC1'], derived: true, persist: false, throwOnResultFalse: false, execute: () => arc1Begin(null) });
+    } else {
+      arc1Begin(null);
+    }
+    return arc1State();
+  }
+
+  /** Tripulante novo: o primeiro Combatente é o braço direito; o primeiro Navegador fecha o marco. */
+  function arc1OnRecruit(member, tx) {
+    const a = arc1State();
+    if (!a || a.status !== 'ativo' || !member) return;
+    if (member.classId === 'combatente' && !a.milestones.bracoDireito) {
+      member.title = 'Braço direito';
+      arc1Mark(a, 'bracoDireito', { memberId: member.id, name: member.name, text: member.name }, tx);
+    } else if (member.classId === 'navegador' && !a.milestones.navegador) {
+      arc1Mark(a, 'navegador', { memberId: member.id, name: member.name, text: member.name }, tx);
+    }
+  }
+
+  /** Derrota no combate: se foi o antagonista do arco, o marco fecha. */
+  function arc1OnDefeat(defenderId, lethal, tx) {
+    const a = arc1State();
+    if (!a || !a.antagonist || a.milestones.antagonista) return;
+    if (String(defenderId || '').toUpperCase() !== String(a.antagonist.npcId).toUpperCase()) return;
+    arc1Mark(a, 'antagonista', { npcId: a.antagonist.npcId, name: a.antagonist.name, how: lethal ? 'abatido' : 'derrotado', text: a.antagonist.name }, tx);
+    arc1Journal(a.antagonist.name + ' caiu. O porto respira, e o que ele guardava ficou sem dono.');
+  }
+
+  /**
+   * Apresenta o antagonista local: um NPC de verdade, gerado na faixa de ARC1_RULES.antagonist
+   * (dentro da faixa da região), que fica salvo em state.npcs como inimigo.
+   */
+  function arc1IntroduceAntagonist(tx) {
+    const R = arc1Rules();
+    const a = arc1State();
+    if (!a) return { ok: false, msg: 'Arco 1 não começou.' };
+    if (a.antagonist) return { ok: true, existing: true, antagonist: a.antagonist };
+    const eng = window.UVP_PROCEDURAL_ENGINE;
+    if (!eng || typeof eng.generateLocalNpc !== 'function') return { ok: false, msg: 'Gerador de NPCs indisponível.' };
+    const classId = detHash('arc1-antagonista-classe|' + a.seedKey) < 0.7 ? 'combatente' : 'artilheiro';
+    const gen = eng.generateLocalNpc({ forceKind: 'combatente', classId, rankMin: R.antagonist.rankMin, rankMax: R.antagonist.rankMax, salt: 'arc1-antagonista', allowAtSea: true, subPlaceName: 'Cais Principal' });
+    if (!gen || !gen.ok || !gen.npc) return { ok: false, msg: (gen && gen.reason) || 'O antagonista não pôde ser gerado.' };
+    const npc = gen.npc;
+    const villainy = R.antagonist.villainies.find(x => x.id === a.villainyId) || R.antagonist.villainies[0];
+    const day = arc1Day();
+    npc.role = R.antagonist.role;
+    npc.relationScore = R.antagonist.relationScore;
+    npc.relation = (typeof npcRelationLabel === 'function') ? npcRelationLabel(npc.relationScore) : 'inimigo';
+    npc.memoryNote = 'Manda no porto pela força: ' + villainy.text + '.';
+    npcHistory(npc, day, 'Conhecido como quem ' + villainy.text + '.');
+    const here = arc1Here();
+    a.antagonist = { npcId: npc.id, name: npc.name, rank: npc.rank, crewClass: npc.crewClass, villainyId: villainy.id, villainy: villainy.text, island: here.island, islandCode: here.islandCode, introducedDay: day, introducedScene: arc1Scene() };
+    a.log.unshift({ day, scene: arc1Scene(), text: npc.name + ' ' + villainy.text + '.' });
+    if (tx) tx.queueEvent('ARC1_ANTAGONIST', { npcId: npc.id, villainyId: villainy.id }, { sourceEngine: 'UVP_ARC1' });
+    return { ok: true, antagonist: a.antagonist };
+  }
+
+  /** Primeiro encontro com a tripulação rival: o capitão rival vira NPC conhecido e o marco fecha. */
+  function arc1MeetRival(tx) {
+    const a = arc1State();
+    const rc = state.rivalCrew;
+    if (!a || !rc) return { ok: false, msg: 'Não há bando rival definido.' };
+    if (rc.met) return { ok: true, existing: true };
+    const crew = (state.supernovaCrews || []).find(c => c && c.id === rc.id) || null;
+    const cap = crew && crew.supernovas && crew.supernovas[0];
+    if (!cap) return { ok: false, msg: 'Bando rival sem capitão nos dados.' };
+    const lore = (typeof SUPERNOVA_LORE_CLASSES !== 'undefined' && SUPERNOVA_LORE_CLASSES[cap.name]) || {};
+    const sub = String(cap.crewClass || lore.crewClass || 'Capitão/Duelista').split('/')[1] || '';
+    const rank = crew.captainRank || 'C';
+    const affinityId = cap.affinityId || lore.affinityId || null;
+    const here = arc1Here();
+    const met = meetNpc({
+      name: cap.name, kind: 'combatente', gender: /capitã/i.test(String(cap.role || '')) ? 'f' : 'm', age: cap.age, ageGroup: 'jovem',
+      classId: 'capitao', subclass: sub, crewClass: 'Capitão/' + sub, affinityId, rank,
+      stage: (typeof npcStageForRank === 'function') ? npcStageForRank(rank, Boolean(affinityId)) : 2, region: here.sea
+    }, { id: rc.captainNpcId, island: here.island, islandCode: here.islandCode, sea: here.sea, subPlaceName: 'Cais Principal' });
+    if (!met || !met.ok) return { ok: false, msg: (met && met.msg) || 'O encontro com o bando rival falhou.' };
+    met.npc.origin = 'Original';
+    met.npc.role = 'Capitão de ' + crew.name;
+    met.npc.summary = crew.temperamento || '';
+    rc.met = true;
+    rc.metDay = arc1Day();
+    rc.history.unshift({ day: rc.metDay, text: 'Primeiro encontro em ' + (here.island || 'um porto do ' + here.sea) + '.' });
+    arc1Mark(a, 'rival', { crewId: rc.id, captainNpcId: rc.captainNpcId, text: rc.name }, tx);
+    return { ok: true, rival: JSON.parse(JSON.stringify(rc)) };
+  }
+
+  /**
+   * Um ato do capitão com o bando rival (ARC1_RULES.rivalActs). O estado segue a trilha de 11.3:
+   * aliada precisa de nota +3 e ato de confiança; inimiga declarada, de nota -3 e traição ou
+   * humilhação; da inimiga só se volta a rival com ato grande. Vale também depois do arco 1.
+   * A relação do capitão rival (state.npcs) espelha a nota do bando.
+   * @param {string} actId chave de ARC1_RULES.rivalActs
+   * @param {string} reason o que aconteceu na história
+   */
+  function arc1RivalAct(actId, reason) {
+    const R = arc1Rules();
+    const rc = state.rivalCrew;
+    if (!R || !rc) return { ok: false, msg: 'Não há bando rival.' };
+    if (!rc.met) return { ok: false, msg: 'O bando rival ainda não cruzou o caminho do capitão.' };
+    const why = String(reason || '').trim();
+    if (!why) return { ok: false, msg: 'A relação com o bando rival só muda com um motivo.' };
+    const step = rivalRelationStep({ state: rc.estado, score: rc.nota }, actId);
+    if (!step.ok) return step;
+    const act = R.rivalActs[actId];
+    return runTx('Relação com o bando rival', ['UVP_ARC1', 'UVP_NPC_ENGINE', 'UVP_WORLD_SIM'], (tx) => {
+      const day = arc1Day();
+      rc.estado = step.state;
+      rc.nota = step.score;
+      if (actId === 'cumprirPacto') rc.pactDone = true;
+      rc.history.unshift({ day, text: 'O capitão ' + act.label + ': ' + why.slice(0, 120) });
+      if (rc.history.length > 20) rc.history.length = 20;
+      const npc = findKnownNpc(rc.captainNpcId);
+      if (npc && !npcIsDead(npc.id)) {
+        npc.relationScore = clampNpcRelation(step.score);
+        npc.relation = npcRelationLabel(npc.relationScore);
+        npcHistory(npc, day, 'O capitão ' + act.label + '.');
+      }
+      const here = arc1Here();
+      const capName = (state.meta && state.meta.captainName) || 'um capitão novato';
+      if (step.declared) {
+        pushHeadline(day, here.sea, 'Boletim Portuário', rc.name + ' jura caçar o bando de ' + capName + ' em qualquer porto do ' + here.sea + '.');
+        arc1Journal(rc.name + ' agora é inimigo declarado.');
+      } else if (step.allied) {
+        pushHeadline(day, here.sea, 'Boletim Portuário', rc.name + ' e o bando de ' + capName + ' foram vistos dividindo a mesma mesa no cais.');
+        arc1Journal(rc.name + ' agora é aliado.');
+      } else if (step.previous === 'inimiga' && step.state === 'rival') {
+        arc1Journal(rc.name + ' baixa as armas: volta a ser só rival.');
+      }
+      if (tx) tx.queueEvent('RIVAL_RELATION_CHANGED', { crewId: rc.id, from: step.previous, to: step.state, score: step.score, act: actId }, { sourceEngine: 'UVP_ARC1' });
+      return { ok: true, estado: rc.estado, nota: rc.nota, previous: step.previous, declared: step.declared, allied: step.allied, act: act.label };
+    });
+  }
+
+  /**
+   * O tesouro que o antagonista guardava: a Akuma no Mi escolhida na criação (comida agora) ou,
+   * sem fruta, a peça da classe e da afinidade do capitão (itemForClass). Só depois da vitória.
+   */
+  function arc1ClaimTreasure() {
+    const a = arc1State();
+    if (!a) return { ok: false, msg: 'Arco 1 não começou.' };
+    if (a.milestones.tesouro) return { ok: false, msg: 'O tesouro já foi encontrado.' };
+    if (!a.milestones.antagonista) return { ok: false, msg: 'O tesouro está com o antagonista: vença-o antes.' };
+    const ps = ensurePowerSheet();
+    const cc = state.captainCanon || {};
+    const owner = a.antagonist ? a.antagonist.name : 'o antagonista';
+    return runTx('Arco 1: tesouro', ['UVP_ARC1', 'UVP_POWER_ENGINE', 'UVP_EQUIPMENT_ENGINE'], (tx) => {
+      let data = null;
+      if (ps && ps.pendingFruit) {
+        const r = eatPendingFruit('Tesouro guardado por ' + owner);
+        if (!r || !r.ok) return r || { ok: false, msg: 'A fruta não pôde ser comida.' };
+        data = { kind: 'fruta', ref: r.fruit.name, text: r.fruit.name };
+        arc1Journal('No cofre de ' + owner + ', uma fruta de casca estranha. O capitão come. O gosto é horrível, e o corpo nunca mais é o mesmo.');
+      } else {
+        const item = itemForClass(cc.classId || 'combatente', ps ? ps.affinityId : null);
+        if (!item) return { ok: false, msg: 'Nenhuma peça combina com a classe e a afinidade do capitão.' };
+        const r = acquireItem(item.id, { source: 'Tesouro do arco 1 (' + owner + ')' });
+        if (!r || !r.ok) return r || { ok: false, msg: 'A peça não pôde ser guardada.' };
+        data = { kind: 'item', ref: item.id, text: item.name };
+        arc1Journal('No cofre de ' + owner + ', ' + item.name + '. A peça parece feita para a mão do capitão.');
+      }
+      arc1Mark(a, 'tesouro', data, tx);
+      return Object.assign({ ok: true }, data);
+    });
+  }
+
+  /** Espera a próxima maré cheia passando as horas no relógio único. */
+  function arc1WaitTide() {
+    const tide = currentTide();
+    if (tide.full) return { ok: true, already: true, tide };
+    const res = advanceHours(tide.minutesToFull / 60, 'Esperar a maré cheia');
+    return res && res.ok ? { ok: true, waitedMinutes: tide.minutesToFull, tide: currentTide(), hour: res.hour, day: res.day } : (res || { ok: false, msg: 'O relógio não andou.' });
+  }
+
+  /**
+   * Zarpar para fora do mar inicial: fecha o arco quando todos os marcos estão feitos e a maré
+   * está cheia. Deixa o gancho (objetivo, boato e manchete) para a narrativa livre que vem depois.
+   */
+  function arc1Depart() {
+    const R = arc1Rules();
+    const a = arc1State();
+    if (!a) return { ok: false, msg: 'Arco 1 não começou.' };
+    if (a.status !== 'ativo') return { ok: false, msg: 'O arco 1 já terminou.' };
+    const missing = arc1Missing(a);
+    if (missing.length) {
+      const labels = missing.map(id => R.milestones.find(m => m.id === id).label.toLowerCase());
+      return { ok: false, code: 'ARC1_MISSING', missing, msg: 'Ainda falta: ' + labels.join('; ') + '.' };
+    }
+    const tide = currentTide();
+    if (!tide.full) {
+      return { ok: false, code: 'TIDE', tide, msg: 'A maré não está cheia. Próxima cheia: dia ' + tide.nextFull.day + ', ' + UVP_CLOCK.formatMinute(tide.nextFull.minute) + '.' };
+    }
+    return runTx('Arco 1: zarpar', ['UVP_ARC1', 'UVP_WORLD_SIM', 'UVP_NARRATOR'], (tx) => {
+      const day = arc1Day();
+      const here = arc1Here();
+      arc1Mark(a, 'gancho', { destination: R.hook.destination, text: R.hook.destination }, tx);
+      a.status = 'concluido';
+      a.completedDay = day;
+      if (state.arc && typeof state.arc === 'object') { state.arc.name = 'Rumo à ' + R.hook.destination; state.arc.activePoint = 2; }
+      if (state.meta) state.meta.objective = R.hook.objective;
+      if (!Array.isArray(state.rumors)) state.rumors = [];
+      state.rumors.unshift({ day, source: 'Cais de ' + (here.island || 'partida'), trueVersion: R.hook.rumor, spreadVersion: R.hook.rumor, state: 'novo' });
+      pushHeadline(day, here.sea, 'Boletim Portuário', 'Um bando novo deixou ' + (here.island || 'o porto') + ' na maré cheia, depois de derrubar quem mandava no cais.');
+      arc1Journal('O bando zarpa na maré cheia. Atrás, ' + (here.island || 'o porto') + '; à frente, o caminho da ' + R.hook.destination + '.');
+      if (tx) tx.queueEvent('ARC1_COMPLETED', { day, destination: R.hook.destination }, { sourceEngine: 'UVP_ARC1' });
+      return { ok: true, destination: R.hook.destination, day };
+    });
+  }
+
+  /** Candidato já conhecido, aqui, da classe que o marco pede. */
+  function arc1CandidateHere(classId) {
+    return candidatesHere().find(c => c && c.classId === classId) || null;
+  }
+
+  /**
+   * Passo do diretor dentro da cena (transação da cena). Garante, pelo ritmo de ARC1_RULES.pacing,
+   * que a rival apareça, o antagonista seja apresentado e alguém da classe que falta cruze o caminho.
+   * @param {number} sceneNumber número da cena que está sendo gerada
+   * @param {object|null} tx transação da cena
+   * @returns {string[]} frases curtas para a prosa (sem números)
+   */
+  function arc1Tick(sceneNumber, tx) {
+    const R = arc1Rules();
+    const a = arc1Ensure();
+    if (!R || !a || a.status !== 'ativo') return [];
+    const notes = [];
+    const rc = state.rivalCrew;
+    if (rc && !rc.met && sceneNumber >= R.pacing.rivalLatestScene) {
+      const r = arc1MeetRival(tx);
+      if (r && r.ok && !r.existing) notes.push('Um navio de bandeira nova atraca no cais: é ' + rc.name + ', e o capitão deles, ' + rc.captainName + ', mede o porto como quem já se acha dono.');
+    }
+    if (!a.antagonist && sceneNumber >= R.pacing.antagonistFromScene) {
+      const r = arc1IntroduceAntagonist(tx);
+      if (r && r.ok && !r.existing) notes.push('No cais, todo mundo baixa a voz quando passa ' + r.antagonist.name + ': ' + r.antagonist.villainy + '.');
+    }
+    const want = !a.milestones.bracoDireito ? 'combatente' : (!a.milestones.navegador ? 'navegador' : null);
+    if (want && !arc1CandidateHere(want) && sceneNumber - (a.lastCompanionScene || 0) >= R.pacing.companionEveryScenes
+      && window.UVP_PROCEDURAL_ENGINE && typeof window.UVP_PROCEDURAL_ENGINE.generateCrewCandidate === 'function') {
+      // O companheiro do marco embarca pelo motivo dele (a briga com o antagonista, o mar), sem cobrar.
+      const g = window.UVP_PROCEDURAL_ENGINE.generateCrewCandidate({ classId: want, free: true, salt: 'arc1-' + want + '-' + sceneNumber });
+      a.lastCompanionScene = sceneNumber;
+      if (g && g.ok && g.candidate) {
+        notes.push(want === 'combatente'
+          ? g.candidate.name + ' resolve uma briga no cais sem derrubar uma caixa sequer, e depois fica olhando para o mar como quem procura um navio.'
+          : g.candidate.name + ' risca correntes num pedaço de lona e acerta a hora da chuva antes de qualquer pescador.');
+      }
+    }
+    return notes;
+  }
+
+  /**
+   * O que a cena deve oferecer agora pelo arco 1 (só leitura).
+   * @param {number} sceneNumber número da próxima cena
+   */
+  function arc1Beats(sceneNumber) {
+    const R = arc1Rules();
+    const a = arc1State();
+    if (!R || !a || a.status !== 'ativo') return null;
+    const rc = state.rivalCrew;
+    const antagonistAlive = a.antagonist && !npcIsDead(a.antagonist.npcId) && !a.milestones.antagonista;
+    let rivalAct = null;
+    if (rc && rc.met) {
+      if (antagonistAlive && rc.estado !== 'inimiga' && !rc.pactDone) rivalAct = 'cumprirPacto';
+      else {
+        const cycle = rc.estado === 'inimiga' ? ['devolver', 'provocar'] : ['honrarDuelo', 'provocar', 'dividirSaque', 'humilhar', 'disputarLimpo'];
+        rivalAct = cycle[Math.abs(Number(sceneNumber) || 0) % cycle.length];
+      }
+    }
+    const want = !a.milestones.bracoDireito ? 'combatente' : (!a.milestones.navegador ? 'navegador' : null);
+    const companion = want ? arc1CandidateHere(want) : null;
+    return {
+      rival: rc ? { met: Boolean(rc.met), name: rc.name, captainName: rc.captainName, estado: rc.estado, act: rivalAct, actLabel: rivalAct ? R.rivalActs[rivalAct].label : '' } : null,
+      confront: antagonistAlive && sceneNumber >= R.pacing.confrontMinScene ? { npcId: a.antagonist.npcId, name: a.antagonist.name, villainy: a.antagonist.villainy } : null,
+      antagonist: a.antagonist ? { name: a.antagonist.name, villainy: a.antagonist.villainy, beaten: Boolean(a.milestones.antagonista) } : null,
+      treasure: a.milestones.antagonista && !a.milestones.tesouro ? { owner: a.antagonist ? a.antagonist.name : '' } : null,
+      depart: a.milestones.tesouro ? { missing: arc1Missing(a), tide: currentTide() } : null,
+      companionId: companion ? companion.id : null
+    };
+  }
+
+  /** Painel do arco: marcos, rival, antagonista, hora e maré (só leitura). */
+  function arc1Status() {
+    const R = arc1Rules();
+    const a = arc1Ensure();
+    if (!R || !a) return null;
+    const rc = state.rivalCrew || null;
+    return {
+      status: a.status,
+      milestones: R.milestones.map(m => ({ id: m.id, label: m.label, done: Boolean(a.milestones[m.id]), day: a.milestones[m.id] ? a.milestones[m.id].day : null, text: a.milestones[m.id] ? (a.milestones[m.id].text || '') : '' })),
+      antagonist: a.antagonist ? Object.assign({}, a.antagonist, { beaten: Boolean(a.milestones.antagonista) }) : null,
+      rival: rc ? { id: rc.id, name: rc.name, captainName: rc.captainName, estado: rc.estado, nota: rc.nota, met: Boolean(rc.met), history: (rc.history || []).slice(0, 5) } : null,
+      hour: UVP_CLOCK.formatMinute(UVP_CLOCK.getMinute()),
+      day: arc1Day(),
+      tide: currentTide(),
+      log: (a.log || []).slice(0, 8)
+    };
+  }
+
+  /** Texto curto para a narração e o prompt (sem números, sem spoiler do tesouro). */
+  function arc1DescribeForNarration() {
+    const s = arc1Status();
+    if (!s) return null;
+    return {
+      status: s.status,
+      pending: s.milestones.filter(m => !m.done).map(m => m.label),
+      antagonist: s.antagonist ? s.antagonist.name + ' (' + (s.antagonist.beaten ? 'vencido' : s.antagonist.villainy) + ')' : '',
+      rival: s.rival && s.rival.met ? s.rival.name + ' (' + s.rival.estado + ')' : ''
+    };
+  }
+
+  window.UVP_ARC1 = Object.freeze({
+    version: '1.0.0',
+    rules: () => arc1Rules(),
+    ensure: arc1Ensure,
+    status: arc1Status,
+    beats: arc1Beats,
+    tick: arc1Tick,
+    meetRival: () => runTx('Arco 1: bando rival', ['UVP_ARC1', 'UVP_NPC_ENGINE'], (tx) => arc1MeetRival(tx)),
+    rivalAct: arc1RivalAct,
+    introduceAntagonist: () => runTx('Arco 1: antagonista', ['UVP_ARC1', 'UVP_NPC_ENGINE', 'UVP_PROCEDURAL_ENGINE'], (tx) => arc1IntroduceAntagonist(tx)),
+    claimTreasure: arc1ClaimTreasure,
+    waitTide: arc1WaitTide,
+    depart: arc1Depart,
+    describeForNarration: arc1DescribeForNarration
   });
 
   // ---------------------------------------------------------------------------

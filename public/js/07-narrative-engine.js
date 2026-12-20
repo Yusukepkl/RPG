@@ -608,6 +608,90 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     };
   }
 
+  /**
+   * Opções do arco 1 a partir do que o diretor pede (UVP_ARC1.beats). Texto no tom do guia:
+   * sem número, sem nome de sistema; o resultado mecânico vai para o registro da cena.
+   */
+  function buildArc1Options(beats, ctx) {
+    const { cap, loc, sceneNumber } = ctx;
+    const out = [];
+    const rival = beats.rival;
+    if (rival && rival.met && rival.act) {
+      const texts = {
+        cumprirPacto: [`Propor a ${rival.captainName} um pacto contra ${beats.antagonist ? beats.antagonist.name : 'quem manda no cais'}, e cumprir a parte do bando`, `${cap} e ${rival.captainName} apertam as mãos sobre um barril; cada bando faz a sua parte.`],
+        honrarDuelo: [`Aceitar o duelo que ${rival.captainName} propõe, nas regras dele`, `${cap} aceita o duelo sem truque, e o cais faz roda.`],
+        dividirSaque: [`Dividir com ${rival.name} o que o bando achou no porto`, `${cap} põe metade do achado na mesa de ${rival.captainName}, sem pedir nada de volta.`],
+        disputarLimpo: [`Disputar com ${rival.name} o mesmo serviço do cais, sem trapaça`, `Os dois bandos correm atrás do mesmo serviço, e ninguém puxa tapete de ninguém.`],
+        provocar: [`Provocar ${rival.captainName} na frente do bando dele`, `${cap} diz em voz alta o que pensa de ${rival.name}, e o cais ri.`],
+        humilhar: [`Humilhar ${rival.name} em público para ganhar o respeito do porto`, `${cap} faz ${rival.captainName} passar vergonha diante de todo o porto.`],
+        devolver: [`Devolver a ${rival.name} o que foi tirado deles`, `${cap} entrega de volta o que era de ${rival.name}, na frente de testemunhas.`]
+      };
+      const t = texts[rival.act];
+      if (t) {
+        const positive = ['cumprirPacto', 'honrarDuelo', 'dividirSaque', 'disputarLimpo', 'devolver'].includes(rival.act);
+        out.push({
+          id: `opt-${sceneNumber}-arc-rival`,
+          label: t[0],
+          rumo: 'Bando rival',
+          prioridade: positive ? 'Confiança entre bandos' : 'Respeito pela força',
+          risco: positive ? 'Quem confia pode ser traído' : 'Rival ofendido não esquece',
+          preco: positive ? 'A palavra do capitão' : 'A paz no cais',
+          outcome: t[1],
+          engineAction: { type: 'arc_rival_act', actId: rival.act, reason: t[1] }
+        });
+      }
+    }
+    if (beats.confront) {
+      out.push({
+        id: `opt-${sceneNumber}-arc-antagonista`,
+        label: `Enfrentar ${beats.confront.name}, que ${beats.confront.villainy}`,
+        rumo: 'Combate Real',
+        prioridade: 'Quem manda no cais',
+        risco: 'Ele não luta limpo e o porto inteiro assiste',
+        preco: 'Sangue e desgaste',
+        outcome: `${cap} atravessa o cais de ${loc} até ${beats.confront.name} e não abaixa os olhos.`,
+        suppliesDelta: -1,
+        engineAction: { type: 'combat', defenderId: beats.confront.npcId, defenderName: beats.confront.name, techniqueId: 'TEC-001' }
+      });
+    }
+    if (beats.treasure) {
+      out.push({
+        id: `opt-${sceneNumber}-arc-tesouro`,
+        label: `Abrir o cofre que ${beats.treasure.owner} guardava`,
+        rumo: 'Tesouro',
+        prioridade: 'O que ele escondia do porto',
+        risco: 'Nem todo tesouro faz bem',
+        preco: 'Nenhum',
+        outcome: `${cap} força a tampa do cofre de ${beats.treasure.owner}.`,
+        engineAction: { type: 'arc_treasure' }
+      });
+    }
+    if (beats.depart && !beats.depart.missing.length) {
+      out.push(beats.depart.tide.full
+        ? {
+          id: `opt-${sceneNumber}-arc-zarpar`,
+          label: 'Zarpar agora, com a maré cheia, para fora deste mar',
+          rumo: 'Partida',
+          prioridade: 'O mar aberto',
+          risco: 'O que fica para trás não espera',
+          preco: 'Despedidas',
+          outcome: `${cap} manda soltar as amarras enquanto a água ainda cobre os esteios.`,
+          engineAction: { type: 'arc_depart' }
+        }
+        : {
+          id: `opt-${sceneNumber}-arc-mare`,
+          label: 'Esperar a maré cheia no cais para zarpar',
+          rumo: 'Partida',
+          prioridade: 'Sair com o mar a favor',
+          risco: 'Horas paradas no porto',
+          preco: 'Paciência',
+          outcome: `O bando espera sentado nas caixas, de olho na água subindo nos esteios.`,
+          engineAction: { type: 'arc_wait_tide' }
+        });
+    }
+    return out;
+  }
+
   function generateScene({ sceneNumber, worldDay, label, outcome, state, cap, sideCrew, snap }) {
     const liveCtx = buildLiveNarrativeContext(state);
     const loc = liveCtx ? liveCtx.locationName : sanitizeLiteraryText(state.meta.location || 'Enseada da Bruma Serena');
@@ -890,11 +974,17 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       });
     }
 
+    // Arco 1 (resultado fixo): o diretor diz o que a cena precisa oferecer agora.
+    const arcBeats = (typeof window !== 'undefined' && window.UVP_ARC1) ? window.UVP_ARC1.beats(sceneNumber) : null;
+    const arcOptions = arcBeats && !voyageActive ? buildArc1Options(arcBeats, { cap, loc, sceneNumber }) : [];
+
     // Opção E: tripulação pela narração — convidar quem o capitão já conheceu aqui, ou procurar gente capaz.
+    // O companheiro que o arco 1 ainda pede vem primeiro.
     const crewEngine = (typeof window !== 'undefined') ? window.UVP_CREW_ENGINE : null;
     const crewFull = (state.crew || []).length >= 11;
     if (!voyageActive && crewEngine && !crewFull) {
-      const met = crewEngine.candidatesHere()[0];
+      const here = crewEngine.candidatesHere();
+      const met = (arcBeats && arcBeats.companionId && here.find(c => c.id === arcBeats.companionId)) || here[0];
       if (met) {
         const fn = crewEngine.crewClassText(met);
         const cost = Number(met.cost) || 0;
@@ -922,6 +1012,9 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
         });
       }
     }
+
+    // As escolhas do arco vêm na frente: são os marcos que a história ainda deve.
+    if (arcOptions.length) options.unshift(...arcOptions);
 
     const autonomousActions = [
       {
@@ -1107,8 +1200,6 @@ function advanceScene(label, outcome, meta = {}) {
       state.sceneHistory.unshift({ id: state.currentScene.id, title: state.currentScene.title, premise: state.currentScene.premise, day: state.worldDay });
       if (state.sceneHistory.length > 40) state.sceneHistory.length = 40;
     }
-    const hours = ['06:00', '09:30', '13:00', '16:30', '19:45', '23:10'];
-    state.sceneTimeHour = hours[nextScene % hours.length];
 
     // 2. APPLY IMMEDIATE COSTS / REWARDS
     if (meta.suppliesDelta) state.meta.supplies = Math.max(5, Math.min(100, state.meta.supplies + meta.suppliesDelta));
@@ -1198,7 +1289,58 @@ function advanceScene(label, outcome, meta = {}) {
           resolvedOutcome += ` ${ea.candidateName || 'A pessoa'} não aceita agora.`;
           mechNotes.push(`${ea.candidateName || 'A pessoa'} não entra no bando agora: ${(rRes && rRes.msg) || 'algo impediu'}.`);
         }
+      } else if (ea.type === 'arc_rival_act' && window.UVP_ARC1) {
+        const aRes = window.UVP_ARC1.rivalAct(ea.actId, ea.reason || label);
+        if (aRes && aRes.ok) {
+          mechNotes.push(`Bando rival: ${aRes.estado === 'inimiga' ? 'inimigo declarado' : aRes.estado === 'aliada' ? 'aliado' : 'rival'} (nota ${aRes.nota >= 0 ? '+' : ''}${aRes.nota}).`);
+          if (aRes.declared) resolvedOutcome += ' Do outro lado do cais, alguém cospe no chão e promete que isso não fica assim.';
+          if (aRes.allied) resolvedOutcome += ' O capitão rival estende a mão, e dessa vez não é para medir força.';
+        } else if (aRes && aRes.msg) {
+          mechNotes.push(String(aRes.msg));
+        }
+      } else if (ea.type === 'arc_treasure' && window.UVP_ARC1) {
+        const tRes = window.UVP_ARC1.claimTreasure();
+        if (tRes && tRes.ok) {
+          mechNotes.push(tRes.kind === 'fruta' ? `Akuma no Mi comida: ${tRes.text}.` : `Tesouro guardado no baú: ${tRes.text}.`);
+          resolvedOutcome += tRes.kind === 'fruta'
+            ? ' No fundo do cofre, uma fruta de casca estranha. O gosto é horrível; o corpo nunca mais é o mesmo.'
+            : ` No fundo do cofre, ${tRes.text}, como se esperasse a mão certa.`;
+        } else if (tRes && tRes.msg) {
+          mechNotes.push(String(tRes.msg));
+        }
+      } else if (ea.type === 'arc_wait_tide' && window.UVP_ARC1) {
+        const wRes = window.UVP_ARC1.waitTide();
+        if (wRes && wRes.ok) {
+          resolvedOutcome += ' As horas passam no cais até a água subir nos esteios.';
+          if (!wRes.already) mechNotes.push(`Maré cheia às ${wRes.hour}.`);
+        } else if (wRes && wRes.msg) {
+          mechNotes.push(String(wRes.msg));
+        }
+      } else if (ea.type === 'arc_depart' && window.UVP_ARC1) {
+        const dRes = window.UVP_ARC1.depart();
+        if (dRes && dRes.ok) {
+          mechNotes.push(`Arco 1 concluído. Novo rumo: ${dRes.destination}.`);
+          resolvedOutcome += ` As amarras caem na água, a vela enche e o porto fica pequeno na popa. Adiante, o caminho da ${dRes.destination}.`;
+        } else if (dRes && dRes.msg) {
+          mechNotes.push(String(dRes.msg));
+        }
       }
+    }
+
+    // O tempo da cena anda no relógio único: cada tipo de ação gasta horas (ARC1_RULES.hoursByAction);
+    // passar da meia-noite vira o dia com todos os passos do mundo. Esperar a maré já andou o relógio.
+    const eaType = meta && meta.engineAction ? meta.engineAction.type : '';
+    const hourTable = (typeof ARC1_RULES !== 'undefined') ? ARC1_RULES.hoursByAction : { default: 3 };
+    const sceneHours = eaType === 'arc_wait_tide' ? 0.25 : (Number(meta && meta.hours) || hourTable[eaType] || hourTable.default);
+    if (typeof window !== 'undefined' && window.UVP_WORLD_SIM && typeof window.UVP_WORLD_SIM.advanceHours === 'function') {
+      const hRes = window.UVP_WORLD_SIM.advanceHours(sceneHours, 'cena ' + nextScene, { skipVoyageIfSceneAdvanced: true });
+      if (!hRes || !hRes.ok) throw new Error((hRes && hRes.msg) || 'O relógio da cena não andou.');
+    }
+
+    // Diretor do arco 1: rival, antagonista e companheiros aparecem no ritmo combinado.
+    if (typeof window !== 'undefined' && window.UVP_ARC1) {
+      const arcNotes = window.UVP_ARC1.tick(nextScene, tx);
+      if (arcNotes.length) resolvedOutcome += ' ' + arcNotes.join(' ');
     }
 
     // Weather & sea shift naturally
@@ -1398,7 +1540,6 @@ function advanceScene(label, outcome, meta = {}) {
       }
     }
 
-    pulseLivingWorld('cena ' + nextScene);
     if (typeof enforceLockedAges === 'function') enforceLockedAges();
 
     if (tx) {

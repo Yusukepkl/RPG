@@ -14,12 +14,12 @@
       "size": 398
     },
     "public/js/01-state-and-world-catalogs.js": {
-      "sha256": "8c0889bc7387914351a05e9418d0aa6bac198506c1b8079edb5b1e6337812513",
-      "size": 153097
+      "sha256": "0ae446d20a149cdfe42ae0073b309239a4dddbedb122c2b098766b70d98f9d9a",
+      "size": 156330
     },
     "public/js/02-rules-and-power-catalogs.js": {
-      "sha256": "361f6066ea340669ecfa8dd67e0a34ffab9387e538ebb7221f919af790ea237a",
-      "size": 474280
+      "sha256": "98e3f46d86aae111675dc9ee4fca2685891263340878ec296f99d7c38291c202",
+      "size": 494245
     },
     "public/js/03-rules-authority.js": {
       "sha256": "9ca18f9ef2518694bedf3925bffe41ff55f64d1eac4dcd887d3d8fa7e7e8138f",
@@ -38,12 +38,12 @@
       "size": 70033
     },
     "public/js/07-narrative-engine.js": {
-      "sha256": "0c5e83f0a0fb7ad663867c891fdc173a2a3a221834d968a4767407367f189a91",
-      "size": 84059
+      "sha256": "6ec466995fcc6e7b0f5159aef6efa0656a7edceb60183f1faea88a0ae00bb774",
+      "size": 92251
     },
     "public/js/08-ui-renderers.js": {
-      "sha256": "4d592536e0f10bf752ca7ed597443e40c76286a6cd18b290284a9984aa4b720a",
-      "size": 347752
+      "sha256": "406ee3541fb65d1f32f224f49e42209a4c9545ab7e8fdb64de043cf68f26cde1",
+      "size": 353063
     },
     "public/js/09-hubs-and-architecture.js": {
       "sha256": "560e0bd8168a46d0fcb9271596addfe832bf5048245ac802b11f50bfd4fe92ea",
@@ -54,12 +54,12 @@
       "size": 7544
     },
     "public/js/11-expansion-engines-v6.js": {
-      "sha256": "fe02396492d62d9ac7cb34e710a35b213c2a7aa8fd1e4648a3daab3577bcf202",
-      "size": 202007
+      "sha256": "c76d71af5d7aab175a6856c8038d77a8aa34d821afef618f5e9a237f7097b291",
+      "size": 236855
     },
     "public/js/12-core-infra-v5.js": {
-      "sha256": "49e1ed8bd811d0b78a056292b32f1ead463af8136e89f1cee50e0113eee97724",
-      "size": 196927
+      "sha256": "d1b62a2c3330d546caa1b5fc829453c624ddd8ee4ec1293b1ef863fab2d0181b",
+      "size": 196320
     },
     "public/js/13-unified-ui-and-aliases.js": {
       "sha256": "008ff3c85ef44708ab2fb4c8796c2f76618951f9d96b54057dcd8ee785c9457c",

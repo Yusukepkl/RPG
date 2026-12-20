@@ -141,15 +141,26 @@ t('PWR-06: ficha do jogador — 1 afinidade obrigatória, fruta opcional, eixos 
     const kiOnly = pe.computePlayerAxes();
     const sheetKi = pe.getPowerSheet();
     pe.setupPowerSheet({ affinityId: 'ki', fruit: 'Zoan Mítica — Fera de Teste' });
+    // Fruta escolhida fica guardada até o tesouro do arco 1: antes de comer, só a afinidade conta.
+    const beforeEating = { axes: pe.computePlayerAxes(), systems: pe.getPowerSheet().systems.length, pending: pe.getPowerSheet().pendingFruit };
+    const noReason = pe.eatPendingFruit('');
+    const eaten = pe.eatPendingFruit('teste: o capitão come a fruta');
+    const twice = pe.eatPendingFruit('de novo');
     const kiZoan = pe.computePlayerAxes();
     const sheetZoan = pe.getPowerSheet();
     state.captainCanon.powerSheet.mastery.ki = 400;
     const kiMaster = pe.computePlayerAxes();
     const combatAxes = window.UVP_COMBAT_RESOLVER && window.UVP_COMBAT_RESOLVER.getActorAxes ? window.UVP_COMBAT_RESOLVER.getActorAxes('PLAYER').letters : null;
-    return { invalid, kiOnly, kiZoan, kiMaster, sheetKi, sheetZoan, combatAxes };
+    return { invalid, kiOnly, kiZoan, kiMaster, sheetKi, sheetZoan, combatAxes, beforeEating, noReason, eaten, twice };
   })()`);
   assert.equal(r.invalid.ok, false);
   assert.equal(r.sheetKi.systems.length, 1);
+  assert.equal(r.beforeEating.systems, 1, 'fruta guardada não entra na ficha');
+  assert.deepEqual(r.beforeEating.axes, r.kiOnly, 'fruta guardada não muda os eixos');
+  assert.equal(r.beforeEating.pending.type, 'Zoan');
+  assert.equal(r.noReason.ok, false, 'comer a fruta precisa de motivo da história');
+  assert.equal(r.eaten.ok, true);
+  assert.equal(r.twice.ok, false, 'só uma fruta por pessoa');
   assert.equal(r.sheetZoan.systems.length, 2);
   assert.equal(r.sheetZoan.fruit.type, 'Zoan');
   assert.equal(r.kiOnly.PD, 'C', 'Ki dá +2 em PD a partir de D');
