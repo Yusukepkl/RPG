@@ -1,0 +1,80 @@
+/* Uma Vida de Pirata — tokens da identidade visual (direção A, Diário de Bordo).
+ * Fonte da verdade: design/art/art-bible.md, seção 4.
+ * AINDA NÃO LIGADO AO JOGO: substituir os blocos :root de public/game.html
+ * só em acordo com a auditoria (PR 7). */
+:root {
+  /* Marca */
+  --uvp-sea: #0B1A2A;          /* Mar fundo — fundo de tudo */
+  --uvp-deck: #15283D;         /* Convés — painéis e cartões */
+  --uvp-deck-line: #2A3F57;    /* bordas de painel */
+  --uvp-brass: #D4A24C;        /* Latão — marca, títulos, ação principal */
+  --uvp-brass-bright: #F0C674; /* latão aceso (SSS, foco) */
+  --uvp-parchment: #EADBB8;    /* Pergaminho — texto da narração, papel */
+  --uvp-ui-text: #C3CFDC;      /* texto de interface */
+  --uvp-muted: #9FB3C8;        /* rótulos e apoio */
+  --uvp-tide: #3AA3A8;         /* Maré — mundo, navegação, risco baixo */
+  --uvp-blood: #C2453A;        /* Sangue — perigo (fundos e ícones) */
+  --uvp-blood-text: #E0705F;   /* Sangue como texto sobre fundo escuro */
+  --uvp-ember: #3A1A14;        /* Brasa — fundo de combate e do Inferno */
+  --uvp-ink: #2A1D0E;          /* tinta sobre pergaminho (cartaz, jornal) */
+
+  /* Risco (sempre com a palavra escrita) */
+  --uvp-risk-low: var(--uvp-tide);
+  --uvp-risk-mid: var(--uvp-brass);
+  --uvp-risk-high: var(--uvp-blood-text);
+
+  /* Ranks E → SSS: fundo / texto */
+  --uvp-rank-e-bg: #3B4654;   --uvp-rank-e-fg: #E6E9EE;
+  --uvp-rank-d-bg: #2F6B4A;   --uvp-rank-d-fg: #E9F5EE;
+  --uvp-rank-c-bg: #23628A;   --uvp-rank-c-fg: #E8F2FA;
+  --uvp-rank-b-bg: #5E3F99;   --uvp-rank-b-fg: #F1ECFA;
+  --uvp-rank-a-bg: #A8572A;   --uvp-rank-a-fg: #FBEEE6;
+  --uvp-rank-s-bg: #D4A24C;   --uvp-rank-s-fg: #1D1405;
+  --uvp-rank-ss-bg: #8F2A22;  --uvp-rank-ss-fg: #FDE9E4;  /* + moldura latão */
+  --uvp-rank-sss-bg: #05070B; --uvp-rank-sss-fg: #F0C674; /* + moldura dupla */
+
+  /* Afinidades das 12 tradições (sempre com ícone) */
+  --uvp-aff-corsarios: #E0B04A;
+  --uvp-aff-selos: #F28C28;
+  --uvp-aff-barreiras: #7A5BC0;
+  --uvp-aff-grimorios: #3E8E5A;
+  --uvp-aff-lamina: #8FB3E0;
+  --uvp-aff-cacadores: #D95D8B;
+  --uvp-aff-respiracao: #4FB3BF;
+  --uvp-aff-ki: #F5D547;
+  --uvp-aff-ferro-negro: #8A3B3B;
+  --uvp-aff-troca: #B87333;
+  --uvp-aff-despertos: #2F6FD6;
+  --uvp-aff-detetives: #5A5A9E;
+
+  /* Fundo por região (a marca não muda, só a luz) */
+  --uvp-region-east-blue: #0F2438;
+  --uvp-region-west-blue: #142230;
+  --uvp-region-north-blue: #131E28;
+  --uvp-region-south-blue: #1E1C24;
+  --uvp-region-grand-line: #0C1826;
+  --uvp-region-homens-peixe: #061A2E;
+  --uvp-region-ceu: #1C2A3A;
+  --uvp-region-novo-mundo: #070D16;
+  --uvp-region-portal: #1A0E0C;
+  --uvp-region-inferno: #120605;
+
+  /* Tipografia */
+  --uvp-font-display: 'Cinzel', Georgia, serif;
+  --uvp-font-narration: 'Source Serif 4', Georgia, serif;
+  --uvp-font-ui: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --uvp-reading-width: 72ch;
+
+  /* Forma e movimento */
+  --uvp-radius-panel: 12px;
+  --uvp-radius-paper: 4px;
+  --uvp-radius-pill: 9999px;
+  --uvp-dur-fast: 120ms;
+  --uvp-dur-base: 220ms;
+}
+
+.uvp-colorblind {
+  --uvp-tide: #5AA9E6;
+  --uvp-blood: #F08A3C;
+  --uvp-blood-text: #F08A3C;
+}

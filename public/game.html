@@ -9,6 +9,30 @@
 <title>Uma Vida de Pirata — Mundo Vivo Multiculturas</title>
 <script src="https://cdn.tailwindcss.com/3.4.17"></script>
 <script>
+/* UVP_BRAND_TAILWIND: identidade "Diário de Bordo" (design/art/art-bible.md, seção 4).
+   Os renderizadores usam slate/amber/sky/rose; aqui essas famílias viram
+   mar e convés, latão, maré e sangue, sem renomear classe nenhuma. */
+if (typeof tailwind !== 'undefined') {
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          slate: { 50: '#F6F0E2', 100: '#EEE4CE', 200: '#E2D5B8', 300: '#C9C3B3', 400: '#A3AFBE', 500: '#7B8BA0', 600: '#4E627A', 700: '#34485F', 800: '#22364D', 900: '#15283D', 950: '#0B1A2A' },
+          amber: { 50: '#FBF5E6', 100: '#F6E8C4', 200: '#F0D79A', 300: '#E8C277', 400: '#D4A24C', 500: '#BF8A35', 600: '#A07028', 700: '#7E561F', 800: '#5E3F18', 900: '#402A10', 950: '#24170A' },
+          sky: { 50: '#EAF7F7', 100: '#CDEDEE', 200: '#A2DDDF', 300: '#72C7CA', 400: '#3AA3A8', 500: '#2E8B90', 600: '#237075', 700: '#1C585C', 800: '#154245', 900: '#0E2E31', 950: '#071B1D' },
+          rose: { 50: '#FDF0EE', 100: '#FADBD6', 200: '#F4B9B0', 300: '#EC9184', 400: '#E0705F', 500: '#C2453A', 600: '#A4372E', 700: '#842B24', 800: '#63201B', 900: '#451612', 950: '#280C0A' }
+        },
+        fontFamily: {
+          display: ['Cinzel', 'Georgia', 'serif'],
+          serif: ['"Source Serif 4"', 'Georgia', 'serif'],
+          sans: ['Inter', 'system-ui', '-apple-system', '"Segoe UI"', 'sans-serif']
+        }
+      }
+    }
+  };
+}
+</script>
+<script>
 if (typeof document !== 'undefined' && document.addEventListener) {
   document.addEventListener('keydown', (e) => {
     if ((e.metaKey || e.ctrlKey) && String(e.key || '').toLowerCase() === 'k') {
@@ -61,20 +85,98 @@ if (typeof window !== 'undefined' && !window.lucide) {
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
 <style>
+/* === UVP_BRAND_TOKENS (design/art/brand/tokens.css; Art Bible em design/art/art-bible.md) === */
+:root {
+  /* Marca */
+  --uvp-sea: #0B1A2A;          /* Mar fundo — fundo de tudo */
+  --uvp-deck: #15283D;         /* Convés — painéis e cartões */
+  --uvp-deck-line: #2A3F57;    /* bordas de painel */
+  --uvp-brass: #D4A24C;        /* Latão — marca, títulos, ação principal */
+  --uvp-brass-bright: #F0C674; /* latão aceso (SSS, foco) */
+  --uvp-parchment: #EADBB8;    /* Pergaminho — texto da narração, papel */
+  --uvp-ui-text: #C3CFDC;      /* texto de interface */
+  --uvp-muted: #9FB3C8;        /* rótulos e apoio */
+  --uvp-tide: #3AA3A8;         /* Maré — mundo, navegação, risco baixo */
+  --uvp-blood: #C2453A;        /* Sangue — perigo (fundos e ícones) */
+  --uvp-blood-text: #E0705F;   /* Sangue como texto sobre fundo escuro */
+  --uvp-ember: #3A1A14;        /* Brasa — fundo de combate e do Inferno */
+  --uvp-ink: #2A1D0E;          /* tinta sobre pergaminho (cartaz, jornal) */
+
+  /* Risco (sempre com a palavra escrita) */
+  --uvp-risk-low: var(--uvp-tide);
+  --uvp-risk-mid: var(--uvp-brass);
+  --uvp-risk-high: var(--uvp-blood-text);
+
+  /* Ranks E → SSS: fundo / texto */
+  --uvp-rank-e-bg: #3B4654;   --uvp-rank-e-fg: #E6E9EE;
+  --uvp-rank-d-bg: #2F6B4A;   --uvp-rank-d-fg: #E9F5EE;
+  --uvp-rank-c-bg: #23628A;   --uvp-rank-c-fg: #E8F2FA;
+  --uvp-rank-b-bg: #5E3F99;   --uvp-rank-b-fg: #F1ECFA;
+  --uvp-rank-a-bg: #A8572A;   --uvp-rank-a-fg: #FBEEE6;
+  --uvp-rank-s-bg: #D4A24C;   --uvp-rank-s-fg: #1D1405;
+  --uvp-rank-ss-bg: #8F2A22;  --uvp-rank-ss-fg: #FDE9E4;  /* + moldura latão */
+  --uvp-rank-sss-bg: #05070B; --uvp-rank-sss-fg: #F0C674; /* + moldura dupla */
+
+  /* Afinidades das 12 tradições (sempre com ícone) */
+  --uvp-aff-corsarios: #E0B04A;
+  --uvp-aff-selos: #F28C28;
+  --uvp-aff-barreiras: #7A5BC0;
+  --uvp-aff-grimorios: #3E8E5A;
+  --uvp-aff-lamina: #8FB3E0;
+  --uvp-aff-cacadores: #D95D8B;
+  --uvp-aff-respiracao: #4FB3BF;
+  --uvp-aff-ki: #F5D547;
+  --uvp-aff-ferro-negro: #8A3B3B;
+  --uvp-aff-troca: #B87333;
+  --uvp-aff-despertos: #2F6FD6;
+  --uvp-aff-detetives: #5A5A9E;
+
+  /* Fundo por região (a marca não muda, só a luz) */
+  --uvp-region-east-blue: #0F2438;
+  --uvp-region-west-blue: #142230;
+  --uvp-region-north-blue: #131E28;
+  --uvp-region-south-blue: #1E1C24;
+  --uvp-region-grand-line: #0C1826;
+  --uvp-region-homens-peixe: #061A2E;
+  --uvp-region-ceu: #1C2A3A;
+  --uvp-region-novo-mundo: #070D16;
+  --uvp-region-portal: #1A0E0C;
+  --uvp-region-inferno: #120605;
+
+  /* Tipografia */
+  --uvp-font-display: 'Cinzel', Georgia, serif;
+  --uvp-font-narration: 'Source Serif 4', Georgia, serif;
+  --uvp-font-ui: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --uvp-reading-width: 72ch;
+
+  /* Forma e movimento */
+  --uvp-radius-panel: 12px;
+  --uvp-radius-paper: 4px;
+  --uvp-radius-pill: 9999px;
+  --uvp-dur-fast: 120ms;
+  --uvp-dur-base: 220ms;
+}
+
+.uvp-colorblind {
+  --uvp-tide: #5AA9E6;
+  --uvp-blood: #F08A3C;
+  --uvp-blood-text: #F08A3C;
+}
+/* === /UVP_BRAND_TOKENS === */
   :root {
-    --bg-deep: #05080f;
-    --bg: #080d18;
-    --panel: rgba(14, 22, 38, 0.88);
-    --panel-strong: rgba(18, 28, 48, 0.96);
-    --border: rgba(84, 110, 152, 0.34);
-    --border-strong: rgba(245, 185, 66, 0.42);
-    --gold: #f5b942;
-    --gold-deep: #c98617;
-    --teal: #2dd4bf;
-    --ink: #eef2f8;
-    --muted: #94a3b8;
+    --bg-deep: #07121e;
+    --bg: var(--uvp-sea);
+    --panel: rgba(21, 40, 61, 0.88);
+    --panel-strong: rgba(21, 40, 61, 0.96);
+    --border: rgba(42, 63, 87, 0.9);
+    --border-strong: rgba(212, 162, 76, 0.42);
+    --gold: var(--uvp-brass);
+    --gold-deep: #a87a2e;
+    --teal: var(--uvp-tide);
+    --ink: var(--uvp-parchment);
+    --muted: var(--uvp-muted);
     --radius-lg: 18px;
     --radius-md: 13px;
   }
@@ -84,7 +186,7 @@ if (typeof window !== 'undefined' && !window.lucide) {
     margin: 0; padding: 0;
     background:
       radial-gradient(ellipse 90% 55% at 12% -10%, rgba(30, 64, 115, 0.42), transparent 60%),
-      radial-gradient(ellipse 70% 45% at 92% 0%, rgba(245, 185, 66, 0.11), transparent 55%),
+      radial-gradient(ellipse 70% 45% at 92% 0%, rgba(212, 162, 76, 0.11), transparent 55%),
       radial-gradient(ellipse 80% 50% at 50% 105%, rgba(20, 83, 99, 0.18), transparent 60%),
       linear-gradient(180deg, #060a13 0%, #080e1a 48%, #04070d 100%);
     background-attachment: fixed;
@@ -124,9 +226,9 @@ if (typeof window !== 'undefined' && !window.lucide) {
     box-shadow: 0 8px 32px rgba(0, 0, 0, 0.42);
   }
   .brand-emblem {
-    background: linear-gradient(145deg, rgba(245, 185, 66, 0.24), rgba(201, 134, 23, 0.1));
-    border: 1px solid rgba(245, 185, 66, 0.5);
-    box-shadow: 0 0 24px rgba(245, 185, 66, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+    background: linear-gradient(145deg, rgba(212, 162, 76, 0.24), rgba(201, 134, 23, 0.1));
+    border: 1px solid rgba(212, 162, 76, 0.5);
+    box-shadow: 0 0 24px rgba(212, 162, 76, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.22);
   }
   .nav-rail {
     background: rgba(11, 17, 30, 0.72);
@@ -148,10 +250,10 @@ if (typeof window !== 'undefined' && !window.lucide) {
     background: rgba(148, 163, 184, 0.1);
   }
   html body .tab-btn.active {
-    background: linear-gradient(135deg, rgba(245, 185, 66, 0.22), rgba(217, 119, 6, 0.14));
-    border-color: rgba(245, 185, 66, 0.55);
+    background: linear-gradient(135deg, rgba(212, 162, 76, 0.22), rgba(217, 119, 6, 0.14));
+    border-color: rgba(212, 162, 76, 0.55);
     color: #fde68a;
-    box-shadow: 0 4px 16px rgba(245, 185, 66, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+    box-shadow: 0 4px 16px rgba(212, 162, 76, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.14);
   }
 
   /* Surfaces & Cards */
@@ -167,10 +269,10 @@ if (typeof window !== 'undefined' && !window.lucide) {
     transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
   }
   .card:hover {
-    border-color: rgba(245, 185, 66, 0.32);
+    border-color: rgba(212, 162, 76, 0.32);
     box-shadow:
       0 22px 46px rgba(0, 0, 0, 0.44),
-      0 0 0 1px rgba(245, 185, 66, 0.08),
+      0 0 0 1px rgba(212, 162, 76, 0.08),
       inset 0 1px 0 rgba(255, 255, 255, 0.08);
   }
   .dossier-card {
@@ -181,7 +283,7 @@ if (typeof window !== 'undefined' && !window.lucide) {
     transition: transform 0.16s ease, border-color 0.18s ease, box-shadow 0.18s ease;
   }
   .dossier-card:hover {
-    border-color: rgba(245, 185, 66, 0.52);
+    border-color: rgba(212, 162, 76, 0.52);
     transform: translateY(-2px);
     box-shadow: 0 14px 32px rgba(0, 0, 0, 0.42);
   }
@@ -198,8 +300,8 @@ if (typeof window !== 'undefined' && !window.lucide) {
   }
   html body input:focus, html body select:focus, html body textarea:focus {
     outline: none;
-    border-color: rgba(245, 185, 66, 0.65);
-    box-shadow: 0 0 0 3px rgba(245, 185, 66, 0.14);
+    border-color: rgba(212, 162, 76, 0.65);
+    box-shadow: 0 0 0 3px rgba(212, 162, 76, 0.14);
   }
 
   /* Badges & Scrollbars */
@@ -240,7 +342,7 @@ if (typeof window !== 'undefined' && !window.lucide) {
   html body main { padding-bottom: 3rem; }
 
 html body.pro-high-contrast { background: #020305; color: #f8fafc; }
-html body.pro-high-contrast .card { background: #0a0d12; border-color: #d4a64a; }
+html body.pro-high-contrast .card { background: #0a0d12; border-color: var(--uvp-brass); }
 body.pro-high-contrast p, body.pro-high-contrast span, body.pro-high-contrast div { letter-spacing: 0.01em; }
 
 
@@ -293,7 +395,7 @@ body.mob-thumb-on { padding-bottom: calc(68px + env(safe-area-inset-bottom, 0px)
 
 .tabular-nums, strong, .pill { font-variant-numeric: tabular-nums; }
 html body.player-clean-mode .eng-panel-hideable { display: none; }
-#skip-to-main { position: absolute; left: -9999px; top: 8px; z-index: 100; background: #d4a64a; color: #0b0e14; padding: 6px 12px; border-radius: 6px; font-weight: 700; }
+#skip-to-main { position: absolute; left: -9999px; top: 8px; z-index: 100; background: var(--uvp-brass); color: #0b0e14; padding: 6px 12px; border-radius: 6px; font-weight: 700; }
 #skip-to-main:focus { left: 8px; }
 
 
@@ -329,7 +431,7 @@ html body.cine-reading-mode #tab-jogar .card {
 
 /* UVP_BATCH2_P0_CSS */
 :focus-visible {
-  outline: 2px solid #d4af37;
+  outline: 2px solid var(--uvp-brass);
   outline-offset: 2px;
   border-radius: 4px;
 }
@@ -372,8 +474,8 @@ html body.uvp-econ-mode, html body.uvp-econ-mode * {
 
 /* UVP_BLOCKS_05_06_CSS */
 :root {
-  --uvp-font-serif: 'Cinzel', Georgia, 'Times New Roman', serif;
-  --uvp-font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --uvp-font-serif: var(--uvp-font-display);
+  --uvp-font-sans: var(--uvp-font-ui);
   --uvp-reading-width: 72ch;
 }
 body.uvp-theme-sepia {
@@ -408,10 +510,10 @@ body.uvp-wide-spacing {
 
 /* UVP_BLOCKS_07_08_CSS */
 :root {
-  --uvp-bg-obsidian: #06080c;
-  --uvp-bg-surface: #0f141e;
-  --uvp-brass: #d4af37;
-  --uvp-brass-soft: rgba(212, 175, 55, 0.25);
+  --uvp-bg-obsidian: #07121e;
+  --uvp-bg-surface: var(--uvp-deck);
+  --uvp-brass: #D4A24C;
+  --uvp-brass-soft: rgba(212, 162, 76, 0.25);
   --uvp-radius-sm: 6px;
   --uvp-radius-md: 10px;
   --uvp-radius-lg: 14px;
@@ -424,10 +526,10 @@ body.uvp-wide-spacing {
   --uvp-z-toast: 80;
   --uvp-dur-fast: 120ms;
   --uvp-dur-base: 220ms;
-  --uvp-sea-accent: #d4af37;
+  --uvp-sea-accent: var(--uvp-brass);
 }
 .uvp-num { font-variant-numeric: tabular-nums; }
-.prose-narrative { text-wrap: pretty; line-height: 1.72; }
+.prose-narrative { text-wrap: pretty; line-height: 1.72; font-family: var(--uvp-font-narration); }
 h1, h2 { text-wrap: balance; }
 .uvp-card {
   background: var(--uvp-bg-surface);
@@ -464,7 +566,7 @@ body.uvp-left-handed #btn-scroll-top { left: 1rem; right: auto; }
 /* === UVP_BLOCK06_A11Y_CSS === */
 .uvp-colorblind { --uvp-rar-common: #93c5fd; --uvp-rar-rare: #fbbf24; --uvp-rar-epic: #c084fc; --uvp-rar-danger: #f97316; }
 html body.uvp-focus-audit :focus-visible { outline: 3px dashed #38bdf8; outline-offset: 2px; }
-.uvp-reading-highlight { background: rgba(217, 164, 65, 0.14); border-left: 3px solid #d9a441; padding-left: 0.6rem; border-radius: 4px; }
+.uvp-reading-highlight { background: rgba(212, 162, 76, 0.14); border-left: 3px solid var(--uvp-brass); padding-left: 0.6rem; border-radius: 4px; }
 @media (max-width: 768px) {
   .uvp-touch-target, button.uvp-btn { min-height: 44px; min-width: 44px; }
 }
@@ -476,8 +578,8 @@ html body.uvp-focus-audit :focus-visible { outline: 3px dashed #38bdf8; outline-
   --radius-md: 10px;
   --radius-lg: 14px;
   --radius-pill: 9999px;
-  --uvp-hairline-brass: rgba(217, 164, 65, 0.28);
-  --uvp-season-accent: #d9a441;
+  --uvp-hairline-brass: rgba(212, 162, 76, 0.28);
+  --uvp-season-accent: var(--uvp-brass);
 }
 /* B07-I011: Tema alternativo Marfim & Latão (Claro Confortável) */
 html.theme-ivory {
@@ -488,15 +590,15 @@ html.theme-ivory {
   --uvp-brass: #9a6b1d;
 }
 /* B07-I008: 4 variantes padronizadas de botão */
-.btn-primary-brass { background: #d9a441; color: #0a0d14; border-radius: var(--radius-sm); font-weight: 600; padding: 0.45rem 0.9rem; }
+.btn-primary-brass { background: var(--uvp-brass); color: #0a0d14; border-radius: var(--radius-sm); font-weight: 600; padding: 0.45rem 0.9rem; }
 .btn-secondary-obsidian { background: #161d2b; color: #e2e8f0; border: 1px solid var(--uvp-hairline-brass); border-radius: var(--radius-sm); padding: 0.45rem 0.9rem; }
 .btn-ghost { background: transparent; color: #cbd5e1; border: 1px solid transparent; border-radius: var(--radius-sm); padding: 0.45rem 0.9rem; }
 .btn-danger { background: #991b1b; color: #fee2e2; border-radius: var(--radius-sm); padding: 0.45rem 0.9rem; }
 /* B07-I010: Scrollbar fina unificada */
-.scroll-thin { scrollbar-width: thin; scrollbar-color: #d9a441 #0f172a; }
+.scroll-thin { scrollbar-width: thin; scrollbar-color: var(--uvp-brass) #0f172a; }
 .scroll-thin::-webkit-scrollbar { width: 6px; height: 6px; }
 .scroll-thin::-webkit-scrollbar-track { background: #0f172a; }
-.scroll-thin::-webkit-scrollbar-thumb { background: #d9a441; border-radius: var(--radius-pill); }
+.scroll-thin::-webkit-scrollbar-thumb { background: var(--uvp-brass); border-radius: var(--radius-pill); }
 /* B07-I016: Estados consistentes de cards clicáveis */
 .uvp-card-interactive { border-radius: var(--radius-md); transition: transform 140ms ease, border-color 140ms ease; }
 .uvp-card-interactive:hover { border-color: var(--uvp-season-accent); transform: translateY(-1px); }
@@ -540,7 +642,7 @@ input[type="range"].uvp-range { accent-color: var(--uvp-season-accent); }
 /* B07-I047 / B07-I049: details/summary e foco */
 details.uvp-lore { border: 1px solid rgba(148,163,184,0.2); border-radius: var(--radius-sm); padding: 0.4rem 0.65rem; }
 details.uvp-lore > summary { cursor: pointer; font-weight: 600; color: #fde68a; }
-summary:focus-visible, svg [tabindex]:focus-visible { outline: 2px solid #d9a441; outline-offset: 2px; }
+summary:focus-visible, svg [tabindex]:focus-visible { outline: 2px solid var(--uvp-brass); outline-offset: 2px; }
 /* B07-I048: Posicionamento seguro do botão topo */
 #btn-back-top, .uvp-back-top { bottom: 5rem; right: 1rem; }
 /* === /UVP_BLOCK07_DESIGN_CSS === */
@@ -574,7 +676,7 @@ html, body { max-width: 100vw; overflow-x: clip; }
 /* B08-I049: Modo Bateria Baixa */
 html.uvp-low-battery body, html.uvp-low-battery body * { animation-duration: 0.01ms; transition-duration: 0.01ms; backdrop-filter: none; }
 /* B08-I050: Barra fina de progresso de leitura no rodapé mobile */
-.uvp-read-progress { position: fixed; left: 0; bottom: 0; height: 2px; background: #d9a441; z-index: 45; transition: width 100ms linear; }
+.uvp-read-progress { position: fixed; left: 0; bottom: 0; height: 2px; background: var(--uvp-brass); z-index: 45; transition: width 100ms linear; }
 /* === /UVP_BLOCK08_MOBILE_CSS === */
 
 /* === UVP_LOTE41_CSS === */
@@ -601,7 +703,7 @@ html.uvp-low-battery body, html.uvp-low-battery body * { animation-duration: 0.0
 
 /* === UVP_LOTE42_CSS === */
 .uvp-skip-local { position: absolute; left: -9999px; }
-.uvp-skip-local:focus { position: static; left: auto; display: inline-block; padding: 0.35rem 0.65rem; border: 1px solid #d9a441; border-radius: 0.375rem; background: #0a0d14; color: #f8fafc; }
+.uvp-skip-local:focus { position: static; left: auto; display: inline-block; padding: 0.35rem 0.65rem; border: 1px solid var(--uvp-brass); border-radius: 0.375rem; background: #0a0d14; color: #f8fafc; }
 .uvp-zoom-safe { max-width: 100%; overflow-wrap: anywhere; word-break: break-word; }
 .uvp-mob-readiness { display: flex; gap: 0.5rem; overflow-x: auto; white-space: nowrap; -webkit-overflow-scrolling: touch; padding-bottom: 0.25rem; }
 .uvp-mob-touch-lg { min-width: 44px; min-height: 44px; padding: 0.55rem 0.8rem; }
@@ -632,9 +734,9 @@ html.uvp-low-battery body, html.uvp-low-battery body * { animation-duration: 0.0
 /* === /UVP_LOTE49_CSS === */
 
 /* === UVP_LOTE50_CSS === */
-.uvp-inline-card { padding: 0.75rem 1rem; border-radius: 0.5rem; border: 1px solid rgba(217, 164, 65, 0.25); }
+.uvp-inline-card { padding: 0.75rem 1rem; border-radius: 0.5rem; border: 1px solid rgba(212, 162, 76, 0.25); }
 .uvp-footer-safe { padding-bottom: calc(4.5rem + env(safe-area-inset-bottom, 0px)); color: #cbd5e1; }
-.uvp-cmdk-item-active { background: rgba(217, 164, 65, 0.18); border-left: 3px solid #d9a441; outline: none; }
+.uvp-cmdk-item-active { background: rgba(212, 162, 76, 0.18); border-left: 3px solid var(--uvp-brass); outline: none; }
 .uvp-no-blur-longlist { backdrop-filter: none; -webkit-backdrop-filter: none; }
 /* === /UVP_LOTE50_CSS === */
 
@@ -646,7 +748,7 @@ html.uvp-low-battery body, html.uvp-low-battery body * { animation-duration: 0.0
   pointer-events: none;
   overflow: hidden;
   transition: background 1.2s ease, opacity 0.8s ease;
-  background: radial-gradient(circle at 75% 15%, rgba(212, 175, 55, 0.08), transparent 45%),
+  background: radial-gradient(circle at 75% 15%, rgba(212, 162, 76, 0.08), transparent 45%),
               linear-gradient(180deg, #060912 0%, #09101d 55%, #05080f 100%);
 }
 #uvp-dynamic-backdrop[data-phase="dawn"] {
@@ -758,7 +860,7 @@ body.uvp-econ-mode #uvp-dynamic-backdrop .uvp-rain-layer {
   transition: border-color 0.22s ease, box-shadow 0.22s ease;
 }
 .card:hover {
-  border-color: rgba(212, 175, 55, 0.32);
+  border-color: rgba(212, 162, 76, 0.32);
 }
 .uvp-wanted-seal {
   display: inline-block;
@@ -771,7 +873,7 @@ body.uvp-econ-mode #uvp-dynamic-backdrop .uvp-rain-layer {
 }
 .uvp-biome-badge {
   background: rgba(5, 8, 15, 0.78);
-  border: 1px solid rgba(212, 175, 55, 0.42);
+  border: 1px solid rgba(212, 162, 76, 0.42);
   color: #fde68a;
   backdrop-filter: blur(6px);
 }
@@ -796,11 +898,11 @@ body {
   cursor: pointer;
 }
 .uvp-lore-subtab:hover {
-  border-color: rgba(212, 175, 55, 0.55);
+  border-color: rgba(212, 162, 76, 0.55);
   color: #fef3c7;
 }
 .uvp-lore-subtab.active {
-  background: rgba(212, 175, 55, 0.2);
+  background: rgba(212, 162, 76, 0.2);
   border-color: rgba(245, 158, 11, 0.7);
   color: #fde68a;
 }
@@ -876,28 +978,28 @@ html body #uvp-time-control-mesa { display: none; }
 
 /* === UVP_V4_ATLAS_EDITORIAL_THEME === */
 :root {
-  --uvp-bg: #070c14;
-  --uvp-bg-soft: #0b1220;
-  --uvp-surface: #0f172a;
-  --uvp-surface-elev: #141f33;
-  --uvp-border: rgba(148, 163, 184, 0.14);
-  --uvp-border-strong: rgba(217, 155, 56, 0.36);
-  --uvp-text: #e6edf7;
-  --uvp-muted: #93a4bc;
-  --uvp-gold: #d99b38;
-  --uvp-gold-bright: #f0b85a;
-  --uvp-ocean: #38bdf8;
-  --uvp-ok: #10b981;
-  --uvp-warn: #f59e0b;
-  --uvp-err: #ef4444;
+  --uvp-bg: var(--uvp-sea);
+  --uvp-bg-soft: #0f2034;
+  --uvp-surface: var(--uvp-deck);
+  --uvp-surface-elev: #1b3149;
+  --uvp-border: rgba(159, 179, 200, 0.16);
+  --uvp-border-strong: rgba(212, 162, 76, 0.36);
+  --uvp-text: var(--uvp-parchment);
+  --uvp-muted: #9FB3C8;
+  --uvp-gold: var(--uvp-brass);
+  --uvp-gold-bright: var(--uvp-brass-bright);
+  --uvp-ocean: var(--uvp-tide);
+  --uvp-ok: #3fa97a;
+  --uvp-warn: var(--uvp-brass);
+  --uvp-err: var(--uvp-blood-text);
   --uvp-font-display: 'Cinzel', Georgia, serif;
-  --uvp-font-body: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
-  --uvp-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --uvp-font-body: var(--uvp-font-ui);
+  --uvp-font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 }
 
 html, body {
   background: radial-gradient(1200px 620px at 14% -8%, rgba(56, 189, 248, 0.055), transparent 60%),
-              radial-gradient(900px 540px at 88% -4%, rgba(217, 155, 56, 0.065), transparent 62%),
+              radial-gradient(900px 540px at 88% -4%, rgba(212, 162, 76, 0.065), transparent 62%),
               var(--uvp-bg);
   color: var(--uvp-text);
   font-family: var(--uvp-font-body);
@@ -918,7 +1020,7 @@ html, body {
 
 /* 3-Zone Header & Clean Navigation */
 .app-header {
-  background: rgba(7, 12, 20, 0.92);
+  background: rgba(11, 26, 42, 0.94);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--uvp-border);
@@ -1027,8 +1129,8 @@ html, body {
   padding: 8px 14px;
   min-height: 36px;
   border-radius: 8px;
-  background: rgba(217, 155, 56, 0.14);
-  border: 1px solid rgba(217, 155, 56, 0.38);
+  background: rgba(212, 162, 76, 0.14);
+  border: 1px solid rgba(212, 162, 76, 0.38);
   color: var(--uvp-gold-bright);
   font-size: 12px;
   font-weight: 600;
@@ -1038,7 +1140,7 @@ html, body {
   transition: background-color 160ms ease, border-color 160ms ease, transform 160ms ease;
 }
 .uvp-cta-primary:hover {
-  background: rgba(217, 155, 56, 0.22);
+  background: rgba(212, 162, 76, 0.22);
   border-color: rgba(240, 184, 90, 0.55);
 }
 
@@ -1143,7 +1245,7 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 }
 .uvp-pwr-tab:hover { color: var(--uvp-text); }
 .uvp-pwr-tab.active {
-  background: rgba(217, 155, 56, 0.16); color: var(--uvp-gold-bright); font-weight: 600;
+  background: rgba(212, 162, 76, 0.16); color: var(--uvp-gold-bright); font-weight: 600;
 }
 .uvp-pwr-grid {
   display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 12px;
@@ -1176,9 +1278,6 @@ html body #uvp-legacy-tab-proxies { display: none; }
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="Uma Vida de Pirata">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%230b0e14%27/%3E%3Ccircle cx=%2732%27 cy=%2732%27 r=%2720%27 fill=%27none%27 stroke=%27%23d4a64a%27 stroke-width=%274%27/%3E%3Cpath d=%27M32 14v36M20 34h24%27 stroke=%27%23d4a64a%27 stroke-width=%274%27 stroke-linecap=%27round%27/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body class="min-h-screen flex flex-col">
 <div id="cine-progress-bar" aria-hidden="true"></div>
