@@ -662,7 +662,7 @@
       { name: 'schemaVersion preservado (= CURRENT_SCHEMA_VERSION)', ok: state.schemaVersion === CURRENT_SCHEMA_VERSION },
       { name: 'Catálogo de ilhas intacto', ok: typeof ALL_ISLANDS !== 'undefined' && ALL_ISLANDS.length === ISLANDS_TOTAL },
       { name: 'Catálogo de itens íntegro (rank, preço e eixo)', ok: typeof itemsCatalogIntegrity === 'function' && itemsCatalogIntegrity().ok },
-      { name: 'Catálogo 2.000 personagens intacto', ok: typeof CHARACTERS_2000 !== 'undefined' && CHARACTERS_2000.length === 2000 },
+      { name: 'Banco de NPCs íntegro (obras e originais)', ok: typeof npcBankIntegrity === 'function' && npcBankIntegrity().ok },
       { name: 'Clima unificado em state / meta / survival', ok: state.weather === state.meta.weather && state.weather === state.survivalState.weather },
       { name: 'delayedConsequences normalizado', ok: state.delayedConsequences.every(d => typeof d.status === 'string' && typeof d.fired === 'boolean') },
       { name: 'Motor de cascata ativo', ok: typeof propagateWorldEvent === 'function' && Array.isArray(state.worldTimeline) }
@@ -1990,7 +1990,7 @@
     const seed = nm + '|' + sea + '|' + culture;
     const era = pick(LORE_ERAS_7.slice(2), seed);
     const motiv = pick(CHAR_MOTIVATIONS, seed + '|mot');
-    const isCanon = ch && ch.originType === 'Canônico';
+    const isCanon = Boolean(ch && (ch.originType || ch.origin) === 'Canônico');
     return {
       name: nm,
       eraEcho: era.title,
@@ -2386,7 +2386,7 @@
     const old = el.querySelector('#uvp-dossie-lore-explorer');
     if (old) old.remove();
     const sampleItem = (typeof ITEMS_CATALOG !== 'undefined' && ITEMS_CATALOG[0]) ? ITEMS_CATALOG[0] : { name: 'Manopla Arcana (1/1)', kind: 'Relíquia' };
-    const sampleChar = (typeof CHARACTERS_2000 !== 'undefined' && CHARACTERS_2000[0]) ? CHARACTERS_2000[0] : { name: 'Viajante', sea: 'East Blue' };
+    const sampleChar = (Array.isArray(state.npcs) && state.npcs.find(n => n && n.status !== 'rumor')) || { name: 'Viajante', sea: 'East Blue' };
     const il = getItemLore(sampleItem);
     const cl = getCharacterLore(sampleChar);
     const box = document.createElement('div');
@@ -2395,7 +2395,7 @@
     box.innerHTML = `
       <div class="flex flex-wrap items-center justify-between gap-2">
         <strong class="font-display text-sm text-emerald-200">Cobertura Profunda de Background (Somente Leitura)</strong>
-        <span class="pill bg-emerald-500/15 text-emerald-200">100% dos 5k itens · 2k personagens · 2,2k ilhas</span>
+        <span class="pill bg-emerald-500/15 text-emerald-200">Itens, pessoas conhecidas e ilhas</span>
       </div>
       <div class="grid sm:grid-cols-2 gap-2 text-[11px]">
         <div class="p-2.5 rounded bg-slate-950 border border-slate-800"><strong class="text-amber-200 block">Amostra de Item: ${escHtml(il.title)}</strong>${escHtml(il.era)} · ${escHtml(il.origin)} — ${escHtml(il.rumor)}</div>
@@ -3105,13 +3105,17 @@
     const box = document.createElement('div');
     box.id = 'uvp-exp-dossie-host';
     box.className = 'card p-4 mt-4 border-slate-700 space-y-3';
+    // Só quem o capitão já encontrou (state.npcs, sem boatos): o resto do elenco fica oculto.
+    const met = new Set((Array.isArray(state.npcs) ? state.npcs : []).filter(n => n && n.status !== 'rumor').map(n => String(n.bankId || n.id)));
+    const people = [...DB.chars, ...DB.npcs].filter(n => met.has(String(n.id)));
     box.innerHTML =
       '<div class="pb-2 border-b border-slate-800">' +
         '<h3 class="font-display text-sm font-bold text-slate-100">NPCs Independentes, Rivais e Organizações (Expansão Colossal)</h3>' +
-        '<p class="uvp-exp-meta">14 NPCs · 2 personagens originais · 10 organizações · apenas dados públicos e descobertos</p>' +
+        '<p class="uvp-exp-meta">' + people.length + ' de ' + (DB.chars.length + DB.npcs.length) + ' pessoas já encontradas · ' + DB.organizations.length + ' organizações · só o que foi descoberto</p>' +
       '</div>' +
       '<div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-2.5">' +
-      [...DB.chars, ...DB.npcs].map(n =>
+      (people.length ? '' : '<div class="col-span-full text-[11px] text-slate-400">Ninguém deste elenco cruzou o caminho do bando ainda.</div>') +
+      people.map(n =>
         '<div class="uvp-exp-card space-y-1">' +
           '<div class="uvp-exp-meta">' + esc(n.id) + (n.age ? ' · ' + esc(n.age) : '') + '</div>' +
           '<div class="text-xs font-bold text-slate-100">' + esc(n.name) + '</div>' +
@@ -3247,7 +3251,7 @@
     islandTier: 'Todos',
     islandCult: 'Todas',
     mundoTab: 'memorias',
-    dossieTab: 'people',
+    dossieTab: 'orgs',
     mesaTab: 'agentes'
   };
 
@@ -3269,9 +3273,20 @@
       items: [], organizations: [], events: [], antagonists: [], dramaArcs: [],
       mysteries: [], economyTable: [], economyRules: [], causalChains: [], glossary: []
     };
-    const coreChars = (typeof CANON_CORE_CHARACTERS !== 'undefined' && Array.isArray(CANON_CORE_CHARACTERS)) ? CANON_CORE_CHARACTERS : [];
+    // Personagens das obras que o capitão já encontrou ou de quem ouviu falar (o banco inteiro é do narrador).
+    const coreChars = (typeof npcBankById === 'function' && Array.isArray(state.npcs) ? state.npcs : [])
+      .filter(n => n && n.bankId && n.origin === 'Canônico')
+      .map(n => {
+        const b = npcBankById(n.bankId);
+        const rumor = n.status === 'rumor';
+        return { id: b.id, name: b.name, culture: b.culture, tier: rumor ? '?' : (n.rank || b.rank || '—'),
+          background: rumor ? 'Só se sabe de boato; dizem que anda pelo ' + b.regionBase + '.' : b.role };
+      });
+    // Originais da Expansão (NPC-xxx, CHAR-xxx) que o capitão já encontrou; quem não cruzou o caminho fica oculto.
+    const metIds = new Set((Array.isArray(state.npcs) ? state.npcs : []).filter(n => n && n.status !== 'rumor').map(n => String(n.bankId || n.id)));
+    const metOriginals = [...db.chars, ...db.npcs].filter(n => metIds.has(String(n.id)));
     const islands = (typeof ALL_ISLANDS !== 'undefined' && Array.isArray(ALL_ISLANDS)) ? ALL_ISLANDS : [];
-    return { exp, lore, db, coreChars, islands };
+    return { exp, lore, db, coreChars, metOriginals, islands };
   }
 
   function getMergedGlossary() {
@@ -3294,7 +3309,7 @@
   }
 
   function getCategories() {
-    const { db, lore, coreChars, islands } = getSources();
+    const { db, lore, coreChars, metOriginals, islands } = getSources();
     const bestCount = lore && lore.bestiary ? lore.bestiary.length : 0;
     const facCount = getFactionsList(lore).length + db.organizations.length;
     const relCount = db.items.length + (lore && lore.relics ? lore.relics.length : 0) + (typeof ensureItemsCatalog === 'function' ? ensureItemsCatalog().length : 0);
@@ -3303,7 +3318,7 @@
     return [
       { id: 'overview',  label: 'Visão Geral',         count: '' },
       { id: 'islands',   label: 'Ilhas e Rotas',       count: db.locations.length + islands.length },
-      { id: 'people',    label: 'Personagens e NPCs',  count: coreChars.length + db.chars.length + db.npcs.length },
+      { id: 'people',    label: 'Personagens e NPCs',  count: coreChars.length + metOriginals.length },
       { id: 'bestiary',  label: 'Bestiário',           count: bestCount },
       { id: 'factions',  label: 'Facções e Orgs',      count: facCount },
       { id: 'powers',    label: 'Poderes e Técnicas',  count: db.powerSystems.length + db.passives.length + db.techniques.length },
@@ -3318,7 +3333,7 @@
   function runGlobalSearch(rawQuery, seaFilter) {
     const q = String(rawQuery || '').trim().toLowerCase();
     if (!q) return [];
-    const { exp, lore, db, coreChars, islands } = getSources();
+    const { exp, lore, db, coreChars, metOriginals, islands } = getSources();
     const sea = seaFilter || 'Todos';
     const seaOk = (s) => sea === 'Todos' || !s || s === sea;
     const hit = (txt) => String(txt || '').toLowerCase().includes(q);
@@ -3332,7 +3347,7 @@
 
     const peopleHits = [
       ...coreChars.filter(c => hit(c.id + ' ' + c.name + ' ' + c.culture + ' ' + c.background)).map(c => ({ kind: 'Canônico', id: c.id, title: c.name, meta: c.id + ' · ' + c.culture + ' · Tier ' + c.tier, text: c.background })),
-      ...[...db.chars, ...db.npcs].filter(n => hit(n.id + ' ' + n.name + ' ' + n.role + ' ' + n.publicSummary)).map(n => ({ kind: n.type === 'CHAR' ? 'Personagem' : 'NPC', id: n.id, title: n.name, meta: n.id + ' · ' + n.role, text: n.publicSummary, openId: n.id }))
+      ...metOriginals.filter(n => hit(n.id + ' ' + n.name + ' ' + n.role + ' ' + n.publicSummary)).map(n => ({ kind: n.type === 'CHAR' ? 'Personagem' : 'NPC', id: n.id, title: n.name, meta: n.id + ' · ' + n.role, text: n.publicSummary, openId: n.id }))
     ];
     if (peopleHits.length) groups.push({ cat: 'people', title: 'Personagens e NPCs', items: peopleHits.slice(0, 18) });
 
@@ -3397,7 +3412,7 @@
   }
 
   function renderCategoryBody() {
-    const { exp, lore, db, coreChars, islands } = getSources();
+    const { exp, lore, db, coreChars, metOriginals, islands } = getSources();
     const sea = ui.sea;
     const seaOk = (s) => sea === 'Todos' || !s || s === sea;
     const aud = exp ? exp.auditExpansao() : { discoveredCount: 0, totalEntities: 0, discoveryPct: 0, checks: [], passed: 0, totalChecks: 0, pct: 0 };
@@ -3531,7 +3546,7 @@
 
     if (ui.cat === 'people') {
       const bgEngP = window.UVP_BACKGROUND_ENGINE;
-      return '<h3 class="font-display text-sm font-bold text-slate-100 mb-2">Personagens canônicos centrais (' + coreChars.length + ')</h3>' +
+      return '<h3 class="font-display text-sm font-bold text-slate-100 mb-2">Personagens das obras que o capitão conhece (' + coreChars.length + ')</h3>' +
         '<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5">' +
           coreChars.map(c => {
             const cbg = (bgEngP && typeof bgEngP.enrichEntity === 'function') ? bgEngP.enrichEntity('npc', c, { forGm: false }) : null;
@@ -3544,9 +3559,9 @@
           }).join('') +
         '</div>' +
         '<div class="uvp-hub-divider">' +
-          '<h3 class="font-display text-sm font-bold text-slate-100 mb-2">Personagens originais e NPCs independentes (' + (db.chars.length + db.npcs.length) + ')</h3>' +
+          '<h3 class="font-display text-sm font-bold text-slate-100 mb-2">Personagens originais e NPCs independentes que o capitão conhece (' + metOriginals.length + ')</h3>' +
           '<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5">' +
-            [...db.chars, ...db.npcs].map(n => {
+            metOriginals.map(n => {
               const nbg = (bgEngP && typeof bgEngP.enrichEntity === 'function') ? bgEngP.enrichEntity('npc', n, { forGm: false }) : null;
               return '<div class="uvp-hub-card space-y-1">' +
                 '<div class="uvp-hub-meta">' + esc(n.id) + ' · ' + (n.type === 'CHAR' ? 'Original' : 'NPC') + (n.age ? ' · ' + esc(n.age) : '') + '</div>' +
@@ -3911,12 +3926,10 @@
     if (old) old.remove();
     const { exp, lore, db, coreChars } = getSources();
     let inner = '';
-    if (ui.dossieTab === 'people') {
-      inner = '<div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-2">' +
-        coreChars.map(c => '<div class="uvp-hub-card space-y-0.5"><div class="uvp-hub-meta">' + esc(c.id) + ' · Canônico</div><div class="text-xs font-bold text-slate-100">' + esc(c.name) + '</div><div class="text-[11px] text-slate-400">' + esc(c.culture) + '</div></div>').join('') +
-        [...db.chars, ...db.npcs].map(n => '<div class="uvp-hub-card space-y-1"><div class="uvp-hub-meta">' + esc(n.id) + (n.age ? ' · ' + esc(n.age) : '') + '</div><div class="text-xs font-bold text-slate-100">' + esc(n.name) + '</div><button data-d-open="' + esc(n.id) + '" class="uvp-hub-btn">Abrir</button></div>').join('') +
-      '</div>';
-    } else if (ui.dossieTab === 'orgs') {
+    // Pessoas ficam só no Dossiê de Pessoas (state.npcs, quem o capitão conhece): aqui não se
+    // lista o banco inteiro, para não mostrar quem ainda não foi encontrado.
+    if (ui.dossieTab === 'people') ui.dossieTab = 'orgs';
+    if (ui.dossieTab === 'orgs') {
       inner = '<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2">' +
         db.organizations.map(o => '<div class="uvp-hub-card space-y-1"><div class="uvp-hub-meta">' + esc(o.id) + ' · ' + esc(o.econPower || '—') + '</div><div class="text-xs font-bold text-slate-100">' + esc(o.name) + '</div><button data-d-open="' + esc(o.id) + '" class="uvp-hub-btn">Abrir</button></div>').join('') +
       '</div>';
@@ -3933,7 +3946,7 @@
       '<div class="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-slate-800">' +
         '<div><h3 class="font-display text-sm font-bold text-slate-100">Diretório de Dossiês (anti-spoiler)</h3><p class="uvp-hub-meta">Personagens, NPCs, organizações e facções unificados</p></div>' +
         '<div class="flex flex-wrap gap-1.5">' +
-          [['people','Personagens e NPCs'],['orgs','Organizações (10)'],['facs','Facções (6)']].map(([k, lbl]) => '<button data-d-tab="' + k + '" class="uvp-hub-btn ' + (ui.dossieTab === k ? 'active' : '') + '">' + lbl + '</button>').join('') +
+          [['orgs','Organizações (10)'],['facs','Facções (6)']].map(([k, lbl]) => '<button data-d-tab="' + k + '" class="uvp-hub-btn ' + (ui.dossieTab === k ? 'active' : '') + '">' + lbl + '</button>').join('') +
         '</div>' +
       '</div>' + inner;
     el.appendChild(box);
@@ -4185,7 +4198,7 @@
   ]);
 
   const STATE_DOMAINS = Object.freeze({
-    permanent: ['ALL_ISLANDS', 'ITEMS_CATALOG', 'CHARACTERS_2000', 'FRUITS_CATALOG', 'JUTSUS_CATALOG_3000', 'JUJUTSU_CATALOG', 'UNIVERSAL_POWERS_4', 'VOICE_LIBRARY_PTBR'],
+    permanent: ['ALL_ISLANDS', 'ITEMS_CATALOG', 'NPC_BANK', 'FRUITS_CATALOG', 'JUTSUS_CATALOG_3000', 'JUJUTSU_CATALOG', 'UNIVERSAL_POWERS_4', 'VOICE_LIBRARY_PTBR'],
     currentWorld: ['worldDay', 'worldEvents', 'weather', 'currentIsland', 'seaEconomy'],
     campaign: ['missions', 'crew', 'npcs', 'debts', 'shipInventory', 'supernovaCrews', 'otherCrews'],
     session: ['meta', 'activeScene', 'pendingChoices', 'voiceAssignments'],
@@ -4253,7 +4266,7 @@
 
     checkUnique('Ilhas (2.200)', typeof ALL_ISLANDS !== 'undefined' ? ALL_ISLANDS : null, x => x && x.code);
     checkUnique('Itens (catálogo)', typeof ITEMS_CATALOG !== 'undefined' ? ITEMS_CATALOG : null, x => x && x.id);
-    checkUnique('Personagens (2.000)', typeof CHARACTERS_2000 !== 'undefined' ? CHARACTERS_2000 : null, x => x && x.id);
+    checkUnique('Banco de NPCs', typeof NPC_BANK !== 'undefined' ? NPC_BANK : null, x => x && x.id);
     checkUnique('Frutas', typeof FRUITS_CATALOG !== 'undefined' ? FRUITS_CATALOG : null, x => x && x.name);
     checkUnique('Jutsus', typeof JUTSUS_CATALOG_3000 !== 'undefined' ? JUTSUS_CATALOG_3000 : null, x => x && x.id);
     checkUnique('Jujutsu', typeof JUJUTSU_CATALOG !== 'undefined' ? JUJUTSU_CATALOG : null, x => x && x.id);

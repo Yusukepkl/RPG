@@ -1,4 +1,4 @@
-// === UVP MODULE 02: CATÁLOGOS DE PODERES, ITENS (5.000), PERSONAGENS (2.000), PROPACK & LORE ===
+// === UVP MODULE 02: CATÁLOGOS DE PODERES, ITENS, BANCO DE NPCs, PROPACK & LORE ===
 const CREW_ACTIVITIES = [
   { id: 'estudar_item', where: 'Navio', label: 'Estudar item do navio / inventário', cost: 16, gain: '+conhecimento / evolução de item' },
   { id: 'treinar_tecnica', where: 'Navio', label: 'Treinar combate / técnica no convés', cost: 24, gain: '+domínio / progresso de combate' },
@@ -36,16 +36,16 @@ const CREW_ACTIVITIES = [
  */
 const CREW_CLASSES = Object.freeze([
   Object.freeze({ id: 'capitao', label: 'Capitão', duty: 'Decide o rumo, negocia e segura o moral.', captainOnly: true,
-    subclasses: Object.freeze(['Estrategista', 'Diplomata', 'Corpo a Corpo', 'Carismático']),
+    subclasses: Object.freeze(['Estrategista', 'Diplomata', 'Carismático', 'Duelista']),
     affinities: Object.freeze(['haki', 'ki', 'reiatsu']), match: /capit/i, effects: Object.freeze({}) }),
-  Object.freeze({ id: 'combatente', label: 'Combatente', duty: 'Linha de frente nas abordagens.', combatant: true,
-    subclasses: Object.freeze(['Espadachim', 'Lutador', 'Brutamontes', 'Duelista']),
-    affinities: Object.freeze(['reiatsu', 'respiracao', 'ferro_negro', 'ki']),
-    match: /combat|espadach|lutador|brutamont|duelist|guerreir|brawler/i, effects: Object.freeze({ crewSupportPct: 6 }) }),
-  Object.freeze({ id: 'atirador', label: 'Atirador', duty: 'Fogo à distância e artilharia.', combatant: true,
-    subclasses: Object.freeze(['Franco-atirador', 'Artilheiro', 'Arqueiro', 'Arcano', 'Sabotador']),
-    affinities: Object.freeze(['mana', 'fator_mutante', 'arsenal_vigilante']),
-    match: /atirad|artilh|arqueir|franco|pólvora|polvora/i, effects: Object.freeze({ crewSupportPct: 5, ambushRiskMult: 0.9 }) }),
+  Object.freeze({ id: 'combatente', label: 'Combatente', duty: 'Linha de frente nas abordagens, de perto ou de longe.', combatant: true,
+    subclasses: Object.freeze(['Espadachim', 'Atirador', 'Lutador', 'Brutamontes', 'Duelista', 'Arqueiro', 'Arcano']),
+    affinities: Object.freeze(['reiatsu', 'respiracao', 'ferro_negro', 'ki', 'mana', 'arsenal_vigilante']),
+    match: /combat|espadach|lutador|brutamont|duelist|guerreir|brawler|atirad|franco|arqueir/i, effects: Object.freeze({ crewSupportPct: 6 }) }),
+  Object.freeze({ id: 'artilheiro', label: 'Artilheiro', duty: 'Canhões do navio, pólvora e batalha naval.', combatant: true,
+    subclasses: Object.freeze(['Canhoneiro', 'Mestre de Pólvora', 'Sabotador', 'Engenheiro de Armas']),
+    affinities: Object.freeze(['arsenal_vigilante', 'alquimia', 'fator_mutante']),
+    match: /artilh|canh[aã]o|canhonei|p[oó]lvora|sabotad/i, effects: Object.freeze({ crewSupportPct: 4, ambushRiskMult: 0.85 }) }),
   Object.freeze({ id: 'navegador', label: 'Navegador', duty: 'Rota, mapas, clima e correntes.',
     subclasses: Object.freeze(['Meteorologista', 'Cartógrafo', 'Astrônomo']),
     affinities: Object.freeze(['chakra', 'mana', 'haki']),
@@ -103,23 +103,23 @@ const SUPERNOVA_LORE_CLASSES = Object.freeze({
   'Aya Shinkai': { crewClass: 'Especialista/Selador', affinityId: 'chakra' },
   'Bram Orlov': { crewClass: 'Capitão/Lutador', affinityId: 'ki' },
   'Nyxia Sol': { crewClass: 'Capitão/Exorcista', affinityId: 'energia_amaldicoada' },
-  'Corvo Bell': { crewClass: 'Atirador/Franco-atirador', affinityId: 'energia_amaldicoada' },
+  'Corvo Bell': { crewClass: 'Combatente/Atirador', affinityId: 'energia_amaldicoada' },
   'Ciro Valen': { crewClass: 'Capitão/Estrategista', affinityId: 'haki' },
   'Lira Maren': { crewClass: 'Capitão/Espadachim', affinityId: 'nen' },
   'Vex Hallow': { crewClass: 'Inventor/Combatente', affinityId: 'alquimia' },
   'Krag Ferreiro': { crewClass: 'Capitão/Brutamontes', affinityId: 'ferro_negro' },
-  'Tessa Brasa': { crewClass: 'Atirador/Artilheiro', affinityId: 'ferro_negro' },
+  'Tessa Brasa': { crewClass: 'Artilheiro/Engenheiro de Armas', affinityId: 'ferro_negro' },
   'Alec Draven': { crewClass: 'Capitão/Combatente', affinityId: 'respiracao' },
   'Naiara Costa': { crewClass: 'Capitão/Navegador', affinityId: 'fator_mutante' },
   'Orin Sal': { crewClass: 'Vigia/Atirador', affinityId: 'fator_mutante' },
   'Juno Faísca': { crewClass: 'Capitão/Lutador', affinityId: 'arsenal_vigilante' },
-  'Bento Mirante': { crewClass: 'Atirador/Sabotador', affinityId: 'arsenal_vigilante' }
+  'Bento Mirante': { crewClass: 'Artilheiro/Sabotador', affinityId: 'arsenal_vigilante' }
 });
 
 /** Classe e afinidade dos aliados possíveis que o mundo conhece (doc de lore, seção 7.1). Nenhum é obrigatório. */
 const KNOWN_ALLY_LORE_CLASSES = Object.freeze({
   'Kaelen Vento-Cortado': { crewClass: 'Combatente/Espadachim', affinityId: 'chakra' },
-  'Tavio Mira-Certa': { crewClass: 'Atirador/Arcano', affinityId: 'mana' },
+  'Tavio Mira-Certa': { crewClass: 'Combatente/Atirador', affinityId: 'mana' },
   'Sora Maré-Alta': { crewClass: 'Navegador/Meteorologista', affinityId: 'haki' },
   'Mina Forja-Fina': { crewClass: 'Inventor/Alquimista', affinityId: 'alquimia' },
   'Hiro': { crewClass: 'Timoneiro/Amarrador', affinityId: null }
@@ -213,7 +213,7 @@ const ITEM_TUNING = Object.freeze({
   shopMethods: Object.freeze(['À venda por mercador', 'Mercado Negro (rara)', 'Prêmio de competição (torneio)', 'Prêmio de competição (blackjack)']),
   minRepairCost: 100,
   // Tesouro do Arco 1 para quem não escolheu fruta: peça da classe do capitão, na afinidade dele.
-  classSlot: Object.freeze({ capitao: 'arma', combatente: 'arma', atirador: 'arma', navegador: 'acessorio', inventor: 'acessorio', carpinteiro: 'defesa', cozinheiro: 'consumivel', medico: 'consumivel', timoneiro: 'acessorio', vigia: 'acessorio', musico: 'acessorio', especialista: 'arma' }),
+  classSlot: Object.freeze({ capitao: 'arma', combatente: 'arma', artilheiro: 'arma', navegador: 'acessorio', inventor: 'acessorio', carpinteiro: 'defesa', cozinheiro: 'consumivel', medico: 'consumivel', timoneiro: 'acessorio', vigia: 'acessorio', musico: 'acessorio', especialista: 'arma' }),
   treasureGrade: 'oficial'
 });
 
@@ -716,6 +716,7 @@ function createLivingNpcWithProfile(name, role, sea, customNote) {
     role: role || 'Viajante / Contato',
     sea: sea || 'East Blue',
     tier: 'C',
+    relationScore: 0,
     relation: 'neutro',
     alive: true,
     voiceActor: `Voz Única (${cleanName})`,
@@ -743,81 +744,6 @@ function createItemWithProfile(name, kind, note) {
   return item;
 }
 
-const CANON_CORE_CHARACTERS = [
-  { id: 'CH-0001', name: 'Sasuke Uchiha', originType: 'Canônico', culture: 'Shinobi', tier: 'SS', islandHint: 'Novo Mundo', powers: 'Sharingan, Mangekyou Sharingan, Rinnegan, Estilo Fogo e Relâmpago (Chidori)', abilities: 'Esgrima de precisão, genjutsu, leitura tática de combate e mobilidade extrema', background: 'Sobrevivente do clã Uchiha marcado por uma trajetória de vingança e redenção; preserva história primal e poderes originais dentro deste mesmo mundo.', depth: 'primal', revealed: true },
-  { id: 'CH-0002', name: 'Satoru Gojo', originType: 'Canônico', culture: 'Feitiçaria / Jujutsu', tier: 'SSS', islandHint: 'Novo Mundo', powers: 'Ilimitado (Infinito), Seis Olhos, Azul, Vermelho e Vazio Roxo', abilities: 'Controle espacial absoluto, percepção energética sobre-humana e combate corpo a corpo de elite', background: 'Feiticeiro mais forte de sua linhagem neste mundo; mantém sua história primal, personalidade sarcástica e poderes originais.', depth: 'primal', revealed: true },
-  { id: 'CH-0003', name: 'Yami Sukehiro', originType: 'Canônico', culture: 'Grimório', tier: 'SS', islandHint: 'Grand Line', powers: 'Magia das Trevas e Grimório de Três Folhas', abilities: 'Katana envolta em trevas, corte dimensional, Ki sensorial e força física brutal', background: 'Estrangeiro acolhido após chegar ao continente ainda jovem; líder direto e sem paciência que mantém sua história primal e poderes originais.', depth: 'primal', revealed: true },
-  { id: 'CH-0004', name: 'Logan (Wolverine)', originType: 'Canônico', culture: 'Mutantes', tier: 'S', islandHint: 'Grand Line', powers: 'Fator de cura acelerado, garras retráteis e esqueleto revestido de metal especial', abilities: 'Instinto aguçado, combate visceral, rastreamento e resistência extrema', background: 'Veterano solitário marcado por experimentos e perdas antigas; preserva história primal e poderes originais dentro do mesmo mundo.', depth: 'primal', revealed: true },
-  { id: 'CH-0005', name: 'Naruto Uzumaki', originType: 'Canônico', culture: 'Shinobi', tier: 'SSS', islandHint: 'Novo Mundo', powers: 'Rasengan, Clones das Sombras, Modo Sábio e energia massiva', abilities: 'Resistência absurda, improviso criativo e liderança natural', background: 'Jovem shinobi que cresceu rejeitado na vila e lutou para ser reconhecido; mantém história primal e poderes originais.', depth: 'primal', revealed: true },
-  { id: 'CH-0006', name: 'Itachi Uchiha', originType: 'Canônico', culture: 'Shinobi', tier: 'SS', islandHint: 'Novo Mundo', powers: 'Mangekyou Sharingan (Tsukuyomi, Amaterasu, Susanoo) e Estilo Fogo', abilities: 'Espionagem, genjutsu supremo, shurikenjutsu e frieza estratégica', background: 'Prodígio do clã Uchiha que carregou escolhas trágicas em silêncio; preserva história primal e poderes originais.', depth: 'primal', revealed: true },
-  { id: 'CH-0007', name: 'Ryomen Sukuna', originType: 'Canônico', culture: 'Feitiçaria / Jujutsu', tier: 'SSS', islandHint: 'Novo Mundo', powers: 'Santuário Malevolente, Desmantelar, Clivar e Chamas', abilities: 'Domínio marcial absoluto, regeneração reversa e intelecto predatório', background: 'Entidade lendária temida há eras neste mundo; preserva história primal e poderes originais.', depth: 'primal', revealed: true },
-  { id: 'CH-0008', name: 'Asta', originType: 'Canônico', culture: 'Grimório', tier: 'S', islandHint: 'Grand Line', powers: 'Anti-Magia e espadas do Grimório de Cinco Folhas', abilities: 'Força física extrema, leitura de Ki e resistência incansável', background: 'Jovem nascido sem energia mágica que treinou o corpo ao limite para proteger os seus; preserva história primal.', depth: 'primal', revealed: true },
-  { id: 'CH-0009', name: 'Shanks', originType: 'Canônico', culture: 'One Piece', tier: 'SSS', islandHint: 'Novo Mundo', powers: 'Haki do Rei, Observação e Armamento no auge', abilities: 'Esgrima de um braço só, diplomacia de alto nível e presença avassaladora', background: 'Ex-aprendiz da lendária tripulação dos mares; mantém história primal e equilíbrio político entre potências.', depth: 'primal', revealed: true },
-  { id: 'CH-0010', name: 'Dracule Mihawk', originType: 'Canônico', culture: 'One Piece', tier: 'SSS', islandHint: 'Grand Line', powers: 'Yoru (Espada Negra) e Haki refinado', abilities: 'Maior espadachim conhecido, cortes de longo alcance e frieza absoluta', background: 'Duelista solitário sem tripulação; mantém sua história primal e respeito apenas por oponentes dignos.', depth: 'primal', revealed: true }
-];
-
-function generateCharacters2000() {
-  const islands = (typeof ALL_ISLANDS !== 'undefined' && ALL_ISLANDS.length) ? ALL_ISLANDS : [{ code: 'EB-001', name: 'Ilha Inicial', sea: 'East Blue', tier: 'E' }];
-  const firstNames = ['Kael', 'Ren', 'Sora', 'Taro', 'Mina', 'Yuki', 'Dante', 'Lira', 'Vex', 'Bram', 'Nyx', 'Ciro', 'Hana', 'Jin', 'Kira', 'Orin', 'Tessa', 'Krag', 'Naiara', 'Bento', 'Zane', 'Freya', 'Riku', 'Toma', 'Vesper', 'Aldo', 'Nora', 'Eiji', 'Luma', 'Gideon'];
-  const lastNames = ['Vento', 'Ferro', 'Sombra', 'Maré', 'Brasa', 'Aço', 'Nevoa', 'Chama', 'Corvo', 'Lótus', 'Pedra', 'Norte', 'Sul', 'Fenda', 'Prata', 'Cinza', 'Raio', 'Gelo', 'Noite', 'Sal', 'Lâmina', 'Pinho', 'Cais', 'Ouro', 'Tempestade'];
-  const cultures = ['One Piece', 'Shinobi', 'Feitiçaria / Jujutsu', 'Grimório', 'Mutantes', 'Caçadores', 'Artesãos Navais'];
-  const powersPool = {
-    'One Piece': ['Esgrima costeira', 'Artilharia precisa', 'Luta corpo a corpo', 'Tática naval', 'Akuma no Mi menor (rara)', 'Técnicas de corrente e gancho'],
-    'Shinobi': ['Controle básico de chakra', 'Selo rápido', 'Furtividade avançada', 'Armas de arremesso', 'Clones de distração', 'Técnica elemental simples'],
-    'Feitiçaria / Jujutsu': ['Percepção de maldições', 'Reforço energético', 'Talismã defensivo', 'Exorcismo menor', 'Barreira improvisada'],
-    'Grimório': ['Magia elemental de 1º grau', 'Encantamento de lâmina', 'Runas de apoio', 'Invocação leve', 'Selo de contenção'],
-    'Mutantes': ['Sentidos aguçados', 'Pele endurecida', 'Reflexo acelerado', 'Regeneração leve', 'Resistência térmica'],
-    'Caçadores': ['Rastreamento costeiro', 'Armadilhas rápidas', 'Combate com lança', 'Leitura de terreno', 'Resistência prolongada'],
-    'Artesãos Navais': ['Forja rápida', 'Mecânica de casco', 'Alquimia prática', 'Engenharia de pólvora', 'Reparo sob pressão']
-  };
-  const tiers = ['E', 'E', 'D', 'D', 'D', 'C', 'C', 'C', 'B', 'B', 'A', 'S', 'SS', 'SSS'];
-  const list = [];
-
-  // 1. Seed canonical core characters with exact original primal lore & powers
-  CANON_CORE_CHARACTERS.forEach(c => {
-    const matchingIsl = islands.find(i => i.tier === c.tier) || islands.find(i => i.sea === c.islandHint) || islands[0];
-    list.push({
-      ...c,
-      islandCode: matchingIsl.code,
-      islandName: matchingIsl.name,
-      sea: matchingIsl.sea,
-      alive: true,
-      verifiedFactsOnly: true
-    });
-  });
-
-  // 2. Generate remaining up to 2,000 exact characters mapped to islands by tier/classification
-  for (let i = list.length; i < 2000; i++) {
-    const fn = firstNames[i % firstNames.length];
-    const ln = lastNames[Math.floor(i / firstNames.length) % lastNames.length];
-    const tier = tiers[(i * 7) % tiers.length];
-    const culture = cultures[(i * 3) % cultures.length];
-    const pArr = powersPool[culture];
-    const p1 = pArr[i % pArr.length];
-    const p2 = pArr[(i + 2) % pArr.length];
-    const isl = islands[i % islands.length];
-    list.push({
-      id: `CH-${String(i + 1).padStart(4, '0')}`,
-      name: `${fn} ${ln} #${i + 1}`,
-      originType: 'Original',
-      culture,
-      tier,
-      islandCode: isl.code,
-      islandName: isl.name,
-      sea: isl.sea,
-      powers: `${p1}`,
-      abilities: `${p2}; experiência regional em ${isl.sea}`,
-      background: `Registro raso inicial (${isl.name}): detalhes completos só se expandem conforme o personagem revela ou a história confirma.`,
-      depth: 'raso',
-      revealed: i < 24,
-      alive: true,
-      verifiedFactsOnly: true
-    });
-  }
-  return list;
-}
-
-const CHARACTERS_2000 = generateCharacters2000();
 let dossiePage = 1;
 
 
@@ -929,6 +855,8 @@ function hydrateCanonRulesAndSupernovas() {
   applySupernovaLoreClasses(state.supernovaCrews);
   if (Array.isArray(state.fruits)) applyRankScaleToCatalogs([state.fruits]);
   migrateLegacyCultures(state);
+  migrateRetiredCrewClasses(state);
+  migrateNpcsToBank(state);
   if (!Array.isArray(state.quests)) state.quests = [];
 }
 
@@ -2501,7 +2429,7 @@ function pro50GetSaveSizeKB() {
 function pro50WorldDensityStats() {
   return {
     islands: typeof ALL_ISLANDS !== 'undefined' ? ALL_ISLANDS.length : 0,
-    characters: typeof CHARACTERS_2000 !== 'undefined' ? CHARACTERS_2000.length : 0,
+    characters: typeof NPC_BANK !== 'undefined' ? NPC_BANK.length : 0,
     items: ensureItemsCatalog().length,
     fruits: typeof FRUITS_CATALOG !== 'undefined' ? FRUITS_CATALOG.length : 0,
     jutsus: typeof JUTSUS_CATALOG_3000 !== 'undefined' ? JUTSUS_CATALOG_3000.length : 0,
@@ -4802,3 +4730,1030 @@ const AKUMA_POWER_SYSTEM = Object.freeze({
 
 // Rank da escala em todos os catálogos assim que os dados existem (Pacote R).
 applyRankScaleToCatalogs();
+
+// =========================================================
+// NPCs DO MUNDO — Pacote N (modelo híbrido)
+// Fonte: docs/lore/personagens-das-obras.md (seções 2 a 5) e
+// docs/lore/doze-universos-e-tripulacao.md (seções 8.1 a 8.5).
+// O banco (NPC_BANK) reúne os personagens das obras e os originais do mundo; o gerador
+// (rollProceduralNpc) cria o resto: cerca de 70% civis com profissão e 30% combatentes com
+// Classe/Subclasse, afinidade da tradição da ilha e rank da faixa da região. Tudo aqui é dado ou
+// função pura; quem grava NPC conhecido no save é o UVP_NPC_ENGINE (módulo 11), por transação.
+// =========================================================
+
+/**
+ * Regras do gerador e do banco de NPCs. Todos os números ficam aqui.
+ * - civilianPct: % de civis entre os NPCs gerados (o resto é combatente).
+ * - ageGroups: faixas de idade com peso; civilOnly = sempre civil (crianças e idosos).
+ * - noTraditionPct: % de NPCs sem tradição ("gente de porto qualquer").
+ * - affinityFromTraditionPct: % dos combatentes de uma tradição que usam a afinidade dela.
+ * - akumaPct / akumaTypeWeights: usuários de fruta entre combatentes (raros).
+ * - stageByRank: estágio de domínio de quem tem afinidade, pelo rank (seção 8.1).
+ * - axisLetterByRank: nota base dos 5 eixos de combate de um NPC por rank; a afinidade sobe o
+ *   eixo principal um passo e desce o eixo mais fraco um passo, sem mudar o rank calculado.
+ * - bankPullPct: chance de a cena puxar alguém do banco que mora na região, quando há candidato.
+ * - bankPullWeightByRank: peso de cada rank no sorteio do banco (lendas quase só como rumor).
+ * - techniquesShown: quantas técnicas do estágio um NPC mostra.
+ * - civilVesselAtSeaPct: chance de um encontro no mar ser um barco civil.
+ * - startingRumors: figuras que o mundo já comenta no início (entram em state.npcs como rumor).
+ */
+const NPC_TUNING = Object.freeze({
+  civilianPct: 70,
+  ageGroups: Object.freeze([
+    Object.freeze({ id: 'crianca', label: 'criança', weight: 12, ages: Object.freeze([6, 13]), civilOnly: true }),
+    Object.freeze({ id: 'jovem', label: 'jovem', weight: 20, ages: Object.freeze([14, 22]), civilOnly: false }),
+    Object.freeze({ id: 'adulto', label: 'adulto', weight: 53, ages: Object.freeze([23, 55]), civilOnly: false }),
+    Object.freeze({ id: 'idoso', label: 'idoso', weight: 15, ages: Object.freeze([56, 84]), civilOnly: true })
+  ]),
+  noTraditionPct: 15,
+  affinityFromTraditionPct: 65,
+  akumaPct: 3,
+  akumaTypeWeights: Object.freeze({ Paramecia: 60, Zoan: 30, Logia: 10 }),
+  stageByRank: Object.freeze({ E: 1, D: 1, C: 2, B: 3, A: 4, S: 4, SS: 5, SSS: 5 }),
+  axisLetterByRank: Object.freeze({ E: 'E', D: 'D', C: 'C', B: 'C+', A: 'B', S: 'B+', SS: 'A', SSS: 'S' }),
+  civilAxisLetter: 'E',
+  steelMainAxis: 'PD',
+  steelLowAxis: 'EI',
+  bankPullPct: 18,
+  bankPullWeightByRank: Object.freeze({ civil: 8, E: 10, D: 9, C: 8, B: 6, A: 4, S: 2, SS: 1, SSS: 0.3 }),
+  techniquesShown: 3,
+  civilVesselAtSeaPct: 40,
+  combatantClassWeights: Object.freeze({ combatente: 40, artilheiro: 8, vigia: 12, especialista: 10, timoneiro: 6, navegador: 5, medico: 5, inventor: 5, carpinteiro: 3, cozinheiro: 3, musico: 3 }),
+  startingRumors: Object.freeze(['CAN-SASUKE-UCHIHA', 'CAN-SATORU-GOJO', 'CAN-YAMI-SUKEHIRO', 'CAN-LOGAN-WOLVERINE', 'ORIG-VESPERA', 'ORIG-KAIRO']),
+  /** Rótulos das exceções de faixa: quem é forte demais para o mar onde mora (regra 3 da lore). */
+  bandExceptions: Object.freeze({
+    aposentado: 'Aposentado: não resolve os problemas de ninguém.',
+    escondido: 'Escondido: some antes de chamar atenção.',
+    recluso: 'Age só no próprio território, nunca na história do jogador.',
+    discreto: 'Viaja disfarçado e evita briga no mar calmo.',
+    tirano_local: 'Domina uma única ilha; é o teto do próprio mar.'
+  })
+});
+
+/**
+ * Profissões dos civis (seção 8.5 da lore, mais ofícios de porto). m/f = rótulo por gênero.
+ * ages: faixas de idade que a profissão aceita.
+ */
+const NPC_PROFESSIONS = Object.freeze([
+  ['crianca', 'criança', 'criança', ['crianca']],
+  ['aprendiz', 'aprendiz', 'aprendiz', ['jovem']],
+  ['pescador', 'pescador', 'pescadora', ['jovem', 'adulto', 'idoso']],
+  ['estivador', 'estivador', 'estivadora', ['jovem', 'adulto']],
+  ['taberneiro', 'taberneiro', 'taberneira', ['adulto', 'idoso']],
+  ['cozinheiro_cais', 'cozinheiro de cais', 'cozinheira de cais', ['jovem', 'adulto', 'idoso']],
+  ['ambulante', 'vendedor ambulante', 'vendedora ambulante', ['jovem', 'adulto', 'idoso']],
+  ['tecelao', 'tecelão', 'tecelã', ['adulto', 'idoso']],
+  ['carpinteiro', 'carpinteiro', 'carpinteira', ['jovem', 'adulto']],
+  ['ferreiro', 'ferreiro', 'ferreira', ['adulto', 'idoso']],
+  ['lavrador', 'lavrador', 'lavradora', ['jovem', 'adulto', 'idoso']],
+  ['mensageiro', 'mensageiro', 'mensageira', ['jovem']],
+  ['escriba', 'escriba', 'escriba', ['adulto', 'idoso']],
+  ['monge', 'monge', 'monja', ['adulto', 'idoso']],
+  ['curandeiro', 'curandeiro', 'curandeira', ['adulto', 'idoso']],
+  ['guarda_cais', 'guarda de cais', 'guarda de cais', ['jovem', 'adulto']],
+  ['marinheiro_mercante', 'marinheiro mercante', 'marinheira mercante', ['jovem', 'adulto']],
+  ['faroleiro', 'faroleiro', 'faroleira', ['adulto', 'idoso']],
+  ['contrabandista', 'contrabandista miúdo', 'contrabandista miúda', ['jovem', 'adulto']],
+  ['acougueiro', 'açougueiro', 'açougueira', ['adulto', 'idoso']],
+  ['barqueiro', 'barqueiro', 'barqueira', ['jovem', 'adulto', 'idoso']],
+  ['aposentado', 'aposentado do mar', 'aposentada do mar', ['idoso']]
+].map(([id, m, f, ages]) => Object.freeze({ id, m, f, ages: Object.freeze(ages) })));
+
+/** Barcos civis que cruzam o mar. Não lutam: fogem, pedem ajuda ou negociam. */
+const CIVIL_VESSELS = Object.freeze([
+  Object.freeze({ id: 'pesca', label: 'barco de pesca', crew: Object.freeze([2, 6]), profession: 'pescador', note: 'Rede no convés e cheiro de peixe; conhece os bancos de peixe e os boatos da costa.' }),
+  Object.freeze({ id: 'chalupa', label: 'chalupa de carga', crew: Object.freeze([3, 8]), profession: 'marinheiro_mercante', note: 'Carga de porto a porto; paga pedágio a quem manda no mar.' }),
+  Object.freeze({ id: 'bote', label: 'bote de passageiros', crew: Object.freeze([1, 3]), profession: 'barqueiro', note: 'Leva gente entre ilhas vizinhas por algumas moedas.' }),
+  Object.freeze({ id: 'correio', label: 'veleiro do correio', crew: Object.freeze([2, 4]), profession: 'mensageiro', note: 'Cartas, jornais e encomendas; sabe quem escreve para quem.' }),
+  Object.freeze({ id: 'feira', label: 'balsa de feirantes', crew: Object.freeze([3, 7]), profession: 'ambulante', note: 'Mercadoria amarrada em lona; vende de tudo no meio do mar.' }),
+  Object.freeze({ id: 'baleeiro', label: 'baleeiro velho', crew: Object.freeze([6, 12]), profession: 'pescador', note: 'Arpões enferrujados e tripulação calejada; evita reis dos mares.' })
+]);
+
+/**
+ * Nomes do gerador por grupo de sonoridade. Cada tradição usa um grupo; "porto" serve a quem
+ * não tem tradição. São nomes comuns, não personagens das obras.
+ */
+const NPC_NAME_POOLS = Object.freeze({
+  porto: Object.freeze({
+    m: Object.freeze(['Bento', 'Caio', 'Davi', 'Elias', 'Fábio', 'Gil', 'Hugo', 'Ivo', 'Joaquim', 'Lauro', 'Mauro', 'Nuno', 'Otávio', 'Rui', 'Tadeu', 'Vicente']),
+    f: Object.freeze(['Ana', 'Bia', 'Celina', 'Dora', 'Elisa', 'Flora', 'Glória', 'Irene', 'Joana', 'Lia', 'Marta', 'Nara', 'Olívia', 'Rita', 'Teresa', 'Vera']),
+    last: Object.freeze(['Albuquerque', 'Barros', 'Calado', 'Dias', 'Esteves', 'Falcão', 'Garrido', 'Lobo', 'Maia', 'Neves', 'Pinheiro', 'Quintas', 'Rocha', 'Salgado', 'Tavares', 'Vaz'])
+  }),
+  nipo: Object.freeze({
+    m: Object.freeze(['Akio', 'Daichi', 'Eiji', 'Goro', 'Haruto', 'Isamu', 'Jun', 'Kenta', 'Masaru', 'Noboru', 'Osamu', 'Ryo', 'Shin', 'Takumi', 'Yasu', 'Zenji']),
+    f: Object.freeze(['Aiko', 'Chiyo', 'Emi', 'Fumiko', 'Hana', 'Izumi', 'Kana', 'Mai', 'Natsu', 'Rin', 'Sayo', 'Tomoe', 'Ume', 'Yoko', 'Yui', 'Michi']),
+    last: Object.freeze(['Aoki', 'Endo', 'Fujita', 'Hayashi', 'Ishii', 'Kato', 'Mori', 'Nakano', 'Ogawa', 'Sakai', 'Tamura', 'Ueda', 'Wada', 'Yamada', 'Kubo', 'Shimizu'])
+  }),
+  reino: Object.freeze({
+    m: Object.freeze(['Aldric', 'Bertram', 'Cedric', 'Dietrich', 'Edwin', 'Florian', 'Gunther', 'Henrik', 'Lothar', 'Matthias', 'Oswin', 'Rainer', 'Stefan', 'Ulrich', 'Wendel', 'Konrad']),
+    f: Object.freeze(['Adela', 'Brunhild', 'Clara', 'Edda', 'Frieda', 'Gisela', 'Helga', 'Ilse', 'Liesel', 'Margit', 'Odile', 'Rosalind', 'Sigrun', 'Ute', 'Wilma', 'Greta'])
+    , last: Object.freeze(['Altmann', 'Brandt', 'Eckert', 'Falk', 'Graf', 'Haas', 'Keller', 'Lang', 'Mohr', 'Roth', 'Schall', 'Vogt', 'Weber', 'Ziegler', 'Kuhn', 'Berger'])
+  })
+});
+
+/** Grupo de nomes por afinidade da tradição. */
+const NPC_NAME_GROUP_BY_SYSTEM = Object.freeze({
+  haki: 'porto', chakra: 'nipo', energia_amaldicoada: 'nipo', mana: 'reino', reiatsu: 'nipo', nen: 'porto',
+  respiracao: 'nipo', ki: 'nipo', ferro_negro: 'reino', alquimia: 'reino', fator_mutante: 'porto', arsenal_vigilante: 'porto'
+});
+
+/**
+ * Catálogo das obras (personagens-das-obras.md, seção 2), por universo, na ordem de CULTURES.
+ * Linha: [nome, gênero, Classe/Subclasse | 'Civil:profissão' | 'Entidade:tipo', afinidade, estágio,
+ *         rank, região-base, papel no mundo, extra]
+ * afinidade: id de POWER_SYSTEMS_12, 'akuma:Tipo', 'akuma:Tipo+haki' ou '' (nenhuma).
+ * extra: place (onde mora), body (raça ou corpo), bandException, sealed, strawHat {joinsAt, startPlace}.
+ */
+const CANON_FIGURE_ROWS = Object.freeze([
+  // 2.1 One Piece
+  [0, 'Buggy', 'm', 'Capitão/Carismático', 'akuma:Paramecia', 2, 'C', 'East Blue', 'Palhaço pirata barulhento que domina vilas costeiras.'],
+  [0, 'Kuro', 'm', 'Combatente/Lutador', '', 0, 'C', 'East Blue', 'Ex-pirata escondido como mordomo, planejando um golpe.'],
+  [0, 'Don Krieg', 'm', 'Capitão/Estrategista', '', 0, 'C', 'East Blue', 'Frota grande, coragem pequena; arma até os dentes.'],
+  [0, 'Arlong', 'm', 'Capitão/Duelista', '', 0, 'B', 'East Blue', 'Homem-peixe vindo da Ilha dos Homens-Peixe; tirano de uma ilha do East Blue.', { body: 'homem-peixe', place: 'topo do East Blue', bandException: 'tirano_local' }],
+  [0, 'Tashigi', 'f', 'Combatente/Espadachim', 'haki', 1, 'C', 'Grand Line', 'Sargento que caça espadas famosas das mãos erradas.', { place: 'entrada da Grand Line', tags: ['marinha'] }],
+  [0, 'Smoker', 'm', 'Capitão/Duelista', 'akuma:Logia+haki', 3, 'A', 'Grand Line', 'Caçador de piratas da Marinha na porta da Grand Line.', { tags: ['marinha'] }],
+  [0, 'Crocodile', 'm', 'Capitão/Estrategista', 'akuma:Logia', 4, 'S', 'Grand Line', 'Corsário do governo que conspira por um reino do deserto.', { tags: ['governo'] }],
+  [0, 'Enel', 'm', 'Capitão/Carismático', 'akuma:Logia', 4, 'S', 'Ilhas do Céu', 'Se diz deus de uma ilha do céu e ouve tudo o que se fala nela.'],
+  [0, 'Jinbe', 'm', 'Timoneiro/Piloto de Tempestade', 'haki', 4, 'A', 'Ilha dos Homens-Peixe', 'Mestre de caratê de homem-peixe, respeitado nos dois lados da Red Line.', { body: 'homem-peixe', strawHat: { joinsAt: 23, startPlace: 'Ilha dos Homens-Peixe' } }],
+  [0, 'Bartholomew Kuma', 'm', 'Combatente/Brutamontes', 'akuma:Paramecia', 4, 'S', 'Grand Line', 'Gigante calado que serve ao governo por motivos ocultos.', { tags: ['governo'] }],
+  [0, 'Trafalgar Law', 'm', 'Capitão/Estrategista', 'akuma:Paramecia+haki', 4, 'S', 'Grand Line', 'Cirurgião pirata frio, sempre com um plano longo.'],
+  [0, 'Eustass Kid', 'm', 'Capitão/Duelista', 'akuma:Paramecia+haki', 4, 'S', 'Grand Line', 'Capitão violento que atrai metal e briga.'],
+  [0, 'Marco', 'm', 'Médico/Curandeiro Arcano', 'akuma:Zoan+haki', 5, 'SS', 'Novo Mundo', 'Médico de uma ilha do Novo Mundo; ave de fogo que regenera.'],
+  [0, 'Dracule Mihawk', 'm', 'Combatente/Espadachim', 'haki', 5, 'SSS', 'Novo Mundo', 'O maior espadachim; vive sozinho num castelo em ruínas.'],
+  [0, 'Monkey D. Garp', 'm', 'Combatente/Lutador', 'haki', 5, 'SSS', 'Novo Mundo', 'Vice-almirante lendário que recusa promoção.', { place: 'QG da Marinha', tags: ['marinha'] }],
+  [0, 'Shanks', 'm', 'Capitão/Duelista', 'haki', 5, 'SSS', 'Novo Mundo', 'Imperador que evita guerra quando pode.'],
+  // 2.1.1 Bando do Chapéu de Palha (estado no início do jogo; Jinbe está acima)
+  [0, 'Monkey D. Luffy', 'm', 'Capitão/Carismático', 'akuma:Zoan', 1, 'D', 'East Blue', 'Garoto de borracha que quer ser o rei dos piratas; funda o próprio bando.', { strawHat: { joinsAt: 1, startPlace: 'vila de moinhos' } }],
+  [0, 'Roronoa Zoro', 'm', 'Combatente/Espadachim', '', 0, 'C', 'East Blue', 'Espadachim de três espadas preso numa base da Marinha.', { strawHat: { joinsAt: 1, startPlace: 'base da Marinha (preso)' } }],
+  [0, 'Nami', 'f', 'Navegador/Meteorologista', '', 0, 'D', 'East Blue', 'Navegadora e ladra que junta dinheiro para comprar a própria vila.', { strawHat: { joinsAt: 2, joinsForGoodAt: 5, startPlace: 'ilha dominada por Arlong' } }],
+  [0, 'Usopp', 'm', 'Combatente/Atirador', '', 0, 'E', 'East Blue', 'Atirador mentiroso e medroso que sonha ser bravo.', { strawHat: { joinsAt: 3, startPlace: 'vila de Syrup' } }],
+  [0, 'Sanji', 'm', 'Cozinheiro/Combatente', '', 0, 'C', 'East Blue', 'Cozinheiro de chutes que nunca deixa ninguém passar fome.', { strawHat: { joinsAt: 4, startPlace: 'restaurante flutuante' } }],
+  [0, 'Tony Tony Chopper', 'm', 'Médico/Boticário', 'akuma:Zoan', 1, 'D', 'Grand Line', 'Rena que comeu uma fruta e virou médico numa ilha de inverno.', { strawHat: { joinsAt: 9, startPlace: 'ilha de inverno' } }],
+  [0, 'Nico Robin', 'f', 'Especialista/Arqueólogo', 'akuma:Paramecia', 3, 'B', 'Grand Line', 'Arqueóloga caçada que lê pedras que ninguém mais lê.', { strawHat: { joinsAt: 10, startPlace: 'a serviço de Crocodile' } }],
+  [0, 'Franky', 'm', 'Carpinteiro Naval/Mestre de Casco', '', 0, 'B', 'Grand Line', 'Ciborgue construtor de navios de uma cidade de estaleiros.', { body: 'ciborgue', strawHat: { joinsAt: 13, startPlace: 'cidade de estaleiros' } }],
+  [0, 'Brook', 'm', 'Músico/Bardo de Guerra', 'akuma:Paramecia', 2, 'B', 'Grand Line', 'Esqueleto músico e espadachim num navio fantasma na névoa.', { strawHat: { joinsAt: 14, startPlace: 'navio fantasma na névoa' } }],
+  // 2.2 Naruto
+  [1, 'Konohamaru Sarutobi', 'm', 'Combatente/Lutador', 'chakra', 1, 'E', 'North Blue', 'Aprendiz barulhento de uma vila de selos.'],
+  [1, 'Haku', 'm', 'Vigia/Infiltrador', 'chakra', 2, 'C', 'North Blue', 'Fiel a um único mestre; agulhas e espelhos de gelo.'],
+  [1, 'Zabuza Momochi', 'm', 'Combatente/Espadachim', 'chakra', 3, 'B', 'North Blue', 'Espadachim desertor da névoa, mercenário caro.'],
+  [1, 'Iruka Umino', 'm', 'Especialista/Estrategista', 'chakra', 2, 'D', 'North Blue', 'Professor de academia que protege os órfãos da vila.'],
+  [1, 'Hinata Hyuga', 'f', 'Combatente/Lutador', 'chakra', 3, 'B', 'Grand Line', 'Herdeira tímida de um clã de olhos que veem o chakra.'],
+  [1, 'Rock Lee', 'm', 'Combatente/Lutador', 'chakra', 3, 'B', 'Grand Line', 'Não molda chakra; vence por treino e portões do corpo.'],
+  [1, 'Shikamaru Nara', 'm', 'Especialista/Estrategista', 'chakra', 3, 'B', 'Grand Line', 'Estrategista preguiçoso que prende inimigos na sombra.'],
+  [1, 'Kakashi Hatake', 'm', 'Capitão/Estrategista', 'chakra', 4, 'S', 'Grand Line', 'Mestre de equipe que copia técnicas alheias.'],
+  [1, 'Might Guy', 'm', 'Combatente/Lutador', 'chakra', 4, 'S', 'Grand Line', 'Lutador de corpo puro, rival eterno de Kakashi.'],
+  [1, 'Gaara', 'm', 'Capitão/Estrategista', 'chakra', 4, 'S', 'Grand Line', 'Líder de uma ilha de deserto que controla a areia.'],
+  [1, 'Kisame Hoshigaki', 'm', 'Combatente/Espadachim', 'chakra', 4, 'S', 'Novo Mundo', 'Espadachim de espada que devora chakra.'],
+  [1, 'Jiraiya', 'm', 'Vigia/Infiltrador', 'chakra', 5, 'SS', 'Novo Mundo', 'Sábio errante que espiona organizações e escreve livros.'],
+  [1, 'Orochimaru', 'm', 'Inventor/Alquimista', 'chakra', 5, 'SS', 'Novo Mundo', 'Cientista renegado que busca imortalidade.'],
+  [1, 'Itachi Uchiha', 'm', 'Vigia/Infiltrador', 'chakra', 5, 'SS', 'Novo Mundo', 'Membro de uma organização secreta; esconde a verdade.'],
+  [1, 'Sasuke Uchiha', 'm', 'Combatente/Espadachim', 'chakra', 5, 'SS', 'Novo Mundo', 'Vingador solitário com olhos de clã.'],
+  [1, 'Naruto Uzumaki', 'm', 'Capitão/Carismático', 'chakra', 5, 'SSS', 'Novo Mundo', 'Herói de uma vila com uma fera selada dentro de si.'],
+  // 2.3 Jujutsu Kaisen
+  [2, 'Nobara Kugisaki', 'f', 'Combatente/Duelista', 'energia_amaldicoada', 2, 'C', 'West Blue', 'Estudante de interior; martelo, pregos e boneco de palha.'],
+  [2, 'Panda', 'm', 'Combatente/Brutamontes', '', 0, 'C', 'West Blue', 'Corpo feito por feitiçaria que pensa e sente.', { body: 'corpo amaldiçoado' }],
+  [2, 'Yuji Itadori', 'm', 'Combatente/Lutador', 'energia_amaldicoada', 3, 'B', 'Grand Line', 'Jovem forte demais que carrega um rei amaldiçoado dentro de si.'],
+  [2, 'Megumi Fushiguro', 'm', 'Combatente/Arcano', 'energia_amaldicoada', 3, 'B', 'Grand Line', 'Invoca feras de sombra; sério e protetor.'],
+  [2, 'Kento Nanami', 'm', 'Combatente/Duelista', 'energia_amaldicoada', 4, 'A', 'Grand Line', 'Ex-funcionário de escritório; luta por hora marcada.'],
+  [2, 'Aoi Todo', 'm', 'Combatente/Lutador', 'energia_amaldicoada', 4, 'A', 'Grand Line', 'Lutador excêntrico que troca de lugar com um bater de palmas.'],
+  [2, 'Maki Zenin', 'f', 'Combatente/Duelista', '', 0, 'A', 'Grand Line', 'Nasceu sem energia; compensa com corpo e armas amaldiçoadas.', { body: 'restrição celestial' }],
+  [2, 'Mahito', 'm', 'Entidade:maldição', 'energia_amaldicoada', 4, 'S', 'Grand Line', 'Maldição que remodela a carne de quem toca.'],
+  [2, 'Toji Fushiguro', 'm', 'Vigia/Caçador', '', 0, 'S', 'Grand Line', 'Assassino de aluguel sem energia, que caça feiticeiros.', { body: 'restrição celestial' }],
+  [2, 'Yuta Okkotsu', 'm', 'Combatente/Espadachim', 'energia_amaldicoada', 5, 'SS', 'Novo Mundo', 'Feiticeiro de reserva enorme, assombrado por uma amiga.'],
+  [2, 'Satoru Gojo', 'm', 'Especialista/Exorcista', 'energia_amaldicoada', 5, 'SSS', 'Novo Mundo', 'O feiticeiro mais forte; ninguém consegue tocá-lo.'],
+  [2, 'Ryomen Sukuna', 'm', 'Entidade:maldição', 'energia_amaldicoada', 5, 'SSS', 'Inferno', 'Rei das maldições; o corpo está selado no Inferno e os dedos, espalhados pelo mundo.', { sealed: true }],
+  // 2.4 Black Clover
+  [3, 'Charmy Pappitson', 'f', 'Cozinheiro/Combatente', 'mana', 2, 'C', 'South Blue', 'Cozinheira faminta que cria comida com magia.'],
+  [3, 'Finral Roulacase', 'm', 'Timoneiro/Abordador', 'mana', 2, 'C', 'West Blue', 'Abre portais curtos; foge de briga e corre atrás de romance.'],
+  [3, 'Magna Swing', 'm', 'Combatente/Brutamontes', 'mana', 2, 'C', 'West Blue', 'Plebeu esquentado de bastão de fogo.'],
+  [3, 'Luck Voltia', 'm', 'Combatente/Lutador', 'mana', 3, 'B', 'Grand Line', 'Ri enquanto luta; quer sempre o rival mais forte.'],
+  [3, 'Noelle Silva', 'f', 'Combatente/Arcano', 'mana', 3, 'B', 'Grand Line', 'Nobre desprezada pela família que aprende a controlar o poder.'],
+  [3, 'Vanessa Enoteca', 'f', 'Especialista/Selador', 'mana', 3, 'B', 'Grand Line', 'Bruxa de fios que mexe no destino de perto.'],
+  [3, 'Yuno', 'm', 'Combatente/Espadachim', 'mana', 4, 'S', 'Grand Line', 'Órfão prodígio do vento; rival do Asta.'],
+  [3, 'Asta', 'm', 'Combatente/Espadachim', 'mana', 4, 'S', 'Grand Line', 'Sem mana nenhuma; corta feitiços com espadas negras.', { nullifier: 'anti_magia' }],
+  [3, 'Mereoleona Vermillion', 'f', 'Combatente/Lutador', 'mana', 4, 'S', 'Grand Line', 'Nobre selvagem que treina na selva vulcânica.'],
+  [3, 'Yami Sukehiro', 'm', 'Capitão/Duelista', 'mana', 5, 'SS', 'Novo Mundo', 'Capitão do esquadrão mais bagunçado e mais leal.'],
+  [3, 'Julius Novachrono', 'm', 'Capitão/Diplomata', 'mana', 5, 'SS', 'Novo Mundo', 'Rei-mago curioso por toda magia nova.'],
+  // 2.5 Bleach
+  [4, 'Ikkaku Madarame', 'm', 'Combatente/Duelista', 'reiatsu', 3, 'B', 'Grand Line', 'Ama brigar; esconde a força real para lutar mais.'],
+  [4, 'Uryu Ishida', 'm', 'Combatente/Arqueiro', 'reiatsu', 3, 'B', 'Grand Line', 'Último de uma linhagem de arqueiros espirituais.'],
+  [4, 'Orihime Inoue', 'f', 'Médico/Curandeiro Arcano', 'reiatsu', 3, 'B', 'Grand Line', 'Cura recusando que o ferimento tenha acontecido.'],
+  [4, 'Rukia Kuchiki', 'f', 'Combatente/Espadachim', 'reiatsu', 4, 'A', 'Grand Line', 'Espadachim de lâmina de gelo, nobre por adoção.'],
+  [4, 'Renji Abarai', 'm', 'Combatente/Espadachim', 'reiatsu', 4, 'A', 'Grand Line', 'Lâmina de serpente; veio das ruas.'],
+  [4, 'Toshiro Hitsugaya', 'm', 'Capitão/Duelista', 'reiatsu', 4, 'S', 'Grand Line', 'O capitão mais jovem; dragão de gelo.'],
+  [4, 'Yoruichi Shihoin', 'f', 'Vigia/Infiltrador', 'reiatsu', 4, 'S', 'Grand Line', 'A mais rápida; vive disfarçada de gato.'],
+  [4, 'Byakuya Kuchiki', 'm', 'Capitão/Estrategista', 'reiatsu', 5, 'SS', 'Novo Mundo', 'Nobre frio de lâmina feita de mil pétalas.'],
+  [4, 'Kenpachi Zaraki', 'm', 'Capitão/Duelista', 'reiatsu', 5, 'SS', 'Novo Mundo', 'Vive pela luta; se segura para ela durar.'],
+  [4, 'Kisuke Urahara', 'm', 'Inventor/Engenheiro', 'reiatsu', 5, 'SS', 'East Blue', 'Gênio exilado com loja de quinquilharias; nunca diz tudo.', { bandException: 'escondido' }],
+  [4, 'Ichigo Kurosaki', 'm', 'Combatente/Espadachim', 'reiatsu', 5, 'SS', 'Novo Mundo', 'Protetor teimoso com poder misturado de várias linhagens.'],
+  [4, 'Sosuke Aizen', 'm', 'Especialista/Estrategista', 'reiatsu', 5, 'SSS', 'Inferno', 'Traidor brilhante, preso nas profundezas, mas que ainda mexe peças.', { sealed: true }],
+  // 2.6 Hunter x Hunter
+  [5, 'Leorio Paradinight', 'm', 'Médico/Cirurgião', 'nen', 2, 'C', 'West Blue', 'Quer ser médico de graça para quem não pode pagar.'],
+  [5, 'Wing', 'm', 'Especialista/Estrategista', 'nen', 3, 'B', 'West Blue', 'Mestre de Nen que ensina com paciência e severidade.'],
+  [5, 'Gon Freecss', 'm', 'Combatente/Lutador', 'nen', 3, 'B', 'Grand Line', 'Garoto de ilha procurando o pai caçador.'],
+  [5, 'Killua Zoldyck', 'm', 'Vigia/Infiltrador', 'nen', 4, 'A', 'Grand Line', 'Herdeiro fugido de uma família de assassinos.'],
+  [5, 'Kurapika', 'm', 'Especialista/Caçador de Recompensas', 'nen', 4, 'A', 'Grand Line', 'Último de um clã; caça quem roubou os olhos do seu povo.'],
+  [5, 'Feitan Portor', 'm', 'Combatente/Lutador', 'nen', 4, 'A', 'Grand Line', 'Torturador da Trupe Fantasma; quanto mais apanha, pior fica.'],
+  [5, 'Biscuit Krueger', 'f', 'Combatente/Lutador', 'nen', 4, 'S', 'Grand Line', 'Mestra que parece criança; caçadora de joias.'],
+  [5, 'Hisoka Morow', 'm', 'Combatente/Duelista', 'nen', 4, 'S', 'Grand Line', 'Mágico que caça lutadores fortes por diversão.'],
+  [5, 'Silva Zoldyck', 'm', 'Vigia/Infiltrador', 'nen', 5, 'SS', 'Novo Mundo', 'Chefe da família de assassinos, numa montanha murada.'],
+  [5, 'Chrollo Lucilfer', 'm', 'Capitão/Estrategista', 'nen', 5, 'SS', 'Novo Mundo', 'Líder da Trupe Fantasma; rouba habilidades.'],
+  [5, 'Ging Freecss', 'm', 'Especialista/Arqueólogo', 'nen', 5, 'SS', 'Novo Mundo', 'Caçador lendário que some quando é procurado.'],
+  [5, 'Isaac Netero', 'm', 'Combatente/Lutador', 'nen', 5, 'SSS', 'Novo Mundo', 'Velho presidente das guildas, mais rápido que a oração.'],
+  // 2.7 Demon Slayer
+  [6, 'Hotaru Haganezuka', 'm', 'Civil:ferreiro', '', 0, '', 'South Blue', 'Ferreiro de lâminas solares; furioso com quem quebra espada.'],
+  [6, 'Nezuko Kamado', 'f', 'Entidade:demônio', 'energia_amaldicoada', 2, 'C', 'South Blue', 'Demônio que não come gente e protege o irmão.'],
+  [6, 'Sakonji Urokodaki', 'm', 'Combatente/Espadachim', 'respiracao', 4, 'B', 'South Blue', 'Mestre mascarado que treina órfãos numa montanha.', { bandException: 'aposentado' }],
+  [6, 'Tanjiro Kamado', 'm', 'Combatente/Espadachim', 'respiracao', 3, 'B', 'South Blue', 'Caçador gentil de olfato apurado; busca a cura da irmã.'],
+  [6, 'Zenitsu Agatsuma', 'm', 'Combatente/Espadachim', 'respiracao', 3, 'B', 'South Blue', 'Medroso acordado, relâmpago dormindo.'],
+  [6, 'Inosuke Hashibira', 'm', 'Combatente/Brutamontes', 'respiracao', 3, 'B', 'Grand Line', 'Criado por javalis; duas lâminas serrilhadas.'],
+  [6, 'Kanao Tsuyuri', 'f', 'Combatente/Espadachim', 'respiracao', 3, 'B', 'Grand Line', 'Decide tudo jogando moeda até aprender a escolher.'],
+  [6, 'Shinobu Kocho', 'f', 'Médico/Boticário', 'respiracao', 4, 'A', 'Grand Line', 'Fraca para cortar cabeças; mata com veneno.'],
+  [6, 'Giyu Tomioka', 'm', 'Combatente/Espadachim', 'respiracao', 4, 'S', 'Grand Line', 'Pilar calado que acha que não merece o posto.'],
+  [6, 'Kyojuro Rengoku', 'm', 'Combatente/Espadachim', 'respiracao', 4, 'S', 'Grand Line', 'Pilar caloroso que protege todos a qualquer custo.'],
+  [6, 'Tengen Uzui', 'm', 'Combatente/Espadachim', 'respiracao', 4, 'S', 'Grand Line', 'Ex-shinobi espalhafatoso de lâminas duplas.'],
+  [6, 'Muichiro Tokito', 'm', 'Combatente/Espadachim', 'respiracao', 4, 'S', 'Grand Line', 'Prodígio que esquece tudo e luta como névoa.'],
+  [6, 'Akaza', 'm', 'Entidade:demônio', 'energia_amaldicoada', 5, 'SS', 'Novo Mundo', 'Demônio lutador que despreza os fracos.'],
+  [6, 'Gyomei Himejima', 'm', 'Combatente/Brutamontes', 'respiracao', 5, 'SS', 'Novo Mundo', 'Monge cego e gigante, o mais forte dos pilares.'],
+  [6, 'Muzan Kibutsuji', 'm', 'Entidade:demônio', 'energia_amaldicoada', 5, 'SSS', 'Novo Mundo', 'Primeiro demônio; se esconde entre humanos e teme o sol.'],
+  // 2.8 Dragon Ball
+  [7, 'Mr. Satan', 'm', 'Civil:lutador de palco', '', 0, '', 'East Blue', 'Campeão de torneio famoso que nunca enfrentou ninguém forte.'],
+  [7, 'Bulma', 'f', 'Civil:inventora', '', 0, '', 'East Blue', 'Gênia de engenhocas de uma família rica.'],
+  [7, 'Yamcha', 'm', 'Combatente/Lutador', 'ki', 2, 'C', 'East Blue', 'Ex-bandido do deserto; luta bem, perde na hora errada.'],
+  [7, 'Videl', 'f', 'Combatente/Lutador', 'ki', 2, 'C', 'East Blue', 'Filha do campeão; justiceira de cidade.'],
+  [7, 'Mestre Kame (Roshi)', 'm', 'Combatente/Lutador', 'ki', 5, 'S', 'East Blue', 'Eremita velho numa ilhota; só luta se o mundo pedir.', { bandException: 'aposentado' }],
+  [7, 'Kuririn', 'm', 'Combatente/Lutador', 'ki', 4, 'A', 'Grand Line', 'Monge baixinho e leal, cheio de truques.'],
+  [7, 'Tenshinhan', 'm', 'Combatente/Lutador', 'ki', 4, 'A', 'Grand Line', 'Disciplina rígida e terceiro olho.'],
+  [7, 'Piccolo', 'm', 'Combatente/Lutador', 'ki', 5, 'SS', 'Ilhas do Céu', 'Do povo verde; regenera membros e treina guerreiros.', { body: 'povo verde de ilha isolada' }],
+  [7, 'Gohan', 'm', 'Combatente/Lutador', 'ki', 5, 'SS', 'Novo Mundo', 'Prefere estudar; poder enorme quando os seus correm perigo.'],
+  [7, 'Vegeta', 'm', 'Capitão/Duelista', 'ki', 5, 'SSS', 'Novo Mundo', 'Príncipe da linhagem extinta; orgulho maior que o mar.', { body: 'linhagem de cauda de ilha extinta' }],
+  [7, 'Goku', 'm', 'Combatente/Lutador', 'ki', 5, 'SSS', 'Novo Mundo', 'Lutador ingênuo que vive para achar alguém mais forte.', { body: 'linhagem de cauda de ilha extinta' }],
+  // 2.9 Berserk
+  [8, 'Godot', 'm', 'Civil:ferreiro', '', 0, '', 'North Blue', 'Ferreiro velho numa mina abandonada; forja aço que ninguém levanta.'],
+  [8, 'Rickert', 'm', 'Inventor/Armeiro', '', 0, 'D', 'North Blue', 'Aprendiz de ferreiro, engenhoso com mecanismos.'],
+  [8, 'Pippin', 'm', 'Combatente/Brutamontes', 'ferro_negro', 2, 'C', 'North Blue', 'Gigante calado, mineiro antes de mercenário.'],
+  [8, 'Judeau', 'm', 'Vigia/Batedor', 'ferro_negro', 2, 'C', 'North Blue', 'Mercenário esperto de facas de arremesso.'],
+  [8, 'Casca', 'f', 'Combatente/Espadachim', 'ferro_negro', 3, 'B', 'North Blue', 'Comandante de tropa mercenária; firme e leal.'],
+  [8, 'Serpico', 'm', 'Combatente/Espadachim', 'ferro_negro', 3, 'A', 'Grand Line', 'Esgrimista irônico com espada e capa de vento.'],
+  [8, 'Griffith', 'm', 'Capitão/Estrategista', 'ferro_negro', 4, 'S', 'Grand Line', 'Líder carismático de mercenários, com sonho de reino.'],
+  [8, 'Guts', 'm', 'Combatente/Brutamontes', 'ferro_negro', 4, 'S', 'Grand Line', 'Espadachim de espada enorme e braço de ferro; não cede.'],
+  [8, 'Nosferatu Zodd', 'm', 'Entidade:apóstolo', 'energia_amaldicoada', 5, 'SS', 'Inferno', 'Fera imortal que busca a luta perfeita.', { place: 'sobe pelo Portal' }],
+  [8, 'Cavaleiro da Caveira', 'm', 'Combatente/Espadachim', '', 0, 'SSS', 'Novo Mundo', 'Figura antiga que aparece quando apóstolos se movem.', { body: 'mistério' }],
+  // 2.10 Fullmetal Alchemist
+  [9, 'Winry Rockbell', 'f', 'Civil:mecânica de próteses', '', 0, '', 'South Blue', 'Faz membros mecânicos; bate com chave inglesa em quem os quebra.'],
+  [9, 'Maes Hughes', 'm', 'Especialista/Detetive', '', 0, 'C', 'Grand Line', 'Oficial investigador que fala da filha o tempo todo.', { tags: ['governo'] }],
+  [9, 'Riza Hawkeye', 'f', 'Combatente/Atirador', '', 0, 'A', 'Grand Line', 'Atiradora de elite; guarda o segredo do Mustang.', { tags: ['governo'] }],
+  [9, 'Alphonse Elric', 'm', 'Combatente/Lutador', 'alquimia', 4, 'A', 'South Blue', 'Alma presa numa armadura vazia: a exceção nascida do tabu.', { body: 'alma numa armadura', bandException: 'discreto' }],
+  [9, 'Edward Elric', 'm', 'Inventor/Alquimista', 'alquimia', 4, 'A', 'South Blue', 'Alquimista jovem de braço mecânico que busca reparar um erro.', { bandException: 'discreto' }],
+  [9, 'Alex Louis Armstrong', 'm', 'Combatente/Brutamontes', 'alquimia', 4, 'A', 'Grand Line', 'Alquimista de punhos e músculos; chora com facilidade.', { tags: ['governo'] }],
+  [9, 'Izumi Curtis', 'f', 'Cozinheiro/Combatente', 'alquimia', 4, 'S', 'South Blue', 'Dona de açougue e mestra severa dos irmãos Elric.', { bandException: 'aposentado' }],
+  [9, 'Scar', 'm', 'Combatente/Lutador', 'alquimia', 4, 'S', 'Grand Line', 'Sobrevivente de um massacre que caça alquimistas.'],
+  [9, 'Roy Mustang', 'm', 'Capitão/Estrategista', 'alquimia', 4, 'S', 'Grand Line', 'Coronel de fogo com ambição de mudar o governo.', { tags: ['governo'] }],
+  [9, 'Greed', 'm', 'Entidade:homúnculo', 'alquimia', 4, 'S', 'Grand Line', 'Homúnculo que quer tudo e cuida dos seus.'],
+  [9, 'King Bradley', 'm', 'Capitão/Duelista', '', 0, 'SS', 'Novo Mundo', 'Líder militar que prevê cada golpe.', { body: 'homúnculo', cursed: true, tags: ['governo'] }],
+  [9, 'Van Hohenheim', 'm', 'Inventor/Alquimista', 'alquimia', 5, 'SSS', 'Novo Mundo', 'Andarilho imortal; guarda séculos de culpa.'],
+  // 2.11 X-Men / Marvel
+  [10, 'Jubileu', 'f', 'Combatente/Lutador', 'fator_mutante', 1, 'D', 'East Blue', 'Garota de rua que solta faíscas coloridas.'],
+  [10, 'Kitty Pryde', 'f', 'Vigia/Infiltrador', 'fator_mutante', 3, 'B', 'Grand Line', 'Atravessa paredes e cascos de navio.'],
+  [10, 'Homem de Gelo (Bobby Drake)', 'm', 'Combatente/Duelista', 'fator_mutante', 3, 'B', 'Grand Line', 'Brincalhão que congela pontes sobre o mar.'],
+  [10, 'Ciclope (Scott Summers)', 'm', 'Capitão/Estrategista', 'fator_mutante', 4, 'A', 'Grand Line', 'Líder de campo; nunca tira o visor.'],
+  [10, 'Vampira (Rogue)', 'f', 'Combatente/Lutador', 'fator_mutante', 4, 'A', 'Grand Line', 'Absorve poder e memória pelo toque; vive de luvas.'],
+  [10, 'Noturno (Kurt Wagner)', 'm', 'Vigia/Infiltrador', 'fator_mutante', 4, 'A', 'Grand Line', 'Acrobata azul de fé profunda; some num estalo.'],
+  [10, 'Colossus', 'm', 'Combatente/Brutamontes', 'fator_mutante', 4, 'A', 'Grand Line', 'Gigante gentil de pele metálica.'],
+  [10, 'Gambit', 'm', 'Combatente/Atirador', 'fator_mutante', 4, 'A', 'Grand Line', 'Ladrão de cartas carregadas de energia.'],
+  [10, 'Mística', 'f', 'Vigia/Infiltrador', 'fator_mutante', 4, 'A', 'Grand Line', 'Muda de rosto; espiã de causas próprias.'],
+  [10, 'Dentes de Sabre', 'm', 'Combatente/Brutamontes', 'fator_mutante', 4, 'A', 'Grand Line', 'Caçador selvagem, rival de Logan.'],
+  [10, 'Tempestade (Ororo)', 'f', 'Navegador/Meteorologista', 'fator_mutante', 4, 'S', 'Grand Line', 'Comanda ventos e raios; respeitada por marinheiros.'],
+  [10, 'Logan (Wolverine)', 'm', 'Vigia/Caçador', 'fator_mutante', 4, 'S', 'Grand Line', 'Sobrevivente velho de garras e memória quebrada.'],
+  [10, 'Jean Grey', 'f', 'Médico/Curandeiro Arcano', 'fator_mutante', 5, 'SS', 'Novo Mundo', 'Telepata poderosa que guarda uma força que assusta.'],
+  [10, 'Charles Xavier', 'm', 'Capitão/Diplomata', 'fator_mutante', 5, 'SS', 'Novo Mundo', 'Fundou um refúgio para jovens despertos.'],
+  [10, 'Magneto', 'm', 'Capitão/Estrategista', 'fator_mutante', 5, 'SSS', 'Novo Mundo', 'Domina o metal; quer os despertos acima de todos.'],
+  // 2.12 DC / Vertigo
+  [11, 'Alfred Pennyworth', 'm', 'Civil:mordomo', '', 0, '', 'West Blue', 'Mordomo que sabe costurar ferida e guardar segredo.'],
+  [11, 'Oswald Cobblepot (Pinguim)', 'm', 'Civil:chefe do crime', '', 0, '', 'West Blue', 'Dono de clube e de metade dos contrabandos do porto.', { tags: ['crime'] }],
+  [11, 'Jim Gordon', 'm', 'Combatente/Duelista', '', 0, 'C', 'West Blue', 'O único guarda honesto do porto.'],
+  [11, 'Harley Quinn', 'f', 'Combatente/Brutamontes', 'arsenal_vigilante', 2, 'C', 'West Blue', 'Ex-médica que virou caos com marreta.', { tags: ['crime'] }],
+  [11, 'Coringa', 'm', 'Artilheiro/Sabotador', 'arsenal_vigilante', 3, 'B', 'West Blue', 'Sem poder nenhum; só caos, venenos e planos sem sentido.', { tags: ['crime'] }],
+  [11, 'Selina Kyle (Mulher-Gato)', 'f', 'Vigia/Infiltrador', 'arsenal_vigilante', 3, 'B', 'West Blue', 'Ladra de telhados com código próprio.'],
+  [11, 'Dick Grayson', 'm', 'Combatente/Lutador', 'arsenal_vigilante', 4, 'A', 'Grand Line', 'Ex-acrobata de circo que virou justiceiro.'],
+  [11, 'Arqueiro Verde (Oliver Queen)', 'm', 'Combatente/Arqueiro', 'arsenal_vigilante', 4, 'A', 'Grand Line', 'Nobre falido de ilha que caça o crime de arco.'],
+  [11, 'John Constantine', 'm', 'Especialista/Exorcista', 'arsenal_vigilante', 4, 'A', 'West Blue', 'Ocultista cínico que sempre deixa alguém pagar a conta.', { bandException: 'escondido' }],
+  [11, 'Exterminador (Slade Wilson)', 'm', 'Combatente/Duelista', 'arsenal_vigilante', 4, 'S', 'Grand Line', 'Mercenário com corpo alterado por soro de guerra.'],
+  [11, 'Bruce Wayne (Batman)', 'm', 'Especialista/Detetive', 'arsenal_vigilante', 5, 'SS', 'West Blue', 'Herdeiro rico que caça o crime à noite com plano para tudo.', { bandException: 'recluso' }]
+]);
+
+/**
+ * NPCs originais do mundo (doze-universos-e-tripulacao.md, seções 8.2 e 8.3) e as duas figuras
+ * originais que já corriam como rumor. Os ids continuam os mesmos dos dados do Códex.
+ * Linha: [id, nome, gênero, tradição (índice de CULTURES), Classe/Subclasse | 'Civil:profissão',
+ *         afinidade, estágio, rank, região, local (LOC-xxx ou ''), papel, extra]
+ */
+const WORLD_ORIGINAL_ROWS = Object.freeze([
+  ['NPC-001', 'Dário Mendonça', 'm', 0, 'Civil:comerciante de conservas', '', 0, '', 'East Blue', 'LOC-001', 'Comerciante de sal e conservas de Sal-Frio.'],
+  ['NPC-002', 'Verena Lacerda', 'f', 11, 'Civil:tesoureira', '', 0, '', 'West Blue', 'LOC-002', 'Alta tesoureira do Porto de Cobre.'],
+  ['NPC-003', 'Kaori Takeda', 'f', 1, 'Especialista/Selador', 'chakra', 4, 'A', 'North Blue', 'LOC-003', 'Anciã shinobi de Névoa-Tinta, guardiã de pergaminhos selados.', { bandException: 'aposentado' }],
+  ['NPC-004', 'Marisa Corrêa', 'f', 0, 'Combatente/Espadachim', 'haki', 2, 'C', 'East Blue', 'LOC-001', 'Tenente da Marinha em Sal-Frio; Haki de Observação começando.', { tags: ['marinha'] }],
+  ['NPC-005', 'Heitor Viana', 'm', 6, 'Carpinteiro Naval/Forjador', 'respiracao', 2, 'C', 'South Blue', 'LOC-004', 'Líder da Forja Livre; forja solar e fôlego de operário.'],
+  ['NPC-006', 'Kiko Ferraz', 'm', 5, 'Civil:leiloeiro clandestino', '', 0, '', 'Grand Line', 'LOC-010', 'Leiloeiro clandestino do Anel Zero; só vende.', { tags: ['crime'] }],
+  ['NPC-007', 'Beatriz Alencar', 'f', 3, 'Especialista/Arqueólogo', 'mana', 3, 'B', 'Grand Line', 'LOC-005', 'Reitora das Três Bibliotecas, da filosofia do Grimório Aberto.'],
+  ['NPC-008', 'Renji Sato', 'm', 4, 'Inventor/Armeiro', 'reiatsu', 3, 'B', 'North Blue', 'LOC-003', 'Ferreiro de lâminas frias que estuda ligas contra choque espiritual.'],
+  ['NPC-009', 'Haruki Nishi', 'm', 2, 'Especialista/Exorcista', 'energia_amaldicoada', 4, 'A', 'Grand Line', 'LOC-006', 'Abade de Cinza-Branca; rituais noturnos contêm maldições.'],
+  ['NPC-010', 'Tomás Nogueira', 'm', 0, 'Civil:cartógrafo', '', 0, '', 'Grand Line', 'LOC-005', 'Cartógrafo renegado de mapas verdadeiros.'],
+  ['NPC-011', 'Sílvia Rocha', 'f', 9, 'Civil:médica', '', 0, '', 'South Blue', 'LOC-004', 'Médica da Forja Salgada; usa remédios de alquimistas, mas não transmuta.'],
+  ['NPC-012', 'Íris Monteiro', 'f', 8, 'Vigia/Sentinela', 'ferro_negro', 4, 'A', 'Portal do Inferno', 'LOC-007', 'Guardiã da Fenda Rubra; aço consagrado e nervos de ferro.'],
+  ['NPC-013', 'Davi Cardoso', 'm', 10, 'Combatente/Brutamontes', 'fator_mutante', 3, 'B', 'Grand Line', 'LOC-008', 'Coordenador do Refúgio de Raiz-Dura; protege despertos de caçadores.'],
+  ['NPC-014', 'Clarice Ventura', 'f', 7, 'Navegador/Meteorologista', 'ki', 3, 'B', 'Ilhas do Céu', 'LOC-009', 'Mestra-navegadora de Nuvem-de-Âmbar; sente o ki e voa curto.'],
+  ['CHAR-001', 'Caio Valença', 'm', 0, 'Capitão/Estrategista', 'haki', 2, 'C', 'West Blue', '', 'Capitão rival em ascensão que cresce junto com o jogador.'],
+  ['CHAR-002', 'Helena Mourão', 'f', 9, 'Inventor/Alquimista', 'alquimia', 3, 'B', 'South Blue', '', 'Inventora itinerante, mentora natural da Mina e da manopla.'],
+  ['ANT-01', 'Comodoro Artur Vilela', 'm', 0, 'Capitão/Estrategista', 'haki', 4, 'A', 'Grand Line', '', 'Ameaça política da Marinha; a força dele é o cargo.', { antagonist: true, tags: ['marinha'] }],
+  ['ANT-02', 'Marechal de Doca Vítor Andrade', 'm', 7, 'Combatente/Lutador', 'ki', 4, 'A', 'Novo Mundo', 'LOC-010', 'Lei do respeito prático na Bastilha: ganha quem aguenta.', { antagonist: true }],
+  ['ANT-03', 'Renata "Agulha" Mendes', 'f', 5, 'Vigia/Caçador', 'nen', 4, 'A', 'Grand Line', '', 'Caçadora de recompensa que mira despertos.', { antagonist: true }],
+  ['ANT-04', 'Kuroda Takeshi', 'm', 4, 'Combatente/Espadachim', 'reiatsu', 4, 'S', 'Grand Line', '', 'Líder da Lâmina Muda, seita de espadachins escondida na névoa.', { antagonist: true }],
+  ['ANT-05', 'Irmão Caelo', 'm', 2, 'Especialista/Exorcista', 'energia_amaldicoada', 4, 'A', 'Grand Line', '', 'Exorcista renegado que quer romper barreiras e soltar maldições.', { antagonist: true }],
+  ['ANT-06', 'Sombra do Cais', 'x', 11, 'Vigia/Infiltrador', 'arsenal_vigilante', 3, 'B', 'West Blue', '', 'Vigilante ambíguo de beco.', { antagonist: true }],
+  ['ORIG-VESPERA', 'Capitã Vespera', 'f', 0, 'Capitão/Duelista', 'haki', 2, 'C', 'East Blue', '', 'Capitã dos Corsários da Névoa Maldita; rival em potencial nos Blues.', { aliases: ['Capitã Vespera (original)'] }],
+  ['ORIG-KAIRO', 'Kairo da Forja Negra', 'm', 9, 'Carpinteiro Naval/Forjador', 'alquimia', 3, 'B', 'South Blue', '', 'Artesão que forja aço escuro raro fora dos registros oficiais.', { aliases: ['Kairo da Forja Negra (original)'] }]
+]);
+
+/** Id estável de um nome: CAN-NOME-EM-MAIUSCULAS (sem acento nem pontuação). */
+function npcBankSlug(name) {
+  return String(name || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toUpperCase().replace(/[^A-Z0-9]+/g, '-').replace(/^-|-$/g, '');
+}
+
+/** Traduz a coluna Classe/Subclasse de uma linha do banco. */
+function parseNpcClassSpec(spec) {
+  const s = String(spec || '');
+  if (s.startsWith('Civil:')) return { kind: 'civil', classId: null, subclass: '', profession: s.slice(6), entity: null };
+  if (s.startsWith('Entidade:')) return { kind: 'entidade', classId: null, subclass: '', profession: '', entity: s.slice(9) };
+  const [label, subclass] = s.split('/');
+  const cls = CREW_CLASSES.find(c => c.label === label);
+  return { kind: 'combatente', classId: cls ? cls.id : null, classLabel: label, subclass: subclass || '', profession: '', entity: null };
+}
+
+/** Traduz a coluna de afinidade: sistema de poder e tipo de Akuma no Mi. */
+function parseNpcAffinitySpec(spec) {
+  const s = String(spec || '');
+  if (!s) return { affinityId: null, akumaType: null };
+  if (s.startsWith('akuma:')) {
+    const [type, extra] = s.slice(6).split('+');
+    return { affinityId: extra || null, akumaType: type };
+  }
+  return { affinityId: s, akumaType: null };
+}
+
+function buildNpcBankEntry(base) {
+  const cls = parseNpcClassSpec(base.classSpec);
+  const aff = parseNpcAffinitySpec(base.affinitySpec);
+  const extra = base.extra || {};
+  const tags = [cls.kind, base.regionBase].concat(cls.classId ? [cls.classId] : [], extra.tags || []);
+  const cursed = cls.kind === 'entidade' || extra.cursed === true;
+  return Object.freeze({
+    id: base.id,
+    name: base.name,
+    aliases: Object.freeze((extra.aliases || []).slice()),
+    gender: base.gender,
+    origin: base.origin,
+    universe: base.universe || null,
+    culture: base.culture,
+    kind: cls.kind,
+    combatant: cls.kind !== 'civil',
+    classId: cls.classId,
+    subclass: cls.subclass,
+    crewClass: cls.classId ? (cls.classLabel + (cls.subclass ? '/' + cls.subclass : '')) : '',
+    profession: cls.profession,
+    entity: cls.entity,
+    body: cursed ? 'maldito' : null,
+    bodyNote: extra.body || cls.entity || '',
+    affinityId: aff.affinityId,
+    akumaType: aff.akumaType,
+    stage: Number(base.stage) || 0,
+    rank: base.rank || null,
+    regionBase: base.regionBase,
+    locId: base.locId || null,
+    place: extra.place || '',
+    role: base.role,
+    bandException: extra.bandException || null,
+    sealed: extra.sealed === true,
+    antagonist: extra.antagonist === true,
+    nullifier: extra.nullifier || null,
+    strawHat: extra.strawHat ? Object.freeze(Object.assign({}, extra.strawHat)) : null,
+    tags: Object.freeze(Array.from(new Set(tags)))
+  });
+}
+
+/**
+ * Banco único de NPCs prontos: personagens das obras (origin 'Canônico') e originais do mundo
+ * (origin 'Original'). Substitui CANON_CORE_CHARACTERS e o antigo banco de 2.000 nomes repetidos.
+ */
+const NPC_BANK = Object.freeze([].concat(
+  CANON_FIGURE_ROWS.map(([u, name, gender, classSpec, affinitySpec, stage, rank, regionBase, role, extra]) => buildNpcBankEntry({
+    id: 'CAN-' + npcBankSlug(name), name, gender, origin: 'Canônico', universe: POWER_SYSTEMS_12[u].universe, culture: CULTURES[u],
+    classSpec, affinitySpec, stage, rank, regionBase, role, extra
+  })),
+  WORLD_ORIGINAL_ROWS.map(([id, name, gender, u, classSpec, affinitySpec, stage, rank, regionBase, locId, role, extra]) => buildNpcBankEntry({
+    id, name, gender, origin: 'Original', universe: null, culture: CULTURES[u],
+    classSpec, affinitySpec, stage, rank, regionBase, locId, role, extra
+  }))
+));
+
+const NPC_BANK_BY_ID = Object.freeze(NPC_BANK.reduce((m, e) => { m[e.id] = e; return m; }, {}));
+
+/** Entrada do banco pelo id. */
+function npcBankById(id) {
+  return NPC_BANK_BY_ID[String(id || '').toUpperCase()] || null;
+}
+
+/** Entrada do banco pelo nome (aceita os apelidos antigos, ex.: "Sasuke (rumor)"). */
+function npcBankByName(name) {
+  const clean = String(name || '').replace(/\s*\((rumor|original)\)\s*$/i, '').trim().toLowerCase();
+  if (!clean) return null;
+  return NPC_BANK.find(e => e.name.toLowerCase() === clean || e.aliases.some(a => a.toLowerCase() === String(name).trim().toLowerCase()))
+    || NPC_BANK.find(e => e.name.toLowerCase().split(' (')[0] === clean)
+    || NPC_BANK.find(e => e.origin === 'Canônico' && e.name.toLowerCase().startsWith(clean + ' '))
+    || null;
+}
+
+/**
+ * Quem do banco mora numa região (região-base igual), sem os selados. Quem tem local fixo
+ * (LOC-xxx) só aparece quando a cena é nesse local.
+ * @param {string} region chave de REGION_DIFFICULTY.regions
+ * @param {{locId?: string, includeStrawHats?: boolean}} [opts]
+ */
+function npcBankResidentsOf(region, opts) {
+  const o = opts || {};
+  return NPC_BANK.filter(e => e.regionBase === region && !e.sealed
+    && (o.includeStrawHats || !e.strawHat)
+    && (!e.locId || e.locId === o.locId));
+}
+
+/** Estágio de domínio pelo rank (seção 8.1). Sem afinidade = 0. */
+function npcStageForRank(rank, hasAffinity) {
+  if (!hasAffinity) return 0;
+  return NPC_TUNING.stageByRank[rank] || 1;
+}
+
+/**
+ * Notas dos 5 eixos de combate de um NPC pelo rank e pela afinidade. A média das notas cai na
+ * faixa do próprio rank (actorRankFromScores devolve o mesmo rank): a afinidade só muda o formato.
+ * @param {{kind: string, rank: (string|null), affinityId: (string|null), akumaType: (string|null)}} npc
+ * @param {Function} stepLetterFn passo de nota (módulo 11: stepLetter)
+ * @returns {{PD: string, HT: string, EI: string, RV: string, IP: string}}
+ */
+function npcAxisLetters(npc, stepLetterFn) {
+  const keys = ['PD', 'HT', 'EI', 'RV', 'IP'];
+  const base = (npc && npc.kind !== 'civil' && npc.rank) ? NPC_TUNING.axisLetterByRank[npc.rank] : NPC_TUNING.civilAxisLetter;
+  const out = {};
+  keys.forEach(k => { out[k] = base; });
+  if (!npc || npc.kind === 'civil' || !npc.rank) return out;
+  let mainAxis = NPC_TUNING.steelMainAxis;
+  let lowAxis = NPC_TUNING.steelLowAxis;
+  const sys = npc.affinityId ? POWER_SYSTEMS_12.find(s => s.id === npc.affinityId) : null;
+  const axes = sys ? sys.axes : (npc.akumaType ? AKUMA_POWER_SYSTEM.axesByType[npc.akumaType] : null);
+  if (axes) {
+    mainAxis = sys ? sys.mainAxis : AKUMA_POWER_SYSTEM.mainAxis;
+    lowAxis = keys.filter(k => k !== mainAxis).reduce((lo, k) => (axes[k] < axes[lo] ? k : lo), keys.find(k => k !== mainAxis));
+  }
+  out[mainAxis] = stepLetterFn(base, 1);
+  out[lowAxis] = stepLetterFn(base, -1);
+  return out;
+}
+
+/**
+ * Técnicas que um NPC mostra: as mais altas do estágio dele, ataque primeiro (POWER_SYSTEMS_12
+ * ou Akuma no Mi). Nomes de técnica do jogo, não falas das obras.
+ * @returns {Array<{id: string, name: string, stage: number, kind: string, systemId: string}>}
+ */
+function npcTechniques(npc) {
+  if (!npc || !npc.stage) return [];
+  const pool = [];
+  const sys = npc.affinityId ? POWER_SYSTEMS_12.find(s => s.id === npc.affinityId) : null;
+  if (sys) sys.techniques.forEach(t => pool.push(Object.assign({ systemId: sys.id }, t)));
+  if (npc.akumaType && AKUMA_POWER_SYSTEM.techniquesByType[npc.akumaType]) {
+    AKUMA_POWER_SYSTEM.techniquesByType[npc.akumaType].forEach(t => pool.push(Object.assign({ systemId: 'akuma_no_mi' }, t)));
+  }
+  return pool.filter(t => t.stage <= npc.stage)
+    .sort((a, b) => (b.stage - a.stage) || ((b.kind === 'ataque') - (a.kind === 'ataque')) || a.id.localeCompare(b.id))
+    .slice(0, NPC_TUNING.techniquesShown)
+    .map(t => ({ id: t.id, name: t.name, stage: t.stage, kind: t.kind, systemId: t.systemId }));
+}
+
+/** Hash FNV-1a de 32 bits (determinístico) para o gerador de NPCs. */
+function npcHash32(str) {
+  let h = 0x811c9dc5;
+  const s = String(str || '');
+  for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; }
+  return h >>> 0;
+}
+
+/** PRNG mulberry32 a partir de uma semente: mesmo lugar e semente, mesmo NPC. */
+function npcRng(seed) {
+  let a = (typeof seed === 'number' ? seed : npcHash32(seed)) >>> 0;
+  return function () {
+    a = (a + 0x6D2B79F5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), a | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+function npcPickWeighted(rnd, weights) {
+  const entries = Object.entries(weights).filter(([, w]) => w > 0);
+  const total = entries.reduce((s, [, w]) => s + w, 0);
+  let x = rnd() * total;
+  for (const [k, w] of entries) { x -= w; if (x < 0) return k; }
+  return entries[entries.length - 1][0];
+}
+
+function npcPick(rnd, arr) {
+  return arr[Math.floor(rnd() * arr.length) % arr.length];
+}
+
+/** Ator de voz do VOICE_POOL que combina com o gênero (determinístico pelo id). */
+function npcVoiceFor(id, gender) {
+  const pool = (typeof VOICE_POOL !== 'undefined' ? VOICE_POOL : []);
+  const want = gender === 'f' ? /Feminina/ : gender === 'm' ? /Masculina/ : /./;
+  const fits = pool.filter(v => want.test(v.timbre));
+  const list = fits.length ? fits : pool;
+  return list.length ? list[npcHash32(id) % list.length].actor : '';
+}
+
+/**
+ * Chance (%) de um jovem ou adulto sorteado ser civil, para que o total de civis (com crianças e
+ * idosos, que são sempre civis) fique em NPC_TUNING.civilianPct.
+ * @returns {number}
+ */
+function npcCivilChanceForAdults() {
+  const T = NPC_TUNING;
+  const totalW = T.ageGroups.reduce((s, g) => s + g.weight, 0);
+  const civilOnlyPct = T.ageGroups.filter(g => g.civilOnly).reduce((s, g) => s + g.weight, 0) * 100 / totalW;
+  if (civilOnlyPct >= 100) return 100;
+  return Math.max(0, Math.min(100, (T.civilianPct - civilOnlyPct) * 100 / (100 - civilOnlyPct)));
+}
+
+/**
+ * Gera o perfil de um NPC novo (função pura). Civil: só profissão e tradição de origem.
+ * Combatente: Classe/Subclasse, afinidade da tradição (ou nenhuma), rank da faixa do lugar e
+ * estágio pelo rank. Crianças e idosos são sempre civis.
+ * @param {Function} rnd gerador 0–1 (npcRng)
+ * @param {{place: (object|string), culture?: string, forceKind?: ('civil'|'combatente'), profession?: string, ageGroup?: string}} ctx
+ * @returns {object} perfil pronto para o UVP_NPC_ENGINE gravar
+ */
+function rollProceduralNpc(rnd, ctx) {
+  const c = ctx || {};
+  const T = NPC_TUNING;
+  const range = regionRankRange(c.place || 'East Blue');
+  const forcedProf = c.profession ? NPC_PROFESSIONS.find(p => p.id === c.profession) : null;
+  let group = c.ageGroup ? T.ageGroups.find(g => g.id === c.ageGroup) : null;
+  if (!group && forcedProf) {
+    const fits = T.ageGroups.filter(g => forcedProf.ages.includes(g.id));
+    group = fits.length ? fits[Math.floor(rnd() * fits.length) % fits.length] : null;
+  }
+  if (!group) {
+    // Combatente forçado nunca sai criança nem idoso (esses são sempre civis).
+    const groups = c.forceKind === 'combatente' ? T.ageGroups.filter(g => !g.civilOnly) : T.ageGroups;
+    const pickedId = npcPickWeighted(rnd, groups.reduce((m, g) => { m[g.id] = g.weight; return m; }, {}));
+    group = T.ageGroups.find(g => g.id === pickedId);
+  }
+  const age = group.ages[0] + Math.floor(rnd() * (group.ages[1] - group.ages[0] + 1));
+  const gender = rnd() < 0.5 ? 'f' : 'm';
+  const noTradition = rnd() * 100 < T.noTraditionPct;
+  const culture = noTradition ? '' : (c.culture ? normalizeCulture(c.culture) : CULTURES[0]);
+  const tradition = culture ? traditionOf(culture) : null;
+  let kind = c.forceKind || (rnd() * 100 < npcCivilChanceForAdults() ? 'civil' : 'combatente');
+  if (group.civilOnly || forcedProf) kind = 'civil';
+  const names = NPC_NAME_POOLS[(tradition && NPC_NAME_GROUP_BY_SYSTEM[tradition.systemId]) || 'porto'];
+  const name = npcPick(rnd, names[gender]) + ' ' + npcPick(rnd, names.last);
+  const out = {
+    origin: 'Procedural', kind, combatant: kind !== 'civil', gender, name, age, ageGroup: group.id,
+    culture: culture || 'Sem tradição', region: range.region,
+    classId: null, subclass: '', crewClass: '', profession: '', professionLabel: '',
+    affinityId: null, akumaType: null, stage: 0, rank: null, techniques: []
+  };
+  if (kind === 'civil') {
+    const profs = forcedProf ? [forcedProf] : NPC_PROFESSIONS.filter(p => p.ages.includes(group.id));
+    const prof = npcPick(rnd, profs);
+    out.profession = prof.id;
+    out.professionLabel = gender === 'f' ? prof.f : prof.m;
+    return out;
+  }
+  const classId = npcPickWeighted(rnd, T.combatantClassWeights);
+  const cls = CREW_CLASSES.find(k => k.id === classId);
+  out.classId = cls.id;
+  out.subclass = npcPick(rnd, cls.subclasses);
+  out.crewClass = cls.label + '/' + out.subclass;
+  out.rank = rollRank(rnd, range.max, range.min);
+  if (tradition && rnd() * 100 < T.affinityFromTraditionPct) out.affinityId = tradition.systemId;
+  if (rnd() * 100 < T.akumaPct) out.akumaType = npcPickWeighted(rnd, T.akumaTypeWeights);
+  out.stage = npcStageForRank(out.rank, Boolean(out.affinityId || out.akumaType));
+  out.techniques = npcTechniques(out);
+  return out;
+}
+
+/**
+ * Sorteia quem do banco aparece numa cena da região (ou null). Pesa pelo rank: lendas quase só
+ * aparecem como rumor; quem já morreu (deadIds) não volta.
+ * @param {Function} rnd
+ * @param {{region: string, locId?: string, deadIds?: string[], excludeIds?: string[]}} ctx
+ */
+function pickBankResident(rnd, ctx) {
+  const c = ctx || {};
+  const dead = new Set((c.deadIds || []).map(x => String(x).toUpperCase()));
+  const excl = new Set((c.excludeIds || []).map(x => String(x).toUpperCase()));
+  const pool = npcBankResidentsOf(c.region, { locId: c.locId }).filter(e => !dead.has(e.id) && !excl.has(e.id));
+  if (!pool.length) return null;
+  const w = NPC_TUNING.bankPullWeightByRank;
+  const weights = pool.map(e => (e.kind === 'civil' ? w.civil : (w[e.rank] || 1)));
+  const total = weights.reduce((s, x) => s + x, 0);
+  let x = rnd() * total;
+  for (let i = 0; i < pool.length; i++) { x -= weights[i]; if (x < 0) return pool[i]; }
+  return pool[pool.length - 1];
+}
+
+/**
+ * Tripulação civil de um barco que cruza o mar (função pura). O mestre do barco é o primeiro.
+ * @returns {{vessel: object, crewCount: number, skipper: object}}
+ */
+function rollCivilVessel(rnd, ctx) {
+  const vessel = npcPick(rnd, CIVIL_VESSELS);
+  const crewCount = vessel.crew[0] + Math.floor(rnd() * (vessel.crew[1] - vessel.crew[0] + 1));
+  const skipper = rollProceduralNpc(rnd, Object.assign({}, ctx, { forceKind: 'civil', profession: vessel.profession, ageGroup: 'adulto' }));
+  return { vessel, crewCount, skipper };
+}
+
+// ---------------------------------------------------------------------------
+// Aparições raras fora da região (personagens-das-obras.md, seção 3)
+// ---------------------------------------------------------------------------
+
+/** Regras: no máximo um evento por arco, nunca em dois arcos seguidos, de 1 a 3 cenas. */
+const RARE_APPEARANCE_RULES = Object.freeze({ maxPerArc: 1, minArcGap: 2, scenes: Object.freeze([1, 3]) });
+
+/** Eventos prontos. figures = ids do banco (ou objeto, quando é uma relíquia). */
+const RARE_APPEARANCE_EVENTS = Object.freeze([
+  ['RARE-01', 'A névoa que fala', ['CAN-ITACHI-UCHIHA'], 'East Blue', 'Um pergaminho de selo vendido por engano num mercado de vila.'],
+  ['RARE-02', 'O espadachim entediado', ['CAN-DRACULE-MIHAWK'], 'East Blue', 'Um boato de espadachim forte; desiste se ninguém for.'],
+  ['RARE-03', 'Visita ao neto', ['CAN-MONKEY-D-GARP'], 'East Blue', 'Ir para a vila natal; parte de uma base da Marinha no caminho.'],
+  ['RARE-04', 'A loja que não existia', ['CAN-KISUKE-URAHARA'], 'East Blue', 'Esconder um objeto perigoso longe dos poderosos.'],
+  ['RARE-05', 'A família pede um alvo', ['CAN-KILLUA-ZOLDYCK', 'CAN-SILVA-ZOLDYCK'], 'West Blue', 'Um contrato de assassinato num nobre local.'],
+  ['RARE-06', 'Relíquia do rei', ['CAN-RYOMEN-SUKUNA'], 'South Blue', 'Um dedo do rei das maldições; um feiticeiro da Grand Line vem atrás dele e as maldições crescem no porto.', { relic: 'Dedo de Sukuna' }],
+  ['RARE-07', 'O torneio da ilhota', ['CAN-GOKU'], 'East Blue', 'Um torneio pequeno onde ouviu falar de alguém forte.'],
+  ['RARE-08', 'O apóstolo à deriva', ['CAN-NOSFERATU-ZODD'], 'North Blue', 'Um guerreiro de nome; deixa um rastro de navios afundados.'],
+  ['RARE-09', 'Pedra vermelha', ['CAN-VAN-HOHENHEIM'], 'South Blue', 'Restos de alquimia proibida numa mina.'],
+  ['RARE-10', 'A ave que cura', ['CAN-MARCO'], 'Grand Line', 'Remédio raro para a sua ilha.'],
+  ['RARE-11', 'Caça ao desperto', ['CAN-DENTES-DE-SABRE'], 'East Blue', 'Uma criança cujo gene acabou de despertar.'],
+  ['RARE-12', 'O homem do sobretudo', ['CAN-JOHN-CONSTANTINE'], 'East Blue', 'Desfazer um pacto que um pescador fez com o mar.']
+].map(([id, title, figures, region, goal, extra]) => Object.freeze(Object.assign({ id, title, figures: Object.freeze(figures), region, goal }, extra || {}))));
+
+/**
+ * Pode acontecer uma aparição rara neste arco? (regra pura; o gatilho é do mundo vivo)
+ * @param {Array<{arc: number}>} log aparições já ocorridas
+ * @param {number} arc arco atual do jogador
+ * @returns {{ok: boolean, reason: string}}
+ */
+function rareAppearanceAllowed(log, arc) {
+  const a = Number(arc) || 1;
+  const list = Array.isArray(log) ? log : [];
+  const inArc = list.filter(e => Number(e.arc) === a).length;
+  if (inArc >= RARE_APPEARANCE_RULES.maxPerArc) return { ok: false, reason: 'Já houve uma aparição rara neste arco.' };
+  const last = list.reduce((m, e) => Math.max(m, Number(e.arc) || 0), 0);
+  if (last && a - last < RARE_APPEARANCE_RULES.minArcGap) return { ok: false, reason: 'Houve uma aparição rara no arco anterior.' };
+  return { ok: true, reason: '' };
+}
+
+// ---------------------------------------------------------------------------
+// Bando do Chapéu de Palha (personagens-das-obras.md, seções 2.1.1 e 4)
+// ---------------------------------------------------------------------------
+
+/** Os 24 marcos do bando, em ordem. A progressão pelo relógio do mundo é do mundo vivo (Pacote V). */
+const STRAW_HAT_MILESTONES = Object.freeze([
+  [1, 'O garoto de borracha zarpa', 'East Blue', 'Luffy sai da vila natal e liberta Zoro de uma base da Marinha corrupta.'],
+  [2, 'A cidade do palhaço', 'East Blue', 'Buggy é derrotado; Nami acompanha o bando por interesse.'],
+  [3, 'O mordomo pirata', 'East Blue', 'O plano de Kuro contra a vila falha; Usopp entra e o bando ganha o primeiro navio.'],
+  [4, 'O restaurante no mar', 'East Blue', 'Don Krieg cai; Mihawk vence Zoro sem matá-lo; Sanji entra.'],
+  [5, 'A ilha libertada', 'East Blue', 'Arlong cai e a ilha da Nami fica livre; ela entra de vez.'],
+  [6, 'A cidade da execução', 'Grand Line', 'Luffy escapa de Smoker e da execução; o bando entra na Grand Line.'],
+  [7, 'A baleia e a cidade dos caçadores', 'Grand Line', 'Passam pela montanha das correntes; a cidade de caçadores de recompensa cai.'],
+  [8, 'A ilha dos gigantes', 'Grand Line', 'Dois gigantes duelam há gerações; agentes de Crocodile atacam.'],
+  [9, 'O reino de inverno', 'Grand Line', 'Um tirano é deposto; Chopper entra.'],
+  [10, 'O reino do deserto', 'Grand Line', 'Crocodile é derrotado e a guerra civil termina; Robin entra.'],
+  [11, 'A cidade do mentiroso', 'Grand Line', 'Briga com um bando violento; pistas da ilha no céu.'],
+  [12, 'A ilha no céu', 'Ilhas do Céu', 'Enel cai; os povos do céu ficam em paz.'],
+  [13, 'A cidade dos estaleiros e a ilha judicial', 'Grand Line', 'O bando enfrenta o governo para resgatar Robin; Franky entra; o navio novo nasce.'],
+  [14, 'O navio fantasma', 'Grand Line', 'Um senhor da guerra que rouba sombras cai; Brook entra; Kuma aparece.'],
+  [15, 'O arquipélago dos mangues', 'Grand Line', 'Luffy agride um nobre do mundo; Kuma separa o bando.'],
+  [16, 'A ilha das guerreiras', 'Grand Line', 'Luffy passa pela ilha da imperatriz pirata, no Calm Belt, a caminho da prisão.'],
+  [17, 'A prisão submarina', 'Grand Line', 'Luffy invade a grande prisão para salvar o irmão; fuga em massa.'],
+  [18, 'A guerra no QG da Marinha', 'Grand Line', 'Guerra total entre Marinha e um imperador; o irmão do Luffy morre.'],
+  [19, 'O reencontro', 'Grand Line', 'Depois do treino, o bando se reúne mais forte e parte.'],
+  [20, 'A ilha dos homens-peixe', 'Ilha dos Homens-Peixe', 'Golpe de homens-peixe radicais é derrotado.'],
+  [21, 'A ilha meio fogo meio gelo', 'Novo Mundo', 'Aliança com Law contra um laboratório; Jinbe se aproxima do bando.'],
+  [22, 'O reino dos brinquedos', 'Novo Mundo', 'O rei das cordas que manipula o reino cai.'],
+  [23, 'O reino dos doces', 'Novo Mundo', 'Fuga do território de uma imperatriz; Jinbe entra de vez.'],
+  [24, 'O país dos samurais', 'Novo Mundo', 'Aliança grande derruba um imperador e liberta o país.']
+].map(([n, title, region, outcome]) => Object.freeze({ n, title, region, outcome })));
+
+/**
+ * Relação do bando com o jogador. Começa neutra; pode virar amizade, aliança ou rivalidade.
+ * Inimizade só com motivo forte (o bando não é vilão).
+ */
+const STRAW_HAT_RELATION_RULES = Object.freeze({
+  start: 'neutro',
+  allowed: Object.freeze(['neutro', 'amizade', 'aliado', 'rival', 'inimigo']),
+  strongMotives: Object.freeze(['atacou_o_bando', 'feriu_um_membro', 'traiu_alianca', 'entregou_ao_governo', 'matou_inocentes_na_frente_deles'])
+});
+
+/** Membros do bando no banco, na ordem de entrada. */
+function strawHatMembers() {
+  return NPC_BANK.filter(e => e.strawHat).slice().sort((a, b) => a.strawHat.joinsAt - b.strawHat.joinsAt || a.name.localeCompare(b.name));
+}
+
+/**
+ * Pode a relação com o bando ir para este valor? Inimigo pede um motivo forte.
+ * @returns {{ok: boolean, reason: string}}
+ */
+function strawHatRelationAllowed(next, motive) {
+  const R = STRAW_HAT_RELATION_RULES;
+  if (!R.allowed.includes(next)) return { ok: false, reason: 'Relação desconhecida: ' + next };
+  if (next === 'inimigo' && !R.strongMotives.includes(motive)) {
+    return { ok: false, reason: 'O bando do Chapéu de Palha não vira inimigo sem motivo forte.' };
+  }
+  return { ok: true, reason: '' };
+}
+
+/**
+ * Confere o banco de NPCs: ids e nomes únicos, classe, afinidade, estágio, rank e região válidos;
+ * rank acima da faixa da região só com exceção nomeada; 10 do bando, 24 marcos e eventos raros
+ * que apontam para figuras existentes.
+ * @returns {{ok: boolean, total: number, canon: number, originals: number, issues: string[]}}
+ */
+function npcBankIntegrity() {
+  const issues = [];
+  const ids = new Set();
+  const names = new Set();
+  const systems = new Set(POWER_SYSTEMS_12.map(s => s.id));
+  NPC_BANK.forEach(e => {
+    if (ids.has(e.id)) issues.push('id repetido: ' + e.id);
+    ids.add(e.id);
+    const nk = e.name.toLowerCase();
+    if (names.has(nk)) issues.push('nome repetido: ' + e.name);
+    names.add(nk);
+    if (!REGION_DIFFICULTY.regions[e.regionBase]) issues.push(e.id + ': região inválida ' + e.regionBase);
+    if (e.kind === 'civil') {
+      if (e.rank || e.affinityId || e.akumaType || e.classId || e.stage) issues.push(e.id + ': civil com classe, rank ou afinidade');
+      if (!e.profession) issues.push(e.id + ': civil sem profissão');
+      return;
+    }
+    if (rankIndex(e.rank) < 0) issues.push(e.id + ': rank inválido ' + e.rank);
+    if (e.kind === 'combatente' && !e.classId) issues.push(e.id + ': classe desconhecida');
+    if (e.classId) {
+      const cls = CREW_CLASSES.find(k => k.id === e.classId);
+      if (!cls) issues.push(e.id + ': classe inexistente ' + e.classId);
+      else if (!cls.subclasses.includes(e.subclass)) issues.push(e.id + ': subclasse ' + e.subclass + ' fora da lista de ' + cls.label);
+    }
+    if (e.affinityId && !systems.has(e.affinityId)) issues.push(e.id + ': afinidade inválida ' + e.affinityId);
+    if (e.akumaType && !AKUMA_POWER_SYSTEM.techniquesByType[e.akumaType]) issues.push(e.id + ': tipo de fruta inválido');
+    const powered = Boolean(e.affinityId || e.akumaType);
+    if (powered && (e.stage < 1 || e.stage > 5)) issues.push(e.id + ': estágio fora de 1–5');
+    if (!powered && e.stage !== 0) issues.push(e.id + ': estágio sem afinidade');
+    const r = REGION_DIFFICULTY.regions[e.regionBase];
+    if (r && rankIndex(e.rank) > rankIndex(r.max) && !NPC_TUNING.bandExceptions[e.bandException]) {
+      issues.push(e.id + ': rank ' + e.rank + ' acima da faixa de ' + e.regionBase + ' sem exceção');
+    }
+  });
+  const crew = strawHatMembers();
+  if (crew.length !== 10) issues.push('bando do Chapéu de Palha com ' + crew.length + ' membros (esperado 10)');
+  if (STRAW_HAT_MILESTONES.length !== 24) issues.push('marcos do bando: ' + STRAW_HAT_MILESTONES.length);
+  RARE_APPEARANCE_EVENTS.forEach(ev => ev.figures.forEach(f => { if (!ids.has(f)) issues.push(ev.id + ': figura inexistente ' + f); }));
+  NPC_TUNING.startingRumors.forEach(id => { if (!ids.has(id)) issues.push('rumor inicial inexistente: ' + id); });
+  return {
+    ok: issues.length === 0,
+    total: NPC_BANK.length,
+    canon: NPC_BANK.filter(e => e.origin === 'Canônico').length,
+    originals: NPC_BANK.filter(e => e.origin === 'Original').length,
+    issues
+  };
+}
+
+/**
+ * Escala numérica de relação com um NPC (-5..+5). O número é a verdade guardada; o rótulo
+ * em texto (inimigo, rival, neutro, amizade, aliado) é sempre derivado dele.
+ */
+const NPC_RELATION_SCALE = Object.freeze({
+  min: -5, max: 5,
+  bands: Object.freeze([
+    Object.freeze({ upTo: -4, label: 'inimigo' }),
+    Object.freeze({ upTo: -2, label: 'rival' }),
+    Object.freeze({ upTo: 1, label: 'neutro' }),
+    Object.freeze({ upTo: 3, label: 'amizade' }),
+    Object.freeze({ upTo: 5, label: 'aliado' })
+  ]),
+  /** Valor inicial ao migrar um save que só tinha o rótulo. */
+  scoreByLabel: Object.freeze({ inimigo: -4, rival: -2, neutro: 0, amizade: 2, aliado: 4, ativo: 0 })
+});
+
+/**
+ * Rótulo da relação para uma pontuação.
+ * @param {number} score pontuação (-5..+5; valores fora são presos à faixa)
+ * @returns {string} inimigo | rival | neutro | amizade | aliado
+ */
+function npcRelationLabel(score) {
+  const v = clampNpcRelation(score);
+  const band = NPC_RELATION_SCALE.bands.find(b => v <= b.upTo);
+  return band ? band.label : 'neutro';
+}
+
+/**
+ * Prende uma pontuação de relação à escala e arredonda para inteiro.
+ * @param {number} score pontuação
+ * @returns {number} inteiro entre NPC_RELATION_SCALE.min e .max
+ */
+function clampNpcRelation(score) {
+  const n = Math.round(Number(score) || 0);
+  return Math.max(NPC_RELATION_SCALE.min, Math.min(NPC_RELATION_SCALE.max, n));
+}
+
+/**
+ * Pontuação de partida para um rótulo antigo (saves sem relationScore).
+ * @param {string} label rótulo guardado
+ * @returns {number}
+ */
+function npcRelationScoreFor(label) {
+  const v = NPC_RELATION_SCALE.scoreByLabel[String(label || 'neutro')];
+  return typeof v === 'number' ? v : 0;
+}
+
+/**
+ * Registro de NPC conhecido (state.npcs) a partir de uma entrada do banco ou de um perfil gerado.
+ * Não grava nada: o UVP_NPC_ENGINE decide quando o registro entra no save.
+ * @param {object} src entrada do NPC_BANK ou resultado de rollProceduralNpc
+ * @param {{id?: string, status?: string, day?: number, island?: string, islandCode?: string, sea?: string, subPlaceId?: string, subPlaceName?: string, memoryNote?: string}} at
+ */
+function npcRecordFrom(src, at) {
+  const a = at || {};
+  const fromBank = Boolean(src && src.id && NPC_BANK_BY_ID[src.id]);
+  const id = fromBank ? src.id : String(a.id || '');
+  const day = Number(a.day) || 1;
+  const role = fromBank ? src.role
+    : (src.kind === 'civil' ? capitalizeFirst(src.professionLabel || 'morador') : src.crewClass);
+  const rec = {
+    id,
+    bankId: fromBank ? src.id : null,
+    name: src.name,
+    origin: fromBank ? src.origin : 'Procedural',
+    kind: src.kind,
+    combatant: src.kind !== 'civil',
+    gender: src.gender || 'x',
+    age: src.age || null,
+    ageGroup: src.ageGroup || null,
+    profession: src.kind === 'civil' ? (src.professionLabel || src.profession || '') : '',
+    culture: src.culture || '',
+    classId: src.classId || null,
+    subclass: src.subclass || '',
+    crewClass: src.crewClass || '',
+    affinityId: src.affinityId || null,
+    akumaType: src.akumaType || null,
+    stage: Number(src.stage) || 0,
+    rank: src.rank || null,
+    tier: src.rank || '—',
+    body: src.body || null,
+    role,
+    regionBase: src.regionBase || src.region || '',
+    island: a.island || '',
+    islandCode: a.islandCode || '',
+    sea: a.sea || src.regionBase || src.region || '',
+    subPlaceId: a.subPlaceId || '',
+    subPlaceName: a.subPlaceName || '',
+    status: a.status || 'conhecido',
+    relationScore: 0,
+    relation: npcRelationLabel(0),
+    alive: true,
+    firstSeenDay: a.status === 'rumor' ? null : day,
+    lastSeenDay: day,
+    timesMet: a.status === 'rumor' ? 0 : 1,
+    // Boato já nasce com a própria linha; quem é encontrado recebe "Primeiro encontro" do motor.
+    historyLog: a.status === 'rumor' ? [{ day, text: 'Primeiro boato ouvido nos portos.' }] : [],
+    memoryNote: a.memoryNote || (a.status === 'rumor' ? 'Só conhecido de boato.' : 'Encontrado no dia ' + day + (a.island ? ' em ' + a.island : '') + '.'),
+    summary: fromBank ? src.role : '',
+    voiceActor: npcVoiceFor(id || src.name, src.gender),
+    procedural: !fromBank
+  };
+  if (fromBank && src.strawHat) rec.strawHat = true;
+  if (fromBank && src.bandException) rec.bandException = src.bandException;
+  return rec;
+}
+
+function capitalizeFirst(s) {
+  const t = String(s || '');
+  return t ? t.charAt(0).toUpperCase() + t.slice(1) : t;
+}
+
+/**
+ * Migra saves antigos para o banco: figuras fig-* viram as entradas do banco (sem duplicar),
+ * NPCs procedurais guardados à parte (proceduralWorld.localNpcs) entram em state.npcs e, num
+ * jogo novo, os rumores iniciais do mundo são semeados. Idempotente.
+ * @param {object} st estado do jogo
+ * @returns {{linked: number, moved: number, seeded: number, merged: number}}
+ */
+function migrateNpcsToBank(st) {
+  const out = { linked: 0, moved: 0, seeded: 0, merged: 0 };
+  if (!st || typeof st !== 'object') return out;
+  if (!Array.isArray(st.npcs)) st.npcs = [];
+  const byId = new Map();
+  const statusRank = { rumor: 0, conhecido: 1, ativo: 1 };
+  const kept = [];
+  st.npcs.forEach(n => {
+    if (!n || typeof n !== 'object') return;
+    const bank = n.bankId ? npcBankById(n.bankId) : (npcBankById(n.id) || (/^fig-/i.test(String(n.id || '')) ? npcBankByName(n.name) : null));
+    if (bank) {
+      if (n.id !== bank.id || n.bankId !== bank.id) out.linked++;
+      const base = npcRecordFrom(bank, { status: n.status === 'rumor' ? 'rumor' : 'conhecido', day: n.lastSeenDay || 1 });
+      const merged = Object.assign(base, n, {
+        id: bank.id, bankId: bank.id, name: bank.name, origin: bank.origin, kind: bank.kind, combatant: bank.combatant,
+        classId: bank.classId, subclass: bank.subclass, crewClass: bank.crewClass, affinityId: bank.affinityId,
+        akumaType: bank.akumaType, stage: n.promoted ? n.stage : bank.stage, rank: n.promoted ? n.rank : bank.rank,
+        tier: (n.promoted ? n.rank : bank.rank) || '—', regionBase: bank.regionBase, culture: bank.culture, procedural: false
+      });
+      if (!merged.island || merged.island === 'Geral') merged.island = '';
+      const prev = byId.get(bank.id);
+      if (prev) {
+        out.merged++;
+        if ((statusRank[merged.status] || 0) > (statusRank[prev.status] || 0)) Object.assign(prev, merged);
+        return;
+      }
+      byId.set(bank.id, merged);
+      kept.push(merged);
+      return;
+    }
+    if (n.id && byId.has(n.id)) { out.merged++; return; }
+    if (n.id) byId.set(n.id, n);
+    kept.push(n);
+  });
+  const pw = st.proceduralWorld;
+  if (pw && Array.isArray(pw.localNpcs)) {
+    pw.localNpcs.forEach(p => {
+      if (!p || !p.id || byId.has(p.id)) return;
+      const rec = Object.assign({
+        origin: 'Procedural', kind: 'civil', combatant: false, profession: String(p.role || '').toLowerCase(),
+        classId: null, subclass: '', crewClass: '', affinityId: null, akumaType: null, stage: 0, rank: null, tier: '—',
+        status: 'conhecido', relationScore: 0, relation: 'neutro', firstSeenDay: p.generatedDay || 1, lastSeenDay: p.generatedDay || 1,
+        timesMet: 1, memoryNote: 'Morador encontrado em ' + (p.island || 'uma ilha') + '.', procedural: true, regionBase: p.sea || ''
+      }, p);
+      byId.set(rec.id, rec);
+      kept.push(rec);
+      out.moved++;
+    });
+    delete pw.localNpcs;
+  }
+  if (!st.npcBankSeeded) {
+    NPC_TUNING.startingRumors.forEach(id => {
+      if (byId.has(id)) return;
+      const rec = npcRecordFrom(npcBankById(id), { status: 'rumor', day: 1 });
+      byId.set(id, rec);
+      kept.push(rec);
+      out.seeded++;
+    });
+    st.npcBankSeeded = true;
+  }
+  kept.forEach(n => {
+    if (typeof n.relationScore !== 'number' || !isFinite(n.relationScore)) n.relationScore = npcRelationScoreFor(n.relation);
+    n.relationScore = clampNpcRelation(n.relationScore);
+    n.relation = npcRelationLabel(n.relationScore);
+  });
+  st.npcs = kept;
+  return out;
+}
+
+/** Subclasses da antiga classe Atirador e para onde foram (revisão da lore, seção 5). */
+const RETIRED_CREW_CLASS_MAP = Object.freeze({
+  atirador: Object.freeze({
+    'Franco-atirador': ['combatente', 'Atirador'], 'Arqueiro': ['combatente', 'Arqueiro'], 'Arcano': ['combatente', 'Arcano'],
+    'Artilheiro': ['artilheiro', 'Canhoneiro'], 'Sabotador': ['artilheiro', 'Sabotador'], '': ['combatente', 'Atirador']
+  })
+});
+
+/**
+ * Leva classes guardadas em saves antigos para as classes atuais: a classe Atirador virou
+ * subclasse de Combatente (Atirador, Arqueiro, Arcano) e Artilheiro (canhões e sabotagem).
+ * @param {object} st estado do jogo
+ * @returns {number} quantos registros mudaram
+ */
+function migrateRetiredCrewClasses(st) {
+  if (!st || typeof st !== 'object') return 0;
+  let n = 0;
+  const fix = (m) => {
+    if (!m || typeof m !== 'object') return;
+    // Saves guardam a classe em classId/subclass ou só no texto "Classe/Subclasse" (crewClass).
+    const parts = String(m.crewClass || '').split('/');
+    const fromText = !m.classId && /^atirador$/i.test(String(parts[0] || '').trim());
+    const map = RETIRED_CREW_CLASS_MAP[fromText ? 'atirador' : m.classId];
+    if (!map) return;
+    const sub = fromText ? String(parts[1] || '').trim() : String(m.subclass || '');
+    const to = map[sub] || map[''];
+    m.classId = to[0];
+    m.subclass = to[1];
+    const cls = CREW_CLASSES.find(k => k.id === to[0]);
+    if (m.crewClass !== undefined || fromText) m.crewClass = cls.label + '/' + to[1];
+    n++;
+  };
+  [st.crew, st.recruitCandidates, st.proceduralWorld && st.proceduralWorld.crewCandidates].forEach(list => { if (Array.isArray(list)) list.forEach(fix); });
+  return n;
+}

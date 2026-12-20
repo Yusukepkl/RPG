@@ -40,9 +40,6 @@ function enforceLockedAges() {
     if (Array.isArray(state.proceduralWorld.crewCandidates)) {
       state.proceduralWorld.crewCandidates.forEach((pc, i) => lockOne('procCrew:' + (pc.id || pc.name || i), pc, 'age'));
     }
-    if (Array.isArray(state.proceduralWorld.localNpcs)) {
-      state.proceduralWorld.localNpcs.forEach((pn, i) => lockOne('procNpc:' + (pn.id || pn.name || i), pn, 'age'));
-    }
   }
   if (Array.isArray(state.otherCrews)) {
     state.otherCrews.forEach((oc, i) => {
@@ -57,9 +54,6 @@ function enforceLockedAges() {
         sc.supernovas.forEach((sn, ni) => lockOne('supernova:' + (sc.id || si) + ':' + (sn.id || sn.name || ni), sn, 'age'));
       }
     });
-  }
-  if (typeof CANON_CORE_CHARACTERS !== 'undefined' && Array.isArray(CANON_CORE_CHARACTERS)) {
-    CANON_CORE_CHARACTERS.forEach((c, i) => lockOne('canon:' + (c.id || i), c, 'age'));
   }
   if (window.UVP_EXPANSAO_COLOSSAL && window.UVP_EXPANSAO_COLOSSAL.db) {
     const edb = window.UVP_EXPANSAO_COLOSSAL.db;
@@ -197,7 +191,7 @@ function collectFullContextSnapshot() {
     marineHeatLevel: state.marineHeat ? state.marineHeat.level : 1,
     weather: state.survivalState ? state.survivalState.weather : 'Céu Aberto',
     islandsUniqueCount: typeof ALL_ISLANDS !== 'undefined' ? ALL_ISLANDS.length : 0,
-    characters2000Count: typeof CHARACTERS_2000 !== 'undefined' ? CHARACTERS_2000.length : 0,
+    npcBankCount: typeof NPC_BANK !== 'undefined' ? NPC_BANK.length : 0,
     itemsCatalogCount: ensureItemsCatalog().length,
     fruitsCatalogCount: typeof FRUITS_CATALOG !== 'undefined' ? FRUITS_CATALOG.length : 0,
     supernovaCrewsCount: (state.supernovaCrews || []).length,
@@ -351,7 +345,7 @@ function run10SceneAuditBattery(reason = 'manual') {
   const audit = runAudit();
   const checks = [
     { name: `Ilhas únicas (${ISLANDS_TOTAL})`, ok: ALL_ISLANDS.length === ISLANDS_TOTAL && new Set(ALL_ISLANDS.map(i => i.name)).size === ISLANDS_TOTAL },
-    { name: 'Personagens (2.000 · fatos concretos)', ok: CHARACTERS_2000.length === 2000 && CHARACTERS_2000.every(c => c.verifiedFactsOnly) },
+    { name: `Banco de NPCs (${NPC_BANK.length} · obras e originais conferidos)`, ok: npcBankIntegrity().ok },
     { name: `Itens & Armas (${ITEMS_CATALOG.length} · rank, preço e eixo conferidos)`, ok: itemsCatalogIntegrity().ok },
     { name: 'Manopla de energia no catálogo (1/1)', ok: ITEMS_CATALOG.filter(i => i.kind === 'Manopla').length === 1 },
     { name: 'Akuma no Mi (350+ · 200 Míticas + 140+ Canônicas)', ok: FRUITS_CATALOG.length >= 350 && CANON_FRUITS_140.length >= 138 && MYTHIC_FRUITS_200.length === 200 && state.locks.noManualFruitAdd === true },

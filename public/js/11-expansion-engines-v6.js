@@ -349,6 +349,7 @@
         }
       },
       gear: emptyGearState(),
+      npcWorld: { strawHat: { relation: 'neutro', history: [] }, rareAppearances: [] },
       voyage: {
         currentLocId: 'LOC-001',
         active: null,
@@ -375,7 +376,7 @@
     }
     const v = state.enginesV6;
     const def = buildDefaultV6State();
-    ['worldSim', 'combat', 'mysteries', 'npcs', 'social', 'econ', 'craft', 'gear', 'voyage', 'director'].forEach(k => {
+    ['worldSim', 'combat', 'mysteries', 'npcs', 'npcWorld', 'social', 'econ', 'craft', 'gear', 'voyage', 'director'].forEach(k => {
       if (!v[k] || typeof v[k] !== 'object') v[k] = def[k];
     });
     if (!v.econ.islands || !Object.keys(v.econ.islands).length) v.econ.islands = def.econ.islands;
@@ -660,7 +661,8 @@
 
   function getActorAxes(actorId, extraBoost) {
     const id = String(actorId || 'PLAYER').toUpperCase();
-    let letters = ACTOR_AXES[id] || ACTOR_AXES.PLAYER;
+    // Atores fixos do Códex primeiro; depois quem o capitão conhece ou o banco (nota pelo rank).
+    let letters = ACTOR_AXES[id] || (id !== 'PLAYER' && npcActorLetters(id)) || ACTOR_AXES.PLAYER;
     if (id === 'PLAYER') {
       // Equipamento + reforço da técnica somam passos de letra; com ficha de poder, a base vem da
       // ficha (afinidade, fruta, estágio); sem ficha, da base fixa do capitão.
@@ -3447,6 +3449,330 @@
     locationRankRange,
     narrationList: gearNarrationList,
     describeForNarration: describeGearForNarration
+  });
+
+  // ---------------------------------------------------------------------------
+  // NPCs CONHECIDOS (UVP_NPC_ENGINE) — Pacote N
+  // ---------------------------------------------------------------------------
+  // state.npcs é o único registro de pessoas que o capitão conhece (encontro ou boato). Os
+  // perfis vêm do banco (NPC_BANK) ou do gerador (rollProceduralNpc), ambos no módulo 02. Todo
+  // NPC encontrado fica salvo e pode voltar; nada é descartado por teto. Escrita só via runTx.
+  // O estado próprio (relação com o bando do Chapéu de Palha e aparições raras) mora em
+  // enginesV6.npcWorld.
+
+  function npcDataReady() {
+    return typeof NPC_BANK !== 'undefined' && typeof npcRecordFrom === 'function';
+  }
+
+  function ensureNpcWorld() {
+    const v = ensureState();
+    if (!v) return null;
+    if (!v.npcWorld || typeof v.npcWorld !== 'object') v.npcWorld = {};
+    const w = v.npcWorld;
+    if (!w.strawHat || typeof w.strawHat !== 'object') {
+      w.strawHat = { relation: (typeof STRAW_HAT_RELATION_RULES !== 'undefined') ? STRAW_HAT_RELATION_RULES.start : 'neutro', history: [] };
+    }
+    if (!Array.isArray(w.strawHat.history)) w.strawHat.history = [];
+    if (!Array.isArray(w.rareAppearances)) w.rareAppearances = [];
+    if (typeof state !== 'undefined' && state && !Array.isArray(state.npcs)) state.npcs = [];
+    return w;
+  }
+
+  function knownNpcs() {
+    return (typeof state !== 'undefined' && state && Array.isArray(state.npcs)) ? state.npcs : [];
+  }
+
+  /** Registro de uma pessoa conhecida pelo id (ou nome exato). */
+  function findKnownNpc(idOrName) {
+    const key = String(idOrName || '').trim();
+    if (!key) return null;
+    const up = key.toUpperCase();
+    return knownNpcs().find(n => n && String(n.id || '').toUpperCase() === up)
+      || knownNpcs().find(n => n && String(n.name || '').toLowerCase() === key.toLowerCase()) || null;
+  }
+
+  function npcIsDead(id) {
+    const k = String(id || '').toUpperCase();
+    if (window.UVP_WORLD_SYNC && typeof window.UVP_WORLD_SYNC.isActorDead === 'function' && window.UVP_WORLD_SYNC.isActorDead(k)) return true;
+    const rec = findKnownNpc(k);
+    return Boolean(rec && rec.alive === false);
+  }
+
+  function npcHistory(rec, day, text) {
+    if (!Array.isArray(rec.historyLog)) rec.historyLog = [];
+    rec.historyLog.unshift({ day, text });
+    if (rec.historyLog.length > 12) rec.historyLog.length = 12;
+  }
+
+  /**
+   * Encontro com uma pessoa: entra em state.npcs (ou é atualizada, se já era conhecida).
+   * Boato vira conhecido; a memória guarda dia, lugar e quantas vezes se viram.
+   * @param {object|string} src entrada do NPC_BANK, id do banco ou perfil de rollProceduralNpc
+   * @param {{id?: string, island?: string, islandCode?: string, sea?: string, subPlaceId?: string, subPlaceName?: string, memoryNote?: string}} at
+   * @returns {{ok: boolean, npc?: object, isNew?: boolean, msg?: string}}
+   */
+  function meetNpc(src, at) {
+    if (!npcDataReady()) return { ok: false, msg: 'Banco de NPCs indisponível.' };
+    const entry = typeof src === 'string' ? npcBankById(src) : src;
+    if (!entry || !entry.name) return { ok: false, msg: 'Pessoa desconhecida.' };
+    const a = at || {};
+    const id = entry.id && npcBankById(entry.id) ? entry.id : String(a.id || '');
+    if (!id) return { ok: false, msg: 'NPC gerado sem id.' };
+    if (npcIsDead(id)) return { ok: false, msg: entry.name + ' está morto e não volta.' };
+    return runTx('Encontro com NPC', ['UVP_NPC_ENGINE', 'UVP_LOCATION_PRESENCE_ENGINE'], (tx) => {
+      ensureNpcWorld();
+      const day = Number(state.worldDay) || 1;
+      let rec = findKnownNpc(id);
+      const isNew = !rec;
+      if (isNew) {
+        rec = npcRecordFrom(entry, Object.assign({}, a, { id, day, status: 'conhecido' }));
+        state.npcs.push(rec);
+        npcHistory(rec, day, 'Primeiro encontro' + (a.island ? ' em ' + a.island : '') + '.');
+      } else {
+        const wasRumor = rec.status === 'rumor';
+        rec.status = 'conhecido';
+        rec.lastSeenDay = day;
+        if (!rec.firstSeenDay) rec.firstSeenDay = day;
+        rec.timesMet = (Number(rec.timesMet) || 0) + 1;
+        ['island', 'islandCode', 'sea', 'subPlaceId', 'subPlaceName'].forEach(k => { if (a[k]) rec[k] = a[k]; });
+        if (a.memoryNote) rec.memoryNote = a.memoryNote;
+        else if (wasRumor) rec.memoryNote = 'O boato era verdade: encontrado no dia ' + day + (a.island ? ' em ' + a.island : '') + '.';
+        npcHistory(rec, day, wasRumor ? 'Deixou de ser boato' + (a.island ? ' em ' + a.island : '') + '.' : 'Reencontro' + (a.island ? ' em ' + a.island : '') + '.');
+      }
+      if (tx) tx.queueEvent('NPC_MET', { npcId: rec.id, isNew, bankId: rec.bankId || null, islandCode: rec.islandCode || null }, { sourceEngine: 'UVP_NPC_ENGINE' });
+      return { ok: true, npc: rec, isNew };
+    });
+  }
+
+  /**
+   * Muda a relação com uma pessoa conhecida na escala -5..+5. O rótulo em texto é derivado.
+   * Exige motivo (vai para o histórico) e recusa mortos e boatos.
+   * @param {string} id id do NPC em state.npcs
+   * @param {number} delta passos na escala (inteiro, -3..+3 por acontecimento)
+   * @param {string} reason o que aconteceu
+   * @returns {{ok: boolean, npc?: object, score?: number, relation?: string, previous?: string, msg?: string}}
+   */
+  function adjustNpcRelation(id, delta, reason) {
+    if (!npcDataReady()) return { ok: false, msg: 'Banco de NPCs indisponível.' };
+    const rec = findKnownNpc(id);
+    if (!rec) return { ok: false, msg: 'Pessoa não conhecida.' };
+    if (npcIsDead(rec.id)) return { ok: false, msg: rec.name + ' está morto.' };
+    if (rec.status === 'rumor') return { ok: false, msg: 'Ainda é só um boato: encontre ' + rec.name + ' antes.' };
+    const why = String(reason || '').trim();
+    if (!why) return { ok: false, msg: 'A relação só muda com um motivo.' };
+    const step = Math.round(Number(delta) || 0);
+    if (!step) return { ok: false, msg: 'Nada mudou.' };
+    if (Math.abs(step) > 3) return { ok: false, msg: 'Um acontecimento só move a relação até 3 passos.' };
+    return runTx('Relação com NPC', ['UVP_NPC_ENGINE'], (tx) => {
+      const prevScore = typeof rec.relationScore === 'number' ? rec.relationScore : npcRelationScoreFor(rec.relation);
+      const previous = npcRelationLabel(prevScore);
+      rec.relationScore = clampNpcRelation(prevScore + step);
+      rec.relation = npcRelationLabel(rec.relationScore);
+      npcHistory(rec, Number(state.worldDay) || 1, why.slice(0, 120));
+      if (tx) tx.queueEvent('NPC_RELATION_CHANGED', { npcId: rec.id, from: previous, to: rec.relation, score: rec.relationScore }, { sourceEngine: 'UVP_NPC_ENGINE' });
+      return { ok: true, npc: rec, score: rec.relationScore, relation: rec.relation, previous };
+    });
+  }
+
+  /**
+   * Boato sobre alguém do banco: entra em state.npcs como rumor (sem ficha) se ainda não é conhecido.
+   * @returns {{ok: boolean, npc?: object, isNew?: boolean, msg?: string}}
+   */
+  function hearRumor(bankId, note) {
+    if (!npcDataReady()) return { ok: false, msg: 'Banco de NPCs indisponível.' };
+    const entry = npcBankById(bankId);
+    if (!entry) return { ok: false, msg: 'Figura desconhecida: ' + bankId };
+    const prev = findKnownNpc(entry.id);
+    if (prev) return { ok: true, npc: prev, isNew: false };
+    return runTx('Boato sobre NPC', ['UVP_NPC_ENGINE'], () => {
+      const rec = npcRecordFrom(entry, { status: 'rumor', day: Number(state.worldDay) || 1, memoryNote: note || '' });
+      state.npcs.push(rec);
+      return { ok: true, npc: rec, isNew: true };
+    });
+  }
+
+  /**
+   * Um civil vira combatente pela história (treino, despertar, tragédia). A mudança fica salva.
+   * Crianças continuam civis; o rank fica dentro da faixa da região onde a pessoa está.
+   * @param {string} id
+   * @param {{classId: string, subclass?: string, affinityId?: (string|null), rank?: string, reason: string}} opts
+   */
+  function promoteToCombatant(id, opts) {
+    const o = opts || {};
+    const rec = findKnownNpc(id);
+    if (!rec) return { ok: false, msg: 'Pessoa não encontrada no dossiê.' };
+    if (rec.kind !== 'civil') return { ok: false, msg: rec.name + ' já é combatente.' };
+    if (rec.ageGroup === 'crianca') return { ok: false, msg: 'Crianças continuam civis.' };
+    if (!String(o.reason || '').trim()) return { ok: false, msg: 'A mudança precisa de um motivo na história.' };
+    const cls = (typeof CREW_CLASSES !== 'undefined') ? CREW_CLASSES.find(c => c.id === o.classId && !c.captainOnly) : null;
+    if (!cls) return { ok: false, msg: 'Classe inválida para um combatente.' };
+    const subclass = o.subclass && cls.subclasses.includes(o.subclass) ? o.subclass : cls.subclasses[0];
+    if (o.affinityId && !(typeof POWER_SYSTEMS_12 !== 'undefined' && POWER_SYSTEMS_12.some(s => s.id === o.affinityId))) {
+      return { ok: false, msg: 'Afinidade desconhecida.' };
+    }
+    const place = rec.islandCode ? (getDb() && (getDb().locations || []).find(l => l.id === rec.islandCode)) || rec.sea : (rec.sea || 'East Blue');
+    const rank = clampRankToRegion(o.rank || 'E', place || 'East Blue');
+    const gate = rulesGateCheck('Promover NPC a combatente', { npcId: rec.id, classId: cls.id, rank });
+    if (gate && gate.ok === false) return gate;
+    return runTx('Civil vira combatente', ['UVP_NPC_ENGINE'], (tx) => {
+      const day = Number(state.worldDay) || 1;
+      rec.kind = 'combatente';
+      rec.combatant = true;
+      rec.profession = '';
+      rec.classId = cls.id;
+      rec.subclass = subclass;
+      rec.crewClass = cls.label + '/' + subclass;
+      rec.role = rec.crewClass;
+      rec.affinityId = o.affinityId || null;
+      rec.rank = rank;
+      rec.tier = rank;
+      rec.stage = npcStageForRank(rank, Boolean(rec.affinityId || rec.akumaType));
+      rec.promoted = true;
+      npcHistory(rec, day, 'Virou ' + rec.crewClass + ': ' + String(o.reason).trim());
+      if (tx) tx.queueEvent('NPC_BECAME_COMBATANT', { npcId: rec.id, classId: cls.id, rank }, { sourceEngine: 'UVP_NPC_ENGINE' });
+      return { ok: true, npc: rec };
+    });
+  }
+
+  /** Relação atual do bando do Chapéu de Palha com o jogador. */
+  function strawHatRelation() {
+    const w = ensureNpcWorld();
+    return w ? w.strawHat.relation : 'neutro';
+  }
+
+  /**
+   * Muda a relação com o bando do Chapéu de Palha. Inimizade só com motivo forte
+   * (STRAW_HAT_RELATION_RULES.strongMotives).
+   */
+  function setStrawHatRelation(next, motive) {
+    if (typeof strawHatRelationAllowed !== 'function') return { ok: false, msg: 'Regras do bando indisponíveis.' };
+    const check = strawHatRelationAllowed(next, motive);
+    if (!check.ok) return { ok: false, msg: check.reason };
+    return runTx('Relação com o bando do Chapéu de Palha', ['UVP_NPC_ENGINE'], (tx) => {
+      const w = ensureNpcWorld();
+      const prev = w.strawHat.relation;
+      w.strawHat.relation = next;
+      w.strawHat.history.unshift({ day: Number(state.worldDay) || 1, from: prev, to: next, motive: motive || '' });
+      if (w.strawHat.history.length > 30) w.strawHat.history.length = 30;
+      if (tx) tx.queueEvent('STRAW_HAT_RELATION_CHANGED', { from: prev, to: next, motive: motive || '' }, { sourceEngine: 'UVP_NPC_ENGINE' });
+      return { ok: true, relation: next, previous: prev };
+    });
+  }
+
+  /** Pode acontecer uma aparição rara neste arco? (regra de RARE_APPEARANCE_RULES) */
+  function canRareAppear(arc) {
+    const w = ensureNpcWorld();
+    if (!w || typeof rareAppearanceAllowed !== 'function') return { ok: false, reason: 'Estado indisponível.' };
+    return rareAppearanceAllowed(w.rareAppearances, arc);
+  }
+
+  /**
+   * Registra uma aparição rara (o gatilho é do mundo vivo). Recusa se a regra do arco não deixa.
+   * @param {string} eventId id de RARE_APPEARANCE_EVENTS
+   * @param {number} arc arco atual
+   */
+  function recordRareAppearance(eventId, arc) {
+    const ev = (typeof RARE_APPEARANCE_EVENTS !== 'undefined') ? RARE_APPEARANCE_EVENTS.find(e => e.id === eventId) : null;
+    if (!ev) return { ok: false, msg: 'Evento raro desconhecido: ' + eventId };
+    const check = canRareAppear(arc);
+    if (!check.ok) return { ok: false, msg: check.reason };
+    return runTx('Aparição rara', ['UVP_NPC_ENGINE'], (tx) => {
+      const w = ensureNpcWorld();
+      const entry = { eventId: ev.id, arc: Number(arc) || 1, day: Number(state.worldDay) || 1, region: ev.region, figures: ev.figures.slice() };
+      w.rareAppearances.push(entry);
+      if (tx) tx.queueEvent('RARE_APPEARANCE', entry, { sourceEngine: 'UVP_NPC_ENGINE' });
+      return { ok: true, appearance: entry };
+    });
+  }
+
+  /** Perfil de combate de uma pessoa (registro conhecido ou entrada do banco), ou null. */
+  function npcCombatProfile(actorId) {
+    if (!npcDataReady()) return null;
+    const rec = findKnownNpc(actorId);
+    if (rec && (rec.rank || rec.kind === 'civil')) return rec;
+    return npcBankById(actorId);
+  }
+
+  /** Notas dos 5 eixos de uma pessoa pelo rank e afinidade (módulo 02: npcAxisLetters). */
+  function npcActorLetters(actorId) {
+    const prof = npcCombatProfile(actorId);
+    return prof ? npcAxisLetters(prof, stepLetter) : null;
+  }
+
+  function affinityText(n) {
+    const parts = [];
+    if (n.akumaType) parts.push('Akuma no Mi (' + n.akumaType + ')');
+    const sys = n.affinityId && typeof POWER_SYSTEMS_12 !== 'undefined' ? POWER_SYSTEMS_12.find(s => s.id === n.affinityId) : null;
+    if (sys) parts.push(sys.label);
+    return parts.join(' + ');
+  }
+
+  /**
+   * Ficha do dossiê: quem foi encontrado mostra classe, afinidade, rank, região e técnicas vistas;
+   * boato mostra só o que se conta no porto.
+   * @returns {{title: string, lines: string[], tier: string, origin: string, techniques: string[]}}
+   */
+  function dossierCard(n) {
+    const known = n.status !== 'rumor';
+    const lines = [];
+    const bank = n.bankId && typeof npcBankById === 'function' ? npcBankById(n.bankId) : null;
+    if (!known) {
+      lines.push('Boato: ' + (bank ? bank.role : (n.summary || n.role || 'alguém de quem se fala nos portos')));
+      if (bank) lines.push('Dizem que anda pelo ' + bank.regionBase + '.');
+      return { title: n.name, lines, tier: '?', origin: n.origin || 'Original', techniques: [] };
+    }
+    const who = n.kind === 'civil' ? capitalizeFirst(n.profession || n.role || 'Morador') : (n.crewClass || n.role || 'Combatente');
+    lines.push(who + (n.culture && n.culture !== 'Sem tradição' ? ' · ' + n.culture : ''));
+    const aff = affinityText(n);
+    if (aff) lines.push('Afinidade: ' + aff + (n.stage ? ' (estágio ' + n.stage + ')' : ''));
+    if (bank) lines.push(bank.role);
+    lines.push('Visto por último no dia ' + (n.lastSeenDay || 1) + (n.island ? ' em ' + n.island : '') + ' · ' + (n.alive === false ? 'morto' : 'vivo') + ' · relação ' + (n.relation || 'neutro') + (typeof n.relationScore === 'number' ? ' (' + (n.relationScore > 0 ? '+' : '') + n.relationScore + ')' : ''));
+    if (n.memoryNote) lines.push(n.memoryNote);
+    const techniques = (typeof npcTechniques === 'function' ? npcTechniques(n) : []).map(t => t.name);
+    return { title: n.name, lines, tier: n.kind === 'civil' ? '—' : (n.rank || '—'), origin: n.origin || 'Original', techniques };
+  }
+
+  /**
+   * Descrição curta de uma pessoa para a prosa (sem números): profissão ou função de luta e tradição.
+   * @returns {string} ex.: "pescadora", "espadachim de Clãs de Selos"
+   */
+  function npcPresenceLabel(idOrName) {
+    const n = findKnownNpc(idOrName) || (typeof npcBankById === 'function' ? npcBankById(idOrName) : null);
+    if (!n || n.status === 'rumor') return '';
+    if (n.kind === 'civil') return String(n.profession || '').toLowerCase();
+    const job = String(n.subclass || n.crewClass || '').toLowerCase();
+    // A prosa fala da tradição da ilha, nunca do nome da obra de origem entre parênteses.
+    const culture = String(n.culture || '').replace(/\s*\([^)]*\)\s*$/, '').trim();
+    return job + (culture && culture !== 'Sem tradição' ? ' de ' + culture : '');
+  }
+
+  /** Pessoas na cena como "Nome (descrição)" para o pedido de narração (sem rank nem números). */
+  function narrationProfiles(ids) {
+    return (ids || []).map(id => {
+      const n = findKnownNpc(id);
+      if (!n || n.status === 'rumor' || n.alive === false) return null;
+      const label = npcPresenceLabel(id);
+      return n.name + (label ? ' (' + label + ')' : '');
+    }).filter(Boolean);
+  }
+
+  window.UVP_NPC_ENGINE = Object.freeze({
+    version: '1.0.0',
+    ensureState: ensureNpcWorld,
+    findKnown: findKnownNpc,
+    meet: meetNpc,
+    hearRumor,
+    adjustRelation: adjustNpcRelation,
+    promoteToCombatant,
+    strawHatRelation,
+    setStrawHatRelation,
+    canRareAppear,
+    recordRareAppearance,
+    combatProfile: npcCombatProfile,
+    actorLetters: npcActorLetters,
+    dossierCard,
+    presenceLabel: npcPresenceLabel,
+    narrationProfiles
   });
 
   // ---------------------------------------------------------------------------

@@ -54,7 +54,7 @@ t('CC-01: 12 classes; "Classe/Subclasse" e função livre viram classe; capitão
       text: ce.crewClassText({ classId: 'timoneiro', subclass: 'Amarrador' })
     };
   })()`);
-  assert.deepEqual(r.ids, ['capitao', 'combatente', 'atirador', 'navegador', 'inventor', 'carpinteiro', 'cozinheiro', 'medico', 'timoneiro', 'vigia', 'musico', 'especialista']);
+  assert.deepEqual(r.ids, ['capitao', 'combatente', 'artilheiro', 'navegador', 'inventor', 'carpinteiro', 'cozinheiro', 'medico', 'timoneiro', 'vigia', 'musico', 'especialista']);
   assert.deepEqual(r.captainOnly, ['capitao']);
   assert.deepEqual(r.sword, { classId: 'combatente', classLabel: 'Combatente', subclass: 'Espadachim' });
   assert.equal(r.navFree.classId, 'navegador');
@@ -307,7 +307,7 @@ t('CC-10: rivais recebem Classe/Subclasse e afinidade da lore sem apagar o que a
   assert.deepEqual(r.riven, ['Capitão/Duelista', 'reiatsu']);
   assert.equal(r.n, 1);
   assert.equal(r.kept, 'Navegador/Definido');
-  assert.deepEqual(r.corvo, ['Atirador/Franco-atirador', 'energia_amaldicoada']);
+  assert.deepEqual(r.corvo, ['Combatente/Atirador', 'energia_amaldicoada']);
 });
 
 t('CC-11: narração recebe a tripulação como texto e a ficha mostra Classe/Subclasse', () => {

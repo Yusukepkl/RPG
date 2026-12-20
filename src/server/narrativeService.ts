@@ -24,6 +24,8 @@ export interface NarrateRequestPayload {
   actionOutcome: string;
   directorBeat: string;
   liveNpcNames: string[];
+  /** Pessoas na cena como "Nome (ofício ou jeito de lutar, tradição)", até 4. Só prosa: sem rank nem números. */
+  npcProfiles: string[];
   publicHeadlines: string[];
   publicMysteries: string[];
   localReputation: number;
@@ -142,6 +144,7 @@ export function validateNarrateRequest(
       actionOutcome: sanitizeNarrativeText(obj.actionOutcome || '', 320),
       directorBeat: sanitizeNarrativeText(obj.directorBeat || 'exploracao', 32) || 'exploracao',
       liveNpcNames: sanitizeStringList(obj.liveNpcNames, 5, 60),
+      npcProfiles: sanitizeStringList(obj.npcProfiles, 4, 120),
       publicHeadlines: sanitizeStringList(obj.publicHeadlines, 3, 140),
       publicMysteries: sanitizeStringList(obj.publicMysteries, 3, 100),
       localReputation: clampInt(obj.localReputation, 0, -100, 100),
@@ -191,6 +194,7 @@ export function buildNarrationPrompt(ctx: NarrateRequestPayload): {
     acaoRecente: ctx.actionLabel,
     resultadoMecanico: ctx.actionOutcome,
     npcsVivosNoLocal: ctx.liveNpcNames,
+    pessoasNaCena: ctx.npcProfiles,
     manchetesPublicas: ctx.publicHeadlines,
     misteriosPublicos: ctx.publicMysteries,
     reputacaoLocal: ctx.localReputation,

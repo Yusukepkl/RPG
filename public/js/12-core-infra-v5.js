@@ -2700,7 +2700,6 @@
         seed: hashProc32((state.meta && state.meta.startingSea || 'East Blue') + '|' + (state.meta && state.meta.location || 'Ilha Inicial')),
         seq: 0,
         crewCandidates: [],
-        localNpcs: [],
         encounters: [],
         contracts: [],
         items: [],
@@ -2710,7 +2709,6 @@
     }
     const pw = state.proceduralWorld;
     if (!Array.isArray(pw.crewCandidates)) pw.crewCandidates = [];
-    if (!Array.isArray(pw.localNpcs)) pw.localNpcs = [];
     if (!Array.isArray(pw.encounters)) pw.encounters = [];
     if (!Array.isArray(pw.contracts)) pw.contracts = [];
     if (!Array.isArray(pw.items)) pw.items = [];
@@ -2739,7 +2737,7 @@
     { role: 'Músico / Cronista', crewClass: 'Músico/Cronista', combatant: false, voice: 'Lívia Prado', timbre: 'Melódico e expressivo' },
     { role: 'Alquimista de Convés', crewClass: 'Inventor/Alquimista', combatant: false, voice: 'Beatriz Lins', timbre: 'Curioso e analítico' },
     { role: 'Especialista de Combate', crewClass: 'Combatente/Lutador', combatant: true, voice: 'César Alencar', timbre: 'Seco e incisivo' },
-    { role: 'Artífice de Pólvora', crewClass: 'Atirador/Sabotador', combatant: true, voice: 'Marcos Brandão', timbre: 'Rouco e direto' }
+    { role: 'Mestre de Pólvora', crewClass: 'Artilheiro/Mestre de Pólvora', combatant: true, voice: 'Marcos Brandão', timbre: 'Rouco e direto' }
   ]);
   const PROC_LOCAL_ROLES = Object.freeze([
     'Estivador veterano', 'Ferreira de cais', 'Cartógrafo errante', 'Mercadora de especiarias',
@@ -2841,6 +2839,8 @@
       islandName,
       islandTier,
       islandCulture,
+      place: isl,
+      locId: String((v6.voyage && v6.voyage.currentLocId) || ''),
       subPlaceId: o.subPlaceId || (presSnap && presSnap.context && presSnap.context.subPlaceId) || '',
       subPlaceName: o.subPlaceName || (presSnap && presSnap.context && presSnap.context.subPlaceName) || '',
       mode: isAtSea ? 'sea' : 'docked',
@@ -3051,56 +3051,51 @@
     return r.ok ? (r.result || { ok: true }) : { ok: false, reason: r.error || 'Falha na geração procedural de candidato.' };
   }
 
+  /**
+   * Morador ou visitante de uma ilha pelo modelo híbrido (Pacote N): às vezes a cena puxa alguém
+   * do banco que mora na região (NPC_BANK); senão o gerador cria um novo (cerca de 70% civis).
+   * Todo NPC gerado é um encontro: entra em state.npcs pelo UVP_NPC_ENGINE e fica salvo.
+   * @param {{subPlaceId?: string, subPlaceName?: string, salt?: string, preferBank?: boolean, forceKind?: string, profession?: string, persist?: boolean, allowAtSea?: boolean}} [opts]
+   * @returns {{ok: boolean, npc?: object, fromBank?: boolean, reason?: string}}
+   */
   function generateLocalNpc(opts) {
     const o = opts || {};
     const ctx = getProceduralContextSnapshot(Object.assign({}, o, { kind: 'npc' }));
     if (ctx.isAtSea && !o.allowAtSea) {
       return { ok: false, reason: 'Em mar aberto não é possível gerar moradores de ilha — use generateEncounter().' };
     }
+    if (typeof rollProceduralNpc !== 'function' || !window.UVP_NPC_ENGINE) {
+      return { ok: false, reason: 'Banco e motor de NPCs indisponíveis.' };
+    }
     const pw = ensureProceduralState();
     const rng = makePrng(ctx.contextSeed);
+    const region = (typeof regionOfPlace === 'function') ? regionOfPlace(ctx.place || ctx.sea) : ctx.sea;
 
     const executeGen = (tx) => {
       pw.seq += 1;
-      const id = 'PROC-NPC-' + ctx.islandCode + '-' + pw.seq;
-      const name = pickPrng(rng, PROC_FIRST_NAMES) + ' ' + pickPrng(rng, PROC_EPITHETS);
-      const role = pickPrng(rng, PROC_LOCAL_ROLES);
-      const age = 19 + Math.floor(rng() * 38);
-      const bg = window.UVP_BACKGROUND_ENGINE
-        ? window.UVP_BACKGROUND_ENGINE.enrichEntity('npc', {
-          id,
-          name,
-          role,
-          sea: ctx.sea,
-          culture: ctx.islandCulture,
-          summary: `${name} vive e trabalha em ${ctx.islandName} (${ctx.sea}) sob a cultura ${ctx.islandCulture}.`
-        }, { forGm: false })
-        : null;
-      const npc = {
-        id,
-        name,
-        role,
-        age,
-        lockedAge: age,
-        alive: true,
-        status: 'ativo',
-        islandCode: ctx.islandCode,
+      const deadIds = Object.keys((state.txInfra && state.txInfra.deadActors) || {});
+      const here = (window.UVP_LOCATION_PRESENCE_ENGINE && typeof window.UVP_LOCATION_PRESENCE_ENGINE.getPresenceSnapshot === 'function')
+        ? (window.UVP_LOCATION_PRESENCE_ENGINE.getPresenceSnapshot({}).presentOnIsland || []).map(a => a.id) : [];
+      const tryBank = o.preferBank === true || (!o.forceKind && !o.profession && rng() * 100 < NPC_TUNING.bankPullPct);
+      const bankPick = tryBank ? pickBankResident(rng, { region, locId: ctx.locId, deadIds, excludeIds: here }) : null;
+      const at = {
         island: ctx.islandName,
+        islandCode: ctx.islandCode,
         sea: ctx.sea,
-        culture: ctx.islandCulture,
         subPlaceId: ctx.subPlaceId || '',
-        subPlaceName: ctx.subPlaceName || 'Cais Principal',
-        popInspiration: bg ? bg.popInspiration : '',
-        bgOrigin: bg ? bg.origin : '',
-        bgHook: bg ? bg.hook : '',
-        loreSummary: bg ? bg.loreSummary : '',
-        procedural: true,
-        generatedDay: ctx.worldDay
+        subPlaceName: ctx.subPlaceName || 'Cais Principal'
       };
-
-      pw.localNpcs.unshift(npc);
-      if (pw.localNpcs.length > 80) pw.localNpcs.length = 80;
-      if (typeof enforceLockedAges === 'function') enforceLockedAges();
+      // persist:false é só prévia: monta o registro sem gravar encontro nem presença.
+      const register = (src, where) => (o.persist === false
+        ? { ok: true, npc: npcRecordFrom(src, Object.assign({}, where, { day: ctx.worldDay })) }
+        : window.UVP_NPC_ENGINE.meet(src, where));
+      const met = bankPick
+        ? register(bankPick, at)
+        : register(rollProceduralNpc(rng, { place: ctx.place || ctx.sea, culture: ctx.islandCulture, forceKind: o.forceKind, profession: o.profession }),
+          Object.assign({ id: 'PROC-NPC-' + ctx.islandCode + '-' + pw.seq }, at));
+      if (!met || !met.ok) return { ok: false, reason: (met && met.msg) || 'Falha ao registrar o NPC.' };
+      const npc = met.npc;
+      if (o.persist === false) return { ok: true, npc, fromBank: Boolean(bankPick), preview: true };
 
       if (window.UVP_LOCATION_PRESENCE_ENGINE && typeof window.UVP_LOCATION_PRESENCE_ENGINE.registerLocalPresence === 'function') {
         window.UVP_LOCATION_PRESENCE_ENGINE.registerLocalPresence(ctx.islandCode, {
@@ -3109,7 +3104,7 @@
           role: npc.role,
           subPlaceId: npc.subPlaceId,
           subPlaceName: npc.subPlaceName,
-          source: 'procedural'
+          source: bankPick ? 'banco' : 'procedural'
         });
       }
       pw.history.unshift({ atDay: ctx.worldDay, kind: 'npc', id: npc.id, label: npc.name + ' (' + npc.role + ')', islandCode: ctx.islandCode });
@@ -3118,14 +3113,14 @@
       if (window.UVP_CAUSALITY_ENGINE) {
         window.UVP_CAUSALITY_ENGINE.recordCause({
           type: 'PROCEDURAL_NPC_CREATED',
-          label: 'NPC local gerado em ' + ctx.islandName + ': ' + npc.name,
+          label: (bankPick ? 'Figura do banco encontrada em ' : 'NPC local gerado em ') + ctx.islandName + ': ' + npc.name,
           worldDay: ctx.worldDay,
           entities: [npc.id, ctx.islandCode],
-          engines: ['UVP_PROCEDURAL_ENGINE', 'UVP_LOCATION_PRESENCE_ENGINE', 'UVP_BACKGROUND_ENGINE']
+          engines: ['UVP_PROCEDURAL_ENGINE', 'UVP_NPC_ENGINE', 'UVP_LOCATION_PRESENCE_ENGINE']
         });
       }
-      if (tx) tx.queueEvent('PROCEDURAL_ENTITY_CREATED', { kind: 'npc', id: npc.id, name: npc.name, islandCode: ctx.islandCode }, { sourceEngine: 'UVP_PROCEDURAL_ENGINE' });
-      return { ok: true, npc };
+      if (tx) tx.queueEvent('PROCEDURAL_ENTITY_CREATED', { kind: 'npc', id: npc.id, name: npc.name, islandCode: ctx.islandCode, fromBank: Boolean(bankPick) }, { sourceEngine: 'UVP_PROCEDURAL_ENGINE' });
+      return { ok: true, npc, fromBank: Boolean(bankPick) };
     };
 
     const r = runProcTx('Geração Procedural de NPC Local', 'proc-npc-' + ctx.contextSeed + '-' + (o.salt || pw.seq), executeGen, o.persist);
@@ -3140,6 +3135,10 @@
 
     const executeGen = (tx) => {
       pw.seq += 1;
+      // No mar, parte dos encontros é gente comum: barcos de pesca, carga, correio (Pacote N).
+      const civil = ctx.isAtSea && typeof rollCivilVessel === 'function' && window.UVP_NPC_ENGINE
+        && (o.civil === true || (o.civil !== false && rng() * 100 < NPC_TUNING.civilVesselAtSeaPct));
+      if (civil) return generateCivilVesselEncounter(ctx, rng, pw, tx, o);
       const tpl = ctx.isAtSea ? pickPrng(rng, PROC_SEA_ENCOUNTERS) : pickPrng(rng, PROC_DOCK_ENCOUNTERS);
       const id = 'PROC-ENC-' + (ctx.isAtSea ? 'SEA' : ctx.islandCode) + '-' + pw.seq;
       const bg = window.UVP_BACKGROUND_ENGINE
@@ -3190,6 +3189,48 @@
 
     const r = runProcTx('Geração Procedural de Encontro', 'proc-enc-' + ctx.contextSeed + '-' + (o.salt || pw.seq), executeGen, o.persist);
     return r.ok ? (r.result || { ok: true }) : { ok: false, reason: r.error || 'Falha na geração procedural de encontro.' };
+  }
+
+  /**
+   * Encontro com um barco civil no mar: o mestre do barco vira pessoa conhecida (state.npcs) e o
+   * barco entra na lista de encontros. Barco civil não luta; foge, pede ajuda ou negocia.
+   */
+  function generateCivilVesselEncounter(ctx, rng, pw, tx, o) {
+    const region = (typeof regionOfPlace === 'function') ? regionOfPlace(ctx.sea) : ctx.sea;
+    const roll = rollCivilVessel(rng, { place: region, culture: ctx.islandCulture });
+    const id = 'PROC-ENC-SEA-' + pw.seq;
+    const skipperAt = { id: 'PROC-NPC-SEA-' + pw.seq, island: '', islandCode: '', sea: ctx.sea, subPlaceName: roll.vessel.label };
+    const met = (o && o.persist === false)
+      ? { ok: true, npc: npcRecordFrom(roll.skipper, Object.assign({ day: ctx.worldDay }, skipperAt)) }
+      : window.UVP_NPC_ENGINE.meet(roll.skipper, skipperAt);
+    if (!met || !met.ok) return { ok: false, reason: (met && met.msg) || 'Falha ao registrar o mestre do barco.' };
+    const title = capitalizeFirst(roll.vessel.label) + ' de ' + met.npc.name;
+    const encounter = {
+      id,
+      title,
+      role: roll.vessel.note,
+      kind: 'civil',
+      threat: 'Nenhum',
+      vesselId: roll.vessel.id,
+      crewCount: roll.crewCount,
+      skipperId: met.npc.id,
+      mode: ctx.mode,
+      sea: ctx.sea,
+      islandCode: null,
+      islandName: 'Mar aberto — ' + ctx.sea,
+      subPlaceName: 'Rota marítima',
+      status: 'ativo',
+      generatedDay: ctx.worldDay
+    };
+    pw.encounters.unshift(encounter);
+    if (pw.encounters.length > 60) pw.encounters.length = 60;
+    if (window.UVP_LOCATION_PRESENCE_ENGINE && typeof window.UVP_LOCATION_PRESENCE_ENGINE.registerSeaEncounter === 'function') {
+      window.UVP_LOCATION_PRESENCE_ENGINE.registerSeaEncounter({ id, name: title, role: roll.vessel.label, threat: 'Nenhum' });
+    }
+    pw.history.unshift({ atDay: ctx.worldDay, kind: 'encounter', id, label: title, islandCode: null });
+    if (pw.history.length > 80) pw.history.length = 80;
+    if (tx) tx.queueEvent('PROCEDURAL_ENTITY_CREATED', { kind: 'encounter', id, title, mode: ctx.mode, civil: true }, { sourceEngine: 'UVP_PROCEDURAL_ENGINE' });
+    return { ok: true, encounter, skipper: met.npc };
   }
 
   function generateContract(opts) {
@@ -3381,7 +3422,7 @@
       nextRequiredTop3: ctx.nextRequiredTop3 ? ctx.nextRequiredTop3.name : null,
       counts: {
         crewCandidates: pw ? pw.crewCandidates.length : 0,
-        localNpcs: pw ? pw.localNpcs.length : 0,
+        localNpcs: (Array.isArray(state.npcs) ? state.npcs : []).filter(n => n && n.procedural).length,
         encounters: pw ? pw.encounters.length : 0,
         contracts: pw ? pw.contracts.length : 0,
         items: pw ? pw.items.length : 0,
@@ -3401,7 +3442,7 @@
     const exclRe = /\b1522\b|\bCM\b|timeskip|multiverso|authorTruth|trueVersion|secretLayer/i;
     const allBuckets = pw ? [
       ...pw.crewCandidates,
-      ...pw.localNpcs,
+      ...(Array.isArray(state.npcs) ? state.npcs : []).filter(n => n && n.procedural && n.alive !== false),
       ...pw.encounters,
       ...pw.contracts,
       ...pw.items,
@@ -3440,7 +3481,6 @@
       if (!deadId) return;
       const pw = ensureProceduralState();
       if (pw) {
-        pw.localNpcs = pw.localNpcs.filter(n => String(n.id || '').toUpperCase() !== deadId);
         pw.crewCandidates = pw.crewCandidates.filter(c => String(c.id || '').toUpperCase() !== deadId);
       }
       if (typeof state !== 'undefined' && state && Array.isArray(state.recruitCandidates)) {
@@ -3454,7 +3494,6 @@
       if (!locKey) return;
       const pw = ensureProceduralState();
       if (pw) {
-        pw.localNpcs = pw.localNpcs.filter(n => String(n.islandCode || '').toUpperCase() !== locKey);
         pw.encounters = pw.encounters.filter(e => String(e.islandCode || '').toUpperCase() !== locKey);
       }
     });
@@ -3963,12 +4002,7 @@
     }
     const pw = state.proceduralWorld;
     if (pw && typeof pw === 'object') {
-      (pw.localNpcs || []).forEach(n => addDoc({
-        id: 'proc:' + n.id, domain: 'procedural', kind: 'NPC Procedural', layer: 'curta',
-        locationId: n.islandCode || '', sea: n.sea || '', worldDay: n.generatedDay || curDay, importance: 4,
-        title: n.name + ' (' + n.role + ')',
-        text: [n.island, n.subPlaceName, n.culture, n.popInspiration, n.loreSummary, n.bgHook].filter(Boolean).join(' ')
-      }));
+      // NPCs gerados moram em state.npcs e já entram na memória pelo bloco de NPCs.
       (pw.encounters || []).forEach(e => addDoc({
         id: 'proc:' + e.id, domain: 'procedural', kind: 'Encontro Procedural', layer: 'curta',
         locationId: e.islandCode || '', sea: e.sea || '', worldDay: e.generatedDay || curDay, importance: 4,

@@ -1778,7 +1778,7 @@ function renderBanco() {
         <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Shichibukai</span><strong class="text-sky-200">${shichibukaiCount}</strong></div>
         <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Yonkou / Alm.</span><strong class="text-sky-200">${yonkouCount} / ${admiralsCount}</strong></div>
         <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Akuma no Mi</span><strong class="text-violet-200">${(state.fruits || []).length}</strong></div>
-        <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Personagens</span><strong class="text-emerald-200">${typeof CHARACTERS_2000 !== 'undefined' ? CHARACTERS_2000.length.toLocaleString('pt-BR') : 2000}</strong></div>
+        <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Pessoas conhecidas</span><strong class="text-emerald-200">${(state.npcs || []).filter(n => n && n.status !== 'rumor').length}</strong></div>
         <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Itens Códex</span><strong class="text-amber-200">${typeof ITEMS_CATALOG !== 'undefined' ? ITEMS_CATALOG.length.toLocaleString('pt-BR') : 0}</strong></div>
         <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Bestiário</span><strong class="text-rose-200">${(state.bestiary || []).length}</strong></div>
         <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Glossário</span><strong class="text-slate-100">${(state.glossary || []).length}</strong></div>
@@ -2716,64 +2716,63 @@ function renderDossie() {
   const q = dossieFilter.q.trim().toLowerCase();
   const filterKind = dossieFilter.kind;
 
-  // Dynamic entries from active campaign (READ-ONLY: only facts/revealed info)
+  // Pessoas que o capitão conhece (state.npcs): quem já foi encontrado mostra a ficha; boato só o que se conta no porto.
   const enrichBg = (type, obj) => (window.UVP_BACKGROUND_ENGINE && typeof window.UVP_BACKGROUND_ENGINE.enrichEntity === 'function')
     ? window.UVP_BACKGROUND_ENGINE.enrichEntity(type, obj, { forGm: false })
     : null;
-  const dynamicEntries = [
-    ...(state.npcs || []).map(x => {
-      const bg = enrichBg('npc', x);
-      return { kind: 'Campanha (NPC)', title: x.name, subtitle: `${x.role || 'Figura'} · ${x.sea || 'Mar'} · ${x.alive === false ? 'Morto' : 'Vivo'}`, tier: x.tier || 'C', culture: x.culture || 'Misto', island: x.sea || '—', powers: x.powers || 'Conforme história', abilities: x.traits || '—', background: (bg && bg.loreSummary) || x.background || 'Background registrado.', bgMeta: bg, isLiving: true, concrete: true, historyLog: x.historyLog || [] };
-    }),
+  const npcCards = (state.npcs || []).map(n => {
+    const known = n.status !== 'rumor';
+    const card = (window.UVP_NPC_ENGINE && typeof window.UVP_NPC_ENGINE.dossierCard === 'function') ? window.UVP_NPC_ENGINE.dossierCard(n) : null;
+    return Object.assign({ npc: n, known }, card || { title: n.name, lines: [], tier: n.tier || '—', origin: n.origin || 'Original', techniques: [] });
+  });
+  const otherEntries = [
     ...(state.shipInventory || []).map(x => {
       const bg = enrichBg('item', x);
-      return { kind: 'Itens', title: x.item, subtitle: `${x.kind || 'Item'} · Qtd ${x.qty || 1}`, tier: '—', culture: 'Objeto', island: 'A bordo', powers: x.traits || '—', abilities: x.description || '—', background: (bg && bg.loreSummary) || x.background || 'Procedência registrada.', bgMeta: bg, isLiving: false, concrete: true, historyLog: x.historyLog || [] };
+      return { kind: 'Itens', title: x.item, subtitle: `${x.kind || 'Item'} · Qtd ${x.qty || 1}`, powers: x.traits || '—', background: (bg && bg.loreSummary) || x.background || 'Procedência registrada.', bgMeta: bg, historyLog: x.historyLog || [] };
     }),
     ...(state.fruits || []).map(x => {
       const bg = enrichBg('fruit', x);
-      return { kind: 'Akuma no Mi', title: x.name, subtitle: `${x.type || 'Rara'} · Tier ${x.tier || 'B'}`, tier: x.tier || 'B', culture: 'Akuma no Mi', island: 'Em circulação', powers: x.traits || '—', abilities: x.description || '—', background: (bg && bg.loreSummary) || x.background || 'Lenda registrada.', bgMeta: bg, isLiving: false, concrete: true, historyLog: x.historyLog || [] };
+      return { kind: 'Akuma no Mi', title: x.name, subtitle: `${x.type || 'Rara'} · Rank ${x.tier || 'B'}`, powers: x.traits || '—', background: (bg && bg.loreSummary) || x.background || 'Lenda registrada.', bgMeta: bg, historyLog: x.historyLog || [] };
     })
   ];
 
-  // Combine with 2.000 Characters Database (Canônicos + Originais)
-  const showChars2000 = filterKind === 'Todos' || filterKind === '2.000 Personagens' || filterKind === 'Canônicos' || filterKind === 'Originais';
-  const charFiltered = showChars2000 ? CHARACTERS_2000.filter(c => {
-    if (filterKind === 'Canônicos' && c.originType !== 'Canônico') return false;
-    if (filterKind === 'Originais' && c.originType !== 'Original') return false;
-    if (!q) return true;
-    return `${c.name} ${c.culture} ${c.islandName} ${c.islandCode} ${c.tier} ${c.powers} ${c.abilities}`.toLowerCase().includes(q);
-  }) : [];
-
-  const dynFiltered = dynamicEntries.filter(e => {
-    if (filterKind === '2.000 Personagens' || filterKind === 'Canônicos' || filterKind === 'Originais') return false;
-    if (filterKind !== 'Todos' && e.kind !== filterKind) return false;
-    if (!q) return true;
-    return `${e.title} ${e.subtitle} ${e.background} ${e.powers}`.toLowerCase().includes(q);
-  });
+  const npcFilters = {
+    'Todos': () => true,
+    'Conhecidos': c => c.known,
+    'Boatos': c => !c.known,
+    'Das obras': c => c.npc.origin === 'Canônico',
+    'Originais': c => c.npc.origin === 'Original',
+    'Gente do mar': c => c.npc.origin === 'Procedural'
+  };
+  const showNpcs = Boolean(npcFilters[filterKind]);
+  const npcFiltered = showNpcs ? npcCards.filter(c => npcFilters[filterKind](c) && (!q || `${c.title} ${c.lines.join(' ')}`.toLowerCase().includes(q)))
+    .sort((a, b) => (b.known - a.known) || (Number(b.npc.lastSeenDay || 0) - Number(a.npc.lastSeenDay || 0)) || a.title.localeCompare(b.title)) : [];
+  const otherFiltered = otherEntries.filter(e => (filterKind === 'Todos' || e.kind === filterKind)
+    && (!q || `${e.title} ${e.subtitle} ${e.background} ${e.powers}`.toLowerCase().includes(q)));
 
   const pageSize = 18;
-  const totalPages = Math.max(1, Math.ceil(charFiltered.length / pageSize));
+  const totalPages = Math.max(1, Math.ceil(npcFiltered.length / pageSize));
   if (dossiePage > totalPages) dossiePage = totalPages;
-  const charSlice = charFiltered.slice((dossiePage - 1) * pageSize, dossiePage * pageSize);
-
-  const cats = ['Todos', 'Canônicos', 'Originais', '2.000 Personagens', 'Campanha (NPC)', 'Itens', 'Akuma no Mi'];
+  const npcSlice = npcFiltered.slice((dossiePage - 1) * pageSize, dossiePage * pageSize);
+  const knownCount = npcCards.filter(c => c.known).length;
+  const cats = Object.keys(npcFilters).concat(['Itens', 'Akuma no Mi']);
 
   el.innerHTML = `
     <div class="card p-4 sm:p-5 space-y-3 border-amber-500/35">
       <div class="flex flex-wrap items-center justify-between gap-2">
         <div>
-          <h2 class="font-display text-base font-bold text-amber-200">Dossiês Concretos & Banco de ${CHARACTERS_2000.length.toLocaleString('pt-BR')} Personagens (Somente Leitura)</h2>
-          <p class="text-[11px] text-slate-400">Você não pode adicionar nem editar fichas. Personagens canônicos mantêm história primal e poderes originais; novos têm background raso que só se expande quando a história revela. <strong>Apenas fatos concretos e verdadeiros (zero rumores).</strong></p>
+          <h2 class="font-display text-base font-bold text-amber-200">Dossiê de Pessoas (Somente Leitura)</h2>
+          <p class="text-[11px] text-slate-400">Só entra aqui quem o capitão encontrou ou ouviu falar. A ficha completa aparece depois do encontro; boato mostra só o que se conta no porto.</p>
         </div>
         <div class="flex flex-wrap gap-1.5">
           <span class="pill bg-slate-900 border-amber-400/40 text-amber-200"><i data-lucide="lock" class="w-3 h-3"></i>Somente Leitura</span>
-          <span class="pill bg-emerald-500/20 text-emerald-200 tabular-nums">${CHARACTERS_2000.length.toLocaleString('pt-BR')} personagens</span>
+          <span class="pill bg-emerald-500/20 text-emerald-200 tabular-nums">${knownCount} conhecidos · ${npcCards.length - knownCount} boatos</span>
         </div>
       </div>
 
       <div class="flex flex-wrap items-center gap-1.5 pt-1">
         ${cats.map(c => `<button data-cat="${c}" class="dos-cat-btn px-2.5 py-1 rounded-full text-[11px] border ${filterKind === c ? 'bg-amber-500/25 border-amber-400/60 text-amber-100 font-semibold' : 'bg-slate-900 border-slate-700 text-slate-300'}">${c}</button>`).join('')}
-        <input id="dos-search" type="text" value="${esc(dossieFilter.q)}" placeholder="Buscar nome, cultura, poder, ilha ou tier..." class="ml-auto px-3 py-1.5 rounded-lg bg-slate-950 border border-slate-700 text-xs text-slate-100 min-w-[210px]">
+        <input id="dos-search" type="text" value="${esc(dossieFilter.q)}" placeholder="Buscar nome, classe, afinidade, ilha ou rank..." class="ml-auto px-3 py-1.5 rounded-lg bg-slate-950 border border-slate-700 text-xs text-slate-100 min-w-[210px]">
       </div>
       <div class="pt-2 border-t border-slate-800/80 space-y-2">
         <div class="flex flex-wrap items-center gap-2">
@@ -2785,59 +2784,50 @@ function renderDossie() {
       </div>
     </div>
 
-    ${dynFiltered.length ? `
-      <div class="card p-4 space-y-2.5 text-xs border-emerald-500/30">
-        <div class="text-[11px] font-bold uppercase text-emerald-300">Registros Ativos da Campanha (Fatos Concretos · ${dynFiltered.length})</div>
-        <div class="grid md:grid-cols-2 gap-2.5">
-          ${dynFiltered.map(e => `
-            <div class="dossier-card p-3 space-y-1.5">
-              <div class="flex items-center justify-between gap-2">
-                <strong class="text-slate-100">${esc(e.title)}</strong>
-                <span class="pill !py-0 !px-1.5 !text-[9px] ${e.isLiving ? 'bg-emerald-500/20 text-emerald-200' : 'bg-amber-500/20 text-amber-200'}">${e.isLiving ? 'Ser Vivo · Fato Concreto' : 'Item (sem personalidade)'}</span>
-              </div>
-              <div class="text-[10px] text-slate-400">${esc(e.subtitle)}</div>
-              <div class="text-[11px] text-slate-300"><strong class="text-amber-300">Background:</strong> ${esc(e.background)}</div>
-              <div class="text-[11px] text-slate-300"><strong class="text-sky-300">Propriedades / Poderes:</strong> ${esc(e.powers)}</div>
-              ${e.bgMeta ? `<div class="text-[10px] text-violet-300"><strong>Linhagem Pop/Oceano:</strong> ${esc(e.bgMeta.popInspiration)} · <strong class="text-amber-200">Gancho:</strong> ${esc(e.bgMeta.hook)}</div>` : ''}
-              ${(e.historyLog || []).length ? `<div class="pt-1 border-t border-slate-800/80 space-y-0.5">${e.historyLog.slice(0, 3).map(h => `<div class="text-[10px] text-slate-400"><span class="text-amber-200/90">[Dia ${h.day}]</span> ${esc(h.text)}</div>`).join('')}</div>` : ''}
-            </div>
-          `).join('')}
-        </div>
-      </div>
-    ` : ''}
-
-    ${showChars2000 ? `
+    ${showNpcs ? `
       <div class="card p-4 space-y-3 text-xs border-sky-500/30">
         <div class="flex flex-wrap items-center justify-between gap-2">
-          <div class="text-[11px] font-bold uppercase text-sky-300">Fichas Concretas — Canônicos & Originais (${charFiltered.length.toLocaleString('pt-BR')} encontrados)</div>
+          <div class="text-[11px] font-bold uppercase text-sky-300">Pessoas (${npcFiltered.length})</div>
           <div class="flex items-center gap-2 text-[11px]">
             <button id="dos-prev" class="px-2 py-0.5 rounded bg-slate-800 border border-slate-700">Anterior</button>
             <span class="tabular-nums text-slate-300">Pág. ${dossiePage}/${totalPages}</span>
             <button id="dos-next" class="px-2 py-0.5 rounded bg-slate-800 border border-slate-700">Próxima</button>
           </div>
         </div>
+        ${npcSlice.length ? '' : '<div class="text-[11px] text-slate-400">Ninguém nesta categoria ainda.</div>'}
         <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-2.5">
-          ${charSlice.map(c => `
+          ${npcSlice.map(c => `
             <div class="dossier-card p-3 space-y-1">
               <div class="flex items-start justify-between gap-1.5">
-                <div class="min-w-0">
-                  <div class="flex items-center gap-2"><img src="${getCharacterAvatarUri(c.name, c.culture)}" alt="${esc(c.name)}" class="w-8 h-8 rounded-md border border-amber-400/35 shrink-0" decoding="async" loading="lazy"><strong class="text-slate-100 text-xs block truncate">${esc(c.name)}</strong></div>
-                  <span class="text-[10px] text-slate-400">${esc(c.culture)} · ${esc(c.islandCode)} (${esc(c.islandName)})</span>
-                </div>
+                <div class="flex items-center gap-2 min-w-0"><img src="${getCharacterAvatarUri(c.title, c.npc.culture || '')}" alt="${esc(c.title)}" class="w-8 h-8 rounded-md border border-amber-400/35 shrink-0" decoding="async" loading="lazy"><strong class="text-slate-100 text-xs block truncate">${esc(c.title)}</strong></div>
                 <div class="flex items-center gap-1 shrink-0">
-                  <span class="pill !py-0 !px-1 !text-[9px] ${c.originType === 'Canônico' ? 'bg-violet-500/25 text-violet-200 border-violet-400/40' : 'bg-slate-800 text-slate-300'}">${c.originType}</span>
-                  <span class="pill !py-0 !px-1 !text-[9px] ${getTierBadge(c.tier)}">${c.tier}</span>
+                  <span class="pill !py-0 !px-1 !text-[9px] ${c.known ? 'bg-emerald-500/20 text-emerald-200' : 'bg-slate-800 text-slate-300'}">${c.known ? 'Conhecido' : 'Boato'}</span>
+                  <span class="pill !py-0 !px-1 !text-[9px] ${getTierBadge(c.tier)}">${esc(c.tier)}</span>
                 </div>
               </div>
-              <div class="text-[10px] text-sky-200"><strong>Poderes:</strong> ${esc(c.powers)}</div>
-              <div class="text-[10px] text-emerald-200"><strong>Habilidades:</strong> ${esc(c.abilities)}</div>
-              <div class="text-[10px] text-slate-300 leading-snug"><strong>Background (${c.depth}):</strong> ${esc(c.background)}</div>
-              ${(() => {
-                const pv = (typeof getVoicePreviewForCharacter === 'function') ? getVoicePreviewForCharacter(c) : null;
-                if (!pv || !pv.voice) return '';
-                return `<div class="pt-1.5 border-t border-slate-800/70 flex items-center justify-between gap-2 text-[10px]"><span class="text-slate-300 truncate">Voz: <strong class="text-sky-200">${esc(pv.voice.name)}</strong> · ${pv.voice.gender === 'F' ? 'Fem' : 'Masc'} · ${esc(pv.voice.ageLabel || pv.voice.ageRange)}</span><button type="button" data-dvoice="${esc(pv.voice.id)}" data-dname="${esc(c.name)}" class="dos-voice-btn px-2 py-0.5 rounded bg-slate-800 border border-slate-700 text-amber-200 shrink-0">Ouvir</button></div>`;
-              })()}
-              <div class="text-[9px] text-amber-300/90 pt-0.5">Ficha concreta e verdadeira (sem rumores) · ${c.alive ? 'Vivo' : 'Morto'}</div>
+              ${c.lines.map(line => `<div class="text-[10px] text-slate-300 leading-snug">${esc(line)}</div>`).join('')}
+              ${c.techniques.length ? `<div class="text-[10px] text-sky-200"><strong>Técnicas vistas:</strong> ${esc(c.techniques.join(', '))}</div>` : ''}
+              ${(c.npc.historyLog || []).length ? `<div class="pt-1 border-t border-slate-800/80 space-y-0.5">${c.npc.historyLog.slice(0, 2).map(h => `<div class="text-[10px] text-slate-400"><span class="text-amber-200/90">[Dia ${h.day}]</span> ${esc(h.text)}</div>`).join('')}</div>` : ''}
+            </div>
+          `).join('')}
+        </div>
+      </div>
+    ` : ''}
+
+    ${otherFiltered.length ? `
+      <div class="card p-4 space-y-2.5 text-xs border-emerald-500/30">
+        <div class="text-[11px] font-bold uppercase text-emerald-300">Itens e frutas registrados (${otherFiltered.length})</div>
+        <div class="grid md:grid-cols-2 gap-2.5">
+          ${otherFiltered.map(e => `
+            <div class="dossier-card p-3 space-y-1.5">
+              <div class="flex items-center justify-between gap-2">
+                <strong class="text-slate-100">${esc(e.title)}</strong>
+                <span class="pill !py-0 !px-1.5 !text-[9px] bg-amber-500/20 text-amber-200">${esc(e.kind)}</span>
+              </div>
+              <div class="text-[10px] text-slate-400">${esc(e.subtitle)}</div>
+              <div class="text-[11px] text-slate-300"><strong class="text-amber-300">Background:</strong> ${esc(e.background)}</div>
+              <div class="text-[11px] text-slate-300"><strong class="text-sky-300">Propriedades:</strong> ${esc(e.powers)}</div>
+              ${e.bgMeta ? `<div class="text-[10px] text-violet-300"><strong>Gancho:</strong> ${esc(e.bgMeta.hook)}</div>` : ''}
             </div>
           `).join('')}
         </div>
@@ -2852,12 +2842,6 @@ function renderDossie() {
   const dn = document.getElementById('dos-next');
   if (dp) dp.onclick = () => { if (dossiePage > 1) { dossiePage--; renderDossie(); } };
   if (dn) dn.onclick = () => { if (dossiePage < totalPages) { dossiePage++; renderDossie(); } };
-  el.querySelectorAll('.dos-voice-btn').forEach(b => b.addEventListener('click', () => {
-    const v = typeof VOICE_LIBRARY_PTBR !== 'undefined' ? VOICE_LIBRARY_PTBR.find(x => x.id === b.dataset.dvoice) : null;
-    if (v && typeof speakPtBr === 'function') {
-      speakPtBr(`Eu sou ${b.dataset.dname || 'um viajante deste mar'}. ${state.appConfig && state.appConfig.testPhrase ? state.appConfig.testPhrase : ''}`, v, 'confiante');
-    }
-  }));
   const runDossieVecSearch = () => {
     const inp = el.querySelector('#dossie-vec-q');
     const out = el.querySelector('#dossie-vec-results');
@@ -2919,7 +2903,7 @@ function renderVideoBancoIndexCard() {
     ['Tripulação e fichas', `${(state.crew || []).length}/12`, 'tripulacao'],
     ['Vida entre eles', `${Object.keys(state.crewDiaries || {}).length} diários`, 'tripulacao'],
     ['Navio e porão', shipDisplayName(), 'tripulacao'],
-    ['Personagens e rostos', `${typeof CHARACTERS_2000 !== 'undefined' ? CHARACTERS_2000.length : 2000}`, 'dossie'],
+    ['Pessoas conhecidas', `${(state.npcs || []).filter(n => n && n.status !== 'rumor').length}`, 'dossie'],
     ['Itens & Armas', `${typeof ITEMS_CATALOG !== 'undefined' ? ITEMS_CATALOG.length.toLocaleString('pt-BR') : 0}`, 'codex'],
     ['Cartazes vivos', `${(state.bountyBoard || []).length}`, 'dossie'],
     ['Diário de bordo', `${(state.journal || []).length}`, 'tripulacao'],

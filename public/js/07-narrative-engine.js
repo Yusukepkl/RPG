@@ -253,11 +253,19 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       ]
     },
     Atirador: {
-      classes: ['atirador'], match: /atirad|franco|arqueir/i,
+      classes: [], match: /atirad|franco|arqueir/i,
       dialogues: [
         "Pólvora seca e linha de visada limpa. Já marquei três pontos de fuga caso a patrulha decida cercar o beco do mercado.",
         "Se qualquer sentinela da torre piscar torto na nossa direção, o projétil chega antes do grito de alarme, Capitão.",
         "O vento tá com desvio de três nós pra bombordo. Minha mira compensa a maresia, mas não fiquem na minha linha de tiro!"
+      ]
+    },
+    Artilheiro: {
+      classes: ['artilheiro'], match: /artilh|canh|p[oó]lvora|sabotad/i,
+      dialogues: [
+        "Canhões de bombordo carregados e pavio seco. Se aquele casco virar a proa pra cá, a primeira salva acerta a linha d'água.",
+        "Guardei a pólvora boa no porão de baixo, longe da maresia. Uma faísca errada e quem afunda somos nós, Capitão.",
+        "Dá pra derrubar o mastro deles sem tocar na carga. Só preciso de dois minutos de rumo firme e ninguém na frente da boca do canhão."
       ]
     },
     Navegador: {
@@ -554,7 +562,9 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     if (sideCrew) {
       // Falas por função (classe), nunca por nome fixo: qualquer tripulante que a narração trouxer serve.
       const sideClass = (typeof window !== 'undefined' && window.UVP_CREW_ENGINE) ? window.UVP_CREW_ENGINE.memberClass(sideCrew) : null;
-      const pData = (sideClass && Object.values(CREW_PERSONAS).find(pp => pp.classes.includes(sideClass.classId)))
+      // A subclasse decide primeiro (Combatente/Atirador fala como atirador), depois a classe e a função escrita.
+      const pData = (sideClass && sideClass.subclass && Object.values(CREW_PERSONAS).find(pp => pp.match.test(sideClass.subclass)))
+        || (sideClass && Object.values(CREW_PERSONAS).find(pp => pp.classes.includes(sideClass.classId)))
         || Object.values(CREW_PERSONAS).find(pp => pp.match.test(String(sideCrew.role || '')));
       const sideLabel = sideClass ? (sideClass.classLabel + (sideClass.subclass ? '/' + sideClass.subclass : '')) : sideCrew.role;
       if (pData) {
@@ -583,7 +593,11 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       paragraphs.push({
         speaker: 'Narrador',
         emotion: 'Presença Viva no Local',
-        text: `Nas docas de ${loc}, ${leadNpc.name}${leadNpc.faction ? ` (${leadNpc.faction})` : ''} mantém-se em atividade${leadNpc.goal ? ` — focado em ${leadNpc.goal}` : ''}. Pelo cais, ${repNote}.`
+        // Pessoa conhecida aparece pelo ofício ou pelo jeito de lutar, nunca por facção ou objetivo cru.
+        text: (() => {
+          const who = (typeof window !== 'undefined' && window.UVP_NPC_ENGINE) ? window.UVP_NPC_ENGINE.presenceLabel(leadNpc.id) : '';
+          return `Nas docas de ${loc}, ${leadNpc.name}${who ? `, ${sanitizeNarrativeOutput(who)},` : ''} cuida da própria vida sem tirar o olho de quem desce do barco. Pelo cais, ${repNote}.`;
+        })()
       });
     }
 
@@ -846,6 +860,10 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       actionOutcome: sanitizeNarrativeOutput((opts && opts.actionOutcome) || target.premise || ''),
       directorBeat: liveCtx.director ? liveCtx.director.beat : 'exploracao',
       liveNpcNames: liveCtx.liveNpcs.map(n => n.name).slice(0, 4),
+      // Quem está na cena, pelo ofício ou jeito de lutar e pela tradição (sem rank nem números).
+      npcProfiles: (typeof window !== 'undefined' && window.UVP_NPC_ENGINE)
+        ? window.UVP_NPC_ENGINE.narrationProfiles(liveCtx.liveNpcs.map(n => n.id)).slice(0, 4).map(sanitizeNarrativeOutput)
+        : [],
       publicHeadlines: liveCtx.headlines.slice(0, 2),
       publicMysteries: liveCtx.publicMysteries.map(m => m.title).slice(0, 2),
       localReputation: liveCtx.reputation.local,

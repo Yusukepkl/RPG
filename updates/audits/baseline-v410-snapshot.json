@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-20T02:43:27.505Z",
+  "capturedAt": "2026-12-20T13:08:32.082Z",
   "sourceHtmlSha256": "1719761de7beaa522d5aab0a678b854968cd4210484b2091c00212226cbcf984",
   "characterization": {
     "locksCount": 60,
@@ -131,27 +131,28 @@
     ],
     "manoplaFound": true,
     "manoplaUnique": true,
-    "charactersCount": 2000,
+    "charactersCount": 186,
+    "npcBankOk": true,
     "sampleChars": [
       {
-        "id": "CH-0001",
-        "name": "Sasuke Uchiha"
+        "id": "CAN-BUGGY",
+        "name": "Buggy"
       },
       {
-        "id": "CH-0002",
-        "name": "Satoru Gojo"
+        "id": "CAN-KURO",
+        "name": "Kuro"
       },
       {
-        "id": "CH-0003",
-        "name": "Yami Sukehiro"
+        "id": "CAN-DON-KRIEG",
+        "name": "Don Krieg"
       },
       {
-        "id": "CH-0004",
-        "name": "Logan (Wolverine)"
+        "id": "CAN-ARLONG",
+        "name": "Arlong"
       },
       {
-        "id": "CH-0005",
-        "name": "Naruto Uzumaki"
+        "id": "CAN-TASHIGI",
+        "name": "Tashigi"
       }
     ],
     "fruitsCount": 376,

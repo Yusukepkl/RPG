@@ -218,7 +218,7 @@ await test('B3-03: Morte causal (ACTOR_DIED) purga NPC procedural e integração
     const npcRes = pe.generateLocalNpc({ salt: 'kill-me' });
     const npcId = npcRes.npc.id;
     window.UVP_CAUSALITY_ENGINE.executeNpcDeath({ npcId, killerId: 'PLAYER', causeText: 'Duelo procedural', worldDay: 1 });
-    const stillInProc = (state.proceduralWorld.localNpcs || []).some(n => n.id === npcId);
+    const deadRec = state.npcs.find(n => n.id === npcId); const stillInProc = Boolean(deadRec && deadRec.alive !== false);
     const stillInPresence = window.UVP_LOCATION_PRESENCE_ENGINE.getPresenceSnapshot().presentOnIsland.some(p => p.id === npcId);
     const narr = window.UVP_NARRATIVE_ENGINE.buildLiveNarrativeContext();
     const health = window.UVP_WORLD_CODEX.getSystemHealthReport();
@@ -232,7 +232,7 @@ await test('B3-03: Morte causal (ACTOR_DIED) purga NPC procedural e integração
     };
   })()`, ctx);
 
-  assert.equal(res.stillInProc, false, 'ACTOR_DIED deve purgar NPC procedural do pool');
+  assert.equal(res.stillInProc, false, 'ACTOR_DIED marca o NPC procedural como morto em state.npcs');
   assert.equal(res.stillInPresence, false, 'ACTOR_DIED deve purgar NPC procedural da presença física');
   assert.equal(res.auditOk, true);
   assert.equal(res.narrHasProc, true, 'Narrativa recebe proceduralContext ao vivo');

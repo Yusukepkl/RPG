@@ -125,8 +125,7 @@ const vmMetrics = vm.runInContext(`(() => {
   const legacyMatrix = typeof POWER_INTERACTION_MATRIX !== 'undefined' ? POWER_INTERACTION_MATRIX : [];
 
   // Dossiers & docs
-  const coreChars = typeof CANON_CORE_CHARACTERS !== 'undefined' ? CANON_CORE_CHARACTERS : [];
-  const chars2000 = typeof CHARACTERS_2000 !== 'undefined' ? CHARACTERS_2000 : [];
+  const npcBank = typeof NPC_BANK !== 'undefined' ? NPC_BANK : [];
   const npcsState = state.npcs || [];
   const expChars = expDb.chars || [];
   const expNpcs = expDb.npcs || [];
@@ -186,7 +185,7 @@ const vmMetrics = vm.runInContext(`(() => {
       dupJutsus: dupCheck(jutsusAll, 'id'),
       dupJujutsu: dupCheck(jujutsuAll, 'id'),
       dupItemsCatalog: dupCheck(itemsCatalog, 'id'),
-      dupChars2000: dupCheck(chars2000, 'id'),
+      dupNpcBank: dupCheck(npcBank, 'id'),
       dupVoices: dupCheck(voices, 'id'),
       dupIslands: dupCheck(islands, 'code'),
     },
@@ -198,8 +197,8 @@ const vmMetrics = vm.runInContext(`(() => {
       iconicItems: iconicItems.length,
       expItems: expItems.length,
       relics: relics.length,
-      characters2000: chars2000.length,
-      canonCoreChars: coreChars.length,
+      npcBank: npcBank.length,
+      npcBankCanon: npcBank.filter(e => e.origin !== 'Original').length,
       expChars: expChars.length,
       npcsState: npcsState.length,
       expNpcs: expNpcs.length,

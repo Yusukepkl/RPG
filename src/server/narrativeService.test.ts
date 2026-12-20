@@ -95,6 +95,19 @@ test('validateNarrateRequest keeps the captain gear as short prose (max 3 pieces
   assert.ok(empty.ok && Array.isArray(empty.data.gear) && empty.data.gear.length === 0);
 });
 
+test('validateNarrateRequest keeps people in the scene as short prose (max 4, no markup)', () => {
+  const npcProfiles = ['Ana Rocha (pescadora)', '<i>Kaori</i> Takeda (selador de Clãs de Selos (Naruto))', 'Bento Dias (estivador)', 'Lia Maia (ferreira)', 'Extra (aprendiz)'];
+  const res = validateNarrateRequest({ captainName: 'Kairo', location: 'Enseada', npcProfiles });
+  assert.equal(res.ok, true);
+  if (res.ok) {
+    assert.equal(res.data.npcProfiles.length, 4);
+    assert.ok(res.data.npcProfiles.every((p) => p.length <= 120 && !p.includes('<')));
+    assert.ok(buildNarrationPrompt(res.data).userPrompt.includes('"pessoasNaCena"'));
+  }
+  const empty = validateNarrateRequest({ captainName: 'Kairo', location: 'Enseada' });
+  assert.ok(empty.ok && Array.isArray(empty.data.npcProfiles) && empty.data.npcProfiles.length === 0);
+});
+
 test('isGeminiConfigured treats empty and placeholder keys as unconfigured', () => {
   assert.equal(isGeminiConfigured({}), false);
   assert.equal(isGeminiConfigured({ GEMINI_API_KEY: 'MY_GEMINI_API_KEY' }), false);
