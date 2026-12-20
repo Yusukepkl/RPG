@@ -1,6 +1,9 @@
 # Áudio: trilha, ambiente e efeitos sonoros
 
 > **Status:** proposta para revisão do Jhon (2026-12-20). Nada aqui está ligado ao jogo ainda.
+> **Decisões do Jhon (2026-12-20):** som **ligado** por padrão; músicas e efeitos
+> de **bibliotecas livres**; o tema do bando **ganha um instrumento a cada
+> tripulante**. Ver seção 14.
 > **Dono:** audio-director · **Implementação:** depois da auditoria (PR 7), ver seção 11.
 > **Irmãos deste guia:** [`design/art/art-bible.md`](../../design/art/art-bible.md) (Diário de Bordo)
 > e [`docs/lore/narrador-tom-e-falas.md`](../lore/narrador-tom-e-falas.md) (voz do narrador).
@@ -62,9 +65,13 @@ onde a base se desfaz (seção 4).
 4. **O mundo anda sem o jogador, e o som mostra.** Pelo menos um elemento de fundo
    vem de longe: sino de patrulha, canhão distante, gaivotas de outro porto,
    música de taberna atravessando a parede.
-5. **Desligado até o jogador ligar.** Regra atual do jogo (`B11-I001`): som ambiente
-   começa OFF. Mantida para ambiente **e** música. A primeira tela oferece "Ligar
-   som" com uma frase; navegadores também exigem um toque antes de tocar áudio.
+5. **Ligado por padrão (decisão do Jhon).** O navegador só deixa tocar som depois
+   do primeiro toque do jogador; o som começa nesse toque, com volume moderado
+   (master 60%), e as opções de som ficam a um toque na tela. Isso **substitui** a
+   regra antiga `B11-I001` ("som ambiente OFF padrão"), e o teste do Bloco 9 em
+   `03-rules-authority.js` precisa ser atualizado junto. O mudo (Alt+M e botão)
+   e a escolha do jogador ficam salvos: quem desligou o som não é surpreendido na
+   próxima vez.
 6. **Nada de susto gratuito.** Nenhum som passa de -6 dBFS de pico; sons de impacto
    têm limite de volume próprio (seção 9).
 7. **Cada som importante tem um sinal visível.** Quem joga sem som não perde
@@ -110,8 +117,10 @@ A troca entre camadas leva 2 s (fade). Troca de **região** ou de **situação**
 
 ## 4. Clima musical por região
 
-Cada região tem um tema próprio de 60 a 90 s em loop, sempre com o **tema do bando**
-(seção 6) escondido em algum lugar. O ambiente usa os presets que já existem em
+Cada região tem um tema próprio de 60 a 90 s em loop, escolhido em biblioteca livre
+pelo clima da tabela. Como faixas de biblioteca não trazem o **tema do bando**
+(seção 6), ele aparece nas vinhetas curtas dos eventos (zarpar, vitória, cartaz),
+não dentro dos temas de região. O ambiente usa os presets que já existem em
 `UVP_AUDIO.presets` e `UVP_AUDIO_EXT.EXTRA_PRESETS`.
 
 | Região | Clima | Andamento e modo | Sotaque sobre a base | Ambiente padrão | Luz na Art Bible |
@@ -244,7 +253,7 @@ Temas originais do jogo, curtos, fáceis de reconhecer em 2 ou 3 segundos.
 
 | Motivo | Forma | Onde aparece |
 |---|---|---|
-| **Tema do bando** | 6 notas subindo, termina sem resolver (pergunta); maior | Escondido em todos os temas de região; vitória, zarpar, cartaz |
+| **Tema do bando** | 6 notas subindo, termina sem resolver (pergunta); maior | Vinhetas de vitória, zarpar, cartaz, recrutamento e marcos |
 | **Rival** | O tema do bando invertido (6 notas descendo), menor | Encontros e duelos com a tripulação rival; vira **aliado** (volta ao maior) ou **inimigo declarado** (mais lento e grave) conforme a relação |
 | **Marinha** | Corneta de 4 notas, marcha 2/4 | Patrulha, base, almirantes |
 | **Governo Mundial** | Acorde de órgão parado, sem melodia | Cipher, Mary Geoise, Buster Call |
@@ -253,11 +262,21 @@ Temas originais do jogo, curtos, fáceis de reconhecer em 2 ou 3 segundos.
 | **Bando do Chapéu de Palha** | **Sem tema próprio e sem citar a trilha da obra**; usa o tema de região com uma camada de festa (palmas e assobio) | Quando cruzam o caminho do jogador |
 | **Inferno** | Tema do bando tocado ao contrário sobre drone | Portal e Inferno |
 
-**O tema do bando cresce com a tripulação.** Cada tripulante recrutado acrescenta um
+**O tema do bando cresce com a tripulação (decisão do Jhon).** Cada tripulante recrutado acrescenta um
 instrumento ao tema (classe define o instrumento: Navegador = flauta, Músico =
 o próprio violino, Cozinheiro = percussão de panela, Combatente = tambor, Médico =
 harmônio...). A regra "sem classes repetidas no bando" garante que nenhum
 instrumento se repete. Perder um tripulante tira o instrumento dele do tema.
+
+**Como fazer isso só com material livre:** o tema do bando é a única música
+**montada** para o jogo, não escolhida pronta. Ele é escrito uma vez (partitura
+curta, 6 notas, 8 a 12 compassos) e tocado com **amostras livres de instrumentos**
+(pacotes CC0 de violino, flauta, tambor etc.). Sai como camadas separadas, uma por
+classe, todas no mesmo andamento e tom; o jogo toca só as camadas dos tripulantes
+vivos no bando. São no máximo 12 camadas curtas (≈ 10 s cada), cerca de 1 MB no
+total. As variações (rival invertido, versão quebrada da catástrofe, Inferno ao
+contrário) saem das mesmas camadas com efeitos (tom, andamento, reverso), sem
+gravação nova.
 
 ---
 
@@ -339,9 +358,14 @@ reconhece tempestade, noite/neblina e fogueira.
 
 ### Origem e licença
 
-- **Só material original ou de licença livre para uso comercial** (CC0 ou
-  royalty-free com licença guardada no repositório). Nenhum trecho, sample ou
-  imitação de trilhas de One Piece, animes, DC ou Marvel.
+- **Bibliotecas livres (decisão do Jhon).** Música, ambiente e efeitos vêm de
+  acervos de licença livre para uso comercial, de preferência **CC0** (sem
+  exigência de crédito) e, quando não houver, **CC BY** (com crédito na tela de
+  créditos). Ficam de fora licenças "não comercial" (NC) e "sem derivados" (ND),
+  porque cortamos loops e camadas. Cada faixa é escolhida pelo clima da seção 4,
+  com conferência de andamento, tom e se o loop fecha sem emenda.
+- Nenhum trecho, sample ou imitação de trilhas de One Piece, animes, DC ou Marvel,
+  mesmo que esteja numa biblioteca livre (cover de fã não é livre).
 - Cada arquivo de áudio tem uma linha em `assets/audio/CREDITOS.md`: arquivo, autor,
   licença, link.
 
@@ -445,8 +469,9 @@ Tudo em dados (um `audio-config` em JSON ou no catálogo), nunca no meio do cód
 2. Durante qualquer fala do narrador, a música cai pelo menos 9 dB e volta em até
    1,2 s depois da fala.
 3. Alt+M e o botão de mudo calam **tudo**, inclusive a voz.
-4. Com som desligado (padrão), nenhum `AudioContext` toca nada e nenhum arquivo de
-   música é baixado.
+4. Na primeira abertura, o som começa no primeiro toque do jogador, sem ele
+   precisar procurar opção; quem desliga o som encontra ele desligado na volta.
+   Música de região só é baixada quando a região é visitada.
 5. Combate de risco baixo, médio e alto soam diferentes; vitória não tem fanfarra;
    derrota começa com silêncio.
 6. Nenhum efeito de interface é um bip sintético; todos estão no catálogo da seção 10.
@@ -458,14 +483,11 @@ Tudo em dados (um `audio-config` em JSON ou no catálogo), nunca no meio do cód
 
 ---
 
-## 14. Perguntas abertas para o Jhon
+## 14. Decisões do Jhon (2026-12-20)
 
-1. **Música ligada ou desligada no começo?** Proposta: tudo desligado até o jogador
-   tocar em "Ligar som" (regra atual do jogo). Alternativa: ligar música e ambiente
-   baixos por padrão.
-2. **Origem das músicas:** compor original (com IA de música ou músico contratado)
-   ou montar com bibliotecas royalty-free? A identidade fica mais forte com tema do
-   bando original.
-3. **O tema do bando que cresce com cada tripulante** (seção 6) é um bom marco para
-   o jogador sentir a tripulação, mas multiplica o trabalho de gravação (até 12
-   versões do tema). Vale a pena?
+1. **Som ligado por padrão**, começando no primeiro toque (seção 2, regra 5). A
+   regra antiga `B11-I001` cai.
+2. **Músicas e efeitos de bibliotecas livres** (seção 10). A única música montada
+   para o jogo é o tema do bando, feito com amostras livres de instrumentos.
+3. **O tema do bando ganha um instrumento a cada tripulante** (seção 6), e perde o
+   instrumento de quem sai ou morre.
