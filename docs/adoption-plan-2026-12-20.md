@@ -1,104 +1,101 @@
 # Adoption Plan
 
 > **Generated**: 2026-12-20
-> **Project phase**: Concept (inferido: sem `project.stage` e sem `production/stage.txt`)
-> **Engine**: Not configured (o jogo real é Web: `public/game.html` + `public/js/`, Vite, TypeScript no wrapper)
+> **Project phase**: Production (inferred from 22 source files; no `project.stage` / `production/stage.txt` exists, so this is not authoritative)
+> **Engine**: Not configured
 > **Template version**: v1.0+ (framework 1.3.0)
-> **Workflow tier**: `minimal` (nenhum `modes:` no `project.yaml`, então `modes.rigor` cai no padrão `minimal`)
+> **Workflow tier**: minimal (audit scoped to `design/game-brief.md`, engine reference, project config)
 
 Work through these steps in order. Check off each item as you complete it.
 Re-run `/adopt` anytime to check remaining gaps.
 
-## Audit summary
+## Audit coverage
 
-| Item | Resultado |
+| Area | Result |
 |---|---|
-| GDDs (`design/gdd/`) | 0 (pasta não existe; não esperado no nível `minimal`) |
-| ADRs (`docs/architecture/adr-*.md`) | 0 (não esperado no nível `minimal`) |
-| Stories (`production/epics/`) | 0 |
-| `design/game-brief.md` | **ausente** |
-| Migração v1.0 | não necessária (`migrate-v1-config.sh --dry-run`: "Nothing to do") |
-| Engine reference | presente (`docs/engine-reference/web/VERSION.md`) |
-| Registros do template | presentes e vazios (`tr-registry.yaml`, `design/registry/entities.yaml`, `docs/registry/architecture.yaml`) |
+| `design/game-brief.md` format check | **NOT ASSESSED** — the file does not exist, so the six-field check could not run. This is not a pass. |
+| v1.0 migration check (2g) | Ran. Nothing to do (`project.yaml` exists, no legacy files, dry run: "Nothing to do"). |
+| Engine reference (`docs/engine-reference/web/VERSION.md`) | Present. |
+| Project config (2f) | Ran. Gaps below. |
+| GDD / ADR / systems-index / story audits | **Skipped by design** at `workflow: minimal`. None of these artifacts exist. |
+| TR registry, control manifest, sprint status, stage file, traceability | **Skipped by design** at `workflow: minimal`. `docs/architecture/tr-registry.yaml` exists but was not audited. |
+| `docs/master/MASTER_*.md` (22 files) | **Not audited** — not a template artifact type, so there is no format to check against. |
 
-Gap counts: **BLOCKING 0 · HIGH 2 · MEDIUM 2 · LOW 2**
-
-Nota: o passo de shell embutido do `/adopt` não rodou nesta sessão (pasta não confiável); a auditoria leu os arquivos diretamente.
+Review mode resolves to `solo` — from `modes.rigor`, unless something pins it.
+To change depth, change `modes.rigor`, or pin it on purpose with
+`/project-settings --local modes.review_mode=<full|lean|solo>`.
 
 ---
 
 ## Step 1: Fix Blocking Gaps
 
-Nenhuma lacuna bloqueante.
+None found. (Note: the brief's format check is NOT ASSESSED — see Step 2.)
 
 ---
 
 ## Step 2: Fix High-Priority Gaps
 
-### 2.1 Motor não configurado
+### 2.1 Engine not configured
+`project.yaml` has no `engine` block, and `.claude/docs/technical-preferences.md`
+still reads `[TO BE CONFIGURED]` for Engine, Language, Rendering, Physics and
+Framework. Engine-aware skills have no configured engine to read.
+Context from `CLAUDE.md`: Web — `public/game.html` plus global scripts in
+`public/js/`; React/TypeScript in `src/` only embeds the game in an iframe.
+**Fix**: `/setup-engine`
+**Time**: 15 min
+- [x] `engine.name` / `version` / `language` set in `project.yaml` (done 2026-12-20 via `/setup-engine`; `rendering` and `physics` deliberately not written — `package.json` is the record)
 
-**Problema**: `project.yaml` não tem bloco `engine:` e `.claude/docs/technical-preferences.md` está todo em `[TO BE CONFIGURED]`, então skills que leem `engine.*` não sabem que o jogo é Web.
-**Fix**: `/setup-engine` escolhendo **Web** (Vite + TypeScript/JavaScript, Canvas/DOM, sem física). Ele grava `project.yaml` e `technical-preferences.md`.
-**Time**: 5 min
-- [ ] `engine.name: Web` e demais campos preenchidos
-
-### 2.2 `design/game-brief.md` ausente
-
-**Problema**: no nível `minimal` o brief é o único registro de design; sem ele `/create-stories` e `/next-step` não têm base.
-**Fix**: `/reverse-document` (ou escrever a partir de `.claude/docs/templates/game-brief.md`) usando `UVP_V5_EXECUTION_MANIFEST.md` e `docs/master/MASTER_SYSTEMS_AND_MECHANICS.md` como fonte. Não reescrever os documentos de `docs/master/`, só resumir no brief.
+### 2.2 No game brief
+`design/game-brief.md` does not exist. At `minimal` it is the design record, so
+nothing records the core loop, features or build order. Its format check is
+**NOT ASSESSED** until it exists.
+**Fix**: `/brainstorm` or `/prototype` (or `/reverse-document` to write it from the existing game). Template: `.claude/docs/templates/game-brief.md`
 **Time**: 30 min
-- [ ] `design/game-brief.md` com os seis campos obrigatórios preenchidos
+- [ ] `design/game-brief.md` created
+- [ ] Re-run `/adopt gdds` to assess the brief's six required fields
 
 ---
 
 ## Step 3: Bootstrap Infrastructure
 
-Not on the minimal path — the brief's build order is the plan. Next: `/create-stories` (or `/dev-story` once stories exist).
+Not on the minimal path — the brief's build order is the plan. Next:
+`/create-stories` (or `/dev-story` once stories exist).
 
 ---
 
 ## Step 4: Medium-Priority Gaps
 
-### 4.1 Convenções de nome e orçamento de performance vazios
-
-**Problema**: `naming.*` e `performance.*` não existem no `project.yaml` (nem no fallback).
-**Fix**: `/project-settings naming.<chave>=<valor>` e `performance.<chave>=<valor>`, registrando o que o código já usa (por exemplo, namespaces `UVP_*` em MAIÚSCULAS, arquivos `NN-nome.js`).
-**Time**: 15 min
-- [ ] naming configurado
-- [ ] performance configurado
-
-### 4.2 Rigor nunca definido por `/start`
-
-**Problema**: sem `modes.rigor`, o projeto fica em `minimal`. Para usar GDDs, ADRs, TR-IDs e sprints (`/architecture-review`, `/create-control-manifest`, `/sprint-plan`), o rigor precisa subir.
-**Fix**: `/start` (ou `/project-settings modes.rigor=standard`). Depois, rodar `/adopt` de novo: os itens do Step 3 passam a valer.
+### 4.1 `naming.*` not configured
+Neither `project.yaml` nor technical-preferences.md has naming conventions.
+**Fix**: `/project-settings naming.<key>=<value>` or edit `project.yaml`
 **Time**: 5 min
-- [ ] decisão sobre o rigor tomada
+- [x] naming conventions set
+
+### 4.2 `performance.*` not configured
+No performance budgets in either source.
+**Fix**: `/project-settings performance.<key>=<value>` or edit `project.yaml`
+**Time**: 5 min
+- [x] performance budgets set
 
 ---
 
 ## Step 5: Optional Improvements
 
-### 5.1 Forbidden Patterns e Allowed Libraries vazios
-
-**Fix**: preencher em `.claude/docs/technical-preferences.md` (por exemplo, proibir novas mutações diretas de `state.` fora do `UVP_TRANSACTION_ENGINE`).
-**Time**: 10 min
-- [ ] listas preenchidas
-
-### 5.2 Testes fora da pasta do template
-
-**Problema**: os testes reais estão em `scripts/test-*.mjs` (rodados com `node`), não em `tests/unit/` (Vitest) nem `tests/integration/` (Playwright), e `package.json` não tem script `test`. Só afeta `/test-setup`, `/smoke-check` e `/regression-suite`.
-**Fix**: `/test-setup` quando quiser adotar Vitest; até lá, documentar o comando atual.
-**Time**: 1 session
-- [ ] decisão sobre a pasta de testes
+### 5.1 Forbidden Patterns / Allowed Libraries empty
+Both lists live only in technical-preferences.md and start empty by design.
+**Time**: 5 min
+- [ ] populate if the project has rules to enforce
 
 ---
 
 ## What to Expect from Existing Stories
 
-Não há histórias. Quando forem criadas, as checagens novas (TR-ID, manifest version) passam automaticamente se os campos faltarem.
+No stories exist. If you add some later, template format checks auto-pass when
+the newer fields are absent. Do not regenerate stories that are in progress or done.
 
 ---
 
 ## Re-run
 
-Run `/adopt` again after completing Step 2 (e depois de qualquer mudança de rigor) to verify all high gaps are resolved. The new run will reflect the current state of the project.
+Run `/adopt` again after completing Step 2 to verify all blocking and high gaps
+are resolved. The new run will reflect the current state of the project.

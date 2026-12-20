@@ -44,8 +44,10 @@ naming:
   constants: SCREAMING_SNAKE
   signals: on_event_name
   files: kebab-case
+  scenes: snake_case
 
 commands:
   build: "bun run build"
   run: "bun run dev"
   smoke: "bun run build"
+  # test: not set - no `test` script. Checks that run tests read NOT ASSESSED.

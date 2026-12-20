@@ -11,41 +11,41 @@
 ## Engine & Language
 
 - **Engine**: Web (Vite 8.4.4)
-- **Language**: JavaScript (jogo em `public/`); TypeScript no wrapper `src/` e em `server.ts`
-- **Rendering**: [TO BE CONFIGURED]
-- **Physics**: [TO BE CONFIGURED]
+- **Language**: TypeScript (React wrapper, `server.ts`); the game itself is JavaScript in `public/js/`
+- **Rendering**: Not recorded — `package.json` is the record of what the game uses
+- **Physics**: Not recorded — `package.json` is the record of what the game uses
 
 ## Input & Platform
 
 <!-- Written by /setup-engine. Read by /ux-design, /ux-review, /test-setup, /team-ui, and /dev-story -->
 <!-- to scope interaction specs, test helpers, and implementation to the correct input methods. -->
 
-- **Target Platforms**: [TO BE CONFIGURED — e.g., PC, Console, Mobile, Web]
-- **Input Methods**: [TO BE CONFIGURED — e.g., Keyboard/Mouse, Gamepad, Touch, Mixed]
-- **Primary Input**: [TO BE CONFIGURED — the dominant input for this game]
-- **Gamepad Support**: [TO BE CONFIGURED — Full / Partial / None]
-- **Touch Support**: [TO BE CONFIGURED — Full / Partial / None]
-- **Platform Notes**: [TO BE CONFIGURED — any platform-specific UX constraints]
+- **Target Platforms**: Web
+- **Input Methods**: Touch (primary)
+- **Primary Input**: Touch
+- **Gamepad Support**: Partial
+- **Touch Support**: Partial
+- **Platform Notes**: Mobile and desktop browsers. Genre not yet established (no brief): revisit Primary Input with /project-settings once `design/game-brief.md` exists.
 
 ## Naming Conventions
 
-- **Classes**: PascalCase (`GameHook`); namespaces globais do jogo em SCREAMING_SNAKE com prefixo `UVP_` (`UVP_EVENT_BUS`)
-- **Variables**: camelCase (`worldDay`, `newState()`)
+- **Classes**: PascalCase (types and interfaces too)
+- **Variables**: camelCase (functions too)
 - **Signals/Events**: handlers `on<Event>`
-- **Files**: kebab-case; scripts do jogo com prefixo de ordem de carga (`01-state-and-world-catalogs.js`)
-- **Scenes/Prefabs**: [TO BE CONFIGURED]
-- **Constants**: SCREAMING_SNAKE (`STEP`)
+- **Files**: kebab-case in `public/js/` (numbered prefix, e.g. `04-core-engines.js`); `src/` uses camelCase modules (`narrativeService.ts`) and PascalCase React components (`App.tsx`)
+- **Scenes/Prefabs**: N/A (web)
+- **Constants**: SCREAMING_SNAKE
 
 ## Performance Budgets
 
-- **Target Framerate**: [TO BE CONFIGURED]
-- **Frame Budget**: [TO BE CONFIGURED]
-- **Draw Calls**: [TO BE CONFIGURED]
+- **Target Framerate**: 60 fps
+- **Frame Budget**: 16.6 ms
+- **Draw Calls**: 500 draw operations per frame (starting default, tunable; not a sourced limit)
 - **Memory Ceiling**: [TO BE CONFIGURED]
 
 ## Testing
 
-- **Framework**: [TO BE CONFIGURED]
+- **Framework**: Node's built-in `node:test` (2 test files in `src/server/`); no `test` script exists yet, so test checks read NOT ASSESSED
 - **Minimum Coverage**: [TO BE CONFIGURED]
 - **Required Tests**: Balance formulas, gameplay systems, networking (if applicable)
 
@@ -70,12 +70,12 @@
 <!-- Read by /code-review, /architecture-decision, /architecture-review, and team skills -->
 <!-- to know which specialist to spawn for engine-specific validation. -->
 
-- **Primary**: [TO BE CONFIGURED — run /setup-engine]
-- **Language/Code Specialist**: [TO BE CONFIGURED]
-- **Shader Specialist**: [TO BE CONFIGURED]
-- **UI Specialist**: [TO BE CONFIGURED]
-- **Additional Specialists**: [TO BE CONFIGURED]
-- **Routing Notes**: [TO BE CONFIGURED]
+- **Primary**: none — Web has no engine specialist agent
+- **Language/Code Specialist**: lead-programmer
+- **Shader Specialist**: lead-programmer
+- **UI Specialist**: lead-programmer
+- **Additional Specialists**: none
+- **Routing Notes**: Engine work and API checks go to `lead-programmer` against `docs/engine-reference/web/`.
 
 ### File Extension Routing
 
@@ -84,9 +84,9 @@
 
 | File Extension / Type | Specialist to Spawn |
 |-----------------------|---------------------|
-| Game code (primary language) | [TO BE CONFIGURED] |
-| Shader / material files | [TO BE CONFIGURED] |
-| UI / screen files | [TO BE CONFIGURED] |
-| Scene / prefab / level files | [TO BE CONFIGURED] |
-| Native extension / plugin files | [TO BE CONFIGURED] |
+| Game code (primary language) | lead-programmer |
+| Shader / material files | lead-programmer |
+| UI / screen files | lead-programmer |
+| Scene / prefab / level files | lead-programmer |
+| Native extension / plugin files | lead-programmer |
 | General architecture review | Primary |
