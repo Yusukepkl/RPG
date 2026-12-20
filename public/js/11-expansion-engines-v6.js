@@ -124,6 +124,7 @@
         idempotencyKey: cfg.idempotencyKey || null,
         correlationId: cfg.correlationId || null,
         strictPersist: cfg.strictPersist === true,
+        persist: cfg.persist !== false,
         throwOnResultFalse: true,
         execute: (tx) => {
           lastOut = fn(tx);
@@ -1111,9 +1112,18 @@
   // ---------------------------------------------------------------------------
   // 6. UVP_ECON_ENGINE (P2 — SEA_ECONOMY_MULTIPLIERS, ORG-001, ORG-003, ITEM-015)
   // ---------------------------------------------------------------------------
+  /**
+   * Passo diário da economia (estoques e preços das ilhas, calor do contrabando).
+   * Dentro de `advanceDays` entra na transação do dia; chamado sozinho abre a sua.
+   * @param {number} day dia do mundo usado na semente determinística
+   */
   function stepEconDay(day) {
     const v = ensureState();
     if (!v) return;
+    return runTx('Passo diário da economia (dia ' + day + ')', ['UVP_ECON_ENGINE'], () => stepEconDayBody(v, day), { persist: false });
+  }
+
+  function stepEconDayBody(v, day) {
     Object.values(v.econ.islands).forEach((isl, idx) => {
       const drift = (Math.floor(detRand('econ|' + isl.locId + '|' + day + '|' + idx) * 7) - 3);
       isl.stocks.water = clamp(isl.stocks.water + drift, 10, 100);
@@ -1124,6 +1134,7 @@
       isl.priceMod = Number((scarcityMod * strikeMod).toFixed(2));
     });
     v.econ.contrabandHeat = clamp(v.econ.contrabandHeat - 1, 0, 100);
+    return { ok: true, day };
   }
 
   function getIslandEconomy(locId) {
@@ -1237,17 +1248,26 @@
   // ---------------------------------------------------------------------------
   // 7. UVP_CRAFT_ENGINE (P2 — Desgaste, Receitas Multiculturais & Manopla 1/1)
   // ---------------------------------------------------------------------------
+  /**
+   * Desgasta uma parte do navio. Roda dentro de transação: chamada solta abre
+   * a sua; chamada de dentro de outra (combate, viagem) entra na transação dela.
+   * @param {'hull'|'weapons'|'rigging'} part
+   * @param {number} amount pontos de desgaste (mínimo 1)
+   */
   function applyWear(part, amount) {
     const v = ensureState();
     if (!v) return;
     const key = ['hull', 'weapons', 'rigging'].includes(part) ? part : 'hull';
-    v.craft.wear[key] = clamp(v.craft.wear[key] - Math.max(1, Number(amount || 3)), 10, 100);
-    if (key === 'hull') {
-      if (state.meta && typeof state.meta.hull === 'number') {
-        state.meta.hull = Math.min(state.meta.hull, v.craft.wear.hull);
+    return runTx('Desgaste de ' + key, ['UVP_CRAFT_ENGINE'], () => {
+      v.craft.wear[key] = clamp(v.craft.wear[key] - Math.max(1, Number(amount || 3)), 10, 100);
+      if (key === 'hull') {
+        if (state.meta && typeof state.meta.hull === 'number') {
+          state.meta.hull = Math.min(state.meta.hull, v.craft.wear.hull);
+        }
+        if (window.UVP_WORLD_SYNC) window.UVP_WORLD_SYNC.syncShipHull('craft');
       }
-      if (window.UVP_WORLD_SYNC) window.UVP_WORLD_SYNC.syncShipHull('craft');
-    }
+      return { ok: true, part: key, wear: v.craft.wear[key] };
+    }, { persist: false });
   }
 
   function repairPart(part) {
