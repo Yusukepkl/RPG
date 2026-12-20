@@ -190,10 +190,20 @@ Sangue por azul `#5AA9E6` e laranja `#F08A3C`, porque todo o resto já tem texto
 - **Peso:** ícone SVG até 4 KB; retrato até 60 KB; o jogo inteiro roda no celular
   (PlayDrop), então cada imagem conta.
 - **Fontes:** só pelo Google Fonts num único `<link>` com as três famílias.
-- **Aplicação:** `tokens.css` é a fonte da verdade. Ligar no jogo significa trocar os
-  quatro blocos `:root` de `public/game.html` por ele e apontar as classes antigas
-  para os tokens novos. Isso mexe no CSS que a auditoria (PR 7) está mudando, então
-  só entra combinado com ela.
+- **Aplicação (2026-12-20):** `tokens.css` é a fonte da verdade e está copiado no
+  topo do `<style>` de `public/game.html` (bloco `UVP_BRAND_TOKENS`). Os blocos
+  `:root` antigos passaram a apontar para ele, sem renomear variável nem classe.
+  Como os renderizadores de `public/js` montam o HTML com classes do Tailwind, o
+  `tailwind.config` do `game.html` troca as famílias `slate` (mar e convés),
+  `amber` (latão), `sky` (maré) e `rose` (sangue). As fontes ficaram num único
+  `<link>` (Cinzel, Inter, Source Serif 4). Evidência em
+  `production/qa/evidence/2026-12-20-identidade-*.png`.
+- **Falta (depende de `public/js`, combinar com a auditoria):** a narração da cena
+  ainda usa Inter, porque o parágrafo do narrador não tem uma classe própria para
+  receber Source Serif 4 (`--uvp-font-narration`); `emerald` e `violet` seguem nas
+  cores padrão do Tailwind; o `UVP_VISUAL_DIRECTOR_V3` ainda não lê os tokens de
+  região; e o cabeçalho no celular esconde parte das abas atrás do nome do jogo
+  (já acontecia antes desta mudança).
 
 ## 9. Reference Direction
 

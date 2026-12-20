@@ -6,8 +6,8 @@
   "updatedAt": "2026-12-19T13:25:41.266Z",
   "installedComponents": {
     "public/game.html": {
-      "sha256": "ad8e55433cc4c0c75e34d0064c6c4734f2403d8e848283176248e1a87326abbe",
-      "size": 56022
+      "sha256": "19dbe59176479c8345c05e2738c03661c82e65d9dfe6db0862895a3facd1a546",
+      "size": 60741
     },
     "src/App.tsx": {
       "sha256": "6e6ed10911fe2d8196167a22c11ee42ef11a7822ece197fa2127ac7cf049d754",
