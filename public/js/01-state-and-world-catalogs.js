@@ -981,6 +981,89 @@ function openModal(title, html) {
 }
 
 let state = loadState();
+
+// === RELÓGIO ÚNICO DO MUNDO (UVP_CLOCK) ===
+// Há um só dia no jogo, guardado em state.enginesV6.worldSim.day.
+// state.worldDay continua existindo para o código antigo e para os saves, mas é um
+// apelido: ler devolve o dia do relógio e escrever grava no relógio.
+// Avançar o tempo é feito só por UVP_WORLD_SIM.advanceDays(n, motivo) (módulo 11);
+// pulseLivingWorld (04) apenas chama advanceDays(1).
+const UVP_CLOCK = (function createUvpClock() {
+  // Dia guardado aqui enquanto state.enginesV6 ainda não existe (início do jogo, saves antigos).
+  let fallbackDay = 1;
+
+  function normalizeDay(n) {
+    const d = Math.floor(Number(n));
+    return Number.isFinite(d) && d >= 1 ? d : 1;
+  }
+
+  function simClockOf(target) {
+    const v6 = target && target.enginesV6;
+    return v6 && v6.worldSim && typeof v6.worldSim === 'object' ? v6.worldSim : null;
+  }
+
+  /**
+   * Instala state.worldDay como apelido do relógio único. Idempotente: pode ser
+   * chamado de novo se algum código tiver apagado a propriedade.
+   * @param {object} target o objeto de estado do jogo
+   * @returns {boolean} true se o apelido está instalado
+   */
+  function install(target) {
+    if (!target || typeof target !== 'object') return false;
+    const desc = Object.getOwnPropertyDescriptor(target, 'worldDay');
+    if (desc && typeof desc.get === 'function' && desc.get.__uvpClock) return true;
+    const current = desc && 'value' in desc ? desc.value : undefined;
+    const ws0 = simClockOf(target);
+    // Saves antigos podem ter os dois dias diferentes: vale o maior.
+    fallbackDay = Math.max(normalizeDay(current), ws0 && typeof ws0.day === 'number' ? normalizeDay(ws0.day) : 1);
+    if (ws0) ws0.day = fallbackDay;
+    const getter = function () {
+      const ws = simClockOf(target);
+      if (!ws) return fallbackDay;
+      // Um save carregado por Object.assign grava worldDay antes de trocar enginesV6;
+      // se o relógio novo ficou para trás, alinha pelo maior.
+      if (typeof ws.day !== 'number' || !Number.isFinite(ws.day) || ws.day < fallbackDay) ws.day = fallbackDay;
+      fallbackDay = ws.day;
+      return ws.day;
+    };
+    getter.__uvpClock = true;
+    Object.defineProperty(target, 'worldDay', {
+      configurable: true,
+      enumerable: true,
+      get: getter,
+      set(n) {
+        fallbackDay = normalizeDay(n);
+        const ws = simClockOf(target);
+        if (ws) ws.day = fallbackDay;
+      }
+    });
+    return true;
+  }
+
+  /** @returns {number} o dia atual do mundo (1 ou mais) */
+  function getDay() {
+    if (typeof state === 'undefined' || !state) return fallbackDay;
+    install(state);
+    return state.worldDay;
+  }
+
+  /**
+   * Define o dia diretamente. Só para reinício de campanha, testes e migração:
+   * para o tempo passar, use UVP_WORLD_SIM.advanceDays.
+   * @param {number} n novo dia (mínimo 1)
+   */
+  function setDay(n) {
+    if (typeof state === 'undefined' || !state) { fallbackDay = normalizeDay(n); return fallbackDay; }
+    install(state);
+    state.worldDay = n;
+    return state.worldDay;
+  }
+
+  return Object.freeze({ install, getDay, setDay });
+})();
+UVP_CLOCK.install(state);
+if (typeof window !== 'undefined') window.UVP_CLOCK = UVP_CLOCK;
+
 const ALL_ISLANDS = generateIslandsCatalog(); // 2.200 exact records
 let codexFilter = { sea: 'Todas', culture: 'Todas', kind: 'Todas', tier: 'Todos', q: '', page: 1 };
 let speechSynthState = { playing: false, paused: false, rate: 1, index: 0, chunks: [] };

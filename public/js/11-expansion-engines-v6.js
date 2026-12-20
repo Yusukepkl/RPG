@@ -379,10 +379,9 @@
     if (!v.mysteries || !Object.keys(v.mysteries).length) v.mysteries = def.mysteries;
     if (!v.worldSim.events || !Object.keys(v.worldSim.events).length) v.worldSim.events = def.worldSim.events;
     if (!v.craft.gauntlet) v.craft.gauntlet = def.craft.gauntlet;
-    // Always mirror current campaign day without touching locked ages
-    if (typeof state.worldDay === 'number' && state.worldDay > v.worldSim.day) {
-      v.worldSim.day = state.worldDay;
-    }
+    // Relógio único: state.worldDay é apelido de v.worldSim.day (UVP_CLOCK, módulo 01).
+    // Reinstalar é idempotente e alinha saves antigos em que os dois dias divergiam.
+    if (typeof UVP_CLOCK !== 'undefined') UVP_CLOCK.install(state);
     return v;
   }
 
@@ -461,23 +460,38 @@
     return { ok: true, eventId: evtId, offScreen: !playerPresent, headline };
   }
 
-  function advanceDays(days, reason) {
+  /**
+   * Único comando de tempo do jogo: avança o relógio mundial em `days` dias.
+   * Cada dia roda, nesta ordem: eventos EVT-xxx do motor v6, NPCs autônomos,
+   * economia, viagem e os efeitos do mundo vivo (facções, bandos rivais, assentos
+   * de título, notícias; stepLivingWorldDay do módulo 04). No fim, um único
+   * WORLD_DAYS_ADVANCED { days, day } sai no UVP_EVENT_BUS; ouvintes (sincronização,
+   * passo do mundo V3, recuperação) reagem a ele.
+   * @param {number} days quantos dias (1 a 30)
+   * @param {string} reason motivo, também usado como rótulo de origem
+   * @param {{skipVoyageIfSceneAdvanced?: boolean}} [opts] opções; o pulso de cena
+   *   pula o passo de viagem se a cena já moveu o navio
+   * @returns {{ok: boolean, day: number, daysAdvanced: number}} resultado
+   */
+  function advanceDays(days, reason, opts) {
     const v = ensureState();
     if (!v) return { ok: false, msg: 'Estado indisponível.' };
     const gate = rulesGateCheck('Avançar dias no relógio mundial', { reason: reason || 'world-sim' });
     if (!gate.allowed) return { ok: false, msg: gate.reason || 'Bloqueado pelas regras.' };
 
+    const cfg = opts || {};
     const count = clamp(parseInt(days, 10) || 1, 1, 30);
+    const label = String(reason || 'Avanço autônomo');
     const eventsTriggered = [];
     const voyageNotes = [];
     const npcNotes = [];
+    const livingDays = [];
 
-    return runTx('Avançar relógio mundial (+' + count + 'd)', ['UVP_WORLD_SIM', 'UVP_NPC_BRAIN', 'UVP_ECON_ENGINE', 'UVP_VOYAGE_ENGINE'], (tx) => {
+    return runTx('Avançar relógio mundial (+' + count + 'd)', ['UVP_WORLD_SIM', 'UVP_NPC_BRAIN', 'UVP_ECON_ENGINE', 'UVP_VOYAGE_ENGINE', 'UVP_SYSTEMIC_ENGINES'], (tx) => {
       for (let i = 0; i < count; i++) {
         v.worldSim.day += 1;
         v.worldSim.tickCount += 1;
-        v.worldSim.lastReason = String(reason || 'Avanço autônomo');
-        if (typeof state.worldDay === 'number') state.worldDay = v.worldSim.day;
+        v.worldSim.lastReason = label;
         // Preserve locked ages invariant strictly
         if (typeof enforceLockedAges === 'function') enforceLockedAges();
 
@@ -497,16 +511,29 @@
         // 3. Shift island stocks & prices
         window.UVP_ECON_ENGINE.stepDay(v.worldSim.day);
 
-        // 4. Advance active voyage if sailing
-        if (v.voyage.active) {
+        // 4. Advance active voyage if sailing (o pulso de cena não move o navio duas vezes)
+        const curSceneNum = (typeof state !== 'undefined' && state && state.meta) ? state.meta.sceneNumber : -1;
+        const sceneAlreadyMoved = cfg.skipVoyageIfSceneAdvanced && i === 0 && v.voyage && v.voyage._lastSceneAdvanced === curSceneNum;
+        if (v.voyage.active && !sceneAlreadyMoved) {
           const vr = window.UVP_VOYAGE_ENGINE.advanceVoyageDay();
           if (vr && vr.msg) voyageNotes.push(vr.msg);
+        }
+
+        // 5. Mundo vivo: facções, bandos rivais, assentos de título, motores sistêmicos
+        if (typeof stepLivingWorldDay === 'function') {
+          livingDays.push(stepLivingWorldDay(label, tx));
         }
       }
 
       recordCauseSafe('WORLD_DAYS_ADVANCED', `Relógio mundial avançou +${count}d (Dia ${v.worldSim.day})`, v.worldSim.day, [], ['UVP_WORLD_SIM', 'UVP_NPC_BRAIN', 'UVP_ECON_ENGINE', 'UVP_VOYAGE_ENGINE']);
-      if (tx) tx.queueEvent('WORLD_DAYS_ADVANCED', { days: count, day: v.worldSim.day, eventsCount: eventsTriggered.length }, { sourceEngine: 'UVP_WORLD_SIM' });
-      else safeSave();
+      const evtPayload = { days: count, day: v.worldSim.day, eventsCount: eventsTriggered.length, reason: label };
+      if (tx) tx.queueEvent('WORLD_DAYS_ADVANCED', evtPayload, { sourceEngine: 'UVP_WORLD_SIM' });
+      else {
+        if (window.UVP_EVENT_BUS && typeof window.UVP_EVENT_BUS.emit === 'function') {
+          window.UVP_EVENT_BUS.emit('WORLD_DAYS_ADVANCED', evtPayload, { sourceEngine: 'UVP_WORLD_SIM' });
+        }
+        safeSave();
+      }
       safeUpdateHeader();
       return {
         ok: true,
@@ -514,7 +541,8 @@
         daysAdvanced: count,
         eventsTriggered,
         npcNotes: npcNotes.slice(0, 6),
-        voyageNotes
+        voyageNotes,
+        livingWorld: livingDays.filter(Boolean)
       };
     });
   }
@@ -1839,30 +1867,13 @@
   // ---------------------------------------------------------------------------
   // ORQUESTRADOR UNIFICADO (UVP_ENGINES_V6)
   // ---------------------------------------------------------------------------
+  /**
+   * Nome antigo do passo diário. O dia agora só anda por advanceDays (relógio único);
+   * isto equivale a um pulso de 1 dia e fica por compatibilidade.
+   * @param {string} sourceLabel origem do pulso
+   */
   function stepOnWorldPulse(sourceLabel) {
-    const v = ensureState();
-    if (!v) return null;
-    const targetDay = (typeof state !== 'undefined' && state && typeof state.worldDay === 'number')
-      ? state.worldDay
-      : v.worldSim.day;
-    v.worldSim.day = targetDay;
-    v.worldSim.tickCount += 1;
-    v.worldSim.lastReason = String(sourceLabel || 'Pulso do Mundo Vivo');
-    if (typeof enforceLockedAges === 'function') enforceLockedAges();
-    const eventsTriggered = [];
-    Object.keys(v.worldSim.events).forEach(evId => {
-      const es = v.worldSim.events[evId];
-      if (es.status === 'pendente' && v.worldSim.day >= es.triggerDay) {
-        const r = triggerEvent(evId, {});
-        if (r.ok) eventsTriggered.push(r);
-      }
-    });
-    const npcRes = window.UVP_NPC_BRAIN.stepDay(v.worldSim.day);
-    window.UVP_ECON_ENGINE.stepDay(v.worldSim.day);
-    const curSceneNum = (typeof state !== 'undefined' && state && state.meta) ? state.meta.sceneNumber : -1;
-    const alreadyAdvancedThisScene = v.voyage && v.voyage._lastSceneAdvanced === curSceneNum;
-    const voyageNote = (v.voyage.active && !alreadyAdvancedThisScene) ? window.UVP_VOYAGE_ENGINE.advanceVoyageDay() : null;
-    return { ok: true, day: v.worldSim.day, eventsTriggered, npcNotes: (npcRes && npcRes.notes) || [], voyageNote };
+    return advanceDays(1, sourceLabel || 'Pulso do Mundo Vivo');
   }
 
   function stepOnScene(sceneNumber, label, meta) {

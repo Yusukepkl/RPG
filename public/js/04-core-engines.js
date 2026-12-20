@@ -1,14 +1,14 @@
 // === UVP MODULE 04: MOTORES CENTRAIS (MUNDO VIVO, QUERIES, MEMÓRIA, UPDATE & REGISTRO DE PODERES) ===
-function pulseLivingWorld(sourceLabel = 'manual') {
-  const tc = ensureTimeControl();
-  const src = String(sourceLabel || '');
-  const isAuthorized = src === 'manual-autorizado' || src === 'autorizado-jogador' || src.startsWith('sim-v3-');
-  if (tc.manualOnly && !isAuthorized) {
-    enforceLockedAges();
-    return { blockedByTimeLock: true, day: state.worldDay };
-  }
-  const runPulseTx = (tx) => {
-  state.worldDay += 1;
+/**
+ * Efeitos do mundo vivo para o dia que acabou de começar: facções, bandos rivais,
+ * 600 tripulações, assentos de título, notícias, juros, motores sistêmicos e evento
+ * aleatório a cada 3 dias. NÃO avança o relógio: quem chama é
+ * UVP_WORLD_SIM.advanceDays (módulo 11), uma vez por dia, dentro da transação dele.
+ * @param {string} sourceLabel origem do avanço (ex.: 'automático', 'cena 12', 'Mesa Mestre')
+ * @param {object|null} tx transação corrente (para enfileirar eventos no UVP_EVENT_BUS)
+ * @returns {{ok: boolean, worldDay: number, fac: string, triggeredRandom?: boolean}}
+ */
+function stepLivingWorldDay(sourceLabel = 'manual', tx = null) {
   enforceLockedAges();
   // Pick a random faction/culture event
   const ev = WORLD_TICK_EVENTS[(state.worldDay + state.factions.length) % WORLD_TICK_EVENTS.length];
@@ -251,12 +251,8 @@ function pulseLivingWorld(sourceLabel = 'manual') {
     if (window.UVP_SYSTEMIC_ENGINES && typeof window.UVP_SYSTEMIC_ENGINES.stepOnWorldPulse === 'function') {
       window.UVP_SYSTEMIC_ENGINES.stepOnWorldPulse(sourceLabel);
     }
-    if (window.UVP_ENGINES_V6 && typeof window.UVP_ENGINES_V6.stepOnWorldPulse === 'function') {
-      window.UVP_ENGINES_V6.stepOnWorldPulse(sourceLabel);
-    }
-    if (window.UVP_CAUSAL_BUS && typeof window.UVP_CAUSAL_BUS.stepCausalWorldV3 === 'function') {
-      window.UVP_CAUSAL_BUS.stepCausalWorldV3('pulse', null, { viaUnified: true, correlationId: pulseCorrId });
-    }
+    // Motores v6 e passo do mundo V3 não são chamados daqui: o v6 roda no próprio
+    // advanceDays e o V3 ouve WORLD_DAY_STARTED no UVP_EVENT_BUS (módulo 09).
     if (window.UVP_LORE_ATLAS && typeof window.UVP_LORE_ATLAS.revealByContext === 'function') {
       if (sourceLabel === 'manual-autorizado' || String(sourceLabel || '').startsWith('sim-v3-')) {
         window.UVP_LORE_ATLAS.revealByContext({ source: 'Jornal do Morgans (tempo autorizado)' });
@@ -283,10 +279,13 @@ function pulseLivingWorld(sourceLabel = 'manual') {
         engines: ['UVP_WORLD_SIM', 'UVP_SYSTEMIC_ENGINES', 'UVP_ENGINES_V6']
       });
     }
+    const dayPayload = { day: state.worldDay || 1, source: sourceLabel };
     if (tx) {
-      tx.queueEvent('WORLD_PULSE_COMPLETED', { day: state.worldDay || 1, source: sourceLabel }, { sourceEngine: 'UVP_WORLD_SIM', correlationId: pulseCorrId });
+      tx.queueEvent('WORLD_DAY_STARTED', dayPayload, { sourceEngine: 'UVP_WORLD_SIM', correlationId: pulseCorrId + '-START' });
+      tx.queueEvent('WORLD_PULSE_COMPLETED', dayPayload, { sourceEngine: 'UVP_WORLD_SIM', correlationId: pulseCorrId });
     } else if (window.UVP_EVENT_BUS && typeof window.UVP_EVENT_BUS.emit === 'function') {
-      window.UVP_EVENT_BUS.emit('WORLD_PULSE_COMPLETED', { day: state.worldDay || 1, source: sourceLabel }, { sourceEngine: 'UVP_WORLD_SIM', correlationId: pulseCorrId });
+      window.UVP_EVENT_BUS.emit('WORLD_DAY_STARTED', dayPayload, { sourceEngine: 'UVP_WORLD_SIM', correlationId: pulseCorrId + '-START' });
+      window.UVP_EVENT_BUS.emit('WORLD_PULSE_COMPLETED', dayPayload, { sourceEngine: 'UVP_WORLD_SIM', correlationId: pulseCorrId });
     }
     if (window.UVP_MEGA_UPGRADE && typeof window.UVP_MEGA_UPGRADE.applyVisualAtmosphere === 'function') {
       window.UVP_MEGA_UPGRADE.applyVisualAtmosphere();
@@ -303,22 +302,37 @@ function pulseLivingWorld(sourceLabel = 'manual') {
   }
 
   addLedger('MUNDO', `Dia ${state.worldDay} (${sourceLabel}): ${ev.fac} avançou; notícia acumulada no Morgans e rumor distorcido.`);
-  if (!tx && typeof saveState === 'function') saveState();
   return { ok: true, worldDay: state.worldDay, fac: ev.fac };
-  };
+}
 
+/**
+ * Pulso do mundo vivo: avança 1 dia respeitando a trava de tempo manual.
+ * É só uma porta de entrada para UVP_WORLD_SIM.advanceDays(1), o único comando
+ * de tempo; por isso o botão da Mesa e o pulso dão o mesmo resultado.
+ * @param {string} sourceLabel origem ('automático', 'manual-autorizado', 'cena N'...)
+ * @returns {{ok: boolean, worldDay: number, fac?: string, triggeredRandom?: boolean}}
+ */
+function pulseLivingWorld(sourceLabel = 'manual') {
+  const tc = ensureTimeControl();
+  const src = String(sourceLabel || '');
+  const isAuthorized = src === 'manual-autorizado' || src === 'autorizado-jogador' || src.startsWith('sim-v3-');
+  if (tc.manualOnly && !isAuthorized) {
+    enforceLockedAges();
+    return { blockedByTimeLock: true, day: state.worldDay };
+  }
   let res;
-  if (typeof window !== 'undefined' && window.UVP_TRANSACTION_ENGINE && typeof window.UVP_TRANSACTION_ENGINE.run === 'function') {
-    const txRes = window.UVP_TRANSACTION_ENGINE.run({
-      name: 'Pulso do Mundo Vivo (' + sourceLabel + ')',
-      engines: ['UVP_WORLD_SIM', 'UVP_SYSTEMIC_ENGINES', 'UVP_ENGINES_V6'],
-      resources: ['world:clock'],
-      execute: runPulseTx
-    });
-    if (!txRes.ok) return { ok: false, rolledBack: Boolean(txRes.rolledBack), error: txRes.error };
-    res = txRes.result || { ok: true, worldDay: state.worldDay };
+  if (typeof window !== 'undefined' && window.UVP_WORLD_SIM && typeof window.UVP_WORLD_SIM.advanceDays === 'function') {
+    const adv = window.UVP_WORLD_SIM.advanceDays(1, src, { skipVoyageIfSceneAdvanced: true });
+    if (!adv || adv.ok === false) {
+      return { ok: false, rolledBack: Boolean(adv && adv.rolledBack), error: (adv && (adv.msg || adv.error)) || 'Avanço de dia recusado.' };
+    }
+    const living = (adv.livingWorld && adv.livingWorld[adv.livingWorld.length - 1]) || {};
+    res = Object.assign({ ok: true }, living, { worldDay: state.worldDay });
   } else {
-    res = runPulseTx(null);
+    // Sem o módulo 11 (testes isolados): avança o relógio aqui mesmo.
+    state.worldDay += 1;
+    res = stepLivingWorldDay(src, null);
+    if (typeof saveState === 'function') saveState();
   }
   if (!res.triggeredRandom) {
     updateHeader();
@@ -1215,7 +1229,7 @@ function fullRereadIntegration() {
     }
 
     // Verify 100-scene causal simulation keeps active state untouched
-    const sim = window.UVP_CAUSAL_BUS && window.UVP_CAUSAL_BUS.simulate100ScenesV3 ? window.UVP_CAUSAL_BUS.simulate100ScenesV3() : { ok: false };
+    const sim = window.UVP_WORLD_STEP_V3 && window.UVP_WORLD_STEP_V3.simulate100ScenesV3 ? window.UVP_WORLD_STEP_V3.simulate100ScenesV3() : { ok: false };
     const afterHash = sha256Hex(JSON.stringify(state || {}));
     const totalMs = Math.round((((typeof performance !== 'undefined' && performance.now) ? performance.now() : Date.now()) - t0) * 100) / 100;
     const integrityPreserved = baseHash === afterHash && errors === 0 && !!sim.ok;

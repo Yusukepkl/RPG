@@ -257,7 +257,7 @@
   }
 
   window.UVP_EVENT_BUS = Object.freeze({
-    version: '5.0.0',
+    version: '5.1.0',
     on,
     subscribe: on,
     off,
@@ -266,6 +266,17 @@
     getStats: getBusStats
   });
 
+  // Barramento único de domínio. Scripts carregados antes deste (01..09) não podem
+  // chamar UVP_EVENT_BUS.on na carga; eles deixam uma função em
+  // window.UVP_BUS_PENDING_SUBSCRIPTIONS, que é executada aqui uma vez.
+  (function drainPendingBusSubscriptions() {
+    const pending = Array.isArray(window.UVP_BUS_PENDING_SUBSCRIPTIONS) ? window.UVP_BUS_PENDING_SUBSCRIPTIONS : [];
+    window.UVP_BUS_PENDING_SUBSCRIPTIONS = { push: (fn) => { if (typeof fn === 'function') fn(window.UVP_EVENT_BUS); return 0; } };
+    pending.forEach(fn => {
+      try { if (typeof fn === 'function') fn(window.UVP_EVENT_BUS); } catch (err) { recordDiagError('BUS_SUBSCRIBE_ERR', String((err && err.message) || err), {}); }
+    });
+  })();
+
   // ---------------------------------------------------------------------------
   // 2. UVP_TRANSACTION_ENGINE — Transações Atômicas, Rollback & Versionamento
   // ---------------------------------------------------------------------------
@@ -273,7 +284,6 @@
   const activeTxLockResources = new Set();
   const activeTxStack = [];
   let nestedJoinCount = 0;
-  let legacyBridgeCount = 0;
 
   function createSnapshot(label) {
     const ti = ensureInfraState();
@@ -536,7 +546,6 @@
       rolledBack: txs.filter(t => t.status === 'ROLLED_BACK').length,
       snapshots: ti ? ti.snapshots.length : 0,
       nestedJoins: nestedJoinCount,
-      legacyBridged: legacyBridgeCount,
       activeDepth: activeTxStack.length
     };
   }
@@ -546,7 +555,6 @@
     run: runTransaction,
     isInTransaction: () => activeTxStack.length > 0,
     getActiveTxId: () => activeTxStack.length ? activeTxStack[activeTxStack.length - 1].txId : null,
-    recordLegacyBridge: () => { legacyBridgeCount += 1; return legacyBridgeCount; },
     createSnapshot,
     restoreSnapshot,
     getHistory: () => { const ti = ensureInfraState(); return ti ? ti.transactions.slice() : []; },
@@ -1535,16 +1543,25 @@
       if (!v6 || !v6.combat || !v6.combat.actorVitals) return 0;
       const ti = ensureInfraState();
       const deadMap = (ti && ti.deadActors) || {};
-      const heal = Math.max(10, Number(daysPassed || 1) * 25);
+      const days = Math.max(1, Number(daysPassed || 1));
+      // Ferida nova não cura na mesma passagem de dia em que foi notada: como toda
+      // cena avança 1 dia, sem isso o dano de um combate sumiria na própria cena.
+      const seen = ti ? (ti.woundsSeen && typeof ti.woundsSeen === 'object' ? ti.woundsSeen : (ti.woundsSeen = {})) : {};
       let healedCount = 0;
       Object.keys(v6.combat.actorVitals).forEach(aid => {
         if (deadMap[aid]) return;
         const vit = v6.combat.actorVitals[aid];
         if (!vit || vit.status === 'morto') return;
         if (vit.hp < vit.maxHp) {
-          vit.hp = Math.min(vit.maxHp, vit.hp + heal);
+          const healDays = seen[aid] ? days : days - 1;
+          seen[aid] = true;
+          if (healDays <= 0) return;
+          vit.hp = Math.min(vit.maxHp, vit.hp + Math.max(10, healDays * 25));
           if (vit.hp > 0 && vit.status === 'derrotado') vit.status = 'ativo';
+          if (vit.hp >= vit.maxHp) delete seen[aid];
           healedCount += 1;
+        } else if (seen[aid]) {
+          delete seen[aid];
         }
       });
       return healedCount;
@@ -1616,14 +1633,10 @@
     }, { engine: 'UVP_WORLD_SYNC', priority: 80 });
 
     on('WORLD_DAYS_ADVANCED', (evt) => {
+      // O dia já está no relógio único (UVP_CLOCK); os motores sistêmicos já rodaram
+      // dia a dia dentro de advanceDays. Aqui só o que depende do lote inteiro.
       const p = (evt && evt.payload) || {};
-      if (typeof state !== 'undefined' && state && typeof p.day === 'number') {
-        state.worldDay = p.day;
-      }
       recoverLivingActorsOnNewDay(p.days || 1);
-      if (window.UVP_SYSTEMIC_ENGINES && typeof window.UVP_SYSTEMIC_ENGINES.stepOnWorldPulse === 'function') {
-        window.UVP_SYSTEMIC_ENGINES.stepOnWorldPulse('BUS:WORLD_DAYS_ADVANCED');
-      }
       syncInjuries();
     }, { engine: 'UVP_WORLD_SYNC', priority: 85 });
 
@@ -1633,7 +1646,7 @@
       syncReputation('legacy');
     }, { engine: 'UVP_WORLD_SYNC', priority: 75 });
 
-    on('LEGACY_CAUSAL_EVENT_BRIDGED', (evt) => {
+    on('WORLD_EVENT_PROPAGATED', (evt) => {
       const p = (evt && evt.payload) || {};
       if (window.UVP_SOCIAL_MEMORY && typeof window.UVP_SOCIAL_MEMORY.logSocialEvent === 'function' && p.title) {
         const v6 = getV6Safe();

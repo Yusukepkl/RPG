@@ -1103,9 +1103,7 @@ function advanceScene(label, outcome, meta = {}) {
           }
         }
       }
-      if (window.UVP_CAUSAL_BUS && typeof window.UVP_CAUSAL_BUS.stepCausalWorldV3 === 'function') {
-        window.UVP_CAUSAL_BUS.stepCausalWorldV3('scene', null, { viaUnified: true, correlationId: sceneCorrId });
-      }
+      // Passo do mundo V3 da cena: roda como ouvinte de SCENE_ADVANCED no UVP_EVENT_BUS (módulo 09).
       if (window.UVP_NARRATOR_V3 && state.currentScene) {
         state.currentScene._v3Enriched = false;
         if (typeof window.UVP_NARRATOR_V3.enrichSceneV3 === 'function') window.UVP_NARRATOR_V3.enrichSceneV3();

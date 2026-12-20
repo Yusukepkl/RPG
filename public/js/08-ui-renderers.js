@@ -40,7 +40,7 @@ function renderJogar() {
   const el = document.getElementById('tab-jogar');
   if (typeof window !== 'undefined') {
     if (window.UVP_MEGA_UPGRADE && typeof window.UVP_MEGA_UPGRADE.ensureMegaState === 'function') window.UVP_MEGA_UPGRADE.ensureMegaState();
-    if (window.UVP_CAUSAL_BUS && typeof window.UVP_CAUSAL_BUS.ensureV3State === 'function') window.UVP_CAUSAL_BUS.ensureV3State();
+    if (window.UVP_WORLD_STEP_V3 && typeof window.UVP_WORLD_STEP_V3.ensureV3State === 'function') window.UVP_WORLD_STEP_V3.ensureV3State();
     if (state.started && state.currentScene) {
       if (window.UVP_MEGA_UPGRADE && typeof window.UVP_MEGA_UPGRADE.enrichCurrentScene === 'function') window.UVP_MEGA_UPGRADE.enrichCurrentScene();
       if (window.UVP_MEGA_UPGRADE_V2 && typeof window.UVP_MEGA_UPGRADE_V2.enrichSceneDeepV2 === 'function') window.UVP_MEGA_UPGRADE_V2.enrichSceneDeepV2();

@@ -161,15 +161,15 @@ t('04. Rejeições de regra sofrem rollback limpo preservando códigos e flags o
   assert.equal(lastRb.lifecycle, 'REJEITADA');
 });
 
-t('05. Barramento legado UVP_CAUSAL_BUS deduplica tick repetido e registra bridge', () => {
-  const b0 = sb.window.UVP_TRANSACTION_ENGINE.getStats().legacyBridged;
-  const r1 = sb.window.UVP_CAUSAL_BUS.stepCausalWorldV3('pulse', null);
+t('05. Passo do mundo V3 (antigo UVP_CAUSAL_BUS) deduplica tick repetido e ouve o barramento único', () => {
+  assert.equal(sb.window.UVP_CAUSAL_BUS, sb.window.UVP_WORLD_STEP_V3, 'nome antigo deve ser apelido do passo V3');
+  const r1 = sb.window.UVP_WORLD_STEP_V3.stepCausalWorldV3('pulse', null);
   assert.equal(r1.ok, true);
-  assert.equal(r1.bridgedToUnified, true);
-  const r2 = sb.window.UVP_CAUSAL_BUS.stepCausalWorldV3('pulse', null);
+  const r2 = sb.window.UVP_WORLD_STEP_V3.stepCausalWorldV3('pulse', null);
   assert.equal(r2.skippedDuplicate, true);
-  const b1 = sb.window.UVP_TRANSACTION_ENGINE.getStats().legacyBridged;
-  assert.ok(b1 >= b0 + 1);
+  const stats = sb.window.UVP_EVENT_BUS.getStats();
+  assert.ok(stats.registeredTypes.includes('WORLD_DAY_STARTED'), 'passo V3 deve ouvir WORLD_DAY_STARTED');
+  assert.ok(!stats.registeredTypes.includes('LEGACY_CAUSAL_EVENT_BRIDGED'), 'a ponte legada não existe mais');
 });
 
 t('06. Cadeia combinada comércio -> viagem -> combate -> reparo mantém integridade e grafo íntegro', () => {

@@ -756,10 +756,14 @@
 })();
 // === /UVP_MEGA_UPGRADE ===
 
-// === UVP_V3_ECOSYSTEM (CAUSAL BUS + NARRATOR V3 + VISUAL DIRECTOR V3 + AUDIT V3) ===
+// === UVP_V3_ECOSYSTEM (PASSO DO MUNDO V3 + NARRATOR V3 + VISUAL DIRECTOR V3 + AUDIT V3) ===
+// UVP_WORLD_STEP_V3 não é um barramento: é o passo do mundo V3 (supernovas, calor da
+// Marinha, territórios, diários). Ele reage a eventos do barramento único
+// UVP_EVENT_BUS (WORLD_DAY_STARTED, SCENE_ADVANCED, WORLD_EVENT_PROPAGATED).
+// UVP_CAUSAL_BUS é o nome antigo e continua como apelido.
 (function initUvpV3Ecosystem() {
   'use strict';
-  if (typeof window === 'undefined' || window.UVP_CAUSAL_BUS) return;
+  if (typeof window === 'undefined' || window.UVP_WORLD_STEP_V3) return;
 
   const mega1 = window.UVP_MEGA_UPGRADE || {};
   const mega2 = window.UVP_MEGA_UPGRADE_V2 || {};
@@ -997,15 +1001,21 @@
     }
   }
 
+  /**
+   * Passo do mundo V3. Normalmente roda como ouvinte do UVP_EVENT_BUS; chamar direto
+   * só em simulação e testes. O mesmo (origem, dia) sem evento roda uma vez só.
+   * @param {'pulse'|'scene'|'event'} source o que provocou o passo
+   * @param {object|null} ev evento de mundo propagado (território, ilha, facção)
+   * @param {{stepKey?: string}} [opts] chave para evitar passo repetido
+   */
   function stepCausalWorldV3(source = 'pulse', ev = null, opts = null) {
     ensureV3State();
     const day = state.worldDay || 1;
-    const bridgeKey = (opts && opts.correlationId) ? String(opts.correlationId) : (source + '|' + day + '|' + (ev ? (ev.id || ev.kind || 'ev') : 'tick'));
-    const viaUnified = Boolean(opts && opts.viaUnified);
-    if (!viaUnified && state._v3LastStepKey === bridgeKey && !ev) {
+    const stepKey = (opts && opts.stepKey) ? String(opts.stepKey) : (source + '|' + day + '|' + (ev ? (ev.id || ev.kind || 'ev') : 'tick'));
+    if (state._v3LastStepKey === stepKey && !ev) {
       return { ok: true, skippedDuplicate: true, source, day, supernovas: arr(state.supernovaCrews).length, marineHeat: state.marineHeat.level, glossaryCount: state.glossary.length, arcSnapshots: state.arcSnapshots.length };
     }
-    state._v3LastStepKey = bridgeKey;
+    state._v3LastStepKey = stepKey;
     if (source === 'pulse') evolveSupernovasV3(day);
     if (ev) {
       const islSt = mega1.getIslandLiveState ? mega1.getIslandLiveState(ev.island) : null;
@@ -1013,19 +1023,10 @@
       escalateMarineHeatAndBounties(ev, day);
     }
     syncAuxiliarySystemsV3(source, day, ev);
-    if (typeof window !== 'undefined') {
-      if (window.UVP_TRANSACTION_ENGINE && typeof window.UVP_TRANSACTION_ENGINE.recordLegacyBridge === 'function') {
-        window.UVP_TRANSACTION_ENGINE.recordLegacyBridge();
-      }
-      if (!viaUnified && ev && window.UVP_EVENT_BUS && typeof window.UVP_EVENT_BUS.emit === 'function') {
-        window.UVP_EVENT_BUS.emit('LEGACY_CAUSAL_EVENT_BRIDGED', { source, day, kind: ev.kind || 'world', title: ev.title || '' }, { sourceEngine: 'UVP_CAUSAL_BUS', correlationId: bridgeKey });
-      }
-    }
     return {
       ok: true,
       source,
       day,
-      bridgedToUnified: true,
       supernovas: arr(state.supernovaCrews).length,
       marineHeat: state.marineHeat.level,
       glossaryCount: state.glossary.length,
@@ -1438,41 +1439,60 @@
     });
   }
 
-  if (window.UVP_MEGA_UPGRADE && typeof window.UVP_MEGA_UPGRADE.propagateWorldEvent === 'function') {
-    const _origProp = window.UVP_MEGA_UPGRADE.propagateWorldEvent;
-    window.UVP_CAUSAL_BUS = Object.freeze({
-      version: '3.0.0',
-      ensureV3State,
-      stepCausalWorldV3,
-      dispatchEvent(ev) {
-        const res = _origProp(ev);
-        if (res && res.ok && !res.deduplicated) {
-          const corrId = 'LEGACY-EVT-' + (state.worldDay || 1) + '-' + String((ev && (ev.id || ev.kind)) || 'ev');
-          stepCausalWorldV3('event', ev, { viaUnified: true, correlationId: corrId });
-          if (window.UVP_CAUSALITY_ENGINE && typeof window.UVP_CAUSALITY_ENGINE.recordCause === 'function') {
-            window.UVP_CAUSALITY_ENGINE.recordCause({ type: 'LEGACY_WORLD_EVENT', label: String((ev && (ev.title || ev.kind)) || 'Evento legado'), worldDay: state.worldDay || 1, entities: ev && ev.island ? [ev.island] : [], engines: ['UVP_CAUSAL_BUS', 'UVP_WORLD_SIM'] });
-          }
-          if (window.UVP_EVENT_BUS && typeof window.UVP_EVENT_BUS.emit === 'function') {
-            window.UVP_EVENT_BUS.emit('LEGACY_CAUSAL_EVENT_BRIDGED', { kind: ev && ev.kind, island: ev && ev.island, title: ev && ev.title }, { sourceEngine: 'UVP_CAUSAL_BUS', correlationId: corrId });
-          }
-          syncAtmosphere();
-        }
-        return res;
-      },
-      evolveSupernovasV3,
-      escalateMarineHeatAndBounties,
-      simulate100ScenesV3
-    });
-  } else {
-    window.UVP_CAUSAL_BUS = Object.freeze({
-      version: '3.0.0',
-      ensureV3State,
-      stepCausalWorldV3,
-      evolveSupernovasV3,
-      escalateMarineHeatAndBounties,
-      simulate100ScenesV3
-    });
+  /**
+   * Propaga um evento de mundo pelo motor de mega upgrade e publica
+   * WORLD_EVENT_PROPAGATED no barramento único; o passo V3 e a memória social reagem.
+   * @param {object} ev evento ({ id, kind, island, faction, severity, title })
+   */
+  function dispatchWorldEvent(ev) {
+    const prop = window.UVP_MEGA_UPGRADE && window.UVP_MEGA_UPGRADE.propagateWorldEvent;
+    const res = typeof prop === 'function' ? prop(ev) : { ok: true };
+    if (res && res.ok && !res.deduplicated) {
+      const day = state.worldDay || 1;
+      if (window.UVP_CAUSALITY_ENGINE && typeof window.UVP_CAUSALITY_ENGINE.recordCause === 'function') {
+        window.UVP_CAUSALITY_ENGINE.recordCause({ type: 'WORLD_EVENT', label: String((ev && (ev.title || ev.kind)) || 'Evento de mundo'), worldDay: day, entities: ev && ev.island ? [ev.island] : [], engines: ['UVP_WORLD_STEP_V3', 'UVP_WORLD_SIM'] });
+      }
+      if (window.UVP_EVENT_BUS && typeof window.UVP_EVENT_BUS.emit === 'function') {
+        window.UVP_EVENT_BUS.emit('WORLD_EVENT_PROPAGATED', { event: ev || {}, kind: ev && ev.kind, island: ev && ev.island, title: ev && ev.title, day }, { sourceEngine: 'UVP_WORLD_STEP_V3', correlationId: 'WORLD-EVT-' + day + '-' + String((ev && (ev.id || ev.kind)) || 'ev') });
+      } else {
+        stepCausalWorldV3('event', ev);
+        syncAtmosphere();
+      }
+    }
+    return res;
   }
+
+  window.UVP_WORLD_STEP_V3 = Object.freeze({
+    version: '3.1.0',
+    ensureV3State,
+    stepCausalWorldV3,
+    dispatchEvent: dispatchWorldEvent,
+    evolveSupernovasV3,
+    escalateMarineHeatAndBounties,
+    simulate100ScenesV3
+  });
+  // Nome antigo, mantido por compatibilidade (não é um barramento).
+  window.UVP_CAUSAL_BUS = window.UVP_WORLD_STEP_V3;
+
+  // Ouvintes no barramento único (registrados quando o módulo 12 cria o UVP_EVENT_BUS).
+  const subscribeWorldStepV3 = (bus) => {
+    bus.on('WORLD_DAY_STARTED', (evt) => {
+      const p = (evt && evt.payload) || {};
+      return stepCausalWorldV3('pulse', null, { stepKey: 'pulse|' + (p.day || state.worldDay || 1) });
+    }, { engine: 'UVP_WORLD_STEP_V3', priority: 60 });
+    bus.on('SCENE_ADVANCED', (evt) => {
+      const p = (evt && evt.payload) || {};
+      return stepCausalWorldV3('scene', null, { stepKey: 'scene|' + (p.sceneNumber || 0) + '|' + (p.day || state.worldDay || 1) });
+    }, { engine: 'UVP_WORLD_STEP_V3', priority: 60 });
+    bus.on('WORLD_EVENT_PROPAGATED', (evt) => {
+      const p = (evt && evt.payload) || {};
+      const res = stepCausalWorldV3('event', p.event || { kind: p.kind, island: p.island, title: p.title });
+      syncAtmosphere();
+      return res;
+    }, { engine: 'UVP_WORLD_STEP_V3', priority: 60 });
+  };
+  if (window.UVP_EVENT_BUS && typeof window.UVP_EVENT_BUS.on === 'function') subscribeWorldStepV3(window.UVP_EVENT_BUS);
+  else (window.UVP_BUS_PENDING_SUBSCRIPTIONS = window.UVP_BUS_PENDING_SUBSCRIPTIONS || []).push(subscribeWorldStepV3);
 
   window.UVP_NARRATOR_V3 = Object.freeze({
     version: '3.0.0',
@@ -4012,7 +4032,7 @@
     const simBtn = box.querySelector('#m-sim-100');
     if (simBtn) simBtn.addEventListener('click', () => {
       const out = box.querySelector('#m-sim-out');
-      const res = window.UVP_CAUSAL_BUS && window.UVP_CAUSAL_BUS.simulate100ScenesV3 ? window.UVP_CAUSAL_BUS.simulate100ScenesV3() : { ok: false };
+      const res = window.UVP_WORLD_STEP_V3 && window.UVP_WORLD_STEP_V3.simulate100ScenesV3 ? window.UVP_WORLD_STEP_V3.simulate100ScenesV3() : { ok: false };
       if (out) out.textContent = res.ok ? 'Simulação concluída com sucesso (estado real restaurado intacto).' : 'Não foi possível concluir a simulação.';
     });
   }
