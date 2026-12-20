@@ -1947,32 +1947,55 @@
     return cur;
   }
 
-  /** Garante a ficha de poder do jogador, migrando a escolha antiga (afinidade e fruta em texto). */
+  /** Ficha já normalizada? (só leitura) */
+  function sheetIsNormalized(ps) {
+    if (!ps || typeof ps !== 'object') return false;
+    if (!ps.mastery || typeof ps.mastery !== 'object' || !ps.energy || typeof ps.energy !== 'object' || !Array.isArray(ps.learnedExtra)) return false;
+    return activeSystemIds(ps).every(id => typeof ps.mastery[id] === 'number' && typeof ps.energy[id] === 'number');
+  }
+
+  /** Escreve na ficha sempre dentro de uma transação (junta-se à transação aberta, se houver). */
+  function sheetWrite(name, fn, opts) {
+    const o = opts || {};
+    const txEng = (typeof window !== 'undefined') ? window.UVP_TRANSACTION_ENGINE : null;
+    if (txEng && typeof txEng.run === 'function' && o.derived && !(typeof txEng.isInTransaction === 'function' && txEng.isInTransaction())) {
+      // Migração e normalização são derivadas do próprio save: revertem em erro, mas não contam como ação nova.
+      let out = null;
+      const res = txEng.run({ name, engines: ['UVP_POWER_ENGINE'], derived: true, persist: false, throwOnResultFalse: false, execute: () => { out = fn(null); return out; } });
+      return res && res.ok ? out : null;
+    }
+    return runTx(name, ['UVP_POWER_ENGINE'], fn, o.persist === false ? { persist: false } : undefined);
+  }
+
+  /**
+   * Ficha de poder do jogador, sem criar nada: devolve null quando o capitão ainda não tem poder.
+   * Um save antigo com afinidade ou fruta em texto é migrado uma vez (escrita derivada em transação).
+   */
   function ensurePowerSheet() {
     if (typeof state === 'undefined' || !state) return null;
-    if (!state.captainCanon || typeof state.captainCanon !== 'object') state.captainCanon = {};
-    const cc = state.captainCanon;
-    if (!cc.powerSheet || typeof cc.powerSheet !== 'object') {
-      const legacyAff = LEGACY_AFFINITY_TO_SYSTEM[String(cc.affinity || '').trim().toLowerCase()] || null;
-      cc.powerSheet = {
-        version: 1,
-        affinityId: legacyAff,
-        fruit: parseFruit(cc.chosenArc1Fruit),
-        mastery: {},
-        energy: {},
-        learnedExtra: [],
-        lastTechnique: null
-      };
-    }
-    const ps = cc.powerSheet;
-    if (!ps.mastery || typeof ps.mastery !== 'object') ps.mastery = {};
-    if (!ps.energy || typeof ps.energy !== 'object') ps.energy = {};
-    if (!Array.isArray(ps.learnedExtra)) ps.learnedExtra = [];
-    activeSystemIds(ps).forEach(sysId => {
-      if (typeof ps.mastery[sysId] !== 'number') ps.mastery[sysId] = 0;
-      if (typeof ps.energy[sysId] !== 'number') ps.energy[sysId] = stageForXp(ps.mastery[sysId]).energy;
-    });
-    return ps;
+    const cc = (state.captainCanon && typeof state.captainCanon === 'object') ? state.captainCanon : null;
+    const existing = cc && cc.powerSheet && typeof cc.powerSheet === 'object' ? cc.powerSheet : null;
+    if (existing && sheetIsNormalized(existing)) return existing;
+    const legacyAff = cc ? (LEGACY_AFFINITY_TO_SYSTEM[String(cc.affinity || '').trim().toLowerCase()] || null) : null;
+    const legacyFruit = cc ? parseFruit(cc.chosenArc1Fruit) : null;
+    if (!existing && !legacyAff && !legacyFruit) return null;
+    sheetWrite('Ficha de poder: migração', () => {
+      if (!state.captainCanon || typeof state.captainCanon !== 'object') state.captainCanon = {};
+      const c = state.captainCanon;
+      if (!c.powerSheet || typeof c.powerSheet !== 'object') {
+        c.powerSheet = { version: 1, affinityId: legacyAff, fruit: legacyFruit, mastery: {}, energy: {}, learnedExtra: [], lastTechnique: null };
+      }
+      const ps = c.powerSheet;
+      if (!ps.mastery || typeof ps.mastery !== 'object') ps.mastery = {};
+      if (!ps.energy || typeof ps.energy !== 'object') ps.energy = {};
+      if (!Array.isArray(ps.learnedExtra)) ps.learnedExtra = [];
+      activeSystemIds(ps).forEach(sysId => {
+        if (typeof ps.mastery[sysId] !== 'number') ps.mastery[sysId] = 0;
+        if (typeof ps.energy[sysId] !== 'number') ps.energy[sysId] = stageForXp(ps.mastery[sysId]).energy;
+      });
+      return true;
+    }, { derived: true });
+    return (state.captainCanon && state.captainCanon.powerSheet) || null;
   }
 
   function activeSystemIds(ps) {
@@ -1991,18 +2014,17 @@
     const sys = getSystem(p.affinityId);
     if (!sys || sys.id === 'akuma_no_mi') return { ok: false, msg: 'Afinidade inválida: escolha um dos 12 sistemas de poder.' };
     if (typeof state === 'undefined' || !state) return { ok: false, msg: 'Estado indisponível.' };
-    if (!state.captainCanon || typeof state.captainCanon !== 'object') state.captainCanon = {};
-    state.captainCanon.powerSheet = {
-      version: 1,
-      affinityId: sys.id,
-      fruit: parseFruit(p.fruit || ''),
-      mastery: {},
-      energy: {},
-      learnedExtra: [],
-      lastTechnique: null
-    };
-    state.captainCanon.affinity = sys.label;
-    state.captainCanon.chosenArc1Fruit = p.fruit ? String(p.fruit) : '';
+    const fruit = parseFruit(p.fruit || '');
+    sheetWrite('Ficha de poder: criação', (tx) => {
+      if (!state.captainCanon || typeof state.captainCanon !== 'object') state.captainCanon = {};
+      const mastery = {}, energy = {};
+      [sys.id].concat(fruit ? ['akuma_no_mi'] : []).forEach(id => { mastery[id] = 0; energy[id] = stageForXp(0).energy; });
+      state.captainCanon.powerSheet = { version: 1, affinityId: sys.id, fruit, mastery, energy, learnedExtra: [], lastTechnique: null };
+      state.captainCanon.affinity = sys.label;
+      state.captainCanon.chosenArc1Fruit = p.fruit ? String(p.fruit) : '';
+      if (tx) tx.queueEvent('POWER_SHEET_CREATED', { affinityId: sys.id, fruitType: fruit ? fruit.type : null }, { sourceEngine: 'UVP_POWER_ENGINE' });
+      return { ok: true };
+    });
     ensurePowerSheet();
     return { ok: true, sheet: getPowerSheet() };
   }
@@ -2250,11 +2272,17 @@
   function regenEnergy(amount) {
     const ps = ensurePowerSheet();
     if (!ps) return;
-    activeSystemIds(ps).forEach(sysId => {
-      const max = stageForXp(ps.mastery[sysId]).energy;
-      ps.energy[sysId] = clamp(Number(ps.energy[sysId] || 0) + amount, 0, max);
+    const ids = activeSystemIds(ps).filter(sysId => Number(ps.energy[sysId] || 0) < stageForXp(ps.mastery[sysId]).energy);
+    if (!ids.length) return;
+    sheetWrite('Energia de poder recuperada', () => {
+      ids.forEach(sysId => {
+        const max = stageForXp(ps.mastery[sysId]).energy;
+        ps.energy[sysId] = clamp(Number(ps.energy[sysId] || 0) + amount, 0, max);
+      });
+      return { ok: true };
     });
   }
+
 
   /** Resumo curto para o contexto do narrador (só texto; números não vão para a IA mudar). */
   function getNarrativeSummary() {

@@ -3,7 +3,7 @@
   "installedVersion": "5.0.0",
   "environment": "development",
   "createdAt": "2026-12-18T17:45:56.441Z",
-  "updatedAt": "2026-12-20T01:06:58.203Z",
+  "updatedAt": "2026-12-20T01:10:20.896Z",
   "installedComponents": {
     "public/game.html": {
       "sha256": "1719761de7beaa522d5aab0a678b854968cd4210484b2091c00212226cbcf984",
@@ -54,12 +54,12 @@
       "size": 7538
     },
     "public/js/11-expansion-engines-v6.js": {
-      "sha256": "c48db1f1337e62a3662be6a1c154163be95be002df81a1d7e3fb6a5af4a4cf15",
-      "size": 120400
+      "sha256": "6f2486de36ed0134a74269a6823c20fef083f190cc5d6b02a7b58a1c75ee29d9",
+      "size": 123886
     },
     "public/js/12-core-infra-v5.js": {
-      "sha256": "d1409840ba65b1834c82e31bca9e66cba3b2364600acb12f46ba9292a83b3458",
-      "size": 189050
+      "sha256": "dc9f21542c89a10c83aeaa2bb16ee8a913a03c0391817e3d2e04b6c3a7f6e726",
+      "size": 190155
     },
     "public/js/13-unified-ui-and-aliases.js": {
       "sha256": "0509f83f91e2cc37f6f88ba93a5d79ec5c4068115ff19e346e43f196e37f6fa8",

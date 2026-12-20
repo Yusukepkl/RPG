@@ -107,7 +107,22 @@ const ACTIONS = [
   ['viagem: dias no mar até chegar', () => { for (let i = 0; i < 8; i++) W.UVP_VOYAGE_ENGINE.advanceVoyageDay(); }],
   ['cena: custos, recompensas e casco', () => vm.runInContext(`advanceScene('Teste', 'ok', { berriesDelta: -100, suppliesDelta: -2, hullDelta: -3, silentRender: true })`, sb)],
   ['cena: combate tipado', () => vm.runInContext(`advanceScene('Luta', 'ok', { engineAction: { type: 'combat', defenderId: 'NPC-004' }, silentRender: true })`, sb)],
-  ['cena: dia de viagem tipado', () => vm.runInContext(`advanceScene('Mar', 'ok', { engineAction: { type: 'voyage_day' }, silentRender: true })`, sb)]
+  ['cena: dia de viagem tipado', () => vm.runInContext(`advanceScene('Mar', 'ok', { engineAction: { type: 'voyage_day' }, silentRender: true })`, sb)],
+  ['poder: migração de save antigo (afinidade e fruta em texto)', () => {
+    // Preparo do save antigo dentro de uma transação, para não contar como vazamento.
+    W.UVP_TRANSACTION_ENGINE.run({ name: 'teste: save antigo', engines: ['TEST'], persist: false, execute: () => {
+      vm.runInContext(`state.captainCanon = state.captainCanon || {}; delete state.captainCanon.powerSheet; state.captainCanon.affinity = 'Ki'; state.captainCanon.chosenArc1Fruit = 'Logia — Mera Mera no Mi (fogo)';`, sb);
+      return true;
+    } });
+    return W.UVP_POWER_ENGINE.getPowerSheet();
+  }],
+  ['poder: criar ficha (Ki + Logia)', () => W.UVP_POWER_ENGINE.setupPowerSheet({ affinityId: 'ki', fruit: 'Logia — Mera Mera no Mi (fogo)' })],
+  ['poder: técnica fora do combate', () => W.UVP_POWER_ENGINE.useTechnique('KIX-02')],
+  ['poder: treino', () => W.UVP_POWER_ENGINE.trainSystem('ki', 'Teste')],
+  ['poder: turno de combate com técnica', () => W.UVP_COMBAT_RESOLVER.resolveTurn({ attackerId: 'PLAYER', defenderId: 'NPC-004', powerTechniqueId: 'KIX-02' })],
+  // A recarga diária ouve WORLD_DAYS_ADVANCED; os outros ouvintes desse evento são do relógio, testados à parte.
+  ['poder: recarga por dia e por descanso', () => { W.UVP_POWER_ENGINE.regenEnergy(35); W.UVP_COMBAT_RESOLVER.restPlayer(); }],
+  ['poder: leituras (ficha, eixos, resumo, regra)', () => { W.UVP_POWER_ENGINE.getPowerSheet(); W.UVP_POWER_ENGINE.computePlayerAxes(); W.UVP_POWER_ENGINE.getNarrativeSummary(); W.UVP_POWER_ENGINE.checkTechnique('KIX-08'); }]
 ];
 
 let failed = 0;
