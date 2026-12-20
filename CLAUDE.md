@@ -5,11 +5,11 @@ Each agent owns a specific domain, enforcing separation of concerns and quality.
 
 ## Technology Stack
 
-- **Engine**: Web (jogo em `public/game.html` + scripts globais em `public/js/`; React em `src/` só embute o jogo num iframe)
-- **Language**: JavaScript (jogo) e TypeScript (wrapper React e `server.ts`)
+- **Engine**: Web (Vite 8.3.0, TypeScript ^7.0.2; sem biblioteca de jogo — jogo em `public/game.html` + scripts globais em `public/js/`; React em `src/` só embute o jogo num iframe)
+- **Language**: TypeScript (wrapper React e `server.ts`); JavaScript (jogo em `public/js/`)
 - **Version Control**: Git with trunk-based development
-- **Build System**: Vite + Bun/npm (`package.json`)
-- **Asset Pipeline**: arquivos estáticos em `public/`
+- **Build System**: Vite — `bun run build` (scripts do projeto; sem build single-file)
+- **Asset Pipeline**: arquivos estáticos em `public/`, como está
 
 > **Note**: Engine-specialist agents exist for Godot, Unity, and Unreal with
 > dedicated sub-specialists. Use the set matching your engine.
@@ -25,6 +25,7 @@ Each agent owns a specific domain, enforcing separation of concerns and quality.
      step and /project-settings (engine.name) write
      @docs/engine-reference/<engine>/VERSION.md here for the chosen engine. Skills
      that need the pinned version read that file on demand either way. -->
+@docs/engine-reference/web/VERSION.md
 
 
 ## Technical Preferences
