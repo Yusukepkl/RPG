@@ -369,7 +369,12 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       : { locationId: currentLocId, sea: startingSea, local: 0, global: 0, worldAwarenessPct: 0 };
 
     const legacyInjuries = Array.isArray(s.injuries)
-      ? s.injuries.map(i => (typeof i === 'string' ? i : (i.name || i.label || ''))).filter(Boolean)
+      ? s.injuries.map(i => {
+        if (typeof i === 'string') return i;
+        const base = i.name || i.label || '';
+        if (!base || i.permanent || typeof i.daysRemaining !== 'number') return base;
+        return base + ' (' + (i.part && i.part !== 'corpo' ? i.part + ', ' : '') + 'sara em ' + i.daysRemaining + ' dia(s))';
+      }).filter(Boolean)
       : [];
     const v6Injuries = (s.enginesV6 && s.enginesV6.combat && Array.isArray(s.enginesV6.combat.permanentInjuries))
       ? s.enginesV6.combat.permanentInjuries.filter(Boolean)

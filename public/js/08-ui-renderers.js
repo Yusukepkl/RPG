@@ -806,7 +806,7 @@ function renderMundo() {
     <div class="grid lg:grid-cols-2 gap-4 text-xs">
       <div class="card p-4 space-y-2">
         <h3 class="font-bold uppercase tracking-wider text-rose-300">Saúde & Ferimentos Reais (${(state.injuries || []).length})</h3>
-        ${(state.injuries || []).length ? state.injuries.map(inj => `<div class="p-2 rounded bg-slate-900 border border-rose-500/35"><strong>${esc(inj.who)}:</strong> ${esc(inj.type)} <span class="text-amber-300">(${esc(inj.recovery)})</span></div>`).join('') : '<div class="text-slate-400">Nenhum ferimento grave ativo no momento. Cicatrizes e lesões exigem tempo, remédio e berries em ilha segura.</div>'}
+        ${(state.injuries || []).length ? state.injuries.map(inj => `<div class="p-2 rounded bg-slate-900 border border-rose-500/35"><strong>${esc(inj.target || inj.who || 'Capitão')}:</strong> ${esc(inj.label || inj.name || inj.type || 'Ferimento')}${inj.part && inj.part !== 'corpo' ? ` <span class="text-slate-400">· ${esc(inj.part)}</span>` : ''} <span class="text-amber-300">(${inj.permanent ? 'permanente' : esc(String(inj.daysRemaining != null ? inj.daysRemaining : (inj.recovery || '?'))) + ' dia(s)'})</span></div>`).join('') : '<div class="text-slate-400">Nenhum ferimento grave ativo no momento. Cicatrizes e lesões exigem tempo, remédio e berries em ilha segura.</div>'}
       </div>
       <div class="card p-4 space-y-2">
         <h3 class="font-bold uppercase tracking-wider text-sky-300">Estaleiro & Partes do Navio</h3>
@@ -3238,7 +3238,7 @@ function renderLongCampaignSystemsCard() {
         </div>
         <div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 space-y-1">
           <div class="font-bold text-rose-200">Sequelas persistentes</div>
-          <div class="text-[11px] text-slate-400">${state.injuries.length ? state.injuries.map(i => `${esc(i.target)}: ${esc(i.label)} (${i.scenesRemaining}c)`).join(' · ') : 'Nenhuma sequela ativa.'}</div>
+          <div class="text-[11px] text-slate-400">${state.injuries.length ? state.injuries.map(i => `${esc(i.target || 'Capitão')}: ${esc(i.label || i.name || 'Ferimento')} (${i.permanent ? 'perm.' : (i.daysRemaining != null ? i.daysRemaining : '?') + 'd'})`).join(' · ') : 'Nenhuma sequela ativa.'}</div>
         </div>
         <div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 space-y-1">
           <div class="font-bold text-amber-200">Economia por mar (${esc(curSea)})</div>

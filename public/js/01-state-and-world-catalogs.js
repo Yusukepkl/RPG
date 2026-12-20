@@ -1153,33 +1153,125 @@ function revealEntity(kind, idOrName) {
   if (kind === 'faction' && idOrName && !state.revealedFactions.includes(idOrName)) state.revealedFactions.push(idOrName);
 }
 
-// 2. Fadiga e sequela persistente
-function addInjury(target, label, scenesRemaining = 3, severity = 'moderada') {
+// 2. Lesões temporárias (contadas em dias do relógio único)
+// Regras ajustáveis: dias por gravidade e penalidade por parte do corpo.
+// Lesão comum dura poucos dias (teto INJURY_RULES.maxDays); só severity 'permanente'
+// não vence. Quem consulta a penalidade (combate, poderes) usa getInjuryPenalty.
+const INJURY_RULES = Object.freeze({
+  maxDays: 5,
+  daysBySeverity: Object.freeze({ leve: 1, moderada: 2, grave: 4 }),
+  // Quanto a parte machucada tira do atributo ligado a ela (0.3 = -30%).
+  penaltyBySeverity: Object.freeze({ leve: 0.1, moderada: 0.3, grave: 0.5, permanente: 0.15 }),
+  statByPart: Object.freeze({
+    'braço': 'forca', 'braco': 'forca', 'mão': 'forca', 'mao': 'forca', 'ombro': 'forca',
+    'perna': 'velocidade', 'pé': 'velocidade', 'pe': 'velocidade', 'joelho': 'velocidade',
+    'tronco': 'resistencia', 'costelas': 'resistencia', 'costas': 'resistencia',
+    'cabeça': 'foco', 'cabeca': 'foco', 'olho': 'foco',
+    'energia': 'energia', 'corpo': 'resistencia'
+  })
+});
+
+function normalizeInjuryEntry(inj) {
+  if (!inj || typeof inj !== 'object') {
+    return { id: uvpMakeId('INJ'), target: 'Capitão', label: String(inj || 'Ferimento'), part: 'corpo', severity: 'permanente', permanent: true, daysRemaining: null };
+  }
+  if (!inj.label) inj.label = String(inj.name || inj.title || inj.type || inj.desc || 'Ferimento');
+  if (!inj.target) inj.target = String(inj.who || 'Capitão');
+  if (!inj.part) inj.part = 'corpo';
+  const sev = String(inj.severity || 'moderada').toLowerCase();
+  if (inj.permanent || sev === 'permanente') {
+    inj.permanent = true;
+    inj.severity = 'permanente';
+    inj.daysRemaining = null;
+    return inj;
+  }
+  inj.severity = INJURY_RULES.daysBySeverity[sev] ? sev : 'moderada';
+  if (typeof inj.daysRemaining !== 'number') {
+    // Saves antigos contavam em cenas; cada cena já avança 1 dia.
+    inj.daysRemaining = typeof inj.scenesRemaining === 'number' ? inj.scenesRemaining : INJURY_RULES.daysBySeverity[inj.severity];
+  }
+  inj.daysRemaining = Math.max(0, Math.min(INJURY_RULES.maxDays, Math.round(inj.daysRemaining)));
+  delete inj.scenesRemaining;
+  return inj;
+}
+
+/**
+ * Registra uma lesão temporária. Ex.: usar uma técnica além do limite machuca o braço
+ * por 2 dias e tira 30% da força desse braço até sarar.
+ * @param {string} target quem se machucou ('Capitão', nome do tripulante ou id do NPC)
+ * @param {string} label descrição curta ('Braço direito distendido')
+ * @param {number|{days?: number, part?: string, severity?: string, cause?: string}} [opts]
+ *   dias (número, forma antiga) ou opções; dias acima de INJURY_RULES.maxDays são cortados
+ * @param {'leve'|'moderada'|'grave'|'permanente'} [severity]
+ * @returns {object} a lesão registrada
+ */
+function addInjury(target, label, opts, severity) {
   ensureLongCampaignSystems();
-  const entry = {
+  const o = (opts && typeof opts === 'object') ? opts : { days: opts };
+  const sev = String(o.severity || severity || 'moderada').toLowerCase();
+  const entry = normalizeInjuryEntry({
     id: uvpMakeId('INJ'),
     target: String(target || 'Capitão'),
     label: String(label || 'Desgaste físico'),
-    scenesRemaining: Math.max(1, Number(scenesRemaining || 1)),
-    severity,
+    part: String(o.part || 'corpo').toLowerCase(),
+    severity: sev,
+    cause: o.cause ? String(o.cause) : '',
+    daysRemaining: typeof o.days === 'number' && o.days > 0 ? o.days : undefined,
+    startedDay: state.worldDay || 1,
     createdScene: state.meta.sceneNumber || 0
-  };
+  });
   state.injuries.push(entry);
-  addLedger('SEQUELA', `${entry.target}: ${entry.label} (${entry.severity}, ${entry.scenesRemaining} cena(s)).`);
+  const prazo = entry.permanent ? 'permanente' : `${entry.daysRemaining} dia(s)`;
+  addLedger('SEQUELA', `${entry.target}: ${entry.label} (${entry.part}, ${entry.severity}, ${prazo}).`);
   return entry;
 }
+
+/**
+ * Penalidade atual de um atributo por lesões ativas (a maior, não a soma).
+ * @param {string} target quem
+ * @param {'forca'|'velocidade'|'resistencia'|'foco'|'energia'} stat atributo
+ * @returns {{multiplier: number, injuries: object[]}} multiplier 0.5 = metade do atributo
+ */
+function getInjuryPenalty(target, stat) {
+  ensureLongCampaignSystems();
+  const who = String(target || 'Capitão').toLowerCase();
+  const hits = state.injuries.map(normalizeInjuryEntry).filter(inj =>
+    String(inj.target).toLowerCase() === who && (INJURY_RULES.statByPart[inj.part] || 'resistencia') === stat);
+  const worst = hits.reduce((m, inj) => Math.max(m, INJURY_RULES.penaltyBySeverity[inj.severity] || 0), 0);
+  return { multiplier: Math.round((1 - worst) * 100) / 100, injuries: hits };
+}
+
+/**
+ * Faz as lesões temporárias passarem por `days` dias. Chamado pelo relógio único
+ * (ouvinte de WORLD_DAYS_ADVANCED); não chame por cena.
+ * @param {number} days dias que passaram
+ * @returns {object[]} lesões que saram
+ */
+function tickInjuriesByDays(days) {
+  ensureLongCampaignSystems();
+  const n = Math.max(1, Math.floor(Number(days) || 1));
+  const healed = [];
+  state.injuries = state.injuries.map(normalizeInjuryEntry).filter(inj => {
+    if (inj.permanent) return true;
+    inj.daysRemaining = Math.max(0, inj.daysRemaining - n);
+    if (inj.daysRemaining === 0) { healed.push(inj); return false; }
+    return true;
+  });
+  healed.forEach(h => addLedger('CURA', `${h.target} recuperou-se de "${h.label}".`));
+  return healed;
+}
+
+/** Nome antigo: lesões agora contam por dia (cada cena avança 1 dia pelo relógio). */
 function tickInjuriesOnScene() {
   ensureLongCampaignSystems();
-  if (!state.injuries.length) return;
-  const healed = [];
-  state.injuries.forEach(inj => {
-    inj.scenesRemaining = Math.max(0, (inj.scenesRemaining || 1) - 1);
-    if (inj.scenesRemaining === 0) healed.push(inj);
+  state.injuries = state.injuries.map(normalizeInjuryEntry);
+}
+
+if (typeof window !== 'undefined') {
+  window.UVP_INJURIES = Object.freeze({ rules: INJURY_RULES, add: addInjury, penalty: getInjuryPenalty, tickDays: tickInjuriesByDays });
+  (window.UVP_BUS_PENDING_SUBSCRIPTIONS = window.UVP_BUS_PENDING_SUBSCRIPTIONS || []).push((bus) => {
+    bus.on('WORLD_DAYS_ADVANCED', (evt) => tickInjuriesByDays(((evt && evt.payload) || {}).days || 1), { engine: 'UVP_INJURIES', priority: 80 });
   });
-  if (healed.length) {
-    state.injuries = state.injuries.filter(inj => inj.scenesRemaining > 0);
-    healed.forEach(h => addLedger('CURA', `${h.target} recuperou-se de "${h.label}".`));
-  }
 }
 
 // 3. Orçamento econômico por mar

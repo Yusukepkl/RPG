@@ -176,4 +176,23 @@ t('08. Ferida nova não some na mesma passagem de dia; cura 25 por dia depois', 
   assert.equal(v.combat.actorVitals['NPC-TESTE'].hp, 100);
 });
 
-console.log(`\nRESULTADO RELÓGIO E BARRAMENTO: ${passed.length}/8 APROVADOS`);
+t('09. Lesão temporária: braço machucado tira força por poucos dias e sara pelo relógio', () => {
+  run("state.injuries = []");
+  const inj = run("addInjury('Capitão', 'Braço direito distendido', { part: 'braço', severity: 'moderada', days: 2, cause: 'técnica além do limite' })");
+  assert.equal(inj.daysRemaining, 2);
+  assert.equal(run("getInjuryPenalty('Capitão', 'forca').multiplier"), 0.7);
+  assert.equal(run("getInjuryPenalty('Capitão', 'velocidade').multiplier"), 1);
+  const longa = run("addInjury('Capitão', 'Perna quebrada', { part: 'perna', severity: 'grave', days: 30 })");
+  assert.equal(longa.daysRemaining, W.UVP_INJURIES.rules.maxDays, 'nada de muitos dias: teto aplicado');
+  W.UVP_WORLD_SIM.advanceDays(1, 'teste-lesao');
+  assert.equal(run("state.injuries.find(i => i.label === 'Braço direito distendido').daysRemaining"), 1);
+  W.UVP_WORLD_SIM.advanceDays(1, 'teste-lesao');
+  assert.equal(run("state.injuries.some(i => i.label === 'Braço direito distendido')"), false, 'braço sarou');
+  assert.equal(run("getInjuryPenalty('Capitão', 'forca').multiplier"), 1);
+  assert.equal(run("state.injuries.some(i => i.label === 'Perna quebrada')"), true);
+  run("state.injuries.push({ label: 'Antiga', scenesRemaining: 9 })");
+  run("tickInjuriesOnScene()");
+  assert.equal(run("state.injuries.find(i => i.label === 'Antiga').daysRemaining"), W.UVP_INJURIES.rules.maxDays, 'save antigo migra cenas para dias');
+});
+
+console.log(`\nRESULTADO RELÓGIO E BARRAMENTO: ${passed.length}/9 APROVADOS`);
