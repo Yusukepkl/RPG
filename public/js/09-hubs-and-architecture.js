@@ -661,7 +661,7 @@
       { name: 'Travas (state.locks) idênticas ao baseline', ok: areBaselineLocksIntact() },
       { name: 'schemaVersion preservado (= CURRENT_SCHEMA_VERSION)', ok: state.schemaVersion === CURRENT_SCHEMA_VERSION },
       { name: 'Catálogo de ilhas intacto', ok: typeof ALL_ISLANDS !== 'undefined' && ALL_ISLANDS.length === ISLANDS_TOTAL },
-      { name: 'Catálogo 5.000 itens intacto', ok: typeof ITEMS_5000 !== 'undefined' && ITEMS_5000.length === 5000 },
+      { name: 'Catálogo de itens íntegro (rank, preço e eixo)', ok: typeof itemsCatalogIntegrity === 'function' && itemsCatalogIntegrity().ok },
       { name: 'Catálogo 2.000 personagens intacto', ok: typeof CHARACTERS_2000 !== 'undefined' && CHARACTERS_2000.length === 2000 },
       { name: 'Clima unificado em state / meta / survival', ok: state.weather === state.meta.weather && state.weather === state.survivalState.weather },
       { name: 'delayedConsequences normalizado', ok: state.delayedConsequences.every(d => typeof d.status === 'string' && typeof d.fired === 'boolean') },
@@ -2385,7 +2385,7 @@
     if (!el) return;
     const old = el.querySelector('#uvp-dossie-lore-explorer');
     if (old) old.remove();
-    const sampleItem = (typeof ITEMS_5000 !== 'undefined' && ITEMS_5000[0]) ? ITEMS_5000[0] : { name: 'Manopla Arcana (1/1)', kind: 'Relíquia' };
+    const sampleItem = (typeof ITEMS_CATALOG !== 'undefined' && ITEMS_CATALOG[0]) ? ITEMS_CATALOG[0] : { name: 'Manopla Arcana (1/1)', kind: 'Relíquia' };
     const sampleChar = (typeof CHARACTERS_2000 !== 'undefined' && CHARACTERS_2000[0]) ? CHARACTERS_2000[0] : { name: 'Viajante', sea: 'East Blue' };
     const il = getItemLore(sampleItem);
     const cl = getCharacterLore(sampleChar);
@@ -3297,7 +3297,7 @@
     const { db, lore, coreChars, islands } = getSources();
     const bestCount = lore && lore.bestiary ? lore.bestiary.length : 0;
     const facCount = getFactionsList(lore).length + db.organizations.length;
-    const relCount = db.items.length + (lore && lore.relics ? lore.relics.length : 0);
+    const relCount = db.items.length + (lore && lore.relics ? lore.relics.length : 0) + (typeof ensureItemsCatalog === 'function' ? ensureItemsCatalog().length : 0);
     const mysCount = db.mysteries.length + (lore ? (lore.mysteriesSeed.length + lore.oathsSeed.length + lore.secretsSeed.length) : 0);
     const glCount = getMergedGlossary().length;
     return [
@@ -3640,7 +3640,11 @@
     if (ui.cat === 'items') {
       const relics = lore && lore.relics ? lore.relics.filter(r => seaOk(r.sea)) : [];
       const bgEngIt = window.UVP_BACKGROUND_ENGINE;
-      const sampleArsenal = (typeof ITEMS_5000 !== 'undefined' && Array.isArray(ITEMS_5000)) ? ITEMS_5000.slice(0, 12) : [];
+      // Catálogo de armas, defesas, acessórios e consumíveis das 12 tradições, pelo mar da ilha de origem.
+      const islandSea = {};
+      if (typeof ALL_ISLANDS !== 'undefined') ALL_ISLANDS.forEach(isl => { islandSea[isl.code] = isl.sea; });
+      const catalogItems = (typeof ensureItemsCatalog === 'function') ? ensureItemsCatalog().filter(it => seaOk(islandSea[it.islandCode] || 'East Blue')) : [];
+      const slotLabel = { arma: 'Arma', defesa: 'Defesa', acessorio: 'Acessório', consumivel: 'Consumível' };
       return '<h3 class="font-display text-sm font-bold text-slate-100 mb-2">Arsenal estruturado (' + db.items.length + ')</h3>' +
         '<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5">' +
           db.items.map(it => {
@@ -3655,11 +3659,14 @@
             '</div>';
           }).join('') +
         '</div>' +
-        (sampleArsenal.length ? '<div class="uvp-hub-divider"><h3 class="font-display text-sm font-bold text-slate-100 mb-2">Amostra do Catálogo de Armas & Itens (' + (typeof ITEMS_5000 !== 'undefined' ? ITEMS_5000.length.toLocaleString('pt-BR') : '5.000') + ' registros enriquecidos)</h3><div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5">' +
-          sampleArsenal.map(it => {
-            const wbg = (bgEngIt && typeof bgEngIt.enrichEntity === 'function') ? bgEngIt.enrichEntity('weapon', it, { forGm: false }) : null;
-            return '<div class="uvp-hub-card space-y-1"><div class="uvp-hub-meta">' + esc(it.kind) + ' · Tier ' + esc(it.tier) + ' · ' + esc(it.islandCode) + '</div><div class="text-xs font-bold text-slate-100 truncate">' + esc(it.name) + '</div><div class="text-[11px] text-slate-300 line-clamp-2">' + esc(it.background) + '</div>' + (wbg ? '<div class="text-[10px] text-violet-300"><strong>Linhagem:</strong> ' + esc(wbg.popInspiration) + '</div><div class="text-[10px] text-slate-400 line-clamp-1"><strong>Gancho:</strong> ' + esc(wbg.hook) + '</div>' : '') + '</div>';
-          }).join('') +
+        (catalogItems.length ? '<div class="uvp-hub-divider"><h3 class="font-display text-sm font-bold text-slate-100 mb-2">Catálogo de Armas & Itens (' + catalogItems.length.toLocaleString('pt-BR') + ' de ' + ensureItemsCatalog().length.toLocaleString('pt-BR') + ')</h3><div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5">' +
+          catalogItems.map(it => '<div class="uvp-hub-card space-y-1">' +
+            '<div class="uvp-hub-meta">' + esc(slotLabel[it.slot] || it.slot) + ' · ' + esc(it.kind) + ' · <span class="pill bg-amber-500/20 text-amber-200 font-mono">' + esc(it.tier) + '</span></div>' +
+            '<div class="text-xs font-bold text-slate-100">' + esc(it.name) + '</div>' +
+            '<div class="text-[11px] text-emerald-300">' + esc(it.properties) + '</div>' +
+            '<div class="text-[11px] text-slate-300 line-clamp-2">' + esc(it.background) + '</div>' +
+            '<div class="text-[10px] text-slate-400"><strong>Tradição:</strong> ' + esc(it.origin) + ' · <strong>Onde aparece:</strong> ' + esc(it.islandName) + ' (' + esc(islandSea[it.islandCode] || '') + ') · ' + esc(it.method) + '</div>' +
+          '</div>').join('') +
         '</div></div>' : '') +
         '<div class="uvp-hub-divider">' +
           '<h3 class="font-display text-sm font-bold text-slate-100 mb-2">Crônicas de relíquias (' + relics.length + '/40)</h3>' +
@@ -4178,7 +4185,7 @@
   ]);
 
   const STATE_DOMAINS = Object.freeze({
-    permanent: ['ALL_ISLANDS', 'ITEMS_5000', 'CHARACTERS_2000', 'FRUITS_CATALOG', 'JUTSUS_CATALOG_3000', 'JUJUTSU_CATALOG', 'UNIVERSAL_POWERS_4', 'VOICE_LIBRARY_PTBR'],
+    permanent: ['ALL_ISLANDS', 'ITEMS_CATALOG', 'CHARACTERS_2000', 'FRUITS_CATALOG', 'JUTSUS_CATALOG_3000', 'JUJUTSU_CATALOG', 'UNIVERSAL_POWERS_4', 'VOICE_LIBRARY_PTBR'],
     currentWorld: ['worldDay', 'worldEvents', 'weather', 'currentIsland', 'seaEconomy'],
     campaign: ['missions', 'crew', 'npcs', 'debts', 'shipInventory', 'supernovaCrews', 'otherCrews'],
     session: ['meta', 'activeScene', 'pendingChoices', 'voiceAssignments'],
@@ -4245,7 +4252,7 @@
     };
 
     checkUnique('Ilhas (2.200)', typeof ALL_ISLANDS !== 'undefined' ? ALL_ISLANDS : null, x => x && x.code);
-    checkUnique('Itens (5.000)', typeof ITEMS_5000 !== 'undefined' ? ITEMS_5000 : null, x => x && x.id);
+    checkUnique('Itens (catálogo)', typeof ITEMS_CATALOG !== 'undefined' ? ITEMS_CATALOG : null, x => x && x.id);
     checkUnique('Personagens (2.000)', typeof CHARACTERS_2000 !== 'undefined' ? CHARACTERS_2000 : null, x => x && x.id);
     checkUnique('Frutas', typeof FRUITS_CATALOG !== 'undefined' ? FRUITS_CATALOG : null, x => x && x.name);
     checkUnique('Jutsus', typeof JUTSUS_CATALOG_3000 !== 'undefined' ? JUTSUS_CATALOG_3000 : null, x => x && x.id);

@@ -348,6 +348,7 @@
           history: []
         }
       },
+      gear: emptyGearState(),
       voyage: {
         currentLocId: 'LOC-001',
         active: null,
@@ -374,7 +375,7 @@
     }
     const v = state.enginesV6;
     const def = buildDefaultV6State();
-    ['worldSim', 'combat', 'mysteries', 'npcs', 'social', 'econ', 'craft', 'voyage', 'director'].forEach(k => {
+    ['worldSim', 'combat', 'mysteries', 'npcs', 'social', 'econ', 'craft', 'gear', 'voyage', 'director'].forEach(k => {
       if (!v[k] || typeof v[k] !== 'object') v[k] = def[k];
     });
     if (!v.econ.islands || !Object.keys(v.econ.islands).length) v.econ.islands = def.econ.islands;
@@ -659,9 +660,21 @@
 
   function getActorAxes(actorId, extraBoost) {
     const id = String(actorId || 'PLAYER').toUpperCase();
-    // O jogador com ficha de poder tem eixos calculados pela ficha (afinidade, fruta, estágio).
-    const fromSheet = id === 'PLAYER' ? computePlayerAxes(extraBoost) : null;
-    const letters = fromSheet || ACTOR_AXES[id] || ACTOR_AXES.PLAYER;
+    let letters = ACTOR_AXES[id] || ACTOR_AXES.PLAYER;
+    if (id === 'PLAYER') {
+      // Equipamento + reforço da técnica somam passos de letra; com ficha de poder, a base vem da
+      // ficha (afinidade, fruta, estágio); sem ficha, da base fixa do capitão.
+      const boost = { PD: 0, HT: 0, EI: 0, RV: 0, IP: 0 };
+      const addSteps = (obj) => Object.keys(obj || {}).forEach(k => { if (k in boost) boost[k] += Number(obj[k] || 0); });
+      addSteps(extraBoost);
+      addSteps(getGearBoost().steps);
+      const fromSheet = computePlayerAxes(boost);
+      if (fromSheet) letters = fromSheet;
+      else {
+        letters = {};
+        Object.keys(ACTOR_AXES.PLAYER).forEach(k => { letters[k] = stepLetter(ACTOR_AXES.PLAYER[k], boost[k]); });
+      }
+    }
     return {
       id,
       letters: Object.assign({}, letters),
@@ -726,7 +739,7 @@
       };
     }
 
-    return runTx('Turno de combate (' + atk.id + '→' + def.id + ')', ['UVP_COMBAT_RESOLVER', 'UVP_CRAFT_ENGINE', 'UVP_DIRECTOR_ENGINE'], (tx) => {
+    return runTx('Turno de combate (' + atk.id + '→' + def.id + ')', ['UVP_COMBAT_RESOLVER', 'UVP_CRAFT_ENGINE', 'UVP_EQUIPMENT_ENGINE', 'UVP_DIRECTOR_ENGINE'], (tx) => {
       if (!v.combat.actorVitals || typeof v.combat.actorVitals !== 'object') v.combat.actorVitals = {};
       if (!v.combat.actorVitals[def.id]) {
         const defMaxHp = Math.max(80, Math.round(def.scores.RV * 2.2));
@@ -764,8 +777,10 @@
 
       // 1. Physiological cost applied FIRST
       const mentalCost = (atkSys === 'SYS-001' || atkSys === 'SYS-004' || atkSys === 'SYS-005') ? 10 : 4;
+      // Peça acima do estágio de domínio cansa mais a cada golpe (ITEM_TUNING.overStage).
+      const gearOverStageFatigue = (atk.id === 'PLAYER' && getGearBoost().overStage && gearTuning()) ? gearTuning().overStage.fatiguePerTurn : 0;
       if (atk.id === 'PLAYER') {
-        v.combat.playerFatigue = clamp(v.combat.playerFatigue + baseFatigueCost, 0, 100);
+        v.combat.playerFatigue = clamp(v.combat.playerFatigue + baseFatigueCost + gearOverStageFatigue, 0, 100);
         v.combat.playerStamina = clamp(v.combat.playerStamina - baseFatigueCost, 0, 100);
         v.combat.playerMental = clamp(v.combat.playerMental - mentalCost, 0, 100);
       }
@@ -778,12 +793,25 @@
       // Combatentes, atiradores e inventores do bando abrem espaço e cobrem o capitão (teto em CREW_CLASS_TUNING).
       const crewMods = (atk.id === 'PLAYER' && window.UVP_CREW_ENGINE) ? window.UVP_CREW_ENGINE.getCrewModifiers() : null;
       const crewSupportMult = 1 + (crewMods ? crewMods.crewSupportPct : 0) / 100;
+      // Arma do capitão soma dano físico; a defesa do capitão corta o físico que ele recebe (ITEM_TUNING).
+      const atkGear = atk.id === 'PLAYER' ? getGearBoost() : null;
+      const defGear = def.id === 'PLAYER' ? getGearBoost() : null;
+      const weaponPower = atkGear ? atkGear.weaponPower : 0;
+      const armorMult = defGear ? armorDamageMult(defGear.armor) : 1;
       const physicalDamageApplied = (interaction && interaction.touches === false)
         ? 0
-        : Math.max(4, Math.round((12 + (rawOffense - rawDefense) * 0.45 - fatiguePenalty) * injuryPenalty.forca * crewSupportMult));
+        : Math.max(4, Math.round((12 + (rawOffense - rawDefense) * 0.45 - fatiguePenalty + weaponPower) * injuryPenalty.forca * crewSupportMult * armorMult));
 
       // Weapon wear reflects real physical clash (inventor a bordo cuida das armas)
       if (window.UVP_CRAFT_ENGINE) window.UVP_CRAFT_ENGINE.applyWear('weapons', Math.max(1, Math.round(2 * (crewMods ? crewMods.weaponWearMult : 1))));
+      // Equipamento do capitão: a arma gasta a cada golpe dado; a defesa, a cada golpe que entra (mais no golpe pesado).
+      const gearWear = {};
+      const gt = gearTuning();
+      if (gt && atk.id === 'PLAYER') gearWear.attackerWeapon = wearSlot('arma', gt.wear.weaponPerAttack);
+      if (gt && def.id === 'PLAYER' && physicalDamageApplied > 0) {
+        const heavyAt = (typeof COMBAT_INJURY_TUNING !== 'undefined') ? COMBAT_INJURY_TUNING.temporaryAt : 34;
+        gearWear.defenderArmor = wearSlot('defesa', gt.wear.armorPerHit + (physicalDamageApplied >= heavyAt ? gt.wear.armorHeavyHitExtra : 0));
+      }
 
       // Ferimentos: quem apanha forte se machuca por alguns dias; só golpe extremo deixa sequela permanente.
       // Atacar com o capitão exausto distende o corpo (lesão leve/moderada, nunca permanente).
@@ -860,6 +888,10 @@
           defenderKilled = Boolean(deathRes && deathRes.ok);
         }
       }
+      // Saque: o capitão pode tirar uma peça de quem derrotou (rank abaixo do derrotado, teto da região).
+      const loot = (defenderDefeated && atk.id === 'PLAYER' && def.id !== 'PLAYER')
+        ? lootFrom(def.id, actorRankFromScores(def.scores), v.worldSim.day + '|' + (v.combat.turnCount + 1))
+        : null;
 
       v.combat.turnCount += 1;
       const record = {
@@ -888,6 +920,15 @@
         matrixRule: matrix.rule,
         newInjury,
         crewSupportPct: crewMods ? crewMods.crewSupportPct : 0,
+        gear: {
+          attacker: atk.id === 'PLAYER' ? getGearBoost().pieces : null,
+          defender: def.id === 'PLAYER' ? getGearBoost().pieces : null,
+          weaponPower,
+          armorMult: Number(armorMult.toFixed(3)),
+          overStageFatigue: gearOverStageFatigue,
+          wear: gearWear,
+          loot
+        },
         injuries: injuries.map(inj => ({ target: inj.target, label: inj.label, part: inj.part, severity: inj.severity, daysRemaining: inj.daysRemaining })),
         injuryPenalty: Object.keys(injuryPenalty).filter(k => k !== '_techStat').reduce((o, k) => { o[k] = injuryPenalty[k]; return o; }, {})
       };
@@ -2843,6 +2884,569 @@
     setMemberClass,
     candidatesHere,
     describeForNarration
+  });
+
+  // ---------------------------------------------------------------------------
+  // EQUIPAMENTO DO CAPITÃO (UVP_EQUIPMENT_ENGINE) — Pacote I
+  // ---------------------------------------------------------------------------
+  // Cada peça é uma instância de um item do catálogo (ITEMS_CATALOG, módulo 02) com rank,
+  // durabilidade e origem. Peças equipadas somam passos de letra nos eixos do capitão pela mesma
+  // regra dos sistemas de poder; desgaste, estágio de domínio e afinidade mudam o quanto rendem.
+  // Toda escrita passa por runTx; as leituras (efeito, loja) são puras e deterministas.
+
+  function gearTuning() {
+    return (typeof ITEM_TUNING !== 'undefined') ? ITEM_TUNING : null;
+  }
+
+  function emptyGearState() {
+    return { items: {}, equipped: { arma: null, defesa: null, acessorio: null }, nextSeq: 1, log: [] };
+  }
+
+  function ensureGear() {
+    const v = ensureState();
+    if (!v) return null;
+    if (!v.gear || typeof v.gear !== 'object') v.gear = emptyGearState();
+    const g = v.gear;
+    if (!g.items || typeof g.items !== 'object') g.items = {};
+    if (!g.equipped || typeof g.equipped !== 'object') g.equipped = { arma: null, defesa: null, acessorio: null };
+    ['arma', 'defesa', 'acessorio'].forEach(s => { if (!(s in g.equipped)) g.equipped[s] = null; });
+    if (!Number.isFinite(Number(g.nextSeq)) || g.nextSeq < 1) g.nextSeq = 1;
+    if (!Array.isArray(g.log)) g.log = [];
+    return g;
+  }
+
+  function catalogItem(itemId) {
+    return (typeof findCatalogItem === 'function') ? findCatalogItem(String(itemId || '')) : null;
+  }
+
+  function gearLog(g, text) {
+    const v = ensureState();
+    g.log.unshift({ day: v ? v.worldSim.day : 1, text });
+    if (g.log.length > 30) g.log.length = 30;
+  }
+
+  /** Estágio de domínio que vale para o item: o do sistema dele, se o capitão o usa; senão o mais alto. */
+  function playerStageForItem(item) {
+    const ps = ensurePowerSheet();
+    if (!ps) return 1;
+    const ids = activeSystemIds(ps);
+    if (!ids.length) return 1;
+    if (item && item.system && ids.includes(item.system)) return stageForXp(ps.mastery[item.system]).stage;
+    return ids.reduce((best, id) => Math.max(best, stageForXp(ps.mastery[id]).stage), 1);
+  }
+
+  /** O sistema do item é a afinidade (ou a fruta) do capitão? */
+  function itemMatchesAffinity(item) {
+    const ps = ensurePowerSheet();
+    return Boolean(ps && item && item.system && activeSystemIds(ps).includes(item.system));
+  }
+
+  /**
+   * Quanto uma peça rende agora, já com afinidade, desgaste e estágio:
+   * arma → power (dano físico somado), defesa → armor, acessório → steps no eixo.
+   * @param {object} inst instância guardada em gear.items
+   * @returns {{power:number, armor:number, steps:number, axis:string, condition:string, overStage:boolean, affinity:boolean, item:object|null}}
+   */
+  function instanceEffect(inst) {
+    const t = gearTuning();
+    const item = inst ? catalogItem(inst.itemId) : null;
+    const none = (condition) => ({ power: 0, armor: 0, steps: 0, axis: item ? item.axis : 'PD', condition, overStage: false, affinity: false, item });
+    if (!t || !item || item.slot === 'consumivel') return none('sem efeito');
+    const affinity = itemMatchesAffinity(item);
+    const overStage = playerStageForItem(item) < item.minStage;
+    const max = Math.max(1, Number(inst.maxDurability) || item.maxDurability || 1);
+    const dur = Math.max(0, Number(inst.durability) || 0);
+    if (dur <= 0) return Object.assign(none('quebrado'), { overStage, affinity });
+    let mult = 1;
+    let condition = 'inteiro';
+    if (dur / max < t.wornAt) { mult *= 0.5; condition = 'gasto'; }
+    if (overStage) mult *= t.overStage.stepMult;
+    const affMult = affinity ? 1 + t.affinityBonusPct : 1;
+    return {
+      power: Math.round((item.power || 0) * affMult * mult),
+      armor: Math.round((item.armor || 0) * affMult * mult),
+      steps: Math.floor(((item.steps || 0) + (affinity && item.steps ? t.affinityBonusSteps : 0)) * mult),
+      axis: item.axis,
+      condition,
+      overStage,
+      affinity,
+      item
+    };
+  }
+
+  /**
+   * O que as peças equipadas dão ao capitão agora (entra em getActorAxes e em resolveTurn).
+   * @returns {{steps:{PD:number,HT:number,EI:number,RV:number,IP:number}, weaponPower:number, armor:number, overStage:boolean, pieces:object[]}}
+   */
+  function getGearBoost() {
+    const steps = { PD: 0, HT: 0, EI: 0, RV: 0, IP: 0 };
+    const out = { steps, weaponPower: 0, armor: 0, overStage: false, pieces: [] };
+    const v = ensureState();
+    const g = v && v.gear;
+    if (!g || !g.equipped) return out;
+    ['arma', 'defesa', 'acessorio'].forEach(slot => {
+      const inst = g.equipped[slot] ? g.items[g.equipped[slot]] : null;
+      if (!inst) return;
+      const eff = instanceEffect(inst);
+      if (eff.axis in steps) steps[eff.axis] += eff.steps;
+      out.weaponPower += eff.power;
+      out.armor += eff.armor;
+      if (eff.overStage) out.overStage = true;
+      out.pieces.push({ slot, instId: inst.instId, itemId: inst.itemId, name: eff.item ? eff.item.name : inst.itemId, rank: inst.rank, axis: eff.axis, power: eff.power, armor: eff.armor, steps: eff.steps, condition: eff.condition, overStage: eff.overStage, affinity: eff.affinity, durability: inst.durability, maxDurability: inst.maxDurability });
+    });
+    return out;
+  }
+
+  /** Fração do dano físico que passa pela armadura (armorK / (armorK + armadura)). */
+  function armorDamageMult(armor) {
+    const t = gearTuning();
+    const a = Math.max(0, Number(armor) || 0);
+    return t ? t.armorK / (t.armorK + a) : 1;
+  }
+
+  /**
+   * Coloca uma peça do catálogo no baú do capitão.
+   * @param {string} itemId id do catálogo (IT-xxxx)
+   * @param {{source?:string}} [opts]
+   */
+  function acquireItem(itemId, opts) {
+    const item = catalogItem(itemId);
+    if (!item) return { ok: false, msg: 'Item fora do catálogo: ' + itemId };
+    if (item.kind === 'Manopla') return { ok: false, blockedByLock: true, msg: 'A Manopla 1/1 só vem pela forja da Manopla (UVP_CRAFT_ENGINE).' };
+    const o = opts || {};
+    return runTx('Item obtido (' + item.name + ')', ['UVP_EQUIPMENT_ENGINE'], (tx) => {
+      const g = ensureGear();
+      const v = ensureState();
+      const instId = 'GEAR-' + String(g.nextSeq).padStart(4, '0');
+      g.nextSeq += 1;
+      g.items[instId] = {
+        instId,
+        itemId: item.id,
+        rank: item.tier,
+        durability: item.maxDurability,
+        maxDurability: item.maxDurability,
+        acquiredDay: v.worldSim.day,
+        source: String(o.source || 'achado')
+      };
+      gearLog(g, item.name + ' (' + item.tier + ') entrou no baú: ' + String(o.source || 'achado') + '.');
+      if (tx) tx.queueEvent('GEAR_ACQUIRED', { instId, itemId: item.id, rank: item.tier, source: String(o.source || 'achado') }, { sourceEngine: 'UVP_EQUIPMENT_ENGINE' });
+      return { ok: true, instId, itemId: item.id, name: item.name, rank: item.tier };
+    });
+  }
+
+  /** Equipa uma peça do baú no slot dela (a que estava no slot volta para o baú). */
+  function equipItem(instId) {
+    const g0 = ensureGear();
+    const inst = g0 && g0.items[instId];
+    const item = inst ? catalogItem(inst.itemId) : null;
+    if (!inst || !item) return { ok: false, msg: 'Peça não está no baú.' };
+    if (item.slot === 'consumivel') return { ok: false, msg: 'Consumível não se equipa: use-o.' };
+    return runTx('Equipar ' + item.name, ['UVP_EQUIPMENT_ENGINE'], (tx) => {
+      const g = ensureGear();
+      const previous = g.equipped[item.slot];
+      g.equipped[item.slot] = instId;
+      gearLog(g, item.name + ' equipado (' + item.slot + ').');
+      if (tx) tx.queueEvent('GEAR_EQUIPPED', { instId, itemId: item.id, slot: item.slot, previous }, { sourceEngine: 'UVP_EQUIPMENT_ENGINE' });
+      return { ok: true, slot: item.slot, instId, previous };
+    });
+  }
+
+  /** Tira a peça de um slot (ela continua no baú). */
+  function unequipSlot(slot) {
+    const g0 = ensureGear();
+    if (!g0 || !(slot in g0.equipped)) return { ok: false, msg: 'Slot inválido.' };
+    if (!g0.equipped[slot]) return { ok: false, msg: 'Nada equipado em ' + slot + '.' };
+    return runTx('Desequipar ' + slot, ['UVP_EQUIPMENT_ENGINE'], (tx) => {
+      const g = ensureGear();
+      const instId = g.equipped[slot];
+      g.equipped[slot] = null;
+      if (tx) tx.queueEvent('GEAR_UNEQUIPPED', { instId, slot }, { sourceEngine: 'UVP_EQUIPMENT_ENGINE' });
+      return { ok: true, slot, instId };
+    });
+  }
+
+  /**
+   * Usa um consumível: vida volta ao capitão; energia volta à ficha de poder
+   * (sem ficha, vira fôlego). A peça sai do baú.
+   */
+  function useConsumable(instId) {
+    const g0 = ensureGear();
+    const inst = g0 && g0.items[instId];
+    const item = inst ? catalogItem(inst.itemId) : null;
+    if (!inst || !item) return { ok: false, msg: 'Peça não está no baú.' };
+    if (item.slot !== 'consumivel') return { ok: false, msg: item.name + ' não é consumível.' };
+    return runTx('Usar ' + item.name, ['UVP_EQUIPMENT_ENGINE', 'UVP_COMBAT_RESOLVER', 'UVP_POWER_ENGINE'], (tx) => {
+      const g = ensureGear();
+      const v = ensureState();
+      let restored = 0;
+      let target = item.restores;
+      if (item.restores === 'energy' && ensurePowerSheet()) {
+        regenEnergy(item.amount);
+        restored = item.amount;
+      } else if (item.restores === 'energy') {
+        const before = v.combat.playerStamina;
+        v.combat.playerStamina = clamp(before + item.amount, 0, 100);
+        restored = v.combat.playerStamina - before;
+        target = 'stamina';
+      } else {
+        getActorVitals('PLAYER');
+        const vit = v.combat.actorVitals.PLAYER;
+        const before = vit.hp;
+        vit.hp = clamp(before + item.amount, 0, vit.maxHp);
+        if (vit.hp > 0 && vit.status === 'derrotado') vit.status = 'ativo';
+        restored = vit.hp - before;
+      }
+      delete g.items[instId];
+      gearLog(g, item.name + ' usado.');
+      if (tx) tx.queueEvent('GEAR_CONSUMED', { instId, itemId: item.id, restores: target, restored }, { sourceEngine: 'UVP_EQUIPMENT_ENGINE' });
+      return { ok: true, restores: target, restored };
+    });
+  }
+
+  /** Desgasta a peça equipada num slot (chamado de dentro do turno de combate). */
+  function wearSlot(slot, amount) {
+    const v = ensureState();
+    const g = v && v.gear;
+    if (!g || !g.equipped || !g.equipped[slot] || !g.items[g.equipped[slot]]) return null;
+    return runTx('Desgaste de equipamento (' + slot + ')', ['UVP_EQUIPMENT_ENGINE'], () => {
+      const inst = g.items[g.equipped[slot]];
+      const before = inst.durability;
+      inst.durability = Math.max(0, before - Math.max(1, Math.round(Number(amount) || 1)));
+      if (before > 0 && inst.durability === 0) {
+        const item = catalogItem(inst.itemId);
+        gearLog(g, (item ? item.name : inst.itemId) + ' quebrou em combate.');
+      }
+      return { ok: true, instId: inst.instId, durability: inst.durability, maxDurability: inst.maxDurability };
+    }, { persist: false });
+  }
+
+  function currentLocId() {
+    const v = ensureState();
+    return v ? String(v.voyage.currentLocId || 'LOC-001').toUpperCase() : 'LOC-001';
+  }
+
+  function locationEntry(locId) {
+    const db = getDb();
+    const key = String(locId || '').toUpperCase();
+    return (db && Array.isArray(db.locations)) ? db.locations.find(l => String(l.id).toUpperCase() === key) || null : null;
+  }
+
+  /** Faixa de rank de um local (LOC-xxx) pela região dele (REGION_DIFFICULTY, módulo 01). */
+  function locationRankRange(locId) {
+    const loc = locationEntry(locId);
+    if (typeof REGION_DIFFICULTY === 'undefined') return { region: 'East Blue', min: 'E', max: 'C' };
+    const region = (loc && REGION_DIFFICULTY.regions[loc.region]) ? loc.region : regionOfPlace(loc || 'East Blue');
+    const r = REGION_DIFFICULTY.regions[region];
+    return { region, min: r.min, max: r.max };
+  }
+
+  function locationSystem(locId) {
+    const loc = locationEntry(locId);
+    if (!loc || typeof traditionOf !== 'function') return null;
+    const t = traditionOf(loc.tradition);
+    return t ? t.systemId : null;
+  }
+
+  function localPriceMult(locId) {
+    const econ = window.UVP_ECON_ENGINE ? window.UVP_ECON_ENGINE.getIslandEconomy(locId) : null;
+    return econ ? econ.effectiveMult : 1;
+  }
+
+  /**
+   * Estoque da loja de um porto: shopSize peças dentro da faixa da região, metade da tradição local.
+   * Troca a cada shopRestockDays; mesmo dia e mesmo porto dão sempre a mesma loja.
+   * @param {string} [locId]
+   * @returns {{locId:string, region:string, restockDay:number, items:object[]}}
+   */
+  function shopStock(locId) {
+    const t = gearTuning();
+    const key = String(locId || currentLocId()).toUpperCase();
+    const v = ensureState();
+    const day = v ? v.worldSim.day : 1;
+    const range = locationRankRange(key);
+    const restockDay = Math.floor((day - 1) / t.shopRestockDays) * t.shopRestockDays + 1;
+    const lo = rankIndex(range.min), hi = rankIndex(range.max);
+    const pool = ensureItemsCatalog().filter(i => {
+      const r = rankIndex(i.tier);
+      return r >= lo && r <= hi && t.shopMethods.includes(i.method) && i.kind !== 'Manopla';
+    });
+    const sys = locationSystem(key);
+    const local = pool.filter(i => i.system === sys);
+    const picked = [];
+    const take = (list, salt) => {
+      const rest = list.filter(i => !picked.includes(i));
+      if (!rest.length) return;
+      picked.push(rest[Math.floor(detHash('loja|' + key + '|' + restockDay + '|' + salt) * rest.length)]);
+    };
+    for (let n = 0; n < t.shopSize && picked.length < pool.length; n++) take(n % 2 === 0 && local.length ? local : pool, n);
+    const mult = localPriceMult(key);
+    return {
+      locId: key,
+      region: range.region,
+      restockDay,
+      items: picked.map(i => ({ itemId: i.id, name: i.name, rank: i.tier, slot: i.slot, axis: i.axis, kind: i.kind, system: i.system, price: Math.round(i.price * mult) }))
+    };
+  }
+
+  /** Compra uma peça da loja do porto onde o navio está. */
+  function buyItem(itemId) {
+    const loc = currentLocId();
+    const offer = shopStock(loc).items.find(i => i.itemId === itemId);
+    if (!offer) return { ok: false, msg: 'Essa peça não está à venda neste porto.' };
+    return runTx('Compra de ' + offer.name, ['UVP_EQUIPMENT_ENGINE', 'UVP_ECON_ENGINE'], (tx) => {
+      if ((state.meta.berries || 0) < offer.price) return { ok: false, msg: 'Saldo insuficiente (' + offer.price.toLocaleString('pt-BR') + ' B$).' };
+      state.meta.berries -= offer.price;
+      const locEntry = locationEntry(loc);
+      const got = acquireItem(itemId, { source: 'compra em ' + (locEntry ? locEntry.name : loc) });
+      if (!got || !got.ok) return got || { ok: false, msg: 'Compra recusada.' };
+      safeLedger('LOJA', 'Compra: ' + offer.name + ' (' + offer.rank + ') por ' + offer.price.toLocaleString('pt-BR') + ' B$ em ' + loc + '.');
+      if (tx) tx.queueEvent('GEAR_BOUGHT', { itemId, instId: got.instId, price: offer.price, locId: loc }, { sourceEngine: 'UVP_EQUIPMENT_ENGINE' });
+      safeUpdateHeader();
+      return { ok: true, instId: got.instId, price: offer.price };
+    });
+  }
+
+  /** Valor de venda: sellRatio do preço, pela durabilidade que sobra, no preço do porto. */
+  function sellValue(instId, locId) {
+    const t = gearTuning();
+    const g = ensureGear();
+    const inst = g && g.items[instId];
+    const item = inst ? catalogItem(inst.itemId) : null;
+    if (!inst || !item) return 0;
+    const ratio = item.slot === 'consumivel' ? 1 : Math.max(0, inst.durability) / Math.max(1, inst.maxDurability);
+    return Math.round(item.price * t.sellRatio * ratio * localPriceMult(locId || currentLocId()));
+  }
+
+  /** Vende uma peça do baú no porto atual (se estiver equipada, sai do slot). */
+  function sellItem(instId) {
+    const g0 = ensureGear();
+    const inst = g0 && g0.items[instId];
+    const item = inst ? catalogItem(inst.itemId) : null;
+    if (!inst || !item) return { ok: false, msg: 'Peça não está no baú.' };
+    if (item.curated && item.owner && !/^Sem dono/.test(item.owner)) return { ok: false, msg: item.name + ' tem dono no mundo: vendê-la chamaria atenção demais.' };
+    const loc = currentLocId();
+    const value = sellValue(instId, loc);
+    return runTx('Venda de ' + item.name, ['UVP_EQUIPMENT_ENGINE', 'UVP_ECON_ENGINE'], (tx) => {
+      const g = ensureGear();
+      Object.keys(g.equipped).forEach(s => { if (g.equipped[s] === instId) g.equipped[s] = null; });
+      delete g.items[instId];
+      state.meta.berries = (state.meta.berries || 0) + value;
+      gearLog(g, item.name + ' vendido por ' + value.toLocaleString('pt-BR') + ' B$.');
+      safeLedger('LOJA', 'Venda: ' + item.name + ' por ' + value.toLocaleString('pt-BR') + ' B$ em ' + loc + '.');
+      if (tx) tx.queueEvent('GEAR_SOLD', { instId, itemId: item.id, value, locId: loc }, { sourceEngine: 'UVP_EQUIPMENT_ENGINE' });
+      safeUpdateHeader();
+      return { ok: true, value };
+    });
+  }
+
+  /** Custo do reparo: preço × repairCostRatio × fração gasta × preço do porto × ofício do bando. */
+  function repairCost(instId) {
+    const t = gearTuning();
+    const g = ensureGear();
+    const inst = g && g.items[instId];
+    const item = inst ? catalogItem(inst.itemId) : null;
+    if (!inst || !item || item.slot === 'consumivel') return 0;
+    const missing = 1 - Math.max(0, inst.durability) / Math.max(1, inst.maxDurability);
+    if (missing <= 0) return 0;
+    const cm = (window.UVP_CREW_ENGINE && typeof window.UVP_CREW_ENGINE.getCrewModifiers === 'function') ? window.UVP_CREW_ENGINE.getCrewModifiers() : null;
+    return Math.max(t.minRepairCost, Math.round(item.price * t.repairCostRatio * missing * localPriceMult(currentLocId()) * (cm ? cm.repairCostMult : 1)));
+  }
+
+  /** Repara uma peça até a durabilidade máxima, pagando no porto atual. */
+  function repairItem(instId) {
+    const g0 = ensureGear();
+    const inst = g0 && g0.items[instId];
+    const item = inst ? catalogItem(inst.itemId) : null;
+    if (!inst || !item) return { ok: false, msg: 'Peça não está no baú.' };
+    if (item.slot === 'consumivel') return { ok: false, msg: 'Consumível não se repara.' };
+    if (inst.durability >= inst.maxDurability) return { ok: false, msg: item.name + ' já está inteiro.' };
+    const cost = repairCost(instId);
+    return runTx('Reparo de ' + item.name, ['UVP_EQUIPMENT_ENGINE', 'UVP_ECON_ENGINE'], (tx) => {
+      if ((state.meta.berries || 0) < cost) return { ok: false, msg: 'Saldo insuficiente para o reparo (' + cost.toLocaleString('pt-BR') + ' B$).' };
+      const g = ensureGear();
+      state.meta.berries -= cost;
+      g.items[instId].durability = g.items[instId].maxDurability;
+      gearLog(g, item.name + ' reparado por ' + cost.toLocaleString('pt-BR') + ' B$.');
+      safeLedger('FORJA', 'Reparo de ' + item.name + ' (' + cost.toLocaleString('pt-BR') + ' B$).');
+      if (tx) tx.queueEvent('GEAR_REPAIRED', { instId, itemId: item.id, cost }, { sourceEngine: 'UVP_EQUIPMENT_ENGINE' });
+      safeUpdateHeader();
+      return { ok: true, cost };
+    });
+  }
+
+  /** Próximo grau de feitura de uma peça de base (curadas e consumíveis não sobem). */
+  function nextGradeItem(item) {
+    if (!item || !item.baseId || item.slot === 'consumivel' || typeof ITEM_GRADES === 'undefined') return null;
+    const idx = ITEM_GRADES.findIndex(gr => gr.id === item.grade);
+    const next = ITEM_GRADES[idx + 1];
+    if (!next) return null;
+    return catalogItem('IT-' + item.baseId.slice(3) + '-' + next.id.slice(0, 3).toUpperCase());
+  }
+
+  /**
+   * Plano de forja: o que a peça vira, quanto custa e por que não dá (aço do porto, teto da região).
+   * @returns {{ok:boolean, msg?:string, next?:object, cost?:number}}
+   */
+  function forgePlan(instId) {
+    const t = gearTuning();
+    const g = ensureGear();
+    const inst = g && g.items[instId];
+    const item = inst ? catalogItem(inst.itemId) : null;
+    if (!inst || !item) return { ok: false, msg: 'Peça não está no baú.' };
+    const next = nextGradeItem(item);
+    if (!next) return { ok: false, msg: item.curated ? item.name + ' é peça única: a forja não mexe nela.' : item.name + ' já está no grau mais alto.' };
+    const loc = currentLocId();
+    const range = locationRankRange(loc);
+    if (rankIndex(next.tier) > rankIndex(range.max)) return { ok: false, msg: 'Nenhuma forja de ' + range.region + ' trabalha peça de rank ' + next.tier + '.' };
+    const econ = window.UVP_ECON_ENGINE ? window.UVP_ECON_ENGINE.getIslandEconomy(loc) : null;
+    const steel = econ ? Number(econ.stocks.steel || 0) : 0;
+    if (steel < t.forge.minSteelStock) return { ok: false, msg: 'O porto está sem aço para a forja (estoque ' + steel + ').' };
+    const cost = Math.max(t.minRepairCost, Math.round((next.price - item.price) * t.forge.costRatio * (econ ? econ.effectiveMult : 1)));
+    return { ok: true, next, cost, steelUse: t.forge.steelUse, locId: loc };
+  }
+
+  /** Forja a peça no grau seguinte: gasta berries e aço do porto, mantém a proporção de durabilidade. */
+  function forgeUpgrade(instId) {
+    const plan = forgePlan(instId);
+    if (!plan.ok) return plan;
+    return runTx('Forja de ' + plan.next.name, ['UVP_EQUIPMENT_ENGINE', 'UVP_ECON_ENGINE', 'UVP_CRAFT_ENGINE'], (tx) => {
+      if ((state.meta.berries || 0) < plan.cost) return { ok: false, msg: 'Saldo insuficiente para a forja (' + plan.cost.toLocaleString('pt-BR') + ' B$).' };
+      const v = ensureState();
+      const g = ensureGear();
+      const inst = g.items[instId];
+      const ratio = Math.max(0, inst.durability) / Math.max(1, inst.maxDurability);
+      state.meta.berries -= plan.cost;
+      v.econ.islands[plan.locId].stocks.steel = Math.max(0, v.econ.islands[plan.locId].stocks.steel - plan.steelUse);
+      const from = inst.itemId;
+      inst.itemId = plan.next.id;
+      inst.rank = plan.next.tier;
+      inst.maxDurability = plan.next.maxDurability;
+      inst.durability = Math.max(1, Math.round(plan.next.maxDurability * ratio));
+      gearLog(g, 'Forjado: ' + plan.next.name + ' (' + plan.next.tier + ').');
+      safeLedger('FORJA', 'Forja: ' + plan.next.name + ' (' + plan.next.tier + ') por ' + plan.cost.toLocaleString('pt-BR') + ' B$ em ' + plan.locId + '.');
+      recordCauseSafe('GEAR_FORGED', 'Forja de ' + plan.next.name + ' em ' + plan.locId, v.worldSim.day, [plan.locId, plan.next.id], ['UVP_EQUIPMENT_ENGINE', 'UVP_ECON_ENGINE']);
+      if (tx) tx.queueEvent('GEAR_FORGED', { instId, from, to: plan.next.id, rank: plan.next.tier, cost: plan.cost, locId: plan.locId }, { sourceEngine: 'UVP_EQUIPMENT_ENGINE' });
+      safeUpdateHeader();
+      return { ok: true, itemId: plan.next.id, rank: plan.next.tier, cost: plan.cost };
+    });
+  }
+
+  /**
+   * Escolhe (sem gravar) o item que um derrotado deixa cair: chance dropChancePct, rank até
+   * ranksBelowDefender abaixo do defensor e dentro da faixa da região onde o navio está.
+   * @returns {object|null} item do catálogo
+   */
+  function lootPick(defenderId, defenderRank, salt) {
+    const t = gearTuning();
+    const roll = detHash('saque|' + defenderId + '|' + salt);
+    if (roll * 100 >= t.loot.dropChancePct) return null;
+    const range = locationRankRange(currentLocId());
+    const cap = Math.min(rankIndex(range.max), Math.max(0, rankIndex(defenderRank || 'E') - t.loot.ranksBelowDefender));
+    const minIdx = Math.min(cap, rankIndex(range.min));
+    let n = 0;
+    const rank = rollRank(() => detHash('saque-rank|' + defenderId + '|' + salt + '|' + (n++)), RANK_TIERS[cap], RANK_TIERS[minIdx]);
+    const pool = ensureItemsCatalog().filter(i => !i.curated && i.tier === rank);
+    if (!pool.length) return null;
+    return pool[Math.floor(detHash('saque-item|' + defenderId + '|' + salt) * pool.length)];
+  }
+
+  /** Saque de um derrotado: grava a peça no baú (dentro do turno de combate). */
+  function lootFrom(defenderId, defenderRank, salt) {
+    const item = lootPick(defenderId, defenderRank, salt);
+    if (!item) return null;
+    const got = acquireItem(item.id, { source: 'saque de ' + defenderId });
+    return got && got.ok ? { instId: got.instId, itemId: item.id, name: item.name, rank: item.tier } : null;
+  }
+
+  /**
+   * Achado no mar (evento raro de baú): peça comum de rank sorteado pelos pesos de loot dentro
+   * da faixa da região onde o navio está. Determinístico pelo salt (dia e cena).
+   * @param {string} salt
+   */
+  function grantSeaFind(salt) {
+    const range = locationRankRange(currentLocId());
+    let n = 0;
+    const rank = rollRank(() => detHash('achado-rank|' + salt + '|' + (n++)), range.max, range.min);
+    const pool = ensureItemsCatalog().filter(i => !i.curated && i.tier === rank);
+    if (!pool.length) return { ok: false, msg: 'Nada de valor no baú.' };
+    const item = pool[Math.floor(detHash('achado-item|' + salt) * pool.length)];
+    return acquireItem(item.id, { source: 'achado no mar' });
+  }
+
+  /**
+   * Peça de tesouro para quem não escolheu fruta (marco do Arco 1): slot da classe do capitão,
+   * no sistema da afinidade dele, no grau treasureGrade. Só escolhe; quem entrega é a cena.
+   * @param {string} classId id de CREW_CLASSES
+   * @param {string} affinityId id de POWER_SYSTEMS_12
+   * @returns {object|null}
+   */
+  function itemForClass(classId, affinityId) {
+    const t = gearTuning();
+    const slot = t.classSlot[String(classId || '').toLowerCase()] || 'arma';
+    const bases = (typeof ITEM_BASES !== 'undefined') ? ITEM_BASES.filter(b => b.system === affinityId && b.slot === slot) : [];
+    const base = bases[0] || (typeof ITEM_BASES !== 'undefined' ? ITEM_BASES.find(b => b.system === affinityId) : null);
+    if (!base) return null;
+    return catalogItem('IT-' + base.id.slice(3) + '-' + t.treasureGrade.slice(0, 3).toUpperCase());
+  }
+
+  /** Baú com o item do catálogo, o efeito atual e se está equipado. */
+  function listInventory() {
+    const v = ensureState();
+    const g = (v && v.gear) || emptyGearState();
+    const equippedIds = Object.values(g.equipped || {});
+    return Object.values(g.items || {}).map(inst => {
+      const eff = instanceEffect(inst);
+      return Object.assign({}, inst, {
+        item: eff.item,
+        effect: { power: eff.power, armor: eff.armor, steps: eff.steps, axis: eff.axis, condition: eff.condition, overStage: eff.overStage, affinity: eff.affinity },
+        equipped: equippedIds.includes(inst.instId)
+      });
+    }).sort((a, b) => a.instId.localeCompare(b.instId));
+  }
+
+  /** Peças equipadas como "Nome (estado)" para o pedido de narração (sem números). */
+  function gearNarrationList() {
+    return getGearBoost().pieces.map(p => {
+      const cond = p.condition === 'quebrado' ? 'quebrado' : p.condition === 'gasto' ? 'gasto' : 'em bom estado';
+      return p.name + ' (' + cond + (p.overStage ? ', pesado demais para o domínio atual' : '') + ')';
+    });
+  }
+
+  /** Texto curto para o narrador: o que o capitão carrega e em que estado (sem números). */
+  function describeGearForNarration() {
+    const parts = gearNarrationList();
+    if (!parts.length) return 'O capitão luta sem equipamento de destaque.';
+    return 'Equipamento do capitão: ' + parts.join('; ') + '.';
+  }
+
+  window.UVP_EQUIPMENT_ENGINE = Object.freeze({
+    version: '1.0.0',
+    slots: ['arma', 'defesa', 'acessorio'],
+    getState: () => ensureGear(),
+    listInventory,
+    instanceEffect,
+    getGearBoost,
+    armorDamageMult,
+    acquire: acquireItem,
+    equip: equipItem,
+    unequip: unequipSlot,
+    useConsumable,
+    wearSlot,
+    shopStock,
+    buy: buyItem,
+    sellValue,
+    sell: sellItem,
+    repairCost,
+    repair: repairItem,
+    forgePlan,
+    forgeUpgrade,
+    lootPick,
+    lootFrom,
+    grantSeaFind,
+    itemForClass,
+    locationRankRange,
+    narrationList: gearNarrationList,
+    describeForNarration: describeGearForNarration
   });
 
   // ---------------------------------------------------------------------------

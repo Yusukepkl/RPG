@@ -198,7 +198,7 @@ function collectFullContextSnapshot() {
     weather: state.survivalState ? state.survivalState.weather : 'Céu Aberto',
     islandsUniqueCount: typeof ALL_ISLANDS !== 'undefined' ? ALL_ISLANDS.length : 0,
     characters2000Count: typeof CHARACTERS_2000 !== 'undefined' ? CHARACTERS_2000.length : 0,
-    items5000Count: typeof ITEMS_5000 !== 'undefined' ? ITEMS_5000.length : 0,
+    itemsCatalogCount: ensureItemsCatalog().length,
     fruitsCatalogCount: typeof FRUITS_CATALOG !== 'undefined' ? FRUITS_CATALOG.length : 0,
     supernovaCrewsCount: (state.supernovaCrews || []).length,
     sceneArchiveCount: (state.sceneArchive || []).length,
@@ -345,15 +345,15 @@ function runTwoSceneStressTest() {
 // =========================================================
 
 function run10SceneAuditBattery(reason = 'manual') {
-  ensureItems5000();
+  ensureItemsCatalog();
   hydrateCanonRulesAndSupernovas();
   hydrateAllProfiles();
   const audit = runAudit();
   const checks = [
     { name: `Ilhas únicas (${ISLANDS_TOTAL})`, ok: ALL_ISLANDS.length === ISLANDS_TOTAL && new Set(ALL_ISLANDS.map(i => i.name)).size === ISLANDS_TOTAL },
     { name: 'Personagens (2.000 · fatos concretos)', ok: CHARACTERS_2000.length === 2000 && CHARACTERS_2000.every(c => c.verifiedFactsOnly) },
-    { name: 'Itens & Armas (5.000 · 0 personalidade)', ok: ITEMS_5000.length === 5000 && ITEMS_5000.every(i => !('personality' in i)) },
-    { name: 'Manopla de energia no catálogo', ok: ITEMS_5000.some(i => i.kind === 'Manopla') },
+    { name: `Itens & Armas (${ITEMS_CATALOG.length} · rank, preço e eixo conferidos)`, ok: itemsCatalogIntegrity().ok },
+    { name: 'Manopla de energia no catálogo (1/1)', ok: ITEMS_CATALOG.filter(i => i.kind === 'Manopla').length === 1 },
     { name: 'Akuma no Mi (350+ · 200 Míticas + 140+ Canônicas)', ok: FRUITS_CATALOG.length >= 350 && CANON_FRUITS_140.length >= 138 && MYTHIC_FRUITS_200.length === 200 && state.locks.noManualFruitAdd === true },
     { name: 'Bandos rivais Supernova no mundo', ok: Array.isArray(state.supernovaCrews) && state.supernovaCrews.length > 0 },
     { name: 'Grand Line aberta (dif. extrema)', ok: state.locks.grandLineLockedUntilReady === false && state.locks.grandLineOpenHighDifficulty === true },

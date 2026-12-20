@@ -12,6 +12,8 @@ export interface NarrateRequestPayload {
   powers: string[];
   /** Tripulantes no formato "Nome (Classe/Subclasse)", até 11. Só prosa: a IA não muda a tripulação. */
   crew: string[];
+  /** Equipamento do capitão no formato "Nome (estado)", até 3 peças. Só prosa: a IA não dá nem tira itens. */
+  gear: string[];
   location: string;
   sea: string;
   worldDay: number;
@@ -129,6 +131,7 @@ export function validateNarrateRequest(
       affinity: sanitizeNarrativeText(obj.affinity || 'Haki', 40) || 'Haki',
       powers: sanitizeStringList(obj.powers, 3, 80),
       crew: sanitizeStringList(obj.crew, 11, 80),
+      gear: sanitizeStringList(obj.gear, 3, 80),
       location,
       sea: sanitizeNarrativeText(obj.sea || 'East Blue', 40) || 'East Blue',
       worldDay: clampInt(obj.worldDay, 1, 1, 99999),
@@ -176,6 +179,7 @@ export function buildNarrationPrompt(ctx: NarrateRequestPayload): {
     afinidade: ctx.affinity,
     poderesDoCapitao: ctx.powers,
     tripulacao: ctx.crew,
+    equipamentoDoCapitao: ctx.gear,
     local: ctx.location,
     mar: ctx.sea,
     diaMundial: ctx.worldDay,

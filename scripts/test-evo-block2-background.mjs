@@ -162,7 +162,7 @@ await test('B2-02: Enriquecimento real de ilhas, sub-locais, armas/itens, ITEM-0
     const subPlaces = generateDistinctIslandPlaces(isl0);
     const item1 = { id: 'ITEM-001', name: 'Manopla Arcana', kind: 'Artefato' };
     const bgItem1 = bg.enrichEntity('item', item1);
-    const weaponSample = ITEMS_5000[10];
+    const weaponSample = ITEMS_CATALOG[10];
     const bgWeapon = bg.enrichEntity('weapon', weaponSample);
     const fruitSample = (typeof FRUITS_CATALOG !== 'undefined' && FRUITS_CATALOG[0]) || { id: 'FR-001', name: 'Gomu Gomu no Mi', type: 'Paramecia', price: '500M B$' };
     const bgFruit = bg.enrichEntity('fruit', fruitSample);

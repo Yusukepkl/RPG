@@ -172,41 +172,246 @@ const RECRUITMENT_EVENTS_30 = [
 ];
 
 
+/**
+ * Equipamentos e consumíveis (Pacote I). O item nasce com rank da escala única E..SSS e esse rank
+ * decide quanto ele muda o combate, quanto dura, quanto custa e onde aparece (faixa da região).
+ * Cada slot age de um jeito, para que o rank continue pesando quando os eixos do capitão já estão no topo:
+ * - arma: weaponPowerByRank soma dano físico ao golpe do capitão (antes dos multiplicadores do turno).
+ * - defesa: armorByRank corta o dano físico que o capitão recebe pela razão armorK / (armorK + armadura);
+ *   cada ponto de armadura vale o mesmo e ninguém fica imune (armorK é a armadura que corta metade).
+ * - acessório: stepsByRank soma passos de letra no eixo do item (o mesmo passo dos sistemas de poder).
+ * Afinidade (o sistema do item é o do capitão): +affinityBonusPct na arma e na defesa, +affinityBonusSteps no acessório.
+ * minStageByRank: estágio de domínio pedido para usar o item por inteiro; abaixo dele o item rende
+ *   overStage.stepMult e cansa overStage.fatiguePerTurn a mais por turno.
+ * durabilityByRank: durabilidade máxima; wear: perda por golpe dado (arma) ou recebido (defesa);
+ *   abaixo de wornAt da durabilidade o item rende metade, e com 0 não rende nada até o reparo.
+ * hpByRank / energyByRank: o que um consumível devolve. sellRatio, repairCostRatio e forge regem a economia.
+ * shopRestockDays: a loja de cada porto troca o estoque nesse ritmo; shopMethods: como o item precisa ser obtido
+ *   para aparecer na loja (lendárias e peças com dono nunca estão à venda).
+ */
+const ITEM_TUNING = Object.freeze({
+  slots: Object.freeze(['arma', 'defesa', 'acessorio']),
+  weaponPowerByRank: Object.freeze({ E: 2, D: 3, C: 5, B: 7, A: 10, S: 14, SS: 19, SSS: 25 }),
+  armorByRank: Object.freeze({ E: 6, D: 12, C: 20, B: 30, A: 42, S: 58, SS: 78, SSS: 100 }),
+  armorK: 100,
+  stepsByRank: Object.freeze({ E: 1, D: 1, C: 2, B: 2, A: 3, S: 3, SS: 4, SSS: 5 }),
+  affinityBonusPct: 0.25,
+  affinityBonusSteps: 1,
+  minStageByRank: Object.freeze({ E: 1, D: 1, C: 2, B: 3, A: 3, S: 4, SS: 5, SSS: 5 }),
+  overStage: Object.freeze({ stepMult: 0.5, fatiguePerTurn: 4 }),
+  durabilityByRank: Object.freeze({ E: 40, D: 50, C: 60, B: 70, A: 80, S: 90, SS: 100, SSS: 120 }),
+  wear: Object.freeze({ weaponPerAttack: 1, armorPerHit: 1, armorHeavyHitExtra: 2 }),
+  wornAt: 0.25,
+  hpByRank: Object.freeze({ E: 15, D: 25, C: 35, B: 50, A: 70, S: 90, SS: 120, SSS: 160 }),
+  energyByRank: Object.freeze({ E: 10, D: 15, C: 22, B: 30, A: 40, S: 50, SS: 65, SSS: 80 }),
+  sellRatio: 0.4,
+  repairCostRatio: 0.15,
+  forge: Object.freeze({ minSteelStock: 20, steelUse: 10, costRatio: 0.6 }),
+  loot: Object.freeze({ dropChancePct: 35, ranksBelowDefender: 1 }),
+  shopSize: 6,
+  shopRestockDays: 7,
+  shopMethods: Object.freeze(['À venda por mercador', 'Mercado Negro (rara)', 'Prêmio de competição (torneio)', 'Prêmio de competição (blackjack)']),
+  minRepairCost: 100,
+  // Tesouro do Arco 1 para quem não escolheu fruta: peça da classe do capitão, na afinidade dele.
+  classSlot: Object.freeze({ capitao: 'arma', combatente: 'arma', atirador: 'arma', navegador: 'acessorio', inventor: 'acessorio', carpinteiro: 'defesa', cozinheiro: 'consumivel', medico: 'consumivel', timoneiro: 'acessorio', vigia: 'acessorio', musico: 'acessorio', especialista: 'arma' }),
+  treasureGrade: 'oficial'
+});
+
+/** Graus de feitura: cada grau sobe o rank da base (teto SSS). */
+const ITEM_GRADES = Object.freeze([
+  Object.freeze({ id: 'aprendiz', label: 'feitura de aprendiz', shift: 0 }),
+  Object.freeze({ id: 'oficial', label: 'feitura de oficial', shift: 1 }),
+  Object.freeze({ id: 'mestre', label: 'feitura de mestre', shift: 2 }),
+  Object.freeze({ id: 'lenda', label: 'feitura de lenda', shift: 3 })
+]);
+
+function _ib(id, name, slot, kind, system, axis, baseRank, note, extra) {
+  return Object.freeze(Object.assign({ id, name, slot, kind, system, axis, baseRank, note }, extra || {}));
+}
+
+/**
+ * Bases de item: armas, defesas, acessórios e consumíveis de cada um dos 12 sistemas de poder,
+ * mais o equipamento comum do mar (system null). Nomes e textos próprios do jogo.
+ * axis: no acessório, o eixo que ele reforça; na arma, o estilo (PD corpo a corpo, HT à distância);
+ * na defesa e no consumível, o eixo do corpo (RV) ou da energia (EI). restores: 'hp' ou 'energy' nos consumíveis.
+ */
+const ITEM_BASES = Object.freeze([
+  _ib('IB-HAK-1', 'Katana de bordo', 'arma', 'Espada', 'haki', 'PD', 'D', 'Lâmina reta de convés, boa para quem aprende a revestir o aço com vontade.'),
+  _ib('IB-HAK-2', 'Pistola de pederneira', 'arma', 'Pistola', 'haki', 'HT', 'E', 'Arma de cano curto; com Haki de observação, cada tiro acha a brecha.'),
+  _ib('IB-HAK-3', 'Casaco de capitão reforçado', 'defesa', 'Casaco', 'haki', 'RV', 'E', 'Couro grosso forrado de lona; aguenta corte e sal.'),
+  _ib('IB-HAK-4', 'Log Pose de pulso', 'acessorio', 'Instrumento', 'haki', 'IP', 'D', 'Bússola de agulha magnética que aponta a próxima ilha.'),
+  _ib('IB-HAK-5', 'Carne de porto defumada', 'consumivel', 'Comida', 'haki', 'RV', 'E', 'Peça grande de carne que devolve o fôlego depois da luta.', { restores: 'hp' }),
+
+  _ib('IB-CHK-1', 'Kunai de arremesso', 'arma', 'Adaga / Arremesso', 'chakra', 'HT', 'E', 'Lâmina curta com argola; aceita selos explosivos.'),
+  _ib('IB-CHK-2', 'Shuriken gigante dobrável', 'arma', 'Arremesso', 'chakra', 'PD', 'D', 'Quatro pás que se abrem no ar; pesada e precisa.'),
+  _ib('IB-CHK-3', 'Colete tático de clã', 'defesa', 'Colete', 'chakra', 'RV', 'D', 'Colete de bolsos para pergaminhos, com placas finas no peito.'),
+  _ib('IB-CHK-4', 'Bandana com placa de clã', 'acessorio', 'Bandana', 'chakra', 'EI', 'E', 'Placa de metal gravada com o símbolo da vila escondida.'),
+  _ib('IB-CHK-5', 'Pílula de soldado', 'consumivel', 'Pílula', 'chakra', 'EI', 'D', 'Concentrado de ervas que devolve chakra em batalha.', { restores: 'energy' }),
+
+  _ib('IB-JJK-1', 'Ferramenta amaldiçoada de lâmina curta', 'arma', 'Adaga', 'energia_amaldicoada', 'PD', 'C', 'Lâmina impregnada de energia amaldiçoada; fere maldições sem técnica própria.'),
+  _ib('IB-JJK-2', 'Bastão segmentado amaldiçoado', 'arma', 'Bastão', 'energia_amaldicoada', 'HT', 'C', 'Três segmentos presos por corrente; o golpe vem de onde não se espera.'),
+  _ib('IB-JJK-3', 'Uniforme da escola de feitiçaria', 'defesa', 'Uniforme', 'energia_amaldicoada', 'RV', 'D', 'Tecido escuro reforçado e costurado com fio consagrado.'),
+  _ib('IB-JJK-4', 'Óculos de véu', 'acessorio', 'Óculos', 'energia_amaldicoada', 'EI', 'D', 'Lentes escuras que mostram resíduos de energia amaldiçoada.'),
+  _ib('IB-JJK-5', 'Talismã de selamento', 'consumivel', 'Talismã', 'energia_amaldicoada', 'EI', 'D', 'Papel selado que recolhe energia dispersa e devolve ao portador.', { restores: 'energy' }),
+
+  _ib('IB-MAN-1', 'Grimório de capa gasta', 'arma', 'Grimório', 'mana', 'EI', 'D', 'Livro de feitiços que escolhe o dono; mais páginas se abrem com o uso.'),
+  _ib('IB-MAN-2', 'Espada de mana condensada', 'arma', 'Espada', 'mana', 'PD', 'C', 'Lâmina feita de mana sólida presa a um punho de ferro.'),
+  _ib('IB-MAN-3', 'Manto de esquadrão', 'defesa', 'Manto', 'mana', 'RV', 'D', 'Manto com o brasão do esquadrão; tecido que dispersa feitiços fracos.'),
+  _ib('IB-MAN-4', 'Pedra de mana lapidada', 'acessorio', 'Gema', 'mana', 'EI', 'C', 'Pedra que guarda mana e solta aos poucos.'),
+  _ib('IB-MAN-5', 'Poção de mana', 'consumivel', 'Poção', 'mana', 'EI', 'D', 'Frasco azulado que repõe mana.', { restores: 'energy' }),
+
+  _ib('IB-REI-1', 'Lâmina espiritual sem nome', 'arma', 'Katana', 'reiatsu', 'PD', 'D', 'Espada que ainda não revelou o nome; cresce com o reiatsu do portador.'),
+  _ib('IB-REI-2', 'Arco de partículas espirituais', 'arma', 'Arco', 'reiatsu', 'HT', 'C', 'Arco que junta partículas espirituais do ar em flechas.'),
+  _ib('IB-REI-3', 'Haori de capitão do dojô', 'defesa', 'Haori', 'reiatsu', 'RV', 'C', 'Haori branco com o número do dojô bordado nas costas.'),
+  _ib('IB-REI-4', 'Distintivo de guarda de almas', 'acessorio', 'Distintivo', 'reiatsu', 'IP', 'D', 'Placa de madeira que vibra perto de almas perdidas.'),
+  _ib('IB-REI-5', 'Pílula de recuperação de alma', 'consumivel', 'Pílula', 'reiatsu', 'EI', 'D', 'Pílula que acalma a alma e devolve reiatsu.', { restores: 'energy' }),
+
+  _ib('IB-NEN-1', 'Ioiôs de aço pesado', 'arma', 'Ioiô', 'nen', 'HT', 'D', 'Par de ioiôs de quase vinte quilos; só leve para quem treinou.'),
+  _ib('IB-NEN-2', 'Baralho de cartas afiadas', 'arma', 'Arremesso', 'nen', 'HT', 'E', 'Cartas comuns que cortam como lâmina quando recebem aura.'),
+  _ib('IB-NEN-3', 'Roupa de caçador licenciado', 'defesa', 'Roupa', 'nen', 'RV', 'D', 'Traje de viagem resistente, com bolsos escondidos.'),
+  _ib('IB-NEN-4', 'Licença de caçador', 'acessorio', 'Licença', 'nen', 'IP', 'C', 'Cartão que abre portas, arquivos e leilões fechados.'),
+  _ib('IB-NEN-5', 'Ração de caçador', 'consumivel', 'Comida', 'nen', 'RV', 'E', 'Comida seca para caçadas longas.', { restores: 'hp' }),
+
+  _ib('IB-RES-1', 'Lâmina de aço solar', 'arma', 'Katana', 'respiracao', 'PD', 'C', 'Aço forjado de minério que absorve sol; corta demônios.'),
+  _ib('IB-RES-2', 'Chicote de aço solar', 'arma', 'Chicote', 'respiracao', 'HT', 'C', 'Lâmina flexível que ondula com a respiração do usuário.'),
+  _ib('IB-RES-3', 'Uniforme de caçador de demônios', 'defesa', 'Uniforme', 'respiracao', 'RV', 'D', 'Tecido escuro que resiste a garras fracas.'),
+  _ib('IB-RES-4', 'Amuleto de glicínia', 'acessorio', 'Amuleto', 'respiracao', 'EI', 'D', 'Flor seca de glicínia que afasta criaturas da noite.'),
+  _ib('IB-RES-5', 'Chá de glicínia', 'consumivel', 'Chá', 'respiracao', 'RV', 'D', 'Chá amargo que fecha cortes e acalma o fôlego.', { restores: 'hp' }),
+
+  _ib('IB-KI-1', 'Bastão extensível do templo', 'arma', 'Bastão', 'ki', 'PD', 'D', 'Bastão vermelho que cresce quando recebe ki.'),
+  _ib('IB-KI-2', 'Luvas pesadas de treino', 'arma', 'Luvas', 'ki', 'HT', 'E', 'Luvas com chumbo; cada golpe treina o braço.'),
+  _ib('IB-KI-3', 'Gi com pesos de treino', 'defesa', 'Gi', 'ki', 'RV', 'E', 'Roupa de treino com pesos costurados.'),
+  _ib('IB-KI-4', 'Radar de esferas', 'acessorio', 'Instrumento', 'ki', 'IP', 'C', 'Aparelho que pisca perto de esferas e relíquias de ki.'),
+  _ib('IB-KI-5', 'Feijão dos eremitas', 'consumivel', 'Grão', 'ki', 'RV', 'B', 'Um único grão que fecha feridas e devolve as forças.', { restores: 'hp' }),
+
+  _ib('IB-FER-1', 'Espada colossal de ferro bruto', 'arma', 'Espada Pesada', 'ferro_negro', 'PD', 'C', 'Bloco de ferro afiado; poucos conseguem erguer.'),
+  _ib('IB-FER-2', 'Besta de braço', 'arma', 'Besta', 'ferro_negro', 'HT', 'D', 'Besta pequena que se prende ao antebraço e dispara em sequência.'),
+  _ib('IB-FER-3', 'Armadura de mercenário', 'defesa', 'Armadura', 'ferro_negro', 'RV', 'D', 'Placas de aço remendadas de muitas guerras.'),
+  _ib('IB-FER-4', 'Braço mecânico com canhão', 'acessorio', 'Prótese', 'ferro_negro', 'PD', 'B', 'Prótese de ferro com um canhão curto escondido.'),
+  _ib('IB-FER-5', 'Elixir de pó de fada', 'consumivel', 'Elixir', 'ferro_negro', 'RV', 'C', 'Pó brilhante diluído que fecha ferimentos fundos.', { restores: 'hp' }),
+
+  _ib('IB-ALQ-1', 'Lâmina de prótese transmutada', 'arma', 'Lâmina de braço', 'alquimia', 'PD', 'C', 'A prótese de metal vira lâmina com um círculo riscado.'),
+  _ib('IB-ALQ-2', 'Lança transmutada do chão', 'arma', 'Lança', 'alquimia', 'HT', 'D', 'Lança feita na hora com a pedra do chão; volta a ser chão depois.'),
+  _ib('IB-ALQ-3', 'Casaco vermelho resistente', 'defesa', 'Casaco', 'alquimia', 'RV', 'D', 'Casaco longo de tecido grosso, fácil de reparar com alquimia.'),
+  _ib('IB-ALQ-4', 'Luvas de círculo de transmutação', 'acessorio', 'Luvas', 'alquimia', 'EI', 'C', 'Luvas com o círculo bordado; dispensam desenhar no chão.'),
+  _ib('IB-ALQ-5', 'Kit de reparo de prótese', 'consumivel', 'Kit', 'alquimia', 'RV', 'D', 'Peças e óleo para remendar prótese e corpo depois da luta.', { restores: 'hp' }),
+
+  _ib('IB-MUT-1', 'Garras de liga reforçada', 'arma', 'Garras', 'fator_mutante', 'PD', 'C', 'Lâminas de liga presas ao punho; não cegam fácil.'),
+  _ib('IB-MUT-2', 'Bastão de choque de patrulha', 'arma', 'Bastão', 'fator_mutante', 'HT', 'D', 'Bastão com carga elétrica; derruba sem matar.'),
+  _ib('IB-MUT-3', 'Traje de treino do refúgio', 'defesa', 'Traje', 'fator_mutante', 'RV', 'D', 'Traje justo de tecido que estica junto com o corpo desperto.'),
+  _ib('IB-MUT-4', 'Visor de foco ótico', 'acessorio', 'Visor', 'fator_mutante', 'IP', 'C', 'Visor de quartzo que controla e mira poderes de olhar.'),
+  _ib('IB-MUT-5', 'Soro estabilizador genético', 'consumivel', 'Soro', 'fator_mutante', 'EI', 'C', 'Injeção que acalma o gene desperto e devolve vigor.', { restores: 'energy' }),
+
+  _ib('IB-VIG-1', 'Bumerangue de asa', 'arma', 'Arremesso', 'arsenal_vigilante', 'HT', 'D', 'Lâmina em forma de asa que volta à mão.'),
+  _ib('IB-VIG-2', 'Bastão retrátil de vigilante', 'arma', 'Bastão', 'arsenal_vigilante', 'PD', 'D', 'Bastão de aço que se encaixa no cinto.'),
+  _ib('IB-VIG-3', 'Capa blindada', 'defesa', 'Capa', 'arsenal_vigilante', 'RV', 'C', 'Capa escura com fibra que para lâmina e bala leve.'),
+  _ib('IB-VIG-4', 'Cinto de utilidades', 'acessorio', 'Cinto', 'arsenal_vigilante', 'IP', 'D', 'Cinto com gancho, fumaça, corda e ferramentas.'),
+  _ib('IB-VIG-5', 'Kit tático de primeiros socorros', 'consumivel', 'Kit', 'arsenal_vigilante', 'RV', 'D', 'Bandagens, sutura e analgésico de bolso.', { restores: 'hp' }),
+
+  _ib('IB-MAR-1', 'Sabre de marinheiro', 'arma', 'Sabre', null, 'PD', 'E', 'Lâmina curva padrão de convés.'),
+  _ib('IB-MAR-2', 'Mosquete naval', 'arma', 'Rifle', null, 'HT', 'E', 'Arma longa de bordo, lenta para recarregar.'),
+  _ib('IB-MAR-3', 'Arpão de baleeiro', 'arma', 'Lança', null, 'PD', 'D', 'Arpão de ponta farpada com corda.'),
+  _ib('IB-MAR-4', 'Machado de abordagem', 'arma', 'Machado', null, 'PD', 'E', 'Machado curto para cortar cordame e porta.'),
+  _ib('IB-MAR-5', 'Colete de couro curtido', 'defesa', 'Colete', null, 'RV', 'E', 'Couro grosso de foca, bom contra lâmina leve.'),
+  _ib('IB-MAR-6', 'Escudo de convés', 'defesa', 'Escudo', null, 'RV', 'D', 'Tampa de barril reforçada com aço.'),
+  _ib('IB-MAR-7', 'Luneta de latão', 'acessorio', 'Instrumento', null, 'IP', 'E', 'Luneta de três estágios para ver bandeiras ao longe.'),
+  _ib('IB-MAR-8', 'Bússola de bolso', 'acessorio', 'Instrumento', null, 'IP', 'E', 'Bússola comum; nos Blues, basta.'),
+  _ib('IB-MAR-9', 'Ração de bordo', 'consumivel', 'Comida', null, 'RV', 'E', 'Biscoito duro, peixe seco e limão.', { restores: 'hp' }),
+  _ib('IB-MAR-10', 'Garrafa de rum medicinal', 'consumivel', 'Bebida', null, 'RV', 'E', 'Rum com ervas; limpa corte e esquenta o corpo.', { restores: 'hp' })
+]);
+
+/** Universo de origem de cada sistema (rótulo do códex de itens). */
+function itemOriginLabel(systemId) {
+  if (!systemId) return 'Mar comum';
+  const sys = (typeof POWER_SYSTEMS_12 !== 'undefined') ? POWER_SYSTEMS_12.find(s => s.id === systemId) : null;
+  return sys ? sys.universe : 'Mar comum';
+}
+
+/** Hash estável (FNV-1a) para sorteios determinísticos do catálogo. */
+function _itemHash(str) {
+  let h = 2166136261;
+  const s = String(str || '');
+  for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); }
+  return h >>> 0;
+}
+
+/**
+ * Ilha onde o item costuma aparecer: uma ilha cuja faixa de região comporta o rank,
+ * de preferência da tradição do item. Determinística pelo id.
+ */
+function _itemHomeIsland(item, islands) {
+  const fits = islands.filter(isl => {
+    const r = (typeof regionRankRange === 'function') ? regionRankRange(isl) : { min: 'E', max: 'SSS' };
+    const i = RANK_TIERS.indexOf(item.tier);
+    return i >= RANK_TIERS.indexOf(r.min) && i <= RANK_TIERS.indexOf(r.max) && r.region !== 'Inferno';
+  });
+  const pool = item.system ? fits.filter(isl => isl.tradition === item.system) : [];
+  const list = pool.length ? pool : (fits.length ? fits : islands);
+  return list[_itemHash(item.id) % list.length];
+}
+
+/** Como o item é obtido, pelo rank (os curados guardam o próprio). */
+function _itemMethodForRank(rank) {
+  const i = RANK_TIERS.indexOf(rank);
+  if (i <= 2) return 'À venda por mercador';
+  if (i <= 4) return 'Mercado Negro (rara)';
+  return 'Lendária escondida';
+}
+
+/** Campos de combate de um item (passos, durabilidade, estágio mínimo, consumo). */
+function itemCombatFields(slot, axis, rank, restores) {
+  const fields = {
+    slot,
+    axis,
+    power: slot === 'arma' ? ITEM_TUNING.weaponPowerByRank[rank] : 0,
+    armor: slot === 'defesa' ? ITEM_TUNING.armorByRank[rank] : 0,
+    steps: slot === 'acessorio' ? ITEM_TUNING.stepsByRank[rank] : 0,
+    maxDurability: slot === 'consumivel' ? 0 : ITEM_TUNING.durabilityByRank[rank],
+    minStage: ITEM_TUNING.minStageByRank[rank]
+  };
+  if (slot === 'consumivel') {
+    fields.restores = restores || 'hp';
+    fields.amount = restores === 'energy' ? ITEM_TUNING.energyByRank[rank] : ITEM_TUNING.hpByRank[rank];
+  }
+  return fields;
+}
+
+/** Descrição curta do efeito de um item (códex e loja), pela mesma regra do motor. */
+function itemEffectText(slot, axis, rank, restores) {
+  if (slot === 'consumivel') return `devolve ${(restores === 'energy' ? ITEM_TUNING.energyByRank : ITEM_TUNING.hpByRank)[rank]} de ${restores === 'energy' ? 'energia' : 'vida'}`;
+  const stage = `pede estágio ${ITEM_TUNING.minStageByRank[rank]}`;
+  if (slot === 'arma') return `+${ITEM_TUNING.weaponPowerByRank[rank]} de dano físico (${axis === 'HT' ? 'à distância' : 'corpo a corpo'}); ${stage}`;
+  if (slot === 'defesa') return `armadura ${ITEM_TUNING.armorByRank[rank]} (corta ${Math.round(100 * ITEM_TUNING.armorByRank[rank] / (ITEM_TUNING.armorK + ITEM_TUNING.armorByRank[rank]))}% do dano físico); ${stage}`;
+  return `+${ITEM_TUNING.stepsByRank[rank]} no eixo ${axis}; ${stage}`;
+}
+
 const CURATED_ICONIC_ITEMS = [
-  { name: 'Katana Kusanagi (Lâmina Shinobi)', kind: 'Espada', tier: 'SS', origin: 'Anime (Shinobi)', method: 'Com dono / personagem', owner: 'Sasuke Uchiha', bg: 'Lâmina fina e extremamente resistente, capaz de canalizar relâmpago sem perder o fio; acompanha seu portador original desde a juventude.' },
-  { name: 'Katana das Trevas', kind: 'Espada', tier: 'SS', origin: 'Anime (Grimório)', method: 'Com dono / personagem', owner: 'Yami Sukehiro', bg: 'Espada simples reforçada constantemente por magia das trevas; conhecida por cortar até distâncias consideradas impossíveis.' },
-  { name: 'Martelo do Trovão (Mjölnir-Inspirado)', kind: 'Martelo', tier: 'SSS', origin: 'Marvel', method: 'Lendária escondida', owner: 'Sem dono (escondido)', bg: 'Forjado em metal estelar raro e cercado por lendas de dignidade; rumores indicam que repousa em uma ilha tempestuosa.' },
-  { name: 'Escudo Redondo de Vibranium', kind: 'Escudo', tier: 'SS', origin: 'Marvel', method: 'Recompensa heroica', owner: 'Governo / Ilha Livre', bg: 'Disco quase indestrutível que absorve impacto e ricocheteia com precisão; concedido apenas a quem salva um país de tirania.' },
-  { name: 'Batarangue de Aço Negro (Lote)', kind: 'Adaga / Arremesso', tier: 'A', origin: 'DC', method: 'Mercado Negro (rara)', owner: 'Sem dono (lote raro)', bg: 'Lâminas equilibradas em formato de asa, forjadas para silêncio e desarme sem letalidade desnecessária.' },
-  { name: 'Laço Dourado da Verdade', kind: 'Corrente / Laço', tier: 'SS', origin: 'DC', method: 'Depende de evento', owner: 'Guardiões de Ilha Antiga', bg: 'Corda metálica dourada inquebrável que vibra quando quem a segura enfrenta uma mentira direta.' },
-  { name: 'Espada Grande de Ferro (Guts-Inspirada)', kind: 'Espada Pesada', tier: 'SS', origin: 'Anime', method: 'Lendária escondida', owner: 'Forja Abandonada', bg: 'Bloco colossal de ferro temperado para derrubar até feras blindadas; poucos conseguem erguê-la com uma mão.' },
-  { name: 'Katana Enma (Tributo)', kind: 'Katana', tier: 'SS', origin: 'One Piece', method: 'Recompensa heroica', owner: 'Família de Samurai', bg: 'Lâmina exigente que drena a energia de quem a empunha até provar controle total em combate.' },
-  { name: 'Machado Storm-Forjado', kind: 'Machado', tier: 'SSS', origin: 'Marvel', method: 'Rumor', owner: 'Não confirmado', bg: 'Apenas relatos fragmentados falam de um machado capaz de abrir tempestades ao cortar o ar.' },
-  { name: 'Manopla Protótipo Arcana (ÚNICA 1/1)', kind: 'Manopla', tier: 'A', origin: 'LoL / Original', method: 'Depende de evento (exclusiva)', owner: 'Sem dono · Criadora: Mina Forja-Fina', bg: 'Protótipo de manopla de energia de uma inventora errante. Quem a conquistar vira alvo de interesse do Governo Mundial.' },
-  { name: 'Chinelo Dourado da Justiça (MEME)', kind: 'Item Meme', tier: 'E', origin: 'Meme / One Piece', method: 'Prêmio de competição (blackjack)', owner: 'Taverna do Cais', bg: 'Calçado comum de borracha pesada famoso por ter derrubado um valentão de taverna em um arremesso improvável durante uma aposta.' },
-  { name: 'Panela de Ferro Indestrutível (MEME)', kind: 'Item Meme', tier: 'C', origin: 'Meme / Anime', method: 'À venda por mercador', owner: 'Feira Portuária', bg: 'Usada originalmente para ensopado de peixe, acabou salvando um cozinheiro de três disparos de pistola sem sequer amassar.' },
-  { name: 'Espada de Papelão Sagrado (MEME)', kind: 'Item Meme', tier: 'E', origin: 'Meme', method: 'Prêmio de competição (torneio)', owner: 'Circo Itinerante', bg: 'Troféu irônico entregue ao vencedor de um torneio de blefes; não corta nada, mas arranca risadas até de marinheiros tensos.' }
+  { name: 'Katana Kusanagi (Lâmina Shinobi)', slot: 'arma', axis: 'PD', system: 'chakra', kind: 'Espada', tier: 'SS', origin: 'Anime (Shinobi)', method: 'Com dono / personagem', owner: 'Sasuke Uchiha', bg: 'Lâmina fina e extremamente resistente, capaz de canalizar relâmpago sem perder o fio; acompanha seu portador original desde a juventude.' },
+  { name: 'Katana das Trevas', slot: 'arma', axis: 'PD', system: 'mana', kind: 'Espada', tier: 'SS', origin: 'Anime (Grimório)', method: 'Com dono / personagem', owner: 'Yami Sukehiro', bg: 'Espada simples reforçada constantemente por magia das trevas; conhecida por cortar até distâncias consideradas impossíveis.' },
+  { name: 'Martelo do Trovão (Mjölnir-Inspirado)', slot: 'arma', axis: 'PD', system: 'fator_mutante', kind: 'Martelo', tier: 'SSS', origin: 'Marvel', method: 'Lendária escondida', owner: 'Sem dono (escondido)', bg: 'Forjado em metal estelar raro e cercado por lendas de dignidade; rumores indicam que repousa em uma ilha tempestuosa.' },
+  { name: 'Escudo Redondo de Vibranium', slot: 'defesa', axis: 'RV', system: 'fator_mutante', kind: 'Escudo', tier: 'SS', origin: 'Marvel', method: 'Recompensa heroica', owner: 'Governo / Ilha Livre', bg: 'Disco quase indestrutível que absorve impacto e ricocheteia com precisão; concedido apenas a quem salva um país de tirania.' },
+  { name: 'Batarangue de Aço Negro (Lote)', slot: 'arma', axis: 'HT', system: 'arsenal_vigilante', kind: 'Adaga / Arremesso', tier: 'A', origin: 'DC', method: 'Mercado Negro (rara)', owner: 'Sem dono (lote raro)', bg: 'Lâminas equilibradas em formato de asa, forjadas para silêncio e desarme sem letalidade desnecessária.' },
+  { name: 'Laço Dourado da Verdade', slot: 'acessorio', axis: 'IP', system: 'arsenal_vigilante', kind: 'Corrente / Laço', tier: 'SS', origin: 'DC', method: 'Depende de evento', owner: 'Guardiões de Ilha Antiga', bg: 'Corda metálica dourada inquebrável que vibra quando quem a segura enfrenta uma mentira direta.' },
+  { name: 'Espada Grande de Ferro (Guts-Inspirada)', slot: 'arma', axis: 'PD', system: 'ferro_negro', kind: 'Espada Pesada', tier: 'SS', origin: 'Anime', method: 'Lendária escondida', owner: 'Forja Abandonada', bg: 'Bloco colossal de ferro temperado para derrubar até feras blindadas; poucos conseguem erguê-la com uma mão.' },
+  { name: 'Katana Enma (Tributo)', slot: 'arma', axis: 'PD', system: 'haki', kind: 'Katana', tier: 'SS', origin: 'One Piece', method: 'Recompensa heroica', owner: 'Família de Samurai', bg: 'Lâmina exigente que drena a energia de quem a empunha até provar controle total em combate.' },
+  { name: 'Machado Storm-Forjado', slot: 'arma', axis: 'PD', system: 'fator_mutante', kind: 'Machado', tier: 'SSS', origin: 'Marvel', method: 'Rumor', owner: 'Não confirmado', bg: 'Apenas relatos fragmentados falam de um machado capaz de abrir tempestades ao cortar o ar.' },
+  { name: 'Manopla Protótipo Arcana (ÚNICA 1/1)', slot: 'arma', axis: 'PD', system: 'alquimia', kind: 'Manopla', tier: 'A', origin: 'LoL / Original', method: 'Depende de evento (exclusiva)', owner: 'Sem dono · Criadora: Mina Forja-Fina', bg: 'Protótipo de manopla de energia de uma inventora errante. Quem a conquistar vira alvo de interesse do Governo Mundial.' },
+  { name: 'Chinelo Dourado da Justiça (MEME)', slot: 'arma', axis: 'HT', system: null, kind: 'Item Meme', tier: 'E', origin: 'Meme / One Piece', method: 'Prêmio de competição (blackjack)', owner: 'Taverna do Cais', bg: 'Calçado comum de borracha pesada famoso por ter derrubado um valentão de taverna em um arremesso improvável durante uma aposta.' },
+  { name: 'Panela de Ferro Indestrutível (MEME)', slot: 'defesa', axis: 'RV', system: null, kind: 'Item Meme', tier: 'C', origin: 'Meme / Anime', method: 'À venda por mercador', owner: 'Feira Portuária', bg: 'Usada originalmente para ensopado de peixe, acabou salvando um cozinheiro de três disparos de pistola sem sequer amassar.' },
+  { name: 'Espada de Papelão Sagrado (MEME)', slot: 'arma', axis: 'PD', system: null, kind: 'Item Meme', tier: 'E', origin: 'Meme', method: 'Prêmio de competição (torneio)', owner: 'Circo Itinerante', bg: 'Troféu irônico entregue ao vencedor de um torneio de blefes; não corta nada, mas arranca risadas até de marinheiros tensos.' }
 ];
 
-function generateItems5000() {
-  const kinds = ['Espada', 'Espada', 'Katana', 'Katana', 'Machado', 'Adaga', 'Adaga', 'Lança', 'Arco', 'Pistola', 'Rifle', 'Martelo', 'Bastão', 'Corrente', 'Escudo', 'Grimório', 'Item Meme'];
-  const prefixes = ['Sombria', 'de Aço', 'da Tempestade', 'Rubra', 'do Norte', 'de Obsidiana', 'Veloz', 'Pesada', 'Real', 'Enferrujada', 'de Prata', 'Cinzenta', 'da Maré', 'Silenciosa', 'de Bronze', 'Antiga', 'Fria', 'de Ferro', 'do Caçador', 'de Cristal'];
-  const origins = ['One Piece', 'Anime (Shinobi)', 'Anime (Feitiçaria)', 'Anime (Grimório)', 'Marvel', 'DC', 'Original do Mundo', 'Meme'];
-  const methods = [
-    'Rumor', 'Depende de evento', 'Com dono / personagem', 'Prêmio de competição (luta)',
-    'Prêmio de competição (tiro)', 'Prêmio de competição (torneio)', 'Prêmio de competição (blackjack)',
-    'Mercado Negro (rara)', 'À venda por mercador', 'Posse da Marinha',
-    'Prêmio por derrotar marinheiros', 'Lendária escondida', 'Recompensa heroica (salvar país)',
-    'Recompensa heroica (derrubar organização)'
-  ];
-  const tiers = ['E', 'E', 'D', 'D', 'D', 'C', 'C', 'C', 'B', 'B', 'A', 'A', 'S', 'SS', 'SSS'];
-  const chars = (typeof CHARACTERS_2000 !== 'undefined' && CHARACTERS_2000.length) ? CHARACTERS_2000 : [];
-  const islands = (typeof ALL_ISLANDS !== 'undefined' && ALL_ISLANDS.length) ? ALL_ISLANDS : [{ code: 'EB-001', name: 'Ilha Inicial', sea: 'East Blue' }];
-
+/**
+ * Catálogo de itens do jogo: os curados (com dono, lenda ou evento) e as bases dos 12 sistemas
+ * em quatro graus de feitura. Cada item nasce com rank, preço na faixa do rank, eixo de combate,
+ * durabilidade e uma ilha onde costuma aparecer, dentro da faixa da região.
+ * @returns {object[]}
+ */
+function generateItemsCatalog() {
+  const islands = (typeof ALL_ISLANDS !== 'undefined' && ALL_ISLANDS.length) ? ALL_ISLANDS : [{ code: 'EB-001', name: 'Ilha Inicial', sea: 'East Blue', region: 'East Blue', tier: 'E' }];
   const list = [];
   CURATED_ICONIC_ITEMS.forEach((it, idx) => {
-    const isl = islands[idx % islands.length];
-    list.push({
+    const item = {
       id: `IT-${String(idx + 1).padStart(4, '0')}`,
       name: it.name,
       kind: it.kind,
@@ -215,56 +420,80 @@ function generateItems5000() {
       origin: it.origin,
       method: it.method,
       owner: it.owner,
-      islandCode: isl.code,
-      islandName: isl.name,
-      properties: `${it.kind} classificada (${it.tier}); requer cuidado e domínio compatível em combate.`,
+      system: it.system || null,
+      curated: true,
+      properties: `${it.kind} de rank ${it.tier}: ${itemEffectText(it.slot, it.axis, it.tier, it.restores)}.`,
       background: it.bg,
       isMeme: it.kind === 'Item Meme',
       entityKind: 'item'
+    };
+    Object.assign(item, itemCombatFields(it.slot, it.axis, it.tier));
+    const isl = _itemHomeIsland(item, islands);
+    item.islandCode = isl.code;
+    item.islandName = isl.name;
+    list.push(item);
+  });
+  ITEM_BASES.forEach(base => {
+    ITEM_GRADES.forEach(grade => {
+      const rank = RANK_TIERS[Math.min(RANK_TIERS.length - 1, RANK_TIERS.indexOf(base.baseRank) + grade.shift)];
+      const id = `IT-${base.id.slice(3)}-${grade.id.slice(0, 3).toUpperCase()}`;
+      const item = {
+        id,
+        baseId: base.id,
+        grade: grade.id,
+        name: `${base.name} (${grade.label})`,
+        kind: base.kind,
+        tier: rank,
+        price: priceInRankBand('item', rank, (_itemHash(id) % 100) / 100),
+        origin: itemOriginLabel(base.system),
+        method: _itemMethodForRank(rank),
+        owner: 'Sem dono',
+        system: base.system,
+        curated: false,
+        properties: `${base.kind} de rank ${rank}: ${itemEffectText(base.slot, base.axis, rank, base.restores)}.`,
+        background: base.note,
+        isMeme: false,
+        entityKind: 'item'
+      };
+      Object.assign(item, itemCombatFields(base.slot, base.axis, rank, base.restores));
+      const isl = _itemHomeIsland(item, islands);
+      item.islandCode = isl.code;
+      item.islandName = isl.name;
+      list.push(item);
     });
   });
-
-  for (let i = list.length; i < 5000; i++) {
-    const kind = kinds[(i * 5) % kinds.length];
-    const pref = prefixes[(i * 3) % prefixes.length];
-    const tier = kind === 'Item Meme' ? (i % 7 === 0 ? 'B' : 'E') : tiers[(i * 11) % tiers.length];
-    const origin = kind === 'Item Meme' ? 'Meme' : origins[(i * 7) % origins.length];
-    const method = methods[(i * 13) % methods.length];
-    const isl = islands[i % islands.length];
-    let owner = 'Sem dono conhecido';
-    if (method === 'Com dono / personagem' && chars.length) {
-      owner = chars[(i * 17) % chars.length].name;
-    } else if (method.includes('Marinha') || method.includes('marinheiros')) {
-      owner = `Guarnição da Marinha (${isl.name})`;
-    } else if (method.includes('À venda')) {
-      owner = `Mercador local de ${isl.name}`;
-    } else if (method.includes('Mercado Negro')) {
-      owner = 'Corretor clandestino (aparição rara)';
-    } else if (method === 'Rumor') {
-      owner = 'Não confirmado (apenas rumor)';
-    }
-    list.push({
-      id: `IT-${String(i + 1).padStart(4, '0')}`,
-      name: `${kind} ${pref} #${i + 1}`,
-      kind,
-      tier,
-      price: priceInRankBand('item', tier, ((i * 37) % 100) / 100),
-      origin,
-      method,
-      owner,
-      islandCode: isl.code,
-      islandName: isl.name,
-      properties: `${kind} de classificação ${tier} (${origin}); desempenho ligado ao uso real, conservação e contexto da cena.`,
-      background: `Forjada ou preservada em ligação com ${isl.name} (${isl.sea}). Forma de obtenção: ${method}. Sem personalidade (objeto físico).`,
-      isMeme: kind === 'Item Meme',
-      entityKind: 'item'
-    });
-  }
   return list;
 }
 
-let ITEMS_5000 = [];
-function ensureItems5000() { if (!ITEMS_5000.length) ITEMS_5000 = generateItems5000(); return ITEMS_5000; }
+let ITEMS_CATALOG = [];
+/** Monta o catálogo de itens na primeira leitura e devolve sempre a mesma lista. */
+function ensureItemsCatalog() { if (!ITEMS_CATALOG.length) ITEMS_CATALOG = generateItemsCatalog(); return ITEMS_CATALOG; }
+/** Item do catálogo pelo id (IT-xxxx). */
+function findCatalogItem(itemId) { return ensureItemsCatalog().find(i => i.id === itemId) || null; }
+/**
+ * Confere o catálogo de itens: quantidade esperada (curados + bases × graus), ids únicos,
+ * rank válido, preço dentro da faixa do rank, slot conhecido e a Manopla única (1/1).
+ * @returns {{ok:boolean, count:number, expected:number, problems:string[]}}
+ */
+function itemsCatalogIntegrity() {
+  const list = ensureItemsCatalog();
+  const expected = CURATED_ICONIC_ITEMS.length + ITEM_BASES.length * ITEM_GRADES.length;
+  const problems = [];
+  if (list.length !== expected) problems.push(`quantidade ${list.length} ≠ ${expected}`);
+  const ids = new Set();
+  const slots = ITEM_TUNING.slots.concat(['consumivel']);
+  list.forEach(i => {
+    if (ids.has(i.id)) problems.push(`id repetido ${i.id}`);
+    ids.add(i.id);
+    if (!RANK_TIERS.includes(i.tier)) problems.push(`${i.id} sem rank válido`);
+    else if (!priceFitsRank('item', i.tier, i.price)) problems.push(`${i.id} preço fora da faixa ${i.tier}`);
+    if (!slots.includes(i.slot)) problems.push(`${i.id} slot desconhecido`);
+    if ('personality' in i) problems.push(`${i.id} com personalidade`);
+  });
+  const gauntlets = list.filter(i => i.kind === 'Manopla');
+  if (gauntlets.length !== 1) problems.push(`Manopla única: ${gauntlets.length}`);
+  return { ok: problems.length === 0, count: list.length, expected, problems: problems.slice(0, 12) };
+}
 let itemsFilter = { kind: 'Todos', tier: 'Todos', method: 'Todos', q: '', page: 1 };
 
 
@@ -2273,7 +2502,7 @@ function pro50WorldDensityStats() {
   return {
     islands: typeof ALL_ISLANDS !== 'undefined' ? ALL_ISLANDS.length : 0,
     characters: typeof CHARACTERS_2000 !== 'undefined' ? CHARACTERS_2000.length : 0,
-    items: (state.items5000 || []).length || 5000,
+    items: ensureItemsCatalog().length,
     fruits: typeof FRUITS_CATALOG !== 'undefined' ? FRUITS_CATALOG.length : 0,
     jutsus: typeof JUTSUS_CATALOG_3000 !== 'undefined' ? JUTSUS_CATALOG_3000.length : 0,
     voices: typeof VOICE_LIBRARY_PTBR !== 'undefined' ? VOICE_LIBRARY_PTBR.length : 0
@@ -2291,7 +2520,7 @@ function pro50AuditAllLocks() {
   };
 }
 function pro50VerifyUniqueItems() {
-  const all = (typeof ITEMS_5000 !== 'undefined' ? ITEMS_5000 : []).filter(i => String(i.name || '').toLowerCase().includes('manopla'));
+  const all = ensureItemsCatalog().filter(i => i.kind === 'Manopla');
   return { gauntletCount: all.length, ok: all.length <= 1 };
 }
 function pro50ExportProReportMd() {
@@ -4185,6 +4414,13 @@ function priceInRankBand(kind, rank, t) {
   if (!band) return 0;
   const f = Math.max(0, Math.min(0.999, Number(t) || 0));
   return Math.round(band[0] + (band[1] - band[0]) * f);
+}
+
+/** O preço cai dentro da faixa do rank? (faixa fechada embaixo e aberta em cima) */
+function priceFitsRank(kind, rank, price) {
+  const band = RANK_RULES.priceBand[kind] && RANK_RULES.priceBand[kind][rank];
+  const p = Number(price);
+  return !!band && Number.isFinite(p) && p >= band[0] && p < band[1];
 }
 
 /** Rank mais alto que o loot de uma ilha pode trazer (rank da ilha + islandLootSteps). */

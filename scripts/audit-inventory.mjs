@@ -139,7 +139,7 @@ const vmMetrics = vm.runInContext(`(() => {
   const expEras = expDb.eras || [];
   const expGlossary = expDb.glossary || [];
   const expItems = expDb.items || [];
-  const items5000 = typeof ITEMS_5000 !== 'undefined' ? ITEMS_5000 : [];
+  const itemsCatalog = typeof ITEMS_CATALOG !== 'undefined' ? ITEMS_CATALOG : [];
   const iconicItems = typeof CURATED_ICONIC_ITEMS !== 'undefined' ? CURATED_ICONIC_ITEMS : [];
   const islands = typeof ALL_ISLANDS !== 'undefined' ? ALL_ISLANDS : [];
   const livingCrews = typeof LIVING_CREWS_600 !== 'undefined' ? LIVING_CREWS_600 : [];
@@ -185,7 +185,7 @@ const vmMetrics = vm.runInContext(`(() => {
       dupFruits: dupCheck(fruitsAll, 'id'),
       dupJutsus: dupCheck(jutsusAll, 'id'),
       dupJujutsu: dupCheck(jujutsuAll, 'id'),
-      dupItems5000: dupCheck(items5000, 'id'),
+      dupItemsCatalog: dupCheck(itemsCatalog, 'id'),
       dupChars2000: dupCheck(chars2000, 'id'),
       dupVoices: dupCheck(voices, 'id'),
       dupIslands: dupCheck(islands, 'code'),
@@ -194,7 +194,7 @@ const vmMetrics = vm.runInContext(`(() => {
       islands: islands.length,
       anchorLocations: expLocations.length,
       routes: expRoutes.length,
-      items5000: items5000.length,
+      itemsCatalog: itemsCatalog.length,
       iconicItems: iconicItems.length,
       expItems: expItems.length,
       relics: relics.length,

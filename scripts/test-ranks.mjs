@@ -75,7 +75,7 @@ t('RNK-02: tudo tem rank da escala — frutas, itens, jutsus, técnicas amaldiç
     });
     return {
       fruits: bad(FRUITS_CATALOG, f => f.tier), mythic: bad(MYTHIC_FRUITS_200, f => f.tier),
-      items: bad(ensureItems5000(), i => i.tier), curated: bad(CURATED_ICONIC_ITEMS, i => i.tier),
+      items: bad(ensureItemsCatalog(), i => i.tier), curated: bad(CURATED_ICONIC_ITEMS, i => i.tier),
       jutsu: bad(JUTSUS_CANON_CORE, j => j.tier), jjk: bad(JUJUTSU_CATALOG, j => j.tier), univ: bad(UNIVERSAL_POWERS_4, u => u.tier),
       powerTechs: bad(techs, techniqueRank),
       dbTech: bad(db.techniques, x => rankOf('martial_technique', x)), dbPassive: bad(db.passives, x => rankOf('passive', x)), dbItems: bad(db.items, x => rankOf('item', x)),
@@ -111,7 +111,7 @@ t('RNK-04: preço segue o rank — faixas encostadas e crescentes, e todo preço
     });
     const inBand = (kind, x, price) => { const b = RANK_RULES.priceBand[kind][x.tier]; return price >= b[0] && price < b[1]; };
     out.fruitsOut = FRUITS_CATALOG.filter(f => ['price', 'bmPrice'].some(k => k in f && !inBand('fruit', f, f[k]))).map(f => f.name).slice(0, 3);
-    out.itemsOut = ensureItems5000().filter(i => !inBand('item', i, i.price)).map(i => i.name).slice(0, 3);
+    out.itemsOut = ensureItemsCatalog().filter(i => !inBand('item', i, i.price)).map(i => i.name).slice(0, 3);
     out.nikaVsMythic = [FRUITS_CATALOG.find(f => /Nika/.test(f.name)).bmPrice, Math.max(...MYTHIC_FRUITS_200.filter(f => f.tier === 'S').map(f => f.price))];
     return out;
   })()`);

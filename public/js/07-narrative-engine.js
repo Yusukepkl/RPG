@@ -833,6 +833,10 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       crew: (typeof window !== 'undefined' && window.UVP_CREW_ENGINE)
         ? window.UVP_CREW_ENGINE.describeForNarration().members.slice(0, 11).map(m => sanitizeNarrativeOutput(m.name + ' (' + m.crewClass + ')'))
         : [],
+      // Equipamento do capitão: só nome e estado (a IA descreve, não mexe em itens nem números).
+      gear: (typeof window !== 'undefined' && window.UVP_EQUIPMENT_ENGINE)
+        ? window.UVP_EQUIPMENT_ENGINE.narrationList().slice(0, 3).map(sanitizeNarrativeOutput)
+        : [],
       location: liveCtx.locationName,
       sea: liveCtx.startingSea,
       worldDay: liveCtx.worldDay,

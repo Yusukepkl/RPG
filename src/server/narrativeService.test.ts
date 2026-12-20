@@ -82,6 +82,19 @@ test('validateNarrateRequest keeps the crew list as short prose (max 11 members)
   assert.ok(empty.ok && Array.isArray(empty.data.crew) && empty.data.crew.length === 0);
 });
 
+test('validateNarrateRequest keeps the captain gear as short prose (max 3 pieces)', () => {
+  const gear = ['Lâmina espiritual sem nome (feitura de mestre) (gasto)', '<b>Colete</b> tático de clã (em bom estado)', 'Bandana com placa de clã (em bom estado)', 'Peça extra'];
+  const res = validateNarrateRequest({ captainName: 'Kairo', location: 'Enseada', gear });
+  assert.equal(res.ok, true);
+  if (res.ok) {
+    assert.equal(res.data.gear.length, 3);
+    assert.ok(res.data.gear.every((g) => g.length <= 80 && !g.includes('<')));
+    assert.ok(buildNarrationPrompt(res.data).userPrompt.includes('"equipamentoDoCapitao"'));
+  }
+  const empty = validateNarrateRequest({ captainName: 'Kairo', location: 'Enseada' });
+  assert.ok(empty.ok && Array.isArray(empty.data.gear) && empty.data.gear.length === 0);
+});
+
 test('isGeminiConfigured treats empty and placeholder keys as unconfigured', () => {
   assert.equal(isGeminiConfigured({}), false);
   assert.equal(isGeminiConfigured({ GEMINI_API_KEY: 'MY_GEMINI_API_KEY' }), false);

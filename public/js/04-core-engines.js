@@ -838,7 +838,7 @@ function exportWorldPackageJson() {
 }
 
 function fullRereadIntegration() {
-  ensureItems5000();
+  ensureItemsCatalog();
   hydrateCanonRulesAndSupernovas();
   hydrateAllProfiles();
   ensureVideoIntegrationState();

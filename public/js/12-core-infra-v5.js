@@ -997,7 +997,7 @@
       spoilerLeaks,
       linkedCatalogs: {
         islands: typeof ALL_ISLANDS !== 'undefined' && Array.isArray(ALL_ISLANDS) ? ALL_ISLANDS.length : 0,
-        items5000: typeof ITEMS_5000 !== 'undefined' && Array.isArray(ITEMS_5000) ? ITEMS_5000.length : 0,
+        itemsCatalog: typeof ensureItemsCatalog === 'function' ? ensureItemsCatalog().length : 0,
         eras: typeof WORLD_ERAS_TIMELINE !== 'undefined' && Array.isArray(WORLD_ERAS_TIMELINE) ? WORLD_ERAS_TIMELINE.length : 0
       }
     };
@@ -2618,8 +2618,8 @@
     if (typeof ALL_ISLANDS !== 'undefined' && ALL_ISLANDS.length) {
       samples.push(buildStructuredBackground('island', ALL_ISLANDS[0], { forGm: false, noCache: true }));
     }
-    if (typeof ITEMS_5000 !== 'undefined' && ITEMS_5000.length) {
-      samples.push(buildStructuredBackground('weapon', ITEMS_5000[0], { forGm: false, noCache: true }));
+    if (typeof ITEMS_CATALOG !== 'undefined' && ITEMS_CATALOG.length) {
+      samples.push(buildStructuredBackground('weapon', ITEMS_CATALOG[0], { forGm: false, noCache: true }));
     }
     if (typeof state !== 'undefined' && state && Array.isArray(state.npcs) && state.npcs.length) {
       samples.push(buildStructuredBackground('npc', state.npcs[0], { forGm: false, noCache: true }));

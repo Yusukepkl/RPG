@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-20T02:21:27.446Z",
+  "capturedAt": "2026-12-20T02:43:27.505Z",
   "sourceHtmlSha256": "1719761de7beaa522d5aab0a678b854968cd4210484b2091c00212226cbcf984",
   "characterization": {
     "locksCount": 60,
@@ -99,7 +99,9 @@
         "danger": 5
       }
     ],
-    "itemsCount": 5000,
+    "itemsCount": 293,
+    "itemsExpected": 293,
+    "itemsIntegrityOk": true,
     "sampleItems": [
       {
         "id": "IT-0001",
@@ -127,8 +129,8 @@
         "unique": false
       }
     ],
-    "manoplaFound": false,
-    "manoplaUnique": false,
+    "manoplaFound": true,
+    "manoplaUnique": true,
     "charactersCount": 2000,
     "sampleChars": [
       {

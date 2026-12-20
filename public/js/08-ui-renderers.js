@@ -1190,7 +1190,7 @@ function renderTripulacao() {
 }
 
 function renderCodex() {
-  ensureItems5000();
+  ensureItemsCatalog();
   const el = document.getElementById('tab-codex');
   if (el && typeof window !== 'undefined' && window.UVP_CODEX_HUB && typeof window.UVP_CODEX_HUB.renderUnifiedCodex === 'function') {
     window.UVP_CODEX_HUB.renderUnifiedCodex(el);
@@ -1319,10 +1319,10 @@ function renderCodex() {
   document.getElementById('codex-prev').onclick = () => { if (codexFilter.page > 1) { codexFilter.page--; renderCodex(); } };
   document.getElementById('codex-next').onclick = () => { if (codexFilter.page < pages) { codexFilter.page++; renderCodex(); } };
 
-  // Append 5.000 Items & Armas catalog inside Códex
+  // Catálogo de armas, artefatos e equipamentos (12 tradições + curados) dentro do Códex
   const itQ = itemsFilter.q.trim().toLowerCase();
-  ensureItems5000();
-  const itFiltered = ITEMS_5000.filter(it => {
+  ensureItemsCatalog();
+  const itFiltered = ITEMS_CATALOG.filter(it => {
     if (itemsFilter.kind !== 'Todos' && it.kind !== itemsFilter.kind) return false;
     if (itemsFilter.tier !== 'Todos' && it.tier !== itemsFilter.tier) return false;
     if (itemsFilter.method !== 'Todos' && !it.method.toLowerCase().includes(itemsFilter.method.toLowerCase())) return false;
@@ -1339,8 +1339,8 @@ function renderCodex() {
   itWrap.innerHTML = `
     <div class="flex flex-wrap items-center justify-between gap-2">
       <div>
-        <h2 class="font-display text-base font-bold text-amber-200">Códex de Armas & Itens (${ITEMS_5000.length.toLocaleString('pt-BR')} registros)</h2>
-        <p class="text-[11px] text-slate-400">Maioria armas (espadas, katanas, machados, adagas, lanças, arcos, rifles, manoplas, martelos...), mais itens lendários, de competição, da Marinha, do Mercado Negro e <strong>itens Meme</strong>. Inspirados em animes, Marvel e DC. <strong>Sem personalidade.</strong></p>
+        <h2 class="font-display text-base font-bold text-amber-200">Códex de Armas & Itens (${ITEMS_CATALOG.length.toLocaleString('pt-BR')} registros)</h2>
+        <p class="text-[11px] text-slate-400">Armas, defesas, acessórios e consumíveis das 12 tradições do mundo, mais as peças curadas (lendárias, da Marinha, do Mercado Negro e <strong>itens Meme</strong>). Cada item tem rank E–SSS, eixo de combate e ilha de origem dentro da faixa da região.</p>
       </div>
       <span class="pill bg-amber-500/20 text-amber-200 tabular-nums">${itFiltered.length.toLocaleString('pt-BR')} encontrados</span>
     </div>
@@ -1779,7 +1779,7 @@ function renderBanco() {
         <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Yonkou / Alm.</span><strong class="text-sky-200">${yonkouCount} / ${admiralsCount}</strong></div>
         <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Akuma no Mi</span><strong class="text-violet-200">${(state.fruits || []).length}</strong></div>
         <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Personagens</span><strong class="text-emerald-200">${typeof CHARACTERS_2000 !== 'undefined' ? CHARACTERS_2000.length.toLocaleString('pt-BR') : 2000}</strong></div>
-        <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Itens Códex</span><strong class="text-amber-200">${typeof ITEMS_5000 !== 'undefined' ? ITEMS_5000.length.toLocaleString('pt-BR') : 5000}</strong></div>
+        <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Itens Códex</span><strong class="text-amber-200">${typeof ITEMS_CATALOG !== 'undefined' ? ITEMS_CATALOG.length.toLocaleString('pt-BR') : 0}</strong></div>
         <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Bestiário</span><strong class="text-rose-200">${(state.bestiary || []).length}</strong></div>
         <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Glossário</span><strong class="text-slate-100">${(state.glossary || []).length}</strong></div>
         <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Cartazes</span><strong class="text-amber-200">${(state.bountyBoard || []).length}</strong></div>
@@ -2920,7 +2920,7 @@ function renderVideoBancoIndexCard() {
     ['Vida entre eles', `${Object.keys(state.crewDiaries || {}).length} diários`, 'tripulacao'],
     ['Navio e porão', shipDisplayName(), 'tripulacao'],
     ['Personagens e rostos', `${typeof CHARACTERS_2000 !== 'undefined' ? CHARACTERS_2000.length : 2000}`, 'dossie'],
-    ['Itens & Armas', `${typeof ITEMS_5000 !== 'undefined' ? ITEMS_5000.length.toLocaleString('pt-BR') : 5000}`, 'codex'],
+    ['Itens & Armas', `${typeof ITEMS_CATALOG !== 'undefined' ? ITEMS_CATALOG.length.toLocaleString('pt-BR') : 0}`, 'codex'],
     ['Cartazes vivos', `${(state.bountyBoard || []).length}`, 'dossie'],
     ['Diário de bordo', `${(state.journal || []).length}`, 'tripulacao'],
     ['Conferência e travas', 'auditoria', 'mesa']
@@ -3660,6 +3660,127 @@ function renderCrewClassesPanelHtml() {
     </div>`;
 }
 
+/** Rótulos do painel de equipamento (slot e estado da peça). */
+const GEAR_UI_LABELS = Object.freeze({
+  slot: { arma: 'Arma', defesa: 'Defesa', acessorio: 'Acessório', consumivel: 'Consumível' },
+  condition: { inteiro: 'inteiro', gasto: 'gasto (rende metade)', quebrado: 'quebrado (sem efeito até o reparo)', 'sem efeito': '' }
+});
+
+/** Efeito de uma peça em texto curto, a partir do que o motor calculou. */
+function gearEffectLabel(entry) {
+  const it = entry.item;
+  const e = entry.effect;
+  if (!it) return '';
+  if (it.slot === 'consumivel') return `devolve ${it.amount} de ${it.restores === 'energy' ? 'energia' : 'vida'}`;
+  const parts = [];
+  if (it.slot === 'arma') parts.push(`+${e.power} de dano físico`);
+  if (it.slot === 'defesa') parts.push(`armadura ${e.armor}`);
+  if (it.slot === 'acessorio') parts.push(`+${e.steps} em ${it.axis}`);
+  if (e.affinity) parts.push('afinidade');
+  if (e.overStage) parts.push(`acima do seu estágio (pede ${it.minStage})`);
+  return parts.join(' · ');
+}
+
+/**
+ * Painel "Equipamento do Capitão": slots equipados, baú com ações (equipar, usar, reparar, forjar,
+ * vender) e a loja do porto atual. Toda ação passa pelo UVP_EQUIPMENT_ENGINE (transação).
+ */
+function renderCaptainGearHtml() {
+  const eq = window.UVP_EQUIPMENT_ENGINE;
+  if (!eq) return '<div class="text-slate-400 text-xs">Motor de equipamento indisponível.</div>';
+  const bag = eq.listInventory();
+  const v = window.UVP_ENGINES_V6 ? window.UVP_ENGINES_V6.ensureState() : null;
+  const locId = v ? v.voyage.currentLocId : 'LOC-001';
+  const shop = eq.shopStock(locId);
+  const range = eq.locationRankRange(locId);
+  const boost = eq.getGearBoost();
+  const L = GEAR_UI_LABELS;
+  const rankPill = (r) => `<span class="pill bg-amber-500/20 text-amber-200 font-mono">${esc(r)}</span>`;
+  const durBar = (entry) => {
+    if (!entry.maxDurability) return '';
+    const pct = Math.round(100 * Math.max(0, entry.durability) / entry.maxDurability);
+    const color = pct === 0 ? 'bg-rose-500' : pct < 25 ? 'bg-amber-500' : 'bg-emerald-500';
+    return `<div class="flex items-center gap-2 text-[10px] text-slate-400"><div class="flex-1 h-1.5 rounded bg-slate-800 overflow-hidden"><div class="h-full ${color}" style="width:${pct}%"></div></div><span class="font-mono tabular-nums">${entry.durability}/${entry.maxDurability}</span></div>`;
+  };
+  const slotCard = (slot) => {
+    const entry = bag.find(b => b.equipped && b.item && b.item.slot === slot);
+    if (!entry) return `<div class="p-3 rounded-xl bg-slate-950 border border-dashed border-slate-700 text-xs text-slate-500"><div class="text-[10px] uppercase font-bold text-slate-400 mb-1">${L.slot[slot]}</div>Vazio</div>`;
+    return `<div class="p-3 rounded-xl bg-slate-900 border border-amber-500/40 space-y-1.5 text-xs">
+      <div class="flex items-center justify-between gap-2"><span class="text-[10px] uppercase font-bold text-slate-400">${L.slot[slot]}</span>${rankPill(entry.rank)}</div>
+      <div class="font-bold text-slate-100">${esc(entry.item.name)}</div>
+      <div class="text-[11px] text-emerald-300">${esc(gearEffectLabel(entry))}</div>
+      ${entry.effect.condition !== 'inteiro' ? `<div class="text-[11px] text-amber-300">${esc(L.condition[entry.effect.condition])}</div>` : ''}
+      ${durBar(entry)}
+      <button type="button" data-gear-act="unequip" data-gear-id="${slot}" class="px-2.5 py-1 rounded-lg bg-slate-800 border border-slate-700 text-[11px] text-slate-200 hover:bg-slate-700">Tirar</button>
+    </div>`;
+  };
+  const actBtn = (act, id, label, title) => `<button type="button" data-gear-act="${act}" data-gear-id="${esc(id)}" title="${esc(title || label)}" class="px-2 py-1 rounded-lg bg-slate-800 border border-slate-700 text-[11px] text-slate-200 hover:bg-slate-700">${esc(label)}</button>`;
+  const bagRows = bag.filter(b => !b.equipped).map(entry => {
+    const it = entry.item;
+    if (!it) return '';
+    const isCons = it.slot === 'consumivel';
+    const plan = isCons ? null : eq.forgePlan(entry.instId);
+    const repair = isCons ? 0 : eq.repairCost(entry.instId);
+    return `<div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 space-y-1.5 text-xs">
+      <div class="flex items-center justify-between gap-2"><span class="font-bold text-slate-100">${esc(it.name)}</span>${rankPill(entry.rank)}</div>
+      <div class="text-[11px] text-slate-400">${L.slot[it.slot]} · ${esc(it.origin)} · ${esc(gearEffectLabel(entry))} · obtido: ${esc(entry.source)}</div>
+      ${entry.effect.condition === 'gasto' || entry.effect.condition === 'quebrado' ? `<div class="text-[11px] text-amber-300">${esc(L.condition[entry.effect.condition])}</div>` : ''}
+      ${durBar(entry)}
+      <div class="flex flex-wrap gap-1.5">
+        ${isCons ? actBtn('use', entry.instId, 'Usar') : actBtn('equip', entry.instId, 'Equipar')}
+        ${repair > 0 ? actBtn('repair', entry.instId, `Reparar (${repair.toLocaleString('pt-BR')} B$)`) : ''}
+        ${plan && plan.ok ? actBtn('forge', entry.instId, `Forjar → ${plan.next.tier} (${plan.cost.toLocaleString('pt-BR')} B$)`, plan.next.name) : ''}
+        ${actBtn('sell', entry.instId, `Vender (${eq.sellValue(entry.instId).toLocaleString('pt-BR')} B$)`)}
+      </div>
+      ${plan && !plan.ok && !isCons ? `<div class="text-[10px] text-slate-500">Forja: ${esc(plan.msg)}</div>` : ''}
+    </div>`;
+  }).join('');
+  const shopRows = shop.items.map(o => `<div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 flex items-center justify-between gap-2 text-xs">
+      <div class="min-w-0"><div class="font-bold text-slate-100 truncate">${esc(o.name)}</div><div class="text-[11px] text-slate-400">${L.slot[o.slot]} · ${esc(itemOriginLabel(o.system))}</div></div>
+      <div class="flex items-center gap-2 shrink-0">${rankPill(o.rank)}${actBtn('buy', o.itemId, `Comprar (${o.price.toLocaleString('pt-BR')} B$)`)}</div>
+    </div>`).join('');
+  return `
+    <div class="p-3 rounded-xl bg-slate-950/80 border border-amber-500/30 text-[11px] text-slate-300 space-y-1">
+      <div><strong class="text-amber-200">Como as peças rendem:</strong> arma soma dano físico ao golpe, defesa corta parte do dano físico recebido, acessório reforça um eixo. Peça da sua afinidade rende mais; acima do seu estágio de domínio rende metade e cansa mais; gasta rende metade; quebrada não rende até o reparo.</div>
+      <div class="font-mono text-slate-400">Agora: arma +${boost.weaponPower} · armadura ${boost.armor} · ${esc(eq.describeForNarration())}</div>
+    </div>
+    <div class="grid sm:grid-cols-3 gap-2.5">${['arma', 'defesa', 'acessorio'].map(slotCard).join('')}</div>
+    <div class="grid lg:grid-cols-2 gap-3">
+      <div class="space-y-2">
+        <h3 class="font-display text-sm font-bold text-slate-100">Baú do capitão (${bag.filter(b => !b.equipped).length})</h3>
+        ${bagRows || '<div class="text-xs text-slate-400">Baú vazio: peças chegam por saque de quem você derrota, achados no mar, compras e recompensas da história.</div>'}
+      </div>
+      <div class="space-y-2">
+        <h3 class="font-display text-sm font-bold text-slate-100">Loja do porto · ${esc(range.region)} (ranks ${esc(range.min)}–${esc(range.max)})</h3>
+        <div class="text-[10px] text-slate-500">Estoque troca a cada ${ITEM_TUNING.shopRestockDays} dias. Preço segue a economia do porto.</div>
+        ${shopRows || '<div class="text-xs text-slate-400">Nenhum mercador vende equipamento neste lugar.</div>'}
+      </div>
+    </div>`;
+}
+
+/** Liga os botões do painel de equipamento às ações do motor e redesenha com o resultado. */
+function bindCaptainGearHandlers(el) {
+  const eq = window.UVP_EQUIPMENT_ENGINE;
+  if (!eq) return;
+  const actions = {
+    equip: (id) => eq.equip(id),
+    unequip: (id) => eq.unequip(id),
+    use: (id) => eq.useConsumable(id),
+    repair: (id) => eq.repair(id),
+    forge: (id) => eq.forgeUpgrade(id),
+    sell: (id) => eq.sell(id),
+    buy: (id) => eq.buy(id)
+  };
+  const okText = { equip: 'Peça equipada.', unequip: 'Peça guardada no baú.', use: 'Consumível usado.', repair: 'Peça reparada.', forge: 'Forja concluída.', sell: 'Peça vendida.', buy: 'Compra feita.' };
+  el.querySelectorAll('[data-gear-act]').forEach(btn => btn.addEventListener('click', () => {
+    const act = btn.getAttribute('data-gear-act');
+    const res = actions[act] ? actions[act](btn.getAttribute('data-gear-id')) : null;
+    if (typeof showToast === 'function') showToast(res && res.ok ? okText[act] : ((res && res.msg) || 'Ação recusada.'), res && res.ok ? 'ok' : 'warn');
+    if (typeof updateHeader === 'function') updateHeader();
+    renderTripulacaoV2();
+  }));
+}
+
 function renderTripulacaoV2() {
   ensureTripV2State();
   const el = document.getElementById('tab-tripulacao');
@@ -3769,6 +3890,8 @@ function renderTripulacaoV2() {
         `).join('') : '<div class="text-slate-400">Inventário vazio — itens entram pelos arcos, compras e recompensas da história.</div>'}
       </div>
     `;
+  } else if (tripSubTab === 'equipamento') {
+    bodyHtml = renderCaptainGearHtml();
   } else if (tripSubTab === 'lavender') {
     const sysList = Object.values(state.shipSystems);
     bodyHtml = `
@@ -3812,6 +3935,7 @@ function renderTripulacaoV2() {
             <span class="text-[10px] uppercase text-slate-400 font-bold mr-1">Vida a bordo:</span>
             ${subBtn('vida', `Vida entre eles (${(state.crewLifeEvents || []).length})`)}
             ${subBtn('inventario', `Inventário (${allInv.length})`)}
+            ${subBtn('equipamento', `Equipamento do Capitão (${window.UVP_EQUIPMENT_ENGINE ? window.UVP_EQUIPMENT_ENGINE.listInventory().length : 0})`)}
             <span class="text-[10px] uppercase text-slate-400 font-bold ml-2 mr-1">Navio:</span>
             ${subBtn('lavender', 'Navio')}
           </div>
@@ -3822,6 +3946,7 @@ function renderTripulacaoV2() {
   `;
 
   el.querySelectorAll('.tsub-btn').forEach(b => b.addEventListener('click', () => { tripSubTab = b.dataset.tsub; renderTripulacaoV2(); }));
+  bindCaptainGearHandlers(el);
   el.querySelectorAll('.pick-crew-btn').forEach(b => b.addEventListener('click', () => { selectedCrewSheetName = b.dataset.pickcrew; renderTripulacaoV2(); }));
   const closeS = el.querySelector('#btn-close-sheet'); if (closeS) closeS.onclick = () => { selectedCrewSheetName = null; renderTripulacaoV2(); };
   const sEl = el.querySelector('#trip-search-q');
