@@ -10,7 +10,7 @@
 
 ## Engine & Language
 
-- **Engine**: Web (Vite 8.3.0)
+- **Engine**: Web (Vite 8.4.4)
 - **Language**: TypeScript (React wrapper, `server.ts`); the game itself is JavaScript in `public/js/`
 - **Rendering**: Not recorded — `package.json` is the record of what the game uses
 - **Physics**: Not recorded — `package.json` is the record of what the game uses
