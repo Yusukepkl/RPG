@@ -19,7 +19,6 @@
     const e = state.sys5Engines;
     if (!e.naval) e.naval = { readiness: 88, powderReserve: 85, boardingAdvantage: 0, distanceYards: 320, lastManeuver: 'Atracado em revisão preventiva' };
     if (!e.portEcology) e.portEcology = { priceIndex: 1.0, contrabandHeat: 12, tariffPct: 6, scarceGood: 'Pólvora seca', abundantGood: 'Peixe salgado' };
-    if (!e.oceanWeather) e.oceanWeather = { barometricHpa: 1013, windKnots: 12, currentDirection: 'Nordeste', hazardLevel: 'Baixo', stormTimer: 0 };
     if (!e.crewAgency) e.crewAgency = { cohesion: 82, watchEfficiency: 90, lastAutonomousAct: 'Vigília revezada sem incidentes', unresolvedTension: 0 };
     if (!e.diplomacy) e.diplomacy = { activeTreaties: 0, bountyHeatTier: 1, regionalInfluence: 8, lastEnvoyNote: 'Nenhuma comitiva formal ainda' };
     return true;
@@ -33,7 +32,7 @@
   function ensureState() {
     if (typeof state === 'undefined' || !state) return null;
     const cur = state.sys5Engines;
-    const complete = cur && typeof cur === 'object' && cur.naval && cur.portEcology && cur.oceanWeather && cur.crewAgency && cur.diplomacy;
+    const complete = cur && typeof cur === 'object' && cur.naval && cur.portEcology && cur.crewAgency && cur.diplomacy;
     if (!complete) {
       const eng = window.UVP_TRANSACTION_ENGINE;
       if (eng && typeof eng.run === 'function') {
@@ -42,7 +41,8 @@
         fillMissingSlices();
       }
     }
-    // Calor alfandegário é o mesmo do motor de economia (UVP_SLICES, módulo 01).
+    // Calor alfandegário é o mesmo do motor de economia, e oceanWeather é leitura da frente do dia
+    // na região do navio (UVP_SLICES, módulo 01).
     if (typeof UVP_SLICES !== 'undefined') UVP_SLICES.install(state);
     return state.sys5Engines;
   }
@@ -92,15 +92,7 @@
     e.portEcology.tariffPct = Math.min(45, 5 + heat * 4);
     e.portEcology.contrabandHeat = Math.min(100, Math.max(0, e.portEcology.contrabandHeat + (/contrabando|mercado|boato/i.test(lbl) ? 4 : -1)));
 
-    // 3. Ocean Weather
-    const wave = (n + (state.worldDay || 1)) % 4;
-    const hpaList = [1018, 1011, 1002, 994];
-    const windList = [9, 14, 22, 31];
-    const hazards = ['Baixo', 'Moderado', 'Elevado', 'Borrasca'];
-    e.oceanWeather.barometricHpa = hpaList[wave];
-    e.oceanWeather.windKnots = windList[wave];
-    e.oceanWeather.hazardLevel = hazards[wave];
-    e.oceanWeather.stormTimer = wave === 3 ? 2 : Math.max(0, e.oceanWeather.stormTimer - 1);
+    // 3. Clima: e.oceanWeather é leitura da frente do dia (Pacote V); a cena não sorteia o tempo.
 
     // 4. Crew Agency
     const crewLen = Array.isArray(state.crew) ? state.crew.length : 1;
@@ -128,7 +120,6 @@
     return runStepTx('Motores sistêmicos: dia (' + String(sourceLabel || 'mundo') + ')', () => {
       const e = ensureState();
       if (!e) return null;
-      e.oceanWeather.currentDirection = ['Nordeste', 'Sudeste', 'Noroeste', 'Oeste'][(state.worldDay || 1) % 4];
       e.portEcology.contrabandHeat = Math.max(0, e.portEcology.contrabandHeat - 2);
       return e;
     });

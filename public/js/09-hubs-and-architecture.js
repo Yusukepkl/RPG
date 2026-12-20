@@ -67,12 +67,10 @@
     if (!state.meta) state.meta = {};
     // Ilha, nome do local e mar atual são leituras de state.islandCode (UVP_SLICES, Pacote D).
 
-    // Unify weather across state.weather, state.meta.weather, state.survivalState.weather
-    const unifiedWeather = state.weather || state.meta.weather || (state.survivalState && state.survivalState.weather) || 'Céu Aberto';
-    state.weather = unifiedWeather;
-    state.meta.weather = unifiedWeather;
-    if (!state.survivalState) state.survivalState = { water: 85, rations: 80, weather: unifiedWeather, stormRisk: 15, log: [] };
-    state.survivalState.weather = unifiedWeather;
+    // Clima: state.weather, meta.weather e survivalState.weather são leituras da frente do dia na
+    // região do navio (UVP_SLICES, Pacote V); não há o que unificar aqui.
+    if (!state.survivalState) state.survivalState = { water: 85, rations: 80, log: [] };
+    if (typeof UVP_SLICES !== 'undefined') UVP_SLICES.install(state);
 
     // Normalize delayedConsequences dual schema without dropping pending consequences
     state.delayedConsequences = safeArray(state.delayedConsequences).map((dc, idx) => {

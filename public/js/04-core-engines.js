@@ -191,15 +191,7 @@ function stepLivingWorldDay(sourceLabel = 'manual', tx = null) {
     state.morgansNews.unshift({ day: state.worldDay, scope: 'acumulando', source: 'QG da Marinha', headline: `Movimentação no alto comando: ${ad.name} — ${ad.stance}.` });
   }
 
-  // Dynamic Climate per sea
-  if (Array.isArray(state.routeWeather)) {
-    const wPool = ['Brisa leve', 'Neblina densa', 'Chuva fina', 'Calmaria', 'Tempestade seca', 'Vento de proa'];
-    const rw = state.routeWeather[state.worldDay % state.routeWeather.length];
-    if (rw) {
-      rw.weather = wPool[(state.worldDay + rw.sea.length) % wPool.length];
-      rw.effect = rw.weather.includes('Tempestade') ? 'Desgaste maior em casco/mastro' : rw.weather === 'Calmaria' ? 'Viagem lenta, pesca estável' : 'Efeito moderado na rota';
-    }
-  }
+  // Clima por mar: state.routeWeather é leitura das frentes do dia (weatherFrontAt, Pacote V).
 
   // Secret Leak Risk grows organically
   if (Array.isArray(state.secrets)) {
@@ -234,15 +226,7 @@ function stepLivingWorldDay(sourceLabel = 'manual', tx = null) {
     }
   }
 
-  // Natural disasters (#23) & debt interest (#27)
-  if (state.worldDay % 9 === 0) {
-    const disList = ['Ciclone no estreito', 'Maré anômala', 'Erupção costeira', 'Tempestade elétrica'];
-    const dName = disList[state.worldDay % disList.length];
-    if (!Array.isArray(state.naturalDisasters)) state.naturalDisasters = [];
-    state.naturalDisasters.unshift({ day: state.worldDay, name: dName, note: 'Afeta rotas e preços regionais.' });
-    if (state.naturalDisasters.length > 8) state.naturalDisasters.length = 8;
-    state.morgansNews.unshift({ day: state.worldDay, scope: 'acumulando', source: 'Clima Extremo', headline: `Desastre natural: ${dName} fecha rotas temporariamente.` });
-  }
+  // Desastres naturais nascem das frentes extremas (UVP_LIVING_WORLD.stepDay, Pacote V). Juros (#27):
   if (Array.isArray(state.debts)) {
     state.debts.forEach(db => { if (db.amount > 0) db.amount = Math.round(db.amount * 1.05); });
   }

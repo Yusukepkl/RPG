@@ -3741,11 +3741,6 @@ function estimateTravelDays(distanceNm, shipSpeedKnots, weatherFactor) {
   const spd = Math.max(2, Number(shipSpeedKnots || 6) * Number(weatherFactor || 1));
   return Math.max(1, Math.ceil(Number(distanceNm || 60) / (spd * 12)));
 }
-function forecastWeather3Days(seedDay) {
-  const opts = ['Céu aberto', 'Brisa firme', 'Neblina costeira', 'Chuva leve', 'Ventania lateral', 'Tempestade passageira'];
-  const d = Number(seedDay || state.worldDay || 1);
-  return [1, 2, 3].map(off => ({ day: d + off, forecast: opts[(d * 7 + off * 3) % opts.length] }));
-}
 function getLocalTimePhase(hour) {
   const h = ((Number(hour || 12) % 24) + 24) % 24;
   if (h < 6) return 'Madrugada';
@@ -6044,4 +6039,296 @@ function pickArc1Rival(crews, startingSea, player, rnd) {
   const top = pool.filter(c => scoreOf(c) === best);
   const r = typeof rnd === 'function' ? rnd() : 0;
   return top[Math.min(top.length - 1, Math.floor(r * top.length))];
+}
+
+// ============================================================================
+// MUNDO VIVO (Pacote V) — CLIMA E MAR
+// ============================================================================
+// O tempo de cada região é uma sequência de frentes (céu aberto, nevoeiro, tempestade...) que
+// duram de 1 a 3 dias. A sequência é função pura da semente da campanha, da região e do dia:
+// nada é guardado e a mesma semente dá o mesmo tempo. A chance de cada frente segue a região
+// (REGION_DIFFICULTY): o East Blue é calmo, a Grand Line instável e o Novo Mundo extremo. A parte
+// de frentes ruins de cada região bate com o risco de clima da viagem (VOYAGE_TUNING).
+
+/**
+ * Tipos de frente e o efeito de um dia dela no mar.
+ * - speed: quanto da viagem anda num dia (1 = um dia de rota; 0,5 = meio dia).
+ * - hullWear / riggingWear: desgaste de casco e velame por dia no mar.
+ * - ambushAdd: pontos somados à chance de emboscada (nevoeiro esconde quem espera).
+ * - fatigue: fadiga extra da tripulação por dia no mar.
+ * - water: água recolhida (+) ou perdida (-) por dia no mar.
+ * - spoil: mantimentos perdidos por dia no mar (umidade, onda no porão).
+ * - closesPort: o porto não deixa navio sair enquanto a frente durar.
+ * - bad: conta como tempo ruim para o risco de clima da região.
+ * - scene: texto do céu por fase do dia (madrugada, manhã, tarde, noite).
+ */
+const WEATHER_KINDS = Object.freeze({
+  ceu_aberto: Object.freeze({ label: 'Céu aberto', hpa: 1018, windKnots: 10, hazard: 'Baixo', current: 'Normal', speed: 1, hullWear: 0, riggingWear: 0, ambushAdd: 0, fatigue: 0, water: 0, spoil: 0, closesPort: false, bad: false,
+    scene: Object.freeze({ madrugada: 'Céu limpo e estrelas baixas', manha: 'Céu aberto e sol firme', tarde: 'Céu aberto e sol forte', noite: 'Noite clara e mar quieto' }) }),
+  brisa: Object.freeze({ label: 'Brisa firme', hpa: 1015, windKnots: 14, hazard: 'Baixo', current: 'A favor', speed: 1.2, hullWear: 0, riggingWear: 0, ambushAdd: 0, fatigue: 0, water: 0, spoil: 0, closesPort: false, bad: false,
+    scene: Object.freeze({ madrugada: 'Brisa fresca antes do sol', manha: 'Brisa firme enchendo as velas', tarde: 'Vento bom e maresia', noite: 'Brisa fria e lanternas balançando' }) }),
+  calmaria: Object.freeze({ label: 'Calmaria', hpa: 1020, windKnots: 2, hazard: 'Baixo', current: 'Parada', speed: 0.5, hullWear: 0, riggingWear: 0, ambushAdd: 0, fatigue: 2, water: -2, spoil: 0, closesPort: false, bad: false,
+    scene: Object.freeze({ madrugada: 'Mar parado e ar pesado', manha: 'Calmaria, vela murcha', tarde: 'Calor sem vento, mar de espelho', noite: 'Noite abafada, nenhuma onda' }) }),
+  chuva: Object.freeze({ label: 'Chuva e maresia', hpa: 1008, windKnots: 16, hazard: 'Moderado', current: 'Normal', speed: 0.9, hullWear: 0, riggingWear: 0, ambushAdd: 3, fatigue: 1, water: 6, spoil: 1, closesPort: false, bad: false,
+    scene: Object.freeze({ madrugada: 'Garoa fria no escuro', manha: 'Chuva fina e maresia', tarde: 'Chuva constante no convés', noite: 'Chuva batendo nas lanternas' }) }),
+  nevoeiro: Object.freeze({ label: 'Nevoeiro', hpa: 1012, windKnots: 5, hazard: 'Moderado', current: 'Lenta', speed: 0.75, hullWear: 0, riggingWear: 0, ambushAdd: 15, fatigue: 2, water: 0, spoil: 0, closesPort: false, bad: true,
+    scene: Object.freeze({ madrugada: 'Nevoeiro fechado, mal se vê a proa', manha: 'Névoa grossa sobre a água', tarde: 'Névoa rala que não levanta', noite: 'Nevoeiro e silêncio no mar' }) }),
+  vento_proa: Object.freeze({ label: 'Vento de proa', hpa: 1010, windKnots: 24, hazard: 'Moderado', current: 'Contra', speed: 0.6, hullWear: 0, riggingWear: 1, ambushAdd: 0, fatigue: 4, water: 0, spoil: 0, closesPort: false, bad: true,
+    scene: Object.freeze({ madrugada: 'Vento contra desde a madrugada', manha: 'Vento de proa e bordejo cansado', tarde: 'Rajadas contra a vela', noite: 'Vento contra e casco rangendo' }) }),
+  nevasca: Object.freeze({ label: 'Neve e vento frio', hpa: 1004, windKnots: 20, hazard: 'Elevado', current: 'Forte', speed: 0.7, hullWear: 1, riggingWear: 1, ambushAdd: 5, fatigue: 6, water: 0, spoil: 0, closesPort: false, bad: true,
+    scene: Object.freeze({ madrugada: 'Neve no convés e gelo nas cordas', manha: 'Céu branco e vento cortante', tarde: 'Neve fina caindo no mar', noite: 'Frio de doer e neve no escuro' }) }),
+  anomalia: Object.freeze({ label: 'Clima anômalo', hpa: 1000, windKnots: 28, hazard: 'Elevado', current: 'Anômala', speed: 0.7, hullWear: 3, riggingWear: 2, ambushAdd: 0, fatigue: 6, water: 0, spoil: 1, closesPort: false, bad: true,
+    scene: Object.freeze({ madrugada: 'O céu troca de estação antes do sol', manha: 'Sol, granizo e sol de novo', tarde: 'Mar fervendo e vento sem direção', noite: 'Relâmpago sem nuvem e frio repentino' }) }),
+  correnteza: Object.freeze({ label: 'Correnteza submarina', hpa: 1013, windKnots: 0, hazard: 'Elevado', current: 'Violenta', speed: 0.7, hullWear: 2, riggingWear: 0, ambushAdd: 5, fatigue: 4, water: 0, spoil: 0, closesPort: false, bad: true,
+    scene: Object.freeze({ madrugada: 'Corrente fria puxando o casco', manha: 'Luz verde e corrente forte', tarde: 'Corrente lateral nas pedras', noite: 'Escuro do fundo e corrente constante' }) }),
+  tempestade: Object.freeze({ label: 'Tempestade', hpa: 996, windKnots: 34, hazard: 'Elevado', current: 'Forte', speed: 0.5, hullWear: 4, riggingWear: 3, ambushAdd: 0, fatigue: 8, water: 4, spoil: 3, closesPort: false, bad: true,
+    scene: Object.freeze({ madrugada: 'Tempestade no escuro, onda por cima da amurada', manha: 'Céu de chumbo e mar grosso', tarde: 'Tempestade e trovão perto', noite: 'Raios no horizonte e mar bravo' }) }),
+  ciclone: Object.freeze({ label: 'Ciclone', hpa: 975, windKnots: 60, hazard: 'Extremo', current: 'Violenta', speed: 0.25, hullWear: 9, riggingWear: 6, ambushAdd: 0, fatigue: 14, water: 0, spoil: 6, closesPort: true, bad: true,
+    scene: Object.freeze({ madrugada: 'Ciclone: o mar inteiro levantou', manha: 'Ciclone, céu preto ao meio da manhã', tarde: 'Ciclone e vento que arranca telhado', noite: 'Ciclone uivando no escuro' }) }),
+  cinzas: Object.freeze({ label: 'Chuva de cinzas', hpa: 990, windKnots: 22, hazard: 'Extremo', current: 'Quente', speed: 0.7, hullWear: 3, riggingWear: 2, ambushAdd: 10, fatigue: 10, water: -4, spoil: 2, closesPort: false, bad: true,
+    scene: Object.freeze({ madrugada: 'Cinza quente caindo sem parar', manha: 'Luz vermelha atrás da cinza', tarde: 'Ar de forja e mar escuro', noite: 'Brasa no céu e cheiro de enxofre' }) })
+});
+
+/**
+ * Chance de cada frente por região (pesos) e duração (dias). A parte de frentes ruins (bad)
+ * acompanha VOYAGE_TUNING.regions[região].weatherRiskPct (teste em scripts/test-pacote-v.mjs).
+ */
+const WEATHER_TUNING = Object.freeze({
+  regions: Object.freeze({
+    'East Blue': Object.freeze({ days: Object.freeze([2, 3]), weights: Object.freeze({ ceu_aberto: 30, brisa: 26, calmaria: 14, chuva: 18, nevoeiro: 6, vento_proa: 4, tempestade: 2 }) }),
+    'West Blue': Object.freeze({ days: Object.freeze([1, 3]), weights: Object.freeze({ ceu_aberto: 26, brisa: 20, calmaria: 18, chuva: 18, nevoeiro: 10, vento_proa: 4, tempestade: 4 }) }),
+    'North Blue': Object.freeze({ days: Object.freeze([1, 3]), weights: Object.freeze({ ceu_aberto: 18, brisa: 18, calmaria: 8, chuva: 30, nevoeiro: 10, vento_proa: 4, nevasca: 8, tempestade: 4 }) }),
+    'South Blue': Object.freeze({ days: Object.freeze([1, 3]), weights: Object.freeze({ ceu_aberto: 22, brisa: 18, calmaria: 12, chuva: 28, nevoeiro: 6, vento_proa: 6, tempestade: 8 }) }),
+    'Grand Line': Object.freeze({ days: Object.freeze([1, 2]), weights: Object.freeze({ ceu_aberto: 18, brisa: 14, calmaria: 10, chuva: 23, nevoeiro: 6, vento_proa: 5, anomalia: 12, nevasca: 3, tempestade: 7, ciclone: 2 }) }),
+    'Ilha dos Homens-Peixe': Object.freeze({ days: Object.freeze([1, 2]), weights: Object.freeze({ ceu_aberto: 60, correnteza: 40 }) }),
+    'Ilhas do Céu': Object.freeze({ days: Object.freeze([1, 3]), weights: Object.freeze({ ceu_aberto: 30, brisa: 15, nevoeiro: 25, vento_proa: 10, tempestade: 20 }) }),
+    'Novo Mundo': Object.freeze({ days: Object.freeze([1, 2]), weights: Object.freeze({ ceu_aberto: 12, brisa: 10, calmaria: 8, chuva: 15, nevoeiro: 8, vento_proa: 8, anomalia: 16, nevasca: 5, tempestade: 12, ciclone: 6 }) }),
+    'Portal do Inferno': Object.freeze({ days: Object.freeze([1, 2]), weights: Object.freeze({ chuva: 45, nevoeiro: 10, tempestade: 15, cinzas: 30 }) }),
+    'Inferno': Object.freeze({ days: Object.freeze([1, 2]), weights: Object.freeze({ calmaria: 30, tempestade: 20, cinzas: 50 }) })
+  }),
+  /** Eventos raros (ciclone, anomalia) não se repetem em seguida; tempestade e cinzas podem durar mais de uma frente. */
+  noRepeat: Object.freeze(['ciclone', 'anomalia']),
+  /** Frente que fecha porto dura no máximo isto. */
+  extremeMaxDays: 1,
+  /** Risco de tempestade (0–100) mostrado no painel, pelo nível de perigo da frente. */
+  stormRiskByHazard: Object.freeze({ Baixo: 10, Moderado: 30, Elevado: 60, Extremo: 90 }),
+  /** Fases do dia pelo minuto (06:00 começa a manhã). */
+  phases: Object.freeze([
+    Object.freeze({ id: 'madrugada', from: 0, to: 359 }),
+    Object.freeze({ id: 'manha', from: 360, to: 719 }),
+    Object.freeze({ id: 'tarde', from: 720, to: 1079 }),
+    Object.freeze({ id: 'noite', from: 1080, to: 1439 })
+  ]),
+  /** Quantos dias o Navegador a bordo enxerga adiante (sem ele, só o dia de hoje). */
+  forecastDaysWithNavigator: 3
+});
+
+/** Fase do dia ('madrugada' | 'manha' | 'tarde' | 'noite') pelo minuto do relógio. */
+function dayPhaseOf(minute) {
+  const m = ((Math.floor(Number(minute) || 0) % 1440) + 1440) % 1440;
+  const ph = WEATHER_TUNING.phases.find(p => m >= p.from && m <= p.to);
+  return ph ? ph.id : 'manha';
+}
+
+/**
+ * Sorteia a frente que começa num dia (função pura).
+ * @param {string} region região de REGION_DIFFICULTY
+ * @param {number} startDay primeiro dia da frente
+ * @param {string} seedKey semente da campanha
+ * @param {string|null} prevKind frente anterior (extremas não se repetem)
+ * @returns {{kind: string, sinceDay: number, untilDay: number}}
+ */
+function rollWeatherFront(region, startDay, seedKey, prevKind) {
+  const reg = WEATHER_TUNING.regions[region] || WEATHER_TUNING.regions['East Blue'];
+  const weights = Object.assign({}, reg.weights);
+  if (prevKind && WEATHER_TUNING.noRepeat.includes(prevKind)) weights[prevKind] = 0;
+  const rnd = npcRng('clima|' + String(seedKey || 'uvp') + '|' + region + '|' + startDay);
+  const kind = npcPickWeighted(rnd, weights);
+  const k = WEATHER_KINDS[kind];
+  const span = reg.days[1] - reg.days[0] + 1;
+  let days = reg.days[0] + Math.floor(rnd() * span) % span;
+  if (k && k.closesPort) days = Math.min(days, WEATHER_TUNING.extremeMaxDays);
+  return { kind, sinceDay: startDay, untilDay: startDay + days - 1 };
+}
+
+/** Cadeia de frentes já calculadas por semente e região (só cálculo; não é estado do jogo). */
+const _weatherChainMemo = new Map();
+
+/**
+ * Frente de uma região num dia (função pura da semente; calcula a cadeia desde o dia 1).
+ * @param {string} region região
+ * @param {number} day dia do mundo (1 em diante)
+ * @param {string} seedKey semente da campanha
+ * @returns {{kind: string, sinceDay: number, untilDay: number, region: string}}
+ */
+function weatherFrontAt(region, day, seedKey) {
+  const d = Math.max(1, Math.floor(Number(day) || 1));
+  const key = String(seedKey || 'uvp') + '|' + region;
+  let chain = _weatherChainMemo.get(key);
+  if (!chain) { chain = [rollWeatherFront(region, 1, seedKey, null)]; _weatherChainMemo.set(key, chain); }
+  while (chain[chain.length - 1].untilDay < d) {
+    const last = chain[chain.length - 1];
+    chain.push(rollWeatherFront(region, last.untilDay + 1, seedKey, last.kind));
+  }
+  let lo = 0;
+  let hi = chain.length - 1;
+  while (lo < hi) {
+    const mid = (lo + hi) >> 1;
+    if (chain[mid].untilDay < d) lo = mid + 1; else hi = mid;
+  }
+  return Object.assign({ region }, chain[lo]);
+}
+
+/**
+ * Previsão de uma região: a frente de hoje e as dos próximos dias (função pura).
+ * @returns {{day: number, kind: string, label: string}[]}
+ */
+function weatherForecast(region, fromDay, days, seedKey) {
+  const out = [];
+  for (let i = 0; i < Math.max(1, days); i++) {
+    const f = weatherFrontAt(region, fromDay + i, seedKey);
+    out.push({ day: fromDay + i, kind: f.kind, label: WEATHER_KINDS[f.kind].label });
+  }
+  return out;
+}
+
+/**
+ * Efeito de um dia de frente no mar, com as funções a bordo (CREW_CLASSES): o Navegador corta
+ * a parte ruim do tempo (weatherRiskMult) e o Vigia corta a emboscada (ambushRiskMult).
+ * @param {string} kind tipo de frente
+ * @param {{weatherRiskMult?: number, ambushRiskMult?: number}} [crewMods] modificadores da tripulação
+ */
+function weatherSeaEffect(kind, crewMods) {
+  const k = WEATHER_KINDS[kind] || WEATHER_KINDS.ceu_aberto;
+  const wm = crewMods && Number.isFinite(crewMods.weatherRiskMult) ? crewMods.weatherRiskMult : 1;
+  const am = crewMods && Number.isFinite(crewMods.ambushRiskMult) ? crewMods.ambushRiskMult : 1;
+  const soften = (n) => Math.round(n * wm);
+  return {
+    kind,
+    label: k.label,
+    speed: k.speed >= 1 ? k.speed : Number((1 - (1 - k.speed) * wm).toFixed(2)),
+    hullWear: soften(k.hullWear),
+    riggingWear: soften(k.riggingWear),
+    ambushAdd: Math.round(k.ambushAdd * am),
+    fatigue: soften(k.fatigue),
+    water: k.water > 0 ? k.water : soften(k.water),
+    spoil: soften(k.spoil),
+    closesPort: k.closesPort,
+    hazard: k.hazard
+  };
+}
+
+/** Parte de frentes ruins de uma região, em % (para conferir com o risco de clima da viagem). */
+function regionBadWeatherPct(region) {
+  const reg = WEATHER_TUNING.regions[region];
+  if (!reg) return 0;
+  const total = Object.values(reg.weights).reduce((s, w) => s + w, 0);
+  const bad = Object.entries(reg.weights).filter(([k]) => WEATHER_KINDS[k] && WEATHER_KINDS[k].bad).reduce((s, [, w]) => s + w, 0);
+  return Math.round((bad / total) * 100);
+}
+
+/**
+ * Leitura do tempo para um estado de jogo (sem escrever nada): a região do navio (ilha atual,
+ * ou o trecho da viagem em curso), a frente do dia e o texto do céu pela hora.
+ * @param {object} st estado do jogo
+ * @returns {{region: string, kind: string, label: string, text: string, hazard: string, stormRisk: number, sinceDay: number, untilDay: number, atSea: boolean}}
+ */
+function weatherViewFor(st) {
+  const s = st || {};
+  const v6 = s.enginesV6 || {};
+  const day = (v6.worldSim && Number(v6.worldSim.day)) || Number(s.worldDay) || 1;
+  const minute = (v6.worldSim && Number.isFinite(Number(v6.worldSim.minute))) ? Number(v6.worldSim.minute) : 360;
+  const seedKey = String((s.meta && s.meta.campaignSeed) || 'uvp');
+  const vg = v6.voyage && v6.voyage.active;
+  let region = 'East Blue';
+  if (vg && Array.isArray(vg.path) && vg.path.length) region = voyageRegionNow(vg);
+  else if (typeof UVP_SLICES !== 'undefined' && s.islandCode) region = regionOfPlace(UVP_SLICES.findIsland(s.islandCode));
+  const f = weatherFrontAt(region, day, seedKey);
+  const k = WEATHER_KINDS[f.kind];
+  return {
+    region,
+    kind: f.kind,
+    label: k.label,
+    text: k.scene[dayPhaseOf(minute)] || k.label,
+    hazard: k.hazard,
+    stormRisk: WEATHER_TUNING.stormRiskByHazard[k.hazard] || 10,
+    sinceDay: f.sinceDay,
+    untilDay: f.untilDay,
+    atSea: Boolean(vg)
+  };
+}
+
+/** Região do trecho em que o navio está numa viagem (pela parte da rota já feita). */
+function voyageRegionNow(vg) {
+  const path = Array.isArray(vg && vg.path) && vg.path.length ? vg.path : ['East Blue'];
+  const total = Math.max(0.01, Number(vg.totalDays) || 1);
+  const done = Math.max(0, Math.min(1, 1 - (Number(vg.daysRemaining) || 0) / total));
+  return path[Math.min(path.length - 1, Math.floor(done * path.length))];
+}
+
+/** Efeito de uma frente em palavras, para os painéis (sem número). */
+function weatherEffectText(kind) {
+  const k = WEATHER_KINDS[kind] || WEATHER_KINDS.ceu_aberto;
+  const parts = [];
+  if (k.closesPort) parts.push('portos fechados');
+  if (k.speed > 1) parts.push('viagem rende mais');
+  else if (k.speed <= 0.6) parts.push('viagem bem mais lenta');
+  else if (k.speed < 1) parts.push('viagem mais lenta');
+  if (k.hullWear >= 4) parts.push('castiga casco e velame');
+  else if (k.hullWear > 0 || k.riggingWear > 0) parts.push('desgasta o navio');
+  if (k.ambushAdd >= 10) parts.push('pouca visibilidade');
+  if (k.water > 0) parts.push('dá para recolher água');
+  if (k.water < 0) parts.push('a água acaba mais rápido');
+  return parts.length ? parts.join(', ').replace(/^./, c => c.toUpperCase()) : 'Viagem estável';
+}
+
+/** Mares mostrados no painel de rotas (antigo state.routeWeather). */
+const ROUTE_WEATHER_SEAS = Object.freeze(['East Blue', 'West Blue', 'North Blue', 'South Blue', 'Grand Line', 'Novo Mundo']);
+
+/** Tempo de hoje em cada mar (leitura; antigo state.routeWeather). */
+function routeWeatherViewFor(st) {
+  const s = st || {};
+  const v6 = s.enginesV6 || {};
+  const day = (v6.worldSim && Number(v6.worldSim.day)) || Number(s.worldDay) || 1;
+  const seedKey = String((s.meta && s.meta.campaignSeed) || 'uvp');
+  return ROUTE_WEATHER_SEAS.map(sea => {
+    const f = weatherFrontAt(sea, day, seedKey);
+    const k = WEATHER_KINDS[f.kind];
+    return { sea, weather: k.label, current: k.current, effect: weatherEffectText(f.kind), kind: f.kind, untilDay: f.untilDay };
+  });
+}
+
+/** Painel do mar no lugar do navio (leitura; antigo sys5Engines.oceanWeather). */
+function oceanWeatherViewFor(st) {
+  const w = weatherViewFor(st);
+  const k = WEATHER_KINDS[w.kind];
+  const day = (st && st.enginesV6 && st.enginesV6.worldSim && Number(st.enginesV6.worldSim.day)) || Number(st && st.worldDay) || 1;
+  return { barometricHpa: k.hpa, windKnots: k.windKnots, currentDirection: k.current, hazardLevel: k.hazard, stormTimer: Math.max(0, w.untilDay - day), region: w.region, label: k.label };
+}
+
+/** Estado do mar na hora (maré do relógio + ondulação da frente do dia), em palavras. */
+function seaConditionFor(st) {
+  const w = weatherViewFor(st);
+  const v6 = (st && st.enginesV6) || {};
+  const day = (v6.worldSim && Number(v6.worldSim.day)) || Number(st && st.worldDay) || 1;
+  const minute = (v6.worldSim && Number.isFinite(Number(v6.worldSim.minute))) ? Number(v6.worldSim.minute) : 360;
+  const tide = (typeof tideAt === 'function') ? tideAt(day, minute).state : 'enchente';
+  const tideText = { cheia: 'Maré cheia', baixa: 'Maré baixa', vazante: 'Maré vazando', enchente: 'Maré enchendo' }[tide] || 'Maré enchendo';
+  const swell = { Baixo: 'mar calmo', Moderado: 'ondulação moderada', Elevado: 'mar grosso', Extremo: 'mar em fúria' }[w.hazard] || 'mar calmo';
+  return tideText + ', ' + swell;
+}
+
+/**
+ * Previsão de 3 dias no lugar do navio (antiga função de sorteio fixo). Sem Navegador a bordo, o
+ * capitão só sabe o tempo de hoje; os dias seguintes saem como "incerto".
+ * @param {number} [seedDay] dia de partida (padrão: hoje)
+ */
+function forecastWeather3Days(seedDay) {
+  const st = (typeof state !== 'undefined') ? state : {};
+  const w = weatherViewFor(st);
+  const d = Number(seedDay || (st.enginesV6 && st.enginesV6.worldSim && st.enginesV6.worldSim.day) || st.worldDay || 1);
+  const seedKey = String((st.meta && st.meta.campaignSeed) || 'uvp');
+  const cm = (typeof window !== 'undefined' && window.UVP_CREW_ENGINE && typeof window.UVP_CREW_ENGINE.getCrewModifiers === 'function') ? window.UVP_CREW_ENGINE.getCrewModifiers() : null;
+  const seesAhead = Boolean(cm && Array.isArray(cm.activeClasses) && cm.activeClasses.some(a => a.id === 'navegador'));
+  return weatherForecast(w.region, d + 1, 3, seedKey).map(f => ({ day: f.day, forecast: seesAhead ? f.label : 'Incerto', kind: seesAhead ? f.kind : null }));
 }

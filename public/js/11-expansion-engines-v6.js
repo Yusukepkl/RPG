@@ -496,6 +496,10 @@
         // Preserve locked ages invariant strictly
         if (typeof enforceLockedAges === 'function') enforceLockedAges();
 
+        // 0. Mundo vivo no começo do dia: a frente de tempo que chegou (Pacote V)
+        const lwStart = stepLivingDayStart(v.worldSim.day, tx);
+        if (lwStart && lwStart.weather && lwStart.weather.length) voyageNotes.push.apply(voyageNotes, lwStart.weather);
+
         // 1. Trigger eligible EVT-001..010 autonomously
         Object.keys(v.worldSim.events).forEach(evId => {
           const es = v.worldSim.events[evId];
@@ -1684,8 +1688,13 @@
     const waterNeeded = days * Math.max(4, Math.round(crewCount * 3));
     const foodNeeded = Math.round(days * Math.max(4, Math.round(crewCount * 3)) * (cm ? cm.foodMult : 1));
     const econ = window.UVP_ECON_ENGINE.getIslandEconomy(placeKey(to));
+    // Tempo de hoje na saída e no destino (frentes do mundo vivo, Pacote V).
+    const wFrom = weatherIn(regionOfPlace(from));
+    const wTo = weatherIn(regionOfPlace(to));
     return {
       ok: true,
+      weatherAtOrigin: { kind: wFrom.kind, label: wFrom.label, closesPort: wFrom.closesPort, untilDay: wFrom.untilDay },
+      weatherAtDestination: { kind: wTo.kind, label: wTo.label, closesPort: wTo.closesPort, untilDay: wTo.untilDay },
       fromLocId: placeKey(from),
       toLocId: placeKey(to),
       fromCode: from.code,
@@ -1738,6 +1747,11 @@
     if (R1 && R1.voyageLockedToStartSea && v.arc1 && v.arc1.status === 'ativo' && dest && here && regionOfPlace(dest) !== regionOfPlace(here)) {
       return { ok: false, code: 'ARC1_ACTIVE', msg: 'O bando ainda não deixa ' + regionOfPlace(here) + ': o arco 1 termina quando ele zarpa na maré cheia, com os marcos cumpridos.' };
     }
+    // Frente extrema fecha o porto de saída enquanto durar (o mundo decide o tempo, Pacote V).
+    const wOut = weatherIn(regionOfPlace(here));
+    if (wOut.closesPort) {
+      return { ok: false, code: 'PORT_CLOSED', msg: wOut.label + ' em ' + regionOfPlace(here) + ': nenhum navio sai do porto até o dia ' + (wOut.untilDay + 1) + '.' };
+    }
     return runTx('Partida de viagem', ['UVP_VOYAGE_ENGINE', 'UVP_ECON_ENGINE'], (tx) => {
       if (v.voyage.active) return { ok: false, msg: 'Já existe uma viagem em andamento para ' + (v.voyage.active.toName || v.voyage.active.toLocId) + '.' };
       if (window.UVP_WORLD_SYNC && window.UVP_WORLD_SYNC.isLocationDestroyed(dest || destKey)) {
@@ -1785,25 +1799,37 @@
       if (state.survivalState) state.survivalState.water = clamp((state.survivalState.water || 100) - vg.waterPerDay, 0, 100);
       if (state.meta) state.meta.supplies = clamp((Number(state.meta.supplies) || 100) - vg.foodPerDay, 0, 100);
       const cm = (window.UVP_CREW_ENGINE && typeof window.UVP_CREW_ENGINE.getCrewModifiers === 'function') ? window.UVP_CREW_ENGINE.getCrewModifiers() : null;
-      v.voyage.crewFatigue = clamp(v.voyage.crewFatigue + Math.max(0, 6 + (cm ? cm.fatiguePerDay : 0)), 0, 100);
+      // Tempo do dia no trecho em que o navio está (frente da região; Navegador e Vigia aliviam).
+      const region = voyageRegionNow(vg);
+      const wx = weatherSeaEffect(weatherFrontAt(region, v.worldSim.day, livingSeed()).kind, cm);
+      v.voyage.crewFatigue = clamp(v.voyage.crewFatigue + Math.max(0, 6 + (cm ? cm.fatiguePerDay : 0)) + wx.fatigue, 0, 100);
+      if (wx.water && state.survivalState) state.survivalState.water = clamp(state.survivalState.water + wx.water, 0, 100);
+      if (wx.spoil && state.meta) state.meta.supplies = clamp((Number(state.meta.supplies) || 0) - wx.spoil, 0, 100);
       const wearOf = (n) => Math.max(1, Math.round(n * (cm ? cm.incidentWearMult : 1)));
 
-      // Deterministic weather/ambush check
-      let incident = '';
-      const wRoll = Math.floor(detRand('vw|' + vg.toLocId + '|' + v.worldSim.day) * 100);
-      const aRoll = Math.floor(detRand('va|' + vg.toLocId + '|' + v.worldSim.day) * 100);
-      if (wRoll < vg.weatherRiskPct) {
-        incident = 'Borrasca de travessia (-' + wearOf(4) + '% casco)';
-        window.UVP_CRAFT_ENGINE.applyWear('hull', wearOf(4));
-        vg.incidents.push({ day: v.worldSim.day, text: incident });
-      } else if (aRoll < vg.ambushRiskPct) {
-        incident = 'Tentativa de emboscada costeira (-' + wearOf(3) + '% velame)';
-        window.UVP_CRAFT_ENGINE.applyWear('rigging', wearOf(3));
-        vg.incidents.push({ day: v.worldSim.day, text: incident });
+      const incidents = [];
+      if (wx.hullWear > 0) {
+        window.UVP_CRAFT_ENGINE.applyWear('hull', wearOf(wx.hullWear));
+        incidents.push(wx.label + ' (-' + wearOf(wx.hullWear) + '% casco)');
       }
+      if (wx.riggingWear > 0) {
+        window.UVP_CRAFT_ENGINE.applyWear('rigging', wearOf(wx.riggingWear));
+        incidents.push(wx.label + ' (-' + wearOf(wx.riggingWear) + '% velame)');
+      }
+      // Emboscada: risco da rota mais o que a frente esconde (nevoeiro), com o Vigia de olho.
+      const aRoll = Math.floor(detRand('va|' + vg.toLocId + '|' + v.worldSim.day) * 100);
+      if (aRoll < Math.round(vg.ambushRiskPct + wx.ambushAdd)) {
+        incidents.push('Tentativa de emboscada (-' + wearOf(3) + '% velame)');
+        window.UVP_CRAFT_ENGINE.applyWear('rigging', wearOf(3));
+      }
+      const incident = incidents.join(' · ');
+      if (incident) vg.incidents.push({ day: v.worldSim.day, text: incident, weather: wx.kind, region });
 
-      vg.daysRemaining = Math.max(0, vg.daysRemaining - 1);
-      let msg = `Viagem para ${toName}: ${vg.daysRemaining}d restante(s)` + (incident ? ' · ' + incident : '');
+      // O dia de mar anda o quanto o tempo deixa (calmaria e tempestade rendem meio dia).
+      vg.daysRemaining = Math.max(0, Number((vg.daysRemaining - wx.speed).toFixed(2)));
+      vg.lastSeaDay = { day: v.worldSim.day, region, weather: wx.kind, advanced: wx.speed };
+      if (vg.daysRemaining < 0.05) vg.daysRemaining = 0;
+      let msg = `Viagem para ${toName}: ${Math.ceil(vg.daysRemaining)}d restante(s) · ${wx.label}` + (incident ? ' · ' + incident : '');
       const arrived = vg.daysRemaining === 0;
       let diverted = false;
       if (arrived) {
@@ -1825,7 +1851,7 @@
       }
       if (tx) tx.queueEvent(arrived && !diverted ? 'VOYAGE_ARRIVED' : 'VOYAGE_DAY_PASSED', { fromLocId: vg.fromLocId, toLocId: vg.toLocId, toCode: vg.toCode || null, arrived: arrived && !diverted, diverted, incident }, { sourceEngine: 'UVP_VOYAGE_ENGINE' });
       else safeSave();
-      return { ok: true, msg, arrived: arrived && !diverted, diverted };
+      return { ok: true, msg, arrived: arrived && !diverted, diverted, seaDay: vg.lastSeaDay };
     });
   }
 
@@ -1993,7 +2019,7 @@
           '<div class="p-3 rounded bg-slate-950 border border-slate-800 space-y-2">' +
             '<div class="font-semibold text-slate-200">Planejamento e Viagem Real</div>' +
             (activeV
-              ? '<div class="text-[11px] text-emerald-200">Em viagem: ' + escHtml((activeV.fromName || activeV.fromLocId) + ' → ' + (activeV.toName || activeV.toLocId)) + ' (' + activeV.daysRemaining + 'd restantes · fadiga ' + v.voyage.crewFatigue + '%)</div>' +
+              ? '<div class="text-[11px] text-emerald-200">Em viagem: ' + escHtml((activeV.fromName || activeV.fromLocId) + ' → ' + (activeV.toName || activeV.toLocId)) + ' (' + Math.ceil(activeV.daysRemaining) + 'd restantes · ' + escHtml(weatherHere().label) + ' · fadiga ' + v.voyage.crewFatigue + '%)</div>' +
                 '<button type="button" id="v6-voy-step" class="px-2.5 py-1 rounded bg-emerald-500/20 border border-emerald-400/40 text-emerald-200">Avançar 1 dia de viagem</button>'
               : '<div class="flex flex-wrap items-center gap-2">' +
                   '<select id="v6-voy-dest" class="bg-slate-900 border border-slate-700 rounded px-2 py-1 text-slate-200">' + routeOpts + '</select>' +
@@ -4486,6 +4512,101 @@
     waitTide: arc1WaitTide,
     depart: arc1Depart,
     describeForNarration: arc1DescribeForNarration
+  });
+
+  // ---------------------------------------------------------------------------
+  // MUNDO VIVO (UVP_LIVING_WORLD) — Pacote V
+  // ---------------------------------------------------------------------------
+  // Dono das partes do mundo que andam sozinhas: tempo e mar (frentes por região, funções puras do
+  // módulo 02), e, nas etapas seguintes, facções com agenda, economia, boatos, recompensas, jornal,
+  // metas e rotinas de NPC. Roda dentro de advanceDays (um dia por vez, na mesma transação) e é
+  // determinístico pela semente da campanha. A IA só narra o resultado.
+
+  /** Semente da campanha (saves antigos sem semente usam uma fixa). */
+  function livingSeed() {
+    return String((typeof state !== 'undefined' && state && state.meta && state.meta.campaignSeed) || 'uvp');
+  }
+
+  /** Dia atual do relógio único. */
+  function livingDay() {
+    const v = ensureState();
+    return v ? v.worldSim.day : 1;
+  }
+
+  /** Frente de tempo de uma região num dia (padrão: hoje). */
+  function weatherIn(region, day) {
+    const f = weatherFrontAt(region, day || livingDay(), livingSeed());
+    return Object.assign({}, f, WEATHER_KINDS[f.kind], { kind: f.kind });
+  }
+
+  /** Tempo onde o navio está agora (leitura; ver weatherViewFor no módulo 02). */
+  function weatherHere() {
+    return weatherViewFor(state);
+  }
+
+  /**
+   * Previsão no lugar do navio. Com Navegador a bordo enxerga WEATHER_TUNING.forecastDaysWithNavigator
+   * dias; sem ele, só o dia de hoje.
+   */
+  function forecastHere() {
+    const w = weatherHere();
+    const cm = (window.UVP_CREW_ENGINE && typeof window.UVP_CREW_ENGINE.getCrewModifiers === 'function') ? window.UVP_CREW_ENGINE.getCrewModifiers() : null;
+    const navigator = Boolean(cm && Array.isArray(cm.activeClasses) && cm.activeClasses.some(a => a.id === 'navegador'));
+    const days = navigator ? WEATHER_TUNING.forecastDaysWithNavigator : 1;
+    return { region: w.region, navigator, days: weatherForecast(w.region, livingDay(), days, livingSeed()) };
+  }
+
+  /** O porto da região está fechado hoje (frente extrema)? */
+  function portClosedIn(region) {
+    const w = weatherIn(region);
+    return Boolean(w.closesPort);
+  }
+
+  /**
+   * Passo do tempo no começo do dia (dentro da transação de advanceDays). O tempo em si não é
+   * guardado (é função da semente); aqui o mundo reage à frente que chegou: frente extrema vira
+   * desastre natural (registro, manchete e evento), e a frente nova na região do navio avisa a cena.
+   */
+  function stepWeatherDay(day, tx) {
+    const seed = livingSeed();
+    const here = weatherHere().region;
+    const notes = [];
+    REGION_DIFFICULTY.order.forEach(region => {
+      const f = weatherFrontAt(region, day, seed);
+      if (f.sinceDay !== day) return;
+      const k = WEATHER_KINDS[f.kind];
+      if (k.closesPort) {
+        if (!Array.isArray(state.naturalDisasters)) state.naturalDisasters = [];
+        const rec = { day, region, kind: f.kind, name: k.label + ' em ' + region, untilDay: f.untilDay, note: 'Portos fechados e rotas castigadas enquanto durar.' };
+        state.naturalDisasters.unshift(rec);
+        if (state.naturalDisasters.length > 12) state.naturalDisasters.length = 12;
+        pushHeadline(day, region, 'Boletim do Tempo', k.label + ' fecha os portos de ' + region + '.');
+        if (tx) tx.queueEvent('NATURAL_DISASTER', { region, kind: f.kind, name: rec.name, day, untilDay: f.untilDay }, { sourceEngine: 'UVP_LIVING_WORLD' });
+        notes.push(rec.name);
+      }
+      if (region === here && tx) {
+        tx.queueEvent('WEATHER_FRONT_CHANGED', { region, kind: f.kind, label: k.label, sinceDay: f.sinceDay, untilDay: f.untilDay }, { sourceEngine: 'UVP_LIVING_WORLD' });
+      }
+    });
+    return notes;
+  }
+
+  /**
+   * Passo diário do mundo vivo, no começo do dia (antes de NPCs, economia e viagem).
+   * @param {number} day dia que acabou de começar
+   * @param {object|null} tx transação de advanceDays
+   */
+  function stepLivingDayStart(day, tx) {
+    return { weather: stepWeatherDay(day, tx) };
+  }
+
+  window.UVP_LIVING_WORLD = Object.freeze({
+    version: '1.0.0',
+    weatherIn,
+    weatherHere,
+    forecastHere,
+    portClosedIn,
+    stepDayStart: stepLivingDayStart
   });
 
   // ---------------------------------------------------------------------------

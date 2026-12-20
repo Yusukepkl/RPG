@@ -584,7 +584,7 @@ try {
     assert.equal(res.hasCause, true);
   });
 
-  await test('B5. #btn-take-loan, .pr-btn, #btn-mh-bribe, #btn-mh-hide, #btn-sv-resupply e #btn-sv-day são 100% transacionais', async () => {
+  await test('B5. #btn-take-loan, .pr-btn, #btn-mh-bribe, #btn-mh-hide, e #btn-sv-resupply são 100% transacionais; o clima do painel é só leitura', async () => {
     const res = await cdp.eval(`(() => {
       state.atBlackMarket = true;
       state.prisonersList = [{ id: 'PR-TEST-1', name: 'Espião do Porto', role: 'Informante', status: 'Detido' }];
@@ -621,16 +621,16 @@ try {
       document.getElementById('btn-sv-resupply').click();
       const resupOk = state.meta.supplies === 100 && state.meta.berries === bBeforeResup - 3000;
 
-      // 6) Passo climático diário (com sincronia de casco)
-      const logBeforeSv = state.survivalState.log.length;
-      document.getElementById('btn-sv-day').click();
-      const svDayOk = state.survivalState.log.length === logBeforeSv + 1 && state.shipParts.casco === state.meta.hull;
+      // 6) Clima do painel: sem botão de sorteio (Pacote V); o texto é a frente do dia e escrever nele não muda nada.
+      const wBefore = state.survivalState.weather;
+      state.survivalState.weather = 'Tempestade Ciclônica';
+      const svDayOk = !document.getElementById('btn-sv-day') && state.survivalState.weather === wBefore && state.weather === wBefore && !!document.getElementById('sv-forecast');
 
       const nodeTypes = new Set(Object.values(state.txInfra.causalityGraph.nodes).map(n => n.type));
       return {
         loanOk, prOk, bribeOk, hideOk, resupOk, svDayOk,
         txDelta: window.UVP_TRANSACTION_ENGINE.getStats().committed - tx0,
-        causesOk: ['CLANDESTINE_LOAN', 'PRISONER_ACTION', 'MARINE_BRIBE', 'MARINE_EVASION', 'PORT_RESUPPLY', 'WEATHER_STEP'].every(t => nodeTypes.has(t)),
+        causesOk: ['CLANDESTINE_LOAN', 'PRISONER_ACTION', 'MARINE_BRIBE', 'MARINE_EVASION', 'PORT_RESUPPLY'].every(t => nodeTypes.has(t)),
         integrity: window.UVP_CAUSALITY_ENGINE.verifyIntegrity().ok
       };
     })()`);
@@ -640,7 +640,7 @@ try {
     assert.equal(res.hideOk, true);
     assert.equal(res.resupOk, true);
     assert.equal(res.svDayOk, true);
-    assert.ok(res.txDelta >= 6);
+    assert.ok(res.txDelta >= 5);
     assert.equal(res.causesOk, true);
     assert.equal(res.integrity, true);
   });

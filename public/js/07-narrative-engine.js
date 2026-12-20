@@ -570,7 +570,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       worldDay: Number(s.worldDay || 1),
       sceneNumber: Number((s.meta && s.meta.sceneNumber) || 0),
       weather: sanitizeNarrativeOutput((s.meta && s.meta.weather) || 'Brisa salgada, névoa baixa'),
-      seaCondition: sanitizeNarrativeOutput((s.meta && s.meta.sea) || 'Mar calmo'),
+      seaCondition: sanitizeNarrativeOutput((s.meta && s.meta.seaCondition) || 'Mar calmo'),
       captain: {
         name: sanitizeNarrativeOutput((s.meta && s.meta.captainName) || 'Capitão'),
         affinity: sanitizeNarrativeOutput((s.captainCanon && s.captainCanon.affinity) || 'Haki'),
@@ -589,7 +589,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
         active: true,
         fromLocId: activeVoyageObj.fromLocId || null,
         toLocId: activeVoyageObj.toLocId || null,
-        daysRemaining: Number(activeVoyageObj.daysRemaining || 0),
+        daysRemaining: Math.ceil(Number(activeVoyageObj.daysRemaining || 0)),
         water: Number(activeVoyageObj.water ?? 100),
         food: Number(activeVoyageObj.food ?? 100),
         fatigue: Number((voyage && voyage.crewFatigue) ?? 0),
@@ -700,7 +700,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     const liveCtx = buildLiveNarrativeContext(state);
     const loc = liveCtx ? liveCtx.locationName : sanitizeLiteraryText(state.meta.location || 'Enseada da Bruma Serena');
     const weather = state.meta.weather || 'Brisa salgada, névoa baixa';
-    const sea = state.meta.sea || 'Mar calmo';
+    const sea = state.meta.seaCondition || 'Mar calmo';
     const topFac = state.factions ? state.factions[sceneNumber % state.factions.length] : null;
     const topFruit = (state.fruits && state.fruits.length) ? state.fruits[sceneNumber % state.fruits.length] : null;
     const activeDC = (state.delayedConsequences || []).find(d => d.status === 'ativa');
@@ -1344,12 +1344,8 @@ function advanceScene(label, outcome, meta = {}) {
       if (arcNotes.length) resolvedOutcome += ' ' + arcNotes.join(' ');
     }
 
-    // Weather & sea shift naturally
-    const weathers = ['Brisa salgada, névoa baixa', 'Céu aberto e vento firme', 'Nuvens pesadas no horizonte', 'Chuva fina e maresia'];
-    const seas = ['Mar calmo', 'Maré enchendo', 'Ondulação moderada', 'Correnteza lateral'];
-    state.meta.weather = weathers[nextScene % weathers.length];
+    // O tempo da cena é a frente do dia na região do navio (weatherViewFor, Pacote V): a cena não o troca.
     if (state.survivalState) {
-      state.survivalState.weather = state.meta.weather;
       state.survivalState.water = Math.max(0, (state.survivalState.water || 85) - 3);
       state.survivalState.rations = Math.max(0, (state.survivalState.rations || 80) - 3);
     }
@@ -1358,7 +1354,6 @@ function advanceScene(label, outcome, meta = {}) {
       state.crewMorale.fatigue = Math.min(100, (state.crewMorale.fatigue || 15) + 3);
       state.crewMorale.mutinyRisk = (state.crewMorale.morale < 30 || state.crewMorale.loyalty < 30) ? 'Crítico' : (state.crewMorale.morale < 50 || state.crewMorale.fatigue > 75) ? 'Alto' : (state.crewMorale.morale < 70 || state.crewMorale.fatigue > 45) ? 'Moderado' : 'Baixo';
     }
-    state.meta.sea = seas[(nextScene + state.worldDay) % seas.length];
 
     // Update reputation slightly in current sea
     const reg = state.regionReputations.find(r => r.region === state.meta.startingSea);

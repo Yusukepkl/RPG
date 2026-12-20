@@ -1963,8 +1963,37 @@ const UVP_SLICES = (function createUvpSlices() {
     locationAccessor(target.meta, 'location', target, isl => (isl ? isl.name : ''), moveTo);
     // O mar atual é o mar da ilha; escrever só o mar não move o navio.
     locationAccessor(target.meta, 'startingSea', target, isl => (isl ? isl.sea : 'East Blue'), () => {});
+    // meta.sea é o nome do mar (antes a cena gravava ali o estado do mar; isso agora é meta.seaCondition).
+    locationAccessor(target.meta, 'sea', target, isl => (isl ? isl.sea : 'East Blue'), () => {});
     locationAccessor(pick(target, ['enginesV6', 'voyage']), 'currentLocId', target, isl => (isl ? (isl.locId || isl.code) : 'LOC-001'), moveTo);
     seeds.local = 1;
+  }
+
+  // --- Tempo (Pacote V): o dono é a sequência de frentes por região (weatherFrontAt, módulo 02),
+  // função pura da semente e do dia. Os campos antigos de clima viram leitura dela; escrever neles
+  // não muda o tempo (quem manda no tempo é o mundo, não a cena nem o painel).
+  const WEATHER_TEXT_FALLBACK = 'Céu aberto';
+  function weatherView(target) {
+    return (typeof weatherViewFor === 'function') ? weatherViewFor(target) : null;
+  }
+  function viewAccessor(holder, key, read) {
+    if (!holder || typeof holder !== 'object') return;
+    const d = Object.getOwnPropertyDescriptor(holder, key);
+    if (d && d.get && d.get[MARK]) return;
+    const get = function () { return read(); };
+    get[MARK] = true;
+    Object.defineProperty(holder, key, { configurable: true, enumerable: true, get, set() {} });
+  }
+  function installWeather(target) {
+    const text = () => { const w = weatherView(target); return w ? w.text : WEATHER_TEXT_FALLBACK; };
+    viewAccessor(target, 'weather', text);
+    viewAccessor(target.meta, 'weather', text);
+    viewAccessor(target.survivalState, 'weather', text);
+    viewAccessor(target.meta, 'seaCondition', () => (typeof seaConditionFor === 'function') ? seaConditionFor(target) : 'Mar calmo');
+    viewAccessor(target.survivalState, 'stormRisk', () => { const w = weatherView(target); return w ? w.stormRisk : 10; });
+    viewAccessor(target, 'routeWeather', () => (typeof routeWeatherViewFor === 'function') ? routeWeatherViewFor(target) : []);
+    viewAccessor(target.sys5Engines, 'oceanWeather', () => (typeof oceanWeatherViewFor === 'function') ? oceanWeatherViewFor(target)
+      : { barometricHpa: 1013, windKnots: 10, currentDirection: 'Normal', hazardLevel: 'Baixo', stormTimer: 0 });
   }
 
   /**
@@ -1979,6 +2008,7 @@ const UVP_SLICES = (function createUvpSlices() {
     installInjuries(target);
     installInventory(target);
     installLocation(target);
+    installWeather(target);
     return true;
   }
 
@@ -2003,6 +2033,11 @@ const UVP_SLICES = (function createUvpSlices() {
       const key = name.split('.').pop();
       const d = holder ? Object.getOwnPropertyDescriptor(holder, key) : null;
       out.push({ slice: 'local', owner: 'islandCode', mirror: name, active: Boolean(d && d.get && d.get[MARK]) });
+    });
+    [['weather', t], ['meta.weather', t.meta], ['survivalState.weather', t.survivalState], ['survivalState.stormRisk', t.survivalState], ['routeWeather', t], ['sys5Engines.oceanWeather', t.sys5Engines]].forEach(([name, holder]) => {
+      const key = name.split('.').pop();
+      const d = holder ? Object.getOwnPropertyDescriptor(holder, key) : null;
+      out.push({ slice: 'clima', owner: 'weatherFrontAt(região, dia, semente)', mirror: name, active: Boolean(d && d.get && d.get[MARK]) });
     });
     return out;
   }

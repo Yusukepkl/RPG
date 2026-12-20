@@ -2004,7 +2004,7 @@ function renderLocal() {
 
       <div class="grid sm:grid-cols-4 gap-2 text-xs">
         <div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Clima</div><div class="font-semibold text-slate-100">${esc(state.meta.weather)}</div></div>
-        <div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Mar</div><div class="font-semibold text-slate-100">${esc(state.meta.sea)}</div></div>
+        <div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Mar</div><div class="font-semibold text-slate-100">${esc(state.meta.seaCondition)}</div></div>
         <div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Reputação no mar</div><div class="font-semibold text-sky-300">${esc((state.regionReputations.find(r => r.region === (isl ? isl.sea : state.meta.startingSea)) || { stance: 'Desconhecido' }).stance)}</div></div>
         <div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Tempo</div><div class="font-semibold text-amber-300">Dia Mundial ${state.worldDay}</div></div>
       </div>
@@ -2499,8 +2499,8 @@ function renderMecanicas() {
           <div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Madeira</div><div class="font-bold text-amber-200">${sp.madeira ?? 10}</div></div>
           <div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Risco tempestade</div><div class="font-bold text-rose-200">${sv.stormRisk}%</div></div>
         </div>
+        <div id="sv-forecast" class="text-[10px] text-slate-300">${((fc) => fc.map(f => `<span class="inline-block mr-2"><span class="text-slate-400 tabular-nums">Dia ${f.day}</span> ${esc(f.forecast)}</span>`).join('') + (fc.every(f => f.kind === null) ? '<span class="text-slate-500">Sem navegador a bordo, o tempo de amanhã é palpite.</span>' : ''))(forecastWeather3Days())}</div>
         <div class="flex flex-wrap gap-1.5">
-          <button id="btn-sv-day" class="px-2.5 py-1 rounded bg-violet-500/25 border border-violet-400/50 text-violet-100 text-[10px] font-semibold">Simular 1 dia de travessia</button>
           <button id="btn-sv-resupply" class="px-2.5 py-1 rounded bg-emerald-500/20 border border-emerald-400/50 text-emerald-200 text-[10px] font-semibold">Reabastecer no porto (-3.000 B$)</button>
         </div>
         <div class="text-[10px] text-slate-400 truncate">${esc((sv.log && sv.log[0]) || '')}</div>
@@ -2691,42 +2691,7 @@ function renderMecanicas() {
     updateHeader(); renderMecanicas();
   };
 
-  // Wire Climate & Survival
-  document.getElementById('btn-sv-day').onclick = () => {
-    const res = runUiTx({
-      name: 'Simulação climática diária',
-      engines: ['UVP_SYSTEMIC_ENGINES', 'UVP_WORLD_SYNC'],
-      resources: ['ship:survival'],
-      execute: (tx) => {
-        const weathers = ['Céu Aberto', 'Neblina Densa', 'Chuva Forte', 'Calmaria', 'Tempestade Ciclônica'];
-        sv.weather = weathers[Math.floor(uvpRand('weather-sv') * weathers.length)];
-        sv.water = Math.max(0, sv.water - 8);
-        sv.rations = Math.max(0, sv.rations - 7);
-        let note = `Dia ${state.worldDay}: ${sv.weather} (-8% água, -7% rações).`;
-        if (sv.weather === 'Tempestade Ciclônica') {
-          state.meta.hull = Math.max(10, state.meta.hull - 9);
-          sv.stormRisk = Math.min(95, sv.stormRisk + 20);
-          note += ' Casco -9% pela tempestade!';
-        } else if (sv.weather === 'Chuva Forte') {
-          sv.water = Math.min(100, sv.water + 5);
-          sv.stormRisk = Math.min(90, sv.stormRisk + 5);
-          note += ' Água +5% coletada.';
-        } else {
-          sv.stormRisk = Math.max(10, sv.stormRisk - 5);
-        }
-        sv.log.unshift(note);
-        addLedger('CLIMA', note);
-        if (typeof window !== 'undefined' && window.UVP_CAUSALITY_ENGINE) {
-          window.UVP_CAUSALITY_ENGINE.recordCause({ type: 'WEATHER_STEP', label: note, worldDay: state.worldDay || 1, entities: ['PLAYER_SHIP'], engines: ['UVP_SYSTEMIC_ENGINES', 'UVP_WORLD_SYNC'] });
-        }
-        if (tx) tx.queueEvent('WEATHER_STEP_DONE', { weather: sv.weather, hull: state.meta.hull }, { sourceEngine: 'UVP_SYSTEMIC_ENGINES' });
-        else saveState();
-        return { ok: true };
-      }
-    });
-    if (!res.ok) return showToast(res.msg || 'Falha climática.', 'err');
-    updateHeader(); renderMecanicas(); renderMesa();
-  };
+  // Clima: só leitura (frente do dia e previsão do Navegador; Pacote V). Sobrevivência:
   document.getElementById('btn-sv-resupply').onclick = () => {
     if (typeof window !== 'undefined' && window.UVP_RULES_AUTHORITY && typeof window.UVP_RULES_AUTHORITY.validateAction === 'function') {
       const gate = window.UVP_RULES_AUTHORITY.validateAction('Reabastecimento completo no porto', { berriesDelta: -3000, strictCost: true });

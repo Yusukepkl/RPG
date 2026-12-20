@@ -269,6 +269,7 @@ try {
         advOk: adv && adv.ok,
         daysBefore,
         daysAfter: vAfter.active ? vAfter.active.daysRemaining : 0,
+        seaDayAdvanced: vAfter.active && vAfter.active.lastSeaDay ? vAfter.active.lastSeaDay.advanced : null,
         waterBefore,
         waterAfter: state.survivalState ? state.survivalState.water : 100,
         suppliesBefore,
@@ -283,7 +284,9 @@ try {
     assert.ok(res.berriesAfterTrade < 25000, 'Compra real deve debitar berries');
     assert.equal(res.vStartOk, true);
     assert.equal(res.advOk, true);
-    assert.equal(res.daysAfter, res.daysBefore - 1, 'Viagem deve avançar exatamente 1 dia sem duplicação');
+    // Um dia de mar só (sem duplicação); o quanto ele rende vem da frente de tempo do trecho (Pacote V).
+    assert.ok(typeof res.seaDayAdvanced === 'number' && res.seaDayAdvanced > 0, 'O dia de mar registra quanto rendeu');
+    assert.equal(res.daysAfter, Number((res.daysBefore - res.seaDayAdvanced).toFixed(2)), 'Viagem deve avançar exatamente 1 dia de mar sem duplicação');
     assert.ok(res.waterAfter < res.waterBefore, 'Viagem deve consumir água real em survivalState');
     assert.ok(res.suppliesAfter < res.suppliesBefore, 'Viagem deve consumir suprimentos reais em state.meta.supplies');
   });
