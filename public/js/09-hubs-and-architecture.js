@@ -3225,7 +3225,7 @@
     islandCult: 'Todas',
     mundoTab: 'memorias',
     dossieTab: 'people',
-    mesaTab: 'tempo'
+    mesaTab: 'agentes'
   };
 
   function esc(v) {
@@ -3911,11 +3911,28 @@
     box.querySelectorAll('[data-d-open]').forEach(b => b.addEventListener('click', () => { if (exp) exp.openEntityModal(b.getAttribute('data-d-open'), false); }));
   }
 
-  // ---------- CONSOLIDADO: MESA MESTRE (4 sub-abas limpas) ----------
+  // ---------- CONSOLIDADO: MESA MESTRE (console único) ----------
+  // Único console da Mesa Mestre. Os segmentos Agentes, Verdade, Transações e
+  // Saúde têm o corpo desenhado por UVP_UNIFIED_PANELS.renderMesaSegment (13)
+  // dentro de #uvp-unified-mesa-host; o resto é desenhado aqui.
+  const MESA_TABS = [
+    ['agentes', 'Agentes e Eventos'],
+    ['tempo', 'Tempo e Momentos'],
+    ['verdade', 'Verdade do Autor'],
+    ['causal', 'Transações e Grafo'],
+    ['saude', 'Saúde e Códex'],
+    ['auditoria', 'Auditoria e Travas'],
+    ['testes', 'Simulação'],
+    ['arquitetura', 'Arquitetura'],
+    ['atualizacoes', 'Atualizações']
+  ];
+  const MESA_PANEL_SEGMENTS = ['agentes', 'verdade', 'causal', 'saude'];
+
   function renderUnifiedMesa(el) {
     if (!el) return;
-    const old = document.getElementById('uvp-hub-mesa-unified');
+    const old = el.querySelector('#uvp-hub-mesa-unified') || document.getElementById('uvp-hub-mesa-unified');
     if (old) old.remove();
+    const panels = window.UVP_UNIFIED_PANELS && typeof window.UVP_UNIFIED_PANELS.renderMesaSegment === 'function' ? window.UVP_UNIFIED_PANELS : null;
     const { exp, lore, db } = getSources();
     const aud = exp ? exp.auditExpansao() : { passed: 0, totalChecks: 0, pct: 0, checks: [], uniqueIds: 0, duplicates: [], locksCount: 0 };
     const tc = (typeof ensureTimeControl === 'function') ? ensureTimeControl() : { manualOnly: true };
@@ -3948,11 +3965,10 @@
         '<button id="m-gm-truth" class="uvp-hub-btn ' + (showTruth ? 'active' : '') + '">' + (showTruth ? 'Ocultar Verdade do Autor' : 'Mostrar Verdade do Autor') + '</button>' +
       '</div>' +
       (showTruth
-        ? '<div class="overflow-x-auto mb-3"><table class="uvp-hub-table"><thead><tr><th>ID</th><th>Mistério</th><th>Verdade do Autor</th></tr></thead><tbody>' +
-            db.mysteries.map(m => '<tr><td class="font-semibold text-amber-200 whitespace-nowrap">' + esc(m.id) + '</td><td>' + esc(m.question) + '</td><td class="text-slate-100">' + esc(m.authorTruth) + '</td></tr>').join('') +
-          '</tbody></table></div>' +
-          '<div class="grid md:grid-cols-3 gap-2">' + db.propaganda.map(p => '<div class="uvp-hub-card space-y-1"><div class="uvp-hub-meta">' + esc(p.id) + '</div><div class="text-[11px] text-slate-300"><strong>Oficial:</strong> ' + esc(p.officialMyth) + '</div><div class="text-[11px] text-amber-100"><strong>Realidade:</strong> ' + esc(p.authorTruth) + '</div></div>').join('') + '</div>'
-        : '<div class="py-6 text-center text-xs text-slate-400">Verdade do Autor oculta. Clique no botão acima para inspecionar como Mestre.</div>');
+        ? '<div class="grid md:grid-cols-3 gap-2 mb-3">' + db.propaganda.map(p => '<div class="uvp-hub-card space-y-1"><div class="uvp-hub-meta">' + esc(p.id) + '</div><div class="text-[11px] text-slate-300"><strong>Oficial:</strong> ' + esc(p.officialMyth) + '</div><div class="text-[11px] text-amber-100"><strong>Realidade:</strong> ' + esc(p.authorTruth) + '</div></div>').join('') + '</div>'
+        : '');
+    } else if (MESA_PANEL_SEGMENTS.includes(ui.mesaTab)) {
+      inner = '';
     } else if (ui.mesaTab === 'auditoria') {
       inner = '<div class="grid sm:grid-cols-3 gap-2.5 mb-3">' +
         '<div class="uvp-hub-card"><div class="uvp-hub-meta">Expansão Colossal</div><div class="text-base font-bold text-emerald-300 tabular-nums">' + aud.passed + '/' + aud.totalChecks + ' OK (' + aud.pct + '%)</div></div>' +
@@ -3978,12 +3994,20 @@
     box.className = 'card p-4 mb-4 space-y-3 text-xs';
     box.innerHTML =
       '<div class="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-slate-800">' +
-        '<div><h3 class="font-display text-base font-bold text-amber-200">Mesa Mestre — Núcleo Operacional</h3><p class="uvp-hub-meta">6 módulos operacionais · separado do acervo enciclopédico</p></div>' +
+        '<div><h3 class="font-display text-base font-bold text-amber-200">Mesa Mestre — Núcleo Operacional</h3><p class="uvp-hub-meta">' + MESA_TABS.length + ' módulos operacionais · separado do acervo enciclopédico</p></div>' +
         '<div class="flex flex-wrap gap-1.5">' +
-          [['tempo','Tempo e Momentos'],['verdade','Verdade do Autor'],['auditoria','Auditoria e Travas'],['testes','Simulação'],['arquitetura','Arquitetura'],['atualizacoes','Atualizações']].map(([kk, lbl]) => '<button data-mm-tab="' + kk + '" class="uvp-hub-btn whitespace-nowrap ' + (ui.mesaTab === kk ? 'active' : '') + '">' + lbl + '</button>').join('') +
+          MESA_TABS.map(([kk, lbl]) => '<button type="button" data-mm-tab="' + kk + '"' + (MESA_PANEL_SEGMENTS.includes(kk) ? ' data-uni-mesa="' + kk + '"' : '') + ' class="uvp-hub-btn whitespace-nowrap ' + (ui.mesaTab === kk ? 'active' : '') + '">' + lbl + '</button>').join('') +
         '</div>' +
       '</div>' + inner;
     el.prepend(box);
+
+    if (panels && MESA_PANEL_SEGMENTS.includes(ui.mesaTab)) {
+      const segEl = document.createElement('div');
+      segEl.id = 'uvp-unified-mesa-host';
+      segEl.className = 'space-y-3';
+      box.appendChild(segEl);
+      panels.renderMesaSegment(segEl, ui.mesaTab, () => renderUnifiedMesa(el));
+    }
 
     if (ui.mesaTab === 'atualizacoes' && window.UVP_UPDATE_SYSTEM && typeof window.UVP_UPDATE_SYSTEM.renderPanel === 'function') {
       window.UVP_UPDATE_SYSTEM.renderPanel(box.querySelector('#uvp-mesa-updates-host'), () => renderUnifiedMesa(el));
