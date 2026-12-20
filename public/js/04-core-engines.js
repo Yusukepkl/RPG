@@ -1679,6 +1679,10 @@ function fullRereadIntegration() {
   }
 
   // ---------- REGISTER 5 INDEPENDENT BUILT-IN PROVIDERS ----------
+  /** Rank da escala única (RANK_RULES, módulo 02) de um registro do Códex; '—' quando não é item, técnica, habilidade ou fruta. */
+  const codexRank = (kind, r) => (typeof rankOf === 'function' ? rankOf(kind, r) : null) || '—';
+  const rankBadge = (rank) => '<span class="pill !py-0 !px-1.5 !text-[10px] font-mono shrink-0 ' + (typeof getTierBadge === 'function' ? getTierBadge(rank) : '') + '">Rank ' + escHtml(rank) + '</span>';
+
   registerProvider({
     id: 'fruits',
     label: 'Akuma no Mi (Frutas)',
@@ -1700,7 +1704,7 @@ function fullRereadIntegration() {
       id: r.id || slugId('fruit', r.name, idx),
       name: r.name,
       category: r.type || 'Fruta',
-      tier: r.tier || '?',
+      tier: codexRank('fruit', r),
       cost: 'Vigor físico · perda permanente da natação',
       limit: 'Água do mar, Kairoseki e Haki do Armamento contra Logia',
       owner: r.owner || 'Sem usuário'
@@ -1709,7 +1713,7 @@ function fullRereadIntegration() {
       '<div class="uvp-pwr-card">' +
         '<div class="flex items-start justify-between gap-2">' +
           '<div class="font-semibold text-slate-100 leading-snug">' + escHtml(r.name) + '</div>' +
-          '<span class="font-mono text-xs text-amber-300 shrink-0">' + escHtml(r.tier || '-') + '</span>' +
+          rankBadge(codexRank('fruit', r)) +
         '</div>' +
         '<div class="uvp-pwr-meta">' +
           '<span>' + escHtml(r.type || 'Tipo indefinido') + '</span><span aria-hidden="true">·</span>' +
@@ -1745,7 +1749,7 @@ function fullRereadIntegration() {
       id: r.id,
       name: r.name,
       category: r.category + ' (' + r.nature + ')',
-      tier: r.rank,
+      tier: codexRank('ability', r),
       cost: r.cost || 'Chakra variável',
       limit: r.limit || 'Requer domínio de selos/natureza'
     }),
@@ -1753,7 +1757,7 @@ function fullRereadIntegration() {
       '<div class="uvp-pwr-card">' +
         '<div class="flex items-start justify-between gap-2">' +
           '<div class="font-semibold text-slate-100 leading-snug">' + escHtml(r.name) + '</div>' +
-          '<span class="font-mono text-xs text-sky-300 shrink-0">Rank ' + escHtml(r.rank || '-') + '</span>' +
+          rankBadge(codexRank('ability', r)) +
         '</div>' +
         '<div class="uvp-pwr-meta">' +
           '<span class="font-mono">' + escHtml(r.id) + '</span><span aria-hidden="true">·</span>' +
@@ -1789,7 +1793,7 @@ function fullRereadIntegration() {
       id: r.id,
       name: r.name,
       category: r.category,
-      tier: r.grade,
+      tier: codexRank('ability', r),
       cost: r.cost || 'Energia Amaldiçoada',
       limit: r.limit || 'Contrapedida via Domínio Simples ou Amplificação'
     }),
@@ -1797,7 +1801,7 @@ function fullRereadIntegration() {
       '<div class="uvp-pwr-card">' +
         '<div class="flex items-start justify-between gap-2">' +
           '<div class="font-semibold text-slate-100 leading-snug">' + escHtml(r.name) + '</div>' +
-          '<span class="font-mono text-xs text-amber-300 shrink-0">' + escHtml(r.grade || '-') + '</span>' +
+          '<span class="flex items-center gap-1 shrink-0"><span class="font-mono text-[10px] text-amber-300">' + escHtml(r.grade || '-') + '</span>' + rankBadge(codexRank('ability', r)) + '</span>' +
         '</div>' +
         '<div class="uvp-pwr-meta">' +
           '<span class="font-mono">' + escHtml(r.id) + '</span><span aria-hidden="true">·</span>' +
@@ -1833,7 +1837,7 @@ function fullRereadIntegration() {
       id: r.id,
       name: r.stage || (r.system + ' — ' + r.sub),
       category: r.system + ' · ' + r.sub,
-      tier: r.rank,
+      tier: codexRank('ability', r),
       cost: r.cost || 'Foco/Fôlego',
       limit: r.limit || 'Exige treino contínuo'
     }),
@@ -1841,7 +1845,7 @@ function fullRereadIntegration() {
       '<div class="uvp-pwr-card">' +
         '<div class="flex items-start justify-between gap-2">' +
           '<div class="font-semibold text-slate-100 leading-snug">' + escHtml(r.stage || r.sub) + '</div>' +
-          '<span class="font-mono text-xs text-emerald-300 shrink-0">' + escHtml(r.rank || '-') + '</span>' +
+          '<span class="flex items-center gap-1 shrink-0"><span class="text-[10px] text-emerald-300">' + escHtml(r.rank || '') + '</span>' + rankBadge(codexRank('ability', r)) + '</span>' +
         '</div>' +
         '<div class="uvp-pwr-meta">' +
           '<span class="font-mono">' + escHtml(r.id) + '</span><span aria-hidden="true">·</span>' +
@@ -1888,7 +1892,7 @@ function fullRereadIntegration() {
       id: r.id,
       name: r.name,
       category: r.kind + ' · ' + (r.group || ''),
-      tier: r.rank || r.tier || 'Padrão',
+      tier: r.kind === 'Técnica Ativa' ? codexRank('martial_technique', r) : r.kind === 'Passiva' ? codexRank('passive', r) : '—',
       cost: r.cost || 'Conforme técnica',
       limit: r.limit || 'Conforme pré-requisito'
     }),
@@ -1896,7 +1900,7 @@ function fullRereadIntegration() {
       '<div class="uvp-pwr-card">' +
         '<div class="flex items-start justify-between gap-2">' +
           '<div class="font-semibold text-slate-100 leading-snug">' + escHtml(r.name || r.id) + '</div>' +
-          '<span class="text-[11px] text-amber-300 shrink-0">' + escHtml(r.kind) + '</span>' +
+          '<span class="flex items-center gap-1 shrink-0"><span class="text-[11px] text-amber-300">' + escHtml(r.kind) + '</span>' + (r.kind === 'Técnica Ativa' ? rankBadge(codexRank('martial_technique', r)) : r.kind === 'Passiva' ? rankBadge(codexRank('passive', r)) : '') + '</span>' +
         '</div>' +
         '<div class="uvp-pwr-meta">' +
           '<span class="font-mono">' + escHtml(r.id) + '</span><span aria-hidden="true">·</span>' +
@@ -1949,7 +1953,7 @@ function fullRereadIntegration() {
       id: r.id,
       name: r.name,
       category: r.systemLabel + ' · ' + r.kind,
-      tier: 'Estágio ' + r.stage,
+      tier: codexRank('technique', r),
       cost: r.cost + ' de energia',
       limit: 'Exige estágio ' + r.stage + ' de domínio'
     }),
@@ -1957,7 +1961,7 @@ function fullRereadIntegration() {
       '<div class="uvp-pwr-card">' +
         '<div class="flex items-start justify-between gap-2">' +
           '<div class="font-semibold text-slate-100 leading-snug">' + escHtml(r.name) + '</div>' +
-          '<span class="font-mono text-xs text-amber-300 shrink-0">Estágio ' + escHtml(String(r.stage)) + '</span>' +
+          '<span class="flex items-center gap-1 shrink-0"><span class="font-mono text-[10px] text-amber-300">Estágio ' + escHtml(String(r.stage)) + '</span>' + rankBadge(codexRank('technique', r)) + '</span>' +
         '</div>' +
         '<div class="uvp-pwr-meta">' +
           '<span class="font-mono">' + escHtml(r.id) + '</span><span aria-hidden="true">·</span>' +

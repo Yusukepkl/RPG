@@ -131,7 +131,7 @@ function renderJogar() {
                     <div class="flex items-start gap-2">
                       <input type="radio" name="init-fruit" value="${esc(fr.value)}" ${draft.fruit === fr.value ? 'checked' : ''} class="mt-0.5">
                       <div>
-                        <strong class="text-slate-100 text-[11px]">${esc(fr.name)}</strong>
+                        <strong class="text-slate-100 text-[11px]">${esc(fr.name)}</strong>${fr.rank ? ` <span class="pill !py-0 !px-1 !text-[9px] ${getTierBadge(fr.rank)}">Rank ${esc(fr.rank)}</span>` : ''}
                         <div class="text-[10px] text-slate-400 leading-snug">${esc(fr.desc)}</div>
                       </div>
                     </div>
@@ -1516,7 +1516,7 @@ function renderCodex() {
         <div class="p-2.5 rounded-lg bg-slate-900/90 border border-slate-800 text-xs space-y-1">
           <div class="flex items-start justify-between gap-1.5">
             <strong class="text-slate-100 leading-tight">${esc(j.name)}</strong>
-            <span class="pill !py-0 !px-1.5 !text-[9px] ${j.rank === 'SS' ? 'bg-rose-900/70 text-rose-200' : j.rank === 'S' ? 'bg-amber-900/70 text-amber-200' : 'bg-slate-800 text-slate-200'}">Rank ${esc(j.rank)}</span>
+            <span class="pill !py-0 !px-1.5 !text-[9px] ${getTierBadge(j.tier || j.rank)}">Rank ${esc(j.tier || j.rank)}</span>
           </div>
           <div class="flex flex-wrap gap-1 text-[10px] text-amber-200/90">
             <span>${esc(j.category)}</span> · <span>${esc(j.nature)}</span> · <span class="text-slate-400">${esc(j.origin)}</span>
@@ -1602,7 +1602,7 @@ function renderCodex() {
         <div class="p-2.5 rounded-lg bg-slate-900/90 border border-slate-800 text-xs space-y-1">
           <div class="flex items-start justify-between gap-1.5">
             <strong class="text-slate-100 leading-tight">${esc(j.name)}</strong>
-            <span class="pill !py-0 !px-1.5 !text-[9px] ${j.grade === 'Grau Especial' ? 'bg-rose-900/70 text-rose-200' : 'bg-slate-800 text-amber-200'}">${esc(j.grade)}</span>
+            <span class="flex items-center gap-1"><span class="text-[9px] text-amber-200">${esc(j.grade)}</span><span class="pill !py-0 !px-1.5 !text-[9px] ${getTierBadge(j.tier)}">Rank ${esc(j.tier)}</span></span>
           </div>
           <div class="flex flex-wrap gap-1 text-[10px] text-rose-200/90">
             <span>${esc(j.category)}</span> · <span class="text-slate-400">${esc(j.origin)}</span>
@@ -1681,7 +1681,7 @@ function renderCodex() {
         <div class="p-2.5 rounded-lg bg-slate-900/90 border border-slate-800 text-xs space-y-1">
           <div class="flex items-start justify-between gap-1.5">
             <strong class="text-slate-100 leading-tight">${esc(p.stage)}</strong>
-            <span class="pill !py-0 !px-1.5 !text-[9px] bg-slate-800 text-sky-200">${esc(p.system)}</span>
+            <span class="flex items-center gap-1"><span class="pill !py-0 !px-1.5 !text-[9px] bg-slate-800 text-sky-200">${esc(p.system)}</span><span class="pill !py-0 !px-1.5 !text-[9px] ${getTierBadge(p.tier)}">Rank ${esc(p.tier)}</span></span>
           </div>
           <div class="text-[10px] text-amber-200/90">${esc(p.sub)} · <span class="text-slate-400">${esc(p.rank)}</span></div>
           <div class="text-[11px] text-slate-300 leading-snug">${esc(p.desc)}</div>
@@ -2333,12 +2333,13 @@ function renderMecanicas() {
           <div class="space-y-1.5">
             ${(state.blackMarketLots || []).map(lot => {
               const canAfford = state.meta.berries >= lot.price;
+              const lotRank = (typeof rankOf === 'function' ? rankOf('item', lot) : null) || 'C';
               const lbg = (window.UVP_BACKGROUND_ENGINE && typeof window.UVP_BACKGROUND_ENGINE.enrichEntity === 'function')
                 ? window.UVP_BACKGROUND_ENGINE.enrichEntity('item', lot, { forGm: false })
                 : null;
               return `
                 <div class="p-2 rounded bg-slate-900 border border-slate-800 flex items-center justify-between gap-2">
-                  <div class="min-w-0"><strong>${esc(lot.item)}</strong><div class="text-[10px] text-slate-400">${esc(lot.note)}</div>${lbg ? `<div class="text-[10px] text-violet-300/90">${esc(lbg.popInspiration)} · ${esc(lbg.signatureTrait)}</div>` : ''}</div>
+                  <div class="min-w-0"><strong>${esc(lot.item)}</strong> <span class="pill !py-0 !px-1 !text-[9px] ${getTierBadge(lotRank)}">Rank ${esc(lotRank)}</span><div class="text-[10px] text-slate-400">${esc(lot.note)}</div>${lbg ? `<div class="text-[10px] text-violet-300/90">${esc(lbg.popInspiration)} · ${esc(lbg.signatureTrait)}</div>` : ''}</div>
                   <button data-lot="${lot.id}" ${canAfford ? '' : 'disabled'} class="bm-buy-btn shrink-0 px-2 py-1 rounded text-[10px] font-semibold ${canAfford ? 'bg-amber-500/20 border border-amber-400/50 text-amber-200' : 'bg-slate-800 border border-slate-700 text-slate-500 cursor-not-allowed'}">${fmtBerries(lot.price)}</button>
                 </div>
               `;

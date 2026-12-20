@@ -211,6 +211,7 @@ function generateItems5000() {
       name: it.name,
       kind: it.kind,
       tier: it.tier,
+      price: clampPriceToRank('item', it.tier, it.price),
       origin: it.origin,
       method: it.method,
       owner: it.owner,
@@ -247,6 +248,7 @@ function generateItems5000() {
       name: `${kind} ${pref} #${i + 1}`,
       kind,
       tier,
+      price: priceInRankBand('item', tier, ((i * 37) % 100) / 100),
       origin,
       method,
       owner,
@@ -696,6 +698,7 @@ function hydrateCanonRulesAndSupernovas() {
     state.supernovaCrews = buildDefaultSupernovaCrews();
   }
   applySupernovaLoreClasses(state.supernovaCrews);
+  if (Array.isArray(state.fruits)) applyRankScaleToCatalogs([state.fruits]);
   if (!Array.isArray(state.quests)) state.quests = [];
 }
 
@@ -1045,11 +1048,11 @@ function captainSheetSkills() {
   const pe = (typeof window !== 'undefined') ? window.UVP_POWER_ENGINE : null;
   const sheet = pe && typeof pe.getPowerSheet === 'function' ? pe.getPowerSheet() : null;
   const skills = (sheet ? sheet.systems : []).map(sy => ({
-    name: sy.label,
+    name: sy.label + (sy.id === 'akuma_no_mi' && sheet.fruit && sheet.fruit.rank ? ' · Rank ' + sheet.fruit.rank : ''),
     kind: sy.id === 'akuma_no_mi' ? 'Akuma no Mi' : 'Afinidade',
     status: 'Estágio ' + sy.stage + ' · ' + sy.stageLabel,
     origin: sy.universe ? 'Tradição do mundo: ' + sy.universe : 'Fruta comida pelo capitão',
-    domain: sy.techniques.filter(t => t.unlocked).map(t => t.name).join(', ') || 'Nenhuma técnica liberada ainda',
+    domain: sy.techniques.filter(t => t.unlocked).map(t => t.name + (t.rank ? ' (' + t.rank + ')' : '')).join(', ') || 'Nenhuma técnica liberada ainda',
     cost: 'Gasta ' + sy.resource + ' (' + sy.energy + '/' + sy.maxEnergy + ')',
     limit: sy.weakness || 'Limite revelado em cena.',
     toEvolve: sy.nextStageXp ? 'Maestria ' + sy.xp + '/' + sy.nextStageXp + ' para o próximo estágio.' : 'Estágio máximo.',
@@ -4004,6 +4007,260 @@ const COMBAT_INJURY_TUNING = Object.freeze({
   exhaustionAt: 85
 });
 
+// =========================================================
+// RANK ÚNICO E → SSS (Pacote R)
+// Uma escala só (RANK_TIERS, módulo 01) para itens, técnicas, habilidades e frutas.
+// O rank sai dos números de cada coisa por uma regra só (pontuação 0–100 → faixa) e
+// muda o jogo: preço dentro da faixa do rank, peso no loot e no sorteio, choque de
+// ranks no combate e ritmo de maestria da fruta.
+// =========================================================
+
+/**
+ * Regras do rank. Todas as faixas e pesos ficam aqui (dados, não código).
+ * scoreFloor: pontuação mínima de cada rank (0–100).
+ * labelMap: rótulos antigos de nível (graus, títulos) traduzidos para a escala.
+ * technique: pontuação da técnica = base do estágio + bônus do poder/custo (teto bonusCap).
+ * priceBand: faixa de preço [mín, máx) em B$ por tipo e rank; preço fora dela é trazido para dentro.
+ * lootWeight: peso de cada rank no loot e no sorteio de frutas (mais forte = mais raro).
+ * islandLootSteps: quantos ranks acima do rank da ilha o loot local pode chegar.
+ * clash: técnica muito abaixo do defensor (a partir de minGap ranks) fere menos; nunca dá bônus,
+ *   porque quem é mais forte já ganha pelos eixos de combate.
+ * actorAxisRange: pontuação de eixo (AXIS_SCORE no módulo 11) que vira 0 e 100 na escala de rank.
+ * fruitMasteryMult: fruta mais forte se domina mais devagar.
+ * rarityMap: raridade escrita ("Rara", "Muito rara", "Única") → rank, para itens sem nível nos dados.
+ * defaultRankByKind: técnicas e passivas marciais do Códex que não trazem nível nenhum; são de
+ *   escala humana (golpes de lâmina, postura de convés), o mesmo patamar do estágio 2 das afinidades.
+ */
+const RANK_RULES = Object.freeze({
+  scoreFloor: Object.freeze({ E: 0, D: 15, C: 30, B: 45, A: 58, S: 70, SS: 82, SSS: 92 }),
+  labelMap: Object.freeze({
+    'grau 4': 'D', 'grau 3': 'C', 'grau 2': 'B', 'grau 1': 'A', 'grau especial': 'S',
+    'base': 'E', 'básico': 'E', 'basico': 'E', 'intermediário': 'C', 'intermediario': 'C',
+    'avançado': 'B', 'avancado': 'B', 'avançada': 'B', 'mestre': 'A', 'despertar': 'SS',
+    'lendário': 'S', 'lendaria': 'S', 'lendária': 'S', 'lendario': 'S', 'yonkou': 'SSS', 'suprema': 'SS',
+    'divina': 'SS', 'anjo': 'SSS', 'destruição': 'SSS', 'destruicao': 'SSS', 'hashira': 'S'
+  }),
+  technique: Object.freeze({
+    stageBase: Object.freeze({ 1: 2, 2: 18, 3: 33, 4: 52, 5: 68 }),
+    powerWeight: 0.5,
+    costWeight: 0.4,
+    bonusCap: 16
+  }),
+  priceBand: Object.freeze({
+    fruit: Object.freeze({
+      E: [50e6, 150e6], D: [150e6, 250e6], C: [250e6, 400e6], B: [400e6, 600e6],
+      A: [600e6, 1.2e9], S: [1.2e9, 2.4e9], SS: [2.4e9, 4e9], SSS: [4e9, 6e9]
+    }),
+    item: Object.freeze({
+      E: [2e3, 8e3], D: [8e3, 25e3], C: [25e3, 60e3], B: [60e3, 150e3],
+      A: [150e3, 500e3], S: [500e3, 2e6], SS: [2e6, 10e6], SSS: [10e6, 50e6]
+    })
+  }),
+  lootWeight: Object.freeze({ E: 40, D: 28, C: 17, B: 9, A: 4, S: 1.5, SS: 0.4, SSS: 0.1 }),
+  islandLootSteps: 2,
+  clash: Object.freeze({ minGap: 3, penaltyPerStep: 0.2, floor: 0.4 }),
+  actorAxisRange: Object.freeze([18, 97]),
+  fruitMasteryMult: Object.freeze({ E: 1.2, D: 1.15, C: 1.1, B: 1.05, A: 1, S: 0.9, SS: 0.8, SSS: 0.7 }),
+  rarityMap: Object.freeze([
+    ['fraude', 'E'], ['comum', 'E'], ['incomum', 'D'], ['restrita', 'C'], ['rara', 'B'],
+    ['muito rara', 'A'], ['raríssima', 'S'], ['rarissima', 'S'], ['relíquia', 'S'], ['reliquia', 'S'], ['única', 'SS'], ['unica', 'SS']
+  ]),
+  defaultRankByKind: Object.freeze({ martial_technique: 'D', passive: 'D' })
+});
+
+/** Posição do rank na escala (E = 0 … SSS = 7); -1 se não for rank. */
+function rankIndex(rank) {
+  return RANK_TIERS.indexOf(String(rank || ''));
+}
+
+/** Rank da pontuação 0–100 (o maior rank cujo piso foi alcançado). */
+function rankFromScore(score) {
+  const s = Math.max(0, Math.min(100, Number(score) || 0));
+  let out = 'E';
+  RANK_TIERS.forEach(r => { if (s >= RANK_RULES.scoreFloor[r]) out = r; });
+  return out;
+}
+
+/**
+ * Traduz um rótulo de nível para a escala: letras com "+" ou "-" ficam na letra
+ * (o "+" está dentro da faixa), graus e títulos usam RANK_RULES.labelMap.
+ * @returns {string|null} rank da escala ou null se o rótulo não é um nível
+ */
+function normalizeRankLabel(label) {
+  const raw = String(label || '').trim();
+  if (!raw) return null;
+  const letters = raw.toUpperCase().replace(/[+\-\s]/g, '');
+  if (rankIndex(letters) >= 0) return letters;
+  return RANK_RULES.labelMap[raw.toLowerCase()] || null;
+}
+
+/**
+ * Rank pela raridade escrita. Vale a palavra mais forte que aparece no começo do texto
+ * ("Muito rara / restrita" → A; "Única (1/1)" → SS).
+ */
+function rankFromRarityText(text) {
+  const head = String(text || '').toLowerCase().split(/[(.;]/)[0];
+  let best = null;
+  RANK_RULES.rarityMap.forEach(([word, r]) => {
+    if (new RegExp('(^|[^a-zà-ú])' + word + '([^a-zà-ú]|$)').test(head) && (!best || rankIndex(r) > rankIndex(best))) best = r;
+  });
+  return best;
+}
+
+/** Pontuação 0–100 de uma técnica de poder (estágio, poder e custo). */
+function techniqueRankScore(tech) {
+  const t = RANK_RULES.technique;
+  const stage = Math.max(1, Math.min(5, Number(tech && tech.stage) || 1));
+  const bonus = Math.min(t.bonusCap, Math.max(Number(tech && tech.power || 0) * t.powerWeight, Number(tech && tech.cost || 0) * t.costWeight));
+  return t.stageBase[stage] + bonus;
+}
+
+/** Rank de uma técnica de poder (POWER_SYSTEMS_12 e Akuma no Mi). */
+function techniqueRank(tech) {
+  return rankFromScore(techniqueRankScore(tech));
+}
+
+/**
+ * Rank de qualquer coisa do jogo, por uma regra só:
+ * técnica de poder → estágio/poder/custo; o resto → o nível que o dado já traz (tier, rank ou
+ * grade); item sem nível → raridade escrita ou faixa de preço; técnica marcial ou passiva sem nível → defaultRankByKind.
+ * @param {string} kind 'technique' | 'fruit' | 'item' | 'ability' | 'martial_technique' | 'passive'
+ * @param {object} entity dado da coisa
+ * @returns {string|null}
+ */
+function rankOf(kind, entity) {
+  if (!entity) return null;
+  if (kind === 'technique') return techniqueRank(entity);
+  const level = normalizeRankLabel(entity.tier) || normalizeRankLabel(entity.rank) || normalizeRankLabel(entity.grade);
+  if (level) return level;
+  if (kind === 'item') return rankFromRarityText(entity.rarity || (entity.fields && entity.fields['Raridade'])) || rankFromPrice('item', entity.price) || 'C';
+  return RANK_RULES.defaultRankByKind[kind] || null;
+}
+
+/** Preço trazido para dentro da faixa do rank (o mais forte nunca custa menos que o mais fraco). */
+function clampPriceToRank(kind, rank, price) {
+  const band = RANK_RULES.priceBand[kind] && RANK_RULES.priceBand[kind][rank];
+  if (!band) return Number(price) || 0;
+  const p = Number(price);
+  if (!Number.isFinite(p) || p <= 0) return band[0];
+  return Math.round(Math.min(band[1] - 1, Math.max(band[0], p)));
+}
+
+/** Rank pela faixa de preço em que o valor cai (para o que só traz preço nos dados). */
+function rankFromPrice(kind, price) {
+  const bands = RANK_RULES.priceBand[kind];
+  const p = Number(price);
+  if (!bands || !Number.isFinite(p) || p <= 0) return null;
+  let out = 'E';
+  RANK_TIERS.forEach(r => { if (p >= bands[r][0]) out = r; });
+  return out;
+}
+
+/** Preço dentro da faixa do rank a partir de um número 0–1 (sorteio do PRNG do contexto). */
+function priceInRankBand(kind, rank, t) {
+  const band = RANK_RULES.priceBand[kind] && RANK_RULES.priceBand[kind][rank];
+  if (!band) return 0;
+  const f = Math.max(0, Math.min(0.999, Number(t) || 0));
+  return Math.round(band[0] + (band[1] - band[0]) * f);
+}
+
+/** Rank mais alto que o loot de uma ilha pode trazer (rank da ilha + islandLootSteps). */
+function maxLootRankForIsland(islandTier) {
+  const base = Math.max(0, rankIndex(normalizeRankLabel(islandTier) || 'E'));
+  return RANK_TIERS[Math.min(RANK_TIERS.length - 1, base + RANK_RULES.islandLootSteps)];
+}
+
+/**
+ * Sorteia um rank pelos pesos de loot, entre minRank e maxRank.
+ * @param {Function} rnd gerador 0–1 (PRNG do contexto nos motores; crypto na criação)
+ */
+function rollRank(rnd, maxRank, minRank) {
+  const lo = Math.max(0, rankIndex(minRank || 'E'));
+  const hi = Math.max(lo, rankIndex(maxRank || 'SSS'));
+  const pool = RANK_TIERS.slice(lo, hi + 1);
+  const total = pool.reduce((s, r) => s + RANK_RULES.lootWeight[r], 0);
+  let x = (typeof rnd === 'function' ? rnd() : Math.random()) * total;
+  for (const r of pool) { x -= RANK_RULES.lootWeight[r]; if (x < 0) return r; }
+  return pool[pool.length - 1];
+}
+
+/**
+ * Multiplicador do dano de uma técnica contra um defensor muito acima dela na escala.
+ * Até (minGap - 1) ranks de diferença não muda nada: ainda é luta. A partir daí cada rank tira
+ * penaltyPerStep, até o piso: um golpe de rank E quase não arranha quem é SS.
+ */
+function rankClashMult(attackRank, defenderRank) {
+  const a = rankIndex(attackRank);
+  const d = rankIndex(defenderRank);
+  if (a < 0 || d < 0) return 1;
+  const c = RANK_RULES.clash;
+  const gap = d - a;
+  if (gap < c.minGap) return 1;
+  return Math.max(c.floor, Number((1 - c.penaltyPerStep * (gap - c.minGap + 1)).toFixed(2)));
+}
+
+/** Rank de um ator de combate pela média dos 5 eixos, levada de actorAxisRange para 0–100. */
+function actorRankFromScores(scores) {
+  const vals = ['PD', 'HT', 'EI', 'RV', 'IP'].map(k => Number(scores && scores[k]) || 0);
+  const avg = vals.reduce((s, v) => s + v, 0) / vals.length;
+  const [lo, hi] = RANK_RULES.actorAxisRange;
+  return rankFromScore(((avg - lo) / (hi - lo)) * 100);
+}
+
+/**
+ * Põe o rank da escala em todo catálogo de dados: frutas, itens, jutsus, técnicas
+ * amaldiçoadas e habilidades dos universos. Idempotente.
+ * - tier: rank da escala; o rótulo original de nível fica em levelLabel quando era outro.
+ * - preço de fruta e item fica dentro da faixa do rank.
+ * Habilidade sem nível nos dados (rótulo que é etiqueta, como "Cortante") recebe o rank
+ * pela posição dentro do próprio sistema (os catálogos vão do básico ao ápice), entre C e SS.
+ * @param {Array[]} [extraFruitLists] outras listas de frutas (ex.: state.fruits de um save)
+ * @returns {{fruits: number, items: number, abilities: number}}
+ */
+function applyRankScaleToCatalogs(extraFruitLists) {
+  const out = { fruits: 0, items: 0, abilities: 0 };
+  const fixFruit = (f) => {
+    if (!f || typeof f !== 'object' || Object.isFrozen(f)) return;
+    const r = normalizeRankLabel(f.tier) || 'A';
+    if (f.tier !== r) { f.levelLabel = f.levelLabel || f.tier; f.tier = r; }
+    ['price', 'bmPrice'].forEach(k => { if (k in f) f[k] = clampPriceToRank('fruit', r, f[k]); });
+    if (!('price' in f) && !('bmPrice' in f)) f.price = clampPriceToRank('fruit', r, 0);
+    out.fruits++;
+  };
+  const lists = [typeof FRUITS_CATALOG !== 'undefined' ? FRUITS_CATALOG : [], typeof MYTHIC_FRUITS_200 !== 'undefined' ? MYTHIC_FRUITS_200 : []].concat(extraFruitLists || []);
+  const seen = new Set();
+  lists.forEach(list => (list || []).forEach(f => { if (!seen.has(f)) { seen.add(f); fixFruit(f); } }));
+  if (typeof CURATED_ICONIC_ITEMS !== 'undefined') CURATED_ICONIC_ITEMS.forEach(it => {
+    const r = normalizeRankLabel(it.tier) || 'C';
+    it.tier = r;
+    it.price = clampPriceToRank('item', r, it.price);
+    out.items++;
+  });
+  const abilityLists = [
+    typeof JUTSUS_CANON_CORE !== 'undefined' ? JUTSUS_CANON_CORE : [],
+    typeof JUJUTSU_CATALOG_RAW !== 'undefined' ? JUJUTSU_CATALOG_RAW : [],
+    typeof JUJUTSU_CATALOG !== 'undefined' ? JUJUTSU_CATALOG : [],
+    typeof UNIVERSAL_POWERS_4 !== 'undefined' ? UNIVERSAL_POWERS_4 : []
+  ];
+  abilityLists.forEach(list => {
+    const bySystem = {};
+    list.forEach(a => { const k = a.system || a.category || '-'; (bySystem[k] = bySystem[k] || []).push(a); });
+    list.forEach(a => {
+      if (!a || Object.isFrozen(a)) return;
+      let r = normalizeRankLabel(a.tier) || normalizeRankLabel(a.rank) || normalizeRankLabel(a.grade);
+      if (!r) {
+        // Etiqueta sem nível ("Cortante", "Veloz"): posição da habilidade dentro do próprio sistema.
+        const sys = bySystem[a.system || a.category || '-'];
+        const pos = sys.length > 1 ? sys.indexOf(a) / (sys.length - 1) : 0.5;
+        r = rankFromScore(RANK_RULES.scoreFloor.C + pos * (RANK_RULES.scoreFloor.SS - RANK_RULES.scoreFloor.C));
+      }
+      a.tier = r;
+      out.abilities++;
+    });
+  });
+  return out;
+}
+
 const POWER_TUNING = Object.freeze({
   xpPerTechniqueUse: 6,
   xpPerTrainingScene: 20,
@@ -4283,3 +4540,6 @@ const AKUMA_POWER_SYSTEM = Object.freeze({
     ])
   })
 });
+
+// Rank da escala em todos os catálogos assim que os dados existem (Pacote R).
+applyRankScaleToCatalogs();

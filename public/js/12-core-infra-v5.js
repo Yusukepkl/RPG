@@ -3245,14 +3245,36 @@
 
     const executeGen = (tx) => {
       pw.seq += 1;
-      const tpl = pickPrng(rng, PROC_ITEM_TEMPLATES);
       const id = 'PROC-ITEM-' + ctx.islandCode + '-' + pw.seq;
       const isFruit = Boolean(o.allowBlackMarketFruit === true);
+      // Rank primeiro (RANK_RULES): o loot da ilha vai até 2 ranks acima dela; o mais forte é o mais raro.
+      const hasRank = typeof rollRank === 'function';
+      let tpl = null;
+      let fruit = null;
+      let rank;
+      if (isFruit) {
+        // Mercado negro: fruta real do catálogo, sem dono, rank A a SS sorteado pelo peso.
+        rank = hasRank ? rollRank(rng, 'SS', 'A') : 'S';
+        // A fruta do capitão é única: nunca aparece à venda.
+        const ownFruit = String((state.captainCanon && state.captainCanon.powerSheet && state.captainCanon.powerSheet.fruit && state.captainCanon.powerSheet.fruit.name) || '').toLowerCase();
+        const free = (typeof FRUITS_CATALOG !== 'undefined' ? FRUITS_CATALOG : []).filter(f => !/com usu[aá]rio/i.test(String(f.status || '')) && !/usu[aá]rio original|almirante|yonkou/i.test(String(f.owner || '')) && String(f.name || '').toLowerCase() !== ownFruit);
+        const same = free.filter(f => f.tier === rank);
+        fruit = pickPrng(rng, same.length ? same : free) || null;
+        if (fruit) rank = fruit.tier;
+      } else {
+        const maxRank = hasRank ? maxLootRankForIsland(ctx.islandTier) : 'B';
+        const rolled = hasRank ? rollRank(rng, maxRank) : 'D';
+        const fits = PROC_ITEM_TEMPLATES.filter(t => !hasRank || rankIndex(t.tier) <= rankIndex(rolled));
+        const best = fits.length ? Math.max(...fits.map(t => rankIndex(t.tier))) : -1;
+        const pool = fits.length ? fits.filter(t => rankIndex(t.tier) === best) : PROC_ITEM_TEMPLATES.filter(t => rankIndex(t.tier) === Math.min(...PROC_ITEM_TEMPLATES.map(x => rankIndex(x.tier))));
+        tpl = pickPrng(rng, pool);
+        rank = tpl.tier;
+      }
       const price = isFruit
-        ? (260000000 + Math.floor(rng() * 1400000000)) // Piso canônico 260M–5B B$
-        : Math.round(tpl.basePrice * ctx.econMultiplier);
+        ? (fruit && hasRank ? clampPriceToRank('fruit', rank, fruit.price || fruit.bmPrice) : 260000000 + Math.floor(rng() * 1400000000))
+        : Math.round((hasRank ? clampPriceToRank('item', rank, tpl.basePrice) : tpl.basePrice) * ctx.econMultiplier);
       const itemName = isFruit
-        ? ('Fruta Rara de Leilão Clandestino (' + ctx.sea + ')')
+        ? (fruit ? fruit.name : 'Fruta Rara de Leilão Clandestino (' + ctx.sea + ')')
         : (tpl.baseName + ' de ' + ctx.islandName);
       // Trava inegociável: NUNCA duplica Manopla Arcana (ITEM-001 1/1)
       if (/manopla\s+(arcana|do\s+rei|prot[óo]tipo)/i.test(itemName)) {
@@ -3263,17 +3285,17 @@
           id,
           name: itemName,
           kind: isFruit ? 'Akuma no Mi' : tpl.kind,
-          tier: isFruit ? 'SS' : tpl.tier,
+          tier: rank,
           sea: ctx.sea,
           culture: ctx.islandCulture,
-          background: tpl.note
+          background: isFruit ? (fruit && (fruit.desc || fruit.description) || 'Fruta vendida às escondidas.') : tpl.note
         }, { forGm: false })
         : null;
       const item = {
         id,
         name: itemName,
         kind: isFruit ? 'Akuma no Mi' : tpl.kind,
-        tier: isFruit ? 'SS' : tpl.tier,
+        tier: rank,
         price,
         sea: ctx.sea,
         islandCode: ctx.islandCode,
@@ -3282,7 +3304,7 @@
         bgOrigin: bg ? bg.origin : '',
         signatureTrait: bg ? bg.signatureTrait : '',
         bgHook: bg ? bg.hook : '',
-        loreSummary: bg ? bg.loreSummary : tpl.note,
+        loreSummary: bg ? bg.loreSummary : (isFruit ? itemName : tpl.note),
         procedural: true,
         generatedDay: ctx.worldDay
       };

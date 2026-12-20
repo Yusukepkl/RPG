@@ -812,12 +812,18 @@
       const matrix = getInterference(defSys, atkSys);
       let sourceCancelled = false;
       let residualEnergyDamage = 0;
+      let rankClash = null;
       const isEnergySys = ['SYS-002', 'SYS-003', 'SYS-004', 'SYS-005'].includes(atkSys);
 
       if (powerUse) {
         // Dano de energia da técnica × regra de natureza; o estágio soma 10% por nível acima de 1.
         const stageMult = 1 + (Math.max(1, powerUse.stage) - 1) * 0.1;
-        residualEnergyDamage = Math.max(0, Math.round((powerUse.technique.power || 0) * stageMult * interaction.multiplier * injuryPenalty[injuryPenalty._techStat]));
+        // Choque de ranks (RANK_RULES.clash): técnica muito abaixo do defensor quase não o fere; muito acima, fere mais.
+        rankClash = (typeof rankClashMult === 'function')
+          ? { technique: techniqueRank(powerUse.technique), defender: actorRankFromScores(def.scores) }
+          : null;
+        if (rankClash) rankClash.multiplier = rankClashMult(rankClash.technique, rankClash.defender);
+        residualEnergyDamage = Math.max(0, Math.round((powerUse.technique.power || 0) * stageMult * interaction.multiplier * injuryPenalty[injuryPenalty._techStat] * (rankClash ? rankClash.multiplier : 1)));
         sourceCancelled = Boolean(interaction.cancelsDefenderPower);
       } else if (cancelPower && (matrix.cancelsActiveSource || isEnergySys)) {
         sourceCancelled = true;
@@ -860,6 +866,7 @@
         attackerId: atk.id,
         defenderId: def.id,
         technique: powerUse ? (powerUse.technique.id + ' · ' + powerUse.technique.name) : (tech ? (tech.id + ' · ' + tech.name) : 'Golpe básico'),
+        rankClash,
         powerInteraction: interaction ? { multiplier: interaction.multiplier, touches: interaction.touches, cancelsDefenderPower: interaction.cancelsDefenderPower, attackerNature: interaction.attackerNature, defenderNature: interaction.defenderNature, reasons: interaction.reasons.slice() } : null,
         axesUsed: ['PD', 'HT', 'EI', 'RV', 'IP'],
         attackerAxes: atk.letters,
@@ -2002,7 +2009,18 @@
     const name = s.includes('—') ? s.split('—').slice(1).join('—').trim() : s;
     const elementMap = [[/fogo|chama|magma|lava|sol|brasa/i, 'fogo'], [/vento|ar|tempestade|tufão|furac/i, 'vento'], [/raio|trov|rel[aâ]mp|eletr/i, 'raio'], [/terra|areia|pedra|rocha|p[oó]|metal/i, 'terra'], [/[aá]gua|gelo|neve|mar|n[eé]voa|chuva/i, 'agua']];
     const el = elementMap.find(([re]) => re.test(name));
-    return { raw: s, type, name, element: el ? el[1] : null };
+    return { raw: s, type, name, element: el ? el[1] : null, rank: fruitRankByName(name) };
+  }
+
+  /** Rank da fruta pelo catálogo (FRUITS_CATALOG/MYTHIC_FRUITS_200); fruta fora do catálogo conta como A. */
+  function fruitRankByName(name) {
+    const key = String(name || '').trim().toLowerCase();
+    const lists = [typeof MYTHIC_FRUITS_200 !== 'undefined' ? MYTHIC_FRUITS_200 : [], typeof FRUITS_CATALOG !== 'undefined' ? FRUITS_CATALOG : []];
+    for (const list of lists) {
+      const f = list.find(x => String(x.name || '').toLowerCase() === key);
+      if (f && typeof normalizeRankLabel === 'function') return normalizeRankLabel(f.tier) || 'A';
+    }
+    return 'A';
   }
 
   function getSystem(id) {
@@ -2157,10 +2175,11 @@
         energy: ps.energy[sysId],
         maxEnergy: st.energy,
         weakness: sys ? sys.weakness : '',
-        techniques: techniquesFor(sysId, ps.fruit).map(t => Object.assign({ unlocked: t.stage <= st.stage || ps.learnedExtra.includes(t.id) }, t))
+        techniques: techniquesFor(sysId, ps.fruit).map(t => Object.assign({ unlocked: t.stage <= st.stage || ps.learnedExtra.includes(t.id), rank: techniqueRank(t) }, t))
       };
     });
-    return { affinityId: ps.affinityId, fruit: ps.fruit, systems, lastTechnique: ps.lastTechnique };
+    const fruit = ps.fruit ? Object.assign({}, ps.fruit, { rank: ps.fruit.rank || fruitRankByName(ps.fruit.name) }) : null;
+    return { affinityId: ps.affinityId, fruit, systems, lastTechnique: ps.lastTechnique };
   }
 
   function stepLetter(letter, steps) {
@@ -2261,7 +2280,10 @@
 
   function gainMastery(ps, sysId, amount, tx) {
     const before = stageForXp(ps.mastery[sysId]).stage;
-    ps.mastery[sysId] = Math.max(0, Number(ps.mastery[sysId] || 0) + amount);
+    // Fruta de rank alto se domina mais devagar (RANK_RULES.fruitMasteryMult).
+    const fruitRank = (sysId === 'akuma_no_mi' && ps.fruit) ? (ps.fruit.rank || fruitRankByName(ps.fruit.name)) : null;
+    const mult = (fruitRank && typeof RANK_RULES !== 'undefined') ? (RANK_RULES.fruitMasteryMult[fruitRank] || 1) : 1;
+    ps.mastery[sysId] = Math.max(0, Number(ps.mastery[sysId] || 0) + Math.round(amount * mult));
     const after = stageForXp(ps.mastery[sysId]);
     if (after.stage > before) {
       ps.energy[sysId] = after.energy;
@@ -2478,13 +2500,18 @@
     const rules = creationRules();
     const out = {};
     rules.fruitTypes.forEach(type => {
-      const pool = fruitPoolByType(type).slice();
+      const pool = fruitPoolByType(type).map(f => Object.assign(f, { rank: fruitRankByName(f.name) }));
       const picked = [];
+      // Sorteio com peso do rank (RANK_RULES.lootWeight): fruta mais forte aparece menos.
+      const weightOf = (f) => (typeof RANK_RULES !== 'undefined' ? RANK_RULES.lootWeight[f.rank] : 1) || 1;
       while (picked.length < rules.fruitDrawPerType && pool.length) {
-        const idx = Math.min(pool.length - 1, Math.floor(rnd() * pool.length));
+        const total = pool.reduce((sum, f) => sum + weightOf(f), 0);
+        let x = rnd() * total;
+        let idx = pool.length - 1;
+        for (let i = 0; i < pool.length; i++) { x -= weightOf(pool[i]); if (x < 0) { idx = i; break; } }
         picked.push(pool.splice(idx, 1)[0]);
       }
-      out[type] = picked.map(f => ({ name: f.name, desc: f.desc, type: f.type, value: f.type + ' — ' + f.name }));
+      out[type] = picked.map(f => ({ name: f.name, desc: f.desc, type: f.type, rank: f.rank, value: f.type + ' — ' + f.name }));
     });
     return out;
   }
