@@ -10,7 +10,7 @@
 
 ## Engine & Language
 
-- **Engine**: Web (Vite 8.3.0)
+- **Engine**: Web (Vite 8.4.4)
 - **Language**: JavaScript (jogo em `public/`); TypeScript no wrapper `src/` e em `server.ts`
 - **Rendering**: [TO BE CONFIGURED]
 - **Physics**: [TO BE CONFIGURED]

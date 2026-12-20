@@ -5,7 +5,7 @@ Each agent owns a specific domain, enforcing separation of concerns and quality.
 
 ## Technology Stack
 
-- **Engine**: Web (Vite 8.3.0; sem biblioteca de jogo: DOM + Canvas. Jogo em `public/game.html` + scripts globais em `public/js/`; React em `src/` só embute o jogo num iframe)
+- **Engine**: Web (Vite 8.4.4, conforme o bun.lock; sem biblioteca de jogo: DOM + Canvas. Jogo em `public/game.html` + scripts globais em `public/js/`; React em `src/` só embute o jogo num iframe)
 - **Language**: JavaScript (jogo, `engine.code_root: public`) e TypeScript (wrapper React e `server.ts`)
 - **Version Control**: Git with trunk-based development
 - **Build System**: Vite — `bun run build` (os scripts do próprio projeto; sem build de arquivo único)

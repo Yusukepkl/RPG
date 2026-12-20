@@ -28,7 +28,7 @@ framework:
 
 engine:
   name: "Web"
-  version: "8.3.0"
+  version: "8.4.4"
   language: "JavaScript"
   code_root: "public"
 
