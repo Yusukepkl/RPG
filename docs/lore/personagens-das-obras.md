@@ -49,8 +49,8 @@ região-base · papel no mundo. "Civil" = sem classe, afinidade nem rank.
 
 ### 2.1 One Piece: Corsários dos Mares Indomáveis
 
-Os nativos do oceano. **O bando do Chapéu de Palha fica de fora** por enquanto,
-para não competir com a tripulação do jogador (decisão a confirmar com o Jhon).
+Os nativos do oceano. O **bando do Chapéu de Palha** existe e segue a própria
+jornada (seções 2.1.1 e 4).
 
 | Personagem | Classe/Subclasse | Afinidade | Rank | Região-base | Papel no mundo |
 |---|---|---|---|---|---|
@@ -70,6 +70,30 @@ para não competir com a tripulação do jogador (decisão a confirmar com o Jho
 | Dracule Mihawk | Combatente/Espadachim | Haki (est. 5) | SSS | Novo Mundo | O maior espadachim; vive sozinho num castelo em ruínas. |
 | Monkey D. Garp | Combatente/Lutador | Haki (est. 5) | SSS | Novo Mundo (QG da Marinha) | Vice-almirante lendário que recusa promoção. |
 | Shanks | Capitão/Espadachim | Haki (est. 5) | SSS | Novo Mundo | Imperador que evita guerra quando pode. |
+
+#### 2.1.1 O bando do Chapéu de Palha
+
+Decisão do Jhon: o bando existe, é **neutro** com o jogador no começo e cumpre os
+**marcos da obra** na ordem (seção 4). Rank e região mudam conforme os marcos; a
+tabela mostra o estado **no início do jogo**. Quem ainda não entrou no bando vive
+na própria ilha até o marco de entrada.
+
+| Personagem | Classe/Subclasse | Afinidade | Rank inicial | Onde começa | Entra no bando |
+|---|---|---|---|---|---|
+| Monkey D. Luffy | Capitão/Lutador | Akuma Zoan (borracha, est. 1) + Haki latente | D | East Blue (vila de moinhos) | Funda o bando (marco 1) |
+| Roronoa Zoro | Combatente/Espadachim | — (três espadas) | C | East Blue (base da Marinha, preso) | Marco 1 |
+| Nami | Navegador/Meteorologista | — | D | East Blue (ilha dominada por Arlong) | Marco 2, de vez no marco 5 |
+| Usopp | Atirador/Franco-atirador | — | E | East Blue (vila de Syrup) | Marco 3 |
+| Sanji | Cozinheiro/Combatente | — | C | East Blue (restaurante flutuante) | Marco 4 |
+| Tony Tony Chopper | Médico/Boticário | Akuma Zoan (est. 1) | D | Grand Line (ilha de inverno) | Marco 9 |
+| Nico Robin | Especialista/Arqueóloga | Akuma Paramecia (est. 3) | B | Grand Line (a serviço de Crocodile) | Marco 10 |
+| Franky | Carpinteiro Naval/Inventor | — (ciborgue) | B | Grand Line (cidade de estaleiros) | Marco 13 |
+| Brook | Músico/Espadachim | Akuma Paramecia (est. 2) | B | Grand Line (navio fantasma na névoa) | Marco 14 |
+| Jinbe | Timoneiro/Lutador | — (homem-peixe) + Haki | A | Ilha dos Homens-Peixe | Marco 21 |
+
+**Neutros com o jogador.** Não atacam nem ajudam de graça. A relação muda pelas
+escolhas: pode virar amizade, aliança ou rivalidade, nunca inimizade sem motivo
+forte (o bando não é vilão).
 
 ### 2.2 Naruto: Clãs de Selos & Névoa Costeira
 
@@ -327,7 +351,72 @@ Exemplos prontos:
 | Caça ao desperto | Dentes de Sabre | East Blue | Uma criança cujo gene acabou de despertar. |
 | O homem do sobretudo | John Constantine | East Blue | Desfazer um pacto que um pescador fez com o mar. |
 
-## 4. Como isso entra no jogo
+## 4. Os marcos do Chapéu de Palha
+
+O bando cumpre estes marcos **em ordem**, como na obra. Cada marco é um evento do
+mundo com lugar e resultado central fixos. Eles avançam pelo relógio do mundo e
+pela distância percorrida pelo bando, nunca pelo jogador. Se o jogador não estiver
+lá, o marco acontece igual e vira manchete, boato e mudança no mapa.
+
+**Era única, sem timeskip.** Depois da guerra no QG da Marinha (marco 18), o bando
+se separa e cada um treina longe dos outros. Isso dura muitos dias no relógio do
+mundo, sem salto de anos. Quando o treino termina, eles se reúnem no arquipélago
+dos mangues (marco 19).
+
+| # | Marco | Região | Resultado central | Quem muda de estado |
+|---|---|---|---|---|
+| 1 | O garoto de borracha zarpa | East Blue | Luffy sai da vila natal e liberta Zoro de uma base da Marinha corrupta. | Luffy, Zoro, capitão da base |
+| 2 | A cidade do palhaço | East Blue | Buggy é derrotado; Nami acompanha o bando por interesse. | Buggy, Nami |
+| 3 | O mordomo pirata | East Blue | O plano de Kuro contra a vila falha; Usopp entra e o bando ganha o primeiro navio. | Kuro, Usopp |
+| 4 | O restaurante no mar | East Blue | Don Krieg cai; Mihawk vence Zoro sem matá-lo; Sanji entra. | Don Krieg, Sanji, Zoro (ferido) |
+| 5 | A ilha libertada | East Blue | Arlong cai e a ilha da Nami fica livre; ela entra de vez. | Arlong, Nami, primeira recompensa do Luffy |
+| 6 | A cidade da execução | Grand Line (entrada) | Luffy escapa de Smoker e da execução; o bando entra na Grand Line. | Smoker passa a caçar o bando |
+| 7 | A baleia e a cidade dos caçadores | Grand Line | Passam pela montanha das correntes; a cidade de caçadores de recompensa cai. | — |
+| 8 | A ilha dos gigantes | Grand Line | Dois gigantes duelam há gerações; agentes de Crocodile atacam. | — |
+| 9 | O reino de inverno | Grand Line | Um tirano é deposto; Chopper entra. | Chopper |
+| 10 | O reino do deserto | Grand Line | Crocodile é derrotado e a guerra civil termina; Robin entra. | Crocodile (preso), Robin |
+| 11 | A cidade do mentiroso | Grand Line | Briga com um bando violento; pistas da ilha no céu. | — |
+| 12 | A ilha no céu | Ilhas do Céu | Enel cai; os povos do céu ficam em paz. | Enel |
+| 13 | A cidade dos estaleiros e a ilha judicial | Grand Line | O bando enfrenta o governo para resgatar Robin; Franky entra; o navio novo nasce. | Robin, Franky, guerra declarada ao governo |
+| 14 | O navio fantasma | Grand Line | Um senhor da guerra que rouba sombras cai; Brook entra; Kuma aparece. | Brook |
+| 15 | O arquipélago dos mangues | Grand Line | Luffy agride um nobre do mundo; Kuma separa o bando. | Todo o bando separado |
+| 16 | A prisão submarina | Grand Line (prisão) | Luffy invade a grande prisão para salvar o irmão; fuga em massa. | Vários presos soltos |
+| 17 | A ilha das guerreiras | Calm Belt | Luffy passa pela ilha da imperatriz pirata a caminho da prisão. | — |
+| 18 | A guerra no QG da Marinha | Grand Line (QG) | Guerra total entre Marinha e um imperador; o irmão do Luffy morre. | Mundo inteiro (manchete máxima) |
+| 19 | O reencontro | Grand Line | Depois do treino, o bando se reúne mais forte e parte. | Ranks do bando sobem |
+| 20 | A ilha dos homens-peixe | Ilha dos Homens-Peixe | Golpe de homens-peixe radicais é derrotado. | — |
+| 21 | A ilha meio fogo meio gelo | Novo Mundo | Aliança com Law contra um laboratório; Jinbe se aproxima do bando. | Law (aliado do bando), Jinbe |
+| 22 | O reino dos brinquedos | Novo Mundo | O rei das cordas que manipula o reino cai. | Reino liberto |
+| 23 | O reino dos doces | Novo Mundo | Fuga do território de uma imperatriz; Jinbe entra de vez. | Jinbe |
+| 24 | O país dos samurais | Novo Mundo | Aliança grande derruba um imperador e liberta o país. | Luffy vira imperador |
+
+Depois do marco 24 a jornada do bando fica **aberta**: o narrador decide os
+próximos passos pela situação do mundo.
+
+### Como o jogador participa
+
+1. **Estar no lugar.** Se o jogador estiver na ilha quando o marco começar, ele
+   pode entrar na história como terceiro lado: ajudar, atrapalhar, lucrar ou só
+   assistir. O resultado central do marco não muda; o que muda é o custo, quem se
+   fere, quem fica devendo favor e a fama do jogador.
+2. **Ser convidado.** Se o bando for **aliado** do jogador, Luffy pode chamar o
+   jogador para um marco que ainda vai acontecer. O convite chega por mensagem,
+   encontro ou boato, com lugar e prazo. Aceitar leva o jogador até lá; recusar
+   não piora a relação.
+3. **Organização.** No máximo um marco do bando por arco do jogador fica ativo ao
+   mesmo tempo. O narrador avisa antes por manchete ou boato ("um bando novo está
+   indo para o reino do deserto"), para o jogador decidir se vai.
+4. **Nunca ocupar o lugar do Luffy.** O jogador não derrota o vilão do marco no
+   lugar do Luffy nem rouba a entrada de um membro do bando.
+5. **Efeitos no mundo.** Cada marco atualiza os personagens envolvidos (preso,
+   derrotado, liberto, aliado), as ilhas (livres, em guerra) e as recompensas do
+   bando. Esses estados valem para todo o resto do jogo.
+
+## 5. Como isso entra no jogo
+
+**Todos os personagens originais do jogo continuam.** Kaelen, Tavio, Sora, Mina,
+Hiro, os 10 bandos rivais, os NPCs do mundo e os antagonistas convivem com os
+personagens das obras, sem substituição.
 
 1. Cada personagem vira entrada do **banco de NPCs** com: `origin: 'Canônico'`,
    tradição, Classe/Subclasse, afinidade e estágio, rank, região-base e um gancho.
