@@ -48,6 +48,23 @@ test('validateNarrateRequest rejects invalid payloads and GM secret fields', () 
   }
 });
 
+test('validateNarrateRequest keeps the captain power summary as short prose only', () => {
+  const longLine = 'Ki (Dragon Ball, estágio Treinado) '.repeat(10);
+  const res = validateNarrateRequest({
+    captainName: 'Kairo',
+    location: 'Enseada da Bruma Serena',
+    powers: ['Ki (Dragon Ball, estágio Treinado)', '<b>Haki</b>', longLine, 'quarto', 42],
+  });
+  assert.equal(res.ok, true);
+  if (res.ok) {
+    assert.ok(res.data.powers.length <= 3);
+    assert.equal(res.data.powers[0], 'Ki (Dragon Ball, estágio Treinado)');
+    assert.ok(res.data.powers.every((p) => p.length <= 80 && !p.includes('<')));
+  }
+  const empty = validateNarrateRequest({ captainName: 'Kairo', location: 'Enseada' });
+  assert.ok(empty.ok && Array.isArray(empty.data.powers) && empty.data.powers.length === 0);
+});
+
 test('isGeminiConfigured treats empty and placeholder keys as unconfigured', () => {
   assert.equal(isGeminiConfigured({}), false);
   assert.equal(isGeminiConfigured({ GEMINI_API_KEY: 'MY_GEMINI_API_KEY' }), false);

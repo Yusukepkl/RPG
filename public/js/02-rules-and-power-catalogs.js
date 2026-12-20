@@ -186,13 +186,24 @@ const FRUITS_CATALOG = [
   { name: 'Shinku no Mi (Vácuo Curto)', type: 'Paramecia', tier: 'S', origin: 'Original', owner: 'Sem usuário (mercado negro quase incomprável)', status: 'Sem usuário', bmPrice: 2100000000, rarity: 'Extremamente rara' }
 ];
 
+/**
+ * Resumo legível de quem afeta quem, mostrado na aba de poderes (08) e no registro (04).
+ * A regra que vale no combate é POWER_NATURE_MATRIX + POWER_BODY_RULES + POWER_NULLIFIERS
+ * (fim deste arquivo), aplicada por UVP_POWER_ENGINE.resolveInteraction (11).
+ * Nenhum poder anula todos os outros; cada anulação é específica.
+ */
 const POWER_INTERACTION_MATRIX = [
-  { system: 'Haki (aprendido bem pra frente)', affects: 'Logias, Akuma no Mi em geral e pode afetar maldições nas ilhas baseadas em Jujutsu.', limits: 'Não anula magia de Grimório, chakra Shinobi ou mutações biológicas. Raro no East Blue.' },
-  { system: 'Akuma no Mi (Raríssima)', affects: 'Combate direto, ambiente e mobilidade conforme o poder da fruta.', limits: 'Fraqueza à água do mar/Kairouseki; não anula energia amaldiçoada nem Haki.' },
-  { system: 'Jujutsu / Maldições', affects: 'Alvos sem resistência energética ou proteção espiritual; técnicas espaciais/domínios próprios.', limits: 'Haki pode afetar maldições em arcos avançados; não anula automaticamente mutações ou física bruta.' },
-  { system: 'Shinobi / Chakra', affects: 'Tática, clones, selos, genjutsu e ataques elementais.', limits: 'Não cancela Akuma no Mi nem domínios de Jujutsu; exige preparo e reserva energética.' },
-  { system: 'Grimório / Magia', affects: 'Feitiços versáteis, encantamentos de lâmina e barreiras.', limits: 'Não anula Haki nem força física extrema; vulnerável a Anti-Magia e interrupção.' },
-  { system: 'Mutantes / Tecnologia Arcana', affects: 'Fatores biológicos únicos, regeneração, sentidos ou protótipos (como a Manopla Arcana 1/1).', limits: 'Não anula poderes espirituais de outras culturas; depende de limites físicos/energia.' }
+  { system: 'Haki (espírito)', affects: 'Toca Logias intangíveis e fere maldições com força extra (x1,25).', limits: 'Não desliga frutas nem magia; Alquimia e matéria resistem em parte.' },
+  { system: 'Reiatsu (espírito)', affects: 'Pressão espiritual: toca Logias e corta maldições com força extra.', limits: 'Não anula outros poderes; perde força contra matéria transmutada.' },
+  { system: 'Akuma no Mi', affects: 'Logia (natureza) fica intangível; Paramecia molda matéria; Zoan muda o corpo.', limits: 'Kairouseki desliga a fruta. Matéria não fere maldição; Logia só é tocada por espírito ou pelo elemento que vence o seu.' },
+  { system: 'Chakra (natureza)', affects: 'Elementos em ciclo: fogo vence vento, vento vence raio, raio vence terra, terra vence água, água vence fogo.', limits: 'Força da natureza: não fere maldições. Selos Shinobi suprimem chakra e maldição.' },
+  { system: 'Energia Amaldiçoada (maldição)', affects: 'Fere maldições e corpos vivos com força extra (biológico x1,25).', limits: 'Selo Vinculante e Selo Shinobi suprimem; espírito a fere com força extra.' },
+  { system: 'Mana (arcano)', affects: 'Feitiços versáteis; fere maldições pela metade.', limits: 'Anti-Magia corta qualquer poder arcano.' },
+  { system: 'Nen, Respiração e Ki (vital)', affects: 'Força vital: fere maldições pela metade e toca corpos amaldiçoados.', limits: 'Zetsu e Selo Vinculante cortam o Nen; não tocam Logia sem o elemento certo.' },
+  { system: 'Alquimia (matéria)', affects: 'Transmuta o ambiente, conserta casco e arma.', limits: 'Não fere maldição e enfraquece contra espírito (x0,75).' },
+  { system: 'Ferro Negro (físico)', affects: 'Aço e técnica bruta contra corpos comuns.', limits: 'Não fere maldição nem toca Logia intangível.' },
+  { system: 'Fator Mutante (biológico)', affects: 'Corpo alterado: cura, garras, sentidos.', limits: 'Não fere maldição; maldição o fere com força extra.' },
+  { system: 'Arsenal Vigilante (técnico)', affects: 'Equipamento e preparo; o Selo Ocultista conta como arcano.', limits: 'Sem o selo, não fere maldição nem toca Logia.' }
 ];
 
 
@@ -3814,3 +3825,343 @@ function speakPlaceBackground(placeObj) {
   return false;
 }
 
+
+// =========================================================
+// SISTEMAS DE PODER DOS 12 UNIVERSOS (Mundo Único · v6.1)
+// =========================================================
+// Dados puros consumidos por UVP_POWER_ENGINE (11-expansion-engines-v6.js).
+// Cada universo do mundo único traz UM sistema de poder (a "afinidade" do jogador).
+// A Akuma no Mi é um sistema à parte, combinável com qualquer afinidade.
+// Quem afeta quem é decidido pela NATUREZA da energia (POWER_NATURES), nunca por
+// uma trava de "um poder anula o outro". Anulações são específicas e nomeadas
+// (POWER_NULLIFIERS) e nunca desfazem dano físico já aplicado.
+
+/** Naturezas de energia: base da regra de interação entre poderes. */
+const POWER_NATURES = Object.freeze({
+  ESPIRITO: Object.freeze({ label: 'Espírito / Vontade', note: 'Força da alma e da vontade. Toca o que é imaterial: maldições, intangibilidade e entidades de energia.' }),
+  VITAL: Object.freeze({ label: 'Energia Vital', note: 'Energia do próprio corpo (aura, ki, fôlego). Reforça golpes; alcança o imaterial só em parte.' }),
+  NATUREZA: Object.freeze({ label: 'Força da Natureza', note: 'Elementos do mundo moldados por técnica (fogo, vento, raio, terra, água). Segue o ciclo elemental.' }),
+  MALDICAO: Object.freeze({ label: 'Maldição', note: 'Energia de emoções negativas. Invisível e intocável para quem não tem espírito ou maldição.' }),
+  ARCANO: Object.freeze({ label: 'Arcano / Mana', note: 'Magia de mana e grimórios. Vulnerável à Anti-Magia.' }),
+  MATERIA: Object.freeze({ label: 'Matéria', note: 'Transforma ou molda a matéria. Não cria vida e não toca a alma.' }),
+  BIOLOGICO: Object.freeze({ label: 'Biológico', note: 'Mutações e transformações do corpo. Não é energia: não pode ser anulado por técnica.' }),
+  FISICO: Object.freeze({ label: 'Físico', note: 'Força, aço e treino. Fere o que é material; não toca o imaterial.' }),
+  TECNICO: Object.freeze({ label: 'Técnico', note: 'Equipamento, engenharia e preparo. Fere o material; depende de munição e manutenção.' })
+});
+
+/**
+ * Multiplicador de efeito por par natureza-do-ataque → natureza-do-alvo.
+ * 0 = não afeta; 0.5 = afeta em parte; 1 = normal; 1.25 = vantagem.
+ * Pares ausentes valem 1.
+ */
+const POWER_NATURE_MATRIX = Object.freeze({
+  ESPIRITO: Object.freeze({ MALDICAO: 1.25 }),
+  VITAL: Object.freeze({ MALDICAO: 0.5 }),
+  NATUREZA: Object.freeze({ MALDICAO: 0 }),
+  MALDICAO: Object.freeze({ MALDICAO: 1, BIOLOGICO: 1.25 }),
+  ARCANO: Object.freeze({ MALDICAO: 0.5 }),
+  MATERIA: Object.freeze({ MALDICAO: 0, ESPIRITO: 0.75 }),
+  BIOLOGICO: Object.freeze({ MALDICAO: 0 }),
+  FISICO: Object.freeze({ MALDICAO: 0 }),
+  TECNICO: Object.freeze({ MALDICAO: 0 })
+});
+
+/** Ciclo elemental: cada elemento vence o seguinte (×1.25) e perde para o anterior (×0.75). */
+const POWER_ELEMENT_CYCLE = Object.freeze(['fogo', 'vento', 'raio', 'terra', 'agua']);
+
+/** Corpos especiais do alvo e quem consegue tocá-los. */
+const POWER_BODY_RULES = Object.freeze({
+  intangivel: Object.freeze({ label: 'Corpo intangível (Logia)', touchedBy: Object.freeze(['ESPIRITO']), elementCounter: true, note: 'Só vontade/espírito (Haki, Reiatsu) toca o corpo; um elemento que vence o da Logia também acerta.' }),
+  maldito: Object.freeze({ label: 'Entidade amaldiçoada', touchedBy: Object.freeze(['ESPIRITO', 'MALDICAO', 'VITAL', 'ARCANO']), elementCounter: false, note: 'Segue a matriz de natureza: espírito vence, vital e arcano afetam em parte, o resto não toca.' })
+});
+
+/** Anulações específicas. Nenhuma é universal e nenhuma desfaz dano físico já aplicado. */
+const POWER_NULLIFIERS = Object.freeze({
+  kairouseki: Object.freeze({ label: 'Kairouseki / água do mar', cancelsSystems: Object.freeze(['akuma_no_mi']), cancelsNatures: Object.freeze([]), note: 'Desliga a Akuma no Mi enquanto houver contato. Não afeta outros sistemas.' }),
+  anti_magia: Object.freeze({ label: 'Anti-Magia', cancelsSystems: Object.freeze([]), cancelsNatures: Object.freeze(['ARCANO']), note: 'Corta técnica de mana ativa. Não corta vontade, chakra, aura nem maldição.' }),
+  selo_shinobi: Object.freeze({ label: 'Selo Shinobi', cancelsSystems: Object.freeze(['chakra']), cancelsNatures: Object.freeze(['MALDICAO']), note: 'Sela reserva de chakra e contém maldições. Exige preparo e contato.' }),
+  selo_vinculante: Object.freeze({ label: 'Voto Vinculante quebrado', cancelsSystems: Object.freeze(['energia_amaldicoada', 'nen']), cancelsNatures: Object.freeze([]), note: 'Quem quebra o próprio voto perde a técnica ligada a ele.' }),
+  zetsu: Object.freeze({ label: 'Zetsu (aura fechada)', cancelsSystems: Object.freeze(['nen']), cancelsNatures: Object.freeze([]), note: 'O próprio usuário fecha a aura: some da percepção, mas fica sem defesa de aura.' })
+});
+
+/**
+ * Estágios de domínio comuns a todos os sistemas. xp = pontos de maestria do sistema.
+ * energy = reserva máxima de energia do sistema nesse estágio.
+ */
+const POWER_STAGES = Object.freeze([
+  Object.freeze({ stage: 1, label: 'Desperto', xp: 0, energy: 40 }),
+  Object.freeze({ stage: 2, label: 'Treinado', xp: 60, energy: 55 }),
+  Object.freeze({ stage: 3, label: 'Veterano', xp: 180, energy: 70 }),
+  Object.freeze({ stage: 4, label: 'Mestre', xp: 400, energy: 85 }),
+  Object.freeze({ stage: 5, label: 'Lendário', xp: 800, energy: 100 })
+]);
+
+/** Ganho de maestria por uso e por treino, e recuperação de energia. */
+const POWER_TUNING = Object.freeze({
+  xpPerTechniqueUse: 6,
+  xpPerTrainingScene: 20,
+  energyRegenPerDay: 35,
+  energyRegenOnRest: 20,
+  axisStepScore: 8,
+  playerAxesBase: Object.freeze({ PD: 'D', HT: 'D+', EI: 'C', RV: 'C', IP: 'E+' }),
+  /**
+   * Alvos de balanceamento conferidos por scripts/test-power-systems.mjs (PWR-11).
+   * Medidos com a melhor técnica de ataque de cada sistema contra um alvo de referência
+   * (NPC-004, 110 de vida). maxSpreadPerStage: maior/menor dano do mesmo estágio.
+   * hitsToKill: faixa [min, max] de golpes para derrubar o alvo em cada estágio.
+   */
+  balanceTargets: Object.freeze({
+    referenceTarget: 'NPC-004',
+    maxSpreadPerStage: 1.6,
+    hitsToKill: Object.freeze({ 1: [5, 9], 2: [3, 7], 3: [2, 5], 4: [2, 4], 5: [1, 3] })
+  })
+});
+
+function _pw(id, name, stage, cost, kind, power, note, extra) {
+  return Object.freeze(Object.assign({ id, name, stage, cost, kind, power, note }, extra || {}));
+}
+
+/**
+ * Os 12 sistemas de poder (afinidades), um por universo do mundo único.
+ * axes: passos de nota (+1 = uma letra acima) aplicados aos 5 eixos de combate no estágio 1;
+ * a cada estágio acima de 1 o eixo principal (mainAxis) sobe mais um passo.
+ */
+const POWER_SYSTEMS_12 = Object.freeze([
+  Object.freeze({
+    id: 'haki', universe: 'One Piece', tradition: 'pirata_grand_sea', label: 'Haki', nature: 'ESPIRITO', resource: 'Vontade',
+    summary: 'Força de vontade tornada poder: ler intenções, endurecer o corpo e impor a presença.', mainAxis: 'HT',
+    axes: Object.freeze({ PD: 1, HT: 1, EI: 1, RV: 0, IP: 0 }),
+    weakness: 'Cansa a mente; pânico e exaustão apagam a vontade.',
+    techniques: Object.freeze([
+      _pw('HAK-01', 'Presença Observadora', 1, 8, 'percepcao', 0, 'Sente vozes e intenções próximas.'),
+      _pw('HAK-02', 'Revestimento Leve', 1, 10, 'ataque', 11, 'Película invisível que toca o imaterial no ponto de impacto.'),
+      _pw('HAK-03', 'Leitura de Intenção', 2, 12, 'percepcao', 0, 'Antecipa o próximo golpe do alvo.'),
+      _pw('HAK-04', 'Endurecimento', 2, 14, 'ataque', 14, 'Membro ou arma enegrecidos e mais duros.'),
+      _pw('HAK-05', 'Rajada do Rei', 3, 20, 'controle', 4, 'Pressão de vontade que derruba quem tem vontade fraca.', { status: 'atordoado' }),
+      _pw('HAK-06', 'Emissão (Ryuo)', 3, 18, 'ataque', 20, 'A vontade passa pela pele e fere por dentro.'),
+      _pw('HAK-07', 'Vislumbre do Futuro', 4, 24, 'percepcao', 0, 'Vê o golpe segundos antes de ele existir.'),
+      _pw('HAK-08', 'Destruição Interna', 4, 26, 'ataque', 26, 'Impacto que explode por dentro da defesa.'),
+      _pw('HAK-09', 'Revestimento do Rei', 5, 32, 'ataque', 30, 'Vontade de conquistador envolvendo o golpe sem tocar.')
+    ])
+  }),
+  Object.freeze({
+    id: 'chakra', universe: 'Naruto', tradition: 'shinobi_selos', label: 'Chakra / Ninjutsu', nature: 'NATUREZA', resource: 'Chakra',
+    summary: 'Energia física e espiritual moldada em selos, clones e transformações elementais.', mainAxis: 'EI',
+    axes: Object.freeze({ PD: 0, HT: 1, EI: 1, RV: 0, IP: 1 }),
+    weakness: 'Esgota a reserva; selos podem bloquear o fluxo. Não toca maldições.',
+    techniques: Object.freeze([
+      _pw('CHK-01', 'Passo nas Águas', 1, 6, 'mobilidade', 0, 'Chakra nos pés para andar em água e paredes.'),
+      _pw('CHK-02', 'Clone de Sombra', 1, 12, 'suporte', 0, 'Cópias sólidas que dividem a energia do usuário.'),
+      _pw('CHK-11', 'Kunai de Chakra', 1, 8, 'ataque', 11, 'Lâmina arremessada com chakra no fio.'),
+      _pw('CHK-03', 'Bola de Fogo', 2, 14, 'ataque', 16, 'Liberação de fogo pela boca.', { element: 'fogo' }),
+      _pw('CHK-04', 'Lâmina de Vento', 2, 14, 'ataque', 15, 'Corte de ar comprimido.', { element: 'vento' }),
+      _pw('CHK-05', 'Muralha de Terra', 2, 12, 'defesa', 10, 'Parede de rocha erguida do chão.', { element: 'terra' }),
+      _pw('CHK-06', 'Dragão d\'Água', 3, 18, 'ataque', 20, 'Torrente em forma de dragão.', { element: 'agua' }),
+      _pw('CHK-07', 'Corte Relâmpago', 3, 20, 'ataque', 22, 'Mão envolta em raio que perfura.', { element: 'raio' }),
+      _pw('CHK-08', 'Esfera Espiral', 3, 18, 'ataque', 21, 'Chakra girando comprimido na palma.'),
+      _pw('CHK-12', 'Tempestade dos Cinco Elementos', 5, 32, 'ataque', 30, 'Todas as naturezas dominadas num só ataque.'),
+      _pw('CHK-09', 'Selo de Contenção', 4, 22, 'anulacao', 0, 'Sela reserva de chakra ou contém uma maldição.', { nullifier: 'selo_shinobi' }),
+      _pw('CHK-10', 'Modo Sábio do Mar', 5, 30, 'suporte', 0, 'Absorve energia natural; sentidos e força no ápice.', { axesBoost: Object.freeze({ PD: 1, HT: 1 }) })
+    ])
+  }),
+  Object.freeze({
+    id: 'energia_amaldicoada', universe: 'Jujutsu Kaisen', tradition: 'feiticaria_maldicoes', label: 'Energia Amaldiçoada', nature: 'MALDICAO', resource: 'Energia Amaldiçoada',
+    summary: 'Emoções negativas refinadas em reforço, técnicas inatas, votos e domínios.', mainAxis: 'EI',
+    axes: Object.freeze({ PD: 1, HT: 0, EI: 1, RV: 1, IP: 0 }),
+    weakness: 'Votos quebrados cobram caro; espírito forte (Haki, Reiatsu) fere maldições.',
+    techniques: Object.freeze([
+      _pw('JJK-01', 'Reforço Amaldiçoado', 1, 8, 'ataque', 10, 'Energia ao redor dos punhos e armas.'),
+      _pw('JJK-02', 'Visão de Maldições', 1, 6, 'percepcao', 0, 'Enxerga maldições e resíduos de energia.'),
+      _pw('JJK-03', 'Técnica Inata', 2, 16, 'ataque', 18, 'Feitiço gravado no corpo desde o nascimento.'),
+      _pw('JJK-04', 'Talismã de Barreira', 2, 12, 'defesa', 10, 'Cortina que esconde e protege uma área.'),
+      _pw('JJK-05', 'Voto Vinculante', 3, 10, 'suporte', 0, 'Aceita uma restrição para ganhar força agora.', { axesBoost: Object.freeze({ PD: 1 }) }),
+      _pw('JJK-06', 'Lampejo Negro', 3, 20, 'ataque', 24, 'Impacto e energia no mesmo instante; raro e imprevisível.'),
+      _pw('JJK-07', 'Técnica Reversa', 4, 24, 'cura', 0, 'Energia positiva que regenera o corpo.', { heal: 20 }),
+      _pw('JJK-08', 'Expansão de Domínio', 5, 34, 'ataque', 30, 'Território próprio onde a técnica sempre acerta.', { sureHit: true })
+    ])
+  }),
+  Object.freeze({
+    id: 'mana', universe: 'Black Clover', tradition: 'grimorio_arcano', label: 'Mana / Grimório', nature: 'ARCANO', resource: 'Mana',
+    summary: 'Mana conduzida por um grimório de afinidade única, com feitiços de ataque, cura e barreira.', mainAxis: 'EI',
+    axes: Object.freeze({ PD: 0, HT: 0, EI: 2, RV: 0, IP: 1 }),
+    weakness: 'Anti-Magia corta a mana ativa; sem o grimório os feitiços perdem forma.',
+    techniques: Object.freeze([
+      _pw('MAN-01', 'Pele de Mana', 1, 6, 'defesa', 6, 'Mana envolvendo o corpo contra impactos leves.'),
+      _pw('MAN-02', 'Zona de Mana', 1, 8, 'percepcao', 0, 'Sente mana ao redor e a direção de feitiços.'),
+      _pw('MAN-03', 'Projétil de Afinidade', 1, 10, 'ataque', 15, 'Disparo do elemento do grimório.'),
+      _pw('MAN-04', 'Lâmina Encantada', 2, 12, 'ataque', 14, 'Arma revestida de mana cortante.'),
+      _pw('MAN-05', 'Cúpula de Proteção', 2, 14, 'defesa', 12, 'Barreira mágica para o grupo.'),
+      _pw('MAN-06', 'Feitiço de Cura', 3, 16, 'cura', 0, 'Fecha ferimentos não permanentes.', { heal: 16 }),
+      _pw('MAN-07', 'Armadilha Rúnica', 3, 16, 'controle', 10, 'Círculo que prende quem pisar.', { status: 'preso' }),
+      _pw('MAN-08', 'Fragmento Anti-Magia', 4, 20, 'anulacao', 18, 'Lâmina que corta feitiços ativos.', { nullifier: 'anti_magia' }),
+      _pw('MAN-09', 'Feitiço Composto', 4, 24, 'ataque', 25, 'Dois elementos fundidos num só ataque.'),
+      _pw('MAN-10', 'Página Proibida', 5, 32, 'ataque', 30, 'Feitiço de última página com custo de vida.', { selfDamage: 10 })
+    ])
+  }),
+  Object.freeze({
+    id: 'reiatsu', universe: 'Bleach', tradition: 'laminas_almas', label: 'Reiatsu / Lâmina Espiritual', nature: 'ESPIRITO', resource: 'Reiatsu',
+    summary: 'Pressão espiritual canalizada numa lâmina com nome e vontade próprios.', mainAxis: 'PD',
+    axes: Object.freeze({ PD: 1, HT: 1, EI: 1, RV: 0, IP: 0 }),
+    weakness: 'A lâmina exige diálogo e respeito; quebrar a arma fere o espírito.',
+    techniques: Object.freeze([
+      _pw('REI-01', 'Passo Relâmpago', 1, 8, 'mobilidade', 0, 'Deslocamento instantâneo por pressão espiritual.'),
+      _pw('REI-02', 'Pressão Espiritual', 1, 8, 'controle', 2, 'Peso no ar que trava os mais fracos.', { status: 'hesitante' }),
+      _pw('REI-03', 'Corte da Lâmina Selada', 1, 10, 'ataque', 12, 'Esgrima pura com reiatsu na lâmina.'),
+      _pw('REI-04', 'Kidō de Ligação', 2, 12, 'controle', 6, 'Feitiço de amarras espirituais.', { status: 'preso' }),
+      _pw('REI-05', 'Liberação (Shikai)', 3, 18, 'ataque', 22, 'A lâmina revela sua forma e habilidade.'),
+      _pw('REI-06', 'Kidō de Destruição', 3, 18, 'ataque', 20, 'Rajada espiritual recitada.'),
+      _pw('REI-07', 'Máscara Interior', 4, 26, 'suporte', 0, 'Poder vazio contido por segundos.', { axesBoost: Object.freeze({ PD: 1, HT: 1 }), selfDamage: 6 }),
+      _pw('REI-08', 'Liberação Final (Bankai)', 5, 34, 'ataque', 32, 'A forma completa da lâmina; exaure o espírito.')
+    ])
+  }),
+  Object.freeze({
+    id: 'nen', universe: 'Hunter x Hunter', tradition: 'cacadores_nen', label: 'Nen', nature: 'VITAL', resource: 'Aura',
+    summary: 'Aura da força vital controlada pelos princípios básicos e expressa numa habilidade pessoal.', mainAxis: 'EI',
+    axes: Object.freeze({ PD: 1, HT: 0, EI: 1, RV: 1, IP: 0 }),
+    weakness: 'Aura fechada (Zetsu) deixa o corpo sem defesa; votos quebrados apagam a habilidade.',
+    techniques: Object.freeze([
+      _pw('NEN-01', 'Ten (Manto)', 1, 4, 'defesa', 6, 'Aura presa ao corpo como armadura leve.'),
+      _pw('NEN-02', 'Zetsu (Silêncio)', 1, 2, 'mobilidade', 0, 'Fecha a aura e some da percepção.', { nullifier: 'zetsu', selfOnly: true }),
+      _pw('NEN-03', 'Ren (Explosão)', 1, 10, 'ataque', 12, 'Aura ampliada em ataque e defesa.'),
+      _pw('NEN-04', 'Gyo (Olhar)', 2, 6, 'percepcao', 0, 'Aura nos olhos revela truques ocultos.'),
+      _pw('NEN-05', 'Ko (Golpe Total)', 3, 22, 'ataque', 26, 'Toda a aura num ponto; o resto do corpo fica nu.'),
+      _pw('NEN-06', 'En (Campo)', 3, 16, 'percepcao', 0, 'Esfera de aura que sente tudo dentro dela.'),
+      _pw('NEN-07', 'Hatsu Pessoal', 4, 24, 'ataque', 24, 'Habilidade única da categoria do usuário.'),
+      _pw('NEN-08', 'Voto e Limitação', 4, 8, 'suporte', 0, 'Regra autoimposta que multiplica o poder.', { axesBoost: Object.freeze({ PD: 1, EI: 1 }) }),
+      _pw('NEN-09', 'Shu (Aura na Arma)', 2, 10, 'ataque', 15, 'Aura estendida a uma lâmina ou objeto empunhado.')
+    ])
+  }),
+  Object.freeze({
+    id: 'respiracao', universe: 'Demon Slayer', tradition: 'respiracao_forja', label: 'Respiração', nature: 'VITAL', resource: 'Fôlego',
+    summary: 'Respiração total que leva o corpo humano ao limite em formas de espada.', mainAxis: 'PD',
+    axes: Object.freeze({ PD: 1, HT: 2, EI: 0, RV: 0, IP: 0 }),
+    weakness: 'Pulmões feridos cortam a técnica; a Marca encurta a vida.',
+    techniques: Object.freeze([
+      _pw('RES-01', 'Concentração Total', 1, 6, 'suporte', 0, 'Respiração constante, até dormindo.', { axesBoost: Object.freeze({ HT: 1 }) }),
+      _pw('RES-02', 'Primeira Forma da Água', 1, 10, 'ataque', 12, 'Corte horizontal fluido.', { element: 'agua' }),
+      _pw('RES-03', 'Forma do Trovão', 2, 14, 'ataque', 17, 'Investida num só passo.', { element: 'raio' }),
+      _pw('RES-04', 'Forma da Chama', 2, 14, 'ataque', 17, 'Golpe largo e ardente.', { element: 'fogo' }),
+      _pw('RES-05', 'Forma do Vento', 3, 18, 'ataque', 20, 'Rajadas cortantes em sequência.', { element: 'vento' }),
+      _pw('RES-06', 'Forma da Rocha', 3, 18, 'defesa', 16, 'Postura pesada que aguenta o impacto.', { element: 'terra' }),
+      _pw('RES-07', 'Marca do Caçador', 4, 24, 'suporte', 0, 'Febre de combate que dobra a força.', { axesBoost: Object.freeze({ PD: 1, HT: 1 }), selfDamage: 8 }),
+      _pw('RES-08', 'Mundo Transparente', 5, 28, 'percepcao', 0, 'Vê músculos e intenção do adversário.')
+    ])
+  }),
+  Object.freeze({
+    id: 'ki', universe: 'Dragon Ball', tradition: 'artes_marciais_ki', label: 'Ki', nature: 'VITAL', resource: 'Ki',
+    summary: 'Energia interior disparada em rajadas, voo e transformações de batalha.', mainAxis: 'PD',
+    axes: Object.freeze({ PD: 2, HT: 1, EI: 0, RV: 0, IP: 0 }),
+    weakness: 'Rajadas grandes esvaziam o corpo; ki aparente denuncia a posição.',
+    techniques: Object.freeze([
+      _pw('KIX-01', 'Sentir Ki', 1, 4, 'percepcao', 0, 'Lê força e posição pelo ki.'),
+      _pw('KIX-02', 'Rajada de Ki', 1, 8, 'ataque', 11, 'Disparo rápido da palma.'),
+      _pw('KIX-03', 'Voo Curto', 2, 10, 'mobilidade', 0, 'Flutua e salta sobre o mar por instantes.'),
+      _pw('KIX-04', 'Onda Concentrada', 2, 16, 'ataque', 19, 'Feixe carregado nas mãos.'),
+      _pw('KIX-05', 'Disco Cortante', 3, 16, 'ataque', 20, 'Disco fino de ki que corta quase tudo.'),
+      _pw('KIX-06', 'Explosão de Aura', 3, 18, 'defesa', 14, 'Onda que afasta tudo ao redor.'),
+      _pw('KIX-07', 'Punho Multiplicado', 4, 24, 'suporte', 0, 'Multiplica o ki por segundos; o corpo paga depois.', { axesBoost: Object.freeze({ PD: 2 }), selfDamage: 10 }),
+      _pw('KIX-08', 'Esfera de Energia Coletiva', 5, 34, 'ataque', 32, 'Ki emprestado de tudo ao redor; carga lenta.')
+    ])
+  }),
+  Object.freeze({
+    id: 'ferro_negro', universe: 'Berserk', tradition: 'ferro_cicatriz', label: 'Vontade de Ferro', nature: 'FISICO', resource: 'Fúria',
+    summary: 'Sem magia: aço pesado, resistência à dor e uma fúria que se recusa a cair.', mainAxis: 'RV',
+    axes: Object.freeze({ PD: 2, HT: 0, EI: 0, RV: 2, IP: 0 }),
+    weakness: 'Não toca o imaterial sem arma consagrada; a fúria desgasta o corpo para sempre.',
+    techniques: Object.freeze([
+      _pw('FER-01', 'Lâmina Massiva', 1, 8, 'ataque', 14, 'Golpe de espada grande que esmaga defesa.'),
+      _pw('FER-02', 'Ignorar a Dor', 1, 6, 'suporte', 0, 'Continua lutando ferido.', { axesBoost: Object.freeze({ RV: 1 }) }),
+      _pw('FER-03', 'Braço de Canhão', 2, 12, 'ataque', 18, 'Prótese com disparo à queima-roupa.'),
+      _pw('FER-04', 'Virote em Rajada', 2, 10, 'ataque', 13, 'Besta de repetição presa ao braço.'),
+      _pw('FER-05', 'Instinto da Marca', 3, 8, 'percepcao', 0, 'A marca sangra quando maldições se aproximam.'),
+      _pw('FER-06', 'Arma Consagrada', 3, 14, 'suporte', 0, 'Aço banhado em sal e prece: passa a ferir maldições em parte.', { natureOverride: 'VITAL' }),
+      _pw('FER-07', 'Armadura da Fúria', 4, 26, 'suporte', 0, 'Armadura que ignora limites; quebra ossos de quem veste.', { axesBoost: Object.freeze({ PD: 2, RV: 1 }), selfDamage: 12 }),
+      _pw('FER-08', 'Último de Pé', 5, 30, 'ataque', 30, 'Massacre sem pausa enquanto houver fôlego.')
+    ])
+  }),
+  Object.freeze({
+    id: 'alquimia', universe: 'Fullmetal Alchemist', tradition: 'alquimia_troca', label: 'Alquimia', nature: 'MATERIA', resource: 'Concentração',
+    summary: 'Compreender, decompor e reconstruir a matéria pela troca equivalente.', mainAxis: 'IP',
+    axes: Object.freeze({ PD: 0, HT: 0, EI: 1, RV: 1, IP: 2 }),
+    weakness: 'Sem material não há troca; não cria vida e não toca a alma.',
+    techniques: Object.freeze([
+      _pw('ALQ-01', 'Círculo de Transmutação', 1, 8, 'suporte', 0, 'Molda o material ao redor.'),
+      _pw('ALQ-02', 'Lança do Chão', 1, 10, 'ataque', 12, 'Pedra arrancada do solo em ponta.', { element: 'terra' }),
+      _pw('ALQ-03', 'Reparo Instantâneo', 2, 10, 'suporte', 0, 'Conserta casco ou arma na hora.', { repair: 10 }),
+      _pw('ALQ-04', 'Muralha Alquímica', 2, 12, 'defesa', 12, 'Parede erguida do convés ou da rocha.'),
+      _pw('ALQ-05', 'Faísca de Ar', 3, 16, 'ataque', 20, 'Rearranja o ar e acende com um estalo.', { element: 'fogo' }),
+      _pw('ALQ-06', 'Desmontar Arma', 3, 14, 'controle', 8, 'Decompõe a arma do inimigo.', { status: 'desarmado' }),
+      _pw('ALQ-07', 'Transmutação sem Círculo', 4, 22, 'ataque', 24, 'Bater palmas e transmutar sem desenhar.'),
+      _pw('ALQ-08', 'Pedra de Catálise', 5, 30, 'ataque', 30, 'Amplifica a troca além do limite; custo físico.', { selfDamage: 8 }),
+      _pw('ALQ-09', 'Estacas de Pedra', 2, 12, 'ataque', 15, 'Fileira de estacas erguidas do chão até o alvo.', { element: 'terra' })
+    ])
+  }),
+  Object.freeze({
+    id: 'fator_mutante', universe: 'X-Men / Marvel', tradition: 'linhagem_mutante', label: 'Fator Mutante', nature: 'BIOLOGICO', resource: 'Vigor Genético',
+    summary: 'Gene desperto que dá ao corpo um dom único: regenerar, sentir, atrair metal ou ler mentes.', mainAxis: 'RV',
+    axes: Object.freeze({ PD: 1, HT: 1, EI: 0, RV: 2, IP: 0 }),
+    weakness: 'É o próprio corpo: cansa e adoece como ele. Não pode ser anulado por técnica.',
+    techniques: Object.freeze([
+      _pw('MUT-01', 'Fator de Cura', 1, 8, 'cura', 0, 'Feridas leves fecham sozinhas.', { heal: 12 }),
+      _pw('MUT-02', 'Sentidos Aguçados', 1, 4, 'percepcao', 0, 'Olfato e audição de predador.'),
+      _pw('MUT-03', 'Garras Ósseas', 1, 10, 'ataque', 12, 'Lâminas que saem dos punhos.'),
+      _pw('MUT-04', 'Rajada Óptica', 2, 14, 'ataque', 17, 'Feixe de força pelos olhos.'),
+      _pw('MUT-05', 'Magnetismo', 3, 18, 'controle', 14, 'Atrai e arremessa metal; desarma marinheiros.', { status: 'desarmado' }),
+      _pw('MUT-06', 'Toque Mental', 3, 16, 'controle', 6, 'Lê e embaralha pensamentos próximos.', { status: 'confuso' }),
+      _pw('MUT-07', 'Pele Metálica', 4, 22, 'defesa', 20, 'Corpo coberto de metal orgânico.'),
+      _pw('MUT-08', 'Despertar Ômega', 5, 32, 'ataque', 30, 'O gene no máximo; o corpo arde depois.', { selfDamage: 10 }),
+      _pw('MUT-09', 'Carga Cinética', 4, 20, 'ataque', 24, 'Energia acumulada num objeto e liberada no impacto.')
+    ])
+  }),
+  Object.freeze({
+    id: 'arsenal_vigilante', universe: 'DC / Vertigo', tradition: 'vigilantes_sombras', label: 'Arsenal do Vigilante', nature: 'TECNICO', resource: 'Preparo',
+    summary: 'Treino de detetive, equipamento de precisão e, nos becos mais escuros, ocultismo de pacto.', mainAxis: 'IP',
+    axes: Object.freeze({ PD: 1, HT: 1, EI: 1, RV: 0, IP: 1 }),
+    weakness: 'Depende de munição, manutenção e preparo; o ocultismo sempre cobra o pacto.',
+    techniques: Object.freeze([
+      _pw('VIG-01', 'Investigação de Cena', 1, 4, 'percepcao', 0, 'Pistas que outros não veem.'),
+      _pw('VIG-02', 'Gancho e Corda', 1, 6, 'mobilidade', 0, 'Sobe mastros e telhados num disparo.'),
+      _pw('VIG-03', 'Bomba de Fumaça', 2, 8, 'controle', 0, 'Some no meio da briga.', { status: 'cego' }),
+      _pw('VIG-04', 'Bumerangue Afiado', 1, 8, 'ataque', 11, 'Projétil que volta à mão.'),
+      _pw('VIG-05', 'Plano de Contingência', 3, 12, 'suporte', 0, 'Já tinha uma resposta para esse poder.', { axesBoost: Object.freeze({ IP: 1, EI: 1 }) }),
+      _pw('VIG-06', 'Traje Blindado', 3, 16, 'defesa', 18, 'Armadura de placas e tecido resistente.'),
+      _pw('VIG-07', 'Selo Ocultista', 4, 20, 'ataque', 20, 'Pacto de beco: fere maldições em parte.', { natureOverride: 'ARCANO' }),
+      _pw('VIG-08', 'Protocolo Final', 5, 28, 'ataque', 28, 'Todo o arsenal num único ataque coordenado.'),
+      _pw('VIG-09', 'Dardos Táticos', 2, 10, 'ataque', 15, 'Rajada de dardos com ponta de aço contra pontos fracos.')
+    ])
+  })
+]);
+
+/** Akuma no Mi: sistema próprio, combinável com qualquer afinidade. Natureza depende do tipo da fruta. */
+const AKUMA_POWER_SYSTEM = Object.freeze({
+  id: 'akuma_no_mi', universe: 'One Piece', tradition: 'pirata_grand_sea', label: 'Akuma no Mi', resource: 'Vigor da Fruta',
+  summary: 'Uma fruta, um poder para a vida inteira, em troca do mar.', mainAxis: 'PD',
+  weakness: 'Kairouseki e água do mar desligam a fruta e tiram a força do corpo.',
+  natureByType: Object.freeze({ Logia: 'NATUREZA', Paramecia: 'MATERIA', Zoan: 'BIOLOGICO' }),
+  bodyByType: Object.freeze({ Logia: 'intangivel' }),
+  axesByType: Object.freeze({
+    Logia: Object.freeze({ PD: 1, HT: 1, EI: 0, RV: 1, IP: 0 }),
+    Paramecia: Object.freeze({ PD: 1, HT: 0, EI: 1, RV: 0, IP: 1 }),
+    Zoan: Object.freeze({ PD: 2, HT: 0, EI: 0, RV: 1, IP: 0 })
+  }),
+  techniquesByType: Object.freeze({
+    Logia: Object.freeze([
+      _pw('AKL-01', 'Corpo Elemental', 1, 6, 'defesa', 0, 'O corpo vira elemento: golpes comuns atravessam.'),
+      _pw('AKL-02', 'Disparo Elemental', 1, 12, 'ataque', 16, 'Projétil do elemento da fruta.'),
+      _pw('AKL-03', 'Maré Elemental', 3, 22, 'ataque', 24, 'O elemento cobre a área inteira.'),
+      _pw('AKL-04', 'Fúria da Natureza', 5, 32, 'ataque', 32, 'O elemento em escala de tempestade.')
+    ]),
+    Paramecia: Object.freeze([
+      _pw('AKP-01', 'Habilidade da Fruta', 1, 8, 'suporte', 0, 'O efeito único da fruta sobre corpo ou objeto.'),
+      _pw('AKP-02', 'Golpe da Fruta', 1, 12, 'ataque', 15, 'O poder da fruta aplicado num golpe.'),
+      _pw('AKP-03', 'Aplicação Criativa', 3, 18, 'controle', 14, 'Uso inesperado que muda o terreno.', { status: 'desequilibrado' }),
+      _pw('AKP-04', 'Despertar', 5, 32, 'ataque', 30, 'O poder passa do corpo para o ambiente.')
+    ]),
+    Zoan: Object.freeze([
+      _pw('AKZ-01', 'Forma Híbrida', 1, 10, 'suporte', 0, 'Meio humano, meio fera: força e equilíbrio.', { axesBoost: Object.freeze({ PD: 1 }) }),
+      _pw('AKZ-02', 'Investida da Fera', 1, 12, 'ataque', 16, 'Garras, presas ou chifres no ataque.'),
+      _pw('AKZ-03', 'Forma Completa', 3, 18, 'defesa', 16, 'A fera inteira; resistência enorme.', { axesBoost: Object.freeze({ RV: 1 }) }),
+      _pw('AKZ-04', 'Despertar Selvagem', 5, 30, 'ataque', 30, 'Instinto puro e regeneração; a razão some.', { selfDamage: 6 })
+    ])
+  })
+});

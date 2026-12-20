@@ -321,6 +321,7 @@
     return { ok: true, restoredId: snapId, day: currentDay(), txVersion: state._uvpTxVersion };
   }
 
+  let derivedTxCount = 0;
   function runTransaction(spec) {
     const ti = ensureInfraState();
     if (!ti || typeof state === 'undefined' || !state) {
@@ -334,6 +335,10 @@
     const expectedVersion = typeof cfg.expectedVersion === 'number' ? cfg.expectedVersion : null;
     const txDay = typeof cfg.worldDay === 'number' ? cfg.worldDay : currentDay();
     const correlationId = cfg.correlationId ? String(cfg.correlationId) : null;
+    // derived: escrita de estado derivado (espelhos sincronizados). Tem snapshot e
+    // rollback como qualquer transação, mas não muda a versão nem entra no histórico,
+    // porque refazer a mesma sincronização ao recarregar não é mudança do jogador.
+    const derived = cfg.derived === true;
 
     // Nested transaction join: child engine operations participate in parent atomic scope
     if (activeTxStack.length > 0 && cfg.forceRoot !== true) {
@@ -390,7 +395,7 @@
       };
     }
 
-    const txId = 'TX-' + (++ti.seqTx);
+    const txId = derived ? ('TXD-' + (++derivedTxCount)) : ('TX-' + (++ti.seqTx));
     const beforeVersion = state._uvpTxVersion;
     const beforeSnapshot = safeClone(state);
     if (!beforeSnapshot) {
@@ -463,14 +468,14 @@
       }
 
       // 7. Commit version + persistence check
-      state._uvpTxVersion = beforeVersion + 1;
+      if (!derived) state._uvpTxVersion = beforeVersion + 1;
       txLog.afterVersion = state._uvpTxVersion;
       txLog.status = 'COMMITTED';
       txLog.lifecycle = 'CONFIRMADA';
       txLog.finishedAt = new Date().toISOString();
 
       const tiNow = ensureInfraState();
-      tiNow.transactions.unshift(txLog);
+      if (!derived) tiNow.transactions.unshift(txLog);
       if (tiNow.transactions.length > MAX_TX_HISTORY) tiNow.transactions.length = MAX_TX_HISTORY;
       if (idemKey) {
         tiNow.idempotencyMap[idemKey] = { txId, result: execResult, at: txLog.finishedAt };
@@ -1072,12 +1077,28 @@
   let busWired = false;
   let syncOpsCount = 0;
 
+  /**
+   * Executa uma sincronização de espelhos com guarda de recursão. Toda escrita
+   * passa por transação: dentro de outra, entra nela; solta (ouvinte chamado
+   * depois do commit), abre uma própria sem salvar, para ter rollback.
+   */
   function withSyncGuard(fn) {
     if (syncGuardDepth >= 3) return false;
     syncGuardDepth += 1;
     try {
       syncOpsCount += 1;
-      return fn();
+      const txEng = window.UVP_TRANSACTION_ENGINE;
+      if (!txEng || txEng.isInTransaction() || typeof state === 'undefined' || !state) return fn();
+      let out = false;
+      const res = txEng.run({
+        name: 'Sincronização de espelhos',
+        engines: ['UVP_WORLD_SYNC'],
+        derived: true,
+        persist: false,
+        throwOnResultFalse: false,
+        execute: () => { out = fn(); return out; }
+      });
+      return res && res.ok ? out : false;
     } finally {
       syncGuardDepth -= 1;
     }

@@ -405,6 +405,11 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
           }))
       : [];
 
+    // Poderes do capitão vindos da ficha (UVP_POWER_ENGINE). Só texto: a IA descreve, não calcula.
+    const powerSummary = (w.UVP_POWER_ENGINE && typeof w.UVP_POWER_ENGINE.getNarrativeSummary === 'function')
+      ? w.UVP_POWER_ENGINE.getNarrativeSummary()
+      : null;
+
     return {
       currentLocId,
       presenceMode,
@@ -432,7 +437,10 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       captain: {
         name: sanitizeNarrativeOutput((s.meta && s.meta.captainName) || 'Capitão'),
         affinity: sanitizeNarrativeOutput((s.captainCanon && s.captainCanon.affinity) || 'Haki'),
-        chosenArc1Fruit: sanitizeNarrativeOutput((s.captainCanon && s.captainCanon.chosenArc1Fruit) || '')
+        chosenArc1Fruit: sanitizeNarrativeOutput((s.captainCanon && s.captainCanon.chosenArc1Fruit) || ''),
+        powers: powerSummary ? powerSummary.powers.map(sanitizeNarrativeOutput) : [],
+        lastTechnique: powerSummary && powerSummary.lastTechnique ? sanitizeNarrativeOutput(powerSummary.lastTechnique) : null,
+        weaknesses: powerSummary ? powerSummary.weaknesses.map(sanitizeNarrativeOutput) : []
       },
       ship: {
         name: sanitizeNarrativeOutput((s.meta && s.meta.shipName) || 'Embarcação'),
@@ -767,6 +775,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     const payload = {
       captainName: liveCtx.captain.name,
       affinity: liveCtx.captain.affinity,
+      powers: (liveCtx.captain.powers || []).slice(0, 3),
       location: liveCtx.locationName,
       sea: liveCtx.startingSea,
       worldDay: liveCtx.worldDay,

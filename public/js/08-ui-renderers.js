@@ -759,10 +759,10 @@ function renderMundo() {
     <div class="card p-4 space-y-3 border-violet-500/40">
       <div class="flex flex-wrap items-center justify-between gap-2">
         <div>
-          <h3 class="font-display text-base font-bold text-violet-200">Interação de Poderes & Regra do Haki (Nenhum Poder Anula o Outro)</h3>
-          <p class="text-[11px] text-slate-400">No começo (East Blue, mar mais calmo), todos esses poderes são <strong>raros</strong>. O <strong>Haki</strong> só é aprendido bem pra frente em um arco em que se torne necessário.</p>
+          <h3 class="font-display text-base font-bold text-violet-200">Interação de Poderes (nenhum poder anula todos os outros)</h3>
+          <p class="text-[11px] text-slate-400">O efeito de um golpe depende da <strong>natureza da energia</strong>: espírito fere maldição, força da natureza não. Cada anulação é específica (Kairouseki só desliga fruta, Anti-Magia só corta magia).</p>
         </div>
-        <span class="pill bg-violet-500/20 text-violet-200">Travado na Mesa Mestre</span>
+        <span class="pill bg-violet-500/20 text-violet-200">Regra aplicada no combate</span>
       </div>
       <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-2 text-xs">
         ${POWER_INTERACTION_MATRIX.map(p => `
@@ -2451,13 +2451,12 @@ function renderMesa() {
     if (window.UVP_MEGA_UPGRADE_V2 && typeof window.UVP_MEGA_UPGRADE_V2.injectMesaVerificationPanel === 'function') window.UVP_MEGA_UPGRADE_V2.injectMesaVerificationPanel(mEl);
     if (window.UVP_VISUAL_DIRECTOR_V3 && typeof window.UVP_VISUAL_DIRECTOR_V3.enhanceMesaPanelV3 === 'function') window.UVP_VISUAL_DIRECTOR_V3.enhanceMesaPanelV3(mEl);
     if (window.UVP_LORE_ATLAS && typeof window.UVP_LORE_ATLAS.renderMesaLoreAudit === 'function') window.UVP_LORE_ATLAS.renderMesaLoreAudit(mEl);
+    // Console único da Mesa Mestre (13 remove os painéis legados e desenha o console de 09).
     if (window.UVP_UNIFIED_PANELS && typeof window.UVP_UNIFIED_PANELS.renderMesa === 'function') {
       window.UVP_UNIFIED_PANELS.renderMesa(mEl);
-    } else {
-      if (window.UVP_ENGINES_V6 && typeof window.UVP_ENGINES_V6.renderMesaV6Panel === 'function') window.UVP_ENGINES_V6.renderMesaV6Panel(mEl);
-      if (window.UVP_CAUSALITY_ENGINE && typeof window.UVP_CAUSALITY_ENGINE.renderMesaCausalPanel === 'function') window.UVP_CAUSALITY_ENGINE.renderMesaCausalPanel(mEl);
+    } else if (window.UVP_CODEX_HUB && typeof window.UVP_CODEX_HUB.renderUnifiedMesa === 'function') {
+      window.UVP_CODEX_HUB.renderUnifiedMesa(mEl);
     }
-    if (window.UVP_CODEX_HUB && typeof window.UVP_CODEX_HUB.renderUnifiedMesa === 'function') window.UVP_CODEX_HUB.renderUnifiedMesa(mEl);
   }
 }
 

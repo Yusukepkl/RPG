@@ -8,6 +8,8 @@ const RATE_MAX_REQUESTS = 20;
 export interface NarrateRequestPayload {
   captainName: string;
   affinity: string;
+  /** Resumo em texto dos sistemas de poder do capitão (ex.: "Ki (Dragon Ball, estágio Treinado)"). Só prosa. */
+  powers: string[];
   location: string;
   sea: string;
   worldDay: number;
@@ -123,6 +125,7 @@ export function validateNarrateRequest(
     data: {
       captainName,
       affinity: sanitizeNarrativeText(obj.affinity || 'Haki', 40) || 'Haki',
+      powers: sanitizeStringList(obj.powers, 3, 80),
       location,
       sea: sanitizeNarrativeText(obj.sea || 'East Blue', 40) || 'East Blue',
       worldDay: clampInt(obj.worldDay, 1, 1, 99999),
@@ -168,6 +171,7 @@ export function buildNarrationPrompt(ctx: NarrateRequestPayload): {
   const userPrompt = JSON.stringify({
     capitão: ctx.captainName,
     afinidade: ctx.affinity,
+    poderesDoCapitao: ctx.powers,
     local: ctx.location,
     mar: ctx.sea,
     diaMundial: ctx.worldDay,
