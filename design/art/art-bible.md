@@ -198,12 +198,12 @@ Sangue por azul `#5AA9E6` e laranja `#F08A3C`, porque todo o resto já tem texto
   `amber` (latão), `sky` (maré) e `rose` (sangue). As fontes ficaram num único
   `<link>` (Cinzel, Inter, Source Serif 4). Evidência em
   `production/qa/evidence/2026-12-20-identidade-*.png`.
-- **Falta (depende de `public/js`, combinar com a auditoria):** a narração da cena
-  ainda usa Inter, porque o parágrafo do narrador não tem uma classe própria para
-  receber Source Serif 4 (`--uvp-font-narration`); `emerald` e `violet` seguem nas
-  cores padrão do Tailwind; o `UVP_VISUAL_DIRECTOR_V3` ainda não lê os tokens de
-  região; e o cabeçalho no celular esconde parte das abas atrás do nome do jogo
-  (já acontecia antes desta mudança).
+- **Segunda leva (2026-12-20, sobre o PR 7):** o parágrafo do narrador usa
+  `uvp-narration prose-narrative`, com Source Serif 4; `emerald` e `violet` também
+  foram trocados no `tailwind.config`; o `UVP_VISUAL_DIRECTOR_V3.regionKeyV3` grava
+  `data-uvp-region` no `<html>` e o fundo segue a região; o "Registro do diário de
+  bordo" usa `.uvp-logbook`; no celular as abas ganharam linha própria. Teste:
+  `scripts/test-visual-identity.mjs`.
 
 ## 9. Reference Direction
 
