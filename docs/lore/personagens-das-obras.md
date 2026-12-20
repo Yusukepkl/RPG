@@ -83,7 +83,7 @@ na própria ilha até o marco de entrada.
 | Monkey D. Luffy | Capitão/Lutador | Akuma Zoan (borracha, est. 1) + Haki latente | D | East Blue (vila de moinhos) | Funda o bando (marco 1) |
 | Roronoa Zoro | Combatente/Espadachim | — (três espadas) | C | East Blue (base da Marinha, preso) | Marco 1 |
 | Nami | Navegador/Meteorologista | — | D | East Blue (ilha dominada por Arlong) | Marco 2, de vez no marco 5 |
-| Usopp | Atirador/Franco-atirador | — | E | East Blue (vila de Syrup) | Marco 3 |
+| Usopp | Combatente/Atirador | — | E | East Blue (vila de Syrup) | Marco 3 |
 | Sanji | Cozinheiro/Combatente | — | C | East Blue (restaurante flutuante) | Marco 4 |
 | Tony Tony Chopper | Médico/Boticário | Akuma Zoan (est. 1) | D | Grand Line (ilha de inverno) | Marco 9 |
 | Nico Robin | Especialista/Arqueóloga | Akuma Paramecia (est. 3) | B | Grand Line (a serviço de Crocodile) | Marco 10 |
@@ -148,7 +148,7 @@ Reinos de ilha continental na Grand Line, com esquadrões de cavaleiros-magos.
 | Finral Roulacase | Timoneiro/Abordador | Mana (est. 2, espaço) | C | West Blue | Abre portais curtos; foge de briga e corre atrás de romance. |
 | Magna Swing | Combatente/Brutamontes | Mana (est. 2, fogo) | C | West Blue | Plebeu esquentado de bastão de fogo. |
 | Luck Voltia | Combatente/Lutador | Mana (est. 3, raio) | B | Grand Line | Ri enquanto luta; quer sempre o rival mais forte. |
-| Noelle Silva | Atirador/Arcano | Mana (est. 3, água) | B | Grand Line | Nobre desprezada pela família que aprende a controlar o poder. |
+| Noelle Silva | Combatente/Arcano | Mana (est. 3, água) | B | Grand Line | Nobre desprezada pela família que aprende a controlar o poder. |
 | Vanessa Enoteca | Especialista/Tecelã | Mana (est. 3, fios) | B | Grand Line | Bruxa de fios que mexe no destino de perto. |
 | Yuno | Combatente/Espadachim | Mana (est. 4, vento) | S | Grand Line | Órfão prodígio do vento; rival do Asta. |
 | Asta | Combatente/Espadachim | Mana (Anti-Magia, est. 4) | S | Grand Line | Sem mana nenhuma; corta feitiços com espadas negras. |
@@ -164,7 +164,7 @@ Soul Society: o "outro lado" é um mistério religioso, não um lugar visitável
 | Personagem | Classe/Subclasse | Afinidade | Rank | Região-base | Papel no mundo |
 |---|---|---|---|---|---|
 | Ikkaku Madarame | Combatente/Lanceiro | Reiatsu (est. 3) | B | Grand Line | Ama brigar; esconde a força real para lutar mais. |
-| Uryu Ishida | Atirador/Arqueiro | Reiatsu (est. 3, arco) | B | Grand Line | Último de uma linhagem de arqueiros espirituais. |
+| Uryu Ishida | Combatente/Arqueiro | Reiatsu (est. 3, arco) | B | Grand Line | Último de uma linhagem de arqueiros espirituais. |
 | Orihime Inoue | Médico/Curandeiro | Reiatsu (est. 3) | B | Grand Line | Cura recusando que o ferimento tenha acontecido. |
 | Rukia Kuchiki | Combatente/Espadachim | Reiatsu (est. 4, gelo) | A | Grand Line | Espadachim de lâmina de gelo, nobre por adoção. |
 | Renji Abarai | Combatente/Espadachim | Reiatsu (est. 4) | A | Grand Line | Lâmina de serpente; veio das ruas. |
@@ -265,7 +265,7 @@ são entidades amaldiçoadas criadas por alquimia proibida.
 |---|---|---|---|---|---|
 | Winry Rockbell | Civil (mecânica de próteses) | — | — | South Blue | Faz membros mecânicos; bate com chave inglesa em quem os quebra. |
 | Maes Hughes | Especialista/Investigador | — | C | Grand Line | Oficial investigador que fala da filha o tempo todo. |
-| Riza Hawkeye | Atirador/Franco-atirador | — | A | Grand Line | Atiradora de elite; guarda o segredo do Mustang. |
+| Riza Hawkeye | Combatente/Atirador | — | A | Grand Line | Atiradora de elite; guarda o segredo do Mustang. |
 | Alphonse Elric | Combatente/Lutador | Alquimia (est. 4) | A | South Blue | Alma presa numa armadura vazia: a exceção nascida do tabu. |
 | Edward Elric | Inventor/Alquimista | Alquimia (est. 4) | A | South Blue | Alquimista jovem de braço mecânico que busca reparar um erro. |
 | Alex Louis Armstrong | Combatente/Brutamontes | Alquimia (est. 4) | A | Grand Line | Alquimista de punhos e músculos; chora com facilidade. |
@@ -289,7 +289,7 @@ Atóis onde o gene desperta. Um dom por personagem, como na obra.
 | Vampira (Rogue) | Combatente/Lutador | Fator Mutante (est. 4, absorver) | A | Grand Line | Absorve poder e memória pelo toque; vive de luvas. |
 | Noturno (Kurt Wagner) | Vigia/Infiltrador | Fator Mutante (est. 4, teleporte) | A | Grand Line | Acrobata azul de fé profunda; some num estalo. |
 | Colossus | Combatente/Brutamontes | Fator Mutante (est. 4, pele de aço) | A | Grand Line | Gigante gentil de pele metálica. |
-| Gambit | Atirador/Sabotador | Fator Mutante (est. 4, carga) | A | Grand Line | Ladrão de cartas carregadas de energia. |
+| Gambit | Combatente/Atirador | Fator Mutante (est. 4, carga) | A | Grand Line | Ladrão de cartas carregadas de energia. |
 | Mística | Vigia/Infiltrador | Fator Mutante (est. 4, forma) | A | Grand Line | Muda de rosto; espiã de causas próprias. |
 | Dentes de Sabre | Combatente/Brutamontes | Fator Mutante (est. 4, fera) | A | Grand Line | Caçador selvagem, rival de Logan. |
 | Tempestade (Ororo) | Navegador/Meteorologista | Fator Mutante (est. 4, clima) | S | Grand Line | Comanda ventos e raios; respeitada por marinheiros. |
@@ -312,7 +312,7 @@ crime e, nos becos, ocultismo de pacto.
 | Coringa | Especialista/Sabotador | Arsenal (est. 3) | B | West Blue | Sem poder nenhum; só caos, venenos e planos sem sentido. |
 | Selina Kyle (Mulher-Gato) | Vigia/Ladra | Arsenal (est. 3) | B | West Blue | Ladra de telhados com código próprio. |
 | Dick Grayson | Combatente/Acrobata | Arsenal (est. 4) | A | Grand Line | Ex-acrobata de circo que virou justiceiro. |
-| Arqueiro Verde (Oliver Queen) | Atirador/Arqueiro | Arsenal (est. 4) | A | Grand Line | Nobre falido de ilha que caça o crime de arco. |
+| Arqueiro Verde (Oliver Queen) | Combatente/Arqueiro | Arsenal (est. 4) | A | Grand Line | Nobre falido de ilha que caça o crime de arco. |
 | John Constantine | Especialista/Exorcista | Arsenal (est. 4, ocultismo) | A | West Blue | Ocultista cínico que sempre deixa alguém pagar a conta. |
 | Exterminador (Slade Wilson) | Combatente/Mercenário | Arsenal (est. 4) | S | Grand Line | Mercenário com corpo alterado por soro de guerra. |
 | Bruce Wayne (Batman) | Vigia/Detetive | Arsenal (est. 5) | SS | West Blue | Herdeiro rico que caça o crime à noite com plano para tudo. |
