@@ -10,8 +10,8 @@
 
 ## Engine & Language
 
-- **Engine**: [TO BE CONFIGURED — run /setup-engine]
-- **Language**: [TO BE CONFIGURED]
+- **Engine**: Web (Vite 8.3.0)
+- **Language**: JavaScript (jogo em `public/`); TypeScript no wrapper `src/` e em `server.ts`
 - **Rendering**: [TO BE CONFIGURED]
 - **Physics**: [TO BE CONFIGURED]
 
@@ -29,12 +29,12 @@
 
 ## Naming Conventions
 
-- **Classes**: [TO BE CONFIGURED]
-- **Variables**: [TO BE CONFIGURED]
-- **Signals/Events**: [TO BE CONFIGURED]
-- **Files**: [TO BE CONFIGURED]
+- **Classes**: PascalCase (`GameHook`); namespaces globais do jogo em SCREAMING_SNAKE com prefixo `UVP_` (`UVP_EVENT_BUS`)
+- **Variables**: camelCase (`worldDay`, `newState()`)
+- **Signals/Events**: handlers `on<Event>`
+- **Files**: kebab-case; scripts do jogo com prefixo de ordem de carga (`01-state-and-world-catalogs.js`)
 - **Scenes/Prefabs**: [TO BE CONFIGURED]
-- **Constants**: [TO BE CONFIGURED]
+- **Constants**: SCREAMING_SNAKE (`STEP`)
 
 ## Performance Budgets
 
