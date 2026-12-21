@@ -201,7 +201,8 @@
     return runSysTx('Diplomacia de facção', ['UVP_SYSTEMIC_ENGINES', 'UVP_SOCIAL_MEMORY'], (tx) => {
       const fac = (state.factions || [])[Number(facIdx || 0)];
       if (!fac) return { ok: false, msg: 'Facção não encontrada.' };
-      fac.heat = Math.max(0, Number(fac.heat || 1) - 1);
+      // O calor da facção é do mundo vivo (UVP_LIVING_WORLD); a diplomacia esfria 1.
+      if (window.UVP_LIVING_WORLD && typeof window.UVP_LIVING_WORLD.adjustFactionHeat === 'function') window.UVP_LIVING_WORLD.adjustFactionHeat(fac.id, -1, 'Trégua tática negociada pelo bando');
       e.diplomacy.activeTreaties += 1;
       e.diplomacy.lastEnvoyNote = 'Trégua tática negociada com ' + fac.name;
       if (typeof addLedger === 'function') addLedger('DIPLO-V5', e.diplomacy.lastEnvoyNote);

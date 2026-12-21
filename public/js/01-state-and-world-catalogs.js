@@ -179,7 +179,7 @@ const WORLD_TICK_EVENTS = [
 const RANDOM_EVENTS_POOL = [
   // Eventos comuns / ativos no dia a dia do mar (combate, inimigo, tripulante, aliado)
   { kind: 'combate', weight: 26, label: 'Combate', title: 'Choque curto sem dados', desc: 'Um bote hostil ou patrulha menor cruza a rota e exige resposta imediata.', effect: (st) => { if (st.currentScene) { st.currentScene.combatState = { active: true, enemy: 'Escolta menor hostil', position: 'Flanco de bombordo, distância curta', cover: 'Amurada e caixotes', bodyCost: 'Cansaço leve e arranhões', escapePrice: 'Soltar vela e deixar rastro' }; } st.meta.hull = Math.max(20, st.meta.hull - 3); st.meta.berries += 4000; return 'Combate curto registrado (+4.000 B$ de saque, -3% casco)'; } },
-  { kind: 'inimigo', weight: 20, label: 'Inimigo', title: 'Olheiro de facção na rota', desc: 'Um vigia observa a bandeira e avisa a facção mais próxima.', effect: (st) => { const f = st.factions[Math.floor(Math.random() * st.factions.length)]; if (f) { f.heat = Math.min(5, f.heat + 1); f.lastAction = `Olheiro marcou atividade no Dia ${st.worldDay}.`; } return `Calor +1 em ${f ? f.name : 'facção'}`; } },
+  { kind: 'inimigo', weight: 20, label: 'Inimigo', title: 'Olheiro de facção na rota', desc: 'Um vigia observa a bandeira e avisa a facção mais próxima.', effect: (st) => { const lw = (typeof window !== 'undefined') ? window.UVP_LIVING_WORLD : null; const r = lw && typeof lw.sightingByTopFaction === 'function' ? lw.sightingByTopFaction('Olheiro marcou a bandeira do bando') : null; return r ? `Calor +1 em ${r.name}` : 'O olheiro some no nevoeiro.'; } },
   { kind: 'tripulante', weight: 18, label: 'Tripulante Novo', title: 'Andarilho buscando embarque', desc: 'Alguém capaz pede vaga com sonho próprio e limite real.', effect: (st) => { const eng = (typeof window !== 'undefined') ? window.UVP_PROCEDURAL_ENGINE : null; if (!eng || typeof eng.generateCrewCandidate !== 'function') return 'Ninguém pediu vaga hoje.'; const r = eng.generateCrewCandidate({ salt: 'mundo-vivo-' + (st.worldDay || 1) }); return (r && r.ok && r.candidate) ? `${r.candidate.name} (${r.candidate.role}) procura embarque; o convite acontece numa cena.` : 'Ninguém com função que caiba no bando pediu vaga.'; } },
   { kind: 'aliado', weight: 14, label: 'Aliado', title: 'Informante discreto', desc: 'Um contato oferece informação útil e entra para a rede do bando.', effect: (st) => {
     // Gente de verdade do lugar (gerador do Pacote N), não "Aliado #n": nome, ofício e relação +4.
@@ -341,37 +341,18 @@ function createEmptyState() {
       { region: 'North Blue', score: 0, stance: 'Desconhecido', heat: 0 },
       { region: 'South Blue', score: 0, stance: 'Desconhecido', heat: 0 }
     ],
-    factions: [
-      { id: 'fac-mar', name: 'Marinha (Bases dos Blues)', culture: 'Corsários (One Piece)', region: 'Todos os Blues', status: 'vigilante', heat: 1, clock: 1, maxClock: 6, lastAction: 'Patrulhas de rotina monitorando estreitos.' },
-      { id: 'fac-hun', name: 'Guilda dos Caçadores', culture: 'Corsários (One Piece)', region: 'Rotas comerciais', status: 'ativa', heat: 1, clock: 1, maxClock: 5, lastAction: 'Rastreando boatos de cartazes baixos.' },
-      { id: 'fac-shino', name: 'Ordem dos Selos Ocultos', culture: 'Clãs de Selos (Naruto)', region: 'Ilhas nebulosas', status: 'rumor', heat: 1, clock: 0, maxClock: 6, lastAction: 'Mantém contratos de escolta em sigilo.' },
-      { id: 'fac-juju', name: 'Convento das Maldições', culture: 'Conventos de Barreiras (Jujutsu)', region: 'Portos antigos', status: 'rumor', heat: 2, clock: 1, maxClock: 6, lastAction: 'Isolando focos de energia amaldiçoada no litoral.' },
-      { id: 'fac-bc', name: 'Ordens do Grimório', culture: 'Reinos de Grimórios (Black Clover)', region: 'Arquipélagos altos', status: 'rumor', heat: 1, clock: 0, maxClock: 6, lastAction: 'Disputando relíquias escritas fora do alcance do Governo.' },
-      { id: 'fac-x', name: 'Refúgio dos Despertos', culture: 'Atóis dos Despertos (X-Men / Marvel)', region: 'Atóis isolados', status: 'neutra', heat: 1, clock: 0, maxClock: 5, lastAction: 'Evitando contato direto com navios da Marinha.' }
-    ],
+    // Facções e assentos vêm das fichas do módulo 02 (FACTION_SHEETS, SHICHIBUKAI_SEATS, YONKOU_SEATS),
+    // montados por UVP_ENGINES_V6.ensureState (mundo vivo, Pacote V). Bandos: ajustes da seção 11.5
+    // de faccoes-e-bandos.md (o Ruivo é o assento 1 dos Imperadores; os Touros Negros são das Ordens do Grimório).
+    factions: [],
     otherCrews: [
-      { id: 'oc-1', name: 'Piratas do Ruivo (real)', origin: 'Real / Inspirada', captain: 'Shanks (rumor)', sea: 'Novo Mundo', culture: 'Corsários (One Piece)', tier: 'SSS', power: 96, members: 11, bounty: 4000000000, clock: 2, maxClock: 6, status: 'Patrulha silenciosa no Novo Mundo.' },
       { id: 'oc-2', name: 'Piratas do Coração (real)', origin: 'Real / Inspirada', captain: 'Trafalgar Law (rumor)', sea: 'Grand Line', culture: 'Corsários (One Piece)', tier: 'S', power: 78, members: 8, bounty: 500000000, clock: 1, maxClock: 5, status: 'Movimento discreto por rotas frias.' },
-      { id: 'oc-3', name: 'Touro Negro do Mar (mista)', origin: 'Mista / Inspirada', captain: 'Yami Sukehiro (rumor)', sea: 'Grand Line', culture: 'Grimório/Magia (Black Clover) + Espada', tier: 'S', power: 82, members: 10, bounty: 680000000, clock: 1, maxClock: 6, status: 'Recrutando excêntricos em ilhas isoladas.' },
-      { id: 'oc-4', name: 'Lâminas do Selo Verde (original)', origin: 'Original', captain: 'Renzo Kage (original)', sea: 'North Blue', culture: 'Shinobi (Naruto) + Pirataria', tier: 'B', power: 54, members: 6, bounty: 120000000, clock: 2, maxClock: 5, status: 'Evitando bloqueios da Marinha.' },
-      { id: 'oc-5', name: 'Corsários da Névoa Maldita (mista)', origin: 'Mista / Original', captain: 'Capitã Vespera (original)', sea: 'East Blue', culture: 'One Piece + Maldições (Jujutsu)', tier: 'A', power: 63, members: 7, bounty: 210000000, clock: 1, maxClock: 5, status: 'Disputando rotas de contrabando.' },
-      { id: 'oc-6', name: 'Matilha de Ferro (mista)', origin: 'Mista / Inspirada', captain: 'Logan / Wolverine (rumor)', sea: 'West Blue', culture: 'Mutante/Linhagem (X-Men) + Piratas', tier: 'S', power: 76, members: 5, bounty: 430000000, clock: 0, maxClock: 5, status: 'Bando pequeno e perigoso perto de atóis.' }
+      { id: 'oc-4', name: 'Lâminas da Maré Verde (original)', origin: 'Original', captain: 'Tobias Arn (original)', sea: 'North Blue', culture: 'Fortalezas do Ferro Negro (Berserk)', tier: 'B', power: 54, members: 6, bounty: 120000000, clock: 2, maxClock: 5, status: 'Evitando bloqueios da Marinha.' },
+      { id: 'oc-5', name: 'Corsários da Névoa Maldita (mista)', origin: 'Mista / Original', captain: 'Capitã Vespera (original)', sea: 'East Blue', culture: 'Conventos de Barreiras (Jujutsu)', tier: 'C', power: 40, members: 7, bounty: 32000000, clock: 1, maxClock: 5, status: 'Disputando rotas de contrabando.' },
+      { id: 'oc-6', name: 'Presas do Atol (original)', origin: 'Original', captain: 'Brann Holloway (original)', sea: 'West Blue', culture: 'Atóis dos Despertos (X-Men / Marvel)', tier: 'B', power: 50, members: 5, bounty: 64000000, clock: 0, maxClock: 5, status: 'Bando pequeno e perigoso perto de atóis.' }
     ],
-    shichibukai: [
-      { seat: 1, name: 'Dracule Mihawk (rumor)', tier: 'SSS', status: 'ativo', origin: 'Corsários (One Piece)', note: 'Maior espadachim conhecido.' },
-      { seat: 2, name: 'Crocodile (rumor)', tier: 'S', status: 'ativo', origin: 'Corsários (One Piece)', note: 'Rede de influência clandestina.' },
-      { seat: 3, name: 'Donquixote Doflamingo (rumor)', tier: 'SS', status: 'ativo', origin: 'Corsários (One Piece)', note: 'Submundo e acordos sujos.' },
-      { seat: 4, name: 'Boa Hancock (rumor)', tier: 'S', status: 'ativo', origin: 'Corsários (One Piece)', note: 'Protetora de ilha fechada.' },
-      { seat: 5, name: 'Vaga Aberta #1', tier: '—', status: 'vago', origin: 'Disponível', note: 'Pode ser assumida por duelo ou convite do Governo.' },
-      { seat: 6, name: 'Vaga Aberta #2', tier: '—', status: 'vago', origin: 'Disponível', note: 'Disputada por tripulações em ascensão.' },
-      { seat: 7, name: 'Vaga Aberta #3', tier: '—', status: 'vago', origin: 'Disponível', note: 'Reservada pelo Governo Mundial.' }
-    ],
-    yonkou: [
-      { seat: 1, name: 'Shanks / Piratas do Ruivo', tier: 'SSS', territory: 'Novo Mundo (Setor Norte)', power: 96 },
-      { seat: 2, name: 'Barba Branca / Edward Newgate (rumor)', tier: 'SSS', territory: 'Novo Mundo (Setor Central)', power: 98 },
-      { seat: 3, name: 'Charlotte Linlin / Big Mom (rumor)', tier: 'SSS', territory: 'Novo Mundo (Arquipélago Doce)', power: 95 },
-      { seat: 4, name: 'Kaido / Piratas das Feras (rumor)', tier: 'SSS', territory: 'Novo Mundo (Setor Ferro)', power: 97 }
-    ],
+    shichibukai: [],
+    yonkou: [],
     admirals: [
       { name: 'Akainu (QG da Marinha)', tier: 'SSS', stance: 'Justiça absoluta' },
       { name: 'Aokiji (QG da Marinha)', tier: 'SSS', stance: 'Justiça preguiçosa' },
@@ -1996,6 +1977,27 @@ const UVP_SLICES = (function createUvpSlices() {
       : { barometricHpa: 1013, windKnots: 10, currentDirection: 'Normal', hazardLevel: 'Baixo', stormTimer: 0 });
   }
 
+  // --- Facções (Pacote V, etapa 2): o dono é o mundo vivo (state.factions e state.enginesV6.living).
+  // Os contadores antigos de advancedSystems viram leitura dele.
+  // Leitura direta da fatia (sem criar nada: o getter roda também ao salvar).
+  function livingActive(target, key) {
+    const v6 = target.enginesV6 || {};
+    const list = v6.living && Array.isArray(v6.living[key]) ? v6.living[key] : [];
+    const day = (v6.worldSim && Number(v6.worldSim.day)) || 1;
+    return list.filter(x => x && x.fromDay <= day && x.untilDay >= day);
+  }
+  function installLiving(target) {
+    const as = target.advancedSystems;
+    if (!as || typeof as !== 'object') return;
+    const cp = () => (Array.isArray(target.factions) ? target.factions : []).find(f => f && f.id === 'fac-gov-cp') || null;
+    viewAccessor(as.cipherPol, 'heat', () => { const f = cp(); return f ? f.heat : 1; });
+    viewAccessor(as.cipherPol, 'status', () => { const f = cp(); return f && f.heat >= 4 ? 'alerta' : 'vigilante'; });
+    viewAccessor(as.tradeBlockades, 'blocked', () => livingActive(target, 'blockades').length);
+    viewAccessor(as.tradeBlockades, 'status', () => { const b = livingActive(target, 'blockades'); return b.length ? 'bloqueio: ' + b.map(x => x.region).join(', ') : 'estável'; });
+    viewAccessor(as.blackMarket, 'lots', () => livingActive(target, 'auctions').length);
+    viewAccessor(as.territoryWar, 'wars', () => livingActive(target, 'uprisings').length);
+  }
+
   /**
    * Instala todos os espelhos que já têm dono no estado. Idempotente e barato: roda no boot, no
    * ensureState dos motores, depois de carregar save e depois de rollback de transação.
@@ -2009,6 +2011,7 @@ const UVP_SLICES = (function createUvpSlices() {
     installInventory(target);
     installLocation(target);
     installWeather(target);
+    installLiving(target);
     return true;
   }
 
@@ -2038,6 +2041,11 @@ const UVP_SLICES = (function createUvpSlices() {
       const key = name.split('.').pop();
       const d = holder ? Object.getOwnPropertyDescriptor(holder, key) : null;
       out.push({ slice: 'clima', owner: 'weatherFrontAt(região, dia, semente)', mirror: name, active: Boolean(d && d.get && d.get[MARK]) });
+    });
+    const as = t.advancedSystems || {};
+    [['cipherPol', 'heat'], ['tradeBlockades', 'blocked'], ['blackMarket', 'lots'], ['territoryWar', 'wars']].forEach(([sys, key]) => {
+      const d = as[sys] ? Object.getOwnPropertyDescriptor(as[sys], key) : null;
+      out.push({ slice: 'faccoes', owner: 'state.factions + enginesV6.living', mirror: 'advancedSystems.' + sys + '.' + key, active: Boolean(d && d.get && d.get[MARK]) });
     });
     return out;
   }

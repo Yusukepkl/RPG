@@ -13,42 +13,8 @@ function stepLivingWorldDay(sourceLabel = 'manual', tx = null) {
   // Pick a random faction/culture event
   const ev = WORLD_TICK_EVENTS[(state.worldDay + state.factions.length) % WORLD_TICK_EVENTS.length];
 
-  // Advance independent clocks on factions & other crews
-  state.factions.forEach((f, idx) => {
-    if ((state.worldDay + idx) % 2 === 0) {
-      f.clock = (f.clock + 1) % (f.maxClock + 1);
-      if (f.clock === f.maxClock) {
-        f.heat = Math.min(5, f.heat + 1);
-        f.lastAction = `Movimento grande concluído em ${f.region} (sem esperar o capitão).`;
-      } else {
-        f.lastAction = `Relógio avançou para ${f.clock}/${f.maxClock} em ${f.region}.`;
-      }
-    }
-  });
-  const seasList = ['East Blue', 'West Blue', 'North Blue', 'South Blue', 'Grand Line', 'Novo Mundo'];
-  state.otherCrews.forEach((c, idx) => {
-    c.clock = (c.clock + 1) % (c.maxClock + 1);
-    if ((state.worldDay + idx) % 2 === 0) {
-      c.power = Math.min(99, (c.power || 50) + 1);
-      c.bounty = (c.bounty || 0) + 10000000;
-    }
-    // Rank natural pelo poder; o rank mostrado fica na faixa do mar onde o bando está (REGION_DIFFICULTY).
-    const naturalTier = c.power >= 92 ? 'SSS' : c.power >= 84 ? 'SS' : c.power >= 74 ? 'S' : c.power >= 60 ? 'A' : c.power >= 48 ? 'B' : c.power >= 34 ? 'C' : c.power >= 24 ? 'D' : 'E';
-    c.tier = clampRankToRegion(naturalTier, c.sea);
-    if ((state.worldDay + idx) % 4 === 0) {
-      const gained = (state.worldDay % 2 === 0);
-      c.members = Math.max(2, (c.members || 5) + (gained ? 1 : -1));
-      c.status = gained ? `Recrutou 1 novo membro (${c.members} trip.).` : `Perdeu/saiu 1 membro após conflito (${c.members} trip.).`;
-    } else if (c.clock === 0) {
-      // Só muda para um mar cuja faixa de rank comporta o bando (um bando do Novo Mundo não desce ao East Blue).
-      const fits = seasList.filter(sea => { const r = regionRankRange(sea); const i = RANK_TIERS.indexOf(naturalTier); return i >= RANK_TIERS.indexOf(r.min) && i <= RANK_TIERS.indexOf(r.max); });
-      if (fits.length) c.sea = fits[(state.worldDay + idx) % fits.length];
-      c.tier = clampRankToRegion(naturalTier, c.sea);
-      c.status = `Mudou de rota para ${c.sea} (${c.tier}).`;
-    } else {
-      c.status = `Ativa em ${c.sea} · Poder ${c.power} (${c.tier}).`;
-    }
-  });
+  // Facções e bandos andam pela agenda no relógio único (UVP_LIVING_WORLD.stepDayStart, Pacote V):
+  // relógio pela fórmula da seção 14.2, movimentos com efeito real, assentos só por marco.
   // Sample evolution across the 600 living crews (power, bounty, member join/leave history)
   for (let k = 0; k < 6; k++) {
     const idx = (state.worldDay * 13 + k * 79) % LIVING_CREWS_600.length;
@@ -65,19 +31,6 @@ function stepLivingWorldDay(sourceLabel = 'manual', tx = null) {
     });
     if (lc.memberHistory.length > 8) lc.memberHistory.length = 8;
     lc.status = gained ? `Recrutou ${actor} (${lc.members} trip.).` : `Perdeu ${actor} (${lc.members} trip.).`;
-  }
-
-  // Occasional crew vs crew clash!
-  if (state.worldDay % 3 === 0 && state.otherCrews.length >= 2) {
-    const a = state.otherCrews[state.worldDay % state.otherCrews.length];
-    const b = state.otherCrews[(state.worldDay + 1) % state.otherCrews.length];
-    if (a && b && a.id !== b.id) {
-      const win = (a.power || 50) >= (b.power || 50) ? a : b;
-      const lose = win === a ? b : a;
-      win.power = Math.min(99, (win.power || 50) + 2);
-      lose.members = Math.max(2, (lose.members || 5) - 1);
-      addLedger('CONFRONTO', `${win.name} venceu confronto contra ${lose.name} (perdeu 1 membro).`);
-    }
   }
 
   // Accumulate Morgans Newspaper (never delivered instantly unless player opens/delivers)
@@ -146,51 +99,6 @@ function stepLivingWorldDay(sourceLabel = 'manual', tx = null) {
     fr.rumorNote = `Último boato no Dia ${state.worldDay} vindo de ${fr.sea}.`;
   }
 
-  // Organic Shichibukai, Yonkou & Admiral seat changes (lose seat, vacate, or return!)
-  // Player ONLY learns through Morgans Newspaper when delivered, or if nearby.
-  if (state.worldDay % 4 === 0 && Array.isArray(state.shichibukai) && state.shichibukai.length) {
-    const slot = state.shichibukai[state.worldDay % state.shichibukai.length];
-    if (slot.status === 'ativo' && slot.origin !== 'Jogador') {
-      slot.prevHolder = slot.name;
-      slot.name = `Vaga Aberta #${slot.seat}`;
-      slot.status = 'vago';
-      slot.note = `Cargo perdido em disputa/incidente no Dia ${state.worldDay}.`;
-      state.morgansNews.unshift({ day: state.worldDay, scope: 'acumulando', source: 'Governo Mundial', headline: `Shichibukai #${slot.seat}: ${slot.prevHolder} perdeu o cargo!` });
-    } else if (slot.status === 'vago') {
-      if (slot.prevHolder) {
-        slot.name = slot.prevHolder;
-        slot.status = 'ativo';
-        slot.note = `Retornou ao cargo no Dia ${state.worldDay}.`;
-        state.morgansNews.unshift({ day: state.worldDay, scope: 'acumulando', source: 'Governo Mundial', headline: `Shichibukai #${slot.seat}: ${slot.name} retornou ao cargo!` });
-      } else if (state.otherCrews && state.otherCrews.length) {
-        const rising = state.otherCrews[state.worldDay % state.otherCrews.length];
-        slot.name = `${rising.captain}`;
-        slot.status = 'ativo';
-        slot.tier = rising.tier || 'A';
-        slot.origin = rising.culture;
-        slot.note = `Assumiu vaga aberta no Dia ${state.worldDay}.`;
-        state.morgansNews.unshift({ day: state.worldDay, scope: 'acumulando', source: 'Jornal do Morgans', headline: `Novo Shichibukai no assento #${slot.seat}: ${slot.name}!` });
-      }
-    }
-  }
-  if (state.worldDay % 6 === 0 && Array.isArray(state.yonkou) && state.yonkou.length) {
-    const ySlot = state.yonkou[state.worldDay % state.yonkou.length];
-    const isNear = (state.meta.startingSea === 'Novo Mundo');
-    if (ySlot.status !== 'em disputa') {
-      ySlot.prevHolder = ySlot.name;
-      ySlot.status = 'em disputa';
-      state.morgansNews.unshift({ day: state.worldDay, scope: isNear ? 'entregue' : 'acumulando', source: 'Novo Mundo', headline: `Trono de Yonkou #${ySlot.seat} (${ySlot.prevHolder}) entrou em disputa após confronto.` });
-    } else {
-      ySlot.status = 'ativo';
-      state.morgansNews.unshift({ day: state.worldDay, scope: isNear ? 'entregue' : 'acumulando', source: 'Novo Mundo', headline: `${ySlot.name} retomou e firmou o assento de Yonkou #${ySlot.seat}.` });
-    }
-  }
-  if (state.worldDay % 7 === 0 && Array.isArray(state.admirals) && state.admirals.length) {
-    const ad = state.admirals[state.worldDay % state.admirals.length];
-    ad.stance = ad.stance === 'Afastado / em revisão' ? 'Retornou à ativa' : 'Afastado / em revisão';
-    state.morgansNews.unshift({ day: state.worldDay, scope: 'acumulando', source: 'QG da Marinha', headline: `Movimentação no alto comando: ${ad.name} — ${ad.stance}.` });
-  }
-
   // Clima por mar: state.routeWeather é leitura das frentes do dia (weatherFrontAt, Pacote V).
 
   // Secret Leak Risk grows organically
@@ -208,22 +116,12 @@ function stepLivingWorldDay(sourceLabel = 'manual', tx = null) {
   }
 
   // Autonomous evolution of the 20 advanced systems
-  if (state.advancedSystems) {
+  // Cipher Pol, bloqueios, mercado negro e guerra de território em advancedSystems são leitura do
+  // mundo vivo (UVP_SLICES.installLiving, Pacote V). Contra-medidas e cartas de destino ainda giram aqui.
+  if (state.advancedSystems && state.worldDay % 6 === 0) {
     const as = state.advancedSystems;
-    if (state.worldDay % 5 === 0) {
-      as.cipherPol.heat = Math.min(5, (as.cipherPol.heat || 1) + 1);
-      as.cipherPol.status = as.cipherPol.heat >= 4 ? 'alerta' : 'vigilante';
-    }
-    if (state.worldDay % 4 === 0) {
-      as.blackMarket.lots = 1 + (state.worldDay % 5);
-      as.tradeBlockades.blocked = state.worldDay % 3 === 0 ? 1 : 0;
-      as.tradeBlockades.status = as.tradeBlockades.blocked ? 'estreito bloqueado' : 'estável';
-    }
-    if (state.worldDay % 6 === 0) {
-      as.territoryWar.wars = (as.territoryWar.wars || 0) + 1;
-      as.enemyLearning.notes = (as.enemyLearning.notes || 0) + 1;
-      as.destinyCards.seeds = (as.destinyCards.seeds || 2) + 1;
-    }
+    if (as.enemyLearning) as.enemyLearning.notes = (as.enemyLearning.notes || 0) + 1;
+    if (as.destinyCards) as.destinyCards.seeds = (as.destinyCards.seeds || 2) + 1;
   }
 
   // Desastres naturais nascem das frentes extremas (UVP_LIVING_WORLD.stepDay, Pacote V). Juros (#27):
@@ -404,44 +302,33 @@ function triggerRandomLivingEvent(source = 'sorteio') {
   return out;
 }
 
-function triggerCrewClash() {
-  if (!state.otherCrews || state.otherCrews.length < 2) return { ok: false, reason: 'insufficient_crews' };
+/**
+ * Confronto entre dois bandos da mesma região, resolvido por força local no mundo vivo
+ * (UVP_LIVING_WORLD.crewClash, seção 14.2). Antes sorteava o par e o vencedor.
+ */
+function triggerCrewClash(aId, bId) {
+  const lw = (typeof window !== 'undefined') ? window.UVP_LIVING_WORLD : null;
+  if (!lw || typeof lw.crewClash !== 'function') return { ok: false, reason: 'living_world_unavailable' };
   const exec = (tx) => {
-    const i = Math.floor(uvpRand('clash-i') * state.otherCrews.length);
-    let j = Math.floor(uvpRand('clash-j') * state.otherCrews.length);
-    if (j === i) j = (i + 1) % state.otherCrews.length;
-    const a = state.otherCrews[i], b = state.otherCrews[j];
-    const win = (a.power || 50) >= (b.power || 50) ? a : b;
-    const lose = win === a ? b : a;
-    win.power = Math.min(99, (win.power || 50) + 3);
-    win.bounty = (win.bounty || 0) + 25000000;
-    lose.power = Math.max(20, (lose.power || 50) - 2);
-    lose.members = Math.max(1, (lose.members || 5) - 1);
-    win.status = `Venceu duelo contra ${lose.name}!`;
-    lose.status = `Derrotada por ${win.name} (-1 membro).`;
-    addLedger('CONFRONTO', `[Duelo Vivo] ${win.name} (${win.tier}) venceu ${lose.name} (${lose.tier}).`);
+    const res = lw.crewClash(aId, bId);
+    if (!res.ok) return res;
+    addLedger('CONFRONTO', '[Duelo Vivo] ' + res.text);
     if (typeof window !== 'undefined' && window.UVP_CAUSALITY_ENGINE && typeof window.UVP_CAUSALITY_ENGINE.recordCause === 'function') {
-      window.UVP_CAUSALITY_ENGINE.recordCause({
-        type: 'CREW_CLASH',
-        label: `${win.name} venceu ${lose.name}`,
-        worldDay: state.worldDay || 1,
-        entities: [win.name, lose.name],
-        engines: ['UVP_WORLD_SIM']
-      });
+      window.UVP_CAUSALITY_ENGINE.recordCause({ type: 'CREW_CLASH', label: res.text, worldDay: state.worldDay || 1, entities: [res.win.name, res.lose.name], engines: ['UVP_WORLD_SIM', 'UVP_LIVING_WORLD'] });
     }
-    if (tx) tx.queueEvent('CREW_CLASH_RESOLVED', { winner: win.name, loser: lose.name }, { sourceEngine: 'UVP_WORLD_SIM' });
+    if (tx) tx.queueEvent('CREW_CLASH_RESOLVED', { winner: res.win.name, loser: res.lose.name }, { sourceEngine: 'UVP_WORLD_SIM' });
     else saveState();
-    return { ok: true, win, lose };
+    return res;
   };
   let out;
   if (typeof window !== 'undefined' && window.UVP_TRANSACTION_ENGINE && typeof window.UVP_TRANSACTION_ENGINE.run === 'function') {
-    const txRes = window.UVP_TRANSACTION_ENGINE.run({ name: 'Confronto entre tripulações', engines: ['UVP_WORLD_SIM'], execute: exec });
+    const txRes = window.UVP_TRANSACTION_ENGINE.run({ name: 'Confronto entre tripulações', engines: ['UVP_WORLD_SIM', 'UVP_LIVING_WORLD'], execute: exec });
     if (!txRes.ok) return { ok: false, error: txRes.error };
     out = txRes.result;
   } else {
     out = exec(null);
   }
-  renderMundo();
+  if (typeof renderMundo === 'function') renderMundo();
   if (out && out.win) showToast(`Confronto: ${out.win.name} venceu ${out.lose.name}!`, 'info');
   return out;
 }

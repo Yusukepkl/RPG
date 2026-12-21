@@ -701,7 +701,10 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     const loc = liveCtx ? liveCtx.locationName : sanitizeLiteraryText(state.meta.location || 'Enseada da Bruma Serena');
     const weather = state.meta.weather || 'Brisa salgada, névoa baixa';
     const sea = state.meta.seaCondition || 'Mar calmo';
-    const topFac = state.factions ? state.factions[sceneNumber % state.factions.length] : null;
+    // Facção mais presente no mar onde a cena está (calor dela ali, mundo vivo), não pelo número da cena.
+    const lwPresence = (typeof window !== 'undefined' && window.UVP_LIVING_WORLD && typeof window.UVP_LIVING_WORLD.presenceIn === 'function')
+      ? window.UVP_LIVING_WORLD.presenceIn(regionOfPlace(state.currentIsland || state.islandCode || 'East Blue')) : [];
+    const topFac = (lwPresence.length && Array.isArray(state.factions)) ? (state.factions.find(f => f.id === lwPresence[0].id) || null) : null;
     const topFruit = (state.fruits && state.fruits.length) ? state.fruits[sceneNumber % state.fruits.length] : null;
     const activeDC = (state.delayedConsequences || []).find(d => d.status === 'ativa');
     const sysBrief = (typeof window !== 'undefined' && window.UVP_SYSTEMIC_ENGINES && typeof window.UVP_SYSTEMIC_ENGINES.getCompactBrief === 'function')

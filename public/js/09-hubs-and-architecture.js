@@ -170,14 +170,7 @@
       if (islSt.warStatus === 'estável') islSt.warStatus = 'tensão elevada';
     }
 
-    // 3. Faction reaction
-    if (ev.faction && Array.isArray(state.factions)) {
-      const fac = state.factions.find(f => f.name && f.name.toLowerCase().includes(String(ev.faction).toLowerCase()));
-      if (fac) {
-        fac.heat = Math.min(5, Math.max(0, (fac.heat || 0) + (severity >= 5 ? 1 : 0)));
-        fac.lastAction = `Dia ${day}: ${title}`;
-      }
-    }
+    // 3. A reação das facções é do mundo vivo (UVP_LIVING_WORLD: calor e relógio pela agenda).
 
     // 4. NPC local knowledge & agendas
     const localNpcs = safeArray(state.npcs).filter(n => n && n.alive !== false && (!n.island || n.island === islandName));
@@ -276,30 +269,7 @@
         }
       }
     });
-    // Pick a deterministic autonomous sea event every 2 days
-    if (day % 2 === 0 && typeof ALL_ISLANDS !== 'undefined' && ALL_ISLANDS.length) {
-      const idx = (day * 17 + (state.factions ? state.factions.length : 3)) % Math.min(ALL_ISLANDS.length, 400);
-      const isl = ALL_ISLANDS[idx];
-      const kinds = ['faccao', 'marinha', 'economia', 'guerra', 'paz'];
-      const kind = kinds[day % kinds.length];
-      propagateWorldEvent({
-        island: isl.name,
-        sea: isl.sea,
-        kind,
-        severity: Math.max(2, Math.min(8, isl.danger || 3)),
-        faction: (state.factions && state.factions[day % state.factions.length] && state.factions[day % state.factions.length].name) || 'Marinha',
-        title: kind === 'guerra'
-          ? `Escaramuça entre rivais nas águas de ${isl.name}`
-          : kind === 'marinha'
-            ? `Patrulha da Marinha intensifica cerco em ${isl.name}`
-            : kind === 'economia'
-              ? `Carregamento atrasa e altera preços em ${isl.name}`
-              : kind === 'paz'
-                ? `Trégua frágil firmada entre mercadores de ${isl.name}`
-                : `Movimento de facção registrado perto de ${isl.name}`,
-        skipDelayed: kind !== 'guerra'
-      });
-    }
+    // Os eventos de mar vêm dos movimentos de facção e bando (UVP_LIVING_WORLD, Pacote V), não de sorteio.
     return { ok: true, sourceLabel: sourceLabel || 'pulse', day };
   }
 
@@ -840,7 +810,6 @@
     if (isl && state.islandStates && state.islandStates[isl.name]) {
       const st = state.islandStates[isl.name];
       if (!st.biome) st.biome = deriveBiome(isl);
-      if (!st.controllingFaction) st.controllingFaction = isl.authority || 'Autoridade Local';
     }
     state.v3EcosystemVersion = 1;
     return state;
@@ -851,7 +820,6 @@
     if (!islSt) return;
     if (kind === 'conquista' || (kind === 'guerra' && severity >= 8)) {
       islSt.warStatus = 'conflito ativo';
-      if (factionName) islSt.controllingFaction = factionName;
       islSt.destructionLevel = Math.min(100, (islSt.destructionLevel || 0) + severity * 2);
     } else if (kind === 'bloqueio' || (kind === 'marinha' && severity >= 6)) {
       if (islSt.warStatus !== 'conflito ativo') islSt.warStatus = 'bloqueio';
@@ -861,22 +829,12 @@
     islSt.lastEventDay = day;
   }
 
+  /**
+   * Os bandos jovens crescem pela agenda de bando no mundo vivo (progresso por passo concluído, mar
+   * de cima pelas faixas, cartaz só por CARTAZ). Fica como leitura para quem chamava o passo V3.
+   */
   function evolveSupernovasV3(day) {
-    arr(state.supernovaCrews).forEach((sn, idx) => {
-      if (!sn) return;
-      if ((day + idx) % 3 === 0) {
-        const capProg = (state.arc && typeof state.arc.activePoint === 'number') ? Math.min(95, state.arc.activePoint * 18) : 18;
-        const target = Math.min(96, Math.max(sn.progressPct || 18, capProg));
-        sn.progressPct = Math.min(96, (sn.progressPct || 18) + (sn.progressPct < target ? 2 : 1));
-        sn.evolutionStage = sn.progressPct >= 75 ? 'Veterano do Novo Mundo' : sn.progressPct >= 45 ? 'Em Ascensão na Grand Line' : 'Estreante (Mesmo Patamar)';
-        arr(sn.supernovas).forEach(member => {
-          member.bounty = (member.bounty || 100000000) + (day % 6 === 0 ? 5000000 : 1000000);
-        });
-        if (!Array.isArray(sn.historyLog)) sn.historyLog = [];
-        sn.historyLog.unshift({ day, text: `Evolução paralela: ${sn.evolutionStage} (${sn.progressPct}%).` });
-        if (sn.historyLog.length > 10) sn.historyLog.length = 10;
-      }
-    });
+    return arr(state.supernovaCrews).map(sn => ({ id: sn.id, day, progressPct: sn.progressPct, stage: sn.evolutionStage }));
   }
 
   function escalateMarineHeatAndBounties(ev, day) {
@@ -1064,7 +1022,8 @@
       ...base,
       biome,
       biomeLabel: biomeLabelPt(biome),
-      controllingFaction: islSt.controllingFaction || (isl && isl.authority) || 'Autoridade Local',
+      // Dono da ilha: mundo vivo (TOMADA, LEVANTE) ou autoridade do atlas (UVP_LIVING_WORLD.controllerOf).
+      controllingFaction: (isl && isl.code && window.UVP_LIVING_WORLD) ? window.UVP_LIVING_WORLD.controllerOf(isl.code).name : ((isl && isl.authority) || 'Autoridade Local'),
       marineHeatLevel: (state.marineHeat && state.marineHeat.level) || 1,
       marineHeatLabel: (state.marineHeat && state.marineHeat.label) || 'Vigilância Local',
       combatRisk,

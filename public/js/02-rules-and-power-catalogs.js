@@ -2400,11 +2400,18 @@ function pro50SimulateDebtCompound(principal, dailyRate, days) {
 }
 
 // 21-25: Facções & Mundo Vivo
+/** Tensão entre facções (0–100): calor médio das facções e pares em guerra (mundo vivo, Pacote V). */
 function pro50GetFactionTension() {
   const f = state.factions || [];
   if (!f.length) return 35;
-  const hostiles = f.filter(x => String(x.stance || x.status || '').toLowerCase().match(/guerra|hostil|tenso|alerta/)).length;
-  return Math.min(100, Math.round(25 + (hostiles / f.length) * 75));
+  const heat = f.reduce((s, x) => s + (Number(x.heat) || 0), 0) / f.length;
+  const lw = (typeof window !== 'undefined') ? window.UVP_LIVING_WORLD : null;
+  let wars = 0;
+  let pairs = 0;
+  if (lw && typeof lw.relationBetween === 'function') {
+    f.forEach((a, i) => f.slice(i + 1).forEach(b => { pairs++; if (/^guerra/.test(lw.relationBetween(a.id, b.id))) wars++; }));
+  }
+  return Math.min(100, Math.round(15 + (heat / 5) * 45 + (pairs ? (wars / pairs) * 40 : 0)));
 }
 function pro50DistortRumor(text, hop) {
   const h = Math.max(1, Number(hop || 1));
@@ -2412,8 +2419,17 @@ function pro50DistortRumor(text, hop) {
   if (h === 2) return `Dizem no cais que ${String(text || '').toLowerCase()}`;
   return `Boato exagerado nas tavernas: "${String(text || '').slice(0, 72)}..."`;
 }
+/** Pares de facções em trégua ou aliança agora (relações do mundo vivo). */
 function pro50ListActiveTruces() {
-  return (state.factions || []).filter(f => String(f.stance || '').toLowerCase().includes('trégua'));
+  const f = state.factions || [];
+  const lw = (typeof window !== 'undefined') ? window.UVP_LIVING_WORLD : null;
+  if (!lw || typeof lw.relationBetween !== 'function') return [];
+  const out = [];
+  f.forEach((a, i) => f.slice(i + 1).forEach(b => {
+    const rel = lw.relationBetween(a.id, b.id);
+    if (rel === 'tregua' || rel === 'alianca') out.push({ a: a.id, b: b.id, name: a.name + ' × ' + b.name, relation: rel });
+  }));
+  return out;
 }
 function pro50BountyResponseTier(totalBounty) {
   const b = Number(totalBounty || 0);
@@ -6331,4 +6347,399 @@ function forecastWeather3Days(seedDay) {
   const cm = (typeof window !== 'undefined' && window.UVP_CREW_ENGINE && typeof window.UVP_CREW_ENGINE.getCrewModifiers === 'function') ? window.UVP_CREW_ENGINE.getCrewModifiers() : null;
   const seesAhead = Boolean(cm && Array.isArray(cm.activeClasses) && cm.activeClasses.some(a => a.id === 'navegador'));
   return weatherForecast(w.region, d + 1, 3, seedKey).map(f => ({ day: f.day, forecast: seesAhead ? f.label : 'Incerto', kind: seesAhead ? f.kind : null }));
+}
+
+// ---------------------------------------------------------------------------
+// Mundo vivo (Pacote V), etapa 2: facções com agenda (docs/lore/faccoes-e-bandos.md, seções 1, 11.5, 12 a 14)
+// Dados e funções puras. O motor é o UVP_LIVING_WORLD (módulo 11); a IA só narra o resultado.
+// ---------------------------------------------------------------------------
+
+/** Botões de ajuste do motor de facções (seção 14.9). */
+const FACTION_TUNING = Object.freeze({
+  /** Dias por avanço de relógio, pelo jeito da facção. */
+  ritmo: Object.freeze({ governo: 6, espionagem: 4, marinha: 3, crime: 2, guilda: 3, rebelde: 4, frota: 4, reino: 6, ordem: 5, bando: 2 }),
+  /** Casas por passo (sorteado pela semente entre os dois). */
+  maxClock: Object.freeze([4, 6]),
+  /** Calor (0 a 5) esfria 1 a cada tantos dias sem movimento da facção. */
+  heatDecayDays: 7,
+  heatMax: 5,
+  /** Teto de movimentos públicos (manchete) por região numa janela de 7 dias (o mundo não vira só notícia). */
+  movesPerRegionWeek: 3,
+  /** Efeito "inimigo do meu amigo" na reputação (seção 13.2, regra 2; usado na etapa 4). */
+  repSpill: 0.25,
+  /** Dias até o sucessor quando um rosto da facção cai (seção 14.2, pausa). */
+  leaderPauseDays: Object.freeze([3, 7]),
+  /** Casas que a sabotagem do jogador devolve (pequena, grande). */
+  sabotageSetback: Object.freeze({ pequena: 1, grande: 2 }),
+  blockade: Object.freeze({ priceMult: 1.35, days: Object.freeze([4, 8]), extraVoyageDays: 1 }),
+  auctionDays: Object.freeze([2, 4]),
+  uprisingDays: Object.freeze([3, 6]),
+  /** Teto de gente de um bando (recrutamento para aí) e de gente a mais de uma facção numa região (× pessoas da ficha). */
+  crewMaxPeople: 20,
+  factionPeopleMaxMult: 1,
+  /** Gente da ilha que entra no levante ao lado dos rebeldes (soma às pessoas da força local). */
+  uprisingCrowd: 40,
+  huntDays: Object.freeze([4, 7]),
+  /** Passo que bate com marco fixo na mesma ilha espera ou muda de ilha (seção 14.6). */
+  milestoneGuardDays: 3,
+  /** Movimentos secretos viram boato; os outros, manchete (seção 14.4). */
+  secretMoves: Object.freeze(['SABOTAGEM', 'CACADA', 'PACTO', 'LEILAO', 'RECRUTAMENTO']),
+  /** Progresso de bando por passo concluído e as faixas que levam o bando para o mar de cima. */
+  crewProgressPerStep: 4,
+  crewProgressStages: Object.freeze([
+    Object.freeze({ min: 75, region: 'Novo Mundo', label: 'Veterano do Novo Mundo' }),
+    Object.freeze({ min: 45, region: 'Grand Line', label: 'Em Ascensão na Grand Line' }),
+    Object.freeze({ min: 0, region: null, label: 'Estreante (Mesmo Patamar)' })
+  ])
+});
+
+/** Degraus de relação entre facções, do pior ao melhor (PACTO sobe um, RUPTURA desce um). */
+const FACTION_RELATION_LADDER = Object.freeze(['guerra_aberta', 'guerra_fria', 'rivalidade', 'tregua', 'alianca']);
+const FACTION_RELATION_LABELS = Object.freeze({ guerra_aberta: 'guerra aberta', guerra_fria: 'guerra fria', rivalidade: 'rivalidade', tregua: 'trégua', alianca: 'aliança' });
+
+/** Relações iniciais (seção 12). Pares sem linha começam em trégua. */
+const FACTION_RELATIONS_START = Object.freeze([
+  ['fac-gov', 'fac-mar', 'alianca'], ['fac-gov', 'fac-gov-cp', 'alianca'], ['fac-gov', 'fac-gov-cors', 'tregua'], ['fac-gov', 'fac-hun', 'tregua'],
+  ['fac-gov', 'fac-mn', 'guerra_fria'], ['fac-gov', 'fac-rev', 'guerra_aberta'], ['fac-gov', 'fac-yonkou', 'guerra_fria'], ['fac-gov', 'fac-peixe', 'tregua'],
+  ['fac-mar', 'fac-gov-cp', 'alianca'], ['fac-mar', 'fac-gov-cors', 'guerra_fria'], ['fac-mar', 'fac-hun', 'tregua'], ['fac-mar', 'fac-mn', 'guerra_fria'],
+  ['fac-mar', 'fac-rev', 'guerra_aberta'], ['fac-mar', 'fac-yonkou', 'guerra_fria'], ['fac-mar', 'fac-peixe', 'tregua'],
+  ['fac-gov-cp', 'fac-gov-cors', 'guerra_fria'], ['fac-gov-cp', 'fac-hun', 'rivalidade'], ['fac-gov-cp', 'fac-mn', 'guerra_fria'], ['fac-gov-cp', 'fac-rev', 'guerra_aberta'],
+  ['fac-gov-cp', 'fac-yonkou', 'guerra_fria'], ['fac-gov-cp', 'fac-peixe', 'tregua'],
+  ['fac-gov-cors', 'fac-hun', 'rivalidade'], ['fac-gov-cors', 'fac-mn', 'tregua'], ['fac-gov-cors', 'fac-rev', 'rivalidade'], ['fac-gov-cors', 'fac-yonkou', 'rivalidade'], ['fac-gov-cors', 'fac-peixe', 'rivalidade'],
+  ['fac-hun', 'fac-mn', 'tregua'], ['fac-hun', 'fac-rev', 'rivalidade'], ['fac-hun', 'fac-yonkou', 'guerra_fria'], ['fac-hun', 'fac-peixe', 'tregua'],
+  ['fac-mn', 'fac-rev', 'tregua'], ['fac-mn', 'fac-yonkou', 'tregua'], ['fac-mn', 'fac-peixe', 'rivalidade'],
+  ['fac-rev', 'fac-yonkou', 'guerra_fria'], ['fac-rev', 'fac-peixe', 'tregua'],
+  ['fac-yonkou', 'fac-peixe', 'tregua'],
+  // Pares fora da tabela principal (seção 12, segunda tabela)
+  ['fac-bc', 'fac-gov', 'tregua'], ['fac-x', 'fac-gov', 'guerra_fria'], ['fac-juju', 'fac-mn', 'rivalidade'], ['fac-shino', 'fac-mn', 'rivalidade']
+].map(r => Object.freeze(r)));
+
+/**
+ * Fichas das facções (seção 1.1). `faixaLocal` 'regiao' segue REGION_DIFFICULTY; um par {min, max}
+ * é cortado pela faixa da região. `pessoas` é a gente da facção numa ilha da região (força local).
+ * Passos: `regiao` é uma região fixa, 'presenca' (uma da presença, pela semente) ou 'sede'.
+ * Alvos: 'regiao', 'bando' (bando mais notório da região), 'ilha' (ilha da região), 'ilha_alheia'
+ * (ilha de outro dono), 'ilha_do_governo', 'faccao:<id>', 'manchete'.
+ */
+const FACTION_SHEETS = Object.freeze([
+  { id: 'fac-gov', art: 'o', nome: 'Governo Mundial', tipo: 'governo', ritmo: 'governo', tradicao: 'Corsários (One Piece)', sede: 'Terra Santa, sobre a Red Line', sedeRegiao: 'Grand Line',
+    presenca: ['East Blue', 'West Blue', 'North Blue', 'South Blue', 'Grand Line', 'Novo Mundo'], faixaLocal: { min: 'C', max: 'S' }, topo: 'SSS', pessoas: 30,
+    rostos: [], metodos: 'Lei, recompensa, propaganda, verba para a Marinha, pacto dos Corsários', agrada: 'Entregar procurado, servir quando chamado', ofende: 'Agredir Nobre Mundial, ler a história apagada, libertar ilha de tirano aliado',
+    racha: 'Reis do conselho que querem autonomia contra os Cinco Anciões', segredo: 'MYS-005 e MYS-006: crises falsas por verba e o custo escondido do pacto dos Corsários',
+    metas: [
+      { meta: 'Manter a ordem como ela é: os reis no lugar e o passado enterrado', passos: [{ tipo: 'PROPAGANDA', regiao: 'presenca', alvo: 'manchete' }, { tipo: 'CARTAZ', regiao: 'presenca', alvo: 'bando' }, { tipo: 'SABOTAGEM', regiao: 'Grand Line', alvo: 'faccao:fac-rev' }] },
+      { meta: 'Nenhum poder grande fora do controle dele', passos: [{ tipo: 'PACTO', regiao: 'Grand Line', alvo: 'faccao:fac-gov-cors' }, { tipo: 'CARTAZ', regiao: 'presenca', alvo: 'bando' }, { tipo: 'BLOQUEIO', regiao: 'presenca', alvo: 'regiao' }] }
+    ] },
+  { id: 'fac-gov-cp', art: 'a', nome: 'Cipher Pol', tipo: 'espionagem', ritmo: 'espionagem', tradicao: 'Corsários (One Piece)', sede: 'Terra Santa', sedeRegiao: 'Grand Line',
+    presenca: ['East Blue', 'West Blue', 'North Blue', 'South Blue', 'Grand Line', 'Novo Mundo'], faixaLocal: { min: 'B', max: 'S' }, topo: 'SS', pessoas: 4,
+    rostos: [], metodos: 'Disfarce, assassinato, sequestro, sabotagem, prova forjada', agrada: 'Entregar quem lê a história apagada', ofende: 'Expor um agente, proteger arqueólogo',
+    racha: 'Agentes que servem o Governo contra os que servem os Nobres', segredo: 'Monta as provas forjadas do arco 5 quando o conspirador é do Governo',
+    metas: [
+      { meta: 'Rastrear quem lê a história apagada e quem ameaça o pacto dos reis', passos: [{ tipo: 'CACADA', regiao: 'presenca', alvo: 'bando' }, { tipo: 'SABOTAGEM', regiao: 'Grand Line', alvo: 'faccao:fac-rev' }, { tipo: 'PROPAGANDA', regiao: 'presenca', alvo: 'manchete' }] },
+      { meta: 'Calar tecnologia proibida antes que ela chegue ao mercado', passos: [{ tipo: 'SABOTAGEM', regiao: 'presenca', alvo: 'faccao:fac-mn' }, { tipo: 'CACADA', regiao: 'presenca', alvo: 'bando' }] }
+    ] },
+  { id: 'fac-gov-cors', plural: true, art: 'os', nome: 'Corsários do Governo', tipo: 'pacto', ritmo: 'frota', tradicao: 'Corsários (One Piece)', sede: 'Nenhuma', sedeRegiao: 'Grand Line',
+    presenca: ['Grand Line', 'Novo Mundo'], faixaLocal: { min: 'S', max: 'SSS' }, topo: 'SSS', pessoas: 12,
+    rostos: ['Dracule Mihawk', 'Crocodile', 'Donquixote Doflamingo', 'Boa Hancock', 'Bartholomew Kuma', 'Gecko Moria'], metodos: 'Licença do Governo, frota própria, negócio sujo', agrada: 'Não atrapalhar os negócios deles', ofende: 'Atacar território de um Corsário',
+    racha: 'Corsários leais ao pacto contra os que usam a licença para outra coisa', segredo: 'MYS-006: cláusulas que obrigam a caçar quem o Governo mandar',
+    metas: [
+      { meta: 'Servir quando chamados e lucrar no resto do tempo', passos: [{ tipo: 'TOMADA', regiao: 'Grand Line', alvo: 'ilha_alheia' }, { tipo: 'RECRUTAMENTO', regiao: 'presenca', alvo: 'ilha' }, { tipo: 'SABOTAGEM', regiao: 'presenca', alvo: 'bando' }, { tipo: 'RUPTURA', regiao: 'Grand Line', alvo: 'faccao:fac-mar' }] }
+    ] },
+  { id: 'fac-mar', art: 'a', nome: 'Marinha', tipo: 'militar', ritmo: 'marinha', tradicao: 'Corsários (One Piece)', sede: 'QG da Marinha, Grand Line', sedeRegiao: 'Grand Line',
+    presenca: ['East Blue', 'West Blue', 'North Blue', 'South Blue', 'Grand Line', 'Novo Mundo'], faixaLocal: 'regiao', topo: 'SSS', pessoas: 40,
+    rostos: ['Garp', 'Smoker', 'Tashigi', 'NPC-004', 'ANT-01'], metodos: 'Patrulha, bloqueio, cartaz, prisão, execução pública', agrada: 'Entregar procurado, salvar civis', ofende: 'Atacar navio da Marinha, soltar preso',
+    racha: 'Justiça absoluta, justiça que pondera e justiça que se vende', segredo: 'MYS-005: verba naval financiando pirata',
+    metas: [
+      { meta: 'Fechar a entrada da Grand Line aos bandos novos', passos: [{ tipo: 'PATRULHA', regiao: 'presenca', alvo: 'regiao' }, { tipo: 'CARTAZ', regiao: 'presenca', alvo: 'bando' }, { tipo: 'BLOQUEIO', regiao: 'Grand Line', alvo: 'regiao' }, { tipo: 'CACADA', regiao: 'presenca', alvo: 'bando' }] },
+      { meta: 'Manter de pé a imagem de que o mar tem dono', passos: [{ tipo: 'PATRULHA', regiao: 'presenca', alvo: 'regiao' }, { tipo: 'TOMADA', regiao: 'presenca', alvo: 'ilha_alheia' }, { tipo: 'PROPAGANDA', regiao: 'presenca', alvo: 'manchete' }, { tipo: 'CARTAZ', regiao: 'presenca', alvo: 'bando' }] }
+    ] },
+  { id: 'fac-hun', plural: true, art: 'as', nome: 'Guildas de Caçadores', tipo: 'guilda', ritmo: 'guilda', tradicao: 'Guildas de Caçadores (Hunter x Hunter)', sede: 'Bastilha de Escória (LOC-010), Novo Mundo', sedeRegiao: 'Novo Mundo',
+    presenca: ['East Blue', 'West Blue', 'North Blue', 'South Blue', 'Grand Line', 'Novo Mundo'], faixaLocal: 'regiao', topo: 'SSS', pessoas: 10,
+    rostos: ['Gon', 'Killua', 'Kurapika', 'Hisoka'], metodos: 'Licença, contrato, caçada, arena', agrada: 'Cumprir contrato, entregar procurado vivo, pagar a taxa', ofende: 'Roubar presa de caçador licenciado, sabotar a arena',
+    racha: 'Caçadores que só querem dinheiro contra os que caçam por causa', segredo: 'Contratos pagos pelo Governo por desperto vivo',
+    metas: [
+      { meta: 'Manter o monopólio da licença e lucrar com cada caçada', passos: [{ tipo: 'CACADA', regiao: 'presenca', alvo: 'bando' }, { tipo: 'RECRUTAMENTO', regiao: 'presenca', alvo: 'ilha' }, { tipo: 'CACADA', regiao: 'presenca', alvo: 'bando' }, { tipo: 'PACTO', regiao: 'presenca', alvo: 'faccao:fac-mar' }] }
+    ] },
+  { id: 'fac-mn', art: 'a', nome: 'Rede do Lacre de Chumbo', tipo: 'crime', ritmo: 'crime', tradicao: 'Corsários (One Piece)', sede: 'Sem sede (células)', sedeRegiao: 'West Blue',
+    presenca: ['East Blue', 'West Blue', 'North Blue', 'South Blue', 'Grand Line'], faixaLocal: { min: 'D', max: 'A' }, topo: 'SS', pessoas: 8,
+    rostos: ['ORG-003'], metodos: 'Contrabando, documento falso, emboscada, veneno', agrada: 'Pagar em dia, guardar segredo, levar carga sem abrir', ofende: 'Delatar uma célula, abrir carga, roubar um lote',
+    racha: 'Células que vendem para quem pagar contra as que têm lado', segredo: 'MYS-005: informante pago num comando regional da Marinha',
+    metas: [
+      { meta: 'Controlar o contrabando de mapas, documentos falsos e peças raras', passos: [{ tipo: 'LEILAO', regiao: 'presenca', alvo: 'ilha' }, { tipo: 'RECRUTAMENTO', regiao: 'presenca', alvo: 'ilha' }, { tipo: 'SABOTAGEM', regiao: 'presenca', alvo: 'faccao:fac-mar' }, { tipo: 'TOMADA', regiao: 'presenca', alvo: 'ilha_alheia' }] },
+      { meta: 'Fazer o porto inteiro depender do porão', passos: [{ tipo: 'PACTO', regiao: 'Grand Line', alvo: 'faccao:fac-gov-cors' }, { tipo: 'LEILAO', regiao: 'presenca', alvo: 'ilha' }, { tipo: 'RUPTURA', regiao: 'presenca', alvo: 'faccao:fac-hun' }] }
+    ] },
+  { id: 'fac-rev', art: 'o', nome: 'Exército Revolucionário', tipo: 'rebelde', ritmo: 'rebelde', tradicao: 'Corsários (One Piece)', sede: 'Escondida, Grand Line', sedeRegiao: 'Grand Line',
+    presenca: ['East Blue', 'West Blue', 'North Blue', 'South Blue', 'Grand Line', 'Novo Mundo'], faixaLocal: { min: 'C', max: 'S' }, topo: 'SSS', pessoas: 6,
+    rostos: [], metodos: 'Levante popular, resgate, sabotagem, contrabando de armas, informação', agrada: 'Libertar uma ilha, salvar perseguido do Governo, recusar convite de Corsário', ofende: 'Entregar revolucionário, servir Nobre, aceitar o pacto dos Corsários',
+    racha: 'Os que aceitam sangue civil pela causa e os que não aceitam', segredo: 'O líder só existe como rumor',
+    metas: [
+      { meta: 'Derrubar reis que servem o Governo, um por vez', passos: [{ tipo: 'RECRUTAMENTO', regiao: 'presenca', alvo: 'ilha' }, { tipo: 'SABOTAGEM', regiao: 'presenca', alvo: 'faccao:fac-gov' }, { tipo: 'LEVANTE', regiao: 'presenca', alvo: 'ilha_do_governo' }] },
+      { meta: 'Revelar a história apagada', passos: [{ tipo: 'PROPAGANDA', regiao: 'presenca', alvo: 'manchete' }, { tipo: 'SABOTAGEM', regiao: 'Grand Line', alvo: 'faccao:fac-gov-cp' }] }
+    ] },
+  { id: 'fac-yonkou', plural: true, art: '', nome: 'Os quatro Imperadores', tipo: 'frotas piratas', ritmo: 'frota', tradicao: 'Corsários (One Piece)', sede: 'Novo Mundo', sedeRegiao: 'Novo Mundo',
+    presenca: ['Novo Mundo'], faixaLocal: { min: 'A', max: 'SS' }, topo: 'SSS', pessoas: 60,
+    rostos: ['Shanks', 'Barba Branca', 'Big Mom', 'Kaido', 'Marco'], metodos: 'Bandeira sobre ilhas, tributo, guerra de frota', agrada: 'Respeitar a bandeira', ofende: 'Tocar numa ilha sob a bandeira',
+    racha: 'Quatro frotas que só se juntam contra o Governo', segredo: 'O que cada Imperador procura no fim da rota',
+    metas: [
+      { meta: 'Guardar e alargar os territórios no Novo Mundo', passos: [{ tipo: 'PATRULHA', regiao: 'Novo Mundo', alvo: 'regiao' }, { tipo: 'TOMADA', regiao: 'Novo Mundo', alvo: 'ilha_alheia' }, { tipo: 'RECRUTAMENTO', regiao: 'Novo Mundo', alvo: 'ilha' }, { tipo: 'SABOTAGEM', regiao: 'Novo Mundo', alvo: 'faccao:fac-mar' }, { tipo: 'RUPTURA', regiao: 'Novo Mundo', alvo: 'faccao:fac-gov-cors' }] }
+    ] },
+  { id: 'fac-peixe', art: 'o', nome: 'Reino dos Homens-Peixe', tipo: 'reino', ritmo: 'reino', tradicao: 'Corsários (One Piece)', sede: 'Ilha dos Homens-Peixe', sedeRegiao: 'Ilha dos Homens-Peixe',
+    presenca: ['Ilha dos Homens-Peixe'], faixaLocal: { min: 'B', max: 'A' }, topo: 'S', pessoas: 50,
+    rostos: ['Jinbe'], metodos: 'Guarda real, passagem submarina, diplomacia', agrada: 'Tratar homem-peixe como gente, libertar escravo', ofende: 'Preconceito, caça de sereia',
+    racha: 'Os que querem a superfície e os radicais que querem vingança', segredo: 'A promessa antiga de mudar o reino para a superfície',
+    metas: [
+      { meta: 'Guardar a passagem e o reino', passos: [{ tipo: 'PATRULHA', regiao: 'Ilha dos Homens-Peixe', alvo: 'regiao' }, { tipo: 'RECRUTAMENTO', regiao: 'Ilha dos Homens-Peixe', alvo: 'ilha' }, { tipo: 'PACTO', regiao: 'Ilha dos Homens-Peixe', alvo: 'faccao:fac-gov' }] }
+    ] },
+  { id: 'fac-shino', art: 'a', nome: 'Ordem dos Selos Ocultos', tipo: 'ordem', ritmo: 'ordem', tradicao: 'Clãs de Selos (Naruto)', sede: 'Névoa-Tinta (LOC-003), North Blue', sedeRegiao: 'North Blue',
+    presenca: ['North Blue', 'Grand Line', 'Novo Mundo'], faixaLocal: 'regiao', topo: 'SS', pessoas: 12,
+    rostos: ['NPC-003', 'Kakashi', 'Iruka'], metodos: 'Escolta, selo, perseguição de desertor', agrada: 'Devolver pergaminho, respeitar o clã', ofende: 'Vender selo ao mercado negro',
+    racha: 'Clãs que vivem de contrato contra o conselho', segredo: 'Os pergaminhos que os desertores levaram',
+    metas: [
+      { meta: 'Trazer de volta os desertores e não deixar nenhum selo ir ao mercado negro', passos: [{ tipo: 'CACADA', regiao: 'presenca', alvo: 'bando' }, { tipo: 'SABOTAGEM', regiao: 'presenca', alvo: 'faccao:fac-mn' }, { tipo: 'RECRUTAMENTO', regiao: 'North Blue', alvo: 'ilha' }] }
+    ] },
+  { id: 'fac-juju', art: 'o', nome: 'Convento das Maldições', tipo: 'ordem', ritmo: 'ordem', tradicao: 'Conventos de Barreiras (Jujutsu)', sede: 'Escolas do West Blue', sedeRegiao: 'West Blue',
+    presenca: ['West Blue', 'Grand Line', 'Novo Mundo'], faixaLocal: 'regiao', topo: 'SSS', pessoas: 10,
+    rostos: ['Nobara', 'Panda', 'Gojo', 'ORG-007'], metodos: 'Exorcismo, barreira, voto', agrada: 'Entregar relíquia, isolar maldição', ofende: 'Vender relíquia, soltar maldição',
+    racha: 'Os anciões contra os professores que querem mudar a escola', segredo: 'O rei das maldições selado no Inferno',
+    metas: [
+      { meta: 'Recolher as relíquias do rei das maldições antes que alguém junte todas', passos: [{ tipo: 'SABOTAGEM', regiao: 'presenca', alvo: 'faccao:fac-mn' }, { tipo: 'PATRULHA', regiao: 'presenca', alvo: 'regiao' }, { tipo: 'RECRUTAMENTO', regiao: 'West Blue', alvo: 'ilha' }] }
+    ] },
+  { id: 'fac-bc', plural: true, art: 'as', nome: 'Ordens do Grimório', tipo: 'ordem', ritmo: 'ordem', tradicao: 'Reinos de Grimórios (Black Clover)', sede: 'Reino de ilha continental, Grand Line', sedeRegiao: 'Grand Line',
+    presenca: ['Grand Line', 'West Blue', 'Novo Mundo'], faixaLocal: 'regiao', topo: 'SS', pessoas: 20,
+    rostos: ['Yami Sukehiro', 'Asta', 'Noelle', 'Mereoleona', 'ORG-002'], metodos: 'Esquadrões de cavaleiros magos', agrada: 'Devolver relíquia escrita, defender plebeu', ofende: 'Roubar grimório, servir o Governo contra o reino',
+    racha: 'A nobreza maga despreza quem nasceu sem magia', segredo: 'Relíquias guardadas longe do Governo',
+    metas: [
+      { meta: 'Buscar relíquias escritas fora do alcance do Governo antes dele', passos: [{ tipo: 'PATRULHA', regiao: 'presenca', alvo: 'regiao' }, { tipo: 'SABOTAGEM', regiao: 'presenca', alvo: 'faccao:fac-gov-cp' }, { tipo: 'RECRUTAMENTO', regiao: 'Grand Line', alvo: 'ilha' }] }
+    ] },
+  { id: 'fac-x', art: 'o', nome: 'Refúgio dos Despertos', tipo: 'ordem', ritmo: 'ordem', tradicao: 'Atóis dos Despertos (X-Men / Marvel)', sede: 'Atol do Refúgio, Grand Line', sedeRegiao: 'Grand Line',
+    presenca: ['Grand Line', 'East Blue', 'West Blue', 'North Blue', 'South Blue'], faixaLocal: 'regiao', topo: 'SS', pessoas: 8,
+    rostos: ['Charles Xavier', 'Ciclope', 'Tempestade', 'ORG-006'], metodos: 'Resgate, abrigo, ensino', agrada: 'Proteger desperto, esconder fugitivo', ofende: 'Entregar desperto aos caçadores',
+    racha: 'O Refúgio contra a Irmandade de Magneto', segredo: 'O Governo paga por desperto vivo; ninguém sabe para quê',
+    metas: [
+      { meta: 'Tirar crianças despertas das ilhas antes dos caçadores', passos: [{ tipo: 'RECRUTAMENTO', regiao: 'presenca', alvo: 'ilha' }, { tipo: 'SABOTAGEM', regiao: 'presenca', alvo: 'faccao:fac-hun' }, { tipo: 'PATRULHA', regiao: 'presenca', alvo: 'regiao' }] }
+    ] }
+].map(f => Object.freeze(Object.assign({}, f, { presenca: Object.freeze(f.presenca.slice()), rostos: Object.freeze(f.rostos.slice()), metas: Object.freeze(f.metas.map(m => Object.freeze({ meta: m.meta, passos: Object.freeze(m.passos.map(p => Object.freeze(Object.assign({}, p)))) }))) }))));
+
+/** Agenda de bando (seção 11.1): crescer, brigar com os vizinhos e firmar um porto. */
+const CREW_AGENDA = Object.freeze([
+  Object.freeze({ tipo: 'RECRUTAMENTO', alvo: 'ilha' }),
+  Object.freeze({ tipo: 'SABOTAGEM', alvo: 'bando' }),
+  Object.freeze({ tipo: 'RECRUTAMENTO', alvo: 'ilha' }),
+  Object.freeze({ tipo: 'TOMADA', alvo: 'ilha_alheia' })
+]);
+
+/** Assentos dos Corsários do Governo (seção 3.4). */
+const SHICHIBUKAI_SEATS = Object.freeze([
+  [1, 'Dracule Mihawk', 'SSS', 'Novo Mundo', 'Maior espadachim conhecido.', null],
+  [2, 'Crocodile', 'S', 'Grand Line', 'Rede de influência clandestina no reino do deserto.', 10],
+  [3, 'Donquixote Doflamingo', 'SS', 'Novo Mundo', 'Submundo, armas e o corretor do Novo Mundo.', 22],
+  [4, 'Boa Hancock', 'S', 'Calm Belt (ilha das guerreiras)', 'Protetora de ilha fechada.', null],
+  [5, 'Bartholomew Kuma', 'S', 'Grand Line', 'Silencioso e obediente ao Governo.', null],
+  [6, 'Gecko Moria', 'S', 'Grand Line (névoa)', 'Senhor do navio fantasma que rouba sombras.', 14],
+  [7, null, '—', '—', 'O Governo oferece a quem servir aos interesses dele.', null]
+].map(([seat, name, tier, base, note, leavesAt]) => Object.freeze({ seat, name, tier, base, note, leavesAt })));
+
+/** Imperadores (seção 8): assento, nome, território. O território no Novo Mundo segue o assento. */
+const YONKOU_SEATS = Object.freeze([
+  [1, 'Shanks / Piratas do Ruivo', 'Setor norte', 'Evita guerra; passa quem não faz bagunça.'],
+  [2, 'Barba Branca / Edward Newgate', 'Setor central', 'Ilhas sob a bandeira dele são protegidas.'],
+  [3, 'Charlotte Linlin / Big Mom', 'Arquipélago doce', 'Cobra tributo em doce; quem não paga perde a ilha.'],
+  [4, 'Kaido / Piratas das Feras', 'Setor do ferro', 'Quer guerra; recruta os fortes.']
+].map(([seat, name, territory, rule]) => Object.freeze({ seat, name, territory, rule })));
+
+/**
+ * Marcos do Chapéu de Palha no relógio do mundo (personagens-das-obras.md, seção 4) e o que mudam nas
+ * facções (faccoes-e-bandos.md, seção 14.7). Dias entre marcos pela região; depois do marco 18 o bando
+ * treina por `trainingDays`. A ilha de cada marco sai da semente, na região do marco.
+ */
+const STRAW_HAT_TUNING = Object.freeze({
+  firstDay: 4,
+  daysByRegion: Object.freeze({ 'East Blue': Object.freeze([5, 8]), 'Grand Line': Object.freeze([9, 14]), 'Ilhas do Céu': Object.freeze([10, 14]), 'Ilha dos Homens-Peixe': Object.freeze([8, 12]), 'Novo Mundo': Object.freeze([14, 20]) }),
+  trainingDays: 45,
+  effects: Object.freeze({
+    1: Object.freeze([{ op: 'heat', fac: 'fac-mar', region: 'East Blue', delta: 1, text: 'Base podre do East Blue cai; o capitão da base vai preso.' }]),
+    5: Object.freeze([{ op: 'heat', fac: 'fac-mar', region: 'East Blue', delta: 1, text: 'Arlong cai; a ilha sai do controle dele; primeira recompensa do garoto de borracha.' }]),
+    6: Object.freeze([{ op: 'heat', fac: 'fac-mar', region: 'Grand Line', delta: 1, text: 'Smoker passa a caçar o bando do Chapéu de Palha.' }]),
+    10: Object.freeze([{ op: 'seat', kind: 'shichibukai', seat: 2, text: 'Crocodile preso; a Baroque Works acaba; o assento 2 dos Corsários fica vago.' }]),
+    13: Object.freeze([{ op: 'heat', fac: 'fac-gov', region: 'Grand Line', delta: 2, text: 'A ilha judicial cai; o Governo declara guerra ao bando; uma unidade do Cipher Pol é derrotada.' }, { op: 'setback', fac: 'fac-gov-cp', steps: 2 }]),
+    14: Object.freeze([{ op: 'seat', kind: 'shichibukai', seat: 6, text: 'O senhor do navio fantasma cai; o assento 6 dos Corsários fica vago.' }]),
+    17: Object.freeze([{ op: 'heat', fac: 'fac-mar', region: 'Grand Line', delta: 2, text: 'Presos perigosos soltos: o mercado negro e os piratas ganham força; a Marinha fica em alerta.' }, { op: 'people', fac: 'fac-mn', delta: 4 }]),
+    18: Object.freeze([{ op: 'seat', kind: 'yonkou', seat: 2, status: 'em disputa', text: 'Barba Branca morre; o território dele entra em disputa; a Marinha leva o QG para o Novo Mundo e recruta em massa.' }, { op: 'hq', fac: 'fac-mar', region: 'Novo Mundo' }, { op: 'people', fac: 'fac-mar', delta: 10 }]),
+    20: Object.freeze([{ op: 'pact', a: 'fac-peixe', b: 'fac-gov', text: 'Os radicais homens-peixe caem; o reino se aproxima da superfície.' }]),
+    22: Object.freeze([{ op: 'seat', kind: 'shichibukai', seat: 3, text: 'Doflamingo cai; o assento 3 fica vago; o corretor do Novo Mundo some e o mercado negro se reorganiza.' }, { op: 'setback', fac: 'fac-mn', steps: 2 }]),
+    23: Object.freeze([{ op: 'heat', fac: 'fac-yonkou', region: 'Novo Mundo', delta: 1, text: 'Big Mom põe o bando do Chapéu de Palha na lista negra.' }]),
+    24: Object.freeze([{ op: 'seat', kind: 'yonkou', seat: 4, holder: 'Monkey D. Luffy / Chapéu de Palha', text: 'Kaido cai; o garoto de borracha vira Imperador.' }])
+  })
+});
+
+/** Valor do rank para a força local (seção 14.2): E=1 ... SSS=8. */
+function rankValue(rank) { return Math.max(0, RANK_TIERS.indexOf(String(rank || '').toUpperCase())) + 1; }
+
+/** Força local de uma facção numa ilha: 10 × valor(rank do mais forte ali) + piso(raiz(pessoas)). */
+function factionLocalForce(rank, people) {
+  return 10 * rankValue(rank) + Math.floor(Math.sqrt(Math.max(0, Number(people) || 0)));
+}
+
+/** Rank do mais forte que a facção põe em cena numa região (nunca acima da faixa da região). */
+function factionRankIn(sheet, region) {
+  const r = (REGION_DIFFICULTY.regions[region]) || REGION_DIFFICULTY.regions['East Blue'];
+  if (!sheet || sheet.faixaLocal === 'regiao' || !sheet.faixaLocal) return r.max;
+  return RANK_TIERS[Math.max(0, Math.min(RANK_TIERS.indexOf(sheet.faixaLocal.max), RANK_TIERS.indexOf(r.max)))];
+}
+
+/** Desvio fixo da facção pela semente (seção 14.2). */
+function factionOffset(seedKey, id) { return npcHash32('fac-desvio|' + String(seedKey || 'uvp') + '|' + id) % 97; }
+
+/** Ritmo efetivo: o calor alto acelera em 1 dia (seção 14.2). */
+function factionEffectiveRhythm(baseRhythm, heat) { return Math.max(1, Number(baseRhythm || 3) - ((Number(heat) || 0) >= 4 ? 1 : 0)); }
+
+/** A facção avança o relógio neste dia? (d + desvio) mod ritmo_ef = 0. */
+function factionTicksOn(day, seedKey, id, baseRhythm, heat) {
+  return ((Number(day) || 1) + factionOffset(seedKey, id)) % factionEffectiveRhythm(baseRhythm, heat) === 0;
+}
+
+/** Casas do passo (entre os limites de FACTION_TUNING.maxClock), pela semente. */
+function factionMaxClockFor(seedKey, id, stepIndex) {
+  const [a, b] = FACTION_TUNING.maxClock;
+  return a + npcHash32('fac-casas|' + String(seedKey || 'uvp') + '|' + id + '|' + stepIndex) % (b - a + 1);
+}
+
+/** Relação inicial de um par (ordem não importa). */
+function factionRelationStart(a, b) {
+  const row = FACTION_RELATIONS_START.find(r => (r[0] === a && r[1] === b) || (r[0] === b && r[1] === a));
+  return row ? row[2] : 'tregua';
+}
+function factionPairKey(a, b) { return [a, b].sort().join('|'); }
+
+/** Sobe (+1, PACTO) ou desce (-1, RUPTURA) um degrau. */
+function factionRelationStep(rel, dir) {
+  const L = FACTION_RELATION_LADDER;
+  const i = Math.max(0, L.indexOf(rel));
+  return L[Math.max(0, Math.min(L.length - 1, i + (dir > 0 ? 1 : -1)))];
+}
+
+/**
+ * Dono inicial de uma ilha, lido da autoridade do atlas. 'local' é a autoridade da própria ilha.
+ * No Novo Mundo, ilha sem Marinha nem ordem fica sob a bandeira de um Imperador (assento pela posição).
+ * @returns {{fac: string, seat: number|null}}
+ */
+function islandInitialController(isl) {
+  if (!isl) return { fac: 'local', seat: null };
+  const region = regionOfPlace(isl);
+  const a = String(isl.authority || '');
+  if (region === 'Ilha dos Homens-Peixe') return { fac: 'fac-peixe', seat: null };
+  if (region === 'Inferno' || region === 'Portal do Inferno' || region === 'Ilhas do Céu') return { fac: 'local', seat: null };
+  let fac = 'local';
+  if (/Marinha/.test(a) && !/Sem Marinha|sem Marinha/.test(a)) fac = 'fac-mar';
+  else if (/alquimistas do governo/i.test(a)) fac = 'fac-gov';
+  else if (/^Governo ou bando hostil/.test(a)) fac = region === 'Novo Mundo' ? 'fac-yonkou' : 'fac-gov';
+  else if (/Polícia de porto comprada/i.test(a)) fac = 'fac-mn';
+  else if (/Guilda de caçadores/i.test(a)) fac = 'fac-hun';
+  else if (/anciões do clã|clã de selos/i.test(a)) fac = 'fac-shino';
+  else if (/feiticeiros|convento/i.test(a)) fac = 'fac-juju';
+  else if (/Nobreza maga|esquadrões de cavaleiros/i.test(a)) fac = 'fac-bc';
+  else if (/refúgio/i.test(a)) fac = 'fac-x';
+  if (fac === 'local' && region === 'Novo Mundo') fac = 'fac-yonkou';
+  const seat = fac === 'fac-yonkou' ? (npcHash32('yonkou|' + isl.code) % 4) + 1 : null;
+  return { fac, seat };
+}
+
+/** Cartaz coerente com o rank (jornal-e-cartazes.md, 5.3), redondo: até 10 mi a 100 mil; acima, a milhão. */
+const BOUNTY_BANDS = Object.freeze({ E: [100000, 1000000], D: [1000000, 10000000], C: [10000000, 50000000], B: [50000000, 150000000], A: [150000000, 500000000], S: [500000000, 1500000000], SS: [1500000000, 3000000000], SSS: [3000000000, 5000000000] });
+function roundBounty(v) {
+  const n = Math.max(0, Number(v) || 0);
+  return n <= 10000000 ? Math.round(n / 100000) * 100000 : Math.round(n / 1000000) * 1000000;
+}
+/**
+ * Novo valor de cartaz depois de um CARTAZ: sobe um passo dentro da faixa do rank (nunca desce).
+ * @param {number} current valor atual
+ * @param {string} rank rank do alvo
+ * @param {number} r 0..1 (semente)
+ */
+function bountyAfterPoster(current, rank, r) {
+  const band = BOUNTY_BANDS[String(rank || 'E').toUpperCase()] || BOUNTY_BANDS.E;
+  const cur = Math.max(0, Number(current) || 0);
+  const floor = Math.max(cur, band[0]);
+  const step = (band[1] - band[0]) * (0.08 + 0.12 * (Number(r) || 0));
+  return roundBounty(Math.max(cur + 100000, Math.min(Math.max(band[1], cur), floor + step)));
+}
+
+/** Atraso de notícia entre regiões (seção 14.4): mesma região 1 dia, Blues entre si 3, senão estimateNewsDelayDays. */
+function newsDelayBetweenRegions(from, to) {
+  if (from === to) return 1;
+  const blue = (r) => /Blue$/.test(String(r || ''));
+  if (blue(from) && blue(to)) return 3;
+  const seaOf = (r) => blue(r) ? 'East Blue' : (['Novo Mundo', 'Portal do Inferno', 'Inferno'].includes(r) ? 'Novo Mundo' : 'Grand Line');
+  const w = (typeof window !== 'undefined' && window.UVP_WORLD) ? window.UVP_WORLD : null;
+  if (w && typeof w.estimateNewsDelayDays === 'function') return w.estimateNewsDelayDays(seaOf(from), seaOf(to));
+  const order = { 'East Blue': 0, 'Grand Line': 1, 'Novo Mundo': 2 };
+  const d = Math.abs(order[seaOf(from)] - order[seaOf(to)]);
+  return d === 0 ? 1 : d === 1 ? 4 : 9;
+}
+
+/** Ilhas do atlas por região (só leitura; calculado uma vez). */
+const _islandsByRegionMemo = new Map();
+function islandsOfRegion(region) {
+  if (typeof ALL_ISLANDS === 'undefined') return [];
+  if (!_islandsByRegionMemo.size) ALL_ISLANDS.forEach(i => { const r = regionOfPlace(i); if (!_islandsByRegionMemo.has(r)) _islandsByRegionMemo.set(r, []); _islandsByRegionMemo.get(r).push(i); });
+  return _islandsByRegionMemo.get(region) || [];
+}
+
+/**
+ * Agenda dos marcos do Chapéu de Palha para uma semente: dia e ilha de cada um (função pura).
+ * @returns {Array<{n: number, title: string, region: string, day: number, code: string|null}>}
+ */
+const _strawHatScheduleMemo = new Map();
+function strawHatSchedule(seedKey) {
+  const key = String(seedKey || 'uvp');
+  if (_strawHatScheduleMemo.has(key)) return _strawHatScheduleMemo.get(key);
+  const out = Object.freeze(buildStrawHatSchedule(key).map(m => Object.freeze(m)));
+  _strawHatScheduleMemo.set(key, out);
+  return out;
+}
+function buildStrawHatSchedule(seedKey) {
+  const T = STRAW_HAT_TUNING;
+  let day = T.firstDay;
+  return STRAW_HAT_MILESTONES.map((m, i) => {
+    if (i > 0) {
+      const prev = STRAW_HAT_MILESTONES[i - 1];
+      const span = T.daysByRegion[m.region] || T.daysByRegion['Grand Line'];
+      const rnd = npcRng('chapeu|' + String(seedKey || 'uvp') + '|' + m.n);
+      day += span[0] + Math.floor(rnd() * (span[1] - span[0] + 1));
+      if (prev.n === 18) day += T.trainingDays;
+    }
+    const isl = islandsOfRegion(m.region);
+    const code = isl.length ? isl[npcHash32('chapeu-ilha|' + String(seedKey || 'uvp') + '|' + m.n) % isl.length].code : null;
+    return { n: m.n, title: m.title, region: m.region, outcome: m.outcome, day, code };
+  });
+}
+
+/** "no East Blue", "na Grand Line", "nas Ilhas do Céu": a região com a preposição certa. */
+/**
+ * Regiões válidas de uma rota de bando ("East Blue → Grand Line", "Grand Line (Entrada)"):
+ * tira o detalhe entre parênteses e fica só com o que é região do mapa. Sem nenhuma, East Blue.
+ */
+function seaRouteRegions(sea) {
+  const out = String(sea || '').split('→').map(s => s.replace(/\([^)]*\)/g, '').trim()).filter(s => REGION_DIFFICULTY.regions[s]);
+  return out.length ? out : ['East Blue'];
+}
+
+function emRegiao(region) {
+  const r = String(region || '');
+  const prep = { 'Grand Line': 'na', 'Ilha dos Homens-Peixe': 'na', 'Ilhas do Céu': 'nas' }[r] || 'no';
+  return prep + ' ' + r;
+}
+
+/** "do East Blue", "da Grand Line", "das Ilhas do Céu". */
+function deRegiao(region) {
+  const r = String(region || '');
+  const prep = { 'Grand Line': 'da', 'Ilha dos Homens-Peixe': 'da', 'Ilhas do Céu': 'das' }[r] || 'do';
+  return prep + ' ' + r;
+}
+
+/** "ao East Blue", "à Grand Line", "às Ilhas do Céu". */
+function aRegiao(region) {
+  const r = String(region || '');
+  const prep = { 'Grand Line': 'à', 'Ilha dos Homens-Peixe': 'à', 'Ilhas do Céu': 'às' }[r] || 'ao';
+  return prep + ' ' + r;
 }

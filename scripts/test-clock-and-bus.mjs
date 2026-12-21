@@ -107,7 +107,7 @@ t('02. Save antigo com os dois dias diferentes carrega pelo maior', () => {
 
 t('03. advanceDays (Mesa) roda o mundo vivo por dia, como o pulso', () => {
   const day0 = run('state.worldDay');
-  const otherClock0 = run('JSON.stringify(state.otherCrews.map(c => c.clock))');
+  const otherClock0 = run('JSON.stringify(state.otherCrews.map(c => c.ag ? [c.ag.clock, c.ag.stepsDone] : null))');
   const seen = [];
   const offA = W.UVP_EVENT_BUS.on('WORLD_DAY_STARTED', (e) => { seen.push(e.payload.day); }, { engine: 'teste' });
   let batch = null;
@@ -119,7 +119,7 @@ t('03. advanceDays (Mesa) roda o mundo vivo por dia, como o pulso', () => {
   assert.deepEqual(seen, [day0 + 1, day0 + 2, day0 + 3], 'um WORLD_DAY_STARTED por dia');
   assert.equal(batch.days, 3);
   assert.equal(batch.day, day0 + 3);
-  assert.notEqual(run('JSON.stringify(state.otherCrews.map(c => c.clock))'), otherClock0, 'bandos rivais devem andar');
+  assert.notEqual(run('JSON.stringify(state.otherCrews.map(c => c.ag ? [c.ag.clock, c.ag.stepsDone] : null))'), otherClock0, 'bandos rivais devem andar (relógio de agenda do mundo vivo)');
 });
 
 t('04. pulseLivingWorld avança 1 dia pelo mesmo comando', () => {

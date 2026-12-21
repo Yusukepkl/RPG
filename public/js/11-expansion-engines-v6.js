@@ -383,6 +383,11 @@
     if (typeof UVP_CLOCK !== 'undefined') UVP_CLOCK.install(state);
     // Fatias duplicadas: o campo antigo vira espelho do dono (UVP_SLICES, módulo 01).
     if (typeof UVP_SLICES !== 'undefined') UVP_SLICES.install(state);
+    // Mundo vivo: fatia, fichas das facções, assentos e bandos (idempotente; Pacote V).
+    ensureLivingSlice(v);
+    ensureFactions();
+    ensureSeats(v.living);
+    ensureCrews(v.living);
     return v;
   }
 
@@ -1683,7 +1688,9 @@
     const cm = (window.UVP_CREW_ENGINE && typeof window.UVP_CREW_ENGINE.getCrewModifiers === 'function') ? window.UVP_CREW_ENGINE.getCrewModifiers() : null;
     const minDays = (typeof CREW_CLASS_TUNING !== 'undefined') ? CREW_CLASS_TUNING.minVoyageDays : 1;
     const baseDays = leg.days;
-    const days = Math.max(minDays, Math.round(baseDays * (cm ? cm.voyageDaysMult : 1)));
+    // Bloqueio de facção numa região do caminho alonga a rota (seção 14.3, BLOQUEIO).
+    const blockadeDays = blockadeExtraDays(leg.path, livingDay());
+    const days = Math.max(minDays, Math.round(baseDays * (cm ? cm.voyageDaysMult : 1))) + blockadeDays;
     const crewCount = Math.max(1, Array.isArray(state.crew) ? state.crew.length : 1);
     const waterNeeded = days * Math.max(4, Math.round(crewCount * 3));
     const foodNeeded = Math.round(days * Math.max(4, Math.round(crewCount * 3)) * (cm ? cm.foodMult : 1));
@@ -1708,6 +1715,8 @@
       waterNeeded,
       foodNeeded,
       baseDays,
+      blockadeDays,
+      blockades: blockadesActive(livingDay()).filter(bq => leg.path.includes(bq.region)).map(bq => ({ region: bq.region, fac: bq.fac, untilDay: bq.untilDay })),
       fatigueEstimate: days * Math.max(0, 6 + (cm ? cm.fatiguePerDay : 0)),
       weatherRiskPct: Math.round(leg.weatherRiskPct * (cm ? cm.weatherRiskMult : 1)),
       ambushRiskPct: Math.round(leg.ambushRiskPct * (cm ? cm.ambushRiskMult : 1)),
@@ -1750,7 +1759,7 @@
     // Frente extrema fecha o porto de saída enquanto durar (o mundo decide o tempo, Pacote V).
     const wOut = weatherIn(regionOfPlace(here));
     if (wOut.closesPort) {
-      return { ok: false, code: 'PORT_CLOSED', msg: wOut.label + ' em ' + regionOfPlace(here) + ': nenhum navio sai do porto até o dia ' + (wOut.untilDay + 1) + '.' };
+      return { ok: false, code: 'PORT_CLOSED', msg: wOut.label + ' ' + emRegiao(regionOfPlace(here)) + ': nenhum navio sai do porto até o dia ' + (wOut.untilDay + 1) + '.' };
     }
     return runTx('Partida de viagem', ['UVP_VOYAGE_ENGINE', 'UVP_ECON_ENGINE'], (tx) => {
       if (v.voyage.active) return { ok: false, msg: 'Já existe uma viagem em andamento para ' + (v.voyage.active.toName || v.voyage.active.toLocId) + '.' };
@@ -4577,10 +4586,10 @@
       const k = WEATHER_KINDS[f.kind];
       if (k.closesPort) {
         if (!Array.isArray(state.naturalDisasters)) state.naturalDisasters = [];
-        const rec = { day, region, kind: f.kind, name: k.label + ' em ' + region, untilDay: f.untilDay, note: 'Portos fechados e rotas castigadas enquanto durar.' };
+        const rec = { day, region, kind: f.kind, name: k.label + ' ' + emRegiao(region), untilDay: f.untilDay, note: 'Portos fechados e rotas castigadas enquanto durar.' };
         state.naturalDisasters.unshift(rec);
         if (state.naturalDisasters.length > 12) state.naturalDisasters.length = 12;
-        pushHeadline(day, region, 'Boletim do Tempo', k.label + ' fecha os portos de ' + region + '.');
+        pushHeadline(day, region, 'Boletim do Tempo', k.label + ' fecha os portos ' + deRegiao(region) + '.');
         if (tx) tx.queueEvent('NATURAL_DISASTER', { region, kind: f.kind, name: rec.name, day, untilDay: f.untilDay }, { sourceEngine: 'UVP_LIVING_WORLD' });
         notes.push(rec.name);
       }
@@ -4596,17 +4605,771 @@
    * @param {number} day dia que acabou de começar
    * @param {object|null} tx transação de advanceDays
    */
+  // ---------------------------------------------------------------------------
+  // Facções com agenda (Pacote V, etapa 2; faccoes-e-bandos.md, seções 11.5 a 14)
+  // ---------------------------------------------------------------------------
+  // Donos: state.factions (relógio, calor e passo de cada facção, com a ficha FACTION_SHEETS);
+  // state.otherCrews e state.supernovaCrews (bandos, pela CREW_AGENDA); state.shichibukai e
+  // state.yonkou (assentos, que só mudam por marco ou movimento); state.enginesV6.living (relações,
+  // controle de ilha que mudou, bloqueios, levantes, leilões, caçadas, calor por região, gente
+  // recrutada, pausas, notoriedade dos bandos, marcos do Chapéu de Palha e registro de movimentos).
+
+  const LIVING_LISTS = ['blockades', 'uprisings', 'auctions', 'hunts', 'moves'];
+  const LIVING_MAPS = ['relations', 'islandControl', 'regionHeat', 'people', 'pauses', 'notoriety', 'hq'];
+  const MOVE_LOG_MAX = 120;
+  const _islandByCode = new Map();
+
+  function islandByCode(code) {
+    if (!_islandByCode.size && typeof ALL_ISLANDS !== 'undefined') ALL_ISLANDS.forEach(i => _islandByCode.set(i.code, i));
+    return _islandByCode.get(code) || null;
+  }
+
+  /** Fatia do mundo vivo já garantida por ensureState. */
+  function ensureLiving() {
+    const v = ensureState();
+    return v ? v.living : null;
+  }
+
+  /** Cria o que falta na fatia (saves antigos ganham a fatia vazia). Chamado por ensureState. */
+  function ensureLivingSlice(v) {
+    if (!v.living || typeof v.living !== 'object') v.living = { version: 1 };
+    const L = v.living;
+    LIVING_LISTS.forEach(k => { if (!Array.isArray(L[k])) L[k] = []; });
+    LIVING_MAPS.forEach(k => { if (!L[k] || typeof L[k] !== 'object' || Array.isArray(L[k])) L[k] = {}; });
+    if (!L.strawHat || typeof L.strawHat !== 'object') L.strawHat = { done: 0, log: [] };
+    if (!Array.isArray(L.strawHat.log)) L.strawHat.log = [];
+    return L;
+  }
+
+  function sheetOf(id) { return FACTION_SHEETS.find(s => s.id === id) || null; }
+  function factionState(id) { return (Array.isArray(state.factions) ? state.factions : []).find(f => f.id === id) || null; }
+  function presenceLabel(sh) { return sh.presenca.length >= 6 ? 'Todos os mares' : sh.presenca.join(', '); }
+  function statusFromHeat(h) { return h >= 4 ? 'alerta' : h >= 2 ? 'ativa' : 'vigilante'; }
+
+  /** Facções de hoje viram a ficha 1.1 (os relógios salvos ficam). */
+  function ensureFactions() {
+    if (!Array.isArray(state.factions)) state.factions = [];
+    const ok = state.factions.length === FACTION_SHEETS.length && state.factions.every(f => f && f.sheetRev === 1 && sheetOf(f.id));
+    if (ok) return false;
+    const seed = livingSeed();
+    const old = new Map(state.factions.filter(Boolean).map(f => [f.id, f]));
+    const rebuilt = FACTION_SHEETS.map(sh => {
+      const o = old.get(sh.id) || {};
+      const heat = clamp(Number.isFinite(Number(o.heat)) ? Number(o.heat) : 1, 0, FACTION_TUNING.heatMax);
+      const meta = sh.metas[0];
+      return {
+        id: sh.id, name: sh.nome, tipo: sh.tipo, culture: sh.tradicao, sede: sh.sede, region: presenceLabel(sh),
+        heat, status: statusFromHeat(heat),
+        clock: 0, maxClock: factionMaxClockFor(seed, sh.id, 0), metaIdx: 0, passoAtual: 0, stepsDone: 0,
+        pending: null, lastMoveDay: 0, lastHeatDay: 0,
+        meta: meta.meta, lastAction: o.lastAction && o.sheetRev === 1 ? o.lastAction : 'Agenda: ' + meta.meta + '.',
+        sheetRev: 1
+      };
+    });
+    state.factions.length = 0;
+    rebuilt.forEach(f => state.factions.push(f));
+    return true;
+  }
+
+  /** Assentos dos Corsários (3.4) e dos Imperadores (8). Assento do jogador ou dado por marco fica. */
+  function ensureSeats(L) {
+    if (L.seatRev === 1 && Array.isArray(state.shichibukai) && Array.isArray(state.yonkou)) return false;
+    const done = Number(L.strawHat.done) || 0;
+    const oldS = new Map((Array.isArray(state.shichibukai) ? state.shichibukai : []).map(s => [s.seat, s]));
+    state.shichibukai = SHICHIBUKAI_SEATS.map(s => {
+      const o = oldS.get(s.seat);
+      if (o && o.origin === 'Jogador') return o;
+      const gone = s.leavesAt && done >= s.leavesAt;
+      return { seat: s.seat, name: s.name && !gone ? s.name : 'Vaga Aberta #' + s.seat, tier: s.name && !gone ? s.tier : '—', status: s.name && !gone ? 'ativo' : 'vago', origin: s.name && !gone ? 'Corsários (One Piece)' : 'Disponível', base: s.base, note: gone ? 'Assento vago desde o marco ' + s.leavesAt + ' do Chapéu de Palha.' : s.note, prevHolder: gone ? s.name : null };
+    });
+    const oldY = new Map((Array.isArray(state.yonkou) ? state.yonkou : []).map(y => [y.seat, y]));
+    state.yonkou = YONKOU_SEATS.map(y => {
+      const o = oldY.get(y.seat) || {};
+      return { seat: y.seat, name: y.name, tier: 'SSS', territory: 'Novo Mundo (' + y.territory + ')', rule: y.rule, power: Number(o.power) || 96, status: 'ativo' };
+    });
+    L.seatRev = 1;
+    return true;
+  }
+
+  /** Ajustes das outras tripulações (seção 11.5) e campos de agenda dos bandos. */
+  function ensureCrews(L) {
+    if (!Array.isArray(state.otherCrews)) state.otherCrews = [];
+    if (L.crewRev !== 1) {
+      state.otherCrews = state.otherCrews.filter(c => c && c.id !== 'oc-1' && c.id !== 'oc-3');
+      const fix = {
+        'oc-4': { name: 'Lâminas da Maré Verde (original)', captain: 'Tobias Arn (original)', culture: 'Fortalezas do Ferro Negro (Berserk)', origin: 'Original' },
+        'oc-5': { tier: 'C', power: 40, bounty: 32000000, sea: 'East Blue' },
+        'oc-6': { name: 'Presas do Atol (original)', captain: 'Brann Holloway (original)', culture: 'Atóis dos Despertos (X-Men / Marvel)', origin: 'Original', tier: 'B', power: 50, bounty: 64000000 }
+      };
+      state.otherCrews.forEach(c => { if (fix[c.id]) Object.assign(c, fix[c.id]); });
+      L.crewRev = 1;
+    }
+    crewActors().forEach(crewAgenda);
+  }
+
+  /**
+   * Relógio de agenda do bando em `ag` (o campo `agenda` dos bandos jovens é o texto da lore).
+   * Criado na hora de ler, porque a lista dos bandos jovens pode ser montada no meio do dia (09).
+   */
+  function crewAgenda(c) {
+    if (!c.ag || typeof c.ag !== 'object') c.ag = { clock: 0, maxClock: factionMaxClockFor(livingSeed(), c.id, 0), passoAtual: 0, stepsDone: 0, pending: null, lastMoveDay: 0 };
+    return c.ag;
+  }
+
+  /** Bandos que andam pela agenda: as outras tripulações e os 10 bandos jovens. */
+  function crewActors() {
+    const a = Array.isArray(state.otherCrews) ? state.otherCrews : [];
+    const b = Array.isArray(state.supernovaCrews) ? state.supernovaCrews : [];
+    return a.concat(b).filter(c => c && c.id);
+  }
+  function isSupernova(c) { return Array.isArray(c.supernovas); }
+  function crewRegion(c) {
+    if (isSupernova(c)) return c.region && REGION_DIFFICULTY.regions[c.region] ? c.region : seaRouteRegions(c.sea)[0];
+    return REGION_DIFFICULTY.regions[c.sea] ? c.sea : 'East Blue';
+  }
+  function crewRank(c) {
+    const r = isSupernova(c) ? (c.captainRank || 'C') : (c.tier || 'C');
+    return clampRankToRegion(r, crewRegion(c));
+  }
+  function crewPeople(c) { return isSupernova(c) ? Math.max(2, (c.supernovas || []).length + (Number(c.extraMembers) || 0)) : Math.max(1, Number(c.members) || 4); }
+  function crewBounty(c) { return isSupernova(c) ? Number(((c.supernovas || [])[0] || {}).bounty) || 0 : Number(c.bounty) || 0; }
+  /** Nome do bando para notícia (sem as marcas de catálogo como "(real)" ou "(original)"). */
+  function crewName(c) { return String(c.name || c.id).replace(/\s*\((real|original|mista|inspirada)\)\s*$/i, ''); }
+  /** "bando Piratas do Coração" (ou o nome, quando já começa por "Bando"), para a frase concordar. */
+  function crewRef(c) { const n = crewName(c); return /^bando\b/i.test(n) ? n.charAt(0).toLowerCase() + n.slice(1) : 'bando ' + n; }
+  function cap(t) { return String(t).charAt(0).toUpperCase() + String(t).slice(1); }
+
+  /** Garante a fatia, as fichas, os assentos e os bandos (ensureState faz tudo; idempotente). */
+  function ensureLivingWorld() {
+    if (typeof state === 'undefined' || !state) return null;
+    return ensureLiving();
+  }
+
+  // ---- Leituras ----
+
+  function relationBetween(a, b) {
+    const L = ensureLiving();
+    const k = factionPairKey(a, b);
+    return (L && L.relations[k]) || factionRelationStart(a, b);
+  }
+  function setRelation(a, b, rel) { ensureLiving().relations[factionPairKey(a, b)] = rel; }
+
+  /** Dono de uma ilha agora: mudança registrada ou o dono inicial pela autoridade do atlas. */
+  function controllerOf(code) {
+    const L = ensureLiving();
+    const ch = L && L.islandControl[code];
+    const base = ch ? { fac: ch.fac, seat: ch.seat || null, sinceDay: ch.sinceDay } : Object.assign(islandInitialController(islandByCode(code)), { sinceDay: 0 });
+    return Object.assign(base, { name: actorName(base.fac, base.seat) });
+  }
+  function actorName(id, seat) {
+    if (id === 'local') return 'Autoridade local';
+    if (id === 'livre') return 'Povo da ilha (livre)';
+    if (String(id).startsWith('crew:')) { const c = crewActors().find(x => x.id === id.slice(5)); return c ? crewName(c) : id; }
+    const sh = sheetOf(id);
+    if (id === 'fac-yonkou' && seat) { const y = (state.yonkou || []).find(s => s.seat === seat); if (y) return y.name; }
+    return sh ? sh.nome : String(id);
+  }
+
+  /** "a Marinha", "os Corsários do Governo", "o bando X", "a autoridade local". */
+  function theActor(id, seat) {
+    if (id === 'local') return 'a autoridade local';
+    if (id === 'livre') return 'o povo da ilha';
+    if (String(id).startsWith('crew:')) { const c = crewActors().find(x => x.id === id.slice(5)); return c ? 'o ' + crewRef(c) : 'um bando'; }
+    const sh = sheetOf(id);
+    if (id === 'fac-yonkou' && seat) return actorName(id, seat);
+    if (!sh) return String(id);
+    return sh.art ? sh.art + ' ' + sh.nome : sh.nome.charAt(0).toLowerCase() + sh.nome.slice(1);
+  }
+  /** "da Marinha", "dos Corsários do Governo", "do bando X". */
+  function ofActor(id, seat) {
+    const t = theActor(id, seat);
+    const m = /^(o|a|os|as) (.*)$/.exec(t);
+    return m ? 'd' + m[1] + ' ' + m[2] : 'de ' + t;
+  }
+
+  function peopleOf(facId, region) {
+    const sh = sheetOf(facId);
+    const L = ensureLiving();
+    return Math.max(0, (sh ? sh.pessoas : 0) + (Number(L.people[facId + '|' + region]) || 0));
+  }
+  /** Força local (14.2) de um ator (facção, bando 'crew:<id>' ou dono local) numa região. */
+  function forceOf(actorId, region) {
+    if (actorId === 'local' || actorId === 'livre') {
+      const r = REGION_DIFFICULTY.regions[region] || REGION_DIFFICULTY.regions['East Blue'];
+      return factionLocalForce(r.min, 20);
+    }
+    if (String(actorId).startsWith('crew:')) {
+      const c = crewActors().find(x => x.id === actorId.slice(5));
+      return c ? factionLocalForce(crewRank(c), crewPeople(c)) : 0;
+    }
+    return factionLocalForce(factionRankIn(sheetOf(actorId), region), peopleOf(actorId, region));
+  }
+
+  function regionHeatOf(facId, region) { return Number((ensureLiving().regionHeat[region] || {})[facId]) || 0; }
+  function addRegionHeat(facId, region, d) {
+    const L = ensureLiving();
+    if (!L.regionHeat[region]) L.regionHeat[region] = {};
+    L.regionHeat[region][facId] = clamp((Number(L.regionHeat[region][facId]) || 0) + d, 0, FACTION_TUNING.heatMax);
+  }
+
+  function activeIn(list, day) { return list.filter(x => x.fromDay <= day && x.untilDay >= day); }
+  function blockadesActive(day) { return activeIn(ensureLiving().blockades, day || livingDay()); }
+  function blockadeOn(region, day) { return blockadesActive(day).find(b => b.region === region) || null; }
+
+  /** Quem está presente numa região (peso de encontro): calor da facção ali + presença. */
+  function presenceIn(region) {
+    const out = FACTION_SHEETS.filter(sh => sh.presenca.includes(region)).map(sh => ({ id: sh.id, name: sh.nome, heat: regionHeatOf(sh.id, region), people: peopleOf(sh.id, region), weight: 1 + regionHeatOf(sh.id, region) }));
+    return out.sort((a, b) => b.weight - a.weight || b.people - a.people);
+  }
+
+  /** Ilhas em que um passo não pode cair agora (marcos fixos mandam, seção 14.6). */
+  function guardedIslands(day) {
+    const seed = livingSeed();
+    const g = FACTION_TUNING.milestoneGuardDays;
+    const set = new Set();
+    const done = Number(ensureLiving().strawHat.done) || 0;
+    strawHatSchedule(seed).forEach(m => { if (m.n > done && Math.abs(m.day - day) <= g && m.code) set.add(m.code); });
+    const arc1 = state.enginesV6 && state.enginesV6.arc1;
+    if (arc1 && arc1.status !== 'concluido' && state.islandCode) set.add(state.islandCode);
+    return set;
+  }
+  function milestoneRegionSoon(region, day) {
+    const done = Number(ensureLiving().strawHat.done) || 0;
+    const g = FACTION_TUNING.milestoneGuardDays;
+    return strawHatSchedule(livingSeed()).some(m => m.n > done && m.region === region && Math.abs(m.day - day) <= g);
+  }
+  /** Manchetes (movimentos públicos) na região nos últimos 7 dias: o teto da 14.9 vale para elas. */
+  function movesInRegionWeek(region, day) { return ensureLiving().moves.filter(m => m.publico && m.regiao === region && m.day > day - 7 && m.day <= day).length; }
+
+  /** Ainda cabe gente? Bando até FACTION_TUNING.crewMaxPeople; facção até pessoas da ficha × factionPeopleMaxMult a mais. */
+  function canRecruit(actor, region) {
+    if (actor.kind === 'crew') return crewPeople(actor.ref) < FACTION_TUNING.crewMaxPeople;
+    const extra = Number(ensureLiving().people[actor.id + '|' + region]) || 0;
+    return extra < actor.sheet.pessoas * FACTION_TUNING.factionPeopleMaxMult;
+  }
+
+  // ---- Planejar e executar um passo ----
+
+  function rngFor(actorId, day, salt) { return npcRng('fac|' + livingSeed() + '|' + actorId + '|' + day + '|' + (salt || '')); }
+  function pickOne(arr, rnd) { return arr.length ? arr[Math.floor(rnd() * arr.length) % arr.length] : null; }
+
+  function crewsIn(region, exceptId) { return crewActors().filter(c => crewRegion(c) === region && c.id !== exceptId); }
+  function topCrewIn(region, exceptId) {
+    const L = ensureLiving();
+    const list = crewsIn(region, exceptId);
+    if (!list.length) return null;
+    return list.slice().sort((a, b) => (Number(L.notoriety[b.id]) || 0) - (Number(L.notoriety[a.id]) || 0) || crewBounty(b) - crewBounty(a) || String(a.id).localeCompare(String(b.id)))[0];
+  }
+
+  /**
+   * Escolhe onde e em quem o passo cai. Devolve null quando não há alvo possível (o passo é pulado)
+   * ou {wait: motivo} quando o passo tem de esperar (teto da semana, marco perto, pausa).
+   */
+  function planStep(actor, step, day) {
+    const isCrew = actor.kind === 'crew';
+    const rnd = rngFor(actor.id, day, 'plan|' + step.tipo);
+    const regions = isCrew ? [crewRegion(actor.ref)] : (step.regiao === 'presenca' ? actor.sheet.presenca.slice() : [step.regiao === 'sede' ? actor.sheet.sedeRegiao : step.regiao]);
+    const guarded = guardedIslands(day);
+    const L = ensureLiving();
+    const candidates = [];
+    const shuffled = regions.slice().sort((a, b) => npcHash32(livingSeed() + '|' + actor.id + '|' + day + '|' + a) - npcHash32(livingSeed() + '|' + actor.id + '|' + day + '|' + b));
+    for (const region of shuffled) {
+      const t = { tipo: step.tipo, regiao: region, alvo: step.alvo };
+      const alvo = String(step.alvo || 'regiao');
+      if (alvo === 'bando') {
+        const c = topCrewIn(region, isCrew ? actor.ref.id : null);
+        if (!c) continue;
+        t.crewId = c.id; t.alvoNome = crewName(c);
+      } else if (alvo.startsWith('faccao:')) {
+        t.facId = alvo.slice(7); t.alvoNome = actorName(t.facId);
+      } else if (alvo === 'ilha' || alvo === 'ilha_alheia' || alvo === 'ilha_do_governo') {
+        const me = isCrew ? 'crew:' + actor.ref.id : actor.id;
+        // Bando firma um porto só (seção 11.1); com porto, a TOMADA da agenda fica sem alvo.
+        if (isCrew && step.tipo === 'TOMADA' && Object.values(L.islandControl).some(x => x && x.fac === me)) continue;
+        if (step.tipo === 'RECRUTAMENTO' && !canRecruit(actor, region)) continue;
+        const ok = (i) => {
+          if (!i || guarded.has(i.code) || i.rumorOnly) return false;
+          if (alvo === 'ilha') return true;
+          const ctl = controllerOf(i.code).fac;
+          if (alvo === 'ilha_do_governo') return ctl === 'fac-gov' || ctl === 'fac-mar';
+          if (ctl === me) return false;
+          if (ctl === 'local' || ctl === 'livre' || String(ctl).startsWith('crew:')) return true;
+          return isCrew ? false : FACTION_RELATION_LADDER.indexOf(relationBetween(me, ctl)) <= FACTION_RELATION_LADDER.indexOf('rivalidade');
+        };
+        // Amostra pela semente (sem varrer as ~350 ilhas da região a cada passo).
+        const pool = islandsOfRegion(region);
+        let isl = null;
+        for (let k = 0; k < 24 && pool.length && !isl; k++) { const c0 = pool[Math.floor(rnd() * pool.length) % pool.length]; if (ok(c0)) isl = c0; }
+        if (!isl) continue;
+        t.code = isl.code; t.islandName = isl.name;
+      }
+      candidates.push(t);
+    }
+    if (!candidates.length) return null;
+    const t = candidates[0];
+    if (!FACTION_TUNING.secretMoves.includes(t.tipo) && movesInRegionWeek(t.regiao, day) >= FACTION_TUNING.movesPerRegionWeek) return { wait: 'teto da semana ' + emRegiao(t.regiao), plan: t };
+    if (!t.code && ['PATRULHA', 'BLOQUEIO'].includes(t.tipo) && milestoneRegionSoon(t.regiao, day)) return { wait: 'marco fixo perto em ' + t.regiao, plan: t };
+    const pausedUntil = Number(L.pauses[actor.id + '|' + t.regiao]) || 0;
+    if (pausedUntil >= day) return { wait: 'liderança caída em ' + t.regiao + ' até o dia ' + pausedUntil, plan: t };
+    return t;
+  }
+
+  /** Notícia (pública) ou boato (secreto) de um movimento, com atraso até o mar do capitão (14.4). */
+  function reportMove(actorName0, plan, text, publico, day, severity, kind) {
+    const here = weatherHere().region;
+    const delay = newsDelayBetweenRegions(plan.regiao, here);
+    if (publico) {
+      const mega = window.UVP_MEGA_UPGRADE;
+      if (mega && typeof mega.propagateWorldEvent === 'function') {
+        mega.propagateWorldEvent({ island: plan.islandName || (islandsOfRegion(plan.regiao)[0] || {}).name || plan.regiao, sea: plan.regiao, kind: kind || 'faccao', severity: severity || 3, faction: actorName0, title: text, skipDelayed: true });
+      } else if (Array.isArray(state.morgansNews)) {
+        state.morgansNews.unshift({ day, scope: 'acumulando', source: actorName0, headline: text, deliveryDay: day + delay, originSea: plan.regiao });
+      }
+    } else {
+      if (!Array.isArray(state.rumors)) state.rumors = [];
+      const hops = delay >= 9 ? 3 : delay >= 3 ? 2 : 1;
+      state.rumors.unshift({ day, source: actorName0, trueVersion: text, spreadVersion: pro50DistortRumor(text, hops), state: hops > 1 ? 'distorcido' : 'fresco', region: plan.regiao, deliveryDay: day + delay });
+      if (state.rumors.length > 30) state.rumors.length = 30;
+    }
+  }
+
+  function setControl(code, fac, seat, day) {
+    ensureLiving().islandControl[code] = { fac, seat: seat || null, sinceDay: day };
+  }
+
+  /** Executa o movimento e devolve {text, publico, severity, kind}. */
+  function executeMove(actor, plan, day, tx) {
+    const L = ensureLiving();
+    const rnd = rngFor(actor.id, day, 'exec|' + plan.tipo);
+    const me = actor.kind === 'crew' ? 'crew:' + actor.ref.id : actor.id;
+    const name = actor.kind === 'crew' ? cap(crewRef(actor.ref)) : actor.sheet.nome;
+    // Concordância: "Marinha dobra", "Guildas de Caçadores dobram".
+    const vb = (sing, plur) => (actor.kind !== 'crew' && actor.sheet.plural) ? plur : sing;
+    const reg = plan.regiao;
+    const T = FACTION_TUNING;
+    const span = (pair) => pair[0] + Math.floor(rnd() * (pair[1] - pair[0] + 1));
+    let text = '';
+    let severity = 3;
+    let kind = 'faccao';
+    switch (plan.tipo) {
+      case 'PATRULHA':
+        addRegionHeat(me, reg, 1);
+        text = name + ' ' + vb('dobra', 'dobram') + ' as patrulhas ' + emRegiao(reg) + '.';
+        severity = 2; kind = me === 'fac-mar' ? 'marinha' : 'faccao';
+        break;
+      case 'CARTAZ': {
+        const c = crewActors().find(x => x.id === plan.crewId);
+        if (!c) return null;
+        const before = crewBounty(c);
+        const after = bountyAfterPoster(before, crewRank(c), rnd());
+        if (isSupernova(c)) { if (c.supernovas && c.supernovas[0]) c.supernovas[0].bounty = after; } else c.bounty = after;
+        addRegionHeat('fac-hun', reg, 1);
+        text = name + ' ' + vb('sobe', 'sobem') + ' o cartaz do ' + crewRef(c) + ' para ' + formatBerries(after) + '; caçadores chegam ' + aRegiao(reg) + '.';
+        break;
+      }
+      case 'BLOQUEIO': {
+        const days = span(T.blockade.days);
+        L.blockades.unshift({ id: 'blq-' + day + '-' + me, fac: me, region: reg, fromDay: day, untilDay: day + days - 1 });
+        if (L.blockades.length > 24) L.blockades.length = 24;
+        text = name + ' ' + vb('fecha', 'fecham') + ' as rotas ' + deRegiao(reg) + ' por ' + days + ' dias; o preço sobe nos portos e a viagem demora mais.';
+        severity = 4; kind = 'bloqueio';
+        break;
+      }
+      case 'TOMADA': {
+        const cur = controllerOf(plan.code);
+        if (cur.fac === me) return null;
+        const atk = forceOf(me, reg);
+        const def = forceOf(cur.fac, reg);
+        const seat = me === 'fac-yonkou' ? (npcHash32('yonkou|' + plan.code) % 4) + 1 : null;
+        if (atk > def) {
+          setControl(plan.code, me, seat, day);
+          text = name + ' ' + vb('toma', 'tomam') + ' ' + plan.islandName + ' (' + reg + '), antes nas mãos ' + ofActor(cur.fac, cur.seat) + '.';
+          if (typeof pro50LogOffscreenClash === 'function') pro50LogOffscreenClash(text + ' Força ' + atk + ' contra ' + def + '.');
+        } else {
+          text = name + ' ' + vb('tenta', 'tentam') + ' tomar ' + plan.islandName + ' (' + reg + ') e não ' + vb('consegue', 'conseguem') + '; a ilha fica com ' + theActor(cur.fac, cur.seat) + '.';
+          if (typeof pro50LogOffscreenClash === 'function') pro50LogOffscreenClash(text + ' Força ' + atk + ' contra ' + def + '.');
+        }
+        severity = 5; kind = 'conquista';
+        break;
+      }
+      case 'PACTO':
+      case 'RUPTURA': {
+        const other = plan.facId;
+        if (!other || other === me || !sheetOf(other)) return null;
+        const before = relationBetween(me, other);
+        const after = factionRelationStep(before, plan.tipo === 'PACTO' ? 1 : -1);
+        if (after === before) return null;
+        setRelation(me, other, after);
+        text = plan.tipo === 'PACTO' ? name + ' e ' + theActor(other) + ' se aproximam: de ' + FACTION_RELATION_LABELS[before] + ' para ' + FACTION_RELATION_LABELS[after] + '.' : name + ' ' + vb('rompe', 'rompem') + ' com ' + theActor(other) + ': de ' + FACTION_RELATION_LABELS[before] + ' para ' + FACTION_RELATION_LABELS[after] + '.';
+        break;
+      }
+      case 'CACADA': {
+        const c = crewActors().find(x => x.id === plan.crewId);
+        if (!c) return null;
+        const days = span(T.huntDays);
+        L.hunts.unshift({ id: 'cac-' + day + '-' + me, fac: me, target: 'crew:' + c.id, region: reg, fromDay: day, untilDay: day + days - 1 });
+        if (L.hunts.length > 24) L.hunts.length = 24;
+        const hit = forceOf(me, reg) > forceOf('crew:' + c.id, reg);
+        if (hit) {
+          if (isSupernova(c)) c.extraMembers = Math.max(-((c.supernovas || []).length - 2), (Number(c.extraMembers) || 0) - 1); else c.members = Math.max(1, (Number(c.members) || 4) - 1);
+          if (!isSupernova(c)) c.power = Math.max(20, (Number(c.power) || 50) - 2);
+        }
+        text = name + ' ' + vb('caça', 'caçam') + ' o ' + crewRef(c) + ' ' + emRegiao(reg) + (hit ? '; o bando perde gente.' : '; o bando escapa por pouco.');
+        break;
+      }
+      case 'LEILAO': {
+        const days = span(T.auctionDays);
+        L.auctions.unshift({ id: 'lei-' + day + '-' + me, fac: me, code: plan.code, islandName: plan.islandName, region: reg, fromDay: day, untilDay: day + days - 1 });
+        if (L.auctions.length > 16) L.auctions.length = 16;
+        text = 'Leilão discreto em ' + plan.islandName + ' (' + reg + ') por ' + days + ' dias; lote raro na mesa.';
+        break;
+      }
+      case 'RECRUTAMENTO': {
+        if (actor.kind === 'crew') {
+          const c = actor.ref;
+          if (isSupernova(c)) c.extraMembers = (Number(c.extraMembers) || 0) + 1; else c.members = (Number(c.members) || 4) + 1;
+          text = cap(crewRef(c)) + ' recruta gente em ' + plan.islandName + ' (' + reg + ').';
+        } else {
+          L.people[me + '|' + reg] = (Number(L.people[me + '|' + reg]) || 0) + 2;
+          text = name + ' ' + vb('recruta', 'recrutam') + ' em ' + plan.islandName + ' (' + reg + '); famílias reclamam de quem sumiu.';
+        }
+        break;
+      }
+      case 'SABOTAGEM': {
+        if (plan.crewId) {
+          const c = crewActors().find(x => x.id === plan.crewId);
+          if (!c) return null;
+          const win = forceOf(me, reg) >= forceOf('crew:' + c.id, reg);
+          const loser = win ? c : (actor.kind === 'crew' ? actor.ref : null);
+          if (loser) { if (isSupernova(loser)) loser.extraMembers = Math.max(-((loser.supernovas || []).length - 2), (Number(loser.extraMembers) || 0) - 1); else loser.members = Math.max(1, (Number(loser.members) || 4) - 1); }
+          if (win && actor.kind === 'crew' && !isSupernova(actor.ref)) actor.ref.power = Math.min(99, (Number(actor.ref.power) || 50) + 2);
+          text = name + (win ? ' ' + vb('afunda', 'afundam') + ' um navio do ' : ' ' + vb('ataca', 'atacam') + ' o ') + crewRef(c) + ' ' + emRegiao(reg) + (win ? '.' : ' e ' + vb('leva', 'levam') + ' a pior.');
+        } else {
+          const tf = factionState(plan.facId);
+          if (!tf) return null;
+          const back = 1 + Math.floor(rnd() * 2);
+          tf.clock = Math.max(0, (Number(tf.clock) || 0) - back);
+          tf.heat = clamp((Number(tf.heat) || 0) + 1, 0, T.heatMax);
+          tf.status = statusFromHeat(tf.heat);
+          text = 'Um golpe atinge ' + theActor(tf.id) + ' ' + emRegiao(reg) + '; a agenda atrasa.';
+        }
+        break;
+      }
+      case 'PROPAGANDA':
+        text = name + ' ' + vb('espalha', 'espalham') + ' a própria versão dos fatos ' + emRegiao(reg) + '.';
+        severity = 2;
+        break;
+      case 'LEVANTE': {
+        const cur = controllerOf(plan.code);
+        const days = span(T.uprisingDays);
+        // O povo da ilha engrossa o levante: a força dos rebeldes conta essa gente a mais.
+        const win = factionLocalForce(factionRankIn(actor.sheet, reg), peopleOf(me, reg) + T.uprisingCrowd) > forceOf(cur.fac, reg);
+        L.uprisings.unshift({ id: 'lev-' + day + '-' + plan.code, fac: me, code: plan.code, islandName: plan.islandName, region: reg, fromDay: day, untilDay: day + days - 1, against: cur.fac, won: win });
+        if (L.uprisings.length > 16) L.uprisings.length = 16;
+        if (win) setControl(plan.code, 'livre', null, day);
+        text = 'Levante em ' + plan.islandName + ' (' + reg + ') contra ' + theActor(cur.fac, cur.seat) + (win ? '; o povo segura a ilha.' : '; a guarda resiste.');
+        severity = 5; kind = 'guerra';
+        break;
+      }
+      default:
+        return null;
+    }
+    const publico = !FACTION_TUNING.secretMoves.includes(plan.tipo);
+    return { text, publico, severity, kind };
+  }
+
+  function formatBerries(v) {
+    return String(Math.round(Number(v) || 0)).replace(/\B(?=(\d{3})+(?!\d))/g, '.') + ' B$';
+  }
+
+  /** Um dia de agenda para um ator (facção ou bando). */
+  function stepActor(actor, day, tx, out) {
+    const st = actor.kind === 'crew' ? crewAgenda(actor.ref) : actor.ref;
+    const seed = livingSeed();
+    const rhythm = actor.kind === 'crew' ? FACTION_TUNING.ritmo.bando : FACTION_TUNING.ritmo[actor.sheet.ritmo];
+    const heat = actor.kind === 'crew' ? 0 : Number(st.heat) || 0;
+    if (!factionTicksOn(day, seed, actor.id, rhythm, heat)) return;
+    const steps = actor.kind === 'crew' ? CREW_AGENDA : actor.sheet.metas[st.metaIdx % actor.sheet.metas.length].passos;
+    const step = steps[st.passoAtual % steps.length];
+    if (st.clock < st.maxClock) st.clock += 1;
+    if (st.clock === st.maxClock - 1 || (st.clock >= st.maxClock && !st.pending)) {
+      const p = planStep(actor, step, day);
+      st.pending = p && !p.wait ? Object.assign({ forDay: day }, p) : (p && p.plan ? Object.assign({ forDay: day, waiting: p.wait }, p.plan) : null);
+    }
+    if (st.clock < st.maxClock) return;
+    let plan = planStep(actor, step, day);
+    if (plan && plan.wait) { if (actor.kind !== 'crew') st.lastAction = 'Passo adiado: ' + plan.wait + '.'; out.waits.push({ actor: actor.id, tipo: step.tipo, wait: plan.wait }); return; }
+    const res = plan ? executeMove(actor, plan, day, tx) : null;
+    // Passo concluído (ou sem alvo possível): relógio zera e o passo seguinte entra.
+    st.clock = 0;
+    st.pending = null;
+    st.passoAtual += 1;
+    st.stepsDone = (Number(st.stepsDone) || 0) + 1;
+    st.maxClock = factionMaxClockFor(seed, actor.id, st.stepsDone);
+    if (actor.kind !== 'crew' && st.passoAtual >= steps.length) {
+      st.passoAtual = 0;
+      st.metaIdx = (st.metaIdx + 1) % actor.sheet.metas.length;
+      st.meta = actor.sheet.metas[st.metaIdx].meta;
+    }
+    if (!res) { if (actor.kind !== 'crew') st.lastAction = 'Sem alvo para ' + step.tipo + '; a agenda segue.'; return; }
+    const L = ensureLiving();
+    const name = actor.kind === 'crew' ? crewName(actor.ref) : actor.sheet.nome;
+    const rec = { day, actor: actor.id, kind: actor.kind, name, tipo: plan.tipo, regiao: plan.regiao, code: plan.code || null, alvo: plan.crewId || plan.facId || null, publico: res.publico, texto: res.text };
+    L.moves.unshift(rec);
+    if (L.moves.length > MOVE_LOG_MAX) L.moves.length = MOVE_LOG_MAX;
+    st.lastMoveDay = day;
+    if (actor.kind === 'crew') {
+      const c = actor.ref;
+      if (res.publico) L.notoriety[c.id] = (Number(L.notoriety[c.id]) || 0) + 1;
+      if (isSupernova(c)) advanceSupernovaProgress(c, day, res.text);
+    } else {
+      st.heat = clamp((Number(st.heat) || 0) + (['TOMADA', 'BLOQUEIO', 'LEVANTE', 'CACADA'].includes(plan.tipo) ? 1 : 0), 0, FACTION_TUNING.heatMax);
+      st.status = statusFromHeat(st.heat);
+      st.lastAction = 'Dia ' + day + ': ' + res.text;
+    }
+    reportMove(name, plan, res.text, res.publico, day, res.severity, res.kind);
+    if (tx) tx.queueEvent('FACTION_MOVE_DONE', { actor: actor.id, tipo: plan.tipo, regiao: plan.regiao, code: plan.code || null, publico: res.publico, day }, { sourceEngine: 'UVP_LIVING_WORLD' });
+    out.moves.push(rec);
+  }
+
+  /** Bando jovem cresce pela agenda: progresso, estágio e mar (os cartazes sobem por CARTAZ). */
+  function advanceSupernovaProgress(c, day, text) {
+    c.progressPct = Math.min(96, (Number(c.progressPct) || 18) + FACTION_TUNING.crewProgressPerStep);
+    const stage = FACTION_TUNING.crewProgressStages.find(s => c.progressPct >= s.min);
+    c.evolutionStage = stage.label;
+    const route = seaRouteRegions(c.sea);
+    const target = stage.region && route.includes(stage.region) ? stage.region : (stage.region === 'Novo Mundo' && route.includes('Grand Line') ? 'Novo Mundo' : null);
+    if (target && crewRegion(c) !== target && (target !== 'Novo Mundo' || c.progressPct >= 75)) c.region = target;
+    else if (!c.region) c.region = route[0];
+    if (!Array.isArray(c.historyLog)) c.historyLog = [];
+    c.historyLog.unshift({ day, text });
+    if (c.historyLog.length > 10) c.historyLog.length = 10;
+  }
+
+  /** Calor da facção esfria sem movimento (14.9) e o das regiões também. */
+  function coolDown(day) {
+    const k = FACTION_TUNING.heatDecayDays;
+    state.factions.forEach(f => {
+      const since = Math.max(Number(f.lastMoveDay) || 0, Number(f.lastHeatDay) || 0);
+      if (day - since >= k && f.heat > 0) { f.heat -= 1; f.lastHeatDay = day; f.status = statusFromHeat(f.heat); }
+    });
+    if (day % k === 0) {
+      const L = ensureLiving();
+      Object.keys(L.regionHeat).forEach(r => Object.keys(L.regionHeat[r]).forEach(id => { L.regionHeat[r][id] = Math.max(0, L.regionHeat[r][id] - 1); }));
+    }
+  }
+
+  /** Marcos do Chapéu de Palha que chegaram hoje (14.7): assentos, calor, relações. */
+  function stepStrawHat(day, tx, out) {
+    const L = ensureLiving();
+    const sched = strawHatSchedule(livingSeed());
+    while (L.strawHat.done < sched.length && sched[L.strawHat.done].day <= day) {
+      const m = sched[L.strawHat.done];
+      L.strawHat.done += 1;
+      const effects = STRAW_HAT_TUNING.effects[m.n] || [];
+      const lines = effects.some(e => e.text) ? [] : [m.outcome];
+      effects.forEach(e => {
+        if (e.text) lines.push(e.text);
+        if (e.op === 'heat') { const f = factionState(e.fac); if (f) { f.heat = clamp(f.heat + e.delta, 0, FACTION_TUNING.heatMax); f.status = statusFromHeat(f.heat); } addRegionHeat(e.fac, e.region, e.delta); }
+        if (e.op === 'setback') { const f = factionState(e.fac); if (f) f.clock = Math.max(0, f.clock - e.steps); }
+        if (e.op === 'people') { const sh = sheetOf(e.fac); (sh ? sh.presenca : []).forEach(r => { L.people[e.fac + '|' + r] = (Number(L.people[e.fac + '|' + r]) || 0) + e.delta; }); }
+        if (e.op === 'hq') L.hq[e.fac] = e.region;
+        if (e.op === 'pact') setRelation(e.a, e.b, factionRelationStep(relationBetween(e.a, e.b), 1));
+        if (e.op === 'seat' && e.kind === 'shichibukai') {
+          const s = (state.shichibukai || []).find(x => x.seat === e.seat);
+          if (s && s.status === 'ativo' && s.origin !== 'Jogador') { s.prevHolder = s.name; s.name = 'Vaga Aberta #' + s.seat; s.status = 'vago'; s.tier = '—'; s.origin = 'Disponível'; s.note = 'Vago desde o marco ' + m.n + ' (dia ' + day + ').'; }
+        }
+        if (e.op === 'seat' && e.kind === 'yonkou') {
+          const y = (state.yonkou || []).find(x => x.seat === e.seat);
+          if (y) { y.prevHolder = y.name; if (e.holder) { y.name = e.holder; y.status = 'ativo'; } else y.status = e.status || 'em disputa'; y.note = 'Marco ' + m.n + ' (dia ' + day + ').'; }
+        }
+      });
+      const isl = m.code ? islandByCode(m.code) : null;
+      const rec = { n: m.n, day, title: m.title, region: m.region, code: m.code, islandName: isl ? isl.name : m.region, text: lines.join(' ') };
+      L.strawHat.log.unshift(rec);
+      if (L.strawHat.log.length > 24) L.strawHat.log.length = 24;
+      reportMove('Jornal do Morgans', { regiao: m.region, islandName: rec.islandName }, 'Chapéu de Palha, ' + m.title.toLowerCase() + ': ' + lines.join(' '), true, day, 4, 'faccao');
+      if (tx) tx.queueEvent('STRAW_HAT_MILESTONE', { n: m.n, title: m.title, region: m.region, code: m.code, day }, { sourceEngine: 'UVP_LIVING_WORLD' });
+      out.milestones.push(rec);
+    }
+  }
+
+  /** Passo diário das facções e bandos (dentro da transação de advanceDays). */
+  function stepFactionsDay(day, tx) {
+    const L = ensureLivingWorld();
+    const out = { moves: [], waits: [], milestones: [] };
+    if (!L) return out;
+    // A lista de facções ou de bandos pode ter sido trocada (carga, reconstrução dos bandos jovens) depois do ensureState.
+    ensureFactions(); ensureSeats(L); ensureCrews(L);
+    stepStrawHat(day, tx, out);
+    FACTION_SHEETS.forEach(sh => { const f = factionState(sh.id); if (f) stepActor({ kind: 'faction', id: sh.id, sheet: sh, ref: f }, day, tx, out); });
+    crewActors().forEach(c => stepActor({ kind: 'crew', id: c.id, ref: c }, day, tx, out));
+    coolDown(day);
+    // Bloqueios, leilões, caçadas e levantes vencidos saem do registro ativo (o histórico fica nos movimentos).
+    ['blockades', 'auctions', 'hunts', 'uprisings'].forEach(k => { L[k] = L[k].filter(x => x.untilDay >= day - 30); });
+    return out;
+  }
+
+  // ---- Ações vindas da cena (etapa 6 liga ao diretor) ----
+
+  /** O jogador atrapalhou um passo em cena: o relógio volta 1 ou 2 casas (14.2, sabotagem). */
+  function sabotageFaction(facId, size) {
+    return runTx('Sabotagem de agenda: ' + facId, ['UVP_LIVING_WORLD'], () => {
+      ensureLivingWorld();
+      const f = factionState(facId);
+      if (!f) return { ok: false, msg: 'Facção desconhecida.' };
+      const back = FACTION_TUNING.sabotageSetback[size === 'grande' ? 'grande' : 'pequena'];
+      f.clock = Math.max(0, f.clock - back);
+      f.pending = null;
+      f.lastAction = 'Dia ' + livingDay() + ': agenda atrasada por sabotagem (' + back + ' casa' + (back > 1 ? 's' : '') + ').';
+      return { ok: true, clock: f.clock, back };
+    });
+  }
+
+  /** Muda o calor de uma facção (diplomacia do bando, olheiro). */
+  function adjustFactionHeat(facId, delta, reason) {
+    const apply = () => {
+      ensureLivingWorld();
+      const f = factionState(facId);
+      if (!f) return { ok: false, msg: 'Facção desconhecida.' };
+      f.heat = clamp((Number(f.heat) || 0) + (Number(delta) || 0), 0, FACTION_TUNING.heatMax);
+      f.status = statusFromHeat(f.heat);
+      f.lastHeatDay = livingDay();
+      if (reason) f.lastAction = 'Dia ' + livingDay() + ': ' + reason + '.';
+      return { ok: true, id: f.id, name: f.name, heat: f.heat };
+    };
+    // Dentro de outra transação, junta-se a ela (UVP_TRANSACTION_ENGINE aninha).
+    return runTx('Calor de facção: ' + facId, ['UVP_LIVING_WORLD'], apply);
+  }
+
+  /** Olheiro na rota: a facção mais presente no mar do navio fica sabendo (calor +1 ali). */
+  function sightingByTopFaction(reason) {
+    const region = weatherHere().region;
+    const top = presenceIn(region)[0];
+    if (!top) return null;
+    addRegionHeat(top.id, region, 1);
+    return adjustFactionHeat(top.id, 1, reason || 'Olheiro marcou a bandeira do bando');
+  }
+
+  /** Um rosto da facção caiu: o relógio daquela facção naquela região para até o sucessor (14.2). */
+  function pauseForLeader(facId, region, reason) {
+    const L = ensureLiving();
+    const day = livingDay();
+    const [a, b] = FACTION_TUNING.leaderPauseDays;
+    const days = a + npcHash32('pausa|' + livingSeed() + '|' + facId + '|' + region + '|' + day) % (b - a + 1);
+    L.pauses[facId + '|' + region] = day + days;
+    const f = factionState(facId);
+    if (f) f.lastAction = 'Dia ' + day + ': ' + (reason || 'liderança caída') + ' ' + emRegiao(region) + '; sucessor em ' + days + ' dias.';
+    return { facId, region, untilDay: day + days };
+  }
+
+  function onNpcDied(payload) {
+    const p = payload || {};
+    const npc = (Array.isArray(state.npcs) ? state.npcs : []).find(n => n && (n.id === p.npcId || n.name === p.npcId)) || null;
+    const keys = [p.npcId, npc && npc.id, npc && npc.name, npc && npc.bankId].filter(Boolean).map(String);
+    const hits = FACTION_SHEETS.filter(sh => sh.rostos.some(r => keys.some(k => k === r || k.startsWith(r + ' ') || r === k.split(' ')[0])));
+    if (!hits.length) return null;
+    const isl = p.locId ? islandByCode(p.locId) : null;
+    const region = isl ? regionOfPlace(isl) : (npc && npc.regionBase && REGION_DIFFICULTY.regions[npc.regionBase] ? npc.regionBase : null);
+    return hits.map(sh => pauseForLeader(sh.id, region || sh.sedeRegiao, (npc && npc.name ? npc.name : 'um líder') + ' caiu'));
+  }
+
+  /**
+   * Confronto entre dois bandos da mesma região, resolvido por força local (antigo triggerCrewClash,
+   * que sorteava). Sem par na mesma região, nada acontece.
+   */
+  function crewClash(aId, bId) {
+    ensureLivingWorld();
+    const all = crewActors();
+    let a = aId ? all.find(c => c.id === aId) : null;
+    let b = bId ? all.find(c => c.id === bId) : null;
+    if (!a || !b) {
+      const day = livingDay();
+      const pairs = [];
+      all.forEach((x, i) => all.slice(i + 1).forEach(y => { if (crewRegion(x) === crewRegion(y)) pairs.push([x, y]); }));
+      if (!pairs.length) return { ok: false, reason: 'no_pair_in_region' };
+      [a, b] = pairs[npcHash32('clash|' + livingSeed() + '|' + day) % pairs.length];
+    }
+    if (crewRegion(a) !== crewRegion(b)) return { ok: false, reason: 'different_regions' };
+    const reg = crewRegion(a);
+    const fa = forceOf('crew:' + a.id, reg);
+    const fb = forceOf('crew:' + b.id, reg);
+    const win = fa >= fb ? a : b;
+    const lose = win === a ? b : a;
+    if (isSupernova(lose)) lose.extraMembers = Math.max(-((lose.supernovas || []).length - 2), (Number(lose.extraMembers) || 0) - 1); else lose.members = Math.max(1, (Number(lose.members) || 4) - 1);
+    if (!isSupernova(win)) win.power = Math.min(99, (Number(win.power) || 50) + 2);
+    const L = ensureLiving();
+    L.notoriety[win.id] = (Number(L.notoriety[win.id]) || 0) + 1;
+    const text = cap(crewRef(win)) + ' vence o ' + crewRef(lose) + ' ' + emRegiao(reg) + ' (força ' + Math.max(fa, fb) + ' contra ' + Math.min(fa, fb) + ').';
+    if (typeof pro50LogOffscreenClash === 'function') pro50LogOffscreenClash(text);
+    return { ok: true, win, lose, region: reg, text };
+  }
+
+  /** Resumo para painel e narrador (etapa 6 usa no brief). */
+  function factionsView() {
+    ensureLivingWorld();
+    const day = livingDay();
+    return {
+      day,
+      factions: state.factions.map(f => { const sh = sheetOf(f.id); const steps = sh.metas[f.metaIdx % sh.metas.length].passos; return { id: f.id, name: f.name, tipo: f.tipo, meta: f.meta, heat: f.heat, clock: f.clock, maxClock: f.maxClock, next: steps[f.passoAtual % steps.length].tipo, pending: f.pending, lastAction: f.lastAction }; }),
+      blockades: blockadesActive(day),
+      uprisings: activeIn(ensureLiving().uprisings, day),
+      auctions: activeIn(ensureLiving().auctions, day),
+      hunts: activeIn(ensureLiving().hunts, day),
+      moves: ensureLiving().moves.slice(0, 12),
+      strawHat: { done: ensureLiving().strawHat.done, last: ensureLiving().strawHat.log[0] || null }
+    };
+  }
+
+  /** Passos que vão acontecer na ilha (14.5: a cena oferece Rumo, Risco e Preço). */
+  function imminentAt(code) {
+    ensureLivingWorld();
+    const out = [];
+    state.factions.forEach(f => { if (f.pending && f.pending.code === code && !f.pending.waiting) out.push({ actor: f.id, name: f.name, tipo: f.pending.tipo, alvo: f.pending.alvoNome || null, clock: f.clock, maxClock: f.maxClock }); });
+    crewActors().forEach(c => { if (c.ag && c.ag.pending && c.ag.pending.code === code && !c.ag.pending.waiting) out.push({ actor: c.id, name: crewName(c), tipo: c.ag.pending.tipo, clock: c.ag.clock, maxClock: c.ag.maxClock }); });
+    return out;
+  }
+
+  /** Dias a mais numa viagem por bloqueio nas regiões do caminho. */
+  function blockadeExtraDays(regions, day) {
+    const set = new Set((regions || []).filter(Boolean));
+    return blockadesActive(day).filter(b => set.has(b.region)).length * FACTION_TUNING.blockade.extraVoyageDays;
+  }
+
+  if (window.UVP_EVENT_BUS && typeof window.UVP_EVENT_BUS.on === 'function') {
+    window.UVP_EVENT_BUS.on('NPC_DIED', (evt) => uvpRunListenerTx('Mundo vivo: rosto de facção caiu', ['UVP_LIVING_WORLD'], () => onNpcDied((evt && evt.payload) || {})), { engine: 'UVP_LIVING_WORLD', priority: 70 });
+  } else {
+    (window.UVP_BUS_PENDING_SUBSCRIPTIONS = window.UVP_BUS_PENDING_SUBSCRIPTIONS || []).push((bus) => bus.on('NPC_DIED', (evt) => uvpRunListenerTx('Mundo vivo: rosto de facção caiu', ['UVP_LIVING_WORLD'], () => onNpcDied((evt && evt.payload) || {})), { engine: 'UVP_LIVING_WORLD', priority: 70 }));
+  }
+
   function stepLivingDayStart(day, tx) {
-    return { weather: stepWeatherDay(day, tx) };
+    return { weather: stepWeatherDay(day, tx), factions: stepFactionsDay(day, tx) };
   }
 
   window.UVP_LIVING_WORLD = Object.freeze({
-    version: '1.0.0',
+    version: '1.1.0',
     weatherIn,
     weatherHere,
     forecastHere,
     portClosedIn,
-    stepDayStart: stepLivingDayStart
+    stepDayStart: stepLivingDayStart,
+    ensure: ensureLivingWorld,
+    relationBetween,
+    controllerOf,
+    forceOf,
+    presenceIn,
+    blockadeOn,
+    blockadesActive,
+    blockadeExtraDays,
+    factionsView,
+    imminentAt,
+    sabotageFaction,
+    adjustFactionHeat,
+    sightingByTopFaction,
+    pauseForLeader,
+    crewClash,
+    milestoneGuardedIslands: (day) => Array.from(guardedIslands(day || livingDay())),
+    strawHatSchedule: () => strawHatSchedule(livingSeed())
   });
 
   // ---------------------------------------------------------------------------
