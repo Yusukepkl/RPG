@@ -232,7 +232,9 @@ await test('1. buildLiveNarrativeContext lê motores reais e exclui rigorosament
 await test('2. Cena gerada reflete NPCs vivos, ferimentos reais e manchetes sem jamais mencionar NPC morto', () => {
   vm.runInContext(`
     addInjury('Capitão', 'Cicatriz no ombro esquerdo', { part: 'ombro', severity: 'permanente' });
-    window.UVP_WORLD_SIM.pushHeadline(1, 'mundo', 'teste', 'Bloqueio alfandegário altera rotas no East Blue');
+    window.UVP_WORLD_SIM.pushHeadline(1, 'East Blue', 'Jornal do Morgans', 'Bloqueio alfandegário altera rotas no East Blue', { tipo: 'faccao-ataque', severity: 7 });
+    // O jornal chega no dia seguinte, numa edição (Pacote V, etapa 4): a cena só conta o que o capitão leu.
+    window.UVP_WORLD_SIM.advanceDays(1, 'jornal chega');
   `, sb);
   const res = sb.advanceScene('Observar movimentação das docas', 'O capitão analisa o porto atento.', { silentRender: true });
   assert.equal(res.ok, true);

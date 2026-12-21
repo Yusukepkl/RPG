@@ -167,15 +167,6 @@ const VOICE_POOL = [
   { actor: 'César Alencar', timbre: 'Masculina profunda' }
 ];
 
-const WORLD_TICK_EVENTS = [
-  { fac: 'Marinha', headline: 'Esquadra da Marinha reforça fiscalização em rotas de estreito após sumiço de carga.', distTrue: 'Patrulha investiga contrabando interno.', distSpread: 'Boatos dizem que há um novo caçador de piratas na área.', ecoItem: 'Sal e conserva', ecoDelta: 8 },
-  { fac: 'Ordem dos Selos (Shinobi)', headline: 'Mercadores relatam símbolos de selo em caixas seladas vindas de uma ilha nebulosa.', distTrue: 'Mensageiros shinobi cobram passagem discreta.', distSpread: 'Dizem que ninjas podem sumir com um navio inteiro na névoa.', ecoItem: 'Papel e tinta selada', ecoDelta: 10 },
-  { fac: 'Convento das Maldições (Jujutsu)', headline: 'Porto antigo fecha cais ao anoitecer por relatos de névoa escura e desaparecimentos.', distTrue: 'Energia amaldiçoada vaza de uma relíquia costeira.', distSpread: 'Marinheiros juram que o porto foi amaldiçoado por uma Akuma no Mi proibida.', ecoItem: 'Ervas e remédios', ecoDelta: 14 },
-  { fac: 'Ordens do Grimório (Black Clover)', headline: 'Leilão clandestino menciona um livro sem título encontrado num naufrágio.', distTrue: 'Grimório danificado circula entre coletores.', distSpread: 'Falam em magia capaz de cortar metal de navio de guerra.', ecoItem: 'Pergaminhos e peças', ecoDelta: 12 },
-  { fac: 'Caçadores de Recompensa', headline: 'Três caçadores independentes se juntam para rastrear bandos recém-formados nos Blues.', distTrue: 'Rastreamento por dívida e aviso de taverna.', distSpread: 'Dizem que o Governo Mundial dobrou as taxas de captura.', ecoItem: 'Munição e ferro', ecoDelta: 6 },
-  { fac: 'Instituto dos Despertos (X-Men)', headline: 'Navios fogem de um atol isolado onde surgiram jovens com traços físicos incomuns.', distTrue: 'Comunidade mutante tenta sobreviver longe da Marinha.', distSpread: 'Tavernas chamam o lugar de ilha dos monstros.', ecoItem: 'Tecido e madeira', ecoDelta: 5 }
-];
-
 const RANDOM_EVENTS_POOL = [
   // Eventos comuns / ativos no dia a dia do mar (combate, inimigo, tripulante, aliado)
   { kind: 'combate', weight: 26, label: 'Combate', title: 'Choque curto sem dados', desc: 'Um bote hostil ou patrulha menor cruza a rota e exige resposta imediata.', effect: (st) => { if (st.currentScene) { st.currentScene.combatState = { active: true, enemy: 'Escolta menor hostil', position: 'Flanco de bombordo, distância curta', cover: 'Amurada e caixotes', bodyCost: 'Cansaço leve e arranhões', escapePrice: 'Soltar vela e deixar rastro' }; } st.meta.hull = Math.max(20, st.meta.hull - 3); st.meta.berries += 4000; return 'Combate curto registrado (+4.000 B$ de saque, -3% casco)'; } },
@@ -2018,6 +2009,15 @@ const UVP_SLICES = (function createUvpSlices() {
     if (pe) ['priceIndex', 'tariffPct', 'scarceGood', 'abundantGood'].forEach(f => viewAccessor(pe, f, () => (typeof portEcologyViewFor === 'function') ? portEcologyViewFor(target, f) : (f === 'priceIndex' ? 1 : '')));
   }
 
+  // --- Jornal e recompensa (Pacote V, etapa 4): o dono é o mundo vivo (state.morgansNews, a lista
+  // única de notícias, e os cartazes BNT em enginesV6.living.posters). A recompensa total e as
+  // manchetes antigas do Relógio Mundial viram leitura.
+  function installPress(target) {
+    viewAccessor(target.meta, 'totalBounty', () => (typeof playerBountyViewFor === 'function') ? playerBountyViewFor(target) : 0);
+    const ws = pick(target, ['enginesV6', 'worldSim']);
+    if (ws) viewAccessor(ws, 'headlines', () => (typeof headlinesViewFor === 'function') ? headlinesViewFor(target) : []);
+  }
+
   /**
    * Instala todos os espelhos que já têm dono no estado. Idempotente e barato: roda no boot, no
    * ensureState dos motores, depois de carregar save e depois de rollback de transação.
@@ -2033,6 +2033,7 @@ const UVP_SLICES = (function createUvpSlices() {
     installWeather(target);
     installLiving(target);
     installEconomy(target);
+    installPress(target);
     return true;
   }
 
@@ -2072,6 +2073,11 @@ const UVP_SLICES = (function createUvpSlices() {
       const key = name.split('.').pop();
       const d = holder ? Object.getOwnPropertyDescriptor(holder, key) : null;
       out.push({ slice: 'economia', owner: 'enginesV6.econ + islandMarketView', mirror: name, active: Boolean(d && d.get && d.get[MARK]) });
+    });
+    [['meta.totalBounty', t.meta], ['enginesV6.worldSim.headlines', pick(t, ['enginesV6', 'worldSim'])]].forEach(([name, holder]) => {
+      const key = name.split('.').pop();
+      const d = holder ? Object.getOwnPropertyDescriptor(holder, key) : null;
+      out.push({ slice: 'jornal', owner: 'state.morgansNews + enginesV6.living.posters', mirror: name, active: Boolean(d && d.get && d.get[MARK]) });
     });
     return out;
   }

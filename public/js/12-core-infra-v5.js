@@ -153,6 +153,9 @@
     NATURAL_DISASTER: ev('UVP_LIVING_WORLD', ['region', 'kind', 'name', 'day', 'untilDay'], [], 'Frente extrema (ciclone) fechou os portos de uma região.'),
     FACTION_MOVE_DONE: ev('UVP_LIVING_WORLD', ['actor', 'tipo', 'regiao', 'code', 'publico', 'day'], [], 'Uma facção ou um bando concluiu um passo da agenda (seção 14.3 de faccoes-e-bandos).'),
     STRAW_HAT_MILESTONE: ev('UVP_LIVING_WORLD', ['n', 'title', 'region', 'code', 'day'], [], 'Um marco do Chapéu de Palha aconteceu no relógio do mundo.'),
+    NEWS_EDITION_DELIVERED: ev('UVP_LIVING_WORLD', ['edition', 'day', 'region', 'items', 'leadId'], [], 'Uma edição do jornal chegou ao navio (até 6 notícias, metade do mundo).'),
+    DEED_RECORDED: ev('UVP_LIVING_WORLD', ['id', 'kind', 'code', 'region', 'witnessed', 'day'], [], 'Ato do bando do jogador registrado (só vira consequência quando alguém viu).'),
+    BOUNTY_ISSUED: ev('UVP_LIVING_WORLD', ['posterId', 'alvo', 'valor', 'valorAntigo', 'day'], [], 'Cartaz BNT emitido ou valor novo de cartaz do bando do jogador.'),
     ISLAND_CHANGED: ev('UVP_NARRATOR', ['code', 'locId', 'name', 'sea'], ['UVP_VECTOR_MEMORY'], 'O navio chegou a outra ilha do atlas.'),
     ISLAND_DESTROYED: ev('UVP_CAUSALITY_ENGINE', ['locId', 'day'], ['UVP_WORLD_SYNC', 'UVP_LOCATION_PRESENCE_ENGINE', 'UVP_PROCEDURAL_ENGINE', 'UVP_VECTOR_MEMORY'], 'Ilha destruída (destino interditado).'),
     VOYAGE_DEPARTED: ev('UVP_VOYAGE_ENGINE', ['fromLocId', 'toLocId', 'fromCode', 'toCode', 'days'], ['UVP_VECTOR_MEMORY'], 'O navio zarpou.'),
@@ -834,7 +837,10 @@
           window.UVP_SOCIAL_MEMORY.logSocialEvent({ kind: 'traicao', actorId: npcId, locationId: locId, witnessed: true, weight: -20, note: 'Morte registrada: ' + causeText });
         }
         if (window.UVP_WORLD_SIM) {
-          window.UVP_WORLD_SIM.pushHeadline(day, locId, 'Boletim de Óbito', npcId + ' caiu em ' + locId + ' (' + causeText + ').');
+          const lw = window.UVP_LIVING_WORLD;
+          const who = lw ? lw.newsNameOf(npcId) : npcId;
+          const where = lw ? lw.newsNameOf(locId) : locId;
+          window.UVP_WORLD_SIM.pushHeadline(day, locId, 'Folha do porto', who + ' morre em ' + where + '.', { tipo: 'crime-comum', island: where, verdade: who + ' caiu em ' + where + ' (' + causeText + ').', severity: 3 });
         }
         if (window.UVP_DIRECTOR_ENGINE) {
           window.UVP_DIRECTOR_ENGINE.recordBeat('politica', 16);
@@ -892,7 +898,8 @@
         }
         syncIslandDestruction(locId, { day, causeText });
         if (window.UVP_WORLD_SIM) {
-          window.UVP_WORLD_SIM.pushHeadline(day, locId, 'Catástrofe', locId + ' devastada (' + causeText + '). Sobreviventes evacuados.');
+          const where = window.UVP_LIVING_WORLD ? window.UVP_LIVING_WORLD.newsNameOf(locId) : locId;
+          window.UVP_WORLD_SIM.pushHeadline(day, locId, 'Governo Mundial', 'Tragédia em ' + where + ': ilha devastada, sobreviventes evacuados', { tipo: 'catastrofe-culpa', island: where, verdade: where + ' devastada (' + causeText + ').', severity: 8 });
         }
         if (window.UVP_DIRECTOR_ENGINE) window.UVP_DIRECTOR_ENGINE.recordBeat('respiro', 24);
         const root = recordCause({ type: 'ISLAND_DESTROYED', label: 'Destruição de ' + locId, worldDay: day, entities: [locId], engines: ['UVP_WORLD_SIM', 'UVP_ECON_ENGINE', 'UVP_NPC_BRAIN', 'UVP_VOYAGE_ENGINE'], changes: { relocated, closed: true } });
@@ -947,7 +954,8 @@
           techniqueId: p.techniqueId || 'TEC-001',
           attackerSystem: p.attackerSystem || 'SYS-008',
           defenderSystem: p.defenderSystem || 'SYS-001',
-          cancelPower: Boolean(p.cancelPower)
+          cancelPower: Boolean(p.cancelPower),
+          naval: true
         });
         window.UVP_CRAFT_ENGINE.applyWear('hull', 6);
         const soc = window.UVP_SOCIAL_MEMORY.logSocialEvent({ kind: 'traicao', actorId: p.defenderId || 'NPC-004', locationId: locId, witnessed: true, weight: -14, note: 'Hostilidade naval contra ' + orgId });
@@ -955,7 +963,10 @@
         v6.econ.contrabandHeat = Math.min(100, v6.econ.contrabandHeat + 12);
         const port = window.UVP_ECON_ENGINE.ensureIslandRecord(locId);
         if (port) port.inspectionRiskPct = Math.min(95, port.inspectionRiskPct + 15);
-        window.UVP_WORLD_SIM.pushHeadline(day, locId, 'Almirantado', 'Ataque contra embarcação ligada a ' + orgId + ' eleva patrulha em ' + locId + '.');
+        // A vitória vira ato do bando no resolvedor (afundar navio da Marinha); o ataque em si faz o posto reforçar a patrulha.
+        const lwN = window.UVP_LIVING_WORLD;
+        const whereN = lwN ? lwN.newsNameOf(locId) : locId;
+        window.UVP_WORLD_SIM.pushHeadline(day, locId, 'QG da Marinha', 'Marinha reforça patrulhas em ' + whereN + ' depois de ataque a navio', { tipo: 'marinha-comando', island: whereN, aboutPlayer: true, verdade: 'O bando atacou uma embarcação ligada a ' + (lwN ? lwN.newsNameOf(orgId) : orgId) + ' perto de ' + whereN + '.', severity: 4 });
         const root = recordCause({ type: 'NAVAL_ATTACK', label: 'Ataque naval contra ' + orgId, worldDay: day, entities: [orgId, locId], engines: ['UVP_COMBAT_RESOLVER', 'UVP_CRAFT_ENGINE'], changes: { physicalDamage: cbt.result.physicalDamageApplied } });
         recordCause({ parentId: root.node.id, causeId: root.node.id, type: 'SOCIAL_AND_ECON', label: 'Rep. local e fiscalização naval alteradas em ' + locId, worldDay: day, entities: [orgId, locId], engines: ['UVP_SOCIAL_MEMORY', 'UVP_ECON_ENGINE', 'UVP_WORLD_SIM'] });
         tx.queueEvent('NAVAL_ATTACK_RESOLVED', { orgId, locId, physicalDamage: cbt.result.physicalDamageApplied, day }, { sourceEngine: 'UVP_CAUSALITY_ENGINE' });

@@ -141,7 +141,6 @@
     const day = state.worldDay || 1;
     const islandName = ev.island || (state.currentIsland && state.currentIsland.name) || (state.meta && state.meta.location) || 'Ilha Inicial';
     const originSea = ev.sea || (state.currentIsland && state.currentIsland.sea) || 'East Blue';
-    const targetSea = (state.currentIsland && state.currentIsland.sea) || (state.meta && state.meta.startingSea) || 'East Blue';
     const severity = Math.max(1, Math.min(10, Number(ev.severity) || 3));
     const title = String(ev.title || ev.headline || 'Movimento no oceano');
     const detail = String(ev.detail || ev.summary || title);
@@ -208,22 +207,14 @@
       }
     }
 
-    // 7. Morgans News with realistic sea delivery delay (UVP_WORLD.estimateNewsDelayDays)
-    const delayDays = (window.UVP_WORLD && typeof window.UVP_WORLD.estimateNewsDelayDays === 'function')
-      ? window.UVP_WORLD.estimateNewsDelayDays(originSea, targetSea)
-      : (originSea === targetSea ? 1 : 4);
+    // 7. Jornal: a notícia entra na lista única do mundo vivo (UVP_LIVING_WORLD.publishNews, Pacote V),
+    // com fonte, tipo, viés, peso e o atraso do mar até o navio; chega numa edição do dia.
+    const lw = window.UVP_LIVING_WORLD;
+    const news = (ev.noNews !== true && lw && typeof lw.publishNews === 'function')
+      ? lw.publishNews({ day, tipo: ev.newsTipo || WORLD_KIND_NEWS_TIPO[kind] || 'bando-famoso', code: ev.code || null, region: originSea, island: islandName, headline: title, verdade: detail, severity, fama: ev.fama })
+      : null;
+    const delayDays = news && news.deliveryDay ? news.deliveryDay - news.day : 0;
     const sameIsland = islandName.toLowerCase() === String((state.currentIsland && state.currentIsland.name) || (state.meta && state.meta.location) || '').toLowerCase();
-    const deliveryDay = sameIsland ? day : day + delayDays;
-    if (!Array.isArray(state.morgansNews)) state.morgansNews = [];
-    state.morgansNews.unshift({
-      day,
-      scope: sameIsland ? 'entregue' : 'acumulando',
-      source: ev.faction || originSea,
-      headline: title,
-      deliveryDay,
-      originSea
-    });
-    if (state.morgansNews.length > 30) state.morgansNews.length = 30;
 
     // 8. Captain knowledge strictly gated by physical proximity or news delivery
     if (sameIsland || (ev.delivered === true)) {
@@ -255,16 +246,7 @@
   function stepAutonomousWorld(sourceLabel) {
     ensureMegaState();
     const day = state.worldDay || 1;
-    // Deliver Morgans editions whose realistic travel delay has elapsed
-    safeArray(state.morgansNews).forEach(n => {
-      if (n && n.scope === 'acumulando' && typeof n.deliveryDay === 'number' && n.deliveryDay <= day) {
-        n.scope = 'entregue';
-        const sig = hashText('news|' + n.day + '|' + n.headline);
-        if (!state.captainKnowledge.some(k => k.sig === sig)) {
-          state.captainKnowledge.unshift({ sig, day, source: 'Jornal do Morgans', fact: n.headline });
-        }
-      }
-    });
+    // O jornal é entregue em edições pelo mundo vivo (UVP_LIVING_WORLD.deliverEdition, Pacote V).
     // Os eventos de mar vêm dos movimentos de facção e bando (UVP_LIVING_WORLD, Pacote V), não de sorteio.
     return { ok: true, sourceLabel: sourceLabel || 'pulse', day };
   }

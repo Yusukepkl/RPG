@@ -2546,7 +2546,7 @@ function renderMecanicas() {
     const res = runUiTx({
       name: 'Compra Mercado Negro (' + lotPreview.item + ')',
       idempotencyKey: 'bm-buy-' + lotId,
-      engines: ['UVP_ECON_ENGINE', 'UVP_CRAFT_ENGINE', 'UVP_WORLD_SYNC'],
+      engines: ['UVP_ECON_ENGINE', 'UVP_CRAFT_ENGINE', 'UVP_WORLD_SYNC', 'UVP_LIVING_WORLD'],
       resources: ['player:berries', 'market:' + lotId],
       execute: (tx) => {
         if (!isAtBlackMarket()) return { ok: false, msg: 'Você não está em um Mercado Negro!' };
@@ -2560,6 +2560,8 @@ function renderMecanicas() {
         state.reputationAxes.streetCred += 2;
         state.blackMarketLots.splice(idx, 1);
         addLedger('MERCADO', `Compra clandestina: ${lot.item} (${fmtBerries(lot.price)}).`);
+        // O balcão sabe quem comprou: a nota com a Rede do Lacre sobe quando a notícia chega a ela.
+        if (typeof window !== 'undefined' && window.UVP_LIVING_WORLD) window.UVP_LIVING_WORLD.recordDeed({ kind: 'mercado-negro', key: lot.id });
         if (typeof window !== 'undefined' && window.UVP_CAUSALITY_ENGINE) {
           window.UVP_CAUSALITY_ENGINE.recordCause({ type: 'BLACK_MARKET_PURCHASE', label: `Mercado Negro: ${lot.item} (-${lot.price} B$)`, worldDay: state.worldDay || 1, entities: [lot.id], engines: ['UVP_ECON_ENGINE', 'UVP_WORLD_SYNC'] });
         }

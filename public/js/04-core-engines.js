@@ -6,12 +6,10 @@
  * UVP_WORLD_SIM.advanceDays (módulo 11), uma vez por dia, dentro da transação dele.
  * @param {string} sourceLabel origem do avanço (ex.: 'automático', 'cena 12', 'Mesa Mestre')
  * @param {object|null} tx transação corrente (para enfileirar eventos no UVP_EVENT_BUS)
- * @returns {{ok: boolean, worldDay: number, fac: string, triggeredRandom?: boolean}}
+ * @returns {{ok: boolean, worldDay: number, triggeredRandom?: boolean}}
  */
 function stepLivingWorldDay(sourceLabel = 'manual', tx = null) {
   enforceLockedAges();
-  // Pick a random faction/culture event
-  const ev = WORLD_TICK_EVENTS[(state.worldDay + state.factions.length) % WORLD_TICK_EVENTS.length];
 
   // Facções e bandos andam pela agenda no relógio único (UVP_LIVING_WORLD.stepDayStart, Pacote V):
   // relógio pela fórmula da seção 14.2, movimentos com efeito real, assentos só por marco.
@@ -33,24 +31,8 @@ function stepLivingWorldDay(sourceLabel = 'manual', tx = null) {
     lc.status = gained ? `Recrutou ${actor} (${lc.members} trip.).` : `Perdeu ${actor} (${lc.members} trip.).`;
   }
 
-  // Accumulate Morgans Newspaper (never delivered instantly unless player opens/delivers)
-  state.morgansNews.unshift({
-    day: state.worldDay,
-    scope: 'acumulando',
-    source: ev.fac,
-    headline: ev.headline
-  });
-  if (state.morgansNews.length > 25) state.morgansNews.length = 25;
-
-  // Rumor Distortion (true version vs spread version)
-  state.rumors.unshift({
-    day: state.worldDay,
-    source: ev.fac,
-    trueVersion: ev.distTrue,
-    spreadVersion: ev.distSpread,
-    state: 'distorcido'
-  });
-  if (state.rumors.length > 15) state.rumors.length = 15;
+  // Jornal e boatos do mundo nascem dos movimentos reais de facção e bando, do tempo e dos atos do
+  // bando (UVP_LIVING_WORLD: publishNews e edições, Pacote V). Não há mais manchete de lista fixa.
 
   // Preços: state.economy é leitura do mercado da ilha atual (UVP_ECON_ENGINE, economia viva do Pacote V).
 
@@ -61,12 +43,11 @@ function stepLivingWorldDay(sourceLabel = 'manual', tx = null) {
       const ret = living[state.worldDay % living.length];
       ret.lastSeenDay = state.worldDay;
       ret.memoryNote = `Sinal de retorno no Dia ${state.worldDay} (relação: ${ret.relation || 'neutro'}).`;
-      state.morgansNews.unshift({
-        day: state.worldDay,
-        scope: 'acumulando',
-        source: 'Memória / Rumor',
-        headline: `${ret.name} (${ret.relation || 'neutro'}) voltou a ser visto em circulação — pessoa do passado ainda viva.`
-      });
+      // Volta de gente conhecida é boato de cais, não jornal.
+      if (!Array.isArray(state.rumors)) state.rumors = [];
+      const seen = `${ret.name} voltou a ser visto pelos cais.`;
+      state.rumors.unshift({ day: state.worldDay, source: 'Conversa de cais', trueVersion: seen, spreadVersion: seen, state: 'fresco' });
+      if (state.rumors.length > 30) state.rumors.length = 30;
       addLedger('MEMÓRIA', `Retorno possível detectado (vivo): ${ret.name} [${ret.relation || 'neutro'}].`);
     }
   }
@@ -102,7 +83,7 @@ function stepLivingWorldDay(sourceLabel = 'manual', tx = null) {
         sec.risk = Math.min(100, (sec.risk || 10) + 5);
         if (sec.risk >= 100) {
           sec.leaked = true;
-          state.morgansNews.unshift({ day: state.worldDay, scope: 'acumulando', source: 'Vazamento', headline: `Segredo vazado no mar: ${sec.title}` });
+          if (typeof window !== 'undefined' && window.UVP_LIVING_WORLD) window.UVP_LIVING_WORLD.publishNews({ tipo: 'segredo-vazado', fonte: 'Panfleto', fields: { segredo: sec.title }, verdade: sec.title, severity: 4 });
           addLedger('SEGREDO', `VAZOU: "${sec.title}" chegou ao Jornal do Morgans.`);
         }
       }
@@ -156,7 +137,7 @@ function stepLivingWorldDay(sourceLabel = 'manual', tx = null) {
         type: 'WORLD_PULSE',
         label: `Pulso do Mundo Dia ${state.worldDay} (${sourceLabel})`,
         worldDay: state.worldDay || 1,
-        entities: [ev.fac || 'WORLD'],
+        entities: ['WORLD'],
         engines: ['UVP_WORLD_SIM', 'UVP_SYSTEMIC_ENGINES', 'UVP_ENGINES_V6']
       });
     }
@@ -179,11 +160,11 @@ function stepLivingWorldDay(sourceLabel = 'manual', tx = null) {
   // Occasional autonomous random event during world tick
   if (state.worldDay % 3 === 0) {
     triggerRandomLivingEvent('mundo vivo');
-    return { ok: true, worldDay: state.worldDay, triggeredRandom: true, fac: ev.fac };
+    return { ok: true, worldDay: state.worldDay, triggeredRandom: true };
   }
 
-  addLedger('MUNDO', `Dia ${state.worldDay} (${sourceLabel}): ${ev.fac} avançou; notícia acumulada no Morgans e rumor distorcido.`);
-  return { ok: true, worldDay: state.worldDay, fac: ev.fac };
+  addLedger('MUNDO', `Dia ${state.worldDay} (${sourceLabel}): o mundo andou um dia.`);
+  return { ok: true, worldDay: state.worldDay };
 }
 
 /**

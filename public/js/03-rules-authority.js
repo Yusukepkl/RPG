@@ -2602,11 +2602,10 @@ function purgeFictionalTestScenes() {
     return diff === 0 ? 1 : diff === 1 ? 4 : 9;
   }
 
+  /** Faixa da reputação com uma facção: leitura de factionStanding (módulo 02, faccoes-e-bandos 13.1). */
   function getFactionPerk(repScore) {
-    const s = UVP.utils.clamp(Number(repScore) || 0, -100, 100);
-    if (s >= 50) return { tier: 'Aliado (+50)', discountPct: 15, alertLevel: 'baixo' };
-    if (s <= -50) return { tier: 'Hostil (-50)', discountPct: -25, alertLevel: 'alto' };
-    return { tier: 'Neutro', discountPct: 0, alertLevel: 'normal' };
+    const st = factionStanding(repScore);
+    return { tier: st.label, standing: st.id, discountPct: Math.round((1 - st.priceMult) * 100), alertLevel: st.alert };
   }
 
   function calcLocalPrice(basePrice, tension = _globalTension, blockade = false) {
@@ -2877,22 +2876,18 @@ function purgeFictionalTestScenes() {
   });
 
   // ---------------- BLOCK 18: UVP_PROG ----------------
+  // Escala única de fama: getCrewPhaseByBounty (módulo 02), a mesma do jornal (jornal-e-cartazes, 5).
   const BOUNTY_PHASES = Object.freeze([
-    { min: 0, label: 'Desconhecido' },
-    { min: 100000, label: 'Rumor' },
-    { min: 5000000, label: 'Procurado Local' },
+    { min: 0, label: 'Novato do Porto' },
+    { min: 10000000, label: 'Bando Conhecido' },
     { min: 50000000, label: 'Ameaça Regional' },
-    { min: 300000000, label: 'Lenda' }
+    { min: 150000000, label: 'Nome dos Mares' },
+    { min: 500000000, label: 'Lenda' }
   ]);
   const ARC_ENDINGS = Object.freeze(['Triunfo', 'Custo Alto', 'Empate', 'Retirada', 'Revelação']);
 
   function classifyBountyPhase(berries) {
-    const b = Math.max(0, Number(berries) || 0);
-    let label = BOUNTY_PHASES[0].label;
-    for (const p of BOUNTY_PHASES) {
-      if (b >= p.min) label = p.label;
-    }
-    return label;
+    return getCrewPhaseByBounty(Math.max(0, Number(berries) || 0));
   }
 
   function calcGroupMaturity(sceneCount, completedArcs = 0) {

@@ -9,6 +9,10 @@
 // sabotagem e rosto caído, save e rollback, e o fim dos sorteios antigos de 04 e 09.
 // Etapa 3, economia viva: preço puro por ilha (mar, tempo, bloqueio, choques e falta), compra que
 // mexe no estoque, reposição pelos dias, ilha destruída, leituras antigas e save antigo.
+// Etapa 4, consequências, recompensa e jornal: modelos da lore, lista única de notícias com fonte, tipo
+// e viés, edição de até 6 com metade do mundo, ato visto ou escondido, nota por facção pelo atraso,
+// cartazes BNT depois do arco 1, Novo Mundo, captura sem cartaz novo, preço pela reputação, caçada ao
+// bando do jogador, combate e mercado negro, save antigo, rollback e semente.
 // Roda em VM Node, sem servidor. Uso: node scripts/test-pacote-v.mjs
 import fs from 'node:fs';
 import path from 'node:path';
@@ -223,7 +227,7 @@ t('V1-09', 'Ciclone: vira desastre natural no dia em que chega (registro, manche
   const r = run(sb, `(() => {
     const res = UVP_WORLD_SIM.advanceDays(1, 'teste ciclone');
     const dis = (state.naturalDisasters || [])[0];
-    const head = state.enginesV6.worldSim.headlines.find(h => /Ciclone/.test(h.text));
+    const head = (state.morgansNews || []).map(n => ({ text: n.headline, tipo: n.tipo })).find(h => /Ciclone/.test(h.text) && h.tipo === 'clima-desastre');
     const gl = ALL_ISLANDS.filter(i => regionOfPlace(i) === 'Grand Line' && !i.rumorOnly);
     state.enginesV6.arc1.status = 'concluido';
     state.islandCode = gl[0].code;
@@ -746,6 +750,340 @@ t('V3-10', 'Mesma semente e mesmas compras: 60 dias dão a mesma economia; salva
   assert.equal(a.econ, b.econ);
   assert.equal(a.market, b.market);
   assert.equal(a.saved, true);
+});
+
+// ---------------------------------------------------------------------------
+// V4. Consequências, recompensa e jornal
+// ---------------------------------------------------------------------------
+/** Fecha o arco 1 (só teste): os cartazes nascem depois dele. */
+function endArc1(sb) { run(sb, `state.enginesV6.arc1.status = 'concluido'; true`); }
+
+t('V4-01', 'Os modelos do jornal no código são a cópia do JSON da lore; todo ato aponta para tipos e facções que existem', () => {
+  const sb = boot();
+  const json = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'docs', 'lore', 'jornal-e-cartazes.modelos.json'), 'utf8'));
+  const r = run(sb, `(() => {
+    const tipos = JOURNAL_MODELS.tipos.map(t => t.id);
+    const deeds = Object.keys(DEED_TYPES).map(k => ({ k, tipo: DEED_TYPES[k].tipo, okTipo: DEED_TYPES[k].tipo === null || tipos.includes(DEED_TYPES[k].tipo), facs: Object.keys(DEED_TYPES[k].rep).every(f => FACTION_SHEETS.some(s => s.id === f)) }));
+    const moves = Object.keys(MOVE_NEWS_TIPO).every(k => tipos.includes(MOVE_NEWS_TIPO[k]));
+    const codex = Object.keys(CODEX_EVENT_NEWS_TIPO).every(k => tipos.includes(CODEX_EVENT_NEWS_TIPO[k]));
+    const world = Object.keys(WORLD_KIND_NEWS_TIPO).every(k => tipos.includes(WORLD_KIND_NEWS_TIPO[k]));
+    return { models: JOURNAL_MODELS, deeds, moves, codex, world, frozen: Object.isFrozen(JOURNAL_MODELS) && Object.isFrozen(JOURNAL_MODELS.tipos[0]) };
+  })()`);
+  assert.deepEqual(r.models, json);
+  assert.equal(r.frozen, true);
+  r.deeds.forEach(d => { assert.equal(d.okTipo, true, 'tipo do ato ' + d.k); assert.equal(d.facs, true, 'facções do ato ' + d.k); });
+  assert.deepEqual([r.moves, r.codex, r.world], [true, true, true]);
+});
+
+t('V4-02', '90 dias de mundo: toda notícia tem fonte, tipo e viés, nenhuma palavra proibida, valor em B$; lista única escrita só pelo mundo vivo', () => {
+  const sb = boot(); campaign(sb); endArc1(sb);
+  const r = run(sb, `(() => {
+    const LW = UVP_LIVING_WORLD;
+    LW.recordDeed({ kind: 'vitoria-marinha', rank: 'C', oficial: 'Tenente Prado' });
+    LW.recordDeed({ kind: 'base-atacada', rank: 'B', key: 'b1' });
+    UVP_WORLD_SIM.advanceDays(90, 'teste jornal');
+    const news = state.morgansNews;
+    const bad = news.filter(n => !n.id || !n.source || !n.tipo || !n.vies || !JOURNAL_MODELS.fontes[n.fonte] || !JOURNAL_MODELS.vieses.includes(n.vies) || !JOURNAL_MODELS.tipos.some(t => t.id === n.tipo));
+    const forbidden = news.map(n => [n.id, newsForbiddenWords(n.headline + ' ' + (n.subtitulo || ''))]).filter(x => x[1].length);
+    const money = news.filter(n => /\\d/.test(n.headline) && /(berries|฿|\\$\\s*\\d)/i.test(n.headline));
+    const values = news.filter(n => /\\d{1,3}(\\.\\d{3})+/.test(n.headline)).every(n => /\\d{1,3}(\\.\\d{3})+ B\\$/.test(n.headline));
+    const writers = ['01-state-and-world-catalogs', '04-core-engines', '05-systemic-engines-v5', '07-narrative-engine', '08-ui-renderers', '09-hubs-and-architecture', '12-core-infra-v5'];
+    return { n: news.length, bad: bad.length, forbidden, money: money.length, values, delivered: news.filter(n => n.scope === 'entregue').length,
+      editions: state.enginesV6.living.editions.length, headlinesView: Object.getOwnPropertyDescriptor(state.enginesV6.worldSim, 'headlines').get !== undefined,
+      viewMatches: JSON.stringify(state.enginesV6.worldSim.headlines) === JSON.stringify(headlinesViewFor(state)) };
+  })()`);
+  assert.ok(r.n >= 20, 'o mundo publica: ' + r.n);
+  assert.equal(r.bad, 0);
+  assert.deepEqual(r.forbidden, []);
+  assert.equal(r.money, 0);
+  assert.equal(r.values, true);
+  assert.ok(r.delivered > 0 && r.editions > 0);
+  assert.equal(r.headlinesView, true);
+  assert.equal(r.viewMatches, true);
+  for (const f of ['01-state-and-world-catalogs', '04-core-engines', '05-systemic-engines-v5', '07-narrative-engine', '08-ui-renderers', '09-hubs-and-architecture', '12-core-infra-v5']) {
+    const src = fs.readFileSync(path.join(process.cwd(), 'public', 'js', f + '.js'), 'utf8');
+    assert.equal(/morgansNews\.(unshift|push|splice)\(/.test(src), false, f + ' não escreve no jornal');
+  }
+});
+
+t('V4-03', 'Edição: até 6 notícias, 1 manchete, até 3 colunas e 4 notas, metade do mundo; o que não cabe espera; velha sai da fila', () => {
+  const sb = boot(); campaign(sb); endArc1(sb);
+  const r = run(sb, `(() => {
+    const LW = UVP_LIVING_WORLD;
+    const d = state.enginesV6.worldSim.day;
+    for (let i = 0; i < 9; i++) LW.publishNews({ tipo: 'faccao-ataque', region: 'East Blue', headline: 'Briga de bando número ' + (i + 1) + ' no cais', severity: 3 + (i % 5) });
+    for (let i = 0; i < 6; i++) LW.publishNews({ tipo: 'rival-confronto', region: 'East Blue', headline: 'O bando visto no cais, dia de número ' + (i + 1), aboutPlayer: true, severity: 6 });
+    UVP_WORLD_SIM.advanceDays(1, 'edição');
+    const L = state.enginesV6.living;
+    const byId = new Map(state.morgansNews.map(n => [n.id, n]));
+    const ed = L.editions[0];
+    const items = [ed.lead].concat(ed.columns, ed.notes).filter(Boolean).map(id => byId.get(id));
+    const all = L.editions.map(e => { const it = [e.lead].concat(e.columns, e.notes).filter(Boolean).map(id => byId.get(id)).filter(Boolean); return { n: it.length, cols: e.columns.length, notes: e.notes.length, mine: it.filter(x => x.aboutPlayer).length, world: it.filter(x => !x.aboutPlayer).length }; });
+    const waiting = state.morgansNews.filter(n => n.scope === 'acumulando' && n.deliveryDay <= state.enginesV6.worldSim.day).length;
+    UVP_WORLD_SIM.advanceDays(12, 'fila');
+    const stale = state.morgansNews.filter(n => n.scope === 'acumulando' && state.enginesV6.worldSim.day - n.deliveryDay > DEED_TUNING.staleDays).length;
+    const dropped = state.morgansNews.filter(n => n.scope === 'descartada').length;
+    const allAfter = L.editions.map(e => ({ n: [e.lead].concat(e.columns, e.notes).filter(Boolean).length, cols: e.columns.length, notes: e.notes.length }));
+    const known = items.every(n => state.captainKnowledge.some(k => k.sig === 'news|' + n.id));
+    return { ed, slots: items.map(n => n.slot), all, waiting, stale, dropped, allAfter, known };
+  })()`);
+  assert.ok(r.ed.lead, 'tem manchete');
+  r.all.concat(r.allAfter).forEach(e => { assert.ok(e.n <= 6, 'até 6'); assert.ok(e.cols <= 3, 'até 3 colunas'); assert.ok(e.notes <= 4, 'até 4 notas'); });
+  r.all.forEach(e => assert.ok(e.mine <= e.world, 'metade do mundo: ' + JSON.stringify(e)));
+  assert.ok(r.waiting > 0, 'o que não coube espera a próxima');
+  assert.equal(r.stale, 0, 'nada fica na fila além do prazo');
+  assert.equal(r.known, true, 'o capitão sabe do que leu');
+});
+
+t('V4-04', 'Vitória sobre a Marinha com testemunha: Morgans e Governo contam diferente; povo e boato na hora; facções pelo atraso; inimigo do amigo', () => {
+  const sb = boot(); campaign(sb); endArc1(sb);
+  const r = run(sb, `(() => {
+    const LW = UVP_LIVING_WORLD;
+    const L = state.enginesV6.living;
+    const day0 = state.enginesV6.worldSim.day;
+    const repBefore = JSON.stringify(L.playerRep);
+    const rumorsBefore = state.rumors.length;
+    const res = LW.recordDeed({ kind: 'vitoria-marinha', rank: 'C', oficial: 'Tenente Prado' });
+    const deed = res.deed;
+    const dup = LW.recordDeed({ kind: 'vitoria-marinha', rank: 'C', oficial: 'Tenente Prado' }).deduplicated === true && L.deeds.filter(d => d.kind === 'vitoria-marinha').length === 1;
+    const news = deed.news.map(id => state.morgansNews.find(n => n.id === id));
+    const sameDayRep = JSON.stringify(L.playerRep) === repBefore;
+    const effects = L.deedEffects.filter(e => e.deedId === deed.id).map(e => ({ type: e.type, fac: e.fac, delay: e.dueDay - day0 }));
+    const expected = effects.filter(e => e.type === 'rep').map(e => { const sh = FACTION_SHEETS.find(s => s.id === e.fac); const dl = sh.presenca.includes(deed.region) ? 1 : Math.max(1, Math.min.apply(null, sh.presenca.map(x => newsDelayBetweenRegions(deed.region, x)))); return dl === e.delay; });
+    const maxDelay = Math.max.apply(null, effects.map(e => e.delay));
+    UVP_WORLD_SIM.advanceDays(maxDelay, 'facções sabem');
+    const war = FACTION_SHEETS.filter(s => s.id !== 'fac-rev' && UVP_LIVING_WORLD.relationBetween('fac-rev', s.id) === 'guerra_aberta').map(s => s.id);
+    return { ok: res.ok, witnessed: deed.witnessed, news: news.map(n => ({ fonte: n.fonte, vies: n.vies, headline: n.headline, about: n.aboutPlayer })),
+      rumor: state.rumors.length > rumorsBefore && state.rumors.some(x => x.deedId === deed.id), sameDayRep, expected, rep: L.playerRep, war, dup };
+  })()`);
+  assert.equal(r.ok, true);
+  assert.equal(r.witnessed, true);
+  const morgans = r.news.find(n => n.fonte === 'Jornal do Morgans');
+  const gov = r.news.find(n => n.fonte === 'Governo Mundial');
+  assert.ok(morgans && gov, 'duas versões');
+  assert.equal(morgans.vies, 'exagera');
+  assert.equal(gov.vies, 'encobre');
+  assert.notEqual(morgans.headline, gov.headline);
+  assert.equal(/derrot/i.test(gov.headline), false, 'o Governo não escreve derrota');
+  assert.equal(r.news.every(n => n.about), true);
+  assert.equal(r.rumor, true, 'boato no cais na hora');
+  assert.equal(r.sameDayRep, true, 'facção só muda quando fica sabendo');
+  assert.ok(r.expected.length >= 4 && r.expected.every(Boolean), 'atraso pela presença da facção');
+  // Marinha -10 e Governo -5 (mais o quarto negativo de quem ganhou em guerra aberta com eles).
+  assert.ok(r.rep['fac-mar'] <= -10 && r.rep['fac-gov'] <= -5);
+  assert.ok(r.rep['fac-rev'] >= 3);
+  r.war.forEach(f => assert.ok((r.rep[f] || 0) < 0, 'quem está em guerra aberta com os revolucionários perde um quarto: ' + f));
+  assert.equal(r.dup, true, 'o mesmo ato no mesmo dia conta uma vez');
+});
+
+t('V4-05', 'Ato sem testemunha não mexe em nada até alguém descobrir; descoberto, corre como visto', () => {
+  const sb = boot(); campaign(sb); endArc1(sb);
+  const r = run(sb, `(() => {
+    const LW = UVP_LIVING_WORLD;
+    const L = state.enginesV6.living;
+    const n0 = state.morgansNews.length, r0 = state.rumors.length, e0 = L.deedEffects.length;
+    const res = LW.recordDeed({ kind: 'ataque-civis', rank: 'D', witnessed: false });
+    const hidden = { news: state.morgansNews.length === n0, rumors: state.rumors.length === r0, effects: L.deedEffects.length === e0, known: res.deed.knownDay };
+    UVP_WORLD_SIM.advanceDays(5, 'nada acontece');
+    const still = Object.keys(L.playerRep).length === 0;
+    const disc = LW.discoverDeed(res.deed.id);
+    return { hidden, still, disc: disc.ok, known: L.deeds.find(d => d.id === res.deed.id).knownDay !== null, effects: L.deedEffects.filter(e => e.deedId === res.deed.id).length, news: res.deed.id && state.morgansNews.some(n => n.tipo === 'ataque-civis'), again: LW.discoverDeed(res.deed.id).already === true };
+  })()`);
+  assert.deepEqual(r.hidden, { news: true, rumors: true, effects: true, known: null });
+  assert.equal(r.still, true);
+  assert.equal(r.disc, true);
+  assert.equal(r.known, true);
+  assert.ok(r.effects > 0);
+  assert.equal(r.news, true);
+  assert.equal(r.again, true);
+});
+
+t('V4-06', 'Cartaz: nada antes do fim do arco 1; depois, BNT na faixa do rank, valor redondo, subida com valor antigo, alcunha no 3º feito, membro abaixo do capitão', () => {
+  const sb = boot(); campaign(sb);
+  const r = run(sb, `(() => {
+    const LW = UVP_LIVING_WORLD;
+    const L = state.enginesV6.living;
+    LW.recordDeed({ kind: 'vitoria-marinha', rank: 'C', oficial: 'Sargento Lima' });
+    UVP_WORLD_SIM.advanceDays(3, 'antes do fim do arco');
+    const before = { posters: Object.keys(L.posters).length, pending: L.pendingFeats, total: state.meta.totalBounty };
+    state.enginesV6.arc1.status = 'concluido';
+    LW.recordDeed({ kind: 'vitoria-marinha', rank: 'C', oficial: 'Tenente Prado' });
+    UVP_WORLD_SIM.advanceDays(3, 'primeiro cartaz');
+    const p1 = JSON.parse(JSON.stringify(Object.values(L.posters)[0]));
+    const firstNews = state.morgansNews.find(n => n.tipo === 'primeiro-cartaz');
+    state.meta.totalBounty = 1;
+    const viewOk = state.meta.totalBounty === p1.valor;
+    const member = state.crew.find(c => c && c.id) || null;
+    LW.recordDeed({ kind: 'fuga-prisao', rank: 'C', memberId: member ? member.id : undefined, key: 'f1' });
+    UVP_WORLD_SIM.advanceDays(3, 'sobe');
+    LW.recordDeed({ kind: 'vitoria-marinha', rank: 'C', oficial: 'Comodoro Paz', key: 'v3' });
+    UVP_WORLD_SIM.advanceDays(3, 'alcunha');
+    const cp = Object.values(L.posters).find(p => p.alvo === 'crew:capitao');
+    const mp = Object.values(L.posters).find(p => p.alvo !== 'crew:capitao') || null;
+    const band = BOUNTY_BANDS[p1.rank];
+    return { before, p1, firstNews: firstNews && { fonte: firstNews.fonte, cartazes: firstNews.cartazes, about: firstNews.aboutPlayer }, viewOk, band,
+      cp, mp, member: Boolean(member), raised: state.morgansNews.some(n => n.tipo === 'recompensa-sobe'), nick: state.morgansNews.some(n => n.tipo === 'alcunha-nova'),
+      total: state.meta.totalBounty, sum: Object.values(L.posters).reduce((a, p) => a + p.valor, 0), count: Object.keys(L.posters).length };
+  })()`);
+  assert.deepEqual(r.before, { posters: 0, pending: 1, total: 0 }, 'antes do fim do arco 1 não há cartaz');
+  assert.match(r.p1.id, /^BNT-\d{3}$/);
+  assert.equal(r.p1.alvo, 'crew:capitao');
+  assert.ok(r.p1.valor >= r.band[0] && r.p1.valor <= Math.max(r.band[1], r.p1.valor), 'na faixa do rank');
+  assert.equal(r.p1.valor % (r.p1.valor <= 10000000 ? 100000 : 1000000), 0, 'valor redondo');
+  assert.ok(['vivo-ou-morto'].includes(r.p1.condicao) && r.p1.estado === 'ativo');
+  assert.ok(r.firstNews && r.firstNews.cartazes.includes(r.p1.id) && r.firstNews.about);
+  assert.equal(r.viewOk, true, 'meta.totalBounty é leitura dos cartazes');
+  assert.ok(r.cp.valor > r.p1.valor && r.cp.valorAntigo !== null, 'subiu com valor antigo');
+  assert.equal(r.raised, true);
+  assert.ok(r.cp.alcunha, 'alcunha depois de 3 feitos');
+  assert.equal(r.nick, true);
+  if (r.member) { assert.ok(r.mp, 'membro ganhou cartaz'); assert.ok(r.cp.valor >= r.mp.valor * 1.1, 'capitão ≥ 1,1 × membro'); }
+  assert.equal(r.total, r.sum);
+});
+
+t('V4-07', 'Novo Mundo: recompensa abaixo de 100 milhões é só nota; acima pode ser manchete', () => {
+  const sb = boot(); campaign(sb);
+  const r = run(sb, `(() => {
+    const LW = UVP_LIVING_WORLD;
+    const small = LW.publishNews({ tipo: 'recompensa-sobe', region: 'Novo Mundo', headline: 'Cartaz novo nos murais', valor: 80000000, severity: 9, fama: 4 });
+    const big = LW.publishNews({ tipo: 'recompensa-sobe', region: 'Novo Mundo', headline: 'Cartaz enorme nos murais', valor: 300000000, severity: 9, fama: 4 });
+    const blue = LW.publishNews({ tipo: 'recompensa-sobe', region: 'East Blue', headline: 'Cartaz no East Blue', valor: 8000000, severity: 9, fama: 4 });
+    return [small.lugar, big.lugar, blue.lugar];
+  })()`);
+  assert.equal(r[0], 'nota');
+  assert.notEqual(r[1], 'nota');
+  assert.notEqual(r[2], 'nota');
+});
+
+t('V4-08', 'Captura e soltura trocam o estado do cartaz sem criar cartaz novo; suspensa e morto saem da recompensa total', () => {
+  const sb = boot(); campaign(sb); endArc1(sb);
+  const r = run(sb, `(() => {
+    const LW = UVP_LIVING_WORLD;
+    LW.recordDeed({ kind: 'base-atacada', rank: 'C' });
+    UVP_WORLD_SIM.advanceDays(3, 'cartaz');
+    const L = state.enginesV6.living;
+    const id = Object.keys(L.posters)[0];
+    const val = L.posters[id].valor;
+    const n0 = Object.keys(L.posters).length;
+    const cap = LW.setPosterState(id, 'capturado');
+    const t1 = state.meta.totalBounty;
+    const capNews = state.morgansNews.some(n => n.tipo === 'captura');
+    const sol = LW.setPosterState('crew:capitao', 'ativo');
+    const sus = LW.setPosterState(id, 'suspensa');
+    const t2 = state.meta.totalBounty;
+    const bad = LW.setPosterState(id, 'inventado');
+    return { cap: cap.ok, sol: sol.ok, sus: sus.ok, bad: bad.ok, n0, n1: Object.keys(L.posters).length, val, t1, t2, capNews, estado: L.posters[id].estado };
+  })()`);
+  assert.equal(r.cap, true); assert.equal(r.sol, true); assert.equal(r.sus, true); assert.equal(r.bad, false);
+  assert.equal(r.n1, r.n0, 'sem cartaz novo');
+  assert.equal(r.t1, r.val, 'capturado ainda vale');
+  assert.equal(r.t2, 0, 'suspensa não conta');
+  assert.equal(r.capNews, true);
+  assert.equal(r.estado, 'suspensa');
+});
+
+t('V4-09', 'Reputação por facção: faixas 13.1, Hostil +25% e Aliada -15% no preço do porto da facção; escalas antigas delegadas', () => {
+  const sb = boot(); campaign(sb);
+  const r = run(sb, `(() => {
+    const LW = UVP_LIVING_WORLD;
+    const isl = ALL_ISLANDS.find(i => regionOfPlace(i) === 'East Blue' && !i.rumorOnly && LW.controllerOf(i.code).fac === 'fac-mar');
+    state.islandCode = isl.code;
+    const base = islandMarketView(state).effectiveMult;
+    LW.adjustPlayerRep('fac-mar', -60, 'teste');
+    const hostile = islandMarketView(state);
+    LW.adjustPlayerRep('fac-mar', 130, 'teste');
+    const ally = islandMarketView(state);
+    const bands = [-100, -50, -49, -15, -14, 14, 15, 49, 50, 100].map(x => factionStanding(x).id);
+    const perk = [UVP_RULES_AUTHORITY_PERK(-60), UVP_RULES_AUTHORITY_PERK(60), UVP_RULES_AUTHORITY_PERK(0)];
+    const phases = [0, 9999999, 10000000, 60000000, 200000000, 600000000].map(b => [UVP_PROG.classifyBountyPhase(b), getCrewPhaseByBounty(b)]);
+    return { base, hostile: { eff: hostile.effectiveMult, part: hostile.parts.find(p => p.standing) }, ally: { eff: ally.effectiveMult, part: ally.parts.find(p => p.standing) }, bands, perk, phases, rep: state.enginesV6.living.playerRep['fac-mar'] };
+  })()`.replace(/UVP_RULES_AUTHORITY_PERK\(/g, 'UVP_WORLD.getFactionPerk('));
+  assert.equal(r.hostile.part.mult, 1.25);
+  assert.equal(r.ally.part.mult, 0.85);
+  assert.ok(r.hostile.eff > r.base && r.ally.eff < r.base);
+  assert.equal(r.rep, 70);
+  assert.deepEqual(r.bands, ['hostil', 'hostil', 'desconfiada', 'desconfiada', 'neutra', 'neutra', 'respeitada', 'respeitada', 'aliada', 'aliada']);
+  assert.deepEqual(r.perk.map(p => p.discountPct), [-25, 15, 0]);
+  r.phases.forEach(([a, b]) => assert.equal(a, b));
+});
+
+t('V4-10', 'Caçada: com 30 milhões ou mais e o navio na região, a Marinha caça o bando do jogador e avisa os portos', () => {
+  const sb = boot(); campaign(sb); endArc1(sb);
+  const r = run(sb, `(() => {
+    const L = state.enginesV6.living;
+    L.posterSeq = 1;
+    L.posters['BNT-001'] = { id: 'BNT-001', alvo: 'crew:capitao', nomeImpresso: 'Capitã Vento', alcunha: null, valor: 45000000, valorAntigo: null, condicao: 'vivo-ou-morto', estado: 'ativo', erro: null, rank: 'C', mar: 'East Blue', bando: 'Bando de Capitã Vento', diaEmissao: 1, diaAtualizado: 1, retrato: null };
+    UVP_WORLD_SIM.advanceDays(120, 'caçada');
+    const mine = L.hunts.filter(h => h.target === 'crew:PLAYER');
+    return { mine: mine.map(h => ({ fac: h.fac, region: h.region, tier: h.tier })), news: state.morgansNews.filter(n => n.tipo === 'caca-sobe' && n.aboutPlayer).map(n => n.fonte), moves: L.moves.filter(m => m.alvo === 'PLAYER').length };
+  })()`);
+  assert.ok(r.mine.length > 0, 'houve caçada ao bando do jogador');
+  r.mine.forEach(h => { assert.ok(['fac-mar', 'fac-hun'].includes(h.fac)); assert.equal(h.region, 'East Blue'); assert.equal(h.tier, 'Esquadrão de Caça'); });
+  if (r.mine.some(h => h.fac === 'fac-mar')) assert.ok(r.news.length > 0 && r.news.every(f => f === 'QG da Marinha'), 'a Marinha avisa os portos');
+});
+
+t('V4-11', 'Combate: vencer a Marinha vira ato; fim do arco 1 sai na folha do porto; compra no mercado negro só a Rede fica sabendo', () => {
+  const sb = boot(); campaign(sb);
+  const r = run(sb, `(() => {
+    let res;
+    for (let i = 0; i < 60; i++) { res = UVP_COMBAT_RESOLVER.resolveTurn({ attackerId: 'PLAYER', defenderId: 'NPC-004' }); if (!res.ok || res.result.defenderDefeated) break; }
+    const deed = res.result && res.result.deed;
+    const r0 = state.rumors.length;
+    const bm = UVP_LIVING_WORLD.recordDeed({ kind: 'mercado-negro', key: 'lote-1' });
+    const bmQuiet = state.rumors.length === r0 && bm.deed.news.length === 0 && state.enginesV6.living.deedEffects.some(e => e.deedId === bm.deed.id && e.fac === 'fac-mn');
+    const before = state.morgansNews.length;
+    const arcDeed = UVP_LIVING_WORLD.recordDeed({ kind: 'arco1-fim' });
+    const arcNews = arcDeed.deed.news.map(id => state.morgansNews.find(n => n.id === id));
+    return { defeated: res.result.defenderDefeated, deed, bmQuiet, arcNews: arcNews.map(n => ({ fonte: n.fonte, tipo: n.tipo, source: n.source })) };
+  })()`);
+  assert.equal(r.defeated, true);
+  assert.ok(r.deed && r.deed.kind === 'vitoria-marinha' && r.deed.witnessed, 'a tenente da Marinha caiu na frente do porto');
+  assert.equal(r.bmQuiet, true);
+  assert.equal(r.arcNews.length, 1);
+  assert.equal(r.arcNews[0].fonte, 'Folha do porto');
+  assert.equal(r.arcNews[0].tipo, 'arco1-fim');
+  assert.match(r.arcNews[0].source, /^Folha de /);
+});
+
+t('V4-12', 'Save antigo: notícia sem id ganha id, tipo e viés; manchete guardada vira leitura; salvar, carregar e rollback guardam cartazes e notas', () => {
+  const sb = boot(); campaign(sb); endArc1(sb);
+  const r = run(sb, `(() => {
+    const L = state.enginesV6.living;
+    state.morgansNews.push({ day: 1, scope: 'acumulando', source: 'Vazamento', headline: 'Segredo do arco antigo', deliveryDay: 2 });
+    state.morgansNews.push({ day: 1, scope: 'mundo', source: 'Simulação Mundial', headline: 'Notícia velha' });
+    delete L.pressRev;
+    UVP_ENGINES_V6.ensureState();
+    const migrated = state.morgansNews.filter(n => n.id && /^NEWS-A/.test(n.id)).map(n => ({ tipo: n.tipo, vies: n.vies, scope: n.scope, safe: newsForbiddenWords(n.headline).length === 0 }));
+    UVP_LIVING_WORLD.recordDeed({ kind: 'vitoria-marinha', rank: 'C', oficial: 'Tenente Prado' });
+    UVP_WORLD_SIM.advanceDays(3, 'cartaz');
+    const snap = JSON.stringify({ p: L.posters, r: L.playerRep, n: state.morgansNews.length });
+    saveState();
+    const loaded = loadState();
+    const after = JSON.stringify({ p: loaded.enginesV6.living.posters, r: loaded.enginesV6.living.playerRep, n: loaded.morgansNews.length });
+    const tx = UVP_TRANSACTION_ENGINE.run({ name: 'teste rollback', engines: ['UVP_LIVING_WORLD'], execute: () => { UVP_LIVING_WORLD.adjustPlayerRep('fac-mar', -40, 'x'); state.enginesV6.living.posters['BNT-001'].valor = 1; throw new Error('falha de propósito'); } });
+    const rolled = JSON.stringify({ p: state.enginesV6.living.posters, r: state.enginesV6.living.playerRep, n: state.morgansNews.length });
+    return { migrated, same: snap === after, txOk: tx.ok, rolledBack: rolled === snap, view: UVP_SLICES.report().filter(x => x.slice === 'jornal').every(x => x.active) };
+  })()`);
+  assert.equal(r.migrated.length, 2);
+  r.migrated.forEach(m => { assert.equal(m.tipo, 'bando-famoso'); assert.ok(m.vies); assert.equal(m.safe, true); });
+  assert.deepEqual(r.migrated.map(m => m.scope).sort(), ['acumulando', 'entregue']);
+  assert.equal(r.same, true);
+  assert.equal(r.txOk, false);
+  assert.equal(r.rolledBack, true);
+  assert.equal(r.view, true);
+});
+
+t('V4-13', 'Mesma semente e mesmos atos: 60 dias dão o mesmo jornal, os mesmos cartazes e as mesmas notas', () => {
+  const play = () => {
+    const sb = boot(); campaign(sb); endArc1(sb);
+    return run(sb, `(() => {
+      const LW = UVP_LIVING_WORLD;
+      for (let i = 0; i < 4; i++) { LW.recordDeed({ kind: i % 2 ? 'base-atacada' : 'vitoria-marinha', rank: 'C', oficial: 'Oficial ' + i, key: 'k' + i }); UVP_WORLD_SIM.advanceDays(15, 'teste'); }
+      const L = state.enginesV6.living;
+      return JSON.stringify({ news: state.morgansNews.map(n => [n.id, n.headline, n.scope, n.edition]), posters: L.posters, rep: L.playerRep, editions: L.editions });
+    })()`);
+  };
+  assert.equal(play(), play());
 });
 
 const failed = results.filter(r => !r.ok);

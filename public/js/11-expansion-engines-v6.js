@@ -293,9 +293,6 @@
         tickCount: 0,
         lastReason: 'Inicialização Era Única',
         events: eventState,
-        headlines: [
-          { day: 1, scope: 'East Blue', source: 'Boletim Portuário', text: 'Sal-Frio aguarda inspeção de rotina sob supervisão da Tenente Marisa Corrêa (NPC-004).' }
-        ],
         steelSurchargeActive: false
       },
       combat: {
@@ -398,16 +395,14 @@
   // ---------------------------------------------------------------------------
   // 1. UVP_WORLD_SIM (P0 — Relógio Mundial & Simulação Off-Screen)
   // ---------------------------------------------------------------------------
-  function pushHeadline(day, scope, source, text) {
-    const v = ensureState();
-    if (!v) return;
-    const entry = { day, scope, source, text };
-    v.worldSim.headlines.unshift(entry);
-    if (v.worldSim.headlines.length > 24) v.worldSim.headlines.length = 24;
-    if (Array.isArray(state.morgansNews)) {
-      state.morgansNews.unshift({ day, scope: scope || 'mundo', source: source || 'Simulação Mundial', headline: text });
-      if (state.morgansNews.length > 40) state.morgansNews.length = 40;
-    }
+  /**
+   * Nome antigo de "pôr no jornal". Agora toda notícia vai para a lista única pelo mundo vivo
+   * (publishNews: fonte, tipo, viés, peso e atraso do mar). `scope` é o lugar (código de ilha, local do
+   * Códex ou região); `opts.tipo` diz o tipo da seção 3 (padrão: 'bando-famoso').
+   */
+  function pushHeadline(day, scope, source, text, opts) {
+    const o = opts || {};
+    return publishNews({ day, code: o.code || (scope && islandByCode(scope) ? scope : null), region: o.region || scope, tipo: o.tipo || 'bando-famoso', fonte: o.fonte || (JOURNAL_MODELS.fontes[source] ? source : undefined), headline: text, verdade: o.verdade, severity: o.severity, fama: o.fama, aboutPlayer: o.aboutPlayer === true, island: o.island });
   }
 
   function triggerEvent(evtId, opts) {
@@ -459,8 +454,10 @@
     }
 
     const modeTxt = playerPresent ? 'NO LOCAL' : 'FORA DE TELA';
-    const headline = `${ent.id} — ${ent.title} (${modeTxt}): ${ent.consequences || 'Repercussões em curso nos portos vizinhos.'}`;
-    pushHeadline(v.worldSim.day, ent.sea || 'Oceano', 'Relógio Mundial', headline);
+    const place = ent.locRef ? newsNameOf(ent.locRef) : '';
+    // "Greve em Porto de Cobre", mas não "Inspeção de Sal-Frio em Ilha de Sal-Frio".
+    const named = place && place.split(/\s+/).some(w => w.length > 4 && /^[A-ZÀ-Ú]/.test(w) && ent.title.indexOf(w) >= 0);
+    const news = pushHeadline(v.worldSim.day, ent.locRef || ent.sea, 'Relógio Mundial', ent.title + (place && !named ? ' em ' + place : ''), { tipo: CODEX_EVENT_NEWS_TIPO[ent.id] || 'crime-comum', region: ent.sea, island: place || null, verdade: ent.consequences || null, severity: 4 });
     if (window.UVP_EVENT_BUS) {
       window.UVP_EVENT_BUS.emit('WORLD_EVENT_FIRED', { evtId, sea: ent.sea, locRef: ent.locRef, offScreen: !playerPresent, day: v.worldSim.day }, { sourceEngine: 'UVP_WORLD_SIM' });
     }
@@ -468,7 +465,7 @@
       window.UVP_CAUSALITY_ENGINE.recordCause({ type: 'WORLD_EVENT', label: ent.id + ' — ' + ent.title, worldDay: v.worldSim.day, entities: [evtId, ent.locRef].filter(Boolean), engines: ['UVP_WORLD_SIM', 'UVP_ECON_ENGINE'] });
     }
     safeLedger('WORLD-SIM', `Dia ${v.worldSim.day}: ${ent.id} disparado (${modeTxt}).`);
-    return { ok: true, eventId: evtId, offScreen: !playerPresent, headline };
+    return { ok: true, eventId: evtId, offScreen: !playerPresent, headline: news ? news.headline : ent.title };
   }
 
   /**
@@ -957,6 +954,8 @@
       }
       // Arco 1: vencer o antagonista local é um marco (a cena decide o que vem depois).
       if (defenderDefeated && atk.id === 'PLAYER') arc1OnDefeat(def.id, Boolean(p.lethal), tx);
+      // Consequência (Pacote V, etapa 4): a vitória do capitão vira ato do bando (quem viu, facções, cartaz, jornal).
+      const deed = (defenderDefeated && atk.id === 'PLAYER' && def.id !== 'PLAYER') ? deedFromDefeat(def.id, actorRankFromScores(def.scores), p, tx) : null;
       // Saque: o capitão pode tirar uma peça de quem derrotou (rank abaixo do derrotado, teto da região).
       const loot = (defenderDefeated && atk.id === 'PLAYER' && def.id !== 'PLAYER')
         ? lootFrom(def.id, actorRankFromScores(def.scores), v.worldSim.day + '|' + (v.combat.turnCount + 1))
@@ -984,6 +983,7 @@
         playerFatigueAfter: v.combat.playerFatigue,
         defenderDefeated,
         defenderKilled,
+        deed: deed && deed.ok && deed.deed ? { id: deed.deed.id, kind: deed.deed.kind, witnessed: deed.deed.witnessed } : null,
         sourceCancelled,
         physicalDamagePreserved: true,
         undoPhysicalAttempted: false,
@@ -2009,7 +2009,7 @@
           v.voyage.completed.unshift(done);
           msg = `${toName} não recebe o navio (${(landed && landed.msg) || 'destino interditado'}). A tripulação volta a ${vg.fromName || vg.fromLocId}.`;
         }
-        pushHeadline(v.worldSim.day, 'Rota', 'Diário de Bordo', msg);
+        safeLedger('DIÁRIO DE BORDO', msg);
       }
       if (tx) tx.queueEvent(arrived && !diverted ? 'VOYAGE_ARRIVED' : 'VOYAGE_DAY_PASSED', { fromLocId: vg.fromLocId, toLocId: vg.toLocId, toCode: vg.toCode || null, arrived: arrived && !diverted, diverted, incident }, { sourceEngine: 'UVP_VOYAGE_ENGINE' });
       else safeSave();
@@ -4471,10 +4471,10 @@
       const here = arc1Here();
       const capName = (state.meta && state.meta.captainName) || 'um capitão novato';
       if (step.declared) {
-        pushHeadline(day, here.sea, 'Boletim Portuário', rc.name + ' jura caçar o bando de ' + capName + ' em qualquer porto do ' + here.sea + '.');
+        pushHeadline(day, here.islandCode || here.sea, 'Folha do porto', rc.name + ' jura caçar o bando de ' + capName + ' em qualquer porto do ' + here.sea + '.', { tipo: 'rival-confronto', region: here.sea, island: here.island, aboutPlayer: true, severity: 3 });
         arc1Journal(rc.name + ' agora é inimigo declarado.');
       } else if (step.allied) {
-        pushHeadline(day, here.sea, 'Boletim Portuário', rc.name + ' e o bando de ' + capName + ' foram vistos dividindo a mesma mesa no cais.');
+        pushHeadline(day, here.islandCode || here.sea, 'Folha do porto', rc.name + ' e o bando de ' + capName + ' foram vistos dividindo a mesma mesa no cais.', { tipo: 'rival-confronto', region: here.sea, island: here.island, aboutPlayer: true, severity: 3 });
         arc1Journal(rc.name + ' agora é aliado.');
       } else if (step.previous === 'inimiga' && step.state === 'rival') {
         arc1Journal(rc.name + ' baixa as armas: volta a ser só rival.');
@@ -4552,7 +4552,8 @@
       if (state.meta) state.meta.objective = R.hook.objective;
       if (!Array.isArray(state.rumors)) state.rumors = [];
       state.rumors.unshift({ day, source: 'Cais de ' + (here.island || 'partida'), trueVersion: R.hook.rumor, spreadVersion: R.hook.rumor, state: 'novo' });
-      pushHeadline(day, here.sea, 'Boletim Portuário', 'Um bando novo deixou ' + (here.island || 'o porto') + ' na maré cheia, depois de derrubar quem mandava no cais.');
+      // A partida é o ato que fecha o arco: a folha do porto conta (só ela; cartaz só depois do arco).
+      recordDeedBody({ kind: 'arco1-fim', code: here.islandCode || null, region: here.sea, island: here.island || undefined }, tx);
       arc1Journal('O bando zarpa na maré cheia. Atrás, ' + (here.island || 'o porto') + '; à frente, o caminho da ' + R.hook.destination + '.');
       if (tx) tx.queueEvent('ARC1_COMPLETED', { day, destination: R.hook.destination }, { sourceEngine: 'UVP_ARC1' });
       return { ok: true, destination: R.hook.destination, day };
@@ -4742,7 +4743,7 @@
         const rec = { day, region, kind: f.kind, name: k.label + ' ' + emRegiao(region), untilDay: f.untilDay, note: 'Portos fechados e rotas castigadas enquanto durar.' };
         state.naturalDisasters.unshift(rec);
         if (state.naturalDisasters.length > 12) state.naturalDisasters.length = 12;
-        pushHeadline(day, region, 'Boletim do Tempo', k.label + ' fecha os portos ' + deRegiao(region) + '.');
+        pushHeadline(day, region, 'Boletim do Tempo', k.label + ' fecha os portos ' + deRegiao(region) + '.', { tipo: 'clima-desastre', severity: 5 });
         if (tx) tx.queueEvent('NATURAL_DISASTER', { region, kind: f.kind, name: rec.name, day, untilDay: f.untilDay }, { sourceEngine: 'UVP_LIVING_WORLD' });
         notes.push(rec.name);
       }
@@ -4791,6 +4792,7 @@
     LIVING_MAPS.forEach(k => { if (!L[k] || typeof L[k] !== 'object' || Array.isArray(L[k])) L[k] = {}; });
     if (!L.strawHat || typeof L.strawHat !== 'object') L.strawHat = { done: 0, log: [] };
     if (!Array.isArray(L.strawHat.log)) L.strawHat.log = [];
+    ensurePressSlice(L);
     return L;
   }
 
@@ -5026,13 +5028,23 @@
     const L = ensureLiving();
     const candidates = [];
     const shuffled = regions.slice().sort((a, b) => npcHash32(livingSeed() + '|' + actor.id + '|' + day + '|' + a) - npcHash32(livingSeed() + '|' + actor.id + '|' + day + '|' + b));
+    // Cartaz de 30 milhões ou mais põe um navio dedicado no mar do bando (faccoes-e-bandos, 4.3).
+    if (!isCrew && step.tipo === 'CACADA' && shuffled.includes(weatherHere().region) && playerHuntTarget(actor.id, weatherHere().region)) {
+      shuffled.splice(shuffled.indexOf(weatherHere().region), 1);
+      shuffled.unshift(weatherHere().region);
+    }
     for (const region of shuffled) {
       const t = { tipo: step.tipo, regiao: region, alvo: step.alvo };
       const alvo = String(step.alvo || 'regiao');
       if (alvo === 'bando') {
         const c = topCrewIn(region, isCrew ? actor.ref.id : null);
-        if (!c) continue;
-        t.crewId = c.id; t.alvoNome = crewName(c);
+        // Caçada da Marinha ou dos caçadores: o bando do jogador entra quando o cartaz pesa (4.3).
+        const pl = !isCrew && step.tipo === 'CACADA' ? playerHuntTarget(actor.id, region) : null;
+        if (pl && (!c || pl.bounty >= crewBounty(c))) { t.crewId = 'PLAYER'; t.alvoNome = pl.name; }
+        else {
+          if (!c) continue;
+          t.crewId = c.id; t.alvoNome = crewName(c);
+        }
       } else if (alvo.startsWith('faccao:')) {
         t.facId = alvo.slice(7); t.alvoNome = actorName(t.facId);
       } else if (alvo === 'ilha' || alvo === 'ilha_alheia' || alvo === 'ilha_do_governo') {
@@ -5068,15 +5080,16 @@
   }
 
   /** Notícia (pública) ou boato (secreto) de um movimento, com atraso até o mar do capitão (14.4). */
-  function reportMove(actorName0, plan, text, publico, day, severity, kind) {
+  function reportMove(actorName0, plan, text, publico, day, severity, kind, fama) {
     const here = weatherHere().region;
     const delay = newsDelayBetweenRegions(plan.regiao, here);
     if (publico) {
+      const newsTipo = MOVE_NEWS_TIPO[plan.tipo || 'MARCO'] || 'bando-famoso';
       const mega = window.UVP_MEGA_UPGRADE;
       if (mega && typeof mega.propagateWorldEvent === 'function') {
-        mega.propagateWorldEvent({ island: plan.islandName || (islandsOfRegion(plan.regiao)[0] || {}).name || plan.regiao, code: plan.code || null, regionWide: !plan.code, sea: plan.regiao, kind: kind || 'faccao', severity: severity || 3, faction: actorName0, title: text, skipDelayed: true });
-      } else if (Array.isArray(state.morgansNews)) {
-        state.morgansNews.unshift({ day, scope: 'acumulando', source: actorName0, headline: text, deliveryDay: day + delay, originSea: plan.regiao });
+        mega.propagateWorldEvent({ island: plan.islandName || (islandsOfRegion(plan.regiao)[0] || {}).name || plan.regiao, code: plan.code || null, regionWide: !plan.code, sea: plan.regiao, kind: kind || 'faccao', severity: severity || 3, faction: actorName0, title: text, skipDelayed: true, newsTipo, fama });
+      } else {
+        publishNews({ day, tipo: newsTipo, code: plan.code || null, region: plan.regiao, island: plan.islandName || null, headline: text, severity: severity || 3, fama });
       }
     } else {
       if (!Array.isArray(state.rumors)) state.rumors = [];
@@ -5157,6 +5170,17 @@
         break;
       }
       case 'CACADA': {
+        if (plan.crewId === 'PLAYER') {
+          const pl = playerHuntTarget(me, reg);
+          if (!pl) return null;
+          const days = span(T.huntDays);
+          L.hunts.unshift({ id: 'cac-' + day + '-' + me, fac: me, target: 'crew:PLAYER', region: reg, fromDay: day, untilDay: day + days - 1, tier: pl.tier });
+          if (L.hunts.length > 24) L.hunts.length = 24;
+          text = name + ' ' + vb('manda', 'mandam') + ' caçar ' + pl.name + ' ' + emRegiao(reg) + ' por ' + days + ' dias.';
+          // A Marinha avisa os portos (caca-sobe, QG da Marinha); os caçadores caçam calados.
+          if (me === 'fac-mar') publishNews({ day, tipo: 'caca-sobe', region: reg, aboutPlayer: true, fields: playerNewsFields(reg, null), verdade: text, rank: 'B' });
+          break;
+        }
         const c = crewActors().find(x => x.id === plan.crewId);
         if (!c) return null;
         const days = span(T.huntDays);
@@ -5280,7 +5304,7 @@
       st.status = statusFromHeat(st.heat);
       st.lastAction = 'Dia ' + day + ': ' + res.text;
     }
-    reportMove(name, plan, res.text, res.publico, day, res.severity, res.kind);
+    reportMove(name, plan, res.text, res.publico, day, res.severity, res.kind, actor.kind === 'crew' ? famaIndex(crewBounty(actor.ref)) : 2);
     if (tx) tx.queueEvent('FACTION_MOVE_DONE', { actor: actor.id, tipo: plan.tipo, regiao: plan.regiao, code: plan.code || null, publico: res.publico, day }, { sourceEngine: 'UVP_LIVING_WORLD' });
     out.moves.push(rec);
   }
@@ -5341,7 +5365,7 @@
       const rec = { n: m.n, day, title: m.title, region: m.region, code: m.code, islandName: isl ? isl.name : m.region, text: lines.join(' ') };
       L.strawHat.log.unshift(rec);
       if (L.strawHat.log.length > 24) L.strawHat.log.length = 24;
-      reportMove('Jornal do Morgans', { regiao: m.region, islandName: rec.islandName }, 'Chapéu de Palha, ' + m.title.toLowerCase() + ': ' + lines.join(' '), true, day, 4, 'faccao');
+      reportMove('Jornal do Morgans', { regiao: m.region, islandName: rec.islandName, tipo: 'MARCO' }, 'Chapéu de Palha, ' + m.title.toLowerCase() + ': ' + lines.join(' '), true, day, 4, 'faccao', 3);
       if (tx) tx.queueEvent('STRAW_HAT_MILESTONE', { n: m.n, title: m.title, region: m.region, code: m.code, day }, { sourceEngine: 'UVP_LIVING_WORLD' });
       out.milestones.push(rec);
     }
@@ -5489,6 +5513,541 @@
     return blockadesActive(day).filter(b => set.has(b.region)).length * FACTION_TUNING.blockade.extraVoyageDays;
   }
 
+  // ---------------------------------------------------------------------------
+  // Consequências, recompensa e jornal (Pacote V, etapa 4; jornal-e-cartazes.md e faccoes-e-bandos.md, 13)
+  // ---------------------------------------------------------------------------
+  // Donos: state.morgansNews (lista única de notícias: só publishNews escreve, só deliverEdition entrega);
+  // enginesV6.living (atos do bando, efeitos que esperam a facção saber, cartazes BNT, nota do bando com
+  // cada facção, registro de edições). meta.totalBounty e worldSim.headlines são leituras
+  // (UVP_SLICES.installPress, módulo 01). A IA só narra: nada aqui sai da prosa.
+
+  const PRESS_LISTS = ['deeds', 'deedEffects', 'editions'];
+  const PRESS_MAPS = ['posters', 'playerRep', 'featKinds'];
+  const PRESS_COUNTERS = ['posterSeq', 'newsSeq', 'editionNo', 'deedSeq', 'pendingFeats', 'publicFeats'];
+  const POSTER_STATES = ['ativo', 'capturado', 'suspensa', 'morto'];
+  const HUNTING_FACTIONS = ['fac-mar', 'fac-hun'];
+
+  /** Campos do jornal na fatia (saves antigos ganham vazios; notícias antigas ganham id, tipo e viés). */
+  function ensurePressSlice(L) {
+    PRESS_LISTS.forEach(k => { if (!Array.isArray(L[k])) L[k] = []; });
+    PRESS_MAPS.forEach(k => { if (!L[k] || typeof L[k] !== 'object' || Array.isArray(L[k])) L[k] = {}; });
+    PRESS_COUNTERS.forEach(k => { if (!Number.isFinite(Number(L[k]))) L[k] = 0; });
+    if (L.pressRev !== 1 && typeof state !== 'undefined' && state) {
+      if (!Array.isArray(state.morgansNews)) state.morgansNews = [];
+      let n = 0;
+      state.morgansNews.forEach(item => {
+        if (!item || item.id) return;
+        n += 1;
+        const fonte = JOURNAL_MODELS.fontes[item.source] ? item.source : 'Jornal do Morgans';
+        item.id = 'NEWS-A' + String(n).padStart(4, '0');
+        item.fonte = fonte;
+        item.tipo = 'bando-famoso';
+        item.vies = JOURNAL_MODELS.fontes[fonte].viesPadrao;
+        item.peso = 1;
+        item.lugar = 'nota';
+        item.chapeu = 'BANDOS';
+        item.headline = pressSafe(item.headline || '');
+        item.day = Number(item.day) || 1;
+        item.deliveryDay = Number(item.deliveryDay) || item.day + 1;
+        item.originSea = normalizeRegion(item.originSea);
+        item.aboutPlayer = false;
+        item.scope = item.scope === 'acumulando' ? 'acumulando' : 'entregue';
+        if (item.scope === 'entregue') item.deliveredDay = item.deliveryDay;
+      });
+      L.pressRev = 1;
+    }
+    return L;
+  }
+
+  function normalizeRegion(r) {
+    const k = String(r || '');
+    if (REGION_DIFFICULTY.regions[k]) return k;
+    return seaRouteRegions(k)[0];
+  }
+
+  /** Região de um lugar: ilha do atlas, local do Códex (LOC-xxx), nome de região ou o mar do navio. */
+  function pressRegionOf(ref, fallback) {
+    const isl = ref ? islandByCode(ref) : null;
+    if (isl) return regionOfPlace(isl);
+    const ent = ref ? getEntityReadOnly(ref) : null;
+    if (ent && ent.sea) return normalizeRegion(ent.sea);
+    if (ref && REGION_DIFFICULTY.regions[ref]) return ref;
+    if (fallback && (REGION_DIFFICULTY.regions[fallback] || seaRouteRegions(fallback).length)) return normalizeRegion(fallback);
+    return weatherHere().region;
+  }
+
+  /** Nome de jornal para um código (ilha do atlas, local ou pessoa do Códex, NPC conhecido). */
+  function newsNameOf(ref) {
+    const k = String(ref || '');
+    if (!k) return '';
+    const isl = islandByCode(k);
+    if (isl) return isl.name;
+    const ent = getEntityReadOnly(k);
+    if (ent && ent.name) return ent.name;
+    const npc = findKnownNpc(k);
+    return npc && npc.name ? npc.name : k;
+  }
+
+  function posterList(L) { return Object.keys(L.posters).map(k => L.posters[k]).filter(Boolean); }
+  function captainPoster(L) { return posterList(L).find(p => p.alvo === 'crew:capitao') || null; }
+  function playerTotalBounty() { return playerBountyViewFor(state); }
+
+  /** Como o jornal chama o bando: pelo nome, ou "o bando de <capitão>" sem nome e no East Blue (seção 4). */
+  function playerCrewLabel(region) {
+    const named = String((state.meta && state.meta.crewName) || '').trim();
+    const reg = JOURNAL_MODELS.regioes[region] || {};
+    return !named || reg.chamaPeloCapitao ? 'o bando de ' + captainDisplayName() : named;
+  }
+  function posterCrewName() {
+    const named = String((state.meta && state.meta.crewName) || '').trim();
+    return named || 'Bando de ' + captainDisplayName();
+  }
+
+  /** Campos dos modelos de manchete quando a notícia é sobre o bando do jogador. */
+  function playerNewsFields(region, island, extra) {
+    const cp = captainPoster(ensureLiving());
+    return Object.assign({
+      capitao: captainDisplayName(), bando: playerCrewLabel(region), ilha: island || region, mar: region,
+      alcunha: cp && cp.alcunha ? cp.alcunha : null, valor: cp ? formatBerries(cp.valor) : null,
+      valor_antigo: cp && cp.valorAntigo ? formatBerries(cp.valorAntigo) : null
+    }, extra || {});
+  }
+
+  /** Modelo de texto cujos campos existem todos; a escolha segue a semente. */
+  function pickTemplate(list, fields, salt) {
+    const usable = (list || []).filter(t => (String(t).match(/\{(\w+)\}/g) || []).every(m => {
+      const val = fields[m.slice(1, -1)];
+      return val !== undefined && val !== null && val !== '';
+    }));
+    return usable.length ? usable[npcHash32(livingSeed() + '|' + salt) % usable.length] : null;
+  }
+
+  /**
+   * Publica uma notícia na lista única (formato da seção 9). Ela espera o atraso do mar até o navio e
+   * sai numa edição (deliverEdition). Devolve a notícia ou null (tipo desconhecido, região sem jornal).
+   * @param {object} spec {tipo, code?, region?, island?, fonte?, vies?, headline?, subtitulo?, fields?,
+   *   verdade?, rank?|severity?, fama?, aboutPlayer?, valor?, cartazes?, envolvidos?, day?}
+   */
+  function publishNews(spec) {
+    const s = spec || {};
+    const L = ensureLiving();
+    const tipo = JOURNAL_MODELS.tipos.find(t => t.id === s.tipo);
+    if (!L || !tipo) return null;
+    const day = Number(s.day) || livingDay();
+    const isl = s.code ? islandByCode(s.code) : null;
+    const region = pressRegionOf(s.code, s.region);
+    const reg = JOURNAL_MODELS.regioes[region] || {};
+    if (reg.semJornal) return null;
+    const island = s.island || (isl ? isl.name : null);
+    const fonte = JOURNAL_MODELS.fontes[s.fonte] ? s.fonte : (tipo.fontePreferida || reg.fonte || 'Jornal do Morgans');
+    const vies = JOURNAL_MODELS.vieses.includes(s.vies) ? s.vies : JOURNAL_MODELS.fontes[fonte].viesPadrao;
+    const gov = fonte === 'Governo Mundial' || fonte === 'QG da Marinha';
+    const fields = Object.assign({ ilha: island || region, mar: region }, s.fields || {});
+    const id = 'NEWS-D' + String(L.newsSeq + 1).padStart(4, '0');
+    const tpl = s.headline || pickTemplate(tipo.manchetes, fields, id + '|h');
+    if (!tpl) return null;
+    L.newsSeq += 1;
+    let headline = fillNewsTemplate(tpl, fields);
+    const subTpl = s.subtitulo !== undefined ? s.subtitulo : pickTemplate(tipo.subtitulos, fields, id + '|s');
+    let subtitulo = subTpl ? fillNewsTemplate(subTpl, fields) : '';
+    if (gov) { headline = governmentPhrasing(headline); subtitulo = governmentPhrasing(subtitulo); }
+    headline = cap(pressSafe(headline));
+    subtitulo = subtitulo ? cap(pressSafe(subtitulo)) : '';
+    const aboutPlayer = s.aboutPlayer === true;
+    const fama = aboutPlayer ? famaIndex(playerTotalBounty()) : (Number.isFinite(Number(s.fama)) ? Number(s.fama) : 1);
+    const place = newsPlacement(fama, s.rank || rankFromSeverity(s.severity));
+    const valor = Number.isFinite(Number(s.valor)) && s.valor !== null ? Number(s.valor) : null;
+    // Novo Mundo: recompensa abaixo de 100 milhões não é manchete (vai para "Pelos cais").
+    if (reg.valorMinimoManchete && valor !== null && valor < reg.valorMinimoManchete) { place.peso = Math.min(place.peso, 1); place.lugar = 'nota'; }
+    const here = weatherHere().region;
+    const delay = Math.max(DEED_TUNING.minPrintDelay, newsDelayBetweenRegions(region, here));
+    const entry = {
+      id, day, deliveryDay: day + delay, scope: 'acumulando',
+      source: fonte === 'Folha do porto' ? 'Folha de ' + (island || region) : fonte, fonte,
+      originSea: region, island: island || null, code: s.code || null,
+      tipo: tipo.id, vies, peso: place.peso, lugar: place.lugar, chapeu: tipo.chapeu,
+      headline, subtitulo, verdade: s.verdade || headline,
+      cartazes: Array.isArray(s.cartazes) ? s.cartazes.slice() : [],
+      envolvidos: Array.isArray(s.envolvidos) ? s.envolvidos.slice() : [],
+      aboutPlayer, valor, edition: null, slot: null, deliveredDay: null
+    };
+    if (!Array.isArray(state.morgansNews)) state.morgansNews = [];
+    state.morgansNews.unshift(entry);
+    // Arquivo com teto: sai a notícia mais velha que já foi entregue ou descartada; a que espera fica.
+    for (let i = state.morgansNews.length - 1; state.morgansNews.length > DEED_TUNING.maxNewsArchive && i >= 0; i--) {
+      if (state.morgansNews[i] && state.morgansNews[i].scope !== 'acumulando') state.morgansNews.splice(i, 1);
+    }
+    return entry;
+  }
+
+  /**
+   * Entrega a edição do dia no mar do navio (seção 8): até 6 notícias, 1 manchete, até 3 colunas e até
+   * 4 notas, e pelo menos metade sobre o mundo. O que não cabe fica para a próxima; o que espera demais
+   * sai da fila. O capitão passa a saber do que leu.
+   */
+  function deliverEdition(day, tx) {
+    const L = ensureLiving();
+    if (!L || !Array.isArray(state.morgansNews)) return null;
+    const here = weatherHere().region;
+    if ((JOURNAL_MODELS.regioes[here] || {}).semJornal) return null;
+    const E = JOURNAL_MODELS.edicao;
+    state.morgansNews.forEach(n => {
+      if (n && n.scope === 'acumulando' && day - Number(n.deliveryDay) > DEED_TUNING.staleDays) n.scope = 'descartada';
+    });
+    const byWeight = (a, b) => (b.peso - a.peso) || (a.day - b.day) || String(a.id).localeCompare(String(b.id));
+    const due = state.morgansNews.filter(n => n && n.scope === 'acumulando' && Number(n.deliveryDay) <= day).sort(byWeight);
+    if (!due.length) return null;
+    const world = due.filter(n => !n.aboutPlayer);
+    const mine = due.filter(n => n.aboutPlayer);
+    const half = Math.floor(E.maxNoticias / 2);
+    const pCount = Math.min(mine.length, half, world.length);
+    const chosen = mine.slice(0, pCount).concat(world.slice(0, E.maxNoticias - pCount)).sort(byWeight);
+    let lead = null;
+    const columns = [];
+    const notes = [];
+    chosen.forEach(n => {
+      if (n.lugar !== 'nota') {
+        if (!lead) lead = n;
+        else if (columns.length < E.maxColunas) columns.push(n);
+      } else if (notes.length < E.maxNotas) notes.push(n);
+    });
+    let items = [lead].concat(columns, notes).filter(Boolean);
+    // Metade da edição é do mundo: notícia do bando a mais volta para a fila (a mais leve primeiro).
+    while (items.filter(n => n.aboutPlayer).length > items.filter(n => !n.aboutPlayer).length) {
+      const drop = items.filter(n => n.aboutPlayer).sort(byWeight).pop();
+      items = items.filter(n => n !== drop);
+      if (drop === lead) lead = null;
+    }
+    if (!items.length) return null;
+    if (!lead) lead = items.find(n => n.lugar !== 'nota') || null;
+    L.editionNo += 1;
+    const no = L.editionNo;
+    if (!Array.isArray(state.captainKnowledge)) state.captainKnowledge = [];
+    items.forEach(n => {
+      n.scope = 'entregue';
+      n.edition = no;
+      n.slot = n === lead ? 'manchete' : (n.lugar === 'nota' ? 'nota' : 'coluna');
+      n.deliveredDay = day;
+      const sig = 'news|' + n.id;
+      if (!state.captainKnowledge.some(k => k && k.sig === sig)) state.captainKnowledge.unshift({ sig, day, source: n.source, fact: n.headline });
+    });
+    if (state.captainKnowledge.length > 50) state.captainKnowledge.length = 50;
+    const ed = { no, day, region: here, lead: lead ? lead.id : null, columns: items.filter(n => n.slot === 'coluna').map(n => n.id), notes: items.filter(n => n.slot === 'nota').map(n => n.id), items: items.length };
+    L.editions.unshift(ed);
+    if (L.editions.length > DEED_TUNING.editionsKept) L.editions.length = DEED_TUNING.editionsKept;
+    if (tx) tx.queueEvent('NEWS_EDITION_DELIVERED', { edition: no, day, region: here, items: items.length, leadId: ed.lead }, { sourceEngine: 'UVP_LIVING_WORLD' });
+    return ed;
+  }
+
+  /** Dias até a facção saber de um ato na região (atraso de notícia até o mar dela mais perto). */
+  function factionLearnDelay(facId, region) {
+    const sh = sheetOf(facId);
+    if (!sh || !sh.presenca.length || sh.presenca.includes(region)) return 1;
+    return Math.max(1, Math.min.apply(null, sh.presenca.map(r => newsDelayBetweenRegions(region, r))));
+  }
+
+  /** Muda a nota do bando com a facção (-100 a 100); ganho dá um quarto negativo a quem está em guerra aberta com ela. */
+  function changePlayerRep(facId, delta, reason) {
+    const L = ensureLiving();
+    if (!sheetOf(facId)) return null;
+    const d = Math.round(Number(delta) || 0);
+    const before = Number(L.playerRep[facId]) || 0;
+    L.playerRep[facId] = clamp(before + d, -100, 100);
+    const ripple = [];
+    if (d > 0) {
+      FACTION_SHEETS.forEach(sh => {
+        if (sh.id === facId || relationBetween(facId, sh.id) !== 'guerra_aberta') return;
+        const loss = Math.round(d * DEED_TUNING.enemyShare);
+        if (!loss) return;
+        L.playerRep[sh.id] = clamp((Number(L.playerRep[sh.id]) || 0) - loss, -100, 100);
+        ripple.push({ fac: sh.id, delta: -loss });
+      });
+    }
+    if (reason) safeLedger('REPUTAÇÃO', sheetOf(facId).nome + ' ' + (d >= 0 ? '+' : '') + d + ' (' + reason + ').');
+    return { fac: facId, before, after: L.playerRep[facId], standing: factionStanding(L.playerRep[facId]).id, ripple };
+  }
+
+  /** Rank do cartaz: o do capitão ou o do ato, o maior, preso ao teto da região. */
+  function posterRankFor(deed) {
+    const mine = actorRankFromScores(getActorAxes('PLAYER').scores);
+    const r = rankIndex(mine) >= rankIndex(deed.rank) ? mine : deed.rank;
+    return clampRankToRegion(r, deed.region);
+  }
+
+  /** Valor arredondado para baixo (o teto do membro nunca passa do capitão). */
+  function floorBounty(v) {
+    const n = Math.max(0, Number(v) || 0);
+    return n <= 10000000 ? Math.floor(n / 100000) * 100000 : Math.floor(n / 1000000) * 1000000;
+  }
+
+  /** Emite um cartaz BNT (seção 9), com erro da Marinha pela semente (7.4). */
+  function issuePoster(alvo, nome, valor, rank, mar, day, tx) {
+    const L = ensureLiving();
+    L.posterSeq += 1;
+    const id = 'BNT-' + String(L.posterSeq).padStart(3, '0');
+    const seed = livingSeed();
+    let erro = npcHash32(seed + '|cartaz|' + id) % 100 < DEED_TUNING.posterErrorPct ? ['foto', 'nome', 'bando'][npcHash32(seed + '|erro|' + id) % 3] : null;
+    const other = erro === 'bando' ? topCrewIn(mar, null) : null;
+    if (erro === 'bando' && !other) erro = 'foto';
+    const poster = {
+      id, alvo, nomeImpresso: erro === 'nome' ? misspellName(nome) : nome, alcunha: null,
+      valor, valorAntigo: null, condicao: 'vivo-ou-morto', estado: 'ativo', erro, rank, mar,
+      bando: other ? crewName(other) : posterCrewName(), diaEmissao: day, diaAtualizado: day, retrato: null
+    };
+    L.posters[id] = poster;
+    if (tx) tx.queueEvent('BOUNTY_ISSUED', { posterId: id, alvo, valor, valorAntigo: null, day }, { sourceEngine: 'UVP_LIVING_WORLD' });
+    return poster;
+  }
+
+  /** Sobe um cartaz em `steps` passos da faixa do rank; foto errada some com a foto nova. */
+  function raisePoster(p, steps, rank, rnd, day, ceiling, tx) {
+    const old = p.valor;
+    let val = old;
+    for (let i = 0; i < steps; i++) val = bountyAfterPoster(val, rank, rnd());
+    if (ceiling !== null && ceiling !== undefined) val = Math.min(val, floorBounty(ceiling));
+    if (val <= old) return false;
+    p.valorAntigo = old;
+    p.valor = val;
+    p.diaAtualizado = day;
+    if (rankIndex(rank) > rankIndex(p.rank)) p.rank = rank;
+    if (p.erro === 'foto') p.erro = null;
+    if (tx) tx.queueEvent('BOUNTY_ISSUED', { posterId: p.id, alvo: p.alvo, valor: val, valorAntigo: old, day }, { sourceEngine: 'UVP_LIVING_WORLD' });
+    return true;
+  }
+
+  /**
+   * Feito público chegou à Marinha: primeiro cartaz ou cartaz novo (5.3), cartaz de membro e alcunha.
+   * Antes do fim do arco 1 o feito fica guardado (o primeiro cartaz nasce depois do arco).
+   */
+  function applyFeat(deed, steps, day, tx) {
+    const L = ensureLiving();
+    const a = arc1State();
+    if (a && a.status !== 'concluido') { L.pendingFeats += steps; return { held: true }; }
+    L.publicFeats += 1;
+    L.featKinds[deed.kind] = (Number(L.featKinds[deed.kind]) || 0) + 1;
+    const rnd = npcRng('cartaz|' + livingSeed() + '|' + deed.id);
+    const rank = posterRankFor(deed);
+    const base = { code: deed.code, region: deed.region, island: deed.island, rank: deed.rank, aboutPlayer: true, day };
+    let cp = captainPoster(L);
+    const out = { issued: [], raised: [] };
+    if (!cp) {
+      const total = steps + Math.min(DEED_TUNING.maxPendingSteps, L.pendingFeats);
+      L.pendingFeats = 0;
+      let val = 0;
+      for (let i = 0; i < total; i++) val = bountyAfterPoster(val, rank, rnd());
+      cp = issuePoster('crew:capitao', captainDisplayName(), val, rank, deed.region, day, tx);
+      out.issued.push(cp.id);
+      publishNews(Object.assign({}, base, { tipo: 'primeiro-cartaz', valor: cp.valor, cartazes: [cp.id], envolvidos: ['crew:capitao'], verdade: deed.verdade, fields: playerNewsFields(deed.region, deed.island) }));
+    } else if (raisePoster(cp, steps, rank, rnd, day, null, tx)) {
+      out.raised.push(cp.id);
+      publishNews(Object.assign({}, base, { tipo: 'recompensa-sobe', valor: cp.valor, cartazes: [cp.id], envolvidos: ['crew:capitao'], verdade: deed.verdade, fields: playerNewsFields(deed.region, deed.island) }));
+    }
+    // Membro que fez o feito ganha cartaz próprio, sempre abaixo do capitão (capitão ≥ 1,1 × membro).
+    const member = deed.memberId ? (state.crew || []).find(c => c && c.id === deed.memberId) : null;
+    if (member) {
+      const ceiling = cp.valor / DEED_TUNING.captainOverMember;
+      const alvo = 'crew:' + member.id;
+      const mp = posterList(L).find(p => p.alvo === alvo);
+      if (!mp) {
+        const val = floorBounty(Math.min(ceiling, bountyAfterPoster(0, rank, rnd())));
+        if (val > 0) {
+          const np = issuePoster(alvo, member.name, val, rank, deed.region, day, tx);
+          out.issued.push(np.id);
+          publishNews(Object.assign({}, base, { tipo: 'membro-em-destaque', valor: np.valor, cartazes: [np.id], envolvidos: [alvo], verdade: deed.verdade, fields: playerNewsFields(deed.region, deed.island, { membro: member.name }) }));
+        }
+      } else if (raisePoster(mp, steps, rank, rnd, day, ceiling, tx)) out.raised.push(mp.id);
+    }
+    // Alcunha do jornal pelo tipo de feito mais repetido (3 feitos públicos).
+    if (!cp.alcunha && L.publicFeats >= DEED_TUNING.nicknameAtFeats) {
+      const kinds = Object.keys(DEED_TUNING.nicknames);
+      const top = kinds.slice().sort((x, y) => (Number(L.featKinds[y]) || 0) - (Number(L.featKinds[x]) || 0) || kinds.indexOf(x) - kinds.indexOf(y))[0];
+      if (top && (Number(L.featKinds[top]) || 0) > 0) {
+        cp.alcunha = DEED_TUNING.nicknames[top];
+        publishNews(Object.assign({}, base, { tipo: 'alcunha-nova', cartazes: [cp.id], envolvidos: ['crew:capitao'], verdade: deed.verdade, fields: playerNewsFields(deed.region, deed.island) }));
+      }
+    }
+    return out;
+  }
+
+  /** O ato ficou conhecido: povo e boato na hora, facções e cartaz pelo atraso, preço e jornal. */
+  function deedBecomesKnown(deed, tx) {
+    const def = DEED_TYPES[deed.kind];
+    const L = ensureLiving();
+    const day = livingDay();
+    deed.knownDay = day;
+    if (!def.discreto) {
+      if (def.povo && deed.code) {
+        const soc = logSocialEvent({ kind: def.povo > 0 ? 'favor' : 'traicao', actorId: 'PLAYER', locationId: deed.code, witnessed: true, weight: def.povo, note: deed.verdade });
+        if (soc && soc.ok) propagateRumor(soc.record.id);
+      }
+      if (!Array.isArray(state.rumors)) state.rumors = [];
+      state.rumors.unshift({ day, source: 'Cais de ' + deed.island, trueVersion: deed.verdade, spreadVersion: pro50DistortRumor(deed.verdade, 1), state: 'fresco', region: deed.region, deliveryDay: day, deedId: deed.id });
+      if (state.rumors.length > 30) state.rumors.length = 30;
+    }
+    Object.keys(def.rep).forEach(fac => {
+      if (sheetOf(fac)) L.deedEffects.push({ deedId: deed.id, type: 'rep', fac, delta: def.rep[fac], dueDay: day + factionLearnDelay(fac, deed.region) });
+    });
+    if (def.feat > 0) L.deedEffects.push({ deedId: deed.id, type: 'feat', steps: def.feat * DEED_TUNING.stepsPerFeat, dueDay: day + factionLearnDelay('fac-mar', deed.region) });
+    if (def.econ && deed.code && islandByCode(deed.code)) applyEventShock(deed.code, def.econ, severityFromRank(deed.rank), deed.verdade);
+    if (def.tipo) {
+      const fields = playerNewsFields(deed.region, deed.island, { oficial: deed.oficial, numero: deed.numero, membro: deed.memberName });
+      const base = { tipo: def.tipo, code: deed.code, region: deed.region, island: deed.island, rank: deed.rank, aboutPlayer: true, verdade: deed.verdade, fields, envolvidos: ['crew:capitao'] };
+      if (def.marineDefeat) {
+        // A mesma derrota da Marinha sai de dois jeitos: o Morgans exagera, o Governo encobre (seção 6).
+        const m = publishNews(Object.assign({}, base, { fonte: 'Jornal do Morgans' }));
+        const govTpl = pickTemplate(DEED_TUNING.governmentLines[deed.kind] || DEED_TUNING.governmentLines[def.tipo], fields, deed.id + '|gov');
+        const g = govTpl ? publishNews(Object.assign({}, base, { fonte: 'Governo Mundial', headline: govTpl, subtitulo: 'O Governo pede que civis denunciem qualquer navio sem bandeira registrada.' })) : null;
+        deed.news = [m, g].filter(Boolean).map(n => n.id);
+      } else {
+        const n = publishNews(base);
+        deed.news = n ? [n.id] : [];
+      }
+    }
+  }
+
+  function recordDeedBody(p, tx) {
+    const def = DEED_TYPES[p.kind];
+    if (!def) return { ok: false, msg: 'Ato desconhecido: ' + p.kind };
+    const L = ensureLiving();
+    const day = livingDay();
+    const code = p.code !== undefined ? p.code : (state.islandCode || null);
+    const isl = code ? islandByCode(code) : null;
+    const region = pressRegionOf(code, p.region);
+    const island = p.island || (isl ? isl.name : newsNameOf(code) || (state.meta && state.meta.location) || region);
+    const key = [p.kind, code || region, day, p.key || ''].join('|');
+    const dup = L.deeds.find(d => d.key === key);
+    if (dup) return { ok: true, deduplicated: true, deed: dup };
+    L.deedSeq += 1;
+    const member = p.memberId ? (state.crew || []).find(c => c && c.id === p.memberId) : null;
+    const fields = playerNewsFields(region, island, { oficial: p.oficial || 'quem estava no caminho' });
+    const deed = {
+      id: 'ATO-' + String(L.deedSeq).padStart(4, '0'), key, day, kind: p.kind, code, region, island,
+      rank: deedRankIn(p.rank || 'D', region), witnessed: p.witnessed !== false, knownDay: null,
+      oficial: p.oficial || null, numero: p.numero || null, memberId: member ? member.id : null, memberName: member ? member.name : null,
+      verdade: cap(fillNewsTemplate(def.verdade, fields)), news: []
+    };
+    L.deeds.unshift(deed);
+    if (L.deeds.length > 80) L.deeds.length = 80;
+    if (deed.witnessed) deedBecomesKnown(deed, tx);
+    if (tx) tx.queueEvent('DEED_RECORDED', { id: deed.id, kind: deed.kind, code, region, witnessed: deed.witnessed, day }, { sourceEngine: 'UVP_LIVING_WORLD' });
+    return { ok: true, deed };
+  }
+
+  /**
+   * Ato do bando do jogador (faccoes-e-bandos 13.2; jornal 3.1). Só conta o que alguém viu: sem
+   * testemunha o ato fica guardado até discoverDeed. Roda na transação de quem chama (ou abre a sua).
+   * @param {object} input {kind, code?, region?, island?, rank?, oficial?, numero?, memberId?, witnessed?, key?}
+   */
+  function recordDeed(input) {
+    const p = input || {};
+    return runTx('Ato do bando: ' + p.kind, ['UVP_LIVING_WORLD', 'UVP_SOCIAL_MEMORY', 'UVP_ECON_ENGINE'], (tx) => recordDeedBody(p, tx));
+  }
+
+  /** Alguém descobriu um ato sem testemunha: daqui em diante ele corre como se tivesse sido visto. */
+  function discoverDeed(deedId) {
+    return runTx('Ato descoberto: ' + deedId, ['UVP_LIVING_WORLD', 'UVP_SOCIAL_MEMORY', 'UVP_ECON_ENGINE'], (tx) => {
+      const deed = ensureLiving().deeds.find(d => d.id === deedId);
+      if (!deed) return { ok: false, msg: 'Ato não encontrado.' };
+      if (deed.knownDay !== null) return { ok: true, already: true, deed };
+      deed.discovered = true;
+      deedBecomesKnown(deed, tx);
+      return { ok: true, deed };
+    });
+  }
+
+  /** Efeitos que chegaram hoje: a facção soube (nota) e a Marinha soube (cartaz). */
+  function processDeedEffects(day, tx) {
+    const L = ensureLiving();
+    const due = L.deedEffects.filter(e => e.dueDay <= day);
+    if (!due.length) return [];
+    L.deedEffects = L.deedEffects.filter(e => e.dueDay > day);
+    return due.map(e => {
+      const deed = L.deeds.find(d => d.id === e.deedId) || null;
+      if (e.type === 'rep') return Object.assign({ type: 'rep' }, changePlayerRep(e.fac, e.delta, deed ? deed.verdade : null));
+      return deed ? Object.assign({ type: 'feat' }, applyFeat(deed, e.steps, day, tx)) : null;
+    }).filter(Boolean);
+  }
+
+  /** Captura, soltura, perdão ou morte dada pelo Governo: muda o estado do cartaz, sem cartaz novo (7.3). */
+  function setPosterState(ref, estado, opts) {
+    const o = opts || {};
+    return runTx('Cartaz: ' + ref + ' → ' + estado, ['UVP_LIVING_WORLD'], () => {
+      const L = ensureLiving();
+      const p = L.posters[ref] || posterList(L).find(x => x.alvo === ref);
+      if (!p) return { ok: false, msg: 'Cartaz não encontrado.' };
+      if (!POSTER_STATES.includes(estado)) return { ok: false, msg: 'Estado de cartaz inválido: ' + estado };
+      const before = p.estado;
+      p.estado = estado;
+      if (o.condicao && JOURNAL_MODELS.cartaz.condicoes[o.condicao]) p.condicao = o.condicao;
+      if (o.nomeCorrigido) { p.nomeImpresso = o.nomeCorrigido; if (p.erro === 'nome') p.erro = null; }
+      if (estado === 'capturado' && before !== 'capturado') {
+        const who = p.alvo === 'crew:capitao' ? captainDisplayName() : p.nomeImpresso;
+        const region = weatherHere().region;
+        publishNews({ tipo: 'captura', region, code: state.islandCode || null, aboutPlayer: true, cartazes: [p.id], envolvidos: [p.alvo], fields: playerNewsFields(region, newsNameOf(state.islandCode) || region, { membro: who }) });
+      }
+      return { ok: true, poster: p, before };
+    });
+  }
+
+  /** Muda a nota do bando com uma facção por cena (convite, pacto, traição). */
+  function adjustPlayerRep(facId, delta, reason) {
+    return runTx('Reputação com facção: ' + facId, ['UVP_LIVING_WORLD'], () => {
+      const r = changePlayerRep(facId, delta, reason || 'cena');
+      return r ? Object.assign({ ok: true }, r) : { ok: false, msg: 'Facção desconhecida.' };
+    });
+  }
+
+  /** O bando vira alvo de caça desta facção nesta região? (4.3: a partir de 30 milhões, com cartaz.) */
+  function playerHuntTarget(facId, region) {
+    if (!HUNTING_FACTIONS.includes(facId)) return null;
+    if (weatherHere().region !== region || !captainPoster(ensureLiving())) return null;
+    const total = playerTotalBounty();
+    const tier = pro50BountyResponseTier(total);
+    return tier === 'Patrulha Local' ? null : { bounty: total, tier, name: playerCrewLabel(region) };
+  }
+
+  /** Lado de quem caiu em combate (para saber que ato foi): Marinha, civil, caçador ou outro. */
+  function defenderSide(defId) {
+    const id = String(defId || '');
+    const ent = getEntityReadOnly(id);
+    const known = findKnownNpc(id) || (typeof npcBankById === 'function' ? npcBankById(id) : null);
+    const name = (known && known.name) || (ent && ent.name) || 'um desconhecido';
+    const text = [ent && ent.role, ent && ent.fields && ent.fields['Alianças'], known && known.role, known && known.profession, known && known.summary].filter(Boolean).join(' ');
+    if (/Marinha|marinheir|almirante|comodoro|guarnição/i.test(text)) return { name, side: 'marinha' };
+    if ((known && known.kind === 'civil') || /\bcivil\b|pescador|mercador|camponês|criança/i.test(text)) return { name, side: 'civil' };
+    if (/caçador(a)? de recompensa/i.test(text)) return { name, side: 'cacador' };
+    return { name, side: 'outro' };
+  }
+
+  /** Vitória do capitão em combate vira ato (vitória sobre a Marinha, ataque a civis ou briga). */
+  function deedFromDefeat(defId, defRank, input, tx) {
+    const p = input || {};
+    const who = defenderSide(defId);
+    const kind = who.side === 'marinha' ? (p.naval ? 'afundar-navio-marinha' : 'vitoria-marinha') : who.side === 'civil' ? 'ataque-civis' : 'briga';
+    const v = ensureState();
+    const atSea = Boolean(v && v.voyage && v.voyage.active);
+    // Quem cai e sobrevive conta; morte no mar aberto, sem ninguém por perto, fica guardada.
+    const witnessed = p.witnessed !== undefined ? Boolean(p.witnessed) : !(p.lethal && atSea);
+    return recordDeedBody({ kind, rank: defRank, oficial: who.name, witnessed, key: String(defId).toUpperCase(), memberId: p.memberId || null }, tx);
+  }
+
+  /** Visão do jornal e dos cartazes para painel e narrador (etapa 6). */
+  function pressView() {
+    const L = ensureLiving();
+    const ed = L.editions[0] || null;
+    const byId = new Map((state.morgansNews || []).filter(Boolean).map(n => [n.id, n]));
+    return {
+      edition: ed ? Object.assign({}, ed, { leadNews: byId.get(ed.lead) || null, columnNews: ed.columns.map(id => byId.get(id)).filter(Boolean), noteNews: ed.notes.map(id => byId.get(id)).filter(Boolean) }) : null,
+      waiting: (state.morgansNews || []).filter(n => n && n.scope === 'acumulando').length,
+      posters: posterList(L).map(p => Object.assign({}, p, { valorTexto: formatBerries(p.valor), extenso: bountyInWords(p.valor), novoValor: Boolean(p.valorAntigo) })),
+      totalBounty: playerTotalBounty(),
+      fame: getCrewPhaseByBounty(playerTotalBounty()),
+      response: pro50BountyResponseTier(playerTotalBounty()),
+      standings: FACTION_SHEETS.map(sh => Object.assign({ id: sh.id, name: sh.nome }, factionStanding(L.playerRep[sh.id]))),
+      deeds: L.deeds.slice(0, 12)
+    };
+  }
+
   if (window.UVP_EVENT_BUS && typeof window.UVP_EVENT_BUS.on === 'function') {
     window.UVP_EVENT_BUS.on('NPC_DIED', (evt) => uvpRunListenerTx('Mundo vivo: rosto de facção caiu', ['UVP_LIVING_WORLD'], () => onNpcDied((evt && evt.payload) || {})), { engine: 'UVP_LIVING_WORLD', priority: 70 });
   } else {
@@ -5496,11 +6055,16 @@
   }
 
   function stepLivingDayStart(day, tx) {
-    return { weather: stepWeatherDay(day, tx), factions: stepFactionsDay(day, tx) };
+    const weather = stepWeatherDay(day, tx);
+    const factions = stepFactionsDay(day, tx);
+    // Atos do bando que as facções souberam hoje (nota e cartaz) e, por último, a edição do dia.
+    const deeds = processDeedEffects(day, tx);
+    const edition = deliverEdition(day, tx);
+    return { weather, factions, deeds, edition };
   }
 
   window.UVP_LIVING_WORLD = Object.freeze({
-    version: '1.1.0',
+    version: '1.2.0',
     weatherIn,
     weatherHere,
     forecastHere,
@@ -5522,7 +6086,15 @@
     pauseForLeader,
     crewClash,
     milestoneGuardedIslands: (day) => Array.from(guardedIslands(day || livingDay())),
-    strawHatSchedule: () => strawHatSchedule(livingSeed())
+    strawHatSchedule: () => strawHatSchedule(livingSeed()),
+    publishNews: (spec) => runTx('Notícia: ' + ((spec && spec.tipo) || '?'), ['UVP_LIVING_WORLD'], () => publishNews(spec)),
+    recordDeed,
+    discoverDeed,
+    setPosterState,
+    adjustPlayerRep,
+    standingWith: (facId) => factionStanding((ensureLiving().playerRep || {})[facId]),
+    pressView,
+    newsNameOf
   });
 
   // ---------------------------------------------------------------------------

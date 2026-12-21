@@ -324,7 +324,8 @@ t('ARC-09: relação com a rival pede motivo, vira inimiga declarada e persiste 
     const steps = ['provocar', 'humilhar', 'trair'].map(a => A.rivalAct(a, 'teste: ' + a));
     const rc = JSON.parse(JSON.stringify(state.rivalCrew));
     const npc = state.npcs.find(n => n.id === rc.captainNpcId);
-    const heads = window.UVP_WORLD_SIM.getHeadlines().map(h => h.text || h.headline || '').filter(t => /jura caçar/.test(t));
+    // A notícia entra na lista única do jornal na hora e chega ao navio numa edição (Pacote V, etapa 4).
+    const heads = (state.morgansNews || []).filter(n => /jura caçar/.test(n.headline) && n.tipo === 'rival-confronto' && n.aboutPlayer);
     const saved = JSON.stringify(state);
     state.rivalCrew = null;
     const load = applyStateTransactional(saved, { label: 'teste' });
