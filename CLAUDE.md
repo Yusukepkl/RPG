@@ -9,6 +9,9 @@
 7. Depois de mexer em `public/js`, atualize os hashes de `updates/registry.json` (`node scripts/registry-hashes.mjs`). Nunca rode `scripts/test-baseline-characterization.mjs` sem `verify` ou `capture`.
 8. Nunca ponha a chave do Gemini no cliente nem no repositório. Não copie falas das obras.
 9. Commits em Conventional Commits; mudança de UI precisa de screenshot em `production/qa/evidence/`.
+10. Skills só sob demanda: use a skill `router` para escolher as da tarefa atual e não carregue outras. Projeto web: ignore skills de engine. Índice: `docs/skills-instaladas.md`.
+11. Antes de mexer em vários arquivos, `writing-plans`; antes de dizer que terminou, `verification-before-completion`.
+12. Tipagem estrita (TypeScript sem `any` solto; o mesmo cuidado com os tipos no JS do jogo) e separação clara entre estado do jogo, sistemas (regras) e interface.
 
 Pastas a ignorar (não vasculhar sem motivo): `node_modules/`, `dist/`, `.claude/third_party/`, `.claude/engines/`, `.claude/genres/`, `studio-tests/`, `production/session-logs/`.
 

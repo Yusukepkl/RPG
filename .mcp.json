@@ -1,0 +1,6 @@
+{
+  "mcpServers": {},
+  "_desativado": {
+    "aseprite": {"command": "uv", "args": ["--directory", "${ASEPRITE_MCP_DIR:-../aseprite-mcp}", "run", "-m", "aseprite_mcp"], "env": {"ASEPRITE_PATH": "${ASEPRITE_PATH:-aseprite}"}}
+  }
+}

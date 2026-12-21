@@ -10,5 +10,6 @@ Fila, em ordem (uma frente por vez):
 4. Sistema de poder completo por cultura (poderes, técnicas, estágios), unificado com regras de afetar/anular e raridade real, com base nas wikis oficiais.
 Decisões em aberto do Jhon: 88 ilhas do atlas-100 viram dado?; antagonista do arco 1 revida no combate?; renomear "universo" para "cultura" no código e nos docs.
 Pendências menores: generateProceduralItem ainda não usa ITEMS_CATALOG.
+Ferramentas (2026-12-21, fora dos pacotes): skills web novas em .claude/skills (SpriteCook sem Godot, codixel, sprite-stacking, game-assets-enhancement, superpowers, skill-creator; game-loop 3.1.0), aseprite-mcp desativado em .mcp.json, CLAUDE.md regras 10-12, índice em docs/skills-instaladas.md. Ainda sem commit (Jhon pediu sem commit automático).
 Docs: auditoria em /mnt/project-files/auditoria/etapa1-2-diagnostico-e-plano.md; lore em docs/lore/ (mapa-e-ilhas, atlas-100-ilhas, arcos-2-a-5-e-a-catastrofe, faccoes-e-bandos, narrador-tom-e-falas, jornal-e-cartazes, doze-universos-e-tripulacao, personagens-das-obras); regras completas em docs/regras-do-estudio.md; ADRs em docs/architecture/; design em design/.
 Testes: npm test (34 suítes, 34/34 em 2026-12-21, depois da etapa 4), npx tsc --noEmit, npx vite build.
