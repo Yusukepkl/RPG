@@ -495,7 +495,7 @@
     const npcNotes = [];
     const livingDays = [];
 
-    return runTx('Avançar relógio mundial (+' + count + 'd)', ['UVP_WORLD_SIM', 'UVP_NPC_BRAIN', 'UVP_ECON_ENGINE', 'UVP_VOYAGE_ENGINE', 'UVP_SYSTEMIC_ENGINES'], (tx) => {
+    return runTx('Avançar relógio mundial (+' + count + 'd)', ['UVP_WORLD_SIM', 'UVP_NPC_BRAIN', 'UVP_NPC_ENGINE', 'UVP_ECON_ENGINE', 'UVP_VOYAGE_ENGINE', 'UVP_SYSTEMIC_ENGINES'], (tx) => {
       for (let i = 0; i < count; i++) {
         v.worldSim.day += 1;
         v.worldSim.tickCount += 1;
@@ -516,9 +516,11 @@
           }
         });
 
-        // 2. Step autonomous NPCs & rivals off-screen
+        // 2. Agentes antigos pela agenda e a vida de quem o capitão conhece (metas do dia, Pacote V)
         const nRes = window.UVP_NPC_BRAIN.stepDay(v.worldSim.day);
         if (nRes && nRes.notes && nRes.notes.length) npcNotes.push.apply(npcNotes, nRes.notes);
+        const lifeEnded = window.UVP_NPC_ENGINE.stepDay(v.worldSim.day, tx);
+        if (lifeEnded && lifeEnded.length) npcNotes.push.apply(npcNotes, lifeEnded.map(e => e.text));
 
         // 3. Shift island stocks & prices
         window.UVP_ECON_ENGINE.stepDay(v.worldSim.day);
@@ -941,6 +943,7 @@
           if (!Array.isArray(v.npcs[def.id].defeats)) v.npcs[def.id].defeats = [];
           v.npcs[def.id].defeats.unshift({ day: v.worldSim.day, by: atk.id, lethal: Boolean(p.lethal) });
           v.npcs[def.id].lastAction = (p.lethal ? 'Abatido' : 'Derrotado') + ' em combate por ' + atk.id + ' no Dia ' + v.worldSim.day + '.';
+          if (!p.lethal) { v.npcs[def.id].status = 'recuperação'; v.npcs[def.id].recoverUntil = v.worldSim.day + 3; }
         }
         if (p.lethal && def.id !== 'PLAYER' && window.UVP_CAUSALITY_ENGINE && typeof window.UVP_CAUSALITY_ENGINE.executeNpcDeath === 'function') {
           const deathRes = window.UVP_CAUSALITY_ENGINE.executeNpcDeath({
@@ -1141,9 +1144,14 @@
   // ---------------------------------------------------------------------------
   // 4. UVP_NPC_BRAIN (P1 — Agenda Autônoma de NPC-001..014, CHAR-001 e CHAR-002)
   // ---------------------------------------------------------------------------
-  // Destinos possíveis da agenda dos NPCs: todo local da superfície (o Inferno não entra na rotina de ninguém).
-  const LOC_IDS = Object.freeze(((getDb() && Array.isArray(getDb().locations)) ? getDb().locations : [])
-    .filter(l => l.region !== 'Inferno').map(l => l.id));
+  // Cada agente segue a rota da própria agenda (AGENT_AGENDAS, módulo 02) e anda na meta pela regra
+  // das pessoas (NPC_GOALS.missao). Não há sorteio de viagem, de evolução nem de revés (Pacote V).
+
+  /** Região de um local do Códex (LOC-xxx). */
+  function locRegion(locId) {
+    const l = ((getDb() && Array.isArray(getDb().locations)) ? getDb().locations : []).find(x => x.id === locId);
+    return l ? l.region : null;
+  }
 
   function stepNpcDay(day) {
     const v = ensureState();
@@ -1151,7 +1159,7 @@
     const notes = [];
     const ids = Object.keys(v.npcs);
 
-    ids.forEach((id, idx) => {
+    ids.forEach((id) => {
       const a = v.npcs[id];
       // Dead actors never move or act again (temporal/causal consistency)
       if (a.status === 'morto' || (state.txInfra && state.txInfra.deadActors && state.txInfra.deadActors[id])) {
@@ -1188,35 +1196,56 @@
         return;
       }
 
-      const roll = detRand('npc|' + id + '|' + day + '|' + idx);
-      // Travel chance (~22%)
-      if (roll < 0.22) {
-        const destIdx = Math.floor(detRand('dest|' + id + '|' + day) * LOC_IDS.length);
-        const nextLoc = LOC_IDS[destIdx];
-        if (nextLoc && nextLoc !== a.locationId && !isLocDestroyed(nextLoc)) {
-          a.destinationId = nextLoc;
-          a.travelDaysLeft = 1 + (Math.floor(detRand('td|' + id + '|' + day) * 3));
-          a.status = 'em viagem';
-          a.lastAction = 'Partiu de ' + a.locationId + ' rumo a ' + nextLoc + ' (' + a.travelDaysLeft + 'd).';
-          notes.push(id + ' zarpou para ' + nextLoc);
-        }
-      } else if (roll > 0.90) {
-        // Off-screen evolution
-        a.powerLevel = Math.min(99, a.powerLevel + 2);
-        const evTxt = 'Evolução fora de tela no Dia ' + day + ' (nível ' + a.powerLevel + ').';
-        a.evolutions.push(evTxt);
-        a.lastAction = evTxt;
-        notes.push(id + ' evoluiu fora de tela');
-      } else if (roll > 0.84 && roll <= 0.90) {
-        // Off-screen setback/defeat
-        const dfTxt = 'Derrota/contratempo fora de tela em ' + a.locationId + ' (Dia ' + day + ').';
-        a.defeats.push(dfTxt);
-        a.status = 'recuperação';
-        a.lastAction = dfTxt;
-        notes.push(id + ' sofreu revés em ' + a.locationId);
-      } else {
+      // Recuperação de uma derrota em combate termina no prazo (sem sorteio).
+      if (a.status === 'recuperação') {
+        if (Number(a.recoverUntil) > day) { a.lastDay = day; return; }
         a.status = 'em campo';
-        a.lastAction = 'Avançou objetivo em ' + a.locationId + ': ' + a.goal;
+        a.recoverUntil = null;
+      }
+
+      // Meta pela regra das pessoas (NPC_GOALS.missao): passo, recuo ou nada; ao concluir, um marco.
+      const gp = (a.goalProgress && typeof a.goalProgress === 'object') ? a.goalProgress : { id: 'missao', startDay: day, progress: 0, setbacks: 0 };
+      const region = locRegion(a.locationId);
+      const gr = npcGoalDay(gp, { id, bankId: id, kind: 'civil' }, { seed: livingSeed(), day, badWeather: false, islandShock: false });
+      gp.progress = gr.progress;
+      gp.setbacks = gr.setbacks;
+      a.goalProgress = gp;
+      if (gr.outcome === 'concluida') {
+        a.milestones = (Number(a.milestones) || 0) + 1;
+        a.evolutions.push('Dia ' + day + ': passo decisivo na meta (' + a.goal + ').');
+        if (a.evolutions.length > 12) a.evolutions.splice(0, a.evolutions.length - 12);
+        a.lastAction = 'Deu um passo decisivo em ' + a.locationId + ': ' + a.goal + '.';
+        a.goalProgress = { id: 'missao', startDay: day, progress: 0, setbacks: 0 };
+        notes.push(id + ' avançou a meta');
+      } else {
+        a.lastAction = (gr.change === 'avanço' ? 'Avançou' : gr.change === 'recuo' ? 'Teve um contratempo em' : 'Seguiu') + ' a meta em ' + a.locationId + ': ' + a.goal;
+      }
+      a.status = 'em campo';
+
+      // Rota da agenda (AGENT_AGENDAS): fica o tempo da estadia e segue para a próxima parada.
+      const ag = (typeof AGENT_AGENDAS !== 'undefined') ? AGENT_AGENDAS[id] : null;
+      // Quem a história tirou da rota fica uns dias onde está e depois volta para ela.
+      const here = ag ? ag.route.indexOf(a.locationId) : -1;
+      if (ag && (ag.route.length > 1 || here === -1)) {
+        a.stayDays = (Number(a.stayDays) || 0) + 1;
+        const wait = here === -1 ? Math.max(ag.stay, 3) : ag.stay;
+        if (a.stayDays >= wait) {
+          let next = null;
+          for (let k = 1; k <= ag.route.length; k++) {
+            const cand = here === -1 ? ag.route[k - 1] : ag.route[(here + k) % ag.route.length];
+            if (cand !== a.locationId && !isLocDestroyed(cand)) { next = cand; break; }
+          }
+          if (next && region && portClosedIn(region)) {
+            a.lastAction = 'Esperou o porto de ' + a.locationId + ' abrir para seguir viagem.';
+          } else if (next) {
+            a.destinationId = next;
+            a.travelDaysLeft = agentTravelDays(region, locRegion(next));
+            a.stayDays = 0;
+            a.status = 'em viagem';
+            a.lastAction = 'Partiu de ' + a.locationId + ' rumo a ' + next + ' (' + a.travelDaysLeft + 'd), pela própria agenda.';
+            notes.push(id + ' zarpou para ' + next);
+          }
+        }
       }
       a.lastDay = day;
     });
@@ -4008,6 +4037,9 @@
         else if (wasRumor) rec.memoryNote = 'O boato era verdade: encontrado no dia ' + day + (a.island ? ' em ' + a.island : '') + '.';
         npcHistory(rec, day, wasRumor ? 'Deixou de ser boato' + (a.island ? ' em ' + a.island : '') + '.' : 'Reencontro' + (a.island ? ' em ' + a.island : '') + '.');
       }
+      if (!rec.goal) giveNpcGoal(rec, day);
+      // Onde o encontro aconteceu vale por um tempo (a cena); depois a rotina manda de novo.
+      if (a.subPlaceId || a.subPlaceName) rec.metAt = { day, minute: UVP_CLOCK.getMinute(), subPlaceId: a.subPlaceId || null, subPlaceName: a.subPlaceName || null };
       if (tx) tx.queueEvent('NPC_MET', { npcId: rec.id, isNew, bankId: rec.bankId || null, islandCode: rec.islandCode || null }, { sourceEngine: 'UVP_NPC_ENGINE' });
       return { ok: true, npc: rec, isNew };
     });
@@ -4084,23 +4116,28 @@
     const gate = rulesGateCheck('Promover NPC a combatente', { npcId: rec.id, classId: cls.id, rank });
     if (gate && gate.ok === false) return gate;
     return runTx('Civil vira combatente', ['UVP_NPC_ENGINE'], (tx) => {
-      const day = Number(state.worldDay) || 1;
-      rec.kind = 'combatente';
-      rec.combatant = true;
-      rec.profession = '';
-      rec.classId = cls.id;
-      rec.subclass = subclass;
-      rec.crewClass = cls.label + '/' + subclass;
-      rec.role = rec.crewClass;
-      rec.affinityId = o.affinityId || null;
-      rec.rank = rank;
-      rec.tier = rank;
-      rec.stage = npcStageForRank(rank, Boolean(rec.affinityId || rec.akumaType));
-      rec.promoted = true;
-      npcHistory(rec, day, 'Virou ' + rec.crewClass + ': ' + String(o.reason).trim());
-      if (tx) tx.queueEvent('NPC_BECAME_COMBATANT', { npcId: rec.id, classId: cls.id, rank }, { sourceEngine: 'UVP_NPC_ENGINE' });
+      applyCombatantChange(rec, cls, subclass, o.affinityId || null, rank, String(o.reason).trim(), Number(state.worldDay) || 1, tx);
       return { ok: true, npc: rec };
     });
+  }
+
+  /** Um caminho só para o civil que vira combatente (história ou meta de vida). Roda em transação. */
+  function applyCombatantChange(rec, cls, subclass, affinityId, rank, reason, day, tx) {
+    rec.kind = 'combatente';
+    rec.combatant = true;
+    rec.profession = '';
+    rec.classId = cls.id;
+    rec.subclass = subclass;
+    rec.crewClass = cls.label + '/' + subclass;
+    rec.role = rec.crewClass;
+    rec.affinityId = affinityId;
+    rec.rank = rank;
+    rec.tier = rank;
+    rec.stage = npcStageForRank(rank, Boolean(rec.affinityId || rec.akumaType));
+    rec.promoted = true;
+    rec.routineOverride = null;
+    npcHistory(rec, day, 'Virou ' + rec.crewClass + ': ' + reason);
+    if (tx) tx.queueEvent('NPC_BECAME_COMBATANT', { npcId: rec.id, classId: cls.id, rank }, { sourceEngine: 'UVP_NPC_ENGINE' });
   }
 
   /** Relação atual do bando do Chapéu de Palha com o jogador. */
@@ -4225,8 +4262,284 @@
     }).filter(Boolean);
   }
 
+
+  // ---------------------------------------------------------------------------
+  // VIDA DAS PESSOAS (Pacote V, etapa 5): meta que anda por dia e termina, rotina por hora e maré,
+  // lembrança do que viram o bando fazer. Regras e tabelas no módulo 02 (NPC_ROUTINES, NPC_GOALS).
+  // Só pessoas conhecidas (state.npcs, vivas, fora de boato). Tudo pela semente e pelo dia.
+  // ---------------------------------------------------------------------------
+  const _placesByIsland = new Map();
+
+  /** A pessoa vive no mundo (não morreu e já foi encontrada)? */
+  function npcLives(rec) {
+    return Boolean(rec && rec.alive !== false && rec.status !== 'rumor' && !npcIsDead(rec.id));
+  }
+
+  /** Região onde a pessoa mora agora (ilha do atlas; sem ilha, o mar do registro). */
+  function npcRegionOf(rec) {
+    const isl = rec && rec.islandCode ? islandByCode(rec.islandCode) : null;
+    const place = isl || (rec && (rec.sea || rec.regionBase)) || 'East Blue';
+    return typeof regionOfPlace === 'function' ? regionOfPlace(place) : String(place);
+  }
+
+  /** Lugares de cena de uma ilha do atlas (esqueleto puro, guardado por código). */
+  function placesOfIsland(code) {
+    if (!code) return [];
+    if (_placesByIsland.has(code)) return _placesByIsland.get(code);
+    const isl = islandByCode(code);
+    const list = isl && typeof islandPlaceSkeleton === 'function' ? islandPlaceSkeleton(isl) : [];
+    _placesByIsland.set(code, list);
+    return list;
+  }
+
+  /** Papel de um lugar já montado pela tela (id `<código>-P<n>` ou nome do papel). */
+  function roleIdOfPlace(p) {
+    if (p && p.roleId) return p.roleId;
+    const k = PLACE_TEMPLATES_BY_ROLE.findIndex(t => t.role === (p && p.role));
+    return k >= 0 ? PLACE_ROLE_IDS[k] : null;
+  }
+
+  /** Porto em tempo difícil para o comércio: bloqueio na região ou choque de preço ativo na ilha. */
+  function islandHardTimes(code, region, day) {
+    if (region && blockadeOn(region, day)) return true;
+    const v = ensureState();
+    const isl = code && v && v.econ && v.econ.islands ? v.econ.islands[code] : null;
+    return Boolean(isl && Array.isArray(isl.shocks) && isl.shocks.some(sh => (Number(sh.mult) || 1) > 1
+      && (Number(sh.fromDay) || 0) <= day && (sh.untilDay === null || sh.untilDay === undefined || sh.untilDay >= day)));
+  }
+
+  /**
+   * Onde a pessoa está agora, pela rotina, pela hora e pela maré do relógio único.
+   * @param {object} rec registro de state.npcs (ou agente do UVP_NPC_BRAIN)
+   * @param {{minute?: number, tide?: object, places?: object[], islandCode?: string}} [opts]
+   *   places: lugares que a tela já montou (sem eles, o esqueleto da ilha da pessoa)
+   * @returns {{at: string, routine: string, away: boolean, offIsland: boolean, placeId: (string|null), placeName: (string|null), label: string}}
+   */
+  function npcPlaceNow(rec, opts) {
+    const o = opts || {};
+    const minute = Number.isFinite(Number(o.minute)) ? Number(o.minute) : UVP_CLOCK.getMinute();
+    const tide = o.tide || currentTide();
+    const met = rec && rec.metAt;
+    if (met && met.day === livingDay() && minute >= met.minute && minute - met.minute < NPC_GOAL_TUNING.metStayMinutes) {
+      return { at: 'encontro', routine: npcRoutineIdOf(rec), away: false, offIsland: false, placeId: met.subPlaceId, placeName: met.subPlaceName, label: met.subPlaceName || 'Onde foi encontrado' };
+    }
+    const w = npcWhereAt(rec, minute, tide);
+    if (w.away) return { at: w.at, routine: w.routine, away: true, offIsland: w.offIsland, placeId: null, placeName: w.label, label: w.label };
+    const given = Array.isArray(o.places) && o.places.length ? o.places.map(p => Object.assign({}, p, { roleId: roleIdOfPlace(p) })) : null;
+    const places = given || placesOfIsland(o.islandCode || (rec && rec.islandCode));
+    const p = typeof islandPlaceForRole === 'function' ? islandPlaceForRole(places, w.at) : null;
+    return { at: w.at, routine: w.routine, away: false, offIsland: false, placeId: p ? String(p.id) : null, placeName: p ? String(p.name) : null, label: p ? String(p.name) : w.at };
+  }
+
+  /** Meta nova para quem não tem (encontro, save antigo ou fim do descanso). Roda em transação. */
+  function giveNpcGoal(rec, day) {
+    rec.goal = npcGoalFor(rec, livingSeed(), day);
+    npcHistory(rec, day, 'Meta: ' + rec.goal.label + '.');
+    return rec.goal;
+  }
+
+  /** Muda a pessoa para outra ilha do mesmo mar (pela semente). Devolve a ilha nova ou null. */
+  function moveNpcIsland(rec, day) {
+    if (typeof ALL_ISLANDS === 'undefined' || typeof regionOfPlace !== 'function') return null;
+    const region = npcRegionOf(rec);
+    const opts = ALL_ISLANDS.filter(i => i && i.code !== rec.islandCode && regionOfPlace(i) === region
+      && !(window.UVP_WORLD_SYNC && typeof window.UVP_WORLD_SYNC.isLocationDestroyed === 'function' && window.UVP_WORLD_SYNC.isLocationDestroyed(i.code)));
+    if (!opts.length) return null;
+    const isl = opts[npcHash32(livingSeed() + '|muda|' + rec.id + '|' + day) % opts.length];
+    rec.island = isl.name;
+    rec.islandCode = isl.code;
+    rec.sea = isl.sea || rec.sea;
+    rec.subPlaceId = '';
+    rec.subPlaceName = '';
+    return isl;
+  }
+
+  /** Civil que juntou coragem e embarcou como pirata: vira combatente da faixa mínima do mar e sai da ilha. */
+  function npcBecomesPirate(rec, day, tx) {
+    const region = npcRegionOf(rec);
+    const rnd = npcRng(livingSeed() + '|pirata|' + rec.id + '|' + day);
+    const clsId = npcPickWeighted(rnd, NPC_TUNING.combatantClassWeights);
+    const cls = CREW_CLASSES.find(c => c.id === clsId) || CREW_CLASSES.find(c => c.id === 'combatente');
+    const subclass = npcPick(rnd, cls.subclasses);
+    const rank = regionRankRange(region).min;
+    const from = rec.island || region;
+    applyCombatantChange(rec, cls, subclass, null, rank, 'embarcou num navio pirata saindo de ' + from, day, tx);
+    rec.island = '';
+    rec.islandCode = '';
+    rec.subPlaceId = '';
+    rec.subPlaceName = '';
+    rec.memoryNote = 'Embarcou como pirata no dia ' + day + ', saindo de ' + from + '.';
+    return rec.name + ' embarcou num navio pirata como ' + rec.crewClass;
+  }
+
+  /** Treino concluído: sobe um rank, sem passar do teto do mar onde está. */
+  function npcRankUp(rec) {
+    const region = npcRegionOf(rec);
+    const cur = normalizeRankLabel(rec.rank) || 'E';
+    const next = RANK_TIERS[Math.min(RANK_TIERS.length - 1, rankIndex(cur) + 1)];
+    const capped = clampRankToRegion(next, region);
+    if (rankIndex(capped) <= rankIndex(cur)) return rec.name + ' treinou, mas já está no teto de força do ' + region;
+    rec.rank = capped;
+    rec.tier = capped;
+    rec.stage = npcStageForRank(capped, Boolean(rec.affinityId || rec.akumaType));
+    return rec.name + ' treinou e subiu para o rank ' + capped;
+  }
+
+  /** Fim de uma meta: o efeito, a lembrança, o histórico e o boato de cais. */
+  function finishNpcGoal(rec, outcome, day, tx) {
+    const goal = rec.goal;
+    const g = NPC_GOALS[goal.id];
+    const effect = outcome === 'concluida' ? g.win : g.lose;
+    const fromIsland = rec.island || '';
+    const fromCode = rec.islandCode || '';
+    const region = npcRegionOf(rec);
+    const lower = (t) => String(t || '').charAt(0).toLowerCase() + String(t || '').slice(1);
+    let text;
+    if (effect === 'quita') {
+      text = rec.name + ' quitou a dívida antiga';
+      rec.memoryNote = 'Quitou a dívida no dia ' + day + '.';
+    } else if (effect === 'foge') {
+      const isl = moveNpcIsland(rec, day);
+      text = rec.name + ' fugiu da dívida' + (isl ? ' e foi parar em ' + isl.name : ' e se esconde pela ilha');
+      if (isl) rec.memoryNote = 'Fugiu de ' + fromIsland + ' por causa de uma dívida (dia ' + day + ').';
+    } else if (effect === 'abre_banca') {
+      rec.routineOverride = 'comerciante';
+      rec.business = true;
+      text = rec.name + ' abriu a própria banca';
+      rec.memoryNote = 'Tem banca própria desde o dia ' + day + '.';
+    } else if (effect === 'muda') {
+      const isl = moveNpcIsland(rec, day);
+      text = isl ? rec.name + ' juntou o preço da passagem e foi viver em ' + isl.name : rec.name + ' juntou a passagem, mas não achou barco para outra ilha';
+      if (isl) rec.memoryNote = 'Mudou de ' + fromIsland + ' para ' + isl.name + ' no dia ' + day + '.';
+    } else if (effect === 'pirata') {
+      text = npcBecomesPirate(rec, day, tx);
+    } else if (effect === 'rank') {
+      text = npcRankUp(rec);
+    } else if (effect === 'desiste') {
+      text = rec.name + ' desistiu de ' + lower(goal.label);
+    } else {
+      text = rec.name + ' conseguiu ' + lower(goal.label);
+    }
+    npcHistory(rec, day, text + '.');
+    if (!Array.isArray(rec.goalHistory)) rec.goalHistory = [];
+    rec.goalHistory.unshift({ id: goal.id, label: goal.label, outcome, effect, day });
+    if (rec.goalHistory.length > NPC_GOAL_TUNING.historyKept) rec.goalHistory.length = NPC_GOAL_TUNING.historyKept;
+    rec.goal = null;
+    if (g.public && fromIsland) {
+      if (!Array.isArray(state.rumors)) state.rumors = [];
+      const line = text + '.';
+      state.rumors.unshift({ day, source: 'Cais de ' + fromIsland, trueVersion: line, spreadVersion: pro50DistortRumor(line, 1), state: 'fresco', region, deliveryDay: day, npcId: rec.id, islandCode: fromCode || null });
+      if (state.rumors.length > 30) state.rumors.length = 30;
+    }
+    if (tx) tx.queueEvent('NPC_GOAL_ENDED', { npcId: rec.id, goal: goal.id, outcome, effect, day }, { sourceEngine: 'UVP_NPC_ENGINE' });
+    return { npcId: rec.id, goal: goal.id, outcome, effect, text };
+  }
+
+  /**
+   * Um dia na vida de quem o capitão conhece (dentro de advanceDays): meta para quem não tem (depois do
+   * descanso), passo do dia com tempo e porto da região, fim com efeito real.
+   * @returns {Array<{npcId: string, goal: string, outcome: string, effect: string, text: string}>} metas que terminaram
+   */
+  function stepNpcLifeDay(day, tx) {
+    const seed = livingSeed();
+    const ended = [];
+    const badByRegion = {};
+    knownNpcs().forEach(rec => {
+      if (!npcLives(rec)) return;
+      if (!rec.goal || !NPC_GOALS[rec.goal.id]) {
+        const last = Array.isArray(rec.goalHistory) ? rec.goalHistory[0] : null;
+        if (last && day - last.day < NPC_GOAL_TUNING.restDays) return;
+        giveNpcGoal(rec, day);
+        return;
+      }
+      const region = npcRegionOf(rec);
+      if (badByRegion[region] === undefined) badByRegion[region] = NPC_GOAL_TUNING.badSeaWeather.includes(weatherIn(region, day).kind);
+      const r = npcGoalDay(rec.goal, rec, { seed, day, badWeather: badByRegion[region], islandShock: islandHardTimes(rec.islandCode, region, day), forcedSetback: Boolean(rec.goal.pendingSetback) });
+      rec.goal.progress = r.progress;
+      rec.goal.setbacks = r.setbacks;
+      rec.goal.lastChange = r.change;
+      rec.goal.lastDay = day;
+      if (r.why) rec.goal.lastWhy = r.why;
+      delete rec.goal.pendingSetback;
+      if (r.outcome) ended.push(finishNpcGoal(rec, r.outcome, day, tx));
+    });
+    return ended;
+  }
+
+  /**
+   * Quem conhece o bando e estava na ilha (não no mar) viu o ato: lembra dele, e a relação anda pelo
+   * povo do ato (DEED_TYPES). Só ato visto na hora; ato descoberto depois não tem testemunha nova.
+   */
+  function npcWitnessDeed(deed, def, day) {
+    if (!deed.code || deed.discovered) return [];
+    const T = NPC_GOAL_TUNING;
+    const povo = Number(def.povo) || 0;
+    const step = povo >= T.witnessGoodAt ? 1 : povo <= 2 * T.witnessBadAt ? -2 : povo <= T.witnessBadAt ? -1 : 0;
+    const seen = [];
+    knownNpcs().forEach(rec => {
+      if (!npcLives(rec) || rec.islandCode !== deed.code) return;
+      if (npcPlaceNow(rec).offIsland) return;
+      if (!Array.isArray(rec.witnessed)) rec.witnessed = [];
+      if (rec.witnessed.some(w => w.deedId === deed.id)) return;
+      rec.witnessed.unshift({ deedId: deed.id, day, kind: deed.kind, text: deed.verdade });
+      if (rec.witnessed.length > T.witnessKept) rec.witnessed.length = T.witnessKept;
+      if (step) {
+        const prev = typeof rec.relationScore === 'number' ? rec.relationScore : npcRelationScoreFor(rec.relation);
+        rec.relationScore = clampNpcRelation(prev + step);
+        rec.relation = npcRelationLabel(rec.relationScore);
+      }
+      npcHistory(rec, day, 'Viu: ' + deed.verdade);
+      seen.push(rec.id);
+    });
+    return seen;
+  }
+
+  /**
+   * Um acontecimento na ilha chega a quem mora lá: vira lembrança, e o grave atrasa a meta (recuo no
+   * próximo dia). Chamado pela propagação de evento (módulo 09).
+   * @param {{code?: string, island?: string, title: string, severity?: number}} ev
+   */
+  function hearOfEvent(ev) {
+    const e = ev || {};
+    const title = String(e.title || '').trim();
+    if (!title) return { ok: false, msg: 'Acontecimento sem título.' };
+    return runTx('Pessoas sabem de: ' + title.slice(0, 40), ['UVP_NPC_ENGINE'], () => {
+      const day = livingDay();
+      const heard = [];
+      knownNpcs().forEach(rec => {
+        if (!npcLives(rec)) return;
+        const here = (e.code && rec.islandCode === e.code) || (e.island && rec.island === e.island);
+        if (!here) return;
+        npcHistory(rec, day, 'Soube de "' + title.slice(0, 90) + '".');
+        if ((Number(e.severity) || 0) >= NPC_GOAL_TUNING.eventSetbackSeverity && rec.goal) rec.goal.pendingSetback = true;
+        heard.push(rec.id);
+      });
+      return { ok: true, heard };
+    });
+  }
+
+  /** Leitura para narrador e tela: meta, metas passadas, onde está agora e o que viu do bando. */
+  function npcAgendaOf(id) {
+    const rec = findKnownNpc(id);
+    if (!rec) return null;
+    const g = rec.goal && NPC_GOALS[rec.goal.id] ? rec.goal : null;
+    return {
+      id: rec.id,
+      name: rec.name,
+      goal: g ? { id: g.id, label: g.label, progress: g.progress, steps: g.steps, setbacks: g.setbacks, sinceDay: g.startDay, lastChange: g.lastChange || null } : null,
+      goalHistory: (rec.goalHistory || []).slice(),
+      now: npcLives(rec) && rec.islandCode ? npcPlaceNow(rec) : null,
+      witnessed: (rec.witnessed || []).slice(),
+      relation: rec.relation
+    };
+  }
+
   window.UVP_NPC_ENGINE = Object.freeze({
-    version: '1.0.0',
+    version: '1.1.0',
+    stepDay: (day, tx) => stepNpcLifeDay(day, tx),
+    placeNow: npcPlaceNow,
+    agendaOf: npcAgendaOf,
+    hearOfEvent,
     ensureState: ensureNpcWorld,
     findKnown: findKnownNpc,
     meet: meetNpc,
@@ -4769,7 +5082,7 @@
   // recrutada, pausas, notoriedade dos bandos, marcos do Chapéu de Palha e registro de movimentos).
 
   const LIVING_LISTS = ['blockades', 'uprisings', 'auctions', 'hunts', 'moves'];
-  const LIVING_MAPS = ['relations', 'islandControl', 'regionHeat', 'people', 'pauses', 'notoriety', 'hq'];
+  const LIVING_MAPS = ['relations', 'islandControl', 'regionHeat', 'people', 'pauses', 'notoriety', 'hq', 'crews600'];
   const MOVE_LOG_MAX = 120;
   const _islandByCode = new Map();
 
@@ -5196,9 +5509,19 @@
       }
       case 'LEILAO': {
         const days = span(T.auctionDays);
-        L.auctions.unshift({ id: 'lei-' + day + '-' + me, fac: me, code: plan.code, islandName: plan.islandName, region: reg, fromDay: day, untilDay: day + days - 1 });
+        const auction = { id: 'lei-' + day + '-' + me, fac: me, code: plan.code, islandName: plan.islandName, region: reg, fromDay: day, untilDay: day + days - 1, fruit: null };
+        // Fruta sem dono da faixa do mar vai para a mesa (a fruta da criação do capitão nunca vai).
+        const chosen = state.captainCanon && state.captainCanon.chosenArc1Fruit ? [state.captainCanon.chosenArc1Fruit] : [];
+        const fr = fruitForAuction(state.fruits, reg, auction.id, chosen);
+        if (fr) {
+          fr.status = 'em leilão';
+          fr.sea = reg;
+          fr.rumorNote = 'Na mesa de um leilão discreto em ' + plan.islandName + ' (dia ' + day + ').';
+          auction.fruit = fr.name;
+        }
+        L.auctions.unshift(auction);
         if (L.auctions.length > 16) L.auctions.length = 16;
-        text = 'Leilão discreto em ' + plan.islandName + ' (' + reg + ') por ' + days + ' dias; lote raro na mesa.';
+        text = 'Leilão discreto em ' + plan.islandName + ' (' + reg + ') por ' + days + ' dias; ' + (fr ? 'dizem que tem uma fruta do diabo na mesa.' : 'lote raro na mesa.');
         break;
       }
       case 'RECRUTAMENTO': {
@@ -5883,6 +6206,7 @@
       if (!Array.isArray(state.rumors)) state.rumors = [];
       state.rumors.unshift({ day, source: 'Cais de ' + deed.island, trueVersion: deed.verdade, spreadVersion: pro50DistortRumor(deed.verdade, 1), state: 'fresco', region: deed.region, deliveryDay: day, deedId: deed.id });
       if (state.rumors.length > 30) state.rumors.length = 30;
+      deed.witnesses = npcWitnessDeed(deed, def, day);
     }
     Object.keys(def.rep).forEach(fac => {
       if (sheetOf(fac)) L.deedEffects.push({ deedId: deed.id, type: 'rep', fac, delta: def.rep[fac], dueDay: day + factionLearnDelay(fac, deed.region) });
@@ -6054,13 +6378,56 @@
     (window.UVP_BUS_PENDING_SUBSCRIPTIONS = window.UVP_BUS_PENDING_SUBSCRIPTIONS || []).push((bus) => bus.on('NPC_DIED', (evt) => uvpRunListenerTx('Mundo vivo: rosto de facção caiu', ['UVP_LIVING_WORLD'], () => onNpcDied((evt && evt.payload) || {})), { engine: 'UVP_LIVING_WORLD', priority: 70 }));
   }
 
+  /** Leilão que fechou ontem: a fruta da mesa foi vendida a alguém que ninguém viu. */
+  function closeAuctions(day) {
+    const sold = [];
+    ensureLiving().auctions.forEach(a => {
+      if (!a.fruit || a.untilDay !== day - 1) return;
+      const fr = (Array.isArray(state.fruits) ? state.fruits : []).find(f => f && f.name === a.fruit && f.status === 'em leilão');
+      if (!fr) return;
+      fr.status = 'vendida em leilão';
+      fr.owner = 'Comprador desconhecido';
+      fr.rumorNote = 'Vendida no leilão de ' + a.islandName + ' (dia ' + a.untilDay + '); ninguém viu quem levou.';
+      sold.push(fr.name);
+    });
+    return sold;
+  }
+
+  /**
+   * Um sétimo dos 600 bandos anda por dia (cada bando uma vez por semana) pela crewWeekStep: caçada e
+   * tempo ruim custam gente, senão recruta ou faz um feito. Só o que mudou fica salvo (living.crews600).
+   */
+  function stepCrews600(day) {
+    if (typeof LIVING_CREWS_600 === 'undefined') return 0;
+    const L = ensureLiving();
+    const seed = livingSeed();
+    const bad = {};
+    const hunted = {};
+    let changed = 0;
+    LIVING_CREWS_600.forEach((c, i) => {
+      if (i % 7 !== day % 7) return;
+      if (bad[c.sea] === undefined) {
+        bad[c.sea] = NPC_GOAL_TUNING.badSeaWeather.includes(weatherIn(c.sea, day).kind);
+        hunted[c.sea] = L.hunts.some(h => h.region === c.sea && h.fromDay <= day && h.untilDay >= day);
+      }
+      const cur = L.crews600[c.id] || { members: c.members, power: c.power, history: [] };
+      const r = crewWeekStep({ id: c.id, sea: c.sea, culture: c.culture, members: cur.members, power: cur.power }, { seed, day, hunted: hunted[c.sea], badWeather: bad[c.sea] });
+      if (!r.entry) return;
+      L.crews600[c.id] = { members: r.members, power: r.power, tier: r.tier, bounty: r.bounty, status: r.status, history: [r.entry].concat(cur.history || []).slice(0, 6), lastDay: day };
+      changed += 1;
+    });
+    return changed;
+  }
+
   function stepLivingDayStart(day, tx) {
     const weather = stepWeatherDay(day, tx);
     const factions = stepFactionsDay(day, tx);
+    const auctionsSold = closeAuctions(day);
+    const crews600 = stepCrews600(day);
     // Atos do bando que as facções souberam hoje (nota e cartaz) e, por último, a edição do dia.
     const deeds = processDeedEffects(day, tx);
     const edition = deliverEdition(day, tx);
-    return { weather, factions, deeds, edition };
+    return { weather, factions, auctionsSold, crews600, deeds, edition };
   }
 
   window.UVP_LIVING_WORLD = Object.freeze({

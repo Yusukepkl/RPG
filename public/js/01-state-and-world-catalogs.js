@@ -1099,7 +1099,13 @@ function generateOtherCrewsCatalog() {
   return list;
 }
 
-const LIVING_CREWS_600 = generateOtherCrewsCatalog();
+/**
+ * Catálogo de partida das 600 tripulações (congelado). O que o mundo muda nelas fica em
+ * state.enginesV6.living.crews600 (UVP_LIVING_WORLD); a tela lê livingCrewsView(state), módulo 02.
+ */
+const LIVING_CREWS_600 = Object.freeze(generateOtherCrewsCatalog().map(c => Object.freeze(Object.assign({}, c, {
+  memberHistory: Object.freeze(c.memberHistory.map(h => Object.freeze(h)))
+}))));
 const IMPROVEMENTS_50_CATALOG = [
   // 1-10: Narrador, Continuidade & Memória
   { id: 1, group: 'Memória & Narrador', title: 'Resumo automático por arco fechado', detail: 'Ao encerrar um arco, arquiva um resumo imutável no livro histórico.' },

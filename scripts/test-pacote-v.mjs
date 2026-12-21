@@ -13,6 +13,10 @@
 // e viés, edição de até 6 com metade do mundo, ato visto ou escondido, nota por facção pelo atraso,
 // cartazes BNT depois do arco 1, Novo Mundo, captura sem cartaz novo, preço pela reputação, caçada ao
 // bando do jogador, combate e mercado negro, save antigo, rollback e semente.
+// Etapa 5, NPCs com memória, metas e rotina: rotina por hora e maré (porto de manhã, taberna à noite,
+// pescador no mar), meta pela semente que termina com efeito, mortos e boatos parados, presença e
+// gerador pela rotina, lembrança do ato visto, agentes por agenda, frutas só por leilão, 600 bandos
+// pelo motor, save antigo, rollback e o fim dos sorteios antigos de 04 e 09.
 // Roda em VM Node, sem servidor. Uso: node scripts/test-pacote-v.mjs
 import fs from 'node:fs';
 import path from 'node:path';
@@ -1084,6 +1088,366 @@ t('V4-13', 'Mesma semente e mesmos atos: 60 dias dão o mesmo jornal, os mesmos 
     })()`);
   };
   assert.equal(play(), play());
+});
+
+// ---------------------------------------------------------------------------
+// V5. NPCs com memória, metas e rotina por hora
+// ---------------------------------------------------------------------------
+/** Pessoa conhecida nova na ilha do navio (civil do gerador, com o ofício pedido). Devolve o id. */
+function knownCivil(sb, profession, ageGroup, tag) {
+  return run(sb, `(() => {
+    const isl = ALL_ISLANDS.find(i => i.code === state.islandCode);
+    const prof = rollProceduralNpc(npcRng('v5|' + ${JSON.stringify(tag || profession)}), { place: isl, forceKind: 'civil', profession: ${JSON.stringify(profession)}, ageGroup: ${JSON.stringify(ageGroup || 'adulto')} });
+    const r = UVP_NPC_ENGINE.meet(prof, { id: 'PROC-NPC-V5-' + ${JSON.stringify(tag || profession)}, island: isl.name, islandCode: isl.code, sea: isl.sea });
+    return r.ok ? r.npc.id : r.msg;
+  })()`);
+}
+/** Primeiro dia (a partir de `from`) em que a maré está no estado pedido naquele minuto. */
+function dayWithTide(sb, minute, wanted, from = 3) {
+  return run(sb, `(() => { for (let d = ${from}; d < 400; d++) { const st = tideAt(d, ${minute}).state; if (${JSON.stringify(wanted)}.includes(st)) return d; } return null; })()`);
+}
+const setMinute = (sb, m) => run(sb, `state.enginesV6.worldSim.minute = ${m}; true`);
+
+t('V5-01', 'Rotina pura: porto cheio de manhã, taberna à noite, pescador no mar com a maré, ilha sem Beco usa o Porto', () => {
+  const r = run(SB, `(() => {
+    const six = ALL_ISLANDS.find(i => islandPlaceSkeleton(i).length === 6);
+    const seven = ALL_ISLANDS.find(i => islandPlaceSkeleton(i).length === 7);
+    const sk = islandPlaceSkeleton(seven);
+    const full = generateDistinctIslandPlaces(seven);
+    return {
+      tab: npcWhereAt({ kind: 'civil', profession: 'taberneira' }, 22 * 60, 'baixa').at,
+      estMorning: npcWhereAt({ kind: 'civil', profession: 'estivador' }, 8 * 60, 'baixa').at,
+      estNight: npcWhereAt({ kind: 'civil', profession: 'estivador' }, 3 * 60, 'baixa'),
+      fishHigh: npcWhereAt({ kind: 'civil', profession: 'pescador' }, 8 * 60, { state: 'cheia' }),
+      fishLow: npcWhereAt({ kind: 'civil', profession: 'pescadora' }, 8 * 60, { state: 'baixa' }).at,
+      portMorning: placeBustleAt('porto', 8 * 60, 'baixa'),
+      tavernNight: placeBustleAt('taverna', 21 * 60, 'baixa'),
+      tavernMorning: placeBustleAt('taverna', 9 * 60, 'baixa'),
+      atTavern: professionsAt('taverna', 22 * 60, 'baixa'),
+      kidsTavern: professionsAt('taverna', 22 * 60, 'baixa', 'crianca'),
+      sixBeco: islandPlaceForRole(islandPlaceSkeleton(six), 'beco').roleId,
+      sevenBeco: islandPlaceForRole(sk, 'beco').roleId,
+      sameIds: JSON.stringify(sk.map(p => [p.id, p.name, p.role])) === JSON.stringify(full.map(p => [p.id, p.name, p.role])),
+      roles: sk.map(p => p.roleId),
+      bank: ['NPC-004', 'NPC-001', 'NPC-008', 'NPC-002'].map(id => npcRoutineIdOf(Object.assign({ bankId: id }, npcRecordFrom(npcBankById(id), { day: 1 }))))
+    };
+  })()`);
+  assert.equal(r.tab, 'taverna');
+  assert.equal(r.estMorning, 'porto');
+  assert.equal(r.estNight.at, 'casa'); assert.equal(r.estNight.away, true); assert.equal(r.estNight.offIsland, false);
+  assert.equal(r.fishHigh.at, 'mar'); assert.equal(r.fishHigh.offIsland, true);
+  assert.equal(r.fishLow, 'porto');
+  assert.equal(r.portMorning, 'cheio');
+  assert.equal(r.tavernNight, 'cheio');
+  assert.ok(['vazio', 'calmo'].includes(r.tavernMorning), r.tavernMorning);
+  assert.ok(r.atTavern.includes('taberneiro'));
+  assert.deepEqual(r.kidsTavern, []);
+  assert.equal(r.sixBeco, 'porto');
+  assert.equal(r.sevenBeco, 'beco');
+  assert.equal(r.sameIds, true);
+  assert.deepEqual(r.roles, ['porto', 'comercio', 'taverna', 'autoridade', 'oficio', 'misterio', 'beco']);
+  assert.deepEqual(r.bank, ['guarda', 'comerciante', 'oficio', 'autoridade']);
+});
+
+t('V5-02', 'Meta pela semente: nasce no encontro, serve para a pessoa, anda e termina; mesma semente, mesma vida em 60 dias', () => {
+  const play = () => {
+    const sb = boot(); campaign(sb);
+    ['pescador', 'estivador', 'ambulante', 'taberneiro', 'marinheiro_mercante', 'ferreiro'].forEach(p => knownCivil(sb, p, p === 'marinheiro_mercante' ? 'jovem' : 'adulto'));
+    knownCivil(sb, 'aprendiz', 'jovem');
+    return run(sb, `(() => {
+      const mine = state.npcs.filter(n => /^PROC-NPC-V5-/.test(n.id));
+      const fitsAtMeet = mine.every(n => n.goal && npcGoalFits(n.goal.id, n) && n.goal.progress === 0);
+      UVP_WORLD_SIM.advanceDays(60, 'teste');
+      const ended = mine.reduce((s, n) => s + (n.goalHistory || []).length, 0);
+      return { fitsAtMeet, ended, life: JSON.stringify(mine.map(n => [n.id, n.goal, n.goalHistory, n.islandCode, n.kind, n.rank, n.relationScore])), crews: JSON.stringify(state.enginesV6.living.crews600) };
+    })()`);
+  };
+  const a = play();
+  const b = play();
+  assert.equal(a.fitsAtMeet, true);
+  assert.ok(a.ended >= 3, 'metas terminadas: ' + a.ended);
+  assert.equal(a.life, b.life);
+  assert.equal(a.crews, b.crews);
+});
+
+t('V5-03', 'Fim da meta com efeito: muda de ilha no mesmo mar, vira pirata e sai, foge da dívida, abre banca, treino sem passar do teto', () => {
+  const sb = boot(); campaign(sb);
+  const mover = knownCivil(sb, 'marinheiro_mercante', 'jovem', 'mover');
+  const pirate = knownCivil(sb, 'estivador', 'jovem', 'pirata');
+  const debtor = knownCivil(sb, 'pescador', 'adulto', 'devedor');
+  const shop = knownCivil(sb, 'ambulante', 'adulto', 'banca');
+  const r = run(sb, `(() => {
+    const byId = (id) => state.npcs.find(n => n.id === id);
+    const set = (id, goalId, patch) => { const n = byId(id); n.goal = Object.assign({ id: goalId, label: NPC_GOALS[goalId].label, startDay: state.enginesV6.worldSim.day, progress: 0, setbacks: 0, steps: NPC_GOALS[goalId].steps }, patch); return n; };
+    const home = ALL_ISLANDS.find(i => i.code === state.islandCode);
+    set(${JSON.stringify(mover)}, 'mudar_de_ilha', { progress: NPC_GOALS.mudar_de_ilha.steps });
+    set(${JSON.stringify(pirate)}, 'virar_pirata', { progress: NPC_GOALS.virar_pirata.steps });
+    set(${JSON.stringify(debtor)}, 'pagar_divida', { setbacks: NPC_GOALS.pagar_divida.maxSetbacks });
+    set(${JSON.stringify(shop)}, 'abrir_negocio', { progress: NPC_GOALS.abrir_negocio.steps });
+    const fighter = byId(${JSON.stringify(pirate)});
+    UVP_WORLD_SIM.advanceDays(1, 'teste');
+    const mv = byId(${JSON.stringify(mover)}), pr = byId(${JSON.stringify(pirate)}), db = byId(${JSON.stringify(debtor)}), sh = byId(${JSON.stringify(shop)});
+    const region = regionOfPlace(home);
+    const capRank = regionRankRange(region).max;
+    // Treino de quem já está no teto do mar: não passa da faixa.
+    pr.rank = capRank; pr.tier = capRank; pr.islandCode = home.code; pr.island = home.name;
+    set(pr.id, 'treinar', { progress: NPC_GOALS.treinar.steps });
+    UVP_WORLD_SIM.advanceDays(1, 'teste');
+    const rumorFor = (id) => state.rumors.some(x => x.npcId === id && /Cais de/.test(x.source));
+    const restDay = state.enginesV6.worldSim.day;
+    const goalsAfterRest = () => { UVP_WORLD_SIM.advanceDays(NPC_GOAL_TUNING.restDays, 'teste'); return Boolean(byId(${JSON.stringify(shop)}).goal); };
+    return {
+      mover: { moved: mv.islandCode !== home.code && mv.islandCode !== '', sameRegion: regionOfPlace(ALL_ISLANDS.find(i => i.code === mv.islandCode)) === region, goal: mv.goal, hist: mv.goalHistory[0], rumor: rumorFor(mv.id) },
+      pirate: { kind: fighter.kind, rankWas: pr.goalHistory.find(h => h.id === 'virar_pirata') ? true : false, rank: pr.rank, cap: capRank, trained: pr.goalHistory[0], log: pr.historyLog[0].text },
+      debtor: { moved: db.islandCode !== home.code, effect: db.goalHistory[0].effect, outcome: db.goalHistory[0].outcome },
+      shop: { override: sh.routineOverride, at10: npcWhereAt(sh, 600, 'baixa').at, effect: sh.goalHistory[0].effect, noGoal: sh.goal === null },
+      afterRest: goalsAfterRest(), restDay
+    };
+  })()`);
+  assert.equal(r.mover.moved, true); assert.equal(r.mover.sameRegion, true); assert.equal(r.mover.goal, null);
+  assert.equal(r.mover.hist.effect, 'muda'); assert.equal(r.mover.rumor, true);
+  assert.equal(r.pirate.kind, 'combatente'); assert.equal(r.pirate.rankWas, true);
+  assert.equal(r.pirate.rank, r.pirate.cap); assert.equal(r.pirate.trained.effect, 'rank'); assert.match(r.pirate.log, /teto/);
+  assert.equal(r.debtor.outcome, 'desistiu'); assert.equal(r.debtor.effect, 'foge'); assert.equal(r.debtor.moved, true);
+  assert.equal(r.shop.override, 'comerciante'); assert.equal(r.shop.at10, 'comercio'); assert.equal(r.shop.effect, 'abre_banca'); assert.equal(r.shop.noGoal, true);
+  assert.equal(r.afterRest, true);
+});
+
+t('V5-04', 'Morto e boato não andam: sem meta nova, sem passo, fora da presença', () => {
+  const sb = boot(); campaign(sb);
+  const dead = knownCivil(sb, 'estivador', 'adulto', 'morto');
+  const r = run(sb, `(() => {
+    const rec = state.npcs.find(n => n.id === ${JSON.stringify(dead)});
+    rec.alive = false;
+    const before = JSON.stringify(rec.goal);
+    UVP_NPC_ENGINE.hearRumor('CAN-SATORU-GOJO');
+    UVP_WORLD_SIM.advanceDays(20, 'teste');
+    const rumor = state.npcs.find(n => n.id === 'CAN-SATORU-GOJO');
+    const snap = UVP_LOCATION_PRESENCE_ENGINE.getPresenceSnapshot({});
+    return { same: JSON.stringify(rec.goal) === before, noHist: !(rec.goalHistory || []).length, rumorGoal: rumor ? rumor.goal || null : 'sem registro', present: snap.presentOnIsland.some(a => a.id === rec.id) || snap.awayNow.some(a => a.id === rec.id) };
+  })()`);
+  assert.equal(r.same, true);
+  assert.equal(r.noHist, true);
+  assert.equal(r.rumorGoal, null);
+  assert.equal(r.present, false);
+});
+
+t('V5-05', 'Presença e gerador leem a rotina: pescador no mar com a maré, taberneiro na taberna à noite, em casa de madrugada', () => {
+  const sb = boot(); campaign(sb);
+  const fisher = knownCivil(sb, 'pescador', 'adulto', 'pesca');
+  const keeper = knownCivil(sb, 'taberneiro', 'adulto', 'balcao');
+  const high = dayWithTide(sb, 480, ['cheia', 'vazante']);
+  const low = dayWithTide(sb, 480, ['baixa', 'enchente']);
+  const snapAt = (day, minute) => { setDay(sb, day); setMinute(sb, minute); return run(sb, `(() => { const s = UVP_LOCATION_PRESENCE_ENGINE.getPresenceSnapshot({}); return { on: s.presentOnIsland.map(a => [a.id, a.subPlaceId, a.subPlaceName]), away: s.awayNow.map(a => a.id), bustle: s.bustle }; })()`); };
+  const atHigh = snapAt(high, 480);
+  assert.ok(atHigh.away.includes(fisher), 'pescador no mar');
+  assert.ok(!atHigh.on.some(x => x[0] === fisher));
+  const atLow = snapAt(low, 480);
+  const f = atLow.on.find(x => x[0] === fisher);
+  assert.ok(f && /-P1$/.test(f[1]), 'pescador no porto: ' + JSON.stringify(f));
+  const night = snapAt(low, 22 * 60);
+  const k = night.on.find(x => x[0] === keeper);
+  assert.ok(k && /-P3$/.test(k[1]), 'taberneiro na taberna: ' + JSON.stringify(k));
+  const dawn = snapAt(low, 4 * 60);
+  const kd = dawn.on.find(x => x[0] === keeper);
+  assert.ok(kd && kd[1] === null && kd[2] === 'Em casa', 'em casa: ' + JSON.stringify(kd));
+  const gen = run(sb, `(() => {
+    state.enginesV6.worldSim.minute = 22 * 60;
+    const tide = UVP_WORLD_SIM.currentTide();
+    const pool = professionsAt('taverna', 22 * 60, tide);
+    const out = [];
+    for (let i = 0; i < 6; i++) {
+      const r = UVP_PROCEDURAL_ENGINE.generateLocalNpc({ subPlaceId: state.islandCode + '-P3', subPlaceName: 'Taberna', forceKind: 'civil', salt: 'v5-' + i });
+      if (r && r.ok) out.push(npcProfessionIdOf(r.npc));
+    }
+    return { pool, out };
+  })()`);
+  assert.ok(gen.out.length >= 3, 'gerou: ' + JSON.stringify(gen));
+  gen.out.forEach(p => assert.ok(gen.pool.includes(p), p + ' fora da taberna às 22h'));
+});
+
+t('V5-06', 'Memória do que viram: quem estava na ilha lembra do ato e a relação anda pelo povo; no mar ou sem testemunha, não', () => {
+  const sb = boot(); campaign(sb);
+  const keeper = knownCivil(sb, 'taberneiro', 'adulto', 'memoria');
+  const fisher = knownCivil(sb, 'pescador', 'adulto', 'memoria-mar');
+  const high = dayWithTide(sb, 600, ['cheia', 'vazante']);
+  setDay(sb, high);
+  const r = run(sb, `(() => {
+    const byId = (id) => state.npcs.find(n => n.id === id);
+    const LW = UVP_LIVING_WORLD;
+    const k0 = byId(${JSON.stringify(keeper)}).relationScore;
+    LW.recordDeed({ kind: 'salvamento', rank: 'D', key: 's1' });
+    const k1 = byId(${JSON.stringify(keeper)}).relationScore;
+    LW.recordDeed({ kind: 'ataque-civis', rank: 'D', key: 'a1' });
+    const k2 = byId(${JSON.stringify(keeper)}).relationScore;
+    const hidden = LW.recordDeed({ kind: 'briga', rank: 'D', witnessed: false, key: 'h1' });
+    LW.discoverDeed(hidden.deed.id);
+    const kr = byId(${JSON.stringify(keeper)});
+    const fr = byId(${JSON.stringify(fisher)});
+    return { k0, k1, k2, kinds: (kr.witnessed || []).map(w => w.kind), viu: kr.historyLog.some(h => /^Viu:/.test(h.text)), fisher: (fr.witnessed || []).length, agenda: UVP_NPC_ENGINE.agendaOf(kr.id) };
+  })()`);
+  assert.equal(r.k1, r.k0 + 1);
+  assert.equal(r.k2, r.k1 - 2);
+  assert.deepEqual(r.kinds, ['ataque-civis', 'salvamento']);
+  assert.equal(r.viu, true);
+  assert.equal(r.fisher, 0);
+  assert.ok(r.agenda.goal && r.agenda.now && r.agenda.witnessed.length === 2);
+});
+
+t('V5-07', 'Agentes antigos pela agenda: sem sorteio de viagem nem de força, rota fixa, porto fechado segura a partida', () => {
+  const sb = boot(); campaign(sb);
+  const r = run(sb, `(() => {
+    const A = () => state.enginesV6.npcs;
+    const power0 = Object.fromEntries(Object.values(A()).map(a => [a.id, a.powerLevel]));
+    const seen = {};
+    for (let i = 0; i < 60; i++) {
+      UVP_WORLD_SIM.advanceDays(1, 'teste');
+      Object.values(A()).forEach(a => { (seen[a.id] = seen[a.id] || new Set()).add(a.locationId); });
+    }
+    const offRoute = Object.keys(seen).filter(id => AGENT_AGENDAS[id] && [...seen[id]].some(l => !AGENT_AGENDAS[id].route.includes(l)));
+    const powerSame = Object.values(A()).every(a => a.powerLevel === power0[a.id]);
+    const noRandom = Object.values(A()).every(a => !a.evolutions.some(e => /fora de tela/.test(String(e))) && !a.defeats.some(d => /fora de tela/.test(String(d))));
+    const moved = [...(seen['NPC-001'] || [])].length;
+    const stayed = [...(seen['NPC-003'] || [])];
+    // Porto fechado: o primeiro dia com frente que fecha porto na Grand Line segura o cartógrafo.
+    const seed = state.meta.campaignSeed;
+    let d = state.enginesV6.worldSim.day + 1;
+    while (d < 4000 && !(WEATHER_KINDS[weatherFrontAt('Grand Line', d, seed).kind] || {}).closesPort) d++;
+    const ag = A()['NPC-010'];
+    Object.assign(ag, { locationId: 'LOC-005', destinationId: null, travelDaysLeft: 0, stayDays: 99, status: 'em campo' });
+    state.enginesV6.worldSim.day = d - 1;
+    UVP_WORLD_SIM.advanceDays(1, 'teste');
+    return { offRoute, powerSame, noRandom, moved, stayed, closedDay: d < 4000, held: ag.locationId === 'LOC-005' && ag.status !== 'em viagem', why: ag.lastAction };
+  })()`);
+  assert.deepEqual(r.offRoute, []);
+  assert.equal(r.powerSame, true);
+  assert.equal(r.noRandom, true);
+  assert.equal(r.moved, 2);
+  assert.deepEqual(r.stayed, ['LOC-003']);
+  assert.equal(r.closedDay, true);
+  assert.equal(r.held, true);
+  assert.match(r.why, /Esperou o porto/);
+});
+
+t('V5-08', 'Frutas: só leilão de facção mexe nelas (faixa do mar, nunca a da criação); sem o giro a cada 2 dias', () => {
+  const pure = run(SB, `(() => {
+    const fr = [
+      { name: 'Fruta A', tier: 'SS', owner: 'Desconhecido' },
+      { name: 'Fruta B', tier: 'C', owner: 'Desconhecido' },
+      { name: 'Fruta C', tier: 'D', owner: 'Marinha' },
+      { name: 'Fruta D', tier: 'E', user: 'Com usuário' },
+      { name: 'Fruta Escolhida', tier: 'D', owner: 'Desconhecido' }
+    ];
+    const eb = fruitForAuction(fr, 'East Blue', 'k1', ['Paramecia — Fruta Escolhida']);
+    const none = fruitForAuction(fr.slice(2, 4), 'East Blue', 'k1');
+    return { eb: eb && eb.name, none, nm: fruitForAuction(fr, 'Novo Mundo', 'k2', []) !== null };
+  })()`);
+  assert.equal(pure.eb, 'Fruta B');
+  assert.equal(pure.none, null);
+  assert.equal(pure.nm, true);
+  const sb = boot(); campaign(sb);
+  const r = run(sb, `(() => {
+    const before = JSON.parse(JSON.stringify(state.fruits));
+    UVP_WORLD_SIM.advanceDays(120, 'teste');
+    const L = state.enginesV6.living;
+    const auctioned = new Set(L.auctions.map(a => a.fruit).filter(Boolean));
+    const touched = state.fruits.filter((f, i) => JSON.stringify(f) !== JSON.stringify(before[i])).map(f => f.name);
+    const stray = touched.filter(n => !auctioned.has(n) && !(state.fruits.find(f => f.name === n).status === 'vendida em leilão'));
+    const states = state.fruits.filter(f => auctioned.has(f.name)).map(f => f.status);
+    const inRange = state.fruits.filter(f => auctioned.has(f.name)).every(f => rankIndex(normalizeRankLabel(f.tier) || 'C') <= rankIndex(regionRankRange(f.sea).max));
+    return { auctions: L.auctions.length, withFruit: auctioned.size, stray, states, inRange };
+  })()`);
+  assert.ok(r.auctions >= 1, 'houve leilão');
+  assert.deepEqual(r.stray, []);
+  r.states.forEach(st => assert.ok(['em leilão', 'vendida em leilão'].includes(st), st));
+  assert.equal(r.inRange, true);
+});
+
+t('V5-09', '600 bandos pelo motor: catálogo congelado, um sétimo por dia, faixa do mar, leitura com o que mudou', () => {
+  const sb = boot(); campaign(sb);
+  const r = run(sb, `(() => {
+    const frozen = Object.isFrozen(LIVING_CREWS_600) && Object.isFrozen(LIVING_CREWS_600[0]);
+    const d0 = state.enginesV6.worldSim.day;
+    UVP_WORLD_SIM.advanceDays(1, 'teste');
+    const L = state.enginesV6.living;
+    const day1 = Object.keys(L.crews600);
+    const oneSeventh = day1.every(id => LIVING_CREWS_600.findIndex(c => c.id === id) % 7 === (d0 + 1) % 7);
+    UVP_WORLD_SIM.advanceDays(13, 'teste');
+    const ids = Object.keys(L.crews600);
+    const ok = ids.every(id => {
+      const c = LIVING_CREWS_600.find(x => x.id === id); const o = L.crews600[id]; const band = crewPowerBand(c.sea);
+      return o.power >= band[0] && o.power <= band[1] && o.tier === crewTierFor(o.power, c.sea) && o.members >= 2 && o.members <= 15 && o.history.length >= 1 && o.history.length <= 6;
+    });
+    const view = livingCrewsView(state);
+    const sample = ids[0];
+    const v = view.find(c => c.id === sample);
+    return { frozen, oneSeventh, changedDay1: day1.length, total: ids.length, ok, viewOk: view.length === 600 && v.members === L.crews600[sample].members && v.memberHistory[0].detail === L.crews600[sample].history[0].detail && v.memberHistory.length <= 8 };
+  })()`);
+  assert.equal(r.frozen, true);
+  assert.equal(r.oneSeventh, true);
+  assert.ok(r.changedDay1 > 10 && r.changedDay1 <= 86, 'mudaram no dia: ' + r.changedDay1);
+  assert.ok(r.total > 150, 'mudaram em 14 dias: ' + r.total);
+  assert.equal(r.ok, true);
+  assert.equal(r.viewOk, true);
+});
+
+t('V5-10', 'Save antigo sem meta ganha meta no primeiro dia; save e load guardam a vida; transação que falha volta tudo', () => {
+  const sb = boot(); campaign(sb);
+  const id = knownCivil(sb, 'ambulante', 'adulto', 'save');
+  const r = run(sb, `(() => {
+    const rec = state.npcs.find(n => n.id === ${JSON.stringify(id)});
+    delete rec.goal; delete rec.goalHistory;
+    UVP_WORLD_SIM.advanceDays(1, 'teste');
+    const gotGoal = Boolean(rec.goal && NPC_GOALS[rec.goal.id]);
+    UVP_WORLD_SIM.advanceDays(5, 'teste');
+    const snap = JSON.stringify({ n: state.npcs.map(n => [n.id, n.goal, n.goalHistory]), c: state.enginesV6.living.crews600, a: state.enginesV6.npcs });
+    saveState();
+    const loaded = loadState();
+    const after = JSON.stringify({ n: loaded.npcs.map(n => [n.id, n.goal, n.goalHistory]), c: loaded.enginesV6.living.crews600, a: loaded.enginesV6.npcs });
+    const tx = UVP_TRANSACTION_ENGINE.run({ name: 'teste rollback v5', engines: ['UVP_WORLD_SIM', 'UVP_NPC_ENGINE', 'UVP_LIVING_WORLD'], execute: () => { UVP_WORLD_SIM.advanceDays(3, 'x'); throw new Error('falha de propósito'); } });
+    const rolled = JSON.stringify({ n: state.npcs.map(n => [n.id, n.goal, n.goalHistory]), c: state.enginesV6.living.crews600, a: state.enginesV6.npcs });
+    return { gotGoal, same: snap === after, txOk: tx.ok, rolledBack: rolled === snap };
+  })()`);
+  assert.equal(r.gotGoal, true);
+  assert.equal(r.same, true);
+  assert.equal(r.txOk, false);
+  assert.equal(r.rolledBack, true);
+});
+
+t('V5-11', 'Sorteios antigos fora: 04 sem "voltou a ser visto", sem giro de fruta e sem amostra das 600; 09 sem caderno de agendas', () => {
+  const src4 = fs.readFileSync(path.join(process.cwd(), 'public', 'js', '04-core-engines.js'), 'utf8');
+  const src9 = fs.readFileSync(path.join(process.cwd(), 'public', 'js', '09-hubs-and-architecture.js'), 'utf8');
+  const src11 = fs.readFileSync(path.join(process.cwd(), 'public', 'js', '11-expansion-engines-v6.js'), 'utf8');
+  assert.doesNotMatch(src4, /voltou a ser visto/);
+  assert.doesNotMatch(src4, /worldDay % 2 === 0/);
+  assert.doesNotMatch(src4, /LIVING_CREWS_600/);
+  assert.doesNotMatch(src9, /npcAgendas\[/);
+  assert.doesNotMatch(src11, /Evolução fora de tela|detRand\('dest\|/);
+  const sb = boot(); campaign(sb);
+  const r = run(sb, `(() => { UVP_WORLD_SIM.advanceDays(12, 'teste'); return { rumors: state.rumors.filter(x => /voltou a ser visto/.test(x.trueVersion || '')).length }; })()`);
+  assert.equal(r.rumors, 0);
+});
+
+t('V5-12', 'Encontro vale pela cena (2 h) e depois a rotina manda; agente tirado da rota fica uns dias e volta', () => {
+  const sb = boot(); campaign(sb);
+  setMinute(sb, 3 * 60);
+  const id = knownCivil(sb, 'estivador', 'adulto', 'encontro');
+  const r = run(sb, `(() => {
+    const rec = state.npcs.find(n => n.id === ${JSON.stringify(id)});
+    const sk = islandPlaceSkeleton(ALL_ISLANDS.find(i => i.code === state.islandCode));
+    rec.metAt = { day: state.enginesV6.worldSim.day, minute: 180, subPlaceId: sk[2].id, subPlaceName: sk[2].name };
+    const during = UVP_NPC_ENGINE.placeNow(rec, { minute: 240 });
+    const after = UVP_NPC_ENGINE.placeNow(rec, { minute: 330 });
+    const ag = state.enginesV6.npcs['NPC-002'];
+    Object.assign(ag, { locationId: 'LOC-001', destinationId: null, travelDaysLeft: 0, stayDays: 0, status: 'em campo' });
+    const trail = [];
+    for (let i = 0; i < 10; i++) { UVP_WORLD_SIM.advanceDays(1, 'teste'); trail.push(ag.destinationId || ag.locationId); }
+    return { during: during.placeId === sk[2].id, after: after.placeName, trail };
+  })()`);
+  assert.equal(r.during, true);
+  assert.equal(r.after, 'Em casa');
+  assert.deepEqual(r.trail.slice(0, 3), ['LOC-001', 'LOC-001', 'LOC-001']);
+  assert.ok(r.trail.includes('LOC-002'), 'volta para a rota: ' + JSON.stringify(r.trail));
 });
 
 const failed = results.filter(r => !r.ok);

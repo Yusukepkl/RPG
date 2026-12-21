@@ -1225,26 +1225,43 @@ function _hashPlaceSeed(str) {
   return h >>> 0;
 }
 
-function generateDistinctIslandPlaces(m) {
+/** Papel de cada modelo de lugar (mesma ordem de PLACE_TEMPLATES_BY_ROLE): é o que a rotina dos NPCs usa. */
+const PLACE_ROLE_IDS = Object.freeze(['porto', 'comercio', 'taverna', 'autoridade', 'oficio', 'misterio', 'beco']);
+
+/**
+ * Esqueleto dos lugares de uma ilha (id, nome, papel, perigo), sem texto de fundo. Função pura pela
+ * semente da ilha: mesmo código, mar e cultura, mesmos lugares. 6 ou 7 lugares (o 7º é o Beco).
+ * @param {{code?: string, name?: string, sea?: string, culture?: string}} m ilha
+ * @returns {Array<{id: string, name: string, role: string, roleId: string, danger: string, index: number}>}
+ */
+function islandPlaceSkeleton(m) {
   const key = m.code || m.name || 'ISL';
   let seed = _hashPlaceSeed(key + '|' + (m.sea || '') + '|' + (m.culture || ''));
   const next = () => { seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0; return seed; };
   const totalCount = 6 + (next() % 2); // 6 ou 7 locais distintos por ilha
-  const places = [];
+  const out = [];
   for (let i = 0; i < totalCount; i++) {
-    const tpl = PLACE_TEMPLATES_BY_ROLE[i % PLACE_TEMPLATES_BY_ROLE.length];
+    const k = i % PLACE_TEMPLATES_BY_ROLE.length;
+    const tpl = PLACE_TEMPLATES_BY_ROLE[k];
     const baseName = tpl.names[next() % tpl.names.length];
-    const suffix = i === 0 ? '' : ` de ${m.name.split(' ')[0]}`;
-    const name = `${baseName}${suffix}`;
+    const suffix = i === 0 ? '' : ` de ${String(m.name || key).split(' ')[0]}`;
+    out.push({ id: `${key}-P${i + 1}`, name: `${baseName}${suffix}`, role: tpl.role, roleId: PLACE_ROLE_IDS[k], danger: tpl.danger, index: i });
+  }
+  return out;
+}
+
+function generateDistinctIslandPlaces(m) {
+  return islandPlaceSkeleton(m).map(sk => {
+    const tpl = PLACE_TEMPLATES_BY_ROLE[sk.index % PLACE_TEMPLATES_BY_ROLE.length];
     const placeObj = {
-      id: `${key}-P${i + 1}`,
-      name,
-      role: tpl.role,
-      danger: tpl.danger,
-      atmosphere: `${m.culture || 'Costeira'} · ${tpl.role}`,
-      alwaysKnown: i === 0,
-      background: tpl.bgFn(m, name),
-      desc: tpl.bgFn(m, name)
+      id: sk.id,
+      name: sk.name,
+      role: sk.role,
+      danger: sk.danger,
+      atmosphere: `${m.culture || 'Costeira'} · ${sk.role}`,
+      alwaysKnown: sk.index === 0,
+      background: tpl.bgFn(m, sk.name),
+      desc: tpl.bgFn(m, sk.name)
     };
     if (typeof window !== 'undefined' && window.UVP_BACKGROUND_ENGINE && typeof window.UVP_BACKGROUND_ENGINE.enrichEntity === 'function') {
       const pbg = window.UVP_BACKGROUND_ENGINE.enrichEntity('subplace', Object.assign({}, placeObj, { sea: m.sea, culture: m.culture }), { forGm: false });
@@ -1253,9 +1270,8 @@ function generateDistinctIslandPlaces(m) {
       placeObj.signatureTrait = pbg.signatureTrait;
       placeObj.bgHook = pbg.hook;
     }
-    places.push(placeObj);
-  }
-  return places;
+    return placeObj;
+  });
 }
 
 function ensureDiscoveredPlacesForIsland(m) {
@@ -5415,7 +5431,8 @@ function npcCivilChanceForAdults() {
  * @param {Function} rnd gerador 0–1 (npcRng)
  * @param {{place: (object|string), culture?: string, forceKind?: ('civil'|'combatente'), profession?: string, ageGroup?: string,
  *   classId?: string, subclass?: string, subclassPool?: string[], rankMin?: string, rankMax?: string}} ctx
- *   classId/subclass/subclassPool pedem uma classe (só para combatente); rankMin/rankMax estreitam a faixa da região
+ *   classId/subclass/subclassPool pedem uma classe (só para combatente); rankMin/rankMax estreitam a faixa da região;
+ *   professionPool: ofícios que estão no lugar da cena agora (rotina por hora, professionsAt)
  * @returns {object} perfil pronto para o UVP_NPC_ENGINE gravar
  */
 function rollProceduralNpc(rnd, ctx) {
@@ -5430,7 +5447,11 @@ function rollProceduralNpc(rnd, ctx) {
   }
   if (!group) {
     // Combatente forçado nunca sai criança nem idoso (esses são sempre civis).
-    const groups = (c.forceKind === 'combatente' || c.classId) ? T.ageGroups.filter(g => !g.civilOnly) : T.ageGroups;
+    const pool = Array.isArray(c.professionPool) && c.professionPool.length ? c.professionPool : null;
+    const fitsPool = (g) => !pool || NPC_PROFESSIONS.some(p => p.ages.includes(g.id) && pool.includes(p.id));
+    const base = (c.forceKind === 'combatente' || c.classId) ? T.ageGroups.filter(g => !g.civilOnly) : T.ageGroups;
+    const pooled = base.filter(fitsPool);
+    const groups = pooled.length ? pooled : base;
     const pickedId = npcPickWeighted(rnd, groups.reduce((m, g) => { m[g.id] = g.weight; return m; }, {}));
     group = T.ageGroups.find(g => g.id === pickedId);
   }
@@ -5450,7 +5471,10 @@ function rollProceduralNpc(rnd, ctx) {
     affinityId: null, akumaType: null, stage: 0, rank: null, techniques: []
   };
   if (kind === 'civil') {
-    const profs = forcedProf ? [forcedProf] : NPC_PROFESSIONS.filter(p => p.ages.includes(group.id));
+    const byAge = NPC_PROFESSIONS.filter(p => p.ages.includes(group.id));
+    // Quem está no lugar nessa hora (professionsAt): taberneiro à noite na taberna, estivador no porto de manhã.
+    const inPlace = Array.isArray(c.professionPool) && c.professionPool.length ? byAge.filter(p => c.professionPool.includes(p.id)) : [];
+    const profs = forcedProf ? [forcedProf] : (inPlace.length ? inPlace : byAge);
     const prof = npcPick(rnd, profs);
     out.profession = prof.id;
     out.professionLabel = gender === 'f' ? prof.f : prof.m;
@@ -7833,4 +7857,391 @@ function headlinesViewFor(target) {
     .sort((a, b) => (Number(b.deliveredDay) || Number(b.day) || 0) - (Number(a.deliveredDay) || Number(a.day) || 0) || (Number(b.peso) || 0) - (Number(a.peso) || 0))
     .slice(0, 24)
     .map(n => ({ id: n.id || null, day: n.day, scope: n.originSea || 'mundo', source: n.source, text: n.headline, tipo: n.tipo || null, lugar: n.lugar || 'nota' }));
+}
+
+// ============================================================================
+// PACOTE V, ETAPA 5: VIDA DAS PESSOAS (rotina por hora e maré, metas que terminam, agenda dos
+// agentes antigos, 600 bandos e frutas no leilão). Só dados e funções puras; o motor é o módulo 11.
+// ============================================================================
+
+/**
+ * Rotinas por hora. Cada bloco é [hora inicial, hora final (exclusiva), lugar]; o lugar é um papel de
+ * PLACE_ROLE_IDS, 'casa' ou 'campo' (na ilha, fora dos lugares de cena) ou 'mar' (fora da ilha).
+ * `tide`: com a maré num destes estados e dentro das horas, a pessoa está no mar.
+ */
+const NPC_ROUTINES = freezeDeep({
+  pescador: { label: 'pesca', blocks: [[4, 12, 'porto'], [12, 15, 'comercio'], [19, 23, 'taverna']], tide: { states: ['cheia', 'vazante'], hours: [4, 18], at: 'mar' } },
+  estivador: { label: 'carga do cais', blocks: [[6, 14, 'porto'], [14, 18, 'comercio'], [19, 24, 'taverna']] },
+  marinheiro: { label: 'vida de bordo', blocks: [[5, 11, 'porto'], [11, 17, 'comercio'], [18, 24, 'taverna']] },
+  barqueiro: { label: 'travessia', blocks: [[5, 8, 'porto'], [8, 16, 'porto'], [17, 22, 'taverna']], tide: { states: ['cheia', 'enchente'], hours: [8, 16], at: 'mar' } },
+  taberneiro: { label: 'balcão', blocks: [[0, 2, 'taverna'], [10, 24, 'taverna']] },
+  cozinheiro: { label: 'cozinha de cais', blocks: [[5, 10, 'porto'], [10, 15, 'comercio'], [17, 23, 'taverna']] },
+  ambulante: { label: 'banca', blocks: [[6, 9, 'porto'], [9, 18, 'comercio'], [18, 21, 'porto']] },
+  comerciante: { label: 'negócio', blocks: [[8, 18, 'comercio'], [19, 22, 'taverna']] },
+  leiloeiro: { label: 'leilão', blocks: [[0, 2, 'beco'], [10, 17, 'comercio'], [20, 24, 'beco']] },
+  oficio: { label: 'oficina', blocks: [[6, 18, 'oficio'], [19, 22, 'taverna']] },
+  lavrador: { label: 'roça', blocks: [[5, 15, 'campo'], [15, 18, 'comercio'], [19, 21, 'taverna']] },
+  mensageiro: { label: 'recados', blocks: [[7, 12, 'porto'], [12, 17, 'autoridade'], [17, 20, 'comercio']] },
+  escriba: { label: 'papéis', blocks: [[8, 17, 'autoridade'], [17, 19, 'misterio']] },
+  monge: { label: 'templo', blocks: [[5, 12, 'misterio'], [12, 14, 'comercio'], [14, 20, 'misterio']] },
+  curandeiro: { label: 'cura', blocks: [[7, 12, 'comercio'], [12, 19, 'oficio']] },
+  guarda: { label: 'guarda', blocks: [[6, 14, 'porto'], [14, 22, 'autoridade']] },
+  autoridade: { label: 'gabinete', blocks: [[8, 18, 'autoridade'], [19, 21, 'taverna']] },
+  faroleiro: { label: 'farol', blocks: [[0, 6, 'misterio'], [10, 14, 'comercio'], [18, 24, 'misterio']] },
+  contrabandista: { label: 'contrabando', blocks: [[0, 4, 'beco'], [10, 16, 'porto'], [21, 24, 'beco']] },
+  aposentado: { label: 'conversa de cais', blocks: [[8, 12, 'porto'], [16, 22, 'taverna']] },
+  crianca: { label: 'brincadeira', blocks: [[8, 12, 'comercio'], [14, 18, 'porto']] },
+  aprendiz: { label: 'aprendizado', blocks: [[7, 17, 'oficio'], [18, 21, 'taverna']] },
+  estudioso: { label: 'estudo', blocks: [[8, 16, 'misterio'], [18, 22, 'taverna']] },
+  capitao: { label: 'bando', blocks: [[0, 1, 'taverna'], [9, 13, 'porto'], [13, 18, 'comercio'], [19, 24, 'taverna']] },
+  combatente: { label: 'treino e briga', blocks: [[0, 1, 'taverna'], [7, 12, 'oficio'], [12, 18, 'porto'], [19, 24, 'taverna']] },
+  navegador: { label: 'cartas e ventos', blocks: [[6, 12, 'porto'], [12, 18, 'misterio'], [19, 23, 'taverna']] },
+  vigia: { label: 'vigia', blocks: [[5, 10, 'porto'], [10, 18, 'misterio'], [20, 24, 'taverna']] },
+  musico: { label: 'música', blocks: [[0, 2, 'taverna'], [10, 14, 'comercio'], [18, 24, 'taverna']] },
+  morador: { label: 'dia comum', blocks: [[8, 12, 'comercio'], [18, 21, 'taverna']] }
+});
+
+/** Profissão do gerador (NPC_PROFESSIONS) → rotina. */
+const PROFESSION_ROUTINE = Object.freeze({
+  crianca: 'crianca', aprendiz: 'aprendiz', pescador: 'pescador', estivador: 'estivador', taberneiro: 'taberneiro',
+  cozinheiro_cais: 'cozinheiro', ambulante: 'ambulante', tecelao: 'oficio', carpinteiro: 'oficio', ferreiro: 'oficio',
+  lavrador: 'lavrador', mensageiro: 'mensageiro', escriba: 'escriba', monge: 'monge', curandeiro: 'curandeiro',
+  guarda_cais: 'guarda', marinheiro_mercante: 'marinheiro', faroleiro: 'faroleiro', contrabandista: 'contrabandista',
+  acougueiro: 'comerciante', barqueiro: 'barqueiro', aposentado: 'aposentado'
+});
+
+/** Classe de combatente → rotina. */
+const CLASS_ROUTINE = Object.freeze({
+  capitao: 'capitao', combatente: 'combatente', artilheiro: 'combatente', vigia: 'vigia', especialista: 'estudioso',
+  timoneiro: 'navegador', navegador: 'navegador', medico: 'curandeiro', inventor: 'oficio', carpinteiro: 'oficio',
+  cozinheiro: 'cozinheiro', musico: 'musico'
+});
+
+/** Ofício escrito à mão (banco de NPCs) → rotina, pela primeira palavra-chave que bate. */
+const ROUTINE_KEYWORDS = Object.freeze([
+  [/tenente|oficial|marinha|guarda|vigilante|comandante/, 'guarda'],
+  [/tesour|magistr|escriv|juiz|governad|prefeit|coordenad/, 'autoridade'],
+  [/leiloe/, 'leiloeiro'],
+  [/comerci|mercad|negocia|vendedor|vendedora/, 'comerciante'],
+  [/ferreir|forj|armeir|carpint|artes|inventor/, 'oficio'],
+  [/m[eé]dic|curand|enfermei/, 'curandeiro'],
+  [/monge|monja|abade|sacerd|templo/, 'monge'],
+  [/cart[oó]graf|arque[oó]l|reitor|bibliot|estudios|pesquisad/, 'estudioso'],
+  [/pescad/, 'pescador'],
+  [/navega/, 'navegador'],
+  [/taberne|estalaj/, 'taberneiro']
+]);
+
+/** Lugar fora das cenas da ilha (casa, campo) e fora da ilha (mar). */
+const NPC_AWAY_LABELS = Object.freeze({ casa: 'Em casa', campo: 'Nos campos', mar: 'No mar' });
+
+/** id da profissão do gerador a partir do rótulo guardado no registro (ex.: 'pescadora' → 'pescador'). */
+function npcProfessionIdOf(rec) {
+  const raw = String((rec && rec.profession) || '').trim().toLowerCase();
+  if (!raw) return null;
+  const hit = NPC_PROFESSIONS.find(p => p.id === raw || p.m.toLowerCase() === raw || p.f.toLowerCase() === raw);
+  return hit ? hit.id : null;
+}
+
+/**
+ * Rotina de uma pessoa: a que a vida deu (rec.routineOverride, ex.: abriu banca), a do ofício, a da
+ * palavra-chave do ofício escrito, a da classe ou a de morador.
+ * @param {object} rec registro de state.npcs (ou agente)
+ * @returns {string} chave de NPC_ROUTINES
+ */
+function npcRoutineIdOf(rec) {
+  const r = rec || {};
+  if (r.routineOverride && NPC_ROUTINES[r.routineOverride]) return r.routineOverride;
+  if (r.ageGroup === 'crianca') return 'crianca';
+  const profId = npcProfessionIdOf(r);
+  if (profId && PROFESSION_ROUTINE[profId]) return PROFESSION_ROUTINE[profId];
+  const bank = r.bankId ? npcBankById(r.bankId) : null;
+  if (bank && bank.tags && bank.tags.includes('marinha')) return 'guarda';
+  const text = (String(r.profession || '') + ' ' + String(r.role || '') + ' ' + String((bank && bank.profession) || '')).toLowerCase();
+  const kw = ROUTINE_KEYWORDS.find(([re]) => re.test(text));
+  if (kw && (r.kind === 'civil' || !r.classId)) return kw[1];
+  if (r.classId && CLASS_ROUTINE[r.classId]) return CLASS_ROUTINE[r.classId];
+  if (kw) return kw[1];
+  return 'morador';
+}
+
+/** Onde a rotina põe alguém agora (função pura). */
+function routineAt(routineId, minute, tide) {
+  const rt = NPC_ROUTINES[routineId] || NPC_ROUTINES.morador;
+  const hour = Math.floor((((Number(minute) || 0) % 1440) + 1440) % 1440 / 60);
+  const tideState = tide && typeof tide === 'object' ? tide.state : tide;
+  if (rt.tide && rt.tide.states.includes(tideState) && hour >= rt.tide.hours[0] && hour < rt.tide.hours[1]) return rt.tide.at;
+  const block = rt.blocks.find(b => hour >= b[0] && hour < b[1]);
+  return block ? block[2] : 'casa';
+}
+
+/**
+ * Onde a pessoa está agora pela rotina, pela hora e pela maré (função pura).
+ * @param {object} rec registro do NPC
+ * @param {number} minute minuto do dia (0–1439)
+ * @param {{state: string}|string} tide maré (tideAt)
+ * @returns {{at: string, routine: string, away: boolean, offIsland: boolean, label: string}}
+ */
+function npcWhereAt(rec, minute, tide) {
+  const routine = npcRoutineIdOf(rec);
+  const at = routineAt(routine, minute, tide);
+  const away = Boolean(NPC_AWAY_LABELS[at]);
+  return { at, routine, away, offIsland: at === 'mar', label: away ? NPC_AWAY_LABELS[at] : at };
+}
+
+/**
+ * Lugar da ilha para um papel. Ilha sem o lugar (ex.: sem Beco) usa o Porto.
+ * @param {Array<{id: string, name: string, roleId: string}>} places islandPlaceSkeleton
+ * @param {string} at papel
+ */
+function islandPlaceForRole(places, at) {
+  const list = Array.isArray(places) ? places : [];
+  return list.find(p => p.roleId === at) || list.find(p => p.roleId === 'porto') || list[0] || null;
+}
+
+/**
+ * Ofícios do gerador que estão num lugar agora (o gerador de NPC tira daqui quem aparece na cena).
+ * @param {string} at papel do lugar
+ * @param {number} minute
+ * @param {{state: string}|string} tide
+ * @param {string} [ageGroup] filtra pela idade aceita no ofício
+ * @returns {string[]} ids de NPC_PROFESSIONS
+ */
+function professionsAt(at, minute, tide, ageGroup) {
+  return NPC_PROFESSIONS.filter(p => (!ageGroup || p.ages.includes(ageGroup))
+    && routineAt(PROFESSION_ROUTINE[p.id] || 'morador', minute, tide) === at).map(p => p.id);
+}
+
+/** Movimento de um lugar pela hora e pela maré: quantos ofícios estão lá (porto cheio de manhã, taberna à noite). */
+function placeBustleAt(at, minute, tide) {
+  const n = professionsAt(at, minute, tide).length;
+  return n === 0 ? 'vazio' : n <= 2 ? 'calmo' : n <= 4 ? 'movimentado' : 'cheio';
+}
+
+/**
+ * Metas de vida. steps: passos para concluir; pct: chance de passo no dia; setbackPct: chance de recuo;
+ * maxSetbacks e maxDays: quando a pessoa desiste; who: quem pode ter a meta; win/lose: o que acontece
+ * no fim (o motor aplica). public: o fim vira conversa de cais.
+ */
+const NPC_GOALS = freezeDeep({
+  pagar_divida: { label: 'Pagar uma dívida antiga', steps: 5, pct: 30, setbackPct: 12, maxSetbacks: 3, maxDays: 40, public: true, win: 'quita', lose: 'foge',
+    who: { kind: 'civil', ages: ['jovem', 'adulto', 'idoso'], routines: ['pescador', 'estivador', 'marinheiro', 'barqueiro', 'ambulante', 'cozinheiro', 'oficio', 'lavrador', 'comerciante', 'taberneiro'] } },
+  abrir_negocio: { label: 'Juntar dinheiro e abrir a própria banca', steps: 6, pct: 25, setbackPct: 10, maxSetbacks: 3, maxDays: 50, public: true, win: 'abre_banca', lose: 'desiste',
+    who: { kind: 'civil', ages: ['jovem', 'adulto'], routines: ['ambulante', 'cozinheiro', 'oficio', 'pescador', 'estivador', 'lavrador'] } },
+  mudar_de_ilha: { label: 'Juntar o preço da passagem e tentar a vida em outra ilha', steps: 4, pct: 25, setbackPct: 10, maxSetbacks: 3, maxDays: 40, public: true, win: 'muda', lose: 'desiste',
+    who: { kind: 'civil', ages: ['jovem', 'adulto'], routines: ['marinheiro', 'barqueiro', 'estivador', 'aprendiz', 'mensageiro', 'lavrador'] } },
+  virar_pirata: { label: 'Embarcar num navio pirata', steps: 5, pct: 20, setbackPct: 10, maxSetbacks: 2, maxDays: 45, public: true, win: 'pirata', lose: 'desiste',
+    who: { kind: 'civil', ages: ['jovem'], routines: ['estivador', 'aprendiz', 'marinheiro', 'contrabandista', 'pescador', 'mensageiro'] } },
+  treinar: { label: 'Treinar até ficar mais forte', steps: 6, pct: 30, setbackPct: 10, maxSetbacks: 3, maxDays: 60, public: false, win: 'rank', lose: 'desiste',
+    who: { kind: 'combatente', procedural: true } },
+  aprender_oficio: { label: 'Aprender o ofício de alguém mais velho', steps: 5, pct: 30, setbackPct: 8, maxSetbacks: 3, maxDays: 50, public: false, win: 'memoria', lose: 'desiste',
+    who: { kind: 'civil', ages: ['crianca', 'jovem'], routines: ['crianca', 'aprendiz'] } },
+  cuidar_familia: { label: 'Cuidar da família e da casa', steps: 4, pct: 35, setbackPct: 8, maxSetbacks: 4, maxDays: 40, public: false, win: 'memoria', lose: 'desiste',
+    who: { kind: 'civil', ages: ['adulto', 'idoso'] } },
+  proteger_porto: { label: 'Manter a ordem no porto', steps: 5, pct: 30, setbackPct: 10, maxSetbacks: 3, maxDays: 45, public: false, win: 'memoria', lose: 'desiste',
+    who: { routines: ['guarda', 'autoridade'] } },
+  missao: { label: 'Seguir a própria meta', steps: 6, pct: 25, setbackPct: 8, maxSetbacks: 99, maxDays: 999, public: false, win: 'memoria', lose: 'desiste',
+    who: { bank: true } }
+});
+
+const NPC_GOAL_TUNING = freezeDeep({
+  /** Dias sem meta depois que uma termina (a pessoa respira antes da próxima). */
+  restDays: 3,
+  /** Metas terminadas guardadas no registro. */
+  historyKept: 4,
+  /** Tempo ruim que segura quem trabalha no mar. */
+  badSeaWeather: ['tempestade', 'ciclone', 'nevasca', 'anomalia'],
+  seaRoutines: ['pescador', 'marinheiro', 'barqueiro', 'estivador'],
+  tradeRoutines: ['ambulante', 'comerciante', 'cozinheiro', 'taberneiro', 'oficio', 'leiloeiro'],
+  /** Multiplicadores da chance de passo. */
+  badWeatherMult: 0.4,
+  islandShockMult: 0.6,
+  /** Evento grave na ilha (severidade) dá um recuo na meta de quem mora lá. */
+  eventSetbackSeverity: 7,
+  /** O que a pessoa viu do bando mexe na relação: povo do ato a partir destes valores (DEED_TYPES). */
+  witnessGoodAt: 10,
+  witnessBadAt: -10,
+  witnessKept: 6,
+  /** Quem acabou de ser encontrado fica no lugar do encontro por este tempo (a cena); depois, a rotina. */
+  metStayMinutes: 120
+});
+
+/** A meta serve para essa pessoa? */
+function npcGoalFits(goalId, rec) {
+  const g = NPC_GOALS[goalId];
+  if (!g) return false;
+  const w = g.who;
+  const isBank = Boolean(rec.bankId);
+  if (w.bank) return isBank;
+  if (isBank) return false;
+  if (w.kind && w.kind !== (rec.kind === 'civil' ? 'civil' : 'combatente')) return false;
+  if (w.procedural && rec.procedural === false) return false;
+  if (w.ages && rec.ageGroup && !w.ages.includes(rec.ageGroup)) return false;
+  if (w.routines && !w.routines.includes(npcRoutineIdOf(rec))) return false;
+  return true;
+}
+
+/**
+ * Meta nova para uma pessoa, pela semente, pelo id e pelo dia (função pura).
+ * Figura do banco tem a própria meta (o papel dela); combatente procedural treina; civil pela idade e ofício.
+ * @returns {{id: string, label: string, startDay: number, progress: number, setbacks: number, steps: number}}
+ */
+function npcGoalFor(rec, seed, day) {
+  const fits = Object.keys(NPC_GOALS).filter(id => npcGoalFits(id, rec));
+  const pool = fits.length ? fits : [rec.kind === 'civil' ? 'cuidar_familia' : 'treinar'];
+  const rnd = npcRng(String(seed || '') + '|meta|' + rec.id + '|' + day);
+  const id = pool[Math.floor(rnd() * pool.length) % pool.length];
+  const g = NPC_GOALS[id];
+  const bank = rec.bankId ? npcBankById(rec.bankId) : null;
+  const label = id === 'missao' && bank ? String(bank.role || g.label) : g.label;
+  return { id, label, startDay: Number(day) || 1, progress: 0, setbacks: 0, steps: g.steps };
+}
+
+/**
+ * Um dia de meta (função pura). ctx.badWeather segura quem é do mar; ctx.islandShock (bloqueio, choque
+ * de preço) segura quem vive de comércio; ctx.forcedSetback é recuo de evento grave na ilha.
+ * @param {{id: string, startDay: number, progress: number, setbacks: number}} goal
+ * @param {object} rec
+ * @param {{seed: string, day: number, badWeather?: boolean, islandShock?: boolean, forcedSetback?: boolean}} ctx
+ * @returns {{progress: number, setbacks: number, change: ('avanço'|'recuo'|'parado'), outcome: (null|'concluida'|'desistiu'), why: string}}
+ */
+function npcGoalDay(goal, rec, ctx) {
+  const g = NPC_GOALS[goal.id];
+  const T = NPC_GOAL_TUNING;
+  const routine = npcRoutineIdOf(rec);
+  let pct = g.pct / 100;
+  let why = '';
+  if (ctx.badWeather && T.seaRoutines.includes(routine)) { pct *= T.badWeatherMult; why = 'o tempo segurou o trabalho no mar'; }
+  if (ctx.islandShock && T.tradeRoutines.includes(routine)) { pct *= T.islandShockMult; why = why || 'o porto está difícil para o comércio'; }
+  const rnd = npcRng(String(ctx.seed || '') + '|dia-meta|' + rec.id + '|' + goal.id + '|' + ctx.day);
+  const roll = rnd();
+  let progress = Number(goal.progress) || 0;
+  let setbacks = Number(goal.setbacks) || 0;
+  let change = 'parado';
+  if (ctx.forcedSetback) { setbacks += 1; change = 'recuo'; why = 'o que aconteceu na ilha atrasou a vida'; }
+  else if (roll < pct) { progress += 1; change = 'avanço'; }
+  else if (roll > 1 - g.setbackPct / 100) { setbacks += 1; change = 'recuo'; }
+  let outcome = null;
+  if (progress >= g.steps) outcome = 'concluida';
+  else if (setbacks >= g.maxSetbacks || (Number(ctx.day) - (Number(goal.startDay) || 0)) > g.maxDays) outcome = 'desistiu';
+  return { progress, setbacks, change, outcome, why };
+}
+
+/**
+ * Agenda dos agentes antigos (NPC-001..014, CHAR-001, CHAR-002) pelo texto da meta de cada um:
+ * a rota que fazem e quantos dias ficam em cada parada. Rota de um só lugar = fica onde está.
+ */
+const AGENT_AGENDAS = freezeDeep({
+  'NPC-001': { route: ['LOC-001', 'LOC-012'], stay: 6 },
+  'NPC-002': { route: ['LOC-002', 'LOC-011'], stay: 8 },
+  'NPC-003': { route: ['LOC-003'], stay: 0 },
+  'NPC-004': { route: ['LOC-001', 'LOC-012'], stay: 5 },
+  'NPC-005': { route: ['LOC-004'], stay: 0 },
+  'NPC-006': { route: ['LOC-002', 'LOC-011'], stay: 7 },
+  'NPC-007': { route: ['LOC-005'], stay: 0 },
+  'NPC-008': { route: ['LOC-003', 'LOC-004'], stay: 10 },
+  'NPC-009': { route: ['LOC-006'], stay: 0 },
+  'NPC-010': { route: ['LOC-005', 'LOC-006', 'LOC-008'], stay: 6 },
+  'NPC-011': { route: ['LOC-004', 'LOC-008'], stay: 12 },
+  'NPC-012': { route: ['LOC-007'], stay: 0 },
+  'NPC-013': { route: ['LOC-008'], stay: 0 },
+  'NPC-014': { route: ['LOC-009'], stay: 0 },
+  'CHAR-001': { route: ['LOC-002', 'LOC-011', 'LOC-012'], stay: 7 },
+  'CHAR-002': { route: ['LOC-012'], stay: 0 }
+});
+
+/** Dias de viagem de um agente entre regiões: mesma região 1, de um Blue a outro 4, resto 3. */
+function agentTravelDays(fromRegion, toRegion) {
+  if (fromRegion && fromRegion === toRegion) return 1;
+  const blues = ['East Blue', 'West Blue', 'North Blue', 'South Blue'];
+  return blues.includes(fromRegion) && blues.includes(toRegion) ? 4 : 3;
+}
+
+/** Faixa de poder dos 600 bandos por mar (a mesma do catálogo de 01). */
+function crewPowerBand(sea) {
+  return sea === 'Novo Mundo' ? [68, 95] : sea === 'Grand Line' ? [48, 81] : [18, 59];
+}
+
+/** Rank do bando pelo poder, preso à faixa do mar (mesma escala de generateOtherCrewsCatalog). */
+function crewTierFor(power, sea) {
+  const p = Number(power) || 0;
+  return clampRankToRegion(p >= 92 ? 'SSS' : p >= 84 ? 'SS' : p >= 74 ? 'S' : p >= 60 ? 'A' : p >= 48 ? 'B' : p >= 34 ? 'C' : p >= 24 ? 'D' : 'E', sea);
+}
+
+/**
+ * Uma semana de um dos 600 bandos (função pura). Caçada na região e tempo ruim custam gente;
+ * senão recruta, faz um feito ou fica quieto. Nada passa da faixa do mar.
+ * @param {{id: string, sea: string, culture: string, members: number, power: number}} crew estado atual
+ * @param {{seed: string, day: number, hunted?: boolean, badWeather?: boolean}} ctx
+ * @returns {{members: number, power: number, tier: string, bounty: number, status: string, entry: (null|{day: number, who: string, event: string, detail: string})}}
+ */
+function crewWeekStep(crew, ctx) {
+  const rnd = npcRng(String(ctx.seed || '') + '|bando600|' + crew.id + '|' + ctx.day);
+  const band = crewPowerBand(crew.sea);
+  const lossPct = 0.15 + (ctx.hunted ? 0.25 : 0) + (ctx.badWeather ? 0.1 : 0);
+  const trad = (typeof traditionOf === 'function' && crew.culture) ? traditionOf(crew.culture) : null;
+  const names = NPC_NAME_POOLS[(trad && NPC_NAME_GROUP_BY_SYSTEM[trad.systemId]) || 'porto'];
+  const who = npcPick(rnd, rnd() < 0.5 ? names.f : names.m) + ' ' + npcPick(rnd, names.last);
+  const roll = rnd();
+  let members = Number(crew.members) || 3;
+  let power = Number(crew.power) || band[0];
+  let entry = null;
+  if (roll < lossPct && members > 2) {
+    members -= 1;
+    power = Math.max(band[0], power - 1);
+    const cause = ctx.hunted ? 'caiu numa caçada' : ctx.badWeather ? 'se perdeu no mau tempo' : 'deixou o bando depois de uma briga de rumo';
+    entry = { day: ctx.day, who, event: 'Saída', detail: `${who} ${cause} no ${crew.sea}.` };
+  } else if (roll < lossPct + 0.25 && members < 15) {
+    members += 1;
+    entry = { day: ctx.day, who, event: 'Entrada', detail: `${who} entrou no bando no ${crew.sea}.` };
+  } else if (roll < lossPct + 0.40) {
+    power = Math.min(band[1], power + 1 + Math.floor(rnd() * 2));
+    entry = { day: ctx.day, who, event: 'Feito', detail: `${who} ganhou fama para o bando no ${crew.sea}.` };
+  }
+  const tier = crewTierFor(power, crew.sea);
+  const status = entry ? `${entry.event === 'Saída' ? 'Perdeu' : entry.event === 'Entrada' ? 'Recrutou' : 'Feito de'} ${who} (${members} trip.).` : `Ativa no ${crew.sea} · Poder ${power} (${tier}).`;
+  return { members, power, tier, bounty: power * 2500000, status, entry };
+}
+
+/**
+ * Leitura do catálogo das 600 tripulações com o que o mundo mudou nelas (dono: enginesV6.living.crews600).
+ * @param {object} st estado do jogo
+ * @returns {object[]}
+ */
+function livingCrewsView(st) {
+  const over = ((((st || {}).enginesV6 || {}).living || {}).crews600) || {};
+  return LIVING_CREWS_600.map(c => {
+    const o = over[c.id];
+    if (!o) return c;
+    return Object.assign({}, c, {
+      members: o.members, power: o.power, tier: o.tier, bounty: o.bounty, status: o.status,
+      memberHistory: (Array.isArray(o.history) ? o.history : []).concat(c.memberHistory).slice(0, 8)
+    });
+  });
+}
+
+/**
+ * Fruta sem dono que vai para a mesa de um leilão da região (função pura). Só fruta que cabe na faixa
+ * do mar, que não está em outro leilão e que não é a fruta da criação do capitão.
+ * @param {object[]} fruits state.fruits
+ * @param {string} region
+ * @param {string} key semente do leilão (id)
+ * @param {string[]} [excludeNames]
+ * @returns {object|null}
+ */
+function fruitForAuction(fruits, region, key, excludeNames) {
+  const max = rankIndex(regionRankRange(region).max);
+  const ex = (excludeNames || []).map(n => String(n || '').toLowerCase()).filter(Boolean);
+  const list = (Array.isArray(fruits) ? fruits : []).filter(f => {
+    if (!f || !f.name) return false;
+    const owner = String(f.owner || 'Desconhecido');
+    const user = String(f.user || 'Sem usuário');
+    if (!/desconhecido/i.test(owner) || !/sem usu/i.test(user)) return false;
+    if (f.status === 'em leilão' || f.status === 'vendida em leilão') return false;
+    const nm = f.name.toLowerCase();
+    if (ex.some(e => e.includes(nm.split(' (')[0]) || nm.includes(e))) return false;
+    const r = normalizeRankLabel(f.tier) || 'C';
+    return rankIndex(r) <= max;
+  });
+  return list.length ? list[npcHash32(String(key)) % list.length] : null;
 }

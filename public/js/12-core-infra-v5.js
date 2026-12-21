@@ -165,6 +165,7 @@
     NPC_MET: ev('UVP_NPC_ENGINE', ['npcId', 'islandCode', 'isNew'], [], 'O capitão conheceu um NPC.'),
     NPC_RELATION_CHANGED: ev('UVP_NPC_ENGINE', ['npcId', 'from', 'to', 'score'], [], 'Relação com um NPC mudou de faixa.'),
     NPC_BECAME_COMBATANT: ev('UVP_NPC_ENGINE', ['npcId', 'classId', 'rank'], [], 'NPC civil virou combatente.'),
+    NPC_GOAL_ENDED: ev('UVP_NPC_ENGINE', ['npcId', 'goal', 'outcome', 'effect', 'day'], [], 'A meta de vida de uma pessoa conhecida terminou (concluída ou desistida).'),
     RARE_APPEARANCE: ev('UVP_NPC_ENGINE', ['eventId', 'arc', 'day', 'region', 'figures'], [], 'Figura das obras apareceu fora da região (evento raro).'),
     STRAW_HAT_RELATION_CHANGED: ev('UVP_NPC_ENGINE', ['from', 'to', 'motive'], [], 'Relação com o Bando do Chapéu de Palha mudou.'),
     PRESENCE_REGISTERED: ev('UVP_LOCATION_PRESENCE_ENGINE', ['actorId', 'name', 'locationKey'], [], 'Personagem registrado no local.'),
@@ -1823,7 +1824,8 @@
 
       let assignedSubId = raw.subPlaceId || null;
       let assignedSubName = raw.subPlaceName || null;
-      if (!assignedSubId && subPlacesList.length > 0) {
+      // Quem a rotina põe em casa ou no campo está na ilha, mas fora dos lugares de cena.
+      if (!assignedSubId && !raw.awayLabel && subPlacesList.length > 0) {
         const idx = deterministicSlot(idKey + '|' + ctx.locationKey, subPlacesList.length);
         const picked = subPlacesList[idx];
         if (picked) {
@@ -1837,12 +1839,32 @@
       }), gmOn));
     };
 
+    // Rotina por hora e maré (UVP_NPC_ENGINE.placeNow, Pacote V): onde cada pessoa está agora. Quem está
+    // no mar (pescador com a maré) não está na ilha; quem está em casa fica fora dos lugares de cena.
+    const awayNow = [];
+    const npcEngine = window.UVP_NPC_ENGINE && typeof window.UVP_NPC_ENGINE.placeNow === 'function' ? window.UVP_NPC_ENGINE : null;
+    const routinePlace = (rec) => {
+      if (!npcEngine) return null;
+      const where = npcEngine.placeNow(rec, { places: subPlacesList, islandCode: ctx.islandCode });
+      if (where && where.offIsland) {
+        awayNow.push({ id: String(rec.id || rec.name), name: String(rec.name || rec.id), role: String(rec.role || ''), where: where.label, source: 'rotina' });
+        return { skip: true };
+      }
+      if (!where) return null;
+      return where.away
+        ? { subPlaceId: null, subPlaceName: where.label, awayLabel: where.label, routine: where.routine }
+        : { subPlaceId: where.placeId, subPlaceName: where.placeName, routine: where.routine };
+    };
+
     // Fonte 1: UVP_NPC_BRAIN (agentes autônomos estacionados no anchorLocId real da ilha)
     if (ctx.anchorLocId && window.UVP_NPC_BRAIN && typeof window.UVP_NPC_BRAIN.getAgentsAtLocation === 'function') {
       const agents = window.UVP_NPC_BRAIN.getAgentsAtLocation(ctx.anchorLocId);
       agents.forEach(a => {
         if (!a || isRumorOrAbsentNpc(a)) return;
-        addPhysical({
+        const bankId = (typeof npcBankById === 'function' && npcBankById(a.id)) ? a.id : null;
+        const where = routinePlace(Object.assign({ bankId }, a));
+        if (where && where.skip) return;
+        addPhysical(Object.assign({
           id: a.id,
           name: a.name || a.id,
           role: a.role || a.faction || 'Agente local',
@@ -1854,7 +1876,7 @@
           goal: a.goal || '',
           source: 'npc_brain',
           secretAgenda: a.secretAgenda || ''
-        });
+        }, where || {}));
       });
     }
 
@@ -1863,7 +1885,9 @@
       s.npcs.forEach(n => {
         if (!n || isRumorOrAbsentNpc(n)) return;
         if (!matchesIslandStrict(n, ctx)) return;
-        addPhysical({
+        const where = routinePlace(n);
+        if (where && where.skip) return;
+        addPhysical(Object.assign({
           id: n.id || n.name,
           name: n.name,
           role: n.role || 'Morador local',
@@ -1874,9 +1898,10 @@
           subPlaceName: n.subPlaceName || null,
           relation: n.relation || 'neutro',
           culture: n.culture || '',
+          goal: n.goal && n.goal.label ? n.goal.label : '',
           source: 'state_npc',
           visibility: n.visibility || 'public'
-        });
+        }, where || {}));
       });
     }
 
@@ -1913,6 +1938,17 @@
       }
     });
 
+    // Movimento de cada lugar pela hora e pela maré (porto cheio de manhã, taberna à noite).
+    const bustle = {};
+    if (typeof placeBustleAt === 'function' && typeof UVP_CLOCK !== 'undefined') {
+      const minute = UVP_CLOCK.getMinute();
+      const tide = window.UVP_WORLD_SIM && typeof window.UVP_WORLD_SIM.currentTide === 'function' ? window.UVP_WORLD_SIM.currentTide() : null;
+      subPlacesList.forEach(p => {
+        const k = PLACE_TEMPLATES_BY_ROLE.findIndex(t => t.role === p.role);
+        if (k >= 0) bustle[String(p.id)] = placeBustleAt(PLACE_ROLE_IDS[k], minute, tide);
+      });
+    }
+
     return {
       context: ctx,
       crewHere,
@@ -1920,6 +1956,8 @@
       presentInSubPlace,
       presentElsewhereOnIsland,
       presentOnIsland,
+      awayNow,
+      bustle,
       seaEncounters: [],
       seaRumors: o.includeRumors === false ? [] : seaRumors,
       counts: {
@@ -1928,6 +1966,7 @@
         inSubPlace: presentInSubPlace.length,
         elsewhereOnIsland: presentElsewhereOnIsland.length,
         totalPhysicalNpcs: presentOnIsland.length,
+        awayNow: awayNow.length,
         rumors: seaRumors.length
       }
     };
@@ -2855,6 +2894,19 @@
    *   classId/subclass/subclassPool/rankMin/rankMax: a cena pede uma pessoa de certa classe ou faixa (o banco fica de fora)
    * @returns {{ok: boolean, npc?: object, fromBank?: boolean, reason?: string}}
    */
+  /**
+   * Ofícios que a rotina põe no lugar da cena agora (Pacote V): quem aparece no porto de manhã ou na
+   * taberna à noite. Vazio quando a cena não está num lugar ou pede ofício e classe.
+   */
+  function professionPoolHere(ctx, o) {
+    if (o.profession || o.classId || typeof professionsAt !== 'function' || typeof UVP_CLOCK === 'undefined') return [];
+    const m = /-P(\d+)$/.exec(String(ctx.subPlaceId || ''));
+    if (!m) return [];
+    const at = PLACE_ROLE_IDS[(Number(m[1]) - 1) % PLACE_ROLE_IDS.length];
+    const tide = window.UVP_WORLD_SIM && typeof window.UVP_WORLD_SIM.currentTide === 'function' ? window.UVP_WORLD_SIM.currentTide() : null;
+    return professionsAt(at, UVP_CLOCK.getMinute(), tide);
+  }
+
   function generateLocalNpc(opts) {
     const o = opts || {};
     const ctx = getProceduralContextSnapshot(Object.assign({}, o, { kind: 'npc' }));
@@ -2890,7 +2942,7 @@
       const met = bankPick
         ? register(bankPick, at)
         : register(rollProceduralNpc(rng, {
-          place: ctx.place || ctx.sea, culture: ctx.islandCulture, forceKind: o.forceKind, profession: o.profession,
+          place: ctx.place || ctx.sea, culture: ctx.islandCulture, forceKind: o.forceKind, profession: o.profession, professionPool: professionPoolHere(ctx, o),
           classId: o.classId, subclass: o.subclass, subclassPool: o.subclassPool, rankMin: o.rankMin, rankMax: o.rankMax
         }),
           Object.assign({ id: 'PROC-NPC-' + ctx.islandCode + '-' + pw.seq }, at));

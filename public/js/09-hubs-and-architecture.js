@@ -108,7 +108,8 @@
     }
 
     if (!Array.isArray(state.worldTimeline)) state.worldTimeline = [];
-    if (!state.npcAgendas || typeof state.npcAgendas !== 'object') state.npcAgendas = {};
+    // As metas das pessoas moram no registro de cada uma (UVP_NPC_ENGINE, Pacote V): sai o caderno à parte.
+    if (state.npcAgendas !== undefined) delete state.npcAgendas;
     if (!Array.isArray(state.captainKnowledge)) state.captainKnowledge = [];
     if (!Array.isArray(state.promises)) state.promises = [];
     return state;
@@ -171,13 +172,10 @@
 
     // 3. A reação das facções é do mundo vivo (UVP_LIVING_WORLD: calor e relógio pela agenda).
 
-    // 4. NPC local knowledge & agendas
-    const localNpcs = safeArray(state.npcs).filter(n => n && n.alive !== false && (!n.island || n.island === islandName));
-    localNpcs.forEach(n => {
-      if (!state.npcAgendas[n.name]) state.npcAgendas[n.name] = { mood: 'alerta', goal: 'Sobreviver às mudanças locais', notes: [] };
-      state.npcAgendas[n.name].notes.unshift(`Dia ${day}: soube de "${title}"`);
-      if (state.npcAgendas[n.name].notes.length > 6) state.npcAgendas[n.name].notes.length = 6;
-    });
+    // 4. Quem mora na ilha sabe do acontecimento: lembrança, e o grave atrasa a meta (UVP_NPC_ENGINE).
+    if (window.UVP_NPC_ENGINE && typeof window.UVP_NPC_ENGINE.hearOfEvent === 'function') {
+      window.UVP_NPC_ENGINE.hearOfEvent({ code: ev.code || null, island: islandName, title, severity });
+    }
 
     // 5. Preço na ilha do evento (economia viva, Pacote V): choque com prazo no porto onde aconteceu.
     // Evento de região inteira (bloqueio, propaganda) não mexe numa ilha só: o bloqueio já pesa no preço.

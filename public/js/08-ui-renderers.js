@@ -940,7 +940,7 @@ function renderMundo() {
       </div>
       ${(() => {
         const sea = crewsFilter.sea, tf = crewsFilter.tier, q = crewsFilter.q.trim().toLowerCase();
-        const filt = LIVING_CREWS_600.filter(c =>
+        const filt = livingCrewsView(state).filter(c =>
           (sea === 'Todas' || c.sea === sea) &&
           (tf === 'Todos' || c.tier === tf) &&
           (!q || c.name.toLowerCase().includes(q) || c.culture.toLowerCase().includes(q) || c.captain.toLowerCase().includes(q) || c.background.toLowerCase().includes(q))
@@ -980,7 +980,7 @@ function renderMundo() {
   const crNext = document.getElementById('cr-next');
   if (crNext) crNext.onclick = () => { crewsFilter.page++; renderMundo(); };
   el.querySelectorAll('.cr-card').forEach(card => card.addEventListener('click', () => {
-    const c = LIVING_CREWS_600.find(x => x.id === card.dataset.cr);
+    const c = livingCrewsView(state).find(x => x.id === card.dataset.cr);
     if (!c) return;
     openModal(`${c.code} — ${c.name}`, `
       <div class="space-y-3 text-xs">

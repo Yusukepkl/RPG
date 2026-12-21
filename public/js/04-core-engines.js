@@ -1,8 +1,9 @@
 // === UVP MODULE 04: MOTORES CENTRAIS (MUNDO VIVO, QUERIES, MEMÓRIA, UPDATE & REGISTRO DE PODERES) ===
 /**
- * Efeitos do mundo vivo para o dia que acabou de começar: facções, bandos rivais,
- * 600 tripulações, assentos de título, notícias, juros, motores sistêmicos e evento
- * aleatório a cada 3 dias. NÃO avança o relógio: quem chama é
+ * Efeitos do dia que acabou de começar que ainda moram aqui: consequências atrasadas,
+ * vazamento de segredo, juros, motores sistêmicos e evento aleatório a cada 3 dias
+ * (facções, bandos, 600 tripulações, jornal, metas das pessoas e frutas são do
+ * UVP_LIVING_WORLD e do UVP_NPC_ENGINE, Pacote V). NÃO avança o relógio: quem chama é
  * UVP_WORLD_SIM.advanceDays (módulo 11), uma vez por dia, dentro da transação dele.
  * @param {string} sourceLabel origem do avanço (ex.: 'automático', 'cena 12', 'Mesa Mestre')
  * @param {object|null} tx transação corrente (para enfileirar eventos no UVP_EVENT_BUS)
@@ -13,44 +14,15 @@ function stepLivingWorldDay(sourceLabel = 'manual', tx = null) {
 
   // Facções e bandos andam pela agenda no relógio único (UVP_LIVING_WORLD.stepDayStart, Pacote V):
   // relógio pela fórmula da seção 14.2, movimentos com efeito real, assentos só por marco.
-  // Sample evolution across the 600 living crews (power, bounty, member join/leave history)
-  for (let k = 0; k < 6; k++) {
-    const idx = (state.worldDay * 13 + k * 79) % LIVING_CREWS_600.length;
-    const lc = LIVING_CREWS_600[idx];
-    const gained = (state.worldDay + k) % 2 === 0;
-    lc.members = Math.max(2, lc.members + (gained ? 1 : -1));
-    lc.power = Math.min(99, Math.max(15, lc.power + (gained ? 1 : -1)));
-    const actor = CAP_NAMES[(state.worldDay + k * 3) % CAP_NAMES.length];
-    lc.memberHistory.unshift({
-      day: state.worldDay,
-      who: actor,
-      event: gained ? 'Entrada' : 'Saída',
-      detail: `${actor} ${gained ? 'entrou no bando' : 'saiu/foi perdido em confronto'} no ${lc.sea}.`
-    });
-    if (lc.memberHistory.length > 8) lc.memberHistory.length = 8;
-    lc.status = gained ? `Recrutou ${actor} (${lc.members} trip.).` : `Perdeu ${actor} (${lc.members} trip.).`;
-  }
+  // As 600 tripulações andam pelo motor (UVP_LIVING_WORLD.stepDayStart: um sétimo por dia, crewWeekStep).
 
   // Jornal e boatos do mundo nascem dos movimentos reais de facção e bando, do tempo e dos atos do
   // bando (UVP_LIVING_WORLD: publishNews e edições, Pacote V). Não há mais manchete de lista fixa.
 
   // Preços: state.economy é leitura do mercado da ilha atual (UVP_ECON_ENGINE, economia viva do Pacote V).
 
-  // Memory System: LIVING past NPCs (alive !== false) may organically return via rumor/news!
-  if (state.worldDay % 4 === 1 && Array.isArray(state.npcs) && state.npcs.length) {
-    const living = state.npcs.filter(n => n.alive !== false);
-    if (living.length) {
-      const ret = living[state.worldDay % living.length];
-      ret.lastSeenDay = state.worldDay;
-      ret.memoryNote = `Sinal de retorno no Dia ${state.worldDay} (relação: ${ret.relation || 'neutro'}).`;
-      // Volta de gente conhecida é boato de cais, não jornal.
-      if (!Array.isArray(state.rumors)) state.rumors = [];
-      const seen = `${ret.name} voltou a ser visto pelos cais.`;
-      state.rumors.unshift({ day: state.worldDay, source: 'Conversa de cais', trueVersion: seen, spreadVersion: seen, state: 'fresco' });
-      if (state.rumors.length > 30) state.rumors.length = 30;
-      addLedger('MEMÓRIA', `Retorno possível detectado (vivo): ${ret.name} [${ret.relation || 'neutro'}].`);
-    }
-  }
+  // Gente conhecida vive pela própria meta e rotina (UVP_NPC_ENGINE.stepDay, Pacote V): quem muda de
+  // ilha, quita dívida ou embarca vira conversa de cais de verdade, nunca uma volta sorteada.
 
   // Trigger Delayed Consequences countdown
   state.delayedConsequences.forEach(dc => {
@@ -64,15 +36,7 @@ function stepLivingWorldDay(sourceLabel = 'manual', tx = null) {
     }
   });
 
-  // Devil Fruits circulating in the living world
-  if (Array.isArray(state.fruits) && state.fruits.length && state.worldDay % 2 === 0) {
-    const fIdx = state.worldDay % state.fruits.length;
-    const fr = state.fruits[fIdx];
-    const seas = ['East Blue', 'West Blue', 'North Blue', 'South Blue', 'Grand Line', 'Novo Mundo'];
-    fr.sea = seas[(state.worldDay + fIdx) % seas.length];
-    fr.status = fr.status === 'rumor' ? 'em circulação' : 'rumor';
-    fr.rumorNote = `Último boato no Dia ${state.worldDay} vindo de ${fr.sea}.`;
-  }
+  // Frutas em circulação só mudam por leilão de facção (LEILAO no UVP_LIVING_WORLD) ou pela história.
 
   // Clima por mar: state.routeWeather é leitura das frentes do dia (weatherFrontAt, Pacote V).
 
