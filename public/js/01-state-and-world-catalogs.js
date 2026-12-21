@@ -1998,6 +1998,26 @@ const UVP_SLICES = (function createUvpSlices() {
     viewAccessor(as.territoryWar, 'wars', () => livingActive(target, 'uprisings').length);
   }
 
+  // --- Economia (Pacote V, etapa 3): o dono é o mercado de cada ilha (UVP_ECON_ENGINE, estoque e
+  // choques em enginesV6.econ; preço em islandMarketView, módulo 02). Os campos antigos viram leitura.
+  function econShocksView(target) {
+    const isles = (pick(target, ['enginesV6', 'econ']) || {}).islands || {};
+    const out = {};
+    Object.keys(isles).forEach(k => {
+      const rec = isles[k];
+      const sh = rec && Array.isArray(rec.shocks) ? rec.shocks : [];
+      if (!sh.length) return;
+      out[rec.code || k] = { priceMult: Number(sh.reduce((m, x) => m * (Number(x.mult) || 1), 1).toFixed(2)), dProsperity: 0, dCorruption: 0, events: sh.map(x => ({ reason: x.reason, day: x.fromDay })) };
+    });
+    return out;
+  }
+  function installEconomy(target) {
+    viewAccessor(target, 'economy', () => (typeof economyListViewFor === 'function') ? economyListViewFor(target) : []);
+    viewAccessor(target, 'islandEconomyModifiers', () => econShocksView(target));
+    const pe = pick(target, ['sys5Engines', 'portEcology']);
+    if (pe) ['priceIndex', 'tariffPct', 'scarceGood', 'abundantGood'].forEach(f => viewAccessor(pe, f, () => (typeof portEcologyViewFor === 'function') ? portEcologyViewFor(target, f) : (f === 'priceIndex' ? 1 : '')));
+  }
+
   /**
    * Instala todos os espelhos que já têm dono no estado. Idempotente e barato: roda no boot, no
    * ensureState dos motores, depois de carregar save e depois de rollback de transação.
@@ -2012,6 +2032,7 @@ const UVP_SLICES = (function createUvpSlices() {
     installLocation(target);
     installWeather(target);
     installLiving(target);
+    installEconomy(target);
     return true;
   }
 
@@ -2046,6 +2067,11 @@ const UVP_SLICES = (function createUvpSlices() {
     [['cipherPol', 'heat'], ['tradeBlockades', 'blocked'], ['blackMarket', 'lots'], ['territoryWar', 'wars']].forEach(([sys, key]) => {
       const d = as[sys] ? Object.getOwnPropertyDescriptor(as[sys], key) : null;
       out.push({ slice: 'faccoes', owner: 'state.factions + enginesV6.living', mirror: 'advancedSystems.' + sys + '.' + key, active: Boolean(d && d.get && d.get[MARK]) });
+    });
+    [['economy', t], ['islandEconomyModifiers', t], ['sys5Engines.portEcology.priceIndex', pick(t, ['sys5Engines', 'portEcology'])], ['sys5Engines.portEcology.tariffPct', pick(t, ['sys5Engines', 'portEcology'])]].forEach(([name, holder]) => {
+      const key = name.split('.').pop();
+      const d = holder ? Object.getOwnPropertyDescriptor(holder, key) : null;
+      out.push({ slice: 'economia', owner: 'enginesV6.econ + islandMarketView', mirror: name, active: Boolean(d && d.get && d.get[MARK]) });
     });
     return out;
   }
@@ -3092,22 +3118,24 @@ function checkCanonicalContradiction(factKey, proposedValue) {
 }
 
 // 9. Dynamic island supply/demand economy simulator
+// Dono único: UVP_ECON_ENGINE (Pacote V, etapa 3). Estas duas ficam como atalho para quem já as chama.
+/**
+ * Choque de preço numa ilha: vira choque com prazo no mercado da ilha (gravidade pelo tamanho da alta).
+ * @returns {object|null} o mercado da ilha depois do choque
+ */
 function applyIslandEconomyShock(islandCode, dPriceMult = 0.1, dProsperity = 0, dCorruption = 0, reason = 'Evento') {
-  migrateStateSchema(state);
-  const cur = state.islandEconomyModifiers[islandCode] || { priceMult: 1.0, dProsperity: 0, dCorruption: 0, events: [] };
-  cur.priceMult = Math.max(0.5, Math.min(5.0, Number((cur.priceMult + dPriceMult).toFixed(2))));
-  cur.dProsperity += Number(dProsperity || 0);
-  cur.dCorruption += Number(dCorruption || 0);
-  cur.events.unshift({ reason, scene: state.meta.sceneNumber || 0 });
-  if (cur.events.length > 10) cur.events.length = 10;
-  state.islandEconomyModifiers[islandCode] = cur;
-  addLedger('ECONOMIA', `Choque econômico em ${islandCode}: ${cur.priceMult}x (${reason}).`);
-  return cur;
+  const E = typeof window !== 'undefined' ? window.UVP_ECON_ENGINE : null;
+  if (!E) return null;
+  const sev = Math.max(1, Math.min(10, Math.round(Math.abs(Number(dPriceMult) || 0) / 0.02)));
+  E.applyEventShock(islandCode, Number(dPriceMult) < 0 ? 'paz' : 'abalo', sev, reason);
+  addLedger('ECONOMIA', `Choque econômico em ${islandCode} (${reason}).`);
+  return E.market(islandCode);
 }
+/** Preço de um valor-base na ilha pelo índice do dia (mar, tempo, bloqueio, choques e falta). */
 function getDynamicIslandPrice(baseBerries, islandCode, seaName) {
-  const scaled = (typeof getScaledPrice === 'function') ? getScaledPrice(baseBerries, seaName) : Number(baseBerries || 0);
-  const mod = (state.islandEconomyModifiers && state.islandEconomyModifiers[islandCode]) ? state.islandEconomyModifiers[islandCode].priceMult : 1.0;
-  return Math.round(scaled * mod);
+  const m = (typeof islandMarketView === 'function') ? islandMarketView(state, islandCode) : null;
+  if (m) return Math.round(Number(baseBerries || 0) * m.effectiveMult);
+  return (typeof getScaledPrice === 'function') ? getScaledPrice(baseBerries, seaName) : Math.round(Number(baseBerries || 0));
 }
 
 // 10. Visual chronological timeline builder

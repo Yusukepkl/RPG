@@ -52,13 +52,7 @@ function stepLivingWorldDay(sourceLabel = 'manual', tx = null) {
   });
   if (state.rumors.length > 15) state.rumors.length = 15;
 
-  // Living Economy fluctuation
-  const eco = state.economy.find(e => e.item === ev.ecoItem) || state.economy[state.worldDay % state.economy.length];
-  if (eco) {
-    const delta = (state.worldDay % 3 === 0 ? -1 : 1) * ev.ecoDelta;
-    eco.price = Math.max(50, eco.price + delta);
-    eco.trend = delta > 0 ? 'subindo' : 'caindo';
-  }
+  // Preços: state.economy é leitura do mercado da ilha atual (UVP_ECON_ENGINE, economia viva do Pacote V).
 
   // Memory System: LIVING past NPCs (alive !== false) may organically return via rumor/news!
   if (state.worldDay % 4 === 1 && Array.isArray(state.npcs) && state.npcs.length) {

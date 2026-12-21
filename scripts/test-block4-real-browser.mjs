@@ -277,6 +277,7 @@ try {
   const beforeReload = await cdp.eval(`(() => {
     state.meta.berries = 950000;
     state.meta.hull = 74;
+    state.meta.supplies = 50; // navio cheio não compra (economia viva)
     const tx0 = window.UVP_TRANSACTION_ENGINE.getStats().committed;
     const wd = window.UVP_WORLD_SIM.advanceDays(2, 'browser-e2e');
     const tr = window.UVP_SYSTEMIC_ENGINES.executeTradeAction('supplies');

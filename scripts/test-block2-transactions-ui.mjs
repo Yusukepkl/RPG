@@ -394,9 +394,11 @@ await test('A5. pulseLivingWorld, triggerRandomLivingEvent, triggerCrewClash, ch
   });
   assert.equal(tRes.allowed, true);
 
+  // O evento aleatório pode ter gasto casco (combate): a manutenção soma 3 ao casco de antes dela.
+  const hullBefore = s.meta.hull;
   const aRes = sb.applyCrewActivity('CREW-T1', 'manutencao_casco');
   assert.equal(aRes.ok, true);
-  assert.equal(s.meta.hull, 75);
+  assert.equal(s.meta.hull, Math.min(100, hullBefore + 3));
   assert.equal(s.shipParts.casco, s.meta.hull);
   assert.equal(s.enginesV6.craft.wear.hull, s.meta.hull);
 
@@ -616,10 +618,14 @@ try {
       document.getElementById('btn-mh-hide').click();
       const hideOk = state.marineHeat.level === lvlBeforeHide - 1;
 
-      // 5) Reabastecimento completo (-3.000 B$, supplies=100)
+      // 5) Reabastecimento completo pelo preço do dia no porto (economia viva): cobra o orçamento e
+      // enche até onde o estoque do porto deixa.
       const bBeforeResup = state.meta.berries;
+      const supBefore = state.meta.supplies;
+      const quotes = ['water', 'supplies'].map(k => window.UVP_ECON_ENGINE.provisionQuote(k, true));
+      const quoteCost = quotes.reduce((a, q) => a + q.cost, 0);
       document.getElementById('btn-sv-resupply').click();
-      const resupOk = state.meta.supplies === 100 && state.meta.berries === bBeforeResup - 3000;
+      const resupOk = quoteCost > 0 && state.meta.supplies === Math.min(100, supBefore + quotes[1].gainPct) && state.meta.berries === bBeforeResup - quoteCost;
 
       // 6) Clima do painel: sem botão de sorteio (Pacote V); o texto é a frente do dia e escrever nele não muda nada.
       const wBefore = state.survivalState.weather;

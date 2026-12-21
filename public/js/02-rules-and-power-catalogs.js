@@ -6743,3 +6743,194 @@ function aRegiao(region) {
   const prep = { 'Grand Line': 'à', 'Ilha dos Homens-Peixe': 'à', 'Ilhas do Céu': 'às' }[r] || 'ao';
   return prep + ' ' + r;
 }
+
+// ============================================================================
+// ECONOMIA VIVA (Pacote V, etapa 3): preço de cada ilha nasce do mar, do tempo do dia, do bloqueio,
+// dos choques (guerra, greve, destruição) e da falta de cada mercadoria. Funções puras: leem o
+// estado sem escrever nada (também rodam nos espelhos de state.economy e portEcology, ao salvar).
+// O dono do estoque e dos choques é UVP_ECON_ENGINE (state.enginesV6.econ, módulo 11).
+// ============================================================================
+
+/** Mercadorias do porto: chave do estoque, nome no mercado e preço-base por unidade no East Blue. */
+const ECONOMY_GOODS = Object.freeze([
+  Object.freeze({ key: 'water', item: 'Água doce', base: 100 }),
+  Object.freeze({ key: 'rations', item: 'Sal e conserva', base: 120 }),
+  Object.freeze({ key: 'medicine', item: 'Ervas e remédios', base: 180 }),
+  Object.freeze({ key: 'steel', item: 'Munição e ferro', base: 140 }),
+  Object.freeze({ key: 'powder', item: 'Pólvora seca', base: 160 }),
+  Object.freeze({ key: 'resin', item: 'Madeira e resina de casco', base: 250 })
+]);
+
+const ECONOMY_TUNING = Object.freeze({
+  /** Falta e sobra: estoque igual ao de equilíbrio = 1; vazio = 1,6; cheio demais desce até 0,85. */
+  scarcity: Object.freeze({ slope: 0.6, min: 0.85, max: 1.6 }),
+  /** Parte da distância até o equilíbrio que o porto recupera por dia (pelo menos 1 unidade). */
+  recoverPerDay: 0.15,
+  /** Tempo do dia na região: o frete encarece; ciclone e tempestade também param a chegada de carga. */
+  weatherMult: Object.freeze({ nevoeiro: 1.03, chuva: 1.0, vento_proa: 1.04, nevasca: 1.08, anomalia: 1.1, correnteza: 1.05, tempestade: 1.12, cinzas: 1.15, ciclone: 1.3 }),
+  importsStopWeather: Object.freeze(['tempestade', 'ciclone']),
+  /** Choque de evento numa ilha (seção de consequências): alta por gravidade, por alguns dias. */
+  eventShock: Object.freeze({ minSeverity: 3, perSeverity: 0.02, max: 0.18, peaceMult: 0.96, daysPerSeverity: 2, maxDays: 14 }),
+  /** Tipos de evento que são luta na ilha: gastam aço, pólvora e remédio do porto. */
+  conflictKinds: Object.freeze(['guerra', 'conquista', 'combatente', 'levante', 'ataque', 'invasao', 'batalha']),
+  conflictDrain: Object.freeze({ steel: 6, powder: 8, medicine: 5 }),
+  /** Abastecimento do navio: quanto cada unidade comprada sobe (em pontos de %) e quanto cada compra leva. */
+  provisions: Object.freeze({
+    water: Object.freeze({ good: 'water', pctPerUnit: 1.5, gainPct: 18 }),
+    supplies: Object.freeze({ good: 'rations', pctPerUnit: 1.5, gainPct: 15 })
+  }),
+  /** Variação de preço de um dia para o outro abaixo disso conta como estável. */
+  trendThreshold: 0.02,
+  /** Ilha destruída: o porto fecha e o pouco que sobra custa caro; o mar em volta recebe os refugiados. */
+  destroyedMult: 2.5,
+  refugeeShock: Object.freeze({ mult: 1.1, days: 14 })
+});
+
+/**
+ * Estoque e taxas de partida de uma ilha comum do atlas (as ilhas de marco nascem no módulo 11).
+ * Determinístico pelo número da ilha; impostos e fiscalização seguem o mar e o tipo da ilha.
+ * O estoque de partida é também o equilíbrio para onde o porto volta.
+ */
+function econDefaultsFor(atlasIsl) {
+  const sea = atlasIsl.sea || 'East Blue';
+  const n = Number(atlasIsl.id) || 1;
+  const naval = atlasIsl.islandType === 'marinha' || atlasIsl.islandType === 'qg_marinha';
+  const stocks = {
+    water: 60 + ((n * 5) % 30),
+    rations: 55 + ((n * 7) % 30),
+    steel: 30 + ((n * 3) % 35),
+    powder: 35 + ((n * 6) % 30),
+    resin: 10 + ((n * 2) % 10),
+    medicine: 30 + ((n * 4) % 25),
+    alloy: 0,
+    crystal: 0
+  };
+  return {
+    locId: String(atlasIsl.locId || atlasIsl.code).toUpperCase(),
+    code: atlasIsl.code,
+    name: atlasIsl.name,
+    sea,
+    tariffPct: sea === 'West Blue' ? 6 : sea === 'East Blue' ? 5 : sea === 'Novo Mundo' ? 14 : sea === 'Inferno' ? 0 : 9,
+    inspectionRiskPct: naval ? 45 + (n % 20) : atlasIsl.islandType === 'sem_lei' ? 5 : 15 + ((n * 7) % 30),
+    org003Presence: atlasIsl.islandType === 'sem_lei' ? 40 : 10 + ((n * 11) % 20),
+    stocks,
+    eq: Object.assign({}, stocks),
+    shocks: []
+  };
+}
+
+/** Multiplicador de falta de uma mercadoria (estoque contra o equilíbrio da ilha). */
+function goodScarcityMult(stock, eq) {
+  const t = ECONOMY_TUNING.scarcity;
+  const e = Number(eq) || 0;
+  if (e <= 0) return 1;
+  const r = Math.max(0, Number(stock) || 0) / e;
+  return Number(Math.max(t.min, Math.min(t.max, 1 + (1 - r) * t.slope)).toFixed(3));
+}
+
+/** Choque de evento numa ilha pela gravidade e pelo tipo (paz barateia). Null quando não pesa. */
+function eventShockFor(kind, severity, day) {
+  const t = ECONOMY_TUNING.eventShock;
+  const sev = Math.max(1, Math.min(10, Number(severity) || 0));
+  if (sev < t.minSeverity) return null;
+  const peace = kind === 'paz';
+  const mult = peace ? t.peaceMult : Number((1 + Math.min(t.max, sev * t.perSeverity)).toFixed(2));
+  return { mult, fromDay: day, untilDay: day + Math.min(t.maxDays, sev * t.daysPerSeverity) - 1, war: ECONOMY_TUNING.conflictKinds.includes(kind) };
+}
+
+/** Registro de economia guardado de um lugar (sem criar). */
+function econRecordIn(target, isl) {
+  const isles = (((target || {}).enginesV6 || {}).econ || {}).islands || {};
+  if (!isl) return null;
+  const keys = [isl.locId, isl.code].filter(Boolean).map(k => String(k).toUpperCase());
+  for (const k of keys) if (isles[k]) return isles[k];
+  return null;
+}
+
+/**
+ * Mercado de uma ilha num dia, com a conta aberta (para a tela, o narrador e os testes).
+ * @param {object} target estado do jogo
+ * @param {string|object} ref código, LOC-xxx ou nome (padrão: ilha atual)
+ * @param {number} [dayOpt] dia das condições (tempo, bloqueio, choques); padrão: hoje
+ * @param {boolean} [yesterdayStocks] usa o estoque do fim de ontem (para a tendência)
+ * @returns {object|null}
+ */
+function islandMarketView(target, ref, dayOpt, yesterdayStocks) {
+  const s = target || {};
+  const v6 = s.enginesV6 || {};
+  const today = (v6.worldSim && Number(v6.worldSim.day)) || Number(s.worldDay) || 1;
+  const day = Number(dayOpt) || today;
+  const slices = typeof UVP_SLICES !== 'undefined' ? UVP_SLICES : null;
+  const isl = slices ? slices.findIsland(ref === undefined || ref === null ? s.islandCode : ref) : null;
+  const stored = isl ? econRecordIn(s, isl) : ((v6.econ && v6.econ.islands && ref) ? v6.econ.islands[String(ref).toUpperCase()] : null);
+  if (!isl && !stored) return null;
+  const rec = stored || econDefaultsFor(isl);
+  const sea = rec.sea || (isl && isl.sea) || 'East Blue';
+  const region = isl && typeof regionOfPlace === 'function' ? regionOfPlace(isl) : sea;
+  const code = isl ? isl.code : (rec.code || rec.locId);
+  const seedKey = String((s.meta && s.meta.campaignSeed) || 'uvp');
+  // Ontem: o estoque guardado no começo do dia; antes do primeiro passo diário, o próprio equilíbrio.
+  const stocks = yesterdayStocks ? (rec.prevStocks || rec.eq || rec.stocks) : rec.stocks;
+  const eq = rec.eq || rec.stocks;
+
+  const parts = [];
+  const seaMult = typeof getSeaEconomyMultiplier === 'function' ? Number(getSeaEconomyMultiplier(sea)) || 1 : 1;
+  parts.push({ label: 'Mar (' + sea + ')', mult: seaMult });
+  const front = weatherFrontAt(region, day, seedKey);
+  const wMult = ECONOMY_TUNING.weatherMult[front.kind] || 1;
+  if (wMult !== 1) parts.push({ label: 'Tempo (' + WEATHER_KINDS[front.kind].label + ')', mult: wMult });
+  const living = v6.living || {};
+  const blk = (Array.isArray(living.blockades) ? living.blockades : []).find(b => b && b.region === region && b.fromDay <= day && b.untilDay >= day);
+  if (blk) parts.push({ label: 'Bloqueio ' + deRegiao(region), mult: FACTION_TUNING.blockade.priceMult });
+  const active = (x) => x && x.fromDay <= day && (x.untilDay === null || x.untilDay === undefined || x.untilDay >= day);
+  const shocks = (Array.isArray(rec.shocks) ? rec.shocks : []).filter(active);
+  shocks.filter(x => !x.goods).forEach(x => parts.push({ label: x.reason, mult: x.mult }));
+  const regionShocks = ((v6.econ && Array.isArray(v6.econ.regionShocks)) ? v6.econ.regionShocks : []).filter(x => active(x) && x.region === region);
+  regionShocks.forEach(x => parts.push({ label: x.reason, mult: x.mult }));
+  const conditions = parts.reduce((m, p) => m * p.mult, 1);
+
+  const goods = ECONOMY_GOODS.map(g => {
+    const scarcity = goodScarcityMult(stocks[g.key], eq[g.key]);
+    const own = shocks.filter(x => Array.isArray(x.goods) && x.goods.includes(g.key)).reduce((m, x) => m * x.mult, 1);
+    return { key: g.key, item: g.item, stock: Math.round(Number(stocks[g.key]) || 0), eq: Math.round(Number(eq[g.key]) || 0), scarcity, shock: own, price: Math.max(1, Math.round(g.base * conditions * scarcity * own)) };
+  });
+  const scarcityMean = Number((goods.reduce((a, g) => a + g.scarcity, 0) / goods.length).toFixed(3));
+  if (Math.abs(scarcityMean - 1) >= 0.005) parts.push({ label: scarcityMean > 1 ? 'Falta no porto' : 'Porto cheio', mult: scarcityMean });
+  const effectiveMult = Number((conditions * scarcityMean).toFixed(2));
+  const ranked = goods.slice().sort((a, b) => b.scarcity - a.scarcity);
+  return {
+    code, locId: rec.locId || (isl && isl.locId) || code, name: rec.name || (isl && isl.name) || code, sea, region, day,
+    closed: Boolean(rec.closed), stored: Boolean(stored),
+    weather: front.kind, blockade: Boolean(blk), war: shocks.some(x => x.war),
+    parts, conditionsMult: Number(conditions.toFixed(3)), scarcityMult: scarcityMean, baseMult: seaMult, effectiveMult,
+    goods, scarceGood: ranked[0].item, abundantGood: ranked[ranked.length - 1].item,
+    tariffPct: rec.tariffPct, inspectionRiskPct: rec.inspectionRiskPct, org003Presence: rec.org003Presence, stocks: Object.assign({}, rec.stocks)
+  };
+}
+
+/** Mercado com tendência (preço de hoje contra o de ontem) para cada mercadoria. */
+function islandMarketWithTrend(target, ref) {
+  const now = islandMarketView(target, ref);
+  if (!now) return null;
+  const prev = islandMarketView(target, ref, Math.max(1, now.day - 1), true);
+  const thr = ECONOMY_TUNING.trendThreshold;
+  now.goods.forEach((g, i) => {
+    const p = prev ? prev.goods[i].price : g.price;
+    const d = p ? (g.price - p) / p : 0;
+    g.trend = d > thr ? 'subindo' : d < -thr ? 'caindo' : 'estável';
+  });
+  return now;
+}
+
+/** Leitura antiga state.economy: a lista do mercado da ilha atual. */
+function economyListViewFor(target) {
+  const m = islandMarketWithTrend(target);
+  return m ? m.goods.map(g => ({ item: g.item, price: g.price, trend: g.trend, stock: g.stock })) : [];
+}
+
+/** Leitura antiga portEcology (05): índice, imposto e mercadorias da ilha atual. */
+function portEcologyViewFor(target, field) {
+  const m = islandMarketView(target);
+  if (!m) return field === 'priceIndex' ? 1 : field === 'tariffPct' ? 5 : '';
+  return m[field === 'priceIndex' ? 'effectiveMult' : field];
+}

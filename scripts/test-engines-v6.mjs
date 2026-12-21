@@ -182,9 +182,14 @@ check('P2 UVP_ECON_ENGINE links multipliers, EVT-004 +25%, ORG-001 insurance & I
   assert.equal(eb.baseMult, 1);
   assert.equal(nm.baseMult, 6.5);
   assert.ok(eb.insuranceRatePct >= 2 && eb.insuranceRatePct <= 6);
+  const steelBefore = sandbox.window.UVP_ECON_ENGINE.priceOfGood('steel', 'LOC-004');
   sandbox.window.UVP_WORLD_SIM.triggerEvent('EVT-004', { force: true });
   const loc4 = sandbox.window.UVP_ECON_ENGINE.getIslandEconomy('LOC-004');
-  assert.equal(loc4.priceMod, 1.25);
+  // Greve da forja (economia viva): choque de +25% só no aço, com prazo, e o aço do porto cai.
+  const steel4 = loc4.goods.find(g => g.key === 'steel');
+  assert.equal(steel4.shock, 1.25);
+  assert.ok(steel4.price > steelBefore * 1.25, 'aço mais caro pela greve e pela falta');
+  assert.equal(sandbox.window.UVP_ENGINES_V6.ensureState().econ.strikeActiveEvt004, true);
   const ins = sandbox.window.UVP_ECON_ENGINE.buyInsuranceOrg001('LOC-002', 100000);
   assert.equal(ins.ok, true);
   const fake = sandbox.window.UVP_ECON_ENGINE.inspectItemForCounterfeit('ITEM-015', true);

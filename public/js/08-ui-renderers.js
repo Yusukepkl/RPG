@@ -2501,7 +2501,7 @@ function renderMecanicas() {
         </div>
         <div id="sv-forecast" class="text-[10px] text-slate-300">${((fc) => fc.map(f => `<span class="inline-block mr-2"><span class="text-slate-400 tabular-nums">Dia ${f.day}</span> ${esc(f.forecast)}</span>`).join('') + (fc.every(f => f.kind === null) ? '<span class="text-slate-500">Sem navegador a bordo, o tempo de amanhã é palpite.</span>' : ''))(forecastWeather3Days())}</div>
         <div class="flex flex-wrap gap-1.5">
-          <button id="btn-sv-resupply" class="px-2.5 py-1 rounded bg-emerald-500/20 border border-emerald-400/50 text-emerald-200 text-[10px] font-semibold">Reabastecer no porto (-3.000 B$)</button>
+          <button id="btn-sv-resupply" class="px-2.5 py-1 rounded bg-emerald-500/20 border border-emerald-400/50 text-emerald-200 text-[10px] font-semibold">${(() => { const E = window.UVP_ECON_ENGINE; const qs = E ? ['water', 'supplies'].map(k => E.provisionQuote(k, true)) : []; const cost = qs.filter(q => q.ok).reduce((a, q) => a + q.cost, 0); return qs.length && qs.every(q => q.ok) ? (cost ? 'Reabastecer no porto (' + cost.toLocaleString('pt-BR') + ' B$)' : 'Navio abastecido') : 'Porto sem venda'; })()}</button>
         </div>
         <div class="text-[10px] text-slate-400 truncate">${esc((sv.log && sv.log[0]) || '')}</div>
       </div>
@@ -2693,27 +2693,31 @@ function renderMecanicas() {
 
   // Clima: só leitura (frente do dia e previsão do Navegador; Pacote V). Sobrevivência:
   document.getElementById('btn-sv-resupply').onclick = () => {
+    // Enche água e víveres pelo preço do dia no porto e pelo que o porto tem (economia viva, Pacote V).
+    const E = window.UVP_ECON_ENGINE;
+    if (!E) return showToast('Mercado indisponível.', 'err');
+    const quotes = ['water', 'supplies'].map(k => E.provisionQuote(k, true));
+    const bad = quotes.find(q => !q.ok);
+    if (bad) return showToast(bad.msg, 'err');
+    const cost = quotes.reduce((a, q) => a + q.cost, 0);
     if (typeof window !== 'undefined' && window.UVP_RULES_AUTHORITY && typeof window.UVP_RULES_AUTHORITY.validateAction === 'function') {
-      const gate = window.UVP_RULES_AUTHORITY.validateAction('Reabastecimento completo no porto', { berriesDelta: -3000, strictCost: true });
+      const gate = window.UVP_RULES_AUTHORITY.validateAction('Reabastecimento completo no porto', { berriesDelta: -cost, strictCost: true });
       if (gate && gate.allowed === false) return showToast(gate.reason || 'Berries insuficientes!', 'err');
     }
     const res = runUiTx({
-      name: 'Reabastecimento completo no porto (-3.000 B$)',
+      name: 'Reabastecimento completo no porto',
       engines: ['UVP_ECON_ENGINE', 'UVP_SYSTEMIC_ENGINES'],
       resources: ['player:berries', 'ship:survival'],
       execute: (tx) => {
-        if (state.meta.berries < 3000) return { ok: false, msg: 'Berries insuficientes!' };
-        state.meta.berries -= 3000;
-        sv.water = 100;
-        state.meta.supplies = 100;
-        sv.log.unshift(`Dia ${state.worldDay}: Água e rações reabastecidos em 100%.`);
-        addLedger('SUPRIMENTOS', 'Reabastecimento completo no porto (-3.000 B$).');
+        const r = E.buyProvisions(['water', 'supplies'], true);
+        if (!r || !r.ok) return { ok: false, msg: (r && r.msg) || 'Compra recusada.' };
+        sv.log.unshift(`Dia ${state.worldDay}: ${r.msg}`);
         if (typeof window !== 'undefined' && window.UVP_CAUSALITY_ENGINE) {
-          window.UVP_CAUSALITY_ENGINE.recordCause({ type: 'PORT_RESUPPLY', label: 'Reabastecimento completo (-3.000 B$)', worldDay: state.worldDay || 1, entities: ['PLAYER_SHIP'], engines: ['UVP_ECON_ENGINE', 'UVP_SYSTEMIC_ENGINES'] });
+          window.UVP_CAUSALITY_ENGINE.recordCause({ type: 'PORT_RESUPPLY', label: 'Reabastecimento completo (' + r.cost.toLocaleString('pt-BR') + ' B$)', worldDay: state.worldDay || 1, entities: ['PLAYER_SHIP'], engines: ['UVP_ECON_ENGINE', 'UVP_SYSTEMIC_ENGINES'] });
         }
-        if (tx) tx.queueEvent('PORT_RESUPPLY_DONE', { cost: 3000 }, { sourceEngine: 'UVP_ECON_ENGINE' });
+        if (tx) tx.queueEvent('PORT_RESUPPLY_DONE', { cost: r.cost }, { sourceEngine: 'UVP_ECON_ENGINE' });
         else saveState();
-        return { ok: true };
+        return { ok: true, msg: r.msg };
       }
     });
     if (!res.ok) return showToast(res.msg || 'Berries insuficientes!', 'err');

@@ -872,13 +872,8 @@
         ti.destroyedLocations[locId] = { locId, day, causeText };
         let relocated = 0;
         if (v6) {
-          const port = window.UVP_ECON_ENGINE ? window.UVP_ECON_ENGINE.ensureIslandRecord(locId) : v6.econ.islands[locId];
-          if (port) {
-            port.stocks.water = 0;
-            port.stocks.rations = 0;
-            port.priceMod = 2.5;
-            port.closed = true;
-          }
+          // Porto fechado, estoque zerado e o mar em volta mais caro (economia viva, Pacote V).
+          if (window.UVP_ECON_ENGINE) window.UVP_ECON_ENGINE.destroyPort(locId);
           Object.values(v6.npcs).forEach(a => {
             if (a.status === 'morto') return;
             if (a.locationId === locId || a.destinationId === locId) {
@@ -1404,11 +1399,9 @@
         if (harbor) state.islandCode = harbor.code;
       }
 
-      const sys5 = getSys5Safe();
-      if (sys5 && sys5.portEcology) {
-        sys5.portEcology.priceIndex = Number(Math.min(3.0, (sys5.portEcology.priceIndex || 1) + 0.15).toFixed(2));
-        sys5.portEcology.contrabandHeat = Math.min(100, (sys5.portEcology.contrabandHeat || 0) + 8);
-      }
+      // O preço já subiu pelo choque de refugiados (UVP_ECON_ENGINE.destroyPort); aqui só o contrabando esquenta.
+      const v6 = window.UVP_ENGINES_V6 ? window.UVP_ENGINES_V6.ensureState() : null;
+      if (v6 && v6.econ) v6.econ.contrabandHeat = Math.min(100, (Number(v6.econ.contrabandHeat) || 0) + 8);
       return true;
     });
   }

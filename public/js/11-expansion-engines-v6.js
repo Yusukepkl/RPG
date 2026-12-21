@@ -213,8 +213,6 @@
         locId: loc.id,
         name: loc.name,
         sea: sea,
-        baseMult: getSeaMult(sea),
-        priceMod: 1.0,
         tariffPct: loc.sea === 'West Blue' ? 6 : loc.sea === 'East Blue' ? 5 : loc.sea === 'Novo Mundo' ? 14 : loc.sea === 'Inferno' ? 0 : 9,
         inspectionRiskPct: loc.id === 'LOC-001' ? 28 : loc.id === 'LOC-007' ? 85 : 20 + ((idx * 7) % 35),
         org003Presence: ['LOC-001', 'LOC-002', 'LOC-004', 'LOC-012'].includes(loc.id) ? 35 + ((idx * 11) % 30) : 10,
@@ -227,8 +225,11 @@
           medicine: loc.id === 'LOC-008' ? 85 : 42,
           alloy: loc.id === 'LOC-004' ? 3 : 0,
           crystal: loc.id === 'LOC-009' ? 3 : 0
-        }
+        },
+        shocks: []
       };
+      // O estoque de partida é o equilíbrio para onde o porto volta (Pacote V, etapa 3).
+      islandStocks[loc.id].eq = Object.assign({}, islandStocks[loc.id].stocks);
     });
 
     // NPC/CHAR autonomous state
@@ -320,7 +321,9 @@
         contrabandHeat: 8,
         inspections: [],
         counterfeitChecks: [],
-        strikeActiveEvt004: false
+        strikeActiveEvt004: false,
+        regionShocks: [],
+        rev: 2
       },
       craft: {
         wear: { hull: 96, weapons: 92, rigging: 95 },
@@ -374,6 +377,7 @@
       if (!v[k] || typeof v[k] !== 'object') v[k] = def[k];
     });
     if (!v.econ.islands || !Object.keys(v.econ.islands).length) v.econ.islands = def.econ.islands;
+    if (v.econ.rev !== 2) migrateEconRev2(v, def);
     if (!v.npcs || !Object.keys(v.npcs).length) v.npcs = def.npcs;
     if (!v.mysteries || !Object.keys(v.mysteries).length) v.mysteries = def.mysteries;
     if (!v.worldSim.events || !Object.keys(v.worldSim.events).length) v.worldSim.events = def.worldSim.events;
@@ -436,11 +440,12 @@
 
     // Real systemic ripples from events
     if (evtId === 'EVT-004') {
+      // Greve da forja: o aço do porto cai e encarece enquanto a greve durar (choque com prazo).
       v.econ.strikeActiveEvt004 = true;
       v.worldSim.steelSurchargeActive = true;
       if (v.econ.islands['LOC-004']) {
-        v.econ.islands['LOC-004'].priceMod = 1.25;
         v.econ.islands['LOC-004'].stocks.steel = Math.max(15, v.econ.islands['LOC-004'].stocks.steel - 35);
+        addIslandShock(v.econ.islands['LOC-004'], { id: 'greve-evt004', reason: 'Greve da forja', mult: 1.25, goods: ['steel'], fromDay: v.worldSim.day, untilDay: v.worldSim.day + 19 });
       }
     } else if (evtId === 'EVT-001' && v.econ.islands['LOC-001']) {
       v.econ.islands['LOC-001'].inspectionRiskPct = Math.min(90, v.econ.islands['LOC-001'].inspectionRiskPct + 25);
@@ -1326,9 +1331,11 @@
   // 6. UVP_ECON_ENGINE (P2 — SEA_ECONOMY_MULTIPLIERS, ORG-001, ORG-003, ITEM-015)
   // ---------------------------------------------------------------------------
   /**
-   * Passo diário da economia (estoques e preços das ilhas, calor do contrabando).
+   * Passo diário da economia: o porto volta aos poucos para o estoque de equilíbrio (a carga chega),
+   * menos quando a região está bloqueada ou com tempestade e ciclone; choques vencidos saem; o calor do
+   * contrabando esfria. Nada de sorteio: o preço sai de islandMarketView (módulo 02).
    * Dentro de `advanceDays` entra na transação do dia; chamado sozinho abre a sua.
-   * @param {number} day dia do mundo usado na semente determinística
+   * @param {number} day dia do mundo
    */
   function stepEconDay(day) {
     const v = ensureState();
@@ -1336,54 +1343,80 @@
     return runTx('Passo diário da economia (dia ' + day + ')', ['UVP_ECON_ENGINE'], () => stepEconDayBody(v, day), { persist: false });
   }
 
-  function stepEconDayBody(v, day) {
-    Object.values(v.econ.islands).forEach((isl, idx) => {
-      const drift = (Math.floor(detRand('econ|' + isl.locId + '|' + day + '|' + idx) * 7) - 3);
-      isl.stocks.water = clamp(isl.stocks.water + drift, 10, 100);
-      isl.stocks.rations = clamp(isl.stocks.rations + drift, 10, 100);
-      isl.stocks.powder = clamp(isl.stocks.powder - Math.abs(drift % 2), 10, 100);
-      const scarcityMod = isl.stocks.rations < 35 ? 1.15 : 1.0;
-      const strikeMod = (isl.locId === 'LOC-004' && v.econ.strikeActiveEvt004) ? 1.25 : 1.0;
-      isl.priceMod = Number((scarcityMod * strikeMod).toFixed(2));
-    });
-    v.econ.contrabandHeat = clamp(v.econ.contrabandHeat - 1, 0, 100);
-    return { ok: true, day };
+  function importsStoppedIn(region, day) {
+    if (blockadeOn(region, day)) return 'bloqueio';
+    const f = weatherFrontAt(region, day, livingSeed());
+    return ECONOMY_TUNING.importsStopWeather.includes(f.kind) ? f.kind : null;
   }
 
-  /**
-   * Economia de partida de uma ilha comum do atlas (as ilhas de marco nascem em buildDefaultV6State).
-   * Determinística pelo id da ilha; impostos e fiscalização seguem o mar e o tipo da ilha.
-   */
-  function atlasEconDefaults(atlasIsl) {
-    const sea = atlasIsl.sea || 'East Blue';
-    const n = Number(atlasIsl.id) || 1;
-    const naval = atlasIsl.islandType === 'marinha' || atlasIsl.islandType === 'qg_marinha';
-    return {
-      locId: String(atlasIsl.locId || atlasIsl.code).toUpperCase(),
-      code: atlasIsl.code,
-      name: atlasIsl.name,
-      sea,
-      baseMult: getSeaMult(sea),
-      priceMod: 1.0,
-      tariffPct: sea === 'West Blue' ? 6 : sea === 'East Blue' ? 5 : sea === 'Novo Mundo' ? 14 : sea === 'Inferno' ? 0 : 9,
-      inspectionRiskPct: naval ? 45 + (n % 20) : atlasIsl.islandType === 'sem_lei' ? 5 : 15 + ((n * 7) % 30),
-      org003Presence: atlasIsl.islandType === 'sem_lei' ? 40 : 10 + ((n * 11) % 20),
-      stocks: {
-        water: 60 + ((n * 5) % 30),
-        rations: 55 + ((n * 7) % 30),
-        steel: 30 + ((n * 3) % 35),
-        powder: 35 + ((n * 6) % 30),
-        resin: 10 + ((n * 2) % 10),
-        medicine: 30 + ((n * 4) % 25),
-        alloy: 0,
-        crystal: 0
+  function stepEconDayBody(v, day) {
+    const rate = ECONOMY_TUNING.recoverPerDay;
+    const stopped = [];
+    Object.keys(v.econ.islands).forEach(k => {
+      const isl = v.econ.islands[k];
+      if (!isl || !isl.stocks) return;
+      isl.prevStocks = Object.assign({}, isl.stocks);
+      if (Array.isArray(isl.shocks)) isl.shocks = isl.shocks.filter(x => x.untilDay === null || x.untilDay === undefined || x.untilDay >= day);
+      if (isl.closed) return;
+      const atlasIsl = window.UVP_SLICES ? window.UVP_SLICES.findIsland(isl.code || isl.locId || k) : null;
+      const region = atlasIsl && typeof regionOfPlace === 'function' ? regionOfPlace(atlasIsl) : (isl.sea || 'East Blue');
+      const why = importsStoppedIn(region, day);
+      const eq = isl.eq || isl.stocks;
+      Object.keys(eq).forEach(g => {
+        const cur = Number(isl.stocks[g]) || 0;
+        const gap = (Number(eq[g]) || 0) - cur;
+        if (!gap) return;
+        // Sem carga chegando, o porto não repõe (mas a sobra continua a sair).
+        if (gap > 0 && why) return;
+        const stepAmt = Math.max(1, Math.round(Math.abs(gap) * rate));
+        isl.stocks[g] = cur + Math.sign(gap) * Math.min(Math.abs(gap), stepAmt);
+      });
+      if (why) stopped.push(k);
+    });
+    v.econ.regionShocks = (v.econ.regionShocks || []).filter(x => x.untilDay === null || x.untilDay === undefined || x.untilDay >= day);
+    const strike = v.econ.islands['LOC-004'] && (v.econ.islands['LOC-004'].shocks || []).some(x => x.id === 'greve-evt004');
+    v.econ.strikeActiveEvt004 = Boolean(strike);
+    v.worldSim.steelSurchargeActive = Boolean(strike);
+    v.econ.contrabandHeat = clamp(v.econ.contrabandHeat - 1, 0, 100);
+    return { ok: true, day, importsStopped: stopped };
+  }
+
+  /** Save antigo: equilíbrio por ilha, choques no lugar do priceMod solto, greve com prazo. */
+  function migrateEconRev2(v, def) {
+    const day = v.worldSim && v.worldSim.day ? v.worldSim.day : 1;
+    Object.keys(v.econ.islands).forEach(k => {
+      const isl = v.econ.islands[k];
+      if (!isl || !isl.stocks) return;
+      if (!isl.eq) {
+        const d = def.econ.islands[k];
+        const atlasIsl = window.UVP_SLICES ? window.UVP_SLICES.findIsland(isl.code || k) : null;
+        isl.eq = Object.assign({}, d ? d.stocks : atlasIsl ? econDefaultsFor(atlasIsl).stocks : isl.stocks);
       }
-    };
+      if (!Array.isArray(isl.shocks)) isl.shocks = [];
+      if (isl.closed && !isl.shocks.some(x => x.id === 'destruida')) isl.shocks.push({ id: 'destruida', reason: 'Ilha destruída', mult: ECONOMY_TUNING.destroyedMult, fromDay: 1, untilDay: null });
+      delete isl.priceMod;
+      delete isl.baseMult;
+    });
+    if (v.econ.strikeActiveEvt004 && v.econ.islands['LOC-004'] && !v.econ.islands['LOC-004'].shocks.some(x => x.id === 'greve-evt004')) {
+      addIslandShock(v.econ.islands['LOC-004'], { id: 'greve-evt004', reason: 'Greve da forja', mult: 1.25, goods: ['steel'], fromDay: day, untilDay: day + 19 });
+    }
+    if (!Array.isArray(v.econ.regionShocks)) v.econ.regionShocks = [];
+    v.econ.rev = 2;
+  }
+
+  /** Põe um choque na ilha; o mesmo id substitui o anterior (não empilha a mesma causa). */
+  function addIslandShock(isl, shock) {
+    if (!Array.isArray(isl.shocks)) isl.shocks = [];
+    const sh = Object.assign({ id: 'chq-' + shock.fromDay + '-' + isl.shocks.length, goods: null, untilDay: null }, shock);
+    isl.shocks = isl.shocks.filter(x => x.id !== sh.id);
+    isl.shocks.unshift(sh);
+    if (isl.shocks.length > 12) isl.shocks.length = 12;
+    return sh;
   }
 
   /**
    * Registro de economia de um lugar (LOC-xxx ou código do atlas). Ler não grava nada;
-   * create=true grava o registro quando uma ação precisa mudar estoque ou risco.
+   * create=true grava o registro quando uma ação precisa mudar estoque, risco ou choque.
    * @param {string} key LOC-xxx, código ou nome
    * @param {boolean} [create]
    */
@@ -1394,25 +1427,139 @@
     const k = atlasIsl ? String(atlasIsl.locId || atlasIsl.code).toUpperCase() : String(key || '').toUpperCase();
     if (v.econ.islands[k]) return v.econ.islands[k];
     if (!atlasIsl) return null;
-    const rec = atlasEconDefaults(atlasIsl);
-    if (create) v.econ.islands[k] = rec;
+    const rec = econDefaultsFor(atlasIsl);
+    if (create) {
+      // O estoque de ontem é o de equilíbrio (a tendência de hoje compara com ele).
+      rec.prevStocks = Object.assign({}, rec.stocks);
+      v.econ.islands[k] = rec;
+    }
     return rec;
   }
 
+  /**
+   * Economia de um porto com o preço do dia aberto em partes (islandMarketView, módulo 02).
+   * Mantém os campos de antes (baseMult, effectiveMult, priceMod, insuranceRatePct, steelPriceExample).
+   */
   function getIslandEconomy(locId) {
     const v = ensureState();
     if (!v) return null;
-    const isl = islandEconRecord(locId || v.voyage.currentLocId, false);
-    if (!isl) return null;
-    const baseMult = getSeaMult(isl.sea);
-    const effectiveMult = Number((baseMult * isl.priceMod).toFixed(2));
+    const m = islandMarketWithTrend(state, locId || v.voyage.currentLocId);
+    if (!m) return null;
+    const baseMult = m.baseMult;
     const insuranceRatePct = clamp(Math.round(2 + (baseMult >= 2.8 ? 4 : baseMult >= 1.5 ? 2 : baseMult > 1 ? 1 : 0)), 2, 6);
-    return Object.assign({}, isl, {
-      baseMult,
-      effectiveMult,
+    const steel = m.goods.find(g => g.key === 'steel');
+    return Object.assign(m, {
+      priceMod: Number((m.effectiveMult / baseMult).toFixed(2)),
       insuranceRatePct,
-      steelPriceExample: Math.round(85000 * effectiveMult * (v.econ.strikeActiveEvt004 ? 1.25 : 1))
+      steelPriceExample: Math.round(85000 * m.effectiveMult * (steel ? steel.shock : 1))
     });
+  }
+
+  /** Preço de hoje de uma mercadoria num porto (padrão: o porto atual). */
+  function priceOfGood(goodKey, locId) {
+    const m = islandMarketView(state, locId || undefined);
+    const g = m ? m.goods.find(x => x.key === goodKey) : null;
+    return g ? g.price : null;
+  }
+
+  /**
+   * Orçamento de abastecimento no porto atual: quantas unidades a compra leva, o preço do dia e o
+   * que o porto tem. kind: 'water' ou 'supplies'; full=true enche até 100%.
+   */
+  function provisionQuote(kind, full) {
+    const spec = ECONOMY_TUNING.provisions[kind];
+    if (!spec) return { ok: false, msg: 'Mercadoria desconhecida.' };
+    const m = islandMarketView(state);
+    if (!m) return { ok: false, msg: 'Porto desconhecido.' };
+    if (m.closed) return { ok: false, msg: m.name + ' está destruída; o porto não vende nada.' };
+    const cur = kind === 'water' ? Number((state.survivalState || {}).water) || 0 : Number(state.meta.supplies) || 0;
+    const wantPct = full ? Math.max(0, 100 - cur) : Math.min(spec.gainPct, Math.max(0, 100 - cur));
+    const g = m.goods.find(x => x.key === spec.good);
+    const units = Math.min(g.stock, Math.ceil(wantPct / spec.pctPerUnit));
+    const gainPct = Math.min(wantPct, Math.round(units * spec.pctPerUnit));
+    return { ok: true, kind, good: spec.good, item: g.item, unitPrice: g.price, units, gainPct, cost: units * g.price, stock: g.stock, port: m.name, code: m.code, short: units * spec.pctPerUnit < wantPct };
+  }
+
+  /** Compra no porto: tira do estoque da ilha e cobra pelo preço do dia (dentro da transação de quem chama). */
+  function applyProvision(q) {
+    const rec = islandEconRecord(q.code, true);
+    rec.stocks[q.good] = Math.max(0, (Number(rec.stocks[q.good]) || 0) - q.units);
+    state.meta.berries -= q.cost;
+    if (q.kind === 'water') {
+      if (state.survivalState) state.survivalState.water = Math.min(100, (Number(state.survivalState.water) || 0) + q.gainPct);
+    } else {
+      state.meta.supplies = Math.min(100, (Number(state.meta.supplies) || 0) + q.gainPct);
+    }
+  }
+
+  /**
+   * Abastece o navio no porto atual pelo preço do dia. kinds: ['water'], ['supplies'] ou os dois;
+   * full=true enche até 100% (o porto vende só o que tem).
+   */
+  function buyProvisions(kinds, full) {
+    const list = (Array.isArray(kinds) ? kinds : [kinds]).filter(k => ECONOMY_TUNING.provisions[k]);
+    if (!list.length) return { ok: false, msg: 'Nada para comprar.' };
+    return runTx('Abastecimento no porto (' + list.join(' e ') + ')', ['UVP_ECON_ENGINE', 'UVP_SYSTEMIC_ENGINES'], (tx) => {
+      const quotes = list.map(k => provisionQuote(k, full));
+      const bad = quotes.find(q => !q.ok);
+      if (bad) return bad;
+      const buy = quotes.filter(q => q.units > 0);
+      if (!buy.length) return { ok: false, msg: quotes.every(q => q.stock === 0) ? 'O porto está sem estoque.' : 'O navio já está cheio.' };
+      const cost = buy.reduce((a, q) => a + q.cost, 0);
+      if ((Number(state.meta.berries) || 0) < cost) return { ok: false, msg: 'Berries insuficientes (' + cost.toLocaleString('pt-BR') + ' B$).', cost };
+      buy.forEach(applyProvision);
+      const parts = buy.map(q => q.item + ' ×' + q.units + ' a ' + q.unitPrice.toLocaleString('pt-BR') + ' B$ (+' + q.gainPct + '%)');
+      const msg = 'Abastecimento em ' + buy[0].port + ': ' + parts.join(', ') + '; total ' + cost.toLocaleString('pt-BR') + ' B$.' + (buy.some(q => q.short) ? ' O porto não tinha o bastante para encher.' : '');
+      safeLedger('PORTO', msg);
+      recordCauseSafe('PORT_TRADE', msg, ensureState().worldSim.day, [buy[0].code], ['UVP_ECON_ENGINE']);
+      const priceIndex = islandMarketView(state).effectiveMult;
+      if (tx) buy.forEach(q => tx.queueEvent('PORT_TRADE_EXECUTED', { kind: q.kind, unitCost: q.cost, units: q.units, unitPrice: q.unitPrice, priceIndex, code: q.code }, { sourceEngine: 'UVP_ECON_ENGINE' }));
+      return { ok: true, msg, cost, quotes: buy };
+    });
+  }
+
+  /**
+   * Choque de evento numa ilha (chamado pela propagação de eventos do mundo, módulo 09): alta de
+   * preço por alguns dias pela gravidade; luta na ilha gasta aço, pólvora e remédio do porto.
+   */
+  function applyEventShock(ref, kind, severity, reason) {
+    const atlasIsl = window.UVP_SLICES ? window.UVP_SLICES.findIsland(ref) : null;
+    if (!atlasIsl) return null;
+    const v = ensureState();
+    const day = v.worldSim.day;
+    const sh = eventShockFor(kind, severity, day);
+    if (!sh) return null;
+    return runTx('Choque de preço em ' + atlasIsl.name, ['UVP_ECON_ENGINE'], () => {
+      const rec = islandEconRecord(atlasIsl.code, true);
+      const label = (sh.war ? 'Luta' : kind === 'paz' ? 'Paz' : 'Abalo') + ': ' + String(reason || kind).slice(0, 60);
+      const out = addIslandShock(rec, { id: 'evt-' + day + '-' + npcHash32(String(reason || kind)), reason: label, mult: sh.mult, fromDay: sh.fromDay, untilDay: sh.untilDay, war: sh.war });
+      if (sh.war) Object.keys(ECONOMY_TUNING.conflictDrain).forEach(g => { rec.stocks[g] = Math.max(0, (Number(rec.stocks[g]) || 0) - ECONOMY_TUNING.conflictDrain[g]); });
+      return { ok: true, shock: out, code: atlasIsl.code };
+    }, { persist: false });
+  }
+
+  /** Choque de uma região inteira (refugiados de ilha destruída). */
+  function addRegionShock(region, reason, mult, days) {
+    const v = ensureState();
+    const day = v.worldSim.day;
+    if (!Array.isArray(v.econ.regionShocks)) v.econ.regionShocks = [];
+    v.econ.regionShocks.unshift({ region, reason, mult, fromDay: day, untilDay: day + days - 1 });
+    if (v.econ.regionShocks.length > 12) v.econ.regionShocks.length = 12;
+  }
+
+  /** Ilha destruída (módulo 12): porto fechado, estoque zerado, o mar em volta encarece. */
+  function destroyPort(ref) {
+    const rec = islandEconRecord(ref, true);
+    if (!rec) return null;
+    rec.stocks.water = 0;
+    rec.stocks.rations = 0;
+    rec.closed = true;
+    addIslandShock(rec, { id: 'destruida', reason: 'Ilha destruída', mult: ECONOMY_TUNING.destroyedMult, fromDay: ensureState().worldSim.day, untilDay: null });
+    const atlasIsl = window.UVP_SLICES ? window.UVP_SLICES.findIsland(rec.code || ref) : null;
+    const region = atlasIsl && typeof regionOfPlace === 'function' ? regionOfPlace(atlasIsl) : rec.sea;
+    const t = ECONOMY_TUNING.refugeeShock;
+    addRegionShock(region, 'Refugiados de ' + rec.name, t.mult, t.days);
+    return rec;
   }
 
   function buyInsuranceOrg001(locId, cargoValueBerries) {
@@ -1497,11 +1644,17 @@
   }
 
   window.UVP_ECON_ENGINE = Object.freeze({
-    version: '6.0.0',
+    version: '6.1.0',
     priority: 'P2',
     seaMultipliers: SEA_MULT,
     stepDay: stepEconDay,
     getIslandEconomy,
+    market: (ref) => islandMarketWithTrend(state, ref),
+    priceOfGood,
+    provisionQuote,
+    buyProvisions,
+    applyEventShock,
+    destroyPort,
     ensureIslandRecord: (key) => islandEconRecord(key, true),
     buyInsuranceOrg001,
     runNavalInspection,
@@ -4921,7 +5074,7 @@
     if (publico) {
       const mega = window.UVP_MEGA_UPGRADE;
       if (mega && typeof mega.propagateWorldEvent === 'function') {
-        mega.propagateWorldEvent({ island: plan.islandName || (islandsOfRegion(plan.regiao)[0] || {}).name || plan.regiao, sea: plan.regiao, kind: kind || 'faccao', severity: severity || 3, faction: actorName0, title: text, skipDelayed: true });
+        mega.propagateWorldEvent({ island: plan.islandName || (islandsOfRegion(plan.regiao)[0] || {}).name || plan.regiao, code: plan.code || null, regionWide: !plan.code, sea: plan.regiao, kind: kind || 'faccao', severity: severity || 3, faction: actorName0, title: text, skipDelayed: true });
       } else if (Array.isArray(state.morgansNews)) {
         state.morgansNews.unshift({ day, scope: 'acumulando', source: actorName0, headline: text, deliveryDay: day + delay, originSea: plan.regiao });
       }

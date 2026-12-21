@@ -180,15 +180,11 @@
       if (state.npcAgendas[n.name].notes.length > 6) state.npcAgendas[n.name].notes.length = 6;
     });
 
-    // 5. Economy shock
-    if (Array.isArray(state.economy) && state.economy.length && severity >= 3) {
-      const item = state.economy[Math.abs(day + severity) % state.economy.length];
-      if (item) {
-        const pct = kind === 'paz' ? -0.04 : Math.min(0.18, severity * 0.02);
-        item.price = Math.max(30, Math.round(item.price * (1 + pct)));
-        item.trend = pct >= 0 ? 'subindo' : 'caindo';
-        islSt.economyShift = Math.round(((islSt.economyShift || 0) + pct * 100));
-      }
+    // 5. Preço na ilha do evento (economia viva, Pacote V): choque com prazo no porto onde aconteceu.
+    // Evento de região inteira (bloqueio, propaganda) não mexe numa ilha só: o bloqueio já pesa no preço.
+    if (!ev.regionWide && window.UVP_ECON_ENGINE && typeof window.UVP_ECON_ENGINE.applyEventShock === 'function') {
+      const shock = window.UVP_ECON_ENGINE.applyEventShock(ev.code || islandName, kind, severity, title);
+      if (shock && shock.ok) islSt.economyShift = Math.round(((islSt.economyShift || 0) + (shock.shock.mult - 1) * 100));
     }
 
     // 6. Delayed consequences queue (if consequential)

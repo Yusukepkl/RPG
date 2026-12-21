@@ -7,6 +7,8 @@
 // Etapa 2, facções com agenda: fichas e relações, motor diário pela semente, manchete ou boato,
 // teto regional, assentos só por marco, guarda de marco, bloqueio na viagem, força local, bandos 11.5,
 // sabotagem e rosto caído, save e rollback, e o fim dos sorteios antigos de 04 e 09.
+// Etapa 3, economia viva: preço puro por ilha (mar, tempo, bloqueio, choques e falta), compra que
+// mexe no estoque, reposição pelos dias, ilha destruída, leituras antigas e save antigo.
 // Roda em VM Node, sem servidor. Uso: node scripts/test-pacote-v.mjs
 import fs from 'node:fs';
 import path from 'node:path';
@@ -544,6 +546,206 @@ t('V2-14', 'Os sorteios antigos de facção saíram: 04 não gira relógio, asse
     };
   })()`);
   assert.deepEqual(r, { clockMod: false, crewBounty: false, seats: false, asMod: false, clashRand: false, autoEvent: false, facHeat: false, ctl: false });
+});
+
+// ---------------------------------------------------------------------------
+// V3. Economia viva (preço por ilha: mar, tempo, bloqueio, choques e falta)
+// ---------------------------------------------------------------------------
+
+/** Põe o navio numa ilha do atlas (só teste; o dono do local é state.islandCode). */
+function moveTo(sb, code) { run(sb, `state.islandCode = ${JSON.stringify(code)}; true`); }
+
+t('V3-01', 'O preço é função pura do estado: a conta aberta fecha no índice e cada mercadoria sai de base × condições × falta', () => {
+  const sb = boot(); campaign(sb);
+  const r = run(sb, `(() => {
+    const a = islandMarketView(state), b = islandMarketView(state);
+    const prod = a.parts.reduce((m, p) => m * p.mult, 1);
+    const goodsOk = a.goods.every(g => g.price === Math.max(1, Math.round(ECONOMY_GOODS.find(x => x.key === g.key).base * a.conditionsMult * g.scarcity * g.shock)));
+    return { same: JSON.stringify(a) === JSON.stringify(b), idx: a.effectiveMult, prod: Number(prod.toFixed(2)), goodsOk, n: a.goods.length, stored: a.stored };
+  })()`);
+  assert.equal(r.same, true);
+  assert.equal(r.idx, r.prod);
+  assert.equal(r.goodsOk, true);
+  assert.equal(r.n, 6);
+});
+
+t('V3-02', 'Faixa do mar: o mesmo porto em equilíbrio custa mais na Grand Line e muito mais no Novo Mundo', () => {
+  const r = run(SB, `(() => {
+    const pick = (sea) => ALL_ISLANDS.find(i => i.sea === sea && !i.locId);
+    const sea = (isl) => islandMarketView(state, isl.code).parts.find(p => p.label.startsWith('Mar')).mult;
+    return { eb: sea(pick('East Blue')), gl: sea(pick('Grand Line')), nm: sea(pick('Novo Mundo')) };
+  })()`);
+  assert.ok(r.eb < r.gl && r.gl < r.nm, JSON.stringify(r));
+  assert.equal(r.eb, 1);
+});
+
+t('V3-03', 'Comprar tira do estoque e sobe o preço no mesmo dia; o porto repõe pelos dias e o preço volta a cair', () => {
+  const sb = boot(); campaign(sb);
+  const r = run(sb, `(() => {
+    state.meta.berries = 500000; state.meta.supplies = 10;
+    const p0 = UVP_ECON_ENGINE.priceOfGood('rations');
+    const buy = UVP_ECON_ENGINE.buyProvisions(['supplies'], true);
+    const m1 = UVP_ECON_ENGINE.market();
+    const g1 = m1.goods.find(g => g.key === 'rations');
+    const stock1 = g1.stock, p1 = g1.price, trend1 = g1.trend;
+    UVP_WORLD_SIM.advanceDays(1, 'teste');
+    const g2 = UVP_ECON_ENGINE.market().goods.find(g => g.key === 'rations');
+    UVP_WORLD_SIM.advanceDays(30, 'teste');
+    const g3 = UVP_ECON_ENGINE.market().goods.find(g => g.key === 'rations');
+    return { ok: buy.ok, cost: buy.cost, units: buy.quotes[0].units, p0, p1, trend1, stock1, eq: g1.eq, stock2: g2.stock, trend2: g2.trend, p2: g2.price, stock3: g3.stock, p3: g3.price };
+  })()`);
+  assert.equal(r.ok, true);
+  assert.equal(r.cost, r.units * r.p0);
+  assert.equal(r.stock1, r.eq - r.units);
+  assert.ok(r.p1 > r.p0);
+  assert.equal(r.trend1, 'subindo');
+  assert.ok(r.stock2 > r.stock1);
+  assert.equal(r.trend2, 'caindo');
+  assert.equal(r.stock3, r.eq);
+});
+
+t('V3-04', 'Bloqueio na região: o preço leva +35% e o porto não repõe enquanto o bloqueio durar', () => {
+  const sb = boot(); campaign(sb);
+  const r = run(sb, `(() => {
+    state.meta.berries = 500000; state.meta.supplies = 10;
+    UVP_ECON_ENGINE.buyProvisions(['supplies'], true);
+    const day = state.enginesV6.worldSim.day;
+    const region = islandMarketView(state).region;
+    state.enginesV6.living.blockades.unshift({ id: 'blq-teste', fac: 'fac-mar', region, fromDay: day, untilDay: day + 3 });
+    const m = islandMarketView(state);
+    const s0 = m.goods.find(g => g.key === 'rations').stock;
+    UVP_WORLD_SIM.advanceDays(3, 'teste');
+    const s1 = islandMarketView(state).goods.find(g => g.key === 'rations').stock;
+    UVP_WORLD_SIM.advanceDays(2, 'teste');
+    const m2 = islandMarketView(state);
+    return { part: (m.parts.find(p => p.label.startsWith('Bloqueio')) || {}).mult, blockade: m.blockade, s0, s1, s2: m2.goods.find(g => g.key === 'rations').stock, after: m2.blockade };
+  })()`);
+  assert.equal(r.part, 1.35);
+  assert.equal(r.blockade, true);
+  assert.equal(r.s1, r.s0, 'sem reposição no bloqueio');
+  assert.equal(r.after, false);
+  assert.ok(r.s2 > r.s1, 'reposição volta quando o bloqueio acaba');
+});
+
+t('V3-05', 'Tempestade na região encarece o frete e para a chegada de carga naquele dia', () => {
+  const sb = boot(); campaign(sb);
+  const f = findFrontStart(sb, 'Grand Line', 'tempestade', 3);
+  assert.ok(f, 'há tempestade na Grand Line pela semente');
+  const r = run(sb, `(() => {
+    const isl = ALL_ISLANDS.find(i => i.sea === 'Grand Line' && !i.locId);
+    state.islandCode = isl.code;
+    state.meta.berries = 500000; state.meta.supplies = 10;
+    state.enginesV6.worldSim.day = ${f.sinceDay - 1};
+    UVP_ECON_ENGINE.buyProvisions(['supplies'], true);
+    const s0 = islandMarketView(state).goods.find(g => g.key === 'rations').stock;
+    UVP_WORLD_SIM.advanceDays(1, 'teste');
+    const m = islandMarketView(state);
+    return { weather: m.weather, part: (m.parts.find(p => p.label.startsWith('Tempo')) || {}).mult, s0, s1: m.goods.find(g => g.key === 'rations').stock };
+  })()`);
+  assert.equal(r.weather, 'tempestade');
+  assert.equal(r.part, 1.12);
+  assert.equal(r.s1, r.s0);
+});
+
+t('V3-06', 'Evento numa ilha vira choque com prazo; luta gasta aço, pólvora e remédio; evento de região inteira não pesa numa ilha só', () => {
+  const sb = boot(); campaign(sb);
+  const r = run(sb, `(() => {
+    const isl = islandMarketView(state);
+    const steel0 = isl.goods.find(g => g.key === 'steel').stock;
+    UVP_MEGA_UPGRADE.propagateWorldEvent({ island: isl.name, code: isl.code, kind: 'guerra', severity: 5, title: 'Batalha no cais de teste', skipDelayed: true });
+    const m = UVP_ECON_ENGINE.market();
+    const part = m.parts.find(p => p.label.startsWith('Luta'));
+    const other = ALL_ISLANDS.find(i => i.sea === 'West Blue' && !i.locId);
+    UVP_MEGA_UPGRADE.propagateWorldEvent({ island: other.name, regionWide: true, sea: 'West Blue', kind: 'faccao', severity: 6, title: 'Propaganda no West Blue', skipDelayed: true });
+    const otherStored = Boolean(state.enginesV6.econ.islands[other.code]);
+    UVP_WORLD_SIM.advanceDays(11, 'teste');
+    const later = islandMarketView(state);
+    return { mult: part && part.mult, war: m.war, steel0, steel1: m.goods.find(g => g.key === 'steel').stock, otherStored, gone: !later.parts.some(p => p.label.startsWith('Luta')) };
+  })()`);
+  assert.equal(r.mult, 1.1);
+  assert.equal(r.war, true);
+  assert.equal(r.steel1, Math.max(0, r.steel0 - 6));
+  assert.equal(r.otherStored, false);
+  assert.equal(r.gone, true);
+});
+
+t('V3-07', 'Ilha destruída: porto fechado, compra recusada, e o mar em volta encarece com os refugiados', () => {
+  const sb = boot(); campaign(sb);
+  const r = run(sb, `(() => {
+    const here = islandMarketView(state);
+    const victim = ALL_ISLANDS.find(i => i.sea === here.sea && i.code !== here.code && !i.locId);
+    UVP_ECON_ENGINE.destroyPort(victim.code);
+    state.islandCode = victim.code;
+    state.meta.berries = 500000; state.meta.supplies = 10;
+    const buy = UVP_ECON_ENGINE.buyProvisions(['supplies'], false);
+    state.islandCode = here.code;
+    const near = islandMarketView(state);
+    return { buyOk: buy.ok, msg: buy.msg, refugee: (near.parts.find(p => p.label.startsWith('Refugiados')) || {}).mult };
+  })()`);
+  assert.equal(r.buyOk, false);
+  assert.match(r.msg, /destruída/);
+  assert.equal(r.refugee, 1.1);
+});
+
+t('V3-08', 'state.economy, portEcology e islandEconomyModifiers são leituras: escrever não muda nada; a cena e o pulso não mexem no preço', () => {
+  const sb = boot(); campaign(sb);
+  const r = run(sb, `(() => {
+    const m = UVP_ECON_ENGINE.market();
+    const eco = state.economy;
+    state.economy = [{ item: 'x', price: 1, trend: 'raro' }];
+    state.sys5Engines.portEcology.priceIndex = 9;
+    state.islandEconomyModifiers = { X: 1 };
+    const idx0 = state.sys5Engines.portEcology.priceIndex;
+    UVP_SYSTEMIC_ENGINES.stepOnScene(12, 'Negociar no cais', {});
+    const idx1 = state.sys5Engines.portEcology.priceIndex;
+    return {
+      same: JSON.stringify(eco) === JSON.stringify(m.goods.map(g => ({ item: g.item, price: g.price, trend: g.trend, stock: g.stock }))),
+      ignored: state.economy[0].item !== 'x' && !('X' in state.islandEconomyModifiers),
+      idx0, idx1, eff: m.effectiveMult, tariff: state.sys5Engines.portEcology.tariffPct === m.tariffPct,
+      report: UVP_SLICES.report().filter(x => x.slice === 'economia').every(x => x.active),
+      s04: /eco\\.price|ecoDelta/.test(String(stepLivingWorldDay)), s05: /priceIndex =/.test(String(UVP_SYSTEMIC_ENGINES.stepOnScene)),
+      s09: /item\\.price =/.test(String(UVP_MEGA_UPGRADE.propagateWorldEvent)), drift: /detRand\\('econ/.test(String(UVP_ECON_ENGINE.stepDay))
+    };
+  })()`);
+  assert.equal(r.same, true);
+  assert.equal(r.ignored, true);
+  assert.equal(r.idx0, r.eff);
+  assert.equal(r.idx1, r.eff);
+  assert.equal(r.tariff, true);
+  assert.equal(r.report, true);
+  assert.deepEqual([r.s04, r.s05, r.s09, r.drift], [false, false, false, false]);
+});
+
+t('V3-09', 'Save antigo: priceMod solto vira equilíbrio e choque; greve da forja ganha prazo', () => {
+  const sb = boot(); campaign(sb);
+  const r = run(sb, `(() => {
+    const v = state.enginesV6;
+    const rec = v.econ.islands['LOC-004'];
+    delete rec.eq; delete rec.shocks; rec.priceMod = 1.25; rec.baseMult = 1.4;
+    v.econ.strikeActiveEvt004 = true;
+    delete v.econ.regionShocks; v.econ.rev = 1;
+    UVP_ENGINES_V6.ensureState();
+    const after = v.econ.islands['LOC-004'];
+    return { eq: Boolean(after.eq), priceMod: 'priceMod' in after, baseMult: 'baseMult' in after, strike: (after.shocks || []).some(x => x.id === 'greve-evt004' && x.untilDay > v.worldSim.day), rev: v.econ.rev, rs: Array.isArray(v.econ.regionShocks) };
+  })()`);
+  assert.deepEqual(r, { eq: true, priceMod: false, baseMult: false, strike: true, rev: 2, rs: true });
+});
+
+t('V3-10', 'Mesma semente e mesmas compras: 60 dias dão a mesma economia; salvar e carregar guarda estoque e choques', () => {
+  const play = () => {
+    const sb = boot(); campaign(sb);
+    return run(sb, `(() => {
+      state.meta.berries = 900000;
+      for (let i = 0; i < 6; i++) { state.meta.supplies = 20; UVP_ECON_ENGINE.buyProvisions(['supplies', 'water'], true); UVP_WORLD_SIM.advanceDays(10, 'teste'); }
+      saveState();
+      const loaded = loadState();
+      return { econ: JSON.stringify(state.enginesV6.econ), saved: JSON.stringify(loaded.enginesV6.econ) === JSON.stringify(state.enginesV6.econ), market: JSON.stringify(UVP_ECON_ENGINE.market()) };
+    })()`);
+  };
+  const a = play(), b = play();
+  assert.equal(a.econ, b.econ);
+  assert.equal(a.market, b.market);
+  assert.equal(a.saved, true);
 });
 
 const failed = results.filter(r => !r.ok);

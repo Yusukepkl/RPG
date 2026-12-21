@@ -84,13 +84,9 @@
       e.naval.lastManeuver = 'Calafetagem e revisão de convés';
     }
 
-    // 2. Port Ecology
-    const sea = (state.meta && state.meta.startingSea) || 'East Blue';
-    const baseMult = typeof getSeaEconomyMultiplier === 'function' ? getSeaEconomyMultiplier(sea) : 1.0;
-    const heat = (state.marineHeat && state.marineHeat.level) || 1;
-    e.portEcology.priceIndex = Number((baseMult + (heat * 0.04) + ((n % 3) * 0.02)).toFixed(2));
-    e.portEcology.tariffPct = Math.min(45, 5 + heat * 4);
-    e.portEcology.contrabandHeat = Math.min(100, Math.max(0, e.portEcology.contrabandHeat + (/contrabando|mercado|boato/i.test(lbl) ? 4 : -1)));
+    // 2. Porto: índice, imposto e mercadorias são leitura do mercado da ilha (economia viva, Pacote V).
+    // A cena só esquenta o contrabando quando a escolha foi de contrabando; esfriar é do passo do dia.
+    if (/contrabando|mercado negro/i.test(lbl)) e.portEcology.contrabandHeat = Math.min(100, (Number(e.portEcology.contrabandHeat) || 0) + 4);
 
     // 3. Clima: e.oceanWeather é leitura da frente do dia (Pacote V); a cena não sorteia o tempo.
 
@@ -106,7 +102,7 @@
 
     // 5. Diplomacy
     // regionalInfluence é leitura da reputação no mar atual (UVP_SLICES, módulo 01).
-    e.diplomacy.bountyHeatTier = heat;
+    e.diplomacy.bountyHeatTier = (state.marineHeat && state.marineHeat.level) || 1;
     if (/acordo|alian[çc]a|estivador|negociar/i.test(lbl)) {
       e.diplomacy.activeTreaties += 1;
       e.diplomacy.lastEnvoyNote = 'Acordo local firmado na cena ' + n;
@@ -120,7 +116,7 @@
     return runStepTx('Motores sistêmicos: dia (' + String(sourceLabel || 'mundo') + ')', () => {
       const e = ensureState();
       if (!e) return null;
-      e.portEcology.contrabandHeat = Math.max(0, e.portEcology.contrabandHeat - 2);
+      // O calor do contrabando esfria no passo diário da economia (dono: UVP_ECON_ENGINE).
       return e;
     });
   }
@@ -156,8 +152,11 @@
     if (!e) return { ok: false, msg: 'Estado ausente' };
     return runSysTx('Ação naval (' + kind + ')', ['UVP_SYSTEMIC_ENGINES', 'UVP_CRAFT_ENGINE'], (tx) => {
       if (kind === 'repair') {
-        if ((state.meta.berries || 0) < 2000) return { ok: false, msg: 'Saldo insuficiente (exige 2.000 B$).' };
-        state.meta.berries -= 2000;
+        // Reparo de emergência pelo preço do dia no porto (economia viva, Pacote V).
+        const mult = window.UVP_ECON_ENGINE ? (window.UVP_ECON_ENGINE.getIslandEconomy() || {}).effectiveMult || 1 : 1;
+        const cost = Math.round(2000 * mult);
+        if ((state.meta.berries || 0) < cost) return { ok: false, msg: 'Saldo insuficiente (exige ' + cost.toLocaleString('pt-BR') + ' B$).' };
+        state.meta.berries -= cost;
         // Casco tem um dono só (enginesV6.craft.wear.hull); meta.hull é espelho dele.
         state.meta.hull = Math.min(100, (state.meta.hull || 80) + 12);
         e.naval.readiness = Math.min(100, e.naval.readiness + 10);
@@ -174,25 +173,16 @@
     });
   }
 
+  /**
+   * Abastecimento no porto: quem vende é o mercado da ilha (UVP_ECON_ENGINE), pelo preço do dia e
+   * pelo estoque que o porto tem (economia viva, Pacote V).
+   * @param {'water'|'supplies'} kind
+   */
   function executeTradeAction(kind) {
     const e = ensureState();
     if (!e) return { ok: false, msg: 'Estado ausente' };
-    return runSysTx('Abastecimento portuário (' + kind + ')', ['UVP_SYSTEMIC_ENGINES', 'UVP_ECON_ENGINE'], (tx) => {
-      const unitCost = Math.round(1200 * e.portEcology.priceIndex);
-      if ((state.meta.berries || 0) < unitCost) return { ok: false, msg: 'Berries insuficientes (' + unitCost + ' B$).' };
-      state.meta.berries -= unitCost;
-      if (kind === 'water') {
-        if (state.survivalState) state.survivalState.water = Math.min(100, (state.survivalState.water || 70) + 18);
-      } else {
-        state.meta.supplies = Math.min(100, (state.meta.supplies || 70) + 15);
-      }
-      const msg = 'Abastecimento portuário concluído (-' + unitCost + ' B$, índice ' + e.portEcology.priceIndex + 'x).';
-      if (typeof addLedger === 'function') addLedger('PORTO-V5', msg);
-      recordSysCause('PORT_TRADE', msg, ['UVP_SYSTEMIC_ENGINES', 'UVP_ECON_ENGINE'], []);
-      if (tx) tx.queueEvent('PORT_TRADE_EXECUTED', { kind, unitCost, priceIndex: e.portEcology.priceIndex }, { sourceEngine: 'UVP_SYSTEMIC_ENGINES' });
-      else if (typeof saveState === 'function') saveState();
-      return { ok: true, msg };
-    });
+    if (!window.UVP_ECON_ENGINE) return { ok: false, msg: 'Mercado indisponível.' };
+    return window.UVP_ECON_ENGINE.buyProvisions([kind === 'water' ? 'water' : 'supplies'], false);
   }
 
   function negotiateFactionAction(facIdx) {
