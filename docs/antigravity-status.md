@@ -5,9 +5,8 @@ Branch de trabalho: `antigravity/textos` (seguindo `GEMINI.md` da raiz).
 ## Fazendo agora
 
 - **Códex de poder das 12 culturas** em `docs/lore/textos/codex-culturas/<cultura>.md` (um PR por cultura, baseado nas wikis oficiais e com adaptações marcadas como `[adaptação]`):
-  - **3/12 — Conventos de Barreiras & Votos (`conventos-de-barreiras.md`):** finalizado e enviado em PR próprio para revisão.
-  - **Restantes na fila (4 a 12 — faltam 9 culturas):**
-    - 4/12: `reinos-de-grimorios.md` (Reinos de Grimórios & Torres — Mana / Grimório)
+  - **4/12 — Reinos de Grimórios & Torres (`reinos-de-grimorios.md`):** finalizado e enviado em PR próprio para revisão.
+  - **Restantes na fila (5 a 12 — faltam 8 culturas):**
     - 5/12: `dojos-lamina-espiritual.md` (Dojôs da Lâmina Espiritual — Reiatsu / Lâmina Espiritual)
     - 6/12: `guildas-de-cacadores.md` (Guildas de Caçadores & Contratos — Nen)
     - 7/12: `serras-da-respiracao.md` (Serras da Respiração & Forja Solar — Respiração)
@@ -19,10 +18,11 @@ Branch de trabalho: `antigravity/textos` (seguindo `GEMINI.md` da raiz).
 
 ## Pronto esperando revisão
 
-- **Códex 3/12 — Conventos de Barreiras & Votos (`docs/lore/textos/codex-culturas/conventos-de-barreiras.md`):** Energia Amaldiçoada, Técnica Inata, Barreiras, Votos Vinculantes, Restrição Celestial, Lampejo Negro, Técnica Reversa e Expansão de Domínio, baseado na Jujutsu Kaisen Wiki oficial.
+- **Códex 4/12 — Reinos de Grimórios & Torres (`docs/lore/textos/codex-culturas/reinos-de-grimorios.md`):** Mana, Grimórios, Torres, Pele de Mana, Método de Mana (Runas), Magia Verdadeira, Zona de Mana, Magia Proibida e Anti-Magia, baseado na Black Clover Wiki oficial.
 
 ## Terminado
 
+- **PR #30 (mesclado na `main`):** Códex 3/12 — Conventos de Barreiras & Votos (`docs/lore/textos/codex-culturas/conventos-de-barreiras.md`).
 - **PR #29 (mesclado na `main`):** Códex 2/12 — Clãs de Selos & Névoa Costeira (`docs/lore/textos/codex-culturas/clas-de-selos.md`).
 - **PR #28 (mesclado na `main`):** Códex 1/12 — Corsários dos Mares Indomáveis (`docs/lore/textos/codex-culturas/corsarios.md`) e banco de falas de NPCs (`docs/lore/falas-de-npcs.md`).
 - Sincronização com `origin/main` e leitura de `GEMINI.md`, `narrador-tom-e-falas.md`, guias de lore e `PROGRESSO.md`.
