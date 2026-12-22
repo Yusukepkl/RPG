@@ -5600,6 +5600,16 @@
     let plan = planStep(actor, step, day);
     if (plan && plan.wait) { if (actor.kind !== 'crew') st.lastAction = 'Passo adiado: ' + plan.wait + '.'; out.waits.push({ actor: actor.id, tipo: step.tipo, wait: plan.wait }); return; }
     const res = plan ? executeMove(actor, plan, day, tx) : null;
+    completeStep(actor, st, steps, plan, res, day, tx, out);
+  }
+
+  /**
+   * Fecha um passo executado (ou sem alvo): relógio zera, passo seguinte entra, movimento vai ao
+   * registro, ao boato e ao barramento. Usado pelo dia (stepActor) e pela cena (interveneInStep).
+   */
+  function completeStep(actor, st, steps, plan, res, day, tx, out) {
+    const step = steps[st.passoAtual % steps.length];
+    const seed = livingSeed();
     // Passo concluído (ou sem alvo possível): relógio zera e o passo seguinte entra.
     st.clock = 0;
     st.pending = null;
@@ -6372,6 +6382,175 @@
     };
   }
 
+  // ---------------------------------------------------------------------------
+  // O jogador no meio do mundo vivo (Pacote V, etapa 6; faccoes-e-bandos 14.3 e 14.5)
+  // ---------------------------------------------------------------------------
+
+  /** Ator (facção ou bando) pelo id, no formato que stepActor usa. */
+  function actorById(id) {
+    const sh = FACTION_SHEETS.find(x => x.id === id);
+    if (sh) { const f = factionState(sh.id); return f ? { kind: 'faction', id: sh.id, sheet: sh, ref: f } : null; }
+    const c = crewActors().find(x => x.id === id);
+    return c ? { kind: 'crew', id: c.id, ref: c } : null;
+  }
+
+  function actorAgendaOf(actor) { return actor.kind === 'crew' ? crewAgenda(actor.ref) : actor.ref; }
+  function actorStepsOf(actor, st) { return actor.kind === 'crew' ? CREW_AGENDA : actor.sheet.metas[st.metaIdx % actor.sheet.metas.length].passos; }
+
+  /** Região da ilha atual do navio (a do tempo, que já trata viagem). */
+  function hereRegion() {
+    const isl = state.islandCode ? islandByCode(state.islandCode) : null;
+    return isl ? regionOfPlace(isl) : weatherHere().region;
+  }
+
+  /**
+   * Escolha da cena 14.5 sobre um passo que vai acontecer na ilha do capitão. Ajudar executa o passo
+   * agora (uma vez: o relógio zera); atrapalhar atrasa o relógio e esquenta a facção; lucrar põe
+   * berries no bolso e custa confiança. Ficar de fora não chama nada: o passo segue no dia dele.
+   * @param {string} actorId id da facção ou do bando (de imminentAt)
+   * @param {'ajudar'|'atrapalhar'|'lucrar'} choice
+   */
+  function interveneInStep(actorId, choice) {
+    const def = FACTION_INTERVENTION[choice];
+    if (!def) return { ok: false, msg: 'Escolha desconhecida: ' + choice };
+    return runTx('Cena 14.5 (' + choice + '): ' + actorId, ['UVP_LIVING_WORLD', 'UVP_ECON_ENGINE'], (tx) => {
+      ensureLivingWorld();
+      const actor = actorById(actorId);
+      if (!actor) return { ok: false, msg: 'Ninguém com esse nome age por aqui.' };
+      const st = actorAgendaOf(actor);
+      const code = state.islandCode || null;
+      if (!st.pending || !code || st.pending.code !== code || st.pending.waiting) return { ok: false, msg: 'Esse passo não está para acontecer nesta ilha.' };
+      const day = livingDay();
+      const region = hereRegion();
+      const name = actor.kind === 'crew' ? crewName(actor.ref) : actor.sheet.nome;
+      const tipo = st.pending.tipo;
+      const facId = actor.kind === 'faction' ? actor.id : null;
+      const what = FACTION_STEP_SCENE_TEXT[tipo] || 'mexer na ilha';
+      let text;
+      let rep = null;
+      let profit = 0;
+      if (choice === 'ajudar') {
+        const steps = actorStepsOf(actor, st);
+        const plan = planStep(actor, steps[st.passoAtual % steps.length], day);
+        if (!plan || plan.wait) return { ok: false, msg: 'O passo de ' + name + ' não tem como sair agora.' };
+        const res = executeMove(actor, plan, day, tx);
+        completeStep(actor, st, steps, plan, res, day, tx, { moves: [], waits: [], milestones: [] });
+        text = 'O bando deu uma mão a ' + name + ' para ' + what + '.';
+        if (facId) rep = changePlayerRep(facId, def.rep, 'ajudou a ' + what);
+      } else if (choice === 'atrapalhar') {
+        const back = FACTION_TUNING.sabotageSetback[def.setback];
+        st.clock = Math.max(0, st.clock - back);
+        st.pending = null;
+        text = 'O bando atrapalhou ' + name + ', que queria ' + what + '.';
+        if (facId) {
+          rep = changePlayerRep(facId, def.rep, 'atrapalhou quem queria ' + what);
+          addRegionHeat(facId, region, def.heat);
+          st.heat = clamp((Number(st.heat) || 0) + def.heat, 0, FACTION_TUNING.heatMax);
+          st.status = statusFromHeat(st.heat);
+          st.lastHeatDay = day;
+          st.lastAction = 'Dia ' + day + ': agenda atrasada em ' + newsNameOf(code) + ' por gente do bando do capitão.';
+        }
+      } else {
+        profit = interventionProfit(region);
+        state.meta.berries = (Number(state.meta.berries) || 0) + profit;
+        safeLedger('OPORTUNIDADE', 'Lucro com o passo de ' + name + ' em ' + newsNameOf(code) + ': +' + formatBerries(profit) + '.');
+        text = 'O bando lucrou com a confusão enquanto ' + name + ' tentava ' + what + '.';
+        if (facId) rep = changePlayerRep(facId, def.rep, 'lucrou com a confusão');
+      }
+      if (tx) tx.queueEvent('FACTION_STEP_INTERVENED', { actor: actorId, choice, tipo, code, day }, { sourceEngine: 'UVP_LIVING_WORLD' });
+      return { ok: true, choice, actor: actorId, name, tipo, text, profit, rep };
+    });
+  }
+
+  /**
+   * Pressão do mundo vivo sobre o próximo encontro na região do navio (14.3): calor das facções
+   * presentes e caçada ao bando. Só leitura.
+   */
+  function encounterPressureHere() {
+    ensureLivingWorld();
+    const L = ensureLiving();
+    const day = livingDay();
+    const region = weatherHere().region;
+    const heat = {};
+    presenceIn(region).forEach(p => { if (p.heat > 0) heat[p.id] = p.heat; });
+    const h = L.hunts.find(x => x.target === 'crew:PLAYER' && x.region === region && x.fromDay <= day && x.untilDay >= day) || null;
+    return { region, heat, hunt: h ? { fac: h.fac, untilDay: h.untilDay } : null };
+  }
+
+  /**
+   * Entrega um preso à Marinha (13.2, ato entregar-procurado): só com o navio no porto e a Marinha
+   * presente na região. Paga o cartaz do preso e ele sai da lista. Recusa sem mexer em nada.
+   * @param {string} prisonerId id em state.prisonersList
+   */
+  function deliverPrisoner(prisonerId) {
+    return runTx('Entregar preso à Marinha: ' + prisonerId, ['UVP_LIVING_WORLD', 'UVP_ECON_ENGINE', 'UVP_SOCIAL_MEMORY'], (tx) => {
+      ensureLivingWorld();
+      const list = Array.isArray(state.prisonersList) ? state.prisonersList : [];
+      const idx = list.findIndex(x => x && x.id === prisonerId);
+      if (idx === -1) return { ok: false, msg: 'Prisioneiro não encontrado.' };
+      const w = weatherHere();
+      if (w.atSea || !state.islandCode) return { ok: false, msg: 'Só dá para entregar um preso com o navio no porto.' };
+      if (portClosedIn(w.region)) return { ok: false, msg: 'O porto está fechado pelo tempo.' };
+      if (!presenceIn(w.region).some(p => p.id === 'fac-mar')) return { ok: false, msg: 'Não há Marinha neste mar para receber o preso.' };
+      const pr = list[idx];
+      const known = findKnownNpc(pr.npcId || pr.name);
+      const reward = prisonerReward({ bounty: pr.bounty || (known && known.bounty), rank: pr.rank || (known && known.rank), civil: Boolean(known && known.kind === 'civil') });
+      if (!reward) return { ok: false, msg: pr.name + ' não tem cartaz: a Marinha não paga por quem não é procurado.' };
+      list.splice(idx, 1);
+      state.meta.berries = (Number(state.meta.berries) || 0) + reward;
+      safeLedger('RECOMPENSA', pr.name + ' entregue à Marinha: +' + formatBerries(reward) + '.');
+      const deed = recordDeedBody({ kind: 'entregar-procurado', oficial: pr.name, key: String(pr.id), rank: pr.rank || (known && known.rank) || 'E' }, tx);
+      if (tx) tx.queueEvent('PRISONER_DELIVERED', { prId: pr.id, name: pr.name, reward, code: state.islandCode, day: livingDay() }, { sourceEngine: 'UVP_LIVING_WORLD' });
+      return { ok: true, name: pr.name, reward, deedId: deed && deed.deed ? deed.deed.id : null };
+    });
+  }
+
+  /** Corta uma linha do resumo no tamanho que o servidor aceita. */
+  function summaryLine(s) {
+    const t = String(s || '').replace(/\s+/g, ' ').trim();
+    return t.length > NARRATOR_LINE_MAX ? t.slice(0, NARRATOR_LINE_MAX - 1) + '…' : t;
+  }
+  const NARRATOR_LINE_MAX = 160;
+  const NARRATOR_LINES_MAX = 6;
+
+  /**
+   * O mundo vivo em texto para o narrador (só prosa de contexto): tempo, quem está onde e o que quer,
+   * passo iminente, quem manda, bloqueio, boatos que chegaram e como as facções veem o bando. Nunca
+   * leva a verdade escondida dos boatos, números de estado nem gente morta.
+   * @returns {{lines: string[], text: string}}
+   */
+  function narratorSummary() {
+    ensureLivingWorld();
+    const L = ensureLiving();
+    const day = livingDay();
+    const code = state.islandCode || null;
+    const w = weatherHere();
+    const region = w.region;
+    const lines = [];
+    const tide = currentTide();
+    lines.push('Tempo em ' + region + ': ' + String(w.text).replace(/[.\s]+$/, '') + '.' + (w.atSea ? ' O navio está no mar.' : ' Maré ' + tide.state + '.'));
+    if (code && !w.atSea) {
+      const people = knownNpcs().filter(n => n && n.islandCode === code && npcLives(n) && n.alive !== false).slice(0, 3).map(n => {
+        const now = npcPlaceNow(n);
+        const g = n.goal && NPC_GOALS[n.goal.id] ? ', quer ' + n.goal.label.toLowerCase() : '';
+        return n.name + ' (' + now.label.toLowerCase() + g + ')';
+      });
+      if (people.length) lines.push('Gente conhecida na ilha: ' + people.join('; ') + '.');
+      const imm = imminentAt(code)[0];
+      if (imm) lines.push(imm.name + ' está para ' + (FACTION_STEP_SCENE_TEXT[imm.tipo] || 'mexer na ilha') + ' aqui.');
+    }
+    const top = presenceIn(region)[0];
+    if (top) {
+      const sd = factionStanding((L.playerRep || {})[top.id]);
+      lines.push('Quem mais aparece em ' + region + ': ' + top.name + '; com o bando, a relação é ' + sd.label.toLowerCase() + '.');
+    }
+    const bl = blockadeOn(region, day);
+    if (bl) lines.push('Há bloqueio em ' + region + ' (' + (sheetOf(bl.fac) ? sheetOf(bl.fac).nome : 'uma facção') + ').');
+    const heard = (state.rumors || []).filter(r => r && r.spreadVersion && (r.deliveryDay === undefined || r.deliveryDay <= day) && (r.islandCode ? r.islandCode === code : r.region === region)).slice(0, 2).map(r => r.spreadVersion);
+    heard.forEach(h => lines.push('Boato no cais: ' + h));
+    return { lines: lines.slice(0, NARRATOR_LINES_MAX).map(summaryLine), text: lines.slice(0, NARRATOR_LINES_MAX).map(summaryLine).join('\n') };
+  }
+
   if (window.UVP_EVENT_BUS && typeof window.UVP_EVENT_BUS.on === 'function') {
     window.UVP_EVENT_BUS.on('NPC_DIED', (evt) => uvpRunListenerTx('Mundo vivo: rosto de facção caiu', ['UVP_LIVING_WORLD'], () => onNpcDied((evt && evt.payload) || {})), { engine: 'UVP_LIVING_WORLD', priority: 70 });
   } else {
@@ -6431,7 +6610,7 @@
   }
 
   window.UVP_LIVING_WORLD = Object.freeze({
-    version: '1.2.0',
+    version: '1.3.0',
     weatherIn,
     weatherHere,
     forecastHere,
@@ -6461,7 +6640,11 @@
     adjustPlayerRep,
     standingWith: (facId) => factionStanding((ensureLiving().playerRep || {})[facId]),
     pressView,
-    newsNameOf
+    newsNameOf,
+    interveneInStep,
+    encounterPressureHere,
+    deliverPrisoner,
+    narratorSummary
   });
 
   // ---------------------------------------------------------------------------

@@ -608,7 +608,11 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
         worldAwarenessPct: Number(reputation.worldAwarenessPct || 0)
       },
       injuries,
-      combatFatigue
+      combatFatigue,
+      // Mundo vivo em texto (tempo, gente, facções, boatos que chegaram): só prosa de contexto.
+      livingWorld: (w.UVP_LIVING_WORLD && typeof w.UVP_LIVING_WORLD.narratorSummary === 'function')
+        ? w.UVP_LIVING_WORLD.narratorSummary().lines.map(l => sanitizeNarrativeOutput(l))
+        : []
     };
   }
 
@@ -703,7 +707,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     const sea = state.meta.seaCondition || 'Mar calmo';
     // Facção mais presente no mar onde a cena está (calor dela ali, mundo vivo), não pelo número da cena.
     const lwPresence = (typeof window !== 'undefined' && window.UVP_LIVING_WORLD && typeof window.UVP_LIVING_WORLD.presenceIn === 'function')
-      ? window.UVP_LIVING_WORLD.presenceIn(regionOfPlace(state.currentIsland || state.islandCode || 'East Blue')) : [];
+      ? window.UVP_LIVING_WORLD.presenceIn(window.UVP_LIVING_WORLD.weatherHere().region) : [];
     const topFac = (lwPresence.length && Array.isArray(state.factions)) ? (state.factions.find(f => f.id === lwPresence[0].id) || null) : null;
     const topFruit = (state.fruits && state.fruits.length) ? state.fruits[sceneNumber % state.fruits.length] : null;
     const activeDC = (state.delayedConsequences || []).find(d => d.status === 'ativa');
@@ -1020,6 +1024,27 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       }
     }
 
+    // Passo de facção ou bando que vai acontecer nesta ilha (faccoes-e-bandos 14.5): o capitão pode ajudar,
+    // atrapalhar ou lucrar. Ficar de fora é seguir outra opção: o passo acontece no dia dele.
+    const lw = (typeof window !== 'undefined') ? window.UVP_LIVING_WORLD : null;
+    if (!voyageActive && lw && typeof lw.imminentAt === 'function' && state.islandCode && typeof interventionOptions === 'function') {
+      const step = lw.imminentAt(state.islandCode)[0];
+      if (step) {
+        interventionOptions(step, lw.weatherHere().region).forEach(op => {
+          options.push({
+            id: `opt-${sceneNumber}-faccao-${op.choice}`,
+            label: op.label,
+            rumo: op.rumo,
+            prioridade: 'O que acontece na ilha',
+            risco: op.risco,
+            preco: op.preco,
+            outcome: `${cap} se mete no que ${step.name} está fazendo em ${loc}.`,
+            engineAction: { type: 'faction_step', actorId: step.actor, choice: op.choice, actorName: step.name }
+          });
+        });
+      }
+    }
+
     // As escolhas do arco vêm na frente: são os marcos que a história ainda deve.
     if (arcOptions.length) options.unshift(...arcOptions);
 
@@ -1106,6 +1131,8 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
         : [],
       publicHeadlines: liveCtx.headlines.slice(0, 2),
       publicMysteries: liveCtx.publicMysteries.map(m => m.title).slice(0, 2),
+      // Mundo vivo em texto (até 6 linhas): a IA usa como cenário, não muda nada.
+      livingWorld: (liveCtx.livingWorld || []).slice(0, 6),
       localReputation: liveCtx.reputation.local,
       injuries: liveCtx.injuries.slice(0, 3),
       hull: liveCtx.ship.hull,
@@ -1319,6 +1346,16 @@ function advanceScene(label, outcome, meta = {}) {
           if (!wRes.already) mechNotes.push(`Maré cheia às ${wRes.hour}.`);
         } else if (wRes && wRes.msg) {
           mechNotes.push(String(wRes.msg));
+        }
+      } else if (ea.type === 'faction_step' && ea.actorId && window.UVP_LIVING_WORLD && typeof window.UVP_LIVING_WORLD.interveneInStep === 'function') {
+        const fRes = window.UVP_LIVING_WORLD.interveneInStep(ea.actorId, ea.choice);
+        if (fRes && fRes.ok) {
+          mechNotes.push(fRes.text + (fRes.profit ? ` +${fRes.profit.toLocaleString('pt-BR')} B$.` : '') + (fRes.rep ? ` Nota com ${ea.actorName || ea.actorId}: ${fRes.rep.after >= 0 ? '+' : ''}${fRes.rep.after}.` : ''));
+          resolvedOutcome += ea.choice === 'ajudar' ? ` O trabalho de ${fRes.name} sai mais rápido com o bando no meio.`
+            : ea.choice === 'atrapalhar' ? ` O plano de ${fRes.name} emperra, e alguém vai querer saber por quê.`
+              : ' No meio da confusão, umas moedas trocam de mão sem ninguém perguntar de onde vieram.';
+        } else if (fRes && fRes.msg) {
+          mechNotes.push(String(fRes.msg));
         }
       } else if (ea.type === 'arc_depart' && window.UVP_ARC1) {
         const dRes = window.UVP_ARC1.depart();

@@ -5990,7 +5990,7 @@ const ARC1_RULES = Object.freeze({
   /** Horas que cada tipo de ação gasta no relógio (o dia vira à meia-noite pelo relógio único). */
   hoursByAction: Object.freeze({
     default: 3, combat: 1, recruit: 1, social: 2, clue: 3, seek_companion: 3,
-    rest_respiro: 8, voyage_day: 24, arc_rival: 2, arc_treasure: 2, arc_depart: 1
+    rest_respiro: 8, voyage_day: 24, arc_rival: 2, arc_treasure: 2, arc_depart: 1, faction_step: 2
   }),
   /** Maré: duas cheias por dia, cada uma 25 minutos mais tarde que a do ciclo anterior. */
   tide: Object.freeze({ firstHighMinute: 6 * 60, periodMinutes: 745, fullWindowMinutes: 90 }),
@@ -8244,4 +8244,116 @@ function fruitForAuction(fruits, region, key, excludeNames) {
     return rankIndex(r) <= max;
   });
   return list.length ? list[npcHash32(String(key)) % list.length] : null;
+}
+
+// ============================================================================
+// PACOTE V, ETAPA 6: O JOGADOR NO MEIO (faccoes-e-bandos 14.5) E PRESSÃO NOS ENCONTROS (14.3)
+// ============================================================================
+
+/**
+ * O que cada escolha faz quando um passo de facção ou bando vai acontecer na ilha do capitão.
+ * rep: nota do bando com a facção (13.1); heat: calor da facção na região; setback: sabotagem (14.2);
+ * profitByMaxRank: ganho de lucrar com a situação, pela faixa mais alta do mar (B$).
+ */
+const FACTION_INTERVENTION = freezeDeep({
+  ajudar: { rep: 5 },
+  atrapalhar: { rep: -10, heat: 1, setback: 'pequena' },
+  lucrar: { rep: -3, profitByMaxRank: { E: 8000, D: 12000, C: 20000, B: 45000, A: 90000, S: 160000, SS: 300000, SSS: 500000 } }
+});
+
+/** Texto do passo para a cena (sem número nem nome de sistema). */
+const FACTION_STEP_SCENE_TEXT = freezeDeep({
+  PATRULHA: 'reforçar as patrulhas', CARTAZ: 'pregar cartazes novos', BLOQUEIO: 'fechar a rota', TOMADA: 'tomar o controle da ilha',
+  PACTO: 'selar um acordo', RUPTURA: 'romper um acordo', CACADA: 'caçar um bando', LEILAO: 'abrir um leilão discreto',
+  RECRUTAMENTO: 'recrutar gente da ilha', SABOTAGEM: 'sabotar um rival', PROPAGANDA: 'espalhar a versão deles', LEVANTE: 'levantar o povo'
+});
+
+/** Ganho de lucrar com o passo, pela faixa do mar. */
+function interventionProfit(region) {
+  const max = (REGION_DIFFICULTY.regions[region] || REGION_DIFFICULTY.regions['East Blue']).max;
+  return FACTION_INTERVENTION.lucrar.profitByMaxRank[max] || FACTION_INTERVENTION.lucrar.profitByMaxRank.C;
+}
+
+/**
+ * As três escolhas da cena 14.5 (Rumo, Risco e Preço) para um passo iminente. Ficar de fora é seguir
+ * qualquer outra opção: o passo acontece no dia dele.
+ * @param {{actor: string, name: string, tipo: string}} step item de UVP_LIVING_WORLD.imminentAt
+ * @param {string} region região da ilha
+ * @returns {Array<{choice: string, label: string, rumo: string, risco: string, preco: string}>}
+ */
+function interventionOptions(step, region) {
+  const what = FACTION_STEP_SCENE_TEXT[step.tipo] || 'mexer na ilha';
+  const who = step.name;
+  const profit = interventionProfit(region);
+  return [
+    { choice: 'ajudar', label: `Dar uma mão a ${who} para ${what}`, rumo: 'Facção', risco: 'Quem perde com isso guarda o rosto do bando', preco: 'O bando se compromete com eles' },
+    { choice: 'atrapalhar', label: `Atrapalhar ${who}, que quer ${what}`, rumo: 'Sabotagem', risco: `${who} vai procurar quem foi`, preco: 'Inimizade e olhos em cima do bando' },
+    { choice: 'lucrar', label: `Lucrar com a confusão enquanto ${who} tenta ${what}`, rumo: 'Oportunidade', risco: 'Ninguém gosta de quem vende dos dois lados', preco: `Uns ${String(profit).replace(/\B(?=(\d{3})+(?!\d))/g, '.')} B$ no bolso e menos confiança` }
+  ];
+}
+
+/**
+ * Pressão nos encontros (14.3): caçada ao bando na região e calor de patrulha deixam o encontro ser
+ * dessa facção. caçada: chance fixa; patrulha: por ponto de calor somado, com teto.
+ */
+const ENCOUNTER_PRESSURE = freezeDeep({ huntPct: 45, patrolPctPerHeat: 12, patrolMaxPct: 60 });
+
+/**
+ * Escolhe se o encontro é de uma facção (função pura).
+ * @param {{heat: Object<string, number>, hunt: (null|{fac: string})}} ctx calor por facção na região e caçada ao bando
+ * @param {number} roll 0–1 (semente própria do encontro)
+ * @returns {null|{facId: string, kind: ('cacada'|'patrulha')}}
+ */
+function encounterPressurePick(ctx, roll) {
+  const P = ENCOUNTER_PRESSURE;
+  const c = ctx || {};
+  const r = Number(roll) || 0;
+  if (c.hunt && c.hunt.fac && r * 100 < P.huntPct) return { facId: c.hunt.fac, kind: 'cacada' };
+  const heat = c.heat || {};
+  const ids = Object.keys(heat).filter(k => Number(heat[k]) > 0).sort((a, b) => Number(heat[b]) - Number(heat[a]) || (a < b ? -1 : 1));
+  if (!ids.length) return null;
+  const total = ids.reduce((s, k) => s + Number(heat[k]), 0);
+  const pct = Math.min(P.patrolMaxPct, total * P.patrolPctPerHeat);
+  const base = c.hunt ? P.huntPct : 0;
+  if (r * 100 < base || r * 100 >= base + pct * (100 - base) / 100) return null;
+  // Quem tem mais calor tem mais chance de ser a patrulha (peso pelo calor, na mesma rolagem).
+  let x = ((r * 100 - base) / (pct * (100 - base) / 100)) * total;
+  for (const k of ids) { x -= Number(heat[k]); if (x < 0) return { facId: k, kind: 'patrulha' }; }
+  return { facId: ids[ids.length - 1], kind: 'patrulha' };
+}
+
+/**
+ * Quanto a Marinha paga por um preso entregue (faccoes-e-bandos 13.2, ato entregar-procurado).
+ * Cartaz conhecido paga o valor dele; sem cartaz, o piso da faixa do rank. Civil não é procurado.
+ * @param {{bounty?: number, rank?: string, civil?: boolean}} p
+ * @returns {number} B$ (0 = ninguém paga)
+ */
+function prisonerReward(p) {
+  const o = p || {};
+  if (o.civil) return 0;
+  const b = Number(o.bounty) || 0;
+  if (b > 0) return roundBounty(b);
+  const band = BOUNTY_BANDS[String(o.rank || 'E').toUpperCase()] || BOUNTY_BANDS.E;
+  return band[0];
+}
+
+/**
+ * Molde de encontro quando a pressão do mundo vivo escolhe a facção (14.3). Ameaça pela faixa do mar;
+ * caçada é um degrau mais perigosa que patrulha.
+ * @param {{facId: string, kind: ('cacada'|'patrulha')}} pick de encounterPressurePick
+ * @param {string} facName nome da facção
+ * @param {string} region região do encontro
+ * @param {boolean} atSea no mar (true) ou em terra
+ * @returns {{title: string, role: string, threat: string, kind: string, facId: string, pressure: string}}
+ */
+function pressureEncounterTemplate(pick, facName, region, atSea) {
+  const max = (REGION_DIFFICULTY.regions[region] || REGION_DIFFICULTY.regions['East Blue']).max;
+  const tier = rankIndex(max) >= rankIndex('A') ? 2 : rankIndex(max) >= rankIndex('C') ? 1 : 0;
+  const hunt = pick.kind === 'cacada';
+  const threat = ['Médio', 'Médio-Alto', 'Alto', 'Alto'][tier + (hunt ? 1 : 0)];
+  const where = atSea ? 'no mar' : 'no porto';
+  const title = hunt ? `${facName} no rastro do bando` : `Patrulha de ${facName} ${where}`;
+  const role = hunt ? 'Caçada declarada ao bando do capitão' : 'Gente da facção de olho em quem chega';
+  const kind = pick.facId === 'fac-mar' ? 'marinha' : hunt ? 'combate' : 'faccao';
+  return { title, role, threat, kind, facId: pick.facId, pressure: pick.kind };
 }

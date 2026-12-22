@@ -703,6 +703,99 @@ function renderMissoes() {
   if (msInput) msInput.oninput = e => { missoesFilter.q = e.target.value; renderMissoes(); };
 }
 
+/** Calor de facção em palavras para a tela (o número vai junto, em cinza). */
+function livingHeatWord(h) {
+  const n = Number(h) || 0;
+  return n >= 4 ? 'Em alerta' : n >= 2 ? 'Agindo' : 'De olho';
+}
+
+/**
+ * Painel das facções do mundo vivo (Pacote V): meta, próximo passo, calor, como veem o bando e o último
+ * movimento. Só leitura de UVP_LIVING_WORLD.
+ */
+function livingFactionsPanelHtml() {
+  const LW = window.UVP_LIVING_WORLD;
+  if (!LW || typeof LW.factionsView !== 'function') return '<div class="text-slate-400 text-xs">Mundo vivo indisponível.</div>';
+  const v = LW.factionsView();
+  const stepText = (t) => (typeof FACTION_STEP_SCENE_TEXT !== 'undefined' && FACTION_STEP_SCENE_TEXT[t]) || String(t || '').toLowerCase();
+  const standingCls = { hostil: 'bg-rose-500/20 text-rose-200', desconfiada: 'bg-amber-500/20 text-amber-200', neutra: 'bg-slate-800 text-slate-200', respeitada: 'bg-sky-500/20 text-sky-200', aliada: 'bg-emerald-500/20 text-emerald-200' };
+  const hunts = v.hunts.filter(h => h.target === 'crew:PLAYER');
+  return `
+    <div id="mundo-faccoes" class="space-y-2">
+      ${v.blockades.length || hunts.length ? `<div class="p-2 rounded bg-rose-950/40 border border-rose-500/35 text-[11px] text-rose-100 space-y-0.5">
+        ${v.blockades.map(b => `<div>Bloqueio ${esc(b.region)} (${esc((state.factions.find(f => f.id === b.fac) || {}).name || b.fac)}) até o dia ${b.untilDay}.</div>`).join('')}
+        ${hunts.map(h => `<div>Caçada ao bando ${esc(h.region)} (${esc((state.factions.find(f => f.id === h.fac) || {}).name || h.fac)}) até o dia ${h.untilDay}.</div>`).join('')}
+      </div>` : ''}
+      ${v.factions.map(f => {
+        const sd = LW.standingWith(f.id);
+        return `
+        <div class="p-3 rounded-lg bg-slate-900 border border-slate-800 text-xs space-y-1" data-faction="${esc(f.id)}">
+          <div class="flex flex-wrap items-center justify-between gap-1">
+            <span class="font-bold text-slate-100">${esc(f.name)}</span>
+            <span class="flex flex-wrap gap-1">
+              <span class="pill ${f.heat >= 4 ? 'bg-rose-500/20 text-rose-200' : f.heat >= 2 ? 'bg-amber-500/20 text-amber-200' : 'bg-slate-800 text-slate-300'}">${livingHeatWord(f.heat)} <span class="text-slate-400 tabular-nums">${f.heat}/5</span></span>
+              <span class="pill ${standingCls[sd.id] || 'bg-slate-800 text-slate-200'}">Com o bando: ${esc(sd.label)}</span>
+            </span>
+          </div>
+          <div class="text-[11px] text-slate-300"><strong class="text-slate-400">Meta:</strong> ${esc(f.meta)}</div>
+          <div class="text-[11px] text-violet-200"><strong class="text-slate-400">Próximo passo:</strong> ${esc(stepText(f.next))}${f.pending && f.pending.waiting ? ' <span class="text-slate-400">(esperando: ' + esc(f.pending.waiting) + ')</span>' : ''} <span class="text-slate-500 tabular-nums">· relógio ${f.clock}/${f.maxClock}</span></div>
+          ${f.lastAction ? `<div class="text-[11px] text-emerald-300">${esc(f.lastAction)}</div>` : ''}
+        </div>`;
+      }).join('')}
+    </div>`;
+}
+
+/**
+ * Jornal do dia (edição entregue), cartazes BNT e a faixa de cada facção com o bando (Pacote V).
+ * Só leitura de UVP_LIVING_WORLD.pressView; a verdade por trás da notícia nunca aparece aqui.
+ */
+function livingPressPanelHtml() {
+  const LW = window.UVP_LIVING_WORLD;
+  if (!LW || typeof LW.pressView !== 'function') return '<div class="text-slate-400 text-xs">Jornal indisponível.</div>';
+  const pv = LW.pressView();
+  const ed = pv.edition;
+  const item = (n, big) => n ? `<div class="p-2 rounded bg-slate-950/80 border border-slate-800 space-y-0.5">
+      ${n.chapeu ? `<div class="text-[9px] uppercase tracking-widest text-amber-300">${esc(n.chapeu)}</div>` : ''}
+      <div class="${big ? 'font-display text-sm font-bold text-amber-100' : 'font-semibold text-slate-100'}">${esc(n.headline)}</div>
+      ${big && n.subtitulo ? `<div class="text-[11px] text-slate-300">${esc(n.subtitulo)}</div>` : ''}
+      <div class="text-[10px] text-slate-500">${esc(n.source || n.fonte || '')} · dia ${n.day}</div>
+    </div>` : '';
+  const posterState = { ativo: 'Procurado', capturado: 'Capturado', suspensa: 'Suspensa', morto: 'Morto' };
+  return `
+    <div id="mundo-jornal" class="space-y-3 text-xs">
+      ${ed ? `<div class="space-y-1.5">
+        <div class="text-[10px] text-slate-400">Edição nº ${ed.no || ed.edition || ''} · dia ${ed.day}${pv.waiting ? ` · ${pv.waiting} notícia(s) ainda a caminho` : ''}</div>
+        ${item(ed.leadNews, true)}
+        ${ed.columnNews.length ? `<div class="grid sm:grid-cols-2 gap-1.5">${ed.columnNews.map(n => item(n, false)).join('')}</div>` : ''}
+        ${ed.noteNews.length ? `<div class="space-y-1">${ed.noteNews.map(n => `<div class="text-[11px] text-slate-300">• ${esc(n.headline)} <span class="text-slate-500">(${esc(n.source || n.fonte || '')})</span></div>`).join('')}</div>` : ''}
+      </div>` : `<div class="text-slate-400">Nenhuma edição chegou ao navio ainda${pv.waiting ? ` (${pv.waiting} notícia(s) a caminho)` : ''}.</div>`}
+      <div class="space-y-1.5">
+        <div class="text-[10px] uppercase tracking-wider text-amber-300 font-semibold">Cartazes do bando (${pv.posters.length})</div>
+        ${pv.posters.length ? `<div class="grid grid-cols-2 sm:grid-cols-3 gap-2">${pv.posters.map(p => `
+          <div class="uvp-wanted-poster rounded-lg p-2 text-center space-y-0.5" data-poster="${esc(p.id)}">
+            <div class="uvp-wanted-ink text-[9px] font-bold uppercase tracking-widest">${esc(posterState[p.estado] || p.estado)}</div>
+            <div class="uvp-wanted-ink text-xs font-bold truncate">${esc(p.nomeImpresso)}</div>
+            <div class="text-[9px] opacity-80 truncate">${esc(p.bando || '')}</div>
+            <div class="uvp-wanted-ink text-[11px] font-bold tabular-nums">${esc(p.valorTexto)}</div>
+            <div class="text-[8px] uppercase opacity-70">${esc(String(p.condicao || '').replace(/-/g, ' '))} · ${esc(p.id)}</div>
+          </div>`).join('')}</div>` : '<div class="text-slate-400">O bando ainda não tem cartaz.</div>'}
+        <div class="text-[10px] text-slate-400">Recompensa total: <strong class="text-amber-200">${esc(fmtBerries(pv.totalBounty))}</strong> · Resposta: ${esc(pv.response)}</div>
+      </div>
+      <div class="space-y-1">
+        <div class="text-[10px] uppercase tracking-wider text-sky-300 font-semibold">Como cada facção vê o bando</div>
+        <div class="flex flex-wrap gap-1">${pv.standings.map(sd => `<span class="pill bg-slate-900 border border-slate-800 text-slate-200 text-[10px]">${esc(sd.name)}: ${esc(sd.label)}</span>`).join('')}</div>
+      </div>
+    </div>`;
+}
+
+/** Por que o preço do porto está assim: as partes do preço de islandMarketView (mar, tempo, bloqueio, faixa). */
+function livingMarketPartsHtml() {
+  const m = typeof islandMarketView === 'function' ? islandMarketView(state) : null;
+  if (!m || !Array.isArray(m.parts)) return '';
+  const pct = (x) => { const d = Math.round((Number(x) - 1) * 100); return (d > 0 ? '+' : '') + d + '%'; };
+  return `<div id="mundo-mercado-partes" class="text-[10px] text-slate-400 pt-1">Preço em ${esc(m.name)}: ${m.parts.map(p => `<span class="pill !py-0 !px-1.5 ${p.standing === 'hostil' ? 'bg-rose-500/20 text-rose-200' : p.standing === 'aliada' ? 'bg-emerald-500/20 text-emerald-200' : 'bg-slate-900 text-slate-300'} mr-1">${esc(p.label)} ${pct(p.mult)}</span>`).join('')}</div>`;
+}
+
 function renderMundo() {
   const el = document.getElementById('tab-mundo');
   const pendingNews = state.morgansNews.filter(n => n.scope === 'acumulando').length;
@@ -792,17 +885,8 @@ function renderMundo() {
 
     <div class="grid lg:grid-cols-2 gap-4">
       <div class="card p-4 space-y-2.5">
-        <h3 class="text-xs font-bold uppercase tracking-wider text-rose-300">Facções & Culturas de Anime (mesmo mundo)</h3>
-        ${state.factions.map(f => `
-          <div class="p-3 rounded-lg bg-slate-900 border border-slate-800 text-xs space-y-1">
-            <div class="flex flex-wrap items-center justify-between gap-1">
-              <span class="font-bold text-slate-100">${esc(f.name)}</span>
-              <span class="pill bg-violet-500/20 text-violet-200">${esc(f.culture)}</span>
-            </div>
-            <div class="text-[11px] text-slate-400">${esc(f.region)} · Relógio ${f.clock}/${f.maxClock} · Calor ${f.heat}/5</div>
-            <div class="text-[11px] text-emerald-300">${esc(f.lastAction)}</div>
-          </div>
-        `).join('')}
+        <h3 class="text-xs font-bold uppercase tracking-wider text-rose-300">Facções com agenda (mesmo mundo)</h3>
+        ${livingFactionsPanelHtml()}
       </div>
 
       <div class="space-y-4">
@@ -830,16 +914,15 @@ function renderMundo() {
           <div class="grid grid-cols-2 sm:grid-cols-3 gap-2 text-xs">
             ${state.economy.map(e => `<div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-slate-300 truncate">${esc(e.item)}</div><div class="font-bold text-amber-300">${e.price} B$ <span class="text-[10px] font-normal ${e.trend === 'subindo' ? 'text-rose-300' : e.trend === 'caindo' ? 'text-emerald-300' : 'text-slate-400'}">(${e.trend})</span></div></div>`).join('')}
           </div>
+          ${livingMarketPartsHtml()}
         </div>
       </div>
     </div>
 
     <div class="grid lg:grid-cols-2 gap-4">
       <div class="card p-4 space-y-2">
-        <h3 class="text-xs font-bold uppercase tracking-wider text-amber-300">Jornal do Morgans (acumulado)</h3>
-        <div class="space-y-1.5 max-h-48 overflow-y-auto scroll-thin text-xs">
-          ${state.morgansNews.length ? state.morgansNews.map(n => `<div class="p-2 rounded bg-slate-900 border border-slate-800"><span class="pill ${n.scope === 'entregue' ? 'bg-emerald-500/20 text-emerald-200' : 'bg-amber-500/20 text-amber-200'} mr-1">${esc(n.scope)}</span> Dia ${n.day}: ${esc(n.headline)}</div>`).join('') : '<div class="text-slate-400">Nenhuma edição acumulada ainda.</div>'}
-        </div>
+        <h3 class="text-xs font-bold uppercase tracking-wider text-amber-300">Jornal, cartazes e faixas</h3>
+        ${livingPressPanelHtml()}
       </div>
       <div class="card p-4 space-y-2.5">
         <div class="flex flex-wrap items-center justify-between gap-2">
@@ -2461,6 +2544,7 @@ function renderMecanicas() {
               <div class="flex gap-1">
                 <button data-pr="${pr.id}" data-act="interrogar" class="pr-btn px-2 py-0.5 rounded bg-amber-500/20 text-amber-200 text-[10px]">Interrogar</button>
                 <button data-pr="${pr.id}" data-act="libertar" class="pr-btn px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-200 text-[10px]">Libertar</button>
+                <button data-pr="${pr.id}" class="pr-deliver-btn px-2 py-0.5 rounded bg-sky-500/20 text-sky-200 text-[10px]" title="Só no porto, com a Marinha neste mar">Entregar à Marinha</button>
               </div>
             </div>
           `).join('') : '<div class="text-slate-400">Nenhum prisioneiro a bordo. Capturas só são registradas automaticamente quando ocorrem em cena na história (sem registro manual). Manter presos consome comida e aumenta risco de fuga.</div>'}
@@ -2635,6 +2719,17 @@ function renderMecanicas() {
     if (!res.ok) return showToast(res.msg || 'Falha na ação.', 'err');
     renderMecanicas();
     if (res.act === 'interrogar') showToast('Pista adicionada em Rumores!', 'ok');
+  }));
+
+  // Entregar preso à Marinha: o motor do mundo vivo decide (porto, Marinha no mar, cartaz) e paga.
+  el.querySelectorAll('.pr-deliver-btn').forEach(b => b.addEventListener('click', () => {
+    const LW = window.UVP_LIVING_WORLD;
+    if (!LW || typeof LW.deliverPrisoner !== 'function') return showToast('Mundo vivo indisponível.', 'err');
+    const res = LW.deliverPrisoner(b.dataset.pr);
+    if (!res || !res.ok) return showToast((res && res.msg) || 'A entrega não aconteceu.', 'warn');
+    saveState();
+    updateHeader(); renderMecanicas();
+    showToast(res.name + ' entregue à Marinha: +' + fmtBerries(res.reward) + '.', 'ok');
   }));
 
   // Wire Marine Heat
@@ -3300,6 +3395,10 @@ function renderLocalV2() {
   const npcsElsewhere = pres ? pres.presentElsewhereOnIsland : [];
   const seaEncounters = pres ? pres.seaEncounters : [];
   const seaRumors = pres ? pres.seaRumors : [];
+  // Rotina da ilha (Pacote V): quem conhecemos e está fora agora (mar, campos, casa) e o movimento de cada lugar.
+  const awayNow = pres && Array.isArray(pres.awayNow) ? pres.awayNow : [];
+  const bustle = pres && pres.bustle ? pres.bustle : {};
+  const bustleCls = { vazio: 'bg-slate-800 text-slate-400', calmo: 'bg-sky-500/15 text-sky-200', movimentado: 'bg-amber-500/20 text-amber-200', cheio: 'bg-rose-500/20 text-rose-200' };
   const opts = (sc && Array.isArray(sc.options)) ? sc.options : [];
   const clockPct = (state.worldClocks && state.worldClocks[0]) ? Math.min(100, Math.round(((state.worldClocks[0].progress || 0) / (state.worldClocks[0].max || 100)) * 100)) : 25;
 
@@ -3358,6 +3457,12 @@ function renderLocalV2() {
                 ? `<div class="grid sm:grid-cols-2 gap-1.5">${npcsInSub.map(n => renderPresenceCard(n, n.status || 'em campo')).join('')}</div>`
                 : '<div class="text-xs text-slate-400">Nenhum NPC confirmado fisicamente neste ponto agora.</div>'}
             </div>
+            <div class="space-y-1.5" data-presence-section="away-now">
+              <div class="text-[10px] uppercase text-slate-400 font-semibold">Conhecidos fora agora (${awayNow.length})</div>
+              ${awayNow.length
+                ? `<div class="flex flex-wrap gap-1">${awayNow.map(a => `<span class="pill bg-slate-900 border border-slate-800 text-slate-300 text-[10px]">${esc(a.name)} · ${esc(a.where)}</span>`).join('')}</div>`
+                : '<div class="text-[11px] text-slate-500">Ninguém conhecido saiu da ilha nesta hora.</div>'}
+            </div>
             <div class="space-y-1.5" data-presence-section="island-other">
               <div class="text-[10px] uppercase text-slate-400 font-semibold">Presentes em outros pontos de ${esc(m.name)} (${npcsElsewhere.length})</div>
               ${npcsElsewhere.length
@@ -3412,7 +3517,7 @@ function renderLocalV2() {
         </div>
         <p class="text-[11px] text-slate-400">Cada ilha possui locais próprios. Novos pontos vão sendo adicionados aqui à medida que você os visita, todos com background único.</p>
         <div class="flex flex-wrap gap-1.5">
-          ${subPlaces.map((pl, idx) => `<button data-subp="${idx}" class="loc-subp-btn px-2.5 py-1.5 rounded-lg border text-xs ${idx === activeSubPlaceIdx ? 'bg-amber-500/25 border-amber-400 text-amber-200 font-semibold' : 'bg-slate-900 border-slate-700 text-slate-300'}">${esc(pl.name)}</button>`).join('')}
+          ${subPlaces.map((pl, idx) => `<button data-subp="${idx}" class="loc-subp-btn px-2.5 py-1.5 rounded-lg border text-xs ${idx === activeSubPlaceIdx ? 'bg-amber-500/25 border-amber-400 text-amber-200 font-semibold' : 'bg-slate-900 border-slate-700 text-slate-300'}">${esc(pl.name)}${bustle[String(pl.id)] ? ` <span class="pill !py-0 !px-1 !text-[9px] ml-1 ${bustleCls[bustle[String(pl.id)]] || ''}" data-bustle="${esc(bustle[String(pl.id)])}">${esc(bustle[String(pl.id)])}</span>` : ''}</button>`).join('')}
         </div>
         <div class="p-3 rounded-xl bg-slate-950/90 border border-slate-800 space-y-1.5">
           <div class="flex flex-wrap items-center justify-between gap-1.5">

@@ -17,6 +17,10 @@
 // pescador no mar), meta pela semente que termina com efeito, mortos e boatos parados, presença e
 // gerador pela rotina, lembrança do ato visto, agentes por agenda, frutas só por leilão, 600 bandos
 // pelo motor, save antigo, rollback e o fim dos sorteios antigos de 04 e 09.
+// Etapa 6, cena e tela: escolha 14.5 (ajudar executa o passo uma vez, atrapalhar atrasa, lucrar paga),
+// passo que espera marco não vira escolha, pressão de patrulha e caçada nos encontros sem mexer no
+// sorteio de quem não tem calor, entrega de preso só no porto com Marinha, resumo do narrador sem
+// verdade escondida, opções na cena e rollback.
 // Roda em VM Node, sem servidor. Uso: node scripts/test-pacote-v.mjs
 import fs from 'node:fs';
 import path from 'node:path';
@@ -50,7 +54,10 @@ function findFrontStart(sb, region, kind, from = 2, seed = SEED) {
 function setDay(sb, day) { run(sb, `state.enginesV6.worldSim.day = ${day}; state.enginesV6.worldSim.minute = 600; true`); }
 
 const results = [];
+// V_ONLY=V6-03,V6-04 roda só esses (para refazer o que falhou).
+const ONLY = (process.env.V_ONLY || '').split(',').map(x => x.trim()).filter(Boolean);
 function t(id, name, fn) {
+  if (ONLY.length && !ONLY.includes(id)) return;
   try {
     fn();
     results.push({ id, ok: true });
@@ -1448,6 +1455,256 @@ t('V5-12', 'Encontro vale pela cena (2 h) e depois a rotina manda; agente tirado
   assert.equal(r.after, 'Em casa');
   assert.deepEqual(r.trail.slice(0, 3), ['LOC-001', 'LOC-001', 'LOC-001']);
   assert.ok(r.trail.includes('LOC-002'), 'volta para a rota: ' + JSON.stringify(r.trail));
+});
+
+// ---------------------------------------------------------------------------
+// V6. O mundo vivo na cena e na tela
+// ---------------------------------------------------------------------------
+
+/** Anda dias até um passo (não em espera) marcar ilha; põe o navio nela. Devolve {actor, tipo, code}. */
+function dockAtImminent(sb, kind) {
+  const r = run(sb, `(() => {
+    for (let i = 0; i < 80; i++) {
+      UVP_WORLD_SIM.advanceDays(1, 'teste');
+      const cands = [];
+      state.factions.forEach(f => { if (f.pending && f.pending.code && !f.pending.waiting) cands.push({ actor: f.id, kind: 'faction', tipo: f.pending.tipo, code: f.pending.code }); });
+      const pick = cands.find(c => ${JSON.stringify(kind || null)} === null || c.kind === ${JSON.stringify(kind || null)});
+      if (pick) { state.islandCode = pick.code; return pick; }
+    }
+    return null;
+  })()`);
+  assert.ok(r, 'achou passo iminente em alguma ilha');
+  return r;
+}
+
+t('V6-01', 'Escolhas 14.5 puras: três opções com Rumo, Risco e Preço; tabelas congeladas; pressão sem calor nem caçada não pesa', () => {
+  const r = run(SB, `(() => {
+    const ops = interventionOptions({ actor: 'fac-mar', name: 'Marinha', tipo: 'PATRULHA' }, 'Grand Line');
+    const none = [0, 0.1, 0.5, 0.99].map(x => encounterPressurePick({ heat: {}, hunt: null }, x));
+    const hunt = encounterPressurePick({ heat: {}, hunt: { fac: 'fac-hun' } }, 0.1);
+    const huntMiss = encounterPressurePick({ heat: {}, hunt: { fac: 'fac-hun' } }, 0.9);
+    const patrol = encounterPressurePick({ heat: { 'fac-mar': 3 }, hunt: null }, 0.1);
+    const patrolMiss = encounterPressurePick({ heat: { 'fac-mar': 3 }, hunt: null }, 0.95);
+    const capped = [0.59, 0.61].map(x => encounterPressurePick({ heat: { 'fac-mar': 50 }, hunt: null }, x));
+    return {
+      choices: ops.map(o => o.choice), fields: ops.every(o => o.label && o.rumo && o.risco && o.preco),
+      frozen: Object.isFrozen(FACTION_INTERVENTION.lucrar.profitByMaxRank) && Object.isFrozen(ENCOUNTER_PRESSURE),
+      none, hunt, huntMiss, patrol, patrolMiss, capped,
+      profit: interventionProfit('Grand Line') > interventionProfit('East Blue'),
+      reward: [prisonerReward({ civil: true }), prisonerReward({ rank: 'C' }), prisonerReward({ bounty: 12345678, rank: 'E' })]
+    };
+  })()`);
+  assert.deepEqual(r.choices, ['ajudar', 'atrapalhar', 'lucrar']);
+  assert.equal(r.fields, true);
+  assert.equal(r.frozen, true);
+  assert.deepEqual(r.none, [null, null, null, null]);
+  assert.deepEqual(r.hunt, { facId: 'fac-hun', kind: 'cacada' });
+  assert.equal(r.huntMiss, null);
+  assert.deepEqual(r.patrol, { facId: 'fac-mar', kind: 'patrulha' });
+  assert.equal(r.patrolMiss, null);
+  assert.deepEqual(r.capped, [{ facId: 'fac-mar', kind: 'patrulha' }, null]);
+  assert.equal(r.profit, true);
+  assert.deepEqual(r.reward, [0, 10000000, 12000000]);
+});
+
+t('V6-02', 'Ajudar executa o passo uma vez: relógio zera, movimento registrado, nota +5 e o dia seguinte não repete', () => {
+  const sb = boot(); campaign(sb);
+  const p = dockAtImminent(sb, 'faction');
+  const r = run(sb, `(() => {
+    const f = state.factions.find(x => x.id === ${JSON.stringify(p.actor)});
+    const L = state.enginesV6.living;
+    const before = { done: f.stepsDone || 0, moves: L.moves.length, rep: Number(L.playerRep[f.id]) || 0, opts: UVP_LIVING_WORLD.imminentAt(state.islandCode).length };
+    const res = UVP_LIVING_WORLD.interveneInStep(f.id, 'ajudar');
+    const after = { done: f.stepsDone, clock: f.clock, pending: f.pending, moveActor: L.moves[0] && L.moves[0].actor, rep: Number(L.playerRep[f.id]) || 0 };
+    const again = UVP_LIVING_WORLD.interveneInStep(f.id, 'ajudar');
+    UVP_WORLD_SIM.advanceDays(1, 'teste');
+    return { ok: res.ok, text: res.text, before, after, again: again.ok, doneNextDay: f.stepsDone };
+  })()`);
+  assert.equal(r.ok, true, r.text);
+  assert.ok(r.before.opts >= 1);
+  assert.equal(r.after.done, r.before.done + 1);
+  assert.equal(r.after.clock, 0);
+  assert.equal(r.after.pending, null);
+  assert.equal(r.after.rep, r.before.rep + 5);
+  assert.equal(r.again, false, 'o mesmo passo não roda duas vezes');
+  assert.equal(r.doneNextDay, r.after.done, 'o dia seguinte não executa o passo de novo');
+});
+
+t('V6-03', 'Atrapalhar atrasa e esquenta; lucrar paga pela faixa; passo em espera, ilha errada e escolha desconhecida são recusados sem mexer em nada', () => {
+  const sb = boot(); campaign(sb);
+  const p = dockAtImminent(sb, 'faction');
+  const r = run(sb, `(() => {
+    // Transação recusada volta o estado inteiro (objetos novos): sempre reler pela lista.
+    const F = () => state.factions.find(x => x.id === ${JSON.stringify(p.actor)});
+    const LL = () => state.enginesV6.living;
+    const region = UVP_LIVING_WORLD.weatherHere().region;
+    const snap = () => JSON.stringify({ f: F(), rep: LL().playerRep, heat: LL().regionHeat, b: state.meta.berries });
+    let f = F();
+    const pend = JSON.parse(JSON.stringify(f.pending));
+    f.pending.waiting = 'marco';
+    const s0 = snap();
+    const waiting = UVP_LIVING_WORLD.interveneInStep(f.id, 'atrapalhar');
+    const unchangedWaiting = snap() === s0;
+    f = F(); f.pending = pend;
+    const code = state.islandCode;
+    state.islandCode = ALL_ISLANDS.find(i => i.code !== code).code;
+    const s1 = snap();
+    const wrong = UVP_LIVING_WORLD.interveneInStep(f.id, 'ajudar');
+    const unchangedWrong = snap() === s1;
+    state.islandCode = code;
+    const bad = UVP_LIVING_WORLD.interveneInStep(f.id, 'roubar');
+    const look = () => { const g = F(); const L = LL(); return { clock: g.clock, heat: g.heat, rep: Number(L.playerRep[g.id]) || 0, rh: Number((L.regionHeat[region] || {})[g.id]) || 0, pending: g.pending }; };
+    const b0 = look();
+    const sab = UVP_LIVING_WORLD.interveneInStep(f.id, 'atrapalhar');
+    const b1 = look();
+    F().pending = pend;
+    const berries0 = state.meta.berries;
+    const luc = UVP_LIVING_WORLD.interveneInStep(f.id, 'lucrar');
+    return { waiting: waiting.ok, unchangedWaiting, wrong: wrong.ok, unchangedWrong, bad: bad.ok, sab: sab.ok, msg: sab.msg || null, b0, b1, luc: luc.ok, gain: state.meta.berries - berries0, expected: interventionProfit(region), repLuc: look().rep };
+  })()`);
+  assert.equal(r.waiting, false); assert.equal(r.unchangedWaiting, true);
+  assert.equal(r.wrong, false); assert.equal(r.unchangedWrong, true);
+  assert.equal(r.bad, false);
+  assert.equal(r.sab, true, r.msg);
+  assert.equal(r.b1.clock, Math.max(0, r.b0.clock - 1));
+  assert.equal(r.b1.pending, null);
+  assert.equal(r.b1.heat, Math.min(r.b0.heat + 1, 5));
+  assert.equal(r.b1.rh, r.b0.rh + 1);
+  assert.equal(r.b1.rep, r.b0.rep - 10);
+  assert.equal(r.luc, true);
+  assert.equal(r.gain, r.expected);
+  assert.equal(r.repLuc, r.b1.rep - 3);
+});
+
+t('V6-04', 'Encontro: sem calor nem caçada sai igual ao de antes; com caçada ao bando a pressão vira encontro da facção', () => {
+  // Mesma campanha em duas VMs: uma sem a pressão (como antes da etapa 6), outra com ela e sem calor.
+  const titles = (opts) => {
+    const sb = boot(); campaign(sb);
+    return run(sb, `(() => {
+      const L = state.enginesV6.living;
+      Object.keys(L.regionHeat).forEach(k => { L.regionHeat[k] = {}; });
+      L.hunts = [];
+      const out = []; for (let i = 0; i < 12; i++) { const g = UVP_PROCEDURAL_ENGINE.generateEncounter(Object.assign({ salt: 'v6-' + i, persist: false }, ${JSON.stringify(opts)})); out.push(g.encounter ? g.encounter.title : null); }
+      return out;
+    })()`);
+  };
+  assert.deepEqual(titles({}), titles({ pressure: false }), 'sem calor o sorteio é o mesmo');
+  const sb = boot(); campaign(sb);
+  const r = run(sb, `(() => {
+    const L = state.enginesV6.living;
+    const day = state.enginesV6.worldSim.day;
+    const region = UVP_LIVING_WORLD.weatherHere().region;
+    L.hunts.push({ fac: 'fac-hun', target: 'crew:PLAYER', region, fromDay: day, untilDay: day + 5 });
+    const hunted = []; for (let i = 0; i < 20; i++) { const g = UVP_PROCEDURAL_ENGINE.generateEncounter({ salt: 'caca-' + i, persist: false }); hunted.push(g.encounter); }
+    return { pressure: UVP_LIVING_WORLD.encounterPressureHere(), hunted: hunted.filter(e => e && e.pressure === 'cacada').map(e => [e.facId, e.title]), total: hunted.length };
+  })()`);
+  assert.equal(r.pressure.hunt.fac, 'fac-hun');
+  assert.ok(r.hunted.length >= 3 && r.hunted.length < r.total, 'caçada pesa em parte dos encontros: ' + r.hunted.length);
+  assert.ok(r.hunted.every(([fac]) => fac === 'fac-hun'));
+});
+
+t('V6-05', 'Entregar preso: recusado no mar, sem preso ou civil; no porto com Marinha paga o cartaz, vira ato e tira o preso', () => {
+  const sb = boot(); campaign(sb);
+  const r = run(sb, `(() => {
+    state.prisonersList = [{ id: 'pr-a', name: 'Vigia Torto', capturedInScene: 'cena-1', rank: 'D', status: 'A bordo' }];
+    const civ = state.npcs.find(n => n && n.kind === 'civil');
+    if (civ) state.prisonersList.push({ id: 'pr-c', name: civ.name, npcId: civ.id, capturedInScene: 'cena-1', status: 'A bordo' });
+    const snap = () => JSON.stringify({ p: state.prisonersList, b: state.meta.berries, d: state.enginesV6.living.deeds.length });
+    const s0 = snap();
+    const missing = UVP_LIVING_WORLD.deliverPrisoner('pr-x');
+    const civil = civ ? UVP_LIVING_WORLD.deliverPrisoner('pr-c') : { ok: false };
+    const untouched = snap() === s0;
+    const b0 = state.meta.berries;
+    const ok = UVP_LIVING_WORLD.deliverPrisoner('pr-a');
+    const gain = state.meta.berries - b0;
+    const left = state.prisonersList.map(p => p.id);
+    const deed = state.enginesV6.living.deeds[0].kind;
+    // No mar ninguém recebe preso.
+    state.prisonersList.push({ id: 'pr-m', name: 'Gajeiro Mudo', capturedInScene: 'cena-1', rank: 'E', status: 'A bordo' });
+    const dest = UVP_VOYAGE_ENGINE.suggestDestinations(4)[0];
+    const st = UVP_VOYAGE_ENGINE.startVoyage(null, dest.code, false);
+    const atSea = st.ok ? UVP_LIVING_WORLD.deliverPrisoner('pr-m') : { ok: 'sem viagem' };
+    return { missing: missing.ok, civil: civil.ok, atSea: atSea.ok, stillAboard: state.prisonersList.some(p => p.id === 'pr-m'), untouched, ok: ok.ok, reward: ok.reward, gain, left, deed };
+  })()`);
+  assert.equal(r.missing, false);
+  assert.equal(r.civil, false);
+  assert.equal(r.atSea, false);
+  assert.equal(r.stillAboard, true);
+  assert.equal(r.untouched, true);
+  assert.equal(r.ok, true);
+  assert.equal(r.reward, 1000000);
+  assert.equal(r.gain, 1000000);
+  assert.ok(!r.left.includes('pr-a'));
+  assert.equal(r.deed, 'entregar-procurado');
+});
+
+t('V6-06', 'Resumo do narrador: até 6 linhas de até 160, só a versão espalhada dos boatos, sem gente morta, no contexto e no pedido da IA', () => {
+  const sb = boot(); campaign(sb);
+  const r = run(sb, `(() => {
+    UVP_WORLD_SIM.advanceDays(3, 'teste');
+    const region = UVP_LIVING_WORLD.weatherHere().region;
+    const day = state.enginesV6.worldSim.day;
+    state.rumors.unshift({ day, source: 'teste', trueVersion: 'VERDADE-ESCONDIDA', spreadVersion: 'Dizem que o farol apagou sozinho.', state: 'fresco', region, deliveryDay: day });
+    state.rumors.unshift({ day, source: 'teste', trueVersion: 'x', spreadVersion: 'Boato que ainda nao chegou.', state: 'fresco', region, deliveryDay: day + 9 });
+    const here = state.npcs.find(n => n && n.islandCode === state.islandCode && n.kind === 'civil');
+    if (here) here.alive = false;
+    const sum = UVP_LIVING_WORLD.narratorSummary();
+    const ctx = UVP_NARRATIVE_ENGINE.buildLiveNarrativeContext(state);
+    return { lines: sum.lines, deadName: here ? here.name : null, ctx: ctx.livingWorld };
+  })()`);
+  assert.ok(r.lines.length >= 2 && r.lines.length <= 6);
+  assert.ok(r.lines.every(l => l.length <= 160));
+  const all = r.lines.join('\n');
+  assert.match(all, /farol apagou/);
+  assert.doesNotMatch(all, /VERDADE-ESCONDIDA|ainda nao chegou/);
+  if (r.deadName) assert.ok(!all.includes(r.deadName), 'morto fora do resumo');
+  assert.deepEqual(r.ctx.length, r.lines.length);
+  const src7 = fs.readFileSync(path.join(process.cwd(), 'public', 'js', '07-narrative-engine.js'), 'utf8');
+  assert.match(src7, /livingWorld: \(liveCtx\.livingWorld \|\| \[\]\)\.slice\(0, 6\)/);
+});
+
+t('V6-07', 'Cena oferece ajudar, atrapalhar e lucrar no passo iminente; a escolha roda pelo motor e o relógio anda 2 h', () => {
+  const sb = boot(); campaign(sb);
+  const p = dockAtImminent(sb, 'faction');
+  const r = run(sb, `(() => {
+    const f = state.factions.find(x => x.id === ${JSON.stringify(p.actor)});
+    const sc = UVP_NARRATIVE_ENGINE.generateScene({ sceneNumber: state.meta.sceneNumber + 1, worldDay: state.worldDay, label: 'teste', outcome: 'teste', state, cap: 'Capitã Vento', sideCrew: null, snap: {} });
+    const opts = sc.options.filter(o => o.engineAction && o.engineAction.type === 'faction_step');
+    state.currentScene = sc;
+    const sab = opts.find(o => o.engineAction.choice === 'atrapalhar');
+    const m0 = state.enginesV6.worldSim.day * 1440 + state.enginesV6.worldSim.minute;
+    const clock0 = f.clock;
+    const res = advanceScene(sab.label, sab.outcome, Object.assign({ silentRender: true, expectedSceneNumber: state.meta.sceneNumber }, sab));
+    const m1 = state.enginesV6.worldSim.day * 1440 + state.enginesV6.worldSim.minute;
+    return { n: opts.length, choices: opts.map(o => o.engineAction.choice), actor: opts[0] && opts[0].engineAction.actorId, ok: res && res.ok !== false, minutes: m1 - m0, clock0, clock1: f.clock, pending: f.pending };
+  })()`);
+  assert.equal(r.n, 3);
+  assert.deepEqual(r.choices, ['ajudar', 'atrapalhar', 'lucrar']);
+  assert.equal(r.actor, p.actor);
+  assert.equal(r.ok, true);
+  assert.equal(r.minutes, 120);
+  assert.equal(r.pending, null);
+});
+
+t('V6-08', 'Transação que falha depois de intervir ou entregar volta tudo; save e load guardam o efeito', () => {
+  const sb = boot(); campaign(sb);
+  const p = dockAtImminent(sb, 'faction');
+  const r = run(sb, `(() => {
+    state.prisonersList = [{ id: 'pr-r', name: 'Contramestre Sujo', capturedInScene: 'cena-1', rank: 'E', status: 'A bordo' }];
+    const snap = () => JSON.stringify({ f: state.factions, L: state.enginesV6.living, b: state.meta.berries, p: state.prisonersList });
+    const s0 = snap();
+    const tx = UVP_TRANSACTION_ENGINE.run({ name: 'teste rollback v6', engines: ['UVP_LIVING_WORLD', 'UVP_ECON_ENGINE'], execute: () => { UVP_LIVING_WORLD.interveneInStep(${JSON.stringify(p.actor)}, 'lucrar'); UVP_LIVING_WORLD.deliverPrisoner('pr-r'); throw new Error('falha de propósito'); } });
+    const rolled = snap() === s0;
+    UVP_LIVING_WORLD.interveneInStep(${JSON.stringify(p.actor)}, 'atrapalhar');
+    saveState();
+    const loaded = loadState();
+    const f = loaded.factions.find(x => x.id === ${JSON.stringify(p.actor)});
+    return { txOk: tx.ok, rolled, pendingAfterLoad: f.pending, rep: loaded.enginesV6.living.playerRep[${JSON.stringify(p.actor)}] };
+  })()`);
+  assert.equal(r.txOk, false);
+  assert.equal(r.rolled, true);
+  assert.equal(r.pendingAfterLoad, null);
+  assert.ok(r.rep <= -10);
 });
 
 const failed = results.filter(r => !r.ok);

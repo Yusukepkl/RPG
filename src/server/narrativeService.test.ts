@@ -192,3 +192,17 @@ test('generateAiNarration handles malformed JSON and rate limiting cleanly', asy
   }
   assert.equal(lastStatus, 429);
 });
+
+test('validateNarrateRequest keeps the living world summary as short prose (max 6 lines of 160)', () => {
+  const lines = Array.from({ length: 9 }, (_, i) => `Linha ${i} do mundo vivo: ` + 'mar '.repeat(60));
+  const res = validateNarrateRequest({ captainName: 'Kairo', location: 'Enseada', livingWorld: lines.concat(['<b>Boatos no cais</b>']) });
+  assert.equal(res.ok, true);
+  if (res.ok) {
+    assert.equal(res.data.livingWorld.length, 6);
+    assert.ok(res.data.livingWorld.every((l) => l.length <= 160 && !l.includes('<')));
+    assert.ok(buildNarrationPrompt(res.data).userPrompt.includes('"mundoVivo"'));
+  }
+  const empty = validateNarrateRequest({ captainName: 'Kairo', location: 'Enseada' });
+  assert.equal(empty.ok, true);
+  if (empty.ok) assert.deepEqual(empty.data.livingWorld, []);
+});

@@ -28,6 +28,8 @@ export interface NarrateRequestPayload {
   npcProfiles: string[];
   publicHeadlines: string[];
   publicMysteries: string[];
+  /** Mundo vivo em texto (tempo, gente, facções, boatos que chegaram), até 6 linhas de 160. Só cenário. */
+  livingWorld: string[];
   localReputation: number;
   injuries: string[];
   hull: number;
@@ -147,6 +149,7 @@ export function validateNarrateRequest(
       npcProfiles: sanitizeStringList(obj.npcProfiles, 4, 120),
       publicHeadlines: sanitizeStringList(obj.publicHeadlines, 3, 140),
       publicMysteries: sanitizeStringList(obj.publicMysteries, 3, 100),
+      livingWorld: sanitizeStringList(obj.livingWorld, 6, 160),
       localReputation: clampInt(obj.localReputation, 0, -100, 100),
       injuries: sanitizeStringList(obj.injuries, 4, 80),
       hull: clampInt(obj.hull, 100, 0, 100),
@@ -176,6 +179,7 @@ export function buildNarrationPrompt(ctx: NarrateRequestPayload): {
     '2. NUNCA revele segredos ocultos de mestre, spoilers futuros, nem altere números de estado (não dê dinheiro, itens ou curas).',
     '3. NUNCA invente ou ressuscite NPCs fora da lista de NPCs vivos fornecida.',
     '4. Responda apenas em JSON válido com atmosphericParagraph (2-3 frases imersivas), captainLine (1 fala curta do capitão) e worldHook (1 frase de gancho do mundo vivo).',
+    '5. mundoVivo descreve o mundo agora (tempo, gente, facções, boatos): use como cenário, sem contradizer e sem citar números.',
     buildNarratorVoiceBlock(),
   ].join('\n');
 
@@ -197,6 +201,7 @@ export function buildNarrationPrompt(ctx: NarrateRequestPayload): {
     pessoasNaCena: ctx.npcProfiles,
     manchetesPublicas: ctx.publicHeadlines,
     misteriosPublicos: ctx.publicMysteries,
+    mundoVivo: ctx.livingWorld,
     reputacaoLocal: ctx.localReputation,
     ferimentosAtivos: ctx.injuries,
     cascoPct: ctx.hull,

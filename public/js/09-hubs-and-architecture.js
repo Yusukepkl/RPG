@@ -508,12 +508,14 @@
     if (!el) return;
     const old = el.querySelector('#uvp-wanted-mural');
     if (old) old.remove();
+    // Cartazes BNT do bando (Pacote V, só leitura de UVP_LIVING_WORLD.pressView) e procurados do quadro.
+    const LW = window.UVP_LIVING_WORLD;
+    const pv = LW && typeof LW.pressView === 'function' ? LW.pressView() : null;
     const posters = [];
-    const capName = (state.meta && state.meta.captainName) || 'Capitão';
-    const capBounty = (state.meta && (state.meta.totalBounty ?? state.meta.bounty)) || 0;
-    posters.push({ name: capName, role: crewDisplayName(), bounty: capBounty, note: capBounty > 0 ? 'Cartaz oficial registrado' : 'Ainda sem recompensa (novato)' });
+    (pv ? pv.posters : []).forEach(p => posters.push({ name: p.nomeImpresso, role: p.bando || crewDisplayName(), bounty: p.valor, note: String(p.condicao || '').replace(/-/g, ' '), estado: p.estado, id: p.id }));
+    if (!posters.length) posters.push({ name: (state.meta && state.meta.captainName) || 'Capitão', role: crewDisplayName(), bounty: 0, note: 'Ainda sem cartaz', estado: 'novato', id: '' });
     safeArray(state.bountyBoard).slice(0, 3).forEach(b => {
-      posters.push({ name: b.target || b.name, role: b.sea || 'Mar desconhecido', bounty: b.reward || 0, note: b.status || 'ativo' });
+      posters.push({ name: b.target || b.name, role: b.sea || 'Mar desconhecido', bounty: b.reward || 0, note: b.status || 'ativo', estado: /captur/i.test(String(b.status || '')) ? 'capturado' : 'ativo', id: '' });
     });
     const wrap = document.createElement('div');
     wrap.id = 'uvp-wanted-mural';
@@ -525,11 +527,11 @@
       </div>
       <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
         ${posters.map(p => `
-          <div class="uvp-wanted-poster rounded-lg p-3 text-center space-y-1">
+          <div class="uvp-wanted-poster rounded-lg p-3 text-center space-y-1" data-estado="${esc(p.estado)}"${p.id ? ` data-poster="${esc(p.id)}"` : ''}>
             <div class="uvp-wanted-ink text-[10px] font-bold uppercase tracking-widest border-b border-amber-950/35 pb-1">Procurado</div>
             <div class="uvp-wanted-ink text-sm font-bold truncate">${esc(p.name)}</div>
             <div class="text-[10px] opacity-80 truncate">${esc(p.role)}</div>
-            <div class="uvp-wanted-ink text-xs font-bold pt-1 tabular-nums">${typeof fmtBerries === 'function' ? fmtBerries(p.bounty) : p.bounty} B</div>
+            <div class="uvp-wanted-ink text-xs font-bold pt-1 tabular-nums">${typeof fmtBerries === 'function' ? fmtBerries(p.bounty) : p.bounty + ' B$'}</div>
             <div class="text-[9px] uppercase opacity-75">${esc(p.note)}</div>
           </div>
         `).join('')}
@@ -1394,7 +1396,8 @@
       if (poster.querySelector('.uvp-wanted-seal')) return;
       const seal = document.createElement('div');
       seal.className = 'uvp-wanted-seal text-[8px] font-bold uppercase px-1.5 py-0.5 rounded mt-1';
-      seal.textContent = poster.textContent.toLowerCase().includes('capturado') ? 'CAPTURADO' : poster.textContent.toLowerCase().includes('novato') ? 'NOVATO' : 'ATIVO';
+      const estado = poster.dataset.estado || 'ativo';
+      seal.textContent = ({ capturado: 'CAPTURADO', novato: 'NOVATO', suspensa: 'SUSPENSA', morto: 'MORTO' })[estado] || 'ATIVO';
       poster.appendChild(seal);
     });
   }

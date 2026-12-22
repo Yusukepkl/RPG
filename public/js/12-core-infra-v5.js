@@ -152,6 +152,8 @@
     WEATHER_FRONT_CHANGED: ev('UVP_LIVING_WORLD', ['region', 'kind', 'label', 'sinceDay', 'untilDay'], [], 'Uma frente de tempo nova chegou à região do navio.'),
     NATURAL_DISASTER: ev('UVP_LIVING_WORLD', ['region', 'kind', 'name', 'day', 'untilDay'], [], 'Frente extrema (ciclone) fechou os portos de uma região.'),
     FACTION_MOVE_DONE: ev('UVP_LIVING_WORLD', ['actor', 'tipo', 'regiao', 'code', 'publico', 'day'], [], 'Uma facção ou um bando concluiu um passo da agenda (seção 14.3 de faccoes-e-bandos).'),
+    FACTION_STEP_INTERVENED: ev('UVP_LIVING_WORLD', ['actor', 'choice', 'tipo', 'code', 'day'], [], 'O bando ajudou, atrapalhou ou lucrou com um passo de facção na ilha (seção 14.5 de faccoes-e-bandos).'),
+    PRISONER_DELIVERED: ev('UVP_LIVING_WORLD', ['prId', 'name', 'reward', 'code', 'day'], [], 'O bando entregou um preso à Marinha e recebeu o cartaz dele.'),
     STRAW_HAT_MILESTONE: ev('UVP_LIVING_WORLD', ['n', 'title', 'region', 'code', 'day'], [], 'Um marco do Chapéu de Palha aconteceu no relógio do mundo.'),
     NEWS_EDITION_DELIVERED: ev('UVP_LIVING_WORLD', ['edition', 'day', 'region', 'items', 'leadId'], [], 'Uma edição do jornal chegou ao navio (até 6 notícias, metade do mundo).'),
     DEED_RECORDED: ev('UVP_LIVING_WORLD', ['id', 'kind', 'code', 'region', 'witnessed', 'day'], [], 'Ato do bando do jogador registrado (só vira consequência quando alguém viu).'),
@@ -2980,6 +2982,18 @@
     return r.ok ? (r.result || { ok: true }) : { ok: false, reason: r.error || 'Falha na geração procedural de NPC.' };
   }
 
+  /** Molde de facção para o encontro, se a pressão do mundo vivo pesar (null = sorteio de sempre). */
+  function pressureTemplateFor(ctx, o) {
+    const LW = window.UVP_LIVING_WORLD;
+    if (o.pressure === false || !LW || typeof LW.encounterPressureHere !== 'function' || typeof encounterPressurePick !== 'function') return null;
+    const pr = LW.encounterPressureHere();
+    if (!pr.hunt && !Object.keys(pr.heat).length) return null;
+    const pick = encounterPressurePick(pr, makePrng(hashProc32(ctx.contextSeed + '|pressao'))());
+    if (!pick) return null;
+    const sh = typeof FACTION_SHEETS !== 'undefined' ? FACTION_SHEETS.find(x => x.id === pick.facId) : null;
+    return pressureEncounterTemplate(pick, sh ? sh.nome : 'Uma facção', pr.region, ctx.isAtSea);
+  }
+
   function generateEncounter(opts) {
     const o = opts || {};
     const ctx = getProceduralContextSnapshot(Object.assign({}, o, { kind: 'encounter' }));
@@ -2991,8 +3005,11 @@
       // No mar, parte dos encontros é gente comum: barcos de pesca, carga, correio (Pacote N).
       const civil = ctx.isAtSea && typeof rollCivilVessel === 'function' && window.UVP_NPC_ENGINE
         && (o.civil === true || (o.civil !== false && rng() * 100 < NPC_TUNING.civilVesselAtSeaPct));
+      // Pressão do mundo vivo (14.3): caçada ao bando e calor de patrulha podem fazer o encontro ser da
+      // facção. Rolagem com semente própria: quem não tem calor nem caçada sorteia igual a antes.
+      const pressed = civil ? null : pressureTemplateFor(ctx, o);
       if (civil) return generateCivilVesselEncounter(ctx, rng, pw, tx, o);
-      const tpl = ctx.isAtSea ? pickPrng(rng, PROC_SEA_ENCOUNTERS) : pickPrng(rng, PROC_DOCK_ENCOUNTERS);
+      const tpl = pressed || (ctx.isAtSea ? pickPrng(rng, PROC_SEA_ENCOUNTERS) : pickPrng(rng, PROC_DOCK_ENCOUNTERS));
       const id = 'PROC-ENC-' + (ctx.isAtSea ? 'SEA' : ctx.islandCode) + '-' + pw.seq;
       const bg = window.UVP_BACKGROUND_ENGINE
         ? window.UVP_BACKGROUND_ENGINE.enrichEntity(ctx.isAtSea ? 'faction' : 'subplace', {
@@ -3015,6 +3032,8 @@
         islandCode: ctx.isAtSea ? null : ctx.islandCode,
         islandName: ctx.isAtSea ? ('Mar aberto — ' + ctx.sea) : ctx.islandName,
         subPlaceName: ctx.isAtSea ? 'Rota marítima' : (ctx.subPlaceName || 'Cais Principal'),
+        facId: tpl.facId || null,
+        pressure: tpl.pressure || null,
         popInspiration: bg ? bg.popInspiration : '',
         bgHook: bg ? bg.hook : '',
         loreSummary: bg ? bg.loreSummary : '',
