@@ -11,7 +11,7 @@ português do Brasil.
    rode `git merge origin/main`. Se o branch não existir, crie com
    `git switch -c antigravity/textos origin/main`.
 2. Leia `docs/lore/narrador-tom-e-falas.md` (como escrever) e
-   `docs/antigravity-status.md` (onde você parou e recados).
+   `docs/antigravity-status.md`, se existir (onde você parou).
 3. Leia `PROGRESSO.md` se ele já existir na main. Ele diz o que o Claude está fazendo.
 4. Só comece um texto que o Jhon pediu. Se não houver pedido, pergunte a ele.
 
@@ -21,10 +21,11 @@ português do Brasil.
 
 | Lugar | O que pode |
 |---|---|
-| `docs/lore/textos/` | Sua pasta. Todo texto novo nasce aqui: códex, falas de NPC, descrições, boatos |
+| `docs/lore/textos/` | Sua pasta. Todo texto novo nasce aqui: códex, descrições, boatos |
+| `docs/lore/falas-npcs.md` | Falas de NPCs, primeiro pedido do Jhon |
 | `docs/lore/atlas-100-ilhas.md` | Melhorar a prosa das ilhas |
 | `docs/lore/faccoes-e-bandos.md` | Melhorar a prosa das facções e dos bandos |
-| `docs/antigravity-status.md` | Seu diário. Só você escreve nele |
+| `docs/antigravity-status.md` | Seu diário. Só você escreve nele. Se não existir, crie com as partes: Fazendo agora, Pronto esperando revisão, Terminado, Pedidos ao Claude |
 
 Nos dois documentos que já existem, mude só a prosa. Não mude nomes, IDs (`LOC-001`,
 `NPC-004`, `fac-mar`), ranks, números, tabelas, títulos nem a ordem das seções: o jogo
