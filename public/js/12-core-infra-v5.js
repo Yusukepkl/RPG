@@ -2243,12 +2243,12 @@
   if (window.UVP_EVENT_BUS && typeof window.UVP_EVENT_BUS.on === 'function') {
     const onPresenceActorDied = (ev) => {
       const p = (ev && ev.payload) || {};
-      if (p.npcId || p.actorId || p.id) pruneInvalidPresences();
+      if (p.npcId || p.actorId || p.id) uvpRunListenerTx('Presença: morte de ator', ['UVP_LOCATION_PRESENCE_ENGINE'], pruneInvalidPresences);
     };
     // ACTOR_DIED é apelido de NPC_DIED no barramento (UVP_EVENT_ALIASES): um ouvinte basta.
     window.UVP_EVENT_BUS.on('NPC_DIED', onPresenceActorDied, { engine: 'UVP_LOCATION_PRESENCE_ENGINE' });
     window.UVP_EVENT_BUS.on('ISLAND_DESTROYED', () => {
-      pruneInvalidPresences();
+      uvpRunListenerTx('Presença: ilha destruída', ['UVP_LOCATION_PRESENCE_ENGINE'], pruneInvalidPresences);
     }, { engine: 'UVP_LOCATION_PRESENCE_ENGINE' });
   }
 
@@ -3481,15 +3481,16 @@
         state.recruitCandidates = state.recruitCandidates.filter(c => String(c.id || '').toUpperCase() !== deadId);
       }
     };
-    window.UVP_EVENT_BUS.on('NPC_DIED', onProcActorDied, { engine: 'UVP_PROCEDURAL_ENGINE' });
-    window.UVP_EVENT_BUS.on('ISLAND_DESTROYED', (ev) => {
+    window.UVP_EVENT_BUS.on('NPC_DIED', (ev) => uvpRunListenerTx('Procedural: morte de ator', ['UVP_PROCEDURAL_ENGINE'], () => onProcActorDied(ev)), { engine: 'UVP_PROCEDURAL_ENGINE' });
+    const onProcIslandDestroyed = (ev) => {
       const locKey = String(ev && ev.payload && (ev.payload.locId || ev.payload.islandCode) || '').toUpperCase();
       if (!locKey) return;
       const pw = ensureProceduralState();
       if (pw) {
         pw.encounters = pw.encounters.filter(e => String(e.islandCode || '').toUpperCase() !== locKey);
       }
-    }, { engine: 'UVP_PROCEDURAL_ENGINE' });
+    };
+    window.UVP_EVENT_BUS.on('ISLAND_DESTROYED', (ev) => uvpRunListenerTx('Procedural: ilha destruída', ['UVP_PROCEDURAL_ENGINE'], () => onProcIslandDestroyed(ev)), { engine: 'UVP_PROCEDURAL_ENGINE' });
   }
 
   window.UVP_PROCEDURAL_ENGINE = Object.freeze({

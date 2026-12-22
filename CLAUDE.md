@@ -12,6 +12,7 @@
 10. Skills só sob demanda: use a skill `router` para escolher as da tarefa atual e não carregue outras. Projeto web: ignore skills de engine. Índice: `docs/skills-instaladas.md`.
 11. Antes de mexer em vários arquivos, `writing-plans`; antes de dizer que terminou, `verification-before-completion`.
 12. Tipagem estrita (TypeScript sem `any` solto; o mesmo cuidado com os tipos no JS do jogo) e separação clara entre estado do jogo, sistemas (regras) e interface.
+13. Antes de cada commit, `git fetch` e junte a main. O Antigravity escreve em `docs/lore/textos/`, na prosa de `atlas-100-ilhas.md` e `faccoes-e-bandos.md` e em `docs/antigravity-status.md`: não edite esses arquivos (regras em `GEMINI.md`).
 
 Pastas a ignorar (não vasculhar sem motivo): `node_modules/`, `dist/`, `.claude/third_party/`, `.claude/engines/`, `.claude/genres/`, `studio-tests/`, `production/session-logs/`.
 

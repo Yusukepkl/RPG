@@ -5990,7 +5990,8 @@ const ARC1_RULES = Object.freeze({
   /** Horas que cada tipo de ação gasta no relógio (o dia vira à meia-noite pelo relógio único). */
   hoursByAction: Object.freeze({
     default: 3, combat: 1, recruit: 1, social: 2, clue: 3, seek_companion: 3,
-    rest_respiro: 8, voyage_day: 24, arc_rival: 2, arc_treasure: 2, arc_depart: 1, faction_step: 2
+    rest_respiro: 8, voyage_day: 24, arc_rival: 2, arc_treasure: 2, arc_depart: 1, faction_step: 2,
+    arc_voyage: 1, arc_contract: 2, arc_member_deed: 4, arc_prep: 3, arc_climax: 2, arc_escape: 1, arc_rescue: 4, arc_truth: 3
   }),
   /** Maré: duas cheias por dia, cada uma 25 minutos mais tarde que a do ciclo anterior. */
   tide: Object.freeze({ firstHighMinute: 6 * 60, periodMinutes: 745, fullWindowMinutes: 90 }),
@@ -7665,6 +7666,10 @@ const DEED_TYPES = freezeDeep({
   'contrato-cacador': { tipo: null, discreto: true, rep: { 'fac-hun': 10 }, povo: 0, feat: 0, econ: null, marineDefeat: false, verdade: 'O bando de {capitao} cumpriu um contrato de caçador em {ilha}.' },
   'delatar-lacre': { tipo: null, rep: { 'fac-mar': 10, 'fac-gov': 5, 'fac-mn': -40 }, povo: 0, feat: 0, econ: null, marineDefeat: false, verdade: 'O bando de {capitao} delatou uma célula do Lacre em {ilha}.' },
   'mercado-negro': { tipo: null, discreto: true, rep: { 'fac-mn': 3 }, povo: 0, feat: 0, econ: null, marineDefeat: false, verdade: 'O bando de {capitao} comprou no mercado negro de {ilha}.' },
+  'feito-tripulante': { tipo: null, rep: { 'fac-mar': -3 }, povo: 6, feat: 1, econ: null, marineDefeat: false, verdade: '{membro}, do bando de {capitao}, resolveu sem ajuda um problema do porto em {ilha}.' },
+  'resgate-preso': { tipo: 'fuga-prisao', rep: { 'fac-mar': -15, 'fac-gov': -10, 'fac-rev': 5 }, povo: 0, feat: 2, econ: null, marineDefeat: true, verdade: 'O bando de {capitao} tirou um dos seus da cela da Marinha em {ilha}.' },
+  // Clímax do arco 5: o cartaz e a manchete saem do próprio marco (UVP_ARCS), não daqui.
+  'ato-contra-governo': { tipo: null, tag: 'ACT_AGAINST_WG', rep: { 'fac-mar': -30, 'fac-gov': -40, 'fac-rev': 15, 'fac-mn': 5 }, povo: 10, feat: 0, econ: 'guerra', marineDefeat: false, verdade: 'O bando de {capitao} desafiou o Governo Mundial diante de todos em {ilha}.' },
   'arco1-fim': { tipo: 'arco1-fim', rep: {}, povo: 5, feat: 0, econ: null, marineDefeat: false, verdade: 'O bando de {capitao} deixou {ilha} com gente nova a bordo.' }
 });
 
@@ -8356,4 +8361,328 @@ function pressureEncounterTemplate(pick, facName, region, atSea) {
   const role = hunt ? 'Caçada declarada ao bando do capitão' : 'Gente da facção de olho em quem chega';
   const kind = pick.facId === 'fac-mar' ? 'marinha' : hunt ? 'combate' : 'faccao';
   return { title, role, threat, kind, facId: pick.facId, pressure: pick.kind };
+}
+
+// =========================================================
+// ARCOS 2 A 5, CATÁSTROFE E SUPERNOVAS (Pacote A5)
+// docs/lore/arcos-2-a-5-e-a-catastrofe.md. Aqui ficam só dados e contas puras; quem lê e grava o
+// estado é o UVP_ARCS (módulo 11). Texto próprio do jogo: a prosa não leva número nem código.
+// =========================================================
+
+/** Botões de ajuste dos arcos (seção 8.3) e do ritmo do diretor. */
+const ARC_TUNING = freezeDeep({
+  SUPERNOVA_THRESHOLD: 100000000,
+  ARC3_MAX_DAYS: 40,
+  ARC5_MAX_DAYS_IN_PARADISE: 90,
+  k_rank: 8000000,
+  k_feito: 3000000,
+  peso: { capitao: 1, bracoDireito: 0.8, terceiro: 0.65 },
+  EVIDENCE_COUNT: 2,
+  /** O capitão fica acima do membro mais caro por esta margem. */
+  captainMargin: 1.1,
+  /** Cartaz dos outros tripulantes depois da catástrofe: multiplica o atual ou nasce neste valor. */
+  otherCrewMult: 1.5,
+  otherCrewFirstPoster: 5000000,
+  /** Quem do bando não é Supernova (e todos, antes do arco 5) para aqui, abaixo do limiar. */
+  belowThreshold: 99000000,
+  /** Menos gente viva que isto (capitão incluído) segura a catástrofe. */
+  minCrewAlive: 3,
+  /** Primeira metade do Paraíso e arquipélago de passagem, pelo número da ilha na Grand Line. */
+  paradiseHalfPos: 200,
+  passagePos: [380, 400],
+  /** O marco 15 do Chapéu de Palha e a catástrofe nunca caem na mesma ilha nesta janela de dias. */
+  strawHatMilestone: 15,
+  strawHatGuardDays: 7,
+  /** Cenas entre duas sementes, entre dois convites de viagem e entre dois convites de tripulante. */
+  seedEveryScenes: 2,
+  voyageHintEveryScenes: 2,
+  memberDeedEveryScenes: 3,
+  recruitEveryScenes: 2,
+  /** Cenas da escalada; se ninguém joga cena, a catástrofe vem depois destes dias. */
+  escalationScenes: 2,
+  escalationMaxDays: 3,
+  maxPrep: 3,
+  victims: [40, 160],
+  savedPctPerPrep: 0.22,
+  /** Fuga (C7): desgaste do casco, dias de ferimento e chance de captura pela relação com a rival. */
+  escape: {
+    hullWear: { aliada: 8, rival: 16, inimiga: 24 }, injuryDays: [2, 5],
+    capturePct: { aliada: 0, rival: 35, inimiga: 70 }, captureMinCrew: 5, stormExtraWear: 8
+  },
+  huntDays: 30,
+  blockadeDays: 5,
+  echoAfterDays: 3,
+  memberDeedPct: { base: 75, perRank: 15, min: 35, max: 95 },
+  rescuePct: { base: 60, perMember: 5, min: 60, max: 90 },
+  truthCluesNeeded: 4,
+  witnessClueWeight: 2
+});
+
+/** Os arcos do diretor (seção 8.2). `fixed` só no arco 5: os outros nunca travam nem forçam. */
+const ARC_DEFS = freezeDeep([
+  { id: 'arc2', codexId: 'ARC-002', name: 'Bandeira própria', fixed: false, regions: ['East Blue', 'West Blue', 'North Blue', 'South Blue'], seeds: ['S2-a', 'S2-b'],
+    question: 'Este grupo é um bando de verdade?', objective: 'Levar o bando até a Grand Line com a própria bandeira.',
+    summary: 'O bando navega pelos Blues com bandeira própria e gente nova a bordo.' },
+  { id: 'arc3', codexId: 'ARC-003', name: 'O mar que mata', fixed: false, regions: ['Grand Line', 'Ilhas do Céu'], seeds: ['S3-a', 'S3-b'],
+    question: 'O bando sobrevive onde o mar e o clima matam?', objective: 'Atravessar a primeira metade da Grand Line com o navio inteiro.',
+    summary: 'Na entrada da Grand Line, cada erro custa o navio.' },
+  { id: 'arc4', codexId: 'ARC-004', name: 'A geração que assusta o mundo', fixed: false, regions: ['Grand Line', 'Ilhas do Céu'], seeds: ['S4-a', 'S4-b'],
+    question: 'Quem é o bando entre os jovens que estão chegando?', objective: 'Chegar ao arquipélago de passagem, antes da Ilha dos Homens-Peixe.',
+    summary: 'Os bandos jovens navegam para o mesmo arquipélago, e o jornal começa a contar cartazes.' },
+  { id: 'arc5', codexId: 'ARC-005', name: 'A culpa', fixed: true, regions: [], seeds: [],
+    question: 'O que o bando faz quando o mundo decide que a culpa é dele?', objective: 'Sair vivo do lugar que o mundo inteiro diz que o bando destruiu.',
+    summary: 'Uma tragédia, uma manchete pronta e um bando com a culpa nas costas.' }
+]);
+
+/** Marcos do arco 5 (seção 5.1). */
+const ARC5_MILESTONES = freezeDeep([
+  { id: 'C1', label: 'A catástrofe' }, { id: 'C2', label: 'O jornal culpa o bando' }, { id: 'C3', label: 'O ato do capitão contra o Governo' },
+  { id: 'C4', label: 'Três cartazes novos' }, { id: 'C5', label: 'O bando na Pior Geração' }, { id: 'C6', label: 'O mundo reage' },
+  { id: 'C7', label: 'A fuga' }, { id: 'C8', label: 'A verdade escondida' }
+]);
+
+/**
+ * Tipos de catástrofe (seção 5.4). `weights` soma quando o fato existe na história da partida.
+ * peace: como o lugar é antes; signs: sinais da escalada; event: o momento; official: manchete do
+ * Governo; crime: o texto do cartaz; proof: o que cada fato real vira na boca do conspirador.
+ */
+const CATASTROPHE_TYPES = freezeDeep([
+  { id: 'navio-arsenal', label: 'Navio-arsenal', structure: 'um navio-arsenal do Governo ancorado no porto', links: ['MYS-005'],
+    weights: { contrato: 3, artilheiro: 2, inventor: 2 },
+    peace: 'Um navio-arsenal do Governo recebe visitas no porto de {ilha}, com bandeirinhas nos canhões e fila de criança.',
+    signs: ['À noite, barris descem do navio-arsenal sem lanterna e sem registro.', 'A guarda do navio-arsenal muda antes da hora, e os novos não conhecem o porto.', 'Alguém pintou de novo o lacre dos paióis. A tinta ainda está fresca.'],
+    event: 'O navio-arsenal explode no porto. O clarão chega antes do som, e o som leva os telhados da orla.',
+    official: 'TRAGÉDIA EM {ilha}: navio-arsenal explode, e {bando} é apontado como culpado', crime: 'Explodiu o navio-arsenal de {ilha}.',
+    mystery: 'Quem explodiu o navio-arsenal de {ilha}?', truth: 'mandou esvaziar os paióis à noite e acendeu o resto', debris: 'a orla em chamas' },
+  { id: 'selo-rompido', label: 'Selo rompido', structure: 'um selo antigo sob a praça', links: ['MYS-001'],
+    weights: { energia_amaldicoada: 3, seladorOuExorcista: 3 },
+    peace: 'Em {ilha}, a festa do selo enche a praça: todo ano o povo põe flores na pedra antiga que ninguém pode mover.',
+    signs: ['As flores em volta da pedra antiga secam numa noite só.', 'Homens de luva branca medem a pedra da praça de madrugada.', 'Uma rachadura nova corta a pedra, e o gado da ilha não dorme mais.'],
+    event: 'A pedra da praça se parte ao meio. O que estava embaixo sobe em silêncio e toma a rua inteira.',
+    official: 'HORROR EM {ilha}: selo antigo é rompido, e {bando} é apontado como culpado', crime: 'Rompeu o selo antigo de {ilha}.',
+    mystery: 'Quem rompeu o selo de {ilha}?', truth: 'mandou quebrar a pedra por baixo, pelo túnel velho', debris: 'a praça tomada por sombras' },
+  { id: 'emissario-morto', label: 'Emissário morto', structure: 'um palanque montado para um emissário do Conselho Mundial', links: ['NPC-004'],
+    weights: { choque: 3, atirador: 3 },
+    peace: '{ilha} pinta as fachadas: um emissário do Conselho Mundial vem assinar uma trégua no palanque da praça.',
+    signs: ['Um telhado com vista para o palanque foi alugado por alguém sem nome.', 'A escolta do emissário recebe ordem de olhar para o lado errado.', 'O palanque foi virado de noite, de frente para as janelas altas.'],
+    event: 'No meio do discurso, o emissário cai do palanque. A praça corre, os portões fecham, e as ruas esmagam quem não achou saída.',
+    official: 'LUTO EM {ilha}: emissário do Conselho é morto, e {bando} é apontado como culpado', crime: 'Matou o emissário do Conselho Mundial em {ilha}.',
+    mystery: 'Quem matou o emissário em {ilha}?', truth: 'alugou o telhado e pagou o atirador', debris: 'a praça pisoteada' },
+  { id: 'ilha-que-cai', label: 'Ilha que cai', structure: 'os pilares velhos que seguram metade da ilha', links: ['EVT-008', 'MYS-002'],
+    weights: { carpinteiro: 3, inventor: 2, ruina: 2 },
+    peace: 'Metade de {ilha} fica de pé sobre pilares velhos, e o povo se orgulha disso: tem mercado, escola e varal lá em cima.',
+    signs: ['Pó de pedra cai dos pilares nas horas em que ninguém deveria estar lá.', 'Os homens da manutenção foram dispensados, com pagamento adiantado.', 'Um dos pilares tem marca nova de broca, coberta com cal.'],
+    event: 'Um pilar cede, depois outro. A parte alta da cidade inclina devagar e escorrega para o mar.',
+    official: 'DESASTRE EM {ilha}: pilares são sabotados, e {bando} é apontado como culpado', crime: 'Derrubou os pilares de {ilha}.',
+    mystery: 'Quem derrubou os pilares de {ilha}?', truth: 'dispensou os vigias e mandou furar os pilares', debris: 'meia cidade dentro da água' },
+  { id: 'prisao-aberta', label: 'Prisão aberta', structure: 'uma prisão de passagem cheia de gente perigosa', links: ['EVT-003'],
+    weights: { soltou: 4, choque: 2 },
+    peace: 'A prisão de passagem de {ilha} fica no alto do morro. Embaixo, a feira vende pão para os guardas e ninguém pensa muito nisso.',
+    signs: ['As chaves da prisão mudaram de mão duas vezes no mesmo dia.', 'Os guardas mais velhos ganharam folga, todos juntos.', 'No alto do morro, um portão bate a noite inteira, como se não tivesse tranca.'],
+    event: 'Os portões do morro abrem todos de uma vez. Quem desce não quer liberdade: quer a cidade.',
+    official: 'TERROR EM {ilha}: prisão é arrombada, e {bando} é apontado como culpado', crime: 'Abriu a prisão de {ilha} e soltou os presos sobre a cidade.',
+    mystery: 'Quem abriu a prisão de {ilha}?', truth: 'recolheu as chaves e deu folga aos guardas', debris: 'as ruas saqueadas' },
+  { id: 'arma-de-teste', label: 'Arma de teste', structure: 'um laboratório do Governo no morro', links: ['MYS-008'],
+    weights: { alquimia: 3, inventor: 3 },
+    peace: 'Em {ilha}, o laboratório do Governo no morro dá emprego para metade da vila. Ninguém pergunta o que ele faz.',
+    signs: ['O laboratório manda embora os ajudantes e fica com as luzes acesas.', 'Os bichos do morro descem para a praia, todos no mesmo dia.', 'Um zumbido baixo sai do morro e faz tremer a água dos copos.'],
+    event: 'Uma linha de luz sai do morro e passa pela vila. Onde ela passou não há mais vila.',
+    official: 'VILA SOME EM {ilha}: arma roubada é disparada, e {bando} é apontado como culpado', crime: 'Disparou uma arma proibida contra {ilha}.',
+    mystery: 'Quem disparou a arma de {ilha}?', truth: 'mandou apontar a arma para a vila, para ver se funcionava', debris: 'um vazio no lugar da vila' }
+]);
+
+/** O que o conspirador faz com cada fato real do bando (seção 6.6). {fato} é a verdade. */
+const EVIDENCE_TWISTS = freezeDeep({
+  contrato: 'O serviço que o bando aceitou para {lugar} aparece no inquérito como parte do crime.',
+  choque: 'O choque com a Marinha em {lugar} vira "ensaio" do ataque.',
+  morte: 'A morte de quem investigava o bando em {lugar} vira "queima de arquivo".',
+  feito: 'O que o bando fez em {lugar} vira prova de que "essa gente resolve tudo na força".',
+  chegada: 'O registro do porto prova que o bando esteve em {lugar} e "estudou as saídas".'
+});
+
+/** Contratos envenenados (S3-a). {destino} é a ilha da entrega. */
+const ARC_CONTRACTS = freezeDeep([
+  { id: 'carga', title: 'Escolta de carga selada', offer: 'Um despachante de fala mansa oferece um serviço: levar caixotes lacrados até {destino}. Ele paga bem e não gosta de pergunta.', done: 'Em {destino}, os caixotes descem calados. Quem recebe confere o lacre, não o conteúdo.' },
+  { id: 'mapa', title: 'Entrega de plantas antigas', offer: 'Uma escrivã sem crachá pede que um tubo de plantas chegue a {destino}. Diz que é papel velho, e segura o tubo com as duas mãos.', done: 'Em {destino}, o tubo troca de mão dentro de uma capela vazia. Ninguém pede recibo.' },
+  { id: 'pessoa', title: 'Passagem para um engenheiro', offer: 'Um homem de mala pesada quer passagem até {destino}. Alguém já pagou por ele, e ele não sabe dizer quem.', done: 'Em {destino}, o engenheiro desce sem se despedir. Há uma carroça do Governo esperando.' }
+]);
+
+/** O que a testemunha viu (S3-b). Fica só no estado e na verdade do códex até o bando perguntar. */
+const WITNESS_SIGHTS = Object.freeze([
+  'viu {conspirador} apertar a mão de um contrabandista que a própria Marinha procura',
+  'ouviu {conspirador} combinar a data de um desastre como quem marca um jantar',
+  'viu {conspirador} queimar uma folha de registro e guardar outra no lugar'
+]);
+
+/** Conspirador (seção 6.1): motivos, lados com cargos que sobem e quem do banco serve. */
+const CONSPIRATOR_DATA = freezeDeep({
+  motives: [
+    { id: 'cargo', text: 'subir de cargo a cada crise que resolve' }, { id: 'verba', text: 'provar que a região precisa de mais navios e mais verba' },
+    { id: 'vinganca', text: 'se vingar dos piratas que afundaram o primeiro navio dele' }, { id: 'fe', text: 'dar ao povo um inimigo que o faça obedecer' }
+  ],
+  sides: [
+    { id: 'marinha', ladder: ['Capitão de patrulha da Marinha', 'Comodoro da Marinha', 'Contra-almirante da Marinha'], classes: ['combatente', 'vigia'] },
+    { id: 'governo', ladder: ['Fiscal do Governo Mundial', 'Inspetor-chefe do Governo Mundial', 'Comissário do Governo Mundial'], classes: ['especialista', 'vigia'] }
+  ],
+  bank: [{ id: 'ANT-01', motives: ['verba', 'cargo'], ladder: ['Comodoro da Marinha em inspeção', 'Comodoro da Marinha com poder de emergência', 'Comodoro da Marinha no comando da região'] }],
+  first: ['Atento demais para uma ronda comum: anota o nome de cada barco e o rosto de cada capitão.', 'Cobra a taxa do porto com educação e guarda uma cópia de cada recibo.', 'Conduz um julgamento na praça e, no fim, pergunta de onde veio o navio do bando.']
+});
+
+/**
+ * Saídas do clímax (seção 6.5). Todas são atos contra o Governo. `nouns`: alcunha por jeito da
+ * classe (luta, mar, oficio, cuidado). `types`: em quais catástrofes a saída faz sentido.
+ */
+const ARC_CLIMAX_ACTS = freezeDeep([
+  { id: 'enfrentar', label: 'Enfrentar {conspirador} na frente de todos', types: null, deed: 'bateu em {conspirador} diante da ilha inteira',
+    prose: 'O capitão atravessa a fumaça e bate de frente com {conspirador}. A ilha inteira vê a farda no chão.',
+    nouns: { luta: 'Derruba-Patente', mar: 'Racha-Convés', oficio: 'Quebra-Medalha', cuidado: 'Afronta-Farda' } },
+  { id: 'tirar-civis', label: 'Levar embora quem o Governo ia deixar para trás', types: null, deed: 'encheu o navio com a gente que o Governo abandonou',
+    prose: 'O capitão manda baixar todas as pranchas. O navio enche de gente que os soldados tinham ordem de deixar.',
+    nouns: { luta: 'Rouba-Cidade', mar: 'Leva-Porto', oficio: 'Carrega-Ruas', cuidado: 'Arrasta-Multidão' } },
+  { id: 'destruir-prova', label: 'Queimar o arquivo com as provas forjadas', types: ['navio-arsenal', 'emissario-morto', 'prisao-aberta', 'arma-de-teste'], deed: 'pôs fogo no arquivo do Governo',
+    prose: 'O capitão entra no arquivo do posto e sai com o prédio aceso nas costas. Papel do Governo cai na água como neve.',
+    nouns: { luta: 'Queima-Arquivo', mar: 'Apaga-Rota', oficio: 'Derrete-Selo', cuidado: 'Rasga-Processo' } },
+  { id: 'gritar-verdade', label: 'Subir no lugar mais alto e contar o que viu', types: ['selo-rompido', 'emissario-morto', 'ilha-que-cai', 'arma-de-teste', 'prisao-aberta'], deed: 'acusou o Governo do alto da torre, para a ilha inteira ouvir',
+    prose: 'O capitão sobe até o sino e grita o nome de {conspirador}. Por um instante, até os soldados escutam.',
+    nouns: { luta: 'Boca de Canhão', mar: 'Voz de Temporal', oficio: 'Língua de Bigorna', cuidado: 'Praga de Praça' } },
+  { id: 'furar-cerco', label: 'Quebrar o bloqueio naval pela frente', types: null, deed: 'atravessou o bloqueio da Marinha pela frente',
+    prose: 'O capitão aponta a proa para a corrente do bloqueio e não desvia. Os cascos do Governo é que saem da frente.',
+    nouns: { luta: 'Fura-Cerco', mar: 'Vira-Bloqueio', oficio: 'Rompe-Corrente', cuidado: 'Some-na-Barra' } },
+  { id: 'fuga-custodia', label: 'Entregar-se para o bando sair', types: null, custody: true, deed: 'quebrou a custódia do Governo e saiu andando',
+    prose: 'O capitão estende os pulsos, e as algemas fecham. No meio do cais, ele entende que ninguém ia soltar o bando. As algemas não chegam ao navio-prisão.',
+    nouns: { luta: 'Sem Algema', mar: 'Escorrega-Grade', oficio: 'Lima-Corrente', cuidado: 'Cela Vazia' } }
+]);
+
+/** Jeito de cada classe na alcunha e o complemento pela afinidade do capitão. */
+const NICKNAME_GROUP_BY_CLASS = Object.freeze({
+  capitao: 'luta', combatente: 'luta', artilheiro: 'luta', navegador: 'mar', timoneiro: 'mar', vigia: 'mar',
+  inventor: 'oficio', carpinteiro: 'oficio', cozinheiro: 'oficio', medico: 'cuidado', musico: 'cuidado', especialista: 'cuidado'
+});
+const NICKNAME_EPITHET_BY_AFFINITY = Object.freeze({
+  haki: 'da Vontade de Ferro', chakra: 'dos Mil Selos', energia_amaldicoada: 'da Maldição', mana: 'do Grimório', reiatsu: 'da Lâmina Espiritual', nen: 'do Juramento',
+  respiracao: 'do Fôlego Longo', ki: 'do Punho Aceso', ferro_negro: 'do Ferro Negro', alquimia: 'da Troca', fator_mutante: 'do Sangue Desperto', arsenal_vigilante: 'da Capa Escura'
+});
+
+/** Preparos da escalada: cada um salva mais gente depois, nenhum impede a catástrofe. */
+const ARC_PREP_ACTIONS = freezeDeep([
+  { id: 'avisar', label: 'Avisar as famílias para dormirem longe daqui', prose: 'De porta em porta, o bando convence quem consegue. Umas janelas se apagam, umas trouxas saem pela trilha.' },
+  { id: 'vigiar', label: 'Vigiar o lugar durante a noite', prose: 'O bando passa a noite no escuro e aprende o caminho das rondas. Agora sabe por onde tirar gente.' },
+  { id: 'seguir', label: 'Seguir quem anda fazendo hora extra', prose: 'O rastro acaba num portão do Governo. O bando não entra, mas marca a saída mais curta até o cais.' }
+]);
+
+/** Nomes canônicos que entram na Pior Geração pelos próprios marcos (seção 5.6). */
+const WORST_GENERATION_CANON = freezeDeep([
+  { bankId: 'CAN-MONKEY-D-LUFFY', fromMilestone: 13 }, { bankId: 'CAN-RORONOA-ZORO', fromMilestone: 13 },
+  { bankId: 'CAN-TRAFALGAR-LAW', fromMilestone: 14 }, { bankId: 'CAN-EUSTASS-KID', fromMilestone: 14 }
+]);
+
+/** Troca {campos} de um texto dos arcos. Campo sem valor vira vazio. */
+function arcText(tpl, fields) {
+  const f = fields || {};
+  return String(tpl || '').replace(/\{(\w+)\}/g, (m, k) => (f[k] === undefined || f[k] === null ? '' : String(f[k])));
+}
+
+/** Número da ilha dentro do mar (GL-390 → 390). */
+function islandPosition(code) {
+  return Number(String(code || '').split('-')[1]) || 0;
+}
+
+/** A ilha é do arquipélago de passagem? (não conta ilha que ainda é só boato) */
+function isPassageIsland(isl) {
+  if (!isl || !/^GL-/.test(String(isl.code)) || isl.rumorOnly) return false;
+  const p = islandPosition(isl.code);
+  return p >= ARC_TUNING.passagePos[0] && p <= ARC_TUNING.passagePos[1];
+}
+
+/** O marco 15 do Chapéu de Palha cai nesta ilha perto deste dia? */
+function clashesWithStrawHat(code, day, seed) {
+  return strawHatSchedule(seed).some(m => m.n === ARC_TUNING.strawHatMilestone && m.code === code && Math.abs(m.day - Number(day)) <= ARC_TUNING.strawHatGuardDays);
+}
+
+/** Palco da catástrofe (S4-b): uma ilha da passagem pela semente, nunca a do marco 15. */
+function pickPassageStage(seed) {
+  const avoid = strawHatSchedule(seed).filter(m => m.n === ARC_TUNING.strawHatMilestone).map(m => m.code);
+  const pool = islandsOfRegion('Grand Line').filter(i => isPassageIsland(i) && !avoid.includes(i.code));
+  return pool.length ? pool[npcHash32('arco5-palco|' + seed) % pool.length] : null;
+}
+
+/**
+ * Sorteia o tipo de catástrofe pela semente, pesado pela história da partida.
+ * @param {string} seed
+ * @param {Object<string, boolean>} facts chaves de CATASTROPHE_TYPES[].weights que são verdade
+ * @returns {object} o tipo (entrada de CATASTROPHE_TYPES)
+ */
+function generateCatastrophe(seed, facts) {
+  const f = facts || {};
+  const weights = {};
+  CATASTROPHE_TYPES.forEach(t => { weights[t.id] = 2 + Object.keys(t.weights).reduce((s, k) => s + (f[k] ? t.weights[k] : 0), 0); });
+  const id = npcPickWeighted(npcRng('arco5-tipo|' + seed), weights);
+  return CATASTROPHE_TYPES.find(t => t.id === id);
+}
+
+/**
+ * Provas forjadas (6.6): escolhe fatos reais e diz o que viram. Contrato e morte pesam mais; a
+ * chegada no porto é o último recurso (jogador pacífico).
+ * @param {Array<{id: string, kind: string, text: string, place: string, causeId?: string}>} facts
+ */
+function forgeEvidence(facts, seed, count) {
+  const order = ['contrato', 'morte', 'choque', 'feito', 'chegada'];
+  const n = Math.max(1, Math.min(3, Number(count) || ARC_TUNING.EVIDENCE_COUNT));
+  return (facts || []).slice()
+    .sort((a, b) => order.indexOf(a.kind) - order.indexOf(b.kind) || npcHash32(seed + '|prova|' + a.id) - npcHash32(seed + '|prova|' + b.id) || String(a.id).localeCompare(String(b.id)))
+    .slice(0, n)
+    .map(x => ({ factId: x.id, causeId: x.causeId || null, kind: x.kind, truth: x.text, rumor: pro50DistortRumor(x.text, 2), proof: arcText(EVIDENCE_TWISTS[x.kind] || EVIDENCE_TWISTS.chegada, { lugar: x.place }) }));
+}
+
+/**
+ * Quem são o braço direito e o terceiro nome (6.3 e 6.4), pelos feitos públicos.
+ * @param {Array<{id: string, classId: string, rightHand?: boolean}>} members tripulantes vivos e livres
+ * @param {Object<string, number>} feats feitos públicos por id
+ * @returns {{rightHand: (object|null), third: (object|null), tied: object[]}} `tied`: empate pelo terceiro lugar
+ */
+function rankPublicDeeds(members, feats) {
+  const f = feats || {};
+  const score = (m) => Number(f[m.id]) || 0;
+  const list = (members || []).slice().sort((a, b) => score(b) - score(a) || String(a.id).localeCompare(String(b.id)));
+  const rightHand = list.find(m => m.rightHand) || list.find(m => m.classId === 'combatente') || list[0] || null;
+  const rest = list.filter(m => m !== rightHand);
+  const third = rest[0] || null;
+  const tied = third ? rest.filter(m => score(m) === score(third)) : [];
+  return { rightHand, third, tied: tied.length > 1 ? tied : [] };
+}
+
+/** Recompensa de um Supernova (6.7), já em milhões redondos e nunca abaixo do limiar. */
+function supernovaBounty(m, peso) {
+  const T = ARC_TUNING;
+  const base = 3 * (Number(m.bounty) || 0) + T.k_rank * (Math.max(0, rankIndex(m.rank)) + 1) + T.k_feito * (Number(m.feats) || 0);
+  return Math.round(Math.max(T.SUPERNOVA_THRESHOLD, base * peso) / 1000000) * 1000000;
+}
+
+/**
+ * Os cartazes depois da catástrofe: três acima do limiar, o capitão no topo, o resto abaixo.
+ * @param {{captain: object, rightHand: object, third: object, others?: object[]}} group cada um {id, bounty, rank, feats}
+ */
+function supernovaBounties(group) {
+  const T = ARC_TUNING;
+  // Alguém dos três pode ter morrido entre o ato e o cartaz: quem falta não ganha valor.
+  const right = group.rightHand ? supernovaBounty(group.rightHand, T.peso.bracoDireito) : 0;
+  const third = group.third ? supernovaBounty(group.third, T.peso.terceiro) : 0;
+  const top = Math.max(right, third);
+  let cap = supernovaBounty(group.captain, T.peso.capitao);
+  if (cap <= top) cap = Math.ceil(top * T.captainMargin / 1000000) * 1000000;
+  const others = (group.others || []).map(o => ({ id: o.id, bounty: roundBounty(Math.min(T.belowThreshold, (Number(o.bounty) || 0) > 0 ? Math.max(o.bounty, o.bounty * T.otherCrewMult) : T.otherCrewFirstPoster)) }));
+  return { captain: cap, rightHand: right, third, others };
+}
+
+/** Alcunha que o Governo escreve no cartaz: o ato, o jeito da classe e a afinidade (6.5). */
+function climaxNickname(actId, classId, affinityId) {
+  const act = ARC_CLIMAX_ACTS.find(a => a.id === actId) || ARC_CLIMAX_ACTS[0];
+  const noun = act.nouns[NICKNAME_GROUP_BY_CLASS[classId] || 'luta'];
+  const ep = NICKNAME_EPITHET_BY_AFFINITY[affinityId];
+  return ep ? noun + ' ' + ep : noun;
+}
+
+/** Saídas do clímax que cabem neste tipo de catástrofe. */
+function climaxActsFor(typeId) {
+  return ARC_CLIMAX_ACTS.filter(a => !a.types || a.types.includes(typeId));
 }
