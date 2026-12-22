@@ -109,13 +109,13 @@ obra original.
 ### 5.2 Clãs de Selos & Névoa Costeira
 
 - **Vigia de arquipélago (aviso):** "Na névoa daqui, quem pisa sem guia acorda sem bolsa — ou não acorda. Fiquem na linha das lanternas."
-- **Escrevente de pergaminhos (atrito):** "Tinta de selo não se vende a forasteiro sem aval dos anciões. Quer comprar? Traga um nome que a vila respeite."
+- **Escrevente de pergaminhos (atrito):** "Tinta de selo não se vende a forasteiro sem aval dos anciões. Pra comprar, traga um nome que a vila respeite."
 - **Figura conhecida — Kakashi Hatake (Grand Line, rank S):** *Fecha o livrinho devagar, sem tirar o olho descoberto do cais.* "Se vocês só vieram comprar mantimento, ótimo. Se vieram atrás do pergaminho, chegaram atrasados."
 
 ### 5.3 Conventos de Barreiras & Votos
 
 - **Zelador de santuário (aviso):** "Depois que o sino bate, ninguém grita na rua. Barulho de medo engorda o que ronda os becos."
-- **Feiticeira de contrato (atrito):** "A Marinha paga pra gente limpar o cais e finge que não viu nada. Vocês querem proteção de graça? Escolheram a ilha errada."
+- **Feiticeira de contrato (atrito):** "A Marinha paga pra gente limpar o cais e finge que não viu nada. Quem quer proteção de graça escolheu a ilha errada."
 - **Figura conhecida — Kento Nanami (Grand Line, rank A):** *Confere o relógio de pulso e afrouxa a gravata.* "Faltam vinte minutos pro fim do meu expediente. Resolvam isso depressa ou eu passo a cobrar hora extra."
 
 ### 5.4 Reinos de Grimórios & Torres
@@ -128,7 +128,7 @@ obra original.
 
 - **Coveiro de afogados (aviso):** "Não pise nas pedras molhadas do cais velho. Os mortos da tempestade ainda cobram passagem de quem passa correndo."
 - **Discípulo de dojô (atrito):** "Aço comprado em feira serve pra cortar corda. Se não sabe o peso do que carrega, não desembainha na frente do mosteiro."
-- **Figura conhecida — Kisuke Urahara (East Blue, escondido, rank SS):** *Ajeita o chapéu listrado atrás do balcão cheio de tralha.* "Ah, isso aí? Só um amuleto velho pra espantar ferrugem. Não recomendo abrir antes de sair da ilha."
+- **Figura conhecida — Kisuke Urahara (East Blue, escondido, rank SS):** *Ajeita o chapéu listrado atrás do balcão cheio de tralha.* "Ah, isso aí é só um amuleto velho pra espantar ferrugem. Não recomendo abrir antes de sair da ilha."
 
 ### 5.6 Guildas de Caçadores & Contratos
 
@@ -157,7 +157,7 @@ obra original.
 ### 5.10 Oficinas da Troca Equivalente
 
 - **Operária de mina (aviso):** "Não encosta nos riscos de giz no chão da oficina. Uma linha borrada ontem arrancou metade do telhado."
-- **Mecânico de porto (atrito):** "Tudo cobra troca, amigo. Quer o guindaste pronto hoje? Me arruma cobre limpo e tira o fiscal do meu pé."
+- **Mecânico de porto (atrito):** "Tudo cobra troca, amigo. Guindaste pronto hoje custa cobre limpo e o fiscal longe do meu pé."
 - **Figura conhecida — Winry Rockbell (South Blue, civil):** *Já tá com a chave inglesa apoiada no ombro.* "Se você mergulhou essa junta na água salgada sem passar óleo, nem senta na cadeira antes de pedir desculpa."
 
 ### 5.11 Atóis dos Despertos & Linhagem Rara
