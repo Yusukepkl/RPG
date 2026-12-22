@@ -38,24 +38,24 @@
       "size": 70033
     },
     "public/js/07-narrative-engine.js": {
-      "sha256": "8fc54dd45ea83454667450f10f0edce88e0e123e2a504a4fdf76d5b183e902fb",
-      "size": 94838
+      "sha256": "226b2ebbc12fee906c556c1cb36fbf1bf890d5b918da5465a519fd63a2ab0441",
+      "size": 104127
     },
     "public/js/08-ui-renderers.js": {
-      "sha256": "4a8a2bea80446bbecf64961f326d229d0177fdfbdc07d75ac0f7d8a5c7659138",
-      "size": 361276
+      "sha256": "9e2a7bd21d40ea39fae726b25239ba29ab01abb10bb82f945496f75bbe84fa40",
+      "size": 365958
     },
     "public/js/09-hubs-and-architecture.js": {
-      "sha256": "91994afdc6df60643b6997407e5859ddedf316fed6bbfa1db1a193270207d842",
-      "size": 518211
+      "sha256": "662c22ab576ad2cd538ee0b566a52eec0c4856af19fe2c3e95e318466a5755e6",
+      "size": 518681
     },
     "public/js/10-app-bootstrap.js": {
       "sha256": "88c8b8d5d33ad5b4ae4955a2fbe5615ac2f54c3f4a89b037f9bd88c5b799a12f",
       "size": 7544
     },
     "public/js/11-expansion-engines-v6.js": {
-      "sha256": "4daf47e7fc39f3698a0701bc9e7d15c752f8d8a97e1ebd1f9a04f282cd07087f",
-      "size": 432947
+      "sha256": "f034f8442a8701d1785ae60a98dda9011b647cc8373f73b204f2ec4e4ae039da",
+      "size": 433499
     },
     "public/js/12-core-infra-v5.js": {
       "sha256": "2d7051a73c4ab236819fff9f2ee9d01956fa5391b48d715b0c542dc54beb028b",

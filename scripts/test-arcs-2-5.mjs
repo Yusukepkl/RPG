@@ -601,5 +601,113 @@ t('ARCS-28: toda escrita dos arcos passa por transação; falha no clímax não 
   assert.deepEqual(r, { failed: true, same: true, still: true });
 });
 
+
+// ---- Etapa 4: cena, narrador e telas ----
+
+/** Joga só pelas opções da cena (como o jogador), com uma ordem de preferência por tipo de ação. */
+const PLAY = `(pri, max, stop) => {
+  renderAll = function () {}; updateHeader = function () {};
+  const log = [];
+  for (let i = 0; i < max; i++) {
+    const opts = (state.currentScene && state.currentScene.options) || []; let o = null;
+    for (const p of pri) { o = opts.find(x => x.engineAction && (x.engineAction.type === p || x.id.includes(p))); if (o) break; }
+    o = o || opts.find(x => !x.engineAction || x.engineAction.type !== 'combat') || opts[0];
+    const n = state.meta.sceneNumber;
+    const r = advanceScene(o.label, o.outcome, Object.assign({}, o, { silentRender: true, expectedSceneNumber: n, idempotencyKey: 'fluxo-' + n }));
+    const s = state.currentScene; const a = state.enginesV6.arcs;
+    log.push({ n, type: o.engineAction ? o.engineAction.type : '', id: o.id, ok: !r || r.ok !== false, arc: a.current, phase: a.phase, day: state.worldDay, moment: s.arcMoment || null, premise: s.premise, notes: s.mechanicalNotes || [],
+      arcs: s.options.filter(x => x.id.includes('-arcos-')).map(x => ({ id: x.id, type: x.engineAction.type, texts: [x.label, x.rumo, x.risco, x.preco, x.outcome] })), total: s.options.length, paragraphs: s.paragraphs.map(p => p.speaker + ': ' + p.text) });
+    if (stop(a, s)) break;
+  }
+  return log;
+}`;
+const STORY = `['arc_climax', 'arc_third', 'arc_escape', 'arc_rescue', 'arc_contract', 'arc_prep', 'voyage_day', 'arc_voyage', 'arc_member_deed']`;
+
+['fluxo-a', 'fluxo-b', 'fluxo-c'].forEach((seed, i) => t('ARCS-' + (29 + i) + ': a história inteira jogada só pelas opções da cena (semente ' + seed + ')', () => {
+  const r = run(bootArcs(), `(() => {
+    H.start('${seed}'); const log = (${PLAY})(${STORY}, 200, a => a.arcs.arc5 && a.arcs.arc5.status === 'concluido');
+    const wg = UVP_ARCS.worstGeneration();
+    return { log, st: UVP_ARCS.status(), mine: wg.player && wg.player.supernovas.length, crews: wg.crews.length, audit: UVP_WORLD_CODEX.auditReferences().ok, bad: UVP_MEGA_UPGRADE_V2.runVerificationSuiteV2().checks.filter(c => /Supernova/.test(c.name) && !c.ok).map(c => c.name) };
+  })()`);
+  const last = r.log[r.log.length - 1];
+  assert.equal(r.st.arcs.find(a => a.id === 'arc5').status, 'concluido', 'parou em ' + last.arc + '/' + last.phase + ' na cena ' + last.n);
+  assert.deepEqual(r.log.filter(l => !l.ok), []);
+  assert.deepEqual([...new Set(r.log.map(l => l.arc))], ['arc2', 'arc3', 'arc4', 'arc5']);
+  assert.deepEqual([r.mine, r.crews, r.audit], [3, 10, true]);
+  assert.deepEqual(r.bad, []);
+  assert.ok(r.st.milestones.every(m => m.done) && r.st.nickname);
+  // Crise e fuga: a cena só oferece as saídas do diretor e não fala de feira nem de gazeta.
+  const heat = r.log.filter(l => l.moment);
+  assert.ok(heat.length >= 2);
+  heat.forEach(l => {
+    assert.equal(l.arcs.length, l.total, l.n + ': opção de fora da crise');
+    assert.ok(l.total >= 2 && l.total <= 6);
+    assert.doesNotMatch(l.paragraphs.join(' '), /gazeta|feira|Os velhos de|rua do mercado/);
+  });
+  // Texto das escolhas dos arcos sem número nem código (o valor do serviço fica só na prioridade).
+  r.log.forEach(l => l.arcs.forEach(o => o.texts.forEach(x => assert.doesNotMatch(x, FORBIDDEN, x))));
+  r.log.filter(l => /^arc_/.test(l.type)).forEach(l => assert.doesNotMatch(l.premise, FORBIDDEN, l.premise));
+  assert.ok(r.log.filter(l => /^arc_/.test(l.type)).every(l => l.notes.length), 'toda ação dos arcos deixa registro');
+}));
+
+t('ARCS-32: convites são opcionais: ignorar, recusar e escrever ação livre nunca trava nem força', () => {
+  const r = run(bootArcs(), `(() => {
+    H.start('t32'); H.scene(); H.scene(); H.scene(); H.go('GL-010');
+    const log = (${PLAY})(['contrato-nao'], 14, () => false);
+    const c = H.A().contract;
+    return { status: c && c.status, arc: H.A().current, code: state.islandCode, voyage: Boolean(state.enginesV6.voyage.active), normal: log.every(l => l.moment || l.total > l.arcs.length), quests: (state.quests || []).filter(q => /^ARC-/.test(q.id)).length };
+  })()`);
+  assert.deepEqual(r, { status: 'recusado', arc: 'arc3', code: 'GL-010', voyage: false, normal: true, quests: 0 });
+  const free = run(bootArcs(), `(() => {
+    renderAll = function () {}; updateHeader = function () {}; H.start('t32b'); H.toCrisis();
+    const n = state.meta.sceneNumber; const res = advanceScene('Procurar o cozinheiro no meio da fumaça', 'O capitão procura o cozinheiro.', { silentRender: true, expectedSceneNumber: n, idempotencyKey: 'livre' });
+    return { ok: !res || res.ok !== false, phase: H.A().phase, act: H.A().act || null, acts: state.currentScene.options.map(o => o.engineAction.type) };
+  })()`);
+  assert.equal(free.ok, true);
+  assert.deepEqual([free.phase, free.act], ['crise', null]);
+  assert.ok(free.acts.length >= 4 && free.acts.every(x => x === 'arc_climax'));
+});
+
+t('ARCS-33: o narrador recebe o arco em uma linha curta, sem número e sem a verdade', () => {
+  const r = run(bootArcs(), `(() => {
+    H.start('t33'); const out = []; const grab = () => { const s = UVP_LIVING_WORLD.narratorSummary(); out.push({ line: UVP_ARCS.narratorLine(), first: s.lines[0], n: s.lines.length }); };
+    H.scene(); grab(); H.go('GL-010'); H.scene(); grab(); H.toCrisis(); grab(); const who = H.A().conspirator; const label = UVP_NPC_ENGINE.presenceLabel(who.npcId); UVP_ARCS.climax('tirar-civis'); grab();
+    if (H.beats().third) UVP_ARCS.chooseThird(H.beats().third[0].id); UVP_ARCS.escape(H.beats().escape[0].code); H.days(4); grab();
+    return { out, name: who.name, label };
+  })()`);
+  assert.equal(new Set(r.out.map(o => o.line)).size, 5);
+  r.out.forEach(o => {
+    assert.equal(o.first, o.line);
+    assert.ok(o.line.length > 20 && o.line.length <= 160 && o.n <= 6, o.line);
+    assert.doesNotMatch(o.line, FORBIDDEN, o.line);
+    assert.ok(!o.line.includes(r.name));
+  });
+  assert.match(r.label, /Marinha|Governo/);
+});
+
+t('ARCS-34: telas: cartão do arco, Pior Geração e viagem pelo nome do porto', () => {
+  const r = run(bootArcs(), `(() => {
+    H.start('t34'); H.scene(); const early = renderArcsCard(); const wg0 = renderWorstGenerationCard();
+    H.toCrisis(); const mid = renderArcsCard(); const who = H.A().conspirator.name; UVP_ARCS.climax('tirar-civis');
+    if (H.beats().third) UVP_ARCS.chooseThird(H.beats().third[0].id); UVP_ARCS.escape('GL-370');
+    const n = state.meta.sceneNumber; renderAll = function () {}; updateHeader = function () {};
+    advanceScene('Seguir', 'O barco segue.', { silentRender: true, expectedSceneNumber: n, idempotencyKey: 'v' });
+    const sail = state.currentScene.options.find(o => o.engineAction && o.engineAction.type === 'voyage_day').label;
+    return { early, wg0, mid, late: renderArcsCard(), wg1: renderWorstGenerationCard(), who, nick: H.A().nickname, crew: H.A().supernovas.map(s => s.name), sail, port: ALL_ISLANDS.find(i => i.code === 'GL-370').name, sea: state.currentScene.paragraphs.map(p => p.text).join(' ') };
+  })()`);
+  assert.match(r.early, /Arco 2 · Bandeira própria/);
+  assert.match(r.wg0, /10 tripulações/);
+  assert.doesNotMatch(r.wg0, /seu bando</);
+  assert.match(r.mid, /⚠ A ilha está caindo/);
+  assert.ok(!r.mid.includes(r.who), 'o cartão não entrega o conspirador');
+  assert.ok(r.late.includes(r.nick));
+  r.crew.forEach(n => { assert.ok(r.late.includes(n)); assert.ok(r.wg1.includes(n)); });
+  assert.match(r.wg1, /11 tripulações/);
+  assert.match(r.wg1, /seu bando</);
+  [r.early, r.wg0, r.mid, r.late, r.wg1].forEach(h => assert.doesNotMatch(h, /undefined|NaN|null|\[object/));
+  assert.ok(r.sail.endsWith('rumo a ' + r.port), r.sail);
+  assert.doesNotMatch(r.sea, /rua do mercado|direção de o /);
+});
+
 console.log(`\n=== PACOTE A5 (ARCOS 2 A 5): ${passed}/${total} PASSARAM ===`);
 process.exit(passed === total && total > 0 ? 0 : 1);

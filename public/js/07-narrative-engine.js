@@ -379,9 +379,12 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
 
   /** Nome do lugar pelo id (LOC-xxx) para a prosa; nunca mostra o código. */
   function placeNameForProse(locId) {
+    // Porto do atlas (GL-030) ou lugar do banco (LOC-009): a prosa só conhece o nome.
+    const isl = typeof ALL_ISLANDS !== 'undefined' ? ALL_ISLANDS.find(i => i && i.code === locId) : null;
+    if (isl) return sanitizeNarrativeOutput(isl.name);
     const db = (typeof window !== 'undefined' && window.UVP_EXPANSAO_COLOSSAL && window.UVP_EXPANSAO_COLOSSAL.db) || null;
     const loc = db && Array.isArray(db.locations) ? db.locations.find(l => l && l.id === locId) : null;
-    return loc && loc.name ? sanitizeNarrativeOutput(loc.name) : 'o próximo porto';
+    return loc && loc.name ? sanitizeNarrativeOutput(loc.name) : 'outro porto';
   }
 
   /** Região de dificuldade do lugar atual, para o tom (East Blue se não houver dado). */
@@ -700,6 +703,63 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     return out;
   }
 
+  /** Imagem, voz do capitão e bastidor da cena enquanto a ilha cai (crise) e enquanto o bando sai (fuga). */
+  const ARC_MOMENTS = {
+    crise: {
+      emotion: 'A tragédia',
+      images: ['O sino toca sem parar, e ninguém sabe quem está puxando a corda.', 'Gente corre para a água, e gente corre da água.', 'A fumaça desce até a altura do peito, e as pessoas se chamam pelo nome.'],
+      captain: ['Conta o nosso pessoal. Em voz alta.', 'Vão dizer que fomos nós. Então que vejam o que a gente fez de verdade.', 'Primeiro quem respira. Depois a gente discute.'],
+      crew: 'Conta quem falta e grita os nomes no meio da fumaça.',
+      place: 'Soldados fecham as ruas que dão no cais, uma por uma.'
+    },
+    fuga: {
+      emotion: 'A caçada',
+      images: ['Os cartazes ainda estão molhados de cola, e o rosto no papel é conhecido.', 'Lanternas descem o morro em fila, sem pressa de quem já fechou a saída.', 'Do mar vem o som de corrente correndo: estão fechando a barra.'],
+      captain: ['Ninguém volta por mala.', 'Se perguntarem quem foi, eu respondo depois. Agora, rema.', 'Olha pra frente. A ilha a gente chora no mar.'],
+      crew: 'Solta as velas no escuro e reza para o nó não prender.',
+      place: 'Navios de casco branco apagam as luzes e esperam na saída da baía.'
+    }
+  };
+
+  /** O que cada saída do clímax arrisca e cobra (o ato em si vem de ARC_CLIMAX_ACTS). */
+  const ARC_ACT_STAKES = {
+    'enfrentar': ['Quem bate numa farda não volta a ser desconhecido', 'Sangue e desgaste'],
+    'tirar-civis': ['O navio pesado foge devagar', 'Espaço, água e o sossego do bando'],
+    'destruir-prova': ['Fogo não escolhe papel, e o prédio está cercado', 'Parecer culpado para sempre'],
+    'gritar-verdade': ['Quem escuta pode não acreditar', 'O capitão vira alvo no ponto mais alto da ilha'],
+    'furar-cerco': ['A corrente do bloqueio já partiu navios maiores', 'O casco'],
+    'fuga-custodia': ['A palavra do Governo pode não valer nada', 'As mãos do capitão nas algemas']
+  };
+
+  /**
+   * Opções dos arcos 2 a 5 a partir do que o diretor pede (UVP_ARCS.beats). São convites: fora da
+   * crise e da fuga, entram depois das opções normais. Texto sem número; o resultado vai para o registro.
+   */
+  function buildArcsOptions(beats, ctx) {
+    const { cap, loc, sceneNumber } = ctx;
+    const out = [];
+    const add = (key, label, rumo, prioridade, risco, preco, outcome, engineAction) => out.push({ id: `opt-${sceneNumber}-arcos-${key}`, label, rumo, prioridade, risco, preco, outcome, engineAction });
+    (beats.acts || []).forEach(x => {
+      const st = ARC_ACT_STAKES[x.id];
+      add('ato-' + x.id, x.label, 'O ato do capitão', 'O que o mundo vai lembrar deste dia', st[0], st[1], `${cap} olha a ilha uma vez só e escolhe.`, { type: 'arc_climax', actId: x.id });
+    });
+    (beats.third || []).forEach(m => add('terceiro-' + m.id, `Pôr ${m.name} ao lado do capitão na foto do cartaz`, 'O terceiro nome', 'Quem o mundo vai caçar junto', 'Cartaz não se devolve', `O sossego de ${m.name}`, 'O fotógrafo do Governo levanta a câmera no meio da confusão.', { type: 'arc_third', memberId: m.id }));
+    (beats.escape || []).forEach(d => add('fuga-' + d.code, `Fugir pelo mar até ${d.name}`, 'Fuga', 'Tirar o bando vivo daqui', 'O bloqueio atira antes de perguntar', 'O casco, e talvez alguém', `${cap} aponta a proa e não espera a maré.`, { type: 'arc_escape', toCode: d.code }));
+    if (beats.contractOffer) {
+      const c = beats.contractOffer;
+      add('contrato-sim', `Aceitar o serviço: ${c.title.toLowerCase()} até ${c.toName}`, 'Serviço', `${Number(c.payout).toLocaleString('pt-BR')} B$ na entrega`, 'Quem paga bem demais costuma esconder alguma coisa', 'A palavra do capitão', `${cap} escuta a proposta até o fim e estende a mão.`, { type: 'arc_contract', choice: 'aceitar' });
+      add('contrato-nao', 'Recusar o serviço e guardar o rosto de quem ofereceu', 'Serviço', 'Não dever nada a estranhos', 'Outro bando pode aceitar', 'O dinheiro', `${cap} escuta a proposta até o fim e balança a cabeça.`, { type: 'arc_contract', choice: 'recusar' });
+    }
+    if (beats.contractDeliver) add('entrega', `Entregar em ${beats.contractDeliver.toName} o que o bando prometeu`, 'Serviço', 'Receber e encerrar a conta', 'O bando não sabe o que está entregando', 'Fazer parte disso', `O bando leva a encomenda até o lugar combinado em ${loc}.`, { type: 'arc_contract', choice: 'entregar' });
+    (beats.prep || []).forEach(p => add('preparo-' + p.id, p.label, 'Mau pressentimento', `A gente de ${loc}`, 'Pode não ser nada, e pode chamar atenção', 'Tempo e sono', `${cap} olha ${loc} do convés, conta as lanternas e resolve não esperar.`, { type: 'arc_prep', prepId: p.id }));
+    if (beats.rescue) add('resgate', `Tirar ${beats.rescue.name} da cela`, 'Resgate', 'Ninguém fica para trás', 'A guarda espera por isso', 'Sangue, se o alarme tocar', `O bando rodeia a prisão de ${loc} depois que as lanternas mudam de turno.`, { type: 'arc_rescue' });
+    if (beats.rescueVoyage) add('rumo-resgate', `Zarpar para ${beats.rescueVoyage.place}, onde ${beats.rescueVoyage.name} está preso`, 'Resgate', 'Ninguém fica para trás', 'Porto de Marinha', 'Dias de mar', `${cap} abre a carta na mesa e ninguém pergunta para onde.`, { type: 'arc_voyage', toCode: beats.rescueVoyage.code });
+    if (beats.truth) add('verdade', beats.truth.label, 'A verdade', 'Saber quem fez aquilo', 'Pergunta certa em ouvido errado', 'Mexer na ferida de alguém', `${cap} puxa um banco e pergunta baixo.`, { type: 'arc_truth' });
+    if (beats.memberDeed) add('feito-tripulante', `Deixar ${beats.memberDeed.name} resolver sozinho uma encrenca do cais`, 'Nome no mundo', `O nome de ${beats.memberDeed.name}`, 'Pode voltar machucado', 'Confiança', `${cap} cruza os braços e fica no navio. A encrenca é de ${beats.memberDeed.name}.`, { type: 'arc_member_deed', memberId: beats.memberDeed.id });
+    if (beats.voyage) add('rumo', `Zarpar rumo a ${beats.voyage.name}`, 'Rota', 'O próximo pedaço de mar', 'O mar de lá não perdoa erro', 'Dias de viagem', `${cap} marca ${beats.voyage.name} na carta com a ponta da faca.`, { type: 'arc_voyage', toCode: beats.voyage.code });
+    return out;
+  }
+
   function generateScene({ sceneNumber, worldDay, label, outcome, state, cap, sideCrew, snap }) {
     const liveCtx = buildLiveNarrativeContext(state);
     const loc = liveCtx ? liveCtx.locationName : sanitizeLiteraryText(state.meta.location || 'Enseada da Bruma Serena');
@@ -727,6 +787,11 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     const activeInjuries = (liveCtx && liveCtx.injuries) || [];
     const leadHeadline = (liveCtx && liveCtx.headlines && liveCtx.headlines[0]) || '';
     const localRep = (liveCtx && liveCtx.reputation) ? liveCtx.reputation.local : 0;
+
+    // Arcos 2 a 5: na crise e na fuga a cena inteira é aquilo; fora delas, o diretor só acrescenta convites.
+    const arcsBeats = (typeof window !== 'undefined' && window.UVP_ARCS && !voyageActive) ? window.UVP_ARCS.beats(sceneNumber) : null;
+    const arcMoment = arcsBeats && arcsBeats.replace ? arcsBeats.phase : null;
+    const moment = arcMoment ? ARC_MOMENTS[arcMoment] : null;
 
     const lbl = (label || '').toLowerCase();
     let tone = 'bold';
@@ -761,6 +826,8 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       const roughSea = sysBrief && (sysBrief.hazardLevel === 'Elevado' || sysBrief.hazardLevel === 'Borrasca');
       openingText = [roughSea ? 'Mar aberto, e o tempo virando.' : `${weather} em mar aberto.`, moved, hazardLine || pressure].filter(Boolean).join(' ');
       if (hazardLine) openingText += ' ' + pressure;
+    } else if (moment) {
+      openingText = [moved, pickOf(moment.images)].filter(Boolean).join(' ');
     } else {
       const image = pickOf(BEAT_IMAGES[directorBeat] || BEAT_IMAGES.exploracao);
       // Mar virando manda na abertura; senão o clima da cena e a imagem do momento.
@@ -769,11 +836,11 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       openingText = [sky, image, moved, hazardLine || REGION_LINES[region] || ''].filter(Boolean).join(' ');
     }
 
-    const capSpeech = capLines[sceneNumber % capLines.length];
+    const capSpeech = moment ? pickOf(moment.captain) : capLines[sceneNumber % capLines.length];
     const paragraphs = [
       {
         speaker: 'Narrador',
-        emotion: voyageActive ? 'Travessia' : 'Chegada',
+        emotion: voyageActive ? 'Travessia' : moment ? moment.emotion : 'Chegada',
         text: openingText
       },
       {
@@ -783,7 +850,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       }
     ];
 
-    if (sideCrew) {
+    if (sideCrew && !moment) {
       // Falas por função (classe), nunca por nome fixo: qualquer tripulante que a narração trouxer serve.
       const sideClass = (typeof window !== 'undefined' && window.UVP_CREW_ENGINE) ? window.UVP_CREW_ENGINE.memberClass(sideCrew) : null;
       // A subclasse decide primeiro (Combatente/Atirador fala como atirador), depois a classe e a função escrita.
@@ -808,7 +875,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     }
 
     // Presença viva real de agentes do UVP_NPC_BRAIN (mortos são estritamente excluídos)
-    if (!voyageActive && leadNpc) {
+    if (!voyageActive && leadNpc && !moment) {
       const repNote = localRep <= -10
         ? 'olhares desconfiados acompanham cada passo do seu bando'
         : localRep >= 10
@@ -834,11 +901,11 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       paragraphs.push({
         speaker: 'Narrador',
         emotion: 'O corpo cobra',
-        text: `${sanitizeNarrativeOutput(activeInjuries.slice(0, 2).join(' e ')).replace(/^./, c => c.toUpperCase())} ainda cobra cada movimento brusco. Alguém já deixou atadura limpa do lado da rede, antes de ser pedido.`
+        text: `${sanitizeNarrativeOutput(activeInjuries.slice(0, 2).map(t => String(t).replace(/\s*\([^)]*\)/g, '')).join(' e ')).replace(/^./, c => c.toUpperCase())} ainda cobra cada movimento brusco. Alguém já deixou atadura limpa do lado da rede, antes de ser pedido.`
       });
     }
 
-    if (activeDC) {
+    if (activeDC && !moment) {
       paragraphs.push({
         speaker: 'Narrador',
         emotion: 'Coisa mal resolvida',
@@ -846,7 +913,9 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       });
     }
 
-    if (leadHeadline) {
+    if (moment) {
+      // Sem gazeta nem boato: ninguém lê jornal no meio disso.
+    } else if (leadHeadline) {
       paragraphs.push({
         speaker: 'Narrador',
         emotion: 'Notícia do mar',
@@ -873,7 +942,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     if (voyageActive) {
       options.push({
         id: `opt-${sceneNumber}-a`,
-        label: `Manter curso firme e avançar 1 dia de travessia rumo a ${liveCtx.voyage.toLocId}`,
+        label: `Manter curso firme e avançar um dia de travessia rumo a ${placeNameForProse(liveCtx.voyage.toLocId)}`,
         rumo: 'Navegação Real',
         prioridade: `Chegada (${liveCtx.voyage.daysRemaining}d restantes)`,
         risco: 'Consumo de água, rações e incidentes climáticos em alto-mar',
@@ -1048,7 +1117,15 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     // As escolhas do arco vêm na frente: são os marcos que a história ainda deve.
     if (arcOptions.length) options.unshift(...arcOptions);
 
-    const autonomousActions = [
+    // Arcos 2 a 5: convites no fim da lista; na crise e na fuga, só o que a hora permite.
+    const arcsOptions = arcsBeats ? buildArcsOptions(arcsBeats, { cap, loc, sceneNumber }) : [];
+    if (arcMoment && arcsOptions.length) options.length = 0;
+    options.push(...arcsOptions);
+
+    const autonomousActions = moment ? [
+      { who: sideCrew ? sideCrew.name : cap, role: sideCrew ? sideCrew.role : 'Capitão', action: moment.crew, cost: 'Ninguém dorme hoje.', link: 'Tripulação/Navio' },
+      { who: 'Marinha', role: 'no cerco', action: moment.place, cost: 'A saída fica mais estreita.', link: 'Mundo Vivo' }
+    ] : [
       {
         who: sideCrew ? sideCrew.name : cap,
         role: sideCrew ? sideCrew.role : 'Capitão',
@@ -1082,6 +1159,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       options,
       readSnapshot: snap,
       directorBeat,
+      arcMoment,
       liveContext: liveCtx ? {
         currentLocId: liveCtx.currentLocId,
         directorBeat,
@@ -1198,6 +1276,19 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
   });
 })();
 // === /UVP_NARRATIVE_ENGINE ===
+
+/** Ação tipada de cena de cada passo dos arcos 2 a 5. Todas devolvem {ok, prose, note, msg}. */
+const ARCS_SCENE_ACTIONS = {
+  arc_voyage: (A, ea) => A.voyage(ea.toCode),
+  arc_contract: (A, ea) => A.contract(ea.choice),
+  arc_member_deed: (A, ea) => A.memberDeed(ea.memberId),
+  arc_prep: (A, ea) => A.prepare(ea.prepId),
+  arc_climax: (A, ea) => A.climax(ea.actId),
+  arc_third: (A, ea) => A.chooseThird(ea.memberId),
+  arc_escape: (A, ea) => A.escape(ea.toCode),
+  arc_rescue: (A) => A.rescue(),
+  arc_truth: (A) => A.seekTruth()
+};
 
 function advanceScene(label, outcome, meta = {}) {
   // Guarda contra clique em cena obsoleta (double-click / race de UI)
@@ -1347,6 +1438,15 @@ function advanceScene(label, outcome, meta = {}) {
         } else if (wRes && wRes.msg) {
           mechNotes.push(String(wRes.msg));
         }
+      } else if (ARCS_SCENE_ACTIONS[ea.type] && window.UVP_ARCS) {
+        const gRes = ARCS_SCENE_ACTIONS[ea.type](window.UVP_ARCS, ea);
+        if (gRes && gRes.ok) {
+          if (gRes.prose) resolvedOutcome += ' ' + gRes.prose;
+          if (gRes.note) mechNotes.push(String(gRes.note));
+        } else {
+          resolvedOutcome += ' Mas hoje não dá.';
+          mechNotes.push(String((gRes && gRes.msg) || 'Não foi possível agora.'));
+        }
       } else if (ea.type === 'faction_step' && ea.actorId && window.UVP_LIVING_WORLD && typeof window.UVP_LIVING_WORLD.interveneInStep === 'function') {
         const fRes = window.UVP_LIVING_WORLD.interveneInStep(ea.actorId, ea.choice);
         if (fRes && fRes.ok) {
@@ -1382,6 +1482,11 @@ function advanceScene(label, outcome, meta = {}) {
     if (typeof window !== 'undefined' && window.UVP_ARC1) {
       const arcNotes = window.UVP_ARC1.tick(nextScene, tx);
       if (arcNotes.length) resolvedOutcome += ' ' + arcNotes.join(' ');
+    }
+    // Diretor dos arcos 2 a 5: sementes, sinais, catástrofe e eco (nunca troca a escolha feita).
+    if (typeof window !== 'undefined' && window.UVP_ARCS) {
+      const arcsNotes = window.UVP_ARCS.tick(nextScene, tx);
+      if (arcsNotes.length) resolvedOutcome += ' ' + arcsNotes.join(' ');
     }
 
     // O tempo da cena é a frente do dia na região do navio (weatherViewFor, Pacote V): a cena não o troca.
@@ -1543,7 +1648,7 @@ function advanceScene(label, outcome, meta = {}) {
       }
       if (window.UVP_LORE_ATLAS && typeof window.UVP_LORE_ATLAS.revealByContext === 'function') {
         window.UVP_LORE_ATLAS.revealByContext({ discoverEra: (nextScene % 5 === 0), advanceMystery: true, source: 'Cena ' + nextScene });
-        if (state.currentScene && !state.currentScene._loreEcoAdded && state.currentIsland && typeof window.UVP_LORE_ATLAS.getIslandLore === 'function') {
+        if (state.currentScene && !state.currentScene._loreEcoAdded && !state.currentScene.arcMoment && !(state.currentScene.liveContext && state.currentScene.liveContext.voyageActive) && state.currentIsland && typeof window.UVP_LORE_ATLAS.getIslandLore === 'function') {
           const il = window.UVP_LORE_ATLAS.getIslandLore(state.currentIsland);
           if (il && il.localBeast && typeof window.UVP_LORE_ATLAS.getPublicView === 'function') {
             const bpv = window.UVP_LORE_ATLAS.getPublicView(il.localBeast);

@@ -4289,6 +4289,8 @@
   function npcPresenceLabel(idOrName) {
     const n = findKnownNpc(idOrName) || (typeof npcBankById === 'function' ? npcBankById(idOrName) : null);
     if (!n || n.status === 'rumor') return '';
+    // Quem tem cargo público é visto pela farda, não pelo jeito de lutar.
+    if (n.office) return String(n.role || '').replace(/^./, c => c.toLowerCase());
     if (n.kind === 'civil') return String(n.profession || '').toLowerCase();
     const job = String(n.subclass || n.crewClass || '').toLowerCase();
     // A prosa fala da tradição da ilha, nunca do nome da obra de origem entre parênteses.
@@ -6576,6 +6578,8 @@
     const w = weatherHere();
     const region = w.region;
     const lines = [];
+    const arcLine = window.UVP_ARCS ? window.UVP_ARCS.narratorLine() : '';
+    if (arcLine) lines.push(arcLine);
     const tide = currentTide();
     lines.push('Tempo em ' + region + ': ' + String(w.text).replace(/[.\s]+$/, '') + '.' + (w.atSea ? ' O navio está no mar.' : ' Maré ' + tide.state + '.'));
     if (code && !w.atSea) {
@@ -6934,6 +6938,8 @@
     a.usedConspirators = (a.usedConspirators || []).concat(npc.id);
     a.conspirator = { npcId: npc.id, name: npc.name, motiveId: motive.id, bankId: bank ? bank.id : null, ladder, idx: prev ? prev.idx : 0, entryId: null, sinceDay: livingDay() };
     npc.role = ladder[a.conspirator.idx];
+    npc.office = true;
+    if (!bank) npc.culture = 'Sem tradição';
     npc.memoryNote = 'Anota demais para quem está só de passagem.';
     a.conspirator.entryId = arcsCodex({ kind: 'NPC', name: npc.name, sea: at.sea, summary: npc.role + '. Cruzou o caminho do bando em ' + (at.island || 'alto-mar') + '.', links: bank ? ['MYS-005'] : [], authorTruth: 'Quer ' + motive.text + ', e precisa de um culpado.', ref: npc.id });
     return a.conspirator;
@@ -7524,6 +7530,8 @@
   function arcsNextDestination(a) {
     const here = arcsHere();
     if (!here) return null;
+    // Serviço aceito manda na rota: o convite aponta para a entrega.
+    if (a.contract && a.contract.status === 'aceito' && a.contract.toCode !== here.code) return islandByCode(a.contract.toCode) || null;
     const list = islandsOfRegion('Grand Line').filter(i => !i.rumorOnly && i.code !== here.code);
     if (a.current === 'arc2') return list[0] || null;
     if (a.current === 'arc4' && a.stage) return islandByCode(a.stage.code);

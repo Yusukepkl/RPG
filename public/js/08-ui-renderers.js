@@ -71,6 +71,80 @@ function renderArc1Card() {
     </div>`;
 }
 
+/**
+ * Cartão dos arcos 2 a 5 na aba Jogar: a pergunta do arco, o rumo, o serviço em aberto, quem está
+ * preso e, depois da catástrofe, os marcos, a alcunha e os três cartazes. Só leitura (UVP_ARCS.status).
+ */
+function renderArcsCard() {
+  const A = (typeof window !== 'undefined') ? window.UVP_ARCS : null;
+  const st = A ? A.status() : null;
+  if (!st || !st.current) return '';
+  const num = { arc2: '2', arc3: '3', arc4: '4', arc5: '5' }[st.current] || '';
+  const ended = st.arcs.some(a => a.id === 'arc5' && a.status === 'concluido');
+  const alarm = st.phase === 'crise' || st.phase === 'fuga';
+  const phaseLabel = { chegada: 'Algo está calmo demais', escalada: 'Sinais estranhos', crise: 'A ilha está caindo', fuga: 'O bando é caçado', eco: 'O jornal ainda não parou' }[st.phase] || '';
+  const contractLabel = { oferecido: 'proposta na mesa', aceito: 'a caminho', entregue: 'entregue', recusado: 'recusado' };
+  const done = st.milestones.filter(m => m.done).length;
+  const facts = [];
+  if (st.contract) facts.push(`<span><strong class="text-amber-300">Serviço:</strong> ${esc(st.contract.title)} (${esc(contractLabel[st.contract.status] || st.contract.status)}${st.contract.status === 'aceito' ? ', entrega em ' + esc(st.contract.toName) : ''})</span>`);
+  if (st.captured && st.captured.status === 'preso') facts.push(`<span><strong class="text-rose-300">Preso:</strong> ${esc(st.captured.name)}, em ${esc(st.captured.place)}</span>`);
+  if (st.truth.done) facts.push('<span><strong class="text-emerald-300">A verdade:</strong> provada pelo bando</span>');
+  else if (st.truth.mysteryId && !alarm) facts.push(`<span><strong class="text-sky-300">A verdade:</strong> ${esc(String(st.truth.clues))} de ${esc(String(st.truth.needed))} pistas</span>`);
+  return `
+    <div id="uvp-arcs-card" class="card p-3 space-y-2 text-xs ${alarm ? 'border-rose-500/50' : 'border-emerald-500/30'}">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <span class="font-display text-xs font-bold uppercase tracking-wider ${alarm ? 'text-rose-200' : 'text-emerald-200'}">Arco ${num} · ${esc(st.name)}${ended ? ' <span class="text-slate-300 font-normal normal-case">(concluído)</span>' : ''}</span>
+        ${phaseLabel ? `<span class="pill ${alarm ? 'bg-rose-500/20 text-rose-100 border-rose-400/45' : 'bg-amber-500/15 text-amber-200 border-amber-400/35'}">${alarm ? '⚠ ' : ''}${esc(phaseLabel)}</span>` : ''}
+      </div>
+      ${st.question ? `<p class="text-slate-200 italic">${esc(st.question)}</p>` : ''}
+      ${st.objective && !ended ? `<p class="text-slate-300"><strong class="text-slate-100">Rumo:</strong> ${esc(st.objective)}</p>` : ''}
+      ${st.nickname ? `<p class="text-sm font-display text-amber-200 break-words">“${esc(st.nickname)}”</p>` : ''}
+      ${st.supernovas.length ? `<ul class="grid sm:grid-cols-3 gap-1.5">${st.supernovas.map(s => `<li class="p-1.5 rounded bg-slate-950/75 border border-slate-800/80"><strong class="text-amber-100">${esc(s.name)}</strong><div class="text-[11px] text-slate-300">${esc(s.role)}</div><div class="text-amber-300 tabular-nums">${fmtBerries(s.bounty)}</div></li>`).join('')}</ul>` : ''}
+      ${st.milestones.length ? `<details ${alarm ? 'open' : ''}><summary class="cursor-pointer text-slate-300">Marcos do arco (${done}/${st.milestones.length})</summary><ul class="grid sm:grid-cols-2 gap-x-4 gap-y-1 pt-1">${st.milestones.map(m => `<li class="${m.done ? 'text-emerald-200' : 'text-slate-400'}">${m.done ? '✓' : '○'} ${esc(m.label)}${m.done && m.text ? ` <span class="text-slate-400">· ${esc(m.text)}</span>` : ''}</li>`).join('')}</ul></details>` : ''}
+      ${facts.length ? `<div class="flex flex-wrap gap-x-4 gap-y-1 border-t border-slate-800/80 pt-1.5 text-[11px] text-slate-200">${facts.join('')}</div>` : ''}
+    </div>`;
+}
+
+/** Um bando da Pior Geração: navio, mar, lema e os nomes com cartaz. */
+function worstGenerationCrewHtml(sc, mine) {
+  return `
+    <div class="dossier-card p-3 space-y-1.5 ${mine ? 'border-amber-400/60 md:col-span-2' : ''}">
+      <div class="flex items-start justify-between gap-2">
+        <div class="min-w-0">
+          <strong class="text-amber-100 text-sm">${esc(sc.name)}</strong>${mine ? ' <span class="pill !py-0 !px-1.5 !text-[10px] bg-amber-500/20 text-amber-100">seu bando</span>' : ''}
+          <div class="text-[11px] text-slate-300">${esc(sc.sea)} · Navio: ${esc(sc.ship)} · ${sc.hasFruit ? 'Possui Akuma no Mi' : 'Sem Akuma no Mi'}</div>
+        </div>
+        <span class="pill !py-0 !px-1.5 !text-[10px] bg-violet-500/20 text-violet-200 tabular-nums shrink-0">${sc.supernovas.length} ${sc.supernovas.length === 1 ? 'nome' : 'nomes'}${mine ? '' : ' · ' + sc.progressPct + '%'}</span>
+      </div>
+      ${mine ? '' : `<div class="h-1.5 rounded-full bg-slate-950 overflow-hidden"><div class="h-full bg-gradient-to-r from-violet-400 to-amber-400" style="width:${sc.progressPct}%"></div></div>`}
+      <p class="text-[11px] text-slate-300 leading-snug"><em>"${esc(sc.motto)}"</em> ${esc(sc.background)}</p>
+      <div class="space-y-1 pt-1">
+        ${sc.supernovas.map(sn => `<div class="p-1.5 rounded bg-slate-950/75 border border-slate-800/80 flex justify-between gap-2 text-[11px]"><span><strong class="text-emerald-200">${esc(sn.name)}</strong> (${sn.age}a) · ${esc(sn.role)}${sn.style && sn.style !== sn.role ? ' · ' + esc(sn.style) : ''}</span><span class="text-amber-300 shrink-0 tabular-nums">${fmtBerries(sn.bounty)}</span></div>`).join('')}
+      </div>
+    </div>`;
+}
+
+/** A Pior Geração: o bando do capitão (quando entra), os bandos jovens e os nomes já famosos no mundo. */
+function renderWorstGenerationCard() {
+  const wg = window.UVP_ARCS.worstGeneration();
+  const total = wg.crews.length + (wg.player ? 1 : 0);
+  return `
+    <div id="uvp-worst-generation" class="card p-4 space-y-3 border-amber-500/40">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div class="min-w-0">
+          <h3 class="font-display text-base font-bold text-amber-200">A Pior Geração</h3>
+          <p class="text-[11px] text-slate-300">${wg.player ? 'O Governo pôs três nomes do seu bando nesta lista.' : 'Ninguém começa aqui. Um bando entra pelo que faz contra o Governo Mundial.'}</p>
+        </div>
+        <span class="pill bg-amber-500/20 text-amber-200">${total} tripulações</span>
+      </div>
+      ${wg.canon.length ? `<p class="text-[11px] text-slate-300"><strong class="text-slate-100">Também na lista:</strong> ${wg.canon.map(n => esc(n.name)).join(', ')}</p>` : ''}
+      <div class="grid md:grid-cols-2 gap-2.5 text-xs max-h-[420px] overflow-y-auto scroll-thin pr-1">
+        ${wg.player ? worstGenerationCrewHtml(wg.player, true) : ''}
+        ${wg.crews.map(sc => worstGenerationCrewHtml(sc, false)).join('')}
+      </div>
+    </div>`;
+}
+
 function renderJogar() {
   const el = document.getElementById('tab-jogar');
   if (typeof window !== 'undefined') {
@@ -302,7 +376,7 @@ function renderJogar() {
         <span id="jogar-current-sea-label" class="text-[10px] text-slate-400 tabular-nums shrink-0">${esc(currentSeaLabel)}</span>
       </div>
     </div>`;
-  el.innerHTML = `${jqBanner}${vidDialoguePreview}${renderArc1Card()}
+  el.innerHTML = `${jqBanner}${vidDialoguePreview}${renderArcsCard() || renderArc1Card()}
     <div class="card p-3 border-amber-500/35 space-y-1.5 text-xs">
       <div class="flex flex-wrap items-center justify-between gap-2">
         <div><span class="text-amber-300 font-bold uppercase tracking-wider">Rumo Atual:</span> <span class="text-slate-100">${esc(state.meta.objective)}</span></div>
@@ -830,33 +904,7 @@ function renderMundo() {
       </div>
     </div>
 
-    <div class="card p-4 space-y-3 border-amber-500/40">
-      <div class="flex flex-wrap items-center justify-between gap-2">
-        <div>
-          <h3 class="font-display text-base font-bold text-amber-200">A Pior Geração — 10 Tripulações Supernova (Separadas do Banco Comum)</h3>
-          <p class="text-[11px] text-slate-400">Você não começa como Supernova (máx. 3 na sua tripulação contando você). Cada tripulação rival tem no máximo 2 Supernovas, background próprio e evolução equiparada.</p>
-        </div>
-        <span class="pill bg-amber-500/20 text-amber-200">${(state.supernovaCrews || []).length} / 10 tripulações</span>
-      </div>
-      <div class="grid md:grid-cols-2 gap-2.5 text-xs max-h-[420px] overflow-y-auto scroll-thin pr-1">
-        ${(state.supernovaCrews || []).map(sc => `
-          <div class="dossier-card p-3 space-y-1.5">
-            <div class="flex items-start justify-between gap-2">
-              <div class="min-w-0">
-                <strong class="text-amber-100 text-sm">${esc(sc.name)}</strong>
-                <div class="text-[10px] text-slate-400">${esc(sc.sea)} · Navio: ${esc(sc.ship)} · ${sc.hasFruit ? 'Possui Akuma no Mi' : 'Sem Akuma no Mi'}</div>
-              </div>
-              <span class="pill !py-0 !px-1.5 !text-[9px] bg-violet-500/20 text-violet-200 tabular-nums">${sc.supernovas.length}/2 SN · ${sc.progressPct}%</span>
-            </div>
-            <div class="h-1.5 rounded-full bg-slate-950 overflow-hidden"><div class="h-full bg-gradient-to-r from-violet-400 to-amber-400" style="width:${sc.progressPct}%"></div></div>
-            <p class="text-[10px] text-slate-300 leading-snug"><em>"${esc(sc.motto)}"</em> — ${esc(sc.background)}</p>
-            <div class="space-y-1 pt-1">
-              ${sc.supernovas.map(sn => `<div class="p-1.5 rounded bg-slate-950/75 border border-slate-800/80 flex justify-between gap-2 text-[10px]"><span><strong class="text-emerald-200">${esc(sn.name)}</strong> (${sn.age}a) · ${esc(sn.role)} — ${esc(sn.style)}</span><span class="text-amber-300 shrink-0 tabular-nums">${fmtBerries(sn.bounty)}</span></div>`).join('')}
-            </div>
-          </div>
-        `).join('')}
-      </div>
-    </div>
+    ${renderWorstGenerationCard()}
 
     <div class="grid lg:grid-cols-2 gap-4 text-xs">
       <div class="card p-4 space-y-2">
