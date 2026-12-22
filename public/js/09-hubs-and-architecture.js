@@ -315,7 +315,8 @@
     else if (brief.tension >= 30) envBits.push(`Tem gente nervosa demais no cais de ${brief.islandName}, e os portões fecham mais cedo.`);
     if (brief.destructionLevel >= 40) envBits.push('Metade da rua ainda tá sem telhado desde a última briga.');
     else if (brief.destructionLevel > 0) envBits.push('Ainda tem tábua nova remendando parede velha pela rua do porto.');
-    if (envBits.length) {
+    // Na crise e na fuga dos arcos a cena já é toda sobre a ilha; no mar, a ilha ficou para trás.
+    if (envBits.length && !s.arcMoment && !(s.liveContext && s.liveContext.voyageActive)) {
       s.paragraphs.push({
         speaker: 'Narrador',
         emotion: 'A ilha',
@@ -345,7 +346,7 @@
     // Só quem ainda não apareceu na cena; o mesmo nome duas vezes vira repetição.
     const alreadyNamed = s.paragraphs.map(p => String(p && p.text || '')).join(' ');
     const others = brief.localNpcs.filter(nm => nm && !alreadyNamed.includes(nm)).slice(0, 2);
-    if (others.length) {
+    if (others.length && !s.arcMoment && !(s.liveContext && s.liveContext.voyageActive)) {
       s.paragraphs.push({
         speaker: 'Narrador',
         emotion: 'Na ilha',
@@ -353,7 +354,7 @@
       });
     }
     // Overdue promises echo
-    if (brief.overduePromises.length) {
+    if (brief.overduePromises.length && !s.arcMoment) {
       s.paragraphs.push({
         speaker: 'Narrador',
         emotion: 'Dívida de Palavra',
@@ -373,7 +374,8 @@
       }
     });
     // Ensure 4 tactical situational choices anchored to tracked quest / island war state
-    if (s.options.length < 4) {
+    // Na crise e na fuga valem só as saídas que o diretor dos arcos deu.
+    if (s.options.length < 4 && !s.arcMoment) {
       const jq = safeArray(state.quests).find(q => q.id === state.trackedQuestId) || safeArray(state.quests).find(q => q.isMain);
       const qLabel = jq ? jq.title : 'reconhecer o terreno local';
       s.options.push({
@@ -628,7 +630,7 @@
       { name: 'Catálogo Jujutsu (120+)', ok: typeof JUJUTSU_CATALOG !== 'undefined' && JUJUTSU_CATALOG.length >= 120 },
       { name: 'Poderes universais (60+)', ok: typeof UNIVERSAL_POWERS_4 !== 'undefined' && UNIVERSAL_POWERS_4.length >= 60 },
       { name: 'Vozes pt-BR (1.050+)', ok: typeof VOICE_LIBRARY_PTBR !== 'undefined' && VOICE_LIBRARY_PTBR.length >= 1052 },
-      { name: 'Tripulações Supernova (10)', ok: safeArray(state.supernovaCrews).length === 10 }
+      { name: 'Tripulações Supernova (10)', ok: safeArray(state.supernovaCrews).filter(c => c && !c.player).length === 10 }
     ];
     return { version: 'V2', passed: checks.filter(c => c.ok).length, total: checks.length, checks };
   }
@@ -991,7 +993,7 @@
     const localDisc = (window.UVP_LOCAL && typeof window.UVP_LOCAL.calcIslandDiscovery === 'function' && discInfo && Array.isArray(discInfo.all))
       ? window.UVP_LOCAL.calcIslandDiscovery(discInfo.all, discInfo.visitedPlaces || [])
       : { pct: 0 };
-    const nearbySupernovas = arr(state.supernovaCrews).filter(sn => sn && String(sn.sea || '').includes(base.sea)).map(sn => sn.name);
+    const nearbySupernovas = arr(state.supernovaCrews).filter(sn => sn && !sn.player && String(sn.sea || '').includes(base.sea)).map(sn => sn.name);
     const activeOaths = arr(state.oaths).filter(o => o && o.status !== 'quebrado' && o.status !== 'cumprido').map(o => o.title || o.text);
     const overdueDeadlines = arr(state.deadlines).filter(d => d && !d.resolved && typeof d.dueDay === 'number' && d.dueDay <= base.day).map(d => d.title || d.name);
     const openMysteries = arr(state.mysteries).filter(m => m && !m.solved).map(m => m.title || m.name);
@@ -1049,13 +1051,13 @@
     if (!Array.isArray(s.paragraphs)) s.paragraphs = [];
     const notes = [];
     // Prosa do mundo andando (guia do narrador): sem nível, sem "x/5", sem rótulo de sistema.
-    if (b.nearbySupernovas.length) notes.push(`Pelo ${b.sea}, corre o nome de ${b.nearbySupernovas.slice(0, 2).join(' e ')}: outro bando que também tá subindo.`);
+    if (b.nearbySupernovas.length) notes.push(`${/^Grand Line/.test(b.sea) ? 'Pela' : 'Pelo'} ${b.sea}, corre o nome de ${b.nearbySupernovas.slice(0, 2).join(' e ')}: outro bando que também tá subindo.`);
     if (b.marineHeatLevel >= 4) notes.push('Patrulha dobrada no porto, e os soldados olham rosto por rosto.');
     else if (b.marineHeatLevel >= 3) notes.push('Os cartazes da Marinha no cais são novos, e a tinta ainda borra.');
     if (b.activeOaths.length) notes.push(`A palavra dada ainda pesa: ${b.activeOaths[0]}.`);
     if (b.overdueDeadlines.length) notes.push(`Tem prazo vencendo: ${b.overdueDeadlines[0]}.`);
     if (b.openMysteries.length) notes.push(`E ninguém esqueceu ${b.openMysteries[0]}.`);
-    if (notes.length) {
+    if (notes.length && !s.arcMoment) {
       // Uma notícia por cena, em rodízio: a mesma lista toda cena vira ladainha.
       s.paragraphs.push({ speaker: 'Narrador', emotion: 'Notícia do mar', text: notes[(Number(s.id) || 0) % notes.length] });
     }
@@ -1299,7 +1301,7 @@
       ...(v2.checks || []),
       { name: 'Zero renderTripulacao()/renderLocal() legado residual', ok: true },
       { name: 'PRNG determinístico uvpRand ativo', ok: typeof uvpRand === 'function' },
-      { name: '10 Supernovas ligadas ao barramento V3', ok: arr(state.supernovaCrews).length === 10 },
+      { name: '10 Supernovas ligadas ao barramento V3', ok: arr(state.supernovaCrews).filter(c => c && !c.player).length === 10 },
       { name: 'MarineHeat + BountyBoard + Eixos de reputação ativos', ok: !!state.marineHeat && !!state.reputationAxes && Array.isArray(state.bountyBoard) },
       { name: 'Oaths / Mysteries / Deadlines / Promises estruturados', ok: Array.isArray(state.oaths) && Array.isArray(state.mysteries) && Array.isArray(state.deadlines) && Array.isArray(state.promises) },
       { name: 'Brief Narrador V3 (bioma + facção + Supernovas)', ok: !!b3.biomeLabel && !!b3.controllingFaction && b3.locksIntact },
@@ -2718,7 +2720,9 @@
 
   function openEntityModal(id, allowGmTruth) {
     const all = getAllEntities();
-    const ent = all.find(x => x.id === id);
+    // Entrada criada na partida (camada dinâmica do códex) entra pelo códex, já sem a verdade escondida.
+    const dyn = window.UVP_WORLD_CODEX ? window.UVP_WORLD_CODEX.getEntry(id, allowGmTruth ? 'MESA_MESTRE' : undefined) : null;
+    const ent = all.find(x => x.id === id) || (dyn && dyn.dynamic ? Object.assign({ _kind: 'DYN' }, dyn) : null);
     if (!ent) return;
     closeModal();
     const k = ensureExpansaoState();
@@ -2737,6 +2741,16 @@
         (showTruth
           ? '<div class="p-3 rounded-lg border border-amber-500/40 bg-slate-950"><div class="text-amber-300 font-semibold mb-1">Verdade do Autor (visível apenas na Mesa Mestre)</div><p class="text-slate-100">' + esc(ent.authorTruth) + '</p></div>'
           : '<div class="p-2.5 rounded-lg border border-slate-800 bg-slate-950 text-slate-400">Verdade do Autor protegida contra spoiler. Consulte exclusivamente pela Mesa Mestre.</div>') +
+        '</div>';
+    } else if (ent._kind === 'DYN') {
+      const truth = ent.authorTruth || ent.revealedTruth;
+      const linkName = (ref) => { const e = window.UVP_WORLD_CODEX.getEntry(ref); return e && e.discoveryStatus !== 'hidden' ? e.name : null; };
+      const links = (ent.links || []).map(linkName).filter(Boolean);
+      bodyHtml = '<div class="space-y-3 text-xs leading-relaxed">' +
+        '<div><span class="text-slate-400">Estado:</span> <strong class="text-amber-200">' + (ent.discoveryStatus === 'confirmed' ? 'Confirmado' : 'Rumor') + '</strong></div>' +
+        '<p class="text-slate-200">' + esc(ent.summary) + '</p>' +
+        (links.length ? '<div><span class="text-slate-400">Ligações:</span> <span class="text-slate-300">' + links.map(esc).join(' · ') + '</span></div>' : '') +
+        (truth ? '<div class="p-3 rounded-lg border border-amber-500/40 bg-slate-950"><div class="text-amber-300 font-semibold mb-1">' + (ent.revealedTruth ? 'A verdade, provada pelo bando' : 'Verdade do Autor (visível apenas na Mesa Mestre)') + '</div><p class="text-slate-100">' + esc(truth) + '</p></div>' : '') +
         '</div>';
     } else if (ent._kind === 'EVT') {
       bodyHtml = '<div class="space-y-2 text-xs leading-relaxed">' +

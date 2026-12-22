@@ -216,7 +216,17 @@
     ARC1_MILESTONE: ev('UVP_ARC1', ['id'], [], 'Marco do arco 1 cumprido.'),
     ARC1_ANTAGONIST: ev('UVP_ARC1', ['npcId', 'villainyId'], [], 'Antagonista do arco 1 apresentado.'),
     ARC1_COMPLETED: ev('UVP_ARC1', ['day'], [], 'Arco 1 terminou (o bando zarpou).'),
-    RIVAL_RELATION_CHANGED: ev('UVP_ARC1', ['crewId', 'act', 'from', 'to', 'score'], [], 'Relação com a tripulação rival mudou.')
+    RIVAL_RELATION_CHANGED: ev('UVP_ARC1', ['crewId', 'act', 'from', 'to', 'score'], [], 'Relação com a tripulação rival mudou.'),
+    CODEX_ENTRY_WRITTEN: ev('UVP_WORLD_CODEX', ['id', 'kind', 'created', 'day'], [], 'Entrada do códex criada ou atualizada pela partida (camada dinâmica).'),
+    MYSTERY_CONFIRMED: ev('UVP_MYSTERY_ENGINE', ['mysId', 'day'], [], 'O bando provou a verdade de um mistério da partida.'),
+    ARC_STARTED: ev('UVP_ARCS', ['arcId', 'day', 'late'], [], 'Um arco (2 a 5) abriu.'),
+    ARC_SEED_PLANTED: ev('UVP_ARCS', ['seed', 'arcId', 'day'], [], 'O diretor plantou uma semente do arco 5.'),
+    ARC_COMPLETED: ev('UVP_ARCS', ['arcId', 'day'], [], 'Um arco (2 a 5) fechou.'),
+    ARC5_MILESTONE: ev('UVP_ARCS', ['id', 'day'], [], 'Marco do arco 5 cumprido (C1 a C8).'),
+    CATASTROPHE_TRIGGERED: ev('UVP_ARCS', ['type', 'code', 'region', 'day', 'saved', 'lost'], [], 'A catástrofe do arco 5 aconteceu.'),
+    SUPERNOVA_DECLARED: ev('UVP_ARCS', ['crewId', 'members', 'nickname', 'day'], [], 'O bando do jogador entrou na Pior Geração com três nomes.'),
+    CREW_MEMBER_CAPTURED: ev('UVP_ARCS', ['memberId', 'name', 'code', 'day'], [], 'Um tripulante foi levado pela Marinha na fuga.'),
+    CREW_MEMBER_RESCUED: ev('UVP_ARCS', ['memberId', 'name', 'code', 'day'], [], 'O bando resgatou um tripulante preso.')
   });
   /** Nomes antigos que ainda chegam ao barramento: viram o tipo do catálogo. */
   const UVP_EVENT_ALIASES = Object.freeze({ ACTOR_DIED: 'NPC_DIED' });
@@ -1003,13 +1013,91 @@
   // ---------------------------------------------------------------------------
   let _codexIndexCache = null;
   let _codexIndexDbRef = null;
+  let _codexIndexDynSig = '';
   let _codexIndexBuildCount = 0;
+
+  // Camada dinâmica (Pacote A5; docs/lore/arcos-2-a-5-e-a-catastrofe.md, seção 7): o que nasce na
+  // partida (arcos, conspirador, catástrofe, mistério) fica em state.codexDynamic, no formato do índice.
+  // Os cartazes BNT são lidos do dono deles (enginesV6.living.posters), sem cópia.
+  const CODEX_DYNAMIC_KINDS = Object.freeze(['ARC', 'NPC', 'EVT', 'MYS', 'ORG', 'PROP']);
+  const CODEX_REF_RX = /\b(?:(?:LOC|NPC|CHAR|SYS|SKL|TEC|ITEM|ORG|EVT|MYS)-\d{3}|(?:NPC|EVT|MYS|ORG|PROP)-D\d{3}|(?:ARC|BNT)-\d{3})\b/g;
+
+  /** Entradas gravadas na partida (lista viva; vazia em save sem a camada). */
+  function dynamicRecords() {
+    const d = (typeof state !== 'undefined' && state) ? state.codexDynamic : null;
+    return d && Array.isArray(d.entries) ? d.entries : [];
+  }
+
+  /** Cartazes do bando como entradas do códex, lidos de quem emite. */
+  function posterRecords() {
+    const L = (typeof state !== 'undefined' && state && state.enginesV6 && state.enginesV6.living) || null;
+    const posters = L && L.posters ? Object.values(L.posters).filter(Boolean) : [];
+    return posters.map(p => ({
+      id: p.id, kind: 'BNT', name: 'Cartaz de ' + p.nomeImpresso + (p.alcunha ? ', "' + p.alcunha + '"' : ''), sea: p.mar,
+      summary: 'Procurado por ' + Number(p.valor).toLocaleString('pt-BR') + ' B$.' + (p.crime ? ' ' + p.crime : '') + (p.retrato ? ' ' + p.retrato : ''),
+      links: [], createdDay: p.diaEmissao
+    }));
+  }
+
+  /**
+   * Cria ou atualiza uma entrada da camada dinâmica (sempre em transação, com evento).
+   * @param {{id?: string, kind: string, name?: string, sea?: string, summary?: string, links?: string[],
+   *   authorTruth?: string, ref?: string}} input `ref` é o id do dono do dado (ex.: o NPC em state.npcs)
+   * @param {{discover?: 'rumor'|'confirmed', source?: string}} [opts]
+   * @returns {{ok: boolean, id?: string, created?: boolean, error?: string}}
+   */
+  function writeDynamicEntry(input, opts) {
+    const p = input || {};
+    const o = opts || {};
+    const kind = String(p.kind || '').toUpperCase();
+    if (!CODEX_DYNAMIC_KINDS.includes(kind)) return { ok: false, error: 'Tipo de entrada desconhecido: ' + p.kind };
+    if (kind === 'ARC' && !/^ARC-\d{3}$/.test(String(p.id || ''))) return { ok: false, error: 'Arco precisa de id próprio (ARC-002...).' };
+    const known = p.id ? dynamicRecords().find(e => e.id === p.id) : null;
+    if (p.id && !known && kind !== 'ARC') return { ok: false, error: 'Entrada não encontrada: ' + p.id };
+    if (!known && !String(p.name || '').trim()) return { ok: false, error: 'Entrada nova precisa de nome.' };
+    const res = runTransaction({
+      name: 'Códex: ' + (p.id || kind + ' novo'),
+      engines: ['UVP_WORLD_CODEX'],
+      execute: (tx) => {
+        if (!state.codexDynamic || typeof state.codexDynamic !== 'object') state.codexDynamic = { version: 1, seq: {}, entries: [] };
+        const d = state.codexDynamic;
+        if (!d.seq || typeof d.seq !== 'object') d.seq = {};
+        if (!Array.isArray(d.entries)) d.entries = [];
+        const day = currentDay();
+        let entry = p.id ? d.entries.find(e => e.id === p.id) : null;
+        const created = !entry;
+        if (!entry) {
+          let id = p.id;
+          if (!id) { d.seq[kind] = (Number(d.seq[kind]) || 0) + 1; id = kind + '-D' + String(d.seq[kind]).padStart(3, '0'); }
+          entry = { id, kind, name: '', sea: 'Oceano Único', summary: '', links: [], createdDay: day };
+          d.entries.push(entry);
+        }
+        ['name', 'sea', 'summary', 'authorTruth', 'ref'].forEach(k => { if (p[k] !== undefined) entry[k] = String(p[k]); });
+        if (Array.isArray(p.links)) entry.links = Array.from(new Set(p.links.map(String).filter(x => x && x !== entry.id)));
+        entry.updatedDay = day;
+        const exp = window.UVP_EXPANSAO_COLOSSAL;
+        if (o.discover && exp && typeof exp.discoverEntity === 'function') exp.discoverEntity(entry.id, o.discover, o.source || 'História do bando');
+        tx.queueEvent('CODEX_ENTRY_WRITTEN', { id: entry.id, kind, created, day }, { sourceEngine: 'UVP_WORLD_CODEX' });
+        return { ok: true, id: entry.id, created };
+      }
+    });
+    return res.ok ? res.result : { ok: false, error: res.error };
+  }
+
+  /** Registro completo de uma entrada dinâmica, com a verdade: só para motores e Mesa do Mestre. */
+  function getDynamicRecord(id) {
+    const hit = dynamicRecords().find(e => e.id === String(id || '').toUpperCase());
+    return hit ? safeClone(hit) : null;
+  }
 
   function buildCodexIndex(forceRebuild) {
     const exp = window.UVP_EXPANSAO_COLOSSAL;
     if (!exp || !exp.db) return { entries: [], byId: new Map(), reverse: new Map(), brokenRefs: [] };
     const db = exp.db;
-    if (!forceRebuild && _codexIndexCache && _codexIndexDbRef === db) {
+    const dynamics = dynamicRecords().concat(posterRecords());
+    // Assinatura pelo conteúdo: uma transação revertida ou um save carregado nunca deixa índice velho.
+    const dynSig = dynamics.length ? JSON.stringify(dynamics) : '';
+    if (!forceRebuild && _codexIndexCache && _codexIndexDbRef === db && _codexIndexDynSig === dynSig) {
       return _codexIndexCache;
     }
     const rawGroups = [
@@ -1048,6 +1136,14 @@
       });
     });
 
+    dynamics.forEach(raw => {
+      const refs = Array.from(new Set((raw.links || []).concat(String(raw.summary || '').match(CODEX_REF_RX) || []))).filter(r => r !== raw.id);
+      const entry = { id: raw.id, name: raw.name, kind: raw.kind, sea: raw.sea || 'Oceano Único', summary: raw.summary || '', links: refs, reverseLinks: [], dynamic: true, createdDay: raw.createdDay };
+      entries.push(entry);
+      byId.set(raw.id, entry);
+      reverse.set(raw.id, []);
+    });
+
     const brokenRefs = [];
     entries.forEach(e => {
       e.links.forEach(target => {
@@ -1061,7 +1157,8 @@
     entries.forEach(e => { e.reverseLinks = reverse.get(e.id) || []; });
     _codexIndexBuildCount += 1;
     _codexIndexDbRef = db;
-    _codexIndexCache = { entries, byId, reverse, brokenRefs, buildCount: _codexIndexBuildCount };
+    _codexIndexDynSig = dynSig;
+    _codexIndexCache = { entries, byId, reverse, brokenRefs, dynamicTotal: dynamics.length, buildCount: _codexIndexBuildCount };
     return _codexIndexCache;
   }
 
@@ -1072,7 +1169,8 @@
     if (!base) return null;
     const exp = window.UVP_EXPANSAO_COLOSSAL;
     const isGm = ctx === 'MESA_MESTRE' && exp && exp.ensureExpansaoState && exp.ensureExpansaoState().gmRevealTruth === true;
-    const status = (exp && typeof exp.getEntityStatus === 'function') ? exp.getEntityStatus(key) : 'rumor';
+    // Cartaz é papel público: quem o tem na lista já o viu.
+    const status = base.kind === 'BNT' ? 'confirmed' : (exp && typeof exp.getEntityStatus === 'function') ? exp.getEntityStatus(key) : 'rumor';
     const out = Object.assign({}, base, { discoveryStatus: status, hasAuthorTruth: false });
     if (key.startsWith('MYS-') && isGm && window.UVP_MYSTERY_ENGINE) {
       const gm = window.UVP_MYSTERY_ENGINE.getGmMysteryView(key, 'MESA_MESTRE');
@@ -1080,6 +1178,14 @@
         out.authorTruth = gm.authorTruth;
         out.hasAuthorTruth = true;
       }
+    } else if (base.dynamic && isGm) {
+      const rec = getDynamicRecord(key);
+      if (rec && rec.authorTruth) { out.authorTruth = rec.authorTruth; out.hasAuthorTruth = true; }
+    }
+    // Mistério da partida já provado: a verdade passa a ser pública.
+    if (base.dynamic && base.kind === 'MYS' && status === 'confirmed') {
+      const rec = getDynamicRecord(key);
+      if (rec && rec.authorTruth) out.revealedTruth = rec.authorTruth;
     }
     return out;
   }
@@ -1103,9 +1209,18 @@
     const uniqueCount = idx.byId.size;
     const dupes = idx.entries.length - uniqueCount;
     const spoilerLeaks = idx.entries.filter(e => 'authorTruth' in e).map(e => e.id);
+    // Camada dinâmica: o texto público de nenhuma entrada pode trazer a verdade escondida de outra.
+    const publicText = idx.entries.filter(e => e.dynamic).map(e => ({ id: e.id, text: (e.name + ' ' + e.summary).toLowerCase() }));
+    dynamicRecords().forEach(r => {
+      const secret = String(r.authorTruth || '').trim().toLowerCase().slice(0, 28);
+      if (secret.length < 16) return;
+      publicText.forEach(t => { if (t.text.includes(secret)) spoilerLeaks.push(t.id + ':' + r.id); });
+    });
+    const staticTotal = (window.UVP_EXPANSAO_COLOSSAL && window.UVP_EXPANSAO_COLOSSAL.entityTotal) || 0;
     return {
-      ok: dupes === 0 && spoilerLeaks.length === 0 && idx.entries.length === ((window.UVP_EXPANSAO_COLOSSAL && window.UVP_EXPANSAO_COLOSSAL.entityTotal) || 0),
+      ok: dupes === 0 && spoilerLeaks.length === 0 && idx.entries.length === staticTotal + (idx.dynamicTotal || 0),
       totalEntries: idx.entries.length,
+      dynamicEntries: idx.dynamicTotal || 0,
       uniqueIds: uniqueCount,
       duplicates: dupes,
       brokenRefsCount: idx.brokenRefs.length,
@@ -1172,6 +1287,10 @@
       return { forward: e.links.slice(), reverse: e.reverseLinks.slice() };
     },
     search: searchCodex,
+    writeDynamic: writeDynamicEntry,
+    getDynamicRecord,
+    /** Entradas da partida como o jogador as vê (sem a verdade), as mais novas primeiro. */
+    listDynamic: () => buildCodexIndex().entries.filter(e => e.dynamic).map(e => getCodexEntry(e.id)).sort((a, b) => (Number(b.createdDay) || 0) - (Number(a.createdDay) || 0)),
     auditReferences: getCodexAudit,
     getSystemHealthReport,
     getCacheStats: () => ({
@@ -1182,6 +1301,7 @@
     invalidateCache: () => {
       _codexIndexCache = null;
       _codexIndexDbRef = null;
+      _codexIndexDynSig = '';
       return true;
     }
   });
@@ -2123,12 +2243,12 @@
   if (window.UVP_EVENT_BUS && typeof window.UVP_EVENT_BUS.on === 'function') {
     const onPresenceActorDied = (ev) => {
       const p = (ev && ev.payload) || {};
-      if (p.npcId || p.actorId || p.id) pruneInvalidPresences();
+      if (p.npcId || p.actorId || p.id) uvpRunListenerTx('Presença: morte de ator', ['UVP_LOCATION_PRESENCE_ENGINE'], pruneInvalidPresences);
     };
     // ACTOR_DIED é apelido de NPC_DIED no barramento (UVP_EVENT_ALIASES): um ouvinte basta.
     window.UVP_EVENT_BUS.on('NPC_DIED', onPresenceActorDied, { engine: 'UVP_LOCATION_PRESENCE_ENGINE' });
     window.UVP_EVENT_BUS.on('ISLAND_DESTROYED', () => {
-      pruneInvalidPresences();
+      uvpRunListenerTx('Presença: ilha destruída', ['UVP_LOCATION_PRESENCE_ENGINE'], pruneInvalidPresences);
     }, { engine: 'UVP_LOCATION_PRESENCE_ENGINE' });
   }
 
@@ -3361,15 +3481,16 @@
         state.recruitCandidates = state.recruitCandidates.filter(c => String(c.id || '').toUpperCase() !== deadId);
       }
     };
-    window.UVP_EVENT_BUS.on('NPC_DIED', onProcActorDied, { engine: 'UVP_PROCEDURAL_ENGINE' });
-    window.UVP_EVENT_BUS.on('ISLAND_DESTROYED', (ev) => {
+    window.UVP_EVENT_BUS.on('NPC_DIED', (ev) => uvpRunListenerTx('Procedural: morte de ator', ['UVP_PROCEDURAL_ENGINE'], () => onProcActorDied(ev)), { engine: 'UVP_PROCEDURAL_ENGINE' });
+    const onProcIslandDestroyed = (ev) => {
       const locKey = String(ev && ev.payload && (ev.payload.locId || ev.payload.islandCode) || '').toUpperCase();
       if (!locKey) return;
       const pw = ensureProceduralState();
       if (pw) {
         pw.encounters = pw.encounters.filter(e => String(e.islandCode || '').toUpperCase() !== locKey);
       }
-    }, { engine: 'UVP_PROCEDURAL_ENGINE' });
+    };
+    window.UVP_EVENT_BUS.on('ISLAND_DESTROYED', (ev) => uvpRunListenerTx('Procedural: ilha destruída', ['UVP_PROCEDURAL_ENGINE'], () => onProcIslandDestroyed(ev)), { engine: 'UVP_PROCEDURAL_ENGINE' });
   }
 
   window.UVP_PROCEDURAL_ENGINE = Object.freeze({

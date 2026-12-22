@@ -18,8 +18,8 @@
       "size": 199956
     },
     "public/js/02-rules-and-power-catalogs.js": {
-      "sha256": "181bd49aff2cc11ca9884ed5f0a21bf2c9f7e818df61e3efb8c6d16e83a750fd",
-      "size": 618211
+      "sha256": "b6181606ec90e29d7a91d9ce1d2fb2294a9d3c32c1add2a1a23fc23615a8bd0f",
+      "size": 643133
     },
     "public/js/03-rules-authority.js": {
       "sha256": "454c53caa9bc14b876b8cad86337781d54c33fccee0e3a45e7ae009a4987f107",
@@ -38,28 +38,28 @@
       "size": 70033
     },
     "public/js/07-narrative-engine.js": {
-      "sha256": "8fc54dd45ea83454667450f10f0edce88e0e123e2a504a4fdf76d5b183e902fb",
-      "size": 94838
+      "sha256": "eb2ccf259beca73e9642bee638d3c03fdfa2e7e00a6652da67f235c88d6d66f0",
+      "size": 104441
     },
     "public/js/08-ui-renderers.js": {
-      "sha256": "4a8a2bea80446bbecf64961f326d229d0177fdfbdc07d75ac0f7d8a5c7659138",
-      "size": 361276
+      "sha256": "7558a6d6ac36b4b4981361115a7e44d12b2dde28cfd96a2fe67a7a0939534443",
+      "size": 366007
     },
     "public/js/09-hubs-and-architecture.js": {
-      "sha256": "bef0dff78af1fe1b827d162a46ac724a56eb7050b5b9b52402511ee7eb1eee70",
-      "size": 516779
+      "sha256": "662c22ab576ad2cd538ee0b566a52eec0c4856af19fe2c3e95e318466a5755e6",
+      "size": 518681
     },
     "public/js/10-app-bootstrap.js": {
       "sha256": "88c8b8d5d33ad5b4ae4955a2fbe5615ac2f54c3f4a89b037f9bd88c5b799a12f",
       "size": 7544
     },
     "public/js/11-expansion-engines-v6.js": {
-      "sha256": "5e70abec9309288f90d0f57cc94ab18fe75db5dcdd73c5e705adc215743dcdb7",
-      "size": 366748
+      "sha256": "55ff85f54ad0c8bf85a21b1c446132d1dc4cfaaebbf1f2ce6fe6257ffb0163af",
+      "size": 433557
     },
     "public/js/12-core-infra-v5.js": {
-      "sha256": "188e3ff68fcdde682e1b29eb8f5e1718352874f2fac8b4d27e69bbf28ad3140f",
-      "size": 205495
+      "sha256": "2d7051a73c4ab236819fff9f2ee9d01956fa5391b48d715b0c542dc54beb028b",
+      "size": 213965
     },
     "public/js/13-unified-ui-and-aliases.js": {
       "sha256": "ccb754db6e506fb745cb0b416fbbe34a22d05f9d9afc43ec1a66a3d8ff237f4d",
