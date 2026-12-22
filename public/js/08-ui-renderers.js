@@ -23,7 +23,7 @@ function preserveFocusRefresh(selector, fn) {
 
 
 function updateHeader() {
-  document.getElementById('hdr-crew').textContent = state.meta.crewName || 'Sem tripulação';
+  document.getElementById('hdr-crew').textContent = state.meta.crewName || ((state.crew || []).length ? 'Bando sem nome' : 'Sem tripulação');
   document.getElementById('hdr-chapter').textContent = state.started ? `Cap. ${state.meta.chapter} · Cena ${state.meta.sceneNumber}` : 'Campanha do 0 · Cena 0';
   document.getElementById('hdr-day').textContent = state.worldDay;
   if (typeof window !== 'undefined') {

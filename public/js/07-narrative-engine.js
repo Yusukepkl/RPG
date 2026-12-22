@@ -723,12 +723,12 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
 
   /** O que cada saída do clímax arrisca e cobra (o ato em si vem de ARC_CLIMAX_ACTS). */
   const ARC_ACT_STAKES = {
-    'enfrentar': ['Quem bate numa farda não volta a ser desconhecido', 'Sangue e desgaste'],
-    'tirar-civis': ['O navio pesado foge devagar', 'Espaço, água e o sossego do bando'],
-    'destruir-prova': ['Fogo não escolhe papel, e o prédio está cercado', 'Parecer culpado para sempre'],
-    'gritar-verdade': ['Quem escuta pode não acreditar', 'O capitão vira alvo no ponto mais alto da ilha'],
-    'furar-cerco': ['A corrente do bloqueio já partiu navios maiores', 'O casco'],
-    'fuga-custodia': ['A palavra do Governo pode não valer nada', 'As mãos do capitão nas algemas']
+    'enfrentar': ['Quem bate numa farda não volta a ser desconhecido', 'Sangue e desgaste', 'Que todos vejam quem apontou o dedo'],
+    'tirar-civis': ['O navio pesado foge devagar', 'Espaço, água e o sossego do bando', 'Quem ainda dá para salvar'],
+    'destruir-prova': ['Fogo não escolhe papel, e o prédio está cercado', 'Parecer culpado para sempre', 'Que ninguém mais seja preso com papel falso'],
+    'gritar-verdade': ['Quem escuta pode não acreditar', 'O capitão vira alvo no ponto mais alto da ilha', 'Que alguém saiba o que aconteceu de verdade'],
+    'furar-cerco': ['A corrente do bloqueio já partiu navios maiores', 'O casco', 'Abrir caminho para todo barco que quiser sair'],
+    'fuga-custodia': ['A palavra do Governo pode não valer nada', 'As mãos do capitão nas algemas', 'O bando inteiro fora do porto']
   };
 
   /**
@@ -741,7 +741,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     const add = (key, label, rumo, prioridade, risco, preco, outcome, engineAction) => out.push({ id: `opt-${sceneNumber}-arcos-${key}`, label, rumo, prioridade, risco, preco, outcome, engineAction });
     (beats.acts || []).forEach(x => {
       const st = ARC_ACT_STAKES[x.id];
-      add('ato-' + x.id, x.label, 'O ato do capitão', 'O que o mundo vai lembrar deste dia', st[0], st[1], `${cap} olha a ilha uma vez só e escolhe.`, { type: 'arc_climax', actId: x.id });
+      add('ato-' + x.id, x.label, 'O ato do capitão', st[2], st[0], st[1], `${cap} olha a ilha uma vez só e escolhe.`, { type: 'arc_climax', actId: x.id });
     });
     (beats.third || []).forEach(m => add('terceiro-' + m.id, `Pôr ${m.name} ao lado do capitão na foto do cartaz`, 'O terceiro nome', 'Quem o mundo vai caçar junto', 'Cartaz não se devolve', `O sossego de ${m.name}`, 'O fotógrafo do Governo levanta a câmera no meio da confusão.', { type: 'arc_third', memberId: m.id }));
     (beats.escape || []).forEach(d => add('fuga-' + d.code, `Fugir pelo mar até ${d.name}`, 'Fuga', 'Tirar o bando vivo daqui', 'O bloqueio atira antes de perguntar', 'O casco, e talvez alguém', `${cap} aponta a proa e não espera a maré.`, { type: 'arc_escape', toCode: d.code }));
@@ -755,7 +755,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     if (beats.rescue) add('resgate', `Tirar ${beats.rescue.name} da cela`, 'Resgate', 'Ninguém fica para trás', 'A guarda espera por isso', 'Sangue, se o alarme tocar', `O bando rodeia a prisão de ${loc} depois que as lanternas mudam de turno.`, { type: 'arc_rescue' });
     if (beats.rescueVoyage) add('rumo-resgate', `Zarpar para ${beats.rescueVoyage.place}, onde ${beats.rescueVoyage.name} está preso`, 'Resgate', 'Ninguém fica para trás', 'Porto de Marinha', 'Dias de mar', `${cap} abre a carta na mesa e ninguém pergunta para onde.`, { type: 'arc_voyage', toCode: beats.rescueVoyage.code });
     if (beats.truth) add('verdade', beats.truth.label, 'A verdade', 'Saber quem fez aquilo', 'Pergunta certa em ouvido errado', 'Mexer na ferida de alguém', `${cap} puxa um banco e pergunta baixo.`, { type: 'arc_truth' });
-    if (beats.memberDeed) add('feito-tripulante', `Deixar ${beats.memberDeed.name} resolver sozinho uma encrenca do cais`, 'Nome no mundo', `O nome de ${beats.memberDeed.name}`, 'Pode voltar machucado', 'Confiança', `${cap} cruza os braços e fica no navio. A encrenca é de ${beats.memberDeed.name}.`, { type: 'arc_member_deed', memberId: beats.memberDeed.id });
+    if (beats.memberDeed) add('feito-tripulante', `Deixar ${beats.memberDeed.name} resolver por conta própria uma encrenca do cais`, 'Nome no mundo', `O nome de ${beats.memberDeed.name}`, 'Pode voltar machucado', 'Confiança', `${cap} cruza os braços e fica no navio. A encrenca é de ${beats.memberDeed.name}.`, { type: 'arc_member_deed', memberId: beats.memberDeed.id });
     if (beats.voyage) add('rumo', `Zarpar rumo a ${beats.voyage.name}`, 'Rota', 'O próximo pedaço de mar', 'O mar de lá não perdoa erro', 'Dias de viagem', `${cap} marca ${beats.voyage.name} na carta com a ponta da faca.`, { type: 'arc_voyage', toCode: beats.voyage.code });
     return out;
   }
@@ -1146,7 +1146,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
 
     const titlePrefixes = ['O Confronto em', 'Os Segredos de', 'A Névoa Sobre', 'Maré Agitada em', 'Passos Firmes em', 'Entre o Aço e a Salmoura em'];
     const pfx = titlePrefixes[sceneNumber % titlePrefixes.length];
-    const derivedTitle = `${pfx} ${loc.split(' ')[0] || 'Docas'}`;
+    const derivedTitle = arcMoment === 'crise' ? `A queda de ${loc}` : arcMoment === 'fuga' ? `Fora de ${loc}` : `${pfx} ${loc.split(' ')[0] || 'Docas'}`;
 
     return {
       id: sceneNumber,

@@ -7569,7 +7569,7 @@
       const n = Number(sceneNumber) || 0;
       if (a.arcs.arc5 && a.arcs.arc5.status === 'ativo') { /* eco: só as pistas e o resgate */ }
       else {
-        const dest = n % ARC_TUNING.voyageHintEveryScenes === 0 ? arcsNextDestination(a) : null;
+        const dest = n % ARC_TUNING.voyageHintEveryScenes === 0 && !weatherHere().closesPort ? arcsNextDestination(a) : null;
         if (dest) out.voyage = { code: dest.code, name: dest.name };
         if (n % ARC_TUNING.memberDeedEveryScenes === 1) {
           const free = arcsFreeCrew().filter(m => (memberClass(m) || {}).classId === 'combatente' || m.combatant);
@@ -7579,7 +7579,7 @@
       }
     }
     if (a.captured && a.captured.status === 'preso' && a.captured.code === here.code) out.rescue = { name: a.captured.name };
-    else if (a.captured && a.captured.status === 'preso' && a.phase !== 'chegada' && a.phase !== 'escalada') out.rescueVoyage = { name: a.captured.name, code: a.captured.code, place: a.captured.place };
+    else if (a.captured && a.captured.status === 'preso' && a.phase !== 'chegada' && a.phase !== 'escalada' && !weatherHere().closesPort) out.rescueVoyage = { name: a.captured.name, code: a.captured.code, place: a.captured.place };
     const clue = arcsTruthSource(a, here);
     if (clue) out.truth = clue;
     return out;

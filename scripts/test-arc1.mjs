@@ -60,7 +60,7 @@ const PLAY = `(function play(input, budget, rivalPolicy) {
   const s = window.UVP_ARC1.status();
   return {
     st: { ok: st.ok }, log, prose, status: s.status, milestones: s.milestones,
-    rival: state.rivalCrew, antagonist: s.antagonist, objective: state.meta.objective, arcName: state.arc && state.arc.name,
+    rival: state.rivalCrew, antagonist: s.antagonist, objective: state.meta.objective, arcName: state.arc && state.arc.name, nextArc: state.enginesV6.arcs && state.enginesV6.arcs.current,
     crew: state.crew.map(m => ({ name: m.name, classId: m.classId, subclass: m.subclass, title: m.title || '' })),
     systems: window.UVP_POWER_ENGINE.getPowerSheet().systems.map(x => x.id),
     pendingFruit: window.UVP_POWER_ENGINE.getPowerSheet().pendingFruit,
@@ -255,7 +255,9 @@ SEEDS.forEach((seed, i) => {
       assert.ok(r.gear.some(g => /Tesouro do arco 1/.test(g)), 'peça guardada no baú como tesouro: ' + r.gear.join(','));
     }
     // Gancho para fora do mar inicial; a rival segue no mundo.
-    assert.equal(r.arcName, 'Rumo à Montanha Reversa');
+    // O arco 2 (Pacote A5) abre na mesma cena em que o arco 1 fecha.
+    assert.equal(r.arcName, 'Bandeira própria');
+    assert.equal(r.nextArc, 'arc2');
     assert.ok(r.objective && !/^Livre/.test(r.objective));
     assert.equal(r.rival.met, true);
     // O relógio anda pela ação: recrutar 1 h, briga 1 h; nenhuma cena para o tempo.
