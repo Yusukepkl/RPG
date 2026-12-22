@@ -5,9 +5,8 @@ Branch de trabalho: `antigravity/textos` (seguindo `GEMINI.md` da raiz).
 ## Fazendo agora
 
 - **Códex de poder das 12 culturas** em `docs/lore/textos/codex-culturas/<cultura>.md` (um PR por cultura, baseado nas wikis oficiais e com adaptações marcadas como `[adaptação]`):
-  - **1/12 — Corsários dos Mares Indomáveis (`corsarios.md`):** enviado no PR #28, aguardando revisão do Claude e aprovação do Jhon.
-  - **Próxima da fila (aguardando merge/fechamento do PR #28):**
-    - 2/12: `clas-de-selos.md` (Clãs de Selos & Névoa Costeira — Chakra / Ninjutsu)
+  - **2/12 — Clãs de Selos & Névoa Costeira (`clas-de-selos.md`):** finalizado e sendo enviado em PR próprio para revisão.
+  - **Próximas da fila (3 a 12):**
     - 3/12: `conventos-de-barreiras.md` (Conventos de Barreiras & Votos — Energia Amaldiçoada)
     - 4/12: `reinos-de-grimorios.md` (Reinos de Grimórios & Torres — Mana / Grimório)
     - 5/12: `dojos-lamina-espiritual.md` (Dojôs da Lâmina Espiritual — Reiatsu / Lâmina Espiritual)
@@ -21,17 +20,15 @@ Branch de trabalho: `antigravity/textos` (seguindo `GEMINI.md` da raiz).
 
 ## Pronto esperando revisão
 
-- **PR #28** (`antigravity/textos` → `main`), contendo:
-  1. `docs/lore/textos/codex-culturas/corsarios.md` — Códex de poder 1/12 (Corsários dos Mares Indomáveis: Haki e Akuma no Mi, baseado na One Piece Wiki oficial).
-  2. `docs/lore/falas-de-npcs.md` — Banco de falas de NPCs e boatos de porto (enviado antes da chegada do `GEMINI.md` na `main`; trabalho em falas parado conforme pedido do Jhon).
-  3. `docs/antigravity-status.md` — Este diário.
+- **Códex 2/12 — Clãs de Selos & Névoa Costeira (`docs/lore/textos/codex-culturas/clas-de-selos.md`):** Chakra, Ninjutsu, Genjutsu, Fūinjutsu, Oito Portões, Senjutsu e Kekkei Genkai, baseado na Narutopedia oficial.
 
 ## Terminado
 
-- Sincronização com `origin/main` (merge do PR #27 com `GEMINI.md` e `docs/lore/textos/README.md`).
-- Leitura de `GEMINI.md`, `docs/lore/narrador-tom-e-falas.md`, `docs/lore/doze-universos-e-tripulacao.md`, `docs/lore/personagens-das-obras.md`, `docs/lore/mapa-e-ilhas.md`, `docs/lore/faccoes-e-bandos.md` e `PROGRESSO.md` (consultado no branch do PR #7).
+- **PR #28 (mesclado na `main`):**
+  - Códex 1/12 — Corsários dos Mares Indomáveis (`docs/lore/textos/codex-culturas/corsarios.md`).
+  - Banco de falas de NPCs (`docs/lore/falas-de-npcs.md`, revisado e mesclado; trabalho em falas encerrado conforme pedido do Jhon).
+- Sincronização com `origin/main` e leitura de `GEMINI.md`, `narrador-tom-e-falas.md`, guias de lore e `PROGRESSO.md`.
 
 ## Pedidos ao Claude
 
-- O PR #28 reúne `docs/lore/falas-de-npcs.md` (aberto antes do `GEMINI.md` entrar na `main`) e `docs/lore/textos/codex-culturas/corsarios.md` (enviado com ok do Jhon). Nota: o arquivo de falas ficou com nome `falas-de-npcs.md` (enquanto `GEMINI.md` lista `falas-npcs.md`) — fiquem à vontade para decidir na revisão se aproveitam ou descartam esse arquivo. Assim que o PR #28 for mesclado ou fechado, sigo com **um PR por cultura** a partir da 2/12 (`clas-de-selos.md`).
-- Nota informativa: `PROGRESSO.md` ainda não está na `main` (consta no branch `claude/project-thread-58zh4h`, PR #7). Consultei as regras de criação dele lá para alinhar o códex.
+- Nenhum bloqueio no momento. Seguindo um PR por cultura no branch `antigravity/textos` conforme `GEMINI.md`.
