@@ -1154,7 +1154,7 @@
       const insight = 'Conexão confirmada entre ' + ms.discoveredClues.length + ' pistas (vínculos: ' + ((ent && ent.links) || 'arquivos locais') + '). A verdade final permanece velada até verificação direta.';
       if (!ms.linkedInsights.includes(insight)) ms.linkedInsights.push(insight);
       ms.crossReferenced = true;
-      ms.status = 'Cruzado';
+      if (ms.status !== 'Confirmado') ms.status = 'Cruzado';
       safeLedger('MISTERIO-V6', `Cruzamento seguro realizado em ${mysId} (antiSpoilerFogOfWar preservado).`);
       recordCauseSafe('MYSTERY_CROSSED', `Cruzamento seguro em ${mysId}`, v.worldSim.day, [mysId], ['UVP_MYSTERY_ENGINE']);
       if (tx) tx.queueEvent('MYSTERY_CROSSED', { mysId, status: ms.status }, { sourceEngine: 'UVP_MYSTERY_ENGINE' });

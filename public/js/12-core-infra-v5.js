@@ -1169,7 +1169,8 @@
     if (!base) return null;
     const exp = window.UVP_EXPANSAO_COLOSSAL;
     const isGm = ctx === 'MESA_MESTRE' && exp && exp.ensureExpansaoState && exp.ensureExpansaoState().gmRevealTruth === true;
-    const status = (exp && typeof exp.getEntityStatus === 'function') ? exp.getEntityStatus(key) : 'rumor';
+    // Cartaz é papel público: quem o tem na lista já o viu.
+    const status = base.kind === 'BNT' ? 'confirmed' : (exp && typeof exp.getEntityStatus === 'function') ? exp.getEntityStatus(key) : 'rumor';
     const out = Object.assign({}, base, { discoveryStatus: status, hasAuthorTruth: false });
     if (key.startsWith('MYS-') && isGm && window.UVP_MYSTERY_ENGINE) {
       const gm = window.UVP_MYSTERY_ENGINE.getGmMysteryView(key, 'MESA_MESTRE');
