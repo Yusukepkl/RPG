@@ -52,3 +52,16 @@ Execução nativa, em etapas, na branch empilhada sobre o PR 7 (o Jhon aprovou o
 - Testes ARCS-29 a ARCS-34, com o fluxo inteiro jogado pelas opções em três sementes.
 ### 5. Fechamento
 - Navegador real com capturas em `production/qa/evidence/`; ADR 0004; GDD curto; hashes; `npm test`, `tsc`, `vite build`; `PROGRESSO.md`; PR.
+
+## Notas de implementação (salvas na pausa de 2026-12-22)
+
+- Estado em `enginesV6.arcs`, motor `UVP_ARCS` em 11, no modelo de `UVP_ARC1`: `ensure` para save antigo em tx derivada, `tick(cena, tx)`, passo diário em `stepLivingDayStart`. Dados e funções puras em 02; ações de cena em 07.
+- Tx aninhada em 11 lança erro com `ok:false`: dentro de uma tx, só devolver `ok:false` quando a reversão é desejada.
+- `state.living.deeds` corta em 80: contar os feitos por tripulante quando o feito fica conhecido, não pela lista.
+- Arco 2 abre com o arco 1 concluído e fecha ao sair dos Blues; arco 3 fecha na posição GL > 200 ou com 40 dias; arco 4 fecha na passagem; gatilho tardio com mais de 90 dias desde o arco 3 ou além do Paraíso; arco 5 espera 3 tripulantes vivos.
+- O palco evita a ilha do marco 15 do Chapéu de Palha; se o bando estiver lá em ±3 dias, adiar.
+- Bando do jogador em `supernovaCrews` com `player:true`: tirar de `crewActors()` (11) e das escolhas de rival; as checagens `length === 10` (09) passam a contar só os rivais; card da Pior Geração em 08.
+- Cartazes: capitão e tripulantes ficam abaixo do limiar antes do arco 5 (teto em `issuePoster`, `raisePoster`, `applyFeat`); depois só os três passam.
+- Tripulante capturado segue contando em `crewRoster` (Classe/Subclasse sem repetir) até o resgate.
+- Verdade do conspirador: cerca de 4 pistas (testemunha vale 2, gente salva vale 1), depois `crossReference` e `confirmMystery`.
+- Bloqueio, caçada, dano ao navio e ferimentos usam os motores existentes; `UVP_COMBAT_RESOLVER.resolveTurn` não letal para o ato "enfrentar".

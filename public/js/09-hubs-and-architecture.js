@@ -2718,7 +2718,9 @@
 
   function openEntityModal(id, allowGmTruth) {
     const all = getAllEntities();
-    const ent = all.find(x => x.id === id);
+    // Entrada criada na partida (camada dinâmica do códex) entra pelo códex, já sem a verdade escondida.
+    const dyn = window.UVP_WORLD_CODEX ? window.UVP_WORLD_CODEX.getEntry(id, allowGmTruth ? 'MESA_MESTRE' : undefined) : null;
+    const ent = all.find(x => x.id === id) || (dyn && dyn.dynamic ? Object.assign({ _kind: 'DYN' }, dyn) : null);
     if (!ent) return;
     closeModal();
     const k = ensureExpansaoState();
@@ -2737,6 +2739,16 @@
         (showTruth
           ? '<div class="p-3 rounded-lg border border-amber-500/40 bg-slate-950"><div class="text-amber-300 font-semibold mb-1">Verdade do Autor (visível apenas na Mesa Mestre)</div><p class="text-slate-100">' + esc(ent.authorTruth) + '</p></div>'
           : '<div class="p-2.5 rounded-lg border border-slate-800 bg-slate-950 text-slate-400">Verdade do Autor protegida contra spoiler. Consulte exclusivamente pela Mesa Mestre.</div>') +
+        '</div>';
+    } else if (ent._kind === 'DYN') {
+      const truth = ent.authorTruth || ent.revealedTruth;
+      const linkName = (ref) => { const e = window.UVP_WORLD_CODEX.getEntry(ref); return e && e.discoveryStatus !== 'hidden' ? e.name : null; };
+      const links = (ent.links || []).map(linkName).filter(Boolean);
+      bodyHtml = '<div class="space-y-3 text-xs leading-relaxed">' +
+        '<div><span class="text-slate-400">Estado:</span> <strong class="text-amber-200">' + (ent.discoveryStatus === 'confirmed' ? 'Confirmado' : 'Rumor') + '</strong></div>' +
+        '<p class="text-slate-200">' + esc(ent.summary) + '</p>' +
+        (links.length ? '<div><span class="text-slate-400">Ligações:</span> <span class="text-slate-300">' + links.map(esc).join(' · ') + '</span></div>' : '') +
+        (truth ? '<div class="p-3 rounded-lg border border-amber-500/40 bg-slate-950"><div class="text-amber-300 font-semibold mb-1">' + (ent.revealedTruth ? 'A verdade, provada pelo bando' : 'Verdade do Autor (visível apenas na Mesa Mestre)') + '</div><p class="text-slate-100">' + esc(truth) + '</p></div>' : '') +
         '</div>';
     } else if (ent._kind === 'EVT') {
       bodyHtml = '<div class="space-y-2 text-xs leading-relaxed">' +

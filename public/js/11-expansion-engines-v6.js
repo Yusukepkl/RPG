@@ -45,6 +45,11 @@
     const db = getDb();
     if (!db || !id) return null;
     const key = String(id).trim().toUpperCase();
+    // Mistério criado na partida (camada dinâmica do códex), no formato dos mistérios do banco.
+    if (/^MYS-D\d{3}$/.test(key)) {
+      const rec = window.UVP_WORLD_CODEX ? window.UVP_WORLD_CODEX.getDynamicRecord(key) : null;
+      return rec ? { id: rec.id, question: rec.name, publicKnowledge: rec.summary, authorTruth: rec.authorTruth || '', links: (rec.links || []).join(', '), initialStatus: 'Em andamento', linkedLoreId: '' } : null;
+    }
     const groups = [
       db.locations, db.npcs, db.chars, db.powerSystems, db.passives,
       db.techniques, db.items, db.organizations, db.events, db.mysteries
@@ -1060,8 +1065,42 @@
       discoveredClues: ms.discoveredClues.slice(),
       linkedInsights: ms.linkedInsights.slice(),
       crossReferenced: ms.crossReferenced,
+      // Só um mistério da partida já provado pelo bando mostra a verdade.
+      revealedTruth: ms.status === 'Confirmado' ? ent.authorTruth : null,
       hasAuthorTruth: false
     };
+  }
+
+  /**
+   * Abre um mistério da partida (MYS-D...): entrada no códex dinâmico e ficha de pistas.
+   * @param {{question: string, publicKnowledge: string, authorTruth: string, links?: string[], sea?: string}} input
+   */
+  function openMystery(input) {
+    const p = input || {};
+    if (!String(p.question || '').trim() || !String(p.authorTruth || '').trim()) return { ok: false, msg: 'Mistério sem pergunta ou sem verdade.' };
+    return runTx('Mistério da partida', ['UVP_MYSTERY_ENGINE', 'UVP_WORLD_CODEX'], () => {
+      const w = window.UVP_WORLD_CODEX.writeDynamic({ kind: 'MYS', name: p.question, summary: p.publicKnowledge || '', authorTruth: p.authorTruth, links: p.links || [], sea: p.sea }, { discover: 'rumor', source: 'História do bando' });
+      if (!w.ok) return { ok: false, msg: w.error };
+      ensureState().mysteries[w.id] = { discoveredClues: [], linkedInsights: [], status: 'Em andamento', crossReferenced: false };
+      return { ok: true, mysId: w.id };
+    });
+  }
+
+  /** O bando prova um mistério da partida: precisa das pistas já cruzadas. A verdade vira pública. */
+  function confirmMystery(mysId, source) {
+    const v = ensureState();
+    const ms = v && v.mysteries[mysId];
+    if (!ms || !/^MYS-D/.test(String(mysId))) return { ok: false, msg: 'Só um mistério da partida pode ser provado pelo bando.' };
+    if (ms.status === 'Confirmado') return { ok: true, already: true };
+    if (!ms.crossReferenced) return { ok: false, msg: 'As pistas ainda não foram cruzadas.' };
+    return runTx('Mistério provado (' + mysId + ')', ['UVP_MYSTERY_ENGINE'], (tx) => {
+      ms.status = 'Confirmado';
+      const exp = getExp();
+      if (exp && typeof exp.discoverEntity === 'function') exp.discoverEntity(mysId, 'confirmed', source || 'Prova reunida pelo bando');
+      recordCauseSafe('MYSTERY_CONFIRMED', 'Verdade provada: ' + getEntityReadOnly(mysId).question, v.worldSim.day, [mysId], ['UVP_MYSTERY_ENGINE']);
+      if (tx) tx.queueEvent('MYSTERY_CONFIRMED', { mysId, day: v.worldSim.day }, { sourceEngine: 'UVP_MYSTERY_ENGINE' });
+      return { ok: true, truth: getEntityReadOnly(mysId).authorTruth };
+    });
   }
 
   function getGmMysteryView(mysId, contextTag) {
@@ -1094,7 +1133,7 @@
       }
       if (ms.status === 'Oculto') ms.status = 'Em andamento';
       const exp = getExp();
-      if (exp && typeof exp.discoverEntity === 'function') exp.discoverEntity(mysId, 'investigacao', source || 'Pista coletada');
+      if (exp && typeof exp.discoverEntity === 'function') exp.discoverEntity(mysId, 'rumor', source || 'Pista coletada');
       safeLedger('MISTERIO-V6', `Pista reunida em ${mysId}: ${clean}`);
       recordCauseSafe('CLUE_COLLECTED', `Pista reunida em ${mysId}`, v.worldSim.day, [mysId], ['UVP_MYSTERY_ENGINE']);
       if (tx) tx.queueEvent('CLUE_COLLECTED', { mysId, cluesCount: ms.discoveredClues.length }, { sourceEngine: 'UVP_MYSTERY_ENGINE' });
@@ -1127,7 +1166,9 @@
   function listPublicMysteries() {
     const db = getDb();
     if (!db || !Array.isArray(db.mysteries)) return [];
-    return db.mysteries.map(m => getPublicMysteryView(m.id)).filter(Boolean);
+    // Os mistérios da partida vêm antes: são os que o bando está vivendo.
+    const own = Object.keys((ensureState() || {}).mysteries || {}).filter(id => /^MYS-D/.test(id));
+    return own.concat(db.mysteries.map(m => m.id)).map(getPublicMysteryView).filter(Boolean);
   }
 
   window.UVP_MYSTERY_ENGINE = Object.freeze({
@@ -1138,7 +1179,9 @@
     getGmMysteryView,
     listPublicMysteries,
     collectClue,
-    crossReference
+    crossReference,
+    openMystery,
+    confirmMystery
   });
 
   // ---------------------------------------------------------------------------
