@@ -390,14 +390,16 @@ runCase(suite.rulesAndRegressionTests, 'CP6-REGR-02', 'Estilo e ícones locais e
   return 'Fallback offline + 9 namespaces ativos/v5.0.0 100% íntegros';
 });
 
-runCase(suite.rulesAndRegressionTests, 'CP6-REGR-03', '3 arquivos históricos protegidos, ponto rp-1797617307121-PKG-FIX-CP5-311 e wrapper App.tsx íntegros', () => {
+runCase(suite.rulesAndRegressionTests, 'CP6-REGR-03', '3 arquivos históricos protegidos, histórico de pacotes no registry e wrapper App.tsx íntegros', () => {
   for (const rel of PROTECTED_FILES) {
     assert.equal(fs.existsSync(path.join(rootDir, rel)), true, `Ausente: ${rel}`);
   }
-  const hasRp = fs.existsSync(path.join(rootDir, 'updates', 'backups', 'rp-1797617307121-PKG-FIX-CP5-311', 'restore-manifest.json'));
-  assert.equal(hasRp, true);
+  // Os pontos de restauração antigos (updates/backups/) saíram do repositório em 2026-12;
+  // continuam no histórico do git (commit 9ef2343). O registro dos pacotes aplicados fica.
+  const reg = JSON.parse(fs.readFileSync(path.join(rootDir, 'updates', 'registry.json'), 'utf8'));
+  assert.ok(reg.appliedPackages.some(p => p.restoreId === 'rp-1797617307121-PKG-FIX-CP5-311'));
   assert.ok(appTsx.includes('src="/game.html"'));
-  return 'Baselines históricos + restoreId CP5 + iframe App.tsx íntegros';
+  return 'Baselines históricos + restoreId CP5 no registry + iframe App.tsx íntegros';
 });
 
 runCase(suite.rulesAndRegressionTests, 'CP6-REGR-04', 'Regressão das 5 exclusões EXCL-* (catálogo ativo, cenas e lore público sem 1522/CM/timeskip)', () => {
