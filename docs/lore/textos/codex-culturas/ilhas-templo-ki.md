@@ -73,7 +73,7 @@ Alinhado ao [guia das 12 culturas](../../doze-universos-e-tripulacao.md#3-quem-a
 - **Contra Espírito (`Haki` / `Reiatsu`):** vontade superior pode impor pressão e tocar Logias melhor que ki comum; em força bruta de impacto, Ki de alto estágio rivaliza de frente.
 - **Contra Chakra, Mana e Nen:** disputam em potência e controle; ki aparente entrega a posição a qualquer leitor de energia.
 - **Contra Biológico (`Fator Mutante`) e Físico (`Ferro Negro`):** decide na força, velocidade e guarda de aura; disco cortante supera armaduras pesadas se acertar limpo.
-- **Anulações nomeadas `[adaptação]`:** **Kairouseki** e **Anti-Magia** não cortam Ki; **Selo Shinobi** só restringe se aplicado em contato direto.
+- **Anulações nomeadas `[adaptação]`:** **Kairouseki** e **Anti-Magia** não cortam Ki; **Selo Shinobi** não afeta Ki (ele só sela chakra e maldição).
 
 ## Personagens — East Blue e Grand Line
 Alinhado a [`personagens-das-obras.md`](../../personagens-das-obras.md#28-dragon-ball-ilhas-templo-de-disciplina--ki) (fora da região-base, só por boato ou evento raro):
