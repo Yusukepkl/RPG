@@ -21,3 +21,4 @@ production/session-state/*
 .claude/worktrees/
 docs/consistency-failures.md
 dist-functions/
+dist-playdrop/
