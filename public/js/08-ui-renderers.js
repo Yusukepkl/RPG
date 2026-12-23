@@ -461,12 +461,7 @@ function renderJogar() {
           ${Array.isArray(s.mechanicalNotes) && s.mechanicalNotes.length ? `<div class="uvp-logbook mt-3 p-2.5 text-[12px] space-y-0.5"><div class="uvp-logbook-title text-[11px] font-bold">Registro do diário de bordo</div>${s.mechanicalNotes.map(n => `<div>· ${esc(n)}</div>`).join('')}</div>` : ''}
         </div>
 
-        <div class="card p-4 space-y-2">
-          <h2 class="text-xs font-bold uppercase tracking-wider text-emerald-300">Autonomia antes da decisão (incluindo discordância)</h2>
-          <div class="grid sm:grid-cols-2 gap-2">
-            ${s.autonomousActions.map(a => `<div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 text-xs"><div class="font-bold text-slate-100">${esc(a.who)} <span class="font-normal text-slate-400">· ${esc(a.role)}</span></div><div class="text-slate-300 mt-0.5">${esc(a.action)}</div><div class="text-[10px] text-amber-300 mt-1">Custo: ${esc(a.cost)}</div></div>`).join('')}
-          </div>
-        </div>
+        ${crewActsCardHtml(s)}
       </div>
 
       <div class="card p-4 space-y-3 border-amber-500/40">
@@ -2246,6 +2241,37 @@ function wireVideoMesaEvents(el) {
   };
 }
 
+/** Um ato por conta própria: quem, marca, o que fez, por quê, resultado e custo. */
+function crewActHtml(a) {
+  return `<div class="p-2.5 rounded-lg bg-slate-900 border ${a.defies ? 'border-rose-400/50' : 'border-slate-800'} text-xs space-y-0.5" data-crew-act="${esc(a.mark || 'Mundo')}">
+      <div class="flex flex-wrap items-center justify-between gap-1.5"><div class="font-bold text-slate-100">${esc(a.who)} <span class="font-normal text-slate-400">· ${esc(a.role)}</span></div>${a.mark ? `<span class="pill !py-0 !px-2 !text-[10px] ${a.defies ? 'bg-rose-500/20 text-rose-200' : 'bg-emerald-500/20 text-emerald-200'}">${esc(a.mark)}</span>` : ''}</div>
+      <div class="text-slate-300">${esc(a.action)}</div>
+      ${a.why ? `<div class="text-[11px] text-slate-400">Por quê: ${esc(a.why)}</div>` : ''}
+      ${a.result ? `<div class="text-[11px] text-emerald-300">Resultado: ${esc(a.result)}</div>` : ''}
+      ${a.cost ? `<div class="text-[11px] text-amber-300">Custo: ${esc(a.cost)}</div>` : ''}
+    </div>`;
+}
+
+/** Cartão "A tripulação agiu por conta própria": atos do bando primeiro, o mundo ao redor depois. */
+function crewActsCardHtml(scene) {
+  const all = Array.isArray(scene.autonomousActions) ? scene.autonomousActions : [];
+  const world = all.filter(a => a.link === 'Mundo Vivo');
+  const crew = all.filter(a => a.link !== 'Mundo Vivo');
+  const empty = (state.crew || []).some(c => c && c.alive !== false)
+    ? 'Ninguém agiu sozinho nesta cena: estavam com as tarefas do capitão ou sem fôlego.'
+    : 'O navio ainda não tem tripulação. Quem entrar no bando vai agir por vontade própria.';
+  return `<div id="crew-acts-card" class="card p-4 space-y-2">
+          <h2 class="text-xs font-bold uppercase tracking-wider text-emerald-300">A tripulação agiu por conta própria</h2>
+          ${crew.length ? `<div class="grid sm:grid-cols-2 gap-2">${crew.map(crewActHtml).join('')}</div>` : `<div class="text-xs text-slate-400">${esc(empty)}</div>`}
+          ${world.length ? `<div class="text-[11px] text-slate-400 font-semibold pt-1">Enquanto isso, em volta</div><div class="grid sm:grid-cols-2 gap-2">${world.map(crewActHtml).join('')}</div>` : ''}
+        </div>`;
+}
+
+/** Linhas "rótulo: texto" de uma ficha (habilidade, peça, procedência). */
+function sheetRowsHtml(rows) {
+  return rows.filter(r => r[1]).map(([k, v]) => `<div class="text-slate-400"><strong class="text-slate-200">${esc(k)}:</strong> ${esc(v)}</div>`).join('');
+}
+
 function renderLongCampaignSystemsCard() {
   const curSea = (state.currentIsland && state.currentIsland.sea) || 'East Blue';
   const mult = getSeaEconomyMultiplier(curSea);
@@ -2307,7 +2333,19 @@ function renderProgressBarHtml(label, val, max, colorClass = 'bg-amber-400', suf
   `;
 }
 
-function renderIslandDeepBackgroundHtml(m) {
+/** Memória da ilha: postura com motivo, o que melhora, o que piora e o que já aconteceu. */
+function renderIslandHistoryHtml(m) {
+  const h = m.history;
+  if (!h) return '';
+  return `<div class="p-2.5 rounded-lg bg-slate-950/90 border border-amber-500/30 space-y-1 text-[11px] text-slate-300" data-island-history="${esc(m.code)}">
+        <div class="font-bold text-amber-200">O que a ilha lembra do bando</div>
+        ${sheetRowsHtml([['Postura', h.posture + '. ' + h.why], ['Quem sofreu', h.suffered], ['Quem ganhou', h.gained], ['Melhora com', h.better], ['Piora com', h.worse]])}
+        ${h.pending ? `<div class="text-violet-300">${esc(h.pending)}</div>` : ''}
+        ${h.entries.length ? `<div class="pt-1.5 border-t border-slate-800 space-y-0.5">${h.entries.map(e => `<div><span class="text-slate-400">Dia ${e.day}:</span> ${esc(e.text)}</div>`).join('')}</div>` : ''}
+      </div>`;
+}
+
+function renderIslandDeepBackgroundHtml(m, opts) {
   const starDanger = '★'.repeat(m.danger) + '☆'.repeat(Math.max(0, 5 - m.danger));
   return `
     <div class="space-y-3 pt-2 border-t border-slate-800 text-xs">
@@ -2327,14 +2365,13 @@ function renderIslandDeepBackgroundHtml(m) {
         <div class="p-2 rounded bg-slate-950 border border-slate-800"><strong class="text-amber-200">Cultura:</strong> ${esc(m.culture || m.sea)}</div>
         <div class="p-2 rounded bg-slate-950 border border-slate-800"><strong class="text-amber-200">Condição:</strong> ${m.visited ? 'Visitada · background fundo' : (m.revealed ? 'Conhecida' : 'Sem spoiler')}</div>
       </div>
+      ${opts && opts.history === false ? '' : renderIslandHistoryHtml(m)}
       ${m.visited || m.revealed ? `
       <details class="rounded-lg bg-slate-950/80 border border-amber-500/30 p-2.5">
         <summary class="cursor-pointer font-bold text-amber-200 text-[11px]">⚓ Background fundo da ilha (${m.visited ? 'já pisada' : 'registrada'})</summary>
         <div class="mt-2 space-y-2 text-[11px] text-slate-300 leading-relaxed">
           <div><strong class="text-slate-100">Quem manda de verdade:</strong> ${esc(m.whoRules)}</div>
           <div><strong class="text-slate-100">Quem lucra:</strong> ${esc(m.whoProfits)}</div>
-          <div><strong class="text-slate-100">Quem sofreu depois da passagem:</strong> ${esc(m.whoSuffered)}</div>
-          <div><strong class="text-slate-100">Quem ganhou depois da passagem:</strong> ${esc(m.whoGained)}</div>
           <div><strong class="text-slate-100">Rumor local:</strong> ${esc(m.localRumor)}</div>
           <div><strong class="text-slate-100">Como funciona no dia a dia:</strong> ${esc(m.dailyLife)}</div>
           <div><strong class="text-slate-100">Economia: produz, compra, preço:</strong> ${esc(m.economySummary)}</div>
@@ -2502,17 +2539,39 @@ function renderLocalV2() {
   const bustle = pres && pres.bustle ? pres.bustle : {};
   const bustleCls = { vazio: 'bg-slate-800 text-slate-400', calmo: 'bg-sky-500/15 text-sky-200', movimentado: 'bg-amber-500/20 text-amber-200', cheio: 'bg-rose-500/20 text-rose-200' };
   const opts = (sc && Array.isArray(sc.options)) ? sc.options : [];
-  const clockPct = (state.worldClocks && state.worldClocks[0]) ? Math.min(100, Math.round(((state.worldClocks[0].progress || 0) / (state.worldClocks[0].max || 100)) * 100)) : 25;
+  // Relógio do lugar: o passo de facção que está para acontecer aqui; sem nenhum, a tensão da ilha.
+  const step = isAtSea ? null : window.UVP_LIVING_WORLD.imminentAt(m.code)[0] || null;
+  const live = window.UVP_MEGA_UPGRADE.getIslandLiveState(m.name);
+  const clock = step
+    ? { label: 'Relógio: ' + step.name, val: step.clock, max: step.maxClock, text: step.name + ' está para ' + (FACTION_STEP_SCENE_TEXT[step.tipo] || 'mexer na ilha') + '. Dá para ajudar, atrapalhar ou lucrar na aba Jogar.' }
+    : { label: 'Tensão da ilha', val: Math.round(Number(live && live.tension) || 0), max: 100, text: isAtSea ? 'No mar, o prazo que corre é o da viagem.' : 'Ninguém está para agir nesta ilha agora.' };
+  const clockPct = clock.max ? 100 * clock.val / clock.max : 0;
+  const scNo = Number(state.meta.sceneNumber) || 1;
+  const sceneActs = window.UVP_CREW_ENGINE.actsOfScene(scNo);
+  const capName = state.meta.captainName || 'Capitão';
 
-  const renderPresenceCard = (n, badgeText) => `
-    <div class="flex items-center gap-2 p-2 rounded-lg bg-slate-900 border border-slate-800 text-xs">
+  const crewCard = (c) => {
+    const act = sceneActs.find(a => a.who === c.name);
+    const hurt = (state.injuries || []).some(i => i && i.target === c.name);
+    const st = Number.isFinite(Number(c.stamina)) ? Math.round(Number(c.stamina)) : 100;
+    const mood = act ? act.action : hurt ? 'Ferido.' : st < CREW_ACT_TUNING.restBelow ? 'Sem forças.' : 'De pé e à disposição.';
+    return `<button type="button" data-open-crew="${esc(c.name)}" class="text-left flex items-start gap-2 p-2 rounded-lg bg-slate-900 border ${act && act.defies ? 'border-rose-400/50' : 'border-slate-800'} text-xs"><img src="${getCharacterAvatarUri(c.name, c.role || '')}" alt="" class="w-8 h-8 rounded-md border border-amber-400/35 object-cover shrink-0" decoding="async" loading="lazy"><span class="min-w-0"><strong class="block truncate text-slate-100">${esc(c.name)}</strong><span class="text-[10px] text-slate-400 block">${esc(c.role || 'Tripulante')} · Estamina ${st}% · ${esc(crewBondLabel(crewRelationOf(capName, c.name)))}</span><span class="text-[11px] text-slate-300 block">${esc(mood)}</span></span></button>`;
+  };
+  // Quem o capitão conhece abre o dossiê; o resto é gente de passagem.
+  const knownOf = (n) => (state.npcs || []).find(k => k && k.status !== 'rumor' && (k.id === n.id || k.name === n.name)) || null;
+  const renderPresenceCard = (n, badgeText) => {
+    const k = knownOf(n);
+    const rel = k ? ' · ' + (k.relation || 'neutro') : '';
+    return `
+    <${k ? `button type="button" data-open-npc="${esc(k.name)}"` : 'div'} class="text-left flex items-center gap-2 p-2 rounded-lg bg-slate-900 border border-slate-800 text-xs">
       <img src="${getCharacterAvatarUri(n.name, n.role || '')}" class="w-8 h-8 rounded-md border border-slate-700 object-cover shrink-0" decoding="async" loading="lazy">
       <div class="min-w-0 flex-1">
         <strong class="block truncate text-slate-100">${esc(n.name)}</strong>
-        <span class="text-[10px] text-slate-400 truncate block">${esc(n.role || 'Morador')}${badgeText ? ' · ' + esc(badgeText) : ''}</span>
+        <span class="text-[10px] text-slate-400 truncate block">${esc(n.role || 'Morador')}${badgeText ? ' · ' + esc(badgeText) : ''}${esc(rel)}</span>
       </div>
-    </div>
+    </${k ? 'button' : 'div'}>
   `;
+  };
 
   el.innerHTML = `
     <div class="space-y-4">
@@ -2532,7 +2591,7 @@ function renderLocalV2() {
       <div class="grid lg:grid-cols-2 gap-4">
         <div id="loc-presence-panel" class="card p-4 space-y-3">
           <div class="flex flex-wrap items-center justify-between gap-2">
-            <h3 class="text-xs font-bold uppercase tracking-wider text-amber-200">Pessoas fisicamente aqui</h3>
+            <h3 class="text-xs font-bold uppercase tracking-wider text-amber-200">Pessoas aqui</h3>
             <div class="flex flex-wrap items-center gap-2 min-w-0">
               <span class="text-[10px] text-slate-400">${isAtSea ? 'Navio em mar aberto' : esc(activeSub.name)}</span>
               <button type="button" id="loc-btn-explore-proc" class="px-2 py-0.5 rounded bg-violet-500/20 border border-violet-400/45 text-violet-200 text-[10px] font-semibold hover:bg-violet-500/30">${isAtSea ? 'Sondar o horizonte' : 'Explorar este ponto'}</button>
@@ -2541,7 +2600,7 @@ function renderLocalV2() {
 
           <div class="space-y-1.5">
             <div class="text-[10px] uppercase text-slate-400 font-semibold">Tripulação a bordo (${crewHere.length}/12)</div>
-            ${crewHere.length ? `<div class="grid sm:grid-cols-2 gap-1.5">${crewHere.map(c => `<div class="flex items-center gap-2 p-2 rounded-lg bg-slate-900 border border-slate-800 text-xs"><img src="${getCharacterAvatarUri(c.name, c.role || '')}" class="w-8 h-8 rounded-md border border-amber-400/35 object-cover shrink-0" decoding="async" loading="lazy"><div class="min-w-0"><strong class="block truncate text-slate-100">${esc(c.name)}</strong><span class="text-[10px] text-slate-400 truncate block">${esc(c.role || 'Tripulante')}</span></div></div>`).join('')}</div>` : '<div class="text-xs text-slate-400">O bando começa vazio e recruta conforme a história.</div>'}
+            ${crewHere.length ? `<div class="grid sm:grid-cols-2 gap-1.5">${crewHere.map(crewCard).join('')}</div>` : '<div class="text-xs text-slate-400">O bando começa vazio e recruta conforme a história.</div>'}
             ${prisonersHere.length ? `<div class="text-[10px] text-rose-300 pt-1">Prisioneiros a bordo (${prisonersHere.length}): ${prisonersHere.map(p => esc(p.name)).join(', ')}</div>` : ''}
           </div>
 
@@ -2598,16 +2657,18 @@ function renderLocalV2() {
               <span class="pill py-0 px-1.5 text-[10px] bg-sky-500/20 text-sky-200">Marinha: ${esc(m.marineStance)}</span>
             </div>
           </div>
+          ${renderIslandHistoryHtml(m)}
           <div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 space-y-1">
-            <div class="font-bold text-violet-200">Problema atual & Relógio do lugar</div>
-            ${renderProgressBarHtml('Relógio do lugar', clockPct, 100, clockPct >= 75 ? 'bg-rose-500' : 'bg-amber-400')}
+            <div class="font-bold text-violet-200">Problema atual e relógio do lugar</div>
+            <div class="text-[11px] text-slate-300" data-local-clock="${step ? 'passo' : 'tensao'}">${esc(clock.text)}</div>
+            ${renderProgressBarHtml(clock.label, clock.val, clock.max, clockPct >= 75 ? 'bg-rose-500' : 'bg-amber-400')}
           </div>
         </div>
       </div>
 
       <div class="card p-4 space-y-3 text-xs">
         <h3 class="text-xs font-bold uppercase tracking-wider text-amber-200">Ações possíveis daqui</h3>
-        ${opts.length ? `<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2">${opts.map(o => `<div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 space-y-1"><strong class="text-slate-100">${esc(o.label)}</strong><div class="text-[10px] text-slate-400">${esc(o.outcome || '')}</div><button class="loc-opt-jump mt-1 px-2 py-1 rounded bg-amber-500/20 border border-amber-400/50 text-amber-200 text-[10px] font-semibold">Julgar em Jogar →</button></div>`).join('')}</div>` : '<div class="text-slate-400">As ações desta cena aparecem na aba Jogar assim que a história iniciar.</div>'}
+        ${opts.length ? `<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2">${opts.map(o => `<div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 space-y-1"><strong class="text-slate-100">${esc(o.label)}</strong>${sheetRowsHtml([['Rumo', o.rumo], ['Prioridade', o.prioridade], ['Risco', o.risco], ['Preço', o.preco]]).replace(/text-slate-400/g, 'text-[11px] text-slate-400')}<button class="loc-opt-jump mt-1 px-2 py-1 rounded bg-amber-500/20 border border-amber-400/50 text-amber-200 text-[10px] font-semibold">Julgar em Jogar →</button></div>`).join('')}</div>` : '<div class="text-slate-400">As ações desta cena aparecem na aba Jogar assim que a história iniciar.</div>'}
       </div>
 
       <div class="card p-4 space-y-3 text-xs">
@@ -2681,7 +2742,7 @@ function renderLocalV2() {
 
       <div class="card p-4 space-y-2 text-xs">
         <h3 class="font-display text-base font-bold text-amber-200">${esc(m.name)} no Códex</h3>
-        ${renderIslandDeepBackgroundHtml(m)}
+        ${renderIslandDeepBackgroundHtml(m, { history: false })}
       </div>
     </div>
   `;
@@ -2695,6 +2756,8 @@ function renderLocalV2() {
     window.UVP_LOCAL.setPlaceTag(discInfo.code, activeSub.id, window.UVP_LOCAL.getPlaceTag(activeSub.id) === tag ? null : tag);
     renderLocalV2();
   }));
+  el.querySelectorAll('[data-open-crew]').forEach(b => b.addEventListener('click', () => { selectedCrewSheetName = b.dataset.openCrew; tripSubTab = 'fichas'; jumpToTab('tripulacao'); }));
+  el.querySelectorAll('[data-open-npc]').forEach(b => b.addEventListener('click', () => { dossieFilter.q = b.dataset.openNpc; dossieFilter.kind = 'Todos'; dossiePage = 1; jumpToTab('dossie'); }));
   const expBtn = el.querySelector('#loc-explore-next');
   const spkBtn = el.querySelector('#loc-speak-bg');
   if (spkBtn) spkBtn.onclick = () => { const ok = speakPlaceBackground(activeSub); if (typeof showToast === 'function') showToast(ok ? 'Narrando background...' : 'TTS indisponível neste dispositivo.', ok ? 'ok' : 'info'); };
@@ -2759,12 +2822,22 @@ function renderCrewTaskHtml(member) {
       </div>`;
 }
 
+/** Estado de verdade de quem está na ficha: estamina, ferimentos e como está com o capitão. */
+function renderCrewConditionHtml(member) {
+  const hurt = (state.injuries || []).filter(i => i && String(i.target || 'Capitão') === (member.isCaptain ? 'Capitão' : member.name));
+  const vit = member.isCaptain && state.enginesV6 && state.enginesV6.combat.actorVitals ? state.enginesV6.combat.actorVitals.PLAYER : null;
+  return `${vit ? renderProgressBarHtml('Vida', vit.hp, vit.maxHp, 'bg-emerald-400') : ''}
+          ${member.isCaptain ? '' : renderProgressBarHtml('Estamina', member.stamina, 100, member.stamina < CREW_ACT_TUNING.restBelow ? 'bg-rose-500' : 'bg-emerald-400')}
+          <div class="text-[11px] text-slate-400">Ferimentos: <strong class="${hurt.length ? 'text-rose-300' : 'text-emerald-300'}">${hurt.length ? hurt.map(i => esc(i.label || i.name || 'Ferimento') + (i.permanent ? ' (permanente)' : ' (' + (Number(i.daysRemaining) || 1) + ' d)')).join(', ') : 'nenhum'}</strong></div>
+          ${member.bond ? `<div class="text-[11px] text-slate-400">Moral: <strong class="text-emerald-300">${esc(member.bond)}</strong></div>` : ''}`;
+}
+
 function renderCrewFullSheetHtml(member) {
   const voice = (typeof getVoiceForCharacter === 'function')
     ? getVoiceForCharacter(member.isCaptain ? 'Capitão' : member.name)
     : null;
   const diary = (state.crewDiaries && state.crewDiaries[member.name]) || [];
-  const rels = Object.entries(state.crewRelations || {}).filter(([k]) => k.includes(member.name));
+  const rels = Object.entries(state.crewRelations || {}).filter(([k]) => k.split(' | ').includes(member.name));
   const av = (typeof getCharacterAvatarUri === 'function') ? getCharacterAvatarUri(member.name, member.role) : '';
   const memberItems = (state.shipInventory || []).filter(i => String(i.owner || '') === member.name);
 
@@ -2778,8 +2851,7 @@ function renderCrewFullSheetHtml(member) {
             <span class="pill !py-0 !px-2 !text-[10px] bg-amber-500/20 text-amber-200">${esc(member.role)}</span>
           </div>
           ${member.epithet ? `<div class="text-xs italic text-slate-300">"${esc(member.epithet)}"</div>` : ''}
-          ${renderProgressBarHtml(`Vida registrada de ${member.name}`, member.hp, member.maxHp, 'bg-emerald-400')}
-          <div class="text-[11px] text-slate-400">Moral: <strong class="text-emerald-300">${esc(member.moral)}</strong></div>
+          ${renderCrewConditionHtml(member)}
         </div>
         ${selectedCrewSheetName ? `<button id="btn-close-sheet" class="px-2.5 py-1 rounded bg-slate-800 border border-slate-700 text-xs text-slate-200">Fechar</button>` : ''}
       </div>
@@ -2822,9 +2894,6 @@ function renderCrewFullSheetHtml(member) {
       })()}
 
       ${renderCrewTaskHtml(member)}
-      <div class="grid grid-cols-3 sm:grid-cols-6 gap-1.5 text-center text-xs">
-        ${Object.entries(member.attrs).map(([k, v]) => `<div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-[9px] text-slate-400 font-bold">${k}</div><div class="text-sm font-bold text-slate-100 tabular-nums">${v}</div></div>`).join('')}
-      </div>
 
       <div class="space-y-1.5 text-xs">
         <details class="p-2.5 rounded-lg bg-slate-950/80 border border-slate-800" open>
@@ -2833,9 +2902,7 @@ function renderCrewFullSheetHtml(member) {
             ${member.skills.length ? member.skills.map(sk => `
               <div class="p-2 rounded bg-slate-900 border border-slate-800 space-y-0.5 text-[11px]">
                 <div class="flex justify-between gap-1"><strong class="text-slate-100">${esc(sk.name)}</strong><span class="pill !py-0 !px-1.5 !text-[9px] bg-amber-500/20 text-amber-200">${esc(sk.status || 'Em formação')}</span></div>
-                <div class="text-slate-400"><strong>Origem:</strong> ${esc(sk.origin || '—')}</div>
-                <div class="text-slate-400"><strong>Domínio:</strong> ${esc(sk.domain || '—')}</div>
-                <div class="text-slate-400"><strong>Custo:</strong> ${esc(sk.cost || '—')} · <strong>Limite:</strong> ${esc(sk.limit || '—')}</div>
+                ${sheetRowsHtml([['Origem', sk.origin], ['Domínio', sk.domain], ['Custo', sk.cost], ['Limite', sk.limit], ['Contramedida', sk.counter]])}
                 <div class="text-emerald-300/90"><strong>Falta evoluir:</strong> ${esc(sk.toEvolve || '—')}</div>
               </div>
             `).join('') : '<div class="text-[11px] text-slate-400">As habilidades evoluem em cena com origem, custo e limite.</div>'}
@@ -2844,7 +2911,7 @@ function renderCrewFullSheetHtml(member) {
         <details class="p-2.5 rounded-lg bg-slate-950/80 border border-slate-800">
           <summary class="cursor-pointer font-bold text-sky-200">Personalidade viva</summary>
           <div class="mt-2 space-y-1 text-[11px] text-slate-300">
-            <div><strong>Personalidade:</strong> ${esc(member.personality)}</div>
+            <div><strong>Personalidade:</strong> ${esc(member.personality)}${member.genius ? ` (gênio ${esc(member.genius)})` : ''}</div>
             <div><strong>O que quer:</strong> ${esc(member.want)}</div>
             <div><strong>Limite que não cruza:</strong> ${esc(member.limit)}</div>
             <div><strong>Onde discorda / autonomia:</strong> ${esc(member.disagree)}</div>
@@ -2853,7 +2920,7 @@ function renderCrewFullSheetHtml(member) {
         <details class="p-2.5 rounded-lg bg-slate-950/80 border border-slate-800">
           <summary class="cursor-pointer font-bold text-violet-200">Relações mudadas (${rels.length})</summary>
           <div class="mt-2 space-y-1 text-[11px]">
-            ${rels.length ? rels.map(([k, r]) => `<div class="p-1.5 rounded bg-slate-900 border border-slate-800 flex justify-between gap-2"><span><strong>${esc(k)}</strong> — ${esc(r.note || '')}</span>${renderRelDotsHtml(Math.round((r.affinity - 50) / 10))}</div>`).join('') : '<div class="text-slate-400">Nenhuma relação registrada ainda.</div>'}
+            ${rels.length ? rels.map(([k, r]) => `<div class="p-1.5 rounded bg-slate-900 border border-slate-800 flex justify-between gap-2"><span><strong>${esc(k)}</strong> ${r.note ? ': ' + esc(r.note) : ''}${r.tension ? ` <span class="text-rose-300">Tensão ${r.tension}/100</span>` : ''}</span>${renderRelDotsHtml(Math.round((r.affinity - 50) / 10))}</div>`).join('') : '<div class="text-slate-400">Nenhuma relação registrada ainda.</div>'}
           </div>
         </details>
         <details class="p-2.5 rounded-lg bg-slate-950/80 border border-slate-800">
@@ -3023,6 +3090,17 @@ function renderCaptainGearHtml() {
     const color = pct === 0 ? 'bg-rose-500' : pct < 25 ? 'bg-amber-500' : 'bg-emerald-500';
     return `<div class="flex items-center gap-2 text-[10px] text-slate-400"><div class="flex-1 h-1.5 rounded bg-slate-800 overflow-hidden"><div class="h-full ${color}" style="width:${pct}%"></div></div><span class="font-mono tabular-nums">${entry.durability}/${entry.maxDurability}</span></div>`;
   };
+  const gearDetails = (entry) => {
+    const it = entry.item;
+    const use = gearSheet(it, entry, entry.effect);
+    const pv = itemProvenance(it, entry);
+    return `<details class="rounded-lg bg-slate-950/80 border border-slate-800 p-2 text-[11px]" data-gear-sheet="${esc(entry.instId)}">
+        <summary class="cursor-pointer font-semibold text-amber-200">Ficha e procedência${pv.confirmed ? '' : ' (boato)'}</summary>
+        <div class="mt-1.5 space-y-0.5">${sheetRowsHtml([['Custo', use.cost], ['Limite', use.limit], ['Contramedida', use.counter], ['Falta evoluir', use.evolve]])}</div>
+        <div class="mt-1.5 pt-1.5 border-t border-slate-800 space-y-0.5">${sheetRowsHtml([['Como chegou', pv.got], ['Quem fez', pv.maker], ['Dono anterior', pv.before], ['Dono agora', pv.now], ['Quem procura', pv.hunter + (pv.hunted ? (entry.equipped ? '. Está à mostra: caçadores aparecem mais.' : '. Guardada no baú, ninguém vê.') : '')], ['Procedência', pv.state]])}</div>
+        ${pv.registry.length ? `<div class="mt-1.5 pt-1.5 border-t border-slate-800 text-slate-300">${pv.registry.map(r => `<div>Dia ${r.day}: ${esc(r.text)}</div>`).join('')}</div>` : ''}
+      </details>`;
+  };
   const slotCard = (slot) => {
     const entry = bag.find(b => b.equipped && b.item && b.item.slot === slot);
     if (!entry) return `<div class="p-3 rounded-xl bg-slate-950 border border-dashed border-slate-700 text-xs text-slate-500"><div class="text-[10px] uppercase font-bold text-slate-400 mb-1">${L.slot[slot]}</div>Vazio</div>`;
@@ -3032,6 +3110,7 @@ function renderCaptainGearHtml() {
       <div class="text-[11px] text-emerald-300">${esc(gearEffectLabel(entry))}</div>
       ${entry.effect.condition !== 'inteiro' ? `<div class="text-[11px] text-amber-300">${esc(L.condition[entry.effect.condition])}</div>` : ''}
       ${durBar(entry)}
+      ${gearDetails(entry)}
       <button type="button" data-gear-act="unequip" data-gear-id="${slot}" class="px-2.5 py-1 rounded-lg bg-slate-800 border border-slate-700 text-[11px] text-slate-200 hover:bg-slate-700">Tirar</button>
     </div>`;
   };
@@ -3044,9 +3123,10 @@ function renderCaptainGearHtml() {
     const repair = isCons ? 0 : eq.repairCost(entry.instId);
     return `<div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 space-y-1.5 text-xs">
       <div class="flex items-center justify-between gap-2"><span class="font-bold text-slate-100">${esc(it.name)}</span>${rankPill(entry.rank)}</div>
-      <div class="text-[11px] text-slate-400">${L.slot[it.slot]} · ${esc(it.origin)} · ${esc(gearEffectLabel(entry))} · obtido: ${esc(entry.source)}</div>
+      <div class="text-[11px] text-slate-400">${L.slot[it.slot]} · ${esc(gearEffectLabel(entry))}</div>
       ${entry.effect.condition === 'gasto' || entry.effect.condition === 'quebrado' ? `<div class="text-[11px] text-amber-300">${esc(L.condition[entry.effect.condition])}</div>` : ''}
       ${durBar(entry)}
+      ${gearDetails(entry)}
       <div class="flex flex-wrap gap-1.5">
         ${isCons ? actBtn('use', entry.instId, 'Usar') : actBtn('equip', entry.instId, 'Equipar')}
         ${repair > 0 ? actBtn('repair', entry.instId, `Reparar (${repair.toLocaleString('pt-BR')} B$)`) : ''}
@@ -3129,7 +3209,7 @@ function renderTripulacaoV2() {
               <div class="min-w-0">
                 <div class="font-bold text-slate-100 text-sm truncate">${esc(m.name)}</div>
                 <div class="text-[10px] text-amber-200 truncate">${esc(m.role)} · ${m.age}a</div>
-                <div class="text-[10px] text-emerald-300">${esc(m.moral)}</div>
+                <div class="text-[10px] text-emerald-300">${esc(m.bond || 'Comanda o bando')}</div>
               </div>
             </div>
             <div class="text-[11px] text-slate-400 line-clamp-2">${esc(m.personality)}</div>
@@ -3151,7 +3231,7 @@ function renderTripulacaoV2() {
     `;
   } else if (tripSubTab === 'relacoes') {
     const names = [...new Set(relEntries.flatMap(([k]) => k.split(' | ')))];
-    const filteredRels = relEntries.filter(([k]) => tripRelFilterPerson === 'todas' || k.includes(tripRelFilterPerson));
+    const filteredRels = relEntries.filter(([k]) => tripRelFilterPerson === 'todas' || k.split(' | ').includes(tripRelFilterPerson));
     bodyHtml = `
       <div class="flex flex-wrap gap-1.5">
         <button data-rperson="todas" class="rperson-btn px-2.5 py-1 rounded-full text-[11px] border ${tripRelFilterPerson === 'todas' ? 'bg-amber-500/25 border-amber-400 text-amber-200' : 'bg-slate-900 border-slate-700 text-slate-300'}">Todas as pessoas</button>
@@ -3161,7 +3241,7 @@ function renderTripulacaoV2() {
         ${filteredRels.length ? filteredRels.map(([k, r]) => `
           <div class="p-3 rounded-xl bg-slate-900 border border-slate-800 space-y-1">
             <div class="flex flex-wrap justify-between gap-2"><strong class="text-slate-100">${esc(k.replace(' | ', ' × '))}</strong>${renderRelDotsHtml(Math.round((r.affinity - 50) / 10))}</div>
-            <div class="text-[11px] text-slate-400">${esc(r.note || '')} · Afinidade ${r.affinity}/100 · Tensão ${r.tension}/100</div>
+            <div class="text-[11px] text-slate-400">${r.note ? esc(r.note) + ' ' : ''}Afinidade ${r.affinity}/100 · Tensão ${r.tension}/100</div>
           </div>
         `).join('') : '<div class="text-slate-400 text-xs">As relações entre tripulantes e NPCs surgem e evoluem cena a cena.</div>'}
       </div>
@@ -3169,7 +3249,8 @@ function renderTripulacaoV2() {
   } else if (tripSubTab === 'treinos') {
     bodyHtml = `
       <div class="space-y-2 text-xs">
-        <div class="text-[11px] text-slate-400">Falta evoluir por tripulante — técnica, fruta e equipamento evoluem só em cena com custo real.</div>
+        ${(state.crewTrainings || []).length ? `<div class="p-3 rounded-xl bg-slate-900 border border-slate-800 space-y-1"><strong class="text-emerald-200">Treinos feitos</strong>${state.crewTrainings.slice(0, 8).map(t => `<div class="text-[11px] text-slate-300">Dia ${t.day} · <strong>${esc(t.who)}</strong>: ${esc(t.text)}</div>`).join('')}</div>` : ''}
+        <div class="text-[11px] text-slate-400">O que falta para cada um crescer. Treino de tripulante acontece por conta própria e melhora o que a função dele rende.</div>
         ${members.map(m => `
           <div class="p-3 rounded-xl bg-slate-900 border border-slate-800 space-y-1.5">
             <strong class="text-amber-200">${esc(m.name)}</strong>
@@ -3179,16 +3260,16 @@ function renderTripulacaoV2() {
       </div>
     `;
   } else if (tripSubTab === 'vida') {
-    const cats = ['Todos','Conversa','Romance','Amizade','Rivalidade','Segredo','Cuidado','Luto/medo','Data pessoal','Vontade'];
+    const cats = ['Todos'].concat(CREW_LIFE_SCENES.map(x => x.cat));
     const shownVida = (state.crewLifeEvents || []).filter(e => tripVidaCat === 'Todos' || e.cat === tripVidaCat);
     bodyHtml = `
       <div class="p-3 rounded-xl bg-slate-950/90 border border-amber-500/30 space-y-1 text-xs">
-        <div class="font-bold text-amber-200 uppercase text-[11px]">Entre arcos, em mar aberto</div>
-        <div class="text-[11px] text-slate-300">Quando um arco fecha e o próximo ainda não começou, a tripulação convive, treina, discute e se reconcilia a bordo do navio automaticamente.</div>
+        <div class="font-bold text-amber-200 text-[11px]">Entre uma cena e outra</div>
+        <div class="text-[11px] text-slate-300">Quem está sem tarefa convive: conversa, compete, cuida. Cada momento mexe na relação dos dois.</div>
       </div>
       <div class="flex flex-wrap gap-1">${cats.map(c => `<button data-vcat="${c}" class="vcat-btn px-2.5 py-1 rounded-full text-[11px] border ${tripVidaCat === c ? 'bg-amber-500/25 border-amber-400 text-amber-200' : 'bg-slate-900 border-slate-700 text-slate-300'}">${c}</button>`).join('')}</div>
       <div class="space-y-2 text-xs">
-        ${shownVida.length ? shownVida.map(e => `<div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800"><strong>${esc(e.pair)}</strong> · <span class="text-amber-300">${esc(e.cat)}</span><div class="text-[11px] text-slate-300 mt-0.5">${esc(e.text)}</div></div>`).join('') : '<div class="text-slate-400">Nenhum registro nesta categoria ainda — surge automaticamente durante a campanha.</div>'}
+        ${shownVida.length ? shownVida.map(e => `<div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800"><strong>${esc(e.pair)}</strong> · <span class="text-amber-300">${esc(e.cat)}</span> · <span class="text-slate-400">Dia ${e.day}</span><div class="text-[11px] text-slate-300 mt-0.5">${esc(e.text)}</div></div>`).join('') : '<div class="text-slate-400">Nenhum registro nesta categoria ainda. Precisa de pelo menos duas pessoas a bordo sem tarefa.</div>'}
       </div>
     `;
   } else if (tripSubTab === 'inventario') {
@@ -3203,9 +3284,7 @@ function renderTripulacaoV2() {
           <details class="p-2.5 rounded-lg bg-slate-900 border border-slate-800">
             <summary class="cursor-pointer font-bold text-slate-100">${esc(it.item || it.name)} <span class="text-[10px] text-slate-400 font-normal">· Qtd. ${it.qty || 1}</span></summary>
             <div class="mt-2 space-y-1 text-[11px] text-slate-400">
-              <div><strong class="text-slate-200">Dono atual:</strong> ${esc(it.owner || shipDisplayName())}</div>
-              <div><strong class="text-slate-200">Custo / Limite:</strong> Manutenção e desgaste cobrados em cena quando o item é usado.</div>
-              <div><strong class="text-slate-200">Se quebrar/perder:</strong> perde a função até conserto pago ou substituição.</div>
+              ${sheetRowsHtml([['Dono atual', it.owner || shipDisplayName()], ['Procedência', it.source || it.background || 'Ninguém anotou como chegou ao navio.'], ['Uso', 'Carga do porão. Só rende em luta o que está no baú do capitão, em Equipamento do Capitão.']])}
             </div>
           </details>
         `).join('') : '<div class="text-slate-400">Inventário vazio — itens entram pelos arcos, compras e recompensas da história.</div>'}
@@ -3287,7 +3366,7 @@ function renderTripulacaoV2() {
             <div class="min-w-0">
               <div class="font-bold text-slate-100 text-sm truncate">${esc(m.name)}</div>
               <div class="text-[10px] text-amber-200 truncate">${esc(m.role)} · ${m.age}a</div>
-              <div class="text-[10px] text-emerald-300">${esc(m.moral)}</div>
+              <div class="text-[10px] text-emerald-300">${esc(m.bond || 'Comanda o bando')}</div>
             </div>
           </div>
           <div class="text-[11px] text-slate-400 line-clamp-2">${esc(m.personality)}</div>

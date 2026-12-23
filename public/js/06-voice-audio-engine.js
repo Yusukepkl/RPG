@@ -1236,7 +1236,7 @@ function buildSceneAudioQueue() {
     const txt = String(dl.line || dl.text || '').trim();
     if (txt) q.push({ speaker: sp, text: txt, voice: v, emotion: dl.emotion || '' });
   });
-  if (!lines.length && sc.crewAction) {
+  if (sc.crewAction) {
     q.push({ speaker: 'Narrador (Reservado)', text: `A tripulação agiu por conta própria: ${sc.crewAction}`, voice: narrVoice, emotion: 'séria' });
   }
   return q;
