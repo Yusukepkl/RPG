@@ -1148,6 +1148,8 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       // Quem não aparece há algumas cenas é sempre apresentado; quem segue ali só volta com um gesto novo.
       const introduce = Boolean(fresh([{ key: 'presenca|' + leadNpc.name, text: leadNpc.name }]));
       const doing = fresh(ways, { always: introduce });
+      // Um gesto novo também conta como aparição: sem isto a pessoa era reapresentada logo depois, com o gesto antigo.
+      if (doing && !introduce) fresh([{ key: 'presenca|' + leadNpc.name, text: leadNpc.name }], { always: true });
       // Pessoa conhecida aparece pelo ofício ou pelo jeito de lutar, nunca por facção ou objetivo cru.
       const seen = doing ? `Nas docas de ${loc}, ${leadNpc.name}${who ? `, ${sanitizeNarrativeOutput(who)},` : ''} ${doing}.` : '';
       if (seen || repLine) paragraphs.push({ speaker: 'Narrador', emotion: 'No cais', text: [seen, repLine].filter(Boolean).join(' ') });
@@ -1158,7 +1160,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       paragraphs.push({
         speaker: 'Narrador',
         emotion: 'O corpo cobra',
-        text: `${sanitizeNarrativeOutput(activeInjuries.slice(0, 2).map(t => String(t).replace(/\s*\([^)]*\)/g, '')).join(' e ')).replace(/^./, c => c.toUpperCase())} ${fresh(['ainda cobra cada movimento brusco. Alguém já deixou atadura limpa do lado da rede, antes de ser pedido.', 'lateja quando o tempo muda, e o tempo mudou.', 'faz qualquer escada parecer mais alta.', 'não deixa ninguém dormir do lado preferido.'], { always: true })}`
+        text: `${sanitizeNarrativeOutput(activeInjuries.slice(0, 2).map(t => String(t).replace(/\s*\(.*$/, '')).join(' e ')).replace(/^./, c => c.toUpperCase())} ${fresh(['ainda cobra cada movimento brusco. Alguém já deixou atadura limpa do lado da rede, antes de ser pedido.', 'lateja quando o tempo muda, e o tempo mudou.', 'faz qualquer escada parecer mais alta.', 'não deixa ninguém dormir do lado preferido.'], { always: true })}`
       });
     }
 
@@ -1635,15 +1637,17 @@ function powerRiseProse(before, after) {
   return rise + legend;
 }
 
-/** Uma frase sobre como o poder se comportou no golpe (sem número). */
-function powerFightProse(r, foe) {
+/** Uma frase sobre como o poder se comportou no golpe (sem número), sem repetir a de há pouco. */
+function powerFightProse(r, foe, scene) {
   const it = r.powerInteraction;
-  if (r.inWater) return ` Dentro d'água, ${foe} é só gente, e gente apanha.`;
-  if (it && it.cancelsDefenderPower) return ` O poder de ${foe} se cala no meio do movimento.`;
-  if (it && !it.touches) return ` O golpe atravessa ${foe} e não encontra nada.`;
-  if (r.opening > 1) return ` ${foe} ainda está com a guarda aberta, e o golpe entra inteiro.`;
-  if (r.openedGuard) return ` A guarda de ${foe} abre por um instante.`;
-  return '';
+  const lines = r.inWater ? [`Dentro d'água, ${foe} é só gente, e gente apanha.`, `${foe} procura o próprio poder e só acha água.`, `Com água acima do joelho, ${foe} luta como qualquer um, e pior.`]
+    : it && it.cancelsDefenderPower ? [`O poder de ${foe} se cala no meio do movimento.`, `${foe} chama a própria força, e ela não responde.`, `Alguma coisa em ${foe} apaga, como vela em porta aberta.`]
+      : it && !it.touches ? [`O golpe atravessa ${foe} e não encontra nada.`, `${foe} se desfaz onde o golpe passa e se junta de novo atrás dele.`, `É como bater em fumaça. ${foe} espera acabar.`]
+        : r.opening > 1 ? [`${foe} ainda está com a guarda aberta, e o golpe entra inteiro.`, `A brecha de antes continua lá. O golpe acha o caminho sem pedir licença.`, `${foe} fecha a guarda tarde demais.`]
+          : r.openedGuard ? [`A guarda de ${foe} abre por um instante.`, `${foe} dá um passo que não queria dar.`, `Por um segundo, ${foe} olha para o lado errado.`, `${foe} perde o pé, e todo mundo em volta vê.`, `O braço de ${foe} sobe tarde.`]
+            : [];
+  const line = window.UVP_NARRATIVE_ENGINE.freshLine(lines, scene);
+  return line ? ' ' + line : '';
 }
 
 /** Ações de cena com gente do mundo (UVP_NPC_ENGINE). Todas devolvem {ok, prose, note, msg}. */
@@ -1779,7 +1783,7 @@ function advanceScene(label, outcome, meta = {}) {
         if (cRes && cRes.ok && cRes.result) {
           const r = cRes.result;
           mechNotes.push(`Combate: ${r.damage || r.physicalDamageApplied || 0} de impacto em ${ea.defenderName || ea.defenderId}; HP restante ${r.defenderHpAfter}/${r.defenderMaxHp}; fadiga ${r.playerFatigueAfter}%.`);
-          resolvedOutcome += powerFightProse(r, ea.defenderName || 'O outro');
+          resolvedOutcome += powerFightProse(r, ea.defenderName || 'O outro', nextScene);
           actionCombatState = {
             active: !r.defenderDefeated,
             enemy: ea.defenderName || ea.defenderId,
@@ -1848,7 +1852,8 @@ function advanceScene(label, outcome, meta = {}) {
           resolvedOutcome += ` ${rRes.member.name} aceita e sobe a bordo com a trouxa nas costas.`;
           mechNotes.push(`${rRes.member.name} entrou no bando como ${rRes.crewClass}.`);
         } else {
-          resolvedOutcome += ` ${ea.candidateName || 'A pessoa'} não aceita agora.`;
+          const no = ea.candidateName || 'A pessoa';
+          resolvedOutcome += ' ' + window.UVP_NARRATIVE_ENGINE.freshLine([`${no} não aceita agora.`, `${no} ouve até o fim, agradece e fica onde está.`, `${no} coça a nuca e diz que hoje não.`, `${no} olha o barco, olha o cais e escolhe o cais.`], nextScene, { always: true });
           mechNotes.push(`${ea.candidateName || 'A pessoa'} não entra no bando agora: ${(rRes && rRes.msg) || 'algo impediu'}.`);
         }
       } else if (ea.type === 'arc_rival_act' && window.UVP_ARC1) {

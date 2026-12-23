@@ -1,6 +1,6 @@
 # GDD: Poder por cultura
 
-**Status:** em implementação (2026-12-23). ADR: `docs/architecture/adr-0012-poder-por-cultura.md`.
+**Status:** implementado (2026-12-23). ADR: `docs/architecture/adr-0012-poder-por-cultura.md`.
 Mundo (nomes, resumos, sinais, preços em prosa) no códex único; números e regras em `public/js/02`.
 
 ## 1. Visão geral

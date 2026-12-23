@@ -24,10 +24,10 @@
 
 ## Tarefas
 
-- [ ] **1. Dados no códex.** `scripts/codex/formato.mjs` ganha 3 coleções; arquivos `poderes/vias.md`, `poderes/estagios-por-cultura.md`, `poderes/pactos.md`. Testes PC-01 a PC-03 (referências válidas, prosa limpa, cada via com ataque desde o estágio 1).
-- [ ] **2. Regras puras em 02.** `powerPathById(id)`, `powerPathsOf(systemId)`, `techniqueOwners(techId)`, `pathTechniques(path)`, `rollPowerBirth(seed, systemId)`, `drawPowerPaths(systemId, rnd)`, `npcPathOf(npc)`. PC-04, PC-05.
-- [ ] **3. Ficha em 11.** via, segunda via, talento, dom, pacto, feitos; migração; `chooseSecondPath`, `pactOffer`, `sealPact`. PC-06 a PC-11.
-- [ ] **4. Combate em 11.** `defenderProfile`, corpo humano, trevas, água, efeitos por tipo. PC-12, PC-13.
-- [ ] **5. Cena e telas (07, 08).** opções de técnica, água, cura, segunda via, pacto; criação; ficha. PC-14, PC-15, screenshots.
-- [ ] **6. Pessoas.** 23 comuns com dom; técnicas por via. PC-16.
-- [ ] **7. Equilíbrio por via, tudo verde, PROGRESSO, PR.** PC-17.
+- [x] **1. Dados no códex.** `scripts/codex/formato.mjs` ganha 3 coleções; arquivos `poderes/vias.md`, `poderes/estagios-por-cultura.md`, `poderes/pactos.md`. Testes PC-01 a PC-03 (referências válidas, prosa limpa, cada via com ataque desde o estágio 1).
+- [x] **2. Regras puras em 02.** `powerPathById(id)`, `powerPathsOf(systemId)`, `techniqueOwners(techId)`, `pathTechniques(path)`, `rollPowerBirth(seed, systemId)`, `drawPowerPaths(systemId, rnd)`, `npcPathOf(npc)`. PC-04, PC-05.
+- [x] **3. Ficha em 11.** via, segunda via, talento, dom, pacto, feitos; migração; `chooseSecondPath`, `pactOffer`, `sealPact`. PC-06 a PC-11.
+- [x] **4. Combate em 11.** `defenderProfile`, corpo humano, trevas, água, efeitos por tipo. PC-12, PC-13.
+- [x] **5. Cena e telas (07, 08).** opções de técnica, água, cura, segunda via, pacto; criação; ficha. PC-14, PC-15, screenshots.
+- [x] **6. Pessoas.** 23 comuns com dom; técnicas por via. PC-16.
+- [x] **7. Equilíbrio por via, tudo verde, PROGRESSO, PR.** PC-17.
