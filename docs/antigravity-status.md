@@ -4,19 +4,20 @@ Branch oficial: `gemini/lore` (conforme `GEMINI.md`).
 
 ## Fazendo agora
 
-- 8 imagens de amostra no estilo anime de aventura (`public/assets/img/`) e suas fichas visuais prontas aguardando aprovação de estilo do Jhon. Nenhuma outra imagem será gerada até ele aprovar.
+- Todas as 454 fichas visuais do acervo (`public/assets/img/fichas/`, 46 arquivos JSON) foram concluídas e enviadas para revisão (446 novas com `arquivo: null` + 8 amostras aprovadas preservadas; nenhuma imagem nova gerada). Aguardando revisão e merge pelo Jhon.
 
 ## Pronto esperando revisão
 
-- **8 amostras de ilustrações e fichas visuais (`public/assets/img/`):** seguindo `GEMINI.md` seção 7 e `design/art/guia-ilustracoes.md` (texto fixo da seção 1 sem alterações, fichas em `public/assets/img/fichas/`, WebP `512×512` até 60 KB para pessoas/personagens/itens e `1024×576` até 120 KB para ilhas, conferência visual da seção 5 concluída; nenhuma imagem recusada):
-  - Pessoas: `pessoas/dora-barreto.webp` (53,8 KB) e `pessoas/caua-silveira.webp` (59,4 KB)
-  - Personagens: `personagens/rukia-kuchiki.webp` (49,4 KB, refeita na v2 para corrigir mão/manga) e `personagens/jim-gordon.webp` (59,4 KB)
-  - Ilhas: `ilhas/vila-dos-ferreiros-do-sol.webp` (106,8 KB) e `ilhas/porto-de-cobre.webp` (102,2 KB)
-  - Itens: `itens/sabre-de-tres-ranhuras.webp` (54,2 KB) e `itens/lanterna-de-oleo-solar-da-fornalha.webp` (51,0 KB)
-  - Fichas: `pessoa-corsarios.json`, `pessoa-serras-da-respiracao.json`, `personagem-dojos-lamina-espiritual.json`, `personagem-portos-de-detetives.json`, `ilha-south-blue.json`, `ilha-west-blue.json`, `item-corsarios.json`, `item-serras-da-respiracao.json`
+- **Fichas visuais completas do acervo (`public/assets/img/fichas/`, 46 arquivos, 454 entradas):** seguindo `GEMINI.md` seção 7 e `design/art/guia-ilustracoes.md` seção 2 (1 commit por arquivo; nenhuma imagem nova gerada):
+  - `personagem-<cultura>.json`: 12 arquivos, 162 personagens de `docs/lore/textos/vozes-personagens/` (preservando literalmente `rukia-kuchiki` e `jim-gordon`).
+  - `pessoa-<cultura>.json`: 12 arquivos, 96 pessoas de `docs/lore/textos/pessoas-culturas/` (preservando literalmente `dora-barreto` e `caua-silveira`).
+  - `ilha-<regiao>.json`: 10 arquivos, 100 ilhas de `docs/lore/atlas-100-ilhas.md` (preservando literalmente `porto-de-cobre` e `vila-dos-ferreiros-do-sol`).
+  - `item-<cultura>.json`: 12 arquivos, 96 objetos de `docs/lore/textos/itens-culturas/` (preservando literalmente `sabre-de-tres-ranhuras` e `lanterna-de-oleo-solar-da-fornalha`).
+  - Validação: 454 entradas no total, 454 IDs únicos, JSON válido em todos os arquivos, `nome` e ordem fiéis aos documentos de origem, `aparencia` entre 41 e 68 palavras (0 erros, 0 avisos).
 
 ## Terminado
 
+- **PR #50 (mesclado na `main`):** 8 amostras de ilustrações WebP em `public/assets/img/` (`dora-barreto`, `caua-silveira`, `rukia-kuchiki` v2, `jim-gordon`, `vila-dos-ferreiros-do-sol`, `porto-de-cobre`, `sabre-de-tres-ranhuras`, `lanterna-de-oleo-solar-da-fornalha`) e suas 8 fichas visuais iniciais.
 - **PR #46 (mesclado na `main`):** Blocos 2 a 5 de lore — `itens-culturas/` (12 arquivos, 96 objetos), `historia-ilhas/` (10 regiões, 100 ilhas), `lacos-culturas.md` (66 pares) e `poder-em-cena/` (12 arquivos).
 - **PR #45 (mesclado na `main`):** Bloco 1 — Festas e costumes das 12 culturas em `docs/lore/textos/festas-culturas/`.
 - **PR #44 (mesclado na `main`):** Pessoas comuns das 12 culturas em `docs/lore/textos/pessoas-culturas/` (96 personagens originais).
