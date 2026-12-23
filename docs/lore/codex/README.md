@@ -23,7 +23,7 @@ ser copiada no código.
 | `personagens/` | Um arquivo por cultura: banco de personagens do jogo com a voz de cada um, e as pessoas comuns. Também antagonistas e falas de NPCs |
 | `ilhas/` | Um arquivo por mar: as ilhas do catálogo do jogo, com história e atlas mesclados. As ilhas do atlas que ainda não estão no catálogo têm ID `atlas-…`. Também rotas e o mapa |
 | `itens/` | Catálogo de itens por sistema, itens base, base canônica, relíquias e `itens/culturas/` |
-| `poderes/` | Sistemas de poder, estágios (Haki e outros), Akuma no Mi por tipo, jutsus por categoria, feitiçaria, passivas e técnicas |
+| `poderes/` | Sistemas de poder, vias de cada cultura (`vias.md`), nomes e viradas dos estágios por cultura (`estagios-por-cultura.md`), pactos (`pactos.md`, só do mestre), estágios (Haki e outros), Akuma no Mi por tipo, jutsus por categoria, feitiçaria, passivas e técnicas |
 | `tripulacoes/` | As 600 tripulações vivas, por mar, e os 10 bandos de supernovas do início (`supernovas.md`) |
 | `bestiario/`, `misterios/`, `faccoes/`, `eventos/`, `mundo/` | Bestiário, mistérios, juramentos, segredos, facções (e as fichas com metas e presença em `faccoes/fichas.md`), eventos, aparições raras, eras, lendas, religiões, glossário, economia, oceano, modelos do jornal e arcos |
 | `culturas/tradicoes.md` | Onde cada cultura vive em cada mar e como são as ilhas dela |

@@ -19,6 +19,8 @@ export const LABELS = {
   status: 'Situação', origin: 'Origem', owner: 'Dono', name: 'Nome', label: 'Nome do sistema', techniques: 'Técnica', stages: 'Estágio',
   secretNote: 'Nota secreta', secretHook: 'Gancho secreto', strawHat: 'Chapéu de Palha', tags: 'Marca', item: 'Item', value: 'Valor',
   rarity: 'Raridade', tag: 'Marca', method: 'Obtenção', fullName: 'Nome completo', affiliation: 'Filiação', age: 'Idade',
+  gate3: 'Virada do terceiro estágio', gate4: 'Virada do quarto estágio', gate5: 'Virada do quinto estágio', birthSign: 'Sinal do dom',
+  offer: 'Oferta', price: 'Preço', sealed: 'Ao selar',
   _v: 'Texto', meta: 'Meta', fields: 'Campo',
   boato: 'Boato', sinal: 'Sinal', antes: 'Se o anterior mudou', padrao: 'Fim padrão', melhor: 'Fim melhor', pior: 'Fim pior',
   ajudar: 'Ajudar', atrapalhar: 'Atrapalhar', lucrar: 'Lucrar', assistir: 'Assistir', a: 'Escolha A', b: 'Escolha B', c: 'Escolha C'
@@ -92,6 +94,10 @@ export const COLECOES = [
   { nomeColecao: 'DB.powerSystems', expr: `${DB}.powerSystems`, ...fixo('poderes/sistemas.md', 'Sistemas de poder'), id: s => s.id, nome: s => s.name },
   { nomeColecao: 'DB.scalingAxes', expr: `${DB}.scalingAxes`, ...fixo('poderes/sistemas.md', 'Sistemas de poder'), id: (s, i) => `EIXO-${i + 1}`, nome: (s, i) => `Eixo de escala ${i + 1}` },
   { nomeColecao: 'DB.goldenRules', expr: `${DB}.goldenRules`, ...fixo('poderes/sistemas.md', 'Sistemas de poder'), id: (s, i) => `REGRA-OURO-${i + 1}`, nome: (s, i) => `Regra de ouro ${i + 1}` },
+  // poder por cultura (ADR 0012): vias, nomes dos estágios e pactos; as regras ficam em public/js/02
+  { nomeColecao: 'POWER_PATHS', expr: 'POWER_PATHS', ...fixo('poderes/vias.md', 'Vias de poder por cultura'), id: p => p.id, nome: p => p.name },
+  { nomeColecao: 'POWER_STAGE_LORE', expr: 'POWER_STAGE_LORE', ...fixo('poderes/estagios-por-cultura.md', 'Estágios de poder por cultura'), id: l => `ESTAGIOS-${l.id}`, nome: l => `${l.names[0]} a ${l.names[4]}` },
+  { nomeColecao: 'POWER_PACTS', expr: 'POWER_PACTS', ...fixo('poderes/pactos.md', 'Pactos de poder (só do mestre)'), id: p => p.id, nome: p => p.name, mestre: true },
   { nomeColecao: 'UNIVERSAL_POWERS_4', expr: 'UNIVERSAL_POWERS_4', ...fixo('poderes/estagios-universais.md', 'Poderes em estágios (Haki e outros)'), id: u => u.id, nome: u => `${u.system}: ${u.sub} — ${u.stage}` },
   { nomeColecao: 'FRUITS_CATALOG', expr: 'FRUITS_CATALOG', arquivo: f => `poderes/frutas-${slug(f.type || 'outras')}.md`, titulo: f => `Akuma no Mi: ${f.type || 'outras'}`, id: f => `fruta-${slug(f.name)}`, nome: f => f.name },
   { nomeColecao: 'JUTSUS_CATALOG_3000', expr: 'JUTSUS_CATALOG_3000', arquivo: j => `poderes/jutsus-${slug(j.category)}.md`, titulo: j => `Jutsus: ${j.category}`, id: j => j.id, nome: j => j.name },

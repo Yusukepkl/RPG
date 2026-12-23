@@ -288,7 +288,7 @@ ID: a definir; 16 anos; Aprendiz de vigia; Ilha da Folha Fria (North Blue); Chak
 - "Mantém a prancha firme que preciso anotar o barco antes do sino."
 - "Não parece muito ainda, mas já subo aquele mastro sem fazer barulho."
 **Papel:** Aprendiz de vigia; quer passar na prova de escolta da Ordem.
-<!-- dados: {"_col":"WORLD_FOLK","_ord":11,"id":"PESSOA-TOMOAKI-ABE","name":"Tomoaki Abe","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Clãs de Selos (Naruto)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"aprendiz de vigia","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"Ilha da Folha Fria","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":16,"ageGroup":"jovem","common":true,"tags":["civil","North Blue"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":11,"id":"PESSOA-TOMOAKI-ABE","name":"Tomoaki Abe","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Clãs de Selos (Naruto)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"aprendiz de vigia","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":1,"rank":"D","gift":"anda sem fazer barulho, mesmo em telha solta","regionBase":"North Blue","locId":null,"place":"Ilha da Folha Fria","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":16,"ageGroup":"jovem","common":true,"tags":["civil","North Blue"]} -->
 
 ## pessoa-yoko-hayashi — Yoko Hayashi
 `cultura: Clãs de Selos (Naruto) · fonte: lore nova (pessoa comum)`
@@ -330,7 +330,7 @@ ID: a definir; 26 anos; Curandeira de ervas; Ilha da Folha Fria (North Blue); Ch
 - "Tira a mão da cicatriz e deixa limpar direito. Valente morto não navega."
 - "Não me importa quem começou a briga. Senta e bebe esse chá amargo."
 **Papel:** Curandeira de ervas; quer montar enfermaria com telhado seco.
-<!-- dados: {"_col":"WORLD_FOLK","_ord":14,"id":"PESSOA-NOEMI-SHIMIZU","name":"Noemi Shimizu","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Clãs de Selos (Naruto)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"curandeira de ervas","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"Ilha da Folha Fria","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":26,"ageGroup":"adulto","common":true,"tags":["civil","North Blue"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":14,"id":"PESSOA-NOEMI-SHIMIZU","name":"Noemi Shimizu","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Clãs de Selos (Naruto)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"curandeira de ervas","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":1,"rank":"D","gift":"aquece uma compressa só com as palmas","regionBase":"North Blue","locId":null,"place":"Ilha da Folha Fria","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":26,"ageGroup":"adulto","common":true,"tags":["civil","North Blue"]} -->
 
 ## pessoa-kojiro-saito — Kojiro Saito
 `cultura: Clãs de Selos (Naruto) · fonte: lore nova (pessoa comum)`
