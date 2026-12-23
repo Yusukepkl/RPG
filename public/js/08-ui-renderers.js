@@ -781,6 +781,29 @@ function livingHeatWord(h) {
   return n >= 4 ? 'Em alerta' : n >= 2 ? 'Agindo' : 'De olho';
 }
 
+/** Como a tela chama cada relação com o bando do Chapéu de Palha e cada escolha num marco dele. */
+const STRAW_HAT_UI = Object.freeze({
+  relation: Object.freeze({ inimigo: 'Inimigos', rival: 'Rivais', neutro: 'Desconhecidos', amizade: 'Amigos', aliado: 'Aliados' }),
+  tone: Object.freeze({ inimigo: 'bg-rose-500/20 text-rose-200', rival: 'bg-amber-500/20 text-amber-200', neutro: 'bg-slate-800 text-slate-200', amizade: 'bg-sky-500/20 text-sky-200', aliado: 'bg-emerald-500/20 text-emerald-200' }),
+  choice: Object.freeze({ ajudar: 'o bando ajudou', atrapalhar: 'o bando atrapalhou', lucrar: 'o bando lucrou', assistir: 'o bando assistiu', entregar: 'o bando contou à Marinha' })
+});
+
+/** Cartão do bando do Chapéu de Palha na aba Mundo. Só leitura de factionsView().strawHat. */
+function strawHatPanelHtml() {
+  const LW = window.UVP_LIVING_WORLD;
+  if (!LW || typeof LW.factionsView !== 'function') return '';
+  const s = LW.factionsView().strawHat;
+  return `
+    <div id="mundo-chapeu-de-palha" class="card p-4 space-y-2 text-xs">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <h3 class="text-xs font-bold uppercase tracking-wider text-amber-300">Bando do Chapéu de Palha</h3>
+        <span class="pill ${STRAW_HAT_UI.tone[s.relation] || STRAW_HAT_UI.tone.neutro}">Com o bando: ${esc(STRAW_HAT_UI.relation[s.relation] || s.relation)}</span>
+      </div>
+      ${s.last ? `<div class="text-slate-300"><strong class="text-slate-400">Última notícia:</strong> ${esc(s.last.title)}, em ${esc(s.last.islandName)} (dia ${s.last.day})${STRAW_HAT_UI.choice[s.last.player] ? `. <span class="text-amber-200">Lá, ${esc(STRAW_HAT_UI.choice[s.last.player])}.</span>` : ''}</div>` : '<div class="text-slate-400">Nenhuma notícia deles por enquanto.</div>'}
+      ${s.next ? `<div class="text-sky-200"><strong class="text-slate-400">Vistos a caminho de:</strong> ${esc(s.next.islandName)} (${esc(s.next.region)}), ${s.next.days ? `em ${s.next.days} dia${s.next.days === 1 ? '' : 's'}` : 'hoje'}.</div>` : ''}
+    </div>`;
+}
+
 /**
  * Painel das facções do mundo vivo (Pacote V): meta, próximo passo, calor, como veem o bando e o último
  * movimento. Só leitura de UVP_LIVING_WORLD.
@@ -936,6 +959,7 @@ function renderMundo() {
       </div>
 
       <div class="space-y-4">
+        ${strawHatPanelHtml()}
         <div class="card p-4 space-y-2">
           <h3 class="text-xs font-bold uppercase tracking-wider text-amber-300">Rumores que distorcem (verdade × espalhado)</h3>
           <div class="space-y-2 max-h-56 overflow-y-auto scroll-thin text-xs">
@@ -3261,6 +3285,62 @@ function renderCrewClassesPanelHtml() {
     </div>`;
 }
 
+/** Rascunho da troca de função (só tela): tripulante, classe e subclasse escolhidos. */
+let crewClassDraft = { id: '', classId: '', subclass: '', reason: '' };
+
+/**
+ * Formulário "Trocar a função de alguém". As opções já respeitam a regra do bando (sem função repetida)
+ * e quem decide é UVP_CREW_ENGINE.setMemberClass.
+ */
+function renderCrewClassFormHtml() {
+  const ce = window.UVP_CREW_ENGINE;
+  const crew = state.crew || [];
+  if (!ce || !crew.length) return '';
+  const d = crewClassDraft;
+  const m = crew.find(x => String(x.id) === d.id) || crew[0];
+  const slots = ce.openSlots(m.id);
+  const slot = slots.find(s => s.classId === d.classId) || slots[0];
+  if (!slot) return '';
+  const sub = slot.subclasses.includes(d.subclass) ? d.subclass : slot.subclasses[0];
+  crewClassDraft = { id: String(m.id), classId: slot.classId, subclass: sub, reason: d.reason };
+  const field = 'w-full mt-0.5 px-2 py-2 rounded-lg bg-slate-950 border border-slate-700 text-xs text-slate-100';
+  const opts = (list, cur) => list.map(([v, l]) => `<option value="${esc(v)}" ${String(v) === String(cur) ? 'selected' : ''}>${esc(l)}</option>`).join('');
+  return `
+    <details id="trip-class-form" class="p-3 rounded-xl bg-slate-950/70 border border-slate-700 text-[11px]" ${d.id ? 'open' : ''}>
+      <summary class="cursor-pointer font-bold text-sky-200 text-xs">Trocar a função de alguém</summary>
+      <div class="grid sm:grid-cols-3 gap-2 mt-2">
+        <label class="text-slate-300">Quem<select id="trip-class-who" class="${field}">${opts(crew.map(x => [x.id, `${x.name} (${ce.crewClassText(x)})`]), m.id)}</select></label>
+        <label class="text-slate-300">Função nova<select id="trip-class-id" class="${field}">${opts(slots.map(s => [s.classId, s.label]), slot.classId)}</select></label>
+        <label class="text-slate-300">Especialidade<select id="trip-class-sub" class="${field}">${opts(slot.subclasses.map(s => [s, s]), sub)}</select></label>
+      </div>
+      <label class="block mt-2 text-slate-300">O que aconteceu na história<input id="trip-class-why" type="text" maxlength="160" value="${esc(d.reason)}" placeholder="Um treino, uma perda, um ferimento..." class="${field}"></label>
+      <button id="trip-class-save" type="button" class="mt-2 px-3 py-2 rounded-lg bg-sky-500/20 border border-sky-400/50 text-sky-100 font-bold">Trocar função</button>
+    </details>`;
+}
+
+/** Liga os campos do formulário de função. */
+function wireCrewClassForm(el) {
+  const box = el.querySelector('#trip-class-form');
+  if (!box) return;
+  const read = () => {
+    crewClassDraft = {
+      id: el.querySelector('#trip-class-who').value, classId: el.querySelector('#trip-class-id').value,
+      subclass: el.querySelector('#trip-class-sub').value, reason: el.querySelector('#trip-class-why').value
+    };
+  };
+  ['#trip-class-who', '#trip-class-id'].forEach(q => el.querySelector(q).addEventListener('change', () => { read(); renderTripulacaoV2(); }));
+  ['#trip-class-sub', '#trip-class-why'].forEach(q => el.querySelector(q).addEventListener('change', read));
+  el.querySelector('#trip-class-save').addEventListener('click', () => {
+    read();
+    const d = crewClassDraft;
+    const r = window.UVP_CREW_ENGINE.setMemberClass(d.id, d.classId, d.subclass, d.reason);
+    if (!r.ok) return showToast(r.msg, 'err');
+    crewClassDraft = { id: '', classId: '', subclass: '', reason: '' };
+    showToast('Função nova: ' + r.to + '.', 'ok');
+    renderTripulacaoV2();
+  });
+}
+
 /** Rótulos do painel de equipamento (slot e estado da peça). */
 const GEAR_UI_LABELS = Object.freeze({
   slot: { arma: 'Arma', defesa: 'Defesa', acessorio: 'Acessório', consumivel: 'Consumível' },
@@ -3400,6 +3480,7 @@ function renderTripulacaoV2() {
       <input id="trip-search-q" type="text" value="${esc(tripSearchQ)}" placeholder="Buscar por nome, função, estado..." class="w-full px-3 py-1.5 rounded-lg bg-slate-950 border border-slate-700 text-xs text-slate-100">
       <div class="p-2 rounded-lg bg-slate-950/80 border border-amber-500/30 text-[11px] text-amber-200"><strong>Somente Leitura:</strong> novos tripulantes entram pela narração, na ordem e na função que a história trouxer. Teto: 12 incluindo o capitão.</div>
       ${renderCrewClassesPanelHtml()}
+      ${renderCrewClassFormHtml()}
       ${picked ? renderCrewFullSheetHtml(picked) : ''}
       <div id="trip-fichas-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
         ${shown.map(m => `
@@ -3550,6 +3631,7 @@ function renderTripulacaoV2() {
   bindCaptainGearHandlers(el);
   el.querySelectorAll('.pick-crew-btn').forEach(b => b.addEventListener('click', () => { selectedCrewSheetName = b.dataset.pickcrew; renderTripulacaoV2(); }));
   const closeS = el.querySelector('#btn-close-sheet'); if (closeS) closeS.onclick = () => { selectedCrewSheetName = null; renderTripulacaoV2(); };
+  wireCrewClassForm(el);
   const sEl = el.querySelector('#trip-search-q');
   if (sEl) sEl.addEventListener('input', e => {
     tripSearchQ = e.target.value;

@@ -958,6 +958,7 @@
       // Arco 1: vencer o antagonista local é um marco (a cena decide o que vem depois).
       if (defenderDefeated && atk.id === 'PLAYER') arc1OnDefeat(def.id, Boolean(p.lethal), tx);
       // Consequência (Pacote V, etapa 4): a vitória do capitão vira ato do bando (quem viu, facções, cartaz, jornal).
+      if (atk.id === 'PLAYER' && def.id !== 'PLAYER') { applyDeedToRelation(def.id, 'golpe'); if (defenderDefeated) applyDeedToRelation(def.id, 'derrota'); }
       const deed = (defenderDefeated && atk.id === 'PLAYER' && def.id !== 'PLAYER') ? deedFromDefeat(def.id, actorRankFromScores(def.scores), p, tx) : null;
       // Saque: o capitão pode tirar uma peça de quem derrotou (rank abaixo do derrotado, teto da região).
       const loot = (defenderDefeated && atk.id === 'PLAYER' && def.id !== 'PLAYER')
@@ -1365,7 +1366,8 @@
       recordCauseSafe('SOCIAL_EVENT', `${rec.id} (${kind}) em ${locId}`, v.worldSim.day, [rec.actorId, locId], ['UVP_SOCIAL_MEMORY']);
       if (tx) tx.queueEvent('SOCIAL_EVENT_LOGGED', { id: rec.id, kind, locId, witnessed, scope: rec.scope }, { sourceEngine: 'UVP_SOCIAL_MEMORY' });
       else safeSave();
-      return { ok: true, record: rec, localRep: v.social.localReputation[locId], worldAwarenessPct: v.social.worldAwarenessPct };
+      const relation = applyDeedToRelation(rec.actorId, kind);
+      return { ok: true, record: rec, relation, localRep: v.social.localReputation[locId], worldAwarenessPct: v.social.worldAwarenessPct };
     });
   }
 
@@ -3424,6 +3426,11 @@
     });
   }
 
+  /** Funções livres no bando, sem contar o tripulante que vai trocar (memberId opcional). */
+  function openClassSlotsFor(memberId) {
+    return crewOpenClassSlots(crewRoster().filter(r => String(r.id) !== String(memberId)));
+  }
+
   /** Candidatos que o capitão já conheceu e que estão onde ele está (ou sem lugar marcado). */
   function candidatesHere() {
     const v = ensureState();
@@ -3456,6 +3463,7 @@
     openClassSlots,
     recruitCandidate,
     setMemberClass,
+    openSlots: openClassSlotsFor,
     candidatesHere,
     describeForNarration
   });
@@ -4629,6 +4637,243 @@
     };
   }
 
+  // ---- Pessoas em cena (Pacote G, etapa 4) ----
+
+  /** Número do arco do jogador, para as regras "uma por arco". Depois do arco 5, um a cada 60 dias. */
+  function currentArcNumber() {
+    const v = ensureState();
+    if (!v.arc1 || v.arc1.status !== 'concluido') return 1;
+    const a = v.arcs || {};
+    const n = Number(String(a.current || '').replace('arc', ''));
+    if (n) return n;
+    return a.arcs && a.arcs.arc5 && a.arcs.arc5.status === 'concluido' ? 6 + Math.floor(livingDay() / 60) : 2;
+  }
+
+  /**
+   * Um ato do capitão pesa na relação com quem o sofreu ou recebeu. Só com gente que ele conhece, e um
+   * ato de cada tipo por dia. Roda dentro da transação do ato (favor, combate).
+   * @returns {object|null} resultado de adjustNpcRelation, ou null quando nada muda
+   */
+  function applyDeedToRelation(actorId, act) {
+    const def = NPC_RELATION_ACTS[act];
+    const rec = findKnownNpc(actorId);
+    if (!def || !rec || rec.status === 'rumor' || npcIsDead(rec.id)) return null;
+    const day = livingDay();
+    if (!rec.actDays || typeof rec.actDays !== 'object') rec.actDays = {};
+    if (rec.actDays[act] === day) return null;
+    rec.actDays[act] = day;
+    const bank = npcBankById(rec.bankId || rec.id);
+    if (act === 'golpe' && bank && bank.strawHat) setStrawHatRelation('inimigo', 'feriu_um_membro');
+    const r = adjustNpcRelation(rec.id, def.delta, def.text);
+    return r.ok ? r : null;
+  }
+
+  /** Quem recebeu um favor conta de alguém da região que o capitão ainda não conhece. */
+  function rumorFrom(npcId) {
+    const rec = findKnownNpc(npcId);
+    if (!rec || !npcDataReady()) return { ok: false, msg: 'Ninguém para contar.' };
+    const region = hereRegion();
+    const pool = NPC_BANK.filter(e => e.regionBase === region && !e.strawHat && !findKnownNpc(e.id) && !npcIsDead(e.id));
+    if (!pool.length) return { ok: false, msg: 'Nenhum nome novo nesta região.' };
+    const pick = pool[npcHash32('conta|' + livingSeed() + '|' + rec.id + '|' + livingDay()) % pool.length];
+    const r = hearRumor(pick.id, rec.name + ' contou no dia ' + livingDay() + '.');
+    return r.ok ? { ok: true, npc: r.npc, from: rec.name } : r;
+  }
+
+  const inPort = () => { const v = ensureState(); return Boolean(state.islandCode) && !(v.voyage && v.voyage.active); };
+
+  /** Aparição rara em curso na ilha do capitão, com o texto da cena. Só leitura. */
+  function rareEventHere() {
+    const w = ensureNpcWorld();
+    const act = w && w.rareActive;
+    if (!act || act.code !== state.islandCode || !inPort() || state.meta.sceneNumber > act.untilScene) return null;
+    const ev = RARE_APPEARANCE_EVENTS.find(e => e.id === act.eventId);
+    return ev ? { id: ev.id, title: ev.title, figures: ev.figures, relic: ev.relic || null, untilScene: act.untilScene, ...RARE_APPEARANCE_SCENES[ev.id] } : null;
+  }
+
+  /**
+   * Passo de cena: encerra a aparição que passou e, na região certa, pode começar uma nova
+   * (regras de RARE_APPEARANCE_RULES; sorteio pela semente da campanha).
+   * @returns {string|null} id da aparição que começou agora
+   */
+  function peopleSceneTick(sceneNumber) {
+    const w = ensureNpcWorld();
+    if (!w) return null;
+    if (w.rareActive && (sceneNumber > w.rareActive.untilScene || w.rareActive.code !== state.islandCode)) w.rareActive = null;
+    const arc = currentArcNumber();
+    if (w.rareActive || !inPort() || !canRareAppear(arc).ok) return null;
+    const R = RARE_APPEARANCE_RULES;
+    const roll = npcHash32('rara|' + livingSeed() + '|' + arc + '|' + sceneNumber);
+    if (roll % 100 >= R.sceneChancePct) return null;
+    const region = hereRegion();
+    const seen = new Set(w.rareAppearances.map(e => e.eventId));
+    const pool = RARE_APPEARANCE_EVENTS.filter(e => e.region === region && !seen.has(e.id) && !e.figures.some(npcIsDead));
+    if (!pool.length) return null;
+    const ev = pool[(roll >>> 8) % pool.length];
+    const [min, max] = R.scenes;
+    const started = runTx('Aparição rara começa: ' + ev.title, ['UVP_NPC_ENGINE'], () => {
+      const r = recordRareAppearance(ev.id, arc);
+      if (r.ok) ensureNpcWorld().rareActive = { eventId: ev.id, code: state.islandCode, untilScene: sceneNumber + min + (roll >>> 16) % (max - min + 1) - 1 };
+      return r;
+    });
+    return started.ok ? ev.id : null;
+  }
+
+  /** O capitão chega perto de quem está de passagem: conhece a pessoa (ou guarda a relíquia). */
+  function actOnRare() {
+    const blocked = playerGate('rare_meet');
+    if (blocked) return blocked;
+    const ev = rareEventHere();
+    if (!ev) return { ok: false, msg: 'Quem estava de passagem já foi embora.' };
+    return runTx('Aparição rara: ' + ev.title, ['UVP_NPC_ENGINE', 'UVP_EQUIPMENT_ENGINE'], () => {
+      const isl = atlasIsland(state.islandCode);
+      let note;
+      if (ev.relic) {
+        // Relíquia: ninguém aparece em pessoa; fica o boato do dono e uma peça amaldiçoada no baú.
+        ev.figures.forEach(id => hearRumor(id, 'Dono da relíquia achada em ' + isl.name + '.'));
+        const max = rankIndex(locationRankRange(currentLocId()).max);
+        const pool = ensureItemsCatalog().filter(i => !i.curated && i.system === 'energia_amaldicoada' && rankIndex(i.tier) <= max)
+          .sort((a, b) => rankIndex(b.tier) - rankIndex(a.tier) || a.id.localeCompare(b.id));
+        const got = pool.length ? acquireItem(pool[0].id, { source: ev.relic }) : null;
+        note = ev.relic + ' guardado a bordo.' + (got && got.ok ? ' Peça no baú: ' + got.name + ' (' + got.rank + ').' : '');
+      } else {
+        const names = ev.figures.map(id => {
+          const m = meetNpc(id, { island: isl.name, islandCode: isl.code, sea: isl.sea, memoryNote: 'De passagem por ' + isl.name + ': ' + ev.title + '.' });
+          if (m.ok) adjustNpcRelation(m.npc.id, 1, 'Conversa de passagem em ' + isl.name + '.');
+          return m.ok ? m.npc.name : null;
+        }).filter(Boolean);
+        note = 'Conheceu ' + names.join(' e ') + '.';
+      }
+      ensureNpcWorld().rareActive = null;
+      return { ok: true, eventId: ev.id, prose: ev.after, note };
+    });
+  }
+
+  /** O marco do Chapéu de Palha que acontece agora na ilha do capitão (uma escolha por marco). */
+  function strawHatHere() {
+    if (!inPort()) return null;
+    const w = ensureNpcWorld();
+    const day = livingDay();
+    const S = STRAW_HAT_SCENE;
+    const m = strawHatSchedule(livingSeed()).find(x => x.code === state.islandCode && day >= x.day - S.daysBefore && day <= x.day + S.daysAfter);
+    if (!m || (w.strawHat.acts || []).some(a => a.n === m.n)) return null;
+    const marines = presenceIn(hereRegion()).some(p => p.id === 'fac-mar');
+    return { ...m, choices: Object.keys(S.choices).filter(id => !S.choices[id].marine || marines) };
+  }
+
+  /**
+   * O próximo marco já anunciado, quando ainda dá tempo de chegar: aliado recebe convite para qualquer
+   * mar; os outros seguem o boato só dentro da própria região. Só leitura.
+   */
+  function strawHatAhead() {
+    if (!inPort()) return null;
+    const v = ensureState();
+    const w = ensureNpcWorld();
+    const L = ensureLiving();
+    const m = strawHatSchedule(livingSeed())[L.strawHat.done];
+    if (!m || L.strawHat.noticed !== m.n || !m.code || m.code === state.islandCode || w.strawHat.refused === m.n) return null;
+    const ally = w.strawHat.relation === 'aliado';
+    const sameRegion = m.region === hereRegion();
+    if (!sameRegion && (!ally || !v.arc1 || v.arc1.status !== 'concluido')) return null;
+    if (weatherHere().region && portClosedIn(weatherHere().region)) return null;
+    const plan = planVoyage(null, m.code);
+    const untilDay = m.day + STRAW_HAT_SCENE.daysAfter;
+    if (!plan.ok || livingDay() + plan.days > untilDay) return null;
+    return { n: m.n, title: m.title, code: m.code, name: atlasIsland(m.code).name, region: m.region, untilDay, days: plan.days, invited: ally };
+  }
+
+  /**
+   * A escolha do capitão num marco do bando (STRAW_HAT_SCENE), a viagem até ele ('ir') ou a recusa do
+   * convite ('recusar', que não piora nada). O resultado central do marco nunca muda.
+   */
+  function actWithStrawHat(choice) {
+    const blocked = playerGate('straw_hat');
+    if (blocked) return blocked;
+    if (choice === 'ir' || choice === 'recusar') {
+      const ahead = strawHatAhead();
+      if (!ahead) return { ok: false, msg: 'Não dá mais tempo de chegar.' };
+      if (choice === 'recusar') {
+        return runTx('Convite do Chapéu de Palha recusado', ['UVP_NPC_ENGINE'], () => {
+          ensureNpcWorld().strawHat.refused = ahead.n;
+          return { ok: true, prose: 'O recado volta com um pedido de desculpas e uma garrafa. Do outro lado, ninguém leva a mal.', note: 'Convite recusado; a relação não mudou.' };
+        });
+      }
+      const go = startVoyage(null, ahead.code, false);
+      return go.ok ? { ok: true, voyage: go.voyage, prose: 'A proa vira para ' + ahead.name + ', atrás de um chapéu de palha.', note: 'Viagem para ' + ahead.name + '.' } : go;
+    }
+    const def = STRAW_HAT_SCENE.choices[choice];
+    const m = strawHatHere();
+    if (!def || !m || !m.choices.includes(choice)) return { ok: false, msg: 'O bando do chapéu de palha não está nesta ilha.' };
+    return runTx('Chapéu de Palha (' + choice + '): ' + m.title, ['UVP_NPC_ENGINE', 'UVP_LIVING_WORLD', 'UVP_ECON_ENGINE'], () => {
+      const w = ensureNpcWorld();
+      const isl = atlasIsland(m.code);
+      const before = w.strawHat.relation;
+      const notes = [];
+      // Quem já navega com o garoto do chapéu nesta altura da história é conhecido em pessoa.
+      const crew = strawHatMembers().filter(e => e.strawHat.joinsAt <= m.n && !npcIsDead(e.id));
+      const met = crew.slice(0, 1).concat(crew.slice(1).slice(-1));
+      met.forEach(e => meetNpc(e, { island: isl.name, islandCode: isl.code, sea: isl.sea, memoryNote: m.title + ', em ' + isl.name + '.' }));
+      if (met.length) notes.push('Conheceu ' + met.map(e => e.name).join(' e ') + '.');
+      const ally = before === 'aliado';
+      const motive = def.motive || (ally ? def.betrayalIfAlly : null);
+      const step = ally && def.stepIfAlly ? def.stepIfAlly : (def.step || 0);
+      const next = motive ? 'inimigo' : strawHatNextRelation(before, step);
+      if (next !== before) {
+        const rel = setStrawHatRelation(next, motive || choice);
+        if (!rel.ok) return rel;
+        met.forEach(e => adjustNpcRelation(e.id, motive ? -3 : step, m.title + '.'));
+        notes.push('Relação com o bando do Chapéu de Palha: ' + next + '.');
+      }
+      if (def.supplies) { state.meta.supplies = Math.max(5, (Number(state.meta.supplies) || 0) - def.supplies); notes.push('Mantimentos: -' + def.supplies + '%.'); }
+      if (def.profit) {
+        const gain = interventionProfit(m.region) * def.profit;
+        state.meta.berries = (Number(state.meta.berries) || 0) + gain;
+        safeLedger('OPORTUNIDADE', 'Ganho em ' + isl.name + ' (' + m.title + '): +' + formatBerries(gain) + '.');
+        notes.push('+' + formatBerries(gain) + '.');
+      }
+      if (def.deed) recordDeed({ kind: def.deed, code: m.code, region: m.region, key: 'chapeu-' + m.n, oficial: 'a gente do lugar' });
+      if (!Array.isArray(w.strawHat.acts)) w.strawHat.acts = [];
+      w.strawHat.acts.push({ n: m.n, choice, day: livingDay(), code: m.code });
+      // Marco que já saiu no jornal ganha uma nota à parte; o que ainda vai sair leva o bando junto.
+      const rec = ensureLiving().strawHat.log.find(x => x.n === m.n);
+      if (rec) {
+        rec.player = choice;
+        if (def.news) reportMove('Jornal do Morgans', { regiao: m.region, islandName: isl.name, code: m.code, tipo: 'MARCO' }, strawHatPlayerNews(choice, m.region), true, livingDay(), 2, 'faccao', 1);
+      }
+      return { ok: true, n: m.n, choice, relation: next, prose: def.after, note: notes.join(' ') };
+    });
+  }
+
+  /** Amigo civil, adulto e nesta ilha, que já confia no capitão o bastante para treinar com ele. */
+  function mentorCandidateHere() {
+    if (!inPort()) return null;
+    return knownNpcs().find(n => n.kind === 'civil' && n.status !== 'rumor' && n.ageGroup !== 'crianca' && !npcIsDead(n.id)
+      && n.islandCode === state.islandCode && Number(n.relationScore) >= MENTOR_RULES.minRelation && n.lastTrainDay !== livingDay()) || null;
+  }
+
+  /** Uma sessão de treino com o amigo; na última ele vira combatente (promoteToCombatant). */
+  function mentorCivil(npcId) {
+    const blocked = playerGate('mentor_civil');
+    if (blocked) return blocked;
+    const rec = mentorCandidateHere();
+    if (!rec || String(rec.id) !== String(npcId)) return { ok: false, msg: 'Essa pessoa não pode treinar agora.' };
+    return runTx('Treino de ' + rec.name, ['UVP_NPC_ENGINE'], () => {
+      rec.training = (Number(rec.training) || 0) + 1;
+      rec.lastTrainDay = livingDay();
+      npcHistory(rec, livingDay(), 'Treinou com o capitão.');
+      if (rec.training < MENTOR_RULES.sessions) {
+        return { ok: true, done: false, training: rec.training, prose: rec.name + ' erra muito, ri pouco e pede para repetir.', note: 'Treino de ' + rec.name + ': ' + rec.training + ' de ' + MENTOR_RULES.sessions + '.' };
+      }
+      // A classe é a que falta no bando, sorteada pela semente; sem vaga, a de combate.
+      const open = openClassSlotsFor();
+      const h = npcHash32('mestre|' + livingSeed() + '|' + rec.id);
+      const slot = open.length ? open[h % open.length] : { classId: 'combatente', subclasses: [] };
+      const r = promoteToCombatant(rec.id, { classId: slot.classId, subclass: slot.subclasses[(h >>> 8) % (slot.subclasses.length || 1)], reason: 'treinou com o capitão' });
+      if (!r.ok) return r;
+      return { ok: true, done: true, npc: r.npc, prose: rec.name + ' acerta o último exercício de primeira e não comemora. Já não é a mesma pessoa que vendia no cais.', note: rec.name + ' agora luta: ' + r.npc.crewClass + '.' };
+    });
+  }
+
   window.UVP_NPC_ENGINE = Object.freeze({
     version: '1.1.0',
     stepDay: (day, tx) => stepNpcLifeDay(day, tx),
@@ -4645,6 +4890,16 @@
     setStrawHatRelation,
     canRareAppear,
     recordRareAppearance,
+    applyDeedToRelation,
+    rumorFrom,
+    sceneTick: peopleSceneTick,
+    rareEventHere,
+    actOnRare,
+    strawHatHere,
+    strawHatAhead,
+    actWithStrawHat,
+    mentorCandidateHere,
+    mentorCivil,
     combatProfile: npcCombatProfile,
     actorLetters: npcActorLetters,
     dossierCard,
@@ -5772,6 +6027,12 @@
     }
   }
 
+  /** Linha do jornal sobre o que o bando do jogador fez no marco. */
+  function strawHatPlayerNews(choice, region) {
+    const def = STRAW_HAT_SCENE.choices[choice];
+    return def && def.news ? cap(playerCrewLabel(region)) + ' foi visto ' + def.news + '.' : '';
+  }
+
   /** Marcos do Chapéu de Palha que chegaram hoje (14.7): assentos, calor, relações. */
   function stepStrawHat(day, tx, out) {
     const L = ensureLiving();
@@ -5801,10 +6062,28 @@
       const rec = { n: m.n, day, title: m.title, region: m.region, code: m.code, islandName: isl ? isl.name : m.region, text: lines.join(' ') };
       L.strawHat.log.unshift(rec);
       if (L.strawHat.log.length > 24) L.strawHat.log.length = 24;
-      reportMove('Jornal do Morgans', { regiao: m.region, islandName: rec.islandName, tipo: 'MARCO' }, 'Chapéu de Palha, ' + m.title.toLowerCase() + ': ' + lines.join(' '), true, day, 4, 'faccao', 3);
+      // Quem já entrou nessa história aparece no registro e na notícia do marco.
+      const mine = (ensureNpcWorld().strawHat.acts || []).find(a => a.n === m.n);
+      if (mine) rec.player = mine.choice;
+      reportMove('Jornal do Morgans', { regiao: m.region, islandName: rec.islandName, tipo: 'MARCO' }, 'Chapéu de Palha, ' + m.title.toLowerCase() + ': ' + lines.join(' ') + (mine && strawHatPlayerNews(mine.choice, m.region) ? ' ' + strawHatPlayerNews(mine.choice, m.region) : ''), true, day, 4, 'faccao', 3);
       if (tx) tx.queueEvent('STRAW_HAT_MILESTONE', { n: m.n, title: m.title, region: m.region, code: m.code, day }, { sourceEngine: 'UVP_LIVING_WORLD' });
       out.milestones.push(rec);
     }
+    // O próximo marco corre antes como notícia, com lugar, para o jogador decidir se vai.
+    const next = sched[L.strawHat.done];
+    if (next && next.code && next.day - day <= STRAW_HAT_SCENE.noticeDays && L.strawHat.noticed !== next.n) {
+      L.strawHat.noticed = next.n;
+      const place = islandByCode(next.code).name;
+      reportMove('Jornal do Morgans', { regiao: next.region, islandName: place, tipo: 'MARCO' }, 'Um navio com bandeira de chapéu de palha foi visto a caminho de ' + place + ', ' + emRegiao(next.region) + '.', true, day, 2, 'faccao', 1);
+    }
+  }
+
+  /** Atos sem testemunha podem vir à tona: sorteio diário pela semente, enquanto o caso é recente. */
+  function stepHiddenDeeds(day) {
+    return ensureLiving().deeds
+      .filter(d => d.knownDay === null && day > d.day && day - d.day <= DEED_DISCOVERY.maxDays
+        && npcHash32('descoberta|' + livingSeed() + '|' + d.id + '|' + day) % 100 < DEED_DISCOVERY.dailyPct)
+      .map(d => discoverDeed(d.id).deed).filter(Boolean);
   }
 
   /** Passo diário das facções e bandos (dentro da transação de advanceDays). */
@@ -5824,20 +6103,6 @@
   }
 
   // ---- Ações vindas da cena (etapa 6 liga ao diretor) ----
-
-  /** O jogador atrapalhou um passo em cena: o relógio volta 1 ou 2 casas (14.2, sabotagem). */
-  function sabotageFaction(facId, size) {
-    return runTx('Sabotagem de agenda: ' + facId, ['UVP_LIVING_WORLD'], () => {
-      ensureLivingWorld();
-      const f = factionState(facId);
-      if (!f) return { ok: false, msg: 'Facção desconhecida.' };
-      const back = FACTION_TUNING.sabotageSetback[size === 'grande' ? 'grande' : 'pequena'];
-      f.clock = Math.max(0, f.clock - back);
-      f.pending = null;
-      f.lastAction = 'Dia ' + livingDay() + ': agenda atrasada por sabotagem (' + back + ' casa' + (back > 1 ? 's' : '') + ').';
-      return { ok: true, clock: f.clock, back };
-    });
-  }
 
   /** Muda o calor de uma facção (diplomacia do bando, olheiro). */
   function adjustFactionHeat(facId, delta, reason) {
@@ -5919,6 +6184,17 @@
   }
 
   /** Resumo para painel e narrador (etapa 6 usa no brief). */
+  /** O bando do Chapéu de Palha como a tela mostra: relação, último marco e o próximo já anunciado. */
+  function strawHatView(day) {
+    const S0 = ensureLiving().strawHat;
+    const next = strawHatSchedule(livingSeed())[S0.done];
+    const known = next && next.code && S0.noticed === next.n;
+    return {
+      done: S0.done, last: S0.log[0] || null, relation: ensureNpcWorld().strawHat.relation,
+      next: known ? { n: next.n, region: next.region, code: next.code, islandName: islandByCode(next.code).name, days: Math.max(0, next.day - day) } : null
+    };
+  }
+
   function factionsView() {
     ensureLivingWorld();
     const day = livingDay();
@@ -5930,7 +6206,7 @@
       auctions: activeIn(ensureLiving().auctions, day),
       hunts: activeIn(ensureLiving().hunts, day),
       moves: ensureLiving().moves.slice(0, 12),
-      strawHat: { done: ensureLiving().strawHat.done, last: ensureLiving().strawHat.log[0] || null }
+      strawHat: strawHatView(day)
     };
   }
 
@@ -6719,6 +6995,7 @@
     const crews600 = stepCrews600(day);
     const arcs = arcsDaily(day, tx);
     // Atos do bando que as facções souberam hoje (nota e cartaz) e, por último, a edição do dia.
+    stepHiddenDeeds(day);
     const deeds = processDeedEffects(day, tx);
     const edition = deliverEdition(day, tx);
     return { weather, factions, auctionsSold, crews600, arcs, deeds, edition };
@@ -6741,7 +7018,6 @@
     blockadeExtraDays,
     factionsView,
     imminentAt,
-    sabotageFaction,
     adjustFactionHeat,
     sightingByTopFaction,
     pauseForLeader,
@@ -7805,8 +8081,8 @@
     const alreadyLoggedSocial = Boolean(meta && meta.engineAction && meta.engineAction.type === 'social');
     if (beat === 'politica' && !alreadyLoggedSocial) {
       const deadMap = (typeof state !== 'undefined' && state && state.txInfra && state.txInfra.deadActors) || {};
-      const livingAtLoc = Object.values(v.npcs || {}).find(a => a && a.locationId === v.voyage.currentLocId && a.status !== 'morto' && !deadMap[a.id])
-        || Object.values(v.npcs || {}).find(a => a && a.status !== 'morto' && !deadMap[a.id]);
+      // Só vale para quem está na ilha: um favor não chega a quem não o viu.
+      const livingAtLoc = Object.values(v.npcs || {}).find(a => a && a.locationId === v.voyage.currentLocId && a.status !== 'morto' && !deadMap[a.id]);
       if (livingAtLoc) {
         logSocialEvent({ kind: 'favor', actorId: livingAtLoc.id, locationId: v.voyage.currentLocId, witnessed: true, weight: 4, note: 'Cena ' + sceneNumber + ': ' + String(label || '').slice(0, 60) });
       }

@@ -510,23 +510,15 @@ t('V2-11', 'Outras tripulações com os ajustes da seção 11.5, também em save
   assert.equal(r.yami, true);
 });
 
-t('V2-12', 'Sabotagem do jogador devolve 1 ou 2 casas; rosto que cai pausa a facção na região', () => {
+t('V2-12', 'Rosto que cai pausa a facção na região', () => {
   const sb = boot(); campaign(sb);
   const r = run(sb, `(() => {
     const f = state.factions.find(x => x.id === 'fac-mar');
     f.clock = 4; f.maxClock = 5;
-    const small = UVP_LIVING_WORLD.sabotageFaction('fac-mar', 'pequena');
-    const c1 = f.clock;
-    const big = UVP_LIVING_WORLD.sabotageFaction('fac-mar', 'grande');
-    const c2 = f.clock;
     const p = UVP_LIVING_WORLD.pauseForLeader('fac-mar', 'East Blue', 'O capitão da base caiu');
     const day = state.enginesV6.worldSim.day;
-    return { small: small.ok, c1, big: big.ok, c2, until: p.untilDay - day, stored: state.enginesV6.living.pauses['fac-mar|East Blue'] === p.untilDay, last: f.lastAction };
+    return { until: p.untilDay - day, stored: state.enginesV6.living.pauses['fac-mar|East Blue'] === p.untilDay, last: f.lastAction };
   })()`);
-  assert.equal(r.small, true);
-  assert.equal(r.c1, 3);
-  assert.equal(r.big, true);
-  assert.equal(r.c2, 1);
   assert.ok(r.until >= 3 && r.until <= 7);
   assert.equal(r.stored, true);
   assert.match(r.last, /sucessor/);
@@ -541,7 +533,7 @@ t('V2-13', 'O estado das facções sobrevive a salvar e carregar e volta inteiro
       && JSON.stringify(loaded.factions) === JSON.stringify(state.factions)
       && JSON.stringify(loaded.shichibukai) === JSON.stringify(state.shichibukai);
     const before = JSON.stringify({ l: state.enginesV6.living, f: state.factions });
-    const tx = UVP_TRANSACTION_ENGINE.run({ name: 'teste de rollback', engines: ['UVP_LIVING_WORLD'], execute: () => { UVP_LIVING_WORLD.sabotageFaction('fac-gov', 'grande'); state.enginesV6.living.relations['fac-gov|fac-rev'] = 'alianca'; throw new Error('falha proposital'); } });
+    const tx = UVP_TRANSACTION_ENGINE.run({ name: 'teste de rollback', engines: ['UVP_LIVING_WORLD'], execute: () => { UVP_LIVING_WORLD.adjustFactionHeat('fac-gov', 3, 'teste'); state.enginesV6.living.relations['fac-gov|fac-rev'] = 'alianca'; throw new Error('falha proposital'); } });
     const after = JSON.stringify({ l: state.enginesV6.living, f: state.factions });
     return { same, rolled: tx.ok === false, restored: before === after };
   })()`);

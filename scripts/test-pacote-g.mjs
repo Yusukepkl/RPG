@@ -30,6 +30,8 @@ const HELPERS = String.raw`(() => {
   };
   H.snap = () => { const c = JSON.parse(JSON.stringify(state)); ['rulesAuditLog', 'txInfra', 'ledger', '_uvpTxVersion'].forEach(k => delete c[k]); delete c.meta.ledgerHeadHash; return JSON.stringify(c); };
   H.reload = () => { const j = JSON.stringify(state); const r = UVP_PERSISTENCE.applyStateTransactional(j, { snapshotName: 't', causeType: 'SAVE_IMPORTED', eventType: 'SAVE_IMPORTED', label: 't', entity: 'SAVE_IMPORT', source: 't', resource: 'save:import' }); if (!r.ok) throw new Error(JSON.stringify(r)); };
+  H.place = (code) => { state.islandCode = code; };
+  H.seed = () => String(state.meta.campaignSeed || 'uvp');
   window.H = H; return true;
 })()`;
 
@@ -360,6 +362,151 @@ await t('SND-08 todo evento ligado a um efeito existe no catálogo e tem receita
   const sb = boot();
   const r = run(sb, `(() => ({ ev: Object.keys(UVP_AUDIO.EVENT_EFFECT).filter(k => !UVP_EVENT_TYPES[k]), fx: Object.values(UVP_AUDIO.EVENT_EFFECT).filter(k => !UVP_AUDIO.EFFECTS[k]), acc: Object.values(UVP_AUDIO.PRESETS).flatMap(p => p.accents).filter(k => !UVP_AUDIO.EFFECTS[k]) }))()`);
   assert.deepEqual(r, { ev: [], fx: [], acc: [] });
+});
+
+// ---------------------------------------------------------------------------
+// Etapa 4: pessoas
+// ---------------------------------------------------------------------------
+
+/** Leva o capitão ao dia e à ilha de um marco do bando do chapéu de palha. */
+const AT_HAT = `const m = strawHatSchedule(H.seed()).find(x => x.code);
+  state.enginesV6.worldSim.day = m.day; state.worldDay = m.day; H.place(m.code);`;
+
+await t('NPC-01 favor e luta mudam a relação, uma vez por dia cada', () => {
+  const sb = boot();
+  const r = run(sb, `(() => {
+    H.start('npc1'); const E = UVP_NPC_ENGINE;
+    const e = NPC_BANK.find(x => x.regionBase === 'East Blue' && !x.strawHat); E.meet(e.id, {});
+    const score = () => E.findKnown(e.id).relationScore || 0;
+    const s0 = score();
+    UVP_SOCIAL_MEMORY.logSocialEvent({ actorId: e.id, actorName: e.name, kind: 'favor', text: 'x' }); const s1 = score();
+    UVP_SOCIAL_MEMORY.logSocialEvent({ actorId: e.id, actorName: e.name, kind: 'favor', text: 'x' }); const s2 = score();
+    E.applyDeedToRelation(e.id, 'golpe'); const s3 = score();
+    return { d: [s1 - s0, s2 - s1, s3 - s2], unknown: E.applyDeedToRelation('ninguem', 'favor') };
+  })()`);
+  assert.deepEqual(r, { d: [1, 0, -2], unknown: null });
+});
+
+await t('NPC-02 quem recebe favor conta de alguém da região', () => {
+  const sb = boot();
+  const r = run(sb, `(() => {
+    H.start('npc2'); const E = UVP_NPC_ENGINE;
+    const e = NPC_BANK.find(x => x.regionBase === 'East Blue' && !x.strawHat); E.meet(e.id, {});
+    const n = state.npcs.length; const g = E.rumorFrom(e.id);
+    return { ok: g.ok, status: g.npc && g.npc.status, region: g.npc && NPC_BANK.find(x => x.id === (g.npc.bankId || g.npc.id)).regionBase, added: state.npcs.length - n, none: E.rumorFrom('ninguem').ok };
+  })()`);
+  assert.deepEqual(r, { ok: true, status: 'rumor', region: 'East Blue', added: 1, none: false });
+});
+
+await t('NPC-03 aparição rara: no máximo uma por arco, na região certa, dura até três cenas', () => {
+  const sb = boot();
+  const r = run(sb, `(() => {
+    H.start('npc3'); const E = UVP_NPC_ENGINE; const out = { begun: 0, wrong: 0, long: 0 };
+    const code = islandsOfRegion(RARE_APPEARANCE_EVENTS[0].region)[0].code; H.place(code);
+    let first = 0; let last = 0;
+    for (let s = 1; s <= 400; s++) {
+      state.meta.sceneNumber = s; const id = E.sceneTick(s);
+      if (id) { out.begun += 1; first = s; if (RARE_APPEARANCE_EVENTS.find(x => x.id === id).region !== RARE_APPEARANCE_EVENTS[0].region) out.wrong += 1; }
+      if (E.rareEventHere()) last = s;
+    }
+    out.long = last - first + 1;
+    // Conhecer: refaz a cena da aparição e chega perto.
+    const w = state.enginesV6.npcWorld; w.rareActive = { eventId: 'RARE-01', code, untilScene: 999 };
+    const act = E.actOnRare();
+    w.rareActive = { eventId: 'RARE-06', code, untilScene: 999 }; const relic = E.actOnRare();
+    out.act = act.ok; out.met = E.findKnown(RARE_APPEARANCE_EVENTS.find(x => x.id === 'RARE-01').figures[0]).status;
+    out.relic = relic.ok; out.owner = E.findKnown(RARE_APPEARANCE_EVENTS.find(x => x.id === 'RARE-06').figures[0]).status;
+    out.gone = E.actOnRare().ok; out.text = RARE_APPEARANCE_EVENTS.filter(e => !RARE_APPEARANCE_SCENES[e.id]).length;
+    return out;
+  })()`);
+  assert.equal(r.begun, 1);
+  assert.equal(r.wrong, 0);
+  assert.ok(r.long >= 1 && r.long <= 3, 'durou ' + r.long);
+  assert.deepEqual([r.act, r.met, r.relic, r.owner, r.gone, r.text], [true, 'conhecido', true, 'rumor', false, 0]);
+});
+
+await t('NPC-04 chapéu de palha: ajudar aproxima, entregar faz inimigo, aliado recebe convite', () => {
+  const act = (choice, rel) => {
+    const sb = boot();
+    return run(sb, `(() => {
+      H.start('npc4'); ${AT_HAT}
+      const w = state.enginesV6.npcWorld; w.strawHat.relation = '${rel}';
+      advanceScene('Olhar o porto', '');
+      const opts = state.currentScene.options.filter(o => o.engineAction && o.engineAction.type === 'straw_hat'); const offered = opts.map(o => o.engineAction.choice);
+      const o = opts.find(x => x.engineAction.choice === '${choice}');
+      if (!o) return { ok: false, msg: 'sem opção', offered };
+      const b = state.meta.berries; const sup = state.meta.supplies; const n = state.meta.sceneNumber;
+      const a = advanceScene(o.label, o.outcome, { engineAction: o.engineAction, expectedSceneNumber: n }); const again = UVP_NPC_ENGINE.actWithStrawHat('${choice}').ok;
+      return { ok: state.meta.sceneNumber === n + 1, msg: a && a.msg, note: state.currentScene.mechanicalNotes, rel: w.strawHat.relation, again, offered, gain: state.meta.berries - b, sup: state.meta.supplies - sup, outcome: m.outcome === strawHatSchedule(H.seed()).find(x => x.n === m.n).outcome };
+    })()`);
+  };
+  const help = act('ajudar', 'neutro');
+  assert.deepEqual([help.ok, help.rel, help.again, help.outcome], [true, 'amizade', false, true], JSON.stringify(help));
+  assert.ok(help.sup < 0 && help.offered.includes('ajudar') && help.offered.includes('assistir'));
+  assert.equal(act('atrapalhar', 'neutro').rel, 'rival');
+  assert.equal(act('atrapalhar', 'rival').rel, 'rival');
+  assert.equal(act('atrapalhar', 'aliado').rel, 'inimigo');
+  assert.equal(act('assistir', 'amizade').rel, 'amizade');
+  const sell = act('lucrar', 'aliado');
+  assert.ok(sell.rel === 'amizade' && sell.gain > 0, JSON.stringify(sell));
+  const give = act('entregar', 'amizade');
+  assert.ok(give.ok && give.rel === 'inimigo' && give.gain > 0, JSON.stringify(give));
+
+  const sb = boot();
+  const inv = run(sb, `(() => {
+    H.start('npc4'); const sched = strawHatSchedule(H.seed()); const w = state.enginesV6.npcWorld;
+    const i = sched.findIndex(x => x.code && x.region === 'East Blue'); const m = sched[i];
+    H.place(islandsOfRegion('East Blue').find(x => x.code !== m.code).code);
+    const at = m.day - STRAW_HAT_SCENE.noticeDays; state.enginesV6.worldSim.day = at; state.worldDay = at; const L = state.enginesV6.living.strawHat; L.done = i; L.noticed = m.n;
+    w.strawHat.relation = 'neutro'; const gossip = UVP_NPC_ENGINE.strawHatAhead();
+    w.strawHat.relation = 'aliado'; const ally = UVP_NPC_ENGINE.strawHatAhead();
+    const no = UVP_NPC_ENGINE.actWithStrawHat('recusar');
+    return { gossip, ally, no: no.ok, rel: w.strawHat.relation, after: UVP_NPC_ENGINE.strawHatAhead() };
+  })()`);
+  assert.equal(inv.ally && inv.ally.invited, true, JSON.stringify(inv));
+  assert.equal(inv.gossip.invited, false);
+  assert.deepEqual([inv.no, inv.rel, inv.after], [true, 'aliado', null]);
+});
+
+await t('NPC-05 amigo civil vira combatente depois de treinar', () => {
+  const sb = boot();
+  const r = run(sb, `(() => {
+    H.start('npc5'); const E = UVP_NPC_ENGINE;
+    const e = NPC_BANK.find(x => x.kind === 'civil' && x.ageGroup !== 'crianca' && x.regionBase === 'East Blue');
+    E.meet(e.id, { islandCode: state.islandCode }); const rec = E.findKnown(e.id);
+    const cold = !!E.mentorCandidateHere(); E.adjustRelation(rec.id, 3, 'amizade');
+    const steps = [];
+    for (let i = 0; i < 3; i++) { const s = E.mentorCivil(rec.id); steps.push(s.ok ? s.done : s.msg); if (i === 0) steps.push(E.mentorCivil(rec.id).ok); state.enginesV6.worldSim.day += 1; state.worldDay += 1; rec.islandCode = state.islandCode; }
+    return { cold, steps, kind: E.findKnown(e.id).kind, cls: !!E.findKnown(e.id).crewClass };
+  })()`);
+  assert.deepEqual(r, { cold: false, steps: [false, false, false, true], kind: 'combatente', cls: true });
+});
+
+await t('NPC-06 ato escondido pode ser descoberto', () => {
+  const sb = boot();
+  const r = run(sb, `(() => {
+    H.start('npc6'); const ids = [];
+    for (let i = 0; i < 12; i++) ids.push(UVP_LIVING_WORLD.recordDeed({ kind: 'salvamento', code: state.islandCode, region: 'East Blue', key: 'k' + i, witnessed: false, oficial: 'x' }));
+    const L = state.enginesV6.living; L.deeds.forEach(d => { d.knownDay = null; d.discovered = false; });
+    const n0 = L.deeds.filter(d => d.knownDay === null).length; const start = state.worldDay; UVP_WORLD_SIM.advanceDays(30);
+    const left = state.enginesV6.living.deeds.filter(d => d.day <= start && d.knownDay === null).length;
+    return { n0, left, found: state.enginesV6.living.deeds.filter(d => d.discovered).length };
+  })()`);
+  assert.ok(r.n0 > 0 && r.found > 0 && r.left > 0, JSON.stringify(r));
+});
+
+await t('NPC-07 trocar função na tela da Tripulação', () => {
+  const sb = boot();
+  const r = run(sb, `(() => {
+    H.start('npc7'); state.crew = [{ id: 'c1', name: 'Bia', classId: 'medico', subclass: 'Cirurgião' }, { id: 'c2', name: 'Teo', classId: 'navegador', subclass: 'Cartógrafo' }];
+    crewClassDraft = { id: 'c1', classId: 'navegador', subclass: '', reason: '' }; const nav = renderCrewClassFormHtml();
+    crewClassDraft = { id: 'c1', classId: 'cozinheiro', subclass: '', reason: '' };
+    const htmlForm = renderCrewClassFormHtml(); const d = crewClassDraft;
+    const noWhy = UVP_CREW_ENGINE.setMemberClass(d.id, d.classId, d.subclass, '').ok;
+    const ok = UVP_CREW_ENGINE.setMemberClass(d.id, d.classId, d.subclass, 'aprendeu com o velho do porto');
+    return { form: htmlForm.includes('trip-class-save') && nav.includes('value="Astrônomo"') && !nav.includes('value="Cartógrafo"'), noWhy, ok: ok.ok, msg: ok.msg, cls: state.crew[0].classId };
+  })()`);
+  assert.deepEqual([r.form, r.noWhy, r.ok, r.cls], [true, false, true, 'cozinheiro'], JSON.stringify(r));
 });
 
 console.log(`[test-pacote-g] ${passed}/${total}`);

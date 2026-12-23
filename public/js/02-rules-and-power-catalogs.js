@@ -648,6 +648,9 @@ const ACTION_RULES = Object.freeze(Object.fromEntries(Object.entries({
   unequip_item: { label: 'Guardar peça' },
   use_consumable: { label: 'Usar consumível' },
   recruit_member: { label: 'Chamar para o bando' },
+  mentor_civil: { label: 'Treinar um amigo', port: true },
+  rare_meet: { label: 'Falar com quem está de passagem', port: true },
+  straw_hat: { label: 'Entrar na história do bando do chapéu de palha', port: true },
   set_member_class: { label: 'Trocar a função de um tripulante' },
   crew_activity: { label: 'Dar tarefa a um tripulante' },
   // Investigação, convívio e oficina de bordo
@@ -679,6 +682,7 @@ const SCENE_ACTION_RULES = Object.freeze({
   voyage_day: 'voyage_day', seek_companion: 'procedural_place', faction_step: 'faction_step',
   arc_rival_act: 'rival_act', arc_treasure: 'claim_treasure', arc_wait_tide: 'wait_tide', arc_depart: 'arc_depart',
   arc_voyage: 'arc_act', arc_contract: 'arc_act', arc_member_deed: 'arc_act', arc_prep: 'arc_act', arc_climax: 'arc_act',
+  mentor_civil: 'mentor_civil', rare_meet: 'rare_meet', straw_hat: 'straw_hat',
   arc_third: 'arc_act', arc_escape: 'arc_act', arc_rescue: 'arc_act', arc_truth: 'arc_act'
 });
 
@@ -5473,8 +5477,27 @@ function rollCivilVessel(rnd, ctx) {
 // Aparições raras fora da região (personagens-das-obras.md, seção 3)
 // ---------------------------------------------------------------------------
 
-/** Regras: no máximo um evento por arco, nunca em dois arcos seguidos, de 1 a 3 cenas. */
-const RARE_APPEARANCE_RULES = Object.freeze({ maxPerArc: 1, minArcGap: 2, scenes: Object.freeze([1, 3]) });
+/**
+ * Regras: no máximo um evento por arco, nunca em dois arcos seguidos, de 1 a 3 cenas.
+ * sceneChancePct é a chance de começar em cada cena de porto na região certa.
+ */
+const RARE_APPEARANCE_RULES = Object.freeze({ maxPerArc: 1, minArcGap: 2, scenes: Object.freeze([1, 3]), sceneChancePct: 8 });
+
+/** Como cada aparição rara é notada (sign), o convite da cena (label) e o que se vê ao chegar perto (after). */
+const RARE_APPEARANCE_SCENES = Object.freeze({
+  'RARE-01': Object.freeze({ sign: 'Um corvo pousa no mastro e fica. No mercado, um homem de capa escura compra um pergaminho velho pelo primeiro preço, sem olhar para mais nada.', label: 'Puxar conversa com o homem da capa escura', after: 'Ele responde baixo, poucas palavras, e guarda o pergaminho. Quando o capitão pisca, só o corvo continua ali.' }),
+  'RARE-02': Object.freeze({ sign: 'Um barco do tamanho de um caixão está amarrado entre os pesqueiros, e nenhum pescador quer atracar do lado. O dono dorme sentado, com uma espada enorme nas costas.', label: 'Ir até o barco pequeno e falar com o espadachim', after: 'Ele abre um olho só, mede o capitão da bota ao chapéu e parece quase achar graça. Já é mais atenção do que o porto inteiro ganhou.' }),
+  'RARE-03': Object.freeze({ sign: 'Uma risada atravessa a rua antes do dono dela. Um velho de farda branca come biscoito sentado num canhão, e os soldados fingem que não viram.', label: 'Sentar perto do velho de farda e aceitar um biscoito', after: 'Ele fala de família o tempo todo e de serviço nenhuma vez. Na saída, bate no ombro do capitão com força de derrubar parede.' }),
+  'RARE-04': Object.freeze({ sign: 'Entre a peixaria e o ferreiro há uma loja de doces que ontem não estava lá. O dono abana um leque na porta e cumprimenta todo mundo pelo nome.', label: 'Entrar na loja que ontem não estava ali', after: 'O homem do leque vende um doce, faz três perguntas que parecem bobas e fecha a porta. No dia seguinte, a parede é só parede.' }),
+  'RARE-05': Object.freeze({ sign: 'Um menino de cabelo claro come chocolate no telhado da casa mais rica do porto. Um homem parecido com ele espera na sombra, sem fazer barulho nenhum.', label: 'Oferecer ao menino do telhado outro pedaço de chocolate', after: 'O menino aceita e conta mais do que devia. O homem da sombra ouve tudo e não se mexe, o que assusta mais do que uma ameaça.' }),
+  'RARE-06': Object.freeze({ sign: 'Os cães do porto não chegam perto de uma caixa de madeira largada no armazém. Quem dorme ali perto acorda com a mesma palavra na boca e não sabe o que ela quer dizer.', label: 'Abrir a caixa de que os cães têm medo', after: 'Dentro da caixa, enrolado em papel de selo, um dedo que não apodrece. O bando embrulha tudo de novo, com mais nós do que antes.' }),
+  'RARE-07': Object.freeze({ sign: 'Montaram um tablado de luta na praça, e um homem de roupa laranja já venceu três rodadas pedindo desculpa a cada tombo. O prêmio é comida, e ele parece feliz com isso.', label: 'Dividir a mesa com o lutador de roupa laranja', after: 'Ele come por oito e pergunta, de boca cheia, quem é a pessoa mais forte que o capitão conhece. A resposta deixa o homem com pressa de ir embora.' }),
+  'RARE-08': Object.freeze({ sign: 'Chegam à praia pedaços de três navios diferentes. Do alto do penhasco, um guerreiro grande demais para ser gente olha o mar como quem espera visita.', label: 'Subir o penhasco e falar com o guerreiro', after: 'Ele pergunta se há alguém ali que valha o cansaço da espada. O silêncio do capitão parece bastar, e ele volta a olhar o mar.' }),
+  'RARE-09': Object.freeze({ sign: 'Um homem de barba dourada paga a conta de toda a taberna e pergunta pela mina fechada. Os mineiros velhos param de rir quando ouvem o nome dela.', label: 'Contar ao homem de barba dourada o que se diz da mina', after: 'Ele agradece com jeito de quem já viveu muito e pede uma coisa só: que ninguém traga nada vermelho lá de dentro.' }),
+  'RARE-10': Object.freeze({ sign: 'Uma luz azul cruza o céu contra o vento. Depois, no cais, um homem de jeito cansado compra todo o remédio da botica e pergunta se tem mais.', label: 'Ajudar o homem cansado a achar o remédio que falta', after: 'Ele fala da ilha dele e de gente doente, e nunca do próprio nome. Vai embora quando a rua fica vazia, e a luz azul volta ao céu.' }),
+  'RARE-11': Object.freeze({ sign: 'Uma criança se esconde atrás dos barris com as mãos fumegando. Do outro lado da rua, um homem enorme fareja o ar e sorri com dentes demais.', label: 'Tirar a criança de perto do homem que fareja', after: 'O bando leva a criança pelos fundos. O homem enorme guarda o rosto de cada um e desiste sem pressa, como quem deixa para depois.' }),
+  'RARE-12': Object.freeze({ sign: 'Um homem de sobretudo fuma na chuva e discute com a água do porto. O estranho é que a água parece responder.', label: 'Perguntar ao homem do sobretudo com quem ele fala', after: 'Ele ri sem vontade e diz que um pescador assinou o que não devia. De manhã o mar está calmo, e ninguém sabe quanto isso custou a ele.' })
+});
 
 /** Eventos prontos. figures = ids do banco (ou objeto, quando é uma relíquia). */
 const RARE_APPEARANCE_EVENTS = Object.freeze([
@@ -5549,6 +5572,60 @@ const STRAW_HAT_RELATION_RULES = Object.freeze({
   allowed: Object.freeze(['neutro', 'amizade', 'aliado', 'rival', 'inimigo']),
   strongMotives: Object.freeze(['atacou_o_bando', 'feriu_um_membro', 'traiu_alianca', 'entregou_ao_governo', 'matou_inocentes_na_frente_deles'])
 });
+
+/** Da pior à melhor relação: uma escolha em cena anda no máximo um degrau (inimigo só com motivo forte). */
+const STRAW_HAT_LADDER = Object.freeze(['inimigo', 'rival', 'neutro', 'amizade', 'aliado']);
+
+/**
+ * O jogador no marco do bando (personagens-das-obras.md, "Como o jogador participa"). O resultado
+ * do marco nunca muda; mudam a relação, o custo, a fama e quem o capitão conhece.
+ * step: degraus na relação; betrayal: motivo forte; supplies: mantimentos gastos; profit: vezes o
+ * lucro de confusão da região; deed: ato do bando (DEED_TYPES).
+ */
+const STRAW_HAT_SCENE = Object.freeze({
+  noticeDays: 8, daysBefore: 2, daysAfter: 2,
+  choices: Object.freeze({
+    ajudar: Object.freeze({ step: 1, supplies: 6, deed: 'salvamento', news: 'ao lado deles',
+      label: 'Ajudar o bando do chapéu de palha a tirar gente do meio da confusão', risco: 'Quem perde com isso também guarda o rosto do capitão', preco: 'Mantimentos e ferida',
+      after: 'O garoto do chapéu ri como se já fossem amigos, e a gente dele divide a comida que sobrou.' }),
+    atrapalhar: Object.freeze({ step: -1, betrayalIfAlly: 'traiu_alianca', deed: 'briga', news: 'no caminho deles',
+      label: 'Atrapalhar o bando do chapéu de palha e ver do que eles são feitos', risco: 'Eles não esquecem quem ficou no caminho', preco: 'A chance de uma amizade',
+      after: 'Eles passam assim mesmo, mais tarde e mais machucados, e o espadachim olha para trás uma vez.' }),
+    lucrar: Object.freeze({ step: 0, stepIfAlly: -1, profit: 1, news: 'vendendo no meio da confusão',
+      label: 'Vender corda, água e passagem enquanto a ilha pega fogo', risco: 'Ninguém gosta de quem faz conta na desgraça', preco: 'O respeito de quem viu',
+      after: 'As moedas são muitas. A moça de cabelo laranja do outro bando conta as dela e reconhece o truque.' }),
+    assistir: Object.freeze({ step: 0,
+      label: 'Assistir de longe ao que o bando do chapéu de palha vai fazer', risco: 'Nenhum, além de não ter feito nada', preco: 'Tempo',
+      after: 'Do telhado dá para ver tudo: um garoto pequeno demais para a encrenca que arrumou, e que não recua.' }),
+    entregar: Object.freeze({ motive: 'entregou_ao_governo', profit: 2, deed: 'entregar-procurado', marine: true, news: 'apontando o caminho para a Marinha',
+      label: 'Contar à Marinha onde o bando do chapéu de palha está escondido', risco: 'Um bando desses não perdoa quem entrega companheiro', preco: 'A palavra do capitão diante de todo pirata',
+      after: 'O oficial paga sem apertar a mão. Eles escapam do cerco por pouco, e agora sabem quem falou.' })
+  })
+});
+
+/** O degrau seguinte na escada da relação com o bando. Pura. */
+function strawHatNextRelation(current, step) {
+  const at = Math.max(0, STRAW_HAT_LADDER.indexOf(current));
+  const next = Math.min(STRAW_HAT_LADDER.length - 1, Math.max(0, at + step));
+  // Descer até inimigo pede motivo forte; sem ele, a relação para em rival.
+  return STRAW_HAT_LADDER[step < 0 ? Math.max(Math.min(at, 1), next) : next];
+}
+
+/** Quanto cada ato em cena mexe com quem o viu de perto (escala -5..+5). Um ato de cada tipo por dia. */
+const NPC_RELATION_ACTS = Object.freeze({
+  favor: Object.freeze({ delta: 1, text: 'O capitão fez um favor.' }),
+  promessa: Object.freeze({ delta: 1, text: 'O capitão deu a palavra.' }),
+  divida: Object.freeze({ delta: -1, text: 'O capitão ficou devendo.' }),
+  traicao: Object.freeze({ delta: -3, text: 'O capitão traiu a confiança.' }),
+  golpe: Object.freeze({ delta: -2, text: 'O capitão partiu para a briga.' }),
+  derrota: Object.freeze({ delta: -1, text: 'Perdeu a luta para o capitão.' })
+});
+
+/** Um amigo civil que treina com o bando: relação mínima, sessões até virar combatente. */
+const MENTOR_RULES = Object.freeze({ minRelation: 3, sessions: 3 });
+
+/** Chance diária (%) de um ato sem testemunha ser descoberto, e por quantos dias ele ainda pode ser. */
+const DEED_DISCOVERY = Object.freeze({ dailyPct: 4, maxDays: 30 });
 
 /** Membros do bando no banco, na ordem de entrada. */
 function strawHatMembers() {
@@ -5930,7 +6007,8 @@ const ARC1_RULES = Object.freeze({
   hoursByAction: Object.freeze({
     default: 3, combat: 1, recruit: 1, social: 2, clue: 3, seek_companion: 3,
     rest_respiro: 8, voyage_day: 24, arc_rival: 2, arc_treasure: 2, arc_depart: 1, faction_step: 2,
-    arc_voyage: 1, arc_contract: 2, arc_member_deed: 4, arc_prep: 3, arc_climax: 2, arc_escape: 1, arc_rescue: 4, arc_truth: 3
+    arc_voyage: 1, arc_contract: 2, arc_member_deed: 4, arc_prep: 3, arc_climax: 2, arc_escape: 1, arc_rescue: 4, arc_truth: 3,
+    mentor_civil: 4, rare_meet: 1, straw_hat: 4
   }),
   /** Maré: duas cheias por dia, cada uma 25 minutos mais tarde que a do ciclo anterior. */
   tide: Object.freeze({ firstHighMinute: 6 * 60, periodMinutes: 745, fullWindowMinutes: 90 }),
