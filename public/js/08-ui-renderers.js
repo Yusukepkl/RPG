@@ -44,7 +44,7 @@ function updateHeader() {
 /** Rascunho da criação de personagem (só tela; vira estado do jogo ao começar a campanha). */
 function newCreationDraft() {
   const r = (typeof CREATION_RULES !== 'undefined') ? CREATION_RULES : { ageDefault: 18 };
-  return { name: '', age: r.ageDefault, description: '', classId: '', subclass: '', mode: 'fruta_e_afinidade', affinityId: '', fruit: '', draw: null };
+  return { name: '', age: r.ageDefault, description: '', classId: '', subclass: '', mode: 'fruta_e_afinidade', affinityId: '', path: '', fruit: '', draw: null, pathDraw: null };
 }
 let uvpCreationDraft = newCreationDraft();
 
@@ -217,6 +217,10 @@ function renderJogar() {
     const draft = uvpCreationDraft;
     const affinities = CC.listAffinities();
     if (!draft.affinityId) draft.affinityId = affinities[0] ? affinities[0].id : 'haki';
+    if (!draft.pathDraw) draft.pathDraw = CC.drawPathOptions();
+    const paths = draft.pathDraw[draft.affinityId] || [];
+    if (!paths.some(p => p.id === draft.path)) draft.path = paths[0] ? paths[0].id : '';
+    const pathRarity = { comum: 'Comum', incomum: 'Incomum', rara: 'Rara' };
     const classes = CC.listClasses();
     if (!draft.classId) draft.classId = classes[0] ? classes[0].id : '';
     const pickedClass = classes.find(c => c.id === draft.classId) || null;
@@ -337,6 +341,21 @@ function renderJogar() {
           </div>
         </div>
 
+        <fieldset id="init-paths" class="space-y-2">
+          <legend class="text-[11px] font-bold uppercase text-sky-200">Caminho do poder <span class="normal-case font-normal text-slate-400">(três sorteados para esta afinidade; ninguém nasce com todos)</span></legend>
+          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2">
+            ${paths.map(p => `
+              <label class="p-2.5 rounded-lg bg-slate-950/80 border ${draft.path === p.id ? 'border-sky-400/70' : 'border-slate-800'} hover:border-sky-400/50 cursor-pointer flex items-start gap-2">
+                <input type="radio" name="init-path" value="${esc(p.id)}" ${draft.path === p.id ? 'checked' : ''} class="mt-0.5">
+                <div>
+                  <strong class="text-slate-100">${esc(p.name)}</strong> <span class="text-[10px] ${p.rarity === 'comum' ? 'text-slate-400' : 'text-amber-300'}">${esc(pathRarity[p.rarity])}</span>
+                  <div class="text-[10px] text-slate-300 leading-snug">${esc(p.summary)}</div>
+                  <div class="text-[10px] text-slate-400 leading-snug"><strong>Limite:</strong> ${esc(p.limit)}</div>
+                </div>
+              </label>`).join('')}
+          </div>
+        </fieldset>
+
         <p id="init-errors" role="alert" class="text-[11px] text-rose-300"></p>
         <button id="btn-start-campaign" class="w-full py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-sm transition">Começar a aventura</button>
       </div>
@@ -351,6 +370,8 @@ function renderJogar() {
       if (m) draft.mode = m.value;
       const a = document.querySelector('input[name="init-affinity"]:checked');
       if (a) draft.affinityId = a.value;
+      const w = document.querySelector('input[name="init-path"]:checked');
+      if (w) draft.path = w.value;
       const f = document.querySelector('input[name="init-fruit"]:checked');
       draft.fruit = f ? f.value : (rules.powerModes[draft.mode].fruit ? draft.fruit : '');
       const c = document.querySelector('input[name="init-class"]:checked');
@@ -361,12 +382,18 @@ function renderJogar() {
       }
     };
     el.querySelectorAll('input[name="init-power-mode"]').forEach(r => r.addEventListener('change', () => { readDraft(); renderJogar(); }));
+    // O caminho depende da afinidade: a lista muda, e o foco volta para a opção tocada.
+    ['init-affinity', 'init-path'].forEach(name => el.querySelectorAll(`input[name="${name}"]`).forEach(r => r.addEventListener('change', () => {
+      readDraft(); renderJogar();
+      const again = document.querySelector(`input[name="${name}"]:checked`);
+      if (again) again.focus({ preventScroll: true });
+    })));
     el.querySelectorAll('input[name="init-class"]').forEach(r => r.addEventListener('change', () => { readDraft(); renderJogar(); }));
     const btnReroll = document.getElementById('btn-reroll-mythic');
     if (btnReroll) btnReroll.onclick = () => { readDraft(); draft.draw = CC.drawFruitOptions(); draft.fruit = ''; renderJogar(); };
     document.getElementById('btn-start-campaign').onclick = () => {
       readDraft();
-      const res = CC.startCampaign({ name: draft.name, age: draft.age, description: draft.description, classId: draft.classId, subclass: draft.subclass, mode: draft.mode, affinityId: draft.affinityId, fruit: draft.fruit }, draft.draw);
+      const res = CC.startCampaign({ name: draft.name, age: draft.age, description: draft.description, classId: draft.classId, subclass: draft.subclass, mode: draft.mode, affinityId: draft.affinityId, path: draft.path, fruit: draft.fruit }, draft.draw, draft.pathDraw);
       if (!res.ok) {
         const errEl = document.getElementById('init-errors');
         if (errEl) errEl.textContent = (res.errors || [res.msg]).join(' ');

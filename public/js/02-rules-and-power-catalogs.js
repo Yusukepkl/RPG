@@ -600,6 +600,9 @@ const ACTION_RULES = Object.freeze(Object.fromEntries(Object.entries({
   rest: { label: 'Descansar' },
   train_power: { label: 'Treinar poder' },
   eat_fruit: { label: 'Comer a Akuma no Mi' },
+  learn_second_path: { label: 'Aprender uma segunda via' },
+  seal_pact: { label: 'Selar um pacto' },
+  heal_power: { label: 'Curar com o próprio poder' },
   equip_item: { label: 'Equipar peça' },
   unequip_item: { label: 'Guardar peça' },
   use_consumable: { label: 'Usar consumível' },
@@ -643,7 +646,7 @@ const SCENE_ACTION_RULES = Object.freeze({
   voyage_day: 'voyage_day', seek_companion: 'procedural_place', faction_step: 'faction_step',
   arc_rival_act: 'rival_act', arc_treasure: 'claim_treasure', arc_wait_tide: 'wait_tide', arc_depart: 'arc_depart',
   arc_voyage: 'arc_act', arc_contract: 'arc_act', arc_member_deed: 'arc_act', arc_prep: 'arc_act', arc_climax: 'arc_act',
-  train_power: 'train_power', collect_material: 'collect_material', scout_place: 'procedural_place',
+  train_power: 'train_power', second_path: 'learn_second_path', seal_pact: 'seal_pact', heal_power: 'heal_power', collect_material: 'collect_material', scout_place: 'procedural_place',
   give_word: 'give_word', mentor_civil: 'mentor_civil', rare_meet: 'rare_meet', straw_hat: 'straw_hat', warlord_pact: 'warlord_pact',
   culture_act: 'culture_act', culture_event: 'culture_event',
   arc_antagonist: 'antagonist_deal', arc_hold: 'arc_act', arc_hide: 'arc_act',
@@ -1376,12 +1379,13 @@ function crewMemberSkills(m) {
     const known = (state.npcs || []).find(n => n && (n.id === m.id || n.name === m.name) && n.stage) || null;
     const techs = known ? npcTechniques(known).filter(t => t.systemId === sys.id) : [];
     const stage = known ? POWER_STAGES.find(s => s.stage === known.stage) : null;
+    const path = known ? npcPathOf(known) : null;
     skills.push({
-      name: sys.label, kind: 'Afinidade', status: stage ? 'Estágio ' + stage.stage + ' · ' + stage.label : 'Afinidade revelada',
+      name: sys.label + (path ? ' · ' + path.name : ''), kind: 'Afinidade', status: stage ? 'Estágio ' + stage.stage + ' · ' + powerStageName(sys.id, stage.stage) : 'Afinidade revelada',
       origin: 'Tradição do mundo: ' + sys.universe,
       domain: techs.map(t => t.name).join(', ') || sys.summary,
-      cost: 'Gasta ' + sys.resource + '.', limit: sys.weakness, counter: powerCounterText(sys.id, null),
-      toEvolve: stage && stage.stage < POWER_STAGES.length ? 'Cresce com a história dele, até ' + POWER_STAGES[stage.stage].label + '.' : stage ? 'Estágio máximo.' : 'Mostra mais quando lutar ao lado do capitão.',
+      cost: 'Gasta ' + sys.resource + '.', limit: (path ? path.limit + ' ' : '') + sys.weakness, counter: powerCounterText(sys.id, null),
+      toEvolve: stage && stage.stage < POWER_STAGES.length ? 'Cresce com a história dele, até ' + powerStageName(sys.id, stage.stage + 1) + '.' : stage ? 'Estágio máximo.' : 'Mostra mais quando lutar ao lado do capitão.',
       now: eng.memberWeight(m) > 0 ? 'Ativo' : 'Fora de serviço'
     });
   }
@@ -1391,18 +1395,24 @@ function crewMemberSkills(m) {
 function captainSheetSkills() {
   const pe = (typeof window !== 'undefined') ? window.UVP_POWER_ENGINE : null;
   const sheet = pe && typeof pe.getPowerSheet === 'function' ? pe.getPowerSheet() : null;
+  const ways = sheet ? [sheet.path, sheet.secondPath, sheet.birthright].filter(Boolean) : [];
   const skills = (sheet ? sheet.systems : []).map(sy => ({
-    name: sy.label + (sy.id === 'akuma_no_mi' && sheet.fruit && sheet.fruit.rank ? ' · Rank ' + sheet.fruit.rank : ''),
+    name: sy.label + (sy.id === 'akuma_no_mi' ? (sheet.fruit && sheet.fruit.rank ? ' · Rank ' + sheet.fruit.rank : '') : ways.map(w => ' · ' + w.name).join('')),
     kind: sy.id === 'akuma_no_mi' ? 'Akuma no Mi' : 'Afinidade',
-    status: 'Estágio ' + sy.stage + ' · ' + sy.stageLabel,
+    status: 'Estágio ' + sy.stage + ' · ' + sy.stageName,
     origin: sy.universe ? 'Tradição do mundo: ' + sy.universe : 'Fruta comida pelo capitão',
     domain: sy.techniques.filter(t => t.unlocked).map(t => t.name + (t.rank ? ' (' + t.rank + ')' : '')).join(', ') || 'Nenhuma técnica liberada ainda',
     cost: 'Gasta ' + sy.resource + ' (' + sy.energy + '/' + sy.maxEnergy + ')',
-    limit: sy.weakness || 'Limite revelado em cena.',
+    limit: (sy.id === 'akuma_no_mi' ? [] : ways.map(w => w.limit)).concat(sy.weakness || 'Limite revelado em cena.').join(' '),
     counter: powerCounterText(sy.id, sheet.fruit ? sheet.fruit.type : null),
-    toEvolve: sy.nextStageXp ? 'Maestria ' + sy.xp + '/' + sy.nextStageXp + ' para o próximo estágio.' : 'Estágio máximo.',
+    toEvolve: (sy.nextStageXp ? 'Maestria ' + sy.xp + '/' + sy.nextStageXp + ' para o próximo estágio.' : 'Estágio máximo.')
+      + (sy.gate ? ' ' + sy.gate.text + (sy.gate.held ? ' Treino teimoso também abre essa porta, só que devagar.' : '') : ''),
     now: 'Ativo'
   }));
+  if (sheet && sheet.pact) {
+    const pact = powerPactOf(sheet.affinityId);
+    skills.push({ name: sheet.pact.name, kind: 'Pacto', status: 'Selado', origin: 'Aceito no dia ' + sheet.pact.day + ', quando não havia mais o que perder.', domain: pathTechniques(pact).map(t => t.name).join(', '), cost: 'Uma parte da reserva de energia, para sempre.', limit: sheet.pact.price, counter: '', toEvolve: 'Pacto não cresce. Ele cobra.', now: 'Ativo' });
+  }
   skills.push({ name: 'Combate Corpo a Corpo', kind: 'Técnica', status: 'Em formação', origin: 'Treino e briga de convés.', domain: 'Base física, separada dos poderes.', cost: 'Fôlego e desgaste físico.', limit: 'Cansaço e lesões reduzem a força.', counter: 'Corpo intangível e entidade amaldiçoada não sentem o punho.', toEvolve: 'Refinar a luta em cena.', now: 'Ativo' });
   return skills;
 }
@@ -2158,12 +2168,14 @@ const POWER_ELEMENT_CYCLE = Object.freeze(['fogo', 'vento', 'raio', 'terra', 'ag
 /** Corpos especiais do alvo e quem consegue tocá-los. */
 const POWER_BODY_RULES = Object.freeze({
   intangivel: Object.freeze({ label: 'Corpo intangível (Logia)', touchedBy: Object.freeze(['ESPIRITO']), elementCounter: true, note: 'Só vontade/espírito (Haki, Reiatsu) toca o corpo; um elemento que vence o da Logia também acerta.' }),
-  maldito: Object.freeze({ label: 'Entidade amaldiçoada', touchedBy: Object.freeze(['ESPIRITO', 'MALDICAO', 'VITAL', 'ARCANO']), elementCounter: false, note: 'Segue a matriz de natureza: espírito vence, vital e arcano afetam em parte, o resto não toca.' })
+  maldito: Object.freeze({ label: 'Entidade amaldiçoada', touchedBy: Object.freeze(['ESPIRITO', 'MALDICAO', 'VITAL', 'ARCANO']), elementCounter: false, note: 'Segue a matriz de natureza: espírito vence, vital e arcano afetam em parte, o resto não toca. Forja solar (Respiração) fere por inteiro.', solarSystems: Object.freeze(['respiracao']), solarMult: 2 }),
+  humano: Object.freeze({ label: 'Gente de carne que usa maldição', touchedBy: Object.freeze([]), elementCounter: false, natureFloor: 0.6, note: 'O corpo é de gente: golpe comum fere, só que a energia amaldiçoada amortece uma parte.' })
 });
 
 /** Anulações específicas. Nenhuma é universal e nenhuma desfaz dano físico já aplicado. */
 const POWER_NULLIFIERS = Object.freeze({
-  kairouseki: Object.freeze({ label: 'Kairouseki / água do mar', cancelsSystems: Object.freeze(['akuma_no_mi']), cancelsNatures: Object.freeze([]), note: 'Desliga a Akuma no Mi enquanto houver contato. Não afeta outros sistemas.' }),
+  kairouseki: Object.freeze({ label: 'Kairouseki / água parada acima do joelho', cancelsSystems: Object.freeze(['akuma_no_mi']), cancelsNatures: Object.freeze([]), note: 'Desliga a Akuma no Mi enquanto houver contato. Chuva e água corrente não bastam. Não afeta outros sistemas.' }),
+  trevas: Object.freeze({ label: 'Fruta das Trevas', cancelsSystems: Object.freeze(['akuma_no_mi']), cancelsNatures: Object.freeze([]), note: 'Puxa outra fruta para dentro e a cala enquanto dura o toque. Não alcança poder que não veio de fruta.' }),
   anti_magia: Object.freeze({ label: 'Anti-Magia', cancelsSystems: Object.freeze([]), cancelsNatures: Object.freeze(['ARCANO']), note: 'Corta técnica de mana ativa. Não corta vontade, chakra, aura nem maldição.' }),
   selo_shinobi: Object.freeze({ label: 'Selo Shinobi', cancelsSystems: Object.freeze(['chakra']), cancelsNatures: Object.freeze(['MALDICAO']), note: 'Sela reserva de chakra e contém maldições. Exige preparo e contato.' }),
   selo_vinculante: Object.freeze({ label: 'Voto Vinculante quebrado', cancelsSystems: Object.freeze(['energia_amaldicoada', 'nen']), cancelsNatures: Object.freeze([]), note: 'Quem quebra o próprio voto perde a técnica ligada a ele.' }),
@@ -2523,6 +2535,206 @@ function _pw(id, name, stage, cost, kind, power, note, extra) {
  */
 const POWER_SYSTEMS_12 = codexCongelar(codexColecao('POWER_SYSTEMS_12'));
 
+// ---------------------------------------------------------
+// Vias de poder (ADR 0012, GDD design/gdd/poder-por-cultura.md)
+// Texto e técnicas no códex (docs/lore/codex/poderes/vias.md, estagios-por-cultura.md, pactos.md);
+// pesos, viradas, talento e preço dos pactos aqui.
+// ---------------------------------------------------------
+const POWER_PATHS = codexCongelar(codexColecao('POWER_PATHS'));
+const POWER_STAGE_LORE = codexCongelar(codexColecao('POWER_STAGE_LORE'));
+const POWER_PACTS = codexCongelar(codexColecao('POWER_PACTS'));
+
+/**
+ * Sorteio e segunda via.
+ * - drawWeight: peso de cada via no sorteio da criação; lendária nunca é oferecida.
+ * - offered: quantas vias a criação mostra (pelo menos uma comum).
+ * - learnable: sistemas em que se aprende uma segunda via (os outros nascem com a pessoa).
+ * - second: estágio que abre a segunda via, quanto a técnica dela atrasa e quanto encarece.
+ */
+const POWER_PATH_RULES = Object.freeze({
+  drawWeight: Object.freeze({ comum: 70, incomum: 25, rara: 5 }),
+  offered: 3,
+  learnable: Object.freeze(['haki', 'chakra', 'nen', 'respiracao', 'ki', 'ferro_negro', 'alquimia', 'arsenal_vigilante']),
+  second: Object.freeze({ fromStage: 4, stageDelay: 1, costMult: 1.25 })
+});
+
+/**
+ * O que a pessoa traz de nascença, tirado da semente da campanha e nunca mostrado em número.
+ * weight: em 1000. mult: velocidade do domínio. skipGate: virada que se abre sem feito.
+ * birthrightChance: chance de nascer com a via lendária da cultura (desperta no estágio birthrightStage).
+ */
+const POWER_POTENTIAL = Object.freeze({
+  comum: Object.freeze({ weight: 800, mult: 1, skipGate: null, sign: '' }),
+  talentoso: Object.freeze({ weight: 160, mult: 1.15, skipGate: null, sign: 'Quem treina com o capitão comenta que ele não erra duas vezes do mesmo jeito.' }),
+  prodigio: Object.freeze({ weight: 35, mult: 1.35, skipGate: null, sign: 'Gente velha no ofício para o que está fazendo quando o capitão treina.' }),
+  geracional: Object.freeze({ weight: 5, mult: 1.6, skipGate: 3, sign: 'Os mestres não elogiam o capitão. Eles se calam e olham para o mar.' })
+});
+const POWER_BIRTHRIGHT = Object.freeze({ chance: 0.004, awakensAt: 3 });
+
+/**
+ * Viradas: o domínio para um ponto antes do estágio até acontecer um dos feitos.
+ * vitoria = derrubar alguém do rank minRank para cima usando o poder; limite = forçar técnica sem
+ * energia; mestre = treinar com quem sabe; solo = treinos já no limite (sempre abre, só que devagar).
+ */
+const POWER_GATES = Object.freeze({
+  3: Object.freeze({ feats: Object.freeze(['vitoria']), minRank: 'C', solo: 3 }),
+  4: Object.freeze({ feats: Object.freeze(['limite', 'mestre']), minRank: 'B', solo: 5 }),
+  5: Object.freeze({ feats: Object.freeze(['vitoria']), minRank: 'A', solo: 8 })
+});
+
+/** Treino com mestre: quem conta e quanto rende. */
+const POWER_MASTER_RULES = Object.freeze({ xpMult: 1.25, minRelation: 2, minCultureBond: 2, minStageAbove: 1 });
+
+/**
+ * Efeito em combate da técnica que não é ataque. opening: multiplicador do próximo golpe do capitão
+ * no mesmo alvo; fatigueSaved: fôlego poupado; healFatiguePerPoint: fadiga que a cura tira por ponto.
+ */
+const POWER_KIND_EFFECTS = Object.freeze({
+  percepcao: Object.freeze({ opening: 1.25 }),
+  mobilidade: Object.freeze({ opening: 1.25 }),
+  controle: Object.freeze({ opening: 1.35 }),
+  defesa: Object.freeze({ opening: 1.15, fatigueSaved: 8 }),
+  suporte: Object.freeze({ opening: 1.25 }),
+  cura: Object.freeze({ healFatiguePerPoint: 1.5, healInjury: 1 }),
+  anulacao: Object.freeze({ opening: 1.35 })
+});
+
+/**
+ * Pacto: um por capitão, para sempre. Só aparece no desespero (lesão ativa ou fadiga alta), a
+ * partir de minStage, em scenePct% das cenas. up/down: eixo que ganha e eixo que perde um passo;
+ * energyCut: parte da reserva de energia que se vai.
+ */
+const POWER_PACT_RULES = Object.freeze({
+  scenePct: 7, fatigueAt: 70, minStage: 2, energyCut: 0.15,
+  axes: Object.freeze({
+    haki: Object.freeze({ up: 'PD', down: 'RV' }), chakra: Object.freeze({ up: 'PD', down: 'HT' }),
+    energia_amaldicoada: Object.freeze({ up: 'PD', down: 'IP' }), mana: Object.freeze({ up: 'PD', down: 'HT' }),
+    reiatsu: Object.freeze({ up: 'PD', down: 'HT' }), nen: Object.freeze({ up: 'EI', down: 'RV' }),
+    respiracao: Object.freeze({ up: 'RV', down: 'IP' }), ki: Object.freeze({ up: 'PD', down: 'IP' }),
+    ferro_negro: Object.freeze({ up: 'PD', down: 'EI' }), alquimia: Object.freeze({ up: 'IP', down: 'RV' }),
+    fator_mutante: Object.freeze({ up: 'PD', down: 'RV' }), arsenal_vigilante: Object.freeze({ up: 'EI', down: 'HT' })
+  })
+});
+
+/** O que desliga ou alcança poderes fora da ficha: nome da fruta e da peça de equipamento. */
+const POWER_SCENE_RULES = Object.freeze({
+  darkFruit: /trevas|escurid[aã]o|\byami\b/i,
+  seaStoneGear: /kairouseki|kairoseki|pedra do mar/i,
+  solarGear: /nichirin|a[cç]o do sol|forja solar/i,
+  blessedGear: /consagrad|aben[cç]oad/i,
+  logiaElement: Object.freeze({ 'CAN-CROCODILE': 'terra', 'CAN-ENEL': 'raio', 'CAN-SMOKER': 'vento' })
+});
+
+const POWER_PATH_BY_ID = Object.freeze(POWER_PATHS.reduce((m, p) => { m[p.id] = p; return m; }, {}));
+
+/** Donos de cada técnica exclusiva: id da técnica → ids das vias e pactos que a dão. */
+const POWER_TECH_OWNERS = Object.freeze([...POWER_PATHS, ...POWER_PACTS].reduce((m, p) => {
+  p.uses.concat(p.techniques.map(t => t.id)).forEach(id => { (m[id] = m[id] || []).push(p.id); });
+  return m;
+}, {}));
+
+/** @returns {object|null} via pelo id */
+function powerPathById(id) { return POWER_PATH_BY_ID[String(id || '')] || null; }
+
+/** Vias de um sistema, na ordem do códex. */
+function powerPathsOf(systemId) { return POWER_PATHS.filter(p => p.systemId === systemId); }
+
+/** Via lendária do sistema (dom de nascença) ou null. */
+function powerBirthrightPath(systemId) { return powerPathsOf(systemId).find(p => p.rarity === 'lendaria') || null; }
+
+/** Via que um save antigo ou uma ficha sem escolha recebe: a primeira comum. */
+function defaultPowerPath(systemId) { return powerPathsOf(systemId).find(p => p.rarity === 'comum') || null; }
+
+/** Vias e pactos que dão a técnica; lista vazia = técnica do núcleo, de todos do sistema. */
+function techniqueOwners(techId) { return POWER_TECH_OWNERS[String(techId || '')] || []; }
+
+function powerPactOf(systemId) { return POWER_PACTS.find(p => p.systemId === systemId) || null; }
+
+/** Todas as técnicas de um sistema: núcleo, vias e pacto. */
+function allSystemTechniques(systemId) {
+  const sys = POWER_SYSTEMS_12.find(s => s.id === systemId);
+  if (!sys) return [];
+  const pact = powerPactOf(systemId);
+  return sys.techniques.concat(...powerPathsOf(systemId).map(p => p.techniques), pact ? pact.techniques : []);
+}
+
+/** Técnicas que uma via dá: as próprias e as do sistema que só ela usa. */
+function pathTechniques(path) {
+  if (!path) return [];
+  const sys = POWER_SYSTEMS_12.find(s => s.id === path.systemId);
+  return sys.techniques.filter(t => path.uses.includes(t.id)).concat(path.techniques);
+}
+
+/** Núcleo do sistema para quem segue a via (sem o que a via abre mão). */
+function coreTechniquesFor(systemId, path) {
+  const sys = POWER_SYSTEMS_12.find(s => s.id === systemId);
+  const without = (path && path.without) || [];
+  return sys ? sys.techniques.filter(t => !techniqueOwners(t.id).length && !without.includes(t.id)) : [];
+}
+
+/** Nome do estágio na cultura (cai no nome comum se a cultura não tiver um). */
+function powerStageName(systemId, stage) {
+  const lore = POWER_STAGE_LORE.find(l => l.id === systemId);
+  const common = POWER_STAGES.find(s => s.stage === stage);
+  return (lore && lore.names[stage - 1]) || (common ? common.label : '');
+}
+
+/** O que a virada para o estágio pede, em prosa ('' quando não há virada). */
+function powerGateText(systemId, stage) {
+  const lore = POWER_STAGE_LORE.find(l => l.id === systemId);
+  return (lore && lore['gate' + stage]) || '';
+}
+
+/**
+ * Talento e dom de nascença de um capitão, só pela semente da campanha.
+ * @param {string} seed
+ * @param {string} systemId
+ * @returns {{potential: string, birthright: (string|null)}}
+ */
+function rollPowerBirth(seed, systemId) {
+  const rnd = npcRng('nascimento|' + String(seed || '') + '|' + systemId);
+  const weights = Object.keys(POWER_POTENTIAL).reduce((m, k) => { m[k] = POWER_POTENTIAL[k].weight; return m; }, {});
+  const potential = npcPickWeighted(rnd, weights);
+  const legend = powerBirthrightPath(systemId);
+  return { potential, birthright: legend && rnd() < POWER_BIRTHRIGHT.chance ? legend.id : null };
+}
+
+/**
+ * Vias oferecidas na criação: sorteio com peso da raridade, sem repetir, com pelo menos uma comum.
+ * @param {string} systemId
+ * @param {() => number} rnd gerador 0–1
+ * @returns {object[]}
+ */
+function drawPowerPaths(systemId, rnd) {
+  const R = POWER_PATH_RULES;
+  const pool = powerPathsOf(systemId).filter(p => R.drawWeight[p.rarity]);
+  const picked = [];
+  while (picked.length < R.offered && pool.length) {
+    const last = picked.length === R.offered - 1 && !picked.some(p => p.rarity === 'comum');
+    const from = last ? pool.filter(p => p.rarity === 'comum') : pool;
+    const id = npcPickWeighted(rnd, from.reduce((m, p) => { m[p.id] = R.drawWeight[p.rarity]; return m; }, {}));
+    picked.push(pool.splice(pool.findIndex(p => p.id === id), 1)[0]);
+  }
+  return picked;
+}
+
+/**
+ * Via de uma pessoa do mundo: a escrita no códex (known) ou, para os outros, uma tirada do nome.
+ * A lendária nunca sai do nome: só tem quem o códex diz.
+ * @returns {object|null}
+ */
+function npcPathOf(npc) {
+  if (!npc || !npc.affinityId) return null;
+  const paths = powerPathsOf(npc.affinityId);
+  const ids = [npc.bankId, npc.id].map(x => String(x || '').toUpperCase());
+  const known = paths.find(p => p.known.some(k => ids.includes(k)));
+  if (known) return known;
+  const pool = paths.filter(p => POWER_PATH_RULES.drawWeight[p.rarity]);
+  if (!pool.length) return null;
+  const id = npcPickWeighted(npcRng('via|' + npc.affinityId + '|' + String(npc.name || npc.id || '')), pool.reduce((m, p) => { m[p.id] = POWER_PATH_RULES.drawWeight[p.rarity]; return m; }, {}));
+  return powerPathById(id);
+}
+
 /** Akuma no Mi: sistema próprio, combinável com qualquer afinidade. Natureza depende do tipo da fruta. */
 const AKUMA_POWER_SYSTEM = Object.freeze({
   id: 'akuma_no_mi', universe: 'One Piece', tradition: 'pirata_grand_sea', label: 'Akuma no Mi', resource: 'Vigor da Fruta',
@@ -2757,15 +2969,20 @@ function npcAxisLetters(npc, stepLetterFn) {
 }
 
 /**
- * Técnicas que um NPC mostra: as mais altas do estágio dele, ataque primeiro (POWER_SYSTEMS_12
- * ou Akuma no Mi). Nomes de técnica do jogo, não falas das obras.
+ * Técnicas que um NPC mostra: as mais altas do estágio dele, ataque primeiro (núcleo do sistema,
+ * via, pacto ou Akuma no Mi). Civil com poder miúdo não mostra técnica de luta. Nomes de técnica do jogo, não falas das obras.
  * @returns {Array<{id: string, name: string, stage: number, kind: string, systemId: string}>}
  */
 function npcTechniques(npc) {
-  if (!npc || !npc.stage) return [];
+  if (!npc || !npc.stage || npc.kind === 'civil') return [];
   const pool = [];
-  const sys = npc.affinityId ? POWER_SYSTEMS_12.find(s => s.id === npc.affinityId) : null;
-  if (sys) sys.techniques.forEach(t => pool.push(Object.assign({ systemId: sys.id }, t)));
+  const path = npcPathOf(npc);
+  if (path) {
+    const pact = powerPactOf(path.systemId);
+    const ids = [npc.bankId, npc.id].map(x => String(x || '').toUpperCase());
+    const sealed = pact && pact.known.some(k => ids.includes(k)) ? pathTechniques(pact) : [];
+    coreTechniquesFor(path.systemId, path).concat(pathTechniques(path), sealed).forEach(t => pool.push(Object.assign({ systemId: path.systemId }, t)));
+  }
   if (npc.akumaType && AKUMA_POWER_SYSTEM.techniquesByType[npc.akumaType]) {
     AKUMA_POWER_SYSTEM.techniquesByType[npc.akumaType].forEach(t => pool.push(Object.assign({ systemId: 'akuma_no_mi' }, t)));
   }
@@ -3147,7 +3364,9 @@ function npcBankIntegrity() {
     names.add(nk);
     if (!REGION_DIFFICULTY.regions[e.regionBase]) issues.push(e.id + ': região inválida ' + e.regionBase);
     if (e.kind === 'civil') {
-      if (e.rank || e.affinityId || e.akumaType || e.classId || e.stage) issues.push(e.id + ': civil com classe, rank ou afinidade');
+      // Pessoa comum pode ter um dom miúdo (afinidade, estágio 1 e rank), sempre com o texto do dom.
+      if (e.akumaType || e.classId) issues.push(e.id + ': civil com classe ou fruta');
+      if (Boolean(e.affinityId) !== Boolean(e.gift) || (e.affinityId ? (e.stage !== 1 || rankIndex(e.rank) < 0 || !systems.has(e.affinityId)) : (e.rank || e.stage))) issues.push(e.id + ': civil com poder incompleto');
       if (!e.profession) issues.push(e.id + ': civil sem profissão');
       return;
     }
@@ -3261,8 +3480,9 @@ function npcRecordFrom(src, at) {
     affinityId: src.affinityId || null,
     akumaType: src.akumaType || null,
     stage: Number(src.stage) || 0,
-    rank: src.rank || null,
-    tier: src.rank || '—',
+    // O rank de quem tem só um dom miúdo é do dom (fica no banco), não de luta.
+    rank: src.kind === 'civil' ? null : src.rank || null,
+    tier: src.kind === 'civil' ? '—' : src.rank || '—',
     body: src.body || null,
     role,
     regionBase: src.regionBase || src.region || '',
@@ -3499,7 +3719,7 @@ const ARC1_RULES = Object.freeze({
     default: 3, combat: 1, recruit: 1, social: 2, clue: 3, seek_companion: 3,
     rest_respiro: 8, voyage_day: 24, arc_rival: 2, arc_antagonist: 4, arc_treasure: 2, arc_depart: 1, faction_step: 2,
     arc_voyage: 1, arc_contract: 2, arc_member_deed: 4, arc_prep: 3, arc_climax: 2, arc_hold: 1, arc_hide: 24, arc_escape: 1, arc_rescue: 4, arc_truth: 3,
-    train_power: 4, collect_material: 3, scout_place: 4,
+    train_power: 4, second_path: 4, seal_pact: 1, heal_power: 1, collect_material: 3, scout_place: 4,
     mentor_civil: 4, rare_meet: 1, straw_hat: 4, warlord_pact: 3, give_word: 1, culture_act: 4, culture_event: 2
   }),
   /** Maré: duas cheias por dia, cada uma 25 minutos mais tarde que a do ciclo anterior. */
