@@ -317,7 +317,7 @@ await test('D2-02', 'O envelope do slot grava o valor do dono (não o acessor) e
   assert.equal(env.run('_uvpComputeFnv1a')(JSON.stringify(envl.payload)), envl.checksum);
 });
 
-await test('D2-03', 'Mapa único: a viagem parte da ilha atual (NOT_HERE) e o arco 1 trava o mar inicial', async () => {
+await test('D2-03', 'Mapa único: a viagem parte da ilha atual (NOT_HERE)', async () => {
   const env = boot();
   const here = env.run('state.islandCode');
   const res = env.run(`UVP_VOYAGE_ENGINE.startVoyage('LOC-002', 'LOC-012', false)`);

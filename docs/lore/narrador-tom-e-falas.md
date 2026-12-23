@@ -48,6 +48,9 @@ pior. Mostra o que se vê, se ouve e se cheira, e deixa o jogador tirar a conclu
 4. **O capitão é do jogador.** O narrador descreve o que o capitão **fez** (a ação
    escolhida) e como o corpo dele reage, mas nunca decide por ele, nunca diz o que
    ele sente por dentro e nunca acrescenta uma promessa que o jogador não fez.
+   O rumo também é dele: convite, boato e lugar distante existem no mundo, mas nunca
+   são ordem, destino ou próximo passo. Se ele ignora um chamado, a cena não cobra;
+   mostra o mundo seguindo sem ele (outro barco leva a carga, a notícia chega depois).
 5. **Cada fala traz algo novo.** Informação, opção, custo ou atrito. Fala que só
    concorda ("Certo, capitão!") é cortada.
 6. **O mundo anda sem o jogador.** Toda cena mostra pelo menos uma coisa que

@@ -37,7 +37,7 @@ O mesmo dado morava em dois ou três lugares, copiados de um para o outro por
 2. **Um mapa: o atlas.** Os 14 locais `LOC-001..014` viraram ilhas do atlas
    (`ATLAS_LANDMARKS`, 01), cada uma no seu mar. A viagem conta os dias entre ilhas pela
    região (`VOYAGE_TUNING`, `voyageLegBetween`), parte só da ilha atual (`NOT_HERE`) e, no
-   arco 1, não sai do mar inicial (`ARC1_ACTIVE`).
+   arco 1, não saía do mar inicial (`ARC1_ACTIVE`; trava retirada pelo ADR-0008).
 3. **Um save.** `UVP_SAVE_KEYS` (01) é o dono das chaves. Um banco IndexedDB
    (`uma-vida-de-pirata-db`, loja `saves`) e um formato de slot (`uvp_slot_N`, envelope com
    checksum FNV-1a, no localStorage e no IndexedDB). `UVP_PERSISTENCE` (01) é o único que lê

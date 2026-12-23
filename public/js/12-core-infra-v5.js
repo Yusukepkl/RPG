@@ -222,7 +222,7 @@
     ARC_COMPLETED: ev('UVP_ARCS', ['arcId', 'day'], [], 'Um arco (2 a 5) fechou.'),
     ARC5_MILESTONE: ev('UVP_ARCS', ['id', 'day'], [], 'Marco do arco 5 cumprido (C1 a C8).'),
     CATASTROPHE_TRIGGERED: ev('UVP_ARCS', ['type', 'code', 'region', 'day', 'saved', 'lost'], [], 'A catástrofe do arco 5 aconteceu.'),
-    SUPERNOVA_DECLARED: ev('UVP_ARCS', ['crewId', 'members', 'nickname', 'day'], [], 'O bando do jogador entrou na Pior Geração com três nomes.'),
+    SUPERNOVA_DECLARED: ev('UVP_ARCS', ['crewId', 'members', 'nickname', 'day'], [], 'O bando do jogador entrou na Pior Geração.'),
     CREW_MEMBER_CAPTURED: ev('UVP_ARCS', ['memberId', 'name', 'code', 'day'], [], 'Um tripulante foi levado pela Marinha na fuga.'),
     CREW_MEMBER_RESCUED: ev('UVP_ARCS', ['memberId', 'name', 'code', 'day'], [], 'O bando resgatou um tripulante preso.')
   });

@@ -21,7 +21,8 @@ nada criado na partida (tipo da catástrofe, conspirador, mistério) podia apare
    normais, e nada trava quem ignora. Só na crise e na fuga (`replace: true`) a cena mostra apenas as
    saídas do diretor; a ação livre continua, e a crise espera o capitão.
 3. **O arco 5 sempre chega, a forma muda.** Tipo, palco, conspirador e provas saem da semente e dos fatos
-   reais da partida. Sair do palco antes adia; zarpar durante a crise conta como furar o cerco.
+   reais da partida. Sair do palco antes adiava (desde o ADR-0008 a
+   tragédia acontece sem o bando); zarpar durante a crise conta como furar o cerco.
 4. **Ação tipada na cena.** `arc_voyage`, `arc_contract`, `arc_member_deed`, `arc_prep`, `arc_climax`,
    `arc_third`, `arc_escape`, `arc_rescue`, `arc_truth`, despachadas por uma tabela (07). Toda ação
    devolve `{ok, prose, note, msg}`: prosa para a cena, número só para o registro.
