@@ -470,11 +470,19 @@ function renderJogar() {
   const sceneIsland = state.meta.mode === 'sea' ? null : curIslandForSea;
   const cast = sceneIllustrationCast(s);
   const told = (s.paragraphs.find(p => p.speaker === 'Narrador') || {}).text;
+  const scenePicture = { name: s.title, look: [s.premise, told].filter(Boolean).join(' '), sea: (curIslandForSea || {}).sea };
+  const sceneKey = s.title ? illustrationSubject('cena', scenePicture).key : '';
+  // O botão fica no alto da narração: no celular ele já aparece na primeira tela (JOG-02 segura a narração no alto).
+  const sceneCall = s.title ? `
+          <div class="flex items-center justify-between gap-2">
+            <h2 class="text-xs font-bold uppercase tracking-wider text-amber-300">Narração</h2>
+            <button type="button" data-ilu-abrir="${esc(sceneKey)}" data-ilu-rotulo="${esc(sceneKey)}" class="ilu-chamar px-3 py-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs">${window.UVP_ILLUSTRATIONS && window.UVP_ILLUSTRATIONS.readySrc(sceneKey) ? 'Ver imagem' : 'Gerar imagem'}</button>
+          </div>` : '';
   const castStrip = s.title ? `
           <div id="cena-imagens" class="pt-3 border-t border-slate-800 space-y-1.5">
             <h2 class="text-xs font-bold uppercase tracking-wider text-amber-300">Nesta cena</h2>
             <div class="flex gap-3 overflow-x-auto scroll-thin pb-1" tabindex="0" role="region" aria-label="Imagens desta cena">
-              <div class="shrink-0 w-32 text-[11px] text-slate-300">${illustrationButton('cena', { name: s.title, look: [s.premise, told].filter(Boolean).join(' '), sea: (curIslandForSea || {}).sea }, 'w-32 h-20 rounded-lg border border-amber-400/35 object-cover')}<span class="block mt-1 leading-snug">A cena</span></div>
+              <div class="shrink-0 w-32 text-[11px] text-slate-300">${illustrationButton('cena', scenePicture, 'w-32 h-20 rounded-lg border border-amber-400/35 object-cover')}<span class="block mt-1 leading-snug">A cena</span></div>
               ${sceneIsland ? `<div class="shrink-0 w-32 text-[11px] text-slate-300">${illustrationButton('ilha', sceneIsland, 'w-32 h-20 rounded-lg border border-amber-400/35 object-cover', { auto: true })}<span class="block mt-1 leading-snug">${esc(sceneIsland.name)}</span></div>` : ''}
               ${cast.map(c => `<div class="shrink-0 w-20 text-[11px] text-slate-300">${illustrationButton(c.kind, c.data, 'w-20 h-20 rounded-lg border border-amber-400/35 object-cover', { auto: true })}<span class="block mt-1 leading-snug">${esc(illustrationPlainName(c.data.name))}</span></div>`).join('')}
             </div>
@@ -504,6 +512,7 @@ function renderJogar() {
 
     <div class="grid lg:grid-cols-3 lg:grid-rows-[auto_auto_1fr] gap-4">
         <div id="cena-narracao" class="card p-4 space-y-3 lg:col-span-2">
+          ${sceneCall}
           <div class="space-y-3 text-sm leading-relaxed text-slate-200">
             ${s.paragraphs.map(p => `<div class="pl-3 border-l-2 ${p.speaker === 'Narrador' ? 'border-slate-600' : 'border-amber-400'}"><div class="text-xs font-bold ${p.speaker === 'Narrador' ? 'text-slate-400' : 'text-amber-300'} mb-0.5">${esc(p.speaker)} <span class="font-normal text-[10px] text-slate-500">[${esc(p.emotion)}]</span></div><p class="${p.speaker === 'Narrador' ? 'uvp-narration prose-narrative' : 'uvp-line'}">${esc(p.text)}</p></div>`).join('')}
           </div>

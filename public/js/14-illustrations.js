@@ -350,24 +350,31 @@
         button.classList.toggle('ilu-pedida', Boolean(now.order));
       }
     });
+    if (now.src) document.querySelectorAll(`[data-ilu-rotulo="${CSS.escape(key)}"]`).forEach(b => { b.textContent = 'Ver imagem'; });
     if (openKey === key) paintViewer();
   }
 
-  /** O selo "Gerar" só aparece quando dá mesmo para gerar. */
-  const showOffer = () => document.body.classList.toggle('ilu-gera', (canDraw() || canOrder() || needsCode()) && window.UVP_STORE.loadPrefs().images !== 'nunca');
+  /** O selo "Gerar" fica sempre à vista; só some quando a cota acaba (aqui) ou nas preferências (03). */
+  const showOffer = () => document.body.classList.toggle('ilu-acabou', Boolean(server && server.available && server.remaining === 0));
 
   function codeHeader() {
     const code = localStorage.getItem(CODE_KEY);
     return code ? { 'X-Codigo': code } : {};
   }
 
+  let asking = null;
+
+  /** Várias imagens entram na tela juntas: todas esperam a mesma pergunta ao servidor. */
   async function askServer() {
-    if (!server) {
-      server = await fetch(IMAGE_API + '/status', { headers: codeHeader() })
+    if (server) return server;
+    if (!asking) {
+      asking = fetch(IMAGE_API + '/status', { headers: codeHeader() })
         .then(r => (r.ok ? r.json() : { available: false }))
         .catch(() => ({ available: false }));
-      showOffer();
     }
+    server = await asking;
+    asking = null;
+    showOffer();
     return server;
   }
 
@@ -558,6 +565,8 @@
       localStorage.setItem(CODE_KEY, codeForm.elements.codigo.value.trim());
       server = null;
       await askServer();
+      // Quem digitou o código queria a imagem: com o certo, ela já começa a sair.
+      if (canDraw() && !img.src) enqueue(subject, img.variant || 0);
       paintViewer();
     };
     if (!order) return;

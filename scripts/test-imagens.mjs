@@ -321,10 +321,9 @@ try {
     await type('codigo-errado');
     await until(`/não confere/.test(${note})`, 'aviso de código errado');
     await type('mar-aberto-77');
-    await until(`Boolean(document.getElementById('ilu-desenhar'))`, 'botão liberado');
-    assert.match(await page.eval(`document.getElementById('ilu-janela').textContent`), /Restam 9 neste mês/);
-    await page.eval(`document.getElementById('ilu-desenhar').click()`);
-    await until(`(document.getElementById('ilu-desenhar') || {}).textContent === 'Gerar de novo'`, 'imagem gerada');
+    await until(`(document.getElementById('ilu-desenhar') || {}).textContent === 'Gerar de novo'`, 'imagem sai sem segundo toque');
+    assert.match(await page.eval(`document.getElementById('ilu-janela').textContent`), /Restam \d+ neste mês/);
+    assert.equal((await page.eval('window.__asked')).length, 1);
     assert.equal((await page.eval('window.__asked'))[0].code, 'mar-aberto-77');
     assert.equal(await page.eval(`JSON.stringify(state).includes('mar-aberto-77')`), false);
   });
@@ -345,11 +344,30 @@ try {
 
   await t('NAV-11 o selo "Gerar" cabe em uma linha até na miniatura menor', async () => {
     await fresh({}, 'toque');
-    await until(`document.body.classList.contains('ilu-gera')`, 'gerador pronto');
     const lines = await page.eval(`(() => { jumpToTab('codex'); document.querySelector('#tab-codex [data-hub-cat="bestiary"]').click();
       const s = getComputedStyle(document.querySelector('#tab-codex .ilu-botao'), '::after');
       return [s.content, s.whiteSpace]; })()`);
     assert.deepEqual(lines, ['"Gerar"', 'nowrap']);
+  });
+
+  await t('NAV-15 no celular, "Gerar imagem" aparece na primeira tela da cena, sem esperar o servidor', async () => {
+    await fresh({ code: 'mar-aberto-77' }, 'toque');
+    const seen = await page.eval(`(() => {
+      jumpToTab('jogar'); window.scrollTo(0, 0);
+      const b = document.querySelector('#cena-narracao .ilu-chamar');
+      const r = b.getBoundingClientRect();
+      return { label: b.textContent, h: r.height, right: r.right <= innerWidth, before: r.bottom <= document.querySelector('#cena-narracao p').getBoundingClientRect().top && r.bottom < 600, thumb: getComputedStyle(document.querySelector('#cena-imagens .ilu-botao:not(.ilu-pronta)'), '::after').content };
+    })()`);
+    assert.equal(seen.label, 'Gerar imagem');
+    assert.deepEqual([seen.right, seen.before, seen.thumb], [true, true, '"Gerar"']);
+    await page.eval(`(document.querySelector('#cena-narracao .ilu-chamar').click(), 1)`);
+    await until(`Boolean(document.getElementById('ilu-codigo'))`, 'campo do código');
+    await page.eval(`(() => { const f = document.getElementById('ilu-codigo'); f.elements.codigo.value = 'mar-aberto-77'; f.requestSubmit(); })()`);
+    await until(`document.querySelector('#cena-narracao .ilu-chamar').textContent === 'Ver imagem'`, 'imagem sai logo depois do código');
+    await page.eval(`(UVP_A11Y.setImageMode('nunca'), 1)`);
+    assert.equal(await page.eval(`getComputedStyle(document.querySelector('#cena-narracao .ilu-chamar')).display`), 'none');
+    await page.eval(`(UVP_A11Y.setImageMode('toque'), 1)`);
+    assert.deepEqual(page.exceptions, []);
   });
 
   await t('NAV-07 a rota do servidor responde sem chave e recusa ficha vazia', async () => {
