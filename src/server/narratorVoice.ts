@@ -1,7 +1,7 @@
 /**
  * Voz do narrador de "Uma Vida de Pirata" para a camada de prosa por IA.
  *
- * Fonte da ficção: docs/lore/narrador-tom-e-falas.md. Este arquivo é a versão
+ * Fonte da ficção: docs/lore/codex/guias/narrador-tom-e-falas.md. Este arquivo é a versão
  * curta daquele guia que vai no systemInstruction do Gemini. Ao mudar o guia,
  * mude aqui também (e o teste em narratorVoice.test.ts).
  */
@@ -17,7 +17,7 @@ export const BEAT_TONES: Readonly<Record<DirectorBeat, string>> = Object.freeze(
   respiro: 'morno, humano e com humor; frases soltas, comida, ferida cuidada, piada interna',
 });
 
-/** Tom por região do mar, ligado ao perigo de cada uma (docs/lore/mapa-e-ilhas.md). */
+/** Tom por região do mar, ligado ao perigo de cada uma (docs/lore/codex/ilhas/mapa-e-ilhas.md). */
 export const REGION_TONES: readonly string[] = Object.freeze([
   'East Blue: cotidiano e humor fácil; o perigo é gente, não o mar.',
   'Grand Line: o estranho é normal; ninguém se espanta duas vezes com a mesma coisa.',
@@ -54,7 +54,7 @@ export function beatToneLine(beat: string): string {
 export function buildNarratorVoiceBlock(): string {
   const beats = (Object.keys(BEAT_TONES) as DirectorBeat[]).map((b) => `- ${beatToneLine(b)}`);
   return [
-    'TOM E VOZ (guia docs/lore/narrador-tom-e-falas.md):',
+    'TOM E VOZ (guia docs/lore/codex/guias/narrador-tom-e-falas.md):',
     ...NARRATOR_VOICE_RULES.map((rule) => `- ${rule}`),
     'TOM POR ritmoDiretor:',
     ...beats,

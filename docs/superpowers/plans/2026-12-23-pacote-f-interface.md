@@ -17,7 +17,7 @@
 - Função pública `UVP_*` nova sem uso quebra ORF-01; global novo precisa de prova em ENG-01 (`scripts/test-pacote-g.mjs`).
 - Depois de mexer em `public/js`: `node scripts/registry-hashes.mjs`.
 - Mudança de UI precisa de screenshot em `production/qa/evidence/`.
-- Não editar `docs/lore/textos/` nem `docs/antigravity-status.md`.
+- Não editar `docs/lore/codex/` nem `docs/antigravity-status.md`.
 
 ## Review Focus
 

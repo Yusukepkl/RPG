@@ -124,7 +124,7 @@ function _uvpComputeFnv1a(str) {
 
 const VOICE_STAGES = ['Neural PT-BR Local', 'Kitsune', 'Piper', 'Kokoro', 'Chatterbox'];
 /**
- * As 12 tradições do mundo único (uma por universo; docs/lore/mapa-e-ilhas.md, seção 2).
+ * As 12 tradições do mundo único (uma por universo; docs/lore/codex/ilhas/mapa-e-ilhas.md, seção 2).
  * São culturas de ilhas e clãs deste oceano, nunca outros universos. A primeira é a cultura
  * comum do mar; as demais têm terra natal e presença por região (ISLAND_TRADITIONS, abaixo).
  */
@@ -444,7 +444,7 @@ const SEA_QUOTAS = [
   { sea: 'Inferno', count: 1, prefix: 'IF', danger: [10, 10], fixedName: 'Inferno (Fenda Profunda)', islandType: 'hostil', specialZone: 'Inferno',
     fixed: { culture: 'Fortalezas do Ferro Negro (Berserk)', authority: 'Nenhuma lei conhecida; maldições, demônios e apóstolos nativos', economy: 'Nenhuma: só relíquias, almas presas e o preço de sair', conflict: 'Algo antigo empurra a fenda de baixo para cima.' } }
 ];
-/** Dados fixos da ilha-portal GL-013 (docs/lore/mapa-e-ilhas.md, Regiões especiais). */
+/** Dados fixos da ilha-portal GL-013 (docs/lore/codex/ilhas/mapa-e-ilhas.md, Regiões especiais). */
 const HELL_GATE_FIXED = Object.freeze({ culture: 'Fortalezas do Ferro Negro (Berserk)', authority: 'Sentinelas do Ferro Negro, feiticeiros de barreira e caçadores de demônios', economy: 'Suprimentos selados e aço consagrado', conflict: 'Os anéis de ferro negro que selam a fenda estão rachando.' });
 /**
  * Ilhas de marco: os 14 locais da campanha (LOC-001..014, lore em UVP_EXPANSAO_COLOSSAL.db) são
@@ -833,7 +833,7 @@ const BG_ECON = [
   'Grãos, água potável filtrada e suprimento naval'
 ];
 /**
- * Traço de cada tradição na ilha (docs/lore/mapa-e-ilhas.md, seções 2 e 3).
+ * Traço de cada tradição na ilha (docs/lore/codex/ilhas/mapa-e-ilhas.md, seções 2 e 3).
  * systemId: sistema de poder (afinidade) de POWER_SYSTEMS_12 ligado à tradição.
  * weights: % de ilhas da tradição em cada região (as ilhas que sobram são Corsários).
  */
@@ -922,7 +922,7 @@ function buildAtlasIsland(q, i, id, lm) {
     : (i % 89 === 0 ? 'Ilha Secreta'
     : (i % 131 === 0 ? 'Ilha Lendária' : 'Superfície'));
   const region = regionOfPlace({ code: islCode, sea: q.sea, specialZone });
-  // Tradição da ilha pelo peso da região (docs/lore/mapa-e-ilhas.md, seção 2).
+  // Tradição da ilha pelo peso da região (docs/lore/codex/ilhas/mapa-e-ilhas.md, seção 2).
   const fixed = lm || (isHellGate ? HELL_GATE_FIXED : (q.fixed || null));
   const culture = fixed ? fixed.culture : pickTraditionForRegion(region, id * 7 + i);
   const trad = traditionOf(culture);

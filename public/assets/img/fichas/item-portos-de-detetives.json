@@ -3,7 +3,7 @@
     "id": "bengala-de-cobre-de-acendedor",
     "nome": "Bengala de Cobre de Acendedor",
     "tipo": "item",
-    "fonte": "docs/lore/textos/itens-culturas/portos-de-detetives.md",
+    "fonte": "docs/lore/codex/itens/culturas/portos-de-detetives.md",
     "aparencia": "Bengala reta firme de madeira escura lustrada vista inteira em diagonal, com cabo curvado e pequeno gancho metálico discreto logo abaixo da empunhadura. Ponteira longa de cobre escuro gasto pelo contato com pedra molhada. Sem texto nem brasões. Repousa sozinha sobre tábuas escuras sob luz morna lateral.",
     "arquivo": null
   },
@@ -11,7 +11,7 @@
     "id": "soqueira-de-latao-de-docas",
     "nome": "Soqueira de Latão de Docas",
     "tipo": "item",
-    "fonte": "docs/lore/textos/itens-culturas/portos-de-detetives.md",
+    "fonte": "docs/lore/codex/itens/culturas/portos-de-detetives.md",
     "aparencia": "Arco curto e sólido de latão escurecido com quatro aberturas redondas lisas e tira fina de couro marrom encaixada no encosto traseiro. Pequenos arranhões de uso nas bordas externas, sem letras nem números. Objeto inteiro centralizado sobre pergaminho envelhecido e madeira escura sob iluminação quente suave.",
     "arquivo": null
   },
@@ -19,7 +19,7 @@
     "id": "jogo-de-grampos-de-baia-da-gargula",
     "nome": "Jogo de Grampos de Baía da Gárgula",
     "tipo": "item",
-    "fonte": "docs/lore/textos/itens-culturas/portos-de-detetives.md",
+    "fonte": "docs/lore/codex/itens/culturas/portos-de-detetives.md",
     "aparencia": "Cinco hastes finas de aço escuro com pontas dentadas distintas cuidadosamente alinhadas sobre um pano cinza encerado aberto parcialmente. Dobras limpas com leve brilho de óleo de manutenção, sem texto nem marcas. Repousa inteiro e sozinho sobre madeira escura sob luz lateral fria.",
     "arquivo": null
   },
@@ -27,7 +27,7 @@
     "id": "apito-de-latao-de-neblina",
     "nome": "Apito de Latão de Neblina",
     "tipo": "item",
-    "fonte": "docs/lore/textos/itens-culturas/portos-de-detetives.md",
+    "fonte": "docs/lore/codex/itens/culturas/portos-de-detetives.md",
     "aparencia": "Apito curto cilíndrico de latão escurecido com bocal liso e argola pequena presa a cordão fino preto de tecido levemente desfiado. Pátina discreta de maresia sem gravações nem letras legíveis. Objeto inteiro em destaque sobre pergaminho claro e tábuas escuras sob iluminação quente lateral.",
     "arquivo": null
   },
@@ -35,7 +35,7 @@
     "id": "cafe-forte-em-po-de-turno",
     "nome": "Café Forte em Pó de Turno",
     "tipo": "item",
-    "fonte": "docs/lore/textos/itens-culturas/portos-de-detetives.md",
+    "fonte": "docs/lore/codex/itens/culturas/portos-de-detetives.md",
     "aparencia": "Latinha redonda baixa de folha-de-flandres escovada com tampa encaixada ao lado, repleta de pó de café quase preto e uniforme. Superfície metálica lisa sem rótulo de papel nem texto algum. Repousa inteira e sozinha sobre madeira escura sob luz quente de manhã cedo.",
     "arquivo": null
   },
@@ -43,7 +43,7 @@
     "id": "capa-encerada-de-norma",
     "nome": "Capa Encerada de Norma",
     "tipo": "item",
-    "fonte": "docs/lore/textos/itens-culturas/portos-de-detetives.md",
+    "fonte": "docs/lore/codex/itens/culturas/portos-de-detetives.md",
     "aparencia": "Capa longa de chuva em lona cinza-escura cuidadosamente dobrada e meio aberta sobre tábuas escuras, destacando capuz largo, botões escuros lisos e brilho sutil de cera selando as costuras dos ombros. Nenhum emblema nem letra. Iluminação fria suave sugerindo garoa recente.",
     "arquivo": null
   },
@@ -51,7 +51,7 @@
     "id": "buzina-de-proa-de-neblina-dupla",
     "nome": "Buzina de Proa de Neblina Dupla",
     "tipo": "item",
-    "fonte": "docs/lore/textos/itens-culturas/portos-de-detetives.md",
+    "fonte": "docs/lore/codex/itens/culturas/portos-de-detetives.md",
     "aparencia": "Par de cornetas curtas paralelas em cobre polido unidas a um fole manual cilíndrico de couro grosso escuro com anéis de latão. Pequenas gotas de sal seco no metal sem texto nem inscrições. Repousa inteira na diagonal sobre madeira escura sob luz lateral quente.",
     "arquivo": null
   },
@@ -59,7 +59,7 @@
     "id": "farol-de-cera-verde-de-gl-013",
     "nome": "Farol de Cera Verde de GL-013",
     "tipo": "item",
-    "fonte": "docs/lore/textos/itens-culturas/portos-de-detetives.md",
+    "fonte": "docs/lore/codex/itens/culturas/portos-de-detetives.md",
     "aparencia": "Farol maciço e pesado de latão escurecido com grade protetora de ferro e vidro grosso espesso. Base larga marcada por camadas antigas de cera pálida derretida, e chama clara brilhando suavemente em tom esverdeado-pálido no centro. Sem letras nem gravações. Repousa inteiro sobre madeira escura.",
     "arquivo": null
   }

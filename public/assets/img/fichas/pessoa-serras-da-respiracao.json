@@ -3,7 +3,7 @@
     "id": "eurico-rocha",
     "nome": "Eurico Rocha",
     "tipo": "pessoa",
-    "fonte": "docs/lore/textos/pessoas-culturas/serras-da-respiracao.md",
+    "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
     "aparencia": "Idoso magro e rijo de setenta anos, pele morena cheia de cinza fina, cabelos brancos curtos e mãos grandes manchadas de carvão. Rosto sereno e ombros levemente arqueados. Veste camisa cinza surrada de mangas arregaçadas, avental grosso de pano preto e lenço no pescoço. Segura a boca de um saco de carvão seco e esfrega cinza fria nas palmas. Fundo quente de forno de barro entre árvores.",
     "arquivo": null
   },
@@ -11,7 +11,7 @@
     "id": "fatima-bezerra",
     "nome": "Fátima Bezerra",
     "tipo": "pessoa",
-    "fonte": "docs/lore/textos/pessoas-culturas/serras-da-respiracao.md",
+    "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
     "aparencia": "Mulher de quarenta e três anos, estatura média e corpo firme, pele clara com sardas nos braços, cabelo castanho preso com tira roxa e olhar paciente. Veste blusa clara simples, colete verde-musgo e avental largo de jardinagem cheio de bolsos. Segura uma tesoura de poda e um ramo fresco de glicínia roxa florida. Fundo diurno de jardim cercado por flores roxas pendentes.",
     "arquivo": null
   },
@@ -19,7 +19,7 @@
     "id": "caua-silveira",
     "nome": "Cauã Silveira",
     "tipo": "pessoa",
-    "fonte": "docs/lore/textos/pessoas-culturas/serras-da-respiracao.md",
+    "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
     "aparencia": "Menino de nove anos, rosto redondo e alegre, bochechas coradas de sol e cabelo preto despenteado. Veste túnica simples de algodão cru, lenço claro no pescoço e avental de pano gasto. Segura um cesto trançado com pêssegos maduros contra o peito e carrega uma pequena cabaça vazia presa na cintura, em postura animada do dia a dia. Fundo simples de pomar ensolarado na encosta amarelada.",
     "arquivo": "assets/img/pessoas/caua-silveira.webp"
   },
@@ -27,7 +27,7 @@
     "id": "jurema-brito",
     "nome": "Jurema Brito",
     "tipo": "pessoa",
-    "fonte": "docs/lore/textos/pessoas-culturas/serras-da-respiracao.md",
+    "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
     "aparencia": "Mulher musculosa de trinta e nove anos, pele negra retinta, cabelo crespo bem curto e olhar decidido. Ombros largos e postura firme. Veste camisa bege grossa de mangas enroladas, calça escura de trabalho e botas altas gastas. Apoia uma mão no timão onde pende um pequeno sachê seco de flores roxas. Fundo de tarde alaranjada com barcaça carregada de sacos escuros.",
     "arquivo": null
   },
@@ -35,7 +35,7 @@
     "id": "jair-santana",
     "nome": "Jair Santana",
     "tipo": "pessoa",
-    "fonte": "docs/lore/textos/pessoas-culturas/serras-da-respiracao.md",
+    "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
     "aparencia": "Adolescente de dezesseis anos, magro e forte, pele parda, cabelo preto curto com franja lateral e expressão focada. Veste blusa simples azul-clara, avental de pano escuro e bolsa pequena de frascos no quadril. Segura um pilão de pedra triturando flores roxas sobre a mesa, postura concentrada e cotidiana. Fundo claro de botica pequena com potes de vidro escuro e ervas secas.",
     "arquivo": null
   },
@@ -43,7 +43,7 @@
     "id": "tania-neves",
     "nome": "Tânia Neves",
     "tipo": "pessoa",
-    "fonte": "docs/lore/textos/pessoas-culturas/serras-da-respiracao.md",
+    "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
     "aparencia": "Mulher de cinquenta e dois anos, porte reto e sério, pele clara marcada de expressão, cabelos grisalhos longos presos num coque baixo e mãos limpas e secas. Veste casaco claro de boticária sobre vestido cinza escuro e lenço bordado nos ombros. Segura um vidro escuro lacrado com cera contra a luz para conferir a mistura. Fundo interno de prateleiras de raízes e frascos.",
     "arquivo": null
   },
@@ -51,7 +51,7 @@
     "id": "rubens-braga",
     "nome": "Rubens Braga",
     "tipo": "pessoa",
-    "fonte": "docs/lore/textos/pessoas-culturas/serras-da-respiracao.md",
+    "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
     "aparencia": "Homem forte de quarenta e sete anos, pele morena avermelhada, barba cheia grisalha e cabelo preto raspado atrás. Rosto cansado e firme, olhos estreitos. Veste casaco escuro pesado com gola de lã, botas grossas e luvas de couro no cinto. Segura um galão metálico de óleo e olha o céu acima de uma lanterna acesa. Fundo de convés nublado sob névoa avermelhada ao longe.",
     "arquivo": null
   },
@@ -59,7 +59,7 @@
     "id": "vania-magalhaes",
     "nome": "Vânia Magalhães",
     "tipo": "pessoa",
-    "fonte": "docs/lore/textos/pessoas-culturas/serras-da-respiracao.md",
+    "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
     "aparencia": "Mulher jovem de trinta anos, corpo enxuto, pele parda clara, cabelo preto ondulado amarrado com pano vermelho e sorriso seguro. Veste regata clara por baixo de avental de couro fino manchado de água cinza e pulseira simples no braço. Segura uma faca comum erguendo uma folha seca no ar para testar o corte. Fundo claro de banca de amolar com pedras úmidas.",
     "arquivo": null
   }

@@ -3,7 +3,7 @@
     "id": "otoniel-prado",
     "nome": "Otoniel Prado",
     "tipo": "pessoa",
-    "fonte": "docs/lore/textos/pessoas-culturas/conventos-de-barreiras.md",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
     "aparencia": "Idoso robusto de braços fortes, pele morena marcada de fuligem, barba branca cheia e careca lisa brilhando no calor. Expressão séria e concentrada. Veste camisa sem mangas de linho grosso, avental de couro queimado e calça escura dobrada. Toca levemente a borda de um sino pequeno de bronze com a unha para testar o som. Fundo de fundição artesanal com moldes de barro e luz quente.",
     "arquivo": null
   },
@@ -11,7 +11,7 @@
     "id": "cibele-amaral",
     "nome": "Cibele Amaral",
     "tipo": "pessoa",
-    "fonte": "docs/lore/textos/pessoas-culturas/conventos-de-barreiras.md",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
     "aparencia": "Mulher de trinta e cinco anos, alta e esguia, pele negra de tom médio, cabelo curto crespo e olhar quieto. Postura ereta e mãos firmes. Veste túnica cinza-clara de gola alta, xale branco dobrado nos ombros e botas baixas macias. Segura um remo comprido com a pá envolta em pano branco limpo. Fundo de lagoa parada coberta por névoa fina cinzenta sob luz difusa.",
     "arquivo": null
   },
@@ -19,7 +19,7 @@
     "id": "enzo-teles",
     "nome": "Enzo Teles",
     "tipo": "pessoa",
-    "fonte": "docs/lore/textos/pessoas-culturas/conventos-de-barreiras.md",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
     "aparencia": "Menino de nove anos, miúdo e observador, pele parda clara, cabelo castanho cacheado e olhos grandes atentos. Veste camisa simples de algodão branco, suspensório escuro e calça curta com bolsos largos. Segura com cuidado um abafador pequeno de cobre acima de uma vela grossa de sal sobre a bancada. Fundo acolhedor de oficina pequena com prateleiras de velas brancas e luz morna.",
     "arquivo": null
   },
@@ -27,7 +27,7 @@
     "id": "odete-vasconcelos",
     "nome": "Odete Vasconcelos",
     "tipo": "pessoa",
-    "fonte": "docs/lore/textos/pessoas-culturas/conventos-de-barreiras.md",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
     "aparencia": "Idosa bem curvada de setenta e três anos, pele clara enrugada, cabelos prateados presos sob lenço bordado creme e sorriso manso. Olhos vivos e mãos cheias de veias saltadas. Veste vestido comprido marrom-escuro, xale tricotado de lã cinza e avental limpo branco. Segura uma tigela de sal grosso e duas velas curtas recém-moldadas. Fundo de soleira de pedra limpa com porta de madeira clara.",
     "arquivo": null
   },
@@ -35,7 +35,7 @@
     "id": "cleber-nogueira",
     "nome": "Cleber Nogueira",
     "tipo": "pessoa",
-    "fonte": "docs/lore/textos/pessoas-culturas/conventos-de-barreiras.md",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
     "aparencia": "Homem largo de quarenta e dois anos, tronco forte e antebraços grossos, pele morena-avermelhada, bigode grosso preto e cabelo curto espetado. Expressão calma e prática. Veste camiseta escura de algodão, avental de lona cheio de lápis de madeira e calça jeans grossa. Segura uma plaina manual sobre uma tábua perfumada de cedro avermelhado. Fundo de marcenaria clara com caixas de madeira sem fresta.",
     "arquivo": null
   },
@@ -43,7 +43,7 @@
     "id": "lila-camargo",
     "nome": "Lila Camargo",
     "tipo": "pessoa",
-    "fonte": "docs/lore/textos/pessoas-culturas/conventos-de-barreiras.md",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
     "aparencia": "Adolescente de quinze anos, baixa e delicada, pele amarelada, cabelo preto em duas trancinhas baixas e olhar atento e cauteloso. Veste uniforme simples cinza-azulado de gola fechada, casaco curto de pano grosso e bolsa tiracolo de lona com um pequeno sininho de bronze mudo na alça. Segura um maço limpo de tiras brancas de papel dobrado. Fundo de varal ao ar livre sob céu úmido.",
     "arquivo": null
   },
@@ -51,7 +51,7 @@
     "id": "laercio-pimenta",
     "nome": "Laércio Pimenta",
     "tipo": "pessoa",
-    "fonte": "docs/lore/textos/pessoas-culturas/conventos-de-barreiras.md",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
     "aparencia": "Homem pesado de cinquenta e um anos, ombros largos, pele morena curtida, cabelos grisalhos raspados bem baixo e barba por fazer. Olhar firme e sobrancelhas pesadas. Veste macacão escuro de maquinista aberto no colarinho, colete acolchoado impermeável e luvas grossas de couro enfiadas no cinto. Apoia o braço numa alavanca de latão perto da vigia da cabine. Fundo de casa de máquinas com vapor leve.",
     "arquivo": null
   },
@@ -59,7 +59,7 @@
     "id": "nilza-queiroz",
     "nome": "Nilza Queiroz",
     "tipo": "pessoa",
-    "fonte": "docs/lore/textos/pessoas-culturas/conventos-de-barreiras.md",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
     "aparencia": "Mulher cheia de corpo de quarenta e sete anos, pele negra escura, sorriso acolhedor e cabelo preso num turbante estampado cinza e mostarda. Veste blusa clara de mangas arregaçadas, avental longo cinzento e pequeno colar de contas simples. Segura uma caneca quente de chá fumegante e um pano de prato dobrado sobre o braço. Fundo de cozinha simples com panelões e molhos de ervas secas.",
     "arquivo": null
   }

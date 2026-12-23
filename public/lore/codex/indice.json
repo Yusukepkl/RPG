@@ -1,0 +1,1511 @@
+{
+  "versao": 1,
+  "fonte": "docs/lore/codex",
+  "total": 8355,
+  "categorias": {
+    "bestiario": {
+      "entradas": 60,
+      "mestre": 0,
+      "partes": 1
+    },
+    "culturas": {
+      "entradas": 553,
+      "mestre": 0,
+      "partes": 60
+    },
+    "eventos": {
+      "entradas": 10,
+      "mestre": 0,
+      "partes": 1
+    },
+    "faccoes": {
+      "entradas": 34,
+      "mestre": 16,
+      "partes": 2
+    },
+    "ilhas": {
+      "entradas": 2323,
+      "mestre": 14,
+      "partes": 9
+    },
+    "itens": {
+      "entradas": 532,
+      "mestre": 0,
+      "partes": 28
+    },
+    "misterios": {
+      "entradas": 63,
+      "mestre": 63,
+      "partes": 3
+    },
+    "mundo": {
+      "entradas": 176,
+      "mestre": 41,
+      "partes": 11
+    },
+    "personagens": {
+      "entradas": 308,
+      "mestre": 16,
+      "partes": 14
+    },
+    "poderes": {
+      "entradas": 3696,
+      "mestre": 0,
+      "partes": 25
+    },
+    "tripulacoes": {
+      "entradas": 600,
+      "mestre": 0,
+      "partes": 6
+    }
+  },
+  "partes": [
+    {
+      "arquivo": "bestiario-bestiario.json",
+      "cat": "bestiario",
+      "arq": "bestiario/bestiario.md",
+      "entradas": 60,
+      "bytes": 42840,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-atois-dos-despertos-codex.json",
+      "cat": "culturas",
+      "arq": "culturas/atois-dos-despertos/codex.md",
+      "entradas": 10,
+      "bytes": 13307,
+      "cultura": "Atóis dos Despertos (X-Men / Marvel)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-atois-dos-despertos-eventos.json",
+      "cat": "culturas",
+      "arq": "culturas/atois-dos-despertos/eventos.md",
+      "entradas": 7,
+      "bytes": 12530,
+      "cultura": "Atóis dos Despertos (X-Men / Marvel)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-atois-dos-despertos-festas.json",
+      "cat": "culturas",
+      "arq": "culturas/atois-dos-despertos/festas.md",
+      "entradas": 6,
+      "bytes": 7832,
+      "cultura": "Atóis dos Despertos (X-Men / Marvel)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-atois-dos-despertos-marcos.json",
+      "cat": "culturas",
+      "arq": "culturas/atois-dos-despertos/marcos.md",
+      "entradas": 7,
+      "bytes": 12394,
+      "cultura": "Atóis dos Despertos (X-Men / Marvel)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-atois-dos-despertos-poder-em-cena.json",
+      "cat": "culturas",
+      "arq": "culturas/atois-dos-despertos/poder-em-cena.md",
+      "entradas": 11,
+      "bytes": 8311,
+      "cultura": "Atóis dos Despertos (X-Men / Marvel)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-clas-de-selos-codex.json",
+      "cat": "culturas",
+      "arq": "culturas/clas-de-selos/codex.md",
+      "entradas": 9,
+      "bytes": 15341,
+      "cultura": "Clãs de Selos (Naruto)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-clas-de-selos-eventos.json",
+      "cat": "culturas",
+      "arq": "culturas/clas-de-selos/eventos.md",
+      "entradas": 7,
+      "bytes": 12223,
+      "cultura": "Clãs de Selos (Naruto)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-clas-de-selos-festas.json",
+      "cat": "culturas",
+      "arq": "culturas/clas-de-selos/festas.md",
+      "entradas": 6,
+      "bytes": 7439,
+      "cultura": "Clãs de Selos (Naruto)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-clas-de-selos-marcos.json",
+      "cat": "culturas",
+      "arq": "culturas/clas-de-selos/marcos.md",
+      "entradas": 7,
+      "bytes": 12118,
+      "cultura": "Clãs de Selos (Naruto)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-clas-de-selos-poder-em-cena.json",
+      "cat": "culturas",
+      "arq": "culturas/clas-de-selos/poder-em-cena.md",
+      "entradas": 11,
+      "bytes": 7910,
+      "cultura": "Clãs de Selos (Naruto)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-conventos-de-barreiras-codex.json",
+      "cat": "culturas",
+      "arq": "culturas/conventos-de-barreiras/codex.md",
+      "entradas": 9,
+      "bytes": 15676,
+      "cultura": "Conventos de Barreiras (Jujutsu)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-conventos-de-barreiras-eventos.json",
+      "cat": "culturas",
+      "arq": "culturas/conventos-de-barreiras/eventos.md",
+      "entradas": 7,
+      "bytes": 12639,
+      "cultura": "Conventos de Barreiras (Jujutsu)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-conventos-de-barreiras-festas.json",
+      "cat": "culturas",
+      "arq": "culturas/conventos-de-barreiras/festas.md",
+      "entradas": 6,
+      "bytes": 7777,
+      "cultura": "Conventos de Barreiras (Jujutsu)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-conventos-de-barreiras-marcos.json",
+      "cat": "culturas",
+      "arq": "culturas/conventos-de-barreiras/marcos.md",
+      "entradas": 7,
+      "bytes": 12097,
+      "cultura": "Conventos de Barreiras (Jujutsu)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-conventos-de-barreiras-poder-em-cena.json",
+      "cat": "culturas",
+      "arq": "culturas/conventos-de-barreiras/poder-em-cena.md",
+      "entradas": 11,
+      "bytes": 8251,
+      "cultura": "Conventos de Barreiras (Jujutsu)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-corsarios-codex.json",
+      "cat": "culturas",
+      "arq": "culturas/corsarios/codex.md",
+      "entradas": 13,
+      "bytes": 19119,
+      "cultura": "Corsários (One Piece)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-corsarios-eventos.json",
+      "cat": "culturas",
+      "arq": "culturas/corsarios/eventos.md",
+      "entradas": 7,
+      "bytes": 11818,
+      "cultura": "Corsários (One Piece)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-corsarios-festas.json",
+      "cat": "culturas",
+      "arq": "culturas/corsarios/festas.md",
+      "entradas": 6,
+      "bytes": 7453,
+      "cultura": "Corsários (One Piece)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-corsarios-poder-em-cena.json",
+      "cat": "culturas",
+      "arq": "culturas/corsarios/poder-em-cena.md",
+      "entradas": 11,
+      "bytes": 8172,
+      "cultura": "Corsários (One Piece)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-dojos-lamina-espiritual-codex.json",
+      "cat": "culturas",
+      "arq": "culturas/dojos-lamina-espiritual/codex.md",
+      "entradas": 10,
+      "bytes": 14031,
+      "cultura": "Dojôs da Lâmina Espiritual (Bleach)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-dojos-lamina-espiritual-eventos.json",
+      "cat": "culturas",
+      "arq": "culturas/dojos-lamina-espiritual/eventos.md",
+      "entradas": 7,
+      "bytes": 12270,
+      "cultura": "Dojôs da Lâmina Espiritual (Bleach)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-dojos-lamina-espiritual-festas.json",
+      "cat": "culturas",
+      "arq": "culturas/dojos-lamina-espiritual/festas.md",
+      "entradas": 6,
+      "bytes": 7667,
+      "cultura": "Dojôs da Lâmina Espiritual (Bleach)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-dojos-lamina-espiritual-marcos.json",
+      "cat": "culturas",
+      "arq": "culturas/dojos-lamina-espiritual/marcos.md",
+      "entradas": 7,
+      "bytes": 12397,
+      "cultura": "Dojôs da Lâmina Espiritual (Bleach)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-dojos-lamina-espiritual-poder-em-cena.json",
+      "cat": "culturas",
+      "arq": "culturas/dojos-lamina-espiritual/poder-em-cena.md",
+      "entradas": 11,
+      "bytes": 8162,
+      "cultura": "Dojôs da Lâmina Espiritual (Bleach)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-fortalezas-ferro-negro-codex.json",
+      "cat": "culturas",
+      "arq": "culturas/fortalezas-ferro-negro/codex.md",
+      "entradas": 10,
+      "bytes": 13046,
+      "cultura": "Fortalezas do Ferro Negro (Berserk)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-fortalezas-ferro-negro-eventos.json",
+      "cat": "culturas",
+      "arq": "culturas/fortalezas-ferro-negro/eventos.md",
+      "entradas": 7,
+      "bytes": 12476,
+      "cultura": "Fortalezas do Ferro Negro (Berserk)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-fortalezas-ferro-negro-festas.json",
+      "cat": "culturas",
+      "arq": "culturas/fortalezas-ferro-negro/festas.md",
+      "entradas": 6,
+      "bytes": 7721,
+      "cultura": "Fortalezas do Ferro Negro (Berserk)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-fortalezas-ferro-negro-marcos.json",
+      "cat": "culturas",
+      "arq": "culturas/fortalezas-ferro-negro/marcos.md",
+      "entradas": 7,
+      "bytes": 12796,
+      "cultura": "Fortalezas do Ferro Negro (Berserk)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-fortalezas-ferro-negro-poder-em-cena.json",
+      "cat": "culturas",
+      "arq": "culturas/fortalezas-ferro-negro/poder-em-cena.md",
+      "entradas": 11,
+      "bytes": 8296,
+      "cultura": "Fortalezas do Ferro Negro (Berserk)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-guildas-de-cacadores-codex.json",
+      "cat": "culturas",
+      "arq": "culturas/guildas-de-cacadores/codex.md",
+      "entradas": 10,
+      "bytes": 13634,
+      "cultura": "Guildas de Caçadores (Hunter x Hunter)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-guildas-de-cacadores-eventos.json",
+      "cat": "culturas",
+      "arq": "culturas/guildas-de-cacadores/eventos.md",
+      "entradas": 7,
+      "bytes": 12224,
+      "cultura": "Guildas de Caçadores (Hunter x Hunter)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-guildas-de-cacadores-festas.json",
+      "cat": "culturas",
+      "arq": "culturas/guildas-de-cacadores/festas.md",
+      "entradas": 6,
+      "bytes": 7732,
+      "cultura": "Guildas de Caçadores (Hunter x Hunter)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-guildas-de-cacadores-marcos.json",
+      "cat": "culturas",
+      "arq": "culturas/guildas-de-cacadores/marcos.md",
+      "entradas": 7,
+      "bytes": 12295,
+      "cultura": "Guildas de Caçadores (Hunter x Hunter)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-guildas-de-cacadores-poder-em-cena.json",
+      "cat": "culturas",
+      "arq": "culturas/guildas-de-cacadores/poder-em-cena.md",
+      "entradas": 11,
+      "bytes": 8172,
+      "cultura": "Guildas de Caçadores (Hunter x Hunter)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-ilhas-templo-ki-codex.json",
+      "cat": "culturas",
+      "arq": "culturas/ilhas-templo-ki/codex.md",
+      "entradas": 10,
+      "bytes": 12608,
+      "cultura": "Ilhas-Templo de Ki (Dragon Ball)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-ilhas-templo-ki-eventos.json",
+      "cat": "culturas",
+      "arq": "culturas/ilhas-templo-ki/eventos.md",
+      "entradas": 7,
+      "bytes": 12136,
+      "cultura": "Ilhas-Templo de Ki (Dragon Ball)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-ilhas-templo-ki-festas.json",
+      "cat": "culturas",
+      "arq": "culturas/ilhas-templo-ki/festas.md",
+      "entradas": 6,
+      "bytes": 7330,
+      "cultura": "Ilhas-Templo de Ki (Dragon Ball)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-ilhas-templo-ki-marcos.json",
+      "cat": "culturas",
+      "arq": "culturas/ilhas-templo-ki/marcos.md",
+      "entradas": 7,
+      "bytes": 12164,
+      "cultura": "Ilhas-Templo de Ki (Dragon Ball)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-ilhas-templo-ki-poder-em-cena.json",
+      "cat": "culturas",
+      "arq": "culturas/ilhas-templo-ki/poder-em-cena.md",
+      "entradas": 11,
+      "bytes": 8032,
+      "cultura": "Ilhas-Templo de Ki (Dragon Ball)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-lacos.json",
+      "cat": "culturas",
+      "arq": "culturas/lacos.md",
+      "entradas": 67,
+      "bytes": 50759,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-oficinas-da-troca-codex.json",
+      "cat": "culturas",
+      "arq": "culturas/oficinas-da-troca/codex.md",
+      "entradas": 10,
+      "bytes": 13490,
+      "cultura": "Oficinas da Troca (Fullmetal Alchemist)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-oficinas-da-troca-eventos.json",
+      "cat": "culturas",
+      "arq": "culturas/oficinas-da-troca/eventos.md",
+      "entradas": 7,
+      "bytes": 12338,
+      "cultura": "Oficinas da Troca (Fullmetal Alchemist)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-oficinas-da-troca-festas.json",
+      "cat": "culturas",
+      "arq": "culturas/oficinas-da-troca/festas.md",
+      "entradas": 6,
+      "bytes": 7744,
+      "cultura": "Oficinas da Troca (Fullmetal Alchemist)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-oficinas-da-troca-marcos.json",
+      "cat": "culturas",
+      "arq": "culturas/oficinas-da-troca/marcos.md",
+      "entradas": 7,
+      "bytes": 12545,
+      "cultura": "Oficinas da Troca (Fullmetal Alchemist)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-oficinas-da-troca-poder-em-cena.json",
+      "cat": "culturas",
+      "arq": "culturas/oficinas-da-troca/poder-em-cena.md",
+      "entradas": 11,
+      "bytes": 8283,
+      "cultura": "Oficinas da Troca (Fullmetal Alchemist)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-portos-de-detetives-codex.json",
+      "cat": "culturas",
+      "arq": "culturas/portos-de-detetives/codex.md",
+      "entradas": 10,
+      "bytes": 13169,
+      "cultura": "Portos de Detetives (DC / Vertigo)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-portos-de-detetives-eventos.json",
+      "cat": "culturas",
+      "arq": "culturas/portos-de-detetives/eventos.md",
+      "entradas": 7,
+      "bytes": 12292,
+      "cultura": "Portos de Detetives (DC / Vertigo)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-portos-de-detetives-festas.json",
+      "cat": "culturas",
+      "arq": "culturas/portos-de-detetives/festas.md",
+      "entradas": 6,
+      "bytes": 7585,
+      "cultura": "Portos de Detetives (DC / Vertigo)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-portos-de-detetives-marcos.json",
+      "cat": "culturas",
+      "arq": "culturas/portos-de-detetives/marcos.md",
+      "entradas": 7,
+      "bytes": 12825,
+      "cultura": "Portos de Detetives (DC / Vertigo)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-portos-de-detetives-poder-em-cena.json",
+      "cat": "culturas",
+      "arq": "culturas/portos-de-detetives/poder-em-cena.md",
+      "entradas": 11,
+      "bytes": 8305,
+      "cultura": "Portos de Detetives (DC / Vertigo)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-reinos-de-grimorios-codex.json",
+      "cat": "culturas",
+      "arq": "culturas/reinos-de-grimorios/codex.md",
+      "entradas": 10,
+      "bytes": 15443,
+      "cultura": "Reinos de Grimórios (Black Clover)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-reinos-de-grimorios-eventos.json",
+      "cat": "culturas",
+      "arq": "culturas/reinos-de-grimorios/eventos.md",
+      "entradas": 7,
+      "bytes": 12674,
+      "cultura": "Reinos de Grimórios (Black Clover)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-reinos-de-grimorios-festas.json",
+      "cat": "culturas",
+      "arq": "culturas/reinos-de-grimorios/festas.md",
+      "entradas": 6,
+      "bytes": 7739,
+      "cultura": "Reinos de Grimórios (Black Clover)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-reinos-de-grimorios-marcos.json",
+      "cat": "culturas",
+      "arq": "culturas/reinos-de-grimorios/marcos.md",
+      "entradas": 7,
+      "bytes": 12127,
+      "cultura": "Reinos de Grimórios (Black Clover)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-reinos-de-grimorios-poder-em-cena.json",
+      "cat": "culturas",
+      "arq": "culturas/reinos-de-grimorios/poder-em-cena.md",
+      "entradas": 11,
+      "bytes": 8185,
+      "cultura": "Reinos de Grimórios (Black Clover)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-serras-da-respiracao-codex.json",
+      "cat": "culturas",
+      "arq": "culturas/serras-da-respiracao/codex.md",
+      "entradas": 10,
+      "bytes": 14032,
+      "cultura": "Serras da Respiração (Demon Slayer)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-serras-da-respiracao-eventos.json",
+      "cat": "culturas",
+      "arq": "culturas/serras-da-respiracao/eventos.md",
+      "entradas": 7,
+      "bytes": 12493,
+      "cultura": "Serras da Respiração (Demon Slayer)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-serras-da-respiracao-festas.json",
+      "cat": "culturas",
+      "arq": "culturas/serras-da-respiracao/festas.md",
+      "entradas": 6,
+      "bytes": 7690,
+      "cultura": "Serras da Respiração (Demon Slayer)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-serras-da-respiracao-marcos.json",
+      "cat": "culturas",
+      "arq": "culturas/serras-da-respiracao/marcos.md",
+      "entradas": 7,
+      "bytes": 12525,
+      "cultura": "Serras da Respiração (Demon Slayer)",
+      "mar": ""
+    },
+    {
+      "arquivo": "culturas-serras-da-respiracao-poder-em-cena.json",
+      "cat": "culturas",
+      "arq": "culturas/serras-da-respiracao/poder-em-cena.md",
+      "entradas": 11,
+      "bytes": 8184,
+      "cultura": "Serras da Respiração (Demon Slayer)",
+      "mar": ""
+    },
+    {
+      "arquivo": "eventos-eventos.json",
+      "cat": "eventos",
+      "arq": "eventos/eventos.md",
+      "entradas": 10,
+      "bytes": 5322,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "faccoes-faccoes-e-bandos.json",
+      "cat": "faccoes",
+      "arq": "faccoes/faccoes-e-bandos.md",
+      "entradas": 18,
+      "bytes": 71538,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "faccoes-faccoes.json",
+      "cat": "faccoes",
+      "arq": "faccoes/faccoes.md",
+      "entradas": 16,
+      "bytes": 21765,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "ilhas-east-blue.json",
+      "cat": "ilhas",
+      "arq": "ilhas/east-blue.md",
+      "entradas": 360,
+      "bytes": 427552,
+      "cultura": "",
+      "mar": "East Blue"
+    },
+    {
+      "arquivo": "ilhas-grand-line.json",
+      "cat": "ilhas",
+      "arq": "ilhas/grand-line.md",
+      "entradas": 412,
+      "bytes": 512767,
+      "cultura": "",
+      "mar": "Grand Line"
+    },
+    {
+      "arquivo": "ilhas-mapa-e-ilhas.json",
+      "cat": "ilhas",
+      "arq": "ilhas/mapa-e-ilhas.md",
+      "entradas": 5,
+      "bytes": 13508,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "ilhas-north-blue.json",
+      "cat": "ilhas",
+      "arq": "ilhas/north-blue.md",
+      "entradas": 361,
+      "bytes": 428200,
+      "cultura": "",
+      "mar": "North Blue"
+    },
+    {
+      "arquivo": "ilhas-novo-mundo.json",
+      "cat": "ilhas",
+      "arq": "ilhas/novo-mundo.md",
+      "entradas": 411,
+      "bytes": 488002,
+      "cultura": "",
+      "mar": "Novo Mundo"
+    },
+    {
+      "arquivo": "ilhas-outros-mares.json",
+      "cat": "ilhas",
+      "arq": "ilhas/outros-mares.md",
+      "entradas": 41,
+      "bytes": 155354,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "ilhas-rotas.json",
+      "cat": "ilhas",
+      "arq": "ilhas/rotas.md",
+      "entradas": 11,
+      "bytes": 3953,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "ilhas-south-blue.json",
+      "cat": "ilhas",
+      "arq": "ilhas/south-blue.md",
+      "entradas": 361,
+      "bytes": 435630,
+      "cultura": "",
+      "mar": "South Blue"
+    },
+    {
+      "arquivo": "ilhas-west-blue.json",
+      "cat": "ilhas",
+      "arq": "ilhas/west-blue.md",
+      "entradas": 361,
+      "bytes": 428332,
+      "cultura": "",
+      "mar": "West Blue"
+    },
+    {
+      "arquivo": "itens-base-canonica.json",
+      "cat": "itens",
+      "arq": "itens/base-canonica.md",
+      "entradas": 18,
+      "bytes": 26257,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "itens-bases.json",
+      "cat": "itens",
+      "arq": "itens/bases.md",
+      "entradas": 70,
+      "bytes": 20895,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "itens-catalogo-alquimia.json",
+      "cat": "itens",
+      "arq": "itens/catalogo-alquimia.md",
+      "entradas": 21,
+      "bytes": 15307,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "itens-catalogo-arsenal-vigilante.json",
+      "cat": "itens",
+      "arq": "itens/catalogo-arsenal-vigilante.md",
+      "entradas": 22,
+      "bytes": 15668,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "itens-catalogo-chakra.json",
+      "cat": "itens",
+      "arq": "itens/catalogo-chakra.md",
+      "entradas": 21,
+      "bytes": 14724,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "itens-catalogo-energia-amaldicoada.json",
+      "cat": "itens",
+      "arq": "itens/catalogo-energia-amaldicoada.md",
+      "entradas": 20,
+      "bytes": 14987,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "itens-catalogo-fator-mutante.json",
+      "cat": "itens",
+      "arq": "itens/catalogo-fator-mutante.md",
+      "entradas": 23,
+      "bytes": 16566,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "itens-catalogo-ferro-negro.json",
+      "cat": "itens",
+      "arq": "itens/catalogo-ferro-negro.md",
+      "entradas": 21,
+      "bytes": 14862,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "itens-catalogo-geral.json",
+      "cat": "itens",
+      "arq": "itens/catalogo-geral.md",
+      "entradas": 43,
+      "bytes": 28571,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "itens-catalogo-haki.json",
+      "cat": "itens",
+      "arq": "itens/catalogo-haki.md",
+      "entradas": 21,
+      "bytes": 14701,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "itens-catalogo-ki.json",
+      "cat": "itens",
+      "arq": "itens/catalogo-ki.md",
+      "entradas": 20,
+      "bytes": 13598,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "itens-catalogo-mana.json",
+      "cat": "itens",
+      "arq": "itens/catalogo-mana.md",
+      "entradas": 21,
+      "bytes": 14634,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "itens-catalogo-nen.json",
+      "cat": "itens",
+      "arq": "itens/catalogo-nen.md",
+      "entradas": 20,
+      "bytes": 13922,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "itens-catalogo-reiatsu.json",
+      "cat": "itens",
+      "arq": "itens/catalogo-reiatsu.md",
+      "entradas": 20,
+      "bytes": 14134,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "itens-catalogo-respiracao.json",
+      "cat": "itens",
+      "arq": "itens/catalogo-respiracao.md",
+      "entradas": 20,
+      "bytes": 14145,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "itens-culturas-atois-dos-despertos.json",
+      "cat": "itens",
+      "arq": "itens/culturas/atois-dos-despertos.md",
+      "entradas": 9,
+      "bytes": 10341,
+      "cultura": "Atóis dos Despertos (X-Men / Marvel)",
+      "mar": ""
+    },
+    {
+      "arquivo": "itens-culturas-clas-de-selos.json",
+      "cat": "itens",
+      "arq": "itens/culturas/clas-de-selos.md",
+      "entradas": 9,
+      "bytes": 9636,
+      "cultura": "Clãs de Selos (Naruto)",
+      "mar": ""
+    },
+    {
+      "arquivo": "itens-culturas-conventos-de-barreiras.json",
+      "cat": "itens",
+      "arq": "itens/culturas/conventos-de-barreiras.md",
+      "entradas": 9,
+      "bytes": 10019,
+      "cultura": "Conventos de Barreiras (Jujutsu)",
+      "mar": ""
+    },
+    {
+      "arquivo": "itens-culturas-corsarios.json",
+      "cat": "itens",
+      "arq": "itens/culturas/corsarios.md",
+      "entradas": 9,
+      "bytes": 9681,
+      "cultura": "Corsários (One Piece)",
+      "mar": ""
+    },
+    {
+      "arquivo": "itens-culturas-dojos-lamina-espiritual.json",
+      "cat": "itens",
+      "arq": "itens/culturas/dojos-lamina-espiritual.md",
+      "entradas": 9,
+      "bytes": 10105,
+      "cultura": "Dojôs da Lâmina Espiritual (Bleach)",
+      "mar": ""
+    },
+    {
+      "arquivo": "itens-culturas-fortalezas-ferro-negro.json",
+      "cat": "itens",
+      "arq": "itens/culturas/fortalezas-ferro-negro.md",
+      "entradas": 9,
+      "bytes": 10033,
+      "cultura": "Fortalezas do Ferro Negro (Berserk)",
+      "mar": ""
+    },
+    {
+      "arquivo": "itens-culturas-guildas-de-cacadores.json",
+      "cat": "itens",
+      "arq": "itens/culturas/guildas-de-cacadores.md",
+      "entradas": 9,
+      "bytes": 9886,
+      "cultura": "Guildas de Caçadores (Hunter x Hunter)",
+      "mar": ""
+    },
+    {
+      "arquivo": "itens-culturas-ilhas-templo-ki.json",
+      "cat": "itens",
+      "arq": "itens/culturas/ilhas-templo-ki.md",
+      "entradas": 9,
+      "bytes": 9828,
+      "cultura": "Ilhas-Templo de Ki (Dragon Ball)",
+      "mar": ""
+    },
+    {
+      "arquivo": "itens-culturas-oficinas-da-troca.json",
+      "cat": "itens",
+      "arq": "itens/culturas/oficinas-da-troca.md",
+      "entradas": 9,
+      "bytes": 9925,
+      "cultura": "Oficinas da Troca (Fullmetal Alchemist)",
+      "mar": ""
+    },
+    {
+      "arquivo": "itens-culturas-portos-de-detetives.json",
+      "cat": "itens",
+      "arq": "itens/culturas/portos-de-detetives.md",
+      "entradas": 9,
+      "bytes": 9996,
+      "cultura": "Portos de Detetives (DC / Vertigo)",
+      "mar": ""
+    },
+    {
+      "arquivo": "itens-culturas-reinos-de-grimorios.json",
+      "cat": "itens",
+      "arq": "itens/culturas/reinos-de-grimorios.md",
+      "entradas": 9,
+      "bytes": 9973,
+      "cultura": "Reinos de Grimórios (Black Clover)",
+      "mar": ""
+    },
+    {
+      "arquivo": "itens-culturas-serras-da-respiracao.json",
+      "cat": "itens",
+      "arq": "itens/culturas/serras-da-respiracao.md",
+      "entradas": 9,
+      "bytes": 10255,
+      "cultura": "Serras da Respiração (Demon Slayer)",
+      "mar": ""
+    },
+    {
+      "arquivo": "itens-reliquias.json",
+      "cat": "itens",
+      "arq": "itens/reliquias.md",
+      "entradas": 43,
+      "bytes": 20649,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "misterios-juramentos.json",
+      "cat": "misterios",
+      "arq": "misterios/juramentos.md",
+      "entradas": 12,
+      "bytes": 4463,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "misterios-misterios.json",
+      "cat": "misterios",
+      "arq": "misterios/misterios.md",
+      "entradas": 31,
+      "bytes": 15164,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "misterios-segredos.json",
+      "cat": "misterios",
+      "arq": "misterios/segredos.md",
+      "entradas": 20,
+      "bytes": 9425,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "mundo-arcos-2-a-5-e-a-catastrofe.json",
+      "cat": "mundo",
+      "arq": "mundo/arcos-2-a-5-e-a-catastrofe.md",
+      "entradas": 11,
+      "bytes": 29525,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "mundo-arcos-dramaticos.json",
+      "cat": "mundo",
+      "arq": "mundo/arcos-dramaticos.md",
+      "entradas": 1,
+      "bytes": 1153,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "mundo-cadeias-causais.json",
+      "cat": "mundo",
+      "arq": "mundo/cadeias-causais.md",
+      "entradas": 4,
+      "bytes": 1941,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "mundo-doze-universos-e-tripulacao.json",
+      "cat": "mundo",
+      "arq": "mundo/doze-universos-e-tripulacao.md",
+      "entradas": 10,
+      "bytes": 42756,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "mundo-economia.json",
+      "cat": "mundo",
+      "arq": "mundo/economia.md",
+      "entradas": 1,
+      "bytes": 1583,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "mundo-eras.json",
+      "cat": "mundo",
+      "arq": "mundo/eras.md",
+      "entradas": 13,
+      "bytes": 13979,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "mundo-glossario.json",
+      "cat": "mundo",
+      "arq": "mundo/glossario.md",
+      "entradas": 66,
+      "bytes": 18536,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "mundo-jornal-e-cartazes.json",
+      "cat": "mundo",
+      "arq": "mundo/jornal-e-cartazes.md",
+      "entradas": 11,
+      "bytes": 30773,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "mundo-lendas.json",
+      "cat": "mundo",
+      "arq": "mundo/lendas.md",
+      "entradas": 30,
+      "bytes": 12313,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "mundo-marcos-chapeu-de-palha.json",
+      "cat": "mundo",
+      "arq": "mundo/marcos-chapeu-de-palha.md",
+      "entradas": 24,
+      "bytes": 7037,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "mundo-religioes.json",
+      "cat": "mundo",
+      "arq": "mundo/religioes.md",
+      "entradas": 5,
+      "bytes": 2132,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "personagens-antagonistas.json",
+      "cat": "personagens",
+      "arq": "personagens/antagonistas.md",
+      "entradas": 6,
+      "bytes": 3087,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "personagens-atois-dos-despertos.json",
+      "cat": "personagens",
+      "arq": "personagens/atois-dos-despertos.md",
+      "entradas": 25,
+      "bytes": 35744,
+      "cultura": "Atóis dos Despertos (X-Men / Marvel)",
+      "mar": ""
+    },
+    {
+      "arquivo": "personagens-clas-de-selos.json",
+      "cat": "personagens",
+      "arq": "personagens/clas-de-selos.md",
+      "entradas": 26,
+      "bytes": 35979,
+      "cultura": "Clãs de Selos (Naruto)",
+      "mar": ""
+    },
+    {
+      "arquivo": "personagens-conventos-de-barreiras.json",
+      "cat": "personagens",
+      "arq": "personagens/conventos-de-barreiras.md",
+      "entradas": 23,
+      "bytes": 31982,
+      "cultura": "Conventos de Barreiras (Jujutsu)",
+      "mar": ""
+    },
+    {
+      "arquivo": "personagens-corsarios.json",
+      "cat": "personagens",
+      "arq": "personagens/corsarios.md",
+      "entradas": 40,
+      "bytes": 60086,
+      "cultura": "Corsários (One Piece)",
+      "mar": ""
+    },
+    {
+      "arquivo": "personagens-dojos-lamina-espiritual.json",
+      "cat": "personagens",
+      "arq": "personagens/dojos-lamina-espiritual.md",
+      "entradas": 23,
+      "bytes": 32266,
+      "cultura": "Dojôs da Lâmina Espiritual (Bleach)",
+      "mar": ""
+    },
+    {
+      "arquivo": "personagens-falas-de-npcs.json",
+      "cat": "personagens",
+      "arq": "personagens/falas-de-npcs.md",
+      "entradas": 8,
+      "bytes": 23246,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "personagens-fortalezas-ferro-negro.json",
+      "cat": "personagens",
+      "arq": "personagens/fortalezas-ferro-negro.md",
+      "entradas": 20,
+      "bytes": 28814,
+      "cultura": "Fortalezas do Ferro Negro (Berserk)",
+      "mar": ""
+    },
+    {
+      "arquivo": "personagens-guildas-de-cacadores.json",
+      "cat": "personagens",
+      "arq": "personagens/guildas-de-cacadores.md",
+      "entradas": 23,
+      "bytes": 32607,
+      "cultura": "Guildas de Caçadores (Hunter x Hunter)",
+      "mar": ""
+    },
+    {
+      "arquivo": "personagens-ilhas-templo-ki.json",
+      "cat": "personagens",
+      "arq": "personagens/ilhas-templo-ki.md",
+      "entradas": 22,
+      "bytes": 30229,
+      "cultura": "Ilhas-Templo de Ki (Dragon Ball)",
+      "mar": ""
+    },
+    {
+      "arquivo": "personagens-oficinas-da-troca.json",
+      "cat": "personagens",
+      "arq": "personagens/oficinas-da-troca.md",
+      "entradas": 24,
+      "bytes": 37527,
+      "cultura": "Oficinas da Troca (Fullmetal Alchemist)",
+      "mar": ""
+    },
+    {
+      "arquivo": "personagens-portos-de-detetives.json",
+      "cat": "personagens",
+      "arq": "personagens/portos-de-detetives.md",
+      "entradas": 22,
+      "bytes": 30787,
+      "cultura": "Portos de Detetives (DC / Vertigo)",
+      "mar": ""
+    },
+    {
+      "arquivo": "personagens-reinos-de-grimorios.json",
+      "cat": "personagens",
+      "arq": "personagens/reinos-de-grimorios.md",
+      "entradas": 21,
+      "bytes": 29902,
+      "cultura": "Reinos de Grimórios (Black Clover)",
+      "mar": ""
+    },
+    {
+      "arquivo": "personagens-serras-da-respiracao.json",
+      "cat": "personagens",
+      "arq": "personagens/serras-da-respiracao.md",
+      "entradas": 25,
+      "bytes": 35830,
+      "cultura": "Serras da Respiração (Demon Slayer)",
+      "mar": ""
+    },
+    {
+      "arquivo": "poderes-estagios-universais.json",
+      "cat": "poderes",
+      "arq": "poderes/estagios-universais.md",
+      "entradas": 60,
+      "bytes": 32905,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "poderes-feiticaria.json",
+      "cat": "poderes",
+      "arq": "poderes/feiticaria.md",
+      "entradas": 120,
+      "bytes": 66647,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "poderes-frutas-logia-mitica.json",
+      "cat": "poderes",
+      "arq": "poderes/frutas-logia-mitica.md",
+      "entradas": 65,
+      "bytes": 61676,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "poderes-frutas-logia.json",
+      "cat": "poderes",
+      "arq": "poderes/frutas-logia.md",
+      "entradas": 24,
+      "bytes": 15929,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "poderes-frutas-paramecia-especial.json",
+      "cat": "poderes",
+      "arq": "poderes/frutas-paramecia-especial.md",
+      "entradas": 1,
+      "bytes": 372,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "poderes-frutas-paramecia-mitica.json",
+      "cat": "poderes",
+      "arq": "poderes/frutas-paramecia-mitica.md",
+      "entradas": 65,
+      "bytes": 62225,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "poderes-frutas-paramecia.json",
+      "cat": "poderes",
+      "arq": "poderes/frutas-paramecia.md",
+      "entradas": 109,
+      "bytes": 89697,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "poderes-frutas-zoan-ancestral.json",
+      "cat": "poderes",
+      "arq": "poderes/frutas-zoan-ancestral.md",
+      "entradas": 10,
+      "bytes": 8935,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "poderes-frutas-zoan-carnivora.json",
+      "cat": "poderes",
+      "arq": "poderes/frutas-zoan-carnivora.md",
+      "entradas": 1,
+      "bytes": 387,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "poderes-frutas-zoan-mitica.json",
+      "cat": "poderes",
+      "arq": "poderes/frutas-zoan-mitica.md",
+      "entradas": 84,
+      "bytes": 78108,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "poderes-frutas-zoan.json",
+      "cat": "poderes",
+      "arq": "poderes/frutas-zoan.md",
+      "entradas": 17,
+      "bytes": 15372,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "poderes-jutsus-dojutsu.json",
+      "cat": "poderes",
+      "arq": "poderes/jutsus-dojutsu.md",
+      "entradas": 260,
+      "bytes": 144138,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "poderes-jutsus-fuinjutsu.json",
+      "cat": "poderes",
+      "arq": "poderes/jutsus-fuinjutsu.md",
+      "entradas": 300,
+      "bytes": 170774,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "poderes-jutsus-genjutsu.json",
+      "cat": "poderes",
+      "arq": "poderes/jutsus-genjutsu.md",
+      "entradas": 280,
+      "bytes": 152187,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "poderes-jutsus-karma-ferramenta-ninja.json",
+      "cat": "poderes",
+      "arq": "poderes/jutsus-karma-ferramenta-ninja.md",
+      "entradas": 110,
+      "bytes": 66241,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "poderes-jutsus-kekkei-genkai.json",
+      "cat": "poderes",
+      "arq": "poderes/jutsus-kekkei-genkai.md",
+      "entradas": 240,
+      "bytes": 140918,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "poderes-jutsus-kekkei-tota.json",
+      "cat": "poderes",
+      "arq": "poderes/jutsus-kekkei-tota.md",
+      "entradas": 75,
+      "bytes": 43770,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "poderes-jutsus-kinjutsu.json",
+      "cat": "poderes",
+      "arq": "poderes/jutsus-kinjutsu.md",
+      "entradas": 180,
+      "bytes": 105121,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "poderes-jutsus-kuchiyose.json",
+      "cat": "poderes",
+      "arq": "poderes/jutsus-kuchiyose.md",
+      "entradas": 110,
+      "bytes": 62728,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "poderes-jutsus-ninjutsu.json",
+      "cat": "poderes",
+      "arq": "poderes/jutsus-ninjutsu.md",
+      "entradas": 820,
+      "bytes": 475384,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "poderes-jutsus-senjutsu.json",
+      "cat": "poderes",
+      "arq": "poderes/jutsus-senjutsu.md",
+      "entradas": 210,
+      "bytes": 122493,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "poderes-jutsus-shinjutsu.json",
+      "cat": "poderes",
+      "arq": "poderes/jutsus-shinjutsu.md",
+      "entradas": 120,
+      "bytes": 70320,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "poderes-jutsus-taijutsu.json",
+      "cat": "poderes",
+      "arq": "poderes/jutsus-taijutsu.md",
+      "entradas": 380,
+      "bytes": 218125,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "poderes-passivas-e-tecnicas.json",
+      "cat": "poderes",
+      "arq": "poderes/passivas-e-tecnicas.md",
+      "entradas": 34,
+      "bytes": 24993,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "poderes-sistemas.json",
+      "cat": "poderes",
+      "arq": "poderes/sistemas.md",
+      "entradas": 21,
+      "bytes": 31982,
+      "cultura": "",
+      "mar": ""
+    },
+    {
+      "arquivo": "tripulacoes-east-blue.json",
+      "cat": "tripulacoes",
+      "arq": "tripulacoes/east-blue.md",
+      "entradas": 100,
+      "bytes": 89467,
+      "cultura": "",
+      "mar": "East Blue"
+    },
+    {
+      "arquivo": "tripulacoes-grand-line.json",
+      "cat": "tripulacoes",
+      "arq": "tripulacoes/grand-line.md",
+      "entradas": 100,
+      "bytes": 92871,
+      "cultura": "",
+      "mar": "Grand Line"
+    },
+    {
+      "arquivo": "tripulacoes-north-blue.json",
+      "cat": "tripulacoes",
+      "arq": "tripulacoes/north-blue.md",
+      "entradas": 100,
+      "bytes": 92766,
+      "cultura": "",
+      "mar": "North Blue"
+    },
+    {
+      "arquivo": "tripulacoes-novo-mundo.json",
+      "cat": "tripulacoes",
+      "arq": "tripulacoes/novo-mundo.md",
+      "entradas": 100,
+      "bytes": 94789,
+      "cultura": "",
+      "mar": "Novo Mundo"
+    },
+    {
+      "arquivo": "tripulacoes-south-blue.json",
+      "cat": "tripulacoes",
+      "arq": "tripulacoes/south-blue.md",
+      "entradas": 100,
+      "bytes": 89614,
+      "cultura": "",
+      "mar": "South Blue"
+    },
+    {
+      "arquivo": "tripulacoes-west-blue.json",
+      "cat": "tripulacoes",
+      "arq": "tripulacoes/west-blue.md",
+      "entradas": 100,
+      "bytes": 91424,
+      "cultura": "",
+      "mar": "West Blue"
+    }
+  ],
+  "referencias": [
+    "README.md",
+    "guias/narrador-tom-e-falas.md",
+    "ilhas/_atlas-notas.md",
+    "personagens/_catalogo-das-obras.md"
+  ],
+  "hash": "52f28efcf1486873"
+}

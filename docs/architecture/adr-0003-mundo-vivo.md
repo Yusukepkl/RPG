@@ -60,5 +60,5 @@ Web (navegador), JavaScript sem biblioteca; servidor Node com `tsx`. Nenhuma API
 ## Requisitos de design atendidos
 
 - Mundo vivo aprovado pelo Jhon (todas as 7 partes), `design/gdd/mundo-vivo.md`.
-- `docs/lore/faccoes-e-bandos.md` 13 e 14, `docs/lore/jornal-e-cartazes.md`.
+- `docs/lore/codex/faccoes/faccoes-e-bandos.md` 13 e 14, `docs/lore/codex/mundo/jornal-e-cartazes.md`.
 - Regra 5 do projeto: a IA só escreve prosa; números e estado nunca mudam pela IA.

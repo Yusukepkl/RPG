@@ -3,7 +3,7 @@
     "id": "cidadela-da-forja-salgada",
     "nome": "Cidadela da Forja Salgada",
     "tipo": "ilha",
-    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar mostrando grandes fornalhas de pedra vulcânica negra erguidas na beira da costa, soprando brasas e fumaça clara sobre um cais coberto de fuligem. Nas ladeiras atrás dos estaleiros estendem-se toldos de lona molhada sobre passarelas inclinadas. O contraste entre o céu azul intenso e o brilho laranja das chamas ilumina a água agitada, sem pessoas em destaque.",
     "arquivo": null
   },
@@ -11,7 +11,7 @@
     "id": "vila-dos-ferreiros-do-sol",
     "nome": "Vila dos Ferreiros do Sol",
     "tipo": "ilha",
-    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar mostrando uma enseada estreita cercada por rochedos cobertos de glicínias roxas pendentes. Acima de um pequeno cais escondido de pedra, casas de madeira clara com telhados curvos sobem um vale verdejante cheio de vapor branco de águas termais. No alto, uma grande forja solta fumaça fina contra montanhas vulcânicas sob céu morno de fim de tarde dourado, sem pessoas em destaque.",
     "arquivo": "assets/img/ilhas/vila-dos-ferreiros-do-sol.webp"
   },
@@ -19,7 +19,7 @@
     "id": "serra-da-nevoa-de-glicinia",
     "nome": "Serra da Névoa de Glicínia",
     "tipo": "ilha",
-    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar avistando um pequeno porto de pescadores de onde trilhas estreitas de pedra úmida sobem até uma montanha tomada por névoa fina. Cachos roxos de glicínias caem das encostas junto a uma cabana simples com máscaras claras penduradas na varanda. O céu amanhece em azul suave com neblina prateada abraçando os picos verdes, sem pessoas em destaque.",
     "arquivo": null
   },
@@ -27,7 +27,7 @@
     "id": "encosta-do-pessego-seco",
     "nome": "Encosta do Pêssego Seco",
     "tipo": "ilha",
-    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar revelando pomares baixos de pessegueiros floridos ao redor de uma vila empoeirada que desce até um cais de pedra amarela. Cestos transbordando de flores roxas pendem em cada poste de madeira ao longo da estrada de barro claro. Sob o sol quente da tarde, nuvens brancas finas cruzam o céu azul seco, sem pessoas em destaque.",
     "arquivo": null
   },
@@ -35,7 +35,7 @@
     "id": "porto-das-proteses-de-latao",
     "nome": "Porto das Próteses de Latão",
     "tipo": "ilha",
-    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar em direção a uma avenida costeira quente onde oficinas abertas exibem engrenagens grandes de latão penduradas nas fachadas de madeira. Chaminés curtas e toldos ocre protegem o pátio central junto a molas de aço e placas polidas alinhadas ao sol. A luz clara do meio-dia brilha no metal contra o azul vivo do mar, sem pessoas em destaque.",
     "arquivo": null
   },
@@ -43,7 +43,7 @@
     "id": "mina-do-vapor-vermelho",
     "nome": "Mina do Vapor Vermelho",
     "tipo": "ilha",
-    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar mostrando um morro de terra ocre perfurado por três bocas escuras de mina de onde descem trilhos enferrujados até o porto. Guindastes altos a vapor erguem cestos de pedra escura junto a galpões com marcas circulares de giz claro nas paredes. O céu de fim de tarde mistura poeira avermelhada, vapor branco e nuvens azul-chumbo, sem pessoas em destaque.",
     "arquivo": null
   },
@@ -51,7 +51,7 @@
     "id": "cais-do-acougue-de-pedra",
     "nome": "Cais do Açougue de Pedra",
     "tipo": "ilha",
-    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar avistando uma avenida estreita de pedra quente subindo do cais de peixe até um prédio baixo de paredes grossas e telhado claro. Varais cobertos e galpões de carpintaria com tábuas e pinos de ferro cercam o fundo da enseada vulcânica. O sol forte do meio-dia recorta sombras nítidas sob céu azul aberto, sem pessoas em destaque.",
     "arquivo": null
   },
@@ -59,7 +59,7 @@
     "id": "baia-do-forno-doce",
     "nome": "Baía do Forno Doce",
     "tipo": "ilha",
-    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar diante de encostas verdes de terra vulcânica escura cobertas de trigo alto e canaviais acima de um cais ensolarado. Casas claras com chaminés baixas soltam fumaça suave junto a fileiras de barcos abastecendo perto das boias brancas. O céu dourado de manhã ilumina as velas abertas e a água mansa da enseada, sem pessoas em destaque.",
     "arquivo": null
   },
@@ -67,7 +67,7 @@
     "id": "porto-da-coroa-quebrada",
     "nome": "Porto da Coroa Quebrada",
     "tipo": "ilha",
-    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar revelando um penhasco vermelho coroado pelas ruínas incendiadas de um palacete antigo de colunas quebradas. Lá embaixo, no cais modesto de madeira clara, postes exibem bandeiras rasgadas ao meio balançando ao vento quente da costa. O entardecer alaranjado contrasta com a pedra escura e o mar azul-escuro agitado, sem pessoas em destaque.",
     "arquivo": null
   },
@@ -75,7 +75,7 @@
     "id": "ilha-do-estaleiro-de-basalto",
     "nome": "Ilha do Estaleiro de Basalto",
     "tipo": "ilha",
-    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar mostrando três grandes diques secos cavados diretamente na rocha vulcânica negra da encosta. Cascos largos de navios repousam entre guindastes de ferro enquanto faíscas claras e nuvens de fumaça de pólvora sobem dos muros grossos de alojamento. A água quente da enseada reflete o alaranjado do fogo sob céu cinza-azulado, sem pessoas em destaque.",
     "arquivo": null
   }

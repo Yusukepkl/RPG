@@ -814,6 +814,8 @@ const ENGINE_PROOF = {
   UVP_CLOCK: `UVP_CLOCK.getDay() === state.worldDay && /^\\d\\d:\\d\\d$/.test(UVP_CLOCK.formatMinute(75))`,
   UVP_CODEX: `UVP_CODEX.toggleFavorite('LOC-002'), UVP_CODEX.isFavorite('LOC-002') && UVP_CODEX.listFavorites().includes('LOC-002')`,
   UVP_CODEX_HUB: `UVP_CODEX_HUB.getCategories().length >= 8`,
+  // Sem servidor o códex único não busca arquivo: a prova injeta uma entrada e acha por texto (test-codex-unico usa o arquivo de verdade).
+  UVP_CODEX_UNICO: `UVP_CODEX_UNICO.carregarDados(null, [[{ id: 'prova-ilha', nome: 'Ilha da Prova', cat: 'ilhas', arq: 'ilhas/east-blue.md', cultura: '', mar: 'East Blue', texto: 'sal e vento frio' }]]) >= 1 && UVP_CODEX_UNICO.buscar('vento frio')[0].id === 'prova-ilha'`,
   UVP_COMBAT: `UVP_COMBAT.calcEscalationRisk(3).damageRiskPct === 45`,
   UVP_COMBAT_RESOLVER: `UVP_COMBAT_RESOLVER.resolveTurn({ attackerId: 'PLAYER', defenderId: 'NPC-004', techniqueId: 'TEC-001' }).result.physicalDamageApplied > 0`,
   UVP_CRAFT_ENGINE: `(() => { state.meta.hull = 60; const r = UVP_CRAFT_ENGINE.repairPart('hull'); return r.ok ? state.meta.hull > 60 : r.msg; })()`,
@@ -901,7 +903,8 @@ const READ_ONLY_API = {
   UVP_LIVING_WORLD: { milestoneGuardedIslands: 'leitura das ilhas de marco', adjustPlayerRep: 'muda a reputação numa prova isolada', crewClash: 'briga de bandos numa prova isolada' },
   UVP_ENGINES_V6: { selfAudit: 'conferência dos motores V6' },
   UVP_ALIASES: { resolveEngine: 'confere os nomes', resolvePillar: 'confere os nomes' },
-  UVP_UNIFIED_PANELS: { getActiveSegments: 'leitura da aba aberta', setSegment: 'troca de aba nas suítes' }
+  UVP_UNIFIED_PANELS: { getActiveSegments: 'leitura da aba aberta', setSegment: 'troca de aba nas suítes' },
+  UVP_CODEX_UNICO: { carregarDados: 'injeta o códex nas suítes, que rodam sem servidor' }
 };
 
 await t('ORF-01 função pública que ninguém chama só fica com motivo escrito', () => {

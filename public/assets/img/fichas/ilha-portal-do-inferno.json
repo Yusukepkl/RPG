@@ -3,7 +3,7 @@
     "id": "cidadela-da-fenda-rubra",
     "nome": "Cidadela da Fenda Rubra",
     "tipo": "ilha",
-    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar escuro mostrando muralhas pesadas de basalto negro erguidas ao redor de um redemoinho vertical aberto no meio da água. Brilho alaranjado e vermelho sobe do fundo do abismo sob guindastes altos de ferro que sustentam gaiolas fechadas de aço. Vapor espesso cruza o céu azul-preto de tempestade sem sol, sem pessoas em destaque.",
     "arquivo": null
   },
@@ -11,7 +11,7 @@
     "id": "forte-das-correntes-frias",
     "nome": "Forte das Correntes Frias (Anel de Quarentena Norte)",
     "tipo": "ilha",
-    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar gelado diante de três torres cinzentas de aço ligadas por correntes grossas que fecham um canal estreito de rocha escura. Holofotes amarelos cortam a neblina baixa iluminando placas de geada branca sobre pilares e amarras. O entardecer ártico pinta o céu de azul profundo e cinza metálico cortante, sem pessoas em destaque.",
     "arquivo": null
   },
@@ -19,7 +19,7 @@
     "id": "escolho-dos-sete-selos",
     "nome": "Escolho dos Sete Selos",
     "tipo": "ilha",
-    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar ácido aproximando-se de um escolho estreito onde sete pilares altos de pedra pálida sustentam cordas trançadas de papel esticadas ao vento. Um cais minúsculo de pedra molhada encosta na base onde só cabe um barco por vez. Nuvens baixas esverdeadas e azul-chumbo pesam sobre a espuma escura ao entardecer, sem pessoas em destaque.",
     "arquivo": null
   },
@@ -27,7 +27,7 @@
     "id": "ilhota-da-fornalha-solar",
     "nome": "Ilhota da Fornalha Solar (Bastião das Glicínias Negras)",
     "tipo": "ilha",
-    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar mostrando uma ilhota rochosa tomada por glicínias de cor roxo-escura quase preta ao redor de uma fornalha alta de tijolo. Chamas alaranjadas aquecem o topo sob nuvens pesadas de cinza que cobrem parte da encosta escarpada. O contraste quente do fogo ilumina a pedra úmida e o mar azul-escuro revolto, sem pessoas em destaque.",
     "arquivo": null
   },
@@ -35,7 +35,7 @@
     "id": "rocha-do-sino-de-cinza",
     "nome": "Rocha do Sino de Cinza",
     "tipo": "ilha",
-    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar cinzento avistando um monólito alto partido ao meio que abriga um templo sem teto sobre degraus cobertos de cinza fina. No vão aberto pende um grande sino rachado de ferro escuro parado sob a brisa fria. Um céu baixo cinza-azulado reflete pouca luz metálica sobre a água lisa do cais, sem pessoas em destaque.",
     "arquivo": null
   },
@@ -43,7 +43,7 @@
     "id": "plataforma-do-ferro-consagrado",
     "nome": "Plataforma do Ferro Consagrado (Penhasco da Mina)",
     "tipo": "ilha",
-    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar diante de um penhasco negro cortado por galerias profundas de minério de onde calhas largas de ferro descem até forjas na costa. Chamas vermelhas e fumaça quente saem das chaminés contra a parede lisa de rocha escura. No horizonte fechado brilha um reflexo rubro sobre ondas azul-petróleo, sem pessoas em destaque.",
     "arquivo": null
   },
@@ -51,7 +51,7 @@
     "id": "ilha-do-farol-de-sal-e-cera",
     "nome": "Ilha do Farol de Sal e Cera",
     "tipo": "ilha",
-    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar em direção a um cais escorregadio dominado por um farol alto revestido de crostas brancas de sal grosso e cera escorrida. O topo lança um feixe de luz âmbar turva sobre barracas baixas e arquivos úmidos junto à encosta. A noite úmida de mar fechado tinge o céu de azul-carvão e ocre sujo, sem pessoas em destaque.",
     "arquivo": null
   },
@@ -59,7 +59,7 @@
     "id": "recife-da-troca-proibida",
     "nome": "Recife da Troca Proibida",
     "tipo": "ilha",
-    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar cinzento mostrando recifes brancos de pedra calcinada e ossos marinhos cercando ruínas de prédios partidos pela metade. No cais exposto pela maré baixa restam círculos gastos de giz claro riscados nas lajes úmidas. O céu carregado em cinza-violeta deixa um ar seco de cinzas sobre a água parada, sem pessoas em destaque.",
     "arquivo": null
   },
@@ -67,7 +67,7 @@
     "id": "torre-do-trevo-rachado",
     "nome": "Torre do Trevo Rachado (Posto de Anti-Magia)",
     "tipo": "ilha",
-    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar aproximando-se de uma torre estreita de pedra clara levemente inclinada sobre a água escura, com bandeiras negras gastas batendo no topo. Ao pé da encosta abre-se um campo de treino cercado por troncos limpos partidos ao meio. A névoa clara ao entardecer contrasta com o céu azul-chumbo da fenda distante, sem pessoas em destaque.",
     "arquivo": null
   },
@@ -75,7 +75,7 @@
     "id": "cais-do-retorno-sem-nome",
     "nome": "Cais do Retorno Sem Nome (Rochedo da Descida Final)",
     "tipo": "ilha",
-    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar parado sobre um rochedo baixo e plano quase rente à água negra, usado como último cais antes da névoa do abismo. Atrás das amarras ergue-se um paredão coberto por centenas de placas pequenas de cobre oxidadas pregadas em fileiras. Um brilho vermelho tênue corta o horizonte azul-preto sob céu fechado, sem pessoas em destaque.",
     "arquivo": null
   }

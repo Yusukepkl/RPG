@@ -30,6 +30,8 @@ export interface NarrateRequestPayload {
   publicMysteries: string[];
   /** Mundo vivo em texto (tempo, gente, facções, boatos que chegaram), até 6 linhas de 160. Só cenário. */
   livingWorld: string[];
+  /** Trechos do códex único (docs/lore/codex) ligados à cena, até 4 de 600. Só fonte de lore, nunca segredo de mestre. */
+  codexLore: string[];
   localReputation: number;
   injuries: string[];
   hull: number;
@@ -150,6 +152,7 @@ export function validateNarrateRequest(
       publicHeadlines: sanitizeStringList(obj.publicHeadlines, 3, 140),
       publicMysteries: sanitizeStringList(obj.publicMysteries, 3, 100),
       livingWorld: sanitizeStringList(obj.livingWorld, 6, 160),
+      codexLore: sanitizeStringList(obj.codexLore, 4, 600),
       localReputation: clampInt(obj.localReputation, 0, -100, 100),
       injuries: sanitizeStringList(obj.injuries, 4, 80),
       hull: clampInt(obj.hull, 100, 0, 100),
@@ -180,6 +183,7 @@ export function buildNarrationPrompt(ctx: NarrateRequestPayload): {
     '3. NUNCA invente ou ressuscite NPCs fora da lista de NPCs vivos fornecida.',
     '4. Responda apenas em JSON válido com atmosphericParagraph (2-3 frases imersivas), captainLine (1 fala curta do capitão) e worldHook (1 frase de gancho do mundo vivo).',
     '5. mundoVivo descreve o mundo agora (tempo, gente, facções, boatos): use como cenário, sem contradizer e sem citar números.',
+    '6. loreDoCodex traz trechos do códex do mundo ligados à cena: trate como verdade do mundo, use só o que couber na cena e não cite códigos, ranks nem preços.',
     buildNarratorVoiceBlock(),
   ].join('\n');
 
@@ -202,6 +206,7 @@ export function buildNarrationPrompt(ctx: NarrateRequestPayload): {
     manchetesPublicas: ctx.publicHeadlines,
     misteriosPublicos: ctx.publicMysteries,
     mundoVivo: ctx.livingWorld,
+    loreDoCodex: ctx.codexLore,
     reputacaoLocal: ctx.localReputation,
     ferimentosAtivos: ctx.injuries,
     cascoPct: ctx.hull,

@@ -2433,8 +2433,13 @@
     sceneMarked: false,
     mundoTab: 'memorias',
     dossieTab: 'orgs',
-    mesaTab: 'agentes'
+    mesaTab: 'agentes',
+    unicoCat: 'todas',
+    unicoCult: 'Todas',
+    unicoQ: '',
+    unicoPage: 1
   };
+  let lastCodexEl = null;
 
   // Utilidades comuns: UVP_UTIL (módulo 01).
   const esc = UVP_UTIL.escHtml;
@@ -2493,6 +2498,7 @@
     const glCount = getMergedGlossary().length;
     return [
       { id: 'overview',  label: 'Visão Geral',         count: '' },
+      { id: 'unico',     label: 'Códex Único (tudo)',  count: (window.UVP_CODEX_UNICO && window.UVP_CODEX_UNICO.estado().total) || '' },
       { id: 'islands',   label: 'Ilhas e Rotas',       count: db.locations.length + islands.length },
       { id: 'people',    label: 'Personagens e NPCs',  count: coreChars.length + metOriginals.length },
       { id: 'bestiary',  label: 'Bestiário',           count: bestCount },
@@ -2568,6 +2574,12 @@
       .map(g => ({ kind: 'Glossário', id: g.term, title: g.term, meta: g.category, text: g.def }));
     if (gHits.length) groups.push({ cat: 'lore', title: 'Glossário Unificado', items: gHits.slice(0, 20) });
 
+    if (window.UVP_CODEX_UNICO) {
+      const uHits = window.UVP_CODEX_UNICO.buscar(rawQuery, { mar: sea === 'Todos' ? '' : sea, topK: 12 })
+        .map(h => ({ kind: 'Códex Único · ' + h.cat, id: h.id, title: h.nome, meta: [h.cultura, h.mar, h.rank].filter(Boolean).join(' · '), text: plainCodex(h.texto) }));
+      if (uHits.length) groups.push({ cat: 'unico', title: 'Códex Único (toda a lore)', items: uHits });
+    }
+
     if (window.UVP_VECTOR_MEMORY && typeof window.UVP_VECTOR_MEMORY.search === 'function') {
       const vecHits = window.UVP_VECTOR_MEMORY.search(rawQuery, {
         forGm: false,
@@ -2587,6 +2599,63 @@
     }
 
     return groups;
+  }
+
+  function plainCodex(t) { return String(t || '').replace(/\*\*/g, '').replace(/`/g, '').replace(/\s*\n\s*/g, ' ').trim(); }
+
+  const UNICO_CAT_LABELS = { todas: 'Todas as categorias', ilhas: 'Ilhas', personagens: 'Personagens', itens: 'Itens e relíquias', poderes: 'Poderes e técnicas', culturas: 'Culturas', bestiario: 'Bestiário', misterios: 'Mistérios', faccoes: 'Facções', tripulacoes: 'Tripulações', eventos: 'Eventos', mundo: 'Mundo' };
+  const UNICO_CULTURAS = ['Corsários (One Piece)', 'Clãs de Selos (Naruto)', 'Conventos de Barreiras (Jujutsu)', 'Reinos de Grimórios (Black Clover)', 'Dojôs da Lâmina Espiritual (Bleach)', 'Guildas de Caçadores (Hunter x Hunter)', 'Serras da Respiração (Demon Slayer)', 'Ilhas-Templo de Ki (Dragon Ball)', 'Fortalezas do Ferro Negro (Berserk)', 'Oficinas da Troca (Fullmetal Alchemist)', 'Atóis dos Despertos (X-Men / Marvel)', 'Portos de Detetives (DC / Vertigo)'];
+
+  /** Pede ao códex único as partes da categoria escolhida e redesenha quando chegarem. */
+  function loadUnicoThenRender() {
+    const cu = window.UVP_CODEX_UNICO;
+    if (!cu) return;
+    const filtro = ui.unicoCat === 'todas' ? null : { cats: [ui.unicoCat] };
+    const job = filtro ? cu.garantir(filtro) : cu.prepararCena();
+    Promise.resolve(job).then(() => {
+      if (ui.cat === 'unico' && lastCodexEl && lastCodexEl.isConnected) renderUnifiedCodex(lastCodexEl);
+    }).catch(err => { if (window.UVP && window.UVP.diag) window.UVP.diag.log('codex-unico-ui', err); });
+  }
+
+  function renderUnicoBody() {
+    const cu = window.UVP_CODEX_UNICO;
+    const st = cu ? cu.estado() : { disponivel: false, total: 0, categorias: {}, entradasCarregadas: 0 };
+    const cats = ['todas'].concat(Object.keys(st.categorias || {}));
+    const res = cu ? cu.listar({ cat: ui.unicoCat, cultura: ui.unicoCult === 'Todas' ? '' : ui.unicoCult, mar: ui.sea === 'Todos' ? '' : ui.sea, texto: ui.unicoQ, pagina: ui.unicoPage, porPagina: 24 }) : { total: 0, pagina: 1, paginas: 1, itens: [] };
+    const needLoad = cu && (!st.disponivel || (ui.unicoCat !== 'todas' ? res.total === 0 && !ui.unicoQ : st.entradasCarregadas === 0));
+    if (needLoad) setTimeout(loadUnicoThenRender, 0);
+    const head =
+      '<div class="uvp-hub-card mb-3 space-y-2">' +
+        '<div class="text-xs font-bold text-slate-100">Códex Único: toda a lore do mundo num lugar só</div>' +
+        '<div class="uvp-hub-meta">' + (st.disponivel ? (st.total + ' entradas no códex · ' + st.entradasCarregadas + ' carregadas agora') : 'O códex único carrega quando o jogo está aberto no servidor.') + '</div>' +
+        '<div class="flex flex-wrap gap-2">' +
+          '<select id="hub-unico-cat" aria-label="Categoria do códex único" class="px-2.5 py-1.5 rounded-md bg-slate-950 border border-slate-700 text-xs text-slate-100">' +
+            cats.map(c => '<option value="' + esc(c) + '" ' + (ui.unicoCat === c ? 'selected' : '') + '>' + esc(UNICO_CAT_LABELS[c] || c) + (st.categorias && st.categorias[c] ? ' (' + st.categorias[c] + ')' : '') + '</option>').join('') +
+          '</select>' +
+          '<select id="hub-unico-cult" aria-label="Cultura" class="px-2.5 py-1.5 rounded-md bg-slate-950 border border-slate-700 text-xs text-slate-100">' +
+            ['Todas'].concat(UNICO_CULTURAS).map(c => '<option ' + (ui.unicoCult === c ? 'selected' : '') + '>' + esc(c) + '</option>').join('') +
+          '</select>' +
+          '<input id="hub-unico-q" type="text" value="' + esc(ui.unicoQ) + '" aria-label="Buscar no códex único" placeholder="Buscar nome, lugar, poder..." class="flex-1 min-w-[160px] px-3 py-1.5 rounded-md bg-slate-950 border border-slate-700 text-xs text-slate-100">' +
+        '</div>' +
+      '</div>';
+    if (!res.itens.length) {
+      return head + '<div class="py-8 text-center text-xs text-slate-400">' + (needLoad ? 'Carregando o códex…' : 'Nada encontrado com esses filtros.') + '</div>';
+    }
+    return head +
+      '<div class="uvp-hub-meta mb-2">' + res.total + ' resultado(s) · página ' + res.pagina + ' de ' + res.paginas + '</div>' +
+      '<div class="grid sm:grid-cols-2 gap-2.5">' +
+        res.itens.map(it =>
+          '<div class="uvp-hub-card space-y-1">' +
+            '<div class="uvp-hub-meta">' + esc([UNICO_CAT_LABELS[it.cat] || it.cat, it.cultura, it.mar, it.rank].filter(Boolean).join(' · ')) + '</div>' +
+            '<div class="text-xs font-bold text-slate-100">' + esc(it.nome) + '</div>' +
+            '<div class="text-[11px] text-slate-300 line-clamp-4">' + esc(plainCodex(it.texto).slice(0, 420)) + '</div>' +
+          '</div>'
+        ).join('') +
+      '</div>' +
+      '<div class="flex justify-between mt-3">' +
+        '<button id="hub-unico-prev" class="uvp-hub-btn" ' + (res.pagina <= 1 ? 'disabled' : '') + '>Anterior</button>' +
+        '<button id="hub-unico-next" class="uvp-hub-btn" ' + (res.pagina >= res.paginas ? 'disabled' : '') + '>Próxima</button>' +
+      '</div>';
   }
 
   function renderCategoryBody() {
@@ -2623,6 +2692,8 @@
           '</div>'
         ).join('');
     }
+
+    if (ui.cat === 'unico') return renderUnicoBody();
 
     if (ui.cat === 'overview') {
       const cats = getCategories().filter(c => c.id !== 'overview');
@@ -3024,6 +3095,18 @@
     // Replace tab-codex cleanly so there is only 1 organized Códex view
     el.innerHTML = '';
     el.appendChild(root);
+    lastCodexEl = el;
+
+    const ucat = root.querySelector('#hub-unico-cat');
+    if (ucat) ucat.addEventListener('change', () => { ui.unicoCat = ucat.value; ui.unicoPage = 1; renderUnifiedCodex(el); });
+    const ucult = root.querySelector('#hub-unico-cult');
+    if (ucult) ucult.addEventListener('change', () => { ui.unicoCult = ucult.value; ui.unicoPage = 1; renderUnifiedCodex(el); });
+    const uq = root.querySelector('#hub-unico-q');
+    if (uq) uq.addEventListener('change', () => { ui.unicoQ = uq.value; ui.unicoPage = 1; renderUnifiedCodex(el); });
+    const uprev = root.querySelector('#hub-unico-prev');
+    if (uprev) uprev.addEventListener('click', () => { ui.unicoPage = Math.max(1, ui.unicoPage - 1); renderUnifiedCodex(el); });
+    const unext = root.querySelector('#hub-unico-next');
+    if (unext) unext.addEventListener('click', () => { ui.unicoPage += 1; renderUnifiedCodex(el); });
 
     root.querySelectorAll('[data-hub-cat]').forEach(b => b.addEventListener('click', () => {
       ui.cat = b.getAttribute('data-hub-cat');

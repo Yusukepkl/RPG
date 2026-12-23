@@ -762,7 +762,7 @@ function endArc1(sb) { run(sb, `state.enginesV6.arc1.status = 'concluido'; true`
 
 t('V4-01', 'Os modelos do jornal no código são a cópia do JSON da lore; todo ato aponta para tipos e facções que existem', () => {
   const sb = boot();
-  const json = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'docs', 'lore', 'jornal-e-cartazes.modelos.json'), 'utf8'));
+  const json = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'docs', 'lore', 'codex', 'mundo', 'jornal-e-cartazes.modelos.json'), 'utf8'));
   const r = run(sb, `(() => {
     const tipos = JOURNAL_MODELS.tipos.map(t => t.id);
     const deeds = Object.keys(DEED_TYPES).map(k => ({ k, tipo: DEED_TYPES[k].tipo, okTipo: DEED_TYPES[k].tipo === null || tipos.includes(DEED_TYPES[k].tipo), facs: Object.keys(DEED_TYPES[k].rep).every(f => FACTION_SHEETS.some(s => s.id === f)) }));

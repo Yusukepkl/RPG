@@ -978,7 +978,7 @@
   let _codexIndexDynSig = '';
   let _codexIndexBuildCount = 0;
 
-  // Camada dinâmica (Pacote A5; docs/lore/arcos-2-a-5-e-a-catastrofe.md, seção 7): o que nasce na
+  // Camada dinâmica (Pacote A5; docs/lore/codex/mundo/arcos-2-a-5-e-a-catastrofe.md, seção 7): o que nasce na
   // partida (arcos, conspirador, catástrofe, mistério) fica em state.codexDynamic, no formato do índice.
   // Os cartazes BNT são lidos do dono deles (enginesV6.living.posters), sem cópia.
   const CODEX_DYNAMIC_KINDS = Object.freeze(['ARC', 'NPC', 'EVT', 'MYS', 'ORG', 'PROP']);
@@ -4258,4 +4258,217 @@
 
   // ---------------------------------------------------------------------------
   // 5. PAINEL DE AUDITORIA CAUSAL & SAÚDE NA MESA DO MESTRE
+})();
+
+// =============================================================================
+// CÓDEX ÚNICO (docs/lore/codex → public/lore/codex)
+// Toda a lore do jogo num lugar só: ilhas, personagens, itens, poderes, culturas,
+// bestiário, mistérios, facções, tripulações e mundo. O arquivo é gerado por
+// scripts/codex/gerar-codex-json.mjs e lido aqui em partes (por mar e cultura),
+// para não pesar no celular. O texto marcado [mestre] nunca chega ao jogador
+// nem ao narrador público.
+// =============================================================================
+(function () {
+  'use strict';
+  const BASE = 'lore/codex/';
+  const STOP = new Set(['que', 'com', 'para', 'por', 'uma', 'dos', 'das', 'nos', 'nas', 'mas', 'sem', 'seu', 'sua', 'ele', 'ela', 'est', 'mais', 'como', 'quem', 'onde', 'tem', 'pelo', 'pela', 'num', 'numa', 'ser', 'foi', 'sao', 'nao', 'ate', 'entre', 'sobre', 'cada', 'este', 'esta', 'isso', 'jogo', 'fonte']);
+  const SEMPRE = ['bestiario', 'eventos', 'faccoes', 'misterios', 'mundo'];
+  const store = { indice: null, carregadas: new Set(), pendentes: new Map(), entradas: [], porId: new Map(), df: null, avgLen: 1, erro: '' };
+
+  function diag(e) {
+    try { if (window.UVP && window.UVP.diag && typeof window.UVP.diag.log === 'function') window.UVP.diag.log('codex-unico', e); }
+    catch (err) { store.erro = String(err && err.message || err); }
+  }
+  function podeBuscar() {
+    return typeof fetch === 'function' && typeof location !== 'undefined' && /^https?:$/.test(String(location.protocol || ''));
+  }
+  function norm(s) { return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); }
+  function tokens(s) { return norm(s).split(/[^a-z0-9]+/).filter(t => t.length > 2 && !STOP.has(t)); }
+  function plain(s) { return String(s || '').replace(/\*\*/g, '').replace(/`/g, '').replace(/\s*\n\s*/g, ' ').trim(); }
+
+  async function getJson(arq) {
+    const r = await fetch(BASE + arq, { cache: 'force-cache' });
+    if (!r.ok) throw new Error('Códex: ' + arq + ' respondeu ' + r.status);
+    return r.json();
+  }
+
+  function adicionar(list) {
+    for (const e of list) {
+      if (!e || !e.id || store.porId.has(e.id)) continue;
+      const t = tokens(e.nome + ' ' + e.nome + ' ' + e.texto + ' ' + (e.cultura || '') + ' ' + (e.mar || '') + ' ' + e.cat);
+      const tf = Object.create(null);
+      for (const k of t) tf[k] = (tf[k] || 0) + 1;
+      e._tf = tf;
+      e._len = t.length || 1;
+      store.entradas.push(e);
+      store.porId.set(e.id, e);
+    }
+    store.df = null;
+  }
+
+  /** Lê o índice do códex (lista de partes, contagens). Seguro chamar várias vezes. */
+  async function carregarIndice() {
+    if (store.indice) return store.indice;
+    if (!podeBuscar()) return null;
+    if (!store.pendentes.has('indice')) {
+      store.pendentes.set('indice', getJson('indice.json').then(i => { store.indice = i; return i; }).catch(e => { diag(e); store.erro = String(e.message || e); store.pendentes.delete('indice'); return null; }));
+    }
+    return store.pendentes.get('indice');
+  }
+
+  async function carregarParte(arquivo) {
+    if (store.carregadas.has(arquivo)) return true;
+    if (!store.pendentes.has(arquivo)) {
+      store.pendentes.set(arquivo, getJson(arquivo)
+        .then(list => { adicionar(Array.isArray(list) ? list : []); store.carregadas.add(arquivo); return true; })
+        .catch(e => { diag(e); store.pendentes.delete(arquivo); return false; }));
+    }
+    return store.pendentes.get(arquivo);
+  }
+
+  /** Carrega as partes que casam com o filtro: { cats, cultura, mar, arquivos }. */
+  async function garantir(filtro) {
+    const idx = await carregarIndice();
+    if (!idx) return 0;
+    const f = filtro || {};
+    const partes = (idx.partes || []).filter(p => {
+      if (f.arquivos && f.arquivos.includes(p.arquivo)) return true;
+      if (f.cats && !f.cats.includes(p.cat)) return false;
+      if (f.cultura && p.cultura && p.cultura !== f.cultura) return false;
+      if (f.mar && p.mar && p.mar !== f.mar) return false;
+      return !!(f.cats || f.cultura || f.mar);
+    });
+    await Promise.all(partes.map(p => carregarParte(p.arquivo)));
+    return partes.length;
+  }
+
+  function contextoDaCena(s) {
+    const st = s || (typeof state !== 'undefined' ? state : null) || {};
+    const isl = st.currentIsland || {};
+    return {
+      cultura: isl.culture || '',
+      mar: isl.sea || (st.meta && st.meta.startingSea) || 'East Blue',
+      local: isl.name || (st.meta && st.meta.location) || ''
+    };
+  }
+
+  /** Deixa pronto o que a cena atual pede: lore geral, a cultura e o mar da ilha. */
+  async function prepararCena(s) {
+    const ctx = contextoDaCena(s);
+    await carregarIndice();
+    if (!store.indice) return 0;
+    const pequenas = (store.indice.partes || []).filter(p => SEMPRE.includes(p.cat) || (p.cat === 'poderes' && !/jutsus|frutas/.test(p.arquivo)) || /bases|base-canonica|reliquias|antagonistas|sem-cultura|falas|rotas|mapa|lacos/.test(p.arquivo));
+    const daCena = (store.indice.partes || []).filter(p => !/jutsus/.test(p.arquivo) && ((ctx.cultura && p.cultura === ctx.cultura) || (ctx.mar && p.mar === ctx.mar && (p.cat === 'ilhas' || p.cat === 'tripulacoes'))));
+    await Promise.all(pequenas.concat(daCena).map(p => carregarParte(p.arquivo)));
+    return store.entradas.length;
+  }
+
+  function prepararDf() {
+    if (store.df) return;
+    const df = Object.create(null);
+    let soma = 0;
+    for (const e of store.entradas) { soma += e._len; for (const k in e._tf) df[k] = (df[k] || 0) + 1; }
+    store.df = df;
+    store.avgLen = store.entradas.length ? soma / store.entradas.length : 1;
+  }
+
+  /**
+   * Busca nas partes já carregadas (BM25). opções: { cats, cultura, mar, topK, mestre }.
+   * Sem mestre: true, o texto de mestre nunca sai daqui.
+   */
+  function buscar(q, opcoes) {
+    const o = opcoes || {};
+    const qt = [...new Set(tokens(q))];
+    if (!qt.length || !store.entradas.length) return [];
+    prepararDf();
+    const N = store.entradas.length;
+    const k1 = 1.3; const b = 0.72;
+    const out = [];
+    for (const e of store.entradas) {
+      if (o.cats && !o.cats.includes(e.cat)) continue;
+      let sc = 0;
+      for (const k of qt) {
+        const tf = e._tf[k];
+        if (!tf) continue;
+        const idf = Math.log(1 + (N - store.df[k] + 0.5) / (store.df[k] + 0.5));
+        sc += idf * ((tf * (k1 + 1)) / (tf + k1 * (1 - b + b * (e._len / store.avgLen))));
+      }
+      if (sc <= 0) continue;
+      if (o.cultura && e.cultura === o.cultura) sc *= 1.25;
+      if (o.mar && e.mar === o.mar) sc *= 1.2;
+      if (e.nota) sc *= 0.8;
+      out.push({ e, sc });
+    }
+    out.sort((a, c) => c.sc - a.sc);
+    return out.slice(0, Number(o.topK || 8)).map(({ e, sc }) => {
+      const r = { id: e.id, nome: e.nome, cat: e.cat, cultura: e.cultura || '', mar: e.mar || '', rank: e.rank || '', texto: e.texto, score: Number(sc.toFixed(3)) };
+      if (o.mestre && e.mestre) r.mestre = e.mestre;
+      return r;
+    });
+  }
+
+  /** Trechos curtos (até 600 caracteres) para o narrador, ligados à cena atual. Nunca traz texto de mestre. */
+  function trechosParaCena(s, topK) {
+    const st = s || (typeof state !== 'undefined' ? state : null) || {};
+    const ctx = contextoDaCena(st);
+    const quest = (st.quests || []).find(x => x && x.status === 'ativa');
+    const npcs = (st.npcs || []).slice(0, 4).map(n => n && n.name).filter(Boolean).join(' ');
+    const scene = st.currentScene ? [st.currentScene.title, st.currentScene.premise].filter(Boolean).join(' ') : '';
+    const q = [ctx.local, ctx.mar, ctx.cultura, quest ? quest.title : '', npcs, scene].filter(Boolean).join(' ');
+    return buscar(q, { cultura: ctx.cultura, mar: ctx.mar, topK: Number(topK || 4) })
+      .map(h => (h.nome + ': ' + plain(h.texto)).slice(0, 600))
+      .filter(t => t.length > 20);
+  }
+
+  /** Lista para a tela do códex: { cat, texto, cultura, mar, pagina, porPagina }. Só o que já foi carregado. */
+  function listar(opcoes) {
+    const o = opcoes || {};
+    const porPagina = Number(o.porPagina || 30);
+    let base;
+    if (o.texto && o.texto.trim()) {
+      base = buscar(o.texto, { cats: o.cat && o.cat !== 'todas' ? [o.cat] : null, cultura: o.cultura, mar: o.mar, topK: 400 })
+        .map(h => store.porId.get(h.id));
+    } else {
+      base = store.entradas.filter(e => (!o.cat || o.cat === 'todas' || e.cat === o.cat) && (!o.cultura || e.cultura === o.cultura) && (!o.mar || !e.mar || e.mar === o.mar));
+    }
+    const total = base.length;
+    const pagina = Math.max(1, Number(o.pagina || 1));
+    const itens = base.slice((pagina - 1) * porPagina, pagina * porPagina)
+      .map(e => ({ id: e.id, nome: e.nome, cat: e.cat, cultura: e.cultura || '', mar: e.mar || '', rank: e.rank || '', texto: e.texto }));
+    return { total, pagina, paginas: Math.max(1, Math.ceil(total / porPagina)), itens };
+  }
+
+  function obter(id) {
+    const e = store.porId.get(id);
+    return e ? { id: e.id, nome: e.nome, cat: e.cat, cultura: e.cultura || '', mar: e.mar || '', rank: e.rank || '', dados: e.dados || {}, texto: e.texto } : null;
+  }
+
+  function estado() {
+    const idx = store.indice;
+    return {
+      disponivel: !!idx,
+      total: idx ? idx.total : 0,
+      categorias: idx ? Object.fromEntries(Object.entries(idx.categorias).map(([k, v]) => [k, v.entradas])) : {},
+      partes: idx ? (idx.partes || []).length : 0,
+      partesCarregadas: store.carregadas.size,
+      entradasCarregadas: store.entradas.length,
+      erro: store.erro
+    };
+  }
+
+  /** Para testes e ferramentas: injeta entradas já lidas (mesmo formato do JSON gerado). */
+  function carregarDados(indice, listas) {
+    if (indice) store.indice = indice;
+    for (const l of [].concat(listas || [])) adicionar(Array.isArray(l) ? l : []);
+    return store.entradas.length;
+  }
+
+  window.UVP_CODEX_UNICO = Object.freeze({
+    version: '1.0.0',
+    carregarIndice, garantir, prepararCena, buscar, trechosParaCena, listar, obter, estado, carregarDados
+  });
+
+  if (podeBuscar()) {
+    prepararCena().catch(diag);
+  }
 })();

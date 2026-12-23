@@ -3,7 +3,7 @@
     "id": "leorio-paradinight",
     "nome": "Leorio Paradinight",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/guildas-de-cacadores.md",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
     "aparencia": "Jovem alto e magro de pele clara, cabelo preto curto espetado para trás, barba rala incipiente e óculos escuros pequenos redondos. Veste terno azul-escuro simples sobre camisa clara com gravata discreta e bate uma maleta preta gasta de médico na mesa com expressão exasperada. Ao fundo, uma clínica simples de madeira clara com janelas abertas e frascos de ervas na prateleira.",
     "arquivo": null
   },
@@ -11,7 +11,7 @@
     "id": "wing",
     "nome": "Wing",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/guildas-de-cacadores.md",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
     "aparencia": "Homem adulto de porte comum e pele clara, cabelo preto desalinhado, óculos grandes de aro grosso e canto da camisa sempre para fora da calça. Veste camisa clara simples de mangas arregaçadas sobre calça escura de alfaiataria, ajustando os óculos com paciência severa. Ao fundo, uma biblioteca tranquila com mesas baixas de madeira e xícaras de chá fumegantes.",
     "arquivo": null
   },
@@ -19,7 +19,7 @@
     "id": "gon-freecss",
     "nome": "Gon Freecss",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/guildas-de-cacadores.md",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
     "aparencia": "Garoto jovem e ágil de pele bronzeada clara, grandes olhos castanho-dourados curiosos e cabelo preto espetado para cima com pontas esverdeadas. Veste jaqueta verde simples com bordas claras sobre camiseta e calção curto verde com botas leves, inclinando a cabeça enquanto fareja o vento. Ao fundo, uma trilha verde de ilha tropical junto a um porto ensolarado.",
     "arquivo": null
   },
@@ -27,7 +27,7 @@
     "id": "killua-zoldyck",
     "nome": "Killua Zoldyck",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/guildas-de-cacadores.md",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
     "aparencia": "Garoto esguio de pele muito clara, olhos azuis afiados e cabelo branco prateado bagunçado e espetado. Veste camiseta clara larga de manga curta sob camisa azul-escura com calção comprido solto, mantendo as duas mãos enfiadas nos bolsos num sorriso de canto despreocupado. Ao fundo, uma rua de porto movimentada cheia de barracas coloridas sob sol limpo da manhã.",
     "arquivo": null
   },
@@ -35,7 +35,7 @@
     "id": "kurapika",
     "nome": "Kurapika",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/guildas-de-cacadores.md",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
     "aparencia": "Adolescente esguio de pele muito clara, olhos castanhos calmos, cabelo loiro liso até o queixo e pequeno brinco alongado numa orelha. Veste túnica azul de bordas douradas sobre camisa branca simples de gola fechada, fechando a mão direita com finas correntes metálicas escorrendo discretamente sob a manga. Ao fundo, um salão alto de pedra cinzenta com janelas para garoa fina.",
     "arquivo": null
   },
@@ -43,7 +43,7 @@
     "id": "feitan-portor",
     "nome": "Feitan Portor",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/guildas-de-cacadores.md",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
     "aparencia": "Jovem baixo e magro de pele clara, cabelo preto bagunçado de franja comprida cobrindo parte da testa e olhos frios apertados. Veste casaco escuro de gola muito alta puxada sobre a boca e gira com calma um guarda-chuva preto fechado apoiado no ombro. Ao fundo, um armazém abandonado de tijolos escuros com caixas empoeiradas iluminadas por fresta alta.",
     "arquivo": null
   },
@@ -51,7 +51,7 @@
     "id": "biscuit-krueger",
     "nome": "Biscuit Krueger",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/guildas-de-cacadores.md",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
     "aparencia": "Garota baixa de pele clara e postura exigente, olhos violeta atentos e cabelo loiro preso em dois longos cachos espiralados dos lados com laços claros. Veste vestido rosa claro modesto de gola redonda e mangas curtas bufantes, ajeitando um laço enquanto avalia o horizonte com olhar afiado. Ao fundo, um pátio ensolarado cheio de bancas de joias e pedras coloridas.",
     "arquivo": null
   },
@@ -59,7 +59,7 @@
     "id": "hisoka-morow",
     "nome": "Hisoka Morow",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/guildas-de-cacadores.md",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
     "aparencia": "Homem muito alto e esguio de pele clara pálida, cabelo ruivo-claro penteado para trás, sorriso largo afetado e pequenas marcas geométricas de estrela e gota abaixo dos olhos. Veste traje claro e vinho de gola alta com ombreiras curvas, embaralhando cartas de baralho com uma única mão. Ao fundo, uma sala de apostas iluminada por luzes douradas quentes.",
     "arquivo": null
   },
@@ -67,7 +67,7 @@
     "id": "silva-zoldyck",
     "nome": "Silva Zoldyck",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/guildas-de-cacadores.md",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
     "aparencia": "Homem adulto imenso e extremamente musculoso de pele clara, olhos azuis penetrantes e cabelos prateados longos e volumosos soltos até as costas. Veste túnica escura sem mangas sobre calça larga clara com faixas escuras nos antebraços, cruzando os braços largos de postura imóvel. Ao fundo, os portões pesados de ferro cinzento em meio a floresta alta de neblina fria.",
     "arquivo": null
   },
@@ -75,7 +75,7 @@
     "id": "chrollo-lucilfer",
     "nome": "Chrollo Lucilfer",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/guildas-de-cacadores.md",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
     "aparencia": "Homem jovem magro de pele clara, olhos escuros calmos, cabelo preto liso penteado para trás e pequeno adorno metálico nas orelhas. Veste casaco longo preto de gola alta peluda clara e segura um livro grosso fechado de capa simples enquanto apoia o queixo nos dedos. Ao fundo, um salão amplo de colunas antigas com janelas altas de fim de tarde.",
     "arquivo": null
   },
@@ -83,7 +83,7 @@
     "id": "ging-freecss",
     "nome": "Ging Freecss",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/guildas-de-cacadores.md",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
     "aparencia": "Homem adulto de porte médio e pele bronzeada, cabelo castanho bagunçado saindo sob um pano branco enrolado na cabeça e barba curta desleixada. Veste camisa clara solta sob capa de viagem marrom com bolsa a tiracolo, rindo despreocupado como quem já sabe o caminho. Ao fundo, o topo ventoso de uma colina verde mirando o mar aberto.",
     "arquivo": null
   },
@@ -91,7 +91,7 @@
     "id": "isaac-netero",
     "nome": "Isaac Netero",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/guildas-de-cacadores.md",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
     "aparencia": "Homem muito idoso e magro de pele clara marcada pelo tempo, cabeça raspada com tufo branco preso atrás, sobrancelhas longas, barba comprida branca e bigode fino. Veste camisa clara simples de mangas curtas de treino com calça larga escura, coçando a barba e juntando as palmas num cumprimento rápido. Ao fundo, um pátio de pedras claras no alto das nuvens.",
     "arquivo": null
   }

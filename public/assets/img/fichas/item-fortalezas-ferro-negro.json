@@ -3,7 +3,7 @@
     "id": "machado-curto-de-ferro-salgado",
     "nome": "Machado Curto de Ferro Salgado",
     "tipo": "item",
-    "fonte": "docs/lore/textos/itens-culturas/fortalezas-ferro-negro.md",
+    "fonte": "docs/lore/codex/itens/culturas/fortalezas-ferro-negro.md",
     "aparencia": "Machado curto e maciço visto inteiro na diagonal, com cabeça de ferro cinza-escuro marcada por manchas esbranquiçadas de sal seco no dorso e fio gasto afiado. Cabo reto de freixo claro escurecido perto da empunhadura com tira simples de couro no fim. Repousa sozinho sobre madeira escura sob luz fria lateral.",
     "arquivo": null
   },
@@ -11,7 +11,7 @@
     "id": "escudo-de-placa-fria-de-muralha",
     "nome": "Escudo de Placa Fria de Muralha",
     "tipo": "item",
-    "fonte": "docs/lore/textos/itens-culturas/fortalezas-ferro-negro.md",
+    "fonte": "docs/lore/codex/itens/culturas/fortalezas-ferro-negro.md",
     "aparencia": "Escudo retangular robusto de ferro fosco cinza-chumbo cheio de amassados pequenos e arranhões antigos, visto em três quartos apoiado em pranchas escuras. Borda rebitada espessa e detalhe de correias grossas de couro tratado atrás da lateral. Sem brasão nem letras. Iluminação quente suave contrastando com o aço frio.",
     "arquivo": null
   },
@@ -19,7 +19,7 @@
     "id": "furador-de-couro-de-geraldo",
     "nome": "Furador de Couro de Geraldo",
     "tipo": "item",
-    "fonte": "docs/lore/textos/itens-culturas/fortalezas-ferro-negro.md",
+    "fonte": "docs/lore/codex/itens/culturas/fortalezas-ferro-negro.md",
     "aparencia": "Sovela curta e firme de aço brilhante com haste de ponta quadrada fina encaixada em cabo anatômico liso de chifre escuro com dois pequenos entalhes laterais. Anel metálico simples na base do cabo. Objeto inteiro e sozinho sobre pergaminho envelhecido e madeira escura sob luz quente de oficina.",
     "arquivo": null
   },
@@ -27,7 +27,7 @@
     "id": "lampiao-de-prova-de-ar",
     "nome": "Lampião de Prova de Ar",
     "tipo": "item",
-    "fonte": "docs/lore/textos/itens-culturas/fortalezas-ferro-negro.md",
+    "fonte": "docs/lore/codex/itens/culturas/fortalezas-ferro-negro.md",
     "aparencia": "Lampião baixo e compacto de cobre envelhecido e ferro preto, cercado por tela cilíndrica metálica fina escurecida de fuligem limpa. No interior brilha uma chama miúda de tom azul-pálido delicado. Alça superior simples sem gravações nem letras. Repousa inteiro sobre madeira escura sob iluminação ambiente baixa.",
     "arquivo": null
   },
@@ -35,7 +35,7 @@
     "id": "kit-de-sutura-de-vanda",
     "nome": "Kit de Sutura de Vanda",
     "tipo": "item",
-    "fonte": "docs/lore/textos/itens-culturas/fortalezas-ferro-negro.md",
+    "fonte": "docs/lore/codex/itens/culturas/fortalezas-ferro-negro.md",
     "aparencia": "Rolo aberto de linho branco grosso sobre madeira escura, amarrado com tira solta de couro marrom, exibindo duas agulhas curvas limpas, rolo de fio branco resistente e pequeno frasco de vidro transparente sem rótulo. Visual limpo e prático sem escrita. Iluminação lateral morna e clara.",
     "arquivo": null
   },
@@ -43,7 +43,7 @@
     "id": "racao-defumada-de-inverno",
     "nome": "Ração Defumada de Inverno",
     "tipo": "item",
-    "fonte": "docs/lore/textos/itens-culturas/fortalezas-ferro-negro.md",
+    "fonte": "docs/lore/codex/itens/culturas/fortalezas-ferro-negro.md",
     "aparencia": "Três tiras escuras, secas e grossas de carne salgada defumada apoiadas sobre papel encerado pardo aberto parcialmente e barbante cru ao lado. Superfície rugosa e firme com leve brilho seco de sal, sem marcas nem texto. Objeto inteiro centralizado sobre madeira escura sob luz quente.",
     "arquivo": null
   },
@@ -51,7 +51,7 @@
     "id": "corrente-de-lastro-de-carvalho-e-ferro",
     "nome": "Corrente de Lastro de Carvalho e Ferro",
     "tipo": "item",
-    "fonte": "docs/lore/textos/itens-culturas/fortalezas-ferro-negro.md",
+    "fonte": "docs/lore/codex/itens/culturas/fortalezas-ferro-negro.md",
     "aparencia": "Segmento enrolado de corrente pesada de ferro negro com elos largos espessos, intercalada por travas grossas retangulares de madeira escura de carvalho presas com pinos de aço. Textura áspera e sólida, sem inscrições. Repousa inteira sobre tábuas escuras de convés sob iluminação lateral suave.",
     "arquivo": null
   },
@@ -59,7 +59,7 @@
     "id": "estandarte-de-aco-consagrado-da-fenda",
     "nome": "Estandarte de Aço Consagrado da Fenda",
     "tipo": "item",
-    "fonte": "docs/lore/textos/itens-culturas/fortalezas-ferro-negro.md",
+    "fonte": "docs/lore/codex/itens/culturas/fortalezas-ferro-negro.md",
     "aparencia": "Haste longa e maciça de ferro escurecido vista inteira na diagonal, trazendo preso na ponta um pano cinza de tecido grosso com bordas rasgadas pelo vento e manchas secas de crosta branca de sal antigo. Sem emblema nem letras. Repousa sozinho sobre tábuas escuras sob luz fria lateral.",
     "arquivo": null
   }

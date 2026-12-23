@@ -7661,7 +7661,7 @@
   // ---------------------------------------------------------------------------
   // ARCOS 2 A 5, CATÁSTROFE E SUPERNOVAS (UVP_ARCS) — Pacote A5
   // ---------------------------------------------------------------------------
-  // docs/lore/arcos-2-a-5-e-a-catastrofe.md; dados e contas puras no módulo 02 (ARC_*). Os arcos 2 a 4
+  // docs/lore/codex/mundo/arcos-2-a-5-e-a-catastrofe.md; dados e contas puras no módulo 02 (ARC_*). Os arcos 2 a 4
   // são livres: o diretor planta sementes e nunca trava nem empurra. O arco 5 é fixo no que acontece
   // (C1 a C8) e livre em onde, quando e como: quem sai do caminho não é puxado de volta, o mundo segue
   // sem ele e a notícia o alcança. A forma das sementes e dos marcos vem da fama do bando (ARC_PATHS). Estado em enginesV6.arcs. Escrita só em transação;

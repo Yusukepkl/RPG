@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Mapa de One Piece e dificuldade por região (REGION_DIFFICULTY, módulo 01).
-// Confere as faixas de rank de cada região, as ilhas das 12 tradições (docs/lore/mapa-e-ilhas.md),
+// Confere as faixas de rank de cada região, as ilhas das 12 tradições (docs/lore/codex/ilhas/mapa-e-ilhas.md),
 // a Ilha dos Homens-Peixe e o Inferno como lugares, as rotas novas e a migração dos nomes antigos de cultura.
 import fs from 'node:fs';
 import path from 'node:path';

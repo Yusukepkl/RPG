@@ -6,7 +6,7 @@ Execução nativa, em etapas, na branch empilhada sobre o PR 7 (o Jhon aprovou o
 
 **Arquitetura:** dados e contas puras no módulo 02; camada dinâmica do códex no 12; diretor `UVP_ARCS` no 11, no mesmo molde do `UVP_ARC1`; opções e ações da cena no 07; telas em 08 e 09 só leem. Tudo sai da semente da campanha.
 
-**Spec:** `docs/lore/arcos-2-a-5-e-a-catastrofe.md` (as seções citadas abaixo são dela).
+**Spec:** `docs/lore/codex/mundo/arcos-2-a-5-e-a-catastrofe.md` (as seções citadas abaixo são dela).
 
 ## Regras globais
 - Toda escrita em transação; a IA só recebe texto público e só devolve prosa.

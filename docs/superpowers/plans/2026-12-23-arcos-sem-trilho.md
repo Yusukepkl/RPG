@@ -6,7 +6,7 @@ Execução nativa, em etapas, na branch `jhonatan/project-thread-xpu80e` (saída
 
 **Arquitetura:** nenhum motor novo. Dados e contas puras em 02, `UVP_ARC1` e `UVP_ARCS` em 11, opções em 07, cartões em 08, regra de voz do narrador no servidor.
 
-**Spec:** regra 5 do Jhon (2026-12-20); `docs/lore/arcos-2-a-5-e-a-catastrofe.md`; ADR-0004.
+**Spec:** regra 5 do Jhon (2026-12-20); `docs/lore/codex/mundo/arcos-2-a-5-e-a-catastrofe.md`; ADR-0004.
 
 ## O que ainda é trilho hoje
 1. Arco 1: não dá para sair do mar inicial (`ARC1_ACTIVE`), e só a luta tira o antagonista. Ele é oferecido até em outra ilha.

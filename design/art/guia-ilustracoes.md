@@ -36,7 +36,7 @@ Antes da imagem vem a ficha. Ela garante que o mesmo personagem saia igual da pr
 | `id` | Nome em `kebab-case`, sem acento, igual ao nome do arquivo |
 | `nome` | Nome exato do documento de origem |
 | `tipo` | `personagem`, `pessoa`, `ilha` ou `item` |
-| `fonte` | Arquivo de onde veio (exemplo: `docs/lore/textos/pessoas-culturas/corsarios.md`) |
+| `fonte` | Arquivo de onde veio (exemplo: `docs/lore/codex/personagens/corsarios.md`) |
 | `aparencia` | 40 a 70 palavras com o que se vê, sem nome próprio, rank nem história |
 | `arquivo` | Caminho da imagem a partir de `public/`, ou `null` se ainda não saiu |
 

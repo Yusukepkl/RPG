@@ -1,0 +1,3778 @@
+# Ilhas: Grand Line
+
+### Resumo da história das ilhas
+- Reúne o passado das dez ilhas da Grand Line (Paraíso) na ordem exata de `docs/lore/atlas-100-ilhas.md`.
+- Cobre bibliotecas de escarpa, atóis silenciosos, refúgios de raiz, portos navais, dunas, estaleiros e mangues.
+- Cada porto do Paraíso reúne fundação, dois marcos de gerações passadas, marca física, divergência e ditado.
+- Alinha-se às fichas do atlas sem alterar nomes, tradições nem autoridades da Grand Line.
+- Mostra como a primeira metade da rota mistura comércio pesado, refúgios discretos e escolas rígidas.
+- Não antecipa segredos dos arcos 2 a 5; rumores antigos sobre o mundo ficam só como boato local.
+- Segue o mundo único do Paraíso, sem anos numéricos nem termos técnicos de mesa.
+- Textos de até 150 palavras preparados para a IA narradora puxar passado vivo em cada ilha.
+- Traz marcas visíveis e frases curtas prontas para cenas de doca, ponte e estalagem.
+- Compõe o arquivo 5 de 10 da coleção regional `docs/lore/textos/historia-ilhas/`.
+
+## GL-001 — Canal do Temporal Eterno
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: nen · tipo de ilha: qg_marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Quartel-General da Marinha (alta patente e defesa pesada)
+**Economia:** Recompensas, leilões e venda de informação
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Canal do Temporal Eterno (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
+**Boato:** Conversa de cais em Canal do Temporal Eterno (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-002 — Planalto do Vulcão Misterioso
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: neutra · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Treino, peregrinos e apostas do torneio
+**Conflito atual:** O torneio foi comprado por um nobre ou por um bando.
+**História:** Planalto do Vulcão Misterioso (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
+**Boato:** Conversa de cais em Planalto do Vulcão Misterioso (Grand Line): O torneio foi comprado por um nobre ou por um bando.
+
+## GL-003 — Monte da Névoa Sagrado
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: ferro_negro · tipo de ilha: neutra · postura: desconhecida · fonte: jogo`
+**Autoridade:** Senhor da guerra ou companhia mercenária
+**Economia:** Peixe seco, sal marinho e cordame grosso
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Monte da Névoa Sagrado (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Fortalezas do Ferro Negro (Berserk): Muralhas, campo de batalha e mercenários em todo canto.
+**Boato:** Conversa de cais em Monte da Névoa Sagrado (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-004 — Pico do Falcão Pacífico
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: mana · tipo de ilha: neutra · postura: hostil · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Livros, pedras de mana e serviço de cavaleiros
+**Conflito atual:** Plebeus sem magia são desprezados e falam em rebelião.
+**História:** Pico do Falcão Pacífico (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
+**Boato:** Conversa de cais em Pico do Falcão Pacífico (Grand Line): Plebeus sem magia são desprezados e falam em rebelião.
+
+## GL-005 — Porto do Vagalume Feroz
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Mestre do templo
+**Economia:** Treino, peregrinos e apostas do torneio
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Porto do Vagalume Feroz (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
+**Boato:** Conversa de cais em Porto do Vagalume Feroz (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-006 — Passagem do Faroleiro Cinzenta
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: nen · tipo de ilha: neutra · postura: desconfiada · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Tecidos impermeáveis, velas de reserva e alcatrão
+**Conflito atual:** Uma caçada valiosa está atraindo gente perigosa.
+**História:** Passagem do Faroleiro Cinzenta (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
+**Boato:** Conversa de cais em Passagem do Faroleiro Cinzenta (Grand Line): Uma caçada valiosa está atraindo gente perigosa.
+
+## GL-007 — Praia do Ouro Velho Luminosa
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · fonte: jogo`
+**Autoridade:** Governo ou bando hostil a piratas forasteiros
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Praia do Ouro Velho Luminosa (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Praia do Ouro Velho Luminosa (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-008 — Garganta do Trovão Velha
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: nen · tipo de ilha: sem_lei · postura: desconhecida · fonte: jogo`
+**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
+**Economia:** Recompensas, leilões e venda de informação
+**Conflito atual:** Uma caçada valiosa está atraindo gente perigosa.
+**História:** Garganta do Trovão Velha (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
+**Boato:** Conversa de cais em Garganta do Trovão Velha (Grand Line): Uma caçada valiosa está atraindo gente perigosa.
+
+## GL-009 — Escarpada da Serpente Alta
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: mana · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Ervas medicinais, chá amargo e conservas de viagem
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Escarpada da Serpente Alta (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
+**Boato:** Conversa de cais em Escarpada da Serpente Alta (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-010 — Cais do Coral Branco
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: mana · tipo de ilha: aliada · postura: aliada · fonte: jogo`
+**Autoridade:** Liderança local aberta a acordo e abrigo discreto
+**Economia:** Livros, pedras de mana e serviço de cavaleiros
+**Conflito atual:** Plebeus sem magia são desprezados e falam em rebelião.
+**História:** Cais do Coral Branco (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
+**Boato:** Conversa de cais em Cais do Coral Branco (Grand Line): Plebeus sem magia são desprezados e falam em rebelião.
+
+## GL-011 — Enseada do Horizonte Negra
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · fonte: jogo`
+**Autoridade:** Posto da Marinha ou conselho mercante
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Enseada do Horizonte Negra (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Enseada do Horizonte Negra (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-012 — Cabo da Calmaria Perdido
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: neutra · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Grãos, água potável filtrada e suprimento naval
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Cabo da Calmaria Perdido (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Cabo da Calmaria Perdido (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-013 — Cidadela da Fenda Rubra
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 6 · tier: S · região: Portal do Inferno · zona: Portal do Inferno · tradição: ferro_negro · tipo de ilha: hostil · postura: hostil · local: LOC-007 · fonte: jogo · local da base: LOC-007`
+**Autoridade:** Sentinelas do Ferro Negro, feiticeiros de barreira e caçadores de demônios
+**Economia:** Suprimentos selados e aço consagrado
+**Conflito atual:** Os anéis de ferro negro que selam a fenda estão rachando.
+**História:** Cidadela da Fenda Rubra (Grand Line) é a única ilha-portal conhecida para o Inferno (Fenda Profunda). Tradição Fortalezas do Ferro Negro (Berserk): Muralhas, campo de batalha e mercenários em todo canto. Atravessar sem preparo significa morte quase certa.
+**Boato:** Conversa de cais em Cidadela da Fenda Rubra (Grand Line): Os anéis de ferro negro que selam a fenda estão rachando.
+**Resumo:** Cone truncado de obsidiana e basalto; no centro, uma fenda vertical de luz rubra pulsante selada por anéis de ferro negro.
+**Clima:** Árido quente, céu avermelhado ao entardecer e rajadas secas carregando cinza escura.
+**População:** ~1.400 guardiões, escribas e ferreiros de selo (zero civis turistas).
+**cultura:** Vigilância ascética, turnos rígidos de silêncio e proibição de curiosidade sem autorização.
+**authorities:** Comandante-Vigia Íris Monteiro (NPC-012).
+**Lore ligada:** GL-013
+**Nome:** Cidadela da Fenda Rubra (expansão direta da canônica GL-013 — Ilha-Portal da Fenda Rubra)
+**Localização:** Ponto isolado da Grand Line fora das rotas comerciais oficiais, marcada como "vulcão instável" nos mapas do Governo Mundial.
+**Dimensões aproximadas:** 11 km × 11 km em cratera cercada por recifes de obsidiana.
+**Clima:** Árido quente, céu avermelhado ao entardecer e rajadas secas carregando cinza escura.
+**Geografia:** Cone truncado de obsidiana e basalto; no centro, uma fenda vertical de luz rubra pulsante selada por anéis de ferro negro.
+**Ecossistema:** Extremo e estéril fora das cisternas artificiais.
+**Fauna:** Escorpiões de cinza e aves carniceiras que nunca atravessam o perímetro interno da cratera.
+**Flora:** Quase inexistente (musgo resistente ao calor nas sombras das muralhas).
+**Recursos naturais:** Obsidiana densa, ferro negro vulcânico e enxofre cristalizado.
+**Recursos econômicos:** Nenhum comércio público; mantida por fundos secretos e tributos antigos de tratados.
+**População:** ~1.400 guardiões, escribas e ferreiros de selo (zero civis turistas).
+**Civilização predominante:** Fortalezas do Ferro Negro (Berserk). Sentinelas de aço consagrado guardam a única porta para o Inferno.
+**Cultura:** Vigilância ascética, turnos rígidos de silêncio e proibição de curiosidade sem autorização.
+**Costumes:** Toda ferramenta usada perto da fenda é numerada e pesada antes e depois de cada turno.
+**Arquitetura:** Fortificações concêntricas de basalto sem janelas externas e correntes pesadas ligando pilares de ferro negro.
+**Religião:** Doutrina da Cinza Medida (ramo militarizado).
+**Idiomas / particularidades linguísticas:** Código numérico curto para relatar vibrações da fenda ("Pulso Zero", "Sino Três").
+**Estrutura política:** Comando da Ordem dos Guardiões da Cinza (ORG-004).
+**Governo:** Fortificação de quarentena autônoma.
+**Autoridades:** Comandante-Vigia Íris Monteiro (NPC-012).
+**Forças militares:** 500 sentinelas veteranos, barreiras de camada tripla e artilharia de ferro negro.
+**Organizações presentes:** ORG-004 (e observadores raros da Marinha em nível de Almirantado).
+**Comércio:** Inexistente — abastecimento feito por comboio trimestral selado.
+**Atividades ilegais:** Traficantes tentam subornar marinheiros de apoio para contrabandear fragmentos de obsidiana da fenda.
+**Problemas sociais:** Exaustão psicológica severa dos sentinelas após O Silêncio das Três Luas (recentemente).
+**Conflitos internos:** Parte da guarda quer pedir reforço público aos reinos vizinhos; a liderança teme que isso atraia piratas e ambiciosos até o portal.
+**Ameaças externas:** Incursões de fanáticos e expedições de alto nível em busca do Local de Inferno.
+**História da região:** Selada em outrora no fim da Guerra dos Cem Selos. Em recentemente, seus sinos tocaram por 81 dias sem explicação.
+**Personagens relevantes:** NPC-012 (Íris Monteiro).
+**Locais de interesse:** Anel de Ferro Negro, Arquivo de Chumbo, Pátio dos Três Sinos e Píer de Quarentena.
+**Possíveis acontecimentos narrativos:** Chegada forçada por tempestade; tentativa de invasão por uma facção extremista; falha temporária de um dos pilares de ferro.
+**Atlas (lore nova):**
+**Portal do Inferno (setor GL-013)** · faixa S–SS · tradição: Fortalezas do Ferro Negro & Sobrevivência (Berserk)  
+Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM-013`  
+
+**Aparência.** Muralhas de basalto negro cercam um redemoinho vertical que se abre no meio do mar como uma cicatriz iluminada por brasa vermelha lá no fundo. Guindastes de ferro pesado baixam gaiolas de aço consagrado na névoa quente que cheira a enxofre frio, cinza e sangue seco.
+
+**Poder dominante.** Fortalezas do Ferro Negro & Sobrevivência (Berserk — Vontade de Ferro, resistência desumana, lâminas temperadas contra entidades malditas) apoiados por selos de contenção de múltiplas ordens. Como GL-013 é o único portal físico do mundo para o Inferno, apenas aço consagrado, espírito firme ou Haki maduro segura o que tenta subir pela boca da fenda.
+
+**Quem manda.** A Ordem dos Guardiões da Cinza (ORG-004), sob a comandante-vigia Íris Monteiro (Códex: NPC-012; Vigia/Sentinela, Vontade de Ferro estágio 4, rank A), controla o registro de descida, a quarentena sanitária e o disparo das correntes que fecham a boca da fenda. Íris esconde nos arquivos da torre que o tempo entre os tremores encurtou pela metade desde o mês passado.
+
+**Gente comum.**
+
+1. **Seu Joaquim**, ferreiro de correntes da muralha. Quer trocar os elos da corrente oeste antes do próximo tremor. Segredo: sabe que metade dos elos novos veio da Bastilha de Escória com consagração falsa e ainda não teve coragem de contar pra comandante.
+2. **Tadeu**, operador de guincho da fenda. Quer puxar toda equipe viva de volta sem ver outra corda subir vazia e congelada. Segredo: ouviu uma voz chamando o nome dele de dentro da névoa na última troca de turno.
+3. **Dra. Marta**, médica de quarentena. Quer desenvolver um tônico que limpe queimadura de fogo frio sem destruir o tecido vivo. Segredo: descobriu que a cinza presa nos cascos dos barcos continua emitindo pulso fraco por dias.
+
+**Com poder.** **Guts (obra: Berserk)** · Combatente/Brutamontes · Vontade de Ferro (estágio 4, aço colossal impregnado contra entidades malditas e fúria controlada no limite do corpo) · rank S. Espadachim de um olho só e braço mecânico que acampa na beira da muralha sem servir a governo nenhum; parte criaturas malditas ao meio quando elas tentam subir a fenda e corta qualquer conversa inútil com um olhar seco.
+
+**Conflito.** Um comboio clandestino tentou descer contrabando pela borda oeste da fenda sem selo da ORG-004 e rompeu duas correntes de vigília, deixando sombras densas escalarem o paredão da doca. Ajudar Íris e Guts a selar a brecha exige combate brutal contra criaturas malditas sob risco real de corrupção física; recuar pro cais externo poupa a tripulação, mas trava a saída do setor inteiro por dias em quarentena fechada.
+
+**Boato no porto.** Todo veterano da muralha repete a mesma regra de ferro: não existe atalho nem segunda porta pro Inferno — quem entra ou sai, passa por GL-013 e paga o pedágio no próprio couro.
+**História (lore nova):**
+**Origem:** Muralhas de basalto negro erguidas ao redor do redemoinho vertical iluminado por brasa, fundadas pela Ordem dos Guardiões da Cinza.
+**Dois casos antigos:** No tempo dos avós, o primeiro anel de madeira cedeu numa maré quente e obrigou a Ordem a puxar blocos de basalto de fora. Uma geração depois, guinchos e barcaças fixas foram instalados para manter sal e carne chegando sob comando firme.
+**Marca visível:** A cicatriz vermelha na água abaixo dos muros ainda ilumina o basalto escuro mesmo nas noites sem lua.
+**Discordância:** Os guardiões dizem que a cidadela foi erguida para conter o que sobe; barqueiros murmuram que ninguém sabe se a Fenda abriu sozinha ou se alguém a rasgou.
+**Ditado local:** "Na Fenda Rubra, quem olha fundo demais esquece de segurar o cabo."
+[mestre] **secretHook:** A fenda não se abriu "para o mal" — ela é uma válvula de alívio construída na Memória Esquecida; se for totalmente fechada à força, o acúmulo rompe em outra ilha aleatória (MYS-001).
+[mestre] **Segredos locais:** A fenda não se abriu "para o mal" — ela é uma válvula de alívio construída na Memória Esquecida; se for totalmente fechada à força, o acúmulo rompe em outra ilha aleatória (MYS-001).
+
+## GL-014 — Ilha do Vento Brava
+`mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: neutra · postura: hostil · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Contrabando, bancos e clubes
+**Conflito atual:** Guerra de cartéis e um vigilante que ninguém controla.
+**História:** Ilha do Vento Brava (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Portos de Detetives (DC / Vertigo): Cidade de neblina, becos, mansões e cartéis.
+**Boato:** Conversa de cais em Ilha do Vento Brava (Grand Line): Guerra de cartéis e um vigilante que ninguém controla.
+
+## GL-015 — Atol do Tubarão Esquecido
+`mar: Grand Line · cultura: Clãs de Selos (Naruto) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: chakra · tipo de ilha: sem_lei · postura: tolera · fonte: jogo`
+**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
+**Economia:** Minério bruto, lâminas comuns e ferraria pesada
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Atol do Tubarão Esquecido (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Clãs de Selos (Naruto): Vila escondida na névoa; o forasteiro é vigiado desde o primeiro passo.
+**Boato:** Conversa de cais em Atol do Tubarão Esquecido (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-016 — Baía do Fogo Morto Solitária
+`mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: alquimia · tipo de ilha: qg_faccao · postura: desconfiada · fonte: jogo`
+**Autoridade:** Quartel-General da tradição Oficinas da Troca (Fullmetal Alchemist): quartel com alquimistas do governo
+**Economia:** Minério, próteses e reparos
+**Conflito atual:** O governo está recrutando alquimistas à força.
+**História:** Baía do Fogo Morto Solitária (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Oficinas da Troca (Fullmetal Alchemist): Mina e oficina; círculos riscados no chão das casas.
+**Boato:** Conversa de cais em Baía do Fogo Morto Solitária (Grand Line): O governo está recrutando alquimistas à força.
+
+## GL-017 — Pontal das Almas Antigo
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Pontal das Almas Antigo (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Pontal das Almas Antigo (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-018 — Farol das Estrelas Oculto
+`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: fator_mutante · tipo de ilha: neutra · postura: desconhecida · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Madeira de lei, pregos forjados e reparo de casco
+**Conflito atual:** Caçadores de despertos chegaram ao porto.
+**História:** Farol das Estrelas Oculto (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Atóis dos Despertos (X-Men / Marvel): Atol isolado ou bairro escondido; olhar desconfiado para qualquer farda.
+**Boato:** Conversa de cais em Farol das Estrelas Oculto (Grand Line): Caçadores de despertos chegaram ao porto.
+
+## GL-019 — Rocha da Maré Vibrante
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · fonte: jogo`
+**Autoridade:** Governo ou bando hostil a piratas forasteiros
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Rocha da Maré Vibrante (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Rocha da Maré Vibrante (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-020 — Vila do Segredo Fértil
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Vila do Segredo Fértil (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Vila do Segredo Fértil (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-021 — Forte do Salitre Ardente
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: nen · tipo de ilha: neutra · postura: desconfiada · fonte: jogo`
+**Autoridade:** Guilda de caçadores
+**Economia:** Temperos raros, óleo de lanterna e vidraria
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Forte do Salitre Ardente (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
+**Boato:** Conversa de cais em Forte do Salitre Ardente (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-022 — Santuário da Cascata Escarpado
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: sem_lei · postura: neutra · fonte: jogo`
+**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Santuário da Cascata Escarpado (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Santuário da Cascata Escarpado (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-023 — Ilhote das Gaivotas Distante
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconhecida · fonte: jogo`
+**Autoridade:** Posto da Marinha ou conselho mercante
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Ilhote das Gaivotas Distante (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Ilhote das Gaivotas Distante (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-024 — Península do Penedo Nebulosa
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: hostil · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Tinta especial, papel selado e cartografia simples
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Península do Penedo Nebulosa (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Península do Penedo Nebulosa (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-025 — Angra dos Naufragados Eterna
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Angra dos Naufragados Eterna (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Angra dos Naufragados Eterna (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-026 — Refúgio dos Golfinhos Soberano
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Refúgio dos Golfinhos Soberano (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Refúgio dos Golfinhos Soberano (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-027 — Fondeadouro de Ferro Sagrado
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: mana · tipo de ilha: neutra · postura: neutra · fonte: jogo`
+**Autoridade:** Nobreza maga e esquadrões de cavaleiros
+**Economia:** Peixe seco, sal marinho e cordame grosso
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Fondeadouro de Ferro Sagrado (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
+**Boato:** Conversa de cais em Fondeadouro de Ferro Sagrado (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-028 — Abrigo da Alvorada Feroz
+`mar: Grand Line · cultura: Clãs de Selos (Naruto) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: chakra · tipo de ilha: aliada · postura: aliada · fonte: jogo`
+**Autoridade:** Liderança local aberta a acordo e abrigo discreto
+**Economia:** Pergaminhos, armas de arremesso e serviço de escolta
+**Conflito atual:** Um desertor com segredos do clã está solto no mar.
+**História:** Abrigo da Alvorada Feroz (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Clãs de Selos (Naruto): Vila escondida na névoa; o forasteiro é vigiado desde o primeiro passo.
+**Boato:** Conversa de cais em Abrigo da Alvorada Feroz (Grand Line): Um desertor com segredos do clã está solto no mar.
+
+## GL-029 — Costa do Dragão Esmeralda
+`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: respiracao · tipo de ilha: sem_lei · postura: hostil · fonte: jogo`
+**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
+**Economia:** Lâminas solares, carvão e ervas
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Costa do Dragão Esmeralda (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Serras da Respiração (Demon Slayer): Serra vulcânica, forjas e glicínias plantadas na entrada da vila.
+**Boato:** Conversa de cais em Costa do Dragão Esmeralda (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-030 — Estreito das Conchas Luminoso
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: mana · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Tecidos impermeáveis, velas de reserva e alcatrão
+**Conflito atual:** Plebeus sem magia são desprezados e falam em rebelião.
+**História:** Estreito das Conchas Luminoso (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
+**Boato:** Conversa de cais em Estreito das Conchas Luminoso (Grand Line): Plebeus sem magia são desprezados e falam em rebelião.
+
+## GL-031 — Canal do Horizonte Sereno
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · fonte: jogo`
+**Autoridade:** Governo ou bando hostil a piratas forasteiros
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Canal do Horizonte Sereno (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Canal do Horizonte Sereno (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-032 — Planalto da Calmaria Alto
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: neutra · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Treino, peregrinos e apostas do torneio
+**Conflito atual:** O torneio foi comprado por um nobre ou por um bando.
+**História:** Planalto da Calmaria Alto (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
+**Boato:** Conversa de cais em Planalto da Calmaria Alto (Grand Line): O torneio foi comprado por um nobre ou por um bando.
+
+## GL-033 — Monte das Sombras Sombrio
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: mana · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Ervas medicinais, chá amargo e conservas de viagem
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Monte das Sombras Sombrio (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
+**Boato:** Conversa de cais em Monte das Sombras Sombrio (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-034 — Pico do Vento Negro
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: hostil · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Pico do Vento Negro (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Pico do Vento Negro (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-035 — Porto do Tubarão Dourado
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: reiatsu · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Capitão do dojô
+**Economia:** Lâminas, funerais e guarda de almas
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Porto do Tubarão Dourado (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Dojôs da Lâmina Espiritual (Bleach): Mosteiro de espada ao lado de um cemitério de afogados.
+**Boato:** Conversa de cais em Porto do Tubarão Dourado (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-036 — Passagem do Fogo Morto Perdida
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: sem_lei · postura: desconfiada · fonte: jogo`
+**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
+**Economia:** Grãos, água potável filtrada e suprimento naval
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Passagem do Fogo Morto Perdida (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Passagem do Fogo Morto Perdida (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-037 — Praia das Almas Profunda
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · fonte: jogo`
+**Autoridade:** Governo ou bando hostil a piratas forasteiros
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Praia das Almas Profunda (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Praia das Almas Profunda (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-038 — Garganta das Estrelas Brava
+`mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: neutra · postura: desconhecida · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Talismãs, relíquias e exorcismo pago
+**Conflito atual:** Uma maldição nasceu de uma tragédia recente no porto.
+**História:** Garganta das Estrelas Brava (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
+**Boato:** Conversa de cais em Garganta das Estrelas Brava (Grand Line): Uma maldição nasceu de uma tragédia recente no porto.
+
+## GL-039 — Escarpada da Maré Solitária
+`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: respiracao · tipo de ilha: neutra · postura: hostil · fonte: jogo`
+**Autoridade:** Mestre de caçadores e ferreiros
+**Economia:** Minério bruto, lâminas comuns e ferraria pesada
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Escarpada da Maré Solitária (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Serras da Respiração (Demon Slayer): Serra vulcânica, forjas e glicínias plantadas na entrada da vila.
+**Boato:** Conversa de cais em Escarpada da Maré Solitária (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-040 — Cais do Segredo Místico
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: ferro_negro · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Aço, mercenários e sucata de guerra
+**Conflito atual:** Um cerco antigo que ninguém lembra por que começou.
+**História:** Cais do Segredo Místico (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Fortalezas do Ferro Negro (Berserk): Muralhas, campo de batalha e mercenários em todo canto.
+**Boato:** Conversa de cais em Cais do Segredo Místico (Grand Line): Um cerco antigo que ninguém lembra por que começou.
+
+## GL-041 — Enseada do Coral Oculta
+`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: respiracao · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Lâminas solares, carvão e ervas
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Enseada do Coral Oculta (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Serras da Respiração (Demon Slayer): Serra vulcânica, forjas e glicínias plantadas na entrada da vila.
+**Boato:** Conversa de cais em Enseada do Coral Oculta (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-042 — Cabo do Luar Silencioso
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: neutra · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Madeira de lei, pregos forjados e reparo de casco
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Cabo do Luar Silencioso (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Cabo do Luar Silencioso (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-043 — Recife do Naufrágio Fértil
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: ferro_negro · tipo de ilha: hostil · postura: hostil · fonte: jogo`
+**Autoridade:** Governo ou bando hostil a piratas forasteiros
+**Economia:** Aço, mercenários e sucata de guerra
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Recife do Naufrágio Fértil (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Fortalezas do Ferro Negro (Berserk): Muralhas, campo de batalha e mercenários em todo canto.
+**Boato:** Conversa de cais em Recife do Naufrágio Fértil (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-044 — Ilha do Abismo Gelada
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: ferro_negro · tipo de ilha: neutra · postura: hostil · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Aço, mercenários e sucata de guerra
+**Conflito atual:** Um cerco antigo que ninguém lembra por que começou.
+**História:** Ilha do Abismo Gelada (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Fortalezas do Ferro Negro (Berserk): Muralhas, campo de batalha e mercenários em todo canto.
+**Boato:** Conversa de cais em Ilha do Abismo Gelada (Grand Line): Um cerco antigo que ninguém lembra por que começou.
+
+## GL-045 — Atol da Bruma Escarpado
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Posto da Marinha ou conselho mercante
+**Economia:** Temperos raros, óleo de lanterna e vidraria
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Atol da Bruma Escarpado (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Atol da Bruma Escarpado (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-046 — Baía da Baleia Rochosa
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: reiatsu · tipo de ilha: qg_faccao · postura: desconfiada · fonte: jogo`
+**Autoridade:** Quartel-General da tradição Dojôs da Lâmina Espiritual (Bleach): capitão do dojô
+**Economia:** Lâminas, funerais e guarda de almas
+**Conflito atual:** Almas de afogados que não descansam rondam a praia.
+**História:** Baía da Baleia Rochosa (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Dojôs da Lâmina Espiritual (Bleach): Mosteiro de espada ao lado de um cemitério de afogados.
+**Boato:** Conversa de cais em Baía da Baleia Rochosa (Grand Line): Almas de afogados que não descansam rondam a praia.
+
+## GL-047 — Pontal de Prata Distante
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: nen · tipo de ilha: neutra · postura: neutra · fonte: jogo`
+**Autoridade:** Guilda de caçadores
+**Economia:** Recompensas, leilões e venda de informação
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Pontal de Prata Distante (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
+**Boato:** Conversa de cais em Pontal de Prata Distante (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-048 — Farol do Crepúsculo Eterno
+`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: respiracao · tipo de ilha: neutra · postura: desconhecida · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Tinta especial, papel selado e cartografia simples
+**Conflito atual:** Um demônio ataca à noite e ninguém o acha de dia.
+**História:** Farol do Crepúsculo Eterno (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Serras da Respiração (Demon Slayer): Serra vulcânica, forjas e glicínias plantadas na entrada da vila.
+**Boato:** Conversa de cais em Farol do Crepúsculo Eterno (Grand Line): Um demônio ataca à noite e ninguém o acha de dia.
+
+## GL-049 — Rocha do Marinheiro Misteriosa
+`mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: alquimia · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Minério, próteses e reparos
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Rocha do Marinheiro Misteriosa (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Oficinas da Troca (Fullmetal Alchemist): Mina e oficina; círculos riscados no chão das casas.
+**Boato:** Conversa de cais em Rocha do Marinheiro Misteriosa (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-050 — Vila dos Corvos Sagrada
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: sem_lei · postura: tolera · fonte: jogo`
+**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Vila dos Corvos Sagrada (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Vila dos Corvos Sagrada (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-051 — Forte dos Pescadores Pacífico
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · fonte: jogo`
+**Autoridade:** Posto da Marinha ou conselho mercante
+**Economia:** Peixe seco, sal marinho e cordame grosso
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Forte dos Pescadores Pacífico (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Forte dos Pescadores Pacífico (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-052 — Santuário do Temporal Esmeraldo
+`mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: neutra · postura: neutra · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Contrabando, bancos e clubes
+**Conflito atual:** Guerra de cartéis e um vigilante que ninguém controla.
+**História:** Santuário do Temporal Esmeraldo (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Portos de Detetives (DC / Vertigo): Cidade de neblina, becos, mansões e cartéis.
+**Boato:** Conversa de cais em Santuário do Temporal Esmeraldo (Grand Line): Guerra de cartéis e um vigilante que ninguém controla.
+
+## GL-053 — Ilhote do Vulcão Cinzento
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: desconhecida · fonte: jogo`
+**Autoridade:** Mestre do templo
+**Economia:** Treino, peregrinos e apostas do torneio
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Ilhote do Vulcão Cinzento (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
+**Boato:** Conversa de cais em Ilhote do Vulcão Cinzento (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-054 — Península da Névoa Serena
+`mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: neutra · postura: hostil · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Tecidos impermeáveis, velas de reserva e alcatrão
+**Conflito atual:** Uma maldição nasceu de uma tragédia recente no porto.
+**História:** Península da Névoa Serena (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
+**Boato:** Conversa de cais em Península da Névoa Serena (Grand Line): Uma maldição nasceu de uma tragédia recente no porto.
+
+## GL-055 — Angra do Falcão Velha
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: reiatsu · tipo de ilha: hostil · postura: hostil · fonte: jogo`
+**Autoridade:** Governo ou bando hostil a piratas forasteiros
+**Economia:** Lâminas, funerais e guarda de almas
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Angra do Falcão Velha (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Dojôs da Lâmina Espiritual (Bleach): Mosteiro de espada ao lado de um cemitério de afogados.
+**Boato:** Conversa de cais em Angra do Falcão Velha (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-056 — Refúgio do Vagalume Alto
+`mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: alquimia · tipo de ilha: neutra · postura: desconfiada · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Minério, próteses e reparos
+**Conflito atual:** O governo está recrutando alquimistas à força.
+**História:** Refúgio do Vagalume Alto (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Oficinas da Troca (Fullmetal Alchemist): Mina e oficina; círculos riscados no chão das casas.
+**Boato:** Conversa de cais em Refúgio do Vagalume Alto (Grand Line): O governo está recrutando alquimistas à força.
+
+## GL-057 — Fondeadouro do Faroleiro Branco
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: mana · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Ervas medicinais, chá amargo e conservas de viagem
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Fondeadouro do Faroleiro Branco (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
+**Boato:** Conversa de cais em Fondeadouro do Faroleiro Branco (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-058 — Abrigo do Ouro Velho Negro
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconhecida · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Abrigo do Ouro Velho Negro (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Abrigo do Ouro Velho Negro (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-059 — Costa do Trovão Perdida
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: hostil · fonte: jogo`
+**Autoridade:** Mestre do templo
+**Economia:** Treino, peregrinos e apostas do torneio
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Costa do Trovão Perdida (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
+**Boato:** Conversa de cais em Costa do Trovão Perdida (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-060 — Estreito da Serpente Selvagem
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Grãos, água potável filtrada e suprimento naval
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Estreito da Serpente Selvagem (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Estreito da Serpente Selvagem (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-061 — Canal do Coral Bravo
+`mar: Grand Line · cultura: Clãs de Selos (Naruto) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: chakra · tipo de ilha: qg_faccao · postura: desconfiada · fonte: jogo`
+**Autoridade:** Quartel-General da tradição Clãs de Selos (Naruto): conselho de anciões do clã
+**Economia:** Pergaminhos, armas de arremesso e serviço de escolta
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Canal do Coral Bravo (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Clãs de Selos (Naruto): Vila escondida na névoa; o forasteiro é vigiado desde o primeiro passo.
+**Boato:** Conversa de cais em Canal do Coral Bravo (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-062 — Planalto do Luar Esquecido
+`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: fator_mutante · tipo de ilha: neutra · postura: neutra · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Pesca, artesanato e contrabando de proteção
+**Conflito atual:** Caçadores de despertos chegaram ao porto.
+**História:** Planalto do Luar Esquecido (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Atóis dos Despertos (X-Men / Marvel): Atol isolado ou bairro escondido; olhar desconfiado para qualquer farda.
+**Boato:** Conversa de cais em Planalto do Luar Esquecido (Grand Line): Caçadores de despertos chegaram ao porto.
+
+## GL-063 — Monte do Naufrágio Místico
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: reiatsu · tipo de ilha: neutra · postura: desconhecida · fonte: jogo`
+**Autoridade:** Capitão do dojô
+**Economia:** Minério bruto, lâminas comuns e ferraria pesada
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Monte do Naufrágio Místico (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Dojôs da Lâmina Espiritual (Bleach): Mosteiro de espada ao lado de um cemitério de afogados.
+**Boato:** Conversa de cais em Monte do Naufrágio Místico (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-064 — Pico do Abismo Antigo
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: aliada · postura: aliada · fonte: jogo`
+**Autoridade:** Liderança local aberta a acordo e abrigo discreto
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Pico do Abismo Antigo (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Pico do Abismo Antigo (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-065 — Porto da Bruma Silencioso
+`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: fator_mutante · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Pesca, artesanato e contrabando de proteção
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Porto da Bruma Silencioso (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Atóis dos Despertos (X-Men / Marvel): Atol isolado ou bairro escondido; olhar desconfiado para qualquer farda.
+**Boato:** Conversa de cais em Porto da Bruma Silencioso (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-066 — Passagem da Baleia Vibrante
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Madeira de lei, pregos forjados e reparo de casco
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Passagem da Baleia Vibrante (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Passagem da Baleia Vibrante (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-067 — Praia de Prata Fértil
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · fonte: jogo`
+**Autoridade:** Governo ou bando hostil a piratas forasteiros
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Praia de Prata Fértil (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Praia de Prata Fértil (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-068 — Garganta do Crepúsculo Ardente
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 7 · tier: A · região: Ilhas do Céu · zona: Ilha do Céu · tradição: haki · tipo de ilha: neutra · postura: desconhecida · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Garganta do Crepúsculo Ardente (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Garganta do Crepúsculo Ardente (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-069 — Escarpada do Marinheiro Escarpada
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: hostil · fonte: jogo`
+**Autoridade:** Posto da Marinha ou conselho mercante
+**Economia:** Temperos raros, óleo de lanterna e vidraria
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Escarpada do Marinheiro Escarpada (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Escarpada do Marinheiro Escarpada (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-070 — Cais dos Corvos Distante
+`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: respiracao · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Lâminas solares, carvão e ervas
+**Conflito atual:** Um demônio ataca à noite e ninguém o acha de dia.
+**História:** Cais dos Corvos Distante (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Serras da Respiração (Demon Slayer): Serra vulcânica, forjas e glicínias plantadas na entrada da vila.
+**Boato:** Conversa de cais em Cais dos Corvos Distante (Grand Line): Um demônio ataca à noite e ninguém o acha de dia.
+
+## GL-071 — Enseada do Segredo Nebulosa
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: ki · tipo de ilha: sem_lei · postura: desconfiada · fonte: jogo`
+**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
+**Economia:** Treino, peregrinos e apostas do torneio
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Enseada do Segredo Nebulosa (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
+**Boato:** Conversa de cais em Enseada do Segredo Nebulosa (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-072 — Cabo do Salitre Misterioso
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: ferro_negro · tipo de ilha: neutra · postura: neutra · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Tinta especial, papel selado e cartografia simples
+**Conflito atual:** Um cerco antigo que ninguém lembra por que começou.
+**História:** Cabo do Salitre Misterioso (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Fortalezas do Ferro Negro (Berserk): Muralhas, campo de batalha e mercenários em todo canto.
+**Boato:** Conversa de cais em Cabo do Salitre Misterioso (Grand Line): Um cerco antigo que ninguém lembra por que começou.
+
+## GL-073 — Recife da Cascata Soberano
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Recife da Cascata Soberano (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Recife da Cascata Soberano (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-074 — Ilha das Gaivotas Pacífica
+`mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: neutra · postura: hostil · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Talismãs, relíquias e exorcismo pago
+**Conflito atual:** Uma maldição nasceu de uma tragédia recente no porto.
+**História:** Ilha das Gaivotas Pacífica (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
+**Boato:** Conversa de cais em Ilha das Gaivotas Pacífica (Grand Line): Uma maldição nasceu de uma tragédia recente no porto.
+
+## GL-075 — Atol do Penedo Feroz
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Posto da Marinha ou conselho mercante
+**Economia:** Peixe seco, sal marinho e cordame grosso
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Atol do Penedo Feroz (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Atol do Penedo Feroz (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-076 — Baía dos Naufragados Esmeralda
+`mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: qg_faccao · postura: desconfiada · fonte: jogo`
+**Autoridade:** Quartel-General da tradição Portos de Detetives (DC / Vertigo): polícia de porto comprada
+**Economia:** Contrabando, bancos e clubes
+**Conflito atual:** Guerra de cartéis e um vigilante que ninguém controla.
+**História:** Baía dos Naufragados Esmeralda (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Portos de Detetives (DC / Vertigo): Cidade de neblina, becos, mansões e cartéis.
+**Boato:** Conversa de cais em Baía dos Naufragados Esmeralda (Grand Line): Guerra de cartéis e um vigilante que ninguém controla.
+
+## GL-077 — Pontal dos Golfinhos Luminoso
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: neutra · fonte: jogo`
+**Autoridade:** Mestre do templo
+**Economia:** Treino, peregrinos e apostas do torneio
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Pontal dos Golfinhos Luminoso (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
+**Boato:** Conversa de cais em Pontal dos Golfinhos Luminoso (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-078 — Farol de Ferro Sereno
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: mana · tipo de ilha: sem_lei · postura: desconhecida · fonte: jogo`
+**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
+**Economia:** Tecidos impermeáveis, velas de reserva e alcatrão
+**Conflito atual:** Plebeus sem magia são desprezados e falam em rebelião.
+**História:** Farol de Ferro Sereno (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
+**Boato:** Conversa de cais em Farol de Ferro Sereno (Grand Line): Plebeus sem magia são desprezados e falam em rebelião.
+
+## GL-079 — Rocha da Alvorada Alta
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · fonte: jogo`
+**Autoridade:** Governo ou bando hostil a piratas forasteiros
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Rocha da Alvorada Alta (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Rocha da Alvorada Alta (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-080 — Vila do Dragão Sombria
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Vila do Dragão Sombria (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Vila do Dragão Sombria (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-081 — Forte das Conchas Negro
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: mana · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Ervas medicinais, chá amargo e conservas de viagem
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Forte das Conchas Negro (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
+**Boato:** Conversa de cais em Forte das Conchas Negro (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-082 — Santuário do Horizonte Dourado
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: reiatsu · tipo de ilha: aliada · postura: aliada · fonte: jogo`
+**Autoridade:** Liderança local aberta a acordo e abrigo discreto
+**Economia:** Lâminas, funerais e guarda de almas
+**Conflito atual:** Almas de afogados que não descansam rondam a praia.
+**História:** Santuário do Horizonte Dourado (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Dojôs da Lâmina Espiritual (Bleach): Mosteiro de espada ao lado de um cemitério de afogados.
+**Boato:** Conversa de cais em Santuário do Horizonte Dourado (Grand Line): Almas de afogados que não descansam rondam a praia.
+
+## GL-083 — Ilhote da Calmaria Selvagem
+`mar: Grand Line · cultura: Clãs de Selos (Naruto) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: chakra · tipo de ilha: neutra · postura: desconhecida · fonte: jogo`
+**Autoridade:** Conselho de anciões do clã
+**Economia:** Pergaminhos, armas de arremesso e serviço de escolta
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Ilhote da Calmaria Selvagem (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Clãs de Selos (Naruto): Vila escondida na névoa; o forasteiro é vigiado desde o primeiro passo.
+**Boato:** Conversa de cais em Ilhote da Calmaria Selvagem (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-084 — Península das Sombras Profunda
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: mana · tipo de ilha: neutra · postura: hostil · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Grãos, água potável filtrada e suprimento naval
+**Conflito atual:** Plebeus sem magia são desprezados e falam em rebelião.
+**História:** Península das Sombras Profunda (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
+**Boato:** Conversa de cais em Península das Sombras Profunda (Grand Line): Plebeus sem magia são desprezados e falam em rebelião.
+
+## GL-085 — Angra do Vento Esquecida
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · fonte: jogo`
+**Autoridade:** Governo ou bando hostil a piratas forasteiros
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Angra do Vento Esquecida (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Angra do Vento Esquecida (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-086 — Refúgio do Tubarão Solitário
+`mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: neutra · postura: desconfiada · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Contrabando, bancos e clubes
+**Conflito atual:** Guerra de cartéis e um vigilante que ninguém controla.
+**História:** Refúgio do Tubarão Solitário (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Portos de Detetives (DC / Vertigo): Cidade de neblina, becos, mansões e cartéis.
+**Boato:** Conversa de cais em Refúgio do Tubarão Solitário (Grand Line): Guerra de cartéis e um vigilante que ninguém controla.
+
+## GL-087 — Fondeadouro do Fogo Morto Místico
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: nen · tipo de ilha: neutra · postura: neutra · fonte: jogo`
+**Autoridade:** Guilda de caçadores
+**Economia:** Minério bruto, lâminas comuns e ferraria pesada
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Fondeadouro do Fogo Morto Místico (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
+**Boato:** Conversa de cais em Fondeadouro do Fogo Morto Místico (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-088 — Abrigo das Almas Oculto
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconhecida · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Abrigo das Almas Oculto (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Abrigo das Almas Oculto (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-089 — Costa das Estrelas Silenciosa
+`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: respiracao · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Lâminas solares, carvão e ervas
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Costa das Estrelas Silenciosa (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Serras da Respiração (Demon Slayer): Serra vulcânica, forjas e glicínias plantadas na entrada da vila.
+**Boato:** Conversa de cais em Costa das Estrelas Silenciosa (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-090 — Estreito da Maré Fértil
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · perigo: 8 · tier: SS · região: Grand Line · zona: Ilha Secreta · tradição: mana · tipo de ilha: neutra · postura: tolera · marcas: rumorOnly · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Madeira de lei, pregos forjados e reparo de casco
+**Conflito atual:** Plebeus sem magia são desprezados e falam em rebelião.
+**História:** Estreito da Maré Fértil (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
+**Boato:** Rumor em circulação (Grand Line): viajantes dizem que Estreito da Maré Fértil existe fora das cartas da Marinha, mas ninguém confirmou de perto.
+
+## GL-091 — Canal do Segredo Gelado
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: ki · tipo de ilha: qg_faccao · postura: desconfiada · fonte: jogo`
+**Autoridade:** Quartel-General da tradição Ilhas-Templo de Ki (Dragon Ball): mestre do templo
+**Economia:** Treino, peregrinos e apostas do torneio
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Canal do Segredo Gelado (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
+**Boato:** Conversa de cais em Canal do Segredo Gelado (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-092 — Planalto do Salitre Escarpado
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: sem_lei · postura: neutra · fonte: jogo`
+**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Planalto do Salitre Escarpado (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Planalto do Salitre Escarpado (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-093 — Monte da Cascata Rochoso
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconhecida · fonte: jogo`
+**Autoridade:** Posto da Marinha ou conselho mercante
+**Economia:** Temperos raros, óleo de lanterna e vidraria
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Monte da Cascata Rochoso (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Monte da Cascata Rochoso (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-094 — Pico das Gaivotas Nebuloso
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: hostil · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Treino, peregrinos e apostas do torneio
+**Conflito atual:** O torneio foi comprado por um nobre ou por um bando.
+**História:** Pico das Gaivotas Nebuloso (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
+**Boato:** Conversa de cais em Pico das Gaivotas Nebuloso (Grand Line): O torneio foi comprado por um nobre ou por um bando.
+
+## GL-095 — Porto do Penedo Eterno
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: mana · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Nobreza maga e esquadrões de cavaleiros
+**Economia:** Livros, pedras de mana e serviço de cavaleiros
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Porto do Penedo Eterno (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
+**Boato:** Conversa de cais em Porto do Penedo Eterno (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-096 — Passagem dos Naufragados Misteriosa
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Tinta especial, papel selado e cartografia simples
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Passagem dos Naufragados Misteriosa (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Passagem dos Naufragados Misteriosa (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-097 — Praia dos Golfinhos Sagrada
+`mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Contrabando, bancos e clubes
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Praia dos Golfinhos Sagrada (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Portos de Detetives (DC / Vertigo): Cidade de neblina, becos, mansões e cartéis.
+**Boato:** Conversa de cais em Praia dos Golfinhos Sagrada (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-098 — Garganta de Ferro Pacífica
+`mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: qg_marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Quartel-General da Marinha (alta patente e defesa pesada)
+**Economia:** Talismãs, relíquias e exorcismo pago
+**Conflito atual:** Uma maldição nasceu de uma tragédia recente no porto.
+**História:** Garganta de Ferro Pacífica (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
+**Boato:** Conversa de cais em Garganta de Ferro Pacífica (Grand Line): Uma maldição nasceu de uma tragédia recente no porto.
+
+## GL-099 — Escarpada da Alvorada Esmeralda
+`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: respiracao · tipo de ilha: sem_lei · postura: hostil · fonte: jogo`
+**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
+**Economia:** Peixe seco, sal marinho e cordame grosso
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Escarpada da Alvorada Esmeralda (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Serras da Respiração (Demon Slayer): Serra vulcânica, forjas e glicínias plantadas na entrada da vila.
+**Boato:** Conversa de cais em Escarpada da Alvorada Esmeralda (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-100 — Cais do Dragão Cinzento
+`mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: aliada · postura: aliada · fonte: jogo`
+**Autoridade:** Liderança local aberta a acordo e abrigo discreto
+**Economia:** Contrabando, bancos e clubes
+**Conflito atual:** Guerra de cartéis e um vigilante que ninguém controla.
+**História:** Cais do Dragão Cinzento (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Portos de Detetives (DC / Vertigo): Cidade de neblina, becos, mansões e cartéis.
+**Boato:** Conversa de cais em Cais do Dragão Cinzento (Grand Line): Guerra de cartéis e um vigilante que ninguém controla.
+
+## GL-101 — Enseada dos Corvos Serena
+`mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: neutra · postura: desconfiada · fonte: jogo`
+**Autoridade:** Escola de feiticeiros e sacerdotes
+**Economia:** Talismãs, relíquias e exorcismo pago
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Enseada dos Corvos Serena (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
+**Boato:** Conversa de cais em Enseada dos Corvos Serena (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-102 — Cabo dos Pescadores Velho
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: mana · tipo de ilha: neutra · postura: neutra · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Tecidos impermeáveis, velas de reserva e alcatrão
+**Conflito atual:** Plebeus sem magia são desprezados e falam em rebelião.
+**História:** Cabo dos Pescadores Velho (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
+**Boato:** Conversa de cais em Cabo dos Pescadores Velho (Grand Line): Plebeus sem magia são desprezados e falam em rebelião.
+
+## GL-103 — Recife do Temporal Sombrio
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · fonte: jogo`
+**Autoridade:** Governo ou bando hostil a piratas forasteiros
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Recife do Temporal Sombrio (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Recife do Temporal Sombrio (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-104 — Ilha do Vulcão Branca
+`mar: Grand Line · cultura: Clãs de Selos (Naruto) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: chakra · tipo de ilha: neutra · postura: hostil · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Pergaminhos, armas de arremesso e serviço de escolta
+**Conflito atual:** Um desertor com segredos do clã está solto no mar.
+**História:** Ilha do Vulcão Branca (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Clãs de Selos (Naruto): Vila escondida na névoa; o forasteiro é vigiado desde o primeiro passo.
+**Boato:** Conversa de cais em Ilha do Vulcão Branca (Grand Line): Um desertor com segredos do clã está solto no mar.
+
+## GL-105 — Atol da Névoa Dourado
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Ervas medicinais, chá amargo e conservas de viagem
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Atol da Névoa Dourado (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Atol da Névoa Dourado (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-106 — Baía do Falcão Perdida
+`mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: qg_faccao · postura: desconfiada · fonte: jogo`
+**Autoridade:** Quartel-General da tradição Portos de Detetives (DC / Vertigo): polícia de porto comprada
+**Economia:** Contrabando, bancos e clubes
+**Conflito atual:** Guerra de cartéis e um vigilante que ninguém controla.
+**História:** Baía do Falcão Perdida (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Portos de Detetives (DC / Vertigo): Cidade de neblina, becos, mansões e cartéis.
+**Boato:** Conversa de cais em Baía do Falcão Perdida (Grand Line): Guerra de cartéis e um vigilante que ninguém controla.
+
+## GL-107 — Pontal do Vagalume Selvagem
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: neutra · fonte: jogo`
+**Autoridade:** Posto da Marinha ou conselho mercante
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Pontal do Vagalume Selvagem (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Pontal do Vagalume Selvagem (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-108 — Farol do Faroleiro Bravo
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: nen · tipo de ilha: neutra · postura: desconhecida · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Grãos, água potável filtrada e suprimento naval
+**Conflito atual:** Uma caçada valiosa está atraindo gente perigosa.
+**História:** Farol do Faroleiro Bravo (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
+**Boato:** Conversa de cais em Farol do Faroleiro Bravo (Grand Line): Uma caçada valiosa está atraindo gente perigosa.
+
+## GL-109 — Rocha do Ouro Velho Esquecida
+`mar: Grand Line · cultura: Clãs de Selos (Naruto) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: chakra · tipo de ilha: hostil · postura: hostil · fonte: jogo`
+**Autoridade:** Governo ou bando hostil a piratas forasteiros
+**Economia:** Pergaminhos, armas de arremesso e serviço de escolta
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Rocha do Ouro Velho Esquecida (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Clãs de Selos (Naruto): Vila escondida na névoa; o forasteiro é vigiado desde o primeiro passo.
+**Boato:** Conversa de cais em Rocha do Ouro Velho Esquecida (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-110 — Vila do Trovão Mística
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Vila do Trovão Mística (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Vila do Trovão Mística (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-111 — Forte da Serpente Antigo
+`mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: neutra · postura: desconfiada · fonte: jogo`
+**Autoridade:** Escola de feiticeiros e sacerdotes
+**Economia:** Minério bruto, lâminas comuns e ferraria pesada
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Forte da Serpente Antigo (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
+**Boato:** Conversa de cais em Forte da Serpente Antigo (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-112 — Santuário do Coral Silencioso
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: reiatsu · tipo de ilha: neutra · postura: neutra · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Lâminas, funerais e guarda de almas
+**Conflito atual:** Almas de afogados que não descansam rondam a praia.
+**História:** Santuário do Coral Silencioso (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Dojôs da Lâmina Espiritual (Bleach): Mosteiro de espada ao lado de um cemitério de afogados.
+**Boato:** Conversa de cais em Santuário do Coral Silencioso (Grand Line): Almas de afogados que não descansam rondam a praia.
+
+## GL-113 — Ilhote do Luar Vibrante
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: mana · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Livros, pedras de mana e serviço de cavaleiros
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Ilhote do Luar Vibrante (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
+**Boato:** Conversa de cais em Ilhote do Luar Vibrante (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-114 — Península do Naufrágio Gelada
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: mana · tipo de ilha: neutra · postura: hostil · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Madeira de lei, pregos forjados e reparo de casco
+**Conflito atual:** Plebeus sem magia são desprezados e falam em rebelião.
+**História:** Península do Naufrágio Gelada (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
+**Boato:** Conversa de cais em Península do Naufrágio Gelada (Grand Line): Plebeus sem magia são desprezados e falam em rebelião.
+
+## GL-115 — Angra do Abismo Ardente
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · fonte: jogo`
+**Autoridade:** Governo ou bando hostil a piratas forasteiros
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Angra do Abismo Ardente (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Angra do Abismo Ardente (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-116 — Refúgio da Bruma Rochoso
+`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: fator_mutante · tipo de ilha: neutra · postura: desconfiada · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Pesca, artesanato e contrabando de proteção
+**Conflito atual:** Caçadores de despertos chegaram ao porto.
+**História:** Refúgio da Bruma Rochoso (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Atóis dos Despertos (X-Men / Marvel): Atol isolado ou bairro escondido; olhar desconfiado para qualquer farda.
+**Boato:** Conversa de cais em Refúgio da Bruma Rochoso (Grand Line): Caçadores de despertos chegaram ao porto.
+
+## GL-117 — Fondeadouro da Baleia Distante
+`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: respiracao · tipo de ilha: neutra · postura: neutra · fonte: jogo`
+**Autoridade:** Mestre de caçadores e ferreiros
+**Economia:** Temperos raros, óleo de lanterna e vidraria
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Fondeadouro da Baleia Distante (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Serras da Respiração (Demon Slayer): Serra vulcânica, forjas e glicínias plantadas na entrada da vila.
+**Boato:** Conversa de cais em Fondeadouro da Baleia Distante (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-118 — Abrigo de Prata Nebuloso
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: aliada · postura: aliada · fonte: jogo`
+**Autoridade:** Liderança local aberta a acordo e abrigo discreto
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Abrigo de Prata Nebuloso (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Abrigo de Prata Nebuloso (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-119 — Costa do Crepúsculo Misteriosa
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: nen · tipo de ilha: neutra · postura: hostil · fonte: jogo`
+**Autoridade:** Guilda de caçadores
+**Economia:** Recompensas, leilões e venda de informação
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Costa do Crepúsculo Misteriosa (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
+**Boato:** Conversa de cais em Costa do Crepúsculo Misteriosa (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-120 — Estreito do Marinheiro Soberano
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: mana · tipo de ilha: sem_lei · postura: tolera · fonte: jogo`
+**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
+**Economia:** Tinta especial, papel selado e cartografia simples
+**Conflito atual:** Plebeus sem magia são desprezados e falam em rebelião.
+**História:** Estreito do Marinheiro Soberano (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
+**Boato:** Conversa de cais em Estreito do Marinheiro Soberano (Grand Line): Plebeus sem magia são desprezados e falam em rebelião.
+
+## GL-121 — Canal dos Corvos Pacífico
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: nen · tipo de ilha: qg_faccao · postura: desconfiada · fonte: jogo`
+**Autoridade:** Quartel-General da tradição Guildas de Caçadores (Hunter x Hunter): guilda de caçadores
+**Economia:** Recompensas, leilões e venda de informação
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Canal dos Corvos Pacífico (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
+**Boato:** Conversa de cais em Canal dos Corvos Pacífico (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-122 — Planalto dos Pescadores Feroz
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: neutra · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Planalto dos Pescadores Feroz (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Planalto dos Pescadores Feroz (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-123 — Monte do Temporal Cinzento
+`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: fator_mutante · tipo de ilha: neutra · postura: desconhecida · fonte: jogo`
+**Autoridade:** Refúgio comunitário
+**Economia:** Peixe seco, sal marinho e cordame grosso
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Monte do Temporal Cinzento (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Atóis dos Despertos (X-Men / Marvel): Atol isolado ou bairro escondido; olhar desconfiado para qualquer farda.
+**Boato:** Conversa de cais em Monte do Temporal Cinzento (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-124 — Pico do Vulcão Luminoso
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: mana · tipo de ilha: neutra · postura: hostil · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Livros, pedras de mana e serviço de cavaleiros
+**Conflito atual:** Plebeus sem magia são desprezados e falam em rebelião.
+**História:** Pico do Vulcão Luminoso (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
+**Boato:** Conversa de cais em Pico do Vulcão Luminoso (Grand Line): Plebeus sem magia são desprezados e falam em rebelião.
+
+## GL-125 — Porto da Névoa Velho
+`mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: alquimia · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Quartel com alquimistas do governo
+**Economia:** Minério, próteses e reparos
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Porto da Névoa Velho (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Oficinas da Troca (Fullmetal Alchemist): Mina e oficina; círculos riscados no chão das casas.
+**Boato:** Conversa de cais em Porto da Névoa Velho (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-126 — Passagem do Falcão Alta
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Tecidos impermeáveis, velas de reserva e alcatrão
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Passagem do Falcão Alta (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Passagem do Falcão Alta (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-127 — Praia do Vagalume Sombria
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · fonte: jogo`
+**Autoridade:** Governo ou bando hostil a piratas forasteiros
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Praia do Vagalume Sombria (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Praia do Vagalume Sombria (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-128 — Garganta do Faroleiro Negra
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconhecida · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Garganta do Faroleiro Negra (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Garganta do Faroleiro Negra (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-129 — Escarpada do Ouro Velho Dourada
+`mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: alquimia · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Ervas medicinais, chá amargo e conservas de viagem
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Escarpada do Ouro Velho Dourada (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Oficinas da Troca (Fullmetal Alchemist): Mina e oficina; círculos riscados no chão das casas.
+**Boato:** Conversa de cais em Escarpada do Ouro Velho Dourada (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-130 — Cais do Trovão Selvagem
+`mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Talismãs, relíquias e exorcismo pago
+**Conflito atual:** Uma maldição nasceu de uma tragédia recente no porto.
+**História:** Cais do Trovão Selvagem (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
+**Boato:** Conversa de cais em Cais do Trovão Selvagem (Grand Line): Uma maldição nasceu de uma tragédia recente no porto.
+
+## GL-131 — Enseada do Dragão Profunda
+`mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: alquimia · tipo de ilha: neutra · postura: desconfiada · fonte: jogo`
+**Autoridade:** Quartel com alquimistas do governo
+**Economia:** Minério, próteses e reparos
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Enseada do Dragão Profunda (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Oficinas da Troca (Fullmetal Alchemist): Mina e oficina; círculos riscados no chão das casas.
+**Boato:** Conversa de cais em Enseada do Dragão Profunda (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-132 — Cabo das Conchas Esquecido
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 8 · tier: SSS · região: Grand Line · zona: Ilha Lendária · tradição: haki · tipo de ilha: neutra · postura: neutra · marcas: rumorOnly · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Grãos, água potável filtrada e suprimento naval
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Cabo das Conchas Esquecido (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Rumor em circulação (Grand Line): viajantes dizem que Cabo das Conchas Esquecido existe fora das cartas da Marinha, mas ninguém confirmou de perto.
+
+## GL-133 — Recife do Horizonte Solitário
+`mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: alquimia · tipo de ilha: hostil · postura: hostil · fonte: jogo`
+**Autoridade:** Governo ou bando hostil a piratas forasteiros
+**Economia:** Minério, próteses e reparos
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Recife do Horizonte Solitário (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Oficinas da Troca (Fullmetal Alchemist): Mina e oficina; círculos riscados no chão das casas.
+**Boato:** Conversa de cais em Recife do Horizonte Solitário (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-134 — Ilha da Calmaria Antiga
+`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: respiracao · tipo de ilha: sem_lei · postura: hostil · fonte: jogo`
+**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
+**Economia:** Lâminas solares, carvão e ervas
+**Conflito atual:** Um demônio ataca à noite e ninguém o acha de dia.
+**História:** Ilha da Calmaria Antiga (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Serras da Respiração (Demon Slayer): Serra vulcânica, forjas e glicínias plantadas na entrada da vila.
+**Boato:** Conversa de cais em Ilha da Calmaria Antiga (Grand Line): Um demônio ataca à noite e ninguém o acha de dia.
+
+## GL-135 — Atol das Sombras Oculto
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Ilhas do Céu · zona: Ilha do Céu · tradição: haki · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Posto da Marinha ou conselho mercante
+**Economia:** Minério bruto, lâminas comuns e ferraria pesada
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Atol das Sombras Oculto (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Atol das Sombras Oculto (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-136 — Baía do Vento Vibrante
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: mana · tipo de ilha: qg_faccao · postura: desconfiada · fonte: jogo`
+**Autoridade:** Quartel-General da tradição Reinos de Grimórios (Black Clover): nobreza maga e esquadrões de cavaleiros
+**Economia:** Livros, pedras de mana e serviço de cavaleiros
+**Conflito atual:** Plebeus sem magia são desprezados e falam em rebelião.
+**História:** Baía do Vento Vibrante (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
+**Boato:** Conversa de cais em Baía do Vento Vibrante (Grand Line): Plebeus sem magia são desprezados e falam em rebelião.
+
+## GL-137 — Pontal do Tubarão Fértil
+`mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Talismãs, relíquias e exorcismo pago
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Pontal do Tubarão Fértil (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
+**Boato:** Conversa de cais em Pontal do Tubarão Fértil (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-138 — Farol do Fogo Morto Gelado
+`mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: alquimia · tipo de ilha: neutra · postura: desconhecida · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Madeira de lei, pregos forjados e reparo de casco
+**Conflito atual:** O governo está recrutando alquimistas à força.
+**História:** Farol do Fogo Morto Gelado (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Oficinas da Troca (Fullmetal Alchemist): Mina e oficina; círculos riscados no chão das casas.
+**Boato:** Conversa de cais em Farol do Fogo Morto Gelado (Grand Line): O governo está recrutando alquimistas à força.
+
+## GL-139 — Rocha das Almas Escarpada
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: ferro_negro · tipo de ilha: hostil · postura: hostil · fonte: jogo`
+**Autoridade:** Governo ou bando hostil a piratas forasteiros
+**Economia:** Aço, mercenários e sucata de guerra
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Rocha das Almas Escarpada (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Fortalezas do Ferro Negro (Berserk): Muralhas, campo de batalha e mercenários em todo canto.
+**Boato:** Conversa de cais em Rocha das Almas Escarpada (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-140 — Vila das Estrelas Rochosa
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Vila das Estrelas Rochosa (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Vila das Estrelas Rochosa (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-141 — Forte da Maré Nebuloso
+`mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: alquimia · tipo de ilha: sem_lei · postura: desconfiada · fonte: jogo`
+**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
+**Economia:** Temperos raros, óleo de lanterna e vidraria
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Forte da Maré Nebuloso (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Oficinas da Troca (Fullmetal Alchemist): Mina e oficina; círculos riscados no chão das casas.
+**Boato:** Conversa de cais em Forte da Maré Nebuloso (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-142 — Santuário do Segredo Eterno
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: ferro_negro · tipo de ilha: neutra · postura: neutra · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Aço, mercenários e sucata de guerra
+**Conflito atual:** Um cerco antigo que ninguém lembra por que começou.
+**História:** Santuário do Segredo Eterno (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Fortalezas do Ferro Negro (Berserk): Muralhas, campo de batalha e mercenários em todo canto.
+**Boato:** Conversa de cais em Santuário do Segredo Eterno (Grand Line): Um cerco antigo que ninguém lembra por que começou.
+
+## GL-143 — Ilhote do Salitre Soberano
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconhecida · fonte: jogo`
+**Autoridade:** Posto da Marinha ou conselho mercante
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Ilhote do Salitre Soberano (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Ilhote do Salitre Soberano (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-144 — Península da Cascata Sagrada
+`mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: neutra · postura: hostil · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Tinta especial, papel selado e cartografia simples
+**Conflito atual:** Uma maldição nasceu de uma tragédia recente no porto.
+**História:** Península da Cascata Sagrada (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
+**Boato:** Conversa de cais em Península da Cascata Sagrada (Grand Line): Uma maldição nasceu de uma tragédia recente no porto.
+
+## GL-145 — Angra das Gaivotas Feroz
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: mana · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Livros, pedras de mana e serviço de cavaleiros
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Angra das Gaivotas Feroz (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
+**Boato:** Conversa de cais em Angra das Gaivotas Feroz (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-146 — Refúgio do Penedo Esmeraldo
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: desconfiada · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Treino, peregrinos e apostas do torneio
+**Conflito atual:** O torneio foi comprado por um nobre ou por um bando.
+**História:** Refúgio do Penedo Esmeraldo (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
+**Boato:** Conversa de cais em Refúgio do Penedo Esmeraldo (Grand Line): O torneio foi comprado por um nobre ou por um bando.
+
+## GL-147 — Fondeadouro dos Naufragados Cinzento
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: ferro_negro · tipo de ilha: neutra · postura: neutra · fonte: jogo`
+**Autoridade:** Senhor da guerra ou companhia mercenária
+**Economia:** Peixe seco, sal marinho e cordame grosso
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Fondeadouro dos Naufragados Cinzento (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Fortalezas do Ferro Negro (Berserk): Muralhas, campo de batalha e mercenários em todo canto.
+**Boato:** Conversa de cais em Fondeadouro dos Naufragados Cinzento (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-148 — Abrigo dos Golfinhos Sereno
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: reiatsu · tipo de ilha: sem_lei · postura: desconhecida · fonte: jogo`
+**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
+**Economia:** Lâminas, funerais e guarda de almas
+**Conflito atual:** Almas de afogados que não descansam rondam a praia.
+**História:** Abrigo dos Golfinhos Sereno (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Dojôs da Lâmina Espiritual (Bleach): Mosteiro de espada ao lado de um cemitério de afogados.
+**Boato:** Conversa de cais em Abrigo dos Golfinhos Sereno (Grand Line): Almas de afogados que não descansam rondam a praia.
+
+## GL-149 — Costa de Ferro Velha
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: hostil · fonte: jogo`
+**Autoridade:** Posto da Marinha ou conselho mercante
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Costa de Ferro Velha (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Costa de Ferro Velha (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-150 — Estreito da Alvorada Sombrio
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Tecidos impermeáveis, velas de reserva e alcatrão
+**Conflito atual:** O torneio foi comprado por um nobre ou por um bando.
+**História:** Estreito da Alvorada Sombrio (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
+**Boato:** Conversa de cais em Estreito da Alvorada Sombrio (Grand Line): O torneio foi comprado por um nobre ou por um bando.
+
+## GL-151 — Canal do Dragão Branco
+`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: fator_mutante · tipo de ilha: qg_faccao · postura: desconfiada · fonte: jogo`
+**Autoridade:** Quartel-General da tradição Atóis dos Despertos (X-Men / Marvel): refúgio comunitário
+**Economia:** Pesca, artesanato e contrabando de proteção
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Canal do Dragão Branco (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Atóis dos Despertos (X-Men / Marvel): Atol isolado ou bairro escondido; olhar desconfiado para qualquer farda.
+**Boato:** Conversa de cais em Canal do Dragão Branco (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-152 — Planalto das Conchas Dourado
+`mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: neutra · postura: neutra · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Talismãs, relíquias e exorcismo pago
+**Conflito atual:** Uma maldição nasceu de uma tragédia recente no porto.
+**História:** Planalto das Conchas Dourado (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
+**Boato:** Conversa de cais em Planalto das Conchas Dourado (Grand Line): Uma maldição nasceu de uma tragédia recente no porto.
+
+## GL-153 — Monte do Horizonte Perdido
+`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: respiracao · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Ervas medicinais, chá amargo e conservas de viagem
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Monte do Horizonte Perdido (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Serras da Respiração (Demon Slayer): Serra vulcânica, forjas e glicínias plantadas na entrada da vila.
+**Boato:** Conversa de cais em Monte do Horizonte Perdido (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-154 — Pico da Calmaria Profundo
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: aliada · postura: aliada · fonte: jogo`
+**Autoridade:** Liderança local aberta a acordo e abrigo discreto
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Pico da Calmaria Profundo (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Pico da Calmaria Profundo (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-155 — Porto das Sombras Bravo
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: sem_lei · postura: tolera · fonte: jogo`
+**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Porto das Sombras Bravo (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Porto das Sombras Bravo (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-156 — Passagem do Vento Solitária
+`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: fator_mutante · tipo de ilha: neutra · postura: desconfiada · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Grãos, água potável filtrada e suprimento naval
+**Conflito atual:** Caçadores de despertos chegaram ao porto.
+**História:** Passagem do Vento Solitária (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Atóis dos Despertos (X-Men / Marvel): Atol isolado ou bairro escondido; olhar desconfiado para qualquer farda.
+**Boato:** Conversa de cais em Passagem do Vento Solitária (Grand Line): Caçadores de despertos chegaram ao porto.
+
+## GL-157 — Praia do Tubarão Mística
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · fonte: jogo`
+**Autoridade:** Governo ou bando hostil a piratas forasteiros
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Praia do Tubarão Mística (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Praia do Tubarão Mística (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-158 — Garganta do Fogo Morto Antiga
+`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: fator_mutante · tipo de ilha: neutra · postura: desconhecida · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Pesca, artesanato e contrabando de proteção
+**Conflito atual:** Caçadores de despertos chegaram ao porto.
+**História:** Garganta do Fogo Morto Antiga (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Atóis dos Despertos (X-Men / Marvel): Atol isolado ou bairro escondido; olhar desconfiado para qualquer farda.
+**Boato:** Conversa de cais em Garganta do Fogo Morto Antiga (Grand Line): Caçadores de despertos chegaram ao porto.
+
+## GL-159 — Escarpada das Almas Silenciosa
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: nen · tipo de ilha: neutra · postura: hostil · fonte: jogo`
+**Autoridade:** Guilda de caçadores
+**Economia:** Minério bruto, lâminas comuns e ferraria pesada
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Escarpada das Almas Silenciosa (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
+**Boato:** Conversa de cais em Escarpada das Almas Silenciosa (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-160 — Cais das Estrelas Vibrante
+`mar: Grand Line · cultura: Clãs de Selos (Naruto) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: chakra · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Pergaminhos, armas de arremesso e serviço de escolta
+**Conflito atual:** Um desertor com segredos do clã está solto no mar.
+**História:** Cais das Estrelas Vibrante (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Clãs de Selos (Naruto): Vila escondida na névoa; o forasteiro é vigiado desde o primeiro passo.
+**Boato:** Conversa de cais em Cais das Estrelas Vibrante (Grand Line): Um desertor com segredos do clã está solto no mar.
+
+## GL-161 — Enseada do Trovão Gelada
+`mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: alquimia · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Minério, próteses e reparos
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Enseada do Trovão Gelada (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Oficinas da Troca (Fullmetal Alchemist): Mina e oficina; círculos riscados no chão das casas.
+**Boato:** Conversa de cais em Enseada do Trovão Gelada (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-162 — Cabo da Serpente Ardente
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: mana · tipo de ilha: sem_lei · postura: neutra · fonte: jogo`
+**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
+**Economia:** Madeira de lei, pregos forjados e reparo de casco
+**Conflito atual:** Plebeus sem magia são desprezados e falam em rebelião.
+**História:** Cabo da Serpente Ardente (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
+**Boato:** Conversa de cais em Cabo da Serpente Ardente (Grand Line): Plebeus sem magia são desprezados e falam em rebelião.
+
+## GL-163 — Recife do Coral Rochoso
+`mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: hostil · postura: hostil · fonte: jogo`
+**Autoridade:** Governo ou bando hostil a piratas forasteiros
+**Economia:** Talismãs, relíquias e exorcismo pago
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Recife do Coral Rochoso (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
+**Boato:** Conversa de cais em Recife do Coral Rochoso (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-164 — Ilha do Luar Distante
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: nen · tipo de ilha: neutra · postura: hostil · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Recompensas, leilões e venda de informação
+**Conflito atual:** Uma caçada valiosa está atraindo gente perigosa.
+**História:** Ilha do Luar Distante (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
+**Boato:** Conversa de cais em Ilha do Luar Distante (Grand Line): Uma caçada valiosa está atraindo gente perigosa.
+
+## GL-165 — Atol do Naufrágio Eterno
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Posto da Marinha ou conselho mercante
+**Economia:** Temperos raros, óleo de lanterna e vidraria
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Atol do Naufrágio Eterno (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Atol do Naufrágio Eterno (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-166 — Baía do Abismo Misteriosa
+`mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: qg_faccao · postura: desconfiada · fonte: jogo`
+**Autoridade:** Quartel-General da tradição Portos de Detetives (DC / Vertigo): polícia de porto comprada
+**Economia:** Contrabando, bancos e clubes
+**Conflito atual:** Guerra de cartéis e um vigilante que ninguém controla.
+**História:** Baía do Abismo Misteriosa (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Portos de Detetives (DC / Vertigo): Cidade de neblina, becos, mansões e cartéis.
+**Boato:** Conversa de cais em Baía do Abismo Misteriosa (Grand Line): Guerra de cartéis e um vigilante que ninguém controla.
+
+## GL-167 — Pontal da Bruma Sagrado
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: neutra · fonte: jogo`
+**Autoridade:** Posto da Marinha ou conselho mercante
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Pontal da Bruma Sagrado (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Pontal da Bruma Sagrado (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-168 — Farol da Baleia Pacífico
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconhecida · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Tinta especial, papel selado e cartografia simples
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Farol da Baleia Pacífico (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Farol da Baleia Pacífico (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-169 — Rocha de Prata Feroz
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: nen · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Recompensas, leilões e venda de informação
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Rocha de Prata Feroz (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
+**Boato:** Conversa de cais em Rocha de Prata Feroz (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-170 — Vila do Crepúsculo Cinzenta
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: mana · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Livros, pedras de mana e serviço de cavaleiros
+**Conflito atual:** Plebeus sem magia são desprezados e falam em rebelião.
+**História:** Vila do Crepúsculo Cinzenta (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
+**Boato:** Conversa de cais em Vila do Crepúsculo Cinzenta (Grand Line): Plebeus sem magia são desprezados e falam em rebelião.
+
+## GL-171 — Forte do Marinheiro Luminoso
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: mana · tipo de ilha: neutra · postura: desconfiada · fonte: jogo`
+**Autoridade:** Nobreza maga e esquadrões de cavaleiros
+**Economia:** Peixe seco, sal marinho e cordame grosso
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Forte do Marinheiro Luminoso (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
+**Boato:** Conversa de cais em Forte do Marinheiro Luminoso (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-172 — Santuário dos Corvos Velho
+`mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: aliada · postura: aliada · fonte: jogo`
+**Autoridade:** Liderança local aberta a acordo e abrigo discreto
+**Economia:** Talismãs, relíquias e exorcismo pago
+**Conflito atual:** Uma maldição nasceu de uma tragédia recente no porto.
+**História:** Santuário dos Corvos Velho (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
+**Boato:** Conversa de cais em Santuário dos Corvos Velho (Grand Line): Uma maldição nasceu de uma tragédia recente no porto.
+
+## GL-173 — Ilhote dos Pescadores Alto
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconhecida · fonte: jogo`
+**Autoridade:** Posto da Marinha ou conselho mercante
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Ilhote dos Pescadores Alto (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Ilhote dos Pescadores Alto (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-174 — Península do Temporal Branca
+`mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: neutra · postura: hostil · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Tecidos impermeáveis, velas de reserva e alcatrão
+**Conflito atual:** Uma maldição nasceu de uma tragédia recente no porto.
+**História:** Península do Temporal Branca (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
+**Boato:** Conversa de cais em Península do Temporal Branca (Grand Line): Uma maldição nasceu de uma tragédia recente no porto.
+
+## GL-175 — Angra do Vulcão Negra
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · fonte: jogo`
+**Autoridade:** Governo ou bando hostil a piratas forasteiros
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Angra do Vulcão Negra (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Angra do Vulcão Negra (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-176 — Refúgio da Névoa Perdido
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: sem_lei · postura: desconfiada · fonte: jogo`
+**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Refúgio da Névoa Perdido (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Refúgio da Névoa Perdido (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-177 — Fondeadouro do Falcão Selvagem
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Ervas medicinais, chá amargo e conservas de viagem
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Fondeadouro do Falcão Selvagem (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Fondeadouro do Falcão Selvagem (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-178 — Abrigo do Vagalume Profundo
+`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: respiracao · tipo de ilha: neutra · postura: desconhecida · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Lâminas solares, carvão e ervas
+**Conflito atual:** Um demônio ataca à noite e ninguém o acha de dia.
+**História:** Abrigo do Vagalume Profundo (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Serras da Respiração (Demon Slayer): Serra vulcânica, forjas e glicínias plantadas na entrada da vila.
+**Boato:** Conversa de cais em Abrigo do Vagalume Profundo (Grand Line): Um demônio ataca à noite e ninguém o acha de dia.
+
+## GL-179 — Costa do Faroleiro Esquecida
+`mar: Grand Line · cultura: Clãs de Selos (Naruto) · perigo: 7 · tier: S · região: Grand Line · zona: Ilha Secreta · tradição: chakra · tipo de ilha: neutra · postura: hostil · marcas: rumorOnly · fonte: jogo`
+**Autoridade:** Conselho de anciões do clã
+**Economia:** Pergaminhos, armas de arremesso e serviço de escolta
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Costa do Faroleiro Esquecida (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Clãs de Selos (Naruto): Vila escondida na névoa; o forasteiro é vigiado desde o primeiro passo.
+**Boato:** Rumor em circulação (Grand Line): viajantes dizem que Costa do Faroleiro Esquecida existe fora das cartas da Marinha, mas ninguém confirmou de perto.
+
+## GL-180 — Estreito do Ouro Velho Solitário
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Grãos, água potável filtrada e suprimento naval
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Estreito do Ouro Velho Solitário (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Estreito do Ouro Velho Solitário (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-181 — Canal do Trovão Antigo
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: mana · tipo de ilha: qg_faccao · postura: desconfiada · fonte: jogo`
+**Autoridade:** Quartel-General da tradição Reinos de Grimórios (Black Clover): nobreza maga e esquadrões de cavaleiros
+**Economia:** Livros, pedras de mana e serviço de cavaleiros
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Canal do Trovão Antigo (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
+**Boato:** Conversa de cais em Canal do Trovão Antigo (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-182 — Planalto da Serpente Oculto
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: neutra · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Treino, peregrinos e apostas do torneio
+**Conflito atual:** O torneio foi comprado por um nobre ou por um bando.
+**História:** Planalto da Serpente Oculto (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
+**Boato:** Conversa de cais em Planalto da Serpente Oculto (Grand Line): O torneio foi comprado por um nobre ou por um bando.
+
+## GL-183 — Monte do Coral Vibrante
+`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: respiracao · tipo de ilha: sem_lei · postura: desconhecida · fonte: jogo`
+**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
+**Economia:** Minério bruto, lâminas comuns e ferraria pesada
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Monte do Coral Vibrante (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Serras da Respiração (Demon Slayer): Serra vulcânica, forjas e glicínias plantadas na entrada da vila.
+**Boato:** Conversa de cais em Monte do Coral Vibrante (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-184 — Pico do Luar Fértil
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: hostil · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Treino, peregrinos e apostas do torneio
+**Conflito atual:** O torneio foi comprado por um nobre ou por um bando.
+**História:** Pico do Luar Fértil (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
+**Boato:** Conversa de cais em Pico do Luar Fértil (Grand Line): O torneio foi comprado por um nobre ou por um bando.
+
+## GL-185 — Porto do Naufrágio Ardente
+`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: fator_mutante · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Pesca, artesanato e contrabando de proteção
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Porto do Naufrágio Ardente (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Atóis dos Despertos (X-Men / Marvel): Atol isolado ou bairro escondido; olhar desconfiado para qualquer farda.
+**Boato:** Conversa de cais em Porto do Naufrágio Ardente (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-186 — Passagem do Abismo Escarpada
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Madeira de lei, pregos forjados e reparo de casco
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Passagem do Abismo Escarpada (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Passagem do Abismo Escarpada (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-187 — Praia da Bruma Distante
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: ki · tipo de ilha: hostil · postura: hostil · fonte: jogo`
+**Autoridade:** Governo ou bando hostil a piratas forasteiros
+**Economia:** Treino, peregrinos e apostas do torneio
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Praia da Bruma Distante (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
+**Boato:** Conversa de cais em Praia da Bruma Distante (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-188 — Garganta da Baleia Nebulosa
+`mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: alquimia · tipo de ilha: neutra · postura: desconhecida · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Minério, próteses e reparos
+**Conflito atual:** O governo está recrutando alquimistas à força.
+**História:** Garganta da Baleia Nebulosa (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Oficinas da Troca (Fullmetal Alchemist): Mina e oficina; círculos riscados no chão das casas.
+**Boato:** Conversa de cais em Garganta da Baleia Nebulosa (Grand Line): O governo está recrutando alquimistas à força.
+
+## GL-189 — Escarpada de Prata Eterna
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: nen · tipo de ilha: neutra · postura: hostil · fonte: jogo`
+**Autoridade:** Guilda de caçadores
+**Economia:** Temperos raros, óleo de lanterna e vidraria
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Escarpada de Prata Eterna (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
+**Boato:** Conversa de cais em Escarpada de Prata Eterna (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-190 — Cais do Crepúsculo Soberano
+`mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: aliada · postura: aliada · fonte: jogo`
+**Autoridade:** Liderança local aberta a acordo e abrigo discreto
+**Economia:** Talismãs, relíquias e exorcismo pago
+**Conflito atual:** Uma maldição nasceu de uma tragédia recente no porto.
+**História:** Cais do Crepúsculo Soberano (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
+**Boato:** Conversa de cais em Cais do Crepúsculo Soberano (Grand Line): Uma maldição nasceu de uma tragédia recente no porto.
+
+## GL-191 — Enseada das Estrelas Sagrada
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · fonte: jogo`
+**Autoridade:** Posto da Marinha ou conselho mercante
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Enseada das Estrelas Sagrada (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Enseada das Estrelas Sagrada (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-192 — Cabo da Maré Feroz
+`mar: Grand Line · cultura: Clãs de Selos (Naruto) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: chakra · tipo de ilha: neutra · postura: neutra · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Tinta especial, papel selado e cartografia simples
+**Conflito atual:** Um desertor com segredos do clã está solto no mar.
+**História:** Cabo da Maré Feroz (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Clãs de Selos (Naruto): Vila escondida na névoa; o forasteiro é vigiado desde o primeiro passo.
+**Boato:** Conversa de cais em Cabo da Maré Feroz (Grand Line): Um desertor com segredos do clã está solto no mar.
+
+## GL-193 — Recife do Segredo Esmeraldo
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: reiatsu · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Lâminas, funerais e guarda de almas
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Recife do Segredo Esmeraldo (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Dojôs da Lâmina Espiritual (Bleach): Mosteiro de espada ao lado de um cemitério de afogados.
+**Boato:** Conversa de cais em Recife do Segredo Esmeraldo (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-194 — Ilha do Salitre Luminosa
+`mar: Grand Line · cultura: Clãs de Selos (Naruto) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: chakra · tipo de ilha: neutra · postura: hostil · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Pergaminhos, armas de arremesso e serviço de escolta
+**Conflito atual:** Um desertor com segredos do clã está solto no mar.
+**História:** Ilha do Salitre Luminosa (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Clãs de Selos (Naruto): Vila escondida na névoa; o forasteiro é vigiado desde o primeiro passo.
+**Boato:** Conversa de cais em Ilha do Salitre Luminosa (Grand Line): Um desertor com segredos do clã está solto no mar.
+
+## GL-195 — Atol da Cascata Sereno
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: reiatsu · tipo de ilha: qg_marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Quartel-General da Marinha (alta patente e defesa pesada)
+**Economia:** Peixe seco, sal marinho e cordame grosso
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Atol da Cascata Sereno (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Dojôs da Lâmina Espiritual (Bleach): Mosteiro de espada ao lado de um cemitério de afogados.
+**Boato:** Conversa de cais em Atol da Cascata Sereno (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-196 — Baía das Gaivotas Alta
+`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: fator_mutante · tipo de ilha: qg_faccao · postura: desconfiada · fonte: jogo`
+**Autoridade:** Quartel-General da tradição Atóis dos Despertos (X-Men / Marvel): refúgio comunitário
+**Economia:** Pesca, artesanato e contrabando de proteção
+**Conflito atual:** Caçadores de despertos chegaram ao porto.
+**História:** Baía das Gaivotas Alta (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Atóis dos Despertos (X-Men / Marvel): Atol isolado ou bairro escondido; olhar desconfiado para qualquer farda.
+**Boato:** Conversa de cais em Baía das Gaivotas Alta (Grand Line): Caçadores de despertos chegaram ao porto.
+
+## GL-197 — Pontal do Penedo Sombrio
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: sem_lei · postura: neutra · fonte: jogo`
+**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Pontal do Penedo Sombrio (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Pontal do Penedo Sombrio (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-198 — Farol dos Naufragados Branco
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconhecida · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Tecidos impermeáveis, velas de reserva e alcatrão
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Farol dos Naufragados Branco (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Farol dos Naufragados Branco (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-199 — Rocha dos Golfinhos Dourada
+`mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: alquimia · tipo de ilha: hostil · postura: hostil · fonte: jogo`
+**Autoridade:** Governo ou bando hostil a piratas forasteiros
+**Economia:** Minério, próteses e reparos
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Rocha dos Golfinhos Dourada (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Oficinas da Troca (Fullmetal Alchemist): Mina e oficina; círculos riscados no chão das casas.
+**Boato:** Conversa de cais em Rocha dos Golfinhos Dourada (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-200 — Vila de Ferro Perdida
+`mar: Grand Line · cultura: Clãs de Selos (Naruto) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: chakra · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Pergaminhos, armas de arremesso e serviço de escolta
+**Conflito atual:** Um desertor com segredos do clã está solto no mar.
+**História:** Vila de Ferro Perdida (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Clãs de Selos (Naruto): Vila escondida na névoa; o forasteiro é vigiado desde o primeiro passo.
+**Boato:** Conversa de cais em Vila de Ferro Perdida (Grand Line): Um desertor com segredos do clã está solto no mar.
+
+## GL-201 — Forte da Alvorada Profundo
+`mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Ervas medicinais, chá amargo e conservas de viagem
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Forte da Alvorada Profundo (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
+**Boato:** Conversa de cais em Forte da Alvorada Profundo (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-202 — Santuário do Dragão Bravo
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 6 · tier: B · região: Ilhas do Céu · zona: Ilha do Céu · tradição: ki · tipo de ilha: neutra · postura: neutra · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Treino, peregrinos e apostas do torneio
+**Conflito atual:** O torneio foi comprado por um nobre ou por um bando.
+**História:** Santuário do Dragão Bravo (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
+**Boato:** Conversa de cais em Santuário do Dragão Bravo (Grand Line): O torneio foi comprado por um nobre ou por um bando.
+
+## GL-203 — Ilhote das Conchas Solitário
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: mana · tipo de ilha: neutra · postura: desconhecida · fonte: jogo`
+**Autoridade:** Nobreza maga e esquadrões de cavaleiros
+**Economia:** Livros, pedras de mana e serviço de cavaleiros
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Ilhote das Conchas Solitário (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
+**Boato:** Conversa de cais em Ilhote das Conchas Solitário (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-204 — Península do Horizonte Mística
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: ki · tipo de ilha: sem_lei · postura: hostil · fonte: jogo`
+**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
+**Economia:** Grãos, água potável filtrada e suprimento naval
+**Conflito atual:** O torneio foi comprado por um nobre ou por um bando.
+**História:** Península do Horizonte Mística (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
+**Boato:** Conversa de cais em Península do Horizonte Mística (Grand Line): O torneio foi comprado por um nobre ou por um bando.
+
+## GL-205 — Angra da Calmaria Oculta
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: mana · tipo de ilha: hostil · postura: hostil · fonte: jogo`
+**Autoridade:** Governo ou bando hostil a piratas forasteiros
+**Economia:** Livros, pedras de mana e serviço de cavaleiros
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Angra da Calmaria Oculta (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
+**Boato:** Conversa de cais em Angra da Calmaria Oculta (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-206 — Refúgio das Sombras Silencioso
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: nen · tipo de ilha: neutra · postura: desconfiada · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Recompensas, leilões e venda de informação
+**Conflito atual:** Uma caçada valiosa está atraindo gente perigosa.
+**História:** Refúgio das Sombras Silencioso (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
+**Boato:** Conversa de cais em Refúgio das Sombras Silencioso (Grand Line): Uma caçada valiosa está atraindo gente perigosa.
+
+## GL-207 — Fondeadouro do Vento Fértil
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: neutra · fonte: jogo`
+**Autoridade:** Mestre do templo
+**Economia:** Minério bruto, lâminas comuns e ferraria pesada
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Fondeadouro do Vento Fértil (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
+**Boato:** Conversa de cais em Fondeadouro do Vento Fértil (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-208 — Abrigo do Tubarão Gelado
+`mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: aliada · postura: aliada · fonte: jogo`
+**Autoridade:** Liderança local aberta a acordo e abrigo discreto
+**Economia:** Talismãs, relíquias e exorcismo pago
+**Conflito atual:** Uma maldição nasceu de uma tragédia recente no porto.
+**História:** Abrigo do Tubarão Gelado (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
+**Boato:** Conversa de cais em Abrigo do Tubarão Gelado (Grand Line): Uma maldição nasceu de uma tragédia recente no porto.
+
+## GL-209 — Costa do Fogo Morto Ardente
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: ferro_negro · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Aço, mercenários e sucata de guerra
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Costa do Fogo Morto Ardente (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Fortalezas do Ferro Negro (Berserk): Muralhas, campo de batalha e mercenários em todo canto.
+**Boato:** Conversa de cais em Costa do Fogo Morto Ardente (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-210 — Estreito das Almas Rochoso
+`mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: alquimia · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Madeira de lei, pregos forjados e reparo de casco
+**Conflito atual:** O governo está recrutando alquimistas à força.
+**História:** Estreito das Almas Rochoso (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Oficinas da Troca (Fullmetal Alchemist): Mina e oficina; círculos riscados no chão das casas.
+**Boato:** Conversa de cais em Estreito das Almas Rochoso (Grand Line): O governo está recrutando alquimistas à força.
+
+## GL-211 — Canal das Estrelas Distante
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · fonte: jogo`
+**Autoridade:** Governo ou bando hostil a piratas forasteiros
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Canal das Estrelas Distante (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Canal das Estrelas Distante (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-212 — Planalto da Maré Eterno
+`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: fator_mutante · tipo de ilha: neutra · postura: neutra · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Pesca, artesanato e contrabando de proteção
+**Conflito atual:** Caçadores de despertos chegaram ao porto.
+**História:** Planalto da Maré Eterno (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Atóis dos Despertos (X-Men / Marvel): Atol isolado ou bairro escondido; olhar desconfiado para qualquer farda.
+**Boato:** Conversa de cais em Planalto da Maré Eterno (Grand Line): Caçadores de despertos chegaram ao porto.
+
+## GL-213 — Monte do Segredo Misterioso
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconhecida · fonte: jogo`
+**Autoridade:** Posto da Marinha ou conselho mercante
+**Economia:** Temperos raros, óleo de lanterna e vidraria
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Monte do Segredo Misterioso (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Monte do Segredo Misterioso (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-214 — Pico do Salitre Sagrado
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: hostil · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Pico do Salitre Sagrado (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Pico do Salitre Sagrado (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-215 — Porto da Cascata Pacífico
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Posto da Marinha ou conselho mercante
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Porto da Cascata Pacífico (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Porto da Cascata Pacífico (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-216 — Passagem das Gaivotas Esmeralda
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: reiatsu · tipo de ilha: neutra · postura: desconfiada · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Tinta especial, papel selado e cartografia simples
+**Conflito atual:** Almas de afogados que não descansam rondam a praia.
+**História:** Passagem das Gaivotas Esmeralda (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Dojôs da Lâmina Espiritual (Bleach): Mosteiro de espada ao lado de um cemitério de afogados.
+**Boato:** Conversa de cais em Passagem das Gaivotas Esmeralda (Grand Line): Almas de afogados que não descansam rondam a praia.
+
+## GL-217 — Praia do Penedo Cinzenta
+`mar: Grand Line · cultura: Clãs de Selos (Naruto) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: chakra · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Pergaminhos, armas de arremesso e serviço de escolta
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Praia do Penedo Cinzenta (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Clãs de Selos (Naruto): Vila escondida na névoa; o forasteiro é vigiado desde o primeiro passo.
+**Boato:** Conversa de cais em Praia do Penedo Cinzenta (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-218 — Garganta dos Naufragados Luminosa
+`mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: sem_lei · postura: desconhecida · fonte: jogo`
+**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
+**Economia:** Contrabando, bancos e clubes
+**Conflito atual:** Guerra de cartéis e um vigilante que ninguém controla.
+**História:** Garganta dos Naufragados Luminosa (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Portos de Detetives (DC / Vertigo): Cidade de neblina, becos, mansões e cartéis.
+**Boato:** Conversa de cais em Garganta dos Naufragados Luminosa (Grand Line): Guerra de cartéis e um vigilante que ninguém controla.
+
+## GL-219 — Escarpada dos Golfinhos Velha
+`mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: neutra · postura: hostil · fonte: jogo`
+**Autoridade:** Escola de feiticeiros e sacerdotes
+**Economia:** Peixe seco, sal marinho e cordame grosso
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Escarpada dos Golfinhos Velha (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
+**Boato:** Conversa de cais em Escarpada dos Golfinhos Velha (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-220 — Cais de Ferro Alto
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: mana · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Livros, pedras de mana e serviço de cavaleiros
+**Conflito atual:** Plebeus sem magia são desprezados e falam em rebelião.
+**História:** Cais de Ferro Alto (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
+**Boato:** Conversa de cais em Cais de Ferro Alto (Grand Line): Plebeus sem magia são desprezados e falam em rebelião.
+
+## GL-221 — Enseada do Crepúsculo Branca
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · fonte: jogo`
+**Autoridade:** Posto da Marinha ou conselho mercante
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Enseada do Crepúsculo Branca (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Enseada do Crepúsculo Branca (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-222 — Cabo do Marinheiro Negro
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: ferro_negro · tipo de ilha: neutra · postura: neutra · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Tecidos impermeáveis, velas de reserva e alcatrão
+**Conflito atual:** Um cerco antigo que ninguém lembra por que começou.
+**História:** Cabo do Marinheiro Negro (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Fortalezas do Ferro Negro (Berserk): Muralhas, campo de batalha e mercenários em todo canto.
+**Boato:** Conversa de cais em Cabo do Marinheiro Negro (Grand Line): Um cerco antigo que ninguém lembra por que começou.
+
+## GL-223 — Recife dos Corvos Perdido
+`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: fator_mutante · tipo de ilha: hostil · postura: hostil · fonte: jogo`
+**Autoridade:** Governo ou bando hostil a piratas forasteiros
+**Economia:** Pesca, artesanato e contrabando de proteção
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Recife dos Corvos Perdido (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Atóis dos Despertos (X-Men / Marvel): Atol isolado ou bairro escondido; olhar desconfiado para qualquer farda.
+**Boato:** Conversa de cais em Recife dos Corvos Perdido (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-224 — Ilha dos Pescadores Selvagem
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: hostil · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Ilha dos Pescadores Selvagem (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Ilha dos Pescadores Selvagem (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-225 — Atol do Temporal Bravo
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: mana · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Ervas medicinais, chá amargo e conservas de viagem
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Atol do Temporal Bravo (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
+**Boato:** Conversa de cais em Atol do Temporal Bravo (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-226 — Baía do Vulcão Esquecida
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: reiatsu · tipo de ilha: qg_faccao · postura: desconfiada · fonte: jogo`
+**Autoridade:** Quartel-General da tradição Dojôs da Lâmina Espiritual (Bleach): capitão do dojô
+**Economia:** Lâminas, funerais e guarda de almas
+**Conflito atual:** Almas de afogados que não descansam rondam a praia.
+**História:** Baía do Vulcão Esquecida (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Dojôs da Lâmina Espiritual (Bleach): Mosteiro de espada ao lado de um cemitério de afogados.
+**Boato:** Conversa de cais em Baía do Vulcão Esquecida (Grand Line): Almas de afogados que não descansam rondam a praia.
+
+## GL-227 — Pontal da Névoa Místico
+`mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: neutra · postura: neutra · fonte: jogo`
+**Autoridade:** Escola de feiticeiros e sacerdotes
+**Economia:** Talismãs, relíquias e exorcismo pago
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Pontal da Névoa Místico (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
+**Boato:** Conversa de cais em Pontal da Névoa Místico (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-228 — Farol do Falcão Antigo
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconhecida · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Grãos, água potável filtrada e suprimento naval
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Farol do Falcão Antigo (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Farol do Falcão Antigo (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-229 — Rocha do Vagalume Oculta
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · fonte: jogo`
+**Autoridade:** Governo ou bando hostil a piratas forasteiros
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Rocha do Vagalume Oculta (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Rocha do Vagalume Oculta (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-230 — Vila do Faroleiro Vibrante
+`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: respiracao · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Lâminas solares, carvão e ervas
+**Conflito atual:** Um demônio ataca à noite e ninguém o acha de dia.
+**História:** Vila do Faroleiro Vibrante (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Serras da Respiração (Demon Slayer): Serra vulcânica, forjas e glicínias plantadas na entrada da vila.
+**Boato:** Conversa de cais em Vila do Faroleiro Vibrante (Grand Line): Um demônio ataca à noite e ninguém o acha de dia.
+
+## GL-231 — Forte do Ouro Velho Fértil
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: mana · tipo de ilha: neutra · postura: desconfiada · fonte: jogo`
+**Autoridade:** Nobreza maga e esquadrões de cavaleiros
+**Economia:** Minério bruto, lâminas comuns e ferraria pesada
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Forte do Ouro Velho Fértil (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
+**Boato:** Conversa de cais em Forte do Ouro Velho Fértil (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-232 — Santuário do Trovão Ardente
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: sem_lei · postura: neutra · fonte: jogo`
+**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Santuário do Trovão Ardente (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Santuário do Trovão Ardente (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-233 — Ilhote da Serpente Escarpado
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: mana · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Livros, pedras de mana e serviço de cavaleiros
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Ilhote da Serpente Escarpado (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
+**Boato:** Conversa de cais em Ilhote da Serpente Escarpado (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-234 — Península do Coral Distante
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: hostil · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Madeira de lei, pregos forjados e reparo de casco
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Península do Coral Distante (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Península do Coral Distante (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-235 — Angra do Luar Nebulosa
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: ki · tipo de ilha: hostil · postura: hostil · fonte: jogo`
+**Autoridade:** Governo ou bando hostil a piratas forasteiros
+**Economia:** Treino, peregrinos e apostas do torneio
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Angra do Luar Nebulosa (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
+**Boato:** Conversa de cais em Angra do Luar Nebulosa (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-236 — Refúgio do Naufrágio Misterioso
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: desconfiada · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Treino, peregrinos e apostas do torneio
+**Conflito atual:** O torneio foi comprado por um nobre ou por um bando.
+**História:** Refúgio do Naufrágio Misterioso (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
+**Boato:** Conversa de cais em Refúgio do Naufrágio Misterioso (Grand Line): O torneio foi comprado por um nobre ou por um bando.
+
+## GL-237 — Fondeadouro do Abismo Soberano
+`mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: neutra · postura: neutra · fonte: jogo`
+**Autoridade:** Escola de feiticeiros e sacerdotes
+**Economia:** Temperos raros, óleo de lanterna e vidraria
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Fondeadouro do Abismo Soberano (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
+**Boato:** Conversa de cais em Fondeadouro do Abismo Soberano (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-238 — Abrigo da Bruma Pacífico
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: mana · tipo de ilha: neutra · postura: desconhecida · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Livros, pedras de mana e serviço de cavaleiros
+**Conflito atual:** Plebeus sem magia são desprezados e falam em rebelião.
+**História:** Abrigo da Bruma Pacífico (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
+**Boato:** Conversa de cais em Abrigo da Bruma Pacífico (Grand Line): Plebeus sem magia são desprezados e falam em rebelião.
+
+## GL-239 — Costa da Baleia Feroz
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: sem_lei · postura: hostil · fonte: jogo`
+**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Costa da Baleia Feroz (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Costa da Baleia Feroz (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-240 — Estreito de Prata Esmeraldo
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Tinta especial, papel selado e cartografia simples
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Estreito de Prata Esmeraldo (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Estreito de Prata Esmeraldo (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-241 — Canal do Crepúsculo Luminoso
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: ferro_negro · tipo de ilha: qg_faccao · postura: desconfiada · fonte: jogo`
+**Autoridade:** Quartel-General da tradição Fortalezas do Ferro Negro (Berserk): senhor da guerra ou companhia mercenária
+**Economia:** Aço, mercenários e sucata de guerra
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Canal do Crepúsculo Luminoso (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Fortalezas do Ferro Negro (Berserk): Muralhas, campo de batalha e mercenários em todo canto.
+**Boato:** Conversa de cais em Canal do Crepúsculo Luminoso (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-242 — Planalto do Marinheiro Sereno
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: neutra · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Planalto do Marinheiro Sereno (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Planalto do Marinheiro Sereno (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-243 — Monte dos Corvos Alto
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: reiatsu · tipo de ilha: neutra · postura: desconhecida · fonte: jogo`
+**Autoridade:** Capitão do dojô
+**Economia:** Peixe seco, sal marinho e cordame grosso
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Monte dos Corvos Alto (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Dojôs da Lâmina Espiritual (Bleach): Mosteiro de espada ao lado de um cemitério de afogados.
+**Boato:** Conversa de cais em Monte dos Corvos Alto (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-244 — Pico dos Pescadores Sombrio
+`mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: aliada · postura: aliada · fonte: jogo`
+**Autoridade:** Liderança local aberta a acordo e abrigo discreto
+**Economia:** Contrabando, bancos e clubes
+**Conflito atual:** Guerra de cartéis e um vigilante que ninguém controla.
+**História:** Pico dos Pescadores Sombrio (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Portos de Detetives (DC / Vertigo): Cidade de neblina, becos, mansões e cartéis.
+**Boato:** Conversa de cais em Pico dos Pescadores Sombrio (Grand Line): Guerra de cartéis e um vigilante que ninguém controla.
+
+## GL-245 — Porto do Temporal Negro
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: ferro_negro · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Senhor da guerra ou companhia mercenária
+**Economia:** Aço, mercenários e sucata de guerra
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Porto do Temporal Negro (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Fortalezas do Ferro Negro (Berserk): Muralhas, campo de batalha e mercenários em todo canto.
+**Boato:** Conversa de cais em Porto do Temporal Negro (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-246 — Passagem do Vulcão Dourada
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: mana · tipo de ilha: sem_lei · postura: desconfiada · fonte: jogo`
+**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
+**Economia:** Tecidos impermeáveis, velas de reserva e alcatrão
+**Conflito atual:** Plebeus sem magia são desprezados e falam em rebelião.
+**História:** Passagem do Vulcão Dourada (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
+**Boato:** Conversa de cais em Passagem do Vulcão Dourada (Grand Line): Plebeus sem magia são desprezados e falam em rebelião.
+
+## GL-247 — Praia da Névoa Selvagem
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · fonte: jogo`
+**Autoridade:** Governo ou bando hostil a piratas forasteiros
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Praia da Névoa Selvagem (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Praia da Névoa Selvagem (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-248 — Garganta do Falcão Profunda
+`mar: Grand Line · cultura: Clãs de Selos (Naruto) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: chakra · tipo de ilha: neutra · postura: desconhecida · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Pergaminhos, armas de arremesso e serviço de escolta
+**Conflito atual:** Um desertor com segredos do clã está solto no mar.
+**História:** Garganta do Falcão Profunda (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Clãs de Selos (Naruto): Vila escondida na névoa; o forasteiro é vigiado desde o primeiro passo.
+**Boato:** Conversa de cais em Garganta do Falcão Profunda (Grand Line): Um desertor com segredos do clã está solto no mar.
+
+## GL-249 — Escarpada do Vagalume Brava
+`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: fator_mutante · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Ervas medicinais, chá amargo e conservas de viagem
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Escarpada do Vagalume Brava (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Atóis dos Despertos (X-Men / Marvel): Atol isolado ou bairro escondido; olhar desconfiado para qualquer farda.
+**Boato:** Conversa de cais em Escarpada do Vagalume Brava (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-250 — Cais do Faroleiro Solitário
+`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: respiracao · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Lâminas solares, carvão e ervas
+**Conflito atual:** Um demônio ataca à noite e ninguém o acha de dia.
+**História:** Cais do Faroleiro Solitário (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Serras da Respiração (Demon Slayer): Serra vulcânica, forjas e glicínias plantadas na entrada da vila.
+**Boato:** Conversa de cais em Cais do Faroleiro Solitário (Grand Line): Um demônio ataca à noite e ninguém o acha de dia.
+
+## GL-251 — Enseada de Ferro Mística
+`mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: neutra · postura: desconfiada · fonte: jogo`
+**Autoridade:** Escola de feiticeiros e sacerdotes
+**Economia:** Talismãs, relíquias e exorcismo pago
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Enseada de Ferro Mística (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
+**Boato:** Conversa de cais em Enseada de Ferro Mística (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-252 — Cabo da Alvorada Oculto
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: nen · tipo de ilha: neutra · postura: neutra · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Grãos, água potável filtrada e suprimento naval
+**Conflito atual:** Uma caçada valiosa está atraindo gente perigosa.
+**História:** Cabo da Alvorada Oculto (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
+**Boato:** Conversa de cais em Cabo da Alvorada Oculto (Grand Line): Uma caçada valiosa está atraindo gente perigosa.
+
+## GL-253 — Recife do Dragão Silencioso
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · fonte: jogo`
+**Autoridade:** Governo ou bando hostil a piratas forasteiros
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Recife do Dragão Silencioso (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Recife do Dragão Silencioso (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-254 — Ilha das Conchas Fértil
+`mar: Grand Line · cultura: Clãs de Selos (Naruto) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: chakra · tipo de ilha: neutra · postura: hostil · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Pergaminhos, armas de arremesso e serviço de escolta
+**Conflito atual:** Um desertor com segredos do clã está solto no mar.
+**História:** Ilha das Conchas Fértil (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Clãs de Selos (Naruto): Vila escondida na névoa; o forasteiro é vigiado desde o primeiro passo.
+**Boato:** Conversa de cais em Ilha das Conchas Fértil (Grand Line): Um desertor com segredos do clã está solto no mar.
+
+## GL-255 — Atol do Horizonte Gelado
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: ferro_negro · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Senhor da guerra ou companhia mercenária
+**Economia:** Minério bruto, lâminas comuns e ferraria pesada
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Atol do Horizonte Gelado (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Fortalezas do Ferro Negro (Berserk): Muralhas, campo de batalha e mercenários em todo canto.
+**Boato:** Conversa de cais em Atol do Horizonte Gelado (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-256 — Baía da Calmaria Escarpada
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Baía da Calmaria Escarpada (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Baía da Calmaria Escarpada (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-257 — Pontal das Sombras Rochoso
+`mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: alquimia · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Minério, próteses e reparos
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Pontal das Sombras Rochoso (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Oficinas da Troca (Fullmetal Alchemist): Mina e oficina; círculos riscados no chão das casas.
+**Boato:** Conversa de cais em Pontal das Sombras Rochoso (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-258 — Farol do Vento Nebuloso
+`mar: Grand Line · cultura: Clãs de Selos (Naruto) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: chakra · tipo de ilha: neutra · postura: desconhecida · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Madeira de lei, pregos forjados e reparo de casco
+**Conflito atual:** Um desertor com segredos do clã está solto no mar.
+**História:** Farol do Vento Nebuloso (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Clãs de Selos (Naruto): Vila escondida na névoa; o forasteiro é vigiado desde o primeiro passo.
+**Boato:** Conversa de cais em Farol do Vento Nebuloso (Grand Line): Um desertor com segredos do clã está solto no mar.
+
+## GL-259 — Rocha do Tubarão Eterna
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: ferro_negro · tipo de ilha: hostil · postura: hostil · fonte: jogo`
+**Autoridade:** Governo ou bando hostil a piratas forasteiros
+**Economia:** Aço, mercenários e sucata de guerra
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Rocha do Tubarão Eterna (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Fortalezas do Ferro Negro (Berserk): Muralhas, campo de batalha e mercenários em todo canto.
+**Boato:** Conversa de cais em Rocha do Tubarão Eterna (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-260 — Vila do Fogo Morto Misteriosa
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: mana · tipo de ilha: sem_lei · postura: tolera · fonte: jogo`
+**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
+**Economia:** Livros, pedras de mana e serviço de cavaleiros
+**Conflito atual:** Plebeus sem magia são desprezados e falam em rebelião.
+**História:** Vila do Fogo Morto Misteriosa (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
+**Boato:** Conversa de cais em Vila do Fogo Morto Misteriosa (Grand Line): Plebeus sem magia são desprezados e falam em rebelião.
+
+## GL-261 — Forte das Almas Sagrado
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: reiatsu · tipo de ilha: neutra · postura: desconfiada · fonte: jogo`
+**Autoridade:** Capitão do dojô
+**Economia:** Temperos raros, óleo de lanterna e vidraria
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Forte das Almas Sagrado (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Dojôs da Lâmina Espiritual (Bleach): Mosteiro de espada ao lado de um cemitério de afogados.
+**Boato:** Conversa de cais em Forte das Almas Sagrado (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-262 — Santuário das Estrelas Pacífico
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: aliada · postura: aliada · fonte: jogo`
+**Autoridade:** Liderança local aberta a acordo e abrigo discreto
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Santuário das Estrelas Pacífico (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Santuário das Estrelas Pacífico (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-263 — Ilhote da Maré Esmeraldo
+`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 7 · tier: SS · região: Grand Line · zona: Ilha Lendária · tradição: fator_mutante · tipo de ilha: neutra · postura: desconhecida · marcas: rumorOnly · fonte: jogo`
+**Autoridade:** Refúgio comunitário
+**Economia:** Pesca, artesanato e contrabando de proteção
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Ilhote da Maré Esmeraldo (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Atóis dos Despertos (X-Men / Marvel): Atol isolado ou bairro escondido; olhar desconfiado para qualquer farda.
+**Boato:** Rumor em circulação (Grand Line): viajantes dizem que Ilhote da Maré Esmeraldo existe fora das cartas da Marinha, mas ninguém confirmou de perto.
+
+## GL-264 — Península do Segredo Cinzenta
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: hostil · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Tinta especial, papel selado e cartografia simples
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Península do Segredo Cinzenta (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Península do Segredo Cinzenta (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-265 — Angra do Salitre Serena
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: ferro_negro · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Aço, mercenários e sucata de guerra
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Angra do Salitre Serena (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Fortalezas do Ferro Negro (Berserk): Muralhas, campo de batalha e mercenários em todo canto.
+**Boato:** Conversa de cais em Angra do Salitre Serena (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-266 — Refúgio da Cascata Velho
+`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: respiracao · tipo de ilha: neutra · postura: desconfiada · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Lâminas solares, carvão e ervas
+**Conflito atual:** Um demônio ataca à noite e ninguém o acha de dia.
+**História:** Refúgio da Cascata Velho (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Serras da Respiração (Demon Slayer): Serra vulcânica, forjas e glicínias plantadas na entrada da vila.
+**Boato:** Conversa de cais em Refúgio da Cascata Velho (Grand Line): Um demônio ataca à noite e ninguém o acha de dia.
+
+## GL-267 — Fondeadouro das Gaivotas Sombrio
+`mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: sem_lei · postura: neutra · fonte: jogo`
+**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
+**Economia:** Peixe seco, sal marinho e cordame grosso
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Fondeadouro das Gaivotas Sombrio (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
+**Boato:** Conversa de cais em Fondeadouro das Gaivotas Sombrio (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-268 — Abrigo do Penedo Branco
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 6 · tier: A · região: Grand Line · zona: Ilha Secreta · tradição: nen · tipo de ilha: neutra · postura: desconhecida · marcas: rumorOnly · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Recompensas, leilões e venda de informação
+**Conflito atual:** Uma caçada valiosa está atraindo gente perigosa.
+**História:** Abrigo do Penedo Branco (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
+**Boato:** Rumor em circulação (Grand Line): viajantes dizem que Abrigo do Penedo Branco existe fora das cartas da Marinha, mas ninguém confirmou de perto.
+
+## GL-269 — Costa dos Naufragados Negra
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 7 · tier: A · região: Ilhas do Céu · zona: Ilha do Céu · tradição: haki · tipo de ilha: neutra · postura: hostil · fonte: jogo`
+**Autoridade:** Posto da Marinha ou conselho mercante
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Costa dos Naufragados Negra (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Costa dos Naufragados Negra (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-270 — Estreito dos Golfinhos Perdido
+`mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Tecidos impermeáveis, velas de reserva e alcatrão
+**Conflito atual:** Guerra de cartéis e um vigilante que ninguém controla.
+**História:** Estreito dos Golfinhos Perdido (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Portos de Detetives (DC / Vertigo): Cidade de neblina, becos, mansões e cartéis.
+**Boato:** Conversa de cais em Estreito dos Golfinhos Perdido (Grand Line): Guerra de cartéis e um vigilante que ninguém controla.
+
+## GL-271 — Canal de Ferro Selvagem
+`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: respiracao · tipo de ilha: qg_faccao · postura: desconfiada · fonte: jogo`
+**Autoridade:** Quartel-General da tradição Serras da Respiração (Demon Slayer): mestre de caçadores e ferreiros
+**Economia:** Lâminas solares, carvão e ervas
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Canal de Ferro Selvagem (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Serras da Respiração (Demon Slayer): Serra vulcânica, forjas e glicínias plantadas na entrada da vila.
+**Boato:** Conversa de cais em Canal de Ferro Selvagem (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-272 — Planalto da Alvorada Bravo
+`mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: neutra · postura: neutra · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Contrabando, bancos e clubes
+**Conflito atual:** Guerra de cartéis e um vigilante que ninguém controla.
+**História:** Planalto da Alvorada Bravo (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Portos de Detetives (DC / Vertigo): Cidade de neblina, becos, mansões e cartéis.
+**Boato:** Conversa de cais em Planalto da Alvorada Bravo (Grand Line): Guerra de cartéis e um vigilante que ninguém controla.
+
+## GL-273 — Monte do Dragão Esquecido
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: mana · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Ervas medicinais, chá amargo e conservas de viagem
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Monte do Dragão Esquecido (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
+**Boato:** Conversa de cais em Monte do Dragão Esquecido (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-274 — Pico das Conchas Místico
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: sem_lei · postura: hostil · fonte: jogo`
+**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Pico das Conchas Místico (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Pico das Conchas Místico (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-275 — Porto do Horizonte Antigo
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Posto da Marinha ou conselho mercante
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Porto do Horizonte Antigo (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Porto do Horizonte Antigo (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-276 — Passagem da Calmaria Silenciosa
+`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: fator_mutante · tipo de ilha: neutra · postura: desconfiada · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Grãos, água potável filtrada e suprimento naval
+**Conflito atual:** Caçadores de despertos chegaram ao porto.
+**História:** Passagem da Calmaria Silenciosa (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Atóis dos Despertos (X-Men / Marvel): Atol isolado ou bairro escondido; olhar desconfiado para qualquer farda.
+**Boato:** Conversa de cais em Passagem da Calmaria Silenciosa (Grand Line): Caçadores de despertos chegaram ao porto.
+
+## GL-277 — Praia das Sombras Vibrante
+`mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: alquimia · tipo de ilha: hostil · postura: hostil · fonte: jogo`
+**Autoridade:** Governo ou bando hostil a piratas forasteiros
+**Economia:** Minério, próteses e reparos
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Praia das Sombras Vibrante (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Oficinas da Troca (Fullmetal Alchemist): Mina e oficina; círculos riscados no chão das casas.
+**Boato:** Conversa de cais em Praia das Sombras Vibrante (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-278 — Garganta do Vento Gelada
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: reiatsu · tipo de ilha: neutra · postura: desconhecida · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Lâminas, funerais e guarda de almas
+**Conflito atual:** Almas de afogados que não descansam rondam a praia.
+**História:** Garganta do Vento Gelada (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Dojôs da Lâmina Espiritual (Bleach): Mosteiro de espada ao lado de um cemitério de afogados.
+**Boato:** Conversa de cais em Garganta do Vento Gelada (Grand Line): Almas de afogados que não descansam rondam a praia.
+
+## GL-279 — Escarpada do Tubarão Ardente
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: hostil · fonte: jogo`
+**Autoridade:** Posto da Marinha ou conselho mercante
+**Economia:** Minério bruto, lâminas comuns e ferraria pesada
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Escarpada do Tubarão Ardente (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Escarpada do Tubarão Ardente (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-280 — Cais do Fogo Morto Escarpado
+`mar: Grand Line · cultura: Clãs de Selos (Naruto) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: chakra · tipo de ilha: aliada · postura: aliada · fonte: jogo`
+**Autoridade:** Liderança local aberta a acordo e abrigo discreto
+**Economia:** Pergaminhos, armas de arremesso e serviço de escolta
+**Conflito atual:** Um desertor com segredos do clã está solto no mar.
+**História:** Cais do Fogo Morto Escarpado (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Clãs de Selos (Naruto): Vila escondida na névoa; o forasteiro é vigiado desde o primeiro passo.
+**Boato:** Conversa de cais em Cais do Fogo Morto Escarpado (Grand Line): Um desertor com segredos do clã está solto no mar.
+
+## GL-281 — Enseada do Faroleiro Distante
+`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: fator_mutante · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Pesca, artesanato e contrabando de proteção
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Enseada do Faroleiro Distante (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Atóis dos Despertos (X-Men / Marvel): Atol isolado ou bairro escondido; olhar desconfiado para qualquer farda.
+**Boato:** Conversa de cais em Enseada do Faroleiro Distante (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-282 — Cabo do Ouro Velho Nebuloso
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: neutra · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Madeira de lei, pregos forjados e reparo de casco
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Cabo do Ouro Velho Nebuloso (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Cabo do Ouro Velho Nebuloso (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-283 — Recife do Trovão Misterioso
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · fonte: jogo`
+**Autoridade:** Governo ou bando hostil a piratas forasteiros
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Recife do Trovão Misterioso (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Recife do Trovão Misterioso (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-284 — Ilha da Serpente Soberana
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: hostil · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Ilha da Serpente Soberana (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Ilha da Serpente Soberana (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-285 — Atol do Coral Pacífico
+`mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Polícia de porto comprada
+**Economia:** Temperos raros, óleo de lanterna e vidraria
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Atol do Coral Pacífico (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Portos de Detetives (DC / Vertigo): Cidade de neblina, becos, mansões e cartéis.
+**Boato:** Conversa de cais em Atol do Coral Pacífico (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-286 — Baía do Luar Feroz
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Baía do Luar Feroz (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Baía do Luar Feroz (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-287 — Pontal do Naufrágio Cinzento
+`mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: neutra · postura: neutra · fonte: jogo`
+**Autoridade:** Escola de feiticeiros e sacerdotes
+**Economia:** Talismãs, relíquias e exorcismo pago
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Pontal do Naufrágio Cinzento (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
+**Boato:** Conversa de cais em Pontal do Naufrágio Cinzento (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-288 — Farol do Abismo Luminoso
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: nen · tipo de ilha: sem_lei · postura: desconhecida · fonte: jogo`
+**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
+**Economia:** Tinta especial, papel selado e cartografia simples
+**Conflito atual:** Uma caçada valiosa está atraindo gente perigosa.
+**História:** Farol do Abismo Luminoso (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
+**Boato:** Conversa de cais em Farol do Abismo Luminoso (Grand Line): Uma caçada valiosa está atraindo gente perigosa.
+
+## GL-289 — Rocha da Bruma Velha
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: reiatsu · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Lâminas, funerais e guarda de almas
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Rocha da Bruma Velha (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Dojôs da Lâmina Espiritual (Bleach): Mosteiro de espada ao lado de um cemitério de afogados.
+**Boato:** Conversa de cais em Rocha da Bruma Velha (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-290 — Vila da Baleia Alta
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: mana · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Livros, pedras de mana e serviço de cavaleiros
+**Conflito atual:** Plebeus sem magia são desprezados e falam em rebelião.
+**História:** Vila da Baleia Alta (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
+**Boato:** Conversa de cais em Vila da Baleia Alta (Grand Line): Plebeus sem magia são desprezados e falam em rebelião.
+
+## GL-291 — Forte de Prata Sombrio
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · fonte: jogo`
+**Autoridade:** Posto da Marinha ou conselho mercante
+**Economia:** Peixe seco, sal marinho e cordame grosso
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Forte de Prata Sombrio (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Forte de Prata Sombrio (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-292 — Santuário do Crepúsculo Negro
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: qg_marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Quartel-General da Marinha (alta patente e defesa pesada)
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Santuário do Crepúsculo Negro (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Santuário do Crepúsculo Negro (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-293 — Ilhote do Marinheiro Dourado
+`mar: Grand Line · cultura: Clãs de Selos (Naruto) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: chakra · tipo de ilha: neutra · postura: desconhecida · fonte: jogo`
+**Autoridade:** Conselho de anciões do clã
+**Economia:** Pergaminhos, armas de arremesso e serviço de escolta
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Ilhote do Marinheiro Dourado (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Clãs de Selos (Naruto): Vila escondida na névoa; o forasteiro é vigiado desde o primeiro passo.
+**Boato:** Conversa de cais em Ilhote do Marinheiro Dourado (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-294 — Península dos Corvos Selvagem
+`mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: alquimia · tipo de ilha: neutra · postura: hostil · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Tecidos impermeáveis, velas de reserva e alcatrão
+**Conflito atual:** O governo está recrutando alquimistas à força.
+**História:** Península dos Corvos Selvagem (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Oficinas da Troca (Fullmetal Alchemist): Mina e oficina; círculos riscados no chão das casas.
+**Boato:** Conversa de cais em Península dos Corvos Selvagem (Grand Line): O governo está recrutando alquimistas à força.
+
+## GL-295 — Angra dos Pescadores Profunda
+`mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: alquimia · tipo de ilha: hostil · postura: hostil · fonte: jogo`
+**Autoridade:** Governo ou bando hostil a piratas forasteiros
+**Economia:** Minério, próteses e reparos
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Angra dos Pescadores Profunda (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Oficinas da Troca (Fullmetal Alchemist): Mina e oficina; círculos riscados no chão das casas.
+**Boato:** Conversa de cais em Angra dos Pescadores Profunda (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-296 — Refúgio do Temporal Esquecido
+`mar: Grand Line · cultura: Clãs de Selos (Naruto) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: chakra · tipo de ilha: neutra · postura: desconfiada · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Pergaminhos, armas de arremesso e serviço de escolta
+**Conflito atual:** Um desertor com segredos do clã está solto no mar.
+**História:** Refúgio do Temporal Esquecido (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Clãs de Selos (Naruto): Vila escondida na névoa; o forasteiro é vigiado desde o primeiro passo.
+**Boato:** Conversa de cais em Refúgio do Temporal Esquecido (Grand Line): Um desertor com segredos do clã está solto no mar.
+
+## GL-297 — Fondeadouro do Vulcão Solitário
+`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: fator_mutante · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Ervas medicinais, chá amargo e conservas de viagem
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Fondeadouro do Vulcão Solitário (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Atóis dos Despertos (X-Men / Marvel): Atol isolado ou bairro escondido; olhar desconfiado para qualquer farda.
+**Boato:** Conversa de cais em Fondeadouro do Vulcão Solitário (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-298 — Abrigo da Névoa Antigo
+`mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: aliada · postura: aliada · fonte: jogo`
+**Autoridade:** Liderança local aberta a acordo e abrigo discreto
+**Economia:** Talismãs, relíquias e exorcismo pago
+**Conflito atual:** Uma maldição nasceu de uma tragédia recente no porto.
+**História:** Abrigo da Névoa Antigo (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
+**Boato:** Conversa de cais em Abrigo da Névoa Antigo (Grand Line): Uma maldição nasceu de uma tragédia recente no porto.
+
+## GL-299 — Costa do Falcão Oculta
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: mana · tipo de ilha: neutra · postura: hostil · fonte: jogo`
+**Autoridade:** Nobreza maga e esquadrões de cavaleiros
+**Economia:** Livros, pedras de mana e serviço de cavaleiros
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Costa do Falcão Oculta (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
+**Boato:** Conversa de cais em Costa do Falcão Oculta (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-300 — Estreito do Vagalume Silencioso
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Grãos, água potável filtrada e suprimento naval
+**Conflito atual:** O torneio foi comprado por um nobre ou por um bando.
+**História:** Estreito do Vagalume Silencioso (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
+**Boato:** Conversa de cais em Estreito do Vagalume Silencioso (Grand Line): O torneio foi comprado por um nobre ou por um bando.
+
+## GL-301 — Canal do Faroleiro Fértil
+`mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: qg_faccao · postura: desconfiada · fonte: jogo`
+**Autoridade:** Quartel-General da tradição Conventos de Barreiras (Jujutsu): escola de feiticeiros e sacerdotes
+**Economia:** Talismãs, relíquias e exorcismo pago
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Canal do Faroleiro Fértil (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
+**Boato:** Conversa de cais em Canal do Faroleiro Fértil (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-302 — Planalto do Ouro Velho Gelado
+`mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: sem_lei · postura: neutra · fonte: jogo`
+**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
+**Economia:** Contrabando, bancos e clubes
+**Conflito atual:** Guerra de cartéis e um vigilante que ninguém controla.
+**História:** Planalto do Ouro Velho Gelado (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Portos de Detetives (DC / Vertigo): Cidade de neblina, becos, mansões e cartéis.
+**Boato:** Conversa de cais em Planalto do Ouro Velho Gelado (Grand Line): Guerra de cartéis e um vigilante que ninguém controla.
+
+## GL-303 — Monte do Trovão Escarpado
+`mar: Grand Line · cultura: Clãs de Selos (Naruto) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: chakra · tipo de ilha: neutra · postura: desconhecida · fonte: jogo`
+**Autoridade:** Conselho de anciões do clã
+**Economia:** Minério bruto, lâminas comuns e ferraria pesada
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Monte do Trovão Escarpado (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Clãs de Selos (Naruto): Vila escondida na névoa; o forasteiro é vigiado desde o primeiro passo.
+**Boato:** Conversa de cais em Monte do Trovão Escarpado (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-304 — Pico da Serpente Rochoso
+`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: fator_mutante · tipo de ilha: neutra · postura: hostil · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Pesca, artesanato e contrabando de proteção
+**Conflito atual:** Caçadores de despertos chegaram ao porto.
+**História:** Pico da Serpente Rochoso (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Atóis dos Despertos (X-Men / Marvel): Atol isolado ou bairro escondido; olhar desconfiado para qualquer farda.
+**Boato:** Conversa de cais em Pico da Serpente Rochoso (Grand Line): Caçadores de despertos chegaram ao porto.
+
+## GL-305 — Porto do Coral Nebuloso
+`mar: Grand Line · cultura: Clãs de Selos (Naruto) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: chakra · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Pergaminhos, armas de arremesso e serviço de escolta
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Porto do Coral Nebuloso (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Clãs de Selos (Naruto): Vila escondida na névoa; o forasteiro é vigiado desde o primeiro passo.
+**Boato:** Conversa de cais em Porto do Coral Nebuloso (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-306 — Passagem do Luar Eterna
+`mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: neutra · postura: desconfiada · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Madeira de lei, pregos forjados e reparo de casco
+**Conflito atual:** Uma maldição nasceu de uma tragédia recente no porto.
+**História:** Passagem do Luar Eterna (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
+**Boato:** Conversa de cais em Passagem do Luar Eterna (Grand Line): Uma maldição nasceu de uma tragédia recente no porto.
+
+## GL-307 — Praia do Naufrágio Soberana
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: ferro_negro · tipo de ilha: hostil · postura: hostil · fonte: jogo`
+**Autoridade:** Governo ou bando hostil a piratas forasteiros
+**Economia:** Aço, mercenários e sucata de guerra
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Praia do Naufrágio Soberana (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Fortalezas do Ferro Negro (Berserk): Muralhas, campo de batalha e mercenários em todo canto.
+**Boato:** Conversa de cais em Praia do Naufrágio Soberana (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-308 — Garganta do Abismo Sagrada
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: reiatsu · tipo de ilha: neutra · postura: desconhecida · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Lâminas, funerais e guarda de almas
+**Conflito atual:** Almas de afogados que não descansam rondam a praia.
+**História:** Garganta do Abismo Sagrada (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Dojôs da Lâmina Espiritual (Bleach): Mosteiro de espada ao lado de um cemitério de afogados.
+**Boato:** Conversa de cais em Garganta do Abismo Sagrada (Grand Line): Almas de afogados que não descansam rondam a praia.
+
+## GL-309 — Escarpada da Bruma Feroz
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: ferro_negro · tipo de ilha: sem_lei · postura: hostil · fonte: jogo`
+**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
+**Economia:** Temperos raros, óleo de lanterna e vidraria
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Escarpada da Bruma Feroz (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Fortalezas do Ferro Negro (Berserk): Muralhas, campo de batalha e mercenários em todo canto.
+**Boato:** Conversa de cais em Escarpada da Bruma Feroz (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-310 — Cais da Baleia Esmeraldo
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Cais da Baleia Esmeraldo (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Cais da Baleia Esmeraldo (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-311 — Enseada do Fogo Morto Cinzenta
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · fonte: jogo`
+**Autoridade:** Posto da Marinha ou conselho mercante
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Enseada do Fogo Morto Cinzenta (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Enseada do Fogo Morto Cinzenta (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-312 — Cabo das Almas Sereno
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: ferro_negro · tipo de ilha: neutra · postura: neutra · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Tinta especial, papel selado e cartografia simples
+**Conflito atual:** Um cerco antigo que ninguém lembra por que começou.
+**História:** Cabo das Almas Sereno (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Fortalezas do Ferro Negro (Berserk): Muralhas, campo de batalha e mercenários em todo canto.
+**Boato:** Conversa de cais em Cabo das Almas Sereno (Grand Line): Um cerco antigo que ninguém lembra por que começou.
+
+## GL-313 — Recife das Estrelas Velho
+`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: respiracao · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Lâminas solares, carvão e ervas
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Recife das Estrelas Velho (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Serras da Respiração (Demon Slayer): Serra vulcânica, forjas e glicínias plantadas na entrada da vila.
+**Boato:** Conversa de cais em Recife das Estrelas Velho (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-314 — Ilha da Maré Sombria
+`mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: neutra · postura: hostil · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Talismãs, relíquias e exorcismo pago
+**Conflito atual:** Uma maldição nasceu de uma tragédia recente no porto.
+**História:** Ilha da Maré Sombria (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
+**Boato:** Conversa de cais em Ilha da Maré Sombria (Grand Line): Uma maldição nasceu de uma tragédia recente no porto.
+
+## GL-315 — Atol do Segredo Branco
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Posto da Marinha ou conselho mercante
+**Economia:** Peixe seco, sal marinho e cordame grosso
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Atol do Segredo Branco (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Atol do Segredo Branco (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-316 — Baía do Salitre Dourada
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: reiatsu · tipo de ilha: qg_faccao · postura: desconfiada · fonte: jogo`
+**Autoridade:** Quartel-General da tradição Dojôs da Lâmina Espiritual (Bleach): capitão do dojô
+**Economia:** Lâminas, funerais e guarda de almas
+**Conflito atual:** Almas de afogados que não descansam rondam a praia.
+**História:** Baía do Salitre Dourada (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Dojôs da Lâmina Espiritual (Bleach): Mosteiro de espada ao lado de um cemitério de afogados.
+**Boato:** Conversa de cais em Baía do Salitre Dourada (Grand Line): Almas de afogados que não descansam rondam a praia.
+
+## GL-317 — Pontal da Cascata Perdido
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: ferro_negro · tipo de ilha: neutra · postura: neutra · fonte: jogo`
+**Autoridade:** Senhor da guerra ou companhia mercenária
+**Economia:** Aço, mercenários e sucata de guerra
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Pontal da Cascata Perdido (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Fortalezas do Ferro Negro (Berserk): Muralhas, campo de batalha e mercenários em todo canto.
+**Boato:** Conversa de cais em Pontal da Cascata Perdido (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-318 — Farol das Gaivotas Profundo
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: nen · tipo de ilha: neutra · postura: desconhecida · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Tecidos impermeáveis, velas de reserva e alcatrão
+**Conflito atual:** Uma caçada valiosa está atraindo gente perigosa.
+**História:** Farol das Gaivotas Profundo (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
+**Boato:** Conversa de cais em Farol das Gaivotas Profundo (Grand Line): Uma caçada valiosa está atraindo gente perigosa.
+
+## GL-319 — Rocha do Penedo Brava
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · fonte: jogo`
+**Autoridade:** Governo ou bando hostil a piratas forasteiros
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Rocha do Penedo Brava (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Rocha do Penedo Brava (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-320 — Vila dos Naufragados Esquecida
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Treino, peregrinos e apostas do torneio
+**Conflito atual:** O torneio foi comprado por um nobre ou por um bando.
+**História:** Vila dos Naufragados Esquecida (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
+**Boato:** Conversa de cais em Vila dos Naufragados Esquecida (Grand Line): O torneio foi comprado por um nobre ou por um bando.
+
+## GL-321 — Forte dos Golfinhos Místico
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: nen · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Ervas medicinais, chá amargo e conservas de viagem
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Forte dos Golfinhos Místico (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
+**Boato:** Conversa de cais em Forte dos Golfinhos Místico (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-322 — Santuário de Ferro Antigo
+`mar: Grand Line · cultura: Clãs de Selos (Naruto) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: chakra · tipo de ilha: neutra · postura: neutra · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Pergaminhos, armas de arremesso e serviço de escolta
+**Conflito atual:** Um desertor com segredos do clã está solto no mar.
+**História:** Santuário de Ferro Antigo (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Clãs de Selos (Naruto): Vila escondida na névoa; o forasteiro é vigiado desde o primeiro passo.
+**Boato:** Conversa de cais em Santuário de Ferro Antigo (Grand Line): Um desertor com segredos do clã está solto no mar.
+
+## GL-323 — Ilhote da Alvorada Silencioso
+`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: fator_mutante · tipo de ilha: sem_lei · postura: desconhecida · fonte: jogo`
+**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
+**Economia:** Pesca, artesanato e contrabando de proteção
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Ilhote da Alvorada Silencioso (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Atóis dos Despertos (X-Men / Marvel): Atol isolado ou bairro escondido; olhar desconfiado para qualquer farda.
+**Boato:** Conversa de cais em Ilhote da Alvorada Silencioso (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-324 — Península do Dragão Vibrante
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: hostil · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Grãos, água potável filtrada e suprimento naval
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Península do Dragão Vibrante (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Península do Dragão Vibrante (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-325 — Angra das Conchas Gelada
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · fonte: jogo`
+**Autoridade:** Governo ou bando hostil a piratas forasteiros
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Angra das Conchas Gelada (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Angra das Conchas Gelada (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-326 — Refúgio do Horizonte Ardente
+`mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: neutra · postura: desconfiada · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Contrabando, bancos e clubes
+**Conflito atual:** Guerra de cartéis e um vigilante que ninguém controla.
+**História:** Refúgio do Horizonte Ardente (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Portos de Detetives (DC / Vertigo): Cidade de neblina, becos, mansões e cartéis.
+**Boato:** Conversa de cais em Refúgio do Horizonte Ardente (Grand Line): Guerra de cartéis e um vigilante que ninguém controla.
+
+## GL-327 — Fondeadouro da Calmaria Rochoso
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: reiatsu · tipo de ilha: neutra · postura: neutra · fonte: jogo`
+**Autoridade:** Capitão do dojô
+**Economia:** Minério bruto, lâminas comuns e ferraria pesada
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Fondeadouro da Calmaria Rochoso (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Dojôs da Lâmina Espiritual (Bleach): Mosteiro de espada ao lado de um cemitério de afogados.
+**Boato:** Conversa de cais em Fondeadouro da Calmaria Rochoso (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-328 — Abrigo das Sombras Distante
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconhecida · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Abrigo das Sombras Distante (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Abrigo das Sombras Distante (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-329 — Costa do Vento Eterna
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: ki · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Treino, peregrinos e apostas do torneio
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Costa do Vento Eterna (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
+**Boato:** Conversa de cais em Costa do Vento Eterna (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-330 — Estreito do Tubarão Misterioso
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: sem_lei · postura: tolera · fonte: jogo`
+**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
+**Economia:** Madeira de lei, pregos forjados e reparo de casco
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Estreito do Tubarão Misterioso (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Estreito do Tubarão Misterioso (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-331 — Canal do Fogo Morto Soberano
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: mana · tipo de ilha: qg_faccao · postura: desconfiada · fonte: jogo`
+**Autoridade:** Quartel-General da tradição Reinos de Grimórios (Black Clover): nobreza maga e esquadrões de cavaleiros
+**Economia:** Livros, pedras de mana e serviço de cavaleiros
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Canal do Fogo Morto Soberano (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
+**Boato:** Conversa de cais em Canal do Fogo Morto Soberano (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-332 — Planalto das Almas Pacífico
+`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: fator_mutante · tipo de ilha: neutra · postura: neutra · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Pesca, artesanato e contrabando de proteção
+**Conflito atual:** Caçadores de despertos chegaram ao porto.
+**História:** Planalto das Almas Pacífico (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Atóis dos Despertos (X-Men / Marvel): Atol isolado ou bairro escondido; olhar desconfiado para qualquer farda.
+**Boato:** Conversa de cais em Planalto das Almas Pacífico (Grand Line): Caçadores de despertos chegaram ao porto.
+
+## GL-333 — Monte das Estrelas Feroz
+`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: fator_mutante · tipo de ilha: neutra · postura: desconhecida · fonte: jogo`
+**Autoridade:** Refúgio comunitário
+**Economia:** Temperos raros, óleo de lanterna e vidraria
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Monte das Estrelas Feroz (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Atóis dos Despertos (X-Men / Marvel): Atol isolado ou bairro escondido; olhar desconfiado para qualquer farda.
+**Boato:** Conversa de cais em Monte das Estrelas Feroz (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-334 — Pico da Maré Cinzento
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: ferro_negro · tipo de ilha: aliada · postura: aliada · fonte: jogo`
+**Autoridade:** Liderança local aberta a acordo e abrigo discreto
+**Economia:** Aço, mercenários e sucata de guerra
+**Conflito atual:** Um cerco antigo que ninguém lembra por que começou.
+**História:** Pico da Maré Cinzento (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Fortalezas do Ferro Negro (Berserk): Muralhas, campo de batalha e mercenários em todo canto.
+**Boato:** Conversa de cais em Pico da Maré Cinzento (Grand Line): Um cerco antigo que ninguém lembra por que começou.
+
+## GL-335 — Porto do Segredo Luminoso
+`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: fator_mutante · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Refúgio comunitário
+**Economia:** Pesca, artesanato e contrabando de proteção
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Porto do Segredo Luminoso (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Atóis dos Despertos (X-Men / Marvel): Atol isolado ou bairro escondido; olhar desconfiado para qualquer farda.
+**Boato:** Conversa de cais em Porto do Segredo Luminoso (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-336 — Passagem do Salitre Velha
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Ilhas do Céu · zona: Ilha do Céu · tradição: haki · tipo de ilha: neutra · postura: desconfiada · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Tinta especial, papel selado e cartografia simples
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Passagem do Salitre Velha (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Passagem do Salitre Velha (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-337 — Praia da Cascata Alta
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Praia da Cascata Alta (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Praia da Cascata Alta (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-338 — Garganta das Gaivotas Branca
+`mar: Grand Line · cultura: Clãs de Selos (Naruto) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: chakra · tipo de ilha: neutra · postura: desconhecida · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Pergaminhos, armas de arremesso e serviço de escolta
+**Conflito atual:** Um desertor com segredos do clã está solto no mar.
+**História:** Garganta das Gaivotas Branca (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Clãs de Selos (Naruto): Vila escondida na névoa; o forasteiro é vigiado desde o primeiro passo.
+**Boato:** Conversa de cais em Garganta das Gaivotas Branca (Grand Line): Um desertor com segredos do clã está solto no mar.
+
+## GL-339 — Escarpada do Penedo Negra
+`mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: neutra · postura: hostil · fonte: jogo`
+**Autoridade:** Polícia de porto comprada
+**Economia:** Peixe seco, sal marinho e cordame grosso
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Escarpada do Penedo Negra (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Portos de Detetives (DC / Vertigo): Cidade de neblina, becos, mansões e cartéis.
+**Boato:** Conversa de cais em Escarpada do Penedo Negra (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-340 — Cais dos Naufragados Dourado
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Cais dos Naufragados Dourado (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Cais dos Naufragados Dourado (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-341 — Enseada da Baleia Selvagem
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: desconfiada · fonte: jogo`
+**Autoridade:** Mestre do templo
+**Economia:** Treino, peregrinos e apostas do torneio
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Enseada da Baleia Selvagem (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
+**Boato:** Conversa de cais em Enseada da Baleia Selvagem (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-342 — Cabo de Prata Profundo
+`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: respiracao · tipo de ilha: neutra · postura: neutra · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Tecidos impermeáveis, velas de reserva e alcatrão
+**Conflito atual:** Um demônio ataca à noite e ninguém o acha de dia.
+**História:** Cabo de Prata Profundo (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Serras da Respiração (Demon Slayer): Serra vulcânica, forjas e glicínias plantadas na entrada da vila.
+**Boato:** Conversa de cais em Cabo de Prata Profundo (Grand Line): Um demônio ataca à noite e ninguém o acha de dia.
+
+## GL-343 — Recife do Crepúsculo Esquecido
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: reiatsu · tipo de ilha: hostil · postura: hostil · fonte: jogo`
+**Autoridade:** Governo ou bando hostil a piratas forasteiros
+**Economia:** Lâminas, funerais e guarda de almas
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Recife do Crepúsculo Esquecido (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Dojôs da Lâmina Espiritual (Bleach): Mosteiro de espada ao lado de um cemitério de afogados.
+**Boato:** Conversa de cais em Recife do Crepúsculo Esquecido (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-344 — Ilha do Marinheiro Solitária
+`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: fator_mutante · tipo de ilha: sem_lei · postura: hostil · fonte: jogo`
+**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
+**Economia:** Pesca, artesanato e contrabando de proteção
+**Conflito atual:** Caçadores de despertos chegaram ao porto.
+**História:** Ilha do Marinheiro Solitária (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Atóis dos Despertos (X-Men / Marvel): Atol isolado ou bairro escondido; olhar desconfiado para qualquer farda.
+**Boato:** Conversa de cais em Ilha do Marinheiro Solitária (Grand Line): Caçadores de despertos chegaram ao porto.
+
+## GL-345 — Atol dos Corvos Antigo
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: reiatsu · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Ervas medicinais, chá amargo e conservas de viagem
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Atol dos Corvos Antigo (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Dojôs da Lâmina Espiritual (Bleach): Mosteiro de espada ao lado de um cemitério de afogados.
+**Boato:** Conversa de cais em Atol dos Corvos Antigo (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-346 — Baía dos Pescadores Oculta
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: reiatsu · tipo de ilha: qg_faccao · postura: desconfiada · fonte: jogo`
+**Autoridade:** Quartel-General da tradição Dojôs da Lâmina Espiritual (Bleach): capitão do dojô
+**Economia:** Lâminas, funerais e guarda de almas
+**Conflito atual:** Almas de afogados que não descansam rondam a praia.
+**História:** Baía dos Pescadores Oculta (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Dojôs da Lâmina Espiritual (Bleach): Mosteiro de espada ao lado de um cemitério de afogados.
+**Boato:** Conversa de cais em Baía dos Pescadores Oculta (Grand Line): Almas de afogados que não descansam rondam a praia.
+
+## GL-347 — Pontal do Temporal Vibrante
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: reiatsu · tipo de ilha: neutra · postura: neutra · fonte: jogo`
+**Autoridade:** Capitão do dojô
+**Economia:** Lâminas, funerais e guarda de almas
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Pontal do Temporal Vibrante (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Dojôs da Lâmina Espiritual (Bleach): Mosteiro de espada ao lado de um cemitério de afogados.
+**Boato:** Conversa de cais em Pontal do Temporal Vibrante (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-348 — Farol do Vulcão Fértil
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: reiatsu · tipo de ilha: neutra · postura: desconhecida · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Grãos, água potável filtrada e suprimento naval
+**Conflito atual:** Almas de afogados que não descansam rondam a praia.
+**História:** Farol do Vulcão Fértil (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Dojôs da Lâmina Espiritual (Bleach): Mosteiro de espada ao lado de um cemitério de afogados.
+**Boato:** Conversa de cais em Farol do Vulcão Fértil (Grand Line): Almas de afogados que não descansam rondam a praia.
+
+## GL-349 — Rocha da Névoa Ardente
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: ferro_negro · tipo de ilha: hostil · postura: hostil · fonte: jogo`
+**Autoridade:** Governo ou bando hostil a piratas forasteiros
+**Economia:** Aço, mercenários e sucata de guerra
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Rocha da Névoa Ardente (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Fortalezas do Ferro Negro (Berserk): Muralhas, campo de batalha e mercenários em todo canto.
+**Boato:** Conversa de cais em Rocha da Névoa Ardente (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-350 — Vila do Falcão Escarpada
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: nen · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Recompensas, leilões e venda de informação
+**Conflito atual:** Uma caçada valiosa está atraindo gente perigosa.
+**História:** Vila do Falcão Escarpada (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
+**Boato:** Conversa de cais em Vila do Falcão Escarpada (Grand Line): Uma caçada valiosa está atraindo gente perigosa.
+
+## GL-351 — Forte do Vagalume Rochoso
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: sem_lei · postura: desconfiada · fonte: jogo`
+**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
+**Economia:** Minério bruto, lâminas comuns e ferraria pesada
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Forte do Vagalume Rochoso (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Forte do Vagalume Rochoso (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-352 — Santuário do Faroleiro Nebuloso
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: aliada · postura: aliada · fonte: jogo`
+**Autoridade:** Liderança local aberta a acordo e abrigo discreto
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Santuário do Faroleiro Nebuloso (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Santuário do Faroleiro Nebuloso (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-353 — Ilhote do Ouro Velho Eterno
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Ilhote do Ouro Velho Eterno (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Ilhote do Ouro Velho Eterno (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-354 — Península do Trovão Soberana
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: hostil · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Madeira de lei, pregos forjados e reparo de casco
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Península do Trovão Soberana (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Península do Trovão Soberana (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-355 — Angra da Serpente Sagrada
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · fonte: jogo`
+**Autoridade:** Governo ou bando hostil a piratas forasteiros
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Angra da Serpente Sagrada (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Angra da Serpente Sagrada (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-356 — Refúgio do Coral Feroz
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: reiatsu · tipo de ilha: neutra · postura: desconfiada · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Lâminas, funerais e guarda de almas
+**Conflito atual:** Almas de afogados que não descansam rondam a praia.
+**História:** Refúgio do Coral Feroz (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Dojôs da Lâmina Espiritual (Bleach): Mosteiro de espada ao lado de um cemitério de afogados.
+**Boato:** Conversa de cais em Refúgio do Coral Feroz (Grand Line): Almas de afogados que não descansam rondam a praia.
+
+## GL-357 — Fondeadouro do Luar Esmeraldo
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 8 · tier: SS · região: Grand Line · zona: Ilha Secreta · tradição: ki · tipo de ilha: neutra · postura: neutra · marcas: rumorOnly · fonte: jogo`
+**Autoridade:** Mestre do templo
+**Economia:** Temperos raros, óleo de lanterna e vidraria
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Fondeadouro do Luar Esmeraldo (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
+**Boato:** Rumor em circulação (Grand Line): viajantes dizem que Fondeadouro do Luar Esmeraldo existe fora das cartas da Marinha, mas ninguém confirmou de perto.
+
+## GL-358 — Abrigo do Naufrágio Luminoso
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: ferro_negro · tipo de ilha: sem_lei · postura: desconhecida · fonte: jogo`
+**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
+**Economia:** Aço, mercenários e sucata de guerra
+**Conflito atual:** Um cerco antigo que ninguém lembra por que começou.
+**História:** Abrigo do Naufrágio Luminoso (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Fortalezas do Ferro Negro (Berserk): Muralhas, campo de batalha e mercenários em todo canto.
+**Boato:** Conversa de cais em Abrigo do Naufrágio Luminoso (Grand Line): Um cerco antigo que ninguém lembra por que começou.
+
+## GL-359 — Costa do Abismo Serena
+`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: fator_mutante · tipo de ilha: neutra · postura: hostil · fonte: jogo`
+**Autoridade:** Refúgio comunitário
+**Economia:** Pesca, artesanato e contrabando de proteção
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Costa do Abismo Serena (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Atóis dos Despertos (X-Men / Marvel): Atol isolado ou bairro escondido; olhar desconfiado para qualquer farda.
+**Boato:** Conversa de cais em Costa do Abismo Serena (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-360 — Estreito da Bruma Alto
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Tinta especial, papel selado e cartografia simples
+**Conflito atual:** O torneio foi comprado por um nobre ou por um bando.
+**História:** Estreito da Bruma Alto (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
+**Boato:** Conversa de cais em Estreito da Bruma Alto (Grand Line): O torneio foi comprado por um nobre ou por um bando.
+
+## GL-361 — Canal da Baleia Sombrio
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Canal da Baleia Sombrio (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Canal da Baleia Sombrio (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-362 — Planalto de Prata Branco
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: nen · tipo de ilha: neutra · postura: neutra · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Recompensas, leilões e venda de informação
+**Conflito atual:** Uma caçada valiosa está atraindo gente perigosa.
+**História:** Planalto de Prata Branco (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
+**Boato:** Conversa de cais em Planalto de Prata Branco (Grand Line): Uma caçada valiosa está atraindo gente perigosa.
+
+## GL-363 — Monte do Crepúsculo Dourado
+`mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: neutra · postura: desconhecida · fonte: jogo`
+**Autoridade:** Escola de feiticeiros e sacerdotes
+**Economia:** Peixe seco, sal marinho e cordame grosso
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Monte do Crepúsculo Dourado (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
+**Boato:** Conversa de cais em Monte do Crepúsculo Dourado (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-364 — Pico do Marinheiro Perdido
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: hostil · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Pico do Marinheiro Perdido (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Pico do Marinheiro Perdido (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-365 — Porto dos Corvos Profundo
+`mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: sem_lei · postura: tolera · fonte: jogo`
+**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
+**Economia:** Talismãs, relíquias e exorcismo pago
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Porto dos Corvos Profundo (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
+**Boato:** Conversa de cais em Porto dos Corvos Profundo (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-366 — Passagem dos Pescadores Brava
+`mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: neutra · postura: desconfiada · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Tecidos impermeáveis, velas de reserva e alcatrão
+**Conflito atual:** Guerra de cartéis e um vigilante que ninguém controla.
+**História:** Passagem dos Pescadores Brava (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Portos de Detetives (DC / Vertigo): Cidade de neblina, becos, mansões e cartéis.
+**Boato:** Conversa de cais em Passagem dos Pescadores Brava (Grand Line): Guerra de cartéis e um vigilante que ninguém controla.
+
+## GL-367 — Praia do Temporal Solitária
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: ferro_negro · tipo de ilha: hostil · postura: hostil · fonte: jogo`
+**Autoridade:** Governo ou bando hostil a piratas forasteiros
+**Economia:** Aço, mercenários e sucata de guerra
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Praia do Temporal Solitária (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Fortalezas do Ferro Negro (Berserk): Muralhas, campo de batalha e mercenários em todo canto.
+**Boato:** Conversa de cais em Praia do Temporal Solitária (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-368 — Garganta do Vulcão Mística
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: nen · tipo de ilha: neutra · postura: desconhecida · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Recompensas, leilões e venda de informação
+**Conflito atual:** Uma caçada valiosa está atraindo gente perigosa.
+**História:** Garganta do Vulcão Mística (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
+**Boato:** Conversa de cais em Garganta do Vulcão Mística (Grand Line): Uma caçada valiosa está atraindo gente perigosa.
+
+## GL-369 — Escarpada da Névoa Oculta
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Ervas medicinais, chá amargo e conservas de viagem
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Escarpada da Névoa Oculta (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Escarpada da Névoa Oculta (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-370 — Cais do Falcão Silencioso
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: aliada · postura: aliada · fonte: jogo`
+**Autoridade:** Liderança local aberta a acordo e abrigo discreto
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Cais do Falcão Silencioso (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Cais do Falcão Silencioso (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-371 — Enseada dos Naufragados Vibrante
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · fonte: jogo`
+**Autoridade:** Posto da Marinha ou conselho mercante
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Enseada dos Naufragados Vibrante (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Enseada dos Naufragados Vibrante (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-372 — Cabo dos Golfinhos Gelado
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: ki · tipo de ilha: sem_lei · postura: neutra · fonte: jogo`
+**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
+**Economia:** Grãos, água potável filtrada e suprimento naval
+**Conflito atual:** O torneio foi comprado por um nobre ou por um bando.
+**História:** Cabo dos Golfinhos Gelado (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
+**Boato:** Conversa de cais em Cabo dos Golfinhos Gelado (Grand Line): O torneio foi comprado por um nobre ou por um bando.
+
+## GL-373 — Recife de Ferro Ardente
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · fonte: jogo`
+**Autoridade:** Governo ou bando hostil a piratas forasteiros
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Recife de Ferro Ardente (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Recife de Ferro Ardente (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-374 — Ilha da Alvorada Rochosa
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: mana · tipo de ilha: neutra · postura: hostil · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Livros, pedras de mana e serviço de cavaleiros
+**Conflito atual:** Plebeus sem magia são desprezados e falam em rebelião.
+**História:** Ilha da Alvorada Rochosa (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
+**Boato:** Conversa de cais em Ilha da Alvorada Rochosa (Grand Line): Plebeus sem magia são desprezados e falam em rebelião.
+
+## GL-375 — Atol do Dragão Distante
+`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: respiracao · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Mestre de caçadores e ferreiros
+**Economia:** Minério bruto, lâminas comuns e ferraria pesada
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Atol do Dragão Distante (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Serras da Respiração (Demon Slayer): Serra vulcânica, forjas e glicínias plantadas na entrada da vila.
+**Boato:** Conversa de cais em Atol do Dragão Distante (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-376 — Baía das Conchas Eterna
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: ferro_negro · tipo de ilha: qg_faccao · postura: desconfiada · fonte: jogo`
+**Autoridade:** Quartel-General da tradição Fortalezas do Ferro Negro (Berserk): senhor da guerra ou companhia mercenária
+**Economia:** Aço, mercenários e sucata de guerra
+**Conflito atual:** Um cerco antigo que ninguém lembra por que começou.
+**História:** Baía das Conchas Eterna (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Fortalezas do Ferro Negro (Berserk): Muralhas, campo de batalha e mercenários em todo canto.
+**Boato:** Conversa de cais em Baía das Conchas Eterna (Grand Line): Um cerco antigo que ninguém lembra por que começou.
+
+## GL-377 — Pontal do Horizonte Misterioso
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: reiatsu · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Lâminas, funerais e guarda de almas
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Pontal do Horizonte Misterioso (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Dojôs da Lâmina Espiritual (Bleach): Mosteiro de espada ao lado de um cemitério de afogados.
+**Boato:** Conversa de cais em Pontal do Horizonte Misterioso (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-378 — Farol da Calmaria Sagrado
+`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: respiracao · tipo de ilha: neutra · postura: desconhecida · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Madeira de lei, pregos forjados e reparo de casco
+**Conflito atual:** Um demônio ataca à noite e ninguém o acha de dia.
+**História:** Farol da Calmaria Sagrado (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Serras da Respiração (Demon Slayer): Serra vulcânica, forjas e glicínias plantadas na entrada da vila.
+**Boato:** Conversa de cais em Farol da Calmaria Sagrado (Grand Line): Um demônio ataca à noite e ninguém o acha de dia.
+
+## GL-379 — Rocha das Sombras Pacífica
+`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: respiracao · tipo de ilha: hostil · postura: hostil · fonte: jogo`
+**Autoridade:** Governo ou bando hostil a piratas forasteiros
+**Economia:** Lâminas solares, carvão e ervas
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Rocha das Sombras Pacífica (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Serras da Respiração (Demon Slayer): Serra vulcânica, forjas e glicínias plantadas na entrada da vila.
+**Boato:** Conversa de cais em Rocha das Sombras Pacífica (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-380 — Vila do Vento Esmeralda
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Vila do Vento Esmeralda (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Vila do Vento Esmeralda (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-381 — Forte do Tubarão Cinzento
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: nen · tipo de ilha: neutra · postura: desconfiada · fonte: jogo`
+**Autoridade:** Guilda de caçadores
+**Economia:** Temperos raros, óleo de lanterna e vidraria
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Forte do Tubarão Cinzento (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
+**Boato:** Conversa de cais em Forte do Tubarão Cinzento (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-382 — Santuário do Fogo Morto Luminoso
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: mana · tipo de ilha: neutra · postura: neutra · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Livros, pedras de mana e serviço de cavaleiros
+**Conflito atual:** Plebeus sem magia são desprezados e falam em rebelião.
+**História:** Santuário do Fogo Morto Luminoso (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
+**Boato:** Conversa de cais em Santuário do Fogo Morto Luminoso (Grand Line): Plebeus sem magia são desprezados e falam em rebelião.
+
+## GL-383 — Ilhote das Almas Velho
+`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: respiracao · tipo de ilha: neutra · postura: desconhecida · fonte: jogo`
+**Autoridade:** Mestre de caçadores e ferreiros
+**Economia:** Lâminas solares, carvão e ervas
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Ilhote das Almas Velho (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Serras da Respiração (Demon Slayer): Serra vulcânica, forjas e glicínias plantadas na entrada da vila.
+**Boato:** Conversa de cais em Ilhote das Almas Velho (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-384 — Península das Estrelas Alta
+`mar: Grand Line · cultura: Clãs de Selos (Naruto) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: chakra · tipo de ilha: neutra · postura: hostil · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Tinta especial, papel selado e cartografia simples
+**Conflito atual:** Um desertor com segredos do clã está solto no mar.
+**História:** Península das Estrelas Alta (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Clãs de Selos (Naruto): Vila escondida na névoa; o forasteiro é vigiado desde o primeiro passo.
+**Boato:** Conversa de cais em Península das Estrelas Alta (Grand Line): Um desertor com segredos do clã está solto no mar.
+
+## GL-385 — Angra da Maré Branca
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: mana · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Livros, pedras de mana e serviço de cavaleiros
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Angra da Maré Branca (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
+**Boato:** Conversa de cais em Angra da Maré Branca (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-386 — Refúgio do Segredo Negro
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: nen · tipo de ilha: sem_lei · postura: desconfiada · fonte: jogo`
+**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
+**Economia:** Recompensas, leilões e venda de informação
+**Conflito atual:** Uma caçada valiosa está atraindo gente perigosa.
+**História:** Refúgio do Segredo Negro (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Guildas de Caçadores (Hunter x Hunter): Porto neutro com arena, leilão e mural de recompensas.
+**Boato:** Conversa de cais em Refúgio do Segredo Negro (Grand Line): Uma caçada valiosa está atraindo gente perigosa.
+
+## GL-387 — Fondeadouro do Salitre Perdido
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: neutra · fonte: jogo`
+**Autoridade:** Posto da Marinha ou conselho mercante
+**Economia:** Peixe seco, sal marinho e cordame grosso
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Fondeadouro do Salitre Perdido (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Fondeadouro do Salitre Perdido (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-388 — Abrigo da Cascata Selvagem
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: ki · tipo de ilha: aliada · postura: aliada · fonte: jogo`
+**Autoridade:** Liderança local aberta a acordo e abrigo discreto
+**Economia:** Treino, peregrinos e apostas do torneio
+**Conflito atual:** O torneio foi comprado por um nobre ou por um bando.
+**História:** Abrigo da Cascata Selvagem (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
+**Boato:** Conversa de cais em Abrigo da Cascata Selvagem (Grand Line): O torneio foi comprado por um nobre ou por um bando.
+
+## GL-389 — Costa das Gaivotas Brava
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: qg_marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Quartel-General da Marinha (alta patente e defesa pesada)
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Costa das Gaivotas Brava (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Costa das Gaivotas Brava (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-390 — Estreito do Penedo Esquecido
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Tecidos impermeáveis, velas de reserva e alcatrão
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Estreito do Penedo Esquecido (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Estreito do Penedo Esquecido (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-391 — Canal dos Naufragados Solitário
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · fonte: jogo`
+**Autoridade:** Governo ou bando hostil a piratas forasteiros
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Canal dos Naufragados Solitário (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Canal dos Naufragados Solitário (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-392 — Planalto dos Golfinhos Antigo
+`mar: Grand Line · cultura: Clãs de Selos (Naruto) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: chakra · tipo de ilha: neutra · postura: neutra · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Pergaminhos, armas de arremesso e serviço de escolta
+**Conflito atual:** Um desertor com segredos do clã está solto no mar.
+**História:** Planalto dos Golfinhos Antigo (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Clãs de Selos (Naruto): Vila escondida na névoa; o forasteiro é vigiado desde o primeiro passo.
+**Boato:** Conversa de cais em Planalto dos Golfinhos Antigo (Grand Line): Um desertor com segredos do clã está solto no mar.
+
+## GL-393 — Monte de Ferro Oculto
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: ferro_negro · tipo de ilha: marinha · postura: vigilante · fonte: jogo`
+**Autoridade:** Base oficial da Marinha e patrulha constante
+**Economia:** Ervas medicinais, chá amargo e conservas de viagem
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Monte de Ferro Oculto (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais. Tradição Fortalezas do Ferro Negro (Berserk): Muralhas, campo de batalha e mercenários em todo canto.
+**Boato:** Conversa de cais em Monte de Ferro Oculto (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-394 — Pico da Alvorada Vibrante
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · perigo: 6 · tier: S · região: Grand Line · zona: Ilha Lendária · tradição: mana · tipo de ilha: neutra · postura: hostil · marcas: rumorOnly · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Livros, pedras de mana e serviço de cavaleiros
+**Conflito atual:** Plebeus sem magia são desprezados e falam em rebelião.
+**História:** Pico da Alvorada Vibrante (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
+**Boato:** Rumor em circulação (Grand Line): viajantes dizem que Pico da Alvorada Vibrante existe fora das cartas da Marinha, mas ninguém confirmou de perto.
+
+## GL-395 — Porto do Dragão Fértil
+`mar: Grand Line · cultura: Clãs de Selos (Naruto) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: chakra · tipo de ilha: neutra · postura: tolera · fonte: jogo`
+**Autoridade:** Conselho de anciões do clã
+**Economia:** Pergaminhos, armas de arremesso e serviço de escolta
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Porto do Dragão Fértil (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais. Tradição Clãs de Selos (Naruto): Vila escondida na névoa; o forasteiro é vigiado desde o primeiro passo.
+**Boato:** Conversa de cais em Porto do Dragão Fértil (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-396 — Passagem das Conchas Ardente
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: reiatsu · tipo de ilha: neutra · postura: desconfiada · fonte: jogo`
+**Autoridade:** Conselho mercante local (corrupção moderada)
+**Economia:** Grãos, água potável filtrada e suprimento naval
+**Conflito atual:** Almas de afogados que não descansam rondam a praia.
+**História:** Passagem das Conchas Ardente (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico. Tradição Dojôs da Lâmina Espiritual (Bleach): Mosteiro de espada ao lado de um cemitério de afogados.
+**Boato:** Conversa de cais em Passagem das Conchas Ardente (Grand Line): Almas de afogados que não descansam rondam a praia.
+
+## GL-397 — Praia do Horizonte Escarpada
+`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: fator_mutante · tipo de ilha: hostil · postura: hostil · fonte: jogo`
+**Autoridade:** Governo ou bando hostil a piratas forasteiros
+**Economia:** Pesca, artesanato e contrabando de proteção
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Praia do Horizonte Escarpada (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva. Tradição Atóis dos Despertos (X-Men / Marvel): Atol isolado ou bairro escondido; olhar desconfiado para qualquer farda.
+**Boato:** Conversa de cais em Praia do Horizonte Escarpada (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-398 — Garganta da Calmaria Distante
+`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: fator_mutante · tipo de ilha: neutra · postura: desconhecida · fonte: jogo`
+**Autoridade:** Autoridade fraca disputada por caçadores e contrabandistas
+**Economia:** Pesca, artesanato e contrabando de proteção
+**Conflito atual:** Caçadores de despertos chegaram ao porto.
+**História:** Garganta da Calmaria Distante (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas. Tradição Atóis dos Despertos (X-Men / Marvel): Atol isolado ou bairro escondido; olhar desconfiado para qualquer farda.
+**Boato:** Conversa de cais em Garganta da Calmaria Distante (Grand Line): Caçadores de despertos chegaram ao porto.
+
+## GL-399 — Escarpada das Sombras Nebulosa
+`mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 8 · tier: S · região: Grand Line · zona: Superfície · tradição: alquimia · tipo de ilha: neutra · postura: hostil · fonte: jogo`
+**Autoridade:** Quartel com alquimistas do governo
+**Economia:** Minério bruto, lâminas comuns e ferraria pesada
+**Conflito atual:** Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+**História:** Escarpada das Sombras Nebulosa (Grand Line) é formada por três anéis de recife que forçam todo navio a passar por um único canal estreito. Historicamente, serviu de refúgio para navegadores feridos durante uma longa estação de tempestades. Tradição Oficinas da Troca (Fullmetal Alchemist): Mina e oficina; círculos riscados no chão das casas.
+**Boato:** Conversa de cais em Escarpada das Sombras Nebulosa (Grand Line): Falta súbita de madeira tratada elevou o preço de reparo nas docas.
+
+## GL-400 — Cais do Vento Misterioso
+`mar: Grand Line · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: haki · tipo de ilha: sem_lei · postura: tolera · fonte: jogo`
+**Autoridade:** Sem Marinha — disputas corruptas de porto e cais
+**Economia:** Peixe, sal, cordame e reparo de casco
+**Conflito atual:** Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+**História:** Cais do Vento Misterioso (Grand Line) é espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas. Historicamente, cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água. Tradição Corsários (One Piece): Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.
+**Boato:** Conversa de cais em Cais do Vento Misterioso (Grand Line): Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.
+
+## GL-401 — Escarpa das Três Bibliotecas
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: mana · tipo de ilha: neutra · postura: desconhecida · local: LOC-005 · fonte: jogo · local da base: LOC-005`
+**Autoridade:** Reitoria das três bibliotecas
+**Economia:** Mapas restaurados, encadernação e grimórios
+**Conflito atual:** Ordens de censura ameaçam os arquivos das bibliotecas.
+**História:** Escarpa das Três Bibliotecas (Grand Line): Cidade vertical em três níveis ligados por elevadores de contrapeso. Daqui partem a descida submarina e a corrente para o céu. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
+**Boato:** Conversa de cais em Escarpa das Três Bibliotecas (Grand Line): Ordens de censura ameaçam os arquivos das bibliotecas.
+**Resumo:** Cidade inteiramente vertical dividida em 3 níveis conectados por elevadores de contrapeso hidráulico.
+**Clima:** Estratificado — úmido e tropical na base, temperado no meio e seco/frio no cume.
+**População:** ~38.000 habitantes (estudiosos, aprendizes, técnicos de roldana e guardas de arquivo).
+**cultura:** Filosofia do Grimório Aberto — conhecimento escondido é considerado crime cívico.
+**authorities:** Reitora Beatriz Alencar (NPC-007).
+**Nome:** Escarpa das Três Bibliotecas (cidade vertical esculpida em torre de calcário)
+**Localização:** Primeiro terço da Grand Line, em zona de corrente ascendente e maré previsível apenas duas vezes por semana.
+**Dimensões aproximadas:** Pilar rochoso de 4,5 km de largura e 1,8 km de altura acima do nível do mar.
+**Clima:** Estratificado — úmido e tropical na base, temperado no meio e seco/frio no cume.
+**Geografia:** Cidade inteiramente vertical dividida em 3 níveis conectados por elevadores de contrapeso hidráulico.
+**Ecossistema:** Vertical (mangue na base, floresta de nuvem no meio, rocha nua e águias no topo).
+**Fauna:** Águias-de-lente, macacos carregadores de roldana e peixes voadores na arrebentação.
+**Flora:** Cipós-cabo, ervas alucinógenas reguladas e cedros anões no topo.
+**Recursos naturais:** Calcário branco, argila para tintas permanentes e água da chuva purificada em cisternas de altitude.
+**Recursos econômicos:** Restauração de mapas, encadernação, ensino técnico, consultoria de grimórios e leilão de teses.
+**População:** ~38.000 habitantes (estudiosos, aprendizes, técnicos de roldana e guardas de arquivo).
+**Civilização predominante:** Reinos de Grimórios (Black Clover). A filosofia do Grimório Aberto é a regra de um reino de magos.
+**Cultura:** Filosofia do Grimório Aberto — conhecimento escondido é considerado crime cívico.
+**Costumes:** Nenhuma chama aberta acima do nível 2; leitura noturna é feita com lâmpadas de óleo filtrado ou cristais de luz fraca.
+**Arquitetura:** Galerias cavadas direto na rocha, pontes em arco estreitas e cúpulas de bronze no topo.
+**Religião:** Culto laico à memória escrita.
+**Idiomas / particularidades linguísticas:** Comum + léxico de catalogação arquivística e magia elemental.
+**Estrutura política:** Diretório das Três Cátedras (Água, Pedra e Selo).
+**Governo:** Tecnocracia neutra (2.8x).
+**Autoridades:** Reitora Beatriz Alencar (NPC-007).
+**Forças militares:** 240 sentinelas com grimórios de contenção e barreiras de vento contra queda.
+**Organizações presentes:** ORG-002 (Guilda da Pena Cinza), diplomatas e caçadores de conhecimento proibido.
+**Comércio:** Mapas corrigidos, tintas raras, óculos de precisão, manuais técnicos e cópias de tratados.
+**Atividades ilegais:** Roubo de páginas arrancadas de grimórios antigos e falsificação de selos de autenticidade.
+**Problemas sociais:** Atraso no envio de comida na maré baixa e discriminação sutil contra moradores da base.
+**Conflitos internos:** Debates ferozes sobre entregar ou não cópias da Guerra dos Cem Selos a diplomatas do Governo Mundial.
+**Ameaças externas:** Espiões que desejam incendiar ou sabotar os elevadores hidráulicos para isolar o topo.
+**História da região:** Erguida entre outrora e outrora por sobreviventes da Guerra dos Cem Selos que juraram nunca mais deixar a história ser apagada.
+**Personagens relevantes:** NPC-007 (Beatriz Alencar) e NPC-010 (Tomás Nogueira, cartógrafo renegado).
+**Locais de interesse:** Elevador do Pêndulo Grande, Salão dos Grimórios Emprestados, Observatório do Vento e Cais da Maré Dupla.
+**Possíveis acontecimentos narrativos:** Queda sabotada de um elevador; leilão de um pergaminho contraditório sobre a GL-013; debate público que expõe um espião.
+**Atlas (lore nova):**
+**Grand Line (Paraíso)** · faixa B–S · tradição: Reinos de Grimórios & Torres (Black Clover)  
+Códex: `ORG-002`, `NPC-007`, `LOC-005`, `EVT-005`, `MYS-002`, `ITEM-009`  
+
+**Aparência.** Três torres de mármore cinzento se equilibram num penhasco cortado por pontes suspensas onde o vento gira folhas soltas o dia inteiro. Embaixo, no cais apertado, barcos esperam três dias pro Log Pose firmar enquanto escribas revistam cada livro que entra ou sai.
+
+**Poder dominante.** Reinos de Grimórios & Torres (Black Clover — Mana e Grimório). O reino local segue a Filosofia do Grimório Aberto, usando torres de mana pra segurar o penhasco contra tempestades magnéticas e classificar cidadãos pelo volume de energia.
+
+**Quem manda.** O Conselho dos Magos das Três Torres governa a parte alta; nas bibliotecas públicas, a Reitora (ORG-002) segura a entrada contra censores do Governo.
+
+**Gente comum.**
+
+1. **Seu Afonso**, encadernador. Quer achar cola de peixe boa o bastante pra salvar os mapas velhos da umidade salgada. Segredo: costura folhas arrancadas de livros proibidos dentro de capas de receitas de cozinha.
+2. **Lúcia**, varredora das pontes suspensas. Quer juntar moedas pra comprar uma casa no pé do morro longe do vento que já derrubou dois vizinhos. Segredo: viu um cavaleiro-mago esconder um estojo de chumbo debaixo do arco da terceira ponte.
+3. **Tiago**, copista sem mana. Quer provar que sabe ler cartas antigas melhor que qualquer nobre de grimório dourado. Segredo: encontrou numa planta baixa velha uma escada murada que não existe nos mapas atuais.
+
+**Com poder.** **Beatriz Alencar (`NPC-007`)** · Especialista/Arqueólogo · Mana (estágio 3, runas de proteção e leitura arcana) · rank B. Reitora das Três Bibliotecas; entrega acesso a arquivos raros só pra quem traz prova de campo e não vende história pra censor.
+
+**Conflito.** Fiscais da nobreza maga fecharam o cais exigindo que toda embarcação entregue qualquer carta náutica anterior aos tratados atuais pra "catalogação". Entregar apaga rotas secretas do bando; enfrentar os cavaleiros na ponte arrisca perder o tempo de carga do Log Pose e sair às cegas.
+
+**Boato no porto.** Corre entre os copistas que existia uma quarta biblioteca escondida na escarpa — e que num reino vizinho um garoto sem gota de mana anda cortando feitiço no meio com uma espada negra.
+**História (lore nova):**
+**Origem:** Começou quando estudiosos de grimórios cavaram salas de pedra no paredão alto para proteger livros da umidade do mar.
+**Dois casos antigos:** No tempo dos avós, pontes suspensas ligaram as três torres para copistas trocarem tomos sem descer até a rebentação. Uma geração depois, um vendaval derrubou a ponte sul e uniu encadernadores e vigias para erguer cabos novos à mão.
+**Marca visível:** Os ganchos de ferro retorcidos da primeira ponte ainda pendem no meio do penhasco.
+**Discordância:** Os arquivistas juram que a terceira torre guarda mapas mais antigos que a Marinha; os barqueiros dizem que só tem poeira e dívida velha.
+**Ditado local:** "Na Escarpa, quem larga o livro na chuva perde a ponte."
+[mestre] **secretHook:** Uma quarta biblioteca selada abaixo do nível do mar preserva mapas de duas Ilhas Secretas anteriores ao Ano outrora (MYS-002).
+[mestre] **Segredos locais:** Uma quarta biblioteca selada abaixo do nível do mar preserva mapas de duas Ilhas Secretas anteriores ao Ano outrora (MYS-002).
+
+## GL-402 — Atol de Cinza-Branca
+`mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: neutra · postura: hostil · local: LOC-006 · fonte: jogo · local da base: LOC-006`
+**Autoridade:** Abade-guardião do convento
+**Economia:** Água purificada e amuletos de contenção
+**Conflito atual:** Os rituais noturnos mal seguram as maldições que sobem da água rasa.
+**História:** Atol de Cinza-Branca (Grand Line): Areia branca com cinza vulcânica, toriis de pedra quebrados e palafitas. Última escala antes da quarentena da Fenda Rubra. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
+**Boato:** Conversa de cais em Atol de Cinza-Branca (Grand Line): Os rituais noturnos mal seguram as maldições que sobem da água rasa.
+**Resumo:** Areia branca misturada com cinza vulcânica antiga, toriis de pedra quebrados e palafitas sobre a água rasa.
+**Clima:** Nublado quase permanente, ar morno e sem brisa forte; silêncio acústico estranho na lagoa.
+**População:** ~8.500 habitantes (artesãos, monges e exilados de ilhas Jujutsu).
+**cultura:** Doutrina da Cinza Medida — falar alto ao anoitecer é visto como irresponsabilidade grave.
+**authorities:** Abade-Guardião Haruki Nishi (NPC-009)
+**Nome:** Atol de Cinza-Branca
+**Localização:** Cinturão intermediário da Grand Line, zona de baixa visibilidade próxima a correntes de energia amaldiçoada.
+**Dimensões aproximadas:** Anel de coral petrificado de 19 km de diâmetro com lagoa interna cinzenta.
+**Clima:** Nublado quase permanente, ar morno e sem brisa forte; silêncio acústico estranho na lagoa.
+**Geografia:** Areia branca misturada com cinza vulcânica antiga, toriis de pedra quebrados e palafitas sobre a água rasa.
+**Ecossistema:** Laguna de salinidade variável e mangue cinzento.
+**Fauna:** Garças cegas, caranguejos de casca lisa e pequenas criaturas aquáticas bioluminescentes.
+**Flora:** Juncos prateados, raízes retorcidas de lótus-cinza e fungos luminosos.
+**Recursos naturais:** Cinza mineral filtrante, conchas acústicas e madeira salgada resistente ao apodrecimento.
+**Recursos econômicos:** Purificação de água, comércio de amuletos de contenção simples e hospedagem de curta estadia.
+**População:** ~8.500 habitantes (artesãos, monges e exilados de ilhas Jujutsu).
+**Civilização predominante:** Conventos de Barreiras (Jujutsu). O silêncio ao anoitecer existe porque falar alto alimenta maldições.
+**Cultura:** Doutrina da Cinza Medida — falar alto ao anoitecer é visto como irresponsabilidade grave.
+**Costumes:** Visitantes recebem um sino de barro para avisar sua posição em caso de nevoeiro energético.
+**Arquitetura:** Casas de madeira escura suspensas, paredes de papel reforçado e santuários circulares nas pontas do atol.
+**Religião:** Doutrina da Cinza Medida.
+**Idiomas / particularidades linguísticas:** Comum + termos técnicos de barreiras ("véu raso", "eco podre").
+**Estrutura política:** Conselho monástico liderado pelos Monges da Maré Cinza (ORG-007).
+**Governo:** Teocrático-funcional, fechado a exércitos externos (2.8x).
+**Autoridades:** Abade-Guardião Haruki Nishi (NPC-009)
+**Forças militares:** 90 exorcistas/sentinelas de barreira treinados em contenção e evacuação.
+**Organizações presentes:** ORG-007 e ORG-004 (emissários da Fenda Rubra).
+**Comércio:** Incenso mineral, sinos de alerta, ervas calmantes e talismãs de baixa duração.
+**Atividades ilegais:** Caçadores clandestinos roubando sedimentos da lagoa para vender no Mercado Negro como "pó anti-maldição".
+**Problemas sociais:** Pesadelos recorrentes na população sempre que os sinos de GL-013 vibram à distância.
+**Conflitos internos:** Novatos querem expandir as barreiras para proteger visitantes; anciãos avisam que isso enfraquece o selo central.
+**Ameaças externas:** Aumento inexplicável de pequenas maldições de água salgada desde recentemente.
+**História da região:** Servindo como posto avançado desde a Guerra dos Cem Selos (outrora), sobreviveu ao custo de isolamento rigoroso.
+**Personagens relevantes:** NPC-009 (Abade Haruki Nishi).
+**Locais de interesse:** Santuário do Sino Rachado, Lagoa Muda, Docas do Silêncio e Jardim de Lótus-Cinza.
+**Possíveis acontecimentos narrativos:** Uma neblina que desorienta emoções; resgate de náufragos que cruzaram um véu acidental; vibração súbita do sino anunciando movimento próximo a GL-013.
+**Atlas (lore nova):**
+**Grand Line (Paraíso)** · faixa B–S · tradição: Conventos de Barreiras & Votos (Jujutsu Kaisen)  
+Códex: `ORG-007`, `NPC-009`, `ANT-05`, `LOC-006`, `EVT-006`, `MYS-001`, `ITEM-003`  
+
+**Aparência.** Areia fina cor de osso cerca lagunas imóveis onde nenhum pássaro canta depois que o sol encosta no horizonte. Ao entardecer, placas de madeira nos postes mandam calar a boca e até os remos são enrolados em pano pra não bater na água.
+
+**Poder dominante.** Conventos de Barreiras & Votos (Jujutsu Kaisen — Energia Amaldiçoada). O solo do atol amplifica emoção negativa e eco de voz; falar alto de noite alimenta maldições invisíveis que destroem cascos sem deixar rastro de canhão.
+
+**Quem manda.** Os Monges da Maré Cinza (ORG-007), sob o Abade Haruki Nishi, aplica a lei do silêncio noturno; quem grita após o sino paga multa em trabalho ou dorme na cela selada.
+
+**Gente comum.**
+
+1. **Dona Elisa**, tecelã de pano de remo. Quer conseguir algodão grosso pra abafar o barulho das cordas dos barcos de pesca. Segredo: conversa em sinais de mão com o filho surdo no escuro e por isso eles são os únicos que se avisam quando algo ronda a praia.
+2. **Jorge**, pescador de rede silenciosa. Quer sair do atol antes que o irmão mais novo enlouqueça de ficar calado metade do dia. Segredo: vendeu um amuleto rachado do templo pra um forasteiro de capuz semana passada.
+3. **Nando**, carregador de água. Quer pagar uma passagem num mercante grande que vá direto pro Paraíso central. Segredo: ouviu passos molhados atrás da barreira sul onde ninguém tem permissão pra pisar.
+
+**Com poder.** **Haruki Nishi (`NPC-009`)** · Especialista/Exorcista · Energia Amaldiçoada (estágio 4, barreiras de silêncio e exorcismo de grau alto) · rank A. Abade calmo e duro; sabe exatamente quanto tempo falta pra uma barreira romper e nunca negocia com quem zomba do risco espiritual.
+
+**Conflito.** Um ex-discípulo renegado, o Irmão Caelo (ANT-05), quebrou duas pedras de barreira na ponta leste pra soltar maldições acumuladas e testar quem sobrevive. Ajudar a fechar a fenda no escuro exige espírito forte e cobra ferida fundo; zarpar antes do amanhecer obriga a cruzar o canal no breu total sem dar um único grito de manobra.
+
+**Boato no porto.** Marinheiros vindos do oeste contam que um feiticeiro de terno chamado Kento Nanami passou limpando um porto vizinho por hora marcada — bateu o ponto às seis em ponto e deixou a Marinha olhando o estrago.
+**História (lore nova):**
+**Origem:** Nasceu de um anel de corais pálidos onde monges e barqueiros levantaram um convento para conter restos de maldições trazidas pela corrente.
+**Dois casos antigos:** Há três gerações, uma neblina parada por semanas levou o convento a impor o silêncio nos trapiches. Mais tarde, um comboio desobedeceu ao toque de calma e teve dois cascos partidos nos recifes antes do amanhecer.
+**Marca visível:** A ponta de madeira clara de um daqueles mastros ainda aparece espetada no coral da entrada.
+**Discordância:** Os monges afirmam que o silêncio protege a alma do atol; pescadores de passagem acham que é desculpa para ninguém ouvir quem entra e sai.
+**Ditado local:** "No Cinza-Branca, remo barulhento não volta inteiro."
+[mestre] **secretHook:** O fundo da lagoa esconde o alicerce submerso de um dos Sete Campanários de Ressonância da Memória Esquecida (MYS-001).
+[mestre] **Segredos locais:** O fundo da lagoa esconde o alicerce submerso de um dos Sete Campanários de Ressonância da Memória Esquecida (MYS-001).
+
+## GL-403 — Refúgio de Raiz-Dura
+`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: fator_mutante · tipo de ilha: aliada · postura: aliada · local: LOC-008 · fonte: jogo · local da base: LOC-008`
+**Autoridade:** Coordenação do refúgio
+**Economia:** Autossuficiência e trocas com barcos de confiança
+**Conflito atual:** Caçadores de despertos rondam a costa atrás do refúgio.
+**História:** Refúgio de Raiz-Dura (Grand Line): Floresta gigante sobre raízes entrelaçadas e lagos de água filtrada. Esconderijo de quem nasceu desperto. Tradição Atóis dos Despertos (X-Men / Marvel): Atol isolado ou bairro escondido; olhar desconfiado para qualquer farda.
+**Boato:** Conversa de cais em Refúgio de Raiz-Dura (Grand Line): Caçadores de despertos rondam a costa atrás do refúgio.
+**Resumo:** Floresta gigantesca sobre solo esponjoso de raízes entrelaçadas com lagos de água doce filtrada.
+**Clima:** Úmido ameno, sombra constante sob árvores de 90 metros de altura.
+**População:** ~1.100 moradores (principalmente linhagens mutantes e familiares fugitivos).
+**cultura:** Pacto do Sangue Mutável — proteção mútua acima de origem ou passado.
+**authorities:** Coordenador Davi Cardoso (NPC-013).
+**Nome:** Refúgio de Raiz-Dura (Ilha Secreta ausente das cartas náuticas oficiais)
+**Localização:** Oculta atrás de uma faixa de neblina perene entre o West Blue e a entrada da Grand Line.
+**Dimensões aproximadas:** 9 km × 6 km, coberta por copa fechada que impede visualização aérea.
+**Clima:** Úmido ameno, sombra constante sob árvores de 90 metros de altura.
+**Geografia:** Floresta gigantesca sobre solo esponjoso de raízes entrelaçadas com lagos de água doce filtrada.
+**Ecossistema:** Florestal fechado de dossel alto.
+**Fauna:** Corujas gigantes silenciosas, cervos malhados e insetos indicadores de veneno.
+**Flora:** Árvores de madeira flexível (raiz-dura), ervas cicatrizantes e frutas amargas nutritivas.
+**Recursos naturais:** Ervas medicinais raras, madeira leve à prova de umidade e água limpa.
+**Recursos econômicos:** Autossuficiência local e trocas silenciosas com barcos confiáveis.
+**População:** ~1.100 moradores (principalmente linhagens mutantes e familiares fugitivos).
+**Civilização predominante:** Atóis dos Despertos (X-Men / Marvel). O Pacto do Sangue Mutável protege despertos de caçadores.
+**Cultura:** Pacto do Sangue Mutável — proteção mútua acima de origem ou passado.
+**Costumes:** Ninguém usa o sobrenome de nascença dentro do refúgio.
+**Arquitetura:** Passarelas e casas em plataformas nas copas, desmontáveis em menos de 4 horas em caso de emergência.
+**Religião:** Plural, sem templos formais.
+**Idiomas / particularidades linguísticas:** Comum + assobios imitando aves locais para alertas de perímetro.
+**Estrutura política:** Assembleia comunitária rotativa.
+**Governo:** Comunidade autônoma escondida.
+**Autoridades:** Coordenador Davi Cardoso (NPC-013).
+**Forças militares:** Patrulha furtiva de 45 voluntários usando conhecimento do terreno e fatores biológicos moderados.
+**Organizações presentes:** ORG-006 (Rede do Abrigo Verde).
+**Comércio:** Apenas escambo discreto de suprimentos médicos e roupas.
+**Atividades ilegais:** Tecnicamente considerada "ilegal" por caçadores de recompensas que tentam capturar mutantes para leilões clandestinos.
+**Problemas sociais:** Escassez de ferro e dificuldade em evacuar crianças/idosos se a ilha for descoberta.
+**Conflitos internos:** Jovens querem sair e enfrentar os perseguidores; mais velhos defendem o anonimato absoluto.
+**Ameaças externas:** Caçadores contratados por colecionadores do Novo Mundo e vazamento acidental de rota.
+**História da região:** Fundada logo depois daquele incêndio, logo após a Noite da Tinta Queimada, quando um cartógrafo apagou a ilha do mapa oficial para salvar os refugiados.
+**Personagens relevantes:** NPC-013 (Davi Cardoso) e NPC-011 (conexão médica ocasional).
+**Locais de interesse:** Árvore do Sino de Madeira, Enfermaria das Folhas, Píer Falso e Clareira da Assembleia.
+**Possíveis acontecimentos narrativos:** Chegada de um ferido pedindo abrigo; dilema de entregar ou não uma rota falsa a um perseguidor; descoberta de uma nova linhagem mutante em uma criança náufraga.
+**Atlas (lore nova):**
+**Grand Line (Paraíso)** · faixa B–S · tradição: Atóis dos Despertos & Linhagem Rara (X-Men / Marvel)  
+Códex: `ORG-006`, `NPC-013`, `ANT-03`, `LOC-008`, `EVT-007`  
+
+**Aparência.** Árvores colossais de tronco retorcido fecham uma baía escondida onde casas são presas nos galhos altos e pontes de cipó somem em dois minutos se alguém puxar a trava. O ar cheira a seiva amarga, chuva quente e ferro de ferramentas improvisadas.
+
+**Poder dominante.** Atóis dos Despertos & Linhagem Rara (X-Men / Marvel — Fator Mutante). Apagada das cartas oficiais da Marinha, a ilha sobrevive pelo Pacto do Sangue Mutável, abrigando despertos que fugiram de caçadas nos quatro Blues.
+
+**Quem manda.** A Rede do Abrigo Verde (ORG-006) decide em assembleia quem fica, quem faz guarda nas raízes e quem recebe rota pra sair sem deixar rastro.
+
+**Gente comum.**
+
+1. **Dona Cláudia**, cozinheira do refeitório comum. Quer estocar grãos secos o suficiente pra aguentar um cerco de um mês sem ninguém passar fome. Segredo: não tem gene desperto nenhum — veio acompanhando a filha e cozinha por dez pra ninguém pedir pra ela ir embora.
+2. **César**, mecânico de roldanas. Quer construir um guindaste que suba barcos inteiros pros galhos baixos quando navio estranho passa no canal. Segredo: percebeu que a corrente mudou e trouxe lixo marcado de navio caçador pra praia oeste.
+3. **Mila**, menina vigia de copa (13 anos). Quer ver uma cidade grande onde não precise esconder as mãos no bolso. Segredo: trocou sinal de espelho com um bote perdido ontem sem avisar a coordenação.
+
+**Com poder.** **Davi Cardoso (`NPC-013`)** · Especialista/Protetor · Fator Mutante (estágio 3, pele endurecida contra lâmina e tiro) · rank B. Coordenador firme e desconfiado de qualquer navio novo; abre abrigo só pra quem respeita o segredo do canal e prova não trabalhar pra caçadores.
+
+**Conflito.** A caçadora de recompensas Renata "Agulha" Mendes (ANT-03) localizou o canal de entrada e bloqueou a saída sul com um navio rápido exigindo três jovens despertos em troca de não denunciar as coordenadas à Marinha. Romper o cerco coloca o bando contra aura de Nen letal; entregar alguém quebra qualquer pacto e marca o navio como traidor nos atóis.
+
+**Boato no porto.** Falam com respeito de uma navegadora desperta chamada Tempestade que dobra furacão com as mãos — e de um velho mal-humorado de garras que aparece onde caçador passa do limite e some antes do amanhecer.
+**História (lore nova):**
+**Origem:** Formou-se sob troncos gigantes de raízes retorcidas onde famílias de jovens despertos ergueram casas escondidas das rotas navais.
+**Dois casos antigos:** No tempo dos avós, uma professora montou a primeira sala de leitura num barco virado para alfabetizar recém-chegados. Uma geração depois, barcos de caçadores tentaram queimar o cais, mas a madeira densa de raiz segurou o fogo até a maré apagar tudo.
+**Marca visível:** Os pilares pretos de fumaça perto da biblioteca ainda sustentam o telhado da sala principal.
+**Discordância:** Parte do refúgio quer abrir comércio aberto com a Grand Line; outra parte teme que qualquer navio novo traga olheiros atrás.
+**Ditado local:** "Raiz-Dura dobra no vento, mas não solta a pedra."
+[mestre] **secretHook:** Uma caverna nas raízes guarda um exemplar intacto do diário do cartógrafo que apagou a ilha logo depois daquele incêndio (MYS-004).
+[mestre] **Segredos locais:** Uma caverna nas raízes guarda um exemplar intacto do diário do cartógrafo que apagou a ilha logo depois daquele incêndio (MYS-004).
+
+## GL-404 — Nuvem-de-Âmbar
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 7 · tier: A · região: Ilhas do Céu · zona: Ilha do Céu · tradição: ki · tipo de ilha: neutra · postura: desconfiada · local: LOC-009 · fonte: jogo · local da base: LOC-009`
+**Autoridade:** Mestra-navegadora do templo
+**Economia:** Lentes leves e instrumentos de navegação aérea
+**Conflito atual:** Contrabandistas querem os cristais de carga que mantêm a ilha no alto.
+**História:** Nuvem-de-Âmbar (Grand Line): Bancos de nuvem compacta sobre rochas de âmbar leve. Só se chega por uma corrente vertical rara. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
+**Boato:** Conversa de cais em Nuvem-de-Âmbar (Grand Line): Contrabandistas querem os cristais de carga que mantêm a ilha no alto.
+**Resumo:** Bancos de nuvem compactada sobre rochas de âmbar leve e lagos de condensação.
+**Clima:** Ar rarefeito, sol intenso durante o dia e frio cortante à noite; trovoadas secas ocasionais.
+**População:** ~11.000 habitantes.
+**cultura:** Hospitalidade curiosa mas desconfiada de armas de pólvora (risco de fogo em gás de altitude).
+**authorities:** Mestra-Navegadora Clarice Ventura (NPC-014).
+**Nome:** Nuvem-de-Âmbar
+**Localização:** Camada superior de nuvens densas acima da zona equatorial da Grand Line.
+**Dimensões aproximadas:** Arquipélago aéreo de 3 ilhas flutuantes ligadas por cabos de fibra leve (~16 km no total).
+**Clima:** Ar rarefeito, sol intenso durante o dia e frio cortante à noite; trovoadas secas ocasionais.
+**Geografia:** Bancos de nuvem compactada sobre rochas de âmbar leve e lagos de condensação.
+**Ecossistema:** Aéreo raro, adaptado à baixa pressão.
+**Fauna:** Arraias-do-vento, falcões dourados e besouros produtores de resina luminosa.
+**Flora:** Árvores-balão e trigo aéreo de grão claro.
+**Recursos naturais:** Resina de âmbar-leve, conchas de vento e cristais de carga estática moderada.
+**Recursos econômicos:** Produção de lentes leves, instrumentos de navegação aérea e remédios contra vertigem.
+**População:** ~11.000 habitantes.
+**Civilização predominante:** Ilhas-Templo de Ki (Dragon Ball). Templo de ki numa ilha de nuvem; o medo de pólvora continua.
+**Cultura:** Hospitalidade curiosa mas desconfiada de armas de pólvora (risco de fogo em gás de altitude).
+**Costumes:** Visitantes de baixo devem deixar barris de pólvora selados na doca externa antes de entrar na vila.
+**Arquitetura:** Torres brancas curvas, velas tensionadas entre postes e pisos treliçados para reduzir peso.
+**Religião:** Veneração dos ventos antigos.
+**Idiomas / particularidades linguísticas:** Comum com pronúncia pausada e metáforas de pressão atmosférica.
+**Estrutura política:** Conselho de Pilotos e Anciãos.
+**Governo:** Autônomo acima da jurisdição naval comum (2.8x).
+**Autoridades:** Mestra-Navegadora Clarice Ventura (NPC-014).
+**Forças militares:** Esquadra de planadores leves armados com dardos de pressão e redes.
+**Organizações presentes:** Observadores da ORG-002 (Guilda da Pena Cinza).
+**Comércio:** Ótica fina, instrumentos de altitude, resinas e mapas das correntes superiores.
+**Atividades ilegais:** Contrabando de cristais de carga para inventores clandestinos no mar de baixo.
+**Problemas sociais:** Diminuição gradual da densidade da nuvem principal nas últimas duas décadas.
+**Conflitos internos:** Disputa entre permanecer isolados ou abrir comércio formal com o mar abaixo para financiar reparos.
+**Ameaças externas:** Tempestades anômalas que empurram navios piratas para a altura errada e cobiça por seus cristais.
+**História da região:** Atestada desde a Memória Esquecida como um possível ponto de observação dos antigos Sete Campanários de Ressonância.
+**Personagens relevantes:** NPC-014 (Clarice Ventura).
+**Locais de interesse:** Porto das Velas Brancas, Torre da Lente de Âmbar, Lago do Espelho Celeste e Depósito de Pólvora Externa.
+**Possíveis acontecimentos narrativos:** Queda de um cabo de sustentação; leilão de uma bússola de dois ponteiros; avistamento de sombra gigantesca abaixo do mar de nuvens.
+**Atlas (lore nova):**
+**Ilhas do Céu** · faixa B–SS · tradição: Ilhas-Templo de Disciplina & Ki (Dragon Ball)  
+Códex: `ITEM-008`, `NPC-014`, `LOC-009`, `EVT-008`, `ITEM-012`  
+
+**Aparência.** Terraços de nuvem dourada e densa se empilham como degraus luminosos sob um céu azul quase preto, ligados por pontes de cipó celeste e pilares de âmbar leve. O ar fino tem cheiro doce de resina seca e faz a voz ecoar longe quando o vento para.
+
+**Poder dominante.** Ilhas-Templo de Disciplina & Ki (Dragon Ball — controle de fôlego, leitura de presença e voo curto) misturado a tecnologia de Dials celestes. Os cristais flutuantes da ilha (ITEM-008) respondem a vibração de Ki e mantêm o platô estável acima das tempestades do Mar Branco.
+
+**Quem manda.** O Conselho dos Guardiões do Âmbar controla a extração dos cristais e proíbe terminantemente pólvora aberta ou fogo sem lanterna selada no cais aéreo.
+
+**Gente comum.**
+
+1. **Breno do Balão**, montador de gôndolas. Quer conseguir seda celeste boa pra remendar o balão de carga antes da próxima frente fria. Segredo: esconde duas bolsas de pólvora seca dentro de um barril de sal pra vender a contrabandistas do Mar Azul.
+2. **Soraia**, lapidadora de âmbar. Quer polir um cristal puro o bastante pra estabilizar o sino do templo central. Segredo: sentiu um tremor seco vindo debaixo do templo toda vez que a pressão das nuvens cai à noite.
+3. **Davi Celeste**, garoto das cordas. Quer aprender a ler correntes de ar com Clarice Ventura e virar navegador de navio grande. Segredo: viu um homem de capa escura medindo a espessura da nuvem perto das raízes do templo ontem de madrugada.
+
+**Com poder.** **Clarice Ventura (`NPC-014`)** · Navegador/Piloto de Tempestade · Ki (estágio 3, salto longo, leitura de vento e voo curto sustentado) · rank B. Navegadora de nuvem que conhece cada corrente vertical do setor; detesta barulho de pólvora porque sabe que uma faísca errada racha a nuvem sob o templo e derruba metade do cais.
+
+**Conflito.** Mercadores armados do Mar Azul querem embarcar cristais flutuantes à força ameaçando acender barris de pólvora no meio da praça. Ajudar Clarice a desarmar o grupo sem tiro exige precisão rápida e arrisca ferimento em combate corpo a corpo; deixar os mercadores negociarem sob ameaça preserva o casco do navio visitante, mas racha a confiança do Conselho e faz o preço dos cristais triplicar.
+
+**Boato no porto.** Dizem nas varandas de âmbar que, quando o céu limpa demais antes do amanhecer, a vibração debaixo do templo parece responder a alguma coisa enorme flutuando muito mais alto, além das nuvens-ilha comuns.
+**História (lore nova):**
+**Origem:** Formou-se em terraços de nuvem dourada densa onde artesãos descobriram cristais leves usados para iluminação e lastro.
+**Dois casos antigos:** No tempo dos avós, um incêndio provocado por pólvora trazida do Mar Azul queimou duas pontes de cipó e levou o Conselho a proibir explosivos. Uma geração depois, os degraus dourados foram ligados por passarelas novas para escoar água e grãos.
+**Marca visível:** Os pilares carbonizados das primeiras pontes ainda despontam na borda leste da nuvem.
+**Discordância:** Os guardiões dizem que a regra seca protege os cristais; mercadores visitantes acham que é medo exagerado de qualquer coisa do Mar Azul.
+**Ditado local:** "No Âmbar, faísca pequena derruba ponte grande."
+[mestre] **secretHook:** Um pilar de pedra escondido sob a ilha central vibra em sincronia exata com GL-013 (MYS-001).
+[mestre] **Segredos locais:** Um pilar de pedra escondido sob a ilha central vibra em sincronia exata com GL-013 (MYS-001).
+
+## atlas-porto-da-fumaca-branca — Porto da Fumaça Branca
+`mar: Grand Line · fonte: lore nova (atlas, fora do catálogo do jogo)`
+**Atlas (lore nova):**
+**Grand Line (Paraíso)** · faixa B–S · tradição: Corsários dos Mares Indomáveis (One Piece)  
+Chapéu de Palha: Marco 6 (a cidade da execução). Depois dele, Smoker e Tashigi saem da cidade atrás do bando de chapéu de palha e a patrulha fica nas mãos de oficiais menores.  
+
+**Aparência.** Muralhas de pedra clara cercam a última grande cidade antes da Montanha Reversa, na entrada da Grand Line, onde relâmpagos caem em mar calmo e barcos de todos os Blues fazem fila pra comprar Log Pose. A praça do porto tem um palanque de madeira antiga e patrulhas da Marinha dobradas em cada esquina.
+
+**Poder dominante.** Corsários dos Mares Indomáveis (One Piece — Akuma no Mi Logia e Haki da Marinha). É o funil onde todo bando novato tenta se abastecer antes de subir a Montanha Reversa, virando campo de caça fixo pra oficiais pesados da Marinha.
+
+**Quem manda.** O Quartel da Marinha manda com mão de ferro no cais; o prefeito civil só cuida de licença de loja e recolhe multa de quem quebra janela em briga de pirata.
+
+**Gente comum.**
+
+1. **Seu Raimundo**, vendedor de Log Pose. Quer vender bússolas calibradas sem que pirata apressado roube o balcão na correria. Segredo: guarda dois Eternal Poses trancados num tijolo oco da parede pra quem paga em ouro.
+2. **Sônia**, dona de estalagem do beco. Quer manter o teto inteiro durante as tempestades súbitas que arrancam telha toda semana. Segredo: tem uma passagem pela cisterna que liga os fundos da casa direto ao trapiche velho.
+3. **Caetano**, ferreiro de espadas. Quer reconhecer uma lâmina de linhagem famosa antes de morrer. Segredo: vendeu sem saber uma espada rara por preço comum semana passada e agora tá sendo interrogado por uma sargento de óculos.
+
+**Com poder.** **Smoker (obra: One Piece)** · Capitão/Combatente · Akuma no Mi Logia (fumaça, estágio 3) + Haki · rank A. Caçador incansável da Marinha que não liga pra condecoração nem pra política de superior; se travar o olho num pirata, persegue até o fundo do mar.
+
+**Conflito.** Uma tempestade magnética atrasou a carga dos Log Poses em um dia inteiro bem quando o quartel fechou a saída da baía pra caçar dois bandos recém-chegados. Furar o cerco exige passar pela fumaça sólida e por arma com ponta de kairouseki; ficar escondido na cidade custa suborno alto e risco de delação.
+
+**Boato no porto.** Antes do marco 6, o boato é outro: uma sargento teimosa chamada Tashigi anda revistando loja por loja atrás de espadas famosas em mãos erradas. Depois do marco 6, todo mundo conta que um novato de chapéu de palha escapou do palanque por um fio, debaixo de um raio, e que Smoker largou a cidade pra caçar o bando.
+**História (lore nova):**
+**Origem:** Erguido como última parada de abastecimento antes da Montanha Reversa, aproveitando a pedra clara da encosta para muralhas largas.
+**Dois casos antigos:** Há duas gerações, tempestades de relâmpago frequentes incendiaram metade dos depósitos até o porto instalar para-raios de cobre nas torres. Tempos depois, a Marinha assumiu o cais com mão firme para filtrar quem tentava cruzar para a Grand Line.
+**Marca visível:** Uma torre de vigia cortada ao meio por um raio antigo ainda mostra pedra vitrificada no topo.
+**Discordância:** O quartel diz que a disciplina mantém a cidade de pé; os mercadores reclamam que tanta revista espanta bons clientes.
+**Ditado local:** "Na Fumaça Branca, o raio avisa antes da farda."
+
+## atlas-reino-das-dunas-de-areia-viva — Reino das Dunas de Areia Viva
+`mar: Grand Line · fonte: lore nova (atlas, fora do catálogo do jogo)`
+**Atlas (lore nova):**
+**Grand Line (Paraíso)** · faixa B–S · tradição: Clãs de Selos & Névoa Costeira (Naruto)  
+Chapéu de Palha: Marco 10 (o reino do deserto) acontece no reino vizinho. Depois dele, Crocodile está preso e a seca de lá acaba; o boato desta ilha muda.  
+
+**Aparência.** Muralhas de barro cozido seguram tempestades de areia dourada fora de um porto seco onde barcaças de carga sobem um rio largo cortado por eclusas. O ar arde na garganta de dia e gela de madrugada, com cheiro de cominho, suor de camelo e água racionada.
+
+**Poder dominante.** Clãs de Selos & Névoa Costeira (Naruto — Chakra elemental de terra e areia) em plena Grand Line. A ilha-deserto inteira sobrevive porque seu líder e os seladores de duna seguram as tempestades que engoliriam o rio e os poços em uma única semana.
+
+**Quem manda.** O líder da cidadela de areia governa com apoio do conselho de irrigação; quem desvia água das eclusas responde direto à guarda das muralhas.
+
+**Gente comum.**
+
+1. **Seu Farid**, controlador de eclusa. Quer abrir o canal sul antes que as plantações de tâmara morram de sede. Segredo: descobriu areia misturada com pó de chuva artificial nos sacos de um mercador vindo do reino vizinho.
+2. **Yasmim**, vendedora de mantos de linho. Quer juntar moedas pra comprar um barco fluvial pro irmão mais velho. Segredo: esconde no depósito um mensageiro ferido que fugiu de agentes de um corsário do governo.
+3. **Kaki**, menino aguadeiro (10 anos). Quer ver a chuva cair de verdade sem precisar pagar imposto de poço. Segredo: conhece os túneis de drenagem secos que passam por baixo da muralha leste.
+
+**Com poder.** **Gaara (obra: Naruto)** · Capitão/Combatente · Chakra (estágio 4, areia defensiva e esmagamento) · rank S. Líder calado e quase inabalável; a areia reage sozinha antes de qualquer golpe encostar nele, e ele não tolera forasteiro brincando com a sede do povo.
+
+**Conflito.** Agentes infiltrados entupiram a comporta principal do rio pra culpar um bando estrangeiro e forçar guerra comercial no porto. Limpar a comporta sob ataque no túnel seco exige fôlego e custa emboscada; ignorar deixa o navio preso no rio baixo sem água pra cruzar o mar.
+
+**Boato no porto.** No reino deserto duas ilhas à frente, um corsário do governo chamado Crocodile é tratado como herói na praça — mas os marinheiros de carga juram que a seca de lá tem dono e cobra em sangue.
+**História (lore nova):**
+**Origem:** Cresceu ao redor de um rio largo que corta o deserto costeiro, protegido por muralhas de barro cozido contra a areia dourada.
+**Dois casos antigos:** No tempo dos avós, o desvio ilegal de um canal quase matou três vilas de sede e originou a lei dura do conselho de irrigação. Uma geração atrás, barqueiros fluviais descobriram rotas noturnas para cruzar tempestades de areia levando grãos ao cais.
+**Marca visível:** As comportas antigas de bronze no canal central ainda trazem riscos de faca marcando a maior seca já vista.
+**Discordância:** Uns dizem que a areia move sozinha por causa do vento; velhos pilotos juram que há ruínas enterradas desviando o rio lá embaixo.
+**Ditado local:** "Desviar água nas Dunas custa mais caro que roubar ouro."
+
+## atlas-cidade-das-aguas-e-dos-estaleiros — Cidade das Águas e dos Estaleiros
+`mar: Grand Line · fonte: lore nova (atlas, fora do catálogo do jogo)`
+**Atlas (lore nova):**
+**Grand Line (Paraíso)** · faixa B–S · tradição: Corsários dos Mares Indomáveis (One Piece)  
+Chapéu de Palha: Marco 13 (a cidade dos estaleiros e a ilha judicial). Depois dele, Franky entra no bando de chapéu de palha e sai da ilha; os desmanchadores perdem o chefe.  
+
+**Aparência.** Canais azuis cortam uma cidade construída em degraus de pedra branca onde gôndolas passam entre diques colossais cheios de madeira rara e cheiro de serragem fresca. Uma vez por ciclo lunar, a maré recua até o fundo seco antes de voltar numa parede de água que engole todo o bairro baixo.
+
+**Poder dominante.** Corsários dos Mares Indomáveis (One Piece — engenharia naval extrema) somados a Oficinas da Troca Equivalente (Alquimia industrial). Os melhores carpinteiros e engenheiros do Paraíso se reúnem aqui porque a madeira de quilha e os diques suportam até navios de guerra da Marinha.
+
+**Quem manda.** O Prefeito dos Estaleiros coordena as grandes docas; nos becos de sucata atrás dos canais, bandos de desmanchadores defendem o próprio território no ferro.
+
+**Gente comum.**
+
+1. **Seu Paulo**, carpinteiro de quilha. Quer fechar a reforma de um galeão antes da grande onda alta da semana. Segredo: notou que a madeira de um navio do governo tem marca de corte feito por alquimia e não por serra.
+2. **Marina**, condutora de gôndola. Quer comprar uma casa acima da linha da inundação pros pais idosos. Segredo: transporta passageiros sem rosto de madrugada pros armazéns do governo em troca de prata dobrada.
+3. **Bino**, ladrão de ferramentas (14 anos). Quer ser aceito como aprendiz na doca 1. Segredo: roubou uma planta de leme blindado achando que era mapa de tesouro e agora tem gente de terno atrás dele.
+
+**Com poder.** **Franky (obra: One Piece)** · Carpinteiro Naval/Inventor · Nenhuma (corpo ciborgue, armas embutidas e carpintaria genial) · rank B. Barulhento, sentimental e implacável com quem destrói barco bom; cobra caro pelo serviço e testa se o capitão merece o casco que tá pedindo.
+
+**Conflito.** A grande maré alta tá marcada pra meia-noite, o casco precisa de vedação cara e um grupo de desmanchadores roubou a carga de madeira comprada pelo bando. Recuperar nos canais de sucata antes da inundação arrisca briga pesada com ferro e explosivo; pagar outro lote limpa metade do tesouro.
+
+**Boato no porto.** Um coronel alquimista de fogo chamado Roy Mustang e sua atiradora passaram pelos diques ontem cobrando conta de um fornecedor militar — quem mexe com contrato do governo aqui sai queimado.
+**História (lore nova):**
+**Origem:** Construída em degraus de pedra branca sobre canais azuis, nasceu do encontro dos melhores carpinteiros navais da Grand Line.
+**Dois casos antigos:** Há três gerações, uma maré alta histórica inundou os bairros baixos e obrigou a cidade a erguer os grandes diques em degraus. Mais tarde, a união das oficinas maiores criou o grande estaleiro central, empurrando sucateiros para os becos atrás dos canais.
+**Marca visível:** As marcas escuras daquela maré antiga ainda cortam a altura do segundo degrau nas pontes velhas.
+**Discordância:** O centro diz que a união dos estaleiros salvou a cidade; os becos de sucata juram que só concentrou o ouro nas mesmas mãos.
+**Ditado local:** "Casco que sai destes canais aguenta até o fim do mar."
+
+## atlas-torre-do-truque-e-das-correntes — Torre do Truque e das Correntes
+`mar: Grand Line · fonte: lore nova (atlas, fora do catálogo do jogo)`
+**Atlas (lore nova):**
+**Grand Line (Paraíso)** · faixa B–S · tradição: Guildas de Caçadores & Contratos (Hunter x Hunter)  
+
+**Aparência.** Um porto de fachadas douradas e janelas gradeadas cerca um prédio de leilões onde carruagens blindadas descarregam caixotes sob escolta de caçadores licenciados. O clima muda de sol forte pra garoa gelada em dez minutos, mas nenhum comprador sai da fila enquanto o martelo não bate.
+
+**Poder dominante.** Guildas de Caçadores & Contratos (Hunter x Hunter — Nen avançado). É a praça central de contratos e leilões de alto risco do Paraíso, onde votos de aura e licenças de caçador valem mais que bandeira de reino.
+
+**Quem manda.** O Conselho dos Leiloeiros e a mesa regional da Guilda dos Caçadores; quem quebra a trégua dentro do salão ganha recompensa automática pela própria cabeça.
+
+**Gente comum.**
+
+1. **Seu Osório**, avaliador de joias e relíquias. Quer se aposentar com os olhos ainda bons pra distinguir ouro de latão banhado. Segredo: sabe que metade das relíquias do lote de amanhã é falsificação feita com Nen de conjuração que some depois de um dia.
+2. **Helena**, garçonete do salão privado. Quer pagar a faculdade de medicina da irmã fora da Grand Line. Segredo: anota os números de navio de cada comprador mascarado pra um informante de fora.
+3. **Renato**, guarda de porta. Quer terminar o leilão da temporada sem precisar puxar o revólver. Segredo: tá com medo real porque viu um mágico de rosto pintado rindo sozinho no corredor dos fundos.
+
+**Com poder.** **Kurapika (obra: Hunter x Hunter)** · Especialista/Caçador · Nen (estágio 4, correntes conjuradas com voto severo) · rank A. Frio, preciso e obcecado pela própria caçada; protege quem tá sob seu contrato, mas vira tempestade de ferro se sentir cheiro da Trupe Fantasma.
+
+**Conflito.** Um lote roubado no leilão sumiu do cofre principal e a segurança trancou o porto inteiro exigindo revista em todos os navios atracados. Esperar a revista entrega qualquer item ilegal do porão; sair furando as correntes da baía coloca caçadores de Nen no encalço do navio.
+
+**Boato no porto.** Dois garotos teimosos — um de vara de pesca e outro rápido como raio — andam fazendo bico no cais, enquanto um mágico chamado Hisoka escolhe o próximo adversário olhando direto pra quem tenta esconder aura.
+**História (lore nova):**
+**Origem:** Surgiu num ponto de correntes fortes onde leiloeiros blindaram um prédio de pedra dourada para negociar cargas raras sem interferência.
+**Dois casos antigos:** No tempo dos avós, um assalto sangrento no salão fez a mesa regional da Guilda dos Caçadores impor a trégua armada. Uma geração depois, a construção das grades grossas nas janelas virou marca registrada do porto inteiro.
+**Marca visível:** Dois cortes fundos de lâmina no mármore da entrada do leilão foram deixados lá como aviso a quem quebra a trégua.
+**Discordância:** Os leiloeiros afirmam que o salão é justo para quem paga; os barqueiros juram que todo lance grande já entra combinado.
+**Ditado local:** "Na Torre do Truque, o martelo bate antes de você piscar."
+
+## atlas-mosteiro-da-geada-de-verao — Mosteiro da Geada de Verão
+`mar: Grand Line · fonte: lore nova (atlas, fora do catálogo do jogo)`
+**Atlas (lore nova):**
+**Grand Line (Paraíso)** · faixa B–S · tradição: Dojôs da Lâmina Espiritual (Bleach)  
+
+**Aparência.** Palmeiras inclinadas carregam gelo fino nas folhas sobre um porto onde neva mesmo quando o mar ao redor tá quente e cheio de vapor. No alto da escadaria congelada, um mosteiro de telhado azul guarda espadas de capitães mortos em fileiras silenciosas.
+
+**Poder dominante.** Dojôs da Lâmina Espiritual (Bleach — Reiatsu de alto grau). A ilha fica sobre um cruzamento de correntes frias e cemitérios de naufrágio da Grand Line, onde só espadachins capazes de controlar pressão espiritual seguram o gelo e a paz dos mortos.
+
+**Quem manda.** A Capitania do Mosteiro regula quem entra no pátio das lâminas; na vila baixa, os pescadores de águas termais vendem caldo quente e casaco de pele.
+
+**Gente comum.**
+
+1. **Dona Keiko**, vendedora de mantas de lã. Quer conseguir tintura boa pra não vender só pano cinzento o ano todo. Segredo: sabe que um aprendiz do mosteiro anda trocando comida por informação sobre um bando pirata de fora.
+2. **Válter**, guia de gelo. Quer comprar botas novas com cravos de ferro pra não escorregar no cais. Segredo: achou uma espada rachada no gelo que faz a mão congelar mesmo dentro da luva e não entregou no mosteiro.
+3. **Cida**, cozinheira de sopa de peixe. Quer pagar o conserto da chaminé que tá jogando fumaça pra dentro do salão. Segredo: abriga no depósito de lenha um espadachim ferido que fugiu de uma briga de honra.
+
+**Com poder.** **Rukia Kuchiki (obra: Bleach)** · Combatente/Espadachim · Reiatsu (estágio 4, lâmina de gelo e kidō de contenção) · rank A. Disciplinada, direta e rigorosa com o dever; congela o chão num piscar se alguém desrespeitar o cemitério ou ameaçar os civis da escadaria.
+
+**Conflito.** Um grupo de mercenários chegou pra roubar uma espada de nome antigo do salão de relíquias e plantou bombas de pólvora na base da escadaria pra distrair os monges. Ajudar a segurar o mosteiro cobra ferida fria e dívida com os ladrões; aproveitar a confusão pra saquear o cais vira caçada de Reiatsu em mar aberto.
+
+**Boato no porto.** Dizem que o capitão mais jovem dos dojôs, Toshiro Hitsugaya, passou pela rota norte do Paraíso montando vigia porque alguém anda mexendo nas correntes frias perto da Red Line.
+**História (lore nova):**
+**Origem:** Nasceu quando espadachins encontraram uma ilha onde neva sobre palmeiras mesmo com o mar quente em volta, e ergueram ali um mosteiro.
+**Dois casos antigos:** Há duas gerações, um inverno fora de hora congelou o cais e os monges abriram a cozinha para sustentar toda a vila baixa. Tempos depois, um duelo entre dois mestres partiu o portão de cedro, substituído por pedra cinzenta.
+**Marca visível:** As palmeiras inclinadas junto ao trapiche ainda crescem tortas desde o peso daquela nevasca rara.
+**Discordância:** Os pescadores dizem que o frio vem de correntes fundas; os novatos do mosteiro acreditam que o gelo responde às lâminas treinadas lá em cima.
+**Ditado local:** "Sol forte no mar não esquenta a sombra do Mosteiro."
+
+## atlas-encosta-da-chama-e-do-veneno — Encosta da Chama e do Veneno
+`mar: Grand Line · fonte: lore nova (atlas, fora do catálogo do jogo)`
+**Atlas (lore nova):**
+**Grand Line (Paraíso)** · faixa B–S · tradição: Serras da Respiração & Forja Solar (Demon Slayer)  
+
+**Aparência.** Trilhos de ferro enferrujado contornam um vulcão manso entre gêiseres de vapor e vilas cercadas por sebes altas de glicínias que brilham sob lanternas de óleo. Um trem curto a carvão liga a estação do cais às minas de enxofre no alto, mas ninguém embarca no último horário depois das oito.
+
+**Poder dominante.** Serras da Respiração & Forja Solar (Demon Slayer — Respiração avançada). A ilha virou linha de frente da Grand Line contra criaturas noturnas que se escondem nos túneis quentes de vapor pra fugir do sol.
+
+**Quem manda.** A Administração da Ferrovia controla o transporte de enxofre e carvão; à noite, os pilares e caçadores de respiração assumem o controle dos trilhos e portões.
+
+**Gente comum.**
+
+1. **Seu Norberto**, maquinista do trem a carvão. Quer se aposentar sem perder mais nenhum vagão pro escuro do túnel 4. Segredo: viu olhos amarelos seguindo a locomotiva na semana passada e fingiu que era lanterna de mineiro pra não parar o serviço.
+2. **Dra. Eliana**, boticária da estação. Quer receber flores de glicínia puras o bastante pra preparar antídoto contra picada e veneno noturno. Segredo: guarda receitas deixadas por uma espadachim sorridente de capa de borboleta que passou salvando a estação mês passado.
+3. **Pedroca**, carregador de carvão. Quer comprar passagem num navio que vá pra uma ilha sem túnel escuro. Segredo: vendeu a chave do vagão de carga pro líder de uma quadrilha achando que iam roubar só cobre.
+
+**Com poder.** **Kyojuro Rengoku (obra: Demon Slayer)** · Combatente/Espadachim · Respiração (estágio 4, chama — formas completas) · rank S. Voz firme, sorriso aberto e zero hesitação; protege cada civil no vagão como se fosse família e nunca dá um passo atrás quando o fogo acende.
+
+**Conflito.** O último trem desceu do túnel com dois vagões rasgados e passageiros presos no meio do vapor enquanto o sol se põe atrás da montanha. Entrar no túnel pra tirar os civis coloca a tripulação de frente com uma criatura de grau alto no escuro; largar a estação fecha a venda de carvão e mancha o nome no porto.
+
+**Boato no porto.** Os caçadores comentam que uma boticária letal chamada Shinobu Kocho anda rastreando venenos estranhos na rota oeste — e que um demônio lutador de olhos marcados foi visto cruzando pro Novo Mundo.
+**História (lore nova):**
+**Origem:** Formou-se ao redor de um vulcão manso rico em enxofre e carvão, ligado ao cais por trilhos de ferro e cercado por sebes de glicínia.
+**Dois casos antigos:** No tempo dos avós, um vazamento de vapor tóxico fechou a estrada até boticárias e caçadores criarem soros de ervas locais. Uma geração depois, a ferrovia assumiu o transporte de minério de dia enquanto patrulhas passaram a guardar as trilhas à noite.
+**Marca visível:** Um vagão de ferro enferrujado tombado perto dos gêiseres ainda lembra o primeiro acidente da linha.
+**Discordância:** A administração diz que a ferrovia trouxe progresso; os moradores reclamam que o barulho dos trilhos afasta os pássaros e não os perigos noturnos.
+**Ditado local:** "De dia o trilho apita; de noite a glicínia vigia."
+
+## atlas-arquipelago-dos-mangues-de-resina — Arquipélago dos Mangues de Resina
+`mar: Grand Line · fonte: lore nova (atlas, fora do catálogo do jogo)`
+**Atlas (lore nova):**
+**Grand Line (Paraíso)** · faixa B–S · tradição: Corsários dos Mares Indomáveis (One Piece)  
+Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separa o bando de chapéu de palha e o bosque central fica cheio de Marinha por muitos dias.  
+
+**Aparência.** Árvores gigantescas emergem do mar formando dezenas de bosques numerados onde bolhas gigantes de resina sobem do chão e estouram no ar salgado. Entre casas de leilão, bares de piratas e oficinas de revestimento de casco, cada esquina mistura riqueza indecente com patrulha pronta pra atirar.
+
+**Poder dominante.** Corsários dos Mares Indomáveis (One Piece — Akuma no Mi, Haki e revestimento submarino) no maior cruzamento das 12 tradições antes da Red Line. Todo navio que quer descer à Ilha dos Homens-Peixe precisa parar dias aqui pra revestir o casco com resina, juntando piratas, caçadores, nobres e Marinha no mesmo chão.
+
+**Quem manda.** A Marinha patrulha os bosques oficiais perto dos nobres; nos bosques sem lei dos fundos, mandam os revestidores de casco, corretores de informação e os capitães mais fortes ancorados na semana.
+
+**Gente comum.**
+
+1. **Seu Raimundo "Bolha"**, revestidor de casco. Quer terminar três cascos sem nenhum pirata apressado furar a resina ainda mole. Segredo: sabe que um revestidor concorrente tá misturando resina barata que estoura na metade da descida pro fundo do mar.
+2. **Vera**, garçonete de bar nos bosques sem lei. Quer manter o balcão inteiro quando dois bandos rivais sentam no mesmo salão. Segredo: vende aviso adiantado de batida da Marinha pra quem deixa gorjeta gorda.
+3. **Lino**, guia de bolha-bicicleta. Quer juntar berries pra sair dos bosques baixos antes da próxima confusão com nobre. Segredo: viu um mercenário solitário de espada gigante embarcar carga de ferro negro no bosque 42 sem falar uma palavra.
+
+**Com poder.** **Trafalgar Law (obra: One Piece)** · Capitão/Médico · Akuma no Mi Paramecia (estágio 4, sala cirúrgica) + Haki · rank S. Cirurgião frio de plano longo; ajuda ou corta conforme o tabuleiro dele, e nunca entra numa briga sem saber exatamente o que vai ganhar no fim.
+
+**Conflito.** A fila de revestimento tá travada por cinco dias porque um capitão violento tomou o estaleiro de resina à força enquanto agentes do governo fecham as pontes do bosque central. Pagar revestidor clandestino arrisca o casco estourar no fundo do mar; peitar o estaleiro puxa briga com gente de rank S bem na porta da Marinha.
+
+**Boato no porto.** Todo mundo fala baixo de três coisas: o bando de Eustass Kid acabou de quebrar uma casa de leilão; os agentes do governo nunca fecham as pontes do bosque central sem motivo; e em algum ponto do Paraíso fica a ilha GL-013, a Fenda Rubra, onde ninguém vai e volta igual. Perto do marco 15, o assunto vira um só: um novato de chapéu de palha socou um Nobre Mundial no meio do leilão.
+**História (lore nova):**
+**Origem:** Cresceu sobre árvores gigantescas que brotam do mar e soltam bolhas de resina usadas para revestir navios rumo ao fundo.
+**Dois casos antigos:** Há três gerações, descobriu-se que a resina pura aguentava a pressão abissal, transformando os bosques numerados em parada obrigatória. Mais tarde, a expansão de nobres empurrou mercadores ilegais e bandos para os bosques sem lei dos fundos.
+**Marca visível:** Os números grandes pintados a piche nos troncos principais ainda guiam quem entra sem se perder entre os mangues.
+**Discordância:** A Marinha diz que os bosques oficiais garantem ordem; os revestidores murmuram que a melhor resina nasce nos bosques onde ninguém olha.
+**Ditado local:** "Bolha bem fechada desce fundo; bolha apressada estoura no cais."
