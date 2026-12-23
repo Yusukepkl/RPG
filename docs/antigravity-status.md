@@ -4,10 +4,12 @@ Branch oficial: `gemini/lore` (conforme `GEMINI.md`).
 
 ## Fazendo agora
 
-- Sequência de 5 blocos solicitada pelo Jhon na branch `gemini/lore`; blocos 2 (`itens-culturas/`), 3 (`historia-ilhas/`) e 4 (`lacos-culturas.md`) concluídos e empilhados no PR #46 aberto.
+- Sequência de 5 blocos solicitada pelo Jhon concluída na branch `gemini/lore`; aguardando revisão do Claude e aprovação/merge do Jhon no PR #46 (blocos 2 a 5; bloco 1 já mesclado no PR #45).
 
 ## Pronto esperando revisão
 
+- **Bloco 5 — Poder em cena das 12 culturas (`docs/lore/textos/poder-em-cena/`):** um commit por cultura, cada arquivo com `## Resumo` de 10 linhas + blocos `##` de até 250 palavras (`Primeiro sinal`, os 5 estágios do códex `Desperto`/`Treinado`/`Veterano`/`Mestre`/`Lendário`, `Quando falha` com 4 falhas, `Quem ensina` com 3 mestres, `Como o povo reage` com civil/criança/marinheiro/rival e `Frases de narração` com 10 frases no presente de até 25 palavras), puramente sensorial e fiel aos códex:
+  - `corsarios.md`, `clas-de-selos.md`, `conventos-de-barreiras.md`, `reinos-de-grimorios.md`, `dojos-lamina-espiritual.md`, `guildas-de-cacadores.md`, `serras-da-respiracao.md`, `ilhas-templo-ki.md`, `fortalezas-ferro-negro.md`, `oficinas-da-troca.md`, `atois-dos-despertos.md`, `portos-de-detetives.md`
 - **Bloco 4 — Laços entre as 12 culturas (`docs/lore/textos/lacos-culturas.md` — 66 pares):** seis commits de 11 pares, `## Resumo` de 10 linhas + 66 blocos `##` de até 110 palavras (máximo 101 palavras), equilibrando tons (`comércio`: 17, `desconfiança`: 14, `respeito`: 14, `aliança`: 12, `rixa`: 9), com motivo concreto, troca, fala pelas costas e cena de porto, alinhado a `faccoes-e-bandos.md` e às anulações oficiais.
 - **Bloco 3 — Passado das 100 ilhas (`docs/lore/textos/historia-ilhas/` — 10 arquivos por região):** um commit por região, cada arquivo com `## Resumo` de 10 linhas + 10 blocos `##` de até 150 palavras na ordem e com os nomes exatos de `atlas-100-ilhas.md` (origem, dois casos antigos sem ano numérico, marca visível, discordância e ditado local), sem revelar segredos dos arcos 2 a 5:
   - `east-blue.md`, `west-blue.md`, `north-blue.md`, `south-blue.md`, `grand-line.md`, `ilha-dos-homens-peixe.md`, `ilhas-do-ceu.md`, `novo-mundo.md`, `portal-do-inferno.md`, `inferno.md`
