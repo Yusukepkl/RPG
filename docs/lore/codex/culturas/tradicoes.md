@@ -76,3 +76,11 @@
 **flavor:** Cidade de neblina, becos, mansões e cartéis.
 **Conflito:** Guerra de cartéis e um vigilante que ninguém controla.
 <!-- dados: {"_col":"ISLAND_TRADITIONS","_ord":11,"culture":"Portos de Detetives (DC / Vertigo)","systemId":"arsenal_vigilante","weights":{"East Blue":2,"West Blue":14,"North Blue":2,"South Blue":2,"Grand Line":5,"Novo Mundo":7},"flavor":"§flavor","authority":"Polícia de porto comprada","economy":"Contrabando, bancos e clubes","conflict":"§Conflito"} -->
+
+## RUN-TRAD-runeterra — Runeterra (League of Legends)
+`cultura: Runeterra (League of Legends) · coleção: ISLAND_TRADITIONS`
+**flavor:** Arquipélagos de contraste extremo: pedra branca contra magia, oficinas a vapor e cais piratas sob o olhar distante das Ilhas do Céu e do Vazio.
+**Autoridade:** Conselhos locais por região (Trifarix em Noxus, Casas de Demacia, Clãs de Piltover, Quimibarões de Zaun, capitães em Águas de Sentina, Yun Tal em Ixtal).
+**Economia:** Cristais Hextec, aço de petricita, runas, pesca de monstros marinhos e escolta naval.
+**Conflito:** A disputa entre reinos vizinhos e a pressão crescente da Névoa Negra e da Fenda do Vazio.
+**Onde vive:** Águas de Sentina (East Blue), Demacia/Piltover/Zaun (West Blue), Freljord (North Blue), Ixtal e costa sul de Shurima (South Blue), Ionia/Noxus/Shurima/Bandópolis/Ilhas das Sombras (Grand Line), Targon (Ilhas do Céu), Recife dos Marai (Ilha dos Homens-Peixe), Camavor e Portal do Vazio (Novo Mundo).

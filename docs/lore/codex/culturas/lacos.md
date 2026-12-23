@@ -473,3 +473,99 @@
 **Troca:** Atóis fornecem barcos silenciosos de madeira pura e peixe fresco; portos fornecem capas de chuva, livros usados e jornais.
 **Pelas costas:** "No Porto de Cobre tem cartel demais, mas quando um vigia honesto estende a mão, não solta."
 **Cena de porto:** No Porto de Cobre, uma barqueira de neblina passa um maço de jornais e um aviso de patrulha para uma prima vinda do Refúgio de Raiz-Dura.
+
+## RUN-LAC-01 — Runeterra × Corsários
+`cultura: Runeterra (League of Legends) · par: Corsários · coleção: RUNETERRA_LACOS`
+**Tom:** comércio
+**Motivo:** Águas de Sentina divide tavernas, rotas de contrabando e o mesmo gosto por apostas de cais com os portos corsários.
+**Troca:** Corsários trocam mapas de correntes e pólvora seca por arpões Buhru e conserto rápido nas docas do matadouro.
+**Pelas costas:** "Marujo de Sentina chama corsário de "garoto de bandeira nova"; corsário chama Sentina de "barril de pólvora com música"."
+**Cena de porto:** Na Baía do Sussurro, um piloto corsário e uma capitã de Sentina apostam quem cruza o canal mais rápido sem acordar a serpente.
+
+## RUN-LAC-02 — Runeterra × Clãs de Selos
+`cultura: Runeterra (League of Legends) · par: Clãs de Selos · coleção: RUNETERRA_LACOS`
+**Tom:** respeito
+**Motivo:** A Ordem Kinkou e a Ordem das Sombras de Ionia reconhecem nos clãs de selos a mesma disciplina silenciosa de guarda.
+**Troca:** Trocam tintas resistentes à maré, pergaminhos de vedação e sinais discretos de patrulha na névoa.
+**Pelas costas:** "Shinobis acham Ionia sonhadora demais; mestres de Ionia acham os clãs apressados para selar o que mal ouviram."
+**Cena de porto:** No cais de Weh'le, um batedor de névoa compara nós de papel com um discípulo Kinkou enquanto a chuva engrossa.
+
+## RUN-LAC-03 — Runeterra × Conventos de Barreiras
+`cultura: Runeterra (League of Legends) · par: Conventos de Barreiras · coleção: RUNETERRA_LACOS`
+**Tom:** aliança
+**Motivo:** Os Sentinelas da Luz e os conventos unem forças sempre que a Névoa Negra encosta perto de um porto vivo.
+**Troca:** Conventos oferecem sinos de contenção e talismãs; os Sentinelas fornecem lanternas claras e rondas em alto-mar.
+**Pelas costas:** "Freiras dizem que caçador de Sentinela só aparece depois do estrago; Sentinelas dizem que convento tranca a porta cedo demais."
+**Cena de porto:** Nas docas frias da costa, uma priora entrega duas caixas de sal benzido a uma dupla de Sentinelas antes do anoitecer.
+
+## RUN-LAC-04 — Runeterra × Reinos de Grimórios
+`cultura: Runeterra (League of Legends) · par: Reinos de Grimórios · coleção: RUNETERRA_LACOS`
+**Tom:** rixa
+**Motivo:** A nobreza maga de torres despreza a desconfiança de Demacia contra feitiços e disputa o comércio de pedras rúnicas com Ixtal.
+**Troca:** Apesar do atrito, estudiosos ainda trocam tomos de história e lentes astronômicas no mercado cinzento.
+**Pelas costas:** "Magos de torre riem das muralhas de pedra branca; guardas demacianos juram que torre alta cai mais rápido no vento."
+**Cena de porto:** Diante de Porto de Prata, um fiscal exige revista num baú de livros enquanto o mensageiro de torre ergue o nariz.
+
+## RUN-LAC-05 — Runeterra × Dojôs da Lâmina Espiritual
+`cultura: Runeterra (League of Legends) · par: Dojôs da Lâmina Espiritual · coleção: RUNETERRA_LACOS`
+**Tom:** respeito
+**Motivo:** O Estilo Wuju e os caçadores de azakana enxergam nos dojôs uma irmandade dedicada a acalmar almas presas.
+**Troca:** Partilham técnicas de afiação, cuidado de bainhas e ritos fúnebres para marinheiros afogados.
+**Pelas costas:** "Dojôs acham a espada de Ionia leve demais; discípulos de Ionia dizem que o aço do norte nunca descansa."
+**Cena de porto:** No pátio de um mosteiro costeiro, um espadachim de Wuju e um veterano de quimono limpam as lâminas lado a lado sem trocar palavra.
+
+## RUN-LAC-06 — Runeterra × Guildas de Caçadores
+`cultura: Runeterra (League of Legends) · par: Guildas de Caçadores · coleção: RUNETERRA_LACOS`
+**Tom:** comércio
+**Motivo:** Caçadores de recompensa de Sentina e guildas neutras vendem contratos e rastros de feras nos mesmos murais.
+**Troca:** Trocam informações sobre monstros marinhos, licenças de passagem e serviços de busca em ilhas perigosas.
+**Pelas costas:** "Guildas chamam Sentina de "mercado sem recibo"; gente de Sentina diz que guilda cobra caro até pelo vento."
+**Cena de porto:** No balcão da Bastilha de Escória, um caçador de recompensas compara o cartaz de um tubarão gigante com a balança do corretor.
+
+## RUN-LAC-07 — Runeterra × Serras da Respiração
+`cultura: Runeterra (League of Legends) · par: Serras da Respiração · coleção: RUNETERRA_LACOS`
+**Tom:** aliança
+**Motivo:** A Escola do Vento de Ionia troca treinos de fôlego com as serras vulcânicas, e ambos temem caçadas noturnas de demônios.
+**Troca:** Trocam aço bem temperado, ervas de serra e técnicas de passo firme contra inimigos de névoa.
+**Pelas costas:** "Ferreiros de glicínia resmungam que o aço de Ionia canta alto; espadachins de Ionia elogiam o silêncio da têmpera da serra."
+**Cena de porto:** Numa taverna de porto quente, um caçador de fôlego divide uma garrafa de chá amargo com um discípulo do vento.
+
+## RUN-LAC-08 — Runeterra × Ilhas-Templo de Ki
+`cultura: Runeterra (League of Legends) · par: Ilhas-Templo de Ki · coleção: RUNETERRA_LACOS`
+**Tom:** respeito
+**Motivo:** Monges de Shojin e lutadores da Arena de Noxus respeitam os mestres dos templos altos pela força limpa do punho.
+**Troca:** Promovem lutas amistosas nos festivais e trocam pomadas de recuperação e relatos de escalada.
+**Pelas costas:** "Gente da arena acha templo alto calmo demais; monges dizem que campeão de Noxus esquece de respirar antes do golpe."
+**Cena de porto:** Sob o sol de meio-dia nas Ilhas do Céu, um monge de Shojin observa o passo curto de um novato do templo e faz um aceno de respeito.
+
+## RUN-LAC-09 — Runeterra × Fortalezas do Ferro Negro
+`cultura: Runeterra (League of Legends) · par: Fortalezas do Ferro Negro · coleção: RUNETERRA_LACOS`
+**Tom:** desconfiança
+**Motivo:** As companhias mercenárias e a Legião de Noxus compram aço uma da outra, mas vigiam juntas — e desconfiadas — as fendas antigas.
+**Troca:** Ferro Negro fornece correntes pesadas contra entidades ruins; Noxus entrega provisões e rotas de transporte.
+**Pelas costas:** "Mercenários dizem que general noxiano paga tarde; oficiais noxianos dizem que companhia sem bandeira troca de lado na chuva."
+**Cena de porto:** Nos portões de uma cidadela de pedra escura, um sargento de Noxus testa a corrente recém-chegada com uma marreta pesada.
+
+## RUN-LAC-10 — Runeterra × Oficinas da Troca
+`cultura: Runeterra (League of Legends) · par: Oficinas da Troca · coleção: RUNETERRA_LACOS`
+**Tom:** comércio
+**Motivo:** Engenheiros de Piltover e químicos de Zaun debatem dia e noite com mestres alquimistas sobre ligas metálicas e próteses.
+**Troca:** Trocam tornos de precisão, giz de oficina, moldes de cobre e tratados de mecânica naval.
+**Pelas costas:** "Alquimistas acham Hextec brilhante demais para durar; engenheiros de Piltover dizem que oficina de mina não entende cristal."
+**Cena de porto:** Num galpão do West Blue, uma ferreira de próteses compara uma dobradiça de latão com o braço articulado de um viajante de Piltover.
+
+## RUN-LAC-11 — Runeterra × Atóis dos Despertos
+`cultura: Runeterra (League of Legends) · par: Atóis dos Despertos · coleção: RUNETERRA_LACOS`
+**Tom:** desconfiança
+**Motivo:** Os vastaya e os magos escondidos de Demacia simpatizam com os refúgios de despertos, mas desconfiam de todo enviado oficial.
+**Troca:** Ajudam a esconder viajantes perseguidos em ilhas remotas e trocam remédios de erva e guias de corrente.
+**Pelas costas:** "Despertos temem que a guerra entre Demacia e rebeldes traga patrulhas até o atol; rebeldes acham o refúgio quieto demais."
+**Cena de porto:** Numa praia escondida atrás de mangues, uma guia vastaya entrega um saco de mantimentos a dois jovens de capuz e desaparece entre os galhos.
+
+## RUN-LAC-12 — Runeterra × Portos de Detetives
+`cultura: Runeterra (League of Legends) · par: Portos de Detetives · coleção: RUNETERRA_LACOS`
+**Tom:** comércio
+**Motivo:** Piltover, Zaun e os becos de detetive trocam favores de investigação, arquivos policiais e remessas discretas sob neblina.
+**Troca:** Compartilham métodos de perícia, lentes de aumento, cofres de cera e rotas noturnas sem patrulha.
+**Pelas costas:** "Detetives dizem que guarda de Piltover só enxerga quem anda na parte alta; guardas respondem que beco de neblina esconde mais que porto livre."
+**Cena de porto:** Num cais chuvoso, um inspetor de sobretudo confere um relógio de bolso roubado enquanto um investigador de Piltover anota a marca na capa.
