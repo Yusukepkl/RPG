@@ -93,6 +93,174 @@ const CREW_CLASS_TUNING = Object.freeze({
   minVoyageDays: 1
 });
 
+// =========================================================
+// VONTADE PRÓPRIA DA TRIPULAÇÃO (ideias do jogo anterior): dados e contas puras.
+// Quem não recebeu tarefa escolhe o que fazer pela função, pela necessidade do navio e pelo gênio.
+// Todo ato custa e rende de verdade; quem grava é o UVP_CREW_ENGINE (11).
+// =========================================================
+
+/** Gênios da tripulação: personalidade, vontade, limite, onde discorda e os atos que cada um puxa. */
+const CREW_TEMPERAMENTS = Object.freeze([
+  Object.freeze({ id: 'prudente', label: 'prudente', personality: 'Conta as saídas antes de sentar e guarda metade do pão para depois.', want: 'Um navio que volte inteiro de cada viagem.', limit: 'Não arrisca a vida dos outros por pressa.', disagree: 'Quando o bando gasta o que não tem ou entra num porto sem plano de saída.', pulls: Object.freeze({ consertar_casco: 2, vigiar: 3, conferir_rota: 2, reclamar: 1 }) }),
+  Object.freeze({ id: 'impulsivo', label: 'impulsivo', personality: 'Decide andando e pede desculpa no caminho de volta.', want: 'Uma história que valha a pena contar.', limit: 'Não deixa companheiro para trás, nem com ordem.', disagree: 'Quando a ordem é esperar.', pulls: Object.freeze({ apostar: 4, treinar: 2, reclamar: 1 }) }),
+  Object.freeze({ id: 'generoso', label: 'generoso', personality: 'Reparte a comida antes de saber quanto sobrou.', want: 'Que ninguém passe fome perto do navio.', limit: 'Não tira de quem tem menos.', disagree: 'Quando sobra no porão e falta no cais.', pulls: Object.freeze({ dar_comida: 4, ajudar_moradores: 3, cuidar_feridos: 2, cozinhar: 1 }) }),
+  Object.freeze({ id: 'orgulhoso', label: 'orgulhoso', personality: 'Faz bem feito e quer que reparem.', want: 'Fazer a própria função melhor do que qualquer um deste mar.', limit: 'Não aceita vencer com trapaça.', disagree: 'Quando alguém faz o serviço dele sem pedir.', pulls: Object.freeze({ treinar: 3, reclamar: 2, consertar_casco: 1 }) }),
+  Object.freeze({ id: 'curioso', label: 'curioso', personality: 'Pergunta primeiro e percebe o perigo depois.', want: 'Entender como cada coisa deste mar funciona.', limit: 'Não destrói o que ainda não entendeu.', disagree: 'Quando mandam deixar uma porta fechada.', pulls: Object.freeze({ estudar_peca: 3, ouvir_rumor: 3, conferir_rota: 1 }) }),
+  Object.freeze({ id: 'leal', label: 'leal', personality: 'Fala pouco do que sente e aparece quando precisam.', want: 'Ver o capitão chegar onde prometeu.', limit: 'Não vende segredo do bando por preço nenhum.', disagree: 'Quando o capitão se arrisca sozinho.', pulls: Object.freeze({ vigiar: 2, cuidar_feridos: 2, consertar_casco: 2, cozinhar: 1 }) }),
+  Object.freeze({ id: 'reservado', label: 'reservado', personality: 'Escuta a conversa inteira e responde no dia seguinte.', want: 'Um canto do navio que seja só seu.', limit: 'Não fala do próprio passado sob pressão.', disagree: 'Quando decidem no grito.', pulls: Object.freeze({ estudar_peca: 2, treinar: 2, vigiar: 2, pescar: 1 }) }),
+  Object.freeze({ id: 'brincalhao', label: 'brincalhão', personality: 'Faz piada na hora errada, e às vezes é a hora certa.', want: 'Um bando que ainda saiba rir depois da tempestade.', limit: 'Não ri de quem está caído.', disagree: 'Quando ninguém pode dizer o que pensa.', pulls: Object.freeze({ tocar_musica: 3, apostar: 2, cozinhar: 2, pescar: 1 }) })
+]);
+
+/** Gênio de um tripulante: fixo pela pessoa (não muda com a partida nem com o save). */
+function crewTemperament(m) {
+  const key = String((m && (m.id || m.name)) || '');
+  return CREW_TEMPERAMENTS[_hashPlaceSeed('genio|' + key) % CREW_TEMPERAMENTS.length];
+}
+
+/** Números da vontade própria: quantos agem por cena, ganhos, custos e níveis de treino. */
+const CREW_ACT_TUNING = Object.freeze({
+  actsPerScene: 2,
+  classPull: 3,
+  /** Repetir o último ato pesa menos: ninguém conserta casco para sempre. */
+  repeatMult: 0.25,
+  restBelow: 35,
+  restGain: 45,
+  staminaPerScene: 15,
+  actsKept: 40,
+  listKept: 40,
+  /** Treinos somados para cada nível e quanto a função rende nele. */
+  training: Object.freeze([
+    Object.freeze({ at: 0, label: 'Em formação', mult: 1 }),
+    Object.freeze({ at: 4, label: 'Firme', mult: 1.1 }),
+    Object.freeze({ at: 10, label: 'Afiado', mult: 1.2 })
+  ]),
+  /** Gorjeta e aposta na East Blue; os outros mares seguem a escala de preços. */
+  tipBerries: 60,
+  betBerries: 200,
+  betWinPct: 45,
+  /** Só aposta quando o cofre aguenta esta quantidade de apostas. */
+  betReserve: 10,
+  lifePct: 45,
+  watchHeat: 1,
+  tensionPerDefiance: 6,
+  tensionCalm: 1
+});
+
+/**
+ * Atos que um tripulante faz sem ninguém pedir. activity = custo de estamina (CREW_ACTIVITIES);
+ * classes = funções que puxam o ato; need(c) = 0 (não cabe agora) a 3 (urgente); where: 'mar', 'ilha' ou 'todos'.
+ * gain = o que muda no jogo; defies = contraria a ordem do dia. action e why entram na cena: sem números.
+ */
+const CREW_FREE_ACTS = Object.freeze([
+  { id: 'consertar_casco', mark: 'Reparo', activity: 'manutencao_casco', where: 'todos', classes: ['carpinteiro', 'inventor'], need: c => (c.hull >= 100 ? 0 : c.hull < 50 ? 3 : 1), gain: { hull: 3, supplies: -1 }, action: ['Trocou as tábuas gastas do costado antes que alguém reclamasse do barulho.', 'Passou a manhã no costado, tapando fresta com estopa e piche.'], why: 'O casco rangeu de noite, e só um deles levantou.' },
+  { id: 'pescar', mark: 'Mantimentos', activity: 'pescar_conves', where: 'todos', classes: ['cozinheiro', 'timoneiro', 'vigia'], need: c => (c.supplies >= 95 ? 0 : c.supplies < 40 ? 3 : 1), gain: { supplies: 3 }, action: ['Jogou a rede pela popa e voltou com o balde pesado.', 'Pescou até a linha cortar a mão e encheu a salmoura.'], why: 'Contou os barris e não gostou da conta.' },
+  { id: 'cozinhar', mark: 'Moral', activity: 'cozinhar_banquete', where: 'todos', classes: ['cozinheiro'], need: c => (c.morale >= 95 || c.supplies < 25 ? 0 : c.morale < 60 ? 3 : 1), gain: { morale: 3, supplies: -2, calm: 3 }, action: ['Fez ensopado para todo mundo e não deixou ninguém comer em pé.', 'Abriu o tempero guardado e encheu a mesa do convés.'], why: 'Viu gente demais comendo de cabeça baixa.' },
+  { id: 'cuidar_feridos', mark: 'Cuidado', activity: 'ajudar_moradores', where: 'todos', classes: ['medico'], need: c => (c.hurt ? 3 : 0), gain: { heal: 1, supplies: -1 }, action: ['Trocou os curativos de {ferido} e passou a noite ao lado da rede.', 'Ferveu água, lavou o corte de {ferido} e proibiu o convés por um dia.'], why: 'O ferimento cheirava pior do que ontem.' },
+  { id: 'conferir_rota', mark: 'Rota', activity: 'mapear_rotas', where: 'todos', classes: ['navegador', 'timoneiro'], need: c => (c.fatigue > 40 ? 2 : c.fatigue > 0 ? 1 : 0), gain: { fatigue: -3 }, action: ['Refez a carta das correntes e dividiu melhor os turnos do leme.', 'Mediu o sol, riscou a rota velha e marcou outra, mais curta para os braços.'], why: 'A última vigília acabou com gente dormindo no cordame.' },
+  { id: 'vigiar', mark: 'Vigia', activity: 'vigiar_horizonte', where: 'todos', classes: ['vigia', 'artilheiro'], need: c => (c.heat > 0 ? 3 : 1), gain: { watch: 1 }, action: ['Subiu na gávea antes do sol e marcou o caminho de cada vela à vista.', 'Seguiu a ronda de longe e mudou o navio de lugar antes da volta dela.'], why: 'Viu a mesma vela duas vezes no mesmo dia.' },
+  { id: 'tocar_musica', mark: 'Moral', activity: 'cozinhar_banquete', where: 'todos', classes: ['musico'], need: c => (c.morale >= 95 ? 0 : c.morale < 60 ? 3 : 1), gain: { morale: 2, calm: 5 }, action: ['Puxou uma cantiga no convés e não parou até o último sentar.', 'Escreveu a história da semana em verso e cantou errado de propósito.'], why: 'O silêncio do convés estava ficando comprido.' },
+  { id: 'treinar', mark: 'Treino', activity: 'treinar_tecnica', where: 'todos', classes: ['combatente', 'artilheiro', 'especialista'], need: c => (c.trained ? 0 : 1), gain: { training: 1 }, action: ['Repetiu o mesmo movimento até a camisa pingar.', 'Amarrou peso nos braços e fez o trabalho do dia assim.'], why: 'Lembrou de uma falha que ninguém mais viu.' },
+  { id: 'estudar_peca', mark: 'Procedência', activity: 'estudar_item', where: 'todos', classes: ['inventor', 'especialista', 'artilheiro'], need: c => (c.unknownPiece ? 3 : 0), gain: { study: 1 }, action: ['Virou {peca} do avesso até achar a marca de quem fez.', 'Comparou as marcas de {peca} com um caderno velho e anotou o que faltava.'], why: 'Ninguém a bordo sabia dizer de onde aquilo veio.' },
+  { id: 'ouvir_rumor', mark: 'Boato', activity: 'investigar_rumor', where: 'ilha', classes: ['vigia', 'especialista', 'musico', 'navegador'], need: c => (c.berries >= c.tip ? 1 : 0), gain: { rumor: 1, berries: 'tip' }, action: ['Pagou uma rodada na taverna e voltou com um nome.', 'Sentou perto dos estivadores e deixou que falassem.'], why: 'Uma conversa parou quando o bando passou.' },
+  { id: 'ajudar_moradores', mark: 'Ilha', activity: 'ajudar_moradores', where: 'ilha', classes: ['medico', 'carpinteiro', 'cozinheiro'], need: c => (c.supplies < 20 ? 0 : 1), gain: { rep: 2, supplies: -1 }, action: ['Consertou o telhado de uma viúva perto do cais e não cobrou.', 'Passou a tarde carregando água com os moradores da rua de cima.'], why: 'Pediram ajuda a quem estava mais perto.' },
+  { id: 'dar_comida', mark: 'Contra a ordem', activity: 'negociar_suprimentos', where: 'ilha', classes: [], need: c => (c.supplies < 40 ? 0 : 1), gain: { rep: 4, supplies: -4 }, defies: true, action: ['Tirou comida do porão e distribuiu no cais sem pedir licença.'], why: 'Havia criança olhando para os barris.' },
+  { id: 'apostar', mark: 'Contra a ordem', activity: 'explorar_porto', where: 'ilha', classes: [], need: c => (c.berries >= c.bet * 10 ? 1 : 0), gain: { berries: 'bet' }, defies: true, action: ['Entrou numa mesa de dados com dinheiro do cofre.'], why: 'Jurou que a mesa estava com cara de sorte.' },
+  { id: 'reclamar', mark: 'Discordância', activity: null, where: 'todos', classes: [], need: c => (c.morale < 45 || c.supplies < 20 ? 3 : c.morale < 65 || c.tension > 25 ? 1 : 0), gain: { morale: -2 }, defies: true, action: ['Disse na frente de todo mundo que não concorda com o rumo do bando.', 'Largou o serviço no meio e foi falar com o capitão, sem baixar a voz.'], why: 'Guardou a queixa por dias, até não caber mais.' }
+].map(a => Object.freeze(Object.assign({ defies: false }, a, { classes: Object.freeze(a.classes), gain: Object.freeze(a.gain), action: Object.freeze(a.action) }))));
+
+/**
+ * Quanto cada ato puxa um tripulante agora (função pura): função a bordo + gênio + necessidade.
+ * @param {{classId: string, subClassId?: string, temperament: object, lastAct?: string, atSea: boolean, stamina: number, taken?: string[]}} who
+ * @param {object} ctx situação do navio (hull, supplies, morale, fatigue, heat, berries, tip, bet, hurt, trained, unknownPiece, tension)
+ * @returns {Array<{act: object, weight: number}>}
+ */
+function crewFreeActWeights(who, ctx) {
+  const T = CREW_ACT_TUNING;
+  return CREW_FREE_ACTS.filter(a => !(who.taken || []).includes(a.id)).map(act => {
+    if (act.where === 'ilha' && who.atSea) return null;
+    if (crewActStamina(act) > who.stamina) return null;
+    const need = act.need(ctx);
+    if (!need) return null;
+    const pull = (act.classes.includes(who.classId) ? T.classPull : 0) + (who.subClassId && act.classes.includes(who.subClassId) ? 1 : 0) + (who.temperament.pulls[act.id] || 0);
+    // Casa pegando fogo: com necessidade urgente, qualquer um larga o que faz (menos o que contraria a ordem).
+    if (!pull && !(need >= 3 && !act.defies && ['consertar_casco', 'pescar'].includes(act.id))) return null;
+    return { act, weight: (pull || 1) * need * (who.lastAct === act.id ? T.repeatMult : 1) };
+  }).filter(Boolean);
+}
+
+/** Estamina que um ato gasta (tabela CREW_ACTIVITIES; falar não cansa). */
+function crewActStamina(act) {
+  const a = act.activity ? CREW_ACTIVITIES.find(x => x.id === act.activity) : null;
+  return a ? a.cost : 0;
+}
+
+/** Nível de treino pela quantidade de treinos feitos. */
+function crewTrainingLevel(points) {
+  const n = Math.max(0, Math.floor(Number(points) || 0));
+  const list = CREW_ACT_TUNING.training;
+  let i = 0;
+  while (i + 1 < list.length && n >= list[i + 1].at) i += 1;
+  return { points: n, level: i + 1, label: list[i].label, mult: list[i].mult, next: list[i + 1] ? list[i + 1].at : null };
+}
+
+/** Convívio a bordo: o que duas pessoas livres fazem juntas. affinity só sobe (relationNeverRegresses); tension mexe. */
+const CREW_LIFE_SCENES = Object.freeze([
+  { cat: 'Conversa', affinity: 1, tension: -1, text: ['{a} e {b} ficaram no convés até tarde falando de casa.', '{a} perguntou a {b} de onde vinha aquela cicatriz, e ouviu a história toda.'] },
+  { cat: 'Amizade', minAffinity: 60, affinity: 2, tension: -2, text: ['{a} e {b} dividiram o último pão e a pior vigília.', '{b} ensinou a {a} um nó que não se solta na chuva.'] },
+  { cat: 'Rivalidade', affinity: 0, tension: 5, text: ['{a} e {b} apostaram quem sobe o mastro primeiro. Ninguém admitiu a derrota.', '{a} refez o serviço de {b} sem avisar. A conversa foi curta e ruim.'] },
+  { cat: 'Segredo', minAffinity: 65, affinity: 2, tension: 0, text: ['{a} contou a {b} uma coisa que não quer ver espalhada.'] },
+  { cat: 'Cuidado', affinity: 2, tension: -3, text: ['{a} cobriu {b}, que dormiu em cima do serviço.', '{b} fez a parte de {a} hoje e disse que foi engano.'] },
+  { cat: 'Luto/medo', maxMorale: 55, affinity: 1, tension: 1, text: ['{a} disse a {b} que tem medo de não voltar. {b} não riu.'] },
+  { cat: 'Vontade', affinity: 1, tension: 0, text: ['{a} contou a {b} o que quer fazer quando o mar acabar.'] }
+].map(x => Object.freeze(x)));
+
+/** Chave da relação entre duas pessoas do bando (uma só, em qualquer ordem). */
+function crewRelationKey(a, b) {
+  return [String(a), String(b)].sort((x, y) => (x < y ? -1 : 1)).join(' | ');
+}
+
+/** Relação entre duas pessoas do bando, só leitura (ficha neutra se ainda não há registro). */
+function crewRelationOf(a, b) {
+  const r = (state.crewRelations || {})[crewRelationKey(a, b)];
+  return r && typeof r === 'object' ? r : { affinity: 50, tension: 0, note: '' };
+}
+
+/** Muda a relação dentro de uma transação. A afinidade nunca cai (trava relationNeverRegresses). */
+function touchCrewRelation(a, b, change) {
+  const key = crewRelationKey(a, b);
+  const cur = Object.assign({}, crewRelationOf(a, b));
+  const c = change || {};
+  cur.affinity = Math.max(cur.affinity, Math.min(100, cur.affinity + Math.max(0, Number(c.affinity) || 0)));
+  cur.tension = Math.max(0, Math.min(100, cur.tension + (Number(c.tension) || 0)));
+  if (c.note) cur.note = String(c.note);
+  state.crewRelations[key] = cur;
+  return cur;
+}
+
+/** Saves antigos guardavam só um número por par ("A::B"); vira a ficha que as telas leem. */
+function migrateCrewRelations() {
+  const rel = state.crewRelations;
+  if (!rel || typeof rel !== 'object') return 0;
+  const old = Object.keys(rel).filter(k => k.includes('::') || typeof rel[k] !== 'object' || rel[k] === null);
+  old.forEach(k => {
+    const val = Math.max(0, Math.min(100, Number(rel[k]) || 0));
+    const names = k.includes('::') ? k.split('::') : k.split(' | ');
+    delete rel[k];
+    if (names.length !== 2) return;
+    const key = crewRelationKey(names[0], names[1]);
+    if (!rel[key] || typeof rel[key] !== 'object') rel[key] = { affinity: 50 + Math.round(val / 2), tension: 0, note: 'Convivem a bordo.' };
+  });
+  return old.length;
+}
+
+/** Como um tripulante está com o capitão, em palavras. */
+function crewBondLabel(rel) {
+  if (rel.tension >= 40) return 'Com queixas do capitão';
+  if (rel.affinity >= 85) return 'Iria até o fim com o capitão';
+  if (rel.affinity >= 65) return 'Firme com o capitão';
+  return 'Ainda medindo o capitão';
+}
+
 /**
  * Regra do bando (Jhon, 20/12 02:20): cada Classe/Subclasse aparece uma vez só e no máximo
  * maxPerClass pessoas dividem a mesma classe. O capitão conta. Vale para o bando do jogador e
@@ -346,6 +514,112 @@ function itemOriginLabel(systemId) {
   if (!systemId) return 'Mar comum';
   const sys = (typeof POWER_SYSTEMS_12 !== 'undefined') ? POWER_SYSTEMS_12.find(s => s.id === systemId) : null;
   return sys ? sys.universe : 'Mar comum';
+}
+
+// =========================================================
+// PROCEDÊNCIA E FICHA DE PEÇA (ideias do jogo anterior): de onde veio, quem fez, de quem era,
+// quem procura, quanto custa usar, até onde vai e o que a vence. Só leitura; quem grava é o
+// UVP_EQUIPMENT_ENGINE (inst.origem, inst.registro e inst.provado).
+// =========================================================
+const PROVENANCE_RULES = Object.freeze({
+  /** Linhas do registro guardadas por peça. */
+  registryKept: 8,
+  /** Ponto de calor dos caçadores enquanto uma peça procurada está à mostra (equipada). */
+  huntedHeat: 1,
+  /** Mercador paga menos por peça de origem não provada. */
+  unprovenSellMult: 0.9,
+  /** De onde veio, pelo texto gravado em inst.source. confirmada = já nasce com origem provada. */
+  origins: Object.freeze([
+    Object.freeze({ how: 'compra', re: /^compra em (.+)$/i, confirmed: true, text: 'Comprada em {x}, com nota do mercador.' }),
+    Object.freeze({ how: 'saque', re: /^saque de (.+)$/i, confirmed: false, text: 'Tomada de {x} depois da luta.' }),
+    Object.freeze({ how: 'tesouro', re: /^tesouro do arco 1 \((.+)\)$/i, confirmed: true, text: 'Tesouro que estava com {x}.' }),
+    Object.freeze({ how: 'mercado-negro', re: /^mercado negro$/i, confirmed: false, text: 'Comprada no Mercado Negro, sem pergunta e sem nota.' }),
+    Object.freeze({ how: 'mar', re: /^achado no mar$/i, confirmed: false, text: 'Tirada de um baú à deriva.' }),
+    Object.freeze({ how: 'achado', re: /^achado em (.+)$/i, confirmed: false, text: 'Achada em {x}, sem dono por perto.' })
+  ])
+});
+
+/** De onde uma peça veio, lido do texto de origem (vale para peça de save antigo). */
+function provenanceFromSource(source) {
+  const s = String(source || '').trim();
+  for (const o of PROVENANCE_RULES.origins) {
+    const m = s.match(o.re);
+    if (m) return { how: o.how, confirmed: o.confirmed, from: m[1] || '', text: o.text.replace('{x}', m[1] || '') };
+  }
+  return { how: 'presente', confirmed: false, from: '', text: s && s !== 'achado' ? 'Veio de: ' + s + '.' : 'Ninguém anotou como ela chegou ao navio.' };
+}
+
+/** A peça tem dono no mundo (figura, guardião ou família)? Forja vazia, loja e boato não contam. */
+function itemWorldOwner(item) {
+  if (!item || !item.curated || !item.owner || ITEM_TUNING.shopMethods.includes(item.method)) return '';
+  return /^(sem dono|não confirmado|forja abandonada)/i.test(item.owner) ? '' : item.owner;
+}
+
+/** Quem procura a peça. Vazio quando ninguém procura. */
+function itemHunter(item) {
+  if (!item || !item.curated || ITEM_TUNING.shopMethods.includes(item.method)) return '';
+  const owner = itemWorldOwner(item);
+  if (owner && item.method !== 'Recompensa heroica') return owner;
+  return RANK_TIERS.indexOf(item.tier) >= RANK_TIERS.indexOf('SS') ? 'Caçadores de tesouro' : '';
+}
+
+/**
+ * Procedência de uma peça do baú. Antes de provada, quem fez e de onde ela é ficam como boato.
+ * @param {object} item item do catálogo
+ * @param {object} inst instância em gear.items
+ */
+function itemProvenance(item, inst) {
+  const src = provenanceFromSource(inst && inst.source);
+  const confirmed = Boolean((inst && inst.provado) || src.confirmed);
+  const grade = ITEM_GRADES.find(g => g.id === item.grade);
+  const owner = itemWorldOwner(item);
+  const hunter = itemHunter(item);
+  const captain = (state.meta && state.meta.captainName) || 'Capitão';
+  return {
+    how: src.how,
+    confirmed,
+    got: src.text,
+    maker: item.curated ? 'Peça única: não há outra igual.' : confirmed ? 'Trabalho de ' + String(grade ? grade.label : 'oficina').replace('feitura de ', '') + ', das oficinas de ' + item.islandName + '.' : 'Marca de oficina que ninguém a bordo soube ler ainda.',
+    before: owner || (src.how === 'saque' || src.how === 'tesouro' ? src.from : confirmed ? 'Nenhum dono antes do capitão.' : 'Dono anterior desconhecido.'),
+    now: captain,
+    hunter: hunter || 'Ninguém que se saiba.',
+    hunted: Boolean(hunter),
+    state: inst && inst.provado ? 'Confirmada por ' + inst.provado.who + ' no dia ' + inst.provado.day : confirmed ? 'Confirmada' : 'Boato: falta alguém estudar a peça',
+    registry: Array.isArray(inst && inst.registro) ? inst.registro : []
+  };
+}
+
+/** Contramedida de cada tipo de peça (o que o combate do jogo faz mesmo). */
+const GEAR_COUNTERS = Object.freeze({
+  arma: 'Corpo intangível e entidade amaldiçoada não sentem o aço sozinho; defesa pesada come parte do golpe.',
+  defesa: 'Quebra com golpe pesado repetido: cada acerto forte gasta mais do que um leve.',
+  acessorio: 'Só reforça um eixo. Quem luta por outro caminho não sente diferença.',
+  consumivel: 'Serve uma vez e não cura ferimento sério.'
+});
+
+/**
+ * Ficha de uso da peça: custo, limite, contramedida e o que falta para crescer.
+ * @param {object} item item do catálogo
+ * @param {object} inst instância em gear.items
+ * @param {{overStage?: boolean, condition?: string}} [effect] efeito atual (UVP_EQUIPMENT_ENGINE.instanceEffect)
+ */
+function gearSheet(item, inst, effect) {
+  const T = ITEM_TUNING;
+  const e = effect || {};
+  const cost = item.slot === 'consumivel' ? 'A peça some depois do uso.'
+    : item.slot === 'acessorio' ? 'Ocupa o único lugar de acessório.'
+      : item.slot === 'arma' ? 'Gasta ' + T.wear.weaponPerAttack + ' de durabilidade por ataque.'
+        : 'Gasta ' + T.wear.armorPerHit + ' de durabilidade por golpe recebido, ' + (T.wear.armorPerHit + T.wear.armorHeavyHitExtra) + ' em golpe pesado.';
+  const limits = [];
+  if (item.slot !== 'consumivel') limits.push('Pede estágio ' + item.minStage + ' de domínio' + (e.overStage ? ': hoje rende metade e cansa quem usa' : ''));
+  if (item.slot === 'arma' || item.slot === 'defesa') limits.push('abaixo de ' + Math.round(T.wornAt * 100) + '% de durabilidade rende metade');
+  const grade = ITEM_GRADES.findIndex(g => g.id === item.grade);
+  return {
+    cost: cost + (e.overStage && item.slot !== 'consumivel' ? ' Mais ' + T.overStage.fatiguePerTurn + ' de cansaço por turno.' : ''),
+    limit: limits.length ? limits.join('; ') + '.' : 'Só fora de hora de aperto: usar gasta a vez.',
+    counter: GEAR_COUNTERS[item.slot] || '',
+    evolve: item.slot === 'consumivel' ? 'Não sobe de grau.' : item.curated ? 'Peça única: a forja não mexe nela.' : ITEM_GRADES[grade + 1] ? 'Forja sobe para ' + ITEM_GRADES[grade + 1].label + '.' : 'Já está no grau mais alto.'
+  };
 }
 
 /** Hash estável (FNV-1a) para sorteios determinísticos do catálogo. */
@@ -1118,6 +1392,65 @@ function stableHashNum(str) {
   return Math.abs(h >>> 0);
 }
 
+// =========================================================
+// ILHA COM MEMÓRIA (ideias do jogo anterior): postura, quem sofreu, quem ganhou, o que ajuda e o que
+// atrapalha, tirados do que aconteceu lá. Histórico em enginesV6.living.islandLog (UVP_LIVING_WORLD).
+// =========================================================
+const ISLAND_LOG_RULES = Object.freeze({ kept: 12, shown: 6 });
+
+/** Postura da ilha pela reputação do bando ali (a primeira faixa que serve vale). */
+const ISLAND_POSTURE_STEPS = Object.freeze([
+  Object.freeze({ min: 40, posture: 'Aliada', why: 'A ilha deve muito ao bando e não esconde.' }),
+  Object.freeze({ min: 15, posture: 'Amigável', why: 'Gente daqui já viu o bando ajudar.' }),
+  Object.freeze({ min: -10, posture: 'Neutra', why: 'O bando ainda não pesou na vida da ilha.' }),
+  Object.freeze({ min: -30, posture: 'Desconfiada', why: 'Falam baixo quando o bando passa.' }),
+  Object.freeze({ min: -60, posture: 'Hostil', why: 'A ilha guarda mágoa do que o bando fez.' }),
+  Object.freeze({ min: -Infinity, posture: 'Proibida', why: 'Ninguém aqui quer ver essa bandeira de novo.' })
+]);
+
+function islandPosture(rep) {
+  const n = Number(rep) || 0;
+  return ISLAND_POSTURE_STEPS.find(s => n >= s.min);
+}
+
+/** Quem sofre e quem ganha com cada tipo de acontecimento (atos do bando e passos de facção). */
+const ISLAND_IMPACT = Object.freeze({
+  'vitoria-marinha': ['A guarnição da Marinha.', 'Quem vivia com medo da ronda.'],
+  'afundar-navio-marinha': ['A guarnição da Marinha.', 'Contrabandistas, com a rota menos vigiada.'],
+  'base-atacada': ['O posto da Marinha e quem morava perto dele.', 'Quem tinha conta a acertar com o Governo.'],
+  'fuga-prisao': ['Os carcereiros, que respondem pela fuga.', 'Os presos que aproveitaram a confusão.'],
+  'resgate-preso': ['Os carcereiros, que respondem pela fuga.', 'Os presos que aproveitaram a confusão.'],
+  salvamento: ['Quem tinha posto os civis em perigo.', 'As famílias salvas.'],
+  'libertar-ilha': ['Quem mandava pela força.', 'O povo da ilha.'],
+  'ataque-civis': ['Moradores que não tinham nada com isso.', 'Ninguém que durma bem.'],
+  briga: ['O dono da taverna, com a mobília.', 'Quem apostou no lado certo.'],
+  'entregar-procurado': ['O procurado entregue.', 'A Marinha do porto.'],
+  'delatar-lacre': ['A célula do Lacre.', 'Mercadores honestos.'],
+  'feito-tripulante': ['Ninguém.', 'A gente do porto.'],
+  'ato-contra-governo': ['O Governo Mundial.', 'Quem esperava que alguém desafiasse o Governo.'],
+  'aceitar-pacto': ['Quem confiava no bando contra o Governo.', 'O Governo Mundial.'],
+  'arco1-fim': ['Quem mandava no porto antes.', 'A gente que embarcou com o bando.'],
+  PATRULHA: ['Quem vive de contrabando.', 'Mercadores com papel em dia.'],
+  BLOQUEIO: ['Mercadores e pescadores, sem rota.', 'Quem tem estoque para vender caro.'],
+  TOMADA: ['Quem mandava antes.', 'O novo dono da ilha e os amigos dele.'],
+  LEVANTE: ['Quem governa a ilha.', 'O povo, se aguentar.'],
+  SABOTAGEM: ['Quem dependia do que foi quebrado.', 'O rival de quem foi sabotado.'],
+  CACADA: ['O bando caçado.', 'Quem vende informação.'],
+  LEILAO: ['Quem teve algo roubado para a mesa.', 'Os compradores.'],
+  RECRUTAMENTO: ['Famílias que perderam braço em casa.', 'Quem procurava trabalho.'],
+  ajuda: ['Ninguém.', 'Moradores perto do cais.']
+});
+
+/** O que o bando pode fazer para melhorar ou piorar a relação com a ilha, pela postura dela. */
+const ISLAND_ADVICE = Object.freeze({
+  Aliada: ['Aparecer quando a ilha precisar.', 'Atacar civis: a confiança cai de uma vez.'],
+  'Amigável': ['Salvar gente em perigo ou ajudar no porto.', 'Briga à toa e ataque a civis.'],
+  Neutra: ['Ajudar moradores: o primeiro favor é o mais lembrado.', 'Deixar gente comum pagar pela briga do bando.'],
+  Desconfiada: ['Favores pequenos, sem cobrar.', 'Outra briga na rua.'],
+  Hostil: ['Tirar civis do perigo à vista de todos.', 'Qualquer ataque: a ilha já espera o pior.'],
+  Proibida: ['Só um salvamento grande muda alguma coisa.', 'Voltar com a mesma bandeira e a mesma pressa.']
+});
+
 function enrichIslandMetadata(isl) {
   const h = stableHashNum(isl.code + '|' + isl.name);
   const visited = isIslandVisited(isl.code) || (state.currentIsland && state.currentIsland.code === isl.code);
@@ -1129,7 +1462,11 @@ function enrichIslandMetadata(isl) {
   const corruption = 15 + (h % 75);
   const prosperity = 20 + ((h >>> 3) % 70);
   const gov = isl.government || ATLAS_GOVERNMENTS[(h >>> 5) % ATLAS_GOVERNMENTS.length];
-  const posture = visited ? ATLAS_POSTURES[(h >>> 7) % 5] : 'Neutra';
+  // Postura, quem sofreu e quem ganhou saem do que o bando viveu na ilha (UVP_LIVING_WORLD.islandHistory).
+  const hist = visited && window.UVP_LIVING_WORLD ? window.UVP_LIVING_WORLD.islandHistory(isl.code) : null;
+  const posture = hist ? hist.posture : 'Neutra';
+  const day = Number(state.worldDay) || 1;
+  const talk = (state.rumors || []).find(r => r && r.islandCode === isl.code && r.spreadVersion && (Number(r.deliveryDay) || 0) <= day);
   const marineStance = ATLAS_MARINE_STANCES[(h >>> 9) % ATLAS_MARINE_STANCES.length];
   // "Rumores" é a ilha de que o bando já ouviu falar (boato entregue com o código dela), não um sorteio.
   const heard = !revealed && (state.rumors || []).some(r => r && r.islandCode === isl.code && (Number(r.deliveryDay) || 0) <= (Number(state.worldDay) || 1));
@@ -1151,9 +1488,10 @@ function enrichIslandMetadata(isl) {
     statusTag, corrTier, prospTier,
     whoRules: `${gov} — autoridade efetiva de ${isl.name} sob cultura ${isl.culture || sea}.`,
     whoProfits: `Comércio local, oficinas de amarração e intermediários do porto (${prospTier === 'prosperas' ? 'margem alta' : 'margem apertada'}).`,
-    whoSuffered: visited ? `Quem ficou exposto à movimentação recente do bando ou à patrulha.` : `Registrado apenas após a tripulação pisar na ilha.`,
-    whoGained: visited ? `Quem fechou troca justa, conserto pago ou informação confirmada.` : `Ainda sem passagem registrada.`,
-    localRumor: `Há relatos de passagem recente em ${isl.name}, mas sem confirmação oficial de poder ou fruta.`,
+    whoSuffered: hist ? hist.suffered : 'O bando ainda não pisou aqui.',
+    whoGained: hist ? hist.gained : 'O bando ainda não pisou aqui.',
+    history: hist,
+    localRumor: talk ? talk.spreadVersion : 'Nenhum boato de lá chegou ao navio.',
     lawAndPunishment: corruption < 35 ? `Regra firme: palavra cumprida e lei tabelada; suborno raramente escapa.` : corruption < 65 ? `Regra negociável: depende de quem vê e de quanto paga.` : `Lei do mais forte: cais caro e favor cobrado depois.`,
     dailyLife: `Rotina marcada por ${isl.culture || 'maré e comércio'}, clima ${isl.climate || 'marítimo'} e controle de ${gov}.`,
     economySummary: `Produção típica de ${isl.culture || sea}; compra e venda escalada pelo mar (${sea}).`,
@@ -1272,6 +1610,7 @@ function recordIslandArrival(m) {
   if (!state.discoveredPlacesByIsland || typeof state.discoveredPlacesByIsland !== 'object') state.discoveredPlacesByIsland = {};
   if (!Array.isArray(state.discoveredPlacesByIsland[code])) {
     state.discoveredPlacesByIsland[code] = [arrivalRecord(generateDistinctIslandPlaces(m)[0])];
+    if (window.UVP_LIVING_WORLD) window.UVP_LIVING_WORLD.noteIsland(code, { text: 'O bando pisou aqui pela primeira vez.', ref: 'chegada' });
   }
 }
 
@@ -1306,6 +1645,7 @@ function ensureTripV2State() {
   if (!Array.isArray(state.crewConvivencia)) state.crewConvivencia = [];
   if (!Array.isArray(state.crewTrainings)) state.crewTrainings = [];
   if (!Array.isArray(state.groupInventory)) state.groupInventory = [];
+  migrateCrewRelations();
   if (!state.shipSystems || typeof state.shipSystems !== 'object') {
     state.shipSystems = {
       casco: { label: 'Casco e junta', val: state.meta.hull || 100, note: 'Estrutura principal do navio.', next: 'Conferir calafetagem em porto seguro.' },
@@ -1326,6 +1666,86 @@ function ensureTripV2State() {
  * e a luta corpo a corpo. Nada de passado fixo: o resto vem da história.
  * @returns {object[]}
  */
+/**
+ * O que vence um sistema de poder, tirado das regras que o combate usa (matriz de natureza e
+ * anulações). Sem anulação própria, diz a natureza que resiste ou que não há atalho.
+ * @param {string} systemId id em POWER_SYSTEMS_12 ou 'akuma_no_mi'
+ * @param {string|null} [fruitType] Logia, Paramecia ou Zoan
+ */
+function powerCounterText(systemId, fruitType) {
+  const sys = POWER_SYSTEMS_12.find(s => s.id === systemId);
+  const nature = sys ? sys.nature : AKUMA_POWER_SYSTEM.natureByType[fruitType] || null;
+  const low = (n) => POWER_NATURES[n].label.toLowerCase();
+  const parts = [];
+  const nulls = Object.values(POWER_NULLIFIERS).filter(n => n.cancelsSystems.includes(systemId) || (nature && n.cancelsNatures.includes(nature))).map(n => n.label);
+  if (nulls.length) parts.push('Anulado por ' + nulls.join(' ou ') + '.');
+  if (nature) {
+    const strong = Object.keys(POWER_NATURE_MATRIX).filter(a => (POWER_NATURE_MATRIX[a][nature] || 1) > 1).map(low);
+    if (strong.length) parts.push('Sofre mais com ' + strong.join(' e ') + '.');
+    const row = POWER_NATURE_MATRIX[nature] || {};
+    const none = Object.keys(row).filter(t => row[t] === 0).map(low);
+    const half = Object.keys(row).filter(t => row[t] > 0 && row[t] < 1).map(low);
+    if (none.length) parts.push('Não alcança ' + none.join(' nem ') + '.');
+    if (half.length) parts.push('Perde força contra ' + half.join(' e ') + '.');
+  }
+  if (systemId === 'akuma_no_mi' && fruitType === 'Logia') parts.push('Golpe de espírito toca o corpo de elemento.');
+  return parts.join(' ') || 'Nada o anula: só o cansaço de quem usa.';
+}
+
+/** O que tira o valor de cada ofício a bordo. */
+const CREW_CLASS_COUNTERS = Object.freeze({
+  combatente: 'Inimigo que o aço não toca: o apoio dele em luta é só físico.',
+  artilheiro: 'Luta em lugar fechado, onde canhão e pólvora não entram.',
+  navegador: 'Bloqueio de rota: mapa bom não abre caminho fechado por navio.',
+  inventor: 'Peça já quebrada: ele segura o desgaste, não ressuscita aço.',
+  carpinteiro: 'Porto sem material e casco atingido mais rápido do que ele prega.',
+  cozinheiro: 'Porão vazio: sem mantimento não há o que render.',
+  medico: 'Sequela permanente e ferimento novo por cima do antigo.',
+  timoneiro: 'Navio parado: ancorado, a manobra dele não vale nada.',
+  vigia: 'Emboscada em terra e inimigo que já sabe onde o navio está.',
+  musico: 'Tripulação faminta: música não enche barriga por muito tempo.',
+  especialista: 'Problema fora do assunto que ele estudou.'
+});
+
+/**
+ * Habilidades de um tripulante com origem, custo, limite, contramedida e o que falta para crescer.
+ * O ofício vem da classe e do treino; o poder, da afinidade dele. Só leitura.
+ */
+function crewMemberSkills(m) {
+  const eng = window.UVP_CREW_ENGINE;
+  const cls = eng.memberClass(m);
+  const def = CREW_CLASSES.find(c => c.id === cls.classId);
+  const training = eng.trainingOf(m.id);
+  const skills = [];
+  if (def) {
+    skills.push({
+      name: eng.crewClassText(m) || def.label, kind: 'Ofício', status: training.label,
+      origin: m.joinedDay ? 'Trouxe o ofício para o navio no dia ' + m.joinedDay + '.' : 'Já sabia o ofício quando entrou no bando.',
+      domain: def.duty,
+      cost: 'Cada serviço gasta estamina (hoje: ' + Math.round(Number.isFinite(Number(m.stamina)) ? Number(m.stamina) : 100) + '%).',
+      limit: 'Ferido grave rende metade; preso, não rende nada.',
+      counter: CREW_CLASS_COUNTERS[def.id] || '',
+      toEvolve: training.next ? 'Treinos: ' + training.points + '/' + training.next + ' para o próximo nível.' : 'Nível mais alto do ofício.',
+      now: eng.memberWeight(m) > 0 ? 'Ativo' : 'Fora de serviço'
+    });
+  }
+  const sys = m.affinityId ? POWER_SYSTEMS_12.find(s => s.id === m.affinityId) : null;
+  if (sys) {
+    const known = (state.npcs || []).find(n => n && (n.id === m.id || n.name === m.name) && n.stage) || null;
+    const techs = known ? npcTechniques(known).filter(t => t.systemId === sys.id) : [];
+    const stage = known ? POWER_STAGES.find(s => s.stage === known.stage) : null;
+    skills.push({
+      name: sys.label, kind: 'Afinidade', status: stage ? 'Estágio ' + stage.stage + ' · ' + stage.label : 'Afinidade revelada',
+      origin: 'Tradição do mundo: ' + sys.universe,
+      domain: techs.map(t => t.name).join(', ') || sys.summary,
+      cost: 'Gasta ' + sys.resource + '.', limit: sys.weakness, counter: powerCounterText(sys.id, null),
+      toEvolve: stage && stage.stage < POWER_STAGES.length ? 'Cresce com a história dele, até ' + POWER_STAGES[stage.stage].label + '.' : stage ? 'Estágio máximo.' : 'Mostra mais quando lutar ao lado do capitão.',
+      now: eng.memberWeight(m) > 0 ? 'Ativo' : 'Fora de serviço'
+    });
+  }
+  return skills;
+}
+
 function captainSheetSkills() {
   const pe = (typeof window !== 'undefined') ? window.UVP_POWER_ENGINE : null;
   const sheet = pe && typeof pe.getPowerSheet === 'function' ? pe.getPowerSheet() : null;
@@ -1337,10 +1757,11 @@ function captainSheetSkills() {
     domain: sy.techniques.filter(t => t.unlocked).map(t => t.name + (t.rank ? ' (' + t.rank + ')' : '')).join(', ') || 'Nenhuma técnica liberada ainda',
     cost: 'Gasta ' + sy.resource + ' (' + sy.energy + '/' + sy.maxEnergy + ')',
     limit: sy.weakness || 'Limite revelado em cena.',
+    counter: powerCounterText(sy.id, sheet.fruit ? sheet.fruit.type : null),
     toEvolve: sy.nextStageXp ? 'Maestria ' + sy.xp + '/' + sy.nextStageXp + ' para o próximo estágio.' : 'Estágio máximo.',
     now: 'Ativo'
   }));
-  skills.push({ name: 'Combate Corpo a Corpo', kind: 'Técnica', status: 'Em formação', origin: 'Treino e briga de convés.', domain: 'Base física, separada dos poderes.', cost: 'Fôlego e desgaste físico.', limit: 'Cansaço e lesões reduzem a força.', toEvolve: 'Refinar a luta em cena.', now: 'Ativo' });
+  skills.push({ name: 'Combate Corpo a Corpo', kind: 'Técnica', status: 'Em formação', origin: 'Treino e briga de convés.', domain: 'Base física, separada dos poderes.', cost: 'Fôlego e desgaste físico.', limit: 'Cansaço e lesões reduzem a força.', counter: 'Corpo intangível e entidade amaldiçoada não sentem o punho.', toEvolve: 'Refinar a luta em cena.', now: 'Ativo' });
   return skills;
 }
 
@@ -1352,9 +1773,6 @@ function getAllSheetMembers() {
     role: 'Capitão Pirata',
     age: (state.captainCanon && state.captainCanon.age) || null,
     bounty: (state.meta && (state.meta.totalBounty ?? state.meta.bounty)) || 0,
-    moral: '+3 · Leal',
-    hp: 10, maxHp: 10,
-    attrs: { FOR: 11, DES: 12, CON: 11, INT: 10, SAB: 10, CAR: 12 },
     personality: (state.captainCanon && state.captainCanon.description) || 'Definida pelas escolhas na história.',
     want: 'Liberdade no mar.',
     limit: 'Sem profecia nem linhagem especial: cresce pelo que faz.',
@@ -1363,23 +1781,27 @@ function getAllSheetMembers() {
     skills: captainSheetSkills()
   };
   const crewEngine = (typeof window !== 'undefined') ? window.UVP_CREW_ENGINE : null;
-  const recruited = (state.crew || []).map(c => ({
+  const recruited = (state.crew || []).map(c => {
+    const genius = crewTemperament(c);
+    return ({
+    id: c.id,
     name: c.name,
     epithet: c.epithet || '',
     role: (crewEngine ? crewEngine.crewClassText(c) : '') || c.role || 'Tripulante',
     classId: crewEngine ? crewEngine.memberClass(c).classId : null,
     age: c.age || 19,
     bounty: c.bounty || 0,
-    moral: c.moral || '+2 · Firme',
-    hp: c.hp || 10, maxHp: c.maxHp || 10,
-    attrs: c.attrs || { FOR: 10, DES: 10, CON: 10, INT: 10, SAB: 10, CAR: 10 },
-    personality: c.personality || 'Personalidade revelada em cena.',
-    want: c.want || 'Passado revelado no arco próprio.',
-    limit: c.limit || 'Custo e limite reais em toda ação.',
-    disagree: c.disagree || 'Tem vontade própria e pode discordar do capitão.',
+    bond: crewBondLabel(crewRelationOf(capName, c.name)),
+    stamina: Number.isFinite(Number(c.stamina)) ? Number(c.stamina) : 100,
+    genius: genius.label,
+    personality: genius.personality,
+    want: c.want || genius.want,
+    limit: c.limit || genius.limit,
+    disagree: c.disagree || genius.disagree,
     isCaptain: false,
-    skills: Array.isArray(c.skills) ? c.skills : []
-  }));
+    skills: crewEngine ? crewMemberSkills(c) : []
+  });
+  });
   return [cap, ...recruited];
 }
 
