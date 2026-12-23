@@ -324,6 +324,7 @@ function createEmptyState() {
     morgansNews: [],
     rumors: [],
     delayedConsequences: [],
+    narratorLines: {}, // frases que o narrador disse há pouco: marca -> número da cena (freshLine, 07)
     regionReputations: [
       { region: 'East Blue', score: 0, stance: 'Desconhecido', heat: 0 },
       { region: 'West Blue', score: 0, stance: 'Desconhecido', heat: 0 },

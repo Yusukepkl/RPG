@@ -302,13 +302,23 @@
     if (!Array.isArray(s.paragraphs)) s.paragraphs = [];
     // A ilha pelo que se vê (guia do narrador): sem "tensão x/100" nem porcentagem de estrago.
     // Clima e ferimentos já estão na abertura da cena; aqui entra só o humor da ilha.
-    const envBits = [];
-    if (brief.tension >= 60) envBits.push(`${brief.islandName} tá a um empurrão da briga; até as crianças andam em grupo.`);
-    else if (brief.tension >= 30) envBits.push(`Tem gente nervosa demais no cais de ${brief.islandName}, e os portões fecham mais cedo.`);
-    if (brief.destructionLevel >= 40) envBits.push('Metade da rua ainda tá sem telhado desde a última briga.');
-    else if (brief.destructionLevel > 0) envBits.push('Ainda tem tábua nova remendando parede velha pela rua do porto.');
     // Na crise e na fuga dos arcos a cena já é toda sobre a ilha; no mar, a ilha ficou para trás.
-    if (envBits.length && !s.arcMoment && !(s.liveContext && s.liveContext.voyageActive)) {
+    const onIsland = !s.arcMoment && !(s.liveContext && s.liveContext.voyageActive);
+    const say = list => window.UVP_NARRATIVE_ENGINE.freshLine(list, s.id);
+    const envBits = !onIsland ? [] : [
+      brief.tension >= 60 ? say([
+        { key: 'tensa-1', text: `${brief.islandName} tá a um empurrão da briga; até as crianças andam em grupo.` },
+        { key: 'tensa-2', text: 'Tem barricada de mesa virada na esquina, e o dono do bar serve por cima dela.' },
+        { key: 'tensa-3', text: 'Ninguém deixa ninguém passar pelas costas hoje.' }
+      ]) : brief.tension >= 30 ? say([
+        { key: 'nervosa-1', text: `Tem gente nervosa demais no cais de ${brief.islandName}, e os portões fecham mais cedo.` },
+        { key: 'nervosa-2', text: 'Uma discussão por causa de troco junta gente demais em volta.' },
+        { key: 'nervosa-3', text: 'As lanternas da guarda passam duas vezes onde passavam uma.' }
+      ]) : '',
+      brief.destructionLevel >= 40 ? say(['Metade da rua ainda tá sem telhado desde a última briga.', 'Uma família janta no meio da rua, onde antes era a sala.', 'O entulho virou atalho, e já tem quem cobre passagem.'])
+        : brief.destructionLevel > 0 ? say(['Ainda tem tábua nova remendando parede velha pela rua do porto.', 'Um pedreiro assobia em cima do que sobrou de um muro.', 'Tem cal fresca numa parede só, e todo mundo sabe por quê.']) : ''
+    ].filter(Boolean);
+    if (envBits.length) {
       s.paragraphs.push({
         speaker: 'Narrador',
         emotion: 'A ilha',
@@ -339,19 +349,19 @@
     const alreadyNamed = s.paragraphs.map(p => String(p && p.text || '')).join(' ');
     const others = brief.localNpcs.filter(nm => nm && !alreadyNamed.includes(nm)).slice(0, 2);
     if (others.length && !s.arcMoment && !(s.liveContext && s.liveContext.voyageActive)) {
-      s.paragraphs.push({
-        speaker: 'Narrador',
-        emotion: 'Na ilha',
-        text: `${others.join(' e ')} também ${others.length > 1 ? 'andam' : 'anda'} pela ilha; alguém viu passar pela rua do mercado hoje cedo.`
-      });
+      const who = others.join(' e ');
+      const many = others.length > 1;
+      const seen = window.UVP_NARRATIVE_ENGINE.freshLine([
+        { key: 'na-ilha-1', text: `${who} também ${many ? 'andam' : 'anda'} pela ilha; alguém viu passar pela rua do mercado hoje cedo.` },
+        { key: 'na-ilha-2', text: `Na taverna, a cadeira de ${who} ainda tá quente.` },
+        { key: 'na-ilha-3', text: `${who} ${many ? 'compraram' : 'comprou'} corda e fósforo hoje, e não ${many ? 'disseram' : 'disse'} para quê.` }
+      ], s.id);
+      if (seen) s.paragraphs.push({ speaker: 'Narrador', emotion: 'Na ilha', text: seen });
     }
     // Overdue promises echo
     if (brief.overduePromises.length && !s.arcMoment) {
-      s.paragraphs.push({
-        speaker: 'Narrador',
-        emotion: 'Dívida de Palavra',
-        text: `Uma promessa em aberto pesa no ambiente: ${brief.overduePromises[0]}.`
-      });
+      const owed = window.UVP_NARRATIVE_ENGINE.freshLine(brief.overduePromises.map(p => ({ key: 'promessa|' + p, text: `Uma promessa em aberto pesa no ambiente: ${p}.` })), s.id);
+      if (owed) s.paragraphs.push({ speaker: 'Narrador', emotion: 'Dívida de Palavra', text: owed });
     }
     // Ensure crew autonomy entries respect stamina
     safeArray(state.crew).slice(0, 2).forEach(m => {
@@ -367,19 +377,31 @@
     });
     // Ensure 4 tactical situational choices anchored to tracked quest / island war state
     // Na crise e na fuga valem só as saídas que o diretor dos arcos deu.
-    if (s.options.length < 4 && !s.arcMoment) {
+    if (s.options.length < 4 && !s.arcMoment && !(s.liveContext && s.liveContext.voyageActive)) {
       const jq = safeArray(state.quests).find(q => q.id === state.trackedQuestId) || safeArray(state.quests).find(q => q.isMain);
-      const qLabel = jq ? jq.title : 'reconhecer o terreno local';
+      const atWar = brief.warStatus === 'conflito ativo';
+      const isl = brief.islandName;
+      const cap = state.meta.captainName;
+      const ways = atWar ? [
+        { label: `Avançar pelas sombras para contornar o conflito em ${isl}`, outcome: `${cap} dá a volta pelos fundos de ${isl}, de muro em muro, enquanto a briga come a rua da frente.` },
+        { label: 'Passar pelo porão das casas enquanto a rua briga', outcome: `${cap} atravessa três porões e uma cozinha, e ninguém na rua percebe.` }
+      ] : jq ? [
+        { label: `Inspecionar pistas discretas ligadas a "${jq.title}"`, outcome: `${cap} pergunta pouco, olha muito, e volta com um detalhe que não batia.` },
+        { label: `Rever com calma o que já se sabe sobre "${jq.title}"`, outcome: `${cap} espalha papel, moeda e migalha na mesa e refaz o caminho até a parte que não encaixa.` }
+      ] : [
+        { label: `Seguir de longe quem parece conhecer cada beco de ${isl}`, outcome: `${cap} segue o passo de um carregador por meia ${isl} e aprende dois atalhos e uma porta que não abre.` },
+        { label: `Subir no telhado mais alto e olhar ${isl} de cima`, outcome: `Do telhado, ${cap} vê o que a rua esconde: quem anda em dupla, quem anda depressa e qual janela nunca abre.` },
+        { label: 'Puxar conversa com quem tá sozinho no balcão', outcome: `${cap} paga uma rodada e ouve a história errada primeiro. A certa vem na segunda caneca.` }
+      ];
+      const label = window.UVP_NARRATIVE_ENGINE.freshLine(ways.map(w => w.label), s.id, { always: true });
       s.options.push({
         id: 'opt-mega-tatico',
-        label: brief.warStatus === 'conflito ativo'
-          ? `Avançar pelas sombras para contornar o conflito em ${brief.islandName}`
-          : `Inspecionar pistas discretas ligadas a "${qLabel}"`,
-        rumo: 'Ação tática situacional (Mundo Vivo)',
-        prioridade: brief.warStatus === 'conflito ativo' ? 'Alta — evita desgaste desnecessário' : 'Média — prepara o próximo passo',
-        risco: brief.tension >= 60 ? 'Alto — patrulhas e rivais em alerta' : 'Baixo — observação sem exposição',
-        preco: 'Tempo da cena e atenção redobrada',
-        outcome: `A decisão tática prioriza leitura real do ambiente em ${brief.islandName} antes de partir para o choque aberto.`,
+        label,
+        rumo: 'Olhos na ilha',
+        prioridade: atWar ? 'Alta: evita desgaste desnecessário' : 'Média: prepara o próximo passo',
+        risco: brief.tension >= 60 ? 'Alto: patrulhas e rivais em alerta' : 'Baixo: observação sem exposição',
+        preco: 'Tempo e atenção redobrada',
+        outcome: ways.find(w => w.label === label).outcome,
         suppliesDelta: -1
       });
     }
@@ -977,17 +999,24 @@
     if (!s || s._v3Enriched) return s;
     const b = buildNarratorBriefV3();
     if (!Array.isArray(s.paragraphs)) s.paragraphs = [];
-    const notes = [];
     // Prosa do mundo andando (guia do narrador): sem nível, sem "x/5", sem rótulo de sistema.
-    if (b.nearbySupernovas.length) notes.push(`${/^Grand Line/.test(b.sea) ? 'Pela' : 'Pelo'} ${b.sea}, corre o nome de ${b.nearbySupernovas.slice(0, 2).join(' e ')}: outro bando que também tá subindo.`);
-    if (b.marineHeatLevel >= 4) notes.push('Patrulha dobrada no porto, e os soldados olham rosto por rosto.');
-    else if (b.marineHeatLevel >= 3) notes.push('Os cartazes da Marinha no cais são novos, e a tinta ainda borra.');
-    if (b.activeOaths.length) notes.push(`A palavra dada ainda pesa: ${b.activeOaths[0]}.`);
-    if (b.overdueDeadlines.length) notes.push(`Tem prazo vencendo: ${b.overdueDeadlines[0]}.`);
-    if (b.openMysteries.length) notes.push(`E ninguém esqueceu ${b.openMysteries[0]}.`);
-    if (notes.length && !s.arcMoment) {
-      // Uma notícia por cena, em rodízio: a mesma lista toda cena vira ladainha.
-      s.paragraphs.push({ speaker: 'Narrador', emotion: 'Notícia do mar', text: notes[(Number(s.id) || 0) % notes.length] });
+    const inSea = `${/^Grand Line/.test(b.sea) ? 'Pela' : 'Pelo'} ${b.sea}`;
+    const notes = b.nearbySupernovas.map((name, k) => ({
+      key: 'bando|' + name,
+      text: k % 2 ? `Um barqueiro jura que viu a bandeira de ${name} passar ao largo.` : `${inSea}, corre o nome de ${name}: outro bando que também tá subindo.`
+    }));
+    if (b.marineHeatLevel >= 4) notes.push({ key: 'patrulha-4', text: 'Patrulha dobrada no porto, e os soldados olham rosto por rosto.' });
+    else if (b.marineHeatLevel >= 3) notes.push({ key: 'patrulha-3', text: 'Os cartazes da Marinha no cais são novos, e a tinta ainda borra.' });
+    b.activeOaths.forEach(o => notes.push({ key: 'palavra|' + o, text: `A palavra dada ainda pesa: ${o}.` }));
+    b.overdueDeadlines.forEach(d => notes.push({ key: 'prazo|' + d, text: `Tem prazo vencendo: ${d}.` }));
+    b.openMysteries.forEach(m => notes.push({
+      key: 'misterio|' + m,
+      text: /\?$/.test(m) ? `Numa mesa de canto, a pergunta volta: ${m.charAt(0).toLowerCase() + m.slice(1)}` : `Por aqui, ninguém esqueceu ${m}.`
+    }));
+    if (!s.arcMoment) {
+      // Uma notícia por cena, e nenhuma volta antes de o porto ter tempo de esquecer.
+      const news = window.UVP_NARRATIVE_ENGINE.freshLine(notes, s.id, { rest: 15 });
+      if (news) s.paragraphs.push({ speaker: 'Narrador', emotion: 'Notícia do mar', text: news });
     }
     s._v3Enriched = true;
     return s;
