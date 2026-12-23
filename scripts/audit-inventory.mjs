@@ -117,12 +117,9 @@ const vmMetrics = vm.runInContext(`(() => {
   const jutsusCore = typeof JUTSUS_CANON_CORE !== 'undefined' ? JUTSUS_CANON_CORE : [];
   const jujutsuAll = typeof JUJUTSU_CATALOG !== 'undefined' ? JUJUTSU_CATALOG : [];
   const universalAll = typeof UNIVERSAL_POWERS_4 !== 'undefined' ? UNIVERSAL_POWERS_4 : [];
-  const powerEngine50 = typeof POWER_ENGINE_50 !== 'undefined' ? POWER_ENGINE_50 : [];
   const expPassives = expDb.passives || [];
   const expTechniques = expDb.techniques || [];
   const expPowerSystems = expDb.powerSystems || [];
-  const expMatrix = expDb.nullificationMatrix || [];
-  const legacyMatrix = typeof POWER_INTERACTION_MATRIX !== 'undefined' ? POWER_INTERACTION_MATRIX : [];
 
   // Dossiers & docs
   const npcBank = typeof NPC_BANK !== 'undefined' ? NPC_BANK : [];
@@ -175,12 +172,10 @@ const vmMetrics = vm.runInContext(`(() => {
       jutsusCanonCore: jutsusCore.length,
       jujutsuCatalog: jujutsuAll.length,
       universalPowers: universalAll.length,
-      powerEngine50: powerEngine50.length,
       expPowerSystems: expPowerSystems.length,
       expPassives: expPassives.length,
       expTechniques: expTechniques.length,
-      expNullificationRows: expMatrix.length,
-      legacyInteractionMatrix: legacyMatrix.length,
+      interactionRules: window.UVP_POWER_ENGINE.describeInteractionRules().rows.length,
       dupFruits: dupCheck(fruitsAll, 'id'),
       dupJutsus: dupCheck(jutsusAll, 'id'),
       dupJujutsu: dupCheck(jujutsuAll, 'id'),

@@ -97,14 +97,6 @@
     return m ? m[0].toUpperCase() : 'LOC-001';
   }
 
-  function parseDays(raw) {
-    const s = String(raw || '');
-    const m = s.match(/(\d+)/);
-    if (m) return Math.max(1, parseInt(m[1], 10));
-    if (/vertical|rara/i.test(s)) return 8;
-    return 4;
-  }
-
   function safeSave() {
     if (typeof saveState === 'function') return saveState();
     return true;
@@ -700,31 +692,11 @@
     pushHeadline,
     getState: () => { const v = ensureState(); return v ? v.worldSim : null; },
     getHeadlines: () => { const v = ensureState(); return v ? v.worldSim.headlines.slice() : []; },
-    renderMundoPanel: renderMundoWorldSimPanel
   });
 
   // ---------------------------------------------------------------------------
   // 2. UVP_COMBAT_RESOLVER (P0 — 5 Eixos PD/HT/EI/RV/IP & Matriz VOL05)
   // ---------------------------------------------------------------------------
-  function getInterference(atkSysId, defSysId) {
-    const db = getDb();
-    if (!db || !Array.isArray(db.nullificationMatrix)) return { found: false, rule: 'Sem matriz carregada.', cancelsActiveSource: false, preservesPhysicalDamage: true };
-    const atkKey = String(atkSysId || 'SYS-001').toUpperCase();
-    const defKey = String(defSysId || 'SYS-002').toUpperCase();
-    const row = db.nullificationMatrix.find(r => String(r.system || '').toUpperCase().startsWith(atkKey));
-    const colKey = (db.matrixCols || []).find(c => String(c || '').toUpperCase().includes(defKey)) || (db.matrixCols || [])[0];
-    const rule = (row && row.interactions && row.interactions[colKey]) ? row.interactions[colKey] : 'Interação indireta — terreno, fadiga e impacto físico decidem o turno.';
-    const cancelsActiveSource = /anula|cancela|interrompe|suprime|desativa|bloqueia|corta/i.test(rule) && !/n[ãa]o cancela|sem anula[çc][ãa]o|n[ãa]o desliga/i.test(rule);
-    return {
-      found: Boolean(row),
-      attackerSystem: atkKey,
-      defenderSystem: defKey,
-      rule,
-      cancelsActiveSource,
-      preservesPhysicalDamage: true
-    };
-  }
-
   function getActorAxes(actorId, extraBoost) {
     const id = String(actorId || 'PLAYER').toUpperCase();
     // Atores fixos do Códex primeiro; depois quem o capitão conhece ou o banco (nota pelo rank).
@@ -787,7 +759,8 @@
     const tech = powerTech ? null : getEntityReadOnly(p.techniqueId || 'TEC-001');
     const atkSys = String(p.attackerSystem || (tech && tech.systemRef) || 'SYS-008').toUpperCase();
     const defSys = String(p.defenderSystem || 'SYS-005').toUpperCase();
-    const cancelPower = Boolean(p.cancelPower);
+    // O que o alvo usa para cortar o poder de quem ataca (chave de POWER_NULLIFIERS).
+    const defenderNullifier = p.defenderNullifier || null;
     const environmentBonus = clamp(p.environmentBonus || 0, -10, 20);
     const surpriseBonus = p.surprise ? 14 : 0;
     const baseFatigueCost = (tech || powerTech) ? 12 : 8;
@@ -904,14 +877,21 @@
         }
       }
 
-      // 3. PHASE 2 — Interference Matrix (VOL05): cancelling mana/flux ONLY stops active energy/source; NEVER undoes Phase 1 damage!
-      const matrix = getInterference(defSys, atkSys);
+      // 3. PHASE 2 — quem afeta quem (POWER_NATURE_MATRIX + POWER_NULLIFIERS): cortar um poder só para a energia ativa; NUNCA desfaz o dano da fase 1.
+      const atkPowerSys = powerUse ? powerUse.systemId : (LEGACY_SYS_TO_POWER[atkSys] || null);
+      const defenceRule = defenderNullifier
+        ? resolveInteraction({ attackerSystem: LEGACY_SYS_TO_POWER[defSys] || null, defenderSystem: atkPowerSys, defenderNature: powerUse ? powerUse.nature : null, nullifier: defenderNullifier })
+        : null;
+      const natureRule = interaction || resolveInteraction({ attackerSystem: atkPowerSys, defenderSystem: LEGACY_SYS_TO_POWER[defSys] || null });
+      const interactionRule = (defenceRule ? defenceRule : natureRule).reasons.join(' · ');
       let sourceCancelled = false;
       let residualEnergyDamage = 0;
       let rankClash = null;
       const isEnergySys = ['SYS-002', 'SYS-003', 'SYS-004', 'SYS-005'].includes(atkSys);
 
-      if (powerUse) {
+      if (defenceRule && defenceRule.cancelsDefenderPower) {
+        sourceCancelled = true; // o alvo cortou a energia ativa: sobra só o golpe físico
+      } else if (powerUse) {
         // Dano de energia da técnica × regra de natureza; o estágio soma 10% por nível acima de 1.
         const stageMult = 1 + (Math.max(1, powerUse.stage) - 1) * 0.1;
         // Choque de ranks (RANK_RULES.clash): técnica muito abaixo do defensor quase não o fere; muito acima, fere mais.
@@ -921,9 +901,6 @@
         if (rankClash) rankClash.multiplier = rankClashMult(rankClash.technique, rankClash.defender);
         residualEnergyDamage = Math.max(0, Math.round((powerUse.technique.power || 0) * stageMult * interaction.multiplier * injuryPenalty[injuryPenalty._techStat] * (rankClash ? rankClash.multiplier : 1)));
         sourceCancelled = Boolean(interaction.cancelsDefenderPower);
-      } else if (cancelPower && (matrix.cancelsActiveSource || isEnergySys)) {
-        sourceCancelled = true;
-        residualEnergyDamage = 0; // active flux interrupted
       } else if (isEnergySys) {
         residualEnergyDamage = Math.max(2, Math.round(physicalDamageApplied * 0.35 * (interaction ? interaction.multiplier : 1)));
       }
@@ -960,6 +937,7 @@
       // Consequência (Pacote V, etapa 4): a vitória do capitão vira ato do bando (quem viu, facções, cartaz, jornal).
       if (atk.id === 'PLAYER' && def.id !== 'PLAYER') { applyDeedToRelation(def.id, 'golpe'); if (defenderDefeated) applyDeedToRelation(def.id, 'derrota'); }
       const deed = (defenderDefeated && atk.id === 'PLAYER' && def.id !== 'PLAYER') ? deedFromDefeat(def.id, actorRankFromScores(def.scores), p, tx) : null;
+      if (defenderDefeated && atk.id === 'PLAYER' && def.id !== 'PLAYER') seatFromDefeat(def.id, tx);
       // Saque: o capitão pode tirar uma peça de quem derrotou (rank abaixo do derrotado, teto da região).
       const loot = (defenderDefeated && atk.id === 'PLAYER' && def.id !== 'PLAYER')
         ? lootFrom(def.id, actorRankFromScores(def.scores), v.worldSim.day + '|' + (v.combat.turnCount + 1))
@@ -991,7 +969,7 @@
         sourceCancelled,
         physicalDamagePreserved: true,
         undoPhysicalAttempted: false,
-        matrixRule: matrix.rule,
+        interactionRule,
         newInjury,
         crewSupportPct: crewMods ? crewMods.crewSupportPct : 0,
         gear: {
@@ -1048,7 +1026,6 @@
     axes: ['PD', 'HT', 'EI', 'RV', 'IP'],
     getActorAxes,
     getActorVitals,
-    getInterference,
     resolveTurn,
     restPlayer,
     takeRest,
@@ -1861,10 +1838,6 @@
     });
   }
 
-  function attemptDuplicateGauntlet() {
-    return { ok: false, blockedByLock: true, uniqueCount: 1, msg: 'Trava canônica ativa: ITEM-001 (Manopla Arcana) é estritamente única (1/1).' };
-  }
-
   /** A ilha já pode ceder outro material deste? (CRAFT_MATERIALS.everyDays) */
   function materialReady(v, matId) {
     const last = Number((v.craft.collectedDay || {})[matId]) || 0;
@@ -1909,7 +1882,6 @@
     materialHere,
     craftMulticulturalGauntletRecipe,
     evolveGauntlet1of1,
-    attemptDuplicateGauntlet,
     getState: () => { const v = ensureState(); return v ? v.craft : null; }
   });
 
@@ -2170,7 +2142,6 @@
   window.UVP_VOYAGE_ENGINE = Object.freeze({
     version: '6.0.0',
     priority: 'P2',
-    getRoutes: getStructuredRoutes,
     suggestDestinations,
     planVoyage,
     startVoyage,
@@ -2256,7 +2227,6 @@
     version: '6.0.0',
     priority: 'P3',
     beats: BEATS.slice(),
-    classifyBeatFromLabel,
     recordBeat,
     syncInjury,
     recommendNextBeat,
@@ -2339,92 +2309,6 @@
     };
   }
 
-  function renderMecanicasV6Panel(container) {
-    if (!container) return;
-    const v = ensureState();
-    if (!v) return;
-    const lastTurn = v.combat.history[0] || null;
-    const g = v.craft.gauntlet;
-    const mysList = listPublicMysteries().slice(0, 4);
-
-    let host = container.querySelector('#uvp-v6-mecanicas-host');
-    if (!host) {
-      host = document.createElement('div');
-      host.id = 'uvp-v6-mecanicas-host';
-      container.appendChild(host);
-    }
-
-    host.innerHTML =
-      '<div class="card p-4 mt-4 border-slate-700/80 space-y-3 text-xs">' +
-        '<div>' +
-          '<div class="text-[11px] text-slate-400">Combate Tático VOL05 · Forja & Manopla 1/1 · Quadro de Mistérios</div>' +
-          '<h3 class="font-display text-sm font-semibold text-sky-200">Motores de Resolução, Oficina e Investigação</h3>' +
-        '</div>' +
-        '<div class="grid md:grid-cols-3 gap-3">' +
-          // Combat Resolver
-          '<div class="p-3 rounded bg-slate-950 border border-slate-800 space-y-2">' +
-            '<div class="font-semibold text-slate-200">Combate (PD · HT · EI · RV · IP)</div>' +
-            '<div class="text-[11px] text-slate-400 tabular-nums">Vigor ' + v.combat.playerStamina + '% · Fadiga ' + v.combat.playerFatigue + '% · Mental ' + v.combat.playerMental + '%</div>' +
-            '<div class="flex flex-wrap gap-1.5">' +
-              '<button type="button" id="v6-cbt-run" class="px-2.5 py-1 rounded bg-amber-500/20 border border-amber-400/50 text-amber-100">Resolver turno (cancelar fluxo)</button>' +
-              '<button type="button" id="v6-cbt-rest" class="px-2.5 py-1 rounded bg-slate-800 border border-slate-600 text-slate-200">Descansar</button>' +
-            '</div>' +
-            (lastTurn
-              ? '<div class="text-[11px] text-slate-300 border-t border-slate-800 pt-1.5">Turno ' + lastTurn.turn + ': dano físico <strong>' + lastTurn.physicalDamageApplied + '</strong> (preservado) · fluxo cancelado: ' + (lastTurn.sourceCancelled ? 'sim' : 'não') + '</div>'
-              : '<div class="text-[11px] text-slate-500">Nenhum turno resolvido ainda.</div>') +
-          '</div>' +
-          // Forge & ITEM-001 1/1
-          '<div class="p-3 rounded bg-slate-950 border border-slate-800 space-y-2">' +
-            '<div class="font-semibold text-slate-200">Forja, Desgaste & ITEM-001 (1/1)</div>' +
-            '<div class="text-[11px] text-slate-300 tabular-nums">Casco ' + v.craft.wear.hull + '% · Armas ' + v.craft.wear.weapons + '% · Velame ' + v.craft.wear.rigging + '%</div>' +
-            '<div class="text-[11px] text-slate-400 tabular-nums">ITEM-007: ' + (v.craft.inventory['ITEM-007'] || 0) + ' · ITEM-008: ' + (v.craft.inventory['ITEM-008'] || 0) + ' · Resina LOC-003: ' + (v.craft.inventory['RESINA-LOC-003'] || 0) + '</div>' +
-            '<div class="text-[11px] text-amber-200">' + escHtml(g.stageNames[g.stage]) + '</div>' +
-            '<div class="flex flex-wrap gap-1.5">' +
-              '<button type="button" id="v6-crf-rep" class="px-2.5 py-1 rounded bg-sky-500/20 border border-sky-400/40 text-sky-200">Reparar casco</button>' +
-              '<button type="button" id="v6-crf-rec" class="px-2.5 py-1 rounded bg-emerald-500/20 border border-emerald-400/40 text-emerald-200">Forjar receita 7+8+resina</button>' +
-              '<button type="button" id="v6-crf-evo" class="px-2.5 py-1 rounded bg-slate-800 border border-slate-600 text-slate-200">Evoluir 1/1</button>' +
-            '</div>' +
-          '</div>' +
-          // Mystery Engine (anti-spoiler)
-          '<div class="p-3 rounded bg-slate-950 border border-slate-800 space-y-2">' +
-            '<div class="font-semibold text-slate-200">Mistérios (Névoa de guerra ativa)</div>' +
-            mysList.map(m =>
-              '<div class="text-[11px] text-slate-300 flex items-center justify-between gap-2">' +
-                '<span><strong>' + escHtml(m.id) + '</strong> · ' + escHtml(m.status) + ' (' + m.discoveredClues.length + ' pistas)</span>' +
-                '<button type="button" data-mys-clue="' + escHtml(m.id) + '" class="px-2 py-0.5 rounded bg-slate-800 border border-slate-700 text-slate-200 text-[10px]">+ Pista</button>' +
-              '</div>'
-            ).join('') +
-            '<button type="button" id="v6-mys-cross" class="px-2.5 py-1 rounded bg-indigo-500/20 border border-indigo-400/40 text-indigo-200">Cruzar MYS-005</button>' +
-          '</div>' +
-        '</div>' +
-      '</div>';
-
-    const bRun = host.querySelector('#v6-cbt-run');
-    const bRest = host.querySelector('#v6-cbt-rest');
-    const bRep = host.querySelector('#v6-crf-rep');
-    const bRec = host.querySelector('#v6-crf-rec');
-    const bEvo = host.querySelector('#v6-crf-evo');
-    const bCross = host.querySelector('#v6-mys-cross');
-    if (bRun) bRun.onclick = () => {
-      const r = resolveTurn({ attackerId: 'PLAYER', defenderId: 'NPC-004', techniqueId: 'TEC-001', attackerSystem: 'SYS-005', defenderSystem: 'SYS-001', cancelPower: true });
-      safeToast(r.ok ? 'Turno ' + r.result.turn + ': físico ' + r.result.physicalDamageApplied + ' preservado mesmo com fluxo cancelado.' : r.msg, r.ok ? 'ok' : 'err');
-      renderMecanicasV6Panel(container);
-    };
-    if (bRest) bRest.onclick = () => { const r = takeRest(); safeToast(r.ok ? 'O bando descansou até as ' + r.hour + '. Ferimentos permanentes continuam.' : r.msg, r.ok ? 'info' : 'err'); renderMecanicasV6Panel(container); };
-    if (bRep) bRep.onclick = () => { const r = repairPart('hull'); safeToast(r.ok ? ('Casco reparado para ' + r.value + '%.') : r.msg, r.ok ? 'ok' : 'err'); renderMecanicasV6Panel(container); };
-    if (bRec) bRec.onclick = () => { const r = craftMulticulturalGauntletRecipe(); safeToast(r.msg, r.ok ? 'ok' : 'err'); renderMecanicasV6Panel(container); };
-    if (bEvo) bEvo.onclick = () => { const r = evolveGauntlet1of1(); safeToast(r.ok ? ('Evoluído: ' + r.label) : r.msg, r.ok ? 'ok' : 'err'); renderMecanicasV6Panel(container); };
-    if (bCross) bCross.onclick = () => { const r = crossReference('MYS-005'); safeToast(r.ok ? r.insight : r.msg, r.ok ? 'ok' : 'err'); renderMecanicasV6Panel(container); };
-    host.querySelectorAll('[data-mys-clue]').forEach(btn => {
-      btn.onclick = () => {
-        const id = btn.getAttribute('data-mys-clue');
-        const r = collectClue(id, 'Indício de campo coletado no Dia ' + v.worldSim.day + ' em ' + v.voyage.currentLocId, 'Investigação');
-        safeToast(r.ok ? ('Pista adicionada em ' + id + '.') : r.msg, r.ok ? 'ok' : 'info');
-        renderMecanicasV6Panel(container);
-      };
-    });
-  }
-
   function renderJogarV6Strip(container) {
     if (!container) return;
     const v = ensureState();
@@ -2449,56 +2333,6 @@
           (rec.respectInjuries ? ('Ferimentos permanentes ativos: ' + rec.injuriesCount + ' · ') : '') + escHtml(rec.reason) +
         '</div>' +
       '</div>';
-  }
-
-  function renderMesaV6Panel(container) {
-    if (!container) return;
-    const v = ensureState();
-    if (!v) return;
-    const exp = getExp();
-    const gmOn = Boolean(exp && exp.ensureExpansaoState && exp.ensureExpansaoState().gmRevealTruth);
-    const allAgents = Object.values(v.npcs);
-
-    let host = container.querySelector('#uvp-v6-mesa-host');
-    if (!host) {
-      host = document.createElement('div');
-      host.id = 'uvp-v6-mesa-host';
-      container.appendChild(host);
-    }
-
-    host.innerHTML =
-      '<div class="card p-4 mt-4 border-amber-500/40 space-y-3 text-xs">' +
-        '<div class="flex flex-wrap items-center justify-between gap-2">' +
-          '<div>' +
-            '<div class="text-[11px] text-amber-300/80">Área exclusiva do Mestre · Verdade do Autor protegida fora desta aba</div>' +
-            '<h3 class="font-display text-sm font-semibold text-amber-200">Painel Mestre dos 9 Motores (P0–P3)</h3>' +
-          '</div>' +
-          '<div class="flex flex-wrap gap-1.5">' +
-            '<button type="button" id="v6-gm-evt4" class="px-2.5 py-1 rounded bg-rose-500/20 border border-rose-400/40 text-rose-200">Disparar EVT-004</button>' +
-            '<button type="button" id="v6-gm-day" class="px-2.5 py-1 rounded bg-amber-500/20 border border-amber-400/40 text-amber-200">Simular +1 dia</button>' +
-          '</div>' +
-        '</div>' +
-        '<div class="grid md:grid-cols-2 gap-3">' +
-          '<div class="p-3 rounded bg-slate-950 border border-slate-800 space-y-1 max-h-48 overflow-y-auto scroll-thin">' +
-            '<div class="font-semibold text-slate-200 mb-1">Agenda autônoma (' + allAgents.length + ' agentes)</div>' +
-            allAgents.map(a =>
-              '<div class="text-[11px] text-slate-300"><strong>' + escHtml(a.id) + '</strong> ' + escHtml(a.name) + ' · ' + escHtml(a.locationId) + ' (' + escHtml(a.status) + ')</div>'
-            ).join('') +
-          '</div>' +
-          '<div class="p-3 rounded bg-slate-950 border border-slate-800 space-y-1 max-h-48 overflow-y-auto scroll-thin">' +
-            '<div class="font-semibold text-slate-200 mb-1">Verdade do Autor (' + (gmOn ? 'REVELADA NA MESA' : 'Oculta — ative acima') + ')</div>' +
-            ['MYS-001', 'MYS-005', 'MYS-008'].map(id => {
-              const gmView = getGmMysteryView(id, 'MESA_MESTRE');
-              return '<div class="text-[11px] text-slate-300"><strong>' + id + '</strong>: ' + escHtml(gmView && !gmView.gmLocked ? gmView.authorTruth : '[Protegido pela névoa de guerra]') + '</div>';
-            }).join('') +
-          '</div>' +
-        '</div>' +
-      '</div>';
-
-    const bEvt4 = host.querySelector('#v6-gm-evt4');
-    const bDay = host.querySelector('#v6-gm-day');
-    if (bEvt4) bEvt4.onclick = () => { const r = triggerEvent('EVT-004', { force: true }); safeToast(r.ok ? 'EVT-004 disparado (+25% aço em LOC-004).' : r.msg, r.ok ? 'ok' : 'err'); if (typeof renderAll === 'function') renderAll(); };
-    if (bDay) bDay.onclick = () => { const r = advanceDays(1, 'Mesa Mestre'); safeToast('Dia ' + r.day + ' simulado.', 'ok'); if (typeof renderAll === 'function') renderAll(); };
   }
 
   // ---------------------------------------------------------------------------
@@ -2980,6 +2814,22 @@
         weakness: sys.weakness
       };
     });
+    const ak = d.akuma;
+    if (ak) {
+      Object.keys(ak.natureByType).forEach(type => {
+        const nat = ak.natureByType[type];
+        const row = d.matrix[nat] || {};
+        const names = (pick) => Object.keys(d.natures).filter(n => pick(typeof row[n] === 'number' ? row[n] : 1)).map(n => d.natures[n].label).join(', ');
+        rows.push({
+          systemId: ak.id,
+          system: ak.label + ', ' + type + ' (' + ak.universe + ')',
+          nature: d.natures[nat].label,
+          affects: names(v => v > 0),
+          doesNotAffect: names(v => v === 0) || 'nada fica imune por natureza',
+          weakness: ak.weakness
+        });
+      });
+    }
     return {
       natures: d.natures,
       rows,
@@ -3001,24 +2851,19 @@
 
   window.UVP_POWER_ENGINE = Object.freeze({
     version: '1.0.0',
-    listSystems: () => powerData().systems.map(s => ({ id: s.id, label: s.label, universe: s.universe, nature: s.nature, summary: s.summary, weakness: s.weakness })),
     getSystem,
-    parseFruit,
-    ensurePowerSheet,
     setupPowerSheet,
     eatPendingFruit,
     getPowerSheet,
     computePlayerAxes,
     resolveInteraction,
     elementEdge,
-    findTechnique,
     useTechnique,
     trainSystem,
     regenEnergy,
     checkTechnique: (techId, opts) => { const r = checkTechnique(techId, opts); return r.ok ? { ok: true, techniqueId: r.found.tech.id, systemId: r.found.systemId } : r; },
     getNarrativeSummary,
     describeInteractionRules,
-    legacySystemToPower: (sysId) => LEGACY_SYS_TO_POWER[String(sysId || '').toUpperCase()] || null
   });
 
   // ---------------------------------------------------------------------------
@@ -3478,7 +3323,6 @@
     memberClass,
     crewClassText,
     getCrewModifiers,
-    captainMember,
     crewRoster,
     canJoin,
     openClassSlots,
@@ -4048,12 +3892,10 @@
     listInventory,
     instanceEffect,
     getGearBoost,
-    armorDamageMult,
     acquire: acquireItem,
     equip: equipItem,
     unequip: unequipSlot,
     useConsumable,
-    wearSlot,
     shopStock,
     buy: buyItem,
     sellValue,
@@ -4063,7 +3905,6 @@
     forgePlan,
     forgeUpgrade,
     lootPick,
-    lootFrom,
     grantSeaFind,
     itemForClass,
     locationRankRange,
@@ -4878,6 +4719,75 @@
     });
   }
 
+  function openPromises() { return (Array.isArray(state.promises) ? state.promises : []).filter(p => p && !p.done && p.npcId); }
+
+  /**
+   * A palavra que cabe nesta ilha agora: a que dá para cumprir, ou o pedido de alguém que gosta do
+   * capitão. Só leitura.
+   * @returns {{keep: object|null, ask: {npcId: string, name: string, errand: object}|null}}
+   */
+  function wordHere() {
+    if (!inPort()) return { keep: null, ask: null };
+    const open = openPromises();
+    const keep = open.find(p => p.code === state.islandCode && p.away && !npcIsDead(p.npcId)) || null;
+    if (keep || open.length >= PROMISE_RULES.maxOpen) return { keep, ask: null };
+    const day = livingDay();
+    const who = knownNpcs().find(x => x.status !== 'rumor' && x.islandCode === state.islandCode && !npcIsDead(x.id)
+      && Number(x.relationScore) >= PROMISE_RULES.minRelation && x.wordDay !== day && !open.some(p => p.npcId === x.id)
+      && !(state.crew || []).some(c => c && (c.npcId === x.id || c.id === x.id)));
+    if (!who) return { keep: null, ask: null };
+    const errand = PROMISE_RULES.errands[npcHash32('palavra|' + livingSeed() + '|' + who.id + '|' + (Number(who.wordsKept) || 0)) % PROMISE_RULES.errands.length];
+    return { keep: null, ask: { npcId: who.id, name: who.name, errand } };
+  }
+
+  /** O capitão dá a palavra (choice 'dar') ou volta com o que prometeu ('cumprir'). */
+  function giveWord(choice) {
+    const blocked = playerGate('give_word');
+    if (blocked) return blocked;
+    const here = wordHere();
+    const day = livingDay();
+    if (choice === 'dar' && here.ask) {
+      const { npcId, name, errand } = here.ask;
+      return runTx('Palavra dada a ' + name, ['UVP_NPC_ENGINE', 'UVP_SOCIAL_MEMORY'], () => {
+        const isl = atlasIsland(state.islandCode);
+        if (!Array.isArray(state.promises)) state.promises = [];
+        const title = errand.title.replace('{quem}', name).replace('{ilha}', isl.name);
+        const p = { id: 'PALAVRA-' + day + '-' + npcId, npcId, npc: name, code: isl.code, errand: errand.id, title, madeDay: day, dueDay: day + PROMISE_RULES.dueDays, away: false, status: 'aberta', done: false };
+        state.promises.unshift(p);
+        findKnownNpc(npcId).wordDay = day;
+        logSocialEvent({ kind: 'promessa', actorId: npcId, locationId: isl.code, note: 'O capitão prometeu ' + title + '.' });
+        return { ok: true, promise: p, prose: name + ' estende a mão. O capitão aperta, e agora é palavra dada.', note: 'Promessa: ' + title + ', em até ' + PROMISE_RULES.dueDays + ' dias.' };
+      });
+    }
+    if (choice === 'cumprir' && here.keep) {
+      return runTx('Palavra cumprida', ['UVP_NPC_ENGINE', 'UVP_SOCIAL_MEMORY'], () => {
+        const p = here.keep;
+        p.done = true; p.status = 'cumprida'; p.keptDay = day;
+        const rec = findKnownNpc(p.npcId);
+        if (rec) { rec.wordsKept = (Number(rec.wordsKept) || 0) + 1; rec.wordDay = day; }
+        state.meta.supplies = Math.max(5, (Number(state.meta.supplies) || 0) - PROMISE_RULES.supplies);
+        logSocialEvent({ kind: 'favor', actorId: p.npcId, locationId: p.code, note: 'O capitão cumpriu a palavra: ' + p.title + '.' });
+        const errand = PROMISE_RULES.errands.find(x => x.id === p.errand);
+        return { ok: true, promise: p, prose: errand.kept.replace('{quem}', p.npc), note: 'Palavra cumprida com ' + p.npc + '. Mantimentos: -' + PROMISE_RULES.supplies + '%.' };
+      });
+    }
+    return { ok: false, msg: 'Ninguém aqui espera a palavra do capitão agora.' };
+  }
+
+  /** Passo diário: marca quem já saiu da ilha e quebra a promessa que passou do prazo e da folga. */
+  function stepPromises(day) {
+    openPromises().forEach(p => {
+      if (state.islandCode && state.islandCode !== p.code) p.away = true;
+      if (npcIsDead(p.npcId)) { p.done = true; p.status = 'desfeita'; return; }
+      if (day <= p.dueDay + PROMISE_RULES.graceDays) return;
+      p.done = true; p.status = 'quebrada';
+      logSocialEvent({ kind: 'divida', actorId: p.npcId, locationId: p.code, note: 'O capitão não voltou: ' + p.title + '.' });
+      const rec = findKnownNpc(p.npcId);
+      if (rec && rec.status !== 'rumor') adjustNpcRelation(rec.id, -1, 'O capitão não cumpriu a palavra.');
+      arcsJournal(day, 'A palavra dada a ' + p.npc + ' venceu, e ninguém voltou.');
+    });
+  }
+
   /** Amigo civil, adulto e nesta ilha, que já confia no capitão o bastante para treinar com ele. */
   function mentorCandidateHere() {
     if (!inPort()) return null;
@@ -4935,8 +4845,8 @@
     actWithStrawHat,
     mentorCandidateHere,
     mentorCivil,
-    combatProfile: npcCombatProfile,
-    actorLetters: npcActorLetters,
+    wordHere,
+    giveWord,
     dossierCard,
     presenceLabel: npcPresenceLabel,
     narrationProfiles
@@ -6090,7 +6000,8 @@
         }
         if (e.op === 'seat' && e.kind === 'yonkou') {
           const y = (state.yonkou || []).find(x => x.seat === e.seat);
-          if (y) { y.prevHolder = y.name; if (e.holder) { y.name = e.holder; y.status = 'ativo'; } else y.status = e.status || 'em disputa'; y.note = 'Marco ' + m.n + ' (dia ' + day + ').'; }
+          // Trono que o jogador ganhou em luta não muda por marco.
+          if (y && y.origin !== 'Jogador') { y.prevHolder = y.name; if (e.holder) { y.name = e.holder; y.status = 'ativo'; } else y.status = e.status || 'em disputa'; y.note = 'Marco ' + m.n + ' (dia ' + day + ').'; }
         }
       });
       const isl = m.code ? islandByCode(m.code) : null;
@@ -6132,6 +6043,8 @@
     FACTION_SHEETS.forEach(sh => { const f = factionState(sh.id); if (f) stepActor({ kind: 'faction', id: sh.id, sheet: sh, ref: f }, day, tx, out); });
     crewActors().forEach(c => stepActor({ kind: 'crew', id: c.id, ref: c }, day, tx, out));
     coolDown(day);
+    stepCrewClash(day, tx);
+    stepWarlord(day, tx);
     // Bloqueios, leilões, caçadas e levantes vencidos saem do registro ativo (o histórico fica nos movimentos).
     ['blockades', 'auctions', 'hunts', 'uprisings'].forEach(k => { L[k] = L[k].filter(x => x.untilDay >= day - 30); });
     return out;
@@ -6187,9 +6100,27 @@
     return hits.map(sh => pauseForLeader(sh.id, region || sh.sedeRegiao, (npc && npc.name ? npc.name : 'um líder') + ' caiu'));
   }
 
+  /** Bando derrotado perde gente (nunca some por isso). */
+  function crewLosesPeople(c) {
+    if (isSupernova(c)) c.extraMembers = Math.max(-((c.supernovas || []).length - 2), (Number(c.extraMembers) || 0) - 1);
+    else c.members = Math.max(1, (Number(c.members) || 4) - 1);
+  }
+
+  /** Um confronto por semana entre bandos do mesmo mar, no dia que a semente marca; vira notícia. */
+  function stepCrewClash(day, tx) {
+    if (day % CREW_CLASH_EVERY_DAYS !== npcHash32('clash-dia|' + livingSeed()) % CREW_CLASH_EVERY_DAYS) return null;
+    const r = crewClash();
+    if (!r.ok) return null;
+    if (window.UVP_CAUSALITY_ENGINE) window.UVP_CAUSALITY_ENGINE.recordCause({ type: 'CREW_CLASH', label: r.text, worldDay: day, entities: [r.win.name, r.lose.name], engines: ['UVP_LIVING_WORLD'] });
+    // Teto de manchetes da região (14.9): cheio, o confronto corre só como boato.
+    reportMove('Jornal do Morgans', { regiao: r.region, tipo: 'CONFRONTO' }, r.text, movesInRegionWeek(r.region, day) < FACTION_TUNING.movesPerRegionWeek, day, 3, 'faccao', 1);
+    if (tx) tx.queueEvent('CREW_CLASH_RESOLVED', { winner: r.win.name, loser: r.lose.name }, { sourceEngine: 'UVP_LIVING_WORLD' });
+    return r;
+  }
+
   /**
-   * Confronto entre dois bandos da mesma região, resolvido por força local (antigo triggerCrewClash,
-   * que sorteava). Sem par na mesma região, nada acontece.
+   * Confronto entre dois bandos da mesma região, resolvido por força local (sem sorteio de vencedor).
+   * Sem ids, a semente do dia escolhe o par. Sem par na mesma região, nada acontece.
    */
   function crewClash(aId, bId) {
     ensureLivingWorld();
@@ -6209,11 +6140,11 @@
     const fb = forceOf('crew:' + b.id, reg);
     const win = fa >= fb ? a : b;
     const lose = win === a ? b : a;
-    if (isSupernova(lose)) lose.extraMembers = Math.max(-((lose.supernovas || []).length - 2), (Number(lose.extraMembers) || 0) - 1); else lose.members = Math.max(1, (Number(lose.members) || 4) - 1);
+    crewLosesPeople(lose);
     if (!isSupernova(win)) win.power = Math.min(99, (Number(win.power) || 50) + 2);
     const L = ensureLiving();
     L.notoriety[win.id] = (Number(L.notoriety[win.id]) || 0) + 1;
-    const text = cap(crewRef(win)) + ' vence o ' + crewRef(lose) + ' ' + emRegiao(reg) + ' (força ' + Math.max(fa, fb) + ' contra ' + Math.min(fa, fb) + ').';
+    const text = cap(crewRef(win)) + ' vence o ' + crewRef(lose) + ' ' + emRegiao(reg) + '.';
     if (typeof pro50LogOffscreenClash === 'function') pro50LogOffscreenClash(text);
     return { ok: true, win, lose, region: reg, text };
   }
@@ -6241,7 +6172,8 @@
       auctions: activeIn(ensureLiving().auctions, day),
       hunts: activeIn(ensureLiving().hunts, day),
       moves: ensureLiving().moves.slice(0, 12),
-      strawHat: strawHatView(day)
+      strawHat: strawHatView(day),
+      seats: seatsView(day)
     };
   }
 
@@ -6627,6 +6559,8 @@
     const day = livingDay();
     deed.knownDay = day;
     arcsOnDeed(deed, def);
+    // O Governo descobriu que o Corsário avisou quem devia caçar.
+    if (deed.kind === 'avisar-procurado' && warlordSlice().status === 'pacto') breakWarlordPact('mentira', day, tx);
     if (!def.discreto) {
       if (def.povo && deed.code) {
         const soc = logSocialEvent({ kind: def.povo > 0 ? 'favor' : 'traicao', actorId: 'PLAYER', locationId: deed.code, witnessed: true, weight: def.povo, note: deed.verdade });
@@ -6928,6 +6862,219 @@
     });
   }
 
+  // ---- Assentos: convite dos Corsários do Governo e o trono de um Imperador ----
+
+  function warlordSlice() {
+    const L = ensureLiving();
+    if (!L.warlord || typeof L.warlord !== 'object') L.warlord = { status: 'nenhum', seat: null, untilDay: 0, nextOfferDay: 0, sinceDay: null, order: null, nextOrderDay: 0, orderSeq: 0, burned: false };
+    return L.warlord;
+  }
+  function playerEmperorSeat() { return (state.yonkou || []).find(y => y.origin === 'Jogador') || null; }
+  function vacantWarlordSeat() { return (state.shichibukai || []).find(s => s.status === 'vago') || null; }
+
+  /** Maior estágio de domínio entre os poderes do capitão. */
+  function captainTopStage() {
+    const ps = ensurePowerSheet();
+    return ps ? Math.max(1, ...activeSystemIds(ps).map(id => stageForXp(ps.mastery[id]).stage)) : 1;
+  }
+
+  /** Feitos, fama e poder que o Governo quer comprar, com o arco 5 vivido. */
+  function warlordWanted() {
+    const a = arcsState();
+    const arc5 = a && a.arcs && a.arcs.arc5;
+    return Boolean(arc5 && arc5.status === 'concluido' && !playerEmperorSeat() && captainPoster(ensureLiving())
+      && ensureLiving().publicFeats >= WARLORD_RULES.minFeats && playerTotalBounty() >= WARLORD_RULES.minBounty
+      && captainTopStage() >= WARLORD_RULES.minStage);
+  }
+
+  function vacateSeat(s, note) {
+    s.prevHolder = s.name; s.name = 'Vaga Aberta #' + s.seat; s.status = 'vago'; s.tier = '—'; s.origin = 'Disponível'; s.note = note;
+  }
+  function seatChanged(kind, seat, name, label, tx) {
+    if (window.UVP_CAUSALITY_ENGINE) window.UVP_CAUSALITY_ENGINE.recordCause({ type: 'TITLE_SEAT_CHANGED', label, worldDay: livingDay(), entities: [name], engines: ['UVP_LIVING_WORLD'] });
+    if (tx) tx.queueEvent('TITLE_SEAT_CHANGED', { kind, seatNum: seat, name }, { sourceEngine: 'UVP_LIVING_WORLD' });
+  }
+
+  /** Passo diário: convite que chega ou vence, ordem que chega ou passa do prazo. */
+  function stepWarlord(day, tx) {
+    const w = warlordSlice();
+    if (w.status === 'nenhum') {
+      const s = !w.burned && day >= w.nextOfferDay && warlordWanted() ? vacantWarlordSeat() : null;
+      if (s) Object.assign(w, { status: 'convite', seat: s.seat, untilDay: day + WARLORD_RULES.offerDays });
+    } else if (w.status === 'convite') {
+      const s = (state.shichibukai || []).find(x => x.seat === w.seat);
+      if (day > w.untilDay || !s || s.status !== 'vago') Object.assign(w, { status: 'nenhum', seat: null, nextOfferDay: day + WARLORD_RULES.retryDays });
+    } else if (w.order) {
+      if (day > w.order.dueDay) breakWarlordPact('ordem', day, tx);
+    } else if (day >= w.nextOrderDay) {
+      const region = hereRegion();
+      // O Governo manda atrás de quem o capitão tem chance de vencer; sem ninguém assim, do mais fraco.
+      const mine = warlordForce();
+      const pool = crewsIn(region, null).map(c => ({ c, f: forceOf('crew:' + c.id, region) })).sort((x, y) => x.f - y.f);
+      const fair = pool.filter(x => x.f <= mine);
+      const target = fair.length ? pickOne(fair, npcRng('ordem|' + livingSeed() + '|' + day)).c : (pool[0] || {}).c;
+      if (!target) { w.nextOrderDay = day + 1; return; }
+      w.orderSeq += 1;
+      w.order = { n: w.orderSeq, crewId: target.id, name: crewName(target), ref: crewRef(target), region, dueDay: day + WARLORD_RULES.order.dueDays, lastTryDay: null };
+      if (!Array.isArray(state.deadlines)) state.deadlines = [];
+      state.deadlines.unshift({ id: 'ORDEM-' + w.orderSeq, title: 'o Governo quer o ' + w.order.ref + ' fora do mar', dueDay: w.order.dueDay, resolved: false });
+    }
+  }
+
+  /** Força do bando do capitão na mesma conta dos outros bandos (14.2). */
+  function warlordForce() { return factionLocalForce(actorRankFromScores(getActorAxes('PLAYER').scores), 1 + (state.crew || []).length); }
+  function closeWarlordOrder() {
+    const w = warlordSlice();
+    if (!w.order) return;
+    const dl = (state.deadlines || []).find(d => d && d.id === 'ORDEM-' + w.order.n);
+    if (dl) dl.resolved = true;
+    w.order = null;
+    w.nextOrderDay = livingDay() + WARLORD_RULES.order.everyDays;
+  }
+
+  /** Fim do pacto: assento vago, cartazes de volta e mais altos, e o Governo não oferece outra vez. */
+  function breakWarlordPact(reason, day, tx) {
+    const L = ensureLiving();
+    const w = warlordSlice();
+    const s = (state.shichibukai || []).find(x => x.seat === w.seat);
+    if (s && s.origin === 'Jogador') vacateSeat(s, 'O pacto com ' + captainDisplayName() + ' acabou no dia ' + day + '.');
+    posterList(L).filter(p => p.pact).forEach(p => { p.estado = 'ativo'; delete p.pact; });
+    const cp = captainPoster(L);
+    if (cp) {
+      // O valor pode já passar do teto do rank do cartaz: sobe na faixa em que ele está.
+      const fits = RANK_TIERS.findIndex(r => BOUNTY_BANDS[r][1] > cp.valor);
+      const rank = RANK_TIERS[Math.max(rankIndex(cp.rank), fits < 0 ? RANK_TIERS.length - 1 : fits)];
+      raisePoster(cp, WARLORD_RULES.breakPosterSteps, rank, npcRng('pacto|' + livingSeed() + '|' + day), day, null, tx);
+    }
+    const seat = w.seat;
+    closeWarlordOrder();
+    Object.assign(w, { status: 'nenhum', seat: null, burned: true, endedDay: day, endedBy: reason });
+    recordDeedBody({ kind: 'romper-pacto', key: 'pacto-' + day, rank: 'S' }, tx);
+    const region = weatherHere().region;
+    publishNews({ tipo: 'caca-sobe', region, code: state.islandCode || null, rank: 'S', aboutPlayer: true, cartazes: cp ? [cp.id] : [], envolvidos: ['crew:capitao'],
+      headline: 'Governo retira o perdão de ' + captainDisplayName(), subtitulo: 'Os cartazes voltam aos muros, com valor novo.', verdade: 'O pacto entre o Governo e o capitão acabou.' });
+    seatChanged('shichibukai', seat, captainDisplayName(), 'Fim do pacto de Corsário: ' + captainDisplayName(), tx);
+    return { ok: true };
+  }
+
+  /**
+   * O que o capitão pode tratar com o Governo agora, nesta ilha: convite, ordem ou nada.
+   * @returns {null|{status: string, sign: string, choices: string[], order: object|null}}
+   */
+  function warlordHere() {
+    ensureLivingWorld();
+    const w = warlordSlice();
+    if (weatherHere().atSea || !state.islandCode || !presenceIn(hereRegion()).length) return null;
+    if (w.status === 'convite') return { status: 'convite', sign: WARLORD_RULES.sign, choices: ['aceitar', 'recusar'], order: null };
+    if (w.status !== 'pacto' || !w.order) return null;
+    const near = w.order.region === hereRegion() && w.order.lastTryDay !== livingDay();
+    return { status: 'ordem', sign: WARLORD_RULES.orderSign + w.order.name + '.', choices: near ? ['cumprir', 'avisar', 'romper'] : ['romper'], order: Object.assign({}, w.order) };
+  }
+
+  /** A resposta do capitão ao Governo (WARLORD_RULES.choices). Vencer a caçada depende da força dos dois bandos. */
+  function answerWarlord(choice) {
+    const blocked = playerGate('warlord_pact');
+    if (blocked) return blocked;
+    const here = warlordHere();
+    const def = WARLORD_RULES.choices[choice];
+    if (!here || !def || !here.choices.includes(choice)) return { ok: false, msg: 'Não há ninguém do Governo esperando essa resposta aqui.' };
+    const res = runTx('Pacto dos Corsários (' + choice + ')', ['UVP_LIVING_WORLD', 'UVP_SOCIAL_MEMORY'], (tx) => {
+      const L = ensureLiving();
+      const w = warlordSlice();
+      const day = livingDay();
+      const region = hereRegion();
+      if (choice === 'aceitar') {
+        const s = (state.shichibukai || []).find(x => x.seat === w.seat && x.status === 'vago');
+        if (!s) return { ok: false, msg: 'O assento já tem dono.' };
+        const name = captainDisplayName();
+        Object.assign(s, { name, status: 'ativo', tier: actorRankFromScores(getActorAxes('PLAYER').scores), origin: 'Jogador', note: 'Assinou o pacto no dia ' + day + '.' });
+        Object.assign(w, { status: 'pacto', sinceDay: day, order: null, nextOrderDay: day + WARLORD_RULES.order.everyDays });
+        // Perdão: cartazes suspensos e caçadas ao bando encerradas (caçador só segue cartaz ativo).
+        posterList(L).filter(p => String(p.alvo).startsWith('crew:') && p.estado === 'ativo').forEach(p => { p.estado = 'suspensa'; p.pact = true; });
+        L.hunts = L.hunts.filter(h => h.target !== 'crew:PLAYER');
+        if (state.crewMorale) state.crewMorale.loyalty = clamp((Number(state.crewMorale.loyalty) || 0) - WARLORD_RULES.loyaltyCost, 0, 100);
+        recordDeedBody({ kind: 'aceitar-pacto', key: 'pacto', rank: 'S' }, tx);
+        publishNews({ tipo: 'shichibukai', region, code: state.islandCode, rank: 'S', aboutPlayer: true, envolvidos: ['crew:capitao'], fields: playerNewsFields(region, newsNameOf(state.islandCode) || region, { faccao: name }) });
+        seatChanged('shichibukai', s.seat, name, name + ' vira Corsário do Governo', tx);
+        return { ok: true, choice, prose: def.after, note: 'Assento ' + s.seat + ' dos Corsários. Cartazes suspensos. A lealdade do bando caiu.' };
+      }
+      if (choice === 'recusar') {
+        Object.assign(w, { status: 'nenhum', seat: null, nextOfferDay: day + WARLORD_RULES.retryDays });
+        recordDeedBody({ kind: 'recusar-pacto', key: 'pacto', rank: 'A' }, tx);
+        return { ok: true, choice, prose: def.after, note: 'Convite do Governo recusado.' };
+      }
+      if (choice === 'romper') {
+        breakWarlordPact('rompeu', day, tx);
+        return { ok: true, choice, prose: def.after, note: 'O pacto acabou: os cartazes voltaram, mais altos.' };
+      }
+      const order = w.order;
+      const target = crewActors().find(c => c.id === order.crewId);
+      if (choice === 'avisar') {
+        closeWarlordOrder();
+        recordDeedBody({ kind: 'avisar-procurado', oficial: 'o ' + order.ref, key: 'ordem-' + order.n, rank: 'A', witnessed: false }, tx);
+        return { ok: true, choice, prose: def.after, note: 'Ordem dada como cumprida. Se alguém descobrir a verdade, o pacto acaba.' };
+      }
+      const mine = warlordForce();
+      const theirs = target ? forceOf('crew:' + target.id, order.region) : 0;
+      if (mine < theirs) {
+        order.lastTryDay = day;
+        state.meta.supplies = Math.max(5, (Number(state.meta.supplies) || 0) - WARLORD_RULES.order.failSupplies);
+        return { ok: true, choice, won: false, prose: def.fail, note: 'O ' + order.ref + ' é mais forte e escapou. A ordem continua de pé. Mantimentos: -' + WARLORD_RULES.order.failSupplies + '%.' };
+      }
+      if (target) crewLosesPeople(target);
+      const pay = interventionProfit(region) * WARLORD_RULES.order.profit;
+      state.meta.berries = (Number(state.meta.berries) || 0) + pay;
+      safeLedger('RECOMPENSA', 'Ordem do Governo cumprida contra o ' + order.ref + ': +' + formatBerries(pay) + '.');
+      closeWarlordOrder();
+      recordDeedBody({ kind: 'entregar-procurado', oficial: 'gente do ' + order.ref, key: 'ordem-' + order.n, rank: target ? crewRank(target) : 'B' }, tx);
+      return { ok: true, choice, won: true, prose: def.after, note: 'Ordem cumprida. +' + formatBerries(pay) + '.' };
+    });
+    // O custo escondido do pacto (MYS-006) começa a aparecer para quem leu a carta.
+    if (res.ok && choice === 'aceitar') window.UVP_CAUSALITY_ENGINE.executeSecretDiscovery({ mysId: 'MYS-006', clueText: 'A carta do Governo tem uma cláusula sobre caçar quem ele mandar, sem dizer por quê.', source: 'Pacto dos Corsários' });
+    return res;
+  }
+
+  /**
+   * Quem o capitão derrotou de perto tinha assento? Imperador derrotado perde o trono para o capitão;
+   * Corsário derrotado deixa a vaga. Só vale luta na mesma ilha. Roda dentro da transação do combate.
+   */
+  function seatFromDefeat(defId, tx) {
+    const who = findKnownNpc(defId);
+    if (!who || !who.name || !state.islandCode || who.islandCode !== state.islandCode) return null;
+    const holds = (s) => s.origin !== 'Jogador' && String(s.name).split(' / ').some(n => n.toLowerCase() === who.name.toLowerCase());
+    const day = livingDay();
+    const y = (state.yonkou || []).find(holds);
+    if (y) {
+      const old = playerEmperorSeat();
+      if (old) return null;
+      if (warlordSlice().status === 'pacto') breakWarlordPact('imperador', day, tx);
+      const w = warlordSlice();
+      if (w.status === 'convite') Object.assign(w, { status: 'nenhum', seat: null });
+      const name = captainDisplayName();
+      Object.assign(y, { prevHolder: y.name, name: name + ' / ' + posterCrewName(), origin: 'Jogador', status: 'ativo', note: 'Tomou o trono em luta no dia ' + day + '.' });
+      publishNews({ tipo: 'yonkou', region: 'Novo Mundo', code: state.islandCode || null, rank: 'SSS', aboutPlayer: true, envolvidos: ['crew:capitao', who.id], verdade: name + ' venceu ' + who.name + ' de perto.', fields: playerNewsFields('Novo Mundo', newsNameOf(state.islandCode) || 'Novo Mundo') });
+      seatChanged('yonkou', y.seat, name, name + ' toma o trono de ' + who.name, tx);
+      return { kind: 'yonkou', seat: y.seat, from: who.name };
+    }
+    const s = (state.shichibukai || []).find(holds);
+    if (!s) return null;
+    vacateSeat(s, who.name + ' caiu diante de ' + captainDisplayName() + ' no dia ' + day + '.');
+    seatChanged('shichibukai', s.seat, who.name, 'O assento ' + s.seat + ' dos Corsários ficou vago', tx);
+    if (warlordSlice().status === 'pacto') breakWarlordPact('colega', day, tx);
+    return { kind: 'shichibukai', seat: s.seat, from: who.name };
+  }
+
+  /** Assentos do ponto de vista do capitão, para a tela e o narrador. Só leitura. */
+  function seatsView(day) {
+    const w = warlordSlice();
+    return {
+      status: w.status, seat: w.seat, burned: Boolean(w.burned),
+      offerDays: w.status === 'convite' ? Math.max(0, w.untilDay - day) : null,
+      order: w.order ? { name: w.order.name, region: w.order.region, days: Math.max(0, w.order.dueDay - day) } : null,
+      emperorSeat: playerEmperorSeat() ? playerEmperorSeat().seat : null
+    };
+  }
+
   /** Corta uma linha do resumo no tamanho que o servidor aceita. */
   function summaryLine(s) {
     const t = String(s || '').replace(/\s+/g, ' ').trim();
@@ -6969,6 +7116,9 @@
       const sd = factionStanding((L.playerRep || {})[top.id]);
       lines.push('Quem mais aparece em ' + region + ': ' + top.name + '; com o bando, a relação é ' + sd.label.toLowerCase() + '.');
     }
+    const seats = seatsView(day);
+    if (seats.emperorSeat) lines.push('O capitão é um dos quatro Imperadores do Novo Mundo.');
+    else if (seats.status === 'pacto') lines.push('O capitão é Corsário do Governo: não é caçado, mas recebe ordens' + (seats.order ? '; agora mandaram caçar ' + seats.order.name : '') + '.');
     const bl = blockadeOn(region, day);
     if (bl) lines.push('Há bloqueio em ' + region + ' (' + (sheetOf(bl.fac) ? sheetOf(bl.fac).nome : 'uma facção') + ').');
     const heard = (state.rumors || []).filter(r => r && r.spreadVersion && (r.deliveryDay === undefined || r.deliveryDay <= day) && (r.islandCode ? r.islandCode === code : r.region === region)).slice(0, 2).map(r => r.spreadVersion);
@@ -7031,6 +7181,7 @@
     const arcs = arcsDaily(day, tx);
     // Atos do bando que as facções souberam hoje (nota e cartaz) e, por último, a edição do dia.
     stepHiddenDeeds(day);
+    stepPromises(day);
     const deeds = processDeedEffects(day, tx);
     const edition = deliverEdition(day, tx);
     return { weather, factions, auctionsSold, crews600, arcs, deeds, edition };
@@ -7038,19 +7189,14 @@
 
   window.UVP_LIVING_WORLD = Object.freeze({
     version: '1.3.0',
-    weatherIn,
     weatherHere,
     forecastHere,
     portClosedIn,
-    stepDayStart: stepLivingDayStart,
     ensure: ensureLivingWorld,
     relationBetween,
     controllerOf,
-    forceOf,
     presenceIn,
-    blockadeOn,
     blockadesActive,
-    blockadeExtraDays,
     factionsView,
     imminentAt,
     adjustFactionHeat,
@@ -7070,6 +7216,8 @@
     interveneInStep,
     encounterPressureHere,
     deliverPrisoner,
+    warlordHere,
+    answerWarlord,
     narratorSummary
   });
 
@@ -8164,8 +8312,6 @@
     selfAudit,
     renderMundoWorldSimPanel,
     renderLocalV6Panel,
-    renderMecanicasV6Panel,
     renderJogarV6Strip,
-    renderMesaV6Panel
   });
 })();

@@ -777,8 +777,19 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       add('chapeu-ir', a.invited ? `Atender ao chamado do garoto do chapéu e zarpar para ${a.name}` : `Seguir o boato do chapéu de palha até ${a.name}`, 'Chapéu de palha', 'Chegar antes de tudo acabar', 'Encrenca dos outros também sangra', 'Dias de mar', `${cap} abre a carta e procura ${a.name} com o dedo.`, { type: 'straw_hat', choice: 'ir' });
       if (a.invited) add('chapeu-nao', 'Mandar dizer que desta vez o bando não vai', 'Chapéu de palha', 'O próprio rumo', 'Nenhum: amigo entende', 'Uma festa perdida', `${cap} lê o bilhete duas vezes e balança a cabeça.`, { type: 'straw_hat', choice: 'recusar' });
     }
+    if (who.word.keep) add('cumprir', `Entregar o que foi prometido a ${who.word.keep.npc}`, 'Palavra dada', `A confiança de ${who.word.keep.npc}`, 'Nenhum', 'Um canto do porão', `${cap} desce do navio com o embrulho debaixo do braço.`, { type: 'give_word', choice: 'cumprir' });
+    if (who.word.ask) add('prometer', `Prometer a ${who.word.ask.name} ${who.word.ask.errand.ask}`, 'Palavra dada', `A confiança de ${who.word.ask.name}`, 'Promessa esquecida vira conversa de cais', 'Voltar aqui a tempo', `${cap} ouve o pedido até o fim.`, { type: 'give_word', choice: 'dar' });
     if (who.friend) add('treino', `Ensinar ${who.friend.name} a se defender`, 'Amizade', `O futuro de ${who.friend.name}`, 'Quem aprende a lutar arruma briga', 'Uma tarde inteira', `${cap} separa dois pedaços de pau e chama ${who.friend.name} para o fundo do cais.`, { type: 'mentor_civil', npcId: who.friend.id });
     return out;
+  }
+
+  /** O Governo no cais: resposta ao convite dos Corsários ou à ordem do pacto. */
+  function buildWarlordOptions(gov, ctx) {
+    const { cap, sceneNumber } = ctx;
+    return gov.choices.map(id => {
+      const c = WARLORD_RULES.choices[id];
+      return { id: `opt-${sceneNumber}-governo-${id}`, label: c.label, rumo: c.rumo, prioridade: gov.order ? gov.order.name : 'O assento vago', risco: c.risco, preco: c.preco, outcome: `${cap} ${c.outcome}`, engineAction: { type: 'warlord_pact', choice: id } };
+    });
   }
 
   /** Opções de ofício: treinar o poder, tirar material raro da ilha e explorar o interior. */
@@ -972,6 +983,8 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     const rare = people ? people.rareEventHere() : null;
     const hatHere = people ? people.strawHatHere() : null;
     const hatAhead = people && !hatHere ? people.strawHatAhead() : null;
+    const gov = people ? window.UVP_LIVING_WORLD.warlordHere() : null;
+    if (gov) paragraphs.push({ speaker: 'Narrador', emotion: 'Carta do Governo', text: gov.sign });
     if (rare) paragraphs.push({ speaker: 'Narrador', emotion: 'Gente de passagem', text: rare.sign });
     if (hatHere) paragraphs.push({ speaker: 'Narrador', emotion: 'Um navio diferente', text: `Um navio de bandeira engraçada está no porto: caveira com chapéu de palha. Em ${loc}, metade da rua ri deles e a outra metade fecha a janela.` });
     else if (hatAhead && hatAhead.invited) paragraphs.push({ speaker: 'Narrador', emotion: 'Um recado', text: `Um pescador entrega um bilhete manchado de molho. A letra é péssima, mas dá para ler: o garoto do chapéu de palha espera o bando em ${hatAhead.name}, e não quer comer sozinho.` });
@@ -1161,8 +1174,9 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       }
     }
 
+    if (gov) options.push(...buildWarlordOptions(gov, { cap, sceneNumber }));
     if (people) options.push(...buildCraftOptions({ needsRespiro }, { cap, loc, sceneNumber }));
-    if (people) options.push(...buildPeopleOptions({ rare, hatHere, hatAhead, friend: people.mentorCandidateHere() }, { cap, loc, sceneNumber }));
+    if (people) options.push(...buildPeopleOptions({ rare, hatHere, hatAhead, friend: people.mentorCandidateHere(), word: people.wordHere() }, { cap, loc, sceneNumber }));
 
     // As escolhas do arco vêm na frente: são os marcos que a história ainda deve.
     if (arcOptions.length) options.unshift(...arcOptions);
@@ -1345,7 +1359,6 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
 
   window.UVP_NARRATIVE_ENGINE = Object.freeze({
     version: '5.0.0',
-    sanitizeLiteraryText,
     sanitizeNarrativeOutput,
     buildLiveNarrativeContext,
     getCaptainMotto,
@@ -1360,6 +1373,8 @@ const WORLD_SCENE_ACTIONS = {
   rare_meet: () => window.UVP_NPC_ENGINE.actOnRare(),
   straw_hat: (ea) => window.UVP_NPC_ENGINE.actWithStrawHat(ea.choice),
   mentor_civil: (ea) => window.UVP_NPC_ENGINE.mentorCivil(ea.npcId),
+  give_word: (ea) => window.UVP_NPC_ENGINE.giveWord(ea.choice),
+  warlord_pact: (ea) => window.UVP_LIVING_WORLD.answerWarlord(ea.choice),
   train_power: (ea) => {
     const r = window.UVP_POWER_ENGINE.trainSystem(ea.systemId, 'Treino em cena');
     if (!r.ok) return r;
@@ -1619,7 +1634,7 @@ function advanceScene(label, outcome, meta = {}) {
 
     // Update reputation slightly in current sea
     const reg = state.regionReputations.find(r => r.region === state.meta.startingSea);
-    // score é espelho da reputação do motor social; a postura sai da nota (UVP_SLICES.stanceOf).
+    // score é espelho da reputação do motor social; a postura sai da nota (UVP_SLICES).
     if (reg) reg.score += 1;
 
     // Crew life / routine evolves automatically

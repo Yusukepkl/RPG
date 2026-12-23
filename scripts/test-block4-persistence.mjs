@@ -411,8 +411,8 @@ await test('4. Slots transacionais (1-3) com checksum FNV-1a e fallback automát
   const slotsList = sb.listSaveSlots();
   assert.equal(slotsList[0].corrupted, true, 'listSaveSlots deve sinalizar slot corrompido sem quebrar');
 
-  const loadRes = await sb.loadFromCampaignSlot(1);
-  assert.equal(loadRes.ok, true, 'loadFromCampaignSlot deve recuperar via fallback IndexedDB');
+  const loadRes = await sb.window.UVP_PERSISTENCE.loadSlot(1);
+  assert.equal(loadRes.ok, true, 'loadSlot deve recuperar via fallback IndexedDB');
   assert.equal(loadRes.source, 'indexedDB-fallback');
   assert.equal(loadRes.recoveredFromCorruption, true);
   assert.equal(vm.runInContext('state === __r', Object.assign(sb, { __r: refBefore })), true, 'state mantido in-place');

@@ -212,13 +212,10 @@ test('4. Inventário único: craft.inventory é vista de state.shipInventory', (
   const hit = s.shipInventory.find(i => i.id === 'ITEM-007');
   assert.ok(hit && hit.qty === 1, 'ITEM-007 coletado no Craft deve aparecer em state.shipInventory');
 
-  const c1 = sb.window.UVP_WORLD_SYNC.consumeItemUnified('ITEM-007', 1);
-  assert.equal(c1.ok, true);
+  // Gastar no registro do navio aparece na oficina, porque é a mesma lista.
+  s.shipInventory.splice(s.shipInventory.indexOf(hit), 1);
+  sb.window.UVP_ENGINES_V6.ensureState();
   assert.equal(s.enginesV6.craft.inventory['ITEM-007'] || 0, 0);
-  assert.equal(s.shipInventory.some(i => i.id === 'ITEM-007'), false);
-
-  const c2 = sb.window.UVP_WORLD_SYNC.consumeItemUnified('ITEM-007', 1);
-  assert.equal(c2.ok, false, 'Não pode consumir item já esgotado');
 });
 
 test('5. Morte de NPC propaga para TODOS os módulos e bloqueia combate e recrutamento', () => {

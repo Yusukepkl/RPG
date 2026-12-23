@@ -251,14 +251,11 @@ t('14. Ataque naval aciona 7 motores em uma única transação atômica', () => 
   assert.ok(chain && chain.descendants.length >= 1);
 });
 
-// 15. Snapshots e restauração
-t('15. Snapshot restaura estado anterior fielmente', () => {
-  const snap = sb.window.UVP_TRANSACTION_ENGINE.createSnapshot('antes-mudanca');
-  assert.ok(snap && snap.id);
+// 15. Desfazer
+t('15. Transação que falha devolve o estado anterior', () => {
   const b0 = vm.runInContext('state.meta.berries', sb);
-  vm.runInContext('state.meta.berries = 77', sb);
-  const rr = sb.window.UVP_TRANSACTION_ENGINE.restoreSnapshot(snap.id);
-  assert.equal(rr.ok, true);
+  const rr = sb.window.UVP_TRANSACTION_ENGINE.run({ name: 'teste: falha no meio', engines: ['TEST'], execute: () => { vm.runInContext('state.meta.berries = 77', sb); throw new Error('falhou'); } });
+  assert.equal(rr.ok, false);
   assert.equal(vm.runInContext('state.meta.berries', sb), b0);
 });
 
@@ -283,9 +280,6 @@ t('17. Diagnóstico global confirma todos os 13 subsistemas integrados e grafo �
   const health = sb.window.UVP_WORLD_CODEX.getSystemHealthReport();
   assert.equal(health.ok, true);
   assert.equal(health.engines.length, 13);
-  // Painel visual da Mesa Mestre renderiza sem erro
-  const host = makeEl();
-  sb.window.UVP_CAUSALITY_ENGINE.renderMesaCausalPanel(host);
 });
 
 console.log(`\nTODOS ${passed.length}/17 TESTES TRANSACIONAIS, CAUSAIS E DE CÓDEX APROVADOS!`);

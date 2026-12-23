@@ -30,8 +30,16 @@ const HELPERS = String.raw`(() => {
     throw new Error('não zarpou: ' + JSON.stringify(last));
   };
   H.snap = () => { const c = JSON.parse(JSON.stringify(state)); ['rulesAuditLog', 'txInfra', 'ledger', '_uvpTxVersion'].forEach(k => delete c[k]); delete c.meta.ledgerHeadHash; return JSON.stringify(c); };
-  H.reload = () => { const j = JSON.stringify(state); const r = UVP_PERSISTENCE.applyStateTransactional(j, { snapshotName: 't', causeType: 'SAVE_IMPORTED', eventType: 'SAVE_IMPORTED', label: 't', entity: 'SAVE_IMPORT', source: 't', resource: 'save:import' }); if (!r.ok) throw new Error(JSON.stringify(r)); };
+  H.reload = () => { const j = JSON.stringify(state); const r = UVP_PERSISTENCE.applyStateTransactional(j, { causeType: 'SAVE_IMPORTED', eventType: 'SAVE_IMPORTED', label: 't', entity: 'SAVE_IMPORT', source: 't', resource: 'save:import' }); if (!r.ok) throw new Error(JSON.stringify(r)); };
   H.place = (code) => { state.islandCode = code; };
+  /** Uma pessoa conhecida nesta ilha que já gosta do capitão. */
+  H.friend = () => {
+    const e = NPC_BANK.find(x => x.kind === 'civil' && x.ageGroup !== 'crianca' && x.regionBase === 'East Blue');
+    UVP_NPC_ENGINE.meet(e.id, { islandCode: state.islandCode });
+    const rec = UVP_NPC_ENGINE.findKnown(e.id);
+    UVP_NPC_ENGINE.adjustRelation(rec.id, 2, 'amizade');
+    return rec.id;
+  };
   H.seed = () => String(state.meta.campaignSeed || 'uvp');
   window.H = H; return true;
 })()`;
@@ -623,6 +631,288 @@ await t('WTH-01 a tela mostra os dias que o navegador enxerga', () => {
     renderMecanicas(); return { a, b: count() };
   })()`);
   assert.deepEqual(r, { a: { n: 1, guess: true }, b: { n: 3, guess: false } });
+});
+
+// ---------------------------------------------------------------------------
+// Etapa 6: assentos, palavra dada, briga de bandos e quem afeta quem
+// ---------------------------------------------------------------------------
+
+/** Campanha com o arco 5 vivido, fama, feitos e poder: o que o Governo procura num Corsário. */
+const AFTER_ARC5 = `
+  H.start('corsario'); H.toCrisis({}); UVP_ARCS.climax('tirar-civis'); if (H.beats().third) UVP_ARCS.chooseThird(H.beats().third[0].id);
+  UVP_ARCS.escape(H.beats().escape[0].code); H.days(12);
+  const L = state.enginesV6.living; const LW = UVP_LIVING_WORLD;
+  const strong = () => { L.publicFeats = 5; state.captainCanon.powerSheet.mastery.haki = 200; };
+  const toPort = () => H.go('GL-010');
+  const seatOf = (n) => state.shichibukai.find(s => s.seat === n);
+`;
+function bootArc5() {
+  const sb = bootGameInIsolatedVm(html).sandbox;
+  vm.runInContext(ARCS_DRIVER, sb);
+  return sb;
+}
+
+await t('SEAT-01 o Governo só convida depois do arco 5, com feitos, fama e poder; recusar fecha a porta por um tempo', () => {
+  const r = run(bootArc5(), `(() => { ${AFTER_ARC5}
+    L.publicFeats = 5; H.days(1); const early = L.warlord.status;
+    strong(); H.days(1); toPort(); const here = LW.warlordHere(); const st = L.warlord.status;
+    advanceScene('Esperar no cais', ''); const opts = state.currentScene.options.filter(o => o.engineAction && o.engineAction.type === 'warlord_pact').map(o => o.label);
+    const wrong = LW.answerWarlord('cumprir').ok; const no = LW.answerWarlord('recusar');
+    const after = L.warlord.status; const again = LW.warlordHere(); H.days(5); const later = L.warlord.status;
+    return { early, st, here, opts, wrong, no: no.ok, prose: no.prose, after, again, later };
+  })()`);
+  assert.equal(r.early, 'nenhum');
+  assert.equal(r.st, 'convite');
+  assert.deepEqual(r.here.choices, ['aceitar', 'recusar']);
+  assert.equal(r.opts.length, 2, JSON.stringify(r.opts));
+  assert.equal(r.wrong, false);
+  assert.equal(r.no, true);
+  assert.ok(!/\d/.test(r.prose + r.here.sign));
+  assert.equal(r.after, 'nenhum');
+  assert.equal(r.again, null);
+  assert.equal(r.later, 'nenhum');
+});
+
+await t('SEAT-02 aceitar o pacto dá o assento, suspende os cartazes, custa lealdade e deixa pista do segredo', () => {
+  const r = run(bootArc5(), `(() => { ${AFTER_ARC5}
+    strong(); H.days(1); toPort(); const seat = L.warlord.seat; const loyal = state.crewMorale.loyalty; const clues = state.enginesV6.mysteries['MYS-006'].discoveredClues.length;
+    const active0 = Object.values(L.posters).filter(p => p.estado === 'ativo' && String(p.alvo).startsWith('crew:')).length;
+    const y = LW.answerWarlord('aceitar'); const s = seatOf(seat);
+    renderMundo(); const card = document.getElementById('tab-mundo').innerHTML.includes('mundo-assento-do-capitao');
+    return { ok: y.ok, msg: y.msg, origin: s.origin, status: s.status, active0, active: Object.values(L.posters).filter(p => p.estado === 'ativo' && String(p.alvo).startsWith('crew:')).length,
+      suspended: Object.values(L.posters).filter(p => p.pact).length, loyal: loyal - state.crewMorale.loyalty, clue: state.enginesV6.mysteries['MYS-006'].discoveredClues.length - clues, news: state.morgansNews.some(n => /Governo|Corsári/i.test(n.headline || n.title || '')), card,
+      cause: Object.values(state.txInfra.causalityGraph.nodes).some(n => n.type === 'TITLE_SEAT_CHANGED'), feats: L.publicFeats };
+  })()`);
+  assert.equal(r.ok, true, r.msg);
+  assert.equal(r.origin, 'Jogador');
+  assert.equal(r.status, 'ativo');
+  assert.ok(r.active0 >= 1);
+  assert.equal(r.active, 0);
+  assert.equal(r.suspended, r.active0);
+  assert.equal(r.loyal, 15);
+  assert.equal(r.clue, 1);
+  assert.ok(r.news && r.card && r.cause);
+});
+
+await t('SEAT-03 a ordem do Governo vira prazo: cumprir paga, ignorar acaba com o pacto de vez', () => {
+  const r = run(bootArc5(), `(() => { ${AFTER_ARC5}
+    strong(); H.days(1); toPort(); const seat = L.warlord.seat; LW.answerWarlord('aceitar');
+    H.days(16); toPort(); const o1 = L.warlord.order; const dl = state.deadlines.find(d => d.id === 'ORDEM-1');
+    const b0 = state.meta.berries; const y = LW.warlordHere() ? LW.answerWarlord('cumprir') : { ok: false, msg: JSON.stringify([o1, state.islandCode, state.worldDay]) };
+    const done = !L.warlord.order; const paid = state.meta.berries - b0; const dl1 = dl && dl.resolved;
+    H.days(16); const o2 = Boolean(L.warlord.order); H.days(22);
+    return { o1: Boolean(o1), dl: Boolean(dl), ok: y.ok, msg: y.msg, won: y.won, done, paid, dl1, o2, status: L.warlord.status, by: L.warlord.endedBy, burned: L.warlord.burned, seat: seatOf(seat).status, active: Object.values(L.posters).some(p => p.estado === 'ativo' && String(p.alvo).startsWith('crew:')), pact: Object.values(L.posters).filter(p => p.pact).length };
+  })()`);
+  assert.ok(r.o1 && r.dl);
+  assert.equal(r.ok, true, r.msg);
+  assert.equal(r.won, r.done);
+  if (r.won) { assert.ok(r.paid > 0); assert.equal(r.dl1, true); }
+  assert.deepEqual([r.status, r.by, r.burned, r.seat, r.active, r.pact], ['nenhum', 'ordem', true, 'vago', true, 0]);
+});
+
+await t('SEAT-04 avisar o procurado engana o Governo até alguém descobrir; romper devolve os cartazes mais altos', () => {
+  const r = run(bootArc5(), `(() => { ${AFTER_ARC5}
+    strong(); H.days(1); toPort(); const top = () => Number(Object.values(L.posters).find(p => p.alvo === 'crew:capitao').valor); const v0 = top();
+    LW.answerWarlord('aceitar'); H.days(16); toPort(); const warn = LW.answerWarlord('avisar'); const d = L.deeds.find(x => x.kind === 'avisar-procurado');
+    const hidden = d && d.witnessed === false; const still = L.warlord.status; LW.discoverDeed(d.id); const after = [L.warlord.status, L.warlord.endedBy];
+    return { warn: warn.ok, msg: warn.msg, hidden, still, after, raised: top() > v0, v: [v0, top()] };
+  })()`);
+  assert.equal(r.warn, true, r.msg);
+  assert.equal(r.hidden, true);
+  assert.equal(r.still, 'pacto');
+  assert.deepEqual(r.after, ['nenhum', 'mentira']);
+  assert.equal(r.raised, true, JSON.stringify(r.v));
+});
+
+await t('SEAT-05 vencer um Imperador na mesma ilha dá o trono; de longe não dá nada', () => {
+  const FIGHT = `const fight = (id, same) => {
+      UVP_NPC_ENGINE.meet(id, {});
+      const rec = UVP_NPC_ENGINE.findKnown(id); rec.islandCode = same ? state.islandCode : 'GL-395';
+      const cr = UVP_COMBAT_RESOLVER; let last = null;
+      for (let i = 0; i < 400; i++) { state.enginesV6.combat.playerFatigue = 0; state.enginesV6.combat.playerStamina = 100; last = cr.resolveTurn({ attackerId: 'PLAYER', defenderId: rec.id, techniqueId: 'TEC-001', surpriseBonus: 40 }); if (!last.ok || last.result.defenderDefeated) break; }
+      return last.ok ? last.result.defenderDefeated : last.msg;
+    };`;
+  const go = (same) => run(boot(), `(() => { ${FIGHT} H.start('trono'); H.place('GL-390'); const won = fight('CAN-SHANKS', ${same}); const y = state.yonkou.find(x => x.origin === 'Jogador');
+    return { won, seat: y ? y.seat : null, prev: y ? y.prevHolder : null, cause: Object.values(state.txInfra.causalityGraph.nodes).some(n => n.type === 'TITLE_SEAT_CHANGED') }; })()`);
+  const near = go(true);
+  assert.equal(near.won, true);
+  assert.ok(near.seat && near.cause, JSON.stringify(near));
+  const far = go(false);
+  assert.equal(far.seat, null, JSON.stringify(far));
+});
+
+await t('CLASH-01 a cada semana dois bandos do mesmo mar brigam sozinhos, e a notícia não tem número', () => {
+  const r = run(boot(), `(() => { H.start('briga'); UVP_WORLD_SIM.advanceDays(22, 'teste');
+    const nodes = Object.values(state.txInfra.causalityGraph.nodes).filter(n => n.type === 'CREW_CLASH');
+    return { n: nodes.length, texts: nodes.map(n => n.label), ev: UVP_EVENT_BUS.getHistory().some(e => e.type === 'CREW_CLASH_RESOLVED') }; })()`);
+  assert.ok(r.n >= 2 && r.n <= 4, JSON.stringify(r));
+  assert.ok(r.texts.every(x => !/\d/.test(x)), JSON.stringify(r.texts));
+});
+
+await t('WORD-01 a palavra dada a um amigo pede sair da ilha e voltar; cumprida melhora a relação', () => {
+  const r = run(boot(), `(() => { H.start('palavra'); const N = UVP_NPC_ENGINE; const home = state.islandCode;
+    const none = N.giveWord('dar').ok;
+    const id = H.friend(); const ask = N.wordHere().ask; 
+    const g = N.giveWord('dar'); renderLocalV2(); const card = document.getElementById('tab-local').innerHTML.includes('local-palavra'); const early = N.giveWord('cumprir').ok;
+    const rel0 = state.npcs.find(n => n.id === id).relationScore;
+    H.place('EB-002'); UVP_WORLD_SIM.advanceDays(2, 'teste'); state.npcs.find(n => n.id === id).islandCode = home; H.place(home);
+    const keep = N.wordHere().keep; const k = N.giveWord('cumprir'); const pr = state.promises.find(x => x.npcId === id);
+    return { none, ask: Boolean(ask), g: g.ok, msg: g.msg, card, early, keep: Boolean(keep), k: k.ok, km: k.msg, status: pr.status, prose: g.prose + k.prose, better: state.npcs.find(n => n.id === id).relationScore >= rel0 };
+  })()`);
+  assert.equal(r.none, false);
+  assert.ok(r.ask && r.card, JSON.stringify(r));
+  assert.equal(r.g, true, r.msg);
+  assert.equal(r.early, false);
+  assert.ok(r.keep);
+  assert.equal(r.k, true, r.km);
+  assert.equal(r.status, 'cumprida');
+  assert.ok(r.better);
+  assert.ok(!/\d/.test(r.prose));
+});
+
+await t('WORD-02 palavra que passa do prazo quebra e esfria a amizade', () => {
+  const r = run(boot(), `(() => { H.start('palavra'); const id = H.friend(); const rel0 = state.npcs.find(n => n.id === id).relationScore; UVP_NPC_ENGINE.giveWord('dar'); H.place('EB-002'); UVP_WORLD_SIM.advanceDays(19, 'teste');
+    return { status: state.promises.find(x => x.npcId === id).status, d: state.npcs.find(n => n.id === id).relationScore - rel0 }; })()`);
+  assert.equal(r.status, 'quebrada');
+  assert.ok(r.d < 0, String(r.d));
+});
+
+await t('NAT-01 quem afeta quem: a tela mostra a regra do combate, e só o corte certo apaga cada poder', () => {
+  const r = run(boot(), `(() => { H.start('natureza'); const cr = UVP_COMBAT_RESOLVER;
+    const hit = (n) => { state.enginesV6.combat.playerFatigue = 0; state.enginesV6.combat.playerStamina = 100; const x = cr.resolveTurn({ attackerId: 'PLAYER', defenderId: 'NPC-004', techniqueId: 'TEC-001', attackerSystem: 'SYS-005', defenderSystem: 'SYS-001', defenderNullifier: n }).result; return [x.sourceCancelled, x.residualEnergyDamage > 0, x.physicalDamageApplied > 0]; };
+    renderMundo(); const box = document.createElement('div'); UVP_POWER_REGISTRY.renderHub(box);
+    const html = interactionRulesHtml(); const rows = UVP_POWER_ENGINE.describeInteractionRules().rows;
+    return { none: hit(null), anti: hit('anti_magia'), sea: hit('kairouseki'), all: rows.every(x => html.includes(esc(x.system))), n: rows.length,
+      mundo: document.getElementById('tab-mundo').innerHTML.includes('regras-de-interacao'), hub: box.innerHTML.includes('regras-de-interacao'),
+      chakra: rows.find(x => x.systemId === 'chakra').doesNotAffect, haki: rows.find(x => x.systemId === 'haki').doesNotAffect }; })()`);
+  assert.deepEqual(r.none, [false, true, true]);
+  assert.deepEqual(r.anti, [true, false, true]);
+  assert.deepEqual(r.sea, [false, true, true], 'Kairouseki só desliga fruta');
+  assert.ok(r.all && r.mundo && r.hub, JSON.stringify(r));
+  assert.equal(r.n, 15);
+  assert.equal(r.chakra, 'Maldição');
+  assert.match(r.haki, /nada/);
+});
+
+// ---------------------------------------------------------------------------
+// Uma prova por motor: a função principal roda e muda (ou lê) o que promete
+// ---------------------------------------------------------------------------
+
+const ENGINE_PROOF = {
+  UVP: `UVP.actions.dispatch('tab:switch', 'mundo').ok && UVP.verifyRegistry() !== null`,
+  UVP_A11Y: `UVP_A11Y.setEconMode(true), Object.values(UVP_STORE.loadPrefs()).includes(true)`,
+  UVP_ALIASES: `Object.keys(UVP_ALIASES.pillars).length === 7`,
+  UVP_ARC1: `!!UVP_ARC1.status() && UVP_ARC1.beats() !== undefined`,
+  UVP_ARCH_CORE: `UVP_ARCH_CORE.resolveRoute('jogar') !== null && UVP_ARCH_CORE.pillars.length === 7`,
+  // Os arcos 2 a 5 só abrem depois do arco 1; o caminho aberto está em ISL-01, SEAT-01 e test-arcs-2-5.
+  UVP_ARCS: `UVP_ARCS.status() === null && UVP_ARCS.climax('tirar-civis').ok === false`,
+  UVP_ATLAS: `UVP_ATLAS.setMarker(state.islandCode, 'voltar'), UVP_ATLAS.getMarker(state.islandCode) !== null && UVP_ATLAS.setMarker('ilha-inventada', 'voltar').ok === false`,
+  UVP_AUDIO: `UVP_AUDIO.setMasterVolume(0.4), UVP_AUDIO.getSettings().master === 0.4 || JSON.stringify(UVP_AUDIO.getSettings()).includes('0.4')`,
+  UVP_BACKGROUND_ENGINE: `UVP_BACKGROUND_ENGINE.auditBackgroundIntegrity().ok`,
+  UVP_CAUSALITY_ENGINE: `UVP_CAUSALITY_ENGINE.executeSecretDiscovery({ mysId: 'MYS-001', clueText: 'marca de sal', source: 'prova' }).ok && UVP_CAUSALITY_ENGINE.verifyIntegrity().ok`,
+  UVP_CHARACTER_CREATION: `UVP_CHARACTER_CREATION.listAffinities().length === 12 && state.captainCanon.powerSheet !== undefined`,
+  UVP_CLOCK: `UVP_CLOCK.getDay() === state.worldDay && /^\\d\\d:\\d\\d$/.test(UVP_CLOCK.formatMinute(75))`,
+  UVP_CODEX: `UVP_CODEX.toggleFavorite('LOC-002'), UVP_CODEX.isFavorite('LOC-002') && UVP_CODEX.listFavorites().includes('LOC-002')`,
+  UVP_CODEX_HUB: `UVP_CODEX_HUB.getCategories().length >= 8`,
+  UVP_COMBAT: `UVP_COMBAT.calcEscalationRisk(3).damageRiskPct === 45`,
+  UVP_COMBAT_RESOLVER: `UVP_COMBAT_RESOLVER.resolveTurn({ attackerId: 'PLAYER', defenderId: 'NPC-004', techniqueId: 'TEC-001' }).result.physicalDamageApplied > 0`,
+  UVP_CRAFT_ENGINE: `(() => { state.meta.hull = 60; const r = UVP_CRAFT_ENGINE.repairPart('hull'); return r.ok ? state.meta.hull > 60 : r.msg; })()`,
+  UVP_CREW: `UVP_CREW.classifyShipCondition(20) === 'Crítico'`,
+  UVP_CREW_ENGINE: `UVP_CREW_ENGINE.openClassSlots().length > 0 && UVP_CREW_ENGINE.listClasses().length >= 8`,
+  UVP_DESIGN: `UVP_DESIGN.setDensity('compact'), true`,
+  UVP_DIAG: `UVP_DIAG.exportDiagnosticText().length > 200 && UVP_DIAG.getReadinessChecklist().ledgerSynced === true`,
+  UVP_DIRECTOR_ENGINE: `UVP_DIRECTOR_ENGINE.recordBeat('combate', 18), !!UVP_DIRECTOR_ENGINE.recommendNextBeat().beat`,
+  UVP_ECON_ENGINE: `(() => { state.meta.supplies = 40; const b = state.meta.berries; const r = UVP_ECON_ENGINE.buyProvisions('supplies'); return r.ok ? state.meta.supplies > 40 && state.meta.berries < b : r.msg; })()`,
+  UVP_ENGINES_V6: `UVP_ENGINES_V6.selfAudit().ok !== false && UVP_ENGINES_V6.ensureState() === state.enginesV6`,
+  UVP_EQUIPMENT_ENGINE: `UVP_EQUIPMENT_ENGINE.shopStock().items.length > 0 && !!UVP_EQUIPMENT_ENGINE.getState()`,
+  UVP_EVENT_BUS: `UVP_EVENT_BUS.getStats() && UVP_EVENT_BUS.getHistory().length > 0`,
+  UVP_EVENT_TYPES: `UVP_EVENT_BUS.getHistory().every(e => UVP_EVENT_TYPES[e.type])`,
+  UVP_EXPANSAO_COLOSSAL: `UVP_EXPANSAO_COLOSSAL.auditExpansao().ok && UVP_EXPANSAO_COLOSSAL.discoverEntity('LOC-002') !== null`,
+  UVP_HUB: `typeof UVP_HUB.renderUvpHub === 'function' && (UVP_HUB.renderUvpHub(), true)`,
+  UVP_INJURIES: `(() => { const n = state.injuries.length; UVP_INJURIES.add('Capitão', 'Corte no braço', { part: 'braço', severity: 'leve', cause: 'prova' }); return state.injuries.length === n + 1; })()`,
+  UVP_JOGAR: `UVP_JOGAR.searchSceneArchive('') !== undefined`,
+  UVP_LIVING_WORLD: `UVP_LIVING_WORLD.factionsView().seats.status === 'nenhum' && UVP_LIVING_WORLD.narratorSummary().lines.length > 0`,
+  UVP_LOCAL: `(() => { const seen = (state.discoveredPlacesByIsland || {})[state.islandCode] || []; const ok = UVP_LOCAL.setPlaceTag(state.islandCode, 'lugar-que-nao-existe', 'pista').ok === false; if (seen[0]) UVP_LOCAL.setPlaceTag(state.islandCode, seen[0].placeId, 'pista'); return ok && (!seen[0] || UVP_LOCAL.getPlaceTag(seen[0].placeId) !== null); })()`,
+  UVP_LOCATION_PRESENCE_ENGINE: `UVP_LOCATION_PRESENCE_ENGINE.auditPresenceConsistency().ok !== false && !!UVP_LOCATION_PRESENCE_ENGINE.getPresenceSnapshot()`,
+  UVP_LORE_ATLAS: `UVP_LORE_ATLAS.auditAntiSpoiler().ok && !!UVP_LORE_ATLAS.getIslandLore(state.islandCode)`,
+  UVP_MEGA_UPGRADE: `UVP_MEGA_UPGRADE.areBaselineLocksIntact() && !!UVP_MEGA_UPGRADE.getIslandLiveState(state.islandCode)`,
+  UVP_MEGA_UPGRADE_V2: `UVP_MEGA_UPGRADE_V2.runVerificationSuiteV2().ok !== false && UVP_MEGA_UPGRADE_V2.buildSceneStageSvg(state.currentScene).includes('<svg')`,
+  UVP_MOBILE: `UVP_MOBILE.setHandedness('left'), true`,
+  UVP_MYSTERY_ENGINE: `(() => { const v = state.enginesV6.mysteries['MYS-002']; const n = v.discoveredClues.length; return UVP_MYSTERY_ENGINE.collectClue('MYS-002', 'pista de prova', 'prova').ok && v.discoveredClues.length === n + 1 && !('authorTruth' in UVP_MYSTERY_ENGINE.getPublicMysteryView('MYS-002')); })()`,
+  UVP_NARRATIVE_ENGINE: `(() => { const s = UVP_NARRATIVE_ENGINE.buildLiveNarrativeContext(state); return !!s.captain; })()`,
+  UVP_NARRATOR_V3: `!!UVP_NARRATOR_V3.buildNarratorBriefV3(state.currentScene)`,
+  UVP_NPC_BRAIN: `Object.keys(UVP_NPC_BRAIN.getAllAgents()).length > 0`,
+  UVP_NPC_ENGINE: `UVP_NPC_ENGINE.meet(NPC_BANK.find(x => x.regionBase === 'East Blue').id, {}).ok`,
+  UVP_PERSISTENCE: `UVP_PERSISTENCE.listSlots().length >= 3 && UVP_PERSISTENCE.saveSlot(1).ok !== false && UVP_PERSISTENCE.readSlot(1) !== null`,
+  UVP_POWER_ENGINE: `UVP_POWER_ENGINE.trainSystem('haki', 'prova').ok`,
+  UVP_POWER_REGISTRY: `UVP_POWER_REGISTRY.listProviders().every(p => p.count > 0)`,
+  UVP_PROCEDURAL_ENGINE: `UVP_PROCEDURAL_ENGINE.auditProceduralIntegrity().ok !== false && !!UVP_PROCEDURAL_ENGINE.getContextSnapshot()`,
+  UVP_QUALITY_META: `!!UVP_QUALITY_META.engineVersion`,
+  UVP_RULES_AUTHORITY: `UVP_RULES_AUTHORITY.validateAction('Usar técnica', { actionType: 'POWER_USE', techniqueId: 'KIX-01' }).allowed === false`,
+  UVP_SAVE_KEYS: `UVP_SAVE_KEYS.slot(2) !== UVP_SAVE_KEYS.slot(1)`,
+  UVP_SEC: `!UVP_SEC.sanitizeImportJson('{"x":1}', {}).ok || !UVP_SEC.sanitizeImportJson('{"x":1}', {}).data.meta`,
+  UVP_SLICES: `UVP_SLICES.report() !== undefined`,
+  UVP_SOCIAL_MEMORY: `UVP_SOCIAL_MEMORY.logSocialEvent({ kind: 'favor', actorId: 'NPC-004', locationId: 'LOC-001', note: 'prova' }).ok && !!UVP_SOCIAL_MEMORY.getReputationView('LOC-001')`,
+  UVP_STORE: `UVP_STORE.savePrefs(Object.assign({}, UVP_STORE.loadPrefs())), !!UVP_STORE.loadPrefs()`,
+  UVP_SYSTEMIC_ENGINES: `UVP_SYSTEMIC_ENGINES.engines && !!UVP_SYSTEMIC_ENGINES.getCompactBrief()`,
+  UVP_TRANSACTION_ENGINE: `(() => { const b = state.meta.berries; const r = UVP_TRANSACTION_ENGINE.run({ name: 'prova', engines: ['TEST'], execute: () => { state.meta.berries = 1; throw new Error('x'); } }); return !r.ok && state.meta.berries === b; })()`,
+  UVP_TTS: `UVP_TTS.cleanForSpeech('**oi** mar') === 'oi mar'`,
+  UVP_UNIFIED_PANELS: `UVP_UNIFIED_PANELS.mesaSegments.length > 0 && !!UVP_UNIFIED_PANELS.getActiveSegments()`,
+  UVP_UPDATE_SYSTEM: `UVP_UPDATE_SYSTEM.sha256Hex('mar') !== UVP_UPDATE_SYSTEM.sha256Hex('sal')`,
+  UVP_UTIL: `UVP_UTIL.escHtml('<a>') === '&lt;a&gt;' && UVP_UTIL.clamp(9, 0, 5) === 5`,
+  UVP_VECTOR_MEMORY: `UVP_VECTOR_MEMORY.rebuildIndex(), UVP_VECTOR_MEMORY.search('ilha', { k: 3 }).length > 0`,
+  UVP_VISUAL_DIRECTOR_V3: `UVP_VISUAL_DIRECTOR_V3.regionKeyV3(state.currentScene) !== undefined`,
+  UVP_VOYAGE_ENGINE: `H.sail().ok && !!state.enginesV6.voyage.active`,
+  UVP_WORLD: `UVP_WORLD.estimateNewsDelayDays('East Blue', 'Novo Mundo') > UVP_WORLD.estimateNewsDelayDays('East Blue', 'East Blue')`,
+  UVP_WORLD_CODEX: `UVP_WORLD_CODEX.auditReferences().ok && UVP_WORLD_CODEX.getSystemHealthReport().ok`,
+  UVP_WORLD_SIM: `(() => { const d = state.worldDay; return UVP_WORLD_SIM.advanceDays(1, 'prova').ok && state.worldDay === d + 1; })()`,
+  UVP_WORLD_STEP_V3: `!!UVP_WORLD_STEP_V3.ensureV3State()`,
+  UVP_WORLD_SYNC: `(() => { UVP_CAUSALITY_ENGINE.executeNpcDeath({ npcId: 'NPC-006', cause: 'prova' }); return UVP_WORLD_SYNC.isActorDead('NPC-006'); })()`
+};
+/** Só fila de registro antes do barramento existir; some quando ele assume (12). */
+const ENGINE_NO_PROOF = ['UVP_BUS_PENDING_SUBSCRIPTIONS'];
+
+await t('ENG-01 cada motor UVP_* tem uma prova, e a prova passa', () => {
+  const sb = boot();
+  const names = run(sb, `Object.keys(window).filter(k => /^UVP/.test(k)).sort()`);
+  assert.deepEqual(names.filter(n => !ENGINE_PROOF[n] && !ENGINE_NO_PROOF.includes(n)), [], 'motor sem prova');
+  assert.deepEqual(Object.keys(ENGINE_PROOF).filter(n => !names.includes(n)), [], 'prova de motor que saiu');
+  run(sb, `(() => { H.start('provas'); advanceScene('Olhar o porto', ''); })()`);
+  const bad = [];
+  Object.entries(ENGINE_PROOF).forEach(([n, code]) => {
+    let r; try { r = run(sb, `(${code})`); } catch (e) { r = e.message; }
+    if (r !== true) bad.push(n + ': ' + JSON.stringify(r));
+  });
+  assert.deepEqual(bad, []);
+});
+
+/** Funções públicas que nenhuma tela ou motor chama: ficam para conferência, com o motivo. */
+const READ_ONLY_API = {
+  UVP_WORLD_STEP_V3: { dispatchEvent: 'entrada única dos eventos do mundo, conferida contra evento repetido', simulate100ScenesV3: 'simulação longa das suítes' },
+  UVP_EVENT_BUS: { getHistory: 'histórico de eventos lido pelas suítes' },
+  UVP_TRANSACTION_ENGINE: { getHistory: 'histórico de transações lido pelas suítes' },
+  UVP_CAUSALITY_ENGINE: { getChain: 'confere a corrente de causas' },
+  UVP_WORLD_CODEX: { getRelated: 'confere o grafo reverso', listDynamic: 'confere os registros gerados', getCacheStats: 'confere o cache', invalidateCache: 'confere o cache' },
+  UVP_COMBAT_RESOLVER: { getHistory: 'histórico de turnos lido pelas suítes' },
+  UVP_NPC_BRAIN: { getAllAgents: 'leitura dos agentes', getAgent: 'leitura dos agentes' },
+  UVP_ECON_ENGINE: { market: 'leitura do preço', priceOfGood: 'leitura do preço' },
+  UVP_NPC_ENGINE: { agendaOf: 'leitura da rotina', strawHatRelation: 'leitura da relação' },
+  UVP_ARC1: { meetRival: 'marco chamado por dentro do arco; exposto para prova isolada', introduceAntagonist: 'marco chamado por dentro do arco; exposto para prova isolada' },
+  UVP_LIVING_WORLD: { milestoneGuardedIslands: 'leitura das ilhas de marco', adjustPlayerRep: 'muda a reputação numa prova isolada', crewClash: 'briga de bandos numa prova isolada' },
+  UVP_ENGINES_V6: { selfAudit: 'conferência dos motores V6' },
+  UVP_ALIASES: { resolveEngine: 'confere os nomes', resolvePillar: 'confere os nomes' },
+  UVP_UNIFIED_PANELS: { getActiveSegments: 'leitura da aba aberta', setSegment: 'troca de aba nas suítes' }
+};
+
+await t('ORF-01 função pública que ninguém chama só fica com motivo escrito', () => {
+  const src = Object.values(sources).concat(html).join('\n').replace(/^\s*(\/\/|\*|\/\*).*$/gm, '');
+  const members = run(boot(), `Object.keys(window).filter(k => /^UVP/.test(k) && window[k] && typeof window[k] === 'object').map(k => [k, Object.keys(window[k]).filter(m => typeof window[k][m] === 'function').map(m => [m, window[k][m].name])])`);
+  // Usada quando alguém lê .nome, ou quando o próprio motor chama a função por dentro.
+  const used = (m, fn) => new RegExp('\\.' + m + '\\b').test(src) || Boolean(fn && (new RegExp('(?<!function )\\b' + fn + '\\(').test(src) || new RegExp('[(,] ?' + fn + '[,)]').test(src)));
+  const orphans = members.flatMap(([g, ms]) => ms.filter(([m, fn]) => !used(m, fn) && !(READ_ONLY_API[g] || {})[m]).map(([m]) => g + '.' + m));
+  assert.deepEqual(orphans, []);
+  const stale = Object.entries(READ_ONLY_API).flatMap(([g, ms]) => Object.keys(ms).filter(m => !(members.find(x => x[0] === g) || [g, []])[1].some(x => x[0] === m)).map(m => g + '.' + m));
+  assert.deepEqual(stale, [], 'motivo de função que já saiu');
 });
 
 console.log(`[test-pacote-g] ${passed}/${total}`);

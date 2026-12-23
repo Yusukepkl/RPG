@@ -204,7 +204,6 @@ try {
         sceneArchive: state.sceneArchive.length,
         prisoners: state.prisonersList.length,
         promises: state.promises.length,
-        moralDebts: state.moralDebts.length,
         activeEffects: state.activeEffects.length,
         locksCount: Object.keys(state.locks || {}).length,
         grandLineLocked: state.locks.grandLineLockedUntilReady,
@@ -225,7 +224,6 @@ try {
     assert.equal(clean.sceneArchive, 0);
     assert.equal(clean.prisoners, 0);
     assert.equal(clean.promises, 0);
-    assert.equal(clean.moralDebts, 0);
     assert.equal(clean.activeEffects, 0);
     assert.equal(clean.locksCount, EXPECTED_CANON_LOCKS);
     assert.equal(clean.grandLineLocked, false);

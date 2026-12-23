@@ -29,7 +29,6 @@
           const rawStr = String(reader.result || '');
           if (window.UVP_PERSISTENCE && typeof window.UVP_PERSISTENCE.applyStateTransactional === 'function') {
             const res = window.UVP_PERSISTENCE.applyStateTransactional(rawStr, {
-              snapshotName: 'pre-import-json',
               causeType: 'SAVE_IMPORTED',
               eventType: 'SAVE_IMPORTED',
               label: 'Importação de save JSON validada',

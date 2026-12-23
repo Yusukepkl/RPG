@@ -12,9 +12,9 @@
 function stepLivingWorldDay(sourceLabel = 'manual', tx = null) {
   enforceLockedAges();
 
-  // Facções e bandos andam pela agenda no relógio único (UVP_LIVING_WORLD.stepDayStart, Pacote V):
+  // Facções e bandos andam pela agenda no relógio único (UVP_LIVING_WORLD, passo do dia, Pacote V):
   // relógio pela fórmula da seção 14.2, movimentos com efeito real, assentos só por marco.
-  // As 600 tripulações andam pelo motor (UVP_LIVING_WORLD.stepDayStart: um sétimo por dia, crewWeekStep).
+  // As 600 tripulações andam pelo motor (UVP_LIVING_WORLD, passo do dia: um sétimo por dia, crewWeekStep).
 
   // Jornal e boatos do mundo nascem dos movimentos reais de facção e bando, do tempo e dos atos do
   // bando (UVP_LIVING_WORLD: publishNews e edições, Pacote V). Não há mais manchete de lista fixa.
@@ -238,93 +238,6 @@ function triggerRandomLivingEvent(source = 'sorteio') {
   updateHeader();
   renderAll();
   if (out && out.ev) showToast(`${out.ev.label}: ${out.ev.title} (${out.resultText})`, out.ev.kind === 'ruim' || out.ev.kind === 'inimigo' || out.ev.kind === 'combate' ? 'err' : 'ok');
-  return out;
-}
-
-/**
- * Confronto entre dois bandos da mesma região, resolvido por força local no mundo vivo
- * (UVP_LIVING_WORLD.crewClash, seção 14.2). Antes sorteava o par e o vencedor.
- */
-function triggerCrewClash(aId, bId) {
-  const lw = (typeof window !== 'undefined') ? window.UVP_LIVING_WORLD : null;
-  if (!lw || typeof lw.crewClash !== 'function') return { ok: false, reason: 'living_world_unavailable' };
-  const exec = (tx) => {
-    const res = lw.crewClash(aId, bId);
-    if (!res.ok) return res;
-    addLedger('CONFRONTO', '[Duelo Vivo] ' + res.text);
-    if (typeof window !== 'undefined' && window.UVP_CAUSALITY_ENGINE && typeof window.UVP_CAUSALITY_ENGINE.recordCause === 'function') {
-      window.UVP_CAUSALITY_ENGINE.recordCause({ type: 'CREW_CLASH', label: res.text, worldDay: state.worldDay || 1, entities: [res.win.name, res.lose.name], engines: ['UVP_WORLD_SIM', 'UVP_LIVING_WORLD'] });
-    }
-    if (tx) tx.queueEvent('CREW_CLASH_RESOLVED', { winner: res.win.name, loser: res.lose.name }, { sourceEngine: 'UVP_WORLD_SIM' });
-    else saveState();
-    return res;
-  };
-  let out;
-  if (typeof window !== 'undefined' && window.UVP_TRANSACTION_ENGINE && typeof window.UVP_TRANSACTION_ENGINE.run === 'function') {
-    const txRes = window.UVP_TRANSACTION_ENGINE.run({ name: 'Confronto entre tripulações', engines: ['UVP_WORLD_SIM', 'UVP_LIVING_WORLD'], execute: exec });
-    if (!txRes.ok) return { ok: false, error: txRes.error };
-    out = txRes.result;
-  } else {
-    out = exec(null);
-  }
-  if (typeof renderMundo === 'function') renderMundo();
-  if (out && out.win) showToast(`Confronto: ${out.win.name} venceu ${out.lose.name}!`, 'info');
-  return out;
-}
-
-function challengeTitleSeat(kind, seatNum, ctx = {}) {
-  // TRAVA ABSOLUTA: ninguém (nem jogador nem outra tripulação) assume cargo ou duela à distância manualmente.
-  if (!ctx || !ctx.isNarratorEvent) {
-    showToast('Bloqueado: cargos e duelos dependem da história, proximidade e vitória (Shichibukai exige convite da Marinha).', 'err');
-    return { allowed: false, reason: 'noRemoteDuelOrSeatClaim' };
-  }
-  const exec = (tx) => {
-    if (kind === 'shichibukai') {
-      const slot = (state.shichibukai || []).find(x => x.seat === seatNum);
-      if (!slot) return { ok: false, allowed: false, reason: 'slot_not_found' };
-      if (!ctx.marineInvited || !ctx.respectStory || !ctx.hasFeatsFamePower) {
-        return { ok: false, allowed: false, reason: 'shichibukaiRequiresMarineInvite' };
-      }
-      slot.name = ctx.challengerName || slot.name;
-      slot.status = 'ativo';
-      slot.tier = ctx.powerTier || 'A';
-      slot.origin = ctx.origin || 'Convite Oficial da Marinha';
-      slot.note = `Convidado pela Marinha no Dia ${state.worldDay} (feitos, fama e poder reconhecidos).`;
-      addLedger('SHICHIBUKAI', `${slot.name} aceitou convite oficial da Marinha para o assento #${seatNum}.`);
-      if (typeof window !== 'undefined' && window.UVP_CAUSALITY_ENGINE && typeof window.UVP_CAUSALITY_ENGINE.recordCause === 'function') {
-        window.UVP_CAUSALITY_ENGINE.recordCause({ type: 'TITLE_SEAT_CHANGED', label: `Shichibukai #${seatNum}: ${slot.name}`, worldDay: state.worldDay || 1, entities: [slot.name], engines: ['UVP_WORLD_SIM'] });
-      }
-      if (tx) tx.queueEvent('TITLE_SEAT_CHANGED', { kind, seatNum, name: slot.name }, { sourceEngine: 'UVP_WORLD_SIM' });
-      else saveState();
-      return { ok: true, allowed: true };
-    }
-    if (kind === 'yonkou') {
-      const slot = (state.yonkou || []).find(x => x.seat === seatNum);
-      if (!slot) return { ok: false, allowed: false, reason: 'slot_not_found' };
-      if (!ctx.proximity || !ctx.won || !ctx.respectStory) {
-        return { ok: false, allowed: false, reason: 'seatTakeoverRequiresProximityAndVictory' };
-      }
-      slot.name = ctx.challengerName || slot.name;
-      slot.status = 'ativo';
-      slot.note = `Assumiu posto após confronto próximo e vitória no Dia ${state.worldDay}.`;
-      addLedger('YONKOU', `${slot.name} tomou o assento Yonkou #${seatNum} após encontro próximo e vitória.`);
-      if (typeof window !== 'undefined' && window.UVP_CAUSALITY_ENGINE && typeof window.UVP_CAUSALITY_ENGINE.recordCause === 'function') {
-        window.UVP_CAUSALITY_ENGINE.recordCause({ type: 'TITLE_SEAT_CHANGED', label: `Yonkou #${seatNum}: ${slot.name}`, worldDay: state.worldDay || 1, entities: [slot.name], engines: ['UVP_WORLD_SIM'] });
-      }
-      if (tx) tx.queueEvent('TITLE_SEAT_CHANGED', { kind, seatNum, name: slot.name }, { sourceEngine: 'UVP_WORLD_SIM' });
-      else saveState();
-      return { ok: true, allowed: true };
-    }
-    return { ok: false, allowed: false, reason: 'unsupported_kind' };
-  };
-  let out;
-  if (typeof window !== 'undefined' && window.UVP_TRANSACTION_ENGINE && typeof window.UVP_TRANSACTION_ENGINE.run === 'function') {
-    const txRes = window.UVP_TRANSACTION_ENGINE.run({ name: 'Disputa de assento (' + kind + ' #' + seatNum + ')', engines: ['UVP_WORLD_SIM'], throwOnResultFalse: true, execute: exec });
-    out = (txRes && txRes.result) ? txRes.result : { allowed: false, reason: txRes.error || 'tx_reverted' };
-  } else {
-    out = exec(null);
-  }
-  if (out && out.allowed) renderMundo();
   return out;
 }
 
@@ -1318,7 +1231,6 @@ function fullRereadIntegration() {
     runHealthCheck,
     runIsolatedTests,
     runRuntimeStressTest,
-    createSeparatedBackup,
     rollbackToBackup,
     applyStagedPackage,
     renderPanel
@@ -1408,13 +1320,6 @@ function fullRereadIntegration() {
     };
   }
 
-  function unregisterProvider(id) {
-    const p = providers.get(id);
-    if (!p || p.isBuiltIn) return { ok: false, error: 'Provedores nativos protegidos contra remoção.' };
-    providers.delete(id);
-    return { ok: true };
-  }
-
   function listProviders() {
     return Array.from(providers.values()).map(p => {
       const recs = p.getRecords() || [];
@@ -1434,26 +1339,6 @@ function fullRereadIntegration() {
 
   function getProvider(id) {
     return providers.get(id) || null;
-  }
-
-  function searchAll(rawQuery, limitPerProvider = 6) {
-    const q = norm(rawQuery);
-    if (!q) return [];
-    const out = [];
-    providers.forEach(p => {
-      const recs = p.getRecords() || [];
-      const hits = recs.filter(r => norm(JSON.stringify(r)).includes(q)).slice(0, limitPerProvider);
-      hits.forEach(r => out.push(p.toCombatAdapter(r)));
-    });
-    return out;
-  }
-
-  function getRelationshipMatrix() {
-    const exp = window.UVP_EXPANSAO_COLOSSAL || null;
-    const expMatrix = (exp && exp.db && Array.isArray(exp.db.nullificationMatrix)) ? exp.db.nullificationMatrix : [];
-    const expCols = (exp && exp.db && Array.isArray(exp.db.matrixCols)) ? exp.db.matrixCols : [];
-    const legacy = (typeof POWER_INTERACTION_MATRIX !== 'undefined' && Array.isArray(POWER_INTERACTION_MATRIX)) ? POWER_INTERACTION_MATRIX : [];
-    return { expCols, expMatrix, legacy };
   }
 
   // ---------- REGISTER 5 INDEPENDENT BUILT-IN PROVIDERS ----------
@@ -1640,12 +1525,12 @@ function fullRereadIntegration() {
 
   registerProvider({
     id: 'techniques_styles',
-    label: 'Técnicas, Passivas & Motor de Combate',
+    label: 'Técnicas & Passivas',
     shortLabel: 'Técnicas & Passivas',
     domainType: 'Execução Tática & Regras de Resolução',
     energySource: 'Multisistema (conforme origem)',
     schemaFields: ['id', 'kind', 'name', 'group', 'cost', 'limit', 'desc'],
-    rulesSummary: 'Separa passivas (efeito contínuo), técnicas ativas (ação tática) e regras do motor de combate (50 módulos).',
+    rulesSummary: 'Separa passivas (efeito contínuo), técnicas ativas (ação tática) e os sistemas que as sustentam.',
     filterALabel: 'Natureza',
     filterBLabel: 'Grupo',
     isBuiltIn: true,
@@ -1656,12 +1541,9 @@ function fullRereadIntegration() {
       (db.techniques || []).forEach((t, i) => out.push(Object.assign({ id: t.id || ('TEC-' + (i + 1)), kind: 'Técnica Ativa', group: t.system || t.type || 'Combate' }, t)));
       (db.passives || []).forEach((p, i) => out.push(Object.assign({ id: p.id || ('PAS-' + (i + 1)), kind: 'Passiva', group: p.system || p.category || 'Atributo' }, p)));
       (db.powerSystems || []).forEach((s, i) => out.push(Object.assign({ id: s.id || ('SYS-' + (i + 1)), kind: 'Sistema', group: s.origin || 'Base', desc: s.summary || s.desc || '' }, s)));
-      ((typeof POWER_ENGINE_50 !== 'undefined' && Array.isArray(POWER_ENGINE_50)) ? POWER_ENGINE_50 : []).forEach(e => {
-        out.push({ id: 'PE-' + String(e.id).padStart(2, '0'), kind: 'Motor de Combate', name: e.name, group: e.group || 'Resolução', desc: e.desc || '', cost: 'Automático na cena', limit: 'Submetido às travas canônicas' });
-      });
       return out;
     },
-    getFilterAOptions: () => ['Todos', 'Técnica Ativa', 'Passiva', 'Sistema', 'Motor de Combate'],
+    getFilterAOptions: () => ['Todos', 'Técnica Ativa', 'Passiva', 'Sistema'],
     getFilterBOptions: () => ['Todos'],
     matchFilterA: (r, val) => val === 'Todos' || norm(r.kind) === norm(val),
     matchFilterB: () => true,
@@ -1757,26 +1639,11 @@ function fullRereadIntegration() {
 
   function renderOverviewHtml(list) {
     const totalRecords = list.reduce((sum, p) => sum + p.count, 0);
-    const matrix = getRelationshipMatrix();
-    const matrixRows = matrix.expMatrix.map(row => {
-      if (Array.isArray(row)) {
-        return '<tr>' + row.map(cell => '<td>' + escHtml(cell) + '</td>').join('') + '</tr>';
-      }
-      const sysName = row.system || row.name || row.from || '-';
-      const detail = row.vs || row.summary || row.effect || row.rule || JSON.stringify(row);
-      return '<tr><td class="font-semibold text-amber-200 whitespace-nowrap">' + escHtml(sysName) + '</td><td>' + escHtml(detail) + '</td></tr>';
-    }).join('');
-    const legacyRows = matrix.legacy.map(m =>
-      '<tr><td class="font-semibold text-slate-100 whitespace-nowrap">' + escHtml(m.a || m.pair || m.from || '-') + '</td>' +
-      '<td class="text-sky-300 whitespace-nowrap">' + escHtml(m.b || m.vs || m.to || '') + '</td>' +
-      '<td class="text-slate-300">' + escHtml(m.rule || m.effect || m.desc || '') + '</td></tr>'
-    ).join('');
-
     return '' +
       '<div class="uvp-pwr-kpi-strip">' +
         '<div class="uvp-pwr-kpi"><div class="uvp-pwr-kpi-label">Sistemas Independentes</div><div class="uvp-pwr-kpi-value">' + list.length + '</div></div>' +
         '<div class="uvp-pwr-kpi"><div class="uvp-pwr-kpi-label">Registros Totais</div><div class="uvp-pwr-kpi-value">' + totalRecords.toLocaleString('pt-BR') + '</div></div>' +
-        '<div class="uvp-pwr-kpi"><div class="uvp-pwr-kpi-label">Regras de Anulação</div><div class="uvp-pwr-kpi-value">' + (matrix.expMatrix.length + matrix.legacy.length) + '</div></div>' +
+        '<div class="uvp-pwr-kpi"><div class="uvp-pwr-kpi-label">Naturezas de Energia</div><div class="uvp-pwr-kpi-value">' + Object.keys(POWER_NATURES).length + '</div></div>' +
         '<div class="uvp-pwr-kpi"><div class="uvp-pwr-kpi-label">Contrato Plugável</div><div class="uvp-pwr-kpi-value text-emerald-400">Ativo</div></div>' +
       '</div>' +
       '<div class="space-y-2">' +
@@ -1796,12 +1663,7 @@ function fullRereadIntegration() {
           ).join('') +
         '</div>' +
       '</div>' +
-      '<div class="uvp-pwr-card space-y-2 overflow-x-auto">' +
-        '<h3 class="font-display text-base font-bold text-slate-100">Matriz de Relações, Anulações e Contrapesos</h3>' +
-        '<p class="text-xs text-slate-400">Preserva integralmente as regras estabelecidas entre sistemas (nenhuma relação inventada).</p>' +
-        (legacyRows ? '<table class="uvp-pwr-table"><thead><tr><th>Sistema A</th><th>Sistema B / Contrapeso</th><th>Regra de Interação</th></tr></thead><tbody>' + legacyRows + '</tbody></table>' : '') +
-        (matrixRows ? '<div class="pt-3 border-t border-slate-800/70"><table class="uvp-pwr-table"><thead><tr>' + (matrix.expCols.length ? matrix.expCols.map(c => '<th>' + escHtml(c) + '</th>').join('') : '<th>Sistema</th><th>Regra / Anulação</th>') + '</tr></thead><tbody>' + matrixRows + '</tbody></table></div>' : '') +
-      '</div>';
+      '<div class="uvp-pwr-card">' + interactionRulesHtml() + '</div>';
   }
 
   function renderHub(targetEl) {
@@ -1902,12 +1764,8 @@ function fullRereadIntegration() {
 
   window.UVP_POWER_REGISTRY = Object.freeze({
     version: '1.0.0',
-    registerProvider,
-    unregisterProvider,
     listProviders,
     getProvider,
-    searchAll,
-    getRelationshipMatrix,
     renderHub
   });
 })();

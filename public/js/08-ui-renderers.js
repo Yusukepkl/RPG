@@ -125,6 +125,36 @@ function worstGenerationCrewHtml(sc, mine) {
 }
 
 /** A Pior Geração: o bando do capitão (quando entra), os bandos jovens e os nomes já famosos no mundo. */
+/**
+ * Quem afeta quem, na ficha de poderes, no códex e no registro: a mesma regra que o combate aplica
+ * (UVP_POWER_ENGINE.describeInteractionRules). Só texto; os valores ficam no motor.
+ */
+function interactionRulesHtml() {
+  const rules = window.UVP_POWER_ENGINE.describeInteractionRules();
+  const card = (title, lines) => `
+    <div class="dossier-card p-3 space-y-1">
+      <strong class="text-amber-200">${esc(title)}</strong>
+      ${lines.map(l => `<div class="text-[11px] text-slate-300">${l[0] ? `<strong class="text-slate-200">${esc(l[0])}:</strong> ` : ''}${esc(l[1])}</div>`).join('')}
+    </div>`;
+  return `
+    <div class="regras-de-interacao space-y-3 text-xs">
+      <div>
+        <h3 class="font-display text-base font-bold text-slate-100">Quem afeta quem</h3>
+        <p class="text-[11px] text-slate-400">${esc(rules.principle)}</p>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-2">
+        ${rules.rows.map(r => card(r.system, [['Natureza', r.nature], ['Não toca', r.doesNotAffect], ['Fraqueza', r.weakness]])).join('')}
+      </div>
+      <details class="dossier-card p-3">
+        <summary class="cursor-pointer text-slate-200">Corpos especiais e o que corta cada poder</summary>
+        <div class="grid md:grid-cols-2 gap-2 pt-2">
+          ${Object.keys(rules.bodies).map(k => card(rules.bodies[k].label, [['', rules.bodies[k].note]])).join('')}
+          ${Object.keys(rules.nullifiers).map(k => card(rules.nullifiers[k].label, [['', rules.nullifiers[k].note]])).join('')}
+        </div>
+      </details>
+    </div>`;
+}
+
 function renderWorstGenerationCard() {
   const wg = window.UVP_ARCS.worstGeneration();
   const total = wg.crews.length + (wg.player ? 1 : 0);
@@ -804,6 +834,20 @@ function strawHatPanelHtml() {
     </div>`;
 }
 
+/** Situação do capitão com os assentos do mundo: convite, pacto e ordem, ou trono. Só leitura. */
+function playerSeatHtml() {
+  const LW = window.UVP_LIVING_WORLD;
+  if (!LW || typeof LW.factionsView !== 'function') return '';
+  const s = LW.factionsView().seats;
+  const days = (n) => n === 0 ? 'hoje' : `${n} dia${n === 1 ? '' : 's'}`;
+  let text = '';
+  if (s.emperorSeat) text = 'O capitão é um dos quatro Imperadores.';
+  else if (s.status === 'convite') text = `O Governo ofereceu o assento ${s.seat}. A carta espera resposta em qualquer porto (${days(s.offerDays)}).`;
+  else if (s.status === 'pacto') text = s.order ? `Ordem do Governo: caçar ${s.order.name}, ${s.order.region} (${days(s.order.days)}).` : 'Pacto em vigor. Os cartazes do bando estão suspensos, e nenhuma ordem chegou.';
+  else if (s.burned) text = 'O pacto com o Governo acabou, e ele não oferece duas vezes.';
+  return text ? `<div id="mundo-assento-do-capitao" class="p-2 rounded bg-sky-950/40 border border-sky-500/35 text-[11px] text-sky-100">${esc(text)}</div>` : '';
+}
+
 /**
  * Painel das facções do mundo vivo (Pacote V): meta, próximo passo, calor, como veem o bando e o último
  * movimento. Só leitura de UVP_LIVING_WORLD.
@@ -907,22 +951,7 @@ function renderMundo() {
     </div>
 
     <div class="card p-4 space-y-3 border-violet-500/40">
-      <div class="flex flex-wrap items-center justify-between gap-2">
-        <div>
-          <h3 class="font-display text-base font-bold text-violet-200">Interação de Poderes (nenhum poder anula todos os outros)</h3>
-          <p class="text-[11px] text-slate-400">O efeito de um golpe depende da <strong>natureza da energia</strong>: espírito fere maldição, força da natureza não. Cada anulação é específica (Kairouseki só desliga fruta, Anti-Magia só corta magia).</p>
-        </div>
-        <span class="pill bg-violet-500/20 text-violet-200">Regra aplicada no combate</span>
-      </div>
-      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-2 text-xs">
-        ${POWER_INTERACTION_MATRIX.map(p => `
-          <div class="dossier-card p-3 space-y-1">
-            <strong class="text-amber-200">${esc(p.system)}</strong>
-            <div class="text-[10px] text-emerald-200"><strong>Afeta:</strong> ${esc(p.affects)}</div>
-            <div class="text-[10px] text-slate-300"><strong>Limite:</strong> ${esc(p.limits)}</div>
-          </div>
-        `).join('')}
-      </div>
+      ${interactionRulesHtml()}
     </div>
 
     ${renderWorstGenerationCard()}
@@ -1038,10 +1067,11 @@ function renderMundo() {
     <div class="grid lg:grid-cols-3 gap-4">
       <div class="card p-4 space-y-2 lg:col-span-2">
         <div class="flex items-center justify-between">
-          <div class="p-2 rounded bg-slate-950/80 border border-amber-500/30 text-[10px] text-slate-300 mb-1"><strong class="text-amber-200">Regra de Soberania (Travada):</strong> nenhuma tripulação (nem a sua) pode duelar ou assumir cargo à distância. <strong>Yonkou</strong> exige proximidade + vitória na história. <strong>Shichibukai</strong> exige <strong>convite oficial da Marinha</strong> (feitos, fama e poder).</div>
-          <h3 class="text-xs font-bold uppercase tracking-wider text-amber-300">Sistema Shichibukai (7 assentos)</h3>
+          <div class="p-2 rounded bg-slate-950/80 border border-amber-500/30 text-[10px] text-slate-300 mb-1"><strong class="text-amber-200">Cargo não se pega à distância.</strong> O trono de um <strong>Yonkou</strong> muda para quem o vence de perto. O assento de <strong>Shichibukai</strong> vem por <strong>convite do Governo</strong>, para quem tem feitos, fama e poder depois do arco 5.</div>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-amber-300">Shichibukai (7 assentos)</h3>
           <span class="text-[10px] text-amber-300/90">Cargos mudam sozinhos · aviso via Jornal ou proximidade</span>
         </div>
+        ${playerSeatHtml()}
         <div class="grid sm:grid-cols-2 gap-2 text-xs">
           ${(state.shichibukai || []).map(sh => `
             <div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 flex items-center justify-between gap-2">
@@ -1049,7 +1079,7 @@ function renderMundo() {
                 <div class="font-bold text-slate-100 truncate">#${sh.seat} ${esc(sh.name)}</div>
                 <div class="text-[10px] text-slate-400">${esc(sh.origin)} · ${esc(sh.note)}</div>
               </div>
-              <span class="pill shrink-0 !py-0.5 !px-2 !text-[9px] ${sh.status === 'vago' ? 'bg-slate-800 border-amber-400/40 text-amber-200' : 'bg-slate-900 border-slate-700 text-slate-300'}" title="Somente mediante convite oficial da Marinha (feitos, fama e poder) e coerência com a história">${sh.status === 'vago' ? 'Vago · Convite da Marinha' : 'Ativo · Somente Leitura'}</span>
+              <span class="pill shrink-0 !py-0.5 !px-2 !text-[9px] ${sh.status === 'vago' ? 'bg-slate-800 border-amber-400/40 text-amber-200' : 'bg-slate-900 border-slate-700 text-slate-300'}">${sh.status === 'vago' ? 'Vago' : sh.origin === 'Jogador' ? 'Capitão' : 'Ocupado'}</span>
             </div>
           `).join('')}
         </div>
@@ -1062,7 +1092,7 @@ function renderMundo() {
             ${(state.yonkou || []).map(y => `
               <div class="p-2 rounded bg-slate-900 border border-slate-800 flex items-center justify-between gap-2">
                 <div class="min-w-0"><div class="font-bold text-rose-100 truncate">${esc(y.name)}</div><div class="text-[10px] text-slate-400">${esc(y.territory)} · P${y.power} · <span class="${y.status === 'em disputa' ? 'text-amber-300' : 'text-emerald-300'}">${esc(y.status || 'ativo')}</span></div></div>
-                <span class="pill shrink-0 !py-0.5 !px-2 !text-[9px] bg-slate-900 border-rose-500/35 text-rose-200" title="Nenhum duelista ou tripulação pode assumir posto sem encontro próximo, vitória real e respeito à história">Encontro próximo + vitória</span>
+                <span class="pill shrink-0 !py-0.5 !px-2 !text-[9px] bg-slate-900 border-rose-500/35 text-rose-200">${y.origin === 'Jogador' ? 'Capitão' : 'Cai em luta'}</span>
               </div>
             `).join('')}
           </div>
@@ -2310,13 +2340,6 @@ function renderMecanicas() {
   if (typeof window !== 'undefined') {
     if (window.UVP_UNIFIED_PANELS && typeof window.UVP_UNIFIED_PANELS.renderMecanicas === 'function') {
       window.UVP_UNIFIED_PANELS.renderMecanicas(el);
-    } else {
-      if (window.UVP_SYSTEMIC_ENGINES && typeof window.UVP_SYSTEMIC_ENGINES.renderDashboardPanel === 'function') {
-        window.UVP_SYSTEMIC_ENGINES.renderDashboardPanel(el);
-      }
-      if (window.UVP_ENGINES_V6 && typeof window.UVP_ENGINES_V6.renderMecanicasV6Panel === 'function') {
-        window.UVP_ENGINES_V6.renderMecanicasV6Panel(el);
-      }
     }
     if (window.UVP_RULES_AUTHORITY && typeof window.UVP_RULES_AUTHORITY.renderRulesAuthorityPanel === 'function') {
       window.UVP_RULES_AUTHORITY.renderRulesAuthorityPanel(el);
@@ -3040,12 +3063,18 @@ function renderLocalV2() {
       </div>
 
       ${(() => {
+        const words = (state.promises || []).filter(p => p && !p.done && p.npcId);
+        const wordsHtml = words.length ? `
+          <div id="local-palavra" class="card p-3 space-y-1.5 text-xs">
+            <h3 class="font-bold uppercase tracking-wider text-amber-300 text-[11px]">Palavra dada</h3>
+            ${words.map(p => `<div class="p-2 rounded bg-slate-900 border border-slate-800 text-slate-300">${esc(p.title.charAt(0).toUpperCase() + p.title.slice(1))}. <span class="${p.dueDay < state.worldDay ? 'text-rose-300' : 'text-slate-400'} tabular-nums">Até o dia ${p.dueDay}</span></div>`).join('')}
+          </div>` : '';
         const hooks = ((state.proceduralWorld && state.proceduralWorld.islandHooks) || []).filter(h => h.islandCode === m.code).slice(0, 4);
-        return hooks.length ? `
+        return wordsHtml + (hooks.length ? `
           <div id="local-historias" class="card p-3 space-y-1.5 text-xs">
             <h3 class="font-bold uppercase tracking-wider text-amber-300 text-[11px]">O que o bando descobriu andando por aqui</h3>
             ${hooks.map(h => `<div class="p-2 rounded bg-slate-900 border border-slate-800 text-slate-300">${esc(h.text)} <span class="text-[10px] text-slate-500 tabular-nums">Dia ${h.generatedDay}</span></div>`).join('')}
-          </div>` : '';
+          </div>` : '');
       })()}
 
       ${(() => {
@@ -4049,8 +4078,8 @@ function renderJogarExperienceOverlay(el) {
 
   const isl = state.currentIsland || (typeof ALL_ISLANDS !== 'undefined' ? ALL_ISLANDS[0] : { name: 'East Blue', sea: 'East Blue', code: 'ISL-1' });
   const m = typeof enrichIslandMetadata === 'function' ? enrichIslandMetadata(isl) : isl;
-  const pend = typeof getPendingLivingWorldSummary === 'function' ? getPendingLivingWorldSummary() : { promisesOpen: 0, moralDebts: 0, prisoners: 0, delayed: 0 };
-  const pendTotal = pend.promisesOpen + pend.moralDebts + pend.delayed;
+  const pend = typeof getPendingLivingWorldSummary === 'function' ? getPendingLivingWorldSummary() : { promisesOpen: 0, prisoners: 0, delayed: 0 };
+  const pendTotal = pend.promisesOpen + pend.delayed;
   const recap = typeof getPreviousEpisodeRecap === 'function' ? getPreviousEpisodeRecap() : '';
   const sensory = typeof composeSensoryOpening === 'function' ? composeSensoryOpening(m, state.weather || 'Céu aberto', 14) : '';
 
@@ -4134,7 +4163,7 @@ function updateCinematicProgressBar() {
 function getReadinessQuickSummary() {
   const isl = state.currentIsland || (typeof ALL_ISLANDS !== 'undefined' ? ALL_ISLANDS[0] : { name: 'East Blue' });
   const m = typeof enrichIslandMetadata === 'function' ? enrichIslandMetadata(isl) : isl;
-  const pend = typeof getPendingLivingWorldSummary === 'function' ? getPendingLivingWorldSummary() : { promisesOpen: 0, moralDebts: 0, prisoners: 0, delayed: 0 };
+  const pend = typeof getPendingLivingWorldSummary === 'function' ? getPendingLivingWorldSummary() : { promisesOpen: 0, prisoners: 0, delayed: 0 };
   return {
     day: state.worldDay || 1,
     scene: state.meta.sceneNumber || 0,
@@ -4144,7 +4173,7 @@ function getReadinessQuickSummary() {
     supplies: state.meta.supplies || 100,
     berries: state.meta.berries || 0,
     prisoners: (state.prisonersList || []).length,
-    pending: pend.promisesOpen + pend.moralDebts + pend.delayed
+    pending: pend.promisesOpen + pend.delayed
   };
 }
 

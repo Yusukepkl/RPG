@@ -370,7 +370,7 @@ const NARRATIVE_CONTRACT_LOCKS = Object.freeze({
   window.UVP_AUDIO = Object.freeze({
     DEFAULTS, TUNING, PRESETS, EFFECTS, EVENT_EFFECT,
     presetFor, mixFor, gainsFor, getSettings, getContext, unlock, voiceDestination, setDucking,
-    syncFromWorld, playEffect, setEnabled, toggleMute, setMasterVolume, setBusVolume, listen,
+    syncFromWorld, playEffect, toggleMute, setMasterVolume, setBusVolume, listen,
     isDucking: () => ducking
   });
 })();

@@ -5,7 +5,6 @@
 
   const MAX_TX_HISTORY = 120;
   const MAX_EVENT_HISTORY = 200;
-  const MAX_SNAPSHOTS = 16;
   const MAX_CAUSAL_NODES = 250;
   const MAX_BUS_DEPTH = 8;
 
@@ -55,7 +54,6 @@
         seqNode: 0,
         transactions: [],
         idempotencyMap: {},
-        snapshots: [],
         causalityGraph: {
           nodes: {},
           order: [],
@@ -72,7 +70,7 @@
     const ti = state.txInfra;
     if (!Array.isArray(ti.transactions)) ti.transactions = [];
     if (!ti.idempotencyMap || typeof ti.idempotencyMap !== 'object') ti.idempotencyMap = {};
-    if (!Array.isArray(ti.snapshots)) ti.snapshots = [];
+    delete ti.snapshots; // saves antigos: cópias que nenhuma tela restaurava
     if (!ti.causalityGraph || typeof ti.causalityGraph !== 'object') {
       ti.causalityGraph = { nodes: {}, order: [], pending: [], failed: [] };
     }
@@ -376,13 +374,10 @@
   window.UVP_EVENT_BUS = Object.freeze({
     version: '5.1.0',
     on,
-    subscribe: on,
     off,
     emit,
     types: UVP_EVENT_TYPES,
     aliases: UVP_EVENT_ALIASES,
-    /** Ouvintes registrados agora, por tipo (nomes dos motores), para conferir com o catálogo. */
-    listenerEngines: (type) => (listeners.get(UVP_EVENT_ALIASES[type] || type) || []).map(e => e.engine),
     getHistory: () => { const ti = ensureInfraState(); return ti ? ti.eventLog.slice() : []; },
     getStats: getBusStats
   });
@@ -405,42 +400,6 @@
   const activeTxLockResources = new Set();
   const activeTxStack = [];
   let nestedJoinCount = 0;
-
-  function createSnapshot(label) {
-    const ti = ensureInfraState();
-    if (!ti || typeof state === 'undefined' || !state) return null;
-    const snapCopy = safeClone(state);
-    if (!snapCopy) return null;
-    // Strip embedded snapshots inside snapshot to avoid exponential growth
-    if (snapCopy.txInfra && Array.isArray(snapCopy.txInfra.snapshots)) {
-      snapCopy.txInfra.snapshots = [];
-    }
-    const snap = {
-      id: 'SNAP-' + Date.now() + '-' + (ti.snapshots.length + 1),
-      label: String(label || 'Snapshot manual'),
-      day: currentDay(),
-      txVersion: state._uvpTxVersion || 1,
-      createdAt: new Date().toISOString(),
-      data: snapCopy
-    };
-    ti.snapshots.unshift(snap);
-    if (ti.snapshots.length > MAX_SNAPSHOTS) ti.snapshots.length = MAX_SNAPSHOTS;
-    return { id: snap.id, label: snap.label, day: snap.day, txVersion: snap.txVersion };
-  }
-
-  function restoreSnapshot(snapId) {
-    const ti = ensureInfraState();
-    if (!ti) return { ok: false, error: 'Infraestrutura indisponível' };
-    const snap = ti.snapshots.find(s => s.id === snapId);
-    if (!snap || !snap.data) return { ok: false, error: 'Snapshot não encontrado: ' + snapId };
-    const keptSnapshots = ti.snapshots.slice();
-    const cloned = safeClone(snap.data);
-    if (!cloned) return { ok: false, error: 'Falha ao clonar snapshot' };
-    applySnapshotInPlace(state, cloned);
-    ensureInfraState().snapshots = keptSnapshots;
-    safePersistStrict();
-    return { ok: true, restoredId: snapId, day: currentDay(), txVersion: state._uvpTxVersion };
-  }
 
   let derivedTxCount = 0;
   function runTransaction(spec) {
@@ -522,8 +481,6 @@
     if (!beforeSnapshot) {
       return { ok: false, status: 'FAILED', txId, error: 'SNAPSHOT_CLONE_FAILED' };
     }
-    // Keep snapshots shallow inside rollback buffer
-    if (beforeSnapshot.txInfra) beforeSnapshot.txInfra.snapshots = [];
 
     const txCorrId = correlationId || ('CORR-' + txId);
     const txLog = {
@@ -547,7 +504,6 @@
     if (idemKey) activeTxKeys.add(idemKey);
     resources.forEach(r => activeTxLockResources.add(r));
 
-    const keptSnapshots = ti.snapshots.slice();
     const keptTransactions = ti.transactions.slice();
     const pendingEvents = [];
     const stackFrame = { txId, correlationId: txCorrId, engines, pendingEvents };
@@ -622,7 +578,6 @@
       // ATOMIC ROLLBACK
       applySnapshotInPlace(state, beforeSnapshot);
       const tiAfter = ensureInfraState();
-      tiAfter.snapshots = keptSnapshots;
       tiAfter.transactions = keptTransactions;
 
       let compensated = false;
@@ -670,7 +625,6 @@
       total: txs.length,
       committed: txs.filter(t => t.status === 'COMMITTED').length,
       rolledBack: txs.filter(t => t.status === 'ROLLED_BACK').length,
-      snapshots: ti ? ti.snapshots.length : 0,
       nestedJoins: nestedJoinCount,
       activeDepth: activeTxStack.length
     };
@@ -680,9 +634,6 @@
     version: '5.0.0',
     run: runTransaction,
     isInTransaction: () => activeTxStack.length > 0,
-    getActiveTxId: () => activeTxStack.length ? activeTxStack[activeTxStack.length - 1].txId : null,
-    createSnapshot,
-    restoreSnapshot,
     getHistory: () => { const ti = ensureInfraState(); return ti ? ti.transactions.slice() : []; },
     getStats: getTxStats
   });
@@ -976,7 +927,7 @@
           techniqueId: p.techniqueId || 'TEC-001',
           attackerSystem: p.attackerSystem || 'SYS-008',
           defenderSystem: p.defenderSystem || 'SYS-001',
-          cancelPower: Boolean(p.cancelPower),
+          defenderNullifier: p.defenderNullifier || null,
           naval: true
         });
         window.UVP_CRAFT_ENGINE.applyWear('hull', 6);
@@ -1000,21 +951,12 @@
   window.UVP_CAUSALITY_ENGINE = Object.freeze({
     version: '5.0.0',
     recordCause,
-    getNode: (id) => { const ti = ensureInfraState(); return ti ? (ti.causalityGraph.nodes[id] || null) : null; },
     getChain,
-    getByEntity: (entId) => {
-      const ti = ensureInfraState();
-      if (!ti) return [];
-      const key = String(entId || '').toUpperCase();
-      return Object.values(ti.causalityGraph.nodes).filter(n => n.entities.includes(key));
-    },
-    getPending: () => { const ti = ensureInfraState(); return ti ? ti.causalityGraph.pending.slice() : []; },
     verifyIntegrity,
     executeNpcDeath,
     executeIslandDestruction,
     executeSecretDiscovery,
     executeNavalAttack,
-    renderMesaCausalPanel
   });
 
   // ---------------------------------------------------------------------------
@@ -1549,41 +1491,6 @@
     });
   }
 
-  /**
-   * Põe um item no inventário do navio (o registro único; os materiais da forja são linhas dele
-   * e enginesV6.craft.inventory é só a vista código→quantidade, UVP_SLICES no módulo 01).
-   */
-  function addItemUnified(spec) {
-    if (typeof state === 'undefined' || !state || !spec) return { ok: false, msg: 'Item inválido' };
-    const id = String(spec.id || ('item-' + Date.now())).trim();
-    const label = String(spec.item || spec.name || id).trim();
-    const qty = Math.max(1, Number(spec.qty || 1));
-    const note = String(spec.note || 'Adquirido em campanha');
-    if (!Array.isArray(state.shipInventory)) state.shipInventory = [];
-    const existing = state.shipInventory.find(it => it && (String(it.id || '').toUpperCase() === id.toUpperCase() || String(it.item || '').toLowerCase() === label.toLowerCase()));
-    if (existing) existing.qty = Number(existing.qty || 0) + qty;
-    else state.shipInventory.push({ id, item: label, qty, note });
-    return { ok: true, id, item: label, qty };
-  }
-
-  /** Gasta um item do inventário do navio (registro único). */
-  function consumeItemUnified(idOrName, qtyToConsume) {
-    if (typeof state === 'undefined' || !state) return { ok: false, msg: 'Estado indisponível' };
-    const need = Math.max(1, Number(qtyToConsume || 1));
-    const raw = String(idOrName || '').trim();
-    const upper = raw.toUpperCase();
-    const lower = raw.toLowerCase();
-    const shipInv = Array.isArray(state.shipInventory) ? state.shipInventory : [];
-    const idx = shipInv.findIndex(it => it && (String(it.id || '').toUpperCase() === upper || String(it.item || '').toLowerCase() === lower));
-    const available = idx >= 0 ? Number(shipInv[idx].qty || 0) : 0;
-    if (available < need) {
-      return { ok: false, msg: 'Quantidade insuficiente de ' + raw + ' (disponível: ' + available + ', necessário: ' + need + ').' };
-    }
-    shipInv[idx].qty = available - need;
-    if (shipInv[idx].qty === 0) shipInv.splice(idx, 1);
-    return { ok: true, id: raw, remaining: available - need };
-  }
-
   function recoverLivingActorsOnNewDay(daysPassed) {
     return withSyncGuard(() => {
       const v6 = getV6Safe();
@@ -1684,16 +1591,9 @@
 
   window.UVP_WORLD_SYNC = Object.freeze({
     version: '5.1.0',
-    resolveLocMeta,
     isLocationDestroyed,
     isActorDead,
-    syncActorDeath,
-    syncIslandDestruction,
-    addItemUnified,
-    consumeItemUnified,
-    recoverLivingActorsOnNewDay,
     reconcileAll,
-    getReport: getWorldSyncReport
   });
 
   // ---------------------------------------------------------------------------
@@ -2149,37 +2049,6 @@
     return exec(null);
   }
 
-  function removeLocalPresence(locationKey, actorIdOrName) {
-    const key = String(locationKey || '').trim().toUpperCase();
-    const target = String(actorIdOrName || '').trim().toUpperCase();
-    if (!target) return { ok: false, msg: 'Ator inválido.' };
-    const exec = (tx) => {
-      const ps = ensurePresenceState();
-      if (!ps) return { ok: false };
-      let removed = 0;
-      const keys = key ? [key] : Object.keys(ps.byLocation);
-      keys.forEach(k => {
-        if (!Array.isArray(ps.byLocation[k])) return;
-        const before = ps.byLocation[k].length;
-        ps.byLocation[k] = ps.byLocation[k].filter(x => String(x.id || '').toUpperCase() !== target && String(x.name || '').trim().toUpperCase() !== target);
-        removed += (before - ps.byLocation[k].length);
-      });
-      ps.seaEncounters = ps.seaEncounters.filter(x => String(x.id || '').toUpperCase() !== target && String(x.name || '').trim().toUpperCase() !== target);
-      if (tx && removed > 0) tx.queueEvent('PRESENCE_REMOVED', { locationKey: key || 'ALL', actorId: target, removed }, { sourceEngine: 'UVP_LOCATION_PRESENCE_ENGINE' });
-      return { ok: true, removed };
-    };
-    if (window.UVP_TRANSACTION_ENGINE && typeof window.UVP_TRANSACTION_ENGINE.run === 'function') {
-      const txRes = window.UVP_TRANSACTION_ENGINE.run({
-        name: 'Remover presença local (' + target + ')',
-        engines: ['UVP_LOCATION_PRESENCE_ENGINE'],
-        resources: ['presence:' + (key || 'ALL')],
-        execute: exec
-      });
-      return txRes.ok ? txRes.result : { ok: false, msg: txRes.error };
-    }
-    return exec(null);
-  }
-
   function pruneInvalidPresences() {
     const ps = ensurePresenceState();
     if (!ps) return { pruned: 0 };
@@ -2263,12 +2132,9 @@
   window.UVP_LOCATION_PRESENCE_ENGINE = Object.freeze({
     version: '7.0.0',
     ensureState: ensurePresenceState,
-    resolveCurrentContext: resolveCurrentLocationContext,
     getPresenceSnapshot,
     registerLocalPresence,
     registerSeaEncounter,
-    removeLocalPresence,
-    pruneInvalidPresences,
     auditPresenceConsistency
   });
 
@@ -2585,33 +2451,6 @@
     });
   }
 
-  function getAppAtmosphere(tabName, opts) {
-    const s = (opts && opts.state) || (typeof state !== 'undefined' ? state : null);
-    const isl = (s && s.currentIsland) || (typeof ALL_ISLANDS !== 'undefined' && ALL_ISLANDS[0]) || { name: 'Enseada da Bruma Serena', sea: 'East Blue', culture: 'Corsários (One Piece)' };
-    const bg = buildStructuredBackground('island', isl, { forGm: false });
-    const weather = sanitizeBgStr((s && s.meta && s.meta.weather) || 'Brisa salgada');
-    return {
-      tab: String(tabName || 'jogar'),
-      sea: sanitizeBgStr(isl.sea || 'East Blue'),
-      islandName: sanitizeBgStr(isl.name || 'Ilha Inicial'),
-      weather,
-      popInspiration: bg.popInspiration,
-      motif: bg.atmospherePalette.motif,
-      accent: bg.atmospherePalette.accent,
-      tagline: `${bg.popInspiration} · ${isl.sea || 'East Blue'} · ${weather}`
-    };
-  }
-
-  function renderCompactBackgroundBadgeHtml(bg) {
-    if (!bg) return '';
-    return '<div class="mt-1.5 pt-1.5 border-t border-slate-800/80 space-y-0.5 text-[10px]">' +
-      '<div class="text-violet-300"><strong>Linhagem Pop/Oceano:</strong> ' + escHtml(bg.popInspiration) + '</div>' +
-      '<div class="text-slate-300"><strong>Origem:</strong> ' + escHtml(bg.origin) + '</div>' +
-      '<div class="text-amber-200/90"><strong>Marca:</strong> ' + escHtml(bg.signatureTrait) + '</div>' +
-      '<div class="text-sky-300/90"><strong>Gancho:</strong> ' + escHtml(bg.hook) + '</div>' +
-    '</div>';
-  }
-
   function auditBackgroundIntegrity() {
     const samples = [];
     if (typeof ALL_ISLANDS !== 'undefined' && ALL_ISLANDS.length) {
@@ -2657,10 +2496,7 @@
     getArchetypes: () => POP_ARCHETYPES_12,
     enrichEntity: buildStructuredBackground,
     getWorldOverviewBackground,
-    getAppAtmosphere,
-    renderCompactBackgroundBadgeHtml,
     auditBackgroundIntegrity,
-    clearCache: () => { _bgCache.clear(); return true; }
   });
 
   // ---------------------------------------------------------------------------
@@ -2717,11 +2553,6 @@
     return pw;
   }
 
-  const PROC_LOCAL_ROLES = Object.freeze([
-    'Estivador veterano', 'Ferreira de cais', 'Cartógrafo errante', 'Mercadora de especiarias',
-    'Ex-marinheiro aposentado', 'Vigia de farol', 'Selo-mestre itinerante', 'Alquimista de porto',
-    'Mensageiro de guilda', 'Curandeira local', 'Armeiro de beco', 'Cronista de taverna'
-  ]);
   const PROC_SEA_ENCOUNTERS = Object.freeze([
     { title: 'Corveta Corsária à Espreita', role: 'Corsários oportunistas', threat: 'Médio', kind: 'naval' },
     { title: 'Patrulha Costeira da Marinha', role: 'Inspeção de manifesto', threat: 'Médio-Alto', kind: 'marinha' },
@@ -4388,84 +4219,8 @@
     retrieveContextForScene,
     getStats: getVectorMemoryStats,
     auditIntegrity: auditVectorMemoryIntegrity,
-    markDirty: (reason) => { _vecStore.dirty = true; _vecStore.lastSyncReason = String(reason || 'dirty'); }
   });
 
   // ---------------------------------------------------------------------------
   // 5. PAINEL DE AUDITORIA CAUSAL & SAÚDE NA MESA DO MESTRE
-  // ---------------------------------------------------------------------------
-  function renderMesaCausalPanel(container) {
-    if (!container) return;
-    const ti = ensureInfraState();
-    if (!ti) return;
-    const health = getSystemHealthReport();
-    const recentTx = ti.transactions.slice(0, 6);
-    const recentNodes = ti.causalityGraph.order.slice(0, 6).map(id => ti.causalityGraph.nodes[id]).filter(Boolean);
-
-    let host = container.querySelector('#uvp-causal-audit-host');
-    if (!host) {
-      host = document.createElement('div');
-      host.id = 'uvp-causal-audit-host';
-      container.appendChild(host);
-    }
-
-    host.innerHTML =
-      '<div class="card p-4 mt-4 border-sky-500/40 space-y-3 text-xs">' +
-        '<div class="flex flex-wrap items-center justify-between gap-2">' +
-          '<div>' +
-            '<div class="text-[11px] text-sky-300/80">Infraestrutura P0 · Transações Atômicas · Grafo Causal · Event Bus</div>' +
-            '<h3 class="font-display text-sm font-semibold text-sky-200">Auditoria Causal e Integridade Global</h3>' +
-          '</div>' +
-          '<div class="flex flex-wrap gap-1.5">' +
-            '<button type="button" id="cau-btn-audit" class="px-2.5 py-1 rounded bg-sky-500/20 border border-sky-400/40 text-sky-200">Auditar grafo causal</button>' +
-            '<button type="button" id="cau-btn-attack" class="px-2.5 py-1 rounded bg-amber-500/20 border border-amber-400/40 text-amber-200">Testar cadeia naval</button>' +
-            '<button type="button" id="cau-btn-rollback" class="px-2.5 py-1 rounded bg-rose-500/20 border border-rose-400/40 text-rose-200">Testar rollback seguro</button>' +
-          '</div>' +
-        '</div>' +
-        '<div class="grid md:grid-cols-4 gap-2 text-[11px] tabular-nums">' +
-          '<div class="p-2 rounded bg-slate-950 border border-slate-800">Transações: <strong>' + health.txStats.committed + '</strong> OK · ' + health.txStats.rolledBack + ' revertidas (v' + health.txStats.txVersion + ')</div>' +
-          '<div class="p-2 rounded bg-slate-950 border border-slate-800">Event Bus: <strong>' + health.busStats.processed + '</strong> processados · ' + health.busStats.deduped + ' dedup</div>' +
-          '<div class="p-2 rounded bg-slate-950 border border-slate-800">Grafo causal: <strong>' + health.causality.nodeCount + '</strong> nós · ' + (health.causality.ok ? 'íntegro' : 'alerta') + '</div>' +
-          '<div class="p-2 rounded bg-slate-950 border border-slate-800">Códex único: <strong>' + health.codex.uniqueIds + '/' + health.codex.totalEntries + '</strong> · ' + health.codex.brokenRefsCount + ' refs órfãs</div>' +
-        '</div>' +
-        '<div class="grid md:grid-cols-2 gap-3">' +
-          '<div class="p-3 rounded bg-slate-950 border border-slate-800 space-y-1 max-h-44 overflow-y-auto scroll-thin">' +
-            '<div class="font-semibold text-slate-200 mb-1">Histórico de transações</div>' +
-            (recentTx.length
-              ? recentTx.map(t => '<div class="text-[11px] text-slate-300"><strong>' + escHtml(t.id) + '</strong> · ' + escHtml(t.status) + ' · ' + escHtml(t.name) + '</div>').join('')
-              : '<div class="text-[11px] text-slate-500">Nenhuma transação registrada nesta sessão.</div>') +
-          '</div>' +
-          '<div class="p-3 rounded bg-slate-950 border border-slate-800 space-y-1 max-h-44 overflow-y-auto scroll-thin">' +
-            '<div class="font-semibold text-slate-200 mb-1">Cadeias causais recentes</div>' +
-            (recentNodes.length
-              ? recentNodes.map(n => '<div class="text-[11px] text-slate-300"><strong>' + escHtml(n.id) + '</strong> (Dia ' + n.worldDay + ') · ' + escHtml(n.label) + (n.parentId ? ' ← ' + escHtml(n.parentId) : '') + '</div>').join('')
-              : '<div class="text-[11px] text-slate-500">Nenhuma cadeia causal registrada ainda.</div>') +
-          '</div>' +
-        '</div>' +
-      '</div>';
-
-    const bAudit = host.querySelector('#cau-btn-audit');
-    const bAtk = host.querySelector('#cau-btn-attack');
-    const bRb = host.querySelector('#cau-btn-rollback');
-    if (bAudit) bAudit.onclick = () => {
-      const rep = verifyIntegrity();
-      safeToast('Grafo causal: ' + rep.nodeCount + ' nós · ' + (rep.ok ? 'sem contradições.' : rep.issues.join(', ')), rep.ok ? 'ok' : 'err');
-      renderMesaCausalPanel(container);
-    };
-    if (bAtk) bAtk.onclick = () => {
-      const r = executeNavalAttack({ orgId: 'ORG-001', locId: 'LOC-002' });
-      safeToast(r.ok ? ('Cadeia naval confirmada (' + r.txId + ').') : ('Revertida: ' + r.error), r.ok ? 'ok' : 'err');
-      renderMesaCausalPanel(container);
-    };
-    if (bRb) bRb.onclick = () => {
-      const b0 = state.meta.berries;
-      const r = runTransaction({
-        name: 'Teste controlado de rollback',
-        engines: ['UVP_TRANSACTION_ENGINE'],
-        execute: () => { state.meta.berries = 0; throw new Error('Falha simulada para validar rollback'); }
-      });
-      safeToast('Rollback ' + (r.rolledBack && state.meta.berries === b0 ? 'comprovado — saldo preservado.' : 'com divergência.'), r.rolledBack ? 'ok' : 'err');
-      renderMesaCausalPanel(container);
-    };
-  }
 })();

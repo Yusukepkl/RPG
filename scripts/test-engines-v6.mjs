@@ -122,7 +122,7 @@ check('P0 UVP_COMBAT_RESOLVER preserves physical damage when cancelling mana/flu
     techniqueId: 'TEC-001',
     attackerSystem: 'SYS-005',
     defenderSystem: 'SYS-001',
-    cancelPower: true
+    defenderNullifier: 'anti_magia'
   });
   assert.equal(turn.ok, true);
   assert.equal(turn.result.sourceCancelled, true);
@@ -198,9 +198,6 @@ check('P2 UVP_ECON_ENGINE links multipliers, EVT-004 +25%, ORG-001 insurance & I
 
 // 7. P2 UVP_CRAFT_ENGINE
 check('P2 UVP_CRAFT_ENGINE enforces wear, multicultural recipe & ITEM-001 1/1 lock', () => {
-  const dup = sandbox.window.UVP_CRAFT_ENGINE.attemptDuplicateGauntlet();
-  assert.equal(dup.ok, false);
-  assert.equal(dup.blockedByLock, true);
   const skip = sandbox.window.UVP_CRAFT_ENGINE.evolveGauntlet1of1(4);
   assert.equal(skip.ok, false);
   assert.equal(skip.blockedByLock, true);

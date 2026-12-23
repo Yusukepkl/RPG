@@ -113,7 +113,7 @@ t('02. Todos os 9 motores e UVP_SYSTEMIC_ENGINES executam via núcleo transacion
   const cause0 = sb.window.UVP_CAUSALITY_ENGINE.verifyIntegrity().nodeCount;
 
   assert.equal(sb.window.UVP_WORLD_SIM.advanceDays(1, 'bloco2-test').ok, true);
-  assert.equal(sb.window.UVP_COMBAT_RESOLVER.resolveTurn({ attackerId: 'PLAYER', defenderId: 'NPC-004', techniqueId: 'TEC-001', attackerSystem: 'SYS-005', defenderSystem: 'SYS-001', cancelPower: true }).ok, true);
+  assert.equal(sb.window.UVP_COMBAT_RESOLVER.resolveTurn({ attackerId: 'PLAYER', defenderId: 'NPC-004', techniqueId: 'TEC-001', attackerSystem: 'SYS-005', defenderSystem: 'SYS-001', defenderNullifier: 'anti_magia' }).ok, true);
   assert.equal(sb.window.UVP_MYSTERY_ENGINE.collectClue('MYS-001', 'Eco de bronze no píer', 'bloco2').ok, true);
   const soc = sb.window.UVP_SOCIAL_MEMORY.logSocialEvent({ kind: 'favor', actorId: 'NPC-001', locationId: 'LOC-001', witnessed: true, note: 'Ajuda no cais' });
   assert.equal(soc.ok, true);
@@ -162,8 +162,8 @@ t('04. Rejeições de regra sofrem rollback limpo preservando códigos e flags o
   assert.equal(lastRb.lifecycle, 'REJEITADA');
 });
 
-t('05. Passo do mundo V3 (antigo UVP_CAUSAL_BUS) deduplica tick repetido e ouve o barramento único', () => {
-  assert.equal(sb.window.UVP_CAUSAL_BUS, sb.window.UVP_WORLD_STEP_V3, 'nome antigo deve ser apelido do passo V3');
+t('05. Passo do mundo V3 deduplica tick repetido e ouve o barramento único', () => {
+  assert.equal(sb.window.UVP_CAUSAL_BUS, undefined, 'o nome antigo saiu: o passo V3 tem um nome só');
   const r1 = sb.window.UVP_WORLD_STEP_V3.stepCausalWorldV3('pulse', null);
   assert.equal(r1.ok, true);
   const r2 = sb.window.UVP_WORLD_STEP_V3.stepCausalWorldV3('pulse', null);
@@ -187,7 +187,7 @@ t('06. Cadeia combinada comércio -> viagem -> combate -> reparo mantém integri
   }
   assert.equal(v.voyage.active, null);
   assert.equal(v.voyage.currentLocId, 'LOC-002');
-  assert.equal(sb.window.UVP_COMBAT_RESOLVER.resolveTurn({ attackerId: 'PLAYER', defenderId: 'NPC-004', techniqueId: 'TEC-001', cancelPower: true }).ok, true);
+  assert.equal(sb.window.UVP_COMBAT_RESOLVER.resolveTurn({ attackerId: 'PLAYER', defenderId: 'NPC-004', techniqueId: 'TEC-001', defenderNullifier: 'anti_magia' }).ok, true);
   assert.equal(sb.window.UVP_SYSTEMIC_ENGINES.executeNavalAction('repair').ok, true);
   assert.ok(v.craft.wear.hull >= Math.min(100, hullStart - 20));
   const afterGraph = sb.window.UVP_CAUSALITY_ENGINE.verifyIntegrity();

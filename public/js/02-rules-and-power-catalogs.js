@@ -591,27 +591,6 @@ const FRUITS_CATALOG = [
 ];
 
 /**
- * Resumo legível de quem afeta quem, mostrado na aba de poderes (08) e no registro (04).
- * A regra que vale no combate é POWER_NATURE_MATRIX + POWER_BODY_RULES + POWER_NULLIFIERS
- * (fim deste arquivo), aplicada por UVP_POWER_ENGINE.resolveInteraction (11).
- * Nenhum poder anula todos os outros; cada anulação é específica.
- */
-const POWER_INTERACTION_MATRIX = [
-  { system: 'Haki (espírito)', affects: 'Toca Logias intangíveis e fere maldições com força extra (x1,25).', limits: 'Não desliga frutas nem magia; Alquimia e matéria resistem em parte.' },
-  { system: 'Reiatsu (espírito)', affects: 'Pressão espiritual: toca Logias e corta maldições com força extra.', limits: 'Não anula outros poderes; perde força contra matéria transmutada.' },
-  { system: 'Akuma no Mi', affects: 'Logia (natureza) fica intangível; Paramecia molda matéria; Zoan muda o corpo.', limits: 'Kairouseki desliga a fruta. Matéria não fere maldição; Logia só é tocada por espírito ou pelo elemento que vence o seu.' },
-  { system: 'Chakra (natureza)', affects: 'Elementos em ciclo: fogo vence vento, vento vence raio, raio vence terra, terra vence água, água vence fogo.', limits: 'Força da natureza: não fere maldições. Selos Shinobi suprimem chakra e maldição.' },
-  { system: 'Energia Amaldiçoada (maldição)', affects: 'Fere maldições e corpos vivos com força extra (biológico x1,25).', limits: 'Selo Vinculante e Selo Shinobi suprimem; espírito a fere com força extra.' },
-  { system: 'Mana (arcano)', affects: 'Feitiços versáteis; fere maldições pela metade.', limits: 'Anti-Magia corta qualquer poder arcano.' },
-  { system: 'Nen, Respiração e Ki (vital)', affects: 'Força vital: fere maldições pela metade e toca corpos amaldiçoados.', limits: 'Zetsu e Selo Vinculante cortam o Nen; não tocam Logia sem o elemento certo.' },
-  { system: 'Alquimia (matéria)', affects: 'Transmuta o ambiente, conserta casco e arma.', limits: 'Não fere maldição e enfraquece contra espírito (x0,75).' },
-  { system: 'Ferro Negro (físico)', affects: 'Aço e técnica bruta contra corpos comuns.', limits: 'Não fere maldição nem toca Logia intangível.' },
-  { system: 'Fator Mutante (biológico)', affects: 'Corpo alterado: cura, garras, sentidos.', limits: 'Não fere maldição; maldição o fere com força extra.' },
-  { system: 'Arsenal Vigilante (técnico)', affects: 'Equipamento e preparo; o Selo Ocultista conta como arcano.', limits: 'Sem o selo, não fere maldição nem toca Logia.' }
-];
-
-
-/**
  * Regra de cada ação do jogador (Pacote E). A autoridade de regras (03) confere antes de o motor
  * mexer no estado; ação fora da tabela é barrada.
  *  port: navio atracado em ilha inteira; island: se atracado, a ilha está inteira;
@@ -648,9 +627,11 @@ const ACTION_RULES = Object.freeze(Object.fromEntries(Object.entries({
   unequip_item: { label: 'Guardar peça' },
   use_consumable: { label: 'Usar consumível' },
   recruit_member: { label: 'Chamar para o bando' },
+  give_word: { label: 'Dar ou cumprir a palavra', port: true },
   mentor_civil: { label: 'Treinar um amigo', port: true },
   rare_meet: { label: 'Falar com quem está de passagem', port: true },
   straw_hat: { label: 'Entrar na história do bando do chapéu de palha', port: true },
+  warlord_pact: { label: 'Tratar com o Governo Mundial', port: true },
   set_member_class: { label: 'Trocar a função de um tripulante' },
   crew_activity: { label: 'Dar tarefa a um tripulante' },
   // Investigação, convívio e oficina de bordo
@@ -683,7 +664,7 @@ const SCENE_ACTION_RULES = Object.freeze({
   arc_rival_act: 'rival_act', arc_treasure: 'claim_treasure', arc_wait_tide: 'wait_tide', arc_depart: 'arc_depart',
   arc_voyage: 'arc_act', arc_contract: 'arc_act', arc_member_deed: 'arc_act', arc_prep: 'arc_act', arc_climax: 'arc_act',
   train_power: 'train_power', collect_material: 'collect_material', scout_place: 'procedural_place',
-  mentor_civil: 'mentor_civil', rare_meet: 'rare_meet', straw_hat: 'straw_hat',
+  give_word: 'give_word', mentor_civil: 'mentor_civil', rare_meet: 'rare_meet', straw_hat: 'straw_hat', warlord_pact: 'warlord_pact',
   arc_third: 'arc_act', arc_escape: 'arc_act', arc_rescue: 'arc_act', arc_truth: 'arc_act'
 });
 
@@ -1695,7 +1676,6 @@ const MYTHIC_FRUITS_200 = [
 
 
 
-let mythicInitSeed = 0;
 
 function ensureMythicFruits200() {
   if (typeof FRUITS_CATALOG !== 'undefined') {
@@ -2916,211 +2896,6 @@ const UNIVERSAL_POWERS_4 = [
 
 
 
-// ============================================================================
-// POWER_ENGINE_50 — 50 MELHORIAS INTEGRADAS DOS SISTEMAS DE PODER
-// (Akuma no Mi · Jutsus · Jujutsu Kaisen · Haki · Respiração · Nen · Ki)
-// ============================================================================
-const POWER_ENGINE_50 = [
-  // 1. Regras de Interação & Contrapesos (1-5)
-  { id: 1, group: 'Interação & Contrapesos', name: 'Matriz de compatibilidade entre sistemas', fn: 'pe50CompatibilityMatrix', desc: 'Define interação entre Haki, Chakra, Energia Amaldiçoada, Nen, Ki, Akuma no Mi e Respiração.' },
-  { id: 2, group: 'Interação & Contrapesos', name: 'Anulação parcial por disputa de maestria', fn: 'pe50PartialNullification', desc: 'Substitui anulação absoluta por redução proporcional à diferença de domínio.' },
-  { id: 3, group: 'Interação & Contrapesos', name: 'Vantagem elemental unificada', fn: 'pe50ElementalAdvantage', desc: 'Unifica reações de Katon/Suiton/Raiton/Fūton/Doton, Logias e Respirações.' },
-  { id: 4, group: 'Interação & Contrapesos', name: 'Custo cruzado de energia', fn: 'pe50CrossSystemStrain', desc: 'Calcula penalidade de fadiga ao misturar dois sistemas distintos no mesmo turno.' },
-  { id: 5, group: 'Interação & Contrapesos', name: 'Conflito de aura e vontade', fn: 'pe50AuraClash', desc: 'Resolve choques entre Haki do Rei, Ren intenso, Ki elevado e Grau Especial.' },
-
-  // 2. Akuma no Mi (6-10)
-  { id: 6, group: 'Akuma no Mi', name: 'Fraqueza dinâmica à água e Kairoseki', fn: 'pe50SeaWaterPenalty', desc: 'Penalidade gradual por nível de submersão (tornozelo, cintura, total).' },
-  { id: 7, group: 'Akuma no Mi', name: 'Estágios de domínio (0–100%)', fn: 'pe50FruitDomainStage', desc: 'Progressão exclusiva por cenas reais até Despertar Total.' },
-  { id: 8, group: 'Akuma no Mi', name: 'Taxonomia de despertares', fn: 'pe50AwakeningEffect', desc: 'Efeitos distintos para Paramecia, Zoan e Logia.' },
-  { id: 9, group: 'Akuma no Mi', name: 'Risco de fúria em Zoan Mítica', fn: 'pe50ZoanWillRisk', desc: 'Avalia risco de a vontade da fera influenciar a cena sob fadiga.' },
-  { id: 10, group: 'Akuma no Mi', name: 'Ciclo de reencarnação de fruta', fn: 'pe50ReincarnationDays', desc: 'Agenda retorno de fruta ao mar após queda definitiva do portador.' },
-
-  // 3. Jutsus — Naruto & Boruto (11-15)
-  { id: 11, group: 'Jutsus (Naruto/Boruto)', name: 'Regra de selos e interrupção', fn: 'pe50HandSealInterrupt', desc: 'Alto rank exige tempo de selo e pode ser interrompido.' },
-  { id: 12, group: 'Jutsus (Naruto/Boruto)', name: 'Afinidade elemental inata', fn: 'pe50NatureAffinityCost', desc: 'Custo reduzido no elemento principal e ampliado no oposto.' },
-  { id: 13, group: 'Jutsus (Naruto/Boruto)', name: 'Desgaste ocular de Dōjutsu', fn: 'pe50DojutsuWear', desc: 'Mede fadiga visual e risco de cegueira em Mangekyō/Jōgan.' },
-  { id: 14, group: 'Jutsus (Naruto/Boruto)', name: 'Barra de extração do Karma', fn: 'pe50KarmaProgress', desc: 'Controla avanço genético a cada uso intenso do selo.' },
-  { id: 15, group: 'Jutsus (Naruto/Boruto)', name: 'Restrição de chakra por rank (E–SS)', fn: 'pe50ChakraRankGate', desc: 'Bloqueia uso repetido de rank S/SS sem reserva compatível.' },
-
-  // 4. Jujutsu Kaisen (16-20)
-  { id: 16, group: 'Jujutsu Kaisen', name: 'Disputa formal de Expansão de Domínio', fn: 'pe50DomainClash', desc: 'Compara refinamento, energia e barreira aberta vs. fechada.' },
-  { id: 17, group: 'Jujutsu Kaisen', name: 'Burnout pós-domínio', fn: 'pe50DomainBurnoutTurns', desc: 'Estima turnos de indisponibilidade da técnica inata após colapso.' },
-  { id: 18, group: 'Jujutsu Kaisen', name: 'Punição de Voto Vinculativo', fn: 'pe50BindingVowPenalty', desc: 'Aplica consequência ao quebrar um voto pessoal ou mútuo.' },
-  { id: 19, group: 'Jujutsu Kaisen', name: 'Estado Zona do Raio Negro (Kokusen)', fn: 'pe50BlackFlashZone', desc: 'Registra bônus de foco e eficiência de reversa após acerto raro.' },
-  { id: 20, group: 'Jujutsu Kaisen', name: 'Custo de Fala Amaldiçoada & RCT', fn: 'pe50RctDoubleCost', desc: 'Calcula gasto dobrado de energia positiva e dano de garganta.' },
-
-  // 5. Haki em Estágios (21-25)
-  { id: 21, group: 'Haki em Estágios', name: 'Haki pela ficha de poder', fn: 'pe50HakiArcCheck', desc: 'Mostra se o capitão tem Haki e em qual estágio de domínio.' },
-  { id: 22, group: 'Haki em Estágios', name: 'Restrição de Haki do Rei', fn: 'pe50ConquerorEligible', desc: 'Impede liberação de Haoshoku sem traço inato/evento chave.' },
-  { id: 23, group: 'Haki em Estágios', name: 'Degradação em combate longo', fn: 'pe50HakiStaminaDecay', desc: 'Reduz estabilidade de Koka e Visão do Futuro sob exaustão.' },
-  { id: 24, group: 'Haki em Estágios', name: 'Interação Ryuo vs. defesas internas', fn: 'pe50RyuoPenetration', desc: 'Calcula penetração contra armaduras mantendo custo contra domínios.' },
-  { id: 25, group: 'Haki em Estágios', name: 'Desarme de Visão do Futuro', fn: 'pe50FutureSightCounter', desc: 'Verifica anulação por Matador de Observação ou instinto puro.' },
-
-  // 6. Respirações — Demon Slayer (26-30)
-  { id: 26, group: 'Respirações', name: 'Fadiga pulmonar e ritmo', fn: 'pe50BreathRhythmCheck', desc: 'Avalia quebra de sequência quando o fôlego cai.' },
-  { id: 27, group: 'Respirações', name: 'Risco térmico da Marca do Caçador', fn: 'pe50DemonSlayerMarkRisk', desc: 'Monitora febre (>39°C) e batimento (>200 bpm).' },
-  { id: 28, group: 'Respirações', name: 'Compatibilidade de lâmina Nichirin', fn: 'pe50NichirinMatch', desc: 'Vincula cor e material da espada à afinidade do estilo.' },
-  { id: 29, group: 'Respirações', name: 'Bônus de combo de formas', fn: 'pe50BreathComboBonus', desc: 'Calcula ganho tático ao encadear formas do mesmo estilo.' },
-  { id: 30, group: 'Respirações', name: 'Munição de veneno (Inseto)', fn: 'pe50WisteriaPoisonStock', desc: 'Controla doses disponíveis de veneno de glicínia.' },
-
-  // 7. Nen — Hunter x Hunter (31-35)
-  { id: 31, group: 'Nen (Hunter x Hunter)', name: 'Hexágono de eficiência percentual', fn: 'pe50NenEfficiency', desc: 'Retorna 100%, 80%, 60%, 40% ou 0% entre categorias de Hatsu.' },
-  { id: 32, group: 'Nen (Hunter x Hunter)', name: 'Reserva real MOP / POP', fn: 'pe50NenMopPop', desc: 'Distingue aura total (MOP) da aura liberada por segundo (POP).' },
-  { id: 33, group: 'Nen (Hunter x Hunter)', name: 'Risco de exposição em Ko', fn: 'pe50KoExposureRisk', desc: 'Sinaliza vulnerabilidade de 0% de aura fora do ponto de ataque.' },
-  { id: 34, group: 'Nen (Hunter x Hunter)', name: 'Validador de Contrato Nen', fn: 'pe50ValidateNenVow', desc: 'Multiplica poder proporcionalmente à severidade da condição.' },
-  { id: 35, group: 'Nen (Hunter x Hunter)', name: 'Detecção Gyo vs. In', fn: 'pe50GyoVsIn', desc: 'Define se a aura oculta é revelada ou permanece invisível.' },
-
-  // 8. Ki — Dragon Ball (36-40)
-  { id: 36, group: 'Ki (Dragon Ball)', name: 'Furtividade por supressão de Ki', fn: 'pe50KiStealthScore', desc: 'Integra ocultação de Ki ao sistema de discrição em ilhas.' },
-  { id: 37, group: 'Ki (Dragon Ball)', name: 'Erosão corporal do Kaio-ken', fn: 'pe50KaiokenBacklash', desc: 'Mede dano interno acumulado conforme o multiplicador.' },
-  { id: 38, group: 'Ki (Dragon Ball)', name: 'Duração útil de transformações', fn: 'pe50TransformDuration', desc: 'Calcula tempo sustentável antes do dreno colapsar o estágio.' },
-  { id: 39, group: 'Ki (Dragon Ball)', name: 'Estado mental UI vs. Ultra Ego', fn: 'pe50MentalStatePower', desc: 'Serenidade sustenta Instinto Superior; fúria sustenta Ultra Ego.' },
-  { id: 40, group: 'Ki (Dragon Ball)', name: 'Custo vital de técnicas proibidas', fn: 'pe50LifeForceCost', desc: 'Controla drenagem de vida real em Shin Kikōhō e Mafuba.' },
-
-  // 9. Ficha, Progressão & Equilíbrio (41-45)
-  { id: 41, group: 'Ficha & Equilíbrio', name: 'Ficha de poder unificada (somente leitura)', fn: 'pe50GetAwakenedPowers', desc: 'Mostra apenas poderes despertados em cena, nunca o catálogo todo.' },
-  { id: 42, group: 'Ficha & Equilíbrio', name: 'Limite de carga cognitiva', fn: 'pe50CognitiveLoadCap', desc: 'Evita acúmulo excessivo de técnicas supremas sem foco narrativo.' },
-  { id: 43, group: 'Ficha & Equilíbrio', name: 'Árvore de pré-requisitos', fn: 'pe50CheckPrerequisite', desc: 'Informa treino, mestre ou arco exigido para evoluir estágio.' },
-  { id: 44, group: 'Ficha & Equilíbrio', name: 'Registro de origem por cena', fn: 'pe50LogPowerOrigin', desc: 'Salva em qual cena, dia e mentor a técnica foi obtida.' },
-  { id: 45, group: 'Ficha & Equilíbrio', name: 'Calibração de raridade por mar', fn: 'pe50SeaRarityCap', desc: 'Mantém East Blue equilibrado e escala raridades na Grand Line.' },
-
-  // 10. Interface, Simulação & Busca (46-50)
-  { id: 46, group: 'Interface & Simulação', name: 'Comparador lado a lado', fn: 'pe50CompareTwo', desc: 'Compara custo, limite e nível de duas técnicas ou sistemas.' },
-  { id: 47, group: 'Interface & Simulação', name: 'Simulador rápido (sem salvar)', fn: 'pe50SimulateMatchup', desc: 'Testa confrontos hipotéticos sem alterar o estado da campanha.' },
-  { id: 48, group: 'Interface & Simulação', name: 'Filtro por tipo de custo', fn: 'pe50FilterByCostType', desc: 'Filtra técnicas por custo de vida, visão, sangue, selo ou voto.' },
-  { id: 49, group: 'Interface & Simulação', name: 'Selo de raridade por mar', fn: 'pe50SeaRarityBadge', desc: 'Sinaliza automaticamente raridade no mar atual.' },
-  { id: 50, group: 'Interface & Simulação', name: 'Resumo de contrapesos em 1 linha', fn: 'pe50OneLineCounterplay', desc: 'Gera texto pronto para copiar durante a cena narrativa.' }
-];
-
-// Implementações reais (1-50)
-function pe50CompatibilityMatrix() {
-  return {
-    Haki: { AkumaNoMi: 'Atinge corpo real de Logia', Nen: 'Resiste parcialmente a Ren hostil', Jutsu: 'Não anula ninjutsu puro sem Ryuo', Jujutsu: 'Não cancela acerto garantido de Domínio', Ki: 'Lê intenção, mas não acompanha velocidade divina', Respiração: 'Amplia defesa e leitura' },
-    Jujutsu: { Haki: 'Acerto garantido ignora Infinito físico comum', Nen: 'Energia negativa comparável a aura densa', Jutsu: 'Domínio Simples reduz ataques em área' },
-    Nen: { Jutsu: 'In equivale a camuflagem de chakra; Gyo detecta', Haki: 'Zetsu dificulta leitura de presença básica' },
-    Ki: { Haki: 'Ocultação de Ki confunde Observação nível 1–2', Jutsu: 'Disparo de Ki não absorvível por Karma (se natural)' }
-  };
-}
-function pe50PartialNullification(attackerMastery, defenderMastery) {
-  const diff = Number(attackerMastery || 50) - Number(defenderMastery || 50);
-  const reduction = Math.max(0.1, Math.min(0.85, 0.5 - diff / 200));
-  return { keptRatio: Number((1 - reduction).toFixed(2)), mitigatedPct: Math.round(reduction * 100) };
-}
-function pe50ElementalAdvantage(atk, def) {
-  const beats = { Katon: 'Fūton', Fūton: 'Raiton', Raiton: 'Doton', Doton: 'Suiton', Suiton: 'Katon', Água: 'Chama', Chama: 'Vento', Trovão: 'Água' };
-  if (beats[atk] === def) return { status: 'Vantagem', mult: 1.35 };
-  if (beats[def] === atk) return { status: 'Desvantagem', mult: 0.7 };
-  return { status: 'Neutro', mult: 1.0 };
-}
-function pe50CrossSystemStrain(systemsCount) {
-  const n = Math.max(1, Number(systemsCount || 1));
-  return n === 1 ? 0 : (n - 1) * 22;
-}
-function pe50AuraClash(powerA, powerB) {
-  const d = Number(powerA || 0) - Number(powerB || 0);
-  if (Math.abs(d) <= 10) return 'Empate de vontades (pressão mútua)';
-  return d > 0 ? 'Vantagem de aura para Lado A' : 'Vantagem de aura para Lado B';
-}
-function pe50SeaWaterPenalty(level) {
-  const map = { seco: 0, tornozelo: 15, cintura: 55, total: 95 };
-  return map[level] ?? 0;
-}
-function pe50FruitDomainStage(pct) { return typeof pro50FruitMasteryStage === 'function' ? pro50FruitMasteryStage(pct) : 'Adaptação'; }
-function pe50AwakeningEffect(type) {
-  const t = String(type || '').toLowerCase();
-  if (t.includes('logia')) return 'Alteração climática e ambiental permanente temporária.';
-  if (t.includes('zoan')) return 'Força, regeneração e forma híbrida aprimorada (risco de perda de mente).';
-  return 'Transmuta o ambiente ao redor conforme a regra da fruta.';
-}
-function pe50ZoanWillRisk(fatiguePct) { return fatiguePct >= 75 ? 'Alto' : fatiguePct >= 45 ? 'Moderado' : 'Baixo'; }
-function pe50ReincarnationDays() { return 30; }
-function pe50HandSealInterrupt(rank) { return ['A', 'S', 'SS'].includes(rank) ? 'Alta janela de interrupção' : 'Execução rápida'; }
-function pe50NatureAffinityCost(match) { return match === 'principal' ? 0.75 : match === 'oposto' ? 1.6 : 1.0; }
-function pe50DojutsuWear(usesToday) { return Math.min(100, Math.max(0, Number(usesToday || 0) * 20)); }
-function pe50KarmaProgress(pct) { return Math.max(0, Math.min(100, Number(pct || 0))); }
-function pe50ChakraRankGate(rank, reserveLevel) {
-  const need = { E: 1, D: 1, C: 2, B: 3, A: 4, S: 5, SS: 6 }[rank] || 1;
-  return { ok: Number(reserveLevel || 1) >= need, need };
-}
-function pe50DomainClash(refA, refB, openBarrierA) {
-  const scoreA = Number(refA || 50) + (openBarrierA ? 12 : 0);
-  const scoreB = Number(refB || 50);
-  return scoreA === scoreB ? 'Confronto equilibrado (disputa contínua)' : scoreA > scoreB ? 'Domínio A prevalece' : 'Domínio B prevalece';
-}
-function pe50DomainBurnoutTurns(grade) { return grade === 'Grau Especial' ? 3 : 4; }
-function pe50BindingVowPenalty(isMutual) { return isMutual ? 'Punição grave inevitável (perda de poder ou vida)' : 'Perda imediata do bônus obtido'; }
-function pe50BlackFlashZone(hits) { return Number(hits || 0) > 0 ? 'Zona Ativa (+20% precisão energética)' : 'Fora da Zona'; }
-function pe50RctDoubleCost(base) { return Math.round(Number(base || 0) * 2); }
-function pe50HakiArcCheck() {
-  // Haki não é mais travado por arco: depende de ter a afinidade e do estágio de domínio.
-  const pe = (typeof window !== 'undefined') ? window.UVP_POWER_ENGINE : null;
-  const sheet = pe && typeof pe.getPowerSheet === 'function' ? pe.getPowerSheet() : null;
-  const haki = sheet && sheet.systems ? sheet.systems.find(x => x.id === 'haki') : null;
-  return haki ? ('Liberado · estágio ' + haki.stageLabel) : 'Sem afinidade com Haki';
-}
-function pe50ConquerorEligible(hasInnateTrait) { return Boolean(hasInnateTrait); }
-function pe50HakiStaminaDecay(turns) { return Math.max(20, 100 - Math.max(0, Number(turns || 0)) * 8); }
-function pe50RyuoPenetration(stage) { return Number(stage || 1) >= 4 ? 'Destruição Interna (ignora casca)' : Number(stage || 1) === 3 ? 'Emissão sem contato' : 'Contato direto'; }
-function pe50FutureSightCounter(hasObsKill) { return hasObsKill ? 'Visão do Futuro anulada' : 'Visão do Futuro ativa (exige calma)'; }
-function pe50BreathRhythmCheck(fatiguePct) { return fatiguePct < 70 ? 'Ritmo estável' : 'Risco de quebra respiratória'; }
-function pe50DemonSlayerMarkRisk(active) { return active ? 'Febre >39°C · FC >200 bpm · Custo vital' : 'Inativa'; }
-function pe50NichirinMatch(style) {
-  const m = { Sol: 'Negra / Carmesim', Água: 'Azul', Chama: 'Vermelha', Trovão: 'Amarela', Vento: 'Verde', Rocha: 'Cinza', Névoa: 'Branco-azul' };
-  return m[style] || 'Aço padrão';
-}
-function pe50BreathComboBonus(chainLen) { return Math.min(40, Math.max(0, Number(chainLen || 0) * 10)); }
-function pe50WisteriaPoisonStock(doses) { return Math.max(0, Number(doses || 0)); }
-function pe50NenEfficiency(nativeCat, targetCat) {
-  const ring = ['Reforço', 'Transmutação', 'Conjuração', 'Especialização', 'Manipulação', 'Emissão'];
-  const i = ring.indexOf(nativeCat), j = ring.indexOf(targetCat);
-  if (i === -1 || j === -1) return 0;
-  const dist = Math.min((i - j + 6) % 6, (j - i + 6) % 6);
-  if (targetCat === 'Especialização' && nativeCat !== 'Especialização') return 0;
-  return [100, 80, 60, 40][dist] ?? 0;
-}
-function pe50NenMopPop(mop, popPct) { return { mop: Number(mop || 1000), pop: Math.round(Number(mop || 1000) * (Number(popPct || 10) / 100)) }; }
-function pe50KoExposureRisk() { return '0% de aura fora do ponto de foco (risco mortal em contra-ataque)'; }
-function pe50ValidateNenVow(severity) { return { mult: severity === 'mortal' ? 3.0 : severity === 'alta' ? 1.8 : 1.25 }; }
-function pe50GyoVsIn(hasGyo) { return hasGyo ? 'Aura oculta detectada!' : 'Permanece invisível'; }
-function pe50KiStealthScore(suppressed) { return suppressed ? 90 : 25; }
-function pe50KaiokenBacklash(mult) { return Math.max(0, (Number(mult || 1) - 1) * 8); }
-function pe50TransformDuration(stage) { return stage === 'SSJ3' ? 'Curta (alto dreno)' : stage === 'Blue' ? 'Estável (exige controle)' : 'Longa'; }
-function pe50MentalStatePower(calmPct) { return calmPct >= 70 ? 'Favorável ao Instinto Superior' : 'Favorável ao Ultra Ego'; }
-function pe50LifeForceCost(tech) { return ['Shin Kikōhō', 'Mafuba'].includes(tech) ? 'Consome energia vital real' : 'Consome Ki/estamina'; }
-function pe50GetAwakenedPowers() { return Array.isArray(state.awakenedPowers) ? state.awakenedPowers : []; }
-function pe50CognitiveLoadCap(count) { return { used: Number(count || 0), cap: 6, over: Number(count || 0) > 6 }; }
-function pe50CheckPrerequisite(arc) { return arc === 'East Blue' ? 'Apenas fundamentos e raros despertares narrativos' : 'Treino com mestre + cena dedicada'; }
-function pe50LogPowerOrigin(power, sceneId, mentor) {
-  if (!Array.isArray(state.awakenedPowers)) state.awakenedPowers = [];
-  state.awakenedPowers.push({ power, sceneId: sceneId || 'história', mentor: mentor || 'N/A', day: state.worldDay || 1 });
-  return true;
-}
-function pe50SeaRarityCap(sea) { return String(sea || '').includes('East') ? 'Raridade máxima recomendada: Comum/Incomum' : 'Raridades altas liberadas conforme arco'; }
-function pe50CompareTwo(a, b) { return { a, b, note: 'Comparação estrutural sem alterar o save.' }; }
-function pe50SimulateMatchup(key) {
-  const sims = {
-    'dom-vs-simple': 'Domínio Simples segura o acerto garantido por poucos segundos contra Grau Especial; excelente janela de fuga ou contra-ataque, mas quebra sob pressão contínua.',
-    'katon-vs-suiton': 'Suiton tem vantagem elemental (+35% efetividade) contra Katon em volume equivalente.',
-    'ryuo-vs-logia': 'Haki de Armamento (Estágio 3 Ryuo) atinge o corpo real da Logia sem contato físico direto, exigindo gasto contínuo.',
-    'ui-vs-ue': 'Instinto Superior vence em esquiva se a calma permanecer >70%; Ultra Ego escala poder a cada golpe recebido, punindo lutas longas.',
-    'gyo-vs-in': 'Gyo concentrado nos olhos revela imediatamente armadilhas e projéteis ocultos com In, reduzindo defesa no restante do corpo.'
-  };
-  return sims[key] || 'Selecione um confronto para simular.';
-}
-function pe50FilterByCostType(keyword) {
-  const k = pro50NormalizeText ? pro50NormalizeText(keyword) : String(keyword || '').toLowerCase();
-  const pool = [
-    ...(typeof FRUITS_CATALOG !== 'undefined' ? FRUITS_CATALOG : []),
-    ...(typeof JUTSUS_CATALOG_3000 !== 'undefined' ? JUTSUS_CATALOG_3000 : []),
-    ...(typeof JUJUTSU_CATALOG !== 'undefined' ? JUJUTSU_CATALOG : []),
-    ...(typeof UNIVERSAL_POWERS_4 !== 'undefined' ? UNIVERSAL_POWERS_4 : [])
-  ];
-  return pool.filter(x => (pro50NormalizeText ? pro50NormalizeText(x.cost || '') : (x.cost || '').toLowerCase()).includes(k)).length;
-}
-function pe50SeaRarityBadge(sea) { return String(sea || state.meta.sea || 'East Blue').includes('East') ? 'Raro no East Blue' : 'Compatível com Grand Line'; }
-function pe50OneLineCounterplay(name, cost, limit) { return `${name} | Custo: ${cost} | Limite: ${limit}`; }
-
-let pe50State = { group: 'Todos', q: '', sim: 'dom-vs-simple', nenNat: 'Reforço', nenTgt: 'Transmutação' };
 
 
 const APP_DB_50 = [
@@ -3738,8 +3513,6 @@ function sanitizeImportedObject(raw) {
 function listSaveSlots() { return UVP_PERSISTENCE.listSlots(); }
 /** Grava o estado atual no slot (delegado a UVP_PERSISTENCE). */
 function saveToCampaignSlot(slot) { return UVP_PERSISTENCE.saveSlot(slot); }
-/** Restaura o slot (delegado a UVP_PERSISTENCE). */
-function loadFromCampaignSlot(slot) { return UVP_PERSISTENCE.loadSlot(slot); }
 function exportLedgerCsv() {
   const rows = [['Hash', 'Tipo', 'Resumo']];
   (state.ledger || []).forEach(l => rows.push([l.hash || '', l.type || l.kind || '', String(l.text || l.msg || '').replace(/"/g, '""')]));
@@ -3747,19 +3520,6 @@ function exportLedgerCsv() {
 }
 
 // Bloco 3: Narrativa & Continuidade (Promessas, Dívidas Morais, Coerência de Viagem, Recap)
-function addNarrativePromise(targetNpc, summary, dueDay) {
-  if (!Array.isArray(state.promises)) state.promises = [];
-  if (!targetNpc || !summary) return false;
-  state.promises.unshift({ npc: targetNpc, summary, dueDay: Number(dueDay || (state.worldDay || 1) + 7), status: 'aberta' });
-  return true;
-}
-function addMoralDebt(npc, note, direction) {
-  if (!Array.isArray(state.moralDebts)) state.moralDebts = [];
-  if (!npc || !note) return false;
-  state.moralDebts.unshift({ npc, note, direction: direction || 'devemos', day: state.worldDay || 1 });
-  return true;
-}
-
 function getPreviousEpisodeRecap() {
   const arch = state.sceneArchive || [];
   if (!arch.length) return 'Nenhuma cena arquivada ainda — campanha pronta para começar no Dia 1.';
@@ -3769,7 +3529,6 @@ function getPreviousEpisodeRecap() {
 function getPendingLivingWorldSummary() {
   return {
     promisesOpen: (state.promises || []).filter(p => p.status === 'aberta').length,
-    moralDebts: (state.moralDebts || []).length,
     prisoners: (state.prisonersList || []).length,
     delayed: (state.delayedConsequences || []).filter(d => d.status === 'aguardando').length
   };
@@ -3932,7 +3691,6 @@ function verifyAll10BlocksIntegrity() {
     powerCostLimitAudit: validateAllPowerCostsAndLimits(),
     saveSlotsReady: listSaveSlots().length === 3,
     ttsCleanTest: sanitizeTtsText('**500 B$**').includes('berries'),
-    costLifeHits: typeof pe50FilterByCostType === 'function' ? pe50FilterByCostType('vida') : 0,
     noEvalRegistry: typeof PRO_PACK_50_REGISTRY !== 'undefined' && typeof APP_DB_50_REGISTRY !== 'undefined'
   };
 }
@@ -5642,8 +5400,49 @@ const SCOUT_RULES = Object.freeze({ findPct: 35, findEveryDays: 7 });
 /** Balcão clandestino: quantos lotes cabem, de quantos em quantos dias muda e a faixa de rank. */
 const BLACK_MARKET_RULES = Object.freeze({ maxLots: 5, everyDays: 3, minRank: 'C', maxRank: 'A' });
 
+/**
+ * Palavra dada: quem gosta do capitão pede uma coisa de outra ilha. Cumprir é voltar antes do prazo,
+ * tendo passado por outro porto; passar do prazo (e da folga) quebra a promessa.
+ */
+const PROMISE_RULES = Object.freeze({
+  minRelation: 1, dueDays: 14, graceDays: 3, maxOpen: 3, supplies: 4,
+  errands: Object.freeze([
+    Object.freeze({ id: 'remedio', ask: 'trazer remédio de outra ilha', title: 'levar remédio para {quem}, em {ilha}', kept: '{quem} aperta o vidrinho com as duas mãos e demora a achar o que dizer.' }),
+    Object.freeze({ id: 'carta', ask: 'levar uma carta e voltar com a resposta', title: 'voltar com a resposta da carta de {quem}, em {ilha}', kept: '{quem} lê a resposta de costas para todo mundo. Quando se vira, está sorrindo.' }),
+    Object.freeze({ id: 'semente', ask: 'trazer sementes que peguem em terra salgada', title: 'trazer sementes para {quem}, em {ilha}', kept: '{quem} já tinha revirado a terra. Só faltava alguém voltar.' }),
+    Object.freeze({ id: 'ferramenta', ask: 'procurar uma ferramenta boa em outro porto', title: 'trazer uma ferramenta para {quem}, em {ilha}', kept: '{quem} testa o peso na mão, acena uma vez e guarda no lugar de honra da parede.' })
+  ])
+});
+
 /** Um amigo civil que treina com o bando: relação mínima, sessões até virar combatente. */
 const MENTOR_RULES = Object.freeze({ minRelation: 3, sessions: 3 });
+
+/**
+ * Convite dos Corsários do Governo (faccoes-e-bandos.md, 3.4): só depois do arco 5, com assento vago,
+ * feitos, fama e poder. O pacto suspende os cartazes e cobra: de tempos em tempos o Governo manda
+ * caçar um bando da região. Ordem ignorada, aviso descoberto ou rompimento acaba com o pacto de vez.
+ */
+const WARLORD_RULES = Object.freeze({
+  minBounty: 100000000, minFeats: 3, minStage: 3, offerDays: 20, retryDays: 45,
+  loyaltyCost: 15, breakPosterSteps: 2, order: Object.freeze({ everyDays: 15, dueDays: 20, profit: 2, failSupplies: 8 }),
+  sign: 'Um funcionário de terno claro espera no cais com uma carta de selo azul. O Governo Mundial oferece um assento entre os seus Corsários, e a rua inteira finge que não viu.',
+  orderSign: 'O homem de terno claro está de volta, com um nome num papel dobrado: ',
+  choices: Object.freeze({
+    aceitar: Object.freeze({ label: 'Assinar o pacto e virar Corsário do Governo', rumo: 'Governo Mundial', risco: 'As letras miúdas da carta', preco: 'O respeito de quem confiava no bando', outcome: 'pega a pena e lê a carta até a última linha.',
+      after: 'A tinta seca. Os cartazes somem dos muros, e com eles alguns acenos no cais.' }),
+    recusar: Object.freeze({ label: 'Devolver a carta do Governo sem assinar', rumo: 'Governo Mundial', risco: 'O Governo não gosta de ouvir não', preco: 'Um mar sem perseguição', outcome: 'dobra a carta e a devolve.',
+      after: 'O homem guarda a carta, limpa os óculos e vai embora sem pressa. Na taverna, alguém paga uma rodada.' }),
+    cumprir: Object.freeze({ label: 'Cumprir a ordem do Governo e caçar o bando do papel', rumo: 'Pacto', risco: 'Eles sabem que alguém vem', preco: 'Fazer o serviço sujo dos outros', outcome: 'manda içar a âncora antes do sol.',
+      after: 'A luta é curta e feia. O homem de terno conta os presos e risca o nome do papel.', fail: 'Eles estavam esperando. O bando volta com a vela rasgada e o papel ainda no bolso.' }),
+    avisar: Object.freeze({ label: 'Avisar o bando do papel e dizer ao Governo que sumiram', rumo: 'Pacto', risco: 'Mentira para o Governo tem prazo', preco: 'Dormir com um olho aberto', outcome: 'manda um recado por quem não faz pergunta.',
+      after: 'De madrugada um navio sai sem lanterna. De manhã o capitão conta a sua história, e o homem de terno anota tudo devagar.' }),
+    romper: Object.freeze({ label: 'Rasgar o pacto na frente do homem de terno', rumo: 'Pacto', risco: 'A caçada volta maior', preco: 'O assento', outcome: 'rasga o papel em quatro.',
+      after: 'Os pedaços caem na água. O homem de terno olha para eles, depois para o capitão, e vai atrás de um caramujo de comunicação.' })
+  })
+});
+
+/** De quantos em quantos dias dois bandos do mesmo mar se enfrentam (o dia certo sai da semente). */
+const CREW_CLASH_EVERY_DAYS = 7;
 
 /** Chance diária (%) de um ato sem testemunha ser descoberto, e por quantos dias ele ainda pode ser. */
 const DEED_DISCOVERY = Object.freeze({ dailyPct: 4, maxDays: 30 });
@@ -6030,7 +5829,7 @@ const ARC1_RULES = Object.freeze({
     rest_respiro: 8, voyage_day: 24, arc_rival: 2, arc_treasure: 2, arc_depart: 1, faction_step: 2,
     arc_voyage: 1, arc_contract: 2, arc_member_deed: 4, arc_prep: 3, arc_climax: 2, arc_escape: 1, arc_rescue: 4, arc_truth: 3,
     train_power: 4, collect_material: 3, scout_place: 4,
-    mentor_civil: 4, rare_meet: 1, straw_hat: 4
+    mentor_civil: 4, rare_meet: 1, straw_hat: 4, warlord_pact: 3, give_word: 1
   }),
   /** Maré: duas cheias por dia, cada uma 25 minutos mais tarde que a do ciclo anterior. */
   tide: Object.freeze({ firstHighMinute: 6 * 60, periodMinutes: 745, fullWindowMinutes: 90 }),
@@ -7694,6 +7493,11 @@ const DEED_TYPES = freezeDeep({
   'resgate-preso': { tipo: 'fuga-prisao', rep: { 'fac-mar': -15, 'fac-gov': -10, 'fac-rev': 5 }, povo: 0, feat: 2, econ: null, marineDefeat: true, verdade: 'O bando de {capitao} tirou um dos seus da cela da Marinha em {ilha}.' },
   // Clímax do arco 5: o cartaz e a manchete saem do próprio marco (UVP_ARCS), não daqui.
   'ato-contra-governo': { tipo: null, tag: 'ACT_AGAINST_WG', rep: { 'fac-mar': -30, 'fac-gov': -40, 'fac-rev': 15, 'fac-mn': 5 }, povo: 10, feat: 0, econ: 'guerra', marineDefeat: false, verdade: 'O bando de {capitao} desafiou o Governo Mundial diante de todos em {ilha}.' },
+  // Pacto dos Corsários do Governo (WARLORD_RULES): a manchete da posse sai do próprio pacto.
+  'aceitar-pacto': { tipo: null, rep: { 'fac-mar': 20, 'fac-gov': 30, 'fac-rev': -50 }, povo: -10, feat: 0, econ: null, marineDefeat: false, verdade: 'O bando de {capitao} assinou o pacto do Governo Mundial em {ilha}.' },
+  'recusar-pacto': { tipo: null, rep: { 'fac-gov': -5, 'fac-rev': 10 }, povo: 3, feat: 0, econ: null, marineDefeat: false, verdade: 'O bando de {capitao} recusou o pacto do Governo Mundial em {ilha}.' },
+  'romper-pacto': { tipo: null, rep: { 'fac-mar': -15, 'fac-gov': -30, 'fac-rev': 10 }, povo: 5, feat: 0, econ: null, marineDefeat: false, verdade: 'O pacto entre o Governo Mundial e o bando de {capitao} acabou.' },
+  'avisar-procurado': { tipo: null, rep: { 'fac-mar': -10, 'fac-gov': -15, 'fac-rev': 10 }, povo: 3, feat: 0, econ: null, marineDefeat: false, verdade: 'O bando de {capitao} avisou {oficial} de que o Governo vinha atrás dele.' },
   'arco1-fim': { tipo: 'arco1-fim', rep: {}, povo: 5, feat: 0, econ: null, marineDefeat: false, verdade: 'O bando de {capitao} deixou {ilha} com gente nova a bordo.' }
 });
 

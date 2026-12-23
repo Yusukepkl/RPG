@@ -1651,7 +1651,7 @@ const UVP_CLOCK = (function createUvpClock() {
     return state.worldDay;
   }
 
-  return Object.freeze({ install, getDay, setDay, getMinute, setMinute, formatMinute, parseHour, START_MINUTE });
+  return Object.freeze({ install, getDay, setDay, getMinute, setMinute, formatMinute, START_MINUTE });
 })();
 UVP_CLOCK.install(state);
 if (typeof window !== 'undefined') window.UVP_CLOCK = UVP_CLOCK;
@@ -2087,7 +2087,7 @@ const UVP_SLICES = (function createUvpSlices() {
     return out;
   }
 
-  return Object.freeze({ install, report, stanceOf, setAtlas, findIsland, SCALARS });
+  return Object.freeze({ install, report, setAtlas, findIsland, SCALARS });
 })();
 UVP_SLICES.install(state);
 if (typeof window !== 'undefined') window.UVP_SLICES = UVP_SLICES;
@@ -2305,7 +2305,7 @@ function uvpRunListenerTx(name, engines, fn) {
 }
 
 if (typeof window !== 'undefined') {
-  window.UVP_INJURIES = Object.freeze({ rules: INJURY_RULES, add: addInjury, penalty: getInjuryPenalty, tickDays: tickInjuriesByDays });
+  window.UVP_INJURIES = Object.freeze({ rules: INJURY_RULES, add: addInjury, });
   (window.UVP_BUS_PENDING_SUBSCRIPTIONS = window.UVP_BUS_PENDING_SUBSCRIPTIONS || []).push((bus) => {
     bus.on('WORLD_DAYS_ADVANCED', (evt) => uvpRunListenerTx('Lesões: passagem de dias', ['UVP_INJURIES'], () => tickInjuriesByDays(((evt && evt.payload) || {}).days || 1)), { engine: 'UVP_INJURIES', priority: 80 });
   });
@@ -2515,7 +2515,7 @@ function migrateStateSchema(target) {
   if (!Array.isArray(target.ledger)) target.ledger = [];
   if (!Array.isArray(target.prisonersList)) target.prisonersList = [];
   if (!Array.isArray(target.promises)) target.promises = [];
-  if (!Array.isArray(target.moralDebts)) target.moralDebts = [];
+  delete target.moralDebts; // contador antigo que nada preenchia; a palavra dada mora em promises
   if (!Array.isArray(target.injuries)) target.injuries = [];
   if (!Array.isArray(target.shipInventory)) target.shipInventory = [];
   if (!Array.isArray(target.activeEffects)) target.activeEffects = [];
@@ -2597,9 +2597,6 @@ function applyStateTransactional(rawOrObj, opts) {
       validated = parsed;
     }
     const migrated = migrateStateSchema(validated);
-    if (typeof window !== 'undefined' && window.UVP_TRANSACTION_ENGINE && typeof window.UVP_TRANSACTION_ENGINE.createSnapshot === 'function') {
-      window.UVP_TRANSACTION_ENGINE.createSnapshot(options.snapshotName || 'pre-state-apply');
-    }
     const execApply = (tx) => {
       // Substituição in-place preserva referências ao objeto state em todos os módulos
       Object.keys(state).forEach(k => { if (!(k in migrated)) delete state[k]; });
@@ -2661,7 +2658,6 @@ async function restoreFromIndexedDb(opts) {
     return false;
   }
   const res = applyStateTransactional(saved, {
-    snapshotName: options.snapshotName || 'pre-idb-restore',
     causeType: options.causeType || 'SAVE_RESTORED_IDB',
     eventType: 'SAVE_RESTORED',
     label: options.label || ('Restauração via IndexedDB (' + recoveredKey + ')'),
@@ -2812,11 +2808,7 @@ const UVP_PERSISTENCE = {
   version: '5.1.0',
   bootStatus: _UVP_PERSISTENCE_BOOT,
   readyPromise: _uvpInitialReadyPromise,
-  computeChecksum: _uvpComputeFnv1a,
-  hasMeaningfulProgress: _uvpHasMeaningfulProgress,
-  migrateStateSchema,
   applyStateTransactional,
-  restoreFromIndexedDb,
   attemptBootAutoRecovery() {
     const run = (async () => {
       let result;
@@ -2839,7 +2831,6 @@ const UVP_PERSISTENCE = {
           }
           if (candidate && _uvpHasMeaningfulProgress(candidate)) {
             const res = applyStateTransactional(candidate, {
-              snapshotName: 'pre-idb-auto-recovery',
               causeType: 'SAVE_AUTO_RECOVERED_IDB',
               eventType: 'SAVE_RESTORED',
               label: 'Auto-recuperação automática via IndexedDB (' + keyUsed + ')',
@@ -2920,7 +2911,6 @@ const UVP_PERSISTENCE = {
       return { ok: false, slot: s, error: found.lsCorrupted ? ('Slot ' + s + ' corrompido e sem cópia íntegra no IndexedDB.') : ('Slot ' + s + ' vazio.') };
     }
     const res = applyStateTransactional(found.payload, {
-      snapshotName: 'pre-slot-' + s,
       causeType: 'SLOT_LOADED',
       eventType: 'SAVE_RESTORED',
       label: 'Restauração do Slot ' + s + ' (' + found.source + ')',

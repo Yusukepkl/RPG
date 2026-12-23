@@ -542,7 +542,7 @@ t('V2-13', 'O estado das facções sobrevive a salvar e carregar e volta inteiro
 t('V2-14', 'Os sorteios antigos de facção saíram: 04 não gira relógio, assento nem duelo; 09 não sorteia evento nem dono de ilha', () => {
   const r = run(SB, `(() => {
     const s04 = String(stepLivingWorldDay);
-    const clash = String(triggerCrewClash);
+    const clash = String(UVP_LIVING_WORLD.crewClash);
     const s09a = String(UVP_MEGA_UPGRADE.stepAutonomousWorld);
     const s09b = String(UVP_MEGA_UPGRADE.propagateWorldEvent);
     return {
@@ -996,17 +996,15 @@ t('V4-09', 'Reputação por facção: faixas 13.1, Hostil +25% e Aliada -15% no 
     LW.adjustPlayerRep('fac-mar', 130, 'teste');
     const ally = islandMarketView(state);
     const bands = [-100, -50, -49, -15, -14, 14, 15, 49, 50, 100].map(x => factionStanding(x).id);
-    const perk = [UVP_RULES_AUTHORITY_PERK(-60), UVP_RULES_AUTHORITY_PERK(60), UVP_RULES_AUTHORITY_PERK(0)];
-    const phases = [0, 9999999, 10000000, 60000000, 200000000, 600000000].map(b => [UVP_PROG.classifyBountyPhase(b), getCrewPhaseByBounty(b)]);
-    return { base, hostile: { eff: hostile.effectiveMult, part: hostile.parts.find(p => p.standing) }, ally: { eff: ally.effectiveMult, part: ally.parts.find(p => p.standing) }, bands, perk, phases, rep: state.enginesV6.living.playerRep['fac-mar'] };
-  })()`.replace(/UVP_RULES_AUTHORITY_PERK\(/g, 'UVP_WORLD.getFactionPerk('));
+    const mults = [-60, 60, 0].map(x => factionStanding(x).priceMult);
+    return { base, hostile: { eff: hostile.effectiveMult, part: hostile.parts.find(p => p.standing) }, ally: { eff: ally.effectiveMult, part: ally.parts.find(p => p.standing) }, bands, mults, rep: state.enginesV6.living.playerRep['fac-mar'] };
+  })()`);
   assert.equal(r.hostile.part.mult, 1.25);
   assert.equal(r.ally.part.mult, 0.85);
   assert.ok(r.hostile.eff > r.base && r.ally.eff < r.base);
   assert.equal(r.rep, 70);
   assert.deepEqual(r.bands, ['hostil', 'hostil', 'desconfiada', 'desconfiada', 'neutra', 'neutra', 'respeitada', 'respeitada', 'aliada', 'aliada']);
-  assert.deepEqual(r.perk.map(p => p.discountPct), [-25, 15, 0]);
-  r.phases.forEach(([a, b]) => assert.equal(a, b));
+  assert.deepEqual(r.mults, [1.25, 0.85, 1]);
 });
 
 t('V4-10', 'Caçada: com 30 milhões ou mais e o navio na região, a Marinha caça o bando do jogador e avisa os portos', () => {

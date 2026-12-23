@@ -223,63 +223,6 @@
     };
   }
 
-  function renderDashboardPanel(container) {
-    if (!container) return;
-    const e = ensureState();
-    if (!e) return;
-    const escFn = typeof esc === 'function' ? esc : (x) => String(x || '');
-    const html = '' +
-      '<div id="uvp-systemic-5-panel" class="card p-4 space-y-3 border-sky-500/40 text-xs">' +
-        '<div class="flex flex-wrap items-center justify-between gap-2">' +
-          '<div>' +
-            '<h3 class="font-display text-sm font-bold text-sky-200">5 Motores Sistêmicos Integrados (v5.0.0)</h3>' +
-            '<p class="text-[11px] text-slate-400">Simulação contínua acoplada ao Narrador, Abas Locais e Autoridade de Regras.</p>' +
-          '</div>' +
-          '<div class="flex flex-wrap gap-1.5">' +
-            '<button type="button" id="sys5-btn-repair" class="px-2.5 py-1 rounded bg-sky-500/20 border border-sky-400/40 text-sky-200 text-[11px]">Reparar Casco (-2.000 B$)</button>' +
-            '<button type="button" id="sys5-btn-supply" class="px-2.5 py-1 rounded bg-emerald-500/20 border border-emerald-400/40 text-emerald-200 text-[11px]">Reabastecer Víveres</button>' +
-            '<button type="button" id="sys5-btn-diplo" class="px-2.5 py-1 rounded bg-amber-500/20 border border-amber-400/40 text-amber-200 text-[11px]">Trégua Local</button>' +
-          '</div>' +
-        '</div>' +
-        '<div class="grid md:grid-cols-2 lg:grid-cols-5 gap-2.5">' +
-          '<div class="p-2.5 rounded-lg bg-slate-950 border border-slate-800 space-y-1"><div class="font-bold text-sky-300">1. Combate Naval</div><div class="text-slate-200">Prontidão: <strong>' + e.naval.readiness + '%</strong></div><div class="text-[10px] text-slate-400">' + escFn(e.naval.lastManeuver) + '</div></div>' +
-          '<div class="p-2.5 rounded-lg bg-slate-950 border border-slate-800 space-y-1"><div class="font-bold text-amber-300">2. Economia & Porto</div><div class="text-slate-200">Índice: <strong>' + e.portEcology.priceIndex + '×</strong> · Tarifa ' + e.portEcology.tariffPct + '%</div><div class="text-[10px] text-slate-400">Calor alfandegário: ' + e.portEcology.contrabandHeat + '%</div></div>' +
-          '<div class="p-2.5 rounded-lg bg-slate-950 border border-slate-800 space-y-1"><div class="font-bold text-indigo-300">3. Correntes & Clima</div><div class="text-slate-200">' + e.oceanWeather.windKnots + ' nós · ' + e.oceanWeather.barometricHpa + ' hPa</div><div class="text-[10px] text-slate-400">Risco: ' + escFn(e.oceanWeather.hazardLevel) + ' (' + escFn(e.oceanWeather.currentDirection) + ')</div></div>' +
-          '<div class="p-2.5 rounded-lg bg-slate-950 border border-slate-800 space-y-1"><div class="font-bold text-emerald-300">4. Tripulação Viva</div><div class="text-slate-200">Coesão: <strong>' + e.crewAgency.cohesion + '%</strong></div><div class="text-[10px] text-slate-400">' + escFn(e.crewAgency.lastAutonomousAct) + '</div></div>' +
-          '<div class="p-2.5 rounded-lg bg-slate-950 border border-slate-800 space-y-1"><div class="font-bold text-rose-300">5. Diplomacia & Fama</div><div class="text-slate-200">Influência: <strong>' + e.diplomacy.regionalInfluence + '</strong> · Acordos: ' + e.diplomacy.activeTreaties + '</div><div class="text-[10px] text-slate-400">' + escFn(e.diplomacy.lastEnvoyNote) + '</div></div>' +
-        '</div>' +
-      '</div>';
-
-    let host = container.querySelector('#uvp-systemic-5-host');
-    if (!host) {
-      host = document.createElement('div');
-      host.id = 'uvp-systemic-5-host';
-      container.insertBefore(host, container.firstChild || null);
-    }
-    host.innerHTML = html;
-
-    const rBtn = host.querySelector('#sys5-btn-repair');
-    const sBtn = host.querySelector('#sys5-btn-supply');
-    const dBtn = host.querySelector('#sys5-btn-diplo');
-    if (rBtn) rBtn.onclick = () => {
-      const res = executeNavalAction('repair');
-      if (typeof showToast === 'function') showToast(res.msg, res.ok ? 'ok' : 'err');
-      if (typeof updateHeader === 'function') updateHeader();
-      renderDashboardPanel(container);
-    };
-    if (sBtn) sBtn.onclick = () => {
-      const res = executeTradeAction('supplies');
-      if (typeof showToast === 'function') showToast(res.msg, res.ok ? 'ok' : 'err');
-      if (typeof updateHeader === 'function') updateHeader();
-      renderDashboardPanel(container);
-    };
-    if (dBtn) dBtn.onclick = () => {
-      const res = negotiateFactionAction(0);
-      if (typeof showToast === 'function') showToast(res.msg, res.ok ? 'ok' : 'err');
-      renderDashboardPanel(container);
-    };
-  }
-
   window.UVP_SYSTEMIC_ENGINES = Object.freeze({
     version: '5.0.0',
     engines: ENGINE_SPECS,
@@ -290,6 +233,5 @@
     executeTradeAction,
     negotiateFactionAction,
     getCompactBrief,
-    renderDashboardPanel
   });
 })();

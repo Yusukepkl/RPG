@@ -199,7 +199,7 @@ function collectFullContextSnapshot() {
     crewDiariesCount: Object.keys(state.crewDiaries || {}).length,
     trackedQuestId: state.trackedQuestId || null,
     grandLineOpen: state.locks ? !state.locks.grandLineLockedUntilReady : true,
-    powerMatrixSystems: typeof POWER_INTERACTION_MATRIX !== 'undefined' ? POWER_INTERACTION_MATRIX.length : 0,
+    powerNatures: Object.keys(POWER_NATURES).length,
     auditBatteryRuns: (state.auditBatteryLogs || []).length,
     injuriesActive: (state.injuries || []).length,
     pendingDelayedConsequences: (state.delayedConsequences || []).filter(d => !d.fired).length,
@@ -244,16 +244,15 @@ function run10SceneAuditBattery(reason = 'manual') {
     { name: 'Pacote Profissional 50/50 ativo & verificado', ok: typeof PRO_PACK_50 !== 'undefined' && PRO_PACK_50.length === 50 && pro50RunSafeDiagnostic().packActive.ok === true },
     { name: 'Sistema Jujutsu Kaisen (Inatas, Domínios & Domínio Simples)', ok: typeof JUJUTSU_CATALOG !== 'undefined' && JUJUTSU_CATALOG.length >= 120 && state.locks && state.locks.noManualJujutsuAdd === true },
     { name: 'Sistemas Haki, Respiração, Nen & Ki', ok: typeof UNIVERSAL_POWERS_4 !== 'undefined' && UNIVERSAL_POWERS_4.length >= 60 && state.locks && state.locks.noManualPowerSystemAdd === true },
-    { name: 'Motor de Poderes 50/50 & trava story-only', ok: typeof POWER_ENGINE_50 !== 'undefined' && POWER_ENGINE_50.length === 50 && state.locks && state.locks.noManualPowerUnlock === true },
     { name: 'Arquitetura & Banco 50/50 (registry sem eval)', ok: typeof APP_DB_50 !== 'undefined' && APP_DB_50.length === 50 && adb50GetRegistryCount() === 50 && adb50AuditAllDuplicates().ok === true },
     { name: 'Modo Mobile Pro (100/100 melhorias ativas)', ok: typeof MOBILE_PRO_100 !== 'undefined' && MOBILE_PRO_100.length === 100 && mobProGetStatus().enabled === true },
     { name: 'Bloco 1: Arquitetura SemVer & EventBus (zero eval)', ok: typeof APP_CONFIG !== 'undefined' && typeof AppEventBus !== 'undefined' && typeof PRO_PACK_50_REGISTRY !== 'undefined' },
     { name: 'Bloco 2: Save Slots 1/2/3 & CSV Ledger', ok: listSaveSlots().length === 3 && typeof exportLedgerCsv === 'function' && typeof sanitizeImportedObject === 'function' },
-    { name: 'Bloco 3: Promessas, Dívidas Morais & Recap', ok: typeof addNarrativePromise === 'function' && typeof getPreviousEpisodeRecap === 'function' },
+    { name: 'Bloco 3: Promessas & Recap', ok: typeof window.UVP_NPC_ENGINE.giveWord === 'function' && typeof getPreviousEpisodeRecap === 'function' },
     { name: 'Bloco 4: Viagem, Clima 3 Dias & Taxa Portuária', ok: estimateTravelDays(60, 6, 1) >= 1 && window.UVP_LIVING_WORLD.forecastHere().days.length >= 1 },
     { name: 'Bloco 5: Capacidade do navio & Saúde do Bando', ok: checkShipCrewCapacity().max === 12 && getCrewHealthSummary().cohesion === 100 },
     { name: 'Bloco 6: Espólio Justo & Runway 7 dias', ok: splitLootFairly(1000, 2).shipShare === 300 && typeof getSeaEconomySummary === 'function' },
-    { name: 'Bloco 7: Busca Global Poderes & Custo/Limite 100%', ok: validateAllPowerCostsAndLimits().ok === true && pe50FilterByCostType('vida') > 0 },
+    { name: 'Bloco 7: Busca Global Poderes & Custo/Limite 100%', ok: validateAllPowerCostsAndLimits().ok === true },
     { name: 'Bloco 8: Modo Jogador Limpo & Modal Atalhos', ok: typeof togglePlayerCleanMode === 'function' && typeof openShortcutsModal === 'function' },
     { name: 'Bloco 9: TTS Sanitizado & Som Ambiente OFF padrão', ok: sanitizeTtsText('500 B$').includes('berries') && splitTtsChunks('Teste um. Teste dois.', 80).length >= 1 },
     { name: 'Bloco 10: Roadmap Vivo 10/10 Blocos (500 melhorias)', ok: verifyAll10BlocksIntegrity().blocksCompleted === 10 && verifyAll10BlocksIntegrity().totalMappedItems === 500 },
@@ -297,11 +296,6 @@ function run10SceneAuditBattery(reason = 'manual') {
   if (typeof window === 'undefined') return;
 
   // B01-I013: Monotonic ID generator (collision-free even inside fast loops)
-  let _idSeq = 0;
-  function createId(prefix = 'uvp') {
-    _idSeq = (_idSeq + 1) % 1000000;
-    return `${String(prefix)}-${Date.now().toString(36)}-${_idSeq.toString(36)}`;
-  }
 
   // B01-I046: Shared utility functions
   const utils = Object.freeze({
@@ -524,8 +518,6 @@ function run10SceneAuditBattery(reason = 'manual') {
     version: '5.0.0',
     util: UVP_UTIL,
     tabs: VALID_TABS,
-    isValidTab,
-    createId,
     verifyRegistry,
     utils,
     bus,
@@ -1006,7 +998,7 @@ function run10SceneAuditBattery(reason = 'manual') {
     const snap = readPreReset();
     if (!snap) return UVP.utils.result(false, false, 'sem-copia');
     const res = window.UVP_PERSISTENCE.applyStateTransactional(JSON.stringify(snap.snapshot), {
-      snapshotName: 'pre-restore-reset', causeType: 'SAVE_IMPORTED', eventType: 'SAVE_IMPORTED', label: 'Campanha recuperada de antes do recomeço',
+      causeType: 'SAVE_IMPORTED', eventType: 'SAVE_IMPORTED', label: 'Campanha recuperada de antes do recomeço',
       entity: 'SAVE_IMPORT', source: 'pre-reset', resource: 'save:import', forceIdb: true, render: true
     });
     if (!res.ok) return UVP.utils.result(false, false, res.error || 'falha');
@@ -1183,12 +1175,7 @@ function run10SceneAuditBattery(reason = 'manual') {
     const diff = Math.abs((SEA_ORDER[originSea] ?? 0) - (SEA_ORDER[targetSea] ?? 0));
     return diff === 0 ? 1 : diff === 1 ? 4 : 9;
   }
-  /** Faixa da reputação com uma facção: leitura de factionStanding (módulo 02, faccoes-e-bandos 13.1). */
-  function getFactionPerk(repScore) {
-    const st = factionStanding(repScore);
-    return { tier: st.label, standing: st.id, discountPct: Math.round((1 - st.priceMult) * 100), alertLevel: st.alert };
-  }
-  window.UVP_WORLD = Object.freeze({ estimateNewsDelayDays, getFactionPerk });
+  window.UVP_WORLD = Object.freeze({ estimateNewsDelayDays });
 
   function classifyShipCondition(hpPct, inDock = false) {
     if (inDock) return 'Em Doca';
@@ -1203,11 +1190,6 @@ function run10SceneAuditBattery(reason = 'manual') {
     return { level: l, label: RISK_LABELS[l], damageRiskPct: l * 15 };
   }
   window.UVP_COMBAT = Object.freeze({ calcEscalationRisk });
-
-  // Escala única de fama: getCrewPhaseByBounty (módulo 02), a mesma do jornal (jornal-e-cartazes, 5).
-  window.UVP_PROG = Object.freeze({
-    classifyBountyPhase: (berries) => getCrewPhaseByBounty(Math.max(0, Number(berries) || 0))
-  });
 
   // Rótulos lidos pelos testes cp6 e pelo inventário de auditoria.
   window.UVP_QUALITY_META = Object.freeze({
@@ -1598,13 +1580,6 @@ function run10SceneAuditBattery(reason = 'manual') {
     });
   }
 
-  function getLastValidation() {
-    if (typeof state !== 'undefined' && state && Array.isArray(state.rulesAuditLog) && state.rulesAuditLog.length) {
-      return state.rulesAuditLog[0];
-    }
-    return null;
-  }
-
   function getRulesAuditSummary() {
     const locksCount = (typeof state !== 'undefined' && state && state.locks) ? Object.keys(state.locks).length : 0;
     const log = (typeof state !== 'undefined' && state && Array.isArray(state.rulesAuditLog)) ? state.rulesAuditLog : [];
@@ -1683,7 +1658,6 @@ function run10SceneAuditBattery(reason = 'manual') {
     validateAction,
     gate,
     validateRecruitOrder,
-    getLastValidation,
     getRulesAuditSummary,
     renderRulesAuthorityPanel
   });
