@@ -1352,7 +1352,7 @@ function renderVoiceAndRulesSection() {
           <div class="font-bold text-amber-200">Narrador Principal (Masculino · Títulos e Cenas)</div>
           <div class="text-[11px] text-slate-400">Ativo: <strong class="text-slate-100">${esc(narrVoice.name)}</strong> · ${esc(narrVoice.style)}</div>
           <div class="flex flex-wrap items-center gap-2">
-            <select id="cfg-narrator-select" class="flex-1 min-w-[180px] px-2.5 py-1.5 rounded bg-slate-900 border border-slate-700 text-xs text-slate-100">
+            <select id="cfg-narrator-select" aria-label="Voz do narrador" class="flex-1 min-w-[180px] px-2.5 py-1.5 rounded bg-slate-900 border border-slate-700 text-xs text-slate-100">
               ${PTBR_NARRATOR_PRESETS.map(p => `<option value="${p.id}" ${narrVoice.id === p.id ? 'selected' : ''}>${esc(p.label)}</option>`).join('')}
             </select>
             <button id="btn-test-narrator" class="px-3 py-1.5 rounded bg-amber-500/20 border border-amber-400/50 text-amber-200 font-semibold whitespace-nowrap">Ouvir título</button>
@@ -1380,7 +1380,7 @@ function renderVoiceAndRulesSection() {
         <div class="flex flex-wrap items-center justify-between gap-2">
           <h3 class="text-xs font-bold text-amber-200">Catálogo Completo (${filteredVoices.length.toLocaleString('pt-BR')} exibidas)</h3>
           <div class="flex flex-wrap items-center gap-2">
-            <select id="voice-age-filter" class="px-2.5 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-xs text-slate-100">
+            <select id="voice-age-filter" aria-label="Faixa de idade da voz" class="px-2.5 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-xs text-slate-100">
               <option value="todas" ${voiceLibAgeFilter === 'todas' ? 'selected' : ''}>Todas as idades</option>
               <option value="adolescente" ${voiceLibAgeFilter === 'adolescente' ? 'selected' : ''}>Adolescente (14–18)</option>
               <option value="jovem" ${voiceLibAgeFilter === 'jovem' ? 'selected' : ''}>Jovem (19–27)</option>
@@ -1388,7 +1388,7 @@ function renderVoiceAndRulesSection() {
               <option value="maduro" ${voiceLibAgeFilter === 'maduro' ? 'selected' : ''}>Maduro (43–59)</option>
               <option value="anciao" ${voiceLibAgeFilter === 'anciao' ? 'selected' : ''}>Ancião (60+)</option>
             </select>
-            <select id="voice-target-char" class="px-2.5 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-xs text-slate-100">
+            <select id="voice-target-char" aria-label="Personagem que recebe a voz" class="px-2.5 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-xs text-slate-100">
               ${charCandidates.map(c => `<option value="${esc(c)}">${esc(c)}</option>`).join('')}
             </select>
           </div>
@@ -1399,7 +1399,7 @@ function renderVoiceAndRulesSection() {
             ['M','Masculinas'],['F','Femininas'],['arquivadas','Arquivadas']
           ].map(([k,lbl]) => `<button data-vfilter="${k}" class="vfilter-btn px-3 py-1.5 rounded-md text-[11px] font-medium border ${voiceLibFilter === k ? 'bg-amber-500/20 border-amber-400 text-amber-200' : 'bg-slate-900 border-slate-700 text-slate-300'}">${lbl}</button>`).join('')}
         </div>
-        <input id="voice-lib-search" type="text" value="${esc(voiceLibQuery)}" placeholder="Buscar por nome, personalidade, motor ou dono (ex.: Jhon, Hiro, calma, grave)..." class="w-full px-3 py-2 rounded-lg bg-slate-950 border border-slate-700 text-xs text-slate-100">
+        <input id="voice-lib-search" type="text" value="${esc(voiceLibQuery)}" aria-label="Buscar por nome, personalidade, motor ou dono (ex.: Jhon, Hiro, calma, grave)" placeholder="Buscar por nome, personalidade, motor ou dono (ex.: Jhon, Hiro, calma, grave)..." class="w-full px-3 py-2 rounded-lg bg-slate-950 border border-slate-700 text-xs text-slate-100">
         <div class="grid sm:grid-cols-2 gap-2.5 text-xs">
           ${pageItems.map(v => {
             const owner = state.voiceAssignments[v.id];
@@ -1423,22 +1423,22 @@ function renderVoiceAndRulesSection() {
           }).join('')}
         </div>
         <div class="flex items-center justify-between text-[11px] text-slate-400 pt-1">
-          <button id="vpage-prev" class="px-3 py-1.5 rounded bg-slate-900 border border-slate-700 text-slate-200 ${voiceLibPage <= 1 ? 'opacity-40' : ''}">Anterior</button>
+          <button id="vpage-prev" class="px-3 py-1.5 rounded bg-slate-900 border border-slate-700 text-slate-200 disabled:opacity-40" ${voiceLibPage <= 1 ? 'disabled' : ''}>Anterior</button>
           <span class="tabular-nums">Página ${voiceLibPage} de ${totalPages} · ${filteredVoices.length.toLocaleString('pt-BR')} vozes</span>
-          <button id="vpage-next" class="px-3 py-1.5 rounded bg-slate-900 border border-slate-700 text-slate-200 ${voiceLibPage >= totalPages ? 'opacity-40' : ''}">Próxima</button>
+          <button id="vpage-next" class="px-3 py-1.5 rounded bg-slate-900 border border-slate-700 text-slate-200 disabled:opacity-40" ${voiceLibPage >= totalPages ? 'disabled' : ''}>Próxima</button>
         </div>
       </div>
 
       <details class="rounded-xl bg-slate-950/90 border border-slate-800 p-3" open>
         <summary class="cursor-pointer text-xs font-bold text-rose-300">Histórico de Casting e Travas (${(state.voiceRecastLog || []).length})</summary>
-        <div class="mt-2 space-y-1 max-h-32 overflow-y-auto scroll-thin text-[11px]">
+        <div class="mt-2 space-y-1 max-h-32 overflow-y-auto scroll-thin text-[11px]" tabindex="0" role="region" aria-label="Histórico de vozes">
           ${(state.voiceRecastLog || []).length ? state.voiceRecastLog.map(l => `<div class="p-2 rounded bg-slate-900 border border-slate-800 text-slate-300">${esc(l.msg)} · <span class="text-slate-500">${esc(l.ts)}</span></div>`).join('') : '<div class="text-slate-400">Nenhuma alteração manual registrada ainda.</div>'}
         </div>
       </details>
 
       <details class="rounded-xl bg-slate-950/90 border border-slate-800 p-3" open>
         <summary class="cursor-pointer text-xs font-bold text-amber-200">Regras e Travas da Aventura (${ADVENTURE_RULES_33.length})</summary>
-        <div class="mt-2 grid sm:grid-cols-2 lg:grid-cols-3 gap-2 max-h-96 overflow-y-auto scroll-thin text-xs">
+        <div class="mt-2 grid sm:grid-cols-2 lg:grid-cols-3 gap-2 max-h-96 overflow-y-auto scroll-thin text-xs" tabindex="0" role="region" aria-label="Regras da aventura">
           ${ADVENTURE_RULES_33.map(r => `
             <div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 space-y-1">
               <div class="flex items-start justify-between gap-2">
@@ -1470,7 +1470,7 @@ function renderVoiceAndRulesSection() {
         <div class="mt-2 grid sm:grid-cols-2 gap-2.5 text-xs">
           <div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 space-y-1 sm:col-span-2">
             <label class="font-bold text-slate-100">Frase de teste da biblioteca</label>
-            <input id="cfg-test-phrase" type="text" value="${esc(state.appConfig.testPhrase)}" class="w-full px-2.5 py-1.5 rounded bg-slate-950 border border-slate-700 text-xs text-slate-100">
+            <input id="cfg-test-phrase" aria-label="Frase de teste da voz" type="text" value="${esc(state.appConfig.testPhrase)}" class="w-full px-2.5 py-1.5 rounded bg-slate-950 border border-slate-700 text-xs text-slate-100">
           </div>
           <div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 flex items-center justify-between gap-2">
             <div><strong class="text-slate-100">Motor WAV local (/api/tts)</strong><div class="text-[10px] text-slate-400">Síntese offline com filtros de timbre por personagem</div></div>
@@ -1505,8 +1505,7 @@ function wireVoiceAndRulesEvents(el) {
   if (searchEl) searchEl.addEventListener('input', e => {
     voiceLibQuery = e.target.value;
     voiceLibPage = 1;
-    if (typeof preserveFocusRefresh === 'function') preserveFocusRefresh('#voice-lib-search', renderBanco);
-    else renderBanco();
+    renderBanco();
   });
   const prevBtn = el.querySelector('#vpage-prev');
   if (prevBtn) prevBtn.addEventListener('click', () => { if (voiceLibPage > 1) { voiceLibPage--; renderBanco(); } });

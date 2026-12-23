@@ -962,18 +962,16 @@ function run10SceneAuditBattery(reason = 'manual') {
     setSlotMeta(toSlot, { name: `${meta.name} (Cópia)`, desc: meta.desc });
     return UVP.utils.result(true, true, '', { from: res.from, to: res.to });
   }
-  /** Pacote de exportação de um slot: o estado salvo e o checksum do envelope único. */
-  function exportSlotBundle(slotNum) {
-    const envelope = window.UVP_PERSISTENCE.readSlot(slotNum);
-    if (!envelope || envelope.slot !== Number(slotNum)) return null;
-    return { schemaVersion: '4.1.0', slot: envelope.slot, savedAt: envelope.savedAt || null, meta: getSlotMeta(slotNum), checksum: envelope.checksum, payload: envelope.payload };
+  /** Pacote de exportação de um slot (esteja ele no localStorage ou só no IndexedDB), ou null se vazio. */
+  async function exportSlotBundle(slotNum) {
+    if (!window.UVP_PERSISTENCE.listSlots().some(({ slot }) => slot === Number(slotNum))) return null;
+    const found = await window.UVP_PERSISTENCE.readSlotPayload(slotNum);
+    if (!found.payload) return null;
+    return { schemaVersion: '4.1.0', slot: Number(slotNum), savedAt: found.savedAt, meta: getSlotMeta(slotNum), checksum: _uvpComputeFnv1a(JSON.stringify(found.payload)), payload: found.payload };
   }
-  function exportAllSlotsBundle() {
-    return {
-      schemaVersion: '4.1.0',
-      exportedAt: new Date().toISOString(),
-      slots: [1, 2, 3].map(n => exportSlotBundle(n)).filter(Boolean)
-    };
+  async function exportAllSlotsBundle() {
+    const slots = await Promise.all(window.UVP_PERSISTENCE.listSlots().map(({ slot }) => exportSlotBundle(slot)));
+    return { schemaVersion: '4.1.0', exportedAt: new Date().toISOString(), slots: slots.filter(Boolean) };
   }
 
   /** Cópia da campanha tirada antes de recomeçar; vale por sete dias. */
@@ -1223,7 +1221,10 @@ function run10SceneAuditBattery(reason = 'manual') {
     return done({ [bus]: bus === 'master' ? window.UVP_AUDIO.setMasterVolume(next) : window.UVP_AUDIO.setBusVolume(bus, next) });
   });
   UVP.actions.register('diag:exportTxt', () => UVP.export.downloadBlob('uvp-diagnostico-tecnico.txt', window.UVP_DIAG.exportDiagnosticText(), 'text/plain;charset=utf-8'));
-  UVP.actions.register('save:exportSlots', () => UVP.export.downloadJson('uvp-slots.json', window.UVP_STORE.exportAllSlotsBundle()));
+  UVP.actions.register('save:exportSlots', () => {
+    window.UVP_STORE.exportAllSlotsBundle().then(bundle => UVP.export.downloadJson('uvp-slots.json', bundle));
+    return done();
+  });
   UVP.actions.register('save:undoReset', () => {
     const r = window.UVP_STORE.restorePreReset();
     UVP_UTIL.safeToast(r.ok ? 'Campanha de antes do recomeço recuperada.' : 'Não há campanha para recuperar.', r.ok ? 'ok' : 'info');

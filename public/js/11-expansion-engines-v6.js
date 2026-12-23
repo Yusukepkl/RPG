@@ -2275,7 +2275,7 @@
               ? '<div class="text-[11px] text-emerald-200">Em viagem: ' + escHtml((activeV.fromName || activeV.fromLocId) + ' → ' + (activeV.toName || activeV.toLocId)) + ' (' + Math.ceil(activeV.daysRemaining) + 'd restantes · ' + escHtml(weatherHere().label) + ' · fadiga ' + v.voyage.crewFatigue + '%)</div>' +
                 '<button type="button" id="v6-voy-step" class="px-2.5 py-1 rounded bg-emerald-500/20 border border-emerald-400/40 text-emerald-200">Avançar 1 dia de viagem</button>'
               : '<div class="flex flex-wrap items-center gap-2">' +
-                  '<select id="v6-voy-dest" class="bg-slate-900 border border-slate-700 rounded px-2 py-1 text-slate-200">' + routeOpts + '</select>' +
+                  '<select id="v6-voy-dest" aria-label="Destino da viagem" class="bg-slate-900 border border-slate-700 rounded px-2 py-1 text-slate-200">' + routeOpts + '</select>' +
                   '<button type="button" id="v6-voy-start" class="px-2.5 py-1 rounded bg-emerald-500/20 border border-emerald-400/40 text-emerald-200">Iniciar viagem</button>' +
                 '</div>' +
                 '<div class="text-[11px] text-slate-400">Fadiga da tripulação: ' + v.voyage.crewFatigue + '% · Últimas rotas: ' + v.voyage.completed.length + '</div>') +

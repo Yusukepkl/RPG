@@ -233,11 +233,11 @@
             '<div class="text-[11px] text-slate-400">Painel único · Motores de resolução, forja, mistérios e resumo sistêmico</div>' +
             '<h3 class="font-display text-sm font-semibold text-slate-100">Mecânicas Operacionais</h3>' +
           '</div>' +
-          '<div class="flex flex-wrap gap-1.5" role="tablist">' +
-            '<button type="button" data-uni-mec="combate" class="' + segBtnClass(active === 'combate') + '">Combate & Regras</button>' +
-            '<button type="button" data-uni-mec="forja" class="' + segBtnClass(active === 'forja') + '">Forja & Manopla 1/1</button>' +
-            '<button type="button" data-uni-mec="misterios" class="' + segBtnClass(active === 'misterios') + '">Mistérios</button>' +
-            '<button type="button" data-uni-mec="sistemico" class="' + segBtnClass(active === 'sistemico') + '">Resumo Sistêmico</button>' +
+          '<div class="flex flex-wrap gap-1.5" role="group" aria-label="Seções de mecânicas">' +
+            '<button type="button" data-uni-mec="combate" aria-pressed="' + (active === 'combate') + '" class="' + segBtnClass(active === 'combate') + '">Combate & Regras</button>' +
+            '<button type="button" data-uni-mec="forja" aria-pressed="' + (active === 'forja') + '" class="' + segBtnClass(active === 'forja') + '">Forja & Manopla 1/1</button>' +
+            '<button type="button" data-uni-mec="misterios" aria-pressed="' + (active === 'misterios') + '" class="' + segBtnClass(active === 'misterios') + '">Mistérios</button>' +
+            '<button type="button" data-uni-mec="sistemico" aria-pressed="' + (active === 'sistemico') + '" class="' + segBtnClass(active === 'sistemico') + '">Resumo Sistêmico</button>' +
           '</div>' +
         '</div>' +
         bodyHtml +
@@ -355,7 +355,7 @@
                 '<span>Gerados: <strong>' + procSum.totalGenerated + '</strong> (NPCs ' + procSum.counts.localNpcs + ' · Cand ' + procSum.counts.crewCandidates + ' · Enc ' + procSum.counts.encounters + ' · Cont ' + procSum.counts.contracts + ' · Itens ' + procSum.counts.items + ') · <span class="' + (procAudit && procAudit.ok ? 'text-emerald-300' : 'text-rose-300') + '">' + (procAudit && procAudit.ok ? 'Íntegro' : 'Alerta') + '</span></span>' +
               '</div>'
             : '') +
-          '<div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-2 max-h-60 overflow-y-auto scroll-thin">' +
+          '<div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-2 max-h-60 overflow-y-auto scroll-thin" tabindex="0" role="region" aria-label="Pessoas do mundo">' +
             agents.map(a =>
               '<div class="p-2 rounded bg-slate-950 border border-slate-800 text-[11px]">' +
                 '<div class="text-slate-100 font-medium">' + escHtml(a.id + ' · ' + a.name) + '</div>' +
@@ -379,7 +379,7 @@
             (bgAudit ? '<span class="' + (bgAudit.ok ? 'text-emerald-300' : 'text-rose-300') + '">Background Vivo: ' + bgAudit.archetypesCount + ' arquétipos · ' + (bgAudit.ok ? '0 vazamentos' : bgAudit.issues.length + ' alerta(s)') + '</span>' : '') +
           '</div>' +
           (gmWorldBg && gmWorldBg.secretLayer ? '<div class="p-2.5 rounded bg-slate-950 border border-violet-500/40 text-[11px]"><strong class="text-violet-300">Camada Secreta de Background (' + escHtml(gmWorldBg.sea) + '):</strong> ' + escHtml(gmWorldBg.secretLayer) + '</div>' : '') +
-          '<div class="space-y-1.5 max-h-64 overflow-y-auto scroll-thin">' +
+          '<div class="space-y-1.5 max-h-64 overflow-y-auto scroll-thin" tabindex="0" role="region" aria-label="Mistérios e verdades">' +
             allMys.map(m => {
               const gmView = window.UVP_MYSTERY_ENGINE ? window.UVP_MYSTERY_ENGINE.getGmMysteryView(m.id, 'MESA_MESTRE') : null;
               return '<div class="p-2.5 rounded bg-slate-950 border border-slate-800 text-[11px]"><strong class="text-amber-200">' + escHtml(m.id) + '</strong>: ' + escHtml(gmView && !gmView.gmLocked ? gmView.authorTruth : '[Protegido — ative a revelação na Mesa Mestre]') + '</div>';
@@ -398,11 +398,11 @@
             '<button type="button" id="uni-cau-rb" class="px-3 py-1.5 rounded bg-rose-500/20 border border-rose-400/40 text-rose-200 whitespace-nowrap">Testar rollback</button>' +
           '</div>' +
           '<div class="grid md:grid-cols-2 gap-2.5">' +
-            '<div class="p-2.5 rounded bg-slate-950 border border-slate-800 space-y-1 max-h-44 overflow-y-auto scroll-thin">' +
+            '<div class="p-2.5 rounded bg-slate-950 border border-slate-800 space-y-1 max-h-44 overflow-y-auto scroll-thin" tabindex="0" role="region" aria-label="Transações recentes">' +
               '<div class="font-semibold text-slate-200">Transações recentes</div>' +
               (txs.length ? txs.map(t => '<div class="text-[11px] text-slate-300 tabular-nums"><strong>' + escHtml(t.id) + '</strong> · ' + escHtml(t.status) + ' · ' + escHtml(t.name) + '</div>').join('') : '<div class="text-[11px] text-slate-500">Nenhuma transação ainda.</div>') +
             '</div>' +
-            '<div class="p-2.5 rounded bg-slate-950 border border-slate-800 space-y-1 max-h-44 overflow-y-auto scroll-thin">' +
+            '<div class="p-2.5 rounded bg-slate-950 border border-slate-800 space-y-1 max-h-44 overflow-y-auto scroll-thin" tabindex="0" role="region" aria-label="Cadeias causais">' +
               '<div class="font-semibold text-slate-200">Cadeias causais</div>' +
               (nodes.length ? nodes.map(n => '<div class="text-[11px] text-slate-300 tabular-nums"><strong>' + escHtml(n.id) + '</strong> (Dia ' + n.worldDay + ') · ' + escHtml(n.label) + '</div>').join('') : '<div class="text-[11px] text-slate-500">Nenhum evento causal registrado ainda.</div>') +
             '</div>' +
@@ -441,7 +441,7 @@
                     '<div class="text-[11px] text-slate-300 tabular-nums">Docs: <strong>' + vecStats.docCount + '</strong> (' + vecStats.publicCount + ' públicos · ' + vecStats.gmOnlyCount + ' GM) · Vocab: <strong>' + vecStats.vocabSize + '</strong> · Upserts: ' + vecStats.incrementalUpserts + ' · <span class="' + (vecAudit && vecAudit.ok ? 'text-emerald-300' : 'text-rose-300') + '">' + (vecAudit && vecAudit.ok ? '0 vazamentos' : (vecAudit ? vecAudit.issues.length : 1) + ' alerta(s)') + '</span></div>' +
                   '</div>' +
                   '<div class="flex flex-wrap items-center gap-2">' +
-                    '<input id="uni-vec-q" type="text" placeholder="Buscar em todo o corpus vetorial (TF-IDF + BM25 + 3-grams)..." class="flex-1 min-w-[180px] px-2.5 py-1 rounded bg-slate-900 border border-slate-700 text-xs text-slate-100">' +
+                    '<input id="uni-vec-q" type="text" aria-label="Buscar em todo o corpus vetorial (TF-IDF + BM25 + 3-grams)" placeholder="Buscar em todo o corpus vetorial (TF-IDF + BM25 + 3-grams)..." class="flex-1 min-w-[180px] px-2.5 py-1 rounded bg-slate-900 border border-slate-700 text-xs text-slate-100">' +
                     '<label class="flex items-center gap-1 text-[11px] text-amber-200 whitespace-nowrap"><input id="uni-vec-gm" type="checkbox" class="accent-amber-400"> Incluir Verdade GM</label>' +
                     '<button type="button" id="uni-vec-go" class="px-2.5 py-1 rounded bg-violet-500/25 border border-violet-400/50 text-violet-100 text-xs font-semibold whitespace-nowrap">Buscar</button>' +
                     '<button type="button" id="uni-vec-rebuild" class="px-2.5 py-1 rounded bg-slate-800 border border-slate-600 text-slate-200 text-xs whitespace-nowrap">Reindexar Agora</button>' +

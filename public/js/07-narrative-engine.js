@@ -254,11 +254,11 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
    * fala pela ação escolhida dita em voz alta (captainLine).
    */
   const CAP_VOICES = {
-    combat: ["Ninguém corre. Olho no da frente.", "Pés firmes. Quem escorregar, levanta sozinho.", "Eles vieram. Então vamos."],
-    investigate: ["Ouvido aberto e boca fechada.", "Alguém aqui sabe mais do que diz.", "Devagar. O cais fala sozinho se a gente deixar."],
-    nautical: ["Amarra tudo antes da próxima maré.", "Olho no casco e no céu.", "Vento bom não espera ninguém."],
-    diplomatic: ["Eu falo primeiro. Vocês olham as mãos deles.", "Palavra dada vale aqui. Vamos ver a deles.", "Escuta antes de responder."],
-    bold: ["Solta as amarras.", "Bora ver o que tem do outro lado.", "Se fosse fácil, já tinha alguém lá."]
+    combat: ["Ninguém corre. Olho no da frente.", "Pés firmes. Quem escorregar, levanta sozinho.", "Eles vieram. Então vamos.", "Conta os da frente. Eu conto os de trás.", "Deixa a porta livre. Alguém vai querer sair.", "Respira antes. Depois não vai dar tempo."],
+    investigate: ["Ouvido aberto e boca fechada.", "Alguém aqui sabe mais do que diz.", "Devagar. O cais fala sozinho se a gente deixar.", "Paga a bebida e espera. Quem quer contar, conta.", "Repara em quem parou de falar quando a gente entrou.", "Uma pergunta por vez. E a mais importante por último."],
+    nautical: ["Amarra tudo antes da próxima maré.", "Olho no casco e no céu.", "Vento bom não espera ninguém.", "Nó duplo. O mar testa o simples.", "Quem não tá remando, tá bombeando.", "Se ranger de novo, me chama. Mesmo dormindo."],
+    diplomatic: ["Eu falo primeiro. Vocês olham as mãos deles.", "Palavra dada vale aqui. Vamos ver a deles.", "Escuta antes de responder.", "Ninguém senta de costas pra porta.", "Se sorrirem demais, a conta vem depois.", "Oferece pouco e olha pra cara deles."],
+    bold: ["Solta as amarras.", "Bora ver o que tem do outro lado.", "Se fosse fácil, já tinha alguém lá.", "Um passo de cada vez, mas pra frente.", "Alguém tem que ir primeiro.", "Dá pra voltar depois. Agora, não."]
   };
 
   /**
@@ -272,7 +272,9 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       dialogues: [
         "Dois na escada, um no telhado. Eu fico com a escada.",
         "Se vierem pelo cais, a saída é a rampa dos barris. Dali ninguém passa.",
-        "Já soltei a bainha. Quem bater primeiro aqui decide a briga."
+        "Já soltei a bainha. Quem bater primeiro aqui decide a briga.",
+        "Ele segura a faca com a mão errada. Ou é canhoto, ou quer que a gente pense isso.",
+        "Dormi mal e acordei de mau humor. Hoje é um bom dia pra alguém me provocar."
       ]
     },
     Atirador: {
@@ -280,7 +282,9 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       dialogues: [
         "Vento cruzado, vindo de terra. Daqui eu acerto o lampião, não o homem.",
         "Quatro janelas abertas na rua de cima. Duas têm gente parada demais.",
-        "Tenho tiro pra uma troca, talvez duas. Depois é no braço."
+        "Tenho tiro pra uma troca, talvez duas. Depois é no braço.",
+        "Três passos pra esquerda e o sol cega quem olhar pra cá. A gente fica ali.",
+        "Aquele barril tem água. O do lado, não. Repara no som."
       ]
     },
     Artilheiro: {
@@ -288,7 +292,9 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       dialogues: [
         "Pavio seco e canhão de bombordo carregado. Se aquele casco virar a proa pra cá, a primeira salva pega na linha d'água.",
         "Guardei a pólvora boa no porão de baixo, longe da maresia. Uma faísca errada e quem afunda é a gente.",
-        "Dá pra derrubar o mastro deles sem tocar na carga. Só preciso de rumo firme e ninguém na frente da boca do canhão."
+        "Dá pra derrubar o mastro deles sem tocar na carga. Só preciso de rumo firme e ninguém na frente da boca do canhão.",
+        "Duas balas de ferro com ferrugem. Voam torto. De perto, ninguém reclama.",
+        "Se ouvir um estalo antes do estrondo, abaixa. Não pergunta, abaixa."
       ]
     },
     Navegador: {
@@ -296,7 +302,9 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       dialogues: [
         "A maré vira antes do almoço. Saindo depois, a gente sai contra a corrente e chega de noite.",
         "Esse canal não tá em carta nenhuma da Marinha. Pela fenda das falésias corta caminho, se o fundo deixar.",
-        "Gaivota voando baixo e céu amarelado. Vem borrasca. Quero abrigo antes de escurecer."
+        "Gaivota voando baixo e céu amarelado. Vem borrasca. Quero abrigo antes de escurecer.",
+        "Dois caminhos. O curto passa na frente da patrulha. O longo passa fome.",
+        "Quem mexeu no meu compasso? Tava virado pro norte quando eu saí."
       ]
     },
     Inventor: {
@@ -304,7 +312,9 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       dialogues: [
         "Se eu soldar essa... não, espera. Se eu amarrar a bomba no eixo, o guincho puxa sozinho.",
         "Me dá uma tarde e aquela sucata vira polia. Duas tardes, vira duas.",
-        "Quebrou? Ótimo. Agora eu sei onde era fraco."
+        "Quebrou? Ótimo. Agora eu sei onde era fraco.",
+        "Isso aqui era uma dobradiça. Agora é uma tranca. Não encosta ainda.",
+        "Preciso de arame, sebo e uma hora. O sebo eu já peguei da cozinha. Não conta."
       ]
     },
     Carpinteiro: {
@@ -312,7 +322,9 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       dialogues: [
         "Ela aguenta mais uma ressaca. Duas, não. A tábua de bombordo tá gemendo desde ontem.",
         "Calafetei a popa de novo. Ela reclama, mas segura.",
-        "Se for encostar naquele cais de pedra, encosta devagar. Ela não gosta de pedra."
+        "Se for encostar naquele cais de pedra, encosta devagar. Ela não gosta de pedra.",
+        "Essa tábua aguenta mais um inverno. A do lado não chega na próxima lua.",
+        "Quem pregou isso aqui tava com pressa. Vou ter que soltar tudo e pregar de novo."
       ]
     },
     Cozinheiro: {
@@ -320,7 +332,9 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       dialogues: [
         "Ninguém sobe pra vigia sem comer. Ninguém. Pega a tigela.",
         "O caixa dá pra umas semanas de feijão. Peixe, só se alguém pescar.",
-        "Separei o caldo grosso pra quem vai remar. O resto come pão e não reclama."
+        "Separei o caldo grosso pra quem vai remar. O resto come pão e não reclama.",
+        "Sumiu um queijo. Eu sei o peso dele e vou olhar pra cara de cada um.",
+        "O sal acabou. Dá pra trocar por peixe seco na rua de trás, se alguém acordar cedo."
       ]
     },
     Medico: {
@@ -328,7 +342,9 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       dialogues: [
         "Senta. Não, não tá tudo bem. Tá sangrando na minha madeira limpa.",
         "Esse corte fecha em uns dias se você parar de abrir ele toda vez que levanta a espada.",
-        "Quem tá dizendo que dormiu bem tá mentindo. Eu ouvi vocês a noite inteira."
+        "Quem tá dizendo que dormiu bem tá mentindo. Eu ouvi vocês a noite inteira.",
+        "Lava essa mão. Com sabão. Eu espero.",
+        "Tenho atadura pra dois. Se três voltarem furados, alguém escolhe."
       ]
     },
     Timoneiro: {
@@ -336,7 +352,9 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       dialogues: [
         "Canal estreito. Segura todo mundo que eu passo raspando.",
         "Leme pesado hoje. Tem alga no fundo, ou tem coisa pior.",
-        "Chego pela sombra do farol. Eles só veem a gente quando for tarde."
+        "Chego pela sombra do farol. Eles só veem a gente quando for tarde.",
+        "Maré puxando pra pedra. Dou a volta e ninguém discute.",
+        "Prefiro perder uma hora do que o leme."
       ]
     },
     Vigia: {
@@ -344,7 +362,9 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       dialogues: [
         "Vela sem bandeira a leste. Parada demais pra ser pesca.",
         "O homem do chapéu cinza passou três vezes pelo mesmo beco. Não é visita.",
-        "Fumaça na ilha de trás. Pouca. Fogueira de quem não quer ser visto."
+        "Fumaça na ilha de trás. Pouca. Fogueira de quem não quer ser visto.",
+        "A janela do armazém abriu de noite. Hoje tá pregada.",
+        "Contei nove no cais ontem. Hoje são sete, e os dois que faltam eram os quietos."
       ]
     },
     Musico: {
@@ -352,7 +372,9 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       dialogues: [
         "A cidade tá cantando música de despedida. Alguém importante vai embora hoje.",
         "Toquei na praça e ganhei duas moedas e um boato. O boato vale mais.",
-        "Bando que canta junto briga junto. Hoje à noite tem cantoria, nem que seja desafinada."
+        "Bando que canta junto briga junto. Hoje à noite tem cantoria, nem que seja desafinada.",
+        "Aprenderam o refrão. Se a patrulha perguntar, a gente nunca cantou isso aqui.",
+        "O velho do bar chorou na segunda estrofe. Tem história ali, e ele quer contar."
       ]
     },
     Especialista: {
@@ -360,40 +382,101 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       dialogues: [
         "Essa marca na parede não é de agora. Alguém raspou e pintou por cima, mal.",
         "Já vi esse selo antes. Não aqui. E não terminou bem da outra vez.",
-        "Me dá tempo com isso e eu digo de onde veio. Sem tempo, eu chuto, e chute custa caro."
+        "Me dá tempo com isso e eu digo de onde veio. Sem tempo, eu chuto, e chute custa caro.",
+        "Tem letra demais nesse papel pra dizer tão pouco. Alguém tá escondendo o assunto.",
+        "Não toca. Se for o que eu penso, encostar já é assinar."
       ]
     }
   };
 
   /** Uma frase de imagem por ritmo do diretor (guia, seção 4). */
   const BEAT_IMAGES = {
-    exploracao: ['A feira do cais já tá no fim e as gaivotas brigam pelo resto.', 'Rede secando no varal e criança correndo descalça entre os barris.', 'O sino do porto bate fora de hora, e ninguém parece estranhar.'],
-    politica: ['O mestre do porto sorri com a boca e conta moeda com os olhos.', 'Na taverna, as conversas baixam meio tom quando o bando entra.', 'Dois guardas fingem não olhar. Olham.'],
-    combate: ['O chão do cais tá molhado e escorrega pior que qualquer golpe.', 'Alguém derruba um lampião, e o óleo acende a ponta de uma rede.', 'A primeira lâmina pega no corrimão e arranca lasca.'],
-    respiro: ['O ensopado tem mais sal que peixe, e ninguém reclama.', 'Alguém afina um violão no convés e ri do próprio erro.', 'A roupa estendida no cordame pinga devagar no assoalho.']
+    exploracao: ['A feira do cais já tá no fim e as gaivotas brigam pelo resto.', 'Rede secando no varal e criança correndo descalça entre os barris.', 'O sino do porto bate fora de hora, e ninguém parece estranhar.', 'Um cachorro dorme em cima do cabo de amarração e não sai por nada.', 'Uma carroça passa coberta demais para quem diz levar nabo.', 'Tem pegada molhada subindo do mar, e só subindo.'],
+    politica: ['O mestre do porto sorri com a boca e conta moeda com os olhos.', 'Na taverna, as conversas baixam meio tom quando o bando entra.', 'Dois guardas fingem não olhar. Olham.', 'Dois mercadores apertam as mãos e limpam a palma na calça logo depois.', 'O escrivão risca um nome da lista e vira o papel para baixo.', 'Alguém paga a conta de uma mesa que ainda não pediu nada.'],
+    combate: ['O chão do cais tá molhado e escorrega pior que qualquer golpe.', 'Alguém derruba um lampião, e o óleo acende a ponta de uma rede.', 'A primeira lâmina pega no corrimão e arranca lasca.', 'As portas da rua fecham uma a uma, e o ferrolho faz mais barulho que a gente.', 'Um banco voa pela janela antes de alguém gritar.', 'Tem um dente no chão, e ninguém parou para ver de quem é.'],
+    respiro: ['O ensopado tem mais sal que peixe, e ninguém reclama.', 'Alguém afina um violão no convés e ri do próprio erro.', 'A roupa estendida no cordame pinga devagar no assoalho.', 'Alguém ronca dentro de um barril vazio, e apostam quanto tempo dura.', 'Uma bota seca ao sol, sozinha, e a outra ninguém sabe onde foi parar.', 'O café queimou de novo, e a caneca passa de mão em mão assim mesmo.']
   };
 
-  /** Uma frase de lugar por região (guia, "Tom por região"). */
+  /** Frases de lugar por região (guia, "Tom por região"). */
+  const HELL_LINES = ['O calor não seca nada. Só pesa.', 'A sombra aqui é mais quente que o sol lá de cima.', 'Ninguém pergunta há quanto tempo o outro chegou.', 'O chão estala, e quem mora aqui pisa sem olhar.'];
   const REGION_LINES = {
-    'East Blue': 'Cheiro de pão e peixe frito desce da rua de cima.',
-    'West Blue': 'Mercador grita preço em três sotaques no mesmo quarteirão.',
-    'North Blue': 'O frio entra pela gola e ninguém tira o casaco nem dentro da taverna.',
-    'South Blue': 'Martelo de forja ecoa do outro lado da baía o dia inteiro.',
-    'Grand Line': 'A agulha da bússola gira duas vezes e para, como se nada fosse.',
-    'Ilha dos Homens-Peixe': 'A luz chega verde, filtrada pela água lá em cima.',
-    'Ilhas do Céu': 'O ar é fino, e cada respiro custa um pouco mais.',
-    'Novo Mundo': 'Ninguém fala alto aqui.',
-    'Portal do Inferno': 'O calor não seca nada. Só pesa.',
-    'Inferno': 'O calor não seca nada. Só pesa.'
+    'East Blue': ['Cheiro de pão e peixe frito desce da rua de cima.', 'Uma avó discute o preço da sardinha como quem negocia tratado.', 'Moleque vende limonada morna e jura que é gelada.', 'Do outro lado da rua, alguém lava a calçada e molha quem passa.', 'O ferreiro para o martelo para cumprimentar todo mundo pelo nome.', 'Tem casamento na capela do morro, e o vento traz metade da música.'],
+    'West Blue': ['Mercador grita preço em três sotaques no mesmo quarteirão.', 'Um terno caro atravessa a rua, e a rua se afasta sem ele pedir.', 'O jornal de ontem embrulha o peixe de hoje, com a notícia virada para dentro.', 'Atrás do armazém, duas caixas trocam de dono sem ninguém contar as moedas.', 'A florista sabe quem morreu antes do padre.'],
+    'North Blue': ['O frio entra pela gola e ninguém tira o casaco nem dentro da taverna.', 'A neve cobre a rua, e as pegadas contam quem saiu cedo.', 'Quebram o gelo dos baldes com o cabo do machado.', 'A fumaça das chaminés sobe reta e some no cinza.', 'Quem conversa na rua conversa andando, para o pé não gelar.'],
+    'South Blue': ['Martelo de forja ecoa do outro lado da baía o dia inteiro.', 'O calor junta gente debaixo do mesmo toldo, e ali se sabe de tudo.', 'Fruta madura demais escorre das caixas, e as abelhas já acharam.', 'Um galo canta na hora errada e leva uma chinelada.', 'As redes ficam na sombra, e os donos delas também.'],
+    'Grand Line': ['A agulha da bússola gira duas vezes e para, como se nada fosse.', 'Chove de um lado da rua. Só de um lado.', 'O peixe na banca pisca, e o vendedor cobra mais caro por isso.', 'A maré subiu duas vezes desde o almoço, e ninguém comenta.', 'Uma placa avisa do que não fazer, e metade dela foi comida.', 'O vento muda de cheiro no meio da frase.'],
+    'Ilha dos Homens-Peixe': ['A luz chega verde, filtrada pela água lá em cima.', 'Um cardume passa pela janela do segundo andar.', 'A voz das pessoas chega um pouco depois da boca.', 'Bolha grande sobe devagar, e as crianças apostam qual estoura primeiro.', 'A pressão lembra o ouvido, toda hora, de onde a gente está.'],
+    'Ilhas do Céu': ['O ar é fino, e cada respiro custa um pouco mais.', 'O chão cede como colchão, e a xícara fica de pé assim mesmo.', 'Lá embaixo troveja, e aqui em cima faz sol.', 'Uma concha na mesa repete a conversa de ontem.', 'Quem deixa cair alguma coisa pela beirada não procura.'],
+    'Novo Mundo': ['Ninguém fala alto aqui.', 'O dono do bar olha as mãos antes do rosto.', 'Tem uma bandeira em cada porta, e todas são a mesma.', 'As ruínas do bairro velho ainda soltam calor.', 'Os barcos dormem com a proa virada para a saída.'],
+    'Portal do Inferno': HELL_LINES,
+    'Inferno': HELL_LINES
   };
 
   /** O mar pelo que se vê, nunca por nós, hPa ou porcentagem. */
   const HAZARD_LINES = {
-    Baixo: '',
-    Moderado: 'O vento firme já faz a amarra ranger.',
-    Elevado: 'O vento forte deita a fumaça das chaminés de lado.',
-    Borrasca: 'O céu fecha rápido, e os pescadores puxam os botes pra areia.'
+    Moderado: ['O vento firme já faz a amarra ranger.', 'As velas batem cheias, e quem tem chapéu segura.', 'A onda sobe um palmo e molha a barra da calça.', 'O mastro canta baixo quando a rajada passa.'],
+    Elevado: ['O vento forte deita a fumaça das chaminés de lado.', 'Um toldo solta de um canto e estala feito chicote.', 'A espuma passa por cima da mureta e corre pela pedra.', 'Falar agora é gritar, e gritar gasta fôlego.'],
+    Borrasca: ['O céu fecha rápido, e os pescadores puxam os botes pra areia.', 'O trovão chega antes da luz terminar.', 'A chuva vem de lado e apaga o que tem de lanterna.', 'O mar bate na pedra e o chão responde.']
   };
+
+  /** O que o cais acha do bando, conforme a fama no lugar. */
+  const REPUTATION_LINES = {
+    ruim: ['Pelo cais, olhares desconfiados acompanham cada passo do seu bando.', 'Uma mãe troca o filho de lado quando o bando passa.', 'O vendedor guarda o troco na mão e espera vocês irem embora.', 'Alguém cospe no chão, não perto o bastante para ser ofensa.'],
+    boa: ['Pelo cais, o nome do grupo já circula com respeito discreto entre os marinheiros.', 'Um estivador abre caminho com a caixa no ombro e acena com o queixo.', 'A dona da banca separa a fruta melhor sem dizer nada.', 'Dois moleques brigam para ver quem vai ser o capitão na brincadeira.'],
+    neutra: ['Pelo cais, ninguém subestima desconhecidos que chegam com postura firme.', 'Perguntam de onde o bando veio, e não perguntam mais nada.', 'Os marinheiros medem o tamanho da bagagem antes do tamanho das pessoas.', 'O fiscal anota alguma coisa e não mostra o quê.']
+  };
+
+  /** O que a pessoa conhecida faz enquanto o bando passa. */
+  const PRESENCE_LINES = {
+    crianca: ['corre entre os barris e para só pra espiar quem desce do barco', 'conta os mastros em voz alta e erra no sete', 'arrasta um caranguejo num barbante e apresenta ele pelo nome'],
+    lutador: ['encosta num poste do cais e mede, sem pressa, quem desce do barco', 'passa pano na mesma arma há um bom tempo', 'come de pé, com as costas na parede e a rua inteira na frente', 'gira uma moeda entre os dedos e não perde ninguém de vista'],
+    civil: ['cuida da própria vida sem tirar o olho de quem desce do barco', 'reclama do preço da corda com quem quiser ouvir', 'empilha caixa e finge que não tá escutando', 'varre a mesma pedra duas vezes, de orelha em pé']
+  };
+
+  /** Cenas que uma frase do mundo espera antes de voltar, e por quantas o narrador se lembra dela. */
+  const LINE_REST = 9;
+  const LINE_MEMORY = 40;
+
+  /** Marca curta de uma frase: o save guarda a marca e o número da cena, não o texto. */
+  function lineMark(key) {
+    let h = 2166136261;
+    const t = String(key);
+    for (let i = 0; i < t.length; i++) h = Math.imul(h ^ t.charCodeAt(i), 16777619);
+    return (h >>> 0).toString(36);
+  }
+
+  /**
+   * Escolhe uma frase que o narrador não disse há pouco e se lembra dela em `state.narratorLines`.
+   * Roda só quando a cena nasce (criação e avanço), dentro da transação da cena.
+   * @param {Array<string|{key: string, text: string}>} candidates `key` junta frases do mesmo molde.
+   * @param {number} sceneNumber
+   * @param {{rest?: number, once?: boolean, always?: boolean, inOrder?: boolean}} [opts] `once`: só volta depois que
+   *   o narrador esquece; `always`: sem frase descansada, volta a
+   *   mais antiga (senão devolve ''); `inOrder`: respeita a ordem dada em vez de girar com a cena.
+   * @returns {string}
+   */
+  function freshLine(candidates, sceneNumber, opts) {
+    const o = opts || {};
+    const rest = o.once ? LINE_MEMORY : o.rest || LINE_REST;
+    const now = Number(sceneNumber) || 0;
+    if (!state.narratorLines || typeof state.narratorLines !== 'object' || Array.isArray(state.narratorLines)) state.narratorLines = {};
+    const memory = state.narratorLines;
+    Object.keys(memory).forEach(k => { if (!(memory[k] <= now && now - memory[k] < LINE_MEMORY)) delete memory[k]; });
+    const list = (candidates || [])
+      .map(c => (typeof c === 'string' ? { key: c, text: c } : c))
+      .filter(c => c && c.text)
+      .map(c => ({ mark: lineMark(c.key), text: c.text }));
+    if (!list.length) return '';
+    const from = o.inOrder ? 0 : now % list.length;
+    const turn = list.slice(from).concat(list.slice(0, from));
+    // Refazer a mesma cena não conta como repetição.
+    const age = c => (c.mark in memory && memory[c.mark] !== now ? now - memory[c.mark] : Infinity);
+    let pick = turn.find(c => age(c) >= rest);
+    if (!pick && o.always) pick = turn.reduce((best, c) => (age(c) > age(best) ? c : best));
+    if (!pick) return '';
+    memory[pick.mark] = now;
+    return pick.text;
+  }
 
   /**
    * Um mistério na boca do cais. Título em forma de pergunta vira pergunta de alguém no balcão;
@@ -903,7 +986,6 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     const sysBrief = (typeof window !== 'undefined' && window.UVP_SYSTEMIC_ENGINES && typeof window.UVP_SYSTEMIC_ENGINES.getCompactBrief === 'function')
       ? window.UVP_SYSTEMIC_ENGINES.getCompactBrief()
       : null;
-    const latestRumor = (state.rumors && state.rumors[0]) ? state.rumors[0] : null;
 
     const directorBeat = (liveCtx && liveCtx.director && liveCtx.director.beat) || 'exploracao';
     const liveNpcs = (liveCtx && liveCtx.liveNpcs) || [];
@@ -914,7 +996,6 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       : null;
     const voyageActive = Boolean(liveCtx && liveCtx.voyage && liveCtx.voyage.active);
     const activeInjuries = (liveCtx && liveCtx.injuries) || [];
-    const leadHeadline = (liveCtx && liveCtx.headlines && liveCtx.headlines[0]) || '';
     const localRep = (liveCtx && liveCtx.reputation) ? liveCtx.reputation.local : 0;
 
     // Arcos 2 a 5: na crise e na fuga a cena inteira é aquilo; fora delas, o diretor só acrescenta convites.
@@ -941,31 +1022,34 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     // Imagem, movimento e pressão (guia, seção 3). Sem nós, hPa, porcentagem nem "Dia N".
     const pickOf = (arr) => arr[Math.abs(Number(sceneNumber) || 0) % arr.length];
     const region = regionForProse(state);
-    const hazardLine = sysBrief ? (HAZARD_LINES[sysBrief.hazardLevel] || '') : '';
+    const fresh = (list, opts) => freshLine(list, sceneNumber, opts);
+    const hazardLine = moment || !sysBrief ? '' : fresh(HAZARD_LINES[sysBrief.hazardLevel]);
     const moved = sanitizeNarrativeOutput(outcome);
     let openingText;
     if (voyageActive) {
       const v = liveCtx.voyage;
       const dest = placeNameForProse(v.toLocId);
-      const pressure = v.water < 30 ? 'Os barris de água já soam ocos quando alguém bate.'
-        : v.food < 30 ? 'A ração encolheu de novo no prato de todo mundo.'
-          : v.daysRemaining <= 1 ? `${dest} deve aparecer antes da próxima maré.`
-            : v.daysRemaining <= 3 ? `Ainda tem uns dias de mar até ${dest}.`
-              : `${dest} ainda tá longe.`;
+      const pressure = fresh(v.water < 30 ? ['Os barris de água já soam ocos quando alguém bate.', 'A concha raspa no fundo do barril, e todo mundo ouve.', 'Alguém lambe a chuva da vela e não acha graça.']
+        : v.food < 30 ? ['A ração encolheu de novo no prato de todo mundo.', 'A bolacha dura virou assunto, e depois virou briga.', 'Pescaram duas vezes hoje. O balde voltou vazio nas duas.']
+          : v.daysRemaining <= 1 ? [{ key: 'chegada-1', text: `${dest} deve aparecer antes da próxima maré.` }, { key: 'chegada-2', text: `Tem pássaro de terra no mastro. ${dest} tá perto.` }]
+            : v.daysRemaining <= 3 ? [{ key: 'perto-1', text: `Ainda tem uns dias de mar até ${dest}.` }, { key: 'perto-2', text: `Na carta, ${dest} já cabe entre dois dedos.` }, { key: 'perto-3', text: 'A água muda de cor, e ninguém confia nela ainda.' }]
+              : [{ key: 'longe-1', text: `${dest} ainda tá longe.` }, { key: 'longe-2', text: `Nem sinal de ${dest}, só água para todo lado.` }, { key: 'longe-3', text: 'Um navio cruza o horizonte e não muda de rumo.' }, { key: 'longe-4', text: 'De noite, a única luz é a do próprio convés.' }]);
       const roughSea = sysBrief && (sysBrief.hazardLevel === 'Elevado' || sysBrief.hazardLevel === 'Borrasca');
-      openingText = [roughSea ? 'Mar aberto, e o tempo virando.' : `${weather} em mar aberto.`, moved, hazardLine || pressure].filter(Boolean).join(' ');
-      if (hazardLine) openingText += ' ' + pressure;
+      const seaSky = fresh(roughSea ? ['Mar aberto, e o tempo virando.', 'A água fica escura antes do céu.', 'O horizonte sumiu faz uma hora.']
+        : [{ key: 'mar-1', text: `${weather} em mar aberto.` }, { key: 'mar-2', text: `${weather}, e nenhuma terra à vista.` }, { key: 'mar-3', text: `${weather}. O casco corta a água e o resto é silêncio.` }], { always: !moved });
+      openingText = [seaSky, moved, hazardLine, pressure].filter(Boolean).join(' ');
     } else if (moment) {
       openingText = [moved, pickOf(moment.images)].filter(Boolean).join(' ');
     } else {
-      const image = pickOf(BEAT_IMAGES[directorBeat] || BEAT_IMAGES.exploracao);
+      const image = fresh(BEAT_IMAGES[directorBeat] || BEAT_IMAGES.exploracao);
       // Mar virando manda na abertura; senão o clima da cena e a imagem do momento.
       const rough = sysBrief && (sysBrief.hazardLevel === 'Elevado' || sysBrief.hazardLevel === 'Borrasca');
-      const sky = rough ? `Tempo virando sobre ${loc}.` : `${weather} sobre ${loc}.`;
-      openingText = [sky, image, moved, hazardLine || REGION_LINES[region] || ''].filter(Boolean).join(' ');
+      const sky = fresh(rough ? [{ key: 'virando-1', text: `Tempo virando sobre ${loc}.` }, { key: 'virando-2', text: `Em ${loc}, já tem gente pregando tábua na janela.` }]
+        : [{ key: 'ceu-1', text: `${weather} sobre ${loc}.` }, { key: 'ceu-2', text: `${weather}, e ${loc} segue no próprio passo.` }, { key: 'ceu-3', text: `${weather}. No cais de ${loc}, a carga não para de descer.` }], { always: !image && !moved });
+      openingText = [sky, image, moved, hazardLine || fresh(REGION_LINES[region])].filter(Boolean).join(' ');
     }
 
-    const capSpeech = moment ? pickOf(moment.captain) : capLines[sceneNumber % capLines.length];
+    const capSpeech = moment ? pickOf(moment.captain) : fresh(capLines, { always: true });
     const paragraphs = [
       {
         speaker: 'Narrador',
@@ -988,7 +1072,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
         || Object.values(CREW_PERSONAS).find(pp => pp.match.test(String(sideCrew.role || '')));
       const sideLabel = sideClass ? (sideClass.classLabel + (sideClass.subclass ? '/' + sideClass.subclass : '')) : sideCrew.role;
       if (pData) {
-        const line = pData.dialogues[sceneNumber % pData.dialogues.length];
+        const line = fresh(pData.dialogues, { always: true });
         paragraphs.push({
           speaker: `${sideCrew.name} (${sideLabel})`,
           emotion: pData.emotion || 'A bordo',
@@ -1005,24 +1089,16 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
 
     // Presença viva real de agentes do UVP_NPC_BRAIN (mortos são estritamente excluídos)
     if (!voyageActive && leadNpc && !moment) {
-      const repNote = localRep <= -10
-        ? 'olhares desconfiados acompanham cada passo do seu bando'
-        : localRep >= 10
-          ? 'o nome do grupo já circula com respeito discreto entre os marinheiros'
-          : 'ninguém subestima desconhecidos que chegam com postura firme';
-      paragraphs.push({
-        speaker: 'Narrador',
-        emotion: 'No cais',
-        // Pessoa conhecida aparece pelo ofício ou pelo jeito de lutar, nunca por facção ou objetivo cru.
-        text: (() => {
-          const who = (typeof window !== 'undefined' && window.UVP_NPC_ENGINE) ? window.UVP_NPC_ENGINE.presenceLabel(leadNpc.id) : '';
-          const rec = (typeof window !== 'undefined' && window.UVP_NPC_ENGINE) ? window.UVP_NPC_ENGINE.findKnown(leadNpc.id) : null;
-          const doing = rec && rec.ageGroup === 'crianca' ? 'corre entre os barris e para só pra espiar quem desce do barco'
-            : rec && rec.kind && rec.kind !== 'civil' ? 'encosta num poste do cais e mede, sem pressa, quem desce do barco'
-              : 'cuida da própria vida sem tirar o olho de quem desce do barco';
-          return `Nas docas de ${loc}, ${leadNpc.name}${who ? `, ${sanitizeNarrativeOutput(who)},` : ''} ${doing}. Pelo cais, ${repNote}.`;
-        })()
-      });
+      const repLine = fresh(REPUTATION_LINES[localRep <= -10 ? 'ruim' : localRep >= 10 ? 'boa' : 'neutra']);
+      const who = (typeof window !== 'undefined' && window.UVP_NPC_ENGINE) ? window.UVP_NPC_ENGINE.presenceLabel(leadNpc.id) : '';
+      const rec = (typeof window !== 'undefined' && window.UVP_NPC_ENGINE) ? window.UVP_NPC_ENGINE.findKnown(leadNpc.id) : null;
+      const ways = PRESENCE_LINES[rec && rec.ageGroup === 'crianca' ? 'crianca' : rec && rec.kind && rec.kind !== 'civil' ? 'lutador' : 'civil'];
+      // Quem não aparece há algumas cenas é sempre apresentado; quem segue ali só volta com um gesto novo.
+      const introduce = Boolean(fresh([{ key: 'presenca|' + leadNpc.name, text: leadNpc.name }]));
+      const doing = fresh(ways, { always: introduce });
+      // Pessoa conhecida aparece pelo ofício ou pelo jeito de lutar, nunca por facção ou objetivo cru.
+      const seen = doing ? `Nas docas de ${loc}, ${leadNpc.name}${who ? `, ${sanitizeNarrativeOutput(who)},` : ''} ${doing}.` : '';
+      if (seen || repLine) paragraphs.push({ speaker: 'Narrador', emotion: 'No cais', text: [seen, repLine].filter(Boolean).join(' ') });
     }
 
     // Consequência física real de ferimentos permanentes ativos (UVP_DIRECTOR_ENGINE.respectInjuries)
@@ -1030,32 +1106,32 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       paragraphs.push({
         speaker: 'Narrador',
         emotion: 'O corpo cobra',
-        text: `${sanitizeNarrativeOutput(activeInjuries.slice(0, 2).map(t => String(t).replace(/\s*\([^)]*\)/g, '')).join(' e ')).replace(/^./, c => c.toUpperCase())} ainda cobra cada movimento brusco. Alguém já deixou atadura limpa do lado da rede, antes de ser pedido.`
+        text: `${sanitizeNarrativeOutput(activeInjuries.slice(0, 2).map(t => String(t).replace(/\s*\([^)]*\)/g, '')).join(' e ')).replace(/^./, c => c.toUpperCase())} ${fresh(['ainda cobra cada movimento brusco. Alguém já deixou atadura limpa do lado da rede, antes de ser pedido.', 'lateja quando o tempo muda, e o tempo mudou.', 'faz qualquer escada parecer mais alta.', 'não deixa ninguém dormir do lado preferido.'], { always: true })}`
       });
     }
 
     if (activeDC && !moment) {
-      paragraphs.push({
-        speaker: 'Narrador',
-        emotion: 'Coisa mal resolvida',
-        text: `${sanitizeNarrativeOutput(activeDC.title)} ainda tá no ar. No cais, duas conversas param quando o bando passa.`
-      });
+      const dcTitle = sanitizeNarrativeOutput(activeDC.title);
+      const dcLine = fresh([
+        { key: 'mal-resolvida-1', text: `${dcTitle} ainda tá no ar. No cais, duas conversas param quando o bando passa.` },
+        { key: 'mal-resolvida-2', text: `Ninguém fala em voz alta, mas é de ${dcTitle} que estão falando.` },
+        { key: 'mal-resolvida-3', text: `${dcTitle}: alguém escreveu isso a carvão no muro, e alguém tentou apagar.` }
+      ]);
+      if (dcLine) paragraphs.push({ speaker: 'Narrador', emotion: 'Coisa mal resolvida', text: dcLine });
     }
 
-    if (moment) {
-      // Sem gazeta nem boato: ninguém lê jornal no meio disso.
-    } else if (leadHeadline) {
-      paragraphs.push({
-        speaker: 'Narrador',
-        emotion: 'Notícia do mar',
-        text: `A gazeta chega molhada no barco do correio: "${sanitizeNarrativeOutput(leadHeadline)}"${activeMystery ? ' ' + mysteryAside(activeMystery.title) : ''}`
-      });
-    } else if (latestRumor) {
-      paragraphs.push({
-        speaker: 'Narrador',
-        emotion: 'Boato',
-        text: `Entre os barris da orla, corre um boato: "${sanitizeNarrativeOutput(latestRumor.spreadVersion)}" Quem conta já não lembra quem contou primeiro.`
-      });
+    if (!moment) {
+      // Cada manchete e cada boato chegam uma vez; o que o porto já leu não volta como novidade.
+      const headline = fresh(((liveCtx && liveCtx.headlines) || []).slice(0, 4).map(h => sanitizeNarrativeOutput(h)), { once: true, inOrder: true });
+      const rumor = headline ? '' : fresh((state.rumors || []).slice(0, 4).map(x => sanitizeNarrativeOutput(x && x.spreadVersion)), { once: true, inOrder: true });
+      if (headline) {
+        const lead = fresh(['A gazeta chega molhada no barco do correio:', 'A gaivota do jornal larga o rolo no meio da rua:', 'Alguém lê a gazeta em voz alta para quem não sabe ler:', 'Na porta da taverna, a primeira página já tá pregada:'], { always: true });
+        const aside = activeMystery ? fresh([{ key: 'balcao|' + activeMystery.title, text: mysteryAside(activeMystery.title) }]) : '';
+        paragraphs.push({ speaker: 'Narrador', emotion: 'Notícia do mar', text: `${lead} "${headline}"${aside ? ' ' + aside : ''}` });
+      } else if (rumor) {
+        const tail = fresh(['Quem conta já não lembra quem contou primeiro.', 'Na mesa do lado, a mesma história já tem outro final.', 'Metade do balcão acredita. A outra metade pagou para ouvir.']);
+        paragraphs.push({ speaker: 'Narrador', emotion: 'Boato', text: `Entre os barris da orla, corre um boato: "${rumor}"${tail ? ' ' + tail : ''}` });
+      }
     }
 
     // Gente de passagem e o bando do chapéu de palha: um sinal na prosa e o convite nas opções.
@@ -1064,10 +1140,13 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     const hatHere = people ? people.strawHatHere() : null;
     const hatAhead = people && !hatHere ? people.strawHatAhead() : null;
     const gov = people ? window.UVP_LIVING_WORLD.warlordHere() : null;
-    if (gov) paragraphs.push({ speaker: 'Narrador', emotion: 'Carta do Governo', text: gov.sign });
-    if (rare) paragraphs.push({ speaker: 'Narrador', emotion: 'Gente de passagem', text: rare.sign });
-    if (hatHere) paragraphs.push({ speaker: 'Narrador', emotion: 'Um navio diferente', text: `Um navio de bandeira engraçada está no porto: caveira com chapéu de palha. Em ${loc}, metade da rua ri deles e a outra metade fecha a janela.` });
-    else if (hatAhead && hatAhead.invited) paragraphs.push({ speaker: 'Narrador', emotion: 'Um recado', text: `Um pescador entrega um bilhete manchado de molho. A letra é péssima, mas dá para ler: o garoto do chapéu de palha espera o bando em ${hatAhead.name}, e não quer comer sozinho.` });
+    const govSign = gov ? fresh([gov.sign]) : '';
+    if (govSign) paragraphs.push({ speaker: 'Narrador', emotion: 'Carta do Governo', text: govSign });
+    const rareSign = rare ? fresh([rare.sign]) : '';
+    if (rareSign) paragraphs.push({ speaker: 'Narrador', emotion: 'Gente de passagem', text: rareSign });
+    const hatSign = hatHere ? fresh([{ key: 'chapeu-aqui|' + loc, text: `Um navio de bandeira engraçada está no porto: caveira com chapéu de palha. Em ${loc}, metade da rua ri deles e a outra metade fecha a janela.` }])
+      : hatAhead && hatAhead.invited ? fresh([{ key: 'chapeu-recado|' + hatAhead.name, text: `Um pescador entrega um bilhete manchado de molho. A letra é péssima, mas dá para ler: o garoto do chapéu de palha espera o bando em ${hatAhead.name}, e não quer comer sozinho.` }]) : '';
+    if (hatSign) paragraphs.push({ speaker: 'Narrador', emotion: hatHere ? 'Um navio diferente' : 'Um recado', text: hatSign });
 
     const options = [];
     // Briga só com quem luta: civil e criança nunca viram alvo de confronto oferecido.
@@ -1118,20 +1197,31 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
 
     // Opção B: Marinharia, reparo sincronizado de casco ou respiro tático (respeita ferimentos/fadiga)
     const needsRespiro = directorBeat === 'respiro' || (liveCtx && liveCtx.combatFatigue >= 35) || activeInjuries.length > 0;
-    options.push({
-      id: `opt-${sceneNumber}-b`,
-      label: needsRespiro
-        ? `Dar respiro tático ao grupo, tratar fadiga e reforçar o casco (${state.meta.hull}%)`
-        : 'Consolidar provisões, reforçar o cordame e coordenar a vigília do grupo',
-      rumo: needsRespiro ? 'Respiro & Reparo' : 'Marinharia & Sobrevivência',
-      prioridade: needsRespiro ? 'Recuperar fôlego sem apagar cicatrizes' : 'Preparo sem concessões',
-      risco: 'O tempo passa enquanto rivais se movimentam nas outras ilhas',
-      preco: 'Consumo racionado de víveres e manutenção física',
-      outcome: `A tripulação revisa as amarras, prega tábua nova onde o casco gemia e dorme em turnos, um olho aberto por vez.`,
-      hullDelta: 4,
-      suppliesDelta: -4,
-      engineAction: { type: 'rest_respiro' }
-    });
+    // Sem ferida nem casco furado, cuidar do bando é uma ideia de vez em quando, não a mesma linha em toda cena.
+    const hull = Number(state.meta.hull);
+    const ownShip = Boolean(String(state.meta.shipName || '').trim());
+    const offerRest = voyageActive || needsRespiro || hull < 90 || Boolean(fresh([{ key: 'opcao-preparo', text: 'preparo' }], { rest: 3 }));
+    if (offerRest) {
+      const care = !ownShip ? 'dormir em lugar seco' : hull < 100 ? `reforçar o casco (${hull}%)` : 'revisar o convés sem pressa';
+      options.push({
+        id: `opt-${sceneNumber}-b`,
+        label: fresh(needsRespiro
+          ? [{ key: 'respiro-1', text: `Dar um respiro ao grupo, tratar a fadiga e ${care}` }, { key: 'respiro-2', text: `Tirar o dia de respiro: curativo, sopa e ${care}` }, { key: 'respiro-3', text: `Parar para um respiro, trocar as ataduras e ${care}` }]
+          : ownShip
+            ? ['Consolidar provisões, reforçar o cordame e coordenar a vigília do grupo', 'Revisar amarras e velas antes que o tempo mude', 'Contar a despensa e remendar o que a viagem gastou', 'Baixar âncora por uma noite e pôr o navio em ordem']
+            : ['Repartir o que tem de comida e dormir em turnos', 'Afiar, remendar e contar o que ainda tem na mochila', 'Passar a noite com um de vigia por vez', 'Sentar, comer direito e pôr o equipamento em ordem'], { always: true }),
+        rumo: needsRespiro ? 'Respiro & Reparo' : ownShip ? 'Marinharia & Sobrevivência' : 'Preparo & Sobrevivência',
+        prioridade: needsRespiro ? 'Recuperar fôlego sem apagar cicatrizes' : 'Preparo sem concessões',
+        risco: 'O tempo passa enquanto rivais se movimentam nas outras ilhas',
+        preco: ownShip ? 'Consumo racionado de víveres e manutenção física' : 'Consumo racionado de víveres e um dia parado',
+        outcome: fresh(ownShip
+          ? ['A tripulação revisa as amarras, prega tábua nova onde o casco gemia e dorme em turnos, um olho aberto por vez.', 'O balde de breu passa de mão em mão, e no fim do dia o convés cheira a remendo novo.', 'Alguém costura vela, alguém costura gente, e a noite passa sem sino.', 'A despensa é contada duas vezes. A segunda conta sai menor, e ninguém confessa.']
+          : ['A comida é dividida em partes quase iguais, e cada um dorme um pouco com um olho aberto.', 'As botas secam perto do fogo, e as lâminas ganham fio outra vez.', 'A noite passa devagar, com um acordado e o resto fingindo que dorme.', 'Alguém remenda a mochila com linha de pesca, e o ponto fica torto e firme.'], { always: true }),
+        hullDelta: 4,
+        suppliesDelta: -4,
+        engineAction: { type: 'rest_respiro' }
+      });
+    }
 
     // Opção C: Investigação conectada ao UVP_MYSTERY_ENGINE (zero spoiler / apenas pista pública)
     if (activeMystery) {
@@ -1142,7 +1232,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
         prioridade: 'Coletar pista real sem atalhos',
         risco: 'Despertar atenção de quem protege o segredo no porto',
         preco: '1.000 B$ em subornos discretos e 2% de suprimentos',
-        outcome: `${cap} cruza testemunhos e marcas de carga nas docas, e uma pista nova aparece. ${mysteryAside(activeMystery.title)}`,
+        outcome: `${cap} ${fresh(voyageActive ? ['paga caro pelo diário de um barqueiro que cruza a rota, e uma pista nova aparece na margem.', 'troca moeda por conversa com um pesqueiro que passa, e um nome se repete.', 'compra uma carta velha de um barco mercante e acha uma anotação que não é do dono.'] : ['cruza testemunhos e marcas de carga nas docas, e uma pista nova aparece.', 'paga duas rodadas e ouve três versões. Num ponto, as três combinam.', 'acha o mesmo sinal riscado em dois lugares que não deviam ter nada em comum.', 'segue um estivador que mente mal até a porta certa.'], { always: true })}${voyageActive ? '' : ' ' + mysteryAside(activeMystery.title)}`,
         berriesDelta: -1000,
         suppliesDelta: -2,
         engineAction: { type: 'clue', mysteryId: activeMystery.id, title: activeMystery.title }
@@ -1434,6 +1524,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
   window.UVP_NARRATIVE_ENGINE = Object.freeze({
     version: '5.0.0',
     sanitizeNarrativeOutput,
+    freshLine,
     buildLiveNarrativeContext,
     getCaptainMotto,
     generateScene,
@@ -1846,11 +1937,10 @@ function advanceScene(label, outcome, meta = {}) {
           const il = window.UVP_LORE_ATLAS.getIslandLore(state.currentIsland);
           if (il && il.localBeast && typeof window.UVP_LORE_ATLAS.getPublicView === 'function') {
             const bpv = window.UVP_LORE_ATLAS.getPublicView(il.localBeast);
-            state.currentScene.paragraphs.push({
-              speaker: 'Narrador',
-              emotion: 'Conversa de velho',
-              text: window.UVP_NARRATIVE_ENGINE.sanitizeNarrativeOutput(`Os velhos de ${il.name} ainda falam de ${bpv.title}. ${bpv.summary}`)
-            });
+            // A história do bicho da ilha é contada uma vez por visita longa, não em toda cena.
+            const teller = window.UVP_NARRATIVE_ENGINE;
+            const tale = teller.freshLine([{ key: 'bicho|' + il.localBeast.id + '|' + bpv.summary, text: teller.sanitizeNarrativeOutput(`Os velhos de ${il.name} ainda falam de ${bpv.title}. ${bpv.summary}`) }], nextScene, { once: true });
+            if (tale) state.currentScene.paragraphs.push({ speaker: 'Narrador', emotion: 'Conversa de velho', text: tale });
             state.currentScene._loreEcoAdded = true;
           }
         }
