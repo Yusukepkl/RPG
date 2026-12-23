@@ -1,0 +1,146 @@
+[
+  {
+    "id": "SER-ITM-01",
+    "nome": "Espada Nichirin Padrão",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/serras-da-respiracao.md",
+    "aparencia": "Katana limpa de lâmina escura polida, guarda oval simples metálica e cabo enrolado em cordão escuro trançado, inteira sobre pano cru dobrado limpo sob luz natural lateral, sem mãos. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "SER-ITM-02",
+    "nome": "Chicote de Lâmina Dobrável",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/serras-da-respiracao.md",
+    "aparencia": "Espada fina muito comprida dobrada em laço suave com cabo claro envolto em tecido rosado simples, apoiada inteira sobre pedra lisa fria de cais sob luz diurna branda, sem gente. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas.",
+    "arquivo": null
+  },
+  {
+    "id": "SER-ITM-03",
+    "nome": "Haori Xadrez de Algodão Grosso",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/serras-da-respiracao.md",
+    "aparencia": "Casaco curto tradicional com estampa quadriculada escura e verde clara dobrado aberto sobre tábua de carvalho escura gasta pelo sal, luz lateral natural realçando tecido grosso, sem pessoas. Objeto inteiro apoiado sobre pedra lisa fria de cais, luz natural lateral revelando textura e marcas antigas, sem mãos.",
+    "arquivo": null
+  },
+  {
+    "id": "SER-ITM-04",
+    "nome": "Máscara de Ferreiro de Barro",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/serras-da-respiracao.md",
+    "aparencia": "Máscara oval clara de expressão cômica simples com cordão grosso escuro enrolado ao lado sobre pergaminho amarelado gasto, iluminação suave mostrando textura fosca de barro, sem mãos. Peça inteira dobrada ou pousada sobre pano cru limpo de oficina, luz branda diurna e enquadramento aberto, sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "SER-ITM-05",
+    "nome": "Cesto Trançado de Carvão",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/serras-da-respiracao.md",
+    "aparencia": "Cesto alto de bambu trançado firme com alças largas de tecido gasto e tampa fechada, inteiro sobre pedra lisa clara de porto sob luz natural uniforme, sem pessoas. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "SER-ITM-06",
+    "nome": "Chá de Glicínia Seca",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/serras-da-respiracao.md",
+    "aparencia": "Sachê pequeno de pano claro amarrado deixando escapar flores roxas secas perfumadas sobre pergaminho amarelado gasto, luz branda diurna destacando textura delicada das pétalas, sem mãos. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas.",
+    "arquivo": null
+  },
+  {
+    "id": "SER-ITM-07",
+    "nome": "Antídoto da Mansão Borboleta",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/serras-da-respiracao.md",
+    "aparencia": "Frasco pequeno de vidro claro fechado com rolha simples contendo líquido lilás translúcido, pousado sobre pano cru limpo de oficina sob luz lateral morna, sem pessoas. Objeto inteiro apoiado sobre pedra lisa fria de cais, luz natural lateral revelando textura e marcas antigas, sem mãos.",
+    "arquivo": null
+  },
+  {
+    "id": "SER-ITM-08",
+    "nome": "Unguento Quente de Pêssego",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/serras-da-respiracao.md",
+    "aparencia": "Pote pequeno redondo de barro escuro aberto mostrando bálsamo espesso claro amarelado com colher pequena de madeira apoiada ao lado sobre tábua de carvalho gasta, sem gente. Peça inteira dobrada ou pousada sobre pano cru limpo de oficina, luz branda diurna e enquadramento aberto, sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "SER-ITM-09",
+    "nome": "Saco de Areia Solar Refinada",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/serras-da-respiracao.md",
+    "aparencia": "Pequeno saco de couro marrom aberto deixando aparecer grãos escuros com fino reflexo dourado sob luz natural lateral, pousado sobre pedra lisa fria de cais, sem mãos. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "SER-ITM-10",
+    "nome": "Foice e Corrente de Ferro Pesado",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/serras-da-respiracao.md",
+    "aparencia": "Machado curto escuro ligado por corrente espessa de ferro a esfera pesada lisa disposto inteiro sobre pedra lisa fria de cais, iluminação lateral destacando peso real, sem gente. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas.",
+    "arquivo": null
+  },
+  {
+    "id": "SER-ITM-11",
+    "nome": "Sino Pequeno de Glicínia",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/serras-da-respiracao.md",
+    "aparencia": "Sino pequeno prateado fosco com gravura discreta de ramo florido e fita roxa enrolada ao lado sobre pergaminho amarelado antigo, luz branda diurna sem mãos. Objeto inteiro apoiado sobre pedra lisa fria de cais, luz natural lateral revelando textura e marcas antigas, sem mãos.",
+    "arquivo": null
+  },
+  {
+    "id": "SER-ITM-12",
+    "nome": "Lanterna de Papel Vermelho do Cais",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/serras-da-respiracao.md",
+    "aparencia": "Lanterna alongada vermelha com armação fina de bambu e alça simples de ferro apagada, apoiada inteira sobre tábua de carvalho escura gasta pelo sal, sem pessoas. Peça inteira dobrada ou pousada sobre pano cru limpo de oficina, luz branda diurna e enquadramento aberto, sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "SER-ITM-13",
+    "nome": "Fole Manual de Madeira e Couro",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/serras-da-respiracao.md",
+    "aparencia": "Fole robusto de madeira clara e couro escuro com bocal de cobre gasto pelo calor repousando inteiro sobre pano cru limpo de oficina, luz natural suave, sem mãos. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "SER-ITM-14",
+    "nome": "Brincos Simples de Madeira Pintada",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/serras-da-respiracao.md",
+    "aparencia": "Par pequeno de pingentes retangulares claros com desenho discreto solar e cordão preto fino alinhados sobre pergaminho amarelado gasto, iluminação lateral suave sem pessoas. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas.",
+    "arquivo": null
+  },
+  {
+    "id": "SER-ITM-15",
+    "nome": "Casco Reforçado de Carvão Solar",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/serras-da-respiracao.md",
+    "aparencia": "Amostra de pranchas grossas de madeira escura encerada unidas por pregos curtos de cobre escuro pousada sobre pedra lisa fria de cais sob luz diurna branda, sem pessoas. Objeto inteiro apoiado sobre pedra lisa fria de cais, luz natural lateral revelando textura e marcas antigas, sem mãos.",
+    "arquivo": null
+  },
+  {
+    "id": "SER-ITM-16",
+    "nome": "Vela Leve Tingida em Glicínia",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/serras-da-respiracao.md",
+    "aparencia": "Peça dobrada de pano grosso lilás claro de vela náutica mostrando costuras duplas reforçadas nas bordas, apoiada sobre pano cru limpo sob luz natural uniforme, sem mãos. Peça inteira dobrada ou pousada sobre pano cru limpo de oficina, luz branda diurna e enquadramento aberto, sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "SER-ITM-17",
+    "nome": "Diário Antigo de Respiração",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/serras-da-respiracao.md",
+    "aparencia": "Livro simples encapado em tecido azul escuro gasto com cordão e páginas amareladas fechadas sobre tábua de carvalho escura gasta pelo sal, luz branda lateral sem texto. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "SER-ITM-18",
+    "nome": "Bolinho Doce de Arroz Embalado",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/serras-da-respiracao.md",
+    "aparencia": "Três bolinhos claros redondos envolvidos parcialmente em folha verde fresca amarrada com barbante fino sobre pergaminho claro gasto sob luz natural morna, sem pessoas. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas.",
+    "arquivo": null
+  }
+]

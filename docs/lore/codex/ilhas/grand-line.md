@@ -3897,6 +3897,10 @@ Chapéu de Palha: Marco 13 (a cidade dos estaleiros e a ilha judicial). Depois d
 **Marca visível:** Um vagão de ferro enferrujado tombado perto dos gêiseres ainda lembra o primeiro acidente da linha.
 **Discordância:** A administração diz que a ferrovia trouxe progresso; os moradores reclamam que o barulho dos trilhos afasta os pássaros e não os perigos noturnos.
 **Ditado local:** "De dia o trilho apita; de noite a glicínia vigia."
+**Subcultura:** Corporação e Pilares de Ubuyashiki
+**Clima:** Dias quentes de céu claro e noites frias cheirando a erva amarga
+**Vizinhos e rotas:** Posto avançado da Grand Line ligado à Mansão Borboleta
+**Rivalidades:** Atrito constante entre táticas diretas de chama e emboscadas de veneno
 
 ## atlas-arquipelago-dos-mangues-de-resina — Arquipélago dos Mangues de Resina
 `mar: Grand Line · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -4152,3 +4156,43 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Clima e vizinhos:** Clima equilibrado de brisa constante vinda do canal largo.
 **Rivalidades:** Vigiada de perto por governos e capitães ambiciosos.
 **Fonte:** hunterxhunter.fandom.com/wiki/Hunter_Association
+
+## SER-ILH-monte-natagumo-teia — Monte Natagumo (Matas da Teia)
+`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · subcultura: Ordens Noturnas das Luas · tier: A–S · tipo: ilha · coleção: SERRAS_ILHAS`
+**Autoridade:** Disputado entre patrulhas da corporação e monstros ocultos
+**Economia:** Nenhuma aberta; madeira nobre abandonada
+**Conflito atual:** Trilhas fechadas por fios densos ainda assustam carregadores.
+**História:** Serra escura de árvores retorcidas sob nuvens baixas paradas.
+**Clima e vizinhos:** Noites úmidas frias sem som de pássaros.
+**Rivalidades:** Cena constante de resgates e buscas noturnas.
+**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Mt._Natagumo
+
+## SER-ILH-distrito-das-lanternas-sul — Distrito das Lanternas do Sul
+`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · subcultura: Distrito das Lanternas e Casas de Música · tier: B–A · tipo: ilha · coleção: SERRAS_ILHAS`
+**Autoridade:** Associação de estalajadeiras e vigias discretos
+**Economia:** Sedas, música, hospedagem fina e comércio noturno
+**Conflito atual:** Mistura de festas ruidosas facilita o sumiço de viajantes distraídos.
+**História:** Ruas cheias de telhados curvos vermelhos refletindo lanternas em canais estreitos.
+**Clima e vizinhos:** Tardes mornas e brisa doce à noite.
+**Rivalidades:** Tensão velada entre comerciantes honestos e intrusos ricos.
+**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Entertainment_District
+
+## SER-ILH-mansao-borboleta-ervas — Mansão Borboleta das Ervas
+`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · subcultura: Corporação e Pilares de Ubuyashiki · tier: A–S · tipo: ilha · coleção: SERRAS_ILHAS`
+**Autoridade:** Mestres médicos da casa da borboleta
+**Economia:** Remédios de glicínia, chás calmantes e reabilitação
+**Conflito atual:** Salas lotadas de espadachins feridos após cada grande ronda.
+**História:** Casarão amplo claro cercado por jardins floridos e borboletas soltas.
+**Clima e vizinhos:** Sol manso quase todo o ano favorecendo ervas frescas.
+**Rivalidades:** Refúgio neutro sagrado dentro da corporação.
+**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Butterfly_Mansion
+
+## SER-ILH-estacao-do-trem-de-ferro — Estação do Trem de Ferro
+`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · subcultura: Corporação e Pilares de Ubuyashiki · tier: B–S · tipo: ilha · coleção: SERRAS_ILHAS`
+**Autoridade:** Chefes de linha e patrulhas móveis
+**Economia:** Carvão mineral, carga costeira e passagens
+**Conflito atual:** Viagens longas à noite exigem escolta constante contra emboscadas.
+**História:** Cais industrial de ferro e tijolo ligado a ponte alta de trilhos sobre a baía.
+**Clima e vizinhos:** Fumaça leve e vento firme quase o dia inteiro.
+**Rivalidades:** Disputa prática entre pressa comercial e segurança de passageiros.
+**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Mugen_Train

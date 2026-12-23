@@ -2984,6 +2984,10 @@ Códex: `ORG-005`, `NPC-011`, `NPC-005`, `LOC-004`, `EVT-004`, `ITEM-007`, `ORG-
 **Marca visível:** Os arcos de glicínia na boca da trilha ainda crescem dos mesmos troncos plantados na fundação.
 **Discordância:** Os velhos querem manter a vila fechada a qualquer navio; os jovens acham que sem minério de fora o aço piora.
 **Ditado local:** "Quem conta o caminho do vale não volta para ver o fogo."
+**Subcultura:** Vila Oculta dos Ferreiros do Sol
+**Clima:** Manhãs claras com cheiro de fumaça de carvão e água mineral quente
+**Vizinhos e rotas:** Porto discreto do South Blue ligado ao Monte Fujikasane
+**Rivalidades:** Mestres brigam por cada barra boa enquanto barram curiosos de fora
 
 ## atlas-serra-da-nevoa-de-glicinia — Serra da Névoa de Glicínia
 `mar: South Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3013,6 +3017,10 @@ Códex: `ORG-005`, `NPC-011`, `NPC-005`, `LOC-004`, `EVT-004`, `ITEM-007`, `ORG-
 **Marca visível:** As pedras escorregadias da trilha alta ainda têm degraus gastos pelas passadas de gerações de aprendizes.
 **Discordância:** Os pescadores dizem que o ar pesado da serra faz mal ao peito; quem desce do topo jura que é o melhor treino do sul.
 **Ditado local:** "Sobe de dia com fôlego; desce antes que o sol suma."
+**Subcultura:** Guardiões do Monte Fujikasane
+**Clima:** Neblina úmida perfumada com flores roxas o ano inteiro
+**Vizinhos e rotas:** Ponto calmo do South Blue usado para exames e descanso seguro
+**Rivalidades:** Divergência entre velhos instrutores sobre endurecer ou não a seleção
 
 ## atlas-encosta-do-pessego-seco — Encosta do Pêssego Seco
 `mar: South Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3042,6 +3050,10 @@ Códex: `ORG-005`, `NPC-011`, `NPC-005`, `LOC-004`, `EVT-004`, `ITEM-007`, `ORG-
 **Marca visível:** As trancas grossas de madeira nas janelas mais velhas ainda levam ramos secos de glicínia pregados.
 **Discordância:** Os produtores querem estender a feira até o escuro; os vigias lembram que moeda extra não devolve quem se perde na trilha.
 **Ditado local:** "Fruta doce de dia, porta fechada à noite."
+**Subcultura:** Encostas Enevoadas de Sagiri
+**Clima:** Vento fresco de outono secando pomares altos sob sol manso
+**Vizinhos e rotas:** Escala tranquila do South Blue ligada às vilas carvoeiras
+**Rivalidades:** Produtores reclamam de compradores apressados que pechincham demais
 
 ## atlas-porto-das-proteses-de-latao — Porto das Próteses de Latão
 `mar: South Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3231,3 +3243,43 @@ Códex: `sn-07`
 **Vizinhos e rotas:** Abastece aço naval até o South Blue e conserta cascos avariados da saída sul
 **Rivalidades:** Carpinteiros de basalto rivalizam com a guilda livre de forja pelos melhores minérios
 
+
+## SER-ILH-monte-fujikasane-florido — Monte Fujikasane Florido
+`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · subcultura: Guardiões do Monte Fujikasane · tier: C–B · tipo: ilha · coleção: SERRAS_ILHAS`
+**Autoridade:** Instrutores e guardas da corporação
+**Economia:** Chá, sementes de glicínia e pousada de exame
+**Conflito atual:** Jovens despreparados correm perigo nas encostas altas durante a seleção.
+**História:** Montanha cercada por degraus de pedra e imensa faixa de flores roxas o ano inteiro.
+**Clima e vizinhos:** Clima suave úmido com vento perfumado quase sem tempestades.
+**Rivalidades:** Vigília firme contra qualquer infiltrado das Luas.
+**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Mt._Fujikasane
+
+## SER-ILH-vila-oculta-dos-ferreiros — Vila Oculta dos Ferreiros
+`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · subcultura: Vila Oculta dos Ferreiros do Sol · tier: B–A · tipo: ilha · coleção: SERRAS_ILHAS`
+**Autoridade:** Mestre chefe da forja e conselho de artesãos
+**Economia:** Minério solar, espadas Nichirin e fontes termais
+**Conflito atual:** Mantém acesso secreto temendo ataques noturnos contra as oficinas.
+**História:** Casas tradicionais de madeira entre picos verdes e fontes de vapor claro.
+**Clima e vizinhos:** Dias amenos e noites frescas nas águas quentes naturais.
+**Rivalidades:** Protegida com rigor contra mapas vendidos no mercado cinza.
+**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Swordsmith_Village
+
+## SER-ILH-serra-do-carvao-preto — Serra do Carvão Preto
+`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · subcultura: Clãs Carvoeiros das Serras Altas · tier: E–C · tipo: ilha · coleção: SERRAS_ILHAS`
+**Autoridade:** Famílias antigas de carvoeiros
+**Economia:** Carvão limpo, lenha seca, cestos e peles simples
+**Conflito atual:** Inverno rígido aperta reservas de comida nas casas isoladas.
+**História:** Encostas verdes altas salpicadas por fumaça branca de fornos familiares.
+**Clima e vizinhos:** Clima frio seco nas noites claras e nevasca ocasional.
+**Rivalidades:** Quase sem conflitos humanos; medo apenas de andar sozinho à noite.
+**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Kamado_Family
+
+## SER-ILH-vale-da-neve-alta — Vale da Neve Alta
+`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · subcultura: Encostas Enevoadas de Sagiri · tier: D–B · tipo: ilha · coleção: SERRAS_ILHAS`
+**Autoridade:** Mestres eremitas e lenhadores
+**Economia:** Madeira densa, resinas e abrigo de treino
+**Conflito atual:** Tempestades súbitas isolam cabanas de aprendizes por vários dias.
+**História:** Pinheiros altos pesados de neve ao redor de pequeno lago parado.
+**Clima e vizinhos:** Frio limpo quase todo o inverno e degelo breve no verão.
+**Rivalidades:** Respeitado por guerreiros que buscam foco sem distração.
+**Fonte:** adaptacao/serras-da-respiracao

@@ -729,3 +729,45 @@
 **Limite:** Preços altos e falhas graves se qualquer regra do contrato for burlada.
 **Quem usa:** Chrollo Lucilfer, Pakunoda e Neferpitou.
 **Fonte:** hunterxhunter.fandom.com/wiki/Specialization
+
+## SER-VIA-respiracao-da-agua — Respiração da Água
+`sistema: respiracao · cultura: Serras da Respiração (Demon Slayer) · raridade: comum · coleção: SERRAS_VIAS`
+**Resumo:** Movimentos contínuos e fluidos que adaptam defesa e ataque como corrente calma.
+**Limite:** Perde força brutal contra oponentes muito acima do próprio preparo físico.
+**Quem usa:** Giyu Tomioka, Tanjiro e Urokodaki.
+**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Water_Breathing
+
+## SER-VIA-respiracao-do-trovao — Respiração do Trovão
+`sistema: respiracao · cultura: Serras da Respiração (Demon Slayer) · raridade: incomum · coleção: SERRAS_VIAS`
+**Resumo:** Explosão muscular veloz nas pernas levando a saques relâmpago em linha reta.
+**Limite:** Cobra extremo esforço nas coxas e tornozelos se repetido demais.
+**Quem usa:** Zenitsu Agatsuma.
+**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Thunder_Breathing
+
+## SER-VIA-respiracao-da-chama — Respiração da Chama
+`sistema: respiracao · cultura: Serras da Respiração (Demon Slayer) · raridade: incomum · coleção: SERRAS_VIAS`
+**Resumo:** Cortes ascendentes e frontais cheios de impulso ardente quebrando defesas firmes.
+**Limite:** Abre brechas nos flancos se o usuário perde o ritmo do fôlego.
+**Quem usa:** Kyojuro Rengoku.
+**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Flame_Breathing
+
+## SER-VIA-respiracao-da-nevoa — Respiração da Névoa
+`sistema: respiracao · cultura: Serras da Respiração (Demon Slayer) · raridade: rara · coleção: SERRAS_VIAS`
+**Resumo:** Alterna passos lentos e arranques curtos enganando o olhar do adversário.
+**Limite:** Pede roupas largas e controle muito calmo da postura em terreno variado.
+**Quem usa:** Muichiro Tokito.
+**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Mist_Breathing
+
+## SER-VIA-respiracao-do-inseto — Respiração do Inseto
+`sistema: respiracao · cultura: Serras da Respiração (Demon Slayer) · raridade: rara · coleção: SERRAS_VIAS`
+**Resumo:** Substitui corte pesado por estocadas velozes aplicando doses medidas de glicínia.
+**Limite:** Ineficaz contra inimigos que neutralizam veneno antes de circular.
+**Quem usa:** Shinobu Kocho.
+**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Insect_Breathing
+
+## SER-VIA-respiracao-da-pedra — Respiração da Pedra
+`sistema: respiracao · cultura: Serras da Respiração (Demon Slayer) · raridade: rara · coleção: SERRAS_VIAS`
+**Resumo:** Firmeza total nos joelhos e uso de machado e bola com corrente para quebrar armaduras.
+**Limite:** Exige porte robusto e domínio absoluto de ritmo respiratório contínuo.
+**Quem usa:** Gyomei Himejima.
+**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Stone_Breathing

@@ -64,3 +64,83 @@
 [mestre] **Escolha B 2:** Caroço não vai no fogo, e de noite não se assobia
 [mestre] **Escolha B 4:** Ninguém sabe quantos o bando virou, nem quantos comeu.
 <!-- dados: {"_col":"CULTURE_EVENTS","_ord":85,"id":"EVC-086","culture":6,"scope":"festa","title":"Colheita do Pêssego de Ouro","regions":["South Blue"],"figures":["PESSOA-EURICO-ROCHA"],"t":{"sinal":"§Sinal","a":["Pregar os degraus que faltam","Com ele em cima","casco","§Escolha A 4",1],"b":["Virar pêssego na esteira","§Escolha B 2","","§Escolha B 4",1,["alegria"]]}} -->
+
+## SER-EV-01 — Pêssego Seco na Subida
+`cultura: Serras da Respiração (Demon Slayer) · região: South Blue · tipo: encontro · figuras: SER-ORG-04 · coleção: SERRAS_EVENTOS`
+[mestre] **Sinal:** Sob o vento fresco de {ilha}, {1} arruma bandejas de pêssego seco ao sol convidando forasteiros para provar.
+[mestre] **Escolha A 1:** Comprar um pacote justo e elogiar o aroma
+[mestre] **Escolha A 4:** A gentileza rende fruto extra e boa conversa sobre o caminho.
+[mestre] **Escolha B 1:** Ajudar a proteger a lona antes da garoa
+[mestre] **Escolha B 4:** A ajuda prática conquista um abraço sincero da família.
+[mestre] **Escolha C 1:** Pechinchar demais rindo do esforço manual
+[mestre] **Escolha C 4:** A banca fecha calma sem querer negócio apressado.
+
+## SER-EV-02 — Chá e Ervas na Varanda
+`cultura: Serras da Respiração (Demon Slayer) · região: Grand Line · tipo: encontro · figuras: SER-CAN-tamayo · coleção: SERRAS_EVENTOS`
+[mestre] **Sinal:** O jardim tranquilo de {ilha} cheira a folhas frescas enquanto {1} observa pacientes com olhar calmo e cuidadoso.
+[mestre] **Escolha A 1:** Falar baixo e oferecer ajuda para carregar baldes
+[mestre] **Escolha A 4:** O gesto silencioso rende frasco útil de antídoto leve.
+[mestre] **Escolha B 1:** Fazer perguntas sinceras sobre remédios de viagem
+[mestre] **Escolha B 4:** As explicações curtas evitam erros comuns em mata úmida.
+[mestre] **Escolha C 1:** Agir com rispidez exigindo cura imediata
+[mestre] **Escolha C 4:** A cortesia firme aponta a saída sem levantar a voz.
+
+## SER-EV-03 — Risos e Bolinhos na Rua
+`cultura: Serras da Respiração (Demon Slayer) · região: Grand Line · tipo: encontro · figuras: SER-CAN-mitsuri-kanroji · coleção: SERRAS_EVENTOS`
+[mestre] **Sinal:** Sentada num banco simples em {ilha}, {1} experimenta uma torre inteira de bolinhos doces elogiando o cozinheiro.
+[mestre] **Escolha A 1:** Dividir mais uma bandeja e elogiar a alegria do lugar
+[mestre] **Escolha A 4:** O papo animado traz ótimo humor e aviso gentil sobre rondas.
+[mestre] **Escolha B 1:** Perguntar sobre treino firme de flexibilidade
+[mestre] **Escolha B 4:** A explicação vem cheia de entusiasmo e dicas sinceras.
+[mestre] **Escolha C 1:** Zombar do apetite enorme diante da loja
+[mestre] **Escolha C 4:** O sorriso some rápido deixando o cozinheiro bravo.
+
+## SER-EV-04 — Treino Duro ao Amanhecer
+`cultura: Serras da Respiração (Demon Slayer) · região: South Blue · tipo: encontro · figuras: SER-CAN-sabito · coleção: SERRAS_EVENTOS`
+[mestre] **Sinal:** Ainda com neblina fina em {ilha}, {1} repete cortes firmes contra o vento ajustando a máscara clara.
+[mestre] **Escolha A 1:** Assistir calado respeitando o ritmo da respiração
+[mestre] **Escolha A 4:** Ao terminar, o respeito rende um conselho preciso sobre postura.
+[mestre] **Escolha B 1:** Pedir um toque curto de madeira para testar base
+[mestre] **Escolha B 4:** Os ombros doem depois mas os pés ganham firmeza nova.
+[mestre] **Escolha C 1:** Dizer que disciplina antiga não vence sorte no mar
+[mestre] **Escolha C 4:** O olhar atrás da máscara lembra que preguiça cobra caro.
+
+## SER-EV-05 — Passarela Inclinada nas Dobras
+`cultura: Serras da Respiração (Demon Slayer) · região: Novo Mundo · tipo: zona_perigosa · figuras: SER-ORG-27 · coleção: SERRAS_EVENTOS`
+[mestre] **Sinal:** Um som baixo de madeira ecoa em {ilha} e {1} manda agarrar a corda antes do chão virar.
+[mestre] **Escolha A 1:** Segurar o grupo firme até a prancha estabilizar
+[mestre] **Escolha A 4:** Ninguém cai no vão escuro e a saída segue aberta.
+[mestre] **Escolha B 1:** Testar o apoio com vara longa antes de pisar
+[mestre] **Escolha B 4:** A prudência evita armadilha no terceiro degrau.
+[mestre] **Escolha C 1:** Correr adiante tentando passar antes do próximo som
+[mestre] **Escolha C 4:** O piso gira brusco ferindo o joelho na queda.
+
+## SER-EV-06 — Lama Traiçoeira no Pântano
+`cultura: Serras da Respiração (Demon Slayer) · região: Grand Line · tipo: zona_perigosa · figuras: SER-ORG-19 · coleção: SERRAS_EVENTOS`
+[mestre] **Sinal:** Poças paradas borbulham quietas perto de {ilha} enquanto {1} alerta para manter lanternas baixas.
+[mestre] **Escolha A 1:** Avançar só por pedras firmes esperando a luz subir
+[mestre] **Escolha A 4:** Todos cruzam limpos antes da sombra despertar.
+[mestre] **Escolha B 1:** Recolher um chapéu perdido junto à margem rasa
+[mestre] **Escolha B 4:** Dentro vem um bilhete útil alertando sobre o atalho ruim.
+[mestre] **Escolha C 1:** Pular direto dentro da poça atrás de atalho
+[mestre] **Escolha C 4:** A bota afunda gelada atrasando o grupo inteiro.
+
+## SER-EV-07 — Pólen Escuro na Caverna
+`cultura: Serras da Respiração (Demon Slayer) · região: South Blue · tipo: zona_perigosa · figuras: SER-ORG-13 · coleção: SERRAS_EVENTOS`
+[mestre] **Sinal:** Poeira lilás desce calma na entrada de {ilha}, e {1} molha panos de rosto antes da descida.
+[mestre] **Escolha A 1:** Amarrar o pano úmido e colher só flores abertas
+[mestre] **Escolha A 4:** A amostra sai limpa rendendo gratidão na enfermaria.
+[mestre] **Escolha B 1:** Esperar fora vigiando a corda e o vento
+[mestre] **Escolha B 4:** O cuidado evita desmaio lá embaixo.
+[mestre] **Escolha C 1:** Descer sem pano para acabar mais rápido
+[mestre] **Escolha C 4:** A tontura forte obriga retirada carregada.
+
+## SER-EV-08 — Sussurros na Capela Seca
+`cultura: Serras da Respiração (Demon Slayer) · região: Novo Mundo · tipo: encontro · figuras: SER-CAN-yushiro · coleção: SERRAS_EVENTOS`
+[mestre] **Sinal:** Escondido junto ao muro em {ilha}, {1} observa a porta com impaciência resmungando sobre curiosos.
+[mestre] **Escolha A 1:** Afastar-se em silêncio sem atrapalhar a vigia
+[mestre] **Escolha A 4:** A discrição rende um bilhete curto avisando a rota segura.
+[mestre] **Escolha B 1:** Deixar lanterna apagada como sinal combinado
+[mestre] **Escolha B 4:** A ajuda calma fecha boa parceria para a volta.
+[mestre] **Escolha C 1:** Falar alto perguntando sobre a médica protegida
+[mestre] **Escolha C 4:** A bronca vem seca e o portão bate na cara.

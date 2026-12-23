@@ -201,3 +201,21 @@
 **Virada do quinto estágio:** O domínio pleno transforma simples hábito diário em técnica impossível de copiar.
 **Sinal do dom:** A aura muda de calor quando a promessa é lembrada antes do passo inicial.
 **Fonte:** hunterxhunter.fandom.com/wiki/Nen
+
+## SER-EST-forja-do-sol — Disciplina do Aço Solar
+`sistema: respiracao · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_ESTAGIOS`
+**Estágios:** Lenhador da Serra → Recruta da Seleção → Espadachim de Cor → Veterano Noturno → Pilar do Amanhecer
+**Virada do terceiro estágio:** Sobreviver a uma noite inteira sem trair o fôlego define quem carrega espada real.
+**Virada do quarto estágio:** Falta segurar a Respiração de Concentração Total mesmo em repouso ou sono.
+**Virada do quinto estágio:** O grau máximo exige proteger uma ilha inteira sob ataque sem recuar da madrugada.
+**Sinal do dom:** O aço muda discretamente de cor quando sente a firmeza respiratória do dono.
+**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Hashira
+
+## SER-EST-marca-do-pilar — Despertar da Marca do Fôlego
+`sistema: respiracao · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_ESTAGIOS`
+**Estágios:** Fôlego Quebrado → Cadência Calma → Concentração Total → Pulso Rubro → Marca Solar
+**Virada do terceiro estágio:** Aprender a ouvir o próprio batimento sob exaustão abre a porta da força real.
+**Virada do quarto estágio:** Falta sustentar calma limpa com temperatura alta e coração acelerado.
+**Virada do quinto estágio:** A marca final eleva cada forma além do limite comum, cobrando preço duro no corpo.
+**Sinal do dom:** O ar da noite clareia com vapor fino saindo quente dos ombros e da boca.
+**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Demon_Slayer_Mark

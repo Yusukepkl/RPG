@@ -426,6 +426,7 @@
 **Troca:** Serras compram seda celeste, bálsamo de nuvem e cápsulas de carga; templos compram carvão limpo, pêssego seco e pomadas.
 **Pelas costas:** "Povo de templo grita demais no treino, mas sobe ladeira carregando pedra sem perder o passo."
 **Cena de porto:** No Mirante das Pedras Flutuantes, um ajudante de botica da serra testa o fôlego na escadaria ao lado de uma aprendiz celeste.
+**História do laço:** Disciplina respiratória lembra o controle de fôlego das escolas antigas do sul.
 
 ## Serras da Respiração × Fortalezas do Ferro Negro
 **Tom:** respeito
@@ -433,6 +434,7 @@
 **Troca:** Serras compram ferro bruto e carne salgada de inverno; fortalezas compram antídotos, carvão limpo e óleo solar.
 **Pelas costas:** "Soldado do norte não sabe respirar direito, mas segura a linha até o último prego."
 **Cena de porto:** Na Plataforma do Ferro Consagrado, uma ajudante de salmoura entrega minério a um barqueiro da Fornalha Solar antes da neblina.
+**História do laço:** Ferreiros admiram o peso do aço negro mesmo desconfiando dos métodos duros.
 
 ## Serras da Respiração × Oficinas da Troca
 **Tom:** comércio
@@ -440,6 +442,7 @@
 **Troca:** Serras compram válvulas de vapor, carrinhos de carga e próteses para caçadores feridos; oficinas compram carvão limpo e minério.
 **Pelas costas:** "Pessoal das oficinas confia tanto na engrenagem que esquece de trancar a porta depois das seis."
 **Cena de porto:** No Porto das Próteses de Latão, uma barqueira de minério descarrega areia solar em troca de tábuas reforçadas e óleo leve.
+**História do laço:** Conversas sobre carvão mineral e trilhos de trem geram boas parcerias.
 
 ## Serras da Respiração × Atóis dos Despertos
 **Tom:** aliança
@@ -447,6 +450,7 @@
 **Troca:** Serras compram redes, peixe fresco e botes leves; atóis compram pêssego seco, sachês de glicínia e antídotos.
 **Pelas costas:** "Gente das serras tranca tudo cedo demais, mas divide o último pão com quem bate na porta de dia."
 **Cena de porto:** Na Serra da Névoa de Glicínia, uma jardineira troca mudas roxas por um rolo de linha resistente trazido do Atol da Maré Rasa.
+**História do laço:** Acolhem discretamente famílias diferentes que buscam paz longe de boatos.
 
 ## Serras da Respiração × Portos de Detetives
 **Tom:** respeito
@@ -454,6 +458,7 @@
 **Troca:** Serras compram pavios duplos, capas enceradas e café torrado; portos compram óleo solar e antídotos de fumaça.
 **Pelas costas:** "Acendedor de poste do West Blue enfrenta a noite sem espada e sem reclamar do salário."
 **Cena de porto:** Na Ilha do Farol de Sal e Cera, um barqueiro de braseiro solar divide café preto quente com o piloto do farol antes da névoa subir.
+**História do laço:** Investigações de sumiço em trens e estalagens unem atenção a pistas mínimas.
 
 ## Ilhas-Templo de Ki × Fortalezas do Ferro Negro
 **Tom:** desconfiança
@@ -578,3 +583,12 @@
 **Pelas costas:** "Os piratas de lá cobram caro demais, mas pelo menos nunca mentem sobre o risco."
 **Cena de porto:** Num galpão úmido de cais, um caçador com mochila selada pesa amostras ao lado de um corretor tatuado de Bilgewater.
 **História do laço:** Um acordo de troca livre de mapas após uma tempestade salvou frotas mercantes dos dois lados.
+
+## SER-LAC-runeterra — Serras da Respiração × Runeterra
+`cultura: Serras da Respiração (Demon Slayer) · par: Runeterra · coleção: SERRAS_LACOS`
+**Tom:** aliança
+**Motivo:** As ordens de vigilância contra monstros noturnos cooperam com sentinelas de Demacia e Ionia em patrulhas costeiras.
+**Troca:** Chás medicinais, aço refinado, flores de glicínia e treinamento conjunto de esgrima.
+**Pelas costas:** "Os soldados de lá falam alto nas rondas, mas seguram a linha até o sol nascer."
+**Cena de porto:** Ao lado de lanternas roxas no cais, um espadachim de haori xadrez divide pêssego seco com uma patrulheira de Ionia.
+**História do laço:** Uma defesa conjunta contra feras da noite salvou duas vilas pesqueiras na mesma madrugada.

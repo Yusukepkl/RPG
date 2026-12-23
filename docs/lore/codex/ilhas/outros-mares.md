@@ -843,6 +843,10 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, os guerreiros das ruí
 **Marca visível:** A fumaça branca e contínua da fornalha alta ainda serve de farol seco para barcaças no canal.
 **Discordância:** Uns dizem que a cor quase preta das glicínias as deixou mais fortes; boticários temem que a água do setor esteja mudando a planta por dentro.
 **Ditado local:** "Fornalha acesa e flor escura: enquanto queima, o cais aguenta."
+**Subcultura:** Vila Oculta dos Ferreiros do Sol
+**Clima:** Ar quente constante subindo das chaminés cercadas por flores escuras
+**Vizinhos e rotas:** Bastião protegido em mares remotos apoiando a forja de reserva
+**Rivalidades:** Disputa secreta entre contrabandistas por lascas de minério solar
 
 ## atlas-rocha-do-sino-de-cinza — Rocha do Sino de Cinza
 `mar: Portal do Inferno · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -1209,6 +1213,10 @@ Códex: `ORG-004`
 **Marca visível:** Crostas grossas de gelo azulado ainda cobrem o cais branco mesmo ao lado das chamas acesas.
 **Discordância:** Alguns artesãos juram que o fogo frio cria metal inquebrável; os marinheiros dizem que ele só congela quem chega perto demais.
 **Ditado local:** "Fogo branco lá embaixo queima congelando."
+**Subcultura:** Vila Oculta dos Ferreiros do Sol
+**Clima:** Vento cortante cobrindo cinzas claras acima de lava adormecida
+**Vizinhos e rotas:** Rota difícil de pesquisa mineral fora das linhas comuns
+**Rivalidades:** Ferreiros discutem se o aço frio serve para conter lâminas noturnas
 
 ## atlas-atol-dos-afogados-sem-nome-mar-morto-inferior — Atol dos Afogados Sem Nome (Mar Morto Inferior)
 `mar: Inferno · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -1496,3 +1504,30 @@ Códex: `MYS-001`, `EVT-006`
 **História:** Ilhota envolta em névoa eterna citada em diários antigos de expedições perdidas.
 **Fonte:** adaptacao/guildas-de-cacadores
 [mestre] **Segredo:** O cheiro adocicado antes da tormenta indica aproximação do centro perigoso.
+
+## SER-ZNP-castelo-infinito-dobras — Castelo Infinito das Dobras
+`mar: Novo Mundo · cultura: Serras da Respiração (Demon Slayer) · zona: Zona Perigosa · tier: SSS · coleção: SERRAS_ZONAS`
+**Autoridade:** Domínio absoluto das Luas sob comando fechado.
+**Perigo ambiental:** Pavilhão subterrâneo imenso de passarelas móveis de madeira e escadas que giram com toques de biwa.
+**Criaturas e eventos:** Criaturas envolvidas: Oni do Tambor e Aranhas Demoníacas. Eventos: queda de ponte, emboscada em corredor e avanço das Luas.
+**História:** Fortaleza escondida debaixo da serra usada como abrigo definitivo dos inimigos do sol.
+**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Infinity_Castle
+[mestre] **Segredo:** A estrutura muda conforme o pulso sonoro de um único ponto central oculto nas vigas baixas.
+
+## SER-ZNP-pantano-das-luas-altas — Pântano das Luas Altas
+`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · zona: Zona Perigosa · tier: SS · coleção: SERRAS_ZONAS`
+**Autoridade:** Interditado por guardas discretos da corporação.
+**Perigo ambiental:** Lama densa traiçoeira, névoa sem vento e silêncio total mesmo no meio da tarde.
+**Criaturas e eventos:** Criaturas envolvidas: Oni do Pântano e Peixe de Jarro. Eventos: trilha apagada, cerco silencioso e resgate urgente.
+**História:** Mangue fundo onde várias rondas noturnas desapareceram sem deixar recado.
+**Fonte:** adaptacao/serras-da-respiracao
+[mestre] **Segredo:** Somente a luz solar direta no meio do dia seca brevemente os bolsões mais perigosos.
+
+## SER-ZNP-caverna-da-glicinia-negra — Caverna da Glicínia Negra
+`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · zona: Zona Perigosa · tier: S · coleção: SERRAS_ZONAS`
+**Autoridade:** Vigiada de longe pelos ferreiros e médicos.
+**Perigo ambiental:** Ar pesado com pólen amargo escuro capaz de tontear quem desce sem proteção.
+**Criaturas e eventos:** Criaturas envolvidas: Borboleta do Veneno e Serpente Branca. Eventos: pane de lanterna, febre súbita e disputa de ervas.
+**História:** Gruta profunda onde crescem espécies raras de glicínia escura usadas em antídotos.
+**Fonte:** adaptacao/serras-da-respiracao
+[mestre] **Segredo:** As flores negras perdem veneno se colhidas apenas depois do orvalho secar.

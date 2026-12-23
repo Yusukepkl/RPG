@@ -3645,6 +3645,10 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 **Marca visível:** Os degraus de pedra úmida têm sulcos fundos bem no meio, gastos por milhares de subidas antes do amanhecer.
 **Discordância:** Os viajantes juram que o sol nunca bate lá em cima por maldição; os monges riem e dizem que é só altura e cedro fechado.
 **Ditado local:** "Sobe calado, respira fundo e não larga o cabo no escuro."
+**Subcultura:** Ordens Noturnas das Luas
+**Clima:** Neblina densa quase imóvel bloqueando o sol da manhã nas fendas
+**Vizinhos e rotas:** Área isolada no Novo Mundo evitada por barcos mercantes
+**Rivalidades:** Alvo principal de vigília da corporação contra movimentos noturnos
 
 ## atlas-atol-do-ferro-vivo — Atol do Ferro Vivo
 `mar: Novo Mundo · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3833,3 +3837,13 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 **Clima e vizinhos:** Nevoeiro frio quase diário com ventos fortes nos terraços altos.
 **Rivalidades:** Respeitada à distância por todo o submundo dos mares.
 **Fonte:** hunterxhunter.fandom.com/wiki/Kukuroo_Mountain
+
+## SER-ILH-capela-da-lua-seca — Capela da Lua Seca
+`mar: Novo Mundo · cultura: Serras da Respiração (Demon Slayer) · subcultura: Ordens Noturnas das Luas · tier: S–SSS · tipo: ilha · coleção: SERRAS_ILHAS`
+**Autoridade:** Culto fechado sob sombra das Luas Altas
+**Economia:** Oferendas e comércio secreto de ervas raras
+**Conflito atual:** Atrai viajantes desesperados prometendo paz e cura impossíveis.
+**História:** Templo antigo de madeira pálida sobre rocha seca sem árvores floridas.
+**Clima e vizinhos:** Ar frio imóvel e céu limpo de estrelas frias.
+**Rivalidades:** Inimiga jurada das patrulhas de glicínia e dos Pilares.
+**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Doma

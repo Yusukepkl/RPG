@@ -102,6 +102,13 @@ Pilares da Grand Line e figuras de topo do Novo Mundo:
 | Gyomei Himejima | Combatente/Brutamontes | Respiração (est. 5, pedra) | SS | Novo Mundo | Monge cego e gigante, o mais forte dos pilares. |
 | Muzan Kibutsuji | — (demônio) | Energia Amaldiçoada (est. 5) | SSS | Novo Mundo | Primeiro demônio; se esconde entre humanos e teme o sol. |
 
+## Síntese cultural, costumes e zonas — Serras da Respiração
+Nos arquipélagos montanhosos do South Blue, da Grand Line e do Novo Mundo, o cheiro de glicínia seca na soleira da porta indica que a casa espera a madrugada em vigília. Os espadachins aprendem cedo que a espada não cria fogo nem água de verdade: ela transforma fôlego, postura e sangue quente em ritmo de corte exato para proteger vilas que dormem cedo demais.
+
+No vestuário do dia a dia aparecem haoris xadrezes ou pintados com nuvens claras sobre uniformes escuros grossos, polainas amarradas até os joelhos, máscaras brancas simples nas oficinas de forja e cestas trançadas de carvão nas costas dos moradores de serra. À mesa chegam arroz com batata-doce quente, espetinhos de peixe com gengibre, sopas claras de rabanete branco, bolinhos doces de feijão e chá morno de pêssego seco.
+
+As sete subculturas reúnem a Corporação Ubuyashiki, os ferreiros ocultos das lâminas Nichirin, o Monte Fujikasane florido, o Distrito das Lanternas, as encostas enevoadas de Sagiri, o clã de carvoeiros da serra e a ordem clandestina das Luas Demoníacas, vigiando três zonas perigosas: o Castelo Infinito das Dobras, o Pântano das Luas Altas e a Caverna da Glicínia Negra. Na regra do mundo, toda técnica nasce exclusivamente do sistema `respiracao` — esforço pulmonar, físico e disciplina de aço solar.
+
 ## Fontes
 Textos em paráfrase própria, baseados nas páginas oficiais da Kimetsu no Yaiba Wiki:
 - Kimetsu no Yaiba Wiki — [Breathing Styles](https://kimetsu-no-yaiba.fandom.com/wiki/Breathing_Styles)
