@@ -3336,63 +3336,63 @@ Códex: `MYS-004`, `ITEM-018`
 
 ## RUN-MON-o-abismo-uivante — O Abismo Uivante
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: C-A · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões e frequentadores de Freljord.
-**Economia:** Abrigo de viagem, rito local, oferta ou encontro entre navegadores.
-**Conflito atual:** Disputa silenciosa pelo controle de acesso e pela memória guardada em O Abismo Uivante.
-**História:** Marco conhecido nos portos de Freljord (Marco regional), citado em cartas e relatos de cais em North Blue. Serve como ponto de descanso, prova ou emboscada fora das docas principais.
-**Aparência:** Construção ou formação típica de Freljord, marcada pelo clima de North Blue e pelo desgaste de peregrinos e ventos.
+**Autoridade:** Guardiões locais e moradores de Freljord.
+**Economia:** Abrigo de rota, coleta de recursos da mata ou rocha e vigia de passagem.
+**Conflito atual:** Passagens estreitas e disputa discreta pelo acesso a O Abismo Uivante.
+**História:** Marco conhecido de Freljord em North Blue (local regional), usado como referência por barqueiros e batedores.
+**Aparência:** Vegetação fechada, ruína gasta ou rocha esculpida moldada pelo clima de North Blue.
 **Fonte:** lor/set3/03FR009
 
 ## RUN-MON-o-lar-das-cicatrizes — O Lar das Cicatrizes
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: C-A · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões e frequentadores de Freljord.
-**Economia:** Abrigo de viagem, rito local, oferta ou encontro entre navegadores.
-**Conflito atual:** Disputa silenciosa pelo controle de acesso e pela memória guardada em O Lar das Cicatrizes.
-**História:** Marco conhecido nos portos de Freljord (Marco regional), citado em cartas e relatos de cais em North Blue. Serve como ponto de descanso, prova ou emboscada fora das docas principais.
-**Aparência:** Construção ou formação típica de Freljord, marcada pelo clima de North Blue e pelo desgaste de peregrinos e ventos.
+**Autoridade:** Guardiões locais e moradores de Freljord.
+**Economia:** Abrigo de rota, coleta de recursos da mata ou rocha e vigia de passagem.
+**Conflito atual:** Passagens estreitas e disputa discreta pelo acesso a O Lar das Cicatrizes.
+**História:** Marco conhecido de Freljord em North Blue (local regional), usado como referência por barqueiros e batedores.
+**Aparência:** Vegetação fechada, ruína gasta ou rocha esculpida moldada pelo clima de North Blue.
 **Fonte:** lor/set3/03FR020
 
 ## RUN-MON-servo-congelado — Servo Congelado
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: C-A · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões e frequentadores de Freljord.
-**Economia:** Abrigo de viagem, rito local, oferta ou encontro entre navegadores.
-**Conflito atual:** Disputa silenciosa pelo controle de acesso e pela memória guardada em Servo Congelado.
-**História:** Marco conhecido nos portos de Freljord (Marco regional), citado em cartas e relatos de cais em North Blue. Serve como ponto de descanso, prova ou emboscada fora das docas principais.
-**Aparência:** Construção ou formação típica de Freljord, marcada pelo clima de North Blue e pelo desgaste de peregrinos e ventos.
+**Autoridade:** Sacerdotes, escribas ou vigias de Freljord.
+**Economia:** Ritos marcados por maré ou estação, cópias de mapas e guarda de relíquias.
+**Conflito atual:** A espera do rito em Servo Congelado deixa viajantes e rivais atentos a qualquer sinal de mudança.
+**História:** Lugar de vigília e contagem ritual em Freljord (North Blue), onde o tempo de preparo decide se o lugar abre caminho ou fecha as portas.
+**Aparência:** Construção solene de Freljord com marcas de desgaste ritual, incenso ou relógios gastos pelo sal de North Blue.
 **Fonte:** lor/set4/04FR001
 
 ## RUN-MON-ravina-arruinada — Ravina Arruinada
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: C-A · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões e frequentadores de Freljord.
-**Economia:** Abrigo de viagem, rito local, oferta ou encontro entre navegadores.
-**Conflito atual:** Disputa silenciosa pelo controle de acesso e pela memória guardada em Ravina Arruinada.
-**História:** Marco conhecido nos portos de Freljord (Marco regional), citado em cartas e relatos de cais em North Blue. Serve como ponto de descanso, prova ou emboscada fora das docas principais.
-**Aparência:** Construção ou formação típica de Freljord, marcada pelo clima de North Blue e pelo desgaste de peregrinos e ventos.
+**Autoridade:** Sacerdotes, escribas ou vigias de Freljord.
+**Economia:** Ritos marcados por maré ou estação, cópias de mapas e guarda de relíquias.
+**Conflito atual:** A espera do rito em Ravina Arruinada deixa viajantes e rivais atentos a qualquer sinal de mudança.
+**História:** Lugar de vigília e contagem ritual em Freljord (North Blue), onde o tempo de preparo decide se o lugar abre caminho ou fecha as portas.
+**Aparência:** Construção solene de Freljord com marcas de desgaste ritual, incenso ou relógios gastos pelo sal de North Blue.
 **Fonte:** lor/set4/04FR014
 
 ## RUN-MON-forja-de-ornn — Forja de Ornn
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: C-A · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões e frequentadores de Freljord.
-**Economia:** Abrigo de viagem, rito local, oferta ou encontro entre navegadores.
-**Conflito atual:** Disputa silenciosa pelo controle de acesso e pela memória guardada em Forja de Ornn.
-**História:** Marco conhecido nos portos de Freljord (Marco regional), citado em cartas e relatos de cais em North Blue. Serve como ponto de descanso, prova ou emboscada fora das docas principais.
-**Aparência:** Construção ou formação típica de Freljord, marcada pelo clima de North Blue e pelo desgaste de peregrinos e ventos.
+**Autoridade:** Ferreiros, engenheiros ou guardiões de chave em Freljord.
+**Economia:** Conserto de aço, fundição, teste de peças e comércio de ferramenta rara.
+**Conflito atual:** Disputa por matéria-prima limpa e risco de acidente ou sabotagem em Forja de Ornn.
+**História:** Oficina ou torre ativa de Freljord em North Blue, ponto de parada obrigatório para quem precisa reforçar arma ou engrenagem.
+**Aparência:** Chaminés baixas, bigornas marcadas, engrenagens ou pedra trabalhada enfrentando o clima de North Blue.
 **Fonte:** lor/set6cde/06FR005
 
 ## RUN-MON-templo-ao-gelo-verdadeiro — Templo ao Gelo Verdadeiro
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: C-A · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões e frequentadores de Freljord.
-**Economia:** Abrigo de viagem, rito local, oferta ou encontro entre navegadores.
-**Conflito atual:** Disputa silenciosa pelo controle de acesso e pela memória guardada em Templo ao Gelo Verdadeiro.
-**História:** Marco conhecido nos portos de Freljord (Marco regional), citado em cartas e relatos de cais em North Blue. Serve como ponto de descanso, prova ou emboscada fora das docas principais.
-**Aparência:** Construção ou formação típica de Freljord, marcada pelo clima de North Blue e pelo desgaste de peregrinos e ventos.
+**Autoridade:** Sacerdotes, escribas ou vigias de Freljord.
+**Economia:** Ritos marcados por maré ou estação, cópias de mapas e guarda de relíquias.
+**Conflito atual:** A espera do rito em Templo ao Gelo Verdadeiro deixa viajantes e rivais atentos a qualquer sinal de mudança.
+**História:** Lugar de vigília e contagem ritual em Freljord (North Blue), onde o tempo de preparo decide se o lugar abre caminho ou fecha as portas.
+**Aparência:** Construção solene de Freljord com marcas de desgaste ritual, incenso ou relógios gastos pelo sal de North Blue.
 **Fonte:** lor/set7b/07FR011
 
 ## RUN-MON-desfile-de-poros — Desfile de Poros
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: C-A · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões e frequentadores de Freljord.
-**Economia:** Abrigo de viagem, rito local, oferta ou encontro entre navegadores.
-**Conflito atual:** Disputa silenciosa pelo controle de acesso e pela memória guardada em Desfile de Poros.
-**História:** Marco conhecido nos portos de Freljord (HISTÓRIA), citado em cartas e relatos de cais em North Blue. Serve como ponto de descanso, prova ou emboscada fora das docas principais.
-**Aparência:** Construção ou formação típica de Freljord, marcada pelo clima de North Blue e pelo desgaste de peregrinos e ventos.
+**Autoridade:** Anciões e cronistas de Freljord.
+**Economia:** Reuniões em volta de fogueira, troca de mapas e canto de velhos feitos.
+**Conflito atual:** Cada família conta um final diferente para o relato lembrado em Desfile de Poros.
+**História:** Crônica viva ligada a Freljord em North Blue: circula entre tavernas e mosteiros como aviso antes de grandes travessias.
+**Aparência:** Mural, pedra entalhada ou roda de pedra típica de Freljord, marcada por fitas e desgaste do vento de North Blue.
 **Fonte:** lor/set9/09FR009

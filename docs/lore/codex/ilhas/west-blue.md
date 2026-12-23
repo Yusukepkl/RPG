@@ -3409,108 +3409,108 @@ Códex: `LOC-011`, `MYS-003`, `ITEM-005`
 
 ## RUN-MON-a-grande-praca — A Grande Praça
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · tier: C-B · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões e frequentadores de Demacia.
-**Economia:** Abrigo de viagem, rito local, oferta ou encontro entre navegadores.
-**Conflito atual:** Disputa silenciosa pelo controle de acesso e pela memória guardada em A Grande Praça.
-**História:** Marco conhecido nos portos de Demacia (Marco regional), citado em cartas e relatos de cais em West Blue. Serve como ponto de descanso, prova ou emboscada fora das docas principais.
-**Aparência:** Construção ou formação típica de Demacia, marcada pelo clima de West Blue e pelo desgaste de peregrinos e ventos.
+**Autoridade:** Guardiões locais e moradores de Demacia.
+**Economia:** Abrigo de rota, coleta de recursos da mata ou rocha e vigia de passagem.
+**Conflito atual:** Passagens estreitas e disputa discreta pelo acesso a A Grande Praça.
+**História:** Marco conhecido de Demacia em West Blue (local regional), usado como referência por barqueiros e batedores.
+**Aparência:** Vegetação fechada, ruína gasta ou rocha esculpida moldada pelo clima de West Blue.
 **Fonte:** lor/set3/03DE010
 
 ## RUN-MON-a-universidade-de-piltover — A Universidade de Piltover
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · tier: C-B · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões e frequentadores de Piltover.
-**Economia:** Abrigo de viagem, rito local, oferta ou encontro entre navegadores.
-**Conflito atual:** Disputa silenciosa pelo controle de acesso e pela memória guardada em A Universidade de Piltover.
-**História:** Marco conhecido nos portos de Piltover (Marco regional), citado em cartas e relatos de cais em West Blue. Serve como ponto de descanso, prova ou emboscada fora das docas principais.
-**Aparência:** Construção ou formação típica de Piltover, marcada pelo clima de West Blue e pelo desgaste de peregrinos e ventos.
+**Autoridade:** Guardiões locais e moradores de Piltover.
+**Economia:** Abrigo de rota, coleta de recursos da mata ou rocha e vigia de passagem.
+**Conflito atual:** Passagens estreitas e disputa discreta pelo acesso a A Universidade de Piltover.
+**História:** Marco conhecido de Piltover em West Blue (local regional), usado como referência por barqueiros e batedores.
+**Aparência:** Vegetação fechada, ruína gasta ou rocha esculpida moldada pelo clima de West Blue.
 **Fonte:** lor/set3/03PZ001
 
 ## RUN-MON-fundicao-de-nucleos-hex — Fundição de Núcleos Hex
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · tier: C-B · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões e frequentadores de Piltover.
-**Economia:** Abrigo de viagem, rito local, oferta ou encontro entre navegadores.
-**Conflito atual:** Disputa silenciosa pelo controle de acesso e pela memória guardada em Fundição de Núcleos Hex.
-**História:** Marco conhecido nos portos de Piltover (Marco regional), citado em cartas e relatos de cais em West Blue. Serve como ponto de descanso, prova ou emboscada fora das docas principais.
-**Aparência:** Construção ou formação típica de Piltover, marcada pelo clima de West Blue e pelo desgaste de peregrinos e ventos.
+**Autoridade:** Ferreiros, engenheiros ou guardiões de chave em Piltover.
+**Economia:** Conserto de aço, fundição, teste de peças e comércio de ferramenta rara.
+**Conflito atual:** Disputa por matéria-prima limpa e risco de acidente ou sabotagem em Fundição de Núcleos Hex.
+**História:** Oficina ou torre ativa de Piltover em West Blue, ponto de parada obrigatório para quem precisa reforçar arma ou engrenagem.
+**Aparência:** Chaminés baixas, bigornas marcadas, engrenagens ou pedra trabalhada enfrentando o clima de West Blue.
 **Fonte:** lor/set3/03PZ020
 
 ## RUN-MON-a-forja-do-amanha — A Forja do Amanhã
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · tier: C-B · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões e frequentadores de Piltover.
-**Economia:** Abrigo de viagem, rito local, oferta ou encontro entre navegadores.
-**Conflito atual:** Disputa silenciosa pelo controle de acesso e pela memória guardada em A Forja do Amanhã.
-**História:** Marco conhecido nos portos de Piltover (Marco regional), citado em cartas e relatos de cais em West Blue. Serve como ponto de descanso, prova ou emboscada fora das docas principais.
-**Aparência:** Construção ou formação típica de Piltover, marcada pelo clima de West Blue e pelo desgaste de peregrinos e ventos.
+**Autoridade:** Ferreiros, engenheiros ou guardiões de chave em Piltover.
+**Economia:** Conserto de aço, fundição, teste de peças e comércio de ferramenta rara.
+**Conflito atual:** Disputa por matéria-prima limpa e risco de acidente ou sabotagem em A Forja do Amanhã.
+**História:** Oficina ou torre ativa de Piltover em West Blue, ponto de parada obrigatório para quem precisa reforçar arma ou engrenagem.
+**Aparência:** Chaminés baixas, bigornas marcadas, engrenagens ou pedra trabalhada enfrentando o clima de West Blue.
 **Fonte:** lor/set5/05PZ021
 
 ## RUN-MON-pilar-de-petricita — Pilar de Petricita
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · tier: C-B · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões e frequentadores de Demacia.
-**Economia:** Abrigo de viagem, rito local, oferta ou encontro entre navegadores.
-**Conflito atual:** Disputa silenciosa pelo controle de acesso e pela memória guardada em Pilar de Petricita.
-**História:** Marco conhecido nos portos de Demacia (Marco regional), citado em cartas e relatos de cais em West Blue. Serve como ponto de descanso, prova ou emboscada fora das docas principais.
-**Aparência:** Construção ou formação típica de Demacia, marcada pelo clima de West Blue e pelo desgaste de peregrinos e ventos.
+**Autoridade:** Sacerdotes, escribas ou vigias de Demacia.
+**Economia:** Ritos marcados por maré ou estação, cópias de mapas e guarda de relíquias.
+**Conflito atual:** A espera do rito em Pilar de Petricita deixa viajantes e rivais atentos a qualquer sinal de mudança.
+**História:** Lugar de vigília e contagem ritual em Demacia (West Blue), onde o tempo de preparo decide se o lugar abre caminho ou fecha as portas.
+**Aparência:** Construção solene de Demacia com marcas de desgaste ritual, incenso ou relógios gastos pelo sal de West Blue.
 **Fonte:** lor/set6/06DE035
 
 ## RUN-MON-bar-do-beco — Bar do Beco
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · tier: C-B · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões e frequentadores de Piltover.
-**Economia:** Abrigo de viagem, rito local, oferta ou encontro entre navegadores.
-**Conflito atual:** Disputa silenciosa pelo controle de acesso e pela memória guardada em Bar do Beco.
-**História:** Marco conhecido nos portos de Piltover (Marco regional), citado em cartas e relatos de cais em West Blue. Serve como ponto de descanso, prova ou emboscada fora das docas principais.
-**Aparência:** Construção ou formação típica de Piltover, marcada pelo clima de West Blue e pelo desgaste de peregrinos e ventos.
+**Autoridade:** Capitães, mercadores e capatazes locais de Piltover.
+**Economia:** Apostas, compra de sal, troca de boatos e pequenos reparos de casco.
+**Conflito atual:** Rixa constante entre bandos e fiscais disputando espaço e dívida em Bar do Beco.
+**História:** Ponto movimentado do cais de Piltover em West Blue, frequentado por pilotos apressados, informantes e tripulações atrás de contrato.
+**Aparência:** Passarelas de madeira salgada, lonas coloridas ou escoras gastas sob a luz típica de West Blue.
 **Fonte:** lor/set6cde/06PZ040
 
 ## RUN-MON-altar-a-uniao — Altar à União
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · tier: C-B · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões e frequentadores de Demacia.
-**Economia:** Abrigo de viagem, rito local, oferta ou encontro entre navegadores.
-**Conflito atual:** Disputa silenciosa pelo controle de acesso e pela memória guardada em Altar à União.
-**História:** Marco conhecido nos portos de Demacia (Marco regional), citado em cartas e relatos de cais em West Blue. Serve como ponto de descanso, prova ou emboscada fora das docas principais.
-**Aparência:** Construção ou formação típica de Demacia, marcada pelo clima de West Blue e pelo desgaste de peregrinos e ventos.
+**Autoridade:** Sacerdotes, escribas ou vigias de Demacia.
+**Economia:** Ritos marcados por maré ou estação, cópias de mapas e guarda de relíquias.
+**Conflito atual:** A espera do rito em Altar à União deixa viajantes e rivais atentos a qualquer sinal de mudança.
+**História:** Lugar de vigília e contagem ritual em Demacia (West Blue), onde o tempo de preparo decide se o lugar abre caminho ou fecha as portas.
+**Aparência:** Construção solene de Demacia com marcas de desgaste ritual, incenso ou relógios gastos pelo sal de West Blue.
 **Fonte:** lor/set7/07DE008
 
 ## RUN-MON-monumento-do-sumidouro — Monumento do Sumidouro
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · tier: C-B · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões e frequentadores de Piltover.
-**Economia:** Abrigo de viagem, rito local, oferta ou encontro entre navegadores.
-**Conflito atual:** Disputa silenciosa pelo controle de acesso e pela memória guardada em Monumento do Sumidouro.
-**História:** Marco conhecido nos portos de Piltover (Marco regional), citado em cartas e relatos de cais em West Blue. Serve como ponto de descanso, prova ou emboscada fora das docas principais.
-**Aparência:** Construção ou formação típica de Piltover, marcada pelo clima de West Blue e pelo desgaste de peregrinos e ventos.
+**Autoridade:** Guardiões locais e moradores de Piltover.
+**Economia:** Abrigo de rota, coleta de recursos da mata ou rocha e vigia de passagem.
+**Conflito atual:** Passagens estreitas e disputa discreta pelo acesso a Monumento do Sumidouro.
+**História:** Marco conhecido de Piltover em West Blue (local regional), usado como referência por barqueiros e batedores.
+**Aparência:** Vegetação fechada, ruína gasta ou rocha esculpida moldada pelo clima de West Blue.
 **Fonte:** lor/set7b/07PZ013
 
 ## RUN-MON-templo-afundado — Templo Afundado
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · tier: C-B · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões e frequentadores de Piltover.
-**Economia:** Abrigo de viagem, rito local, oferta ou encontro entre navegadores.
-**Conflito atual:** Disputa silenciosa pelo controle de acesso e pela memória guardada em Templo Afundado.
-**História:** Marco conhecido nos portos de Piltover (Marco regional), citado em cartas e relatos de cais em West Blue. Serve como ponto de descanso, prova ou emboscada fora das docas principais.
-**Aparência:** Construção ou formação típica de Piltover, marcada pelo clima de West Blue e pelo desgaste de peregrinos e ventos.
+**Autoridade:** Sacerdotes, escribas ou vigias de Piltover.
+**Economia:** Ritos marcados por maré ou estação, cópias de mapas e guarda de relíquias.
+**Conflito atual:** A espera do rito em Templo Afundado deixa viajantes e rivais atentos a qualquer sinal de mudança.
+**História:** Lugar de vigília e contagem ritual em Piltover (West Blue), onde o tempo de preparo decide se o lugar abre caminho ou fecha as portas.
+**Aparência:** Construção solene de Piltover com marcas de desgaste ritual, incenso ou relógios gastos pelo sal de West Blue.
 **Fonte:** lor/set8/08PZ009
 
 ## RUN-MON-a-luz-de-demacia — A Luz de Demacia
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · tier: C-B · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões e frequentadores de Demacia.
-**Economia:** Abrigo de viagem, rito local, oferta ou encontro entre navegadores.
-**Conflito atual:** Disputa silenciosa pelo controle de acesso e pela memória guardada em A Luz de Demacia.
-**História:** Marco conhecido nos portos de Demacia (HISTÓRIA), citado em cartas e relatos de cais em West Blue. Serve como ponto de descanso, prova ou emboscada fora das docas principais.
-**Aparência:** Construção ou formação típica de Demacia, marcada pelo clima de West Blue e pelo desgaste de peregrinos e ventos.
+**Autoridade:** Anciões e cronistas de Demacia.
+**Economia:** Reuniões em volta de fogueira, troca de mapas e canto de velhos feitos.
+**Conflito atual:** Cada família conta um final diferente para o relato lembrado em A Luz de Demacia.
+**História:** Crônica viva ligada a Demacia em West Blue: circula entre tavernas e mosteiros como aviso antes de grandes travessias.
+**Aparência:** Mural, pedra entalhada ou roda de pedra típica de Demacia, marcada por fitas e desgaste do vento de West Blue.
 **Fonte:** lor/set9/09DE039
 
 ## RUN-MON-o-salao-de-petricita — O Salão de Petricita
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · tier: C-B · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões e frequentadores de Demacia.
-**Economia:** Abrigo de viagem, rito local, oferta ou encontro entre navegadores.
-**Conflito atual:** Disputa silenciosa pelo controle de acesso e pela memória guardada em O Salão de Petricita.
-**História:** Marco conhecido nos portos de Demacia (HISTÓRIA), citado em cartas e relatos de cais em West Blue. Serve como ponto de descanso, prova ou emboscada fora das docas principais.
-**Aparência:** Construção ou formação típica de Demacia, marcada pelo clima de West Blue e pelo desgaste de peregrinos e ventos.
+**Autoridade:** Anciões e cronistas de Demacia.
+**Economia:** Reuniões em volta de fogueira, troca de mapas e canto de velhos feitos.
+**Conflito atual:** Cada família conta um final diferente para o relato lembrado em O Salão de Petricita.
+**História:** Crônica viva ligada a Demacia em West Blue: circula entre tavernas e mosteiros como aviso antes de grandes travessias.
+**Aparência:** Mural, pedra entalhada ou roda de pedra típica de Demacia, marcada por fitas e desgaste do vento de West Blue.
 **Fonte:** lor/set9/09DE041
 
 ## RUN-MON-a-prece-da-luz-de-velas — A Prece da Luz de Velas
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · tier: C-B · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões e frequentadores de Piltover.
-**Economia:** Abrigo de viagem, rito local, oferta ou encontro entre navegadores.
-**Conflito atual:** Disputa silenciosa pelo controle de acesso e pela memória guardada em A Prece da Luz de Velas.
-**História:** Marco conhecido nos portos de Piltover (HISTÓRIA), citado em cartas e relatos de cais em West Blue. Serve como ponto de descanso, prova ou emboscada fora das docas principais.
-**Aparência:** Construção ou formação típica de Piltover, marcada pelo clima de West Blue e pelo desgaste de peregrinos e ventos.
+**Autoridade:** Anciões e cronistas de Piltover.
+**Economia:** Reuniões em volta de fogueira, troca de mapas e canto de velhos feitos.
+**Conflito atual:** Cada família conta um final diferente para o relato lembrado em A Prece da Luz de Velas.
+**História:** Crônica viva ligada a Piltover em West Blue: circula entre tavernas e mosteiros como aviso antes de grandes travessias.
+**Aparência:** Mural, pedra entalhada ou roda de pedra típica de Piltover, marcada por fitas e desgaste do vento de West Blue.
 **Fonte:** lor/set9/09PZ044

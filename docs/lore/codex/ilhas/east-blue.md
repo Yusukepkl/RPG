@@ -3337,54 +3337,54 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Kuro manda pela mansã
 
 ## RUN-MON-docas-da-matanca — Docas da Matança
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: D-C · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões e frequentadores de Águas de Sentina.
-**Economia:** Abrigo de viagem, rito local, oferta ou encontro entre navegadores.
-**Conflito atual:** Disputa silenciosa pelo controle de acesso e pela memória guardada em Docas da Matança.
-**História:** Marco conhecido nos portos de Águas de Sentina (Marco regional), citado em cartas e relatos de cais em East Blue. Serve como ponto de descanso, prova ou emboscada fora das docas principais.
-**Aparência:** Construção ou formação típica de Águas de Sentina, marcada pelo clima de East Blue e pelo desgaste de peregrinos e ventos.
+**Autoridade:** Capitães, mercadores e capatazes locais de Águas de Sentina.
+**Economia:** Apostas, compra de sal, troca de boatos e pequenos reparos de casco.
+**Conflito atual:** Rixa constante entre bandos e fiscais disputando espaço e dívida em Docas da Matança.
+**História:** Ponto movimentado do cais de Águas de Sentina em East Blue, frequentado por pilotos apressados, informantes e tripulações atrás de contrato.
+**Aparência:** Passarelas de madeira salgada, lonas coloridas ou escoras gastas sob a luz típica de East Blue.
 **Fonte:** lor/set3/03BW001
 
 ## RUN-MON-baia-do-estripador — Baía do Estripador
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: D-C · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões e frequentadores de Águas de Sentina.
-**Economia:** Abrigo de viagem, rito local, oferta ou encontro entre navegadores.
-**Conflito atual:** Disputa silenciosa pelo controle de acesso e pela memória guardada em Baía do Estripador.
-**História:** Marco conhecido nos portos de Águas de Sentina (Marco regional), citado em cartas e relatos de cais em East Blue. Serve como ponto de descanso, prova ou emboscada fora das docas principais.
-**Aparência:** Construção ou formação típica de Águas de Sentina, marcada pelo clima de East Blue e pelo desgaste de peregrinos e ventos.
+**Autoridade:** Capitães, mercadores e capatazes locais de Águas de Sentina.
+**Economia:** Apostas, compra de sal, troca de boatos e pequenos reparos de casco.
+**Conflito atual:** Rixa constante entre bandos e fiscais disputando espaço e dívida em Baía do Estripador.
+**História:** Ponto movimentado do cais de Águas de Sentina em East Blue, frequentado por pilotos apressados, informantes e tripulações atrás de contrato.
+**Aparência:** Passarelas de madeira salgada, lonas coloridas ou escoras gastas sob a luz típica de East Blue.
 **Fonte:** lor/set4/04BW009
 
 ## RUN-MON-angra-do-ladrao — Angra do Ladrão
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: D-C · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões e frequentadores de Águas de Sentina.
-**Economia:** Abrigo de viagem, rito local, oferta ou encontro entre navegadores.
-**Conflito atual:** Disputa silenciosa pelo controle de acesso e pela memória guardada em Angra do Ladrão.
-**História:** Marco conhecido nos portos de Águas de Sentina (Marco regional), citado em cartas e relatos de cais em East Blue. Serve como ponto de descanso, prova ou emboscada fora das docas principais.
-**Aparência:** Construção ou formação típica de Águas de Sentina, marcada pelo clima de East Blue e pelo desgaste de peregrinos e ventos.
+**Autoridade:** Sacerdotes, escribas ou vigias de Águas de Sentina.
+**Economia:** Ritos marcados por maré ou estação, cópias de mapas e guarda de relíquias.
+**Conflito atual:** A espera do rito em Angra do Ladrão deixa viajantes e rivais atentos a qualquer sinal de mudança.
+**História:** Lugar de vigília e contagem ritual em Águas de Sentina (East Blue), onde o tempo de preparo decide se o lugar abre caminho ou fecha as portas.
+**Aparência:** Construção solene de Águas de Sentina com marcas de desgaste ritual, incenso ou relógios gastos pelo sal de East Blue.
 **Fonte:** lor/set4/04BW013
 
 ## RUN-MON-o-covil-do-vigarista — O Covil do Vigarista
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: D-C · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões e frequentadores de Águas de Sentina.
-**Economia:** Abrigo de viagem, rito local, oferta ou encontro entre navegadores.
-**Conflito atual:** Disputa silenciosa pelo controle de acesso e pela memória guardada em O Covil do Vigarista.
-**História:** Marco conhecido nos portos de Águas de Sentina (Marco regional), citado em cartas e relatos de cais em East Blue. Serve como ponto de descanso, prova ou emboscada fora das docas principais.
-**Aparência:** Construção ou formação típica de Águas de Sentina, marcada pelo clima de East Blue e pelo desgaste de peregrinos e ventos.
+**Autoridade:** Capitães, mercadores e capatazes locais de Águas de Sentina.
+**Economia:** Apostas, compra de sal, troca de boatos e pequenos reparos de casco.
+**Conflito atual:** Rixa constante entre bandos e fiscais disputando espaço e dívida em O Covil do Vigarista.
+**História:** Ponto movimentado do cais de Águas de Sentina em East Blue, frequentado por pilotos apressados, informantes e tripulações atrás de contrato.
+**Aparência:** Passarelas de madeira salgada, lonas coloridas ou escoras gastas sob a luz típica de East Blue.
 **Fonte:** lor/set7b/07BW035
 
 ## RUN-MON-pinaculo-coralino-marai — Pináculo Coralino Marai
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: D-C · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões e frequentadores de Águas de Sentina.
-**Economia:** Abrigo de viagem, rito local, oferta ou encontro entre navegadores.
-**Conflito atual:** Disputa silenciosa pelo controle de acesso e pela memória guardada em Pináculo Coralino Marai.
-**História:** Marco conhecido nos portos de Águas de Sentina (Marco regional), citado em cartas e relatos de cais em East Blue. Serve como ponto de descanso, prova ou emboscada fora das docas principais.
-**Aparência:** Construção ou formação típica de Águas de Sentina, marcada pelo clima de East Blue e pelo desgaste de peregrinos e ventos.
+**Autoridade:** Guardiões locais e moradores de Águas de Sentina.
+**Economia:** Abrigo de rota, coleta de recursos da mata ou rocha e vigia de passagem.
+**Conflito atual:** Passagens estreitas e disputa discreta pelo acesso a Pináculo Coralino Marai.
+**História:** Marco conhecido de Águas de Sentina em East Blue (local regional), usado como referência por barqueiros e batedores.
+**Aparência:** Vegetação fechada, ruína gasta ou rocha esculpida moldada pelo clima de East Blue.
 **Fonte:** lor/set8/08BW036
 
 ## RUN-MON-a-campea-da-arena — A Campeã da Arena
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: D-C · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões e frequentadores de Águas de Sentina.
-**Economia:** Abrigo de viagem, rito local, oferta ou encontro entre navegadores.
-**Conflito atual:** Disputa silenciosa pelo controle de acesso e pela memória guardada em A Campeã da Arena.
-**História:** Marco conhecido nos portos de Águas de Sentina (HISTÓRIA), citado em cartas e relatos de cais em East Blue. Serve como ponto de descanso, prova ou emboscada fora das docas principais.
-**Aparência:** Construção ou formação típica de Águas de Sentina, marcada pelo clima de East Blue e pelo desgaste de peregrinos e ventos.
+**Autoridade:** Anciões e cronistas de Águas de Sentina.
+**Economia:** Reuniões em volta de fogueira, troca de mapas e canto de velhos feitos.
+**Conflito atual:** Cada família conta um final diferente para o relato lembrado em A Campeã da Arena.
+**História:** Crônica viva ligada a Águas de Sentina em East Blue: circula entre tavernas e mosteiros como aviso antes de grandes travessias.
+**Aparência:** Mural, pedra entalhada ou roda de pedra típica de Águas de Sentina, marcada por fitas e desgaste do vento de East Blue.
 **Fonte:** lor/set9/09BW022

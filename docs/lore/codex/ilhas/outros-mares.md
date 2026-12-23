@@ -1389,90 +1389,90 @@ Códex: `MYS-001`, `EVT-006`
 
 ## RUN-MON-nascente-estelar — Nascente Estelar
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões e frequentadores de Monte Targon.
-**Economia:** Abrigo de viagem, rito local, oferta ou encontro entre navegadores.
-**Conflito atual:** Disputa silenciosa pelo controle de acesso e pela memória guardada em Nascente Estelar.
-**História:** Marco conhecido nos portos de Monte Targon (Marco regional), citado em cartas e relatos de cais em Ilhas do Céu. Serve como ponto de descanso, prova ou emboscada fora das docas principais.
-**Aparência:** Construção ou formação típica de Monte Targon, marcada pelo clima de Ilhas do Céu e pelo desgaste de peregrinos e ventos.
+**Autoridade:** Guardiões locais e moradores de Monte Targon.
+**Economia:** Abrigo de rota, coleta de recursos da mata ou rocha e vigia de passagem.
+**Conflito atual:** Passagens estreitas e disputa discreta pelo acesso a Nascente Estelar.
+**História:** Marco conhecido de Monte Targon em Ilhas do Céu (local regional), usado como referência por barqueiros e batedores.
+**Aparência:** Vegetação fechada, ruína gasta ou rocha esculpida moldada pelo clima de Ilhas do Céu.
 **Fonte:** lor/set3/03MT052
 
 ## RUN-MON-topo-do-targon — Topo do Targon
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões e frequentadores de Monte Targon.
-**Economia:** Abrigo de viagem, rito local, oferta ou encontro entre navegadores.
-**Conflito atual:** Disputa silenciosa pelo controle de acesso e pela memória guardada em Topo do Targon.
-**História:** Marco conhecido nos portos de Monte Targon (Marco regional), citado em cartas e relatos de cais em Ilhas do Céu. Serve como ponto de descanso, prova ou emboscada fora das docas principais.
-**Aparência:** Construção ou formação típica de Monte Targon, marcada pelo clima de Ilhas do Céu e pelo desgaste de peregrinos e ventos.
+**Autoridade:** Guardiões locais e moradores de Monte Targon.
+**Economia:** Abrigo de rota, coleta de recursos da mata ou rocha e vigia de passagem.
+**Conflito atual:** Passagens estreitas e disputa discreta pelo acesso a Topo do Targon.
+**História:** Marco conhecido de Monte Targon em Ilhas do Céu (local regional), usado como referência por barqueiros e batedores.
+**Aparência:** Vegetação fechada, ruína gasta ou rocha esculpida moldada pelo clima de Ilhas do Céu.
 **Fonte:** lor/set3/03MT064
 
 ## RUN-MON-o-templo-velado — O Templo Velado
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões e frequentadores de Monte Targon.
-**Economia:** Abrigo de viagem, rito local, oferta ou encontro entre navegadores.
-**Conflito atual:** Disputa silenciosa pelo controle de acesso e pela memória guardada em O Templo Velado.
-**História:** Marco conhecido nos portos de Monte Targon (Marco regional), citado em cartas e relatos de cais em Ilhas do Céu. Serve como ponto de descanso, prova ou emboscada fora das docas principais.
-**Aparência:** Construção ou formação típica de Monte Targon, marcada pelo clima de Ilhas do Céu e pelo desgaste de peregrinos e ventos.
+**Autoridade:** Sacerdotes, escribas ou vigias de Monte Targon.
+**Economia:** Ritos marcados por maré ou estação, cópias de mapas e guarda de relíquias.
+**Conflito atual:** A espera do rito em O Templo Velado deixa viajantes e rivais atentos a qualquer sinal de mudança.
+**História:** Lugar de vigília e contagem ritual em Monte Targon (Ilhas do Céu), onde o tempo de preparo decide se o lugar abre caminho ou fecha as portas.
+**Aparência:** Construção solene de Monte Targon com marcas de desgaste ritual, incenso ou relógios gastos pelo sal de Ilhas do Céu.
 **Fonte:** lor/set3/03MT219
 
 ## RUN-MON-trilha-do-desabamento — Trilha do Desabamento
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões e frequentadores de Monte Targon.
-**Economia:** Abrigo de viagem, rito local, oferta ou encontro entre navegadores.
-**Conflito atual:** Disputa silenciosa pelo controle de acesso e pela memória guardada em Trilha do Desabamento.
-**História:** Marco conhecido nos portos de Monte Targon (Marco regional), citado em cartas e relatos de cais em Ilhas do Céu. Serve como ponto de descanso, prova ou emboscada fora das docas principais.
-**Aparência:** Construção ou formação típica de Monte Targon, marcada pelo clima de Ilhas do Céu e pelo desgaste de peregrinos e ventos.
+**Autoridade:** Sacerdotes, escribas ou vigias de Monte Targon.
+**Economia:** Ritos marcados por maré ou estação, cópias de mapas e guarda de relíquias.
+**Conflito atual:** A espera do rito em Trilha do Desabamento deixa viajantes e rivais atentos a qualquer sinal de mudança.
+**História:** Lugar de vigília e contagem ritual em Monte Targon (Ilhas do Céu), onde o tempo de preparo decide se o lugar abre caminho ou fecha as portas.
+**Aparência:** Construção solene de Monte Targon com marcas de desgaste ritual, incenso ou relógios gastos pelo sal de Ilhas do Céu.
 **Fonte:** lor/set4/04MT001
 
 ## RUN-MON-escadas-espiraladas — Escadas Espiraladas
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões e frequentadores de Monte Targon.
-**Economia:** Abrigo de viagem, rito local, oferta ou encontro entre navegadores.
-**Conflito atual:** Disputa silenciosa pelo controle de acesso e pela memória guardada em Escadas Espiraladas.
-**História:** Marco conhecido nos portos de Monte Targon (Marco regional), citado em cartas e relatos de cais em Ilhas do Céu. Serve como ponto de descanso, prova ou emboscada fora das docas principais.
-**Aparência:** Construção ou formação típica de Monte Targon, marcada pelo clima de Ilhas do Céu e pelo desgaste de peregrinos e ventos.
+**Autoridade:** Sacerdotes, escribas ou vigias de Monte Targon.
+**Economia:** Ritos marcados por maré ou estação, cópias de mapas e guarda de relíquias.
+**Conflito atual:** A espera do rito em Escadas Espiraladas deixa viajantes e rivais atentos a qualquer sinal de mudança.
+**História:** Lugar de vigília e contagem ritual em Monte Targon (Ilhas do Céu), onde o tempo de preparo decide se o lugar abre caminho ou fecha as portas.
+**Aparência:** Construção solene de Monte Targon com marcas de desgaste ritual, incenso ou relógios gastos pelo sal de Ilhas do Céu.
 **Fonte:** lor/set4/04MT009
 
 ## RUN-MON-pico-pontestrelado — Pico Pontestrelado
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões e frequentadores de Monte Targon.
-**Economia:** Abrigo de viagem, rito local, oferta ou encontro entre navegadores.
-**Conflito atual:** Disputa silenciosa pelo controle de acesso e pela memória guardada em Pico Pontestrelado.
-**História:** Marco conhecido nos portos de Monte Targon (Marco regional), citado em cartas e relatos de cais em Ilhas do Céu. Serve como ponto de descanso, prova ou emboscada fora das docas principais.
-**Aparência:** Construção ou formação típica de Monte Targon, marcada pelo clima de Ilhas do Céu e pelo desgaste de peregrinos e ventos.
+**Autoridade:** Sacerdotes, escribas ou vigias de Monte Targon.
+**Economia:** Ritos marcados por maré ou estação, cópias de mapas e guarda de relíquias.
+**Conflito atual:** A espera do rito em Pico Pontestrelado deixa viajantes e rivais atentos a qualquer sinal de mudança.
+**História:** Lugar de vigília e contagem ritual em Monte Targon (Ilhas do Céu), onde o tempo de preparo decide se o lugar abre caminho ou fecha as portas.
+**Aparência:** Construção solene de Monte Targon com marcas de desgaste ritual, incenso ou relógios gastos pelo sal de Ilhas do Céu.
 **Fonte:** lor/set4/04MT010
 
 ## RUN-MON-olho-dos-ra-horak — Olho dos Ra-Horak
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões e frequentadores de Monte Targon.
-**Economia:** Abrigo de viagem, rito local, oferta ou encontro entre navegadores.
-**Conflito atual:** Disputa silenciosa pelo controle de acesso e pela memória guardada em Olho dos Ra-Horak.
-**História:** Marco conhecido nos portos de Monte Targon (Marco regional), citado em cartas e relatos de cais em Ilhas do Céu. Serve como ponto de descanso, prova ou emboscada fora das docas principais.
-**Aparência:** Construção ou formação típica de Monte Targon, marcada pelo clima de Ilhas do Céu e pelo desgaste de peregrinos e ventos.
+**Autoridade:** Sacerdotes, escribas ou vigias de Monte Targon.
+**Economia:** Ritos marcados por maré ou estação, cópias de mapas e guarda de relíquias.
+**Conflito atual:** A espera do rito em Olho dos Ra-Horak deixa viajantes e rivais atentos a qualquer sinal de mudança.
+**História:** Lugar de vigília e contagem ritual em Monte Targon (Ilhas do Céu), onde o tempo de preparo decide se o lugar abre caminho ou fecha as portas.
+**Aparência:** Construção solene de Monte Targon com marcas de desgaste ritual, incenso ou relógios gastos pelo sal de Ilhas do Céu.
 **Fonte:** lor/set4/04MT014
 
 ## RUN-MON-poleiro-do-dragao — Poleiro do Dragão
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões e frequentadores de Monte Targon.
-**Economia:** Abrigo de viagem, rito local, oferta ou encontro entre navegadores.
-**Conflito atual:** Disputa silenciosa pelo controle de acesso e pela memória guardada em Poleiro do Dragão.
-**História:** Marco conhecido nos portos de Monte Targon (Marco regional), citado em cartas e relatos de cais em Ilhas do Céu. Serve como ponto de descanso, prova ou emboscada fora das docas principais.
-**Aparência:** Construção ou formação típica de Monte Targon, marcada pelo clima de Ilhas do Céu e pelo desgaste de peregrinos e ventos.
+**Autoridade:** Sacerdotes, escribas ou vigias de Monte Targon.
+**Economia:** Ritos marcados por maré ou estação, cópias de mapas e guarda de relíquias.
+**Conflito atual:** A espera do rito em Poleiro do Dragão deixa viajantes e rivais atentos a qualquer sinal de mudança.
+**História:** Lugar de vigília e contagem ritual em Monte Targon (Ilhas do Céu), onde o tempo de preparo decide se o lugar abre caminho ou fecha as portas.
+**Aparência:** Construção solene de Monte Targon com marcas de desgaste ritual, incenso ou relógios gastos pelo sal de Ilhas do Céu.
 **Fonte:** lor/set6/06MT039
 
 ## RUN-MON-vortice-mistico — Vórtice Místico
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões e frequentadores de Monte Targon.
-**Economia:** Abrigo de viagem, rito local, oferta ou encontro entre navegadores.
-**Conflito atual:** Disputa silenciosa pelo controle de acesso e pela memória guardada em Vórtice Místico.
-**História:** Marco conhecido nos portos de Monte Targon (Marco regional), citado em cartas e relatos de cais em Ilhas do Céu. Serve como ponto de descanso, prova ou emboscada fora das docas principais.
-**Aparência:** Construção ou formação típica de Monte Targon, marcada pelo clima de Ilhas do Céu e pelo desgaste de peregrinos e ventos.
+**Autoridade:** Sacerdotes, escribas ou vigias de Monte Targon.
+**Economia:** Ritos marcados por maré ou estação, cópias de mapas e guarda de relíquias.
+**Conflito atual:** A espera do rito em Vórtice Místico deixa viajantes e rivais atentos a qualquer sinal de mudança.
+**História:** Lugar de vigília e contagem ritual em Monte Targon (Ilhas do Céu), onde o tempo de preparo decide se o lugar abre caminho ou fecha as portas.
+**Aparência:** Construção solene de Monte Targon com marcas de desgaste ritual, incenso ou relógios gastos pelo sal de Ilhas do Céu.
 **Fonte:** lor/set6/06MT047
 
 ## RUN-MON-anfitriao-das-escamas-de-nevoa — Anfitrião das Escamas de Névoa
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guardiões e frequentadores de Monte Targon.
-**Economia:** Abrigo de viagem, rito local, oferta ou encontro entre navegadores.
-**Conflito atual:** Disputa silenciosa pelo controle de acesso e pela memória guardada em Anfitrião das Escamas de Névoa.
-**História:** Marco conhecido nos portos de Monte Targon (HISTÓRIA), citado em cartas e relatos de cais em Ilhas do Céu. Serve como ponto de descanso, prova ou emboscada fora das docas principais.
-**Aparência:** Construção ou formação típica de Monte Targon, marcada pelo clima de Ilhas do Céu e pelo desgaste de peregrinos e ventos.
+**Autoridade:** Anciões e cronistas de Monte Targon.
+**Economia:** Reuniões em volta de fogueira, troca de mapas e canto de velhos feitos.
+**Conflito atual:** Cada família conta um final diferente para o relato lembrado em Anfitrião das Escamas de Névoa.
+**História:** Crônica viva ligada a Monte Targon em Ilhas do Céu: circula entre tavernas e mosteiros como aviso antes de grandes travessias.
+**Aparência:** Mural, pedra entalhada ou roda de pedra típica de Monte Targon, marcada por fitas e desgaste do vento de Ilhas do Céu.
 **Fonte:** lor/set9/09MT002
