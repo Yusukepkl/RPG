@@ -859,7 +859,7 @@ function run10SceneAuditBattery(reason = 'manual') {
     colorblind(v) { bodyClass('uvp-colorblind', v); return Boolean(v); },
     econ(v) { bodyClass('uvp-econ-mode', v); return Boolean(v); },
     handedness(v) { const s = v === 'left' ? 'left' : 'right'; bodyClass('uvp-left-handed', s === 'left'); return s; },
-    images(v) { return oneOf(IMAGE_MODES, v, DEFAULT_PREFS.images); },
+    images(v) { const m = oneOf(IMAGE_MODES, v, DEFAULT_PREFS.images); bodyClass('ilu-nunca', m === 'nunca'); return m; },
     fontScale(v) { return mobProSetFontSize(v); },
     cleanMode(v) { return togglePlayerCleanMode(Boolean(v)); }
   });
