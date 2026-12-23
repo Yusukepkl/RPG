@@ -1,10 +1,98 @@
 [
   {
+    "id": "ikkaku-madarame",
+    "nome": "Ikkaku Madarame",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Homem adulto musculoso de pele clara, cabeça completamente raspada, olhos estreitos provocadores e cicatriz discreta no canto dos olhos. Veste quimono escuro simples de treino com faixa branca larga na cintura e apoia uma lança longa de madeira e metal sobre os ombros com sorriso largo de briga. Ao fundo, um pátio de terra batida diante de um dojô de madeira sob sol claro.",
+    "arquivo": null
+  },
+  {
+    "id": "uryu-ishida",
+    "nome": "Uryu Ishida",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Adolescente alto e magro de pele clara, cabelo azul-escuro curto com franja dividida, óculos retangulares finos e postura muito reta. Veste túnica branca longa de gola alta com faixa fina azul nos ombros, empurrando os óculos pela ponte com dois dedos e olhar analítico. Ao fundo, um corredor claro de pedra e madeira com vento leve levantando cortinas.",
+    "arquivo": null
+  },
+  {
+    "id": "orihime-inoue",
+    "nome": "Orihime Inoue",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Adolescente esguia de pele clara, cabelo ruivo-alaranjado comprido e ondulado preso de lado com pequenas presilhas azuis lisas, olhos castanhos doces e sorriso aberto. Veste blusa clara de gola escolar com laço discreto e casaco bege leve, juntando as mãos diante do peito inclinando a cabeça. Ao fundo, uma padaria ensolarada de rua portuária com vitrines quentes e pães dourados.",
+    "arquivo": null
+  },
+  {
     "id": "rukia-kuchiki",
     "nome": "Rukia Kuchiki",
     "tipo": "personagem",
     "fonte": "docs/lore/textos/vozes-personagens/dojos-lamina-espiritual.md",
     "aparencia": "Jovem espadachim de estatura baixa e postura rígida, olhos violeta-escuros sérios e cabelo preto curto com uma mecha solta entre as sobrancelhas. Veste quimono escuro de dojô marítimo com faixa branca, ajeitando a manga larga enquanto fixa o olhar reto. Na cintura, empunhadura branca de espada curva cercada por leve névoa gelada. Fundo simples de cais frio sob céu nublado de mar aberto.",
     "arquivo": "assets/img/personagens/rukia-kuchiki.webp"
+  },
+  {
+    "id": "renji-abarai",
+    "nome": "Renji Abarai",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Jovem adulto alto e musculoso de pele bronzeada clara, cabelo vermelho-escuro comprido espetado num rabo alto com faixa escura na testa e sobrancelhas tatuadas com traços geométricos. Veste quimono escuro de treino aberto no colarinho com faixa branca na cintura, apoiando o cabo de uma espada curva no ombro. Ao fundo, um muro de pedra cinzenta e cerejeiras ao vento de fim de tarde.",
+    "arquivo": null
+  },
+  {
+    "id": "toshiro-hitsugaya",
+    "nome": "Toshiro Hitsugaya",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Pré-adolescente baixo de pele clara, cabelo branco curto e espetado para trás, olhos verde-turquesa sérios e testa franzida. Veste quimono escuro de dojô sob casaco branco curto sem mangas com faixa escura na cintura e cruza os braços diante do cabo de espada nas costas. Ao fundo, um pátio frio de pedras cobertas de geada sob céu azul pálido.",
+    "arquivo": null
+  },
+  {
+    "id": "yoruichi-shihoin",
+    "nome": "Yoruichi Shihoin",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Mulher atlética de pele morena escura, olhos dourados vivos, cabelo roxo-escuro comprido preso em rabo-de-cavalo alto e sorriso preguiçoso. Veste roupa leve e justa alaranjada sem mangas com gola preta alta e braçadeiras cinzentas lisas, alongando os ombros com calma. Ao fundo, um telhado alto de telhas cinzentas sob luz dourada de fim de tarde acima da vila.",
+    "arquivo": null
+  },
+  {
+    "id": "byakuya-kuchiki",
+    "nome": "Byakuya Kuchiki",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Homem alto e muito esguio de pele muito clara, olhos cinzentos frios e cabelo preto longo e liso com adornos brancos tubulares presos em cima da cabeça. Veste quimono escuro sob capa branca longa com cachecol claro enrolado no pescoço, mantendo as mãos quietas dentro das mangas largas. Ao fundo, um corredor silencioso de madeira nobre cercado por pétalas rosadas ao vento.",
+    "arquivo": null
+  },
+  {
+    "id": "kenpachi-zaraki",
+    "nome": "Kenpachi Zaraki",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Homem muito alto e corpulento de pele clara, cabelo preto comprido espetado em mechas grossas com pequenos guizos metálicos, cicatriz longa vertical no olho esquerdo e tapa-olho escuro. Veste quimono escuro surrado sob casaco branco de barra rasgada, apoiando uma espada larga e denteada no ombro com sorriso feroz. Ao fundo, uma arena de ferro gasto sob céu pesado de tarde.",
+    "arquivo": null
+  },
+  {
+    "id": "kisuke-urahara",
+    "nome": "Kisuke Urahara",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Homem alto e magro de pele clara, barba rala fina, cabelo loiro bagunçado sob chapéu listrado verde-e-branco de aba baixa e tamancos altos de madeira. Veste quimono verde-escuro simples sobre túnica cinza e esconde a parte de baixo do rosto atrás de um leque dobrável claro. Ao fundo, uma lojinha apertada de quinquilharias com lanternas de papel e caixas de madeira.",
+    "arquivo": null
+  },
+  {
+    "id": "ichigo-kurosaki",
+    "nome": "Ichigo Kurosaki",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Jovem alto e esguio de pele clara, cabelo laranja curto espetado, olhos castanhos decididos e sobrancelhas franzidas de quem não recua. Veste quimono preto amplo de dojô com faixa branca firme no peito e apoia nas costas uma espada pesada de lâmina larga e escura presa por fita. Ao fundo, um cais aberto de pedra cinzenta batido por vento marinho de fim de tarde.",
+    "arquivo": null
+  },
+  {
+    "id": "sosuke-aizen",
+    "nome": "Sosuke Aizen",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Homem alto e esguio de pele clara, cabelo castanho penteado para trás com uma única mecha solta na testa, olhos tranquilos e postura ereta impecável. Veste túnica branca longa de gola alta com discretas faixas escuras de contenção nos pulsos e mantém um sorriso sereno e cortês. Ao fundo, um salão circular amplo de pedra preta nua iluminado por fraca luz fria azulada.",
+    "arquivo": null
   }
 ]
