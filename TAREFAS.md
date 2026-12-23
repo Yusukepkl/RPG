@@ -15,16 +15,16 @@ Regra: nenhum arquivo de código do jogo é editado aqui; apenas `docs/lore/code
 | Lote 5 | 685 personagens das cartas de LoR + 36 personagens originais em `personagens/runeterra.md` | Concluído |
 | Lote 6 | Bestiário completo (191 criaturas) em `bestiario/runeterra.md` | Concluído |
 | Lote 7 | 865 habilidades de campeões + 566 feitiços de LoR em `poderes/` | Concluído |
-| Lote 8 | 284 itens/equipamentos + 14 relíquias icônicas em `itens/` | Em andamento |
-| Lote 9 | 24 facções (`faccoes/runeterra.md`) e 14 tripulações/frotas (`tripulacoes/runeterra.md`) | Pendente |
+| Lote 8 | 284 itens/equipamentos + 14 relíquias icônicas em `itens/` | Concluído |
+| Lote 9 | 24 facções (`faccoes/runeterra.md`) e 14 tripulações/frotas (`tripulacoes/runeterra.md`) | Em andamento |
 | Lote 10 | 15 marcos históricos e 24 eventos/encontros/invasões do Vazio em `culturas/runeterra/` | Pendente |
 | Lote 11 | 12 quadrinhos/novela e 15 mistérios/arcos de contos em `mundo/` e `misterios/` | Pendente |
 | Lote 12 | Conferência final (inventário × códex = 0 lacunas) e PR para `main` | Pendente |
 
 ## Progresso do Inventário (`3.159` IDs `RUN-`)
 
-- Feitos até aqui: **2.757 / 3.159** (`+865 habilidades + 566 feitiços LoR`)
-- Faltando no inventário: **402**
+- Feitos até aqui: **3.055 / 3.159** (`+284 itens + 14 relíquias`)
+- Faltando no inventário: **104**
 
 ## Pendências de motor e regras para o Claude (não mexer no código)
 
