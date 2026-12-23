@@ -4,11 +4,12 @@ Branch oficial: `gemini/lore` (conforme `GEMINI.md`).
 
 ## Fazendo agora
 
-- Aguardando revisão do Claude e aprovação/merge do Jhon no PR dos marcos das 11 culturas em `docs/lore/textos/marcos-culturas/`.
+- Aguardando revisão do Claude e aprovação/merge do Jhon no PR das pessoas comuns das 12 culturas em `docs/lore/textos/pessoas-culturas/`.
 
 ## Pronto esperando revisão
 
-- **Marcos das 11 culturas (`docs/lore/textos/marcos-culturas/` — todas menos `corsarios`, que já tem os marcos do Chapéu de Palha):** um commit por cultura, cada arquivo com `## Resumo` de 10 linhas + 6 marcos em ordem (`## Marco 1` a `## Marco 6`, todos com até 300 palavras), sinais prévios (boato, manchete e detalhe de porto), desfecho sem o capitão, 2 desfechos alternativos, 4 entradas (ajudar, atrapalhar, lucrar, assistir) com preço e impacto no mundo, sem trilho, sem repetir eventos já escritos e com pelo menos 2 marcos por cultura cruzando com outras culturas, Marinha ou facções:
+- **Pessoas comuns das 12 culturas (`docs/lore/textos/pessoas-culturas/` — 96 personagens originais):** um commit por cultura, cada arquivo com `## Resumo` de 10 linhas (sem frases repetidas entre arquivos) + 8 moradores originais (blocos de até 150 palavras), com `ID: a definir`, rotina em 4 horários, quer/teme, segredo pequeno, laço interno, costume cultural, pedido opcional com consequência ao ignorar, impacto após um marco da cultura e 2 falas (até 2 frases e 30 palavras cada), garantindo pelo menos 2 crianças/adolescentes, 1 idoso, 1 trabalhador de barco civil e 6 sem poder nem rank por cultura, usando só ilhas do atlas:
+  - `corsarios.md`
   - `clas-de-selos.md`
   - `conventos-de-barreiras.md`
   - `reinos-de-grimorios.md`
@@ -23,6 +24,7 @@ Branch oficial: `gemini/lore` (conforme `GEMINI.md`).
 
 ## Terminado
 
+- **PR #42 (mesclado na `main`):** Marcos das 11 culturas em `docs/lore/textos/marcos-culturas/` (todas menos `corsarios`, que já tem os marcos do Chapéu de Palha).
 - **PR #39 (mesclado na `main`):** Vozes dos 162 personagens das 12 culturas (`docs/lore/textos/vozes-personagens/`) + correção do rank de Íris Monteiro em `eventos-culturas/fortalezas-ferro-negro.md`.
 - **PR #37 (mesclado na `main`):** Eventos das 9 culturas restantes (`docs/lore/textos/eventos-culturas/`, 12/12 completo) + correção do Local 2 em `clas-de-selos.md`.
 - **PR #36 (mesclado na `main`):** Correções de anulação (Selo Shinobi e Haki do Conquistador) em 4 códex + eventos das 3 primeiras culturas (`clas-de-selos.md`, `conventos-de-barreiras.md`, `reinos-de-grimorios.md`).
