@@ -13,8 +13,9 @@
   /** Cerca de 15 MB no aparelho. Passou disso, sai a que está há mais tempo sem aparecer. */
   const DB_MAX = 400;
   const sizeOf = (kind) => ILLUSTRATION_WIDE.includes(kind) ? [1024, 576] : [512, 512];
-  /** Servidor de imagens na internet (o jogo no celular). Vazio = o servidor que entregou a página. */
-  const IMAGE_API = (document.querySelector('meta[name="uvp-imagens"]')?.content || '').replace(/\/$/, '') || '/api/ilustracao';
+  /** Em localhost quem gera é o servidor local; em qualquer outro lugar, o da etiqueta uvp-imagens. */
+  const ownServer = ['localhost', '127.0.0.1'].includes(location.hostname);
+  const IMAGE_API = (!ownServer && document.querySelector('meta[name="uvp-imagens"]')?.content) || '/api/ilustracao';
   /** O código que libera a geração fica só neste aparelho, fora do save. */
   const CODE_KEY = 'uma-vida-de-pirata-codigo-imagens';
   /** Onde ficam os pedidos e as imagens que o Antigravity entrega (regras em GEMINI.md, seção 8). */

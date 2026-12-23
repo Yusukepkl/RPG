@@ -106,6 +106,16 @@ await t('FIC-07 cena, criatura, poder, navio e bandeira têm ficha sem nome de g
   assert.deepEqual([out.kid, out.adult, out.twoScenes], [true, false, true]);
 });
 
+await t('FIC-08 no celular o pedido vai ao servidor da etiqueta; em localhost, ao servidor local', () => {
+  const html = fs.readFileSync('public/game.html', 'utf8');
+  const content = html.match(/<meta name="uvp-imagens" content="([^"]*)">/)[1];
+  assert.match(content, /^https:\/\/[a-z]{20}\.supabase\.co\/functions\/v1\/ilustracao$/);
+  const lines = fs.readFileSync('public/js/14-illustrations.js', 'utf8').match(/const ownServer = [\s\S]*?const IMAGE_API = .*;/)[0];
+  const apiAt = hostname => new Function('document', 'location', lines + ' return IMAGE_API;')({ querySelector: () => ({ content }) }, { hostname });
+  assert.equal(apiAt('www.playdrop.ai'), content);
+  assert.equal(apiAt('localhost'), '/api/ilustracao');
+});
+
 const { page, close } = await openRealBrowser();
 const pause = ms => new Promise(res => setTimeout(res, ms));
 const until = async (expr, what) => {

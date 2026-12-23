@@ -21,7 +21,7 @@ O selo "Gerar" aparece em cada imagem que falta. Quem a narração apresenta pod
 |---|---|---|
 | Gerar sozinho, só ao tocar ou não gerar | Conforto e sistema | só ao tocar |
 | Quem gera | `IMAGE_PROVIDER` no servidor (`antigravity` ou `gemini`) | Antigravity, se instalado; senão a chave |
-| Servidor na internet (celular) | etiqueta `uvp-imagens` em `game.html` | vazio |
+| Servidor na internet (celular) | etiqueta `uvp-imagens` em `game.html` (em localhost vale o servidor local) | função `ilustracao` no Supabase |
 | Imagens novas por mês nesse servidor | `IMAGE_MONTHLY_LIMIT` | 280 |
 | Código que libera a geração | `CODIGO_DO_JOGO` no servidor; digitado uma vez no aparelho | sem ele, desligado |
 | Endereço do Antigravity | `AGY_PATH` | procurado sozinho |
