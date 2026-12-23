@@ -875,6 +875,8 @@ const ACTION_RULES = Object.freeze(Object.fromEntries(Object.entries({
   rare_meet: { label: 'Falar com quem está de passagem', port: true },
   straw_hat: { label: 'Entrar na história do bando do chapéu de palha', port: true },
   warlord_pact: { label: 'Tratar com o Governo Mundial', port: true },
+  culture_act: { label: 'Entrar na história de uma cultura', port: true },
+  culture_event: { label: 'Tomar parte no que acontece no porto', port: true },
   set_member_class: { label: 'Trocar a função de um tripulante' },
   crew_activity: { label: 'Dar tarefa a um tripulante' },
   // Investigação, convívio e oficina de bordo
@@ -909,6 +911,7 @@ const SCENE_ACTION_RULES = Object.freeze({
   arc_voyage: 'arc_act', arc_contract: 'arc_act', arc_member_deed: 'arc_act', arc_prep: 'arc_act', arc_climax: 'arc_act',
   train_power: 'train_power', collect_material: 'collect_material', scout_place: 'procedural_place',
   give_word: 'give_word', mentor_civil: 'mentor_civil', rare_meet: 'rare_meet', straw_hat: 'straw_hat', warlord_pact: 'warlord_pact',
+  culture_act: 'culture_act', culture_event: 'culture_event',
   arc_antagonist: 'antagonist_deal', arc_hold: 'arc_act', arc_hide: 'arc_act',
   arc_third: 'arc_act', arc_escape: 'arc_act', arc_rescue: 'arc_act', arc_truth: 'arc_act'
 });
@@ -4449,6 +4452,122 @@ const WORLD_ORIGINAL_ROWS = Object.freeze([
   ['ORIG-KAIRO', 'Kairo da Forja Negra', 'm', 9, 'Carpinteiro Naval/Forjador', 'alquimia', 3, 'B', 'South Blue', '', 'Artesão que forja aço escuro raro fora dos registros oficiais.', { aliases: ['Kairo da Forja Negra (original)'] }]
 ]);
 
+/**
+ * Gente comum das 12 culturas (docs/lore/textos/pessoas-culturas/): 96 moradores com ofício, idade e
+ * vontade própria. São civis: aparecem no cais e viram conhecidos, mas ninguém espalha boato deles.
+ * Linha: [cultura, nome, gênero, idade, ofício, região, local (LOC-xxx ou ''), ilha de origem, papel].
+ */
+const WORLD_FOLK_ROWS = Object.freeze([
+  // corsarios
+  [0, 'Ademar Pacheco', 'm', 67, 'carpinteiro de botes', 'East Blue', '', 'Enseada da Bruma Serena', 'Carpinteiro de botes; quer passar a oficina à neta.'],
+  [0, 'Dora Barreto', 'f', 41, 'timoneira de barcaça civil', 'East Blue', 'LOC-001', 'Ilha de Sal-Frio', 'Timoneira de barcaça civil; quer comprar vela nova de linho.'],
+  [0, 'Nestor Motta', 'm', 10, 'ajudante de pomar e cais', 'East Blue', '', 'Vila do Laranjal', 'Ajudante de pomar e cais; quer montar jangada firme.'],
+  [0, 'Lígia Rezende', 'f', 34, 'revestidora de bolhas', 'Ilha dos Homens-Peixe', '', 'Bolha dos Revestidores de Fundo', 'Revestidora de bolhas; quer dominar bolha para correntes fundas.'],
+  [0, 'Plínio Peixoto', 'm', 72, 'consertador de Dials', 'Ilhas do Céu', '', 'Ilha-Cais do Balão de Seda', 'Consertador de Dials; quer conhecer o Mar Azul antes de morrer.'],
+  [0, 'Cássia Coutinho', 'f', 15, 'costureira de velas', 'East Blue', '', 'Enseada da Bruma Serena', 'Costureira de velas; quer desenhar velas para a Grand Line.'],
+  [0, 'Dirceu Salgado', 'm', 29, 'vigia de doca', 'Grand Line', '', 'Cidade das Águas e dos Estaleiros', 'Vigia de doca; quer comprar casa longe da água alta.'],
+  [0, 'Ivete Borges', 'f', 53, 'cozinheira de cargueiro civil', 'West Blue', '', 'Ilha da Âncora Partida', 'Cozinheira de cargueiro civil; quer abrir pensão em terra seca.'],
+  // clas-de-selos
+  [1, 'Hideo Tanaka', 'm', 71, 'fabricante de papel de selo', 'North Blue', 'LOC-003', 'Arquipélago de Névoa-Tinta', 'Fabricante de papel de selo; quer manter o papel puro da família.'],
+  [1, 'Mikael Fujimoto', 'm', 38, 'barqueiro de balsa civil', 'North Blue', '', 'Ponte da Geada Cinzenta', 'Barqueiro de balsa civil; quer quitar a última parcela da balsa.'],
+  [1, 'Satsuki Ono', 'f', 11, 'entregadora de recados', 'North Blue', 'LOC-003', 'Arquipélago de Névoa-Tinta', 'Entregadora de recados; quer dobrar pássaros de papel que voem longe.'],
+  [1, 'Tomoaki Abe', 'm', 16, 'aprendiz de vigia', 'North Blue', '', 'Ilha da Folha Fria', 'Aprendiz de vigia; quer passar na prova de escolta da Ordem.'],
+  [1, 'Yoko Hayashi', 'f', 49, 'dona de barraca de caldo', 'North Blue', '', 'Ponte da Geada Cinzenta', 'Dona de barraca de caldo; quer manter o caldo barato para barqueiros.'],
+  [1, 'Eiji Morimoto', 'm', 33, 'piloto de barcaça fluvial', 'Grand Line', '', 'Reino das Dunas de Areia Viva', 'Piloto de barcaça fluvial; quer comprar moinho pequeno.'],
+  [1, 'Noemi Shimizu', 'f', 26, 'curandeira de ervas', 'North Blue', '', 'Ilha da Folha Fria', 'Curandeira de ervas; quer montar enfermaria com telhado seco.'],
+  [1, 'Kojiro Saito', 'm', 44, 'escriba portuário', 'Novo Mundo', '', 'Arquipélago da Vila do Sol Selado', 'Escriba portuário; quer salvar arquivos civis longe de guerra.'],
+  // conventos-de-barreiras
+  [2, 'Otoniel Prado', 'm', 66, 'fundidor de sinos', 'West Blue', '', 'Porto das Tiras de Papel', 'Fundidor de sinos; quer fundir sino que dure cem anos.'],
+  [2, 'Cibele Amaral', 'f', 35, 'remadora de barcaça silenciosa', 'Grand Line', 'LOC-006', 'Atol de Cinza-Branca', 'Remadora de barcaça silenciosa; quer morar numa ilha onde possa cantar alto.'],
+  [2, 'Enzo Teles', 'm', 9, 'ajudante de velas', 'West Blue', '', 'Cais do Boneco de Pedra', 'Ajudante de velas; quer fazer a vela mais alta do festival.'],
+  [2, 'Odete Vasconcelos', 'f', 73, 'fabricante de velas de sal', 'West Blue', '', 'Cais do Boneco de Pedra', 'Fabricante de velas de sal; quer ver o neto crescer sem medo.'],
+  [2, 'Cleber Nogueira', 'm', 42, 'carpinteiro de cedro', 'Novo Mundo', '', 'Porto do Infinito Calado', 'Carpinteiro de cedro; quer tirar uma semana de folga.'],
+  [2, 'Lila Camargo', 'f', 15, 'ajudante de talismãs', 'West Blue', '', 'Porto das Tiras de Papel', 'Ajudante de talismãs; quer desenhar barreiras limpas.'],
+  [2, 'Laércio Pimenta', 'm', 51, 'piloto de rebocador civil', 'Novo Mundo', '', 'Porto do Infinito Calado', 'Piloto de rebocador civil; quer manter o canal seguro.'],
+  [2, 'Nilza Queiroz', 'f', 47, 'dona de casa de caldos', 'Novo Mundo', '', 'Porto do Infinito Calado', 'Dona de casa de caldos; quer manter o salão calmo.'],
+  // reinos-de-grimorios
+  [3, 'Odair Mesquita', 'm', 69, 'encadernador de cais', 'Grand Line', 'LOC-005', 'Escarpa das Três Bibliotecas', 'Encadernador de cais; quer salvar cartas náuticas do mofo.'],
+  [3, 'Iolanda Bastos', 'f', 44, 'barqueira de trigo civil', 'South Blue', '', 'Baía do Forno Doce', 'Barqueira de trigo civil; quer comprar segunda barcaça para a cooperativa.'],
+  [3, 'Gael Pinheiro', 'm', 10, 'ajudante de moinho', 'South Blue', '', 'Baía do Forno Doce', 'Ajudante de moinho; quer ganhar grimório de vento aos quinze anos.'],
+  [3, 'Elvira Souto', 'f', 58, 'vendedora de lanternas', 'West Blue', '', 'Ilha das Duas Torres', 'Vendedora de lanternas; quer pagar imposto sem demitir ninguém.'],
+  [3, 'Rômulo Aguiar', 'm', 31, 'barqueiro de balsa de correio', 'West Blue', '', 'Ilha das Duas Torres', 'Barqueiro de balsa de correio; quer comprar barco maior.'],
+  [3, 'Nora Cavalcanti', 'f', 27, 'pintora de bandeiras', 'Grand Line', 'LOC-005', 'Escarpa das Três Bibliotecas', 'Pintora de bandeiras; quer pintar bandeiras livres em vez de brasões nobres.'],
+  [3, 'Décio Ferraz', 'm', 22, 'vigia de ponte suspensa', 'Grand Line', 'LOC-005', 'Escarpa das Três Bibliotecas', 'Vigia de ponte suspensa; quer entrar num esquadrão de resgate.'],
+  [3, 'Maísa Diniz', 'f', 16, 'aprendiz de encadernação', 'Grand Line', 'LOC-005', 'Escarpa das Três Bibliotecas', 'Aprendiz de encadernação; quer ler todos os mapas das torres.'],
+  // dojos-lamina-espiritual
+  [4, 'Shinji Matsuda', 'm', 74, 'construtor de lanternas de água', 'East Blue', '', 'Ilha das Lanternas Molhadas', 'Construtor de lanternas de água; quer ensinar o ofício antes de parar.'],
+  [4, 'Ayumi Kato', 'f', 10, 'ajudante de lanternas', 'East Blue', '', 'Ilha das Lanternas Molhadas', 'Ajudante de lanternas; quer fazer uma lanterna de baleia que flutue longe.'],
+  [4, 'Genji Watanabe', 'm', 46, 'barqueiro funerário civil', 'North Blue', '', 'Cais dos Afogados Brancos', 'Barqueiro funerário civil; quer trocar as tábuas do fundo do bote.'],
+  [4, 'Hanae Kimura', 'f', 40, 'cozinheira de mosteiro', 'Grand Line', '', 'Mosteiro da Geada de Verão', 'Cozinheira de mosteiro; quer manter a despensa cheia no inverno.'],
+  [4, 'Taro Yoshida', 'm', 15, 'ajudante de forja fria', 'North Blue', '', 'Ilha da Forja Silenciosa', 'Ajudante de forja fria; quer forjar sua primeira lâmina digna de nome.'],
+  [4, 'Chiyo Aoki', 'f', 28, 'tecelã de faixas de punho', 'North Blue', '', 'Ilha da Forja Silenciosa', 'Tecelã de faixas de punho; quer abrir banca própria.'],
+  [4, 'Masao Fujita', 'm', 68, 'sineiro de vigília', 'Portal do Inferno', '', 'Rocha do Sino de Cinza', 'Sineiro de vigília; quer aguentar mais um ano no campanário.'],
+  [4, 'Rina Mori', 'f', 31, 'timoneira de barco de suprimentos', 'Novo Mundo', '', 'Fortaleza das Mil Pétalas', 'Timoneira de barco de suprimentos; quer comprar casco reforçado contra névoa.'],
+  // guildas-de-cacadores
+  [5, 'Célio Furtado', 'm', 65, 'aferidor de balanças', 'East Blue', '', 'Ilha da Balança Torta', 'Aferidor de balanças; quer aposentar com o nome limpo.'],
+  [5, 'Mônica Braga', 'f', 36, 'bilheteira da arena', 'West Blue', '', 'Ilha da Arena Branca', 'Bilheteira da arena; quer comprar uma casa longe do barulho das lutas.'],
+  [5, 'Pietro Lemos', 'm', 11, 'recolhedor de fichas', 'West Blue', '', 'Ilha da Arena Branca', 'Recolhedor de fichas; quer ver uma final inteira da primeira fila.'],
+  [5, 'Zilda Tavares', 'f', 59, 'lapidadora de pedras', 'West Blue', '', 'Porto da Cruz de Sal', 'Lapidadora de pedras; quer achar uma água-marinha sem rachadura.'],
+  [5, 'Hugo Paiva', 'm', 32, 'enfermeiro de ringue', 'West Blue', '', 'Ilha da Arena Branca', 'Enfermeiro de ringue; quer abrir clínica própria.'],
+  [5, 'Raíssa Melo', 'f', 16, 'remadora de bote de correio', 'West Blue', '', 'Porto da Cruz de Sal', 'Remadora de bote de correio; quer tirar licença de piloto de escuna.'],
+  [5, 'Evandro Cordeiro', 'm', 48, 'barqueiro de leilão civil', 'Grand Line', '', 'Torre do Truque e das Correntes', 'Barqueiro de leilão civil; quer juntar moedas para sair da Grand Line.'],
+  [5, 'Marli Guedes', 'f', 45, 'estalajadeira de cais neutro', 'Novo Mundo', 'LOC-010', 'Bastilha de Escória', 'Estalajadeira de cais neutro; quer manter a estalagem inteira.'],
+  // serras-da-respiracao
+  [6, 'Eurico Rocha', 'm', 70, 'carvoeiro de serra', 'South Blue', '', 'Vila dos Ferreiros do Sol', 'Carvoeiro de serra; quer entregar carvão limpo sem fumaça aos ferreiros.'],
+  [6, 'Fátima Bezerra', 'f', 43, 'jardineira de glicínia', 'South Blue', '', 'Serra da Névoa de Glicínia', 'Jardineira de glicínia; quer manter a cerca viva fechada.'],
+  [6, 'Cauã Silveira', 'm', 9, 'colhedor de pêssegos', 'South Blue', '', 'Encosta do Pêssego Seco', 'Colhedor de pêssegos; quer assoprar uma cabaça igual aos caçadores.'],
+  [6, 'Jurema Brito', 'f', 39, 'barqueira de minério civil', 'South Blue', 'LOC-004', 'Cidadela da Forja Salgada', 'Barqueira de minério civil; quer quitar o reparo do casco.'],
+  [6, 'Jair Santana', 'm', 16, 'ajudante de botica', 'Grand Line', '', 'Encosta da Chama e do Veneno', 'Ajudante de botica; quer virar caçador noturno para proteger a irmã.'],
+  [6, 'Tânia Neves', 'f', 52, 'boticária de antídotos', 'Grand Line', '', 'Encosta da Chama e do Veneno', 'Boticária de antídotos; quer criar pomada rápida para queimaduras de fogo.'],
+  [6, 'Rubens Braga', 'm', 47, 'piloto de barcaça de braseiro', 'Portal do Inferno', '', 'Ilhota da Fornalha Solar', 'Piloto de barcaça de braseiro; quer voltar inteiro para a irmã no South Blue.'],
+  [6, 'Vânia Magalhães', 'f', 30, 'polidora de lâminas comuns', 'South Blue', 'LOC-004', 'Cidadela da Forja Salgada', 'Polidora de lâminas comuns; quer aprender a polir aço solar um dia.'],
+  // ilhas-templo-ki
+  [7, 'Heber Dias', 'm', 75, 'zelador de ringue', 'East Blue', '', 'Porto do Sino Dourado', 'Zelador de ringue; quer ver mais um grande torneio limpo.'],
+  [7, 'Kika Monteiro', 'f', 34, 'vendedora de espetinhos e arroz', 'East Blue', '', 'Porto do Sino Dourado', 'Vendedora de espetinhos e arroz; quer abrir uma cozinha coberta perto da arena.'],
+  [7, 'Saulo Vieira', 'm', 42, 'piloto de balão de carga civil', 'Ilhas do Céu', 'LOC-009', 'Nuvem-de-Âmbar', 'Piloto de balão de carga civil; quer comprar cesto reforçado contra raios.'],
+  [7, 'Dulce Pacheco', 'f', 51, 'consertadora de cápsulas', 'East Blue', '', 'Ilhota do Casco de Tartaruga', 'Consertadora de cápsulas; quer montar uma oficina maior no cais.'],
+  [7, 'Vitorino Gama', 'm', 46, 'barqueiro civil', 'East Blue', '', 'Ilhota do Casco de Tartaruga', 'Barqueiro civil; quer trocar o remo por vela leve.'],
+  [7, 'Yara Fonseca', 'f', 16, 'aprendiz de templo celeste', 'Ilhas do Céu', '', 'Mirante das Pedras Flutuantes', 'Aprendiz de templo celeste; quer dominar o voo curto antes do inverno.'],
+  [7, 'Natan Oliveira', 'm', 10, 'ajudante de água', 'East Blue', '', 'Porto do Sino Dourado', 'Ajudante de água; quer entrar na chave infantil no próximo torneio.'],
+  [7, 'Dalva Marques', 'f', 38, 'costureira de quimonos', 'Novo Mundo', '', 'Cratera do Punho do Céu', 'Costureira de quimonos; quer criar tecido que aguente vento de aura.'],
+  // fortalezas-ferro-negro
+  [8, 'Geraldo Siqueira', 'm', 70, 'seleiro de correias de armadura', 'North Blue', '', 'Fortaleza do Falcão de Gelo', 'Seleiro de correias de armadura; quer entregar fivelas firmes que não abram no meio da luta.'],
+  [8, 'Vanda Correia', 'f', 45, 'enfermeira de sutura', 'North Blue', '', 'Fortaleza do Falcão de Gelo', 'Enfermeira de sutura; quer montar enfermaria longe da umidade do quartel.'],
+  [8, 'Igor Machado', 'm', 11, 'carregador de água da mina', 'North Blue', '', 'Rocha da Mina do Velho Ferro', 'Carregador de água da mina; quer ter um martelo de ferreiro.'],
+  [8, 'Marlene Nunes', 'f', 36, 'barqueira de carga de ferro', 'North Blue', '', 'Baía das Espadas Enterradas', 'Barqueira de carga de ferro; quer comprar casco de carvalho grosso.'],
+  [8, 'Gervásio Caldas', 'm', 66, 'mineiro aposentado e vigia', 'North Blue', '', 'Rocha da Mina do Velho Ferro', 'Mineiro aposentado e vigia; quer ver o neto fora dos túneis fundos.'],
+  [8, 'Jandira Campos', 'f', 16, 'ajudante de amolar e salgar aço', 'Portal do Inferno', '', 'Plataforma do Ferro Consagrado', 'Ajudante de amolar e salgar aço; quer ganhar posto na muralha da Fenda.'],
+  [8, 'Diogo Batista', 'm', 33, 'operador de barcaça civil', 'Portal do Inferno', 'LOC-007', 'Cidadela da Fenda Rubra', 'Operador de barcaça civil; quer pagar a aposentadoria do pai no North Blue.'],
+  [8, 'Neide Farias', 'f', 48, 'cozinheira de carne salgada', 'North Blue', '', 'Baía das Espadas Enterradas', 'Cozinheira de carne salgada; quer manter a despensa seca.'],
+  // oficinas-da-troca
+  [9, 'Júlio Braga', 'm', 67, 'torneiro de engrenagens', 'South Blue', '', 'Porto das Próteses de Latão', 'Torneiro de engrenagens; quer deixar as medidas da oficina organizadas pra filha.'],
+  [9, 'Suelen Mendes', 'f', 35, 'barqueira de peças', 'South Blue', '', 'Porto das Próteses de Latão', 'Barqueira de peças; quer trocar a caldeira velha.'],
+  [9, 'Luan Rangel', 'm', 10, 'catador de parafusos', 'South Blue', '', 'Mina do Vapor Vermelho', 'Catador de parafusos; quer fazer um barquinho a mola cruzar a lagoa.'],
+  [9, 'Arlete Sampaio', 'f', 72, 'vendedora de giz e réguas', 'South Blue', '', 'Mina do Vapor Vermelho', 'Vendedora de giz e réguas; quer manter a banca aberta para estudantes pobres.'],
+  [9, 'Flávio Gusmão', 'm', 41, 'zelador de cisterna', 'West Blue', 'LOC-011', 'Oásis de Marfim', 'Zelador de cisterna; quer ampliar o reservatório antes do verão seco.'],
+  [9, 'Cleusa Teles', 'f', 15, 'ajudante de açougue', 'South Blue', '', 'Cais do Açougue de Pedra', 'Ajudante de açougue; quer aprender alquimia medicinal para ajudar pescadores.'],
+  [9, 'Osmar Assis', 'm', 50, 'piloto de barcaça de sucata', 'Portal do Inferno', '', 'Recife da Troca Proibida', 'Piloto de barcaça de sucata; quer voltar ao South Blue.'],
+  [9, 'Paloma Freire', 'f', 29, 'montadora de próteses', 'South Blue', '', 'Porto das Próteses de Latão', 'Montadora de próteses; quer criar próteses leves que não doam no frio.'],
+  // atois-dos-despertos
+  [10, 'Clóvis Chaves', 'm', 71, 'carpinteiro de barcos sem ferro', 'Novo Mundo', '', 'Atol do Ferro Vivo', 'Carpinteiro de barcos sem ferro; quer ensinar o ofício antes de parar.'],
+  [10, 'Eliane Lacerda', 'f', 39, 'bibliotecária e professora de abrigo', 'Grand Line', 'LOC-008', 'Refúgio de Raiz-Dura', 'Bibliotecária e professora de abrigo; quer conseguir livros novos para as turmas.'],
+  [10, 'Kauan Duarte', 'm', 11, 'ajudante de rede', 'East Blue', '', 'Atol da Maré Rasa', 'Ajudante de rede; quer ver o mar aberto além do recife.'],
+  [10, 'Miriam Porto', 'f', 34, 'barqueira de abrigo civil', 'Grand Line', 'LOC-008', 'Refúgio de Raiz-Dura', 'Barqueira de abrigo civil; quer comprar vela cinza que suma na neblina.'],
+  [10, 'Renan Coelho', 'm', 27, 'pescador de mergulho', 'Ilha dos Homens-Peixe', '', 'Atol Abissal da Fenda Azul', 'Pescador de mergulho; quer comprar barco próprio.'],
+  [10, 'Terezinha Cruz', 'f', 68, 'remendadeira de redes', 'East Blue', '', 'Atol da Maré Rasa', 'Remendadeira de redes; quer ver o atol livre de caçadores.'],
+  [10, 'Iago Viana', 'm', 15, 'ajudante de convés civil', 'East Blue', '', 'Atol da Maré Rasa', 'Ajudante de convés civil; quer trabalhar num cargueiro da Grand Line.'],
+  [10, 'Dália Soares', 'f', 46, 'lavadeira de uniformes', 'Novo Mundo', '', 'Atol do Ferro Vivo', 'Lavadeira de uniformes; quer manter a lavanderia neutra.'],
+  // portos-de-detetives
+  [11, 'Edson Barcellos', 'm', 68, 'acendedor de lampiões', 'West Blue', '', 'Ilha do Gasômetro', 'Acendedor de lampiões; quer manter a avenida clara até aposentar.'],
+  [11, 'Neusa Peçanha', 'f', 43, 'barqueira de travessia na neblina', 'West Blue', 'LOC-002', 'Porto de Cobre', 'Barqueira de travessia na neblina; quer pagar a reforma do motor leve.'],
+  [11, 'Mário Reis', 'm', 10, 'engraxate de praça', 'West Blue', '', 'Ilha do Gasômetro', 'Engraxate de praça; quer comprar uma bicicleta de entrega.'],
+  [11, 'Norma Seixas', 'f', 74, 'costureira de capas de chuva', 'West Blue', '', 'Baía da Gárgula', 'Costureira de capas de chuva; quer manter a loja aberta sem dever a cartel.'],
+  [11, 'Agenor Novaes', 'm', 37, 'garçom de clube noturno', 'West Blue', 'LOC-002', 'Porto de Cobre', 'Garçom de clube noturno; quer abrir um café honesto de manhã.'],
+  [11, 'Cármen Lobato', 'f', 16, 'aprendiz de chaveira', 'West Blue', '', 'Baía da Gárgula', 'Aprendiz de chaveira; quer abrir oficina própria limpa.'],
+  [11, 'Wálter Prado', 'm', 52, 'barqueiro de lanterna civil', 'Portal do Inferno', '', 'Ilha do Farol de Sal e Cera', 'Barqueiro de lanterna civil; quer aposentar longe da Fenda Rubra.'],
+  [11, 'Zuleica Matos', 'f', 25, 'arquivista de seguros', 'West Blue', 'LOC-002', 'Porto de Cobre', 'Arquivista de seguros; quer desmontar fraudes de seguros sem perder o emprego.']
+]);
+
 /** Id estável de um nome: CAN-NOME-EM-MAIUSCULAS (sem acento nem pontuação). */
 function npcBankSlug(name) {
   return String(name || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toUpperCase().replace(/[^A-Z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -4511,6 +4630,9 @@ function buildNpcBankEntry(base) {
     antagonist: extra.antagonist === true,
     nullifier: extra.nullifier || null,
     strawHat: extra.strawHat ? Object.freeze(Object.assign({}, extra.strawHat)) : null,
+    age: Number(extra.age) || null,
+    ageGroup: extra.age ? (NPC_TUNING.ageGroups.find(g => extra.age <= g.ages[1]) || NPC_TUNING.ageGroups[NPC_TUNING.ageGroups.length - 1]).id : null,
+    common: extra.common === true,
     tags: Object.freeze(Array.from(new Set(tags)))
   });
 }
@@ -4527,6 +4649,10 @@ const NPC_BANK = Object.freeze([].concat(
   WORLD_ORIGINAL_ROWS.map(([id, name, gender, u, classSpec, affinitySpec, stage, rank, regionBase, locId, role, extra]) => buildNpcBankEntry({
     id, name, gender, origin: 'Original', universe: null, culture: CULTURES[u],
     classSpec, affinitySpec, stage, rank, regionBase, locId, role, extra
+  })),
+  WORLD_FOLK_ROWS.map(([u, name, gender, age, job, regionBase, locId, place, role]) => buildNpcBankEntry({
+    id: 'GEN-' + npcBankSlug(name), name, gender, origin: 'Original', universe: null, culture: CULTURES[u],
+    classSpec: 'Civil:' + job, affinitySpec: '', stage: 0, rank: '', regionBase, locId, role, extra: { age, place, common: true }
   }))
 ));
 
@@ -5374,7 +5500,7 @@ const ARC1_RULES = Object.freeze({
     rest_respiro: 8, voyage_day: 24, arc_rival: 2, arc_antagonist: 4, arc_treasure: 2, arc_depart: 1, faction_step: 2,
     arc_voyage: 1, arc_contract: 2, arc_member_deed: 4, arc_prep: 3, arc_climax: 2, arc_hold: 1, arc_hide: 24, arc_escape: 1, arc_rescue: 4, arc_truth: 3,
     train_power: 4, collect_material: 3, scout_place: 4,
-    mentor_civil: 4, rare_meet: 1, straw_hat: 4, warlord_pact: 3, give_word: 1
+    mentor_civil: 4, rare_meet: 1, straw_hat: 4, warlord_pact: 3, give_word: 1, culture_act: 4, culture_event: 2
   }),
   /** Maré: duas cheias por dia, cada uma 25 minutos mais tarde que a do ciclo anterior. */
   tide: Object.freeze({ firstHighMinute: 6 * 60, periodMinutes: 745, fullWindowMinutes: 90 }),
@@ -7307,7 +7433,11 @@ const ROUTINE_KEYWORDS = Object.freeze([
   [/cart[oó]graf|arque[oó]l|reitor|bibliot|estudios|pesquisad/, 'estudioso'],
   [/pescad/, 'pescador'],
   [/navega/, 'navegador'],
-  [/taberne|estalaj/, 'taberneiro']
+  [/taberne|estalaj|gar[cç]om/, 'taberneiro'],
+  [/cozinh|caldo/, 'cozinheiro'],
+  [/barque|balsa|remador|timoneir|piloto|barca[cç]a/, 'barqueiro'],
+  [/^aprendiz|^ajudante/, 'aprendiz'],
+  [/costur|tecel|encadern|lapid|polid|fundid|fabricante|consertad|remendad|torneir|montador|seleiro|revestid|construtor|curtid/, 'oficio']
 ]);
 
 /** Lugar fora das cenas da ilha (casa, campo) e fora da ilha (mar). */
@@ -8152,4 +8282,1705 @@ function climaxNickname(actId, classId, affinityId) {
 /** Saídas do clímax que cabem neste tipo de catástrofe (não responder é outra opção: `hold`). */
 function climaxActsFor(typeId) {
   return ARC_CLIMAX_ACTS.filter(a => !a.hold && (!a.types || a.types.includes(typeId)));
+}
+
+
+// ============================================================================
+// AS 12 CULTURAS NA HISTÓRIA (UVP_CULTURE_ENGINE, módulo 11; ADR 0010)
+// ============================================================================
+// Dados e contas puras. One Piece (cultura 0) já tem os 24 marcos do Chapéu de Palha: aqui ela ganha
+// eventos e festas. As outras 11 têm seis marcos cada, que acontecem com ou sem o capitão. A semente,
+// o fim do marco anterior e o ato do capitão pesam no fim (melhor, padrão ou pior); nada é garantido.
+
+const CULTURE_TUNING = freezeDeep({
+  /** Dia do primeiro marco e folga entre um marco e o seguinte (cada marco é de uma cultura diferente). */
+  firstDay: 24, stepDays: 7, jitterDays: 3,
+  /** O boato corre antes; a escolha abre dias antes e fecha no dia em que o marco se resolve. */
+  noticeDays: 8, daysBefore: 3,
+  /** Marco do Chapéu de Palha e marco de cultura não dividem ilha. Candidatas guardadas por marco. */
+  candidates: 6,
+  /** Dias que uma figura ferida num marco fica fora dos eventos de porto. */
+  hurtDays: 30,
+  bondMin: -5, bondMax: 5,
+  /** Laço que um ato num marco muda. Lucrar com a desgraça custa; assistir não muda nada. */
+  bondByAct: { ajudar: 2, atrapalhar: -2, lucrar: -1, assistir: 0 },
+  /** Nota com a facção que anda com a cultura. */
+  repByAct: { ajudar: 5, atrapalhar: -8, lucrar: -2, assistir: 0 },
+  /** A partir daqui a cultura chama o capitão de amigo (boato de longe, ajuda no arco 5); até aqui, ninguém conta nada. */
+  friendAt: 3, shunnedAt: -3,
+  /** Peso de cada fim (melhor, padrao, pior) pelo ato do capitão; 'nenhum' = o mundo sozinho. */
+  outcomes: {
+    nenhum: { melhor: 20, padrao: 60, pior: 20 },
+    ajudar: { melhor: 70, padrao: 28, pior: 2 },
+    atrapalhar: { melhor: 5, padrao: 35, pior: 60 }
+  },
+  /** O fim anterior puxa o seguinte; faltar a figura principal pesa para o pior. */
+  carryOver: 10, absentLead: 20,
+  event: {
+    /** Chance por cena no porto, cenas de folga entre dois eventos e duração em cenas. */
+    sceneChancePct: 35, gapScenes: 4, scenes: 2,
+    weight: { local: 6, regional: 3, raro: 1 },
+    /** Festa: volta a cada tantos dias, fica aberta por alguns, e o dia sai da semente. */
+    festaEveryDays: 60, festaOpenDays: 5, festaMorale: 6
+  },
+  /** Casco poupado na fuga do arco 5 quando o palco é de uma cultura amiga. */
+  arcHullSaved: 5
+});
+
+/**
+ * Preço de cada ato. A mesma linha mostra o preço na escolha e cobra depois (UVP_CULTURE_ENGINE).
+ * `keep` é o que precisa sobrar: sem isso a escolha não aparece. `share` é a parte do ganho da região.
+ */
+const CULTURE_COSTS = freezeDeep({
+  comida: { preco: 'Comida do porão', supplies: 8, keep: 5 },
+  casco: { preco: 'Madeira do próprio casco', hull: 8, keep: 20 },
+  ferida: { preco: 'O capitão sai machucado', injuryDays: 4 },
+  dia: { preco: 'Um dia inteiro', hours: 24 },
+  moedas: { preco: 'Moedas do cofre', share: 0.25 },
+  nome: { preco: 'O nome do bando na boca da guarda', heat: 1 },
+  '': { preco: 'Umas horas' }
+});
+
+/** Ferimentos do preço 'ferida' (leves; saram em dias). */
+const CULTURE_INJURIES = freezeDeep([
+  { label: 'Corte no braço', part: 'braço' }, { label: 'Joelho inchado', part: 'perna' },
+  { label: 'Costela dolorida', part: 'tronco' }, { label: 'Mão queimada de corda', part: 'mão' }
+]);
+
+/** Nome curto para a prosa, quando o primeiro nome não serve. */
+const CULTURE_SHORT_NAMES = freezeDeep({
+  'CAN-MIGHT-GUY': 'Guy', 'CAN-MR-SATAN': 'Mr. Satan', 'CAN-NOSFERATU-ZODD': 'Zodd', 'CAN-CAVALEIRO-DA-CAVEIRA': 'o Cavaleiro da Caveira',
+  'CAN-JEAN-GREY': 'Jean Grey', 'CAN-CHARLES-XAVIER': 'Xavier', 'CAN-VAMPIRA-ROGUE': 'Vampira', 'CAN-MISTICA': 'Mística',
+  'CAN-CICLOPE-SCOTT-SUMMERS': 'Ciclope', 'CAN-TEMPESTADE-ORORO': 'Tempestade', 'CAN-DENTES-DE-SABRE': 'Dentes de Sabre',
+  'CAN-HOMEM-DE-GELO-BOBBY-DRAKE': 'Bobby', 'CAN-NOTURNO-KURT-WAGNER': 'Kurt', 'CAN-LOGAN-WOLVERINE': 'Logan',
+  'CAN-JIM-GORDON': 'Gordon', 'CAN-BRUCE-WAYNE-BATMAN': 'o Morcego', 'CAN-OSWALD-COBBLEPOT-PINGUIM': 'o Pinguim', 'CAN-CORINGA': 'o Coringa',
+  'CAN-HARLEY-QUINN': 'Harley', 'CAN-SELINA-KYLE-MULHER-GATO': 'Selina', 'CAN-EXTERMINADOR-SLADE-WILSON': 'Slade',
+  'CAN-ARQUEIRO-VERDE-OLIVER-QUEEN': 'Oliver', 'CAN-JOHN-CONSTANTINE': 'Constantine', 'CAN-VAN-HOHENHEIM': 'Hohenheim',
+  'CAN-ROY-MUSTANG': 'Mustang', 'CAN-KING-BRADLEY': 'Bradley', 'CAN-ALEX-LOUIS-ARMSTRONG': 'Armstrong', 'CAN-MAES-HUGHES': 'Hughes',
+  'CAN-RIZA-HAWKEYE': 'Hawkeye', 'CAN-KISUKE-URAHARA': 'Urahara', 'CAN-SOSUKE-AIZEN': 'Aizen', 'CAN-ISAAC-NETERO': 'Netero',
+  'CAN-RYOMEN-SUKUNA': 'Sukuna', 'CAN-SATORU-GOJO': 'Gojo', 'CAN-KENTO-NANAMI': 'Nanami', 'CAN-AOI-TODO': 'Todo',
+  'CAN-EUSTASS-KID': 'Kid', 'CAN-HOTARU-HAGANEZUKA': 'Haganezuka', 'CAN-IRUKA-UMINO': 'Iruka', 'ANT-04': 'Kuroda', 'ANT-05': 'Irmão Caelo', 'ANT-06': 'a Sombra do Cais'
+});
+
+/** Facção que anda com cada cultura (índice de CULTURES), quando existe uma. */
+const CULTURE_FACTIONS = freezeDeep({ 1: 'fac-shino', 2: 'fac-juju', 3: 'fac-bc', 5: 'fac-hun', 10: 'fac-x' });
+
+/** Como a gente de uma cultura vê o bando, pelo laço (do pior ao melhor). */
+const CULTURE_BONDS = freezeDeep([
+  { min: -5, label: 'Portas fechadas' }, { min: -2, label: 'Olhar torto' }, { min: 0, label: 'Desconhecidos' },
+  { min: 1, label: 'Bem recebidos' }, { min: 3, label: 'Amigos' }, { min: 5, label: 'Gente da casa' }
+]);
+
+/**
+ * Laços entre as culturas (docs/lore/textos/lacos-culturas.md): os 66 pares. Ajudar uma cultura num
+ * marco agrada as aliadas dela e desagrada as que têm rixa com ela.
+ * Linha i: tom com as culturas i+1, i+2, … (a = aliança, c = comércio, d = desconfiança, e = respeito, x = rixa).
+ */
+const CULTURE_TIES = freezeDeep(['cdxeceadcad', 'adedecxcex', 'dadaeedca', 'eccexxxd', 'eaedcec', 'ccxcxd', 'aecae', 'daac', 'cxd', 'dc', 'a']);
+const CULTURE_TIE_LABELS = freezeDeep({ a: 'aliança', c: 'comércio', d: 'desconfiança', e: 'respeito', x: 'rixa' });
+
+/** Marcos: [cultura, número, título, região, figuras, textos]. Formato em design/gdd/culturas-na-historia.md. */
+const CULTURE_MILESTONE_ROWS = freezeDeep([
+  // Clãs de Selos
+  [1, 1, 'A ponte que ninguém inaugura', 'North Blue', ['CAN-ZABUZA-MOMOCHI', 'CAN-HAKU', 'NPC-003'], {
+    boato: 'Barqueiros contam que a ponte de pedágio em {ilha} range de noite, e que o gelo debaixo dela já não é o mesmo.',
+    sinal: 'A ponte nova corta a baía inteira, e a neblina senta em cima dela. {2} varre a neve da cabine do pedágio, e {1} vigia a fila com a espada no ombro. Debaixo das tábuas, o gelo estala.',
+    padrao: ['O gelo cede em {ilha} e a ponte de pedágio se parte com a fila em cima. {1} corta as correntes da cancela, a gente atravessa a nado e a Ordem dos Selos fica com o que sobrou.', 'people:fac-shino:2 heat:fac-mn:1'],
+    melhor: ['A ponte de {ilha} é esvaziada antes de o gelo abrir. {1} e {2} largam o pedágio e passam a escoltar barco pequeno, de graça para quem leva remédio.', 'paz people:fac-shino:3'],
+    pior: ['O dono do pedágio de {ilha} escora a ponte com navio velho, dobra a taxa e fecha o canal. {1} some na neblina sem receber.', 'shock:guerra:5 people:fac-mn:3 fora:CAN-ZABUZA-MOMOCHI'],
+    ajudar: ['Tirar a fila de cima da ponte antes de o gelo abrir', 'Água que mata em poucos minutos', 'ferida', 'O bando passa criança de mão em mão até a margem. {2} segura a última tábua no lugar com gelo novo e não pede obrigado.'],
+    atrapalhar: ['Serrar os esteios da ponte de madrugada', 'Tem gente dormindo na fila', 'nome', 'O serrote canta baixo e um esteio afunda sem barulho. De manhã, {3} acha serragem nas botas de alguém do bando.'],
+    lucrar: ['Atravessar lenha e sal de barco e cobrar pela pressa', 'A fila da ponte guarda rosto', 'O barco do bando cruza a baía seis vezes. Na sexta, ninguém mais dá bom-dia.'],
+    assistir: ['Ficar no convés e ver a ponte trabalhar', 'De longe, a neblina abre um instante. A ponte balança como rede, e a fila continua andando.']
+  }],
+  [1, 2, 'As provas do barril fechado', 'Grand Line', ['CAN-SHIKAMARU-NARA', 'CAN-GAARA', 'CAN-KAKASHI-HATAKE', 'CAN-HINATA-HYUGA'], {
+    boato: 'Navios cheios de aprendizes estão chegando em {ilha}. Dizem que a prova é atravessar a baía com um barril e não perguntar o que tem dentro.',
+    sinal: 'Dezenas de barris com fita de papel esperam no cais, um para cada trio de aprendizes. {1} boceja e conta as marcas de água no casco dos barcos. Uma marca está funda demais.',
+    antes: ['Quem se salvou da ponte do norte veio torcer pelos novatos.', 'Metade dos aprendizes do norte não veio: o canal de lá continua fechado.'],
+    padrao: ['Um barril trocado se abre no meio da baía de {ilha} e bebe a água em volta. A areia de {2} segura os barcos até o último aprendiz sair. Quem trocou o barril já tinha zarpado.', 'heat:fac-shino:1'],
+    melhor: ['{1} conta as marcas de água nos cascos e acha o barril trocado em {ilha} antes da largada. A prova acaba em festa, e {2} fica até o fim dela.', 'paz people:fac-shino:3'],
+    pior: ['Enquanto a baía de {ilha} engole três barcos, alguém leva dois barris de arquivo dos clãs. O Cipher Pol nega ter comprado.', 'shock:ataque:4 heat:fac-gov-cp:1 ferido:CAN-GAARA'],
+    ajudar: ['Revistar os barris com os vigias antes da largada', 'Um deles não gosta de ser aberto', 'dia', 'Barril por barril, fita por fita. {4} põe a mão na madeira do penúltimo e recua: tem alguma coisa ali com sede.'],
+    atrapalhar: ['Vender um passe de juiz a um desconhecido educado', 'Educado demais', 'nome', 'O homem paga, sorri com a boca inteira e passa pela corda. {3} vê o passe e não vê o rosto.', 'paga'],
+    lucrar: ['Abrir banca de aposta e pomada na beira do cais', 'Pai de aprendiz tem mão pesada', 'A pomada acaba antes do almoço. As apostas, depois do primeiro choro.'],
+    assistir: ['Subir na muralha e torcer pelo trio mais atrapalhado', 'O trio pior rema em círculo por meia hora. Quando acerta o rumo, a muralha toda grita.']
+  }],
+  [1, 3, 'A chuva salgada', 'Grand Line', ['CAN-GAARA', 'CAN-MIGHT-GUY', 'CAN-KAKASHI-HATAKE'], {
+    boato: 'Em {ilha}, onde não chove nunca, uns magos sem brasão estão vendendo chuva por encomenda. A primeira gota é de graça.',
+    sinal: 'Três nuvens pequenas giram em cima dos barris vazios, amarradas por fio de luz. A gente do cais dança embaixo delas. {1} deixa um pingo cair na mão, prova e fecha a cara: tem sal.',
+    antes: ['Os clãs mandaram os melhores das provas para guardar os poços.', 'Os clãs ainda procuram os barris roubados e mandaram pouca gente.'],
+    padrao: ['A chuva vendida em {ilha} era mar puxado para cima. {1} cobre os poços de areia por três dias, e {2} sobe a duna com água nas costas até ninguém mais ter sede.', 'pact:fac-shino|fac-bc'],
+    melhor: ['Os magos de {ilha} devolvem as moedas e aprendem a tirar o sal da chuva. O deserto ganha a primeira horta, e {1} planta a primeira muda.', 'paz pact:fac-shino|fac-bc people:fac-shino:2'],
+    pior: ['A chuva salgada estraga os poços de {ilha}. Um copo de água doce agora custa um dia de trabalho.', 'shock:ataque:7 heat:fac-bc:1'],
+    ajudar: ['Cobrir os poços e dividir a água de bordo', 'O porão do bando esvazia rápido', 'comida', 'A fila dá a volta na praça. {2} carrega dois barris por vez, conta os degraus em voz alta e pede mais dois.'],
+    atrapalhar: ['Cobrar dos magos para afastar os vigias dos poços', 'Sede não esquece', 'nome', 'Os vigias correm atrás de um alarme falso. Quando voltam, já chove em cima do poço grande.', 'paga'],
+    lucrar: ['Trazer água doce da ilha vizinha e vender por caneca', 'A primeira pedra vem do fundo da fila', 'Vende tudo. Uma menina paga com um dente de leite, e o bando não sabe o que fazer com ele.'],
+    assistir: ['Esperar o tempo virar, com a lona esticada', 'O sal seca branco na lona. Ninguém dança mais.']
+  }],
+  [1, 4, 'O folhetim do sábio', 'Novo Mundo', ['CAN-JIRAIYA', 'CAN-KISAME-HOSHIGAKI', 'CAN-ITACHI-UCHIHA'], {
+    boato: 'Um folhetim barato corre os portos, e cada capítulo acerta por onde as capas de nuvem vão passar. O último capítulo sai em {ilha}.',
+    sinal: 'Na barcaça da gráfica, {1} escreve de cócoras em cima de um caixote, com tinta até no nariz. Do outro lado da chuva, uma capa de nuvens vermelhas espera sem se mexer.',
+    antes: ['O deserto paga o papel do folhetim, e a tiragem dobrou.', 'O papel está caro desde a seca do deserto, e a tiragem é pequena.'],
+    padrao: ['O último capítulo sai de {ilha} costurado no forro de cem casacos. {1} fica para trás para dar tempo aos barcos, e ninguém o vê desde então.', 'fora:CAN-JIRAIYA heat:fac-shino:1'],
+    melhor: ['O folhetim inteiro chega a todos os portos no mesmo dia. As capas de nuvem perdem esconderijo, e {1} autografa exemplar em {ilha} como se fosse feriado.', 'paz people:fac-shino:4'],
+    pior: ['{2} abre a barcaça da gráfica em {ilha} como quem abre uma ostra. O último capítulo vai para o fundo, e {1} vai atrás dele.', 'shock:ataque:6 fora:CAN-JIRAIYA'],
+    ajudar: ['Levar os maços do folhetim para o outro cais, debaixo de chuva', 'Tem um tubarão de capa procurando papel molhado', 'casco', 'Uma lâmina enorme raspa o casco e desiste. Num dos maços, uma página que devia ter sido queimada voltou inteira: {3} a deixou cair de propósito.'],
+    atrapalhar: ['Apontar a barcaça da gráfica para quem está pagando', 'Leitor de folhetim também sabe brigar', 'nome', 'A moeda vem molhada e fria. Atrás do bando, a máquina de imprimir para no meio de uma frase.', 'paga'],
+    lucrar: ['Copiar o capítulo e vender antes do autor', 'O final está errado, e alguém vai navegar por ele', 'Sai tudo numa tarde. O copista trocou leste por oeste e só repara de noite.'],
+    assistir: ['Comprar um exemplar e ler debaixo da marquise', 'O capítulo para na melhor parte. Na página seguinte só tem chuva.']
+  }],
+  [1, 5, 'A rolha do fundo do mar', 'Novo Mundo', ['CAN-NARUTO-UZUMAKI', 'CAN-SASUKE-UCHIHA', 'CAN-OROCHIMARU'], {
+    boato: 'As pontes de cedro de {ilha} foram levantadas. Dizem que debaixo da vila tem uma rolha de pedra, e que ela começou a assobiar.',
+    sinal: 'O chão da praça assobia fino, como garrafa mal fechada. {1} amarra corda no selo de pedra e chama todo mundo que tem braço. {3} assiste sentado na beira do poço, curioso como criança.',
+    antes: ['Com as rotas das capas de nuvem expostas, a vila teve tempo de se preparar.', 'Sem o último capítulo, ninguém na vila sabia que alguém vinha mexer na rolha.'],
+    padrao: ['{3} puxa a rolha de {ilha} só para ver o que tem embaixo. A vila inteira segura a corda com {1}, e {2} corta a ponte que ia levar as casas junto. O porto afunda; a vila fica.', 'shock:batalha:6 people:fac-shino:-2'],
+    melhor: ['Trezentas pessoas seguram a corda em {ilha}, e a rolha volta para o lugar. {3} vai embora de mãos vazias e parece satisfeito.', 'paz people:fac-shino:4'],
+    pior: ['A rolha de {ilha} racha. A corrente do setor muda de lado, e {2} parte sozinho atrás de quem mandou enterrar aquilo ali.', 'shock:ataque:8 fora:CAN-SASUKE-UCHIHA heat:fac-shino:2'],
+    ajudar: ['Pôr o bando inteiro na corda', 'Mão nenhuma sai dali inteira', 'ferida', 'A corda queima a palma e ninguém larga. {1} conta piada ruim a noite toda, e a piada ruim ajuda.'],
+    atrapalhar: ['Soltar a ponte do leste para o reforço não passar', 'São duas ilhas inteiras contra o bando', 'nome', 'O cedro cai bonito na água. Do outro lado, barcos cheios de gente param sem ter para onde ir.'],
+    lucrar: ['Recolher os pergaminhos que a água leva', 'Alguém escreveu aquilo para não ser lido', 'O baú enche de papel molhado. Um deles tem o desenho do poço e uma data que ainda não chegou.'],
+    assistir: ['Afastar o navio e acompanhar pela luneta', 'Pela luneta, a vila parece uma mão segurando outra.']
+  }],
+  [1, 6, 'Cinco tintas numa mesa', 'Novo Mundo', ['CAN-NARUTO-UZUMAKI', 'CAN-GAARA', 'CAN-KAKASHI-HATAKE'], {
+    boato: 'Cinco bandeiras de clã subiram juntas em {ilha}. Cada povo trouxe a própria tinta para assinar.',
+    sinal: 'Cinco potes de tinta esperam na mesa do cais, e cinco velhos olham para o pote do vizinho. {1} já derrubou um. {2} seca a mancha com areia e não comenta.',
+    antes: ['A vila da rolha mandou a corda velha para forrar a mesa.', 'A vila da rolha mandou uma cadeira vazia.'],
+    padrao: ['Os clãs assinam em {ilha} um pacto curto: rota aberta, taxa igual, ninguém caça desertor que só quer pescar. Um dos velhos assina com a mão tremendo.', 'paz pact:fac-shino|fac-mar'],
+    melhor: ['O pacto de {ilha} sai com seis assinaturas: a Marinha põe a dela por último, a lápis. Os clãs contam como vitória.', 'paz pact:fac-shino|fac-mar pact:fac-shino|fac-gov people:fac-shino:4'],
+    pior: ['Uma das tintas de {ilha} some do papel durante a noite. Cinco povos se acusam, e cinco portos fecham.', 'shock:levante:5 heat:fac-shino:2'],
+    ajudar: ['Dormir ao lado dos potes de tinta e não deixar ninguém chegar', 'Vigília sem nome e sem prêmio', 'dia', 'Perto do amanhecer, {3} aparece com chá e aponta com o queixo: um dos potes está pela metade, e a tampa é nova.'],
+    atrapalhar: ['Contar a cada velho o que o outro disse', 'Todos eles têm netos com faca', 'nome', 'Bastam três recados. Na hora do jantar, a mesa redonda ganhou lados.'],
+    lucrar: ['Fechar frete com os cinco antes de assinarem', 'Se der errado, são cinco cobradores', 'Cinco apertos de mão, cinco adiantamentos. O contramestre pergunta o que acontece se não houver pacto.'],
+    assistir: ['Sentar no fundo e contar as canetas', 'Ninguém levanta a voz. É o silêncio mais barulhento do Novo Mundo.']
+  }],
+
+  // Conventos de Barreiras
+  [2, 1, 'O peso da peixeira', 'West Blue', ['CAN-NOBARA-KUGISAKI', 'CAN-PANDA'], {
+    boato: 'A maré baixou demais em {ilha} e deixou um cofre de cedro no lodo. Os cachorros não chegam perto.',
+    sinal: 'Uma peixeira usa um embrulho de pano velho como peso de balança. {1} vê, larga a sacola de compras e pede, com muita educação, que ninguém respire. {2} já está tirando as crianças da rua.',
+    padrao: ['O embrulho de {ilha} se abre na balança. {1} prega a coisa no balcão com três pregos, e as sombras que saíram somem nos becos antes da reza. O convento leva o resto para longe.', 'heat:fac-juju:1'],
+    melhor: ['A peixeira de {ilha} entrega o embrulho fechado e ganha uma balança nova. Nenhum cachorro uivou.', 'paz people:fac-juju:3'],
+    pior: ['Alguém pagou mais que o convento, e o embrulho saiu de {ilha} num barco sem nome. As noites por ali ficaram compridas.', 'shock:ataque:4 people:fac-mn:2 heat:fac-juju:2'],
+    ajudar: ['Segurar a rua enquanto a feiticeira trabalha', 'O que sai do pano não sangra, mas arranha', 'ferida', 'Uma sombra passa pelo braço do bando como água fria. {1} manda não coçar e entrega um prego de lembrança.'],
+    atrapalhar: ['Abrir caminho para o barco sem nome', 'O convento tem memória comprida', 'nome', 'O barco sai leve e volta a pesar na metade da baía. O homem que segura o embrulho não pisca mais.', 'paga'],
+    lucrar: ['Vender fita benta e passagem para longe', 'A fita é papel de embrulho', 'Todo mundo quer uma. {2} compra a última, cheira, olha para o bando e guarda sem dizer nada.'],
+    assistir: ['Soltar as amarras e olhar da água', 'As janelas acendem uma por uma. Uma fica escura.']
+  }],
+  [2, 2, 'A regata em silêncio', 'Grand Line', ['CAN-AOI-TODO', 'CAN-YUJI-ITADORI', 'CAN-MAKI-ZENIN', 'ANT-05'], {
+    at: 'GL-402',
+    boato: 'Os monges de {ilha} vão fazer uma regata em que ninguém pode falar. Os remos já foram enrolados em pano.',
+    sinal: 'Vinte barcos esperam na lagoa branca, e só se ouve a água. {1} chora de emoção sem fazer barulho. Na outra margem, um sino que não devia estar ali balança na mão de alguém.',
+    antes: ['A peixeira do West Blue ganhou lugar na primeira fila.', 'Metade da plateia tem olheira: as noites continuam ruins no West Blue.'],
+    padrao: ['O sino toca em {ilha} e a lagoa responde. {1} e {2} remam ao contrário para tirar os outros do meio, e {4} foge com duas relíquias. Nenhum aluno falta na contagem.', 'heat:fac-juju:1'],
+    melhor: ['{3} atravessa a lagoa de {ilha} antes do sino tocar. {4} larga as relíquias para salvar a própria mão, e a regata termina com festa muda.', 'paz people:fac-juju:3'],
+    pior: ['O véu de {ilha} racha como casca de ovo. Os monges fecham o portão, e forasteiro nenhum entra.', 'shock:ataque:5 people:fac-juju:-3'],
+    ajudar: ['Remar no meio da lagoa e puxar aluno pela gola', 'A água da lagoa está puxando de volta', 'casco', 'Alguma coisa mastiga a quilha com calma. {2} pula para o barco do bando e rema com um pedaço de banco.'],
+    atrapalhar: ['Distrair o porteiro enquanto um estranho passa', 'O estranho leva um sino', 'nome', 'O porteiro indica o caminho da latrina com toda a paciência. Quando volta, falta uma chave.', 'paga'],
+    lucrar: ['Mergulhar atrás do que caiu dos barcos', 'Tem coisa que caiu porque quis', 'Dois amuletos, um remo bom e um anel que ninguém a bordo aceita experimentar.'],
+    assistir: ['Ancorar fora da lagoa e respeitar o silêncio', 'Pela primeira vez em semanas dá para ouvir o próprio navio.']
+  }],
+  [2, 3, 'O barco mais lento da Grand Line', 'Grand Line', ['CAN-KENTO-NANAMI', 'CAN-TOJI-FUSHIGURO', 'CAN-MAHITO'], {
+    boato: 'Uma contadora que sabe demais vai sair de {ilha} no barco mais lento do porto. Ninguém entende por quê.',
+    sinal: 'Um barco de repolho espera carga há horas. Na proa, {1} confere o relógio e afrouxa a gravata. Encostado num poste, um homem com cicatriz na boca palita os dentes e também confere a hora: {2}.',
+    antes: ['Desde a regata, os monges mandam dois remadores com cada escolta.', 'Com o portão dos monges fechado, a escolta veio menor.'],
+    padrao: ['{2} tem contrato até o pôr do sol, e {1} gasta o dia inteiro em {ilha} fazendo o tempo passar. O sol cai, o homem da cicatriz guarda a lâmina e vai jantar. Na confusão, {3} leva o mapa.', 'ferido:CAN-KENTO-NANAMI heat:fac-juju:1'],
+    melhor: ['A contadora sai de {ilha} dentro do barco de repolho, e o mapa sai dentro de um repolho. {2} cobra a viagem perdida de quem o contratou.', 'paz people:fac-juju:2'],
+    pior: ['O barco de repolho aparece em {ilha} sem ninguém a bordo. {2} recebe o pagamento na mesma noite, em nota pequena.', 'shock:ataque:4 heat:fac-gov:1 people:fac-juju:-2'],
+    ajudar: ['Trocar a contadora de barco no meio da neblina', 'O homem da cicatriz não faz barulho', 'ferida', 'O corte aparece antes da dor. {1} pede desculpa pelo horário e fica entre o bando e a neblina.'],
+    atrapalhar: ['Contar a quem pergunta qual é o barco lento', 'Quem pergunta não costuma deixar recado', 'nome', '{2} agradece com um aceno e paga em nota velha. O repolho já não parece tão engraçado.', 'paga'],
+    lucrar: ['Oferecer escolta aos outros mercadores com medo', 'Cobrar de quem treme não faz amigo', 'Seis barcos pagam para navegar atrás do bando. Nenhum corre perigo, e todos agradecem.'],
+    assistir: ['Tomar um café e olhar o relógio junto com eles', 'O ponteiro anda. É só isso que acontece, e dá para suar.']
+  }],
+  [2, 4, 'A festa sem lanternas', 'Novo Mundo', ['CAN-SATORU-GOJO', 'CAN-YUTA-OKKOTSU', 'CAN-MAHITO', 'ANT-05'], {
+    boato: 'As lanternas de sal de {ilha} estão se apagando uma por noite. A festa do porto foi mantida mesmo assim.',
+    sinal: 'A música para no meio, e o céu fecha como tampa de panela. Do lado de fora, muito longe, alguém bate na cúpula com a ponta do dedo: {1} ficou do lado errado da festa. Dentro, {2} acende a primeira lanterna com óleo de cozinha.',
+    antes: ['A contadora do barco de repolho avisou que ia ser hoje.', 'Quem podia avisar viajava num barco de repolho, e o aviso não veio.'],
+    padrao: ['{ilha} passa a noite presa sob uma cúpula. {2} e os moradores acendem rua por rua até a sombra não ter onde ficar. Quando a cúpula cai, {1} está sentado do lado de fora, com doce para todo mundo.', 'shock:ataque:5 heat:fac-juju:1'],
+    melhor: ['A cúpula de {ilha} dura menos que o baile. {4} é achado com a mão ainda no nó do feitiço, e {3} sai pelo esgoto sem rir.', 'paz people:fac-juju:4 fora:ANT-05'],
+    pior: ['A cúpula de {ilha} não cai. Os barcos em volta ouvem música lá dentro, sempre a mesma.', 'shock:ataque:9 heat:fac-juju:2 ferido:CAN-YUTA-OKKOTSU'],
+    ajudar: ['Correr as ruas com óleo e pavio', 'O escuro empurra de volta', 'comida', 'O óleo da cozinha acaba, depois a banha. A velha do primeiro andar joga a própria lamparina pela janela e grita para andarem logo.'],
+    atrapalhar: ['Quebrar as lanternas do cais norte', 'Tem família no cais norte', 'nome', 'O vidro estala debaixo da bota. {2} olha do outro lado da rua e não diz o nome de ninguém, mas vai lembrar.'],
+    lucrar: ['Vender lugar perto da luz', 'A conta chega quando clarear', 'O bando cobra por metro iluminado. Um velho paga pelos vizinhos e fica no escuro.'],
+    assistir: ['Ficar no navio, encostado na cúpula', 'A mão atravessa a água, mas não atravessa a noite.']
+  }],
+  [2, 5, 'O quarto pilar', 'Portal do Inferno', ['CAN-YUTA-OKKOTSU', 'NPC-009', 'NPC-012'], {
+    boato: 'Um dos pilares de {ilha} está torto. Quem passou perto diz que a água ali ferve sem esquentar.',
+    sinal: 'O pilar mais velho inclina um dedo por hora, roído por craca que come pedra. {2} escora com o que tem: reza, corda e um mastro. {1} segura o resto com as duas mãos.',
+    antes: ['A gente da cidade das lanternas mandou óleo e pavio.', 'Quem devia ajudar ainda está do lado de fora de uma cúpula.'],
+    padrao: ['Três noites em {ilha}, e o quarto pilar fica de pé sobre mastro de navio. Convento e Guardiões da Cinza dividem a última garrafa sem combinar nada.', 'people:fac-juju:1'],
+    melhor: ['O pilar de {ilha} volta ao prumo antes da segunda noite. {3} manda gravar na base o nome de quem puxou corda.', 'paz people:fac-juju:3'],
+    pior: ['Dois pilares caem em {ilha}. A água do Portal muda de cor, e a guarnição dorme de bota.', 'shock:ataque:9 heat:fac-juju:2'],
+    ajudar: ['Dar um mastro do navio para escorar o pilar', 'Navio sem mastro reza mais', 'casco', 'O mastro entra debaixo da pedra e geme. {1} encosta a testa nele um instante, como quem pede licença.'],
+    atrapalhar: ['Levar o sal bento do posto enquanto todos puxam corda', 'Dois povos vão contar os sacos', 'nome', 'Os sacos são leves. {3} descobre a falta na hora em que mais precisa deles.'],
+    lucrar: ['Vender comida quente a quem puxa corda', 'Fome no Portal não discute preço', 'A panela esvazia três vezes. O monge que paga a última rodada não tem mais moeda e deixa o rosário.'],
+    assistir: ['Contornar o recife e medir o pilar com a mão', 'Um dedo, dois dedos. O bando para de medir.']
+  }],
+  [2, 6, 'Os carregadores da escada', 'Inferno', ['CAN-YUJI-ITADORI', 'CAN-SATORU-GOJO', 'CAN-RYOMEN-SUKUNA'], {
+    boato: 'Uma fila de gente comum desce a escada de {ilha} levando caixinhas de cedro. Prometeram a eles que era enterro.',
+    sinal: 'A escada da cripta desce até onde o olho desiste. Uma fila de pescadores e viúvas carrega caixinhas no colo, em silêncio. Lá de baixo, {3} boceja, e a fila inteira para. {1} pergunta à primeira velha se a caixa está pesada.',
+    antes: ['Com os pilares firmes, a escada quase não treme.', 'Desde que os pilares caíram, a escada mudou de lugar duas vezes.'],
+    padrao: ['{1} fala com a fila de {ilha} degrau por degrau, e a maior parte volta. As caixas que chegam ao fundo bastam para partir a baía ao meio, mas não para abrir o altar. {2} fecha a porta.', 'heat:fac-juju:1 shock:ataque:7'],
+    melhor: ['A fila de {ilha} sobe a escada de volta, cada um com a própria caixa. {2} junta todas num barco e não conta para onde vai.', 'paz people:fac-juju:4'],
+    pior: ['O altar de {ilha} fecha com atraso. {3} continua preso, mas a risada subiu a escada e saiu para o mar.', 'shock:ataque:9 heat:fac-juju:3 ferido:CAN-YUJI-ITADORI'],
+    ajudar: ['Descer a escada e carregar os velhos de volta', 'Cada degrau pesa mais que o anterior', 'ferida', 'Uma viúva pesa nas costas do bando como uma casa. No alto, ela pede desculpa e oferece bala de mel.'],
+    atrapalhar: ['Pegar uma das caixas para si', 'A caixa também escolhe', 'nome', 'A caixinha é morna. {1} vê, e a decepção no rosto dele é pior que um soco.'],
+    lucrar: ['Desenhar a escada para vender o mapa', 'A escada não gosta de ser desenhada', 'O mapa fica pronto. No dia seguinte, tem um degrau a mais no papel.'],
+    assistir: ['Esperar no alto, com água e cobertor', 'Os que voltam bebem água sem olhar para trás.']
+  }],
+
+  // Reinos de Grimórios
+  [3, 1, 'Barcos sem licença', 'West Blue', ['CAN-MAGNA-SWING', 'CAN-FINRAL-ROULACASE'], {
+    boato: 'Em {ilha}, quem nasceu sem magia agora paga licença para ter barco. Estão escondendo canoa até em igreja.',
+    sinal: 'Um fiscal prega um selo de cera em cada casco sem brasão. {1} arranca um selo com o polegar quente e pergunta quanto custa o próximo. {2} já está abrindo uma saída nos fundos, por via das dúvidas.',
+    padrao: ['A cobrança dos barcos de {ilha} para por trinta dias, depois que {1} derrete o carimbo do fiscal. Parte dos pescadores não espera e zarpa sem volta.', 'heat:fac-bc:1'],
+    melhor: ['Os pescadores de {ilha} ganham cadeira no conselho do porto. A primeira decisão deles é usar o papel das licenças para embrulhar peixe.', 'paz people:fac-bc:2'],
+    pior: ['A Marinha fecha o cais baixo de {ilha} e dobra a licença. As canoas escondidas viram lenha.', 'shock:levante:5 heat:fac-mar:1'],
+    ajudar: ['Esconder canoa de pescador no meio dos botes do bando', 'O fiscal sabe contar bote', 'dia', 'Doze canoas dormem debaixo da lona do bando. {2} jura ao fiscal que aquilo é decoração.'],
+    atrapalhar: ['Mostrar ao fiscal onde estão as canoas', 'Todo pescador tem primo', 'nome', 'O fiscal paga por canoa. Uma delas ainda tem brinquedo dentro.', 'paga'],
+    lucrar: ['Vender remo e corda sem nota', 'O carimbo falso está torto', 'Sai mais corda que peixe. O fiscal compra um rolo e não pergunta nada, o que é pior.'],
+    assistir: ['Sentar no trapiche e ouvir a discussão', '{1} perde a discussão nos argumentos e ganha no volume.']
+  }],
+  [3, 2, 'A biblioteca que afundou', 'Grand Line', ['CAN-NOELLE-SILVA', 'CAN-ASTA', 'CAN-YUNO', 'NPC-007'], {
+    boato: 'A maré secou um recife perto de {ilha} e mostrou uma porta. Atrás da porta tem livro, e a maré volta.',
+    sinal: 'Uma escada de mármore sai do meio do coral. {4} passa os livros de mão em mão e chora um pouco a cada estante perdida. {1} segura a água do lado de fora, e os braços já tremem.',
+    antes: ['Os pescadores de canoa do West Blue vieram ajudar no transporte.', 'Os pescadores do West Blue não têm mais barco para mandar.'],
+    padrao: ['{1} segura o mar de {ilha} até os joelhos dobrarem. Metade dos livros sai, metade fica. {2} volta três vezes para buscar gente, e {3} vai atrás dele na terceira.', 'people:fac-bc:1'],
+    melhor: ['Todos os livros de {ilha} chegam secos à praia. {4} monta uma sala de leitura debaixo de uma vela de navio, aberta a qualquer um.', 'paz people:fac-bc:3'],
+    pior: ['Alguém fecha a porta por dentro para ficar com os livros. A água entra em {ilha} de uma vez, e o recife não aparece mais.', 'shock:ataque:4 ferido:CAN-NOELLE-SILVA'],
+    ajudar: ['Entrar na corrente e passar livro de mão em mão', 'A água está na cintura e subindo', 'dia', 'Mil livros depois, ninguém sente os braços. {2} ainda pergunta quem quer apostar corrida até o navio.'],
+    atrapalhar: ['Avisar o reino rival da hora da maré', 'Eles não vêm para ler', 'nome', 'Os barcos dourados chegam com rede em vez de caixa. {4} fecha a mão num livro e não solta.', 'paga'],
+    lucrar: ['Guardar para si os livros de capa mais cara', 'Livro caro pesa', 'Três volumes com fecho de prata. Um deles vira a página sozinho quando ninguém olha.'],
+    assistir: ['Contar as ondas da pedra mais alta', 'A sétima onda passa do degrau. A escada tem doze.']
+  }],
+  [3, 3, 'O réu de capa em branco', 'Grand Line', ['CAN-JULIUS-NOVACHRONO', 'CAN-YAMI-SUKEHIRO', 'CAN-ASTA', 'NPC-007'], {
+    at: 'GL-401',
+    boato: 'Casas nobres querem fechar as bibliotecas de {ilha}. Botaram um livro no banco dos réus.',
+    sinal: 'No meio da praça, um livro sem uma palavra ocupa a cadeira do acusado. {2} dorme na primeira fila de cigarro aceso. Um velho simpático pede pipoca, e só o bando repara que é {1}.',
+    antes: ['Os livros salvos do recife enchem a praça como testemunha.', 'Os acusadores dizem que o recife afundou por culpa dos livros.'],
+    padrao: ['{4} lê em voz alta a lista de quem pega livro emprestado em {ilha}, e metade são as próprias casas nobres. {1} encerra o julgamento rindo. O racha entre os brasões fica.', 'heat:fac-bc:1'],
+    melhor: ['O livro em branco de {ilha} é absolvido e volta à estante. Na primeira página, alguém escreveu um agradecimento.', 'paz people:fac-bc:3'],
+    pior: ['Uma ala inteira arde em {ilha} antes da sentença. {3} sai de lá com três crianças e nenhum livro, e é proibido de voltar.', 'shock:levante:6 people:fac-bc:-3 heat:fac-gov-cp:1'],
+    ajudar: ['Procurar nos arquivos a lista de empréstimos', 'Gente de terno também procura', 'dia', 'A lista está atrás da estante de culinária. {4} beija o papel poeirento e corre.'],
+    atrapalhar: ['Jurar que viu o livro enfeitiçar alguém', 'Juramento falso tem testemunha', 'nome', 'A plateia prende a respiração. {2} abre um olho só, e é o bastante.', 'paga'],
+    lucrar: ['Tirar livro raro da ilha a preço de fuga', 'Dono de livro sabe o que emprestou', 'O frete é bom. A dona do último baú pede recibo, endereço e a palavra do capitão.'],
+    assistir: ['Assistir da ponte, com o resto da ilha', 'Ninguém entende a lei. Todo mundo entende o livro.']
+  }],
+  [3, 4, 'O canal da cratera', 'Grand Line', ['CAN-MEREOLEONA-VERMILLION', 'CAN-CHARMY-PAPPITSON', 'CAN-YAMI-SUKEHIRO'], {
+    boato: 'Cinza roxa caiu nos pomares de {ilha}. Os bichos estão descendo para a praia e não querem subir.',
+    sinal: 'A montanha ronca roxo. {1} cava um canal com as próprias mãos em chamas, da cratera até o mar, e xinga cada pedra pelo nome. No sopé, {2} serve sopa para o pomar inteiro.',
+    antes: ['As casas nobres mandaram carroças, por vergonha.', 'Com a biblioteca queimada, ninguém achou o mapa das galerias.'],
+    padrao: ['O canal de {ilha} chega à praia no último minuto, e a cratera desce chiando para o mar. {3} corta a porta por onde o culto ia fugir. Dois deles escapam assim mesmo.', 'heat:fac-bc:1 ferido:CAN-MEREOLEONA-VERMILLION'],
+    melhor: ['{1} termina o canal de {ilha} com um dia de folga e obriga todo mundo a tomar banho quente nele. O culto inteiro sai amarrado.', 'paz people:fac-bc:3'],
+    pior: ['A cratera de {ilha} abre pelo lado errado. Os pomares somem, e a rota da fruta fecha.', 'shock:ataque:8 people:fac-bc:-2'],
+    ajudar: ['Pegar uma pá e cavar ao lado da leoa', 'O chão queima através da bota', 'ferida', '{1} olha as bolhas na mão do bando e chama aquilo de começo. É quase um elogio.'],
+    atrapalhar: ['Encher os bolsos de pedra roxa', 'A pedra está quente e sussurra', 'nome', 'A pedra some no bolso, e a mão dorme até o ombro. {3} pergunta, de costas, o que tem ali.'],
+    lucrar: ['Raspar o metal que escorre na beira', 'Beira de cratera não avisa', 'O metal sai em lágrimas pretas. O bando troca três pares de bota.'],
+    assistir: ['Ficar no mar, fora da cinza', 'De noite, o canal parece uma cicatriz acesa.']
+  }],
+  [3, 5, 'A torre que não responde', 'Portal do Inferno', ['CAN-ASTA', 'CAN-YUNO', 'CAN-NOELLE-SILVA'], {
+    boato: 'O posto de pedra negra em {ilha} parou de responder aos sinais. A luz está acesa, mas pisca errado.',
+    sinal: 'A névoa come feitiço: a lanterna mágica apaga, a bússola espirra. No alto da torre, {1} bate o sino com a cabeça da espada, um golpe a cada respiração, para os barcos saberem onde fica a pedra.',
+    antes: ['A leoa mandou carvão e uma ameaça a quem deixasse o fogo apagar.', 'Quem escapou da cratera chegou aqui primeiro.'],
+    padrao: ['{1} toca o sino de {ilha} por dois dias, e {2} abre a névoa em fatias finas. A torre fica rachada e fica de pé.', 'people:fac-bc:1 ferido:CAN-ASTA'],
+    melhor: ['Quem cercava a torre de {ilha} segue o som do sino e encontra {3} esperando com a água toda da baía. A névoa abre pela primeira vez em anos.', 'paz people:fac-bc:3'],
+    pior: ['O sino de {ilha} para. A névoa engole a torre, e os barcos dão a volta longa.', 'shock:ataque:8 heat:fac-bc:2'],
+    ajudar: ['Revezar no sino enquanto o garoto dorme', 'O som traz também o que não é barco', 'dia', 'No terceiro turno, algo sobe a parede pelo lado de fora e desce de novo. {1} acorda gritando que já descansou.'],
+    atrapalhar: ['Desviar o barco de comida da torre', 'Quem tem fome sabe contar barco', 'nome', 'O queijo da torre é bom. O sino, de longe, perde o compasso.'],
+    lucrar: ['Guiar barco perdido pelo som, com tabela de preço', 'Perdido promete muito e paga pouco', 'Nove barcos, nove pagamentos. Um deles descobre que o sino era de graça.'],
+    assistir: ['Ficar fora da névoa e escutar', 'Uma batida, uma respiração. O bando respira junto sem querer.']
+  }],
+  [3, 6, 'As folhas que sobem', 'Inferno', ['CAN-JULIUS-NOVACHRONO', 'CAN-YAMI-SUKEHIRO', 'CAN-ASTA', 'CAN-MEREOLEONA-VERMILLION'], {
+    boato: 'Folhas pretas sobem da água em {ilha}. Cada uma tem um nome escrito, e o dono do nome não lembra mais dele.',
+    sinal: 'Folhas pretas sobem no ar quente como neve ao contrário. {1} pega uma, lê o nome e pergunta alto se alguém ali perdeu uma Marta. Um marinheiro começa a chorar sem saber por quê.',
+    antes: ['O sino da torre dá o rumo para descer.', 'Sem o sino da torre, desceram às cegas.'],
+    padrao: ['{2} e {3} cortam a escada da torre das folhas em {ilha}, e {1} devolve nome por nome até a noite. O dono da torre recua para o fundo com os que sobraram.', 'people:fac-bc:2'],
+    melhor: ['A torre das folhas de {ilha} se desmancha em papel. Em portos do mundo todo, gente para no meio da rua e lembra de alguém.', 'paz people:fac-bc:5'],
+    pior: ['A torre das folhas de {ilha} fica de pé, e {1} volta de lá sem lembrar o caminho de casa.', 'shock:ataque:9 ferido:CAN-JULIUS-NOVACHRONO heat:fac-bc:2'],
+    ajudar: ['Subir a torre arrancando folha da parede', 'A torre também quer o nome do capitão', 'ferida', 'Por um instante, ninguém do bando sabe como o navio se chama. {4} berra o nome dele lá de baixo.'],
+    atrapalhar: ['Guardar no casaco uma folha com nome importante', 'Dono de nome vem buscar', 'nome', 'A folha gruda no forro. {3} fareja, franze a testa e fica triste antes de ficar bravo.'],
+    lucrar: ['Devolver folha às famílias em troca de recompensa', 'Saudade não é mercadoria', 'Pagam sem regatear. É a parte ruim.'],
+    assistir: ['Ficar no barco e ler os nomes que passam', 'São nomes comuns. Isso é o que mais pesa.']
+  }],
+
+  // Dojôs da Lâmina Espiritual
+  [4, 1, 'O sino que tocou para um vivo', 'North Blue', ['CAN-ORIHIME-INOUE', 'CAN-URYU-ISHIDA', 'CAN-IKKAKU-MADARAME'], {
+    boato: 'Em {ilha}, uma aprendiz tocou o sino dos mortos para um homem que respirava. O homem levantou, e agora querem julgar a moça.',
+    sinal: 'Um marinheiro muito vivo come arroz ao lado do próprio caixão. A aprendiz que o acordou espera sentada, de cabeça baixa. {1} lhe trouxe um bolo de peixe com geleia, e {2} lê o regulamento pela terceira vez.',
+    padrao: ['{2} acha a emenda falsa no regulamento de {ilha}, e a aprendiz sai livre. O ancião que escreveu a emenda pede licença de saúde.', ''],
+    melhor: ['O tribunal de {ilha} muda a regra: o sino agora também toca para quem volta. {3} pede o primeiro toque e dança.', 'paz'],
+    pior: ['A aprendiz de {ilha} perde a espada e a casa. Na mesma noite, onze colegas dela vão embora sem avisar.', 'shock:levante:4 heat:fac-mar:1'],
+    ajudar: ['Procurar quem viu o marinheiro respirar', 'Ancião não gosta de testemunha', 'dia', 'Uma lavadeira viu, um coveiro viu, um cachorro viu. {1} insiste em anotar o cachorro.'],
+    atrapalhar: ['Aceitar moedas do ancião para esvaziar a plateia', 'O homem que voltou conhece meio mundo', 'nome', 'A plateia some pela porta dos fundos. O marinheiro do caixão fica, mastigando, e olha.', 'paga'],
+    lucrar: ['Vender almofada e chá para quem veio ver', 'Tribunal tem hora para acabar', 'O julgamento se arrasta, e o chá também. {3} deve três xícaras.'],
+    assistir: ['Sentar atrás do caixão, onde sobrou lugar', 'O marinheiro oferece arroz. Está bom.']
+  }],
+  [4, 2, 'As espadas que não dormem', 'Grand Line', ['CAN-TOSHIRO-HITSUGAYA', 'CAN-RUKIA-KUCHIKI', 'ANT-04', 'CAN-RENJI-ABARAI'], {
+    boato: 'Estão vendendo espada barata em {ilha}. Corta que é uma beleza, e o dono não dorme mais.',
+    sinal: 'O cais está cheio de gente de olho aberto demais, cada um abraçado a uma espada nova. A água congelou em volta de uma gruta. {1} mede o gelo com o pé e diz que aquele frio não é dele.',
+    antes: ['O marinheiro que voltou do caixão contou onde fica a gruta.', 'Os onze que foram embora do norte estão entre os compradores.'],
+    padrao: ['{1} fecha a gruta de {ilha} com gelo novo por cima do velho, e {2} recolhe espada por espada. {3} foge com a fôrma. A cidade dorme dois dias seguidos.', 'heat:fac-mar:1'],
+    melhor: ['{3} é pego em {ilha} dormindo em cima da fôrma, vencido pelo próprio cansaço. {4} teve pena e trouxe um cobertor.', 'paz fora:ANT-04'],
+    pior: ['As espadas de {ilha} acordam antes dos donos. {1} segura a gruta sozinho e sai dela sem falar.', 'shock:ataque:6 ferido:CAN-TOSHIRO-HITSUGAYA'],
+    ajudar: ['Segurar a boca da gruta enquanto recolhem as lâminas', 'Quem não dorme há dias não sente dor', 'ferida', 'Um padeiro de olho vermelho acerta o bando e pede desculpa no mesmo fôlego. {4} o põe no ombro e leva para a cama.'],
+    atrapalhar: ['Avisar o vendedor que a patrulha vem aí', 'O vendedor não vai estar acordado para agradecer', 'nome', '{3} paga com uma das espadas. De noite, ela arranha a bainha.', 'paga'],
+    lucrar: ['Catar o metal frio que a maré deixa', 'Ferreiro honesto não compra', 'O metal queima de tão gelado. O ferreiro da vila cruza a rua para não olhar.'],
+    assistir: ['Vigiar o sono dos que já largaram a espada', 'Uma cidade roncando faz barulho de mar.']
+  }],
+  [4, 3, 'O gato que come registros', 'Grand Line', ['CAN-YORUICHI-SHIHOIN', 'CAN-KISUKE-URAHARA', 'CAN-RUKIA-KUCHIKI'], {
+    boato: 'O Governo quer anotar o nome de toda espada em {ilha}. Toda noite, some uma página do livro.',
+    sinal: 'Um agente de terno branco guarda um livro enorme com a cara de quem não dorme. No mastro acima dele, {1} lambe a pata em forma de gato. Tem um pedaço de papel no bigode.',
+    antes: ['Quem voltou a dormir depois da gruta espalha a história do gato rindo.', 'Depois da gruta, muita gente acha que o registro é até bom.'],
+    padrao: ['O livro de registro de {ilha} chega à capital só com a capa. Dentro, um bilhete assinado com uma pata. {2} jura, por carta, que não sabe de nada.', 'heat:fac-gov-cp:1'],
+    melhor: ['O último a guardar o livro de {ilha} entrega as páginas ao jornal: o registro servia para tomar espada de viúva. O Governo desiste e chama aquilo de teste.', 'paz heat:fac-gov-cp:1 people:fac-rev:1'],
+    pior: ['O registro de {ilha} fica pronto. {1} some dos telhados, e as espadas começam a sumir das casas.', 'shock:levante:4 people:fac-gov-cp:2 fora:CAN-YORUICHI-SHIHOIN'],
+    ajudar: ['Fazer barulho na baía na hora certa', 'O barulho tem o nome do bando', 'nome', 'Fogos, panela e uma briga combinada. Quando o agente volta, o livro está mais fino, e {1} ronrona.'],
+    atrapalhar: ['Contar ao agente que o gato fala', 'Ninguém corre mais que esse gato', 'ferida', 'O agente anota. No minuto seguinte, o bando está no chão e {1}, em pé, sacode a poeira das mãos.', 'paga'],
+    lucrar: ['Levar espada para fora da ilha, dentro de atum', 'Atum que tilinta chama atenção', 'O peixe mais caro da história da ilha. Chega fedendo e afiado.'],
+    assistir: ['Deitar no convés e vigiar o mastro', 'O gato pisca para o bando. Gato não pisca assim.']
+  }],
+  [4, 4, 'A lei mais velha do pátio', 'Novo Mundo', ['CAN-BYAKUYA-KUCHIKI', 'CAN-KENPACHI-ZARAKI', 'CAN-ICHIGO-KUROSAKI'], {
+    boato: 'Em {ilha}, um pescador pediu para consertar a espada do avô, e disseram que ferro de pobre não entra no pátio. Um rapaz de cabelo laranja sentou no portão e não sai.',
+    sinal: 'O pátio está fechado, e {3} está sentado bem no meio do portão, com uma espada enferrujada no colo que nem é dele. {2} assiste do muro, torcendo para alguém perder a paciência.',
+    antes: ['A história das páginas roubadas fez muita gente perguntar quem escreve as leis.', 'Com o registro pronto, os guardas têm lista de quem pode entrar.'],
+    padrao: ['No terceiro dia, {1} desce com o livro de leis de {ilha} e lê a primeira, mais velha que a casa dele: o pátio é de quem precisa. {2} derruba o muro assim mesmo, por tédio.', 'shock:batalha:3'],
+    melhor: ['O pátio de {ilha} abre para qualquer ferro. {1} segura o fole para o pescador, sem uma palavra e sem uma ruga na roupa.', 'paz'],
+    pior: ['A espada do avô é partida diante do portão de {ilha}. {3} levanta, e o que sobra do pátio leva meses para ser varrido.', 'shock:batalha:7 ferido:CAN-ICHIGO-KUROSAKI'],
+    ajudar: ['Sentar no portão também', 'Pedra fria e olhar pior', 'dia', '{3} chega para o lado e divide um bolinho. No segundo dia, já são quarenta sentados.'],
+    atrapalhar: ['Limpar o portão a pedido da guarda', 'O rapaz não está sozinho', 'ferida', 'O bando puxa, e {3} não sai do lugar. {2} pula do muro sorrindo, e a conversa acaba.', 'paga'],
+    lucrar: ['Consertar ferro no cais, do lado de fora', 'Remendo mal feito volta', 'A fila é longa. O pescador do portão espia, e não entra nela.'],
+    assistir: ['Escolher um bom lugar no muro', 'Três dias de um rapaz sentado. Ninguém arreda o pé.']
+  }],
+  [4, 5, 'A chamada dos afogados', 'Portal do Inferno', ['CAN-ICHIGO-KUROSAKI', 'CAN-TOSHIRO-HITSUGAYA', 'CAN-URYU-ISHIDA'], {
+    boato: 'Navios que afundaram há décadas voltaram a boiar perto de {ilha}. Não atacam. Esperam.',
+    sinal: 'Cascos podres fazem fila até o horizonte, e em cada convés tem gente em pé que não projeta sombra. {3} percebe primeiro: estão em formação, como marinheiro na hora da chamada.',
+    antes: ['O pescador do pátio veio, com a espada do avô inteira.', 'Os guerreiros do pátio vieram, cada um do seu lado do convés.'],
+    padrao: ['Passam duas noites lendo listas de bordo em {ilha}. Quem ouve o próprio nome desce em paz. Sobram os navios sem lista, e esses {1} e {2} acompanham um por um.', 'people:fac-mar:1'],
+    melhor: ['A última lista de {ilha} é lida ao amanhecer, e a baía fica vazia. {3} e os espadachins dividem o café, coisa que os avós deles não fariam.', 'paz'],
+    pior: ['Falta lista demais em {ilha}. Os que não ouvem o nome perdem a paciência, e o anel do Portal recua uma ilha.', 'shock:ataque:9 heat:fac-mar:1'],
+    ajudar: ['Emprestar voz e ler lista a noite toda', 'Alguns nomes o bando conhece', 'dia', 'A garganta some antes do escuro. Um rapaz sem sombra bate continência ao ouvir o dele.'],
+    atrapalhar: ['Subir num dos cascos e procurar cofre', 'A tripulação ainda está de serviço', 'casco', 'O cofre abre. Todos os rostos viram ao mesmo tempo, e alguma coisa segue o navio do bando até de manhã.'],
+    lucrar: ['Vender lista de bordo às famílias', 'Tem lista copiada de memória', 'As famílias pagam por uma linha de tinta. Uma mãe pede para ficar com a pena também.'],
+    assistir: ['Apagar as luzes do navio e tirar o chapéu', 'Os nomes atravessam a água. Um deles soa como o de alguém de casa.']
+  }],
+  [4, 6, 'A voz da cadeira', 'Inferno', ['CAN-SOSUKE-AIZEN', 'CAN-ICHIGO-KUROSAKI', 'CAN-BYAKUYA-KUCHIKI', 'CAN-KENPACHI-ZARAKI'], {
+    boato: 'Os guardas de uma prisão em {ilha} pedem para ficar no turno. Dizem que o preso é boa companhia.',
+    sinal: 'A cadeira tem correntes para um gigante e um homem de fala mansa. {1} pergunta ao guarda mais novo como vai a mãe dele. O guarda nunca falou da mãe. Uma das correntes já está no chão, dobrada com capricho.',
+    antes: ['Os afogados que foram em paz não respondem mais ao preso.', 'Alguém lá embaixo aprendeu a chamar afogado pelo nome.'],
+    padrao: ['{2} entra na cela de {ilha} de ouvido tapado, e {4} fala tanto que ninguém escuta o preso. A corrente volta ao lugar. Os guardas são trocados, e dois pedem para ficar.', 'heat:fac-gov:1'],
+    melhor: ['{3} manda os guardas de {ilha} para casa e põe um sino no lugar deles. O preso, pela primeira vez, não tem com quem conversar.', 'paz'],
+    pior: ['A cadeira de {ilha} segue ocupada, mas cinco guardas não sabem dizer por quem. {1} agradeceu a visita de todos pelo nome.', 'shock:ataque:9 heat:fac-gov:2 ferido:CAN-BYAKUYA-KUCHIKI'],
+    ajudar: ['Tapar os ouvidos com cera e carregar a corrente', 'A voz não precisa de ouvido', 'ferida', 'A corrente pesa como navio. No meio da sala, o bando ouve um conselho muito sensato e aperta o passo.'],
+    atrapalhar: ['Sentar e ouvir a proposta do preso', 'Ele já sabia que o bando vinha', 'nome', 'A proposta é justa, e isso assusta. Na saída, {3} olha para o capitão como se olha para uma porta aberta.'],
+    lucrar: ['Copiar o mapa das galerias da sala da guarda', 'O mapa tem a letra do preso', 'O mapa é perfeito. Perfeito demais para estar jogado na mesa.'],
+    assistir: ['Ficar no corredor, cantando alto', 'Canção de bebida serve. A voz do outro lado espera o refrão acabar, educada.']
+  }],
+
+  // Guildas de Caçadores
+  [5, 1, 'A porta sem placa', 'West Blue', ['CAN-LEORIO-PARADINIGHT', 'CAN-WING'], {
+    boato: 'Gente sem bagagem está chegando em {ilha} e perguntando por uma porta sem placa. Quem pergunta já perdeu a primeira prova.',
+    sinal: 'O cais está cheio de candidato fazendo cara de quem não é candidato. No meio do caminho, {1} largou a prova para enfaixar o pé de um estivador. Encostado na parede, {2} anota alguma coisa e sorri.',
+    padrao: ['A porta de {ilha} era a do estivador machucado: passa quem parou para ajudar. São poucos. A Marinha pede a lista de nomes e recebe um papel com desenho de peixe.', 'people:fac-hun:2'],
+    melhor: ['Os candidatos de {ilha} viram a noite ajudando no cais, e {2} aprova mais gente do que tinha licença para dar. Falta lata; servem tampinha.', 'paz people:fac-hun:4'],
+    pior: ['Alguém vendeu o segredo da porta de {ilha}. Metade da turma nova enfaixa pé de estivador por dinheiro, e a Marinha fica com a lista.', 'heat:fac-mar:1 people:fac-hun:-2'],
+    ajudar: ['Carregar machucado junto com o médico nervoso', 'Ele grita com quem ajuda errado', 'dia', '{1} reclama do nó, refaz o nó e depois paga uma rodada que não pode pagar.'],
+    atrapalhar: ['Vender a dica da porta a candidato rico', 'Examinador anda sem crachá', 'nome', 'O rapaz de anel paga em ouro. {2} fecha o caderninho com muito cuidado.', 'paga'],
+    lucrar: ['Abrir banca de atadura e água', 'Quem perde prova quer o dinheiro de volta', 'Vende tudo até o meio-dia. Metade dos clientes estava só treinando a queda.'],
+    assistir: ['Apostar em quem passa', 'O bando aposta no mais forte. Ganha uma avó de bengala.']
+  }],
+  [5, 2, 'O leilão do cofre vazio', 'Grand Line', ['CAN-KURAPIKA', 'CAN-FEITAN-PORTOR', 'CAN-HISOKA-MOROW'], {
+    boato: 'O maior leilão da Grand Line vai ser em {ilha}. Os convites são pretos, e ninguém quer ficar perto do cofre.',
+    sinal: 'O martelo desce, o cofre abre, e dentro só tem uma aranha de papel. Trezentas pessoas ricas se olham. As portas já foram trancadas. {1} não olha para o cofre: olha para as mãos de cada garçom.',
+    antes: ['Os novatos da porta sem placa servem as mesas e contam as saídas.', 'Os novatos que compraram a dica servem as mesas e contam os anéis.'],
+    padrao: ['O cofre de {ilha} estava vazio há três semanas. {1} troca silêncio por refém, e a sala esvazia um a um. {2} é o último garçom a tirar o avental.', 'shock:ataque:4 heat:fac-hun:1'],
+    melhor: ['As peças do leilão de {ilha} aparecem no fundo da cozinha, dentro de sacos de batata. {3} aplaude sozinho, decepcionado por não ter havido briga.', 'paz people:fac-hun:2'],
+    pior: ['Apagam as luzes em {ilha}. Quando acendem, faltam quarenta joias e três seguranças, e o seguro de carga sobe em toda a rota.', 'shock:ataque:7 people:fac-mn:3 ferido:CAN-KURAPIKA'],
+    ajudar: ['Abrir a porta da cozinha e tirar gente por ela', 'Tem garçom que não é garçom', 'ferida', 'Uma lâmina fina encontra o bando no corredor. Uma corrente chega antes da segunda, e {1} pede que não parem de andar.'],
+    atrapalhar: ['Aceitar moedas para trancar a saída dos fundos', 'Trezentos ricos têm trezentos advogados', 'nome', 'A chave gira. {2} pega a chave da mão do bando com dois dedos, como se estivesse suja.', 'paga'],
+    lucrar: ['Comprar joia barata de quem está com medo', 'Medo passa, recibo fica', 'Uma duquesa troca o colar por um lugar perto da janela.'],
+    assistir: ['Ficar no telhado, do lado da claraboia', '{3} já está lá, comendo amendoim. Oferece um. Melhor não.']
+  }],
+  [5, 3, 'A ilha das cartas dadas', 'Grand Line', ['CAN-GON-FREECSS', 'CAN-KILLUA-ZOLDYCK', 'CAN-BISCUIT-KRUEGER'], {
+    boato: 'Em {ilha} só se entra com carta de metal, e só se sai com o baralho completo. Tem gente lá dentro há anos.',
+    sinal: 'Na praia, uma quadrilha revista quem chega e fica com as cartas. {1} dá uma das dele a uma menina que perdeu a sua. {2} põe a mão na testa. A carta dada brilha e vira duas.',
+    antes: ['As joias do leilão pagaram barco para tirar gente da ilha.', 'O dinheiro do leilão comprou metade das cartas da praia.'],
+    padrao: ['Ninguém tinha pensado em dar as cartas. {1} dá todas, e as da quadrilha viram areia. O portão de {ilha} abre, e gente que não via o mar há anos senta e chora.', 'people:fac-hun:2'],
+    melhor: ['A praia inteira de {ilha} começa a dar carta para o vizinho. A quadrilha rema para casa, e {3} finge que foi ela quem ensinou.', 'paz people:fac-hun:3'],
+    pior: ['A quadrilha de {ilha} fecha a praia e cobra por saída. {1} e {2} saem a nado, com a menina nas costas.', 'shock:ataque:4 people:fac-mn:2'],
+    ajudar: ['Dar comida e lugar no barco a quem quer sair', 'São mais bocas que biscoito', 'comida', 'Um velho sobe a bordo com um baralho de uma carta só. É a carta de casa, e ele não quis trocar.'],
+    atrapalhar: ['Tomar carta de quem está cansado', 'Tem uma menina loira que não é menina', 'ferida', '{3} pede as cartas de volta com voz doce. O bando acorda na água.'],
+    lucrar: ['Alugar bote na saída', 'Quem saiu a nado lembra o preço', 'Fila de gente feliz e sem dinheiro. Um paga com uma carta em branco que esquenta à noite.'],
+    assistir: ['Jogar cartas comuns na praia do outro lado', 'O bando perde três partidas para um pescador que nunca quis entrar.']
+  }],
+  [5, 4, 'Os três dias do porteiro', 'Novo Mundo', ['CAN-SILVA-ZOLDYCK', 'CAN-KILLUA-ZOLDYCK', 'CAN-CHROLLO-LUCILFER'], {
+    boato: 'Os cinco portões da montanha de {ilha} estão abertos. O porteiro velho morreu, e lá é costume deixar aberto por três dias.',
+    sinal: 'Cinco portões do tamanho de navio, todos abertos. Uma fila de credores, inimigos e viúvas sobe o morro com flor na mão e faca na bota. {1} recebe um por um. Os cães não latem.',
+    antes: ['Gente que saiu da ilha das cartas veio agradecer ao porteiro, que deu abrigo a muitos.', 'A quadrilha da ilha das cartas também está na fila.'],
+    padrao: ['{2} volta para enterrar o porteiro de {ilha} e não fica para o jantar. {3} põe uma flor, risca uma dívida do livro e vai embora. No terceiro dia, os portões fecham.', 'heat:fac-mar:1'],
+    melhor: ['Em três dias, ninguém puxa faca em {ilha}. {1} manda gravar o nome do porteiro na pedra, do lado de fora, onde se lê do mar.', 'paz people:fac-hun:1'],
+    pior: ['A Marinha tenta entrar em {ilha} no segundo dia. Os cães latem uma vez. Do comboio volta um bote.', 'shock:batalha:7 heat:fac-mar:2'],
+    ajudar: ['Carregar o caixão junto com o neto da casa', 'Todo mundo na fila está olhando as costas do bando', 'dia', 'O caixão é leve. {2} conta baixinho que o velho o deixava fugir, e que errava o caminho de propósito para demorar.'],
+    atrapalhar: ['Aproveitar o portão aberto para ver os cofres', 'O portão abre para os dois lados', 'ferida', 'O corredor é comprido. {1} está no fim dele e nem precisa levantar da cadeira.'],
+    lucrar: ['Vender flor na subida', 'Enterro não é feira', 'As flores acabam. Um homem compra a última e pergunta se combina com sangue.'],
+    assistir: ['Tirar o chapéu e ficar no pé do morro', 'De longe a fila parece procissão. De perto também.']
+  }],
+  [5, 5, 'O arquipélago sem pássaros', 'Novo Mundo', ['CAN-ISAAC-NETERO', 'CAN-BISCUIT-KRUEGER', 'CAN-GON-FREECSS'], {
+    boato: 'Faz dias que nenhum pássaro passa por {ilha}. Uma praga come madeira de noite e vai atrás de barulho.',
+    sinal: 'A vila anda descalça e fala por gesto. Os cascos têm furos do tamanho de moeda, e alguma coisa rói debaixo do trapiche. {1} põe um sino debaixo do braço e pergunta, por mímica, qual é a pedra mais longe.',
+    antes: ['Vieram botes de gente que passou pela montanha dos portões.', 'Sem os navios que se perderam na montanha, faltam cascos inteiros.'],
+    padrao: ['{1} rema até uma pedra fora de {ilha} e toca o sino por dez noites. A praga inteira vai atrás do som. Quando o sino para, a praga acabou, e a pedra está vazia.', 'fora:CAN-ISAAC-NETERO shock:ataque:4'],
+    melhor: ['Os caçadores revezam o sino na pedra de {ilha}, e {1} volta no décimo dia, magro, pedindo sopa. A praga fica no fundo.', 'paz people:fac-hun:3'],
+    pior: ['Um canhão assustado dispara em {ilha}. A praga acha dois portos numa noite só.', 'shock:ataque:9 fora:CAN-ISAAC-NETERO people:fac-hun:-3'],
+    ajudar: ['Tirar as famílias em silêncio, de remo enrolado', 'Um bebê a bordo', 'casco', 'O casco range, e o fundo responde. {2} canta sem voz para o bebê até a boia de fora.'],
+    atrapalhar: ['Furar a quarentena atrás de casca da praga', 'O bicho vem junto', 'casco', 'A casca brilha como laca. Na segunda noite, o porão do bando também rói.', 'paga'],
+    lucrar: ['Alugar o casco reforçado do navio', 'Cobrar de quem não pode gritar', 'Fecham preço nos dedos. Uma mulher mostra as mãos vazias, e o bando finge não entender o gesto.'],
+    assistir: ['Ancorar longe e escutar o sino', 'O sino toca certo por nove noites. Na décima, devagar.']
+  }],
+  [5, 6, 'A fila da cadeira vazia', 'Novo Mundo', ['CAN-GING-FREECSS', 'CAN-LEORIO-PARADINIGHT', 'CAN-CHROLLO-LUCILFER'], {
+    at: 'NM-401',
+    boato: 'As guildas vão escolher quem senta na cadeira vazia, e a fila para votar já dá a volta em {ilha}.',
+    sinal: 'A fila do voto dá três voltas no cais. {2} montou uma mesa no meio dela e atende de graça quem está em pé desde ontem. Três candidatos discursam. Ninguém está olhando para eles.',
+    antes: ['O velho do sino veio votar e não quis cadeira.', 'O sino da pedra está pendurado em cima da cadeira vazia.'],
+    padrao: ['As guildas de {ilha} votam no homem da mesa no meio da fila, e {2} quase desmaia. {1} acha um jeito de ele não precisar aceitar, e sobra uma presidência honesta e sem graça.', 'people:fac-hun:3'],
+    melhor: ['{1} abre a contabilidade dos candidatos no telão de vela de {ilha}. Dois saem pela janela, e a guilda vota rindo.', 'paz people:fac-hun:5'],
+    pior: ['As urnas de {ilha} saem cheias antes de a fila andar. Agora licença de caçador tem preço, e o preço está na porta.', 'shock:levante:5 people:fac-mn:3 people:fac-hun:-4'],
+    ajudar: ['Sentar em cima da urna até a contagem', 'Tem gente paga para derrubar cadeira', 'ferida', 'Derrubam o bando duas vezes. A urna, nenhuma. {2} dá ponto na sobrancelha do capitão sem parar de falar.'],
+    atrapalhar: ['Contar no salão o que cada candidato esconde', 'Um deles esconde bem', 'nome', 'O salão ferve. {3}, no fundo, fecha o livro que estava lendo para escutar melhor.', 'paga'],
+    lucrar: ['Alugar rede e travesseiro para a fila', 'A fila também vota em quem cobra caro', 'As redes do bando dão a volta no cais. Pela manhã, faltam dois travesseiros e sobra um bebê, que logo é buscado.'],
+    assistir: ['Entrar na fila só para ouvir as histórias', 'Quatro horas, onze histórias, nenhuma igual sobre o velho da cadeira.']
+  }],
+
+  // Serras da Respiração
+  [6, 1, 'O teleférico da madrugada', 'South Blue', ['CAN-TANJIRO-KAMADO', 'CAN-NEZUKO-KAMADO', 'CAN-ZENITSU-AGATSUMA', 'CAN-GIYU-TOMIOKA'], {
+    boato: 'Os cabos que descem madeira da serra de {ilha} andam sozinhos de madrugada. Lenhador que sobe não desce.',
+    sinal: 'Um cesto de madeira desce a serra vazio, balançando, com uma bota dentro. {1} cheira o vento e aponta o terceiro poste. Uma moça com um bambu na boca, {2}, já está subindo pelo cabo.',
+    padrao: ['A coisa que usava os cabos de {ilha} fica presa no próprio cesto até o sol subir. {3} fez metade do serviço dormindo. Os lenhadores descem a pé, contando os dedos.', 'paz'],
+    melhor: ['{2} acha os lenhadores de {ilha} vivos numa casa de cabos e os traz no colo, dois por vez. {4} assiste e embainha a espada sem comentar.', 'paz'],
+    pior: ['Os cabos de {ilha} chegam até o cais, e a coisa desce junto. A serraria queima até de manhã.', 'shock:ataque:5'],
+    ajudar: ['Subir a serra e cortar os cabos do meio', 'O cabo corta de volta', 'ferida', 'O cabo estala como chicote. {1} pergunta três vezes se está doendo e oferece bolinho de arroz.'],
+    atrapalhar: ['Dizer que na serra não tem ninguém', 'Lenhador tem família', 'nome', 'O encarregado paga para ninguém parar a serraria. De noite, os cestos descem cheios de outra coisa.', 'paga'],
+    lucrar: ['Vender madeira guardada pelo dobro', 'Vila de lenhador sabe quanto vale tora', 'Compram, porque precisam. Um menino conta as toras em voz alta.'],
+    assistir: ['Ficar de guarda no cais, com lampião', 'Lá em cima, um raio cai de céu limpo. Depois outro. O vento traz um choro e um ronco.']
+  }],
+  [6, 2, 'A balsa do sono bom', 'Grand Line', ['CAN-KYOJURO-RENGOKU', 'CAN-INOSUKE-HASHIBIRA', 'CAN-AKAZA'], {
+    boato: 'A balsa noturna que chega em {ilha} é tão confortável que ninguém quer desembarcar. Alguns não desembarcam mesmo.',
+    sinal: 'A balsa atraca, e ninguém se levanta. O óleo dos lampiões cheira a mel. No corredor, {1} acende um fogareiro, frita alho e canta alto e mal, e um passageiro abre o olho.',
+    antes: ['Os lenhadores salvos da serra mandaram carvão para o fogareiro.', 'Faltou madeira para consertar a balsa, e ela vai atracar torta.'],
+    padrao: ['Cheiro de comida e cantoria acordam a balsa de {ilha}, fileira por fileira. No trapiche, {3} esperava por {1}. O sol chega antes do fim da conversa, e {1} fica de pé, sangrando e contente.', 'ferido:CAN-KYOJURO-RENGOKU'],
+    melhor: ['Todos os passageiros de {ilha} saem andando e com fome. {2} joga os lampiões no mar, e {3} encontra o trapiche cheio de gente acordada e luz demais.', 'paz'],
+    pior: ['A balsa de {ilha} vira com metade dos passageiros sonhando. Quem acordou nada com quem não acordou.', 'shock:ataque:6 ferido:CAN-KYOJURO-RENGOKU'],
+    ajudar: ['Levar a despensa do navio e acender mais fogo', 'O cheiro de mel também pega no bando', 'comida', 'O cozinheiro cochila de pé e acorda com um tapa de {2}. Setenta tigelas depois, a balsa faz fila.'],
+    atrapalhar: ['Revistar as malas de quem dorme', 'Um deles não está dormindo', 'nome', 'Três relógios e uma carta de amor. {1} vê e pergunta, sem baixar a voz, se aquilo é o que o bando queria ser.'],
+    lucrar: ['Cobrar pelos botes de desembarque', 'Gente acordada faz conta', 'Pagam bocejando. No segundo bocejo, já estão com raiva.'],
+    assistir: ['Esperar o sol no trapiche vizinho', 'Alguém canta desafinado a noite toda. De manhã, faz falta.']
+  }],
+  [6, 3, 'A casa que compra vozes', 'Grand Line', ['CAN-TENGEN-UZUI', 'CAN-SHINOBU-KOCHO', 'CAN-KANAO-TSUYURI'], {
+    boato: 'Uma casa de música em {ilha} paga bem por cantor novo. Os cantores velhos não aparecem para contar.',
+    sinal: 'A rua das lanternas toca a mesma música em todas as janelas, na mesma voz. {1} odeia o arranjo e já prometeu fogos melhores para a noite. {2} prova o chá da casa, sorri e joga o resto na planta. A planta murcha.',
+    antes: ['Os passageiros da balsa reconheceram o cheiro de mel e avisaram.', 'Com a balsa perdida, vieram poucos.'],
+    padrao: ['{1} estoura todos os fogos do festival de {ilha} de uma vez, e por um minuto é meio-dia. A dona da casa de música não aguenta a luz. A rua toda precisa de telhado novo.', 'shock:ataque:4 ferido:CAN-TENGEN-UZUI'],
+    melhor: ['{3} acha as vozes de {ilha} guardadas em potes e abre um por um. A rua inteira volta a desafinar, cada janela do seu jeito.', 'paz'],
+    pior: ['A casa de música de {ilha} fecha as portas e reabre na ilha ao lado. A música é a mesma, com vozes novas.', 'shock:ataque:5'],
+    ajudar: ['Carregar os fogos telhado acima', 'Pólvora, telhado velho e lanterna acesa', 'ferida', 'Um estopim curto demais leva a sobrancelha de alguém. {1} chama aquilo de estilo.'],
+    atrapalhar: ['Avisar a casa que tem gente fazendo pergunta', 'A dona gosta da voz do capitão', 'nome', 'Pagam em moeda perfumada. O perfume não sai da mão.', 'paga'],
+    lucrar: ['Comprar os móveis das casas que vão queimar', 'Dono que volta reconhece a cadeira', 'O porão vira sala de visita. O piano ocupa o lugar da água.'],
+    assistir: ['Pagar uma mesa e ouvir a música até o fim', 'A música não tem fim. O bando sai no terceiro refrão igual.']
+  }],
+  [6, 4, 'A forja debaixo d\'água', 'South Blue', ['CAN-HOTARU-HAGANEZUKA', 'NPC-005', 'CAN-MUICHIRO-TOKITO'], {
+    at: 'SB-351',
+    boato: 'Alguém está abrindo as comportas de {ilha} de noite. Querem apagar a forja, que não apaga há cem anos.',
+    sinal: 'A água já cobre o primeiro degrau da oficina. {1} afia uma lâmina de cócoras em cima da bancada e não ouve ninguém. {2} passa balde e xinga. Na porta, {3} olha a água como quem tenta lembrar um nome.',
+    antes: ['Os músicos da rua das lanternas vieram fazer barulho para manter todo mundo acordado.', 'Desde a rua das lanternas, ninguém dorme direito na serra.'],
+    padrao: ['A forja de {ilha} fica acesa em cima de uma jangada, com a oficina inundada em volta. {3} segura a comporta, e {1} termina a lâmina sem saber que houve ataque.', 'shock:ataque:3 ferido:CAN-MUICHIRO-TOKITO'],
+    melhor: ['A comporta de {ilha} fecha antes do segundo degrau. {2} serve cachaça a todo mundo e gelo a quem levou martelada.', 'paz'],
+    pior: ['A forja de {ilha} apaga. Reacendem no dia seguinte, com fogo emprestado, mas os velhos dizem que não é o mesmo.', 'shock:ataque:7'],
+    ajudar: ['Entrar na fila do balde', 'A noite é comprida, e a água é fria', 'dia', '{2} aprende o nome de todo mundo do bando e usa todos para xingar.'],
+    atrapalhar: ['Contar onde fica a segunda comporta', 'Ferreiro marca tudo que faz, até cobrança', 'nome', 'A água sobe calada. {1} levanta os olhos da lâmina pela primeira vez, e era melhor que não levantasse.', 'paga'],
+    lucrar: ['Comprar aço antes que falte', 'O vendedor sabe por que está vendendo', 'O bando sai com vinte barras e um olhar nas costas.'],
+    assistir: ['Tocar o sino do cais de hora em hora', 'Do sino dá para ver uma luzinha boiando no meio da água preta.']
+  }],
+  [6, 5, 'Pedras morro acima', 'Grand Line', ['CAN-GYOMEI-HIMEJIMA', 'CAN-GIYU-TOMIOKA', 'CAN-SHINOBU-KOCHO'], {
+    boato: 'Um gigante cego está ensinando quem quiser a empurrar pedra morro acima em {ilha}. Já tem trezentos empurrando.',
+    sinal: 'Trezentas pessoas empurram pedra ladeira acima, e metade desce de costas. {1} reza no alto e chora de orgulho. {2} parou para explicar alguma coisa a um novato e, depois de um minuto, desistiu.',
+    antes: ['A forja da jangada mandou picareta para todo mundo.', 'Falta ferramenta desde que a forja apagou.'],
+    padrao: ['No fim do mês, as trezentas pedras estão no alto do morro de {ilha}. Lá de cima dá para ver, longe, uma nuvem que não se mexe. Agora sabem para onde ir.', 'paz'],
+    melhor: ['Capitães de três bandeiras empurram pedra em {ilha} e, no alto, oferecem navio. {3} trata as bolhas de todos e guarda a conta.', 'paz'],
+    pior: ['Alguém envenena o poço do acampamento de {ilha}. {3} salva quase todos e fica acordada sete noites.', 'shock:ataque:4 ferido:CAN-SHINOBU-KOCHO'],
+    ajudar: ['Escolher uma pedra e empurrar', 'A pedra não liga para a fama do bando', 'dia', 'A pedra desce duas vezes. Na terceira, {2} encosta o ombro do lado e não diz nada. Sobe.'],
+    atrapalhar: ['Furar os botes do acampamento', 'Trezentas pessoas fortes e a pé', 'nome', 'Os botes afundam um a um. {1} vira o rosto para o cais, e o bando sente o olhar de quem não enxerga.', 'paga'],
+    lucrar: ['Vender pomada e almoço no pé do morro', 'O gigante ouve moeda cair de longe', 'Vende muito. Quem mais compra é quem mais agradece, e isso incomoda.'],
+    assistir: ['Sentar na sombra com os que já desistiram', 'Até o meio da tarde, a metade da sombra levantou e voltou para a pedra.']
+  }],
+  [6, 6, 'A nuvem parada', 'Novo Mundo', ['CAN-MUZAN-KIBUTSUJI', 'CAN-GYOMEI-HIMEJIMA', 'CAN-GIYU-TOMIOKA', 'CAN-SHINOBU-KOCHO'], {
+    boato: 'Tem uma nuvem em cima de {ilha} que não se mexe há um mês. Não é nuvem. São chaminés.',
+    sinal: 'Cem chaminés sopram cinza sem parar, e debaixo dela é noite ao meio-dia. {2} derruba a primeira com o ombro. Um fio de sol cai no pátio, e alguém lá dentro fecha uma janela depressa.',
+    antes: ['Os trezentos do morro vieram todos, com ombro de pedra.', 'Vieram poucos do morro: o veneno do poço ainda pesa.'],
+    padrao: ['Chaminé por chaminé, o céu de {ilha} abre. {1} foge pelo porão antes que a luz chegue ao trono. As noites do mundo ficam mais curtas, e {3} conta quem voltou.', 'fora:CAN-MUZAN-KIBUTSUJI shock:batalha:6 ferido:CAN-GIYU-TOMIOKA'],
+    melhor: ['O vento muda, a última chaminé cai, e o sol de {ilha} bate em cheio no trono. {1} não chega ao porão com o corpo inteiro. Todos os que subiram o morro descem juntos.', 'paz fora:CAN-MUZAN-KIBUTSUJI'],
+    pior: ['A cinza de {ilha} fecha de novo no meio da batalha. Tocam a retirada, e a noite segue o último barco por três dias.', 'shock:batalha:9 ferido:CAN-GYOMEI-HIMEJIMA ferido:CAN-SHINOBU-KOCHO'],
+    ajudar: ['Mirar os canhões do navio nas chaminés', 'O que está lá dentro também mira', 'casco', 'A quinta chaminé cai em cima da sexta. Uma mão comprida demais arranca um pedaço da amurada e solta quando a luz encosta.'],
+    atrapalhar: ['Dar ao homem da janela a hora do ataque', 'Ele não gosta de dever a ninguém', 'nome', '{1} agradece com modos perfeitos. Só depois o bando repara que ele não piscou nenhuma vez.', 'paga'],
+    lucrar: ['Pescar no entulho o que as chaminés escondiam', 'Cinza quente e parede solta', 'Prata, louça e um calendário com todos os dias riscados.'],
+    assistir: ['Contar as chaminés do convés', 'Noventa e nove. Noventa e oito. O bando grita os números sem combinar.']
+  }],
+
+  // Ilhas-Templo de Ki
+  [7, 1, 'O sino que ninguém tocou', 'East Blue', ['CAN-MR-SATAN', 'CAN-VIDEL', 'CAN-YAMCHA', 'CAN-BULMA'], {
+    boato: 'O torneio do sino vai lotar {ilha}. O campeão prometeu tocar o sino com um soco, sem encostar.',
+    sinal: '{1} acena para a multidão e olha o sino como quem deve dinheiro a ele. {4} montou uma barraca de cápsulas ao lado. {2} repara que dois ajudantes carregam o cofre para o lado errado.',
+    padrao: ['No soco do campeão de {ilha}, o sino toca. Foi o cofre, caindo do telhado em cima dele com dois ladrões. {2} e {3} descem logo atrás, e {1} agradece os aplausos.', 'paz'],
+    melhor: ['{1} vê os ladrões de {ilha}, treme, e entra na frente do cofre assim mesmo. Leva um soco de verdade e fica em pé. O sino toca a noite toda.', 'paz'],
+    pior: ['O sino de {ilha} não toca, e o cofre some com as cápsulas de {4} dentro. O torneio devolve o ingresso em prestação.', 'shock:ataque:3'],
+    ajudar: ['Vigiar o cofre com a filha do campeão', 'Os ladrões também treinaram', 'ferida', 'O primeiro soco é do ladrão. O segundo é de {2}, e não tem terceiro.'],
+    atrapalhar: ['Trocar a chave das lutas por dinheiro', 'Apostador perde o bom humor primeiro', 'nome', 'O padeiro cai na chave do gigante. O gigante pede desculpa antes.', 'paga'],
+    lucrar: ['Vender espetinho na arquibancada', 'Torcida com fome não espera troco', 'O campeão compra doze e pede para dizer que foram vinte.'],
+    assistir: ['Gritar o nome do campeão com a multidão', 'É ridículo e é ótimo. O bando sai rouco.']
+  }],
+  [7, 2, 'O pedágio de ferro', 'Grand Line', ['CAN-KURIRIN', 'CAN-TENSHINHAN'], {
+    boato: 'Um forte que boia parou na entrada de {ilha} e cobra pedágio em máquina. Já levou até moedor de café.',
+    sinal: 'O forte tem fita vermelha em cada canhão e um funil no convés, por onde some o que cobram. {1} conta as rodas dentadas do casco. {2} conta os homens que parecem não querer estar ali. São a maioria.',
+    antes: ['O dinheiro do torneio pagou barco para os templos.', 'Uma das cápsulas roubadas no torneio move o forte.'],
+    padrao: ['{2} fecha os canhões do forte de {ilha} pelo lado de fora, e {1} entra pelo funil. A tripulação larga o serviço no mesmo instante. O inventor foge numa boia.', 'paz'],
+    melhor: ['A tripulação do forte de {ilha} encalha ele de propósito e devolve cada máquina. O moedor de café volta funcionando melhor.', 'paz'],
+    pior: ['O forte de fitas vermelhas entra em {ilha} e vira prefeitura. Conserto agora paga pedágio.', 'shock:conquista:5 people:fac-mn:2'],
+    ajudar: ['Passar com o navio debaixo dos canhões para distrair', 'Canhão distraído ainda atira', 'casco', 'Três tiros, dois na água. {1} grita obrigado de dentro do funil, com eco.'],
+    atrapalhar: ['Vender peça ao forte', 'Peça boa vira canhão bom', 'nome', 'O inventor paga e elogia a rosca do parafuso por tempo demais.', 'paga'],
+    lucrar: ['Pescar sucata em volta do forte', 'Sucata com dono', 'Um relógio, meia bicicleta e uma máquina que ninguém sabe para que serve e que apita.'],
+    assistir: ['Fazer fila no pedágio e ver no que dá', 'A mulher da frente paga com um moinho. O funil engasga.']
+  }],
+  [7, 3, 'A torre sem sino', 'Ilhas do Céu', ['CAN-PICCOLO', 'NPC-014'], {
+    boato: 'O sino da torre mais alta de {ilha} parou. Sem ele, ninguém sabe quando a nuvem afina.',
+    sinal: 'As crianças da nuvem andam amarradas por corda, porque o chão some sem aviso. {1} está sentado no ar, de olho fechado, e fala onde pisar. {2} marca com giz. Uma frota de velas pretas espera o chão sumir de vez.',
+    antes: ['As máquinas devolvidas pelo forte puxam a corda das crianças.', 'As velas pretas trazem canhão de fita vermelha.'],
+    padrao: ['{1} serve de sino para {ilha} por sete dias e não dorme. A frota de velas pretas escolhe a hora errada e cai pela própria nuvem que esperava.', ''],
+    melhor: ['{2} acha o sino de {ilha} no porão das velas pretas, embrulhado em lã. Quando ele toca, a nuvem inteira fica firme, e as crianças largam a corda.', 'paz'],
+    pior: ['As velas pretas ficam com o mirante de {ilha} e vendem o aviso de onde pisar.', 'shock:conquista:6'],
+    ajudar: ['Segurar corda de criança na nuvem fina', 'O chão também some debaixo do bando', 'ferida', 'O joelho encontra a borda de pedra. A menina puxa o capitão de volta, muito séria, como se fosse o contrário.'],
+    atrapalhar: ['Mostrar às velas pretas a corrente que sobe', 'De nuvem se cai por muito tempo', 'nome', 'O dono da frota paga em pena rara. {1} abre um olho, só um.', 'paga'],
+    lucrar: ['Subir água doce e cobrar por andar', 'Andar alto, sede alta', 'No terceiro andar o preço dobra. No quinto, uma velha desce para discutir.'],
+    assistir: ['Ficar na beira e escutar o vento', 'O vento não toca hora nenhuma. É isso que assusta quem mora aqui.']
+  }],
+  [7, 4, 'Os que vieram cobrar um rei', 'Novo Mundo', ['CAN-VEGETA', 'CAN-GOKU', 'CAN-GOHAN'], {
+    boato: 'Três guerreiros velhos desceram em {ilha} perguntando por um príncipe. Trouxeram uma coroa e um mapa de ilhas para tomar.',
+    sinal: 'Uma coroa amassada está em cima da mesa da taverna, e três homens grandes demais esperam em volta. {1} entra, olha a coroa e pede água. {2} pergunta se eles aceitam lutar depois do almoço.',
+    antes: ['As crianças da nuvem avisaram do céu que eles vinham.', 'As velas pretas mostraram o caminho aos três.'],
+    padrao: ['{1} leva os três para bem longe da costa de {ilha} e devolve a coroa um por um. O mar demora dois dias para se acalmar. Os três ficam de guarda num farol, por ordem dele.', 'shock:batalha:4'],
+    melhor: ['{3} faz os três velhos de {ilha} contarem como era a ilha deles. A história leva a noite inteira. De manhã, ninguém lembra do mapa.', 'paz'],
+    pior: ['Um dos três perde a paciência antes de sair de {ilha}. A praia da frente agora é uma baía.', 'shock:batalha:8 ferido:CAN-GOHAN'],
+    ajudar: ['Tirar os pescadores da costa antes da briga', 'A primeira onda não espera', 'casco', 'A onda levanta o navio acima dos telhados e o põe de volta quase no lugar.'],
+    atrapalhar: ['Dizer aos três que o príncipe amoleceu', 'O príncipe tem bom ouvido', 'ferida', 'A mesa racha no meio. {1} não encosta no bando. Nem precisa.'],
+    lucrar: ['Levar curioso para ver de perto', 'Perto é muito perto', 'Vinte passageiros vão. Dezenove desistem na primeira luz.'],
+    assistir: ['Contar os clarões do convés', 'O som chega sempre depois. Na taverna, a coroa rola até a parede.']
+  }],
+  [7, 5, 'O farol que cansa', 'Novo Mundo', ['CAN-GOHAN', 'CAN-PICCOLO', 'CAN-KURIRIN'], {
+    boato: 'O farol novo de {ilha} é tão bonito que a vila dorme de luz acesa. Faz dias que ninguém levanta cedo. Nem tarde.',
+    sinal: 'O feixe do farol passa, e os joelhos do bando dobram um pouco. A vila inteira cochila sentada na soleira das portas. {3} está de óculos escuros e pede para ninguém olhar direto. {1} já subiu metade da escada, devagar demais para ele.',
+    antes: ['Os três guerreiros velhos do outro farol mandaram avisar.', 'Os pescadores da baía nova vieram para cá, e agora dormem.'],
+    padrao: ['{1} sobe o farol de {ilha} contra a luz e chega ao topo de gatinhas. Apaga a lâmpada com um grito que quebra todos os vidros da vila. O inventor da boia não está em casa.', 'shock:ataque:4 ferido:CAN-GOHAN'],
+    melhor: ['{2} vira o espelho do farol de {ilha} para dentro, e a máquina devolve o que tomou. A vila acorda com vontade de dançar.', 'paz'],
+    pior: ['O farol de {ilha} gira mais rápido e vai embora: era um navio. A vila acorda uma semana depois.', 'shock:ataque:7'],
+    ajudar: ['Carregar a vila para o lado de trás do morro', 'O farol passa a cada minuto', 'dia', 'Um corpo por volta. Depois de quarenta, o bando também senta na soleira, e {3} os puxa pela gola.'],
+    atrapalhar: ['Tirar uma peça do farol para vender', 'A peça ainda está puxando', 'ferida', 'A peça vem quente. A mão do capitão envelhece um minuto inteiro e volta.', 'paga'],
+    lucrar: ['Vender café forte na praia', 'Quem dorme não paga', 'Quem prova o café paga três. Depois dorme em cima do balcão.'],
+    assistir: ['Fechar as cortinas e contar o tempo do feixe', 'A luz passa por baixo da porta. O bando boceja sem sono.']
+  }],
+  [7, 6, 'O dia em que o mar prendeu o ar', 'Novo Mundo', ['CAN-GOKU', 'CAN-VEGETA', 'CAN-MR-SATAN', 'CAN-PICCOLO'], {
+    boato: 'Os templos pedem que todo mundo esteja na praia de {ilha} ao meio-dia, de mão dada com quem estiver do lado.',
+    sinal: 'O mar recuou até onde a vista alcança e ficou lá, parado, como quem enche o peito. {1} ensina a multidão a respirar junto. {2} acha aquilo uma bobagem e está na primeira fila. {3}, de megafone, convence os que iam fugir.',
+    antes: ['A vila que dormiu no farol chegou primeiro, descansada.', 'O farol roubado está lá no fundo, puxando.'],
+    padrao: ['Ao meio-dia, dez portos respiram junto com {ilha}, e a onda desce devagar, da altura de um joelho. {1} e {2} seguravam o meio dela, um de cada lado, reclamando um do outro.', 'paz'],
+    melhor: ['A onda de {ilha} se deita na areia como cachorro. {3} chora no megafone. Durante uma semana, estranhos se cumprimentam na rua.', 'paz'],
+    pior: ['Meia praia larga a mão do vizinho e corre. A onda entra em {ilha} pela falha, e {4} segura sozinho o que dá.', 'shock:ataque:9 ferido:CAN-PICCOLO'],
+    ajudar: ['Dar a mão e respirar com todo mundo', 'Dá um cansaço que não é do corpo', 'dia', 'A mão da esquerda é de um marinheiro da Marinha. Ninguém solta.'],
+    atrapalhar: ['Espalhar que é golpe dos templos', 'O mar não lê panfleto', 'nome', 'Uma ponta da praia esvazia. {2} olha a falha na fila, depois para o bando, e não diz nada.', 'paga'],
+    lucrar: ['Vender lugar no morro mais alto', 'Do morro se vê quem ficou embaixo', 'O morro lota. Ninguém lá em cima conversa.'],
+    assistir: ['Subir no mastro e olhar o fundo do mar', 'Navios velhos, uma cidade, uma estrada. Depois a água volta e guarda tudo.']
+  }],
+
+  // Fortalezas do Ferro Negro
+  [8, 1, 'O cozinheiro do forte de gelo', 'North Blue', ['CAN-CASCA', 'CAN-JUDEAU', 'CAN-PIPPIN', 'CAN-RICKERT'], {
+    boato: 'Mercenários de bandeira branca cercam o forte de {ilha}. Lá dentro acabou a carne; aqui fora está acabando a paciência.',
+    sinal: 'O forte tem gelo até na bandeira. {1} estuda a muralha há dias. {2} aponta outra coisa: um homem de avental que toda noite joga um balde vazio pela janela da cozinha. {3} escuta a parede. Lá dentro, crianças tossem.',
+    padrao: ['O cozinheiro do forte de {ilha} abre a porta da cozinha em troca de sopa para as crianças. A bandeira branca sobe sem escalada. O senhor do forte é achado na adega.', 'paz'],
+    melhor: ['{4} constrói um guincho que sobe panela em vez de escada, e o forte de {ilha} se rende pelo cheiro. Os dois lados jantam no pátio.', 'paz'],
+    pior: ['A Rede do Lacre fura o cerco de {ilha} com pólvora e sem comida. O cerco vira inverno.', 'shock:guerra:6 people:fac-mn:2'],
+    ajudar: ['Levar comida até a janela da cozinha', 'Os dois lados atiram em vulto', 'comida', 'O balde desce, sobe cheio e desce com um bilhete: obrigado, mais sal. {2} ri até cair na neve.'],
+    atrapalhar: ['Vender pólvora ao forte', 'O estilhaço não sabe quem vendeu', 'nome', 'Pagam com prata da igreja. De noite, um tiro acerta a tenda dos feridos.', 'paga'],
+    lucrar: ['Vender lenha dos dois lados do muro', 'Lenha marcada conta a história', 'Os dois lados se aquecem com a mesma árvore. {1} repara no corte igual.'],
+    assistir: ['Acender uma fogueira a meio caminho', 'Primeiro vem um soldado. Depois vem outro, do outro lado. Ninguém pergunta.']
+  }],
+  [8, 2, 'A cadeira que ficou vazia', 'North Blue', ['CAN-GUTS', 'CAN-GRIFFITH', 'CAN-CASCA', 'CAN-GODOT'], {
+    boato: 'O melhor espadachim da bandeira branca pediu as contas em {ilha}. O chefe dele não respondeu nada, e isso assustou a tropa.',
+    sinal: 'O banquete continua, mas ninguém olha para a cadeira vazia. {1} está na porta com a trouxa nas costas. {2} não se levantou. {3} olha de um para o outro, e a sopa esfria.',
+    antes: ['A tropa ainda conta a história da sopa do forte.', 'A tropa ainda tem frio daquele cerco.'],
+    padrao: ['{1} sai de {ilha} com a neve nos joelhos e não olha para trás. {2} assina no mesmo dia um contrato que não leu, e a bandeira branca passa a dever a gente perigosa.', 'heat:fac-mar:1'],
+    melhor: ['{3} levanta, leva a trouxa de {1} até o barco e volta para o seu lugar. Em {ilha}, a bandeira branca aprende a marchar com uma cadeira vazia.', 'paz'],
+    pior: ['A Marinha de {ilha} aproveita o silêncio e cerca o banquete. Metade da tropa dorme na cadeia.', 'shock:batalha:5 heat:fac-mar:1 fora:CAN-GRIFFITH'],
+    ajudar: ['Dar carona a quem quiser ir embora em paz', 'Os cobradores contam cabeças', 'casco', 'Onze soldados e um cachorro. {4} aparece no trapiche com uma espada embrulhada e manda entregar ao rapaz grande, quando ele merecer.'],
+    atrapalhar: ['Contar a um oficial onde é o banquete', '{3} não esquece rosto', 'nome', 'O oficial paga por prato na mesa. Eram sessenta pratos.', 'paga'],
+    lucrar: ['Comprar as armas de quem vai largar a vida', 'Arma barata tem história', 'Trinta espadas e trinta motivos. O bando não consegue não ouvir.'],
+    assistir: ['Ficar na taverna de {4}', 'O velho martela sem parar. O ferro fica cada vez maior, e ele não diz para quem é.']
+  }],
+  [8, 3, 'Três noites sem lume', 'Grand Line', ['CAN-GUTS', 'CAN-SERPICO'], {
+    boato: 'Em {ilha}, acender vela virou crime. Alguma coisa no mar vem atrás da luz.',
+    sinal: 'O porto inteiro está no escuro, e uma mãe tapa a boca do filho que tem medo dele. Na praia, {1} acende uma fogueira do tamanho de uma casa, bem longe de todos, e senta para esperar. {2} corta o vento para a fumaça não entrar na vila.',
+    antes: ['Os que saíram do banquete em paz moram aqui agora.', 'Os que fugiram do banquete trouxeram a coisa atrás.'],
+    padrao: ['Por três noites, o que vinha para {ilha} vai para a fogueira de {1}. Na quarta manhã, a maré leva embora o que sobrou. Ninguém pergunta o que era. Ele também não diz.', 'ferido:CAN-GUTS'],
+    melhor: ['A vila de {ilha} acende tochas no morro, na terceira noite, para a coisa não saber qual luz seguir. {1} dorme sentado, pela primeira vez em semanas.', 'paz'],
+    pior: ['Alguém acende uma vela para um doente em {ilha}. De manhã, o estaleiro não existe.', 'shock:ataque:7 ferido:CAN-GUTS'],
+    ajudar: ['Levar lenha à fogueira da praia', 'A praia é onde a coisa vem', 'ferida', 'Alguma coisa molhada passa entre o bando e o fogo. A espada enorme desce, e o chão sacode. {1} manda buscar mais lenha.'],
+    atrapalhar: ['Acender o farol e saquear o cais escuro', 'A coisa também vê o navio do bando', 'casco', 'O cais fica claro por um minuto. Foi tempo demais, e o mar se mexeu.'],
+    lucrar: ['Vender cortina grossa e silêncio', 'Medo caro vira conversa', 'Toda janela da vila ganha pano preto. Um menino pergunta quanto custa o dia.'],
+    assistir: ['Dormir vestido e sem lamparina', 'Lá fora tem uma luz só, e ela não se apaga.']
+  }],
+  [8, 4, 'Pão e fogueira', 'Grand Line', ['CAN-SERPICO', 'CAN-GUTS'], {
+    boato: 'Um juiz em {ilha} procura monstro na fila do pão. Toda noite acha um.',
+    sinal: 'A fila do pão dá a volta na torre, e um juiz de luva branca escolhe rostos nela. Hoje escolheu a padeira. {1} pergunta, com muita educação, quem é que vai fazer o pão amanhã. A fila escuta.',
+    antes: ['Gente do porto sem lume veio contar como se espera uma noite passar.', 'Quem perdeu o estaleiro está na fila do pão.'],
+    padrao: ['Ninguém em {ilha} acende a fogueira do juiz: a fila inteira devolve a lenha. O que o medo já tinha acordado debaixo da torre, {2} desce para resolver. De manhã a torre está vazia, e tem pão.', 'paz'],
+    melhor: ['A padeira de {ilha} dá ao juiz o primeiro pão. Ele come, tira a luva e não volta à torre. Ninguém entende direito.', 'paz'],
+    pior: ['Queimam a padeira de {ilha}. A torre cai na mesma noite, em cima de quem acendeu e de quem olhou.', 'shock:levante:8'],
+    ajudar: ['Ficar em volta da padeira com a fila', 'O juiz tem guarda e tochas', 'ferida', 'Uma lança atravessa a manga do capitão. Atrás dele, a fila dá um passo para a frente.'],
+    atrapalhar: ['Apontar um estranho para agradar o juiz', 'Amanhã o estranho é o bando', 'nome', 'O juiz agradece com um pão branco. Ninguém a bordo come.', 'paga'],
+    lucrar: ['Cobrar passagem de quem quer fugir', 'Quem foge deixa a casa e leva o rancor', 'Pagam com aliança. O capitão guarda numa lata e não abre a lata.'],
+    assistir: ['Olhar a fumaça do convés', 'Hoje não teve fumaça. O bando demora a perceber que estava esperando por ela.']
+  }],
+  [8, 5, 'Quem bate no portão', 'Portal do Inferno', ['CAN-NOSFERATU-ZODD', 'NPC-012', 'CAN-GUTS'], {
+    at: 'GL-013',
+    boato: 'Alguma coisa bateu três vezes no portão de {ilha}, com educação. Quer saber quem é o mais forte lá dentro.',
+    sinal: '{1} está sentado diante do portão, do tamanho dele. Bateu e agora espera. Em cima da muralha, {2} põe a guarnição inteira para dormir em turnos, porque a pior parte é a espera. No terceiro dia, {3} chega e larga a espada no chão com um estrondo.',
+    antes: ['A padeira da torre mandou pão para a muralha.', 'Faltou gente: a torre caiu em cima de muitos.'],
+    padrao: ['{1} e {3} brigam um dia inteiro na porta de {ilha}. O portão cai, e a guarnição segura o anel de dentro. No fim, a fera agradece e vai embora, mancando e satisfeita.', 'shock:batalha:7 ferido:CAN-GUTS'],
+    melhor: ['{2} abre o portão de {ilha} e pergunta a {1} o que ele quer beber. A fera ri. A muralha treme com a risada, e é só isso que treme.', 'paz'],
+    pior: ['Enquanto brigam na porta de {ilha}, coisas menores entram por baixo. Levam semanas para achar todas.', 'shock:batalha:9 ferido:NPC-012'],
+    ajudar: ['Levar sal e ferro ao anel de dentro', 'O chão pula a cada golpe', 'ferida', 'Uma pedra do tamanho de um barril acha o ombro de alguém do bando. {2} faz o curativo sem tirar o olho da porta.'],
+    atrapalhar: ['Cortar o guincho e levar os suprimentos', 'Tem gente pendurada nele', 'nome', 'O guincho para no meio. Do fundo, uma voz pergunta se está tudo bem aí em cima.'],
+    lucrar: ['Vender sono: vigia substituto por hora', 'Substituto também morre', 'O bando cobra por turno. No segundo, {1} olha para cima e boceja, e ninguém mais quer turno.'],
+    assistir: ['Sentar na muralha com a guarnição', 'Esperar cansa mais que lutar. Dividem uma maçã em onze.']
+  }],
+  [8, 6, 'A planície em fila', 'Inferno', ['CAN-CAVALEIRO-DA-CAVEIRA', 'CAN-GRIFFITH', 'CAN-GUTS', 'CAN-NOSFERATU-ZODD'], {
+    boato: 'Monstros fazem fila numa planície de {ilha}. Alguém de branco pergunta o nome de cada um e anota.',
+    sinal: 'A planície é cinza e a fila é reta, e isso é o que assusta. {2}, de branco sem uma mancha, recebe cada monstro como recebia soldado. {3} está do outro lado, e a mão dele treme no cabo da espada. {1} aparece entre os dois sem que ninguém o veja chegar.',
+    antes: ['A fera do portão está na fila e cumprimenta com a cabeça.', 'As coisas que entraram pelo portão abriram caminho até aqui.'],
+    padrao: ['{1} corta o chão entre a fila e o mar de {ilha}. {2} fecha o livro, metade cheio, e sorri. O exército dele existe agora. Só não sai por ali.', 'shock:batalha:6 heat:fac-gov:1'],
+    melhor: ['{4} sai da fila de {ilha} por conta própria, e outros vão atrás. {2} fica olhando a planície vazia com o livro aberto na mão.', 'paz'],
+    pior: ['A fila de {ilha} termina, e o exército branco sobe para o mar com bandeira nova. Em vários portos, foi recebido com flores.', 'shock:guerra:9 fora:CAN-CAVALEIRO-DA-CAVEIRA heat:fac-gov:2'],
+    ajudar: ['Segurar o cais para quem quer voltar', 'A fila olha para trás de vez em quando', 'ferida', 'Exploradores perdidos correm para o navio. O último pergunta que dia é hoje e não gosta da resposta.'],
+    atrapalhar: ['Entrar na fila e dar o nome do bando', 'O livro não tem borracha', 'nome', '{2} escreve com letra linda. O capitão sente o nome ficar mais leve, como coisa emprestada.', 'paga'],
+    lucrar: ['Mapear a planície enquanto ninguém olha', 'O mapa fica igual ao caderno de {2}', 'Passo por passo, a planície cabe no papel. Falta o canto onde {1} estava parado.'],
+    assistir: ['Ficar no navio de luz apagada', 'A fila anda um passo. O bando inteiro prende a respiração junto com ela.']
+  }],
+
+  // Oficinas da Troca
+  [9, 1, 'Salário de papel', 'South Blue', ['CAN-WINRY-ROCKBELL', 'CAN-EDWARD-ELRIC', 'CAN-ALPHONSE-ELRIC'], {
+    boato: 'Os mineiros de {ilha} recebem em vale. O vale só compra na loja do capataz, e a loja só vende vela.',
+    sinal: 'A balança da mina pesa um saco cheio e marca meio. {2} sobe nela, e o ponteiro diz que ele não pesa nada; ele fica vermelho por outro motivo. {1} fecha a oficina: nenhuma prótese do capataz ganha mais uma gota de óleo.',
+    padrao: ['O capataz de {ilha} fica com o braço de latão travado no meio de um discurso. {3} abre a balança na frente de todos e mostra o ímã. Os mineiros ficam com a mina e com um estoque enorme de vela.', 'paz'],
+    melhor: ['Os mineiros de {ilha} recebem em moeda os vales de um ano inteiro. A loja do capataz vira oficina, e {1} pendura a placa.', 'paz'],
+    pior: ['O capataz foge de {ilha} com o livro-caixa e vende as dívidas a um cartel. Os mineiros agora devem a quem nunca viram.', 'shock:levante:5 people:fac-mn:2'],
+    ajudar: ['Dividir a despensa com as famílias paradas', 'Greve come três vezes por dia', 'comida', 'As crianças fazem vela em troca de biscoito. O navio nunca esteve tão iluminado.'],
+    atrapalhar: ['Escoltar o capataz até o cofre', 'O capataz anda devagar, e a rua é comprida', 'nome', 'Ninguém joga pedra. Uma por uma, as portas se fecham.', 'paga'],
+    lucrar: ['Comprar minério barato de quem precisa comer', 'Mineiro sabe o peso das coisas', 'O preço é ótimo. Ninguém ajuda a carregar.'],
+    assistir: ['Trocar uma moeda por um vale, de lembrança', 'O vale vale uma vela. A vela acaba em uma hora.']
+  }],
+  [9, 2, 'As fotos do homem falante', 'Grand Line', ['CAN-MAES-HUGHES', 'CAN-RIZA-HAWKEYE', 'CAN-ROY-MUSTANG'], {
+    boato: 'Um oficial em {ilha} mostra a foto da filha a todo mundo que encontra. Já mostrou a cinquenta pessoas, e nunca é a mesma foto.',
+    sinal: '{1} mostra ao bando a foto de uma menina de triciclo, e outra, e outra. Atrás de cada uma, a lápis, tem um pedaço de rua. Dois homens de casaco comprido estão na mesma página do jornal há uma hora.',
+    antes: ['Uma das fotos é da mina livre do sul, com todos rindo.', 'No verso de uma foto está o nome de quem comprou as dívidas da mina.'],
+    padrao: ['As fotos da menina saem de {ilha} em bolsos de desconhecidos, e metade chega a {2}. {1} leva um tiro no beco e some do hospital antes da segunda visita.', 'fora:CAN-MAES-HUGHES heat:fac-gov-cp:1'],
+    melhor: ['Todas as fotos chegam. {2} as põe em ordem no chão de uma sala em {ilha}, e aparecem cinco túneis. {1} chega para o jantar, com mais fotos.', 'paz heat:fac-gov-cp:1'],
+    pior: ['Os homens do jornal compram as fotos de {ilha} uma a uma. {3} recebe pelo correio só a do triciclo, sem nada atrás.', 'people:fac-gov-cp:3 fora:CAN-MAES-HUGHES'],
+    ajudar: ['Levar uma foto no bolso até a moça do rifle', 'Quem lê jornal devagar corre depressa', 'nome', '{2} olha a foto, vira, e pela primeira vez no dia respira. Depois manda o bando sair pelos fundos.'],
+    atrapalhar: ['Vender aos homens do jornal o caminho do falante', '{3} não grita quando tem raiva', 'nome', 'Pagam e dobram o jornal. O beco fica a duas ruas dali.', 'paga'],
+    lucrar: ['Copiar os pedaços de rua para contrabando', 'Os túneis têm outro dono', 'Dá um mapa de esgoto muito bom. No meio dele tem um lugar onde nenhuma linha entra.'],
+    assistir: ['Sentar e ver as fotos até o fim', 'O bando sabe agora o nome do ursinho. É difícil não gostar do homem.']
+  }],
+  [9, 3, 'O bar das portas soldadas', 'Grand Line', ['CAN-GREED', 'CAN-KING-BRADLEY', 'CAN-IZUMI-CURTIS'], {
+    boato: 'Um bar de {ilha} soldou as portas por dentro. O dono diz que é festa particular.',
+    sinal: 'Dentro do bar tem um homem com rabo de lagarto, uma moça que ouve através da parede e {1}, que chama todos de propriedade dele e serve primeiro quem tem mais medo. Do lado de fora, um senhor de tapa-olho pede para falar com a gerência.',
+    antes: ['As fotos do homem falante mostraram por onde eles vinham.', 'Ninguém avisou o bar: as fotos não chegaram.'],
+    padrao: ['{2} entra sozinho no bar de {ilha} e sai sozinho. {1} segurou a escada até o último barco sumir no canal. Ninguém achou o corpo, e a conta do bar ficou aberta.', 'fora:CAN-GREED shock:ataque:3'],
+    melhor: ['{3} abre uma parede do bar de {ilha} com as mãos e tira todo mundo por ela, puxando pela orelha. {1} foge por último e leva a placa.', 'paz'],
+    pior: ['O bar de {ilha} é entregue lacrado ao Estado. À noite, os vizinhos ouvem alguém contar piada debaixo do chão.', 'shock:ataque:5 fora:CAN-GREED heat:fac-gov:1'],
+    ajudar: ['Encostar os botes na porta do canal', 'O senhor do tapa-olho é rápido demais para a idade', 'ferida', 'A espada passa onde estava a cabeça do contramestre. {1} entra na frente, rindo, e manda o bando remar.'],
+    atrapalhar: ['Prender os botes a pedido do senhor educado', 'A moça ouve através da parede', 'nome', '{2} paga em moeda nova e deseja boa noite. Lá dentro, alguém diz o nome do bando em voz alta.', 'paga'],
+    lucrar: ['Ficar com a adega depois da confusão', 'O dono chama aquilo de dele', 'Oito caixas do melhor rum. Em cada garrafa, a unha gravou um G.'],
+    assistir: ['Beber no bar da frente', 'O balconista limpa o mesmo copo a noite toda.']
+  }],
+  [9, 4, 'Batidas debaixo do cais', 'Grand Line', ['CAN-SCAR', 'CAN-ALEX-LOUIS-ARMSTRONG', 'CAN-ALPHONSE-ELRIC'], {
+    boato: 'Em {ilha} batem por baixo do cais, sempre à mesma hora. Quem encosta o ouvido jura que é gente.',
+    sinal: 'Três batidas, pausa, três batidas. {1} já abriu um buraco no cais com a mão, e soldados apontam rifles para ele. {3} se ajoelha, encosta o elmo na pedra e pede silêncio. {2} tira a camisa, por solidariedade.',
+    antes: ['Gente do bar das portas soldadas reconheceu a batida: é o sinal deles.', 'Uma das vozes lá embaixo conta piada.'],
+    padrao: ['{1} e {2} abrem o cais de {ilha} de lados opostos e se encontram no meio. Saem dali quarenta operários que o Estado dava como mortos. A trégua dura até todos estarem em cobertores.', 'heat:fac-gov:1'],
+    melhor: ['Os quarenta de {ilha} contam em praça pública quem os pôs para cavar. {1} ouve até o fim e, pela primeira vez, vai embora andando.', 'paz heat:fac-gov:1'],
+    pior: ['Os soldados de {ilha} atiram primeiro. O túnel cede com o cais em cima, e as batidas param.', 'shock:levante:7 heat:fac-gov:2 ferido:CAN-SCAR'],
+    ajudar: ['Escorar o buraco com madeira do navio', 'A pedra anda um dedo por batida', 'casco', 'A viga geme e fica. Uma mão suja sai do escuro e segura a do capitão com força demais.'],
+    atrapalhar: ['Chamar mais soldados', 'Quem está embaixo ouve tudo', 'nome', 'As batidas mudam de ritmo. Depois ficam mais rápidas. O oficial paga olhando para o outro lado.', 'paga'],
+    lucrar: ['Vender cobertor aos parentes no cais', 'Quarenta famílias, uma conta', 'Uma mulher compra dois. O segundo ela segura dobrado, sem saber se vai usar.'],
+    assistir: ['Encostar o ouvido no chão também', 'Três batidas, pausa. O bando responde com o pé.']
+  }],
+  [9, 5, 'A maré dos cinco túneis', 'Novo Mundo', ['CAN-ROY-MUSTANG', 'CAN-RIZA-HAWKEYE', 'CAN-KING-BRADLEY', 'CAN-VAN-HOHENHEIM'], {
+    boato: 'A maior maré do ano chega em {ilha} amanhã, e mandaram os oficiais honestos para longe.',
+    sinal: 'A sirene do porto toca e uma voz cansada toma o caracol de transmissão: {1} manda todo mundo subir para os telhados. Debaixo das ruas, cinco portões esperam a maré para abrir de uma vez. {4} mede a água com um graveto e faz conta em voz baixa.',
+    antes: ['Os quarenta do cais sabem onde fica cada portão.', 'Ninguém vivo conhece todos os portões.'],
+    padrao: ['Quatro dos cinco portões de {ilha} ficam fechados. No quinto, {3} não deixa ninguém passar até a água chegar aos ombros. {2} tem um tiro só e usa bem. A cúpula cai antes da maré.', 'shock:batalha:6 heat:fac-gov:1'],
+    melhor: ['A maré de {ilha} sobe, encontra cinco portões trancados e desce de novo. Nos telhados, a cidade aplaude o mar por não ter feito nada.', 'paz'],
+    pior: ['Os cinco portões de {ilha} abrem. A cidade baixa vira lagoa, e o caracol do porto lê a lei marcial a noite toda.', 'shock:guerra:9 heat:fac-gov:2 ferido:CAN-ROY-MUSTANG'],
+    ajudar: ['Segurar a roda de um dos portões', 'Água na cintura e gente armada do outro lado', 'ferida', 'A roda quer girar sozinha. {4} encosta a mão no ferro, pede licença, e ela pesa a metade.'],
+    atrapalhar: ['Afundar os botes dos rebeldes', '{2} enxerga bem de longe', 'nome', 'Os botes descem com os remos em pé. Um tiro leva o chapéu do capitão. Só o chapéu.', 'paga'],
+    lucrar: ['Levar mercador rico para fora da baía', 'Rico salvo não lembra do barqueiro', 'Um deles quer embarcar um piano. O bando cobra pelo piano como passageiro.'],
+    assistir: ['Ouvir a transmissão até ela cair', '{1} lê nomes de rua um por um. Quando a voz falha, uma mulher continua a lista.']
+  }],
+  [9, 6, 'A pedra que cresce', 'Inferno', ['CAN-VAN-HOHENHEIM', 'CAN-EDWARD-ELRIC', 'CAN-SCAR'], {
+    boato: 'Tem pedra nascendo no mar em volta de {ilha}. Um pescador dormiu encostado numa e acordou com a mão pesada.',
+    sinal: 'A pedra cresce com um estalo, um dedo por minuto, e já fechou metade da enseada. {1} conversa com ela como se tivesse conhecido alguém lá dentro. {2} discute com ele sobre quem vai pagar a conta. Nenhum dos dois parece disposto a deixar o outro.',
+    antes: ['A cidade dos telhados mandou os cinco portões para servir de barragem.', 'A água da cidade baixa desceu até aqui, e a pedra bebeu.'],
+    padrao: ['{1} paga à pedra de {ilha} com o que tinha guardado de vida, e ela para. {2} e {3} desmontam o resto a martelo, sem truque nenhum. Leva o dia inteiro.', 'fora:CAN-VAN-HOHENHEIM'],
+    melhor: ['Cada um que está em {ilha} dá um pouco: um dia de febre, um fio branco no cabelo. A pedra aceita. {1} volta para casa velho, e contente com isso.', 'paz'],
+    pior: ['A pedra de {ilha} chega ao fundo do canal, e navio nenhum passa por ali sem raspar.', 'shock:ataque:9 ferido:CAN-EDWARD-ELRIC'],
+    ajudar: ['Fincar os marcos em volta da pedra', 'Ela cresce na direção de quem se mexe', 'ferida', 'A bota do capitão fica na pedra. O pé sai, sem a unha. {3} arranca a bota depois e devolve sem sorrir.'],
+    atrapalhar: ['Quebrar um pedaço da pedra e levar', 'Ela continua crescendo na mala', 'casco', 'De noite, a mala não fecha. De manhã, o porão tem um canto a menos.', 'paga'],
+    lucrar: ['Marcar no mapa os veios que apareceram', 'O veio de hoje é outro amanhã', 'O mapa tem ouro em três lugares. O bando volta para conferir, e agora são dois.'],
+    assistir: ['Medir o crescimento com um remo', 'Um remo, dois remos. Param de medir quando o remo gruda.']
+  }],
+
+  // Atóis dos Despertos
+  [10, 1, 'A lista no muro', 'East Blue', ['CAN-JUBILEU'], {
+    boato: 'Pregaram em {ilha} uma lista de sinais para reconhecer desperto. Tem gente apontando até quem espirra colorido.',
+    sinal: 'O cartaz pede que se aponte vizinho diferente. Alguém rabiscou embaixo: o padeiro ronca, prendam o padeiro. {1} vende óculos coloridos na esquina, e três famílias esperam atrás da banca com mala pequena.',
+    padrao: ['{1} solta fogos na ponta errada do cais de {ilha}, e três famílias embarcam na ponta certa. A lista continua no muro, com mais rabisco que lista.', 'people:fac-x:1'],
+    melhor: ['A vila inteira de {ilha} assina a lista. O fiscal conta quatrocentos despertos numa ilha de quatrocentos e pede transferência.', 'paz people:fac-x:2'],
+    pior: ['Os caçadores de {ilha} chegam antes dos fogos. Uma das malas pequenas fica no cais.', 'shock:ataque:3 heat:fac-gov:1'],
+    ajudar: ['Esconder uma família no porão até a boia', 'A patrulha bate no casco para ouvir', 'nome', 'Um menino segura a respiração, e o porão inteiro fica frio. A patrulha estranha o frio e vai embora.'],
+    atrapalhar: ['Dizer aos caçadores o que tem atrás da banca', 'São três famílias, com criança', 'nome', 'Pagam por cabeça e pedem para o bando contar. {1} para de vender e olha.', 'paga'],
+    lucrar: ['Vender óculos coloridos a todo mundo', 'O preço sobe quando a patrulha passa', 'No fim da tarde, a ilha toda enxerga cor-de-rosa. Não dá para apontar ninguém.'],
+    assistir: ['Ler a lista inteira', 'O contramestre tem quatro dos sinais. Ri, e depois para de rir.']
+  }],
+  [10, 2, 'Redes de ferro', 'Grand Line', ['CAN-KITTY-PRYDE', 'CAN-CICLOPE-SCOTT-SUMMERS', 'CAN-TEMPESTADE-ORORO', 'NPC-013'], {
+    boato: 'Três navios altos sem bandeira pescam perto de {ilha}. Não devolvem barco pequeno.',
+    sinal: 'Os três navios arrastam uma rede de corrente, e dentro dela tem barcos. {3} fecha o tempo em volta. {1} respira fundo e entra pelo casco, sem usar porta. {4} conta quantos cobertores tem.',
+    antes: ['A vila que assinou a lista mandou barco para ajudar.', 'Um dos barcos na rede tem uma mala pequena no convés.'],
+    padrao: ['{1} atravessa as três proas em {ilha} e solta quem estava preso, um por mão. {2} corta as correntes de longe. Um navio foge, e os outros dois ficam sem fundo.', 'people:fac-x:1 heat:fac-gov-cp:1'],
+    melhor: ['As tripulações dos navios de rede desistem em {ilha}: não sabiam o que estavam pescando. {4} serve sopa a todos na mesma mesa.', 'paz people:fac-x:3'],
+    pior: ['A rede fecha a entrada de {ilha}, e nenhum barco passa. O refúgio aperta o cinto e conta remédio.', 'shock:guerra:6 people:fac-x:-2'],
+    ajudar: ['Encostar o navio e puxar gente da rede', 'Corrente solta corta mastro', 'casco', 'A corrente raspa a amurada de ponta a ponta. Sobem dezoito, e uma moça que atravessa o convés e volta, sem graça.'],
+    atrapalhar: ['Guiar um dos navios altos pelo recife', 'O refúgio inteiro vê a bandeira do bando', 'nome', 'O piloto do navio alto agradece. {2} está longe demais para falar e perto o bastante para lembrar.', 'paga'],
+    lucrar: ['Recolher ferro dos cascos abertos', 'O ferro tem número gravado', 'Bom ferro, frio. Em cada chapa, um número e a palavra devolver.'],
+    assistir: ['Sair do canal e esperar o tempo abrir', 'O temporal cabe num círculo perfeito. Fora dele, faz sol.']
+  }],
+  [10, 3, 'Dois rostos no refeitório', 'Grand Line', ['CAN-LOGAN-WOLVERINE', 'CAN-MISTICA', 'CAN-VAMPIRA-ROGUE', 'CAN-DENTES-DE-SABRE'], {
+    at: 'GL-403',
+    boato: 'No refúgio de {ilha}, a cozinheira foi vista na praia e na cozinha à mesma hora. As duas reclamaram do sal.',
+    sinal: 'No refeitório, os alunos discutem se devem parar de se esconder. A cozinheira concorda alto demais. {1} fareja a sopa, depois a cozinheira, e puxa uma cadeira para a porta. {3} tira a luva, por precaução.',
+    antes: ['Os que saíram da rede de ferro contam a história nas mesas.', 'Com o canal fechado, a sopa anda rala, e os ânimos também.'],
+    padrao: ['A cozinheira de {ilha} era {2}, e ela fala bem. Cinco alunos vão embora com ela, por vontade própria. Na praia, {1} segura {4} até o barco sair, porque foi isso que os cinco pediram.', 'people:fac-x:-1'],
+    melhor: ['{3} convida {2} a dizer tudo de novo com a própria cara, no refeitório de {ilha}. A conversa vai até de manhã. Ninguém embarca, e ela volta para comer no domingo.', 'paz people:fac-x:2'],
+    pior: ['A briga da praia sobe até os dormitórios de {ilha}. O refúgio passa o mês dormindo em barraca.', 'shock:ataque:6 people:fac-x:-3 ferido:CAN-LOGAN-WOLVERINE'],
+    ajudar: ['Levar os menores para o barco até acalmar', 'Tem um caçador grande na praia', 'ferida', 'As garras acertam o remo e um pouco do capitão. {1} chega, manda o bando embora e agradece com um palavrão.'],
+    atrapalhar: ['Abrir o portão da praia por moedas', 'Quem entra não fecha', 'nome', '{4} paga e pergunta qual é o quarto dos pequenos. O dinheiro pesa de um jeito errado.', 'paga'],
+    lucrar: ['Vender lona e tábua no dia seguinte', 'O refúgio paga com o dinheiro do remédio', 'Vende tudo. Uma menina de luva pede desconto em nome do dormitório três.'],
+    assistir: ['Aceitar um prato de sopa e ouvir', 'Os dois lados têm razão em pedaços diferentes. A sopa está sem sal.']
+  }],
+  [10, 4, 'A muralha de naufrágios', 'Novo Mundo', ['CAN-MAGNETO', 'CAN-CHARLES-XAVIER', 'CAN-TEMPESTADE-ORORO'], {
+    boato: 'Navio afundado está subindo em volta de {ilha} e ficando de pé, um do lado do outro. As bússolas só apontam para lá.',
+    sinal: 'Cem cascos mortos formam um muro, com os nomes virados para fora. {1} está em pé no mais alto. Num bote de madeira, sem um prego, {2} rema mal e sozinho na direção dele, e chama pelo primeiro nome.',
+    antes: ['Quem ficou no refúgio veio com ele até a boia.', 'Os que dormem em barraca acham que o muro é boa ideia.'],
+    padrao: ['A Marinha vira os canhões para {ilha}, e os canhões viram de volta. {2} e {1} jogam xadrez a noite toda dentro de um casco. De manhã o muro tem uma porta, e a porta tem regras.', 'heat:fac-mar:1 people:fac-x:1'],
+    melhor: ['A porta do muro de {ilha} abre para qualquer barco que traga remédio, de qualquer gente. {1} chama de teste. {2} chama de começo.', 'paz people:fac-x:3'],
+    pior: ['Alguém atira primeiro em {ilha}. O muro anda um dia para fora, e o que estava no caminho entrou para o muro.', 'shock:guerra:9 heat:fac-mar:2'],
+    ajudar: ['Escoltar o bote de madeira sem levar ferro', 'O navio do bando tem muito prego', 'casco', 'Os pregos começam a cantar. Um a um, saem da madeira e apontam para o muro, até {2} levantar a mão e eles pararem.'],
+    atrapalhar: ['Atirar no muro para ver o que acontece', 'Acontece', 'casco', 'A bala para no ar, pensa um pouco e volta. {1} nem virou a cabeça.'],
+    lucrar: ['Vender corda, madeira e cavilha', 'Os dois lados compram do mesmo barco', 'Prego não vale nada por aqui. O bando vende até o banco do cozinheiro.'],
+    assistir: ['Ler os nomes no muro', 'Um deles é de um navio que o pai de alguém a bordo esperou voltar.']
+  }],
+  [10, 5, 'Cinco portos, um sonho só', 'Novo Mundo', ['CAN-JEAN-GREY', 'CAN-CHARLES-XAVIER', 'CAN-CICLOPE-SCOTT-SUMMERS'], {
+    boato: 'Todo mundo em {ilha} sonhou com o mesmo naufrágio na mesma noite. Um barco de crianças, e ninguém ouvindo.',
+    sinal: 'Na rua, as pessoas terminam a frase umas das outras e se assustam. Os vidros das lanternas têm todos a mesma rachadura. {3} pergunta de porta em porta por uma moça ruiva. {2}, sentado na praça, pede uma coisa difícil: que a cidade pense baixo.',
+    antes: ['A porta do muro deixou passar quem conhecia a moça.', 'O barco das crianças ia para o muro quando ele andou.'],
+    padrao: ['{1} ouvia o mundo todo de uma vez, numa pedra fora de {ilha}. {3} senta ao lado dela e pensa numa coisa só, a noite inteira. De manhã ela consegue dormir, e pede para sumir um tempo.', 'fora:CAN-JEAN-GREY'],
+    melhor: ['A cidade de {ilha} combina pensar numa canção de ninar. {1} acorda, chora, ri. E diz onde está o barco das crianças: inteiro, à deriva, a um dia dali.', 'paz people:fac-x:3'],
+    pior: ['{ilha} sonha acordada por três dias. Quem dormiu na mesma hora que ela ainda acorda com o gosto do sal.', 'shock:ataque:8 fora:CAN-JEAN-GREY heat:fac-gov-cp:1'],
+    ajudar: ['Cuidar de quem desmaiou na rua', 'O sonho pega em quem cansa', 'dia', 'O capitão fecha os olhos um segundo e está na água, no escuro, chamando. Uma velha o belisca de volta.'],
+    atrapalhar: ['Levar os homens de terno até a pedra', 'Ela sabe disso antes de o barco sair', 'ferida', 'Os homens de terno param no meio do caminho e esquecem por que vieram. O bando também. Só sobra a dor de cabeça.', 'paga'],
+    lucrar: ['Alugar quarto longe da costa', 'Sonho não paga aluguel, mas entra', 'Lota. À noite, o corredor inteiro fala dormindo, em coro.'],
+    assistir: ['Escrever o sonho antes que se apague', 'O bando compara os papéis. As frases são as mesmas, até nas vírgulas.']
+  }],
+  [10, 6, 'Duas bandeiras num mastro', 'Novo Mundo', ['CAN-CHARLES-XAVIER', 'CAN-MAGNETO', 'CAN-TEMPESTADE-ORORO'], {
+    boato: 'Duas bandeiras que não se falavam subiram no mesmo mastro em {ilha}. O mastro é de madeira, por precaução.',
+    sinal: 'Na mesa tem dois velhos amigos, um tabuleiro com o jogo pela metade e uma folha em branco. {1} quer começar pelas escolas. {2} quer começar pelas armas. {3} vai e volta com o chá e ameaça chover em cima dos dois.',
+    antes: ['As crianças do barco à deriva brincam debaixo da mesa.', 'O sonho dos cinco portos deixou uma cadeira que ninguém quer ocupar.'],
+    padrao: ['A folha de {ilha} sai com duas linhas: um atol guarda, o outro ensina. Assinam sem apertar a mão, e deixam o tabuleiro armado para a próxima vez.', 'paz people:fac-x:3'],
+    melhor: ['Portos comuns pedem para assinar a folha de {ilha}. Na ilhazinha onde pregaram a primeira lista, o muro foi pintado de branco.', 'paz people:fac-x:5 pact:fac-x|fac-mar'],
+    pior: ['Uma bomba vira a mesa de {ilha}. {2} segura cada estilhaço no ar, olha em volta e fecha a mão. A folha queima em branco.', 'shock:guerra:8 heat:fac-x:2 ferido:CAN-CHARLES-XAVIER'],
+    ajudar: ['Revistar o cais enquanto conversam', 'Alguém trouxe uma caixa que faz tique', 'ferida', 'A caixa vai para a água um segundo antes. O ouvido do capitão apita até de noite, e {3} manda uma brisa fresca, em agradecimento.'],
+    atrapalhar: ['Mostrar a um as cartas do outro', 'Um deles lê pensamento', 'nome', 'Um lê a carta. O outro lê o bando. O silêncio na sala fica sólido.', 'paga'],
+    lucrar: ['Fechar o frete entre os dois atóis', 'O contrato proíbe prego', 'Assinado em duas vias. {2} testa a caneta: é de pena.'],
+    assistir: ['Olhar o tabuleiro', 'As brancas ganham em quatro. Nenhum dos dois avisou o outro.']
+  }],
+
+  // Portos de Detetives
+  [11, 1, 'Guaritas vazias', 'West Blue', ['CAN-JIM-GORDON', 'CAN-BRUCE-WAYNE-BATMAN', 'CAN-OSWALD-COBBLEPOT-PINGUIM', 'NPC-002'], {
+    at: 'WB-351',
+    boato: 'Em {ilha}, cada guarda honesto ganhou uma guarita nova, bem longe do que precisa ser guardado.',
+    sinal: 'Chove em cima de uma guarita que vigia um muro. Dentro dela, {1} toma café frio e anota o que chega ao porto sem taxa. No telhado do armazém, uma sombra não se mexe com o vento.',
+    padrao: ['O livro de propinas de {ilha} aparece aberto no balcão do jornal, molhado de chuva. Três comissários são presos, e {1} volta para o centro com o mesmo café. {3} manda flores aos três.', 'heat:fac-mn:1'],
+    melhor: ['{4} confere o livro de {ilha} e acha o dinheiro de volta, moeda por moeda. Os guardas das guaritas fazem fila para tirar a capa molhada.', 'paz people:fac-mn:-3'],
+    pior: ['O arquivo de {ilha} pega fogo num dia de chuva. {1} ganha uma guarita ainda mais longe.', 'shock:levante:4 people:fac-mn:3'],
+    ajudar: ['Levar uma testemunha de guarita em guarita', 'Os comissários pagam bem por encontro na escada', 'ferida', 'Quatro homens na escada. Dois caem com o bando. Os outros dois caem para cima, e ninguém a bordo sabe explicar.'],
+    atrapalhar: ['Avisar os comissários da batida', 'A sombra do telhado escuta', 'nome', 'Pagam na hora, com o dinheiro da multa de alguém. De noite, falta uma telha em cima da cabine do capitão.', 'paga'],
+    lucrar: ['Passar carga enquanto trocam a guarda', 'O próximo guarda pode ser honesto', 'Doze caixas em dez minutos. A décima terceira encontra {1}, que levanta a sobrancelha e a lanterna.'],
+    assistir: ['Tomar café na guarita', 'O café é horrível. O homem é bom, e isso anda raro por aqui.']
+  }],
+  [11, 2, 'Chama verde', 'West Blue', ['CAN-CORINGA', 'CAN-HARLEY-QUINN', 'CAN-SELINA-KYLE-MULHER-GATO', 'CAN-JIM-GORDON'], {
+    boato: 'Os lampiões de {ilha} estão queimando verde. Quem passa debaixo acha graça de tudo e não consegue parar.',
+    sinal: 'A rua ri. Um açougueiro ri chorando, abraçado ao poste. No telhado da fábrica de gás, {1} rege a rua com uma colher de pau. {2} segura uma alavanca e já não está rindo tanto.',
+    antes: ['Os guardas que saíram das guaritas fecham rua por rua.', 'Com as guaritas longe, ninguém viu quem mexeu no gás.'],
+    padrao: ['{2} solta a alavanca do gás de {ilha} antes da hora, e ninguém sabe por quê. A cidade fica no escuro, tossindo. {1} sai pela porta da frente, de braço dado com um manequim.', 'shock:ataque:2'],
+    melhor: ['{3} rouba a válvula principal de {ilha} e a devolve a {4}, com laço. {1} acende o último fósforo, e nada acontece. Ninguém ri.', 'paz fora:CAN-CORINGA'],
+    pior: ['O gasômetro de {ilha} sobe como lua. A risada para na mesma hora, e isso é pior.', 'shock:ataque:6'],
+    ajudar: ['Fechar registro com um pano no rosto', 'O pano não segura tudo', 'ferida', 'O contramestre ri por duas horas e chora por uma. {4} fecha o último registro com o cabo da lanterna.'],
+    atrapalhar: ['Esvaziar vitrine no escuro', '{3} considera aquele telhado dela', 'nome', 'O saco enche fácil. Uma garra de metal abre um corte limpo no fundo dele, e tudo fica na calçada.'],
+    lucrar: ['Vender lampião de óleo', 'O preço do óleo não tem graça', 'Em meia hora acaba. Um cliente paga rindo, e o bando não sabe se é efeito do gás.'],
+    assistir: ['Ficar contra o vento', 'De longe, parece festa. O bando sabe que não é porque ninguém para.']
+  }],
+  [11, 3, 'Prazo de mercenário', 'Grand Line', ['CAN-EXTERMINADOR-SLADE-WILSON', 'CAN-DICK-GRAYSON', 'CAN-ARQUEIRO-VERDE-OLIVER-QUEEN'], {
+    boato: 'Um juiz honesto está de passagem em {ilha}, e um homem de um olho só foi pago para isso acabar até domingo.',
+    sinal: 'O juiz almoça na janela, porque diz que já se escondeu demais. {3} sentou à mesa ao lado com um arco debaixo da toalha. {2} está pendurado no lustre. Do outro lado da rua, um relógio marca a hora, e alguém limpa uma mira.',
+    antes: ['O livro das guaritas está na pasta do juiz.', 'O que restou do gasômetro também está na pasta do juiz.'],
+    padrao: ['{2} e {3} mudam o juiz de cadeira a cada prato até domingo em {ilha}. À meia-noite, {1} confere o relógio, desmonta a mira e cumprimenta os dois. Prazo é prazo.', 'heat:fac-mn:1'],
+    melhor: ['{1} descobre em {ilha} que o cheque do contrato não tem fundo. Almoça com o juiz e entrega o nome de quem assinou.', 'paz people:fac-mn:-2'],
+    pior: ['O relógio de {ilha} toca domingo uma hora antes. A pasta do juiz some com ele.', 'shock:ataque:4 people:fac-mn:3 ferido:CAN-DICK-GRAYSON'],
+    ajudar: ['Servir de sósia para o juiz', 'O homem da mira não costuma errar', 'ferida', 'A bala passa pela peruca e leva um pouco de orelha. {3} assobia, admirado, e devolve uma flecha à janela.'],
+    atrapalhar: ['Vender o cardápio do juiz', 'Quem compra cardápio também compra testemunha', 'nome', 'Pagam bem por um lugar à mesa. O bando perde a fome.', 'paga'],
+    lucrar: ['Oferecer escolta a comerciante assustado', 'Assustado de quê, eles não sabem', 'Quinze clientes. O bando passeia com todos em volta do quarteirão.'],
+    assistir: ['Almoçar no mesmo restaurante', 'A comida é boa. O lustre range.']
+  }],
+  [11, 4, 'Promissórias geladas', 'West Blue', ['CAN-JOHN-CONSTANTINE', 'CAN-ALFRED-PENNYWORTH', 'ANT-06'], {
+    boato: 'Quem assinou fiado na taverna nova de {ilha} acorda com os dedos gelados. O dono não aparece de dia.',
+    sinal: 'As sombras do beco estão compridas para o lado errado. {1} acende um cigarro no anterior e lê uma promissória com a testa franzida. {2} trouxe sopa, atadura e uma opinião muito educada sobre o que está vendo.',
+    antes: ['O homem do olho só deixou com o juiz o nome do dono da taverna.', 'Sem juiz na cidade, ninguém leu as letras miúdas.'],
+    padrao: ['{1} assina a própria promissória no lugar de todos em {ilha} e usa o nome do dono da taverna. A sombra cobra de quem assinou. {1} sai rindo e, na esquina, para de rir.', 'shock:ataque:2'],
+    melhor: ['{2} acha um erro de ortografia no contrato de {ilha}, e contrato errado não cobra. A taverna amanhece vazia e com cheiro de limpeza.', 'paz'],
+    pior: ['O quarteirão da taverna de {ilha} não amanhece. O resto da rua, sim.', 'shock:ataque:5 fora:ANT-06'],
+    ajudar: ['Segurar a roda de sal até o fim', 'Alguém vai chamar o capitão pela voz da mãe', 'ferida', 'A voz é perfeita. O sal queima a mão fechada, e {2} fala do tempo, sem parar, até o dia clarear.'],
+    atrapalhar: ['Pegar o livro de fiado para o bando', 'O livro anota quem pega', 'nome', 'Na última página já tem uma linha nova, com a letra do capitão.'],
+    lucrar: ['Vender vela e sal fora do beco', 'Sal de cozinha não é bento', '{1} compra um saco, prova, e recomenda para batata.'],
+    assistir: ['Esperar no píer, onde bate luz', '{3} está no píer também. Não diz quem é. Também prefere a luz.']
+  }],
+  [11, 5, 'A baía trancada', 'West Blue', ['CAN-SELINA-KYLE-MULHER-GATO', 'CAN-BRUCE-WAYNE-BATMAN', 'CAN-OSWALD-COBBLEPOT-PINGUIM', 'CAN-JIM-GORDON'], {
+    boato: 'O mar tremeu, as pontes de {ilha} caíram, e a Marinha passou uma corrente na entrada da baía. Quem ficou, ficou.',
+    sinal: 'Do outro lado da corrente, gente acena com lençol. {3} já é dono de toda a água limpa e sorri de guarda-chuva. {1} rouba dele e distribui, sem parecer boazinha. Todo dia, {4} varre a frente da delegacia que não tem mais porta.',
+    antes: ['A rua que não deve mais a ninguém divide o que tem.', 'O quarteirão que não amanheceu fica bem no meio da baía.'],
+    padrao: ['{1} e {4} levam comida de telhado em telhado por três semanas em {ilha}. Numa manhã, a corrente da Marinha está partida, e ninguém viu a sombra que partiu. O mundo se lembra da baía.', 'heat:fac-mar:1'],
+    melhor: ['Barcos de pesca furam a corrente de {ilha} todos de uma vez, e a patrulha não sabe em qual atirar. Não atira. {3} dá a água de graça, porque já não vale nada.', 'paz'],
+    pior: ['{3} vira prefeito de {ilha} por falta de outro. A água ganha rótulo com o rosto dele.', 'shock:conquista:6 people:fac-mn:4'],
+    ajudar: ['Furar a corrente com pão e remédio', 'Tiro de aviso também fura', 'comida', 'A corrente raspa a quilha, e o aviso raspa a vela. No cais, a fila é silenciosa e faz questão de pagar com alguma coisa.'],
+    atrapalhar: ['Vender arma a quem manda numa esquina', 'Esquina muda de dono', 'nome', 'Na semana seguinte, a arma está na esquina da frente. {2} deixa um aviso no mastro: uma lâmina, sem bilhete.', 'paga'],
+    lucrar: ['Cobrar frete para levar carta para fora', 'Tem carta que é despedida', 'O saco de cartas é pesado. O capitão lê um endereço e resolve não cobrar daquela.'],
+    assistir: ['Acenar de volta', 'Um lençol responde. O bando fica até escurecer.']
+  }],
+  [11, 6, 'O mesmo contrato três vezes', 'Portal do Inferno', ['CAN-JOHN-CONSTANTINE', 'CAN-ARQUEIRO-VERDE-OLIVER-QUEEN', 'CAN-EXTERMINADOR-SLADE-WILSON'], {
+    boato: 'Três barqueiros sem rosto subiram até {ilha} para cobrar uma dívida antiga. A dívida é uma cidade inteira.',
+    sinal: 'Três barcos de pedra preta esperam na água, e cada barqueiro tem uma via do mesmo papel. {1} ajeita a gravata torta e diz ao bando que está tudo sob controle, com a cara de quem precisa de um cigarro. {3} vigia a escada, contratado por alguém.',
+    antes: ['A baía mandou uma lista com o nome de todo mundo que não deve nada.', 'O prefeito de guarda-chuva vendeu aos barqueiros uma cópia da lista de moradores.'],
+    padrao: ['{1} vende a mesma cidade a cada barqueiro, em {ilha}, com exclusividade. Os três descobrem ao mesmo tempo. A briga deles vira o canal do avesso e rasga as três vias.', 'shock:ataque:5'],
+    melhor: ['{2} acerta o livro-mestre dos barqueiros de {ilha} com uma flecha só, e as folhas voam. No mundo todo, gente acorda sem frio nos dedos.', 'paz'],
+    pior: ['Os barqueiros de {ilha} leem a letra miúda antes de assinar. {1} paga um pedaço da conta na hora e sai de lá sem sombra.', 'shock:ataque:8 ferido:CAN-JOHN-CONSTANTINE'],
+    ajudar: ['Segurar a escada enquanto ele fala', '{3} cumpre contrato até o fim', 'ferida', 'Cada degrau custa um golpe. No último, {3} olha a hora, vê que o turno acabou e ajuda o capitão a levantar.'],
+    atrapalhar: ['Contar o truque a um dos barqueiros', 'Barqueiro agradecido cobra menos, mas cobra', 'nome', 'O capuz se inclina. Dentro dele tem água correndo. {1} sorri para o bando como quem já esperava.', 'paga'],
+    lucrar: ['Pegar dívida de rico que caiu na água', 'O rico não vai querer lembrar', 'Três papéis encharcados. O nome num deles é de alguém que o bando já viu sorrir no jornal.'],
+    assistir: ['Ficar longe e não assinar nada', 'Uma mão de pedra oferece uma pena ao cozinheiro. O bando inteiro diz não ao mesmo tempo.']
+  }]
+]);
+
+/** Eventos de porto e festas: [cultura, alcance, título, regiões, figuras ou anfitrião, textos]. */
+const CULTURE_EVENT_ROWS = freezeDeep([
+  // Corsários
+  [0, 'local', 'O sino da festa do cais', ['East Blue'], [], {
+    sinal: 'As mesas da festa estão postas, o peixe já chia na brasa, e ninguém começa. A cozinheira aponta a trave vazia onde ficava o sino. Um dono de barcos olha para o banco de areia tempo demais.',
+    a: ['Mergulhar no banco de areia atrás do sino', 'Os sobrinhos dele guardam o lugar', 'ferida', 'O sino sobe cheio de areia e toca rouco. A festa começa assim mesmo, com o capitão de olho roxo na ponta da mesa.', 2, 'paz'],
+    b: ['Ajudar o dono dos barcos a provar que o sino é dele', 'A praça inteira está com fome', 'nome', 'O livro da capela dá razão a ele. O peixe esfria, e a cozinheira apaga a brasa sem uma palavra.', -1],
+    c: ['Pagar um barril de sidra e sentar os dois na mesma mesa', 'Os dois vão tentar beber a parte do outro', 'moedas', 'No segundo copo, dividem o sino por estação do ano. No terceiro, não lembram qual estação é de quem.', 1]
+  }],
+  [0, 'local', 'O menino no coral que canta', ['Ilha dos Homens-Peixe'], [], {
+    sinal: 'O coral canta num tom só, e está agudo. Uma mãe grita diante da bolha de saída. Um cargueiro parado entope a passagem dos mergulhadores, e o dono dele confere uma lista de carga.',
+    a: ['Entrar no túnel de coral com uma lanterna', 'A corrente virou há pouco', 'ferida', 'O menino está sentado numa curva, cantando com o coral para não ter medo. Na volta, a corrente cobra uns arranhões.', 2, 'paz'],
+    b: ['Rebocar o cargueiro para fora da passagem', 'A manobra é apertada', 'casco', 'O casco raspa, a passagem abre, e os mergulhadores entram como peixe. O dono do cargueiro reclama da tinta.', 1],
+    c: ['Vender lanterna e corda aos parentes', 'Eles vão lembrar o preço', '', 'Pagam sem contar o troco. O coral canta mais alto.', -1, 'paga']
+  }],
+  [0, 'local', 'A espada do inventário', ['Grand Line'], ['CAN-SMOKER'], {
+    sinal: 'Uma moça desenha na mesa da taverna a planta do depósito da Marinha, com o dedo molhado de cerveja. Quer de volta a espada do avô. Lá fora, a fumaça de {1} desce a rua pela segunda vez hoje.',
+    a: ['Levar os papéis da família à Marinha, pela porta', 'Vão querer revistar o navio também', 'dia', 'Reviram o navio até a caixa de botões. {1} lê os papéis, resmunga e estende a espada pelo cabo.', 2],
+    b: ['Entrar no depósito com ela, de noite', 'Fumaça não faz barulho', 'nome', 'A espada sai pela janela. O nome do bando fica lá dentro, escrito por alguém de charuto.', 1, 'heat:fac-mar:1'],
+    c: ['Vender a planta ao espadachim que ela contratou', 'Ele pode cobrar duas vezes', '', 'Ele paga e entra sozinho. De manhã, ninguém na taverna fala com o bando.', -2, 'paga']
+  }],
+  [0, 'regional', 'Febre no cais dos revestidores', ['Ilha dos Homens-Peixe'], [], {
+    sinal: 'Quem reveste casco está de cama com a febre das algas. A fila de navios some na água escura. Dois capitães batem na porta da oficina com o cabo da espada, cada vez mais forte.',
+    a: ['Buscar a raiz do remédio no recife quente', 'Tem quem queira revender a cura', 'dia', 'A raiz arde na mão e cheira a gengibre. No dia seguinte, a primeira bolha sai torta e perfeita.', 2, 'paz'],
+    b: ['Segurar a porta da oficina', 'Os dois capitães têm pressa e gente', 'ferida', 'A porta aguenta. O capitão também, com menos elegância.', 1],
+    c: ['Comprar resina por fora e furar a fila', 'Resina ruim descola no fundo', 'moedas', 'A bolha fica pronta e faz um ruído que ninguém a bordo gosta de ouvir.', -1]
+  }],
+  [0, 'regional', 'O ferro do memorial', ['Novo Mundo'], ['CAN-MARCO', 'CAN-EUSTASS-KID'], {
+    sinal: '{2} quer o ferro de um monumento aos mortos. {1} explica, pela terceira vez, que aquele ferro segura o barranco do hospital. Na colina, os enfermeiros já empurram as macas.',
+    a: ['Descer as macas antes que alguém perca a paciência', 'Sucata voa quando ele se irrita', 'casco', 'Uma âncora passa por cima da última maca. {1} agradece com um aceno e uma chama azul no corte do contramestre.', 2, 'paz'],
+    b: ['Oferecer a {2} o lastro de ferro do navio', 'Ele vai testar o bando antes de aceitar', 'ferida', 'O teste é um soco. O lastro sai do porão sozinho, em fila, e o monumento fica.', 1],
+    c: ['Vender remédio dos dois lados do bloqueio', 'Médico conversa com médico', '', 'Vende tudo. No porto seguinte, a botica já sabe o preço que o bando cobrou.', -2, 'paga']
+  }],
+  [0, 'raro', 'A promessa do barril', ['East Blue'], ['CAN-SHANKS'], {
+    sinal: 'Fogueiras na praia, e um riso que faz a areia rir junto. {1} abriu um barril com o dono da taberna e ninguém ali tem pressa. Atrás do morro, botes da Marinha remam sem lanterna.',
+    a: ['Subir o morro e dizer ao tenente que não há saque', 'Ele está com medo e com canhões', 'dia', 'O tenente faz perguntas até o amanhecer. Quando desce para ver, encontra a praia varrida e o barril vazio.', 2],
+    b: ['Avisar a festa sobre os botes', 'Estragar um brinde também é falta', '', 'A roda silencia um segundo. {1} olha para o morro, só olha, e os botes dão meia-volta.', 1],
+    c: ['Vender gelo e peixe para a festa', 'A patrulha anota quem atraca', 'nome', 'Pagam o dobro e não aceitam troco. Alguém do morro escreve o nome do navio.', 0, 'paga']
+  }],
+
+  // Clãs de Selos
+  [1, 'local', 'Tinta no cais de salga', ['North Blue'], ['CAN-IRUKA-UMINO'], {
+    sinal: 'Peixe boia de lado perto de uma balsa, e a água tem cor de carvão. {1} cola papel no casco com a ajuda de crianças de pincel. Dois carregadores assistem de longe, e um deles esconde a faca.',
+    a: ['Segurar a balsa e procurar o rasgo', 'Quem rasgou ainda está no cais', 'ferida', 'O rasgo é reto, de lâmina. {1} fecha o último selo na hora em que os carregadores resolvem correr.', 2, 'paz'],
+    b: ['Cobrar dos carregadores para não ter visto nada', 'A menina do pincel viu o bando', 'nome', 'Pagam rápido. A menina pinta um círculo no chão, em volta de onde o capitão estava.', -2, 'paga'],
+    c: ['Levar uma caixa solta do fundo falso', 'Papel selado não gosta de sacudida', 'casco', 'A caixa faz um estalo no porão, e uma tábua muda de lugar. A tinta não sai mais.', -1, 'paga']
+  }],
+  [1, 'local', 'O pedágio do gelo', ['North Blue'], ['CAN-HAKU'], {
+    sinal: 'Correntes fecham o canal, e um bando de cais cobra em dobro para baixá-las. Os barqueiros discutem, os barris congelam. No alto da neblina, {1} espera sentado, com as mãos nas mangas.',
+    a: ['Abrir o canal com os barqueiros', 'O chão é de gelo, e as facas, não', 'casco', 'A corrente parte e chicoteia a proa. Quando o bando olha para cima, não tem mais ninguém na neblina.', 2, 'paz'],
+    b: ['Pagar e passar calado', 'Quem paga uma vez vira cliente', 'moedas', 'A corrente desce. Os barqueiros viram o rosto quando o navio cruza.', -1],
+    c: ['Levar as cargas pelo canal raso', 'O gelo de baixo não aparece', 'dia', 'Um menino vai na proa batendo a vara no fundo. Três viagens, nenhuma quilha partida.', 1]
+  }],
+  [1, 'local', 'Sal na água do deserto', ['Grand Line'], ['CAN-GAARA'], {
+    sinal: 'A água dos barris tem gosto de ferrugem. No portão, vendem filtro pelo preço de um bote. {1} não diz nada. A areia em volta dele anda de um lado para o outro, como gente nervosa.',
+    a: ['Seguir o sal rio acima com os guardas', 'Mercador rico anda acompanhado', 'ferida', 'Os sacos vazios estão atrás da loja de filtros. {1} chega sem passos, e a loja fecha sozinha.', 2, 'paz'],
+    b: ['Dar os barris cheios do navio à fila', 'O próximo trecho de mar é longo', 'comida', 'Uma velha bebe, devolve a caneca e manda o capitão beber também.', 1],
+    c: ['Comprar filtro e revender mais caro', 'A sede tem boa memória', '', 'Dá lucro até o pôr do sol. Depois, a areia fecha a porta da frente, e o bando sai pelos fundos.', -2, 'paga']
+  }],
+  [1, 'regional', 'Barris de cera preta', ['North Blue'], ['CAN-ZABUZA-MOMOCHI', 'NPC-003'], {
+    sinal: 'Barris lacrados com cera preta batem no casco, um depois do outro, vindos de um naufrágio. {2} oferece recompensa no cais. Mais longe, na névoa, {1} arrasta a ponta da espada no trapiche.',
+    a: ['Entregar os barris à Ordem', 'A névoa também está contando barris', 'ferida', 'A lâmina passa onde estava o ombro. {2} estende um papel no ar, e a névoa bate nele como em vidro.', 2],
+    b: ['Vender ao homem da espada', 'Ele não negocia, avisa', 'nome', '{1} deixa um saco de moedas em cima do corrimão. O corrimão está cortado.', -2, 'paga'],
+    c: ['Queimar tudo no recife', 'Os dois lados vão ver a fumaça', 'dia', 'A tinta queima verde e desenha letras na fumaça. Ninguém a bordo sabe ler, e talvez seja melhor.', 0]
+  }],
+  [1, 'regional', 'Névoa fora de estação', ['Grand Line'], ['CAN-KAKASHI-HATAKE', 'CAN-SHIKAMARU-NARA'], {
+    sinal: 'O porto amanheceu no meio de uma névoa que ninguém pediu. {2} está deitado num banco, olhando as nuvens que não dá para ver. {1} lê um livrinho ao lado de um homem algemado e pergunta se o navio é rápido.',
+    a: ['Tirar a testemunha pelo mar', 'Vem alguém calar o homem', 'casco', 'Um raio corre pela água e apaga antes da quilha. {1} não virou a página, mas a mão dele solta fumaça.', 2, 'paz'],
+    b: ['Contar a rota a quem paga por ela', '{2} parece dormir', 'nome', 'O comprador vai à rota e não acha ninguém. {2} abre um olho e diz que o bando deu trabalho.', -2, 'paga'],
+    c: ['Aproveitar a névoa para sair sem revista', 'A Marinha também está no escuro', '', 'O navio passa a um palmo de uma patrulha. Ninguém respira até a boia.', 0]
+  }],
+  [1, 'raro', 'O romance ruim', ['East Blue'], ['CAN-JIRAIYA'], {
+    sinal: '{1} ri sozinho de um romance péssimo numa banca de livros úmidos. Do outro lado, dois homens de capa pedem ao livreiro que queime o estoque. Pedem de novo, mais perto.',
+    a: ['Ficar na frente do livreiro', 'As capas escondem mais do que papel', 'ferida', 'Uma bomba de fumaça depois, o livreiro está inteiro. {1} diz que ia ajudar no próximo capítulo.', 2],
+    b: ['Comprar o livro antes dos dois', 'Todo mundo quer justo esse', 'moedas', 'Nas margens tem mapas. {1} pede emprestado, devolve sem as margens e paga uma bebida.', 1],
+    c: ['Ajudar a acender o fogo', 'O autor pode estar por perto', 'nome', 'O fogo não pega. Tem um sapo sentado em cima da lenha, com cara de crítico.', -2, 'paga']
+  }],
+
+  // Conventos de Barreiras
+  [2, 'local', 'As tiras do beco', ['West Blue'], ['CAN-NOBARA-KUGISAKI', 'CAN-PANDA'], {
+    sinal: 'Tiras de papel boiam na poça de um beco, arrancadas. {1} prega novas a martelo e discute com um taverneiro. {2} segura a escada. Um estivador olha, vê que é um panda e resolve não perguntar.',
+    a: ['Vigiar o beco até a última tira', 'O que mora ali não gosta de visita', 'ferida', 'Algo frio passa pelo tornozelo do capitão. O martelo de {1} acerta o chão, e o frio para.', 2, 'paz'],
+    b: ['Arrancar as tiras a pedido do taverneiro', 'As tiras seguravam alguma coisa', 'nome', 'O beco fica limpo. À noite, a taverna fecha cedo e não abre no outro dia.', -2, 'paga'],
+    c: ['Esvaziar o depósito antes que fechem o beco', 'São muitos barris', 'dia', 'O último barril sai junto com o sol. {2} carregou três de uma vez e pediu segredo.', 1]
+  }],
+  [2, 'local', 'Hora extra no estaleiro', ['Grand Line'], ['CAN-KENTO-NANAMI'], {
+    sinal: 'As vigas do estaleiro rangem sem vento. {1} afrouxa a gravata, olha o relógio e diz que pretende terminar antes das seis. O dono da obra esconde um caderno embaixo do paletó.',
+    a: ['Tirar os operários do galpão', 'O galpão conta quem sai', 'dia', 'Sai o último carpinteiro, e a porta se tranca por dentro. Às seis em ponto, {1} abre e pede um café.', 2, 'paz'],
+    b: ['Pedir conserto de graça para esquecer o caderno', 'O homem da gravata sabe ler', 'nome', 'O casco sai remendado às pressas. {1} pega o caderno do paletó do dono e olha para o bando com pena.', -2],
+    c: ['Copiar os nomes do caderno para as famílias', 'O dono tem vigias', 'ferida', 'São onze nomes. O vigia acerta o braço do capitão, não a folha.', 1]
+  }],
+  [2, 'local', 'O embrulho que gela', ['Grand Line'], ['CAN-MAKI-ZENIN'], {
+    sinal: 'No ferro-velho, os pregos da mesa tremem na direção de um embrulho de lona. O cachorro não entra ali. {1} pergunta ao sucateiro quanto custa aquilo, já com a mão no cabo da arma.',
+    a: ['Fechar a saída enquanto ela pega o embrulho', 'Sucateiro também tem lança', 'ferida', 'Dura o tempo de uma pilha de ferro cair. {1} sai com o embrulho no ombro e devolve o chapéu do capitão.', 2],
+    b: ['Comprar o embrulho antes dela', 'Ele gela quem carrega', 'moedas', 'Meia hora depois, com os dedos roxos, o bando entrega o embrulho na mão de {1}. Ela devolve metade do dinheiro.', 1],
+    c: ['Avisar o sucateiro que ela está vindo', 'Ela escuta bem', 'nome', 'O sucateiro paga e foge pelos fundos. {1} já estava nos fundos.', -2, 'paga']
+  }],
+  [2, 'regional', 'O porto debaixo do véu', ['West Blue'], ['ANT-05'], {
+    sinal: 'Depois do sino, ninguém entra nem sai. O Convento estendeu um véu escuro sobre a baía, preso em postes. Os mercadores gritam pela carga. Alguém andou serrando os postes, sempre do lado de fora.',
+    a: ['Fazer a ronda dos postes até amanhecer', 'Quem serra volta para terminar', 'dia', 'No quinto poste, um vulto larga a serra e foge. O serrote tem o cabo quente e uma cruz riscada.', 2, 'paz'],
+    b: ['Escoltar um mercante pela brecha', 'A brecha também deixa entrar', 'casco', 'O mercante passa. Alguma coisa passa no sentido contrário e arranha o casco do bando de leve, como quem bate na porta.', -2, 'paga'],
+    c: ['Juntar mercadores e monges na mesma mesa', 'Ninguém gosta do meio-termo', '', 'Combinam sair em comboio, de dia, com um monge em cada proa. Um deles enjoa.', 1]
+  }],
+  [2, 'regional', 'Navios sem ninguém', ['Grand Line'], ['CAN-YUJI-ITADORI', 'CAN-MEGUMI-FUSHIGURO', 'CAN-MAHITO'], {
+    sinal: 'Dois mercantes chegaram ao porto sozinhos, de mesa posta e sopa fria. {1} entra chamando pelos nomes da lista. {2} manda que ele pare de tocar em tudo. No fundo do porão, alguém remendou a parede com pele.',
+    a: ['Procurar sobreviventes com os dois', 'O porão ainda está ouvindo', 'ferida', 'Um menino sai de dentro de um barril e se agarra à perna de {1}. O porão tenta fechar a porta. Tarde.', 2],
+    b: ['Levar a carga enquanto olham para o porão', 'Tem coisa viva nas caixas', 'casco', 'A terceira caixa respira. Vai para o mar com as outras duas, por precaução.', -2, 'paga'],
+    c: ['Guiar o comboio do porto por outra rota', 'O desvio é longo', 'comida', 'São mais dias e menos biscoito. Nenhuma cadeira vazia na chegada.', 1]
+  }],
+  [2, 'raro', 'O anel no gelo', ['North Blue'], ['CAN-YUTA-OKKOTSU'], {
+    sinal: '{1} pede café, agradece muito, e todos os copos da prateleira tremem quando encosta a espada no balcão. Veio buscar um anel num casco preso no gelo. Na mesma baía, um barco de pesca não consegue sair.',
+    a: ['Puxar o barco de pesca enquanto ele vai ao casco', 'O gelo não escolhe quem segura', 'casco', 'O cabo canta, o barco solta. Ao longe o casco velho parte ao meio, sem barulho. {1} volta com a mão fechada.', 2, 'paz'],
+    b: ['Chegar ao anel primeiro', 'O anel tem dona', 'ferida', 'A três passos do anel, os joelhos param de obedecer. {1} ajuda o bando a voltar e pede desculpa por ela.', -2],
+    c: ['Segurar os curiosos na praia', 'Vão perguntar o que tem lá', 'dia', 'O bando inventa um urso. Pela metade da tarde, três pessoas já viram o urso.', 1]
+  }],
+
+  // Reinos de Grimórios
+  [3, 'local', 'Desacato à torre', ['West Blue'], ['CAN-MAGNA-SWING', 'CAN-FINRAL-ROULACASE'], {
+    sinal: 'Uma bola de fogo passa raspando num poste. {1} quer de volta as pedras que um comerciante tirou de uma aldeia. {2} abre um portal, vê uma moça do outro lado e esquece de passar. Um fidalgo chama a guarda.',
+    a: ['Atrasar a guarda até o baú sair', 'Capa limpa bate igual', 'ferida', 'O baú sai pelo portal, {2} também, e {1} volta só para agradecer aos gritos.', 2],
+    b: ['Dizer ao fidalgo onde o portal abre', 'Eles são de voltar', 'nome', 'O fidalgo põe as pedras no próprio bolso e agradece com dois dedos.', -2, 'paga'],
+    c: ['Deixar o bote pronto nos fundos', 'Rajada de aviso não tem dono', 'casco', 'O portal abre a um metro do bote e a dois da água. {1} chama aquilo de aterrissagem.', 1]
+  }],
+  [3, 'local', 'As ovelhas do trigo', ['South Blue'], ['CAN-CHARMY-PAPPITSON'], {
+    sinal: 'Um brigue dourado quer metade do trigo em troca de um recibo bonito. Na prancha dele, vinte ovelhas de algodão, sentadas. {1} come um pão do tamanho dela e não pisca.',
+    a: ['Fechar a prancha junto com os moleiros', 'Os fiscais são de duelo', 'casco', 'Um feitiço erra os moleiros e queima a amurada. Uma ovelha come o recibo. O brigue vai embora vazio.', 2, 'paz'],
+    b: ['Carregar as sacas dos fiscais', 'Se cair um grão, ela vai saber', 'nome', 'Cai um grão. O barulho do pão parando de ser mastigado se ouve no cais inteiro.', -2, 'paga'],
+    c: ['Trocar sal e carne do navio pelo trigo do brigue', 'O fidalgo cobra a ofensa', 'comida', 'O trigo volta para o silo. {1} divide o pão ao meio, o que os moleiros nunca tinham visto.', 1]
+  }],
+  [3, 'local', 'O livro que não virou cinza', ['Grand Line'], ['NPC-007'], {
+    sinal: 'Veio numa rede de pesca: um grimório sem dono que devia ter virado pó. Estala quando alguém fala em dívida. {1} quer guardá-lo num cofre. Um colecionador, na ponte de cima, já mandou contar as moedas.',
+    a: ['Escoltar o livro pela ponte', 'A ponte balança, e a escolta dele também', 'ferida', 'Alguém corta a corda do lado esquerdo. O livro não cai. O capitão quase.', 2],
+    b: ['Contar ao colecionador por onde ela vai', 'O livro ouve tudo', 'nome', 'As moedas chegam frias. À noite, uma página aparece dobrada debaixo do travesseiro do capitão, em branco.', -2, 'paga'],
+    c: ['Ler as cartas presas na capa e achar a família', 'Leva um dia inteiro', 'dia', 'A última carta é de uma filha. Quando leem o nome dela em voz alta, o livro para de estalar.', 1]
+  }],
+  [3, 'regional', 'Estaleiros de braços cruzados', ['Grand Line'], ['CAN-ASTA', 'CAN-NOELLE-SILVA'], {
+    sinal: 'Os martelos pararam. Dobraram a taxa de quem não tem magia, e os carpinteiros sentaram. {1} senta com eles e fala alto demais. {2} encara os cavaleiros do outro lado da rua, e um deles é parente.',
+    a: ['Guardar o depósito enquanto ninguém trabalha', 'Corsário gosta de greve', 'ferida', 'Vêm nove pelos fundos e voltam nove, mais devagar. {1} grita que o bando é incrível. O porto ouve.', 2],
+    b: ['Trabalhar para os nobres no lugar deles', 'Prego mal batido também é recado', 'casco', 'Pagam bem. De noite, alguém afrouxa o leme do bando, só um pouco.', -2, 'paga'],
+    c: ['Dividir a comida do porão com o piquete', 'Greve comprida, panela curta', 'comida', '{2} diz que não está com fome. Repete duas vezes.', 1, 'paz']
+  }],
+  [3, 'regional', 'Nuvens da cor errada', ['Grand Line'], ['CAN-MEREOLEONA-VERMILLION', 'CAN-YUNO'], {
+    sinal: 'Nuvens roxas rasgam vela nova, e as bússolas desistiram. {1} entrou na fumaça de mangas arregaçadas, atrás de quem está fazendo aquilo. {2} segura um corredor de vento para os barcos e parece entediado.',
+    a: ['Fechar a fuga pelo mar', 'Quem foge de {1} foge com vontade', 'casco', 'O fugitivo vê o bando, vê {1} saindo da fumaça e se entrega ao bando.', 2, 'paz'],
+    b: ['Catar pedra carregada na beira da zona', 'Elas não gostam de porão', 'casco', 'Metade das pedras vira lucro. A outra metade vira um buraco redondo na despensa.', -1, 'paga'],
+    c: ['Puxar os barcos pequenos para o corredor de vento', 'O vento é de graça, o braço não', 'dia', 'O último é um bote com um galo na proa. {2} segura o vento mais um pouco, sem que ninguém peça.', 1]
+  }],
+  [3, 'raro', 'O velhinho da plaqueta', ['East Blue'], ['CAN-JULIUS-NOVACHRONO'], {
+    sinal: 'Num leilão de baús velhos, {1}, de barba falsa, levanta a plaqueta para tudo, encantado. Atrás da lona, uma faca corta a corda da tenda, devagar.',
+    a: ['Segurar quem corta a corda', 'São dois, e têm pressa', 'ferida', 'A tenda treme e fica. {1} aperta a mão do capitão com as duas mãos e pergunta se ele sabe fazer algum truque.', 2],
+    b: ['Subir o lance do velhinho', 'Ele vai ficar feliz com a disputa', 'moedas', 'O bando ganha um baú de mapas errados. {1} aplaude e se oferece para ler os erros.', 0],
+    c: ['Levar um baú na confusão', 'O relógio dele anda esquisito', 'nome', 'O capitão pisca. O baú está de volta no lugar, e {1} do outro lado da rua, acenando.', -2]
+  }],
+
+  // Dojôs da Lâmina Espiritual
+  [4, 'local', 'Lanternas na escada', ['East Blue'], [], {
+    sinal: 'Barquinhos de papel esperam nos degraus do cais, cada um com um nome. Um dono de estaleiro pôs vigias com balde na frente: diz que a luz chama o que não devia. As viúvas não discutem. Esperam.',
+    a: ['Abrir caminho até a água', 'Escada molhada e bastão', 'ferida', 'A primeira lanterna desce, depois as outras. Um vigia tira o chapéu e pede um papel.', 2, 'paz'],
+    b: ['Levar todos para a enseada ao lado, de bote', 'São muitas viagens', 'dia', 'O bando rema a noite inteira. Na última viagem, uma senhora entrega uma lanterna sem nome, para o bando.', 1],
+    c: ['Ficar do lado do estaleiro por um conserto de graça', 'A vila toda está olhando', 'nome', 'Os baldes apagam as lanternas. O casco fica bom. A estalagem está cheia, todas estão.', -2]
+  }],
+  [4, 'local', 'A última barra do pai', ['North Blue'], [], {
+    sinal: 'Dois irmãos ferreiros brigam por uma barra de aço frio. Um quer anzol, porque a família tem fome. A outra quer espada, porque a família tem dívida. A fila de fregueses finge olhar o teto.',
+    a: ['Comprar ferro comum e propor meia barra para cada um', 'Os dois vão odiar no começo', 'moedas', 'Odeiam até a hora do almoço. À tarde, os dois martelos batem no mesmo ritmo, e o cais percebe.', 2, 'paz'],
+    b: ['Pôr mais lenha: quem paga mais leva', 'Bigorna também voa', '', 'O bando compra a barra barato. Os irmãos ficam cada um numa ponta da oficina, sem o que bater.', -2, 'paga'],
+    c: ['Trabalhar o fole até eles se entenderem', 'O calor não descansa', 'dia', 'Ninguém fala. Pelo fim do dia, um passa a tenaz ao outro sem olhar, e basta.', 1]
+  }],
+  [4, 'local', 'Aposta no pátio da geada', ['Grand Line'], ['CAN-IKKAKU-MADARAME'], {
+    sinal: '{1} vai lutar contra três de uma vez e está feliz como criança. Os bastões de treino, porém, brilham demais. Um apostador conta moedas embaixo da escada, com um juiz do lado.',
+    a: ['Avisar que trocaram os bastões por aço', 'Ele vai querer brincar com o mensageiro', 'ferida', '{1} ri, agradece e convida o capitão para o lugar do quarto. Dói. Foi bom.', 2],
+    b: ['Apostar com quem sabe do truque', 'O careca gosta de surpresa', '', 'Dinheiro fácil, até que {1} lamba o corte, sorria e fique melhor.', -2, 'paga'],
+    c: ['Destrocar as armas sem ninguém ver', 'O corredor é escuro e tem guarda', 'ferida', 'Os bastões voltam a ser de pau. O apostador perde tudo sem entender, e o bando não explica.', 1]
+  }],
+  [4, 'regional', 'O sino da fenda', ['Portal do Inferno'], [], {
+    sinal: 'O sino que faz a fenda ficar quieta rachou. O novo vem de barcaça, coberto de lona, com monges em cima que não dormem há dias. No nevoeiro, alguém afia lâmina no ritmo dos remos.',
+    a: ['Escoltar a barcaça até o guincho', 'A névoa tem gente dentro', 'casco', 'Cortam as velas do bando em tiras. O sino sobe mesmo assim, e a primeira batida apaga a névoa como vela.', 2, 'paz'],
+    b: ['Vender a rota da barcaça', 'Sem sino, a fenda fala', 'nome', 'Pagam adiantado. Naquela noite, a fenda fala com o cozinheiro pelo nome.', -2, 'paga'],
+    c: ['Ajudar a remendar o sino velho', 'O som dele puxa para baixo', 'dia', 'O remendo toca meio tom errado. Serve. Os monges dormem ali mesmo, no chão.', 1]
+  }],
+  [4, 'regional', 'Cinco espadas de túmulo', ['Novo Mundo'], ['CAN-BYAKUYA-KUCHIKI', 'CAN-KENPACHI-ZARAKI'], {
+    sinal: 'Ninguém pisa no trapiche do meio. {1} espera, imóvel, que uma casa mercante devolva cinco espadas de túmulo. {2} sentou em cima dos caixotes, porque ouviu dizer que alguém ali luta bem.',
+    a: ['Convencer a casa mercante a devolver', 'Vão pôr o bando na frente', 'dia', 'São cinco espadas, uma por uma, sobre um pano branco. {1} inclina a cabeça, um dedo de altura.', 2, 'paz'],
+    b: ['Aceitar um golpe só com o homem dos caixotes', 'Um já é muito', 'ferida', '{2} usa uma mão e boceja. Depois olha o capitão caído, vê que ele está levantando, e se anima. O bando corre.', 1],
+    c: ['Levar uma caixa pela lateral', 'As pétalas não caem à toa', 'ferida', 'Uma pétala encosta na alça e a corta. A segunda pousa no ombro do capitão e espera.', -2]
+  }],
+  [4, 'raro', 'O gato da gávea', ['South Blue'], ['CAN-YORUICHI-SHIHOIN'], {
+    sinal: 'Um gato preto dorme no cesto da gávea do bando. Abre um olho dourado e diz, com voz grossa, que não vale a pena brigar por tão pouco. Na prancha, quatro caçadores de recompensa pedem licença para revistar.',
+    a: ['Dizer que a bordo não tem gato', 'O gato está bocejando alto', 'nome', 'Os caçadores juram que ouviram alguém rir. Quando vão embora, tem um peixe a menos na cozinha, e um bilhete.', 2],
+    b: ['Entregar o gato', 'O gato discorda', 'ferida', 'Dura menos que um espirro. {1}, de pé no corrimão e já sem forma de gato, conta os quatro dormindo e o capitão sentado.', -2],
+    c: ['Zarpar com gato e tudo', 'Faltou encher a água', 'comida', '{1} salta na primeira boia. Na gávea ficou o cobertor dobrado.', 1]
+  }],
+
+  // Guildas de Caçadores
+  [5, 'local', 'A menina do mapa', ['East Blue'], [], {
+    sinal: 'Uma mãe segura um sapatinho na porta da guilda. A filha seguiu um mapa desenhado em guardanapo e entrou nas grutas da maré. Dois caçadores novos sabem em qual, e querem combinar o preço primeiro.',
+    a: ['Entrar nas grutas antes da maré', 'A água sobe depressa ali', 'ferida', 'A menina está numa pedra alta, guardando um tesouro de conchas. Aceita dividir, se carregarem no colo.', 2, 'paz'],
+    b: ['Pagar os dois para irem junto', 'Podem sumir na primeira curva', 'moedas', 'Eles sabem mesmo o caminho. Na volta, um deles devolve a parte dele à mãe, sem jeito.', 1],
+    c: ['Vender tochas a quem está procurando', 'A mãe está sem nada nas mãos', '', 'Trinta tochas, trinta moedas. Uma delas acha a menina.', -1, 'paga']
+  }],
+  [5, 'local', 'Atadura pesada', ['West Blue'], [], {
+    sinal: 'A noite é de luta sem aura, gente do bairro, crianças na primeira fila. Um lutador velho cai de um soco que não devia pesar tanto. Ele aponta para as ataduras do rapaz. Já tem copo voando.',
+    a: ['Subir e desenrolar a atadura', 'O rapaz tem outra mão', 'ferida', 'A atadura brilha no escuro. O rapaz, vermelho, diz que só queria que o pai visse. O velho o chama para treinar.', 2, 'paz'],
+    b: ['Aceitar aposta enquanto ninguém decide', 'Perdedor também sabe subir no tablado', '', 'A banca enche, e o tablado cai. O bando sai com o dinheiro e uma cadeira presa no pescoço de alguém.', -2, 'paga'],
+    c: ['Tirar as crianças da primeira fila', 'Copo não tem mira', 'casco', 'Passam pelo convés do bando, que perde a pintura da amurada para um desenho de luvas.', 1]
+  }],
+  [5, 'local', 'A tenda de graça', ['West Blue'], ['CAN-LEORIO-PARADINIGHT'], {
+    sinal: '{1} atende de graça numa tenda de lona e grita com o dono da botica, que trouxe três amigos largos. Atrás dele, uma fila de estivadores verdes de peixe estragado tenta não rir.',
+    a: ['Ficar entre os três e a tenda', 'Eles ocupam a rua toda', 'ferida', 'A tenda fica em pé, o capitão mais ou menos. {1} costura o corte reclamando que assim não ganha dinheiro nunca.', 2, 'paz'],
+    b: ['Emprestar o convés como enfermaria', 'Peixe estragado é o que é', 'dia', 'Esfregam o convés duas vezes. {1} deixa um vidro de remédio e uma conta de zero moedas, assinada.', 1],
+    c: ['Derrubar a lona para o boticário', 'A fila está fraca, não cega', 'nome', 'A lona cai. Um estivador verde anota o nome do navio com a mão tremendo.', -2, 'paga']
+  }],
+  [5, 'regional', 'Envelopes trocados', ['Grand Line'], [], {
+    sinal: 'Um escrivão da guilda chora em cima de dois envelopes. Trocou os lacres: os caçadores foram atrás de um mercador que nunca fez nada, e um assassino recebeu os votos de boa viagem.',
+    a: ['Alcançar os caçadores e mostrar o erro', 'Eles atiram antes de ler', 'casco', 'O primeiro tiro é na vela. O segundo não vem, porque alguém enfim abriu o envelope. O mercador abraça até o mastro.', 2, 'paz'],
+    b: ['Vender a história ao jornal', 'A guilda lê jornal', 'nome', 'Sai na capa. O escrivão perde o emprego e o mercador perde mais um dia.', -1, 'paga'],
+    c: ['Pedir ao porto que esconda o mercador', 'O porto quer saber por quê', 'dia', 'Ele passa a noite vestido de peixeira. Passa bem, dizem.', 1]
+  }],
+  [5, 'regional', 'A joia que era vidro', ['Novo Mundo'], ['CAN-GING-FREECSS'], {
+    sinal: 'O leilão ia bem até {1} gritar, do fundo, que a relíquia era vidro. Saiu pela janela. Agora dois sindicatos se olham, os portões desceram, e o vidro continua muito bonito no pedestal.',
+    a: ['Provar que é vidro antes que atirem', 'Alguém pagou por aquilo', 'ferida', 'O capitão risca o copo com a joia, e a joia é que risca. Uma garrafa voa. Depois, por milagre, uma gargalhada.', 2, 'paz'],
+    b: ['Comprar barato de quem está fugindo', 'A saída tem duas revistas', '', 'O pânico faz desconto. Na revista, uma das peças do bando também era vidro.', -1, 'paga'],
+    c: ['Tirar os criados pelos canais de serviço', 'Os túneis são estreitos', 'casco', 'No último túnel, {1} está sentado, comendo. Aponta a saída certa e pede que não digam que ele estava ali.', 1]
+  }],
+  [5, 'raro', 'A dívida da menina de laço', ['East Blue'], ['CAN-BISCUIT-KRUEGER'], {
+    sinal: '{1}, de laço e vestido, cobra uma dívida antiga de um joalheiro que se dizia morto. Ele está branco. Na porta, três ladrões veem uma menina sozinha e se acham com sorte.',
+    a: ['Avisar os ladrões para irem embora', 'Eles vão rir do aviso', 'ferida', 'Riem, e acertam o capitão. {1} suspira. O telhado do vizinho ganha três ladrões.', 2],
+    b: ['Propor que ele pague trabalhando', 'Ela testa quem fala em nome dos outros', 'dia', '{1} dá um empurrãozinho no mediador, que descobre onde fica a parede. Aceita o acordo.', 1],
+    c: ['Ajudar os ladrões', 'É só uma menina', 'ferida', 'Não é só uma menina.', -2]
+  }],
+  // Serras da Respiração
+  [6, 'local', 'A aposta da fornada', ['South Blue'], ['NPC-005'], {
+    sinal: 'É festa da primeira fornada, e dois aprendizes apostaram quem tempera mais rápido. A brasa pulou. O galpão dos pêssegos solta fumaça doce, e os dois ainda discutem quem estava ganhando.',
+    a: ['Entrar na fila dos baldes', 'Telha quente escolhe a cabeça', 'ferida', 'O galpão fica preto e em pé. {1} chega, olha os dois aprendizes e aponta a fila dos baldes vazios. Para a vida toda.', 2, 'paz'],
+    b: ['Salvar os pêssegos e cobrar frete', 'O dono do pomar está olhando', '', 'Metade da safra sai a tempo, pela metade do preço da safra.', -1, 'paga'],
+    c: ['Molhar o telhado do lado com a bomba do navio', 'O navio fica sem água de beber', 'comida', 'O fogo morre de tédio. Alguém traz pêssego assado sem querer, e é o melhor da festa.', 1]
+  }],
+  [6, 'local', 'Flores roxas antes do escuro', ['South Blue'], [], {
+    sinal: 'O sino bateu cedo. Um menino subiu a serra para colher flor para a avó, e o vento derrubou a cerca que segura a mata. A mãe dele pede lanterna de porta em porta. O sol está na altura do ombro.',
+    a: ['Subir a trilha com tochas', 'Alguma coisa desce quando o sol desce', 'ferida', 'O menino vem com os braços cheios de flor. O que vinha atrás dele cheira as flores e não passa.', 2],
+    b: ['Levantar a cerca com os carpinteiros', 'O menino ainda está do lado de lá', 'dia', 'Deixam um vão do tamanho dele. Ele chega correndo, e fecham.', 1, 'paz'],
+    c: ['Vender lanternas à mãe', 'Ela não vai pechinchar', '', 'Ela paga com a aliança e corre. O capitão fica com a aliança na mão por muito tempo.', -2, 'paga']
+  }],
+  [6, 'local', 'O telhado da viúva', ['South Blue'], ['CAN-TANJIRO-KAMADO'], {
+    sinal: '{1} conserta um telhado que não é dele, com pregos na boca. Lá embaixo, um cobrador de terras chuta os cestos de fruta de uma viúva e pede a escritura. {1} desce a escada, ainda educado.',
+    a: ['Conferir os recibos junto com ele', 'Conta errada irrita quem errou', 'ferida', 'O juro foi inventado duas vezes. O porrete sai, e {1} pede desculpa antes e depois.', 2, 'paz'],
+    b: ['Comprar a safra para ela pagar', 'Fruta madura não espera porto', 'moedas', 'O navio cheira a pêssego por uma semana. A viúva manda o bando sentar e comer.', 1],
+    c: ['Ajudar o cobrador a medir o pomar', 'O rapaz do telhado tem bom faro', 'nome', '{1} não grita. Pergunta se o bando dorme bem, e parece querer saber.', -2, 'paga']
+  }],
+  [6, 'regional', 'Tosse roxa', ['Grand Line'], ['CAN-SHINOBU-KOCHO'], {
+    sinal: 'Três vilas tossem roxo, e nenhum barqueiro atravessa o canal. {1} empilha caixas de remédio na areia, sorrindo, e procura um capitão que não tenha medo de flor.',
+    a: ['Levar as caixas pelo canal', 'O ar do canal arranha', 'ferida', '{1} dá ao bando uma colher amarga antes e outra depois. Na terceira vila, já tem criança pedindo doce.', 2, 'paz'],
+    b: ['Espantar quem saqueia as casas vazias', 'O remédio vai esperar por isso', 'casco', 'As casas ficam em paz. {1} agradece, sorrindo, e o bando não sabe se foi bronca.', 1],
+    c: ['Vender pano molhado na fila', 'A fila está doente, não surda', '', 'O pano não serve para nada, e o bando sabia.', -2, 'paga']
+  }],
+  [6, 'regional', 'O braseiro apagado', ['Portal do Inferno'], [], {
+    sinal: 'Uma onda apagou o braseiro que mantém longe o que mora no escuro. Os guardas batem pederneira de mão molhada. No muro leste, uma pedra cai sozinha. Depois outra.',
+    a: ['Segurar o muro até o fogo pegar', 'O que sobe não cansa', 'ferida', 'Uma faísca, duas, e o muro inteiro fica cor de laranja. Do outro lado, muitos passos descem.', 2, 'paz'],
+    b: ['Dar o óleo e a resina do navio', 'Óleo e faísca no mesmo cais', 'casco', 'Pega de uma vez, com um pedaço da proa junto. Ninguém reclama da proa.', 1],
+    c: ['Cobrar lugar no navio de quem quer sair', 'A noite é longa para quem fica', '', 'Embarcam onze. Os que ficam não acenam, estão de costas, olhando o muro.', -2, 'paga']
+  }],
+  [6, 'raro', 'Delicioso', ['East Blue'], ['CAN-KYOJURO-RENGOKU'], {
+    sinal: '{1} come ensopado e elogia aos gritos, a cada colher. O velho cozinheiro ri. Cinco piratas entram para cobrar proteção, e o mais novo põe a mão na panela.',
+    a: ['Levar os fregueses para fora', 'Uma cadeira sempre voa', 'ferida', 'Sai o último freguês, e tudo já terminou. {1} pede outra tigela e paga também a dos piratas.', 2],
+    b: ['Propor aos piratas que se sentem e comam', 'Eles querem dinheiro, não sopa', 'moedas', 'O bando paga cinco tigelas. No meio da segunda, um deles pergunta a receita.', 1],
+    c: ['Ficar com a parte dos piratas', 'O homem da capa ouve bem', 'nome', '{1} para de comer. O silêncio é a pior parte.', -2]
+  }],
+
+  // Ilhas-Templo de Ki
+  [7, 'local', 'O juiz sumiu', ['East Blue'], [], {
+    sinal: 'O festival das crianças parou no meio do tambor. O juiz sumiu, e dois mestres de escola, muito sérios, começam a arregaçar as mangas. Uma menina de faixa branca pergunta se ganhou.',
+    a: ['Achar o juiz pelas tavernas', 'Alguém pagou a bebida dele', 'dia', 'Ele volta de cabeça molhada e julga com muita dignidade, sentado. A menina ganhou.', 2, 'paz'],
+    b: ['Apitar a final', 'Quem perde escolhe o culpado', 'ferida', 'O mestre que perde discorda com o cotovelo. As crianças acham o melhor momento da festa.', 1],
+    c: ['Aceitar aposta na briga dos mestres', 'Tem criança olhando', '', 'Dá bom dinheiro. A menina de faixa branca tira a faixa.', -2, 'paga']
+  }],
+  [7, 'local', 'Uma carta no sétimo dia', ['Ilhas do Céu'], [], {
+    sinal: 'Um aprendiz olha para baixo, na beira da nuvem, com uma carta amassada. A irmã está doente no Mar Azul. O jejum dele acaba daqui a dias, e o abade não abre exceção para quem ama alguém.',
+    a: ['Pedir ao abade, e aceitar a prova dele', 'A prova é ficar parado', 'dia', 'O capitão fica num pé só até o sino. O abade abre o portão e manda o aprendiz levar pão.', 2],
+    b: ['Levar o remédio e a carta no lugar dele', 'É desvio e é botica', 'moedas', 'O rapaz escreve a resposta no verso, porque só tem aquela folha.', 1],
+    c: ['Cobrar para esconder o rapaz no porão', 'Templo tem bons vigias', 'nome', 'Ele paga com o que tem, um sino pequeno. O sino toca na escada, e todos olham.', -1, 'paga']
+  }],
+  [7, 'local', 'O cofre de pedras', ['East Blue'], ['CAN-YAMCHA', 'CAN-VIDEL'], {
+    sinal: '{1} dá um salto a mais, para as moças da frente. {2} finge que não viu. O dinheiro da festa é para o telhado da escola, e um homem de chapéu branco arrasta o cofre para trás das palmeiras.',
+    a: ['Cortar o caminho do bote', 'Ele tem dois ajudantes', 'ferida', 'O cofre volta molhado. {2} conta as moedas em voz alta, para todos ouvirem, e a areia aplaude.', 2, 'paz'],
+    b: ['Avisar a moça no intervalo', 'O homem já está remando', '', '{2} nada mais rápido do que ele rema. {1} pergunta se alguém reparou no salto.', 1],
+    c: ['Exigir metade para ficar calado', 'É o telhado de uma escola', 'nome', 'O homem paga em moeda miúda. Muito miúda, de criança.', -2, 'paga']
+  }],
+  [7, 'regional', 'Relâmpago na nuvem', ['Ilhas do Céu'], ['CAN-PICCOLO'], {
+    sinal: 'A nuvem do sul está trincando de luz. {1} carrega aprendizes dois a dois, debaixo da capa, sem comentar. Do outro lado, piratas de vela preta enchem barris nos reservatórios do templo.',
+    a: ['Levar os menores pela ponte', 'A ponte dá choque', 'ferida', 'O capitão chega de cabelo em pé, com quatro crianças achando graça. {1} quase sorri. Quase.', 2, 'paz'],
+    b: ['Expulsar os piratas da água', 'Chão molhado e raio', 'casco', 'Um raio resolve a discussão, mais ou menos no meio. A água fica.', 1],
+    c: ['Encher os barris do navio também', 'A água é a que eles têm', 'nome', 'Ninguém impede. {1} olha de longe, com uma criança embaixo de cada braço.', -2, 'paga']
+  }],
+  [7, 'regional', 'A chave combinada', ['Novo Mundo'], [], {
+    sinal: 'O favorito do torneio perdeu de propósito e chorou ao sair. A mulher do segundo favorito não aparece desde ontem. Um mestre velho procura gente de fora para vigiar os vestiários e confiar um segredo.',
+    a: ['Achar a família presa pelo cartel', 'Cobrador luta sem regra', 'ferida', 'Ela estava num quarto de hotel, dando ordem nos vigias. O marido vence a final olhando para a arquibancada.', 2, 'paz'],
+    b: ['Apostar em quem vai cair', 'Os mestres contam moedas também', 'nome', 'O bando acerta as três. O mestre velho devolve o aperto de mão que tinha dado.', -2, 'paga'],
+    c: ['Entrar no torneio e estragar a chave', 'São lutadores de verdade', 'ferida', 'O capitão ganha uma, perde a outra e atrapalha tudo. O cartel nunca tinha previsto alguém tão teimoso.', 1]
+  }],
+  [7, 'raro', 'Mau humor fora de rota', ['Grand Line'], ['CAN-VEGETA'], {
+    sinal: '{1} come sozinho, com um exército de pratos vazios em volta e a testa franzida. Dois capitães acham engraçada a altura dele. O taverneiro já tirou o quadro da parede.',
+    a: ['Tirar a clientela pela cozinha', 'Os dois estão no caminho', 'ferida', 'Uma cotovelada bêbada, e estão todos na rua. Lá dentro, um barulho só. {1} sai palitando os dentes.', 2],
+    b: ['Explicar aos dois com quem estão falando', 'O aviso parece piada', '', 'Acham a melhor piada da noite. {1} se levanta, e a piada acaba.', 1],
+    c: ['Rir junto', 'A altura é assunto sério', 'ferida', 'O capitão acorda na areia, ao lado dos outros dois. O quadro da taverna está salvo.', -2]
+  }],
+
+  // Fortalezas do Ferro Negro
+  [8, 'local', 'A picareta do morto', ['North Blue'], [], {
+    sinal: 'Enterram um mineiro debaixo de chuva fina. O capataz espera a última pá de terra e estende um papel ao filho dele: o rapaz vai trabalhar até pagar a picareta quebrada. Ninguém no enterro olha para cima.',
+    a: ['Pedir para ver o livro da mina', 'Os vigias têm porrete de ferro', 'ferida', 'A picareta tinha sido paga duas vezes. Um vizinho levanta os olhos. Depois todos.', 2, 'paz'],
+    b: ['Pagar a picareta', 'Papel desses sempre tem outro', 'moedas', 'O rapaz rasga o papel em cima da terra. O capataz diz até logo.', 1],
+    c: ['Comprar do capataz o contrato do rapaz', 'É gente, não ferramenta', 'nome', 'O capataz faz preço de amigo. Ninguém no enterro esquece o rosto do bando.', -2]
+  }],
+  [8, 'local', 'O morro das espadas', ['North Blue'], [], {
+    sinal: 'O morro onde se crava a espada dos mortos está cheio de buraco. Uma viúva atravessou três ilhas para deixar ali o sabre do marido e agora não larga dele. Os ladrões vêm à noite.',
+    a: ['Fazer vigília com ela', 'A noite é fria, e eles vêm armados', 'ferida', 'Eles sobem com um saco e descem sem ele. De manhã, ela crava o sabre e fica mais um pouco.', 2, 'paz'],
+    b: ['Achar o barco deles à luz do dia', 'Ancoradouro escondido tem dono', 'casco', 'As espadas voltam ao morro numa carroça emprestada. Ninguém sabe qual era de quem. Cravam todas.', 1],
+    c: ['Comprar o ferro dos ladrões', 'Tem nome gravado nele', 'nome', 'Ferro bom, barato. Cada barra tem um nome que ainda dá para ler.', -2, 'paga']
+  }],
+  [8, 'local', 'Troncos no desfiladeiro', ['North Blue'], ['CAN-PIPPIN', 'CAN-JUDEAU'], {
+    sinal: 'Desertores magros fecharam a estrada com troncos e pedem metade da carne. {1} segura os cavalos. {2} gira uma faca entre os dedos e conta quantos deles conseguem mesmo ficar de pé.',
+    a: ['Abrir a passagem sem matar ninguém', 'Fome puxa gatilho', 'ferida', 'Uma flecha torta acha a perna do capitão. Quem atirou começa a chorar. {1} põe o rapaz na carroça.', 2, 'paz'],
+    b: ['Dar um barril do navio e abrir a conversa', 'Os dois lados desconfiam de presente', 'comida', 'Comem com a mão, sentados na neve, todos juntos. {2} guarda a faca.', 1],
+    c: ['Vender comida aos desertores pelas costas', 'Eles pagam com espada roubada', 'nome', 'Três espadas por um saco de farinha. {2} reconhece uma delas.', -2, 'paga']
+  }],
+  [8, 'regional', 'Tosse de fuligem', ['Portal do Inferno'], ['NPC-012'], {
+    sinal: 'Metade da guarnição tosse preto, e a outra metade dorme em pé. {1} puxa o guincho com as próprias mãos. Do muro, dá para ver que as coisas lá embaixo já perceberam.',
+    a: ['Assumir um turno no muro', 'O turno da noite tem visita', 'ferida', 'Testam a corda sete vezes. Na oitava, amanhece. {1} aperta a mão de cada um do bando.', 2, 'paz'],
+    b: ['Dar os remédios e o caldo do navio', 'O bando fica sem', 'comida', 'O primeiro soldado para de tossir e pede silêncio, só para ouvir.', 1],
+    c: ['Cobrar o que quiser pelo remédio', 'Eles vão pagar, e vão lembrar', '', '{1} paga até a última moeda, sem discutir. Pede um recibo com o nome do capitão.', -2, 'paga']
+  }],
+  [8, 'regional', 'Uma lanterna na planície', ['Inferno'], ['CAN-CAVALEIRO-DA-CAVEIRA'], {
+    sinal: 'Dois feridos acenam com uma lanterna quase morta, correndo pela planície de cinza. Atrás deles vem muita coisa. Um relâmpago de aço corta o escuro ao lado: {1} passa, e não para.',
+    a: ['Abrir caminho até a lanterna', 'O que vem atrás corre mais', 'ferida', 'A lanterna apaga na mão do capitão, mas já estão nas cordas. Um deles repete obrigado até perder a voz.', 2],
+    b: ['Fazer barulho do outro lado', 'O barulho leva ao navio', 'casco', 'Todas as panelas do navio viram sino. Funciona bem demais, e o casco sabe.', 1],
+    c: ['Subir as cordas primeiro', 'De cima, dá para ouvir', 'nome', 'A lanterna para no meio da planície. O bando sobe olhando para as próprias mãos.', -2]
+  }],
+  [8, 'raro', 'O homem do galpão', ['South Blue'], ['CAN-GUTS'], {
+    sinal: 'O carpinteiro alugou o galpão a um gigante com febre e se arrependeu. {1} respira lá dentro como um fole. Com o anoitecer, um frio sobe do trapiche e anda na direção dele, passando pelas casas.',
+    a: ['Tirar as famílias e fechar a rua com sal e fogo', 'Aço comum não assusta frio', 'ferida', 'A rua aguenta. No galpão, ferro bate a noite toda. De manhã, está vazio, e tem prata em cima da bancada.', 2, 'paz'],
+    b: ['Deixar remédio e água na porta', 'O frio também quer entrar', 'comida', 'Uma mão enorme puxa o balde para dentro. Nenhuma palavra. O balde volta vazio.', 1],
+    c: ['Acordar o homem e mandá-lo embora', 'Ele acorda com a espada', 'casco', 'O galpão vira dois meios galpões. {1} pisca, entende onde está e pede desculpa ao carpinteiro.', -1]
+  }],
+
+  // Oficinas da Troca
+  [9, 'local', 'A perna do velho marinheiro', ['South Blue'], [], {
+    sinal: 'Um velho marinheiro amarra com arame a dobradiça da perna de bronze. A oficina cobra o preço de um barco pela peça. Dois aprendizes cochicham no portão com sucata nos bolsos e medo do gerente.',
+    a: ['Montar a peça com os aprendizes, no convés', 'O gerente chama aquilo de crime', 'dia', 'Fica torta, faz barulho e anda. O velho dança uma volta no cais só para provar.', 2, 'paz'],
+    b: ['Pagar a peça da oficina', 'Ainda vão cobrar a montagem', 'moedas', 'Cobram a montagem. O velho anda até o fim do cais e volta, sério, conferindo.', 1],
+    c: ['Contar ao gerente o que tem nos bolsos deles', 'São dois meninos', 'nome', 'O gerente dá desconto ao bando. Os aprendizes esvaziam os bolsos em cima da mesa: arame e pão.', -2, 'paga']
+  }],
+  [9, 'local', 'Baldes vazios', ['West Blue'], [], {
+    sinal: 'A cisterna do oásis rachou. Duas filas, a do alto e a de baixo, se acusam com balde na mão, e a água escorre pela praça enquanto isso.',
+    a: ['Cavar a vala e escorar a pedra', 'A borda molhada cede', 'ferida', 'A borda cede e leva o capitão junto, até a cintura. As duas filas puxam a mesma corda.', 2, 'paz'],
+    b: ['Seguir o cano até achar o desvio', 'Tem gente guardando o cano', 'ferida', 'O cano termina no pomar de um mercador. A praça toda vai ver as laranjas dele.', 1],
+    c: ['Vender a água do navio', 'Água cara tem gosto', '', 'Os baldes enchem, e os bolsos também. Ninguém agradece em voz alta.', -2, 'paga']
+  }],
+  [9, 'local', 'O muro e as lágrimas', ['Grand Line'], ['CAN-ALEX-LOUIS-ARMSTRONG'], {
+    sinal: '{1}, sem camisa e em prantos, ergue muros para pescadores que perderam a casa na ressaca. Não cobra nada. Os fiscais do porto acham isso muito suspeito e trazem um embargo selado.',
+    a: ['Carregar pedra com os vizinhos', 'O fiscal anota os nomes', 'dia', 'Três casas antes do sol. {1} abraça cada pessoa do bando. Dói bastante.', 2, 'paz'],
+    b: ['Mostrar no cais quanto a obra ia custar', 'A empreiteira tem amigos noturnos', 'casco', 'O fiscal muda de cor. De noite, mexem nas amarras do navio.', 1],
+    c: ['Entregar o embargo no lugar do fiscal', 'Ele vai chorar mais', 'nome', '{1} lê, chora e continua. O dinheiro do fiscal vem úmido.', -2, 'paga']
+  }],
+  [9, 'regional', 'O cais fechado', ['Grand Line'], ['CAN-SCAR', 'CAN-ROY-MUSTANG'], {
+    sinal: 'Botes militares revistam cada caixa. {1} derrubou duas oficinas do Estado, e {2} fechou o porto para achá-lo. Os operários dormem no chão do cais. Num beco, alguém de capuz divide o pão com eles.',
+    a: ['Levar os operários para casa', 'Quem ajuda na saída parece cúmplice', 'nome', 'O soldado faz a mesma pergunta três vezes. Do outro lado da rua, {2} olha a chuva e manda deixar passar.', 2, 'paz'],
+    b: ['Mostrar ao coronel as saídas do porto', 'O homem do capuz viu', 'ferida', 'A mão dele encosta na parede ao lado do capitão, e a parede deixa de existir. Era um aviso.', -1, 'paga'],
+    c: ['Dividir a comida com quem dorme no cais', 'A fila é longa', 'comida', 'O de capuz pega o último pão e o devolve cortado ao meio.', 1]
+  }],
+  [9, 'regional', 'O recife que endurece', ['Portal do Inferno'], [], {
+    sinal: 'Um brigue vazio tem o mastro metade madeira, metade pedra. Alguém riscou um círculo no fundo do recife e foi embora sem apagar. Três alquimistas discutem na praia quem mergulha.',
+    a: ['Dar cabo e fôlego a quem mergulha', 'A água fica áspera lá embaixo', 'ferida', 'Um deles apaga a última linha com o cotovelo. O capitão sobe com a palma da mão lisa como louça, e ela volta aos poucos.', 2, 'paz'],
+    b: ['Rebocar os barcos presos', 'O casco também endurece', 'casco', 'Saem quatro barcos. A proa do bando agora faz barulho de prato.', 1],
+    c: ['Desmontar o brigue de pedra', 'O círculo ainda trabalha', 'casco', 'Pedra bonita. Pesa mais a cada hora.', -1, 'paga']
+  }],
+  [9, 'raro', 'A rodada do fugitivo', ['West Blue'], ['CAN-GREED'], {
+    sinal: '{1} comprou todas as garrafas do salão e brinda com quem nunca viu na vida. Na esquina, quatro homens de uniforme fecham a rua. O dono do salão ainda não decidiu se chora ou se cobra.',
+    a: ['Tirar o pessoal pelos fundos', 'Fundos também têm uniforme', 'ferida', 'Sai até o pianista. Quando a porta cai, só tem {1} lá dentro, contente, e a claraboia aberta.', 2, 'paz'],
+    b: ['Aceitar um copo e contar uma história boa', 'O tempo está passando', '', '{1} ri tanto que promete pagar em dobro. E paga, em moeda velha, antes de sumir.', 1],
+    c: ['Chamar os uniformes', 'Ele chama todos ali de dele', 'nome', 'Pagam. {1} tira a jaqueta sem pressa e pergunta ao bando se o copo estava bom.', -2, 'paga']
+  }],
+
+  // Atóis dos Despertos
+  [10, 'local', 'O farol que pisca', ['East Blue'], [], {
+    sinal: 'O farol velho está desligado há anos e pisca, forte e fora de ritmo. Lá em cima, um garoto se trancou com medo de si mesmo. Ao pé da escada, a mãe pede calma a vizinhos com tochas.',
+    a: ['Subir devagar, sem arma', 'Cada susto é um clarão', 'ferida', 'O capitão chega cego ao último degrau e conta uma piada ruim. A luz tremula, e fica fraquinha, de riso.', 2, 'paz'],
+    b: ['Levar mãe e filho a um porto calmo', 'A vila fecha o poço para o navio', 'comida', 'De noite, o convés tem luz de graça. O garoto aprende a apagá-la para dormir.', 1],
+    c: ['Chamar os caçadores para os vizinhos', 'Eles vêm com gaiola', 'nome', 'A gaiola é do tamanho do garoto. Os vizinhos apagam as tochas, um a um, sem se olhar.', -2, 'paga']
+  }],
+  [10, 'local', 'A moça da fenda azul', ['Ilha dos Homens-Peixe'], [], {
+    sinal: 'Uma moça humana que respira no fundo do mar se escondeu entre os pescadores, para não casar com quem escolheram. Homens de cima agitam um contrato. Os pescadores fecham a roda em volta dela, sem combinar.',
+    a: ['Dizer na junta que aquele papel não vale aqui embaixo', 'A escolta não gosta de advogado', 'ferida', 'A junta vota com as mãos levantadas. Um dos homens vota com o punho, e perde.', 2, 'paz'],
+    b: ['Pagar a multa do contrato', 'Podem voltar pedindo outra', 'moedas', 'Ela assina o próprio nome no recibo, pela primeira vez.', 1],
+    c: ['Entregar a moça', 'O cais inteiro está na roda', 'nome', 'Ela não chora. Quando o barco sobe, a roda continua no lugar, com o espaço dela vazio.', -2, 'paga']
+  }],
+  [10, 'local', 'Farinha no ar', ['Grand Line'], ['CAN-NOTURNO-KURT-WAGNER', 'CAN-HOMEM-DE-GELO-BOBBY-DRAKE'], {
+    sinal: 'O refúgio abriu uma feira para os vizinhos perderem o medo. {2} faz cisne de gelo para o suco. {1} vende torta e capricha no sorriso. Um sujeito rasga um saco de farinha e grita que é veneno.',
+    a: ['Provar a comida na frente de todos', 'Alguém pôs pó de coceira na torta', 'ferida', 'O capitão coça até a alma e repete a torta. A praça cai na risada, e a fila volta.', 2, 'paz'],
+    b: ['Cercar o sujeito da farinha com {1}', 'Ele não veio sozinho', 'ferida', '{1} some e aparece três vezes. Na terceira, segura os três pela gola e pede licença às senhoras.', 1],
+    c: ['Comprar as barracas de quem corre', 'O refúgio vê quem compra', '', 'Tudo pela metade. O cisne de gelo derrete olhando para o bando.', -2, 'paga']
+  }],
+  [10, 'regional', 'Três barcos na neblina', ['Grand Line'], ['CAN-TEMPESTADE-ORORO'], {
+    sinal: 'Um relâmpago desenha um corredor no meio da neblina e o mantém aberto. {1} está de pé numa proa pequena, de braços erguidos e exausta. Atrás dela, três barcos cheios de crianças. Em volta, caçadores.',
+    a: ['Levar um dos barcos a reboque pelo corredor', 'Os caçadores atiram no vulto', 'casco', 'Dois tiros na popa. Quando saem ao sol, {1} abaixa os braços, senta e dorme ali mesmo.', 2, 'paz people:fac-x:1'],
+    b: ['Acender lanternas para o lado errado', 'Isca também se morde', 'casco', 'Os caçadores seguem o bando por horas. Que capitão estranho, devem pensar, rindo sozinho.', 1],
+    c: ['Vender a direção do corredor', 'São crianças', 'nome', 'Pagam bem. O corredor fecha no mesmo minuto, e chove em cima do bando durante dois dias.', -2, 'paga']
+  }],
+  [10, 'regional', 'Ferro louco', ['Novo Mundo'], [], {
+    sinal: 'Os pregos do convés vibram. Uma tempestade magnética arrancou âncoras e jogou quatro navios na areia. Os despertos do atol e os mercadores discutem quem manda no salvamento, e ninguém está salvando.',
+    a: ['Rebocar com corda e bote de madeira', 'Ferro solto voa baixo', 'ferida', 'Uma panela passa assobiando. O quarto navio desencalha com todo mundo puxando, sem lado nenhum.', 2, 'paz'],
+    b: ['Repartir o comando: um manda na areia, outro na água', 'Vão testar quem propôs', 'comida', 'Aceitam depois de um almoço, pago pelo bando.', 1],
+    c: ['Recolher as caixas da areia', 'Os dois lados têm lista', 'nome', 'Oito caixas. Pela primeira vez no dia, os dois lados concordam em alguma coisa, e é sobre o bando.', -2, 'paga']
+  }],
+  [10, 'raro', 'Uma garrafa para o ferreiro', ['South Blue'], ['CAN-LOGAN-WOLVERINE'], {
+    sinal: '{1} deixou uma garrafa num túmulo e agora bebe a outra, de costas para a porta. Seis mercenários acham que ele é outra pessoa. Um deles engatilha a besta com a mão suada.',
+    a: ['Dizer aos seis que é o homem errado', 'O chefe não gosta de errar', 'ferida', 'O chefe empurra o capitão pela janela e então olha melhor quem está no balcão. Pede desculpa ao balcão.', 2],
+    b: ['Salvar a dona da taverna e os copos bons', 'Tem uma besta no caminho', '', 'Seis bestas viram doze pedaços. Nenhum copo quebrado. {1} deixa a gorjeta debaixo do cinzeiro.', 1],
+    c: ['Apostar nos seis', 'Ele escutou', '', '{1} ri pelo nariz. O bando perde a aposta em menos tempo do que levou para fazê-la.', -1]
+  }],
+
+  // Portos de Detetives
+  [11, 'local', 'O filho do relojoeiro', ['West Blue'], [], {
+    sinal: 'Um relojoeiro bate de porta em porta com um relógio parado na mão. O filho viu um fiscal receber dinheiro e não voltou para casa. As venezianas se fecham à frente dele, uma por uma, sempre um pouco antes.',
+    a: ['Seguir o rastro de óleo até o armazém', 'O escuro tem cassetete', 'ferida', 'O menino desmontou a fechadura por dentro e só esperava uma distração. O bando serviu.', 2, 'paz'],
+    b: ['Pagar por uma soltura sem barulho', 'O informante vende dos dois lados', 'moedas', 'O menino aparece na praça ao meio-dia, comendo um doce. Lembra o rosto de todos.', 1],
+    c: ['Dizer ao fiscal que o pai anda perguntando', 'A rua inteira ouve atrás da veneziana', 'nome', 'O fiscal paga e manda flores à relojoaria. O pai entende as flores.', -2, 'paga']
+  }],
+  [11, 'local', 'Velório na garoa', ['West Blue'], [], {
+    sinal: 'Velam um vigia honesto na capela do cais. Dois chefes de bairro ocupam cada um uma ponta da escadaria, com casacos longos e gente dentro deles. A viúva acende outra vela no lugar da que apagou.',
+    a: ['Ficar na porta da capela com os vizinhos', 'Entre dois casacos longos', 'ferida', 'Alguém empurra, alguém empurra de volta, e o capitão está no meio. A reza não para nenhuma vez.', 2, 'paz'],
+    b: ['Pedir aos dois chefes que esperem o enterro', 'Um deles vai rir', 'dia', 'Um deles ri. O outro tira o chapéu, porque conheceu o vigia. O primeiro para de rir.', 1],
+    c: ['Vender a um deles o lado do bando', 'A viúva está vendo', 'nome', 'Combinado e pago. A vela da viúva apaga de novo, e desta vez ela olha para o capitão.', -2, 'paga']
+  }],
+  [11, 'local', 'O baile das dívidas', ['West Blue'], ['CAN-OSWALD-COBBLEPOT-PINGUIM', 'CAN-JIM-GORDON'], {
+    sinal: '{1} dá um jantar para marinheiros pobres, com orquestra. Quem deve sai pela porta dos fundos sem o barco. {2}, de paletó emprestado, segura uma taça sem beber e tenta ver o que assinam.',
+    a: ['Copiar o livro de dívidas para o homem do paletó', 'O corredor dos fundos tem porteiro', 'ferida', 'O porteiro acha o capitão, mas não acha o papel, que saiu dentro de uma torta. {2} come a torta com cuidado.', 2],
+    b: ['Avisar na entrada: comam e não assinem', '{1} não gosta de prato raspado', '', 'Comem tudo e não assinam nada. A orquestra toca para um anfitrião muito vermelho.', 1, 'paz'],
+    c: ['Fechar negócio com o anfitrião', 'Ele nunca perde na conta', 'nome', '{1} aperta a mão do capitão com três dedos e confere depois se os anéis continuam lá.', -2, 'paga']
+  }],
+  [11, 'regional', 'Seguro sem fundo', ['Grand Line'], ['CAN-ARQUEIRO-VERDE-OLIVER-QUEEN', 'CAN-DICK-GRAYSON'], {
+    sinal: 'Um corretor vendeu seguro falso a dez navios e fugiu num brigue cinza. {1} está no mastro, medindo o vento. {2} já está no mastro do outro navio, e ninguém viu quando.',
+    a: ['Fechar o canal na frente do brigue', 'Ele não vai frear', 'casco', 'As proas se beijam com força. O corretor sai correndo e encontra {2} em todas as portas.', 2, 'paz'],
+    b: ['Contar por onde o brigue passou', 'Quem conta também é contado', '', '{1} agradece com uma moeda jogada no ar, e uma flecha a prega no mastro do bando. Exibido.', 1],
+    c: ['Achar o corretor antes e ficar com uma parte', 'Dez navios querem aquele dinheiro', 'nome', 'Ele paga em ouro de viúva. A flecha seguinte é um aviso, e não tem moeda.', -2, 'paga']
+  }],
+  [11, 'regional', 'Cera verde', ['Portal do Inferno'], [], {
+    sinal: 'As velas do farol queimam verde. Um barqueiro rasgou o livro das dívidas para apagar a dele, e agora ninguém sabe quem deve o quê. Os escribas remendam páginas. Lá embaixo, alguém já vem subindo para cobrar.',
+    a: ['Achar o barqueiro e as folhas que faltam', 'Ele aprendeu com quem cobra', 'ferida', 'Está sentado num recife, tentando comer o papel. Entrega o resto. Diz que não adiantou.', 2, 'paz'],
+    b: ['Conferir recibo com os escribas a noite toda', 'O cobrador lê por cima do ombro', 'dia', 'De manhã a conta fecha. A última vela volta a ser amarela, e um escriba chora de sono.', 1],
+    c: ['Vender um nome para pôr na página em branco', 'O livro sabe quem escreveu', 'nome', 'A cera pinga na mão do capitão e esfria na forma de uma moeda.', -2, 'paga']
+  }],
+  [11, 'raro', 'Balões na neve', ['North Blue'], ['CAN-CORINGA'], {
+    sinal: 'A feira de inverno ri. Ri alto demais. Balões coloridos descem devagar sobre a praça, e na torre do relógio {1} acena como um prefeito. Não quer nada. Achou o porto sério.',
+    a: ['Furar os balões longe e puxar as famílias', 'Contra o vento, sem respirar fundo', 'ferida', 'O capitão ri por uma hora sem achar graça. Ninguém desmaiou. Na torre só ficou um chapéu.', 2, 'paz'],
+    b: ['Abrir o convés para quem passa mal', 'Gente demais, balde de menos', 'dia', 'O convés geme e depois ronca. No mastro, alguém pregou uma carta de baralho.', 1],
+    c: ['Bater palmas', 'Ele gosta de plateia', 'nome', '{1} faz uma reverência só para o bando. É a pior sensação do inverno.', -2]
+  }],
+  // Festas dos portos: [cultura, 'festa', título, regiões, anfitrião, { sinal, a: ajudar com o que falta, b: entrar na festa }]
+  [0, 'festa', 'Noite dos Cascos Pintados', ['East Blue'], 'Ademar Pacheco', {
+    sinal: 'Os botes subiram para a areia e ganham listra nova, azul e branca. Tem sardinha na brasa e um acordeão que erra sempre a mesma nota. {1} olha, triste, para o barco mais velho: acabou a tinta vermelha.',
+    a: ['Dar a tinta vermelha do paiol', 'Sobra menos para o casco do bando', 'casco', 'O barco velho fica escandaloso. {1} pinta também o nariz do contramestre.', 1],
+    b: ['Pintar com eles até tarde', 'Assobiar perto da calafetagem dá azar e custa rodada', '', 'Alguém do bando assobia. A doca inteira pede rum.', 1, 'alegria']
+  }],
+  [0, 'festa', 'Colheita da Laranja Salgada', ['East Blue'], 'Nestor Motta', {
+    sinal: 'As ruas estão laranja: bandeira, casca, criança. Batem tambor em barril vazio. No morro, um carro de fruta quebrou o eixo, e {1} senta em cima do último cesto para que não role.',
+    a: ['Descer os cestos no ombro', 'O morro é comprido', 'dia', 'Descem trinta cestos e {1}, que torceu o pé de tanto rir. Pagam em bolo.', 1],
+    b: ['Dançar a colheita', 'Casca vai no cesto, nunca no mar', '', 'O cozinheiro joga uma casca na água, e uma senhora de noventa anos lhe dá uma bronca que ele merece.', 1, 'alegria']
+  }],
+  [1, 'festa', 'Feira do Papel Seco', ['North Blue'], 'Hideo Tanaka', {
+    sinal: 'Folhas brancas balançam em varais entre os telhados, e a cidade parece um navio de muitas velas. O vento está virando. {1} olha para o varal mais alto e depois para os joelhos.',
+    a: ['Subir e recolher o varal antes do vento', 'Telhado de palha e papel molhado', 'ferida', 'Nenhuma folha se perde. {1} põe um curativo de papel no cotovelo do capitão, dobrado em forma de garça.', 1],
+    b: ['Comer bolinho e olhar os pincéis', 'Mão molhada não encosta em folha', '', 'Um menino escreve o nome do bando num papel e pendura para secar com os outros.', 1, 'alegria']
+  }],
+  [1, 'festa', 'Noite das Pontes Iluminadas', ['North Blue'], 'Yoko Hayashi', {
+    sinal: 'Lanternas descem por cordas debaixo dos arcos da ponte, e o gelo devolve cada uma. Cantam baixo. {1} mexe um caldo que não ferve: o carvão molhou.',
+    a: ['Trazer carvão seco do navio', 'O fogão do bando vai sentir falta', 'comida', 'O caldo ferve, e a ponte inteira faz fila. {1} serve o bando primeiro e o dobro.', 1],
+    b: ['Atravessar a ponte cantando', 'Moeda na água perto das cordas dá multa', '', 'Ninguém a bordo sabia a letra. No último arco, sabem o refrão.', 1, 'alegria']
+  }],
+  [2, 'festa', 'Troca das Tiras de Outono', ['West Blue'], 'Otoniel Prado', {
+    sinal: 'Tiras novas, brancas e vermelhas, cobrem os beirais, e as velhas queimam num braseiro só. {1} toca o sino de bronze e erra a conta, porque o vento levou um maço de tiras rua abaixo.',
+    a: ['Correr atrás das tiras', 'Elas gostam de telhado e de poça', 'dia', 'Voltam todas, menos uma, que ficou colada na proa do navio. {1} diz para deixar.', 1],
+    b: ['Comer pão com mel no braseiro', 'Tira velha não é lembrança de viagem', '', 'Cada um joga no fogo um papel com uma coisa ruim. O fogo muda de cor duas vezes.', 1, 'alegria']
+  }],
+  [2, 'festa', 'Vigília das Cem Velas', ['West Blue'], 'Odete Vasconcelos', {
+    sinal: 'Velas gordas de sal enfileiradas no quebra-mar, uma para cada um que não voltou. O coro canta baixo. {1} conta de novo: faltam pavios para as últimas vinte.',
+    a: ['Trançar pavio com a corda do navio', 'Corda boa vai fazer falta no casco', 'casco', 'Vinte velas a mais. {1} pergunta ao capitão se quer acender uma por alguém.', 1],
+    b: ['Ficar até a última vela', 'Ninguém fala alto nem acende cachimbo', '', 'A última apaga com o sol. O bando volta ao navio em silêncio, e é um silêncio bom.', 1, 'alegria']
+  }],
+  [3, 'festa', 'Feira das Capas Costuradas', ['Grand Line'], 'Odair Mesquita', {
+    sinal: 'Bandeiras vão de uma torre à outra, e páginas viram sozinhas no vento. Um violino acompanha. {1} espera, de agulha na mão, dois caixotes de cola que ainda estão no trapiche.',
+    a: ['Carregar os caixotes ladeira acima', 'Cola fresca pega em tudo', 'dia', '{1} costura o diário de bordo do capitão numa capa nova. Tem uma mão do contramestre marcada nela.', 1],
+    b: ['Passear entre as bancas', 'Não se dobra a ponta da página', '', 'O bando sai com pão de mel e um livro sobre patos, que ninguém lembra de ter comprado.', 1, 'alegria']
+  }],
+  [3, 'festa', 'Noite dos Fornos Abertos', ['South Blue'], 'Iolanda Bastos', {
+    sinal: 'Canela e baunilha descem até a água. Todos os fornos da vila estão abertos, e a roda canta. No moinho, a pá travou na hora da última fornada. {1} dá um tapa nela, sem resultado.',
+    a: ['Consertar a pá do moinho', 'A pá destrava de repente', 'ferida', 'Destrava de repente. O capitão gira meia volta com ela, e a roda aplaude achando que é dança.', 1],
+    b: ['Aceitar o primeiro pão', 'Recusar pão partido à mão é ofensa', '', 'O bando não recusa nenhum. Dormem todos sentados.', 1, 'alegria']
+  }],
+  [4, 'festa', 'Maré das Lanternas Brancas', ['East Blue'], 'Shinji Matsuda', {
+    sinal: 'Lanternas brancas descem com a maré até o farol, sem pressa, como gente saindo de uma visita. {1} toca uma sineta para cada uma. Na mesa ao lado sobram papel e nomes, e falta bambu.',
+    a: ['Buscar bambu na mata', 'A mata fica longe do cais', 'dia', 'O último nome vai para a água já de madrugada. {1} dá ao bando um chá que esperou por eles.', 1],
+    b: ['Soltar uma lanterna', 'Não se pesca lanterna acesa', '', 'O capitão escreve um nome e não mostra a ninguém. Ninguém pergunta.', 1, 'alegria']
+  }],
+  [4, 'festa', 'Dia do Aço Limpo', ['North Blue'], 'Chiyo Aoki', {
+    sinal: 'Mesas na rua, e em cada uma alguém limpa uma lâmina: espada, faca de peixe, tesoura de avó. {1} enrola um punho de seda e para no meio. Acabou o índigo.',
+    a: ['Achar índigo com os barqueiros', 'Barqueiro sabe quando se precisa', 'moedas', '{1} termina o punho, vira o rosto e finge que foi o vento.', 1],
+    b: ['Sentar e limpar as armas do bando', 'Ponta de lâmina nunca para o vizinho', '', 'Ao lado, um velho limpa uma espada sem fio. Diz que é a melhor que já teve.', 1, 'alegria']
+  }],
+  [5, 'festa', 'Feira do Peso Limpo', ['East Blue'], 'Célio Furtado', {
+    sinal: 'Balanças polidas e fitas azuis. Hoje ninguém rouba no peso, ou pelo menos ninguém confessa. {1} apalpa os bolsos pela quarta vez: sumiu o peso menor da balança mestra.',
+    a: ['Procurar o peso pela feira', 'Todo mundo tem um palpite', 'dia', 'Está no bolso de um menino, que queria saber quanto pesa um segredo. {1} deixa ele pesar.', 1],
+    b: ['Pesar alguma coisa inútil', 'Moeda raspada aqui sai caro', '', 'O bando descobre que o chapéu do capitão pesa mais que o gato do navio vizinho.', 1, 'alegria']
+  }],
+  [5, 'festa', 'Noite das Fichas de Lata', ['West Blue'], 'Mônica Braga', {
+    sinal: 'Hoje o prêmio é ficha de lata e milho com manteiga. Tem braço de ferro e corrida de saco. {1} põe pano molhado na testa de um campeão de saco e pergunta se alguém tem gelo.',
+    a: ['Trazer o gelo da despensa', 'O peixe do bando vai reclamar', 'comida', 'O gelo resolve três galos e uma briga de casal.', 1],
+    b: ['Entrar na corrida de saco', 'Sem arma e sem poder no pátio', '', 'O capitão cai na segunda passada. A criança que ganha oferece uma revanche.', 1, 'alegria']
+  }],
+  [6, 'festa', 'Florada da Cerca Roxa', ['South Blue'], 'Fátima Bezerra', {
+    sinal: 'A cerca floriu toda na mesma noite, e a vila cheira a roxo. Abelhas trabalham sem olhar para ninguém. {1} cutuca a terra seca do canteiro do cais e balança a cabeça.',
+    a: ['Carregar adubo da serra', 'É adubo', 'dia', 'O cheiro acompanha o bando até a noite. {1} pendura um ramo na proa, contra o que anda no escuro.', 1],
+    b: ['Beber chá de flor na varanda', 'Galho não se arranca sem pedir', '', 'O bando pede um galho. {1} manda escolher, e a escolha leva uma hora.', 1, 'alegria']
+  }],
+  [6, 'festa', 'Colheita do Pêssego de Ouro', ['South Blue'], 'Eurico Rocha', {
+    sinal: 'Pêssegos abertos secam ao sol em cima de esteiras, e a praça parece um mapa de ilhas. Uma escada de colheita perdeu dois degraus. {1} sobe nela assim mesmo, e a vila fecha os olhos.',
+    a: ['Pregar os degraus que faltam', 'Com ele em cima', 'casco', 'Tábua do navio, prego da vila. {1} nem desceu. Joga dois pêssegos na cabeça do bando, em agradecimento.', 1],
+    b: ['Virar pêssego na esteira', 'Caroço não vai no fogo, e de noite não se assobia', '', 'Ninguém sabe quantos o bando virou, nem quantos comeu.', 1, 'alegria']
+  }],
+  [7, 'festa', 'Lavagem do Tablado', ['East Blue'], 'Heber Dias', {
+    sinal: 'A ilha inteira esfrega o tablado das lutas com água do mar. {1} comanda de vassoura em punho e não poupa canela suja. Limpo o chão, falta a cal para refazer as linhas.',
+    a: ['Buscar cal no armazém', 'O armazém cobra preço de festa', 'moedas', '{1} risca a linha de olho fechado, reta. Deixa o capitão riscar a outra. Fica torta, e ele a mantém.', 1],
+    b: ['Esfregar junto', 'De bota, não', '', 'Alguém sobe de bota. A vassourada se ouve no porto.', 1, 'alegria']
+  }],
+  [7, 'festa', 'Corrida das Escadas de Nuvem', ['Ilhas do Céu'], 'Yara Fonseca', {
+    sinal: 'Bandeiras amarelas marcam uma escada que não termina. O sino bate, e todos sobem respirando no mesmo tempo. {1} ficou para trás, com a sandália arrebentada na mão.',
+    a: ['Fazer uma tira nova com couro da vela', 'A vela vai sentir', 'casco', '{1} larga por último e chega em segundo. Perde para uma avó.', 1],
+    b: ['Subir também', 'Pular degrau é trapaça', '', 'O capitão chega no topo sem fala. A vista responde por ele.', 1, 'alegria']
+  }],
+  [8, 'festa', 'Noite das Botas Secas', ['North Blue'], 'Geraldo Siqueira', {
+    sinal: 'Dezenas de botas em volta das fogueiras, e os donos descalços na pedra. Aqui não se conta batalha hoje, só receita. {1} olha os recrutas novos: a lenha deles acabou.',
+    a: ['Trazer lenha do navio', 'Tábua boa também queima', 'casco', 'Os recrutas esticam os pés. {1} costura a correia do capitão sem perguntar se ele quer.', 1],
+    b: ['Tirar as botas', 'Cicatriz de veterano não é assunto', '', 'Trocam receita de feijão. Ninguém fala da guerra. O cheiro é terrível.', 1, 'alegria']
+  }],
+  [8, 'festa', 'Dia do Lampião Limpo', ['North Blue'], 'Gervásio Caldas', {
+    sinal: 'Todos os lampiões da mina, polidos, pendem acesos no arco da entrada, e um fica apagado. Quem passa bate um ferro na trave. {1} procura o pavio que falta nos bolsos de todo mundo.',
+    a: ['Desfiar uma corda para o pavio', 'É corda do navio', 'casco', 'O lampião pega. {1} diz o nome de quem o usava e bate o ferro duas vezes.', 1],
+    b: ['Bater ferro na trave e entrar', 'Quem entra sem bater volta', '', 'A sopa é grossa, e a cantoria é seca. No terceiro verso o bando já canta no tempo certo.', 1, 'alegria']
+  }],
+  [9, 'festa', 'Feira da Peça Sobressalente', ['South Blue'], 'Júlio Braga', {
+    sinal: 'Molas, pinos e rodas dentadas em cima de lona, tudo brilhando. Um menino toca música com chaves de boca. O torno de {1} canta desafinado: falta óleo fino.',
+    a: ['Dar o óleo do leme', 'O leme vai ranger até o próximo porto', 'casco', 'O torno se cala, satisfeito. {1} aperta o leme do navio de graça, e ele range menos que antes.', 1],
+    b: ['Garimpar entre as bancas', 'Parafuso no chão não é lixo', '', 'O contramestre compra uma peça que ninguém sabe o que é. Dorme com ela.', 1, 'alegria']
+  }],
+  [9, 'festa', 'Noite do Giz na Praça', ['South Blue'], 'Arlete Sampaio', {
+    sinal: 'A praça está coberta de desenho de giz, e só se anda na ponta dos pés. Nenhum círculo funciona: hoje é proibido. {1} consola um menino cujo brinquedo de corda perdeu a mola.',
+    a: ['Procurar uma mola na sucata do porão', 'Tem muita sucata', 'dia', 'O brinquedo anda em círculos e atropela o pé do capitão. O menino acha perfeito.', 1],
+    b: ['Desenhar alguma coisa', 'Bota nenhuma pisa em desenho', '', 'O bando desenha o navio. Uma menina corrige o mastro, com paciência.', 1, 'alegria']
+  }],
+  [10, 'festa', 'Dia da Rede Nova', ['East Blue'], 'Terezinha Cruz', {
+    sinal: 'Redes lavadas fazem túneis de sombra na areia, e as crianças moram neles por um dia. {1} ensina um nó vermelho a quem passar. O neto dela faz pulseira de concha, e a linha está no fim.',
+    a: ['Desfiar uma bandeira velha para dar linha', 'Bandeira também é vela', 'casco', 'Vinte pulseiras com fio da bandeira do bando. {1} amarra a do capitão com três nós.', 1],
+    b: ['Aprender o nó vermelho', 'Mão de luva não se aponta', '', 'Ninguém acerta. {1} diz que está lindo, e desmancha.', 1, 'alegria']
+  }],
+  [10, 'festa', 'Noite da Lanterna Verde', ['Grand Line'], 'Eliane Lacerda', {
+    sinal: 'Lanternas de vidro verde nas varandas, e alguém lê em voz alta no pátio. Hoje festejam quem passou a primeira estação sem se esconder. {1} raspa o fundo da caixa de giz.',
+    a: ['Dar o giz da mesa de cartas', 'A próxima rota vai a olho', 'dia', '{1} escreve no quadro o nome de quem chegou este ano. Tem um espaço no fim, e ela deixa.', 1],
+    b: ['Sentar e ouvir a leitura', 'Aqui não se anota nome', '', 'É a história de um peixe que não sabia nadar. O contramestre pede para repetirem o fim.', 1, 'alegria']
+  }],
+  [11, 'festa', 'Noite dos Postes Novos', ['West Blue'], 'Edson Barcellos', {
+    sinal: 'Todos os postes acendem de uma vez, e a cidade faz um som de surpresa, como todo ano. Tem castanha no cone de papel. {1}, no alto da escada, mostra a lata de graxa vazia.',
+    a: ['Subir com a graxa do cabrestante', 'O cabrestante vai emperrar', 'casco', 'O último poste acende. De cima da escada, {1} mostra ao capitão a cidade que ele cuida.', 1],
+    b: ['Andar pela rua iluminada', 'Longe das válvulas, sem fósforo', '', 'Pela primeira vez no West Blue, o bando volta ao navio sem olhar para trás.', 1, 'alegria']
+  }],
+  [11, 'festa', 'Feira das Capas Secas', ['West Blue'], 'Norma Seixas', {
+    sinal: 'Varais de capas pretas brilham na garoa como uma reunião de gente magra. Cheira a caldo de cebola. {1} espera, de tesoura na mão, uma caixa de lona presa no trapiche.',
+    a: ['Carregar a caixa até a loja', 'Lona molhada pesa o dobro', 'dia', '{1} remenda as capas do bando e devolve ao capitão um botão que ele nem sabia ter perdido.', 1],
+    b: ['Experimentar capas', 'Bota pingando fica na porta', '', 'Todos ficam misteriosos por dez minutos. O cozinheiro não quer tirar.', 1, 'alegria']
+  }]
+]);
+
+/** O que o jornal conta do bando num marco. Assistir não é notícia. */
+const CULTURE_ACT_NEWS = freezeDeep({ ajudar: 'foi visto ajudando', atrapalhar: 'foi visto no meio da confusão', lucrar: 'foi visto vendendo na porta' });
+
+/** Como a cena abre cada escolha de marco, antes do que acontece depois. */
+const CULTURE_ACT_OUTCOMES = freezeDeep({
+  ajudar: '{cap} arregaça as mangas antes que alguém peça.', atrapalhar: '{cap} espera o cais esvaziar.',
+  lucrar: '{cap} faz as contas e gosta do resultado.', assistir: '{cap} acha um lugar com boa vista e fica quieto.'
+});
+
+const CULTURE_ACTS = freezeDeep(['ajudar', 'atrapalhar', 'lucrar', 'assistir']);
+
+const CULTURE_MILESTONES = freezeDeep(CULTURE_MILESTONE_ROWS.map(([culture, n, title, region, figures, t]) => ({ key: culture + '-' + n, culture, n, title, region, figures, t })));
+
+const CULTURE_EVENTS = freezeDeep(CULTURE_EVENT_ROWS.map(([culture, scope, title, regions, who, t], i) => ({
+  id: 'EVC-' + String(i + 1).padStart(3, '0'), culture, scope, title, regions,
+  figures: Array.isArray(who) ? who : [(NPC_BANK.find(e => e.common && e.name === who) || {}).id || ''], t
+})));
+
+/** Nome da cultura sem a obra entre parênteses. */
+function cultureName(index) { return String(CULTURES[index] || '').replace(/\s*\(.*\)$/, ''); }
+
+/** Índice da cultura de uma ilha do atlas (ou -1). */
+function cultureIndexOf(isl) { return isl ? CULTURES.indexOf(normalizeCulture(isl.culture)) : -1; }
+
+/** Rótulo do laço (CULTURE_BONDS). */
+function cultureBondLabel(score) {
+  const n = Number(score) || 0;
+  return CULTURE_BONDS.reduce((best, b) => (n >= b.min ? b : best), CULTURE_BONDS[0]).label;
+}
+
+/** Tom entre duas culturas: 'a', 'c', 'd', 'e' ou 'x' (null para a própria). */
+function cultureTie(a, b) {
+  const lo = Math.min(a, b);
+  const hi = Math.max(a, b);
+  return lo === hi || !CULTURE_TIES[lo] ? null : CULTURE_TIES[lo][hi - lo - 1] || null;
+}
+
+/** Nome da figura na prosa. */
+function cultureShortName(id) {
+  if (CULTURE_SHORT_NAMES[id]) return CULTURE_SHORT_NAMES[id];
+  const e = npcBankById(id);
+  return e ? (e.id.startsWith('CAN-') ? e.name.replace(/\s*\(.*\)$/, '').split(' ')[0] : e.name) : 'alguém';
+}
+
+/**
+ * Troca {ilha} e {1}, {2}… pelo nome. Quem falta (morto, no bando ou fora de cena) vira "quem ficou no
+ * lugar de X". Cuida da maiúscula no começo da frase e da contração (de + o = do).
+ * @param {string} text
+ * @param {{ilha?: string, figures?: string[], absent?: Set<string>|string[]}} vars
+ */
+function cultureText(text, vars) {
+  const v = vars || {};
+  const gone = new Set(v.absent || []);
+  const nameOf = (k) => {
+    const id = (v.figures || [])[Number(k) - 1];
+    if (!id) return 'alguém';
+    const name = cultureShortName(id);
+    return gone.has(id) ? ('quem ficou no lugar de ' + name).replace(/ de (o|a) (?=[A-Z])/, (_m, g) => ' d' + g + ' ') : name;
+  };
+  const JOIN = { de: { o: 'do', a: 'da' }, em: { o: 'no', a: 'na' }, por: { o: 'pelo', a: 'pela' }, a: { o: 'ao', a: 'à' } };
+  return String(text || '')
+    .replace(/\{ilha\}/g, () => v.ilha || 'uma ilha')
+    .replace(/([.!?] )?((?:\b(?:de|em|por|a) )?)\{(\d)\}/g, (_m, start, prep, k, at) => {
+      let name = nameOf(k);
+      const p = prep.trim();
+      const art = /^(o|a) /.exec(name);
+      const joined = p && art && JOIN[p] ? JOIN[p][art[1]] + name.slice(1) : prep + name;
+      return (start || '') + (start || at === 0 ? capitalizeFirst(joined) : joined);
+    });
+}
+
+/**
+ * Agenda dos 66 marcos para uma semente (função pura): dia e ilhas candidatas de cada um, em ordem de dia.
+ * A primeira candidata que ainda existe é a ilha do marco (UVP_CULTURE_ENGINE).
+ * @returns {ReadonlyArray<{key: string, culture: number, n: number, title: string, region: string, day: number, codes: string[]}>}
+ */
+const _cultureScheduleMemo = new Map();
+function cultureSchedule(seedKey) {
+  const key = String(seedKey || 'uvp');
+  if (!_cultureScheduleMemo.has(key)) _cultureScheduleMemo.set(key, freezeDeep(buildCultureSchedule(key)));
+  return _cultureScheduleMemo.get(key);
+}
+function buildCultureSchedule(seedKey) {
+  const T = CULTURE_TUNING;
+  const rnd = npcRng('culturas-ordem|' + seedKey);
+  const order = Array.from(new Set(CULTURE_MILESTONES.map(m => m.culture)));
+  for (let i = order.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [order[i], order[j]] = [order[j], order[i]]; }
+  const taken = new Set(strawHatSchedule(seedKey).map(m => m.code));
+  const stage = pickPassageStage(seedKey);
+  if (stage) taken.add(stage.code);
+  CULTURE_MILESTONES.forEach(m => { if (m.t.at) taken.add(m.t.at); });
+  return CULTURE_MILESTONES.map(m => {
+    const slot = (m.n - 1) * order.length + order.indexOf(m.culture);
+    const h = npcHash32('cultura-marco|' + seedKey + '|' + m.key);
+    const all = islandsOfRegion(m.region).filter(i => !i.rumorOnly);
+    const free = all.filter(i => !taken.has(i.code));
+    const own = free.filter(i => cultureIndexOf(i) === m.culture);
+    // Primeiro as ilhas da própria cultura; região de uma ilha só (Portal, Inferno) usa a que tem.
+    const pool = own.length ? own : free.length ? free : all;
+    const codes = [];
+    if (m.t.at) codes.push(m.t.at);
+    for (let k = 0; k < pool.length && codes.length < T.candidates; k++) { const c = pool[(h + k) % pool.length].code; if (!codes.includes(c)) codes.push(c); }
+    if (own.length || free.length) codes.forEach(c => taken.add(c));
+    return { key: m.key, culture: m.culture, n: m.n, title: m.title, region: m.region, day: T.firstDay + slot * T.stepDays + (h >>> 8) % T.jitterDays, codes };
+  }).sort((a, b) => a.day - b.day || a.culture - b.culture);
+}
+
+/**
+ * Peso de cada fim de um marco. Pura.
+ * @param {{prev?: string|null, act?: string|null, absent?: boolean}} facts fim anterior, ato do capitão, falta da figura principal
+ */
+function cultureOutcomeWeights(facts) {
+  const f = facts || {};
+  const T = CULTURE_TUNING;
+  const w = Object.assign({}, T.outcomes[f.act] || T.outcomes.nenhum);
+  if (f.prev === 'melhor' || f.prev === 'pior') w[f.prev] += T.carryOver;
+  if (f.absent) w.pior += T.absentLead;
+  return w;
+}
+
+/** Fim sorteado pela semente com os pesos de cultureOutcomeWeights. */
+function cultureOutcome(seedKey, key, facts) {
+  const w = cultureOutcomeWeights(facts);
+  let x = npcRng('cultura-fim|' + seedKey + '|' + key)() * (w.melhor + w.padrao + w.pior);
+  return ['melhor', 'padrao', 'pior'].find(k => (x -= w[k]) < 0) || 'padrao';
+}
+
+/** A festa está aberta neste dia? O calendário sai da semente e volta a cada CULTURE_TUNING.event.festaEveryDays. */
+function cultureFestaOpen(seedKey, eventId, day) {
+  const E = CULTURE_TUNING.event;
+  return (Number(day) + npcHash32('festa|' + seedKey + '|' + eventId) % E.festaEveryDays) % E.festaEveryDays < E.festaOpenDays;
+}
+
+/** Lê a mini-linguagem de efeitos ("shock:guerra:5 people:fac-mn:3 fora:CAN-X"). Pura. */
+function parseCultureFx(fx) {
+  return String(fx || '').split(/\s+/).filter(Boolean).map(part => {
+    const [op, a, b] = part.split(':');
+    if (op === 'pact') { const [x, y] = a.split('|'); return { op, a: x, b: y }; }
+    if (op === 'fora' || op === 'ferido') return { op, id: a };
+    if (op === 'shock') return { op, kind: a, severity: Number(b) };
+    if (op === 'heat' || op === 'people') return { op, fac: a, delta: Number(b) };
+    return { op };
+  });
+}
+
+/**
+ * Confere os dados das culturas: contagens, figuras, regiões, preços, efeitos e texto sem número nem código.
+ * @returns {{ok: boolean, milestones: number, events: number, festas: number, issues: string[]}}
+ */
+function cultureDataIntegrity() {
+  const issues = [];
+  const facs = new Set(FACTION_SHEETS.map(s => s.id));
+  const OPS = ['shock', 'heat', 'people', 'pact', 'fora', 'ferido', 'paz', 'paga', 'alegria'];
+  const fxOk = (where, fx) => parseCultureFx(fx).forEach(e => {
+    if (!OPS.includes(e.op)) issues.push(where + ': efeito desconhecido ' + e.op);
+    [e.fac, e.a, e.b].filter(Boolean).forEach(f => { if (!facs.has(f)) issues.push(where + ': facção desconhecida ' + f); });
+    if (e.id && !npcBankById(e.id)) issues.push(where + ': figura desconhecida ' + e.id);
+    if (e.op === 'shock' && (!ECONOMY_TUNING.conflictKinds.includes(e.kind) || !(e.severity > 0))) issues.push(where + ': choque inválido');
+    if ((e.op === 'heat' || e.op === 'people') && !e.delta) issues.push(where + ': efeito vazio ' + e.op);
+  });
+  const textOk = (where, text, figures) => {
+    if (!text || typeof text !== 'string') { issues.push(where + ': texto vazio'); return; }
+    (text.match(/\{[^}]*\}/g) || []).forEach(tok => { if (tok !== '{ilha}' && !figures[Number(tok.slice(1, -1)) - 1]) issues.push(where + ': marcador sem dono ' + tok); });
+    const bare = text.replace(/\{[^}]*\}/g, '');
+    if (/\d/.test(bare)) issues.push(where + ': número na prosa');
+    if (/\b(rank|missão|objetivo|NPC|CAN-)\b/i.test(bare)) issues.push(where + ': palavra de sistema na prosa');
+    if (/—/.test(bare)) issues.push(where + ': travessão');
+  };
+  const optionOk = (where, o, figures, paid) => {
+    [0, 1, paid ? 3 : 2].forEach(i => textOk(where, o[i], figures));
+    if (paid && !Object.prototype.hasOwnProperty.call(CULTURE_COSTS, o[2])) issues.push(where + ': preço desconhecido ' + o[2]);
+  };
+  const common = (where, x) => {
+    x.figures.forEach(id => { if (!npcBankById(id)) issues.push(where + ': figura desconhecida ' + id); });
+    textOk(where, x.t.sinal, x.figures);
+  };
+  CULTURES.forEach((_c, c) => {
+    const list = CULTURE_MILESTONES.filter(m => m.culture === c);
+    const want = c === 0 ? 0 : 6;
+    if (list.length !== want || list.some((m, i) => m.n !== i + 1)) issues.push('cultura ' + c + ': marcos fora da ordem');
+    ['local', 'local', 'local', 'regional', 'regional', 'raro', 'festa', 'festa'].forEach((scope, i, all) => {
+      if (CULTURE_EVENTS.filter(e => e.culture === c && e.scope === scope).length !== all.filter(s => s === scope).length) issues.push('cultura ' + c + ': eventos ' + scope);
+    });
+  });
+  CULTURE_MILESTONES.forEach(m => {
+    const w = 'marco ' + m.key;
+    common(w, m);
+    if (!REGION_DIFFICULTY.regions[m.region]) issues.push(w + ': região inválida');
+    if (m.t.at && !ALL_ISLANDS.some(i => i.code === m.t.at && regionOfPlace(i) === m.region)) issues.push(w + ': ilha fixa fora da região');
+    textOk(w, m.t.boato, m.figures);
+    if ((m.n > 1) !== (Array.isArray(m.t.antes) && m.t.antes.length === 2)) issues.push(w + ': elo com o marco anterior');
+    (m.t.antes || []).forEach(x => textOk(w, x, m.figures));
+    ['melhor', 'padrao', 'pior'].forEach(k => { textOk(w, m.t[k][0], m.figures); fxOk(w, m.t[k][1]); });
+    ['ajudar', 'atrapalhar'].forEach(k => optionOk(w + ' ' + k, m.t[k], m.figures, true));
+    optionOk(w + ' lucrar', m.t.lucrar, m.figures, false);
+    m.t.assistir.forEach(x => textOk(w, x, m.figures));
+  });
+  CULTURE_EVENTS.forEach(e => {
+    const w = 'evento ' + e.id;
+    common(w, e);
+    if (e.regions.some(r => !REGION_DIFFICULTY.regions[r])) issues.push(w + ': região inválida');
+    ['a', 'b', 'c'].filter(k => e.t[k]).forEach(k => {
+      optionOk(w + ' ' + k, e.t[k], e.figures, true);
+      if (!(Math.abs(e.t[k][4]) <= 2)) issues.push(w + ': laço fora da escala');
+      fxOk(w, e.t[k][5]);
+    });
+  });
+  if (CULTURE_TIES.some((row, i) => row.length !== CULTURES.length - 1 - i || /[^acdex]/.test(row))) issues.push('laços entre culturas incompletos');
+  return {
+    ok: issues.length === 0, milestones: CULTURE_MILESTONES.length,
+    events: CULTURE_EVENTS.filter(e => e.scope !== 'festa').length, festas: CULTURE_EVENTS.filter(e => e.scope === 'festa').length, issues
+  };
 }

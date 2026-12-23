@@ -379,6 +379,7 @@
     if (typeof UVP_SLICES !== 'undefined') UVP_SLICES.install(state);
     // Mundo vivo: fatia, fichas das facções, assentos e bandos (idempotente; Pacote V).
     ensureLivingSlice(v);
+    ensureCulturesSlice(v);
     ensureFactions();
     ensureSeats(v.living);
     ensureCrews(v.living);
@@ -3389,7 +3390,7 @@
     }
     if (g.rumor) {
       const region = hereRegion();
-      const pool = NPC_BANK.filter(e => e.regionBase === region && !e.strawHat && !findKnownNpc(e.id) && !npcIsDead(e.id));
+      const pool = NPC_BANK.filter(e => e.regionBase === region && !e.strawHat && !e.common && !findKnownNpc(e.id) && !npcIsDead(e.id) && !cultureFigureAway(e.id));
       const pick = pool.length ? pool[Math.floor(roll * pool.length)] : null;
       const heard = pick ? hearRumor(pick.id, member.name + ' ouviu esse nome numa taverna no dia ' + livingDay() + '.') : null;
       got.push(heard && heard.ok ? 'um nome novo no dossiê: ' + heard.npc.name : 'nenhum nome novo');
@@ -4778,7 +4779,7 @@
     const rec = findKnownNpc(npcId);
     if (!rec || !npcDataReady()) return { ok: false, msg: 'Ninguém para contar.' };
     const region = hereRegion();
-    const pool = NPC_BANK.filter(e => e.regionBase === region && !e.strawHat && !findKnownNpc(e.id) && !npcIsDead(e.id));
+    const pool = NPC_BANK.filter(e => e.regionBase === region && !e.strawHat && !e.common && !findKnownNpc(e.id) && !npcIsDead(e.id) && !cultureFigureAway(e.id));
     if (!pool.length) return { ok: false, msg: 'Nenhum nome novo nesta região.' };
     const pick = pool[npcHash32('conta|' + livingSeed() + '|' + rec.id + '|' + livingDay()) % pool.length];
     const r = hearRumor(pick.id, rec.name + ' contou no dia ' + livingDay() + '.');
@@ -4824,7 +4825,7 @@
     if (roll % 100 >= R.sceneChancePct) return null;
     const region = hereRegion();
     const seen = new Set(w.rareAppearances.map(e => e.eventId));
-    const pool = RARE_APPEARANCE_EVENTS.filter(e => e.region === region && !seen.has(e.id) && !e.figures.some(npcIsDead));
+    const pool = RARE_APPEARANCE_EVENTS.filter(e => e.region === region && !seen.has(e.id) && !e.figures.some(id => npcIsDead(id) || cultureFigureAbsent(id) || cultureFigureAway(id)));
     if (!pool.length) return null;
     const ev = pool[(roll >>> 8) % pool.length];
     const [min, max] = R.scenes;
@@ -6030,6 +6031,7 @@
     const set = new Set();
     const done = Number(ensureLiving().strawHat.done) || 0;
     strawHatSchedule(seed).forEach(m => { if (m.n > done && Math.abs(m.day - day) <= g && m.code) set.add(m.code); });
+    cultureSchedule(seed).forEach(m => { if (m.day >= day && m.day - day <= g) set.add(culturePlace(m)); });
     const arc1 = state.enginesV6 && state.enginesV6.arc1;
     if (arc1 && arc1.status !== 'concluido' && state.islandCode) set.add(state.islandCode);
     return set;
@@ -7532,6 +7534,8 @@
     const lines = [];
     const arcLine = window.UVP_ARCS ? window.UVP_ARCS.narratorLine() : '';
     if (arcLine) lines.push(arcLine);
+    const cultureLine = cultureNarratorLine();
+    if (cultureLine) lines.push(cultureLine);
     const tide = currentTide();
     lines.push('Tempo em ' + region + ': ' + String(w.text).replace(/[.\s]+$/, '') + '.' + (w.atSea ? ' O navio está no mar.' : ' Maré ' + tide.state + '.'));
     if (code && !w.atSea) {
@@ -7611,6 +7615,7 @@
   function stepLivingDayStart(day, tx) {
     const weather = stepWeatherDay(day, tx);
     const factions = stepFactionsDay(day, tx);
+    const cultures = stepCulturesDay(day, tx);
     const auctionsSold = closeAuctions(day);
     const crews600 = stepCrews600(day);
     const arcs = arcsDaily(day, tx);
@@ -7619,7 +7624,7 @@
     stepPromises(day);
     const deeds = processDeedEffects(day, tx);
     const edition = deliverEdition(day, tx);
-    return { weather, factions, auctionsSold, crews600, arcs, deeds, edition };
+    return { weather, factions, cultures, auctionsSold, crews600, arcs, deeds, edition };
   }
 
   window.UVP_LIVING_WORLD = Object.freeze({
@@ -8477,7 +8482,10 @@
     const storm = weatherIn(arcsPlace(a).region).closesPort;
     // Quem se escondeu espera o cerco afrouxar, mas alguém acaba vendo: casco melhor, captura mais provável.
     const hid = Number(a.hidden) || 0;
-    const wear = Math.max(0, T.hullWear[rel] - hid * ARC_TUNING.hide.hullSaved) + (storm ? T.stormExtraWear : 0);
+    // Gente de uma cultura amiga abre a barra do porto e segura a corrente do bloqueio.
+    const stageCulture = cultureIndexOf(islandByCode(arcsPlace(a).code));
+    const friends = stageCulture >= 0 && cultureBond(stageCulture) >= CULTURE_TUNING.friendAt;
+    const wear = Math.max(0, T.hullWear[rel] - hid * ARC_TUNING.hide.hullSaved - (friends ? CULTURE_TUNING.arcHullSaved : 0)) + (storm ? T.stormExtraWear : 0);
     window.UVP_CRAFT_ENGINE.applyWear('hull', wear);
     const free = arcsFreeCrew();
     const rnd = npcRng(arcsSeed(a, 'fuga'));
@@ -8488,7 +8496,7 @@
     a.escape = { day: livingDay(), toCode: toCode || null, relation: rel, wear, hurt: hurt.name, storm: Boolean(storm) };
     const helped = rival && rel === 'aliada' ? rival.name + ' abriu caminho com fogo de cobertura. ' : rival && rel === 'inimiga' ? rival.name + ' mostrou à Marinha por onde o bando ia passar. ' : '';
     const name = hurt.name === 'Capitão' ? captainDisplayName() : hurt.name;
-    const text = helped + (hid ? 'O bando saiu do esconderijo no escuro. ' : '') + 'O casco abriu, e ' + name + ' saiu com o braço queimado.' + (a.captured ? ' ' + a.captured.name + ' ficou para trás, na mão da Marinha.' : '');
+    const text = helped + (friends ? 'A gente do lugar baixou a corrente do porto para o bando passar. ' : '') + (hid ? 'O bando saiu do esconderijo no escuro. ' : '') + 'O casco abriu, e ' + name + ' saiu com o braço queimado.' + (a.captured ? ' ' + a.captured.name + ' ficou para trás, na mão da Marinha.' : '');
     arcsMark(a, 'C7', text, tx, a.milestones.C6.causeId);
     arcsJournal(livingDay(), text);
     a.notes.push(text);
@@ -8597,6 +8605,8 @@
     if (wn && npcLives(wn) && (wn.islandCode || w.code) === here.code && !a.truth.used.testemunha) return { source: 'testemunha', label: 'Perguntar a ' + w.name + ' o que viu naquela noite' };
     const s = a.savedIds.map(findKnownNpc).find(n => n && npcLives(n) && n.islandCode === here.code && !a.truth.used['salvo|' + n.id]);
     if (s) return { source: 'salvo', npcId: s.id, label: 'Ouvir ' + s.name + ', que estava lá' };
+    const own = cultureIndexOf(here);
+    if (own >= 0 && here.code !== (a.stage && a.stage.code) && cultureBond(own) >= CULTURE_TUNING.friendAt && !a.truth.used['cultura|' + own]) return { source: 'cultura', culture: own, label: 'Pedir aos amigos do lugar o que ouviram da tragédia' };
     return here.code !== (a.stage && a.stage.code) && !a.truth.used['porto|' + here.code] ? { source: 'porto', label: 'Perguntar no cais quem viu a carga descer' } : null;
   }
 
@@ -8612,8 +8622,9 @@
       const person = src.npcId ? findKnownNpc(src.npcId) : null;
       const text = src.source === 'testemunha' ? a.witness.name + ' ' + a.witness.sight + '.'
         : person ? person.name + ' reconheceu a escolta de ' + c.name + ' antes da tragédia.'
+        : src.source === 'cultura' ? 'Em ' + here.name + ', gente amiga abre uma gaveta e mostra a cópia do recibo: a carga que foi para ' + a.stage.name + ' saiu com selo oficial.'
           : 'Em ' + here.name + ', um marinheiro lembra de uma ordem sem assinatura para ' + a.stage.name + '.';
-      a.truth.used[src.source === 'testemunha' ? 'testemunha' : person ? 'salvo|' + person.id : 'porto|' + here.code] = livingDay();
+      a.truth.used[src.source === 'testemunha' ? 'testemunha' : person ? 'salvo|' + person.id : src.source === 'cultura' ? 'cultura|' + src.culture : 'porto|' + here.code] = livingDay();
       a.truth.score += src.source === 'testemunha' ? ARC_TUNING.witnessClueWeight : 1;
       M.collectClue(a.mysteryId, text, person ? person.name : src.source === 'testemunha' ? a.witness.name : here.name);
       if (a.truth.score < ARC_TUNING.truthCluesNeeded) return { ok: true, proven: false, prose: text, note: 'Pista sobre ' + a.stage.name + ' (' + a.truth.score + ' de ' + ARC_TUNING.truthCluesNeeded + ').' };
@@ -8932,6 +8943,414 @@
       ].filter(name => Boolean(window[name]))
     };
   }
+
+  // ---------------------------------------------------------------------------
+  // AS 12 CULTURAS NA HISTÓRIA (UVP_CULTURE_ENGINE)
+  // ---------------------------------------------------------------------------
+  // Dados e contas puras no módulo 02 (CULTURE_*). O mundo resolve cada marco sozinho, no dia dele; o
+  // ato do capitão muda os pesos do fim, nunca o garante. Estado em enginesV6.cultures: acts (o que o
+  // capitão fez em cada marco), results e log (o que aconteceu), bonds (laço com cada cultura, -5 a +5),
+  // out (figura fora de cena ou ferida) e event (o que está acontecendo no porto). Escrita só em transação.
+
+  const CULTURE_ENGINES = ['UVP_CULTURE_ENGINE', 'UVP_LIVING_WORLD', 'UVP_NPC_ENGINE', 'UVP_ECON_ENGINE', 'UVP_CRAFT_ENGINE', 'UVP_CAUSALITY_ENGINE'];
+
+  /** Cria o que falta na fatia. Save antigo nasce no dia em que está: o que já passou se resolve em silêncio. */
+  function ensureCulturesSlice(v) {
+    if (!v.cultures || typeof v.cultures !== 'object' || Array.isArray(v.cultures)) v.cultures = { version: 1, bornDay: Number(v.worldSim.day) || 1 };
+    const C = v.cultures;
+    ['bonds', 'acts', 'results', 'out', 'seen'].forEach(k => { if (!C[k] || typeof C[k] !== 'object' || Array.isArray(C[k])) C[k] = {}; });
+    if (!Array.isArray(C.log)) C.log = [];
+    ['bornDay', 'done', 'noticed', 'lastEventScene'].forEach(k => { if (!Number.isFinite(C[k])) C[k] = 0; });
+    if (C.event === undefined) C.event = null;
+    return C;
+  }
+  function culturesState() { const v = ensureState(); return v ? v.cultures : null; }
+
+  /** A ilha do marco: a primeira candidata que ainda existe. */
+  function culturePlace(m) {
+    const alive = (code) => !window.UVP_WORLD_SYNC.isLocationDestroyed(code);
+    const code = m.codes.find(alive);
+    if (code) return code;
+    const other = islandsOfRegion(m.region).find(i => !i.rumorOnly && alive(i.code));
+    return other ? other.code : null;
+  }
+
+  /** Fora da história: morto, no bando do capitão ou saído de cena num marco. */
+  function cultureFigureAbsent(id) {
+    const out = culturesState().out[id];
+    return npcIsDead(id) || (state.crew || []).some(c => c && (c.id === id || c.npcId === id)) || Boolean(out && out.how === 'fora');
+  }
+  /** Não aparece por aí hoje: saiu de cena ou está se recuperando. */
+  function cultureFigureAway(id) {
+    const out = culturesState().out[id];
+    return Boolean(out && (out.how === 'fora' || out.untilDay >= livingDay()));
+  }
+  function cultureVars(figures, code) {
+    const isl = islandByCode(code);
+    return { ilha: isl ? isl.name : 'uma ilha', figures, absent: figures.filter(cultureFigureAbsent) };
+  }
+
+  function cultureBond(index) { return Number(culturesState().bonds[index]) || 0; }
+  function changeCultureBond(index, delta, reason, tx) {
+    const C = culturesState();
+    const before = cultureBond(index);
+    const after = clamp(before + delta, CULTURE_TUNING.bondMin, CULTURE_TUNING.bondMax);
+    if (after === before) return null;
+    C.bonds[index] = after;
+    if (tx) tx.queueEvent('CULTURE_BOND_CHANGED', { culture: index, before, after, reason, day: livingDay() }, { sourceEngine: 'UVP_CULTURE_ENGINE' });
+    return cultureName(index) + ': ' + cultureBondLabel(after).toLowerCase() + (after > before ? ' (laço mais forte).' : ' (laço mais fraco).');
+  }
+
+  /** O marco que está para acontecer na ilha do capitão e ainda espera a escolha dele. Só leitura. */
+  function cultureMilestoneHere() {
+    if (!inPort()) return null;
+    const C = culturesState();
+    const day = livingDay();
+    const arcs = arcsState();
+    // Na crise do arco 5 a ilha só tem um assunto.
+    if (arcs && arcs.stage && (arcs.phase === 'crise' || arcs.phase === 'fuga') && arcsPlace(arcs).code === state.islandCode) return null;
+    const m = cultureSchedule(livingSeed()).find(x => !C.results[x.key] && !C.acts[x.key] && day >= x.day - CULTURE_TUNING.daysBefore && day < x.day && culturePlace(x) === state.islandCode);
+    if (!m) return null;
+    const def = CULTURE_MILESTONES.find(x => x.key === m.key);
+    const vars = cultureVars(def.figures, state.islandCode);
+    const prev = C.results[m.culture + '-' + (m.n - 1)];
+    const link = def.t.antes && prev === 'melhor' ? def.t.antes[0] : def.t.antes && prev === 'pior' ? def.t.antes[1] : '';
+    const options = CULTURE_ACTS.map(choice => {
+      const o = def.t[choice];
+      const cost = choice === 'ajudar' || choice === 'atrapalhar' ? o[2] : '';
+      if (!canPayCulture(cost, m.region)) return null;
+      const risco = choice === 'assistir' ? 'Nenhum, além de não ter feito nada' : cultureText(o[1], vars);
+      const preco = choice === 'lucrar' ? 'O respeito de quem viu' : culturePriceText(cost, m.region);
+      return { choice, label: cultureText(o[0], vars), risco, preco };
+    }).filter(Boolean);
+    return { key: m.key, culture: m.culture, n: m.n, title: m.title, region: m.region, code: state.islandCode, day: m.day, sign: [cultureText(def.t.sinal, vars), cultureText(link, vars)].filter(Boolean).join(' '), options };
+  }
+
+  /** O próximo marco de que se fala e a que ainda dá tempo de chegar. Longe daqui, só se a cultura é amiga. */
+  function cultureMilestoneAhead() {
+    if (!inPort() || portClosedIn(weatherHere().region)) return null;
+    const v = ensureState();
+    const C = v.cultures;
+    const T = CULTURE_TUNING;
+    const day = livingDay();
+    const here = hereRegion();
+    const free = Boolean(v.arc1 && v.arc1.status === 'concluido');
+    const list = cultureSchedule(livingSeed()).slice(C.done, C.noticed);
+    for (const m of list) {
+      const bond = cultureBond(m.culture);
+      const friend = bond >= T.friendAt;
+      if (C.results[m.key] || C.acts[m.key] || bond <= T.shunnedAt || (m.region !== here && !(friend && free))) continue;
+      const code = culturePlace(m);
+      if (!code || code === state.islandCode) continue;
+      const plan = planVoyage(null, code);
+      if (plan.ok && day + plan.days < m.day) return { key: m.key, culture: m.culture, code, name: atlasIsland(code).name, region: m.region, days: plan.days, friend };
+    }
+    return null;
+  }
+
+  // ---- Preço: a mesma linha mostra e cobra ----
+
+  function cultureFee(region) { return Math.round(interventionProfit(region) * CULTURE_COSTS.moedas.share / 100) * 100; }
+  function culturePriceText(cost, region) { return cost === 'moedas' ? 'Uns ' + formatBerries(cultureFee(region)) : CULTURE_COSTS[cost].preco; }
+  function canPayCulture(cost, region) {
+    const c = CULTURE_COSTS[cost];
+    if (c.supplies) return (Number(state.meta.supplies) || 0) >= c.supplies + c.keep;
+    if (c.hull) return ensureState().craft.wear.hull >= c.hull + c.keep;
+    return !c.share || (Number(state.meta.berries) || 0) >= cultureFee(region);
+  }
+  /** Cobra dentro da transação de quem chama. Devolve as notas do diário e as horas, quando o preço é tempo. */
+  function payCulture(cost, region, reason) {
+    const c = CULTURE_COSTS[cost];
+    const notes = [];
+    if (c.supplies) { state.meta.supplies = (Number(state.meta.supplies) || 0) - c.supplies; notes.push('Mantimentos: -' + c.supplies + '%.'); }
+    if (c.hull) { applyWear('hull', c.hull); notes.push('Casco: -' + c.hull + '%.'); }
+    if (c.injuryDays) {
+      const w = CULTURE_INJURIES[npcHash32('cultura-ferida|' + livingSeed() + '|' + reason) % CULTURE_INJURIES.length];
+      addInjury('Capitão', w.label, { days: c.injuryDays, part: w.part, severity: 'leve', cause: 'CULTURA' });
+      notes.push(w.label + ' (' + c.injuryDays + ' dias).');
+    }
+    if (c.share) {
+      const fee = cultureFee(region);
+      state.meta.berries = (Number(state.meta.berries) || 0) - fee;
+      safeLedger('GASTO', reason + ': -' + formatBerries(fee) + '.');
+      notes.push('-' + formatBerries(fee) + '.');
+    }
+    if (c.heat) {
+      const owner = controllerOf(state.islandCode).fac;
+      const fac = sheetOf(owner) ? owner : 'fac-mar';
+      adjustFactionHeat(fac, c.heat, 'o bando do capitão em ' + reason);
+      addRegionHeat(fac, region, c.heat);
+      notes.push(sheetOf(fac).nome + ' de olho no bando.');
+    }
+    return { notes, hours: c.hours || null };
+  }
+  function earnCulture(region, reason) {
+    const gain = interventionProfit(region);
+    state.meta.berries = (Number(state.meta.berries) || 0) + gain;
+    safeLedger('OPORTUNIDADE', reason + ': +' + formatBerries(gain) + '.');
+    return '+' + formatBerries(gain) + '.';
+  }
+
+  /** Quem estava na cena vira conhecido (até dois) e lembra do que o capitão fez. */
+  function meetCultureFigures(figures, delta, title) {
+    const isl = atlasIsland(state.islandCode);
+    return figures.filter(id => !cultureFigureAbsent(id)).slice(0, 2).map(id => {
+      const isNew = !findKnownNpc(id) || findKnownNpc(id).status === 'rumor';
+      const met = meetNpc(id, { island: isl.name, islandCode: isl.code, sea: isl.sea, memoryNote: title + ', em ' + isl.name + '.' });
+      if (met.ok && delta) adjustNpcRelation(id, delta, title + '.');
+      return met.ok && isNew ? met.npc.name : null;
+    }).filter(Boolean);
+  }
+
+  /** Efeitos no mundo que não dependem de notícia (parseCultureFx). Devolve as notas do diário. */
+  function applyCultureFx(fx, ctx) {
+    const L = ensureLiving();
+    const C = culturesState();
+    const notes = [];
+    parseCultureFx(fx).forEach(e => {
+      if (e.op === 'heat') { const f = factionState(e.fac); if (f) { f.heat = clamp((Number(f.heat) || 0) + e.delta, 0, FACTION_TUNING.heatMax); f.status = statusFromHeat(f.heat); } addRegionHeat(e.fac, ctx.region, e.delta); }
+      if (e.op === 'people') (sheetOf(e.fac) ? sheetOf(e.fac).presenca : []).forEach(r => { L.people[e.fac + '|' + r] = (Number(L.people[e.fac + '|' + r]) || 0) + e.delta; });
+      if (e.op === 'pact') setRelation(e.a, e.b, factionRelationStep(relationBetween(e.a, e.b), 1));
+      if ((e.op === 'fora' || e.op === 'ferido') && !cultureFigureAbsent(e.id)) {
+        C.out[e.id] = { how: e.op, sinceDay: ctx.day, untilDay: e.op === 'ferido' ? ctx.day + CULTURE_TUNING.hurtDays : null, why: ctx.title };
+        const rec = findKnownNpc(e.id);
+        if (rec) npcHistory(rec, ctx.day, (e.op === 'fora' ? 'Sumiu depois de: ' : 'Saiu ferido de: ') + ctx.title + '.');
+      }
+      if (e.op === 'paga') notes.push(earnCulture(ctx.region, ctx.title));
+      if (e.op === 'alegria' && state.crewMorale) {
+        const before = Number(state.crewMorale.morale) || 0;
+        state.crewMorale.morale = clamp(before + CULTURE_TUNING.event.festaMorale, 0, 100);
+        if (state.crewMorale.morale > before) notes.push('Ânimo do bando: +' + (state.crewMorale.morale - before) + '.');
+      }
+    });
+    return notes;
+  }
+
+  /** A escolha do capitão num marco (CULTURE_ACTS) ou a viagem atrás do boato ('ir'). */
+  function actOnCultureMilestone(choice) {
+    const blocked = playerGate('culture_act');
+    if (blocked) return blocked;
+    if (choice === 'ir') {
+      const ahead = cultureMilestoneAhead();
+      if (!ahead) return { ok: false, msg: 'Não dá mais tempo de chegar.' };
+      const go = startVoyage(null, ahead.code, false);
+      return go.ok ? { ok: true, voyage: go.voyage, prose: 'A proa vira para ' + ahead.name + ', atrás do que se fala no cais.', note: 'Viagem para ' + ahead.name + '.' } : go;
+    }
+    const m = cultureMilestoneHere();
+    if (!m || !m.options.some(o => o.choice === choice)) return { ok: false, msg: 'Aqui já não dá para fazer isso.' };
+    const def = CULTURE_MILESTONES.find(x => x.key === m.key);
+    const o = def.t[choice];
+    const vars = cultureVars(def.figures, m.code);
+    const T = CULTURE_TUNING;
+    return runTx('Cultura (' + choice + '): ' + m.title, CULTURE_ENGINES, (tx) => {
+      const C = culturesState();
+      const place = m.title + ', em ' + vars.ilha;
+      const paysCost = choice === 'ajudar' || choice === 'atrapalhar';
+      const paid = payCulture(paysCost ? o[2] : '', m.region, place);
+      const notes = paid.notes;
+      if (choice === 'lucrar' || o[4] === 'paga') notes.push(earnCulture(m.region, place));
+      const met = meetCultureFigures(def.figures, choice === 'ajudar' ? 1 : choice === 'atrapalhar' ? -1 : 0, m.title);
+      if (met.length) notes.push('Conheceu ' + met.join(' e ') + '.');
+      const bond = T.bondByAct[choice] ? changeCultureBond(m.culture, T.bondByAct[choice], place, tx) : null;
+      if (bond) notes.push(bond);
+      // Quem é amigo da cultura gostou de ver; quem tem rixa com ela anotou.
+      if (choice === 'ajudar') CULTURES.forEach((_c, i) => {
+        const tie = cultureTie(m.culture, i);
+        if (tie === 'a' || tie === 'x') { const r = changeCultureBond(i, tie === 'a' ? 1 : -1, place, tx); if (r) notes.push(r); }
+      });
+      const fac = CULTURE_FACTIONS[m.culture];
+      if (fac && T.repByAct[choice]) changePlayerRep(fac, T.repByAct[choice], place);
+      if (choice === 'ajudar') recordDeed({ kind: 'salvamento', code: m.code, region: m.region, key: 'cultura-' + m.key, verdade: 'O bando de ' + captainDisplayName() + ' ajudou a gente de ' + vars.ilha + ' (' + m.title + ').' });
+      if (choice === 'atrapalhar') recordDeed({ kind: 'briga', code: m.code, region: m.region, key: 'cultura-' + m.key, verdade: 'O bando de ' + captainDisplayName() + ' ficou no caminho da gente de ' + vars.ilha + ' (' + m.title + ').' });
+      recordCauseSafe('CULTURE_CHOICE', place + ': o capitão escolheu ' + choice + '.', livingDay(), [m.key, m.code].concat(def.figures), ['UVP_CULTURE_ENGINE']);
+      C.acts[m.key] = { choice, day: livingDay(), code: m.code };
+      return { ok: true, key: m.key, choice, hours: paid.hours, prose: cultureText(choice === 'assistir' ? o[1] : choice === 'lucrar' ? o[2] : o[3], vars), note: notes.join(' ') };
+    });
+  }
+
+  /** O marco se resolve no dia dele. Marco de antes da fatia existir vira só memória, sem efeito nem notícia. */
+  function resolveCultureMilestone(m, day, tx) {
+    const C = culturesState();
+    const def = CULTURE_MILESTONES.find(x => x.key === m.key);
+    const code = culturePlace(m);
+    const isl = islandByCode(code);
+    const act = C.acts[m.key] || null;
+    const quiet = m.day < C.bornDay;
+    const absent = Boolean(def.figures[0]) && cultureFigureAbsent(def.figures[0]);
+    const result = quiet ? 'padrao' : cultureOutcome(livingSeed(), m.key, { prev: C.results[m.culture + '-' + (m.n - 1)], act: act && act.choice, absent });
+    const [raw, fx] = def.t[result];
+    const text = cultureText(raw, cultureVars(def.figures, code));
+    C.results[m.key] = result;
+    const here = weatherHere().region;
+    const rec = { key: m.key, culture: m.culture, n: m.n, title: m.title, day: m.day, code, islandName: isl ? isl.name : m.region, region: m.region, result, text, act: act ? act.choice : null, heardDay: quiet ? m.day : day + newsDelayBetweenRegions(m.region, here) };
+    C.log.unshift(rec);
+    if (quiet) return rec;
+    const title = m.title + ', em ' + rec.islandName;
+    applyCultureFx(fx, { region: m.region, day, title });
+    const shock = parseCultureFx(fx).find(e => e.op === 'shock' || e.op === 'paz');
+    const crew = act && CULTURE_ACT_NEWS[act.choice] ? ' ' + cap(playerCrewLabel(m.region)) + ' ' + CULTURE_ACT_NEWS[act.choice] + '.' : '';
+    // O mundo reage (preço, tensão, quem mora lá, histórico da ilha) e o jornal conta com o texto inteiro.
+    const kind = shock ? shock.kind || 'paz' : 'faccao';
+    window.UVP_MEGA_UPGRADE.propagateWorldEvent({ island: rec.islandName, code, regionWide: !shock, sea: m.region, kind, severity: shock ? shock.severity || 3 : 3, title, detail: text, skipDelayed: true, noNews: true });
+    if (!shock && code) writeIslandNote(ensureLiving(), code, { day, text: title, ref: 'MARCO' });
+    publishNews({ day, tipo: WORLD_KIND_NEWS_TIPO[kind], code, region: m.region, headline: title, subtitulo: text + crew, severity: 4, fama: 2 });
+    recordCauseSafe('CULTURE_MILESTONE', title + ': ' + text, day, [m.key, code].filter(Boolean).concat(def.figures), ['UVP_CULTURE_ENGINE']);
+    if (tx) tx.queueEvent('CULTURE_MILESTONE', { key: m.key, culture: m.culture, title: m.title, region: m.region, code, result, day }, { sourceEngine: 'UVP_CULTURE_ENGINE' });
+    return rec;
+  }
+
+  /** Passo diário (dentro da transação de advanceDays): resolve os marcos do dia e solta os boatos dos próximos. */
+  function stepCulturesDay(day, tx) {
+    const C = culturesState();
+    const sched = cultureSchedule(livingSeed());
+    const resolved = [];
+    while (C.done < sched.length && sched[C.done].day <= day) { resolved.push(resolveCultureMilestone(sched[C.done], day, tx)); C.done += 1; }
+    C.noticed = Math.max(C.noticed, C.done);
+    while (C.noticed < sched.length && sched[C.noticed].day - day <= CULTURE_TUNING.noticeDays) {
+      const m = sched[C.noticed];
+      const code = culturePlace(m);
+      C.noticed += 1;
+      if (!code) continue;
+      const def = CULTURE_MILESTONES.find(x => x.key === m.key);
+      const text = cultureText(def.t.boato, cultureVars(def.figures, code));
+      if (!Array.isArray(state.rumors)) state.rumors = [];
+      state.rumors.unshift({ day, source: 'Conversa de cais', trueVersion: text, spreadVersion: text, state: 'fresco', region: m.region, islandCode: null, deliveryDay: day + newsDelayBetweenRegions(m.region, m.region) });
+      if (state.rumors.length > 30) state.rumors.length = 30;
+    }
+    return resolved;
+  }
+
+  // ---- Eventos de porto e festas ----
+
+  /** O que está acontecendo no porto, com as escolhas que o bando pode pagar. Só leitura. */
+  function cultureEventHere() {
+    const C = culturesState();
+    const on = C.event;
+    if (!on || !inPort() || on.code !== state.islandCode || state.meta.sceneNumber > on.untilScene) return null;
+    const e = CULTURE_EVENTS.find(x => x.id === on.id);
+    if (!e) return null;
+    const region = hereRegion();
+    const vars = cultureVars(e.figures, on.code);
+    const options = ['a', 'b', 'c'].filter(k => e.t[k] && canPayCulture(e.t[k][2], region)).map(k => ({ choice: k, label: cultureText(e.t[k][0], vars), risco: cultureText(e.t[k][1], vars), preco: culturePriceText(e.t[k][2], region) }));
+    return { id: e.id, title: e.title, culture: e.culture, scope: e.scope, sign: cultureText(e.t.sinal, vars), options };
+  }
+
+  /**
+   * Passo de cena: encerra o evento que passou e pode começar outro. Festa aberta na ilha da cultura vem
+   * primeiro; os outros eventos acontecem uma vez por partida. Marco, visita rara e crise não dividem o porto.
+   * @returns {string|null} id do evento que começou agora
+   */
+  function cultureSceneTick(sceneNumber) {
+    const C = culturesState();
+    const E = CULTURE_TUNING.event;
+    if (C.event && (sceneNumber > C.event.untilScene || C.event.code !== state.islandCode)) C.event = null;
+    if (C.event || !inPort() || sceneNumber - C.lastEventScene < E.gapScenes) return null;
+    const arcs = arcsState();
+    if (rareEventHere() || strawHatHere() || cultureMilestoneHere() || (arcs && (arcs.phase === 'crise' || arcs.phase === 'fuga'))) return null;
+    const isl = islandByCode(state.islandCode);
+    if (!isl) return null;
+    const region = hereRegion();
+    const own = cultureIndexOf(isl);
+    const day = livingDay();
+    const there = CULTURE_EVENTS.filter(e => e.regions.includes(region) && !e.figures.some(id => cultureFigureAbsent(id) || cultureFigureAway(id)));
+    let pick = there.find(e => e.scope === 'festa' && e.culture === own && cultureFestaOpen(livingSeed(), e.id, day) && !(day - C.seen[e.id] < E.festaOpenDays)) || null;
+    if (!pick) {
+      const rnd = npcRng('cultura-evento|' + livingSeed() + '|' + sceneNumber);
+      if (rnd() * 100 >= E.sceneChancePct) return null;
+      const pool = there.filter(e => e.scope !== 'festa' && C.seen[e.id] === undefined && (e.scope !== 'local' || e.culture === own));
+      const id = pool.length ? npcPickWeighted(rnd, Object.fromEntries(pool.map(e => [e.id, E.weight[e.scope]]))) : null;
+      pick = pool.find(e => e.id === id) || null;
+    }
+    if (!pick) return null;
+    C.event = { id: pick.id, code: isl.code, untilScene: sceneNumber + E.scenes - 1 };
+    C.seen[pick.id] = day;
+    C.lastEventScene = sceneNumber;
+    return pick.id;
+  }
+
+  /** O capitão toma parte no que acontece no porto ('a', 'b' ou 'c'). */
+  function actOnCultureEvent(choice) {
+    const blocked = playerGate('culture_event');
+    if (blocked) return blocked;
+    const here = cultureEventHere();
+    if (!here || !here.options.some(o => o.choice === choice)) return { ok: false, msg: 'A chance passou.' };
+    const e = CULTURE_EVENTS.find(x => x.id === here.id);
+    const [, , cost, after, delta, fx] = e.t[choice];
+    const region = hereRegion();
+    const code = state.islandCode;
+    const vars = cultureVars(e.figures, code);
+    return runTx('Porto: ' + e.title, CULTURE_ENGINES, (tx) => {
+      const place = e.title + ', em ' + vars.ilha;
+      const paid = payCulture(cost, region, place);
+      const notes = paid.notes.concat(applyCultureFx(fx, { region, day: livingDay(), title: place }));
+      if (parseCultureFx(fx).some(x => x.op === 'paz')) { applyEventShock(code, 'paz', 3, place); noteIslandStanding(code, 3, 'O bando ajudou a acalmar o porto (' + e.title + ').'); }
+      const met = meetCultureFigures(e.figures, Math.sign(delta), e.title);
+      if (met.length) notes.push('Conheceu ' + met.join(' e ') + '.');
+      const bond = delta ? changeCultureBond(e.culture, delta, place, tx) : null;
+      if (bond) notes.push(bond);
+      culturesState().event = null;
+      return { ok: true, id: e.id, choice, hours: paid.hours, prose: cultureText(after, vars), note: notes.join(' ') };
+    });
+  }
+
+  // ---- Leitura: cena, narrador, painel e códex ----
+
+  /** O que acabou de acontecer na ilha onde o navio está (o dia do marco e o seguinte). */
+  function cultureAftermathHere() {
+    if (!inPort()) return null;
+    const day = livingDay();
+    return culturesState().log.find(r => r.code === state.islandCode && r.day >= culturesState().bornDay && day - r.day <= 1) || null;
+  }
+
+  /** Uma linha para o narrador: o assunto da ilha e como a gente dali vê o bando. */
+  function cultureNarratorLine() {
+    const isl = arcsHere();
+    if (!isl) return '';
+    const m = cultureMilestoneHere();
+    const e = m ? null : cultureEventHere();
+    const own = cultureIndexOf(isl);
+    const bond = own >= 0 ? cultureBond(own) : 0;
+    const subject = m ? m.title : e ? e.title : '';
+    return [subject ? 'Assunto da ilha: ' + subject + '.' : '', bond ? 'Para a gente dali (' + cultureName(own) + '), o bando é: ' + cultureBondLabel(bond).toLowerCase() + '.' : ''].filter(Boolean).join(' ');
+  }
+
+  /**
+   * As 12 culturas para o painel e o códex. Só o que o capitão já sabe: marco cuja notícia chegou e boato
+   * que corre no mar dele. One Piece mostra os marcos do Chapéu de Palha.
+   */
+  function culturesView() {
+    const C = culturesState();
+    const day = livingDay();
+    const region = weatherHere().region;
+    const next = cultureSchedule(livingSeed()).slice(C.done, C.noticed);
+    return CULTURES.map((_c, i) => {
+      const bond = cultureBond(i);
+      const heard = i === 0
+        ? ensureLiving().strawHat.log.map(r => ({ title: r.title, islandName: r.islandName, day: r.day, text: r.text, act: r.player || null }))
+        : C.log.filter(r => r.culture === i && r.heardDay <= day).map(r => ({ title: r.title, islandName: r.islandName, day: r.day, text: r.text, act: r.act }));
+      const soon = next.find(m => m.culture === i && (m.region === region || bond >= CULTURE_TUNING.friendAt) && bond > CULTURE_TUNING.shunnedAt);
+      const place = soon ? islandByCode(culturePlace(soon)) : null;
+      return {
+        index: i, name: cultureName(i), bond, bondLabel: cultureBondLabel(bond), milestones: heard,
+        next: place ? { islandName: place.name, region: soon.region, days: Math.max(0, soon.day - day) } : null,
+        ties: CULTURES.map((_x, j) => ({ name: cultureName(j), tie: cultureTie(i, j) })).filter(t => t.tie).map(t => ({ name: t.name, label: CULTURE_TIE_LABELS[t.tie], tone: t.tie }))
+      };
+    });
+  }
+
+  window.UVP_CULTURE_ENGINE = Object.freeze({
+    version: '1.0.0',
+    schedule: () => cultureSchedule(livingSeed()).map(m => Object.assign({}, m, { code: culturePlace(m) })),
+    milestoneHere: cultureMilestoneHere,
+    milestoneAhead: cultureMilestoneAhead,
+    aftermathHere: cultureAftermathHere,
+    eventHere: cultureEventHere,
+    act: actOnCultureMilestone,
+    actOnEvent: actOnCultureEvent,
+    sceneTick: cultureSceneTick,
+    isAway: cultureFigureAway,
+    view: culturesView
+  });
 
   window.UVP_ENGINES_V6 = Object.freeze({
     version: '6.0.0',

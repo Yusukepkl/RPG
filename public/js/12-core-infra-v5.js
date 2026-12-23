@@ -162,6 +162,8 @@
     FACTION_STEP_INTERVENED: ev('UVP_LIVING_WORLD', ['actor', 'choice', 'tipo', 'code', 'day'], [], 'O bando ajudou, atrapalhou ou lucrou com um passo de facção na ilha (seção 14.5 de faccoes-e-bandos).'),
     PRISONER_DELIVERED: ev('UVP_LIVING_WORLD', ['prId', 'name', 'reward', 'code', 'day'], [], 'O bando entregou um preso à Marinha e recebeu o cartaz dele.'),
     STRAW_HAT_MILESTONE: ev('UVP_LIVING_WORLD', ['n', 'title', 'region', 'code', 'day'], [], 'Um marco do Chapéu de Palha aconteceu no relógio do mundo.'),
+    CULTURE_MILESTONE: ev('UVP_CULTURE_ENGINE', ['key', 'culture', 'title', 'region', 'code', 'result', 'day'], [], 'Um marco de uma das culturas se resolveu no relógio do mundo.'),
+    CULTURE_BOND_CHANGED: ev('UVP_CULTURE_ENGINE', ['culture', 'before', 'after', 'reason', 'day'], [], 'O laço do bando com uma cultura mudou.'),
     NEWS_EDITION_DELIVERED: ev('UVP_LIVING_WORLD', ['edition', 'day', 'region', 'items', 'leadId'], [], 'Uma edição do jornal chegou ao navio (até 6 notícias, metade do mundo).'),
     DEED_RECORDED: ev('UVP_LIVING_WORLD', ['id', 'kind', 'code', 'region', 'witnessed', 'day'], [], 'Ato do bando do jogador registrado (só vira consequência quando alguém viu).'),
     BOUNTY_ISSUED: ev('UVP_LIVING_WORLD', ['posterId', 'alvo', 'valor', 'valorAntigo', 'day'], [], 'Cartaz BNT emitido ou valor novo de cartaz do bando do jogador.'),
@@ -2893,7 +2895,7 @@
         ? (window.UVP_LOCATION_PRESENCE_ENGINE.getPresenceSnapshot({}).presentOnIsland || []).map(a => a.id) : [];
       // Pedido de classe ou de faixa de rank (cena do arco 1) não puxa do banco.
       const tryBank = o.preferBank === true || (!o.forceKind && !o.profession && !o.classId && rng() * 100 < NPC_TUNING.bankPullPct);
-      const bankPick = tryBank ? pickBankResident(rng, { region, locId: ctx.locId, deadIds, excludeIds: here }) : null;
+      const bankPick = tryBank ? pickBankResident(rng, { region, locId: ctx.locId, deadIds, excludeIds: here.concat(NPC_BANK.filter(e => window.UVP_CULTURE_ENGINE.isAway(e.id)).map(e => e.id)) }) : null;
       const at = {
         island: ctx.islandName,
         islandCode: ctx.islandCode,
