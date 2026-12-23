@@ -93,3 +93,111 @@
 **Virada do quarto estágio:** Falta a noite em que o plano falha, o corpo falha, e ele termina o serviço.
 **Virada do quinto estágio:** Lenda precisa de um inimigo do tamanho dela. Ele já está na cidade.
 <!-- dados: {"_col":"POWER_STAGE_LORE","_ord":11,"id":"arsenal_vigilante","names":["Curioso de Beco","Vulto","Nome Sussurrado","Lenda de Telhado","Medo de Capa"],"gate3":"§Virada do terceiro estágio","gate4":"§Virada do quarto estágio","gate5":"§Virada do quinto estágio"} -->
+
+## RUN-EST-sentina — Águas de Sentina e Nagakabouros (Grito de Cais a Senhor das Docas)
+`cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ESTAGIOS`
+**Estágios:** Grito de Cais → Tiro Seco → Braço de Arpão → Voz da Serpente → Senhor das Docas
+**Virada do terceiro estágio:** A postura só firma depois de um temporal em que o mar cobrou um nome e o marujo ficou no leme.
+**Virada do quarto estágio:** Falta cobrar ou perdoar uma dívida cara na frente da taverna cheia sem puxar a pistola.
+**Virada do quinto estágio:** O porto inteiro baixa a voz quando o navio aponta no horizonte — até a serpente dá passagem.
+**Sinal do dom:** Antes mesmo da tempestade, o sal não segura no cabelo dele e o nó de corda fecha sozinho.
+**Fonte:** adaptação/runeterra
+
+## RUN-EST-ionia-kinkou — Kinkou e Ordem das Sombras (Passo Quieto a Olho da Ordem)
+`cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ESTAGIOS`
+**Estágios:** Passo Quieto → Selo de Vigia → Corpo de Névoa → Lâmina do Equilíbrio → Olho da Ordem
+**Virada do terceiro estágio:** O primeiro voto só vale quando o discípulo segura a raiva diante de um insulto que doeu de verdade.
+**Virada do quarto estágio:** Falta escolher entre dois lados certos sem rasgar o tecido da vila ao redor.
+**Virada do quinto estágio:** Sombra e luz respondem ao mesmo tempo; até quem duvidava da ordem cala para ouvir.
+**Sinal do dom:** Os sinos de papel na porta não mexem quando ele atravessa o pátio correndo.
+**Fonte:** adaptação/runeterra
+
+## RUN-EST-ionia-laminas — Wuju, Vento e Lâminas de Ionia (Bainha Calada a Tempestade Sem Nome)
+`cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ESTAGIOS`
+**Estágios:** Bainha Calada → Sopro da Serra → Fio que Canta → Passo de Pétala → Tempestade Sem Nome
+**Virada do terceiro estágio:** A lâmina responde no dia em que a mão esquece a pressa e acompanha só o som do vento.
+**Virada do quarto estágio:** Precisa vencer alguém que conhece os mesmos passos sem repetir um único golpe.
+**Virada do quinto estágio:** A espada corta o ar parado antes mesmo de sair inteira da madeira.
+**Sinal do dom:** Folhas secas giram num círculo pequeno aos pés dele toda vez que ele solta o ar.
+**Fonte:** adaptação/runeterra
+
+## RUN-EST-ionia-shojin — Monges de Shojin e Andarilhos Espirituais (Postura de Bambu a Caminho da Montanha)
+`cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ESTAGIOS`
+**Estágios:** Postura de Bambu → Palma Limpa → Fôlego de Tambor → Pele de Tronco → Caminho da Montanha
+**Virada do terceiro estágio:** Os dedos param de sangrar no saco de areia quando o peito aprende a bater no ritmo da respiração.
+**Virada do quarto estágio:** Falta aguentar uma surra limpa e devolver apenas um golpe no ponto certo.
+**Virada do quinto estágio:** Um toque aberto no tronco racha o ferro por dentro sem levantar poeira.
+**Sinal do dom:** Água fria numa bacia treme em anéis iguais quando ele fecha os olhos.
+**Fonte:** adaptação/runeterra
+
+## RUN-EST-demacia — Demacia: Luz, Petricita e Guarda Destemida (Escudo Polido a Baluarte Branco)
+`cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ESTAGIOS`
+**Estágios:** Escudo Polido → Linha da Vanguarda → Aço de Petricita → Luz Guardada → Baluarte Branco
+**Virada do terceiro estágio:** O peso da armadura deixa de incomodar no dia em que o soldado protege alguém que não podia fugir.
+**Virada do quarto estágio:** Precisa encarar a própria contradição diante da pedra branca sem largar o escudo.
+**Virada do quinto estágio:** O clarão e o aço andam juntos, respeitados até por inimigos que odeiam o reino.
+**Sinal do dom:** Faíscas alheias apagam um pouco mais rápido sempre que ele cruza o batente da porta.
+**Fonte:** adaptação/runeterra
+
+## RUN-EST-noxus — Noxus: Legião e Rosa Negra (Recruta de Ferro a Voz do Trifarix)
+`cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ESTAGIOS`
+**Estágios:** Recruta de Ferro → Punho da Legião → Marca da Arena → Nome do Bastião → Voz do Trifarix
+**Virada do terceiro estágio:** Na arena, só passa de etapa quem derruba alguém maior sem pedir pausa para a torcida.
+**Virada do quarto estágio:** Falta vencer uma briga suja de bastidor com o mesmo sangue frio do campo aberto.
+**Virada do quinto estágio:** Até mercenários velhos encostam a lança no chão quando ouvem a bota dele na doca.
+**Sinal do dom:** Ele sempre sabe qual tábua do convés está podre antes de colocar o pé.
+**Fonte:** adaptação/runeterra
+
+## RUN-EST-freljord — Freljord: Gelo Verdadeiro e Clãs (Frio de Inverno a Sopro dos Antigos)
+`cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ESTAGIOS`
+**Estágios:** Frio de Inverno → Lança de Caça → Sangue Quente → Gelo Verdadeiro → Sopro dos Antigos
+**Virada do terceiro estágio:** O vento do norte para de cortar a bochecha na noite em que ele divide o último pão sem tremer.
+**Virada do quarto estágio:** Falta segurar o metal gelado por inteiro sem que a mão fique azul e muda.
+**Virada do quinto estágio:** O frio anda atrás do manto, e até o mar aberto parece pensar antes de bater no casco.
+**Sinal do dom:** A respiração dele não solta fumaça branca, mesmo quando a geada cobre as velas.
+**Fonte:** adaptação/runeterra
+
+## RUN-EST-piltover-zaun — Piltover e Zaun: Hextec e Quimtec (Chave de Beco a Obra do Progresso)
+`cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ESTAGIOS`
+**Estágios:** Chave de Beco → Oficina Firme → Engrenagem Viva → Peça de Nome → Obra do Progresso
+**Virada do terceiro estágio:** O primeiro protótipo só funciona quando falha em público e é remendado com o que sobrou na mesa.
+**Virada do quarto estágio:** Precisa equilibrar o cristal caro ou o gás verde sem deixar o galpão inteiro virar cinza.
+**Virada do quinto estágio:** A obra muda a rotina de um porto inteiro — e atrai ladrão, mecenas e polícia na mesma semana.
+**Sinal do dom:** Mesmo sem ferramenta na mão, ele ouve o pino solto dentro de um motor fechado.
+**Fonte:** adaptação/runeterra
+
+## RUN-EST-shurima-ixtal — Shurima e Ixtal: Sol e Axiomas (Risco no Giz a Axioma Antigo)
+`cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ESTAGIOS`
+**Estágios:** Risco no Giz → Voz da Duna → Pedra de Jade → Disco Aceso → Axioma Antigo
+**Virada do terceiro estágio:** A forma geométrica fecha no pó quando ele para de olhar o vento e sente a corrente debaixo do pé.
+**Virada do quarto estágio:** Falta repetir o cálculo com chuva no rosto e gente gritando dos dois lados.
+**Virada do quinto estágio:** A areia ou a selva obedecem ao gesto como se reconhecessem uma ordem de outrora.
+**Sinal do dom:** A bússola comum vacila por um segundo quando ele desenha um círculo no chão.
+**Fonte:** adaptação/runeterra
+
+## RUN-EST-targon-bandle — Targon e Bandópolis: Aspectos e Portais (Degrau de Nuvem a Eco do Cume)
+`cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ESTAGIOS`
+**Estágios:** Degrau de Nuvem → Vela da Noite → Escudo de Sol → Atalho Velado → Eco do Cume
+**Virada do terceiro estágio:** O caminho só abre quando o viajante larga a bagagem que não serve na subida ou no portal.
+**Virada do quarto estágio:** Falta sobreviver a uma noite sozinho entre nuvens frias sem perder a razão ou o humor.
+**Virada do quinto estágio:** Sinais no céu e portas de musgo respondem ao chamado sem pedir permissão aos reis de baixo.
+**Sinal do dom:** Vagalumes ou raios de sol parecem procurar o ombro dele antes de encostar na madeira.
+**Fonte:** adaptação/runeterra
+
+## RUN-EST-sombras-darkin — Ilhas das Sombras, Darkin e Demônios (Frio na Vela a Trono da Ruína)
+`cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ESTAGIOS`
+**Estágios:** Frio na Vela → Lacre Quebrado → Voz no Aço → Manto de Cinza → Trono da Ruína
+**Virada do terceiro estágio:** O medo vira ferramenta apenas na noite em que ele segura a neblina sem responder ao nome falso.
+**Virada do quarto estágio:** Precisa dominar a sede da lâmina ou da bruma sem perder a própria voz no meio da luta.
+**Virada do quinto estágio:** O som das ondas para ao redor do barco, e lanternas de porto piscam antes da proa chegar.
+**Sinal do dom:** O ferro velho enferruja um dedo mais rápido perto da mão que não teme a névoa.
+**Fonte:** adaptação/runeterra
+
+## RUN-EST-vazio — O Vazio: Fenda e Simbiose (Eco Roxo a Sombra da Fenda)
+`cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ESTAGIOS`
+**Estágios:** Eco Roxo → Casca Dura → Sede Contida → Limiar Aberto → Sombra da Fenda
+**Virada do terceiro estágio:** A primeira exposição cobra sono e cor; só passa quem volta da borda lembrando quem é.
+**Virada do quarto estágio:** Falta dobrar o instinto de consumo para proteger o navio sem virar parte da maré violeta.
+**Virada do quinto estágio:** Os monstros param de testar o casco e passam a vigiá-lo como ameaça igual.
+**Sinal do dom:** Água clara escura na palma ganha um reflexo roxo fino sob lua cheia.
+**Fonte:** adaptação/runeterra
