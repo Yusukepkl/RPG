@@ -1944,6 +1944,8 @@ const UVP_SLICES = (function createUvpSlices() {
     // meta.sea é o nome do mar (antes a cena gravava ali o estado do mar; isso agora é meta.seaCondition).
     locationAccessor(target.meta, 'sea', target, isl => (isl ? isl.sea : 'East Blue'), () => {});
     locationAccessor(pick(target, ['enginesV6', 'voyage']), 'currentLocId', target, isl => (isl ? (isl.locId || isl.code) : 'LOC-001'), moveTo);
+    // Estar no mar é ter viagem em curso (Pacote E); o modo antigo só lê isso.
+    viewAccessor(target.meta, 'mode', () => (pick(target, ['enginesV6', 'voyage', 'active']) ? 'sea' : 'docked'));
     seeds.local = 1;
   }
 

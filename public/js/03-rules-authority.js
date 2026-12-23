@@ -5293,6 +5293,45 @@ function purgeFictionalTestScenes() {
     }
   }
 
+  /** Fatos do estado que a tabela ACTION_RULES usa. Só lê. */
+  function actionFacts(s, meta) {
+    const voyage = s && s.enginesV6 && s.enginesV6.voyage;
+    const sync = typeof window !== 'undefined' ? window.UVP_WORLD_SYNC : null;
+    const here = s && s.islandCode;
+    return {
+      atSea: Boolean(voyage && voyage.active),
+      destroyed: Boolean(here && sync && typeof sync.isLocationDestroyed === 'function' && sync.isLocationDestroyed(here)),
+      blackMarket: typeof isAtBlackMarket === 'function' && isAtBlackMarket(),
+      supplies: Number(s && s.meta ? s.meta.supplies : 0) || 0,
+      day: Number(s && s.worldDay) || 1,
+      lastDay: Number.isFinite(meta.lastDay) ? meta.lastDay : null,
+      done: Boolean(meta.done)
+    };
+  }
+
+  /** O bloqueio vai para o livro de bordo dentro de transação (derivada: não conta como jogada). */
+  function recordBlock(text) {
+    if (typeof addLedger !== 'function') return;
+    const txEng = typeof window !== 'undefined' ? window.UVP_TRANSACTION_ENGINE : null;
+    if (!txEng || typeof txEng.run !== 'function' || txEng.isInTransaction()) { addLedger('REGRA-GATE', text); return; }
+    txEng.run({ name: 'Registro de regra', engines: ['UVP_RULES_AUTHORITY'], derived: true, execute: () => { addLedger('REGRA-GATE', text); return { ok: true }; } });
+  }
+
+  /**
+   * Porteiro das ações do jogador: o motor chama antes de abrir a transação.
+   * @param {string} actionId chave de ACTION_RULES
+   * @param {object} [meta] fatos da ação (berriesDelta, strictCost, actorId, lastDay, done...)
+   * @returns {null | {ok: false, msg: string, reason: string, blockedByRule: string}} null = pode seguir
+   */
+  function gate(actionId, meta) {
+    const rule = ACTION_RULES[actionId];
+    const txEng = typeof window !== 'undefined' ? window.UVP_TRANSACTION_ENGINE : null;
+    const inside = Boolean(txEng && typeof txEng.isInTransaction === 'function' && txEng.isInTransaction());
+    const res = validateAction(rule ? rule.label : String(actionId), Object.assign({}, meta || {}, { actionId, quiet: inside }));
+    if (res.allowed) return null;
+    return { ok: false, msg: res.reason, reason: res.reason, blockedByRule: res.blockedByRule };
+  }
+
   function validateActionBeforeNarrative(ctx) {
     ensureRulesAuditLog();
     const s = (ctx && ctx.state) || state;
@@ -5356,7 +5395,8 @@ function purgeFictionalTestScenes() {
     }
 
     // 8. Aviso crítico de integridade naval
-    const hull = Number((s && s.meta && s.meta.hull) || 100);
+    const hullRaw = Number(s && s.meta ? s.meta.hull : 100);
+    const hull = Number.isFinite(hullRaw) ? hullRaw : 100;
     if (hull <= 15 && /zarpar|mar\s+aberto|tempestade|abordagem/i.test(raw) && !/repar/i.test(raw)) {
       warnings.push({ code: 'HULL-CRITICAL', msg: 'Casco crítico (' + hull + '%): desgaste dobrado caso enfrente mar aberto sem reparo.' });
     }
@@ -5374,7 +5414,10 @@ function purgeFictionalTestScenes() {
     }
 
     // 10. Integridade causal: bloquear ações envolvendo atores mortos
+    // Ação tipada de cena: confere também quem e onde ela envolve.
+    const ea = (meta.engineAction && typeof meta.engineAction === 'object') ? meta.engineAction : {};
     const actorIdsToCheck = []
+      .concat([ea.actorId, ea.defenderId, ea.candidateId, ea.memberId].filter(Boolean))
       .concat(meta.actorId ? [meta.actorId] : [])
       .concat(meta.attackerId ? [meta.attackerId] : [])
       .concat(meta.defenderId ? [meta.defenderId] : [])
@@ -5403,6 +5446,7 @@ function purgeFictionalTestScenes() {
 
     // 11. Integridade causal: bloquear viagem/operações em ilhas destruídas
     const locsToCheck = []
+      .concat(ea.toCode ? [ea.toCode] : [])
       .concat(meta.locationId ? [meta.locationId] : [])
       .concat(meta.toLocId ? [meta.toLocId] : [])
       .concat(meta.locId ? [meta.locId] : [])
@@ -5465,6 +5509,10 @@ function purgeFictionalTestScenes() {
       }
     }
 
+    // 15. Regra da ação (ACTION_RULES, 02): porto, mercado negro, mantimentos e repetição.
+    const actionId = meta.actionId || (ea.type ? SCENE_ACTION_RULES[ea.type] : null);
+    if (actionId) checkActionRule(actionId, actionFacts(s, meta)).forEach(x => violations.push(x));
+
     const ok = violations.length === 0;
     const entry = {
       at: new Date().toISOString(),
@@ -5474,13 +5522,12 @@ function purgeFictionalTestScenes() {
       violations: violations.map(v => v.code),
       warnings: warnings.map(w => w.code)
     };
-    if (s && Array.isArray(s.rulesAuditLog)) {
+    // Passo dentro de outra ação já aprovada (quiet) só entra no registro quando é barrado.
+    if (s && Array.isArray(s.rulesAuditLog) && !(ok && meta.quiet)) {
       s.rulesAuditLog.unshift(entry);
       if (s.rulesAuditLog.length > 40) s.rulesAuditLog.length = 40;
     }
-    if (!ok && typeof addLedger === 'function') {
-      addLedger('REGRA-GATE', 'Ação bloqueada antes da narrativa: ' + violations.map(v => v.msg).join(' | '));
-    }
+    if (!ok) recordBlock('Ação bloqueada antes da narrativa: ' + violations.map(v => v.msg).join(' | '));
 
     return {
       ok,
@@ -5591,10 +5638,16 @@ function purgeFictionalTestScenes() {
     version: '5.0.0',
     validateActionBeforeNarrative,
     validateAction,
+    gate,
     validateRecruitOrder,
     getLastValidation,
     getRulesAuditSummary,
     renderRulesAuthorityPanel
   });
 })();
+
+/** Atalho dos motores e telas para UVP_RULES_AUTHORITY.gate (null = pode seguir). */
+function playerGate(actionId, meta) {
+  return window.UVP_RULES_AUTHORITY.gate(actionId, meta);
+}
 

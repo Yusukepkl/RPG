@@ -449,7 +449,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     };
 
     let liveNpcs = [];
-    let presenceMode = (s.meta && s.meta.mode === 'sea') || Boolean(voyage && voyage.active) ? 'sea' : 'docked';
+    let presenceMode = voyage && voyage.active ? 'sea' : 'docked';
     if (w.UVP_LOCATION_PRESENCE_ENGINE && typeof w.UVP_LOCATION_PRESENCE_ENGINE.getPresenceSnapshot === 'function') {
       const pres = w.UVP_LOCATION_PRESENCE_ENGINE.getPresenceSnapshot({ state: s, includeRumors: false });
       presenceMode = pres.context.mode;

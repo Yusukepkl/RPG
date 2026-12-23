@@ -181,12 +181,12 @@ t('NPC-06: no mar — barco civil sem ameaça, com mestre registrado como pessoa
   const sb = boot();
   const r = run(sb, `(() => {
     const pe = window.UVP_PROCEDURAL_ENGINE;
-    state.meta.mode = 'sea';
+    state.enginesV6.voyage.active = { toLocId: 'EB-003', toName: 'Outra ilha', daysRemaining: 2 };
     const blocked = pe.generateLocalNpc({ salt: 'mar' });
     const enc = pe.generateEncounter({ salt: 'civil-1', civil: true });
     const hostile = pe.generateEncounter({ salt: 'hostil-1', civil: false });
     const skipper = enc.encounter && state.npcs.find(n => n.id === enc.encounter.skipperId);
-    state.meta.mode = 'docked';
+    state.enginesV6.voyage.active = null;
     return {
       blocked: blocked.ok === false,
       kind: enc.encounter && enc.encounter.kind, threat: enc.encounter && enc.encounter.threat,

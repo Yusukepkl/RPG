@@ -150,6 +150,8 @@
   function executeNavalAction(kind) {
     const e = ensureState();
     if (!e) return { ok: false, msg: 'Estado ausente' };
+    const blocked = playerGate(kind === 'repair' ? 'repair_ship' : 'naval_maneuver');
+    if (blocked) return blocked;
     return runSysTx('Ação naval (' + kind + ')', ['UVP_SYSTEMIC_ENGINES', 'UVP_CRAFT_ENGINE'], (tx) => {
       if (kind === 'repair') {
         // Reparo de emergência pelo preço do dia no porto (economia viva, Pacote V).
@@ -188,9 +190,13 @@
   function negotiateFactionAction(facIdx) {
     const e = ensureState();
     if (!e) return { ok: false, msg: 'Estado ausente' };
+    const fac = (state.factions || [])[Number(facIdx || 0)];
+    if (!fac) return { ok: false, msg: 'Facção não encontrada.' };
+    // Uma trégua por facção por dia: o último dia de cada uma fica em diplomacy.truceDays.
+    const blocked = playerGate('faction_truce', { lastDay: (e.diplomacy.truceDays || {})[fac.id] });
+    if (blocked) return blocked;
     return runSysTx('Diplomacia de facção', ['UVP_SYSTEMIC_ENGINES', 'UVP_SOCIAL_MEMORY'], (tx) => {
-      const fac = (state.factions || [])[Number(facIdx || 0)];
-      if (!fac) return { ok: false, msg: 'Facção não encontrada.' };
+      e.diplomacy.truceDays = Object.assign({}, e.diplomacy.truceDays, { [fac.id]: state.worldDay });
       // O calor da facção é do mundo vivo (UVP_LIVING_WORLD); a diplomacia esfria 1.
       if (window.UVP_LIVING_WORLD && typeof window.UVP_LIVING_WORLD.adjustFactionHeat === 'function') window.UVP_LIVING_WORLD.adjustFactionHeat(fac.id, -1, 'Trégua tática negociada pelo bando');
       e.diplomacy.activeTreaties += 1;

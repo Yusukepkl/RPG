@@ -187,7 +187,7 @@ await test('B1-02: NPC morto, NPC em viagem e NPC de outra ilha são rigorosamen
 await test('B1-03: Modo "sea" ou viagem ativa retorna 0 moradores de ilha e apenas tripulação/encontros navais', () => {
   const ctx = createBootedVm();
   const res = vm.runInContext(`(() => {
-    state.meta.mode = 'sea';
+    window.UVP_ENGINES_V6.ensureState().voyage.active = { toLocId: 'EB-003', toName: 'Outra ilha', daysRemaining: 2 };
     state.crew.push({ id: 'crew-k', name: 'Kaelen Vento-Cortado', role: 'Espadachim', age: 19, alive: true });
     const snapSea = window.UVP_LOCATION_PRESENCE_ENGINE.getPresenceSnapshot();
     const narrSea = window.UVP_NARRATIVE_ENGINE.buildLiveNarrativeContext();
@@ -335,7 +335,7 @@ await test('B1-05: [Chromium Real] Aba Local separa fisicamente presentes de rum
       const rumorsPresentInRumorSection = /Sasuke/i.test(rumorsText) && /Gojo/i.test(rumorsText);
 
       // Troca para modo mar aberto e re-renderiza aba Local
-      state.meta.mode = 'sea';
+      window.UVP_ENGINES_V6.ensureState().voyage.active = { toLocId: 'EB-003', toName: 'Outra ilha', daysRemaining: 2 };
       renderLocalV2();
       const panelSea = document.getElementById('loc-presence-panel');
       const hasSubplaceAtSea = Boolean(panelSea.querySelector('[data-presence-section="subplace"]'));
@@ -343,7 +343,7 @@ await test('B1-05: [Chromium Real] Aba Local separa fisicamente presentes de rum
       const badgeSea = document.getElementById('loc-presence-mode-badge')?.textContent || '';
 
       // Restaura docked e checa Mesa Mestre
-      state.meta.mode = 'docked';
+      state.enginesV6.voyage.active = null;
       if (typeof jumpToTab === 'function') jumpToTab('mesa');
       const mesaText = document.getElementById('tab-mesa')?.textContent || '';
       return {

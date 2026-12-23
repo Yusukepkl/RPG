@@ -176,12 +176,12 @@ await test('B3-02: UVP_PROCEDURAL_ENGINE gera candidatos livres, NPCs locais em 
     const fruitRes = pe.generateProceduralItem({ allowBlackMarketFruit: true, salt: 'f1' });
     const hookRes = pe.generateIslandHook({ salt: 'h1' });
 
-    state.meta.mode = 'sea';
+    state.enginesV6.voyage.active = { toLocId: 'EB-003', toName: 'Outra ilha', daysRemaining: 2 };
     const npcAtSea = pe.generateLocalNpc({ salt: 'sea-block' });
     const seaEnc = pe.generateEncounter({ salt: 'sea-enc' });
     const presSea = window.UVP_LOCATION_PRESENCE_ENGINE.getPresenceSnapshot();
     const encInSeaPresence = presSea.seaEncounters.some(e => e.id === seaEnc.encounter.id);
-    state.meta.mode = 'docked';
+    state.enginesV6.voyage.active = null;
 
     const audit = pe.auditProceduralIntegrity();
     return {
