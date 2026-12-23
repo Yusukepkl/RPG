@@ -1119,7 +1119,7 @@
     const base = idx.byId.get(key);
     if (!base) return null;
     const exp = window.UVP_EXPANSAO_COLOSSAL;
-    const isGm = ctx === 'MESA_MESTRE' && exp && exp.ensureExpansaoState && exp.ensureExpansaoState().gmRevealTruth === true;
+    const isGm = ctx === 'MESA_MESTRE' && exp && exp.isTruthRevealed();
     // Cartaz é papel público: quem o tem na lista já o viu.
     const status = base.kind === 'BNT' ? 'confirmed' : (exp && typeof exp.getEntityStatus === 'function') ? exp.getEntityStatus(key) : 'rumor';
     const out = Object.assign({}, base, { discoveryStatus: status, hasAuthorTruth: false });
@@ -1727,7 +1727,7 @@
     const s = o.state || (typeof state !== 'undefined' ? state : null);
     const ctx = resolveCurrentLocationContext(s, o.island || null);
     const exp = window.UVP_EXPANSAO_COLOSSAL;
-    const gmOn = Boolean(o.forGm && exp && exp.ensureExpansaoState && exp.ensureExpansaoState().gmRevealTruth);
+    const gmOn = Boolean(o.forGm && exp && exp.isTruthRevealed());
     const antiSpoiler = !(s && s.locks && s.locks.antiSpoilerFogOfWar === false);
 
     const crewHere = (s && Array.isArray(s.crew) ? s.crew : [])
@@ -1936,7 +1936,7 @@
     }
 
     // Fonte 3: Presenças procedurais/persistidas vinculadas estritamente a esta ilha
-    const presState = ensurePresenceState(s);
+    const presState = s && s.locationPresence;
     if (presState && presState.byLocation) {
       const candidateKeys = Array.from(new Set([ctx.locationKey, ctx.anchorLocId, ctx.islandCode].filter(Boolean)));
       candidateKeys.forEach(k => {
@@ -2323,7 +2323,7 @@
     const e = entity && typeof entity === 'object' ? entity : { name: String(entity || 'Registro') };
     const o = opts || {};
     const exp = window.UVP_EXPANSAO_COLOSSAL;
-    const gmAllowed = Boolean(o.forGm && exp && exp.ensureExpansaoState && exp.ensureExpansaoState().gmRevealTruth === true);
+    const gmAllowed = Boolean(o.forGm && exp && exp.isTruthRevealed());
 
     const keyName = String(e.id || e.code || e.name || e.item || e.title || 'generic').trim();
     const cacheKey = type + '|' + keyName + '|' + String(e.sea || '') + '|' + String(e.culture || '') + '|' + (gmAllowed ? 'gm' : 'pub');
@@ -3271,7 +3271,7 @@
   }
 
   function getProceduralSummary() {
-    const pw = ensureProceduralState();
+    const pw = state.proceduralWorld;
     const ctx = getProceduralContextSnapshot({});
     return {
       version: '7.0.0',
@@ -3293,7 +3293,7 @@
   }
 
   function auditProceduralIntegrity() {
-    const pw = ensureProceduralState();
+    const pw = state.proceduralWorld;
     const issues = [];
     const seenIds = new Set();
     const exclRe = /\b1522\b|\bCM\b|timeskip|multiverso|authorTruth|trueVersion|secretLayer/i;
@@ -3746,7 +3746,7 @@
       });
     }
     if (typeof ALL_ISLANDS !== 'undefined' && Array.isArray(state.visitedIslands) && state.visitedIslands.length) {
-      const vSet = new Set(state.visitedIslands);
+      const vSet = new Set(state.visitedIslands.map(v => v && (v.code || v)));
       ALL_ISLANDS.filter(isl => vSet.has(isl.code)).slice(0, 40).forEach(isl => {
         addDoc({
           id: 'island:vis:' + isl.code,

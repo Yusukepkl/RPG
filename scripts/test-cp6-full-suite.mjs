@@ -372,8 +372,8 @@ runCase(suite.rulesAndRegressionTests, 'CP6-REGR-01', 'Permissões por papel (wo
   return 'Escalação de privilégios bloqueada no motor e por papel';
 });
 
-runCase(suite.rulesAndRegressionTests, 'CP6-REGR-02', 'Fallback CSS offline, guarda window.lucide e preservação absoluta de APIs + v5.0.0', () => {
-  assert.ok(gameHtml.includes('<style id="uvp-offline-fallback">'));
+runCase(suite.rulesAndRegressionTests, 'CP6-REGR-02', 'Estilo e ícones locais e preservação absoluta de APIs + v5.0.0', () => {
+  assert.ok(gameHtml.includes('<link rel="stylesheet" href="/css/tailwind.css">'));
   const res = vm.runInContext(`({
     lucide: typeof window.lucide?.createIcons === 'function',
     jogar: !!window.UVP_JOGAR,
@@ -411,13 +411,13 @@ runCase(suite.rulesAndRegressionTests, 'CP6-REGR-04', 'Regressão das 5 exclusõ
       has1522InLore: /\\b1522\\b/.test(publicLore) || /\\b1522\\b/.test(expansaoStr),
       hasCalMar: /Calendário Marítimo/i.test(publicLore) || /Calendário Marítimo/i.test(expansaoStr),
       agesLocked: state.timeControl.agesLocked === true,
-      spoilerFreeMode: state.spoilerFreeMode === true
+      truthHidden: window.UVP_EXPANSAO_COLOSSAL.isTruthRevealed() === false
     };
   })()`, boot.sandbox);
   assert.equal(res.has1522InLore, false);
   assert.equal(res.hasCalMar, false);
   assert.equal(res.agesLocked, true);
-  assert.equal(res.spoilerFreeMode, true);
+  assert.equal(res.truthHidden, true);
   return '0 regressões das exclusões intencionais EXCL-001..005';
 });
 

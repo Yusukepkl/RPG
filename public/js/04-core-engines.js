@@ -44,7 +44,7 @@ function stepLivingWorldDay(sourceLabel = 'manual', tx = null) {
   if (Array.isArray(state.secrets)) {
     state.secrets.forEach(sec => {
       if (!sec.leaked) {
-        sec.risk = Math.min(100, (sec.risk || 10) + 5);
+        sec.risk = Math.min(100, (sec.risk || SECRET_BASE_RISK) + 5);
         if (sec.risk >= 100) {
           sec.leaked = true;
           if (typeof window !== 'undefined' && window.UVP_LIVING_WORLD) window.UVP_LIVING_WORLD.publishNews({ tipo: 'segredo-vazado', fonte: 'Panfleto', fields: { segredo: sec.title }, verdade: sec.title, severity: 4 });
@@ -267,21 +267,23 @@ function toggleAutoTick() {
 // VECTOR SEARCH (COSINE), VOICE & AUDIT
 // =========================================================================
 
-function syncStoryQuestsFromWorld() {
-  if (!Array.isArray(state.quests)) state.quests = [];
-  if (!Array.isArray(state.delayedConsequences)) state.delayedConsequences = [];
+/** A missão com todos os campos que a tela mostra, sem mexer na original (missão nova, save antigo). */
+function questView(q) {
+  return Object.assign({
+    category: 'Secundária', status: 'ativa', island: state.meta.location || 'East Blue',
+    origin: 'Acontecimento orgânico da história', impact: 'Desdobramento ligado ao curso do mundo vivo',
+    linkedNpc: '—', linkedItem: '—', linkedFaction: '—', progressLog: []
+  }, Object.fromEntries(Object.entries(q).filter(([, v]) => v)));
+}
 
-  // Normalize existing quests with rich metadata (read-only story links)
+/**
+ * Passo do mundo (módulo 09): completa as missões novas e põe na fila a consequência de dívida,
+ * vigilância da Marinha e prisioneiro a bordo. Cada consequência entra uma vez só (autoKey).
+ */
+function syncStoryQuestsFromWorld() {
   state.quests.forEach(q => {
-    if (!q.category) q.category = 'Secundária';
-    if (!q.status) q.status = 'ativa';
-    if (!q.island) q.island = state.meta.location || 'East Blue';
-    if (!q.origin) q.origin = 'Acontecimento orgânico da história';
-    if (!q.impact) q.impact = 'Desdobramento ligado ao curso do mundo vivo';
-    if (!q.linkedNpc) q.linkedNpc = '—';
-    if (!q.linkedItem) q.linkedItem = '—';
-    if (!q.linkedFaction) q.linkedFaction = '—';
-    if (!Array.isArray(q.progressLog)) q.progressLog = [];
+    const full = questView(q);
+    Object.keys(full).forEach(k => { if (!q[k]) q[k] = full[k]; });
   });
 
   // Sync organic delayed consequences from active debts & marine heat
@@ -380,7 +382,7 @@ function applyCrewActivity(memberId, activityId) {
   } else {
     out = exec(null);
   }
-  (typeof renderTripulacaoV2 === 'function' ? renderTripulacaoV2() : renderTripulacao());
+  renderTripulacaoV2();
   if (typeof updateHeader === 'function') updateHeader();
   showToast(act.id === 'descansar' ? `${m.name} descansou (+45% estamina).` : `${m.name} concluiu: ${act.label}!`, 'ok');
   return out;
@@ -564,7 +566,6 @@ function exportWorldPackageJson() {
       app: 'Uma Vida de Pirata — ' + crewDisplayName(),
       exportedAt: new Date().toISOString(),
       ledgerHeadHash: state.meta.ledgerHeadHash || '0000000000000000',
-      modules: PROJECTS_INTEGRATED_16.map(p => p.name),
       rulesCount: ADVENTURE_RULES_33.length,
       voicesCount: VOICE_LIBRARY_PTBR.length,
       locksActive: Object.values(state.locks || {}).filter(Boolean).length
@@ -583,10 +584,10 @@ function exportWorldPackageJson() {
 }
 
 function fullRereadIntegration() {
-  ensureItemsCatalog();
-  hydrateCanonRulesAndSupernovas();
-  hydrateAllProfiles();
-  ensureVideoIntegrationState();
+  window.UVP_TRANSACTION_ENGINE.run({
+    name: 'Releitura completa', engines: ['UVP_PERSISTENCE', 'UVP_WORLD_SYNC'], persist: false,
+    execute: () => { hydrateGameState(); return true; }
+  });
   const indexed = syncVectorMemory();
   const snap = collectFullContextSnapshot();
   const bat = run10SceneAuditBattery('releitura completa');
@@ -847,8 +848,8 @@ function fullRereadIntegration() {
     return { ok: true, staging: st.staging };
   }
 
-  function runHealthCheck() {
-    const st = loadStore();
+  /** Mede a saúde do jogo sem gravar nada (é o que o painel usa para desenhar). */
+  function measureHealth(st) {
     const expAud = window.UVP_EXPANSAO_COLOSSAL && window.UVP_EXPANSAO_COLOSSAL.auditExpansao ? window.UVP_EXPANSAO_COLOSSAL.auditExpansao() : { ok: false, passed: 0, totalChecks: 0, pct: 0, locksCount: 0, uniqueIds: 0 };
     const loreSp = window.UVP_LORE_ATLAS && window.UVP_LORE_ATLAS.auditAntiSpoiler ? window.UVP_LORE_ATLAS.auditAntiSpoiler() : { ok: false, leaks: [] };
     const tc = typeof ensureTimeControl === 'function' ? ensureTimeControl() : { agesLocked: false, manualOnly: true };
@@ -859,10 +860,16 @@ function fullRereadIntegration() {
       { id: 'H-SPOILER', ok: !!loreSp.ok, label: 'Blindagem Anti-Spoiler', detail: loreSp.ok ? '0 vazamentos' : (loreSp.leaks.length + ' vazamentos') },
       { id: 'H-PERSIST', ok: typeof STORAGE_KEY === 'string' && !!state && state.schemaVersion === CURRENT_SCHEMA_VERSION, label: 'Persistência & Schema', detail: 'schemaVersion=' + (state ? state.schemaVersion : '?') + ' · backups=' + st.backups.length }
     ];
-    const ok = checks.every(c => c.ok);
+    return { ok: checks.every(c => c.ok), checkedAt: new Date().toISOString(), checks, installedVersion: st.installedVersion };
+  }
+
+  function runHealthCheck() {
+    const st = loadStore();
+    const health = measureHealth(st);
+    const { ok, checks } = health;
     addLog(st, 'SAUDE', ok ? 'OK' : 'ALERTA', 'Verificação de saúde runtime concluída', { passed: checks.filter(c => c.ok).length, total: checks.length });
     saveStore(st);
-    return { ok, checkedAt: new Date().toISOString(), checks, installedVersion: st.installedVersion };
+    return health;
   }
 
   function runIsolatedTests() {
@@ -987,7 +994,7 @@ function fullRereadIntegration() {
     Object.keys(state).forEach(k => delete state[k]);
     Object.assign(state, restoredData);
     const restoredExactSha256 = sha256Hex(state);
-    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) { if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('storage:restore', e); }
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); rememberStoredSave(); } catch (e) { if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('storage:restore', e); }
 
     // 2. Restore RUNTIME PATCHES separately
     const restoredCode = JSON.parse(JSON.stringify(bk.codeLayer));
@@ -1076,7 +1083,7 @@ function fullRereadIntegration() {
   function renderPanel(hostEl, onRerender) {
     if (!hostEl) return;
     const st = loadStore();
-    const health = runHealthCheck();
+    const health = measureHealth(st);
     const staged = st.staging;
     const a = staged ? staged.analysis : null;
 
@@ -1654,7 +1661,7 @@ function fullRereadIntegration() {
             '<button type="button" data-pwr-open="' + escHtml(p.id) + '" class="uvp-pwr-card text-left hover:border-amber-400/50 transition-colors cursor-pointer">' +
               '<div class="flex items-baseline justify-between gap-2">' +
                 '<span class="font-semibold text-slate-100">' + escHtml(p.label) + '</span>' +
-                '<span class="font-mono text-sm text-amber-300 tabular-nums">' + p.count.toLocaleString('pt-BR') + '</span>' +
+                '<span class="shrink-0 font-mono text-sm text-amber-300 tabular-nums">' + p.count.toLocaleString('pt-BR') + '</span>' +
               '</div>' +
               '<div class="uvp-pwr-meta">' + escHtml(p.domainType) + '</div>' +
               '<div class="text-xs text-slate-300">' + escHtml(p.rulesSummary) + '</div>' +

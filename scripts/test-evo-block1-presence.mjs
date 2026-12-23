@@ -101,6 +101,8 @@ function createBootedVm() {
     const code = fs.readFileSync(path.join(ROOT, mod), 'utf8');
     vm.runInContext(code, ctx, { filename: mod });
   }
+  // A página faz o mesmo ao abrir (10-app-bootstrap.js); as leituras não preparam mais o estado.
+  vm.runInContext('hydrateGameState()', ctx);
   return ctx;
 }
 

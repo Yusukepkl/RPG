@@ -14,6 +14,9 @@ const CURRENT_SCHEMA_VERSION = 4;
  */
 const RETIRED_STORY_LOCKS = Object.freeze(["antiInfiniteArc", "noEarlyHaki", "santaIreneNoCloseArc", "arcFiniteWithProgress", "dialogueAlwaysProgressesQuest", "noInitialShip", "initialRecruitOrderLocked", "supernovaMax3PlayerMax2Rivals", "supernovaEqualEvolution", "uniqueEnergyGauntletOnlyOne", "hakiLearnedLaterArc", "calmSeaRarePowersEarly", "crewNameLockedFantasmaDasChamas", "shipNameLockedLavender", "captainCanonAndNavigatorWeekFriend", "conquerorsHakiWeakBurstInEastBlue"]);
 
+/** Risco de vazar com que todo segredo novo começa (sobe a cada pulso do mundo). */
+const SECRET_BASE_RISK = 10;
+
 /** Trava renomeada: o teto de 4 combatentes saiu; o limite de 12 tripulantes fica. */
 const RENAMED_LOCKS = Object.freeze({ maxCrew12MaxCombat4: 'maxCrew12' });
 
@@ -215,8 +218,6 @@ function createEmptyState() {
       weather: 'Brisa marítima',
       sea: 'Mar estável',
       logPose: 'Nenhum',
-      narratorEngine: 'OmniTale / Open Game Master',
-      memoryBackend: 'FAISS / Chroma (Vetorial Local)',
       voiceStage: 'Neural PT-BR Local',
       noDiceMode: true
     },
@@ -255,8 +256,6 @@ function createEmptyState() {
     debts: [],
     naturalDisasters: [],
     specialAmmo: { incendiarias: 6, redes: 3, arpoes: 4, contencao: 2 },
-    improvements50Count: 50,
-    rpg100Count: 100,
     reputationAxes: { fame: 0, infamy: 0, streetCred: 0, honor: 50 },
     navalBattle: { active: false, enemy: 'Escolta Pirata Menor', enemyHull: 100, distance: 'Média', wind: 'Lateral', fire: false, flooding: 0, targetPart: 'Casco', log: [] },
     blackMarketLots: [
@@ -289,7 +288,6 @@ function createEmptyState() {
     crewMorale: { morale: 78, loyalty: 82, fatigue: 15, mutinyRisk: 'Baixo', rationsPerDay: 2, log: ['Tripulação iniciada com disposição estável.'] },
     marineHeat: { level: 1, label: 'Vigilância Local', patrolAlert: 'Baixo', lastIncident: 'Nenhum incidente grave registrado.', log: ['Porto atual monitorando embarcações de pequeno porte.'] },
     survivalState: { water: 85, rations: 80, weather: 'Céu Aberto', stormRisk: 15, log: ['Suprimentos de convés conferidos no início da campanha.'] },
-    spoilerFreeMode: true,
     advancedSystems: {
       // 1-7: Culturas & Poderes
       fruitMastery: { name: 'Despertar & Maestria de Akuma no Mi', group: 'Culturas & Poderes', status: 'ativo', detail: 'Estágios lentos de domínio com custo físico real.' },
@@ -425,14 +423,7 @@ function createEmptyState() {
       postos: { label: 'Postos da tripulação', val: 100, note: 'Cada tripulante age por conta própria no seu posto.', next: 'Distribuir conforme o bando crescer.' }
     },
     sys5Engines: null,
-    rulesAuditLog: [],
-    frameworkModules: [
-      { name: 'Lunar', role: 'Continuidade e coerência temporal de cena', active: true },
-      { name: 'Covel', role: 'Consequências irreversíveis e fila atrasada', active: true },
-      { name: 'Axiom', role: 'Travas (sem Haki cedo, anti-arco-infinito, mesmo mundo)', active: true },
-      { name: 'BRING', role: 'Memória de NPCs, boatos e retorno de arcos', active: true },
-      { name: 'OmniTale / Open Game Master', role: 'Orquestração de narrador vivo e autonomia', active: true }
-    ]
+    rulesAuditLog: []
   };
 }
 
@@ -1103,177 +1094,6 @@ function generateOtherCrewsCatalog() {
 const LIVING_CREWS_600 = Object.freeze(generateOtherCrewsCatalog().map(c => Object.freeze(Object.assign({}, c, {
   memberHistory: Object.freeze(c.memberHistory.map(h => Object.freeze(h)))
 }))));
-const IMPROVEMENTS_50_CATALOG = [
-  // 1-10: Narrador, Continuidade & Memória
-  { id: 1, group: 'Memória & Narrador', title: 'Resumo automático por arco fechado', detail: 'Ao encerrar um arco, arquiva um resumo imutável no livro histórico.' },
-  { id: 2, group: 'Memória & Narrador', title: 'Detector de contradição', detail: 'Verifica mortes, nomes, idades e promessas incompatíveis antes de publicar cena.' },
-  { id: 3, group: 'Memória & Narrador', title: 'Linha do tempo dupla', detail: 'Controla hora da cena atual separada do Dia Mundial global.' },
-  { id: 4, group: 'Memória & Narrador', title: 'Registro de promessas e juramentos', detail: 'Gera gatilho de consequência se uma promessa feita for quebrada.' },
-  { id: 5, group: 'Memória & Narrador', title: 'Diário separado do Jornal', detail: 'Diário guarda só decisões do bando; Jornal guarda o mundo externo.' },
-  { id: 6, group: 'Memória & Narrador', title: 'Ganchos abertos por urgência', detail: 'Ordena mistérios e pistas para nenhum fio morrer esquecido.' },
-  { id: 7, group: 'Memória & Narrador', title: 'Comparador de versão de boato', detail: 'Mostra a diferença entre fato real e versão distorcida nas tavernas.' },
-  { id: 8, group: 'Memória & Narrador', title: 'Ponte de memória entre temporadas', detail: 'Preserva fios antigos na passagem de Blues para Grand Line e Novo Mundo.' },
-  { id: 9, group: 'Memória & Narrador', title: 'Histórico de falas marcantes', detail: 'Guarda trechos-chave de cada personagem para manter voz e personalidade.' },
-  { id: 10, group: 'Memória & Narrador', title: 'Modo auditoria por cena', detail: 'Lista exatamente quais registros foram lidos e alterados em cada turno.' },
-  // 11-20: Tripulação, Convivência & Drama
-  { id: 11, group: 'Tripulação & Drama', title: 'Rivalidade interna saudável', detail: 'Registra atritos construtivos de método, treino e liderança entre membros.' },
-  { id: 12, group: 'Tripulação & Drama', title: 'Luto e trauma pós-batalha', detail: 'Perdas reais pesam na postura da tripulação por várias cenas.' },
-  { id: 13, group: 'Tripulação & Drama', title: 'Sonho individual com marcos', detail: 'Cada tripulante evolui devagar no próprio objetivo ao longo dos arcos.' },
-  { id: 14, group: 'Tripulação & Drama', title: 'Recusa motivada de ordem', detail: 'Tripulante pode recusar ordem que fira seu código ou limite físico.' },
-  { id: 15, group: 'Tripulação & Drama', title: 'Pedido de saída temporária/definitiva', detail: 'Se o bando trair seu propósito, membros podem pedir para sair.' },
-  { id: 16, group: 'Tripulação & Drama', title: 'Aniversários e rituais de bordo', detail: 'Jantares, datas pessoais e despedidas reforçam vínculos reais.' },
-  { id: 17, group: 'Tripulação & Drama', title: 'Confiança em segredo', detail: 'Segredos pessoais só são revelados quando o vínculo é alto.' },
-  { id: 18, group: 'Tripulação & Drama', title: 'Romance em estágios lentos', detail: 'Evolui devagar respeitando limites e idade oficial.' },
-  { id: 19, group: 'Tripulação & Drama', title: 'Mentoria interna', detail: 'Veterano orienta novato sem entregar poder instantâneo.' },
-  { id: 20, group: 'Tripulação & Drama', title: 'Rotação automática de foco', detail: 'Garante que nenhum membro da tripulação fique esquecido por muitas cenas.' },
-  // 21-30: Mundo Vivo, Política & Economia
-  { id: 21, group: 'Mundo & Economia', title: 'Impostos e tarifas por ilha', detail: 'Taxas portuárias variam conforme quem controla a ilha atual.' },
-  { id: 22, group: 'Mundo & Economia', title: 'Fome, peste e crise local', detail: 'Crises locais alteram postura da população, preço e remédios.' },
-  { id: 23, group: 'Mundo & Economia', title: 'Desastres naturais raros', detail: 'Tsunami, erupção, ciclone e maré anômala afetam rotas inteiras.' },
-  { id: 24, group: 'Mundo & Economia', title: 'Sucessão de liderança em facções', detail: 'Quando um chefe cai, nasce disputa interna orgânica.' },
-  { id: 25, group: 'Mundo & Economia', title: 'Jornal manipulado / propaganda', detail: 'Governo Mundial pode encobrir derrotas ou distorcer manchetes.' },
-  { id: 26, group: 'Mundo & Economia', title: 'Caçadores nomeados especialistas', detail: 'Rastreamento, veneno, armadilha e cerco naval.' },
-  { id: 27, group: 'Mundo & Economia', title: 'Dívida com juros e cobradores', detail: 'Dívidas antigas crescem e cobradores buscam o bando em portos neutros.' },
-  { id: 28, group: 'Mundo & Economia', title: 'Empréstimos e seguro clandestino', detail: 'Disponíveis em ilhas mercantes grandes com risco de cobrança.' },
-  { id: 29, group: 'Mundo & Economia', title: 'Festivais, torneios e feiras', detail: 'Eventos sazonais geram encontros raros e boatos quentes.' },
-  { id: 30, group: 'Mundo & Economia', title: 'Refugiados e migrações', detail: 'Guerras de território geram ondas migratórias entre ilhas vizinhas.' },
-  // 31-40: Combate, Navio & Exploração
-  { id: 31, group: 'Combate & Navio', title: 'Terreno interativo de combate', detail: 'Altura, chuva, escuridão e convés molhado alteram vantagem.' },
-  { id: 32, group: 'Combate & Navio', title: 'Moral de inimigos e rendição', detail: 'Nem todo inimigo luta até a morte; alguns fogem ou entregam pista.' },
-  { id: 33, group: 'Combate & Navio', title: 'Munição especial e escassez', detail: 'Balas incendiárias, redes, arpões e dardos de contenção.' },
-  { id: 34, group: 'Combate & Navio', title: 'Combate subaquático e afogamento', detail: 'Letal para usuários de Akuma no Mi sem resgate.' },
-  { id: 35, group: 'Combate & Navio', title: 'Reparo improvisado × doca seca', detail: 'Conserto no mar aguenta pouco; doca seca exige tempo e berries.' },
-  { id: 36, group: 'Combate & Navio', title: 'Incêndio, alagamento e perda de carga', detail: 'Riscos reais durante abordagens e duelos navais.' },
-  { id: 37, group: 'Combate & Navio', title: 'Mapeamento incompleto', detail: 'Ilhas secretas pedem múltiplos fragmentos de pista para surgir.' },
-  { id: 38, group: 'Combate & Navio', title: 'Pesca rara e fauna marinha', detail: 'Reis dos Mares e recursos raros de comida.' },
-  { id: 39, group: 'Combate & Navio', title: 'Acampamento e vigília noturna', detail: 'Descanso em ilha hostil traz risco real de emboscada.' },
-  { id: 40, group: 'Combate & Navio', title: 'Custo de fuga detalhado', detail: 'Fugir pode obrigar a largar carga, pista ou equipamento.' },
-  // 41-50: Interface, Voz & Qualidade de Vida
-  { id: 41, group: 'Interface & Backups', title: 'Modo celular compacto', detail: 'Layout responsivo com abas deslizáveis e leitura confortável.' },
-  { id: 42, group: 'Interface & Backups', title: 'Filtro cruzado global', detail: 'Combina mar, cultura, tipo de ilha e rank E–SSS.' },
-  { id: 43, group: 'Interface & Backups', title: 'Rever cena anterior', detail: 'Histórico navegável de cenas passadas direto na aba Jogar.' },
-  { id: 44, group: 'Interface & Backups', title: 'Destaque visual de mudança', detail: 'Sinaliza no topo o que mudou em cada nova cena.' },
-  { id: 45, group: 'Interface & Backups', title: 'Player de voz com fila inteligente', detail: 'Reproduz trecho a trecho com controle de velocidade e pausa.' },
-  { id: 46, group: 'Interface & Backups', title: 'Controle de emoção por fala', detail: 'Cada fala carrega emoção própria e perfil único de voz.' },
-  { id: 47, group: 'Interface & Backups', title: 'Backup em 3 slots', detail: 'Salve e restaure até 3 pontos separados além do JSON externo.' },
-  { id: 48, group: 'Interface & Backups', title: 'Indicador de integridade ao vivo', detail: 'Botão no cabeçalho mostra erros e avisos das travas.' },
-  { id: 49, group: 'Interface & Backups', title: 'Exportação do diário em Markdown', detail: 'Baixe sua história inteira como arquivo .md de livro.' },
-  { id: 50, group: 'Interface & Backups', title: 'Painel de estatísticas da campanha', detail: 'Dias, cenas, ilhas visitadas, tripulação, aliados, inimigos e cartaz.' }
-];
-const RPG_100_CATALOG = [
-  // Baldur's Gate 3 (1-10)
-  { id: 1, src: "Baldur's Gate 3", title: 'Aprovação individual visível por evento', detail: 'Cada decisão mexe na relação de cada tripulante por motivo real.' },
-  { id: 2, src: "Baldur's Gate 3", title: 'Interrupções de diálogo', detail: 'Tripulante corta a conversa se o tema tocar no passado ou limite dele.' },
-  { id: 3, src: "Baldur's Gate 3", title: 'Convés noturno de descanso', detail: 'Cenas opcionais de conversa após grandes arcos ou vitórias duras.' },
-  { id: 4, src: "Baldur's Gate 3", title: 'Caminhos alternativos de resolução', detail: 'Fala, furtividade, suborno, força ou engenharia naval.' },
-  { id: 5, src: "Baldur's Gate 3", title: 'Reações por origem/cultura', detail: 'Tripulante shinobi lê um selo diferente de um pirata comum.' },
-  { id: 6, src: "Baldur's Gate 3", title: 'Consequência de deixar fora da cena', detail: 'Deixar um companheiro fora de momento importante altera o vínculo.' },
-  { id: 7, src: "Baldur's Gate 3", title: 'Recrutamento condicional', detail: 'Exige confiança, prova ou favor antes de embarcar.' },
-  { id: 8, src: "Baldur's Gate 3", title: 'Saída definitiva por ruptura moral', detail: 'Traições repetidas levam membro a abandonar o bando.' },
-  { id: 9, src: "Baldur's Gate 3", title: 'Combos táticos de dupla', detail: 'Vento + disparo, escudo + medicina, sem poder grátis.' },
-  { id: 10, src: "Baldur's Gate 3", title: 'Momentos que mudaram o grupo', detail: 'Marco histórico registrado no perfil da tripulação.' },
-  // Cyberpunk 2077 (11-20)
-  { id: 11, src: 'Cyberpunk 2077', title: 'Fixers por região', detail: 'Intermediários locais com serviços discretos e reputação própria.' },
-  { id: 12, src: 'Cyberpunk 2077', title: 'Credibilidade de rua (Street Cred)', detail: 'Separada da recompensa oficial da Marinha.' },
-  { id: 13, src: 'Cyberpunk 2077', title: 'Próteses e mecânica rara', detail: 'Custo de manutenção, peso e risco real de falha.' },
-  { id: 14, src: 'Cyberpunk 2077', title: 'Ligações Den Den Mushi de risco', detail: 'Chamadas antes e depois de contratos críticos.' },
-  { id: 15, src: 'Cyberpunk 2077', title: 'Contrato que dá errado', detail: 'Armadilha, alvo inocente ou pagamento falso.' },
-  { id: 16, src: 'Cyberpunk 2077', title: 'Rastros documentais', detail: 'Recibos, cartas e ordens escritas que ligam suspeitos.' },
-  { id: 17, src: 'Cyberpunk 2077', title: 'Esconderijos seguros por ilha', detail: 'Guarda carga, berries ou prova fora do navio.' },
-  { id: 18, src: 'Cyberpunk 2077', title: 'Dossiês de facção', detail: 'Atualizados conforme descobre quem manda de verdade.' },
-  { id: 19, src: 'Cyberpunk 2077', title: 'Acesso restrito por disfarce', detail: 'Traje da Marinha, estivador ou mercador.' },
-  { id: 20, src: 'Cyberpunk 2077', title: 'Fama perversa vs. respeitada', detail: 'Temido por crueldade ou respeitado por palavra.' },
-  // Dragon Age (21-30)
-  { id: 21, src: 'Dragon Age', title: 'Ecos no epílogo de arco', detail: 'Mostra quem prosperou e quem caiu após suas escolhas.' },
-  { id: 22, src: 'Dragon Age', title: 'Mesa de Guerra / Estratégia', detail: 'Visão geral de ameaças e rotas antes de zarpar.' },
-  { id: 23, src: 'Dragon Age', title: 'Rivalidade filosófica', detail: 'Companheiro discorda com respeito e segue leal se convencido.' },
-  { id: 24, src: 'Dragon Age', title: 'Crise de sucessão em ilhas', detail: 'Derrubar um governante abre disputa interna.' },
-  { id: 25, src: 'Dragon Age', title: 'Ordens culturais/religiosas', detail: 'Reagem a maldições, grimórios e Akuma no Mi.' },
-  { id: 26, src: 'Dragon Age', title: 'Aprovação de grupo vs. indivíduo', detail: 'Agradar uma facção pode irritar outra.' },
-  { id: 27, src: 'Dragon Age', title: 'Diálogo de crise moral', detail: 'Escolhas difíceis onde nenhuma opção é perfeita.' },
-  { id: 28, src: 'Dragon Age', title: 'Registro de traições', detail: 'Guarda traições perdoadas ou nunca esquecidas.' },
-  { id: 29, src: 'Dragon Age', title: 'Cartas atrasadas de aliados', detail: 'Antigos contatos escrevem contando como o mundo mudou.' },
-  { id: 30, src: 'Dragon Age', title: 'Legado entre arcos', detail: 'Decisões antigas reaparecem no Novo Mundo.' },
-  // Witcher 3 (31-40)
-  { id: 31, src: 'Witcher 3', title: 'Rastros físicos de cena', detail: 'Pegadas, cinza, sal, metal e tinta de posto de canal.' },
-  { id: 32, src: 'Witcher 3', title: 'Diário de missões em camadas', detail: 'Principal, Arco, Secundária, Contrato e Mistério.' },
-  { id: 33, src: 'Witcher 3', title: 'Contratos de caça a feras', detail: 'Preparo prévio e fraqueza específica.' },
-  { id: 34, src: 'Witcher 3', title: 'Bestiário vivo', detail: 'Registra apenas o que o bando já viu ou confirmou.' },
-  { id: 35, src: 'Witcher 3', title: 'Consequência tardia menor', detail: 'Poupar alguém hoje gera ajuda ou vingança semanas depois.' },
-  { id: 36, src: 'Witcher 3', title: 'Preparo tático pré-combate', detail: 'Óleo, remédio, cobertura e posição do navio.' },
-  { id: 37, src: 'Witcher 3', title: 'Recompensa negociada', detail: 'Pedir berries, favor ou salvo-conduto.' },
-  { id: 38, src: 'Witcher 3', title: 'Pistas falsas por pressa', detail: 'Investigar correndo pode levar a beco sem saída.' },
-  { id: 39, src: 'Witcher 3', title: 'NPCs com agenda própria', detail: 'Não ficam congelados no mesmo cais esperando o jogador.' },
-  { id: 40, src: 'Witcher 3', title: 'Glossário vivo do mundo', detail: 'Selo, grimório, Kairouseki, Log Pose e posto de canal.' },
-  // Red Dead Redemption 2 (41-50)
-  { id: 41, src: 'Red Dead 2', title: 'Honra silenciosa', detail: 'Muda olhares, preços e abordagem de estranhos.' },
-  { id: 42, src: 'Red Dead 2', title: 'Estado do navio e roupa', detail: 'Afeta disfarce e reação em portos rigorosos.' },
-  { id: 43, src: 'Red Dead 2', title: 'Encontros aleatórios de cais', detail: 'Cenas vivas fora da missão principal.' },
-  { id: 44, src: 'Red Dead 2', title: 'Manutenção de armas', detail: 'Ferrugem pela maresia e desgaste de fio.' },
-  { id: 45, src: 'Red Dead 2', title: 'Clima afetando moral e comida', detail: 'Frio, chuva contínua e calor seco.' },
-  { id: 46, src: 'Red Dead 2', title: 'Rotina diária do convés', detail: 'Café, vigília, manutenção e descanso.' },
-  { id: 47, src: 'Red Dead 2', title: 'Mascote de bordo', detail: 'Interação leve e humor natural na tripulação.' },
-  { id: 48, src: 'Red Dead 2', title: 'Economia de pesca e caça', detail: 'Preço varia conforme porto e crise.' },
-  { id: 49, src: 'Red Dead 2', title: 'Enterro e despedida real', detail: 'Morte pesa de verdade na narrativa.' },
-  { id: 50, src: 'Red Dead 2', title: 'Redenção lenta', detail: 'Reputação manchada não limpa em uma cena.' },
-  // Disco Elysium (51-60)
-  { id: 51, src: 'Disco Elysium', title: 'Vozes internas do capitão', detail: 'Instinto, prudência e orgulho em momentos tensos.' },
-  { id: 52, src: 'Disco Elysium', title: 'Leitura de intenção narrativa', detail: 'Sem dados; usa histórico e contexto.' },
-  { id: 53, src: 'Disco Elysium', title: 'Falhas interessantes', detail: 'Errar abre cena nova em vez de travar o jogo.' },
-  { id: 54, src: 'Disco Elysium', title: 'Traços de personalidade', detail: 'Adquiridos pelas escolhas repetidas.' },
-  { id: 55, src: 'Disco Elysium', title: 'Dúvidas e arrependimentos', detail: 'Anotados no diário íntimo do capitão.' },
-  { id: 56, src: 'Disco Elysium', title: 'Mentira com custo de memória', detail: 'Exige sustentar a versão inventada depois.' },
-  { id: 57, src: 'Disco Elysium', title: 'Silêncio como resposta', detail: 'Opção válida em negociações tensas.' },
-  { id: 58, src: 'Disco Elysium', title: 'Humor orgânico', detail: 'Nasce do atrito entre personalidades.' },
-  { id: 59, src: 'Disco Elysium', title: 'Retórica baseada em provas', detail: 'Usa itens e registros reais do Ledger.' },
-  { id: 60, src: 'Disco Elysium', title: 'Conflito dever × desejo', detail: 'Tensão constante no comando.' },
-  // Fallout (61-70)
-  { id: 61, src: 'Fallout', title: 'Reputação Fama × Infâmia', detail: 'Dois eixos independentes ao mesmo tempo.' },
-  { id: 62, src: 'Fallout', title: 'Contaminação / maldição residual', detail: 'Risco real em áreas proibidas.' },
-  { id: 63, src: 'Fallout', title: 'Racionamento de água e comida', detail: 'Afeta moral e resistência em viagens longas.' },
-  { id: 64, src: 'Fallout', title: 'Sucata e reaproveitamento', detail: 'Restos de navio viram conserto improvisado.' },
-  { id: 65, src: 'Fallout', title: 'Abrigos costeiros clandestinos', detail: 'Pontos de apoio em ilhas hostis.' },
-  { id: 66, src: 'Fallout', title: 'Perda de membro em risco', detail: 'Capturado, ferido ou desaparecido.' },
-  { id: 67, src: 'Fallout', title: 'Limite ideológico de aliado', detail: 'Reage se negociar com facção odiada.' },
-  { id: 68, src: 'Fallout', title: 'Propaganda alterando preço', detail: 'Cartazes e boatos mexem na segurança da rota.' },
-  { id: 69, src: 'Fallout', title: 'Mira por parte do corpo', detail: 'Braço, perna, arma ou timão sem dados.' },
-  { id: 70, src: 'Fallout', title: 'Finais abertos por facção', detail: 'Como cada ilha ficou depois da partida.' },
-  // Mount & Blade (71-80)
-  { id: 71, src: 'Mount & Blade', title: 'Arbitragem entre mares', detail: 'Comprar barato e vender onde há escassez.' },
-  { id: 72, src: 'Mount & Blade', title: 'Comboios mercantes reais', detail: 'Escolta ou saque alteram economia.' },
-  { id: 73, src: 'Mount & Blade', title: 'Cercos e bloqueio de porto', detail: 'Duração real em dias mundiais.' },
-  { id: 74, src: 'Mount & Blade', title: 'Partilha de saque e moral', detail: 'Falta de partilha gera deserção.' },
-  { id: 75, src: 'Mount & Blade', title: 'Treino de reserva', detail: 'Custo diário de comida e berries.' },
-  { id: 76, src: 'Mount & Blade', title: 'Peso de carga na fuga', detail: 'Porão cheio deixa o navio mais lento.' },
-  { id: 77, src: 'Mount & Blade', title: 'Diplomacia entre bandos', detail: 'Trégua, tributo, troca de prisioneiro.' },
-  { id: 78, src: 'Mount & Blade', title: 'Batalha fora de tela', detail: 'Facções se enfrentam e mudam o mapa.' },
-  { id: 79, src: 'Mount & Blade', title: 'Posto avançado / base secreta', detail: 'Construído em ilha neutra ou escondida.' },
-  { id: 80, src: 'Mount & Blade', title: 'Proteção / vassalagem de ilha', detail: 'Proteger porto em troca de abrigo e comida.' },
-  // Elden Ring / Souls (81-90)
-  { id: 81, src: 'Elden Ring', title: 'Lore fragmentado em itens', detail: 'Cartas, moedas, lâminas e diários.' },
-  { id: 82, src: 'Elden Ring', title: 'Ameaça acima do seu nível', detail: 'Nem todo encontro é vencível; recuar salva.' },
-  { id: 83, src: 'Elden Ring', title: 'Zonas proibidas de alto risco', detail: 'Aviso claro antes de entrar no perigo.' },
-  { id: 84, src: 'Elden Ring', title: 'Chefes regionais únicos', detail: 'Estilo, fraqueza e contra-medida própria.' },
-  { id: 85, src: 'Elden Ring', title: 'Atalhos e rotas ocultas', detail: 'Descobertos explorando de verdade.' },
-  { id: 86, src: 'Elden Ring', title: 'Custo de derrota persistente', detail: 'Perde carga, fama ou aliado — sem reset fácil.' },
-  { id: 87, src: 'Elden Ring', title: 'Ilhas-refúgio raras', detail: 'Descanso pago e seguro em meio ao caos.' },
-  { id: 88, src: 'Elden Ring', title: 'Relíquias com efeito colateral', detail: 'Poder alto sempre cobra preço real.' },
-  { id: 89, src: 'Elden Ring', title: 'Sem mapa mágico para segredos', detail: 'Ilha secreta exige pista concreta.' },
-  { id: 90, src: 'Elden Ring', title: 'Escala real de mundo', detail: 'No começo você é pequeno diante das lendas.' },
-  // Mass Effect & Gestão (91-100)
-  { id: 91, src: 'Mass Effect', title: 'Briefing pré-incursão', detail: 'Plano, entrada, extração e risco explícito.' },
-  { id: 92, src: 'Mass Effect', title: 'Missões de lealdade individual', detail: 'Aprofundam passado e confiança de cada membro.' },
-  { id: 93, src: 'Mass Effect', title: 'Caixa de mensagens / cartas', detail: 'Acúmulo de contatos por porto visitado.' },
-  { id: 94, src: 'Mass Effect', title: 'Relógio de crise global em atos', detail: 'East Blue → Grand Line → Novo Mundo.' },
-  { id: 95, src: 'Mass Effect', title: 'Ameaça dinâmica E–SSS', detail: 'Classificação automática para cada encontro.' },
-  { id: 96, src: 'Mass Effect', title: 'Painel de dívidas e contratos', detail: 'Vencimento real e cobrança.' },
-  { id: 97, src: 'Mass Effect', title: 'Histórico visual de cartazes', detail: 'Cada aumento ligado ao motivo exato.' },
-  { id: 98, src: 'Mass Effect', title: 'Arquivo de perdidos e mortos', detail: 'Nunca apagados da história.' },
-  { id: 99, src: 'Mass Effect', title: 'Modo Sem Spoilers', detail: 'Oculta detalhes de ilhas e facções não vistas.' },
-  { id: 100, src: 'Mass Effect', title: 'Exportação de Enciclopédia', detail: 'Gera livro .md com Códex, tripulação e mundo.' }
-];
-let rpgFilter = { src: 'Todos', q: '' };
-let impFilter = { group: 'Todos', q: '' };
 let crewsFilter = { sea: 'Todas', tier: 'Todos', q: '', page: 1 };
 let npcFilter = 'todos';
 
@@ -1339,6 +1159,24 @@ function _uvpHasMeaningfulProgress(candidate) {
   if (candidate.meta.crewName && String(candidate.meta.crewName).trim() !== '') return true;
   return false;
 }
+/** O texto do último save que esta aba leu ou gravou no aparelho. */
+let _uvpLastStoredSave = null;
+
+function rememberStoredSave() {
+  try { _uvpLastStoredSave = localStorage.getItem(STORAGE_KEY); } catch (e) { _uvpLastStoredSave = null; }
+}
+
+/**
+ * Save de despedida (fechar ou esconder a página). Se o save do aparelho não é mais o que esta aba
+ * conhece (outra aba jogou, ou o save foi apagado), não grava por cima.
+ */
+function saveStateOnLeave() {
+  let stored = null;
+  try { stored = localStorage.getItem(STORAGE_KEY); } catch (e) { return false; }
+  if (stored !== _uvpLastStoredSave) return false;
+  return saveState();
+}
+
 function saveState(opts) {
   const options = opts || {};
   let localOk = false;
@@ -1349,6 +1187,7 @@ function saveState(opts) {
     try {
       if (typeof localStorage !== 'undefined') {
         localStorage.setItem(STORAGE_KEY, serialized);
+        _uvpLastStoredSave = serialized;
         localOk = true;
       }
     } catch (lsErr) {
@@ -1358,6 +1197,7 @@ function saveState(opts) {
           archiveColdScenes(50);
           serialized = JSON.stringify(state);
           localStorage.setItem(STORAGE_KEY, serialized);
+          _uvpLastStoredSave = serialized;
           localOk = true;
         } catch (retryErr) {
           _UVP_PERSISTENCE_BOOT.lastError = String((retryErr && retryErr.message) || retryErr);
@@ -2159,12 +1999,16 @@ function ensureLongCampaignSystems() {
   if (!Array.isArray(state.arcSnapshots)) state.arcSnapshots = [];
 }
 
+/** A ilha já foi visitada? (state.visitedIslands guarda fichas; saves velhos guardavam só o código). */
+function isIslandVisited(code) {
+  return (state.visitedIslands || []).some(v => v && (v.code || v) === code);
+}
+
 // 1. Anti-spoiler (Fog of War de ilhas e facções)
 function isIslandRevealed(code) {
-  ensureLongCampaignSystems();
   if (!state.locks.antiSpoilerFogOfWar) return true;
   if (state.currentIsland && state.currentIsland.code === code) return true;
-  return (state.visitedIslands || []).includes(code) || state.revealedIslands.includes(code);
+  return isIslandVisited(code) || state.revealedIslands.includes(code);
 }
 
 
@@ -2550,20 +2394,47 @@ function migrateStateSchema(target) {
 }
 
 // 2b. Controlador Unificado de Persistência, Auto-Recuperação IndexedDB e Slots Transacionais
-function _uvpRehydrateAllEnginesAfterLoad() {
-  if (typeof hydrateCanonRulesAndSupernovas === 'function') hydrateCanonRulesAndSupernovas();
-  if (typeof ensureVideoIntegrationState === 'function') ensureVideoIntegrationState();
-  if (typeof ensureLongCampaignSystems === 'function') ensureLongCampaignSystems();
-  if (typeof window !== 'undefined' && window.UVP_SYSTEMIC_ENGINES && typeof window.UVP_SYSTEMIC_ENGINES.ensureState === 'function') {
-    window.UVP_SYSTEMIC_ENGINES.ensureState();
-  }
-  if (typeof window !== 'undefined' && window.UVP_ENGINES_V6 && typeof window.UVP_ENGINES_V6.ensureState === 'function') {
-    window.UVP_ENGINES_V6.ensureState();
-  }
-  if (typeof window !== 'undefined' && window.UVP_WORLD_SYNC && typeof window.UVP_WORLD_SYNC.reconcileAll === 'function') {
-    window.UVP_WORLD_SYNC.reconcileAll();
-  }
-  if (typeof enforceLockedAges === 'function') enforceLockedAges();
+/**
+ * Põe no estado os campos de um jogo novo que faltam nele (save antigo ou cortado).
+ * Nunca troca o que já existe.
+ * @param {object} target estado do jogo
+ * @returns {object} o mesmo objeto
+ */
+function fillMissingState(target) {
+  const base = createEmptyState();
+  const missing = (o, k) => !(k in o) || ((o[k] === null || o[k] === undefined) && base[k] !== null && typeof base[k] === 'object');
+  Object.keys(base).forEach(k => { if (missing(target, k)) target[k] = base[k]; });
+  ['meta', 'arc'].forEach(part => {
+    Object.keys(base[part] || {}).forEach(k => { if (!(k in target[part])) target[part][k] = base[part][k]; });
+  });
+  return target;
+}
+
+/**
+ * Única preparação do estado: roda ao abrir o jogo, ao carregar ou importar um save e ao zerar.
+ * Depois dela todo campo que as telas leem existe; por isso o desenho (08, 09, 13) só lê.
+ * Repetir não muda nada. Dentro de uma campanha, quem cria registro novo é o motor dono dele.
+ */
+function hydrateGameState() {
+  // Relógio e fatias primeiro: um campo que é espelho do dono não pode ser refeito por cima dele.
+  if (state.enginesV6 && typeof state.enginesV6 === 'object') { UVP_CLOCK.install(state); UVP_SLICES.install(state); }
+  fillMissingState(state);
+  ensureItemsCatalog();
+  hydrateCanonRulesAndSupernovas();
+  ensureVideoIntegrationState();
+  window.UVP_SYSTEMIC_ENGINES.ensureState();
+  window.UVP_ENGINES_V6.ensureState();
+  window.UVP_WORLD_STEP_V3.ensureV3State();
+  window.UVP_LORE_ATLAS.ensureLoreExpansionState();
+  window.UVP_EXPANSAO_COLOSSAL.ensureExpansaoState();
+  window.UVP_LOCATION_PRESENCE_ENGINE.ensureState();
+  window.UVP_PROCEDURAL_ENGINE.ensureState();
+  ensureTripV2State();
+  window.UVP_WORLD_SYNC.reconcileAll();
+  if (state.currentIsland) recordIslandArrival(state.currentIsland);
+  hydrateAllProfiles();
+  if (state.started && !hasPlayableScene()) restoreOpeningScene();
+  enforceLockedAges();
 }
 
 function _uvpSafeRefreshUi() {
@@ -2601,7 +2472,7 @@ function applyStateTransactional(rawOrObj, opts) {
       // Substituição in-place preserva referências ao objeto state em todos os módulos
       Object.keys(state).forEach(k => { if (!(k in migrated)) delete state[k]; });
       Object.assign(state, migrated);
-      _uvpRehydrateAllEnginesAfterLoad();
+      hydrateGameState();
       if (typeof window !== 'undefined' && window.UVP_CAUSALITY_ENGINE && typeof window.UVP_CAUSALITY_ENGINE.recordCause === 'function') {
         window.UVP_CAUSALITY_ENGINE.recordCause({
           type: options.causeType || 'SAVE_RESTORED',
@@ -2961,7 +2832,7 @@ const UVP_PERSISTENCE = {
     const applyReset = () => {
       Object.keys(state).forEach(k => { if (!(k in fresh)) delete state[k]; });
       Object.assign(state, fresh);
-      _uvpRehydrateAllEnginesAfterLoad();
+      hydrateGameState();
       return { ok: true };
     };
     if (typeof window !== 'undefined' && window.UVP_TRANSACTION_ENGINE && typeof window.UVP_TRANSACTION_ENGINE.run === 'function') {

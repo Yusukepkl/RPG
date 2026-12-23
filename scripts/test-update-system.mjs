@@ -43,6 +43,7 @@ const realRoot = process.cwd();
 try {
   // Seed minimal protected baseline & app files in isolated temp workspace
   fs.mkdirSync(path.join(tmpRoot, 'public', 'assets', 'aistudio'), { recursive: true });
+  fs.cpSync(path.join(realRoot, 'public', 'vendor'), path.join(tmpRoot, 'public', 'vendor'), { recursive: true });
   fs.writeFileSync(path.join(tmpRoot, 'public', 'game.html'), fs.readFileSync(path.join(realRoot, 'public', 'game.html'), 'utf8'));
   const realJsDir = path.join(realRoot, 'public', 'js');
   if (fs.existsSync(realJsDir)) {

@@ -175,17 +175,24 @@ function renderWorstGenerationCard() {
     </div>`;
 }
 
+/** Leva a tela para o começo da cena aberta, logo abaixo do cabeçalho fixo. */
+function scrollToCurrentScene() {
+  const scene = document.getElementById('cena-atual');
+  if (!scene || typeof scene.scrollIntoView !== 'function') return;
+  const header = document.querySelector('.app-header');
+  scene.style.scrollMarginTop = ((header && header.offsetHeight) || 0) + 8 + 'px';
+  scene.scrollIntoView({ block: 'start' });
+}
+
+/** Joga a escolha do capitão e, se a história andou, mostra a cena nova desde o começo. */
+function playAndShowScene(label, outcome, meta) {
+  const before = state.meta.sceneNumber;
+  advanceScene(label, outcome, meta);
+  if (state.meta.sceneNumber !== before) scrollToCurrentScene();
+}
+
 function renderJogar() {
   const el = document.getElementById('tab-jogar');
-  if (typeof window !== 'undefined') {
-    if (window.UVP_MEGA_UPGRADE && typeof window.UVP_MEGA_UPGRADE.ensureMegaState === 'function') window.UVP_MEGA_UPGRADE.ensureMegaState();
-    if (window.UVP_WORLD_STEP_V3 && typeof window.UVP_WORLD_STEP_V3.ensureV3State === 'function') window.UVP_WORLD_STEP_V3.ensureV3State();
-    if (state.started && state.currentScene) {
-      if (window.UVP_MEGA_UPGRADE && typeof window.UVP_MEGA_UPGRADE.enrichCurrentScene === 'function') window.UVP_MEGA_UPGRADE.enrichCurrentScene();
-      if (window.UVP_MEGA_UPGRADE_V2 && typeof window.UVP_MEGA_UPGRADE_V2.enrichSceneDeepV2 === 'function') window.UVP_MEGA_UPGRADE_V2.enrichSceneDeepV2();
-      if (window.UVP_NARRATOR_V3 && typeof window.UVP_NARRATOR_V3.enrichSceneV3 === 'function') window.UVP_NARRATOR_V3.enrichSceneV3();
-    }
-  }
   if (!state.started) {
     const CC = window.UVP_CHARACTER_CREATION;
     const rules = CC.rules();
@@ -351,19 +358,16 @@ function renderJogar() {
       if (res.duplicate) return;
       uvpCreationDraft = newCreationDraft();
       updateHeader(); renderAll();
+      scrollToCurrentScene();
       showToast(`${res.data.name} começou a jornada!`, 'ok');
     };
     if (typeof renderJogarExperienceOverlay === 'function') renderJogarExperienceOverlay(el);
     return;
   }
 
-  if (!state.currentScene || !Array.isArray(state.currentScene.paragraphs) || !Array.isArray(state.currentScene.options)) {
-    state.currentScene = buildOpeningScene1(
-      (state.meta && state.meta.captainName) || 'Capitão',
-      (state.captainCanon && state.captainCanon.chosenArc1Fruit) || '',
-      (state.captainCanon && state.captainCanon.affinity) || '',
-      { age: state.captainCanon && state.captainCanon.age, description: state.captainCanon && state.captainCanon.description }
-    );
+  if (!hasPlayableScene()) {
+    el.innerHTML = '<div class="card p-4 text-sm text-slate-300">A cena atual não abriu. Carregue o save de novo ou escolha outro na Mesa Mestre.</div>';
+    return;
   }
   const s = state.currentScene;
   const jq = (state.quests || []).find(q => q.id === state.trackedQuestId) || (state.quests || []).find(q => q.isMain);
@@ -419,7 +423,7 @@ function renderJogar() {
       ${s.readSnapshot ? `<div class="text-[10px] text-slate-400/80 border-t border-slate-800/80 pt-1 flex items-center justify-between"><span>Ecossistema Marítimo: Sincronizado</span><span class="tabular-nums text-slate-500">${s.readSnapshot.factionsCount} facções ativas · ${s.readSnapshot.rumorsCount} rumores em circulação</span></div>` : ''}
     </div>
 
-    <div class="card overflow-hidden relative">
+    <div id="cena-atual" class="card overflow-hidden relative">
       <img src="${HERO_BANNER_URI}" alt="Navio" class="w-full h-40 sm:h-48 object-cover opacity-55" decoding="async" loading="lazy">
       <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/60 to-transparent"></div>
       <div class="relative sm:absolute sm:inset-x-0 sm:bottom-0 p-4 flex flex-col md:flex-row md:items-end justify-between gap-3">
@@ -556,7 +560,7 @@ function renderJogar() {
         ? state.currentScene.options.find(x => x.id === btn.dataset.opt)
         : null;
       if (opt) {
-        advanceScene(opt.label, opt.outcome, Object.assign({}, opt, {
+        playAndShowScene(opt.label, opt.outcome, Object.assign({}, opt, {
           expectedSceneNumber: curNum,
           idempotencyKey: 'ui-scene-' + curNum + '-' + String(opt.id || 'opt')
         }));
@@ -567,7 +571,7 @@ function renderJogar() {
     const val = document.getElementById('free-move-input').value.trim();
     if (!val) return showToast('Escreva uma ação primeiro.', 'err');
     const curNum = (state && state.meta) ? state.meta.sceneNumber : 0;
-    advanceScene(val, `${state.meta.captainName} age: "${val}". Sem dados, com consequência real e mundo vivo andando em paralelo.`, {
+    playAndShowScene(val, `${state.meta.captainName} age: "${val}". Sem dados, com consequência real e mundo vivo andando em paralelo.`, {
       expectedSceneNumber: curNum,
       idempotencyKey: 'ui-free-' + curNum + '-' + val.slice(0, 32)
     });
@@ -597,7 +601,6 @@ function renderJogar() {
 let missoesFilter = { status: 'Todas', q: '' };
 
 function renderMissoes() {
-  syncStoryQuestsFromWorld();
   const el = document.getElementById('tab-missoes');
   if (!el) return;
 
@@ -613,7 +616,7 @@ function renderMissoes() {
   const totalThreads = activeBounties.length + activeDebts.length + (state.mysteries || []).length + (state.deadlines || []).length;
 
   const qSearch = missoesFilter.q.trim().toLowerCase();
-  const filteredQuests = state.quests.filter(q => {
+  const filteredQuests = state.quests.map(questView).filter(q => {
     const st = (q.status || 'ativa').toLowerCase();
     if (missoesFilter.status === 'Ativas' && st !== 'ativa') return false;
     if (missoesFilter.status === 'Concluídas' && st !== 'concluída' && st !== 'concluida') return false;
@@ -1198,253 +1201,18 @@ function renderMundo() {
   }
   if (typeof renderAtlasInteractiveSvgMap === 'function') renderAtlasInteractiveSvgMap(el);
   if (typeof window !== 'undefined') {
-    if (window.UVP_LORE_ATLAS && typeof window.UVP_LORE_ATLAS.renderMundoEraStrip === 'function') window.UVP_LORE_ATLAS.renderMundoEraStrip(el);
-    if (window.UVP_EXPANSAO_COLOSSAL && typeof window.UVP_EXPANSAO_COLOSSAL.renderMundoExpansao === 'function') window.UVP_EXPANSAO_COLOSSAL.renderMundoExpansao(el);
     if (window.UVP_ENGINES_V6 && typeof window.UVP_ENGINES_V6.renderMundoWorldSimPanel === 'function') window.UVP_ENGINES_V6.renderMundoWorldSimPanel(el);
     if (window.UVP_CODEX_HUB && typeof window.UVP_CODEX_HUB.renderUnifiedMundo === 'function') window.UVP_CODEX_HUB.renderUnifiedMundo(el);
   }
 }
 
 
-function renderTripulacao() {
-  hydrateCanonRulesAndSupernovas();
-  const el = document.getElementById('tab-tripulacao');
-  const slots12 = (state.captainCanon && state.captainCanon.shipSlots12) || [];
-  const crewNow = Array.isArray(state.crew) ? state.crew : [];
-  // Vaga 1 é o capitão; as demais são preenchidas na ordem em que a narração trouxe cada tripulante.
-  const filledSlots = slots12.map((sl, i) => {
-    if (i === 0) return Object.assign({}, sl, { holder: captainDisplayName() });
-    const m = crewNow[i - 1];
-    return m ? Object.assign({}, sl, { role: m.role || 'Tripulante', holder: m.name, status: m.combatant ? 'Combatente' : 'Suporte', effect: m.summary || sl.effect }) : sl;
-  });
-  const combatCount = crewNow.filter(m => m && m.combatant).length;
-  el.innerHTML = `
-    <div class="card p-4 sm:p-5 space-y-3 border-emerald-500/40">
-      <div class="flex flex-wrap items-center justify-between gap-2">
-        <div>
-          <h2 class="font-display text-base font-bold text-emerald-200">Estrutura da Tripulação — 12 Vagas, Funções & Profissões</h2>
-          <p class="text-[11px] text-slate-400">Máximo de 12 tripulantes contando o capitão. Sem ordem fixa e sem teto de combatentes: cada um entra quando a história o trouxer, na função que fizer sentido.</p>
-        </div>
-        <div class="flex flex-wrap gap-1.5">
-          <span class="pill bg-rose-500/20 text-rose-200 border-rose-400/40">Combatentes: ${combatCount}</span>
-          <span class="pill bg-amber-500/20 text-amber-200 border-amber-400/40">Total: ${crewNow.length + 1}/12</span>
-        </div>
-      </div>
-
-      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-2 text-xs">
-        ${filledSlots.map(s => `
-          <div class="dossier-card p-3 space-y-1 ${s.holder === 'A encontrar' ? 'border-slate-700' : 'border-emerald-500/35'}">
-            <div class="flex items-center justify-between gap-1">
-              <span class="text-[9px] uppercase font-bold text-sky-300">#${s.slot} · ${esc(s.category)}</span>
-              <span class="pill !py-0 !px-1 !text-[9px] ${s.holder === 'A encontrar' ? 'bg-slate-800 text-slate-400' : 'bg-emerald-500/20 text-emerald-200'}">${esc(s.status)}</span>
-            </div>
-            <div class="font-bold text-slate-100">${esc(s.role)}</div>
-            <div class="text-[11px] text-amber-200 font-semibold">${esc(s.holder)}</div>
-            <div class="text-[10px] text-slate-300 leading-snug">${esc(s.effect)}</div>
-          </div>
-        `).join('')}
-      </div>
-    </div>
-
-    <div class="grid lg:grid-cols-2 gap-4 text-xs">
-      <!-- Tripulantes ativos & Estamina / Atividades -->
-      <div class="card p-4 space-y-3 border-emerald-500/35">
-        <div class="flex flex-wrap items-center justify-between gap-2">
-          <div>
-            <h3 class="font-display text-base font-bold text-emerald-200">Tripulantes Recrutados (${(state.crew || []).length}/12) · Estamina & Livre Arbítrio</h3>
-            <p class="text-[10px] text-slate-400">Todos entram no decorrer da história (você não pode recrutar manualmente). Sem tarefa escolhida, cada um age sozinho baseado na personalidade e sonhos.</p>
-          </div>
-        </div>
-        ${(state.crew || []).length ? (state.crew || []).map(m => `
-          <div class="p-3 rounded-lg bg-slate-950/80 border border-slate-800 space-y-2">
-            <div class="flex items-center justify-between gap-2">
-              <div><strong class="text-slate-100">${esc(m.name)}</strong> <span class="text-[10px] text-amber-300">${esc(m.role)}</span></div>
-              <span class="pill !py-0 !px-1.5 !text-[9px] bg-emerald-500/20 text-emerald-200 tabular-nums">Estamina: ${m.stamina ?? 100}%</span>
-            </div>
-            <div class="h-1.5 rounded bg-slate-800 overflow-hidden"><div class="h-full bg-gradient-to-r from-amber-400 to-emerald-400" style="width:${m.stamina ?? 100}%"></div></div>
-            <div class="flex flex-wrap gap-1.5">
-              <select data-cmid="${esc(m.id)}" class="crew-act-sel flex-1 min-w-[170px] px-2 py-1 rounded bg-slate-900 border border-slate-700 text-[11px] text-slate-100">
-                ${CREW_ACTIVITIES.map(a => `<option value="${a.id}">[${a.where}] ${esc(a.label)} (${a.cost < 0 ? '+45%' : `-${a.cost}%`})</option>`).join('')}
-              </select>
-              <button data-cmid="${esc(m.id)}" class="crew-act-btn px-2.5 py-1 rounded bg-emerald-500/25 border border-emerald-400/50 text-emerald-100 text-[10px] font-semibold">Executar</button>
-            </div>
-            ${m.restedThisScene ? '<div class="text-[10px] text-amber-300">Descansou nesta cena — liberado no próximo dia/cena.</div>' : ''}
-          </div>
-        `).join('') : '<div class="p-3 rounded-lg bg-slate-950/75 border border-slate-800 text-slate-300">Tripulação vazia no início. Quem entra, e em qual função, depende da história e das suas escolhas (até 12, contando o capitão).</div>'}
-        <div class="pt-2 border-t border-slate-800/80 space-y-1">
-          <div class="text-[10px] font-bold uppercase text-sky-300">Catálogo de Atividades do Navio & Ilha (${CREW_ACTIVITIES.length})</div>
-          <div class="grid sm:grid-cols-2 gap-1 max-h-36 overflow-y-auto scroll-thin text-[10px]">
-            ${CREW_ACTIVITIES.map(a => `<div class="p-1.5 rounded bg-slate-950/60 border border-slate-800/70"><strong>[${a.where}]</strong> ${esc(a.label)} <span class="text-amber-300">(${a.cost < 0 ? '+45%' : `-${a.cost}%`})</span></div>`).join('')}
-          </div>
-        </div>
-      </div>
-
-      <!-- Alcunhas conquistadas: nascem só de eventos da história -->
-      <div class="card p-4 space-y-2.5 border-amber-500/35">
-        <div class="flex items-center justify-between">
-          <h3 class="font-display text-base font-bold text-amber-200">Alcunhas & Fama do Bando</h3>
-          <span class="pill bg-slate-900 border-amber-400/40 text-amber-200">${[state.captainCanon, ...crewNow].filter(x => x && x.epithet).length} alcunhas</span>
-        </div>
-        <p class="text-[10px] text-slate-400">Ninguém começa famoso ou procurado. Alcunhas e status de Supernova nascem apenas dos feitos narrados.</p>
-        <div class="space-y-1.5 max-h-72 overflow-y-auto scroll-thin">
-          ${[{ name: captainDisplayName(), epithet: state.captainCanon && state.captainCanon.epithet }, ...crewNow].filter(x => x && x.epithet).map(x => `
-            <div class="p-2.5 rounded-lg bg-slate-950/80 border border-slate-800"><strong class="text-slate-100">${esc(x.name)}</strong> <span class="text-[11px] text-amber-300 font-semibold">“${esc(x.epithet)}”</span></div>
-          `).join('') || '<div class="p-2.5 rounded-lg bg-slate-950/75 border border-slate-800 text-slate-400">Nenhuma alcunha ainda.</div>'}
-        </div>
-      </div>
-    </div>
-
-    <!-- 30 Eventos de Recrutamento Orgânicos -->
-    <div class="card p-4 space-y-3 border-sky-500/35 text-xs">
-      <div class="flex flex-wrap items-center justify-between gap-2">
-        <div>
-          <h3 class="font-display text-base font-bold text-sky-200">30 Eventos de Recrutamento com Background (Somente Leitura)</h3>
-          <p class="text-[10px] text-slate-400">Você não escolhe nem caça tripulante manualmente: o encontro surge na história e cada personagem decide se quer entrar no bando.</p>
-        </div>
-        <span class="pill bg-sky-500/20 text-sky-200">${RECRUITMENT_EVENTS_30.length} eventos</span>
-      </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2 max-h-[340px] overflow-y-auto scroll-thin pr-1">
-        ${RECRUITMENT_EVENTS_30.map(ev => `
-          <div class="p-2.5 rounded-lg bg-slate-950/75 border border-slate-800 space-y-1">
-            <div class="flex items-center justify-between gap-1">
-              <strong class="text-slate-100 text-[11px]">#${ev.id} ${esc(ev.title)}</strong>
-              <span class="pill !py-0 !px-1 !text-[9px] bg-slate-800 text-sky-300">${esc(ev.type)}</span>
-            </div>
-            <div class="text-[10px] text-slate-400 leading-snug">${esc(ev.bg)}</div>
-          </div>
-        `).join('')}
-      </div>
-    </div>
-
-    <div class="card p-4 space-y-3 border-amber-500/35">
-      <div class="flex flex-wrap items-center justify-between gap-2">
-        <h2 class="font-display text-base font-bold text-amber-200">${esc(WORLD_LORE_GENERAL.title)}</h2>
-        <span class="pill bg-rose-600/25 text-rose-100 border-rose-400/50">Portal do Inferno: ${esc(WORLD_LORE_GENERAL.hellGateIslandCode)} (SSS)</span>
-      </div>
-      <p class="text-xs text-slate-300 leading-relaxed">${esc(WORLD_LORE_GENERAL.summary)}</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-2 text-[11px]">
-        ${WORLD_LORE_GENERAL.territories.map(tr => `
-          <div class="p-2 rounded-lg bg-slate-900/90 border border-slate-800 space-y-0.5">
-            <div class="flex items-center justify-between gap-1"><strong class="text-slate-100">${esc(tr.zone)}</strong><span class="pill py-0 px-1 text-[9px] bg-slate-800 text-amber-200">${esc(tr.tier)}</span></div>
-            <div class="text-sky-300 text-[10px]">${esc(tr.owner)}</div>
-            <div class="text-slate-400 text-[10px]">${esc(tr.note)}</div>
-          </div>
-        `).join('')}
-      </div>
-    </div>
-
-    <div class="card p-4 space-y-3">
-      <div class="flex flex-wrap justify-between gap-2">
-        <h2 class="font-display text-base font-bold text-amber-200">Tripulação (${state.crew.length}/12) · Navio: ${esc(state.meta.shipName || 'Nenhum')}</h2>
-        <span class="text-xs text-slate-400">Trava ativa: relação nunca regride por recusa pontual</span>
-      </div>
-      <div class="p-2 rounded-lg bg-slate-950/80 border border-slate-800 text-[11px] text-slate-300"><strong>Somente Leitura:</strong> não é possível adicionar qualquer pessoa à tripulação manualmente — cada membro entra no decorrer dos arcos da história.</div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
-        ${state.crew.length ? state.crew.map(m => `<div class="p-3 rounded-xl bg-slate-900 border border-slate-800 text-xs"><div class="font-bold text-amber-100">${esc(m.name)} (${m.age}) · ${esc(m.role)}</div><div class="text-[11px] text-slate-400">Voz: ${esc(m.voiceActor)} · ${esc(m.timbre)}</div></div>`).join('') : '<div class="text-xs text-slate-400">Tripulação vazia.</div>'}
-      </div>
-    </div>
-
-    <div class="grid lg:grid-cols-2 gap-4">
-      
-
-      <div class="card p-4 space-y-2">
-        <h3 class="text-xs font-bold uppercase tracking-wider text-sky-300">Inventário do navio</h3>
-        ${state.shipInventory.map(it => `<div class="p-2 rounded bg-slate-900 border border-slate-800 text-xs flex justify-between"><span>${esc(it.item)}</span><span class="text-amber-300">x${it.qty}</span></div>`).join('')}
-      </div>
-    </div>
-    ${(state.recruitCandidates || []).length ? `
-    <div class="card p-4 space-y-2.5 border-amber-500/35">
-      <h3 class="text-xs font-bold uppercase tracking-wider text-amber-300">Candidatos vindos de eventos (${state.recruitCandidates.length})</h3>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2 text-xs">
-        ${state.recruitCandidates.map(rc => `
-          <div class="p-3 rounded-lg bg-slate-900 border border-slate-800 space-y-1">
-            <div class="font-bold text-slate-100">${esc(rc.name)} · <span class="text-sky-300">${esc(rc.role)}</span></div>
-            <div class="text-[10px] text-slate-400">Voz reservada: ${esc(rc.voiceActor)} · Custo: ${esc(rc.cost)}</div>
-            <button data-rc="${rc.id}" class="rc-accept-btn mt-1 px-2.5 py-1 rounded bg-emerald-500/20 border border-emerald-400/50 text-emerald-200 font-semibold hover:bg-emerald-500/30">Recrutar</button>
-          </div>
-        `).join('')}
-      </div>
-    </div>` : ''}
-  `;
-  el.querySelectorAll('.rc-accept-btn').forEach(btn => {
-    btn.addEventListener('click', () => {
-      // Um só caminho de recrutamento: o motor da tripulação (regras, teto de 12, transação, classe).
-      const ce = (typeof window !== 'undefined') ? window.UVP_CREW_ENGINE : null;
-      if (!ce) return showToast('Motor da tripulação indisponível.', 'err');
-      const res = ce.recruitCandidate(btn.dataset.rc, { source: 'Tripulação' });
-      if (!res || !res.ok) return showToast((res && res.msg) || 'Não foi possível recrutar.', 'err');
-      if (typeof updateHeader === 'function') updateHeader();
-      (typeof renderTripulacaoV2 === 'function' ? renderTripulacaoV2() : renderTripulacao());
-      showToast(`${res.member.name} entrou no bando como ${res.crewClass}.`, 'ok');
-    });
-  });
-    // manual btn-add-crew removed
-    // manual routine-btn removed
-  // Append Individual Crew Logbook (Diário de Bordo por Tripulante)
-  if (!state.crewDiaries) state.crewDiaries = {};
-  const diaryNames = [state.meta.captainName || 'Capitão', ...(state.crew || []).map(m => m.name)];
-  diaryNames.forEach(nm => {
-    if (!Array.isArray(state.crewDiaries[nm])) {
-      state.crewDiaries[nm] = [{ day: state.worldDay || 1, scene: state.meta.sceneNumber || 0, text: `Diário de bordo aberto para ${nm} (${crewDisplayName()} · ${shipDisplayName()}).` }];
-    }
-  });
-  const diaryWrap = document.createElement('div');
-  diaryWrap.className = 'card p-4 space-y-3 border-amber-500/35 text-xs mt-4';
-  diaryWrap.innerHTML = `
-    <div class="flex flex-wrap items-center justify-between gap-2">
-      <div>
-        <h3 class="font-display text-base font-bold text-amber-200">Diário de Bordo Individual (${diaryNames.length}) — ${esc(crewDisplayName())}</h3>
-        <p class="text-[10px] text-slate-400">Cada tripulante mantém seu próprio diário salvo para continuidade total (navio: <strong>${esc(shipDisplayName())}</strong>).</p>
-      </div>
-      <span class="pill bg-emerald-500/20 text-emerald-200">Auto-Save Local</span>
-    </div>
-    <div class="grid md:grid-cols-2 gap-2.5">
-      ${diaryNames.map(nm => `
-        <div class="dossier-card p-3 space-y-2">
-          <div class="flex items-center justify-between gap-2">
-            <strong class="text-amber-100">${esc(nm)}</strong>
-            <span class="text-[10px] text-slate-400">${state.crewDiaries[nm].length} registros</span>
-          </div>
-          <div class="space-y-1 max-h-28 overflow-y-auto scroll-thin text-[10px] text-slate-300">
-            ${state.crewDiaries[nm].slice(0, 6).map(d => `<div class="p-1.5 rounded bg-slate-950/75 border border-slate-800/80"><span class="text-amber-300">[Dia ${d.day} · C${d.scene}]</span> ${esc(d.text)}</div>`).join('')}
-          </div>
-          <div class="flex gap-1.5">
-            <input data-dname="${esc(nm)}" type="text" placeholder="Nova anotação no diário..." class="diary-inp flex-1 px-2 py-1 rounded bg-slate-950 border border-slate-700 text-[11px] text-slate-100">
-            <button data-dname="${esc(nm)}" class="diary-add-btn px-2.5 py-1 rounded bg-amber-500/25 border border-amber-400/50 text-amber-100 text-[10px] font-semibold">Salvar</button>
-          </div>
-        </div>
-      `).join('')}
-    </div>
-  `;
-  el.appendChild(diaryWrap);
-  diaryWrap.querySelectorAll('.diary-add-btn').forEach(btn => btn.onclick = () => {
-    const nm = btn.dataset.dname;
-    const inp = diaryWrap.querySelector(`.diary-inp[data-dname="${nm}"]`);
-    const txt = inp ? inp.value.trim() : '';
-    if (!txt) return;
-    state.crewDiaries[nm].unshift({ day: state.worldDay || 1, scene: state.meta.sceneNumber || 0, text: txt });
-    addLedger('DIÁRIO', `${nm} registrou nota no diário de bordo.`);
-    saveState(); (typeof renderTripulacaoV2 === 'function' ? renderTripulacaoV2() : renderTripulacao());
-    showToast(`Diário de ${nm} salvo!`, 'ok');
-  });
-
-    el.querySelectorAll('.crew-act-btn').forEach(b => b.onclick = () => {
-    const cid = b.dataset.cmid;
-    const sel = el.querySelector(`.crew-act-sel[data-cmid="${cid}"]`);
-    if (sel) applyCrewActivity(cid, sel.value);
-  });
-}
 
 function renderCodex() {
-  ensureItemsCatalog();
   const el = document.getElementById('tab-codex');
-  if (el && typeof window !== 'undefined' && window.UVP_CODEX_HUB && typeof window.UVP_CODEX_HUB.renderUnifiedCodex === 'function') {
-    window.UVP_CODEX_HUB.renderUnifiedCodex(el);
-    if (window.UVP_LORE_ATLAS && typeof window.UVP_LORE_ATLAS.renderCodexLorePanel === 'function') window.UVP_LORE_ATLAS.renderCodexLorePanel(el);
-    if (window.UVP_EXPANSAO_COLOSSAL && typeof window.UVP_EXPANSAO_COLOSSAL.renderCodexExpansao === 'function') window.UVP_EXPANSAO_COLOSSAL.renderCodexExpansao(el);
-    if (window.UVP_MEGA_UPGRADE && typeof window.UVP_MEGA_UPGRADE.bindCodexSpoilerGuard === 'function') window.UVP_MEGA_UPGRADE.bindCodexSpoilerGuard(el);
-    return;
-  }
+  if (!el) return;
+  window.UVP_CODEX_HUB.renderUnifiedCodex(el);
+  window.UVP_MEGA_UPGRADE.bindCodexSpoilerGuard(el);
 }
 
 function renderBanco() {
@@ -1461,59 +1229,21 @@ function renderBanco() {
   });
 
   const totalIslands = typeof ALL_ISLANDS !== 'undefined' ? ALL_ISLANDS.length : 0;
-  const totalCatalog50 = typeof IMPROVEMENTS_50_CATALOG !== 'undefined' ? IMPROVEMENTS_50_CATALOG.length : 0;
-  const totalCatalog100 = typeof RPG_100_CATALOG !== 'undefined' ? RPG_100_CATALOG.length : 0;
-  const totalSys20 = Object.keys(state.advancedSystems || {}).length;
   const totalLocks = Object.keys(state.locks || {}).length;
-  const playablePanels = 8;
-  const frameworkModules = 5;
-  const totalSystemItems = totalSys20 + totalCatalog50 + totalCatalog100 + totalLocks + playablePanels + frameworkModules;
+  const locksOn = Object.values(state.locks || {}).filter(Boolean).length;
   const shichibukaiCount = (state.powerHierarchy && state.powerHierarchy.shichibukai) ? state.powerHierarchy.shichibukai.length : 7;
   const yonkouCount = (state.powerHierarchy && state.powerHierarchy.yonkou) ? state.powerHierarchy.yonkou.length : 4;
   const admiralsCount = (state.powerHierarchy && state.powerHierarchy.admirals) ? state.powerHierarchy.admirals.length : 3;
 
-  ensureVideoIntegrationState();
   el.innerHTML = `
     ${renderVideoBancoIndexCard()}
     <div class="card p-4 space-y-3 border-amber-500/40">
       <div class="flex flex-wrap items-center justify-between gap-2">
         <div>
-          <h2 class="font-display text-base font-bold text-amber-200">Raio-X do Banco & Mecânicas (Auditoria ao Vivo)</h2>
-          <p class="text-[11px] text-slate-400">Contagem real e transparente: separa o que é painel jogável, trava ativa e regra catalogada.</p>
+          <h2 class="font-display text-base font-bold text-amber-200">Raio-X do Banco</h2>
+          <p class="text-[11px] text-slate-400">Quanto existe hoje nos catálogos e no mundo desta campanha.</p>
         </div>
-        <span class="pill bg-emerald-500/20 text-emerald-200 font-bold">${totalSystemItems} itens de sistema/regra</span>
-      </div>
-      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2 text-center text-xs">
-        <div class="p-2 rounded-lg bg-slate-900 border border-emerald-500/35">
-          <div class="text-[10px] text-emerald-300 uppercase">Jogáveis</div>
-          <div class="text-lg font-bold text-emerald-200">${playablePanels}</div>
-          <div class="text-[9px] text-slate-400">Aba Mecânicas</div>
-        </div>
-        <div class="p-2 rounded-lg bg-slate-900 border border-sky-500/35">
-          <div class="text-[10px] text-sky-300 uppercase">Travas Ativas</div>
-          <div class="text-lg font-bold text-sky-200">${Object.values(state.locks || {}).filter(Boolean).length}/${totalLocks}</div>
-          <div class="text-[9px] text-slate-400">Motor / Regras</div>
-        </div>
-        <div class="p-2 rounded-lg bg-slate-900 border border-violet-500/35">
-          <div class="text-[10px] text-violet-300 uppercase">Framework</div>
-          <div class="text-lg font-bold text-violet-200">${frameworkModules}</div>
-          <div class="text-[9px] text-slate-400">Núcleo do app</div>
-        </div>
-        <div class="p-2 rounded-lg bg-slate-900 border border-amber-500/35">
-          <div class="text-[10px] text-amber-300 uppercase">20 Sistemas</div>
-          <div class="text-lg font-bold text-amber-200">${totalSys20}</div>
-          <div class="text-[9px] text-slate-400">Catálogo + Leitura</div>
-        </div>
-        <div class="p-2 rounded-lg bg-slate-900 border border-slate-700">
-          <div class="text-[10px] text-slate-300 uppercase">50 Melhorias</div>
-          <div class="text-lg font-bold text-slate-100">${totalCatalog50}</div>
-          <div class="text-[9px] text-slate-400">Referência / Regra</div>
-        </div>
-        <div class="p-2 rounded-lg bg-slate-900 border border-slate-700">
-          <div class="text-[10px] text-slate-300 uppercase">100 RPGs</div>
-          <div class="text-lg font-bold text-slate-100">${totalCatalog100}</div>
-          <div class="text-[9px] text-slate-400">Referência / Regra</div>
-        </div>
+        <span class="pill bg-emerald-500/20 text-emerald-200 font-bold">Travas ligadas: ${locksOn}/${totalLocks}</span>
       </div>
       <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-6 gap-1.5 text-[11px] text-slate-300">
         <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Ilhas</span><strong class="text-amber-200">${totalIslands.toLocaleString('pt-BR')}</strong></div>
@@ -1597,7 +1327,7 @@ function renderBanco() {
         </div>
         <div class="pt-3 border-t border-slate-800 space-y-2">
           <h3 class="text-xs font-bold uppercase tracking-wider text-rose-300">Segredos & Risco de Vazamento (${(state.secrets || []).length})</h3>
-          ${(state.secrets || []).map(sec => `<div class="p-2.5 rounded bg-slate-900 border ${sec.leaked ? 'border-rose-500/50' : 'border-slate-800'} text-xs"><div class="flex justify-between"><strong>${esc(sec.title)}</strong><span class="pill !py-0 !px-1.5 !text-[9px] ${sec.leaked ? 'bg-rose-500/25 text-rose-200' : 'bg-amber-500/20 text-amber-200'}">${sec.leaked ? 'VAZADO' : `Risco ${sec.risk}%`}</span></div><div class="text-[10px] text-slate-400 mt-0.5">${esc(sec.note)}</div></div>`).join('')}
+          ${(state.secrets || []).map(sec => `<div class="p-2.5 rounded bg-slate-900 border ${sec.leaked ? 'border-rose-500/50' : 'border-slate-800'} text-xs"><div class="flex justify-between"><strong>${esc(sec.title)}</strong><span class="pill !py-0 !px-1.5 !text-[9px] ${sec.leaked ? 'bg-rose-500/25 text-rose-200' : 'bg-amber-500/20 text-amber-200'}">${sec.leaked ? 'VAZADO' : `Risco ${sec.risk || SECRET_BASE_RISK}%`}</span></div><div class="text-[10px] text-slate-400 mt-0.5">${esc(sec.note || sec.rumorSummary || '')}</div></div>`).join('')}
         </div>
       </div>
     </div>
@@ -1610,26 +1340,25 @@ function renderBanco() {
     btn.addEventListener('click', () => { state.meta.voiceStage = btn.dataset.vstage; saveState(); renderBanco(); });
   });
   wireVoiceAndRulesEvents(el);
-  renderPro50Card(el);
-  renderAppDb50Card(el);
-  renderMobileProCard(el);
-  renderRoadmap500Card(el);
-  renderChronicle500Card(el);
-  adb50EnsureTopButton();
+  const batteryBtn = el.querySelector('#btn-run-battery10');
+  if (batteryBtn) batteryBtn.onclick = () => {
+    const res = window.UVP_TRANSACTION_ENGINE.run({ name: 'Bateria de continuidade', engines: ['UVP_WORLD_SYNC'], execute: () => run10SceneAuditBattery('manual') });
+    renderBanco();
+    showToast(res.ok ? `Bateria concluída: ${res.result.passed}/${res.result.total} OK!` : 'A bateria não terminou.', res.ok ? 'ok' : 'err');
+  };
   if (window.UVP_HUB && typeof window.UVP_HUB.renderUvpHub === 'function') window.UVP_HUB.renderUvpHub();
 }
 
 function renderMesa() {
   const audit = runAudit();
   const el = document.getElementById('tab-mesa');
-  ensureVideoIntegrationState();
   el.innerHTML = `
     ${renderVideoMesaUpgradeBlocks()}
     ${renderLongCampaignSystemsCard()}
     ${renderProTelemetryAndTimelineCard()}
     <div class="grid lg:grid-cols-2 gap-4">
       <div class="card p-4 space-y-3">
-        <h2 class="font-display text-base font-bold text-amber-200">Memória vetorial (${esc(state.meta.memoryBackend)})</h2>
+        <h2 class="font-display text-base font-bold text-amber-200">Busca na memória da campanha</h2>
         <div class="flex gap-2">
           <input id="vec-query" type="text" placeholder="Ex.: shinobi, maldição, grimório..." class="flex-1 px-3 py-1.5 rounded-lg bg-slate-950 border border-slate-700 text-xs text-slate-100">
           <button id="btn-vec-search" class="px-3 py-1.5 rounded-lg bg-amber-500 text-slate-950 font-bold text-xs">Buscar</button>
@@ -1642,25 +1371,6 @@ function renderMesa() {
         <div class="grid grid-cols-2 gap-1.5 text-[11px]">
           ${Object.entries(state.locks).map(([k, v]) => `<div class="p-1.5 rounded bg-slate-900 border border-slate-800 flex justify-between"><span class="truncate">${k}</span><span class="${v ? 'text-emerald-300' : 'text-rose-300'}">${v ? 'ON' : 'OFF'}</span></div>`).join('')}
         </div>
-      </div>
-    </div>
-
-    <div class="card p-4 space-y-3">
-      <div class="flex flex-wrap items-center justify-between gap-2">
-        <h3 class="font-display text-base font-bold text-amber-200">20 Sistemas Cruciais Integrados (${Object.keys(state.advancedSystems || {}).length}/20)</h3>
-        <span class="pill bg-emerald-500/20 text-emerald-200">Todos lidos antes de cada cena</span>
-      </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-2 text-xs">
-        ${Object.values(state.advancedSystems || {}).map(sys => `
-          <div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 space-y-0.5">
-            <div class="flex items-center justify-between gap-1">
-              <span class="text-[9px] uppercase text-sky-300 font-semibold">${esc(sys.group)}</span>
-              <span class="pill !py-0 !px-1 !text-[9px] bg-slate-800 text-amber-200">${esc(sys.status)}</span>
-            </div>
-            <div class="font-bold text-slate-100 leading-snug">${esc(sys.name)}</div>
-            <div class="text-[10px] text-slate-400">${esc(sys.detail)}</div>
-          </div>
-        `).join('')}
       </div>
     </div>
 
@@ -1707,80 +1417,12 @@ function renderMesa() {
             </div>`).join('')}
         </div>
         <button id="btn-export-md" class="w-full py-1.5 rounded bg-emerald-500/20 border border-emerald-400/40 text-emerald-200 font-semibold text-[11px]">Exportar Diário em Livro (.md)</button>
+        <button id="btn-export-chronicle" class="w-full py-1.5 rounded bg-sky-500/20 border border-sky-400/40 text-sky-200 font-semibold text-[11px]">Exportar Crônica (.md)</button>
+        <button id="btn-export-enc" class="w-full py-1.5 rounded bg-violet-500/20 border border-violet-400/40 text-violet-100 font-semibold text-[11px]">Exportar Enciclopédia (.md)</button>
       </div>
     </div>
 
-    <div class="card p-4 space-y-3">
-      <div class="flex flex-wrap items-center justify-between gap-2">
-        <h3 class="font-display text-base font-bold text-emerald-200">50 Melhorias Cruciais Detalhadas (50/50)</h3>
-        <div class="flex flex-wrap gap-2">
-          <select id="imp-group" class="px-2 py-1 rounded bg-slate-900 border border-slate-700 text-xs text-slate-100">
-            <option ${impFilter.group === 'Todos' ? 'selected' : ''}>Todos</option>
-            <option ${impFilter.group === 'Memória & Narrador' ? 'selected' : ''}>Memória & Narrador</option>
-            <option ${impFilter.group === 'Tripulação & Drama' ? 'selected' : ''}>Tripulação & Drama</option>
-            <option ${impFilter.group === 'Mundo & Economia' ? 'selected' : ''}>Mundo & Economia</option>
-            <option ${impFilter.group === 'Combate & Navio' ? 'selected' : ''}>Combate & Navio</option>
-            <option ${impFilter.group === 'Interface & Backups' ? 'selected' : ''}>Interface & Backups</option>
-          </select>
-          <input id="imp-q" type="text" value="${esc(impFilter.q)}" placeholder="Buscar melhoria..." class="px-2.5 py-1 rounded bg-slate-900 border border-slate-700 text-xs text-slate-100">
-        </div>
-      </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2 max-h-96 overflow-y-auto scroll-thin text-xs">
-        ${IMPROVEMENTS_50_CATALOG.filter(it => (impFilter.group === 'Todos' || it.group === impFilter.group) && (!impFilter.q || it.title.toLowerCase().includes(impFilter.q.toLowerCase()) || it.detail.toLowerCase().includes(impFilter.q.toLowerCase()))).map(it => `
-          <div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 space-y-0.5">
-            <div class="flex items-center justify-between gap-1">
-              <span class="font-mono text-[10px] text-amber-300">#${String(it.id).padStart(2,'0')}</span>
-              <span class="pill !py-0 !px-1 !text-[9px] bg-emerald-500/20 text-emerald-200">Ativa</span>
-            </div>
-            <div class="font-bold text-slate-100">${esc(it.title)}</div>
-            <div class="text-[10px] text-slate-400">${esc(it.detail)}</div>
-          </div>
-        `).join('')}
-      </div>
-    </div>
-    <div class="card p-4 space-y-3 border-violet-500/35">
-      <div class="flex flex-wrap items-center justify-between gap-2">
-        <div>
-          <h3 class="font-display text-base font-bold text-violet-200">100 Melhorias de RPGs Famosos (100/100)</h3>
-          <div class="flex flex-wrap gap-1.5 mt-1 text-[10px]">
-            <span class="pill bg-sky-500/20 text-sky-200">Fama: ${(state.reputationAxes || {}).fame || 0}</span>
-            <span class="pill bg-rose-500/20 text-rose-200">Infâmia: ${(state.reputationAxes || {}).infamy || 0}</span>
-            <span class="pill bg-amber-500/20 text-amber-200">Street Cred: ${(state.reputationAxes || {}).streetCred || 0}</span>
-            <span class="pill bg-emerald-500/20 text-emerald-200">Honra: ${(state.reputationAxes || {}).honor ?? 50}</span>
-          </div>
-        </div>
-        <div class="flex flex-wrap gap-2 items-center">
-          <button id="btn-toggle-spoiler" class="px-2.5 py-1 rounded text-[11px] font-semibold border ${state.spoilerFreeMode ? 'bg-emerald-500/20 border-emerald-400/50 text-emerald-200' : 'bg-slate-900 border-slate-700 text-slate-300'}">Sem Spoilers (#99): ${state.spoilerFreeMode ? 'ON' : 'OFF'}</button>
-          <button id="btn-export-enc" class="px-2.5 py-1 rounded bg-violet-500/25 border border-violet-400/50 text-violet-100 text-[11px] font-semibold">Enciclopédia (.md #100)</button>
-        </div>
-      </div>
-      <div class="flex flex-wrap gap-2">
-        <select id="rpg-src" class="px-2 py-1 rounded bg-slate-900 border border-slate-700 text-xs text-slate-100">
-          <option ${rpgFilter.src === 'Todos' ? 'selected' : ''}>Todos</option>
-          ${[...new Set(RPG_100_CATALOG.map(x => x.src))].map(sr => `<option ${rpgFilter.src === sr ? 'selected' : ''}>${esc(sr)}</option>`).join('')}
-        </select>
-        <input id="rpg-q" type="text" value="${esc(rpgFilter.q)}" placeholder="Buscar nas 100 melhorias..." class="flex-1 min-w-[160px] px-2.5 py-1 rounded bg-slate-900 border border-slate-700 text-xs text-slate-100">
-      </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-2 max-h-80 overflow-y-auto scroll-thin text-xs">
-        ${RPG_100_CATALOG.filter(it => (rpgFilter.src === 'Todos' || it.src === rpgFilter.src) && (!rpgFilter.q || it.title.toLowerCase().includes(rpgFilter.q.toLowerCase()) || it.detail.toLowerCase().includes(rpgFilter.q.toLowerCase()) || it.src.toLowerCase().includes(rpgFilter.q.toLowerCase()))).map(it => `
-          <div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 space-y-0.5">
-            <div class="flex items-center justify-between gap-1">
-              <span class="font-mono text-[10px] text-violet-300">#${String(it.id).padStart(3,'0')}</span>
-              <span class="pill !py-0 !px-1 !text-[9px] bg-slate-800 text-amber-200 truncate max-w-[110px]">${esc(it.src)}</span>
-            </div>
-            <div class="font-bold text-slate-100 leading-snug">${esc(it.title)}</div>
-            <div class="text-[10px] text-slate-400">${esc(it.detail)}</div>
-          </div>
-        `).join('')}
-      </div>
-    </div>
   `;
-  const rpgSrc = document.getElementById('rpg-src');
-  if (rpgSrc) rpgSrc.onchange = e => { rpgFilter.src = e.target.value; renderMesa(); };
-  const rpgQ = document.getElementById('rpg-q');
-  if (rpgQ) rpgQ.oninput = e => { rpgFilter.q = e.target.value; renderMesa(); };
-  const togSp = document.getElementById('btn-toggle-spoiler');
-  if (togSp) togSp.onclick = () => { state.spoilerFreeMode = !state.spoilerFreeMode; saveState(); renderMesa(); showToast(`Modo Sem Spoilers: ${state.spoilerFreeMode ? 'ON' : 'OFF'}`, 'ok'); };
   const expEnc = document.getElementById('btn-export-enc');
   if (expEnc) expEnc.onclick = () => {
     const lines = [
@@ -1807,10 +1449,6 @@ function renderMesa() {
     const a = document.createElement('a'); a.href = url; a.download = 'enciclopedia-uma-vida-de-pirata.md'; a.click();
     URL.revokeObjectURL(url); showToast('Enciclopédia exportada (.md)!', 'ok');
   };
-  const impGrp = document.getElementById('imp-group');
-  if (impGrp) impGrp.onchange = e => { impFilter.group = e.target.value; renderMesa(); };
-  const impQ = document.getElementById('imp-q');
-  if (impQ) impQ.oninput = e => { impFilter.q = e.target.value; renderMesa(); };
   el.querySelectorAll('.bsave-btn').forEach(b => b.addEventListener('click', () => {
     const slotNum = Number(b.dataset.bsave || 1);
     const res = (window.UVP_PERSISTENCE && typeof window.UVP_PERSISTENCE.saveSlot === 'function')
@@ -1870,8 +1508,11 @@ function renderMesa() {
     const a = document.createElement('a'); a.href = url; a.download = 'diario-uma-vida-de-pirata.md'; a.click();
     URL.revokeObjectURL(url); showToast('Diário exportado em Markdown (.md)!', 'ok');
   };
-  const btnBat = document.getElementById('btn-run-battery10');
-  if (btnBat) btnBat.onclick = () => { const r = run10SceneAuditBattery('manual'); saveState(); renderMesa(); showToast(`Bateria concluída: ${r.passed}/${r.total} OK!`, 'ok'); };
+  document.getElementById('btn-export-chronicle').onclick = () => {
+    const url = URL.createObjectURL(new Blob([exportChronicleMarkdown()], { type: 'text/markdown' }));
+    const a = document.createElement('a'); a.href = url; a.download = 'cronica-uma-vida-de-pirata.md'; a.click();
+    URL.revokeObjectURL(url); showToast('Crônica exportada (.md)!', 'ok');
+  };
   document.getElementById('btn-vec-search').onclick = () => {
     const q = document.getElementById('vec-query').value.trim();
     const res = vectorSearch(q, { includeHiddenTruth: true });
@@ -1905,38 +1546,11 @@ function renderMesa() {
       }
       if (resetArmTimer) clearTimeout(resetArmTimer);
       btnResetCampaign.dataset.armed = '0';
-      if (window.UVP_PERSISTENCE && typeof window.UVP_PERSISTENCE.resetCampaignTransactional === 'function') {
-        window.UVP_PERSISTENCE.resetCampaignTransactional();
-      } else {
-        if (autoTickTimer) { clearInterval(autoTickTimer); autoTickTimer = null; }
-        const fresh = createEmptyState();
-        Object.keys(state).forEach(k => { if (!(k in fresh)) delete state[k]; });
-        Object.assign(state, fresh);
-        if (typeof hydrateCanonRulesAndSupernovas === 'function') hydrateCanonRulesAndSupernovas();
-        if (typeof ensureVideoIntegrationState === 'function') ensureVideoIntegrationState();
-        if (typeof ensureLongCampaignSystems === 'function') ensureLongCampaignSystems();
-        if (typeof enforceLockedAges === 'function') enforceLockedAges();
-        saveState(); updateHeader(); renderAll();
-      }
+      window.UVP_PERSISTENCE.resetCampaignTransactional();
       showToast('Campanha zerada com snapshot pré-reset salvo.', 'ok');
     };
   }
-  if (typeof window !== 'undefined') {
-    const mEl = document.getElementById('tab-mesa');
-    if (window.UVP_EXPANSAO_COLOSSAL) {
-      if (typeof window.UVP_EXPANSAO_COLOSSAL.renderTimeControlBar === 'function') window.UVP_EXPANSAO_COLOSSAL.renderTimeControlBar(mEl, 'uvp-time-control-mesa');
-      if (typeof window.UVP_EXPANSAO_COLOSSAL.renderMesaExpansao === 'function') window.UVP_EXPANSAO_COLOSSAL.renderMesaExpansao(mEl);
-    }
-    if (window.UVP_MEGA_UPGRADE_V2 && typeof window.UVP_MEGA_UPGRADE_V2.injectMesaVerificationPanel === 'function') window.UVP_MEGA_UPGRADE_V2.injectMesaVerificationPanel(mEl);
-    if (window.UVP_VISUAL_DIRECTOR_V3 && typeof window.UVP_VISUAL_DIRECTOR_V3.enhanceMesaPanelV3 === 'function') window.UVP_VISUAL_DIRECTOR_V3.enhanceMesaPanelV3(mEl);
-    if (window.UVP_LORE_ATLAS && typeof window.UVP_LORE_ATLAS.renderMesaLoreAudit === 'function') window.UVP_LORE_ATLAS.renderMesaLoreAudit(mEl);
-    // Console único da Mesa Mestre (13 remove os painéis legados e desenha o console de 09).
-    if (window.UVP_UNIFIED_PANELS && typeof window.UVP_UNIFIED_PANELS.renderMesa === 'function') {
-      window.UVP_UNIFIED_PANELS.renderMesa(mEl);
-    } else if (window.UVP_CODEX_HUB && typeof window.UVP_CODEX_HUB.renderUnifiedMesa === 'function') {
-      window.UVP_CODEX_HUB.renderUnifiedMesa(mEl);
-    }
-  }
+  window.UVP_UNIFIED_PANELS.renderMesa(el);
 }
 
 function renderMecanicas() {
@@ -1944,14 +1558,6 @@ function renderMecanicas() {
   if (!el) return;
   const sp = state.shipParts || { polvora: 20, madeira: 10 };
   const rep = state.reputationAxes || { fame: 0, infamy: 0, streetCred: 0, honor: 50 };
-  if (!Array.isArray(state.bountyBoard)) state.bountyBoard = [
-    { id: 'bnt-1', target: 'Capitão Bruma Negra', reward: 18000000, tier: 'B', sea: 'East Blue', status: 'ativo', note: 'Cartaz do Morgans: saqueou comboios mercantes.' },
-    { id: 'bnt-2', target: 'Corretor Vane (Lâminas do Selo)', reward: 45000000, tier: 'A', sea: 'West Blue', status: 'ativo', note: 'Contrabando de selos shinobi.' },
-    { id: 'bnt-3', target: 'Garrincha de Ferro', reward: 9500000, tier: 'C', sea: 'South Blue', status: 'ativo', note: 'Desertores escondidos em enseada sem lei.' },
-    { id: 'bnt-4', target: 'Corsária Nyx', reward: 120000000, tier: 'S', sea: 'Grand Line', status: 'em caçada', note: 'Caçada por duas tripulações rivais.' }
-  ];
-  if (!state.marineHeat) state.marineHeat = { level: 1, label: 'Vigilância Local', patrolAlert: 'Baixo', lastIncident: 'Nenhum incidente grave registrado.', log: ['Porto atual monitorando embarcações de pequeno porte.'] };
-  if (!state.survivalState) state.survivalState = { water: 85, rations: 80, weather: 'Céu Aberto', stormRisk: 15, log: ['Suprimentos de convés conferidos.'] };
   const mh = state.marineHeat;
   const sv = state.survivalState;
   const heatLabels = ['Invisível', 'Vigilância Local', 'Alerta Costeiro', 'Patrulha Dupla', 'Fragata em Caçada', 'Buster Call / Almirante'];
@@ -2348,7 +1954,6 @@ function renderMecanicas() {
 }
 
 function renderDossie() {
-  hydrateAllProfiles();
   const el = document.getElementById('tab-dossie');
   if (!el) return;
 
@@ -2365,11 +1970,13 @@ function renderDossie() {
     return Object.assign({ npc: n, known }, card || { title: n.name, lines: [], tier: n.tier || '—', origin: n.origin || 'Original', techniques: [] });
   });
   const otherEntries = [
-    ...(state.shipInventory || []).map(x => {
+    ...(state.shipInventory || []).map(it => {
+      const x = ensureItemProfile({ ...it }, it.item, 'Inventário do Navio');
       const bg = enrichBg('item', x);
       return { kind: 'Itens', title: x.item, subtitle: `${x.kind || 'Item'} · Qtd ${x.qty || 1}`, powers: x.traits || '—', background: (bg && bg.loreSummary) || x.background || 'Procedência registrada.', bgMeta: bg, historyLog: x.historyLog || [] };
     }),
-    ...(state.fruits || []).map(x => {
+    ...(state.fruits || []).map(fr => {
+      const x = ensureItemProfile({ ...fr }, fr.name, `Akuma no Mi (${fr.type || 'Rara'})`);
       const bg = enrichBg('fruit', x);
       return { kind: 'Akuma no Mi', title: x.name, subtitle: `${x.type || 'Rara'} · Rank ${x.tier || 'B'}`, powers: x.traits || '—', background: (bg && bg.loreSummary) || x.background || 'Lenda registrada.', bgMeta: bg, historyLog: x.historyLog || [] };
     })
@@ -2502,8 +2109,6 @@ function renderDossie() {
     const dEl = document.getElementById('tab-dossie');
     if (window.UVP_MEGA_UPGRADE && typeof window.UVP_MEGA_UPGRADE.injectWantedMural === 'function') window.UVP_MEGA_UPGRADE.injectWantedMural(dEl);
     if (window.UVP_VISUAL_DIRECTOR_V3 && typeof window.UVP_VISUAL_DIRECTOR_V3.stampWantedMuralV3 === 'function') window.UVP_VISUAL_DIRECTOR_V3.stampWantedMuralV3(dEl);
-    if (window.UVP_LORE_ATLAS && typeof window.UVP_LORE_ATLAS.renderDossieLoreSummary === 'function') window.UVP_LORE_ATLAS.renderDossieLoreSummary(dEl);
-    if (window.UVP_EXPANSAO_COLOSSAL && typeof window.UVP_EXPANSAO_COLOSSAL.renderDossieExpansao === 'function') window.UVP_EXPANSAO_COLOSSAL.renderDossieExpansao(dEl);
     if (window.UVP_CODEX_HUB && typeof window.UVP_CODEX_HUB.renderUnifiedDossie === 'function') window.UVP_CODEX_HUB.renderUnifiedDossie(dEl);
   }
 }
@@ -2523,7 +2128,6 @@ function jumpToTab(tabId) {
 
 
 function renderVideoBancoIndexCard() {
-  ensureVideoIntegrationState();
   const totalIslands = typeof ALL_ISLANDS !== 'undefined' ? ALL_ISLANDS.length : 0;
   const tiles = [
     ['Cena e decisão', `cena ${state.meta.sceneNumber || 0}`, 'jogar'],
@@ -2567,7 +2171,6 @@ function renderVideoBancoIndexCard() {
 }
 
 function renderVideoMesaUpgradeBlocks() {
-  ensureVideoIntegrationState();
   const checklist = buildSessionChecklist();
   const nm = state.newspaperMeta || { edition: 1, accumulated: 0, delivered: 0, rumorsHeard: 0 };
   const layerCounts = { curta: 0, media: 0, longa: 0, memoria: 0 };
@@ -2577,7 +2180,7 @@ function renderVideoMesaUpgradeBlocks() {
       <div class="flex flex-wrap items-center justify-between gap-2">
         <div>
           <h2 class="font-display text-base font-bold text-amber-200 uppercase tracking-wide">Mesa do Mestre — Ações Rápidas</h2>
-          <p class="text-[11px] text-slate-400">Memória vetorial (FAISS/Chroma), módulos e travas, ledger hash, projetos integrados, bateria completa e exportação.</p>
+          <p class="text-[11px] text-slate-400">Memória de busca, livro-razão encadeado, releitura completa e exportação.</p>
         </div>
         <div class="flex flex-wrap gap-2">
           <button id="btn-mesa-reread" class="px-3 py-1.5 rounded-lg bg-amber-500 text-slate-950 font-bold text-xs">✦ Releitura completa — integrar tudo</button>
@@ -2589,38 +2192,21 @@ function renderVideoMesaUpgradeBlocks() {
       <div class="grid lg:grid-cols-2 gap-3 text-xs">
         <div class="p-3 rounded-xl bg-slate-950/90 border border-slate-800 space-y-1.5">
           <h3 class="text-xs font-bold uppercase text-emerald-300">Checklist de Sessão</h3>
-          ${checklist.map(c => `<div class="flex justify-between gap-2 py-0.5 border-b border-slate-800/60"><strong class="text-slate-200 shrink-0">${esc(c.label)}:</strong><span class="text-slate-400 text-right truncate">${esc(c.value)}</span></div>`).join('')}
+          ${checklist.map(c => `<div class="flex justify-between gap-2 py-0.5 border-b border-slate-800/60"><strong class="text-slate-200">${esc(c.label)}:</strong><span class="text-slate-400 text-right min-w-0">${esc(c.value)}</span></div>`).join('')}
         </div>
         <div class="p-3 rounded-xl bg-slate-950/90 border border-slate-800 space-y-2">
           <h3 class="text-xs font-bold uppercase text-amber-300">Jornal do Morgans Vivo — Edição ${nm.edition}</h3>
           <div class="text-[11px] text-slate-400">${nm.accumulated} acumulada(s) · ${nm.delivered} entregue(s) · ${nm.rumorsHeard} rumor(es) ouvido(s)</div>
           <div class="text-[11px] text-slate-300 leading-relaxed">Os grandes nomes continuam se movendo — facções, marinheiros, Supernovas e cartazes atualizam em bloco fora de cena e chegam pelo Jornal do Morgans sem se misturar ao diário de bordo.</div>
           <div class="p-2 rounded bg-slate-900 border border-slate-800 text-[11px] text-amber-200">
-            Memória vetorial: <strong>${(state.vectorIndex || []).length}</strong> docs · curta ${layerCounts.curta} · média ${layerCounts.media} · longa ${layerCounts.longa} · memória ${layerCounts.memoria}
+            Memória da campanha: <strong>${(state.vectorIndex || []).length}</strong> docs · curta ${layerCounts.curta} · média ${layerCounts.media} · longa ${layerCounts.longa} · memória ${layerCounts.memoria}
           </div>
           <div class="flex gap-1.5">
-            <input id="hybrid-vec-q" type="text" placeholder="Busca híbrida (FAISS + BM25 + RRF)..." class="flex-1 px-2.5 py-1.5 rounded bg-slate-900 border border-slate-700 text-xs text-slate-100">
+            <input id="hybrid-vec-q" type="text" placeholder="Buscar na memória da campanha..." class="flex-1 px-2.5 py-1.5 rounded bg-slate-900 border border-slate-700 text-xs text-slate-100">
             <button id="btn-hybrid-search" class="px-3 py-1.5 rounded bg-amber-500 text-slate-950 font-bold text-xs">Buscar</button>
           </div>
           <div id="hybrid-vec-results" class="text-[11px] text-slate-400 max-h-32 overflow-y-auto scroll-thin"></div>
         </div>
-      </div>
-    </div>
-
-    <div class="card p-4 space-y-3">
-      <div class="flex flex-wrap items-center justify-between gap-2">
-        <h3 class="font-display text-base font-bold text-violet-200">Projetos Integrados (${PROJECTS_INTEGRATED_16.length})</h3>
-        <span class="pill bg-slate-900 text-slate-300">Estudados e adaptados localmente · sem executar código externo</span>
-      </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-2 max-h-96 overflow-y-auto scroll-thin text-xs">
-        ${PROJECTS_INTEGRATED_16.map(p => `
-          <div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 space-y-1">
-            <div class="flex items-center justify-between gap-1"><strong class="text-amber-200">${esc(p.name)}</strong><span class="pill !py-0 !px-1 !text-[9px] bg-slate-800 text-slate-300">${esc(p.license)}</span></div>
-            <div class="text-[9px] text-slate-500">${esc(p.repo)}</div>
-            <div class="text-[10px] text-slate-300 leading-relaxed">${esc(p.desc)}</div>
-            <div class="text-[10px] text-sky-300/90"><strong>Vive em:</strong> ${esc(p.where)}</div>
-          </div>
-        `).join('')}
       </div>
     </div>
   `;
@@ -2661,7 +2247,6 @@ function wireVideoMesaEvents(el) {
 }
 
 function renderLongCampaignSystemsCard() {
-  ensureLongCampaignSystems();
   const curSea = (state.currentIsland && state.currentIsland.sea) || 'East Blue';
   const mult = getSeaEconomyMultiplier(curSea);
   const diff = computeSessionDiff();
@@ -2892,7 +2477,7 @@ function renderLocalV2() {
   const rawIsl = state.currentIsland || (typeof ALL_ISLANDS !== 'undefined' && ALL_ISLANDS[0]) || { code: 'EB-001', name: 'Ilha Inicial', sea: 'East Blue', culture: 'East Blue' };
   const m = enrichIslandMetadata(rawIsl);
   const sc = state.currentScene;
-  const discInfo = ensureDiscoveredPlacesForIsland(m);
+  const discInfo = islandPlacesView(m);
   const subPlaces = discInfo.visitedPlaces;
   if (activeSubPlaceIdx >= subPlaces.length) activeSubPlaceIdx = 0;
   const activeSub = subPlaces[activeSubPlaceIdx] || discInfo.all[0];
@@ -2948,9 +2533,9 @@ function renderLocalV2() {
         <div id="loc-presence-panel" class="card p-4 space-y-3">
           <div class="flex flex-wrap items-center justify-between gap-2">
             <h3 class="text-xs font-bold uppercase tracking-wider text-amber-200">Pessoas fisicamente aqui</h3>
-            <div class="flex items-center gap-2">
+            <div class="flex flex-wrap items-center gap-2 min-w-0">
               <span class="text-[10px] text-slate-400">${isAtSea ? 'Navio em mar aberto' : esc(activeSub.name)}</span>
-              <button type="button" id="loc-btn-explore-proc" class="px-2 py-0.5 rounded bg-violet-500/20 border border-violet-400/45 text-violet-200 text-[10px] font-semibold hover:bg-violet-500/30">${isAtSea ? 'Sondar horizonte (Procedural)' : 'Explorar ponto (Procedural)'}</button>
+              <button type="button" id="loc-btn-explore-proc" class="px-2 py-0.5 rounded bg-violet-500/20 border border-violet-400/45 text-violet-200 text-[10px] font-semibold hover:bg-violet-500/30">${isAtSea ? 'Sondar o horizonte' : 'Explorar este ponto'}</button>
             </div>
           </div>
 
@@ -3118,7 +2703,7 @@ function renderLocalV2() {
   if (expBtn) expBtn.onclick = () => {
     const unlocked = visitNextPlaceOnIsland(m);
     if (unlocked) {
-      activeSubPlaceIdx = ensureDiscoveredPlacesForIsland(m).visitedPlaces.length - 1;
+      activeSubPlaceIdx = islandPlacesView(m).visitedPlaces.length - 1;
       if (typeof showToast === 'function') showToast(`Novo local descoberto: ${unlocked.name}!`, 'ok');
       renderLocalV2();
     }
@@ -3143,8 +2728,6 @@ function renderLocalV2() {
   if (typeof window !== 'undefined') {
     const lEl = document.getElementById('tab-local');
     if (window.UVP_MEGA_UPGRADE && typeof window.UVP_MEGA_UPGRADE.injectLocalLiveStateCard === 'function') window.UVP_MEGA_UPGRADE.injectLocalLiveStateCard(lEl);
-    if (window.UVP_LORE_ATLAS && typeof window.UVP_LORE_ATLAS.renderLocalLoreCard === 'function') window.UVP_LORE_ATLAS.renderLocalLoreCard(lEl);
-    if (window.UVP_EXPANSAO_COLOSSAL && typeof window.UVP_EXPANSAO_COLOSSAL.renderLocalExpansao === 'function') window.UVP_EXPANSAO_COLOSSAL.renderLocalExpansao(lEl);
     if (window.UVP_ENGINES_V6 && typeof window.UVP_ENGINES_V6.renderLocalV6Panel === 'function') window.UVP_ENGINES_V6.renderLocalV6Panel(lEl);
     if (window.UVP_CODEX_HUB && typeof window.UVP_CODEX_HUB.renderUnifiedLocal === 'function') window.UVP_CODEX_HUB.renderUnifiedLocal(lEl);
   }
@@ -3159,6 +2742,21 @@ function renderRelDotsHtml(score) {
     dots.push(`<span class="inline-block w-2 h-2 rounded-full ${filled ? col : 'bg-slate-800 border border-slate-700'}"></span>`);
   }
   return `<span class="inline-flex items-center gap-0.5">${dots.join('')}</span> <strong class="text-[11px] tabular-nums ${s >= 0 ? 'text-emerald-300' : 'text-rose-300'}">${s >= 0 ? '+' : ''}${s}</strong>`;
+}
+
+/** Pedir uma tarefa a quem está no bando (só as que têm efeito); sem pedido, a pessoa escolhe o dia dela. */
+function renderCrewTaskHtml(member) {
+  const m = member.isCaptain ? null : (state.crew || []).find(c => c.name === member.name);
+  if (!m) return '';
+  const stamina = typeof m.stamina === 'number' ? m.stamina : 100;
+  return `
+      <div class="p-3 rounded-lg bg-slate-950/90 border border-slate-800 space-y-2 text-xs">
+        <div class="flex flex-wrap items-center justify-between gap-2"><strong class="text-slate-100">Pedir uma tarefa</strong><span class="text-slate-400">Estamina ${stamina}%</span></div>
+        <div class="flex flex-wrap gap-1.5">
+          ${CREW_ACTIVITIES.filter(a => a.order).map(a => `<button data-crewtask="${a.id}" data-crewid="${esc(m.id)}" title="${esc(a.gain)}" class="crew-task-btn px-2.5 py-1.5 rounded bg-slate-800 border border-slate-700 text-slate-100 text-[11px]">${esc(a.label)} (${a.cost < 0 ? '+' : '-'}${Math.abs(a.cost)}%)</button>`).join('')}
+        </div>
+        ${m.lastActivity ? `<div class="text-[11px] text-emerald-300">${esc(m.lastActivity)}</div>` : ''}
+      </div>`;
 }
 
 function renderCrewFullSheetHtml(member) {
@@ -3223,6 +2821,7 @@ function renderCrewFullSheetHtml(member) {
         </div>`;
       })()}
 
+      ${renderCrewTaskHtml(member)}
       <div class="grid grid-cols-3 sm:grid-cols-6 gap-1.5 text-center text-xs">
         ${Object.entries(member.attrs).map(([k, v]) => `<div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-[9px] text-slate-400 font-bold">${k}</div><div class="text-sm font-bold text-slate-100 tabular-nums">${v}</div></div>`).join('')}
       </div>
@@ -3504,7 +3103,6 @@ function bindCaptainGearHandlers(el) {
 }
 
 function renderTripulacaoV2() {
-  ensureTripV2State();
   const el = document.getElementById('tab-tripulacao');
   if (!el) return;
   const members = getAllSheetMembers();
@@ -3705,6 +3303,7 @@ function renderTripulacaoV2() {
   const iAll = el.querySelector('#inv-all'); if (iAll) iAll.onclick = () => { tripInvOnlyInUse = false; renderTripulacaoV2(); };
   const iUse = el.querySelector('#inv-use'); if (iUse) iUse.onclick = () => { tripInvOnlyInUse = true; renderTripulacaoV2(); };
   el.querySelectorAll('.ssub-btn').forEach(b => b.addEventListener('click', () => { tripShipSub = b.dataset.ssub; renderTripulacaoV2(); }));
+  el.querySelectorAll('.crew-task-btn').forEach(b => b.addEventListener('click', () => applyCrewActivity(b.dataset.crewid, b.dataset.crewtask)));
   el.querySelectorAll('.sheet-voice-btn').forEach(b => b.addEventListener('click', () => {
     const v = VOICE_LIBRARY_PTBR.find(x => x.id === b.dataset.svoice);
     if (v) speakPtBr(`Eu sou ${b.dataset.sname || 'de bordo'}. ${state.appConfig.testPhrase}`, v, 'confiante');
@@ -3728,7 +3327,6 @@ function renderTripulacaoV2() {
 }
 
 function renderProTelemetryAndTimelineCard() {
-  migrateStateSchema(state);
   const tl = buildVisualTimelineEvents();
   const locksTotal = Object.keys(state.locks || {}).length;
   const locksOn = Object.values(state.locks || {}).filter(Boolean).length;
@@ -3766,310 +3364,6 @@ function renderProTelemetryAndTimelineCard() {
     </div>
   `;
 }
-
-// Self-diagnostics helper (4)
-
-function renderPro50Card(container) {
-  if (!container) return;
-  const diag = pro50RunSafeDiagnostic();
-  const groups = ['Todos', ...new Set(PRO_PACK_50.map(p => p.group))];
-  const nq = pro50NormalizeText(pro50SearchQuery);
-  const filtered = PRO_PACK_50.filter(p =>
-    (pro50FilterGroup === 'Todos' || p.group === pro50FilterGroup) &&
-    (!nq || pro50NormalizeText(p.name + ' ' + p.desc + ' ' + p.group).includes(nq))
-  );
-  const card = document.createElement('div');
-  card.className = 'card eng-panel-hideable p-4 space-y-3 mt-4 border-amber-500/40';
-  card.innerHTML = `
-    <div class="flex flex-wrap items-center justify-between gap-2">
-      <div>
-        <h3 class="font-bold text-amber-300 text-base">Pacote Profissional 50/50 (${PRO_PACK_50.length} melhorias ativas)</h3>
-        <p class="text-[11px] text-slate-400">${esc(pro50GetBreadcrumb())} · Checksum <span class="font-mono text-amber-200">${esc(diag.checksum)}</span></p>
-      </div>
-      <div class="flex flex-wrap gap-1.5">
-        <button id="pro50-hc" class="px-2.5 py-1 rounded bg-slate-800 border border-amber-400/40 text-amber-200 text-[11px]">Alto Contraste</button>
-        <button id="pro50-diag" class="px-2.5 py-1 rounded bg-emerald-900/50 border border-emerald-400/40 text-emerald-200 text-[11px]">Diagnóstico Seguro</button>
-        <button id="pro50-exp" class="px-2.5 py-1 rounded bg-sky-900/50 border border-sky-400/40 text-sky-200 text-[11px]">Exportar Relatório (.md)</button>
-      </div>
-    </div>
-    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2 text-[11px]">
-      <div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-slate-400">Save</div><strong class="text-amber-200">${diag.saveKB} KB</strong></div>
-      <div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-slate-400">Coesão</div><strong class="text-emerald-300">${diag.cohesion}% (${diag.mutinyRisk})</strong></div>
-      <div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-slate-400">Suprimentos/dia</div><strong class="text-sky-300">${diag.supplyBurn.dailyUnits} un.</strong></div>
-      <div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-slate-400">Tensão global</div><strong class="text-rose-300">${diag.tension}%</strong></div>
-      <div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-slate-400">Ganchos</div><strong class="text-amber-200">${diag.hooks.total} abertos</strong></div>
-      <div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-slate-400">Travas</div><strong class="text-emerald-300">${diag.locks.active}/${diag.locks.total}</strong></div>
-    </div>
-    <div class="grid sm:grid-cols-2 gap-2 text-xs">
-      <input id="pro50-q" value="${esc(pro50SearchQuery)}" placeholder="Buscar melhoria (aceita sem acento)..." class="px-2.5 py-1.5 rounded bg-slate-900 border border-slate-700 text-slate-100">
-      <select id="pro50-grp" class="px-2.5 py-1.5 rounded bg-slate-900 border border-slate-700 text-slate-100">
-        ${groups.map(g => `<option value="${esc(g)}"${pro50FilterGroup === g ? ' selected' : ''}>${esc(g)}</option>`).join('')}
-      </select>
-    </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2 max-h-[340px] overflow-y-auto scroll-thin">
-      ${filtered.map(p => `
-        <div class="p-2 rounded bg-slate-900/90 border border-slate-800 text-[11px] space-y-0.5">
-          <div class="flex items-center justify-between gap-1">
-            <strong class="text-slate-100">${p.id}. ${esc(p.name)}</strong>
-            <span class="pill !py-0 !px-1 !text-[9px] bg-emerald-900/60 text-emerald-200">OK</span>
-          </div>
-          <div class="text-[10px] text-amber-200/80">${esc(p.group)}</div>
-          <div class="text-[10px] text-slate-400 leading-snug">${esc(p.desc)}</div>
-        </div>
-      `).join('')}
-    </div>
-  `;
-  container.appendChild(card);
-
-  const hc = card.querySelector('#pro50-hc');
-  const dg = card.querySelector('#pro50-diag');
-  const ex = card.querySelector('#pro50-exp');
-  const qi = card.querySelector('#pro50-q');
-  const gr = card.querySelector('#pro50-grp');
-  if (hc) hc.onclick = () => { const on = pro50ToggleHighContrast(); if (typeof showToast === 'function') showToast(on ? 'Alto contraste ativado.' : 'Alto contraste desativado.', 'info'); };
-  if (dg) dg.onclick = () => { const d = pro50RunSafeDiagnostic(); if (typeof showToast === 'function') showToast(`Diagnóstico OK · ${d.checksum} · ${d.saveKB} KB · ${d.locks.active}/${d.locks.total} travas`, 'ok'); };
-  if (ex) ex.onclick = () => {
-    const md = pro50ExportProReportMd();
-    try {
-      const blob = new Blob([md], { type: 'text/markdown;charset=utf-8' });
-      const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'relatorio-pro-uma-vida-de-pirata.md'; a.click();
-    } catch (e) { if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('caught', e); }
-    if (typeof showToast === 'function') showToast('Relatório Pro (.md) gerado!', 'ok');
-  };
-  if (qi) qi.addEventListener('change', e => { pro50SearchQuery = e.target.value; renderBanco(); });
-  if (gr) gr.addEventListener('change', e => { pro50FilterGroup = e.target.value; renderBanco(); });
-}
-
-
-
-
-// ============================================================================
-// APP_DB_50 — 50 MELHORIAS PROFISSIONAIS DE APLICATIVO & BANCO DE DADOS
-
-function renderAppDb50Card(container) {
-  if (!container) return;
-  adb50FreezeReadOnlyCatalogs();
-  adb50InitMultiTabGuard();
-  const h = adb50HealthReport();
-  const groups = ['Todos', ...new Set(APP_DB_50.map(p => p.group))];
-  const q = pro50NormalizeText ? pro50NormalizeText(adb50SearchQ) : (adb50SearchQ || '').toLowerCase();
-  const filtered = APP_DB_50.filter(p =>
-    (adb50FilterGroup === 'Todos' || p.group === adb50FilterGroup) &&
-    (!q || (pro50NormalizeText ? pro50NormalizeText(p.name + ' ' + p.desc + ' ' + p.group) : (p.name + ' ' + p.desc).toLowerCase()).includes(q))
-  );
-  const card = document.createElement('div');
-  card.className = 'card eng-panel-hideable p-4 space-y-3 mt-4 border-emerald-500/35';
-  card.innerHTML = `
-    <div class="flex flex-wrap items-center justify-between gap-2">
-      <div>
-        <h3 class="font-bold text-emerald-300 text-base">Arquitetura &amp; Banco de Dados 50/50 (${h.registryCount}/50 funções sem eval)</h3>
-        <p class="text-[11px] text-slate-400">Schema v${esc(h.schema)} · Catálogos congelados: <strong>${h.catalogsFrozen ? 'Sim' : 'Não'}</strong> · Ledger: <strong>${h.ledgerOk ? 'Íntegro' : 'Alerta'}</strong> · Duplicatas: <strong>${h.duplicatesOk ? '0' : 'Alerta'}</strong></p>
-      </div>
-      <div class="flex flex-wrap gap-1.5">
-        <button id="adb50-bench" class="px-2.5 py-1 rounded bg-emerald-900/50 border border-emerald-400/40 text-emerald-200 text-[11px]">Rodar Benchmark</button>
-        <button id="adb50-chain" class="px-2.5 py-1 rounded bg-sky-900/50 border border-sky-400/40 text-sky-200 text-[11px]">Verificar Ledger</button>
-      </div>
-    </div>
-    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2 text-[11px]">
-      <div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-slate-400">Itens Indexados</div><strong class="text-amber-200">${h.bench.indexedTotal.toLocaleString('pt-BR')}</strong></div>
-      <div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-slate-400">Save</div><strong class="text-sky-300">${h.bench.saveKB} KB</strong></div>
-      <div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-slate-400">Serialização</div><strong class="text-emerald-300">${h.bench.serializeMs} ms</strong></div>
-      <div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-slate-400">Erros Log</div><strong class="text-slate-100">${h.errorsLogged}</strong></div>
-      <div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-slate-400">Status</div><strong class="text-emerald-300">${adb50EscapeHtml(h.saveStatus)}</strong></div>
-      <div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-slate-400">Chaves FK</div><strong class="text-emerald-300">${h.fkOk ? 'OK' : 'Alerta'}</strong></div>
-    </div>
-    <div class="grid sm:grid-cols-2 gap-2 text-xs">
-      <input id="adb50-q" value="${adb50EscapeHtml(adb50SearchQ)}" placeholder="Buscar melhoria de app/banco..." class="px-2.5 py-1.5 rounded bg-slate-900 border border-slate-700 text-slate-100">
-      <select id="adb50-grp" class="px-2.5 py-1.5 rounded bg-slate-900 border border-slate-700 text-slate-100">
-        ${groups.map(g => `<option value="${adb50EscapeHtml(g)}"${adb50FilterGroup === g ? ' selected' : ''}>${adb50EscapeHtml(g)}</option>`).join('')}
-      </select>
-    </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2 max-h-[300px] overflow-y-auto scroll-thin">
-      ${filtered.map(p => `
-        <div class="p-2 rounded bg-slate-900/90 border border-slate-800 text-[11px] space-y-0.5">
-          <div class="flex items-center justify-between gap-1"><strong class="text-slate-100">${p.id}. ${adb50EscapeHtml(p.name)}</strong><span class="pill !py-0 !px-1 !text-[9px] bg-emerald-900/60 text-emerald-200">OK</span></div>
-          <div class="text-[10px] text-amber-200/80">${adb50EscapeHtml(p.group)}</div>
-          <div class="text-[10px] text-slate-400 leading-snug">${adb50EscapeHtml(p.desc)}</div>
-        </div>
-      `).join('')}
-    </div>
-  `;
-  container.appendChild(card);
-
-  const bEl = card.querySelector('#adb50-bench');
-  const cEl = card.querySelector('#adb50-chain');
-  const qEl = card.querySelector('#adb50-q');
-  const gEl = card.querySelector('#adb50-grp');
-  if (bEl) bEl.onclick = () => { const b = adb50RunBenchmark(); if (typeof showToast === 'function') showToast(`Benchmark: ${b.indexedTotal} registros · ${b.serializeMs}ms · ${b.saveKB} KB`, 'ok'); };
-  if (cEl) cEl.onclick = () => { const l = adb50VerifyLedgerChain(); if (typeof showToast === 'function') showToast(`Ledger ${l.ok ? 'íntegro' : 'com alerta'} (${l.entries} registros)`, l.ok ? 'ok' : 'warn'); };
-  if (qEl) qEl.addEventListener('change', e => { adb50SearchQ = e.target.value; renderBanco(); });
-  if (gEl) gEl.addEventListener('change', e => { adb50FilterGroup = e.target.value; renderBanco(); });
-}
-
-
-// ============================================================================
-
-function renderMobileProCard(container) {
-  if (!container) return;
-  mobProBindLifecycle();
-  mobProEnsureThumbBar();
-  const st = mobProGetStatus();
-  const groups = ['Todos', ...MOBILE_PRO_GROUPS.map(g => g[0])];
-  const q = typeof pro50NormalizeText === 'function' ? pro50NormalizeText(mobProState.q) : (mobProState.q || '').toLowerCase();
-  const filtered = MOBILE_PRO_100.filter(m =>
-    (mobProState.filterGroup === 'Todos' || m.group === mobProState.filterGroup) &&
-    (!q || (typeof pro50NormalizeText === 'function' ? pro50NormalizeText(m.name + ' ' + m.group) : (m.name + ' ' + m.group).toLowerCase()).includes(q))
-  );
-
-  const card = document.createElement('div');
-  card.className = 'card eng-panel-hideable p-4 space-y-3 mt-4 border-sky-400/40';
-  card.innerHTML = `
-    <div class="flex flex-wrap items-center justify-between gap-2">
-      <div>
-        <h3 class="font-bold text-sky-300 text-base">Modo Mobile Pro (${st.total}/100 melhorias ativas)</h3>
-        <p class="text-[11px] text-slate-400">Safe-area, 100dvh, toque 44px, auto-save em background e barra inferior para o polegar.</p>
-      </div>
-      <span class="pill ${st.online ? 'bg-emerald-900/60 text-emerald-200' : 'bg-rose-900/60 text-rose-200'} text-[10px]">${st.online ? 'Online' : 'Offline'}</span>
-    </div>
-    <div class="flex flex-wrap items-center gap-2 text-xs">
-      <span class="text-slate-400">Fonte:</span>
-      ${['P', 'M', 'G'].map(sz => `<button type="button" data-mfs="${sz}" class="px-3 py-1 rounded ${st.fontSize === sz ? 'bg-amber-500/30 border border-amber-400 text-amber-200' : 'bg-slate-800 border border-slate-700 text-slate-200'}">${sz}</button>`).join('')}
-      <button type="button" id="mob-toggle-bar" class="px-3 py-1 rounded bg-sky-900/50 border border-sky-400/50 text-sky-200">Barra Inferior: ${st.showThumbBar ? 'ON' : 'OFF'}</button>
-      <button type="button" id="mob-share-btn" class="px-3 py-1 rounded bg-emerald-900/50 border border-emerald-400/50 text-emerald-200">Compartilhar Resumo</button>
-    </div>
-    <div class="grid sm:grid-cols-2 gap-2 text-xs">
-      <input id="mob-q" value="${adb50EscapeHtml(mobProState.q)}" placeholder="Buscar entre as 100 melhorias mobile..." class="px-2.5 py-1.5 rounded bg-slate-900 border border-slate-700 text-slate-100">
-      <select id="mob-grp" class="px-2.5 py-1.5 rounded bg-slate-900 border border-slate-700 text-slate-100">
-        ${groups.map(g => `<option value="${adb50EscapeHtml(g)}"${mobProState.filterGroup === g ? ' selected' : ''}>${adb50EscapeHtml(g)}</option>`).join('')}
-      </select>
-    </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-2 max-h-[300px] overflow-y-auto scroll-thin">
-      ${filtered.map(m => `
-        <div class="p-2 rounded bg-slate-900/90 border border-slate-800 text-[11px] flex items-start justify-between gap-1.5">
-          <div>
-            <div class="text-slate-100 font-medium leading-tight">${m.id}. ${adb50EscapeHtml(m.name)}</div>
-            <div class="text-[10px] text-amber-200/75">${adb50EscapeHtml(m.group)}</div>
-          </div>
-          <span class="pill !py-0 !px-1 !text-[9px] bg-emerald-900/60 text-emerald-200 shrink-0">OK</span>
-        </div>
-      `).join('')}
-    </div>
-  `;
-  container.appendChild(card);
-
-  card.querySelectorAll('[data-mfs]').forEach(btn => {
-    btn.onclick = () => {
-      mobProSetFontSize(btn.dataset.mfs);
-      if (typeof showToast === 'function') showToast(`Fonte Mobile: ${btn.dataset.mfs}`, 'ok');
-      renderBanco();
-    };
-  });
-  const tb = card.querySelector('#mob-toggle-bar');
-  if (tb) tb.onclick = () => {
-    const on = mobProToggleThumbBar();
-    if (typeof showToast === 'function') showToast(`Barra inferior mobile ${on ? 'ativada' : 'oculta'}.`, 'info');
-    renderBanco();
-  };
-  const sh = card.querySelector('#mob-share-btn');
-  if (sh) sh.onclick = () => {
-    mobProShareBackup().then(res => {
-      if (typeof showToast === 'function') showToast(res === 'shared' ? 'Resumo compartilhado!' : 'Resumo pronto para exportar no Banco Geral.', 'ok');
-    });
-  };
-  const mq = card.querySelector('#mob-q');
-  const mg = card.querySelector('#mob-grp');
-  if (mq) mq.addEventListener('change', e => { mobProState.q = e.target.value; renderBanco(); });
-  if (mg) mg.addEventListener('change', e => { mobProState.filterGroup = e.target.value; renderBanco(); });
-}
-
-
-
-function renderRoadmap500Card(container) {
-  if (!container) return;
-  const info = verifyAll10BlocksIntegrity();
-  const card = document.createElement('div');
-  card.className = 'card p-4 space-y-3 mt-4 border-amber-400/50';
-  card.innerHTML = `
-    <div class="flex flex-wrap items-center justify-between gap-2">
-      <div>
-        <h3 class="font-bold text-amber-300 text-base">Roadmap Vivo — ${info.blocksCompleted}/${info.totalBlocks} Blocos (${info.totalMappedItems} melhorias) · v${esc(info.version)}</h3>
-        <p class="text-[11px] text-slate-400">Zero eval() · Save Slots 1/2/3 · Modo Jogador Limpo · Busca global de poderes · TTS sanitizado.</p>
-      </div>
-      <div class="flex flex-wrap gap-1.5 text-[11px]">
-        <button id="b8-clean-mode" class="px-2.5 py-1 rounded bg-amber-900/50 border border-amber-400/50 text-amber-200">${playerCleanMode ? 'Mostrar Painéis Técnicos' : 'Modo Jogador Limpo'}</button>
-        <button id="b8-shortcuts" class="px-2.5 py-1 rounded bg-slate-800 border border-slate-600 text-slate-200">Atalhos (?)</button>
-        <button id="b2-save-slot1" class="px-2.5 py-1 rounded bg-emerald-900/50 border border-emerald-400/50 text-emerald-200">Salvar Slot 1</button>
-      </div>
-    </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-2 text-[11px]">
-      ${ROADMAP_500_BLOCKS.map((b, i) => `
-        <div class="p-2 rounded bg-slate-900/90 border border-emerald-500/30 space-y-1">
-          <div class="flex items-center justify-between gap-1"><strong class="text-slate-100">B${i + 1}</strong><span class="pill !py-0 !px-1 !text-[9px] bg-emerald-900/70 text-emerald-200">OK</span></div>
-          <div class="text-[10px] text-amber-200/90 leading-tight">${adb50EscapeHtml(b.name)}</div>
-          <div class="w-full h-1.5 rounded bg-slate-800 overflow-hidden"><div class="h-full bg-emerald-400" style="width:100%"></div></div>
-        </div>
-      `).join('')}
-    </div>
-  `;
-  container.appendChild(card);
-
-  const cm = card.querySelector('#b8-clean-mode');
-  const sc = card.querySelector('#b8-shortcuts');
-  const s1 = card.querySelector('#b2-save-slot1');
-  if (cm) cm.onclick = () => UVP.actions.dispatch('ui:toggleCleanPlayer');
-  if (sc) sc.onclick = () => openShortcutsModal();
-  if (s1) s1.onclick = () => {
-    const r = saveToCampaignSlot(1);
-    if (typeof showToast === 'function') showToast(r.ok ? `Salvo no Slot 1 (${r.kb} KB)` : 'Erro ao salvar Slot 1', r.ok ? 'ok' : 'warn');
-  };
-}
-
-
-// ============================================================================
-// CHRONICLE_500 — 10 BLOCOS COMPLETOS DE BACKGROUND, NARRAÇÃO & PROGRESSÃO
-// ============================================================================
-
-
-function renderChronicle500Card(container) {
-  if (!container) return;
-  const delta = getWorldDeltaSummary();
-  const card = document.createElement('div');
-  card.className = 'card p-4 space-y-3 mt-4 border-amber-400/45';
-  card.innerHTML = `
-    <div class="flex flex-wrap items-center justify-between gap-2">
-      <div>
-        <h3 class="font-bold text-amber-300 text-base">Crônica Viva — 10/10 Blocos de Background, Narração &amp; Progressão (500 itens)</h3>
-        <p class="text-[11px] text-slate-400">${esc(getPreviousEpisodeRecap())}</p>
-      </div>
-      <div class="flex flex-wrap gap-1.5 text-[11px]">
-        <button id="chr-exp-md" class="px-2.5 py-1 rounded bg-sky-900/50 border border-sky-400/50 text-sky-200">Exportar Crônica (.md)</button>
-        <span class="pill bg-emerald-900/50 text-emerald-200 text-[10px]">${delta.totalVisitedPlaces} locais visitados</span>
-      </div>
-    </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-2 text-[11px]">
-      ${CHRONICLE_500_BLOCKS.map(b => `
-        <div class="p-2 rounded bg-slate-900/90 border border-amber-500/25 space-y-1">
-          <div class="flex items-center justify-between"><strong class="text-slate-100">Bloco ${b.id}</strong><span class="pill !py-0 !px-1 !text-[9px] bg-emerald-900/70 text-emerald-200">50/50</span></div>
-          <div class="text-[10px] text-amber-200/90 leading-tight">${esc(b.name)}</div>
-          <div class="w-full h-1.5 rounded bg-slate-800 overflow-hidden"><div class="h-full bg-amber-400" style="width:100%"></div></div>
-        </div>
-      `).join('')}
-    </div>
-  `;
-  container.appendChild(card);
-  const exp = card.querySelector('#chr-exp-md');
-  if (exp) exp.onclick = () => {
-    const md = exportChronicleMarkdown();
-    try {
-      const blob = new Blob([md], { type: 'text/markdown;charset=utf-8' });
-      const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'cronica-uma-vida-de-pirata.md'; a.click();
-    } catch (e) { if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('caught', e); }
-    if (typeof showToast === 'function') showToast('Crônica (.md) exportada!', 'ok');
-  };
-}
-
-
-// ============================================================================
 
 function renderJogarExperienceOverlay(el) {
   if (!el || !el.insertBefore) return false;
@@ -4226,7 +3520,7 @@ function renderAtlasInteractiveSvgMap(container) {
   const data = getAtlasMapData(atlasSvgState.sea);
   const selected = data.revealed.find(i => i.code === atlasSvgState.selectedCode) || data.revealed[0] || null;
   const selMeta = selected && typeof enrichIslandMetadata === 'function' ? enrichIslandMetadata(selected) : selected;
-  const discInfo = selMeta && typeof ensureDiscoveredPlacesForIsland === 'function' ? ensureDiscoveredPlacesForIsland(selMeta) : null;
+  const discInfo = selMeta ? islandPlacesView(selMeta) : null;
 
   // Build dashed route path across revealed islands
   const routePath = data.revealed.length > 1
@@ -4373,7 +3667,6 @@ function _uvpRenderTabById(tab) {
 }
 function renderAll(forceAll = false) {
   return preserveFocusRefresh(null, () => {
-    hydrateAllProfiles();
   const allTabs = ['jogar','missoes','mundo','tripulacao','poderes','codex','banco','local','mecanicas','dossie','mesa'];
   if (forceAll || (typeof window !== 'undefined' && window.UVP_RENDER_FORCE === true)) {
     allTabs.forEach(t => {
@@ -4398,6 +3691,7 @@ function _uvpActivateTab(tab) {
   const safeTab = String(tab || 'jogar');
   document.querySelectorAll('.tab-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === safeTab));
   document.querySelectorAll('.tab-panel').forEach(p => p.classList.toggle('hidden', p.id !== `tab-${safeTab}`));
+  mobProSyncThumbBar(safeTab);
   if (typeof _uvpDirtyTabs !== 'undefined' && _uvpDirtyTabs.has(safeTab)) {
     _uvpRenderTabById(safeTab);
     _uvpDirtyTabs.delete(safeTab);

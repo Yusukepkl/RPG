@@ -1093,7 +1093,7 @@
     const pub = getPublicMysteryView(mysId);
     if (!pub) return null;
     const exp = getExp();
-    const gmFlag = exp && typeof exp.ensureExpansaoState === 'function' && exp.ensureExpansaoState().gmRevealTruth === true;
+    const gmFlag = Boolean(exp && exp.isTruthRevealed());
     if (contextTag !== 'MESA_MESTRE' || !gmFlag) {
       return Object.assign({}, pub, { authorTruth: null, gmLocked: true });
     }
@@ -2997,6 +2997,7 @@
           state.visitedIslands.unshift({ code: openingIsland.code, name: openingIsland.name, sea: openingIsland.sea, culture: openingIsland.culture, danger: openingIsland.danger, stance: openingIsland.stance, note: 'Ilha inicial (Dia 1).' });
         }
       }
+      if (openingIsland) recordIslandArrival(openingIsland);
       if (state.arc) { state.arc.name = 'Começo da jornada'; state.arc.activePoint = 1; }
       state.meta.sceneNumber = 1;
       state.meta.objective = 'Livre: a história segue as escolhas do capitão.';
@@ -3028,6 +3029,7 @@
       const arcRes = arc1Begin(tx);
       if (!arcRes || !arcRes.ok) throw new Error((arcRes && arcRes.msg) || 'O arco 1 não começou.');
       state.currentScene = buildOpeningScene1(d.name, '', d.affinityLabel, { age: d.age, description: d.description });
+      window.UVP_NARRATOR_V3.enrichScene();
       if (!Array.isArray(state.journal)) state.journal = [];
       state.journal.unshift({ day: state.worldDay || 1, scene: 1, text: 'Início de ' + d.name + ' (' + d.age + ' anos): ' + powerText + '.' });
       if (typeof addLedger === 'function') addLedger('INÍCIO', d.name + ' iniciou a jornada (' + powerText + ').');
@@ -5408,6 +5410,7 @@
     LIVING_MAPS.forEach(k => { if (!L[k] || typeof L[k] !== 'object' || Array.isArray(L[k])) L[k] = {}; });
     if (!L.strawHat || typeof L.strawHat !== 'object') L.strawHat = { done: 0, log: [] };
     if (!Array.isArray(L.strawHat.log)) L.strawHat.log = [];
+    if (!L.warlord || typeof L.warlord !== 'object') L.warlord = { status: 'nenhum', seat: null, untilDay: 0, nextOfferDay: 0, sinceDay: null, order: null, nextOrderDay: 0, orderSeq: 0, burned: false };
     ensurePressSlice(L);
     return L;
   }
@@ -6865,9 +6868,7 @@
   // ---- Assentos: convite dos Corsários do Governo e o trono de um Imperador ----
 
   function warlordSlice() {
-    const L = ensureLiving();
-    if (!L.warlord || typeof L.warlord !== 'object') L.warlord = { status: 'nenhum', seat: null, untilDay: 0, nextOfferDay: 0, sinceDay: null, order: null, nextOrderDay: 0, orderSeq: 0, burned: false };
-    return L.warlord;
+    return ensureLiving().warlord;
   }
   function playerEmperorSeat() { return (state.yonkou || []).find(y => y.origin === 'Jogador') || null; }
   function vacantWarlordSeat() { return (state.shichibukai || []).find(s => s.status === 'vago') || null; }

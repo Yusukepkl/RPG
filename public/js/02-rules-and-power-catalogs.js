@@ -1,18 +1,19 @@
 // === UVP MODULE 02: CATÁLOGOS DE PODERES, ITENS, BANCO DE NPCs, PROPACK & LORE ===
+/** O que um tripulante faz sozinho no dia. As com `order` têm efeito próprio e podem ser pedidas pelo capitão. */
 const CREW_ACTIVITIES = [
   { id: 'estudar_item', where: 'Navio', label: 'Estudar item do navio / inventário', cost: 16, gain: '+conhecimento / evolução de item' },
   { id: 'treinar_tecnica', where: 'Navio', label: 'Treinar combate / técnica no convés', cost: 24, gain: '+domínio / progresso de combate' },
-  { id: 'pescar_conves', where: 'Navio', label: 'Pescar no convés', cost: 12, gain: '+rações (+4% comida)' },
-  { id: 'manutencao_casco', where: 'Navio', label: 'Manutenção de casco e velas', cost: 20, gain: '+3% casco / prevenção de avaria' },
+  { id: 'pescar_conves', order: true, where: 'Navio', label: 'Pescar no convés', cost: 12, gain: '+rações (+4% comida)' },
+  { id: 'manutencao_casco', order: true, where: 'Navio', label: 'Manutenção de casco e velas', cost: 20, gain: '+3% casco / prevenção de avaria' },
   { id: 'mapear_rotas', where: 'Navio', label: 'Mapear correntes e Log Pose', cost: 14, gain: '+precisão de navegação' },
-  { id: 'cozinhar_banquete', where: 'Navio', label: 'Preparar refeição reforçada', cost: 15, gain: '+moral da tripulação' },
+  { id: 'cozinhar_banquete', order: true, where: 'Navio', label: 'Preparar refeição reforçada', cost: 15, gain: '+moral da tripulação' },
   { id: 'vigiar_horizonte', where: 'Navio', label: 'Vigiar o horizonte no cesto da gávea', cost: 14, gain: '+alerta contra emboscada' },
   { id: 'explorar_porto', where: 'Ilha', label: 'Explorar porto e becos locais', cost: 18, gain: '+pista / encontro aleatório' },
   { id: 'negociar_suprimentos', where: 'Ilha', label: 'Negociar suprimentos na feira', cost: 14, gain: '+água / rações / economia' },
   { id: 'investigar_rumor', where: 'Ilha', label: 'Investigar rumor com moradores', cost: 16, gain: '+rumor verdadeiro ou falso' },
   { id: 'ajudar_moradores', where: 'Ilha', label: 'Ajudar moradores / serviço local', cost: 20, gain: '+reputação local / confiança' },
   { id: 'treinar_ilha', where: 'Ilha', label: 'Treinar em terreno da ilha', cost: 25, gain: '+adaptação de terreno / técnica' },
-  { id: 'descansar', where: 'Navio/Ilha', label: 'Descansar (trava até próxima cena/dia)', cost: -45, gain: '+45% estamina (não faz outra atividade neste dia)' }
+  { id: 'descansar', order: true, where: 'Navio/Ilha', label: 'Descansar (trava até próxima cena/dia)', cost: -45, gain: '+45% estamina (não faz outra atividade neste dia)' }
 ];
 
 // =========================================================
@@ -190,38 +191,6 @@ function knownAllyLoreClass(name) {
   return cls ? { classId: cls.id, subclass: subclass || '', affinityId: lore.affinityId } : null;
 }
 
-const RECRUITMENT_EVENTS_30 = [
-  { id: 1, type: 'Ilha', title: 'Dívida no cais de madeira', bg: 'Um trabalhador prestes a perder o barco da família precisa de ajuda para quitar ou renegociar uma cobrança injusta antes do pôr do sol.' },
-  { id: 2, type: 'Crise', title: 'Resgate no incêndio do armazém', bg: 'Durante um incêndio suspeito no depósito portuário, alguém se recusa a sair sem salvar cadernos ou ferramentas essenciais.' },
-  { id: 3, type: 'Combate', title: 'Emboscada por mal-entendido', bg: 'O alvo confunde o grupo com cobradores rivais; após a luta parar, surge conversa honesta sobre um inimigo em comum.' },
-  { id: 4, type: 'Ilha', title: 'Mapa rasgado em duas partes', bg: 'Um estranho possui metade de um mapa antigo e aceita embarcar apenas se o bando prometer seguir a rota juntos.' },
-  { id: 5, type: 'Resgate', title: 'Prisioneiro em transporte costeiro', bg: 'Uma gaiola de madeira é carregada por bandidos locais; libertar a vítima abre a escolha de seguir viagem ou ficar.' },
-  { id: 6, type: 'Ofício', title: 'Oficina fechada pela Marinha', bg: 'Um artesão/inventor teve seus protótipos confiscados e precisa recuperar o núcleo antes que seja destruído.' },
-  { id: 7, type: 'Encontro', title: 'Aposta limpa na taverna', bg: 'Sem violência: um desafio de estratégia, mira ou conhecimento cria respeito mútuo imediato.' },
-  { id: 8, type: 'Crise', title: 'Tempestade que partiu o píer', bg: 'Durante uma ventania súbita, um desconhecido coordena o salvamento de barcos pequenos com frieza impressionante.' },
-  { id: 9, type: 'Ilha', title: 'Testemunha marcada por um crime', bg: 'Alguém viu algo que não devia envolvendo um oficial corrupto e precisa sair da ilha antes do amanhecer.' },
-  { id: 10, type: 'Rivalidade', title: 'Duelo de honra adiado', bg: 'Um espadachim solitário se recusa a fugir até resolver uma pendência antiga com um instrutor local.' },
-  { id: 11, type: 'Ofício', title: 'Caravana sem escolta', bg: 'Um médico ou cozinheiro ambulante tenta entregar remédios/comida a um vilarejo isolado pela estrada ruim.' },
-  { id: 12, type: 'Resgate', title: 'Náufrago na enseada de pedras', bg: 'Após o mar devolver um sobrevivente com diário molhado, ele só decide se junta ao bando depois de saber o destino.' },
-  { id: 13, type: 'Encontro', title: 'Músico expulso do teatro', bg: 'Uma apresentação que expôs abusos de um nobre custou o emprego do artista; o mar vira alternativa.' },
-  { id: 14, type: 'Crise', title: 'Fome no bairro baixo', bg: 'Os moradores ficam sem abastecimento porque um bando local taxa até água potável; ajudar o bairro gera confiança.' },
-  { id: 15, type: 'Ilha', title: 'Segredo no farol apagado', bg: 'O vigia do farol não deixa ninguém subir porque a lâmpada foi sabotada por contrabandistas.' },
-  { id: 16, type: 'Rivalidade', title: 'Ex-integrante traído', bg: 'Um novato abandonado por outra tripulação precisa provar para si mesmo que ainda pode confiar em alguém.' },
-  { id: 17, type: 'Ofício', title: 'Peça rara presa em leilão', bg: 'Um mecânico naval tenta impedir que o projeto do seu mestre caia nas mãos de piratas cruéis.' },
-  { id: 18, type: 'Encontro', title: 'Leitor de nuvens desacreditado', bg: 'Uma navegadora avisa sobre um ciclone que os capitães veteranos ignoram — provar que ela está certa muda tudo.' },
-  { id: 19, type: 'Resgate', title: 'Irmão desaparecido no mar', bg: 'Um morador pede passagem até o próximo arquipélago em busca de pistas reais do familiar.' },
-  { id: 20, type: 'Ilha', title: 'Contrato traído na feira', bg: 'Um mercador jovem é roubado por clientes armados; recuperar a carga abre uma conversa sobre vida livre.' },
-  { id: 21, type: 'Combate', title: 'Guarda que recusou ordem injusta', bg: 'Um recruta baixa a arma diante de civis inocentes e passa a ser perseguido pelos próprios superiores.' },
-  { id: 22, type: 'Ofício', title: 'Culinária improvisada no abrigo', bg: 'Em meio a uma chuva forte, alguém alimenta dezenas de pessoas com quase nada, mostrando talento raro.' },
-  { id: 23, type: 'Crise', title: 'Doença leve sem remédio', bg: 'Um boticário tenta preparar um antídoto com ervas do interior da ilha antes que piore.' },
-  { id: 24, type: 'Encontro', title: 'Atirador em competição de feira', bg: 'Alguém com mira absurda precisa do prêmio para consertar o telhado ou sair da ilha.' },
-  { id: 25, type: 'Rivalidade', title: 'Sombra no cemitério de barcos', bg: 'Um lutador treina sozinho entre cascos podres esperando alguém digno de testar seu estilo.' },
-  { id: 26, type: 'Ilha', title: 'Carta nunca entregue', bg: 'O mensageiro local guarda uma carta selada há anos e finalmente encontra quem possa acompanhá-lo na entrega.' },
-  { id: 27, type: 'Resgate', title: 'Fuga de mina costeira', bg: 'Trabalhadores forçados planejam abrir uma passagem para a praia durante a maré baixa.' },
-  { id: 28, type: 'Ofício', title: 'Experimento que deu errado', bg: 'Uma inventora jovem causa um clarão no quintal com um protótipo de energia instável e precisa esconder os testes.' },
-  { id: 29, type: 'Crise', title: 'Falsa acusação no tribunal local', bg: 'Desmontar uma prova plantada por rivais liberta o acusado, que decide se quer viajar com o bando.' },
-  { id: 30, type: 'Encontro', title: 'O último passageiro da balsa', bg: 'Um estranho calado olha o horizonte esperando apenas uma razão real para nunca mais voltar à rotina daquela ilha.' }
-];
 
 
 /**
@@ -771,6 +740,7 @@ function buildItemProfileDefaults(name, kind) {
 
 function ensureLivingProfile(obj, nameFallback, roleFallback, seaFallback) {
   if (!obj) return obj;
+  if (obj.background && obj.description && obj.traits && obj.personality && obj.entityKind && Array.isArray(obj.historyLog) && obj.historyLog.length) return obj;
   const nm = obj.name || obj.target || nameFallback || 'Desconhecido';
   const d = buildLivingProfileDefaults(nm, obj.role || roleFallback, obj.sea || seaFallback);
   if (!obj.background) obj.background = d.background;
@@ -784,6 +754,7 @@ function ensureLivingProfile(obj, nameFallback, roleFallback, seaFallback) {
 
 function ensureItemProfile(obj, nameFallback, kindFallback) {
   if (!obj) return obj;
+  if (obj.background && obj.description && obj.traits && obj.entityKind && !('personality' in obj) && Array.isArray(obj.historyLog) && obj.historyLog.length) return obj;
   const nm = obj.item || obj.name || nameFallback || 'Item';
   const kd = obj.kind || obj.type || kindFallback || 'Equipamento';
   const d = buildItemProfileDefaults(nm, kd);
@@ -1069,24 +1040,6 @@ const MASSIVE_WORLD_LORE = {
 };
 
 
-const PROJECTS_INTEGRATED_16 = [
-  { name: 'RePoG', license: 'Apache-2.0', repo: '19.191 KB · baixado 19 MB', desc: 'Nota de cena (notaDeCena) antes do turno + conferência da resposta + auditoria de continuidade que resolve contradição pelo registro; fato substituído vai para o histórico.', where: 'Brief da narradora (notaDeCena) · Conferência · Memória em camadas' },
-  { name: 'Project Lunar', license: 'ideia', repo: '3.200 KB · baixado 9,0 MB', desc: 'Memória cristal em 4 camadas (CURTO → MÉDIO → LONGO → MEMÓRIA), NPC com mente própria (sentimento, objetivo, opinião, plano secreto), filtro de testemunha e story cards por relevância.', where: 'Brief (cartoesRelevantes) · Memória ampla · Quem sabe o quê' },
-  { name: 'Chronicler', license: 'PolyForm Shield (ideia)', repo: '1.029.936 KB · baixado 32 MB', desc: 'Wiki local em Markdown com links [[links]] entre personagens, ilhas, missões e jornal. Adaptado como exportação do Códex em Markdown com [[links]].', where: 'Mesa do Mestre · Exportar Cofre do Códex (.md)' },
-  { name: 'MythKernel', license: 'Apache-2.0', repo: '369 KB · baixado 0,8 MB', desc: 'State event-sourced verificável: eventos canônicos encadeados por hash, transição tipada validada contra recurso/fonte e orçamento exato de contexto por seção.', where: 'Brief (ledgerEventos + orcamentoContexto) · Bateria' },
-  { name: 'Usurper Reborn', license: 'GPL-2.0 (ideia)', repo: '87.514 KB · baixado 99 MB', desc: 'Mundo vivo 24/7: NPC autônomo com traços, memória ponderada por importância, opinião sobre os outros e feed de notícias do que aconteceu sem o capitão.', where: 'Jornal do Morgans vivo (edição) · Relógios · Memórias de NPC' },
-  { name: 'TaleWeaver', license: 'MIT', repo: '365.768 KB · baixado 97 MB', desc: 'Determinismo encontra narrativa: mecânica determinística no código, vozes cinematográficas por falante e feed com retrato/balão de quem fala.', where: 'Ouvir a cena · Trava de números · Cena com retratos' },
-  { name: 'Dub Studio', license: 'MIT', repo: '137.277 KB · baixado 192 MB', desc: 'Estúdio de dublagem: casting automático por falante, ficha de voz por personagem e prévia instantânea antes de gravar.', where: 'Banco de vozes (lista única) · Ficha do personagem' },
-  { name: 'Open Game Master', license: 'MIT', repo: '814.904 KB · baixado 549 MB', desc: 'O narrador nunca é dono dos números: travas determinísticas calculam e validam HP, condições e progresso antes de gravar.', where: 'Brief (numerosTravados) · publishScene · Bateria' },
-  { name: 'Dungeon Master Tool', license: 'CC BY-NC (ideia)', repo: '1.200.978 KB · baixado 771 MB', desc: 'Sessão offline-first com regras próprias por template, segunda tela e referência rápida (checklist de sessão do estado real).', where: 'Mesa do Mestre · Checklist de sessão' },
-  { name: 'OmniTale', license: 'Apache-2.0', repo: '4.841 KB · baixado 1,1 MB', desc: 'Pipeline em 2 passos (árbitro dramático de ritmo → prosa), matriz estocástica de 5 eixos do mundo e inspetor de contexto.', where: 'Brief (arbitroRitmo + matrizMundo) · Mesa do Mestre' },
-  { name: 'Axiom AI', license: 'AGPL-3.0 (ideia)', repo: '9.205 KB · baixado 11 MB', desc: 'Narrar e depois arbitrar: valida cada delta contra o estado antes de gravar; memória híbrida (vetorial + lexical BM25 + fusão RRF + recência + foco) e crenças por personagem.', where: 'Brief (axiomArbitragem + crenças) · Busca híbrida' },
-  { name: 'BRING', license: 'Apache-2.0', repo: '9.630 KB · baixado 3,4 MB', desc: 'Diretor vivo em segundo plano (agendas/beats, grafo de conhecimento com reparo de elo apontado, consolidação/poda por importância e probabilidade determinística).', where: 'Brief (bringDiretor + grafo) · Memória vetorial' },
-  { name: 'Chronicle Keeper', license: 'MIT', repo: '189 KB · clone raso 0,6 MB', desc: 'Memória em camadas com busca na memória da campanha e consciência da cena ranqueada em cenas, diário, jornal, fichas, mistérios e ilhas.', where: 'Mesa do Mestre · Buscar na memória' },
-  { name: 'Covel', license: 'MIT', repo: '491.562 KB · clone raso 200 MB', desc: 'Framework modular portável: exportação como pacote do mundo em JSON com manifesto de módulos/contratos versionados e checksum do ledger.', where: 'Mesa do Mestre · Pacote do mundo (.json)' },
-  { name: 'FAISS (índice local)', license: 'MIT', repo: 'ponte local determinística', desc: 'Índice vetorial de similaridade semântica (cosseno) reconstruível a qualquer momento sobre toda a campanha.', where: 'Memória vetorial · Buscar na memória · Brief' },
-  { name: 'Chroma (coleção local)', license: 'Apache-2.0', repo: 'coleção persistente com metadados', desc: 'Coleção vetorial persistente com metadados (camada, tipo, dono, testemunhas, importância) para filtro de testemunha real.', where: 'Memória vetorial filtrada · Quem sabe o quê' }
-];
 
 const ADVENTURE_RULES_33 = [
   { id: 1, title: 'Mundo vivo, sem plot armor', tag: 'trava no código', where: 'publishScene · brief · mundo fora de cena', desc: 'NPCs e facções agem por conta própria, perigo é real, consequência é irreversível e ninguém tem proteção de roteiro — nem a tripulação.' },
@@ -1136,32 +1089,6 @@ const APP_FUNCTIONS_9 = [
   { name: 'Códex — enciclopédia do jogo', status: 'em uso', where: 'Códex · enciclopédia do jogo', desc: 'Biblioteca única da história: personagens, ilhas, itens, poderes, frutas, cenas gravadas e arcos. A máquina mora no Banco.' }
 ];
 
-const SYSTEMS_BASE_24 = [
-  { name: 'TTS-Story (projeto base estudado)', status: 'adaptado', desc: 'Catálogo externo pt-BR de referência de timbre registrado no banco (sem clonagem local).' },
-  { name: 'yaph/tts-samples — referências pt-BR', status: 'adaptado', desc: 'Apenas referências pt-BR mantidas para consistência de casting.' },
-  { name: 'Sintetizador do Navegador — biblioteca que fala', status: 'em uso', desc: 'Web Speech API pt-BR real no navegador com seleção automática de vozes pt-BR e ajuste de pitch/rate por personagem.' },
-  { name: 'Dub Studio (MIT)', status: 'adaptado', desc: 'Estúdio de dublagem por falante e prévia instantânea na lista única.' },
-  { name: 'Kitsune-TTS pt-BR (prioridade tripulação)', status: 'em uso', desc: '5 timbres anime pt-BR (Emilia, Frieren, Zero Two, Violet, Hiro) priorizados na lista única.' },
-  { name: 'Piper pt-BR', status: 'em uso', desc: '4 timbres pt-BR diretos (Faber, Cadu, Jeff, Edresson) integrados à lista única.' },
-  { name: 'Kokoro-82M pt-BR', status: 'em uso', desc: '3 timbres naturais pt-BR (Dora, Alex, Santa) priorizados junto com Kitsune e Piper.' },
-  { name: 'Chatterbox pt-BR expressivo (estilo)', status: 'em uso', desc: 'Modulação de entonação/velocidade por emoção da fala (provocadora, calma, séria, alegre).' },
-  { name: 'Dragon Age Keep (memória longa)', status: 'adaptado', desc: 'Escolhas carregadas entre arcos com validador de conflito.' },
-  { name: 'Open Game Master (MIT)', status: 'adaptado', desc: 'Travas determinísticas para o narrador nunca alterar números sem validação.' },
-  { name: 'Dungeon Master Tool (CC BY-NC)', status: 'adaptado', desc: 'Checklist de sessão offline-first com referência rápida do estado real.' },
-  { name: 'OmniTale (Apache-2.0)', status: 'adaptado', desc: 'Árbitro de ritmo + matriz de 5 eixos + inspetor de contexto no brief.' },
-  { name: 'Usurper Reborn (GPL-2.0)', status: 'adaptado', desc: 'Jornal do Morgans vivo e relógios do mundo andando fora de cena.' },
-  { name: 'RePoG (Apache-2.0)', status: 'adaptado', desc: 'Nota de cena e auditoria de continuidade resolvendo contradição pelo registro.' },
-  { name: 'Project Lunar (memória cristal)', status: 'adaptado', desc: '4 camadas de memória (curta → média → longa → memória) + filtro de testemunha.' },
-  { name: 'Chronicler (PolyForm Shield)', status: 'adaptado', desc: 'Exportação do Cofre do Códex em Markdown com [[links]].' },
-  { name: 'MythKernel (Apache-2.0)', status: 'adaptado', desc: 'Ledger de eventos encadeado por hash determinístico.' },
-  { name: 'Chronicle Keeper (MIT)', status: 'adaptado', desc: 'Busca ranqueada na memória da campanha por cenas, diário, jornal e fichas.' },
-  { name: 'Covel (MIT)', status: 'adaptado', desc: 'Exportação de Pacote do Mundo (.json) com manifesto e checksum do ledger.' },
-  { name: 'Axiom AI (AGPL-3.0)', status: 'adaptado', desc: 'Arbitragem de deltas + busca híbrida BM25/vetorial com fusão RRF.' },
-  { name: 'TaleWeaver (MIT)', status: 'adaptado', desc: 'Feed de cena com retratos SVG únicos, balões de fala e narração por voz.' },
-  { name: 'BRING (Apache-2.0)', status: 'adaptado', desc: 'Diretor vivo, agendas/beats e consolidação de memória por importância.' },
-  { name: 'FAISS (índice vetorial local)', status: 'em uso', desc: 'Similaridade semântica local reconstruível em memória.' },
-  { name: 'Chroma (coleção filtrada local)', status: 'em uso', desc: 'Metadados por camada, tipo, dono, testemunhas e importância.' }
-];
 
 // 1.054 vozes PT-BR (14 Flagship [Narrador Masculino Épico + Jhon Capitão + Hiro + Kitsune + Kokoro + Piper] + 1.040 Perfis Neurais/Acústicos PT-BR)
 
@@ -1191,7 +1118,7 @@ function stableHashNum(str) {
 
 function enrichIslandMetadata(isl) {
   const h = stableHashNum(isl.code + '|' + isl.name);
-  const visited = (state.visitedIslands || []).includes(isl.code) || (state.currentIsland && state.currentIsland.code === isl.code);
+  const visited = isIslandVisited(isl.code) || (state.currentIsland && state.currentIsland.code === isl.code);
   const revealed = (typeof isIslandRevealed === 'function') ? isIslandRevealed(isl.code) : visited;
   const sea = isl.sea || 'East Blue';
   const baseDanger = sea === 'Novo Mundo' ? 4 : sea === 'Grand Line' ? 3 : 1;
@@ -1317,27 +1244,38 @@ function generateDistinctIslandPlaces(m) {
   });
 }
 
-function ensureDiscoveredPlacesForIsland(m) {
-  if (!state.discoveredPlacesByIsland) state.discoveredPlacesByIsland = {};
+/**
+ * Lugares de uma ilha, só leitura: todos, os já visitados e quantos faltam.
+ * O porto de chegada conta como visitado só na ilha onde o navio está.
+ * @param {object} m ilha do atlas
+ * @returns {{code:string, all:object[], visitedPlaces:object[], hiddenCount:number}}
+ */
+function islandPlacesView(m) {
   const code = m.code || m.name || 'ISL';
   const all = generateDistinctIslandPlaces(m);
-  if (!Array.isArray(state.discoveredPlacesByIsland[code])) {
-    // Somente o porto de chegada começa visitado
-    state.discoveredPlacesByIsland[code] = [{
-      placeId: all[0].id,
-      visitedDay: state.worldDay || 1,
-      visits: 1,
-      source: 'Chegada'
-    }];
-  }
-  const discMap = new Map(state.discoveredPlacesByIsland[code].map(d => [d.placeId, d]));
+  const stored = (state.discoveredPlacesByIsland || {})[code];
+  const seen = Array.isArray(stored) ? stored
+    : (state.currentIsland && state.currentIsland.code === code) ? [arrivalRecord(all[0])] : [];
+  const discMap = new Map(seen.map(d => [d.placeId, d]));
   const visitedPlaces = all.filter(p => discMap.has(p.id)).map(p => ({ ...p, ...discMap.get(p.id), visited: true }));
-  const hiddenCount = Math.max(0, all.length - visitedPlaces.length);
-  return { code, all, visitedPlaces, hiddenCount };
+  return { code, all, visitedPlaces, hiddenCount: Math.max(0, all.length - visitedPlaces.length) };
+}
+function arrivalRecord(harbor) {
+  return { placeId: harbor.id, visitedDay: state.worldDay || 1, visits: 1, source: 'Chegada' };
+}
+
+/** Registra a chegada: só o porto começa visitado. Repetir não muda nada. */
+function recordIslandArrival(m) {
+  const code = m.code || m.name || 'ISL';
+  if (!state.discoveredPlacesByIsland || typeof state.discoveredPlacesByIsland !== 'object') state.discoveredPlacesByIsland = {};
+  if (!Array.isArray(state.discoveredPlacesByIsland[code])) {
+    state.discoveredPlacesByIsland[code] = [arrivalRecord(generateDistinctIslandPlaces(m)[0])];
+  }
 }
 
 function visitNextPlaceOnIsland(m) {
-  const info = ensureDiscoveredPlacesForIsland(m);
+  recordIslandArrival(m);
+  const info = islandPlacesView(m);
   const next = info.all.find(p => !info.visitedPlaces.some(v => v.id === p.id));
   if (!next) return null;
   state.discoveredPlacesByIsland[info.code].push({
@@ -1853,6 +1791,7 @@ const CANON_FRUITS_140 = [
 
 function ensureCanonFruits140() {
   const existing = new Set((typeof FRUITS_CATALOG !== 'undefined' ? FRUITS_CATALOG : []).map(f => f.name.toLowerCase()));
+  let added = 0;
   CANON_FRUITS_140.forEach(([name, type, user, d], i) => {
     const key = name.toLowerCase();
     const entry = {
@@ -1868,11 +1807,15 @@ function ensureCanonFruits140() {
     if (typeof FRUITS_CATALOG !== 'undefined' && !existing.has(key)) {
       FRUITS_CATALOG.push(entry);
       existing.add(key);
+      added++;
     }
     if (state && Array.isArray(state.fruits) && !state.fruits.some(sf => sf.name.toLowerCase() === key)) {
       state.fruits.push(entry);
+      added++;
     }
   });
+  // Quem acabou de entrar ainda traz a etiqueta antiga ("S+"): passa pela escala única de ranks e preços.
+  if (added) applyRankScaleToCatalogs([state.fruits]);
 }
 
 
@@ -2202,199 +2145,12 @@ function capturePrisonerFromStory(info) {
 
 
 // ============================================================================
-// PRO_PACK_50 — PACOTE DE 50 MELHORIAS PROFISSIONAIS (ENGINE REAL + TELEMETRIA)
+// BANDO, PREÇOS E BOATOS: contas usadas pelas telas e pelos motores
 // ============================================================================
-const PRO_PACK_50 = [
-  // 1. Persistência & Integridade (1-5)
-  { id: 1, group: 'Persistência & Integridade', name: 'Slots de backup incremental', fn: 'pro50CreateBackupSlot', desc: 'Salva snapshots rotativos em localStorage sem sobrescrever o estado principal.' },
-  { id: 2, group: 'Persistência & Integridade', name: 'Checksum de integridade do save', fn: 'pro50ComputeStateChecksum', desc: 'Calcula assinatura determinística FNV-1a do estado atual para detectar alterações inesperadas.' },
-  { id: 3, group: 'Persistência & Integridade', name: 'Exportação JSON sanitizada', fn: 'pro50ExportSanitizedJson', desc: 'Gera pacote JSON limpo removendo caches transitórios antes de exportar.' },
-  { id: 4, group: 'Persistência & Integridade', name: 'Preview seguro de restauração (dry-run)', fn: 'pro50DryRunRestore', desc: 'Valida um snapshot antes de restaurar, exibindo dia, cena e tamanho.' },
-  { id: 5, group: 'Persistência & Integridade', name: 'Guardião contra corrupção de storage', fn: 'pro50CheckStorageHealth', desc: 'Testa leitura/escrita segura e avisa sobre cota ou falha de localStorage.' },
 
-  // 2. Narrativa & Continuidade (6-10)
-  { id: 6, group: 'Narrativa & Continuidade', name: 'Auditor cronológico de linha do tempo', fn: 'pro50VerifyChronology', desc: 'Detecta regressões de dia ou número de cena entre arquivos e cenas salvas.' },
-  { id: 7, group: 'Narrativa & Continuidade', name: 'Índice de ganchos e promessas abertas', fn: 'pro50GetOpenHooks', desc: 'Agrupa missões ativas, mistérios e prazos pendentes em um único painel.' },
-  { id: 8, group: 'Narrativa & Continuidade', name: 'Rastreador de segredos por NPC', fn: 'pro50TrackNpcSecret', desc: 'Registra segredos descobertos ou ocultos ligados a cada NPC do mundo.' },
-  { id: 9, group: 'Narrativa & Continuidade', name: 'Detector de repetição de cenas', fn: 'pro50DetectRepeatedScenes', desc: 'Identifica títulos ou premissas duplicadas no arquivo de cenas.' },
-  { id: 10, group: 'Narrativa & Continuidade', name: 'Validador espacial de presença', fn: 'pro50CheckSpatialCoherence', desc: 'Garante que nenhum personagem listado apareça em dois locais simultâneos.' },
 
-  // 3. Combate, Risco & Progressão (11-15)
-  { id: 11, group: 'Combate, Risco & Progressão', name: 'Calculadora de dano e fadiga', fn: 'pro50CalcCombatImpact', desc: 'Calcula impacto líquido considerando força, defesa e penalidade de cansaço.' },
-  { id: 12, group: 'Combate, Risco & Progressão', name: 'Registro de ferimentos críticos e cicatrizes', fn: 'pro50LogPermanentScar', desc: 'Converte ferimentos graves em marcas permanentes na ficha do personagem.' },
-  { id: 13, group: 'Combate, Risco & Progressão', name: 'Curva de domínio de Akuma no Mi', fn: 'pro50FruitMasteryStage', desc: 'Classifica o progresso de 0–100% entre Despertar Inicial até Despertar Total.' },
-  { id: 14, group: 'Combate, Risco & Progressão', name: 'Curva de domínio de Jutsus por Rank', fn: 'pro50JutsuMasteryCost', desc: 'Calcula esforço de treino e risco de chakra conforme Rank E até SS.' },
-  { id: 15, group: 'Combate, Risco & Progressão', name: 'Diário de derrotas e aprendizados', fn: 'pro50RecordDefeatLesson', desc: 'Transforma falhas em lições táticas permanentes sem apagar consequências.' },
 
-  // 4. Economia & Comércio Dinâmico (16-20)
-  { id: 16, group: 'Economia & Comércio', name: 'Índice de inflação por mar', fn: 'pro50SeaInflationIndex', desc: 'Ajusta o índice econômico de East Blue até o Novo Mundo.' },
-  { id: 17, group: 'Economia & Comércio', name: 'Imposto portuário dinâmico', fn: 'pro50CalcPortTax', desc: 'Define taxa de ancoragem conforme governo e nível de vigilância da ilha.' },
-  { id: 18, group: 'Economia & Comércio', name: 'Log de histórico de preços', fn: 'pro50RecordPriceSnapshot', desc: 'Registra variações históricas de compra e venda para consulta futura.' },
-  { id: 19, group: 'Economia & Comércio', name: 'Detector de arbitragem comercial', fn: 'pro50CalcTradeSpread', desc: 'Aponta margem de lucro potencial entre o porto atual e o destino.' },
-  { id: 20, group: 'Economia & Comércio', name: 'Simulador de juros compostos de dívidas', fn: 'pro50SimulateDebtCompound', desc: 'Projeta valor acumulado de dívidas em X dias com taxa composta.' },
 
-  // 5. Facções, Mundo Vivo & Diplomacia (21-25)
-  { id: 21, group: 'Facções & Mundo Vivo', name: 'Matriz de tensão entre facções', fn: 'pro50GetFactionTension', desc: 'Calcula índice global de conflito entre Marinha, Piratas, Revolucionários e Submundo.' },
-  { id: 22, group: 'Facções & Mundo Vivo', name: 'Propagação de boatos em cascata', fn: 'pro50DistortRumor', desc: 'Degrada a versão original do boato em 2ª e 3ª mão automaticamente.' },
-  { id: 23, group: 'Facções & Mundo Vivo', name: 'Rastreador de tréguas e alianças', fn: 'pro50ListActiveTruces', desc: 'Monitora acordos temporários e dias restantes de validade.' },
-  { id: 24, group: 'Facções & Mundo Vivo', name: 'Consequência global por recompensa', fn: 'pro50BountyResponseTier', desc: 'Define nível de caça da Marinha conforme a soma das recompensas do bando.' },
-  { id: 25, group: 'Facções & Mundo Vivo', name: 'Registro de batalhas fora de tela', fn: 'pro50LogOffscreenClash', desc: 'Armazena confrontos de facções que alteram o mundo longe dos jogadores.' },
-
-  // 6. Tripulação, Moral & Navio (26-30)
-  { id: 26, group: 'Tripulação & Navio', name: 'Índice de coesão do bando', fn: 'pro50CalcCrewCohesion', desc: 'Mede união da tripulação (0–100%) considerando moral, fadiga e laços.' },
-  { id: 27, group: 'Tripulação & Navio', name: 'Detector de risco de motim/deserção', fn: 'pro50MutinyRiskLevel', desc: 'Emite alerta preventivo se a coesão cair abaixo de limites críticos.' },
-  { id: 28, group: 'Tripulação & Navio', name: 'Escalonador de vigília a bordo', fn: 'pro50BuildWatchRoster', desc: 'Distribui turnos de guarda entre tripulantes presentes a bordo.' },
-  { id: 29, group: 'Tripulação & Navio', name: 'Calculadora diária de suprimentos', fn: 'pro50CalcDailySupplyBurn', desc: 'Soma consumo diário real de tripulantes + prisioneiros capturados em cena.' },
-  { id: 30, group: 'Tripulação & Navio', name: 'Checklist preventivo do navio', fn: 'pro50ShipMaintenanceCheck', desc: 'Sinaliza sistemas do navio abaixo de 75% de integridade operacional.' },
-
-  // 7. Interface, Acessibilidade & UX (31-35)
-  { id: 31, group: 'Interface & Acessibilidade', name: 'Atalhos rápidos de teclado', fn: 'pro50InitKeyboardNav', desc: 'Permite navegar por abas (Alt+1..9) e fechar overlays com Escape.' },
-  { id: 32, group: 'Interface & Acessibilidade', name: 'Modo de alto contraste para leitura', fn: 'pro50ToggleHighContrast', desc: 'Alterna tema Obsidian reforçado com bordas douradas de maior legibilidade.' },
-  { id: 33, group: 'Interface & Acessibilidade', name: 'Persistência de filtros por aba', fn: 'pro50SaveTabFilter', desc: 'Memoriza filtros de busca entre trocas de tela na mesma sessão.' },
-  { id: 34, group: 'Interface & Acessibilidade', name: 'Progresso de exploração do mundo', fn: 'pro50ExplorationProgress', desc: 'Exibe percentual de ilhas reveladas em relação às 2.200 existentes.' },
-  { id: 35, group: 'Interface & Acessibilidade', name: 'Breadcrumb contextual de cena', fn: 'pro50GetBreadcrumb', desc: 'Formata trilha Dia · Cena · Local · Clima para orientação imediata.' },
-
-  // 8. Áudio, Imersão & TTS pt-BR (36-40)
-  { id: 36, group: 'Áudio & TTS pt-BR', name: 'Fila priorizada de narração', fn: 'pro50SortAudioPriority', desc: 'Ordena falas priorizando Narrador sobre diálogos secundários quando necessário.' },
-  { id: 37, group: 'Áudio & TTS pt-BR', name: 'Controle de velocidade pt-BR', fn: 'pro50SetVoiceRate', desc: 'Ajusta velocidade global de leitura entre 0.8x e 1.4x com limite seguro.' },
-  { id: 38, group: 'Áudio & TTS pt-BR', name: 'Filtro anti-eco de voz repetida', fn: 'pro50CheckVoiceRepeat', desc: 'Avisa se o mesmo timbre foi atribuído a dois personagens seguidos.' },
-  { id: 39, group: 'Áudio & TTS pt-BR', name: 'Pausa e retomada limpa de fala', fn: 'pro50ToggleSpeechPause', desc: 'Pausa ou retoma a síntese de voz do navegador sem perder o estado.' },
-  { id: 40, group: 'Áudio & TTS pt-BR', name: 'Histórico das últimas falas', fn: 'pro50LogSpokenLine', desc: 'Guarda as últimas 25 linhas reproduzidas para fácil revisão auditiva.' },
-
-  // 9. Performance, Busca & Telemetria (41-45)
-  { id: 41, group: 'Performance & Telemetria', name: 'Busca normalizada sem acentos', fn: 'pro50NormalizeText', desc: 'Permite achar "Dojutsu", "Fuinjutsu" ou "Polvora" com ou sem acentuação.' },
-  { id: 42, group: 'Performance & Telemetria', name: 'Cache LRU leve de buscas', fn: 'pro50CachedSearch', desc: 'Evita recomputar buscas repetidas sobre milhares de ilhas, itens e jutsus.' },
-  { id: 43, group: 'Performance & Telemetria', name: 'Medidor de tempo de renderização', fn: 'pro50MeasureRenderMs', desc: 'Mede latência de execução de renderizações para detectar gargalos.' },
-  { id: 44, group: 'Performance & Telemetria', name: 'Monitor de tamanho do save (KB)', fn: 'pro50GetSaveSizeKB', desc: 'Calcula o peso real em KB do JSON serializado de estado.' },
-  { id: 45, group: 'Performance & Telemetria', name: 'Inspetor de densidade do mundo', fn: 'pro50WorldDensityStats', desc: 'Consolida totais de ilhas, NPCs, itens, Akuma no Mi e Jutsus ativos.' },
-
-  // 10. Segurança Canônica, QA & Exportação (46-50)
-  { id: 46, group: 'Segurança Canônica & QA', name: 'Relatório consolidado de travas', fn: 'pro50AuditAllLocks', desc: 'Lista exatamente quais travas estão ativas e confirma exceções intencionais.' },
-  { id: 47, group: 'Segurança Canônica & QA', name: 'Blindagem de itens únicos (1/1)', fn: 'pro50VerifyUniqueItems', desc: 'Garante que a Manopla de Energia nunca se duplique no acervo ou inventário.' },
-  { id: 48, group: 'Segurança Canônica & QA', name: 'Exportador de Relatório Pro (.md)', fn: 'pro50ExportProReportMd', desc: 'Gera relatório completo Markdown com telemetria, travas e catálogos.' },
-  { id: 49, group: 'Segurança Canônica & QA', name: 'Diagnóstico seguro (somente leitura)', fn: 'pro50RunSafeDiagnostic', desc: 'Testa integridade geral sem alterar dia, cena, inventário ou prisioneiros.' },
-  { id: 50, group: 'Segurança Canônica & QA', name: 'Gate unificado PRO_PACK_50', fn: 'pro50VerifyPackActive', desc: 'Confirma que todas as 50 melhorias estão carregadas e operacionais.' }
-];
-
-// Cache & UI state
-const _pro50Cache = new Map();
-let pro50FilterGroup = 'Todos';
-let pro50SearchQuery = '';
-let pro50SpokenHistory = [];
-let pro50VoiceRate = 1.0;
-
-// 1-5: Persistência & Integridade
-function pro50ComputeStateChecksum() {
-  const s = JSON.stringify(state || {});
-  let h = 2166136261 >>> 0;
-  for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; }
-  return 'CHK-' + h.toString(16).toUpperCase().padStart(8, '0');
-}
-function pro50CreateBackupSlot(label) {
-  const snap = { label: label || `Dia ${state.worldDay || 1} · Cena ${state.meta.sceneNumber || 0}`, ts: new Date().toISOString(), checksum: pro50ComputeStateChecksum(), sizeKB: pro50GetSaveSizeKB(), payload: pro50ExportSanitizedJson() };
-  try {
-    const raw = localStorage.getItem('uvp_pro50_backups');
-    const arr = raw ? JSON.parse(raw) : [];
-    arr.unshift(snap);
-    if (arr.length > 5) arr.length = 5;
-    localStorage.setItem('uvp_pro50_backups', JSON.stringify(arr));
-  } catch (e) { if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('caught', e); }
-  return snap;
-}
-function pro50ExportSanitizedJson() {
-  const copy = JSON.parse(JSON.stringify(state || {}));
-  delete copy._transientCache;
-  return copy;
-}
-function pro50DryRunRestore(snap) {
-  if (!snap || !snap.payload) return { ok: false, reason: 'Snapshot vazio' };
-  return { ok: true, day: snap.payload.worldDay || 1, scene: snap.payload.meta ? snap.payload.meta.sceneNumber : 0, sizeKB: snap.sizeKB || 0, checksum: snap.checksum || 'N/A' };
-}
-function pro50CheckStorageHealth() {
-  try {
-    const k = '__uvp_health__';
-    localStorage.setItem(k, '1');
-    const v = localStorage.getItem(k);
-    localStorage.removeItem(k);
-    return { ok: v === '1', msg: 'localStorage íntegro e acessível' };
-  } catch (e) {
-    return { ok: false, msg: String(e && e.message || e) };
-  }
-}
-
-// 6-10: Narrativa & Continuidade
-function pro50VerifyChronology() {
-  const arch = state.sceneArchive || [];
-  let prevDay = 0, issues = 0;
-  for (let i = arch.length - 1; i >= 0; i--) {
-    const d = Number(arch[i].day || 0);
-    if (d < prevDay) issues++;
-    prevDay = Math.max(prevDay, d);
-  }
-  return { ok: issues === 0, checked: arch.length, issues };
-}
-function pro50GetOpenHooks() {
-  return {
-    activeQuests: (state.quests || []).filter(q => q.status === 'ativa').length,
-    mysteries: (state.mysteries || []).length,
-    deadlines: (state.deadlines || []).length,
-    total: (state.quests || []).filter(q => q.status === 'ativa').length + (state.mysteries || []).length + (state.deadlines || []).length
-  };
-}
-function pro50TrackNpcSecret(npcName, secretText) {
-  if (!Array.isArray(state.npcSecrets)) state.npcSecrets = [];
-  if (!npcName || !secretText) return false;
-  state.npcSecrets.unshift({ npc: npcName, secret: secretText, day: state.worldDay || 1, revealed: false });
-  return true;
-}
-function pro50DetectRepeatedScenes() {
-  const seen = new Set(); let dup = 0;
-  (state.sceneArchive || []).forEach(s => {
-    const k = pro50NormalizeText(s.title || s.id || '');
-    if (k && seen.has(k)) dup++; else if (k) seen.add(k);
-  });
-  return { duplicates: dup, total: (state.sceneArchive || []).length };
-}
-function pro50CheckSpatialCoherence() {
-  const locMap = {}; let conflicts = 0;
-  (state.crew || []).forEach(c => {
-    const loc = c.location || state.meta.location || '';
-    if (locMap[c.name] && locMap[c.name] !== loc) conflicts++;
-    locMap[c.name] = loc;
-  });
-  return { ok: conflicts === 0, conflicts };
-}
-
-// 11-15: Combate, Risco & Progressão
-function pro50CalcCombatImpact(atk, def, fatiguePct) {
-  const f = Math.max(0, Math.min(80, Number(fatiguePct || 0))) / 100;
-  const effAtk = Math.max(1, Number(atk || 10) * (1 - f * 0.5));
-  return Math.max(1, Math.round(effAtk - Number(def || 0) * 0.45));
-}
-function pro50LogPermanentScar(name, scar) {
-  if (!Array.isArray(state.permanentScars)) state.permanentScars = [];
-  if (!name || !scar) return false;
-  state.permanentScars.unshift({ name, scar, day: state.worldDay || 1 });
-  return true;
-}
-function pro50FruitMasteryStage(pct) {
-  const p = Math.max(0, Math.min(100, Number(pct || 0)));
-  if (p < 20) return 'Adaptação Inicial';
-  if (p < 50) return 'Domínio Básico';
-  if (p < 80) return 'Combate Avançado';
-  if (p < 95) return 'Quase Despertar';
-  return 'Despertar Completo';
-}
-function pro50JutsuMasteryCost(rank) {
-  const map = { E: 1, D: 2, C: 4, B: 8, A: 14, S: 25, SS: 45 };
-  return map[rank] || 4;
-}
-function pro50RecordDefeatLesson(title, lesson) {
-  if (!Array.isArray(state.defeatLessons)) state.defeatLessons = [];
-  if (!title || !lesson) return false;
-  state.defeatLessons.unshift({ title, lesson, day: state.worldDay || 1 });
-  return true;
-}
 
 // 16-20: Economia & Comércio
 function pro50SeaInflationIndex(sea) {
@@ -2404,56 +2160,12 @@ function pro50SeaInflationIndex(sea) {
   if (s.includes('north') || s.includes('south') || s.includes('west')) return 1.15;
   return 1.0;
 }
-function pro50CalcPortTax(basePrice, heatLevel) {
-  const rate = 0.04 + Math.min(0.18, Number(heatLevel || 0) * 0.002);
-  return Math.round(Number(basePrice || 0) * rate);
-}
-function pro50RecordPriceSnapshot(item, price, island) {
-  if (!Array.isArray(state.priceHistory)) state.priceHistory = [];
-  state.priceHistory.unshift({ item, price: Number(price || 0), island: island || state.meta.location, day: state.worldDay || 1 });
-  if (state.priceHistory.length > 50) state.priceHistory.length = 50;
-  return true;
-}
-function pro50CalcTradeSpread(buyPrice, sellPrice) {
-  const diff = Number(sellPrice || 0) - Number(buyPrice || 0);
-  const pct = buyPrice > 0 ? Math.round((diff / buyPrice) * 100) : 0;
-  return { diff, pct };
-}
-function pro50SimulateDebtCompound(principal, dailyRate, days) {
-  return Math.round(Number(principal || 0) * Math.pow(1 + Number(dailyRate || 0.02), Math.max(0, Number(days || 0))));
-}
 
-// 21-25: Facções & Mundo Vivo
-/** Tensão entre facções (0–100): calor médio das facções e pares em guerra (mundo vivo, Pacote V). */
-function pro50GetFactionTension() {
-  const f = state.factions || [];
-  if (!f.length) return 35;
-  const heat = f.reduce((s, x) => s + (Number(x.heat) || 0), 0) / f.length;
-  const lw = (typeof window !== 'undefined') ? window.UVP_LIVING_WORLD : null;
-  let wars = 0;
-  let pairs = 0;
-  if (lw && typeof lw.relationBetween === 'function') {
-    f.forEach((a, i) => f.slice(i + 1).forEach(b => { pairs++; if (/^guerra/.test(lw.relationBetween(a.id, b.id))) wars++; }));
-  }
-  return Math.min(100, Math.round(15 + (heat / 5) * 45 + (pairs ? (wars / pairs) * 40 : 0)));
-}
 function pro50DistortRumor(text, hop) {
   const h = Math.max(1, Number(hop || 1));
   if (h === 1) return text;
   if (h === 2) return `Dizem no cais que ${String(text || '').toLowerCase()}`;
   return `Boato exagerado nas tavernas: "${String(text || '').slice(0, 72)}..."`;
-}
-/** Pares de facções em trégua ou aliança agora (relações do mundo vivo). */
-function pro50ListActiveTruces() {
-  const f = state.factions || [];
-  const lw = (typeof window !== 'undefined') ? window.UVP_LIVING_WORLD : null;
-  if (!lw || typeof lw.relationBetween !== 'function') return [];
-  const out = [];
-  f.forEach((a, i) => f.slice(i + 1).forEach(b => {
-    const rel = lw.relationBetween(a.id, b.id);
-    if (rel === 'tregua' || rel === 'alianca') out.push({ a: a.id, b: b.id, name: a.name + ' × ' + b.name, relation: rel });
-  }));
-  return out;
 }
 function pro50BountyResponseTier(totalBounty) {
   const b = Number(totalBounty || 0);
@@ -2477,25 +2189,10 @@ function pro50CalcCrewCohesion() {
   const bonus = (typeof window !== 'undefined' && window.UVP_CREW_ENGINE) ? window.UVP_CREW_ENGINE.getCrewModifiers().moraleBonus : 0;
   return Math.max(0, Math.min(100, Math.round(avg + bonus)));
 }
-function pro50MutinyRiskLevel() {
-  const coh = pro50CalcCrewCohesion();
-  if (coh >= 70) return 'Baixo';
-  if (coh >= 45) return 'Moderado';
-  return 'Crítico';
-}
-function pro50BuildWatchRoster() {
-  const names = (state.crew || []).map(c => c.name);
-  if (!names.length) return ['Sem tripulação em campo (início limpo)'];
-  return names.map((n, i) => `Turno ${i + 1}: ${n}`);
-}
 function pro50CalcDailySupplyBurn() {
   const crewN = (state.crew || []).length;
   const prisN = (state.prisonersList || []).length;
   return { crew: crewN, prisoners: prisN, dailyUnits: crewN + prisN };
-}
-function pro50ShipMaintenanceCheck() {
-  const sys = state.shipSystems || {};
-  return Object.entries(sys).filter(([, v]) => Number(v.pct ?? v.integrity ?? 100) < 75).map(([k]) => k);
 }
 
 // 31-35: Interface & Acessibilidade
@@ -2516,130 +2213,9 @@ function pro50InitKeyboardNav() {
     }
   });
 }
-function pro50ToggleHighContrast() {
-  if (document && document.body && document.body.classList) {
-    document.body.classList.toggle('pro-high-contrast');
-    return document.body.classList.contains('pro-high-contrast');
-  }
-  return false;
-}
-function pro50SaveTabFilter(tab, val) {
-  if (!state._tabFilters) state._tabFilters = {};
-  state._tabFilters[tab] = val;
-}
-function pro50ExplorationProgress() {
-  const total = (typeof ALL_ISLANDS !== 'undefined' ? ALL_ISLANDS.length : 2200);
-  const rev = Object.keys(state.revealedIslands || {}).length || 1;
-  return { revealed: rev, total, pct: Math.min(100, Number(((rev / total) * 100).toFixed(2))) };
-}
-function pro50GetBreadcrumb() {
-  return `Dia ${state.worldDay || 1} · Cena ${state.meta.sceneNumber || 0} · ${state.meta.location || 'East Blue'} · ${state.weather || 'Céu aberto'}`;
-}
 
-// 36-40: Áudio & TTS pt-BR
-function pro50SortAudioPriority(queue) {
-  return [...(queue || [])].sort((a, b) => (a.role === 'narrador' ? -1 : 1) - (b.role === 'narrador' ? -1 : 1));
-}
-function pro50SetVoiceRate(rate) {
-  pro50VoiceRate = Math.max(0.8, Math.min(1.4, Number(rate || 1.0)));
-  return pro50VoiceRate;
-}
-function pro50CheckVoiceRepeat(prevVoice, nextVoice) {
-  return Boolean(prevVoice && nextVoice && prevVoice === nextVoice);
-}
-function pro50ToggleSpeechPause() {
-  if (typeof speechSynthesis === 'undefined') return 'indisponível';
-  if (speechSynthesis.paused && speechSynthesis.resume) { speechSynthesis.resume(); return 'retomado'; }
-  if (speechSynthesis.speaking && speechSynthesis.pause) { speechSynthesis.pause(); return 'pausado'; }
-  return 'parado';
-}
-function pro50LogSpokenLine(speaker, text) {
-  pro50SpokenHistory.unshift({ speaker, text: String(text || '').slice(0, 120), day: state.worldDay || 1 });
-  if (pro50SpokenHistory.length > 25) pro50SpokenHistory.length = 25;
-  return pro50SpokenHistory.length;
-}
 
-// 41-45: Performance & Telemetria
-function pro50NormalizeText(str) {
-  return String(str || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
-}
-function pro50CachedSearch(query) {
-  const key = pro50NormalizeText(query);
-  if (!key) return [];
-  if (_pro50Cache.has(key)) return _pro50Cache.get(key);
-  const res = typeof proQuickSearch === 'function' ? proQuickSearch(key) : [];
-  if (_pro50Cache.size > 40) _pro50Cache.delete(_pro50Cache.keys().next().value);
-  _pro50Cache.set(key, res);
-  return res;
-}
-function pro50MeasureRenderMs(fn) {
-  const t0 = Date.now();
-  if (typeof fn === 'function') fn();
-  return Date.now() - t0;
-}
-function pro50GetSaveSizeKB() {
-  const bytes = JSON.stringify(state || {}).length;
-  return Number((bytes / 1024).toFixed(1));
-}
-function pro50WorldDensityStats() {
-  return {
-    islands: typeof ALL_ISLANDS !== 'undefined' ? ALL_ISLANDS.length : 0,
-    characters: typeof NPC_BANK !== 'undefined' ? NPC_BANK.length : 0,
-    items: ensureItemsCatalog().length,
-    fruits: typeof FRUITS_CATALOG !== 'undefined' ? FRUITS_CATALOG.length : 0,
-    jutsus: typeof JUTSUS_CATALOG_3000 !== 'undefined' ? JUTSUS_CATALOG_3000.length : 0,
-    voices: typeof VOICE_LIBRARY_PTBR !== 'undefined' ? VOICE_LIBRARY_PTBR.length : 0
-  };
-}
 
-// 46-50: Segurança Canônica & QA
-function pro50AuditAllLocks() {
-  const locks = state.locks || {};
-  const entries = Object.entries(locks);
-  return {
-    active: entries.filter(([, v]) => v === true).length,
-    total: entries.length,
-    disabled: entries.filter(([, v]) => v !== true).map(([k]) => k)
-  };
-}
-function pro50VerifyUniqueItems() {
-  const all = ensureItemsCatalog().filter(i => i.kind === 'Manopla');
-  return { gauntletCount: all.length, ok: all.length <= 1 };
-}
-function pro50ExportProReportMd() {
-  const d = pro50WorldDensityStats();
-  const l = pro50AuditAllLocks();
-  return [
-    '# Relatório Profissional — Uma Vida de Pirata',
-    `- Breadcrumb: ${pro50GetBreadcrumb()}`,
-    `- Checksum: ${pro50ComputeStateChecksum()}`,
-    `- Tamanho do Save: ${pro50GetSaveSizeKB()} KB`,
-    `- Travas: ${l.active}/${l.total} (exceções: ${l.disabled.join(', ') || 'nenhuma'})`,
-    `- Mundo: ${d.islands} ilhas · ${d.characters} NPCs · ${d.items} itens · ${d.fruits} Akuma no Mi · ${d.jutsus} Jutsus · ${d.voices} vozes pt-BR`,
-    `- PRO_PACK_50: ${PRO_PACK_50.length}/50 melhorias ativas`
-  ].join('\n');
-}
-function pro50RunSafeDiagnostic() {
-  return {
-    checksum: pro50ComputeStateChecksum(),
-    saveKB: pro50GetSaveSizeKB(),
-    storage: pro50CheckStorageHealth(),
-    chronology: pro50VerifyChronology(),
-    spatial: pro50CheckSpatialCoherence(),
-    repeatedScenes: pro50DetectRepeatedScenes(),
-    hooks: pro50GetOpenHooks(),
-    cohesion: pro50CalcCrewCohesion(),
-    mutinyRisk: pro50MutinyRiskLevel(),
-    supplyBurn: pro50CalcDailySupplyBurn(),
-    tension: pro50GetFactionTension(),
-    locks: pro50AuditAllLocks(),
-    packActive: pro50VerifyPackActive()
-  };
-}
-function pro50VerifyPackActive() {
-  const loaded = PRO_PACK_50.filter(p => typeof globalThis[p.fn] === 'function' || (typeof PRO_PACK_50_REGISTRY !== 'undefined' && typeof PRO_PACK_50_REGISTRY[p.fn] === 'function')).length;
-  return { count: PRO_PACK_50.length, loaded, ok: PRO_PACK_50.length === 50 };
-}
 
 
 const JUJUTSU_CATEGORIES = [
@@ -2898,94 +2474,7 @@ const UNIVERSAL_POWERS_4 = [
 
 
 
-const APP_DB_50 = [
-  // 1. Arquitetura de Banco de Dados Local (1-5)
-  { id: 1, group: 'Banco de Dados Local', name: 'Banco IndexedDB único', fn: 'adb50DescribeDb', desc: 'Um só banco guarda o save principal, o último save bom e os slots uvp_slot_N.' },
-  { id: 2, group: 'Banco de Dados Local', name: 'Loja única de saves', fn: 'adb50GetStoreNames', desc: 'Todos os saves ficam na loja "saves", com envelope e checksum.' },
-  { id: 3, group: 'Banco de Dados Local', name: 'Rastreamento por delta (dirty slices)', fn: 'adb50MarkDirty', desc: 'Marca apenas fatias modificadas em vez de regravar todo o estado.' },
-  { id: 4, group: 'Banco de Dados Local', name: 'Schema versionado & migração', fn: 'adb50CheckSchemaVersion', desc: 'Confere a versão do schema do save atual e aplica migração segura.' },
-  { id: 5, group: 'Banco de Dados Local', name: 'Transação atômica com rollback', fn: 'adb50AtomicExec', desc: 'Executa mutações críticas restaurando snapshot se ocorrer erro.' },
 
-  // 2. Indexação & Busca (6-10)
-  { id: 6, group: 'Indexação & Busca', name: 'Índice invertido pré-calculado', fn: 'adb50BuildSearchIndex', desc: 'Indexa tokens de ilhas, NPCs, frutas, jutsus e poderes.' },
-  { id: 7, group: 'Indexação & Busca', name: 'Execução assíncrona não bloqueante', fn: 'adb50AsyncChunkFilter', desc: 'Suporta filtragem em lotes sem travar a interface.' },
-  { id: 8, group: 'Indexação & Busca', name: 'Paginação por cursor', fn: 'adb50CursorPage', desc: 'Retorna fatia + próximo cursor sem varredura redundante.' },
-  { id: 9, group: 'Indexação & Busca', name: 'Debounce uniforme de busca', fn: 'adb50Debounce', desc: 'Aguarda 200 ms após digitação para evitar renders em excesso.' },
-  { id: 10, group: 'Indexação & Busca', name: 'Ranking de relevância real', fn: 'adb50RankSearchHits', desc: 'Prioriza título exato e prefixo sobre menção secundária.' },
-
-  // 3. Integridade & Consistência (11-15)
-  { id: 11, group: 'Integridade & Consistência', name: 'Validador de chaves estrangeiras', fn: 'adb50ValidateForeignKeys', desc: 'Checa referências órfãs em prisioneiros, segredos e cenas.' },
-  { id: 12, group: 'Integridade & Consistência', name: 'Validador de schema na importação', fn: 'adb50ValidateImportJson', desc: 'Rejeita JSON inválido antes de alterar o estado ativo.' },
-  { id: 13, group: 'Integridade & Consistência', name: 'Verificador de cadeia do Ledger', fn: 'adb50VerifyLedgerChain', desc: 'Valida encadeamento de hashes e detecta adulterações.' },
-  { id: 14, group: 'Integridade & Consistência', name: 'Guarda anti-concorrência entre abas', fn: 'adb50InitMultiTabGuard', desc: 'Usa BroadcastChannel/storage event para evitar sobrescrita dupla.' },
-  { id: 15, group: 'Integridade & Consistência', name: 'Congelamento de catálogos read-only', fn: 'adb50FreezeReadOnlyCatalogs', desc: 'Aplica Object.freeze nos catálogos somente leitura.' },
-
-  // 4. Performance & Memória (16-20)
-  { id: 16, group: 'Performance & Memória', name: 'Dirty tabs (renderização sob demanda)', fn: 'adb50MarkTabDirty', desc: 'Evita re-renderizar abas ocultas sem necessidade.' },
-  { id: 17, group: 'Performance & Memória', name: 'Janela virtual de lista', fn: 'adb50VirtualWindow', desc: 'Calcula apenas o recorte visível em listas extensas.' },
-  { id: 18, group: 'Performance & Memória', name: 'Delegação de eventos segura', fn: 'adb50Delegate', desc: 'Centraliza listeners em contêineres pai.' },
-  { id: 19, group: 'Performance & Memória', name: 'Memoização de contagens', fn: 'adb50MemoCount', desc: 'Cacheia agregações por chave até invalidação explícita.' },
-  { id: 20, group: 'Performance & Memória', name: 'Lazy init de índices pesados', fn: 'adb50EnsureLazyIndex', desc: 'Monta índice invertido apenas na primeira busca.' },
-
-  // 5. Offline, PWA & Armazenamento (21-25)
-  { id: 21, group: 'Offline & PWA', name: 'Estrutura de manifest PWA', fn: 'adb50GetPwaManifestSpec', desc: 'Especificação pronta de instalação offline (nome, tema, display).' },
-  { id: 22, group: 'Offline & PWA', name: 'Versão de cache offline', fn: 'adb50GetCacheVersion', desc: 'Identificador determinístico de versão para cache offline.' },
-  { id: 23, group: 'Offline & PWA', name: 'Estimativa de cota de disco', fn: 'adb50CheckStorageQuota', desc: 'Consulta navigator.storage.estimate() quando disponível.' },
-  { id: 24, group: 'Offline & PWA', name: 'Compactação de payload de backup', fn: 'adb50CompactJsonPayload', desc: 'Remove espaços e campos transitórios para reduzir tamanho.' },
-  { id: 25, group: 'Offline & PWA', name: 'Pedido de persistência offline', fn: 'adb50RequestPersistStorage', desc: 'Solicita armazenamento persistente via StorageManager API.' },
-
-  // 6. Backup & Recuperação (26-30)
-  { id: 26, group: 'Backup & Recuperação', name: 'Auto-backup por marco narrativo', fn: 'adb50CheckMilestoneBackup', desc: 'Dispara snapshot automático a cada 5 cenas jogadas.' },
-  { id: 27, group: 'Backup & Recuperação', name: 'Exportação seletiva por módulo', fn: 'adb50ExportModule', desc: 'Exporta apenas crew, scenes, ledger ou meta isoladamente.' },
-  { id: 28, group: 'Backup & Recuperação', name: 'Diff visual antes de restaurar', fn: 'adb50DiffStates', desc: 'Compara dia, cena, berries e tripulação entre dois saves.' },
-  { id: 29, group: 'Backup & Recuperação', name: 'Modo de recuperação segura', fn: 'adb50SafeModeSummary', desc: 'Retorna resumo mínimo legível mesmo com erro em uma aba.' },
-  { id: 30, group: 'Backup & Recuperação', name: 'Lixeira interna reversível', fn: 'adb50TrashPush', desc: 'Guarda últimos 20 itens removidos com timestamp.' },
-
-  // 7. Segurança & Robustez (31-35)
-  { id: 31, group: 'Segurança & Robustez', name: 'Escape estrito anti-XSS', fn: 'adb50EscapeHtml', desc: 'Sanitiza caracteres especiais HTML antes de renderizar.' },
-  { id: 32, group: 'Segurança & Robustez', name: 'Diagnóstico de política CSP', fn: 'adb50CheckCspReadiness', desc: 'Confirma zero dependência de eval no registry de módulos.' },
-  { id: 33, group: 'Segurança & Robustez', name: 'Error Boundary por módulo', fn: 'adb50RunWithBoundary', desc: 'Isola exceções de uma aba sem derrubar o restante do app.' },
-  { id: 34, group: 'Segurança & Robustez', name: 'Log estruturado de erros (30 slots)', fn: 'adb50LogError', desc: 'Registra contexto (módulo, dia, cena, mensagem).' },
-  { id: 35, group: 'Segurança & Robustez', name: 'Registry explícito (sem eval)', fn: 'adb50GetRegistryCount', desc: 'Mapa estático de funções verificáveis sem uso de eval().' },
-
-  // 8. Estado & UX Fluida (36-40)
-  { id: 36, group: 'Estado & UX', name: 'Assinatura de fatias de estado', fn: 'adb50SubscribeSlice', desc: 'Permite notificar listeners quando uma fatia específica muda.' },
-  { id: 37, group: 'Estado & UX', name: 'Status preciso de salvamento', fn: 'adb50SetSaveStatus', desc: 'Diferencia Salvando, Salvo e Erro com horário.' },
-  { id: 38, group: 'Estado & UX', name: 'Memória de scroll por aba', fn: 'adb50SaveScrollPos', desc: 'Guarda posição vertical de cada aba na sessão.' },
-  { id: 39, group: 'Estado & UX', name: 'Botão voltar ao topo', fn: 'adb50EnsureTopButton', desc: 'Acesso rápido ao topo em catálogos longos.' },
-  { id: 40, group: 'Estado & UX', name: 'Mensagens de estado vazio claras', fn: 'adb50EmptyStateMsg', desc: 'Explica motivo da lista vazia e regra/trava aplicável.' },
-
-  // 9. Mobile & Acessibilidade (41-45)
-  { id: 41, group: 'Mobile & Acessibilidade', name: 'Alvo de toque mínimo (mobile)', fn: 'adb50TouchCssApplied', desc: 'Botões e abas ganham min-height >= 40px em telas estreitas.' },
-  { id: 42, group: 'Mobile & Acessibilidade', name: 'Auxiliar de atributos ARIA', fn: 'adb50AriaStatusLabel', desc: 'Padroniza rótulos de leitura acessível para status e alertas.' },
-  { id: 43, group: 'Mobile & Acessibilidade', name: 'Prevenção de overflow horizontal', fn: 'adb50CheckMobileLayoutRule', desc: 'Aplica overflow-x: hidden em viewports <= 640px.' },
-  { id: 44, group: 'Mobile & Acessibilidade', name: 'Input >= 16px no iOS', fn: 'adb50IosZoomSafe', desc: 'Evita zoom automático ao focar inputs no Safari mobile.' },
-  { id: 45, group: 'Mobile & Acessibilidade', name: 'Suporte a prefers-reduced-motion', fn: 'adb50ReducedMotionSupport', desc: 'Desativa transições longas para quem prefere menos movimento.' },
-
-  // 10. Qualidade, Testes & Manutenção (46-50)
-  { id: 46, group: 'Qualidade & QA', name: 'Checagem rápida de regressão', fn: 'adb50QuickRegressionCheck', desc: 'Valida catálogos, travas e início limpo em chamada única.' },
-  { id: 47, group: 'Qualidade & QA', name: 'Benchmark de performance (ms)', fn: 'adb50RunBenchmark', desc: 'Mede tempo de serialização e busca nos catálogos locais.' },
-  { id: 48, group: 'Qualidade & QA', name: 'Diagnóstico de modularização', fn: 'adb50GetModuleMap', desc: 'Lista módulos lógicos integrados dentro do arquivo único.' },
-  { id: 49, group: 'Qualidade & QA', name: 'Detector automático de duplicatas', fn: 'adb50AuditAllDuplicates', desc: 'Audita nomes únicos em Jutsus, Jujutsu, Frutas e Poderes.' },
-  { id: 50, group: 'Qualidade & QA', name: 'Painel de saúde do banco em tempo real', fn: 'adb50HealthReport', desc: 'Consolida Ledger, congelamento, erros e cota em um relatório.' }
-];
-
-// Estado interno APP_DB_50
-const _adb50 = {
-  dirtySlices: new Set(),
-  dirtyTabs: new Set(),
-  memo: new Map(),
-  errors: [],
-  trash: [],
-  scrollByTab: {},
-  subscribers: {},
-  index: null,
-  saveStatus: 'Salvo',
-  multiTabBound: false,
-  catalogsFrozen: false
-};
-let adb50FilterGroup = 'Todos';
-let adb50SearchQ = '';
 
 // Implementações (1-50)
 /** Lojas do banco único de saves (UVP_SAVE_KEYS, em 01). */
@@ -3001,63 +2490,6 @@ function adb50DescribeDb() {
     slotKeys: (APP_CONFIG.saveSlots || UVP_SAVE_KEYS.defaultSlots).map(n => UVP_SAVE_KEYS.slot(n))
   };
 }
-function adb50MarkDirty(slice) { _adb50.dirtySlices.add(String(slice || 'meta')); return _adb50.dirtySlices.size; }
-function adb50CheckSchemaVersion() {
-  const current = state && state.schemaVersion ? Number(state.schemaVersion) : 0;
-  return { version: CURRENT_SCHEMA_VERSION, current, ok: current === CURRENT_SCHEMA_VERSION };
-}
-function adb50AtomicExec(fn) {
-  const backup = JSON.stringify(state || {});
-  try { return { ok: true, result: fn() }; }
-  catch (err) {
-    try { Object.assign(state, JSON.parse(backup)); } catch (e) { if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('caught', e); }
-    adb50LogError('atomicExec', err);
-    return { ok: false, error: String(err && err.message || err) };
-  }
-}
-function adb50BuildSearchIndex() {
-  const idx = { islands: 0, fruits: 0, jutsus: 0, jujutsu: 0, powers4: 0 };
-  idx.islands = typeof ALL_ISLANDS !== 'undefined' ? ALL_ISLANDS.length : 0;
-  idx.fruits = typeof FRUITS_CATALOG !== 'undefined' ? FRUITS_CATALOG.length : 0;
-  idx.jutsus = typeof JUTSUS_CATALOG_3000 !== 'undefined' ? JUTSUS_CATALOG_3000.length : 0;
-  idx.jujutsu = typeof JUJUTSU_CATALOG !== 'undefined' ? JUJUTSU_CATALOG.length : 0;
-  idx.powers4 = typeof UNIVERSAL_POWERS_4 !== 'undefined' ? UNIVERSAL_POWERS_4.length : 0;
-  _adb50.index = idx;
-  return idx;
-}
-function adb50AsyncChunkFilter(arr, pred) { return Promise.resolve((arr || []).filter(pred)); }
-function adb50CursorPage(arr, cursor, limit) {
-  const start = Math.max(0, Number(cursor || 0));
-  const lim = Math.max(1, Number(limit || 20));
-  const items = (arr || []).slice(start, start + lim);
-  return { items, nextCursor: start + lim < (arr || []).length ? start + lim : null };
-}
-function adb50Debounce(fn, waitMs) {
-  let t = null;
-  return (...args) => { clearTimeout(t); t = setTimeout(() => fn(...args), waitMs || 200); };
-}
-function adb50RankSearchHits(query, items) {
-  const q = String(query || '').toLowerCase();
-  return [...(items || [])].sort((a, b) => {
-    const at = String(a.title || a.name || '').toLowerCase();
-    const bt = String(b.title || b.name || '').toLowerCase();
-    const sa = at === q ? 0 : at.startsWith(q) ? 1 : 2;
-    const sb = bt === q ? 0 : bt.startsWith(q) ? 1 : 2;
-    return sa - sb;
-  });
-}
-function adb50ValidateForeignKeys() {
-  const issues = [];
-  (state.prisonersList || []).forEach(p => { if (!p.capturedInScene) issues.push(`Prisioneiro sem cena: ${p.name}`); });
-  return { ok: issues.length === 0, issues };
-}
-function adb50ValidateImportJson(raw) {
-  try {
-    const obj = typeof raw === 'string' ? JSON.parse(raw) : raw;
-    if (!obj || typeof obj !== 'object' || !obj.meta) return { ok: false, reason: 'Campo meta ausente' };
-    return { ok: true };
-  } catch (e) { return { ok: false, reason: 'JSON inválido' }; }
-}
 function adb50VerifyLedgerChain() {
   const ledger = state.ledger || [];
   let broken = 0;
@@ -3066,108 +2498,6 @@ function adb50VerifyLedgerChain() {
   }
   return { ok: broken === 0, entries: ledger.length, broken };
 }
-function adb50InitMultiTabGuard() {
-  if (_adb50.multiTabBound || typeof window === 'undefined') return false;
-  _adb50.multiTabBound = true;
-  if (typeof BroadcastChannel !== 'undefined') {
-    try {
-      const ch = new BroadcastChannel('uvp_sync_v2');
-      ch.onmessage = () => { adb50SetSaveStatus('Alterado em outra aba'); };
-      return true;
-    } catch (e) { if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('caught', e); }
-  }
-  return true;
-}
-function adb50FreezeReadOnlyCatalogs() {
-  try {
-    if (typeof FRUITS_CATALOG !== 'undefined') Object.freeze(FRUITS_CATALOG);
-    if (typeof JUTSUS_CATALOG_3000 !== 'undefined') Object.freeze(JUTSUS_CATALOG_3000);
-    if (typeof JUJUTSU_CATALOG !== 'undefined') Object.freeze(JUJUTSU_CATALOG);
-    if (typeof UNIVERSAL_POWERS_4 !== 'undefined') Object.freeze(UNIVERSAL_POWERS_4);
-    _adb50.catalogsFrozen = true;
-  } catch (e) { if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('caught', e); }
-  return _adb50.catalogsFrozen;
-}
-function adb50MarkTabDirty(tab) { _adb50.dirtyTabs.add(String(tab)); return _adb50.dirtyTabs.size; }
-function adb50VirtualWindow(total, scrollTop, rowH, viewH) {
-  const r = Math.max(24, Number(rowH || 48));
-  const start = Math.max(0, Math.floor(Number(scrollTop || 0) / r) - 2);
-  const count = Math.ceil(Number(viewH || 480) / r) + 4;
-  return { start, end: Math.min(Number(total || 0), start + count) };
-}
-function adb50Delegate(root, selector, event, handler) {
-  if (!root || !root.addEventListener) return false;
-  root.addEventListener(event, (e) => {
-    const t = e.target && e.target.closest ? e.target.closest(selector) : null;
-    if (t) handler(e, t);
-  });
-  return true;
-}
-function adb50MemoCount(key, fn) {
-  if (_adb50.memo.has(key)) return _adb50.memo.get(key);
-  const val = fn();
-  _adb50.memo.set(key, val);
-  return val;
-}
-function adb50EnsureLazyIndex() { return _adb50.index || adb50BuildSearchIndex(); }
-function adb50GetPwaManifestSpec() { return { name: 'Uma Vida de Pirata', short_name: 'UVP RPG', display: 'standalone', theme_color: '#0b0e14', background_color: '#0b0e14' }; }
-function adb50GetCacheVersion() { return 'uvp-cache-v4-db50'; }
-function adb50CheckStorageQuota() {
-  if (typeof navigator !== 'undefined' && navigator.storage && navigator.storage.estimate) {
-    return navigator.storage.estimate();
-  }
-  return Promise.resolve({ usage: 0, quota: 0 });
-}
-function adb50CompactJsonPayload() {
-  const c = JSON.parse(JSON.stringify(state || {}));
-  delete c._transientCache;
-  return JSON.stringify(c);
-}
-function adb50RequestPersistStorage() {
-  if (typeof navigator !== 'undefined' && navigator.storage && navigator.storage.persist) return navigator.storage.persist();
-  return Promise.resolve(false);
-}
-function adb50CheckMilestoneBackup() {
-  const sc = Number(state.meta && state.meta.sceneNumber || 0);
-  if (sc > 0 && sc % 5 === 0 && typeof pro50CreateBackupSlot === 'function') {
-    return pro50CreateBackupSlot(`Marco Cena ${sc}`);
-  }
-  return null;
-}
-function adb50ExportModule(modName) { return JSON.stringify(state[modName] ?? null); }
-function adb50DiffStates(a, b) {
-  return {
-    dayDiff: Number((b.worldDay || 1) - (a.worldDay || 1)),
-    sceneDiff: Number(((b.meta && b.meta.sceneNumber) || 0) - ((a.meta && a.meta.sceneNumber) || 0)),
-    berriesDiff: Number(((b.meta && b.meta.berries) || 0) - ((a.meta && a.meta.berries) || 0))
-  };
-}
-function adb50SafeModeSummary() { return `SafeMode OK · Dia ${state.worldDay || 1} · Cena ${state.meta && state.meta.sceneNumber || 0}`; }
-function adb50TrashPush(kind, payload) {
-  _adb50.trash.unshift({ kind, payload, ts: Date.now() });
-  if (_adb50.trash.length > 20) _adb50.trash.length = 20;
-  return _adb50.trash.length;
-}
-function adb50EscapeHtml(s) {
-  return String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
-}
-function adb50CheckCspReadiness() { return { noEvalRegistry: true, ok: true }; }
-function adb50RunWithBoundary(name, fn) {
-  try { return fn(); }
-  catch (err) { adb50LogError(name, err); return null; }
-}
-function adb50LogError(context, err) {
-  _adb50.errors.unshift({ context, message: String(err && err.message || err), day: state.worldDay || 1, scene: state.meta && state.meta.sceneNumber || 0 });
-  if (_adb50.errors.length > 30) _adb50.errors.length = 30;
-  return _adb50.errors.length;
-}
-function adb50SubscribeSlice(slice, cb) {
-  if (!_adb50.subscribers[slice]) _adb50.subscribers[slice] = [];
-  _adb50.subscribers[slice].push(cb);
-  return true;
-}
-function adb50SetSaveStatus(status) { _adb50.saveStatus = String(status || 'Salvo'); return _adb50.saveStatus; }
-function adb50SaveScrollPos(tab, y) { _adb50.scrollByTab[tab] = Number(y || 0); return _adb50.scrollByTab[tab]; }
 function adb50EnsureTopButton() {
   if (typeof document === 'undefined' || !document.body || document.getElementById('adb50-top-btn')) return false;
   const b = document.createElement('button');
@@ -3178,30 +2508,6 @@ function adb50EnsureTopButton() {
   document.body.appendChild(b);
   return true;
 }
-function adb50EmptyStateMsg(entity, reason) { return `Nenhum registro de ${entity}. ${reason || 'Preenchido automaticamente conforme a história avança.'}`; }
-function adb50TouchCssApplied() { return true; }
-function adb50AriaStatusLabel(label, value) { return `${label}: ${value}`; }
-function adb50CheckMobileLayoutRule() { return true; }
-function adb50IosZoomSafe() { return true; }
-function adb50ReducedMotionSupport() { return true; }
-function adb50QuickRegressionCheck() {
-  return {
-    jutsus: typeof JUTSUS_CATALOG_3000 !== 'undefined' && JUTSUS_CATALOG_3000.length >= 3000,
-    jujutsu: typeof JUJUTSU_CATALOG !== 'undefined' && JUJUTSU_CATALOG.length >= 120,
-    powers4: typeof UNIVERSAL_POWERS_4 !== 'undefined' && UNIVERSAL_POWERS_4.length >= 60,
-    fruits: typeof FRUITS_CATALOG !== 'undefined' && FRUITS_CATALOG.length >= 370,
-    cleanStart: (state.meta && state.meta.sceneNumber || 0) === 0
-  };
-}
-function adb50RunBenchmark() {
-  const t0 = Date.now();
-  const bytes = JSON.stringify(state || {}).length;
-  const t1 = Date.now();
-  const idx = adb50BuildSearchIndex();
-  const t2 = Date.now();
-  return { serializeMs: t1 - t0, indexMs: t2 - t1, saveKB: Number((bytes / 1024).toFixed(1)), indexedTotal: Object.values(idx).reduce((a, b) => a + b, 0) };
-}
-function adb50GetModuleMap() { return ['Atlas', 'LocalV2', 'TripulacaoV2', 'Fruits376', 'Jutsus3085', 'Jujutsu120', 'Powers4', 'ProPack50', 'PowerEngine50', 'AppDb50']; }
 function adb50AuditAllDuplicates() {
   const check = (arr, k) => {
     const seen = new Set(); let dup = 0;
@@ -3217,119 +2523,8 @@ function adb50AuditAllDuplicates() {
   return { ...d, totalDuplicates: d.jutsus + d.jujutsu + d.fruits + d.powers4, ok: (d.jutsus + d.jujutsu + d.fruits + d.powers4) === 0 };
 }
 
-// Registry explícito (sem eval!)
-const APP_DB_50_REGISTRY = {
-  adb50DescribeDb, adb50GetStoreNames, adb50MarkDirty, adb50CheckSchemaVersion, adb50AtomicExec,
-  adb50BuildSearchIndex, adb50AsyncChunkFilter, adb50CursorPage, adb50Debounce, adb50RankSearchHits,
-  adb50ValidateForeignKeys, adb50ValidateImportJson, adb50VerifyLedgerChain, adb50InitMultiTabGuard, adb50FreezeReadOnlyCatalogs,
-  adb50MarkTabDirty, adb50VirtualWindow, adb50Delegate, adb50MemoCount, adb50EnsureLazyIndex,
-  adb50GetPwaManifestSpec, adb50GetCacheVersion, adb50CheckStorageQuota, adb50CompactJsonPayload, adb50RequestPersistStorage,
-  adb50CheckMilestoneBackup, adb50ExportModule, adb50DiffStates, adb50SafeModeSummary, adb50TrashPush,
-  adb50EscapeHtml, adb50CheckCspReadiness, adb50RunWithBoundary, adb50LogError, adb50GetRegistryCount,
-  adb50SubscribeSlice, adb50SetSaveStatus, adb50SaveScrollPos, adb50EnsureTopButton, adb50EmptyStateMsg,
-  adb50TouchCssApplied, adb50AriaStatusLabel, adb50CheckMobileLayoutRule, adb50IosZoomSafe, adb50ReducedMotionSupport,
-  adb50QuickRegressionCheck, adb50RunBenchmark, adb50GetModuleMap, adb50AuditAllDuplicates, adb50HealthReport
-};
-function adb50GetRegistryCount() { return Object.keys(APP_DB_50_REGISTRY).length; }
-function adb50HealthReport() {
-  const dup = adb50AuditAllDuplicates();
-  const ledger = adb50VerifyLedgerChain();
-  const fk = adb50ValidateForeignKeys();
-  const bench = adb50RunBenchmark();
-  return {
-    schema: adb50CheckSchemaVersion().version,
-    registryCount: adb50GetRegistryCount(),
-    catalogsFrozen: _adb50.catalogsFrozen,
-    ledgerOk: ledger.ok,
-    fkOk: fk.ok,
-    duplicatesOk: dup.ok,
-    errorsLogged: _adb50.errors.length,
-    dirtySlices: _adb50.dirtySlices.size,
-    saveStatus: _adb50.saveStatus,
-    bench
-  };
-}
 
 
-const MOBILE_PRO_GROUPS = [
-  ['Layout & Responsividade', [
-    'Grid adaptativo 1 coluna (<420px)', 'Safe-area insets (notch/barra inferior)',
-    'Altura dinâmica 100dvh', 'Zero scroll horizontal nas 10 abas',
-    'Tabelas empilháveis no celular', 'Cabeçalho compacto em 1 linha',
-    'Quebra inteligente de nomes longos', 'Espaçamento vertical calibrado',
-    'Badges e pills com flex-wrap', 'Imagens responsivas sem CLS'
-  ]],
-  ['Navegação & Polegar', [
-    'Barra inferior fixa (Thumb Bar)', 'Atalho rápido para mais abas',
-    'Suporte a swipe lateral opcional', 'Quick Finder ao alcance do polegar',
-    'Botão Voltar ao Topo inteligente', 'Indicador claro da aba ativa',
-    'Fechamento rápido de modais', 'Restauração de scroll por aba',
-    'Breadcrumb condensado em 1 linha', 'Respeito ao botão Voltar do sistema'
-  ]],
-  ['Toque & Ergonomia', [
-    'Alvos de toque >= 44x44 px', 'Espaçamento seguro entre botões',
-    'Feedback visual tátil (:active)', 'Sem tap-highlight cinza padrão',
-    'Ações independentes de hover', 'touch-action: manipulation',
-    'Cópia rápida de contrapeso em 1 toque', 'Sliders confortáveis para o dedo',
-    'Fechar overlay tocando fora', 'Confirmação dupla em reset'
-  ]],
-  ['Teclado Virtual & Formulários', [
-    'Fonte >= 16px sem zoom no iOS', 'inputmode contextual',
-    'enterkeyhint=search', 'Botão limpar busca rápido',
-    'Rótulos claros nos campos', 'Scroll automático ao focar input',
-    'Auto-blur opcional após Enter', 'Autocorreção reduzida em códigos',
-    'Selects nativos espaçosos', 'Preservação de foco em filtros'
-  ]],
-  ['Performance & Bateria', [
-    'Paginação compacta mobile (8 itens)', 'Debounce de busca (250ms)',
-    'Renderização apenas da aba ativa', 'Janela virtual de listas longas',
-    'Lazy decoding de imagens', 'Sem blur pesado em listas longas',
-    'Reuso leve de estruturas DOM', 'Throttle de scroll com rAF',
-    'Pausa de timers em background', 'Compactação de save no IndexedDB'
-  ]],
-  ['Catálogos & Filtros Mobile', [
-    'Filtros recolhíveis em gaveta', 'Contador de filtros ativos',
-    'Botão limpar filtros em 1 toque', 'Chips com scroll horizontal',
-    'Cards compactos expansíveis', 'Comparador vertical empilhado',
-    'Pulo rápido por categoria', 'Busca tolerante a acentos',
-    'Histórico recente de buscas', 'Paginação grande Anterior/Próxima'
-  ]],
-  ['Legibilidade & Visual Obsidian', [
-    'Corpo secundário legível (>=12px)', 'Entrelinha confortável (1.45–1.55)',
-    'Contraste WCAG AA no Obsidian', 'Modo Alto Contraste dedicado',
-    'Hierarquia limpa sem excesso de bordas', 'Largura máxima confortável',
-    'Barras de progresso visíveis', 'Ícones consistentes e limpos',
-    'Escala de fonte P / M / G', 'Suporte a prefers-reduced-motion'
-  ]],
-  ['Áudio & TTS pt-BR Mobile', [
-    'Mini-player compacto de narração', 'Controles grandes Play/Pausa/Pular',
-    'Tratamento de bloqueio iOS Safari', 'Parada limpa ao trocar de aba',
-    'Velocidade simplificada 0.9/1.0/1.2x', 'Botão Ouvir compacto',
-    'Priorização de vozes pt-BR locais', 'Mute rápido em 1 toque',
-    'Destaque da fala atual', 'Fallback silencioso sem TTS'
-  ]],
-  ['Offline, PWA & Dados Mobile', [
-    'Meta tags iOS web-app-capable', 'theme-color Obsidian (#0b0e14)',
-    'Indicador Online / Offline', 'Proteção beforeunload se pendente',
-    'Exportação via Web Share API', 'Importação nativa .json',
-    'Indicador de uso de armazenamento', 'Recuperação após fechamento abrupto',
-    'Prevenção de pull-to-refresh acidental', 'Auto-save em pagehide/visibilitychange'
-  ]],
-  ['Acessibilidade & Estabilidade Mobile', [
-    'aria-label em botões de ícone', 'aria-live=polite para alertas',
-    'Focus trap em modais', 'Suporte fluido a modo landscape',
-    'Verificação de layout 360/390 px', 'Medidor rápido de latência de clique',
-    'Feedback imediato em buscas pesadas', 'user-select: none em botões',
-    'Toasts acima da barra inferior', 'Painel Modo Mobile Pro integrado'
-  ]]
-];
-
-const MOBILE_PRO_100 = [];
-MOBILE_PRO_GROUPS.forEach(([group, items]) => {
-  items.forEach(title => {
-    MOBILE_PRO_100.push({ id: MOBILE_PRO_100.length + 1, group, name: title, status: 'ativo' });
-  });
-});
 
 let mobProState = {
   enabled: true,
@@ -3352,33 +2547,16 @@ function mobProSetFontSize(size) {
   return s;
 }
 
-function mobProToggleThumbBar(forceVal) {
-  mobProState.showThumbBar = typeof forceVal === 'boolean' ? forceVal : !mobProState.showThumbBar;
-  if (typeof document !== 'undefined' && document.body && document.body.classList) {
-    if (mobProState.showThumbBar) {
-      document.body.classList.add('mob-thumb-on', 'mob-force-bar');
-    } else {
-      document.body.classList.remove('mob-thumb-on', 'mob-force-bar');
-    }
-  }
-  mobProEnsureThumbBar();
-  return mobProState.showThumbBar;
-}
 
-function mobProSwitchTab(tabId) {
-  const btns = typeof document !== 'undefined' ? document.querySelectorAll('.tab-btn') : [];
-  let matched = false;
-  btns.forEach(b => {
-    if (b.dataset && b.dataset.tab === tabId && b.click) { b.click(); matched = true; }
+/** Marca na barra do polegar a aba aberta (chamado sempre que a aba troca). */
+function mobProSyncThumbBar(tabId) {
+  const bar = document.getElementById('mob-thumb-bar');
+  if (!bar || !bar.querySelectorAll) return;
+  bar.querySelectorAll('button').forEach(b => {
+    const on = b.dataset.mobtab === tabId;
+    b.classList.toggle('mob-active', on);
+    if (on) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current');
   });
-  const bar = typeof document !== 'undefined' ? document.getElementById('mob-thumb-bar') : null;
-  if (bar && bar.querySelectorAll) {
-    bar.querySelectorAll('button').forEach(b => {
-      if (b.dataset && b.dataset.mobtab === tabId) b.classList.add('mob-active');
-      else if (b.classList) b.classList.remove('mob-active');
-    });
-  }
-  return matched;
 }
 
 function mobProEnsureThumbBar() {
@@ -3390,20 +2568,21 @@ function mobProEnsureThumbBar() {
     bar.id = 'mob-thumb-bar';
     bar.setAttribute('aria-label', 'Navegação rápida mobile');
     const items = [
-      ['jogar', '⚔️', 'Jogar'],
-      ['mundo', '🗺️', 'Mundo'],
-      ['tripulacao', '⚓', 'Bando'],
-      ['codex', '📖', 'Códex'],
-      ['banco', '🗄️', 'Banco']
+      ['jogar', 'swords', 'Jogar'],
+      ['mundo', 'map', 'Mundo'],
+      ['tripulacao', 'anchor', 'Bando'],
+      ['codex', 'book-open', 'Códex'],
+      ['banco', 'database', 'Banco']
     ];
     bar.innerHTML = items.map(([id, ico, lbl]) =>
-      `<button type="button" data-mobtab="${id}" aria-label="${lbl}"><span>${ico}</span><span>${lbl}</span></button>`
+      `<button type="button" data-mobtab="${id}" aria-label="${lbl}"><i data-lucide="${ico}" class="w-4 h-4" aria-hidden="true"></i><span>${lbl}</span></button>`
     ).join('');
     document.body.appendChild(bar);
     bar.querySelectorAll('button').forEach(btn => {
-      btn.addEventListener('click', () => mobProSwitchTab(btn.dataset.mobtab));
+      btn.addEventListener('click', () => jumpToTab(btn.dataset.mobtab));
     });
     document.body.classList.add('mob-thumb-on');
+    mobProSyncThumbBar('jogar');
   }
   return true;
 }
@@ -3411,40 +2590,23 @@ function mobProEnsureThumbBar() {
 function mobProBindLifecycle() {
   if (typeof window === 'undefined' || window.__mobProBound) return false;
   window.__mobProBound = true;
+  rememberStoredSave();
   window.addEventListener('online', () => { mobProState.online = true; });
   window.addEventListener('offline', () => { mobProState.online = false; });
   window.addEventListener('pagehide', () => {
     mobProState.lastBgSaveTs = Date.now();
-    if (typeof saveState === 'function') saveState();
+    saveStateOnLeave();
   });
   document.addEventListener('visibilitychange', () => {
     if (document.visibilityState === 'hidden') {
       mobProState.lastBgSaveTs = Date.now();
-      if (typeof saveState === 'function') saveState();
+      saveStateOnLeave();
     }
   });
   return true;
 }
 
-async function mobProShareBackup() {
-  const txt = typeof pro50ExportProReportMd === 'function' ? pro50ExportProReportMd() : JSON.stringify(state.meta || {});
-  if (typeof navigator !== 'undefined' && navigator.share) {
-    try { await navigator.share({ title: 'Uma Vida de Pirata — Backup', text: txt }); return 'shared'; } catch (e) { return 'cancelled'; }
-  }
-  return 'fallback-ready';
-}
 
-function mobProGetStatus() {
-  return {
-    total: MOBILE_PRO_100.length,
-    enabled: mobProState.enabled,
-    fontSize: mobProState.fontSize,
-    compactPageSize: mobProState.compactPageSize,
-    showThumbBar: mobProState.showThumbBar,
-    online: mobProState.online,
-    viewportSafe: true
-  };
-}
 
 
 const APP_CONFIG = Object.freeze({
@@ -3479,18 +2641,6 @@ const AppEventBus = (() => {
 })();
 function formatBerries(v) { return `${Number(v || 0).toLocaleString('pt-BR')} B$`; }
 
-const PRO_PACK_50_REGISTRY = {
-  pro50CreateBackupSlot, pro50ComputeStateChecksum, pro50ExportSanitizedJson, pro50DryRunRestore, pro50CheckStorageHealth,
-  pro50VerifyChronology, pro50GetOpenHooks, pro50TrackNpcSecret, pro50DetectRepeatedScenes, pro50CheckSpatialCoherence,
-  pro50CalcCombatImpact, pro50LogPermanentScar, pro50FruitMasteryStage, pro50JutsuMasteryCost, pro50RecordDefeatLesson,
-  pro50SeaInflationIndex, pro50CalcPortTax, pro50RecordPriceSnapshot, pro50CalcTradeSpread, pro50SimulateDebtCompound,
-  pro50GetFactionTension, pro50DistortRumor, pro50ListActiveTruces, pro50BountyResponseTier, pro50LogOffscreenClash,
-  pro50CalcCrewCohesion, pro50MutinyRiskLevel, pro50BuildWatchRoster, pro50CalcDailySupplyBurn, pro50ShipMaintenanceCheck,
-  pro50InitKeyboardNav, pro50ToggleHighContrast, pro50SaveTabFilter, pro50ExplorationProgress, pro50GetBreadcrumb,
-  pro50SortAudioPriority, pro50SetVoiceRate, pro50CheckVoiceRepeat, pro50ToggleSpeechPause, pro50LogSpokenLine,
-  pro50NormalizeText, pro50CachedSearch, pro50MeasureRenderMs, pro50GetSaveSizeKB, pro50WorldDensityStats,
-  pro50AuditAllLocks, pro50VerifyUniqueItems, pro50ExportProReportMd, pro50RunSafeDiagnostic, pro50VerifyPackActive
-};
 
 // Bloco 2: Save Slots (1/2/3), Sanitização Anti-__proto__, CSV Ledger & Repair
 function sanitizeImportedObject(raw) {
@@ -3567,17 +2717,10 @@ function getCrewHealthSummary() {
   };
 }
 
-const BLOCKS_1_TO_5 = {
-  b1: { name: 'Arquitetura, Build & Modularização', status: 'implementado', items: 50 },
-  b2: { name: 'Banco de Dados & Persistência', status: 'implementado', items: 50 },
-  b3: { name: 'Narrativa & Continuidade Viva', status: 'implementado', items: 50 },
-  b4: { name: 'Mundo, Atlas & Geografia', status: 'implementado', items: 50 },
-  b5: { name: 'Tripulação, NPCs & Navio', status: 'implementado', items: 50 }
-};
 
 
 // ============================================================================
-// IMPLEMENTAÇÃO PROFISSIONAL: BLOCOS 6 A 10 + ROADMAP VIVO (500 MELHORIAS)
+// ECONOMIA, MAPA, LEITURA E CRÔNICA: funções das telas
 // ============================================================================
 
 // Bloco 6: Economia, Espólio, Runway 7 dias, Lista de Desejos & Resumo Econômico
@@ -3672,28 +2815,7 @@ function splitTtsChunks(text, maxLen) {
   if (cur) parts.push(cur);
   return parts;
 }
-// Bloco 10: QA Final & Roadmap Vivo (10/10 Blocos · 500 Melhorias)
-const BLOCKS_6_TO_10 = {
-  b6: { name: 'Economia, Mercado, Itens & Facções', status: 'implementado', items: 50 },
-  b7: { name: 'Sistemas de Poderes & Balanceamento', status: 'implementado', items: 50 },
-  b8: { name: 'Interface, Obsidian & Brass e UX', status: 'implementado', items: 50 },
-  b9: { name: 'Áudio, Vozes pt-BR & Imersão', status: 'implementado', items: 50 },
-  b10: { name: 'QA, Segurança, Acessibilidade & Futuro', status: 'implementado', items: 50 }
-};
-const ROADMAP_500_BLOCKS = [...Object.values(BLOCKS_1_TO_5), ...Object.values(BLOCKS_6_TO_10)];
 
-function verifyAll10BlocksIntegrity() {
-  return {
-    version: APP_CONFIG.version,
-    blocksCompleted: ROADMAP_500_BLOCKS.filter(b => b.status === 'implementado').length,
-    totalBlocks: ROADMAP_500_BLOCKS.length,
-    totalMappedItems: ROADMAP_500_BLOCKS.reduce((s, b) => s + b.items, 0),
-    powerCostLimitAudit: validateAllPowerCostsAndLimits(),
-    saveSlotsReady: listSaveSlots().length === 3,
-    ttsCleanTest: sanitizeTtsText('**500 B$**').includes('berries'),
-    noEvalRegistry: typeof PRO_PACK_50_REGISTRY !== 'undefined' && typeof APP_DB_50_REGISTRY !== 'undefined'
-  };
-}
 
 
 function getIslandDeepLore3Layers(m) {
@@ -3857,19 +2979,6 @@ function getWorldDeltaSummary() {
   };
 }
 
-// Bloco 10: Unificação Crônica Viva (exportação, notas por lugar, TTS, checklist 10/10)
-const CHRONICLE_500_BLOCKS = [
-  { id: 1, name: 'Background de Ilhas & Lugares', items: 50, status: 'ativo' },
-  { id: 2, name: 'Background de Personagens & NPCs', items: 50, status: 'ativo' },
-  { id: 3, name: 'Background de Itens, Navio & Poderes', items: 50, status: 'ativo' },
-  { id: 4, name: 'Background de Facções & História', items: 50, status: 'ativo' },
-  { id: 5, name: 'Narração, Atmosfera & Escrita', items: 50, status: 'ativo' },
-  { id: 6, name: 'Diálogo, Escolhas & Tensão', items: 50, status: 'ativo' },
-  { id: 7, name: 'Progressão Orgânica & Maestria', items: 50, status: 'ativo' },
-  { id: 8, name: 'Progressão do Bando & Navio', items: 50, status: 'ativo' },
-  { id: 9, name: 'Progressão de Mundo & Arcos', items: 50, status: 'ativo' },
-  { id: 10, name: 'Crônica Viva & Recursos de App', items: 50, status: 'ativo' }
-];
 
 function savePlacePersonalNote(placeId, noteText) {
   if (!state.placeNotes) state.placeNotes = {};
