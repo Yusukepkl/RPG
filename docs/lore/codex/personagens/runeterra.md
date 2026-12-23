@@ -8,783 +8,783 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 
 ## RUN-CAM-aatrox — Aatrox
 `mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: SSS · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES`
-**Papel:** A Espada Darkin em Errantes e Reinos Antigos.
-**Aparência:** Figura marcante de Errantes e Reinos Antigos: armadura vermelha e cinza com asas partidas e espada colossal pulsante.
+**Papel:** Guerreiro antigo preso dentro de uma lâmina amaldiçoada que consome corpos para tentar encerrar a própria existência nos campos de batalha.
+**Aparência:** Gigante de couraça vermelha rachada como carne viva, duas asas rasgadas nas costas e um espadão serrilhado que pulsa como coração doente.
 **Ilha:** Campos de Batalha Darkin
 **Facção:** Darkin
 **Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
 **Laços:** Ligações diretas com Errantes e Reinos Antigos, aliados de Darkin e rivais do mar de Novo Mundo.
-**Voz:** Jeito: Frases cortantes cheias de presságio; sorri sem mostrar calor. (tom de Errantes e Reinos Antigos) Gesto: Observa o porto como quem conta nomes numa tábua.
+**Voz:** Trovejante e amargo, alterna desdém teatral com fúria seca sobre batalhas que nunca acabam. Arrasta a ponta da lâmina na pedra até tirar faísca antes de responder.
 **Fonte:** lol-ddragon/16.24.1/Aatrox
-- "Toda lanterna acaba apagando. Só precisa escolher quem segura o pavio."
-- "O medo é mais pesado que âncora de ferro — e afunda bem mais rápido."
+- "Traz teu melhor aço pra mesa. Se quebrar no primeiro choque, nem perde tempo dizendo teu nome."
+- "Cais, império ou navio — tudo vira cinza molhada quando o ferro acorda com fome."
 
 ## RUN-CAM-ahri — Ahri
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: S · sistema: fator_mutante · coleção: RUNETERRA_CAMPEOES`
-**Papel:** A Raposa de Nove Caudas em Ionia.
-**Aparência:** Figura marcante de Ionia: nove caudas claras, orelhas de raposa e orbe azulado flutuando entre as palmas.
+**Papel:** Viajante vastaya que percorre ilhas e florestas de Ionia juntando lembranças de sua linhagem perdida enquanto segura a própria sede de memórias alheias.
+**Aparência:** Mulher esguia de orelhas pontudas, nove caudas brancas fofas que varrem o chão e uma esfera azul-clara girando leve entre os dedos.
 **Ilha:** Florestas Vastaya de Ionia
 **Facção:** Independente (Ionia)
 **Escola e sistema:** Linhagem Vastaya (`fator_mutante`)
 **Laços:** Ligações diretas com Ionia, aliados de Independente (Ionia) e rivais do mar de Grand Line.
-**Voz:** Jeito: Voz firme e curta; trata ameaça como detalhe técnico. (tom de Ionia) Gesto: Confere a trava da bainha sem abaixar o olhar.
+**Voz:** Melodiosa e atenta, muda de tom brincalhão para cautela afiada quando alguém pergunta pelo passado. Passa a ponta dos dedos na esfera azul como quem mede a febre do ar.
 **Fonte:** lol-ddragon/16.24.1/Ahri
-- "Uma brecha basta. Não me dê duas."
-- "Silêncio custa barato perto do preço de um erro em público."
+- "Me conta o que você viu naquela enseada, mas guarda os segredos que ainda doem."
+- "Se a tua tripulação tentar cercar minha trilha, vai voltar pro barco lembrando só da ressaca."
 
 ## RUN-CAM-akali — Akali
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: chakra · coleção: RUNETERRA_CAMPEOES`
-**Papel:** A Assassina Renegada em Ionia.
-**Aparência:** Figura marcante de Ionia: capuz verde escuro, máscara de pano e kunai curta girando nos dedos.
+**Papel:** Ex-discípula da Ordem Kinkou que largou os rituais lentos do templo para caçar sozinha quem ameaça as aldeias costeiras de Ionia.
+**Aparência:** Jovem ágil de cabelo preso em coque alto, máscara de pano verde-escuro no rosto, costas tatuadas com dragão e uma foice curta amarrada à corrente.
 **Ilha:** Templo Kinkou
 **Facção:** Dissidente Kinkou
 **Escola e sistema:** Ordem Kinkou (`chakra`)
 **Laços:** Ligações diretas com Ionia, aliados de Dissidente Kinkou e rivais do mar de Grand Line.
-**Voz:** Jeito: Frases secas, quase sussurradas; nunca gasta duas palavras. (tom de Ionia) Gesto: Mantém a mão calma junto ao cabo oculto.
+**Voz:** Rápida, direta e sem paciência para sermão de mestre velho. Gira a kunai no dedo indicador e já escolhe a janela mais alta por onde vai sair.
 **Fonte:** lol-ddragon/16.24.1/Akali
-- "Quem fala alto demais avisa o alvo antes de o passo chegar."
-- "Não é ódio — é trabalho feito limpo antes do amanhecer."
+- "Enquanto os anciões discutem equilíbrio, o navio invasor já descarregou metade da pólvora no cais."
+- "Fica atrás da fumaça e não atrapalha o corte. Eu resolvo antes do sino bater."
 
 ## RUN-CAM-akshan — Akshan
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: A · sistema: mana · coleção: RUNETERRA_CAMPEOES`
-**Papel:** O Sentinela Rebelde em Shurima.
-**Aparência:** Figura marcante de Shurima: porte firme e trajes típicos da região.
+**Papel:** Sentinela fora do protocolo que atravessa portos de Shurima cobrando dívidas de sangue com gancho, sorrisos largos e uma pistola antiga que desfaz mortes recentes.
+**Aparência:** Homem bronzeado de cabelo comprido solto, colete aberto de couro claro, corda de gancho enrolada no antebraço e pistola dourada pesada presa na cintura.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Independente (Shurima)
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
 **Laços:** Ligações diretas com Shurima, aliados de Independente (Shurima) e rivais do mar de Grand Line.
-**Voz:** Jeito: Frases enxutas; mede distância e vento no meio da conversa. (tom de Shurima) Gesto: Aperta um olho como quem calcula a mira.
+**Voz:** Tagarela, charmoso e cheio de ironia leve, fala como se toda emboscada fosse um favor pessoal. Balança o gancho no dedo e pisca antes de saltar do telhado.
 **Fonte:** lol-ddragon/16.24.1/Akshan
-- "Um passo à esquerda e a pólvora decide antes da espada sair."
-- "Cuida do olho e da munição seca. O resto é conversa fiada."
+- "Calma, capitão — roubei a corda do teu mastro só porque o telhado daqui era mais alto."
+- "Me aponta quem matou teu contramestre hoje cedo que eu ainda devolvo ele pro convés."
 
 ## RUN-CAM-alistar — Alistar
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
-**Papel:** O Minotauro em Errantes e Reinos Antigos.
-**Aparência:** Figura marcante de Errantes e Reinos Antigos: porte enorme, chifres grossos e manoplas gastas de ferro.
+**Papel:** Minotauro liberto das arenas de Noxus que hoje defende prisioneiros e povos sem abrigo contra qualquer corrente ou senhor de guerra.
+**Aparência:** Corpo maciço de pele roxo-escura coberta de cicatrizes de ferro, chifres grossos lascados nas pontas e manoplas pesadas com elos partidos nos pulsos.
 **Ilha:** Arena dos Desafiantes (Noxus)
 **Facção:** Minotauro livre
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Ligações diretas com Errantes e Reinos Antigos, aliados de Minotauro livre e rivais do mar de Grand Line.
-**Voz:** Jeito: Frases calorosas e objetivas; anima o cais até na chuva fria. (tom de Errantes e Reinos Antigos) Gesto: Apoia a mão larga no ombro como âncora.
+**Voz:** Grave e calmo, usa poucas palavras firmes que soam como aviso antes de uma cabeçada. Bate os nós dos dedos no peito e firma os cascos no chão.
 **Fonte:** lol-ddragon/16.24.1/Alistar
-- "Respira fundo e segura a corda comigo. A onda passa antes do medo."
-- "Proteger dá mais trabalho que derrubar, mas deixa sono bem mais limpo."
+- "Quem abre jaula ganha meu ombro; quem traz corrente nova não sai andando deste cais."
+- "Tua briga com o império é problema teu, mas não encosta em ninguém que já tá amarrado."
 
 ## RUN-CAM-ambessa — Ambessa
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Matriarca da Guerra em Noxus.
-**Aparência:** Figura marcante de Noxus: porte firme e trajes típicos da região.
+**Papel:** Comandante noxiana experiente que negocia aço, alianças e sangue frio pelos portos para manter sua casa no topo das guerras.
+**Aparência:** Mulher alta e musculosa de tranças grisalhas presas para trás, cicatriz funda na bochecha, ombreiras de ferro escuro e duas lâminas curvas encaixadas nos antebraços.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Independente (Noxus)
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Ligações diretas com Noxus, aliados de Independente (Noxus) e rivais do mar de Grand Line.
-**Voz:** Jeito: Frases secas, quase sussurradas; nunca gasta duas palavras. (tom de Noxus) Gesto: Mantém a mão calma junto ao cabo oculto.
+**Voz:** Seca, autoritária e medida, trata cada conversa como avaliação de quem merece sobreviver. Cruza os punhos armados e mede a postura do interlocutor dos pés à cabeça.
 **Fonte:** lol-ddragon/16.24.1/Ambessa
-- "Quem fala alto demais avisa o alvo antes de o passo chegar."
-- "Não é ódio — é trabalho feito limpo antes do amanhecer."
+- "Piedade não paga soldo nem segura muralha. Mostra o que teu bando aguenta perder hoje."
+- "Se quiser passagem livre pelo meu estreito, traz prova de força e deixa as desculpas na água."
 
 ## RUN-CAM-amumu — Amumu
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: A · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES`
-**Papel:** A Múmia Triste em Shurima.
-**Aparência:** Figura marcante de Shurima: estatura pequena enfaixada de linho velho com olhos verdes chorosos.
+**Papel:** Garoto amaldiçoado das tumbas de Shurima que vaga de cais em cais procurando uma única companhia que sobreviva ao próprio toque.
+**Aparência:** Figura miúda enrolada dos pés à cabeça em faixas de linho esverdeado rasgado, com dois olhos grandes brilhando úmidos entre as dobras.
 **Ilha:** Túmulo dos Imperadores
 **Facção:** Solitário de Shurima
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
 **Laços:** Ligações diretas com Shurima, aliados de Solitário de Shurima e rivais do mar de Grand Line.
-**Voz:** Jeito: Voz arrastada e fria; fala de cinza, fome ou dívida que não morre. (tom de Shurima) Gesto: Deixa o ar em volta esfriar antes de falar.
+**Voz:** Baixinho e hesitante, pede desculpa antes mesmo de terminar a frase. Enrola a ponta solta de uma atadura nos dedos e dá um passo para trás quando alguém se aproxima.
 **Fonte:** lol-ddragon/16.24.1/Amumu
-- "Tua pressa tem gosto velho. O que você teme já caminha atrás do leme."
-- "Nada fica inteiro por muito tempo onde o silêncio resolve ficar."
+- "Não precisa chegar perto, tá? A gente pode conversar cada um num lado do trapiche."
+- "Toda vez que acho alguém pra dividir o fogo, a areia esfria e eu acordo sozinho de novo."
 
 ## RUN-CAM-anivia — Anivia
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: SS · sistema: mana · coleção: RUNETERRA_CAMPEOES`
-**Papel:** A Criofênix em Freljord.
-**Aparência:** Figura marcante de Freljord: grande ave de penas de gelo translúcido que não derretem.
+**Papel:** Ave imortal de gelo que renasce em ciclos longos para proteger as montanhas e passagens marítimas de Freljord contra a ruína do frio cego.
+**Aparência:** Grande ave de envergadura larga, penas feitas de gelo cristalino azulado que nunca pingam e cauda longa que deixa geada fina por onde passa.
 **Ilha:** Abismo dos Lamentos
 **Facção:** Semideusa de Freljord
 **Escola e sistema:** Gelo Verdadeiro e Semideuses (`mana`)
 **Laços:** Ligações diretas com Freljord, aliados de Semideusa de Freljord e rivais do mar de North Blue.
-**Voz:** Jeito: Fala expressiva e curiosa; pula do detalhe ao todo. (tom de Freljord) Gesto: Aproxima o rosto como quem lê uma marca rara.
+**Voz:** Serena e distante, fala no ritmo lento de quem lembra invernos antigos sem pressa humana. Abre as asas devagar, fazendo flocos finos rodopiarem no convés.
 **Fonte:** lol-ddragon/16.24.1/Anivia
-- "Deixa eu ver de perto — raro achar energia que ainda cheira a mar novo."
-- "Se o feitiço falhar, recua três passos e não encosta na pedra."
+- "O gelo avisa antes de fechar o canal. Só encalha quem teima em navegar sem escutar o vento."
+- "Já vi três portos caírem nessa baía; se quiser durar até o degelo, divide a lenha com o vizinho."
 
 ## RUN-CAM-annie — Annie
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: A · sistema: mana · coleção: RUNETERRA_CAMPEOES`
-**Papel:** A Criança Sombria em Errantes e Reinos Antigos.
-**Aparência:** Figura marcante de Errantes e Reinos Antigos: garota pequena de vestido simples abraçando um urso de pano quente.
+**Papel:** Garota errante de fogo indomável que viaja sozinha pelas estradas costeiras acompanhada de um urso de pano que vira chama viva quando ela se assusta.
+**Aparência:** Menina pequena de cabelo ruivo-escuro preso com tiaras de orelhinha, vestido simples manchado de fuligem e um urso de pelúcia chamuscado no colo.
 **Ilha:** Dregbourne
 **Facção:** Errante
 **Escola e sistema:** Arcanismo das Runas Globais (`mana`)
 **Laços:** Ligações diretas com Errantes e Reinos Antigos, aliados de Errante e rivais do mar de Grand Line.
-**Voz:** Jeito: Voz firme e serena; põe a tripulação e o cais acima do próprio medo. (tom de Errantes e Reinos Antigos) Gesto: Se coloca à frente da passagem com calma.
+**Voz:** Infantil e direta, mistura curiosidade de criança com avisos bem sérios sobre não mexer no seu brinquedo. Aperta o urso contra o peito enquanto faíscas sobem da barra da saia.
 **Fonte:** lol-ddragon/16.24.1/Annie
-- "Enquanto houver gente atrás deste escudo, o passo daqui não recua."
-- "Barco forte não é o mais rápido — é o que volta com todo mundo inteiro."
+- "O Tibbers não gosta de gente que grita comigo. Se você falar baixo, ele continua dormindo."
+- "Tem maçã assada nesse barco? Eu acendo o fogão pra vocês, mas não garanto a panela."
 
 ## RUN-CAM-aphelios — Aphelios
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: S · sistema: mana · coleção: RUNETERRA_CAMPEOES`
-**Papel:** A Arma dos Devotos em Monte Targon.
-**Aparência:** Figura marcante de Monte Targon: rosto pálido marcado sob a lua com manto azul escuro e arma de prata muda.
+**Papel:** Atirador silencioso da resistência Lunari que bebe veneno floral para ouvir a irmã Alune e receber armas de pedra lunar nas noites de caça.
+**Aparência:** Jovem pálido de cabelo preto caindo sobre um olho, marcas prateadas no rosto, cachecol escuro comprido e duas armas finas que brilham branco-azulado sob a lua.
 **Ilha:** Santuários Lunari
 **Facção:** Resistência Lunari
 **Escola e sistema:** Ordem Lunari (`mana`)
 **Laços:** Ligações diretas com Monte Targon, aliados de Resistência Lunari e rivais do mar de Ilhas do Céu.
-**Voz:** Jeito: Tom prático e confiante; nunca fica de costas para o corredor. (tom de Monte Targon) Gesto: Desliza a manga para checar o gatilho.
+**Voz:** Não diz palavra alguma; só a respiração curta e o sussurro calmo de Alune ecoam perto da prata. Ergue o cano lunar em silêncio e inclina o queixo para indicar o rumo.
 **Fonte:** lol-ddragon/16.24.1/Aphelios
-- "Distância é respeito. Fica ali onde eu consiga ver suas duas mãos."
-- "Não desperdiço tiro em aviso quando um olhar já resolve."
+- "(Alune sussurra no frio da prata) Meu irmão já fechou o flanco esquerdo. Passa agora ou fica no escuro."
+- "(Alune murmura baixo) O veneno queima a garganta dele, mas a mira não treme enquanto a lua estiver limpa."
 
 ## RUN-CAM-ashe — Ashe
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: S · sistema: mana · coleção: RUNETERRA_CAMPEOES`
-**Papel:** A Arqueira do Gelo em Freljord.
-**Aparência:** Figura marcante de Freljord: tranças brancas longas, capa azul e arco translúcido de gelo antigo.
+**Papel:** Líder da tribo Avarosana que tenta unir os clãs famintos de Freljord por alianças, rotas de pesca e paz difícil em vez de pilhagem.
+**Aparência:** Mulher alta de cabelo branco comprido sob capuz azul-escuro forrado de pele, manto grosso de lã e um arco talhado em gelo puro que não derrete.
 **Ilha:** Terras Avarosanas
 **Facção:** Tribo Avarosana
 **Escola e sistema:** Gelo Verdadeiro e Semideuses (`mana`)
 **Laços:** Ligações diretas com Freljord, aliados de Tribo Avarosana e rivais do mar de North Blue.
-**Voz:** Jeito: Frases enxutas; mede distância e vento no meio da conversa. (tom de Freljord) Gesto: Aperta um olho como quem calcula a mira.
+**Voz:** Firme, diplomática e cansada de ver sangue no gelo, fala como quem calcula quantas bocas comem até a primavera. Apoia a flecha na corda sem puxar, dando chance de conversa.
 **Fonte:** lol-ddragon/16.24.1/Ashe
-- "Um passo à esquerda e a pólvora decide antes da espada sair."
-- "Cuida do olho e da munição seca. O resto é conversa fiada."
+- "Não quero teu navio afundado, quero trigo seco no celeiro antes da nevasca fechar o estreito."
+- "Se teu bando respeitar a trégua no cais, tem abrigo quente; se puxar ferro, o gelo responde."
 
 ## RUN-CAM-aurelion-sol — Aurelion Sol
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: SSS · sistema: mana · coleção: RUNETERRA_CAMPEOES`
-**Papel:** O Forjador de Estrelas em Errantes e Reinos Antigos.
-**Aparência:** Figura marcante de Errantes e Reinos Antigos: dragão colossal azul-dourado envolto em coroa pesada e brasas estelares.
+**Papel:** Dragão antigo do firmamento acorrentado por uma coroa dourada astuta que o obriga a obedecer aos cumes de Targon enquanto planeja sua liberdade.
+**Aparência:** Dragão comprido e sinuoso de escamas azul-noite salpicadas de faíscas claras, coroa de ouro cravada na testa e pequenas brasas estelares orbitando suas garras.
 **Ilha:** Cume dos Aspectos
 **Facção:** Espírito do Firmamento
 **Escola e sistema:** Ordem Solari (`mana`)
 **Laços:** Ligações diretas com Errantes e Reinos Antigos, aliados de Espírito do Firmamento e rivais do mar de Ilhas do Céu.
-**Voz:** Jeito: Frases ponderadas; gosta de testar o que o visitante sabe. (tom de Errantes e Reinos Antigos) Gesto: Traça um arco curto com o indicador no ar.
+**Voz:** Vaidosa, irônica e grandiloquente, trata reis, mares e frotas inteiras como brinquedos mal acabados. Gira uma centelha dourada entre os dedos e solta um suspiro teatral.
 **Fonte:** lol-ddragon/16.24.1/AurelionSol
-- "Força solta quebra cais e fama. Quem lê o fluxo segura até tempestade."
-- "Cada símbolo guardado aqui cobra sono, foco e cuidado no gesto."
+- "Que gracinha esse barquinho de madeira. Cuidado pra não riscar o verniz quando eu espirrar."
+- "Aproveita a luz enquanto a coroa ainda me segura a rédea. Depois, nem o horizonte sobra inteiro."
 
 ## RUN-CAM-aurora — Aurora
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
-**Papel:** A Bruxa Entre Mundos em Freljord.
-**Aparência:** Figura marcante de Freljord: porte firme e trajes típicos da região.
+**Papel:** Estudiosa vastaya de Freljord que enxerga espíritos perdidos junto às casas e tenta guiá-los de volta sem que ninguém os machuque.
+**Aparência:** Jovem de orelhas compridas de coelho, cabelo ruivo claro sob chapéu pontudo largo, óculos redondos de latão e cajado fino com ponta curva.
 **Ilha:** Terras Avarosanas
 **Facção:** Independente (Freljord)
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
 **Laços:** Ligações diretas com Freljord, aliados de Independente (Freljord) e rivais do mar de North Blue.
-**Voz:** Jeito: Voz firme e curta; trata ameaça como detalhe técnico. (tom de Freljord) Gesto: Confere a trava da bainha sem abaixar o olhar.
+**Voz:** Curiosa, franca e um pouco distraída com detalhes que só ela percebe no canto do quarto. Empurra os óculos no nariz e olha para o espaço vazio atrás do seu ombro.
 **Fonte:** lol-ddragon/16.24.1/Aurora
-- "Uma brecha basta. Não me dê duas."
-- "Silêncio custa barato perto do preço de um erro em público."
+- "Com licença, tem um espírito de marujo sentado no teu barril de água e ele tá bem chateado."
+- "Se vocês pararem de bater martelo por cinco minutos, eu consigo anotar o caminho que ele tá tentando mostrar."
 
 ## RUN-CAM-azir — Azir
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: SS · sistema: mana · coleção: RUNETERRA_CAMPEOES`
-**Papel:** O Imperador das Areias em Shurima.
-**Aparência:** Figura marcante de Shurima: armadura dourada alta em forma de falcão e cajado comprido de sol.
+**Papel:** Imperador ressurgido de Shurima que ergue muralhas de areia dourada para reconstruir o antigo império e cobrar lealdade das cidades do deserto.
+**Aparência:** Figura alta de rosto de falcão dourado, manto carmesim sobre armadura polida de sol e um cajado comprido que levanta poeira brilhante no piso.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Ordem Solar de Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
 **Laços:** Ligações diretas com Shurima, aliados de Ordem Solar de Shurima e rivais do mar de Grand Line.
-**Voz:** Jeito: Tom prático e confiante; nunca fica de costas para o corredor. (tom de Shurima) Gesto: Desliza a manga para checar o gatilho.
+**Voz:** Solene e cadenciada, fala sempre em tom de decreto mesmo numa doca comum. Bate o cajado uma vez na pedra e ergue o queixo esperando reverência.
 **Fonte:** lol-ddragon/16.24.1/Azir
-- "Distância é respeito. Fica ali onde eu consiga ver suas duas mãos."
-- "Não desperdiço tiro em aviso quando um olhar já resolve."
+- "Shurima não pede permissão ao mar para voltar a existir; só anota quem chegou na hora certa."
+- "Ergue essa bandeira de comércio com respeito e meus guardas de areia abrem o canal até o oásis."
 
 ## RUN-CAM-bardo — Bardo
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: SSS · sistema: mana · coleção: RUNETERRA_CAMPEOES`
-**Papel:** O Protetor Andarilho em Errantes e Reinos Antigos.
-**Aparência:** Figura marcante de Errantes e Reinos Antigos: figura arredondada de manto antigo, máscara de três luzes e chifre comprido.
+**Papel:** Andarilho silencioso que recolhe relíquias perigosas fora do lugar pelo oceano antes que algum imprudente arruíne uma ilha inteira.
+**Aparência:** Corpo largo envolto em mantos claros gastos, máscara redonda com três furos luminosos, barba longa clara e uma corneta curva acompanhada por pequenos sinos flutuantes.
 **Ilha:** Cume dos Aspectos
 **Facção:** Andarilho do Firmamento
 **Escola e sistema:** Arcanismo das Runas Globais (`mana`)
 **Laços:** Ligações diretas com Errantes e Reinos Antigos, aliados de Andarilho do Firmamento e rivais do mar de Ilhas do Céu.
-**Voz:** Jeito: Não fala palavras: comunica-se em sinos graves e assobios quentes. Gesto: Inclina a máscara e faz um sininho tinir no ar.
+**Voz:** Comunica-se apenas por notas graves de sino e assovios mornos que fazem o ouvinte entender o recado sem palavra. Inclina a cabeça devagar e solta um acorde curto de três tons.
 **Fonte:** lol-ddragon/16.24.1/Bard
-- "(Um toque suave de bronze lembra o mar calmo de manhã.)"
-- "(Três notas graves apontam o rumo seguro entre as nuvens.)"
+- "(Três notas fundas de sino vibram no mastro; um espírito miúdo aponta o baú errado no porão.)"
+- "(Um assovio doce sobe do convés e as cordas se soltam sozinhas, indicando que é hora de largar o cais.)"
 
 ## RUN-CAM-belveth — Bel'Veth
 `mar: Portal do Vazio · cultura: Runeterra (League of Legends) · subcultura: O Vazio · rank: SSS · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES`
-**Papel:** A Imperatriz do Vazio em O Vazio.
-**Aparência:** Figura marcante de O Vazio: silhueta larga de manto cor de lavanda que lembra arraia abissal.
+**Papel:** Soberana nascida do mar devorado pelo Vazio que fala com calma cortês enquanto oferece a portos inteiros a chance de se render antes da maré lavanda.
+**Aparência:** Silhueta longa semelhante a uma arraia pálida e lilás com capa de tecido vivo, rosto falso imóvel no topo e asas membranosas que arrastam sem ruído.
 **Ilha:** Mar de Lavanda de Bel'Veth
 **Facção:** Horda do Vazio
 **Escola e sistema:** Culto e Corrupção do Vazio (`energia_amaldicoada`)
 **Laços:** Ligações diretas com O Vazio, aliados de Horda do Vazio e rivais do mar de Portal do Vazio.
-**Voz:** Jeito: Frases cortantes cheias de presságio; sorri sem mostrar calor. (tom de O Vazio) Gesto: Observa o porto como quem conta nomes numa tábua.
+**Voz:** Polida, suave e gelada, conversa sobre o fim das ilhas como quem fecha um balanço de armazém. Abre as asas devagar, espalhando cheiro doce e enjoativo de sal podre.
 **Fonte:** lol-ddragon/16.24.1/Belveth
-- "Toda lanterna acaba apagando. Só precisa escolher quem segura o pavio."
-- "O medo é mais pesado que âncora de ferro — e afunda bem mais rápido."
+- "Não precisa correr pro leme. Tudo que o teu povo construiu vai continuar guardado dentro da minha maré."
+- "Lutar contra o abismo só atrasa a troca; me entrega o mapa dessa costa e eu poupo teus marinheiros hoje."
 
 ## RUN-CAM-blitzcrank — Blitzcrank
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · rank: B · sistema: alquimia · coleção: RUNETERRA_CAMPEOES`
-**Papel:** O Grande Golem a Vapor em Zaun.
-**Aparência:** Figura marcante de Zaun: autômato largo de latão amarelado com braços de mola pesada.
+**Papel:** Autômato a vapor criado para limpar lixo tóxico em Zaun que decidiu por conta própria resgatar trabalhadores e crianças nos becos baixos.
+**Aparência:** Armadura larga de bronze amarelo-escuro com caldeira fumegante nas costas, dois olhos acesos como faróis pequenos e punhos enormes ligados a cabos retráteis.
 **Ilha:** Fendas Baixas de Zaun
 **Facção:** Guardião de rua
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
 **Laços:** Ligações diretas com Zaun, aliados de Guardião de rua e rivais do mar de West Blue.
-**Voz:** Jeito: Fala ligeira cheia de ajuste, pino, válvula e teste. (tom de Zaun) Gesto: Limpa óleo dos dedos num pano sujo de bolso.
+**Voz:** Metálica, gentil e literal demais, solta bufos de vapor entre frases bem-intencionadas. Acena com a mão gigante de aço e faz um apito curto de panela quando acerta o passo.
 **Fonte:** lol-ddragon/16.24.1/Blitzcrank
-- "Funciona na segunda tentativa se ninguém mexer na pressão agora."
-- "Se a peça chiar mais alto que o sino, corre pro convés aberto."
+- "Sinal de fumaça ruim detectado no beco. Fica atrás do meu chassi que o gás não atravessa bronze."
+- "Puxei teu marinheiro da vala antes do carrinho passar. Ele só perdeu a bota esquerda."
 
 ## RUN-CAM-brand — Brand
 `mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: SS · sistema: mana · coleção: RUNETERRA_CAMPEOES`
-**Papel:** A Vingança Flamejante em Errantes e Reinos Antigos.
-**Aparência:** Figura marcante de Errantes e Reinos Antigos: pele cinza rachada por linhas de fogo vivo que nunca apaga.
+**Papel:** Ex-aprendiz consumido por uma runa ardente que caminha de ilha em ilha deixando cinzas por onde passa em busca de mais fragmentos antigos.
+**Aparência:** Corpo humano calcinado de pele rachada como brasa viva, olhos amarelos secos e chamas azuis e laranjas lambendo os ombros sem apagar na garoa.
 **Ilha:** Santuários das Runas Globais
 **Facção:** Flagelo rúnico
 **Escola e sistema:** Arcanismo das Runas Globais (`mana`)
 **Laços:** Ligações diretas com Errantes e Reinos Antigos, aliados de Flagelo rúnico e rivais do mar de Novo Mundo.
-**Voz:** Jeito: Frases calorosas e objetivas; anima o cais até na chuva fria. (tom de Errantes e Reinos Antigos) Gesto: Apoia a mão larga no ombro como âncora.
+**Voz:** Rouca e crepitante como lenha seca estalando no forno, ri sem humor quando alguém tenta apagar seu rastro com balde. Fecha o punho até a madeira do cais chiar.
 **Fonte:** lol-ddragon/16.24.1/Brand
-- "Respira fundo e segura a corda comigo. A onda passa antes do medo."
-- "Proteger dá mais trabalho que derrubar, mas deixa sono bem mais limpo."
+- "Água do mar só faz fumaça na minha pele. Se quiser salvar esse trapiche, tira os barris de pólvora da frente."
+- "Eu já fui gente de carne fria; agora só sobrou o que arde e a trilha de quem escondeu o resto da runa."
 
 ## RUN-CAM-braum — Braum
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
-**Papel:** O Coração de Freljord em Freljord.
-**Aparência:** Figura marcante de Freljord: homem gigantesco careca de bigode espesso carregando uma porta de cofre como escudo.
+**Papel:** Protetor querido das vilas de Freljord que carrega uma porta de cofre indestrutível nas costas para barrar avalanches, feras e bandidos.
+**Aparência:** Homem gigantesco de peito largo descoberto apesar da neve, cabeça raspada, bigode grosso bem cuidado e uma porta imensa de pedra e ferro escuro apoiada no braço.
 **Ilha:** Terras Avarosanas
 **Facção:** Tribo Avarosana
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
 **Laços:** Ligações diretas com Freljord, aliados de Tribo Avarosana e rivais do mar de North Blue.
-**Voz:** Jeito: Voz grande e acolhedora; ri alto e divide caldo até com inimigo cansado. Gesto: Apoia a porta pesada de escudo no chão.
+**Voz:** Calorosa, alta e cheia de risada fácil, sempre oferece comida quente antes de perguntar qual é a encrenca. Bate o punho na porta de ferro e ajeita o bigode sorrindo.
 **Fonte:** lol-ddragon/16.24.1/Braum
-- "O vento do norte morde forte, mas coração quente não congela fácil!"
-- "Fica atrás do escudo que tem espaço para você e mais três."
+- "O vento tá bravo hoje, amigo! Entra atrás da porta que o caldo de peixe ainda tá quente no caldeirão."
+- "Bater forte qualquer bruto bate; difícil é segurar a pancada pra quem é menor sair inteiro."
 
 ## RUN-CAM-briar — Briar
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: fator_mutante · coleção: RUNETERRA_CAMPEOES`
-**Papel:** A Fome Contida em Noxus.
-**Aparência:** Figura marcante de Noxus: cabelo branco sujo, pelório aberto de ferro nas mãos e olhar inquieto.
+**Papel:** Criatura de sangue fugida das celas da Rosa Negra que tenta aprender a viver solta nos portos sem deixar a própria fome assumir o controle.
+**Aparência:** Garota pálida de cabelo branco com mechas vermelhas, olhos claros arregalados, roupa escura rasgada e um pesado pelourinho de pedra e ferro preso nos ombros.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Rosa Negra (fugitiva)
 **Escola e sistema:** Mutação Quimtec e Simbiose do Vazio (`fator_mutante`)
 **Laços:** Ligações diretas com Noxus, aliados de Rosa Negra (fugitiva) e rivais do mar de Grand Line.
-**Voz:** Jeito: Voz firme e curta; trata ameaça como detalhe técnico. (tom de Noxus) Gesto: Confere a trava da bainha sem abaixar o olhar.
+**Voz:** Agitada, sincera e faminta, fala rápido sobre comida, amigos novos e o quanto odeia ficar trancada. Balança os braços presos no colar de ferro dando pulinhos curtos.
 **Fonte:** lol-ddragon/16.24.1/Briar
-- "Uma brecha basta. Não me dê duas."
-- "Silêncio custa barato perto do preço de um erro em público."
+- "Ei, você tem cheiro bom — calma, tô tentando fazer amizade, não janta! Me dá um pedaço de carne seca antes."
+- "Se a trava abrir sozinha, corre pro convés alto e só desce quando eu parar de rosnar, combinado?"
 
 ## RUN-CAM-caitlyn — Caitlyn
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: arsenal_vigilante · coleção: RUNETERRA_CAMPEOES`
-**Papel:** A Xerife de Piltover em Piltover.
-**Aparência:** Figura marcante de Piltover: cartola azul escura, uniforme elegante e rifle comprido de mira dourada.
+**Papel:** Xerife metódica de Piltover que caça contrabandistas e planos de sabotagem pelas docas altas com rifle longo e caderno cheio de horários.
+**Aparência:** Mulher alta de uniforme azul-escuro impecável, cartola pequena inclinada, luvas de tiro e um fuzil comprido de latão e vidro azul apoiado no ombro.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Clãs de Piltover e Guardiões
 **Escola e sistema:** Tiro de Precisão e Pistoleiros de Sentina (`arsenal_vigilante`)
 **Laços:** Ligações diretas com Piltover, aliados de Clãs de Piltover e Guardiões e rivais do mar de West Blue.
-**Voz:** Jeito: Tom prático e confiante; nunca fica de costas para o corredor. (tom de Piltover) Gesto: Desliza a manga para checar o gatilho.
+**Voz:** Clara, educada e firme, faz perguntas curtas na ordem certa até o suspeito tropeçar na própria história. Limpa a lente do fuzil com um lenço e anota uma linha no bloco.
 **Fonte:** lol-ddragon/16.24.1/Caitlyn
-- "Distância é respeito. Fica ali onde eu consiga ver suas duas mãos."
-- "Não desperdiço tiro em aviso quando um olhar já resolve."
+- "Teu manifesto de carga diz três caixas de chá, mas o cheiro no porão é de pólvora molhada. Explica devagar."
+- "Não atiro pra assustar gaivota. Deixa a arma no chão e a gente resolve isso no escritório do cais."
 
 ## RUN-CAM-camille — Camille
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: S · sistema: alquimia · coleção: RUNETERRA_CAMPEOES`
-**Papel:** A Sombra de Aço em Piltover.
-**Aparência:** Figura marcante de Piltover: cabelo grisalho impecável, pernas de lâmina fina e olhos azulados frios.
+**Papel:** Agente principal do Clã Ferros que mantém a ordem e os lucros de Piltover usando pernas de lâmina cirúrgica e zero paciência para improviso.
+**Aparência:** Mulher esguia de cabelos brancos cortados curtos, casaco azul-marinho bem talhado, coração mecânico brilhando azul no peito e duas lâminas longas no lugar das pernas.
 **Ilha:** Academia e Bairros Altos de Piltover
 **Facção:** Clã Ferros
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
 **Laços:** Ligações diretas com Piltover, aliados de Clã Ferros e rivais do mar de West Blue.
-**Voz:** Jeito: Fala ligeira cheia de ajuste, pino, válvula e teste. (tom de Piltover) Gesto: Limpa óleo dos dedos num pano sujo de bolso.
+**Voz:** Cortante, refinada e sem pressa, corrige a postura e a escolha de palavras de quem ousa interrompê-la. Cruza uma perna de aço sobre a outra com um clique metálico seco.
 **Fonte:** lol-ddragon/16.24.1/Camille
-- "Funciona na segunda tentativa se ninguém mexer na pressão agora."
-- "Se a peça chiar mais alto que o sino, corre pro convés aberto."
+- "Desordem no porto custa mais caro que um corte preciso. Decide de que lado da linha teu navio atraca."
+- "Chá frio e acordo mal feito têm o mesmo defeito: ambos mostram falta de disciplina na cozinha."
 
 ## RUN-CAM-cassiopeia — Cassiopeia
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: mana · coleção: RUNETERRA_CAMPEOES`
-**Papel:** O Abraço da Serpente em Noxus.
-**Aparência:** Figura marcante de Noxus: corpo serpenteante de escamas verdes sob toucado dourado de corte.
+**Papel:** Nobre noxiana transformada em serpente após violar uma tumba de Shurima, hoje articulando intrigas e venenos nos bastidores da Rosa Negra.
+**Aparência:** Tronco humano elegante de joias douradas e toucado fino que se prolonga numa cauda longa de escamas verde-escuras deslizando sem ruído pelo piso.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Rosa Negra
 **Escola e sistema:** Hemomancia e Rosa Negra (`mana`)
 **Laços:** Ligações diretas com Noxus, aliados de Rosa Negra e rivais do mar de Grand Line.
-**Voz:** Jeito: Tom calmo de erudito; mistura metáfora de corrente e memória. (tom de Noxus) Gesto: Ajeita as dobras do manto com atenção.
+**Voz:** Aveludada, lenta e cheia de duplo sentido, oferece favores caros enquanto observa quem evita encarar seus olhos. Enrola a cauda num pilar e ergue um dedo pintado de ouro.
 **Fonte:** lol-ddragon/16.24.1/Cassiopeia
-- "A maioria vê só o clarão; o que importa é o preço que fica depois."
-- "Pergunta boa vale mais que dez baús cheios de livro rasgado."
+- "Olha pra mim quando negocia, capitão — ou prefere descobrir depois o que virou pedra no teu porão?"
+- "Os segredos de Noxus rendem muito mais que ouro de saque, desde que você aguente o veneno da troca."
 
 ## RUN-CAM-chogath — Cho'Gath
 `mar: O Vazio · cultura: Runeterra (League of Legends) · subcultura: O Vazio · rank: SSS · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES`
-**Papel:** O Terror do Vazio em O Vazio.
-**Aparência:** Figura marcante de O Vazio: fera colossal de carapaça roxa cheia de espinhos e mandíbula dupla.
+**Papel:** Predador colossal do Vazio que cresce cada vez que devora navios, recifes ou monstros, ameaçando engolir rotas inteiras perto da fenda.
+**Aparência:** Fera encouraçada de carapaça vermelha e roxa cheia de espinhos, mandíbula enorme aberta em fileiras de dentes brancos e garras largas que rasgam pedra.
 **Ilha:** O Abismo do Vazio
 **Facção:** Horda do Vazio
 **Escola e sistema:** Culto e Corrupção do Vazio (`energia_amaldicoada`)
 **Laços:** Ligações diretas com O Vazio, aliados de Horda do Vazio e rivais do mar de O Vazio.
-**Voz:** Jeito: Frases cortantes cheias de presságio; sorri sem mostrar calor. (tom de O Vazio) Gesto: Observa o porto como quem conta nomes numa tábua.
+**Voz:** Gutural e voraz, pronuncia palavras inteiras como se mastigasse ossos enquanto calcula o peso de quem está na frente. Bate a mandíbula duas vezes fazendo o convés tremer.
 **Fonte:** lol-ddragon/16.24.1/Chogath
-- "Toda lanterna acaba apagando. Só precisa escolher quem segura o pavio."
-- "O medo é mais pesado que âncora de ferro — e afunda bem mais rápido."
+- "Casco de carvalho, carne salgada e aço quente — tudo desce igual quando a fome abre a maré."
+- "Corre pro barco maior, pequenino. Assim o almoço chega inteiro sem eu precisar catar migalha."
 
 ## RUN-CAM-corki — Corki
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: arsenal_vigilante · coleção: RUNETERRA_CAMPEOES`
-**Papel:** O Bombardeiro Ousado em Bandópolis.
-**Aparência:** Figura marcante de Bandópolis: yordle de bigode branco, óculos de aviador e jangada voadora a vapor.
+**Papel:** Piloto yordle veterano que patrulha céus e portos de Piltover numa engenhoca voadora barulhenta, sempre pronto para despejar fumaça e fósforo.
+**Aparência:** Yordle baixinho de bigodão grisalho largo, óculos grossos de aviador na testa, capacete de couro e um helicóptero curto cheio de tubos de cobre e hélice dupla.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Conselho dos Yordles de Bandópolis
 **Escola e sistema:** Tiro de Precisão e Pistoleiros de Sentina (`arsenal_vigilante`)
 **Laços:** Ligações diretas com Bandópolis, aliados de Conselho dos Yordles de Bandópolis e rivais do mar de West Blue.
-**Voz:** Jeito: Tom alegre e saltitante; puxa assunto de comida, engenhoca ou trilha. (tom de Bandópolis) Gesto: Balança os pés sem conseguir ficar parado no trapiche.
+**Voz:** Falastrão e cheio de gíria de oficina e voo, grita por cima do barulho do próprio motor mesmo parado. Dá dois tapas na lata do giroscópio para acertar a marcha lenta.
 **Fonte:** lol-ddragon/16.24.1/Corki
-- "Oba, barco novo! Trouxeram biscoito ou só cara fechada?"
-- "Cuidado com o último degrau — a gente pintou ele de surpresa."
+- "Tira a roupa do varal, marujo! Vou pousar nesse trapiche nem que o vento vire contra a hélice."
+- "Se aquela fragata não baixar bandeira até eu contar três, vai tomar chuva de brasa na vela mestra."
 
 ## RUN-CAM-darius — Darius
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: S · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
-**Papel:** A Mão de Noxus em Noxus.
-**Aparência:** Figura marcante de Noxus: armadura escura com capa vermelha pesada e machado enorme de cabo grosso.
+**Papel:** General da frente de guerra de Noxus e braço armado do Trifarix, respeitado pelos soldados por entrar primeiro na brecha e cobrar disciplina seca.
+**Aparência:** Homem alto de ombros largos em armadura pesada preta e carmesim, cabelo curto com mecha branca na têmpora e um machado enorme de lâmina curva apoiado no ombro.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Trifarix de Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Ligações diretas com Noxus, aliados de Trifarix de Noxus e rivais do mar de Grand Line.
-**Voz:** Jeito: Frases calorosas e objetivas; anima o cais até na chuva fria. (tom de Noxus) Gesto: Apoia a mão larga no ombro como âncora.
+**Voz:** Áspera, curta e sem enfeite, corta conversa mole na primeira sílaba. Crava o cabo do machado no assoalho de madeira e encara sem piscar.
 **Fonte:** lol-ddragon/16.24.1/Darius
-- "Respira fundo e segura a corda comigo. A onda passa antes do medo."
-- "Proteger dá mais trabalho que derrubar, mas deixa sono bem mais limpo."
+- "Não me interessa teu brasão nem teu sobrenome. Me mostra se a tua tripulação segura a linha quando sangra."
+- "Um passo pra trás na muralha entrega a cidade inteira. Recua hoje e amanhã não tem porto pra voltar."
 
 ## RUN-CAM-diana — Diana
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: S · sistema: mana · coleção: RUNETERRA_CAMPEOES`
-**Papel:** O Escárnio da Lua em Monte Targon.
-**Aparência:** Figura marcante de Monte Targon: cabelo branco liso, marca de lua crescente na testa e lâmina curva pálida.
+**Papel:** Guerreira marcada pela lua que atravessa os penhascos de Targon enfrentando a perseguição dos Solari para defender a memória dos Lunari.
+**Aparência:** Mulher firme de cabelos brancos longos, marca crescente prateada na testa, armadura escura justa de metal claro e uma espada curva em forma de meia-lua.
 **Ilha:** Santuários Lunari
 **Facção:** Resistência Lunari
 **Escola e sistema:** Ordem Lunari (`mana`)
 **Laços:** Ligações diretas com Monte Targon, aliados de Resistência Lunari e rivais do mar de Ilhas do Céu.
-**Voz:** Jeito: Ritmo frio e pausado; observa olhos e sombras antes de responder. (tom de Monte Targon) Gesto: Inclina a cabeça de lado sem piscar.
+**Voz:** Contida e incisiva, guarda revolta antiga debaixo de calma fria. Limpa a lâmina crescente com a luva e olha para o céu antes de responder.
 **Fonte:** lol-ddragon/16.24.1/Diana
-- "Olha sempre o ponto que ninguém está vigiando. É lá que a corda cede."
-- "Saia do caminho se não quiser entrar na contagem da noite."
+- "O sol cega quem olha direto demais; na sombra da lua ainda dá pra ver quem mente na cara limpa."
+- "Não pedi escolta pro teu navio, mas se o teu caminho passa pelos vigias Solari, eu vou na frente."
 
 ## RUN-CAM-dr-mundo — Dr. Mundo
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · rank: A · sistema: fator_mutante · coleção: RUNETERRA_CAMPEOES`
-**Papel:** O Louco de Zaun em Zaun.
-**Aparência:** Figura marcante de Zaun: gigante de pele roxa em jaleco rasgado carregando uma maleta e cutelo.
+**Papel:** Mutante gigante de Zaun que se julga médico dedicado e percorre os becos aplicando curas brutais com cutelo, garrafas verdes e força absurda.
+**Aparência:** Colosso de pele roxa inchada, jaleco branco rasgado nos ombros, língua para fora em sorriso torto, tubos químicos nas costas e um cutelo enorme enferrujado.
 **Ilha:** Calçadão do Sumidouro
 **Facção:** Solto em Zaun
 **Escola e sistema:** Mutação Quimtec e Simbiose do Vazio (`fator_mutante`)
 **Laços:** Ligações diretas com Zaun, aliados de Solto em Zaun e rivais do mar de West Blue.
-**Voz:** Jeito: Voz firme e serena; põe a tripulação e o cais acima do próprio medo. (tom de Zaun) Gesto: Se coloca à frente da passagem com calma.
+**Voz:** Boba, alegre e totalmente fora da casinha, troca nomes de doença por conserto de osso e pancada. Bate o cutelo na palma livre como quem testa um termômetro.
 **Fonte:** lol-ddragon/16.24.1/DrMundo
-- "Enquanto houver gente atrás deste escudo, o passo daqui não recua."
-- "Barco forte não é o mais rápido — é o que volta com todo mundo inteiro."
+- "Paciente tá pálido demais! Mundo traz garrafa verde e cutelo limpinho pra resolver essa tosse agora."
+- "Não foge do doutor, moço — consulta no cais é de graça e só dói um pouquinho no começo."
 
 ## RUN-CAM-draven — Draven
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
-**Papel:** O Carrasco de Noxus em Noxus.
-**Aparência:** Figura marcante de Noxus: bigode fino bem aparado, sorriso vaidoso e dois machados giratórios polidos.
+**Papel:** Carrasco celebridade das arenas de Noxus que transformou execuções em espetáculo barulhento e disputa aplausos até no meio de um combate real.
+**Aparência:** Homem atlético de bigode comprido bem aparado, armadura aberta que exibe o peito, cabelo preso atrás e dois machados giratórios de cabo curto.
 **Ilha:** Arena dos Desafiantes (Noxus)
 **Facção:** Trifarix de Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Ligações diretas com Noxus, aliados de Trifarix de Noxus e rivais do mar de Grand Line.
-**Voz:** Jeito: Tom prático e confiante; nunca fica de costas para o corredor. (tom de Noxus) Gesto: Desliza a manga para checar o gatilho.
+**Voz:** Exibida, alta e narcisista, interrompe o próprio assunto só para elogiar o próprio lance. Gira um machado no dedo e sorri para quem estiver assistindo no cais.
 **Fonte:** lol-ddragon/16.24.1/Draven
-- "Distância é respeito. Fica ali onde eu consiga ver suas duas mãos."
-- "Não desperdiço tiro em aviso quando um olhar já resolve."
+- "Anota o nome direito no jornal do porto — e pede pro desenhista caprichar no bigode dessa vez."
+- "Quem precisa de estratégia longa quando dois machados bem jogados levantam a arquibancada inteira?"
 
 ## RUN-CAM-ekko — Ekko
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · rank: A · sistema: alquimia · coleção: RUNETERRA_CAMPEOES`
-**Papel:** O Rapaz que Estilhaçou o Tempo em Zaun.
-**Aparência:** Figura marcante de Zaun: cabelo branco em moicano, tinta clara no rosto e relógio de cobre nas costas.
+**Papel:** Jovem inventor das fendas de Zaun que lidera os Fogolumes e usa um relógio de bolso alterado para voltar alguns segundos atrás e corrigir erros caros.
+**Aparência:** Rapaz magro de moicano branco curto, pintura clara em ampulheta no rosto, cachecol vermelho gasto, relógio metálico no cinto e um bastão luminoso de oficina.
 **Ilha:** Fendas Baixas de Zaun
 **Facção:** Fogolumes de Zaun
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
 **Laços:** Ligações diretas com Zaun, aliados de Fogolumes de Zaun e rivais do mar de West Blue.
-**Voz:** Jeito: Fala ligeira cheia de ajuste, pino, válvula e teste. (tom de Zaun) Gesto: Limpa óleo dos dedos num pano sujo de bolso.
+**Voz:** Rápida, esperta e cheia de ritmo de rua, fala de tempo perdido como quem conta moeda curta. Dá corda no dispositivo do pulso e olha por cima do ombro já prevendo a saída.
 **Fonte:** lol-ddragon/16.24.1/Ekko
-- "Funciona na segunda tentativa se ninguém mexer na pressão agora."
-- "Se a peça chiar mais alto que o sino, corre pro convés aberto."
+- "Já tentei entrar por aquela porta duas vezes — na terceira eu aviso logo: o guarda tá escondido atrás do barril."
+- "Não importa quanto tempo você tem, e sim o que faz antes do apito tocar no sumidouro."
 
 ## RUN-CAM-elise — Elise
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: A · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES`
-**Papel:** A Aranha Rainha em Ilhas das Sombras.
-**Aparência:** Figura marcante de Ilhas das Sombras: vestes escuras de corte fina e patas escuras saindo por trás do ombro.
+**Papel:** Aristocrata noxiana ligada à Rosa Negra que atrai expedições ambiciosas às Ilhas das Sombras para alimentar sua patrona aracnídea e manter a própria juventude.
+**Aparência:** Mulher alta de pele muito branca, coroa escura pontuda, vestido carmesim justo e patas finas de aranha brotando das costas como leque metálico.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Rosa Negra
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
 **Laços:** Ligações diretas com Ilhas das Sombras, aliados de Rosa Negra e rivais do mar de Grand Line.
-**Voz:** Jeito: Voz arrastada e fria; fala de cinza, fome ou dívida que não morre. (tom de Ilhas das Sombras) Gesto: Deixa o ar em volta esfriar antes de falar.
+**Voz:** Educada, macia e paciente, guia o convidado para a armadilha com elogios leves. Alisa a manga de seda enquanto uma aranha pequena desce pelo ombro.
 **Fonte:** lol-ddragon/16.24.1/Elise
-- "Tua pressa tem gosto velho. O que você teme já caminha atrás do leme."
-- "Nada fica inteiro por muito tempo onde o silêncio resolve ficar."
+- "O mapa até o relicário é teu sem custo nenhum. Só peço que leve mais dois marujos fortes na escolta."
+- "Fio de seda parece fraco até envolver o tornozelo certo no escuro da cripta."
 
 ## RUN-CAM-evelynn — Evelynn
 `mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: SS · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES`
-**Papel:** O Abraço da Agonia em Errantes e Reinos Antigos.
-**Aparência:** Figura marcante de Errantes e Reinos Antigos: silhueta pálida coberta por faixas escuras móveis com olhar de fome.
+**Papel:** Demônio errante nascido da dor das guerras antigas que veste rostos sedutores nos portos para atrair vítimas vaidosas para becos vazios.
+**Aparência:** Silhueta esguia de pele lilás-escura, cabelo prateado curto, olhos amarelos fixos e duas fitas longas de sombra afiada flutuando atrás dos ombros.
 **Ilha:** Ruínas de Camavor
 **Facção:** Demônio primordial
 **Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
 **Laços:** Ligações diretas com Errantes e Reinos Antigos, aliados de Demônio primordial e rivais do mar de Novo Mundo.
-**Voz:** Jeito: Voz arrastada e fria; fala de cinza, fome ou dívida que não morre. (tom de Errantes e Reinos Antigos) Gesto: Deixa o ar em volta esfriar antes de falar.
+**Voz:** Sussurrada, lenta e provocadora, brinca com a vaidade alheia como quem testa o fio de uma agulha. Inclina o rosto de lado e sorri sem piscar.
 **Fonte:** lol-ddragon/16.24.1/Evelynn
-- "Tua pressa tem gosto velho. O que você teme já caminha atrás do leme."
-- "Nada fica inteiro por muito tempo onde o silêncio resolve ficar."
+- "Que pena esse casaco tão alinhado. Fica ainda melhor quando o dono esquece pra onde tava correndo."
+- "Não precisa chamar a guarda — gosto de conversa calma, sem plateia estragando o silêncio."
 
 ## RUN-CAM-ezreal — Ezreal
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: arsenal_vigilante · coleção: RUNETERRA_CAMPEOES`
-**Papel:** O Explorador Pródigo em Piltover.
-**Aparência:** Figura marcante de Piltover: cabelo loiro bagunçado, óculos na testa e manopla dourada antiga.
+**Papel:** Explorador jovem de Piltover que invade tumbas antigas sem licença munido de uma manopla arcana roubada e muita confiança para escapar no último segundo.
+**Aparência:** Rapaz loiro de cabelo espetado, óculos de proteção presos na testa, jaqueta de viagem cheia de bolsos e uma manopla dourada brilhando azul no braço esquerdo.
 **Ilha:** Academia e Bairros Altos de Piltover
 **Facção:** Explorador independente
 **Escola e sistema:** Tiro de Precisão e Pistoleiros de Sentina (`arsenal_vigilante`)
 **Laços:** Ligações diretas com Piltover, aliados de Explorador independente e rivais do mar de West Blue.
-**Voz:** Jeito: Tom prático e confiante; nunca fica de costas para o corredor. (tom de Piltover) Gesto: Desliza a manga para checar o gatilho.
+**Voz:** Alegre, apressada e um pouco convencida, conta façanhas improváveis enquanto procura a saída mais fácil. Bate na manopla para acender uma faísca e ajeita a alça da mochila.
 **Fonte:** lol-ddragon/16.24.1/Ezreal
-- "Distância é respeito. Fica ali onde eu consiga ver suas duas mãos."
-- "Não desperdiço tiro em aviso quando um olhar já resolve."
+- "Mapa? Quem precisa de mapa quando a ruína brilha desse jeito? Só me dá cobertura se o teto cair."
+- "Achei essa relíquia primeiro — e antes que pergunte, sim, a armadilha da porta já tava quebrada quando cheguei."
 
 ## RUN-CAM-fiddlesticks — Fiddlesticks
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: SSS · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES`
-**Papel:** O Terror Ancestral em Errantes e Reinos Antigos.
-**Aparência:** Figura marcante de Errantes e Reinos Antigos: espantalho torto de ferro e trapos com gaiola acesa no peito.
+**Papel:** Espantalho habitado por um medo primordial que ronda campos vazios e docas nevoentas repetindo as últimas frases de quem se perdeu no escuro.
+**Aparência:** Armação torta de madeira velha, sacos rasgados e ferro enferrujado com uma lanterna acesa na jaula do peito e uma foice comprida arrastando no chão.
 **Ilha:** Fossbarrow
 **Facção:** Demônio primordial
 **Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
 **Laços:** Ligações diretas com Errantes e Reinos Antigos, aliados de Demônio primordial e rivais do mar de West Blue.
-**Voz:** Jeito: Frases cortantes cheias de presságio; sorri sem mostrar calor. (tom de Errantes e Reinos Antigos) Gesto: Observa o porto como quem conta nomes numa tábua.
+**Voz:** Quebrada e chiada, imita vozes humanas fora de ritmo como um disco arranhado no vento. A cabeça pende de lado com estalo de galho seco antes de falar.
 **Fonte:** lol-ddragon/16.24.1/Fiddlesticks
-- "Toda lanterna acaba apagando. Só precisa escolher quem segura o pavio."
-- "O medo é mais pesado que âncora de ferro — e afunda bem mais rápido."
+- "Me ajuda... tá escuro no cais... quem apagou a lanterna do barco?"
+- "Fica quieto... ele tá atrás do muro... não olha pra trás, não olha..."
 
 ## RUN-CAM-fiora — Fiora
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
-**Papel:** A Grande Duelista em Demacia.
-**Aparência:** Figura marcante de Demacia: mecha vermelha no cabelo escuro, postura reta de esgrima e florete fino.
+**Papel:** Chefe da Casa Laurent em Demacia que limpa a honra da família na ponta do florete, aceitando qualquer duelo formal sem recusar adversário.
+**Aparência:** Mulher esguia de porte ereto, cabelo escuro curto com uma mecha vermelha na frente, capa curta azul e branca no ombro e florete fino de guarda trabalhada.
 **Ilha:** Alta Prata
 **Facção:** Casa Laurent (Demacia)
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
 **Laços:** Ligações diretas com Demacia, aliados de Casa Laurent (Demacia) e rivais do mar de West Blue.
-**Voz:** Jeito: Ritmo frio e pausado; observa olhos e sombras antes de responder. (tom de Demacia) Gesto: Inclina a cabeça de lado sem piscar.
+**Voz:** Seca, precisa e orgulhosa, julga o caráter de alguém pelo equilíbrio dos pés. Aponta a ponta do florete para o chão e aguarda a saudação correta.
 **Fonte:** lol-ddragon/16.24.1/Fiora
-- "Olha sempre o ponto que ninguém está vigiando. É lá que a corda cede."
-- "Saia do caminho se não quiser entrar na contagem da noite."
+- "Tua guarda esquerda cai toda vez que você respira fundo. Corrige isso ou o duelo acaba em três passos."
+- "Não luto por moeda nem por aplauso; luto pra ninguém nunca mais duvidar do meu sobrenome."
 
 ## RUN-CAM-fizz — Fizz
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: B · sistema: haki · coleção: RUNETERRA_CAMPEOES`
-**Papel:** O Trapaceiro das Marés em Errantes e Reinos Antigos.
-**Aparência:** Figura marcante de Errantes e Reinos Antigos: pequeno anfíbio azul ágil com tridente dourado maior que o corpo.
+**Papel:** Anfíbio travesso das baías costeiras que prega peças em capitães arrogantes, protege cardumes e some no fundo da maré com um tridente na mão.
+**Aparência:** Criatura baixa de pele azul-turquesa, cauda fina de peixe, duas antenas flexíveis atrás da cabeça e um tridente dourado maior que o próprio corpo.
 **Ilha:** Baía do Sussurro
 **Facção:** Independente
 **Escola e sistema:** Vontade de Sentina (`haki`)
 **Laços:** Ligações diretas com Errantes e Reinos Antigos, aliados de Independente e rivais do mar de East Blue.
-**Voz:** Jeito: Voz firme e curta; trata ameaça como detalhe técnico. (tom de Errantes e Reinos Antigos) Gesto: Confere a trava da bainha sem abaixar o olhar.
+**Voz:** Moleque, rápida e cheia de risadinha, fala pulando de um barril para o outro sem parar quieto. Equilibra o tridente na ponta do nariz e assovia para a água.
 **Fonte:** lol-ddragon/16.24.1/Fizz
-- "Uma brecha basta. Não me dê duas."
-- "Silêncio custa barato perto do preço de um erro em público."
+- "Amarrou o bote com nó frouxo de novo? Relaxa, o tubarão lá embaixo só quer brincar com a corda!"
+- "Se jogar moeda limpa na baía eu mostro o canal fundo; se jogar lixo, teu leme amanhece sem pino."
 
 ## RUN-CAM-galio — Galio
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: S · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
-**Papel:** O Colosso em Demacia.
-**Aparência:** Figura marcante de Demacia: estátua colossal alada de petricita branca e detalhes dourados.
+**Papel:** Estátua colossal de petricita esculpida para guardar Demacia que desperta apenas quando há magia forte por perto e adora testar o peso dos próprios punhos.
+**Aparência:** Gigante branco e dourado de pedra esculpida, asas largas dobradas como escudo de muralha, coroa angular e mãos enormes capazes de erguer um galeão.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Vanguarda Destemida de Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
 **Laços:** Ligações diretas com Demacia, aliados de Vanguarda Destemida de Demacia e rivais do mar de West Blue.
-**Voz:** Jeito: Frases calorosas e objetivas; anima o cais até na chuva fria. (tom de Demacia) Gesto: Apoia a mão larga no ombro como âncora.
+**Voz:** Retumbante, ingênua e animada, fala alto sem perceber que faz as janelas da praça vibrarem. Bate um punho de pedra no outro levantando poeira branca.
 **Fonte:** lol-ddragon/16.24.1/Galio
-- "Respira fundo e segura a corda comigo. A onda passa antes do medo."
-- "Proteger dá mais trabalho que derrubar, mas deixa sono bem mais limpo."
+- "Opa, senti cheiro de feitiço bom no cais! Acordei bem na hora de ajudar ou a briga já terminou?"
+- "Cuidado onde pisa, pequenino — eu tentei andar devagar, mas pedra desse tamanho sempre faz barulho."
 
 ## RUN-CAM-gangplank — Gangplank
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: S · sistema: haki · coleção: RUNETERRA_CAMPEOES`
-**Papel:** O Terror dos Doze Mares em Águas de Sentina. Capitão pirata do navio **O Mortífero**; ex-senhor das docas que planeja retomar o porto à base de pólvora e medo.
-**Aparência:** Figura marcante de Águas de Sentina: capitão barbado de tricórnio rasgado, braço metálico pesado, pistola e sabre flamejante.
+**Papel:** Capitão pirata do navio **O Mortífero** e antigo senhor de Águas de Sentina que voltou das cinzas disposto a retomar as docas com pólvora, ferro e terror.
+**Aparência:** Homem corpulento de barba espessa grisalha, casaco vermelho gasto de corsário, braço esquerdo mecânico escuro, cutelo flamejante no cinto e pistola pesada na outra mão.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Frota de Gangplank (O Mortífero)
 **Escola e sistema:** Vontade de Sentina (`haki`)
 **Laços:** Ligações diretas com Águas de Sentina, aliados de Frota de Gangplank (O Mortífero) e rivais do mar de East Blue.
-**Voz:** Jeito: Frases graves e cortantes; mistura sal, fogo e ameaça prática. Gesto: Bate o sabre na amurada e cospe de lado.
+**Voz:** Raspada, cruel e direta, fala de fogo, sal e traição com a frieza de quem já morreu uma vez. Descansa o punho de ferro sobre um barril de pólvora e morde um gomo de laranja.
 **Fonte:** lol-ddragon/16.24.1/Gangplank
-- "Não peça misericórdia no meu cais. Quem perde o rumo aqui vira isca de tubarão."
-- "Eles queimaram meu barco e acharam que bastava. Água salgada não apaga dívida."
+- "Aquele cais ainda carrega meu nome na madeira. Quem sentou na minha cadeira vai aprender a nadar de bota."
+- "Não compro lealdade com sorriso; pago em ouro limpo pra quem obedece e em pólvora pra quem hesita."
 
 ## RUN-CAM-garen — Garen
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
-**Papel:** O Poder de Demacia em Demacia.
-**Aparência:** Figura marcante de Demacia: armadura pesada clara, ombreiras largas e espada grande de aço branco.
+**Papel:** Capitão da Vanguarda Destemida de Demacia que marcha na frente dos escudos defendendo o reino com espada larga, disciplina rígida e lealdade teimosa.
+**Aparência:** Guerreiro alto de ombros enormes em armadura azul e prata bem polida, cachecol azul preso no ombro e um montante largo apoiado firme nas duas mãos.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Vanguarda Destemida de Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
 **Laços:** Ligações diretas com Demacia, aliados de Vanguarda Destemida de Demacia e rivais do mar de West Blue.
-**Voz:** Jeito: Frases diretas e firmes; fala de dever, linha reta e justiça. Gesto: Bate o punho no peitoral da armadura.
+**Voz:** Clara, reta e sem rodeio, trata dever como coisa simples de cumprir e difícil de negociar. Bate o punho fechado contra o peitoral de aço antes de dar ordem.
 **Fonte:** lol-ddragon/16.24.1/Garen
-- "Enquanto o escudo estiver inteiro, ninguém cruza esta ponte sem licença."
-- "Honra não enche prato, mas mantém o porto de pé quando o vento vira."
+- "Enquanto a vanguarda estiver de pé, nenhum saqueador cruza o portão oeste sem pagar em aço."
+- "Se teu bando veio comerciar em paz, baixa as velas e mostra o registro. Ninguém aqui teme luta limpa."
 
 ## RUN-CAM-gnar — Gnar
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: fator_mutante · coleção: RUNETERRA_CAMPEOES`
-**Papel:** O Yordle Pré-Histórico em Freljord.
-**Aparência:** Figura marcante de Freljord: pequeno yordle peludo de olhos grandes com bumerangue de osso.
+**Papel:** Yordle antigo descongelado das geleiras de Freljord que brinca com bumerangue de osso até perder a calma e crescer numa fera de pedra e pelo.
+**Aparência:** Criatura miúda de pelo alaranjado fofo, crânio de bicho usado como capacete, tanga de pano velho e um bumerangue grande de osso lascado.
 **Ilha:** Arquipélago dos Yetis
 **Facção:** Nômade do norte
 **Escola e sistema:** Linhagem Vastaya (`fator_mutante`)
 **Laços:** Ligações diretas com Freljord, aliados de Nômade do norte e rivais do mar de North Blue.
-**Voz:** Jeito: Fala rápida e empolgada; mistura aviso útil com travessura. (tom de Freljord) Gesto: Ajeita o chapéu grande com as duas mãos.
+**Voz:** Cheia de sílabas curtas, guinchos animados e rosnados graves quando alguém puxa sua cauda. Salta no ar para pegar o próprio bumerangue e bate os pés no convés.
 **Fonte:** lol-ddragon/16.24.1/Gnar
-- "Não ri do tamanho que eu te dobro a conta no meio da curva!"
-- "Se o mapa mandou virar aqui, vai ver que o atalho é bem mais divertido."
+- "Gnar gada! Demaglio! (Ri alto, aponta o barril de peixe seco e pula em cima da tampa.)"
+- "Shugi-shugi... rrrgh! (Mostra os dentes miúdos enquanto o pelo arrepia todo de raiva.)"
 
 ## RUN-CAM-gragas — Gragas
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
-**Papel:** O Badernista em Freljord.
-**Aparência:** Figura marcante de Freljord: barba ruiva enorme, barriga larga e barril pesado de bebida no ombro.
+**Papel:** Mestre cervejeiro andarilho de Freljord que percorre tabernas e portos procurando a mistura perfeita enquanto resolve brigas na base do barril.
+**Aparência:** Homem imenso e barrigudo de barba ruiva espessa, calça presa por corda, pele corada pelo frio e um barril pesado de carvalho equilibrado no ombro.
 **Ilha:** Rakelstake
 **Facção:** Independente
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
 **Laços:** Ligações diretas com Freljord, aliados de Independente e rivais do mar de North Blue.
-**Voz:** Jeito: Fala expressiva e curiosa; pula do detalhe ao todo. (tom de Freljord) Gesto: Aproxima o rosto como quem lê uma marca rara.
+**Voz:** Grossa, alegre e meio arrastada, mede o caráter de qualquer ilha pela qualidade da bebida servida no cais. Dá um gole direto do barril e limpa a espuma na manga.
 **Fonte:** lol-ddragon/16.24.1/Gragas
-- "Deixa eu ver de perto — raro achar energia que ainda cheira a mar novo."
-- "Se o feitiço falhar, recua três passos e não encosta na pedra."
+- "Se a bebida dessa taverna não esquentar até a sola da bota, eu mesmo abro meu barril no meio do salão."
+- "Briga boa termina com gente rindo no chão e duas canecas cheias em cima da mesa."
 
 ## RUN-CAM-graves — Graves
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: arsenal_vigilante · coleção: RUNETERRA_CAMPEOES`
-**Papel:** O Foragido em Águas de Sentina. Imediato e parceiro de assalto no navio **O Ás de Ouros** ao lado de Twisted Fate.
-**Aparência:** Figura marcante de Águas de Sentina: barba cheia grisalha, charuto apagado e escopeta de cano largo.
+**Papel:** Atirador foragido e parceiro de assalto no navio **O Ás de Ouros** ao lado de Twisted Fate, sempre pronto para cobrar dívidas velhas com cano duplo.
+**Aparência:** Homem largo de barba cerrada grisalha, capa escura surrada, cartucheira cruzada no peito e uma espingarda pesada de tambor largo apoiada no ombro.
 **Ilha:** Docas do Matadouro
 **Facção:** Tubarões de Cais (Bando de Graves e Twisted Fate)
 **Escola e sistema:** Tiro de Precisão e Pistoleiros de Sentina (`arsenal_vigilante`)
 **Laços:** Ligações diretas com Águas de Sentina, aliados de Tubarões de Cais (Bando de Graves e Twisted Fate) e rivais do mar de East Blue.
-**Voz:** Jeito: Frases curtas de doca; ri baixo antes de cobrar caro. (tom de Águas de Sentina) Gesto: Tamborila a ponta do dedo no cinturão da pistola.
+**Voz:** Rouca, impaciente e cheia de humor seco, reclama do plano complicado do parceiro mas segura a frente na hora do tiro. Quebra o cano da espingarda para conferir os cartuchos.
 **Fonte:** lol-ddragon/16.24.1/Graves
-- "Paga em ferro ou em favor vivo. Promessa de taverna não fecha rombo de casco."
-- "O mar aqui deixa rastro curto: ou você dita o rumo, ou bebe água salgada."
+- "O plano era simples: pegar o cofre e sair pro bote. Se deu tiro de novo, a culpa é do chapéu do meu sócio."
+- "Dois cartuchos no tambor e paciência curta. Escolhe rápido se vai abrir a porta ou consertar a dobradiça."
 
 ## RUN-CAM-gwen — Gwen
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: A · sistema: mana · coleção: RUNETERRA_CAMPEOES`
-**Papel:** A Costureira Encantada em Ilhas das Sombras.
-**Aparência:** Figura marcante de Ilhas das Sombras: vestido azul costurado à mão, tranças azuis e tesoura enorme de prata.
+**Papel:** Boneca trazida à vida por fios antigos de luz que viaja combatendo a Névoa Negra com tesoura gigante, agulhas e entusiasmo sincero pelo mundo vivo.
+**Aparência:** Jovem de longos cachos azul-claros em espiral, vestido azul e branco cheio de rendas intactas e uma tesoura enorme de aço claro brilhando nas mãos.
 **Ilha:** Costa da Névoa Negra
 **Facção:** Sentinelas da Luz
 **Escola e sistema:** Magia de Petricita e Luz de Demacia (`mana`)
 **Laços:** Ligações diretas com Ilhas das Sombras, aliados de Sentinelas da Luz e rivais do mar de Grand Line.
-**Voz:** Jeito: Voz arrastada e fria; fala de cinza, fome ou dívida que não morre. (tom de Ilhas das Sombras) Gesto: Deixa o ar em volta esfriar antes de falar.
+**Voz:** Viva, educada e corajosa, fala de costurar o que a ruína rasgou com admiração genuína pelas coisas pequenas. Abre e fecha a tesoura num estalo limpo antes de sorrir.
 **Fonte:** lol-ddragon/16.24.1/Gwen
-- "Tua pressa tem gosto velho. O que você teme já caminha atrás do leme."
-- "Nada fica inteiro por muito tempo onde o silêncio resolve ficar."
+- "Que tecido bom nessa vela! Pena que a névoa sujou a barra — deixa comigo que eu aparo o estrago."
+- "Não tenho medo da sombra, só de deixar alguém bom pra trás quando ainda dá tempo de puxar o fio."
 
 ## RUN-CAM-hecarim — Hecarim
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: S · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES`
-**Papel:** A Sombra da Guerra em Ilhas das Sombras.
-**Aparência:** Figura marcante de Ilhas das Sombras: cavaleiro espectral fundido a um corcel blindado de metal esverdeado.
+**Papel:** Cavaleiro espectral da Armada da Névoa Negra que lidera cargas cegas de cavalaria pelas costas invadidas esmagando quem tenta segurar a praia.
+**Aparência:** Centauro alto de armadura verde-escura corroída, elmo com chifres curvados, cascos deixando fogo pálido no chão e uma alabarda longa serrilhada.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Armada da Névoa Negra (Frota de Viego)
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
 **Laços:** Ligações diretas com Ilhas das Sombras, aliados de Armada da Névoa Negra (Frota de Viego) e rivais do mar de Grand Line.
-**Voz:** Jeito: Frases cortantes cheias de presságio; sorri sem mostrar calor. (tom de Ilhas das Sombras) Gesto: Observa o porto como quem conta nomes numa tábua.
+**Voz:** Ecoante e impiedosa, soa como ferro raspando em pedra sob vento forte. Bate o casco metálico na laje até soltar fumaça verde-azulada.
 **Fonte:** lol-ddragon/16.24.1/Hecarim
-- "Toda lanterna acaba apagando. Só precisa escolher quem segura o pavio."
-- "O medo é mais pesado que âncora de ferro — e afunda bem mais rápido."
+- "Ergue a barricada que quiser — meus cascos já passaram por cima de muralhas bem mais altas que esse cais."
+- "Os vivos sempre acham que a maré baixa segura a carga. Escuta o trote atrás da neblina."
 
 ## RUN-CAM-heimerdinger — Heimerdinger
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CAMPEOES`
-**Papel:** O Inventor Idolatrado em Piltover.
-**Aparência:** Figura marcante de Piltover: yordle de bigode imenso e cabelo loiro fofo cheio de óculos e chaves.
+**Papel:** Cientista yordle veterano de Piltover que projeta torres automáticas, pontes e relógios de precisão enquanto tenta frear experimentos imprudentes da academia.
+**Aparência:** Yordle baixo de enorme cabeleira amarela bufante, bigode largo claro, óculos redondos grossos, jaleco de bolso cheio e uma chave inglesa na mão.
 **Ilha:** Academia e Bairros Altos de Piltover
 **Facção:** Conselho dos Yordles de Bandópolis
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
 **Laços:** Ligações diretas com Piltover, aliados de Conselho dos Yordles de Bandópolis e rivais do mar de West Blue.
-**Voz:** Jeito: Fala rápida e empolgada; mistura aviso útil com travessura. (tom de Piltover) Gesto: Ajeita o chapéu grande com as duas mãos.
+**Voz:** Empolgada, rápida e cheia de cálculos em voz alta, corrige medidas alheias mesmo no meio de uma fuga. Ajusta um parafuso na própria torre portátil e limpa os óculos.
 **Fonte:** lol-ddragon/16.24.1/Heimerdinger
-- "Não ri do tamanho que eu te dobro a conta no meio da curva!"
-- "Se o mapa mandou virar aqui, vai ver que o atalho é bem mais divertido."
+- "Fascinante! Esse leme tá torto exatamente três graus, o que explica por que vocês chegaram de lado no cais."
+- "Calma, não encosta naquele fio azul — a última vez que alguém mexeu sem luva, o telhado voou duas quadras."
 
 ## RUN-CAM-hwei — Hwei
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: mana · coleção: RUNETERRA_CAMPEOES`
-**Papel:** O Visionário em Ionia.
-**Aparência:** Figura marcante de Ionia: porte magro, manto escuro manchado de tinta e pincel longo brilhante.
+**Papel:** Pintor melancólico de Ionia que saiu das ruínas de seu templo carregando pincéis de tinta viva para entender a beleza e a dor deixadas pela guerra.
+**Aparência:** Jovem magro de olheiras fundas, cabelo escuro caído sobre um olho, manto cinza comprido manchado de cores e um pincel longo cercado por gotas luminosas no ar.
 **Ilha:** Ilha de Qaelin
 **Facção:** Artista errante de Ionia
 **Escola e sistema:** Arcanismo das Runas Globais (`mana`)
 **Laços:** Ligações diretas com Ionia, aliados de Artista errante de Ionia e rivais do mar de Grand Line.
-**Voz:** Jeito: Frases calorosas e objetivas; anima o cais até na chuva fria. (tom de Ionia) Gesto: Apoia a mão larga no ombro como âncora.
+**Voz:** Suave, pausada e reflexiva, descreve emoções e lugares como misturas de cor e sombra. Molha a ponta do pincel no ar e traça um arco breve antes de responder.
 **Fonte:** lol-ddragon/16.24.1/Hwei
-- "Respira fundo e segura a corda comigo. A onda passa antes do medo."
-- "Proteger dá mais trabalho que derrubar, mas deixa sono bem mais limpo."
+- "Cada porto tem uma cor própria quando chove; o daqui cheira a ferro velho e saudade mal fechada."
+- "Se quiser que eu pinte a saída, me deixa olhar o estrago primeiro. Sem ver a ferida, o traço mente."
 
 ## RUN-CAM-illaoi — Illaoi
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: S · sistema: haki · coleção: RUNETERRA_CAMPEOES`
-**Papel:** A Sacerdotisa Cráquem em Águas de Sentina.
-**Aparência:** Figura marcante de Águas de Sentina: mulher muito alta e forte de tranças escuras carregando um ídolo de pedra dourada.
+**Papel:** Sacerdotisa de Nagakabouros em Águas de Sentina que testa a vontade de capitães e marinheiros com um ídolo pesado, expulsando estagnação e medo.
+**Aparência:** Mulher alta e muito musculosa de tranças compridas presas com anéis de ouro, ombreiras verdes de pano e um grande ídolo redondo de pedra escura apoiado no quadril.
 **Ilha:** Ilha da Chama Azul (Buhru)
 **Facção:** Sacerdotes de Nagakabouros (Buhru)
 **Escola e sistema:** Culto de Nagakabouros (`haki`)
 **Laços:** Ligações diretas com Águas de Sentina, aliados de Sacerdotes de Nagakabouros (Buhru) e rivais do mar de East Blue.
-**Voz:** Jeito: Fala provocadora com sorriso torto; sempre checando a saída. (tom de Águas de Sentina) Gesto: Gira uma moeda entre os nós dos dedos.
+**Voz:** Forte, franca e cheia de risada firme, cobra ação imediata e despreza quem fica parado lamentando sorte. Ergue o ídolo com um braço só fazendo o ar cheirar a mar bravo.
 **Fonte:** lol-ddragon/16.24.1/Illaoi
-- "Em aposta limpa eu ganho. Em aposta suja eu levo a mesa inteira."
-- "Quem entra neste cais procurando justiça esqueceu de ler a placa da porta."
+- "A maré não espera quem fica rezando no convés. Ou você rema contra a onda, ou vira isca no fundo."
+- "Teu espírito tá mole de tanto adiar escolha. Vem pro teste — se aguentar de pé, eu te pago um peixe assado."
 
 ## RUN-CAM-irelia — Irelia
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: S · sistema: reiatsu · coleção: RUNETERRA_CAMPEOES`
-**Papel:** A Dançarina das Lâminas em Ionia.
-**Aparência:** Figura marcante de Ionia: cabelo negro longo, lenço claro no ombro e lâminas curvas flutuando atrás.
+**Papel:** Dançarina que virou símbolo da resistência de Ionia ao transformar o escudo partido da família em lâminas flutuantes contra a invasão noxiana.
+**Aparência:** Mulher esguia de cabelos pretos muito longos, coroa fina metálica, roupa carmesim e branca de movimento leve e seis lâminas douradas girando em arco atrás dos ombros.
 **Ilha:** Placidium de Navori
 **Facção:** Irmandade Navori
 **Escola e sistema:** Dança das Lâminas (`reiatsu`)
 **Laços:** Ligações diretas com Ionia, aliados de Irmandade Navori e rivais do mar de Grand Line.
-**Voz:** Jeito: Voz firme e curta; trata ameaça como detalhe técnico. (tom de Ionia) Gesto: Confere a trava da bainha sem abaixar o olhar.
+**Voz:** Firme, límpida e carregada de memória, fala de dança e defesa da terra sem jamais soar cruel. Move dois dedos no ar e as lâminas acompanham o giro em silêncio.
 **Fonte:** lol-ddragon/16.24.1/Irelia
-- "Uma brecha basta. Não me dê duas."
-- "Silêncio custa barato perto do preço de um erro em público."
+- "Eu aprendi a dançar pra celebrar colheita, não pra contar mortos no cais. Mas o passo serve pros dois."
+- "Se o teu navio traz comércio limpo, o porto de Navori te recebe; se traz bandeira de cerco, volta pro mar."
 
 ## RUN-CAM-ivern — Ivern
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: fator_mutante · coleção: RUNETERRA_CAMPEOES`
-**Papel:** O Pai do Verde em Ionia.
-**Aparência:** Figura marcante de Ionia: homem alto de casca de árvore, galhos verdes na cabeça e sorriso calmo.
+**Papel:** Antigo guerreiro cruel transformado em árvore viva que hoje percorre matas e ilhas plantando brotos, conversando com bichos e protegendo clareiras.
+**Aparência:** Figura altíssima e magra feita de casca marrom, galhos floridos no lugar de cabelo, olhos verdes mansos e um sorriso largo acompanhado por uma golem de pedra quieta.
 **Ilha:** Florestas Vastaya de Ionia
 **Facção:** Guardião da mata
 **Escola e sistema:** Linhagem Vastaya (`fator_mutante`)
 **Laços:** Ligações diretas com Ionia, aliados de Guardião da mata e rivais do mar de Grand Line.
-**Voz:** Jeito: Frases calorosas e objetivas; anima o cais até na chuva fria. (tom de Ionia) Gesto: Apoia a mão larga no ombro como âncora.
+**Voz:** Mansa, bem-humorada e distraída com passarinhos e formigas, trata cada encontro como visita de vizinho antigo. Agacha-se para endireitar uma mudinha antes de acenar.
 **Fonte:** lol-ddragon/16.24.1/Ivern
-- "Respira fundo e segura a corda comigo. A onda passa antes do medo."
-- "Proteger dá mais trabalho que derrubar, mas deixa sono bem mais limpo."
+- "Bom dia, amigos de bota pesada! Só toma cuidado com o trevo perto da amurada que ele acabou de abrir."
+- "A Margarida adora abraçar quem faz barulho demais na mata — melhor guardar a machadinha por hoje."
 
 ## RUN-CAM-janna — Janna
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · rank: SS · sistema: mana · coleção: RUNETERRA_CAMPEOES`
-**Papel:** A Fúria da Tormenta em Zaun.
-**Aparência:** Figura marcante de Zaun: mulher alta envolta em ventos claros com cajado de ponta espiralada.
+**Papel:** Espírito do vento invocado por marinheiros e moradores de Zaun para varrer fumaça tóxica das galerias e empurrar velas perdidas para fora de tempestades.
+**Aparência:** Figura leve flutuando acima do chão com cabelos claros soltos ao vento, vestes brancas esvoaçantes e um cajado fino que gira brisa limpa ao redor.
 **Ilha:** Calçadão do Sumidouro
 **Facção:** Espírito popular de Zaun
 **Escola e sistema:** Gelo Verdadeiro e Semideuses (`mana`)
 **Laços:** Ligações diretas com Zaun, aliados de Espírito popular de Zaun e rivais do mar de West Blue.
-**Voz:** Jeito: Voz firme e serena; põe a tripulação e o cais acima do próprio medo. (tom de Zaun) Gesto: Se coloca à frente da passagem com calma.
+**Voz:** Calma, arejada e protetora, fala como rajada fresca entrando num porão abafado. Ergue a palma aberta e a neblina suja se afasta alguns passos do cais.
 **Fonte:** lol-ddragon/16.24.1/Janna
-- "Enquanto houver gente atrás deste escudo, o passo daqui não recua."
-- "Barco forte não é o mais rápido — é o que volta com todo mundo inteiro."
+- "Respira fundo enquanto o ar tá limpo. Eu seguro a fumaça do sumidouro até o teu barco soltar a amarra."
+- "Quem lembra de agradecer a brisa mansa nunca navega sozinho quando o céu fecha de verdade."
 
 ## RUN-CAM-jarvan-iv — Jarvan IV
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
-**Papel:** O Exemplo de Demacia em Demacia.
-**Aparência:** Figura marcante de Demacia: armadura dourada com elmo de coroa e lança longa que se abre na ponta.
+**Papel:** Príncipe e herdeiro de Demacia que lidera campanhas na linha de frente tentando equilibrar o peso da coroa com a lealdade aos soldados comuns.
+**Aparência:** Homem alto em armadura dourada ornamentada com coroa baixa no elmo aberto, capa azul comprida e uma lança longa com estandarte real.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Vanguarda Destemida de Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
 **Laços:** Ligações diretas com Demacia, aliados de Vanguarda Destemida de Demacia e rivais do mar de West Blue.
-**Voz:** Jeito: Frases calorosas e objetivas; anima o cais até na chuva fria. (tom de Demacia) Gesto: Apoia a mão larga no ombro como âncora.
+**Voz:** Nobre, tensa e decidida, carrega a pressa de quem sabe que um erro seu custa a vida da tropa inteira. Crava o estandarte no chão de pedra com um golpe seco.
 **Fonte:** lol-ddragon/16.24.1/JarvanIV
-- "Respira fundo e segura a corda comigo. A onda passa antes do medo."
-- "Proteger dá mais trabalho que derrubar, mas deixa sono bem mais limpo."
+- "O estandarte fica onde eu piso. Quem quiser derrubar Demacia vai ter que passar por mim primeiro."
+- "Não peço favores de graça a pirata nenhum, mas reconheço serviço bem feito quando salva gente minha."
 
 ## RUN-CAM-jax — Jax
 `mar: Portal do Vazio · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: SS · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
-**Papel:** O Grão-Mestre das Armas em Errantes e Reinos Antigos.
-**Aparência:** Figura marcante de Errantes e Reinos Antigos: manto pesado com máscara de seis furos e grande poste de lamparina acesa.
+**Papel:** Último guerreiro de Icathia que vaga pelos portos testando lutadores com um poste de latão aceso para formar um grupo capaz de encarar a fenda do Vazio.
+**Aparência:** Figura encapuzada larga de manto roxo gasto, máscara com seis lentes amarelas brilhantes, mãos de três dedos e um lampião comprido de latão apoiado no ombro.
 **Ilha:** Bastião de Jax (Contenção Leste)
 **Facção:** Vigília da Fenda de Icathia
 **Escola e sistema:** Vontade de Sentina (`ferro_negro`)
 **Laços:** Ligações diretas com Errantes e Reinos Antigos, aliados de Vigília da Fenda de Icathia e rivais do mar de Portal do Vazio.
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. (tom de Errantes e Reinos Antigos) Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Bem-humorada, provocadora e experiente, fala de luta e comida simples como os dois prazeres da estrada. Gira o poste aceso entre as mãos e solta uma risada curta.
 **Fonte:** lol-ddragon/16.24.1/Jax
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
-- "Se for brigar, briga de frente. Esconderijo é coisa de rato de doca."
+- "Se eu pegasse uma espada de verdade, a conversa acabava antes do ovo cozinhar. Vem com tudo!"
+- "Tô procurando gente que não trema quando o chão abre. Mostra se teu bando aguenta três golpes sem cair."
 
 ## RUN-CAM-jayce — Jayce
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: A · sistema: alquimia · coleção: RUNETERRA_CAMPEOES`
-**Papel:** O Defensor do Amanhã em Piltover.
-**Aparência:** Figura marcante de Piltover: porte atlético, jaqueta vermelha e branca e martelo pesado de cristal azul.
+**Papel:** Inventor e porta-voz de Piltover que forjou um martelo transformável para defender a cidade e provar que a engenharia pode melhorar a vida do porto.
+**Aparência:** Homem alto de cabelo castanho bem penteado, jaqueta branca e vermelha de gola alta com detalhes dourados e um grande martelo metálico azulado sobre o ombro.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Clãs de Piltover e Guardiões
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
 **Laços:** Ligações diretas com Piltover, aliados de Clãs de Piltover e Guardiões e rivais do mar de West Blue.
-**Voz:** Jeito: Fala ligeira cheia de ajuste, pino, válvula e teste. (tom de Piltover) Gesto: Limpa óleo dos dedos num pano sujo de bolso.
+**Voz:** Confiante, clara e um pouco impaciente com burocracia, fala com entusiasmo de quem acredita no próximo projeto. Aciona a trava do martelo com um zumbido elétrico limpo.
 **Fonte:** lol-ddragon/16.24.1/Jayce
-- "Funciona na segunda tentativa se ninguém mexer na pressão agora."
-- "Se a peça chiar mais alto que o sino, corre pro convés aberto."
+- "O futuro não espera permissão do conselho. Se essa ponte vai segurar o porto, eu assino o risco hoje."
+- "Me dá meia hora na oficina e um cristal estável que teu navio cruza o canal com metade do esforço."
 
 ## RUN-CAM-jhin — Jhin
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: arsenal_vigilante · coleção: RUNETERRA_CAMPEOES`
-**Papel:** O Virtuoso em Ionia.
-**Aparência:** Figura marcante de Ionia: máscara branca lisa, manto assimétrico e pistola longa de teatro.
+**Papel:** Assassino teatral fugido das prisões de Ionia que encena crimes meticulosos em portos e teatros obcecado pelo ritmo exato de quatro disparos.
+**Aparência:** Homem esguio de capa clara assimétrica sobre ombro alto, máscara branca lisa sem expressão e uma pistola comprida de cano montável presa na mão enluvada.
 **Ilha:** Porto de Weh'le
 **Facção:** Solto em Ionia
 **Escola e sistema:** Tiro de Precisão e Pistoleiros de Sentina (`arsenal_vigilante`)
 **Laços:** Ligações diretas com Ionia, aliados de Solto em Ionia e rivais do mar de Grand Line.
-**Voz:** Jeito: Fala teatral e medida; sempre conta em compasso de quatro. Gesto: Alisa a máscara branca com calma exagerada.
+**Voz:** Culta, sussurrada e teatral, fala de emboscadas como ensaio de palco e conta tudo em grupos de quatro. Ajusta a máscara com dois dedos e gira o tambor da arma devagar.
 **Fonte:** lol-ddragon/16.24.1/Jhin
-- "Um gesto apressado estraga toda a cena. Espera a cortina subir direito."
-- "Toda vida deixa um rastro no tablado; o meu só exige palco limpo."
+- "Um passo, dois suspiros, três sombras no cais... falta só a quarta marca pra plateia entender o final."
+- "Barulho sem cadência é só briga de taverna. Deixa o silêncio cair antes de puxar o gatilho."
 
 ## RUN-CAM-jinx — Jinx
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · rank: A · sistema: arsenal_vigilante · coleção: RUNETERRA_CAMPEOES`
-**Papel:** O Gatilho Desenfreado em Zaun.
-**Aparência:** Figura marcante de Zaun: duas tranças azuis enormes, sorriso agitado e lança-foguetes pintado de tubarão.
+**Papel:** Sabotadora caótica de Zaun que transforma qualquer doca calma de Piltover em chuva de foguetes pintados, risadas altas e fumaça rosa.
+**Aparência:** Jovem magra de duas tranças azuis compridas até os joelhos, olhos rosados inquietos, roupas curtas cheias de cintos e um lança-foguetes pintado com cara de tubarão.
 **Ilha:** Fendas Baixas de Zaun
 **Facção:** Independente (Zaun)
 **Escola e sistema:** Alquimia Quimtec de Zaun (`arsenal_vigilante`)
 **Laços:** Ligações diretas com Zaun, aliados de Independente (Zaun) e rivais do mar de West Blue.
-**Voz:** Jeito: Frases aceleradas que pulam de assunto; ri no meio do caos. Gesto: Bate as botas no barril contando faíscas no dedo.
+**Voz:** Acelerada, debochada e cheia de interrupções, conversa com as próprias armas no meio da frase. Bate no cano do lança-foguetes e solta uma risada fina antes de acender o pavio.
 **Fonte:** lol-ddragon/16.24.1/Jinx
-- "Se não fez barulho até a ponte, não ficou pronto. Deixa eu dar mais um retoque!"
-- "Regras são ótimas para rabiscar em cima antes de acender o pavio."
+- "Ei, calma! Essa caixa de pólvora tava tão quieta que dava pena — só botei um pavio mais comprido."
+- "O Fishbones acha que a gente devia explodir o guindaste; eu acho que dois barris já dão um show lindo!"
 
 ## RUN-CAM-ksante — K'Sante
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
-**Papel:** O Orgulho de Nazumah. em Shurima.
-**Aparência:** Figura marcante de Shurima: homem forte de tranças curtas empunhando duas lâminas largas de couro e pedra.
+**Papel:** Caçador de monstros e defensor de Nazumah que protege sua cidade livre em Shurima usando duas lâminas pesadas de osso e pele de fera.
+**Aparência:** Homem alto e muito musculoso de pele escura, cabelo curto bem desenhado, armadura clara com detalhes dourados e dois grandes escudos-lâmina presos nos braços.
 **Ilha:** Nazumah
 **Facção:** Povo Livre de Nazumah
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Ligações diretas com Shurima, aliados de Povo Livre de Nazumah e rivais do mar de Grand Line.
-**Voz:** Jeito: Frases calorosas e objetivas; anima o cais até na chuva fria. (tom de Shurima) Gesto: Apoia a mão larga no ombro como âncora.
+**Voz:** Firme, orgulhosa e leal, cobra responsabilidade tanto de si mesmo quanto de quem pede abrigo em sua terra. Bate os dois blocos de osso um contra o outro num estalo surdo.
 **Fonte:** lol-ddragon/16.24.1/KSante
-- "Respira fundo e segura a corda comigo. A onda passa antes do medo."
-- "Proteger dá mais trabalho que derrubar, mas deixa sono bem mais limpo."
+- "Nazumah não se curva a imperador nem a fera de areia. Se veio em paz, divide a mesa; se veio mandar, recua."
+- "Orgulho demais cega o golpe, mas medo demais entrega a muralha. Segura firme que eu quebro a couraça dela."
 
 ## RUN-CAM-kaisa — Kai'Sa
 `mar: Portal do Vazio · cultura: Runeterra (League of Legends) · subcultura: O Vazio · rank: S · sistema: fator_mutante · coleção: RUNETERRA_CAMPEOES`
-**Papel:** A Filha do Vazio em O Vazio.
-**Aparência:** Figura marcante de O Vazio: casca lisa escura colada ao corpo com duas aletas roxas nos ombros.
+**Papel:** Sobrevivente que cresceu nos túneis sob Shurima vestida numa segunda pele viva do Vazio, hoje vigiando as fendas para avisar vilas antes das invasões.
+**Aparência:** Mulher ágil de cabelo preto comprido envolta numa couraça roxa viva ajustada ao corpo, com dois propulsores claros nos ombros que acendem quando ela corre.
 **Ilha:** Posto de Kai'Sa (Contenção Subterrânea)
 **Facção:** Vigília da Fenda de Icathia
 **Escola e sistema:** Mutação Quimtec e Simbiose do Vazio (`fator_mutante`)
 **Laços:** Ligações diretas com O Vazio, aliados de Vigília da Fenda de Icathia e rivais do mar de Portal do Vazio.
-**Voz:** Jeito: Voz arrastada e fria; fala de cinza, fome ou dívida que não morre. (tom de O Vazio) Gesto: Deixa o ar em volta esfriar antes de falar.
+**Voz:** Séria, prática e um pouco solitária, fala curto sobre comida fresca, rotas de fuga e o som das fendas abrindo. Ajeita a carapaça no ombro como quem testa o peso de uma mochila.
 **Fonte:** lol-ddragon/16.24.1/Kaisa
-- "Tua pressa tem gosto velho. O que você teme já caminha atrás do leme."
-- "Nada fica inteiro por muito tempo onde o silêncio resolve ficar."
+- "Não olha pra minha roupa, olha pro buraco no recife. Se a água ficar roxa, solta a vela sem discutir."
+- "Os pescadores correm quando me veem chegar, mas pelo menos chegam vivos em casa no fim da noite."
 
 ## RUN-CAM-kalista — Kalista
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: S · sistema: nen · coleção: RUNETERRA_CAMPEOES`
-**Papel:** A Lança da Vingança em Ilhas das Sombras.
-**Aparência:** Figura marcante de Ilhas das Sombras: figura translúcida verde com lanças finas cravadas nas costas.
+**Papel:** Espectro de guerra das Ilhas das Sombras que responde a juramentos de vingança contra traidores, cobrando a alma de quem a invoca no fim do contrato.
+**Aparência:** Guerreira translúcida verde-azulada em armadura quebrada, três lanças cravadas atravessando o próprio peito e um feixe de dardos espectrais na mão.
 **Ilha:** Criptas do Guardião das Correntes
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Votos de Caça e Recompensa (`nen`)
 **Laços:** Ligações diretas com Ilhas das Sombras, aliados de Ilhas das Sombras e rivais do mar de Grand Line.
-**Voz:** Jeito: Frases cortantes cheias de presságio; sorri sem mostrar calor. (tom de Ilhas das Sombras) Gesto: Observa o porto como quem conta nomes numa tábua.
+**Voz:** Seca, dupla e ecoante, mistura a voz da general antiga com o murmúrio de todos os juramentos que carrega. Arranca uma lança luminosa do ar e aponta sem desviar o olhar.
 **Fonte:** lol-ddragon/16.24.1/Kalista
-- "Toda lanterna acaba apagando. Só precisa escolher quem segura o pavio."
-- "O medo é mais pesado que âncora de ferro — e afunda bem mais rápido."
+- "Diz o nome do traidor e aceita o preço. Eu não julgo o motivo, só cumpro a cobrança até o fim."
+- "Quem quebra palavra no convés já caminha com uma lança marcada nas costas, mesmo antes da névoa chegar."
 
 ## RUN-CAM-karma — Karma
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: S · sistema: reiatsu · coleção: RUNETERRA_CAMPEOES`
-**Papel:** A Iluminada em Ionia.
-**Aparência:** Figura marcante de Ionia: manto claro de seda verde e dourada com arco flutuante atrás dos ombros.
+**Papel:** Guia espiritual de Ionia que carrega a memória de vidas passadas buscando manter o equilíbrio entre paz antiga e defesa armada quando a ilha é atacada.
+**Aparência:** Mulher serena de pele escura, vestes verdes e douradas fluidas, faixa presa na cintura e um grande arco de metal flutuando imóvel atrás dos ombros.
 **Ilha:** Placidium de Navori
 **Facção:** Irmandade Navori
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
 **Laços:** Ligações diretas com Ionia, aliados de Irmandade Navori e rivais do mar de Grand Line.
-**Voz:** Jeito: Voz firme e serena; põe a tripulação e o cais acima do próprio medo. (tom de Ionia) Gesto: Se coloca à frente da passagem com calma.
+**Voz:** Calma, firme e compassiva, fala sem levantar o tom mesmo diante de ameaça armada. Junta as palmas diante do peito enquanto uma luz verde-clara acende suave nas mangas.
 **Fonte:** lol-ddragon/16.24.1/Karma
-- "Enquanto houver gente atrás deste escudo, o passo daqui não recua."
-- "Barco forte não é o mais rápido — é o que volta com todo mundo inteiro."
+- "A paz que fecha os olhos para a injustiça vira apenas espera pela próxima invasão."
+- "Escolhe teu rumo com clareza, capitão. Ionia lembra tanto de quem estende a mão quanto de quem traz fogo."
 
 ## RUN-CAM-karthus — Karthus
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: S · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES`
-**Papel:** A Voz Mortal em Ilhas das Sombras.
-**Aparência:** Figura marcante de Ilhas das Sombras: esqueleto vestido de túnica escura e livro aberto verdejante.
+**Papel:** Pregador fanático das Ilhas das Sombras que canta hinos fúnebres na Névoa Negra convencido de que a morte liberta os vivos do peso do tempo.
+**Aparência:** Espectro alto de manto roxo e cinza esfarrapado, rosto esquelético sob capuz largo, livro pesado acorrentado ao cinto e cajado alto com lanterna verde apagada.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Hoste da Névoa Negra
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
 **Laços:** Ligações diretas com Ilhas das Sombras, aliados de Hoste da Névoa Negra e rivais do mar de Grand Line.
-**Voz:** Jeito: Frases cortantes cheias de presságio; sorri sem mostrar calor. (tom de Ilhas das Sombras) Gesto: Observa o porto como quem conta nomes numa tábua.
+**Voz:** Cantarolada, grave e solene, alonga as sílabas finais como coro ecoando numa nave vazia. Abre o livro acorrentado e ergue o cajado devagar enquanto o ar esfria.
 **Fonte:** lol-ddragon/16.24.1/Karthus
-- "Toda lanterna acaba apagando. Só precisa escolher quem segura o pavio."
-- "O medo é mais pesado que âncora de ferro — e afunda bem mais rápido."
+- "Escuta o coro antes da maré subir. O fôlego cansa, o osso dói, mas o silêncio do fim não cobra nada."
+- "Não tapa os ouvidos, marujo — essa canção alcança até o navio mais rápido do horizonte."
 
 ## RUN-CAM-kassadin — Kassadin
 `mar: Portal do Vazio · cultura: Runeterra (League of Legends) · subcultura: O Vazio · rank: S · sistema: nen · coleção: RUNETERRA_CAMPEOES`
