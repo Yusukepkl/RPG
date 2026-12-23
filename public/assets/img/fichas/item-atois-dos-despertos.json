@@ -1,0 +1,66 @@
+[
+  {
+    "id": "lanca-de-raiz-dura-sem-ferro",
+    "nome": "Lança de Raiz Dura Sem Ferro",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/atois-dos-despertos.md",
+    "aparencia": "Lança longa inteira de madeira escura densa em diagonal, sem qualquer peça metálica, com ponta branca aguda de osso marinho polido firmemente amarrada por tiras trançadas de fibra clara. Acabamento fosco oleado e limpo, sem inscrições. Repousa sozinha sobre madeira escura sob iluminação quente suave.",
+    "arquivo": null
+  },
+  {
+    "id": "funda-de-corda-de-rede",
+    "nome": "Funda de Corda de Rede",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/atois-dos-despertos.md",
+    "aparencia": "Funda artesanal trançada em corda clara de rede já suavemente desbotada de sal, vista inteira em curva aberta com bolso de tecido trançado no centro e nó duplo vermelho marcante numa extremidade. Sem metal nem letras. Repousa sozinha sobre madeira escura e pergaminho sob luz clara.",
+    "arquivo": null
+  },
+  {
+    "id": "ima-de-conferencia-de-carpinteiro",
+    "nome": "Ímã de Conferência de Carpinteiro",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/atois-dos-despertos.md",
+    "aparencia": "Pedra escura oval e lisa bem polida, encaixada firmemente numa alça curta de osso claro com cordão grosso trançado preso na base. Aspecto rústico e funcional, sem inscrições nem símbolos. Repousa inteira e sozinha sobre tábuas escuras de madeira sob luz lateral morna.",
+    "arquivo": null
+  },
+  {
+    "id": "mascara-de-mergulho-de-vidro-espesso",
+    "nome": "Máscara de Mergulho de Vidro Espesso",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/atois-dos-despertos.md",
+    "aparencia": "Máscara oval robusta de borracha escura flexível com aro claro entalhado em osso polido e lente única de vidro grosso levemente azulado. Tira traseira larga enrolada de lado, sem texto nem marcas. Objeto inteiro em três quartos sobre madeira escura úmida sob iluminação fria suave.",
+    "arquivo": null
+  },
+  {
+    "id": "luvas-de-algodao-grosso-de-iago",
+    "nome": "Luvas de Algodão Grosso de Iago",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/atois-dos-despertos.md",
+    "aparencia": "Par de luvas grossas de algodão cru bege repousando lado a lado sobre madeira escura. Costuras duplas reforçadas nas palmas e dedos robustos com textura macia e leve brilho de sal seco. Sem etiquetas nem letras. Iluminação quente lateral realçando o relevo do tecido.",
+    "arquivo": null
+  },
+  {
+    "id": "agua-de-acucar-e-folha-calma",
+    "nome": "Água de Açúcar e Folha Calma",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/atois-dos-despertos.md",
+    "aparencia": "Garrafa simples de vidro verde translúcido tampada por rolha natural de cortiça, cheia de líquido claro onde boiam dois raminhos inteiros de folhas verdes delicadas. Superfície limpa sem rótulo nem palavras. Objeto inteiro centralizado sobre pergaminho amarelado e madeira escura sob luz suave natural.",
+    "arquivo": null
+  },
+  {
+    "id": "casco-de-madeira-pura-com-pinos-de-raiz",
+    "nome": "Casco de Madeira Pura com Pinos de Raiz",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/atois-dos-despertos.md",
+    "aparencia": "Painel quadrado grosso formado por tábuas paralelas de madeira escura densa unidas apenas por fileiras de pinos redondos de madeira clara perfeitamente lixados, sem um único prego de ferro. Leves veios oleados visíveis. Repousa inteiro em três quartos sobre bancada escura sob luz lateral quente.",
+    "arquivo": null
+  },
+  {
+    "id": "lanterna-verde-do-primeiro-refugio",
+    "nome": "Lanterna Verde do Primeiro Refúgio",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/atois-dos-despertos.md",
+    "aparencia": "Lanterna artesanal quadrada construída totalmente em madeira dura escura e encaixes de osso claro, sem peças de ferro. Vidro espesso verde-mar translucente guardando chama amarela firme e calma no interior. Alça trançada de fibra no topo, sem letras. Repousa inteira sobre madeira escura.",
+    "arquivo": null
+  }
+]
