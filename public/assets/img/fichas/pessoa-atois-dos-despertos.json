@@ -3,7 +3,7 @@
     "id": "clovis-chaves",
     "nome": "Clóvis Chaves",
     "tipo": "pessoa",
-    "fonte": "docs/lore/textos/pessoas-culturas/atois-dos-despertos.md",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Idoso magro e alto de setenta e um anos, pele morena retinta marcada de sol, cabelos brancos curtíssimos e barba bem aparada. Postura serena e mãos habilidosas. Veste camisa simples de algodão azul-claro, calça arregaçada e avental de pano cru. Segura um pino grosso de madeira polida e um pequeno ímã escuro amarrado num cordão. Fundo ventilado de estaleiro de madeira sem pregos metálicos.",
     "arquivo": null
   },
@@ -11,7 +11,7 @@
     "id": "eliane-lacerda",
     "nome": "Eliane Lacerda",
     "tipo": "pessoa",
-    "fonte": "docs/lore/textos/pessoas-culturas/atois-dos-despertos.md",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Mulher de trinta e nove anos, porte gentil e firme, pele clara com pequenas linhas de riso, cabelo castanho-avermelhado em coque solto e óculos finos. Veste vestido simples verde-folha com bolsos, cardigã leve bege e sandálias baixas. Segura dois cadernos didáticos abertos junto ao peito com sorriso acolhedor. Fundo iluminado de pequena sala de leitura com janela aberta e lanterna verde.",
     "arquivo": null
   },
@@ -19,7 +19,7 @@
     "id": "kauan-duarte",
     "nome": "Kauan Duarte",
     "tipo": "pessoa",
-    "fonte": "docs/lore/textos/pessoas-culturas/atois-dos-despertos.md",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Menino de onze anos, magrinho e solar, pele parda dourada, cabelo cacheado curto e sorriso largo de quem cresceu na praia. Veste camiseta simples clara, calção azul desbotado e colar de barbante. Segura uma pequena rede enrolada num braço e duas pulseirinhas de concha colorida na outra mão. Fundo claro de praia arenosa com barcos de pesca simples e céu azul.",
     "arquivo": null
   },
@@ -27,7 +27,7 @@
     "id": "miriam-porto",
     "nome": "Miriam Porto",
     "tipo": "pessoa",
-    "fonte": "docs/lore/textos/pessoas-culturas/atois-dos-despertos.md",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Mulher esguia e alerta de trinta e quatro anos, pele clara queimada de mar, cabelos pretos presos sob lenço cinza fosco e olhar vigilante. Veste casaco leve cinza impermeável, calça prática escura e cinto com pequena luneta de latão. Segura uma luneta aberta olhando à frente com firmeza. Fundo aberto de barco discreto de vela cinza navegando sob neblina baixa.",
     "arquivo": null
   },
@@ -35,7 +35,7 @@
     "id": "renan-coelho",
     "nome": "Renan Coelho",
     "tipo": "pessoa",
-    "fonte": "docs/lore/textos/pessoas-culturas/atois-dos-despertos.md",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Homem atlético de vinte e sete anos, ombros largos, pele morena clara, cabelo preto molhado penteado para trás e olhos escuros nítidos. Veste camiseta justa cinza-azulada de mergulho, bermuda escura e máscara de vidro espesso com aro de osso pendurada na testa. Segura um rolo de corda clara e uma folha de alga fresca. Fundo luminoso de recife azulado submerso sob bolhas de ar.",
     "arquivo": null
   },
@@ -43,7 +43,7 @@
     "id": "terezinha-cruz",
     "nome": "Terezinha Cruz",
     "tipo": "pessoa",
-    "fonte": "docs/lore/textos/pessoas-culturas/atois-dos-despertos.md",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Idosa acolhedora de sessenta e oito anos, corpo baixo e firme, pele negra clara cheia de rugas doces, cabelos brancos cobertos por lenço estampado e olhar firme. Veste blusa leve floral desbotada, saia longa azul e avental simples. Segura uma agulha grossa de osso consertando uma rede de pesca com nó duplo vermelho no canto. Fundo ensolarado de varanda de palafita com redes estendidas.",
     "arquivo": null
   },
@@ -51,7 +51,7 @@
     "id": "iago-viana",
     "nome": "Iago Viana",
     "tipo": "pessoa",
-    "fonte": "docs/lore/textos/pessoas-culturas/atois-dos-despertos.md",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Adolescente de quinze anos, magro e comprido, pele parda, cabelo castanho ondulado curto e expressão tímida mas confiante. Veste camiseta simples clara de algodão, bermuda cáqui, bolsa de lona e luvas grossas de algodão cru até o pulso. Segura uma corda de convés enrolada nos ombros, postura cotidiana tranquila. Fundo ensolarado de convés limpo de barco civil de carga.",
     "arquivo": null
   },
@@ -59,7 +59,7 @@
     "id": "dalia-soares",
     "nome": "Dália Soares",
     "tipo": "pessoa",
-    "fonte": "docs/lore/textos/pessoas-culturas/atois-dos-despertos.md",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Mulher forte de quarenta e seis anos, pele clara avermelhada, braços musculosos, cabelo preto com fios brancos preso num turbante simples e sorriso seco. Veste camisa branca de mangas enroladas, saia escura presa na cintura e avental impermeável. Segura um cesto de roupas dobradas e dois pregadores grandes de madeira. Fundo claro de quintal ensolarado com tanque de pedra e varais.",
     "arquivo": null
   }

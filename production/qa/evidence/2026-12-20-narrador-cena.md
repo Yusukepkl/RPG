@@ -1,7 +1,7 @@
 # Evidência: textos fixos do narrador no tom do guia
 
 - Print: `2026-12-20-narrador-cena.png` (Chromium, 1280×900, escala 2, depois de salvar e recarregar, aba Jogar).
-- Guia seguido: `docs/lore/narrador-tom-e-falas.md`, seções 2, 3, 4, 6.1 e 8.
+- Guia seguido: `docs/lore/codex/guias/narrador-tom-e-falas.md`, seções 2, 3, 4, 6.1 e 8.
 - O que conferir no print:
   - A abertura segue imagem, movimento e pressão. Não há nós, hPa, porcentagem nem "Dia N".
   - A fala do capitão é curta, no tom do momento, e não decide nada pelo jogador.

@@ -3,7 +3,7 @@
     "id": "charmy-pappitson",
     "nome": "Charmy Pappitson",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/reinos-de-grimorios.md",
+    "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Jovem mulher muito baixa e arredondada de pele clara, olhos brilhantes e cabelo preto volumoso preso em coque alto sob lenço branco de cozinha. Veste manto curto escuro sobre avental claro simples e segura um pão quente recém-assado, mordendo um pedaço com migalhas no queixo. Ao fundo, uma cozinha calorosa de tijolos com forno a lenha e vapor perfumado.",
     "arquivo": null
   },
@@ -11,7 +11,7 @@
     "id": "finral-roulacase",
     "nome": "Finral Roulacase",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/reinos-de-grimorios.md",
+    "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Jovem magro de pele clara, olhos azuis inquietos e cabelo castanho penteado em ondas curtas mais compridas de um lado. Veste casaco escuro de botões dourados com gola alta clara e capa curta no ombro, passando a mão no cabelo enquanto olha de canto para a porta de saída. Ao fundo, um corredor arqueado de mármore com janelas altas dando para o cais.",
     "arquivo": null
   },
@@ -19,7 +19,7 @@
     "id": "magna-swing",
     "nome": "Magna Swing",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/reinos-de-grimorios.md",
+    "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Jovem adulto atlético de pele clara, topete alto ruivo raspado dos lados, óculos escuros pontudos e sorriso esquentado. Veste casaco preto curto de gola aberta com detalhe dourado sobre camiseta clara e apoia um bastão longo de madeira com ponta metálica acesa em brasa no ombro. Ao fundo, uma rua poeirenta de pedra quente com fornalha acesa atrás dos muros.",
     "arquivo": null
   },
@@ -27,7 +27,7 @@
     "id": "luck-voltia",
     "nome": "Luck Voltia",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/reinos-de-grimorios.md",
+    "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Adolescente magro de pele clara, olhos azuis acesos, cabelo loiro bagunçado espetado e sorriso animado demais. Veste túnica curta escura presa por cinto largo sobre calça simples com botas de couro escuro onde pequenas faíscas azul-claras estalam na sola. Ao fundo, um campo aberto de treino com lajes rachadas sob céu carregado de nuvens rápidas.",
     "arquivo": null
   },
@@ -35,7 +35,7 @@
     "id": "noelle-silva",
     "nome": "Noelle Silva",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/reinos-de-grimorios.md",
+    "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Jovem esguia de pele clara, olhos violeta-azulados, cabelo prateado comprido preso em duas tranças laterais e queixo levemente erguido. Veste vestido claro bordado com pequena capa curta escura sobre os ombros e cruza os braços jogando uma das tranças para trás. Ao fundo, um balcão de mármore branco acima de canais azuis sob sol limpo da manhã.",
     "arquivo": null
   },
@@ -43,7 +43,7 @@
     "id": "vanessa-enoteca",
     "nome": "Vanessa Enoteca",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/reinos-de-grimorios.md",
+    "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Mulher adulta esguia de pele clara, olhos claros meio sonolentos, cabelo rosado comprido e ondulado caindo sobre um chapéu pontudo preto inclinado. Veste casaco curto escuro sobre vestido vinho simples, balançando uma garrafa de vidro vazia numa mão enquanto deixa um fio fino vermelho correr entre os dedos da outra. Ao fundo, um salão acolhedor de madeira com barris empilhados.",
     "arquivo": null
   },
@@ -51,7 +51,7 @@
     "id": "yuno",
     "nome": "Yuno",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/reinos-de-grimorios.md",
+    "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Adolescente alto e esguio de pele clara, olhos dourados sérios e cabelo preto bagunçado de pontas macias. Veste túnica escura de corte reto com capa curta azulada no ombro e pequeno medalhão liso no peito, mantendo o rosto imóvel enquanto a brisa levanta a barra do tecido. Ao fundo, torres de pedra branca ligadas por pontes suspensas sob céu ventoso.",
     "arquivo": null
   },
@@ -59,7 +59,7 @@
     "id": "asta",
     "nome": "Asta",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/reinos-de-grimorios.md",
+    "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Adolescente baixo e muito musculoso de pele clara, olhos verdes acesos, cabelo cinza-claro espetado e faixa escura lisa amarrada na testa. Veste colete curto preto sobre camisa clara e calça simples, apoiando uma espada larga, pesada e fosca no ombro enquanto fecha o punho com firmeza. Ao fundo, um pátio de terra batida cercado por troncos cortados sob sol forte.",
     "arquivo": null
   },
@@ -67,7 +67,7 @@
     "id": "mereoleona-vermillion",
     "nome": "Mereoleona Vermillion",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/reinos-de-grimorios.md",
+    "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Mulher alta e atlética de pele clara, olhos azuis intensos, cabelo ruivo-alaranjado muito volumoso e expressão selvagem de sorriso aberto. Veste túnica vermelha e preta aberta nos ombros com capa clara presa por fecho simples e estala os nós dos dedos cercados por pequenas brasas vivas. Ao fundo, uma encosta de rocha vulcânica escura com fumaça quente no horizonte.",
     "arquivo": null
   },
@@ -75,7 +75,7 @@
     "id": "yami-sukehiro",
     "nome": "Yami Sukehiro",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/reinos-de-grimorios.md",
+    "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Homem adulto alto e muito musculoso de pele bronzeada, cabelo preto curto despenteado, barba por fazer, olhos cansados e cigarro fino aceso entre os dedos. Veste camiseta clara simples, calça larga presa por faixa clara e capa preta curta jogada sobre os ombros, apoiando uma espada curva na nuca. Ao fundo, um pátio de tábuas bagunçado de estaleiro sob luz alaranjada.",
     "arquivo": null
   },
@@ -83,7 +83,7 @@
     "id": "julius-novachrono",
     "nome": "Julius Novachrono",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/reinos-de-grimorios.md",
+    "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
     "aparencia": "Homem alto e magro de pele clara, cabelo loiro curto liso, olhos azuis brilhantes de curiosidade e pequena marca discreta de estrela azulada na testa. Veste manto longo claro com gola dourada lisa sobre túnica escura, inclinando o tronco para frente com sorriso animado de quem vê algo novo. Ao fundo, uma biblioteca ampla de pedra clara cheia de prateleiras altas ensolaradas.",
     "arquivo": null
   }

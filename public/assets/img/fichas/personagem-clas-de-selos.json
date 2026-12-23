@@ -3,7 +3,7 @@
     "id": "konohamaru-sarutobi",
     "nome": "Konohamaru Sarutobi",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/clas-de-selos.md",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
     "aparencia": "Menino jovem de pele clara, olhos castanhos vivos, cabelo castanho espetado e pequeno gorro cinzento claro com óculos redondos apoiados na testa. Veste camisa escura simples com calção bege e um cachecol azul comprido balançando ao vento, apoiando as mãos na cintura com sorriso decidido. Ao fundo, um pátio escolar de madeira úmida cercado por pinheiros sob céu claro frio.",
     "arquivo": null
   },
@@ -11,7 +11,7 @@
     "id": "haku",
     "nome": "Haku",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/clas-de-selos.md",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
     "aparencia": "Jovem magro de pele muito clara, feições delicadas, olhos escuros serenos e cabelo preto comprido preso com pequenos alfinetes brancos deixando duas mechas junto ao rosto. Veste túnica clara de gola fechada sob casaco verde-azulado simples, abaixando os olhos enquanto esconde as mãos nas mangas largas. Ao fundo, uma ponte de pedra mergulhada em neblina branca fria ao amanhecer.",
     "arquivo": null
   },
@@ -19,7 +19,7 @@
     "id": "zabuza-momochi",
     "nome": "Zabuza Momochi",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/clas-de-selos.md",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
     "aparencia": "Homem alto e forte de pele clara, cabelo preto curto espetado e faixas brancas cobrindo do nariz até o queixo, deixando visíveis apenas os olhos duros. Veste colete escuro sem mangas e calça listrada larga, apoiando uma espada larga e comprida cheia de recortes nas costas. Ao fundo, um canal estreito de pedra escura encoberto por névoa densa e fria.",
     "arquivo": null
   },
@@ -27,7 +27,7 @@
     "id": "iruka-umino",
     "nome": "Iruka Umino",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/clas-de-selos.md",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
     "aparencia": "Homem jovem adulto de pele bronzeada clara, cabelo castanho preso em rabo-de-cavalo alto espetado e cicatriz horizontal fina atravessando a ponte do nariz. Veste traje azul-escuro sob colete verde cheio de bolsos lisos, coçando a cicatriz com sorriso gentil enquanto segura uma pilha de cadernos no braço. Ao fundo, uma sala de aula luminosa de madeira clara com janelas para pinheiros.",
     "arquivo": null
   },
@@ -35,7 +35,7 @@
     "id": "hinata-hyuga",
     "nome": "Hinata Hyuga",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/clas-de-selos.md",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
     "aparencia": "Jovem tímida de pele muito clara, cabelo azul-escuro curto com franja reta e olhos muito pálidos cor de pérola. Veste casaco claro creme e lilás de gola alta e calça escura prática, encostando as pontas dos indicadores junto ao peito enquanto desvia levemente o olhar. Ao fundo, um jardim quieto de pedras molhadas e bambus sob luz suave de manhã nublada.",
     "arquivo": null
   },
@@ -43,7 +43,7 @@
     "id": "rock-lee",
     "nome": "Rock Lee",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/clas-de-selos.md",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
     "aparencia": "Adolescente atlético de pele clara, sobrancelhas muito grossas, olhos grandes redondos e cabelo preto liso cortado em tigela brilhante. Veste macacão verde simples de treino com polainas alaranjadas e faixas brancas enroladas nos punhos, erguendo o polegar num sorriso entusiasmado. Ao fundo, um campo aberto de estacas de madeira entre pinheiros altos sob sol frio da manhã.",
     "arquivo": null
   },
@@ -51,7 +51,7 @@
     "id": "shikamaru-nara",
     "nome": "Shikamaru Nara",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/clas-de-selos.md",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
     "aparencia": "Jovem esguio de pele clara, olhos castanhos semicerrados entediados e cabelo preto puxado num rabo-de-cavalo curto apontando para cima. Veste jaqueta cinza escura com colete verde liso e calça prática, coçando a nuca enquanto inclina o rosto para observar as nuvens. Ao fundo, um telhado baixo de ardósia sob céu aberto azul com nuvens lentas da tarde.",
     "arquivo": null
   },
@@ -59,7 +59,7 @@
     "id": "kakashi-hatake",
     "nome": "Kakashi Hatake",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/clas-de-selos.md",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
     "aparencia": "Homem alto e magro de pele clara, cabelo cinza-prateado espetado de lado, máscara de pano escura cobrindo o rosto inferior e faixa inclinada sobre um olho. Veste traje escuro de gola alta com colete verde de bolsos lisos, guardando um livrinho gasto no peito com expressão calma. Ao fundo, uma ponte de madeira sob névoa fina de amanhecer frio.",
     "arquivo": null
   },
@@ -67,7 +67,7 @@
     "id": "might-guy",
     "nome": "Might Guy",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/clas-de-selos.md",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
     "aparencia": "Homem alto e muito musculoso de pele bronzeada, cabelo preto brilhante cortado em tigela, sobrancelhas muito grossas e sorriso exageradamente brilhante. Veste macacão verde colado de treino com colete liso e polainas escuras, batendo a mão fechada com firmeza contra o peito. Ao fundo, uma trilha rochosa de montanha cercada por pinheiros altos ao nascer do sol dourado.",
     "arquivo": null
   },
@@ -75,7 +75,7 @@
     "id": "gaara",
     "nome": "Gaara",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/clas-de-selos.md",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
     "aparencia": "Jovem baixo e esguio de pele muito clara, cabelo vermelho-escuro curto bagunçado, olheiras marcadas ao redor de olhos verde-claros frios e pequeno traço escuro na testa. Veste traje escuro sem mangas de gola aberta e carrega uma grande cabaça clara áspera presa nas costas por faixa larga, enquanto um fio fino de areia escapa da boca do recipiente. Ao fundo, dunas ocre sob céu quente sem nuvens.",
     "arquivo": null
   },
@@ -83,7 +83,7 @@
     "id": "kisame-hoshigaki",
     "nome": "Kisame Hoshigaki",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/clas-de-selos.md",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
     "aparencia": "Homem muito alto e largo de pele azul-acinzentada pálida, cabelo azul-escuro espetado para trás, pequenas fendas laterais nas bochechas e olhos pequenos claros. Veste manto longo escuro de gola alta aberto no pescoço, apoiando uma espada enorme totalmente enfaixada sobre o ombro enquanto mostra dentes serrilhados. Ao fundo, paredões negros de basalto sobre água cinza nevoenta.",
     "arquivo": null
   },
@@ -91,7 +91,7 @@
     "id": "jiraiya",
     "nome": "Jiraiya",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/clas-de-selos.md",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
     "aparencia": "Homem alto e robusto de pele clara, cabelos brancos compridos e volumosos espetados para trás, duas linhas vermelhas sob os olhos e expressão brincalhona. Veste quimono verde claro sob capa vermelha larga e sandálias de madeira, apoiando um grande pergaminho enrolado nas costas enquanto pisca um olho com sorriso largo. Ao fundo, uma estrada florida junto a fontes termais com vapor branco.",
     "arquivo": null
   },
@@ -99,7 +99,7 @@
     "id": "orochimaru",
     "nome": "Orochimaru",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/clas-de-selos.md",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
     "aparencia": "Homem alto e pálido de olhos amarelos estreitos, longos cabelos pretos lisos caindo sobre os ombros e traços roxos suaves ao redor das pálpebras. Veste túnica branca simples de gola escura presa por grossa corda roxa trançada na cintura, inclinando levemente a cabeça de lado com sorriso frio. Ao fundo, um corredor escuro de pedra úmida iluminado por luz verde fraca.",
     "arquivo": null
   },
@@ -107,7 +107,7 @@
     "id": "itachi-uchiha",
     "nome": "Itachi Uchiha",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/clas-de-selos.md",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
     "aparencia": "Homem jovem magro de pele clara, cabelos pretos presos baixo deixando duas mechas ao lado do rosto, linhas finas marcadas sob os olhos escuros e postura muito quieta. Veste manto comprido preto de gola alta e sandálias escuras, mantendo um braço descansando dobrado dentro da abertura frontal do tecido. Ao fundo, um telhado escuro de pedra sob chuva fina e céu azul-noite.",
     "arquivo": null
   },
@@ -115,7 +115,7 @@
     "id": "sasuke-uchiha",
     "nome": "Sasuke Uchiha",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/clas-de-selos.md",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
     "aparencia": "Jovem esguio de pele clara, olhos escuros penetrantes, cabelo preto espetado atrás com franja cobrindo um lado do rosto e expressão reservada. Veste camisa clara de gola aberta sob capa curta escura e leva uma espada fina presa na cintura por corda grossa clara, segurando o cabo com calma. Ao fundo, um campo alto de pedra fria ao entardecer com nuvens alaranjadas.",
     "arquivo": null
   },
@@ -123,7 +123,7 @@
     "id": "naruto-uzumaki",
     "nome": "Naruto Uzumaki",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/clas-de-selos.md",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
     "aparencia": "Jovem adulto atlético de pele bronzeada clara, cabelo loiro muito curto e espetado, olhos azuis vivos e três marcas finas em cada bochecha. Veste jaqueta preta e laranja simples de zíper com faixa escura na testa e coça a parte de trás da cabeça abrindo um sorriso largo. Ao fundo, um mirante de pedra sobre vila de telhados curvos sob sol dourado da manhã.",
     "arquivo": null
   }

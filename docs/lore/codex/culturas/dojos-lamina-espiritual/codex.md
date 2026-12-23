@@ -1,0 +1,115 @@
+# Códex de Poder: Dojôs da Lâmina Espiritual (Reiatsu e Zanpakutō)
+
+## Resumo
+- Cultura de dojôs em ilhas de samurai e mosteiros que guiam almas de afogados e mortos do mar, com base na **Grand Line** e no **Novo Mundo**.
+- **Reiryoku** é a reserva de poder espiritual guardada na alma; **Reiatsu** é a pressão física exercida quando essa reserva é liberada.
+- O sentido espiritual (**Reikaku**) permite sentir presença e força à distância; em combate intenso, chega a se sobrepor à própria visão.
+- O espadachim canaliza o Reiatsu numa **Zanpakutō**, lâmina forjada a partir de uma **Asauchi** sem nome que absorve a essência do dono.
+- Aprender o nome da lâmina em meditação (**Jinzen**) libera o **Shikai**; materializar e subjugar o espírito leva ao **Bankai** (5 a 10 vezes mais forte).
+- Completam o repertório o **Kidō** (feitiços recitados de ligação, destruição e cura), o **Shunpo** (passo relâmpago) e o combate corporal (**Hakuda**).
+- Em choque espiritual, a pressão maior esmaga ou fere a mais fraca; Reiatsu elevado intimida, atordoa, paralisa e provoca dor fantasma.
+- Natureza **Espírito/Vontade**: toca o imaterial, fere maldições com vantagem e atravessa corpos **Logia**, como o Haki.
+- `[adaptação]` Não existe Soul Society: o "outro lado" é um mistério religioso; luto, funerais marítimos e espíritos de afogados moldam a tradição.
+- **Bankai** cobra dez anos ou mais para surgir e outro tanto para dominar; enquanto um Shikai quebrado regenera, um Bankai partido quase nunca volta ao normal.
+
+## Visão geral — Reiatsu, Reiryoku e Reikaku
+Todo ser com alma guarda **Reiryoku** (poder espiritual em repouso). Ao liberá-lo, gera **Reiatsu**, uma pressão física perceptível pelo **Reikaku** (sentido espiritual) — em luta concentrada, esse sentido quase substitui os olhos. Reserva alta costuma gerar pressão alta, mas um guerreiro de controle fino supera quem apenas despeja energia bruta. O Reiatsu escoa por aberturas nos pulsos; tampá-las faz o espadachim queimar de dentro para fora.
+
+Cada alma tem cor própria de pressão, e mestres raros projetam sua forma no ar (como uma caveira imensa ou uma máscara dourada). Quando duas forças espirituais se chocam, o lado mais fraco absorve o impacto; diferenças grandes permitem endurecer a pele contra lâminas, paralisar com o olhar ou causar dor fantasma sem toque.
+
+**Na prosa:** suor que escorre para cima contra a gravidade, ar grosso que falta no peito e joelhos cedendo antes da espada sair da bainha.
+
+## Visão geral — Zanpakutō, Shikai e Bankai
+A **Zanpakutō** nasce de uma lâmina em branco (**Asauchi**) com a qual o discípulo vive até imprimir nela a própria alma. Ela não é mera ferramenta: tem espírito, humor e mundo interior, acessado pela meditação **Jinzen**. Se o dono duvida de si ou trata mal o espírito, a lâmina cala ou libera só uma fração do poder.
+
+- **Selada:** katana, wakizashi, ōdachi, tantō ou disfarce (como bengala).
+- **Shikai:** primeira liberação, ativada pelo comando e nome verdadeiro; muda a forma (lança, chicote, leque) ou canaliza poder (gelo, fogo, ilusão).
+- **Bankai:** forma final, 5 a 10 vezes superior ao Shikai, exigindo materializar e subjugar o espírito da lâmina. Um Shikai partido regenera com o tempo e Reiatsu; um **Bankai quebrado perde força de modo permanente**.
+
+`[adaptação]` **Neste oceano:** os dojôs cultuam a lâmina como morada de um espírito protetor e realizam ritos de passagem para afogados; a máscara interior (herança de espíritos corrompidos) surge como fúria perigosa por poucos segundos.
+
+## Técnicas — Fundamentos e Combate Espiritual
+`[adaptação]` Ranks de **E a SSS** traduzidos das classes espirituais da Bleach Wiki (1 a 20, tenentes e capitães) para `mapa-e-ilhas.md`.
+
+| Técnica | O que faz | Custo e limite | Rank `[adaptação]` |
+|---|---|---|---|
+| **Pressão de Presença** | Intimida, atordoa, paralisa pelo olhar ou causa dor fantasma em quem tem Reiatsu menor. | Não funciona contra vontade ou pressão equivalente; denuncia posição. | E–SS |
+| **Endurecer com Reiatsu** | Usa a própria pressão como escudo corporal, repelindo cortes fracos. | Desaba se o medo ou a dúvida derrubam o foco espiritual. | D–S |
+| **Esgrima (`Zanjutsu`)** | Corte com lâmina selada transferindo Reiatsu pelo fio, capaz de ferir espíritos. | Depende de sintonia com a lâmina; ferro comum não carrega pressão igual. | E–SS |
+| **Passo Relâmpago (`Shunpo`)** | Deslocamento instantâneo em rajadas curtas. | Pede leitura de terreno e cobra fôlego rápido em sequências longas. | D–SS |
+| **Combate Corporal (`Hakuda`)** | Golpes sem arma reforçados por pressão espiritual (no topo, combinados a Kidō como *Shunkō*). | Curto alcance; arriscado contra lâminas liberadas. | D–S |
+
+## Técnicas — Kidō, Shikai, Máscara e Bankai
+`[adaptação]` Ranks alinhados ao teto das regiões do mapa.
+
+| Técnica | O que faz | Custo e limite | Rank `[adaptação]` |
+|---|---|---|---|
+| **Kidō de Ligação (`Bakudō`)** | Feitiços recitados que amarram, selam ou levantam barreiras. | O encantamento leva tempo; cortar o verso reduz a potência. | C–S |
+| **Kidō de Destruição (`Hadō`)** | Rajadas, chamas, relâmpagos ou cortes espirituais recitados. | Consome forte Reiryoku; erro no controle fere o próprio conjurador. | C–SS |
+| **Kidō de Cura (`Kaidō`)** | Fecha feridas e repõe energia vital aos poucos. | Lento em campo aberto; não recria membros perdidos. | C–S |
+| **Shikai** | Libera forma e habilidade própria da lâmina (corpo a corpo ou tipo Kidō/elemental). | Exige nome verdadeiro e harmonia com o espírito; um único elemento por lâmina. | B–S |
+| **Máscara Interior** | Libera por segundos a pressão bruta de uma fera interior. | `[adaptação]` Drena rápido e ameaça engolir a razão do espadachim. | A–SS |
+| **Bankai** | Forma final, 5 a 10 vezes mais forte que o Shikai; após dominá-lo, libera Shikai sem falar o nome. | Exaure Reiryoku rápido; quebrar o Bankai é dano permanente. | S–SSS |
+
+## Evolução — Estágios, tempo e treino
+Segue os **5 estágios** do [guia das 12 culturas](/docs/lore/codex/mundo/doze-universos-e-tripulacao.md) `[adaptação]`, refletindo os prazos da Bleach Wiki:
+
+| Estágio | Nome `[adaptação]` | O que domina | Tempo e treino necessários |
+|---|---|---|---|
+| **1** | Desperto | Lâmina selada, Reikaku inicial e pressão que trava os fracos. | Meses de meditação e esgrima básica com uma Asauchi no dojô. |
+| **2** | Treinado | Kidō de ligação, Shunpo curto e diálogo inicial no mundo interior (**Jinzen**). | Anos de disciplina em esgrima e recitação sob mestre. |
+| **3** | Veterano | **Shikai** desperto com nome verdadeiro e Kidō de combate estável. | Anos de convívio com o espírito da lâmina e duelos reais. |
+| **4** | Mestre | Máscara interior por segundos, Kidō sem encantamento e Shikai no auge. | Longos anos de treino severo e crises de vida ou morte. |
+| **5** | Lendário *(topo)* | **Bankai** pleno e controle total da pressão espiritual. | Dez anos ou mais para despertar e outros tantos para dominar; atalhos de três dias arriscam a morte. |
+
+`[adaptação]` **Ritmo na narração:** sem salto de anos; o nome da lâmina e o Bankai só surgem após treino, diálogo e virada em cena.
+
+## Raridade real
+- **Sensibilidade espiritual:** toda alma possui Reiryoku, mas poucos viventes chegam a perceber ou moldar Reiatsu em combate.
+- **Lâmina com nome:** a maioria dos esgrimistas de porto jamais passa da lâmina selada; ouvir o espírito pede silêncio, disciplina e respeito.
+- **Shikai** marca veteranos de respeito na Grand Line; **Bankai** é raridade histórica — mesmo entre famílias nobres de alta reserva, surge um mestre a cada várias gerações.
+- **Reserva anômala de nascença:** aparece em linhagens antigas ou em misturas raras de origens espirituais (como Ichigo Kurosaki).
+- **Reiatsu elemental natural** (calor ou frio que escapa até sem liberar a lâmina, como em Toshiro) é exceção raríssima.
+- **Atalhos forçados** para materializar o espírito (como o boneco de treino *Tenshintai* de Urahara) matam quem falha em três dias.
+
+## Quem afeta quem — Espírito e Vontade
+Alinhado ao [guia das 12 culturas](/docs/lore/codex/mundo/doze-universos-e-tripulacao.md#3-quem-afeta-quem-naturezas-de-energia) `[adaptação]` e à Bleach Wiki:
+
+- **Espírito / Vontade (`Reiatsu`):** toca o imaterial — **fere maldições e entidades amaldiçoadas com vantagem** e **atravessa corpos Logia** de Corsários, assim como o Haki.
+- **Choque espiritual:** contra outro usuário de Reiatsu ou Haki, prevalece a vontade e a pressão mais densa; diferenças extremas anulam efeitos secundários de um oponente muito mais fraco.
+- **Contra Chakra, Nen, Ki e Mana:** pressão bruta intimida e pesa sobre a mente, mas golpes reais ainda dependem de alcance, corte e controle; **Kidō** fere matéria e maldição, sem desligar feitiços de Mana alheios.
+- **Contra Físico (`Ferro Negro`) e Biológico (`Fator Mutante`):** corta carne e aço com eficiência, mas não desliga o gene mutante nem anula peso puro sem esgrima real.
+- **Anulações nomeadas `[adaptação]`:** **Kairouseki e água do mar** não afetam Reiatsu; **Anti-Magia** não corta Reiatsu nem Zanpakutō; **Selo Shinobi** não afeta Reiatsu nem Zanpakutō (ele só sela chakra e maldição).
+
+## Personagens — Grand Line
+Alinhado a [`personagens-das-obras.md`](/docs/lore/codex/personagens/_catalogo-das-obras.md#25-bleach-dojôs-da-lâmina-espiritual) (fora da região-base, só por boato ou evento raro):
+
+| Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
+|---|---|---|---|---|---|
+| Ikkaku Madarame | Combatente/Lanceiro | Reiatsu (est. 3) | B | Grand Line | Ama brigar; esconde a força real para lutar mais. |
+| Uryu Ishida | Combatente/Arqueiro | Reiatsu (est. 3, arco) | B | Grand Line | Último de uma linhagem de arqueiros espirituais. |
+| Orihime Inoue | Médico/Curandeiro | Reiatsu (est. 3) | B | Grand Line | Cura recusando que o ferimento tenha acontecido. |
+| Rukia Kuchiki | Combatente/Espadachim | Reiatsu (est. 4, gelo) | A | Grand Line | Espadachim de lâmina de gelo, nobre por adoção. |
+| Renji Abarai | Combatente/Espadachim | Reiatsu (est. 4) | A | Grand Line | Lâmina de serpente; veio das ruas. |
+| Toshiro Hitsugaya | Capitão/Espadachim | Reiatsu (est. 4, gelo) | S | Grand Line | O capitão mais jovem; dragão de gelo. |
+| Yoruichi Shihoin | Vigia/Infiltrador | Reiatsu (est. 4) | S | Grand Line | A mais rápida; vive disfarçada de gato. |
+
+## Personagens — Novo Mundo, East Blue e Inferno
+Mestres de topo e figuras fora da Grand Line:
+
+| Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
+|---|---|---|---|---|---|
+| Byakuya Kuchiki | Capitão/Espadachim | Reiatsu (est. 5) | SS | Novo Mundo | Nobre frio de lâmina feita de mil pétalas. |
+| Kenpachi Zaraki | Capitão/Brutamontes | Reiatsu (est. 5) | SS | Novo Mundo | Vive pela luta; se segura para ela durar. |
+| Kisuke Urahara | Inventor/Cientista | Reiatsu (est. 5) | SS | East Blue (escondido) | Gênio exilado com loja de quinquilharias; nunca diz tudo. |
+| Ichigo Kurosaki | Combatente/Espadachim | Reiatsu (est. 5) | SS | Novo Mundo | Protetor teimoso com poder misturado de várias linhagens. |
+| Sosuke Aizen | Especialista/Estrategista | Reiatsu (est. 5, ilusão) | SSS | Inferno (selado) | Traidor brilhante, preso nas profundezas, mas que ainda mexe peças. |
+
+## Fontes
+Textos em paráfrase própria, baseados nas páginas oficiais da Bleach Wiki:
+- Bleach Wiki — [Reiatsu (Spiritual Pressure)](https://bleach.fandom.com/wiki/Spiritual_Pressure)
+- Bleach Wiki — [Zanpakutō](https://bleach.fandom.com/wiki/Zanpakut%C5%8D)
+- Bleach Wiki — [Shikai](https://bleach.fandom.com/wiki/Shikai)
+- Bleach Wiki — [Bankai](https://bleach.fandom.com/wiki/Bankai)
+- Bleach Wiki — [Kidō](https://bleach.fandom.com/wiki/Kid%C5%8D)
+- Bleach Wiki — [Shunpo](https://bleach.fandom.com/wiki/Shunp%C5%8D)

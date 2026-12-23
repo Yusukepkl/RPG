@@ -1,7 +1,7 @@
 # Criação do capitão e classes do bando (GDD curto)
 
 O jogador diz quem é em menos de um minuto e a história faz o resto. Não há nome de bando, navio nem ordem
-de recrutas prontos. Fonte de lore: `docs/lore/doze-universos-e-tripulacao.md`, seção 5.
+de recrutas prontos. Fonte de lore: `docs/lore/codex/mundo/doze-universos-e-tripulacao.md`, seção 5.
 
 ## Criação
 | Campo | Regra |

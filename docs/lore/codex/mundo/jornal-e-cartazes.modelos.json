@@ -1,0 +1,660 @@
+{
+ "_doc": "docs/lore/codex/mundo/jornal-e-cartazes.md — modelos do jornal e dos cartazes. Campos entre chaves são trocados pelo motor.",
+ "versao": 1,
+ "moeda": {
+  "sufixo": " B$",
+  "separadorMilhar": ".",
+  "exemplo": "30.000.000 B$"
+ },
+ "palavrasProibidas": [
+  "arco",
+  "nível",
+  "rank",
+  "HP",
+  "missão",
+  "porcentagem",
+  "progresso",
+  "regressão",
+  "universo",
+  "dimensão"
+ ],
+ "fontes": {
+  "Jornal do Morgans": {
+   "alcance": "todos",
+   "viesPadrao": "exagera"
+  },
+  "Governo Mundial": {
+   "alcance": "todos",
+   "viesPadrao": "encobre"
+  },
+  "QG da Marinha": {
+   "alcance": "bases",
+   "viesPadrao": "encobre"
+  },
+  "Folha do porto": {
+   "alcance": "local",
+   "viesPadrao": "fiel"
+  },
+  "Panfleto": {
+   "alcance": "clandestino",
+   "viesPadrao": "acusa"
+  }
+ },
+ "vieses": [
+  "fiel",
+  "exagera",
+  "encobre",
+  "inverte",
+  "acusa"
+ ],
+ "substituicoesGoverno": {
+  "derrota": "recuo estratégico",
+  "derrotada": "em operação",
+  "fugiu": "segue sob vigilância"
+ },
+ "tipos": [
+  {
+   "id": "primeiro-cartaz",
+   "chapeu": "RECOMPENSA",
+   "fontePreferida": "Jornal do Morgans",
+   "manchetes": [
+    "Novo rosto nos murais de {mar}: {capitao} vale {valor}",
+    "Marinha põe preço em {capitao} depois de confusão em {ilha}",
+    "Quem é {capitao}? {ilha} ainda discute"
+   ],
+   "subtitulos": [
+    "A primeira recompensa sai depois do que aconteceu em {ilha}; testemunhas não concordam sobre o rosto."
+   ]
+  },
+  {
+   "id": "recompensa-sobe",
+   "chapeu": "RECOMPENSA",
+   "fontePreferida": "Jornal do Morgans",
+   "manchetes": [
+    "{alcunha} agora vale {valor}",
+    "Preço de {capitao} sobe de {valor_antigo} para {valor}",
+    "Marinha reavalia {bando}: cartazes novos em {mar}"
+   ],
+   "subtitulos": [
+    "Cartazes novos foram colados em todos os postos de {mar}."
+   ]
+  },
+  {
+   "id": "vitoria-marinha",
+   "chapeu": "MARINHA",
+   "fontePreferida": "Jornal do Morgans",
+   "manchetes": [
+    "{oficial} cai diante de {bando} em {ilha}",
+    "Navio da Marinha volta ao porto sem bandeira",
+    "Vergonha em {ilha}: patrulha derrotada por novatos"
+   ],
+   "subtitulos": [
+    "Marinha promete resposta; moradores dizem que a briga durou menos que o almoço."
+   ]
+  },
+  {
+   "id": "base-atacada",
+   "chapeu": "MARINHA",
+   "fontePreferida": "Governo Mundial",
+   "manchetes": [
+    "Posto de {ilha} em chamas; {bando} é o principal suspeito",
+    "Ataque a base em {mar} deixa {numero} feridos"
+   ],
+   "subtitulos": [
+    "O Governo pede que civis denunciem qualquer navio sem bandeira registrada."
+   ]
+  },
+  {
+   "id": "fuga-prisao",
+   "chapeu": "FUGA",
+   "fontePreferida": "Jornal do Morgans",
+   "manchetes": [
+    "{capitao} escapa de {ilha} com {numero} presos",
+    "Cela vazia, guarda amarrado: a fuga de {bando}"
+   ],
+   "subtitulos": [
+    "Ninguém viu a saída; o guarda da noite diz que dormiu de cansaço."
+   ]
+  },
+  {
+   "id": "salvamento",
+   "chapeu": "PORTO",
+   "fontePreferida": "Folha do porto",
+   "manchetes": [
+    "Vila de {ilha} agradece a piratas: 'Eles ficaram quando a Marinha foi embora'",
+    "Piratas apagam incêndio em {ilha} e somem antes do amanhecer"
+   ],
+   "subtitulos": [
+    "A Marinha não comentou."
+   ]
+  },
+  {
+   "id": "ataque-civis",
+   "chapeu": "CRIME",
+   "fontePreferida": "Governo Mundial",
+   "manchetes": [
+    "{bando} saqueia {ilha}; pescadores ficam sem barco",
+    "Medo em {ilha}: {capitao} leva o caixa da vila"
+   ],
+   "subtitulos": [
+    "A vila pede escolta; o Governo aumenta a recompensa."
+   ]
+  },
+  {
+   "id": "alcunha-nova",
+   "chapeu": "RECOMPENSA",
+   "fontePreferida": "Jornal do Morgans",
+   "manchetes": [
+    "Dizem que chamam {capitao} de {alcunha}",
+    "{alcunha}: o apelido que corre os cais de {mar}"
+   ],
+   "subtitulos": [
+    "O apelido nasceu numa taverna de {ilha} e chegou ao cartaz em uma semana."
+   ]
+  },
+  {
+   "id": "membro-em-destaque",
+   "chapeu": "RECOMPENSA",
+   "fontePreferida": "Jornal do Morgans",
+   "manchetes": [
+    "Não é só o capitão: {membro}, de {bando}, ganha cartaz próprio",
+    "O {tradicao} de {bando} que derrubou três marinheiros"
+   ],
+   "subtitulos": [
+    "A Marinha passa a caçar o bando inteiro, não só o capitão."
+   ]
+  },
+  {
+   "id": "rival-confronto",
+   "chapeu": "BANDOS",
+   "fontePreferida": "Jornal do Morgans",
+   "manchetes": [
+    "{bando} e {faccao} se enfrentam no porto de {ilha}",
+    "Rivais ou aliados? {bando} e {faccao} dividem o mesmo cais",
+    "Trégua estranha entre {bando} e {faccao}"
+   ],
+   "subtitulos": [
+    "Os dois bandos chegaram a {ilha} no mesmo dia; o porto ainda conta os estragos."
+   ]
+  },
+  {
+   "id": "captura",
+   "chapeu": "MARINHA",
+   "fontePreferida": "Governo Mundial",
+   "manchetes": [
+    "{membro}, de {bando}, é levado preso para {ilha}",
+    "Marinha comemora: {membro} está atrás das grades"
+   ],
+   "subtitulos": [
+    "O preso será transferido; o Governo não diz para onde."
+   ]
+  },
+  {
+   "id": "derrota",
+   "chapeu": "BANDOS",
+   "fontePreferida": "Jornal do Morgans",
+   "manchetes": [
+    "{bando} foge de {ilha} com o navio furado",
+    "Fim da linha para {bando}? Testemunhas dizem que não"
+   ],
+   "subtitulos": [
+    "O navio foi visto remendando o casco numa enseada ao sul."
+   ]
+  },
+  {
+   "id": "desaparecido",
+   "chapeu": "BANDOS",
+   "fontePreferida": "Panfleto",
+   "manchetes": [
+    "Ninguém vê {bando} há semanas",
+    "Boato: {capitao} morreu na tempestade de {mar}"
+   ],
+   "subtitulos": [
+    "A Marinha mantém os cartazes nos murais."
+   ]
+  },
+  {
+   "id": "faccao-ataque",
+   "chapeu": "BANDOS",
+   "fontePreferida": "Jornal do Morgans",
+   "manchetes": [
+    "{faccao} toma o porto de {ilha}",
+    "Guerra entre {faccao} e {faccao_b} fecha rotas de {mar}"
+   ],
+   "subtitulos": [
+    "Mercadores esperam no porto até a fumaça baixar."
+   ]
+  },
+  {
+   "id": "faccao-tregua",
+   "chapeu": "BANDOS",
+   "fontePreferida": "Jornal do Morgans",
+   "manchetes": [
+    "{faccao} e {faccao_b} assinam trégua; mercadores respiram"
+   ],
+   "subtitulos": [
+    "Ninguém sabe quanto tempo dura."
+   ]
+  },
+  {
+   "id": "marinha-comando",
+   "chapeu": "MARINHA",
+   "fontePreferida": "QG da Marinha",
+   "manchetes": [
+    "Movimentação no alto comando: {oficial} assume {mar}",
+    "Marinha reforça patrulhas em {mar}"
+   ],
+   "subtitulos": [
+    "Os postos de {mar} recebem ordens novas esta semana."
+   ]
+  },
+  {
+   "id": "caca-sobe",
+   "chapeu": "MARINHA",
+   "fontePreferida": "QG da Marinha",
+   "manchetes": [
+    "Marinha manda esquadrão de caça para {mar}",
+    "Vice-almirante deixa o QG rumo a {mar}"
+   ],
+   "subtitulos": [
+    "Navios civis devem mostrar registro em todo porto."
+   ]
+  },
+  {
+   "id": "shichibukai",
+   "chapeu": "GOVERNO",
+   "fontePreferida": "Governo Mundial",
+   "manchetes": [
+    "Novo Shichibukai: {faccao} aceita o perdão do Governo",
+    "Shichibukai perde o cargo; recompensa volta a valer"
+   ],
+   "subtitulos": [
+    "O cargo vem com perdão das recompensas antigas."
+   ]
+  },
+  {
+   "id": "yonkou",
+   "chapeu": "NOVO MUNDO",
+   "fontePreferida": "Jornal do Morgans",
+   "manchetes": [
+    "Trono do Novo Mundo em disputa após confronto",
+    "{faccao} firma seu lugar entre os Imperadores"
+   ],
+   "subtitulos": [
+    "Rotas do Novo Mundo mudam de dono."
+   ]
+  },
+  {
+   "id": "supernova",
+   "chapeu": "RECOMPENSA",
+   "fontePreferida": "Jornal do Morgans",
+   "manchetes": [
+    "Mais um passa dos cem milhões: {capitao} chega ao arquipélago",
+    "Os novatos que assustam a Marinha: lista atualizada"
+   ],
+   "subtitulos": [
+    "A lista dos que passaram de cem milhões cresce a cada edição."
+   ]
+  },
+  {
+   "id": "bando-famoso",
+   "chapeu": "BANDOS",
+   "fontePreferida": "Jornal do Morgans",
+   "manchetes": [
+    "Bando do Chapéu de Palha visto em {ilha}",
+    "{faccao} deixa {ilha} de cabeça para baixo"
+   ],
+   "subtitulos": [
+    "Moradores contam histórias diferentes sobre o que aconteceu."
+   ]
+  },
+  {
+   "id": "aparicao-rara",
+   "chapeu": "AVISTAMENTO",
+   "fontePreferida": "Jornal do Morgans",
+   "manchetes": [
+    "{tradicao} lendário avistado em {mar}; ninguém sabe por quê",
+    "Testemunhas juram: {oficial} passou por {ilha}"
+   ],
+   "subtitulos": [
+    "Ninguém confirma; ninguém desmente."
+   ]
+  },
+  {
+   "id": "segredo-vazado",
+   "chapeu": "ESCÂNDALO",
+   "fontePreferida": "Panfleto",
+   "manchetes": [
+    "Vazou: {segredo}",
+    "Documento perdido revela o que {faccao} escondia"
+   ],
+   "subtitulos": [
+    "O Governo diz que o documento é falso."
+   ]
+  },
+  {
+   "id": "clima-desastre",
+   "chapeu": "MAR",
+   "fontePreferida": "Folha do porto",
+   "manchetes": [
+    "Tempestade fecha rotas de {mar} por {numero} dias",
+    "Ilha de {ilha} some na neblina; navios esperam no porto"
+   ],
+   "subtitulos": [
+    "Capitães experientes aconselham esperar."
+   ]
+  },
+  {
+   "id": "economia-preco",
+   "chapeu": "MERCADO",
+   "fontePreferida": "Folha do porto",
+   "manchetes": [
+    "Preço do {produto} dispara em {mar}",
+    "Falta {produto} nos portos depois do bloqueio"
+   ],
+   "subtitulos": [
+    "Quem estocou cedo está rindo."
+   ]
+  },
+  {
+   "id": "festival-torneio",
+   "chapeu": "PORTO",
+   "fontePreferida": "Folha do porto",
+   "manchetes": [
+    "Torneio em {ilha} atrai lutadores de todos os mares",
+    "Festa da colheita em {ilha}; Marinha pede calma"
+   ],
+   "subtitulos": [
+    "As tavernas não fecham até o fim da festa."
+   ]
+  },
+  {
+   "id": "crime-comum",
+   "chapeu": "PORTO",
+   "fontePreferida": "Folha do porto",
+   "manchetes": [
+    "Contrabando de {produto} descoberto no cais de {ilha}",
+    "Leilão clandestino em {ilha} termina em briga"
+   ],
+   "subtitulos": [
+    "O dono da carga ainda não apareceu."
+   ]
+  },
+  {
+   "id": "arco1-fim",
+   "chapeu": "PORTO",
+   "fontePreferida": "Folha do porto",
+   "manchetes": [
+    "Barco estranho deixa {ilha} com gente nova a bordo"
+   ],
+   "subtitulos": [
+    "Ninguém sabe para onde vão."
+   ]
+  },
+  {
+   "id": "catastrofe-culpa",
+   "chapeu": "TRAGÉDIA",
+   "fontePreferida": "Governo Mundial",
+   "manchetes": [
+    "TRAGÉDIA EM {ilha}: {bando} é apontado como culpado",
+    "Governo confirma: {capitao} estava no local"
+   ],
+   "subtitulos": [
+    "Testemunhas viram o bando no porto horas antes."
+   ]
+  },
+  {
+   "id": "catastrofe-eco",
+   "chapeu": "RECOMPENSA",
+   "fontePreferida": "Jornal do Morgans",
+   "manchetes": [
+    "A Pior Geração tem mais um nome: {bando}",
+    "Três cartazes, uma ilha em ruínas"
+   ],
+   "subtitulos": [
+    "Os três cartazes novos já estão nos murais de todos os mares."
+   ]
+  },
+  {
+   "id": "catastrofe-panfleto",
+   "chapeu": "ESCÂNDALO",
+   "fontePreferida": "Panfleto",
+   "manchetes": [
+    "Quem viu a carga descer à noite em {ilha}?"
+   ],
+   "subtitulos": [
+    "Quem souber, que fale baixo."
+   ]
+  }
+ ],
+ "regioes": {
+  "East Blue": {
+   "fonte": "Folha do porto",
+   "sotaque": "caseiro, nomes próprios, humor",
+   "assuntos": [
+    "pesca",
+    "festa",
+    "briga de taverna",
+    "primeiro cartaz"
+   ],
+   "chamaPeloCapitao": true
+  },
+  "West Blue": {
+   "fonte": "Jornal do Morgans",
+   "sotaque": "fofoca de cidade",
+   "assuntos": [
+    "contrato",
+    "leilão",
+    "máfia",
+    "guilda",
+    "feitiçaria"
+   ]
+  },
+  "North Blue": {
+   "fonte": "Governo Mundial",
+   "sotaque": "seco, militar",
+   "assuntos": [
+    "clãs",
+    "desertor",
+    "frio",
+    "fortaleza"
+   ]
+  },
+  "South Blue": {
+   "fonte": "Folha do porto",
+   "sotaque": "trabalhador, ofício",
+   "assuntos": [
+    "forja",
+    "mina",
+    "vulcão",
+    "alquimia",
+    "caçador de demônio"
+   ]
+  },
+  "Grand Line": {
+   "fonte": "Jornal do Morgans",
+   "sotaque": "espanto contido",
+   "assuntos": [
+    "bandos novos",
+    "clima",
+    "reinos"
+   ]
+  },
+  "Ilha dos Homens-Peixe": {
+   "fonte": "Folha do porto",
+   "sotaque": "cerimonioso",
+   "assuntos": [
+    "passagem",
+    "comércio do fundo"
+   ]
+  },
+  "Ilhas do Céu": {
+   "fonte": "Folha do porto",
+   "sotaque": "sereno",
+   "assuntos": [
+    "templo",
+    "torneio de ki",
+    "corrente ascendente"
+   ]
+  },
+  "Novo Mundo": {
+   "fonte": "Jornal do Morgans",
+   "sotaque": "curto, pesado",
+   "assuntos": [
+    "imperadores",
+    "almirantes",
+    "guerras"
+   ],
+   "valorMinimoManchete": 100000000
+  },
+  "Portal do Inferno": {
+   "fonte": "Governo Mundial",
+   "sotaque": "aviso de interdição",
+   "assuntos": [
+    "selo",
+    "desaparecimentos"
+   ]
+  },
+  "Inferno": {
+   "fonte": null,
+   "semJornal": true
+  }
+ },
+ "peso": {
+  "fama": {
+   "Novato do Porto": 0,
+   "Bando Conhecido": 1,
+   "Ameaça Regional": 2,
+   "Nome dos Mares": 3,
+   "Lenda": 4
+  },
+  "evento": {
+   "E": 0,
+   "D": 0,
+   "C": 1,
+   "B": 1,
+   "A": 2,
+   "S": 3,
+   "SS": 4,
+   "SSS": 5
+  },
+  "lugar": [
+   {
+    "ate": 1,
+    "lugar": "nota"
+   },
+   {
+    "ate": 3,
+    "lugar": "coluna"
+   },
+   {
+    "ate": 5,
+    "lugar": "destaque"
+   },
+   {
+    "ate": 7,
+    "lugar": "primeira"
+   },
+   {
+    "ate": 9,
+    "lugar": "extra"
+   }
+  ]
+ },
+ "vocabularioPorRank": {
+  "E-D": [
+   "confusão",
+   "briga",
+   "incidente"
+  ],
+  "C-B": [
+   "ataque",
+   "confronto"
+  ],
+  "A-S": [
+   "batalha",
+   "humilhação"
+  ],
+  "SS-SSS": [
+   "catástrofe",
+   "guerra"
+  ]
+ },
+ "edicao": {
+  "maxNoticias": 6,
+  "maxColunas": 3,
+  "maxNotas": 4,
+  "minFracaoMundo": 0.5
+ },
+ "cartaz": {
+  "proporcao": "5:7",
+  "larguraMinimaPx": 220,
+  "faixasValor": {
+   "E": [
+    100000,
+    1000000
+   ],
+   "D": [
+    1000000,
+    10000000
+   ],
+   "C": [
+    10000000,
+    50000000
+   ],
+   "B": [
+    50000000,
+    150000000
+   ],
+   "A": [
+    150000000,
+    500000000
+   ],
+   "S": [
+    500000000,
+    1500000000
+   ],
+   "SS": [
+    1500000000,
+    3000000000
+   ],
+   "SSS": [
+    3000000000,
+    null
+   ]
+  },
+  "arredondamento": [
+   {
+    "ate": 10000000,
+    "passo": 100000
+   },
+   {
+    "ate": null,
+    "passo": 1000000
+   }
+  ],
+  "condicoes": {
+   "vivo-ou-morto": "VIVO OU MORTO",
+   "so-vivo": "SÓ VIVO"
+  },
+  "estados": {
+   "ativo": null,
+   "novo-valor": "NOVO VALOR",
+   "capturado": "CAPTURADO",
+   "suspensa": "SUSPENSA",
+   "morto": "DADO COMO MORTO"
+  },
+  "erros": [
+   "foto",
+   "nome",
+   "alcunha",
+   "bando"
+  ],
+  "molduraLatao": {
+   "S": "simples",
+   "SS": "simples",
+   "SSS": "dupla"
+  },
+  "diasParaEnvelhecer": 60
+ }
+}

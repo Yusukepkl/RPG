@@ -3,7 +3,7 @@
     "id": "winry-rockbell",
     "nome": "Winry Rockbell",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/oficinas-da-troca.md",
+    "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Jovem mulher esguia de pele clara, olhos azuis vivos, cabelo loiro preso num rabo alto com bandana clara e mecha solta junto ao rosto. Veste macacão preto de oficina com topo branco curto, luvas de pano no bolso e gira uma chave inglesa pesada de aço com a mão direita. Ao fundo, um pátio ensolarado de tornearia repleto de engrenagens e peças de latão.",
     "arquivo": null
   },
@@ -11,7 +11,7 @@
     "id": "maes-hughes",
     "nome": "Maes Hughes",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/oficinas-da-troca.md",
+    "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Homem adulto de porte médio e pele clara, cabelo castanho curto, óculos grandes quadrados, barba fina no queixo e sorriso orgulhoso muito aberto. Veste uniforme militar azul-escuro liso com botões dourados, estendendo uma pequena fotografia dobrada tirada do bolso do peito antes de cumprimentar. Ao fundo, um corredor iluminado de escritório de pedra com arquivos de madeira.",
     "arquivo": null
   },
@@ -19,7 +19,7 @@
     "id": "riza-hawkeye",
     "nome": "Riza Hawkeye",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/oficinas-da-troca.md",
+    "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Mulher adulta esguia de pele clara, olhos castanhos frios e cabelo loiro preso em coque firme com algumas mechas soltas junto às têmporas. Veste uniforme azul-escuro bem cortado de gola fechada e ajusta com atenção a trava do coldre de couro na cintura sem desviar o olhar da porta. Ao fundo, um gabinete alto de janelas abertas sob céu nublado.",
     "arquivo": null
   },
@@ -27,7 +27,7 @@
     "id": "alphonse-elric",
     "nome": "Alphonse Elric",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/oficinas-da-troca.md",
+    "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Figura imensa e larga composta inteiramente por uma armadura oca antiga de aço prateado com ombreiras redondas, elmo alto de pluma curta metálica e pequenos pontos luminosos discretos atrás da viseira vazia. Inclina devagar o elmo pesado como quem escuta com atenção gentil. Ao fundo, um vagão aberto de trem estacionado diante de galpões de pedra clara.",
     "arquivo": null
   },
@@ -35,7 +35,7 @@
     "id": "edward-elric",
     "nome": "Edward Elric",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/oficinas-da-troca.md",
+    "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Adolescente muito baixo e ágil de pele clara, olhos dourados decididos e cabelo loiro comprido trançado atrás com uma antena fina no alto. Veste casaco comprido vermelho de gola alta sobre roupa escura simples, usando luva na mão direita metálica enquanto bate as palmas antes de responder. Ao fundo, uma estação quente de pedra ocre junto a trilhos de ferro.",
     "arquivo": null
   },
@@ -43,7 +43,7 @@
     "id": "alex-louis-armstrong",
     "nome": "Alex Louis Armstrong",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/oficinas-da-troca.md",
+    "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Homem adulto altíssimo e extremamente musculoso de pele clara, cabeça quase toda careca exceto por um único fio dourado enrolado no alto e bigode loiro espesso virado para cima. Veste uniforme azul justo sem mangas sobre manoplas de aço cinzento, estufando o peito emocionado enquanto uma lágrima escorre do rosto. Ao fundo, um pátio ensolarado de pedra quente.",
     "arquivo": null
   },
@@ -51,7 +51,7 @@
     "id": "izumi-curtis",
     "nome": "Izumi Curtis",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/oficinas-da-troca.md",
+    "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Mulher adulta forte e decidida de pele clara, olhos escuros severos e cabelo preto comprido preso em pequenas tranças finas com duas mechas livres. Veste avental branco gasto sobre camiseta clara e calça escura de trabalho, limpando as mãos enquanto apoia um cutelo largo numa tábua grossa de madeira. Ao fundo, um açougue limpo de paredes claras com janela para a rua.",
     "arquivo": null
   },
@@ -59,7 +59,7 @@
     "id": "scar",
     "nome": "Scar",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/oficinas-da-troca.md",
+    "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Homem adulto alto e muito musculoso de pele morena clara, cabelo branco curto espetado, olhos vermelhos atentos e grande cicatriz cruzando a testa e o nariz. Veste casaco longo escuro aberto sobre camisa clara simples, mantendo o antebraço direito marcado por linhas geométricas quieto junto ao corpo. Ao fundo, um beco seco de pedra quente com muros riscados de giz.",
     "arquivo": null
   },
@@ -67,7 +67,7 @@
     "id": "roy-mustang",
     "nome": "Roy Mustang",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/oficinas-da-troca.md",
+    "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Homem adulto alto e esguio de pele clara, cabelo preto curto liso com mecha caída na testa e olhos escuros calculistas. Veste uniforme militar azul-escuro impecável e luva branca de tecido com pequeno desenho geométrico circular nas costas da mão, erguendo os dedos prontos para estalar. Ao fundo, um salão de janelas altas sob luz clara de fim de tarde.",
     "arquivo": null
   },
@@ -75,7 +75,7 @@
     "id": "greed",
     "nome": "Greed",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/oficinas-da-troca.md",
+    "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Homem jovem alto e atlético de pele clara, cabelo preto curto espetado para trás, sorriso largo exibindo dentes afiados e olhar seguro. Veste jaqueta curta escura de gola alta peluda clara sobre camiseta cinza e bate a palma enrijecida de brilho escuro grafite contra um balcão de madeira. Ao fundo, um bar subterrâneo iluminado por luz amarela baixa.",
     "arquivo": null
   },
@@ -83,7 +83,7 @@
     "id": "king-bradley",
     "nome": "King Bradley",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/oficinas-da-troca.md",
+    "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Homem de meia-idade firme e musculoso de pele clara, cabelo castanho-grisalho bem aparado, bigode grosso escuro e tapa-olho preto cobrindo o olho esquerdo. Veste uniforme azul-escuro solene com dragonas douradas simples e descansa a mão no cabo fino de um sabre longo na cintura. Ao fundo, uma sacada larga de palácio de pedra sob céu cinzento.",
     "arquivo": null
   },
@@ -91,7 +91,7 @@
     "id": "van-hohenheim",
     "nome": "Van Hohenheim",
     "tipo": "personagem",
-    "fonte": "docs/lore/textos/vozes-personagens/oficinas-da-troca.md",
+    "fonte": "docs/lore/codex/personagens/oficinas-da-troca.md",
     "aparencia": "Homem de meia-idade alto e esguio de pele clara, cabelos loiro-dourados compridos presos em rabo baixo, barba cheia aparada e óculos redondos de aro fino. Veste sobretudo bege simples de viagem sobre colete escuro e camisa clara, tirando os óculos para esfregar a ponte do nariz com cansaço. Ao fundo, uma colina verde mirando a estrada de pedra ao entardecer.",
     "arquivo": null
   }

@@ -3,7 +3,7 @@
     "id": "luva-de-couro-chumbado-da-arena",
     "nome": "Luva de Couro Chumbado da Arena",
     "tipo": "item",
-    "fonte": "docs/lore/textos/itens-culturas/guildas-de-cacadores.md",
+    "fonte": "docs/lore/codex/itens/culturas/guildas-de-cacadores.md",
     "aparencia": "Par de luvas curtas de couro bovino escuro bem gasto, pousadas lado a lado sobre madeira escura. Costuras grossas reforçam os nós dos dedos, visivelmente rígidos e marcados pelo atrito constante. Correia simples com fivela de latão opaco no pulso, sem letras nem emblemas. Iluminação quente lateral destacando a textura.",
     "arquivo": null
   },
@@ -11,7 +11,7 @@
     "id": "estilete-de-latao-oco",
     "nome": "Estilete de Latão Oco",
     "tipo": "item",
-    "fonte": "docs/lore/textos/itens-culturas/guildas-de-cacadores.md",
+    "fonte": "docs/lore/codex/itens/culturas/guildas-de-cacadores.md",
     "aparencia": "Estilete fino e comprido em latão escurecido com cerca de um palmo, visto inteiro em diagonal. Ponta triangular aguda e cabo cilíndrico liso com tampa traseira ajustada quase invisível. Sem riscos de texto nem marcas decorativas. Repousa sozinho sobre pergaminho amarelado e madeira escura sob luz quente lateral.",
     "arquivo": null
   },
@@ -19,7 +19,7 @@
     "id": "balanca-de-bolso-de-celio",
     "nome": "Balança de Bolso de Célio",
     "tipo": "item",
-    "fonte": "docs/lore/textos/itens-culturas/guildas-de-cacadores.md",
+    "fonte": "docs/lore/codex/itens/culturas/guildas-de-cacadores.md",
     "aparencia": "Caixa retangular pequena de madeira escura aberta ao meio, exibindo balança dobrável delicada de latão polido com dois pratos rasos suspensos por correntinhas finas e seis pesinhos cilíndricos alinhados no berço de feltro. Sem números gravados nem letras. Objeto inteiro sobre madeira escura iluminado suavemente.",
     "arquivo": null
   },
@@ -27,7 +27,7 @@
     "id": "lupa-de-duas-lentes-de-lapidador",
     "nome": "Lupa de Duas Lentes de Lapidador",
     "tipo": "item",
-    "fonte": "docs/lore/textos/itens-culturas/guildas-de-cacadores.md",
+    "fonte": "docs/lore/codex/itens/culturas/guildas-de-cacadores.md",
     "aparencia": "Lupa compacta de bolso em latão gasto com duas lentes redondas de vidro limpo que giram articuladas num eixo firme lateral. Uma das lentes encontra-se aberta em ângulo mostrando o leve reflexo quente da luz. Sem texto nem gravações. Repousa inteira e sozinha sobre pergaminho creme e madeira escura.",
     "arquivo": null
   },
@@ -35,7 +35,7 @@
     "id": "sutura-de-fio-limpo-de-ringue",
     "nome": "Sutura de Fio Limpo de Ringue",
     "tipo": "item",
-    "fonte": "docs/lore/textos/itens-culturas/guildas-de-cacadores.md",
+    "fonte": "docs/lore/codex/itens/culturas/guildas-de-cacadores.md",
     "aparencia": "Lata pequena retangular de estanho com tampa solta ao lado, mostrando duas agulhas curvas prateadas, carretel de fio encerado branco e pano limpo dobrado dentro. Superfície metálica seca e polida, sem rótulos escritos nem emblemas. Objeto inteiro centralizado sobre madeira escura sob iluminação lateral clara.",
     "arquivo": null
   },
@@ -43,7 +43,7 @@
     "id": "sal-de-cheiro-de-vigilia",
     "nome": "Sal de Cheiro de Vigília",
     "tipo": "item",
-    "fonte": "docs/lore/textos/itens-culturas/guildas-de-cacadores.md",
+    "fonte": "docs/lore/codex/itens/culturas/guildas-de-cacadores.md",
     "aparencia": "Frasco pequeno e espesso de vidro âmbar bem escuro fechado por rolha firme de cortiça clara. Pequenos cristais esbranquiçados aparecem acumulados no fundo através do vidro grosso. Sem papel colado nem texto. Objeto inteiro e sozinho em leve ângulo sobre pergaminho amarelado e madeira escura sob luz quente.",
     "arquivo": null
   },
@@ -51,7 +51,7 @@
     "id": "tubo-de-correio-selado-de-bambu",
     "nome": "Tubo de Correio Selado de Bambu",
     "tipo": "item",
-    "fonte": "docs/lore/textos/itens-culturas/guildas-de-cacadores.md",
+    "fonte": "docs/lore/codex/itens/culturas/guildas-de-cacadores.md",
     "aparencia": "Cilindro grosso e liso de bambu envernizado marrom-dourado reforçado por dois anéis finos de latão. Tampa justa na extremidade selada com camada lisa de cera vermelha escura sem letras ou brasão legível. Objeto inteiro repousando na diagonal sobre tábuas escuras de madeira sob iluminação quente lateral.",
     "arquivo": null
   },
@@ -59,7 +59,7 @@
     "id": "ficha-de-contrato-de-marfim-antigo",
     "nome": "Ficha de Contrato de Marfim Antigo",
     "tipo": "item",
-    "fonte": "docs/lore/textos/itens-culturas/guildas-de-cacadores.md",
+    "fonte": "docs/lore/codex/itens/culturas/guildas-de-cacadores.md",
     "aparencia": "Ficha redonda e espessa de marfim antigo com bordas bem lisas e gastas pelo uso repetido. Na face central, um vinco duplo geométrico guarda vestígios discretos de tinta vermelha seca, sem letras nem algarismos. Objeto inteiro e sozinho sobre pergaminho envelhecido e madeira escura sob luz lateral morna.",
     "arquivo": null
   }

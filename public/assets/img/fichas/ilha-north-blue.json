@@ -3,7 +3,7 @@
     "id": "arquipelago-de-nevoa-tinta",
     "nome": "Arquipélago de Névoa-Tinta",
     "tipo": "ilha",
-    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar entre paredões negros de basalto que apertam canais estreitos cheios de neblina baixa abaixo da altura dos mastros. Bandeiras gastas de pano cinza balançam em estacas marcando a passagem segura entre rochas úmidas. Casinhas de madeira escura agarram-se aos paredões sobre uma câmara de pedra exposta na maré seca, sob céu frio azul-chumbo, sem pessoas em destaque.",
     "arquivo": null
   },
@@ -11,7 +11,7 @@
     "id": "ponte-da-geada-cinzenta",
     "nome": "Ponte da Geada Cinzenta",
     "tipo": "ilha",
-    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar mostrando um estreito gelado cortado ao meio por uma ponte inacabada de arcos de pedra e tábuas escurecidas. No cais pobre de uma das margens, latões de ferro acendem brasas laranjas sob geada branca acumulada nas cordas. O horizonte inteiro desaparece numa névoa espessa branca sob céu de inverno cinzento, sem pessoas em destaque.",
     "arquivo": null
   },
@@ -19,7 +19,7 @@
     "id": "ilha-da-folha-fria",
     "nome": "Ilha da Folha Fria",
     "tipo": "ilha",
-    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar em direção a uma costa de pinheiros altos dobrados pelo vento cortante atrás de muros baixos de tronco e telhados de ardósia escura. Perto do cais molhado aparece um pátio escolar aberto com estacas fincadas sobre água rasa e gelada. O céu claro e frio da manhã deixa luz pálida sobre a madeira escorregadia, sem pessoas em destaque.",
     "arquivo": null
   },
@@ -27,7 +27,7 @@
     "id": "rocha-da-mina-do-velho-ferro",
     "nome": "Rocha da Mina do Velho Ferro",
     "tipo": "ilha",
-    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar avistando uma escarpa íngreme de minério escuro que cospe fumaça densa de fornalhas sobre passarelas de ferro presas na encosta. Casas de pedra e chaminés baixas escalam a parede manchada de neve suja e enxofre amarelado. Um céu fechado cinza-azulado recebe o brilho avermelhado das bocas de forno sobre a baía fria, sem pessoas em destaque.",
     "arquivo": null
   },
@@ -35,7 +35,7 @@
     "id": "fortaleza-do-falcao-de-gelo",
     "nome": "Fortaleza do Falcão de Gelo",
     "tipo": "ilha",
-    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar diante de muralhas dentadas de pedra cinzenta fechando um porto cercado por tendas escuras, carroças estacionadas e fogueiras acesas na lama congelada. Neve fina cobre os mastros e as ameias onde pequenos pontos escuros de aves rondam no alto. O céu de inverno mistura azul aço com o clarão quente das tochas na muralha, sem pessoas em destaque.",
     "arquivo": null
   },
@@ -43,7 +43,7 @@
     "id": "baia-das-espadas-enterradas",
     "nome": "Baía das Espadas Enterradas",
     "tipo": "ilha",
-    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar revelando uma encosta coberta de neve dura onde centenas de lâminas partidas despontam inclinadas como espinhos de aço enferrujado. Mais abaixo, uma paliçada de troncos queimados cerca um pequeno porto de barracões cinzentos e balanças de ferro. O vento de fim de tarde empurra nuvens pálidas num céu gelado azul-acinzentado, sem pessoas em destaque.",
     "arquivo": null
   },
@@ -51,7 +51,7 @@
     "id": "ilha-da-forja-silenciosa",
     "nome": "Ilha da Forja Silenciosa",
     "tipo": "ilha",
-    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar mostrando oficinas baixas de pedra cinzenta alinhadas ao redor de uma enseada em forma de lago escuro que não congela. Vapor espesso branco sobe continuamente da água aquecida por nascentes fundas, cobrindo parte dos cais de pedra úmida. As chaminés soltam pouca fumaça contra um céu frio cinzento-azulado de amanhecer dourado nas nuvens, sem pessoas em destaque.",
     "arquivo": null
   },
@@ -59,7 +59,7 @@
     "id": "cais-dos-afogados-brancos",
     "nome": "Cais dos Afogados Brancos",
     "tipo": "ilha",
-    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar olhando para um morro nevado atrás de um mosteiro austero de pedra clara voltado às ondas cinzentas. Dezenas de cruzes de madeira pálida e pequenos sinos de bronze congelado alinham-se ao longo da trilha inclinada. O vento norte espalha espuma branca na água escura sob céu nublado de inverno quase ao anoitecer, sem pessoas em destaque.",
     "arquivo": null
   },
@@ -67,7 +67,7 @@
     "id": "porto-da-biblioteca-queimada",
     "nome": "Porto da Biblioteca Queimada",
     "tipo": "ilha",
-    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar destacando as paredes altas e enegrecidas de um prédio colossal sem teto vigiando o cais de pedra molhada. Ao pé das ruínas espalham-se ruas estreitas com tendas de pano escuro, mesas baixas e pequenos lampiões quentes acendendo sob a garoa. Um céu azul-acinzentado de fim de tarde contorna os arcos vazios da construção antiga, sem pessoas em destaque.",
     "arquivo": null
   },
@@ -75,7 +75,7 @@
     "id": "fiorde-do-casco-quebrado",
     "nome": "Fiorde do Casco Quebrado",
     "tipo": "ilha",
-    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar entrando num canal estreito apertado por dois paredões altos cobertos de neve espessa e rocha cinzenta. Dentro da enseada abrigada, cascos largos repousam num estaleiro aberto iluminado por fogueiras alaranjadas de óleo de peixe junto a chapas curvas de ferro. O céu polar alterna faixas azul-escuro com nuvens baixas frias, sem pessoas em destaque.",
     "arquivo": null
   }

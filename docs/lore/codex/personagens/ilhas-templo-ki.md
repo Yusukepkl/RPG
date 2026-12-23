@@ -1,0 +1,313 @@
+# Personagens: Ilhas-Templo de Ki (Dragon Ball)
+
+### Resumo das vozes
+- Guia de voz para todos os 11 personagens da seção 2.8 de `personagens-das-obras.md`, do East Blue ao Novo Mundo e Ilhas do Céu.
+- Cada ficha preserva exatamente rank, região-base e papel do catálogo, sem criar personagens novos.
+- Nenhuma fala copia bordões famosos da obra; cada figura se reconhece pela cadência, foco e orgulho.
+- Sem espaço sideral: saiyajins falam de linhagem extinta e honra marcial; namekuseijins falam do povo verde e do céu.
+- Lutadores de palco, inventores, eremitas, monges e rivais de topo têm estilos bem separados para nunca soar iguais.
+- Cada bloco traz gesto característico antes da fala, desejo imediato, assunto evitado e trato em três relações.
+- Duas falas originais por personagem, de até 2 frases e 30 palavras cada, livres de números de jogo.
+- Mestre Kame aparece aposentado e malandro; Piccolo e Tenshinhan mantêm sobriedade; Goku e Vegeta contrastam leveza e orgulho.
+- Nenhum texto entrega segredos dos arcos 2 a 5 nem escolhe pelo capitão.
+- Blocos de até 120 palavras pensados para consulta rápida da IA narradora em cena.
+### Resumo das pessoas comuns
+- Oito moradores das ilhas-templo, praias de torneio e nuvens altas entre East Blue, Ilhas do Céu e Novo Mundo.
+- Mostra zeladores de ringue, vendedoras de espetinhos de torneio, barqueiros de balão, aprendizes de templo e mecânicos de cápsulas.
+- Inclui duas crianças/adolescentes (10 e 16 anos), um idoso (75 anos) e duas pessoas que trabalham em barcos/balões civis.
+- Seis não têm poder nem rank; apenas dois jovens já sentem ki fraco de treino diário dentro da faixa local.
+- A rotina acompanha sinos de treino ao amanhecer, mesas fartas depois da luta e balões subindo para as nuvens.
+- Os laços cruzam avô e neto, irmãs de torneio, piloto de balão e carpinteiro de ringue.
+- Costumes incluem carregar peso subindo escada, comer tigela dupla antes de qualquer viagem e cumprimentar batendo o punho na palma.
+- Cada morador muda de vida após um dos seis marcos de `marcos-culturas/ilhas-templo-ki.md`.
+- Todos os pedidos são opcionais: ignorar não trava nada, mas cobra atraso, prejuízo ou esforço dobrado do morador.
+- Blocos de até 150 palavras escritos para a IA narradora dar rosto vivo às ilhas de disciplina e torneio.
+
+## CAN-MR-SATAN — Mr. Satan
+`gênero: m · origem: Canônico · obra: Dragon Ball · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: civil · profissão: lutador de palco · estágio: 0 · região: East Blue · fonte: jogo`
+**Papel:** Campeão de torneio famoso que nunca enfrentou ninguém forte.
+**Marcas:** civil; East Blue
+**Voz (lore nova):**
+Rank: — · Região: East Blue · Papel: Campeão de torneio famoso que nunca enfrentou ninguém forte.
+**Jeito:** Frases pomposas de palanque; puxa fama, cinturão e "truques".
+**Gesto:** Ergue os braços para uma plateia imaginária e alisa o bigode.
+**Quer / Evita:** Manter aplausos / encarar quem usa energia real.
+**Trato:** Desconhecido: oferece autógrafo. Aliado: paga bem para manter o segredo. Inimigo: inventa dor de barriga.
+- "Calma, pessoal, o campeão chegou! Tudo isso que vocês viram aí no cais foi só truque de espelho e pólvora!"
+- "Ai, minha coluna travou bem na hora da luta! Segure essa confusão aí que eu cuido da plateia."
+
+## CAN-BULMA — Bulma
+`gênero: f · origem: Canônico · obra: Dragon Ball · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: civil · profissão: inventora · estágio: 0 · região: East Blue · fonte: jogo`
+**Papel:** Gênia de engenhocas de uma família rica.
+**Marcas:** civil; East Blue
+**Voz (lore nova):**
+Rank: — · Região: East Blue · Papel: Gênia de engenhocas de uma família rica.
+**Jeito:** Frases rápidas e afiadas; puxa peças, cápsulas e pressa.
+**Gesto:** Bate a chave de fenda na palma e ajeita o lenço.
+**Quer / Evita:** Inventar soluções práticas e proteger sua gente / lidar com marmanjo que quebra o que ela monta.
+**Trato:** Desconhecido: mede utilidade na hora. Aliado: equipa o bando. Inimigo: manda sair da oficina aos gritos.
+- "Quem mexeu no regulador dessa cápsula? Se apertar esse parafuso errado, seu barco vira foguete sem leme!"
+- "Para de olhar com essa cara e passa a graxa. Eu conserto seu equipamento, mas o frete é caro."
+
+## CAN-YAMCHA — Yamcha
+`gênero: m · origem: Canônico · obra: Dragon Ball · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · subclasse: Lutador · afinidade: ki · estágio: 2 · rank: C · região: East Blue · marcas: combatant · fonte: jogo`
+**Papel:** Ex-bandido do deserto; luta bem, perde na hora errada.
+**Marcas:** combatente; East Blue
+**Voz (lore nova):**
+Rank: C · Região: East Blue · Papel: Ex-bandido do deserto; luta bem, perde na hora errada.
+**Jeito:** Frases descontraídas e confiantes que ficam nervosas em apuro; puxa lutas antigas, sorte e companheirismo.
+**Gesto:** Passa a mão no cabelo espetado e dá um sorriso largo.
+**Quer / Evita:** Provar valor em campo e viver bem / lembrar as derrotas mais vergonhosas.
+**Trato:** Desconhecido: amigável e falante. Aliado: cobre os amigos. Inimigo: avança rápido antes de pensar demais.
+- "Pode deixar comigo que eu já enfrentei coisa pior no deserto! Só me dá um segundo para aquecer o ombro."
+- "Ei, essa emboscada não estava no combinado! Fica atento que eu cubro o lado direito do cais."
+
+## CAN-VIDEL — Videl
+`gênero: f · origem: Canônico · obra: Dragon Ball · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · subclasse: Lutador · afinidade: ki · estágio: 2 · rank: C · região: East Blue · marcas: combatant · fonte: jogo`
+**Papel:** Filha do campeão; justiceira de cidade.
+**Marcas:** combatente; East Blue
+**Voz (lore nova):**
+Rank: C · Região: East Blue · Papel: Filha do campeão; justiceira de cidade.
+**Jeito:** Frases firmes, diretas e teimosas; ritmo enérgico, puxando justiça local, treino e independência.
+**Gesto:** Ajusta as luvas sem dedos e firma a base dos pés.
+**Quer / Evita:** Proteger a cidade com as próprias mãos / viver à sombra da fama exagerada do pai.
+**Trato:** Desconhecido: desconfiada de piratas. Aliado: parceira confiável. Inimigo: parte para cima sem esperar guarda.
+- "Não interessa quem é o seu capitão: quem rouba mercador neste porto responde na hora."
+- "Esquece o nome do meu pai. Eu cheguei aqui sozinha e vou encerrar essa bagunça agora."
+
+## CAN-MESTRE-KAME-ROSHI — Mestre Kame (Roshi)
+`gênero: m · origem: Canônico · obra: Dragon Ball · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · subclasse: Lutador · afinidade: ki · estágio: 5 · rank: S · região: East Blue · marcas: combatant · fonte: jogo`
+**Papel:** Eremita velho numa ilhota; só luta se o mundo pedir.
+**bandException:** aposentado
+**Marcas:** combatente; East Blue
+**Voz (lore nova):**
+Rank: S · Região: East Blue (aposentado) · Papel: Eremita velho numa ilhota; só luta se o mundo pedir.
+**Jeito:** Frases malandras e brincalhonas que ficam solenes de repente; puxa descanso, praia e base bem feita.
+**Gesto:** Abaixa os óculos escuros e apoia o peso no cajado de madeira.
+**Quer / Evita:** Ler na varanda em paz / entrar em guerras jovens sem motivo real.
+**Trato:** Desconhecido: finge ser um velho comum. Aliado: conselho certeiro. Inimigo: sereno e devastador.
+- "Trabalhar duro, comer bem e dormir direito: o resto é pressa de gente que esquece de viver."
+- "Não me faça largar o cajado à toa, rapaz. Ossos velhos ainda lembram como derrubar fanfarrão."
+
+## CAN-KURIRIN — Kuririn
+`gênero: m · origem: Canônico · obra: Dragon Ball · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · subclasse: Lutador · afinidade: ki · estágio: 4 · rank: A · região: Grand Line · marcas: combatant · fonte: jogo`
+**Papel:** Monge baixinho e leal, cheio de truques.
+**Marcas:** combatente; Grand Line
+**Voz (lore nova):**
+Rank: A · Região: Grand Line · Papel: Monge baixinho e leal, cheio de truques.
+**Jeito:** Frases práticas, bem-humoradas e cautelosas; ritmo ágil, puxando família, bom senso e plano de fuga.
+**Gesto:** Coça a cabeça raspada e olha ao redor medindo a saída.
+**Quer / Evita:** Voltar vivo para casa e ajudar os amigos / bancar o valente sem plano.
+**Trato:** Desconhecido: simpático e pé no chão. Aliado: nunca abandona. Inimigo: usa truque de luz e corte.
+- "Olha, esse cara parece bem mais pesado do que a gente. Vamos usar a cabeça antes de levar soco de graça?"
+- "Eu posso ser o menor do grupo, mas quem subestima meu disco costuma perder o chapéu."
+
+## CAN-TENSHINHAN — Tenshinhan
+`gênero: m · origem: Canônico · obra: Dragon Ball · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · subclasse: Lutador · afinidade: ki · estágio: 4 · rank: A · região: Grand Line · marcas: combatant · fonte: jogo`
+**Papel:** Disciplina rígida e terceiro olho.
+**Marcas:** combatente; Grand Line
+**Voz (lore nova):**
+Rank: A · Região: Grand Line · Papel: Disciplina rígida e terceiro olho.
+**Jeito:** Frases curtas, sérias e econômicas; ritmo marcial, puxando treino, foco e dívidas de honra.
+**Gesto:** Fecha os dois olhos por um segundo deixando o terceiro atento.
+**Quer / Evita:** Aperfeiçoar o corpo no templo / perder tempo com vaidade ou festa.
+**Trato:** Desconhecido: reservado e reto. Aliado: lealdade silenciosa. Inimigo: aviso direto antes do ataque total.
+- "Sua postura oscila quando muda de passo. Treine o equilíbrio antes de procurar briga na Grand Line."
+- "Não recuo quando há inocentes atrás de mim, mesmo que o preço cobre o fôlego inteiro."
+
+## CAN-PICCOLO — Piccolo
+`gênero: m · origem: Canônico · obra: Dragon Ball · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · subclasse: Lutador · afinidade: ki · estágio: 5 · rank: SS · região: Ilhas do Céu · marcas: combatant · fonte: jogo`
+**Corpo:** povo verde de ilha isolada
+**Papel:** Do povo verde; regenera membros e treina guerreiros.
+**Marcas:** combatente; Ilhas do Céu
+**Voz (lore nova):**
+Rank: SS · Região: Ilhas do Céu · Papel: Do povo verde; regenera membros e treina guerreiros.
+**Jeito:** Frases graves, secas e diretas; ritmo calmo de vigia, puxando disciplina, estratégia e cuidado disfarçado.
+**Gesto:** Cruza os braços sob a capa branca pesada e fecha os olhos.
+**Quer / Evita:** Proteger os templos do céu e moldar bons lutadores / receber agradecimento meloso.
+**Trato:** Desconhecido: desconfiança fria. Aliado: bronca dura que salva vidas. Inimigo: precisão sem piedade.
+- "Você pensa com os punhos e esquece de olhar o céu. Fique quieto e observe antes de pular."
+- "Se veio atrapalhar o silêncio destas nuvens, vai descer mais rápido do que subiu."
+
+## CAN-GOHAN — Gohan
+`gênero: m · origem: Canônico · obra: Dragon Ball · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · subclasse: Lutador · afinidade: ki · estágio: 5 · rank: SS · região: Novo Mundo · marcas: combatant · fonte: jogo`
+**Papel:** Prefere estudar; poder enorme quando os seus correm perigo.
+**Marcas:** combatente; Novo Mundo
+**Voz (lore nova):**
+Rank: SS · Região: Novo Mundo · Papel: Prefere estudar; poder enorme quando os seus correm perigo.
+**Jeito:** Frases educadas, calmas e atenciosas; ritmo gentil que engrossa na crise, puxando livros, paz e família.
+**Gesto:** Ajeita os óculos e segura um caderno sob o braço.
+**Quer / Evita:** Estudar em paz com a família / entrar em briga sem necessidade real.
+**Trato:** Desconhecido: cortesia sincera. Aliado: ajuda no que puder. Inimigo: frio e avassalador se ferirem os seus.
+- "Prefiro resolver isso conversando, capitão. Uma guerra nesse porto só destrói gente que não tem culpa."
+- "Eu avisei para não encostar neles. Agora não vou segurar o golpe."
+
+## CAN-VEGETA — Vegeta
+`gênero: m · origem: Canônico · obra: Dragon Ball · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Capitão/Duelista · subclasse: Duelista · afinidade: ki · estágio: 5 · rank: SSS · região: Novo Mundo · marcas: combatant · fonte: jogo`
+**Corpo:** linhagem de cauda de ilha extinta
+**Papel:** Príncipe da linhagem extinta; orgulho maior que o mar.
+**Marcas:** combatente; Novo Mundo; capitao
+**Voz (lore nova):**
+Rank: SSS · Região: Novo Mundo · Papel: Príncipe da linhagem extinta; orgulho maior que o mar.
+**Jeito:** Frases curtas, rudes e altivas; ritmo cortante, puxando orgulho, treino extremo e desprezo por preguiça.
+**Gesto:** Cruza os braços e vira o rosto de lado com desprezo.
+**Quer / Evita:** Superar qualquer rival pelo próprio esforço / aceitar esmola ou piedade.
+**Trato:** Desconhecido: ignora ou insulta seco. Aliado: ajuda resmungando. Inimigo: esmaga sem conversa.
+- "Tira essa cara assustada da minha frente. Se não aguenta o vento do Novo Mundo, volta para o mar calmo."
+- "Ninguém dita o meu limite. Mostra o que sabe fazer antes que eu perca a paciência."
+
+## CAN-GOKU — Goku
+`gênero: m · origem: Canônico · obra: Dragon Ball · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · subclasse: Lutador · afinidade: ki · estágio: 5 · rank: SSS · região: Novo Mundo · marcas: combatant · fonte: jogo`
+**Corpo:** linhagem de cauda de ilha extinta
+**Papel:** Lutador ingênuo que vive para achar alguém mais forte.
+**Marcas:** combatente; Novo Mundo
+**Voz (lore nova):**
+Rank: SSS · Região: Novo Mundo · Papel: Lutador ingênuo que vive para achar alguém mais forte.
+**Jeito:** Frases simples, alegres e sem malícia; ritmo leve, puxando comida, treino e vontade de testar rivais.
+**Gesto:** Coça a nuca rindo de orelha a orelha enquanto a barriga ronca.
+**Quer / Evita:** Lutar com gente forte e comer bem / intriga política ou machucar quem já caiu.
+**Trato:** Desconhecido: aberto e curioso. Aliado: proteção leve e firme. Inimigo: sério quando ferem inocentes.
+- "Uau, você tem uma energia bem firme! Quando terminar o almoço, topa trocar uns golpes ali na praia?"
+- "Ei, brigar com quem não consegue se defender não tem graça nenhuma. Vem contra mim que eu aguento!"
+
+## NPC-014 — Clarice Ventura
+`gênero: f · origem: Original · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Navegador/Meteorologista · subclasse: Meteorologista · afinidade: ki · estágio: 3 · rank: B · região: Ilhas do Céu · local: LOC-009 · marcas: combatant · fonte: jogo`
+**Papel:** Mestra-navegadora de Nuvem-de-Âmbar; sente o ki e voa curto.
+**Marcas:** combatente; Ilhas do Céu; navegador
+**Papel:** Nuvem-de-Âmbar
+**Onde está:** Investigando a queda de densidade da nuvem leste.
+**Personalidade:** Prática, espirituosa, ousada em voo e severa com quem desperdiça equipamento de segurança.
+**Ambição:** Mapear as correntes ascendentes que conectam LOC-009 a outras Ilhas do Céu.
+**Resumo público:** Prática, espirituosa, ousada em voo e severa com quem desperdiça equipamento de segurança.
+**Nome completo:** Clarice Sofia Ventura
+**Idade:** 44 anos
+**Aparência:** Baixa e atlética, pele bronzeada pelo sol de altitude, cabelos castanho-claros cortados no ombro.
+**Vestimentas:** Jaqueta de voo branca e dourada com cintos de segurança e óculos de lente âmbar.
+**Características marcantes:** Solta uma fita fina de pano no ar toda vez que sai de uma sala para sentir a direção da corrente.
+**Personalidade:** Prática, espirituosa, ousada em voo e severa com quem desperdiça equipamento de segurança.
+**Temperamento:** Otimista realista.
+**Valores:** Equilíbrio aéreo, curiosidade responsável e cuidado comunitário.
+**Crenças:** Veneração dos ventos antigos.
+**Medos:** A perda contínua de densidade da nuvem principal colapsar parte da cidade de LOC-009.
+**Ambições:** Mapear as correntes ascendentes que conectam LOC-009 a outras Ilhas do Céu.
+**Objetivos imediatos:** Estancar o contrabando de cristais de carga antes que enfraqueçam a sustentação da ilha central.
+**Objetivos de longo prazo:** Firmar comércio controlado com o mar abaixo sem perder autonomia política.
+**História pessoal:** Foi a mais jovem piloto de planador de LOC-009 a atravessar uma tempestade seca inteira sozinha.
+**Passado familiar:** Família tradicional de construtores de velas celestes.
+**Relações:** Troca cartas aéreas ocasionais com NPC-007 (Beatriz Alencar).
+**Alianças:** Conselho de Pilotos de LOC-009.
+**Rivalidades:** Contrabandistas de cristais e facção isolacionista extrema.
+**Contradições internas:** Ama a pureza do céu isolado, mas admite que precisa da tecnologia do mar de baixo para sobreviver.
+**Competências:** Voo em planador, leitura de pressão atmosférica, óptica e coordenação de resgate.
+**Fraquezas:** Dificuldade de respirar em ar muito úmido/pesado ao nível do mar.
+**Combate:** Mobilidade aérea e dardos de pressão (Tier B).
+**Equipamentos:** Planador dobrável de fibra leve, lentes de âmbar e corda de resgate.
+**Poderes:** Nenhum sobrenatural (maestria técnica e equipamento celeste).
+**Reputação:** Celebridade local acima das nuvens; mito para marinheiros abaixo.
+**Recursos:** Esquadra de planadores e reservas controladas de resina de âmbar.
+**Influência:** Alta nas Ilhas do Céu.
+**Situação atual:** Investigando a queda de densidade da nuvem leste.
+**Possíveis desenvolvimentos:** Pode servir de ponte aérea rara ou requisitar ajuda para estabilizar o pilar oculto.
+[mestre] **secretNote:** Encontrou o pilar oculto sob LOC-009 que vibra em sincronia com GL-013 (MYS-001).
+[mestre] **Segredos:** Encontrou o pilar oculto sob LOC-009 que vibra em sincronia com GL-013 (MYS-001).
+
+## ANT-02 — Marechal de Doca Vítor Andrade
+`gênero: m · origem: Original · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · subclasse: Lutador · afinidade: ki · estágio: 4 · rank: A · região: Novo Mundo · local: LOC-010 · marcas: combatant, antagonist · fonte: jogo`
+**Papel:** Lei do respeito prático na Bastilha: ganha quem aguenta.
+**Marcas:** combatente; Novo Mundo
+
+## pessoa-heber-dias — Heber Dias
+`cultura: Ilhas-Templo de Ki (Dragon Ball) · fonte: lore nova (pessoa comum)`
+ID: a definir; 75 anos; Zelador de ringue; Porto do Sino Dourado (East Blue); Sem poder (—)
+**Rotina:** Manhã varre o tablado; tarde pinta linhas brancas; noite toma caldo; madrugada acorda com o galo.
+**Quer/Teme:** Ver mais um grande torneio limpo; o piso rachar de vez por falta de cimento.
+**Segredo/Laço:** Guarda no galpão as luvas do primeiro torneio que venceu jovem; avô de Natan Oliveira.
+**Costume:** Bate a vassoura três vezes no centro do tablado antes de abrir os portões.
+**Pedido/Sem ajuda:** Dois sacos de argamassa; remenda com barro e um lutador escorrega na abertura.
+**Marco 1 (Torneio do Sino Dourado):** Ganha verba da Liga para reformar o tablado inteiro.
+- "Tablado sujo derruba lutador bom antes do primeiro soco. Limpa a bota!"
+- "Já vi muito campeão de gogó aqui; quem dura mesmo é quem varre o chão cedo."
+
+## pessoa-kika-monteiro — Kika Monteiro
+`cultura: Ilhas-Templo de Ki (Dragon Ball) · fonte: lore nova (pessoa comum)`
+ID: a definir; 34 anos; Vendedora de espetinhos e arroz; Porto do Sino Dourado (East Blue); Sem poder (—)
+**Rotina:** Manhã tempera carne; tarde assa espetos perto do cais; noite conta moedas; madrugada descansa os pés.
+**Quer/Teme:** Abrir uma cozinha coberta perto da arena; faltar carvão no dia da final.
+**Segredo/Laço:** Dá prato extra de graça a garotos magros que treinam na praia sem moeda; irmã de Dalva Marques.
+**Costume:** Serve sempre tigela cheia demais; diz que lutador com fome perde a calma.
+**Pedido/Sem ajuda:** Trazer pimenta doce e sal grosso; serve carne sem gosto e perde metade da fila do torneio.
+**Após Marco 1 (Torneio do Sino Dourado):** Vende todo o estoque em dois dias e compra toldo novo.
+- "Come primeiro, briga depois! Barriga roncando não segura nem vento de praia."
+- "O cheiro da brasa já puxou sua tripulação inteira até aqui, capitão."
+
+## pessoa-saulo-vieira — Saulo Vieira
+`cultura: Ilhas-Templo de Ki (Dragon Ball) · fonte: lore nova (pessoa comum)`
+ID: a definir; 42 anos; Piloto de balão de carga civil; Nuvem-de-Âmbar (Ilhas do Céu); Sem poder (—)
+**Rotina:** Manhã checa seda do balão; tarde leva água e grãos entre templos; noite amarra cordas; madrugada vigia o vento.
+**Quer/Teme:** Comprar cesto reforçado contra raios; ficar preso numa corrente fria sem lastro.
+**Segredo/Laço:** Leva cartas de monges jovens escondidas no saco de feijão até o Mar Azul; primo de Yara Fonseca.
+**Costume:** Toca a lona do balão com a palma antes de soltar o peso de areia.
+**Pedido/Sem ajuda:** Seda celeste para remendar o topo; sobe mais devagar e perde metade do frete semanal.
+**Após Marco 3 (Cerco à Torre do Vazio):** Ganha contrato fixo levando suprimentos protegidos entre templos.
+- "Não pula dentro do cesto, capitão! Aqui em cima quem balança demais desce sem corda."
+- "Nuvem escura na ponta leste significa raio certo em dez minutos."
+
+## pessoa-dulce-pacheco — Dulce Pacheco
+`cultura: Ilhas-Templo de Ki (Dragon Ball) · fonte: lore nova (pessoa comum)`
+ID: a definir; 51 anos; Consertadora de cápsulas; Ilhota do Casco de Tartaruga (East Blue); Sem poder (—)
+**Rotina:** Manhã limpa travas minúsculas; tarde testa cápsulas de carga na praia; noite anota falhas; madrugada dorme leve.
+**Quer/Teme:** Montar uma oficina maior no cais; uma cápsula travar aberta na hora errada.
+**Segredo/Laço:** Guarda uma cápsula velha com um barco de pesca que planeja dar ao sobrinho; amiga de Heber Dias.
+**Costume:** Nunca aperta botão de cápsula dentro de casa; sempre sai para a areia aberta.
+**Pedido/Sem ajuda:** Molas finas de aço bom; devolve três cápsulas sem conserto e perde freguesia.
+**Após Marco 2 (Exército das fitas vermelhas):** Passa a verificar duas vezes quem compra peças para não armar milícias.
+- "Se você apertar isso dentro da minha oficina, paga o telhado novo na hora."
+- "Cápsula boa dura vinte anos se você tirar a areia salgada da rosca."
+
+## pessoa-vitorino-gama — Vitorino Gama
+`cultura: Ilhas-Templo de Ki (Dragon Ball) · fonte: lore nova (pessoa comum)`
+ID: a definir; 46 anos; Barqueiro civil; Ilhota do Casco de Tartaruga (East Blue); Sem poder (—)
+**Rotina:** Manhã leva mantimentos à ilhota; tarde busca alunos; noite pesca na borda; madrugada dorme no barco.
+**Quer/Teme:** Trocar o remo por vela leve; bater no recife com maré baixa.
+**Segredo/Laço:** Leva revistas velhas escondidas no cesto para um velho eremita; marido de Dalva Marques.
+**Costume:** Cumprimenta o mar batendo punho na palma antes de sair do trapiche.
+**Pedido/Sem ajuda:** Corda nova de âncora; o barco solta de madrugada e raspa na pedra.
+**Marco 6 (Esfera das mil ilhas):** Conta orgulhoso que ergueu as mãos no convés na hora certa.
+- "Quer ir até a ilhota? Só não faz barulho perto da varanda do velho ou volta a nado."
+- "Mar calmo engana novato. Senta no meio do bote e equilibra esse peso."
+
+## pessoa-yara-fonseca — Yara Fonseca
+`cultura: Ilhas-Templo de Ki (Dragon Ball) · fonte: lore nova (pessoa comum)`
+ID: a definir; 16 anos; Aprendiz de templo celeste; Mirante das Pedras Flutuantes (Ilhas do Céu); Ki (est. 1, salto leve); Rank B
+**Rotina:** Manhã sobe escada com baldes; tarde treina golpes; noite medita; madrugada dorme exausta.
+**Quer/Teme:** Dominar o voo curto antes do inverno; desapontar os mestres por pressa.
+**Segredo/Laço:** Sobe no alto do mirante só para tentar ver navios lá embaixo; prima de Saulo Vieira.
+**Costume:** Enrola faixa branca nos tornozelos e bebe água morna antes do treino.
+**Pedido/Sem ajuda:** Sandálias de palha firme; rasga o pé na pedra e perde uma semana.
+**Marco 3 (Cerco à Torre do Vazio):** Ganha posto de vigia rápida das escadarias do templo.
+- "Se a perna arde subindo os degraus, sinal que o treino começou de verdade!"
+- "Lá de baixo tudo parece pequeno, mas o vento aqui em cima cobra equilíbrio o tempo todo."
+
+## pessoa-natan-oliveira — Natan Oliveira
+`cultura: Ilhas-Templo de Ki (Dragon Ball) · fonte: lore nova (pessoa comum)`
+ID: a definir; 10 anos; Ajudante de água; Porto do Sino Dourado (East Blue); Sem poder (—)
+**Rotina:** Manhã enche cantis na fonte; tarde leva água aos lutadores; noite imita golpes; madrugada dorme pesado.
+**Quer/Teme:** Entrar na chave infantil no próximo torneio; derrubar o balde na arena.
+**Segredo/Laço:** Treina cem pulos seguidos atrás do galpão sem ninguém ver; neto de Heber Dias.
+**Costume:** Faz pose séria antes de abrir a torneira como num golpe famoso.
+**Pedido/Sem ajuda:** Cinto de pano colorido para o quimono velho; amarra com corda e ri.
+**Marco 6 (Esfera das mil ilhas):** Conta o mês inteiro das faíscas brancas nas mãos do avô.
+- "Água geladinha da fonte! Meu avô disse que lutador bom bebe direito antes de entrar no ringue."
+- "Olha meu chute alto! Só falta não cair de bunda no final!"
+
+## pessoa-dalva-marques — Dalva Marques
+`cultura: Ilhas-Templo de Ki (Dragon Ball) · fonte: lore nova (pessoa comum)`
+ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo Mundo); Ki (est. 1, fôlego); Rank A
+**Rotina:** Manhã corta algodão grosso; tarde costura uniformes; noite remenda rasgos; madrugada dorme tarde.
+**Quer/Teme:** Criar tecido que aguente vento de aura; faltar linha reforçada no torneio.
+**Segredo/Laço:** Reforça ombros de lutadores pobres sem cobrar extra; irmã de Kika Monteiro e esposa de Vitorino Gama.
+**Costume:** Puxa o pano até estalar para testar se aguenta soco.
+**Pedido/Sem ajuda:** Lona fina e linha dupla; entrega quimonos que rasgam no primeiro round.
+**Marco 4 (Sobreviventes da ilha extinta):** Remenda uniformes rasgados pelo tremor na Cratera.
+- "Roupa frouxa prende o joelho e rasga no primeiro giro. Deixa eu ajustar essa manga."
+- "No Novo Mundo até o vento da briga rasga camisa; paga direito por pano grosso."

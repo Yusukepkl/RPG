@@ -3,7 +3,7 @@
     "id": "nuvem-de-ambar",
     "nome": "Nuvem-de-Âmbar",
     "tipo": "ilha",
-    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar de nuvens mostrando terraços largos de nuvem dourada densa empilhados como degraus luminosos acima do vazio azul. Pilares finos de âmbar translúcido e pontes suspensas de cipó celeste ligam os níveis elevados. O céu acima é azul quase preto sob sol claro que tinge a superfície branca e dourada de brilho quente, sem pessoas em destaque.",
     "arquivo": null
   },
@@ -11,7 +11,7 @@
     "id": "portal-das-nuvens-altas",
     "nome": "Portal das Nuvens Altas (Estação do Mar Branco)",
     "tipo": "ilha",
-    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta sobre o mar fofo de nuvens brancas diante de um arco colossal de nuvem fossilizada que emoldura um cais reluzente. Guinchos grandes de corda molhada e rampas curvas recebem cascos ancorados na beira do patamar luminoso. Sob sol muito forte e céu azul vivo sem neblina, a claridade reflete forte em cada tábua branca, sem pessoas em destaque.",
     "arquivo": null
   },
@@ -19,7 +19,7 @@
     "id": "praia-dos-anjos",
     "nome": "Praia dos Anjos",
     "tipo": "ilha",
-    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar claro de nuvens acompanhando uma praia curva de areia branca e fofa onde pequenas lanchas de casca repousam secando. Casas redondas com telhados de concha clara alinham-se entre coqueiros finos e redes claras balançando na brisa. O céu celeste brilha em azul limpo com nuvens finas douradas de manhã tranquila, sem pessoas em destaque.",
     "arquivo": null
   },
@@ -27,7 +27,7 @@
     "id": "jardim-superior-da-terra-real",
     "nome": "Jardim Superior da Terra Real",
     "tipo": "ilha",
-    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta acima do mar de nuvens revelando uma ilha colossal de árvores escuras fincadas em solo de terra marrom espessa cercada por neblina densa. Entre raízes enormes surgem ruínas quebradas de pedra cinzenta cobertas por detalhes de ouro envelhecido. O céu carrega nuvens chumbo-azuladas que anunciam tempestade elétrica de fim de tarde, sem pessoas em destaque.",
     "arquivo": null
   },
@@ -35,7 +35,7 @@
     "id": "vila-dos-guerreiros-das-ruinas-de-ouro",
     "nome": "Vila dos Guerreiros das Ruínas de Ouro",
     "tipo": "ilha",
-    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta sobre uma faixa de nuvem seca na borda de uma floresta fechada onde se espalham tendas claras de pele e totens altos de madeira talhada. Bandeiras rasgadas e lanças encostadas balançam ao vento ao redor de pequenas fogueiras baixas. Ao fundo, a copa escura contrasta com o céu azul intenso de tarde ventosa, sem pessoas em destaque.",
     "arquivo": null
   },
@@ -43,7 +43,7 @@
     "id": "torre-do-vazio-e-do-templo-celeste",
     "nome": "Torre do Vazio e do Templo Celeste",
     "tipo": "ilha",
-    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta muito acima do mar de nuvens destacando uma torre finíssima de pedra branca sustentando um platô redondo de azulejos claros. Palmeiras imóveis cercam um templo simples aberto aos quatro lados sobre o vazio infinito. A luz fria e limpa do sol tinge o céu de azul-escuro profundo e nuvens bem abaixo da base, sem pessoas em destaque.",
     "arquivo": null
   },
@@ -51,7 +51,7 @@
     "id": "ilha-nuvem-da-tormenta-de-vento",
     "nome": "Ilha-Nuvem da Tormenta de Vento (Ateliê dos Dials)",
     "tipo": "ilha",
-    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta do mar agitado de nuvens cinzentas ao redor de uma plataforma de madeira clara cheia de grandes moinhos de lona esticada girando rápido. Bancadas cobertas por tendas abrigam conchas brancas vazias e cilindros de ar alinhados junto às passarelas. Correntes fortes levantam espuma de nuvem sob céu ventoso azul-aço de fim de tarde, sem pessoas em destaque.",
     "arquivo": null
   },
@@ -59,7 +59,7 @@
     "id": "mirante-das-pedras-flutuantes",
     "nome": "Mirante das Pedras Flutuantes",
     "tipo": "ilha",
-    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta em meio a um anel de nuvens baixas mostrando dezenas de lajes grandes de pedra escura flutuando devagar no ar vazio. Correntes grossas de ferro ligam os rochedos uns aos outros sob pequenas plataformas de madeira pregadas nas bordas. O amanhecer frio pinta o horizonte de azul profundo, violeta e dourado claro, sem pessoas em destaque.",
     "arquivo": null
   },
@@ -67,7 +67,7 @@
     "id": "ilha-cais-do-balao-de-seda",
     "nome": "Ilha-Cais do Balão de Seda (Mercado dos Descidos)",
     "tipo": "ilha",
-    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta sobre um convés vasto de nuvem compactada usado como porto elevado onde grandes balões de seda amarela balançam amarrados a torres de madeira. Pilhas de caixas de carga e passarelas estreitas ocupam o cais aberto sobre o abismo branco. Sob sol limpo da tarde, sombras suaves dos balões cobrem a praça clara, sem pessoas em destaque.",
     "arquivo": null
   },
@@ -75,7 +75,7 @@
     "id": "nuvem-tempestade-do-trovao-calado",
     "nome": "Nuvem-Tempestade do Trovão Calado",
     "tipo": "ilha",
-    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "fonte": "docs/lore/codex/ilhas/",
     "aparencia": "Vista aberta diante de um banco espesso de nuvem chumbo girando devagar ao redor de um rochedo negro isolado sobre o mar branco. Relâmpagos brancos finos riscam o céu fechado iluminando fendas metálicas na rocha sem ondas ao redor. O contraste forte entre o clarão frio branco-azulado e o azul-noite das nuvens domina toda a cena, sem pessoas em destaque.",
     "arquivo": null
   }

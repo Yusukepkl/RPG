@@ -6,8 +6,8 @@
 > **Art Director Sign-Off (AD-ART-BIBLE)**: Not yet reviewed
 > **Quadro das direções**: https://claude.ai/artifact/9mR8AewteBX6vwffnUvc2V
 
-Fontes usadas para escrever: `design/game-brief.md`, `docs/lore/mapa-e-ilhas.md`,
-`docs/lore/doze-universos-e-tripulacao.md` e o CSS atual de `public/game.html`.
+Fontes usadas para escrever: `design/game-brief.md`, `docs/lore/codex/ilhas/mapa-e-ilhas.md`,
+`docs/lore/codex/mundo/doze-universos-e-tripulacao.md` e o CSS atual de `public/game.html`.
 Os valores prontos para código estão em `design/art/brand/tokens.css`; o emblema em
 `design/art/brand/emblema.svg`. Nada disso está ligado ao jogo ainda (ver seção 8,
 "Aplicação").

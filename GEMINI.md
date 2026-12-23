@@ -11,7 +11,7 @@ português do Brasil.
 1. Atualize a main e o seu branch: `git fetch origin`, vá para `gemini/lore` e
    rode `git merge origin/main`. Se o branch não existir, crie com
    `git switch -c gemini/lore origin/main`.
-2. Leia `docs/lore/narrador-tom-e-falas.md` (como escrever) e
+2. Leia `docs/lore/codex/guias/narrador-tom-e-falas.md` (como escrever) e
    `docs/antigravity-status.md`, se existir (onde você parou).
 3. Leia `PROGRESSO.md` se ele já existir na main. Ele diz o que o Claude está fazendo.
 4. Só comece um texto que o Jhon pediu. Se não houver pedido, pergunte a ele.
@@ -22,10 +22,10 @@ português do Brasil.
 
 | Lugar | O que pode |
 |---|---|
-| `docs/lore/textos/` | Sua pasta. Todo texto novo nasce aqui: códex, descrições, boatos |
-| `docs/lore/falas-de-npcs.md` | Falas de NPCs e boatos de porto |
-| `docs/lore/atlas-100-ilhas.md` | Melhorar a prosa das ilhas |
-| `docs/lore/faccoes-e-bandos.md` | Melhorar a prosa das facções e dos bandos |
+| `docs/lore/codex/` | O códex único: toda a lore do jogo num lugar só. Você enriquece as entradas que já existem, pelas regras de `docs/lore/codex/README.md` (não crie pasta nova) |
+| `docs/lore/codex/personagens/falas-de-npcs.md` | Falas de NPCs e boatos de porto |
+| `docs/lore/codex/ilhas/` | Melhorar a prosa das ilhas |
+| `docs/lore/codex/faccoes/faccoes-e-bandos.md` | Melhorar a prosa das facções e dos bandos |
 | `public/assets/img/` | Imagens do acervo e as fichas delas, pela seção 7 |
 | `docs/antigravity-status.md` | Seu diário. Só você escreve nele. Se não existir, crie com as partes: Fazendo agora, Pronto esperando revisão, Terminado, Pedidos ao Claude |
 
@@ -33,9 +33,11 @@ Nos dois documentos que já existem, mude só a prosa. Não mude nomes, IDs (`LO
 `NPC-004`, `fac-mar`), ranks, números, tabelas, títulos nem a ordem das seções: o jogo
 já usa parte desses dados.
 
+Em toda entrada do códex (`## ID — Nome`), nunca mude o ID, o nome nem a linha de dados entre crases. `public/lore/codex/` é gerado a partir do códex: não edite.
+
 **Todo o resto é do Claude e você não edita.** Isso inclui o resto de `public/`, `src/`,
 `scripts/`, `updates/`, `design/`, `production/`, `.claude/`, `package.json`,
-`PROGRESSO.md`, `CLAUDE.md`, este arquivo e os outros textos de `docs/lore/`:
+`PROGRESSO.md`, `CLAUDE.md`, este arquivo e estes textos do códex:
 
 - `arcos-*`: o Claude está transformando em jogo agora.
 - `jornal-e-cartazes.md` e `jornal-e-cartazes.modelos.json`: um teste compara o JSON com o código.

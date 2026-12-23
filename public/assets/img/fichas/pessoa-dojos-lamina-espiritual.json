@@ -3,7 +3,7 @@
     "id": "shinji-matsuda",
     "nome": "Shinji Matsuda",
     "tipo": "pessoa",
-    "fonte": "docs/lore/textos/pessoas-culturas/dojos-lamina-espiritual.md",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
     "aparencia": "Idoso miúdo e muito magro, pele amarelada vincada pelo tempo, cabeça quase raspada com tufos brancos laterais e olhos serenos. Mãos finas e calejadas de cortar bambu. Veste quimono simples cinza claro de trabalho com mangas amarradas por cordão escuro e avental de pano cru. Segura uma lanterna delicada de papel branco ainda sem acender. Fundo de oficina aberta com tiras de bambu ao entardecer.",
     "arquivo": null
   },
@@ -11,7 +11,7 @@
     "id": "ayumi-kato",
     "nome": "Ayumi Kato",
     "tipo": "pessoa",
-    "fonte": "docs/lore/textos/pessoas-culturas/dojos-lamina-espiritual.md",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
     "aparencia": "Menina de dez anos, rosto doce e expressivo, pele clara rosada, cabelo preto liso em corte reto com franja curta e um fio branco amarrado no dedo mindinho. Veste quimono leve de algodão azul-claro com faixa amarela simples e sandálias baixas. Segura um barquinho de papel branco em formato de baleia com cuidado e sorriso aberto. Fundo diurno tranquilo de varanda de madeira e praia calma.",
     "arquivo": null
   },
@@ -19,7 +19,7 @@
     "id": "genji-watanabe",
     "nome": "Genji Watanabe",
     "tipo": "pessoa",
-    "fonte": "docs/lore/textos/pessoas-culturas/dojos-lamina-espiritual.md",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
     "aparencia": "Homem alto e enxuto de quarenta e seis anos, pele clara pálida, rosto angular barbeado, cabelos pretos presos num coque baixo e olhar respeitoso e calado. Veste túnica escura simples de cedro-acinzentado, calça larga dobrada nas canelas e faixa cinza na cintura. Apoia as duas mãos sobre o cabo de um remo molhado, ombros tranquilos. Fundo frio de névoa branca espessa sobre um bote de madeira.",
     "arquivo": null
   },
@@ -27,7 +27,7 @@
     "id": "hanae-kimura",
     "nome": "Hanae Kimura",
     "tipo": "pessoa",
-    "fonte": "docs/lore/textos/pessoas-culturas/dojos-lamina-espiritual.md",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
     "aparencia": "Mulher corpulenta e sorridente de quarenta anos, pele clara, cabelo castanho-escuro preso sob lenço branco e bochechas coradas do calor do fogão. Expressão maternal e firme ao mesmo tempo. Veste quimono de algodão bege com mangas presas, avental branco comprido e faixa larga azul. Segura uma tigela fumegante de arroz com peixe grelhado. Fundo acolhedor de cozinha simples com panelas de ferro e vapor.",
     "arquivo": null
   },
@@ -35,7 +35,7 @@
     "id": "taro-yoshida",
     "nome": "Taro Yoshida",
     "tipo": "pessoa",
-    "fonte": "docs/lore/textos/pessoas-culturas/dojos-lamina-espiritual.md",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
     "aparencia": "Adolescente de quinze anos, ombros em formação e braços fortes do serviço, pele clara marcada de fuligem leve, cabelo preto despenteado e olhar focado. Veste camiseta simples cinza, avental grosso de couro escuro e faixa amarrada na testa. Segura uma tenaz curta de ferreiro e um balde de carvão limpo, postura firme do dia a dia. Fundo de oficina fria de pedra com bigorna ao fundo.",
     "arquivo": null
   },
@@ -43,7 +43,7 @@
     "id": "chiyo-aoki",
     "nome": "Chiyo Aoki",
     "tipo": "pessoa",
-    "fonte": "docs/lore/textos/pessoas-culturas/dojos-lamina-espiritual.md",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
     "aparencia": "Mulher esguia de vinte e oito anos, pele clara amarelada, cabelos pretos compridos presos com fita índigo e mãos finas protegidas por faixas leves nos dedos. Olhar minucioso e postura reta. Veste quimono curto azul-escuro de mangas estreitas e avental de tecido índigo. Segura uma tira de algodão trançada, puxando a ponta com firmeza para testar o nó. Fundo de banca artesanal com meadas de fio azul.",
     "arquivo": null
   },
@@ -51,7 +51,7 @@
     "id": "masao-fujita",
     "nome": "Masao Fujita",
     "tipo": "pessoa",
-    "fonte": "docs/lore/textos/pessoas-culturas/dojos-lamina-espiritual.md",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
     "aparencia": "Idoso corpulento de sessenta e oito anos, ombros largos apesar da idade, pele parda enrugada, barba branca curta e olhos atentos ligeiramente semicerrados. Veste casaco grosso marrom-escuro de vigia sobre camiseta clara, cachecol de lã cinza e luvas gastas. Segura a corda grossa de cânhamo de um grande sino de bronze com ambas as mãos. Fundo de campanário alto de pedra cercado por neblina acinzentada.",
     "arquivo": null
   },
@@ -59,7 +59,7 @@
     "id": "rina-mori",
     "nome": "Rina Mori",
     "tipo": "pessoa",
-    "fonte": "docs/lore/textos/pessoas-culturas/dojos-lamina-espiritual.md",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
     "aparencia": "Mulher forte de trinta e um anos, estatura média, pele morena clara, cabelo preto curto atrás da orelha e expressão determinada e prática. Veste jaqueta azul-marinho curta com gola fechada, calça escura larga e botas impermeáveis de convés. Segura um timão firme com as duas mãos, onde pende um pequeno saquinho claro de sal. Fundo de convés nublado de barco de suprimentos cruzando canal estreito.",
     "arquivo": null
   }

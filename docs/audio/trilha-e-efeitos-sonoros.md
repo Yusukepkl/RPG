@@ -6,8 +6,8 @@
 > tripulante**. Ver seção 14.
 > **Dono:** audio-director · **Implementação:** depois da auditoria (PR 7), ver seção 11.
 > **Irmãos deste guia:** [`design/art/art-bible.md`](../../design/art/art-bible.md) (Diário de Bordo)
-> e [`docs/lore/narrador-tom-e-falas.md`](../lore/narrador-tom-e-falas.md) (voz do narrador).
-> **Regiões e perigo:** [`docs/lore/mapa-e-ilhas.md`](../lore/mapa-e-ilhas.md).
+> e [`docs/lore/codex/guias/narrador-tom-e-falas.md`](../lore/narrador-tom-e-falas.md) (voz do narrador).
+> **Regiões e perigo:** [`docs/lore/codex/ilhas/mapa-e-ilhas.md`](../lore/mapa-e-ilhas.md).
 
 A Art Bible diz como o jogo **parece**; o guia do narrador diz como ele **conta**.
 Este documento diz como ele **soa**: o clima musical de cada mar, do combate, da

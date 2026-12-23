@@ -23,7 +23,7 @@ Skill escrita para este repositório. Ela junta as regras de mundo que o jogo j�
 | Narrativa determinística e pedido à IA | `public/js/07-narrative-engine.js` (`generateScene`, `requestAiEnrichment`) | A IA só troca prosa, nunca números |
 | Voz e áudio | `public/js/06-voice-audio-engine.js`, `/api/tts` em `server.ts` | Variantes pt-BR permitidas em `ALLOWED_VARIANTS` |
 | Prompt e chamada do Gemini | `src/server/narrativeService.ts` (`buildNarrationPrompt`, `generateAiNarration`) | Usa a Interactions API com `response_format` JSON |
-| Tom, voz e falas do narrador | `docs/lore/narrador-tom-e-falas.md` (guia) e `src/server/narratorVoice.ts` (versão curta no prompt) | Leia o guia antes de escrever qualquer texto do Narrador, fixo ou de IA |
+| Tom, voz e falas do narrador | `docs/lore/codex/guias/narrador-tom-e-falas.md` (guia) e `src/server/narratorVoice.ts` (versão curta no prompt) | Leia o guia antes de escrever qualquer texto do Narrador, fixo ou de IA |
 
 Ordem de carga dos scripts em `game.html`: 01..09, 12, 11, 13, 10. Um símbolo novo precisa existir antes do script que o usa.
 

@@ -1,0 +1,328 @@
+# Personagens: Conventos de Barreiras (Jujutsu)
+
+### Resumo das vozes
+- Guia de voz para todos os 12 personagens da seção 2.3 de `personagens-das-obras.md`, do West Blue ao Inferno.
+- Cada ficha preserva exatamente rank, região-base e papel do catálogo, sem criar personagens extras.
+- Nenhuma fala copia bordões da obra; a identidade aparece no ritmo, na frieza, no humor seco ou na crueldade.
+- Feiticeiros jovens alternam impaciência urbana e cuidado prático; veteranos falam em horário, custo e sobrevivência.
+- Quem carrega restrição celestial fala de peso, ferro e dinheiro sem paciência para sermão espiritual.
+- Maldições inteligentes tratam humanos com ironia, curiosidade mórbida ou desprezo soberano.
+- Cada bloco traz gesto característico antes da fala, desejo imediato, assunto evitado e trato em três relações.
+- Duas falas originais por personagem, com até 2 frases e 30 palavras cada, livres de termos de jogo.
+- Nenhum texto entrega segredos dos arcos 2 a 5 nem escolhe pelo capitão.
+- Blocos de até 120 palavras pensados para leitura rápida da IA narradora em cena.
+### Resumo das pessoas comuns
+- Oito moradores dos portos de silêncio e papel selado entre West Blue, Grand Line e Novo Mundo.
+- Mostra fundidores de sinos, remadoras de pano no remo, fabricantes de velas de sal, carpinteiros de cedro e pilotos de rebocador.
+- Inclui duas crianças/adolescentes (9 e 15 anos), dois idosos (66 e 73 anos) e duas pessoas em embarcações civis.
+- Seis não têm poder nem rank; apenas dois têm percepção leve do ar frio e da borda do véu.
+- A rotina gira em torno do sino noturno, do silêncio após o ocaso e do cuidado contra emoção pesada nos cais.
+- Os laços ligam avó e neto, tio e sobrinha, casal do cais e freguesia entre oficinas de cedro e barcaças.
+- Costumes envolvem abafador de cobre, círculo de sal na soleira, óleo de cedro nas mãos e sininhos mudos.
+- Cada ficha reage a um dos seis marcos de `marcos-culturas/conventos-de-barreiras.md`.
+- Nenhum pedido é obrigatório: se o capitão ignorar, a rotina segue com custo real na vida de cada um.
+- Blocos de até 150 palavras feitos para a IA narradora povoar portos do Convento com rostos concretos.
+
+## CAN-NOBARA-KUGISAKI — Nobara Kugisaki
+`gênero: f · origem: Canônico · obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Duelista · subclasse: Duelista · afinidade: energia_amaldicoada · estágio: 2 · rank: C · região: West Blue · marcas: combatant · fonte: jogo`
+**Papel:** Estudante de interior; martelo, pregos e boneco de palha.
+**Marcas:** combatente; West Blue
+**Voz (lore nova):**
+Rank: C · Região: West Blue · Papel: Estudante de interior; martelo, pregos e boneco de palha.
+**Jeito:** Frases rápidas, afiadas e cheias de atitude; ritmo impaciente, puxando estilo, lojas e gente chata.
+**Gesto:** Gira o martelo nos dedos e apoia a mão no quadril.
+**Quer / Evita:** Limpar o serviço rápido para aproveitar a cidade / ser subestimada por ter vindo do interior.
+**Trato:** Desconhecido: avalia da cabeça aos pés. Aliado: implica mas protege. Inimigo: encara com ironia feroz.
+- "Você chama essa tenda de peixeiro de barreira? Sai da frente que eu resolvo com dois pregos!"
+- "Não me pede para ter calma quando tem bicho feio estragando meu dia de folga. Anda logo!"
+
+## CAN-PANDA — Panda
+`gênero: m · origem: Canônico · obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Brutamontes · subclasse: Brutamontes · estágio: 0 · rank: C · região: West Blue · marcas: combatant · fonte: jogo`
+**Corpo:** corpo amaldiçoado
+**Papel:** Corpo feito por feitiçaria que pensa e sente.
+**Marcas:** combatente; West Blue
+**Voz (lore nova):**
+Rank: C · Região: West Blue · Papel: Corpo feito por feitiçaria que pensa e sente.
+**Jeito:** Frases soltas, bem-humoradas e sensatas; ritmo calmo, puxando convivência, comida e paciência com humanos.
+**Gesto:** Coça a barriga peluda e ajeita as munhequeiras.
+**Quer / Evita:** Proteger os colegas e viver sem drama / explicar o tempo todo que não é um urso comum.
+**Trato:** Desconhecido: quebra o gelo com humor. Aliado: conselheiro tranquilo. Inimigo: golpe pesado sem perder a calma.
+- "Relaxa, capitão, não mordo ninguém que não mereça. Só avisa sua tripulação para não jogar bambu no meu ombro."
+- "Humano adora complicar o que é simples. Vamos resolver isso antes que o cais inteiro acorde."
+
+## CAN-YUJI-ITADORI — Yuji Itadori
+`gênero: m · origem: Canônico · obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Lutador · subclasse: Lutador · afinidade: energia_amaldicoada · estágio: 3 · rank: B · região: Grand Line · marcas: combatant · fonte: jogo`
+**Papel:** Jovem forte demais que carrega um rei amaldiçoado dentro de si.
+**Marcas:** combatente; Grand Line
+**Voz (lore nova):**
+Rank: B · Região: Grand Line · Papel: Jovem forte demais que carrega um rei amaldiçoado dentro de si.
+**Jeito:** Frases simples e calorosas; ritmo ligeiro, puxando comida e morte digna.
+**Gesto:** Coça a bochecha com sorriso franco antes de firmar os punhos.
+**Quer / Evita:** Impedir mortes injustas ao redor / falar do peso que carrega por dentro.
+**Trato:** Desconhecido: amigável e prestativo. Aliado: se joga na frente do golpe. Inimigo: duro quando ferem civis.
+- "Ei, você está bem? Se esse cais ficar feio de noite, leva o pessoal para o lado claro da rua."
+- "Não me interessa quem mandou você fazer isso. Ferir gente que só estava trabalhando não tem desculpa."
+
+## CAN-MEGUMI-FUSHIGURO — Megumi Fushiguro
+`gênero: m · origem: Canônico · obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Arcano · subclasse: Arcano · afinidade: energia_amaldicoada · estágio: 3 · rank: B · região: Grand Line · marcas: combatant · fonte: jogo`
+**Papel:** Invoca feras de sombra; sério e protetor.
+**Marcas:** combatente; Grand Line
+**Voz (lore nova):**
+Rank: B · Região: Grand Line · Papel: Invoca feras de sombra; sério e protetor.
+**Jeito:** Frases curtas, secas e contidas; ritmo sério, puxando risco real, inocentes e falta de juízo alheio.
+**Gesto:** Junta as mãos em ângulo baixo, atento às sombras do chão.
+**Quer / Evita:** Salvar quem merece sem perder o controle / falar de família ou aceitar elogio.
+**Trato:** Desconhecido: reservado e alerta. Aliado: protege reclamando. Inimigo: frio e calculado.
+- "Não entra nesse beco sem saber o que está respirando lá dentro. Se não tiver preparo, espera no cais."
+- "Eu não escolho quem salvo por dinheiro, mas também não vou morrer por teimosia sua."
+
+## CAN-KENTO-NANAMI — Kento Nanami
+`gênero: m · origem: Canônico · obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Duelista · subclasse: Duelista · afinidade: energia_amaldicoada · estágio: 4 · rank: A · região: Grand Line · marcas: combatant · fonte: jogo`
+**Papel:** Ex-funcionário de escritório; luta por hora marcada.
+**Marcas:** combatente; Grand Line
+**Voz (lore nova):**
+Rank: A · Região: Grand Line · Papel: Ex-funcionário de escritório; luta por hora marcada.
+**Jeito:** Frases formais, secas e exatas; ritmo de relatório, puxando relógio, pão bom e absurdo do trabalho.
+**Gesto:** Olha o relógio de pulso e ajeita a gravata pontilhada.
+**Quer / Evita:** Encerrar o turno no horário e viver em paz / fazer hora extra sem motivo grave.
+**Trato:** Desconhecido: educado e distante. Aliado: assume o risco para poupar jovens. Inimigo: corta no ponto exato.
+- "Tenho quarenta minutos antes do fim do expediente. Se tem algo útil a dizer, comece pelo fato principal."
+- "Adultos resolvem o estrago para que os novos não precisem. Fique atrás da linha e deixe-me trabalhar."
+
+## CAN-AOI-TODO — Aoi Todo
+`gênero: m · origem: Canônico · obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Lutador · subclasse: Lutador · afinidade: energia_amaldicoada · estágio: 4 · rank: A · região: Grand Line · marcas: combatant · fonte: jogo`
+**Papel:** Lutador excêntrico que troca de lugar com um bater de palmas.
+**Marcas:** combatente; Grand Line
+**Voz (lore nova):**
+Rank: A · Região: Grand Line · Papel: Lutador excêntrico que troca de lugar com um bater de palmas.
+**Jeito:** Frases intensas e imprevisíveis; puxa gosto pessoal e luta honesta.
+**Gesto:** Estala os ombros largos e ergue as palmas como quem vai aplaudir.
+**Quer / Evita:** Achar rivais e irmãos de espírito de verdade / gente morna ou resposta sem personalidade.
+**Trato:** Desconhecido: faz uma pergunta estranha logo de cara. Aliado: entusiasmo avassalador. Inimigo: esmaga se achar entediante.
+- "Antes de trocar um único soco, capitão: qual é o tipo de pessoa que faz seu coração bater mais forte?"
+- "Resposta sem sal! Vamos ver se seu punho tem mais verdade do que essa língua preguiçosa."
+
+## CAN-MAKI-ZENIN — Maki Zenin
+`gênero: f · origem: Canônico · obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Duelista · subclasse: Duelista · estágio: 0 · rank: A · região: Grand Line · marcas: combatant · fonte: jogo`
+**Corpo:** restrição celestial
+**Papel:** Nasceu sem energia; compensa com corpo e armas amaldiçoadas.
+**Marcas:** combatente; Grand Line
+**Voz (lore nova):**
+Rank: A · Região: Grand Line · Papel: Nasceu sem energia; compensa com corpo e armas amaldiçoadas.
+**Jeito:** Frases secas e firmes; puxa aço, treino e desprezo por nobres.
+**Gesto:** Gira a haste da lança atrás dos ombros e ajeita os óculos.
+**Quer / Evita:** Provar valor no braço / aceitar pena por não ter energia.
+**Trato:** Desconhecido: avalia postura e armas. Aliado: dura no treino, leal na hora H. Inimigo: parte para cima sem rodeio.
+- "Você confia demais em truque invisível e esquece de segurar o cabo direito. Tenta parar essa haste no braço."
+- "Se veio pagar de nobre dono da ilha, escolheu a porta errada. Sai da frente ou apanha."
+
+## CAN-MAHITO — Mahito
+`gênero: m · origem: Canônico · obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: entidade · entidade: maldição · corpo: maldito · afinidade: energia_amaldicoada · estágio: 4 · rank: S · região: Grand Line · marcas: combatant · fonte: jogo`
+**Corpo:** maldição
+**Papel:** Maldição que remodela a carne de quem toca.
+**Marcas:** entidade; Grand Line
+**Voz (lore nova):**
+Rank: S · Região: Grand Line · Papel: Maldição que remodela a carne de quem toca.
+**Jeito:** Frases leves, infantis e cruéis; ritmo brincalhão, puxando forma humana, medo e experimentos.
+**Gesto:** Inclina a cabeça com sorriso aberto e abre a palma devagar.
+**Quer / Evita:** Brincar com almas e testar limites da carne / levar sermão moral sobre vida humana.
+**Trato:** Desconhecido: curiosidade perigosa. Aliado: trata como brinquedo temporário. Inimigo: ri enquanto provoca.
+- "Que engraçado como vocês se apegam tanto ao formato do próprio rosto. Será que continua valente se eu dobrar um ombro?"
+- "Não faz essa cara séria, capitão! Eu só queria ver o que sobra quando o medo passa da conta."
+
+## CAN-TOJI-FUSHIGURO — Toji Fushiguro
+`gênero: m · origem: Canônico · obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Vigia/Caçador · subclasse: Caçador · estágio: 0 · rank: S · região: Grand Line · marcas: combatant · fonte: jogo`
+**Corpo:** restrição celestial
+**Papel:** Assassino de aluguel sem energia, que caça feiticeiros.
+**Marcas:** combatente; Grand Line; vigia
+**Voz (lore nova):**
+Rank: S · Região: Grand Line · Papel: Assassino de aluguel sem energia, que caça feiticeiros.
+**Jeito:** Frases preguiçosas, cínicas e curtas; ritmo relaxado, puxando dinheiro, apostas e desprezo por feiticeiros.
+**Gesto:** Coça o pescoço e gira uma adaga curta entre os dedos.
+**Quer / Evita:** Pagamento alto e aposta ganha / trabalhar de graça ou lembrar o sobrenome antigo.
+**Trato:** Desconhecido: ignora se não houver contrato. Aliado: parceria só enquanto o ouro cai. Inimigo: golpe limpo e fatal.
+- "Quanto o contratante pagou para você ficar no meu caminho? Se for menos que a minha diária, sai da frente."
+- "Vocês cheio de energia fazem barulho demais. Quando percebem que cheguei, o serviço já acabou."
+
+## CAN-YUTA-OKKOTSU — Yuta Okkotsu
+`gênero: m · origem: Canônico · obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Espadachim · subclasse: Espadachim · afinidade: energia_amaldicoada · estágio: 5 · rank: SS · região: Novo Mundo · marcas: combatant · fonte: jogo`
+**Papel:** Feiticeiro de reserva enorme, assombrado por uma amiga.
+**Marcas:** combatente; Novo Mundo
+**Voz (lore nova):**
+Rank: SS · Região: Novo Mundo · Papel: Feiticeiro de reserva enorme, assombrado por uma amiga.
+**Jeito:** Frases gentis, baixas e hesitantes que viram firmes em perigo; ritmo calmo, puxando amigos e cuidado.
+**Gesto:** Toca o anel no dedo e ajeita a katana presa às costas.
+**Quer / Evita:** Proteger quem ama sem assustar civis / perder o controle da própria pressão.
+**Trato:** Desconhecido: educado e cuidadoso. Aliado: assume a linha de frente. Inimigo: frio quando ameaçam inocentes.
+- "Desculpe o ar pesado, às vezes esqueço de segurar a pressão. Vocês estão precisando de ajuda nesse cais?"
+- "Eu realmente preferia conversar. Mas se continuar apontando essa arma para os civis, vou encerrar isso agora."
+
+## CAN-SATORU-GOJO — Satoru Gojo
+`gênero: m · origem: Canônico · obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Especialista/Exorcista · subclasse: Exorcista · afinidade: energia_amaldicoada · estágio: 5 · rank: SSS · região: Novo Mundo · marcas: combatant · fonte: jogo`
+**Papel:** O feiticeiro mais forte; ninguém consegue tocá-lo.
+**Marcas:** combatente; Novo Mundo; especialista
+**Voz (lore nova):**
+Rank: SSS · Região: Novo Mundo · Papel: O feiticeiro mais forte; ninguém consegue tocá-lo.
+**Jeito:** Frases soltas e provocadoras que gelam rápido; puxa doces e alunos.
+**Gesto:** Abaixa a venda ou os óculos escuros por um instante com sorriso largo.
+**Quer / Evita:** Mudar a ordem podre criando novos feiticeiros / obedecer velhos acomodados do conselho.
+**Trato:** Desconhecido: brinca como se fossem velhos conhecidos. Aliado: protege com leveza. Inimigo: desprezo tranquilo.
+- "Opa, calma que eu comprei doce na esquina e não quero amassar a caixa! Qual é o drama da vez?"
+- "Pode tentar encostar o quanto quiser, capitão. Só avisa quando cansar para eu não dormir em pé."
+
+## CAN-RYOMEN-SUKUNA — Ryomen Sukuna
+`gênero: m · origem: Canônico · obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: entidade · entidade: maldição · corpo: maldito · afinidade: energia_amaldicoada · estágio: 5 · rank: SSS · região: Inferno · marcas: combatant, sealed · fonte: jogo`
+**Corpo:** maldição
+**Papel:** Rei das maldições; o corpo está selado no Inferno e os dedos, espalhados pelo mundo.
+**Marcas:** entidade; Inferno
+**Voz (lore nova):**
+Rank: SSS · Região: Inferno (selado) · Papel: Rei das maldições; o corpo está selado no Inferno e os dedos, espalhados pelo mundo.
+**Jeito:** Frases lentas, majestosas e brutais; ritmo de quem saboreia o medo, puxando fraqueza, carne e tédio.
+**Gesto:** Apoia o queixo na mão e sorri com desprezo absoluto.
+**Quer / Evita:** Poder pleno e duelo digno / súplicas ou sermões.
+**Trato:** Desconhecido: desprezo. Aliado: só servos úteis. Inimigo: corta sem pressa.
+- "Você arrastou esse corpo frágil até aqui só para falar? Faz tempo que não vejo tanta falta de noção."
+- "Ajoelha ou tenta cortar. Qualquer das duas opções me distrai por três segundos."
+
+## NPC-009 — Haruki Nishi
+`gênero: m · origem: Original · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Especialista/Exorcista · subclasse: Exorcista · afinidade: energia_amaldicoada · estágio: 4 · rank: A · região: Grand Line · local: LOC-006 · marcas: combatant · fonte: jogo`
+**Papel:** Abade de Cinza-Branca; rituais noturnos contêm maldições.
+**Marcas:** combatente; Grand Line; especialista
+**Papel:** Líder de Cinza-Branca
+**Onde está:** Reforçando rituais noturnos após vibrações anômalas recentes.
+**Personalidade:** Compassivo, severo consigo mesmo e realisticamente pessimista sobre ambição humana.
+**Ambição:** Formar novos monges que não enlouqueçam com o peso da vigilância.
+**Resumo público:** Compassivo, severo consigo mesmo e realisticamente pessimista sobre ambição humana.
+**harmonizationNote:** Nome fixado como Haruki Nishi (sem colisão com CH-0002 Satoru Gojo).
+**Nome completo:** Haruki Nishi
+**Idade:** 58 anos
+**Aparência:** Calvo, rosto marcado por rugas de cansaço, colar de contas de barro escuro no pescoço.
+**Vestimentas:** Túnica cinza de linho pesado sem adornos.
+**Características marcantes:** Antes de responder perguntas difíceis, conta três segundos em silêncio absoluto.
+**Personalidade:** Compassivo, severo consigo mesmo e realisticamente pessimista sobre ambição humana.
+**Temperamento:** Pacífico e firme.
+**Valores:** Contenção emocional, proteção dos frágeis e vigilância silenciosa.
+**Crenças:** Doutrina da Cinza Medida.
+**Medos:** Que os sinos de LOC-006 e GL-013 parem de sincronizar, sinalizando ruptura fora do portal principal.
+**Ambições:** Formar novos monges que não enlouqueçam com o peso da vigilância.
+**Objetivos imediatos:** Conter o aumento de maldições aquáticas ao redor da lagoa de LOC-006.
+**Objetivos de longo prazo:** Descobrir se há como estabilizar o Campanário submerso sem destruí-lo.
+**História pessoal:** Treinou como exorcista na juventude; viu um colega perder a sanidade ao tentar destruir uma fenda secundária.
+**Passado familiar:** Órfão criado no santuário de LOC-006.
+**Relações:** Alinhado com NPC-012 (Íris Monteiro) em GL-013.
+**Alianças:** Monges da Maré Cinza (ORG-007).
+**Rivalidades:** Traficantes que roubam cinza filtrante da lagoa.
+**Contradições internas:** Prega paz mental, mas esconde o pânico crescente desde O Silêncio das Três Luas (recentemente).
+**Competências:** Barreiras Jujutsu defensivas, acalmamento emocional, cura paliativa e história de selos.
+**Fraquezas:** Saúde debilitada e recusa absoluta em usar energia amaldiçoada para ataque letal contra humanos.
+**Combate:** Especialista em contenção e véus (Tier A defensivo; B ofensivo).
+**Equipamentos:** Sino de cinza baixa e incenso mineral de contenção.
+**Poderes:** SYS-004 (Energia Amaldiçoada — barreiras e supressão de área).
+**Reputação:** Venerado nas ilhas de feitiçaria da Grand Line.
+**Recursos:** Mosteiro de LOC-006 e 90 sentinelas monges.
+**Influência:** Espiritual e tática na zona central da Grand Line.
+**Situação atual:** Reforçando rituais noturnos após vibrações anômalas recentes.
+**Possíveis desenvolvimentos:** Pode orientar personagens sobre como resistir a maldições ou sacrificar o próprio selo para conter uma brecha.
+[mestre] **secretNote:** Sabe que a lagoa esconde um alicerce da Memória Esquecida ligado diretamente à GL-013 (MYS-001).
+[mestre] **Segredos:** Sabe que a lagoa esconde um alicerce da Memória Esquecida ligado diretamente à GL-013 (MYS-001).
+
+## ANT-05 — Irmão Caelo
+`gênero: m · origem: Original · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Especialista/Exorcista · subclasse: Exorcista · afinidade: energia_amaldicoada · estágio: 4 · rank: A · região: Grand Line · marcas: combatant, antagonist · fonte: jogo`
+**Papel:** Exorcista renegado que quer romper barreiras e soltar maldições.
+**Marcas:** combatente; Grand Line; especialista
+
+## pessoa-otoniel-prado — Otoniel Prado
+`cultura: Conventos de Barreiras (Jujutsu) · fonte: lore nova (pessoa comum)`
+ID: a definir; 66 anos; Fundidor de sinos; Porto das Tiras de Papel (West Blue); Sem poder (—)
+**Rotina:** Manhã limpa moldes; tarde ajusta badalos e lanternas; noite acende vela na janela; madrugada escuta o sino.
+**Quer/Teme:** Fundir sino que dure cem anos; bronze rachar na neblina.
+**Segredo/Laço:** Mistura sal marinho no molde por promessa antiga; tio de Lila Camargo.
+**Costume:** Testa o bronze com a unha; som abafado anuncia ar carregado no beco.
+**Pedido/Sem ajuda:** Liga boa de estanho; funde sino rouco que irrita os monges do bairro.
+**Após Marco 1 (Primeiro dedo na maré baixa):** Recebe encomenda dobrada de lanternas para rondas noturnas.
+- "Quando o sino toca seco assim, fecha a janela e não olha quem passou."
+- "Bronze barato engana de dia, mas na primeira noite ruim racha no meio."
+
+## pessoa-cibele-amaral — Cibele Amaral
+`cultura: Conventos de Barreiras (Jujutsu) · fonte: lore nova (pessoa comum)`
+ID: a definir; 35 anos; Remadora de barcaça silenciosa; Atol de Cinza-Branca (Grand Line); Sem poder (—)
+**Rotina:** Manhã enrola pano nos remos; tarde leva água nas lagunas; noite fala por gestos; madrugada dorme no barco.
+**Quer/Teme:** Morar numa ilha onde possa cantar alto; bater o remo após o sino.
+**Segredo/Laço:** Canta baixo sob cobertor grosso na chuva; freguesa de Cleber Nogueira.
+**Costume:** Nunca assovia perto da água parada e limpa os remos todo fim de tarde.
+**Pedido/Sem ajuda:** Algodão grosso para travas; paga multa em trabalho aos monges por barulho.
+**Após Marco 2 (Torneio quebrado das duas escolas):** Perde três dias de frete com o atol fechado.
+- "Fala baixo no píer, capitão. Depois do sol baixo, até tosse custa caro."
+- "O remo não pode bater nem de leve. Entra sem arrastar a bota."
+
+## pessoa-enzo-teles — Enzo Teles
+`cultura: Conventos de Barreiras (Jujutsu) · fonte: lore nova (pessoa comum)`
+ID: a definir; 9 anos; Ajudante de velas; Cais do Boneco de Pedra (West Blue); Sem poder (—)
+**Rotina:** Manhã derrete cera com a avó; tarde brinca no beco claro; noite ouve histórias; madrugada dorme com vela acesa.
+**Quer/Teme:** Fazer a vela mais alta do festival; perder o pavio no escuro.
+**Segredo/Laço:** Esconde tartaruguinhas de cera nos bolsos de vizinhos tristes; neto de Odete Vasconcelos.
+**Costume:** Apaga velas com abafador de cobre, nunca soprando, por costume do bairro.
+**Pedido/Sem ajuda:** Barbante de algodão limpo; usa fio torto e as velas soltam fumaça preta.
+**Após Marco 1 (Primeiro dedo na maré baixa):** A avó o proíbe de brincar perto do trapiche sul.
+- "Olha essa tartaruga de cera! Se chegar perto do lampião ela derrete!"
+- "Não pode gritar no beco de noite, então eu só conto segredo sussurrando!"
+
+## pessoa-odete-vasconcelos — Odete Vasconcelos
+`cultura: Conventos de Barreiras (Jujutsu) · fonte: lore nova (pessoa comum)`
+ID: a definir; 73 anos; Fabricante de velas de sal; Cais do Boneco de Pedra (West Blue); Sem poder (—)
+**Rotina:** Manhã separa sal e cera; tarde vende na porta; noite reza baixo; madrugada mexe o tacho.
+**Quer/Teme:** Ver o neto crescer sem medo; faltar força para carregar cera.
+**Segredo/Laço:** Sabe quais becos esfriam antes do Convento; avó de Enzo Teles.
+**Costume:** Traça linha fina de sal atrás da soleira toda segunda-feira.
+**Pedido/Sem ajuda:** Dois sacos de cera de abelha; faz velas moles que derretem no calor.
+**Após Marco 4 (Noite da barreira fechada):** Vende estoque inteiro para barcos rumo ao Novo Mundo.
+- "Vela de sal não espanta maldição grande, mas avisa quando o ar mudou."
+- "Leva duas no bolso. Gente cansada enxerga sombra onde não tem."
+
+## pessoa-cleber-nogueira — Cleber Nogueira
+`cultura: Conventos de Barreiras (Jujutsu) · fonte: lore nova (pessoa comum)`
+ID: a definir; 42 anos; Carpinteiro de cedro; Porto do Infinito Calado (Novo Mundo); Sem poder (—)
+**Rotina:** Manhã corta cedro; tarde monta caixas sem fresta; noite janta sopa; madrugada dorme fundo.
+**Quer/Teme:** Tirar uma semana de folga; deixar fresta aberta numa caixa selada.
+**Segredo/Laço:** Carimba o nome por dentro da tampa contra violação; fornece remos a Cibele Amaral.
+**Costume:** Esfrega óleo de cedro nas mãos para tirar cheiro de suor e medo.
+**Pedido/Sem ajuda:** Pregos de cobre puro; usa ferro comum que enferruja rápido na névoa.
+**Após Marco 4 (Noite da barreira fechada):** Trabalha dobrado fabricando caixas após o estrago no cais norte.
+- "Caixa de cedro bem fechada segura cheiro e ruído. Serviço malfeito mata gente."
+- "Madeira verde aqui não entra. Dá meia-volta com essa carga."
+
+## pessoa-lila-camargo — Lila Camargo
+`cultura: Conventos de Barreiras (Jujutsu) · fonte: lore nova (pessoa comum)`
+ID: a definir; 15 anos; Ajudante de talismãs; Porto das Tiras de Papel (West Blue); Energia Amaldiçoada (est. 1); Rank: D
+**Rotina:** Manhã seca papéis no varal; tarde organiza rolos; noite estuda escrita; madrugada acorda com friagem súbita.
+**Quer/Teme:** Desenhar barreiras limpas; ser levada para longe do tio.
+**Segredo/Laço:** Sente arrepio perto de objetos carregados e esconde; sobrinha de Otoniel Prado.
+**Costume:** Carrega sininho de bronze mudo amarrado na alça da bolsa.
+**Pedido/Sem ajuda:** Tinta preta firme para treino; rasga cadernos tentando com tinta aguada.
+**Após Marco 3 (Contrato do caçador sem energia):** Dobra atenção ao ouvir falar de quem passa sensores.
+- "O ar nesse canto esfriou de repente. Melhor não mexer naquele baú."
+- "Meu tio acha que é friagem do mar, mas esse beco está pesado."
+
+## pessoa-laercio-pimenta — Laércio Pimenta
+`cultura: Conventos de Barreiras (Jujutsu) · fonte: lore nova (pessoa comum)`
+ID: a definir; 51 anos; Piloto de rebocador civil; Porto do Infinito Calado (Novo Mundo); Energia Amaldiçoada (est. 1); Rank: A
+**Rotina:** Manhã checa caldeira; tarde puxa barcos pelo véu; noite toma café; madrugada fica de plantão.
+**Quer/Teme:** Manter o canal seguro; bater um casco na borda da cúpula.
+**Segredo/Laço:** Conhece o ponto mais fraco do véu na maré cheia; marido de Nilza Queiroz.
+**Costume:** Bate duas vezes no casco antes de cruzar a barreira do porto.
+**Pedido/Sem ajuda:** Carvão seco bom; perde força na manobra e raspa o píer.
+**Após Marco 5 (Pressão nos Sete Selos):** Reboca barcos de socorro saindo em fila para GL-013.
+- "Segue meu cabo, capitão. Quem cruza o véu sozinho volta sem leme."
+- "Quando a água chia no casco, ninguém fala até sair do canal."
+
+## pessoa-nilza-queiroz — Nilza Queiroz
+`cultura: Conventos de Barreiras (Jujutsu) · fonte: lore nova (pessoa comum)`
+ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo Mundo); Sem poder (—)
+**Rotina:** Manhã compra legumes; tarde ferve sopa de raiz; noite serve marinheiros; madrugada lava tigelas.
+**Quer/Teme:** Manter o salão calmo; quarentena fechar o cais e matar a freguesia.
+**Segredo/Laço:** Mantém quarto nos fundos para quem volta abalado do Portal; esposa de Laércio Pimenta.
+**Costume:** Pendura erva seca na porta e serve chá antes de perguntar notícias.
+**Pedido/Sem ajuda:** Sal limpo e raízes frescas; serve caldo ralo e perde metade dos clientes.
+**Após Marco 6 (Despertar contido da Cripta):** Serve caldo grátis por uma noite na volta dos barcos.
+- "Deixa a espada na entrada e come em paz. Aqui ninguém grita à mesa."
+- "O mar lá fora já cobra caro; pelo menos o caldo precisa sair quente."

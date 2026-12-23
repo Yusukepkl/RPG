@@ -17,7 +17,7 @@ const CREW_ACTIVITIES = [
 ];
 
 // =========================================================
-// CLASSES DA TRIPULAÇÃO (Classe/Subclasse) — fonte: docs/lore/doze-universos-e-tripulacao.md, seção 5
+// CLASSES DA TRIPULAÇÃO (Classe/Subclasse) — fonte: docs/lore/codex/mundo/doze-universos-e-tripulacao.md, seção 5
 // A classe é a função a bordo e é ela que pesa em viagem, reparo, comida, cura e moral.
 // A subclasse é a especialização ou uma segunda classe (ex.: Cozinheiro/Combatente).
 // A afinidade de poder é independente da classe. Não há teto de combatentes.
@@ -4107,8 +4107,8 @@ applyRankScaleToCatalogs();
 
 // =========================================================
 // NPCs DO MUNDO — Pacote N (modelo híbrido)
-// Fonte: docs/lore/personagens-das-obras.md (seções 2 a 5) e
-// docs/lore/doze-universos-e-tripulacao.md (seções 8.1 a 8.5).
+// Fonte: docs/lore/codex/personagens/_catalogo-das-obras.md (seções 2 a 5) e
+// docs/lore/codex/mundo/doze-universos-e-tripulacao.md (seções 8.1 a 8.5).
 // O banco (NPC_BANK) reúne os personagens das obras e os originais do mundo; o gerador
 // (rollProceduralNpc) cria o resto: cerca de 70% civis com profissão e 30% combatentes com
 // Classe/Subclasse, afinidade da tradição da ilha e rank da faixa da região. Tudo aqui é dado ou
@@ -5743,7 +5743,7 @@ function seaConditionFor(st) {
 }
 
 // ---------------------------------------------------------------------------
-// Mundo vivo (Pacote V), etapa 2: facções com agenda (docs/lore/faccoes-e-bandos.md, seções 1, 11.5, 12 a 14)
+// Mundo vivo (Pacote V), etapa 2: facções com agenda (docs/lore/codex/faccoes/faccoes-e-bandos.md, seções 1, 11.5, 12 a 14)
 // Dados e funções puras. O motor é o UVP_LIVING_WORLD (módulo 11); a IA só narra o resultado.
 // ---------------------------------------------------------------------------
 
@@ -6342,7 +6342,7 @@ function portEcologyViewFor(target, field) {
 // ============================================================================
 
 /**
- * Modelos do jornal e do cartaz: cópia literal de docs/lore/jornal-e-cartazes.modelos.json
+ * Modelos do jornal e do cartaz: cópia literal de docs/lore/codex/mundo/jornal-e-cartazes.modelos.json
  * (scripts/test-pacote-v.mjs confere que as duas cópias são iguais).
  */
 /** Congela o objeto e tudo dentro dele (deepFreezeSafe só congela o primeiro nível). */
@@ -6354,7 +6354,7 @@ function freezeDeep(obj) {
 }
 
 const JOURNAL_MODELS = freezeDeep({
- "_doc": "docs/lore/jornal-e-cartazes.md — modelos do jornal e dos cartazes. Campos entre chaves são trocados pelo motor.",
+ "_doc": "docs/lore/codex/mundo/jornal-e-cartazes.md — modelos do jornal e dos cartazes. Campos entre chaves são trocados pelo motor.",
  "versao": 1,
  "moeda": {
   "sufixo": " B$",
@@ -7738,7 +7738,7 @@ function pressureEncounterTemplate(pick, facName, region, atSea) {
 
 // =========================================================
 // ARCOS 2 A 5, CATÁSTROFE E SUPERNOVAS (Pacote A5)
-// docs/lore/arcos-2-a-5-e-a-catastrofe.md. Aqui ficam só dados e contas puras; quem lê e grava o
+// docs/lore/codex/mundo/arcos-2-a-5-e-a-catastrofe.md. Aqui ficam só dados e contas puras; quem lê e grava o
 // estado é o UVP_ARCS (módulo 11). Texto próprio do jogo: a prosa não leva número nem código.
 // =========================================================
 
