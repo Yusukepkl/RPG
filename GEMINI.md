@@ -1,7 +1,8 @@
 # Regras do Antigravity neste repositório
 
 Este repositório é do Jhon. Dois assistentes trabalham aqui: o **Claude**, que coordena
-e cuida do código e dos arcos, e **você, o Antigravity**, que escreve os textos de lore.
+e cuida do código e dos arcos, e **você, o Antigravity**, que escreve os textos de lore
+e gera as imagens do acervo.
 Estas regras existem para os dois nunca mexerem na mesma coisa. Responda e escreva em
 português do Brasil.
 
@@ -25,13 +26,14 @@ português do Brasil.
 | `docs/lore/falas-de-npcs.md` | Falas de NPCs e boatos de porto |
 | `docs/lore/atlas-100-ilhas.md` | Melhorar a prosa das ilhas |
 | `docs/lore/faccoes-e-bandos.md` | Melhorar a prosa das facções e dos bandos |
+| `public/assets/img/` | Imagens do acervo e as fichas delas, pela seção 7 |
 | `docs/antigravity-status.md` | Seu diário. Só você escreve nele. Se não existir, crie com as partes: Fazendo agora, Pronto esperando revisão, Terminado, Pedidos ao Claude |
 
 Nos dois documentos que já existem, mude só a prosa. Não mude nomes, IDs (`LOC-001`,
 `NPC-004`, `fac-mar`), ranks, números, tabelas, títulos nem a ordem das seções: o jogo
 já usa parte desses dados.
 
-**Todo o resto é do Claude e você não edita.** Isso inclui `public/`, `src/`,
+**Todo o resto é do Claude e você não edita.** Isso inclui o resto de `public/`, `src/`,
 `scripts/`, `updates/`, `design/`, `production/`, `.claude/`, `package.json`,
 `PROGRESSO.md`, `CLAUDE.md`, este arquivo e os outros textos de `docs/lore/`:
 
@@ -87,3 +89,16 @@ na parte "Pedidos ao Claude", e siga com outro texto.
 - Algum "universo", ano numérico ou rank fora da faixa escapou?
 - Nomes, IDs, números e tabelas continuam iguais?
 - O texto passa no checklist da seção 9 de `narrador-tom-e-falas.md`?
+
+## 7. Imagens
+
+1. Leia `design/art/guia-ilustracoes.md` antes de cada leva. O texto do traço (seção 1 do
+   guia) abre todo pedido de imagem, sem mudar uma palavra.
+2. Pastas dentro de `public/assets/img/`: `personagens/`, `pessoas/`, `ilhas/` e `itens/`.
+   Nome do arquivo: `<id>.webp`.
+3. As fichas ficam em `public/assets/img/fichas/<tipo>-<grupo>.json`, uma lista por
+   cultura ou região (exemplo: `pessoa-corsarios.json`), com os campos da seção 2 do guia.
+4. Escreva a ficha antes de gerar a imagem. A ficha entra no PR mesmo sem imagem.
+5. Leva grande só depois que o Jhon aprovar as amostras. Até 40 imagens por PR.
+6. Não altere uma imagem já aprovada sem pedido do Jhon.
+7. Use só o gerador de imagem do próprio Antigravity. Não use chave de API nem serviço pago.
