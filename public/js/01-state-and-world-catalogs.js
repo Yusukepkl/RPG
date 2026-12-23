@@ -1352,11 +1352,97 @@ function showToast(msg, kind = 'info') {
   box.appendChild(el);
   setTimeout(() => el.remove(), 3800);
 }
+/**
+ * Guarda onde está o foco e devolve uma função que o põe de volta. As telas são redesenhadas inteiras,
+ * então o elemento antigo some; o novo é achado pelo id, por nome e valor (rádio) ou pelos data-*.
+ */
+function rememberFocus(el) {
+  if (!el || el === document.body || typeof el.focus !== 'function') return () => false;
+  const panel = el.closest && el.closest('.tab-panel');
+  const esCss = (v) => String(v).replace(/["\\]/g, '\\$&');
+  const data = Object.keys(el.dataset || {}).filter(k => k !== 'armed');
+  let selector = '';
+  if (el.id) selector = '#' + CSS.escape(el.id);
+  else if (el.name) selector = `${el.tagName}[name="${esCss(el.name)}"]` + (el.type === 'radio' ? `[value="${esCss(el.value)}"]` : '');
+  else if (data.length) selector = el.tagName + data.map(k => `[data-${k.replace(/[A-Z]/g, c => '-' + c.toLowerCase())}="${esCss(el.dataset[k])}"]`).join('');
+  const isText = typeof el.selectionStart === 'number';
+  const range = isText ? [el.selectionStart, el.selectionEnd] : null;
+  return () => {
+    const root = panel && panel.id ? document.getElementById(panel.id) : document;
+    const target = el.isConnected ? el : (selector && root ? root.querySelector(selector) : null);
+    if (!target || document.activeElement === target) return Boolean(target);
+    target.focus({ preventScroll: true });
+    if (range && typeof target.setSelectionRange === 'function') {
+      try { target.setSelectionRange(range[0], range[1]); } catch (e) { /* campo de número não tem cursor marcável */ }
+    }
+    return document.activeElement === target;
+  };
+}
+
+// --- Janelas: papel de diálogo, foco preso dentro, Esc fecha e o foco volta para onde estava ---
+const _uvpDialogs = [];
+const _uvpDialogBound = new WeakSet();
+const DIALOG_FOCUSABLE = 'a[href], button:not([disabled]), input:not([disabled]):not([type="hidden"]), select:not([disabled]), textarea:not([disabled]), [tabindex="0"]';
+
+function dialogFocusables(el) {
+  return [...el.querySelectorAll(DIALOG_FOCUSABLE)].filter(x => x.getClientRects().length > 0);
+}
+function hasOpenDialog() { return _uvpDialogs.length > 0; }
+
+/**
+ * Trata `el` (o fundo escuro com a janela dentro) como diálogo.
+ * @param {HTMLElement} el elemento já na tela
+ * @param {{label: string, hide: () => void, focus?: HTMLElement}} opts nome lido em voz alta, como sumir com ela e onde o foco começa
+ */
+function openDialog(el, opts) {
+  el.setAttribute('role', 'dialog');
+  el.setAttribute('aria-modal', 'true');
+  el.setAttribute('aria-label', opts.label);
+  el.tabIndex = -1;
+  let entry = _uvpDialogs.find(d => d.el === el);
+  if (!entry) {
+    entry = { el, restore: rememberFocus(document.activeElement) };
+    _uvpDialogs.push(entry);
+  }
+  entry.hide = opts.hide;
+  if (!_uvpDialogBound.has(el)) {
+    _uvpDialogBound.add(el);
+    el.addEventListener('click', (e) => { if (e.target === el) closeDialog(el); });
+  }
+  (opts.focus || dialogFocusables(el)[0] || el).focus({ preventScroll: true });
+}
+
+function closeDialog(el) {
+  const i = _uvpDialogs.findIndex(d => d.el === el);
+  if (i < 0) return false;
+  const [entry] = _uvpDialogs.splice(i, 1);
+  entry.hide();
+  entry.restore();
+  return true;
+}
+
+/** Esc fecha a janela de cima; Tab dá a volta dentro dela. Ligado uma vez no boot (10). */
+function handleDialogKeys(ev) {
+  const top = _uvpDialogs[_uvpDialogs.length - 1];
+  if (!top) return;
+  if (ev.key === 'Escape') { ev.preventDefault(); closeDialog(top.el); return; }
+  if (ev.key !== 'Tab') return;
+  const list = dialogFocusables(top.el);
+  if (!list.length) { ev.preventDefault(); top.el.focus(); return; }
+  const at = list.indexOf(document.activeElement);
+  if (ev.shiftKey ? at <= 0 : at === list.length - 1 || at < 0) {
+    ev.preventDefault();
+    list[ev.shiftKey ? list.length - 1 : 0].focus();
+  }
+}
+
 function openModal(title, html) {
+  const overlay = document.getElementById('modal-overlay');
   document.getElementById('modal-title').textContent = title;
   document.getElementById('modal-body').innerHTML = html;
-  document.getElementById('modal-overlay').classList.remove('hidden');
+  overlay.classList.remove('hidden');
   if (window.lucide) lucide.createIcons();
+  openDialog(overlay, { label: title, hide: () => overlay.classList.add('hidden'), focus: document.getElementById('modal-close') });
 }
 
 let state = loadState();
@@ -3069,21 +3155,21 @@ function openQuickFinderModal() {
   let modal = document.getElementById('pro-quickfinder-modal');
   if (!modal) {
     modal = document.createElement('div');
+    const close = () => closeDialog(modal);
     modal.id = 'pro-quickfinder-modal';
     modal.className = 'fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-start justify-center pt-16 p-4';
     modal.innerHTML = `
       <div class="w-full max-w-lg rounded-2xl bg-slate-950 border border-amber-400/50 shadow-2xl p-4 space-y-3">
         <div class="flex items-center justify-between gap-2">
           <strong class="text-xs uppercase tracking-wider text-amber-200">Busca Rápida Global (Cmd+K / Ctrl+K)</strong>
-          <button id="qf-close" class="px-2 py-0.5 rounded bg-slate-800 text-slate-300 text-xs">Esc</button>
+          <button id="qf-close" type="button" class="px-2 py-0.5 rounded bg-slate-800 text-slate-300 text-xs">Fechar (Esc)</button>
         </div>
-        <input id="qf-input" type="text" placeholder="Ilha, personagem, fruta, regra ou cena..." class="w-full px-3 py-2 rounded-lg bg-slate-900 border border-slate-700 text-sm text-slate-100">
-        <div id="qf-results" class="space-y-1 max-h-72 overflow-y-auto scroll-thin text-xs text-slate-400">Digite pelo menos 2 caracteres...</div>
+        <input id="qf-input" type="text" aria-label="O que você procura" placeholder="Ilha, personagem, fruta, regra ou cena..." class="w-full px-3 py-2 rounded-lg bg-slate-900 border border-slate-700 text-sm text-slate-100">
+        <div id="qf-results" aria-live="polite" class="space-y-1 max-h-72 overflow-y-auto scroll-thin text-xs text-slate-400">Digite pelo menos 2 caracteres...</div>
       </div>
     `;
     document.body.appendChild(modal);
-    modal.querySelector('#qf-close').onclick = () => modal.remove();
-    modal.addEventListener('click', (e) => { if (e.target === modal) modal.remove(); });
+    modal.querySelector('#qf-close').onclick = close;
     const inp = modal.querySelector('#qf-input');
     const doSearch = proDebounce(() => {
       const hits = proQuickSearch(inp.value);
@@ -3093,12 +3179,12 @@ function openQuickFinderModal() {
         ? hits.map(h => `<button data-qftab="${esc(h.tab)}" class="qf-hit w-full text-left p-2 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-800 flex justify-between"><span class="text-slate-100">${esc(h.title)}</span><span class="pill !py-0 !px-1.5 !text-[9px] bg-amber-500/20 text-amber-200">${esc(h.kind)}</span></button>`).join('')
         : '<div>Nenhum resultado encontrado.</div>';
       box.querySelectorAll('.qf-hit').forEach(b => b.addEventListener('click', () => {
+        close();
         if (typeof jumpToTab === 'function') jumpToTab(b.dataset.qftab);
-        modal.remove();
       }));
     }, 150);
     inp.addEventListener('input', doSearch);
-    setTimeout(() => inp.focus(), 20);
+    openDialog(modal, { label: 'Busca rápida', hide: () => modal.remove(), focus: inp });
   }
 }
 

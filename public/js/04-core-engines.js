@@ -1712,7 +1712,7 @@ function fullRereadIntegration() {
             '</div>' +
           '</div>' +
           '<div class="flex flex-wrap items-center gap-2 pt-2 border-t border-slate-800/70">' +
-            '<input id="pwr-search" type="text" value="' + escHtml(uiState.q) + '" placeholder="Filtrar por nome, custo, limite, efeito..." class="flex-1 min-w-[200px] px-3 py-1.5 rounded-lg bg-slate-950 border border-slate-700 text-xs text-slate-100 placeholder-slate-500">' +
+            '<input id="pwr-search" type="text" value="' + escHtml(uiState.q) + '" aria-label="Filtrar por nome, custo, limite, efeito" placeholder="Filtrar por nome, custo, limite, efeito..." class="flex-1 min-w-[200px] px-3 py-1.5 rounded-lg bg-slate-950 border border-slate-700 text-xs text-slate-100 placeholder-slate-500">' +
             (optsA.length > 1 ? '<select id="pwr-filter-a" aria-label="' + escHtml(curProv.filterALabel) + '" class="px-2.5 py-1.5 rounded-lg bg-slate-950 border border-slate-700 text-xs text-slate-100">' + optsA.map(o => '<option value="' + escHtml(o) + '"' + (uiState.filterA === o ? ' selected' : '') + '>' + escHtml(curProv.filterALabel) + ': ' + escHtml(o) + '</option>').join('') + '</select>' : '') +
             (optsB.length > 1 ? '<select id="pwr-filter-b" aria-label="' + escHtml(curProv.filterBLabel) + '" class="px-2.5 py-1.5 rounded-lg bg-slate-950 border border-slate-700 text-xs text-slate-100">' + optsB.map(o => '<option value="' + escHtml(o) + '"' + (uiState.filterB === o ? ' selected' : '') + '>' + escHtml(curProv.filterBLabel) + ': ' + escHtml(o) + '</option>').join('') + '</select>' : '') +
             '<button type="button" id="pwr-clear" class="px-3 py-1.5 rounded-lg bg-slate-800 border border-slate-700 text-xs text-slate-200 hover:bg-slate-700">Limpar filtros</button>' +
@@ -1737,9 +1737,9 @@ function fullRereadIntegration() {
             '<h2 class="font-display text-2xl font-bold text-amber-200">Sistemas de Poder</h2>' +
             '<p class="text-xs text-slate-400 mt-1">Bancos independentes conectados por contrato único ao combate, às fichas e à Mesa Mestre.</p>' +
           '</div>' +
-          '<div class="uvp-pwr-tabs" role="tablist">' +
-            '<button type="button" data-pwr-tab="overview" class="uvp-pwr-tab' + (uiState.activeProvider === 'overview' ? ' active' : '') + '">Visão Geral</button>' +
-            list.map(p => '<button type="button" data-pwr-tab="' + escHtml(p.id) + '" class="uvp-pwr-tab' + (uiState.activeProvider === p.id ? ' active' : '') + '">' + escHtml(p.shortLabel) + ' <span class="font-mono opacity-75">(' + p.count + ')</span></button>').join('') +
+          '<div class="uvp-pwr-tabs" role="group" aria-label="Banco de poderes">' +
+            '<button type="button" data-pwr-tab="overview" aria-pressed="' + (uiState.activeProvider === 'overview') + '" class="uvp-pwr-tab' + (uiState.activeProvider === 'overview' ? ' active' : '') + '">Visão Geral</button>' +
+            list.map(p => '<button type="button" data-pwr-tab="' + escHtml(p.id) + '" aria-pressed="' + (uiState.activeProvider === p.id) + '" class="uvp-pwr-tab' + (uiState.activeProvider === p.id ? ' active' : '') + '">' + escHtml(p.shortLabel) + ' <span class="font-mono opacity-75">(' + p.count + ')</span></button>').join('') +
           '</div>' +
         '</div>' +
         bodyHtml +

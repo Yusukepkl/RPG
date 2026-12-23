@@ -2278,7 +2278,7 @@
   const favLabel = (id) => (window.UVP_CODEX.isFavorite(id) ? '★ Favorita' : '☆ Favoritar');
   function closeModal() {
     const old = document.getElementById('uvp-exp-modal-root');
-    if (old) old.remove();
+    if (old) closeDialog(old);
   }
 
   function openEntityModal(id, allowGmTruth) {
@@ -2344,7 +2344,7 @@
     wrap.id = 'uvp-exp-modal-root';
     wrap.className = 'uvp-exp-modal-bg';
     wrap.innerHTML =
-      '<div class="uvp-exp-modal" role="dialog" aria-modal="true" aria-label="' + esc(title) + '">' +
+      '<div class="uvp-exp-modal">' +
         '<div class="flex items-start justify-between gap-4 pb-3 mb-3 border-b border-slate-800">' +
           '<div class="min-w-0">' +
             '<div class="uvp-exp-meta">' + esc(subtitle) + '</div>' +
@@ -2357,10 +2357,10 @@
         '</div>' +
         bodyHtml +
       '</div>';
-    wrap.addEventListener('click', e => { if (e.target === wrap) closeModal(); });
     document.body.appendChild(wrap);
     const btn = document.getElementById('uvp-exp-modal-close');
-    if (btn) btn.addEventListener('click', closeModal);
+    btn.addEventListener('click', closeModal);
+    openDialog(wrap, { label: title, hide: () => wrap.remove(), focus: btn });
     const fav = document.getElementById('uvp-exp-modal-fav');
     if (fav) fav.addEventListener('click', () => {
       window.UVP_CODEX.toggleFavorite(ent.id);
@@ -2682,9 +2682,9 @@
           '<div class="flex flex-wrap items-center justify-between gap-2 mb-3">' +
             '<h3 class="font-display text-sm font-bold text-slate-100">Atlas de ilhas procedurais (' + filtIsl.length.toLocaleString('pt-BR') + ')</h3>' +
             '<div class="flex flex-wrap gap-2">' +
-              '<select id="hub-isl-tier" class="px-2 py-1 rounded bg-slate-950 border border-slate-700 text-xs text-slate-100"><option>Todos</option>' + tiers.map(t => '<option ' + (ui.islandTier === t ? 'selected' : '') + '>' + esc(t) + '</option>').join('') + '</select>' +
-              '<select id="hub-isl-kind" class="px-2 py-1 rounded bg-slate-950 border border-slate-700 text-xs text-slate-100"><option value="Todas">Todos tipos</option>' + kinds.map(k => '<option value="' + esc(k.key) + '" ' + (ui.islandKind === k.key ? 'selected' : '') + '>' + esc(k.label) + '</option>').join('') + '</select>' +
-              '<select id="hub-isl-cult" class="px-2 py-1 rounded bg-slate-950 border border-slate-700 text-xs text-slate-100"><option value="Todas">Todas culturas</option>' + cults.map(c => '<option ' + (ui.islandCult === c ? 'selected' : '') + '>' + esc(c) + '</option>').join('') + '</select>' +
+              '<select id="hub-isl-tier" aria-label="Rank da ilha" class="px-2 py-1 rounded bg-slate-950 border border-slate-700 text-xs text-slate-100"><option>Todos</option>' + tiers.map(t => '<option ' + (ui.islandTier === t ? 'selected' : '') + '>' + esc(t) + '</option>').join('') + '</select>' +
+              '<select id="hub-isl-kind" aria-label="Tipo da ilha" class="px-2 py-1 rounded bg-slate-950 border border-slate-700 text-xs text-slate-100"><option value="Todas">Todos tipos</option>' + kinds.map(k => '<option value="' + esc(k.key) + '" ' + (ui.islandKind === k.key ? 'selected' : '') + '>' + esc(k.label) + '</option>').join('') + '</select>' +
+              '<select id="hub-isl-cult" aria-label="Cultura da ilha" class="px-2 py-1 rounded bg-slate-950 border border-slate-700 text-xs text-slate-100"><option value="Todas">Todas culturas</option>' + cults.map(c => '<option ' + (ui.islandCult === c ? 'selected' : '') + '>' + esc(c) + '</option>').join('') + '</select>' +
             '</div>' +
           '</div>' +
           '<div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-2">' +
@@ -2882,7 +2882,7 @@
     if (ui.cat === 'scenes') {
       const list = window.UVP_JOGAR.searchSceneArchive(ui.sceneQ, ui.sceneMarked);
       return '<div class="flex flex-wrap items-center gap-2 mb-3">' +
-          '<input id="hub-scene-q" type="text" value="' + esc(ui.sceneQ) + '" placeholder="Buscar nas cenas vividas..." class="flex-1 min-w-[180px] px-2.5 py-1.5 rounded-md bg-slate-950 border border-slate-700 text-xs text-slate-100">' +
+          '<input id="hub-scene-q" type="text" value="' + esc(ui.sceneQ) + '" aria-label="Buscar nas cenas vividas" placeholder="Buscar nas cenas vividas..." class="flex-1 min-w-[180px] px-2.5 py-1.5 rounded-md bg-slate-950 border border-slate-700 text-xs text-slate-100">' +
           '<button id="hub-scene-marked" class="uvp-hub-btn ' + (ui.sceneMarked ? 'active' : '') + '" aria-pressed="' + ui.sceneMarked + '">Só as marcadas</button>' +
         '</div>' +
         (list.length
@@ -2989,8 +2989,8 @@
           '<p class="uvp-hub-meta">Tudo o que o bando sabe, por categoria · Era Única sem datas · anti-spoiler ativo</p>' +
         '</div>' +
         '<div class="flex flex-wrap gap-2 flex-1 max-w-xl justify-end">' +
-          '<input id="hub-global-q" type="text" value="' + esc(ui.q) + '" placeholder="Buscar em todo o Códex (nome, ID ou tema)..." class="flex-1 min-w-[200px] px-3 py-1.5 rounded-md bg-slate-950 border border-slate-700 text-xs text-slate-100">' +
-          '<select id="hub-global-sea" class="px-2.5 py-1.5 rounded-md bg-slate-950 border border-slate-700 text-xs text-slate-100">' +
+          '<input id="hub-global-q" type="text" value="' + esc(ui.q) + '" aria-label="Buscar em todo o Códex (nome, ID ou tema)" placeholder="Buscar em todo o Códex (nome, ID ou tema)..." class="flex-1 min-w-[200px] px-3 py-1.5 rounded-md bg-slate-950 border border-slate-700 text-xs text-slate-100">' +
+          '<select id="hub-global-sea" aria-label="Mar" class="px-2.5 py-1.5 rounded-md bg-slate-950 border border-slate-700 text-xs text-slate-100">' +
             ['Todos'].concat(MAP_SEAS).map(s => '<option ' + (ui.sea === s ? 'selected' : '') + '>' + s + '</option>').join('') +
           '</select>' +
           (ui.q ? '<button id="hub-global-clear" class="uvp-hub-btn">Limpar</button>' : '') +
@@ -3420,11 +3420,27 @@
     return p ? p.defaultTab : 'jogar';
   }
 
+  /**
+   * Rola só a própria linha de abas até a aba ativa aparecer inteira (no celular a linha é maior que a tela).
+   * @param {Element|null} row
+   * @param {string} selector
+   */
+  function showActiveInRow(row, selector) {
+    const active = row && typeof row.querySelector === 'function' ? row.querySelector(selector) : null;
+    if (!active || typeof active.getBoundingClientRect !== 'function') return;
+    const box = row.getBoundingClientRect();
+    const item = active.getBoundingClientRect();
+    if (item.left < box.left) row.scrollLeft -= box.left - item.left;
+    else if (item.right > box.right) row.scrollLeft += item.right - box.right;
+  }
+
   function syncPillarNav(activeTabId) {
     if (typeof document === 'undefined') return;
     const route = resolveRoute(activeTabId);
     document.querySelectorAll('.uvp-pillar-btn').forEach(btn => {
-      btn.classList.toggle('active', btn.dataset.pillar === route.pillar);
+      const on = btn.dataset.pillar === route.pillar;
+      btn.classList.toggle('active', on);
+      if (on) btn.setAttribute('aria-current', 'page'); else btn.removeAttribute('aria-current');
     });
     const subWrap = document.getElementById('uvp-pillar-subnav-wrap');
     const subHost = document.getElementById('uvp-pillar-subnav');
@@ -3440,6 +3456,8 @@
       });
     }
     if (subWrap) subWrap.classList.remove('hidden');
+    showActiveInRow(document.getElementById('main-nav'), '.uvp-pillar-btn.active');
+    showActiveInRow(subHost && subHost.parentElement, '.uvp-subnav-btn.active');
   }
 
   function runConsistencyAudit() {

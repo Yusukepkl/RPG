@@ -781,6 +781,7 @@ function hydrateAllProfiles() {
 }
 
 let dossiePage = 1;
+let dossieOtherPage = 1;
 
 
 /** Os 10 bandos jovens do início, já com a ficha de lore (SUPERNOVA_CREW_LORE). */
@@ -2202,10 +2203,9 @@ function pro50InitKeyboardNav() {
   if (typeof window === 'undefined' || window.__pro50KbBound) return;
   window.__pro50KbBound = true;
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') {
-      const m = document.getElementById('quick-finder-modal');
-      if (m && m.remove) m.remove();
-    }
+    if ((e.ctrlKey || e.metaKey) && !e.altKey && String(e.key).toLowerCase() === 'k') { e.preventDefault(); openQuickFinderModal(); return; }
+    // Com uma janela aberta, os atalhos da tela de trás não respondem.
+    if (hasOpenDialog()) return;
     if (e.key === '?' && !/input|textarea|select/i.test((e.target && e.target.tagName) || '')) { if (typeof openShortcutsModal === 'function') openShortcutsModal(); return; }
     if ((e.key === 'f' || e.key === 'F') && !e.ctrlKey && !e.metaKey && !e.altKey && !/input|textarea|select/i.test((e.target && e.target.tagName) || '')) { if (typeof toggleCinematicReadingMode === 'function') { toggleCinematicReadingMode(); if (typeof renderJogar === 'function') renderJogar(); } return; }
     if (e.altKey && /^[1-9]$/.test(e.key)) {
@@ -2504,10 +2504,17 @@ function adb50EnsureTopButton() {
   if (typeof document === 'undefined' || !document.body || document.getElementById('adb50-top-btn')) return false;
   const b = document.createElement('button');
   b.id = 'adb50-top-btn';
+  b.type = 'button';
   b.textContent = '↑ Topo';
   b.className = 'px-2.5 py-1.5 rounded-full bg-slate-900/90 border border-amber-500/50 text-amber-200 text-xs shadow';
   b.onclick = () => { if (typeof window !== 'undefined' && window.scrollTo) window.scrollTo({ top: 0, behavior: 'smooth' }); };
   document.body.appendChild(b);
+  // O botão só aparece depois de rolar mais de uma tela: no topo ele não serve e cobre o texto.
+  if (typeof window !== 'undefined' && window.addEventListener) {
+    const sync = () => { b.hidden = (window.scrollY || 0) < window.innerHeight; };
+    window.addEventListener('scroll', sync, { passive: true });
+    sync();
+  }
   return true;
 }
 function adb50AuditAllDuplicates() {
@@ -2770,19 +2777,16 @@ function togglePlayerCleanMode(forceVal) {
 }
 function openShortcutsModal() {
   if (typeof document === 'undefined' || !document.body) return false;
-  let m = document.getElementById('uvp-shortcuts-modal');
-  if (m && m.remove) m.remove();
-  m = document.createElement('div');
+  if (document.getElementById('uvp-shortcuts-modal')) return true;
+  const m = document.createElement('div');
   m.id = 'uvp-shortcuts-modal';
-  m.setAttribute('role', 'dialog');
-  m.setAttribute('aria-modal', 'true');
   m.className = 'fixed inset-0 z-[90] bg-black/75 flex items-center justify-center p-4';
   m.innerHTML = `<div class="card p-4 max-w-md w-full space-y-2 border-amber-500/50 text-xs">
     <div class="flex items-center justify-between"><h3 class="font-bold text-amber-300 text-sm">Atalhos de Teclado</h3><button id="sc-close" class="px-2 py-0.5 rounded bg-slate-800">Fechar</button></div>
     <div class="space-y-1 text-slate-300">
       <div><strong>Cmd/Ctrl + K:</strong> Abrir Busca Rápida</div>
       <div><strong>Alt + 1..9:</strong> Trocar entre as abas principais</div>
-      <div><strong>Alt + 0:</strong> Abrir a Banco</div>
+      <div><strong>Alt + 0:</strong> Abrir o Banco</div>
       <div><strong>Alt + M:</strong> Calar ou devolver todo o som</div>
       <div><strong>[ e ]:</strong> Diminuir ou aumentar a fonte</div>
       <div><strong>F:</strong> Leitura cinematográfica</div>
@@ -2792,8 +2796,8 @@ function openShortcutsModal() {
   </div>`;
   document.body.appendChild(m);
   const c = m.querySelector('#sc-close');
-  if (c) c.onclick = () => m.remove();
-  m.addEventListener('click', (e) => { if (e.target === m) m.remove(); });
+  c.onclick = () => closeDialog(m);
+  openDialog(m, { label: 'Atalhos de teclado', hide: () => m.remove(), focus: c });
   return true;
 }
 

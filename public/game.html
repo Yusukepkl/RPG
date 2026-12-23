@@ -257,7 +257,7 @@ html[data-uvp-region="inferno"] { --uvp-bg: var(--uvp-region-inferno); --bg: var
   /* Badges & Scrollbars */
   .pill {
     display: inline-flex; align-items: center; gap: 5px;
-    padding: 3px 10px; border-radius: 999px; font-size: 11px; font-weight: 600;
+    padding: 3px 10px; border-radius: 999px; font-size: 0.75rem; font-weight: 600;
     border: 1px solid rgba(255, 255, 255, 0.08);
     letter-spacing: 0.01em;
   }
@@ -310,17 +310,13 @@ body.mob-thumb-on #toast-box { bottom: calc(122px + env(safe-area-inset-bottom, 
 
 
 /* === Celular === */
-:root { --mob-font-scale: 1; }
 html { overscroll-behavior-y: contain; -webkit-tap-highlight-color: transparent; }
-body { min-height: 100dvh; overflow-x: hidden; font-size: calc(15px * var(--mob-font-scale)); }
+body { min-height: 100dvh; overflow-x: hidden; font-size: 0.9375rem; }
 button, .tab-btn, a { touch-action: manipulation; }
 button { user-select: none; -webkit-user-select: none; }
 button:active { transform: scale(0.97); }
 p, span, div, li { overflow-wrap: anywhere; }
 img { max-width: 100%; height: auto; }
-body.mob-font-p { --mob-font-scale: 0.93; }
-body.mob-font-m { --mob-font-scale: 1.0; }
-body.mob-font-g { --mob-font-scale: 1.12; }
 #mob-thumb-bar {
   position: fixed; bottom: 0; left: 0; right: 0; z-index: 70;
   background: rgba(11, 14, 20, 0.96);
@@ -329,7 +325,7 @@ body.mob-font-g { --mob-font-scale: 1.12; }
   display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px;
 }
 #mob-thumb-bar button {
-  min-height: 44px; font-size: 11px; border-radius: 8px;
+  min-height: 44px; font-size: 0.75rem; border-radius: 8px;
   color: #cbd5e1; background: rgba(30, 41, 59, 0.7); border: 1px solid rgba(71, 85, 105, 0.5);
   display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1.1;
 }
@@ -495,7 +491,7 @@ html body.uvp-density-compact :is(.card, .uvp-card) { padding: 0.6rem; }
 html body.uvp-density-comfortable :is(.card, .uvp-card) { padding: 1.4rem; }
 html body.uvp-left-handed #adb50-top-btn { left: 18px; right: auto; }
 @media (max-width: 380px) {
-  body { font-size: 14px; }
+  body { font-size: 0.875rem; }
   .uvp-hide-xs { display: none; }
 }
 @media (min-width: 768px) {
@@ -507,8 +503,11 @@ html body.uvp-left-handed #adb50-top-btn { left: 18px; right: auto; }
 @media (min-width: 1920px) {
   main { max-width: 90rem; margin-inline: auto; }
 }
+/* Celular deitado: a altura é pouca, então o cabeçalho rola junto e a barra do polegar fica numa linha só. */
 @media (orientation: landscape) and (max-height: 500px) {
-  #mob-thumb-bar { padding-block: 0.25rem; }
+  #mob-thumb-bar { padding-block: 0.125rem; }
+  #mob-thumb-bar button { flex-direction: row; gap: 0.375rem; }
+  html body .app-header { position: static; }
 }
 @media (max-width: 640px) {
   input, select, textarea { font-size: 16px; }
@@ -587,7 +586,7 @@ input[type="range"].uvp-range { accent-color: var(--uvp-season-accent); }
 }
 /* B07-I044: Tooltip CSS leve */
 [data-uvp-tip] { position: relative; }
-[data-uvp-tip]:hover::after { content: attr(data-uvp-tip); position: absolute; bottom: 115%; left: 50%; transform: translateX(-50%); background: #0a0d14; color: #e2e8f0; border: 1px solid var(--uvp-hairline-brass); border-radius: var(--radius-sm); padding: 0.2rem 0.45rem; font-size: 11px; white-space: nowrap; z-index: 60; pointer-events: none; }
+[data-uvp-tip]:hover::after { content: attr(data-uvp-tip); position: absolute; bottom: 115%; left: 50%; transform: translateX(-50%); background: #0a0d14; color: #e2e8f0; border: 1px solid var(--uvp-hairline-brass); border-radius: var(--radius-sm); padding: 0.2rem 0.45rem; font-size: 0.75rem; white-space: nowrap; z-index: 60; pointer-events: none; }
 /* B07-I047 / B07-I049: details/summary e foco */
 details.uvp-lore { border: 1px solid rgba(148,163,184,0.2); border-radius: var(--radius-sm); padding: 0.4rem 0.65rem; }
 details.uvp-lore > summary { cursor: pointer; font-weight: 600; color: #fde68a; }
@@ -615,8 +614,8 @@ select { max-width: 100%; }
 /* B08-I008 / B08-I026 / B08-I039: Bottom sheet e leitura mobile */
 @media (max-width: 640px) {
   .uvp-bottom-sheet { position: fixed; left: 0; right: 0; bottom: 0; border-radius: 16px 16px 0 0; max-height: 85dvh; overflow-y: auto; }
-  .uvp-caption { font-size: 12px; }
-  .prose-narrative { font-size: 15px; }
+  .uvp-caption { font-size: 0.75rem; }
+  .prose-narrative { font-size: 0.9375rem; }
   .uvp-stack-mobile thead { display: none; }
   .uvp-stack-mobile tr { display: block; margin-bottom: 0.6rem; border: 1px solid rgba(217,164,65,0.2); border-radius: 8px; padding: 0.4rem; }
   .uvp-stack-mobile td { display: flex; justify-content: space-between; padding: 0.2rem 0.3rem; }
@@ -646,8 +645,8 @@ select { max-width: 100%; }
 @keyframes uvpPulseBar { 0%, 100% { height: 4px; } 50% { height: 12px; } }
 .uvp-grid-rhythm { display: grid; gap: 1rem; }
 .uvp-dense-breathe { padding: 1rem 1.125rem; line-height: 1.6; }
-.uvp-readonly-lock { display: inline-flex; align-items: center; gap: 0.25rem; font-size: 0.72rem; opacity: 0.85; }
-.uvp-tab-badge { display: inline-flex; align-items: center; justify-content: center; min-width: 1.25rem; height: 1.1rem; padding: 0 0.35rem; border-radius: 9999px; font-size: 0.68rem; margin-left: 0.35rem; }
+.uvp-readonly-lock { display: inline-flex; align-items: center; gap: 0.25rem; font-size: 0.75rem; opacity: 0.85; }
+.uvp-tab-badge { display: inline-flex; align-items: center; justify-content: center; min-width: 1.25rem; height: 1.1rem; padding: 0 0.35rem; border-radius: 9999px; font-size: 0.75rem; margin-left: 0.35rem; }
 .uvp-sticky-scrolled { box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35); }
 /* === /UVP_LOTE41_CSS === */
 
@@ -836,7 +835,7 @@ body {
 .uvp-lore-subtab {
   padding: 0.35rem 0.7rem;
   border-radius: 0.5rem;
-  font-size: 11px;
+  font-size: 0.75rem;
   font-weight: 600;
   border: 1px solid rgba(100, 116, 139, 0.35);
   background: rgba(15, 23, 42, 0.85);
@@ -876,15 +875,15 @@ body {
 /* === /UVP_LORE_ATLAS_CSS === */
 
 /* === UVP_EXPANSAO_COLOSSAL_CSS === */
-.uvp-exp-subtab{padding:6px 11px;border-radius:7px;font-size:11px;font-weight:600;border:1px solid #334155;background:#0f172a;color:#cbd5e1;white-space:nowrap;transition:transform .16s cubic-bezier(.16,1,.3,1),opacity .16s,background-color .16s,border-color .16s,color .16s;cursor:pointer;}
+.uvp-exp-subtab{padding:6px 11px;border-radius:7px;font-size:0.75rem;font-weight:600;border:1px solid #334155;background:#0f172a;color:#cbd5e1;white-space:nowrap;transition:transform .16s cubic-bezier(.16,1,.3,1),opacity .16s,background-color .16s,border-color .16s,color .16s;cursor:pointer;}
 .uvp-exp-subtab:hover{border-color:#64748b;color:#f8fafc;}
 .uvp-exp-subtab.active{background:#d97706;border-color:#f59e0b;color:#0b1120;}
 .uvp-exp-card{border:1px solid #1e293b;background:#0b1220;border-radius:10px;padding:12px;transition:transform .16s cubic-bezier(.16,1,.3,1),border-color .16s;}
 .uvp-exp-card:hover{border-color:#475569;transform:translateY(-1px);}
 .uvp-exp-modal-bg{position:fixed;inset:0;background:rgba(2,6,23,.82);z-index:9990;display:flex;align-items:center;justify-content:center;padding:16px;}
 .uvp-exp-modal{max-width:780px;width:100%;max-height:86vh;overflow-y:auto;background:#0b1220;border:1px solid #334155;border-radius:12px;padding:20px;color:#e2e8f0;}
-.uvp-exp-meta{font-size:11px;color:#94a3b8;font-variant-numeric:tabular-nums;}
-.uvp-exp-table{width:100%;border-collapse:collapse;font-size:11px;font-variant-numeric:tabular-nums;}
+.uvp-exp-meta{font-size:0.75rem;color:#94a3b8;font-variant-numeric:tabular-nums;}
+.uvp-exp-table{width:100%;border-collapse:collapse;font-size:0.75rem;font-variant-numeric:tabular-nums;}
 .uvp-exp-table th,.uvp-exp-table td{padding:7px 8px;border-bottom:1px solid #1e293b;text-align:left;vertical-align:top;}
 .uvp-exp-table th{color:#cbd5e1;font-weight:600;background:#0f172a;white-space:nowrap;}
 /* === /UVP_EXPANSAO_COLOSSAL_CSS === */
@@ -894,18 +893,18 @@ body {
 @media (max-width:1023px){.uvp-hub-shell{grid-template-columns:minmax(0,1fr);}}
 .uvp-hub-nav{display:flex;flex-direction:column;gap:4px;background:#0b1220;border:1px solid #1e293b;border-radius:10px;padding:10px;position:sticky;top:12px;}
 @media (max-width:1023px){.uvp-hub-nav{flex-direction:row;overflow-x:auto;position:static;}}
-.uvp-hub-nav-btn{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;text-align:left;padding:8px 10px;border-radius:7px;font-size:12px;font-weight:500;color:#cbd5e1;background:transparent;border:1px solid transparent;cursor:pointer;white-space:nowrap;transition:transform .15s cubic-bezier(.16,1,.3,1),background-color .15s,border-color .15s,color .15s;}
+.uvp-hub-nav-btn{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;text-align:left;padding:8px 10px;border-radius:7px;font-size:0.75rem;font-weight:500;color:#cbd5e1;background:transparent;border:1px solid transparent;cursor:pointer;white-space:nowrap;transition:transform .15s cubic-bezier(.16,1,.3,1),background-color .15s,border-color .15s,color .15s;}
 .uvp-hub-nav-btn:hover{background:#0f172a;color:#f8fafc;}
 .uvp-hub-nav-btn.active{background:#d97706;color:#0b1120;border-color:#f59e0b;font-weight:700;}
-.uvp-hub-nav-count{font-size:11px;font-variant-numeric:tabular-nums;opacity:.8;}
+.uvp-hub-nav-count{font-size:0.75rem;font-variant-numeric:tabular-nums;opacity:.8;}
 .uvp-hub-panel{background:#0b1220;border:1px solid #1e293b;border-radius:10px;padding:16px;min-width:0;}
 .uvp-hub-card{background:#080e1a;border:1px solid #1e293b;border-radius:8px;padding:12px;transition:transform .15s cubic-bezier(.16,1,.3,1),border-color .15s;}
 .uvp-hub-card:hover{border-color:#475569;transform:translateY(-1px);}
-.uvp-hub-meta{font-size:11px;color:#94a3b8;font-variant-numeric:tabular-nums;}
-.uvp-hub-btn{padding:6px 11px;border-radius:7px;font-size:11px;font-weight:600;border:1px solid #334155;background:#0f172a;color:#cbd5e1;white-space:nowrap;cursor:pointer;transition:background-color .15s,border-color .15s,color .15s;}
+.uvp-hub-meta{font-size:0.75rem;color:#94a3b8;font-variant-numeric:tabular-nums;}
+.uvp-hub-btn{padding:6px 11px;border-radius:7px;font-size:0.75rem;font-weight:600;border:1px solid #334155;background:#0f172a;color:#cbd5e1;white-space:nowrap;cursor:pointer;transition:background-color .15s,border-color .15s,color .15s;}
 .uvp-hub-btn:hover{border-color:#64748b;color:#f8fafc;}
 .uvp-hub-btn.active{background:#d97706;border-color:#f59e0b;color:#0b1120;}
-.uvp-hub-table{width:100%;border-collapse:collapse;font-size:11px;font-variant-numeric:tabular-nums;}
+.uvp-hub-table{width:100%;border-collapse:collapse;font-size:0.75rem;font-variant-numeric:tabular-nums;}
 .uvp-hub-table th,.uvp-hub-table td{padding:7px 8px;border-bottom:1px solid #1e293b;text-align:left;vertical-align:top;}
 .uvp-hub-table th{color:#cbd5e1;font-weight:600;background:#0f172a;white-space:nowrap;}
 .uvp-hub-divider{border-top:1px solid #1e293b;margin:16px 0;padding-top:14px;}
@@ -975,7 +974,7 @@ html, body {
 
 .uvp-brand {
   font-family: var(--uvp-font-display);
-  font-size: 16px;
+  font-size: 1rem;
   font-weight: 700;
   letter-spacing: 0.04em;
   color: var(--uvp-gold-bright);
@@ -1007,7 +1006,7 @@ html, body {
   border: 0;
   color: var(--uvp-muted);
   font-family: var(--uvp-font-body);
-  font-size: 13px;
+  font-size: 0.8125rem;
   font-weight: 500;
   padding: 10px 12px;
   min-height: 40px;
@@ -1052,17 +1051,22 @@ html, body {
 }
 @media (max-width: 760px) {
   .uvp-topbar { padding: 0 12px; height: 52px; gap: 10px; }
-  .uvp-brand { font-size: 14px; }
+  .uvp-brand { font-size: 0.875rem; }
   .uvp-search-inline { display: none; }
-  .uvp-pillar-btn { min-height: 44px; padding: 10px 10px; font-size: 12px; }
+  .uvp-pillar-btn { min-height: 44px; padding: 10px 10px; font-size: 0.75rem; }
   /* UVP_BRAND: no celular as abas ganham uma linha própria e começam pela esquerda,
      senão o centro do flex com overflow corta "Jogar" e "Campanha". */
   .uvp-topbar { flex-wrap: wrap; height: auto; padding: 6px 12px 0; row-gap: 0; }
   .uvp-pillar-nav { order: 3; flex: 1 0 100%; justify-content: flex-start; }
+  /* A linha da marca rola junto com a página; grudadas no topo ficam só as abas. */
+  .uvp-brand, .uvp-topbar-actions { height: 2.75rem; }
+  .uvp-brand { flex: 1 1 0; min-width: 0; white-space: normal; text-align: left; line-height: 1.15; }
+  .uvp-topbar-actions { gap: 6px; }
+  html body .app-header { --uvp-brand-row: calc(2.75rem + 6px); top: calc(-1 * var(--uvp-brand-row)); }
 }
 .uvp-pillar-nav { justify-content: safe center; }
 
-.uvp-sound-btn { flex-shrink: 0; min-height: 34px; padding: 0 10px; border-radius: 8px; border: 1px solid rgba(100, 116, 139, 0.5); background: rgba(15, 23, 42, 0.8); color: #cbd5e1; font-size: 12px; white-space: nowrap; }
+.uvp-sound-btn { flex-shrink: 0; min-height: 34px; padding: 0 10px; border-radius: 8px; border: 1px solid rgba(100, 116, 139, 0.5); background: rgba(15, 23, 42, 0.8); color: #cbd5e1; font-size: 0.75rem; white-space: nowrap; }
 .uvp-sound-btn[aria-pressed="false"] { color: #94a3b8; border-style: dashed; }
 .uvp-cta-primary {
   display: inline-flex;
@@ -1074,7 +1078,7 @@ html, body {
   background: rgba(212, 162, 76, 0.14);
   border: 1px solid rgba(212, 162, 76, 0.38);
   color: var(--uvp-gold-bright);
-  font-size: 12px;
+  font-size: 0.75rem;
   font-weight: 600;
   white-space: nowrap;
   flex-shrink: 0;
@@ -1116,7 +1120,7 @@ html, body {
   border: 0;
   background: transparent;
   color: var(--uvp-muted);
-  font-size: 12px;
+  font-size: 0.75rem;
   font-weight: 500;
   padding: 5px 12px;
   border-radius: 6px;
@@ -1132,7 +1136,7 @@ html, body {
   font-weight: 600;
 }
 .uvp-subnav-context {
-  font-size: 12px;
+  font-size: 0.75rem;
   color: var(--uvp-muted);
   white-space: nowrap;
   flex-shrink: 0;
@@ -1181,7 +1185,7 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 }
 .uvp-pwr-tab {
   border: 0; background: transparent; color: var(--uvp-muted);
-  font-size: 12px; font-weight: 500; padding: 7px 12px; border-radius: 7px;
+  font-size: 0.75rem; font-weight: 500; padding: 7px 12px; border-radius: 7px;
   white-space: nowrap; flex-shrink: 0; cursor: pointer;
   transition: background-color 150ms ease, color 150ms ease;
 }
@@ -1198,11 +1202,11 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 .uvp-pwr-kpi {
   padding: 14px 16px; border: 1px solid var(--uvp-border); border-radius: 10px; background: var(--uvp-surface);
 }
-.uvp-pwr-kpi-label { font-size: 11px; color: var(--uvp-muted); }
-.uvp-pwr-kpi-value { font-family: var(--uvp-font-mono); font-size: 22px; font-weight: 600; color: var(--uvp-text); font-variant-numeric: tabular-nums; margin-top: 2px; }
+.uvp-pwr-kpi-label { font-size: 0.75rem; color: var(--uvp-muted); }
+.uvp-pwr-kpi-value { font-family: var(--uvp-font-mono); font-size: 1.375rem; font-weight: 600; color: var(--uvp-text); font-variant-numeric: tabular-nums; margin-top: 2px; }
 .uvp-pwr-card { padding: 14px 16px; display: flex; flex-direction: column; gap: 8px; }
-.uvp-pwr-meta { font-size: 11.5px; color: var(--uvp-muted); display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
-.uvp-pwr-table { width: 100%; border-collapse: collapse; font-size: 12px; }
+.uvp-pwr-meta { font-size: 0.75rem; color: var(--uvp-muted); display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.uvp-pwr-table { width: 100%; border-collapse: collapse; font-size: 0.75rem; }
 .uvp-pwr-table th { text-align: left; font-weight: 600; color: var(--uvp-muted); padding: 9px 10px; border-bottom: 1px solid var(--uvp-border); }
 .uvp-pwr-table td { padding: 9px 10px; border-bottom: 1px solid rgba(148, 163, 184, 0.08); vertical-align: top; color: var(--uvp-text); }
 .uvp-pwr-empty { padding: 36px 20px; text-align: center; border: 1px dashed var(--uvp-border); border-radius: 10px; color: var(--uvp-muted); }
@@ -1248,7 +1252,7 @@ html body #uvp-legacy-tab-proxies { display: none; }
     <div class="uvp-topbar-actions">
       <div class="uvp-search-inline">
         <i data-lucide="search" class="w-3.5 h-3.5 text-slate-400 absolute left-2.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
-        <input id="global-search" type="text" placeholder="Buscar no mundo..."
+        <input id="global-search" type="text" aria-label="Buscar no mundo" placeholder="Buscar no mundo..."
           class="w-full pl-8 pr-2.5 py-1.5 rounded-lg bg-slate-900/90 border border-slate-700/70 text-xs text-slate-100 placeholder-slate-500 focus:outline-none focus:border-amber-400/70">
       </div>
       <button type="button" id="btn-sound-top" aria-pressed="true" title="Ligar ou desligar o som (Alt+M)" class="uvp-sound-btn">Som ligado</button>
@@ -1331,14 +1335,14 @@ html body #uvp-legacy-tab-proxies { display: none; }
 </footer>
 
 <!-- Toast container -->
-<div id="toast-box" class="fixed bottom-4 right-4 z-50 flex flex-col gap-2 max-w-sm"></div>
+<div id="toast-box" role="status" aria-live="polite" class="fixed bottom-4 right-4 z-50 flex flex-col gap-2 max-w-sm"></div>
 
 <!-- Modal container -->
 <div id="modal-overlay" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
   <div class="card max-w-2xl w-full max-h-[88vh] flex flex-col border-amber-500/40">
     <div class="px-4 py-3 border-b border-slate-800 flex items-center justify-between">
       <h3 id="modal-title" class="font-display text-base font-bold text-amber-200"></h3>
-      <button id="modal-close" class="p-1 rounded hover:bg-slate-800 text-slate-400 hover:text-white"><i data-lucide="x" class="w-4 h-4"></i></button>
+      <button id="modal-close" type="button" aria-label="Fechar" class="p-1 rounded hover:bg-slate-800 text-slate-400 hover:text-white"><i data-lucide="x" class="w-4 h-4"></i></button>
     </div>
     <div id="modal-body" class="p-4 overflow-y-auto scroll-thin text-sm text-slate-200 space-y-3"></div>
   </div>
