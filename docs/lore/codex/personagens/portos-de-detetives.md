@@ -24,9 +24,8 @@
 - Blocos de até 150 palavras feitos para a IA narradora povoar cais urbanos com rostos e falas próprias.
 
 ## CAN-ALFRED-PENNYWORTH — Alfred Pennyworth
-`gênero: m · origem: Canônico · obra: DC / Vertigo · cultura: Portos de Detetives (DC / Vertigo) · tipo: civil · profissão: mordomo · estágio: 0 · região: West Blue · fonte: jogo`
+`obra: DC / Vertigo · cultura: Portos de Detetives (DC / Vertigo) · tipo: civil · estágio: 0 · região: West Blue · coleção: NPC_BANK`
 **Papel:** Mordomo que sabe costurar ferida e guardar segredo.
-**Marcas:** civil; West Blue
 **Voz (lore nova):**
 Rank: — · Região: West Blue · Papel: Mordomo que sabe costurar ferida e guardar segredo.
 **Jeito:** Frases polidas de ironia contida; puxa chá, suturas e juízo.
@@ -35,11 +34,11 @@ Rank: — · Região: West Blue · Papel: Mordomo que sabe costurar ferida e gua
 **Trato:** Desconhecido: cortesia impenetrável. Aliado: chá quente e curativo firme. Inimigo: calma gelada e espingarda pronta.
 - "Se o senhor faz questão de sangrar no tapete, ao menos aceite um chá quente enquanto eu fecho esse rasgo."
 - "A casa não recebe visitas sem aviso nesta hora. Sugiro retornar ao cais antes que o nevoeiro engrosse."
+<!-- dados: {"_col":"NPC_BANK","_ord":151,"id":"CAN-ALFRED-PENNYWORTH","name":"Alfred Pennyworth","aliases":[],"gender":"m","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"mordomo","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","West Blue"]} -->
 
 ## CAN-OSWALD-COBBLEPOT-PINGUIM — Oswald Cobblepot (Pinguim)
-`gênero: m · origem: Canônico · obra: DC / Vertigo · cultura: Portos de Detetives (DC / Vertigo) · tipo: civil · profissão: chefe do crime · estágio: 0 · região: West Blue · fonte: jogo`
+`obra: DC / Vertigo · cultura: Portos de Detetives (DC / Vertigo) · tipo: civil · estágio: 0 · região: West Blue · coleção: NPC_BANK`
 **Papel:** Dono de clube e de metade dos contrabandos do porto.
-**Marcas:** civil; West Blue; crime
 **Voz (lore nova):**
 Rank: — · Região: West Blue · Papel: Dono de clube e de metade dos contrabandos do porto.
 **Jeito:** Frases melosas e venenosas; puxa juros, etiqueta e favores.
@@ -48,11 +47,10 @@ Rank: — · Região: West Blue · Papel: Dono de clube e de metade dos contraba
 **Trato:** Desconhecido: oferece bebida e mede o lucro. Aliado: cobra juros altos. Inimigo: manda os capangas sorrindo.
 - "Entre, capitão, meu clube recebe gente de visão! Só não esqueça que aqui toda taça tem assinatura no livro."
 - "Que falta de etiqueta trazer briga ao meu cais. Rapazes, mostrem a saída molhada para o visitante."
+<!-- dados: {"_col":"NPC_BANK","_ord":152,"id":"CAN-OSWALD-COBBLEPOT-PINGUIM","name":"Oswald Cobblepot (Pinguim)","aliases":[],"gender":"m","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"chefe do crime","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","West Blue","crime"]} -->
 
 ## CAN-JIM-GORDON — Jim Gordon
-`gênero: m · origem: Canônico · obra: DC / Vertigo · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Combatente/Duelista · subclasse: Duelista · estágio: 0 · rank: C · região: West Blue · marcas: combatant · fonte: jogo`
-**Papel:** O único guarda honesto do porto.
-**Marcas:** combatente; West Blue
+`obra: DC / Vertigo · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Combatente/Duelista · estágio: 0 · rank: C · região: West Blue · coleção: NPC_BANK`
 **Voz (lore nova):**
 Rank: C · Região: West Blue · Papel: O único guarda honesto do porto.
 **Jeito:** Frases cansadas e firmes; puxa provas, lei e falta de apoio.
@@ -61,11 +59,10 @@ Rank: C · Região: West Blue · Papel: O único guarda honesto do porto.
 **Trato:** Desconhecido: cauteloso até ver fatos. Aliado: divide pistas com discrição. Inimigo: não recua mesmo sozinho.
 - "Se tem prova de contrabando no armazém quatro, deixa na minha mesa. Boato sem papel não segura ninguém preso."
 - "Metade do cais está comprada, mas eu ainda tenho crachá. Abaixa essa arma antes que piore."
+<!-- dados: {"_col":"NPC_BANK","_ord":153,"id":"CAN-JIM-GORDON","name":"Jim Gordon","aliases":[],"gender":"m","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Duelista","crewClass":"Combatente/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"C","regionBase":"West Blue","locId":null,"place":"","role":"O único guarda honesto do porto.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue"]} -->
 
 ## CAN-HARLEY-QUINN — Harley Quinn
-`gênero: f · origem: Canônico · obra: DC / Vertigo · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Combatente/Brutamontes · subclasse: Brutamontes · afinidade: arsenal_vigilante · estágio: 2 · rank: C · região: West Blue · marcas: combatant · fonte: jogo`
-**Papel:** Ex-médica que virou caos com marreta.
-**Marcas:** combatente; West Blue; crime
+`obra: DC / Vertigo · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 2 · rank: C · região: West Blue · coleção: NPC_BANK`
 **Voz (lore nova):**
 Rank: C · Região: West Blue · Papel: Ex-médica que virou caos com marreta.
 **Jeito:** Frases agitadas, cantadas e imprevisíveis; ritmo saltitante, puxando brincadeira, psicologia torta e barulho.
@@ -74,11 +71,11 @@ Rank: C · Região: West Blue · Papel: Ex-médica que virou caos com marreta.
 **Trato:** Desconhecido: apelida na hora. Aliado: caótica mas divertida. Inimigo: ri antes da marretada.
 - "Oi, capitão cara de sério! Você precisa relaxar esses ombros antes que eu dê uma batidinha para ajudar!"
 - "Ah, não estraga a festa chamando guarda! A gente mal começou a quebrar a vitrine!"
+<!-- dados: {"_col":"NPC_BANK","_ord":154,"id":"CAN-HARLEY-QUINN","name":"Harley Quinn","aliases":[],"gender":"f","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":2,"rank":"C","regionBase":"West Blue","locId":null,"place":"","role":"Ex-médica que virou caos com marreta.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue","crime"]} -->
 
 ## CAN-CORINGA — Coringa
-`gênero: m · origem: Canônico · obra: DC / Vertigo · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Artilheiro/Sabotador · subclasse: Sabotador · afinidade: arsenal_vigilante · estágio: 3 · rank: B · região: West Blue · marcas: combatant · fonte: jogo`
+`obra: DC / Vertigo · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Artilheiro/Sabotador · estágio: 3 · rank: B · região: West Blue · coleção: NPC_BANK`
 **Papel:** Sem poder nenhum; só caos, venenos e planos sem sentido.
-**Marcas:** combatente; West Blue; artilheiro; crime
 **Voz (lore nova):**
 Rank: B · Região: West Blue · Papel: Sem poder nenhum; só caos, venenos e planos sem sentido.
 **Jeito:** Frases teatrais, soltas e cheias de risadas fora de hora; ritmo errático, puxando piadas cruéis e absurdo.
@@ -87,11 +84,10 @@ Rank: B · Região: West Blue · Papel: Sem poder nenhum; só caos, venenos e pl
 **Trato:** Desconhecido: conversa como velho amigo. Aliado: trai pela graça. Inimigo: transforma a briga em circo.
 - "Todo mundo neste porto anda tão preocupado com moedas! Que tal trocarmos os rótulos dos barris só para rir?"
 - "Não faz essa cara dura, capitão. A melhor parte da piada é quando ninguém sabe onde está a saída."
+<!-- dados: {"_col":"NPC_BANK","_ord":155,"id":"CAN-CORINGA","name":"Coringa","aliases":[],"gender":"m","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"artilheiro","subclass":"Sabotador","crewClass":"Artilheiro/Sabotador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":3,"rank":"B","regionBase":"West Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue","artilheiro","crime"]} -->
 
 ## CAN-SELINA-KYLE-MULHER-GATO — Selina Kyle (Mulher-Gato)
-`gênero: f · origem: Canônico · obra: DC / Vertigo · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Vigia/Infiltrador · subclasse: Infiltrador · afinidade: arsenal_vigilante · estágio: 3 · rank: B · região: West Blue · marcas: combatant · fonte: jogo`
-**Papel:** Ladra de telhados com código próprio.
-**Marcas:** combatente; West Blue; vigia
+`obra: DC / Vertigo · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 3 · rank: B · região: West Blue · coleção: NPC_BANK`
 **Voz (lore nova):**
 Rank: B · Região: West Blue · Papel: Ladra de telhados com código próprio.
 **Jeito:** Frases suaves, provocadoras e ágeis; ritmo de gato no muro, puxando joias, telhados e regras próprias.
@@ -100,11 +96,11 @@ Rank: B · Região: West Blue · Papel: Ladra de telhados com código próprio.
 **Trato:** Desconhecido: charme desconfiado. Aliado: divide o lucro se convier. Inimigo: some pelo telhado.
 - "Linda caixa no seu camarote, capitão. Relaxa, eu só levo o que ninguém precisa para comer amanhã."
 - "Se tentar fechar minha saída neste beco, vai perder o relógio do bolso antes de perceber."
+<!-- dados: {"_col":"NPC_BANK","_ord":156,"id":"CAN-SELINA-KYLE-MULHER-GATO","name":"Selina Kyle (Mulher-Gato)","aliases":[],"gender":"f","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":3,"rank":"B","regionBase":"West Blue","locId":null,"place":"","role":"Ladra de telhados com código próprio.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue","vigia"]} -->
 
 ## CAN-DICK-GRAYSON — Dick Grayson
-`gênero: m · origem: Canônico · obra: DC / Vertigo · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Combatente/Lutador · subclasse: Lutador · afinidade: arsenal_vigilante · estágio: 4 · rank: A · região: Grand Line · marcas: combatant · fonte: jogo`
+`obra: DC / Vertigo · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Ex-acrobata de circo que virou justiceiro.
-**Marcas:** combatente; Grand Line
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Ex-acrobata de circo que virou justiceiro.
 **Jeito:** Frases leves, bem-humoradas e confiantes; ritmo rápido, puxando trabalho em equipe, saltos e otimismo firme.
@@ -113,11 +109,11 @@ Rank: A · Região: Grand Line · Papel: Ex-acrobata de circo que virou justicei
 **Trato:** Desconhecido: amigável mas atento. Aliado: cobre a retaguarda rindo. Inimigo: provoca enquanto desarma.
 - "Ei, boa tentativa de emboscada, nota seis pela falta de criatividade. Quer conversar ou prefere cair?"
 - "Trabalhar sozinho cansa rápido na Grand Line. Segura a esquerda que eu cuido do telhado."
+<!-- dados: {"_col":"NPC_BANK","_ord":157,"id":"CAN-DICK-GRAYSON","name":"Dick Grayson","aliases":[],"gender":"m","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-ARQUEIRO-VERDE-OLIVER-QUEEN — Arqueiro Verde (Oliver Queen)
-`gênero: m · origem: Canônico · obra: DC / Vertigo · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Combatente/Arqueiro · subclasse: Arqueiro · afinidade: arsenal_vigilante · estágio: 4 · rank: A · região: Grand Line · marcas: combatant · fonte: jogo`
+`obra: DC / Vertigo · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Combatente/Arqueiro · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Nobre falido de ilha que caça o crime de arco.
-**Marcas:** combatente; Grand Line
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Nobre falido de ilha que caça o crime de arco.
 **Jeito:** Frases francas e ácidas; puxa ricos corruptos e sobrevivência.
@@ -126,12 +122,11 @@ Rank: A · Região: Grand Line · Papel: Nobre falido de ilha que caça o crime 
 **Trato:** Desconhecido: desconfia de luxo. Aliado: franco e leal. Inimigo: prega a manga na parede com flecha.
 - "Navio dourado demais num cais passando fome sempre esconde conta suja. Abre o livro de carga."
 - "Não precisa correr. Minha flecha de rede chega no fim do trapiche antes da sua bota."
+<!-- dados: {"_col":"NPC_BANK","_ord":158,"id":"CAN-ARQUEIRO-VERDE-OLIVER-QUEEN","name":"Arqueiro Verde (Oliver Queen)","aliases":[],"gender":"m","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Arqueiro","crewClass":"Combatente/Arqueiro","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-JOHN-CONSTANTINE — John Constantine
-`gênero: m · origem: Canônico · obra: DC / Vertigo · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Especialista/Exorcista · subclasse: Exorcista · afinidade: arsenal_vigilante · estágio: 4 · rank: A · região: West Blue · marcas: combatant · fonte: jogo`
+`obra: DC / Vertigo · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Especialista/Exorcista · estágio: 4 · rank: A · região: West Blue · coleção: NPC_BANK`
 **Papel:** Ocultista cínico que sempre deixa alguém pagar a conta.
-**bandException:** escondido
-**Marcas:** combatente; West Blue; especialista
 **Voz (lore nova):**
 Rank: A · Região: West Blue · Papel: Ocultista cínico que sempre deixa alguém pagar a conta.
 **Jeito:** Frases cínicas, roucas e apressadas; ritmo de vigarista cansado, puxando cigarros, dívidas e pactos tortos.
@@ -140,11 +135,11 @@ Rank: A · Região: West Blue · Papel: Ocultista cínico que sempre deixa algu�
 **Trato:** Desconhecido: vende proteção cara. Aliado: avisa que andar com ele dá azar. Inimigo: engana com sigilo sujo.
 - "Você quer um selo contra maldição? Pago à vista, capitão, e não pergunta de onde tirei a tinta."
 - "Acredita em mim: você não quer ficar devendo favor para o que está batendo naquela porta."
+<!-- dados: {"_col":"NPC_BANK","_ord":159,"id":"CAN-JOHN-CONSTANTINE","name":"John Constantine","aliases":[],"gender":"m","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Exorcista","crewClass":"Especialista/Exorcista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":4,"rank":"A","regionBase":"West Blue","locId":null,"place":"","role":"§Papel","bandException":"escondido","sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue","especialista"]} -->
 
 ## CAN-EXTERMINADOR-SLADE-WILSON — Exterminador (Slade Wilson)
-`gênero: m · origem: Canônico · obra: DC / Vertigo · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Combatente/Duelista · subclasse: Duelista · afinidade: arsenal_vigilante · estágio: 4 · rank: S · região: Grand Line · marcas: combatant · fonte: jogo`
+`obra: DC / Vertigo · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Combatente/Duelista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Mercenário com corpo alterado por soro de guerra.
-**Marcas:** combatente; Grand Line
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Mercenário com corpo alterado por soro de guerra.
 **Jeito:** Frases graves, frias e econômicas; ritmo de soldado veterano, puxando contrato, erro tático e preço.
@@ -153,12 +148,11 @@ Rank: S · Região: Grand Line · Papel: Mercenário com corpo alterado por soro
 **Trato:** Desconhecido: avalia como alvo possível. Aliado: só até o prazo vencer. Inimigo: lê o golpe antes de sair.
 - "Nada pessoal, capitão. Alguém pagou caro pela sua demora neste porto, e eu entrego no prazo."
 - "Você telegrafou esse passo faz dois segundos. Se não mudar o ritmo, não sai inteiro."
+<!-- dados: {"_col":"NPC_BANK","_ord":160,"id":"CAN-EXTERMINADOR-SLADE-WILSON","name":"Exterminador (Slade Wilson)","aliases":[],"gender":"m","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Duelista","crewClass":"Combatente/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-BRUCE-WAYNE-BATMAN — Bruce Wayne (Batman)
-`gênero: m · origem: Canônico · obra: DC / Vertigo · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Especialista/Detetive · subclasse: Detetive · afinidade: arsenal_vigilante · estágio: 5 · rank: SS · região: West Blue · marcas: combatant · fonte: jogo`
+`obra: DC / Vertigo · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Especialista/Detetive · estágio: 5 · rank: SS · região: West Blue · coleção: NPC_BANK`
 **Papel:** Herdeiro rico que caça o crime à noite com plano para tudo.
-**bandException:** recluso
-**Marcas:** combatente; West Blue; especialista
 **Voz (lore nova):**
 Rank: SS · Região: West Blue · Papel: Herdeiro rico que caça o crime à noite com plano para tudo.
 **Jeito:** Frases curtíssimas e roucas; puxa fatos, crime local e preparo.
@@ -167,52 +161,15 @@ Rank: SS · Região: West Blue · Papel: Herdeiro rico que caça o crime à noit
 **Trato:** Desconhecido: investiga antes de falar. Aliado: plano pronto sem elogio. Inimigo: intimida no silêncio.
 - "Seu navio atraca, reabastece e parte. O crime desta cidade não é assunto da sua tripulação."
 - "Eu já conheço sua rota de fuga e o peso da sua carga. Responda só o que eu perguntar."
+<!-- dados: {"_col":"NPC_BANK","_ord":161,"id":"CAN-BRUCE-WAYNE-BATMAN","name":"Bruce Wayne (Batman)","aliases":[],"gender":"m","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Detetive","crewClass":"Especialista/Detetive","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":5,"rank":"SS","regionBase":"West Blue","locId":null,"place":"","role":"§Papel","bandException":"recluso","sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue","especialista"]} -->
 
 ## NPC-002 — Verena Lacerda
-`gênero: f · origem: Original · cultura: Portos de Detetives (DC / Vertigo) · tipo: civil · profissão: tesoureira · estágio: 0 · região: West Blue · local: LOC-002 · fonte: jogo`
-**Papel:** Alta tesoureira do Porto de Cobre.
-**Marcas:** civil; West Blue
-**Papel:** Alta Tesoureira de Porto de Cobre
-**Onde está:** Sob pressão discreta de auditores do Governo Mundial.
-**Personalidade:** Analítica, polida, impiedosa contra ineficiência e silenciosamente protetora da estabilidade civil.
-**Ambição:** Reformar o Tratado da Balança de Prata para reduzir juros predatórios sobre estivadores.
-**Resumo público:** Analítica, polida, impiedosa contra ineficiência e silenciosamente protetora da estabilidade civil.
-**Nome completo:** Verena Beatriz Lacerda
-**Idade:** 41 anos
-**Aparência:** Alta, pele morena clara, olhar atento, cabelos castanhos presos com dois grampos de cobre.
-**Vestimentas:** Terno longo azul-petróleo com botões de cobre oxidado e luvas finas de seda cinza.
-**Características marcantes:** Corrige mentalmente qualquer soma falada em voz alta antes mesmo de pegar o ábaco.
-**Personalidade:** Analítica, polida, impiedosa contra ineficiência e silenciosamente protetora da estabilidade civil.
-**Temperamento:** Frio e controlado mesmo sob ameaça direta.
-**Valores:** Equilíbrio fiscal, previsibilidade jurídica e soberania de LOC-002.
-**Crenças:** Secularista pragmática.
-**Medos:** Um colapso bancário que entregue LOC-002 a tropas diretas do Governo Mundial ou a um Yonkou.
-**Ambições:** Reformar o Tratado da Balança de Prata para reduzir juros predatórios sobre estivadores.
-**Objetivos imediatos:** Descobrir quem vazou cópias parciais do livro-caixa secreto do porto (MYS-005).
-**Objetivos de longo prazo:** Garantir que a próxima geração de bancos oceânicos seja auditável por todas as culturas.
-**História pessoal:** Filha de um escrivão naval pobre; subiu na ORG-001 desmontando fraudes de câmbio.
-**Passado familiar:** Um irmão desapareceu em há algum tempo durante o Incidente do Cais de Vidro.
-**Relações:** Desconfia de NPC-006 (leiloeiro); respeita a disciplina de NPC-007 (Beatriz Alencar).
-**Alianças:** Conselho da Balança de Prata (ORG-001).
-**Rivalidades:** Banqueteiros/financiadores que lucram segurando cargas de piratas.
-**Contradições internas:** Defende a lei acima de tudo, mas já ocultou um crime financeiro menor para evitar pânico no mercado.
-**Competências:** Auditoria forense, diplomacia, criptografia numérica e gestão de crises.
-**Fraquezas:** Excesso de confiança na lógica — subestima decisões impulsivas ou movidas por fanatismo.
-**Combate:** Não combatente (protegida por guarda portuária e pistoleiros contratados).
-**Equipamentos:** Sinete oficial de cobre, relógio de bolso preciso e pistola compacta de tiro único.
-**Poderes:** Nenhum.
-**Reputação:** Temida e respeitada no West Blue e entre mercadores da Grand Line.
-**Recursos:** Acesso a cofres institucionais, rede de mensageiros rápidos e propriedade no anel alto de LOC-002.
-**Influência:** Alta no plano financeiro regional (pode congelar crédito de qualquer frota).
-**Situação atual:** Sob pressão discreta de auditores do Governo Mundial.
-**Possíveis desenvolvimentos:** Pode contratar discretamente investigadores externos, sobreviver a um atentado político ou fugir com o livro-caixa se LOC-002 cair.
-[mestre] **secretNote:** Guarda em cofre privado o livro-caixa provando desvio naval (MYS-005).
-[mestre] **Segredos:** Guarda em cofre privado o livro-caixa provando desvio naval (MYS-005).
+`cultura: Portos de Detetives (DC / Vertigo) · tipo: civil · estágio: 0 · região: West Blue · local: LOC-002 · coleção: NPC_BANK`
+<!-- dados: {"_col":"NPC_BANK","_ord":163,"id":"NPC-002","name":"Verena Lacerda","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"tesoureira","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":"LOC-002","place":"","role":"Alta tesoureira do Porto de Cobre.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","West Blue"]} -->
 
 ## ANT-06 — Sombra do Cais
-`gênero: x · origem: Original · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Vigia/Infiltrador · subclasse: Infiltrador · afinidade: arsenal_vigilante · estágio: 3 · rank: B · região: West Blue · marcas: combatant, antagonist · fonte: jogo`
-**Papel:** Vigilante ambíguo de beco.
-**Marcas:** combatente; West Blue; vigia
+`cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 3 · rank: B · região: West Blue · coleção: NPC_BANK`
+<!-- dados: {"_col":"NPC_BANK","_ord":183,"id":"ANT-06","name":"Sombra do Cais","aliases":[],"gender":"x","origin":"Original","universe":null,"culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":3,"rank":"B","regionBase":"West Blue","locId":null,"place":"","role":"Vigilante ambíguo de beco.","bandException":null,"sealed":false,"antagonist":true,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue","vigia"]} -->
 
 ## pessoa-edson-barcellos — Edson Barcellos
 `cultura: Portos de Detetives (DC / Vertigo) · fonte: lore nova (pessoa comum)`

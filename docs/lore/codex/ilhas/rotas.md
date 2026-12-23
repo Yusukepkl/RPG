@@ -1,45 +1,46 @@
-# Rotas da base
+# Rotas
 
 ## ROTA-01 — LOC-001 (Sal-Frio) → LOC-012 (Cascos Mortos)
-`de: LOC-001 (Sal-Frio) · para: LOC-012 (Cascos Mortos) · tempo: 3 dias · dificuldade: Baixa (East Blue) · fonte: jogo (base)`
-**Carga:** Peças navais usadas e sal
+`coleção: DB.routes`
+<!-- dados: {"_col":"DB.routes","_ord":0,"from":"LOC-001 (Sal-Frio)","to":"LOC-012 (Cascos Mortos)","travelTime":"3 dias","difficulty":"Baixa (East Blue)","cargo":"Peças navais usadas e sal"} -->
 
 ## ROTA-02 — LOC-001 (Sal-Frio) → LOC-002 (Porto de Cobre)
-`de: LOC-001 (Sal-Frio) · para: LOC-002 (Porto de Cobre) · tempo: 9 dias (com passagem) · dificuldade: Média · fonte: jogo (base)`
-**Carga:** Conservas de peixe ↔ câmbio B$
+`coleção: DB.routes`
+<!-- dados: {"_col":"DB.routes","_ord":1,"from":"LOC-001 (Sal-Frio)","to":"LOC-002 (Porto de Cobre)","travelTime":"9 dias (com passagem)","difficulty":"Média","cargo":"Conservas de peixe ↔ câmbio B$"} -->
 
 ## ROTA-03 — LOC-002 (Porto de Cobre) → LOC-011 (Oásis de Marfim)
-`de: LOC-002 (Porto de Cobre) · para: LOC-011 (Oásis de Marfim) · tempo: 5 dias · dificuldade: Média (seca/pirataria) · fonte: jogo (base)`
-**Carga:** Lentes ópticas e água
+`coleção: DB.routes`
+<!-- dados: {"_col":"DB.routes","_ord":2,"from":"LOC-002 (Porto de Cobre)","to":"LOC-011 (Oásis de Marfim)","travelTime":"5 dias","difficulty":"Média (seca/pirataria)","cargo":"Lentes ópticas e água"} -->
 
 ## ROTA-04 — LOC-002 (Porto de Cobre) → LOC-003 (Névoa-Tinta)
-`de: LOC-002 (Porto de Cobre) · para: LOC-003 (Névoa-Tinta) · tempo: 12 dias · dificuldade: Média-Alta (frio/neblina) · fonte: jogo (base)`
-**Carga:** Tintas de selo e pergaminhos
+`coleção: DB.routes`
+<!-- dados: {"_col":"DB.routes","_ord":3,"from":"LOC-002 (Porto de Cobre)","to":"LOC-003 (Névoa-Tinta)","travelTime":"12 dias","difficulty":"Média-Alta (frio/neblina)","cargo":"Tintas de selo e pergaminhos"} -->
 
 ## ROTA-05 — LOC-004 (Forja Salgada) → LOC-005 (Três Bibliotecas)
-`de: LOC-004 (Forja Salgada) · para: LOC-005 (Três Bibliotecas) · tempo: 11 dias (entrada GL) · dificuldade: Alta (correntes GL) · fonte: jogo (base)`
-**Carga:** Aço/blindagem ↔ mapas
+`coleção: DB.routes`
+<!-- dados: {"_col":"DB.routes","_ord":4,"from":"LOC-004 (Forja Salgada)","to":"LOC-005 (Três Bibliotecas)","travelTime":"11 dias (entrada GL)","difficulty":"Alta (correntes GL)","cargo":"Aço/blindagem ↔ mapas"} -->
 
 ## ROTA-06 — LOC-005 (Três Bibliotecas) → LOC-006 (Cinza-Branca)
-`de: LOC-005 (Três Bibliotecas) · para: LOC-006 (Cinza-Branca) · tempo: 6 dias · dificuldade: Alta (anomalia) · fonte: jogo (base)`
-**Carga:** Pesquisas ↔ amuletos de contenção
+`coleção: DB.routes`
+<!-- dados: {"_col":"DB.routes","_ord":5,"from":"LOC-005 (Três Bibliotecas)","to":"LOC-006 (Cinza-Branca)","travelTime":"6 dias","difficulty":"Alta (anomalia)","cargo":"Pesquisas ↔ amuletos de contenção"} -->
 
 ## ROTA-07 — LOC-006 (Cinza-Branca) → LOC-007 (GL-013)
-`de: LOC-006 (Cinza-Branca) · para: LOC-007 (GL-013) · tempo: 4 dias (restrito) · dificuldade: Extrema (quarentena) · fonte: jogo (base)`
-**Carga:** Suprimentos selados
+`coleção: DB.routes`
+<!-- dados: {"_col":"DB.routes","_ord":6,"from":"LOC-006 (Cinza-Branca)","to":"LOC-007 (GL-013)","travelTime":"4 dias (restrito)","difficulty":"Extrema (quarentena)","cargo":"Suprimentos selados"} -->
 
 ## ROTA-08 — LOC-005 (Três Bibliotecas) → LOC-009 (Nuvem-de-Âmbar)
-`de: LOC-005 (Três Bibliotecas) · para: LOC-009 (Nuvem-de-Âmbar) · tempo: Vertical (corrente rara) · dificuldade: Extrema (altitude) · fonte: jogo (base)`
-**Carga:** Instrumentos celestes
+`coleção: DB.routes`
+<!-- dados: {"_col":"DB.routes","_ord":7,"from":"LOC-005 (Três Bibliotecas)","to":"LOC-009 (Nuvem-de-Âmbar)","travelTime":"Vertical (corrente rara)","difficulty":"Extrema (altitude)","cargo":"Instrumentos celestes"} -->
 
 ## ROTA-09 — LOC-005 (Três Bibliotecas) → LOC-013 (Homens-Peixe)
-`de: LOC-005 (Três Bibliotecas) · para: LOC-013 (Homens-Peixe) · tempo: 9 dias (descida submarina) · dificuldade: Extrema (Reis do Mar na descida) · fonte: jogo (base)`
+`coleção: DB.routes`
 **Carga:** Revestimento de resina e mapas de corrente
+<!-- dados: {"_col":"DB.routes","_ord":8,"from":"LOC-005 (Três Bibliotecas)","to":"LOC-013 (Homens-Peixe)","travelTime":"9 dias (descida submarina)","difficulty":"Extrema (Reis do Mar na descida)","cargo":"§Carga"} -->
 
 ## ROTA-10 — LOC-013 (Homens-Peixe) → LOC-010 (Bastilha de Escória)
-`de: LOC-013 (Homens-Peixe) · para: LOC-010 (Bastilha de Escória) · tempo: 7 dias (subida ao Novo Mundo) · dificuldade: Extrema (Novo Mundo) · fonte: jogo (base)`
-**Carga:** Coral, notícias e risco Yonkou
+`coleção: DB.routes`
+<!-- dados: {"_col":"DB.routes","_ord":9,"from":"LOC-013 (Homens-Peixe)","to":"LOC-010 (Bastilha de Escória)","travelTime":"7 dias (subida ao Novo Mundo)","difficulty":"Extrema (Novo Mundo)","cargo":"Coral, notícias e risco Yonkou"} -->
 
 ## ROTA-11 — LOC-007 (GL-013) → LOC-014 (Inferno)
-`de: LOC-007 (GL-013) · para: LOC-014 (Inferno) · tempo: 2 dias (descida pela fenda) · dificuldade: Extrema (Inferno, custo mortal) · fonte: jogo (base)`
-**Carga:** Nenhuma; só correntes de ferro negro
+`coleção: DB.routes`
+<!-- dados: {"_col":"DB.routes","_ord":10,"from":"LOC-007 (GL-013)","to":"LOC-014 (Inferno)","travelTime":"2 dias (descida pela fenda)","difficulty":"Extrema (Inferno, custo mortal)","cargo":"Nenhuma; só correntes de ferro negro"} -->

@@ -24,9 +24,8 @@
 - Blocos de até 150 palavras feitos para a IA narradora povoar serras e vilas noturnas com rostos concretos.
 
 ## CAN-HOTARU-HAGANEZUKA — Hotaru Haganezuka
-`gênero: m · origem: Canônico · obra: Demon Slayer · cultura: Serras da Respiração (Demon Slayer) · tipo: civil · profissão: ferreiro · estágio: 0 · região: South Blue · fonte: jogo`
+`obra: Demon Slayer · cultura: Serras da Respiração (Demon Slayer) · tipo: civil · estágio: 0 · região: South Blue · coleção: NPC_BANK`
 **Papel:** Ferreiro de lâminas solares; furioso com quem quebra espada.
-**Marcas:** civil; South Blue
 **Voz (lore nova):**
 Rank: — · Região: South Blue · Papel: Ferreiro de lâminas solares; furioso com quem quebra espada.
 **Jeito:** Frases explosivas e possessivas; ritmo ofegante, puxando têmpera, minério e zelo pelo aço.
@@ -35,12 +34,11 @@ Rank: — · Região: South Blue · Papel: Ferreiro de lâminas solares; furioso
 **Trato:** Desconhecido: desconfiado das mãos alheias. Aliado: resmunga mas capricha. Inimigo: persegue quem estraga aço.
 - "Mostra esse fio agora! Se tiver um único dente na lâmina que eu passei um mês batendo, corre para o mar!"
 - "Fica quieto e traz carvão seco. Espada boa não nasce de conversa fiada."
+<!-- dados: {"_col":"NPC_BANK","_ord":88,"id":"CAN-HOTARU-HAGANEZUKA","name":"Hotaru Haganezuka","aliases":[],"gender":"m","origin":"Canônico","universe":"Demon Slayer","culture":"Serras da Respiração (Demon Slayer)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ferreiro","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","South Blue"]} -->
 
 ## CAN-NEZUKO-KAMADO — Nezuko Kamado
-`gênero: f · origem: Canônico · obra: Demon Slayer · cultura: Serras da Respiração (Demon Slayer) · tipo: entidade · entidade: demônio · corpo: maldito · afinidade: energia_amaldicoada · estágio: 2 · rank: C · região: South Blue · marcas: combatant · fonte: jogo`
-**Corpo:** demônio
+`obra: Demon Slayer · cultura: Serras da Respiração (Demon Slayer) · tipo: entidade · estágio: 2 · rank: C · região: South Blue · coleção: NPC_BANK`
 **Papel:** Demônio que não come gente e protege o irmão.
-**Marcas:** entidade; South Blue
 **Voz (lore nova):**
 Rank: C · Região: South Blue · Papel: Demônio que não come gente e protege o irmão.
 **Jeito:** Sem palavras faladas; comunica-se por resmungos curtos, acenos firmes e olhar atento ao perigo.
@@ -49,12 +47,11 @@ Rank: C · Região: South Blue · Papel: Demônio que não come gente e protege 
 **Trato:** Desconhecido: observa de longe. Aliado: afago leve na cabeça. Inimigo: rosnado baixo e chute seco.
 - "Hmm! Hmm!" *(bate o pé no chão e aponta a sombra segura antes de encarar a porta)*
 - "Mmph!" *(empurra o ferido para trás das costas e fecha os punhos sem recuar)*
+<!-- dados: {"_col":"NPC_BANK","_ord":89,"id":"CAN-NEZUKO-KAMADO","name":"Nezuko Kamado","aliases":[],"gender":"f","origin":"Canônico","universe":"Demon Slayer","culture":"Serras da Respiração (Demon Slayer)","kind":"entidade","combatant":true,"classId":null,"subclass":"","crewClass":"","profession":"","entity":"demônio","body":"maldito","bodyNote":"demônio","affinityId":"energia_amaldicoada","akumaType":null,"stage":2,"rank":"C","regionBase":"South Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["entidade","South Blue"]} -->
 
 ## CAN-SAKONJI-UROKODAKI — Sakonji Urokodaki
-`gênero: m · origem: Canônico · obra: Demon Slayer · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · subclasse: Espadachim · afinidade: respiracao · estágio: 4 · rank: B · região: South Blue · marcas: combatant · fonte: jogo`
+`obra: Demon Slayer · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: B · região: South Blue · coleção: NPC_BANK`
 **Papel:** Mestre mascarado que treina órfãos numa montanha.
-**bandException:** aposentado
-**Marcas:** combatente; South Blue
 **Voz (lore nova):**
 Rank: B · Região: South Blue (aposentado) · Papel: Mestre mascarado que treina órfãos numa montanha.
 **Jeito:** Frases lentas, graves e diretas; ritmo de água descendo pedra, puxando paciência, decisão e luto.
@@ -63,11 +60,11 @@ Rank: B · Região: South Blue (aposentado) · Papel: Mestre mascarado que trein
 **Trato:** Desconhecido: testa firmeza com perguntas curtas. Aliado: cuida em silêncio. Inimigo: fecha a passagem sem rodeio.
 - "Você hesitou antes de responder. Na serra, meio segundo de dúvida custa o pescoço."
 - "Descanse perto do fogo esta noite. Amanhã subimos a trilha antes de o nevoeiro baixar."
+<!-- dados: {"_col":"NPC_BANK","_ord":90,"id":"CAN-SAKONJI-UROKODAKI","name":"Sakonji Urokodaki","aliases":[],"gender":"m","origin":"Canônico","universe":"Demon Slayer","culture":"Serras da Respiração (Demon Slayer)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"respiracao","akumaType":null,"stage":4,"rank":"B","regionBase":"South Blue","locId":null,"place":"","role":"§Papel","bandException":"aposentado","sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","South Blue"]} -->
 
 ## CAN-TANJIRO-KAMADO — Tanjiro Kamado
-`gênero: m · origem: Canônico · obra: Demon Slayer · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · subclasse: Espadachim · afinidade: respiracao · estágio: 3 · rank: B · região: South Blue · marcas: combatant · fonte: jogo`
+`obra: Demon Slayer · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · estágio: 3 · rank: B · região: South Blue · coleção: NPC_BANK`
 **Papel:** Caçador gentil de olfato apurado; busca a cura da irmã.
-**Marcas:** combatente; South Blue
 **Voz (lore nova):**
 Rank: B · Região: South Blue · Papel: Caçador gentil de olfato apurado; busca a cura da irmã.
 **Jeito:** Frases claras, sinceras e acolhedoras; ritmo firme, puxando cheiro no ar, família e compaixão sem moleza.
@@ -76,11 +73,10 @@ Rank: B · Região: South Blue · Papel: Caçador gentil de olfato apurado; busc
 **Trato:** Desconhecido: educado e honesto. Aliado: oferece ajuda real. Inimigo: corta sem perder o respeito pela dor.
 - "O ar perto daquele galpão tem cheiro forte de ferro e medo. Posso ir na frente checar com você."
 - "Não vou deixar você ferir ninguém desta vila. Guarda essa crueldade ou enfrenta minha lâmina."
+<!-- dados: {"_col":"NPC_BANK","_ord":91,"id":"CAN-TANJIRO-KAMADO","name":"Tanjiro Kamado","aliases":[],"gender":"m","origin":"Canônico","universe":"Demon Slayer","culture":"Serras da Respiração (Demon Slayer)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"respiracao","akumaType":null,"stage":3,"rank":"B","regionBase":"South Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","South Blue"]} -->
 
 ## CAN-ZENITSU-AGATSUMA — Zenitsu Agatsuma
-`gênero: m · origem: Canônico · obra: Demon Slayer · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · subclasse: Espadachim · afinidade: respiracao · estágio: 3 · rank: B · região: South Blue · marcas: combatant · fonte: jogo`
-**Papel:** Medroso acordado, relâmpago dormindo.
-**Marcas:** combatente; South Blue
+`obra: Demon Slayer · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · estágio: 3 · rank: B · região: South Blue · coleção: NPC_BANK`
 **Voz (lore nova):**
 Rank: B · Região: South Blue · Papel: Medroso acordado, relâmpago dormindo.
 **Jeito:** Frases chorosas, aceleradas e dramáticas; ritmo trêmulo, puxando medo de morrer e sons finos que só ele ouve.
@@ -89,11 +85,11 @@ Rank: B · Região: South Blue · Papel: Medroso acordado, relâmpago dormindo.
 **Trato:** Desconhecido: pede proteção aos berros. Aliado: reclama mas não abandona. Inimigo: cala tudo se apagar em combate.
 - "A gente vai morrer mesmo, não vai? O som atrás daquela porta parece uma serra enferrujada!"
 - "Espera, não me deixa para trás nesse beco! Eu juro que ajudo, só acende mais duas lanternas!"
+<!-- dados: {"_col":"NPC_BANK","_ord":92,"id":"CAN-ZENITSU-AGATSUMA","name":"Zenitsu Agatsuma","aliases":[],"gender":"m","origin":"Canônico","universe":"Demon Slayer","culture":"Serras da Respiração (Demon Slayer)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"respiracao","akumaType":null,"stage":3,"rank":"B","regionBase":"South Blue","locId":null,"place":"","role":"Medroso acordado, relâmpago dormindo.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","South Blue"]} -->
 
 ## CAN-INOSUKE-HASHIBIRA — Inosuke Hashibira
-`gênero: m · origem: Canônico · obra: Demon Slayer · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Brutamontes · subclasse: Brutamontes · afinidade: respiracao · estágio: 3 · rank: B · região: Grand Line · marcas: combatant · fonte: jogo`
+`obra: Demon Slayer · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Criado por javalis; duas lâminas serrilhadas.
-**Marcas:** combatente; Grand Line
 **Voz (lore nova):**
 Rank: B · Região: Grand Line · Papel: Criado por javalis; duas lâminas serrilhadas.
 **Jeito:** Frases berradas, tortas e cheias de nomes errados; ritmo selvagem, puxando disputa, comida e força bruta.
@@ -102,11 +98,11 @@ Rank: B · Região: Grand Line · Papel: Criado por javalis; duas lâminas serri
 **Trato:** Desconhecido: desafia no grito. Aliado: disputa quem come mais. Inimigo: avança rindo com duas espadas.
 - "Ei, capitão de chapéu torto! Mostra quem é o chefe desse barco para eu vencer primeiro!"
 - "Não precisa explicar plano comprido! Aponta onde está o bicho grande que eu entro quebrando a porta!"
+<!-- dados: {"_col":"NPC_BANK","_ord":93,"id":"CAN-INOSUKE-HASHIBIRA","name":"Inosuke Hashibira","aliases":[],"gender":"m","origin":"Canônico","universe":"Demon Slayer","culture":"Serras da Respiração (Demon Slayer)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"respiracao","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-KANAO-TSUYURI — Kanao Tsuyuri
-`gênero: f · origem: Canônico · obra: Demon Slayer · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · subclasse: Espadachim · afinidade: respiracao · estágio: 3 · rank: B · região: Grand Line · marcas: combatant · fonte: jogo`
+`obra: Demon Slayer · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Decide tudo jogando moeda até aprender a escolher.
-**Marcas:** combatente; Grand Line
 **Voz (lore nova):**
 Rank: B · Região: Grand Line · Papel: Decide tudo jogando moeda até aprender a escolher.
 **Jeito:** Frases mínimas, suaves e quase inaudíveis; ritmo parado, puxando silêncio e ordens simples.
@@ -115,11 +111,11 @@ Rank: B · Região: Grand Line · Papel: Decide tudo jogando moeda até aprender
 **Trato:** Desconhecido: sorriso quieto sem falar. Aliado: obedece e observa tudo. Inimigo: golpe rápido e silencioso.
 - "Cara eu respondo agora; coroa eu sigo em silêncio. Pode perguntar."
 - "Não vou fugir desta vez. Eu escolhi ficar e proteger a saída do porto."
+<!-- dados: {"_col":"NPC_BANK","_ord":94,"id":"CAN-KANAO-TSUYURI","name":"Kanao Tsuyuri","aliases":[],"gender":"f","origin":"Canônico","universe":"Demon Slayer","culture":"Serras da Respiração (Demon Slayer)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"respiracao","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-SHINOBU-KOCHO — Shinobu Kocho
-`gênero: f · origem: Canônico · obra: Demon Slayer · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Médico/Boticário · subclasse: Boticário · afinidade: respiracao · estágio: 4 · rank: A · região: Grand Line · marcas: combatant · fonte: jogo`
+`obra: Demon Slayer · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Médico/Boticário · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Fraca para cortar cabeças; mata com veneno.
-**Marcas:** combatente; Grand Line; medico
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Fraca para cortar cabeças; mata com veneno.
 **Jeito:** Frases doces, polidas e afiadas por baixo; ritmo leve, puxando remédios, flores e ironia cortante.
@@ -128,11 +124,11 @@ Rank: A · Região: Grand Line · Papel: Fraca para cortar cabeças; mata com ve
 **Trato:** Desconhecido: gentileza que deixa alerta. Aliado: trata com cuidado. Inimigo: sorri enquanto aplica o veneno.
 - "Que ferida feia, capitão. Senta direitinho ou o remédio vai arder bem mais do que o corte."
 - "Que pena você insistir nessa briga. Preparei uma mistura nova de glicínia que ninguém suporta em pé."
+<!-- dados: {"_col":"NPC_BANK","_ord":95,"id":"CAN-SHINOBU-KOCHO","name":"Shinobu Kocho","aliases":[],"gender":"f","origin":"Canônico","universe":"Demon Slayer","culture":"Serras da Respiração (Demon Slayer)","kind":"combatente","combatant":true,"classId":"medico","subclass":"Boticário","crewClass":"Médico/Boticário","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"respiracao","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","medico"]} -->
 
 ## CAN-GIYU-TOMIOKA — Giyu Tomioka
-`gênero: m · origem: Canônico · obra: Demon Slayer · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · subclasse: Espadachim · afinidade: respiracao · estágio: 4 · rank: S · região: Grand Line · marcas: combatant · fonte: jogo`
+`obra: Demon Slayer · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Pilar calado que acha que não merece o posto.
-**Marcas:** combatente; Grand Line
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Pilar calado que acha que não merece o posto.
 **Jeito:** Frases mínimas, secas e diretas demais; ritmo imóvel, puxando dever e pouca explicação.
@@ -141,11 +137,11 @@ Rank: S · Região: Grand Line · Papel: Pilar calado que acha que não merece o
 **Trato:** Desconhecido: poucas palavras. Aliado: protege em silêncio. Inimigo: derruba sem discurso.
 - "A estrada norte fechou depois do pôr do sol. Volte para o cais."
 - "Não somos iguais aos outros Pilares. Mas ainda assim vou limpar esse porto antes da madrugada."
+<!-- dados: {"_col":"NPC_BANK","_ord":96,"id":"CAN-GIYU-TOMIOKA","name":"Giyu Tomioka","aliases":[],"gender":"m","origin":"Canônico","universe":"Demon Slayer","culture":"Serras da Respiração (Demon Slayer)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"respiracao","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-KYOJURO-RENGOKU — Kyojuro Rengoku
-`gênero: m · origem: Canônico · obra: Demon Slayer · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · subclasse: Espadachim · afinidade: respiracao · estágio: 4 · rank: S · região: Grand Line · marcas: combatant · fonte: jogo`
+`obra: Demon Slayer · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Pilar caloroso que protege todos a qualquer custo.
-**Marcas:** combatente; Grand Line
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Pilar caloroso que protege todos a qualquer custo.
 **Jeito:** Frases altas, francas e encorajadoras; ritmo cheio de fôlego, puxando comida boa, dever e coragem.
@@ -154,11 +150,11 @@ Rank: S · Região: Grand Line · Papel: Pilar caloroso que protege todos a qual
 **Trato:** Desconhecido: trata com respeito instantâneo. Aliado: levanta o moral. Inimigo: encara de frente com chama firme.
 - "Prato quente renova o braço e a mente! Come direito, capitão, porque a noite aqui pede fôlego!"
 - "Quem tem força carrega o dever de segurar o escudo. Ninguém deste cais cai enquanto eu estiver de pé!"
+<!-- dados: {"_col":"NPC_BANK","_ord":97,"id":"CAN-KYOJURO-RENGOKU","name":"Kyojuro Rengoku","aliases":[],"gender":"m","origin":"Canônico","universe":"Demon Slayer","culture":"Serras da Respiração (Demon Slayer)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"respiracao","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-TENGEN-UZUI — Tengen Uzui
-`gênero: m · origem: Canônico · obra: Demon Slayer · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · subclasse: Espadachim · afinidade: respiracao · estágio: 4 · rank: S · região: Grand Line · marcas: combatant · fonte: jogo`
+`obra: Demon Slayer · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Ex-shinobi espalhafatoso de lâminas duplas.
-**Marcas:** combatente; Grand Line
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Ex-shinobi espalhafatoso de lâminas duplas.
 **Jeito:** Frases grandiosas, barulhentas e cheias de brilho; ritmo musical, puxando estilo, som e espetáculo.
@@ -167,11 +163,11 @@ Rank: S · Região: Grand Line · Papel: Ex-shinobi espalhafatoso de lâminas du
 **Trato:** Desconhecido: avalia se tem presença. Aliado: trata como parceiro de palco. Inimigo: esmaga no compasso.
 - "Esse seu barco está apagado demais, capitão! Se vai cruzar a Grand Line, faz barulho direito!"
 - "Já li o compasso dos seus passos. Agora aguenta o estrondo que vem aí!"
+<!-- dados: {"_col":"NPC_BANK","_ord":98,"id":"CAN-TENGEN-UZUI","name":"Tengen Uzui","aliases":[],"gender":"m","origin":"Canônico","universe":"Demon Slayer","culture":"Serras da Respiração (Demon Slayer)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"respiracao","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-MUICHIRO-TOKITO — Muichiro Tokito
-`gênero: m · origem: Canônico · obra: Demon Slayer · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · subclasse: Espadachim · afinidade: respiracao · estágio: 4 · rank: S · região: Grand Line · marcas: combatant · fonte: jogo`
+`obra: Demon Slayer · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Prodígio que esquece tudo e luta como névoa.
-**Marcas:** combatente; Grand Line
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Prodígio que esquece tudo e luta como névoa.
 **Jeito:** Frases curtas, distraídas e brutalmente sinceras; ritmo vago que fica letal, puxando nuvens e esquecimento.
@@ -180,12 +176,10 @@ Rank: S · Região: Grand Line · Papel: Prodígio que esquece tudo e luta como 
 **Trato:** Desconhecido: indiferença total. Aliado: ajuda quando lembra o nome. Inimigo: corta antes do segundo aviso.
 - "Qual era mesmo o formato daquela nuvem? Ah, você ainda está falando, pode resumir?"
 - "Seu golpe é lento demais. Não vale nem o trabalho de lembrar seu rosto amanhã."
+<!-- dados: {"_col":"NPC_BANK","_ord":99,"id":"CAN-MUICHIRO-TOKITO","name":"Muichiro Tokito","aliases":[],"gender":"m","origin":"Canônico","universe":"Demon Slayer","culture":"Serras da Respiração (Demon Slayer)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"respiracao","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-AKAZA — Akaza
-`gênero: m · origem: Canônico · obra: Demon Slayer · cultura: Serras da Respiração (Demon Slayer) · tipo: entidade · entidade: demônio · corpo: maldito · afinidade: energia_amaldicoada · estágio: 5 · rank: SS · região: Novo Mundo · marcas: combatant · fonte: jogo`
-**Corpo:** demônio
-**Papel:** Demônio lutador que despreza os fracos.
-**Marcas:** entidade; Novo Mundo
+`obra: Demon Slayer · cultura: Serras da Respiração (Demon Slayer) · tipo: entidade · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
 **Voz (lore nova):**
 Rank: SS · Região: Novo Mundo · Papel: Demônio lutador que despreza os fracos.
 **Jeito:** Frases intensas, respeitosas com fortes e rudes com fracos; ritmo de ringue, puxando técnica e eternidade.
@@ -194,11 +188,11 @@ Rank: SS · Região: Novo Mundo · Papel: Demônio lutador que despreza os fraco
 **Trato:** Desconhecido: checa se tem espírito de luta. Aliado: rivalidade dura. Inimigo: oferece duelo aberto.
 - "Seu espírito de luta está bem polido, capitão! Que pena um corpo humano quebrar tão cedo."
 - "Tira os fracos do caminho. Só quero medir punhos contra quem aguenta ficar de pé."
+<!-- dados: {"_col":"NPC_BANK","_ord":100,"id":"CAN-AKAZA","name":"Akaza","aliases":[],"gender":"m","origin":"Canônico","universe":"Demon Slayer","culture":"Serras da Respiração (Demon Slayer)","kind":"entidade","combatant":true,"classId":null,"subclass":"","crewClass":"","profession":"","entity":"demônio","body":"maldito","bodyNote":"demônio","affinityId":"energia_amaldicoada","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"Demônio lutador que despreza os fracos.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["entidade","Novo Mundo"]} -->
 
 ## CAN-GYOMEI-HIMEJIMA — Gyomei Himejima
-`gênero: m · origem: Canônico · obra: Demon Slayer · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Brutamontes · subclasse: Brutamontes · afinidade: respiracao · estágio: 5 · rank: SS · região: Novo Mundo · marcas: combatant · fonte: jogo`
+`obra: Demon Slayer · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Monge cego e gigante, o mais forte dos pilares.
-**Marcas:** combatente; Novo Mundo
 **Voz (lore nova):**
 Rank: SS · Região: Novo Mundo · Papel: Monge cego e gigante, o mais forte dos pilares.
 **Jeito:** Frases lentas, solenes e cheias de compaixão triste; ritmo de prece, puxando dor humana e dever.
@@ -207,12 +201,11 @@ Rank: SS · Região: Novo Mundo · Papel: Monge cego e gigante, o mais forte dos
 **Trato:** Desconhecido: cautela piedosa. Aliado: fortaleza calma. Inimigo: esmaga rezando pela alma perdida.
 - "Que triste ver gente jovem arriscando o corpo neste mar. Que o vento lhe dê juízo antes da noite."
 - "Sinto o peso da sua malícia no chão. Não vou permitir mais sofrimento aqui."
+<!-- dados: {"_col":"NPC_BANK","_ord":101,"id":"CAN-GYOMEI-HIMEJIMA","name":"Gyomei Himejima","aliases":[],"gender":"m","origin":"Canônico","universe":"Demon Slayer","culture":"Serras da Respiração (Demon Slayer)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"respiracao","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo"]} -->
 
 ## CAN-MUZAN-KIBUTSUJI — Muzan Kibutsuji
-`gênero: m · origem: Canônico · obra: Demon Slayer · cultura: Serras da Respiração (Demon Slayer) · tipo: entidade · entidade: demônio · corpo: maldito · afinidade: energia_amaldicoada · estágio: 5 · rank: SSS · região: Novo Mundo · marcas: combatant · fonte: jogo`
-**Corpo:** demônio
+`obra: Demon Slayer · cultura: Serras da Respiração (Demon Slayer) · tipo: entidade · estágio: 5 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Primeiro demônio; se esconde entre humanos e teme o sol.
-**Marcas:** entidade; Novo Mundo
 **Voz (lore nova):**
 Rank: SSS · Região: Novo Mundo · Papel: Primeiro demônio; se esconde entre humanos e teme o sol.
 **Jeito:** Frases frias, arrogantes e perfeccionistas; ritmo cortante, puxando obediência, imortalidade e desprezo.
@@ -221,47 +214,12 @@ Rank: SSS · Região: Novo Mundo · Papel: Primeiro demônio; se esconde entre h
 **Trato:** Desconhecido: trata como poeira. Aliado: exige servidão muda. Inimigo: elimina sem paciência.
 - "Você tem noção de quanto tempo desperdiçou entrando no meu caminho? Não responda."
 - "Sua aparência já me irrita. Suma desta rua antes que eu decida apagar o porto inteiro."
+<!-- dados: {"_col":"NPC_BANK","_ord":102,"id":"CAN-MUZAN-KIBUTSUJI","name":"Muzan Kibutsuji","aliases":[],"gender":"m","origin":"Canônico","universe":"Demon Slayer","culture":"Serras da Respiração (Demon Slayer)","kind":"entidade","combatant":true,"classId":null,"subclass":"","crewClass":"","profession":"","entity":"demônio","body":"maldito","bodyNote":"demônio","affinityId":"energia_amaldicoada","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["entidade","Novo Mundo"]} -->
 
 ## NPC-005 — Heitor Viana
-`gênero: m · origem: Original · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Carpinteiro Naval/Forjador · subclasse: Forjador · afinidade: respiracao · estágio: 2 · rank: C · região: South Blue · local: LOC-004 · marcas: combatant · fonte: jogo`
+`cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Carpinteiro Naval/Forjador · estágio: 2 · rank: C · região: South Blue · local: LOC-004 · coleção: NPC_BANK`
 **Papel:** Líder da Forja Livre; forja solar e fôlego de operário.
-**Marcas:** combatente; South Blue; carpinteiro
-**Papel:** Líder da Forja Livre
-**Onde está:** Negociando preço de blindagens sob ameaça de bloqueio naval.
-**Personalidade:** Direto, barulhento quando irritado, profundamente orgulhoso dos operários e alérgico a bajulação.
-**Ambição:** Transformar a liga metálica rara da cratera (ITEM-007) em blindagem pública acessível a navios mercantes.
-**Resumo público:** Direto, barulhento quando irritado, profundamente orgulhoso dos operários e alérgico a bajulação.
-**Nome completo:** Heitor Augusto Viana
-**Idade:** 52 anos
-**Aparência:** Alto, antebraços grossos marcados por queimaduras antigas, óculos de proteção presos na testa.
-**Vestimentas:** Camisa de algodão pesado sem mangas sob avental de couro com rebites de bronze.
-**Características marcantes:** Testa a têmpera de qualquer lâmina ou chapa batendo uma moeda de cobre contra ela.
-**Personalidade:** Direto, barulhento quando irritado, profundamente orgulhoso dos operários e alérgico a bajulação.
-**Temperamento:** Colérico em discussões políticas, paciente em questões de engenharia.
-**Valores:** Autonomia operária, qualidade de forja e solidariedade de classe.
-**Crenças:** Secularismo prático.
-**Medos:** Ver LOC-004 voltar às mãos de um duque ou ser anexada à força pela Marinha.
-**Ambições:** Transformar a liga metálica rara da cratera (ITEM-007) em blindagem pública acessível a navios mercantes.
-**Objetivos imediatos:** Garantir um carregamento de grãos frescos antes que a greve do píer paralise os fornos.
-**Objetivos de longo prazo:** Consolidar aliança comercial permanente entre LOC-004 e LOC-002.
-**História pessoal:** Foi um dos líderes da Revolta do Ferro Salgado em outrora, perdendo o irmão mais novo no confronto.
-**Passado familiar:** Três gerações de ferreiros sem título.
-**Relações:** Amigo leal de NPC-011 (Dra. Sílvia); desconfiança pragmática em relação a NPC-002.
-**Alianças:** Guilda da Forja Livre (ORG-005).
-**Rivalidades:** Facção radical interna que quer doar armas para guerras externas.
-**Contradições internas:** Odeia senhores de guerra, mas vende canhões para qualquer comprador que pague em grãos ou B$ limpo.
-**Competências:** Metalurgia pesada, logística industrial, estratégia defensiva de cerco e liderança sindical.
-**Fraquezas:** Problemas respiratórios crônicos agravados pela fuligem e dificuldade em delegar decisões.
-**Combate:** Força física bruta de ferreiro veterano com marreta de cabo curto (Tier C).
-**Equipamentos:** Marreta de forja, óculos de bronze e apito de turno da cratera.
-**Poderes:** Nenhum.
-**Reputação:** Grande respeitabilidade no South Blue; visto como obstáculo por setores do Governo Mundial.
-**Recursos:** Controle indireto dos maiores alto-fornos do South Blue e 900 milicianos.
-**Influência:** Alta no mercado mundial de aço naval e pólvora.
-**Situação atual:** Negociando preço de blindagens sob ameaça de bloqueio naval.
-**Possíveis desenvolvimentos:** Pode se tornar patrono industrial de quem resolver a crise de grãos ou enfrentar um golpe interno dentro da própria guilda.
-[mestre] **secretNote:** Esconde uma amostra bruta do metal anômalo da cratera em sua oficina pessoal.
-[mestre] **Segredos:** Esconde uma amostra bruta do metal anômalo da cratera em sua oficina pessoal.
+<!-- dados: {"_col":"NPC_BANK","_ord":166,"id":"NPC-005","name":"Heitor Viana","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Serras da Respiração (Demon Slayer)","kind":"combatente","combatant":true,"classId":"carpinteiro","subclass":"Forjador","crewClass":"Carpinteiro Naval/Forjador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"respiracao","akumaType":null,"stage":2,"rank":"C","regionBase":"South Blue","locId":"LOC-004","place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","South Blue","carpinteiro"]} -->
 
 ## pessoa-eurico-rocha — Eurico Rocha
 `cultura: Serras da Respiração (Demon Slayer) · fonte: lore nova (pessoa comum)`

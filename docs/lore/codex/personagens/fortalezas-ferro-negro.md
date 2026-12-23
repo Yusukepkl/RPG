@@ -24,9 +24,8 @@
 - Blocos de até 150 palavras feitos para a IA narradora povoar fortalezas do ferro com sobreviventes de verdade.
 
 ## CAN-GODOT — Godot
-`gênero: m · origem: Canônico · obra: Berserk · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: civil · profissão: ferreiro · estágio: 0 · região: North Blue · fonte: jogo`
+`obra: Berserk · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: civil · estágio: 0 · região: North Blue · coleção: NPC_BANK`
 **Papel:** Ferreiro velho numa mina abandonada; forja aço que ninguém levanta.
-**Marcas:** civil; North Blue
 **Voz (lore nova):**
 Rank: — · Região: North Blue · Papel: Ferreiro velho numa mina abandonada; forja aço que ninguém levanta.
 **Jeito:** Frases secas, curtas e ranzinzas; ritmo de martelo no ferro, puxando liga, têmpera e desgaste humano.
@@ -35,11 +34,11 @@ Rank: — · Região: North Blue · Papel: Ferreiro velho numa mina abandonada; 
 **Trato:** Desconhecido: testa se entende de aço. Aliado: resmunga mas conserta tudo. Inimigo: expulsa com barra quente.
 - "Espada bonita demais só serve para parede de nobre. Me traz ferro rachado de uso que eu trabalho."
 - "Fica aí olhando não: pega o fole se quer sair com essa lâmina ainda hoje."
+<!-- dados: {"_col":"NPC_BANK","_ord":114,"id":"CAN-GODOT","name":"Godot","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ferreiro","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","North Blue"]} -->
 
 ## CAN-RICKERT — Rickert
-`gênero: m · origem: Canônico · obra: Berserk · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Inventor/Armeiro · subclasse: Armeiro · estágio: 0 · rank: D · região: North Blue · marcas: combatant · fonte: jogo`
+`obra: Berserk · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Inventor/Armeiro · estágio: 0 · rank: D · região: North Blue · coleção: NPC_BANK`
 **Papel:** Aprendiz de ferreiro, engenhoso com mecanismos.
-**Marcas:** combatente; North Blue; inventor
 **Voz (lore nova):**
 Rank: D · Região: North Blue · Papel: Aprendiz de ferreiro, engenhoso com mecanismos.
 **Jeito:** Frases francas, curiosas e práticas; ritmo de oficina, puxando molas, engrenagens e companheiros.
@@ -48,11 +47,11 @@ Rank: D · Região: North Blue · Papel: Aprendiz de ferreiro, engenhoso com mec
 **Trato:** Desconhecido: educado e prestativo. Aliado: melhora o equipamento. Inimigo: usa truque mecânico para fugir ou travar.
 - "Se a trava dessa besta emperra na chuva, troco a mola por aço oleado em vinte minutos."
 - "Não tenho braço de gigante, mas quem subestima engenho bom costuma levar surpresa no cais."
+<!-- dados: {"_col":"NPC_BANK","_ord":115,"id":"CAN-RICKERT","name":"Rickert","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"inventor","subclass":"Armeiro","crewClass":"Inventor/Armeiro","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"D","regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","North Blue","inventor"]} -->
 
 ## CAN-PIPPIN — Pippin
-`gênero: m · origem: Canônico · obra: Berserk · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Combatente/Brutamontes · subclasse: Brutamontes · afinidade: ferro_negro · estágio: 2 · rank: C · região: North Blue · marcas: combatant · fonte: jogo`
+`obra: Berserk · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 2 · rank: C · região: North Blue · coleção: NPC_BANK`
 **Papel:** Gigante calado, mineiro antes de mercenário.
-**Marcas:** combatente; North Blue
 **Voz (lore nova):**
 Rank: C · Região: North Blue · Papel: Gigante calado, mineiro antes de mercenário.
 **Jeito:** Frases raríssimas e curtíssimas; ritmo lento e pesado, puxando serviço, comida e proteção silenciosa.
@@ -61,11 +60,11 @@ Rank: C · Região: North Blue · Papel: Gigante calado, mineiro antes de mercen
 **Trato:** Desconhecido: observa quieto. Aliado: carrega o peso dobrado. Inimigo: avança como muralha.
 - "A estrada está escorregadia. Vai na frente que eu seguro a carroça."
 - "Fala pouco e levanta a guarda. O frio já está subindo."
+<!-- dados: {"_col":"NPC_BANK","_ord":116,"id":"CAN-PIPPIN","name":"Pippin","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":2,"rank":"C","regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","North Blue"]} -->
 
 ## CAN-JUDEAU — Judeau
-`gênero: m · origem: Canônico · obra: Berserk · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Vigia/Batedor · subclasse: Batedor · afinidade: ferro_negro · estágio: 2 · rank: C · região: North Blue · marcas: combatant · fonte: jogo`
+`obra: Berserk · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Vigia/Batedor · estágio: 2 · rank: C · região: North Blue · coleção: NPC_BANK`
 **Papel:** Mercenário esperto de facas de arremesso.
-**Marcas:** combatente; North Blue; vigia
 **Voz (lore nova):**
 Rank: C · Região: North Blue · Papel: Mercenário esperto de facas de arremesso.
 **Jeito:** Frases leves, observadoras e amigáveis; ritmo ágil, puxando leitura de pessoas, rotas e humor seco.
@@ -74,11 +73,11 @@ Rank: C · Região: North Blue · Papel: Mercenário esperto de facas de arremes
 **Trato:** Desconhecido: quebra o gelo rápido. Aliado: amigo atento. Inimigo: acerta o ponto fraco à distância.
 - "Você tem olho bom para navio, capitão, mas seu vigia está cochilando perto da corda."
 - "Não vale morrer por orgulho numa esquina gelada. Pensa um segundo antes de puxar a espada."
+<!-- dados: {"_col":"NPC_BANK","_ord":117,"id":"CAN-JUDEAU","name":"Judeau","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Batedor","crewClass":"Vigia/Batedor","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":2,"rank":"C","regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","North Blue","vigia"]} -->
 
 ## CAN-CASCA — Casca
-`gênero: f · origem: Canônico · obra: Berserk · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Combatente/Espadachim · subclasse: Espadachim · afinidade: ferro_negro · estágio: 3 · rank: B · região: North Blue · marcas: combatant · fonte: jogo`
+`obra: Berserk · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Combatente/Espadachim · estágio: 3 · rank: B · região: North Blue · coleção: NPC_BANK`
 **Papel:** Comandante de tropa mercenária; firme e leal.
-**Marcas:** combatente; North Blue
 **Voz (lore nova):**
 Rank: B · Região: North Blue · Papel: Comandante de tropa mercenária; firme e leal.
 **Jeito:** Frases firmes, diretas e severas; ritmo de comando, puxando disciplina, provisões e responsabilidade.
@@ -87,11 +86,11 @@ Rank: B · Região: North Blue · Papel: Comandante de tropa mercenária; firme 
 **Trato:** Desconhecido: desconfiada até ver disciplina. Aliado: exige padrão alto. Inimigo: corta sem recuar.
 - "Se sua tripulação não segura formação no cais, não vai durar dez minutos numa carga real."
 - "Ninguém aqui precisa da sua pena. Mantém a palavra ou sai do acampamento."
+<!-- dados: {"_col":"NPC_BANK","_ord":118,"id":"CAN-CASCA","name":"Casca","aliases":[],"gender":"f","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":3,"rank":"B","regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","North Blue"]} -->
 
 ## CAN-SERPICO — Serpico
-`gênero: m · origem: Canônico · obra: Berserk · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Combatente/Espadachim · subclasse: Espadachim · afinidade: ferro_negro · estágio: 3 · rank: A · região: Grand Line · marcas: combatant · fonte: jogo`
+`obra: Berserk · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Combatente/Espadachim · estágio: 3 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Esgrimista irônico com espada e capa de vento.
-**Marcas:** combatente; Grand Line
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Esgrimista irônico com espada e capa de vento.
 **Jeito:** Frases educadas, leves e cheias de ironia fina; ritmo tranquilo, puxando clima, terreno e boas maneiras.
@@ -100,11 +99,11 @@ Rank: A · Região: Grand Line · Papel: Esgrimista irônico com espada e capa d
 **Trato:** Desconhecido: polido e evasivo. Aliado: resolve o problema antes de virar crise. Inimigo: escolhe o terreno e corta.
 - "Que vento agradável neste cais, não acha? Pena que atrapalhe tanto quem usa armas pesadas demais."
 - "Prefiro resolver isso num chá calmo, capitão. Mas não posso deixá-lo passar desta porta."
+<!-- dados: {"_col":"NPC_BANK","_ord":119,"id":"CAN-SERPICO","name":"Serpico","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":3,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-GRIFFITH — Griffith
-`gênero: m · origem: Canônico · obra: Berserk · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Capitão/Estrategista · subclasse: Estrategista · afinidade: ferro_negro · estágio: 4 · rank: S · região: Grand Line · marcas: combatant · fonte: jogo`
+`obra: Berserk · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Capitão/Estrategista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Líder carismático de mercenários, com sonho de reino.
-**Marcas:** combatente; Grand Line; capitao
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Líder carismático de mercenários, com sonho de reino.
 **Jeito:** Frases serenas, cultas e envolventes; ritmo hipnótico, puxando ambição, destino e escolha própria.
@@ -113,11 +112,11 @@ Rank: S · Região: Grand Line · Papel: Líder carismático de mercenários, co
 **Trato:** Desconhecido: charme tranquilo. Aliado: inspira devoção. Inimigo: frio e cirúrgico.
 - "Todo capitão carrega um sonho pequeno demais ou grande demais. Qual dos dois move o seu navio?"
 - "Não guardo rancor de quem cruza meu caminho. Apenas não posso parar por causa de um obstáculo."
+<!-- dados: {"_col":"NPC_BANK","_ord":120,"id":"CAN-GRIFFITH","name":"Griffith","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","capitao"]} -->
 
 ## CAN-GUTS — Guts
-`gênero: m · origem: Canônico · obra: Berserk · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Combatente/Brutamontes · subclasse: Brutamontes · afinidade: ferro_negro · estágio: 4 · rank: S · região: Grand Line · marcas: combatant · fonte: jogo`
+`obra: Berserk · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Espadachim de espada enorme e braço de ferro; não cede.
-**Marcas:** combatente; Grand Line
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Espadachim de espada enorme e braço de ferro; não cede.
 **Jeito:** Frases ásperas, curtas e diretas; ritmo pesado de quem dormiu mal, puxando sobrevivência, noite e ferro.
@@ -126,12 +125,10 @@ Rank: S · Região: Grand Line · Papel: Espadachim de espada enorme e braço de
 **Trato:** Desconhecido: manda manter distância. Aliado: protege resmungando. Inimigo: parte para cima sem ceder.
 - "Não dorme perto de mim esta noite, capitão. O que me segue no escuro não escolhe alvo."
 - "Se quiser tentar me derrubar, traz aço mais grosso. Isso aí nem arranha."
+<!-- dados: {"_col":"NPC_BANK","_ord":121,"id":"CAN-GUTS","name":"Guts","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-NOSFERATU-ZODD — Nosferatu Zodd
-`gênero: m · origem: Canônico · obra: Berserk · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: entidade · entidade: apóstolo · corpo: maldito · afinidade: energia_amaldicoada · estágio: 5 · rank: SS · região: Inferno · lugar: sobe pelo Portal · marcas: combatant · fonte: jogo`
-**Corpo:** apóstolo
-**Papel:** Fera imortal que busca a luta perfeita.
-**Marcas:** entidade; Inferno
+`obra: Berserk · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: entidade · estágio: 5 · rank: SS · região: Inferno · coleção: NPC_BANK`
 **Voz (lore nova):**
 Rank: SS · Região: Inferno (sobe pelo Portal) · Papel: Fera imortal que busca a luta perfeita.
 **Jeito:** Frases graves, lentas e trovejantes; ritmo de predador antigo, puxando guerra, coragem e raridade de fortes.
@@ -140,12 +137,11 @@ Rank: SS · Região: Inferno (sobe pelo Portal) · Papel: Fera imortal que busca
 **Trato:** Desconhecido: cheira se há coragem. Aliado: não faz amigos, só respeita rivais. Inimigo: ruge satisfeito.
 - "Séculos de campos de guerra e quase ninguém fica de pé no segundo golpe. Você aguenta?"
 - "Se correr agora, poupo seu pescoço por tédio. Se ficar, honre o aço que carrega."
+<!-- dados: {"_col":"NPC_BANK","_ord":122,"id":"CAN-NOSFERATU-ZODD","name":"Nosferatu Zodd","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"entidade","combatant":true,"classId":null,"subclass":"","crewClass":"","profession":"","entity":"apóstolo","body":"maldito","bodyNote":"apóstolo","affinityId":"energia_amaldicoada","akumaType":null,"stage":5,"rank":"SS","regionBase":"Inferno","locId":null,"place":"sobe pelo Portal","role":"Fera imortal que busca a luta perfeita.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["entidade","Inferno"]} -->
 
 ## CAN-CAVALEIRO-DA-CAVEIRA — Cavaleiro da Caveira
-`gênero: m · origem: Canônico · obra: Berserk · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Combatente/Espadachim · subclasse: Espadachim · estágio: 0 · rank: SSS · região: Novo Mundo · marcas: combatant · fonte: jogo`
-**Corpo:** mistério
+`obra: Berserk · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Combatente/Espadachim · estágio: 0 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Figura antiga que aparece quando apóstolos se movem.
-**Marcas:** combatente; Novo Mundo
 **Voz (lore nova):**
 Rank: SSS · Região: Novo Mundo · Papel: Figura antiga que aparece quando apóstolos se movem.
 **Jeito:** Frases solenes, enigmáticas e secas; ritmo lento de sino velho, puxando maré, causalidade e aviso.
@@ -154,47 +150,12 @@ Rank: SSS · Região: Novo Mundo · Papel: Figura antiga que aparece quando apó
 **Trato:** Desconhecido: aviso breve. Aliado: surge na encruzilhada e some. Inimigo: golpe limpo e implacável.
 - "A corrente das profundezas sobe outra vez, viajante. Fique atento ao que cruza a neblina."
 - "Lute pelo próprio passo. O destino dobra quem espera socorro do céu."
+<!-- dados: {"_col":"NPC_BANK","_ord":123,"id":"CAN-CAVALEIRO-DA-CAVEIRA","name":"Cavaleiro da Caveira","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"mistério","affinityId":null,"akumaType":null,"stage":0,"rank":"SSS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo"]} -->
 
 ## NPC-012 — Íris Monteiro
-`gênero: f · origem: Original · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Vigia/Sentinela · subclasse: Sentinela · afinidade: ferro_negro · estágio: 4 · rank: A · região: Portal do Inferno · local: LOC-007 · marcas: combatant · fonte: jogo`
+`cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Vigia/Sentinela · estágio: 4 · rank: A · região: Portal do Inferno · local: LOC-007 · coleção: NPC_BANK`
 **Papel:** Guardiã da Fenda Rubra; aço consagrado e nervos de ferro.
-**Marcas:** combatente; Portal do Inferno; vigia
-**Papel:** Guardiã de GL-013
-**Onde está:** Em vigilância máxima após vibrações leves no Pátio dos Três Sinos.
-**Personalidade:** Disciplinada, exausta, implacável com imprudência e silenciosamente leal ao seu pelotão.
-**Ambição:** Transferir a vigília de forma segura para uma nova geração sem perdas em massa.
-**Resumo público:** Disciplinada, exausta, implacável com imprudência e silenciosamente leal ao seu pelotão.
-**Nome completo:** Íris Helena Monteiro
-**Idade:** 38 anos
-**Aparência:** Olhar duro, cabelos pretos curtos, cicatriz de queimadura no antebraço direito, postura de soldado de elite.
-**Vestimentas:** Casaco longo preto-basalto com insígnia de cinza da ORG-004 e bracelete de ferro negro.
-**Características marcantes:** Sempre verifica o relógio de pulso a cada 15 minutos — hábito das rondas de quarentena.
-**Personalidade:** Disciplinada, exausta, implacável com imprudência e silenciosamente leal ao seu pelotão.
-**Temperamento:** Rígido, raramente demonstra alívio.
-**Valores:** Dever silencioso: o mundo dorme tranquilo porque alguém segura a porta.
-**Crenças:** Doutrina da Cinza Medida (ramo marcial).
-**Medos:** Que o próximo Silêncio das Três Luas abra uma fenda definitiva.
-**Ambições:** Transferir a vigília de forma segura para uma nova geração sem perdas em massa.
-**Objetivos imediatos:** Auditar o comboio trimestral de suprimentos e barrar tentativas de suborno.
-**Objetivos de longo prazo:** Entender a engenharia exata da válvula da Memória Esquecida (MYS-001).
-**História pessoal:** Serviu 16 anos na guarda de GL-013; assumiu o comando após o antecessor perder a sanidade recentemente.
-**Passado familiar:** Cortou laços civis para proteger a família de chantagem.
-**Relações:** Alinhamento estrito com NPC-009 (Abade Haruki).
-**Alianças:** Ordem dos Guardiões da Cinza (ORG-004).
-**Rivalidades:** Extremistas e curiosos armados que tentam forçar entrada no portal.
-**Contradições internas:** Obedece ao sigilo imposto pelo protocolo, mas sabe que sem ajuda externa o efetivo não dura outra década.
-**Competências:** Comando militar de quarentena, combate tático contra maldições, uso de ferro negro e contenção.
-**Fraquezas:** Privação crônica de sono e desconfiança imediata de qualquer visitante.
-**Combate:** Veterana de elite (Tier A).
-**Equipamentos:** Lança curta de ferro negro, bracelete supressor de vibração e selos de alerta.
-**Poderes:** SYS-004 (controle defensivo avançado) + SYS-001 (Haki básico de observação em desenvolvimento — raro fora do Novo Mundo).
-**Reputação:** Quase desconhecida do público geral; respeitada no alto escalão da Marinha.
-**Recursos:** 500 sentinelas e fortificações completas de GL-013.
-**Influência:** Crítica sobre o único acesso ao Local de Inferno.
-**Situação atual:** Em vigilância máxima após vibrações leves no Pátio dos Três Sinos.
-**Possíveis desenvolvimentos:** Pode testar a maturidade de visitantes antes de permitir aproximação ou pedir apoio em uma emergência catastrófica.
-[mestre] **secretNote:** Conhece o relatório confidencial dizendo que selar GL-013 à força causaria erupção em outra ilha (MYS-001).
-[mestre] **Segredos:** Conhece o relatório confidencial dizendo que selar GL-013 à força causaria erupção em outra ilha (MYS-001).
+<!-- dados: {"_col":"NPC_BANK","_ord":173,"id":"NPC-012","name":"Íris Monteiro","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Sentinela","crewClass":"Vigia/Sentinela","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":4,"rank":"A","regionBase":"Portal do Inferno","locId":"LOC-007","place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Portal do Inferno","vigia"]} -->
 
 ## pessoa-geraldo-siqueira — Geraldo Siqueira
 `cultura: Fortalezas do Ferro Negro (Berserk) · fonte: lore nova (pessoa comum)`

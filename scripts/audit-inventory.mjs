@@ -113,7 +113,7 @@ const vmMetrics = vm.runInContext(`(() => {
   const mythicFruits = typeof MYTHIC_FRUITS_200 !== 'undefined' ? MYTHIC_FRUITS_200 : [];
   const canonFruits = typeof CANON_FRUITS_140 !== 'undefined' ? CANON_FRUITS_140 : [];
   const jutsusAll = typeof JUTSUS_CATALOG_3000 !== 'undefined' ? JUTSUS_CATALOG_3000 : [];
-  const jutsusCore = typeof JUTSUS_CANON_CORE !== 'undefined' ? JUTSUS_CANON_CORE : [];
+  const jutsusCore = jutsusAll.filter(j => /^Canônico/.test(j.origin || ''));
   const jujutsuAll = typeof JUJUTSU_CATALOG !== 'undefined' ? JUJUTSU_CATALOG : [];
   const universalAll = typeof UNIVERSAL_POWERS_4 !== 'undefined' ? UNIVERSAL_POWERS_4 : [];
   const expPassives = expDb.passives || [];

@@ -1454,11 +1454,8 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     // Códex único: trechos de lore ligados à cena (cultura e mar da ilha). Espera no máximo 1,5 s pelo carregamento.
     let codexLore = [];
     if (typeof window !== 'undefined' && window.UVP_CODEX_UNICO) {
-      await Promise.race([
-        window.UVP_CODEX_UNICO.prepararCena(state).catch(() => 0),
-        new Promise(resolve => setTimeout(resolve, 1500))
-      ]);
-      codexLore = window.UVP_CODEX_UNICO.trechosParaCena(state, 4).map(sanitizeNarrativeOutput).filter(Boolean);
+      try { codexLore = window.UVP_CODEX_UNICO.trechosParaCena(state, 4).map(sanitizeNarrativeOutput).filter(Boolean); }
+      catch (err) { codexLore = []; }
     }
 
     const payload = {

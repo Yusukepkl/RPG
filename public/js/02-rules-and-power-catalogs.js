@@ -359,8 +359,6 @@ function knownAllyLoreClass(name) {
   return cls ? { classId: cls.id, subclass: subclass || '', affinityId: lore.affinityId } : null;
 }
 
-
-
 /**
  * Equipamentos e consumíveis (Pacote I). O item nasce com rank da escala única E..SSS e esse rank
  * decide quanto ele muda o combate, quanto dura, quanto custa e onde aparece (faixa da região).
@@ -414,100 +412,13 @@ const ITEM_GRADES = Object.freeze([
   Object.freeze({ id: 'lenda', label: 'feitura de lenda', shift: 3 })
 ]);
 
-function _ib(id, name, slot, kind, system, axis, baseRank, note, extra) {
-  return Object.freeze(Object.assign({ id, name, slot, kind, system, axis, baseRank, note }, extra || {}));
-}
-
 /**
  * Bases de item: armas, defesas, acessórios e consumíveis de cada um dos 12 sistemas de poder,
  * mais o equipamento comum do mar (system null). Nomes e textos próprios do jogo.
  * axis: no acessório, o eixo que ele reforça; na arma, o estilo (PD corpo a corpo, HT à distância);
  * na defesa e no consumível, o eixo do corpo (RV) ou da energia (EI). restores: 'hp' ou 'energy' nos consumíveis.
  */
-const ITEM_BASES = Object.freeze([
-  _ib('IB-HAK-1', 'Katana de bordo', 'arma', 'Espada', 'haki', 'PD', 'D', 'Lâmina reta de convés, boa para quem aprende a revestir o aço com vontade.'),
-  _ib('IB-HAK-2', 'Pistola de pederneira', 'arma', 'Pistola', 'haki', 'HT', 'E', 'Arma de cano curto; com Haki de observação, cada tiro acha a brecha.'),
-  _ib('IB-HAK-3', 'Casaco de capitão reforçado', 'defesa', 'Casaco', 'haki', 'RV', 'E', 'Couro grosso forrado de lona; aguenta corte e sal.'),
-  _ib('IB-HAK-4', 'Log Pose de pulso', 'acessorio', 'Instrumento', 'haki', 'IP', 'D', 'Bússola de agulha magnética que aponta a próxima ilha.'),
-  _ib('IB-HAK-5', 'Carne de porto defumada', 'consumivel', 'Comida', 'haki', 'RV', 'E', 'Peça grande de carne que devolve o fôlego depois da luta.', { restores: 'hp' }),
-
-  _ib('IB-CHK-1', 'Kunai de arremesso', 'arma', 'Adaga / Arremesso', 'chakra', 'HT', 'E', 'Lâmina curta com argola; aceita selos explosivos.'),
-  _ib('IB-CHK-2', 'Shuriken gigante dobrável', 'arma', 'Arremesso', 'chakra', 'PD', 'D', 'Quatro pás que se abrem no ar; pesada e precisa.'),
-  _ib('IB-CHK-3', 'Colete tático de clã', 'defesa', 'Colete', 'chakra', 'RV', 'D', 'Colete de bolsos para pergaminhos, com placas finas no peito.'),
-  _ib('IB-CHK-4', 'Bandana com placa de clã', 'acessorio', 'Bandana', 'chakra', 'EI', 'E', 'Placa de metal gravada com o símbolo da vila escondida.'),
-  _ib('IB-CHK-5', 'Pílula de soldado', 'consumivel', 'Pílula', 'chakra', 'EI', 'D', 'Concentrado de ervas que devolve chakra em batalha.', { restores: 'energy' }),
-
-  _ib('IB-JJK-1', 'Ferramenta amaldiçoada de lâmina curta', 'arma', 'Adaga', 'energia_amaldicoada', 'PD', 'C', 'Lâmina impregnada de energia amaldiçoada; fere maldições sem técnica própria.'),
-  _ib('IB-JJK-2', 'Bastão segmentado amaldiçoado', 'arma', 'Bastão', 'energia_amaldicoada', 'HT', 'C', 'Três segmentos presos por corrente; o golpe vem de onde não se espera.'),
-  _ib('IB-JJK-3', 'Uniforme da escola de feitiçaria', 'defesa', 'Uniforme', 'energia_amaldicoada', 'RV', 'D', 'Tecido escuro reforçado e costurado com fio consagrado.'),
-  _ib('IB-JJK-4', 'Óculos de véu', 'acessorio', 'Óculos', 'energia_amaldicoada', 'EI', 'D', 'Lentes escuras que mostram resíduos de energia amaldiçoada.'),
-  _ib('IB-JJK-5', 'Talismã de selamento', 'consumivel', 'Talismã', 'energia_amaldicoada', 'EI', 'D', 'Papel selado que recolhe energia dispersa e devolve ao portador.', { restores: 'energy' }),
-
-  _ib('IB-MAN-1', 'Grimório de capa gasta', 'arma', 'Grimório', 'mana', 'EI', 'D', 'Livro de feitiços que escolhe o dono; mais páginas se abrem com o uso.'),
-  _ib('IB-MAN-2', 'Espada de mana condensada', 'arma', 'Espada', 'mana', 'PD', 'C', 'Lâmina feita de mana sólida presa a um punho de ferro.'),
-  _ib('IB-MAN-3', 'Manto de esquadrão', 'defesa', 'Manto', 'mana', 'RV', 'D', 'Manto com o brasão do esquadrão; tecido que dispersa feitiços fracos.'),
-  _ib('IB-MAN-4', 'Pedra de mana lapidada', 'acessorio', 'Gema', 'mana', 'EI', 'C', 'Pedra que guarda mana e solta aos poucos.'),
-  _ib('IB-MAN-5', 'Poção de mana', 'consumivel', 'Poção', 'mana', 'EI', 'D', 'Frasco azulado que repõe mana.', { restores: 'energy' }),
-
-  _ib('IB-REI-1', 'Lâmina espiritual sem nome', 'arma', 'Katana', 'reiatsu', 'PD', 'D', 'Espada que ainda não revelou o nome; cresce com o reiatsu do portador.'),
-  _ib('IB-REI-2', 'Arco de partículas espirituais', 'arma', 'Arco', 'reiatsu', 'HT', 'C', 'Arco que junta partículas espirituais do ar em flechas.'),
-  _ib('IB-REI-3', 'Haori de capitão do dojô', 'defesa', 'Haori', 'reiatsu', 'RV', 'C', 'Haori branco com o número do dojô bordado nas costas.'),
-  _ib('IB-REI-4', 'Distintivo de guarda de almas', 'acessorio', 'Distintivo', 'reiatsu', 'IP', 'D', 'Placa de madeira que vibra perto de almas perdidas.'),
-  _ib('IB-REI-5', 'Pílula de recuperação de alma', 'consumivel', 'Pílula', 'reiatsu', 'EI', 'D', 'Pílula que acalma a alma e devolve reiatsu.', { restores: 'energy' }),
-
-  _ib('IB-NEN-1', 'Ioiôs de aço pesado', 'arma', 'Ioiô', 'nen', 'HT', 'D', 'Par de ioiôs de quase vinte quilos; só leve para quem treinou.'),
-  _ib('IB-NEN-2', 'Baralho de cartas afiadas', 'arma', 'Arremesso', 'nen', 'HT', 'E', 'Cartas comuns que cortam como lâmina quando recebem aura.'),
-  _ib('IB-NEN-3', 'Roupa de caçador licenciado', 'defesa', 'Roupa', 'nen', 'RV', 'D', 'Traje de viagem resistente, com bolsos escondidos.'),
-  _ib('IB-NEN-4', 'Licença de caçador', 'acessorio', 'Licença', 'nen', 'IP', 'C', 'Cartão que abre portas, arquivos e leilões fechados.'),
-  _ib('IB-NEN-5', 'Ração de caçador', 'consumivel', 'Comida', 'nen', 'RV', 'E', 'Comida seca para caçadas longas.', { restores: 'hp' }),
-
-  _ib('IB-RES-1', 'Lâmina de aço solar', 'arma', 'Katana', 'respiracao', 'PD', 'C', 'Aço forjado de minério que absorve sol; corta demônios.'),
-  _ib('IB-RES-2', 'Chicote de aço solar', 'arma', 'Chicote', 'respiracao', 'HT', 'C', 'Lâmina flexível que ondula com a respiração do usuário.'),
-  _ib('IB-RES-3', 'Uniforme de caçador de demônios', 'defesa', 'Uniforme', 'respiracao', 'RV', 'D', 'Tecido escuro que resiste a garras fracas.'),
-  _ib('IB-RES-4', 'Amuleto de glicínia', 'acessorio', 'Amuleto', 'respiracao', 'EI', 'D', 'Flor seca de glicínia que afasta criaturas da noite.'),
-  _ib('IB-RES-5', 'Chá de glicínia', 'consumivel', 'Chá', 'respiracao', 'RV', 'D', 'Chá amargo que fecha cortes e acalma o fôlego.', { restores: 'hp' }),
-
-  _ib('IB-KI-1', 'Bastão extensível do templo', 'arma', 'Bastão', 'ki', 'PD', 'D', 'Bastão vermelho que cresce quando recebe ki.'),
-  _ib('IB-KI-2', 'Luvas pesadas de treino', 'arma', 'Luvas', 'ki', 'HT', 'E', 'Luvas com chumbo; cada golpe treina o braço.'),
-  _ib('IB-KI-3', 'Gi com pesos de treino', 'defesa', 'Gi', 'ki', 'RV', 'E', 'Roupa de treino com pesos costurados.'),
-  _ib('IB-KI-4', 'Radar de esferas', 'acessorio', 'Instrumento', 'ki', 'IP', 'C', 'Aparelho que pisca perto de esferas e relíquias de ki.'),
-  _ib('IB-KI-5', 'Feijão dos eremitas', 'consumivel', 'Grão', 'ki', 'RV', 'B', 'Um único grão que fecha feridas e devolve as forças.', { restores: 'hp' }),
-
-  _ib('IB-FER-1', 'Espada colossal de ferro bruto', 'arma', 'Espada Pesada', 'ferro_negro', 'PD', 'C', 'Bloco de ferro afiado; poucos conseguem erguer.'),
-  _ib('IB-FER-2', 'Besta de braço', 'arma', 'Besta', 'ferro_negro', 'HT', 'D', 'Besta pequena que se prende ao antebraço e dispara em sequência.'),
-  _ib('IB-FER-3', 'Armadura de mercenário', 'defesa', 'Armadura', 'ferro_negro', 'RV', 'D', 'Placas de aço remendadas de muitas guerras.'),
-  _ib('IB-FER-4', 'Braço mecânico com canhão', 'acessorio', 'Prótese', 'ferro_negro', 'PD', 'B', 'Prótese de ferro com um canhão curto escondido.'),
-  _ib('IB-FER-5', 'Elixir de pó de fada', 'consumivel', 'Elixir', 'ferro_negro', 'RV', 'C', 'Pó brilhante diluído que fecha ferimentos fundos.', { restores: 'hp' }),
-
-  _ib('IB-ALQ-1', 'Lâmina de prótese transmutada', 'arma', 'Lâmina de braço', 'alquimia', 'PD', 'C', 'A prótese de metal vira lâmina com um círculo riscado.'),
-  _ib('IB-ALQ-2', 'Lança transmutada do chão', 'arma', 'Lança', 'alquimia', 'HT', 'D', 'Lança feita na hora com a pedra do chão; volta a ser chão depois.'),
-  _ib('IB-ALQ-3', 'Casaco vermelho resistente', 'defesa', 'Casaco', 'alquimia', 'RV', 'D', 'Casaco longo de tecido grosso, fácil de reparar com alquimia.'),
-  _ib('IB-ALQ-4', 'Luvas de círculo de transmutação', 'acessorio', 'Luvas', 'alquimia', 'EI', 'C', 'Luvas com o círculo bordado; dispensam desenhar no chão.'),
-  _ib('IB-ALQ-5', 'Kit de reparo de prótese', 'consumivel', 'Kit', 'alquimia', 'RV', 'D', 'Peças e óleo para remendar prótese e corpo depois da luta.', { restores: 'hp' }),
-
-  _ib('IB-MUT-1', 'Garras de liga reforçada', 'arma', 'Garras', 'fator_mutante', 'PD', 'C', 'Lâminas de liga presas ao punho; não cegam fácil.'),
-  _ib('IB-MUT-2', 'Bastão de choque de patrulha', 'arma', 'Bastão', 'fator_mutante', 'HT', 'D', 'Bastão com carga elétrica; derruba sem matar.'),
-  _ib('IB-MUT-3', 'Traje de treino do refúgio', 'defesa', 'Traje', 'fator_mutante', 'RV', 'D', 'Traje justo de tecido que estica junto com o corpo desperto.'),
-  _ib('IB-MUT-4', 'Visor de foco ótico', 'acessorio', 'Visor', 'fator_mutante', 'IP', 'C', 'Visor de quartzo que controla e mira poderes de olhar.'),
-  _ib('IB-MUT-5', 'Soro estabilizador genético', 'consumivel', 'Soro', 'fator_mutante', 'EI', 'C', 'Injeção que acalma o gene desperto e devolve vigor.', { restores: 'energy' }),
-
-  _ib('IB-VIG-1', 'Bumerangue de asa', 'arma', 'Arremesso', 'arsenal_vigilante', 'HT', 'D', 'Lâmina em forma de asa que volta à mão.'),
-  _ib('IB-VIG-2', 'Bastão retrátil de vigilante', 'arma', 'Bastão', 'arsenal_vigilante', 'PD', 'D', 'Bastão de aço que se encaixa no cinto.'),
-  _ib('IB-VIG-3', 'Capa blindada', 'defesa', 'Capa', 'arsenal_vigilante', 'RV', 'C', 'Capa escura com fibra que para lâmina e bala leve.'),
-  _ib('IB-VIG-4', 'Cinto de utilidades', 'acessorio', 'Cinto', 'arsenal_vigilante', 'IP', 'D', 'Cinto com gancho, fumaça, corda e ferramentas.'),
-  _ib('IB-VIG-5', 'Kit tático de primeiros socorros', 'consumivel', 'Kit', 'arsenal_vigilante', 'RV', 'D', 'Bandagens, sutura e analgésico de bolso.', { restores: 'hp' }),
-
-  _ib('IB-MAR-1', 'Sabre de marinheiro', 'arma', 'Sabre', null, 'PD', 'E', 'Lâmina curva padrão de convés.'),
-  _ib('IB-MAR-2', 'Mosquete naval', 'arma', 'Rifle', null, 'HT', 'E', 'Arma longa de bordo, lenta para recarregar.'),
-  _ib('IB-MAR-3', 'Arpão de baleeiro', 'arma', 'Lança', null, 'PD', 'D', 'Arpão de ponta farpada com corda.'),
-  _ib('IB-MAR-4', 'Machado de abordagem', 'arma', 'Machado', null, 'PD', 'E', 'Machado curto para cortar cordame e porta.'),
-  _ib('IB-MAR-5', 'Colete de couro curtido', 'defesa', 'Colete', null, 'RV', 'E', 'Couro grosso de foca, bom contra lâmina leve.'),
-  _ib('IB-MAR-6', 'Escudo de convés', 'defesa', 'Escudo', null, 'RV', 'D', 'Tampa de barril reforçada com aço.'),
-  _ib('IB-MAR-7', 'Luneta de latão', 'acessorio', 'Instrumento', null, 'IP', 'E', 'Luneta de três estágios para ver bandeiras ao longe.'),
-  _ib('IB-MAR-8', 'Bússola de bolso', 'acessorio', 'Instrumento', null, 'IP', 'E', 'Bússola comum; nos Blues, basta.'),
-  _ib('IB-MAR-9', 'Ração de bordo', 'consumivel', 'Comida', null, 'RV', 'E', 'Biscoito duro, peixe seco e limão.', { restores: 'hp' }),
-  _ib('IB-MAR-10', 'Garrafa de rum medicinal', 'consumivel', 'Bebida', null, 'RV', 'E', 'Rum com ervas; limpa corte e esquenta o corpo.', { restores: 'hp' })
-]);
+const ITEM_BASES = Object.freeze(codexColecao('ITEM_BASES').map(b => Object.freeze(b)));
 
 /** Universo de origem de cada sistema (rótulo do códex de itens). */
 function itemOriginLabel(systemId) {
@@ -622,147 +533,11 @@ function gearSheet(item, inst, effect) {
   };
 }
 
-/** Hash estável (FNV-1a) para sorteios determinísticos do catálogo. */
-function _itemHash(str) {
-  let h = 2166136261;
-  const s = String(str || '');
-  for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); }
-  return h >>> 0;
-}
+const CURATED_ICONIC_ITEMS = codexColecao('CURATED_ICONIC_ITEMS');
 
-/**
- * Ilha onde o item costuma aparecer: uma ilha cuja faixa de região comporta o rank,
- * de preferência da tradição do item. Determinística pelo id.
- */
-function _itemHomeIsland(item, islands) {
-  const fits = islands.filter(isl => {
-    const r = (typeof regionRankRange === 'function') ? regionRankRange(isl) : { min: 'E', max: 'SSS' };
-    const i = RANK_TIERS.indexOf(item.tier);
-    return i >= RANK_TIERS.indexOf(r.min) && i <= RANK_TIERS.indexOf(r.max) && r.region !== 'Inferno';
-  });
-  const pool = item.system ? fits.filter(isl => isl.tradition === item.system) : [];
-  const list = pool.length ? pool : (fits.length ? fits : islands);
-  return list[_itemHash(item.id) % list.length];
-}
-
-/** Como o item é obtido, pelo rank (os curados guardam o próprio). */
-function _itemMethodForRank(rank) {
-  const i = RANK_TIERS.indexOf(rank);
-  if (i <= 2) return 'À venda por mercador';
-  if (i <= 4) return 'Mercado Negro (rara)';
-  return 'Lendária escondida';
-}
-
-/** Campos de combate de um item (passos, durabilidade, estágio mínimo, consumo). */
-function itemCombatFields(slot, axis, rank, restores) {
-  const fields = {
-    slot,
-    axis,
-    power: slot === 'arma' ? ITEM_TUNING.weaponPowerByRank[rank] : 0,
-    armor: slot === 'defesa' ? ITEM_TUNING.armorByRank[rank] : 0,
-    steps: slot === 'acessorio' ? ITEM_TUNING.stepsByRank[rank] : 0,
-    maxDurability: slot === 'consumivel' ? 0 : ITEM_TUNING.durabilityByRank[rank],
-    minStage: ITEM_TUNING.minStageByRank[rank]
-  };
-  if (slot === 'consumivel') {
-    fields.restores = restores || 'hp';
-    fields.amount = restores === 'energy' ? ITEM_TUNING.energyByRank[rank] : ITEM_TUNING.hpByRank[rank];
-  }
-  return fields;
-}
-
-/** Descrição curta do efeito de um item (códex e loja), pela mesma regra do motor. */
-function itemEffectText(slot, axis, rank, restores) {
-  if (slot === 'consumivel') return `devolve ${(restores === 'energy' ? ITEM_TUNING.energyByRank : ITEM_TUNING.hpByRank)[rank]} de ${restores === 'energy' ? 'energia' : 'vida'}`;
-  const stage = `pede estágio ${ITEM_TUNING.minStageByRank[rank]}`;
-  if (slot === 'arma') return `+${ITEM_TUNING.weaponPowerByRank[rank]} de dano físico (${axis === 'HT' ? 'à distância' : 'corpo a corpo'}); ${stage}`;
-  if (slot === 'defesa') return `armadura ${ITEM_TUNING.armorByRank[rank]} (corta ${Math.round(100 * ITEM_TUNING.armorByRank[rank] / (ITEM_TUNING.armorK + ITEM_TUNING.armorByRank[rank]))}% do dano físico); ${stage}`;
-  return `+${ITEM_TUNING.stepsByRank[rank]} no eixo ${axis}; ${stage}`;
-}
-
-const CURATED_ICONIC_ITEMS = [
-  { name: 'Katana Kusanagi (Lâmina Shinobi)', slot: 'arma', axis: 'PD', system: 'chakra', kind: 'Espada', tier: 'SS', origin: 'Anime (Shinobi)', method: 'Com dono / personagem', owner: 'Sasuke Uchiha', bg: 'Lâmina fina e extremamente resistente, capaz de canalizar relâmpago sem perder o fio; acompanha seu portador original desde a juventude.' },
-  { name: 'Katana das Trevas', slot: 'arma', axis: 'PD', system: 'mana', kind: 'Espada', tier: 'SS', origin: 'Anime (Grimório)', method: 'Com dono / personagem', owner: 'Yami Sukehiro', bg: 'Espada simples reforçada constantemente por magia das trevas; conhecida por cortar até distâncias consideradas impossíveis.' },
-  { name: 'Martelo do Trovão (Mjölnir-Inspirado)', slot: 'arma', axis: 'PD', system: 'fator_mutante', kind: 'Martelo', tier: 'SSS', origin: 'Marvel', method: 'Lendária escondida', owner: 'Sem dono (escondido)', bg: 'Forjado em metal estelar raro e cercado por lendas de dignidade; rumores indicam que repousa em uma ilha tempestuosa.' },
-  { name: 'Escudo Redondo de Vibranium', slot: 'defesa', axis: 'RV', system: 'fator_mutante', kind: 'Escudo', tier: 'SS', origin: 'Marvel', method: 'Recompensa heroica', owner: 'Governo / Ilha Livre', bg: 'Disco quase indestrutível que absorve impacto e ricocheteia com precisão; concedido apenas a quem salva um país de tirania.' },
-  { name: 'Batarangue de Aço Negro (Lote)', slot: 'arma', axis: 'HT', system: 'arsenal_vigilante', kind: 'Adaga / Arremesso', tier: 'A', origin: 'DC', method: 'Mercado Negro (rara)', owner: 'Sem dono (lote raro)', bg: 'Lâminas equilibradas em formato de asa, forjadas para silêncio e desarme sem letalidade desnecessária.' },
-  { name: 'Laço Dourado da Verdade', slot: 'acessorio', axis: 'IP', system: 'arsenal_vigilante', kind: 'Corrente / Laço', tier: 'SS', origin: 'DC', method: 'Depende de evento', owner: 'Guardiões de Ilha Antiga', bg: 'Corda metálica dourada inquebrável que vibra quando quem a segura enfrenta uma mentira direta.' },
-  { name: 'Espada Grande de Ferro (Guts-Inspirada)', slot: 'arma', axis: 'PD', system: 'ferro_negro', kind: 'Espada Pesada', tier: 'SS', origin: 'Anime', method: 'Lendária escondida', owner: 'Forja Abandonada', bg: 'Bloco colossal de ferro temperado para derrubar até feras blindadas; poucos conseguem erguê-la com uma mão.' },
-  { name: 'Katana Enma (Tributo)', slot: 'arma', axis: 'PD', system: 'haki', kind: 'Katana', tier: 'SS', origin: 'One Piece', method: 'Recompensa heroica', owner: 'Família de Samurai', bg: 'Lâmina exigente que drena a energia de quem a empunha até provar controle total em combate.' },
-  { name: 'Machado Storm-Forjado', slot: 'arma', axis: 'PD', system: 'fator_mutante', kind: 'Machado', tier: 'SSS', origin: 'Marvel', method: 'Rumor', owner: 'Não confirmado', bg: 'Apenas relatos fragmentados falam de um machado capaz de abrir tempestades ao cortar o ar.' },
-  { name: 'Manopla Protótipo Arcana (ÚNICA 1/1)', slot: 'arma', axis: 'PD', system: 'alquimia', kind: 'Manopla', tier: 'A', origin: 'LoL / Original', method: 'Depende de evento (exclusiva)', owner: 'Sem dono · Criadora: Mina Forja-Fina', bg: 'Protótipo de manopla de energia de uma inventora errante. Quem a conquistar vira alvo de interesse do Governo Mundial.' },
-  { name: 'Chinelo Dourado da Justiça (MEME)', slot: 'arma', axis: 'HT', system: null, kind: 'Item Meme', tier: 'E', origin: 'Meme / One Piece', method: 'Prêmio de competição (blackjack)', owner: 'Taverna do Cais', bg: 'Calçado comum de borracha pesada famoso por ter derrubado um valentão de taverna em um arremesso improvável durante uma aposta.' },
-  { name: 'Panela de Ferro Indestrutível (MEME)', slot: 'defesa', axis: 'RV', system: null, kind: 'Item Meme', tier: 'C', origin: 'Meme / Anime', method: 'À venda por mercador', owner: 'Feira Portuária', bg: 'Usada originalmente para ensopado de peixe, acabou salvando um cozinheiro de três disparos de pistola sem sequer amassar.' },
-  { name: 'Espada de Papelão Sagrado (MEME)', slot: 'arma', axis: 'PD', system: null, kind: 'Item Meme', tier: 'E', origin: 'Meme', method: 'Prêmio de competição (torneio)', owner: 'Circo Itinerante', bg: 'Troféu irônico entregue ao vencedor de um torneio de blefes; não corta nada, mas arranca risadas até de marinheiros tensos.' }
-];
-
-/**
- * Catálogo de itens do jogo: os curados (com dono, lenda ou evento) e as bases dos 12 sistemas
- * em quatro graus de feitura. Cada item nasce com rank, preço na faixa do rank, eixo de combate,
- * durabilidade e uma ilha onde costuma aparecer, dentro da faixa da região.
- * @returns {object[]}
- */
-function generateItemsCatalog() {
-  const islands = (typeof ALL_ISLANDS !== 'undefined' && ALL_ISLANDS.length) ? ALL_ISLANDS : [{ code: 'EB-001', name: 'Ilha Inicial', sea: 'East Blue', region: 'East Blue', tier: 'E' }];
-  const list = [];
-  CURATED_ICONIC_ITEMS.forEach((it, idx) => {
-    const item = {
-      id: `IT-${String(idx + 1).padStart(4, '0')}`,
-      name: it.name,
-      kind: it.kind,
-      tier: it.tier,
-      price: clampPriceToRank('item', it.tier, it.price),
-      origin: it.origin,
-      method: it.method,
-      owner: it.owner,
-      system: it.system || null,
-      curated: true,
-      properties: `${it.kind} de rank ${it.tier}: ${itemEffectText(it.slot, it.axis, it.tier, it.restores)}.`,
-      background: it.bg,
-      isMeme: it.kind === 'Item Meme',
-      entityKind: 'item'
-    };
-    Object.assign(item, itemCombatFields(it.slot, it.axis, it.tier));
-    const isl = _itemHomeIsland(item, islands);
-    item.islandCode = isl.code;
-    item.islandName = isl.name;
-    list.push(item);
-  });
-  ITEM_BASES.forEach(base => {
-    ITEM_GRADES.forEach(grade => {
-      const rank = RANK_TIERS[Math.min(RANK_TIERS.length - 1, RANK_TIERS.indexOf(base.baseRank) + grade.shift)];
-      const id = `IT-${base.id.slice(3)}-${grade.id.slice(0, 3).toUpperCase()}`;
-      const item = {
-        id,
-        baseId: base.id,
-        grade: grade.id,
-        name: `${base.name} (${grade.label})`,
-        kind: base.kind,
-        tier: rank,
-        price: priceInRankBand('item', rank, (_itemHash(id) % 100) / 100),
-        origin: itemOriginLabel(base.system),
-        method: _itemMethodForRank(rank),
-        owner: 'Sem dono',
-        system: base.system,
-        curated: false,
-        properties: `${base.kind} de rank ${rank}: ${itemEffectText(base.slot, base.axis, rank, base.restores)}.`,
-        background: base.note,
-        isMeme: false,
-        entityKind: 'item'
-      };
-      Object.assign(item, itemCombatFields(base.slot, base.axis, rank, base.restores));
-      const isl = _itemHomeIsland(item, islands);
-      item.islandCode = isl.code;
-      item.islandName = isl.name;
-      list.push(item);
-    });
-  });
-  return list;
-}
-
-let ITEMS_CATALOG = [];
-/** Monta o catálogo de itens na primeira leitura e devolve sempre a mesma lista. */
-function ensureItemsCatalog() { if (!ITEMS_CATALOG.length) ITEMS_CATALOG = generateItemsCatalog(); return ITEMS_CATALOG; }
+let ITEMS_CATALOG = codexColecao('ITEMS_CATALOG');
+/** Catálogo de itens (vem do códex único) — sempre a mesma lista. */
+function ensureItemsCatalog() { return ITEMS_CATALOG; }
 /** Item do catálogo pelo id (IT-xxxx). */
 function findCatalogItem(itemId) { return ensureItemsCatalog().find(i => i.id === itemId) || null; }
 /**
@@ -790,48 +565,7 @@ function itemsCatalogIntegrity() {
   return { ok: problems.length === 0, count: list.length, expected, problems: problems.slice(0, 12) };
 }
 
-const FRUITS_CATALOG = [
-  // Canônicas existentes (algumas com usuários originais, outras sem usuário/em evento)
-  { name: 'Hito Hito no Mi, Modelo: Nika (Gomu Gomu)', type: 'Zoan Mítica', tier: 'SSS', origin: 'Canônica', owner: 'Monkey D. Luffy (usuário original)', status: 'Com usuário', bmPrice: 5000000000, rarity: 'Quase única (evento raríssimo)' },
-  { name: 'Mera Mera no Mi', type: 'Logia', tier: 'SS', origin: 'Canônica', owner: 'Sem usuário (evento/arco)', status: 'Disponível em arco raro', bmPrice: 2400000000, rarity: 'Extremamente rara' },
-  { name: 'Gura Gura no Mi', type: 'Paramecia', tier: 'SSS', origin: 'Canônica', owner: 'Usuário original (Yonkou)', status: 'Com usuário', bmPrice: 4800000000, rarity: 'Quase única' },
-  { name: 'Ope Ope no Mi', type: 'Paramecia', tier: 'SSS', origin: 'Canônica', owner: 'Trafalgar Law (usuário original)', status: 'Com usuário', bmPrice: 5000000000, rarity: 'Quase única' },
-  { name: 'Yami Yami no Mi', type: 'Logia', tier: 'SSS', origin: 'Canônica', owner: 'Marshall D. Teach (usuário original)', status: 'Com usuário', bmPrice: 4200000000, rarity: 'Quase única' },
-  { name: 'Pika Pika no Mi', type: 'Logia', tier: 'SSS', origin: 'Canônica', owner: 'Kizaru (Almirante)', status: 'Com usuário', bmPrice: 3800000000, rarity: 'Quase única' },
-  { name: 'Magu Magu no Mi', type: 'Logia', tier: 'SSS', origin: 'Canônica', owner: 'Akainu (Almirante)', status: 'Com usuário', bmPrice: 4000000000, rarity: 'Quase única' },
-  { name: 'Hie Hie no Mi', type: 'Logia', tier: 'SS', origin: 'Canônica', owner: 'Kuzan / Aokiji', status: 'Com usuário', bmPrice: 3400000000, rarity: 'Extremamente rara' },
-  { name: 'Goro Goro no Mi', type: 'Logia', tier: 'SS', origin: 'Canônica', owner: 'Enel (usuário original)', status: 'Com usuário', bmPrice: 3500000000, rarity: 'Extremamente rara' },
-  { name: 'Tori Tori no Mi, Modelo: Fênix', type: 'Zoan Mítica', tier: 'SS', origin: 'Canônica', owner: 'Marco (usuário original)', status: 'Com usuário', bmPrice: 3600000000, rarity: 'Quase única' },
-  { name: 'Uo Uo no Mi, Modelo: Seiryu', type: 'Zoan Mítica', tier: 'SSS', origin: 'Canônica', owner: 'Kaido (usuário original)', status: 'Com usuário', bmPrice: 4600000000, rarity: 'Quase única' },
-  { name: 'Mochi Mochi no Mi', type: 'Paramecia Especial', tier: 'SS', origin: 'Canônica', owner: 'Katakuri (usuário original)', status: 'Com usuário', bmPrice: 2600000000, rarity: 'Extremamente rara' },
-  { name: 'Ito Ito no Mi', type: 'Paramecia', tier: 'S', origin: 'Canônica', owner: 'Doflamingo (usuário original)', status: 'Com usuário', bmPrice: 1800000000, rarity: 'Muito rara' },
-  { name: 'Nikyu Nikyu no Mi', type: 'Paramecia', tier: 'SS', origin: 'Canônica', owner: 'Bartholomew Kuma (usuário original)', status: 'Com usuário', bmPrice: 2900000000, rarity: 'Extremamente rara' },
-  { name: 'Suna Suna no Mi', type: 'Logia', tier: 'S', origin: 'Canônica', owner: 'Crocodile (usuário original)', status: 'Com usuário', bmPrice: 1600000000, rarity: 'Muito rara' },
-  { name: 'Moku Moku no Mi', type: 'Logia', tier: 'A', origin: 'Canônica', owner: 'Smoker (Marinha)', status: 'Com usuário', bmPrice: 900000000, rarity: 'Muito rara' },
-  { name: 'Zushi Zushi no Mi', type: 'Paramecia', tier: 'SS', origin: 'Canônica', owner: 'Fujitora (usuário original)', status: 'Com usuário', bmPrice: 3100000000, rarity: 'Extremamente rara' },
-  { name: 'Hana Hana no Mi', type: 'Paramecia', tier: 'A', origin: 'Canônica', owner: 'Nico Robin (usuário original)', status: 'Com usuário', bmPrice: 850000000, rarity: 'Rara' },
-  { name: 'Bara Bara no Mi', type: 'Paramecia', tier: 'B', origin: 'Canônica', owner: 'Buggy (usuário original)', status: 'Com usuário', bmPrice: 350000000, rarity: 'Rara' },
-  { name: 'Bari Bari no Mi', type: 'Paramecia', tier: 'S', origin: 'Canônica', owner: 'Sem usuário (evento/arco)', status: 'Disponível em arco raro', bmPrice: 1500000000, rarity: 'Extremamente rara' },
-  { name: 'Kage Kage no Mi', type: 'Paramecia', tier: 'S', origin: 'Canônica', owner: 'Sem usuário (evento/arco)', status: 'Disponível em arco raro', bmPrice: 1700000000, rarity: 'Extremamente rara' },
-  { name: 'Gasu Gasu no Mi', type: 'Logia', tier: 'S', origin: 'Canônica', owner: 'Sem usuário (evento/arco)', status: 'Disponível em arco raro', bmPrice: 1900000000, rarity: 'Extremamente rara' },
-  { name: 'Soru Soru no Mi', type: 'Paramecia', tier: 'SS', origin: 'Canônica', owner: 'Usuário original (Yonkou)', status: 'Com usuário', bmPrice: 3200000000, rarity: 'Quase única' },
-  { name: 'Yomi Yomi no Mi', type: 'Paramecia', tier: 'A', origin: 'Canônica', owner: 'Brook (usuário original)', status: 'Com usuário', bmPrice: 750000000, rarity: 'Rara' },
-  { name: 'Neko Neko no Mi, Modelo: Leopardo', type: 'Zoan Carnívora', tier: 'S', origin: 'Canônica', owner: 'Rob Lucci (usuário original)', status: 'Com usuário', bmPrice: 1400000000, rarity: 'Muito rara' },
-  { name: 'Suke Suke no Mi', type: 'Paramecia', tier: 'A', origin: 'Canônica', owner: 'Sem usuário (evento/arco)', status: 'Disponível em arco raro', bmPrice: 1100000000, rarity: 'Muito rara' },
-  // Originais classificadas
-  { name: 'Eco Eco no Mi', type: 'Paramecia', tier: 'A', origin: 'Original', owner: 'Sem usuário (evento raríssimo)', status: 'Sem usuário', bmPrice: 780000000, rarity: 'Muito rara' },
-  { name: 'Ferro Ferro no Mi (Oxidação)', type: 'Paramecia', tier: 'B', origin: 'Original', owner: 'Sem usuário (mercado negro raro)', status: 'Sem usuário', bmPrice: 420000000, rarity: 'Rara' },
-  { name: 'Kaze Kaze no Mi (Brisa Cortante)', type: 'Logia', tier: 'SS', origin: 'Original', owner: 'Sem usuário (arco futuro)', status: 'Sem usuário', bmPrice: 2800000000, rarity: 'Quase única' },
-  { name: 'Tatsu Tatsu no Mi, Modelo: Quimera Abissal', type: 'Zoan Mítica', tier: 'SSS', origin: 'Original', owner: 'Sem usuário (evento lendário)', status: 'Sem usuário', bmPrice: 4900000000, rarity: 'Quase única' },
-  { name: 'Kageyama no Mi (Peso de Sombra)', type: 'Paramecia', tier: 'S', origin: 'Original', owner: 'Sem usuário (evento raro)', status: 'Sem usuário', bmPrice: 1350000000, rarity: 'Extremamente rara' },
-  { name: 'Hoshi Hoshi no Mi (Poeira Estelar)', type: 'Logia', tier: 'SS', origin: 'Original', owner: 'Sem usuário (arco no Novo Mundo)', status: 'Sem usuário', bmPrice: 3900000000, rarity: 'Quase única' },
-  { name: 'Inu Inu no Mi, Modelo: Fenrir', type: 'Zoan Mítica', tier: 'SS', origin: 'Original', owner: 'Sem usuário (evento raro)', status: 'Sem usuário', bmPrice: 3300000000, rarity: 'Quase única' },
-  { name: 'Ame Ame no Mi (Chuva de Sal)', type: 'Paramecia', tier: 'C', origin: 'Original', owner: 'Sem usuário (evento raro)', status: 'Sem usuário', bmPrice: 260000000, rarity: 'Rara' },
-  { name: 'Kori no Mi (Geada Fina)', type: 'Paramecia', tier: 'B', origin: 'Original', owner: 'Sem usuário (evento raro)', status: 'Sem usuário', bmPrice: 480000000, rarity: 'Rara' },
-  { name: 'Jiki-Ryu no Mi (Escama Magnética)', type: 'Zoan Ancestral', tier: 'S', origin: 'Original', owner: 'Sem usuário (arco futuro)', status: 'Sem usuário', bmPrice: 1650000000, rarity: 'Extremamente rara' },
-  { name: 'Bakuon no Mi (Pulso Sonoro)', type: 'Paramecia', tier: 'A', origin: 'Original', owner: 'Sem usuário (evento raro)', status: 'Sem usuário', bmPrice: 820000000, rarity: 'Muito rara' },
-  { name: 'Shinku no Mi (Vácuo Curto)', type: 'Paramecia', tier: 'S', origin: 'Original', owner: 'Sem usuário (mercado negro quase incomprável)', status: 'Sem usuário', bmPrice: 2100000000, rarity: 'Extremamente rara' }
-];
+const FRUITS_CATALOG = codexColecao('FRUITS_CATALOG');
 
 /**
  * Regra de cada ação do jogador (Pacote E). A autoridade de regras (03) confere antes de o motor
@@ -942,7 +676,6 @@ function isAtBlackMarket() {
   const isl = state.currentIsland;
   return Boolean(isl && isl.islandType === 'sem_lei');
 }
-
 
 let dossieFilter = { kind: 'Todos', q: '' };
 
@@ -1057,7 +790,6 @@ function hydrateAllProfiles() {
 let dossiePage = 1;
 let dossieOtherPage = 1;
 
-
 /** Os 10 bandos jovens do início, já com a ficha de lore (SUPERNOVA_CREW_LORE). */
 function buildDefaultSupernovaCrews() {
   const crews = buildSupernovaCrewsBase();
@@ -1066,75 +798,8 @@ function buildDefaultSupernovaCrews() {
 }
 
 function buildSupernovaCrewsBase() {
-  return [
-    { id: 'sn-01', name: 'Corsários da Lâmina Cinza', sea: 'East Blue → Grand Line', ship: 'Corte de Prata', motto: 'Quem hesita afunda antes do vento.', hasFruit: false, evolutionStage: 'Estreante (Mesmo Patamar)', progressPct: 18, currentArc: 'Rota de Log Pose Inicial',
-      background: 'Formada por ex-duelistas de um arquipélago fronteiriço, evitam chamar atenção da Marinha enquanto acumulam contratos de escolta e batalhas rápidas.',
-      supernovas: [
-        { name: 'Riven Kael', age: 21, role: 'Capitão / Duelista', bounty: 115000000, style: 'Esgrima dupla de contra-ataque', hasFruit: false },
-        { name: 'Dante Vesper', age: 20, role: 'Imediato / Estrategista', bounty: 98000000, style: 'Armas de fio e leitura tática', hasFruit: false }
-      ],
-      historyLog: [{ day: 1, text: 'Estabelecida no banco separado de Supernovas (sem Akuma no Mi confirmada).' }] },
-    { id: 'sn-02', name: 'Bando do Selo Carmesim', sea: 'West Blue', ship: 'Santuário Flutuante', motto: 'Nenhum muro resiste a um bom pacto.', hasFruit: true, evolutionStage: 'Estreante (Mesmo Patamar)', progressPct: 18, currentArc: 'Disputa por Pergaminho Costeiro',
-      background: 'Oriundos de uma ilha com forte cultura shinobi do mesmo mundo, operam como navegadores discretos e mercenários de elite.',
-      supernovas: [
-        { name: 'Renzo Kuro', age: 22, role: 'Capitão / Shinobi Naval', bounty: 132000000, style: 'Selos rápidos e lâmina curta', hasFruit: false },
-        { name: 'Aya Shinkai', age: 19, role: 'Apoio / Especialista', bounty: 104000000, style: 'Paramecia menor de impacto cinético', hasFruit: true }
-      ],
-      historyLog: [{ day: 1, text: 'Registrada como rival em expansão no West Blue.' }] },
-    { id: 'sn-03', name: 'Matilha de Bronze', sea: 'North Blue', ship: 'Garra do Norte', motto: 'Ferro frio vence discurso quente.', hasFruit: false, evolutionStage: 'Estreante (Mesmo Patamar)', progressPct: 18, currentArc: 'Caçada a Comboio Mercante',
-      background: 'Tripulação de ex-operários de estaleiros militares que roubaram uma fragata de testes e juraram nunca mais servir a nobres.',
-      supernovas: [
-        { name: 'Bram Orlov', age: 24, role: 'Capitão / Lutador Corpo a Corpo', bounty: 128000000, style: 'Boxe de ferro e manobras de convés', hasFruit: false }
-      ],
-      historyLog: [{ day: 1, text: 'Apenas 1 Supernova no bando; foco em engenharia pesada.' }] },
-    { id: 'sn-04', name: 'Filhos do Eclipse', sea: 'South Blue', ship: 'Velas Negras', motto: 'A maré muda para quem lê a sombra.', hasFruit: true, evolutionStage: 'Estreante (Mesmo Patamar)', progressPct: 18, currentArc: 'Rumor de Relíquia Submersa',
-      background: 'Mística e reservada, esta tripulação navega à noite entre recifes perigosos buscando artefatos ligados ao século esquecido.',
-      supernovas: [
-        { name: 'Nyxia Sol', age: 20, role: 'Capitã / Ocultista do Mar', bounty: 145000000, style: 'Paramecia de eco e distorção leve', hasFruit: true },
-        { name: 'Corvo Bell', age: 21, role: 'Atirador de Longo Alcance', bounty: 102000000, style: 'Rifle longo de mira noturna', hasFruit: false }
-      ],
-      historyLog: [{ day: 1, text: 'Avistados duas vezes ao sul da Calm Belt.' }] },
-    { id: 'sn-05', name: 'Galeão dos Sete Nós', sea: 'East Blue → Grand Line', ship: 'Nó de Aço', motto: 'Amarre o caos antes que ele escape.', hasFruit: false, evolutionStage: 'Estreante (Mesmo Patamar)', progressPct: 18, currentArc: 'Recrutamento de Carpinteiro',
-      background: 'Conhecidos pela disciplina incomum para piratas jovens, preferem abordagens organizadas e resgate de prisioneiros por dinheiro.',
-      supernovas: [
-        { name: 'Ciro Valen', age: 23, role: 'Capitão / Oficial Desertor', bounty: 118000000, style: 'Lança naval e comando tático', hasFruit: false }
-      ],
-      historyLog: [{ day: 1, text: 'Sem usuários de Akuma no Mi; destaque em tática.' }] },
-    { id: 'sn-06', name: 'Bruma de Esmeralda', sea: 'West Blue', ship: 'Espelho D’Água', motto: 'Quem não vê o golpe não sobrevive ao eco.', hasFruit: true, evolutionStage: 'Estreante (Mesmo Patamar)', progressPct: 18, currentArc: 'Acordo Quebrado em Porto Neutro',
-      background: 'Tripulação veloz especializada em infiltrações costeiras, espionagem e fuga em neblina densa.',
-      supernovas: [
-        { name: 'Lira Maren', age: 19, role: 'Capitã / Espadachim Ágil', bounty: 124000000, style: 'Florete de corte silencioso', hasFruit: false },
-        { name: 'Vex Hallow', age: 22, role: 'Alquimista / Combatente', bounty: 109000000, style: 'Zoan menor de camuflagem', hasFruit: true }
-      ],
-      historyLog: [{ day: 1, text: 'Circulação de boatos sobre aliança temporária no West Blue.' }] },
-    { id: 'sn-07', name: 'Fornalha do Sul', sea: 'South Blue', ship: 'Bigorna Ardente', motto: 'Se quebrar, forjamos mais duro.', hasFruit: false, evolutionStage: 'Estreante (Mesmo Patamar)', progressPct: 18, currentArc: 'Roubo de Minério Raro',
-      background: 'Nascida entre ilhas industriais, valoriza armas artesanais e combate físico direto acima de poderes de fruta.',
-      supernovas: [
-        { name: 'Krag Ferreiro', age: 25, role: 'Capitão / Mestre de Martelo', bounty: 138000000, style: 'Combate pesado de impacto', hasFruit: false },
-        { name: 'Tessa Brasa', age: 20, role: 'Artilheira / Engenheira', bounty: 96000000, style: 'Canhões portáteis e munição incendiária', hasFruit: false }
-      ],
-      historyLog: [{ day: 1, text: 'Reconhecidos pelo armamento de convés superior.' }] },
-    { id: 'sn-08', name: 'Coroa Quebrada', sea: 'North Blue', ship: 'Último Trono', motto: 'Ninguém herda o mar; toma-se na força.', hasFruit: true, evolutionStage: 'Estreante (Mesmo Patamar)', progressPct: 18, currentArc: 'Queda de Governador Local',
-      background: 'Reúne jovens rebeldes que romperam com famílias nobres decadentes do North Blue e buscam derrubar oligarquias portuárias.',
-      supernovas: [
-        { name: 'Alec Draven', age: 21, role: 'Capitão / Guerreiro', bounty: 151000000, style: 'Sabre pesado e investida', hasFruit: true }
-      ],
-      historyLog: [{ day: 1, text: 'Marcados pela Marinha como agitadores regionais.' }] },
-    { id: 'sn-09', name: 'Sereias da Fenda', sea: 'Grand Line (Entrada)', ship: 'Canto Partido', motto: 'O fundo guarda mais segredos que o mapa.', hasFruit: false, evolutionStage: 'Estreante (Mesmo Patamar)', progressPct: 18, currentArc: 'Mapeamento de Correntes Ocultas',
-      background: 'Especialistas em mergulho profundo, resgate de naufrágios e travessia por correntes que destroem barcos comuns.',
-      supernovas: [
-        { name: 'Naiara Costa', age: 22, role: 'Capitã / Navegadora-Combatente', bounty: 121000000, style: 'Arpão duplo e agilidade aquática', hasFruit: false },
-        { name: 'Orin Sal', age: 19, role: 'Vigia / Atirador', bounty: 94000000, style: 'Besta de pressão silenciosa', hasFruit: false }
-      ],
-      historyLog: [{ day: 1, text: 'Mantêm mapa próprio de recifes na entrada da Grand Line.' }] },
-    { id: 'sn-10', name: 'Rouxinóis de Pólvora', sea: 'East Blue', ship: 'Faisca Livre', motto: 'Rir alto enquanto a tempestade fecha.', hasFruit: false, evolutionStage: 'Estreante (Mesmo Patamar)', progressPct: 18, currentArc: 'Desafio Contra Pirata Veterano',
-      background: 'Bando barulhento e audacioso que conquistou reputação enfrentando tripulações maiores sem recuar nem usar Akuma no Mi.',
-      supernovas: [
-        { name: 'Juno Faísca', age: 18, role: 'Capitã / Lutadora Acrobática', bounty: 112000000, style: 'Chutes acrobáticos e pólvora tática', hasFruit: false },
-        { name: 'Bento Mirante', age: 20, role: 'Atirador / Sabotador', bounty: 99000000, style: 'Tiros de ricochete e granadas de fumaça', hasFruit: false }
-      ],
-      historyLog: [{ day: 1, text: 'Crescem no mesmo ritmo dos demais Supernovas da Pior Geração.' }] }
-  ];
+  // Cópia nova a cada chamada: o save guarda e muda estes bandos (códex único, coleção SUPERNOVA_CREWS_BASE).
+  return JSON.parse(JSON.stringify(codexColecao('SUPERNOVA_CREWS_BASE')));
 }
 
 /**
@@ -1143,28 +808,7 @@ function buildSupernovaCrewsBase() {
  * que já estão na entrada da Grand Line). Ninguém é da Pior Geração no arco 1.
  * startBounty: recompensa inicial por tripulante; legacyStart: o valor antigo, para migrar saves.
  */
-const SUPERNOVA_CREW_LORE = Object.freeze({
-  'sn-01': { captainRank: 'C', temperamento: 'Duelistas de honra. Não atacam quem não sacou a arma.', agenda: 'Juntar contratos de escolta para pagar a travessia da Grand Line.', pontoFraco: 'Aceita qualquer desafio de duelo, mesmo em desvantagem.', viraAliado: 'O capitão honra um duelo ou um contrato junto com eles.', viraInimigo: 'O capitão ataca pelas costas ou quebra um duelo.',
-    bounties: { 'Riven Kael': [8000000, 115000000], 'Dante Vesper': [5000000, 98000000] } },
-  'sn-02': { captainRank: 'C', temperamento: 'Frios e pontuais. Palavra dada é selo.', agenda: 'Recuperar um pergaminho que um desertor roubou do clã deles.', pontoFraco: 'Cumprem o pacto mesmo quando perdem com ele.', viraAliado: 'Um pacto com o capitão é cumprido dos dois lados.', viraInimigo: 'O capitão quebra um pacto ou vende um pergaminho no mercado negro.',
-    bounties: { 'Renzo Kuro': [9000000, 132000000], 'Aya Shinkai': [6000000, 104000000] } },
-  'sn-03': { captainRank: 'C', temperamento: 'Ex-operários de estaleiro. Ódio a nobre, carinho por pescador.', agenda: 'Atacar comboios de nobres e nunca barco de pesca.', pontoFraco: 'A fragata roubada tem um defeito de projeto que só a Marinha conhece.', viraAliado: 'O capitão enfrenta um nobre junto ou ajuda a consertar a fragata.', viraInimigo: 'O capitão serve um nobre ou entrega um deles à Marinha.',
-    bounties: { 'Bram Orlov': [9500000, 128000000] } },
-  'sn-04': { captainRank: 'C', temperamento: 'Quietos, noturnos, supersticiosos.', agenda: 'Achar relíquias submersas da história apagada.', pontoFraco: 'Uma relíquia amaldiçoada que carregam cobra um preço a cada lua.', viraAliado: 'O capitão divide um achado ou ajuda com a maldição.', viraInimigo: 'O capitão rouba uma relíquia deles.',
-    bounties: { 'Nyxia Sol': [10000000, 145000000], 'Corvo Bell': [4000000, 102000000] } },
-  'sn-05': { captainRank: 'C', temperamento: 'Disciplina de navio de guerra. Pouca graça, muita ordem.', agenda: 'Resgatar presos por dinheiro e, um dia, expor o oficial que o fez desertar.', pontoFraco: 'A Marinha quer Ciro de volta para a corte marcial.', viraAliado: 'O capitão ajuda num resgate ou esconde Ciro de uma patrulha.', viraInimigo: 'O capitão entrega Ciro ou a rota do Galeão à Marinha.',
-    bounties: { 'Ciro Valen': [7000000, 118000000] } },
-  'sn-06': { captainRank: 'C', temperamento: 'Espiões. Vendem informação a quem pagar.', agenda: 'Pagar uma dívida com a Rede do Lacre de Chumbo, feita num porto neutro.', pontoFraco: 'A dívida. Por ela, vendem até amigo.', viraAliado: 'O capitão ajuda a quitar ou limpar a dívida.', viraInimigo: 'O capitão os entrega à Rede.',
-    bounties: { 'Lira Maren': [8500000, 124000000], 'Vex Hallow': [5500000, 109000000] } },
-  'sn-07': { captainRank: 'C', temperamento: 'Brutos e generosos. Respeitam quem trabalha com as mãos.', agenda: 'Roubar minério raro para forjar armas que valham mais que fruta.', pontoFraco: 'Navio pesado e lento; dependem de minério.', viraAliado: 'O capitão troca armas ou serviço de forja com eles.', viraInimigo: 'O capitão humilha a forja deles ou rouba o minério.',
-    bounties: { 'Krag Ferreiro': [9000000, 138000000], 'Tessa Brasa': [3000000, 96000000] } },
-  'sn-08': { captainRank: 'C', temperamento: 'Nobres rebeldes. Discurso alto, coragem de verdade.', agenda: 'Derrubar oligarquias portuárias do North Blue.', pontoFraco: 'A família de Alec quer ele de volta e paga caçador para isso.', viraAliado: 'O capitão derruba um governador corrupto junto.', viraInimigo: 'O capitão protege um nobre contra eles.',
-    bounties: { 'Alec Draven': [10000000, 151000000] } },
-  'sn-09': { captainRank: 'B', temperamento: 'Mergulhadoras. Calmas, práticas, salvam náufrago de qualquer bandeira.', agenda: 'Mapear correntes ocultas e proteger despertos do mar.', pontoFraco: 'São alvo dos caçadores de despertos.', viraAliado: 'O capitão as protege de um caçador.', viraInimigo: 'O capitão vende o mapa de correntes delas.',
-    bounties: { 'Naiara Costa': [10000000, 121000000], 'Orin Sal': [4500000, 94000000] } },
-  'sn-10': { captainRank: 'C', temperamento: 'Barulhentos e audaciosos. Brigam com bando maior por esporte.', agenda: 'Ter o maior cartaz do mar.', pontoFraco: 'O orgulho: caem em armadilha se alguém disser que têm medo.', viraAliado: 'O capitão briga junto contra alguém maior.', viraInimigo: 'O capitão rouba a fama deles numa manchete.',
-    bounties: { 'Juno Faísca': [6000000, 112000000], 'Bento Mirante': [2000000, 99000000] } }
-});
+const SUPERNOVA_CREW_LORE = Object.freeze(Object.fromEntries(codexColecao('SUPERNOVA_CREW_LORE').map(a => [a._k, a._v])));
 
 /**
  * Põe a ficha de lore nos bandos jovens e leva a recompensa à escala do início (uma vez por bando).
@@ -1301,7 +945,6 @@ function applySupernovaLoreClasses(crews) {
   return n;
 }
 
-
 // =========================================================
 // RETRATOS ÚNICOS (SVG DATA URI) + LORE GIGANTE + BATERIA 10 CENAS
 // =========================================================
@@ -1315,8 +958,6 @@ const MASSIVE_WORLD_LORE = {
     { title: 'Culturas Integradas do Mesmo Mundo', text: 'Arquipélagos Shinobi (chakra, selos e clãs antigos), ilhas de Feitiçaria/Jujutsu (maldições e barreiras), reinos de Grimório (magia elemental e anti-magia), territórios Mutantes (fatores biológicos) e portos clássicos de One Piece.' }
   ]
 };
-
-
 
 const ADVENTURE_RULES_33 = [
   { id: 1, title: 'Mundo vivo, sem plot armor', tag: 'trava no código', where: 'publishScene · brief · mundo fora de cena', desc: 'NPCs e facções agem por conta própria, perigo é real, consequência é irreversível e ninguém tem proteção de roteiro — nem a tripulação.' },
@@ -1365,7 +1006,6 @@ const APP_FUNCTIONS_9 = [
   { name: 'Mesa do Mestre e bateria de testes', status: 'em uso', where: 'Mundo / Mesa do Mestre · Conferência', desc: 'Checklist de sessão, memória vetorial híbrida, exportações (.md e .json) e bateria completa automática a cada 10 cenas.' },
   { name: 'Códex — enciclopédia do jogo', status: 'em uso', where: 'Códex · enciclopédia do jogo', desc: 'Biblioteca única da história: personagens, ilhas, itens, poderes, frutas, cenas gravadas e arcos. A máquina mora no Banco.' }
 ];
-
 
 // 1.054 vozes PT-BR (14 Flagship [Narrador Masculino Épico + Jhon Capitão + Hiro + Kitsune + Kokoro + Piper] + 1.040 Perfis Neurais/Acústicos PT-BR)
 
@@ -1511,7 +1151,6 @@ function enrichIslandMetadata(isl) {
   return baseMeta;
 }
 
-
 const PLACE_TEMPLATES_BY_ROLE = [
   { role: 'Porto & Chegada', names: ['Cais das Amarras', 'Píer da Maré Alta', 'Doca do Farol Velho', 'Ancoradouro de Pedra', 'Molhe dos Ventos', 'Cais de Sal e Piche'], danger: 'Baixo',
     bgFn: (m, nm) => `${nm} é a porta de entrada oficial de ${m.name}. O ar mistura salitre, madeira úmida e peixe fresco; carregadores, fiscais e marinheiros observam cada bandeira que cruza a linha do quebra-mar. Há décadas é o primeiro lugar onde boatos vindos do ${m.sea} chegam antes de subir ao centro.` },
@@ -1630,7 +1269,6 @@ function visitNextPlaceOnIsland(m) {
   if (typeof saveState === 'function') saveState();
   return next;
 }
-
 
 let tripSubTab = 'fichas';
 let tripSearchQ = '';
@@ -1806,239 +1444,7 @@ function getAllSheetMembers() {
   return [cap, ...recruited];
 }
 
-
-const _MYTHIC_ZOAN_70 = [
-  ['Ryu Ryu no Mi, Modelo: Dragão das Cinzas','Chamas escuras, escamas de brasa e garras de impacto direto.'],
-  ['Ryu Ryu no Mi, Modelo: Leviatã de Jade','Força colossal e ondas de pressão em combate próximo.'],
-  ['Inu Inu no Mi, Modelo: Fenrir do Abismo','Mordida de geada e saltos predatórios de alta velocidade.'],
-  ['Inu Inu no Mi, Modelo: Anúbis Sombrio','Instinto letal, resistência a venenos e punhos de areia negra.'],
-  ['Inu Inu no Mi, Modelo: Kitsune de Nove Chamas','Evasão acrobática e golpes ígneos encadeados.'],
-  ['Inu Inu no Mi, Modelo: Cérbero de Ferro','Tripla postura de guarda e mordidas que racham aço.'],
-  ['Inu Inu no Mi, Modelo: Raiju Relâmpago','Arrancadas elétricas e reflexos acima do comum.'],
-  ['Inu Inu no Mi, Modelo: Okami Celeste','Corrida sobre ar rarefeito e garras prateadas.'],
-  ['Neko Neko no Mi, Modelo: Bakeneko das Sombras','Passo silencioso, garras ocultas e esquiva em névoa.'],
-  ['Neko Neko no Mi, Modelo: Byakko do Oeste','Investida branca com ondas de vento cortante.'],
-  ['Neko Neko no Mi, Modelo: Quimera Carmesim','Adaptação híbrida com força e cauda chicoteante.'],
-  ['Neko Neko no Mi, Modelo: Esfinge Dourada','Corpo pétreo blindado e pancadas sísmicas.'],
-  ['Neko Neko no Mi, Modelo: Pantera Astral','Saltos silenciosos que deixam rastro luminoso.'],
-  ['Neko Neko no Mi, Modelo: Leão Nemeano','Pele quase impenetrável contra cortes comuns.'],
-  ['Tori Tori no Mi, Modelo: Garuda Tempestade','Asas de vendaval e chutes descendentes violentos.'],
-  ['Tori Tori no Mi, Modelo: Roc da Aurora','Mergulhos aéreos de impacto brutal em área.'],
-  ['Tori Tori no Mi, Modelo: Yatagarasu Solar','Três impulsos de luz ardente no corpo a corpo.'],
-  ['Tori Tori no Mi, Modelo: Simurgh de Obsidiana','Penas metálicas e resistência a toxinas marinhas.'],
-  ['Tori Tori no Mi, Modelo: Thunderbird Azul','Batida de asas que dispara trovões curtos.'],
-  ['Tori Tori no Mi, Modelo: Fênix de Brasas Verdes','Cura lenta com custo alto de stamina e fôlego.'],
-  ['Tori Tori no Mi, Modelo: Hraesvelgr Ártico','Vento gelado em cada chute giratório.'],
-  ['Tori Tori no Mi, Modelo: Vermilion Suzaku','Plumas incandescentes para combos aéreos.'],
-  ['Hebi Hebi no Mi, Modelo: Jormungandr','Constrição colossal e escamas quase inquebráveis.'],
-  ['Hebi Hebi no Mi, Modelo: Quetzalcoatl','Combate aéreo fluido com lufadas de ar quente.'],
-  ['Hebi Hebi no Mi, Modelo: Hidra de Âmbar','Regeneração parcial cara e bote múltiplo.'],
-  ['Hebi Hebi no Mi, Modelo: Basilisco de Bronze','Couro metálico e olhar de intimidação pesada.'],
-  ['Hebi Hebi no Mi, Modelo: Orochi da Névoa','Oito posturas rápidas em espaço fechado.'],
-  ['Hebi Hebi no Mi, Modelo: Naga das Marés','Corpo flexível que esmaga armaduras em curta distância.'],
-  ['Uma Uma no Mi, Modelo: Sleipnir','Arrancada instantânea em oito tempos de passo.'],
-  ['Uma Uma no Mi, Modelo: Pégaso de Prata','Impulsos aéreos curtos e coices supersônicos.'],
-  ['Uma Uma no Mi, Modelo: Kirin de Trovão','Passos silenciosos seguidos de impacto elétrico.'],
-  ['Uma Uma no Mi, Modelo: Kelpie do Breu','Força bruta anfíbia com aderência em convés molhado.'],
-  ['Ushi Ushi no Mi, Modelo: Minotauro de Magma','Chifres em brasa e investidas que derrubam muralhas.'],
-  ['Ushi Ushi no Mi, Modelo: Behemoth da Serra','Peso imenso e socos que trincam pedra.'],
-  ['Ushi Ushi no Mi, Modelo: Touro Celestial','Fôlego de ferro para lutas longas em alto mar.'],
-  ['Saru Saru no Mi, Modelo: Sun Wukong de Ouro','Agilidade acrobática extrema e punhos em arco.'],
-  ['Saru Saru no Mi, Modelo: Hanuman do Vento','Saltos colossais e força explosiva nos braços.'],
-  ['Saru Saru no Mi, Modelo: Oni de Cinza','Punho demolidor com calor acumulado na pele.'],
-  ['Saru Saru no Mi, Modelo: Wendigo Glacial','Fome de combate, garras geladas e vigor extremo.'],
-  ['Kuma Kuma no Mi, Modelo: Urso do Eclipse','Abraço esmagador e aura de sombra densa.'],
-  ['Kuma Kuma no Mi, Modelo: Ursa Maior','Impactos estelares pesados em curta distância.'],
-  ['Kuma Kuma no Mi, Modelo: Kodama Guardião','Casca lenhosa viva que absorve pancadas.'],
-  ['Kame Kame no Mi, Modelo: Genbu do Norte','Carapaça lendária e contragolpes de pressão.'],
-  ['Kame Kame no Mi, Modelo: Aspidochelone','Resistência massiva e peso de fortaleza flutuante.'],
-  ['Kame Kame no Mi, Modelo: Tartaruga de Basalto','Defesa de rocha vulcânica contra tiros e cortes.'],
-  ['Kumo Kumo no Mi, Modelo: Arachne Carmim','Fios tensos para puxar oponentes ao alcance do soco.'],
-  ['Kumo Kumo no Mi, Modelo: Jorogumo Noturna','Armadilhas discretas e ataques de emboscada.'],
-  ['Mushi Mushi no Mi, Modelo: Khepri Solar','Força proporcional descomunal e carapaça dourada.'],
-  ['Mushi Mushi no Mi, Modelo: Mantis de Cristal','Lâminas nos antebraços com reflexo instantâneo.'],
-  ['Mushi Mushi no Mi, Modelo: Escorpião de Rubi','Cauda perfurante com toxina paralisante curta.'],
-  ['Hito Hito no Mi, Modelo: Valkíria da Tempestade','Postura marcial elevada e investida com choque.'],
-  ['Hito Hito no Mi, Modelo: Tengu de Ferro','Passos de vento e golpes rápidos de palma aberta.'],
-  ['Hito Hito no Mi, Modelo: Ashura de Seis Punhos','Coordenação múltipla para combos corpo a corpo.'],
-  ['Hito Hito no Mi, Modelo: Gigante de Basalto','Aumento brutal de massa e força de esmagamento.'],
-  ['Hito Hito no Mi, Modelo: Golem de Mercúrio','Corpo maleável pesado que endurece no impacto.'],
-  ['Hito Hito no Mi, Modelo: Yaksha Carmesim','Velocidade feroz e golpes que ignoram guarda fraca.'],
-  ['Hito Hito no Mi, Modelo: Rakshasa de Ébano','Garras retráteis e resistência noturna ampliada.'],
-  ['Hito Hito no Mi, Modelo: Djinn da Areia Quente','Mobilidade giratória e punhos incandescentes.'],
-  ['Hito Hito no Mi, Modelo: Ifrit de Carvão','Calor extremo ao tocar metal ou pele inimiga.'],
-  ['Hito Hito no Mi, Modelo: Shura do Trovão','Ritmo frenético de socos com faíscas curtas.'],
-  ['Zou Zou no Mi, Modelo: Mamute de Rubi','Couro reforçado e pisões sísmicos em área.'],
-  ['Zou Zou no Mi, Modelo: Elefante de Bronze','Tromba de impacto pesado e estabilidade inabalável.'],
-  ['Wani Wani no Mi, Modelo: Sobek Dourado','Mandíbula esmagadora e pele escamada resistente.'],
-  ['Wani Wani no Mi, Modelo: Dragão-Caiman','Bote giratório explosivo em curta distância.'],
-  ['Batto Batto no Mi, Modelo: Camazotz','Voo rasante silencioso e garras noturnas.'],
-  ['Batto Batto no Mi, Modelo: Nosferatu de Cinza','Drenagem mínima de vigor com alto custo de fome.'],
-  ['Same Same no Mi, Modelo: Megalodonte Espectral','Impulso feroz no seco com mordida de pressão.'],
-  ['Ryu Ryu no Mi, Modelo: Wyvern de Aço','Asas cortantes e mergulhos de alta densidade.'],
-  ['Ryu Ryu no Mi, Modelo: Lindworm de Fumaça','Corpo serpentino blindado com névoa abrasadora.'],
-  ['Ryu Ryu no Mi, Modelo: Qilin da Aurora','Passos abençoados que disparam choque concussivo.']
-];
-
-const _MYTHIC_LOGIA_65 = [
-  ['Hoshi Hoshi no Mi (Poeira Estelar) (Mítica Original)','Corpo de poeira cósmica que queima em contato próximo.'],
-  ['Kuroi Kuroi no Mi (Sombra Primordial)','Intangibilidade em penumbra e socos de escuridão fria.'],
-  ['Suigin Suigin no Mi (Mercúrio Vivo)','Metal líquido veloz que endurece no impacto do punho.'],
-  ['Hakkin Hakkin no Mi (Ouro Derretido)','Flui como ouro quente e cristaliza em golpes pesados.'],
-  ['Bishou Bishou no Mi (Aurora Boreal)','Feixes prismáticos gelados com evasão luminosa.'],
-  ['Enji Enji no Mi (Chama Carmesim)','Fogo denso e concentrado sem espalhar fumaça.'],
-  ['Aoi Aoi no Mi (Fogo Azul Fantasma)','Chama fria queimando energia física do alvo.'],
-  ['Shiro Shiro no Mi (Cinza Vulcânica)','Nuvem espessa abrasiva que sufoca em curta distância.'],
-  ['Kaminari-Kuro no Mi (Raio Negro)','Descargas curtas e extremamente densas nos punhos.'],
-  ['Kiri-Hi no Mi (Névoa Fervente)','Vapor sob pressão que escalda e cega brevemente.'],
-  ['Suna-Kin no Mi (Areia Dourada)','Grãos pesados que moldam manoplas e escudos móveis.'],
-  ['Garasu Garasu no Mi (Vidro Líquido)','Estilhaços translúcidos que travam cortes.'],
-  ['Arashi Arashi no Mi (Vendaval Primordial)','Corpo de ar comprimido com socos de vácuo.'],
-  ['Tetsu-Kiri no Mi (Pó de Ferro)','Nuvem magnética que envolve braços como armadura.'],
-  ['Koori-Ao no Mi (Geada Eterna)','Congela articulações ao toque prolongado.'],
-  ['Plasma Plasma no Mi (Plasma Solar)','Energia ionizada instável com altíssimo custo.'],
-  ['Haku Haku no Mi (Chama Branca)','Calor cirúrgico que exige foco absoluto.'],
-  ['Doku-Kiri no Mi (Névoa Tóxica)','Vapor venenoso que exige controle contra aliados.'],
-  ['Sekiyu Sekiyu no Mi (Óleo Negro)','Superfície escorregadia inflamável em combate.'],
-  ['Sango Sango no Mi (Esporos de Coral)','Nuvem calcária que endurece sobre impactos.'],
-  ['Baku-En no Mi (Pólvora Viva)','Faíscas em cascata nos punhos a curta distância.'],
-  ['Niji Niji no Mi (Luz Refratada)','Evasão curta usando desvios ópticos.'],
-  ['Kaze-Hane no Mi (Ciclone Cortante)','Turbulência contínua que desvia projéteis leves.'],
-  ['Mizu-Gin no Mi (Água Mineralizada)','Vapor doce e denso — não imune ao mar salgado.'],
-  ['Kaseki Kaseki no Mi (Pó Fóssil)','Poeira petrificante que trava articulações leves.'],
-  ['Tama Tama no Mi (Ectoplasma)','Chama fantasmagórica que atravessa armaduras comuns.'],
-  ['Gekka Gekka no Mi (Luz Lunar)','Prata etérea mais forte sob o céu noturno.'],
-  ['Nisshoku Nisshoku no Mi (Eclipse)','Breu absoluto por poucos segundos ao custo de fôlego.'],
-  ['Kazan Kazan no Mi (Escória de Magma)','Pedra incandescente líquida de peso brutal.'],
-  ['Suna-Kaze no Mi (Tempestade de Quartzo)','Abrasão fina que desgasta lâminas inimigas.'],
-  ['Denji Denji no Mi (Pulso Magnético)','Arcos de atração curta que puxam alvos ao soco.'],
-  ['Onmyo Onmyo no Mi (Tinta Viva)','Caligrafia fluida que se solidifica em corrente.'],
-  ['Ame Ame no Mi (Mercúrio Doce)','Fluidez pegajosa que retém punhos inimigos.'],
-  ['Kumo-Hi no Mi (Nuvem de Brasas)','Flutua em faíscas incandescentes de curta distância.'],
-  ['Shimo Shimo no Mi (Orvalho Ártico)','Cristais finos que pesam sobre o oponente.'],
-  ['Hekireki Hekireki no Mi (Trovão Seco)','Estalos concussivos diretos sem arco longo.'],
-  ['Zangai Zangai no Mi (Poeira de Obsidiana)','Micro-lâminas vulcanizadas de corte raso.'],
-  ['Kagero Kagero no Mi (Miragem Térmica)','Distorce o ar ao redor reduzindo precisão alheia.'],
-  ['Sabi Sabi no Mi (Ferrugem Viva)','Nuvem oxidante que corrói metal comum.'],
-  ['Koka Koka no Mi (Carvão Vivo)','Braseiro compacto que explode no contato direto.'],
-  ['Raiden Raiden no Mi (Faísca Iônica)','Impulsos elétricos rápidos de curto alcance.'],
-  ['Yuki-Hi no Mi (Neve Ardente)','Flocos que alternam choque térmico rápido.'],
-  ['Sekka Sekka no Mi (Calcário Fluido)','Poeira branca que se solidifica em gesso rígido.'],
-  ['Shion Shion no Mi (Éter Violeta)','Energia rarefeita de alta velocidade evasiva.'],
-  ['Tama-En no Mi (Fogo-Fátuo)','Esferas errantes de chama fria para distração.'],
-  ['Muku Muku no Mi (Algodão-Pólvora)','Fibras leves que estalam ao toque violento.'],
-  ['Gouka Gouka no Mi (Forja Estelar)','Calor de bigorna concentrado nos antebraços.'],
-  ['Hyouryu Hyouryu no Mi (Granizo Negro)','Pedras de gelo denso disparadas do próprio corpo.'],
-  ['Sumi-Hi no Mi (Fuligem Ardente)','Fumaça escura pesada com brasas internas.'],
-  ['Kuro-Suna no Mi (Areia Férrica)','Limagem pesada que amplifica peso dos socos.'],
-  ['Ao-Kiri no Mi (Névoa de Cobalto)','Manto azulado que reduz atrito em esquivas.'],
-  ['Mitsu Mitsu no Mi (Âmbar Líquido)','Resina dourada que endurece prendendo membros.'],
-  ['Giga Giga no Mi (Silício Vivo)','Cintura de areia cristalina ultra-resistente.'],
-  ['Haku-En no Mi (Fumaça de Prata)','Cortina reflexiva que confunde mira inimiga.'],
-  ['Kori-Kaze no Mi (Nevasca Negra)','Vento cortante carregado de cristais escuros.'],
-  ['Ryu-En no Mi (Sopro de Brasa)','Nuvem quente direcional sem chama aberta.'],
-  ['Shinju Shinju no Mi (Pó de Pérola)','Partículas rígidas de alta dureza superficial.'],
-  ['Baku-Kiri no Mi (Gás de Choque)','Bolsões pressurizados que estalam no impacto.'],
-  ['Kuro-Raiden no Mi (Tempestade Seca)','Relâmpagos silenciosos em curta distância.'],
-  ['Netsu Netsu no Mi (Onda de Calor)','Ar superaquecido que deforma a mira inimiga.'],
-  ['Hoshi-Kiri no Mi (Bruma Cósmica)','Neblina brilhante que consome fôlego ao sustentar.'],
-  ['Kuro-En no Mi (Fumaça de Basalto)','Fumaça densa e pesada de forte impacto físico.'],
-  ['Sui-En no Mi (Vapor Carmesim)','Pressão térmica de fornalha nos punhos.'],
-  ['Shinsei Shinsei no Mi (Centelha Nova)','Explosão breve de luz intensa e recuo físico.'],
-  ['Kuro-Kori no Mi (Gelo Abissal)','Gelo extremamente denso e pesado de curta duração.']
-];
-
-const _MYTHIC_PARAMECIA_65 = [
-  ['Ryuusei Ryuusei no Mi (Meteoro)','Acelera o próprio punho como queda orbital curta.'],
-  ['Setsuna Setsuna no Mi (Instante)','Micro-salto temporal de meio segundo com alto custo.'],
-  ['Inryoku Inryoku no Mi (Atração)','Puxa adversários diretamente para o alcance do soco.'],
-  ['Hanryoku Hanryoku no Mi (Repulsão)','Afasta lâminas e dispara ondas de recuo seco.'],
-  ['Kodo Kodo no Mi (Pulso Cardíaco)','Sincroniza ritmo corporal elevando força em picos.'],
-  ['Kyomei Kyomei no Mi (Ressonância)','Multiplica vibração de impacto a cada golpe seguido.'],
-  ['Juuryoku-Kaku no Mi (Núcleo Pesado)','Dobra a gravidade apenas nos próprios punhos.'],
-  ['Kagaku Kagaku no Mi (Reação)','Converte energia cinética em calor nas luvas.'],
-  ['Kikan Kikan no Mi (Mola Primordial)','Comprime articulações e dispara socos elásticos.'],
-  ['Kansei Kansei no Mi (Inércia)','Mantém aceleração mesmo após mudar de direção.'],
-  ['Kurai Kurai no Mi (Peso Absoluto)','Aumenta massa corporal no instante exato do choque.'],
-  ['Mugen-Ho no Mi (Eco de Passo)','Deixa imagem residual curta por fração de segundo.'],
-  ['Shinzo Shinzo no Mi (Batida Sísmica)','Cada pisada forte desestabiliza o chão ao redor.'],
-  ['Ketsui Ketsui no Mi (Determinação)','Ignora dor leve em troca de fadiga acumulada depois.'],
-  ['Jiku Jiku no Mi (Eixo)','Gira o próprio corpo ou o alvo em torno de um ponto fixo.'],
-  ['Haten Haten no Mi (Ruptura)','Concentra impacto para rachar escudos e portas.'],
-  ['Shindo Shindo no Mi (Tremor Curto)','Ondas sísmicas restritas a poucos metros.'],
-  ['Soku Soku no Mi (Aceleração)','Aumenta velocidade gradualmente em linha reta.'],
-  ['Bogu Bogu no Mi (Couraça Viva)','Endurece a pele como ferro fosco ao receber golpe.'],
-  ['Koku Koku no Mi (Marca do Choque)','Deixa ponto de impacto marcado para estourar depois.'],
-  ['Hansei Hansei no Mi (Espelho de Força)','Devolve parte do impacto bloqueado com atraso.'],
-  ['Tetsu-Kaku no Mi (Densidade)','Alterna corpo leve para esquiva e pesado para soco.'],
-  ['Geki Geki no Mi (Impacto Direto)','Anula amortecimento superficial em armaduras leves.'],
-  ['Kuro-Kaku no Mi (Vórtice)','Gira ar curto puxando detritos e inimigos para perto.'],
-  ['Nami Nami no Mi (Maré Corporal)','Flui com o equilíbrio do navio como extensão do corpo.'],
-  ['Kizu Kizu no Mi (Selo de Dor)','Adia sensação de ferimento até o fim do combate.'],
-  ['Bunkai Bunkai no Mi (Divisão)','Separa impactos em duas ondas consecutivas.'],
-  ['Shuchu Shuchu no Mi (Foco Total)','Estreita percepção para leitura limpa de ataques.'],
-  ['Tobi Tobi no Mi (Salto Gravitacional)','Diminui o próprio peso por segundos no salto.'],
-  ['Rensa Rensa no Mi (Correnteza)','Encadeia socos sem perder momento linear.'],
-  ['Kiri-Kaku no Mi (Corte de Pressão)','Ar comprimido nas bordas das mãos e pés.'],
-  ['Soko Soko no Mi (Ancoragem)','Fixa os pés no convés mesmo sob tempestade.'],
-  ['Mato Mato-Kuro no Mi (Alvo Fechado)','Garante trajetória reta em arremesso curto.'],
-  ['Katsuryoku no Mi (Vigor)','Reaproveita fôlego residual em trocas longas.'],
-  ['Ondo Ondo no Mi (Gradiente)','Alterna mãos frias e quentes criando choque térmico.'],
-  ['Kaku Kaku no Mi (Ângulo Reto)','Torce direção de um golpe no último instante.'],
-  ['Yugami Yugami no Mi (Distorção)','Curva brevemente trajetória de projétil leve.'],
-  ['Hori Hori no Mi (Escavação)','Fura madeira e rocha macia com os punhos.'],
-  ['Chikara Chikara no Mi (Empuxo)','Aumenta alavanca muscular por um único movimento.'],
-  ['Tama-Kaku no Mi (Esfera de Ar)','Bolsão invisível que explode no contato direto.'],
-  ['Kotei Kotei no Mi (Trava Física)','Trava objeto tocado no lugar por poucos segundos.'],
-  ['Kage-Kaku no Mi (Sombra Sólida)','Materializa silhueta escura por instante curto.'],
-  ['Nobi Nobi no Mi (Alcance)','Alonga ligeiramente braços e pernas em ataques.'],
-  ['Hibiki Hibiki no Mi (Eco Sonoro)','Estalo acústico que desorienta audição próxima.'],
-  ['Zentai Zentai no Mi (Simetria)','Espelha movimento do braço esquerdo no direito.'],
-  ['Kyori Kyori no Mi (Distância)','Encurta visualmente o espaço entre dois passos.'],
-  ['Sora-Kaku no Mi (Degrau Aéreo)','Cria superfície sólida invisível sob cada pé.'],
-  ['Fudo Fudo no Mi (Imobilidade)','Resiste a empurrões e recuos com base firme.'],
-  ['Kowai Kowai no Mi (Presença)','Intimidação física pura sem Haki do Rei real.'],
-  ['Genzai Genzai no Mi (Marcação)','Grava posição atual e retorna um passo curto.'],
-  ['Tekko Tekko no Mi (Manopla Natural)','Reveste punhos com placas metálicas naturais.'],
-  ['Rikishi Rikishi no Mi (Sumô)','Multiplica firmeza de quadril e arremesso curto.'],
-  ['Kakudo Kakudo no Mi (Ricochete)','Faz um golpe rebatido ganhar ângulo surpresa.'],
-  ['Meido Meido no Mi (Pêndulo)','Balanço rítmico que dobra força a cada retorno.'],
-  ['Suigai Suigai no Mi (Pressão Marinha)','Reproduz sensação de fundo do mar no soco.'],
-  ['Shinki Shinki no Mi (Fio de Tensão)','Gera tensão elástica invisível entre as mãos.'],
-  ['Baku-Kaku no Mi (Detonação Seca)','Estalo concussivo sem chama na ponta dos dedos.'],
-  ['Kyo Kyo no Mi (Cavidade)','Absorve impacto leve em vácuo no peito/ombro.'],
-  ['Kiseki Kiseki no Mi (Triunfo)','Último golpe antes da exaustão ganha peso extra.'],
-  ['Raku Raku no Mi (Alívio)','Retira peso de cargas e armas aliadas por tempo curto.'],
-  ['Kuro-Maku no Mi (Cortina)','Escurece um metro ao redor do corpo por instante.'],
-  ['Kenshi-Kaku no Mi (Palma-Lâmina)','Afia o ar ao longo do antebraço em golpes retos.'],
-  ['Suihei Suihei no Mi (Equilíbrio)','Mantém centro de gravidade perfeito no mar agitado.'],
-  ['Genki Genki no Mi (Chama Interior)','Converte calor corporal em explosão de corrida.'],
-  ['Shinden Shinden no Mi (Fenda)','Abre trincas curtas em pisos e cascos inimigos.']
-];
-
-const MYTHIC_FRUITS_200 = [
-  ..._MYTHIC_ZOAN_70.map(([name, d], i) => ({
-    name, type: 'Zoan Mítica', rarity: 'Mítica', tier: i < 10 ? 'SS' : (i < 35 ? 'S+' : 'S'),
-    origin: 'Original', user: 'Sem usuário', meleeFriendly: true,
-    price: 1500000000 + (i * 95000000),
-    desc: `${d} Custo: exaustão física alta e limite contra água do mar/Kairoseki.`
-  })),
-  ..._MYTHIC_LOGIA_65.map(([name, d], i) => ({
-    name, type: 'Logia Mítica', rarity: 'Mítica', tier: i < 10 ? 'SS' : (i < 32 ? 'S+' : 'S'),
-    origin: 'Original', user: 'Sem usuário', meleeFriendly: true,
-    price: 1800000000 + (i * 105000000),
-    desc: `${d} Custo: consumo severo de fôlego e vulnerável a Haki/Kairoseki.`
-  })),
-  ..._MYTHIC_PARAMECIA_65.map(([name, d], i) => ({
-    name, type: 'Paramecia Mítica', rarity: 'Mítica', tier: i < 10 ? 'SS' : (i < 32 ? 'S+' : 'S'),
-    origin: 'Original', user: 'Sem usuário', meleeFriendly: true,
-    price: 1200000000 + (i * 90000000),
-    desc: `${d} Custo: desgaste muscular proporcional e tempo de recarga real.`
-  }))
-];
-
-
-
+const MYTHIC_FRUITS_200 = FRUITS_CATALOG.slice(38, 238);
 
 function ensureMythicFruits200() {
   if (typeof FRUITS_CATALOG !== 'undefined') {
@@ -2061,490 +1467,25 @@ function ensureMythicFruits200() {
   }
 }
 
-
 // =========================================================
 // CATÁLOGO EXPANDIDO: 140+ AKUMA NO MI CANÔNICAS DE ONE PIECE
 // =========================================================
-const CANON_FRUITS_140 = [
-  // --- PARAMECIA CANÔNICAS ---
-  ['Gomu Gomu no Mi (Hito Hito: Nika)','Zoan Mítica','Monkey D. Luffy','Corpo elástico e despertar lendário da libertação.'],
-  ['Bara Bara no Mi (Divisão)','Paramecia','Buggy','Divide o corpo em pedaços imunes a cortes.'],
-  ['Sube Sube no Mi (Liso)','Paramecia','Alvida','Pele extremamente escorregadia que desvia golpes.'],
-  ['Bomu Bomu no Mi (Bomba)','Paramecia','Mr. 5','Qualquer parte do corpo se torna explosiva.'],
-  ['Kilo Kilo no Mi (Quilo)','Paramecia','Miss Valentine','Altera o próprio peso de 1 kg até 10.000 kg.'],
-  ['Hana Hana no Mi (Flor)','Paramecia','Nico Robin','Faz partes do corpo brotarem em superfícies à vista.'],
-  ['Doru Doru no Mi (Cera)','Paramecia','Mr. 3 (Galdino)','Cria cera tão dura quanto aço quando seca.'],
-  ['Baku Baku no Mi (Mastigação)','Paramecia','Wapol','Come qualquer material e funde ao corpo.'],
-  ['Mane Mane no Mi (Imitação)','Paramecia','Bentham (Mr. 2)','Copia aparência e voz de quem tocar no rosto.'],
-  ['Supa Supa no Mi (Lâmina)','Paramecia','Daz Bonez (Mr. 1)','Transforma o corpo em lâminas de aço.'],
-  ['Toge Toge no Mi (Espinho)','Paramecia','Zala (Miss Doublefinger)','Cria espinhos rígidos em qualquer parte do corpo.'],
-  ['Ori Ori no Mi (Jaula)','Paramecia','Hina','Prende oponentes em algemas e barras de ferro.'],
-  ['Bane Bane no Mi (Mola)','Paramecia','Bellamy','Transforma membros em molas de alta propulsão.'],
-  ['Noro Noro no Mi (Lentidão)','Paramecia','Foxy','Feixe que deixa alvos lentos por 30 segundos.'],
-  ['Doa Doa no Mi (Porta)','Paramecia','Blueno','Cria portas em qualquer superfície ou no ar.'],
-  ['Awa Awa no Mi (Bolha)','Paramecia','Kalifa','Sabão que limpa força física e escorrega golpes.'],
-  ['Beri Beri no Mi (Baga)','Paramecia','Very Good','Separa o corpo em esferas flutuantes.'],
-  ['Sabi Sabi no Mi (Ferrugem)','Paramecia','Shu','Enferruja metais e armas ao toque.'],
-  ['Shari Shari no Mi (Roda)','Paramecia','Sharinguru','Transforma membros em rodas giratórias.'],
-  ['Yomi Yomi no Mi (Ressurreição)','Paramecia','Brook','Segunda vida e poder sobre o frio do submundo.'],
-  ['Kage Kage no Mi (Sombra)','Paramecia','Gecko Moria','Corta, rouba e manipula sombras como servos.'],
-  ['Horo Horo no Mi (Fantasma)','Paramecia','Perona','Fantasmas negativos que drenam vontade de lutar.'],
-  ['Suke Suke no Mi (Invisibilidade)','Paramecia','Shiryu','Torna o usuário e o que toca invisíveis.'],
-  ['Nikyu Nikyu no Mi (Pata)','Paramecia','Bartholomew Kuma','Repele qualquer coisa: golpes, ar e até dor.'],
-  ['Ope Ope no Mi (Operação)','Paramecia','Trafalgar D. Water Law','Cria sala de controle espacial e troca cirúrgica.'],
-  ['Jiki Jiki no Mi (Magnetismo)','Paramecia','Eustass Kid','Atrai e repele grandes massas metálicas.'],
-  ['Doku Doku no Mi (Veneno)','Paramecia','Magellan','Produz e suporta venenos mortais variados.'],
-  ['Horu Horu no Mi (Hormônio)','Paramecia','Emporio Ivankov','Manipula hormônios para cura, força e transformação.'],
-  ['Choki Choki no Mi (Tesoura)','Paramecia','Inazuma','Transforma mãos em tesouras capazes de cortar pedra.'],
-  ['Gura Gura no Mi (Tremor)','Paramecia','Barba Negra / Barba Branca','Cria ondas sísmicas capazes de abalar ilhas e mares.'],
-  ['Fuwa Fuwa no Mi (Flutuação)','Paramecia','Shiki','Faz objetos não-vivos tocados levitarem.'],
-  ['Woshu Woshu no Mi (Lavagem)','Paramecia','Tsuru','Lava e estende pessoas e corações como roupa.'],
-  ['Mato Mato no Mi (Alvo)','Paramecia','Vander Decken IX','Arremessos perseguem automaticamente alvos tocados.'],
-  ['Fuku Fuku no Mi (Roupa)','Paramecia','Kin’emon','Cria disfarces e vestimentas a partir de folhas/pedras.'],
-  ['Hobi Hobi no Mi (Brinquedo)','Paramecia','Sugar','Transforma tocados em brinquedos esquecidos por todos.'],
-  ['Bari Bari no Mi (Barreira)','Paramecia','Bartolomeo','Gera barreiras invisíveis quase indestrutíveis.'],
-  ['Nui Nui no Mi (Costura)','Paramecia','Leo','Costura e descostura qualquer objeto ou solo.'],
-  ['Giro Giro no Mi (Visão)','Paramecia','Viola','Visão em raio-X e alcance de milhares de quilômetros.'],
-  ['Ato Ato no Mi (Arte)','Paramecia','Giolla','Transforma alvos e cenários em arte abstrata.'],
-  ['Jake Jake no Mi (Jaqueta)','Paramecia','Kelly Funk','Vira jaqueta para controlar quem o vestir.'],
-  ['Pamu Pamu no Mi (Ruptura)','Paramecia','Gladius','Infla e detona partes do corpo ou objetos inorgânicos.'],
-  ['Sui Sui no Mi (Nado)','Paramecia','Senor Pink','Permite nadar em solo sólido e paredes.'],
-  ['Hira Hira no Mi (Bandeira)','Paramecia','Diamante','Faz sólidos e aço tremularem como tecido.'],
-  ['Ishi Ishi no Mi (Pedra)','Paramecia','Pica','Funde e molda grandes massas de pedra e rocha.'],
-  ['Beta Beta no Mi (Muco)','Paramecia','Trebol','Cria muco pegajoso e altamente inflamável.'],
-  ['Ton Ton no Mi (Tonelada)','Paramecia','Machvise','Aumenta o peso até milhares de toneladas.'],
-  ['Chiyu Chiyu no Mi (Cura)','Paramecia','Mansherry','Lágrimas curam qualquer ferimento físico.'],
-  ['Ito Ito no Mi (Fio)','Paramecia','Donquixote Doflamingo','Controla fios cortantes, clones e marionetes.'],
-  ['Zushi Zushi no Mi (Gravidade)','Paramecia','Issho (Fujitora)','Invoca gravidade esmagadora e meteoros.'],
-  ['Soru Soru no Mi (Alma)','Paramecia','Charlotte Linlin (Big Mom)','Manipula expectativa de vida e cria Homies.'],
-  ['Mochi Mochi no Mi (Mochi)','Paramecia','Charlotte Katakuri','Paramecia especial maleável como Logia.'],
-  ['Pero Pero no Mi (Doce)','Paramecia','Charlotte Perospero','Produz e molda caramelo endurecido.'],
-  ['Bisu Bisu no Mi (Biscoito)','Paramecia','Charlotte Cracker','Cria exércitos de armaduras de biscoito.'],
-  ['Netsu Netsu no Mi (Calor)','Paramecia','Charlotte Oven','Irradia calor extremo pelo corpo e armas.'],
-  ['Buku Buku no Mi (Livro)','Paramecia','Charlotte Mont-d’Or','Aprisiona pessoas dentro de mundos de livros.'],
-  ['Kuri Kuri no Mi (Creme)','Paramecia','Charlotte Opera','Produz creme quente e doce.'],
-  ['Mira Mira no Mi (Espelho)','Paramecia','Charlotte Brûlée','Cria portais e reflexos usando espelhos.'],
-  ['Shibo Shibo no Mi (Espremer)','Paramecia','Charlotte Smoothie','Torce líquido e vigor de pessoas e objetos.'],
-  ['Memo Memo no Mi (Memória)','Paramecia','Charlotte Pudding','Edita memórias humanas em tiras de filme.'],
-  ['Gocha Gocha no Mi (Mistura)','Paramecia','Charlotte Newshi','Funde vários corpos em um só.'],
-  ['Oshi Oshi no Mi (Empurrão)','Paramecia','Morley','Moldura o solo como argila subterrânea.'],
-  ['Kobu Kobu no Mi (Incentivo)','Paramecia','Belo Betty','Desperta coragem e força latente em aliados.'],
-  ['Juku Juku no Mi (Maturação)','Paramecia','Shinobu','Envelhece e apodrece matéria rapidamente.'],
-  ['Kibi Kibi no Mi (Bolinho)','Paramecia','Tama','Dangos que domam animais e SMILEs.'],
-  ['Toki Toki no Mi (Tempo)','Paramecia','Kozuki Toki','Envia pessoas e a si mesma para o futuro.'],
-  ['Fude Fude no Mi (Pincel)','Paramecia','Kurozumi Kanjuro','Dá vida temporária a desenhos feitos à tinta.'],
-  ['Mane Mane no Mi (Barreira - Semelhante)','Paramecia','Kurozumi Semimaru','Referência histórica de proteção em Wano.'],
-  ['Kuku Kuku no Mi (Cozinha)','Paramecia','Streusen','Transforma objetos em comida sem alto valor nutritivo.'],
-  ['Shiro Shiro no Mi (Castelo)','Paramecia','Capone Bege','Transforma o interior do corpo em fortaleza.'],
-  ['Riki Riki no Mi (Força)','Paramecia','Jesus Burgess','Força física colossal para erguer montanhas.'],
-  ['Wapu Wapu no Mi (Teleporte)','Paramecia','Van Augur','Teleporta a si e aliados instantaneamente.'],
-  ['Shiku Shiku no Mi (Doença)','Paramecia','Doc Q','Espalha doenças temporárias em área.'],
-  ['Nomi Nomi no Mi (Cérebro)','Paramecia','Dr. Vegapunk','Expande capacidade de armazenamento mental sem limite.'],
-  ['Toshi Toshi no Mi (Idade)','Paramecia','Jewelry Bonney','Altera a própria idade e a de outros temporariamente.'],
-  ['Sera Sera no Mi (Soro)','Paramecia','Sem usuário registrado','Produção biológica controlada — muito rara.'],
-  ['Maki Maki no Mi (Pergaminho)','Paramecia','Raizo','Guarda e libera ataques em pergaminhos ninjas.'],
-  ['Jara Jara no Mi (Corrente)','Paramecia','Mad Treasure','Gera correntes metálicas de aprisionamento.'],
-  ['Goru Goru no Mi (Ouro)','Paramecia','Gild Tesoro','Manipula ouro líquido previamente tocado.'],
-  ['Kachi Kachi no Mi (Rocha Dura)','Paramecia','Bear King','Endurece e esquenta a própria pele.'],
-  ['Nemu Nemu no Mi (Sono)','Paramecia','Sem usuário registrado','Induz sono profundo em curto alcance.'],
-  ['Oto Oto no Mi (Som)','Paramecia','Scratchmen Apoo','Transforma o corpo em instrumentos de ataque sonoro.'],
-  ['Buki Buki no Mi (Arma)','Paramecia','Baby 5','Converte qualquer parte do corpo em armas.'],
-  ['Guru Guru no Mi (Hélice)','Paramecia','Buffalo','Faz membros girarem como hélices aéreas.'],
-  ['Kuro Kumo no Mi (Gás Sombrio)','Paramecia','Sem usuário registrado','Fruta rara de controle de névoa escura.'],
-  ['Nagi Nagi no Mi (Silêncio)','Paramecia','Donquixote Rosinante','Cria campo completamente à prova de som.'],
-  ['Aro Aro no Mi (Flecha)','Paramecia','Gunko','Cria vetores/flechas que redirecionam ataques.'],
-  ['Shima Shima no Mi (Ilha)','Paramecia','Avalo Pizarro','Funde-se à estrutura física de uma ilha inteira.'],
-  ['Muchi Muchi no Mi (Chicote)','Paramecia','Kujaku','Dá ordens a objetos e pessoas atingidos pelo chicote.'],
-  ['Nori Nori no Mi (Veículo)','Paramecia','Bluegrass','Comanda qualquer objeto/pessoa montada como veículo.'],
-  ['Gabu Gabu no Mi (Licor)','Paramecia','Vasco Shot','Produz e manipula bebida alcoólica inflamável.'],
-  ['Pamu-Riki no Mi (Pressão)','Paramecia','Sem usuário registrado','Concentra golpes secos em curto alcance.'],
-
-  // --- LOGIA CANÔNICAS ---
-  ['Moku Moku no Mi (Fumaça)','Logia','Smoker','Corpo de fumaça densa para captura e voo.'],
-  ['Mera Mera no Mi (Chama)','Logia','Sabo (ex-Ace)','Controla e se transforma em fogo intenso.'],
-  ['Suna Suna no Mi (Areia)','Logia','Crocodile','Cria tempestades de areia e drena umidade.'],
-  ['Goro Goro no Mi (Relâmpago)','Logia','Enel','Velocidade elétrica e descargas massivas.'],
-  ['Hie Hie no Mi (Gelo)','Logia','Kuzan (Aokiji)','Congela mares e oponentes instantaneamente.'],
-  ['Yami Yami no Mi (Escuridão)','Logia','Marshall D. Teach (Barba Negra)','Atrai e anula poderes de Akuma no Mi ao toque.'],
-  ['Pika Pika no Mi (Luz)','Logia','Borsalino (Kizaru)','Move-se e dispara feixes na velocidade da luz.'],
-  ['Magu Magu no Mi (Magma)','Logia','Sakazuki (Akainu)','Magma vulcânico de altíssimo poder ofensivo.'],
-  ['Numa Numa no Mi (Pântano)','Logia','Caribou','Pântano sem fundo capaz de armazenar armas e pessoas.'],
-  ['Gasu Gasu no Mi (Gás)','Logia','Caesar Clown','Manipula gases tóxicos, explosivos e oxigênio.'],
-  ['Yuki Yuki no Mi (Neve)','Logia','Monet','Neve cortante e nevascas em ambiente fechado.'],
-  ['Mori Mori no Mi (Floresta)','Logia','Aramaki (Ryokugyu)','Gera raízes e florestas que drenam nutrientes.'],
-  ['Susu Susu no Mi (Fuligem)','Logia','Karasu','Corpo de fuligem moldado em corvos.'],
-
-  // --- ZOAN, ANCESTRAIS & MÍTICAS CANÔNICAS ---
-  ['Ushi Ushi no Mi, Modelo: Bisão','Zoan','Dalton','Força bruta e investidas pesadas.'],
-  ['Hito Hito no Mi (Humano)','Zoan','Tony Tony Chopper','Intelecto humano e formas de combate.'],
-  ['Tori Tori no Mi, Modelo: Falcão','Zoan','Pell','Uma das raras frutas que concedem voo pleno.'],
-  ['Mogu Mogu no Mi (Toupeira)','Zoan','Miss Merry Christmas','Escava túneis rápidos sob o campo de batalha.'],
-  ['Inu Inu no Mi, Modelo: Bassê','Zoan','Lassoo (arma)','Forma híbrida de cão farejador.'],
-  ['Inu Inu no Mi, Modelo: Chacal','Zoan','Chaka','Agilidade e sentidos aguçados em combate.'],
-  ['Uma Uma no Mi (Cavalo)','Zoan','Pierre','Força de montaria e resistência física.'],
-  ['Neko Neko no Mi, Modelo: Leopardo','Zoan','Rob Lucci','Carnívora feroz voltada ao combate corpo a corpo.'],
-  ['Ushi Ushi no Mi, Modelo: Girafa','Zoan','Kaku','Alcance longo e chutes cortantes velozes.'],
-  ['Inu Inu no Mi, Modelo: Lobo','Zoan','Jabra','Carnívora ágil com força de mordida elevada.'],
-  ['Zou Zou no Mi (Elefante)','Zoan','Funkfreed','Peso imenso e tromba de impacto pesado.'],
-  ['Hebi Hebi no Mi, Modelo: Anaconda','Zoan','Boa Sandersonia','Constrição poderosa e flexibilidade extrema.'],
-  ['Hebi Hebi no Mi, Modelo: Cobra-Real','Zoan','Boa Marigold','Toxinas e defesa de escamas.'],
-  ['Sara Sara no Mi, Modelo: Axolote','Zoan','Smiley','Regeneração anfíbia rara.'],
-  ['Mushi Mushi no Mi, Modelo: Besouro-Rinoceronte','Zoan','Kabu','Carapaça blindada e voo curto.'],
-  ['Mushi Mushi no Mi, Modelo: Vespa','Zoan','Bian','Ataques rápidos e ferrão paralisante.'],
-  ['Kame Kame no Mi (Tartaruga)','Zoan','Pekoms','Casco duro como diamante.'],
-  ['Tama Tama no Mi (Ovo - Tamago)','Zoan','Baron Tamago','Evolui de Ovo → Pinto → Galo ao ser derrotado.'],
-  ['Ryu Ryu no Mi, Modelo: Alossauro','Zoan Ancestral','X Drake','Mandíbula pré-histórica e resistência brutal.'],
-  ['Zou Zou no Mi, Modelo: Mamute','Zoan Ancestral','Jack','Força e resistência colossais.'],
-  ['Ryu Ryu no Mi, Modelo: Espinossauro','Zoan Ancestral','Page One','Cauda pesada e bote agressivo.'],
-  ['Ryu Ryu no Mi, Modelo: Paquicefalossauro','Zoan Ancestral','Ulti','Cabeçadas devastadoras em alta velocidade.'],
-  ['Ryu Ryu no Mi, Modelo: Braquiossauro','Zoan Ancestral','Queen','Massa gigantesca e constrição surpreendente.'],
-  ['Ryu Ryu no Mi, Modelo: Pteranodonte','Zoan Ancestral','King','Voo supersônico e ataques flamejantes.'],
-  ['Ryu Ryu no Mi, Modelo: Tricerátops','Zoan Ancestral','Sasaki','Investida blindada com hélice natural.'],
-  ['Kumo Kumo no Mi, Modelo: Rosamygale Grauvogeli','Zoan Ancestral','Black Maria','Teias inflamáveis e veneno antigo.'],
-  ['Neko Neko no Mi, Modelo: Tigre-Dentes-de-Sabre','Zoan Ancestral','Who’s-Who','Bote predatório ultraveloz.'],
-  ['Tori Tori no Mi, Modelo: Fênix','Zoan Mítica','Marco','Chamas azuis de regeneração quase instantânea.'],
-  ['Hito Hito no Mi, Modelo: Daibutsu','Zoan Mítica','Sengoku','Buda dourado gigante com ondas de choque.'],
-  ['Inu Inu no Mi, Modelo: Kyubi no Kitsune','Zoan Mítica','Catarina Devon','Transformação perfeita em qualquer pessoa.'],
-  ['Hebi Hebi no Mi, Modelo: Yamata no Orochi','Zoan Mítica','Kurozumi Orochi','Oito cabeças com múltiplas vidas.'],
-  ['Uo Uo no Mi, Modelo: Seiryu','Zoan Mítica','Kaido','Dragão azul colossal com sopro de fogo e nuvens.'],
-  ['Inu Inu no Mi, Modelo: Okuchi no Makami','Zoan Mítica','Yamato','Lobo guardião divino com controle de gelo.'],
-  ['Hito Hito no Mi, Modelo: Onyudo','Zoan Mítica','Onimaru','Forma monge gigante combatente.'],
-  ['Uma Uma no Mi, Modelo: Pégaso','Zoan Mítica','Stronger','Cavalo alado lendário de voo rápido.'],
-  ['Batto Batto no Mi, Modelo: Vampiro','Zoan Mítica','Patrick Redfield','Drena vitalidade para recuperar juventude.'],
-  ['Inu Inu no Mi, Modelo: Tanuki','Zoan Mítica','Pato','Dá vida a objetos escritos em folhas.']
-];
+const CANON_FRUITS_140 = FRUITS_CATALOG.filter(f => f.origin === 'Canônica (One Piece)');
 
 function ensureCanonFruits140() {
-  const existing = new Set((typeof FRUITS_CATALOG !== 'undefined' ? FRUITS_CATALOG : []).map(f => f.name.toLowerCase()));
+  // As frutas canônicas já estão no catálogo (códex único); um save antigo ganha as que ainda não tem.
   let added = 0;
-  CANON_FRUITS_140.forEach(([name, type, user, d], i) => {
-    const key = name.toLowerCase();
-    const entry = {
-      name,
-      type,
-      rarity: type.includes('Mítica') ? 'Mítica' : (type.includes('Ancestral') ? 'Ancestral' : (type === 'Logia' ? 'Lendária' : 'Rara')),
-      tier: type.includes('Mítica') ? 'SS' : (type === 'Logia' ? 'S+' : (type.includes('Ancestral') ? 'S' : 'A')),
-      origin: 'Canônica (One Piece)',
-      user: user || 'Sem usuário',
-      price: type.includes('Mítica') ? 3500000000 + i * 15000000 : (type === 'Logia' ? 1800000000 + i * 10000000 : 450000000 + i * 5000000),
-      desc: `${d} (Cânone: ${user}). Extremamente rara no East Blue e quase incomprável no Mercado Negro.`
-    };
-    if (typeof FRUITS_CATALOG !== 'undefined' && !existing.has(key)) {
-      FRUITS_CATALOG.push(entry);
-      existing.add(key);
-      added++;
-    }
+  CANON_FRUITS_140.forEach(f => {
+    const key = f.name.toLowerCase();
     if (state && Array.isArray(state.fruits) && !state.fruits.some(sf => sf.name.toLowerCase() === key)) {
-      state.fruits.push(entry);
+      state.fruits.push(Object.assign({}, f));
       added++;
     }
   });
-  // Quem acabou de entrar ainda traz a etiqueta antiga ("S+"): passa pela escala única de ranks e preços.
   if (added) applyRankScaleToCatalogs([state.fruits]);
 }
 
-
-// ============================================================================
-// SISTEMA DE JUTSUS — 3.050+ TÉCNICAS (NARUTO / SHIPPŪDEN / BORUTO + ORIGINAIS)
-// Base canônica fundamentada na Narutopedia (Wiki oficial) + acervo original Shinobi.
-// ============================================================================
-const JUTSU_CATEGORIES = [
-  'Ninjutsu', 'Taijutsu', 'Genjutsu', 'Dōjutsu', 'Fūinjutsu', 'Shinjutsu',
-  'Senjutsu', 'Kinjutsu', 'Kekkei Genkai', 'Kekkei Tōta', 'Karma / Ferramenta Ninja', 'Kuchiyose'
-];
-const JUTSU_RANKS = ['E', 'D', 'C', 'B', 'A', 'S', 'SS'];
-const JUTSU_NATURES = [
-  'Katon', 'Suiton', 'Doton', 'Fūton', 'Raiton', 'Yin', 'Yang', 'Yin-Yang',
-  'Madeira (Mokuton)', 'Gelo (Hyōton)', 'Lava (Yōton)', 'Vapor (Futton)',
-  'Magnetismo (Jiton)', 'Explosão (Bakuton)', 'Tempestade (Ranton)', 'Poeira (Jinton)',
-  'Cristal (Shōton)', 'Aço (Kōton)', 'Calor (Shakuton)', 'Chama (Enton)',
-  'Tufão (Taifū)', 'Espaço-Tempo', 'Divino (Shinjutsu)', 'Sem Elemento'
-];
-
-const JUTSUS_CANON_CORE = [
-  // SHINJUTSU (Boruto / Ōtsutsuki)
-  { name: 'Onipotência (Omnipotence)', category: 'Shinjutsu', rank: 'SS', nature: 'Divino (Shinjutsu)', origin: 'Canônico (Boruto)', cost: 'Desejo subconsciente de porte divino; impossível replicar conscientemente sem linhagem Ōtsutsuki.', limit: 'Raro ao extremo; imunes como Ōtsutsuki puros e certas consciências não são reescritas.', desc: 'Shinjutsu supremo que reescreve a realidade e as memórias coletivas conforme o desejo do usuário.' },
-  { name: 'Marcas de Garra (Claw Marks)', category: 'Shinjutsu', rank: 'SS', nature: 'Espaço-Tempo', origin: 'Canônico (Boruto)', cost: 'Sangue contendo ferro misturado a chakra; criação limitada por reserva física.', limit: 'Se a marca for destruída ou bloqueada por selo dimensional, o salto é interrompido.', desc: 'Faixas negras que servem como portais instantâneos entre qualquer ponto marcado.' },
-  { name: 'Senrigan', category: 'Shinjutsu', rank: 'SS', nature: 'Divino (Shinjutsu)', origin: 'Canônico (Boruto)', cost: 'Drenagem sensorial intensa; exige descanso após projeções globais longas.', limit: 'Não enxerga eventos além do nascimento do usuário nem dentro de dimensões completamente seladas.', desc: 'Dōjutsu-Shinjutsu de Eida capaz de observar qualquer evento presente ou passado no planeta.' },
-  { name: 'Reflexo de Daemon', category: 'Shinjutsu', rank: 'SS', nature: 'Divino (Shinjutsu)', origin: 'Canônico (Boruto)', cost: 'Ativação exige contato físico direto com outra pessoa viva.', limit: 'Sem contato físico, o reflexo automático não dispara contra ataques diretos.', desc: 'Reflete instantaneamente qualquer ataque físico, jutsu ou intenção assassina de volta ao agressor.' },
-  { name: 'Sukunahikona', category: 'Shinjutsu', rank: 'SS', nature: 'Espaço-Tempo', origin: 'Canônico (Boruto)', cost: 'Alto gasto ocular do Kokugan a cada ciclo de encolhimento.', limit: 'Não encolhe outros seres vivos diretamente além do próprio usuário.', desc: 'Encolhe instantaneamente o usuário ou qualquer matéria não-viva ao alcance da visão.' },
-  { name: 'Daikokuten', category: 'Shinjutsu', rank: 'SS', nature: 'Espaço-Tempo', origin: 'Canônico (Boruto)', cost: 'Exige coordenação exata com o Kokugan e armazenamento prévio.', limit: 'Itens vivos não sobrevivem na dimensão atemporal; apenas matéria inanimada.', desc: 'Armazena objetos encolhidos numa dimensão onde o tempo não passa e os invoca em tamanho real.' },
-  { name: 'Amenominaka', category: 'Shinjutsu', rank: 'SS', nature: 'Espaço-Tempo', origin: 'Canônico (Boruto)', cost: 'Consumo colossal de chakra (apenas nível Ōtsutsuki).', limit: 'Poucas trocas seguidas esgotam até reservas titânicas.', desc: 'Teletransporta todos os presentes para dimensões de lava, gelo, ácido, areia ou gravidade.' },
-  { name: 'Yomotsu Hirasaka', category: 'Shinjutsu', rank: 'SS', nature: 'Espaço-Tempo', origin: 'Canônico (Boruto)', cost: 'Forte desgaste dimensional e sensorial.', limit: 'Portais breves podem ser interceptados por usuários de Hiraishin ou Amenotejikara.', desc: 'Rasga o tecido espacial abrindo fendas negras entre dimensões distantes.' },
-  { name: 'Presciência das Dez Direções', category: 'Shinjutsu', rank: 'SS', nature: 'Divino (Shinjutsu)', origin: 'Canônico (Boruto)', cost: 'Sobrecarga mental por processar futuros divergentes.', limit: 'Futuros com variáveis quânticas de Shinjutsu podem desviar a previsão.', desc: 'Técnica divina que permite entrever ramificações possíveis do futuro imediato.' },
-  { name: 'Voo Divino Ōtsutsuki', category: 'Shinjutsu', rank: 'S', nature: 'Divino (Shinjutsu)', origin: 'Canônico (Boruto)', cost: 'Fluxo contínuo de chakra celestial.', limit: 'Supressão grave de chakra interrompe a levitação instantaneamente.', desc: 'Levitação livre e silenciosa sem necessidade de asas ou selos de mão.' },
-
-  // DŌJUTSU
-  { name: 'Sharingan (1 Tomoe)', category: 'Dōjutsu', rank: 'C', nature: 'Yin', origin: 'Canônico (Naruto)', cost: 'Dreno moderado de chakra contínuo em batalha.', limit: 'Cansaço ocular rápido em iniciantes sem controle refinado.', desc: 'Permite prever movimentos corporais simples e ler fluxos básicos de chakra.' },
-  { name: 'Sharingan (2 Tomoes)', category: 'Dōjutsu', rank: 'B', nature: 'Yin', origin: 'Canônico (Naruto)', cost: 'Gasto constante de chakra e foco visual.', limit: 'Não acompanha velocidades extremas sem condicionamento físico compatível.', desc: 'Copia selos de mão, Taijutsu e Ninjutsu elementares observados em combate.' },
-  { name: 'Sharingan (3 Tomoes)', category: 'Dōjutsu', rank: 'A', nature: 'Yin', origin: 'Canônico (Naruto)', cost: 'Pressão ocular elevada em lutas prolongadas.', limit: 'Não copia Kekkei Genkai nem técnicas exclusivas de linhagem.', desc: 'Leitura preditiva completa, hipnose ocular e cópia precisa de técnicas não-hereditárias.' },
-  { name: 'Mangekyō Sharingan', category: 'Dōjutsu', rank: 'S', nature: 'Yin', origin: 'Canônico (Naruto)', cost: 'Causa sangramento ocular e cegueira progressiva com o uso.', limit: 'Sem transplante Eterno, a visão se degrada irreversivelmente.', desc: 'Despertar supremo do Sharingan que concede técnicas únicas em cada olho e o Susanoo.' },
-  { name: 'Mangekyō Sharingan Eterno', category: 'Dōjutsu', rank: 'SS', nature: 'Yin', origin: 'Canônico (Shippūden)', cost: 'Chakra elevado para técnicas de grande escala.', limit: 'Exige fusão ocular rara entre parentes próximos compatíveis.', desc: 'Elimina a cegueira progressiva do Mangekyō e estabiliza o Susanoo Perfeito.' },
-  { name: 'Rinnegan', category: 'Dōjutsu', rank: 'SS', nature: 'Yin-Yang', origin: 'Canônico (Shippūden)', cost: 'Consumo extremo de chakra; não-nativos mal suportam ambos os olhos.', limit: 'Algumas habilidades como Shinra Tensei têm tempo de recarga vulnerável.', desc: 'Acesso aos Seis Caminhos, domínio das cinco naturezas básicas e manipulação gravitacional.' },
-  { name: 'Rinne Sharingan', category: 'Dōjutsu', rank: 'SS', nature: 'Yin-Yang', origin: 'Canônico (Shippūden)', cost: 'Reserva colossal de chakra equivalente a uma besta divina.', limit: 'Só se manifesta em condições ancestrais extremas.', desc: 'Olho ancestral que permite projetar o Tsukuyomi Infinito e atravessar dimensões.' },
-  { name: 'Byakugan', category: 'Dōjutsu', rank: 'B', nature: 'Yin', origin: 'Canônico (Naruto)', cost: 'Tensão ocular gradual em ativações extensas.', limit: 'Possui ponto cego atrás da primeira vértebra torácica.', desc: 'Visão de quase 360°, raio-X de chakra e leitura exata dos tenketsu.' },
-  { name: 'Tenseigan', category: 'Dōjutsu', rank: 'SS', nature: 'Yin-Yang', origin: 'Canônico (Shippūden)', cost: 'Exige fusão rara de linhagem Hyūga e Ōtsutsuki.', limit: 'Instável em transplantes recentes; sujeito a surtos de drenagem.', desc: 'Concede manto de chakra verde-ciano, controle gravitacional e corte lunar.' },
-  { name: 'Jōgan (Olho Puro)', category: 'Dōjutsu', rank: 'SS', nature: 'Espaço-Tempo', origin: 'Canônico (Boruto)', cost: 'Ativação ainda instável e de altíssimo custo perceptual.', limit: 'Não pode ser ativado livremente sem gatilho dimensional ou treinamento avançado.', desc: 'Enxerga distorções dimensionais, fluxos corrompidos de chakra e o ponto mais fraco do sistema de chakra.' },
-  { name: 'Ketsuryūgan', category: 'Dōjutsu', rank: 'S', nature: 'Yin', origin: 'Canônico (Shippūden)', cost: 'Dreno mental ao controlar grandes volumes de ferro sanguíneo.', limit: 'Genjutsu pode ser quebrado por usuários de Sharingan experientes.', desc: 'Manipula sangue rico em ferro e projeta genjutsus de altíssima potência.' },
-  { name: 'Kokugan', category: 'Dōjutsu', rank: 'SS', nature: 'Espaço-Tempo', origin: 'Canônico (Boruto)', cost: 'Desgaste ocular severo em uso contínuo.', limit: 'Combate prolongado exige precisão absoluta no tempo de invocação.', desc: 'Dōjutsu de Isshiki/Kawaki que hospeda Sukunahikona e Daikokuten.' },
-  { name: 'Dōjutsu de Ranmaru', category: 'Dōjutsu', rank: 'A', nature: 'Yin', origin: 'Canônico (Naruto)', cost: 'Consome energia vital e força corporal do usuário.', limit: 'Pouco eficaz contra ataques em área que dispensam leitura visual.', desc: 'Penetra barreiras físicas, cria fantasmas de chakra e anula o Byakugan.' },
-  { name: 'Amaterasu', category: 'Dōjutsu', rank: 'S', nature: 'Chama (Enton)', origin: 'Canônico (Shippūden)', cost: 'Sangramento ocular imediato e desgaste severo.', limit: 'Pode ser repelido por Shinra Tensei, absorvido ou selado com Fūinjutsu.', desc: 'Chamas negras inextinguíveis acesas exatamente no ponto focal do olhar.' },
-  { name: 'Tsukuyomi', category: 'Dōjutsu', rank: 'S', nature: 'Yin', origin: 'Canônico (Naruto)', cost: 'Dano ocular e exaustão cerebral após execução.', limit: 'Exige contato visual direto; pode ser resistido por Sharingan compatível.', desc: 'Genjutsu extremo que comprime dias inteiros de tortura mental em um segundo real.' },
-  { name: 'Susanoo Perfeito', category: 'Dōjutsu', rank: 'SS', nature: 'Yin', origin: 'Canônico (Shippūden)', cost: 'Chakra colossal e pressão muscular extrema.', limit: 'Custo insustentável sem Mangekyō Eterno ou reservas lendárias.', desc: 'Avatar humanoide gigante alado de chakra puro capaz de cortar montanhas.' },
-  { name: 'Kamui (Intangibilidade)', category: 'Dōjutsu', rank: 'S', nature: 'Espaço-Tempo', origin: 'Canônico (Shippūden)', cost: 'Sobrecarga ocular quando usado repetidamente.', limit: 'Dura no máximo 5 minutos contínuos e não permite atacar enquanto intangível.', desc: 'Envia partes do próprio corpo para a dimensão Kamui, atravessando qualquer golpe.' },
-  { name: 'Kotoamatsukami', category: 'Dōjutsu', rank: 'SS', nature: 'Yin', origin: 'Canônico (Shippūden)', cost: 'Tempo de recarga de anos sem células especiais.', limit: 'Uma única falha desperdiça um ciclo longo de uso.', desc: 'Reescreve a vontade do alvo sem que ele jamais perceba estar sob genjutsu.' },
-  { name: 'Shinra Tensei', category: 'Dōjutsu', rank: 'S', nature: 'Sem Elemento', origin: 'Canônico (Shippūden)', cost: 'Chakra proporcional à escala da repulsão.', limit: 'Intervalo mínimo de 5 segundos entre ativações (muito maior em escala de vila).', desc: 'Repulsão gravitacional absoluta que afasta pessoas, jutsus e edifícios.' },
-  { name: 'Banshō Ten\'in', category: 'Dōjutsu', rank: 'S', nature: 'Sem Elemento', origin: 'Canônico (Shippūden)', cost: 'Gasto moderado a alto de chakra do Caminho Deva.', limit: 'Alvos ancorados com peso extremo ou teleporte escapam da tração.', desc: 'Puxa qualquer alvo ou objeto em direção ao usuário por força gravitacional.' },
-  { name: 'Chibaku Tensei', category: 'Dōjutsu', rank: 'SS', nature: 'Sem Elemento', origin: 'Canônico (Shippūden)', cost: 'Consumo maciço de chakra e concentração contínua.', limit: 'O núcleo negro pode ser destruído por ataques concentrados antes da esfera fechar.', desc: 'Cria um núcleo gravitacional que arranca rochas e sela o alvo em uma mini-lua.' },
-  { name: 'Limbo: Hengoku', category: 'Dōjutsu', rank: 'SS', nature: 'Espaço-Tempo', origin: 'Canônico (Shippūden)', cost: 'Chakra divino do Rinnegan.', limit: 'Só pode ser visto por Rinnegan ou sentido por Senjutsu dos Seis Caminhos.', desc: 'Projeta clones invisíveis em um plano paralelo capazes de atacar o mundo físico.' },
-  { name: 'Amenotejikara', category: 'Dōjutsu', rank: 'SS', nature: 'Espaço-Tempo', origin: 'Canônico (Shippūden)', cost: 'Gasto agudo de chakra por troca e recarga breve do olho.', limit: 'Alcance limitado; exige objeto ou pessoa como âncora espacial.', desc: 'Troca instantaneamente a posição do usuário com qualquer alvo ou objeto dentro do alcance.' },
-  { name: 'Kagutsuchi (Controle das Chamas)', category: 'Dōjutsu', rank: 'S', nature: 'Chama (Enton)', origin: 'Canônico (Shippūden)', cost: 'Dreno ocular constante.', limit: 'Exige Amaterasu previamente aceso.', desc: 'Molda e extingue as chamas negras em lâminas, escudos e projéteis.' },
-
-  // FŪINJUTSU
-  { name: 'Shiki Fūjin', category: 'Fūinjutsu', rank: 'SS', nature: 'Sem Elemento', origin: 'Canônico (Naruto)', cost: 'Custa irreversivelmente a própria alma do invocador.', limit: 'Sela apenas alvos que o invocador consegue imobilizar fisicamente.', desc: 'Invoca o Deus da Morte para arrancar e selar a alma do oponente.' },
-  { name: 'Hakke no Fūin Shiki', category: 'Fūinjutsu', rank: 'S', nature: 'Sem Elemento', origin: 'Canônico (Naruto)', cost: 'Conhecimento avançado do clã Uzumaki e preparo ritual.', limit: 'Enfraquece com o tempo se o selo não for reforçado.', desc: 'Duplo selo de quatro símbolos que contém entidades colossais permitindo vazamento controlado de chakra.' },
-  { name: 'Gogyō Fūin', category: 'Fūinjutsu', rank: 'A', nature: 'Sem Elemento', origin: 'Canônico (Naruto)', cost: 'Execução em contato direto com os dedos.', limit: 'Pode ser desfeito com Gogyō Kaiin preciso.', desc: 'Selo de cinco elementos que desestabiliza violentamente o controle de chakra do alvo.' },
-  { name: 'Gogyō Kaiin', category: 'Fūinjutsu', rank: 'A', nature: 'Sem Elemento', origin: 'Canônico (Naruto)', cost: 'Precisão exata no fluxo dos cinco dedos.', limit: 'Falha se o selo alvo for de classe divina superior.', desc: 'Desfaz o Selo de Cinco Elementos e restaura o fluxo normal de chakra.' },
-  { name: 'Keiyaku Fūin', category: 'Fūinjutsu', rank: 'A', nature: 'Sem Elemento', origin: 'Canônico (Naruto)', cost: 'Toque direto no corpo do invocador inimigo.', limit: 'Ineficaz contra criaturas sem contrato formal de invocação.', desc: 'Rompe instantaneamente o controle de um invocador sobre uma criatura ligada a ele.' },
-  { name: 'Fūja Hōin', category: 'Fūinjutsu', rank: 'A', nature: 'Sem Elemento', origin: 'Canônico (Naruto)', cost: 'Exige inscrições rituais ao redor da marca alvo.', limit: 'Depende da força de vontade do selado para não quebrar.', desc: 'Suprime marcas amaldiçoadas e selos parasitas no corpo do aliado.' },
-  { name: 'Shishō Fūin', category: 'Fūinjutsu', rank: 'A', nature: 'Sem Elemento', origin: 'Canônico (Naruto)', cost: 'Preparo ritual Uzumaki.', limit: 'Mais forte quando usado em par (Hakke).', desc: 'Sela grandes espíritos ou depósitos de chakra em um recipiente ou corpo.' },
-  { name: 'Ura Shishō Fūin', category: 'Fūinjutsu', rank: 'S', nature: 'Sem Elemento', origin: 'Canônico (Shippūden)', cost: 'Requer sacrificar a própria vida na ativação.', limit: 'Atraso curto permite que adversários muito rápidos recuem da esfera.', desc: 'Selo de emergência no peito que puxa tudo ao redor para dentro do corpo morto.' },
-  { name: 'Kongō Fūsa (Correntes de Selamento)', category: 'Fūinjutsu', rank: 'S', nature: 'Sem Elemento', origin: 'Canônico (Shippūden)', cost: 'Vigor físico intenso típico de linhagem Uzumaki.', limit: 'Podem ser contornadas se o usuário for imobilizado antes da manifestação.', desc: 'Correntes douradas de chakra que imobilizam Bestas com Cauda e erguem barreiras.' },
-  { name: 'Rikudō — Chibaku Tensei', category: 'Fūinjutsu', rank: 'SS', nature: 'Yin-Yang', origin: 'Canônico (Shippūden)', cost: 'Exige os selos Yin e Yang tocando o alvo ao mesmo tempo.', limit: 'Impossível de executar sozinho.', desc: 'Selo planetário supremo capaz de aprisionar seres divinos em uma lua inteira.' },
-
-  // NINJUTSU (Naruto / Shippūden / Boruto)
-  { name: 'Rasengan', category: 'Ninjutsu', rank: 'A', nature: 'Sem Elemento', origin: 'Canônico (Naruto)', cost: 'Exige alto controle de forma sem selos de mão.', limit: 'Alcance corpo a corpo; pode ser desviado antes do impacto.', desc: 'Esfera de chakra giratório de alta rotação que tritura e arremessa o alvo.' },
-  { name: 'Ōdama Rasengan', category: 'Ninjutsu', rank: 'A', nature: 'Sem Elemento', origin: 'Canônico (Shippūden)', cost: 'Alto consumo de chakra para manter o volume.', limit: 'Mais lento de posicionar que o Rasengan padrão.', desc: 'Versão ampliada do Rasengan com poder de demolição de rochas.' },
-  { name: 'Fūton: Rasenshuriken', category: 'Ninjutsu', rank: 'S', nature: 'Fūton', origin: 'Canônico (Shippūden)', cost: 'Gasto extremo de chakra; sem lançamento, fere o próprio braço.', limit: 'Atinge nível celular, sendo classificado como Kinjutsu se usado à queima-roupa.', desc: 'Rasengan infundido com vento que dispara incontáveis microlâminas celulares.' },
-  { name: 'Rasengan Uzuhiko', category: 'Ninjutsu', rank: 'SS', nature: 'Sem Elemento', origin: 'Canônico (Boruto)', cost: 'Sintonização com a rotação planetária; vulnerável durante o carregamento.', limit: 'Exige pés firmes em contato com o solo para canalizar o planeta.', desc: 'Injeta a rotação contínua do planeta no corpo do inimigo, desorientando-o até que o usuário cesse.' },
-  { name: 'Rasengan de Desaparecimento', category: 'Ninjutsu', rank: 'A', nature: 'Raiton', origin: 'Canônico (Boruto)', cost: 'Controle sútil de transformação da natureza de raio.', limit: 'Poder bruto menor que o Rasengan completo, mas compensado pela surpresa.', desc: 'Rasengan arremessável que desaparece no ar e acerta o alvo invisível.' },
-  { name: 'Rasengan de Compressão', category: 'Ninjutsu', rank: 'A', nature: 'Sem Elemento', origin: 'Canônico (Boruto)', cost: 'Risco extremo de fratura ou rompimento muscular no braço.', limit: 'Incapaz de ser mantido por vários segundos.', desc: 'Comprime todo o Rasengan em uma esfera densa capaz de perfurar armaduras pesadas.' },
-  { name: 'Chidori', category: 'Ninjutsu', rank: 'A', nature: 'Raiton', origin: 'Canônico (Naruto)', cost: 'Dreno agudo de chakra e carga em linha reta.', limit: 'Efeito túnel exige Sharingan para reagir a contra-ataques.', desc: 'Concentra relâmpagos ruidosos na palma da mão para perfuração em alta velocidade.' },
-  { name: 'Raikiri', category: 'Ninjutsu', rank: 'S', nature: 'Raiton', origin: 'Canônico (Naruto)', cost: 'Controle refinado de Raiton e velocidade explosiva.', limit: 'Poucas cargas diárias para shinobi comuns.', desc: 'Versão aprimorada do Chidori, densa o bastante para partir um raio ao meio.' },
-  { name: 'Kirin', category: 'Ninjutsu', rank: 'S', nature: 'Raiton', origin: 'Canônico (Shippūden)', cost: 'Pouco chakra próprio, mas exige nuvens de tempestade carregadas.', limit: 'Demora preparo térmico do céu; pode ser bloqueado por defesas supremas.', desc: 'Guia um raio natural real na forma de um dragão que desce na velocidade da luz.' },
-  { name: 'Raiton: Shiden (Relâmpago Roxo)', category: 'Ninjutsu', rank: 'A', nature: 'Raiton', origin: 'Canônico (Boruto)', cost: 'Alto controle de forma e natureza de raio.', limit: 'Não substitui o alcance de ataques estratégicos à distância longa.', desc: 'Relâmpago púrpura criado por Kakashi que dispensa Sharingan e corta até ondas de água.' },
-  { name: 'Kage Bunshin no Jutsu', category: 'Ninjutsu', rank: 'B', nature: 'Sem Elemento', origin: 'Canônico (Naruto)', cost: 'Divide o chakra igualmente entre usuário e clones.', limit: 'Poucos golpes desfazem o clone; fadiga acumulada retorna ao original.', desc: 'Cria clones físicos reais que compartilham memórias e treinos ao se desfazerem.' },
-  { name: 'Tajū Kage Bunshin no Jutsu', category: 'Ninjutsu', rank: 'A', nature: 'Sem Elemento', origin: 'Canônico (Naruto)', cost: 'Risco fatal de exaustão de chakra para quase todos os shinobis.', limit: 'Proibido em pergaminhos oficiais por perigo ao usuário.', desc: 'Invoca dezenas ou centenas de clones sólidos simultaneamente.' },
-  { name: 'Hiraishin no Jutsu', category: 'Ninjutsu', rank: 'S', nature: 'Espaço-Tempo', origin: 'Canônico (Shippūden)', cost: 'Reflexos sobre-humanos e preparo prévio de selos.', limit: 'Só teletransporta para pontos onde o selo já foi gravado.', desc: 'Teletransporte instantâneo até qualquer marca ou kunai marcada pelo usuário.' },
-  { name: 'Katon: Gōkakyū no Jutsu', category: 'Ninjutsu', rank: 'C', nature: 'Katon', origin: 'Canônico (Naruto)', cost: 'Moderado gasto de chakra em molde de fogo.', limit: 'Dissipa-se contra Suiton equivalente ou barreiras de terra grossas.', desc: 'Exala uma gigantesca bola de fogo capaz de incendiar uma área ampla.' },
-  { name: 'Katon: Gōka Mekkyaku', category: 'Ninjutsu', rank: 'B', nature: 'Katon', origin: 'Canônico (Shippūden)', cost: 'Grande volume de chakra Uchiha.', limit: 'Exige vários usuários de Suiton coordenados para conter.', desc: 'Transforma uma centelha de fogo em uma muralha de chamas de escala de batalhão.' },
-  { name: 'Suiton: Suiryūdan no Jutsu', category: 'Ninjutsu', rank: 'B', nature: 'Suiton', origin: 'Canônico (Naruto)', cost: '44 selos clássicos (ou poucos selos para mestres).', limit: 'Muito mais caro sem fonte de água próxima.', desc: 'Ergue um dragão de água de alta pressão que varre tudo à frente.' },
-  { name: 'Suiton: Suijinheki', category: 'Ninjutsu', rank: 'B', nature: 'Suiton', origin: 'Canônico (Naruto)', cost: 'Fluxo sustentado de chakra para manter a parede.', limit: 'Vulnerável a Raiton que conduz eletricidade pela água.', desc: 'Levanta uma muralha giratória de água capaz de barrar fogo e projéteis.' },
-  { name: 'Doton: Doryūheki', category: 'Ninjutsu', rank: 'B', nature: 'Doton', origin: 'Canônico (Naruto)', cost: 'Gasto proporcional à espessura da parede.', limit: 'Perfura-se facilmente com Raiton concentrado.', desc: 'Ergue instantaneamente uma muralha reforçada de terra e pedra.' },
-  { name: 'Fūton: Daitoppa', category: 'Ninjutsu', rank: 'C', nature: 'Fūton', origin: 'Canônico (Naruto)', cost: 'Baixo a médio gasto de chakra.', limit: 'Alimentos/vento ampliam Katon se errar o ângulo.', desc: 'Rajada de vento cortante que derruba galhos, inimigos e desvios.' },
-  { name: 'Raiton: Gian', category: 'Ninjutsu', rank: 'B', nature: 'Raiton', origin: 'Canônico (Shippūden)', cost: 'Descarga elétrica intensa em forma de lança.', limit: 'Pode ser desviado por isolantes de terra/Fūton.', desc: 'Dispara raios concentrados em linha reta com altíssima penetração.' },
-
-  // TAIJUTSU
-  { name: 'Hachimon Tonkō — 8º Portão (Portão da Morte)', category: 'Taijutsu', rank: 'SS', nature: 'Sem Elemento', origin: 'Canônico (Shippūden)', cost: 'Destrói o próprio coração e consome toda a vida do usuário.', limit: 'Resultado fatal inevitável salvo intervenção divina imediata.', desc: 'Liberação total dos limitadores corporais, superando em dezenas de vezes o poder de um Kage.' },
-  { name: 'Yagai (Gai Noturno)', category: 'Taijutsu', rank: 'SS', nature: 'Sem Elemento', origin: 'Canônico (Shippūden)', cost: 'Fratura ossos e queima o corpo até as cinzas.', limit: 'Ataque único final após abrir o Oitavo Portão.', desc: 'Chute voador envolvido em aura vermelha de dragão tão densa que distorce o próprio espaço.' },
-  { name: 'Hirudora (Tigre Diurno)', category: 'Taijutsu', rank: 'S', nature: 'Sem Elemento', origin: 'Canônico (Shippūden)', cost: 'Exige o 7º Portão aberto; extrema dor muscular após uso.', limit: 'É pressão de ar pura — não pode ser absorvido como Ninjutsu.', desc: 'Soco único que comprime o ar em uma explosão massiva em forma de tigre.' },
-  { name: 'Asakujaku (Pavão Matinal)', category: 'Taijutsu', rank: 'A', nature: 'Sem Elemento', origin: 'Canônico (Shippūden)', cost: '6º Portão ativo; queimação intensa nas mãos.', limit: 'Exige proximidade média para atingir múltiplos alvos.', desc: 'Rajada frenética de socos em velocidade tão alta que incendeia o ar por atrito.' },
-  { name: 'Hakke Rokujūyon Shō (64 Palmas)', category: 'Taijutsu', rank: 'A', nature: 'Sem Elemento', origin: 'Canônico (Naruto)', cost: 'Precisão absoluta combinada ao Byakugan.', limit: 'Armaduras físicas muito espessas reduzem o alcance dos tenketsu.', desc: 'Sequência geométrica de 64 golpes que bloqueia os pontos de chakra do adversário.' },
-  { name: 'Hakkeshō Kaiten (Rotação Celestial)', category: 'Taijutsu', rank: 'A', nature: 'Sem Elemento', origin: 'Canônico (Naruto)', cost: 'Emissão contínua de chakra por todos os poros.', limit: 'Deixa o ponto cego vulnerável se executado com atraso.', desc: 'Gira o corpo expelindo chakra em 360° para repelir golpes físicos e projéteis.' },
-  { name: 'Omote Renge (Lótus Frontal)', category: 'Taijutsu', rank: 'B', nature: 'Sem Elemento', origin: 'Canônico (Naruto)', cost: 'Exige ao menos o 1º Portão; causa fadiga imediata.', limit: 'Se o alvo for clone, o usuário cai vulnerável.', desc: 'Gira o inimigo no ar em alta velocidade e o esmaga contra o solo.' },
-  { name: 'Jūho Sōshiken (Punhos Gêmeos de Leão)', category: 'Taijutsu', rank: 'A', nature: 'Sem Elemento', origin: 'Canônico (Shippūden)', cost: 'Controle milimétrico de chakra Hyūga.', limit: 'Qualquer erro no fluxo desfaz a forma do leão.', desc: 'Reveste os punhos com cabeças de leão de chakra que drenam a energia do alvo no impacto.' },
-  { name: 'Konoha Senpū (Furacão da Folha)', category: 'Taijutsu', rank: 'D', nature: 'Sem Elemento', origin: 'Canônico (Naruto)', cost: 'Esforço físico simples.', limit: 'Previsível contra usuários experientes de Dōjutsu.', desc: 'Chute giratório alto e baixo em sequência rápida.' },
-
-  // GENJUTSU
-  { name: 'Mugen Tsukuyomi', category: 'Genjutsu', rank: 'SS', nature: 'Yin', origin: 'Canônico (Shippūden)', cost: 'Rinne Sharingan refletido na lua.', limit: 'Bloqueado apenas por Susanoo de Rinnegan ou seres reanimados.', desc: 'Prende toda a população do planeta em um sonho eterno onde cada desejo se realiza.' },
-  { name: 'Magen: Gama Rinshō', category: 'Genjutsu', rank: 'S', nature: 'Yin', origin: 'Canônico (Shippūden)', cost: 'Exige harmonização vocal de dois sábios sapos.', limit: 'Demora alguns segundos para o canto atingir o alvo.', desc: 'Genjutsu auditivo que aprisiona até mesmo usuários de Rinnegan em uma esfera de água.' },
-  { name: 'Magen: Kyōten Chiten', category: 'Genjutsu', rank: 'A', nature: 'Yin', origin: 'Canônico (Naruto)', cost: 'Exige Sharingan ativo no momento da captura.', limit: 'Ineficaz contra genjutsus divinos superiores ao Sharingan do usuário.', desc: 'Inverte e devolve imediatamente o genjutsu do oponente contra ele mesmo.' },
-  { name: 'Magen: Narakumi no Jutsu', category: 'Genjutsu', rank: 'D', nature: 'Yin', origin: 'Canônico (Naruto)', cost: 'Baixo gasto de chakra.', limit: 'Fácil de quebrar com dor leve ou Kai.', desc: 'Faz o alvo enxergar o pior medo escondido em sua mente.' },
-  { name: 'Magen: Jubaku Satsu', category: 'Genjutsu', rank: 'B', nature: 'Yin', origin: 'Canônico (Naruto)', cost: 'Controle visual sutil.', limit: 'Desfaz-se com choque de dor ou liberação de aliado.', desc: 'Cria uma árvore ilusória que prende e sufoca os membros do alvo.' },
-  { name: 'Nehan Shōja no Jutsu', category: 'Genjutsu', rank: 'A', nature: 'Yin', origin: 'Canônico (Naruto)', cost: 'Gasto moderado em área ampla.', limit: 'Anulado facilmente por quem executa Kai a tempo.', desc: 'Faz penas brancas caírem do céu induzindo centenas de pessoas a um sono profundo.' },
-  { name: 'Kokuangyō no Jutsu', category: 'Genjutsu', rank: 'A', nature: 'Yin', origin: 'Canônico (Naruto)', cost: 'Alto gasto de Yin.', limit: 'O inimigo pode usar sensores, som ou olfato para lutar às cegas.', desc: 'Mergulha a visão do adversário em escuridão absoluta.' },
-
-  // SENJUTSU
-  { name: 'Modo Sábio dos Sapos', category: 'Senjutsu', rank: 'S', nature: 'Yin-Yang', origin: 'Canônico (Shippūden)', cost: 'Equilíbrio exato de energia natural; excesso petrifica em sapo.', limit: 'Dura poucos minutos sem clones de apoio ou parceiros nos ombros.', desc: 'Amplifica força, resistência, velocidade e percepção sensorial em escala massiva.' },
-  { name: 'Modo Sábio das Cobras', category: 'Senjutsu', rank: 'S', nature: 'Yin-Yang', origin: 'Canônico (Shippūden)', cost: 'Adaptação física severa na Caverna Ryūchi.', limit: 'Excesso corrompe a mente ou transforma o corpo permanentemente.', desc: 'Concede regeneração, visão térmica e capacidade de animar matéria inorgânica.' },
-  { name: 'Modo Sábio de Hashirama', category: 'Senjutsu', rank: 'SS', nature: 'Madeira (Mokuton)', origin: 'Canônico (Shippūden)', cost: 'Controle imediato da energia natural em pleno combate.', limit: 'Raridade absoluta na história shinobi.', desc: 'Eleva o Mokuton ao ápice divino e permite criar o colosso Shinsūsenju.' },
-  { name: 'Senpō: Mokuton — Shinsūsenju', category: 'Senjutsu', rank: 'SS', nature: 'Madeira (Mokuton)', origin: 'Canônico (Shippūden)', cost: 'Chakra e energia natural descomunais.', limit: 'Exige terreno amplo e preparo de selos.', desc: 'Estátua colossal de madeira com mil braços que esmaga até Susanoo com Kurama.' },
-  { name: 'Senpō: Kawazu Kumite', category: 'Senjutsu', rank: 'A', nature: 'Sem Elemento', origin: 'Canônico (Shippūden)', cost: 'Exige Modo Sábio ativo.', limit: 'Desfeito se a energia natural se esgotar.', desc: 'Golpes que projetam energia natural invisível, acertando o inimigo mesmo se ele desviar do punho.' },
-  { name: 'Senpō: Muki Tensei', category: 'Senjutsu', rank: 'S', nature: 'Yin-Yang', origin: 'Canônico (Shippūden)', cost: 'Alto gasto de energia natural local.', limit: 'Limitado ao ambiente sólido/orgânico ao redor.', desc: 'Concede vida a pedras, solo e teto, transformando o campo de batalha em armadilha viva.' },
-  { name: 'Senpō: Ranton Kōga', category: 'Senjutsu', rank: 'SS', nature: 'Tempestade (Ranton)', origin: 'Canônico (Shippūden)', cost: 'Chakra dos Seis Caminhos.', limit: 'Dura um instante mas pode ser desviado por predição divina.', desc: 'Feixe fino de energia e água cortante na velocidade da luz.' },
-
-  // KINJUTSU
-  { name: 'Kuchiyose: Edo Tensei', category: 'Kinjutsu', rank: 'SS', nature: 'Yin-Yang', origin: 'Canônico (Shippūden)', cost: 'Exige DNA do falecido e um corpo vivo como sacrifício.', limit: 'Reanimados podem escapar do controle se quebrarem o selo ou conhecerem os selos de liberação.', desc: 'Invoca almas do mundo puro em corpos imortais com chakra regenerativo.' },
-  { name: 'Byakugō no In (Selo da Força de Cem)', category: 'Kinjutsu', rank: 'S', nature: 'Yin', origin: 'Canônico (Shippūden)', cost: 'Anos acumulando chakra continuamente na testa.', limit: 'Regeneração acelerada encurta a expectativa de vida celular.', desc: 'Libera reservas gigantescas e ativa cura automática instantânea.' },
-  { name: 'Kishō Tensei', category: 'Kinjutsu', rank: 'SS', nature: 'Yang', origin: 'Canônico (Shippūden)', cost: 'Consome toda a vida do usuário para ressuscitar o alvo.', limit: 'Fatal para quem executa em casos de morte recente.', desc: 'Transfere a própria energia vital para devolver a vida a outro ser.' },
-  { name: 'Fushi Tensei', category: 'Kinjutsu', rank: 'S', nature: 'Yin', origin: 'Canônico (Naruto)', cost: 'Intervalo obrigatório de três anos entre trocas de corpo.', limit: 'Vulnerável a genjutsus oculares durante o ritual mental.', desc: 'Transfere a alma do usuário para um novo corpo hospedeiro jovem.' },
-  { name: 'Jashin: Shiji Hyōketsu', category: 'Kinjutsu', rank: 'S', nature: 'Sem Elemento', origin: 'Canônico (Shippūden)', cost: 'Exige ingerir sangue do alvo e permanecer dentro do círculo ritual.', limit: 'Se o usuário sair do círculo, a maldição é interrompida.', desc: 'Espelha toda ferida sofrida pelo usuário diretamente no corpo amaldiçoado do inimigo.' },
-
-  // KEKKEI GENKAI & KEKKEI TŌTA
-  { name: 'Mokuton: Jukai Kōtan', category: 'Kekkei Genkai', rank: 'S', nature: 'Madeira (Mokuton)', origin: 'Canônico (Naruto)', cost: 'Chakra elevado de linhagem Senju.', limit: 'Exposto a fogo extremo em escala massiva se não reforçado.', desc: 'Faz brotar uma floresta densa e mortal em segundos sobre qualquer terreno.' },
-  { name: 'Mokuton: Kajukai Kōrin', category: 'Kekkei Genkai', rank: 'S', nature: 'Madeira (Mokuton)', origin: 'Canônico (Shippūden)', cost: 'Consumo maciço de chakra.', limit: 'Fogo intenso pode abrir clareiras no pólen.', desc: 'Floresta florida que expele pólen narcótico capaz de derrubar exércitos.' },
-  { name: 'Hyōton: Makyō Hyōshō', category: 'Kekkei Genkai', rank: 'A', nature: 'Gelo (Hyōton)', origin: 'Canônico (Naruto)', cost: 'Dreno contínuo de chakra e vigor.', limit: 'Vulnerável a chakra extremo de besta ou ataques de alto impacto.', desc: 'Ergue uma cúpula de espelhos de gelo pelos quais o usuário viaja em alta velocidade.' },
-  { name: 'Yōton: Yōkai no Jutsu', category: 'Kekkei Genkai', rank: 'A', nature: 'Lava (Yōton)', origin: 'Canônico (Shippūden)', cost: 'Alto gasto de fogo e terra fundidos.', limit: 'Resfriamento rápido por Suiton massivo.', desc: 'Expele lava ácida capaz de derreter até mesmo ossos e armaduras.' },
-  { name: 'Futton: Kōmu no Jutsu', category: 'Kekkei Genkai', rank: 'A', nature: 'Vapor (Futton)', origin: 'Canônico (Shippūden)', cost: 'Controle cuidadoso de acidez para não ferir aliados.', limit: 'Vento forte dispersa a névoa em campo aberto.', desc: 'Libera névoa ácida que corrói metais e até a caixa torácica do Susanoo.' },
-  { name: 'Jiton: Satetsu (Areia de Ferro)', category: 'Kekkei Genkai', rank: 'S', nature: 'Magnetismo (Jiton)', origin: 'Canônico (Shippūden)', cost: 'Exige manipulação magnética constante.', limit: 'Fogo extremo/desmagnetização reduzem temporariamente a mobilidade.', desc: 'Manipula nuvens de areia de ferro em lanças, muros e blocos esmagadores.' },
-  { name: 'Jinton: Genkai Hakuri', category: 'Kekkei Tōta', rank: 'SS', nature: 'Poeira (Jinton)', origin: 'Canônico (Shippūden)', cost: 'Combinação simultânea de Terra, Vento e Fogo.', limit: 'Alto gasto de chakra; absorvível por Rinnegan/Karma.', desc: 'Forma geométrica translúcida que desintegra qualquer matéria em nível molecular.' },
-  { name: 'Bakuton: C0 (Explosão Final)', category: 'Kekkei Genkai', rank: 'SS', nature: 'Explosão (Bakuton)', origin: 'Canônico (Shippūden)', cost: 'Sacrifício absoluto da própria vida.', limit: 'Pode ser neutralizado por Raiton ou fuga dimensional.', desc: 'Detonação suicida que vaporiza um raio de quilômetros.' },
-  { name: 'Shōton: Suishō Meikyū', category: 'Kekkei Genkai', rank: 'S', nature: 'Cristal (Shōton)', origin: 'Canônico (Shippūden)', cost: 'Chakra elevado em moldagem geométrica.', limit: 'Forte ressonância sônica ou força extrema trinca o cristal.', desc: 'Cria um labirinto de cristais espelhados que confunde percepção e chakra.' },
-
-  // KARMA / FERRAMENTA NINJA (Boruto)
-  { name: 'Karma (Fase 1 — Marca Ativa)', category: 'Karma / Ferramenta Ninja', rank: 'S', nature: 'Espaço-Tempo', origin: 'Canônico (Boruto)', cost: 'Acelera a extração genética do Ōtsutsuki hospedeiro.', limit: 'Risco contínuo de tomada de consciência.', desc: 'Eleva drasticamente força física, velocidade e resistência do portador.' },
-  { name: 'Karma: Absorção de Ninjutsu', category: 'Karma / Ferramenta Ninja', rank: 'SS', nature: 'Sem Elemento', origin: 'Canônico (Boruto)', cost: 'Concentração com a palma exposta.', limit: 'Não absorve matéria real (água real, pedras arremessadas, chamas naturais).', desc: 'Absorve qualquer jutsu feito de chakra e recarrega o vigor do portador.' },
-  { name: 'Karma: Fenda Espaço-Temporal', category: 'Karma / Ferramenta Ninja', rank: 'SS', nature: 'Espaço-Tempo', origin: 'Canônico (Boruto)', cost: 'Alto desgaste físico do selo.', limit: 'Pode exigir dois Karmas em ressonância para destinos complexos.', desc: 'Abre portais entre planetas ou dimensões ocultas.' },
-  { name: 'Kote (Lançador de Pergaminhos)', category: 'Karma / Ferramenta Ninja', rank: 'B', nature: 'Sem Elemento', origin: 'Canônico (Boruto)', cost: 'Depende de cartuchos pré-selados.', limit: 'Sem recarga física ou se molhado/danificado, trava.', desc: 'Ferramenta científica ninja de pulso que dispara jutsus selados sem gastar chakra do usuário.' },
-  { name: 'Sabre de Chakra (Protótipo Scientific)', category: 'Karma / Ferramenta Ninja', rank: 'A', nature: 'Sem Elemento', origin: 'Canônico (Boruto)', cost: 'Drena rapidamente o chakra do empunhador.', limit: 'Inútil em mãos sem reserva de chakra estável.', desc: 'Lâmina energética experimental capaz de cortar armaduras reforçadas.' },
-
-  // KUCHIYOSE
-  { name: 'Kuchiyose: Gamabunta', category: 'Kuchiyose', rank: 'S', nature: 'Suiton', origin: 'Canônico (Naruto)', cost: 'Grande reserva de chakra para invocar o chefe dos sapos.', limit: 'Exige respeito pessoal do invocador para cooperar.', desc: 'Invoca o colossal sapo guerreiro empunhando uma lâmina gigante.' },
-  { name: 'Kuchiyose: Katsuyu', category: 'Kuchiyose', rank: 'S', nature: 'Sem Elemento', origin: 'Canônico (Naruto)', cost: 'Depende do selo de controle Yin/Byakugō.', limit: 'Seu poder de cura acompanha diretamente o chakra compartilhado.', desc: 'Invoca a grande lesma curandeira capaz de se dividir para proteger um exército.' },
-  { name: 'Kuchiyose: Manda', category: 'Kuchiyose', rank: 'S', nature: 'Sem Elemento', origin: 'Canônico (Naruto)', cost: 'Cobra sacrifícios humanos ou coerção constante.', limit: 'Pode atacar o próprio invocador se demonstrar fraqueza.', desc: 'Invoca a serpente colossal mais veloz da Caverna Ryūchi.' },
-  { name: 'Kuchiyose: Enma', category: 'Kuchiyose', rank: 'S', nature: 'Sem Elemento', origin: 'Canônico (Naruto)', cost: 'Alto chakra e aliança de confiança com Konoha.', limit: 'Só atende invocadores honrados.', desc: 'Rei Macaco que se transforma no Bastão Adamantino indestrutível.' },
-  { name: 'Kuchiyose: Rashōmon', category: 'Kuchiyose', rank: 'A', nature: 'Sem Elemento', origin: 'Canônico (Naruto)', cost: 'Pacto de sangue e alto chakra defensivo.', limit: 'Portão único é vencido por ataques de nível Bijū.', desc: 'Ergue um portão demoníaco de ferro capaz de aparar ataques massivos.' },
-  { name: 'Kuchiyose: Gedō Mazō', category: 'Kuchiyose', rank: 'SS', nature: 'Yin-Yang', origin: 'Canônico (Shippūden)', cost: 'Exige Rinnegan e força vital imensa.', limit: 'Consome energia de invocadores não preparados.', desc: 'Casca vazia do Dez-Caudas usada para selar e armazenar Bestas com Cauda.' }
-];
-
-const JUTSU_PREFIXES = {
-  'Ninjutsu': ['Esfera', 'Lança', 'Lâmina', 'Muralha', 'Onda', 'Tempestade', 'Redemoinho', 'Corrente', 'Dragão', 'Tigre', 'Falcão', 'Serpente', 'Sopro', 'Chicote', 'Estrela', 'Anel', 'Seta', 'Bala', 'Selo', 'Maré', 'Pilar', 'Agulha', 'Cascata', 'Nuvem', 'Espiral', 'Sombra', 'Chama', 'Vórtice', 'Arco', 'Escudo'],
-  'Taijutsu': ['Golpe', 'Chute', 'Punho', 'Palma', 'Dança', 'Corte', 'Investida', 'Furacão', 'Salto', 'Rasteira', 'Impulso', 'Garra', 'Presa', 'Cotovelada', 'Queda', 'Turbilhão', 'Impacto', 'Sequência', 'Postura', 'Finta', 'Lótus', 'Martelo', 'Passo', 'Arco'],
-  'Genjutsu': ['Miragem', 'Sussurro', 'Prisão', 'Eco', 'Nevoeiro', 'Espectro', 'Labirinto', 'Canção', 'Reflexo', 'Eclipse', 'Pesadelo', 'Vazio', 'Véu', 'Chuva', 'Sino', 'Vulto', 'Fio', 'Espelho', 'Sombra', 'Olhar'],
-  'Dōjutsu': ['Pulso', 'Visão', 'Olhar', 'Chama Ocular', 'Foco', 'Distorção', 'Marca Visual', 'Projeção', 'Anel Ocular', 'Elo', 'Corte Astral', 'Eco Ocular', 'Prisma', 'Vórtice Visual', 'Trava', 'Sentinela'],
-  'Fūinjutsu': ['Selo', 'Corrente', 'Runa', 'Círculo', 'Lacre', 'Trava', 'Pergaminho', 'Prisão', 'Marca', 'Talisman', 'Barreira', 'Âncora', 'Fecho', 'Rito', 'Nó', 'Grade', 'Estela', 'Cadeado'],
-  'Shinjutsu': ['Decreto', 'Édito', 'Fenda', 'Vontade', 'Lei', 'Eco Divino', 'Sopro Astral', 'Trono', 'Olho Celeste', 'Véu Dimensional', 'Marca Divina', 'Espiral Eterna', 'Cicatriz', 'Pacto Cósmico'],
-  'Senjutsu': ['Arte Sábia', 'Sopro Natural', 'Palma da Mata', 'Eco da Rocha', 'Pulso Selvagem', 'Presa do Sábio', 'Vórtice da Terra', 'Fúria da Serra', 'Rugido Antigo', 'Aura da Nascente', 'Dança dos Ventos', 'Coroa Natural'],
-  'Kinjutsu': ['Rito Proibido', 'Pacto Sombrio', 'Sacrifício', 'Maldição', 'Reanimação', 'Corrupção', 'Colapso', 'Tormenta Proibida', 'Sombra Morta', 'Selo de Sangue', 'Eco Proibido', 'Quebra de Limite'],
-  'Kekkei Genkai': ['Arte de Linhagem', 'Torrente', 'Lâmina', 'Prisão', 'Armadura', 'Explosão', 'Manto', 'Espinho', 'Sopro', 'Vórtice', 'Núcleo', 'Pilar'],
-  'Kekkei Tōta': ['Triângulo', 'Cubo', 'Esfera', 'Prisma', 'Feixe', 'Cone', 'Anel', 'Matriz', 'Torre', 'Câmara'],
-  'Karma / Ferramenta Ninja': ['Cartucho', 'Disparo', 'Módulo', 'Manopla', 'Lâmina', 'Pulso', 'Escudo', 'Drone', 'Sonda', 'Vetor', 'Lente', 'Bobina'],
-  'Kuchiyose': ['Pacto', 'Invocação', 'Chamado', 'Portal', 'Selo de Sangue', 'Guardião', 'Fera', 'Sentinela', 'Avatar', 'Bando']
-};
-
-const JUTSU_SUFFIXES = [
-  'de Cinzas', 'da Tempestade', 'do Abismo', 'da Lua Negra', 'do Sol Poente', 'de Ferro', 'da Maré Alta',
-  'de Espinhos', 'do Trovão', 'de Obsidiana', 'da Neblina', 'do Redemoinho', 'de Prata', 'de Bronze',
-  'da Alvorada', 'do Crepúsculo', 'de Cristal', 'do Vazio', 'de Jade', 'da Serpente', 'do Dragão',
-  'do Falcão', 'do Tigre', 'da Raposa', 'do Lobo', 'da Fênix', 'do Corvo', 'do Leão', 'de Aço',
-  'do Norte', 'do Sul', 'do Leste', 'do Oeste', 'das Profundezas', 'do Céu Aberto', 'de Pólvora',
-  'de Lava', 'de Geada', 'de Areia', 'de Fumaça', 'do Relâmpago', 'da Cachoeira', 'do Vendaval',
-  'de Chumbo', 'do Eclipse', 'de Sangue', 'de Âmbar', 'do Horizonte', 'da Cicatriz', 'do Juramento'
-];
-
-const JUTSU_ORIGINS_POOL = ['Canônico (Naruto)', 'Canônico (Shippūden)', 'Canônico (Boruto)', 'Original (Ilhas Shinobi)'];
-
-const JUTSU_COST_BY_RANK = {
-  'E': 'Mínimo (fôlego e foco básico).',
-  'D': 'Baixo (pequeno desgaste de chakra).',
-  'C': 'Moderado (consome reserva padrão de combate).',
-  'B': 'Alto (exige controle rigoroso e recuperação breve).',
-  'A': 'Elevado (limita repetições seguidas no mesmo dia).',
-  'S': 'Severo (risco real de exaustão física ou dano colateral).',
-  'SS': 'Extremo / Catastrófico (uso restrito a arcos lendários).'
-};
-
-const JUTSU_LIMIT_BY_CAT = {
-  'Ninjutsu': 'Sujeito a vantagem elemental oposta e barreiras de selamento.',
-  'Taijutsu': 'Exige alcance curto ou pressão física; vulnerável a imobilizações.',
-  'Genjutsu': 'Pode ser quebrado com Kai, dor súbita ou chakra de aliado.',
-  'Dōjutsu': 'Exige linhagem compatível; dreno ocular progressivo em uso longo.',
-  'Fūinjutsu': 'Depende de preparo, inscrição ou toque direto preciso.',
-  'Shinjutsu': 'Raridade absoluta; exige linhagem Ōtsutsuki ou marca divina.',
-  'Senjutsu': 'Exige equilíbrio de energia natural; excesso desestabiliza o corpo.',
-  'Kinjutsu': 'Proibido por alto risco de morte, sequela permanente ou custo de vida.',
-  'Kekkei Genkai': 'Restrito a portadores de linhagem genética dupla compatível.',
-  'Kekkei Tōta': 'Exige domínio simultâneo de três naturezas básicas.',
-  'Karma / Ferramenta Ninja': 'Depende de carga, cartuchos ou estabilidade do selo.',
-  'Kuchiyose': 'Requer pacto ativo, sangue e compatibilidade com a criatura.'
-};
-
-function buildJutsusCatalog3000() {
-  const catalog = [];
-  const used = new Set();
-
-  const pushUnique = (entry) => {
-    const key = entry.name.toLowerCase();
-    if (used.has(key)) return false;
-    used.add(key);
-    catalog.push({
-      id: `JT-${String(catalog.length + 1).padStart(4, '0')}`,
-      ...entry
-    });
-    return true;
-  };
-
-  // 1) Inserir núcleo canônico autêntico
-  JUTSUS_CANON_CORE.forEach(j => pushUnique(j));
-
-  // 2) Expandir até 3.060 técnicas únicas distribuídas em todas as 12 categorias
-  const TARGET = 3060;
-  let seed = 1337;
-  const rnd = () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
-
-  // Garantir cota mínima robusta em cada categoria especial (incluindo Shinjutsu, Dōjutsu, Fūinjutsu)
-  const quotas = [
-    ['Ninjutsu', 820], ['Taijutsu', 380], ['Genjutsu', 280], ['Dōjutsu', 260],
-    ['Fūinjutsu', 300], ['Shinjutsu', 120], ['Senjutsu', 210], ['Kinjutsu', 180],
-    ['Kekkei Genkai', 240], ['Kekkei Tōta', 75], ['Karma / Ferramenta Ninja', 110], ['Kuchiyose', 110]
-  ];
-
-  const catCounts = {};
-  catalog.forEach(j => { catCounts[j.category] = (catCounts[j.category] || 0) + 1; });
-
-  for (const [cat, targetCat] of quotas) {
-    const prefixes = JUTSU_PREFIXES[cat] || ['Arte'];
-    let guard = 0;
-    while ((catCounts[cat] || 0) < targetCat && guard < targetCat * 20) {
-      guard++;
-      const pre = prefixes[Math.floor(rnd() * prefixes.length)];
-      const suf = JUTSU_SUFFIXES[Math.floor(rnd() * JUTSU_SUFFIXES.length)];
-      const nat = (cat === 'Shinjutsu') ? 'Divino (Shinjutsu)'
-        : (cat === 'Dōjutsu') ? (rnd() < 0.35 ? 'Espaço-Tempo' : 'Yin')
-        : (cat === 'Taijutsu') ? 'Sem Elemento'
-        : (cat === 'Genjutsu') ? 'Yin'
-        : JUTSU_NATURES[Math.floor(rnd() * JUTSU_NATURES.length)];
-      const styleTag = (nat === 'Sem Elemento' || nat === 'Yin' || nat === 'Yang' || nat === 'Yin-Yang' || nat === 'Divino (Shinjutsu)' || nat === 'Espaço-Tempo')
-        ? ''
-        : ` (${nat.split(' ')[0]})`;
-      const variant = guard > prefixes.length * 4 ? ` — Forma ${Math.floor(rnd() * 9) + 2}` : '';
-      const name = `${cat === 'Ninjutsu' && nat !== 'Sem Elemento' ? nat.split(' ')[0] + ': ' : ''}${pre} ${suf}${styleTag}${variant}`.trim();
-      const rank = cat === 'Shinjutsu'
-        ? (rnd() < 0.65 ? 'SS' : 'S')
-        : cat === 'Kekkei Tōta'
-        ? (rnd() < 0.55 ? 'SS' : 'S')
-        : JUTSU_RANKS[Math.min(JUTSU_RANKS.length - 1, Math.floor(Math.pow(rnd(), 0.85) * JUTSU_RANKS.length))];
-      const origin = (cat === 'Shinjutsu' || cat === 'Karma / Ferramenta Ninja')
-        ? (rnd() < 0.35 ? 'Canônico (Boruto)' : 'Original (Ilhas Shinobi)')
-        : (rnd() < 0.25 ? JUTSU_ORIGINS_POOL[Math.floor(rnd() * 3)] : 'Original (Ilhas Shinobi)');
-      const ok = pushUnique({
-        name,
-        category: cat,
-        rank,
-        nature: nat,
-        origin,
-        cost: JUTSU_COST_BY_RANK[rank],
-        limit: JUTSU_LIMIT_BY_CAT[cat],
-        desc: `Técnica de ${cat} (${nat}) classificada como Rank ${rank}, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.`
-      });
-      if (ok) catCounts[cat] = (catCounts[cat] || 0) + 1;
-    }
-  }
-
-  // Fallback para garantir TARGET exato se alguma colisão residual ocorrer
-  let extra = 1;
-  while (catalog.length < TARGET) {
-    const nat = JUTSU_NATURES[extra % JUTSU_NATURES.length];
-    const cat = JUTSU_CATEGORIES[extra % JUTSU_CATEGORIES.length];
-    const rank = JUTSU_RANKS[(extra * 3) % JUTSU_RANKS.length];
-    pushUnique({
-      name: `Estilo Shinobi #${extra}: ${nat.split(' ')[0]} ${JUTSU_SUFFIXES[extra % JUTSU_SUFFIXES.length]}`,
-      category: cat,
-      rank,
-      nature: nat,
-      origin: 'Original (Ilhas Shinobi)',
-      cost: JUTSU_COST_BY_RANK[rank],
-      limit: JUTSU_LIMIT_BY_CAT[cat],
-      desc: `Técnica original catalogada no acervo Shinobi para manter o catálogo acima de 3.000 jutsus.`
-    });
-    extra++;
-  }
-
-  return catalog;
-}
-
-const JUTSUS_CATALOG_3000 = buildJutsusCatalog3000();
-
+const JUTSUS_CATALOG_3000 = codexColecao('JUTSUS_CATALOG_3000');
 
 function capturePrisonerFromStory(info) {
   if (!info || !info.name || !info.sceneId) {
@@ -2568,14 +1509,9 @@ function capturePrisonerFromStory(info) {
   return rec;
 }
 
-
 // ============================================================================
 // BANDO, PREÇOS E BOATOS: contas usadas pelas telas e pelos motores
 // ============================================================================
-
-
-
-
 
 // 16-20: Economia & Comércio
 function pro50SeaInflationIndex(sea) {
@@ -2638,267 +1574,14 @@ function pro50InitKeyboardNav() {
   });
 }
 
-
-
-
-
-const JUJUTSU_CATEGORIES = [
-  'Técnica Inata',
-  'Expansão de Domínio',
-  'Domínio Simples / Anti-Domínio',
-  'Energia Amaldiçoada / Voto',
-  'Restrição Celestial'
-];
-const JUJUTSU_GRADES = ['Grau 4', 'Grau 3', 'Grau 2', 'Grau 1', 'Grau Especial'];
-
-const JUJUTSU_CATALOG_RAW = [
-  // TÉCNICAS INATAS (Canônicas)
-  { name: 'Ilimitado — Infinito (Mukagen)', category: 'Técnica Inata', grade: 'Grau Especial', origin: 'Canônico (JJK)', sureHit: 'Não', cost: 'Sem os Seis Olhos, drena toda a energia em segundos.', limit: 'Bypassado por Expansão de Domínio, Amplificação de Domínio ou Lança Invertida do Céu.', desc: 'Divide continuamente o espaço entre o usuário e qualquer ameaça, tornando ataques físicos incapazes de alcançá-lo.' },
-  { name: 'Lapso da Técnica: Azul (Ao)', category: 'Técnica Inata', grade: 'Grau Especial', origin: 'Canônico (JJK)', sureHit: 'Não', cost: 'Alto fluxo de energia negativa amplificado.', limit: 'Se mal posicionado, puxa aliados e destroços na mesma direção.', desc: 'Cria uma singularidade de atração espacial que suga matéria e inimigos para o ponto focal.' },
-  { name: 'Reversão da Técnica: Vermelho (Aka)', category: 'Técnica Inata', grade: 'Grau Especial', origin: 'Canônico (JJK)', sureHit: 'Não', cost: 'Requer Técnica Amaldiçoada Reversa (dobro do custo energético).', limit: 'Energia positiva mal controlada colapsa antes do disparo.', desc: 'Gera força de repulsão explosiva capaz de arremessar e esmagar maldições de Grau Especial.' },
-  { name: 'Técnica do Vazio: Roxo (Murasaki)', category: 'Técnica Inata', grade: 'Grau Especial', origin: 'Canônico (JJK)', sureHit: 'Não', cost: 'Fusão simultânea de Azul e Vermelho; exige precisão absoluta.', limit: 'Tempo de carga perceptível a adversários de nível máximo.', desc: 'Massa imaginária que apaga toda matéria sólida no trajeto do disparo.' },
-  { name: 'Dez Sombras (Tokusa no Kage Bōjutsu)', category: 'Técnica Inata', grade: 'Grau Especial', origin: 'Canônico (JJK)', sureHit: 'Não', cost: 'Exige domar cada shikigami em ritual solo antes de invocá-lo.', limit: 'Shikigami destruído em combate não renasce (suas habilidades se fundem às sombras restantes).', desc: 'Invoca até dez shikigamis moldados a partir das sombras e permite transitar dentro delas.' },
-  { name: 'General Divino Mahoraga', category: 'Técnica Inata', grade: 'Grau Especial', origin: 'Canônico (JJK)', sureHit: 'Não', cost: 'Ritual mortal — ataca o próprio invocador até ser derrotado.', limit: 'Precisa ser destruído por ataque novo antes que a roda gire e complete a adaptação.', desc: 'Shikigami supremo das Dez Sombras capaz de se adaptar a qualquer fenômeno após ser atingido.' },
-  { name: 'Santuário — Desmantelar (Kai)', category: 'Técnica Inata', grade: 'Grau Especial', origin: 'Canônico (JJK)', sureHit: 'Não', cost: 'Energia moderada para cortes invisíveis rápidos.', limit: 'Reduzido contra corpos com reforço extremo ou barreiras anti-técnica.', desc: 'Dispara cortes invisíveis de longo alcance contra alvos e estruturas.' },
-  { name: 'Santuário — Clivar (Hachi)', category: 'Técnica Inata', grade: 'Grau Especial', origin: 'Canônico (JJK)', sureHit: 'Não', cost: 'Exige contato próximo ou acerto garantido dentro do domínio.', limit: 'Inútil à distância longa fora da Expansão de Domínio.', desc: 'Ajusta automaticamente a força do corte à resistência e energia do oponente.' },
-  { name: 'Fornalha Divina (Kamino / Fuga)', category: 'Técnica Inata', grade: 'Grau Especial', origin: 'Canônico (JJK)', sureHit: 'Não', cost: 'Restrita por voto vinculativo; exige Desmantelar e Clivar antes.', limit: 'Mais lenta em combate aberto fora da poeira explosiva do Santuário.', desc: 'Flecha de chamas que detona toda a área em calor apocalíptico.' },
-  { name: 'Manipulação de Espíritos Amaldiçoados', category: 'Técnica Inata', grade: 'Grau Especial', origin: 'Canônico (JJK)', sureHit: 'Não', cost: 'Obrigação de engolir cada maldição reduzida a esfera negra.', limit: 'Só absorve diretamente maldições dois graus abaixo sem enfraquecê-las antes.', desc: 'Absorve, armazena e invoca exércitos inteiros de maldições sob comando.' },
-  { name: 'Uzumaki (Espiral Suprema)', category: 'Técnica Inata', grade: 'Grau Especial', origin: 'Canônico (JJK)', sureHit: 'Não', cost: 'Destrói todas as maldições usadas como combustível.', limit: 'Desgasta severamente o estoque acumulado do usuário.', desc: 'Comprime maldições em um feixe destrutivo e extrai a técnica de maldições de Grau 1+.' },
-  { name: 'Cópia (Rika / Mimicry)', category: 'Técnica Inata', grade: 'Grau Especial', origin: 'Canônico (JJK)', sureHit: 'Não', cost: 'Exige que Rika consuma parte do alvo ou conexão ativa (5 min de pico).', limit: 'Fora do limite de 5 minutos, o acesso às técnicas copiadas fecha.', desc: 'Permite replicar e combinar técnicas inatas de múltiplos feiticeiros.' },
-  { name: 'Manipulação de Sangue (Sekketsu Sōjutsu)', category: 'Técnica Inata', grade: 'Grau 1', origin: 'Canônico (JJK)', sureHit: 'Não', cost: 'Perda contínua de sangue causa anemia e colapso em humanos comuns.', limit: 'Vulnerável a ambientes encharcados ou corte abrupto de hemorragia.', desc: 'Controla fluxo, pressão e temperatura do próprio sangue para lâminas, reforço e Sangue Perfurante.' },
-  { name: 'Sangue Perfurante (Senketsu)', category: 'Técnica Inata', grade: 'Grau 1', origin: 'Canônico (JJK)', sureHit: 'Não', cost: 'Pressurização intensa com ambas as mãos.', limit: 'Trajetória reta previsível após o primeiro disparo.', desc: 'Jato supersônico de sangue capaz de perfurar aço e armaduras.' },
-  { name: 'Boogie Woogie', category: 'Técnica Inata', grade: 'Grau 1', origin: 'Canônico (JJK)', sureHit: 'Não', cost: 'Bater palmas com precisão; depende de alvos com energia amaldiçoada.', limit: 'Objetos sem energia amaldiçoada não podem ser trocados.', desc: 'Troca instantaneamente a posição de quaisquer dois seres ou itens com energia ao alcance.' },
-  { name: 'Transfiguração Ociosa (Muitenpen)', category: 'Técnica Inata', grade: 'Grau Especial', origin: 'Canônico (JJK)', sureHit: 'Não', cost: 'Exige tocar o alvo com a palma da mão.', limit: 'Não afeta facilmente quem protege a própria alma com consciência.', desc: 'Remolda diretamente a forma da alma do alvo, alterando seu corpo de modo irreversível.' },
-  { name: 'Técnica da Proporção (7:3 / Tookaku)', category: 'Técnica Inata', grade: 'Grau 1', origin: 'Canônico (JJK)', sureHit: 'Não', cost: 'Foco visual exato sobre a linha de divisão.', limit: 'Fora da marca 7:3, o golpe perde o efeito crítico garantido.', desc: 'Divide o alvo na razão 7:3 e transforma o ponto marcado em ponto fraco absoluto.' },
-  { name: 'Feitiçaria de Projeção (Tōsha Juhō)', category: 'Técnica Inata', grade: 'Grau 1', origin: 'Canônico (JJK)', sureHit: 'Não', cost: 'Qualquer desvio da coreografia de 24 quadros congela o próprio usuário.', limit: 'Adversários que compreendem os 24 FPS podem interceptar o movimento.', desc: 'Divide um segundo em 24 quadros e atinge velocidade supersônica ao seguir a sequência.' },
-  { name: 'Fala Amaldiçoada (Jugon)', category: 'Técnica Inata', grade: 'Grau 1', origin: 'Canônico (JJK)', sureHit: 'Não', cost: 'Forte dano à garganta proporcional ao poder do alvo.', limit: 'Contra alvos muito mais fortes, o usuário cospe sangue instantaneamente.', desc: 'Infunde comandos verbais com energia amaldiçoada forçando o alvo a obedecer.' },
-  { name: 'Ressonância (Karametou)', category: 'Técnica Inata', grade: 'Grau 2', origin: 'Canônico (JJK)', sureHit: 'Não', cost: 'Exige um fragmento físico ligado ao alvo (sangue, fio, boneco).', limit: 'Sem parte do alvo ou conexão espiritual, não dispara.', desc: 'Transfere dano direto à alma e ao corpo através de um boneco de palha e pregos.' },
-  { name: 'Construção (Kōchiku)', category: 'Técnica Inata', grade: 'Grau 2', origin: 'Canônico (JJK)', sureHit: 'Não', cost: 'Consumo brutal de energia — cria uma única bala por dia em usuários fracos.', limit: 'Ineficiente sem reservas monumentais como as de Yorozu.', desc: 'Materializa matéria real a partir do nada com base em energia amaldiçoada.' },
-  { name: 'Formação de Gelo (Kōgi)', category: 'Técnica Inata', grade: 'Grau Especial', origin: 'Canônico (JJK)', sureHit: 'Não', cost: 'Exige resfriar o ar e manter a energia contínua.', limit: 'Derrete diante de calor extremo de Grau Especial.', desc: 'Congela ar, água e corpos instantaneamente em esculturas mortais de gelo.' },
-  { name: 'Sistema Anti-Gravidade', category: 'Técnica Inata', grade: 'Grau Especial', origin: 'Canônico (JJK)', sureHit: 'Não', cost: 'Alcance curto e recarga curta entre ativações.', limit: 'Eficácia máxima ocorre apenas dentro de poucos metros ao redor do usuário.', desc: 'Anula ou inverte a gravidade numa zona circular, esmagando atacantes.' },
-  { name: 'Comediante (Takaba)', category: 'Técnica Inata', grade: 'Grau Especial', origin: 'Canônico (JJK)', sureHit: 'Não', cost: 'Só funciona se o próprio usuário acreditar de verdade que a piada tem graça.', limit: 'Se perder a confiança ou ficar sério/amedrontado, o efeito desliga.', desc: 'Manifesta na realidade qualquer situação cômica imaginada pelo usuário.' },
-  { name: 'Estrela Cadente (Kirara — Rendezvous)', category: 'Técnica Inata', grade: 'Grau 2', origin: 'Canônico (JJK)', sureHit: 'Não', cost: 'Requer tocar previamente a energia de cada alvo para marcá-lo.', limit: 'Pode ser desfeito ao descobrir a ordem correta das estrelas.', desc: 'Impõe uma ordem astronômica obrigatória de aproximação entre cinco marcas.' },
-  { name: 'Espaço-Tempo Cortante (Sky Manipulation)', category: 'Técnica Inata', grade: 'Grau 1', origin: 'Canônico (JJK)', sureHit: 'Não', cost: 'Desgaste constante em combates prolongados.', limit: 'Pode ser superado por ataques sem trajetória ou de área absoluta.', desc: 'Agarra e dobra o próprio céu como um pano, desviando golpes e disparando Quebra de Gelo.' },
-  { name: 'Maré de Peixes (Disaster Tides)', category: 'Técnica Inata', grade: 'Grau Especial', origin: 'Canônico (JJK)', sureHit: 'Não', cost: 'Volume imenso de energia maldita.', limit: 'Fora do domínio, menos letal contra usuários muito móveis.', desc: 'Convoca torrentes abissais e enxames de shikigamis marinhos vorazes.' },
-  { name: 'Chamas do Desastre (Jogo)', category: 'Técnica Inata', grade: 'Grau Especial', origin: 'Canônico (JJK)', sureHit: 'Não', cost: 'Dreno intenso para erupções em larga escala.', limit: 'Contido por técnicas espaciais absolutas como o Infinito.', desc: 'Explode o ambiente com lava, insetos incendiários e meteoros de magma.' },
-  { name: 'Plantas do Desastre (Hanami)', category: 'Técnica Inata', grade: 'Grau Especial', origin: 'Canônico (JJK)', sureHit: 'Não', cost: 'Exige drenar energia de vegetação viva ao redor para seu ápice.', limit: 'Raízes grandes podem ser cortadas ou queimadas antes de prender o alvo.', desc: 'Manipula raízes colossais, flores tranquilizantes e sementes parasitas de energia.' },
-
-  // EXPANSÕES DE DOMÍNIO (Domain Expansions)
-  { name: 'Vazio Ilimitado (Muryōkūsho)', category: 'Expansão de Domínio', grade: 'Grau Especial', origin: 'Canônico (JJK)', sureHit: 'Sim — Sobrecarga infinita de informações sensoriais', cost: 'Energia extrema; mesmo 0,2s exige preparo mental severo.', limit: 'Quem estiver em contato direto com o usuário fica imune ao acerto garantido.', desc: 'Força o cérebro do oponente a processar informações infinitas, paralisando-o completamente.' },
-  { name: 'Santuário Malevolente (Fukuma Mizushi)', category: 'Expansão de Domínio', grade: 'Grau Especial', origin: 'Canônico (JJK)', sureHit: 'Sim — Clivar e Desmantelar contínuos', cost: 'Reserva colossal de energia amaldiçoada.', limit: 'Por não fechar barreira externa, o alvo pode tentar correr para fora do raio de 200m.', desc: 'Domínio sem barreira fechada que fatia ininterruptamente tudo com e sem energia amaldiçoada no raio.' },
-  { name: 'Jardim de Quimeras Sombrias (Kangō An\'eitei)', category: 'Expansão de Domínio', grade: 'Grau Especial', origin: 'Canônico (JJK)', sureHit: 'Incompleto (sem acerto garantido fechado)', cost: 'Consumo extremo para manter o ambiente inundado de sombras.', limit: 'Exige ambiente fechado (caverna/prédio) para substituir a barreira.', desc: 'Transforma o solo em sombra líquida profunda e multiplica clones e shikigamis.' },
-  { name: 'Auto-Encarnação da Perfeição (Jihei Endonka)', category: 'Expansão de Domínio', grade: 'Grau Especial', origin: 'Canônico (JJK)', sureHit: 'Sim — Transfiguração Ociosa garantida', cost: 'Alto risco contra inimigos que atacam a alma de volta.', limit: 'Pode ser quebrada de fora ou anulada por confronto de domínios.', desc: 'Faz o usuário tocar automaticamente a alma de todos os presos dentro da barreira.' },
-  { name: 'Caixão da Montanha de Ferro (Gaikan Tecchisen)', category: 'Expansão de Domínio', grade: 'Grau Especial', origin: 'Canônico (JJK)', sureHit: 'Sim — Calor e rochas vulcânicas contínuos', cost: 'Consumo severo de energia.', limit: 'Perde a disputa de barreira contra domínios mais refinados como o Vazio Ilimitado.', desc: 'Interior de um vulcão ativo onde até feiticeiros comuns viram cinzas apenas ao entrar.' },
-  { name: 'Horizonte do Skandha Cativante', category: 'Expansão de Domínio', grade: 'Grau Especial', origin: 'Canônico (JJK)', sureHit: 'Sim — Enxame infinito de shikigamis marinhos', cost: 'Altíssimo gasto para sustentar a praia ilusória.', limit: 'Se o acerto garantido for anulado por Domínio Simples ou Cesta, o poder cai drasticamente.', desc: 'Cria uma praia tropical idílica repleta de criaturas abissais que mordem sem errar.' },
-  { name: 'Sentença Mortal (Chūbatsu Shikkō)', category: 'Expansão de Domínio', grade: 'Grau Especial', origin: 'Canônico (JJK)', sureHit: 'Sim — Tribunal sem violência obrigatória', cost: 'Não permite ataque direto até o veredito do juiz.', limit: 'Depende de provas reais e da defesa jurídica do réu.', desc: 'Impõe um julgamento vinculativo que pode confiscar a técnica inata ou decretar Pena de Morte.' },
-  { name: 'Jogo de Azar Mortal (Zashiki Bakuto)', category: 'Expansão de Domínio', grade: 'Grau Especial', origin: 'Canônico (JJK)', sureHit: 'Sim — Regras de pachinko entregues direto à mente', cost: 'Depende de sorte e sequência de giros para o jackpot.', limit: 'Vulnerável durante os giros antes do bônus infinito.', desc: 'Ao acertar o jackpot, concede energia amaldiçoada infinita e cura automática por 4m11s.' },
-  { name: 'Amor Mútuo Autêntico (Shingan Sōai)', category: 'Expansão de Domínio', grade: 'Grau Especial', origin: 'Canônico (JJK)', sureHit: 'Sim — Técnica escolhida das espadas', cost: 'Energia extrema e coordenação com Rika.', limit: 'As katanas espalhadas só revelam a técnica após o empunhamento.', desc: 'Campo de cruzes e katanas onde cada lâmina contém uma técnica copiada aleatória.' },
-  { name: 'Profusão do Útero (Taizō Hen\'ya)', category: 'Expansão de Domínio', grade: 'Grau Especial', origin: 'Canônico (JJK)', sureHit: 'Sim — Esmagamento gravitacional sem barreira', cost: 'Energia colossal nível antigo.', limit: 'Pode ser desmontada se a barreira externa for subvertida por Tengen/Domínio Simples.', desc: 'Domínio de barreira aberta focado em esmagar imediatamente o corpo e o chão do alvo.' },
-  { name: 'Três Dobras de Aflição (Yorozu)', category: 'Expansão de Domínio', grade: 'Grau Especial', origin: 'Canônico (JJK)', sureHit: 'Sim — Esfera Perfeita com pressão infinita', cost: 'Consumo extremo combinado com Construção.', limit: 'Destruída se Mahoraga já estiver adaptado ao metal líquido.', desc: 'Garante o acerto da Esfera Perfeita, pulverizando qualquer matéria tocada.' },
-  { name: 'Lua da Noite da Célula Temporal (Naoya)', category: 'Expansão de Domínio', grade: 'Grau Especial', origin: 'Canônico (JJK)', sureHit: 'Sim — Divisão celular em 24 quadros', cost: 'Alto gasto de energia.', limit: 'Ignora pessoas com Restrição Celestial total (sem energia amaldiçoada).', desc: 'Qualquer célula que se mova fora do ritmo de 24 FPS é dilacerada.' },
-  { name: 'Jardim da Sepultura Sombria (Original — East Blue)', category: 'Expansão de Domínio', grade: 'Grau 1', origin: 'Original (Grand Line)', sureHit: 'Sim — Peso das ondas marinhas', cost: 'Exaustão severa em mar aberto.', limit: 'Raio curto de 25m; desfaz-se se o usuário afundar.', desc: 'Inunda o convés com névoa salgada densa que duplica o peso dos movimentos inimigos.' },
-
-  // DOMÍNIOS SIMPLES & ANTI-DOMÍNIO
-  { name: 'Domínio Simples — Nova Escola das Sombras', category: 'Domínio Simples / Anti-Domínio', grade: 'Grau 2', origin: 'Canônico (JJK)', sureHit: 'Anula o acerto garantido', cost: 'Exige postura fixa com ambos os pés no chão (salvo exceções).', limit: 'Rompe rapidamente contra Expansões de Domínio de Grau Especial.', desc: 'Cria uma pequena barreira circular ao redor do usuário que desativa o efeito garantido do domínio inimigo.' },
-  { name: 'Domínio Simples: Saque Rápido (Batto Sword Drawing)', category: 'Domínio Simples / Anti-Domínio', grade: 'Grau 1', origin: 'Canônico (JJK)', sureHit: 'Contra-ataque automático ao entrar no raio', cost: 'Requer espada embainhada e foco contínuo.', limit: 'Se a lâmina quebrar ou o passo falhar, o contra-ataque é interrompido.', desc: 'Acelera automaticamente o saque da espada quando qualquer ameaça invade o círculo.' },
-  { name: 'Domínio Simples: Lua Vespertina (Yūzuki)', category: 'Domínio Simples / Anti-Domínio', grade: 'Grau 1', origin: 'Canônico (JJK)', sureHit: 'Anula técnicas e amplia a lâmina', cost: 'Elevado desgaste muscular.', limit: 'Não sustenta choques prolongados contra maldições de Grau Especial.', desc: 'Estende o domínio simples pela própria lâmina, reforçando defesa e alcance.' },
-  { name: 'Cesta de Vime Oca (Hōki no Kago)', category: 'Domínio Simples / Anti-Domínio', grade: 'Grau 2', origin: 'Canônico (JJK)', sureHit: 'Anula acerto garantido', cost: 'Requer manter o selo de mão durante o uso.', limit: 'Deixa as mãos ocupadas enquanto sustenta a cesta (salvo usuários com quatro braços).', desc: 'Técnica anti-domínio antiga que entrelaça energia para neutralizar o acerto garantido.' },
-  { name: 'Emoção da Pétala Cadente (Rakka no Jō)', category: 'Domínio Simples / Anti-Domínio', grade: 'Grau 1', origin: 'Canônico (JJK)', sureHit: 'Contra-ataca o impacto garantido automaticamente', cost: 'Alto desgaste contínuo ao envolver o corpo.', limit: 'Ineficaz contra efeitos mentais/não-físicos como o Vazio Ilimitado.', desc: 'Manto de energia dos Grandes Clãs que dispara força de oposição assim que um golpe garantido toca o corpo.' },
-  { name: 'Amplificação de Domínio (Ryōiki Ten\'en)', category: 'Domínio Simples / Anti-Domínio', grade: 'Grau 1', origin: 'Canônico (JJK)', sureHit: 'Neutraliza técnicas inatas ao contato', cost: 'Impossibilita usar a própria técnica inata ao mesmo tempo.', limit: 'Não neutraliza técnicas de saída máxima completamente reforçadas.', desc: 'Reveste o próprio corpo com um domínio vazio que absorve e desliga a técnica do oponente ao tocar.' },
-
-  // ENERGIA AMALDIÇOADA & VOTOS VINCULATIVOS
-  { name: 'Kokusen (Raio Negro / Black Flash)', category: 'Energia Amaldiçoada / Voto', grade: 'Grau Especial', origin: 'Canônico (JJK)', sureHit: 'Não', cost: 'Exige impacto com energia em 0,000001 segundo do golpe físico.', limit: 'Não pode ser disparado sob comando garantido — depende de estado de foco ("zona").', desc: 'Distorção espacial que eleva o poder do golpe à potência de 2,5 e amplia a compreensão de energia.' },
-  { name: 'Técnica Amaldiçoada Reversa (Hanten Jutsushiki)', category: 'Energia Amaldiçoada / Voto', grade: 'Grau Especial', origin: 'Canônico (JJK)', sureHit: 'Não', cost: 'Multiplica energia negativa por negativa — consome o dobro.', limit: 'Veneno complexo e danos cerebrais exigem maestria rara.', desc: 'Gera energia positiva pura para regenerar membros, órgãos e ferimentos graves.' },
-  { name: 'Véu (Tobari)', category: 'Energia Amaldiçoada / Voto', grade: 'Grau 3', origin: 'Canônico (JJK)', sureHit: 'Não', cost: 'Baixo gasto para esconder áreas pequenas.', limit: 'Barreiras grandes podem ser perfuradas por força bruta ou restrições mal impostas.', desc: 'Cúpula negra que oculta combates e fenômenos dos olhos de civis.' },
-  { name: 'Voto Vinculativo — Revelar a Própria Técnica', category: 'Energia Amaldiçoada / Voto', grade: 'Grau 2', origin: 'Canônico (JJK)', sureHit: 'Não', cost: 'Entrega vantagem tática real ao inimigo ao explicar como o poder funciona.', limit: 'Quebrar um voto consigo mesmo remove o bônus; quebrar com outro traz punição severa.', desc: 'Ao explicar o funcionamento da técnica ao oponente, eleva sua potência e alcance.' },
-  { name: 'Voto Vinculativo — Hora Extra (Nanami)', category: 'Energia Amaldiçoada / Voto', grade: 'Grau 1', origin: 'Canônico (JJK)', sureHit: 'Não', cost: 'Reduz a energia amaldiçoada durante o horário normal de serviço.', limit: 'Vantagem só ativa estritamente após o fim do expediente.', desc: 'Limita o poder no turno diurno para disparar um aumento explosivo após o horário.' },
-  { name: 'Punho Divergente (Keiteiken)', category: 'Energia Amaldiçoada / Voto', grade: 'Grau 2', origin: 'Canônico (JJK)', sureHit: 'Não', cost: 'Atraso intencional no fluxo de energia após o impacto físico.', limit: 'Superado por golpes de precisão absoluta como o Raio Negro.', desc: 'Produz um segundo impacto retardado de energia após o soco inicial.' },
-  { name: 'Barreira de Domínio Simples Marinho (Original)', category: 'Domínio Simples / Anti-Domínio', grade: 'Grau 2', origin: 'Original (Grand Line)', sureHit: 'Anula impactos de área no convés', cost: 'Dreno moderado de fôlego durante tempestades.', limit: 'Área restrita a um raio de 4m ao redor do mastro.', desc: 'Adaptação de navegadores-feiticeiros para conter ataques espirituais em alto-mar.' },
-
-  // RESTRIÇÃO CELESTIAL
-  { name: 'Restrição Celestial — Corpo de Aço (0 Energia)', category: 'Restrição Celestial', grade: 'Grau Especial', origin: 'Canônico (JJK)', sureHit: 'Imune ao acerto garantido de domínios fechados', cost: 'Sacrifica 100% da energia amaldiçoada e técnicas inatas.', limit: 'Não enxerga maldições diretamente sem sentidos aguçados ou óculos especiais.', desc: 'Em troca da ausência total de energia, concede força, velocidade, cura e sentidos sobre-humanos.' },
-  { name: 'Restrição Celestial — Alcance Continental (Mechamaru)', category: 'Restrição Celestial', grade: 'Grau 1', origin: 'Canônico (JJK)', sureHit: 'Não', cost: 'Corpo físico extremamente frágil e incapacitado.', limit: 'Exige marionetes físicas como intermediários em campo.', desc: 'Em troca de um corpo frágil, permite projetar energia e controlar marionetes por todo um país.' },
-  { name: 'Ferramenta Amaldiçoada — Lança Invertida do Céu', category: 'Restrição Celestial', grade: 'Grau Especial', origin: 'Canônico (JJK)', sureHit: 'Anula técnicas ativas ao contato', cost: 'Exige combate corpo a corpo próximo.', limit: 'Raridade absoluta; arma lendária de Grau Especial.', desc: 'Adaga única capaz de desligar à força qualquer técnica amaldiçoada tocada.' },
-  { name: 'Ferramenta Amaldiçoada — Katana da Alma Dividida', category: 'Restrição Celestial', grade: 'Grau Especial', origin: 'Canônico (JJK)', sureHit: 'Ignora dureza física', cost: 'Só revela seu corte real para quem enxerga a alma de objetos e seres.', limit: 'Em mãos comuns, funciona apenas como uma lâmina forte.', desc: 'Corta diretamente a alma do alvo, ignorando armaduras e resistência física.' },
-  { name: 'Ferramenta Amaldiçoada — Nuvem Brincalhona', category: 'Restrição Celestial', grade: 'Grau Especial', origin: 'Canônico (JJK)', sureHit: 'Não', cost: 'Nenhuma técnica embutida — depende puramente da força bruta do portador.', limit: 'Inútil para compensar falta de condicionamento físico.', desc: 'Bastão de três seções que escala seu impacto diretamente com a força muscular.' }
-];
-
 // Expansão estruturada (originais + variações táticas) para um acervo robusto (120 técnicas únicas)
-const JUJUTSU_CATALOG = (() => {
-  const out = [];
-  const used = new Set();
-  const push = (entry) => {
-    const k = entry.name.toLowerCase();
-    if (used.has(k)) return;
-    used.add(k);
-    out.push({ id: `JJ-${String(out.length + 1).padStart(3, '0')}`, ...entry });
-  };
-  JUJUTSU_CATALOG_RAW.forEach(push);
-
-  const origInatas = [
-    ['Âncora Espectral', 'Grau 1', 'Fixa o peso de um navio no corpo do inimigo por 5 segundos.'],
-    ['Maré de Cinzas', 'Grau 2', 'Transforma fumaça de canhão em ondas densas de energia negativa.'],
-    ['Bússola da Alma', 'Grau 2', 'Aponta a direção do rancor mais forte em um raio de 500m.'],
-    ['Lâmina de Coral Negro', 'Grau 1', 'Condensa energia em uma serra de coral que dificulta coagulação.'],
-    ['Ecos da Vigia', 'Grau 3', 'Reproduz o último som ouvido em um cômodo até 24 horas antes.'],
-    ['Pêndulo da Tempestade', 'Grau 1', 'Converte balanço do mar em impulso cinético acumulado nos punhos.'],
-    ['Coroa de Sal', 'Grau 2', 'Cria cristais salinos que queimam maldições aquáticas ao contato.'],
-    ['Fio de Velame', 'Grau 2', 'Tece fios invisíveis de energia que cortam e prendem em corredores.'],
-    ['Sino do Naufrágio', 'Grau 1', 'Toca uma frequência baixa que desestabiliza barreiras simples.'],
-    ['Espelho de Piche', 'Grau 2', 'Reflete ilusões rasas de profundidade em superfícies escuras.'],
-    ['Garganta do Vórtice', 'Grau Especial', 'Cria uma mini-correnteza espacial que desvia projéteis e lâminas.'],
-    ['Selo de Ferro-Mar', 'Grau 2', 'Tranca portas e escotilhas com energia amaldiçoada temporária.']
-  ];
-  origInatas.forEach(([nm, grade, desc]) => push({
-    name: `${nm} (Inata Original)`,
-    category: 'Técnica Inata',
-    grade,
-    origin: 'Original (Grand Line)',
-    sureHit: 'Não',
-    cost: 'Consumo proporcional à escala e tempo de manutenção.',
-    limit: 'Neutralizável por Amplificação de Domínio ou corte direto de energia.',
-    desc
-  }));
-
-  const origDomains = [
-    ['Convés das Águas Caladas', 'Grau 1', 'Sim — Desequilíbrio gravitacional lateral', 'Salão inundado que força o inimigo a lutar sem apoio estável.'],
-    ['Farol de Ossos Brancos', 'Grau Especial', 'Sim — Feixe de luz que cega e drena foco', 'Torre costeira infinita cujo foco revela pontos fracos de energia.'],
-    ['Masmorra da Chave Enferrujada', 'Grau 1', 'Sim — Acorrentamento progressivo', 'Corredor de celas que pesa sobre quem carrega culpa ou votos quebrados.'],
-    ['Santuário do Recifrário', 'Grau Especial', 'Sim — Lâminas de coral ascendentes', 'Mar seco cravejado de corais cortantes que emergem sem aviso.'],
-    ['Teatro de Nevoeiro de Bronze', 'Grau 1', 'Sim — Eco retardado de golpes', 'Palco circular que repete cada ataque físico 1 segundo depois.'],
-    ['Abismo da Âncora Eterna', 'Grau Especial', 'Sim — Pressão abissal contínua', 'Fundo do mar seco onde a pressão esmaga quem não sustentar anti-domínio.']
-  ];
-  origDomains.forEach(([nm, grade, sh, desc]) => push({
-    name: `${nm} (Domínio Original)`,
-    category: 'Expansão de Domínio',
-    grade,
-    origin: 'Original (Grand Line)',
-    sureHit: sh,
-    cost: 'Reserva massiva de energia e risco de esgotamento da técnica após queda da barreira.',
-    limit: 'Vulnerável a Domínio Simples, Cesta de Vime Oca ou invasão externa.',
-    desc
-  }));
-
-  const origSimple = [
-    ['Domínio Simples: Passo do Timoneiro', 'Grau 2', 'Pequena esfera de 2m que protege contra impactos de som e pressão.'],
-    ['Domínio Simples: Vigília da Popa', 'Grau 2', 'Permite manter o anti-domínio andando lentamente em linha reta.'],
-    ['Domínio Simples: Nó de Contenção', 'Grau 1', 'Reduz pela metade o alcance de cortes garantidos por 8 segundos.'],
-    ['Anti-Domínio: Casco Espelhado', 'Grau 2', 'Coating fino de energia no peito que absorve um único golpe garantido.'],
-    ['Anti-Domínio: Pétala de Salmoura', 'Grau 1', 'Dispara contra-choque imediato quando tocado por energia de domínio hostil.'],
-    ['Cesta Dupla do Almirante', 'Grau 1', 'Versão reforçada da Cesta de Vime Oca para defesa em dupla.']
-  ];
-  origSimple.forEach(([nm, grade, desc]) => push({
-    name: `${nm} (Original)`,
-    category: 'Domínio Simples / Anti-Domínio',
-    grade,
-    origin: 'Original (Grand Line)',
-    sureHit: 'Anula/reduz acerto garantido',
-    cost: 'Dreno constante de foco e postura disciplinada.',
-    limit: 'Quebra rapidamente se pressionado por Grau Especial.',
-    desc
-  }));
-
-  // Completar para 120 únicas com técnicas gerais de energia e votos
-  let idx = 1;
-  while (out.length < 120) {
-    const cat = JUJUTSU_CATEGORIES[idx % JUJUTSU_CATEGORIES.length];
-    const gr = JUJUTSU_GRADES[idx % JUJUTSU_GRADES.length];
-    push({
-      name: `Técnica Amaldiçoada #${idx}: ${cat.split(' ')[0]} do Mar`,
-      category: cat,
-      grade: gr,
-      origin: 'Original (Grand Line)',
-      sureHit: cat === 'Expansão de Domínio' ? 'Sim — Efeito vinculado à barreira' : 'Não',
-      cost: 'Gasto moderado a alto de energia amaldiçoada.',
-      limit: 'Requer treino, foco e contrapeso narrativo.',
-      desc: `Técnica catalogada no arquivo de ${cat} (${gr}) com custo e limitação rígidos.`
-    });
-    idx++;
-  }
-  return out;
-})();
-
-
+const JUJUTSU_CATALOG = codexColecao('JUJUTSU_CATALOG');
 
 // ============================================================================
 // SISTEMAS UNIVERSAIS DE PODER: HAKI (ESTÁGIOS), RESPIRAÇÃO, NEN & KI
 // Somente leitura — progressão exclusiva em arcos da história (trava East Blue).
 // ============================================================================
-const UNIVERSAL_POWERS_4 = [
-  // ================= HAKI EM ESTÁGIOS =================
-  { id: 'HK-01', system: 'Haki', sub: 'Observação (Kenbunshoku)', stage: 'Estágio 1 — Presença', rank: 'Básico', cost: 'Foco mental leve; cai rapidamente sob pânico.', limit: 'Não lê ataques de inimigos com calma absoluta ou ocultos.', desc: 'Sente a presença, quantidade e emoção básica de seres vivos próximos mesmo de olhos fechados.' },
-  { id: 'HK-02', system: 'Haki', sub: 'Observação (Kenbunshoku)', stage: 'Estágio 2 — Intenção', rank: 'Intermediário', cost: 'Concentração contínua em combate.', limit: 'Sobrecarregado por rajadas simultâneas ou movimentos aleatórios sem intenção.', desc: 'Prevê o próximo ataque imediato lendo a intenção do adversário.' },
-  { id: 'HK-03', system: 'Haki', sub: 'Observação (Kenbunshoku)', stage: 'Estágio 3 — Visão do Futuro', rank: 'Avançado', cost: 'Alto desgaste mental; exige serenidade absoluta em batalha.', limit: 'Qualquer emoção descontrolada desliga a leitura temporal.', desc: 'Enxerga alguns segundos à frente no tempo com clareza suficiente para contra-atacar antes do golpe.' },
-  { id: 'HK-04', system: 'Haki', sub: 'Armamento (Busoshoku)', stage: 'Estágio 1 — Revestimento Invisível', rank: 'Básico', cost: 'Energia moderada para sustentar a película protetora.', limit: 'Quebra contra força física ou Haki superior.', desc: 'Armadura espiritual invisível que reforça golpes e permite tocar o corpo real de Logias.' },
-  { id: 'HK-05', system: 'Haki', sub: 'Armamento (Busoshoku)', stage: 'Estágio 2 — Endurecimento (Koka)', rank: 'Intermediário', cost: 'Gasto contínuo para cobrir membros ou armas.', limit: 'Tempo de manutenção limitado; exaustão desliga o revestimento.', desc: 'Concentra o Haki em camada negra brilhante, elevando drasticamente ataque e defesa.' },
-  { id: 'HK-06', system: 'Haki', sub: 'Armamento (Busoshoku)', stage: 'Estágio 3 — Emissão (Ryuo)', rank: 'Avançado', cost: 'Controle refinado de fluxo para projetar para fora do corpo.', limit: 'Desperdício rápido se o usuário forçar em vez de deixar fluir.', desc: 'Projeta o Haki a curta distância como barreira ou onda de impacto sem contato físico direto.' },
-  { id: 'HK-07', system: 'Haki', sub: 'Armamento (Busoshoku)', stage: 'Estágio 4 — Destruição Interna', rank: 'Mestre', cost: 'Exige domínio absoluto do Ryuo e foco cirúrgico.', limit: 'Poucos lutadores no mundo atingem este nível.', desc: 'Injeta Haki dentro do alvo ou armadura, destruindo-o de dentro para fora.' },
-  { id: 'HK-08', system: 'Haki', sub: 'Rei (Haoshoku)', stage: 'Estágio 1 — Rajada Inconsciente', rank: 'Despertar', cost: 'Exige espírito inato de conquistador e choque emocional.', limit: 'Não pode ser controlado conscientemente; pode atingir aliados.', desc: 'Libera onda involuntária de vontade que derruba adversários de mente fraca.' },
-  { id: 'HK-09', system: 'Haki', sub: 'Rei (Haoshoku)', stage: 'Estágio 2 — Explosão Controlada', rank: 'Intermediário', cost: 'Exaustão espiritual em disparos em massa.', limit: 'Ineficaz para desmaiar lutadores com força de vontade equivalente.', desc: 'Direciona e escolhe exatamente quais alvos receberão a pressão do Rei.' },
-  { id: 'HK-10', system: 'Haki', sub: 'Rei (Haoshoku)', stage: 'Estágio 3 — Revestimento Avançado (ACoC)', rank: 'Yonkou', cost: 'Dreno extremo de vontade e resistência física.', limit: 'Exige maestria rara — golpes ganham força esmagadora sem tocar o alvo.', desc: 'Reveste punhos e armas com Haki do Rei, multiplicando o poder ofensivo em escala lendária.' },
-  { id: 'HK-11', system: 'Haki', sub: 'Rei (Haoshoku)', stage: 'Estágio 4 — Matador de Observação', rank: 'Lendário', cost: 'Pressão contínua de vontade no ápice.', limit: 'Raridade máxima no cânone; exige domínio total do Rei.', desc: 'Neutraliza a respiração e a presença, impedindo o oponente de usar Visão do Futuro.' },
-
-  // ================= RESPIRAÇÕES (DEMON SLAYER) =================
-  { id: 'RS-01', system: 'Respiração', sub: 'Respiração do Sol (Hinokami Kagura)', stage: '13 Formas', rank: 'Suprema', cost: 'Desgaste pulmonar e muscular brutal em sequência contínua.', limit: 'Sem condicionamento extremo, causa febre e falha respiratória.', desc: 'A respiração primordial da qual todas as outras derivam; ciclo contínuo de 12+1 formas flamejantes.' },
-  { id: 'RS-02', system: 'Respiração', sub: 'Respiração da Água', stage: '11 Formas', rank: 'Clássica', cost: 'Moderado; prioriza fluidez sobre força bruta.', limit: 'Menor poder de explosão única frente a Chama ou Rocha.', desc: 'Estilo versátil e adaptável com cortes suaves, giros defensivos e a 11ª Forma (Calmaria).' },
-  { id: 'RS-03', system: 'Respiração', sub: 'Respiração da Chama', stage: '9 Formas', rank: 'Hashira', cost: 'Gasto elevado de vigor em cortes frontais.', limit: 'Abertura defensiva se o ataque principal errar.', desc: 'Cortes diretos e incandescentes focados em romper a guarda com potência máxima.' },
-  { id: 'RS-04', system: 'Respiração', sub: 'Respiração do Trovão', stage: '7 Formas', rank: 'Veloz', cost: 'Sobrecarga extrema nas pernas e tendões.', limit: 'Sequências seguidas podem lesionar os músculos inferiores.', desc: 'Explosões instantâneas de velocidade e saque fulminante (Lampejo do Trovão).' },
-  { id: 'RS-05', system: 'Respiração', sub: 'Respiração da Besta', stage: '10+ Presas', rank: 'Selvagem', cost: 'Forte impacto nas articulações com lâminas duplas.', limit: 'Técnicas improvisadas exigem instinto aguçado para não perder ritmo.', desc: 'Estilo instintivo com espadas serrilhadas, deslocamento espacial tátil e ataques erráticos.' },
-  { id: 'RS-06', system: 'Respiração', sub: 'Respiração do Vento', stage: '9 Formas', rank: 'Hashira', cost: 'Alta intensidade contínua.', limit: 'Exige agressividade total e pouca margem para erro.', desc: 'Cortes espirais violentos que empurram e dilaceram o ar como ciclones.' },
-  { id: 'RS-07', system: 'Respiração', sub: 'Respiração da Rocha', stage: '5 Formas', rank: 'Hashira', cost: 'Peso físico extremo do machado e mangual.', limit: 'Ineficiente em espaços apertados.', desc: 'A mais robusta defensivamente e destrutivamente, usando corrente, machado e esfera.' },
-  { id: 'RS-08', system: 'Respiração', sub: 'Respiração da Névoa', stage: '7 Formas', rank: 'Hashira', cost: 'Exige alternância súbita de ritmo corporal.', limit: 'Perde impacto se o inimigo antecipar a quebra de velocidade.', desc: 'Deslocamento enganoso que confunde a visão do oponente alternando lentidão e rajada.' },
-  { id: 'RS-09', system: 'Respiração', sub: 'Respiração da Serpente', stage: '5 Formas', rank: 'Hashira', cost: 'Flexibilidade extrema de punhos e torso.', limit: 'Alcance reduzido comparado a Som ou Rocha.', desc: 'Cortes curvos e sinuosos que contornam escudos e atingem ângulos mortos.' },
-  { id: 'RS-10', system: 'Respiração', sub: 'Respiração do Inseto', stage: '4 Formas', rank: 'Tática', cost: 'Depende de frascos de veneno de glicínia.', limit: 'Sem veneno compatível, não decapita inimigos resistentes.', desc: 'Estocadas velozes e acrobáticas focadas em injetar venenos letais.' },
-  { id: 'RS-11', system: 'Respiração', sub: 'Respiração do Som', stage: '5 Formas', rank: 'Hashira', cost: 'Usa bombas explosivas em conjunto com lâminas duplas.', limit: 'Requer munição química para máximo desempenho.', desc: 'Combina explosões e leitura rítmica de combate (Partitura Musical).' },
-  { id: 'RS-12', system: 'Respiração', sub: 'Respiração do Amor', stage: '6 Formas', rank: 'Hashira', cost: 'Exige flexibilidade muscular e lâmina-chicote.', limit: 'Fácil de ferir aliados se o chicote não for controlado.', desc: 'Golpes amplos e elásticos em 360° de velocidade altíssima.' },
-  { id: 'RS-13', system: 'Respiração', sub: 'Respiração da Flor', stage: '7 Formas', rank: 'Hashira', cost: 'A forma final (Olhos de Equinócio) causa risco de cegueira.', limit: 'Visão em câmera lenta agride severamente os vasos oculares.', desc: 'Estilo gracioso e preciso focado em contra-ataques cirúrgicos.' },
-  { id: 'RS-14', system: 'Respiração', sub: 'Respiração da Lua', stage: '16 Formas', rank: 'Lendária', cost: 'Consumo extremo de energia e alcance maciço.', limit: 'Quase impossível de replicar fora de um corpo aprimorado.', desc: 'Cortes crescentes em larga escala acompanhados por lâminas lunares imprevisíveis.' },
-  { id: 'RS-15', system: 'Respiração', sub: 'Estado Avançado', stage: 'Marca do Caçador', rank: 'Despertar', cost: 'Febre acima de 39°C e frequência cardíaca acima de 200 bpm.', limit: 'Cobra alto preço na expectativa de vida do portador.', desc: 'Amplifica força, velocidade e acesso ao Mundo Transparente e Lâmina Carmesim.' },
-  { id: 'RS-16', system: 'Respiração', sub: 'Estado Avançado', stage: 'Mundo Transparente', rank: 'Mestre', cost: 'Supressão total de espírito de luta e foco absoluto.', limit: 'Difícil manter durante dor severa ou pânico.', desc: 'Permite enxergar músculos, sangue e articulações do inimigo em câmera lenta.' },
-
-  // ================= NEN (HUNTER X HUNTER) =================
-  { id: 'NN-01', system: 'Nen', sub: 'Princípio Básico', stage: 'Ten (Manto)', rank: 'Base', cost: 'Disciplina constante de contenção de aura.', limit: 'Protege pouco contra golpes de Hatsu avançado.', desc: 'Mantém a aura fluindo suavemente ao redor do corpo, retardando o envelhecimento e contendo perda energética.' },
-  { id: 'NN-02', system: 'Nen', sub: 'Princípio Básico', stage: 'Zetsu (Anulação)', rank: 'Base', cost: 'Zera completamente a defesa física de aura.', limit: 'Um único golpe com aura em estado Zetsu pode ser fatal.', desc: 'Fecha todos os nós de aura, tornando a presença indetectável e acelerando recuperação de fadiga.' },
-  { id: 'NN-03', system: 'Nen', sub: 'Princípio Básico', stage: 'Ren (Explosão)', rank: 'Base', cost: 'Gasta reserva rapidamente se mantido em máximo.', limit: 'Consumo alto sem treino de resistência.', desc: 'Amplifica abruptamente o volume de aura projetada para ataque e intimidação.' },
-  { id: 'NN-04', system: 'Nen', sub: 'Princípio Básico', stage: 'Hatsu (Expressão Pessoal)', rank: 'Base', cost: 'Depende da afinidade nata no hexágono de Nen.', limit: 'Aprender categorias opostas reduz eficiência em até 60%.', desc: 'Manifestação única e individual da aura, moldada por personalidade, treino e votos.' },
-  { id: 'NN-05', system: 'Nen', sub: 'Técnica Avançada', stage: 'Gyo (Foco Ocular/Local)', rank: 'Intermediário', cost: 'Concentra aura em um ponto, enfraquecendo o restante.', limit: 'Deixa partes não cobertas vulneráveis.', desc: 'Concentra aura nos olhos para enxergar aura oculta com In ou em um membro para reforço.' },
-  { id: 'NN-06', system: 'Nen', sub: 'Técnica Avançada', stage: 'In (Ocultação)', rank: 'Intermediário', cost: 'Controle sútil sem interromper o fluxo do Hatsu.', limit: 'Revelado imediatamente por quem ativa Gyo nos olhos.', desc: 'Torna a aura e habilidades conjuradas/emitidas invisíveis aos olhos comuns.' },
-  { id: 'NN-07', system: 'Nen', sub: 'Técnica Avançada', stage: 'En (Campo Sensorial)', rank: 'Avançado', cost: 'Exaustão altíssima proporcional ao raio do círculo.', limit: 'Poucos mestres sustentam raios grandes por horas.', desc: 'Expande o Ten/Ren ao redor do corpo para sentir forma e movimento de tudo no raio.' },
-  { id: 'NN-08', system: 'Nen', sub: 'Técnica Avançada', stage: 'Shu (Envolvimento)', rank: 'Intermediário', cost: 'Exige aura estável transferida ao objeto.', limit: 'Perde efeito se o objeto for solto.', desc: 'Reveste armas, cordas ou ferramentas com aura para multiplicar resistência e dano.' },
-  { id: 'NN-09', system: 'Nen', sub: 'Técnica Avançada', stage: 'Ken (Defesa Sustentada)', rank: 'Avançado', cost: 'Exige cerca de 10x mais foco que o Ten comum.', limit: 'Fadiga intensa em lutas muito longas.', desc: 'Mantém um manto elevado e equilibrado de Ren por todo o corpo durante o combate.' },
-  { id: 'NN-10', system: 'Nen', sub: 'Técnica Avançada', stage: 'Ko (Concentração Total)', rank: 'Avançado', cost: 'Deixa 0% de aura defendendo o resto do corpo.', limit: 'Um contra-ataque fora do ponto concentrado é mortal.', desc: 'Reúne 100% da aura em um único punho ou lâmina para impacto máximo.' },
-  { id: 'NN-11', system: 'Nen', sub: 'Técnica Avançada', stage: 'Ryu (Fluxo Dinâmico)', rank: 'Mestre', cost: 'Cálculo instantâneo em tempo real entre ataque e defesa.', limit: 'Qualquer erro de divisão cria abertura grave.', desc: 'Ajusta a porcentagem de aura (ex.: 70% ataque / 30% defesa) dinamicamente a cada troca.' },
-  { id: 'NN-12', system: 'Nen', sub: 'Categoria Hatsu', stage: 'Reforço (Enhancement)', rank: '100% Natural', cost: 'Consumo direto de energia física e aura.', limit: 'Pouca versatilidade mágica sem voto extra.', desc: 'Amplifica força, cura, durabilidade e impacto de armas ou punhos.' },
-  { id: 'NN-13', system: 'Nen', sub: 'Categoria Hatsu', stage: 'Emissão (Emission)', rank: '100% Natural', cost: 'Aura se dispersa mais rápido longe do corpo.', limit: 'Exige treino intenso para manter distância longa.', desc: 'Descola a aura do corpo para projéteis, teletransporte ou bestas autônomas.' },
-  { id: 'NN-14', system: 'Nen', sub: 'Categoria Hatsu', stage: 'Transmutação (Transmutation)', rank: '100% Natural', cost: 'Risco de dano ao próprio usuário se a propriedade for nociva (ex.: raio/ácido).', limit: 'Exige familiaridade sensorial profunda com o elemento copiado.', desc: 'Altera as propriedades da própria aura (elasticidade, eletricidade, calor, veneno).' },
-  { id: 'NN-15', system: 'Nen', sub: 'Categoria Hatsu', stage: 'Manipulação (Manipulation)', rank: '100% Natural', cost: 'Requer condição prévia clara para assumir controle.', limit: 'Geralmente vence quem cumprir primeiro sua condição de disparo.', desc: 'Controla objetos reais, criaturas ou pessoas por meio da aura.' },
-  { id: 'NN-16', system: 'Nen', sub: 'Categoria Hatsu', stage: 'Conjuração (Conjuration)', rank: '100% Natural', cost: 'Exige visualização hiper-detalhada e voto para poderes especiais.', limit: 'Não cria itens verdadeiramente indestrutíveis ou absolutos sem custo fatal.', desc: 'Materializa armas, correntes, salas ou criaturas físicas a partir da aura.' },
-  { id: 'NN-17', system: 'Nen', sub: 'Categoria Hatsu', stage: 'Especialização (Specialization)', rank: 'Raro', cost: 'Frequentemente atrelado a restrições severas ou linhagem.', limit: 'Impossível de aprender normalmente fora da afinidade inata.', desc: 'Habilidades únicas fora das cinco categorias (roubo de poder, leitura de futuro, etc.).' },
-  { id: 'NN-18', system: 'Nen', sub: 'Lei Fundamental', stage: 'Voto e Limitação (Seiyaku)', rank: 'Contrato', cost: 'Quanto mais arriscada a condição, maior o multiplicador de poder.', limit: 'Quebrar um voto de risco mortal apaga o Nen ou mata o usuário.', desc: 'Impõe regras voluntárias que multiplicam exponencialmente a potência de um Hatsu.' },
-
-  // ================= KI (DRAGON BALL) =================
-  { id: 'KI-01', system: 'Ki', sub: 'Controle Básico', stage: 'Percepção & Ocultação de Ki', rank: 'Base', cost: 'Concentração sensorial constante.', limit: 'Pode ser enganado por técnicas de ocultação perfeita.', desc: 'Lê a magnitude e direção da energia vital sem aparelhos, e suprime o próprio Ki para zero.' },
-  { id: 'KI-02', system: 'Ki', sub: 'Controle Básico', stage: 'Bukūjutsu (Voo)', rank: 'Base', cost: 'Fluxo contínuo moderado de Ki.', limit: 'Queda imediata se o usuário perder consciência ou zerar o Ki.', desc: 'Voo livre e manobras aéreas de alta velocidade manipulando o Ki sob o corpo.' },
-  { id: 'KI-03', system: 'Ki', sub: 'Técnica Clássica', stage: 'Kamehameha', rank: 'Icônica', cost: 'Tempo curto de concentração; alto desgaste em carga máxima.', limit: 'Pode ser absorvida, desviada ou superada em choque de feixes.', desc: 'Onda azul concentrada de Ki disparada pelas palmas das mãos.' },
-  { id: 'KI-04', system: 'Ki', sub: 'Técnica Clássica', stage: 'Galick Gun / Masenko', rank: 'Icônica', cost: 'Gasto elevado de Ki concentrado.', limit: 'Vulnerável a flanqueamento durante o carregamento.', desc: 'Disparos diretos de Ki de altíssima pressão e penetração.' },
-  { id: 'KI-05', system: 'Ki', sub: 'Técnica Clássica', stage: 'Makankōsappō', rank: 'Perfurante', cost: 'Carregamento demorado na ponta dos dedos.', limit: 'Exige proteção aliada durante a carga inicial.', desc: 'Feixe espiral de Ki capaz de perfurar inimigos muito mais fortes que o usuário.' },
-  { id: 'KI-06', system: 'Ki', sub: 'Técnica Clássica', stage: 'Kienzan (Disco Destrutor)', rank: 'Cortante', cost: 'Controle refinado de fio de Ki.', limit: 'Pode ser esquivado por velocidade superior.', desc: 'Disco giratório ultrafino capaz de cortar quase qualquer matéria ou armadura.' },
-  { id: 'KI-07', system: 'Ki', sub: 'Técnica Clássica', stage: 'Shin Kikōhō', rank: 'Proibida', cost: 'Drena diretamente a própria energia vital do usuário.', limit: 'Repetição excessiva causa colapso fatal.', desc: 'Rajadas retangulares de pressão monumental capazes de imobilizar seres muito superiores.' },
-  { id: 'KI-08', system: 'Ki', sub: 'Técnica Suprema', stage: 'Genki Dama (Bola Espiritual)', rank: 'Planeta', cost: 'Exige paz de espírito e doação voluntária de energia ao redor.', limit: 'Demora longo preparo e exige vulnerabilidade total de guarda.', desc: 'Concentra energia de plantas, animais e pessoas em uma esfera purificadora colossal.' },
-  { id: 'KI-09', system: 'Ki', sub: 'Utilidade & Selo', stage: 'Shunkan Idō (Teletransporte)', rank: 'Avançada', cost: 'Exige sentir uma assinatura de Ki no destino.', limit: 'Não leva para lugares sem vida ou com Ki totalmente oculto.', desc: 'Deslocamento instantâneo até a assinatura de Ki localizada.' },
-  { id: 'KI-10', system: 'Ki', sub: 'Utilidade & Selo', stage: 'Mafuba (Onda de Contenção)', rank: 'Selo', cost: 'Consome energia vital e requer recipiente com talismã.', limit: 'Pode ser revertida por um oponente muito atento.', desc: 'Aprisiona alvos imortais ou superiores dentro de um recipiente selado.' },
-  { id: 'KI-11', system: 'Ki', sub: 'Multiplicador', stage: 'Kaio-ken (x2 → x20)', rank: 'Risco', cost: 'Multiplica o poder mas destrói fibras musculares em excesso.', limit: 'Sem controle de Ki perfeito, rasga o próprio corpo.', desc: 'Aura vermelha que multiplica força, velocidade e sentidos instantaneamente.' },
-  { id: 'KI-12', system: 'Ki', sub: 'Transformação', stage: 'Super Saiyajin (1 / 2 / 3)', rank: 'Lendária', cost: 'SSJ3 drena Ki brutalmente e reduz tempo útil.', limit: 'Gatilho emocional e linhagem compatível.', desc: 'Saltos exponenciais de poder, velocidade e aura dourada em três estágios clássicos.' },
-  { id: 'KI-13', system: 'Ki', sub: 'Transformação Divina', stage: 'Super Saiyajin Deus & Blue', rank: 'Divina', cost: 'Exige contenção absoluta de Ki para não vazar.', limit: 'Mudanças bruscas reduzem o rendimento sem treino divino.', desc: 'Substitui o Ki mortal por Ki Divino calmo e de altíssima eficiência.' },
-  { id: 'KI-14', system: 'Ki', sub: 'Ápice Divino', stage: 'Instinto Superior (Presságio / Completo)', rank: 'Anjo', cost: 'Coração completamente sereno; desgaste muscular extremo ao manter.', limit: 'Emoções fortes quebram a fluidez automática do corpo.', desc: 'O corpo desvia e contra-ataca de modo autônomo sem depender do pensamento consciente.' },
-  { id: 'KI-15', system: 'Ki', sub: 'Ápice Divino', stage: 'Ultra Ego (Hakai)', rank: 'Destruição', cost: 'Converte dano recebido em crescimento — risco real de colapso.', limit: 'Exige mentalidade pura de destruição e tolerância à dor extrema.', desc: 'Quanto mais luta e apanha, mais elevado fica o poder de destruição do usuário.' }
-];
-
-
-
-
-
-
+const UNIVERSAL_POWERS_4 = codexColecao('UNIVERSAL_POWERS_4');
 
 // Implementações (1-50)
 /** Lojas do banco único de saves (UVP_SAVE_KEYS, em 01). */
@@ -2954,9 +1637,6 @@ function adb50AuditAllDuplicates() {
   return { ...d, totalDuplicates: d.jutsus + d.jujutsu + d.fruits + d.powers4, ok: (d.jutsus + d.jujutsu + d.fruits + d.powers4) === 0 };
 }
 
-
-
-
 let mobProState = {
   enabled: true,
   fontSize: 'M',
@@ -2977,7 +1657,6 @@ function mobProSetFontSize(size) {
   }
   return s;
 }
-
 
 /** Marca na barra do polegar a aba aberta (chamado sempre que a aba troca). */
 function mobProSyncThumbBar(tabId) {
@@ -3037,9 +1716,6 @@ function mobProBindLifecycle() {
   return true;
 }
 
-
-
-
 const APP_CONFIG = Object.freeze({
   version: '4.0.0',
   schemaVersion: 4,
@@ -3071,7 +1747,6 @@ const AppEventBus = (() => {
   });
 })();
 function formatBerries(v) { return `${Number(v || 0).toLocaleString('pt-BR')} B$`; }
-
 
 // Bloco 2: Save Slots (1/2/3), Sanitização Anti-__proto__, CSV Ledger & Repair
 function sanitizeImportedObject(raw) {
@@ -3128,7 +1803,6 @@ function getLocalTimePhase(hour) {
   return 'Noite';
 }
 
-
 // Bloco 5: Tripulação, NPCs & Navio (Capacidade, Enfermaria, Munição, Saúde do Bando)
 function checkShipCrewCapacity() {
   const used = (state.crew || []).length + (state.prisonersList || []).length;
@@ -3147,8 +1821,6 @@ function getCrewHealthSummary() {
     foodDaysEstimate: daysFood
   };
 }
-
-
 
 // ============================================================================
 // ECONOMIA, MAPA, LEITURA E CRÔNICA: funções das telas
@@ -3176,7 +1848,6 @@ function getSeaEconomySummary() {
   return { sea, inflation: inf, runway, wishlistCount: (state.wishlist || []).length };
 }
 
-
 function validateAllPowerCostsAndLimits() {
   const check = (arr) => (arr || []).filter(x => !x.cost || !x.limit).length;
   const missing = {
@@ -3186,7 +1857,6 @@ function validateAllPowerCostsAndLimits() {
   };
   return { ...missing, totalMissing: missing.jutsus + missing.jujutsu + missing.powers4, ok: (missing.jutsus + missing.jujutsu + missing.powers4) === 0 };
 }
-
 
 // Bloco 8: Modo Jogador Limpo vs. Modo Mestre + Modal de Atalhos (?)
 let playerCleanMode = false;
@@ -3243,8 +1913,6 @@ function splitTtsChunks(text, maxLen) {
   if (cur) parts.push(cur);
   return parts;
 }
-
-
 
 function getIslandDeepLore3Layers(m) {
   const name = m.name || 'Ilha Sem Nome';
@@ -3407,7 +2075,6 @@ function getWorldDeltaSummary() {
   };
 }
 
-
 function savePlacePersonalNote(placeId, noteText) {
   if (!state.placeNotes) state.placeNotes = {};
   state.placeNotes[placeId] = String(noteText || '').trim();
@@ -3441,7 +2108,6 @@ function speakPlaceBackground(placeObj) {
   }
   return false;
 }
-
 
 // =========================================================
 // SISTEMAS DE PODER DOS 12 UNIVERSOS (Mundo Único · v6.1)
@@ -3710,14 +2376,6 @@ function rankFromPrice(kind, price) {
   return out;
 }
 
-/** Preço dentro da faixa do rank a partir de um número 0–1 (sorteio do PRNG do contexto). */
-function priceInRankBand(kind, rank, t) {
-  const band = RANK_RULES.priceBand[kind] && RANK_RULES.priceBand[kind][rank];
-  if (!band) return 0;
-  const f = Math.max(0, Math.min(0.999, Number(t) || 0));
-  return Math.round(band[0] + (band[1] - band[0]) * f);
-}
-
 /** O preço cai dentro da faixa do rank? (faixa fechada embaixo e aberta em cima) */
 function priceFitsRank(kind, rank, price) {
   const band = RANK_RULES.priceBand[kind] && RANK_RULES.priceBand[kind][rank];
@@ -3798,8 +2456,6 @@ function applyRankScaleToCatalogs(extraFruitLists) {
     out.items++;
   });
   const abilityLists = [
-    typeof JUTSUS_CANON_CORE !== 'undefined' ? JUTSUS_CANON_CORE : [],
-    typeof JUJUTSU_CATALOG_RAW !== 'undefined' ? JUJUTSU_CATALOG_RAW : [],
     typeof JUJUTSU_CATALOG !== 'undefined' ? JUJUTSU_CATALOG : [],
     typeof UNIVERSAL_POWERS_4 !== 'undefined' ? UNIVERSAL_POWERS_4 : []
   ];
@@ -3862,211 +2518,7 @@ function _pw(id, name, stage, cost, kind, power, note, extra) {
  * axes: passos de nota (+1 = uma letra acima) aplicados aos 5 eixos de combate no estágio 1;
  * a cada estágio acima de 1 o eixo principal (mainAxis) sobe mais um passo.
  */
-const POWER_SYSTEMS_12 = Object.freeze([
-  Object.freeze({
-    id: 'haki', universe: 'One Piece', tradition: 'pirata_grand_sea', label: 'Haki', nature: 'ESPIRITO', resource: 'Vontade',
-    summary: 'Força de vontade tornada poder: ler intenções, endurecer o corpo e impor a presença.', mainAxis: 'HT',
-    axes: Object.freeze({ PD: 1, HT: 1, EI: 1, RV: 0, IP: 0 }),
-    weakness: 'Cansa a mente; pânico e exaustão apagam a vontade.',
-    techniques: Object.freeze([
-      _pw('HAK-01', 'Presença Observadora', 1, 8, 'percepcao', 0, 'Sente vozes e intenções próximas.'),
-      _pw('HAK-02', 'Revestimento Leve', 1, 10, 'ataque', 11, 'Película invisível que toca o imaterial no ponto de impacto.'),
-      _pw('HAK-03', 'Leitura de Intenção', 2, 12, 'percepcao', 0, 'Antecipa o próximo golpe do alvo.'),
-      _pw('HAK-04', 'Endurecimento', 2, 14, 'ataque', 14, 'Membro ou arma enegrecidos e mais duros.'),
-      _pw('HAK-05', 'Rajada do Rei', 3, 20, 'controle', 4, 'Pressão de vontade que derruba quem tem vontade fraca.', { status: 'atordoado' }),
-      _pw('HAK-06', 'Emissão (Ryuo)', 3, 18, 'ataque', 20, 'A vontade passa pela pele e fere por dentro.'),
-      _pw('HAK-07', 'Vislumbre do Futuro', 4, 24, 'percepcao', 0, 'Vê o golpe segundos antes de ele existir.'),
-      _pw('HAK-08', 'Destruição Interna', 4, 26, 'ataque', 26, 'Impacto que explode por dentro da defesa.'),
-      _pw('HAK-09', 'Revestimento do Rei', 5, 32, 'ataque', 30, 'Vontade de conquistador envolvendo o golpe sem tocar.')
-    ])
-  }),
-  Object.freeze({
-    id: 'chakra', universe: 'Naruto', tradition: 'shinobi_selos', label: 'Chakra / Ninjutsu', nature: 'NATUREZA', resource: 'Chakra',
-    summary: 'Energia física e espiritual moldada em selos, clones e transformações elementais.', mainAxis: 'EI',
-    axes: Object.freeze({ PD: 0, HT: 1, EI: 1, RV: 0, IP: 1 }),
-    weakness: 'Esgota a reserva; selos podem bloquear o fluxo. Não toca maldições.',
-    techniques: Object.freeze([
-      _pw('CHK-01', 'Passo nas Águas', 1, 6, 'mobilidade', 0, 'Chakra nos pés para andar em água e paredes.'),
-      _pw('CHK-02', 'Clone de Sombra', 1, 12, 'suporte', 0, 'Cópias sólidas que dividem a energia do usuário.'),
-      _pw('CHK-11', 'Kunai de Chakra', 1, 8, 'ataque', 11, 'Lâmina arremessada com chakra no fio.'),
-      _pw('CHK-03', 'Bola de Fogo', 2, 14, 'ataque', 16, 'Liberação de fogo pela boca.', { element: 'fogo' }),
-      _pw('CHK-04', 'Lâmina de Vento', 2, 14, 'ataque', 15, 'Corte de ar comprimido.', { element: 'vento' }),
-      _pw('CHK-05', 'Muralha de Terra', 2, 12, 'defesa', 10, 'Parede de rocha erguida do chão.', { element: 'terra' }),
-      _pw('CHK-06', 'Dragão d\'Água', 3, 18, 'ataque', 20, 'Torrente em forma de dragão.', { element: 'agua' }),
-      _pw('CHK-07', 'Corte Relâmpago', 3, 20, 'ataque', 22, 'Mão envolta em raio que perfura.', { element: 'raio' }),
-      _pw('CHK-08', 'Esfera Espiral', 3, 18, 'ataque', 21, 'Chakra girando comprimido na palma.'),
-      _pw('CHK-12', 'Tempestade dos Cinco Elementos', 5, 32, 'ataque', 30, 'Todas as naturezas dominadas num só ataque.'),
-      _pw('CHK-09', 'Selo de Contenção', 4, 22, 'anulacao', 0, 'Sela reserva de chakra ou contém uma maldição.', { nullifier: 'selo_shinobi' }),
-      _pw('CHK-10', 'Modo Sábio do Mar', 5, 30, 'suporte', 0, 'Absorve energia natural; sentidos e força no ápice.', { axesBoost: Object.freeze({ PD: 1, HT: 1 }) })
-    ])
-  }),
-  Object.freeze({
-    id: 'energia_amaldicoada', universe: 'Jujutsu Kaisen', tradition: 'feiticaria_maldicoes', label: 'Energia Amaldiçoada', nature: 'MALDICAO', resource: 'Energia Amaldiçoada',
-    summary: 'Emoções negativas refinadas em reforço, técnicas inatas, votos e domínios.', mainAxis: 'EI',
-    axes: Object.freeze({ PD: 1, HT: 0, EI: 1, RV: 1, IP: 0 }),
-    weakness: 'Votos quebrados cobram caro; espírito forte (Haki, Reiatsu) fere maldições.',
-    techniques: Object.freeze([
-      _pw('JJK-01', 'Reforço Amaldiçoado', 1, 8, 'ataque', 10, 'Energia ao redor dos punhos e armas.'),
-      _pw('JJK-02', 'Visão de Maldições', 1, 6, 'percepcao', 0, 'Enxerga maldições e resíduos de energia.'),
-      _pw('JJK-03', 'Técnica Inata', 2, 16, 'ataque', 18, 'Feitiço gravado no corpo desde o nascimento.'),
-      _pw('JJK-04', 'Talismã de Barreira', 2, 12, 'defesa', 10, 'Cortina que esconde e protege uma área.'),
-      _pw('JJK-05', 'Voto Vinculante', 3, 10, 'suporte', 0, 'Aceita uma restrição para ganhar força agora.', { axesBoost: Object.freeze({ PD: 1 }) }),
-      _pw('JJK-06', 'Lampejo Negro', 3, 20, 'ataque', 24, 'Impacto e energia no mesmo instante; raro e imprevisível.'),
-      _pw('JJK-07', 'Técnica Reversa', 4, 24, 'cura', 0, 'Energia positiva que regenera o corpo.', { heal: 20 }),
-      _pw('JJK-08', 'Expansão de Domínio', 5, 34, 'ataque', 30, 'Território próprio onde a técnica sempre acerta.', { sureHit: true })
-    ])
-  }),
-  Object.freeze({
-    id: 'mana', universe: 'Black Clover', tradition: 'grimorio_arcano', label: 'Mana / Grimório', nature: 'ARCANO', resource: 'Mana',
-    summary: 'Mana conduzida por um grimório de afinidade única, com feitiços de ataque, cura e barreira.', mainAxis: 'EI',
-    axes: Object.freeze({ PD: 0, HT: 0, EI: 2, RV: 0, IP: 1 }),
-    weakness: 'Anti-Magia corta a mana ativa; sem o grimório os feitiços perdem forma.',
-    techniques: Object.freeze([
-      _pw('MAN-01', 'Pele de Mana', 1, 6, 'defesa', 6, 'Mana envolvendo o corpo contra impactos leves.'),
-      _pw('MAN-02', 'Zona de Mana', 1, 8, 'percepcao', 0, 'Sente mana ao redor e a direção de feitiços.'),
-      _pw('MAN-03', 'Projétil de Afinidade', 1, 10, 'ataque', 15, 'Disparo do elemento do grimório.'),
-      _pw('MAN-04', 'Lâmina Encantada', 2, 12, 'ataque', 14, 'Arma revestida de mana cortante.'),
-      _pw('MAN-05', 'Cúpula de Proteção', 2, 14, 'defesa', 12, 'Barreira mágica para o grupo.'),
-      _pw('MAN-06', 'Feitiço de Cura', 3, 16, 'cura', 0, 'Fecha ferimentos não permanentes.', { heal: 16 }),
-      _pw('MAN-07', 'Armadilha Rúnica', 3, 16, 'controle', 10, 'Círculo que prende quem pisar.', { status: 'preso' }),
-      _pw('MAN-08', 'Fragmento Anti-Magia', 4, 20, 'anulacao', 18, 'Lâmina que corta feitiços ativos.', { nullifier: 'anti_magia' }),
-      _pw('MAN-09', 'Feitiço Composto', 4, 24, 'ataque', 25, 'Dois elementos fundidos num só ataque.'),
-      _pw('MAN-10', 'Página Proibida', 5, 32, 'ataque', 30, 'Feitiço de última página com custo de vida.', { selfDamage: 10 })
-    ])
-  }),
-  Object.freeze({
-    id: 'reiatsu', universe: 'Bleach', tradition: 'laminas_almas', label: 'Reiatsu / Lâmina Espiritual', nature: 'ESPIRITO', resource: 'Reiatsu',
-    summary: 'Pressão espiritual canalizada numa lâmina com nome e vontade próprios.', mainAxis: 'PD',
-    axes: Object.freeze({ PD: 1, HT: 1, EI: 1, RV: 0, IP: 0 }),
-    weakness: 'A lâmina exige diálogo e respeito; quebrar a arma fere o espírito.',
-    techniques: Object.freeze([
-      _pw('REI-01', 'Passo Relâmpago', 1, 8, 'mobilidade', 0, 'Deslocamento instantâneo por pressão espiritual.'),
-      _pw('REI-02', 'Pressão Espiritual', 1, 8, 'controle', 2, 'Peso no ar que trava os mais fracos.', { status: 'hesitante' }),
-      _pw('REI-03', 'Corte da Lâmina Selada', 1, 10, 'ataque', 12, 'Esgrima pura com reiatsu na lâmina.'),
-      _pw('REI-04', 'Kidō de Ligação', 2, 12, 'controle', 6, 'Feitiço de amarras espirituais.', { status: 'preso' }),
-      _pw('REI-05', 'Liberação (Shikai)', 3, 18, 'ataque', 22, 'A lâmina revela sua forma e habilidade.'),
-      _pw('REI-06', 'Kidō de Destruição', 3, 18, 'ataque', 20, 'Rajada espiritual recitada.'),
-      _pw('REI-07', 'Máscara Interior', 4, 26, 'suporte', 0, 'Poder vazio contido por segundos.', { axesBoost: Object.freeze({ PD: 1, HT: 1 }), selfDamage: 6 }),
-      _pw('REI-08', 'Liberação Final (Bankai)', 5, 34, 'ataque', 32, 'A forma completa da lâmina; exaure o espírito.')
-    ])
-  }),
-  Object.freeze({
-    id: 'nen', universe: 'Hunter x Hunter', tradition: 'cacadores_nen', label: 'Nen', nature: 'VITAL', resource: 'Aura',
-    summary: 'Aura da força vital controlada pelos princípios básicos e expressa numa habilidade pessoal.', mainAxis: 'EI',
-    axes: Object.freeze({ PD: 1, HT: 0, EI: 1, RV: 1, IP: 0 }),
-    weakness: 'Aura fechada (Zetsu) deixa o corpo sem defesa; votos quebrados apagam a habilidade.',
-    techniques: Object.freeze([
-      _pw('NEN-01', 'Ten (Manto)', 1, 4, 'defesa', 6, 'Aura presa ao corpo como armadura leve.'),
-      _pw('NEN-02', 'Zetsu (Silêncio)', 1, 2, 'mobilidade', 0, 'Fecha a aura e some da percepção.', { nullifier: 'zetsu', selfOnly: true }),
-      _pw('NEN-03', 'Ren (Explosão)', 1, 10, 'ataque', 12, 'Aura ampliada em ataque e defesa.'),
-      _pw('NEN-04', 'Gyo (Olhar)', 2, 6, 'percepcao', 0, 'Aura nos olhos revela truques ocultos.'),
-      _pw('NEN-05', 'Ko (Golpe Total)', 3, 22, 'ataque', 26, 'Toda a aura num ponto; o resto do corpo fica nu.'),
-      _pw('NEN-06', 'En (Campo)', 3, 16, 'percepcao', 0, 'Esfera de aura que sente tudo dentro dela.'),
-      _pw('NEN-07', 'Hatsu Pessoal', 4, 24, 'ataque', 24, 'Habilidade única da categoria do usuário.'),
-      _pw('NEN-08', 'Voto e Limitação', 4, 8, 'suporte', 0, 'Regra autoimposta que multiplica o poder.', { axesBoost: Object.freeze({ PD: 1, EI: 1 }) }),
-      _pw('NEN-09', 'Shu (Aura na Arma)', 2, 10, 'ataque', 15, 'Aura estendida a uma lâmina ou objeto empunhado.')
-    ])
-  }),
-  Object.freeze({
-    id: 'respiracao', universe: 'Demon Slayer', tradition: 'respiracao_forja', label: 'Respiração', nature: 'VITAL', resource: 'Fôlego',
-    summary: 'Respiração total que leva o corpo humano ao limite em formas de espada.', mainAxis: 'PD',
-    axes: Object.freeze({ PD: 1, HT: 2, EI: 0, RV: 0, IP: 0 }),
-    weakness: 'Pulmões feridos cortam a técnica; a Marca encurta a vida.',
-    techniques: Object.freeze([
-      _pw('RES-01', 'Concentração Total', 1, 6, 'suporte', 0, 'Respiração constante, até dormindo.', { axesBoost: Object.freeze({ HT: 1 }) }),
-      _pw('RES-02', 'Primeira Forma da Água', 1, 10, 'ataque', 12, 'Corte horizontal fluido.', { element: 'agua' }),
-      _pw('RES-03', 'Forma do Trovão', 2, 14, 'ataque', 17, 'Investida num só passo.', { element: 'raio' }),
-      _pw('RES-04', 'Forma da Chama', 2, 14, 'ataque', 17, 'Golpe largo e ardente.', { element: 'fogo' }),
-      _pw('RES-05', 'Forma do Vento', 3, 18, 'ataque', 20, 'Rajadas cortantes em sequência.', { element: 'vento' }),
-      _pw('RES-06', 'Forma da Rocha', 3, 18, 'defesa', 16, 'Postura pesada que aguenta o impacto.', { element: 'terra' }),
-      _pw('RES-07', 'Marca do Caçador', 4, 24, 'suporte', 0, 'Febre de combate que dobra a força.', { axesBoost: Object.freeze({ PD: 1, HT: 1 }), selfDamage: 8 }),
-      _pw('RES-08', 'Mundo Transparente', 5, 28, 'percepcao', 0, 'Vê músculos e intenção do adversário.')
-    ])
-  }),
-  Object.freeze({
-    id: 'ki', universe: 'Dragon Ball', tradition: 'artes_marciais_ki', label: 'Ki', nature: 'VITAL', resource: 'Ki',
-    summary: 'Energia interior disparada em rajadas, voo e transformações de batalha.', mainAxis: 'PD',
-    axes: Object.freeze({ PD: 2, HT: 1, EI: 0, RV: 0, IP: 0 }),
-    weakness: 'Rajadas grandes esvaziam o corpo; ki aparente denuncia a posição.',
-    techniques: Object.freeze([
-      _pw('KIX-01', 'Sentir Ki', 1, 4, 'percepcao', 0, 'Lê força e posição pelo ki.'),
-      _pw('KIX-02', 'Rajada de Ki', 1, 8, 'ataque', 11, 'Disparo rápido da palma.'),
-      _pw('KIX-03', 'Voo Curto', 2, 10, 'mobilidade', 0, 'Flutua e salta sobre o mar por instantes.'),
-      _pw('KIX-04', 'Onda Concentrada', 2, 16, 'ataque', 19, 'Feixe carregado nas mãos.'),
-      _pw('KIX-05', 'Disco Cortante', 3, 16, 'ataque', 20, 'Disco fino de ki que corta quase tudo.'),
-      _pw('KIX-06', 'Explosão de Aura', 3, 18, 'defesa', 14, 'Onda que afasta tudo ao redor.'),
-      _pw('KIX-07', 'Punho Multiplicado', 4, 24, 'suporte', 0, 'Multiplica o ki por segundos; o corpo paga depois.', { axesBoost: Object.freeze({ PD: 2 }), selfDamage: 10 }),
-      _pw('KIX-08', 'Esfera de Energia Coletiva', 5, 34, 'ataque', 32, 'Ki emprestado de tudo ao redor; carga lenta.')
-    ])
-  }),
-  Object.freeze({
-    id: 'ferro_negro', universe: 'Berserk', tradition: 'ferro_cicatriz', label: 'Vontade de Ferro', nature: 'FISICO', resource: 'Fúria',
-    summary: 'Sem magia: aço pesado, resistência à dor e uma fúria que se recusa a cair.', mainAxis: 'RV',
-    axes: Object.freeze({ PD: 2, HT: 0, EI: 0, RV: 2, IP: 0 }),
-    weakness: 'Não toca o imaterial sem arma consagrada; a fúria desgasta o corpo para sempre.',
-    techniques: Object.freeze([
-      _pw('FER-01', 'Lâmina Massiva', 1, 8, 'ataque', 14, 'Golpe de espada grande que esmaga defesa.'),
-      _pw('FER-02', 'Ignorar a Dor', 1, 6, 'suporte', 0, 'Continua lutando ferido.', { axesBoost: Object.freeze({ RV: 1 }) }),
-      _pw('FER-03', 'Braço de Canhão', 2, 12, 'ataque', 18, 'Prótese com disparo à queima-roupa.'),
-      _pw('FER-04', 'Virote em Rajada', 2, 10, 'ataque', 13, 'Besta de repetição presa ao braço.'),
-      _pw('FER-05', 'Instinto da Marca', 3, 8, 'percepcao', 0, 'A marca sangra quando maldições se aproximam.'),
-      _pw('FER-06', 'Arma Consagrada', 3, 14, 'suporte', 0, 'Aço banhado em sal e prece: passa a ferir maldições em parte.', { natureOverride: 'VITAL' }),
-      _pw('FER-07', 'Armadura da Fúria', 4, 26, 'suporte', 0, 'Armadura que ignora limites; quebra ossos de quem veste.', { axesBoost: Object.freeze({ PD: 2, RV: 1 }), selfDamage: 12 }),
-      _pw('FER-08', 'Último de Pé', 5, 30, 'ataque', 30, 'Massacre sem pausa enquanto houver fôlego.')
-    ])
-  }),
-  Object.freeze({
-    id: 'alquimia', universe: 'Fullmetal Alchemist', tradition: 'alquimia_troca', label: 'Alquimia', nature: 'MATERIA', resource: 'Concentração',
-    summary: 'Compreender, decompor e reconstruir a matéria pela troca equivalente.', mainAxis: 'IP',
-    axes: Object.freeze({ PD: 0, HT: 0, EI: 1, RV: 1, IP: 2 }),
-    weakness: 'Sem material não há troca; não cria vida e não toca a alma.',
-    techniques: Object.freeze([
-      _pw('ALQ-01', 'Círculo de Transmutação', 1, 8, 'suporte', 0, 'Molda o material ao redor.'),
-      _pw('ALQ-02', 'Lança do Chão', 1, 10, 'ataque', 12, 'Pedra arrancada do solo em ponta.', { element: 'terra' }),
-      _pw('ALQ-03', 'Reparo Instantâneo', 2, 10, 'suporte', 0, 'Conserta casco ou arma na hora.', { repair: 10 }),
-      _pw('ALQ-04', 'Muralha Alquímica', 2, 12, 'defesa', 12, 'Parede erguida do convés ou da rocha.'),
-      _pw('ALQ-05', 'Faísca de Ar', 3, 16, 'ataque', 20, 'Rearranja o ar e acende com um estalo.', { element: 'fogo' }),
-      _pw('ALQ-06', 'Desmontar Arma', 3, 14, 'controle', 8, 'Decompõe a arma do inimigo.', { status: 'desarmado' }),
-      _pw('ALQ-07', 'Transmutação sem Círculo', 4, 22, 'ataque', 24, 'Bater palmas e transmutar sem desenhar.'),
-      _pw('ALQ-08', 'Pedra de Catálise', 5, 30, 'ataque', 30, 'Amplifica a troca além do limite; custo físico.', { selfDamage: 8 }),
-      _pw('ALQ-09', 'Estacas de Pedra', 2, 12, 'ataque', 15, 'Fileira de estacas erguidas do chão até o alvo.', { element: 'terra' })
-    ])
-  }),
-  Object.freeze({
-    id: 'fator_mutante', universe: 'X-Men / Marvel', tradition: 'linhagem_mutante', label: 'Fator Mutante', nature: 'BIOLOGICO', resource: 'Vigor Genético',
-    summary: 'Gene desperto que dá ao corpo um dom único: regenerar, sentir, atrair metal ou ler mentes.', mainAxis: 'RV',
-    axes: Object.freeze({ PD: 1, HT: 1, EI: 0, RV: 2, IP: 0 }),
-    weakness: 'É o próprio corpo: cansa e adoece como ele. Não pode ser anulado por técnica.',
-    techniques: Object.freeze([
-      _pw('MUT-01', 'Fator de Cura', 1, 8, 'cura', 0, 'Feridas leves fecham sozinhas.', { heal: 12 }),
-      _pw('MUT-02', 'Sentidos Aguçados', 1, 4, 'percepcao', 0, 'Olfato e audição de predador.'),
-      _pw('MUT-03', 'Garras Ósseas', 1, 10, 'ataque', 12, 'Lâminas que saem dos punhos.'),
-      _pw('MUT-04', 'Rajada Óptica', 2, 14, 'ataque', 17, 'Feixe de força pelos olhos.'),
-      _pw('MUT-05', 'Magnetismo', 3, 18, 'controle', 14, 'Atrai e arremessa metal; desarma marinheiros.', { status: 'desarmado' }),
-      _pw('MUT-06', 'Toque Mental', 3, 16, 'controle', 6, 'Lê e embaralha pensamentos próximos.', { status: 'confuso' }),
-      _pw('MUT-07', 'Pele Metálica', 4, 22, 'defesa', 20, 'Corpo coberto de metal orgânico.'),
-      _pw('MUT-08', 'Despertar Ômega', 5, 32, 'ataque', 30, 'O gene no máximo; o corpo arde depois.', { selfDamage: 10 }),
-      _pw('MUT-09', 'Carga Cinética', 4, 20, 'ataque', 24, 'Energia acumulada num objeto e liberada no impacto.')
-    ])
-  }),
-  Object.freeze({
-    id: 'arsenal_vigilante', universe: 'DC / Vertigo', tradition: 'vigilantes_sombras', label: 'Arsenal do Vigilante', nature: 'TECNICO', resource: 'Preparo',
-    summary: 'Treino de detetive, equipamento de precisão e, nos becos mais escuros, ocultismo de pacto.', mainAxis: 'IP',
-    axes: Object.freeze({ PD: 1, HT: 1, EI: 1, RV: 0, IP: 1 }),
-    weakness: 'Depende de munição, manutenção e preparo; o ocultismo sempre cobra o pacto.',
-    techniques: Object.freeze([
-      _pw('VIG-01', 'Investigação de Cena', 1, 4, 'percepcao', 0, 'Pistas que outros não veem.'),
-      _pw('VIG-02', 'Gancho e Corda', 1, 6, 'mobilidade', 0, 'Sobe mastros e telhados num disparo.'),
-      _pw('VIG-03', 'Bomba de Fumaça', 2, 8, 'controle', 0, 'Some no meio da briga.', { status: 'cego' }),
-      _pw('VIG-04', 'Bumerangue Afiado', 1, 8, 'ataque', 11, 'Projétil que volta à mão.'),
-      _pw('VIG-05', 'Plano de Contingência', 3, 12, 'suporte', 0, 'Já tinha uma resposta para esse poder.', { axesBoost: Object.freeze({ IP: 1, EI: 1 }) }),
-      _pw('VIG-06', 'Traje Blindado', 3, 16, 'defesa', 18, 'Armadura de placas e tecido resistente.'),
-      _pw('VIG-07', 'Selo Ocultista', 4, 20, 'ataque', 20, 'Pacto de beco: fere maldições em parte.', { natureOverride: 'ARCANO' }),
-      _pw('VIG-08', 'Protocolo Final', 5, 28, 'ataque', 28, 'Todo o arsenal num único ataque coordenado.'),
-      _pw('VIG-09', 'Dardos Táticos', 2, 10, 'ataque', 15, 'Rajada de dardos com ponta de aço contra pontos fracos.')
-    ])
-  })
-]);
+const POWER_SYSTEMS_12 = codexCongelar(codexColecao('POWER_SYSTEMS_12'));
 
 /** Akuma no Mi: sistema próprio, combinável com qualquer afinidade. Natureza depende do tipo da fruta. */
 const AKUMA_POWER_SYSTEM = Object.freeze({
@@ -4232,303 +2684,10 @@ const NPC_NAME_GROUP_BY_SYSTEM = Object.freeze({
 });
 
 /**
- * Catálogo das obras (personagens-das-obras.md, seção 2), por universo, na ordem de CULTURES.
- * Linha: [nome, gênero, Classe/Subclasse | 'Civil:profissão' | 'Entidade:tipo', afinidade, estágio,
- *         rank, região-base, papel no mundo, extra]
- * afinidade: id de POWER_SYSTEMS_12, 'akuma:Tipo', 'akuma:Tipo+haki' ou '' (nenhuma).
- * extra: place (onde mora), body (raça ou corpo), bandException, sealed, strawHat {joinsAt, startPlace}.
- */
-const CANON_FIGURE_ROWS = Object.freeze([
-  // 2.1 One Piece
-  [0, 'Buggy', 'm', 'Capitão/Carismático', 'akuma:Paramecia', 2, 'C', 'East Blue', 'Palhaço pirata barulhento que domina vilas costeiras.'],
-  [0, 'Kuro', 'm', 'Combatente/Lutador', '', 0, 'C', 'East Blue', 'Ex-pirata escondido como mordomo, planejando um golpe.'],
-  [0, 'Don Krieg', 'm', 'Capitão/Estrategista', '', 0, 'C', 'East Blue', 'Frota grande, coragem pequena; arma até os dentes.'],
-  [0, 'Arlong', 'm', 'Capitão/Duelista', '', 0, 'B', 'East Blue', 'Homem-peixe vindo da Ilha dos Homens-Peixe; tirano de uma ilha do East Blue.', { body: 'homem-peixe', place: 'topo do East Blue', bandException: 'tirano_local' }],
-  [0, 'Tashigi', 'f', 'Combatente/Espadachim', 'haki', 1, 'C', 'Grand Line', 'Sargento que caça espadas famosas das mãos erradas.', { place: 'entrada da Grand Line', tags: ['marinha'] }],
-  [0, 'Smoker', 'm', 'Capitão/Duelista', 'akuma:Logia+haki', 3, 'A', 'Grand Line', 'Caçador de piratas da Marinha na porta da Grand Line.', { tags: ['marinha'] }],
-  [0, 'Crocodile', 'm', 'Capitão/Estrategista', 'akuma:Logia', 4, 'S', 'Grand Line', 'Corsário do governo que conspira por um reino do deserto.', { tags: ['governo'] }],
-  [0, 'Enel', 'm', 'Capitão/Carismático', 'akuma:Logia', 4, 'S', 'Ilhas do Céu', 'Se diz deus de uma ilha do céu e ouve tudo o que se fala nela.'],
-  [0, 'Jinbe', 'm', 'Timoneiro/Piloto de Tempestade', 'haki', 4, 'A', 'Ilha dos Homens-Peixe', 'Mestre de caratê de homem-peixe, respeitado nos dois lados da Red Line.', { body: 'homem-peixe', strawHat: { joinsAt: 23, startPlace: 'Ilha dos Homens-Peixe' } }],
-  [0, 'Bartholomew Kuma', 'm', 'Combatente/Brutamontes', 'akuma:Paramecia', 4, 'S', 'Grand Line', 'Gigante calado que serve ao governo por motivos ocultos.', { tags: ['governo'] }],
-  [0, 'Trafalgar Law', 'm', 'Capitão/Estrategista', 'akuma:Paramecia+haki', 4, 'S', 'Grand Line', 'Cirurgião pirata frio, sempre com um plano longo.'],
-  [0, 'Eustass Kid', 'm', 'Capitão/Duelista', 'akuma:Paramecia+haki', 4, 'S', 'Grand Line', 'Capitão violento que atrai metal e briga.'],
-  [0, 'Marco', 'm', 'Médico/Curandeiro Arcano', 'akuma:Zoan+haki', 5, 'SS', 'Novo Mundo', 'Médico de uma ilha do Novo Mundo; ave de fogo que regenera.'],
-  [0, 'Dracule Mihawk', 'm', 'Combatente/Espadachim', 'haki', 5, 'SSS', 'Novo Mundo', 'O maior espadachim; vive sozinho num castelo em ruínas.'],
-  [0, 'Monkey D. Garp', 'm', 'Combatente/Lutador', 'haki', 5, 'SSS', 'Novo Mundo', 'Vice-almirante lendário que recusa promoção.', { place: 'QG da Marinha', tags: ['marinha'] }],
-  [0, 'Shanks', 'm', 'Capitão/Duelista', 'haki', 5, 'SSS', 'Novo Mundo', 'Imperador que evita guerra quando pode.'],
-  // 2.1.1 Bando do Chapéu de Palha (estado no início do jogo; Jinbe está acima)
-  [0, 'Monkey D. Luffy', 'm', 'Capitão/Carismático', 'akuma:Zoan', 1, 'D', 'East Blue', 'Garoto de borracha que quer ser o rei dos piratas; funda o próprio bando.', { strawHat: { joinsAt: 1, startPlace: 'vila de moinhos' } }],
-  [0, 'Roronoa Zoro', 'm', 'Combatente/Espadachim', '', 0, 'C', 'East Blue', 'Espadachim de três espadas preso numa base da Marinha.', { strawHat: { joinsAt: 1, startPlace: 'base da Marinha (preso)' } }],
-  [0, 'Nami', 'f', 'Navegador/Meteorologista', '', 0, 'D', 'East Blue', 'Navegadora e ladra que junta dinheiro para comprar a própria vila.', { strawHat: { joinsAt: 2, joinsForGoodAt: 5, startPlace: 'ilha dominada por Arlong' } }],
-  [0, 'Usopp', 'm', 'Combatente/Atirador', '', 0, 'E', 'East Blue', 'Atirador mentiroso e medroso que sonha ser bravo.', { strawHat: { joinsAt: 3, startPlace: 'vila de Syrup' } }],
-  [0, 'Sanji', 'm', 'Cozinheiro/Combatente', '', 0, 'C', 'East Blue', 'Cozinheiro de chutes que nunca deixa ninguém passar fome.', { strawHat: { joinsAt: 4, startPlace: 'restaurante flutuante' } }],
-  [0, 'Tony Tony Chopper', 'm', 'Médico/Boticário', 'akuma:Zoan', 1, 'D', 'Grand Line', 'Rena que comeu uma fruta e virou médico numa ilha de inverno.', { strawHat: { joinsAt: 9, startPlace: 'ilha de inverno' } }],
-  [0, 'Nico Robin', 'f', 'Especialista/Arqueólogo', 'akuma:Paramecia', 3, 'B', 'Grand Line', 'Arqueóloga caçada que lê pedras que ninguém mais lê.', { strawHat: { joinsAt: 10, startPlace: 'a serviço de Crocodile' } }],
-  [0, 'Franky', 'm', 'Carpinteiro Naval/Mestre de Casco', '', 0, 'B', 'Grand Line', 'Ciborgue construtor de navios de uma cidade de estaleiros.', { body: 'ciborgue', strawHat: { joinsAt: 13, startPlace: 'cidade de estaleiros' } }],
-  [0, 'Brook', 'm', 'Músico/Bardo de Guerra', 'akuma:Paramecia', 2, 'B', 'Grand Line', 'Esqueleto músico e espadachim num navio fantasma na névoa.', { strawHat: { joinsAt: 14, startPlace: 'navio fantasma na névoa' } }],
-  // 2.2 Naruto
-  [1, 'Konohamaru Sarutobi', 'm', 'Combatente/Lutador', 'chakra', 1, 'E', 'North Blue', 'Aprendiz barulhento de uma vila de selos.'],
-  [1, 'Haku', 'm', 'Vigia/Infiltrador', 'chakra', 2, 'C', 'North Blue', 'Fiel a um único mestre; agulhas e espelhos de gelo.'],
-  [1, 'Zabuza Momochi', 'm', 'Combatente/Espadachim', 'chakra', 3, 'B', 'North Blue', 'Espadachim desertor da névoa, mercenário caro.'],
-  [1, 'Iruka Umino', 'm', 'Especialista/Estrategista', 'chakra', 2, 'D', 'North Blue', 'Professor de academia que protege os órfãos da vila.'],
-  [1, 'Hinata Hyuga', 'f', 'Combatente/Lutador', 'chakra', 3, 'B', 'Grand Line', 'Herdeira tímida de um clã de olhos que veem o chakra.'],
-  [1, 'Rock Lee', 'm', 'Combatente/Lutador', 'chakra', 3, 'B', 'Grand Line', 'Não molda chakra; vence por treino e portões do corpo.'],
-  [1, 'Shikamaru Nara', 'm', 'Especialista/Estrategista', 'chakra', 3, 'B', 'Grand Line', 'Estrategista preguiçoso que prende inimigos na sombra.'],
-  [1, 'Kakashi Hatake', 'm', 'Capitão/Estrategista', 'chakra', 4, 'S', 'Grand Line', 'Mestre de equipe que copia técnicas alheias.'],
-  [1, 'Might Guy', 'm', 'Combatente/Lutador', 'chakra', 4, 'S', 'Grand Line', 'Lutador de corpo puro, rival eterno de Kakashi.'],
-  [1, 'Gaara', 'm', 'Capitão/Estrategista', 'chakra', 4, 'S', 'Grand Line', 'Líder de uma ilha de deserto que controla a areia.'],
-  [1, 'Kisame Hoshigaki', 'm', 'Combatente/Espadachim', 'chakra', 4, 'S', 'Novo Mundo', 'Espadachim de espada que devora chakra.'],
-  [1, 'Jiraiya', 'm', 'Vigia/Infiltrador', 'chakra', 5, 'SS', 'Novo Mundo', 'Sábio errante que espiona organizações e escreve livros.'],
-  [1, 'Orochimaru', 'm', 'Inventor/Alquimista', 'chakra', 5, 'SS', 'Novo Mundo', 'Cientista renegado que busca imortalidade.'],
-  [1, 'Itachi Uchiha', 'm', 'Vigia/Infiltrador', 'chakra', 5, 'SS', 'Novo Mundo', 'Membro de uma organização secreta; esconde a verdade.'],
-  [1, 'Sasuke Uchiha', 'm', 'Combatente/Espadachim', 'chakra', 5, 'SS', 'Novo Mundo', 'Vingador solitário com olhos de clã.'],
-  [1, 'Naruto Uzumaki', 'm', 'Capitão/Carismático', 'chakra', 5, 'SSS', 'Novo Mundo', 'Herói de uma vila com uma fera selada dentro de si.'],
-  // 2.3 Jujutsu Kaisen
-  [2, 'Nobara Kugisaki', 'f', 'Combatente/Duelista', 'energia_amaldicoada', 2, 'C', 'West Blue', 'Estudante de interior; martelo, pregos e boneco de palha.'],
-  [2, 'Panda', 'm', 'Combatente/Brutamontes', '', 0, 'C', 'West Blue', 'Corpo feito por feitiçaria que pensa e sente.', { body: 'corpo amaldiçoado' }],
-  [2, 'Yuji Itadori', 'm', 'Combatente/Lutador', 'energia_amaldicoada', 3, 'B', 'Grand Line', 'Jovem forte demais que carrega um rei amaldiçoado dentro de si.'],
-  [2, 'Megumi Fushiguro', 'm', 'Combatente/Arcano', 'energia_amaldicoada', 3, 'B', 'Grand Line', 'Invoca feras de sombra; sério e protetor.'],
-  [2, 'Kento Nanami', 'm', 'Combatente/Duelista', 'energia_amaldicoada', 4, 'A', 'Grand Line', 'Ex-funcionário de escritório; luta por hora marcada.'],
-  [2, 'Aoi Todo', 'm', 'Combatente/Lutador', 'energia_amaldicoada', 4, 'A', 'Grand Line', 'Lutador excêntrico que troca de lugar com um bater de palmas.'],
-  [2, 'Maki Zenin', 'f', 'Combatente/Duelista', '', 0, 'A', 'Grand Line', 'Nasceu sem energia; compensa com corpo e armas amaldiçoadas.', { body: 'restrição celestial' }],
-  [2, 'Mahito', 'm', 'Entidade:maldição', 'energia_amaldicoada', 4, 'S', 'Grand Line', 'Maldição que remodela a carne de quem toca.'],
-  [2, 'Toji Fushiguro', 'm', 'Vigia/Caçador', '', 0, 'S', 'Grand Line', 'Assassino de aluguel sem energia, que caça feiticeiros.', { body: 'restrição celestial' }],
-  [2, 'Yuta Okkotsu', 'm', 'Combatente/Espadachim', 'energia_amaldicoada', 5, 'SS', 'Novo Mundo', 'Feiticeiro de reserva enorme, assombrado por uma amiga.'],
-  [2, 'Satoru Gojo', 'm', 'Especialista/Exorcista', 'energia_amaldicoada', 5, 'SSS', 'Novo Mundo', 'O feiticeiro mais forte; ninguém consegue tocá-lo.'],
-  [2, 'Ryomen Sukuna', 'm', 'Entidade:maldição', 'energia_amaldicoada', 5, 'SSS', 'Inferno', 'Rei das maldições; o corpo está selado no Inferno e os dedos, espalhados pelo mundo.', { sealed: true }],
-  // 2.4 Black Clover
-  [3, 'Charmy Pappitson', 'f', 'Cozinheiro/Combatente', 'mana', 2, 'C', 'South Blue', 'Cozinheira faminta que cria comida com magia.'],
-  [3, 'Finral Roulacase', 'm', 'Timoneiro/Abordador', 'mana', 2, 'C', 'West Blue', 'Abre portais curtos; foge de briga e corre atrás de romance.'],
-  [3, 'Magna Swing', 'm', 'Combatente/Brutamontes', 'mana', 2, 'C', 'West Blue', 'Plebeu esquentado de bastão de fogo.'],
-  [3, 'Luck Voltia', 'm', 'Combatente/Lutador', 'mana', 3, 'B', 'Grand Line', 'Ri enquanto luta; quer sempre o rival mais forte.'],
-  [3, 'Noelle Silva', 'f', 'Combatente/Arcano', 'mana', 3, 'B', 'Grand Line', 'Nobre desprezada pela família que aprende a controlar o poder.'],
-  [3, 'Vanessa Enoteca', 'f', 'Especialista/Selador', 'mana', 3, 'B', 'Grand Line', 'Bruxa de fios que mexe no destino de perto.'],
-  [3, 'Yuno', 'm', 'Combatente/Espadachim', 'mana', 4, 'S', 'Grand Line', 'Órfão prodígio do vento; rival do Asta.'],
-  [3, 'Asta', 'm', 'Combatente/Espadachim', 'mana', 4, 'S', 'Grand Line', 'Sem mana nenhuma; corta feitiços com espadas negras.', { nullifier: 'anti_magia' }],
-  [3, 'Mereoleona Vermillion', 'f', 'Combatente/Lutador', 'mana', 4, 'S', 'Grand Line', 'Nobre selvagem que treina na selva vulcânica.'],
-  [3, 'Yami Sukehiro', 'm', 'Capitão/Duelista', 'mana', 5, 'SS', 'Novo Mundo', 'Capitão do esquadrão mais bagunçado e mais leal.'],
-  [3, 'Julius Novachrono', 'm', 'Capitão/Diplomata', 'mana', 5, 'SS', 'Novo Mundo', 'Rei-mago curioso por toda magia nova.'],
-  // 2.5 Bleach
-  [4, 'Ikkaku Madarame', 'm', 'Combatente/Duelista', 'reiatsu', 3, 'B', 'Grand Line', 'Ama brigar; esconde a força real para lutar mais.'],
-  [4, 'Uryu Ishida', 'm', 'Combatente/Arqueiro', 'reiatsu', 3, 'B', 'Grand Line', 'Último de uma linhagem de arqueiros espirituais.'],
-  [4, 'Orihime Inoue', 'f', 'Médico/Curandeiro Arcano', 'reiatsu', 3, 'B', 'Grand Line', 'Cura recusando que o ferimento tenha acontecido.'],
-  [4, 'Rukia Kuchiki', 'f', 'Combatente/Espadachim', 'reiatsu', 4, 'A', 'Grand Line', 'Espadachim de lâmina de gelo, nobre por adoção.'],
-  [4, 'Renji Abarai', 'm', 'Combatente/Espadachim', 'reiatsu', 4, 'A', 'Grand Line', 'Lâmina de serpente; veio das ruas.'],
-  [4, 'Toshiro Hitsugaya', 'm', 'Capitão/Duelista', 'reiatsu', 4, 'S', 'Grand Line', 'O capitão mais jovem; dragão de gelo.'],
-  [4, 'Yoruichi Shihoin', 'f', 'Vigia/Infiltrador', 'reiatsu', 4, 'S', 'Grand Line', 'A mais rápida; vive disfarçada de gato.'],
-  [4, 'Byakuya Kuchiki', 'm', 'Capitão/Estrategista', 'reiatsu', 5, 'SS', 'Novo Mundo', 'Nobre frio de lâmina feita de mil pétalas.'],
-  [4, 'Kenpachi Zaraki', 'm', 'Capitão/Duelista', 'reiatsu', 5, 'SS', 'Novo Mundo', 'Vive pela luta; se segura para ela durar.'],
-  [4, 'Kisuke Urahara', 'm', 'Inventor/Engenheiro', 'reiatsu', 5, 'SS', 'East Blue', 'Gênio exilado com loja de quinquilharias; nunca diz tudo.', { bandException: 'escondido' }],
-  [4, 'Ichigo Kurosaki', 'm', 'Combatente/Espadachim', 'reiatsu', 5, 'SS', 'Novo Mundo', 'Protetor teimoso com poder misturado de várias linhagens.'],
-  [4, 'Sosuke Aizen', 'm', 'Especialista/Estrategista', 'reiatsu', 5, 'SSS', 'Inferno', 'Traidor brilhante, preso nas profundezas, mas que ainda mexe peças.', { sealed: true }],
-  // 2.6 Hunter x Hunter
-  [5, 'Leorio Paradinight', 'm', 'Médico/Cirurgião', 'nen', 2, 'C', 'West Blue', 'Quer ser médico de graça para quem não pode pagar.'],
-  [5, 'Wing', 'm', 'Especialista/Estrategista', 'nen', 3, 'B', 'West Blue', 'Mestre de Nen que ensina com paciência e severidade.'],
-  [5, 'Gon Freecss', 'm', 'Combatente/Lutador', 'nen', 3, 'B', 'Grand Line', 'Garoto de ilha procurando o pai caçador.'],
-  [5, 'Killua Zoldyck', 'm', 'Vigia/Infiltrador', 'nen', 4, 'A', 'Grand Line', 'Herdeiro fugido de uma família de assassinos.'],
-  [5, 'Kurapika', 'm', 'Especialista/Caçador de Recompensas', 'nen', 4, 'A', 'Grand Line', 'Último de um clã; caça quem roubou os olhos do seu povo.'],
-  [5, 'Feitan Portor', 'm', 'Combatente/Lutador', 'nen', 4, 'A', 'Grand Line', 'Torturador da Trupe Fantasma; quanto mais apanha, pior fica.'],
-  [5, 'Biscuit Krueger', 'f', 'Combatente/Lutador', 'nen', 4, 'S', 'Grand Line', 'Mestra que parece criança; caçadora de joias.'],
-  [5, 'Hisoka Morow', 'm', 'Combatente/Duelista', 'nen', 4, 'S', 'Grand Line', 'Mágico que caça lutadores fortes por diversão.'],
-  [5, 'Silva Zoldyck', 'm', 'Vigia/Infiltrador', 'nen', 5, 'SS', 'Novo Mundo', 'Chefe da família de assassinos, numa montanha murada.'],
-  [5, 'Chrollo Lucilfer', 'm', 'Capitão/Estrategista', 'nen', 5, 'SS', 'Novo Mundo', 'Líder da Trupe Fantasma; rouba habilidades.'],
-  [5, 'Ging Freecss', 'm', 'Especialista/Arqueólogo', 'nen', 5, 'SS', 'Novo Mundo', 'Caçador lendário que some quando é procurado.'],
-  [5, 'Isaac Netero', 'm', 'Combatente/Lutador', 'nen', 5, 'SSS', 'Novo Mundo', 'Velho presidente das guildas, mais rápido que a oração.'],
-  // 2.7 Demon Slayer
-  [6, 'Hotaru Haganezuka', 'm', 'Civil:ferreiro', '', 0, '', 'South Blue', 'Ferreiro de lâminas solares; furioso com quem quebra espada.'],
-  [6, 'Nezuko Kamado', 'f', 'Entidade:demônio', 'energia_amaldicoada', 2, 'C', 'South Blue', 'Demônio que não come gente e protege o irmão.'],
-  [6, 'Sakonji Urokodaki', 'm', 'Combatente/Espadachim', 'respiracao', 4, 'B', 'South Blue', 'Mestre mascarado que treina órfãos numa montanha.', { bandException: 'aposentado' }],
-  [6, 'Tanjiro Kamado', 'm', 'Combatente/Espadachim', 'respiracao', 3, 'B', 'South Blue', 'Caçador gentil de olfato apurado; busca a cura da irmã.'],
-  [6, 'Zenitsu Agatsuma', 'm', 'Combatente/Espadachim', 'respiracao', 3, 'B', 'South Blue', 'Medroso acordado, relâmpago dormindo.'],
-  [6, 'Inosuke Hashibira', 'm', 'Combatente/Brutamontes', 'respiracao', 3, 'B', 'Grand Line', 'Criado por javalis; duas lâminas serrilhadas.'],
-  [6, 'Kanao Tsuyuri', 'f', 'Combatente/Espadachim', 'respiracao', 3, 'B', 'Grand Line', 'Decide tudo jogando moeda até aprender a escolher.'],
-  [6, 'Shinobu Kocho', 'f', 'Médico/Boticário', 'respiracao', 4, 'A', 'Grand Line', 'Fraca para cortar cabeças; mata com veneno.'],
-  [6, 'Giyu Tomioka', 'm', 'Combatente/Espadachim', 'respiracao', 4, 'S', 'Grand Line', 'Pilar calado que acha que não merece o posto.'],
-  [6, 'Kyojuro Rengoku', 'm', 'Combatente/Espadachim', 'respiracao', 4, 'S', 'Grand Line', 'Pilar caloroso que protege todos a qualquer custo.'],
-  [6, 'Tengen Uzui', 'm', 'Combatente/Espadachim', 'respiracao', 4, 'S', 'Grand Line', 'Ex-shinobi espalhafatoso de lâminas duplas.'],
-  [6, 'Muichiro Tokito', 'm', 'Combatente/Espadachim', 'respiracao', 4, 'S', 'Grand Line', 'Prodígio que esquece tudo e luta como névoa.'],
-  [6, 'Akaza', 'm', 'Entidade:demônio', 'energia_amaldicoada', 5, 'SS', 'Novo Mundo', 'Demônio lutador que despreza os fracos.'],
-  [6, 'Gyomei Himejima', 'm', 'Combatente/Brutamontes', 'respiracao', 5, 'SS', 'Novo Mundo', 'Monge cego e gigante, o mais forte dos pilares.'],
-  [6, 'Muzan Kibutsuji', 'm', 'Entidade:demônio', 'energia_amaldicoada', 5, 'SSS', 'Novo Mundo', 'Primeiro demônio; se esconde entre humanos e teme o sol.'],
-  // 2.8 Dragon Ball
-  [7, 'Mr. Satan', 'm', 'Civil:lutador de palco', '', 0, '', 'East Blue', 'Campeão de torneio famoso que nunca enfrentou ninguém forte.'],
-  [7, 'Bulma', 'f', 'Civil:inventora', '', 0, '', 'East Blue', 'Gênia de engenhocas de uma família rica.'],
-  [7, 'Yamcha', 'm', 'Combatente/Lutador', 'ki', 2, 'C', 'East Blue', 'Ex-bandido do deserto; luta bem, perde na hora errada.'],
-  [7, 'Videl', 'f', 'Combatente/Lutador', 'ki', 2, 'C', 'East Blue', 'Filha do campeão; justiceira de cidade.'],
-  [7, 'Mestre Kame (Roshi)', 'm', 'Combatente/Lutador', 'ki', 5, 'S', 'East Blue', 'Eremita velho numa ilhota; só luta se o mundo pedir.', { bandException: 'aposentado' }],
-  [7, 'Kuririn', 'm', 'Combatente/Lutador', 'ki', 4, 'A', 'Grand Line', 'Monge baixinho e leal, cheio de truques.'],
-  [7, 'Tenshinhan', 'm', 'Combatente/Lutador', 'ki', 4, 'A', 'Grand Line', 'Disciplina rígida e terceiro olho.'],
-  [7, 'Piccolo', 'm', 'Combatente/Lutador', 'ki', 5, 'SS', 'Ilhas do Céu', 'Do povo verde; regenera membros e treina guerreiros.', { body: 'povo verde de ilha isolada' }],
-  [7, 'Gohan', 'm', 'Combatente/Lutador', 'ki', 5, 'SS', 'Novo Mundo', 'Prefere estudar; poder enorme quando os seus correm perigo.'],
-  [7, 'Vegeta', 'm', 'Capitão/Duelista', 'ki', 5, 'SSS', 'Novo Mundo', 'Príncipe da linhagem extinta; orgulho maior que o mar.', { body: 'linhagem de cauda de ilha extinta' }],
-  [7, 'Goku', 'm', 'Combatente/Lutador', 'ki', 5, 'SSS', 'Novo Mundo', 'Lutador ingênuo que vive para achar alguém mais forte.', { body: 'linhagem de cauda de ilha extinta' }],
-  // 2.9 Berserk
-  [8, 'Godot', 'm', 'Civil:ferreiro', '', 0, '', 'North Blue', 'Ferreiro velho numa mina abandonada; forja aço que ninguém levanta.'],
-  [8, 'Rickert', 'm', 'Inventor/Armeiro', '', 0, 'D', 'North Blue', 'Aprendiz de ferreiro, engenhoso com mecanismos.'],
-  [8, 'Pippin', 'm', 'Combatente/Brutamontes', 'ferro_negro', 2, 'C', 'North Blue', 'Gigante calado, mineiro antes de mercenário.'],
-  [8, 'Judeau', 'm', 'Vigia/Batedor', 'ferro_negro', 2, 'C', 'North Blue', 'Mercenário esperto de facas de arremesso.'],
-  [8, 'Casca', 'f', 'Combatente/Espadachim', 'ferro_negro', 3, 'B', 'North Blue', 'Comandante de tropa mercenária; firme e leal.'],
-  [8, 'Serpico', 'm', 'Combatente/Espadachim', 'ferro_negro', 3, 'A', 'Grand Line', 'Esgrimista irônico com espada e capa de vento.'],
-  [8, 'Griffith', 'm', 'Capitão/Estrategista', 'ferro_negro', 4, 'S', 'Grand Line', 'Líder carismático de mercenários, com sonho de reino.'],
-  [8, 'Guts', 'm', 'Combatente/Brutamontes', 'ferro_negro', 4, 'S', 'Grand Line', 'Espadachim de espada enorme e braço de ferro; não cede.'],
-  [8, 'Nosferatu Zodd', 'm', 'Entidade:apóstolo', 'energia_amaldicoada', 5, 'SS', 'Inferno', 'Fera imortal que busca a luta perfeita.', { place: 'sobe pelo Portal' }],
-  [8, 'Cavaleiro da Caveira', 'm', 'Combatente/Espadachim', '', 0, 'SSS', 'Novo Mundo', 'Figura antiga que aparece quando apóstolos se movem.', { body: 'mistério' }],
-  // 2.10 Fullmetal Alchemist
-  [9, 'Winry Rockbell', 'f', 'Civil:mecânica de próteses', '', 0, '', 'South Blue', 'Faz membros mecânicos; bate com chave inglesa em quem os quebra.'],
-  [9, 'Maes Hughes', 'm', 'Especialista/Detetive', '', 0, 'C', 'Grand Line', 'Oficial investigador que fala da filha o tempo todo.', { tags: ['governo'] }],
-  [9, 'Riza Hawkeye', 'f', 'Combatente/Atirador', '', 0, 'A', 'Grand Line', 'Atiradora de elite; guarda o segredo do Mustang.', { tags: ['governo'] }],
-  [9, 'Alphonse Elric', 'm', 'Combatente/Lutador', 'alquimia', 4, 'A', 'South Blue', 'Alma presa numa armadura vazia: a exceção nascida do tabu.', { body: 'alma numa armadura', bandException: 'discreto' }],
-  [9, 'Edward Elric', 'm', 'Inventor/Alquimista', 'alquimia', 4, 'A', 'South Blue', 'Alquimista jovem de braço mecânico que busca reparar um erro.', { bandException: 'discreto' }],
-  [9, 'Alex Louis Armstrong', 'm', 'Combatente/Brutamontes', 'alquimia', 4, 'A', 'Grand Line', 'Alquimista de punhos e músculos; chora com facilidade.', { tags: ['governo'] }],
-  [9, 'Izumi Curtis', 'f', 'Cozinheiro/Combatente', 'alquimia', 4, 'S', 'South Blue', 'Dona de açougue e mestra severa dos irmãos Elric.', { bandException: 'aposentado' }],
-  [9, 'Scar', 'm', 'Combatente/Lutador', 'alquimia', 4, 'S', 'Grand Line', 'Sobrevivente de um massacre que caça alquimistas.'],
-  [9, 'Roy Mustang', 'm', 'Capitão/Estrategista', 'alquimia', 4, 'S', 'Grand Line', 'Coronel de fogo com ambição de mudar o governo.', { tags: ['governo'] }],
-  [9, 'Greed', 'm', 'Entidade:homúnculo', 'alquimia', 4, 'S', 'Grand Line', 'Homúnculo que quer tudo e cuida dos seus.'],
-  [9, 'King Bradley', 'm', 'Capitão/Duelista', '', 0, 'SS', 'Novo Mundo', 'Líder militar que prevê cada golpe.', { body: 'homúnculo', cursed: true, tags: ['governo'] }],
-  [9, 'Van Hohenheim', 'm', 'Inventor/Alquimista', 'alquimia', 5, 'SSS', 'Novo Mundo', 'Andarilho imortal; guarda séculos de culpa.'],
-  // 2.11 X-Men / Marvel
-  [10, 'Jubileu', 'f', 'Combatente/Lutador', 'fator_mutante', 1, 'D', 'East Blue', 'Garota de rua que solta faíscas coloridas.'],
-  [10, 'Kitty Pryde', 'f', 'Vigia/Infiltrador', 'fator_mutante', 3, 'B', 'Grand Line', 'Atravessa paredes e cascos de navio.'],
-  [10, 'Homem de Gelo (Bobby Drake)', 'm', 'Combatente/Duelista', 'fator_mutante', 3, 'B', 'Grand Line', 'Brincalhão que congela pontes sobre o mar.'],
-  [10, 'Ciclope (Scott Summers)', 'm', 'Capitão/Estrategista', 'fator_mutante', 4, 'A', 'Grand Line', 'Líder de campo; nunca tira o visor.'],
-  [10, 'Vampira (Rogue)', 'f', 'Combatente/Lutador', 'fator_mutante', 4, 'A', 'Grand Line', 'Absorve poder e memória pelo toque; vive de luvas.'],
-  [10, 'Noturno (Kurt Wagner)', 'm', 'Vigia/Infiltrador', 'fator_mutante', 4, 'A', 'Grand Line', 'Acrobata azul de fé profunda; some num estalo.'],
-  [10, 'Colossus', 'm', 'Combatente/Brutamontes', 'fator_mutante', 4, 'A', 'Grand Line', 'Gigante gentil de pele metálica.'],
-  [10, 'Gambit', 'm', 'Combatente/Atirador', 'fator_mutante', 4, 'A', 'Grand Line', 'Ladrão de cartas carregadas de energia.'],
-  [10, 'Mística', 'f', 'Vigia/Infiltrador', 'fator_mutante', 4, 'A', 'Grand Line', 'Muda de rosto; espiã de causas próprias.'],
-  [10, 'Dentes de Sabre', 'm', 'Combatente/Brutamontes', 'fator_mutante', 4, 'A', 'Grand Line', 'Caçador selvagem, rival de Logan.'],
-  [10, 'Tempestade (Ororo)', 'f', 'Navegador/Meteorologista', 'fator_mutante', 4, 'S', 'Grand Line', 'Comanda ventos e raios; respeitada por marinheiros.'],
-  [10, 'Logan (Wolverine)', 'm', 'Vigia/Caçador', 'fator_mutante', 4, 'S', 'Grand Line', 'Sobrevivente velho de garras e memória quebrada.'],
-  [10, 'Jean Grey', 'f', 'Médico/Curandeiro Arcano', 'fator_mutante', 5, 'SS', 'Novo Mundo', 'Telepata poderosa que guarda uma força que assusta.'],
-  [10, 'Charles Xavier', 'm', 'Capitão/Diplomata', 'fator_mutante', 5, 'SS', 'Novo Mundo', 'Fundou um refúgio para jovens despertos.'],
-  [10, 'Magneto', 'm', 'Capitão/Estrategista', 'fator_mutante', 5, 'SSS', 'Novo Mundo', 'Domina o metal; quer os despertos acima de todos.'],
-  // 2.12 DC / Vertigo
-  [11, 'Alfred Pennyworth', 'm', 'Civil:mordomo', '', 0, '', 'West Blue', 'Mordomo que sabe costurar ferida e guardar segredo.'],
-  [11, 'Oswald Cobblepot (Pinguim)', 'm', 'Civil:chefe do crime', '', 0, '', 'West Blue', 'Dono de clube e de metade dos contrabandos do porto.', { tags: ['crime'] }],
-  [11, 'Jim Gordon', 'm', 'Combatente/Duelista', '', 0, 'C', 'West Blue', 'O único guarda honesto do porto.'],
-  [11, 'Harley Quinn', 'f', 'Combatente/Brutamontes', 'arsenal_vigilante', 2, 'C', 'West Blue', 'Ex-médica que virou caos com marreta.', { tags: ['crime'] }],
-  [11, 'Coringa', 'm', 'Artilheiro/Sabotador', 'arsenal_vigilante', 3, 'B', 'West Blue', 'Sem poder nenhum; só caos, venenos e planos sem sentido.', { tags: ['crime'] }],
-  [11, 'Selina Kyle (Mulher-Gato)', 'f', 'Vigia/Infiltrador', 'arsenal_vigilante', 3, 'B', 'West Blue', 'Ladra de telhados com código próprio.'],
-  [11, 'Dick Grayson', 'm', 'Combatente/Lutador', 'arsenal_vigilante', 4, 'A', 'Grand Line', 'Ex-acrobata de circo que virou justiceiro.'],
-  [11, 'Arqueiro Verde (Oliver Queen)', 'm', 'Combatente/Arqueiro', 'arsenal_vigilante', 4, 'A', 'Grand Line', 'Nobre falido de ilha que caça o crime de arco.'],
-  [11, 'John Constantine', 'm', 'Especialista/Exorcista', 'arsenal_vigilante', 4, 'A', 'West Blue', 'Ocultista cínico que sempre deixa alguém pagar a conta.', { bandException: 'escondido' }],
-  [11, 'Exterminador (Slade Wilson)', 'm', 'Combatente/Duelista', 'arsenal_vigilante', 4, 'S', 'Grand Line', 'Mercenário com corpo alterado por soro de guerra.'],
-  [11, 'Bruce Wayne (Batman)', 'm', 'Especialista/Detetive', 'arsenal_vigilante', 5, 'SS', 'West Blue', 'Herdeiro rico que caça o crime à noite com plano para tudo.', { bandException: 'recluso' }]
-]);
-
-/**
- * NPCs originais do mundo (doze-universos-e-tripulacao.md, seções 8.2 e 8.3) e as duas figuras
- * originais que já corriam como rumor. Os ids continuam os mesmos dos dados do Códex.
- * Linha: [id, nome, gênero, tradição (índice de CULTURES), Classe/Subclasse | 'Civil:profissão',
- *         afinidade, estágio, rank, região, local (LOC-xxx ou ''), papel, extra]
- */
-const WORLD_ORIGINAL_ROWS = Object.freeze([
-  ['NPC-001', 'Dário Mendonça', 'm', 0, 'Civil:comerciante de conservas', '', 0, '', 'East Blue', 'LOC-001', 'Comerciante de sal e conservas de Sal-Frio.'],
-  ['NPC-002', 'Verena Lacerda', 'f', 11, 'Civil:tesoureira', '', 0, '', 'West Blue', 'LOC-002', 'Alta tesoureira do Porto de Cobre.'],
-  ['NPC-003', 'Kaori Takeda', 'f', 1, 'Especialista/Selador', 'chakra', 4, 'A', 'North Blue', 'LOC-003', 'Anciã shinobi de Névoa-Tinta, guardiã de pergaminhos selados.', { bandException: 'aposentado' }],
-  ['NPC-004', 'Marisa Corrêa', 'f', 0, 'Combatente/Espadachim', 'haki', 2, 'C', 'East Blue', 'LOC-001', 'Tenente da Marinha em Sal-Frio; Haki de Observação começando.', { tags: ['marinha'] }],
-  ['NPC-005', 'Heitor Viana', 'm', 6, 'Carpinteiro Naval/Forjador', 'respiracao', 2, 'C', 'South Blue', 'LOC-004', 'Líder da Forja Livre; forja solar e fôlego de operário.'],
-  ['NPC-006', 'Kiko Ferraz', 'm', 5, 'Civil:leiloeiro clandestino', '', 0, '', 'Grand Line', 'LOC-010', 'Leiloeiro clandestino do Anel Zero; só vende.', { tags: ['crime'] }],
-  ['NPC-007', 'Beatriz Alencar', 'f', 3, 'Especialista/Arqueólogo', 'mana', 3, 'B', 'Grand Line', 'LOC-005', 'Reitora das Três Bibliotecas, da filosofia do Grimório Aberto.'],
-  ['NPC-008', 'Renji Sato', 'm', 4, 'Inventor/Armeiro', 'reiatsu', 3, 'B', 'North Blue', 'LOC-003', 'Ferreiro de lâminas frias que estuda ligas contra choque espiritual.'],
-  ['NPC-009', 'Haruki Nishi', 'm', 2, 'Especialista/Exorcista', 'energia_amaldicoada', 4, 'A', 'Grand Line', 'LOC-006', 'Abade de Cinza-Branca; rituais noturnos contêm maldições.'],
-  ['NPC-010', 'Tomás Nogueira', 'm', 0, 'Civil:cartógrafo', '', 0, '', 'Grand Line', 'LOC-005', 'Cartógrafo renegado de mapas verdadeiros.'],
-  ['NPC-011', 'Sílvia Rocha', 'f', 9, 'Civil:médica', '', 0, '', 'South Blue', 'LOC-004', 'Médica da Forja Salgada; usa remédios de alquimistas, mas não transmuta.'],
-  ['NPC-012', 'Íris Monteiro', 'f', 8, 'Vigia/Sentinela', 'ferro_negro', 4, 'A', 'Portal do Inferno', 'LOC-007', 'Guardiã da Fenda Rubra; aço consagrado e nervos de ferro.'],
-  ['NPC-013', 'Davi Cardoso', 'm', 10, 'Combatente/Brutamontes', 'fator_mutante', 3, 'B', 'Grand Line', 'LOC-008', 'Coordenador do Refúgio de Raiz-Dura; protege despertos de caçadores.'],
-  ['NPC-014', 'Clarice Ventura', 'f', 7, 'Navegador/Meteorologista', 'ki', 3, 'B', 'Ilhas do Céu', 'LOC-009', 'Mestra-navegadora de Nuvem-de-Âmbar; sente o ki e voa curto.'],
-  ['CHAR-001', 'Caio Valença', 'm', 0, 'Capitão/Estrategista', 'haki', 2, 'C', 'West Blue', '', 'Capitão rival em ascensão que cresce junto com o jogador.'],
-  ['CHAR-002', 'Helena Mourão', 'f', 9, 'Inventor/Alquimista', 'alquimia', 3, 'B', 'South Blue', '', 'Inventora itinerante, mentora natural da Mina e da manopla.'],
-  ['ANT-01', 'Comodoro Artur Vilela', 'm', 0, 'Capitão/Estrategista', 'haki', 4, 'A', 'Grand Line', '', 'Ameaça política da Marinha; a força dele é o cargo.', { antagonist: true, tags: ['marinha'] }],
-  ['ANT-02', 'Marechal de Doca Vítor Andrade', 'm', 7, 'Combatente/Lutador', 'ki', 4, 'A', 'Novo Mundo', 'LOC-010', 'Lei do respeito prático na Bastilha: ganha quem aguenta.', { antagonist: true }],
-  ['ANT-03', 'Renata "Agulha" Mendes', 'f', 5, 'Vigia/Caçador', 'nen', 4, 'A', 'Grand Line', '', 'Caçadora de recompensa que mira despertos.', { antagonist: true }],
-  ['ANT-04', 'Kuroda Takeshi', 'm', 4, 'Combatente/Espadachim', 'reiatsu', 4, 'S', 'Grand Line', '', 'Líder da Lâmina Muda, seita de espadachins escondida na névoa.', { antagonist: true }],
-  ['ANT-05', 'Irmão Caelo', 'm', 2, 'Especialista/Exorcista', 'energia_amaldicoada', 4, 'A', 'Grand Line', '', 'Exorcista renegado que quer romper barreiras e soltar maldições.', { antagonist: true }],
-  ['ANT-06', 'Sombra do Cais', 'x', 11, 'Vigia/Infiltrador', 'arsenal_vigilante', 3, 'B', 'West Blue', '', 'Vigilante ambíguo de beco.', { antagonist: true }],
-  ['ORIG-VESPERA', 'Capitã Vespera', 'f', 0, 'Capitão/Duelista', 'haki', 2, 'C', 'East Blue', '', 'Capitã dos Corsários da Névoa Maldita; rival em potencial nos Blues.', { aliases: ['Capitã Vespera (original)'] }],
-  ['ORIG-KAIRO', 'Kairo da Forja Negra', 'm', 9, 'Carpinteiro Naval/Forjador', 'alquimia', 3, 'B', 'South Blue', '', 'Artesão que forja aço escuro raro fora dos registros oficiais.', { aliases: ['Kairo da Forja Negra (original)'] }]
-]);
-
-/** Id estável de um nome: CAN-NOME-EM-MAIUSCULAS (sem acento nem pontuação). */
-function npcBankSlug(name) {
-  return String(name || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toUpperCase().replace(/[^A-Z0-9]+/g, '-').replace(/^-|-$/g, '');
-}
-
-/** Traduz a coluna Classe/Subclasse de uma linha do banco. */
-function parseNpcClassSpec(spec) {
-  const s = String(spec || '');
-  if (s.startsWith('Civil:')) return { kind: 'civil', classId: null, subclass: '', profession: s.slice(6), entity: null };
-  if (s.startsWith('Entidade:')) return { kind: 'entidade', classId: null, subclass: '', profession: '', entity: s.slice(9) };
-  const [label, subclass] = s.split('/');
-  const cls = CREW_CLASSES.find(c => c.label === label);
-  return { kind: 'combatente', classId: cls ? cls.id : null, classLabel: label, subclass: subclass || '', profession: '', entity: null };
-}
-
-/** Traduz a coluna de afinidade: sistema de poder e tipo de Akuma no Mi. */
-function parseNpcAffinitySpec(spec) {
-  const s = String(spec || '');
-  if (!s) return { affinityId: null, akumaType: null };
-  if (s.startsWith('akuma:')) {
-    const [type, extra] = s.slice(6).split('+');
-    return { affinityId: extra || null, akumaType: type };
-  }
-  return { affinityId: s, akumaType: null };
-}
-
-function buildNpcBankEntry(base) {
-  const cls = parseNpcClassSpec(base.classSpec);
-  const aff = parseNpcAffinitySpec(base.affinitySpec);
-  const extra = base.extra || {};
-  const tags = [cls.kind, base.regionBase].concat(cls.classId ? [cls.classId] : [], extra.tags || []);
-  const cursed = cls.kind === 'entidade' || extra.cursed === true;
-  return Object.freeze({
-    id: base.id,
-    name: base.name,
-    aliases: Object.freeze((extra.aliases || []).slice()),
-    gender: base.gender,
-    origin: base.origin,
-    universe: base.universe || null,
-    culture: base.culture,
-    kind: cls.kind,
-    combatant: cls.kind !== 'civil',
-    classId: cls.classId,
-    subclass: cls.subclass,
-    crewClass: cls.classId ? (cls.classLabel + (cls.subclass ? '/' + cls.subclass : '')) : '',
-    profession: cls.profession,
-    entity: cls.entity,
-    body: cursed ? 'maldito' : null,
-    bodyNote: extra.body || cls.entity || '',
-    affinityId: aff.affinityId,
-    akumaType: aff.akumaType,
-    stage: Number(base.stage) || 0,
-    rank: base.rank || null,
-    regionBase: base.regionBase,
-    locId: base.locId || null,
-    place: extra.place || '',
-    role: base.role,
-    bandException: extra.bandException || null,
-    sealed: extra.sealed === true,
-    antagonist: extra.antagonist === true,
-    nullifier: extra.nullifier || null,
-    strawHat: extra.strawHat ? Object.freeze(Object.assign({}, extra.strawHat)) : null,
-    tags: Object.freeze(Array.from(new Set(tags)))
-  });
-}
-
-/**
  * Banco único de NPCs prontos: personagens das obras (origin 'Canônico') e originais do mundo
  * (origin 'Original'). Substitui CANON_CORE_CHARACTERS e o antigo banco de 2.000 nomes repetidos.
  */
-const NPC_BANK = Object.freeze([].concat(
-  CANON_FIGURE_ROWS.map(([u, name, gender, classSpec, affinitySpec, stage, rank, regionBase, role, extra]) => buildNpcBankEntry({
-    id: 'CAN-' + npcBankSlug(name), name, gender, origin: 'Canônico', universe: POWER_SYSTEMS_12[u].universe, culture: CULTURES[u],
-    classSpec, affinitySpec, stage, rank, regionBase, role, extra
-  })),
-  WORLD_ORIGINAL_ROWS.map(([id, name, gender, u, classSpec, affinitySpec, stage, rank, regionBase, locId, role, extra]) => buildNpcBankEntry({
-    id, name, gender, origin: 'Original', universe: null, culture: CULTURES[u],
-    classSpec, affinitySpec, stage, rank, regionBase, locId, role, extra
-  }))
-));
+const NPC_BANK = codexCongelar(codexColecao('NPC_BANK'));
 
 const NPC_BANK_BY_ID = Object.freeze(NPC_BANK.reduce((m, e) => { m[e.id] = e; return m; }, {}));
 
@@ -4781,20 +2940,7 @@ function rollCivilVessel(rnd, ctx) {
 const RARE_APPEARANCE_RULES = Object.freeze({ maxPerArc: 1, minArcGap: 2, scenes: Object.freeze([1, 3]), sceneChancePct: 8 });
 
 /** Como cada aparição rara é notada (sign), o convite da cena (label) e o que se vê ao chegar perto (after). */
-const RARE_APPEARANCE_SCENES = Object.freeze({
-  'RARE-01': Object.freeze({ sign: 'Um corvo pousa no mastro e fica. No mercado, um homem de capa escura compra um pergaminho velho pelo primeiro preço, sem olhar para mais nada.', label: 'Puxar conversa com o homem da capa escura', after: 'Ele responde baixo, poucas palavras, e guarda o pergaminho. Quando o capitão pisca, só o corvo continua ali.' }),
-  'RARE-02': Object.freeze({ sign: 'Um barco do tamanho de um caixão está amarrado entre os pesqueiros, e nenhum pescador quer atracar do lado. O dono dorme sentado, com uma espada enorme nas costas.', label: 'Ir até o barco pequeno e falar com o espadachim', after: 'Ele abre um olho só, mede o capitão da bota ao chapéu e parece quase achar graça. Já é mais atenção do que o porto inteiro ganhou.' }),
-  'RARE-03': Object.freeze({ sign: 'Uma risada atravessa a rua antes do dono dela. Um velho de farda branca come biscoito sentado num canhão, e os soldados fingem que não viram.', label: 'Sentar perto do velho de farda e aceitar um biscoito', after: 'Ele fala de família o tempo todo e de serviço nenhuma vez. Na saída, bate no ombro do capitão com força de derrubar parede.' }),
-  'RARE-04': Object.freeze({ sign: 'Entre a peixaria e o ferreiro há uma loja de doces que ontem não estava lá. O dono abana um leque na porta e cumprimenta todo mundo pelo nome.', label: 'Entrar na loja que ontem não estava ali', after: 'O homem do leque vende um doce, faz três perguntas que parecem bobas e fecha a porta. No dia seguinte, a parede é só parede.' }),
-  'RARE-05': Object.freeze({ sign: 'Um menino de cabelo claro come chocolate no telhado da casa mais rica do porto. Um homem parecido com ele espera na sombra, sem fazer barulho nenhum.', label: 'Oferecer ao menino do telhado outro pedaço de chocolate', after: 'O menino aceita e conta mais do que devia. O homem da sombra ouve tudo e não se mexe, o que assusta mais do que uma ameaça.' }),
-  'RARE-06': Object.freeze({ sign: 'Os cães do porto não chegam perto de uma caixa de madeira largada no armazém. Quem dorme ali perto acorda com a mesma palavra na boca e não sabe o que ela quer dizer.', label: 'Abrir a caixa de que os cães têm medo', after: 'Dentro da caixa, enrolado em papel de selo, um dedo que não apodrece. O bando embrulha tudo de novo, com mais nós do que antes.' }),
-  'RARE-07': Object.freeze({ sign: 'Montaram um tablado de luta na praça, e um homem de roupa laranja já venceu três rodadas pedindo desculpa a cada tombo. O prêmio é comida, e ele parece feliz com isso.', label: 'Dividir a mesa com o lutador de roupa laranja', after: 'Ele come por oito e pergunta, de boca cheia, quem é a pessoa mais forte que o capitão conhece. A resposta deixa o homem com pressa de ir embora.' }),
-  'RARE-08': Object.freeze({ sign: 'Chegam à praia pedaços de três navios diferentes. Do alto do penhasco, um guerreiro grande demais para ser gente olha o mar como quem espera visita.', label: 'Subir o penhasco e falar com o guerreiro', after: 'Ele pergunta se há alguém ali que valha o cansaço da espada. O silêncio do capitão parece bastar, e ele volta a olhar o mar.' }),
-  'RARE-09': Object.freeze({ sign: 'Um homem de barba dourada paga a conta de toda a taberna e pergunta pela mina fechada. Os mineiros velhos param de rir quando ouvem o nome dela.', label: 'Contar ao homem de barba dourada o que se diz da mina', after: 'Ele agradece com jeito de quem já viveu muito e pede uma coisa só: que ninguém traga nada vermelho lá de dentro.' }),
-  'RARE-10': Object.freeze({ sign: 'Uma luz azul cruza o céu contra o vento. Depois, no cais, um homem de jeito cansado compra todo o remédio da botica e pergunta se tem mais.', label: 'Ajudar o homem cansado a achar o remédio que falta', after: 'Ele fala da ilha dele e de gente doente, e nunca do próprio nome. Vai embora quando a rua fica vazia, e a luz azul volta ao céu.' }),
-  'RARE-11': Object.freeze({ sign: 'Uma criança se esconde atrás dos barris com as mãos fumegando. Do outro lado da rua, um homem enorme fareja o ar e sorri com dentes demais.', label: 'Tirar a criança de perto do homem que fareja', after: 'O bando leva a criança pelos fundos. O homem enorme guarda o rosto de cada um e desiste sem pressa, como quem deixa para depois.' }),
-  'RARE-12': Object.freeze({ sign: 'Um homem de sobretudo fuma na chuva e discute com a água do porto. O estranho é que a água parece responder.', label: 'Perguntar ao homem do sobretudo com quem ele fala', after: 'Ele ri sem vontade e diz que um pescador assinou o que não devia. De manhã o mar está calmo, e ninguém sabe quanto isso custou a ele.' })
-});
+const RARE_APPEARANCE_SCENES = codexCongelar(Object.fromEntries(codexColecao('RARE_APPEARANCE_SCENES').map(a => [a._k, a._v])));
 
 /** Eventos prontos. figures = ids do banco (ou objeto, quando é uma relíquia). */
 const RARE_APPEARANCE_EVENTS = Object.freeze([
@@ -4833,32 +2979,7 @@ function rareAppearanceAllowed(log, arc) {
 // ---------------------------------------------------------------------------
 
 /** Os 24 marcos do bando, em ordem. A progressão pelo relógio do mundo é do mundo vivo (Pacote V). */
-const STRAW_HAT_MILESTONES = Object.freeze([
-  [1, 'O garoto de borracha zarpa', 'East Blue', 'Luffy sai da vila natal e liberta Zoro de uma base da Marinha corrupta.'],
-  [2, 'A cidade do palhaço', 'East Blue', 'Buggy é derrotado; Nami acompanha o bando por interesse.'],
-  [3, 'O mordomo pirata', 'East Blue', 'O plano de Kuro contra a vila falha; Usopp entra e o bando ganha o primeiro navio.'],
-  [4, 'O restaurante no mar', 'East Blue', 'Don Krieg cai; Mihawk vence Zoro sem matá-lo; Sanji entra.'],
-  [5, 'A ilha libertada', 'East Blue', 'Arlong cai e a ilha da Nami fica livre; ela entra de vez.'],
-  [6, 'A cidade da execução', 'Grand Line', 'Luffy escapa de Smoker e da execução; o bando entra na Grand Line.'],
-  [7, 'A baleia e a cidade dos caçadores', 'Grand Line', 'Passam pela montanha das correntes; a cidade de caçadores de recompensa cai.'],
-  [8, 'A ilha dos gigantes', 'Grand Line', 'Dois gigantes duelam há gerações; agentes de Crocodile atacam.'],
-  [9, 'O reino de inverno', 'Grand Line', 'Um tirano é deposto; Chopper entra.'],
-  [10, 'O reino do deserto', 'Grand Line', 'Crocodile é derrotado e a guerra civil termina; Robin entra.'],
-  [11, 'A cidade do mentiroso', 'Grand Line', 'Briga com um bando violento; pistas da ilha no céu.'],
-  [12, 'A ilha no céu', 'Ilhas do Céu', 'Enel cai; os povos do céu ficam em paz.'],
-  [13, 'A cidade dos estaleiros e a ilha judicial', 'Grand Line', 'O bando enfrenta o governo para resgatar Robin; Franky entra; o navio novo nasce.'],
-  [14, 'O navio fantasma', 'Grand Line', 'Um senhor da guerra que rouba sombras cai; Brook entra; Kuma aparece.'],
-  [15, 'O arquipélago dos mangues', 'Grand Line', 'Luffy agride um nobre do mundo; Kuma separa o bando.'],
-  [16, 'A ilha das guerreiras', 'Grand Line', 'Luffy passa pela ilha da imperatriz pirata, no Calm Belt, a caminho da prisão.'],
-  [17, 'A prisão submarina', 'Grand Line', 'Luffy invade a grande prisão para salvar o irmão; fuga em massa.'],
-  [18, 'A guerra no QG da Marinha', 'Grand Line', 'Guerra total entre Marinha e um imperador; o irmão do Luffy morre.'],
-  [19, 'O reencontro', 'Grand Line', 'Depois do treino, o bando se reúne mais forte e parte.'],
-  [20, 'A ilha dos homens-peixe', 'Ilha dos Homens-Peixe', 'Golpe de homens-peixe radicais é derrotado.'],
-  [21, 'A ilha meio fogo meio gelo', 'Novo Mundo', 'Aliança com Law contra um laboratório; Jinbe se aproxima do bando.'],
-  [22, 'O reino dos brinquedos', 'Novo Mundo', 'O rei das cordas que manipula o reino cai.'],
-  [23, 'O reino dos doces', 'Novo Mundo', 'Fuga do território de uma imperatriz; Jinbe entra de vez.'],
-  [24, 'O país dos samurais', 'Novo Mundo', 'Aliança grande derruba um imperador e liberta o país.']
-].map(([n, title, region, outcome]) => Object.freeze({ n, title, region, outcome })));
+const STRAW_HAT_MILESTONES = Object.freeze(codexColecao('STRAW_HAT_MILESTONES').map(m => Object.freeze(m)));
 
 /**
  * Relação do bando com o jogador. Começa neutra; pode virar amizade, aliança ou rivalidade.
@@ -5814,104 +3935,7 @@ const FACTION_RELATIONS_START = Object.freeze([
  * Alvos: 'regiao', 'bando' (bando mais notório da região), 'ilha' (ilha da região), 'ilha_alheia'
  * (ilha de outro dono), 'ilha_do_governo', 'faccao:<id>', 'manchete'.
  */
-const FACTION_SHEETS = Object.freeze([
-  { id: 'fac-gov', art: 'o', nome: 'Governo Mundial', tipo: 'governo', ritmo: 'governo', tradicao: 'Corsários (One Piece)', sede: 'Terra Santa, sobre a Red Line', sedeRegiao: 'Grand Line',
-    presenca: ['East Blue', 'West Blue', 'North Blue', 'South Blue', 'Grand Line', 'Novo Mundo'], faixaLocal: { min: 'C', max: 'S' }, topo: 'SSS', pessoas: 30,
-    rostos: [], metodos: 'Lei, recompensa, propaganda, verba para a Marinha, pacto dos Corsários', agrada: 'Entregar procurado, servir quando chamado', ofende: 'Agredir Nobre Mundial, ler a história apagada, libertar ilha de tirano aliado',
-    racha: 'Reis do conselho que querem autonomia contra os Cinco Anciões', segredo: 'MYS-005 e MYS-006: crises falsas por verba e o custo escondido do pacto dos Corsários',
-    metas: [
-      { meta: 'Manter a ordem como ela é: os reis no lugar e o passado enterrado', passos: [{ tipo: 'PROPAGANDA', regiao: 'presenca', alvo: 'manchete' }, { tipo: 'CARTAZ', regiao: 'presenca', alvo: 'bando' }, { tipo: 'SABOTAGEM', regiao: 'Grand Line', alvo: 'faccao:fac-rev' }] },
-      { meta: 'Nenhum poder grande fora do controle dele', passos: [{ tipo: 'PACTO', regiao: 'Grand Line', alvo: 'faccao:fac-gov-cors' }, { tipo: 'CARTAZ', regiao: 'presenca', alvo: 'bando' }, { tipo: 'BLOQUEIO', regiao: 'presenca', alvo: 'regiao' }] }
-    ] },
-  { id: 'fac-gov-cp', art: 'a', nome: 'Cipher Pol', tipo: 'espionagem', ritmo: 'espionagem', tradicao: 'Corsários (One Piece)', sede: 'Terra Santa', sedeRegiao: 'Grand Line',
-    presenca: ['East Blue', 'West Blue', 'North Blue', 'South Blue', 'Grand Line', 'Novo Mundo'], faixaLocal: { min: 'B', max: 'S' }, topo: 'SS', pessoas: 4,
-    rostos: [], metodos: 'Disfarce, assassinato, sequestro, sabotagem, prova forjada', agrada: 'Entregar quem lê a história apagada', ofende: 'Expor um agente, proteger arqueólogo',
-    racha: 'Agentes que servem o Governo contra os que servem os Nobres', segredo: 'Monta as provas forjadas do arco 5 quando o conspirador é do Governo',
-    metas: [
-      { meta: 'Rastrear quem lê a história apagada e quem ameaça o pacto dos reis', passos: [{ tipo: 'CACADA', regiao: 'presenca', alvo: 'bando' }, { tipo: 'SABOTAGEM', regiao: 'Grand Line', alvo: 'faccao:fac-rev' }, { tipo: 'PROPAGANDA', regiao: 'presenca', alvo: 'manchete' }] },
-      { meta: 'Calar tecnologia proibida antes que ela chegue ao mercado', passos: [{ tipo: 'SABOTAGEM', regiao: 'presenca', alvo: 'faccao:fac-mn' }, { tipo: 'CACADA', regiao: 'presenca', alvo: 'bando' }] }
-    ] },
-  { id: 'fac-gov-cors', plural: true, art: 'os', nome: 'Corsários do Governo', tipo: 'pacto', ritmo: 'frota', tradicao: 'Corsários (One Piece)', sede: 'Nenhuma', sedeRegiao: 'Grand Line',
-    presenca: ['Grand Line', 'Novo Mundo'], faixaLocal: { min: 'S', max: 'SSS' }, topo: 'SSS', pessoas: 12,
-    rostos: ['Dracule Mihawk', 'Crocodile', 'Donquixote Doflamingo', 'Boa Hancock', 'Bartholomew Kuma', 'Gecko Moria'], metodos: 'Licença do Governo, frota própria, negócio sujo', agrada: 'Não atrapalhar os negócios deles', ofende: 'Atacar território de um Corsário',
-    racha: 'Corsários leais ao pacto contra os que usam a licença para outra coisa', segredo: 'MYS-006: cláusulas que obrigam a caçar quem o Governo mandar',
-    metas: [
-      { meta: 'Servir quando chamados e lucrar no resto do tempo', passos: [{ tipo: 'TOMADA', regiao: 'Grand Line', alvo: 'ilha_alheia' }, { tipo: 'RECRUTAMENTO', regiao: 'presenca', alvo: 'ilha' }, { tipo: 'SABOTAGEM', regiao: 'presenca', alvo: 'bando' }, { tipo: 'RUPTURA', regiao: 'Grand Line', alvo: 'faccao:fac-mar' }] }
-    ] },
-  { id: 'fac-mar', art: 'a', nome: 'Marinha', tipo: 'militar', ritmo: 'marinha', tradicao: 'Corsários (One Piece)', sede: 'QG da Marinha, Grand Line', sedeRegiao: 'Grand Line',
-    presenca: ['East Blue', 'West Blue', 'North Blue', 'South Blue', 'Grand Line', 'Novo Mundo'], faixaLocal: 'regiao', topo: 'SSS', pessoas: 40,
-    rostos: ['Garp', 'Smoker', 'Tashigi', 'NPC-004', 'ANT-01'], metodos: 'Patrulha, bloqueio, cartaz, prisão, execução pública', agrada: 'Entregar procurado, salvar civis', ofende: 'Atacar navio da Marinha, soltar preso',
-    racha: 'Justiça absoluta, justiça que pondera e justiça que se vende', segredo: 'MYS-005: verba naval financiando pirata',
-    metas: [
-      { meta: 'Fechar a entrada da Grand Line aos bandos novos', passos: [{ tipo: 'PATRULHA', regiao: 'presenca', alvo: 'regiao' }, { tipo: 'CARTAZ', regiao: 'presenca', alvo: 'bando' }, { tipo: 'BLOQUEIO', regiao: 'Grand Line', alvo: 'regiao' }, { tipo: 'CACADA', regiao: 'presenca', alvo: 'bando' }] },
-      { meta: 'Manter de pé a imagem de que o mar tem dono', passos: [{ tipo: 'PATRULHA', regiao: 'presenca', alvo: 'regiao' }, { tipo: 'TOMADA', regiao: 'presenca', alvo: 'ilha_alheia' }, { tipo: 'PROPAGANDA', regiao: 'presenca', alvo: 'manchete' }, { tipo: 'CARTAZ', regiao: 'presenca', alvo: 'bando' }] }
-    ] },
-  { id: 'fac-hun', plural: true, art: 'as', nome: 'Guildas de Caçadores', tipo: 'guilda', ritmo: 'guilda', tradicao: 'Guildas de Caçadores (Hunter x Hunter)', sede: 'Bastilha de Escória (LOC-010), Novo Mundo', sedeRegiao: 'Novo Mundo',
-    presenca: ['East Blue', 'West Blue', 'North Blue', 'South Blue', 'Grand Line', 'Novo Mundo'], faixaLocal: 'regiao', topo: 'SSS', pessoas: 10,
-    rostos: ['Gon', 'Killua', 'Kurapika', 'Hisoka'], metodos: 'Licença, contrato, caçada, arena', agrada: 'Cumprir contrato, entregar procurado vivo, pagar a taxa', ofende: 'Roubar presa de caçador licenciado, sabotar a arena',
-    racha: 'Caçadores que só querem dinheiro contra os que caçam por causa', segredo: 'Contratos pagos pelo Governo por desperto vivo',
-    metas: [
-      { meta: 'Manter o monopólio da licença e lucrar com cada caçada', passos: [{ tipo: 'CACADA', regiao: 'presenca', alvo: 'bando' }, { tipo: 'RECRUTAMENTO', regiao: 'presenca', alvo: 'ilha' }, { tipo: 'CACADA', regiao: 'presenca', alvo: 'bando' }, { tipo: 'PACTO', regiao: 'presenca', alvo: 'faccao:fac-mar' }] }
-    ] },
-  { id: 'fac-mn', art: 'a', nome: 'Rede do Lacre de Chumbo', tipo: 'crime', ritmo: 'crime', tradicao: 'Corsários (One Piece)', sede: 'Sem sede (células)', sedeRegiao: 'West Blue',
-    presenca: ['East Blue', 'West Blue', 'North Blue', 'South Blue', 'Grand Line'], faixaLocal: { min: 'D', max: 'A' }, topo: 'SS', pessoas: 8,
-    rostos: ['ORG-003'], metodos: 'Contrabando, documento falso, emboscada, veneno', agrada: 'Pagar em dia, guardar segredo, levar carga sem abrir', ofende: 'Delatar uma célula, abrir carga, roubar um lote',
-    racha: 'Células que vendem para quem pagar contra as que têm lado', segredo: 'MYS-005: informante pago num comando regional da Marinha',
-    metas: [
-      { meta: 'Controlar o contrabando de mapas, documentos falsos e peças raras', passos: [{ tipo: 'LEILAO', regiao: 'presenca', alvo: 'ilha' }, { tipo: 'RECRUTAMENTO', regiao: 'presenca', alvo: 'ilha' }, { tipo: 'SABOTAGEM', regiao: 'presenca', alvo: 'faccao:fac-mar' }, { tipo: 'TOMADA', regiao: 'presenca', alvo: 'ilha_alheia' }] },
-      { meta: 'Fazer o porto inteiro depender do porão', passos: [{ tipo: 'PACTO', regiao: 'Grand Line', alvo: 'faccao:fac-gov-cors' }, { tipo: 'LEILAO', regiao: 'presenca', alvo: 'ilha' }, { tipo: 'RUPTURA', regiao: 'presenca', alvo: 'faccao:fac-hun' }] }
-    ] },
-  { id: 'fac-rev', art: 'o', nome: 'Exército Revolucionário', tipo: 'rebelde', ritmo: 'rebelde', tradicao: 'Corsários (One Piece)', sede: 'Escondida, Grand Line', sedeRegiao: 'Grand Line',
-    presenca: ['East Blue', 'West Blue', 'North Blue', 'South Blue', 'Grand Line', 'Novo Mundo'], faixaLocal: { min: 'C', max: 'S' }, topo: 'SSS', pessoas: 6,
-    rostos: [], metodos: 'Levante popular, resgate, sabotagem, contrabando de armas, informação', agrada: 'Libertar uma ilha, salvar perseguido do Governo, recusar convite de Corsário', ofende: 'Entregar revolucionário, servir Nobre, aceitar o pacto dos Corsários',
-    racha: 'Os que aceitam sangue civil pela causa e os que não aceitam', segredo: 'O líder só existe como rumor',
-    metas: [
-      { meta: 'Derrubar reis que servem o Governo, um por vez', passos: [{ tipo: 'RECRUTAMENTO', regiao: 'presenca', alvo: 'ilha' }, { tipo: 'SABOTAGEM', regiao: 'presenca', alvo: 'faccao:fac-gov' }, { tipo: 'LEVANTE', regiao: 'presenca', alvo: 'ilha_do_governo' }] },
-      { meta: 'Revelar a história apagada', passos: [{ tipo: 'PROPAGANDA', regiao: 'presenca', alvo: 'manchete' }, { tipo: 'SABOTAGEM', regiao: 'Grand Line', alvo: 'faccao:fac-gov-cp' }] }
-    ] },
-  { id: 'fac-yonkou', plural: true, art: '', nome: 'Os quatro Imperadores', tipo: 'frotas piratas', ritmo: 'frota', tradicao: 'Corsários (One Piece)', sede: 'Novo Mundo', sedeRegiao: 'Novo Mundo',
-    presenca: ['Novo Mundo'], faixaLocal: { min: 'A', max: 'SS' }, topo: 'SSS', pessoas: 60,
-    rostos: ['Shanks', 'Barba Branca', 'Big Mom', 'Kaido', 'Marco'], metodos: 'Bandeira sobre ilhas, tributo, guerra de frota', agrada: 'Respeitar a bandeira', ofende: 'Tocar numa ilha sob a bandeira',
-    racha: 'Quatro frotas que só se juntam contra o Governo', segredo: 'O que cada Imperador procura no fim da rota',
-    metas: [
-      { meta: 'Guardar e alargar os territórios no Novo Mundo', passos: [{ tipo: 'PATRULHA', regiao: 'Novo Mundo', alvo: 'regiao' }, { tipo: 'TOMADA', regiao: 'Novo Mundo', alvo: 'ilha_alheia' }, { tipo: 'RECRUTAMENTO', regiao: 'Novo Mundo', alvo: 'ilha' }, { tipo: 'SABOTAGEM', regiao: 'Novo Mundo', alvo: 'faccao:fac-mar' }, { tipo: 'RUPTURA', regiao: 'Novo Mundo', alvo: 'faccao:fac-gov-cors' }] }
-    ] },
-  { id: 'fac-peixe', art: 'o', nome: 'Reino dos Homens-Peixe', tipo: 'reino', ritmo: 'reino', tradicao: 'Corsários (One Piece)', sede: 'Ilha dos Homens-Peixe', sedeRegiao: 'Ilha dos Homens-Peixe',
-    presenca: ['Ilha dos Homens-Peixe'], faixaLocal: { min: 'B', max: 'A' }, topo: 'S', pessoas: 50,
-    rostos: ['Jinbe'], metodos: 'Guarda real, passagem submarina, diplomacia', agrada: 'Tratar homem-peixe como gente, libertar escravo', ofende: 'Preconceito, caça de sereia',
-    racha: 'Os que querem a superfície e os radicais que querem vingança', segredo: 'A promessa antiga de mudar o reino para a superfície',
-    metas: [
-      { meta: 'Guardar a passagem e o reino', passos: [{ tipo: 'PATRULHA', regiao: 'Ilha dos Homens-Peixe', alvo: 'regiao' }, { tipo: 'RECRUTAMENTO', regiao: 'Ilha dos Homens-Peixe', alvo: 'ilha' }, { tipo: 'PACTO', regiao: 'Ilha dos Homens-Peixe', alvo: 'faccao:fac-gov' }] }
-    ] },
-  { id: 'fac-shino', art: 'a', nome: 'Ordem dos Selos Ocultos', tipo: 'ordem', ritmo: 'ordem', tradicao: 'Clãs de Selos (Naruto)', sede: 'Névoa-Tinta (LOC-003), North Blue', sedeRegiao: 'North Blue',
-    presenca: ['North Blue', 'Grand Line', 'Novo Mundo'], faixaLocal: 'regiao', topo: 'SS', pessoas: 12,
-    rostos: ['NPC-003', 'Kakashi', 'Iruka'], metodos: 'Escolta, selo, perseguição de desertor', agrada: 'Devolver pergaminho, respeitar o clã', ofende: 'Vender selo ao mercado negro',
-    racha: 'Clãs que vivem de contrato contra o conselho', segredo: 'Os pergaminhos que os desertores levaram',
-    metas: [
-      { meta: 'Trazer de volta os desertores e não deixar nenhum selo ir ao mercado negro', passos: [{ tipo: 'CACADA', regiao: 'presenca', alvo: 'bando' }, { tipo: 'SABOTAGEM', regiao: 'presenca', alvo: 'faccao:fac-mn' }, { tipo: 'RECRUTAMENTO', regiao: 'North Blue', alvo: 'ilha' }] }
-    ] },
-  { id: 'fac-juju', art: 'o', nome: 'Convento das Maldições', tipo: 'ordem', ritmo: 'ordem', tradicao: 'Conventos de Barreiras (Jujutsu)', sede: 'Escolas do West Blue', sedeRegiao: 'West Blue',
-    presenca: ['West Blue', 'Grand Line', 'Novo Mundo'], faixaLocal: 'regiao', topo: 'SSS', pessoas: 10,
-    rostos: ['Nobara', 'Panda', 'Gojo', 'ORG-007'], metodos: 'Exorcismo, barreira, voto', agrada: 'Entregar relíquia, isolar maldição', ofende: 'Vender relíquia, soltar maldição',
-    racha: 'Os anciões contra os professores que querem mudar a escola', segredo: 'O rei das maldições selado no Inferno',
-    metas: [
-      { meta: 'Recolher as relíquias do rei das maldições antes que alguém junte todas', passos: [{ tipo: 'SABOTAGEM', regiao: 'presenca', alvo: 'faccao:fac-mn' }, { tipo: 'PATRULHA', regiao: 'presenca', alvo: 'regiao' }, { tipo: 'RECRUTAMENTO', regiao: 'West Blue', alvo: 'ilha' }] }
-    ] },
-  { id: 'fac-bc', plural: true, art: 'as', nome: 'Ordens do Grimório', tipo: 'ordem', ritmo: 'ordem', tradicao: 'Reinos de Grimórios (Black Clover)', sede: 'Reino de ilha continental, Grand Line', sedeRegiao: 'Grand Line',
-    presenca: ['Grand Line', 'West Blue', 'Novo Mundo'], faixaLocal: 'regiao', topo: 'SS', pessoas: 20,
-    rostos: ['Yami Sukehiro', 'Asta', 'Noelle', 'Mereoleona', 'ORG-002'], metodos: 'Esquadrões de cavaleiros magos', agrada: 'Devolver relíquia escrita, defender plebeu', ofende: 'Roubar grimório, servir o Governo contra o reino',
-    racha: 'A nobreza maga despreza quem nasceu sem magia', segredo: 'Relíquias guardadas longe do Governo',
-    metas: [
-      { meta: 'Buscar relíquias escritas fora do alcance do Governo antes dele', passos: [{ tipo: 'PATRULHA', regiao: 'presenca', alvo: 'regiao' }, { tipo: 'SABOTAGEM', regiao: 'presenca', alvo: 'faccao:fac-gov-cp' }, { tipo: 'RECRUTAMENTO', regiao: 'Grand Line', alvo: 'ilha' }] }
-    ] },
-  { id: 'fac-x', art: 'o', nome: 'Refúgio dos Despertos', tipo: 'ordem', ritmo: 'ordem', tradicao: 'Atóis dos Despertos (X-Men / Marvel)', sede: 'Atol do Refúgio, Grand Line', sedeRegiao: 'Grand Line',
-    presenca: ['Grand Line', 'East Blue', 'West Blue', 'North Blue', 'South Blue'], faixaLocal: 'regiao', topo: 'SS', pessoas: 8,
-    rostos: ['Charles Xavier', 'Ciclope', 'Tempestade', 'ORG-006'], metodos: 'Resgate, abrigo, ensino', agrada: 'Proteger desperto, esconder fugitivo', ofende: 'Entregar desperto aos caçadores',
-    racha: 'O Refúgio contra a Irmandade de Magneto', segredo: 'O Governo paga por desperto vivo; ninguém sabe para quê',
-    metas: [
-      { meta: 'Tirar crianças despertas das ilhas antes dos caçadores', passos: [{ tipo: 'RECRUTAMENTO', regiao: 'presenca', alvo: 'ilha' }, { tipo: 'SABOTAGEM', regiao: 'presenca', alvo: 'faccao:fac-hun' }, { tipo: 'PATRULHA', regiao: 'presenca', alvo: 'regiao' }] }
-    ] }
-].map(f => Object.freeze(Object.assign({}, f, { presenca: Object.freeze(f.presenca.slice()), rostos: Object.freeze(f.rostos.slice()), metas: Object.freeze(f.metas.map(m => Object.freeze({ meta: m.meta, passos: Object.freeze(m.passos.map(p => Object.freeze(Object.assign({}, p)))) }))) }))));
+const FACTION_SHEETS = Object.freeze(codexColecao('FACTION_SHEETS').map(f => Object.freeze(f)));
 
 /** Agenda de bando (seção 11.1): crescer, brigar com os vizinhos e firmar um porto. */
 const CREW_AGENDA = Object.freeze([
@@ -6342,8 +4366,8 @@ function portEcologyViewFor(target, field) {
 // ============================================================================
 
 /**
- * Modelos do jornal e do cartaz: cópia literal de docs/lore/codex/mundo/jornal-e-cartazes.modelos.json
- * (scripts/test-pacote-v.mjs confere que as duas cópias são iguais).
+ * Modelos do jornal e do cartaz: vêm do códex único (docs/lore/codex/mundo/jornal-modelos.md)
+ * (scripts/test-pacote-v.mjs confere que o jogo lê os modelos do códex.)
  */
 /** Congela o objeto e tudo dentro dele (deepFreezeSafe só congela o primeiro nível). */
 function freezeDeep(obj) {
@@ -6353,666 +4377,7 @@ function freezeDeep(obj) {
   return obj;
 }
 
-const JOURNAL_MODELS = freezeDeep({
- "_doc": "docs/lore/codex/mundo/jornal-e-cartazes.md — modelos do jornal e dos cartazes. Campos entre chaves são trocados pelo motor.",
- "versao": 1,
- "moeda": {
-  "sufixo": " B$",
-  "separadorMilhar": ".",
-  "exemplo": "30.000.000 B$"
- },
- "palavrasProibidas": [
-  "arco",
-  "nível",
-  "rank",
-  "HP",
-  "missão",
-  "porcentagem",
-  "progresso",
-  "regressão",
-  "universo",
-  "dimensão"
- ],
- "fontes": {
-  "Jornal do Morgans": {
-   "alcance": "todos",
-   "viesPadrao": "exagera"
-  },
-  "Governo Mundial": {
-   "alcance": "todos",
-   "viesPadrao": "encobre"
-  },
-  "QG da Marinha": {
-   "alcance": "bases",
-   "viesPadrao": "encobre"
-  },
-  "Folha do porto": {
-   "alcance": "local",
-   "viesPadrao": "fiel"
-  },
-  "Panfleto": {
-   "alcance": "clandestino",
-   "viesPadrao": "acusa"
-  }
- },
- "vieses": [
-  "fiel",
-  "exagera",
-  "encobre",
-  "inverte",
-  "acusa"
- ],
- "substituicoesGoverno": {
-  "derrota": "recuo estratégico",
-  "derrotada": "em operação",
-  "fugiu": "segue sob vigilância"
- },
- "tipos": [
-  {
-   "id": "primeiro-cartaz",
-   "chapeu": "RECOMPENSA",
-   "fontePreferida": "Jornal do Morgans",
-   "manchetes": [
-    "Novo rosto nos murais de {mar}: {capitao} vale {valor}",
-    "Marinha põe preço em {capitao} depois de confusão em {ilha}",
-    "Quem é {capitao}? {ilha} ainda discute"
-   ],
-   "subtitulos": [
-    "A primeira recompensa sai depois do que aconteceu em {ilha}; testemunhas não concordam sobre o rosto."
-   ]
-  },
-  {
-   "id": "recompensa-sobe",
-   "chapeu": "RECOMPENSA",
-   "fontePreferida": "Jornal do Morgans",
-   "manchetes": [
-    "{alcunha} agora vale {valor}",
-    "Preço de {capitao} sobe de {valor_antigo} para {valor}",
-    "Marinha reavalia {bando}: cartazes novos em {mar}"
-   ],
-   "subtitulos": [
-    "Cartazes novos foram colados em todos os postos de {mar}."
-   ]
-  },
-  {
-   "id": "vitoria-marinha",
-   "chapeu": "MARINHA",
-   "fontePreferida": "Jornal do Morgans",
-   "manchetes": [
-    "{oficial} cai diante de {bando} em {ilha}",
-    "Navio da Marinha volta ao porto sem bandeira",
-    "Vergonha em {ilha}: patrulha derrotada por novatos"
-   ],
-   "subtitulos": [
-    "Marinha promete resposta; moradores dizem que a briga durou menos que o almoço."
-   ]
-  },
-  {
-   "id": "base-atacada",
-   "chapeu": "MARINHA",
-   "fontePreferida": "Governo Mundial",
-   "manchetes": [
-    "Posto de {ilha} em chamas; {bando} é o principal suspeito",
-    "Ataque a base em {mar} deixa {numero} feridos"
-   ],
-   "subtitulos": [
-    "O Governo pede que civis denunciem qualquer navio sem bandeira registrada."
-   ]
-  },
-  {
-   "id": "fuga-prisao",
-   "chapeu": "FUGA",
-   "fontePreferida": "Jornal do Morgans",
-   "manchetes": [
-    "{capitao} escapa de {ilha} com {numero} presos",
-    "Cela vazia, guarda amarrado: a fuga de {bando}"
-   ],
-   "subtitulos": [
-    "Ninguém viu a saída; o guarda da noite diz que dormiu de cansaço."
-   ]
-  },
-  {
-   "id": "salvamento",
-   "chapeu": "PORTO",
-   "fontePreferida": "Folha do porto",
-   "manchetes": [
-    "Vila de {ilha} agradece a piratas: 'Eles ficaram quando a Marinha foi embora'",
-    "Piratas apagam incêndio em {ilha} e somem antes do amanhecer"
-   ],
-   "subtitulos": [
-    "A Marinha não comentou."
-   ]
-  },
-  {
-   "id": "ataque-civis",
-   "chapeu": "CRIME",
-   "fontePreferida": "Governo Mundial",
-   "manchetes": [
-    "{bando} saqueia {ilha}; pescadores ficam sem barco",
-    "Medo em {ilha}: {capitao} leva o caixa da vila"
-   ],
-   "subtitulos": [
-    "A vila pede escolta; o Governo aumenta a recompensa."
-   ]
-  },
-  {
-   "id": "alcunha-nova",
-   "chapeu": "RECOMPENSA",
-   "fontePreferida": "Jornal do Morgans",
-   "manchetes": [
-    "Dizem que chamam {capitao} de {alcunha}",
-    "{alcunha}: o apelido que corre os cais de {mar}"
-   ],
-   "subtitulos": [
-    "O apelido nasceu numa taverna de {ilha} e chegou ao cartaz em uma semana."
-   ]
-  },
-  {
-   "id": "membro-em-destaque",
-   "chapeu": "RECOMPENSA",
-   "fontePreferida": "Jornal do Morgans",
-   "manchetes": [
-    "Não é só o capitão: {membro}, de {bando}, ganha cartaz próprio",
-    "O {tradicao} de {bando} que derrubou três marinheiros"
-   ],
-   "subtitulos": [
-    "A Marinha passa a caçar o bando inteiro, não só o capitão."
-   ]
-  },
-  {
-   "id": "rival-confronto",
-   "chapeu": "BANDOS",
-   "fontePreferida": "Jornal do Morgans",
-   "manchetes": [
-    "{bando} e {faccao} se enfrentam no porto de {ilha}",
-    "Rivais ou aliados? {bando} e {faccao} dividem o mesmo cais",
-    "Trégua estranha entre {bando} e {faccao}"
-   ],
-   "subtitulos": [
-    "Os dois bandos chegaram a {ilha} no mesmo dia; o porto ainda conta os estragos."
-   ]
-  },
-  {
-   "id": "captura",
-   "chapeu": "MARINHA",
-   "fontePreferida": "Governo Mundial",
-   "manchetes": [
-    "{membro}, de {bando}, é levado preso para {ilha}",
-    "Marinha comemora: {membro} está atrás das grades"
-   ],
-   "subtitulos": [
-    "O preso será transferido; o Governo não diz para onde."
-   ]
-  },
-  {
-   "id": "derrota",
-   "chapeu": "BANDOS",
-   "fontePreferida": "Jornal do Morgans",
-   "manchetes": [
-    "{bando} foge de {ilha} com o navio furado",
-    "Fim da linha para {bando}? Testemunhas dizem que não"
-   ],
-   "subtitulos": [
-    "O navio foi visto remendando o casco numa enseada ao sul."
-   ]
-  },
-  {
-   "id": "desaparecido",
-   "chapeu": "BANDOS",
-   "fontePreferida": "Panfleto",
-   "manchetes": [
-    "Ninguém vê {bando} há semanas",
-    "Boato: {capitao} morreu na tempestade de {mar}"
-   ],
-   "subtitulos": [
-    "A Marinha mantém os cartazes nos murais."
-   ]
-  },
-  {
-   "id": "faccao-ataque",
-   "chapeu": "BANDOS",
-   "fontePreferida": "Jornal do Morgans",
-   "manchetes": [
-    "{faccao} toma o porto de {ilha}",
-    "Guerra entre {faccao} e {faccao_b} fecha rotas de {mar}"
-   ],
-   "subtitulos": [
-    "Mercadores esperam no porto até a fumaça baixar."
-   ]
-  },
-  {
-   "id": "faccao-tregua",
-   "chapeu": "BANDOS",
-   "fontePreferida": "Jornal do Morgans",
-   "manchetes": [
-    "{faccao} e {faccao_b} assinam trégua; mercadores respiram"
-   ],
-   "subtitulos": [
-    "Ninguém sabe quanto tempo dura."
-   ]
-  },
-  {
-   "id": "marinha-comando",
-   "chapeu": "MARINHA",
-   "fontePreferida": "QG da Marinha",
-   "manchetes": [
-    "Movimentação no alto comando: {oficial} assume {mar}",
-    "Marinha reforça patrulhas em {mar}"
-   ],
-   "subtitulos": [
-    "Os postos de {mar} recebem ordens novas esta semana."
-   ]
-  },
-  {
-   "id": "caca-sobe",
-   "chapeu": "MARINHA",
-   "fontePreferida": "QG da Marinha",
-   "manchetes": [
-    "Marinha manda esquadrão de caça para {mar}",
-    "Vice-almirante deixa o QG rumo a {mar}"
-   ],
-   "subtitulos": [
-    "Navios civis devem mostrar registro em todo porto."
-   ]
-  },
-  {
-   "id": "shichibukai",
-   "chapeu": "GOVERNO",
-   "fontePreferida": "Governo Mundial",
-   "manchetes": [
-    "Novo Shichibukai: {faccao} aceita o perdão do Governo",
-    "Shichibukai perde o cargo; recompensa volta a valer"
-   ],
-   "subtitulos": [
-    "O cargo vem com perdão das recompensas antigas."
-   ]
-  },
-  {
-   "id": "yonkou",
-   "chapeu": "NOVO MUNDO",
-   "fontePreferida": "Jornal do Morgans",
-   "manchetes": [
-    "Trono do Novo Mundo em disputa após confronto",
-    "{faccao} firma seu lugar entre os Imperadores"
-   ],
-   "subtitulos": [
-    "Rotas do Novo Mundo mudam de dono."
-   ]
-  },
-  {
-   "id": "supernova",
-   "chapeu": "RECOMPENSA",
-   "fontePreferida": "Jornal do Morgans",
-   "manchetes": [
-    "Mais um passa dos cem milhões: {capitao} chega ao arquipélago",
-    "Os novatos que assustam a Marinha: lista atualizada"
-   ],
-   "subtitulos": [
-    "A lista dos que passaram de cem milhões cresce a cada edição."
-   ]
-  },
-  {
-   "id": "bando-famoso",
-   "chapeu": "BANDOS",
-   "fontePreferida": "Jornal do Morgans",
-   "manchetes": [
-    "Bando do Chapéu de Palha visto em {ilha}",
-    "{faccao} deixa {ilha} de cabeça para baixo"
-   ],
-   "subtitulos": [
-    "Moradores contam histórias diferentes sobre o que aconteceu."
-   ]
-  },
-  {
-   "id": "aparicao-rara",
-   "chapeu": "AVISTAMENTO",
-   "fontePreferida": "Jornal do Morgans",
-   "manchetes": [
-    "{tradicao} lendário avistado em {mar}; ninguém sabe por quê",
-    "Testemunhas juram: {oficial} passou por {ilha}"
-   ],
-   "subtitulos": [
-    "Ninguém confirma; ninguém desmente."
-   ]
-  },
-  {
-   "id": "segredo-vazado",
-   "chapeu": "ESCÂNDALO",
-   "fontePreferida": "Panfleto",
-   "manchetes": [
-    "Vazou: {segredo}",
-    "Documento perdido revela o que {faccao} escondia"
-   ],
-   "subtitulos": [
-    "O Governo diz que o documento é falso."
-   ]
-  },
-  {
-   "id": "clima-desastre",
-   "chapeu": "MAR",
-   "fontePreferida": "Folha do porto",
-   "manchetes": [
-    "Tempestade fecha rotas de {mar} por {numero} dias",
-    "Ilha de {ilha} some na neblina; navios esperam no porto"
-   ],
-   "subtitulos": [
-    "Capitães experientes aconselham esperar."
-   ]
-  },
-  {
-   "id": "economia-preco",
-   "chapeu": "MERCADO",
-   "fontePreferida": "Folha do porto",
-   "manchetes": [
-    "Preço do {produto} dispara em {mar}",
-    "Falta {produto} nos portos depois do bloqueio"
-   ],
-   "subtitulos": [
-    "Quem estocou cedo está rindo."
-   ]
-  },
-  {
-   "id": "festival-torneio",
-   "chapeu": "PORTO",
-   "fontePreferida": "Folha do porto",
-   "manchetes": [
-    "Torneio em {ilha} atrai lutadores de todos os mares",
-    "Festa da colheita em {ilha}; Marinha pede calma"
-   ],
-   "subtitulos": [
-    "As tavernas não fecham até o fim da festa."
-   ]
-  },
-  {
-   "id": "crime-comum",
-   "chapeu": "PORTO",
-   "fontePreferida": "Folha do porto",
-   "manchetes": [
-    "Contrabando de {produto} descoberto no cais de {ilha}",
-    "Leilão clandestino em {ilha} termina em briga"
-   ],
-   "subtitulos": [
-    "O dono da carga ainda não apareceu."
-   ]
-  },
-  {
-   "id": "arco1-fim",
-   "chapeu": "PORTO",
-   "fontePreferida": "Folha do porto",
-   "manchetes": [
-    "Barco estranho deixa {ilha} com gente nova a bordo"
-   ],
-   "subtitulos": [
-    "Ninguém sabe para onde vão."
-   ]
-  },
-  {
-   "id": "catastrofe-culpa",
-   "chapeu": "TRAGÉDIA",
-   "fontePreferida": "Governo Mundial",
-   "manchetes": [
-    "TRAGÉDIA EM {ilha}: {bando} é apontado como culpado",
-    "Governo confirma: {capitao} estava no local"
-   ],
-   "subtitulos": [
-    "Testemunhas viram o bando no porto horas antes."
-   ]
-  },
-  {
-   "id": "catastrofe-eco",
-   "chapeu": "RECOMPENSA",
-   "fontePreferida": "Jornal do Morgans",
-   "manchetes": [
-    "A Pior Geração tem mais um nome: {bando}",
-    "Três cartazes, uma ilha em ruínas"
-   ],
-   "subtitulos": [
-    "Os três cartazes novos já estão nos murais de todos os mares."
-   ]
-  },
-  {
-   "id": "catastrofe-panfleto",
-   "chapeu": "ESCÂNDALO",
-   "fontePreferida": "Panfleto",
-   "manchetes": [
-    "Quem viu a carga descer à noite em {ilha}?"
-   ],
-   "subtitulos": [
-    "Quem souber, que fale baixo."
-   ]
-  }
- ],
- "regioes": {
-  "East Blue": {
-   "fonte": "Folha do porto",
-   "sotaque": "caseiro, nomes próprios, humor",
-   "assuntos": [
-    "pesca",
-    "festa",
-    "briga de taverna",
-    "primeiro cartaz"
-   ],
-   "chamaPeloCapitao": true
-  },
-  "West Blue": {
-   "fonte": "Jornal do Morgans",
-   "sotaque": "fofoca de cidade",
-   "assuntos": [
-    "contrato",
-    "leilão",
-    "máfia",
-    "guilda",
-    "feitiçaria"
-   ]
-  },
-  "North Blue": {
-   "fonte": "Governo Mundial",
-   "sotaque": "seco, militar",
-   "assuntos": [
-    "clãs",
-    "desertor",
-    "frio",
-    "fortaleza"
-   ]
-  },
-  "South Blue": {
-   "fonte": "Folha do porto",
-   "sotaque": "trabalhador, ofício",
-   "assuntos": [
-    "forja",
-    "mina",
-    "vulcão",
-    "alquimia",
-    "caçador de demônio"
-   ]
-  },
-  "Grand Line": {
-   "fonte": "Jornal do Morgans",
-   "sotaque": "espanto contido",
-   "assuntos": [
-    "bandos novos",
-    "clima",
-    "reinos"
-   ]
-  },
-  "Ilha dos Homens-Peixe": {
-   "fonte": "Folha do porto",
-   "sotaque": "cerimonioso",
-   "assuntos": [
-    "passagem",
-    "comércio do fundo"
-   ]
-  },
-  "Ilhas do Céu": {
-   "fonte": "Folha do porto",
-   "sotaque": "sereno",
-   "assuntos": [
-    "templo",
-    "torneio de ki",
-    "corrente ascendente"
-   ]
-  },
-  "Novo Mundo": {
-   "fonte": "Jornal do Morgans",
-   "sotaque": "curto, pesado",
-   "assuntos": [
-    "imperadores",
-    "almirantes",
-    "guerras"
-   ],
-   "valorMinimoManchete": 100000000
-  },
-  "Portal do Inferno": {
-   "fonte": "Governo Mundial",
-   "sotaque": "aviso de interdição",
-   "assuntos": [
-    "selo",
-    "desaparecimentos"
-   ]
-  },
-  "Inferno": {
-   "fonte": null,
-   "semJornal": true
-  }
- },
- "peso": {
-  "fama": {
-   "Novato do Porto": 0,
-   "Bando Conhecido": 1,
-   "Ameaça Regional": 2,
-   "Nome dos Mares": 3,
-   "Lenda": 4
-  },
-  "evento": {
-   "E": 0,
-   "D": 0,
-   "C": 1,
-   "B": 1,
-   "A": 2,
-   "S": 3,
-   "SS": 4,
-   "SSS": 5
-  },
-  "lugar": [
-   {
-    "ate": 1,
-    "lugar": "nota"
-   },
-   {
-    "ate": 3,
-    "lugar": "coluna"
-   },
-   {
-    "ate": 5,
-    "lugar": "destaque"
-   },
-   {
-    "ate": 7,
-    "lugar": "primeira"
-   },
-   {
-    "ate": 9,
-    "lugar": "extra"
-   }
-  ]
- },
- "vocabularioPorRank": {
-  "E-D": [
-   "confusão",
-   "briga",
-   "incidente"
-  ],
-  "C-B": [
-   "ataque",
-   "confronto"
-  ],
-  "A-S": [
-   "batalha",
-   "humilhação"
-  ],
-  "SS-SSS": [
-   "catástrofe",
-   "guerra"
-  ]
- },
- "edicao": {
-  "maxNoticias": 6,
-  "maxColunas": 3,
-  "maxNotas": 4,
-  "minFracaoMundo": 0.5
- },
- "cartaz": {
-  "proporcao": "5:7",
-  "larguraMinimaPx": 220,
-  "faixasValor": {
-   "E": [
-    100000,
-    1000000
-   ],
-   "D": [
-    1000000,
-    10000000
-   ],
-   "C": [
-    10000000,
-    50000000
-   ],
-   "B": [
-    50000000,
-    150000000
-   ],
-   "A": [
-    150000000,
-    500000000
-   ],
-   "S": [
-    500000000,
-    1500000000
-   ],
-   "SS": [
-    1500000000,
-    3000000000
-   ],
-   "SSS": [
-    3000000000,
-    null
-   ]
-  },
-  "arredondamento": [
-   {
-    "ate": 10000000,
-    "passo": 100000
-   },
-   {
-    "ate": null,
-    "passo": 1000000
-   }
-  ],
-  "condicoes": {
-   "vivo-ou-morto": "VIVO OU MORTO",
-   "so-vivo": "SÓ VIVO"
-  },
-  "estados": {
-   "ativo": null,
-   "novo-valor": "NOVO VALOR",
-   "capturado": "CAPTURADO",
-   "suspensa": "SUSPENSA",
-   "morto": "DADO COMO MORTO"
-  },
-  "erros": [
-   "foto",
-   "nome",
-   "alcunha",
-   "bando"
-  ],
-  "molduraLatao": {
-   "S": "simples",
-   "SS": "simples",
-   "SSS": "dupla"
-  },
-  "diasParaEnvelhecer": 60
- }
-});
+const JOURNAL_MODELS = codexCongelar(codexColecao('JOURNAL_MODELS')[0]);
 
 /**
  * Atos do capitão (faccoes-e-bandos.md 13.2 e jornal-e-cartazes.md 3.1). Para cada ato:

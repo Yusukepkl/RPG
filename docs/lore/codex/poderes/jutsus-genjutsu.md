@@ -1,1681 +1,1902 @@
 # Jutsus: Genjutsu
 
 ## JT-0074 — Mugen Tsukuyomi
-`categoria: Genjutsu · rank: SS · natureza: Yin · origem: Canônico (Shippūden) · fonte: jogo`
-**Custo:** Rinne Sharingan refletido na lua.
+`categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Bloqueado apenas por Susanoo de Rinnegan ou seres reanimados.
 **Descrição:** Prende toda a população do planeta em um sonho eterno onde cada desejo se realiza.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":73,"id":"JT-0074","name":"Mugen Tsukuyomi","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Canônico (Shippūden)","cost":"Rinne Sharingan refletido na lua.","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0075 — Magen: Gama Rinshō
-`categoria: Genjutsu · rank: S · natureza: Yin · origem: Canônico (Shippūden) · fonte: jogo`
+`categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Exige harmonização vocal de dois sábios sapos.
 **Limite:** Demora alguns segundos para o canto atingir o alvo.
 **Descrição:** Genjutsu auditivo que aprisiona até mesmo usuários de Rinnegan em uma esfera de água.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":74,"id":"JT-0075","name":"Magen: Gama Rinshō","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0076 — Magen: Kyōten Chiten
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Canônico (Naruto) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Exige Sharingan ativo no momento da captura.
 **Limite:** Ineficaz contra genjutsus divinos superiores ao Sharingan do usuário.
 **Descrição:** Inverte e devolve imediatamente o genjutsu do oponente contra ele mesmo.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":75,"id":"JT-0076","name":"Magen: Kyōten Chiten","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0077 — Magen: Narakumi no Jutsu
-`categoria: Genjutsu · rank: D · natureza: Yin · origem: Canônico (Naruto) · fonte: jogo`
-**Custo:** Baixo gasto de chakra.
-**Limite:** Fácil de quebrar com dor leve ou Kai.
+`categoria: Genjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Descrição:** Faz o alvo enxergar o pior medo escondido em sua mente.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":76,"id":"JT-0077","name":"Magen: Narakumi no Jutsu","category":"Genjutsu","rank":"D","nature":"Yin","origin":"Canônico (Naruto)","cost":"Baixo gasto de chakra.","limit":"Fácil de quebrar com dor leve ou Kai.","desc":"§Descrição"} -->
 
 ## JT-0078 — Magen: Jubaku Satsu
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Canônico (Naruto) · fonte: jogo`
-**Custo:** Controle visual sutil.
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Desfaz-se com choque de dor ou liberação de aliado.
 **Descrição:** Cria uma árvore ilusória que prende e sufoca os membros do alvo.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":77,"id":"JT-0078","name":"Magen: Jubaku Satsu","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Canônico (Naruto)","cost":"Controle visual sutil.","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0079 — Nehan Shōja no Jutsu
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Canônico (Naruto) · fonte: jogo`
-**Custo:** Gasto moderado em área ampla.
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Anulado facilmente por quem executa Kai a tempo.
 **Descrição:** Faz penas brancas caírem do céu induzindo centenas de pessoas a um sono profundo.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":78,"id":"JT-0079","name":"Nehan Shōja no Jutsu","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Canônico (Naruto)","cost":"Gasto moderado em área ampla.","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0080 — Kokuangyō no Jutsu
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Canônico (Naruto) · fonte: jogo`
-**Custo:** Alto gasto de Yin.
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** O inimigo pode usar sensores, som ou olfato para lutar às cegas.
 **Descrição:** Mergulha a visão do adversário em escuridão absoluta.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":79,"id":"JT-0080","name":"Kokuangyō no Jutsu","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Canônico (Naruto)","cost":"Alto gasto de Yin.","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1284 — Nevoeiro da Fênix
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1283,"id":"JT-1284","name":"Nevoeiro da Fênix","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1285 — Chuva do Tigre
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1284,"id":"JT-1285","name":"Chuva do Tigre","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1286 — Sussurro da Cachoeira
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1285,"id":"JT-1286","name":"Sussurro da Cachoeira","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1287 — Fio da Cicatriz
-`categoria: Genjutsu · rank: S · natureza: Yin · origem: Canônico (Shippūden) · fonte: jogo`
+`categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Severo (risco real de exaustão física ou dano colateral).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1286,"id":"JT-1287","name":"Fio da Cicatriz","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1288 — Eclipse de Areia
-`categoria: Genjutsu · rank: SS · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1287,"id":"JT-1288","name":"Eclipse de Areia","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1289 — Pesadelo do Tigre
-`categoria: Genjutsu · rank: SS · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1288,"id":"JT-1289","name":"Pesadelo do Tigre","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1290 — Sombra de Fumaça
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1289,"id":"JT-1290","name":"Sombra de Fumaça","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1291 — Sombra de Prata
-`categoria: Genjutsu · rank: E · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
-**Custo:** Mínimo (fôlego e foco básico).
+`categoria: Genjutsu · rank: E · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1290,"id":"JT-1291","name":"Sombra de Prata","category":"Genjutsu","rank":"E","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1292 — Véu da Cicatriz
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Canônico (Boruto) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1291,"id":"JT-1292","name":"Véu da Cicatriz","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1293 — Fio do Vazio
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1292,"id":"JT-1293","name":"Fio do Vazio","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1294 — Espelho do Juramento
-`categoria: Genjutsu · rank: S · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Severo (risco real de exaustão física ou dano colateral).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1293,"id":"JT-1294","name":"Espelho do Juramento","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1295 — Espelho da Serpente
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Canônico (Boruto) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1294,"id":"JT-1295","name":"Espelho da Serpente","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1296 — Pesadelo da Neblina
-`categoria: Genjutsu · rank: C · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado (consome reserva padrão de combate).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1295,"id":"JT-1296","name":"Pesadelo da Neblina","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1297 — Vulto da Tempestade
-`categoria: Genjutsu · rank: D · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
-**Custo:** Baixo (pequeno desgaste de chakra).
+`categoria: Genjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1296,"id":"JT-1297","name":"Vulto da Tempestade","category":"Genjutsu","rank":"D","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1298 — Vulto do Leste
-`categoria: Genjutsu · rank: SS · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1297,"id":"JT-1298","name":"Vulto do Leste","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1299 — Vazio do Leste
-`categoria: Genjutsu · rank: D · natureza: Yin · origem: Canônico (Boruto) · fonte: jogo`
-**Custo:** Baixo (pequeno desgaste de chakra).
+`categoria: Genjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1298,"id":"JT-1299","name":"Vazio do Leste","category":"Genjutsu","rank":"D","nature":"Yin","origin":"Canônico (Boruto)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1300 — Nevoeiro de Espinhos
-`categoria: Genjutsu · rank: S · natureza: Yin · origem: Canônico (Shippūden) · fonte: jogo`
+`categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Severo (risco real de exaustão física ou dano colateral).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1299,"id":"JT-1300","name":"Nevoeiro de Espinhos","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1301 — Chuva do Dragão
-`categoria: Genjutsu · rank: SS · natureza: Yin · origem: Canônico (Naruto) · fonte: jogo`
+`categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1300,"id":"JT-1301","name":"Chuva do Dragão","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1302 — Fio de Cinzas
-`categoria: Genjutsu · rank: SS · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1301,"id":"JT-1302","name":"Fio de Cinzas","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1303 — Véu do Horizonte
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Canônico (Shippūden) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1302,"id":"JT-1303","name":"Véu do Horizonte","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1304 — Pesadelo do Abismo
-`categoria: Genjutsu · rank: SS · natureza: Yin · origem: Canônico (Naruto) · fonte: jogo`
+`categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1303,"id":"JT-1304","name":"Pesadelo do Abismo","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1305 — Espelho do Lobo
-`categoria: Genjutsu · rank: D · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
-**Custo:** Baixo (pequeno desgaste de chakra).
+`categoria: Genjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1304,"id":"JT-1305","name":"Espelho do Lobo","category":"Genjutsu","rank":"D","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1306 — Chuva do Lobo
-`categoria: Genjutsu · rank: E · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
-**Custo:** Mínimo (fôlego e foco básico).
+`categoria: Genjutsu · rank: E · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1305,"id":"JT-1306","name":"Chuva do Lobo","category":"Genjutsu","rank":"E","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1307 — Labirinto de Chumbo
-`categoria: Genjutsu · rank: S · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Severo (risco real de exaustão física ou dano colateral).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1306,"id":"JT-1307","name":"Labirinto de Chumbo","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1308 — Véu da Neblina
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1307,"id":"JT-1308","name":"Véu da Neblina","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1309 — Sussurro do Oeste
-`categoria: Genjutsu · rank: D · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
-**Custo:** Baixo (pequeno desgaste de chakra).
+`categoria: Genjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1308,"id":"JT-1309","name":"Sussurro do Oeste","category":"Genjutsu","rank":"D","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1310 — Sussurro do Abismo
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1309,"id":"JT-1310","name":"Sussurro do Abismo","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1311 — Eco do Lobo
-`categoria: Genjutsu · rank: S · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Severo (risco real de exaustão física ou dano colateral).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1310,"id":"JT-1311","name":"Eco do Lobo","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1312 — Vulto de Cristal
-`categoria: Genjutsu · rank: C · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado (consome reserva padrão de combate).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1311,"id":"JT-1312","name":"Vulto de Cristal","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1313 — Prisão do Vazio
-`categoria: Genjutsu · rank: C · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado (consome reserva padrão de combate).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1312,"id":"JT-1313","name":"Prisão do Vazio","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1314 — Labirinto de Areia
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1313,"id":"JT-1314","name":"Labirinto de Areia","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1315 — Miragem da Lua Negra
-`categoria: Genjutsu · rank: C · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado (consome reserva padrão de combate).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1314,"id":"JT-1315","name":"Miragem da Lua Negra","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1316 — Sombra do Sol Poente
-`categoria: Genjutsu · rank: D · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
-**Custo:** Baixo (pequeno desgaste de chakra).
+`categoria: Genjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1315,"id":"JT-1316","name":"Sombra do Sol Poente","category":"Genjutsu","rank":"D","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1317 — Sino do Corvo
-`categoria: Genjutsu · rank: E · natureza: Yin · origem: Canônico (Shippūden) · fonte: jogo`
-**Custo:** Mínimo (fôlego e foco básico).
+`categoria: Genjutsu · rank: E · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1316,"id":"JT-1317","name":"Sino do Corvo","category":"Genjutsu","rank":"E","nature":"Yin","origin":"Canônico (Shippūden)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1318 — Eco do Abismo
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1317,"id":"JT-1318","name":"Eco do Abismo","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1319 — Espectro da Neblina
-`categoria: Genjutsu · rank: S · natureza: Yin · origem: Canônico (Boruto) · fonte: jogo`
+`categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Severo (risco real de exaustão física ou dano colateral).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1318,"id":"JT-1319","name":"Espectro da Neblina","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1320 — Fio do Leão
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1319,"id":"JT-1320","name":"Fio do Leão","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1321 — Reflexo do Redemoinho
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Canônico (Boruto) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1320,"id":"JT-1321","name":"Reflexo do Redemoinho","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1322 — Sino do Relâmpago
-`categoria: Genjutsu · rank: SS · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1321,"id":"JT-1322","name":"Sino do Relâmpago","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1323 — Vulto do Abismo
-`categoria: Genjutsu · rank: D · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
-**Custo:** Baixo (pequeno desgaste de chakra).
+`categoria: Genjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1322,"id":"JT-1323","name":"Vulto do Abismo","category":"Genjutsu","rank":"D","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1324 — Eclipse de Aço
-`categoria: Genjutsu · rank: S · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Severo (risco real de exaustão física ou dano colateral).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1323,"id":"JT-1324","name":"Eclipse de Aço","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1325 — Chuva da Cachoeira
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1324,"id":"JT-1325","name":"Chuva da Cachoeira","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1326 — Miragem da Alvorada
-`categoria: Genjutsu · rank: C · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado (consome reserva padrão de combate).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1325,"id":"JT-1326","name":"Miragem da Alvorada","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1327 — Olhar do Juramento
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1326,"id":"JT-1327","name":"Olhar do Juramento","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1328 — Fio de Areia
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1327,"id":"JT-1328","name":"Fio de Areia","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1329 — Eclipse do Céu Aberto
-`categoria: Genjutsu · rank: S · natureza: Yin · origem: Canônico (Boruto) · fonte: jogo`
+`categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Severo (risco real de exaustão física ou dano colateral).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1328,"id":"JT-1329","name":"Eclipse do Céu Aberto","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1330 — Eco do Sol Poente
-`categoria: Genjutsu · rank: C · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado (consome reserva padrão de combate).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1329,"id":"JT-1330","name":"Eco do Sol Poente","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1331 — Olhar da Cachoeira
-`categoria: Genjutsu · rank: SS · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1330,"id":"JT-1331","name":"Olhar da Cachoeira","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1332 — Vazio de Cinzas
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Canônico (Boruto) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1331,"id":"JT-1332","name":"Vazio de Cinzas","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1333 — Sombra do Céu Aberto
-`categoria: Genjutsu · rank: D · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
-**Custo:** Baixo (pequeno desgaste de chakra).
+`categoria: Genjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1332,"id":"JT-1333","name":"Sombra do Céu Aberto","category":"Genjutsu","rank":"D","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1334 — Miragem de Cristal
-`categoria: Genjutsu · rank: D · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
-**Custo:** Baixo (pequeno desgaste de chakra).
+`categoria: Genjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1333,"id":"JT-1334","name":"Miragem de Cristal","category":"Genjutsu","rank":"D","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1335 — Prisão de Jade
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1334,"id":"JT-1335","name":"Prisão de Jade","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1336 — Vazio de Pólvora
-`categoria: Genjutsu · rank: C · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado (consome reserva padrão de combate).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1335,"id":"JT-1336","name":"Vazio de Pólvora","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1337 — Vazio do Redemoinho
-`categoria: Genjutsu · rank: C · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado (consome reserva padrão de combate).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1336,"id":"JT-1337","name":"Vazio do Redemoinho","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1338 — Véu do Crepúsculo
-`categoria: Genjutsu · rank: S · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Severo (risco real de exaustão física ou dano colateral).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1337,"id":"JT-1338","name":"Véu do Crepúsculo","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1339 — Chuva de Cristal
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1338,"id":"JT-1339","name":"Chuva de Cristal","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1340 — Nevoeiro de Chumbo
-`categoria: Genjutsu · rank: E · natureza: Yin · origem: Canônico (Shippūden) · fonte: jogo`
-**Custo:** Mínimo (fôlego e foco básico).
+`categoria: Genjutsu · rank: E · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1339,"id":"JT-1340","name":"Nevoeiro de Chumbo","category":"Genjutsu","rank":"E","nature":"Yin","origin":"Canônico (Shippūden)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1341 — Chuva do Juramento
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1340,"id":"JT-1341","name":"Chuva do Juramento","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1342 — Eclipse do Lobo
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1341,"id":"JT-1342","name":"Eclipse do Lobo","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1343 — Olhar do Redemoinho
-`categoria: Genjutsu · rank: C · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado (consome reserva padrão de combate).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1342,"id":"JT-1343","name":"Olhar do Redemoinho","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1344 — Eco do Vendaval
-`categoria: Genjutsu · rank: SS · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1343,"id":"JT-1344","name":"Eco do Vendaval","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1345 — Canção do Lobo
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1344,"id":"JT-1345","name":"Canção do Lobo","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1346 — Vulto do Oeste
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1345,"id":"JT-1346","name":"Vulto do Oeste","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1347 — Miragem das Profundezas
-`categoria: Genjutsu · rank: D · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
-**Custo:** Baixo (pequeno desgaste de chakra).
+`categoria: Genjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1346,"id":"JT-1347","name":"Miragem das Profundezas","category":"Genjutsu","rank":"D","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1348 — Miragem do Crepúsculo
-`categoria: Genjutsu · rank: C · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado (consome reserva padrão de combate).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1347,"id":"JT-1348","name":"Miragem do Crepúsculo","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1349 — Eco de Prata
-`categoria: Genjutsu · rank: S · natureza: Yin · origem: Canônico (Boruto) · fonte: jogo`
+`categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Severo (risco real de exaustão física ou dano colateral).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1348,"id":"JT-1349","name":"Eco de Prata","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1350 — Espectro do Leste
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1349,"id":"JT-1350","name":"Espectro do Leste","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1351 — Sombra de Obsidiana
-`categoria: Genjutsu · rank: S · natureza: Yin · origem: Canônico (Boruto) · fonte: jogo`
+`categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Severo (risco real de exaustão física ou dano colateral).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1350,"id":"JT-1351","name":"Sombra de Obsidiana","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1352 — Sussurro de Areia
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1351,"id":"JT-1352","name":"Sussurro de Areia","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1353 — Olhar de Bronze
-`categoria: Genjutsu · rank: C · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado (consome reserva padrão de combate).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1352,"id":"JT-1353","name":"Olhar de Bronze","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1354 — Sino do Trovão
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Canônico (Shippūden) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1353,"id":"JT-1354","name":"Sino do Trovão","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1355 — Labirinto de Cinzas
-`categoria: Genjutsu · rank: S · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Severo (risco real de exaustão física ou dano colateral).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1354,"id":"JT-1355","name":"Labirinto de Cinzas","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1356 — Sombra do Leão
-`categoria: Genjutsu · rank: E · natureza: Yin · origem: Canônico (Naruto) · fonte: jogo`
-**Custo:** Mínimo (fôlego e foco básico).
+`categoria: Genjutsu · rank: E · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1355,"id":"JT-1356","name":"Sombra do Leão","category":"Genjutsu","rank":"E","nature":"Yin","origin":"Canônico (Naruto)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1357 — Chuva do Norte
-`categoria: Genjutsu · rank: D · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
-**Custo:** Baixo (pequeno desgaste de chakra).
+`categoria: Genjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1356,"id":"JT-1357","name":"Chuva do Norte","category":"Genjutsu","rank":"D","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1358 — Fio da Alvorada
-`categoria: Genjutsu · rank: C · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado (consome reserva padrão de combate).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1357,"id":"JT-1358","name":"Fio da Alvorada","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1359 — Chuva do Sol Poente
-`categoria: Genjutsu · rank: S · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Severo (risco real de exaustão física ou dano colateral).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1358,"id":"JT-1359","name":"Chuva do Sol Poente","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1360 — Sombra da Lua Negra — Forma 5
-`categoria: Genjutsu · rank: D · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
-**Custo:** Baixo (pequeno desgaste de chakra).
+`categoria: Genjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1359,"id":"JT-1360","name":"Sombra da Lua Negra — Forma 5","category":"Genjutsu","rank":"D","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1361 — Véu de Areia — Forma 8
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1360,"id":"JT-1361","name":"Véu de Areia — Forma 8","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1362 — Miragem do Dragão — Forma 8
-`categoria: Genjutsu · rank: S · natureza: Yin · origem: Canônico (Naruto) · fonte: jogo`
+`categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Severo (risco real de exaustão física ou dano colateral).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1361,"id":"JT-1362","name":"Miragem do Dragão — Forma 8","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1363 — Canção do Lobo — Forma 7
-`categoria: Genjutsu · rank: C · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado (consome reserva padrão de combate).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1362,"id":"JT-1363","name":"Canção do Lobo — Forma 7","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1364 — Véu de Fumaça — Forma 2
-`categoria: Genjutsu · rank: S · natureza: Yin · origem: Canônico (Shippūden) · fonte: jogo`
+`categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Severo (risco real de exaustão física ou dano colateral).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1363,"id":"JT-1364","name":"Véu de Fumaça — Forma 2","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1365 — Fio da Alvorada — Forma 5
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1364,"id":"JT-1365","name":"Fio da Alvorada — Forma 5","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1366 — Miragem do Vendaval — Forma 6
-`categoria: Genjutsu · rank: D · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
-**Custo:** Baixo (pequeno desgaste de chakra).
+`categoria: Genjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1365,"id":"JT-1366","name":"Miragem do Vendaval — Forma 6","category":"Genjutsu","rank":"D","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1367 — Fio de Prata — Forma 6
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1366,"id":"JT-1367","name":"Fio de Prata — Forma 6","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1368 — Fio de Âmbar — Forma 6
-`categoria: Genjutsu · rank: E · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
-**Custo:** Mínimo (fôlego e foco básico).
+`categoria: Genjutsu · rank: E · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1367,"id":"JT-1368","name":"Fio de Âmbar — Forma 6","category":"Genjutsu","rank":"E","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1369 — Reflexo do Oeste — Forma 9
-`categoria: Genjutsu · rank: D · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
-**Custo:** Baixo (pequeno desgaste de chakra).
+`categoria: Genjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1368,"id":"JT-1369","name":"Reflexo do Oeste — Forma 9","category":"Genjutsu","rank":"D","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1370 — Sino do Horizonte — Forma 2
-`categoria: Genjutsu · rank: S · natureza: Yin · origem: Canônico (Shippūden) · fonte: jogo`
+`categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Severo (risco real de exaustão física ou dano colateral).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1369,"id":"JT-1370","name":"Sino do Horizonte — Forma 2","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1371 — Eclipse da Cachoeira — Forma 8
-`categoria: Genjutsu · rank: D · natureza: Yin · origem: Canônico (Naruto) · fonte: jogo`
-**Custo:** Baixo (pequeno desgaste de chakra).
+`categoria: Genjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1370,"id":"JT-1371","name":"Eclipse da Cachoeira — Forma 8","category":"Genjutsu","rank":"D","nature":"Yin","origin":"Canônico (Naruto)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1372 — Sussurro de Espinhos — Forma 5
-`categoria: Genjutsu · rank: SS · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1371,"id":"JT-1372","name":"Sussurro de Espinhos — Forma 5","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1373 — Labirinto de Areia — Forma 3
-`categoria: Genjutsu · rank: SS · natureza: Yin · origem: Canônico (Shippūden) · fonte: jogo`
+`categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1372,"id":"JT-1373","name":"Labirinto de Areia — Forma 3","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1374 — Reflexo de Fumaça — Forma 9
-`categoria: Genjutsu · rank: SS · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1373,"id":"JT-1374","name":"Reflexo de Fumaça — Forma 9","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1375 — Labirinto de Âmbar — Forma 6
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1374,"id":"JT-1375","name":"Labirinto de Âmbar — Forma 6","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1376 — Espelho do Crepúsculo — Forma 2
-`categoria: Genjutsu · rank: D · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
-**Custo:** Baixo (pequeno desgaste de chakra).
+`categoria: Genjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1375,"id":"JT-1376","name":"Espelho do Crepúsculo — Forma 2","category":"Genjutsu","rank":"D","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1377 — Labirinto da Tempestade — Forma 8
-`categoria: Genjutsu · rank: SS · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1376,"id":"JT-1377","name":"Labirinto da Tempestade — Forma 8","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1378 — Eclipse de Cinzas — Forma 6
-`categoria: Genjutsu · rank: S · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Severo (risco real de exaustão física ou dano colateral).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1377,"id":"JT-1378","name":"Eclipse de Cinzas — Forma 6","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1379 — Vulto de Ferro — Forma 10
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1378,"id":"JT-1379","name":"Vulto de Ferro — Forma 10","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1380 — Vazio da Neblina — Forma 2
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1379,"id":"JT-1380","name":"Vazio da Neblina — Forma 2","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1381 — Espelho de Obsidiana — Forma 8
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1380,"id":"JT-1381","name":"Espelho de Obsidiana — Forma 8","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1382 — Eclipse do Juramento — Forma 5
-`categoria: Genjutsu · rank: S · natureza: Yin · origem: Canônico (Boruto) · fonte: jogo`
+`categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Severo (risco real de exaustão física ou dano colateral).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1381,"id":"JT-1382","name":"Eclipse do Juramento — Forma 5","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1383 — Eco da Alvorada — Forma 3
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1382,"id":"JT-1383","name":"Eco da Alvorada — Forma 3","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1384 — Vulto do Leão — Forma 4
-`categoria: Genjutsu · rank: S · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Severo (risco real de exaustão física ou dano colateral).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1383,"id":"JT-1384","name":"Vulto do Leão — Forma 4","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1385 — Reflexo da Alvorada — Forma 10
-`categoria: Genjutsu · rank: D · natureza: Yin · origem: Canônico (Shippūden) · fonte: jogo`
-**Custo:** Baixo (pequeno desgaste de chakra).
+`categoria: Genjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1384,"id":"JT-1385","name":"Reflexo da Alvorada — Forma 10","category":"Genjutsu","rank":"D","nature":"Yin","origin":"Canônico (Shippūden)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1386 — Pesadelo de Areia — Forma 6
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1385,"id":"JT-1386","name":"Pesadelo de Areia — Forma 6","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1387 — Sombra do Horizonte — Forma 10
-`categoria: Genjutsu · rank: D · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
-**Custo:** Baixo (pequeno desgaste de chakra).
+`categoria: Genjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1386,"id":"JT-1387","name":"Sombra do Horizonte — Forma 10","category":"Genjutsu","rank":"D","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1388 — Miragem de Ferro — Forma 6
-`categoria: Genjutsu · rank: S · natureza: Yin · origem: Canônico (Naruto) · fonte: jogo`
+`categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Severo (risco real de exaustão física ou dano colateral).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1387,"id":"JT-1388","name":"Miragem de Ferro — Forma 6","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1389 — Nevoeiro de Chumbo — Forma 8
-`categoria: Genjutsu · rank: SS · natureza: Yin · origem: Canônico (Shippūden) · fonte: jogo`
+`categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1388,"id":"JT-1389","name":"Nevoeiro de Chumbo — Forma 8","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1390 — Olhar da Cicatriz — Forma 8
-`categoria: Genjutsu · rank: S · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Severo (risco real de exaustão física ou dano colateral).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1389,"id":"JT-1390","name":"Olhar da Cicatriz — Forma 8","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1391 — Sino da Neblina — Forma 2
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1390,"id":"JT-1391","name":"Sino da Neblina — Forma 2","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1392 — Vazio do Leste — Forma 5
-`categoria: Genjutsu · rank: S · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Severo (risco real de exaustão física ou dano colateral).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1391,"id":"JT-1392","name":"Vazio do Leste — Forma 5","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1393 — Miragem de Sangue — Forma 7
-`categoria: Genjutsu · rank: SS · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1392,"id":"JT-1393","name":"Miragem de Sangue — Forma 7","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1394 — Vulto do Falcão — Forma 9
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1393,"id":"JT-1394","name":"Vulto do Falcão — Forma 9","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1395 — Sombra do Vazio — Forma 8
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1394,"id":"JT-1395","name":"Sombra do Vazio — Forma 8","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1396 — Olhar do Corvo — Forma 5
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Canônico (Naruto) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1395,"id":"JT-1396","name":"Olhar do Corvo — Forma 5","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1397 — Prisão da Lua Negra — Forma 4
-`categoria: Genjutsu · rank: E · natureza: Yin · origem: Canônico (Naruto) · fonte: jogo`
-**Custo:** Mínimo (fôlego e foco básico).
+`categoria: Genjutsu · rank: E · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1396,"id":"JT-1397","name":"Prisão da Lua Negra — Forma 4","category":"Genjutsu","rank":"E","nature":"Yin","origin":"Canônico (Naruto)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1398 — Eco de Prata — Forma 9
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1397,"id":"JT-1398","name":"Eco de Prata — Forma 9","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1399 — Vulto do Vendaval — Forma 8
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1398,"id":"JT-1399","name":"Vulto do Vendaval — Forma 8","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1400 — Vazio de Espinhos — Forma 7
-`categoria: Genjutsu · rank: D · natureza: Yin · origem: Canônico (Naruto) · fonte: jogo`
-**Custo:** Baixo (pequeno desgaste de chakra).
+`categoria: Genjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1399,"id":"JT-1400","name":"Vazio de Espinhos — Forma 7","category":"Genjutsu","rank":"D","nature":"Yin","origin":"Canônico (Naruto)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1401 — Espectro do Oeste — Forma 4
-`categoria: Genjutsu · rank: S · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Severo (risco real de exaustão física ou dano colateral).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1400,"id":"JT-1401","name":"Espectro do Oeste — Forma 4","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1402 — Pesadelo do Redemoinho — Forma 6
-`categoria: Genjutsu · rank: SS · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1401,"id":"JT-1402","name":"Pesadelo do Redemoinho — Forma 6","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1403 — Sussurro do Redemoinho — Forma 2
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Canônico (Shippūden) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1402,"id":"JT-1403","name":"Sussurro do Redemoinho — Forma 2","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1404 — Fio de Jade — Forma 4
-`categoria: Genjutsu · rank: C · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado (consome reserva padrão de combate).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1403,"id":"JT-1404","name":"Fio de Jade — Forma 4","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1405 — Sussurro do Tigre — Forma 3
-`categoria: Genjutsu · rank: S · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Severo (risco real de exaustão física ou dano colateral).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1404,"id":"JT-1405","name":"Sussurro do Tigre — Forma 3","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1406 — Labirinto de Bronze — Forma 2
-`categoria: Genjutsu · rank: S · natureza: Yin · origem: Canônico (Naruto) · fonte: jogo`
+`categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Severo (risco real de exaustão física ou dano colateral).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1405,"id":"JT-1406","name":"Labirinto de Bronze — Forma 2","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1407 — Vulto de Fumaça — Forma 5
-`categoria: Genjutsu · rank: SS · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1406,"id":"JT-1407","name":"Vulto de Fumaça — Forma 5","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1408 — Espectro da Cicatriz — Forma 5
-`categoria: Genjutsu · rank: S · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Severo (risco real de exaustão física ou dano colateral).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1407,"id":"JT-1408","name":"Espectro da Cicatriz — Forma 5","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1409 — Reflexo do Vendaval — Forma 4
-`categoria: Genjutsu · rank: S · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Severo (risco real de exaustão física ou dano colateral).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1408,"id":"JT-1409","name":"Reflexo do Vendaval — Forma 4","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1410 — Olhar da Tempestade — Forma 10
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1409,"id":"JT-1410","name":"Olhar da Tempestade — Forma 10","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1411 — Chuva de Bronze — Forma 5
-`categoria: Genjutsu · rank: D · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
-**Custo:** Baixo (pequeno desgaste de chakra).
+`categoria: Genjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1410,"id":"JT-1411","name":"Chuva de Bronze — Forma 5","category":"Genjutsu","rank":"D","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1412 — Chuva do Trovão — Forma 7
-`categoria: Genjutsu · rank: E · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
-**Custo:** Mínimo (fôlego e foco básico).
+`categoria: Genjutsu · rank: E · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1411,"id":"JT-1412","name":"Chuva do Trovão — Forma 7","category":"Genjutsu","rank":"E","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1413 — Fio de Chumbo — Forma 7
-`categoria: Genjutsu · rank: C · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado (consome reserva padrão de combate).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1412,"id":"JT-1413","name":"Fio de Chumbo — Forma 7","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1414 — Sussurro da Tempestade — Forma 4
-`categoria: Genjutsu · rank: SS · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1413,"id":"JT-1414","name":"Sussurro da Tempestade — Forma 4","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1415 — Vazio do Vendaval — Forma 2
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1414,"id":"JT-1415","name":"Vazio do Vendaval — Forma 2","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1416 — Miragem da Serpente — Forma 9
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1415,"id":"JT-1416","name":"Miragem da Serpente — Forma 9","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1417 — Miragem de Jade — Forma 2
-`categoria: Genjutsu · rank: C · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado (consome reserva padrão de combate).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1416,"id":"JT-1417","name":"Miragem de Jade — Forma 2","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1418 — Chuva do Corvo — Forma 9
-`categoria: Genjutsu · rank: C · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado (consome reserva padrão de combate).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1417,"id":"JT-1418","name":"Chuva do Corvo — Forma 9","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1419 — Canção do Dragão — Forma 3
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1418,"id":"JT-1419","name":"Canção do Dragão — Forma 3","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1420 — Espelho de Pólvora — Forma 4
-`categoria: Genjutsu · rank: D · natureza: Yin · origem: Canônico (Naruto) · fonte: jogo`
-**Custo:** Baixo (pequeno desgaste de chakra).
+`categoria: Genjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1419,"id":"JT-1420","name":"Espelho de Pólvora — Forma 4","category":"Genjutsu","rank":"D","nature":"Yin","origin":"Canônico (Naruto)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1421 — Prisão de Prata — Forma 8
-`categoria: Genjutsu · rank: SS · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1420,"id":"JT-1421","name":"Prisão de Prata — Forma 8","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1422 — Pesadelo de Pólvora — Forma 5
-`categoria: Genjutsu · rank: SS · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1421,"id":"JT-1422","name":"Pesadelo de Pólvora — Forma 5","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1423 — Sombra da Cachoeira — Forma 8
-`categoria: Genjutsu · rank: SS · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1422,"id":"JT-1423","name":"Sombra da Cachoeira — Forma 8","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1424 — Sino da Maré Alta — Forma 9
-`categoria: Genjutsu · rank: S · natureza: Yin · origem: Canônico (Shippūden) · fonte: jogo`
+`categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Severo (risco real de exaustão física ou dano colateral).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1423,"id":"JT-1424","name":"Sino da Maré Alta — Forma 9","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1425 — Canção do Vazio — Forma 5
-`categoria: Genjutsu · rank: D · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
-**Custo:** Baixo (pequeno desgaste de chakra).
+`categoria: Genjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1424,"id":"JT-1425","name":"Canção do Vazio — Forma 5","category":"Genjutsu","rank":"D","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1426 — Olhar do Relâmpago — Forma 3
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1425,"id":"JT-1426","name":"Olhar do Relâmpago — Forma 3","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1427 — Vazio do Falcão — Forma 6
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1426,"id":"JT-1427","name":"Vazio do Falcão — Forma 6","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1428 — Vulto do Relâmpago — Forma 10
-`categoria: Genjutsu · rank: D · natureza: Yin · origem: Canônico (Shippūden) · fonte: jogo`
-**Custo:** Baixo (pequeno desgaste de chakra).
+`categoria: Genjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1427,"id":"JT-1428","name":"Vulto do Relâmpago — Forma 10","category":"Genjutsu","rank":"D","nature":"Yin","origin":"Canônico (Shippūden)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1429 — Espectro de Espinhos — Forma 7
-`categoria: Genjutsu · rank: D · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
-**Custo:** Baixo (pequeno desgaste de chakra).
+`categoria: Genjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1428,"id":"JT-1429","name":"Espectro de Espinhos — Forma 7","category":"Genjutsu","rank":"D","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1430 — Fio do Leste — Forma 2
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Canônico (Naruto) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1429,"id":"JT-1430","name":"Fio do Leste — Forma 2","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1431 — Labirinto do Crepúsculo — Forma 10
-`categoria: Genjutsu · rank: D · natureza: Yin · origem: Canônico (Shippūden) · fonte: jogo`
-**Custo:** Baixo (pequeno desgaste de chakra).
+`categoria: Genjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1430,"id":"JT-1431","name":"Labirinto do Crepúsculo — Forma 10","category":"Genjutsu","rank":"D","nature":"Yin","origin":"Canônico (Shippūden)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1432 — Vulto da Fênix — Forma 8
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1431,"id":"JT-1432","name":"Vulto da Fênix — Forma 8","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1433 — Véu do Lobo — Forma 5
-`categoria: Genjutsu · rank: S · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Severo (risco real de exaustão física ou dano colateral).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1432,"id":"JT-1433","name":"Véu do Lobo — Forma 5","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1434 — Canção do Horizonte — Forma 10
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1433,"id":"JT-1434","name":"Canção do Horizonte — Forma 10","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1435 — Chuva de Chumbo — Forma 10
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Canônico (Shippūden) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1434,"id":"JT-1435","name":"Chuva de Chumbo — Forma 10","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1436 — Vulto de Jade — Forma 8
-`categoria: Genjutsu · rank: SS · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1435,"id":"JT-1436","name":"Vulto de Jade — Forma 8","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1437 — Eco do Trovão — Forma 8
-`categoria: Genjutsu · rank: S · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Severo (risco real de exaustão física ou dano colateral).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1436,"id":"JT-1437","name":"Eco do Trovão — Forma 8","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1438 — Chuva da Maré Alta — Forma 6
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Canônico (Shippūden) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1437,"id":"JT-1438","name":"Chuva da Maré Alta — Forma 6","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1439 — Canção do Relâmpago — Forma 2
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1438,"id":"JT-1439","name":"Canção do Relâmpago — Forma 2","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1440 — Sombra de Geada — Forma 8
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Canônico (Naruto) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1439,"id":"JT-1440","name":"Sombra de Geada — Forma 8","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1441 — Vazio da Cachoeira — Forma 10
-`categoria: Genjutsu · rank: SS · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1440,"id":"JT-1441","name":"Vazio da Cachoeira — Forma 10","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1442 — Fio da Raposa — Forma 9
-`categoria: Genjutsu · rank: C · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado (consome reserva padrão de combate).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1441,"id":"JT-1442","name":"Fio da Raposa — Forma 9","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1443 — Chuva de Areia — Forma 2
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Canônico (Shippūden) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1442,"id":"JT-1443","name":"Chuva de Areia — Forma 2","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1444 — Olhar do Sul — Forma 10
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1443,"id":"JT-1444","name":"Olhar do Sul — Forma 10","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1445 — Sombra das Profundezas — Forma 8
-`categoria: Genjutsu · rank: E · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
-**Custo:** Mínimo (fôlego e foco básico).
+`categoria: Genjutsu · rank: E · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1444,"id":"JT-1445","name":"Sombra das Profundezas — Forma 8","category":"Genjutsu","rank":"E","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1446 — Sino do Tigre — Forma 9
-`categoria: Genjutsu · rank: S · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Severo (risco real de exaustão física ou dano colateral).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1445,"id":"JT-1446","name":"Sino do Tigre — Forma 9","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1447 — Espelho da Fênix — Forma 7
-`categoria: Genjutsu · rank: E · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
-**Custo:** Mínimo (fôlego e foco básico).
+`categoria: Genjutsu · rank: E · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1446,"id":"JT-1447","name":"Espelho da Fênix — Forma 7","category":"Genjutsu","rank":"E","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1448 — Labirinto da Raposa — Forma 6
-`categoria: Genjutsu · rank: C · natureza: Yin · origem: Canônico (Shippūden) · fonte: jogo`
+`categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado (consome reserva padrão de combate).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1447,"id":"JT-1448","name":"Labirinto da Raposa — Forma 6","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1449 — Labirinto de Sangue — Forma 9
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Canônico (Boruto) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1448,"id":"JT-1449","name":"Labirinto de Sangue — Forma 9","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1450 — Prisão de Geada — Forma 3
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Canônico (Naruto) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1449,"id":"JT-1450","name":"Prisão de Geada — Forma 3","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1451 — Sino do Oeste — Forma 5
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1450,"id":"JT-1451","name":"Sino do Oeste — Forma 5","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1452 — Sussurro do Horizonte — Forma 10
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Canônico (Shippūden) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1451,"id":"JT-1452","name":"Sussurro do Horizonte — Forma 10","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1453 — Olhar de Prata — Forma 4
-`categoria: Genjutsu · rank: C · natureza: Yin · origem: Canônico (Naruto) · fonte: jogo`
+`categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado (consome reserva padrão de combate).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1452,"id":"JT-1453","name":"Olhar de Prata — Forma 4","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1454 — Reflexo do Relâmpago — Forma 9
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1453,"id":"JT-1454","name":"Reflexo do Relâmpago — Forma 9","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1455 — Olhar da Cicatriz — Forma 4
-`categoria: Genjutsu · rank: C · natureza: Yin · origem: Canônico (Naruto) · fonte: jogo`
+`categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado (consome reserva padrão de combate).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1454,"id":"JT-1455","name":"Olhar da Cicatriz — Forma 4","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1456 — Sombra de Prata — Forma 8
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Canônico (Shippūden) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1455,"id":"JT-1456","name":"Sombra de Prata — Forma 8","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1457 — Nevoeiro das Profundezas — Forma 7
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Canônico (Naruto) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1456,"id":"JT-1457","name":"Nevoeiro das Profundezas — Forma 7","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1458 — Espelho de Cristal — Forma 10
-`categoria: Genjutsu · rank: E · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
-**Custo:** Mínimo (fôlego e foco básico).
+`categoria: Genjutsu · rank: E · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1457,"id":"JT-1458","name":"Espelho de Cristal — Forma 10","category":"Genjutsu","rank":"E","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1459 — Vazio de Jade — Forma 9
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Canônico (Naruto) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1458,"id":"JT-1459","name":"Vazio de Jade — Forma 9","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1460 — Sombra da Cicatriz — Forma 8
-`categoria: Genjutsu · rank: E · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
-**Custo:** Mínimo (fôlego e foco básico).
+`categoria: Genjutsu · rank: E · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1459,"id":"JT-1460","name":"Sombra da Cicatriz — Forma 8","category":"Genjutsu","rank":"E","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1461 — Chuva da Fênix — Forma 7
-`categoria: Genjutsu · rank: SS · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1460,"id":"JT-1461","name":"Chuva da Fênix — Forma 7","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1462 — Reflexo do Relâmpago — Forma 7
-`categoria: Genjutsu · rank: S · natureza: Yin · origem: Canônico (Boruto) · fonte: jogo`
+`categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Severo (risco real de exaustão física ou dano colateral).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1461,"id":"JT-1462","name":"Reflexo do Relâmpago — Forma 7","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1463 — Vulto de Prata — Forma 9
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1462,"id":"JT-1463","name":"Vulto de Prata — Forma 9","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1464 — Eco do Dragão — Forma 3
-`categoria: Genjutsu · rank: C · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado (consome reserva padrão de combate).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1463,"id":"JT-1464","name":"Eco do Dragão — Forma 3","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1465 — Vulto de Cinzas — Forma 10
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Canônico (Boruto) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1464,"id":"JT-1465","name":"Vulto de Cinzas — Forma 10","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1466 — Prisão de Areia — Forma 8
-`categoria: Genjutsu · rank: SS · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1465,"id":"JT-1466","name":"Prisão de Areia — Forma 8","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1467 — Sussurro de Areia — Forma 8
-`categoria: Genjutsu · rank: C · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado (consome reserva padrão de combate).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1466,"id":"JT-1467","name":"Sussurro de Areia — Forma 8","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1468 — Eclipse do Oeste — Forma 6
-`categoria: Genjutsu · rank: S · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Severo (risco real de exaustão física ou dano colateral).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1467,"id":"JT-1468","name":"Eclipse do Oeste — Forma 6","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1469 — Sussurro de Pólvora — Forma 5
-`categoria: Genjutsu · rank: SS · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1468,"id":"JT-1469","name":"Sussurro de Pólvora — Forma 5","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1470 — Canção do Sol Poente — Forma 4
-`categoria: Genjutsu · rank: S · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Severo (risco real de exaustão física ou dano colateral).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1469,"id":"JT-1470","name":"Canção do Sol Poente — Forma 4","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1471 — Véu de Fumaça — Forma 9
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1470,"id":"JT-1471","name":"Véu de Fumaça — Forma 9","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1472 — Reflexo do Trovão — Forma 7
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1471,"id":"JT-1472","name":"Reflexo do Trovão — Forma 7","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1473 — Espelho da Serpente — Forma 5
-`categoria: Genjutsu · rank: C · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado (consome reserva padrão de combate).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1472,"id":"JT-1473","name":"Espelho da Serpente — Forma 5","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1474 — Espectro da Alvorada — Forma 5
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Canônico (Boruto) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1473,"id":"JT-1474","name":"Espectro da Alvorada — Forma 5","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1475 — Eco da Fênix — Forma 4
-`categoria: Genjutsu · rank: D · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
-**Custo:** Baixo (pequeno desgaste de chakra).
+`categoria: Genjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1474,"id":"JT-1475","name":"Eco da Fênix — Forma 4","category":"Genjutsu","rank":"D","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1476 — Vazio de Prata — Forma 4
-`categoria: Genjutsu · rank: E · natureza: Yin · origem: Canônico (Shippūden) · fonte: jogo`
-**Custo:** Mínimo (fôlego e foco básico).
+`categoria: Genjutsu · rank: E · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1475,"id":"JT-1476","name":"Vazio de Prata — Forma 4","category":"Genjutsu","rank":"E","nature":"Yin","origin":"Canônico (Shippūden)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1477 — Eclipse do Juramento — Forma 2
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1476,"id":"JT-1477","name":"Eclipse do Juramento — Forma 2","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1478 — Labirinto do Relâmpago — Forma 3
-`categoria: Genjutsu · rank: C · natureza: Yin · origem: Canônico (Shippūden) · fonte: jogo`
+`categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado (consome reserva padrão de combate).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1477,"id":"JT-1478","name":"Labirinto do Relâmpago — Forma 3","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1479 — Véu do Leste — Forma 8
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1478,"id":"JT-1479","name":"Véu do Leste — Forma 8","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1480 — Eco do Falcão — Forma 4
-`categoria: Genjutsu · rank: D · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
-**Custo:** Baixo (pequeno desgaste de chakra).
+`categoria: Genjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1479,"id":"JT-1480","name":"Eco do Falcão — Forma 4","category":"Genjutsu","rank":"D","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1481 — Labirinto do Corvo — Forma 2
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Canônico (Boruto) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1480,"id":"JT-1481","name":"Labirinto do Corvo — Forma 2","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1482 — Pesadelo do Corvo — Forma 2
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1481,"id":"JT-1482","name":"Pesadelo do Corvo — Forma 2","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1483 — Sino do Redemoinho — Forma 3
-`categoria: Genjutsu · rank: E · natureza: Yin · origem: Canônico (Shippūden) · fonte: jogo`
-**Custo:** Mínimo (fôlego e foco básico).
+`categoria: Genjutsu · rank: E · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1482,"id":"JT-1483","name":"Sino do Redemoinho — Forma 3","category":"Genjutsu","rank":"E","nature":"Yin","origin":"Canônico (Shippūden)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1484 — Pesadelo de Fumaça — Forma 5
-`categoria: Genjutsu · rank: C · natureza: Yin · origem: Canônico (Boruto) · fonte: jogo`
+`categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado (consome reserva padrão de combate).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1483,"id":"JT-1484","name":"Pesadelo de Fumaça — Forma 5","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1485 — Sino do Leste — Forma 7
-`categoria: Genjutsu · rank: D · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
-**Custo:** Baixo (pequeno desgaste de chakra).
+`categoria: Genjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1484,"id":"JT-1485","name":"Sino do Leste — Forma 7","category":"Genjutsu","rank":"D","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1486 — Eclipse do Sol Poente — Forma 9
-`categoria: Genjutsu · rank: E · natureza: Yin · origem: Canônico (Boruto) · fonte: jogo`
-**Custo:** Mínimo (fôlego e foco básico).
+`categoria: Genjutsu · rank: E · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1485,"id":"JT-1486","name":"Eclipse do Sol Poente — Forma 9","category":"Genjutsu","rank":"E","nature":"Yin","origin":"Canônico (Boruto)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1487 — Reflexo de Bronze — Forma 10
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1486,"id":"JT-1487","name":"Reflexo de Bronze — Forma 10","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1488 — Eclipse do Eclipse — Forma 7
-`categoria: Genjutsu · rank: D · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
-**Custo:** Baixo (pequeno desgaste de chakra).
+`categoria: Genjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1487,"id":"JT-1488","name":"Eclipse do Eclipse — Forma 7","category":"Genjutsu","rank":"D","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1489 — Vulto de Espinhos — Forma 10
-`categoria: Genjutsu · rank: SS · natureza: Yin · origem: Canônico (Naruto) · fonte: jogo`
+`categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1488,"id":"JT-1489","name":"Vulto de Espinhos — Forma 10","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1490 — Olhar do Leste — Forma 5
-`categoria: Genjutsu · rank: SS · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1489,"id":"JT-1490","name":"Olhar do Leste — Forma 5","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1491 — Chuva da Cicatriz — Forma 6
-`categoria: Genjutsu · rank: D · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
-**Custo:** Baixo (pequeno desgaste de chakra).
+`categoria: Genjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1490,"id":"JT-1491","name":"Chuva da Cicatriz — Forma 6","category":"Genjutsu","rank":"D","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1492 — Fio de Areia — Forma 4
-`categoria: Genjutsu · rank: E · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
-**Custo:** Mínimo (fôlego e foco básico).
+`categoria: Genjutsu · rank: E · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1491,"id":"JT-1492","name":"Fio de Areia — Forma 4","category":"Genjutsu","rank":"E","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1493 — Reflexo do Eclipse — Forma 5
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1492,"id":"JT-1493","name":"Reflexo do Eclipse — Forma 5","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1494 — Chuva da Serpente — Forma 3
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1493,"id":"JT-1494","name":"Chuva da Serpente — Forma 3","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1495 — Chuva de Espinhos — Forma 3
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1494,"id":"JT-1495","name":"Chuva de Espinhos — Forma 3","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1496 — Pesadelo de Ferro — Forma 2
-`categoria: Genjutsu · rank: E · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
-**Custo:** Mínimo (fôlego e foco básico).
+`categoria: Genjutsu · rank: E · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1495,"id":"JT-1496","name":"Pesadelo de Ferro — Forma 2","category":"Genjutsu","rank":"E","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1497 — Reflexo da Maré Alta — Forma 7
-`categoria: Genjutsu · rank: C · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado (consome reserva padrão de combate).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1496,"id":"JT-1497","name":"Reflexo da Maré Alta — Forma 7","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1498 — Canção da Cachoeira — Forma 8
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1497,"id":"JT-1498","name":"Canção da Cachoeira — Forma 8","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1499 — Labirinto da Raposa — Forma 8
-`categoria: Genjutsu · rank: C · natureza: Yin · origem: Canônico (Boruto) · fonte: jogo`
+`categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado (consome reserva padrão de combate).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1498,"id":"JT-1499","name":"Labirinto da Raposa — Forma 8","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1500 — Prisão de Geada — Forma 4
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1499,"id":"JT-1500","name":"Prisão de Geada — Forma 4","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1501 — Eclipse do Sol Poente — Forma 4
-`categoria: Genjutsu · rank: E · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
-**Custo:** Mínimo (fôlego e foco básico).
+`categoria: Genjutsu · rank: E · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1500,"id":"JT-1501","name":"Eclipse do Sol Poente — Forma 4","category":"Genjutsu","rank":"E","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1502 — Pesadelo da Maré Alta — Forma 9
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1501,"id":"JT-1502","name":"Pesadelo da Maré Alta — Forma 9","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1503 — Nevoeiro de Jade — Forma 7
-`categoria: Genjutsu · rank: C · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado (consome reserva padrão de combate).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1502,"id":"JT-1503","name":"Nevoeiro de Jade — Forma 7","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1504 — Vazio do Redemoinho — Forma 7
-`categoria: Genjutsu · rank: SS · natureza: Yin · origem: Canônico (Naruto) · fonte: jogo`
+`categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1503,"id":"JT-1504","name":"Vazio do Redemoinho — Forma 7","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1505 — Sino da Raposa — Forma 7
-`categoria: Genjutsu · rank: SS · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1504,"id":"JT-1505","name":"Sino da Raposa — Forma 7","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1506 — Véu do Céu Aberto — Forma 10
-`categoria: Genjutsu · rank: SS · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1505,"id":"JT-1506","name":"Véu do Céu Aberto — Forma 10","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1507 — Reflexo de Ferro — Forma 4
-`categoria: Genjutsu · rank: C · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado (consome reserva padrão de combate).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1506,"id":"JT-1507","name":"Reflexo de Ferro — Forma 4","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1508 — Sino do Falcão — Forma 3
-`categoria: Genjutsu · rank: C · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado (consome reserva padrão de combate).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1507,"id":"JT-1508","name":"Sino do Falcão — Forma 3","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1509 — Sombra do Tigre — Forma 8
-`categoria: Genjutsu · rank: SS · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1508,"id":"JT-1509","name":"Sombra do Tigre — Forma 8","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1510 — Fio do Tigre — Forma 7
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Canônico (Shippūden) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1509,"id":"JT-1510","name":"Fio do Tigre — Forma 7","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1511 — Espelho de Chumbo — Forma 7
-`categoria: Genjutsu · rank: SS · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1510,"id":"JT-1511","name":"Espelho de Chumbo — Forma 7","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1512 — Prisão de Areia — Forma 3
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1511,"id":"JT-1512","name":"Prisão de Areia — Forma 3","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1513 — Chuva de Prata — Forma 10
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1512,"id":"JT-1513","name":"Chuva de Prata — Forma 10","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1514 — Miragem da Cicatriz — Forma 6
-`categoria: Genjutsu · rank: SS · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1513,"id":"JT-1514","name":"Miragem da Cicatriz — Forma 6","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1515 — Vulto do Lobo — Forma 7
-`categoria: Genjutsu · rank: SS · natureza: Yin · origem: Canônico (Boruto) · fonte: jogo`
+`categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1514,"id":"JT-1515","name":"Vulto do Lobo — Forma 7","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1516 — Espectro de Chumbo — Forma 10
-`categoria: Genjutsu · rank: C · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado (consome reserva padrão de combate).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1515,"id":"JT-1516","name":"Espectro de Chumbo — Forma 10","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1517 — Eclipse de Jade — Forma 8
-`categoria: Genjutsu · rank: C · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado (consome reserva padrão de combate).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1516,"id":"JT-1517","name":"Eclipse de Jade — Forma 8","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1518 — Miragem da Fênix — Forma 3
-`categoria: Genjutsu · rank: SS · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1517,"id":"JT-1518","name":"Miragem da Fênix — Forma 3","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1519 — Labirinto de Sangue — Forma 2
-`categoria: Genjutsu · rank: E · natureza: Yin · origem: Canônico (Naruto) · fonte: jogo`
-**Custo:** Mínimo (fôlego e foco básico).
+`categoria: Genjutsu · rank: E · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1518,"id":"JT-1519","name":"Labirinto de Sangue — Forma 2","category":"Genjutsu","rank":"E","nature":"Yin","origin":"Canônico (Naruto)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1520 — Reflexo do Redemoinho — Forma 4
-`categoria: Genjutsu · rank: C · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado (consome reserva padrão de combate).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1519,"id":"JT-1520","name":"Reflexo do Redemoinho — Forma 4","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1521 — Eco de Aço — Forma 5
-`categoria: Genjutsu · rank: S · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Severo (risco real de exaustão física ou dano colateral).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1520,"id":"JT-1521","name":"Eco de Aço — Forma 5","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1522 — Reflexo do Lobo — Forma 3
-`categoria: Genjutsu · rank: S · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Severo (risco real de exaustão física ou dano colateral).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1521,"id":"JT-1522","name":"Reflexo do Lobo — Forma 3","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1523 — Prisão de Fumaça — Forma 4
-`categoria: Genjutsu · rank: S · natureza: Yin · origem: Canônico (Shippūden) · fonte: jogo`
+`categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Severo (risco real de exaustão física ou dano colateral).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1522,"id":"JT-1523","name":"Prisão de Fumaça — Forma 4","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1524 — Espelho do Leão — Forma 10
-`categoria: Genjutsu · rank: SS · natureza: Yin · origem: Canônico (Shippūden) · fonte: jogo`
+`categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1523,"id":"JT-1524","name":"Espelho do Leão — Forma 10","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1525 — Vulto de Prata — Forma 8
-`categoria: Genjutsu · rank: S · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Severo (risco real de exaustão física ou dano colateral).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1524,"id":"JT-1525","name":"Vulto de Prata — Forma 8","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1526 — Espelho do Oeste — Forma 8
-`categoria: Genjutsu · rank: C · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado (consome reserva padrão de combate).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1525,"id":"JT-1526","name":"Espelho do Oeste — Forma 8","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1527 — Sombra de Jade — Forma 2
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1526,"id":"JT-1527","name":"Sombra de Jade — Forma 2","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1528 — Espectro do Céu Aberto — Forma 4
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1527,"id":"JT-1528","name":"Espectro do Céu Aberto — Forma 4","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1529 — Canção de Cristal — Forma 7
-`categoria: Genjutsu · rank: C · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado (consome reserva padrão de combate).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1528,"id":"JT-1529","name":"Canção de Cristal — Forma 7","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1530 — Sussurro de Lava — Forma 7
-`categoria: Genjutsu · rank: C · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado (consome reserva padrão de combate).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1529,"id":"JT-1530","name":"Sussurro de Lava — Forma 7","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1531 — Espectro de Lava — Forma 8
-`categoria: Genjutsu · rank: D · natureza: Yin · origem: Canônico (Boruto) · fonte: jogo`
-**Custo:** Baixo (pequeno desgaste de chakra).
+`categoria: Genjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1530,"id":"JT-1531","name":"Espectro de Lava — Forma 8","category":"Genjutsu","rank":"D","nature":"Yin","origin":"Canônico (Boruto)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1532 — Sino do Falcão — Forma 7
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1531,"id":"JT-1532","name":"Sino do Falcão — Forma 7","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1533 — Labirinto do Tigre — Forma 10
-`categoria: Genjutsu · rank: S · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Severo (risco real de exaustão física ou dano colateral).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1532,"id":"JT-1533","name":"Labirinto do Tigre — Forma 10","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1534 — Sino de Espinhos — Forma 10
-`categoria: Genjutsu · rank: C · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado (consome reserva padrão de combate).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1533,"id":"JT-1534","name":"Sino de Espinhos — Forma 10","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1535 — Espectro do Leste — Forma 10
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1534,"id":"JT-1535","name":"Espectro do Leste — Forma 10","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1536 — Miragem das Profundezas — Forma 6
-`categoria: Genjutsu · rank: E · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
-**Custo:** Mínimo (fôlego e foco básico).
+`categoria: Genjutsu · rank: E · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1535,"id":"JT-1536","name":"Miragem das Profundezas — Forma 6","category":"Genjutsu","rank":"E","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1537 — Labirinto de Pólvora — Forma 6
-`categoria: Genjutsu · rank: SS · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1536,"id":"JT-1537","name":"Labirinto de Pólvora — Forma 6","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1538 — Espectro do Eclipse — Forma 8
-`categoria: Genjutsu · rank: C · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado (consome reserva padrão de combate).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1537,"id":"JT-1538","name":"Espectro do Eclipse — Forma 8","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1539 — Reflexo do Falcão — Forma 6
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1538,"id":"JT-1539","name":"Reflexo do Falcão — Forma 6","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1540 — Espelho do Leão — Forma 3
-`categoria: Genjutsu · rank: SS · natureza: Yin · origem: Canônico (Boruto) · fonte: jogo`
+`categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1539,"id":"JT-1540","name":"Espelho do Leão — Forma 3","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1541 — Espelho do Leão — Forma 4
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1540,"id":"JT-1541","name":"Espelho do Leão — Forma 4","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1542 — Labirinto do Horizonte — Forma 2
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1541,"id":"JT-1542","name":"Labirinto do Horizonte — Forma 2","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1543 — Espectro do Trovão — Forma 3
-`categoria: Genjutsu · rank: SS · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1542,"id":"JT-1543","name":"Espectro do Trovão — Forma 3","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1544 — Vazio de Prata — Forma 9
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1543,"id":"JT-1544","name":"Vazio de Prata — Forma 9","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1545 — Nevoeiro de Ferro — Forma 5
-`categoria: Genjutsu · rank: S · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Severo (risco real de exaustão física ou dano colateral).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1544,"id":"JT-1545","name":"Nevoeiro de Ferro — Forma 5","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1546 — Pesadelo do Tigre — Forma 2
-`categoria: Genjutsu · rank: D · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
-**Custo:** Baixo (pequeno desgaste de chakra).
+`categoria: Genjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1545,"id":"JT-1546","name":"Pesadelo do Tigre — Forma 2","category":"Genjutsu","rank":"D","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1547 — Miragem da Tempestade — Forma 3
-`categoria: Genjutsu · rank: B · natureza: Yin · origem: Canônico (Boruto) · fonte: jogo`
+`categoria: Genjutsu · rank: B · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Alto (exige controle rigoroso e recuperação breve).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1546,"id":"JT-1547","name":"Miragem da Tempestade — Forma 3","category":"Genjutsu","rank":"B","nature":"Yin","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1548 — Sussurro da Fênix — Forma 2
-`categoria: Genjutsu · rank: SS · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1547,"id":"JT-1548","name":"Sussurro da Fênix — Forma 2","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1549 — Canção de Lava — Forma 10
-`categoria: Genjutsu · rank: D · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
-**Custo:** Baixo (pequeno desgaste de chakra).
+`categoria: Genjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1548,"id":"JT-1549","name":"Canção de Lava — Forma 10","category":"Genjutsu","rank":"D","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1550 — Sussurro do Dragão — Forma 2
-`categoria: Genjutsu · rank: SS · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1549,"id":"JT-1550","name":"Sussurro do Dragão — Forma 2","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1551 — Sussurro do Sul — Forma 5
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Canônico (Boruto) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1550,"id":"JT-1551","name":"Sussurro do Sul — Forma 5","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1552 — Prisão de Obsidiana — Forma 4
-`categoria: Genjutsu · rank: A · natureza: Yin · origem: Canônico (Naruto) · fonte: jogo`
+`categoria: Genjutsu · rank: A · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Elevado (limita repetições seguidas no mesmo dia).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1551,"id":"JT-1552","name":"Prisão de Obsidiana — Forma 4","category":"Genjutsu","rank":"A","nature":"Yin","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1553 — Espectro do Lobo — Forma 4
-`categoria: Genjutsu · rank: C · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: C · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Moderado (consome reserva padrão de combate).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1552,"id":"JT-1553","name":"Espectro do Lobo — Forma 4","category":"Genjutsu","rank":"C","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1554 — Olhar da Neblina — Forma 8
-`categoria: Genjutsu · rank: S · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Severo (risco real de exaustão física ou dano colateral).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1553,"id":"JT-1554","name":"Olhar da Neblina — Forma 8","category":"Genjutsu","rank":"S","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1555 — Reflexo do Eclipse — Forma 10
-`categoria: Genjutsu · rank: SS · natureza: Yin · origem: Original (Ilhas Shinobi) · fonte: jogo`
+`categoria: Genjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1554,"id":"JT-1555","name":"Reflexo do Eclipse — Forma 10","category":"Genjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1556 — Vulto do Lobo — Forma 6
-`categoria: Genjutsu · rank: D · natureza: Yin · origem: Canônico (Shippūden) · fonte: jogo`
-**Custo:** Baixo (pequeno desgaste de chakra).
+`categoria: Genjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Pode ser quebrado com Kai, dor súbita ou chakra de aliado.
 **Descrição:** Técnica de Genjutsu (Yin) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1555,"id":"JT-1556","name":"Vulto do Lobo — Forma 6","category":"Genjutsu","rank":"D","nature":"Yin","origin":"Canônico (Shippūden)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->

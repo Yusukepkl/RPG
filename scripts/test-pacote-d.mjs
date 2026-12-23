@@ -11,7 +11,7 @@ import { installTxWriteGuard, summarizeWrites } from './lib/tx-write-guard.mjs';
 
 const ROOT = process.cwd();
 const MODULES = [
-  '01-state-and-world-catalogs.js', '02-rules-and-power-catalogs.js', '03-rules-authority.js',
+  '00-codex-dados.js', '01-state-and-world-catalogs.js', '02-rules-and-power-catalogs.js', '03-rules-authority.js',
   '04-core-engines.js', '05-systemic-engines-v5.js', '06-voice-audio-engine.js',
   '07-narrative-engine.js', '08-ui-renderers.js', '09-hubs-and-architecture.js',
   '12-core-infra-v5.js', '11-expansion-engines-v6.js', '13-unified-ui-and-aliases.js',
