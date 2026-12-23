@@ -1449,16 +1449,19 @@ function renderMesa() {
     const a = document.createElement('a'); a.href = url; a.download = 'enciclopedia-uma-vida-de-pirata.md'; a.click();
     URL.revokeObjectURL(url); showToast('Enciclopédia exportada (.md)!', 'ok');
   };
-  el.querySelectorAll('.bsave-btn').forEach(b => b.addEventListener('click', () => {
+  el.querySelectorAll('.bsave-btn').forEach(b => b.addEventListener('click', async () => {
     const slotNum = Number(b.dataset.bsave || 1);
-    const res = (window.UVP_PERSISTENCE && typeof window.UVP_PERSISTENCE.saveSlot === 'function')
-      ? window.UVP_PERSISTENCE.saveSlot(slotNum)
-      : saveToCampaignSlot(slotNum);
-    if (res && res.ok) {
+    const res = saveToCampaignSlot(slotNum);
+    // Sem espaço no localStorage, o slot só está salvo quando o IndexedDB confirma.
+    if (res.ok && !res.localStorageOk && !(await res.idbPromise)) {
+      res.ok = false;
+      res.error = 'falta espaço neste aparelho. Use Exportar JSON para guardar a campanha em arquivo.';
+    }
+    if (res.ok) {
       showToast(`Backup salvo no Slot ${slotNum} (${res.kb} KB · ${res.checksum || 'OK'})!`, 'ok');
       renderMesa();
     } else {
-      showToast('Erro ao salvar slot: ' + ((res && res.error) || 'falha de armazenamento'), 'err');
+      showToast('Erro ao salvar slot: ' + (res.error || 'falha de armazenamento'), 'err');
     }
   }));
   el.querySelectorAll('.bname-in').forEach(inp => inp.addEventListener('change', () => {
