@@ -1,185 +1,84 @@
 # Códex de Poder: Conventos de Barreiras & Votos (Energia Amaldiçoada)
 
-Referência de consulta para a narração de "Uma Vida de Pirata". Reúne a base
-canônica da cultura dos **Conventos de Barreiras & Votos** — escolas de
-feitiçaria, santuários e exorcistas de cidades portuárias — com base na Jujutsu
-Kaisen Wiki oficial e alinhada ao
-[guia das 12 culturas](../../doze-universos-e-tripulacao.md),
-[`personagens-das-obras.md`](../../personagens-das-obras.md),
-[`mapa-e-ilhas.md`](../../mapa-e-ilhas.md) e
-[`narrador-tom-e-falas.md`](../../narrador-tom-e-falas.md).
+## Resumo
+- Cultura de escolas de feitiçaria e santuários no **West Blue**, na **Grand Line**, no **Portal do Inferno** e no **Inferno**.
+- **Energia Amaldiçoada (`Juryoku`)** nasce de emoções negativas (medo, luto, raiva); vazada por civis em portos cheios, fermenta em **maldições** invisíveis.
+- Feiticeiros contêm essa energia dentro do corpo para reforçar golpes, erguer barreiras e ativar uma **Técnica Inata** única gravada desde a infância.
+- Assinatura na prosa: cheiro de ferro na boca, sombra no lugar errado, lanterna que escurece sem vento e cansaço que pesa na alma.
+- **Votos Vinculantes (`Shibari`)** trocam risco e restrição por poder; `[adaptação]` quebrar o próprio voto desliga a técnica ligada a ele por um tempo.
+- **Lampejo Negro (`Kokusen`)** amplifica o golpe num microssegundo raro (ninguém usa à vontade); **Técnica Reversa** gera Energia Positiva para curar e destruir maldições.
+- **Expansão de Domínio (`Ryōiki Tenkai`)** é o auge: ergue barreira com acerto garantido, mas gasta reserva colossal e esgota a técnica ao fechar.
+- `[adaptação]` Maldições são intocáveis a Chakra elemental, Logia sem Haki, Alquimia e aço comum; **Haki e Reiatsu** as vencem com vantagem.
+- **Restrição Celestial** de energia zero (apenas dois casos históricos) dá corpo de aço e ignora barreiras e a maioria dos domínios.
+- A Marinha contrata exorcistas às escondidas porque soldados comuns não enxergam o que ataca suas patrulhas em portos amaldiçoados.
 
-> **Convenção deste códex:** tudo que vem das páginas oficiais da wiki está
-> escrito diretamente; regras próprias deste mundo (escala E–SSS, origem nativa
-> deste oceano, cruzamento com as outras 11 culturas, ritmo sem salto de anos)
-> estão marcadas com `[adaptação]`. Este documento é **lore** e não altera código.
+## Visão geral — Energia Amaldiçoada e Técnica Inata
+A **Energia Amaldiçoada (`Juryoku`)** nasce das emoções negativas humanas. Em pessoas comuns, vaza pelo corpo, acumula-se em portos e lugares de tragédia e forma **Espíritos Amaldiçoados (maldições)** invisíveis. Feiticeiros treinam para conter o vazamento e gerar energia a partir da menor faísca emocional; todo uso deixa **Resíduos (`Zan'e`)** rastreáveis, salvo se apagados por perícia.
 
----
+A energia bruta age como eletricidade volátil (reforço, barreiras, rajadas), enquanto a **Técnica Inata (`Shōtoku Jutsushiki`)** age como o aparelho movido por ela: nasce gravada no cérebro, surge por volta dos cinco ou seis anos e responde por cerca de quatro quintos do potencial do feiticeiro. Quase todo feiticeiro possui **uma única técnica inata** para a vida inteira.
 
-## 1. Visão geral
+Duas leis regem o ofício: **Votos Vinculantes (`Shibari`)**, nos quais assumir risco ou restrição multiplica o poder (como revelar as regras da técnica), e **Subtração**, em que omitir selos e encantamentos prova maestria (e incluí-los de propósito amplia o feitiço).
 
-A **Energia Amaldiçoada (`Juryoku`)** é uma força espiritual que nasce das
-emoções negativas humanas: medo, luto, raiva, ódio e inveja. Quase todo ser
-humano a produz em pequena escala. Em pessoas comuns, essa energia vaza sem
-controle pelo corpo, acumula-se em portos cheios, hospitais, escolas e lugares de
-tragédia e fermenta até gerar **Espíritos Amaldiçoados (maldições)** — criaturas
-invisíveis para quem não tem sensibilidade suficiente.
+`[adaptação]` **Neste oceano:** os conventos protegem portos onde naufrágios e medo geram maldições que soldados comuns da Marinha não conseguem ver. **Na prosa:** gosto de ferro, sombra deslocada, luz enfraquecida e peso frio no estômago.
 
-Feiticeiros treinam para fazer o oposto: conter a energia dentro do próprio corpo,
-despertá-la a partir da menor faísca emocional e direcioná-la sem desperdiçar.
-Por isso, um feiticeiro quase não vaza energia e não gera maldições ao redor.
-Ainda assim, todo uso de feitiçaria deixa **Resíduos (`Zan'e`)** — pegadas
-invisíveis no ar que outros feiticeiros conseguem rastrear, a menos que o autor
-saiba apagá-las.
-
-A feitiçaria opera em dois pilares:
-- **Energia Amaldiçoada bruta:** funciona como eletricidade volátil — reforça
-  músculos e armas, ergue barreiras e, em usuários de saída altíssima, dispara
-  rajadas diretas.
-- **Técnica Inata (`Shōtoku Jutsushiki`):** funciona como o aparelho movido por
-  essa eletricidade. Nasce gravada no cérebro do feiticeiro, manifesta-se na
-  infância (por volta dos cinco ou seis anos) e compõe cerca de quatro quintos do
-  potencial de quem a possui. Quase todo feiticeiro tem **uma única técnica
-  inata** para a vida toda; ela se aprofunda, mas não se troca.
-
-Além da ativação normal (**Rotação Direta / Lapse**), há duas leis centrais que
-regem a cultura:
-- **Risco e Voto Vinculante (`Shibari`):** quanto maior a restrição ou o risco
-  assumido pelo feiticeiro (como explicar em voz alta a regra da própria técnica
-  ou limitar a própria saída fora de hora), mais forte a energia responde.
-- **Subtração:** selos de mão, gestos e encantamentos ajudam a moldar o feitiço.
-  A maestria se mede por quantos passos o feiticeiro consegue omitir — ou por
-  usá-los de propósito para elevar a técnica acima do normal.
-
-`[adaptação]` **Neste oceano:** os conventos e escolas de barreiras crescem em
-cidades portuárias densas (sobretudo no **West Blue**, na **Grand Line** e perto
-do **Portal do Inferno**), onde naufrágios e medo alimentam maldições. A Marinha
-contrata exorcistas às escondidas porque soldados comuns não veem o que mata
-suas patrulhas.
-
-**Assinatura sensorial na prosa:** cheiro metálico de ferro na boca, sombra
-comprida no lugar errado, lanterna que escurece sem vento, peso frio no estômago
-e cansaço que dói mais na alma do que no músculo.
-
----
-
-## 2. Técnicas
-
-`[adaptação]` **Faixa de rank:** a Jujutsu Kaisen Wiki usa graus (4 a Especial);
-abaixo, cada ramo está traduzido para a régua de **E a SSS** deste mundo
-(`mapa-e-ilhas.md`), respeitando o teto de cada mar.
+## Técnicas — Fundamentos, Barreiras, Técnica Inata e Votos
+`[adaptação]` Ranks de **E a SSS** traduzidos dos graus da Jujutsu Kaisen Wiki para `mapa-e-ilhas.md`.
 
 | Técnica / Ramo | O que faz | Custo e limite | Rank `[adaptação]` |
 |---|---|---|---|
-| **Percepção e Rastreio de Resíduos** | Permite enxergar maldições, sentir a reserva alheia e seguir rastros (`Zan'e`) deixados em becos e convés. | Pessoas comuns só veem maldições à beira da morte; lutadores muito fortes com pouca ou nenhuma energia amaldiçoada burlam a leitura de movimento. | E–D |
-| **Reforço Corporal e Imbuição de Armas** | Reveste pele, punhos ou armas comuns com energia amaldiçoada para ferir maldições e ampliar impacto e resistência. | Energia mal distribuída atrasa o golpe; forçar energia demais de uma vez em arma comum quebra a lâmina (imbuição gradual por muito tempo cria uma Ferramenta Amaldiçoada). | E–A |
-| **Barreiras e Cortinas (`Tobari`)** | Ergue cúpulas escuras que isolam um cais ou rua, ocultam lutas de civis e impõem regras de entrada e saída. | Quanto mais clara a posição do conjurador fora da cortina (maior risco), mais forte a barreira; exige foco e conhecimento de fórmula. | D–A |
-| **Shikigami e Corpos Amaldiçoados** | Invoca criaturas moldadas por energia e talismãs ou anima marionetes com núcleos próprios. | Depende da reserva do conjurador; shikigamis destruídos podem perder a forma ou exigir regras específicas da técnica. | D–S |
-| **Técnica Inata (e Extensões)** | Poder único gravado no feiticeiro (pregos e boneco de palha, sombras, proporção de ponto fraco, troca de lugar com palmas, manipulação de espaço, cortes). | Quase sempre única por pessoa; exige reserva contínua e obedece às condições próprias da fórmula. | C–SSS |
-| **Votos Vinculantes (`Shibari`)** | Contratos consigo mesmo (ex.: revelar a técnica ou restringir horário) ou com terceiros para multiplicar saída e alcance. | Quebrar voto consigo mesmo tira o benefício ganho; quebrar voto com outro traz punição severa e imprevisível. `[adaptação]` Quebrar o próprio voto desliga a técnica ligada a ele por um tempo. | C–SS |
-| **Lampejo Negro (`Kokusen`)** | Distorção espacial rara que ocorre quando a energia acerta a um microssegundo do impacto físico, elevando o golpe a outro patamar e levando o usuário ao auge de foco ("na zona"). | **Ninguém usa à vontade**, nem os maiores mestres; depende de foco extremo e condições do instante. Quem o acerta compreende o núcleo da energia muito além de quem nunca o viu. | B–SSS |
-| **Técnicas Antidomínio** | **Domínio Simples**, **Cesta de Vime Oca**, **Emoção da Flor Caída** e **Amplificação de Domínio**: neutralizam o acerto certo de um Domínio inimigo. | Muitos novatos só sustentam Domínio Simples com voto (ex.: não tirar os pés do chão); Amplificação exige desligar a própria técnica inata enquanto ativa. | B–S |
-| **Técnica Amaldiçoada Reversa (`Hanten Jutsushiki`)** | Multiplica energia negativa por negativa no cérebro para gerar **Energia Positiva**, curando carne, ossos, sangue e membros — e desintegrando maldições ao contato. | Consumo altíssimo (especialmente para repor sangue); raríssimos conseguem curar terceiros. Cortar ou esmagar a cabeça mata antes da cura; venenos e feridas na alma resistem à cura comum. | A–SSS |
-| **Reversão de Técnica** | Injeta Energia Positiva na própria Técnica Inata para produzir o efeito inverso (ex.: repulsão no lugar de atração). | Exige domínio prévio de Técnica Reversa e gasto dobrado de energia. | S–SSS |
-| **Expansão de Domínio (`Ryōiki Tenkai`)** | Projeta o domínio interior numa barreira imbuída da técnica inata: amplifica o poder e garante **acerto certo** (`Hitchū Hissatsu`) contra quem estiver preso dentro. | Gasto colossal (quase ninguém abre mais de uma vez ao dia); deixa a técnica inata esgotada e instável logo depois. A casca reforçada por dentro fica mais vulnerável a ataques vindos de fora. | S–SSS |
-| **Domínio de Barreira Aberta** | Expande o domínio diretamente no ar, sem casca fechada, oferecendo rota de fuga como voto implícito em troca de alcance imenso. | Considerado feito quase impossível — apenas dois usuários conhecidos na wiki. | SSS |
+| **Percepção e Resíduos** | Enxerga maldições, lê o fluxo alheio e segue rastros (`Zan'e`). | Lutadores velozes com energia baixa ou nula burlam a leitura de fluxo. | E–D |
+| **Reforço e Imbuição** | Endurece corpo e armas com energia amaldiçoada para ferir maldições. | Fluxo atrasado reduz impacto; energia excessiva de uma vez quebra arma comum (imbuição gradual cria Ferramenta Amaldiçoada). | E–A |
+| **Barreiras e Cortinas (`Tobari`)** | Isola ruas ou cais, oculta lutas de civis e impõe regras de passagem. | Expor o conjurador fora da cortina fortalece a casca ao aumentar o risco. | D–A |
+| **Shikigami e Corpos Amaldiçoados** | Invoca criaturas por talismãs ou anima marionetes com núcleos conscientes. | Depende da reserva e das regras próprias da invocação. | D–S |
+| **Técnica Inata** | Poder gravado no feiticeiro (pregos/boneco, sombras, ponto fraco 7:3, troca por palmas, cortes, espaço). | Única por pessoa; exige reserva contínua e condições da fórmula. | C–SSS |
+| **Votos Vinculantes (`Shibari`)** | Contratos consigo mesmo (horário, divulgar regras) ou com terceiros por mais saída/alcance. | Quebrar voto consigo tira o ganho; com terceiros cobra punição severa. `[adaptação]` Quebrar o próprio voto desliga a técnica ligada a ele por um tempo. | C–SS |
 
----
+## Técnicas — Lampejo Negro, Reversa e Expansão de Domínio
+`[adaptação]` Ranks de **E a SSS** alinhados ao teto das regiões do mapa.
 
-## 3. Estágios de evolução, tempo e treino
-
-A progressão segue os **5 estágios** do
-[guia das 12 culturas](../../doze-universos-e-tripulacao.md) `[adaptação]`,
-alinhados ao treinamento descrito na Jujutsu Kaisen Wiki.
-
-| Estágio | Nome `[adaptação]` | O que domina em Energia Amaldiçoada | Tempo e treino necessários |
+| Técnica / Ramo | O que faz | Custo e limite | Rank `[adaptação]` |
 |---|---|---|---|
-| **1** | Desperto | Enxerga maldições e sente o peso da energia; aprende a conter o vazamento emocional e a reforçar punhos ou uma arma simples sem quebrá-la. | Meses de disciplina emocional e controle de fluxo (conter raiva e medo sem desperdiçar reserva; quem tem reserva imensa treina imbuindo uma lâmina todo dia). |
-| **2** | Treinado | Controla o fluxo pelo corpo inteiro sem atraso, ergue **Cortinas** e barreiras básicas e usa a própria **Técnica Inata** com constância. | Anos de escola/convento e exorcismos reais; a técnica inata nasce cedo na infância, mas dominá-la em combate cobra prática dura. |
-| **3** | Veterano | Cria extensões criativas da técnica, firma **Votos Vinculantes** bem calculados, usa técnicas antidomínio e pode acertar um **Lampejo Negro** em combate extremo. | Anos de campo enfrentando maldições inteligentes e outros feiticeiros; acertar o primeiro Lampejo Negro muda para sempre o entendimento do fluxo. |
-| **4** | Mestre | Domina **Técnica Amaldiçoada Reversa** (cura própria e, rarissimamente, de terceiros), Reversão de Técnica, subtração de selos ou um Domínio incompleto/refinado. | Raramente alcançado só com treino seguro: muitos despertam Técnica Reversa à beira da morte ou após treino intenso de troca e sobrevivência em batalhas da Grand Line. |
-| **5** | Lendário *(topo)* | **Expansão de Domínio** completa e refinada (ou barreira aberta), múltiplos votos em combate, ou domínio total de Restrição Celestial / técnicas que moldam a alma. | Apenas uma fração mínima dos feiticeiros vivos chega aqui; exige combinação de talento inato raro, reserva colossal e combates no Novo Mundo ou junto ao Inferno. |
+| **Lampejo Negro (`Kokusen`)** | Distorção espacial quando a energia acerta a um microssegundo do golpe físico, multiplicando o impacto e colocando o usuário "na zona". | **Ninguém usa à vontade**, nem os maiores mestres; eleva drasticamente a compreensão da energia após o primeiro acerto. | B–SSS |
+| **Técnicas Antidomínio** | Domínio Simples, Cesta de Vime Oca, Emoção da Flor Caída e Amplificação: neutralizam o acerto garantido de Domínios. | Novatos costumam depender de voto (ex.: não mover os pés); Amplificação desliga a técnica inata enquanto ativa. | B–S |
+| **Técnica Reversa (`Hanten Jutsushiki`)** | Multiplica energia negativa no cérebro para gerar **Energia Positiva**, curando carne/ossos/membros e desintegrando maldições ao toque. | Consumo altíssimo (especialmente repor sangue); raríssimos curam terceiros. Destruir a cabeça mata antes da cura; venenos e feridas na alma resistem. | A–SSS |
+| **Reversão de Técnica** | Injeta Energia Positiva na Técnica Inata para gerar o efeito oposto. | Exige Técnica Reversa dominada e gasto dobrado. | S–SSS |
+| **Expansão de Domínio (`Ryōiki Tenkai`)** | Projeta o domínio interior numa barreira com **acerto garantido** (`Hitchū Hissatsu`) e técnica amplificada. | Quase ninguém abre mais de uma vez ao dia; esgota a técnica inata ao fechar; casca reforçada por dentro fica mais frágil por fora. | S–SSS |
+| **Domínio de Barreira Aberta** | Expande o domínio no ar sem casca fechada, dando rota de fuga em troca de alcance imenso. | Feito raríssimo (apenas dois usuários conhecidos na wiki). | SSS |
 
-**Regras de ritmo para a narração `[adaptação]`:**
-- **Sem salto de anos:** a técnica inata não se troca, e Técnica Reversa ou
-  Expansão de Domínio exigem muitos dias de treino, feridas reais e crises
-  narradas em cena.
-- **Esgotamento após Domínio:** fechar um Domínio deixa a técnica inata fora do
-  ar por momentos decisivos; tentar forçar cura cerebral para resetá-la causa
-  dano severo ao cérebro e pode impedir novas expansões.
-- **Lampejo Negro nunca é garantido:** entra como momento raro de tensão máxima,
-  nunca como ataque de rotina escolhido pelo jogador.
+## Evolução — Estágios, tempo e treino
+A progressão segue os **5 estágios** do [guia das 12 culturas](../../doze-universos-e-tripulacao.md) `[adaptação]`:
 
----
+| Estágio | Nome `[adaptação]` | O que domina | Tempo e treino necessários |
+|---|---|---|---|
+| **1** | Desperto | Enxerga maldições, contém o vazamento emocional e reforça punhos ou uma arma simples. | Meses de disciplina emocional e controle de fluxo (ou imbuindo uma lâmina diariamente). |
+| **2** | Treinado | Fluxo corporal uniforme sem atraso, **Cortinas**, barreiras básicas e uso constante da **Técnica Inata**. | Anos de convento e exorcismos reais; a técnica nasce na infância, mas dominá-la cobra prática dura. |
+| **3** | Veterano | Extensões da técnica, **Votos Vinculantes** estratégicos, técnicas antidomínio e possível **Lampejo Negro**. | Anos enfrentando maldições inteligentes; o primeiro Lampejo Negro eleva permanentemente o domínio do fluxo. |
+| **4** | Mestre | **Técnica Reversa** (cura própria e raramente de outros), Reversão de Técnica, subtração de selos ou Domínio incompleto. | Muitos só despertam Técnica Reversa à beira da morte ou em batalhas duras da Grand Line. |
+| **5** | Lendário *(topo)* | **Expansão de Domínio** completa (ou barreira aberta), múltiplos votos em luta ou Restrição Celestial / manipulação da alma no auge. | Apenas uma fração mínima chega aqui, forjada no Novo Mundo ou junto ao Inferno. |
 
-## 4. Raridade real
+`[adaptação]` **Ritmo na narração:** sem salto de anos; técnica inata não se troca; fechar Domínio deixa a técnica apagada por momentos decisivos (forçar cura cerebral para resetá-la causa lesão severa); Lampejo Negro nunca é escolha garantida.
 
-- **Feiticeiros são minoria absoluta:** quase toda a humanidade vaza energia
-  amaldiçoada, mas nascer com volume suficiente para enxergar maldições e moldar
-  feitiçaria já é muito raro.
-- **Teto inato de quatro quintos:** a quantidade total de energia não depende de
-  quanta raiva a pessoa sente, e sim do talento e da linhagem com que nasceu. A
-  técnica inata representa cerca de quatro quintos do potencial de um feiticeiro;
-  muitos nascem sem técnica inata nenhuma e dependem só de reforço, barreiras,
-  votos e ferramentas amaldiçoadas.
-- **Traços especiais de energia:** casos muito raros nascem com energia de
-  textura própria (áspera como serra ou eletrificada), difícil de bloquear com
-  reforço comum.
-- **Restrição Celestial (`Ten'yo Jubaku`):** imposta no nascimento e impossível
-  de desfazer. Ter **zero absoluto** de energia amaldiçoada em troca de corpo de
-  aço, sentidos capazes de ler o ar e imunidade a barreiras/domínios tem **apenas
-  dois registros históricos** (Toji Fushiguro e Maki Zenin — esta só após o
-  sacrifício da irmã gêmea). O polo oposto (corpo severamente debilitado em troca
-  de alcance vastíssimo) é igualmente raro e doloroso.
-- **Técnica Reversa:** extremamente difícil até para gênios; curar outras pessoas
-  com Energia Positiva exige compatibilidade e precisão que quase ninguém possui
-  (apenas três usuários vivos na referência da wiki).
-- **Expansão de Domínio:** mesmo a maioria dos feiticeiros veteranos de alto grau
-  morre sem nunca completar um Domínio letal. Abrir mais de uma vez por dia ou
-  sustentar barreira aberta pertence ao topo absoluto (rank SSS).
-- **Maldições especiais e objetos amaldiçoados:** maldições nascidas de medos
-  coletivos antigos (como desastres ou o ódio humano) e relíquias indestrutíveis
-  como os **dedos de Ryomen Sukuna** são ameaças de nível Grand Line, Novo Mundo
-  e Inferno.
+## Raridade real
+- **Feiticeiros são minoria absoluta:** quase todo humano vaza energia, mas nascer com volume para enxergar maldições e moldar feitiçaria é muito raro.
+- **Teto inato:** a reserva vem do talento e do sangue, não da intensidade da raiva; a técnica inata compõe cerca de quatro quintos do potencial, e muitos nascem sem nenhuma, dependendo de reforço, barreiras, votos e ferramentas.
+- **Traços especiais:** casos raríssimos nascem com energia de textura áspera ou eletrificada, difícil de bloquear com reforço comum.
+- **Restrição Celestial (`Ten'yo Jubaku`):** voto de nascimento irremovível. Ter **zero absoluto** de energia em troca de corpo de aço, sentidos aguçados e invisibilidade a barreiras/domínios tem **apenas dois registros históricos** (Toji Fushiguro e Maki Zenin). O inverso (corpo gravemente debilitado por alcance imenso) é igualmente raro.
+- **Técnica Reversa e Domínio:** curar terceiros com Energia Positiva tem apenas três usuários vivos na wiki; a maioria dos veteranos nunca completa um Domínio letal; abrir mais de uma vez ao dia ou usar barreira aberta pertence ao rank SSS.
+- **Relíquias:** maldições de medos coletivos e objetos indestrutíveis (como os dedos de Ryomen Sukuna) são ameaças de Grand Line, Novo Mundo e Inferno.
 
----
+## Quem afeta quem — Maldições, Barreiras e Anulações
+Alinhado ao [guia das 12 culturas](../../doze-universos-e-tripulacao.md#3-quem-afeta-quem-naturezas-de-energia) `[adaptação]` e à Jujutsu Kaisen Wiki:
 
-## 5. Quem afeta quem
+- **Maldições (`Maldição`):** **invisíveis e intocáveis** para quem não tem Espírito, Vital, Arcano ou Maldição `[adaptação]`. **Haki e Reiatsu (`Espírito`) vencem maldições com vantagem** `[adaptação]`. **Nen, Ki e Respiração (`Vital`)** e **Mana (`Arcano`)** alcançam maldições **em parte** `[adaptação]`. **Energia Positiva (Técnica Reversa)** desintegra corpos de espíritos amaldiçoados.
+- **O que não toca maldições `[adaptação]`:** Ninjutsu elemental (Chakra), Logias sem Haki, Alquimia, Paramecia comum, aço comum e Arsenal sem selo passam direto sem ferir — exigem **aço consagrado** (Ferro Negro), **forja solar** (Respiração), **selos ocultistas** (Detetives) ou **Selo Shinobi (`Fūinjutsu`)** para conter ou ferir em parte.
+- **Expansão de Domínio:** o acerto garantido atravessa defesas comuns, mas cede a técnicas antidomínio, a um Domínio mais refinado ou a ataque externo na casca.
+- **Restrição Celestial (energia zero):** atravessa barreiras sem alarme e não é reconhecida pelo acerto garantido da maioria dos domínios fechados; ainda precisa de Ferramenta Amaldiçoada ou aço consagrado para exorcizar maldições.
+- **Outras anulações `[adaptação]`:** **Voto quebrado** desliga a técnica ligada a ele por um tempo; **Kairouseki, água do mar e Anti-Magia não desligam Energia Amaldiçoada**. Demônios, apóstolos e homúnculos de outras culturas seguem a mesma vulnerabilidade das maldições.
 
-A interação com as outras 11 culturas segue a **natureza da energia** definida no
-[guia das 12 culturas](../../doze-universos-e-tripulacao.md#3-quem-afeta-quem-naturezas-de-energia)
-`[adaptação]`, somada às regras da Jujutsu Kaisen Wiki.
+## Personagens — West Blue e Grand Line
+Alinhado a [`personagens-das-obras.md`](../../personagens-das-obras.md#23-jujutsu-kaisen-conventos-de-barreiras--votos) (fora da região-base, só por boato ou evento raro):
 
-| Ramo desta cultura | Natureza `[adaptação]` | O que afeta / vence | O que ignora ou tem dificuldade | Por quê |
-|---|---|---|---|---|
-| **Energia Amaldiçoada e Maldições** | **Maldição** | **Invisível e intocável** para quem não possui Espírito, Vital, Arcano ou Maldição `[adaptação]`. Afeta corpos físicos, aço comum e qualquer alvo sem defesa espiritual; técnicas que moldam a alma ignoram dureza física comum. | **Espírito (Haki e Reiatsu) fere maldições com vantagem** `[adaptação]`. **Energia Vital (Nen, Ki, Respiração)** e **Arcano (Mana)** alcançam maldições **em parte** `[adaptação]`. **Energia Positiva (Técnica Reversa)** desintegra o corpo de espíritos amaldiçoados. | Maldições são feitas de emoção negativa condensada, não de carne comum; só espírito, outra maldição ou energia compatível consegue feri-las. |
-| **Contra Força da Natureza, Matéria, Físico e Técnico** | **Maldição** | **Ninjutsu elemental (Chakra)**, **Logias sem Haki**, **Alquimia**, **Paramecia comum**, **aço comum (Ferro Negro sem consagração)** e **Arsenal comum** **não tocam maldições** sem auxílio `[adaptação]`. | **Aço consagrado** (Ferro Negro), **lâminas de forja solar** (Respiração), **selos ocultistas** (Detetives/Vertigo) e **Selo Shinobi (`Fūinjutsu`)** conseguem ferir em parte ou conter maldições `[adaptação]`. | Elementos naturais e matéria física passam direto por uma entidade de emoção amaldiçoada, a menos que consagrados ou selados. |
-| **Expansão de Domínio** | **Barreira + Maldição** | Impõe **acerto certo** que contorna defesas comuns e até distorções espaciais. | Pode ser neutralizada por técnicas antidomínio, por outro Domínio mais refinado, ou quebrada de fora. Portadores de **Restrição Celestial de energia zero** não são reconhecidos pelo acerto certo da maioria dos domínios (salvo domínios que atingem tudo sem energia, como barreira aberta). | A fórmula do domínio mira assinaturas de energia dentro da casca fechada. |
-| **Restrição Celestial (energia zero)** | **Físico / Corpo** `[adaptação]` | Atravessa barreiras de feitiçaria sem soar alarme, ignora o acerto certo da maioria dos domínios e fere maldições quando empunha **Ferramentas Amaldiçoadas**. | Sem ferramenta amaldiçoada ou aço consagrado, o punho nu sem energia não exorciza maldições sozinho. | A ausência total de energia amaldiçoada faz o corpo ser tratado pelas barreiras como um objeto inanimado. |
-
-### Anulações específicas e interações `[adaptação]`
-- **Voto quebrado:** anulação nomeada deste mundo — quebrar um Voto Vinculante
-  desliga a técnica ligada a ele por um tempo (e votos com terceiros cobram preço
-  ainda mais duro).
-- **Selo Shinobi (`Fūinjutsu`):** consegue **conter** maldições e objetos
-  amaldiçoados mediante preparo e contato.
-- **Kairouseki / água do mar e Anti-Magia:** **não** desligam Energia
-  Amaldiçoada nem feitiços de barreira (Kairouseki só afeta Akuma no Mi;
-  Anti-Magia só corta Mana de grimório).
-- **Entidades amaldiçoadas de outras culturas:** demônios (Respiração), apóstolos
-  (Ferro Negro) e homúnculos (Alquimia) seguem a mesma regra de vulnerabilidade
-  das maldições — Espírito fere com vantagem, Vital/Arcano em parte, aço comum só
-  se consagrado.
-
----
-
-## 6. Personagens das obras e regiões no mapa
-
-Catálogo alinhado integralmente a
-[`personagens-das-obras.md`](../../personagens-das-obras.md#23-jujutsu-kaisen-conventos-de-barreiras--votos)
-(fora da região-base, só aparecem como boato ou evento raro com motivo próprio).
-
-| Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel neste mundo |
+| Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
 | Nobara Kugisaki | Combatente/Duelista | Energia Amaldiçoada (est. 2) | C | West Blue | Estudante de interior; martelo, pregos e boneco de palha. |
 | Panda | Combatente/Brutamontes | — (corpo amaldiçoado) | C | West Blue | Corpo feito por feitiçaria que pensa e sente. |
@@ -190,17 +89,18 @@ Catálogo alinhado integralmente a
 | Maki Zenin | Combatente/Lanceira | — (restrição celestial) | A | Grand Line | Nasceu sem energia; compensa com corpo e armas amaldiçoadas. |
 | Mahito | Combatente (maldição) | Energia Amaldiçoada (est. 4) | S | Grand Line | Maldição que remodela a carne de quem toca. |
 | Toji Fushiguro | Vigia/Caçador | — (restrição celestial) | S | Grand Line | Assassino de aluguel sem energia, que caça feiticeiros. |
+
+## Personagens — Novo Mundo e Inferno
+Figuras de topo da cultura amaldiçoada (fora da região-base, só por evento raro com motivo próprio):
+
+| Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
+|---|---|---|---|---|---|
 | Yuta Okkotsu | Combatente/Espadachim | Energia Amaldiçoada (est. 5) | SS | Novo Mundo | Feiticeiro de reserva enorme, assombrado por uma amiga. |
 | Satoru Gojo | Especialista/Professor | Energia Amaldiçoada (est. 5) | SSS | Novo Mundo | O feiticeiro mais forte; ninguém consegue tocá-lo. |
-| Ryomen Sukuna | — (maldição) | Energia Amaldiçoada (est. 5) | SSS | Inferno (selado) | Rei das maldições; o corpo está selado no Inferno e os dedos, espalhados pelo mundo. |
+| Ryomen Sukuna | — (maldição) | Energia Amaldiçoada (est. 5) | SSS | Inferno (selado) | Rei das maldições; corpo selado no Inferno e dedos espalhados pelo mundo. |
 
----
-
-## 7. Fontes
-
-Páginas oficiais da Jujutsu Kaisen Wiki consultadas para este códex (textos
-escritos em paráfrase própria, sem copiar trechos das obras):
-
+## Fontes
+Textos em paráfrase própria, baseados nas páginas oficiais da Jujutsu Kaisen Wiki:
 - Jujutsu Kaisen Wiki — [Cursed Energy](https://jujutsu-kaisen.fandom.com/wiki/Cursed_Energy)
 - Jujutsu Kaisen Wiki — [Cursed Technique](https://jujutsu-kaisen.fandom.com/wiki/Cursed_Technique)
 - Jujutsu Kaisen Wiki — [Binding Vow](https://jujutsu-kaisen.fandom.com/wiki/Binding_Vow)

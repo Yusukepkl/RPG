@@ -1,170 +1,86 @@
 # Códex de Poder: Clãs de Selos & Névoa Costeira (Chakra e Ninjutsu)
 
-Referência de consulta para a narração de "Uma Vida de Pirata". Reúne a base
-canônica da cultura dos **Clãs de Selos & Névoa Costeira** — arquipélagos de
-névoa, vilas escondidas em ilhas de floresta e ordens de shinobis navais — com
-base na Narutopedia oficial e alinhada ao
-[guia das 12 culturas](../../doze-universos-e-tripulacao.md),
-[`personagens-das-obras.md`](../../personagens-das-obras.md),
-[`mapa-e-ilhas.md`](../../mapa-e-ilhas.md) e
-[`narrador-tom-e-falas.md`](../../narrador-tom-e-falas.md).
+## Resumo
+- Cultura nascida em arquipélagos de névoa e vilas escondidas do **North Blue**, com presença na **Grand Line** e no **Novo Mundo**.
+- **Chakra** nasce da mistura de energia física (células) e espiritual (mente), correndo por canais internos até pontos chamados **tenketsu**.
+- `[adaptação]` Origem nativa deste oceano, sem linhagens de fora do mundo; clãs costeiros moldaram a prática antiga para mar, espionagem e combate.
+- Guiado por **selos de mão**, o chakra varia por **Transformação de Forma** e **Transformação de Natureza** (Fogo, Vento, Raio, Terra, Água, Yin e Yang).
+- Assinatura na prosa: dedos correndo em selos, ar frio na nuca, passos firmes sobre a água do mar e fumaça que some sem vento.
+- `[adaptação]` Ninjutsu elemental tem natureza **Força da Natureza** (ciclo `Fogo > Vento > Raio > Terra > Água > Fogo`) e **não toca maldições**.
+- `[adaptação]` **Fūinjutsu (Selo Shinobi)** é anulação nomeada: sela reserva de chakra e **contém maldições** mediante preparo e contato.
+- Água do mar, Kairouseki e Anti-Magia não desligam chakra; o "passo nas águas" torna shinobis temidos em abordagens navais.
+- Civis não têm volume para ninjutsu; a maioria dos shinobis tem 1 afinidade elemental, veteranos dominam 2 e poucos dominam as 5.
+- Linhagens (**Kekkei Genkai**), **Modo Sábio** (risco de petrificação) e **Oito Portões** (8º letal) são raridades extremas, nunca escolha comum de criação.
 
-> **Convenção deste códex:** tudo que vem das páginas oficiais da wiki está
-> escrito diretamente; regras próprias deste mundo (escala E–SSS, origem nativa
-> deste oceano, cruzamento com as outras 11 culturas, ritmo sem salto de anos)
-> estão marcadas com `[adaptação]`. Este documento é **lore** e não altera código.
+## Visão geral — Chakra e moldagem
+O **Chakra** surge quando a pessoa molda juntas a **energia física** (colhida das células) e a **energia espiritual** (cultivada por foco, estudo e experiência). Ele circula pelo sistema de canais internos e sai pelos **tenketsu**. Todo ser vivo tem chakra mínimo para viver, mas **esgotar toda a reserva leva à morte**, e receber chakra muito acima do limite do corpo também pode matar. Cada pessoa possui assinatura própria, herdada em parte pelo clã e detectável por sensores.
 
----
+`[adaptação]` **Origem neste oceano:** sem linhagens vindas de fora do mundo, o chakra nasceu de práticas antigas que ligavam espíritos em paz e virou arte de guerra e espionagem nos arquipélagos fechados.
 
-## 1. Visão geral
+Os shinobis usam **selos de mão** para guiar o fluxo em dois eixos: **Transformação de Forma (`Keitai Henka`)**, que molda formato, alcance e compressão (esferas, lâminas, clones), e **Transformação de Natureza (`Seishitsu Henka`)**, que altera o chakra para os cinco elementos (**Fogo, Vento, Raio, Terra e Água**) ou para **Yin** (espírito/ilusões/sombras) e **Yang** (vitalidade/corpo).
 
-O **Chakra** é a energia moldada quando uma pessoa mistura dentro do próprio
-corpo duas forças vitais que formam seu vigor: a **energia física** (colhida das
-células do corpo) e a **energia espiritual** (cultivada pela mente, estudo,
-meditação e experiência). Ele corre por uma rede interna de canais (o sistema
-circulatório de chakra) e sai por pontos de pressão chamados **tenketsu**.
+**Na prosa:** mãos rápidas fechando selos, ar gelado na nuca, água parada ondulando sob a sola da bota sem afundar, cheiro de ozônio e fumaça que some sem vento.
 
-`[adaptação]` **Origem neste oceano:** sem linhagens vindas de fora do mundo, o
-chakra é uma energia natural dos seres vivos que antigas ordens de monges e clãs
-costeiros aprenderam a despertar e partilhar. A prática original buscava ligar mentes em paz; com o
-tempo, clãs de arquipélagos fechados passaram a moldá-la para o mar, a espionagem
-e o combate, dando origem ao **ninjutsu**, ao **genjutsu**, ao **fūinjutsu**
-(selamento) e ao **taijutsu**.
-
-Na prática, um shinobi guia o chakra por **selos de mão** (sequências rápidas de
-dedos que organizam o fluxo) e o molda por dois eixos:
-- **Transformação de Forma (`Keitai Henka`):** define o formato, o movimento, o
-  alcance e a compressão do chakra (esferas, lâminas, clones, barreiras).
-- **Transformação de Natureza (`Seishitsu Henka`):** muda a propriedade do chakra
-  para um dos **cinco elementos básicos** — **Fogo (`Katon`)**, **Vento
-  (`Fūton`)**, **Raio (`Raiton`)**, **Terra (`Doton`)** e **Água (`Suiton`)** —
-  ou altera a proporção entre espírito e corpo (**Liberação Yin**, base de
-  ilusões e técnicas de sombra; **Liberação Yang**, base de vitalidade e formas
-  corporais).
-
-Todo ser vivo produz chakra mínimo para se manter vivo, mas **esgotar toda a
-reserva leva à morte**. Da mesma forma, forçar mais chakra do que o corpo suporta
-pode matar o hospedeiro. Cada pessoa tem uma "assinatura" única de chakra,
-herdada em parte pelo clã e detectável por ninjas sensores.
-
-**Assinatura sensorial na prosa:** dedos que correm em selos antes do olhar
-acompanhar, ar frio na nuca, água parada que ondula sob a sola da bota sem o
-pé afundar, cheiro de ozônio ou folha queimada, fumaça densa que some sem vento.
-
----
-
-## 2. Técnicas
-
-`[adaptação]` **Faixa de rank:** a Narutopedia classifica jutsus de E a S; abaixo,
-as famílias de técnicas estão traduzidas para a régua de **E a SSS** deste mundo
-(`mapa-e-ilhas.md`), mantendo o teto de perigo de cada mar.
+## Técnicas — Fundamentos, Elementais, Genjutsu e Cura
+`[adaptação]` Classificação traduzida da Narutopedia (E a S) para a régua de **E a SSS** deste mundo (`mapa-e-ilhas.md`).
 
 | Técnica / Ramo | O que faz | Custo e limite | Rank `[adaptação]` |
 |---|---|---|---|
-| **Controle Básico (Folha, Árvore e Passo nas Águas)** | Concentra chakra nos pés ou mãos para grudar em cascos, mastros, paredes verticais e correr sobre o mar. | Exige foco constante e dosagem exata: chakra de menos faz cair; chakra demais repele a superfície e desperdiça reserva. | E–D |
-| **Clones e Substituição** | Cria cópias ilusórias (sem corpo) ou clones sólidos de chakra (como Clones das Sombras) que dividem a reserva real. | Clones sólidos dividem o chakra igualmente entre o original e as cópias; criar muitos drena o usuário até o colapso. | E–B |
-| **Taijutsu e Reforço Corporal** | Luta corporal pura usando apenas vigor físico, ou reforçando punhos e pernas com chakra nos tenketsu. | Taijutsu puro não gasta chakra; o reforço exige controle preciso para não desperdiçar reserva em lutas longas. | E–A |
-| **Ninjutsu Elemental (1 Natureza)** | Molda chakra em Fogo, Vento, Raio, Terra ou Água (lâminas de vento, muralhas de terra, jatos d'água, chamas, descargas). | Segue o ciclo elemental; técnicas fora da afinidade natural gastam bem mais chakra e saem menos potentes. | D–A |
-| **Genjutsu (Liberação Yin)** | Injeta chakra nos nervos cranianos do alvo por olhar, som ou gesto para distorcer os cinco sentidos, paralisar ou plantar sugestões. | Exige controle fino de chakra e inteligência tática; pode ser quebrado por perturbação de chakra (`Kai`), dor real, toque de aliado ou cortando o sentido usado (névoa contra visão, vento forte contra som). | C–S |
-| **Ninjutsu Médico** | Usa controle delicado de chakra para estancar feridas, regenerar tecidos e extrair venenos. | Exige foco extremo e reserva estável; não devolve quem já morreu. | C–S |
-| **Transformação de Forma Pura (ex.: Rasengan)** | Gira e comprime chakra puro em esfera de alto impacto sem precisar de selos de mão. | Exige domínio altíssimo de rotação e contenção; errar o giro dissipa o golpe na própria mão. | A–S |
-| **Fūinjutsu (Selamento e Barreiras de Selo)** | Tranca objetos, pergaminhos, chakra, feras ou entidades dentro de fórmulas riscadas com tinta ou marcas na pele. | Exige preparo, escrita de fórmula e contato (ou barreira montada); pode ser desfeito por contra-fórmula (`Fūinjutsu: Kai`) ou desequilíbrio entre selos pares e ímpares. | C–SS |
-| **Forma + Natureza Simultâneas** | Combina forma avançada com elemento (ex.: esfera de vento feita de lâminas microscópicas). | Raríssimo; gasta reserva pesada e pode ferir o próprio braço se o usuário não lançar a técnica a distância. | S–SS |
-| **Oito Portões Internos (`Hachimon`)** | Remove gradualmente os oito limitadores naturais do corpo (que travam o uso normal perto de 20% do potencial), multiplicando força e velocidade. | Dobra como faca de dois gumes: do 3º ao 7º portão rasga músculos, rompe fibras e fratura ossos; abrir o **8º Portão (Morte)** cozinha o corpo por dentro até reduzir o usuário a cinzas. | B–SSS |
-| **Senjutsu / Modo Sábio** | Absorve energia natural do ambiente e a equilibra em partes iguais com energia física e espiritual, elevando sentidos, vigor e técnicas e acelerando a recuperação. | Exige ficar imóvel para reunir energia natural (salvo truques de clones/parceiros) e já possuir reserva imensa; absorver demais transforma o corpo em pedra de forma permanente. | SS–SSS |
-| **Kekkei Genkai (Linhagem Sanguínea)** | Dōjutsu (Byakugan, Sharingan, Mangekyō, Rinnegan), naturezas combinadas (Gelo, Madeira, Lava, Tempestade, Ímã) ou mutações corporais herdadas no sangue. | Não se aprende por treino comum; transplantes de olhos em quem não tem o sangue drenam chakra em ritmo brutal; Mangekyō causa dor e cegueira progressiva com o uso. | C–SSS |
+| **Passo nas Águas e Escalada** | Concentra chakra nos pés/mãos para correr sobre o mar e subir cascos ou paredões. | Exige dosagem exata: pouco faz cair; demais repele a superfície e desperdiça reserva. | E–D |
+| **Clones e Substituição** | Cria cópias ilusórias ou clones sólidos (Clones das Sombras) que dividem a reserva real. | Clones sólidos partem o chakra igualmente entre todos; excesso derruba o usuário. | E–B |
+| **Taijutsu e Reforço** | Combate corporal usando só vigor ou reforçando golpes nos tenketsu. | Taijutsu puro não gasta chakra; reforço mal medido seca a reserva rápido. | E–A |
+| **Ninjutsu Elemental** | Molda Fogo, Vento, Raio, Terra ou Água em projéteis, cortes, jatos e muralhas. | Segue o ciclo elemental; elementos fora da afinidade gastam mais e rendem menos. | D–A |
+| **Genjutsu (Liberação Yin)** | Injeta chakra nos nervos do alvo por olhar, som ou gesto para distorcer os cinco sentidos. | Exige controle fino e aptidão; quebra com perturbação (`Kai`), dor real, toque de aliado ou cortando o sentido (névoa/vento). | C–S |
+| **Ninjutsu Médico** | Estanca feridas, regenera tecidos e extrai venenos com controle cirúrgico. | Foco extremo e reserva estável; não devolve quem já morreu. | C–S |
 
----
+## Técnicas — Forma Avançada, Selamento, Portões e Senjutsu
+`[adaptação]` Ranks de **E a SSS** alinhados ao teto das regiões do mapa.
 
-## 3. Estágios de evolução, tempo e treino
+| Técnica / Ramo | O que faz | Custo e limite | Rank `[adaptação]` |
+|---|---|---|---|
+| **Forma Pura (ex.: Rasengan)** | Gira e comprime chakra puro em esfera de impacto sem selos de mão. | Exige domínio altíssimo de rotação; errar dissipa o golpe na mão. | A–S |
+| **Fūinjutsu (Selamento)** | Tranca objetos, pergaminhos, chakra, feras ou entidades em fórmulas traçadas com tinta ou marcas. | Exige preparo, escrita e contato (ou barreira); desfeito por contra-fórmula (`Kai`) ou desequilíbrio par/ímpar. | C–SS |
+| **Forma + Natureza** | Une forma avançada com elemento (ex.: esfera de vento feita de lâminas microscópicas). | Raríssimo; gasto pesado e risco de ferir o próprio braço se não arremessado. | S–SS |
+| **Oito Portões (`Hachimon`)** | Remove os oito limitadores internos do corpo (que travam o uso normal a um quinto do potencial). | Do 3º ao 7º portão rasga músculos e quebra ossos; o **8º Portão (Morte)** cozinha o corpo por dentro até virar cinzas. | B–SSS |
+| **Senjutsu / Modo Sábio** | Equilibra energia natural externa com energia física e espiritual, elevando força, sentidos e recuperação. | Exige imobilidade para reunir energia e reserva imensa prévia; excesso petrifica o corpo em pedra para sempre. | SS–SSS |
+| **Kekkei Genkai** | Dōjutsu (Byakugan, Sharingan, Mangekyō, Rinnegan), elementos combinados (Gelo, Madeira, Lava, Tempestade, Ímã) ou mutações de sangue. | Não se aprende por treino; olhos transplantados drenam chakra brutalmente; Mangekyō causa cegueira progressiva. | C–SSS |
 
-A progressão segue os **5 estágios** do
-[guia das 12 culturas](../../doze-universos-e-tripulacao.md) `[adaptação]`,
-alinhados aos métodos de treino descritos na Narutopedia.
+## Evolução — Estágios, tempo e treino
+A progressão segue os **5 estágios** do [guia das 12 culturas](../../doze-universos-e-tripulacao.md) `[adaptação]`:
 
 | Estágio | Nome `[adaptação]` | O que domina em Chakra | Tempo e treino necessários |
 |---|---|---|---|
-| **1** | Desperto | Aprende a sentir e girar o chakra; treina Folha, Escalada em Árvore e **Passo nas Águas**; faz clones simples e substituição. | Meses de academia ou treino de clã; foco maior em controle do que em quantidade, pois desperdiçar chakra derruba o aprendiz rápido. |
-| **2** | Treinado | Descobre sua afinidade no **Papel de Indução** e domina o primeiro elemento; executa selos com fluidez e usa técnicas de escola (ou genjutsu/médico básico). | Anos de prática repetida: na wiki, até a própria afinidade natural leva anos de treino regular para ficar confiável em combate. |
-| **3** | Veterano | Domina **dois elementos** (padrão de ninjas veteranos/jōnin), técnica de assinatura com transformação de forma ou natureza, ou abre os primeiros Portões Internos. | Anos de missões reais de mar e emboscada; dominar um segundo elemento fora da afinidade exige muito mais esforço e tempo. |
-| **4** | Mestre | Selamento avançado (`Fūinjutsu`), combinação de Forma + Natureza, múltiplos elementos, genjutsu de alto grau ou Portões avançados (6º–7º). | Longos anos de disciplina pesada e sobreviver a inimigos de Grand Line; dominar os cinco elementos por treino normal é feito de pouquíssimos nomes vivos. |
-| **5** | Lendário *(topo)* | **Modo Sábio (Senjutsu)** dominado, selamentos de grande escala, técnicas que fundem várias naturezas ou o auge de linhagens raras / 8º Portão. | Décadas de treino (como os vinte anos para abrir todos os Oito Portões) ou talento e reserva excepcionais forjados no Novo Mundo. |
+| **1** | Desperto | Sente e gira o chakra; treina Folha, Escalada e **Passo nas Águas**; clones simples e substituição. | Meses de academia ou clã; controle vale mais que volume para não cair exausto. |
+| **2** | Treinado | Revela afinidade no **Papel de Indução** e domina o primeiro elemento; selos fluidos e técnicas de escola. | Anos de prática repetida até a afinidade natural ficar confiável em combate. |
+| **3** | Veterano | Domina **dois elementos** (padrão jōnin), técnica de assinatura ou abre os primeiros Portões Internos. | Anos de missões reais de mar e emboscada; segundo elemento custa bem mais esforço. |
+| **4** | Mestre | Selamento avançado (`Fūinjutsu`), Forma + Natureza, vários elementos, genjutsu alto ou Portões 6º–7º. | Longos anos de disciplina e sobrevivência na Grand Line. |
+| **5** | Lendário *(topo)* | **Modo Sábio (Senjutsu)**, selamentos de grande escala, várias naturezas fundidas ou 8º Portão / linhagem no auge. | Décadas de treino (vinte anos para os oito portões) ou talento e reserva raros no Novo Mundo. |
 
-**Regras de ritmo para a narração `[adaptação]`:**
-- **Sem salto de anos:** neste oceano de era única, dominar um novo elemento, um
-  selo complexo ou o Modo Sábio pede muitos dias de prática em cena, falhas reais
-  e desgaste visível — nunca surge pronto de um encontro para outro.
-- **Controle vence volume no começo:** quem molda chakra demais desperdiça a
-  própria reserva e cai antes do fim da briga; quem molda de menos vê o jutsu
-  falhar na mão.
-- **Custo no corpo:** esgotamento de chakra derruba o shinobi em exaustão severa;
-  abrir Portões Internos deixa fraturas e rupturas musculares que cobram dias de
-  cama e curandeiro.
+`[adaptação]` **Ritmo na narração:** sem salto de anos; dominar elemento, selo ou Modo Sábio exige muitos dias de prática e falhas em cena; esgotar chakra derruba em exaustão severa e Portões abertos deixam fraturas de vários dias.
 
----
+## Raridade real
+- **Civis comuns:** produzem chakra mínimo para viver, mas **sem volume para ninjutsu** (olhos como o Byakugan distinguem civil de shinobi num olhar).
+- **Teto genético:** treino amplia a reserva até certo ponto, mas a quantidade máxima vem da constituição e do sangue (um mestre de reserva média nunca iguala uma linhagem de reserva colossal).
+- **Afinidades:** quase todo shinobi nasce com **uma afinidade** (testada no Papel de Indução: Fogo queima, Vento parte ao meio, Raio enruga, Terra esfarela, Água umedece). Veteranos dominam 2 elementos; dominar **todos os 5** por treino normal é raríssimo (apenas sete registros normais na wiki).
+- **Genjutsu e Ninjutsu Médico:** exigem controle cirúrgico e talento próprio — até sábios veteranos podem não conseguir usar genjutsu.
+- **Kekkei Genkai:** herdada por sangue em clãs fechados e frequentemente temida ou caçada em tempos de paz. `[adaptação]` **Nunca** é escolha comum de criação; aparece como raridade de história ou NPC de clã.
+- **Senjutsu e Oito Portões:** Modo Sábio exige reserva natural imensa e santuário isolado; abrir 5 portões jovem é tido como impossível só com esforço comum, e o 8º custa a vida.
+- **Feras seladas (`Jinchūriki`):** raridade extrema de guerra restrita ao Novo Mundo.
 
-## 4. Raridade real
+## Quem afeta quem — Chakra e Selos
+Alinhado ao [guia das 12 culturas](../../doze-universos-e-tripulacao.md#3-quem-afeta-quem-naturezas-de-energia) `[adaptação]` e à Narutopedia:
 
-- **Civis comuns:** têm chakra mínimo para viver, mas **não** em volume
-  suficiente para usar ninjutsu (olhos de linhagem como o Byakugan distinguem um
-  civil de um shinobi no primeiro olhar).
-- **Teto de reserva:** treino aumenta a reserva até certo ponto, mas a quantidade
-  máxima depende de genética e constituição. Um veterano brilhante com reserva
-  média nunca iguala a reserva de um portador de linhagem de grande vigor ou de
-  uma fera selada.
-- **Afinidades elementais:** quase todo shinobi nasce inclinado a **uma única
-  natureza** (revelada pelo Papel de Indução: Fogo vira cinza, Vento rasga ao
-  meio, Raio enruga, Terra esfarela, Água umedece). Jōnins costumam dominar duas
-  naturezas; dominar **todas as cinco** por treino normal é raríssimo (apenas
-  sete nomes confirmados na wiki por meios normais).
-- **Genjutsu e Ninjutsu Médico:** exigem controle de chakra finíssimo e aptidão
-  rara — até sábios veteranos podem não ter jeito para genjutsu.
-- **Kekkei Genkai (linhagens):** anomalias genéticas herdadas por sangue dentro
-  de clãs fechados (como os olhos do clã Hyūga ou Uchiha, ou o Gelo do clã Yuki).
-  Em tempos de paz, portadores costumam ser temidos, perseguidos ou caçados por
-  quem quer roubar seus olhos. `[adaptação]` **Nunca** entra como escolha comum
-  de criação de personagem; existe como raridade de história ou NPC de clã.
-- **Senjutsu (Modo Sábio):** exige nascer ou desenvolver uma **reserva enorme**
-  antes mesmo de tentar; qualquer shinobi comum que puxe energia natural sem
-  essa base vira pedra. Só é ensinado em santuários isolados e quase inacessíveis.
-- **Oito Portões:** raríssimos usuários na história; abrir o quinto portão ainda
-  jovem é tido como impossível apenas com esforço comum, e o oitavo portão cobra
-  a própria vida.
-- **Feras seladas (`Jinchūriki`):** raridade extrema de guerra no Novo Mundo;
-  quase ninguém sobrevive ao peso da fera dentro do próprio corpo.
+- **Ninjutsu Elemental (`Força da Natureza`):** segue o ciclo elemental contra outros jutsus e Logias (**Fogo > Vento > Raio > Terra > Água > Fogo**), embora técnica de grau muito superior vença a desvantagem. **Não toca maldições** (Energia Amaldiçoada) nem entidades puramente amaldiçoadas sem selamento `[adaptação]`.
+- **Fūinjutsu (`Anulação nomeada` `[adaptação]`):** **sela a reserva de chakra** de outros shinobis, tranca relíquias e **contém maldições** em barreiras ou recipientes. Exige preparo, fórmula traçada e contato; pode ser desfeito por contra-selo (`Kai`). Não desliga Haki puro nem Fator Mutante.
+- **Genjutsu (`Ilusão / Mente` `[adaptação]`):** desorienta sentidos (som alcança à distância), mas quebra com dor real, aliado interrompendo o fluxo, névoa/vento ou resistência mental/espiritual alta (Haki de Observação firme, Reiatsu, telepatia).
+- **Taijutsu e Oito Portões (`Físico / Vital` `[adaptação]`):** quebra defesas materiais e pressiona até usuários de Haki por força bruta, mas **não toca Logias intangíveis nem maldições** sem arma consagrada ou apoio espiritual.
+- **Senjutsu (`Natureza + Vital` `[adaptação]`):** atravessa defesas que anulam ninjutsu comum; contra maldições, ainda depende de selamento ou aliado de Espírito.
+- **Outras anulações `[adaptação]`:** **água do mar e Kairouseki não desligam chakra** (shinobis correm sobre o mar); **Anti-Magia** corta apenas Mana, não chakra.
 
----
+## Personagens — North Blue e Grand Line
+Alinhado a [`personagens-das-obras.md`](../../personagens-das-obras.md#22-naruto-clãs-de-selos--névoa-costeira) (fora da região-base, só por boato ou evento raro):
 
-## 5. Quem afeta quem
-
-A interação com as outras 11 culturas segue a **natureza da energia** definida no
-[guia das 12 culturas](../../doze-universos-e-tripulacao.md#3-quem-afeta-quem-naturezas-de-energia)
-`[adaptação]`, somada às regras da Narutopedia.
-
-| Ramo desta cultura | Natureza `[adaptação]` | O que afeta / vence | O que ignora ou tem dificuldade | Por quê |
-|---|---|---|---|---|
-| **Ninjutsu Elemental (Fogo, Vento, Raio, Terra, Água)** | **Força da Natureza** | Segue o **ciclo elemental** contra outros jutsus e elementos naturais (incluindo Logias): **Fogo > Vento > Raio > Terra > Água > Fogo** (embora técnica de grau muito superior possa vencer desvantagem de elemento). Eficaz contra matéria, aço e corpos físicos. | **Não toca maldições** (Energia Amaldiçoada) nem entidades puramente amaldiçoadas sem selamento `[adaptação]`. Logias intangíveis resistem a elementos que não sejam sua fraqueza natural. | É elemento moldado por técnica, não força pura de espírito; maldição só responde a espírito, vital, arcano ou outra maldição. |
-| **Fūinjutsu (Selo Shinobi)** | **Anulação nomeada** `[adaptação]` | **Sela a reserva de chakra** de outros shinobis, tranca objetos/pergaminhos e **contém maldições** (selando-as em barreiras ou recipientes) `[adaptação]`. | Exige preparo, fórmula traçada e contato (ou área de barreira); pode ser desfeito por contra-selo (`Kai`). Não desliga Fator Mutante (biológico) nem Haki puro. | O selamento amarra fluxos e entidades por fórmula espiritual-técnica, mas não causa dano direto sem preparo. |
-| **Genjutsu (Liberação Yin)** | **Ilusão / Espírito-Mente** `[adaptação]` | Desorienta sentidos e quebra ritmo de combate contra alvos desatentos; som alcança à distância. | Pode ser quebrado por dor real, aliado interrompendo o fluxo, obstrução do sentido usado (névoa/vento) ou resistência mental/espiritual alta (Haki de Observação firme, Reiatsu, telepatia desperta) `[adaptação]`. Não fere fisicamente por si só (salvo linhagens raríssimas). | Age sobre a percepção e os nervos, não sobre o corpo material. |
-| **Taijutsu e Oito Portões** | **Físico / Vital** `[adaptação]` | Impacto corporal avassalador capaz de quebrar defesas materiais, barreiras físicas e até pressionar usuários de Haki por força bruta pura. | **Não toca o imaterial** (Logias intangíveis ou maldições) sem arma consagrada ou apoio espiritual `[adaptação]`. | É músculo, velocidade e ar comprimido, sem revestimento espiritual. |
-| **Senjutsu (Modo Sábio)** | **Natureza + Vital** `[adaptação]` | Amplifica drasticamente força, sentidos (percepção de chakra ao redor) e resistência; na wiki, atravessa defesas que anulam ninjutsu comum. | `[adaptação]` Mesmo amplificado, continua ligado à energia natural; para conter ou ferir maldições com segurança, ainda depende de selamento (`Fūinjutsu`) ou aliado de Espírito. | Soma energia externa do ambiente ao vigor interno, mas não vira Haki nem Reiatsu. |
-
-### Interação com anulações de outras culturas `[adaptação]`
-- **Água do mar e Kairouseki:** **não** desligam chakra. Shinobis treinados correm
-  sobre o oceano com o Passo nas Águas, o que transforma abordagens em mar aberto
-  no ponto forte dos clãs costeiros.
-- **Anti-Magia (Grimórios):** corta apenas feitiços de Mana; **não** corta chakra.
-- **Voto quebrado / Zetsu:** regras próprias de Jujutsu e Nen; não afetam chakra.
-
----
-
-## 6. Personagens das obras e regiões no mapa
-
-Catálogo alinhado integralmente a
-[`personagens-das-obras.md`](../../personagens-das-obras.md#22-naruto-clãs-de-selos--névoa-costeira)
-(fora da região-base, só aparecem como boato ou evento raro com motivo próprio).
-
-| Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel neste mundo |
+| Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
 | Konohamaru Sarutobi | Combatente/Lutador | Chakra (est. 1) | E | North Blue | Aprendiz barulhento de uma vila de selos. |
 | Iruka Umino | Especialista/Professor | Chakra (est. 2) | D | North Blue | Professor de academia que protege os órfãos da vila. |
@@ -176,6 +92,12 @@ Catálogo alinhado integralmente a
 | Kakashi Hatake | Capitão/Estrategista | Chakra (est. 4, raio) | S | Grand Line | Mestre de equipe que copia técnicas alheias. |
 | Might Guy | Combatente/Lutador | Chakra (est. 4) | S | Grand Line | Lutador de corpo puro, rival eterno de Kakashi. |
 | Gaara | Capitão/Combatente | Chakra (est. 4, areia) | S | Grand Line | Líder de uma ilha de deserto que controla a areia. |
+
+## Personagens — Novo Mundo
+Figuras de topo dos clãs de selos, restritas ao Novo Mundo (fora dele, apenas por evento raro com motivo próprio):
+
+| Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
+|---|---|---|---|---|---|
 | Kisame Hoshigaki | Combatente/Espadachim | Chakra (est. 4, água) | S | Novo Mundo | Espadachim de espada que devora chakra. |
 | Jiraiya | Especialista/Espião | Chakra (est. 5, sábio) | SS | Novo Mundo | Sábio errante que espiona organizações e escreve livros. |
 | Orochimaru | Especialista/Cientista | Chakra (est. 5) | SS | Novo Mundo | Cientista renegado que busca imortalidade. |
@@ -183,13 +105,8 @@ Catálogo alinhado integralmente a
 | Sasuke Uchiha | Combatente/Espadachim | Chakra (est. 5, fogo e raio) | SS | Novo Mundo | Vingador solitário com olhos de clã. |
 | Naruto Uzumaki | Capitão/Lutador | Chakra (est. 5, sábio) | SSS | Novo Mundo | Herói de uma vila com uma fera selada dentro de si. |
 
----
-
-## 7. Fontes
-
-Páginas oficiais da Narutopedia consultadas para este códex (textos escritos em
-paráfrase própria, sem copiar trechos das obras):
-
+## Fontes
+Textos em paráfrase própria, baseados nas páginas oficiais da Narutopedia:
 - Narutopedia — [Chakra](https://naruto.fandom.com/wiki/Chakra)
 - Narutopedia — [Nature Transformation](https://naruto.fandom.com/wiki/Nature_Transformation)
 - Narutopedia — [Shape Transformation](https://naruto.fandom.com/wiki/Shape_Transformation)
