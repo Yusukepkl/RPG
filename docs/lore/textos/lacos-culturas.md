@@ -350,7 +350,7 @@
 
 ## Guildas de Caçadores × Oficinas da Troca
 **Tom:** comércio
-**Motivo:** Caçadores que perdem membros em missões viram fregueses fixos das oficinas de próteses do South Blue.
+**Motivo:** Caçadores que perdem membros em contratos viram fregueses fixos das oficinas de próteses do South Blue.
 **Troca:** Guildas trazem ligas raras e pedras de leilão; oficinas fornecem próteses leves, balanças de precisão e engrenagens.
 **Pelas costas:** "Oficina do sul cobra cada parafuso separado, mas o braço aguenta puxar âncora."
 **Cena de porto:** No Porto das Próteses de Latão, uma lapidadora da Cruz de Sal troca pó abrasivo fino por duas limas de precisão.
@@ -396,3 +396,80 @@
 **Troca:** Serras compram redes, peixe fresco e botes leves; atóis compram pêssego seco, sachês de glicínia e antídotos.
 **Pelas costas:** "Gente das serras tranca tudo cedo demais, mas divide o último pão com quem bate na porta de dia."
 **Cena de porto:** Na Serra da Névoa de Glicínia, uma jardineira troca mudas roxas por um rolo de linha resistente trazido do Atol da Maré Rasa.
+
+## Serras da Respiração × Portos de Detetives
+**Tom:** respeito
+**Motivo:** Vigias do Gasômetro e caçadores noturnos das serras entendem o mesmo turno: manter a luz acesa até o amanhecer.
+**Troca:** Serras compram pavios duplos, capas enceradas e café torrado; portos compram óleo solar e antídotos de fumaça.
+**Pelas costas:** "Acendedor de poste do West Blue enfrenta a noite sem espada e sem reclamar do salário."
+**Cena de porto:** Na Ilha do Farol de Sal e Cera, um barqueiro de braseiro solar divide café preto quente com o piloto do farol antes da névoa subir.
+
+## Ilhas-Templo de Ki × Fortalezas do Ferro Negro
+**Tom:** desconfiança
+**Motivo:** Mercenários das fortalezas veem os torneios como teatro caro, e mestres de templo rejeitam lutadores pagos só por saque.
+**Troca:** Templos compram correntes grossas para o Mirante e carne defumada; fortalezas compram cápsulas de carga e bálsamo.
+**Pelas costas:** "Mercenário do norte só luta por prata e ainda chama treino honesto de brincadeira."
+**Cena de porto:** Na Cratera do Punho do Céu, uma costureira de quimonos reforça o casaco de um veterano do norte que torce o nariz para a poeira vermelha.
+
+## Ilhas-Templo de Ki × Oficinas da Troca
+**Tom:** aliança
+**Motivo:** Consertadoras de cápsulas do East Blue e torneiros de próteses do South Blue trocam molas finas, óleos e ferramentas há gerações.
+**Troca:** Templos compram molas de aço, engrenagens e balanças; oficinas compram seda celeste e cápsulas para transporte leve.
+**Pelas costas:** "Pessoal das oficinas passa o dia curvado na bancada e precisa aprender a esticar a coluna."
+**Cena de porto:** Na Ilhota do Casco de Tartaruga, uma consertadora de cápsulas testa um lote de molas trazido por uma barqueira do Porto das Próteses.
+
+## Ilhas-Templo de Ki × Atóis dos Despertos
+**Tom:** aliança
+**Motivo:** Vizinhos no East Blue e no Novo Mundo, jovens dos atóis treinam nos tablados abertos do Sino Dourado sem ninguém cobrar registro.
+**Troca:** Templos compram peixe fresco, redes e barcos sem metal; atóis compram arroz farto, cápsulas usadas e seda celeste.
+**Pelas costas:** "No Sino Dourado ninguém pergunta o que você tem no sangue — só se aguenta ficar de pé no tablado."
+**Cena de porto:** No Porto do Sino Dourado, um ajudante de água entrega um cantil gelado a um menino do Atol da Maré Rasa assistindo ao treino.
+
+## Ilhas-Templo de Ki × Portos de Detetives
+**Tom:** comércio
+**Motivo:** Jornais do West Blue cobrem os torneios do Sino Dourado e cafeterias financiam viagens de apostas e espetáculos.
+**Troca:** Templos compram tinta de impressão, apitos de juiz e café forte; portos compram cápsulas de carga e espetinhos temperados.
+**Pelas costas:** "Repórter do Porto de Cobre sempre tenta inventar escândalo onde só houve soco bem dado."
+**Cena de porto:** Na Ilha do Gasômetro, um engraxate vende edições extras sobre a final do torneio para marujos recém-chegados do leste.
+
+## Fortalezas do Ferro Negro × Oficinas da Troca
+**Tom:** comércio
+**Motivo:** Soldados mutilados do North Blue são clientes certos das próteses do South Blue, pagando em minério de ferro bruto.
+**Troca:** Fortalezas compram próteses resistentes ao frio, óleo anticongelante e engrenagens de guincho; oficinas compram barras de ferro.
+**Pelas costas:** "Alquimista do Estado acha que manda na guerra até passar uma semana sem carne seca no gelo."
+**Cena de porto:** No Porto das Próteses de Latão, um veterano do Falcão de Gelo testa um braço mecânico novo levantando um saco de sal grosso.
+
+## Fortalezas do Ferro Negro × Atóis dos Despertos
+**Tom:** rixa
+**Motivo:** Tropas mercenárias pagas por barões já caçaram jovens despertos por recompensa, e o magnetismo do Ferro Vivo inutiliza armaduras pesadas.
+**Troca:** Apenas trocas raras de madeira dura por sal grosso em cais neutros, sempre sem falar nomes.
+**Pelas costas:** "Mercenário de armadura inteira vira lata amassada no primeiro passo dentro do Atol do Ferro Vivo."
+**Cena de porto:** Na Baía das Espadas Enterradas, um barqueiro de atol descarrega madeira longe das tendas mercenárias e parte antes do anoitecer.
+
+## Fortalezas do Ferro Negro × Portos de Detetives
+**Tom:** desconfiança
+**Motivo:** Cartéis do West Blue contratam desertores das fortalezas como capangas, deixando a guarda urbana e os vigias sempre de pé atrás.
+**Troca:** Fortalezas compram capas enceradas, lampiões e pólvora segurada; portos compram correntes de doca e carne salgada.
+**Pelas costas:** "Vigília de cidade acha que conhece violência porque brigou em beco com capanga de clube."
+**Cena de porto:** No Porto de Cobre, uma barqueira de ferro paga seguro de carga enquanto a arquivista confere se há armas fora da lista.
+
+## Oficinas da Troca × Atóis dos Despertos
+**Tom:** desconfiança
+**Motivo:** Enquanto alquimistas livres do Oásis ajudam refúgios com cisternas, o registro forçado da Divisão do Estado assusta os moradores dos atóis.
+**Troca:** Oficinas livres fornecem gesso, ferramentas sem ferro e livros de química; atóis fornecem resina, algas e peixe seco.
+**Pelas costas:** "Alquimista com patente estatal carimba gente do mesmo jeito que carimba chapa de latão."
+**Cena de porto:** No Oásis de Marfim, um zelador de cisterna troca cimento fino por máscaras de mergulho trazidas da Fenda Azul.
+
+## Oficinas da Troca × Portos de Detetives
+**Tom:** comércio
+**Motivo:** Dividem rotas entre South Blue e West Blue: válvulas de vapor, relógios e fechaduras ligam as oficinas diretamente às cidades de neblina.
+**Troca:** Oficinas vendem limas de aço, engrenagens e chaves de registro; portos vendem lona encerada, café e contratos de seguro.
+**Pelas costas:** "Chaveiro da Baía da Gárgula abre em dois segundos o cadeado que levou uma semana para fundir no sul."
+**Cena de porto:** Na Baía da Gárgula, uma aprendiz de chaveira compra limas finas direto da mala de uma barqueira do Porto das Próteses.
+
+## Atóis dos Despertos × Portos de Detetives
+**Tom:** aliança
+**Motivo:** Vigias honestos do West Blue e barqueiras de abrigo trocam avisos contra caçadores e rotas de fuga sob a neblina.
+**Troca:** Atóis fornecem barcos silenciosos de madeira pura e peixe fresco; portos fornecem capas de chuva, livros usados e jornais.
+**Pelas costas:** "No Porto de Cobre tem cartel demais, mas quando um vigia honesto estende a mão, não solta."
+**Cena de porto:** No Porto de Cobre, uma barqueira de neblina passa um maço de jornais e um aviso de patrulha para uma prima vinda do Refúgio de Raiz-Dura.
