@@ -1,0 +1,413 @@
+// === UVP MODULE 14: IMAGENS (acervo, aparelho e servidor) ===
+// As telas põem etiquetas <img data-ilu> com a silhueta (módulo 07). Aqui a silhueta vira imagem, nesta ordem:
+// acervo do repositório, imagem já guardada neste aparelho, desenho novo no servidor (/api/ilustracao).
+// A imagem só ilustra: nada aqui escreve na partida, e as imagens ficam num banco à parte do save.
+(function initUvpIllustrations() {
+  'use strict';
+  if (typeof window === 'undefined') return;
+
+  const DB_NAME = 'uma-vida-de-pirata-imagens';
+  const DB_STORE = 'imagens';
+  /** Cerca de 15 MB no aparelho. Passou disso, sai a que está há mais tempo sem aparecer. */
+  const DB_MAX = 400;
+  const SIZE = Object.freeze({ pessoa: [512, 512], item: [512, 512], ilha: [1024, 576] });
+  const BUSY_WAIT_MS = 6000;
+  const BUSY_TRIES = 5;
+
+  // ---------- A ficha visual: o que o jogo sabe vira o que se vê (guia, seção 2) ----------
+
+  /** Um detalhe de roupa ou ferramenta por cultura, nunca uma fantasia inteira. */
+  const CULTURE_LOOK = Object.freeze({
+    'Corsários': ['lenço de marinheiro e cinto de fivela larga', 'cais de madeira, tavernas e mastros'],
+    'Clãs de Selos': ['tiras de papel com pinceladas presas à cintura', 'telhados curvos, portões de madeira e bandeiras de clã'],
+    'Conventos de Barreiras': ['casaco escuro de gola alta com botões de latão', 'convento de pedra com lanternas de papel'],
+    'Reinos de Grimórios': ['livro grosso de capa gasta preso ao cinto', 'torres de castelo e muralhas claras'],
+    'Dojôs da Lâmina Espiritual': ['quimono simples com faixa escura', 'dojô de madeira escura com pátio de areia'],
+    'Guildas de Caçadores': ['crachá de latão e mochila de viagem', 'sede de guilda com quadro de avisos e mercado cheio'],
+    'Serras da Respiração': ['manto curto de estampa geométrica', 'serra coberta de glicínias e casas de carvoeiro'],
+    'Ilhas-Templo de Ki': ['faixas de treino nos punhos', 'templo no alto de um pico de pedra'],
+    'Fortalezas do Ferro Negro': ['ombreira de ferro escuro amassada', 'fortaleza de ferro negro sobre rocha'],
+    'Oficinas da Troca': ['luvas de couro e avental com manchas de metal', 'oficinas de tijolo com chaminés e tubos de cobre'],
+    'Atóis dos Despertos': ['jaqueta remendada de cor viva', 'atol com casas coloridas e cúpulas de vidro'],
+    'Portos de Detetives': ['sobretudo comprido e chapéu de aba', 'porto de neblina com lampiões e prédios altos']
+  });
+
+  /** Luz, clima e fundo de cada região. */
+  const SEA_LOOK = Object.freeze({
+    'East Blue': 'manhã clara de mar calmo',
+    'West Blue': 'fim de tarde dourado com fumaça de porto',
+    'North Blue': 'céu cinza de inverno com neve fina',
+    'South Blue': 'sol forte e água verde-clara',
+    'Grand Line': 'céu carregado com nuvens de formas estranhas',
+    'Novo Mundo': 'tempestade ao longe e mar vermelho de pôr do sol',
+    'Ilha dos Homens-Peixe': 'fundo do mar, com bolhas e luz azul filtrada',
+    'Ilhas do Céu': 'mar de nuvens brancas sob céu muito azul',
+    'Portal do Inferno': 'penumbra com névoa cor de brasa',
+    'Inferno': 'escuridão com brilho de lava'
+  });
+
+  const CLASS_LOOK = Object.freeze({
+    capitao: 'postura de quem comanda, casaco comprido sobre os ombros', combatente: 'corpo treinado e postura de luta',
+    artilheiro: 'mãos sujas de pólvora e pavio no cinto', navegador: 'bússola na mão e mapa enrolado debaixo do braço',
+    inventor: 'óculos de proteção na testa e chave de boca na mão', carpinteiro: 'martelo no cinto e serragem na roupa',
+    cozinheiro: 'avental, mangas dobradas e concha na mão', medico: 'bolsa de remédios a tiracolo',
+    timoneiro: 'mãos calejadas de corda e roda de leme atrás', vigia: 'luneta na mão e olhos semicerrados',
+    musico: 'instrumento de corda nas costas', especialista: 'bolsos cheios de anotações e olhar de quem investiga'
+  });
+
+  /** Onde cada ofício vive. Quem não tem lugar próprio aparece na rua ou no convés da própria cultura. */
+  const CLASS_PLACE = Object.freeze({
+    capitao: 'convés de navio', artilheiro: 'convés de canhões', navegador: 'mesa cheia de cartas náuticas', inventor: 'oficina bagunçada',
+    carpinteiro: 'estaleiro com casco em obra', cozinheiro: 'cozinha com panelas no fogo', medico: 'botica com prateleiras de frascos',
+    timoneiro: 'popa de navio', vigia: 'cesto da gávea', musico: 'palco de taverna', especialista: 'sala de estudo com pilhas de papel'
+  });
+
+  const SUBCLASS_LOOK = Object.freeze({
+    'Espadachim': 'espada embainhada na cintura', 'Atirador': 'mosquete apoiado no ombro', 'Arqueiro': 'arco nas costas',
+    'Lutador': 'punhos enfaixados', 'Brutamontes': 'corpo enorme e clava apoiada no chão', 'Duelista': 'florete na mão e pose elegante',
+    'Arcano': 'luz fraca em volta das mãos'
+  });
+
+  /** O gênio da pessoa (o mesmo que decide o que ela faz a bordo) vira rosto e pose. */
+  const TEMPER_LOOK = Object.freeze({
+    prudente: 'olhar atento, braços cruzados', impulsivo: 'corpo inclinado para a frente, sorriso de quem já decidiu',
+    generoso: 'sorriso aberto, mão estendida', orgulhoso: 'queixo erguido, mão na cintura',
+    curioso: 'olhos bem abertos, cabeça inclinada', leal: 'olhar firme e calmo, mão no peito',
+    reservado: 'meio de lado, expressão fechada', brincalhao: 'riso torto e uma sobrancelha erguida'
+  });
+
+  // Traços de quem é gerado pelo jogo: a identidade escolhe sempre os mesmos.
+  const TRAITS = Object.freeze([
+    ['pele clara com sardas', 'pele parda', 'pele negra', 'pele morena de sol', 'pele oliva', 'pele negra clara'],
+    ['cabelo curto e espetado', 'cabelo comprido preso em rabo', 'cabelo crespo volumoso', 'tranças finas', 'cabelo ondulado na altura do ombro', 'cabelo raspado dos lados'],
+    ['preto', 'castanho', 'ruivo', 'loiro queimado de sol', 'azul-escuro', 'verde-musgo'],
+    ['rosto redondo', 'rosto fino e comprido', 'queixo largo', 'nariz grande e marcante', 'maçãs do rosto altas'],
+    ['uma cicatriz na sobrancelha', 'um brinco de argola', 'um dente de ouro', 'uma pinta no queixo', 'uma tatuagem de âncora no braço', 'nenhum enfeite']
+  ]);
+
+  const SLOT_LOOK = Object.freeze({ arma: 'arma', defesa: 'peça de proteção', acessorio: 'acessório', consumivel: 'frasco ou mantimento' });
+
+  const normal = (t) => String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+  const lookOf = (table, text) => table[Object.keys(table).find(k => String(text || '').startsWith(k))] || null;
+  const sentence = (parts) => parts.filter(Boolean).join(', ') + '.';
+
+  /** Tira nome próprio, obra e o que está entre parênteses: o pedido leva só o que se vê. */
+  function withoutNames(text, name) {
+    const words = String(name || '').split(/\s+/).filter(w => w.length > 2 && /^\p{Lu}/u.test(w));
+    return words.reduce((t, w) => t.split(w).join(''), String(text || '').replace(/\s*\([^)]*\)/g, '')).replace(/\s+/g, ' ').replace(/^[\s,.:;]+/, '').trim();
+  }
+
+  function personAppearance(subject) {
+    const p = subject.data;
+    const age = Number(p.age) || 0;
+    const who = p.gender === 'f' ? 'mulher' : p.gender === 'm' ? 'homem' : 'pessoa';
+    const group = { crianca: 'criança', idoso: 'pessoa idosa' }[p.ageGroup];
+    const body = (group || who) + (age ? ` de ${age} anos` : '');
+    const sea = SEA_LOOK[p.sea] || SEA_LOOK[p.regionBase] || SEA_LOOK[state.currentIsland && state.currentIsland.sea] || SEA_LOOK['East Blue'];
+    const place = CLASS_PLACE[p.classId] || (lookOf(CULTURE_LOOK, p.culture) || [])[1] || (p.isCaptain ? CLASS_PLACE.capitao : 'rua de vila de pescadores');
+    const scene = ` Fundo: ${place}, ${sea}.`;
+    if (p.isCaptain) {
+      return sentence([body, withoutNames(p.description, subject.name).replace(/\.$/, ''), CLASS_LOOK[p.classId], SUBCLASS_LOOK[p.subclass], 'postura de quem comanda um navio']) + scene;
+    }
+    const culture = lookOf(CULTURE_LOOK, p.culture);
+    const known = p.origin === 'Canônico' || p.origin === 'Original';
+    // Quem já tem história escrita não ganha cabelo nem marca inventados: vale o que o banco diz.
+    const own = known
+      ? [p.bodyNote, withoutNames(p.role, subject.name).replace(/\.$/, '')]
+      : TRAITS.map((list, i) => (i === 2 ? 'cor do cabelo: ' : '') + list[parseInt(illustrationHash(subject.key + '|' + i), 36) % list.length]);
+    const temper = TEMPER_LOOK[crewTemperament(p).id];
+    const work = p.profession ? 'roupa de trabalho de ' + p.profession : CLASS_LOOK[p.classId] || (p.role ? 'roupa de ' + normal(withoutNames(p.role, subject.name)) : '');
+    return sentence([body, ...own, known ? CLASS_LOOK[p.classId] : work, SUBCLASS_LOOK[p.subclass], culture && culture[0], temper]) + scene;
+  }
+
+  function islandAppearance(subject) {
+    const m = subject.data;
+    const culture = lookOf(CULTURE_LOOK, m.culture);
+    // A primeira frase do registro da ilha descreve o relevo; o resto é história e não se desenha.
+    const land = withoutNames(String(m.background || '').split(/(?<=\.)\s/)[0], subject.name).replace(/^(é|está)\s/i, '').replace(/\.$/, '');
+    const type = { marinha: 'posto naval com torre branca', qg_marinha: 'grande quartel naval branco sobre o porto', sem_lei: 'porto improvisado de tábuas e lona', hostil: 'costa vigiada com paliçadas', aliada: 'porto acolhedor com bandeirolas', qg_faccao: 'casarão fortificado no alto' }[m.islandType];
+    return sentence(['Ilha', land && ('com relevo assim: ' + land), type, culture && culture[1]]) + ` Céu e luz: ${SEA_LOOK[m.sea] || SEA_LOOK['East Blue']}.`;
+  }
+
+  function itemAppearance(subject) {
+    const it = subject.data;
+    const sys = POWER_SYSTEMS_12.find(x => x.id === it.system);
+    // O catálogo de poderes diz a obra; a cultura correspondente tem a mesma obra entre parênteses.
+    const culture = sys ? lookOf(CULTURE_LOOK, CULTURES.find(c => c.includes('(' + sys.universe.split(' ')[0]))) : null;
+    const fruit = subject.mark === 'fruta' ? 'fruta estranha coberta de espirais, com cabo torcido' : '';
+    return sentence([fruit || subject.name, !fruit && (SLOT_LOOK[it.slot] || normal(it.kind)), withoutNames(it.bg, it.owner).replace(/\.$/, ''), culture && ('com feitio de quem usa ' + culture[0])]);
+  }
+
+  /** A ficha que vai ao servidor. O nome próprio só entra na identidade, que o servidor não repassa. */
+  function fichaOf(subject) {
+    const kept = acervo.get(subject.kind + ':' + normal(subject.name));
+    const written = kept && kept.appearance;
+    const appearance = written || (subject.kind === 'pessoa' ? personAppearance(subject) : subject.kind === 'ilha' ? islandAppearance(subject) : itemAppearance(subject));
+    const p = subject.data;
+    return {
+      kind: subject.kind, key: subject.key, appearance: appearance.charAt(0).toUpperCase() + appearance.slice(1, 700),
+      minor: subject.kind === 'pessoa' && ((Number(p.age) > 0 && Number(p.age) < 18) || p.ageGroup === 'crianca')
+    };
+  }
+
+  // ---------- Acervo do repositório ----------
+
+  /** "tipo:nome" → {src, appearance}. Vazio até a lista chegar, ou para sempre se não houver lista. */
+  const acervo = new Map();
+  let acervoReady = null;
+
+  function loadAcervo() {
+    if (!acervoReady) {
+      acervoReady = fetch('/assets/img/indice.json')
+        .then(r => (r.ok && /json/.test(r.headers.get('content-type') || '') ? r.json() : []))
+        .then(list => list.forEach(e => acervo.set(e.kind + ':' + normal(e.name), e)))
+        .catch(err => window.UVP.diag.log('imagens:acervo', err));
+    }
+    return acervoReady;
+  }
+
+  // ---------- Imagens guardadas neste aparelho ----------
+
+  let dbReady = null;
+
+  /** O banco das imagens, ou null quando o navegador não deixa guardar (a imagem vale só nesta visita). */
+  function openDb() {
+    if (!dbReady) {
+      dbReady = new Promise(resolve => {
+        const fail = (err) => { window.UVP.diag.log('imagens:banco', err); resolve(null); };
+        try {
+          const req = indexedDB.open(DB_NAME, 1);
+          req.onupgradeneeded = () => req.result.createObjectStore(DB_STORE, { keyPath: 'key' }).createIndex('seenAt', 'seenAt');
+          req.onsuccess = () => resolve(req.result);
+          req.onerror = () => fail(req.error);
+        } catch (err) { fail(err); }
+      });
+    }
+    return dbReady;
+  }
+
+  async function withStore(work) {
+    const db = await openDb();
+    if (!db) return null;
+    return new Promise(resolve => {
+      const tx = db.transaction(DB_STORE, 'readwrite');
+      const out = work(tx.objectStore(DB_STORE));
+      tx.oncomplete = () => resolve(out && 'result' in out ? out.result || null : null);
+      tx.onabort = tx.onerror = () => { window.UVP.diag.log('imagens:banco', tx.error); resolve(null); };
+    });
+  }
+
+  const readKept = (key) => withStore(store => {
+    const req = store.get(key);
+    req.onsuccess = () => { if (req.result) store.put(Object.assign(req.result, { seenAt: Date.now() })); };
+    return req;
+  });
+
+  const keep = (row) => withStore(store => {
+    store.put(Object.assign({ seenAt: Date.now() }, row));
+    const count = store.count();
+    count.onsuccess = () => {
+      let extra = count.result - DB_MAX;
+      if (extra <= 0) return;
+      store.index('seenAt').openCursor().onsuccess = (ev) => {
+        const cur = ev.target.result;
+        if (cur && extra-- > 0) { cur.delete(); cur.continue(); }
+      };
+    };
+  });
+
+  /** Reduz ao tamanho da tela: a imagem do servidor tem 1K e pesaria dez vezes mais no aparelho. */
+  async function shrink(blob, kind) {
+    const [w, h] = SIZE[kind];
+    const bmp = await createImageBitmap(blob);
+    const canvas = Object.assign(document.createElement('canvas'), { width: w, height: h });
+    const scale = Math.max(w / bmp.width, h / bmp.height);
+    canvas.getContext('2d').drawImage(bmp, (w - bmp.width * scale) / 2, (h - bmp.height * scale) / 2, bmp.width * scale, bmp.height * scale);
+    const as = (type) => new Promise(resolve => canvas.toBlob(resolve, type, 0.82));
+    const webp = await as('image/webp');
+    // Navegador que não grava WebP devolve PNG, bem mais pesado.
+    return webp && webp.type === 'image/webp' ? webp : as('image/jpeg');
+  }
+
+  // ---------- Estado de cada imagem nesta visita ----------
+
+  /** Identidade → {src, variant, from, state}. state: 'procurando' | 'pronta' | 'faltando' | 'fila' | 'desenhando' | 'recusada' | 'falhou'. */
+  const images = new Map();
+  const queue = [];
+  let working = false;
+  /** Resposta do servidor: null antes de perguntar. */
+  let server = null;
+  let openKey = '';
+
+  const readySrc = (key) => (images.get(key) || {}).src || '';
+  const each = (key, fn) => document.querySelectorAll(`img[data-ilu="${CSS.escape(key)}"]`).forEach(fn);
+
+  function setImage(key, patch) {
+    const now = Object.assign(images.get(key) || { src: '', variant: 0, from: '' }, patch);
+    images.set(key, now);
+    each(key, img => {
+      if (now.src && img.getAttribute('src') !== now.src) img.src = now.src;
+      img.classList.toggle('ilu-desenhando', now.state === 'desenhando' || now.state === 'fila');
+    });
+    if (openKey === key) paintViewer();
+  }
+
+  async function askServer() {
+    if (!server) {
+      server = await fetch('/api/ilustracao/status')
+        .then(r => (r.ok ? r.json() : { available: false }))
+        .catch(() => ({ available: false }));
+    }
+    return server;
+  }
+
+  /** Procura no acervo e no aparelho. Só depois disso se sabe se falta desenhar. */
+  async function look(subject) {
+    const { key } = subject;
+    if (images.has(key)) return images.get(key);
+    setImage(key, { state: 'procurando' });
+    await loadAcervo();
+    const kept = acervo.get(subject.kind + ':' + normal(subject.name));
+    if (kept && kept.src) setImage(key, { state: 'pronta', src: kept.src, from: 'acervo' });
+    else {
+      const row = await readKept(key);
+      if (row && row.blob) setImage(key, { state: 'pronta', src: URL.createObjectURL(row.blob), variant: row.variant, from: 'aparelho' });
+      else setImage(key, { state: 'faltando' });
+    }
+    return images.get(key);
+  }
+
+  function enqueue(subject, variant) {
+    if (queue.some(q => q.subject.key === subject.key)) return;
+    queue.push({ subject, variant });
+    setImage(subject.key, { state: 'fila' });
+    void work();
+  }
+
+  async function work() {
+    if (working) return;
+    working = true;
+    while (queue.length) {
+      const job = queue.shift();
+      await draw(job.subject, job.variant);
+    }
+    working = false;
+  }
+
+  async function draw(subject, variant) {
+    const { key } = subject;
+    const before = images.get(key);
+    const back = (state) => setImage(key, { state: before.src ? 'pronta' : state });
+    setImage(key, { state: 'desenhando' });
+    try {
+      let resp;
+      for (let i = 0; i < BUSY_TRIES; i++) {
+        resp = await fetch('/api/ilustracao', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...fichaOf(subject), variant }) });
+        if (resp.status !== 503) break;
+        await new Promise(r => setTimeout(r, BUSY_WAIT_MS));
+      }
+      if (resp.ok) {
+        const blob = await shrink(await resp.blob(), subject.kind);
+        if (server.remaining !== null && resp.headers.get('X-Ilustracao-Guardada') === 'nao') server.remaining = Math.max(0, server.remaining - 1);
+        setImage(key, { state: 'pronta', src: URL.createObjectURL(blob), variant, from: 'aparelho' });
+        await keep({ key, blob, variant });
+        return;
+      }
+      if (resp.status === 429) {
+        // Acabou a cota do dia: o resto da fila volta para a silhueta e o aviso sai uma vez.
+        const first = server.remaining !== 0;
+        server.remaining = 0;
+        back('faltando');
+        queue.splice(0).forEach(q => setImage(q.subject.key, { state: images.get(q.subject.key).src ? 'pronta' : 'faltando' }));
+        if (first) showToast('As imagens novas de hoje acabaram. Amanhã tem mais.', 'warn');
+        return;
+      }
+      back(resp.status === 422 ? 'recusada' : 'falhou');
+    } catch (err) {
+      window.UVP.diag.log('imagens:desenho', err);
+      back('falhou');
+    }
+  }
+
+  // ---------- O que está na tela ----------
+
+  const canDraw = () => Boolean(server && server.available && server.remaining !== 0);
+
+  /** Chamado quando a etiqueta entra na área visível: procura e, se puder, desenha. */
+  async function onVisible(key) {
+    const subject = ILLUSTRATION_SUBJECTS.get(key);
+    if (!subject || subject.rumor) return;
+    await look(subject);
+    if (!subject.auto || window.UVP_STORE.loadPrefs().images !== 'auto') return;
+    await askServer();
+    if (images.get(key).state === 'faltando' && canDraw()) enqueue(subject, 0);
+  }
+
+  function watchScreen() {
+    const seen = new IntersectionObserver(entries => entries.forEach(e => {
+      if (!e.isIntersecting) return;
+      seen.unobserve(e.target);
+      void onVisible(e.target.dataset.ilu);
+    }), { rootMargin: '120px' });
+    const scan = (root) => {
+      if (root.nodeType !== 1) return;
+      if (root.matches('img[data-ilu]')) seen.observe(root);
+      root.querySelectorAll('img[data-ilu]').forEach(img => seen.observe(img));
+    };
+    scan(document.body);
+    new MutationObserver(list => list.forEach(m => m.addedNodes.forEach(scan))).observe(document.body, { childList: true, subtree: true });
+    document.addEventListener('click', ev => {
+      const opener = ev.target.closest('[data-ilu-abrir]');
+      if (!opener) return;
+      ev.preventDefault();
+      void openViewer(opener.getAttribute('data-ilu-abrir'));
+    });
+  }
+
+  // ---------- A janela da imagem ----------
+
+  const STATE_TEXT = Object.freeze({
+    procurando: 'Procurando a imagem...', fila: 'Na fila para desenhar...', desenhando: 'Desenhando. Leva alguns segundos...',
+    recusada: 'O gerador não quis desenhar esta ficha. Fica a silhueta.', falhou: 'Não deu para desenhar agora. Tente de novo mais tarde.'
+  });
+
+  function paintViewer() {
+    const host = document.getElementById('ilu-janela');
+    const subject = ILLUSTRATION_SUBJECTS.get(openKey);
+    if (!host || !subject) { openKey = ''; return; }
+    const img = images.get(openKey) || { state: 'procurando', src: '', variant: 0 };
+    const busy = img.state === 'fila' || img.state === 'desenhando' || img.state === 'procurando';
+    const never = window.UVP_STORE.loadPrefs().images === 'nunca';
+    let note = STATE_TEXT[img.state] || '';
+    if (subject.rumor) note = 'O capitão só ouviu falar. A imagem aparece depois do encontro.';
+    else if (!busy && !img.src && !note && never) note = 'As imagens novas estão desligadas em Conforto e sistema, na aba Banco.';
+    else if (!busy && !note && server && !server.available && !img.src) note = 'Este jogo está sem servidor de imagens. Fica a silhueta.';
+    else if (!busy && !note && server && server.remaining === 0 && !img.src) note = 'As imagens novas de hoje acabaram. Amanhã tem mais.';
+    const offer = !subject.rumor && !never && !busy && img.from !== 'acervo' && canDraw();
+    const left = offer && server.remaining !== null ? `<span class="text-[11px] text-slate-400">Restam ${server.remaining} hoje.</span>` : '';
+    host.innerHTML = `
+      ${illustrationImg(subject.kind, subject.data, subject.kind === 'ilha' ? 'w-full aspect-video rounded-xl border border-amber-400/45 object-cover' : 'w-full max-w-sm mx-auto aspect-square rounded-xl border border-amber-400/45 object-cover', { alt: subject.name })}
+      <p role="status" class="text-xs text-amber-200">${esc(note)}</p>
+      ${subject.rumor ? '' : `<p class="text-xs text-slate-300 leading-relaxed"><strong class="text-slate-100">O que se vê:</strong> ${esc(fichaOf(subject).appearance)}</p>`}
+      ${offer ? `<div class="flex flex-wrap items-center gap-2"><button type="button" id="ilu-desenhar" class="px-3 py-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs">${img.src ? 'Desenhar de novo' : 'Desenhar agora'}</button>${left}</div>` : ''}`;
+    const go = document.getElementById('ilu-desenhar');
+    if (go) go.onclick = () => enqueue(subject, img.src ? (img.variant || 0) + 1 : img.variant || 0);
+  }
+
+  async function openViewer(key) {
+    const subject = ILLUSTRATION_SUBJECTS.get(key);
+    if (!subject) return;
+    openKey = key;
+    openModal(subject.name, '<div id="ilu-janela" class="space-y-3"></div>');
+    paintViewer();
+    if (subject.rumor) return;
+    await Promise.all([look(subject), askServer()]);
+    paintViewer();
+  }
+
+  window.UVP_ILLUSTRATIONS = Object.freeze({ readySrc, fichaOf });
+
+  window.addEventListener('DOMContentLoaded', () => {
+    if (typeof IntersectionObserver === 'function' && typeof MutationObserver === 'function') watchScreen();
+  });
+})();

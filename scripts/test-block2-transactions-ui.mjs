@@ -548,7 +548,8 @@ try {
     assert.equal(res.recruitedDead, false, 'Candidato morto não pode ser recrutado');
     assert.equal(res.recruitedPoor, false, 'Recrutamento sem berries deve ser bloqueado');
     assert.equal(res.crewCount, 1, 'Duplo clique não pode recrutar 2x');
-    assert.equal(res.berriesAfter, 12000, 'Deve descontar 8.000 berries apenas 1x');
+    // Quem entra pode dar uma gorjeta por conta própria na mesma cena (ato "ouvir boato", sorteado): sobra um pouco menos.
+    assert.ok(res.berriesAfter <= 12000 && res.berriesAfter > 11000, 'Deve descontar 8.000 berries apenas 1x: ' + res.berriesAfter);
     assert.equal(res.agePreserved, true, 'Idade do recrutado deve ser preservada e travada');
     assert.equal(res.hasCause, true);
   });

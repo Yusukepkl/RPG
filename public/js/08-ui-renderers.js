@@ -438,13 +438,24 @@ function renderJogar() {
       </div>
       ${s.readSnapshot ? `<div class="text-[10px] text-slate-400/80 border-t border-slate-800/80 pt-1 flex items-center justify-between"><span>Ecossistema Marítimo: Sincronizado</span><span class="tabular-nums text-slate-500">${s.readSnapshot.factionsCount} facções ativas · ${s.readSnapshot.rumorsCount} rumores em circulação</span></div>` : ''}
     </div>`;
+  // Em mar aberto não há ilha para mostrar: o topo fica com o mar.
+  const sceneIsland = state.meta.mode === 'sea' ? null : curIslandForSea;
+  const cast = sceneIllustrationCast(s);
+  const castStrip = sceneIsland || cast.length ? `
+          <div id="cena-imagens" class="pt-3 border-t border-slate-800 space-y-1.5">
+            <h2 class="text-xs font-bold uppercase tracking-wider text-amber-300">Nesta cena</h2>
+            <div class="flex gap-3 overflow-x-auto scroll-thin pb-1" tabindex="0" role="region" aria-label="Imagens desta cena">
+              ${sceneIsland ? `<div class="shrink-0 w-32 text-[11px] text-slate-300">${illustrationButton('ilha', sceneIsland, 'w-32 h-20 rounded-lg border border-amber-400/35 object-cover', { auto: true })}<span class="block mt-1 leading-snug">${esc(sceneIsland.name)}</span></div>` : ''}
+              ${cast.map(c => `<div class="shrink-0 w-20 text-[11px] text-slate-300">${illustrationButton(c.kind, c.data, 'w-20 h-20 rounded-lg border border-amber-400/35 object-cover', { auto: true })}<span class="block mt-1 leading-snug">${esc(illustrationPlainName(c.data.name))}</span></div>`).join('')}
+            </div>
+          </div>` : '';
   // No celular a premissa não aparece duas vezes seguidas: se a narração já a conta, o topo só mostra o título.
   const premiseInNarration = !!s.premise && s.paragraphs.some(p => String(p.text || '').includes(s.premise));
   // Ordem da tela: a cena, a narração e a decisão primeiro; o resto apoia a história, embaixo.
   // Só o cartão de um momento de arco (crise, fuga) sobe acima da cena.
   el.innerHTML = `${s.arcMoment ? arcCard : ''}
     <div id="cena-atual" class="card overflow-hidden relative">
-      <img src="${HERO_BANNER_URI}" alt="" class="hidden md:block w-full h-48 object-cover opacity-55" decoding="async" loading="lazy">
+      ${sceneIsland ? illustrationImg('ilha', sceneIsland, 'hidden md:block w-full h-48 object-cover opacity-55', { auto: true, placeholder: HERO_BANNER_URI }) : `<img src="${HERO_BANNER_URI}" alt="" class="hidden md:block w-full h-48 object-cover opacity-55" decoding="async" loading="lazy">`}
       <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/60 to-transparent"></div>
       <div class="relative md:absolute md:inset-x-0 md:bottom-0 p-4 flex flex-col md:flex-row md:items-end justify-between gap-3">
         <div>
@@ -467,6 +478,7 @@ function renderJogar() {
             ${s.paragraphs.map(p => `<div class="pl-3 border-l-2 ${p.speaker === 'Narrador' ? 'border-slate-600' : 'border-amber-400'}"><div class="text-xs font-bold ${p.speaker === 'Narrador' ? 'text-slate-400' : 'text-amber-300'} mb-0.5">${esc(p.speaker)} <span class="font-normal text-[10px] text-slate-500">[${esc(p.emotion)}]</span></div><p class="${p.speaker === 'Narrador' ? 'uvp-narration prose-narrative' : 'uvp-line'}">${esc(p.text)}</p></div>`).join('')}
           </div>
           ${Array.isArray(s.mechanicalNotes) && s.mechanicalNotes.length ? `<div class="uvp-logbook mt-3 p-2.5 text-[12px] space-y-0.5"><div class="uvp-logbook-title text-[11px] font-bold">Registro do diário de bordo</div>${s.mechanicalNotes.map(n => `<div>· ${esc(n)}</div>`).join('')}</div>` : ''}
+          ${castStrip}
           <div class="flex flex-wrap items-center justify-between gap-2 pt-3 border-t border-slate-800">
             <div class="flex items-center gap-2"><i data-lucide="volume-2" class="w-4 h-4 text-amber-400"></i><span class="text-xs font-semibold text-amber-200">Ouvir a cena</span><span id="voice-status" class="text-[11px] text-slate-400">Pronto · ${esc(state.meta.voiceStage)}</span></div>
             <div class="flex flex-wrap items-center gap-1.5">
@@ -2075,7 +2087,7 @@ function renderDossie() {
           ${npcSlice.map(c => `
             <div class="dossier-card p-3 space-y-1">
               <div class="flex items-start justify-between gap-1.5">
-                <div class="flex items-center gap-2 min-w-0"><img src="${getCharacterAvatarUri(c.title, c.npc.culture || '')}" alt="${esc(c.title)}" class="w-8 h-8 rounded-md border border-amber-400/35 shrink-0" decoding="async" loading="lazy"><strong class="text-slate-100 text-xs block truncate">${esc(c.title)}</strong></div>
+                <div class="flex items-center gap-2 min-w-0">${illustrationButton('pessoa', c.npc, 'w-12 h-12 rounded-md border border-amber-400/35 object-cover')}<strong class="text-slate-100 text-xs block truncate">${esc(c.title)}</strong></div>
                 <div class="flex items-center gap-1 shrink-0">
                   <span class="pill !py-0 !px-1 !text-[9px] ${c.known ? 'bg-emerald-500/20 text-emerald-200' : 'bg-slate-800 text-slate-300'}">${c.known ? 'Conhecido' : 'Boato'}</span>
                   <span class="pill !py-0 !px-1 !text-[9px] ${getTierBadge(c.tier)}">${esc(c.tier)}</span>
@@ -2100,8 +2112,9 @@ function renderDossie() {
         <div class="grid md:grid-cols-2 gap-2.5">
           ${otherSlice.map(e => `
             <div class="dossier-card p-3 space-y-1.5">
-              <div class="flex items-center justify-between gap-2">
-                <strong class="text-slate-100">${esc(e.title)}</strong>
+              <div class="flex items-center gap-2">
+                ${illustrationButton('item', { name: e.title, kind: e.subtitle, bg: e.powers }, 'w-12 h-12 rounded-md border border-slate-700 object-cover')}
+                <strong class="text-slate-100 min-w-0 flex-1">${esc(e.title)}</strong>
                 <span class="pill !py-0 !px-1.5 !text-[9px] bg-amber-500/20 text-amber-200">${esc(e.kind)}</span>
               </div>
               <div class="text-[10px] text-slate-400">${esc(e.subtitle)}</div>
@@ -2392,6 +2405,7 @@ function renderIslandDeepBackgroundHtml(m, opts) {
   const starDanger = '★'.repeat(m.danger) + '☆'.repeat(Math.max(0, 5 - m.danger));
   return `
     <div class="space-y-3 pt-2 border-t border-slate-800 text-xs">
+      ${m.visited || m.revealed ? illustrationButton('ilha', m, 'w-full aspect-video max-h-56 rounded-lg border border-slate-700 object-cover', { auto: m.visited, wide: true }) : ''}
       <div class="flex flex-wrap gap-1.5">
         <span class="pill !text-[10px] bg-slate-800 text-slate-200">Tripulação: ${esc(m.posture)}</span>
         <span class="pill !text-[10px] bg-sky-500/20 text-sky-200">Marinha: ${esc(m.marineStance)}</span>
@@ -2598,7 +2612,7 @@ function renderLocalV2() {
     const hurt = (state.injuries || []).some(i => i && i.target === c.name);
     const st = Number.isFinite(Number(c.stamina)) ? Math.round(Number(c.stamina)) : 100;
     const mood = act ? act.action : hurt ? 'Ferido.' : st < CREW_ACT_TUNING.restBelow ? 'Sem forças.' : 'De pé e à disposição.';
-    return `<button type="button" data-open-crew="${esc(c.name)}" class="text-left flex items-start gap-2 p-2 rounded-lg bg-slate-900 border ${act && act.defies ? 'border-rose-400/50' : 'border-slate-800'} text-xs"><img src="${getCharacterAvatarUri(c.name, c.role || '')}" alt="" class="w-8 h-8 rounded-md border border-amber-400/35 object-cover shrink-0" decoding="async" loading="lazy"><span class="min-w-0"><strong class="block truncate text-slate-100">${esc(c.name)}</strong><span class="text-[10px] text-slate-400 block">${esc(c.role || 'Tripulante')} · Estamina ${st}% · ${esc(crewBondLabel(crewRelationOf(capName, c.name)))}</span><span class="text-[11px] text-slate-300 block">${esc(mood)}</span></span></button>`;
+    return `<button type="button" data-open-crew="${esc(c.name)}" class="text-left flex items-start gap-2 p-2 rounded-lg bg-slate-900 border ${act && act.defies ? 'border-rose-400/50' : 'border-slate-800'} text-xs">${illustrationImg('pessoa', c, 'w-12 h-12 rounded-md border border-amber-400/35 object-cover shrink-0')}<span class="min-w-0"><strong class="block truncate text-slate-100">${esc(c.name)}</strong><span class="text-[10px] text-slate-400 block">${esc(c.role || 'Tripulante')} · Estamina ${st}% · ${esc(crewBondLabel(crewRelationOf(capName, c.name)))}</span><span class="text-[11px] text-slate-300 block">${esc(mood)}</span></span></button>`;
   };
   // Quem o capitão conhece abre o dossiê; o resto é gente de passagem.
   const knownOf = (n) => (state.npcs || []).find(k => k && k.status !== 'rumor' && (k.id === n.id || k.name === n.name)) || null;
@@ -2607,7 +2621,7 @@ function renderLocalV2() {
     const rel = k ? ' · ' + (k.relation || 'neutro') : '';
     return `
     <${k ? `button type="button" data-open-npc="${esc(k.name)}"` : 'div'} class="text-left flex items-center gap-2 p-2 rounded-lg bg-slate-900 border border-slate-800 text-xs">
-      <img src="${getCharacterAvatarUri(n.name, n.role || '')}" alt="" class="w-8 h-8 rounded-md border border-slate-700 object-cover shrink-0" decoding="async" loading="lazy">
+      ${illustrationImg('pessoa', n, 'w-12 h-12 rounded-md border border-slate-700 object-cover shrink-0')}
       <div class="min-w-0 flex-1">
         <strong class="block truncate text-slate-100">${esc(n.name)}</strong>
         <span class="text-[10px] text-slate-400 truncate block">${esc(n.role || 'Morador')}${badgeText ? ' · ' + esc(badgeText) : ''}${esc(rel)}</span>
@@ -2881,13 +2895,12 @@ function renderCrewFullSheetHtml(member) {
     : null;
   const diary = (state.crewDiaries && state.crewDiaries[member.name]) || [];
   const rels = Object.entries(state.crewRelations || {}).filter(([k]) => k.split(' | ').includes(member.name));
-  const av = (typeof getCharacterAvatarUri === 'function') ? getCharacterAvatarUri(member.name, member.role) : '';
   const memberItems = (state.shipInventory || []).filter(i => String(i.owner || '') === member.name);
 
   return `
     <div class="card p-4 space-y-3 border-amber-500/40">
       <div class="flex flex-wrap items-start gap-3">
-        <img src="${av}" alt="${esc(member.name)}" class="w-16 h-16 rounded-xl border border-amber-400/45 object-cover shrink-0" decoding="async" loading="lazy">
+        ${illustrationButton('pessoa', member, 'w-24 h-24 rounded-xl border border-amber-400/45 object-cover')}
         <div class="flex-1 min-w-0 space-y-1">
           <div class="flex flex-wrap items-center gap-1.5">
             <h3 class="font-display text-lg font-bold text-amber-200">${esc(member.name)}</h3>
@@ -3149,7 +3162,7 @@ function renderCaptainGearHtml() {
     if (!entry) return `<div class="p-3 rounded-xl bg-slate-950 border border-dashed border-slate-700 text-xs text-slate-500"><div class="text-[10px] uppercase font-bold text-slate-400 mb-1">${L.slot[slot]}</div>Vazio</div>`;
     return `<div class="p-3 rounded-xl bg-slate-900 border border-amber-500/40 space-y-1.5 text-xs">
       <div class="flex items-center justify-between gap-2"><span class="text-[10px] uppercase font-bold text-slate-400">${L.slot[slot]}</span>${rankPill(entry.rank)}</div>
-      <div class="font-bold text-slate-100">${esc(entry.item.name)}</div>
+      <div class="flex items-center gap-2">${illustrationButton('item', entry.item, 'w-14 h-14 rounded-lg border border-amber-400/35 object-cover', { auto: true })}<div class="font-bold text-slate-100 min-w-0">${esc(entry.item.name)}</div></div>
       <div class="text-[11px] text-emerald-300">${esc(gearEffectLabel(entry))}</div>
       ${entry.effect.condition !== 'inteiro' ? `<div class="text-[11px] text-amber-300">${esc(L.condition[entry.effect.condition])}</div>` : ''}
       ${durBar(entry)}
@@ -3165,7 +3178,7 @@ function renderCaptainGearHtml() {
     const plan = isCons ? null : eq.forgePlan(entry.instId);
     const repair = isCons ? 0 : eq.repairCost(entry.instId);
     return `<div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 space-y-1.5 text-xs">
-      <div class="flex items-center justify-between gap-2"><span class="font-bold text-slate-100">${esc(it.name)}</span>${rankPill(entry.rank)}</div>
+      <div class="flex items-center gap-2">${illustrationButton('item', it, 'w-12 h-12 rounded-lg border border-slate-700 object-cover', { auto: true })}<span class="font-bold text-slate-100 min-w-0 flex-1">${esc(it.name)}</span>${rankPill(entry.rank)}</div>
       <div class="text-[11px] text-slate-400">${L.slot[it.slot]} · ${esc(gearEffectLabel(entry))}</div>
       ${entry.effect.condition === 'gasto' || entry.effect.condition === 'quebrado' ? `<div class="text-[11px] text-amber-300">${esc(L.condition[entry.effect.condition])}</div>` : ''}
       ${durBar(entry)}
@@ -3179,8 +3192,9 @@ function renderCaptainGearHtml() {
       ${plan && !plan.ok && !isCons ? `<div class="text-[10px] text-slate-500">Forja: ${esc(plan.msg)}</div>` : ''}
     </div>`;
   }).join('');
-  const shopRows = shop.items.map(o => `<div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 flex items-center justify-between gap-2 text-xs">
-      <div class="min-w-0"><div class="font-bold text-slate-100 truncate">${esc(o.name)}</div><div class="text-[11px] text-slate-400">${L.slot[o.slot]} · ${esc(itemOriginLabel(o.system))}</div></div>
+  const shopRows = shop.items.map(o => `<div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 flex items-center gap-2 text-xs">
+      ${illustrationButton('item', o, 'w-12 h-12 rounded-lg border border-slate-700 object-cover')}
+      <div class="min-w-0 flex-1"><div class="font-bold text-slate-100 truncate">${esc(o.name)}</div><div class="text-[11px] text-slate-400">${L.slot[o.slot]} · ${esc(itemOriginLabel(o.system))}</div></div>
       <div class="flex items-center gap-2 shrink-0">${rankPill(o.rank)}${actBtn('buy', o.itemId, `Comprar (${o.price.toLocaleString('pt-BR')} B$)`)}</div>
     </div>`).join('');
   return `
@@ -3248,7 +3262,7 @@ function renderTripulacaoV2() {
         ${shown.map(m => `
           <button data-pickcrew="${esc(m.name)}" class="pick-crew-btn text-left p-3 rounded-xl bg-slate-900/90 hover:bg-slate-800 border ${picked && picked.name === m.name ? 'border-amber-400' : 'border-slate-800'} space-y-1.5 transition">
             <div class="flex items-center gap-2.5">
-              <img src="${getCharacterAvatarUri(m.name, m.role)}" alt="" class="w-11 h-11 rounded-lg border border-amber-400/35 object-cover shrink-0" decoding="async" loading="lazy">
+              ${illustrationImg('pessoa', m, 'w-14 h-14 rounded-lg border border-amber-400/35 object-cover shrink-0')}
               <div class="min-w-0">
                 <div class="font-bold text-slate-100 text-sm truncate">${esc(m.name)}</div>
                 <div class="text-[10px] text-amber-200 truncate">${esc(m.role)} · ${m.age}a</div>
@@ -3265,7 +3279,7 @@ function renderTripulacaoV2() {
       <div class="grid sm:grid-cols-2 gap-2.5 text-xs">
         ${members.map(m => `
           <div class="p-3 rounded-xl bg-slate-900 border border-slate-800 space-y-1">
-            <div class="flex items-center gap-2"><img src="${getCharacterAvatarUri(m.name, m.role)}" alt="" class="w-9 h-9 rounded-lg object-cover border border-amber-400/35" decoding="async" loading="lazy"><div><strong class="text-amber-200">${esc(m.name)}</strong><div class="text-[10px] text-slate-400">${esc(m.role)} · ${m.age}a · ${fmtBerries(m.bounty)}</div></div></div>
+            <div class="flex items-center gap-2">${illustrationImg('pessoa', m, 'w-12 h-12 rounded-lg object-cover border border-amber-400/35')}<div><strong class="text-amber-200">${esc(m.name)}</strong><div class="text-[10px] text-slate-400">${esc(m.role)} · ${m.age}a · ${fmtBerries(m.bounty)}</div></div></div>
             <div class="text-[11px] text-slate-300">${esc(m.personality)}</div>
             <div class="text-[10px] text-emerald-300">Habilidades: ${m.skills.length ? m.skills.map(s => esc(s.name)).join(', ') : 'a revelar em cena'}</div>
           </div>
@@ -3405,7 +3419,7 @@ function renderTripulacaoV2() {
       grid.innerHTML = shown.map(m => `
         <button data-pickcrew="${esc(m.name)}" class="pick-crew-btn text-left p-3 rounded-xl bg-slate-900/90 hover:bg-slate-800 border ${pickedNow && pickedNow.name === m.name ? 'border-amber-400' : 'border-slate-800'} space-y-1.5 transition">
           <div class="flex items-center gap-2.5">
-            <img src="${getCharacterAvatarUri(m.name, m.role)}" alt="" class="w-11 h-11 rounded-lg border border-amber-400/35 object-cover shrink-0" decoding="async" loading="lazy">
+            ${illustrationImg('pessoa', m, 'w-14 h-14 rounded-lg border border-amber-400/35 object-cover shrink-0')}
             <div class="min-w-0">
               <div class="font-bold text-slate-100 text-sm truncate">${esc(m.name)}</div>
               <div class="text-[10px] text-amber-200 truncate">${esc(m.role)} · ${m.age}a</div>

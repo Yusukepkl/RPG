@@ -845,6 +845,7 @@ const ENGINE_PROOF = {
   UVP_NARRATIVE_ENGINE: `(() => { const s = UVP_NARRATIVE_ENGINE.buildLiveNarrativeContext(state); return !!s.captain; })()`,
   UVP_NARRATOR_V3: `!!UVP_NARRATOR_V3.buildNarratorBriefV3(state.currentScene)`,
   UVP_NPC_BRAIN: `Object.keys(UVP_NPC_BRAIN.getAllAgents()).length > 0`,
+  UVP_ILLUSTRATIONS: `UVP_ILLUSTRATIONS.fichaOf(illustrationSubject('ilha', getCurrentIslandInfo())).appearance.length > 40 && UVP_ILLUSTRATIONS.readySrc('ilha:nenhuma') === ''`,
   UVP_NPC_ENGINE: `UVP_NPC_ENGINE.meet(NPC_BANK.find(x => x.regionBase === 'East Blue').id, {}).ok`,
   UVP_PERSISTENCE: `UVP_PERSISTENCE.listSlots().length >= 3 && UVP_PERSISTENCE.saveSlot(1).ok !== false && UVP_PERSISTENCE.readSlot(1) !== null`,
   UVP_POWER_ENGINE: `UVP_POWER_ENGINE.trainSystem('haki', 'prova').ok`,

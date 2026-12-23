@@ -6,6 +6,8 @@ coverage/
 *.log
 .env*
 !.env.example
+# Imagens desenhadas pelo servidor e a conta do dia
+/data/
 
 # === Claude Code Game Studios (arquivos locais/efêmeros) ===
 .claude/settings.local.json

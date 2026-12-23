@@ -196,7 +196,7 @@ try {
     legacyDiag: (window.UVP && window.UVP.diag && Array.isArray(window.UVP.diag.errors)) ? window.UVP.diag.errors.length : -1
   }))()`);
 
-  assert.equal(bootInfo.scriptsCount, 13);
+  assert.equal(bootInfo.scriptsCount, 15);
   assert.equal(bootInfo.hasState, true);
   assert.equal(bootInfo.locksCount, EXPECTED_CANON_LOCKS);
   assert.equal(bootInfo.agesLocked, true);

@@ -799,10 +799,12 @@ function run10SceneAuditBattery(reason = 'manual') {
   const WIDTHS = Object.freeze(['60ch', '72ch', '85ch']);
   const DENSITIES = Object.freeze(['compact', 'default', 'comfortable']);
   const FONT_STEPS = Object.freeze(['P', 'M', 'G']);
+  /** Imagens novas: desenhar sozinho, só quando o jogador toca, ou nunca (o acervo aparece sempre). */
+  const IMAGE_MODES = Object.freeze(['auto', 'toque', 'nunca']);
   /** Valor de cada preferência em quem nunca escolheu. O som fica em UVP_AUDIO.DEFAULTS (módulo 06). */
   const DEFAULT_PREFS = Object.freeze({
     fontScale: 'M', theme: 'obsidian', readingWidth: '72ch', density: 'default',
-    dyslexiaFont: false, colorblind: false, econ: false, handedness: 'right', cleanMode: false
+    dyslexiaFont: false, colorblind: false, econ: false, handedness: 'right', cleanMode: false, images: 'auto'
   });
   const LEGACY_KEYS = Object.freeze([
     'uvp_fav_quotes_v1', 'uvp_scene_bookmarks_v1', 'uvp_scene_scroll_v1', 'uvp_atlas_markers_v1', 'uvp_fog_rumors_v1',
@@ -857,6 +859,7 @@ function run10SceneAuditBattery(reason = 'manual') {
     colorblind(v) { bodyClass('uvp-colorblind', v); return Boolean(v); },
     econ(v) { bodyClass('uvp-econ-mode', v); return Boolean(v); },
     handedness(v) { const s = v === 'left' ? 'left' : 'right'; bodyClass('uvp-left-handed', s === 'left'); return s; },
+    images(v) { return oneOf(IMAGE_MODES, v, DEFAULT_PREFS.images); },
     fontScale(v) { return mobProSetFontSize(v); },
     cleanMode(v) { return togglePlayerCleanMode(Boolean(v)); }
   });
@@ -882,6 +885,7 @@ function run10SceneAuditBattery(reason = 'manual') {
   const setDyslexiaFont = (on) => setPref('dyslexiaFont', on, 'Espaçamento para dislexia');
   const setColorblind = (on) => setPref('colorblind', on, 'Cores para daltonismo');
   const setEconMode = (on) => setPref('econ', on, 'Modo econômico');
+  const setImageMode = (mode) => setPref('images', mode, 'Imagens novas');
   const setFontScale = (size) => setPref('fontScale', size, 'Tamanho da fonte');
   const setCleanMode = (on) => setPref('cleanMode', on, 'Jogador Limpo');
   function stepFontScale(delta) {
@@ -906,7 +910,7 @@ function run10SceneAuditBattery(reason = 'manual') {
   }
 
   window.UVP_A11Y = Object.freeze({
-    announce, setTheme, setReadingWidth, setDyslexiaFont, setColorblind, setEconMode, setCleanMode, stepFontScale
+    announce, setTheme, setReadingWidth, setDyslexiaFont, setColorblind, setEconMode, setImageMode, setCleanMode, stepFontScale
   });
   window.UVP_DESIGN = Object.freeze({ setDensity: (mode) => setPref('density', mode, 'Densidade') });
 
@@ -1212,6 +1216,7 @@ function run10SceneAuditBattery(reason = 'manual') {
   UVP.actions.register('ui:toggleDyslexia', flipPref('dyslexiaFont', window.UVP_A11Y.setDyslexiaFont));
   UVP.actions.register('ui:toggleColorblind', flipPref('colorblind', window.UVP_A11Y.setColorblind));
   UVP.actions.register('ui:toggleEcon', flipPref('econ', window.UVP_A11Y.setEconMode));
+  UVP.actions.register('ui:setImages', (v) => done({ images: window.UVP_A11Y.setImageMode(v) }));
   UVP.actions.register('ui:toggleCleanPlayer', () => { window.UVP_A11Y.setCleanMode(!window.UVP_STORE.loadPrefs().cleanMode); renderBanco(); return done(); });
   UVP.actions.register('ui:toggleSound', () => done({ on: window.UVP_AUDIO.toggleMute() }));
   // O volume vem como "barramento:passo", por exemplo "ambience:-1".
@@ -1274,6 +1279,9 @@ function run10SceneAuditBattery(reason = 'manual') {
           ${group('Som',
             btn(snd.on ? 'Som ligado' : 'Som desligado', 'ui:toggleSound', '', snd.on) + '<span class="self-center text-[11px] text-slate-400">Alt+M</span>',
             volume('Geral', 'master'), volume('Voz', 'voice'), volume('Ambiente', 'ambience'), volume('Efeitos', 'effects'))}
+          ${group('Imagens novas',
+            btn('Desenhar sozinho', 'ui:setImages', 'auto', prefs.images === 'auto') + btn('Só quando eu tocar', 'ui:setImages', 'toque', prefs.images === 'toque') + btn('Não desenhar', 'ui:setImages', 'nunca', prefs.images === 'nunca'),
+            '<span class="self-center text-[11px] text-slate-400">As imagens prontas aparecem sempre.</span>')}
           ${group('Sistema',
             btn('Jogador Limpo', 'ui:toggleCleanPlayer', '', prefs.cleanMode) + btn('Exportar diagnóstico', 'diag:exportTxt') + btn('Exportar os 3 slots', 'save:exportSlots'),
             undo ? btn('Desfazer o recomeço da campanha', 'save:undoReset') : '')}
