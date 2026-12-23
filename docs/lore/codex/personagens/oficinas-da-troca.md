@@ -204,6 +204,8 @@ ID: a definir; 67 anos; Torneiro de engrenagens; Porto das Próteses de Latão (
 **Marco 1 (Greve da Mina do Vapor):** Consegue metal limpo direto da cooperativa sem imposto abusivo.
 - "Parafuso torto come a rosca inteira em duas semanas. Não aceita serviço apressado."
 - "Nada sai do nada, capitão: traz o metal bom que eu te entrego engrenagem perfeita."
+**Papel:** Torneiro de engrenagens; quer deixar as medidas da oficina organizadas pra filha.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":72,"id":"PESSOA-JULIO-BRAGA","name":"Júlio Braga","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"torneiro de engrenagens","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":null,"place":"Porto das Próteses de Latão","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":67,"ageGroup":"idoso","common":true,"tags":["civil","South Blue"]} -->
 
 ## pessoa-suelen-mendes — Suelen Mendes
 `cultura: Oficinas da Troca (Fullmetal Alchemist) · fonte: lore nova (pessoa comum)`
@@ -216,6 +218,8 @@ ID: a definir; 35 anos; Barqueira de peças; Porto das Próteses de Latão (Sout
 **Marco 2 (Dossiê do investigador):** Esconde melhor o livro de carga por causa das revistas.
 - "Caixa de peça fina não vai perto do sal. Põe no meio do porão ou paga outra."
 - "O motor chia assim quando falta óleo, não quando vai explodir. Relaxa."
+**Papel:** Barqueira de peças; quer trocar a caldeira velha.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":73,"id":"PESSOA-SUELEN-MENDES","name":"Suelen Mendes","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"barqueira de peças","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":null,"place":"Porto das Próteses de Latão","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":35,"ageGroup":"adulto","common":true,"tags":["civil","South Blue"]} -->
 
 ## pessoa-luan-rangel — Luan Rangel
 `cultura: Oficinas da Troca (Fullmetal Alchemist) · fonte: lore nova (pessoa comum)`
@@ -228,6 +232,8 @@ ID: a definir; 10 anos; Catador de parafusos; Mina do Vapor Vermelho (South Blue
 **Marco 1 (Greve da Mina do Vapor):** Volta a ver o pai chegar cedo com salário em moeda.
 - "Achou parafuso solto no convés? Se não quiser, eu troco por informação do cais!"
 - "Meu carrinho de mola já andou a rua inteira sem cair na vala!"
+**Papel:** Catador de parafusos; quer fazer um barquinho a mola cruzar a lagoa.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":74,"id":"PESSOA-LUAN-RANGEL","name":"Luan Rangel","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"catador de parafusos","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":null,"place":"Mina do Vapor Vermelho","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":10,"ageGroup":"crianca","common":true,"tags":["civil","South Blue"]} -->
 
 ## pessoa-arlete-sampaio — Arlete Sampaio
 `cultura: Oficinas da Troca (Fullmetal Alchemist) · fonte: lore nova (pessoa comum)`
@@ -240,6 +246,8 @@ ID: a definir; 72 anos; Vendedora de giz e réguas; Mina do Vapor Vermelho (Sout
 **Marco 5 (Golpe do dia sem sol):** Com as oficinas reabertas, vende todo o estoque na reconstrução.
 - "Círculo torto dá dor de cabeça certa, rapaz. Compra um compasso decente."
 - "Quem economiza no giz costuma pagar caro no rebote."
+**Papel:** Vendedora de giz e réguas; quer manter a banca aberta para estudantes pobres.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":75,"id":"PESSOA-ARLETE-SAMPAIO","name":"Arlete Sampaio","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"vendedora de giz e réguas","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":null,"place":"Mina do Vapor Vermelho","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":72,"ageGroup":"idoso","common":true,"tags":["civil","South Blue"]} -->
 
 ## pessoa-flavio-gusmao — Flávio Gusmão
 `cultura: Oficinas da Troca (Fullmetal Alchemist) · fonte: lore nova (pessoa comum)`
@@ -252,6 +260,8 @@ ID: a definir; 41 anos; Zelador de cisterna; Oásis de Marfim (West Blue); Alqui
 **Marco 4 (Aliança sob a neve):** Recebe apoio de alquimistas livres para reforçar toda a cisterna.
 - "Sem pedra boa por perto não tem troca que faça muro. Traz o material primeiro."
 - "Água aqui vale ouro, capitão. Enche o barril e fecha a torneira direito."
+**Papel:** Zelador de cisterna; quer ampliar o reservatório antes do verão seco.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":76,"id":"PESSOA-FLAVIO-GUSMAO","name":"Flávio Gusmão","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"zelador de cisterna","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":"LOC-011","place":"Oásis de Marfim","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":41,"ageGroup":"adulto","common":true,"tags":["civil","West Blue"]} -->
 
 ## pessoa-cleusa-teles — Cleusa Teles
 `cultura: Oficinas da Troca (Fullmetal Alchemist) · fonte: lore nova (pessoa comum)`
@@ -264,6 +274,8 @@ ID: a definir; 15 anos; Ajudante de açougue; Cais do Açougue de Pedra (South B
 **Após Marco 6 (Contramatriz da Porta Quebrada):** Entra numa turma aberta de alquimia medicinal no cais.
 - "Carne fresca para viagem sai agora, capitão. Só não pede desconto que a patroa escuta."
 - "Um dia eu ainda entendo por que o ferro enferruja mais rápido nesse canal!"
+**Papel:** Ajudante de açougue; quer aprender alquimia medicinal para ajudar pescadores.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":77,"id":"PESSOA-CLEUSA-TELES","name":"Cleusa Teles","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ajudante de açougue","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":null,"place":"Cais do Açougue de Pedra","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":15,"ageGroup":"jovem","common":true,"tags":["civil","South Blue"]} -->
 
 ## pessoa-osmar-assis — Osmar Assis
 `cultura: Oficinas da Troca (Fullmetal Alchemist) · fonte: lore nova (pessoa comum)`
@@ -276,6 +288,8 @@ ID: a definir; 50 anos; Piloto de barcaça de sucata; Recife da Troca Proibida (
 **Marco 6 (Contramatriz da Porta Quebrada):** Com o rebote desfeito, lucra resgatando sucata antiga.
 - "Se a madeira do convés começar a soar igual pedra, solta a âncora e foge."
 - "Aqui perto da Fenda ninguém faz troca barata. Confere o casco antes de sair."
+**Papel:** Piloto de barcaça de sucata; quer voltar ao South Blue.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":78,"id":"PESSOA-OSMAR-ASSIS","name":"Osmar Assis","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"piloto de barcaça de sucata","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Portal do Inferno","locId":null,"place":"Recife da Troca Proibida","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":50,"ageGroup":"adulto","common":true,"tags":["civil","Portal do Inferno"]} -->
 
 ## pessoa-paloma-freire — Paloma Freire
 `cultura: Oficinas da Troca (Fullmetal Alchemist) · fonte: lore nova (pessoa comum)`
@@ -288,3 +302,5 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Marco 3 (Cerco do esconderijo de Greed):** Recebe encomendas de desertores feridos buscando conserto discreto.
 - "Prótese apertada demais machuca o ombro em dois dias. Volta aqui se beliscar."
 - "Não precisa de patente do Estado para fazer um braço que aguente remar."
+**Papel:** Montadora de próteses; quer criar próteses leves que não doam no frio.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":79,"id":"PESSOA-PALOMA-FREIRE","name":"Paloma Freire","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"montadora de próteses","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":null,"place":"Porto das Próteses de Latão","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":29,"ageGroup":"adulto","common":true,"tags":["civil","South Blue"]} -->

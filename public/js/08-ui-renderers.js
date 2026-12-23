@@ -867,6 +867,39 @@ function strawHatPanelHtml() {
     </div>`;
 }
 
+/** Cor do laço com uma cultura (CULTURE_BONDS) e o que o bando fez num marco dela. */
+const CULTURE_UI = Object.freeze({
+  tone: (bond) => bond >= 3 ? 'bg-emerald-500/20 text-emerald-200' : bond > 0 ? 'bg-sky-500/20 text-sky-200' : bond <= -3 ? 'bg-rose-500/20 text-rose-200' : bond < 0 ? 'bg-amber-500/20 text-amber-200' : 'bg-slate-800 text-slate-200',
+  days: (n) => n ? `em ${n} dia${n === 1 ? '' : 's'}` : 'hoje'
+});
+
+/** Cartão das culturas na aba Mundo: só as que já deram o que falar. Só leitura de UVP_CULTURE_ENGINE.view(). */
+function culturesPanelHtml() {
+  const CE = window.UVP_CULTURE_ENGINE;
+  if (!CE) return '';
+  // Corsários têm o cartão do Chapéu de Palha; aqui entram só pelo laço.
+  const all = CE.view().map(c => Object.assign({}, c, { last: c.index ? c.milestones[0] : null }));
+  const rows = all.filter(c => c.bond || c.last || c.next);
+  const quiet = all.length - rows.length;
+  return `
+    <div id="mundo-culturas" class="card p-4 space-y-2 text-xs">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <h3 class="text-xs font-bold uppercase tracking-wider text-amber-300">As culturas do mar</h3>
+        <span class="text-slate-400">História completa no Códex</span>
+      </div>
+      ${rows.map(c => `
+        <div class="p-2.5 rounded bg-slate-900 border border-slate-800 space-y-1">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <strong class="text-slate-100">${esc(c.name)}</strong>
+            <span class="pill ${CULTURE_UI.tone(c.bond)}">${esc(c.bondLabel)}</span>
+          </div>
+          ${c.last ? `<div class="text-slate-300"><strong class="text-slate-400">Última notícia:</strong> ${esc(c.last.title)}, em ${esc(c.last.islandName)} (dia ${c.last.day})${STRAW_HAT_UI.choice[c.last.act] ? `. <span class="text-amber-200">Lá, ${esc(STRAW_HAT_UI.choice[c.last.act])}.</span>` : ''}</div>` : ''}
+          ${c.next ? `<div class="text-sky-200"><strong class="text-slate-400">Falam de:</strong> ${esc(c.next.islandName)} (${esc(c.next.region)}), ${CULTURE_UI.days(c.next.days)}.</div>` : ''}
+        </div>`).join('')}
+      ${quiet ? `<div class="text-slate-400">${rows.length ? `Das outras ${quiet}, nada chegou ao navio ainda.` : 'Nada chegou ao navio ainda. O mundo anda mesmo assim.'}</div>` : ''}
+    </div>`;
+}
+
 /** Situação do capitão com os assentos do mundo: convite, pacto e ordem, ou trono. Só leitura. */
 function playerSeatHtml() {
   const LW = window.UVP_LIVING_WORLD;
@@ -1022,6 +1055,7 @@ function renderMundo() {
 
       <div class="space-y-4">
         ${strawHatPanelHtml()}
+        ${culturesPanelHtml()}
         <div class="card p-4 space-y-2">
           <h3 class="text-xs font-bold uppercase tracking-wider text-amber-300">Rumores que distorcem (verdade × espalhado)</h3>
           <div class="space-y-2 max-h-56 overflow-y-auto scroll-thin text-xs" tabindex="0" role="region" aria-label="Rumores que distorcem">

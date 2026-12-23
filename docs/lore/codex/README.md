@@ -19,7 +19,7 @@ ser copiada no código.
 
 | Pasta | O que tem |
 |---|---|
-| `culturas/<cultura>/` | Códex da cultura, eventos, festas, marcos e poder em cena. `culturas/lacos.md` tem os laços entre culturas |
+| `culturas/<cultura>/` | Códex da cultura, eventos, festas, marcos e poder em cena. `culturas/lacos.md` tem os laços entre culturas. `marcos-no-jogo.md` e `eventos-no-jogo.md` são o que acontece de verdade na partida; `marcos.md` é o texto de partida e fica só para o mestre |
 | `personagens/` | Um arquivo por cultura: banco de personagens do jogo com a voz de cada um, e as pessoas comuns. Também antagonistas e falas de NPCs |
 | `ilhas/` | Um arquivo por mar: as ilhas do catálogo do jogo, com história e atlas mesclados. As ilhas do atlas que ainda não estão no catálogo têm ID `atlas-…`. Também rotas e o mapa |
 | `itens/` | Catálogo de itens por sistema, itens base, base canônica, relíquias e `itens/culturas/` |
@@ -53,6 +53,16 @@ Texto livre: voz, atlas, história, o que mais couber.
   `misterios/segredos.md` e `mundo/arcos-2-a-5-e-a-catastrofe.md` são inteiros só do mestre.
 - As regras (escala de rank, preços por rank, cotas de ilhas por mar, classes, combate) ficam no
   código. Aqui fica tudo o que é mundo: quem, onde, o quê e por quê.
+
+## Marcos e eventos das culturas
+
+`culturas/<cultura>/marcos-no-jogo.md` e `eventos-no-jogo.md` são só do mestre, porque contam o fim antes de
+acontecer. Pode reescrever o texto das linhas, com três cuidados:
+
+- `{ilha}` é o lugar e `{1}`, `{2}`... são as figuras da entrada, na ordem dos dados. Escreva "de {1}" e
+  "em {1}": o jogo contrai sozinho e troca quem morreu.
+- Nada de número, rank ou código na frase.
+- Preço, laço e efeito ficam no comentário de dados. O significado está em `design/gdd/culturas-na-historia.md`.
 
 ## De onde veio
 

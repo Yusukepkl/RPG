@@ -18,8 +18,8 @@
       "size": 153987
     },
     "public/js/02-rules-and-power-catalogs.js": {
-      "sha256": "a423201cc7dc492b42f54ab86745f6cf2024447dce639b6778bf5739b008698d",
-      "size": 347226
+      "sha256": "76aab0c3fcc5a61bfb0ba6ab07f0cb26554ef55de04184eb41d5453ac56c4c6f",
+      "size": 365313
     },
     "public/js/03-rules-authority.js": {
       "sha256": "8d7773cf7c51673a0c0bdb97c2c84b49bd1f89aca8e9c79dd3659d914407e80a",
@@ -38,28 +38,28 @@
       "size": 86485
     },
     "public/js/07-narrative-engine.js": {
-      "sha256": "76dab9994c8c48979622b25208e2a8b6f36d7f1c8922a845c2c747c2c1b74b3e",
-      "size": 143455
+      "sha256": "13490e5ce29ca27444e2114cc920858a02310e3d1db992acd6243177f4920223",
+      "size": 146379
     },
     "public/js/08-ui-renderers.js": {
-      "sha256": "8cd0d26af04771e5ff4316815095cfe7aa162b175cd82966d4a849992c23f90d",
-      "size": 286608
+      "sha256": "00fc2fbde7f0fc25b25864fd59bd4de51d83ce440c13f8dd7adbffa0f1491256",
+      "size": 288982
     },
     "public/js/09-hubs-and-architecture.js": {
-      "sha256": "6e49efc1067397e3b19967dbaa104bc1ab4d3e300f32abc28da24f00970b0fe6",
-      "size": 196299
+      "sha256": "beba47d15ad1d474d9cdf041e95a1ccb25a48ff00a648f187fedad2cc37ca593",
+      "size": 198865
     },
     "public/js/10-app-bootstrap.js": {
       "sha256": "7e12bcaec1d72161ef129d87a4193908205e9ded60ef0bc586c93be6eef37cd3",
       "size": 5998
     },
     "public/js/11-expansion-engines-v6.js": {
-      "sha256": "bdf712c933c8b400457e49108149702b25334f616c321313cfe3ccd9873f7a4d",
-      "size": 503576
+      "sha256": "5a7ca2361b92fc5106eba71e2cfee3d97d844af86285a2ede20af67f84a8a93a",
+      "size": 529512
     },
     "public/js/12-core-infra-v5.js": {
-      "sha256": "e201ef2f3a6c1c858af2df7233a71c4936b16a774ea81a85e5efd2c89df04ed5",
-      "size": 211425
+      "sha256": "e168779f0cca06cf7d2a74def96f2a092b62d76cb549854bc96239d78009424b",
+      "size": 211974
     },
     "public/js/13-unified-ui-and-aliases.js": {
       "sha256": "e7deada8ad54ea6e9e611371259262dd605673fde9495be6b39b6950cb5f8de7",

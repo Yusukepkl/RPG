@@ -1,6 +1,6 @@
 # Imagens no jogo
 
-> Status: implementado (2026-12-23). Decisão técnica: `docs/architecture/adr-0010-imagens-pela-ficha.md`. Traço: `design/art/guia-ilustracoes.md`.
+> Status: implementado (2026-12-23). Decisão técnica: `docs/architecture/adr-0011-imagens-pela-ficha.md`. Traço: `design/art/guia-ilustracoes.md`.
 
 ## Resumo
 Personagens, ilhas e itens ganham ilustração em estilo anime, presa à ficha: aparência, ofício, gênio, cultura e lugar.

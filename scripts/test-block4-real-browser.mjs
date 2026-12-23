@@ -206,7 +206,7 @@ try {
   assert.equal(bootInfo.hasTx && bootInfo.hasBus && bootInfo.hasCause && bootInfo.hasSys5 && bootInfo.hasV6 && bootInfo.hasUnified && bootInfo.hasAliases, true);
   assert.equal(bootInfo.temporalMode, 'TIMELESS_SINGLE_ERA');
   assert.equal(exceptions.length, 0, `Exceptions on /game.html boot: ${exceptions.join(' | ')}`);
-  record('B4-02', 'Boot real de /game.html carrega 13 módulos, travas canônicas e auditoria 13/13', `scripts=${bootInfo.scriptsCount}, diagErrors=${bootInfo.legacyDiag}`);
+  record('B4-02', 'Boot real de /game.html carrega os 13 módulos e o códex, travas canônicas e auditoria 13/13', `scripts=${bootInfo.scriptsCount}, diagErrors=${bootInfo.legacyDiag}`);
 
   // -----------------------------------------------------------------------
   // B4-03: Navegação real pelos pilares, segmentos de Mecânicas e Mesa Mestre

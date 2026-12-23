@@ -229,6 +229,8 @@ ID: a definir; 71 anos; Carpinteiro de barcos sem ferro; Atol do Ferro Vivo (Nov
 **Marco 4 (Ilha tomada de ferro):** Vira o carpinteiro mais procurado por fazer barcos imunes ao ímã.
 - "Prego de ferro neste atol vira projétil quando o tempo fecha. Só uso pino de madeira."
 - "Barco bem encaixado não precisa de metal para aguentar o Novo Mundo."
+**Papel:** Carpinteiro de barcos sem ferro; quer ensinar o ofício antes de parar.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":80,"id":"PESSOA-CLOVIS-CHAVES","name":"Clóvis Chaves","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"carpinteiro de barcos sem ferro","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Novo Mundo","locId":null,"place":"Atol do Ferro Vivo","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":71,"ageGroup":"idoso","common":true,"tags":["civil","Novo Mundo"]} -->
 
 ## pessoa-eliane-lacerda — Eliane Lacerda
 `cultura: Atóis dos Despertos (X-Men / Marvel) · fonte: lore nova (pessoa comum)`
@@ -241,6 +243,8 @@ ID: a definir; 39 anos; Bibliotecária e professora de abrigo; Refúgio de Raiz-
 **Após Marco 3 (Cerco do Refúgio):** Ajuda a reconstruir a sala de leitura no pátio aberto do cais.
 - "Aqui ninguém precisa esconder as mãos debaixo da mesa. Senta e abre o caderno."
 - "Medo passa quando a gente entende o que tem no corpo, capitão."
+**Papel:** Bibliotecária e professora de abrigo; quer conseguir livros novos para as turmas.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":81,"id":"PESSOA-ELIANE-LACERDA","name":"Eliane Lacerda","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"bibliotecária e professora de abrigo","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Grand Line","locId":"LOC-008","place":"Refúgio de Raiz-Dura","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":39,"ageGroup":"adulto","common":true,"tags":["civil","Grand Line"]} -->
 
 ## pessoa-kauan-duarte — Kauan Duarte
 `cultura: Atóis dos Despertos (X-Men / Marvel) · fonte: lore nova (pessoa comum)`
@@ -253,6 +257,8 @@ ID: a definir; 11 anos; Ajudante de rede; Atol da Maré Rasa (East Blue); Sem po
 **Marco 1 (Lei do registro):** Vê dois amigos mudarem de ilha à noite e guarda as pulseiras deles.
 - "Se o peixe é pequeno demais, a gente devolve! Meu avô disse que o mar lembra."
 - "Quer uma pulseira de concha? Dá sorte contra chuva forte!"
+**Papel:** Ajudante de rede; quer ver o mar aberto além do recife.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":82,"id":"PESSOA-KAUAN-DUARTE","name":"Kauan Duarte","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ajudante de rede","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"Atol da Maré Rasa","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":11,"ageGroup":"crianca","common":true,"tags":["civil","East Blue"]} -->
 
 ## pessoa-miriam-porto — Miriam Porto
 `cultura: Atóis dos Despertos (X-Men / Marvel) · fonte: lore nova (pessoa comum)`
@@ -265,6 +271,8 @@ ID: a definir; 34 anos; Barqueira de abrigo civil; Refúgio de Raiz-Dura (Grand 
 **Marco 2 (Navios-sentinelas):** Navega em comboio com barcos livres guiados por sinais de lanterna.
 - "Sobe sem falar alto e deixa a bagagem perto do mastro. A gente sai na virada da maré."
 - "Não pergunto de onde você veio, só se consegue ficar quieto quando passar patrulha."
+**Papel:** Barqueira de abrigo civil; quer comprar vela cinza que suma na neblina.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":83,"id":"PESSOA-MIRIAM-PORTO","name":"Miriam Porto","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"barqueira de abrigo civil","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Grand Line","locId":"LOC-008","place":"Refúgio de Raiz-Dura","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":34,"ageGroup":"adulto","common":true,"tags":["civil","Grand Line"]} -->
 
 ## pessoa-renan-coelho — Renan Coelho
 `cultura: Atóis dos Despertos (X-Men / Marvel) · fonte: lore nova (pessoa comum)`
@@ -277,6 +285,8 @@ ID: a definir; 27 anos; Pescador de mergulho; Atol Abissal da Fenda Azul (Ilha d
 **Marco 6 (Pacto dos dois atóis):** Guia barcos de abrigo pelas rotas sob a Red Line.
 - "A água funda assusta quem olha de cima, mas lá embaixo é mais calmo que o cais."
 - "Se a corda puxar duas vezes, sobe devagar. Nada de pressa na pressão."
+**Papel:** Pescador de mergulho; quer comprar barco próprio.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":84,"id":"PESSOA-RENAN-COELHO","name":"Renan Coelho","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"pescador de mergulho","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Ilha dos Homens-Peixe","locId":null,"place":"Atol Abissal da Fenda Azul","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":27,"ageGroup":"adulto","common":true,"tags":["civil","Ilha dos Homens-Peixe"]} -->
 
 ## pessoa-terezinha-cruz — Terezinha Cruz
 `cultura: Atóis dos Despertos (X-Men / Marvel) · fonte: lore nova (pessoa comum)`
@@ -289,6 +299,8 @@ ID: a definir; 68 anos; Remendadeira de redes; Atol da Maré Rasa (East Blue); S
 **Marco 1 (Lei do registro):** Rasga os cartazes colados perto da sua casa toda madrugada.
 - "Rede rasgada deixa escapar o peixe bom e prende só o lixo. Igual lei malfeita."
 - "Senta na sombra, capitão. Aqui no atol a gente olha o coração, não o sangue."
+**Papel:** Remendadeira de redes; quer ver o atol livre de caçadores.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":85,"id":"PESSOA-TEREZINHA-CRUZ","name":"Terezinha Cruz","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"remendadeira de redes","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"Atol da Maré Rasa","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":68,"ageGroup":"idoso","common":true,"tags":["civil","East Blue"]} -->
 
 ## pessoa-iago-viana — Iago Viana
 `cultura: Atóis dos Despertos (X-Men / Marvel) · fonte: lore nova (pessoa comum)`
@@ -301,6 +313,8 @@ ID: a definir; 15 anos; Ajudante de convés civil; Atol da Maré Rasa (East Blue
 **Marco 6 (Pacto dos dois atóis):** Tira as luvas sem medo de ser denunciado.
 - "Deixa que eu esquento esse bule de café rápido, só não conta para o dono do barco."
 - "O mar é grande demais para ficar com medo do próprio corpo a vida toda."
+**Papel:** Ajudante de convés civil; quer trabalhar num cargueiro da Grand Line.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":86,"id":"PESSOA-IAGO-VIANA","name":"Iago Viana","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ajudante de convés civil","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"Atol da Maré Rasa","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":15,"ageGroup":"jovem","common":true,"tags":["civil","East Blue"]} -->
 
 ## pessoa-dalia-soares — Dália Soares
 `cultura: Atóis dos Despertos (X-Men / Marvel) · fonte: lore nova (pessoa comum)`
@@ -313,3 +327,5 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Marco 5 (Despertar da chama mental):** Acolhe vizinhos tontos no quintal servindo água com açúcar.
 - "Roupa suja de graxa sai fácil; difícil é tirar teimosia da cabeça de marinheiro."
 - "Confere os bolsos antes de largar o casaco no cesto, porque eu não devolvo segredo."
+**Papel:** Lavadeira de uniformes; quer manter a lavanderia neutra.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":87,"id":"PESSOA-DALIA-SOARES","name":"Dália Soares","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"lavadeira de uniformes","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Novo Mundo","locId":null,"place":"Atol do Ferro Vivo","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":46,"ageGroup":"adulto","common":true,"tags":["civil","Novo Mundo"]} -->

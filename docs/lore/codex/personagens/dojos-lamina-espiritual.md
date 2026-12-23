@@ -197,6 +197,8 @@ ID: a definir; 74 anos; Construtor de lanternas de água; Ilha das Lanternas Mol
 **Após Marco 1 (Sentença do Cais):** Recebe encomendas de marinheiros gratos pela absolvição no norte.
 - "Lanterna de afogado não leva ouro nem pressa, capitão. Só bambu seco e respeito."
 - "Quem ri perto da água à noite nunca perdeu ninguém numa tempestade."
+**Papel:** Construtor de lanternas de água; quer ensinar o ofício antes de parar.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":32,"id":"PESSOA-SHINJI-MATSUDA","name":"Shinji Matsuda","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"construtor de lanternas de água","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"Ilha das Lanternas Molhadas","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":74,"ageGroup":"idoso","common":true,"tags":["civil","East Blue"]} -->
 
 ## pessoa-ayumi-kato — Ayumi Kato
 `cultura: Dojôs da Lâmina Espiritual (Bleach) · fonte: lore nova (pessoa comum)`
@@ -209,6 +211,8 @@ ID: a definir; 10 anos; Ajudante de lanternas; Ilha das Lanternas Molhadas (East
 **Marco 3 (Fuga da ex-capitã):** Encanta-se ouvindo histórias de um gato preto mais rápido que o vento.
 - "Olha minha lanterna de baleia! Meu avô disse que se equilibrar direito ela vai até o farol."
 - "Você já viu uma espada que conversa? Deve ser legal ter amigo assim no barco!"
+**Papel:** Ajudante de lanternas; quer fazer uma lanterna de baleia que flutue longe.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":33,"id":"PESSOA-AYUMI-KATO","name":"Ayumi Kato","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ajudante de lanternas","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"Ilha das Lanternas Molhadas","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":10,"ageGroup":"crianca","common":true,"tags":["civil","East Blue"]} -->
 
 ## pessoa-genji-watanabe — Genji Watanabe
 `cultura: Dojôs da Lâmina Espiritual (Bleach) · fonte: lore nova (pessoa comum)`
@@ -221,6 +225,8 @@ ID: a definir; 46 anos; Barqueiro funerário civil; Cais dos Afogados Brancos (N
 **Marco 1 (Sentença do Cais):** Passa a conduzir barcos mistos com arqueiros espirituais sem atrito.
 - "No meu bote ninguém grita nem cospe na água. Aqui atravessamos em silêncio."
 - "O mar devolve tudo um dia, capitão. Melhor estar de consciência limpa quando ele devolver."
+**Papel:** Barqueiro funerário civil; quer trocar as tábuas do fundo do bote.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":34,"id":"PESSOA-GENJI-WATANABE","name":"Genji Watanabe","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"barqueiro funerário civil","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"Cais dos Afogados Brancos","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":46,"ageGroup":"adulto","common":true,"tags":["civil","North Blue"]} -->
 
 ## pessoa-hanae-kimura — Hanae Kimura
 `cultura: Dojôs da Lâmina Espiritual (Bleach) · fonte: lore nova (pessoa comum)`
@@ -233,6 +239,8 @@ ID: a definir; 40 anos; Cozinheira de mosteiro; Mosteiro da Geada de Verão (Gra
 **Marco 2 (Gruta da Lâmina Muda):** Passa uma semana servindo caldo quente para feridos do cerco.
 - "Guarda esse aço na porta e lava a mão. Ninguém come na minha mesa cheirando a ferrugem."
 - "Treinar até cair parece bonito até o estômago roncar no meio do duelo."
+**Papel:** Cozinheira de mosteiro; quer manter a despensa cheia no inverno.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":35,"id":"PESSOA-HANAE-KIMURA","name":"Hanae Kimura","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"cozinheira de mosteiro","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Grand Line","locId":null,"place":"Mosteiro da Geada de Verão","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":40,"ageGroup":"adulto","common":true,"tags":["civil","Grand Line"]} -->
 
 ## pessoa-taro-yoshida — Taro Yoshida
 `cultura: Dojôs da Lâmina Espiritual (Bleach) · fonte: lore nova (pessoa comum)`
@@ -245,6 +253,8 @@ ID: a definir; 15 anos; Ajudante de forja fria; Ilha da Forja Silenciosa (North 
 **Após Marco 2 (Gruta da Lâmina Muda):** Ganha bolsa de aprendiz para estudar ligas frias contra almas famintas.
 - "Esse aço cantou baixo na água! Se bater mais duas vezes, segura qualquer choque."
 - "Não encosta na bigorna quente não, capitão, que eu acabei de limpar."
+**Papel:** Ajudante de forja fria; quer forjar sua primeira lâmina digna de nome.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":36,"id":"PESSOA-TARO-YOSHIDA","name":"Taro Yoshida","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ajudante de forja fria","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"Ilha da Forja Silenciosa","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":15,"ageGroup":"jovem","common":true,"tags":["civil","North Blue"]} -->
 
 ## pessoa-chiyo-aoki — Chiyo Aoki
 `cultura: Dojôs da Lâmina Espiritual (Bleach) · fonte: lore nova (pessoa comum)`
@@ -257,6 +267,8 @@ ID: a definir; 28 anos; Tecelã de faixas de punho; Ilha da Forja Silenciosa (No
 **Marco 4 (Choque dos três capitães):** Passa a receber pedidos de espadachins livres do Novo Mundo.
 - "Cabo solto derruba espadachim antes do inimigo encostar. Deixa eu refazer esse nó."
 - "Frio aqui endurece a mão, mas algodão bem trançado segura o suor na hora certa."
+**Papel:** Tecelã de faixas de punho; quer abrir banca própria.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":37,"id":"PESSOA-CHIYO-AOKI","name":"Chiyo Aoki","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"tecelã de faixas de punho","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"Ilha da Forja Silenciosa","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":28,"ageGroup":"adulto","common":true,"tags":["civil","North Blue"]} -->
 
 ## pessoa-masao-fujita — Masao Fujita
 `cultura: Dojôs da Lâmina Espiritual (Bleach) · fonte: lore nova (pessoa comum)`
@@ -269,6 +281,8 @@ ID: a definir; 68 anos; Sineiro de vigília; Rocha do Sino de Cinza (Portal do I
 **Marco 5 (Mar de almas no Portal):** Vira referência por avisar a maré uma hora antes.
 - "Se o sino bater três vezes seguidas, corre para o convés e fecha as escotilhas."
 - "Já estou surdo de um ouvido, mas sinto no osso quando a Fenda mexe."
+**Papel:** Sineiro de vigília; quer aguentar mais um ano no campanário.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":38,"id":"PESSOA-MASAO-FUJITA","name":"Masao Fujita","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"sineiro de vigília","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Portal do Inferno","locId":null,"place":"Rocha do Sino de Cinza","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":68,"ageGroup":"idoso","common":true,"tags":["civil","Portal do Inferno"]} -->
 
 ## pessoa-rina-mori — Rina Mori
 `cultura: Dojôs da Lâmina Espiritual (Bleach) · fonte: lore nova (pessoa comum)`
@@ -281,3 +295,5 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Marco 6 (Eco da Cadeira Negra):** Dobra as entregas de óleo e incenso às vigílias.
 - "Não mistura meu frete com briga de capitão, por favor. Só quero descarregar e sair."
 - "Quando a pressão pesa nesse canal, segura o timão com as duas mãos e não olha para trás."
+**Papel:** Timoneira de barco de suprimentos; quer comprar casco reforçado contra névoa.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":39,"id":"PESSOA-RINA-MORI","name":"Rina Mori","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"timoneira de barco de suprimentos","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Novo Mundo","locId":null,"place":"Fortaleza das Mil Pétalas","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":31,"ageGroup":"adulto","common":true,"tags":["civil","Novo Mundo"]} -->

@@ -1,0 +1,63 @@
+# Eventos e festas no jogo: Guildas de Caçadores (Hunter x Hunter)
+
+## EVC-031 — A menina do mapa
+`cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CULTURE_EVENTS`
+[mestre] **Sinal:** Uma mãe segura um sapatinho na porta da guilda. A filha seguiu um mapa desenhado em guardanapo e entrou nas grutas da maré. Dois caçadores novos sabem em qual, e querem combinar o preço primeiro.
+[mestre] **Escolha A 4:** A menina está numa pedra alta, guardando um tesouro de conchas. Aceita dividir, se carregarem no colo.
+[mestre] **Escolha B 4:** Eles sabem mesmo o caminho. Na volta, um deles devolve a parte dele à mãe, sem jeito.
+[mestre] **Escolha C 4:** Trinta tochas, trinta moedas. Uma delas acha a menina.
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":30,"id":"EVC-031","culture":5,"scope":"local","title":"A menina do mapa","regions":["East Blue"],"figures":[],"t":{"sinal":"§Sinal","a":["Entrar nas grutas antes da maré","A água sobe depressa ali","ferida","§Escolha A 4",2,["paz"]],"b":["Pagar os dois para irem junto","Podem sumir na primeira curva","moedas","§Escolha B 4",1],"c":["Vender tochas a quem está procurando","A mãe está sem nada nas mãos","","§Escolha C 4",-1,["paga"]]}} -->
+
+## EVC-032 — Atadura pesada
+`cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CULTURE_EVENTS`
+[mestre] **Sinal:** A noite é de luta sem aura, gente do bairro, crianças na primeira fila. Um lutador velho cai de um soco que não devia pesar tanto. Ele aponta para as ataduras do rapaz. Já tem copo voando.
+[mestre] **Escolha A 4:** A atadura brilha no escuro. O rapaz, vermelho, diz que só queria que o pai visse. O velho o chama para treinar.
+[mestre] **Escolha B 4:** A banca enche, e o tablado cai. O bando sai com o dinheiro e uma cadeira presa no pescoço de alguém.
+[mestre] **Escolha C 4:** Passam pelo convés do bando, que perde a pintura da amurada para um desenho de luvas.
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":31,"id":"EVC-032","culture":5,"scope":"local","title":"Atadura pesada","regions":["West Blue"],"figures":[],"t":{"sinal":"§Sinal","a":["Subir e desenrolar a atadura","O rapaz tem outra mão","ferida","§Escolha A 4",2,["paz"]],"b":["Aceitar aposta enquanto ninguém decide","Perdedor também sabe subir no tablado","","§Escolha B 4",-2,["paga"]],"c":["Tirar as crianças da primeira fila","Copo não tem mira","casco","§Escolha C 4",1]}} -->
+
+## EVC-033 — A tenda de graça
+`cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CULTURE_EVENTS`
+[mestre] **Sinal:** {1} atende de graça numa tenda de lona e grita com o dono da botica, que trouxe três amigos largos. Atrás dele, uma fila de estivadores verdes de peixe estragado tenta não rir.
+[mestre] **Escolha A 4:** A tenda fica em pé, o capitão mais ou menos. {1} costura o corte reclamando que assim não ganha dinheiro nunca.
+[mestre] **Escolha B 4:** Esfregam o convés duas vezes. {1} deixa um vidro de remédio e uma conta de zero moedas, assinada.
+[mestre] **Escolha C 4:** A lona cai. Um estivador verde anota o nome do navio com a mão tremendo.
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":32,"id":"EVC-033","culture":5,"scope":"local","title":"A tenda de graça","regions":["West Blue"],"figures":["CAN-LEORIO-PARADINIGHT"],"t":{"sinal":"§Sinal","a":["Ficar entre os três e a tenda","Eles ocupam a rua toda","ferida","§Escolha A 4",2,["paz"]],"b":["Emprestar o convés como enfermaria","Peixe estragado é o que é","dia","§Escolha B 4",1],"c":["Derrubar a lona para o boticário","A fila está fraca, não cega","nome","§Escolha C 4",-2,["paga"]]}} -->
+
+## EVC-034 — Envelopes trocados
+`cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CULTURE_EVENTS`
+[mestre] **Sinal:** Um escrivão da guilda chora em cima de dois envelopes. Trocou os lacres: os caçadores foram atrás de um mercador que nunca fez nada, e um assassino recebeu os votos de boa viagem.
+[mestre] **Escolha A 4:** O primeiro tiro é na vela. O segundo não vem, porque alguém enfim abriu o envelope. O mercador abraça até o mastro.
+[mestre] **Escolha B 4:** Sai na capa. O escrivão perde o emprego e o mercador perde mais um dia.
+[mestre] **Escolha C 4:** Ele passa a noite vestido de peixeira. Passa bem, dizem.
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":33,"id":"EVC-034","culture":5,"scope":"regional","title":"Envelopes trocados","regions":["Grand Line"],"figures":[],"t":{"sinal":"§Sinal","a":["Alcançar os caçadores e mostrar o erro","Eles atiram antes de ler","casco","§Escolha A 4",2,["paz"]],"b":["Vender a história ao jornal","A guilda lê jornal","nome","§Escolha B 4",-1,["paga"]],"c":["Pedir ao porto que esconda o mercador","O porto quer saber por quê","dia","§Escolha C 4",1]}} -->
+
+## EVC-035 — A joia que era vidro
+`cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CULTURE_EVENTS`
+[mestre] **Sinal:** O leilão ia bem até {1} gritar, do fundo, que a relíquia era vidro. Saiu pela janela. Agora dois sindicatos se olham, os portões desceram, e o vidro continua muito bonito no pedestal.
+[mestre] **Escolha A 4:** O capitão risca o copo com a joia, e a joia é que risca. Uma garrafa voa. Depois, por milagre, uma gargalhada.
+[mestre] **Escolha B 4:** O pânico faz desconto. Na revista, uma das peças do bando também era vidro.
+[mestre] **Escolha C 1:** Tirar os criados pelos canais de serviço
+[mestre] **Escolha C 4:** No último túnel, {1} está sentado, comendo. Aponta a saída certa e pede que não digam que ele estava ali.
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":34,"id":"EVC-035","culture":5,"scope":"regional","title":"A joia que era vidro","regions":["Novo Mundo"],"figures":["CAN-GING-FREECSS"],"t":{"sinal":"§Sinal","a":["Provar que é vidro antes que atirem","Alguém pagou por aquilo","ferida","§Escolha A 4",2,["paz"]],"b":["Comprar barato de quem está fugindo","A saída tem duas revistas","","§Escolha B 4",-1,["paga"]],"c":["§Escolha C 1","Os túneis são estreitos","casco","§Escolha C 4",1]}} -->
+
+## EVC-036 — A dívida da menina de laço
+`cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CULTURE_EVENTS`
+[mestre] **Sinal:** {1}, de laço e vestido, cobra uma dívida antiga de um joalheiro que se dizia morto. Ele está branco. Na porta, três ladrões veem uma menina sozinha e se acham com sorte.
+[mestre] **Escolha A 4:** Riem, e acertam o capitão. {1} suspira. O telhado do vizinho ganha três ladrões.
+[mestre] **Escolha B 4:** {1} dá um empurrãozinho no mediador, que descobre onde fica a parede. Aceita o acordo.
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":35,"id":"EVC-036","culture":5,"scope":"raro","title":"A dívida da menina de laço","regions":["East Blue"],"figures":["CAN-BISCUIT-KRUEGER"],"t":{"sinal":"§Sinal","a":["Avisar os ladrões para irem embora","Eles vão rir do aviso","ferida","§Escolha A 4",2],"b":["Propor que ele pague trabalhando","Ela testa quem fala em nome dos outros","dia","§Escolha B 4",1],"c":["Ajudar os ladrões","É só uma menina","ferida","Não é só uma menina.",-2]}} -->
+
+## EVC-083 — Feira do Peso Limpo
+`cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CULTURE_EVENTS`
+[mestre] **Sinal:** Balanças polidas e fitas azuis. Hoje ninguém rouba no peso, ou pelo menos ninguém confessa. {1} apalpa os bolsos pela quarta vez: sumiu o peso menor da balança mestra.
+[mestre] **Escolha A 4:** Está no bolso de um menino, que queria saber quanto pesa um segredo. {1} deixa ele pesar.
+[mestre] **Escolha B 4:** O bando descobre que o chapéu do capitão pesa mais que o gato do navio vizinho.
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":82,"id":"EVC-083","culture":5,"scope":"festa","title":"Feira do Peso Limpo","regions":["East Blue"],"figures":["PESSOA-CELIO-FURTADO"],"t":{"sinal":"§Sinal","a":["Procurar o peso pela feira","Todo mundo tem um palpite","dia","§Escolha A 4",1],"b":["Pesar alguma coisa inútil","Moeda raspada aqui sai caro","","§Escolha B 4",1,["alegria"]]}} -->
+
+## EVC-084 — Noite das Fichas de Lata
+`cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CULTURE_EVENTS`
+[mestre] **Sinal:** Hoje o prêmio é ficha de lata e milho com manteiga. Tem braço de ferro e corrida de saco. {1} põe pano molhado na testa de um campeão de saco e pergunta se alguém tem gelo.
+[mestre] **Escolha A 4:** O gelo resolve três galos e uma briga de casal.
+[mestre] **Escolha B 4:** O capitão cai na segunda passada. A criança que ganha oferece uma revanche.
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":83,"id":"EVC-084","culture":5,"scope":"festa","title":"Noite das Fichas de Lata","regions":["West Blue"],"figures":["PESSOA-MONICA-BRAGA"],"t":{"sinal":"§Sinal","a":["Trazer o gelo da despensa","O peixe do bando vai reclamar","comida","§Escolha A 4",1],"b":["Entrar na corrida de saco","Sem arma e sem poder no pátio","","§Escolha B 4",1,["alegria"]]}} -->

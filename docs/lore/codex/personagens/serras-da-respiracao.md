@@ -232,6 +232,8 @@ ID: a definir; 70 anos; Carvoeiro de serra; Vila dos Ferreiros do Sol (South Blu
 **Marco 4 (Ataque à Vila dos Ferreiros):** Trabalha dobrado reconstruindo fornos em trilhas escondidas.
 - "Carvão úmido estraga a têmpera e faz o ferreiro jogar martelo na gente."
 - "O sol já está baixando, capitão. Desce logo para o cais antes que o frio aperte."
+**Papel:** Carvoeiro de serra; quer entregar carvão limpo sem fumaça aos ferreiros.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":48,"id":"PESSOA-EURICO-ROCHA","name":"Eurico Rocha","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Serras da Respiração (Demon Slayer)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"carvoeiro de serra","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":null,"place":"Vila dos Ferreiros do Sol","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":70,"ageGroup":"idoso","common":true,"tags":["civil","South Blue"]} -->
 
 ## pessoa-fatima-bezerra — Fátima Bezerra
 `cultura: Serras da Respiração (Demon Slayer) · fonte: lore nova (pessoa comum)`
@@ -244,6 +246,8 @@ ID: a definir; 43 anos; Jardineira de glicínia; Serra da Névoa de Glicínia (S
 **Marco 1 (Montanha das aranhas):** Vende todo o estoque de sachês para viajantes assustados.
 - "Leva um ramo seco na cabine. Não substitui espada boa, mas ajuda a dormir em paz."
 - "Poda errada mata o galho inteiro. Deixa que eu corto para você."
+**Papel:** Jardineira de glicínia; quer manter a cerca viva fechada.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":49,"id":"PESSOA-FATIMA-BEZERRA","name":"Fátima Bezerra","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Serras da Respiração (Demon Slayer)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"jardineira de glicínia","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":null,"place":"Serra da Névoa de Glicínia","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":43,"ageGroup":"adulto","common":true,"tags":["civil","South Blue"]} -->
 
 ## pessoa-caua-silveira — Cauã Silveira
 `cultura: Serras da Respiração (Demon Slayer) · fonte: lore nova (pessoa comum)`
@@ -256,6 +260,8 @@ ID: a definir; 9 anos; Colhedor de pêssegos; Encosta do Pêssego Seco (South Bl
 **Marco 6 (Aurora sobre o Templo):** Pela primeira vez vê a vila acender fogueira depois do escurecer.
 - "Se você trouxer uma cabaça vazia do mercado, eu te dou dois sacos de pêssego bem doce!"
 - "Meu avô disse que respirar fundo faz a gente subir o morro correndo sem cansar!"
+**Papel:** Colhedor de pêssegos; quer assoprar uma cabaça igual aos caçadores.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":50,"id":"PESSOA-CAUA-SILVEIRA","name":"Cauã Silveira","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Serras da Respiração (Demon Slayer)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"colhedor de pêssegos","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":null,"place":"Encosta do Pêssego Seco","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":9,"ageGroup":"crianca","common":true,"tags":["civil","South Blue"]} -->
 
 ## pessoa-jurema-brito — Jurema Brito
 `cultura: Serras da Respiração (Demon Slayer) · fonte: lore nova (pessoa comum)`
@@ -268,6 +274,8 @@ ID: a definir; 39 anos; Barqueira de minério civil; Cidadela da Forja Salgada (
 **Marco 4 (Ataque à Vila dos Ferreiros):** Faz entregas noturnas só com escolta armada.
 - "Areia solar pesa o dobro de pedra comum. Distribui direito ou a proa afunda."
 - "Depois que o sol some atrás do pico, meu barco não solta cabo por ouro nenhum."
+**Papel:** Barqueira de minério civil; quer quitar o reparo do casco.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":51,"id":"PESSOA-JUREMA-BRITO","name":"Jurema Brito","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Serras da Respiração (Demon Slayer)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"barqueira de minério civil","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":"LOC-004","place":"Cidadela da Forja Salgada","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":39,"ageGroup":"adulto","common":true,"tags":["civil","South Blue"]} -->
 
 ## pessoa-jair-santana — Jair Santana
 `cultura: Serras da Respiração (Demon Slayer) · fonte: lore nova (pessoa comum)`
@@ -280,6 +288,8 @@ ID: a definir; 16 anos; Ajudante de botica; Encosta da Chama e do Veneno (Grand 
 **Marco 5 (Treinamento das serras unidas):** É aceito como carregador de suprimentos médicos da campanha.
 - "Não encosta o dedo nesse pilão sem luva, capitão, que isso arde até em gente viva."
 - "Se o pulmão aguentar a subida dessa encosta sem abrir a boca, já está meio caminho andado."
+**Papel:** Ajudante de botica; quer virar caçador noturno para proteger a irmã.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":52,"id":"PESSOA-JAIR-SANTANA","name":"Jair Santana","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Serras da Respiração (Demon Slayer)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ajudante de botica","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Grand Line","locId":null,"place":"Encosta da Chama e do Veneno","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":16,"ageGroup":"jovem","common":true,"tags":["civil","Grand Line"]} -->
 
 ## pessoa-tania-neves — Tânia Neves
 `cultura: Serras da Respiração (Demon Slayer) · fonte: lore nova (pessoa comum)`
@@ -292,6 +302,8 @@ ID: a definir; 52 anos; Boticária de antídotos; Encosta da Chama e do Veneno (
 **Após Marco 3 (Porto das lanternas vermelhas):** Trabalha três dias seguidos tratando queimaduras e fumaça dos sobreviventes.
 - "Veneno de serra não espera coragem, capitão. Toma logo esse amargo antes que o braço inche."
 - "Quem quebra frasco limpo na minha mesa paga o dobro na próxima ferida."
+**Papel:** Boticária de antídotos; quer criar pomada rápida para queimaduras de fogo.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":53,"id":"PESSOA-TANIA-NEVES","name":"Tânia Neves","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Serras da Respiração (Demon Slayer)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"boticária de antídotos","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Grand Line","locId":null,"place":"Encosta da Chama e do Veneno","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":52,"ageGroup":"adulto","common":true,"tags":["civil","Grand Line"]} -->
 
 ## pessoa-rubens-braga — Rubens Braga
 `cultura: Serras da Respiração (Demon Slayer) · fonte: lore nova (pessoa comum)`
@@ -304,6 +316,8 @@ ID: a definir; 47 anos; Piloto de barcaça de braseiro; Ilhota da Fornalha Solar
 **Marco 5 (Treinamento das serras unidas):** Guia comboios de apoio entre a Grand Line e a Fornalha Solar.
 - "Aqui perto da Fenda, chama apagada é convite para desgraça. Confere o pavio."
 - "Respirar devagar segura o medo melhor do que gritar no convés."
+**Papel:** Piloto de barcaça de braseiro; quer voltar inteiro para a irmã no South Blue.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":54,"id":"PESSOA-RUBENS-BRAGA","name":"Rubens Braga","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Serras da Respiração (Demon Slayer)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"piloto de barcaça de braseiro","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Portal do Inferno","locId":null,"place":"Ilhota da Fornalha Solar","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":47,"ageGroup":"adulto","common":true,"tags":["civil","Portal do Inferno"]} -->
 
 ## pessoa-vania-magalhaes — Vânia Magalhães
 `cultura: Serras da Respiração (Demon Slayer) · fonte: lore nova (pessoa comum)`
@@ -316,3 +330,5 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Marco 2 (Barcaça do sono sem fim):** Dobra o movimento de marinheiros querendo aço bem afiado para viajar à noite.
 - "Lâmina cega cansa o braço e mata o dono. Deixa aqui que amanhã corta vento."
 - "Não precisa de aço solar para cortar corda direito — só cuidado e pedra boa."
+**Papel:** Polidora de lâminas comuns; quer aprender a polir aço solar um dia.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":55,"id":"PESSOA-VANIA-MAGALHAES","name":"Vânia Magalhães","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Serras da Respiração (Demon Slayer)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"polidora de lâminas comuns","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":"LOC-004","place":"Cidadela da Forja Salgada","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":30,"ageGroup":"adulto","common":true,"tags":["civil","South Blue"]} -->

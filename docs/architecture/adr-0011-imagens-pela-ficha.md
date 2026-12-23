@@ -1,4 +1,4 @@
-# ADR-0010: Imagens presas à ficha, com o servidor dono do gasto
+# ADR-0011: Imagens presas à ficha, com o servidor dono do gasto
 
 - **Status:** Accepted (2026-12-23)
 - **Contexto:** o Jhon pediu imagem em estilo anime para quem aparece na narração, para ilhas e itens, e para o que já existe. Receita em `design/art/guia-ilustracoes.md`; plano em `docs/superpowers/plans/2026-12-23-imagens-no-jogo.md`.

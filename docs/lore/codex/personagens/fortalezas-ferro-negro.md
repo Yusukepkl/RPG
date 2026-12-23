@@ -168,6 +168,8 @@ ID: a definir; 70 anos; Seleiro de correias de armadura; Fortaleza do Falcão de
 **Após Marco 1 (Tomada da Fortaleza):** Ganha contrato fixo para equipar a guarda de inverno.
 - "Peitoral de ferro não presta se a alça estoura no primeiro tombo."
 - "Não vem apressar costura grossa, capitão. Couro mal furado rasga no gelo."
+**Papel:** Seleiro de correias de armadura; quer entregar fivelas firmes que não abram no meio da luta.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":64,"id":"PESSOA-GERALDO-SIQUEIRA","name":"Geraldo Siqueira","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Fortalezas do Ferro Negro (Berserk)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"seleiro de correias de armadura","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"Fortaleza do Falcão de Gelo","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":70,"ageGroup":"idoso","common":true,"tags":["civil","North Blue"]} -->
 
 ## pessoa-vanda-correia — Vanda Correia
 `cultura: Fortalezas do Ferro Negro (Berserk) · fonte: lore nova (pessoa comum)`
@@ -180,6 +182,8 @@ ID: a definir; 45 anos; Enfermeira de sutura; Fortaleza do Falcão de Gelo (Nort
 **Após Marco 2 (Partida da lâmina solitária):** Trata soldados abatidos enquanto a tropa perde o rumo na neve.
 - "Fecha a boca e morde esse couro. Aqui não tem magia para apagar dor."
 - "Cicatriz feia significa que você saiu andando. Para de reclamar."
+**Papel:** Enfermeira de sutura; quer montar enfermaria longe da umidade do quartel.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":65,"id":"PESSOA-VANDA-CORREIA","name":"Vanda Correia","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Fortalezas do Ferro Negro (Berserk)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"enfermeira de sutura","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"Fortaleza do Falcão de Gelo","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":45,"ageGroup":"adulto","common":true,"tags":["civil","North Blue"]} -->
 
 ## pessoa-igor-machado — Igor Machado
 `cultura: Fortalezas do Ferro Negro (Berserk) · fonte: lore nova (pessoa comum)`
@@ -192,6 +196,8 @@ ID: a definir; 11 anos; Carregador de água da mina; Rocha da Mina do Velho Ferr
 **Marco 1 (Tomada da Fortaleza):** Com o inverno calmo, ganha folga aos domingos para brincar.
 - "Água limpa da nascente! Os mineiros dizem que meu braço já está ficando forte!"
 - "Olha essa pedra brilhando! Um dia eu derreto um monte e faço uma âncora gigante!"
+**Papel:** Carregador de água da mina; quer ter um martelo de ferreiro.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":66,"id":"PESSOA-IGOR-MACHADO","name":"Igor Machado","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Fortalezas do Ferro Negro (Berserk)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"carregador de água da mina","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"Rocha da Mina do Velho Ferro","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":11,"ageGroup":"crianca","common":true,"tags":["civil","North Blue"]} -->
 
 ## pessoa-marlene-nunes — Marlene Nunes
 `cultura: Fortalezas do Ferro Negro (Berserk) · fonte: lore nova (pessoa comum)`
@@ -204,6 +210,8 @@ ID: a definir; 36 anos; Barqueira de carga de ferro; Baía das Espadas Enterrada
 **Marco 3 (Cerco sem lua):** Passa a recusar fretes noturnos perto de recifes sem farol.
 - "Ferro não boia, capitão. Se empilhar errado, vamos todos conhecer o fundo."
 - "Não me importa quem ganhou a guerra ontem; hoje o frete paga adiantado."
+**Papel:** Barqueira de carga de ferro; quer comprar casco de carvalho grosso.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":67,"id":"PESSOA-MARLENE-NUNES","name":"Marlene Nunes","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Fortalezas do Ferro Negro (Berserk)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"barqueira de carga de ferro","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"Baía das Espadas Enterradas","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":36,"ageGroup":"adulto","common":true,"tags":["civil","North Blue"]} -->
 
 ## pessoa-gervasio-caldas — Gervásio Caldas
 `cultura: Fortalezas do Ferro Negro (Berserk) · fonte: lore nova (pessoa comum)`
@@ -216,6 +224,8 @@ ID: a definir; 66 anos; Mineiro aposentado e vigia; Rocha da Mina do Velho Ferro
 **Marco 4 (Torre da fogueira):** Acolhe famílias refugiadas nos galpões secos da mina.
 - "Lampião piscou azul, sai correndo sem olhar atrás. O ar do túnel avisa antes de matar."
 - "Sobreviver aqui não tem glória nenhuma: é só teimosia e bota firme."
+**Papel:** Mineiro aposentado e vigia; quer ver o neto fora dos túneis fundos.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":68,"id":"PESSOA-GERVASIO-CALDAS","name":"Gervásio Caldas","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Fortalezas do Ferro Negro (Berserk)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"mineiro aposentado e vigia","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"Rocha da Mina do Velho Ferro","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":66,"ageGroup":"idoso","common":true,"tags":["civil","North Blue"]} -->
 
 ## pessoa-jandira-campos — Jandira Campos
 `cultura: Fortalezas do Ferro Negro (Berserk) · fonte: lore nova (pessoa comum)`
@@ -228,6 +238,8 @@ ID: a definir; 16 anos; Ajudante de amolar e salgar aço; Plataforma do Ferro Co
 **Marco 5 (Muralha da Fenda Rubra):** É promovida a ajudante de linha de frente sob Íris Monteiro.
 - "Lâmina sem sal aqui em GL-013 não vale nem remo podre. Passa direito!"
 - "Medo todo mundo tem, capitão. A diferença é não soltar o cabo."
+**Papel:** Ajudante de amolar e salgar aço; quer ganhar posto na muralha da Fenda.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":69,"id":"PESSOA-JANDIRA-CAMPOS","name":"Jandira Campos","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Fortalezas do Ferro Negro (Berserk)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ajudante de amolar e salgar aço","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Portal do Inferno","locId":null,"place":"Plataforma do Ferro Consagrado","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":16,"ageGroup":"jovem","common":true,"tags":["civil","Portal do Inferno"]} -->
 
 ## pessoa-diogo-batista — Diogo Batista
 `cultura: Fortalezas do Ferro Negro (Berserk) · fonte: lore nova (pessoa comum)`
@@ -240,6 +252,8 @@ ID: a definir; 33 anos; Operador de barcaça civil; Cidadela da Fenda Rubra (Por
 **Marco 5 (Muralha da Fenda Rubra):** Chefia as entregas de emergência entre a Grand Line e GL-013.
 - "Não pergunta o que subiu ontem à noite. Descarrega o sal e sobe no barco."
 - "Cabo bem lubrificado salva mais gente aqui do que discurso bonito."
+**Papel:** Operador de barcaça civil; quer pagar a aposentadoria do pai no North Blue.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":70,"id":"PESSOA-DIOGO-BATISTA","name":"Diogo Batista","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Fortalezas do Ferro Negro (Berserk)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"operador de barcaça civil","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Portal do Inferno","locId":"LOC-007","place":"Cidadela da Fenda Rubra","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":33,"ageGroup":"adulto","common":true,"tags":["civil","Portal do Inferno"]} -->
 
 ## pessoa-neide-farias — Neide Farias
 `cultura: Fortalezas do Ferro Negro (Berserk) · fonte: lore nova (pessoa comum)`
@@ -252,3 +266,5 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Marco 6 (Planície dos Apóstolos):** Vende rações em dobro para tropas desconfiadas do exército branco.
 - "Carne bem salgada aguenta três meses de chuva. Pão mole não sustenta ninguém no norte."
 - "Leva extra no porão, capitão: inverno aqui sempre chega mais cedo do que o calendário."
+**Papel:** Cozinheira de carne salgada; quer manter a despensa seca.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":71,"id":"PESSOA-NEIDE-FARIAS","name":"Neide Farias","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Fortalezas do Ferro Negro (Berserk)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"cozinheira de carne salgada","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"Baía das Espadas Enterradas","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":48,"ageGroup":"adulto","common":true,"tags":["civil","North Blue"]} -->

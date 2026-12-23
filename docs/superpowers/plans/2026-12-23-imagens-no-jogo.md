@@ -39,4 +39,4 @@
 ### Task 5: Telas
 - [x] Jogar ("Nesta cena" e o topo com a ilha), Local, Dossiê, Tripulação, Equipamento, Atlas
 ### Task 6: Provas
-- [x] `scripts/test-imagens.mjs`, suíte inteira, tsc, build, capturas, ADR 0010, GDD, PROGRESSO
+- [x] `scripts/test-imagens.mjs`, suíte inteira, tsc, build, capturas, ADR 0011, GDD, PROGRESSO
