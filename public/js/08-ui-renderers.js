@@ -1985,30 +1985,14 @@ function renderBanco() {
     <div class="card p-4 space-y-3 border-sky-500/40">
       <div class="flex flex-wrap items-center justify-between gap-2">
         <div>
-          <h3 class="font-display text-base font-bold text-sky-200">Bateria de Testes (a cada 10 cenas) & Limpeza de Testes</h3>
-          <p class="text-[11px] text-slate-400">Exige Dossiês (NPC+Item), Combate Naval, Mercado/Dívida, Prisioneiro, Cartaz, Marinha, Moral, Clima e Auditoria.</p>
+          <h3 class="font-display text-base font-bold text-sky-200">Bateria de continuidade (a cada 10 cenas)</h3>
+          <p class="text-[11px] text-slate-400">Confere catálogos, travas, saves e auditoria, sem mexer na história.</p>
         </div>
         <div class="flex flex-wrap gap-1.5">
           <button id="btn-run-battery10" class="px-3 py-1.5 rounded-lg bg-emerald-500 text-slate-950 font-bold text-xs">Rodar Bateria Agora</button>
-          <button id="btn-run-2scenes" class="px-3 py-1.5 rounded-lg bg-sky-500/25 border border-sky-400/50 text-sky-100 font-semibold text-xs">Testar 2 Cenas</button>
-          <button id="btn-purge-tests" class="px-3 py-1.5 rounded-lg bg-rose-500/20 border border-rose-400/50 text-rose-200 font-semibold text-xs">Limpar Testes</button>
         </div>
       </div>
-      ${(state.savedTestScenes || []).length ? state.savedTestScenes.map(sc => `
-        <div class="p-3 rounded-lg bg-slate-900 border border-emerald-500/35 text-xs space-y-1.5">
-          <div class="flex flex-wrap items-center justify-between gap-2">
-            <strong class="text-emerald-200">${esc(sc.title)}</strong>
-            <span class="pill !py-0 !px-1.5 !text-[9px] bg-emerald-500/20 text-emerald-200">Salva · Dia ${sc.day} · Cena ${sc.sceneNumber}</span>
-          </div>
-          <p class="text-slate-300 text-[11px]">${esc(sc.premise)}</p>
-          <p class="text-amber-200/90 text-[11px]">${esc(sc.outcome)}</p>
-          <div class="flex flex-wrap gap-1 pt-1">
-            ${(sc.systemsChecked || []).map(tag => `<span class="pill !py-0 !px-1.5 !text-[9px] bg-slate-800 text-slate-200">${esc(tag)}</span>`).join('')}
-          </div>
-        </div>
-      `).join('') : '<div class="text-xs text-slate-400">Nenhuma cena de teste salva ainda. Clique no botão para rodar as 2 cenas em sequência e salvar a Cena 1.</div>'}
-      ${state.lastStressReport ? `<div class="p-2.5 rounded bg-slate-950 border border-slate-800 text-[11px] space-y-0.5 text-slate-300"><div class="text-sky-300 font-semibold">Relatório (${esc(state.lastStressReport.when)}):</div>${state.lastStressReport.lines.map(l => `<div>• ${esc(l)}</div>`).join('')}</div>` : ''}
-      ${(state.auditBatteryLogs || []).length ? `<div class="p-2.5 rounded-lg bg-slate-950/90 border border-emerald-500/35 text-[11px] space-y-1"><div class="flex justify-between"><strong class="text-emerald-300">Última Bateria (10 cenas): ${esc(state.auditBatteryLogs[0].when)}</strong><span class="text-amber-200 font-bold">${state.auditBatteryLogs[0].passed}/${state.auditBatteryLogs[0].total} OK</span></div><div class="grid sm:grid-cols-3 gap-1">${state.auditBatteryLogs[0].checks.map(ck => `<div class="${ck.ok ? 'text-emerald-200' : 'text-rose-300'}">${ck.ok ? '✓' : '✗'} ${esc(ck.name)}</div>`).join('')}</div></div>` : '<div class="text-[11px] text-slate-400">Nenhuma cena fictícia de teste salva. A bateria roda automaticamente a cada 10 cenas (ou clique em <strong>Rodar Bateria Agora</strong>).</div>'}
+      ${(state.auditBatteryLogs || []).length ? `<div class="p-2.5 rounded-lg bg-slate-950/90 border border-emerald-500/35 text-[11px] space-y-1"><div class="flex justify-between"><strong class="text-emerald-300">Última Bateria (10 cenas): ${esc(state.auditBatteryLogs[0].when)}</strong><span class="text-amber-200 font-bold">${state.auditBatteryLogs[0].passed}/${state.auditBatteryLogs[0].total} OK</span></div><div class="grid sm:grid-cols-3 gap-1">${state.auditBatteryLogs[0].checks.map(ck => `<div class="${ck.ok ? 'text-emerald-200' : 'text-rose-300'}">${ck.ok ? '✓' : '✗'} ${esc(ck.name)}</div>`).join('')}</div></div>` : '<div class="text-[11px] text-slate-400">Nenhuma bateria ainda. Ela roda automaticamente a cada 10 cenas (ou clique em <strong>Rodar Bateria Agora</strong>).</div>'}
     </div>
     <div class="card p-4 space-y-2.5 border-amber-500/30">
       <div class="flex flex-wrap items-center justify-between gap-2">
@@ -2313,10 +2297,6 @@ function renderMesa() {
   };
   const btnBat = document.getElementById('btn-run-battery10');
   if (btnBat) btnBat.onclick = () => { const r = run10SceneAuditBattery('manual'); saveState(); renderMesa(); showToast(`Bateria concluída: ${r.passed}/${r.total} OK!`, 'ok'); };
-  const btnPurge = document.getElementById('btn-purge-tests');
-  if (btnPurge) btnPurge.onclick = () => purgeFictionalTestScenes();
-  const btn2s = document.getElementById('btn-run-2scenes');
-  if (btn2s) btn2s.onclick = () => runTwoSceneStressTest();
   document.getElementById('btn-vec-search').onclick = () => {
     const q = document.getElementById('vec-query').value.trim();
     const res = vectorSearch(q, { includeHiddenTruth: true });

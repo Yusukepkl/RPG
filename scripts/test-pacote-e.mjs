@@ -266,5 +266,222 @@ await t('REG-12: ação do jogador deixa registro; passo interno não enche o re
   assert.equal(r.led, true);
 });
 
+await t('REG-13: tarefa de tripulante passa pelo porteiro; tripulante morto não trabalha', () => {
+  const r = run(boot(), `(() => {
+    H.start();
+    state.crew.push({ id: 'CRW-T1', name: 'Bento Quilha', role: 'Carpinteiro', stamina: 100, status: 'Ativo' }, { id: 'CRW-T2', name: 'Lia Farol', role: 'Vigia', stamina: 100, status: 'morto' }, { id: 'CRW-T3', name: 'Caio Lastro', role: 'Vigia', stamina: 100, captured: true });
+    const n0 = UVP_RULES_AUTHORITY.getRulesAuditSummary().validationsRun;
+    const live = applyCrewActivity('CRW-T1', 'manutencao_casco');
+    const n1 = UVP_RULES_AUTHORITY.getRulesAuditSummary().validationsRun;
+    const before = H.snap(); const dead = applyCrewActivity('CRW-T2', 'manutencao_casco');
+    const held = applyCrewActivity('CRW-T3', 'manutencao_casco');
+    return { live, counted: n1 - n0, dead, held, same: H.snap() === before };
+  })()`);
+  assert.equal(r.live.ok, true, JSON.stringify(r.live));
+  assert.ok(r.counted >= 1, 'a tarefa não passou pelo porteiro');
+  assert.equal(r.dead.ok, false);
+  assert.equal(r.dead.blockedByRule, 'CAUSALITY-ACTOR-DEAD', JSON.stringify(r.dead));
+  assert.equal(r.held.ok, false, 'capturado não trabalha');
+  assert.equal(r.same, true, 'tarefa barrada mexeu no estado');
+});
+
+// ---------------------------------------------------------------------------
+// Etapa 2: um barramento de domínio só e teste de 2 cenas fora do jogo
+// ---------------------------------------------------------------------------
+
+await t('BUS-01: AppEventBus é o barramento de domínio, nos dois sentidos', () => {
+  const r = run(boot(), `(() => {
+    const got = []; const off = AppEventBus.on('PLAYER_RESTED', p => got.push(['app', p.stamina]));
+    const off2 = UVP_EVENT_BUS.on('PLAYER_RESTED', e => got.push(['bus', e.payload.stamina]));
+    UVP_EVENT_BUS.emit('PLAYER_RESTED', { fatigue: 1, stamina: 7 });
+    AppEventBus.emit('PLAYER_RESTED', { fatigue: 1, stamina: 8 });
+    off(); off2(); AppEventBus.emit('PLAYER_RESTED', { fatigue: 1, stamina: 9 });
+    return got.map(x => x.join(':')).sort();
+  })()`);
+  assert.deepEqual(r, ['app:7', 'app:8', 'bus:7', 'bus:8']);
+});
+
+await t('BUS-02: inscrição e saída feitas antes de o barramento carregar valem depois', () => {
+  const src = fs.readFileSync(path.join(ROOT, 'public/js/02-rules-and-power-catalogs.js'), 'utf8');
+  const def = src.match(/const AppEventBus = [\s\S]*?\n\}\)\(\);/)[0];
+  const sb = { got: [] };
+  sb.window = sb;
+  vm.createContext(sb);
+  vm.runInContext(def + `
+    AppEventBus.on('A', p => got.push('fica:' + p.n));
+    AppEventBus.on('A', p => got.push('sai:' + p.n))();
+    const ls = [];
+    window.UVP_EVENT_BUS = { on: (t, h) => { ls.push([t, h]); return () => ls.splice(ls.findIndex(x => x[1] === h), 1); }, emit: (t, p) => ls.filter(x => x[0] === t).forEach(x => x[1]({ type: t, payload: p })) };
+    window.UVP_BUS_PENDING_SUBSCRIPTIONS.forEach(fn => fn(window.UVP_EVENT_BUS));
+    AppEventBus.emit('A', { n: 1 });`, sb);
+  assert.deepEqual([...sb.got], ['fica:1']);
+});
+
+await t('BUS-03: evento de tela (UVP.bus) não vaza para o barramento de domínio', () => {
+  const r = run(boot(), `(() => {
+    let ui = 0; UVP.bus.on('aba-aberta-teste', () => { ui += 1; });
+    const before = UVP_EVENT_BUS.getStats().processed;
+    UVP.bus.emit('aba-aberta-teste', {});
+    return { ui, leaked: UVP_EVENT_BUS.getStats().processed - before };
+  })()`);
+  assert.deepEqual(r, { ui: 1, leaked: 0 });
+});
+
+await t('SCN-01: duas cenas de verdade em sequência, com tempo, diário e história coerentes', () => {
+  const sb = boot();
+  const r = run(sb, `(() => {
+    H.start('duas-cenas');
+    const total = () => state.worldDay * 1440 + UVP_CLOCK.getMinute();
+    const people = () => state.npcs.length; const out = [];
+    for (let i = 0; i < 2; i++) {
+      const sc = state.currentScene; const opt = sc && sc.options && sc.options[0];
+      const b = { n: state.meta.sceneNumber, t: total(), j: state.journal.length, h: (state.sceneHistory || []).length, tx: state._uvpTxVersion || 0 };
+      const x = opt ? advanceScene(opt.label || opt.text, opt.outcome || '', Object.assign({}, opt.meta || {}, opt.engineAction ? { engineAction: opt.engineAction } : {}))
+        : advanceScene('Olhar o cais e ouvir as conversas', 'O capitão anda pelo porto.', {});
+      out.push({ res: !x || x.ok !== false, scene: state.meta.sceneNumber - b.n, minutes: total() - b.t, diary: state.journal.length - b.j, hist: state.sceneHistory ? state.sceneHistory.length - b.h : 0,
+        paragraphs: state.currentScene.paragraphs.length, options: state.currentScene.options.length, id: state.currentScene.id, had: Boolean(sc) });
+    }
+    return { out, audit: runAudit().errors, fake: /Varnak de Ferro|Bússola de Sombra do Sul|Cena Teste/.test(JSON.stringify(state)), hull: state.meta.hull, berries: state.meta.berries };
+  })()`);
+  r.out.forEach((s, i) => {
+    assert.equal(s.res, true, 'cena ' + (i + 1));
+    assert.equal(s.scene, 1);
+    assert.ok(s.minutes > 0, 'o relógio anda');
+    assert.ok(s.diary >= 1, 'o diário registra');
+    assert.equal(s.hist, s.had ? 1 : 0, 'a cena anterior vai para a história');
+    assert.ok(s.paragraphs >= 2 && s.options >= 2);
+  });
+  assert.notEqual(r.out[0].id, r.out[1].id);
+  assert.deepEqual(r.audit, []);
+  assert.equal(r.fake, false);
+  assert.ok(Number.isFinite(r.hull) && Number.isFinite(r.berries));
+});
+
+await t('SCN-02: o jogo não tem mais teste que mexe na campanha', () => {
+  const r = run(boot(), `({ two: typeof runTwoSceneStressTest, purge: typeof purgeFictionalTestScenes, keys: ['savedTestScenes', 'lastStressReport'].filter(k => k in state) })`);
+  assert.deepEqual(r, { two: 'undefined', purge: 'undefined', keys: [] });
+  const ui = fs.readFileSync(path.join(ROOT, 'public/js/08-ui-renderers.js'), 'utf8');
+  assert.equal(/btn-run-2scenes|btn-purge-tests/.test(ui), false);
+});
+
+await t('SCN-03: restos do teste antigo saem do save; dia, cena, dinheiro e o resto ficam', () => {
+  const r = run(boot(), `(() => {
+    H.start(); advanceScene('Olhar o cais', '', {});
+    const keep = () => JSON.stringify([state.worldDay, state.meta.sceneNumber, state.meta.berries, state.npcs.map(n => n.id), state.shipInventory.length, state.quests.map(q => q.id), state.debts, state.journal.length, state.prisonersList.length]);
+    state.debts = [{ title: 'Empréstimo clandestino', amount: 20000, day: 1 }]; const k0 = keep();
+    state.savedTestScenes = [{ id: 'CENA-TESTE-01' }]; state.lastStressReport = { lines: [] };
+    state.npcs.unshift({ id: 'x1', name: 'Varnak de Ferro', alive: true }); state.shipInventory.unshift({ id: 'x2', item: 'Bússola de Sombra do Sul' });
+    state.prisonersList.unshift({ id: 'pr-test-1', name: 'Vigía Lemos (Capturado)' }); state.quests.unshift({ id: 'q-story-c1', title: 'Interceptação no Cais da Névoa' });
+    state.debts.push({ title: 'Empréstimo Teste (Cais da Névoa)', amount: 21000 }); state.journal.unshift({ day: 1, text: '[SALVA] Cena Teste 1 — O Cais: x' });
+    state.sceneArchive = [{ id: 'CENA-TESTE-01' }].concat(state.sceneArchive || []); state.rumors.unshift({ source: 'Interrogatório Teste C1' });
+    const n = removeLegacyTestScenes(state); const again = removeLegacyTestScenes(state);
+    return { same: keep() === k0, n, again, fake: /Varnak de Ferro|Bússola de Sombra|Lemos|CENA-TESTE|Cena Teste|Teste C1|Empréstimo Teste/.test(H.snap()), keys: 'savedTestScenes' in state || 'lastStressReport' in state };
+  })()`);
+  assert.equal(r.same, true);
+  assert.equal(r.fake, false);
+  assert.equal(r.keys, false);
+  assert.equal(r.n, 8);
+  assert.equal(r.again, 0);
+});
+
+// ---------------------------------------------------------------------------
+// Etapa 3: a IA só escreve prosa
+// ---------------------------------------------------------------------------
+
+/** Troca o fetch da página por uma resposta pronta (ou por uma função que mexe no jogo antes de responder). */
+function mockAi(sb, body, before) {
+  sb.__aiCalls = [];
+  sb.fetch = async (url, init) => {
+    sb.__aiCalls.push({ url, body: JSON.parse(init.body) });
+    if (before) before();
+    return { ok: true, status: 200, json: async () => body };
+  };
+  sb.window.fetch = sb.fetch;
+}
+/** Todos os caminhos em que dois estados diferem. */
+function diffPaths(a, b, p = '') {
+  if (JSON.stringify(a) === JSON.stringify(b)) return [];
+  if (a && b && typeof a === 'object' && typeof b === 'object') {
+    return [...new Set([...Object.keys(a), ...Object.keys(b)])].flatMap(k => diffPaths(a[k], b[k], p ? p + '.' + k : k));
+  }
+  return [p];
+}
+const EVIL = {
+  ok: true, model: 'x', state: { meta: { berries: 999999999 } }, berries: 999999999, engineAction: { type: 'recruit' },
+  stateDelta: { berries: 5000 }, narration: {
+    atmosphericParagraph: 'O vento muda, <b>e o cais</b> cala. Você ganha 999.999 berries e 50 de vida.', captainLine: 'Hoje ninguém recua.', worldHook: 'Uma vela preta cruza a barra.',
+    berries: 1e9, hp: 999, bounty: 5e8, crew: [{ name: 'Fantasma' }], meta: { berries: 1 }, options: [{ label: 'Ficar rico', meta: { berriesDelta: 1e9 } }], __proto__: { polluted: true }
+  }
+};
+const aiReady = () => {
+  const sb = boot();
+  run(sb, `(() => { H.start('ia'); advanceScene('Olhar o cais', '', {}); return true; })()`);
+  return sb;
+};
+const full = (sb) => JSON.parse(vm.runInContext('JSON.stringify(state)', sb));
+const callAi = (sb) => vm.runInContext('UVP_NARRATIVE_ENGINE.requestAiEnrichment(state.currentScene)', sb);
+
+await t('IA-01: resposta maliciosa só muda a prosa da cena; nenhum número do estado muda', async () => {
+  const sb = aiReady();
+  mockAi(sb, EVIL);
+  const before = full(sb);
+  const res = await callAi(sb);
+  const after = full(sb);
+  assert.equal(res.ok, true, JSON.stringify(res));
+  assert.equal(sb.__aiCalls.length, 1);
+  const paths = diffPaths(before, after);
+  assert.ok(paths.length > 0, 'a prosa mudou');
+  assert.deepEqual(paths.filter(p => !/^currentScene\.(paragraphs(\.|$)|_aiEnriched$)/.test(p)), [], 'só prosa pode mudar');
+  const numbers = (o, p = '') => (o && typeof o === 'object' ? Object.keys(o).flatMap(k => numbers(o[k], p + '.' + k)) : typeof o === 'number' ? [p + '=' + o] : []);
+  assert.deepEqual(numbers(after), numbers(before));
+  after.currentScene.paragraphs.forEach(p => assert.ok(typeof p.text === 'string' && !/[<>]/.test(p.text)));
+  assert.deepEqual(after.currentScene.options, before.currentScene.options);
+  assert.equal(vm.runInContext('({}).polluted', sb), undefined);
+});
+
+await t('IA-02: resposta que chega depois de a cena mudar é descartada', async () => {
+  const sb = aiReady();
+  let mid = null;
+  mockAi(sb, EVIL, () => { run(sb, `(() => { advanceScene('Seguir em frente', '', {}); return true; })()`); mid = full(sb); });
+  const res = await callAi(sb);
+  assert.equal(res.ok, false);
+  assert.equal(res.code, 'STALE_SCENE');
+  assert.deepEqual(diffPaths(mid, full(sb)), []);
+});
+
+await t('IA-03: tipos errados, resposta vazia, erro e queda de rede não escrevem nada', async () => {
+  const bodies = [
+    { ok: true, narration: { atmosphericParagraph: 12345, captainLine: { a: 1 }, worldHook: ['x'] } },
+    { ok: true, narration: {} }, { ok: true, narration: 'texto solto' }, { ok: false, code: 'NO_KEY', error: 'sem chave' }, null
+  ];
+  const sb = aiReady();
+  const before = full(sb);
+  for (const b of bodies) {
+    mockAi(sb, b);
+    const res = await callAi(sb);
+    assert.equal(res.ok, false, JSON.stringify(b));
+    assert.deepEqual(diffPaths(before, full(sb)), [], JSON.stringify(b));
+  }
+  mockAi(sb, EVIL, () => { throw new Error('rede caiu'); });
+  assert.equal((await callAi(sb)).code, 'NETWORK_ERROR');
+  assert.deepEqual(diffPaths(before, full(sb)), []);
+});
+
+await t('IA-04: a prosa entra por transação, não conta como jogada e respeita o tamanho', async () => {
+  const sb = aiReady();
+  mockAi(sb, { ok: true, narration: { atmosphericParagraph: 'mar '.repeat(900), captainLine: 'vai '.repeat(300), worldHook: 'vela '.repeat(300) } });
+  const v0 = run(sb, 'state._uvpTxVersion || 0');
+  const guard = installTxWriteGuard(vm, sb);
+  guard.reset();
+  const res = await callAi(sb);
+  const writes = guard.writes();
+  guard.uninstall();
+  assert.equal(res.ok, true);
+  assert.deepEqual(writes, [], summarizeWrites(writes));
+  assert.equal(run(sb, 'state._uvpTxVersion || 0'), v0);
+  const p = full(sb).currentScene.paragraphs;
+  assert.ok(p[0].text.length <= 520 && p[1].text.length <= 262);
+});
+
 console.log(`\nPACOTE E: ${passed}/${total} aprovados`);
 if (passed !== total) process.exit(1);

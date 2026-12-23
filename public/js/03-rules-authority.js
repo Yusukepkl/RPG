@@ -210,130 +210,6 @@ function collectFullContextSnapshot() {
   };
 }
 
-function runTwoSceneStressTest() {
-  hydrateAllProfiles();
-  const report = [];
-  const startDay = state.worldDay || 1;
-  const startScene = state.meta.sceneNumber || 0;
-
-  // === CENA TESTE 1 (SALVA PERMANENTEMENTE) ===
-  const npc1 = createLivingNpcWithProfile('Varnak de Ferro', 'Contrabandista / Cartógrafo', state.meta.location, 'Surgiu no Cais da Névoa negociando coordenadas sob vigilância da Marinha.');
-  const item1 = createItemWithProfile('Bússola de Sombra do Sul', 'Relíquia / Navegação', 'Comprada em segredo durante a Cena Teste 1; agulha reage a correntes magnéticas ocultas.');
-  report.push(`NPC criado: ${npc1.name} (personalidade: ${!!npc1.personality})`);
-  report.push(`Item criado: ${item1.item} (personalidade: ${'personality' in item1 ? 'ERRO' : 'ausente OK'})`);
-
-  state.shipParts.polvora = Math.max(1, (state.shipParts.polvora || 20));
-  state.shipParts.polvora -= 1;
-  state.navalBattle.active = true;
-  state.navalBattle.targetPart = 'Casco';
-  state.navalBattle.enemyHull = Math.max(0, state.navalBattle.enemyHull - 18);
-  state.navalBattle.log.unshift(`[TESTE C1] Disparo tático no Casco (-18% alvo, -1 pólvora).`);
-  report.push(`Combate Naval: casco inimigo em ${state.navalBattle.enemyHull}%`);
-
-  if (!Array.isArray(state.debts)) state.debts = [];
-  state.debts.push({ title: 'Empréstimo Teste (Cais da Névoa)', amount: 20000, day: startDay });
-  state.meta.berries += 20000;
-  state.reputationAxes.streetCred += 2;
-  report.push(`Mercado/Dívida: empréstimo ativo com juros 5%/d (+2 Street Cred)`);
-
-  const prTest = ensureLivingProfile({ id: 'pr-test-' + Date.now(), name: 'Vigía Lemos (Capturado)', role: 'Espião portuário', sea: state.meta.location, status: 'Interrogado na Cena Teste 1' }, 'Vigía Lemos', 'Espião portuário', state.meta.location);
-  state.prisonersList.unshift(prTest);
-  state.rumors.unshift({ day: startDay, source: 'Interrogatório Teste C1', trueVersion: 'Patrulha dupla planeja cercar o porto na alvorada.', spreadVersion: 'Dizem que o cais será bloqueado ao entardecer.', state: 'novo' });
-  report.push(`Prisioneiro & Rumor: ${prTest.name} interrogado e adicionado aos Dossiês`);
-
-  const bnt = state.bountyBoard[0];
-  if (bnt) bnt.status = 'em caçada';
-  state.marineHeat.level = Math.min(5, (state.marineHeat.level || 1) + 1);
-  state.marineHeat.label = ['Invisível', 'Vigilância Local', 'Alerta Costeiro', 'Patrulha Dupla', 'Fragata em Caçada', 'Buster Call / Almirante'][state.marineHeat.level];
-  state.crewMorale.fatigue = Math.min(100, (state.crewMorale.fatigue || 15) + 10);
-  state.crewMorale.morale = Math.max(0, (state.crewMorale.morale || 78) - 4);
-  state.survivalState.weather = 'Neblina Densa';
-  state.survivalState.water = Math.max(0, (state.survivalState.water || 85) - 6);
-  state.survivalState.rations = Math.max(0, (state.survivalState.rations || 80) - 5);
-
-  state.quests.unshift({
-    id: 'q-story-c1',
-    title: 'Interceptação no Cais da Névoa',
-    category: 'Arco Local',
-    status: 'ativa',
-    island: state.meta.location || 'East Blue',
-    origin: 'Cena Teste 1 — O Cais da Névoa e o Cartaz de Ferro',
-    nextStep: 'Decidir o destino de Vigía Lemos e proteger a Bússola de Sombra do Sul durante a perseguição.',
-    impact: 'Altera o alerta da Marinha, o histórico de Varnak e o risco de retaliação portuária.',
-    deadline: `Dia ${startDay + 3}`,
-    linkedNpc: 'Varnak de Ferro',
-    linkedItem: 'Bússola de Sombra do Sul',
-    linkedFaction: 'Marinha (Patrulha Local)',
-    progressLog: [{ day: startDay, text: 'Iniciada organicamente ao interceptar Varnak e capturar Vigía Lemos sob neblina densa.' }]
-  });
-  const savedScene1 = {
-    id: 'CENA-TESTE-01',
-    day: startDay,
-    sceneNumber: startScene + 1,
-    title: 'Cena Teste 1 — O Cais da Névoa e o Cartaz de Ferro',
-    premise: 'Sob neblina densa, a tripulação intercepta Varnak de Ferro e adquire a Bússola de Sombra do Sul enquanto uma escolta da Marinha fecha o canal.',
-    outcome: 'Varnak entrou nos Dossiês com personalidade completa; a Bússola entrou sem personalidade; disparo tático atingiu o casco inimigo (-18%); empréstimo clandestino aberto; Vigía Lemos capturado e interrogado; cartaz de recompensa entrou em caçada; alerta da Marinha subiu.',
-    systemsChecked: ['Dossiês NPC+Item', 'Combate Naval', 'Mira Tática', 'Mercado/Dívida', 'Prisioneiro', 'Rumores', 'Cartaz de Recompensa', 'Vigilância Marinha', 'Moral/Fadiga', 'Clima/Sobrevivência', 'Snapshot', 'Auditoria'],
-    snapshot: collectFullContextSnapshot()
-  };
-  state.savedTestScenes = [savedScene1];
-  if (!Array.isArray(state.sceneArchive)) state.sceneArchive = [];
-  if (!state.sceneArchive.some(s => s.id === 'CENA-TESTE-01')) {
-    state.sceneArchive.unshift({
-      id: 'CENA-TESTE-01',
-      sceneNumber: savedScene1.sceneNumber,
-      day: savedScene1.day,
-      location: state.meta.location || 'East Blue',
-      weather: 'Neblina Densa',
-      title: savedScene1.title,
-      premise: savedScene1.premise,
-      optionsAvailable: ['Interceptar Varnak de Ferro', 'Observar o cais à distância', 'Abordar a escolta da Marinha'],
-      chosenOption: 'Interceptar Varnak de Ferro',
-      outcome: savedScene1.outcome,
-      trackedQuestId: state.trackedQuestId || null
-    });
-  }
-  state.journal.unshift({ day: startDay, scene: savedScene1.sceneNumber, text: `[SALVA] ${savedScene1.title}: ${savedScene1.outcome}` });
-  addLedger('TESTE C1', `Cena Teste 1 salva cobrindo ${savedScene1.systemsChecked.length} mecânicas.`);
-
-  // === CENA TESTE 2 (EM SEQUÊNCIA) ===
-  state.worldDay = startDay + 1;
-  state.meta.sceneNumber = startScene + 2;
-  appendEntityEvent('npc', 'Varnak de Ferro', 'Revelou atalho pela enseada norte durante a perseguição da Cena Teste 2.');
-  appendEntityEvent('item', 'Bússola de Sombra do Sul', 'Vibrou intensamente ao cruzar a correnteza magnética da costa sem lei.');
-  state.survivalState.weather = 'Chuva Forte';
-  state.survivalState.water = Math.min(100, state.survivalState.water + 5);
-  state.survivalState.rations = Math.max(0, state.survivalState.rations - 6);
-  state.debts.forEach(d => { d.amount = Math.round(d.amount * 1.05); });
-  state.crewMorale.loyalty = Math.min(100, state.crewMorale.loyalty + 5);
-  state.navalBattle.enemyHull = 100;
-  state.navalBattle.active = false;
-  state.navalBattle.log.unshift(`[TESTE C2] Evasão concluída na Chuva Forte; casco inimigo perdido na névoa.`);
-  if (bnt) {
-    bnt.status = 'capturado';
-    state.meta.berries += Math.round(bnt.reward * 0.005);
-  }
-  state.reputationAxes.fame += 2;
-  state.journal.unshift({ day: state.worldDay, scene: state.meta.sceneNumber, text: `[SEQUÊNCIA] Cena Teste 2 — Perseguição na Costa Sem Lei: Varnak e a Bússola evoluíram no histórico; juros diários de 5% aplicados; Chuva Forte recarregou água; contrato concluído.` });
-  const qC1 = state.quests.find(q => q.id === 'q-story-c1');
-  if (qC1) {
-    qC1.status = 'concluída';
-    qC1.nextStep = 'Encerrada após evasão na Chuva Forte e conclusão do cartaz.';
-    qC1.progressLog.unshift({ day: state.worldDay, text: 'Varnak revelou atalho pela enseada norte e a Bússola guiou a fuga.' });
-  }
-  syncStoryQuestsFromWorld();
-    addLedger('TESTE C2', 'Cena Teste 2 executada em sequência e integrada aos Dossiês e dívidas.');
-
-  const audit = runAudit();
-  report.push(`Auditoria pós-2 cenas: ${audit.errors.length} erros · ${audit.warnings.length} avisos`);
-  state.lastStressReport = { when: `Dia ${state.worldDay} · Cena ${state.meta.sceneNumber}`, lines: report };
-  saveState();
-  renderAll();
-  showToast('2 cenas executadas em sequência e Cena 1 salva!', 'ok');
-  return state.lastStressReport;
-}
-
-
 // =========================================================
 // SISTEMA CANÔNICO: ARCOS FINITOS, TRIPULAÇÃO (12/4) & 10 SUPERNOVAS
 // =========================================================
@@ -411,26 +287,6 @@ function run10SceneAuditBattery(reason = 'manual') {
   return entry;
 }
 
-function purgeFictionalTestScenes() {
-  state.savedTestScenes = [];
-  state.lastStressReport = null;
-  state.sceneArchive = (state.sceneArchive || []).filter(s => !String(s.id || '').startsWith('CENA-TESTE'));
-  state.journal = (state.journal || []).filter(j => !String(j.text || '').includes('Cena Teste'));
-  state.npcs = (state.npcs || []).filter(n => n.name !== 'Varnak de Ferro');
-  state.shipInventory = (state.shipInventory || []).filter(i => i.item !== 'Bússola de Sombra do Sul');
-  state.prisonersList = (state.prisonersList || []).filter(p => !String(p.name || '').includes('Vigía Lemos'));
-  state.debts = (state.debts || []).filter(d => !String(d.title || '').includes('Teste'));
-  state.quests = (state.quests || []).filter(q => q.id !== 'q-story-c1');
-  if (state.bountyBoard && state.bountyBoard[0] && state.bountyBoard[0].status === 'capturado') state.bountyBoard[0].status = 'ativo';
-  state.worldDay = 1;
-  state.meta.sceneNumber = 0;
-  state.meta.berries = 0;
-  saveState();
-  renderAll();
-  showToast('Todas as cenas fictícias de teste foram apagadas!', 'ok');
-}
-
-
 // =========================================================
 // INTEGRAÇÃO COMPLETA DO BANCO GERAL / MESA DO MESTRE / VOZES PT-BR
 // =========================================================
@@ -500,7 +356,7 @@ function purgeFictionalTestScenes() {
     };
   }
 
-  // B01-I029 & B01-I030: Upgraded EventBus with on/once/unsubscribe/emit
+  // B01-I029 & B01-I030: barramento só de tela (abas, renderização). Evento do jogo vai no UVP_EVENT_BUS.
   const _busMap = new Map();
   const bus = {
     on(event, handler) {
@@ -526,9 +382,6 @@ function purgeFictionalTestScenes() {
         for (const fn of [...s]) {
           try { fn(payload); } catch (e) { if (window.UVP && window.UVP.diag) window.UVP.diag.log('bus:' + key, e); }
         }
-      }
-      if (typeof AppEventBus !== 'undefined' && AppEventBus && typeof AppEventBus.emit === 'function') {
-        try { AppEventBus.emit(key, payload); } catch (e) { if (window.UVP && window.UVP.diag) window.UVP.diag.log('legacy-bus:' + key, e); }
       }
     },
     listenerCount(event) {
@@ -5426,7 +5279,8 @@ function purgeFictionalTestScenes() {
       .concat(Array.isArray(meta.actorIds) ? meta.actorIds : []);
     const deadMap = (s && s.txInfra && s.txInfra.deadActors) || {};
     const v6Npcs = (s && s.enginesV6 && s.enginesV6.npcs) || {};
-    const legacyNpcs = (s && Array.isArray(s.npcs)) ? s.npcs : [];
+    // Pessoas do mundo e do bando: as duas listas guardam vida em alive/status.
+    const legacyNpcs = [].concat((s && Array.isArray(s.npcs)) ? s.npcs : [], (s && Array.isArray(s.crew)) ? s.crew : []);
     for (let i = 0; i < actorIdsToCheck.length; i++) {
       const aidRaw = String(actorIdsToCheck[i] || '').trim();
       if (!aidRaw || aidRaw.toUpperCase() === 'PLAYER') continue;

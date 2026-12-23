@@ -4039,21 +4039,7 @@
     return docs;
   }
 
-  /**
-   * Grava o resumo do índice (state.vectorMemoryMeta) como estado derivado: dentro de
-   * transação (junta-se à do chamador, se houver), sem subir a versão do save, porque
-   * o índice é refeito a partir do próprio estado ao recarregar.
-   */
-  function writeVecMetaDerived(fn) {
-    if (typeof state === 'undefined' || !state) return;
-    const eng = window.UVP_TRANSACTION_ENGINE;
-    if (eng && typeof eng.run === 'function') {
-      eng.run({ name: 'Memória vetorial: resumo do índice', engines: ['UVP_VECTOR_MEMORY'], derived: true, persist: false, execute: () => { fn(); return true; } });
-    } else {
-      fn();
-    }
-  }
-
+  // O índice é cache refeito a partir do estado: os números dele ficam em _vecStore, nunca no save.
   function finalizeIndexVectors(docs) {
     const t0 = (typeof performance !== 'undefined' && performance.now) ? performance.now() : Date.now();
     const df = Object.create(null);
@@ -4093,20 +4079,6 @@
     _vecStore.rebuildCount += 1;
     _vecStore.lastBuildMs = Number((((typeof performance !== 'undefined' && performance.now) ? performance.now() : Date.now()) - t0).toFixed(2));
     _vecStore.lastStateSig = computeVecStateSignature();
-
-    writeVecMetaDerived(() => {
-      state.vectorMemoryMeta = {
-        version: '7.0.0',
-        docCount: prepared.length,
-        publicCount: prepared.filter(d => d.visibility === 'public').length,
-        gmOnlyCount: prepared.filter(d => d.visibility === 'gm_only').length,
-        vocabSize: Object.keys(df).length,
-        rebuildCount: _vecStore.rebuildCount,
-        incrementalUpserts: _vecStore.incrementalUpserts,
-        lastBuildMs: _vecStore.lastBuildMs,
-        lastSyncReason: _vecStore.lastSyncReason
-      };
-    });
     return prepared.length;
   }
 
@@ -4163,11 +4135,6 @@
     else _vecStore.docs.push(entry);
     _vecStore.byId.set(entry.id, entry);
     _vecStore.incrementalUpserts += 1;
-    writeVecMetaDerived(() => {
-      if (!state.vectorMemoryMeta) return;
-      state.vectorMemoryMeta.docCount = _vecStore.docs.length;
-      state.vectorMemoryMeta.incrementalUpserts = _vecStore.incrementalUpserts;
-    });
     return true;
   }
 

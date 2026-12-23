@@ -358,11 +358,6 @@
       director: {
         recentBeats: ['exploracao'],
         tension: 28,
-        lastRecommendation: {
-          beat: 'exploracao',
-          reason: 'Abertura realista no East Blue com tensão controlada.',
-          respectInjuries: false
-        },
         sceneCountSynced: 0
       }
     };
@@ -2193,6 +2188,7 @@
     recommendNextBeat();
   }
 
+  /** Próximo ritmo sugerido pelo diretor. Só lê: a cena, a tela e o pedido da IA consultam à vontade. */
   function recommendNextBeat() {
     const v = ensureState();
     if (!v) return null;
@@ -2230,7 +2226,6 @@
       injuriesCount: v.combat.permanentInjuries.length,
       reason
     };
-    v.director.lastRecommendation = rec;
     return rec;
   }
 

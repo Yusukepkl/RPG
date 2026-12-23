@@ -651,6 +651,7 @@ const ACTION_RULES = Object.freeze(Object.fromEntries(Object.entries({
   use_consumable: { label: 'Usar consumível' },
   recruit_member: { label: 'Chamar para o bando' },
   set_member_class: { label: 'Trocar a função de um tripulante' },
+  crew_activity: { label: 'Dar tarefa a um tripulante' },
   // Investigação, convívio e oficina de bordo
   social_act: { label: 'Conversar e fazer favores' },
   collect_clue: { label: 'Investigar uma pista' },
@@ -819,71 +820,6 @@ function hydrateAllProfiles() {
   (state.shipInventory || []).forEach(it => ensureItemProfile(it, it.item, 'Inventário do Navio'));
   (state.blackMarketLots || []).forEach(lot => ensureItemProfile(lot, lot.item, lot.kind || 'Mercado Negro'));
   (state.fruits || []).forEach(fr => ensureItemProfile(fr, fr.name, `Akuma no Mi (${fr.type || 'Rara'})`));
-  if (!Array.isArray(state.savedTestScenes)) state.savedTestScenes = [];
-}
-
-function appendEntityEvent(kind, name, note) {
-  const day = state.worldDay || 1;
-  const buckets = {
-    npc: state.npcs,
-    crew: state.crew,
-    prisoner: state.prisonersList,
-    bounty: state.bountyBoard,
-    item: state.shipInventory,
-    lot: state.blackMarketLots,
-    fruit: state.fruits,
-    bestiary: state.bestiary
-  };
-  const list = buckets[kind] || [];
-  const found = list.find(x => (x.name || x.item || x.target) === name);
-  if (found) {
-    if (!Array.isArray(found.historyLog)) found.historyLog = [];
-    found.historyLog.unshift({ day, text: note });
-    return true;
-  }
-  return false;
-}
-
-function createLivingNpcWithProfile(name, role, sea, customNote) {
-  const cleanName = (name || '').trim();
-  if (!cleanName) return null;
-  const existing = state.npcs.find(n => n.name.toLowerCase() === cleanName.toLowerCase());
-  if (existing) {
-    appendEntityEvent('npc', existing.name, customNote || 'Reapareceu com novos desdobramentos.');
-    return existing;
-  }
-  const npc = ensureLivingProfile({
-    id: uvpMakeId('npc'),
-    name: cleanName,
-    role: role || 'Viajante / Contato',
-    sea: sea || 'East Blue',
-    tier: 'C',
-    relationScore: 0,
-    relation: 'neutro',
-    alive: true,
-    voiceActor: `Voz Única (${cleanName})`,
-    memory: customNote || 'Registrado recentemente no Dossiê do Mundo.'
-  }, cleanName, role, sea);
-  if (customNote) npc.historyLog.unshift({ day: state.worldDay || 1, text: customNote });
-  state.npcs.unshift(npc);
-  addLedger('DOSSIÊ', `Novo NPC criado com background e personalidade: ${cleanName}.`);
-  return npc;
-}
-
-function createItemWithProfile(name, kind, note) {
-  const cleanName = (name || '').trim();
-  if (!cleanName) return null;
-  const item = ensureItemProfile({
-    id: uvpMakeId('inv'),
-    item: cleanName,
-    kind: kind || 'Equipamento',
-    qty: 1,
-    note: note || 'Adicionado ao inventário com procedência viva.'
-  }, cleanName, kind);
-  if (note) item.historyLog.unshift({ day: state.worldDay || 1, text: note });
-  state.shipInventory.unshift(item);
-  addLedger('DOSSIÊ', `Novo item criado com background e características (sem personalidade): ${cleanName}.`);
-  return item;
 }
 
 let dossiePage = 1;
@@ -1057,10 +993,40 @@ function hydrateCanonRulesAndSupernovas() {
   applySupernovaLoreClasses(state.supernovaCrews);
   applySupernovaCrewLore(state.supernovaCrews);
   if (Array.isArray(state.fruits)) applyRankScaleToCatalogs([state.fruits]);
+  removeLegacyTestScenes(state);
+  delete state.vectorMemoryMeta; // resumo do índice de busca, que saves antigos guardavam à toa
   migrateLegacyCultures(state);
   migrateRetiredCrewClasses(state);
   migrateNpcsToBank(state);
   if (!Array.isArray(state.quests)) state.quests = [];
+}
+
+/**
+ * Tira do save o que o antigo botão "Testar 2 Cenas" da Mesa gravava na campanha (Pacote E).
+ * Só mexe no que é daquele teste: dia, cena, dinheiro e o resto da partida ficam.
+ * @param {object} st estado do jogo
+ * @returns {number} quantos registros saíram
+ */
+function removeLegacyTestScenes(st) {
+  let removed = 0;
+  const drop = (key, isTest) => {
+    if (!Array.isArray(st[key])) return;
+    const kept = st[key].filter(x => !(x && isTest(x)));
+    if (kept.length === st[key].length) return;
+    removed += st[key].length - kept.length;
+    st[key] = kept;
+  };
+  drop('sceneArchive', x => x.id === 'CENA-TESTE-01');
+  drop('journal', x => /^\[(SALVA|SEQUÊNCIA)\] Cena Teste [12]/.test(String(x.text || '')));
+  drop('npcs', x => x.name === 'Varnak de Ferro');
+  drop('shipInventory', x => x.item === 'Bússola de Sombra do Sul');
+  drop('prisonersList', x => /^pr-test-\d/.test(String(x.id || '')));
+  drop('debts', x => x.title === 'Empréstimo Teste (Cais da Névoa)');
+  drop('quests', x => x.id === 'q-story-c1');
+  drop('rumors', x => x.source === 'Interrogatório Teste C1');
+  delete st.savedTestScenes;
+  delete st.lastStressReport;
+  return removed;
 }
 
 /**
@@ -3756,12 +3722,25 @@ const APP_CONFIG = Object.freeze({
 });
 
 // Bloco 1: EventBus, SemVer, Formatadores & DeepFreeze
+/**
+ * Apelido do barramento único de domínio (UVP_EVENT_BUS, 12): quem ouve recebe só o conteúdo.
+ * Antes da carga do 12 a inscrição espera na fila UVP_BUS_PENDING_SUBSCRIPTIONS.
+ */
 const AppEventBus = (() => {
-  const listeners = {};
-  return {
-    on(ev, fn) { if (!listeners[ev]) listeners[ev] = []; listeners[ev].push(fn); },
-    emit(ev, payload) { (listeners[ev] || []).forEach(fn => { try { fn(payload); } catch (e) { if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('caught', e); } }); }
+  const withBus = (fn) => {
+    if (window.UVP_EVENT_BUS) fn(window.UVP_EVENT_BUS);
+    else (window.UVP_BUS_PENDING_SUBSCRIPTIONS = window.UVP_BUS_PENDING_SUBSCRIPTIONS || []).push(fn);
   };
+  return Object.freeze({
+    /** @returns {() => void} cancela a inscrição */
+    on(type, fn) {
+      let off = null;
+      let cancelled = false;
+      withBus(bus => { if (!cancelled) off = bus.on(type, evt => fn(evt ? evt.payload : undefined), { engine: 'AppEventBus' }); });
+      return () => { cancelled = true; if (off) off(); };
+    },
+    emit(type, payload) { withBus(bus => { bus.emit(type, payload, { sourceEngine: 'AppEventBus' }); }); }
+  });
 })();
 function formatBerries(v) { return `${Number(v || 0).toLocaleString('pt-BR')} B$`; }
 function deepFreezeSafe(obj, seen = new WeakSet()) {

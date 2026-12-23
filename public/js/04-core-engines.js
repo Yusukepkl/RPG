@@ -415,6 +415,10 @@ function applyCrewActivity(memberId, activityId) {
   const act = CREW_ACTIVITIES.find(a => a.id === activityId);
   if (!m || !act) return { ok: false, msg: 'Tripulante ou atividade inválida.' };
   if (typeof m.stamina !== 'number') m.stamina = 100;
+  if (m.captured) {
+    showToast(`${m.name} está nas mãos do inimigo e não pode receber tarefa.`, 'err');
+    return { ok: false, msg: 'Tripulante capturado.' };
+  }
   if (m.restedThisScene) {
     showToast(`${m.name} descansou nesta cena; só poderá agir no próximo dia/cena.`, 'err');
     return { ok: false, msg: 'Descansou nesta cena.' };
@@ -422,6 +426,11 @@ function applyCrewActivity(memberId, activityId) {
   if (act.id !== 'descansar' && m.stamina < act.cost) {
     showToast(`${m.name} está sem estamina suficiente (${m.stamina}% < ${act.cost}%). Coloque para descansar!`, 'err');
     return { ok: false, msg: 'Estamina insuficiente.' };
+  }
+  const blocked = playerGate('crew_activity', { actorId: m.id });
+  if (blocked) {
+    showToast(blocked.msg, 'warn');
+    return blocked;
   }
   const exec = (tx) => {
     const target = (state.crew || []).find(x => String(x.id) === String(memberId));
