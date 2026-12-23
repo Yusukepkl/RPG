@@ -1,14 +1,14 @@
 # Status do Antigravity
 
-Branches: `gemini/lore` (todos os 12 códex completos no formato novo, prontos para revisão/PR) e `antigravity/textos` (PRs #28 a #31 já mesclados na `main`).
+Branches: `gemini/lore` (PR #34 aberto com todos os 12 códex completos no formato novo) e `antigravity/textos` (PRs #28 a #31 já mesclados na `main`).
 
 ## Fazendo agora
 
-- Aguardando o ok do Jhon sobre a abertura do Pull Request da branch `gemini/lore` para a `main` e sobre o próximo pedido de lore.
+- Aguardando revisão do Claude e aprovação/merge do Jhon no **PR #34** (`gemini/lore` → `main`), e o próximo pedido de lore do Jhon.
 
 ## Pronto esperando revisão
 
-- **Branch `gemini/lore` — Códex de poder das 12 culturas completo (12/12)** em `docs/lore/textos/codex-culturas/<cultura>.md`, todos com **resumo de 10 linhas** no topo, blocos `##` de **até 300 palavras** (máximo 289 palavras), baseados nas wikis oficiais e com adaptações marcadas como `[adaptação]`:
+- **PR #34 (`gemini/lore` → `main`) — Códex de poder das 12 culturas completo (12/12)** em `docs/lore/textos/codex-culturas/<cultura>.md`, todos com **resumo de 10 linhas** no topo, blocos `##` de **até 300 palavras** (máximo 289 palavras), baseados nas wikis oficiais e com adaptações marcadas como `[adaptação]`:
   - 1/12: `corsarios.md` (Corsários dos Mares Indomáveis — Haki e Akuma no Mi) — reformatado
   - 2/12: `clas-de-selos.md` (Clãs de Selos & Névoa Costeira — Chakra) — reformatado
   - 3/12: `conventos-de-barreiras.md` (Conventos de Barreiras & Votos — Energia Amaldiçoada) — reformatado
