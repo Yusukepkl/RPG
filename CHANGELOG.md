@@ -4,16 +4,18 @@ Este arquivo conta o que entrou e o que saiu do jogo em cada versão, da mais no
 
 ## Como contamos as versões
 
-- **A versão é a do app inteiro**, desde o primeiro app. Ela começou na 3.1.0, chegou à 5.0.0 antes deste
-  repositório e segue daí. A forma é `MAIOR.MENOR.PATCH`.
-  - Sobe o primeiro número quando o jogo muda de base (a 5.0.0 dividiu o app em módulos).
-  - Sobe o número do meio quando quem joga sente mudança: sistema novo, tela nova, regra nova.
+- **A versão é a do app inteiro**, desde o primeiro app. O jogo ainda não está pronto para ser jogado, por isso
+  todas as versões ficam abaixo da **1.0.0**. A 1.0.0 fica guardada para quando o jogo puder ser jogado de ponta
+  a ponta.
+- A forma é `0.MENOR.PATCH`.
+  - Sobe o número do meio quando o jogo ganha um passo: sistema novo, tela nova, regra nova ou base nova.
   - Sobe o último número quando é só correção ou ajuste pequeno.
 - **Nem toda PR vira versão.** Uma versão junta as PRs de um mesmo passo do jogo. As PRs de lore, arte,
   ferramentas e limpeza que entram no meio aparecem como **pequenos updates** da versão em que chegaram.
-- O PlayDrop tem uma numeração própria (0.1.0 a 0.5.1), só para os envios de teste. Ela não é a versão do jogo.
-- Os números `5.0.0` dentro do código (módulos, `updates/registry.json` e os testes que conferem esse número) são
-  do sistema de pacotes da Mesa e ficam como estão. A versão do app fica no `package.json` e neste arquivo.
+- O primeiro app usava outra contagem (3.1.0 a 5.0.0). Ela aparece entre parênteses ao lado de cada versão
+  daquela época, porque ainda está em `updates/registry.json`, nos módulos e no teste `test-cp6-full-suite`, que
+  confere esse número. Esses números do código ficam como estão.
+- O PlayDrop também tem uma numeração própria, só para os envios de teste. Ela não é a versão do jogo.
 
 ## Como atualizar este arquivo
 
@@ -24,7 +26,7 @@ Este arquivo conta o que entrou e o que saiu do jogo em cada versão, da mais no
 
 ---
 
-## Ainda sem versão (vai ser a 5.7.0)
+## Ainda sem versão (vai ser a 0.12.0)
 
 Já está na `main`.
 
@@ -39,7 +41,7 @@ Já está na `main`.
 
 ---
 
-## 5.6.1, 23 de dezembro de 2026
+## 0.11.1, 23 de dezembro de 2026
 
 Correção pequena do botão de imagem no celular.
 
@@ -53,7 +55,7 @@ Correção pequena do botão de imagem no celular.
 
 ---
 
-## 5.6.0, 23 de dezembro de 2026: imagens, culturas e poder
+## 0.11.0, 23 de dezembro de 2026: imagens, culturas e poder
 
 **Entrou**
 - **Imagens em estilo anime** (PR 56). Pessoas, ilhas, itens, cenas, criaturas, poderes, navios e bandeiras podem
@@ -68,7 +70,7 @@ Correção pequena do botão de imagem no celular.
 
 ---
 
-## 5.5.0, 23 de dezembro de 2026: códex único
+## 0.10.0, 23 de dezembro de 2026: códex único
 
 **Entrou**
 - **Códex único** (PRs 54 e 55). Toda a lore do jogo mora em `docs/lore/codex`, e o jogo lê tudo dela. Reescrever
@@ -86,7 +88,7 @@ Correção pequena do botão de imagem no celular.
 
 ---
 
-## 5.4.0, 23 de dezembro de 2026: um mundo que reage ao bando
+## 0.9.0, 23 de dezembro de 2026: um mundo que reage ao bando
 
 **Entrou**
 - **Arcos sem trilho** (PR 43). A fama do bando nasce do que ele fez. Dá para sair do mar inicial, não responder ao
@@ -107,7 +109,7 @@ Correção pequena do botão de imagem no celular.
 
 ---
 
-## 5.3.0, 23 de dezembro de 2026: telas que só desenham e jogo sem internet
+## 0.8.0, 23 de dezembro de 2026: telas que só desenham e jogo sem internet
 
 **Entrou**
 - **Pacote F** (PR 41). Abrir uma tela não muda mais a partida. Estilo, ícones e letras vêm do próprio jogo. A
@@ -125,7 +127,7 @@ Correção pequena do botão de imagem no celular.
 
 ---
 
-## 5.2.0, 22 de dezembro de 2026: regras em toda ação e motores ligados
+## 0.7.0, 22 de dezembro de 2026: regras em toda ação e motores ligados
 
 **Entrou**
 - **Regras em toda ação** do jogador, um só canal de eventos e a IA presa à prosa (Pacote E, PR 33).
@@ -144,7 +146,7 @@ Correção pequena do botão de imagem no celular.
 
 ---
 
-## 5.1.0, 22 de dezembro de 2026: a auditoria técnica
+## 0.6.0, 22 de dezembro de 2026: a auditoria técnica
 
 A auditoria ficou dias aberta na PR 7 e recebeu as PRs 8, 9, 25, 26 e 32 antes de entrar na `main`.
 
@@ -176,7 +178,7 @@ A auditoria ficou dias aberta na PR 7 e recebeu as PRs 8, 9, 25, 26 e 32 antes d
 
 ---
 
-## 5.0.1, 20 de dezembro de 2026: narrador e identidade visual
+## 0.5.1, 20 de dezembro de 2026: narrador e identidade visual
 
 **Entrou**
 - Tom, voz e falas do narrador (PRs 17 e 19).
@@ -195,13 +197,13 @@ A auditoria ficou dias aberta na PR 7 e recebeu as PRs 8, 9, 25, 26 e 32 antes d
 
 ---
 
-## 5.0.0, 19 de dezembro de 2026: o app em módulos
+## 0.5.0, 19 de dezembro de 2026: o app em módulos (era 5.0.0)
 
 O código foi dividido em módulos. É deste ponto que o repositório começa.
 
 ---
 
-## 4.1.0, 18 de dezembro de 2026: motor narrativo
+## 0.4.0, 18 de dezembro de 2026: motor narrativo (era 4.1.0)
 
 **Entrou**
 - 2.200 nomes de lugar naturais, começando na Enseada da Bruma Serena.
@@ -213,7 +215,7 @@ O código foi dividido em módulos. É deste ponto que o repositório começa.
 
 ---
 
-## 4.0.0, 18 de dezembro de 2026: nova arquitetura
+## 0.3.0, 18 de dezembro de 2026: nova arquitetura (era 4.0.0)
 
 **Entrou**
 - Navegação em 7 pilares, com as 10 rotas antigas ainda funcionando.
@@ -222,7 +224,7 @@ O código foi dividido em módulos. É deste ponto que o repositório começa.
 
 ---
 
-## 3.2.0, 18 de dezembro de 2026: vozes
+## 0.2.0, 18 de dezembro de 2026: vozes (era 3.2.0)
 
 **Entrou**
 - 1.054 vozes em português, narrador masculino épico e vozes prioritárias de Jhon e Hiro.
@@ -230,7 +232,7 @@ O código foi dividido em módulos. É deste ponto que o repositório começa.
 
 ---
 
-## 3.1.1, 18 de dezembro de 2026: correções
+## 0.1.1, 18 de dezembro de 2026: correções (era 3.1.1)
 
 **Entrou**
 - Importar save com segurança, idades travadas para rivais e Supernovas, busca sem spoiler, zerar em duas etapas
@@ -239,11 +241,11 @@ O código foi dividido em módulos. É deste ponto que o repositório começa.
 
 ---
 
-## 3.1.0: a base do app
+## 0.1.0: a base do app (era 3.1.0)
 
 O ponto de partida do app que deu origem ao jogo.
 
-**Saiu antes da 5.0.0**
+**Saiu antes da 0.5.0**
 - O calendário com datas (Calendário Marítimo, ano 1522). Ficou uma era única, sem datas.
 - Os saltos de tempo forçados e os prazos fixos de semana e mês nos eventos.
 - O envelhecimento automático dos personagens.
