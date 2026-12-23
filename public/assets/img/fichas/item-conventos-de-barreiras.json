@@ -1,0 +1,66 @@
+[
+  {
+    "id": "bastao-de-cedro-encapado",
+    "nome": "Bastão de Cedro Encapado",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/conventos-de-barreiras.md",
+    "aparencia": "Bastão liso e longo de cedro avermelhado visto inteiro em diagonal, com anéis grossos de bronze escuro nas duas extremidades e marcas gastas de corda trançada no centro. Madeira brilhante nas áreas de pegada, sem runas nem palavras. Objeto sozinho sobre tábuas escuras de madeira iluminadas lateralmente por luz morna e calma.",
+    "arquivo": null
+  },
+  {
+    "id": "punhal-de-bronze-de-sino",
+    "nome": "Punhal de Bronze de Sino",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/conventos-de-barreiras.md",
+    "aparencia": "Punhal curto de bronze claro polido com duas fendas estreitas vazadas junto à guarda simples e cabo envolto em couro marrom gasto. Formato reto e limpo, sem texto nem emblema. Repousa inteiro na diagonal sobre pergaminho creme e madeira escura, recebendo reflexo suave quente na lâmina e leve sombra marrom.",
+    "arquivo": null
+  },
+  {
+    "id": "diapasao-de-vigia-de-cais",
+    "nome": "Diapasão de Vigia de Cais",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/conventos-de-barreiras.md",
+    "aparencia": "Forquilha metálica fina e simétrica de bronze polido de duas hastes lisas, parcialmente retirada de seu estojo aberto de feltro cinzento gasto. Pequena base redonda gasta no cabo e leve brilho âmbar nos cantos. Repousa inteira e centralizada sobre madeira escura de bancada, sem letras, marcas gravadas nem mãos segurando.",
+    "arquivo": null
+  },
+  {
+    "id": "molde-de-vela-de-sal-grosso",
+    "nome": "Molde de Vela de Sal Grosso",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/conventos-de-barreiras.md",
+    "aparencia": "Molde cilíndrico metálico de estanho cinza-claro dividido verticalmente em duas metades presas por duas argolas simples de ferro. Interior semiaberto mostrando sulcos verticais marcados por cera branca endurecida e pequenos cristais de sal grosso. Objeto inteiro e sozinho sobre madeira escura sob luz quente de bancada, sem inscrições ou etiquetas.",
+    "arquivo": null
+  },
+  {
+    "id": "cha-de-erva-cinzenta",
+    "nome": "Chá de Erva-Cinzenta",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/conventos-de-barreiras.md",
+    "aparencia": "Saquinho rústico de linho bege amarrado no topo com barbante cru de laço curto, acompanhado de um pequeno punhado de folhas secas prateadas e finas derramadas ao lado. Textura delicada e fosca, sem rótulo escrito. Repousa inteiro sobre pergaminho amarelado e tábua de madeira escura sob iluminação lateral suave.",
+    "arquivo": null
+  },
+  {
+    "id": "tira-de-sal-e-cera-para-feridas",
+    "nome": "Tira de Sal e Cera para Feridas",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/conventos-de-barreiras.md",
+    "aparencia": "Rolo compacto de tiras estreitas de algodão branco embebido em cera pálida, com uma ponta desenrolada mostrando finos cristais brancos de sal aderidos ao tecido. Amarrado em papel seco pardo sem letras nem selo impresso. Objeto sozinho sobre madeira escura de bancada sob luz amarela clara.",
+    "arquivo": null
+  },
+  {
+    "id": "proa-de-cedro-de-remo-calado",
+    "nome": "Proa de Cedro de Remo Calado",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/conventos-de-barreiras.md",
+    "aparencia": "Peça naval esguia esculpida em cunha fina de cedro escuro maciço, sem pregos metálicos aparentes, vista inteira em perspectiva de três quartos sobre pranchas escuras. Superfície bem lixada com encaixe limpo na base e leve brilho oleoso na aresta frontal. Objeto sozinho sob iluminação difusa e fria, sem símbolos nem palavras.",
+    "arquivo": null
+  },
+  {
+    "id": "sino-de-bronze-da-barreira-calada",
+    "nome": "Sino de Bronze da Barreira Calada",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/conventos-de-barreiras.md",
+    "aparencia": "Sino de mão pesado de bronze esverdeado antigo com cabo torneado de madeira escura e badalo espesso de bronze na base. Corpo gasto coberto por finas linhas ornamentais desgastadas sem letras nem palavras legíveis. Repousa inteiro e de pé no centro sobre pergaminho amarelado e madeira escura sob luz suave lateral.",
+    "arquivo": null
+  }
+]
