@@ -1,0 +1,66 @@
+[
+  {
+    "id": "chave-inglesa-de-latao-pesado",
+    "nome": "Chave Inglesa de Latão Pesado",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/oficinas-da-troca.md",
+    "aparencia": "Chave inglesa grande e maciça de latão escurecido com mordente largo dentado e parafuso de ajuste visível, vista inteira em diagonal. Cabo grosso envolto firmemente em pano escuro com manchas discretas de graxa. Sem letras nem números gravados. Repousa sozinha sobre madeira escura sob luz quente de oficina.",
+    "arquivo": null
+  },
+  {
+    "id": "luva-de-cobre-com-circulo-de-reparo",
+    "nome": "Luva de Cobre com Círculo de Reparo",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/oficinas-da-troca.md",
+    "aparencia": "Luva única de couro claro flexível com punho longo, apresentando nas costas da mão um delicado desenho circular geométrico costurado em fio fino de cobre brilhante. Manchas discretas de poeira branca de pedra nos dedos. Repousa inteira sobre madeira escura e pergaminho sob luz morna lateral, sem letras.",
+    "arquivo": null
+  },
+  {
+    "id": "compasso-de-precisao-de-arlete",
+    "nome": "Compasso de Precisão de Arlete",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/oficinas-da-troca.md",
+    "aparencia": "Compasso fino de desenho feito em latão claro polido com duas pernas ajustáveis e ponta seca escura de aço, pousado aberto junto ao seu estojo cinzento simples de pano. Pequeno rastro de pó branco de giz na rosca central. Sem texto nem marcações. Repousa sozinho sobre pergaminho e madeira escura.",
+    "arquivo": null
+  },
+  {
+    "id": "prensa-de-solda-fria-de-protese",
+    "nome": "Prensa de Solda Fria de Prótese",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/oficinas-da-troca.md",
+    "aparencia": "Pequena prensa mecânica de bancada em latão polido com base pesada arredondada, engrenagem lateral aparente e alavanca curta de madeira escura. Vestígios leves de serragem fina junto ao encaixe central. Sem números nem inscrições. Objeto inteiro em três quartos sobre madeira escura sob luz quente lateral.",
+    "arquivo": null
+  },
+  {
+    "id": "oleo-anticongelante-de-juntas",
+    "nome": "Óleo Anticongelante de Juntas",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/oficinas-da-troca.md",
+    "aparencia": "Almotolia achatada clássica de folha-de-flandres fosca com bico cônico fino e longo e pequena tampa de rosca na ponta. Leves marcas de uso no metal prateado escuro e uma única gotinha translúcida dourada na ponta do bico. Sem rótulo nem texto. Repousa sozinha sobre madeira escura.",
+    "arquivo": null
+  },
+  {
+    "id": "po-de-gesso-de-troca-rapida",
+    "nome": "Pó de Gesso de Troca Rápida",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/oficinas-da-troca.md",
+    "aparencia": "Tubo cilíndrico curto de lata fosca aberto no topo com tampa metálica ao lado, acompanhado de um pequeno monte de pó branco finíssimo sobre pergaminho escuro. Superfície simples sem adesivos, letras nem selos impressos. Objeto inteiro e centralizado sob iluminação clara lateral.",
+    "arquivo": null
+  },
+  {
+    "id": "valvula-de-vapor-de-escape-silencioso",
+    "nome": "Válvula de Vapor de Escape Silencioso",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/oficinas-da-troca.md",
+    "aparencia": "Cilindro robusto de cobre e latão com duas extremidades roscadas pesadas, pequeno volante lateral de controle e marcas azuladas sutis de calor no metal central. Peça mecânica limpa e íntegra, sem letras nem números. Repousa inteira na diagonal sobre tábuas escuras de madeira sob luz morna.",
+    "arquivo": null
+  },
+  {
+    "id": "placa-de-contramatriz-de-recife",
+    "nome": "Placa de Contramatriz de Recife",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/oficinas-da-troca.md",
+    "aparencia": "Placa octogonal pesada de cobre escuro fosco com uma pequena trinca antiga perto do canto direito. Superfície coberta por sulcos geométricos concêntricos finos e simétricos sem letras nem runas legíveis. Repousa inteira e sozinha sobre pergaminho envelhecido e madeira escura sob luz lateral suave.",
+    "arquivo": null
+  }
+]
