@@ -165,3 +165,80 @@
 **Troca:** Conventos compram pergaminho grosso e encadernação de registros; torres compram sinos de vigília e chá calmante.
 **Pelas costas:** "Mago de torre abre livro velho sem checar o lacre e depois corre chamar freira."
 **Cena de porto:** Na Escarpa das Três Bibliotecas, uma enviada do Cais Branco inspeciona um baú recém-chegado antes de liberar a entrada na torre.
+
+## Conventos de Barreiras × Dojôs da Lâmina Espiritual
+**Tom:** aliança
+**Motivo:** Dividem vigílias de silêncio e contenção em cais funerários e no setor GL-013, respeitando ritos parecidos de sinos e lanternas.
+**Troca:** Conventos compram aço frio e incenso de pétala; dojôs compram velas de sal e sinos fundidos no West Blue.
+**Pelas costas:** "Espadachim de dojô resolve tudo no fio, mas pelo menos sabe guardar silêncio num funeral."
+**Cena de porto:** No Cais dos Afogados Brancos, um barqueiro funerário e uma remadora do Atol de Cinza-Branca trocam óleo de cedro sem erguer a voz.
+
+## Conventos de Barreiras × Guildas de Caçadores
+**Tom:** desconfiança
+**Motivo:** A Guilda já leiloou talismãs roubados do Boneco de Pedra na Torre do Truque sem avisar o Convento.
+**Troca:** Conventos compram lupas de conferência e suturas limpas; caçadores compram tiras de sal e chá contra pressão pesada.
+**Pelas costas:** "Na guilda, se uma maldição couber numa caixa bonita, alguém dá lance."
+**Cena de porto:** Na Ilha da Arena Branca, uma noviça exige ver o selo de origem de um sino de bronze exposto na banca de leilão.
+
+## Conventos de Barreiras × Serras da Respiração
+**Tom:** aliança
+**Motivo:** Ambos vigiam a noite contra predadores que não respeitam muralha comum e trocam alertas entre West Blue, South Blue e GL-013.
+**Troca:** Conventos compram sachês de glicínia e antídotos da Encosta; serras compram velas sem fumaça e sinos de alerta.
+**Pelas costas:** "Caçador de serra não usa barreira, mas segura a porta até o sol nascer."
+**Cena de porto:** Na Ilhota da Fornalha Solar, um monge do Escolho dos Sete Selos ajuda a empilhar carvão limpo antes da virada da maré.
+
+## Conventos de Barreiras × Ilhas-Templo de Ki
+**Tom:** respeito
+**Motivo:** Monges do Templo Celeste e prioras do West Blue trocam receitas de meditação, respiração calma e chá amargo.
+**Troca:** Conventos compram seda leve para toldos e bálsamo de nuvem; templos compram bronze afinado para gongos e sinos.
+**Pelas costas:** "Pessoal dos templos faz barulho demais no treino, mas tem coração limpo."
+**Cena de porto:** No Porto do Sino Dourado, um fundidor do Porto das Tiras testa o som do gongo principal batendo um diapasão na borda.
+
+## Conventos de Barreiras × Fortalezas do Ferro Negro
+**Tom:** respeito
+**Motivo:** Trabalham lado a lado na linha de contenção de GL-013: uns seguram as barreiras, outros seguram a muralha de aço e sal.
+**Troca:** Conventos compram carne defumada e correntes de ferro; fortalezas compram velas de sal grosso e tiras de curativo.
+**Pelas costas:** "Soldado do ferro não acredita em voto nenhum, mas nunca corre quando a névoa fecha."
+**Cena de porto:** Na Cidadela da Fenda Rubra, uma enfermeira do norte e um monge de barreira dividem o mesmo lampião cuidando de vigias feridos.
+
+## Conventos de Barreiras × Oficinas da Troca
+**Tom:** desconfiança
+**Motivo:** Os conventos nunca perdoaram os laboratórios que explodiram o Recife da Troca Proibida perto de GL-013.
+**Troca:** Conventos compram moldes de estanho e gesso fino; oficinas compram cera limpa e sal grosso para testes.
+**Pelas costas:** "Alquimista tenta medir tudo na balança e sempre esquece o que a pedra devolve."
+**Cena de porto:** No Recife da Troca Proibida, um piloto de sucata mostra as mãos limpas a um vigia de barreira para provar que não riscou giz no chão.
+
+## Conventos de Barreiras × Atóis dos Despertos
+**Tom:** comércio
+**Motivo:** Os conventos do West Blue acolhem botes de abrigo em noites de tempestade sem entregar passageiros a caçadores.
+**Troca:** Conventos compram redes, peixe fresco e madeira dura; atóis compram velas de sal, chá calmante e cera de vedação.
+**Pelas costas:** "Convento tem regra demais para meu gosto, mas nunca fechou a porta na cara de criança."
+**Cena de porto:** No Atol de Cinza-Branca, uma barqueira de refúgio troca duas caixas de fruta por um pacote de velas sem fumaça.
+
+## Conventos de Barreiras × Portos de Detetives
+**Tom:** aliança
+**Motivo:** Compartilham o West Blue e trocam informações sobre cartéis que tentam contrabandear relíquias amaldiçoadas em clubes noturnos.
+**Troca:** Conventos compram capas enceradas, café forte e chaves seguras; vigias urbanos compram tiras de alerta e sal abençoado.
+**Pelas costas:** "Vigília de telhado dorme pouco e desconfia da própria sombra, igual a nós."
+**Cena de porto:** No Porto das Tiras de Papel, um acendedor de lampiões do Gasômetro entrega um pacote apreendido na porta do convento sob garoa fina.
+
+## Reinos de Grimórios × Dojôs da Lâmina Espiritual
+**Tom:** respeito
+**Motivo:** Arquivistas da Escarpa encadernam registros antigos dos dojôs, enquanto espadachins já escoltaram comboios de livros na Grand Line.
+**Troca:** Torres compram aço bem polido e faixas de punho; dojôs compram papel grosso, tinta firme e mapas náuticos.
+**Pelas costas:** "Espadachim trata a lâmina como gente e trata livro caro como peso de papel."
+**Cena de porto:** Na Escarpa das Três Bibliotecas, uma aprendiz de encadernação costura a capa de um manual de esgrima trazido do norte.
+
+## Reinos de Grimórios × Guildas de Caçadores
+**Tom:** comércio
+**Motivo:** Nobres das torres são os maiores compradores de relíquias e mapas raros nos leilões da Torre do Truque.
+**Troca:** Torres pagam por escoltas e achados raros; guildas compram pergaminhos selados, lanternas e farinha do South Blue.
+**Pelas costas:** "Nobre de grimório paga caro para mostrar status e pechincha na gorjeta do barqueiro."
+**Cena de porto:** Na Torre do Truque e das Correntes, um representante de biblioteca disputa um atlas antigo contra um caçador de rosto coberto.
+
+## Reinos de Grimórios × Serras da Respiração
+**Tom:** comércio
+**Motivo:** Dividem o South Blue: a Baía do Forno Doce abastece os pomares e forjas das serras com trigo e pão seco.
+**Troca:** Torres compram carvão limpo, pêssego seco e sachês de glicínia; serras compram farinha, mel de forno e livros de botica.
+**Pelas costas:** "Pessoal das torres passa o dia discutindo título enquanto o sol já está sumindo no pico."
+**Cena de porto:** Na Baía do Forno Doce, uma barqueira de trigo carrega sacos de farinha na barcaça de minério vinda da Forja Salgada.
