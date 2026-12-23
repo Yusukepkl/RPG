@@ -776,6 +776,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
         suppliesDelta: -1,
         engineAction: { type: 'combat', defenderId: beats.confront.npcId, defenderName: beats.confront.name, techniqueId: 'TEC-001' }
       });
+      out.push(...buildPowerFightOptions({ id: beats.confront.npcId, name: beats.confront.name }, 'arc-antagonista', ctx).options);
     }
     if (beats.rally) {
       const last = beats.rally.step + 1 >= beats.rally.steps;
@@ -966,6 +967,35 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     });
   }
 
+  /**
+   * Quem encara um inimigo escolhe também com quê: a técnica que mais fere, uma que abre a guarda e,
+   * contra corpo de elemento, a água parada. Os números ficam no motor (UVP_POWER_ENGINE.fightChoices).
+   */
+  function buildPowerFightOptions(foe, key, ctx) {
+    const { cap, sceneNumber } = ctx;
+    const f = window.UVP_POWER_ENGINE.fightChoices(foe.id);
+    const out = [];
+    const add = (id, label, prioridade, risco, preco, outcome, extra) => out.push({
+      id: `opt-${sceneNumber}-${key}-${id}`, label, rumo: 'Combate de poder', prioridade, risco, preco, outcome, suppliesDelta: -1,
+      engineAction: Object.assign({ type: 'combat', defenderId: foe.id, defenderName: foe.name, techniqueId: 'TEC-001' }, extra)
+    });
+    if (f.technique && f.technique.overexert) {
+      add('forcar', `Forçar ${f.technique.name} contra ${foe.name}, além do limite`, 'Passar do próprio limite', 'O corpo paga por alguns dias', 'Uma lesão certa', `${cap} já não tem de onde tirar força, e tira assim mesmo.`, { powerTechniqueId: f.technique.id, overexert: true });
+    } else if (f.technique) {
+      add('tecnica', `Usar ${f.technique.name} contra ${foe.name}`, f.technique.note, 'Gastar o que pode faltar depois', 'Energia do poder', `${cap} para de medir ${foe.name} e solta ${f.technique.name}.`, { powerTechniqueId: f.technique.id });
+    }
+    if (f.setup && sceneNumber % 2 === 0) {
+      add('guarda', `Abrir a guarda de ${foe.name} com ${f.setup.name}`, 'Fazer o próximo golpe valer mais', 'Dar tempo ao inimigo', 'Energia do poder', `${cap} não tem pressa: primeiro ${f.setup.name}, depois o resto.`, { powerTechniqueId: f.setup.id });
+    }
+    if (f.water) {
+      add('agua', `Arrastar ${foe.name} para a água parada do cais`, 'Calar a fruta dele', f.ownFruit ? 'A fruta do capitão se cala junto' : 'Brigar com água pela cintura', 'Roupa encharcada e fôlego curto', `${cap} agarra ${foe.name} pela gola e os dois caem na bacia do cais, onde a água não corre.`, { inWater: true });
+    }
+    return { options: out, steelTouches: f.steelTouches };
+  }
+
+  /** Risco do golpe comum contra quem o aço não encontra. */
+  const STEEL_FAILS = 'Aço comum passa por ele e não acha o que cortar';
+
   /** Opções de ofício: treinar o poder, tirar material raro da ilha e explorar o interior. */
   function buildCraftOptions(ctxNow, ctx) {
     const { cap, loc, sceneNumber } = ctx;
@@ -976,9 +1006,20 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     const sheet = window.UVP_POWER_ENGINE.getPowerSheet();
     if (sheet && sheet.systems.length && !ctxNow.needsRespiro && sceneNumber % 2 === 0) {
       const sys = sheet.systems[(sceneNumber / 2) % sheet.systems.length];
-      const what = sys.id === 'akuma_no_mi' ? 'o poder da fruta, longe da água' : sys.label + ', longe dos olhos do cais';
-      add('treino', 'Treinar ' + what, 'Treino', 'Domínio do próprio poder', 'Chegar cansado na próxima briga', 'Uma tarde inteira e os braços do dia seguinte', `${cap} acha um canto vazio atrás de ${loc} e começa do começo.`, { type: 'train_power', systemId: sys.id });
+      const master = sys.id === sheet.affinityId ? window.UVP_POWER_ENGINE.masterHere() : null;
+      const what = sys.id === 'akuma_no_mi' ? 'o poder da fruta, longe da água' : sys.label + (master ? (master.name ? ' com ' + master.name : ' com um mestre da ilha') : ', longe dos olhos do cais');
+      add('treino', 'Treinar ' + what, 'Treino', sys.gate && sys.gate.held ? sys.gate.text : 'Domínio do próprio poder', 'Chegar cansado na próxima briga', 'Uma tarde inteira e os braços do dia seguinte', `${cap} acha um canto vazio atrás de ${loc} e começa do começo.`, { type: 'train_power', systemId: sys.id });
     }
+    const pe = window.UVP_POWER_ENGINE;
+    const cure = pe.healingAvailable();
+    if (cure) add('cura', `Cuidar do ferimento de ${cure.target === 'Capitão' ? cap : cure.target} com ${cure.name}`, 'Cura', 'Um dia a menos de cama', 'Ficar sem força para a próxima briga', 'Energia do poder', `${cap} pede silêncio e põe a mão perto da ferida.`, { type: 'heal_power', techniqueId: cure.id });
+    const second = sceneNumber % 3 === 2 ? pe.secondPathOptions() : [];
+    if (second.length) {
+      const p = second[Math.floor(sceneNumber / 3) % second.length];
+      add('segundo-caminho', `Começar do zero num segundo caminho: ${p.name}`, 'Aprendizado', p.summary, 'Só se escolhe um, e uma vez na vida', 'Uma tarde inteira e o orgulho de quem já era bom', `${cap} volta a ser o pior aluno da sala.`, { type: 'second_path', pathId: p.id });
+    }
+    const pact = pe.pactOffer(sceneNumber);
+    if (pact) add('pacto', `Aceitar o pacto: ${pact.name}`, 'Pacto', 'Força agora, de um lugar errado', pact.price, 'Para sempre', `${cap} olha em volta. Ninguém viu. Então faz que sim.`, { type: 'seal_pact', scene: sceneNumber });
     if (sceneNumber % 3 === 1) add('explorar', `Deixar o cais e explorar o interior de ${loc}`, 'Exploração', 'O que a ilha não mostra a quem só vê o porto', 'Trilha que ninguém varre', 'Horas de caminhada', `${cap} deixa o cheiro de peixe para trás e sobe pela trilha.`, { type: 'scout_place' });
     return out;
   }
@@ -1107,6 +1148,8 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       // Quem não aparece há algumas cenas é sempre apresentado; quem segue ali só volta com um gesto novo.
       const introduce = Boolean(fresh([{ key: 'presenca|' + leadNpc.name, text: leadNpc.name }]));
       const doing = fresh(ways, { always: introduce });
+      // Um gesto novo também conta como aparição: sem isto a pessoa era reapresentada logo depois, com o gesto antigo.
+      if (doing && !introduce) fresh([{ key: 'presenca|' + leadNpc.name, text: leadNpc.name }], { always: true });
       // Pessoa conhecida aparece pelo ofício ou pelo jeito de lutar, nunca por facção ou objetivo cru.
       const seen = doing ? `Nas docas de ${loc}, ${leadNpc.name}${who ? `, ${sanitizeNarrativeOutput(who)},` : ''} ${doing}.` : '';
       if (seen || repLine) paragraphs.push({ speaker: 'Narrador', emotion: 'No cais', text: [seen, repLine].filter(Boolean).join(' ') });
@@ -1117,7 +1160,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       paragraphs.push({
         speaker: 'Narrador',
         emotion: 'O corpo cobra',
-        text: `${sanitizeNarrativeOutput(activeInjuries.slice(0, 2).map(t => String(t).replace(/\s*\([^)]*\)/g, '')).join(' e ')).replace(/^./, c => c.toUpperCase())} ${fresh(['ainda cobra cada movimento brusco. Alguém já deixou atadura limpa do lado da rede, antes de ser pedido.', 'lateja quando o tempo muda, e o tempo mudou.', 'faz qualquer escada parecer mais alta.', 'não deixa ninguém dormir do lado preferido.'], { always: true })}`
+        text: `${sanitizeNarrativeOutput(activeInjuries.slice(0, 2).map(t => String(t).replace(/\s*\(.*$/, '')).join(' e ')).replace(/^./, c => c.toUpperCase())} ${fresh(['ainda cobra cada movimento brusco. Alguém já deixou atadura limpa do lado da rede, antes de ser pedido.', 'lateja quando o tempo muda, e o tempo mudou.', 'faz qualquer escada parecer mais alta.', 'não deixa ninguém dormir do lado preferido.'], { always: true })}`
       });
     }
 
@@ -1173,6 +1216,9 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     if (cultMark) cultSay('O assunto da ilha', 'cultura-marco|' + cultMark.key, cultMark.sign);
     if (cultEvent) cultSay(cultEvent.scope === 'festa' ? 'Festa no porto' : 'No porto', 'cultura-evento|' + cultEvent.id + '|' + worldDay, cultEvent.sign);
 
+    const pactHere = people && window.UVP_POWER_ENGINE ? window.UVP_POWER_ENGINE.pactOffer(sceneNumber) : null;
+    if (pactHere) paragraphs.push({ speaker: 'Narrador', emotion: 'Uma oferta', text: pactHere.offer });
+
     const options = [];
     // Briga só com quem luta: civil e criança nunca viram alvo de confronto oferecido.
     const npcEngine = (typeof window !== 'undefined') ? window.UVP_NPC_ENGINE : null;
@@ -1195,17 +1241,19 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
         engineAction: { type: 'voyage_day' }
       });
     } else if (fightNpc && (directorBeat === 'combate' || activeInjuries.length === 0)) {
+      const power = buildPowerFightOptions(fightNpc, 'a', { cap, sceneNumber });
       options.push({
         id: `opt-${sceneNumber}-a`,
         label: `Encarar ${fightNpc.name} em confronto direto nas docas de ${loc}`,
         rumo: 'Combate Real',
         prioridade: `Confronto com ${fightNpc.name}`,
-        risco: 'Fadiga física, dano real e escalada de reputação local',
+        risco: power.steelTouches ? 'Fadiga física, dano real e escalada de reputação local' : STEEL_FAILS,
         preco: 'Desgaste corporal e atenção da guarnição',
         outcome: `${cap} avança contra ${fightNpc.name} sem recuar, e o cais inteiro para pra olhar.`,
         suppliesDelta: -1,
         engineAction: { type: 'combat', defenderId: fightNpc.id, defenderName: fightNpc.name, techniqueId: 'TEC-001' }
       });
+      options.push(...power.options);
     } else {
       options.push({
         id: `opt-${sceneNumber}-a`,
@@ -1568,6 +1616,40 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
 })();
 // === /UVP_NARRATIVE_ENGINE ===
 
+/** Estágio e dom do capitão agora, para comparar antes e depois de uma ação. */
+function powerMoment() {
+  const pe = (typeof window !== 'undefined') ? window.UVP_POWER_ENGINE : null;
+  const sheet = pe ? pe.getPowerSheet() : null;
+  const sys = sheet ? sheet.systems.find(s => s.id === sheet.affinityId) : null;
+  return sys ? { stage: sys.stage, name: sys.stageName, legend: sheet.birthright } : null;
+}
+
+/** O que a cena conta quando o domínio subiu de estágio ou o dom de nascença despertou. */
+function powerRiseProse(before, after) {
+  if (!before || !after) return '';
+  const rise = after.stage > before.stage ? [
+    ' Alguma coisa encaixa no corpo do capitão, e o que era esforço vira costume.',
+    ' O golpe sai antes do pensamento, e o capitão percebe que passou de um ponto sem volta.',
+    ' O cais inteiro sente, mesmo sem saber o quê: quem estava ali um minuto atrás não é mais o mesmo.',
+    ' Os velhos do porto se levantam da mesa. Fazia muito tempo que não viam aquilo.'
+  ][after.stage - 2] : '';
+  const legend = after.legend && !before.legend ? ` E então acorda outra coisa, que treino nenhum explica. ${after.legend.summary}` : '';
+  return rise + legend;
+}
+
+/** Uma frase sobre como o poder se comportou no golpe (sem número), sem repetir a de há pouco. */
+function powerFightProse(r, foe, scene) {
+  const it = r.powerInteraction;
+  const lines = r.inWater ? [`Dentro d'água, ${foe} é só gente, e gente apanha.`, `${foe} procura o próprio poder e só acha água.`, `Com água acima do joelho, ${foe} luta como qualquer um, e pior.`]
+    : it && it.cancelsDefenderPower ? [`O poder de ${foe} se cala no meio do movimento.`, `${foe} chama a própria força, e ela não responde.`, `Alguma coisa em ${foe} apaga, como vela em porta aberta.`]
+      : it && !it.touches ? [`O golpe atravessa ${foe} e não encontra nada.`, `${foe} se desfaz onde o golpe passa e se junta de novo atrás dele.`, `É como bater em fumaça. ${foe} espera acabar.`]
+        : r.opening > 1 ? [`${foe} ainda está com a guarda aberta, e o golpe entra inteiro.`, `A brecha de antes continua lá. O golpe acha o caminho sem pedir licença.`, `${foe} fecha a guarda tarde demais.`]
+          : r.openedGuard ? [`A guarda de ${foe} abre por um instante.`, `${foe} dá um passo que não queria dar.`, `Por um segundo, ${foe} olha para o lado errado.`, `${foe} perde o pé, e todo mundo em volta vê.`, `O braço de ${foe} sobe tarde.`]
+            : [];
+  const line = window.UVP_NARRATIVE_ENGINE.freshLine(lines, scene);
+  return line ? ' ' + line : '';
+}
+
 /** Ações de cena com gente do mundo (UVP_NPC_ENGINE). Todas devolvem {ok, prose, note, msg}. */
 const WORLD_SCENE_ACTIONS = {
   arc_antagonist: (ea) => window.UVP_ARC1.dealWithAntagonist(ea.way),
@@ -1578,11 +1660,28 @@ const WORLD_SCENE_ACTIONS = {
   mentor_civil: (ea) => window.UVP_NPC_ENGINE.mentorCivil(ea.npcId),
   give_word: (ea) => window.UVP_NPC_ENGINE.giveWord(ea.choice),
   warlord_pact: (ea) => window.UVP_LIVING_WORLD.answerWarlord(ea.choice),
-  train_power: (ea) => {
+  second_path: (ea) => {
+    const r = window.UVP_POWER_ENGINE.chooseSecondPath(ea.pathId);
+    return r.ok ? { ok: true, prose: 'O primeiro dia é humilhante. O segundo é só ruim. No fim da tarde, alguma coisa responde.', note: `Segundo caminho: ${r.path.name}.` } : r;
+  },
+  seal_pact: (ea) => {
+    const r = window.UVP_POWER_ENGINE.sealPact(ea.scene);
+    return r.ok ? { ok: true, prose: r.sealed, note: `Pacto selado: ${r.name}.` } : r;
+  },
+  heal_power: (ea) => {
+    const r = window.UVP_POWER_ENGINE.healWithTechnique(ea.techniqueId);
+    return r.ok ? { ok: true, prose: 'A dor não vai embora, mas aprende a falar mais baixo.', note: `${r.name}: faltam ${r.injuryDays} dia(s) para o ferimento fechar.` } : r;
+  },
+  train_power: (ea, scene) => {
     const r = window.UVP_POWER_ENGINE.trainSystem(ea.systemId, 'Treino em cena');
     if (!r.ok) return r;
     const sys = window.UVP_POWER_ENGINE.getPowerSheet().systems.find(s => s.id === r.systemId);
-    return { ok: true, prose: 'No fim da tarde o corpo treme inteiro, mas o último golpe sai do jeito certo.', note: `Treino de ${sys.label}: estágio ${sys.stageLabel}, domínio ${sys.xp}${sys.nextStageXp ? ' de ' + sys.nextStageXp : ''}.` };
+    // O que nasceu com o capitão aparece no treino, uma vez cada sinal.
+    const sign = window.UVP_NARRATIVE_ENGINE.freshLine(window.UVP_POWER_ENGINE.birthSigns(), scene, { once: true });
+    const prose = sys.gate && sys.gate.held && !r.stageUp ? 'O golpe sai certo todas as vezes, e isso é o problema: ele não melhora mais sozinho.'
+      : r.master && r.master.name ? `${r.master.name} corrige um pé, um cotovelo e uma ideia, nessa ordem.`
+        : 'No fim da tarde o corpo treme inteiro, mas o último golpe sai do jeito certo.';
+    return { ok: true, prose: prose + (sign ? ' ' + sign : ''), note: `Treino de ${sys.label}: estágio ${sys.stageName}, domínio ${sys.xp}${sys.nextStageXp ? ' de ' + sys.nextStageXp : ''}.` };
   },
   collect_material: (ea) => {
     const r = window.UVP_CRAFT_ENGINE.collectMaterial(ea.matId);
@@ -1665,18 +1764,26 @@ function advanceScene(label, outcome, meta = {}) {
     // Preço em tempo: a ação que toma o dia inteiro diz quantas horas levou.
     let actionHours = null;
     let actionCombatState = null;
+    const powerBefore = powerMoment();
     if (meta && meta.engineAction && typeof window !== 'undefined') {
       const ea = meta.engineAction;
       if (ea.type === 'combat' && ea.defenderId && window.UVP_COMBAT_RESOLVER && typeof window.UVP_COMBAT_RESOLVER.resolveTurn === 'function') {
+        // A força pode ter acabado entre a oferta e o golpe: a briga segue no braço.
+        const powerFails = Boolean(ea.powerTechniqueId) && !window.UVP_POWER_ENGINE.checkTechnique(ea.powerTechniqueId, { overexert: Boolean(ea.overexert) }).ok;
+        if (powerFails) resolvedOutcome += ' Mas o poder não vem, e sobra o braço.';
         const cRes = window.UVP_COMBAT_RESOLVER.resolveTurn({
           attackerId: 'PLAYER',
           defenderId: ea.defenderId,
           techniqueId: ea.techniqueId || 'TEC-001',
+          powerTechniqueId: powerFails ? null : ea.powerTechniqueId || null,
+          overexert: Boolean(ea.overexert),
+          inWater: Boolean(ea.inWater),
           lethal: Boolean(ea.lethal)
         });
         if (cRes && cRes.ok && cRes.result) {
           const r = cRes.result;
           mechNotes.push(`Combate: ${r.damage || r.physicalDamageApplied || 0} de impacto em ${ea.defenderName || ea.defenderId}; HP restante ${r.defenderHpAfter}/${r.defenderMaxHp}; fadiga ${r.playerFatigueAfter}%.`);
+          resolvedOutcome += powerFightProse(r, ea.defenderName || 'O outro', nextScene);
           actionCombatState = {
             active: !r.defenderDefeated,
             enemy: ea.defenderName || ea.defenderId,
@@ -1745,7 +1852,8 @@ function advanceScene(label, outcome, meta = {}) {
           resolvedOutcome += ` ${rRes.member.name} aceita e sobe a bordo com a trouxa nas costas.`;
           mechNotes.push(`${rRes.member.name} entrou no bando como ${rRes.crewClass}.`);
         } else {
-          resolvedOutcome += ` ${ea.candidateName || 'A pessoa'} não aceita agora.`;
+          const no = ea.candidateName || 'A pessoa';
+          resolvedOutcome += ' ' + window.UVP_NARRATIVE_ENGINE.freshLine([`${no} não aceita agora.`, `${no} ouve até o fim, agradece e fica onde está.`, `${no} coça a nuca e diz que hoje não.`, `${no} olha o barco, olha o cais e escolhe o cais.`], nextScene, { always: true });
           mechNotes.push(`${ea.candidateName || 'A pessoa'} não entra no bando agora: ${(rRes && rRes.msg) || 'algo impediu'}.`);
         }
       } else if (ea.type === 'arc_rival_act' && window.UVP_ARC1) {
@@ -1805,6 +1913,9 @@ function advanceScene(label, outcome, meta = {}) {
         }
       }
     }
+
+    // Virada de poder e dom que desperta entram na prosa da própria cena.
+    resolvedOutcome += powerRiseProse(powerBefore, powerMoment());
 
     // O tempo da cena anda no relógio único: cada tipo de ação gasta horas (ARC1_RULES.hoursByAction);
     // passar da meia-noite vira o dia com todos os passos do mundo. Esperar a maré já andou o relógio.

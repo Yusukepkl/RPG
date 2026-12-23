@@ -1589,14 +1589,14 @@ function fullRereadIntegration() {
     domainType: 'Afinidade do personagem com estágios de domínio',
     energySource: 'Reserva própria de cada sistema (sobe com o estágio)',
     schemaFields: ['id', 'name', 'systemLabel', 'universe', 'nature', 'stage', 'cost', 'kind', 'power', 'note'],
-    rulesSummary: 'Na criação: 1 afinidade, ou 1 fruta + 1 afinidade. A técnica exige estágio e energia. Nenhum poder anula todos os outros: o efeito depende da natureza da energia (ex.: Haki fere maldição, chakra não).',
+    rulesSummary: 'Na criação: 1 afinidade, ou 1 fruta + 1 afinidade, e um caminho dentro da afinidade. A técnica exige estágio e energia. Nenhum poder anula todos os outros: o efeito depende da natureza da energia (ex.: Haki fere maldição, chakra não).',
     filterALabel: 'Sistema',
     filterBLabel: 'Estágio',
     isBuiltIn: true,
     getRecords: () => {
       const out = [];
       const systems = (typeof POWER_SYSTEMS_12 !== 'undefined' && Array.isArray(POWER_SYSTEMS_12)) ? POWER_SYSTEMS_12 : [];
-      systems.forEach(sys => (sys.techniques || []).forEach(t => out.push(Object.assign({
+      systems.forEach(sys => allSystemTechniques(sys.id).forEach(t => out.push(Object.assign({
         systemId: sys.id, systemLabel: sys.label, universe: sys.universe, nature: t.natureOverride || sys.nature
       }, t))));
       if (typeof AKUMA_POWER_SYSTEM !== 'undefined' && AKUMA_POWER_SYSTEM && AKUMA_POWER_SYSTEM.techniquesByType) {

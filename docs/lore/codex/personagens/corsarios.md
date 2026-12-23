@@ -473,7 +473,7 @@ ID: a definir; 29 anos; Vigia de doca; Cidade das Águas e dos Estaleiros (Grand
 - "Seu marinheiro disse que não traz pólvora, mas o pulso dele disparou."
 - "A maré aqui sobe sem aviso. Amarre duplo ou amanheça sem casco."
 **Papel:** Vigia de doca; quer comprar casa longe da água alta.
-<!-- dados: {"_col":"WORLD_FOLK","_ord":6,"id":"PESSOA-DIRCEU-SALGADO","name":"Dirceu Salgado","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"vigia de doca","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Grand Line","locId":null,"place":"Cidade das Águas e dos Estaleiros","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":29,"ageGroup":"adulto","common":true,"tags":["civil","Grand Line"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":6,"id":"PESSOA-DIRCEU-SALGADO","name":"Dirceu Salgado","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"vigia de doca","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":null,"stage":1,"rank":"B","gift":"sente quem chega antes de a porta abrir","regionBase":"Grand Line","locId":null,"place":"Cidade das Águas e dos Estaleiros","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":29,"ageGroup":"adulto","common":true,"tags":["civil","Grand Line"]} -->
 
 ## pessoa-ivete-borges — Ivete Borges
 `cultura: Corsários (One Piece) · fonte: lore nova (pessoa comum)`

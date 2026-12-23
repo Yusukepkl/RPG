@@ -193,6 +193,10 @@
     POWER_SHEET_CREATED: ev('UVP_POWER_ENGINE', ['affinityId', 'fruitType'], [], 'Ficha de poder do capitão criada.'),
     POWER_TRAINED: ev('UVP_POWER_ENGINE', ['systemId', 'stage'], [], 'Treino de um sistema de poder.'),
     POWER_STAGE_UP: ev('UVP_POWER_ENGINE', ['systemId', 'stage', 'label'], [], 'Subiu de estágio num sistema de poder.'),
+    POWER_BREAKTHROUGH: ev('UVP_POWER_ENGINE', ['systemId', 'stage', 'feat'], [], 'O capitão passou por uma virada do próprio poder.'),
+    POWER_BIRTHRIGHT_AWAKENED: ev('UVP_POWER_ENGINE', ['systemId', 'pathId'], [], 'O dom de nascença do capitão despertou.'),
+    POWER_SECOND_PATH: ev('UVP_POWER_ENGINE', ['systemId', 'pathId'], [], 'O capitão começou uma segunda via.'),
+    POWER_PACT_SEALED: ev('UVP_POWER_ENGINE', ['systemId', 'pactId'], [], 'O capitão selou um pacto por poder.'),
     POWER_TECHNIQUE_USED: ev('UVP_POWER_ENGINE', ['systemId', 'techniqueId', 'stage', 'cost'], [], 'Técnica usada (custo de energia).'),
     FRUIT_EATEN: ev('UVP_POWER_ENGINE', ['fruit', 'type', 'reason'], [], 'O capitão comeu uma Akuma no Mi.'),
     GEAR_ACQUIRED: ev('UVP_EQUIPMENT_ENGINE', ['instId', 'rank', 'source'], [], 'Peça de equipamento ganha.'),
@@ -4276,7 +4280,7 @@
   /** Campos que são do mestre (mesma regra de scripts/codex/formato.mjs). */
   const CAMPOS_MESTRE = new Set(['authorTruth', 'hiddenTension', 'secretNote', 'secretHook', 'trueVersion', 'secret']);
   const MESTRE_EXTRA = { MYSTERIES_SEED_18: ['confirmedLore'], OATHS_SEED_12: ['confirmedLore'], LEGENDS_MYTHS_30: ['confirmedLore'] };
-  const COLECAO_MESTRE = new Set(['SECRETS_SEED_20', 'CULTURE_MILESTONES', 'CULTURE_EVENTS']);
+  const COLECAO_MESTRE = new Set(['SECRETS_SEED_20', 'CULTURE_MILESTONES', 'CULTURE_EVENTS', 'POWER_PACTS']);
   const PROSA_MIN = 40;
   const store = { entradas: null, porId: new Map(), df: null, avgLen: 1, erro: '' };
 

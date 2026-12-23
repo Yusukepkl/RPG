@@ -761,8 +761,25 @@
     const tech = powerTech ? null : getEntityReadOnly(p.techniqueId || 'TEC-001');
     const atkSys = String(p.attackerSystem || (tech && tech.systemRef) || 'SYS-008').toUpperCase();
     const defSys = String(p.defenderSystem || 'SYS-005').toUpperCase();
+    // Quem chama sem dizer nada do alvo deixa o dossiê responder (sistemas, corpo, elemento, anulação).
+    const told = ['defenderSystem', 'defenderPower', 'defenderNature', 'defenderBody', 'defenderElement', 'defenderFruitType', 'defenderNullifier'].some(k => p[k]);
+    const prof = told ? null : defenderProfile(def.id);
+    // Briga na água parada: a fruta dos dois lados se cala.
+    const inWater = Boolean(p.inWater);
+    const defSystems = prof ? prof.systems.filter(x => !(inWater && x === 'akuma_no_mi')) : [];
+    const defBody = p.defenderBody || (prof ? prof.body : null);
+    const target = {
+      defenderSystem: prof ? (defSystems[0] || null) : (p.defenderPower ? String(p.defenderPower).toLowerCase() : LEGACY_SYS_TO_POWER[defSys] || null),
+      defenderSystems: defSystems,
+      defenderNature: p.defenderNature || (prof ? (inWater && !defSystems.length && prof.body !== 'maldito' ? 'FISICO' : prof.nature) : null),
+      defenderBody: inWater && defBody === 'intangivel' ? null : defBody,
+      defenderElement: inWater ? null : p.defenderElement || (prof ? prof.element : null),
+      defenderFruit: p.defenderFruitType || (prof && prof.fruitType) ? { type: p.defenderFruitType || prof.fruitType } : null
+    };
+    const byPlayer = atk.id === 'PLAYER';
+    const blade = byPlayer ? weaponPowerTraits() : { seaStone: false, solar: false, blessed: false };
     // O que o alvo usa para cortar o poder de quem ataca (chave de POWER_NULLIFIERS).
-    const defenderNullifier = p.defenderNullifier || null;
+    const defenderNullifier = p.defenderNullifier || (prof ? prof.nullifier : null);
     const environmentBonus = clamp(p.environmentBonus || 0, -10, 20);
     const surpriseBonus = p.surprise ? 14 : 0;
     const baseFatigueCost = (tech || powerTech) ? 12 : 8;
@@ -801,21 +818,34 @@
         const techStat = (typeof INJURY_RULES !== 'undefined' && INJURY_RULES.statByPart[ovrParts[powerTech.tech.kind] || 'corpo']) || 'resistencia';
         injuryPenalty[techStat] = penaltyOf(techStat);
         injuryPenalty._techStat = techStat;
-        powerUse = useTechnique(powerTech.tech.id, { fruitSuppressed: Boolean(p.fruitSuppressed), overexert: Boolean(p.overexert) });
+        powerUse = useTechnique(powerTech.tech.id, { fruitSuppressed: Boolean(p.fruitSuppressed) || inWater, overexert: Boolean(p.overexert) });
         if (!powerUse || !powerUse.ok) return powerUse || { ok: false, msg: 'Técnica recusada.' };
-        const defPowerSys = p.defenderPower ? String(p.defenderPower).toLowerCase() : LEGACY_SYS_TO_POWER[defSys] || null;
-        interaction = resolveInteraction({
+        const used = powerUse.technique;
+        const captainFruit = powerUse.systemId === 'akuma_no_mi' ? (ensurePowerSheet() || {}).fruit : null;
+        const darkTouch = captainFruit && used.kind === 'ataque' && POWER_SCENE_RULES.darkFruit.test(captainFruit.name) ? 'trevas' : null;
+        interaction = resolveInteraction(Object.assign({
           attackerNature: powerUse.nature,
+          attackerSystem: powerUse.systemId,
           element: powerUse.element,
-          defenderSystem: defPowerSys,
-          defenderNature: p.defenderNature || null,
-          defenderBody: p.defenderBody || null,
-          defenderElement: p.defenderElement || null,
-          defenderFruit: p.defenderFruitType ? { type: p.defenderFruitType } : null,
-          nullifier: powerUse.technique.nullifier || null
-        });
-      } else if (p.defenderBody) {
-        interaction = resolveInteraction({ attackerSystem: LEGACY_SYS_TO_POWER[atkSys] || null, defenderSystem: p.defenderPower || LEGACY_SYS_TO_POWER[defSys] || null, defenderBody: p.defenderBody, defenderElement: p.defenderElement || null });
+          solarForge: blade.solar,
+          nullifier: (used.selfOnly ? null : used.nullifier) || darkTouch || (blade.seaStone ? 'kairouseki' : null)
+        }, target));
+      } else if (target.defenderBody || (blade.seaStone && target.defenderFruit)) {
+        const known = LEGACY_SYS_TO_POWER[atkSys] || null;
+        interaction = resolveInteraction(Object.assign({
+          attackerSystem: known, attackerNature: !known && blade.blessed ? 'VITAL' : null,
+          solarForge: blade.solar, nullifier: blade.seaStone ? 'kairouseki' : null
+        }, target));
+      }
+      // Técnica que abriu a guarda do alvo rende no próximo golpe do capitão nele (POWER_KIND_EFFECTS).
+      const kindEffect = powerUse ? (POWER_KIND_EFFECTS[powerUse.technique.kind] || null) : null;
+      const openingBefore = byPlayer && v.combat.opening && v.combat.opening.targetId === def.id ? v.combat.opening.mult : 1;
+      if (byPlayer) {
+        // Prender exige alcançar o alvo; anular exige que ele tenha o poder que a técnica corta.
+        const reaches = { controle: () => interaction.touches, anulacao: () => interaction.cancelsDefenderPower }[powerUse ? powerUse.technique.kind : ''];
+        v.combat.opening = kindEffect && kindEffect.opening && (!reaches || reaches()) ? { targetId: def.id, mult: kindEffect.opening } : null;
+        if (powerUse && powerUse.technique.kind === 'cura') applyHealing(powerUse.technique, (state.injuries || []).find(i => i && i.target === 'Capitão' && !i.permanent && Number(i.daysRemaining) > 1) || null);
+        if (powerUse && powerUse.technique.repair) v.craft.wear.weapons = clamp(v.craft.wear.weapons + powerUse.technique.repair, 0, 100);
       }
 
       // 1. Physiological cost applied FIRST
@@ -823,7 +853,8 @@
       // Peça acima do estágio de domínio cansa mais a cada golpe (ITEM_TUNING.overStage).
       const gearOverStageFatigue = (atk.id === 'PLAYER' && getGearBoost().overStage && gearTuning()) ? gearTuning().overStage.fatiguePerTurn : 0;
       if (atk.id === 'PLAYER') {
-        v.combat.playerFatigue = clamp(v.combat.playerFatigue + baseFatigueCost + gearOverStageFatigue, 0, 100);
+        const saved = kindEffect ? Number(kindEffect.fatigueSaved) || 0 : 0;
+        v.combat.playerFatigue = clamp(v.combat.playerFatigue + Math.max(0, baseFatigueCost - saved) + gearOverStageFatigue, 0, 100);
         v.combat.playerStamina = clamp(v.combat.playerStamina - baseFatigueCost, 0, 100);
         v.combat.playerMental = clamp(v.combat.playerMental - mentalCost, 0, 100);
       }
@@ -843,7 +874,7 @@
       const armorMult = defGear ? armorDamageMult(defGear.armor) : 1;
       const physicalDamageApplied = (interaction && interaction.touches === false)
         ? 0
-        : Math.max(4, Math.round((12 + (rawOffense - rawDefense) * 0.45 - fatiguePenalty + weaponPower) * injuryPenalty.forca * crewSupportMult * armorMult));
+        : Math.max(4, Math.round((12 + (rawOffense - rawDefense) * 0.45 - fatiguePenalty + weaponPower) * injuryPenalty.forca * crewSupportMult * armorMult * openingBefore));
 
       // Weapon wear reflects real physical clash (inventor a bordo cuida das armas)
       if (window.UVP_CRAFT_ENGINE) window.UVP_CRAFT_ENGINE.applyWear('weapons', Math.max(1, Math.round(2 * (crewMods ? crewMods.weaponWearMult : 1))));
@@ -884,7 +915,7 @@
       const defenceRule = defenderNullifier
         ? resolveInteraction({ attackerSystem: LEGACY_SYS_TO_POWER[defSys] || null, defenderSystem: atkPowerSys, defenderNature: powerUse ? powerUse.nature : null, nullifier: defenderNullifier })
         : null;
-      const natureRule = interaction || resolveInteraction({ attackerSystem: atkPowerSys, defenderSystem: LEGACY_SYS_TO_POWER[defSys] || null });
+      const natureRule = interaction || resolveInteraction(Object.assign({ attackerSystem: atkPowerSys }, target));
       const interactionRule = (defenceRule ? defenceRule : natureRule).reasons.join(' · ');
       let sourceCancelled = false;
       let residualEnergyDamage = 0;
@@ -900,8 +931,8 @@
         rankClash = (typeof rankClashMult === 'function')
           ? { technique: techniqueRank(powerUse.technique), defender: actorRankFromScores(def.scores) }
           : null;
-        if (rankClash) rankClash.multiplier = rankClashMult(rankClash.technique, rankClash.defender);
-        residualEnergyDamage = Math.max(0, Math.round((powerUse.technique.power || 0) * stageMult * interaction.multiplier * injuryPenalty[injuryPenalty._techStat] * (rankClash ? rankClash.multiplier : 1)));
+        if (rankClash) rankClash.multiplier = powerUse.technique.sureHit ? 1 : rankClashMult(rankClash.technique, rankClash.defender);
+        residualEnergyDamage = Math.max(0, Math.round((powerUse.technique.power || 0) * stageMult * interaction.multiplier * injuryPenalty[injuryPenalty._techStat] * (rankClash ? rankClash.multiplier : 1) * openingBefore));
         sourceCancelled = Boolean(interaction.cancelsDefenderPower);
       } else if (isEnergySys) {
         residualEnergyDamage = Math.max(2, Math.round(physicalDamageApplied * 0.35 * (interaction ? interaction.multiplier : 1)));
@@ -934,6 +965,13 @@
           defenderKilled = Boolean(deathRes && deathRes.ok);
         }
       }
+      // Virada de poder: derrubar alguém forte numa luta em que o poder entrou.
+      if (defenderDefeated && byPlayer) {
+        const ps = ensurePowerSheet();
+        const gate = ps && ps.affinityId ? POWER_GATES[stageForXp(ps.mastery[ps.affinityId]).stage + 1] : null;
+        const withPower = powerUse || v.combat.history.slice(0, 6).some(h => h.defenderId === def.id && h.powerSystemId);
+        if (gate && withPower && rankIndex(actorRankFromScores(def.scores)) >= rankIndex(gate.minRank)) noteFeat(ps, 'vitoria', tx);
+      }
       // Arco 1: vencer o antagonista local é um marco (a cena decide o que vem depois).
       if (defenderDefeated && atk.id === 'PLAYER') arc1OnDefeat(def.id, Boolean(p.lethal), tx);
       // Consequência (Pacote V, etapa 4): a vitória do capitão vira ato do bando (quem viu, facções, cartaz, jornal).
@@ -952,6 +990,10 @@
         attackerId: atk.id,
         defenderId: def.id,
         technique: powerUse ? (powerUse.technique.id + ' · ' + powerUse.technique.name) : (tech ? (tech.id + ' · ' + tech.name) : 'Golpe básico'),
+        powerSystemId: powerUse ? powerUse.systemId : null,
+        opening: openingBefore,
+        openedGuard: Boolean(byPlayer && v.combat.opening),
+        inWater,
         rankClash,
         powerInteraction: interaction ? { multiplier: interaction.multiplier, touches: interaction.touches, cancelsDefenderPower: interaction.cancelsDefenderPower, attackerNature: interaction.attackerNature, defenderNature: interaction.defenderNature, reasons: interaction.reasons.slice() } : null,
         axesUsed: ['PD', 'HT', 'EI', 'RV', 'IP'],
@@ -2398,10 +2440,47 @@
     return cur;
   }
 
+  /** Versão 2: via, segunda via, talento, dom de nascença, pacto e feitos da virada (ADR 0012). */
+  const SHEET_VERSION = 2;
+  const noFeats = () => ({ vitoria: false, limite: false, mestre: false, solo: 0 });
+
+  /** Campos da via numa ficha: o que nasce com o capitão sai da semente da campanha. */
+  function pathFields(affinityId, path) {
+    const birth = rollPowerBirth((state.meta && state.meta.campaignSeed) || '', affinityId);
+    return { path: path ? path.id : null, secondPath: null, potential: birth.potential, birthright: birth.birthright, birthrightAwake: false, pact: null, feats: noFeats() };
+  }
+
+  /**
+   * Técnicas a que a ficha dá acesso num sistema, com estágio e custo já ajustados (segunda via chega
+   * depois e custa mais). `learnedExtra` guarda o que um save antigo já usava.
+   * @returns {object[]}
+   */
+  function sheetTechniques(ps, sysId) {
+    if (sysId === 'akuma_no_mi') return techniquesFor(sysId, ps.fruit);
+    const out = new Map();
+    const add = (list, change) => list.forEach(t => { if (!out.has(t.id)) out.set(t.id, change ? Object.assign({}, t, change(t)) : t); });
+    const path = powerPathById(ps.path);
+    add(coreTechniquesFor(sysId, path));
+    add(pathTechniques(path));
+    if (ps.birthrightAwake) add(pathTechniques(powerPathById(ps.birthright)));
+    if (ps.pact) add(pathTechniques(powerPactOf(sysId)));
+    const second = POWER_PATH_RULES.second;
+    add(pathTechniques(powerPathById(ps.secondPath)), t => ({ stage: t.stage + second.stageDelay, cost: Math.round(t.cost * second.costMult), secondPath: true }));
+    add(allSystemTechniques(sysId).filter(t => ps.learnedExtra.includes(t.id)));
+    return Array.from(out.values()).sort((a, b) => a.stage - b.stage);
+  }
+
+  /** Reserva máxima de energia do sistema: a do estágio, menos o que o pacto levou. */
+  function maxEnergyFor(ps, sysId) {
+    const full = stageForXp(ps.mastery[sysId]).energy;
+    return ps.pact && sysId !== 'akuma_no_mi' ? Math.round(full * (1 - POWER_PACT_RULES.energyCut)) : full;
+  }
+
   /** Ficha já normalizada? (só leitura) */
   function sheetIsNormalized(ps) {
     if (!ps || typeof ps !== 'object') return false;
     if (!ps.mastery || typeof ps.mastery !== 'object' || !ps.energy || typeof ps.energy !== 'object' || !Array.isArray(ps.learnedExtra)) return false;
+    if (ps.version !== SHEET_VERSION || (ps.affinityId && !powerPathById(ps.path)) || !ps.feats) return false;
     return activeSystemIds(ps).every(id => typeof ps.mastery[id] === 'number' && typeof ps.energy[id] === 'number');
   }
 
@@ -2434,7 +2513,7 @@
       if (!state.captainCanon || typeof state.captainCanon !== 'object') state.captainCanon = {};
       const c = state.captainCanon;
       if (!c.powerSheet || typeof c.powerSheet !== 'object') {
-        c.powerSheet = { version: 1, affinityId: legacyAff, fruit: legacyFruit, mastery: {}, energy: {}, learnedExtra: [], lastTechnique: null };
+        c.powerSheet = { version: 0, affinityId: legacyAff, fruit: legacyFruit, mastery: {}, energy: {}, learnedExtra: [], lastTechnique: null };
       }
       const ps = c.powerSheet;
       if (!ps.mastery || typeof ps.mastery !== 'object') ps.mastery = {};
@@ -2444,6 +2523,17 @@
         if (typeof ps.mastery[sysId] !== 'number') ps.mastery[sysId] = 0;
         if (typeof ps.energy[sysId] !== 'number') ps.energy[sysId] = stageForXp(ps.mastery[sysId]).energy;
       });
+      if (ps.affinityId && !powerPathById(ps.path)) {
+        // Save de antes das vias: fica com a via comum e com tudo o que já sabia usar.
+        Object.assign(ps, pathFields(ps.affinityId, defaultPowerPath(ps.affinityId)));
+        const stage = stageForXp(ps.mastery[ps.affinityId]).stage;
+        const now = sheetTechniques(ps, ps.affinityId).map(t => t.id);
+        getSystem(ps.affinityId).techniques.forEach(t => {
+          if (t.stage <= stage && !now.includes(t.id) && !ps.learnedExtra.includes(t.id)) ps.learnedExtra.push(t.id);
+        });
+      }
+      if (!ps.feats) ps.feats = noFeats();
+      ps.version = SHEET_VERSION;
       return true;
     }, { derived: true });
     return (state.captainCanon && state.captainCanon.powerSheet) || null;
@@ -2458,13 +2548,15 @@
 
   /**
    * Define a ficha na criação do personagem: uma afinidade (obrigatória) e no máximo uma fruta.
-   * @param {{affinityId:string, fruit?:string|null}} input
+   * @param {{affinityId:string, fruit?:string|null, path?:string|null}} input path: via escolhida; sem ela, a via comum
    */
   function setupPowerSheet(input) {
     const p = input || {};
     const sys = getSystem(p.affinityId);
     if (!sys || sys.id === 'akuma_no_mi') return { ok: false, msg: 'Afinidade inválida: escolha um dos 12 sistemas de poder.' };
     if (typeof state === 'undefined' || !state) return { ok: false, msg: 'Estado indisponível.' };
+    const path = p.path ? powerPathById(p.path) : defaultPowerPath(sys.id);
+    if (!path || path.systemId !== sys.id || path.rarity === 'lendaria') return { ok: false, msg: 'Via inválida para essa afinidade.' };
     const fruit = parseFruit(p.fruit || '');
     sheetWrite('Ficha de poder: criação', (tx) => {
       if (!state.captainCanon || typeof state.captainCanon !== 'object') state.captainCanon = {};
@@ -2473,7 +2565,7 @@
       energy[sys.id] = stageForXp(0).energy;
       // A fruta escolhida na criação só é comida no fim do arco 1 (eatPendingFruit): até lá o
       // capitão luta só com a afinidade.
-      state.captainCanon.powerSheet = { version: 1, affinityId: sys.id, fruit: null, pendingFruit: fruit, mastery, energy, learnedExtra: [], lastTechnique: null };
+      state.captainCanon.powerSheet = Object.assign({ version: SHEET_VERSION, affinityId: sys.id, fruit: null, pendingFruit: fruit, mastery, energy, learnedExtra: [], lastTechnique: null }, pathFields(sys.id, path));
       state.captainCanon.affinity = sys.label;
       state.captainCanon.chosenArc1Fruit = p.fruit ? String(p.fruit) : '';
       if (tx) tx.queueEvent('POWER_SHEET_CREATED', { affinityId: sys.id, fruitType: fruit ? fruit.type : null }, { sourceEngine: 'UVP_POWER_ENGINE' });
@@ -2531,7 +2623,7 @@
     const id = String(techId || '').toUpperCase();
     const d = powerData();
     for (const sys of d.systems) {
-      const t = sys.techniques.find(x => x.id === id);
+      const t = allSystemTechniques(sys.id).find(x => x.id === id);
       if (t) return { tech: t, systemId: sys.id };
     }
     if (d.akuma) {
@@ -2559,17 +2651,79 @@
         resource: sys ? sys.resource : 'Energia',
         stage: st.stage,
         stageLabel: st.label,
+        stageName: sysId === 'akuma_no_mi' ? st.label : powerStageName(sysId, st.stage),
+        gate: gateView(ps, sysId, st.stage),
         xp: ps.mastery[sysId],
         nextStageXp: nextSt ? nextSt.xp : null,
         energy: ps.energy[sysId],
-        maxEnergy: st.energy,
+        maxEnergy: maxEnergyFor(ps, sysId),
         weakness: sys ? sys.weakness : '',
-        techniques: techniquesFor(sysId, ps.fruit).map(t => Object.assign({ unlocked: t.stage <= st.stage || ps.learnedExtra.includes(t.id), rank: techniqueRank(t) }, t))
+        techniques: sheetTechniques(ps, sysId).map(t => Object.assign({ unlocked: t.stage <= st.stage || ps.learnedExtra.includes(t.id), rank: techniqueRank(t) }, t))
       };
     });
     const fruit = ps.fruit ? Object.assign({}, ps.fruit, { rank: ps.fruit.rank || fruitRankByName(ps.fruit.name) }) : null;
     const pendingFruit = ps.pendingFruit ? Object.assign({}, ps.pendingFruit, { rank: ps.pendingFruit.rank || fruitRankByName(ps.pendingFruit.name) }) : null;
-    return { affinityId: ps.affinityId, fruit, pendingFruit, systems, lastTechnique: ps.lastTechnique };
+    const pathView = (id) => { const x = powerPathById(id); return x ? { id: x.id, name: x.name, rarity: x.rarity, summary: x.summary, limit: x.limit } : null; };
+    const pact = ps.pact ? powerPactOf(ps.affinityId) : null;
+    return {
+      affinityId: ps.affinityId, fruit, pendingFruit, systems, lastTechnique: ps.lastTechnique,
+      path: pathView(ps.path), secondPath: pathView(ps.secondPath),
+      birthright: ps.birthrightAwake ? pathView(ps.birthright) : null,
+      pact: pact ? { id: pact.id, name: pact.name, price: pact.price, day: ps.pact.day } : null
+    };
+  }
+
+  /** A virada que o próximo estágio pede, em prosa; null quando não há ou já está aberta. */
+  function gateView(ps, sysId, stage) {
+    if (sysId === 'akuma_no_mi' || !POWER_GATES[stage + 1] || gateOpen(ps, stage + 1)) return null;
+    const next = powerData().stages.find(s => s.stage === stage + 1);
+    return { stage: stage + 1, held: Number(ps.mastery[sysId]) >= next.xp - 1, text: powerGateText(sysId, stage + 1) };
+  }
+
+  /** A virada para o estágio está aberta? Talento geracional pula uma; treino solitário sempre abre. */
+  function gateOpen(ps, stage) {
+    const gate = POWER_GATES[stage];
+    if (!gate) return true;
+    const talent = POWER_POTENTIAL[ps.potential];
+    return Boolean(talent && talent.skipGate === stage) || gate.feats.some(f => ps.feats[f]) || ps.feats.solo >= gate.solo;
+  }
+
+  /** Marca um feito da virada. Se o domínio já esperava por ele, a virada acontece na hora. */
+  function noteFeat(ps, feat, tx) {
+    const sysId = ps.affinityId;
+    if (!sysId) return false;
+    const next = stageForXp(ps.mastery[sysId]).stage + 1;
+    const gate = POWER_GATES[next];
+    if (!gate) return false;
+    const st = powerData().stages.find(s => s.stage === next);
+    const held = Number(ps.mastery[sysId]) >= st.xp - 1;
+    if (feat === 'solo') { if (!held) return false; ps.feats.solo += 1; }
+    else if (!gate.feats.includes(feat)) return false;
+    else ps.feats[feat] = true;
+    if (!held || !gateOpen(ps, next)) return false;
+    raiseStage(ps, sysId, st.xp, tx);
+    if (tx) tx.queueEvent('POWER_BREAKTHROUGH', { systemId: sysId, stage: next, feat }, { sourceEngine: 'UVP_POWER_ENGINE' });
+    return true;
+  }
+
+  /** Leva o domínio a `xp` e, se o estágio subiu, enche a energia, zera os feitos e acorda o dom. */
+  function raiseStage(ps, sysId, xp, tx) {
+    const before = stageForXp(ps.mastery[sysId]).stage;
+    ps.mastery[sysId] = xp;
+    const after = stageForXp(xp);
+    if (after.stage <= before) return after.stage;
+    ps.energy[sysId] = maxEnergyFor(ps, sysId);
+    if (sysId !== 'akuma_no_mi') ps.feats = noFeats();
+    const label = sysId === 'akuma_no_mi' ? after.label : powerStageName(sysId, after.stage);
+    if (tx) tx.queueEvent('POWER_STAGE_UP', { systemId: sysId, stage: after.stage, label }, { sourceEngine: 'UVP_POWER_ENGINE' });
+    safeLedger('PODER', 'Domínio de ' + sysId + ' subiu para o estágio ' + after.stage + ' (' + label + ').');
+    if (sysId !== 'akuma_no_mi' && ps.birthright && !ps.birthrightAwake && after.stage >= POWER_BIRTHRIGHT.awakensAt) {
+      ps.birthrightAwake = true;
+      const legend = powerPathById(ps.birthright);
+      if (tx) tx.queueEvent('POWER_BIRTHRIGHT_AWAKENED', { systemId: sysId, pathId: legend.id }, { sourceEngine: 'UVP_POWER_ENGINE' });
+      safeLedger('PODER', 'Dom de nascença desperto: ' + legend.name + '.');
+    }
+    return after.stage;
   }
 
   function stepLetter(letter, steps) {
@@ -2598,6 +2752,7 @@
       } else if (sys) {
         add(sys.axes);
         steps[sys.mainAxis] += (st - 1);
+        if (ps.pact) { const ax = POWER_PACT_RULES.axes[sysId]; steps[ax.up] += 1; steps[ax.down] -= 1; }
       }
     });
     add(extraBoost);
@@ -2618,9 +2773,13 @@
     const atkNature = String(p.attackerNature || systemNature(p.attackerSystem, null) || 'FISICO').toUpperCase();
     const defSystem = p.defenderSystem ? String(p.defenderSystem).toLowerCase() : null;
     const defNature = String(p.defenderNature || (defSystem ? systemNature(defSystem, p.defenderFruit || null) : 'FISICO')).toUpperCase();
+    const defSystems = (Array.isArray(p.defenderSystems) && p.defenderSystems.length ? p.defenderSystems : [defSystem]).filter(Boolean);
     const reasons = [];
     let multiplier = 1;
     let touches = true;
+    const nul = p.nullifier ? d.nullifiers[p.nullifier] : null;
+    const nulHits = (sysId) => Boolean(nul) && nul.cancelsSystems.includes(sysId);
+    const cancelsDefenderPower = Boolean(nul) && (defSystems.some(nulHits) || nul.cancelsNatures.includes(defNature));
 
     const row = d.matrix[atkNature] || {};
     if (typeof row[defNature] === 'number') {
@@ -2628,8 +2787,18 @@
       reasons.push((d.natures[atkNature] ? d.natures[atkNature].label : atkNature) + ' → ' + (d.natures[defNature] ? d.natures[defNature].label : defNature) + ': ×' + row[defNature]);
     }
 
-    const body = p.defenderBody ? d.bodies[p.defenderBody] : null;
-    if (body && p.defenderBody === 'intangivel') {
+    // Fruta calada (Kairouseki, Trevas) devolve o corpo de carne à Logia.
+    const bodyId = p.defenderBody === 'intangivel' && nulHits('akuma_no_mi') ? null : p.defenderBody;
+    const body = bodyId ? d.bodies[bodyId] : null;
+    if (body && body.natureFloor && multiplier < body.natureFloor) {
+      multiplier = body.natureFloor;
+      reasons.push(body.label + ': o corpo sente o golpe em parte.');
+    }
+    if (body && body.solarSystems && (p.solarForge || body.solarSystems.includes(String(p.attackerSystem || '').toLowerCase()))) {
+      multiplier = Math.max(1, multiplier * body.solarMult);
+      reasons.push('Forja solar fere a entidade por inteiro.');
+    }
+    if (body && bodyId === 'intangivel') {
       const touchedByNature = body.touchedBy.includes(atkNature);
       const counter = body.elementCounter && elementEdge(p.element, p.defenderElement) > 1;
       if (!touchedByNature && !counter) {
@@ -2648,10 +2817,7 @@
       reasons.push('Ciclo elemental ' + p.element + ' × ' + p.defenderElement + ': ×' + edge);
     }
 
-    let cancelsDefenderPower = false;
-    const nul = p.nullifier ? d.nullifiers[p.nullifier] : null;
     if (nul) {
-      cancelsDefenderPower = (defSystem && nul.cancelsSystems.includes(defSystem)) || nul.cancelsNatures.includes(defNature);
       reasons.push(nul.label + (cancelsDefenderPower ? ' corta o poder ativo do alvo (dano físico já aplicado não volta).' : ' não tem efeito sobre esse poder.'));
     }
     if (!reasons.length) reasons.push('Sem vantagem nem bloqueio: o golpe vale pelo que é.');
@@ -2668,19 +2834,20 @@
     return 1;
   }
 
+  /**
+   * Domínio ganho = base × talento × rank da fruta. Diante de uma virada fechada, para um ponto antes.
+   */
   function gainMastery(ps, sysId, amount, tx) {
-    const before = stageForXp(ps.mastery[sysId]).stage;
+    const isFruit = sysId === 'akuma_no_mi';
     // Fruta de rank alto se domina mais devagar (RANK_RULES.fruitMasteryMult).
-    const fruitRank = (sysId === 'akuma_no_mi' && ps.fruit) ? (ps.fruit.rank || fruitRankByName(ps.fruit.name)) : null;
-    const mult = (fruitRank && typeof RANK_RULES !== 'undefined') ? (RANK_RULES.fruitMasteryMult[fruitRank] || 1) : 1;
-    ps.mastery[sysId] = Math.max(0, Number(ps.mastery[sysId] || 0) + Math.round(amount * mult));
-    const after = stageForXp(ps.mastery[sysId]);
-    if (after.stage > before) {
-      ps.energy[sysId] = after.energy;
-      if (tx) tx.queueEvent('POWER_STAGE_UP', { systemId: sysId, stage: after.stage, label: after.label }, { sourceEngine: 'UVP_POWER_ENGINE' });
-      safeLedger('PODER', 'Domínio de ' + sysId + ' subiu para o estágio ' + after.stage + ' (' + after.label + ').');
-    }
-    return after.stage;
+    const fruitRank = (isFruit && ps.fruit) ? (ps.fruit.rank || fruitRankByName(ps.fruit.name)) : null;
+    const talent = isFruit ? null : POWER_POTENTIAL[ps.potential];
+    const mult = isFruit ? ((fruitRank && RANK_RULES.fruitMasteryMult[fruitRank]) || 1) : (talent ? talent.mult : 1);
+    const now = Math.max(0, Number(ps.mastery[sysId] || 0));
+    let goal = now + Math.round(amount * mult);
+    const next = powerData().stages.find(s => s.stage === stageForXp(now).stage + 1);
+    if (next && !isFruit && goal >= next.xp && !gateOpen(ps, next.stage)) goal = Math.max(now, next.xp - 1);
+    return raiseStage(ps, sysId, goal, tx);
   }
 
   /**
@@ -2695,7 +2862,10 @@
     const ps = ensurePowerSheet();
     if (!ps || !activeSystemIds(ps).includes(found.systemId)) return { ok: false, msg: 'Essa técnica não pertence aos poderes do capitão.', blockedByRule: 'POWER-NOT-OWNED' };
     if (found.systemId === 'akuma_no_mi' && ps.fruit && found.fruitType !== ps.fruit.type) return { ok: false, msg: 'Essa técnica é de outro tipo de fruta.', blockedByRule: 'POWER-NOT-OWNED' };
-    if (o.fruitSuppressed && found.systemId === 'akuma_no_mi') return { ok: false, msg: 'A fruta está desligada (Kairouseki ou água do mar).', blockedByRule: 'NULL-KAIROUSEKI' };
+    if (o.fruitSuppressed && found.systemId === 'akuma_no_mi') return { ok: false, msg: 'A fruta está desligada (Kairouseki ou água parada).', blockedByRule: 'NULL-KAIROUSEKI' };
+    const own = sheetTechniques(ps, found.systemId).find(t => t.id === found.tech.id);
+    if (!own) return { ok: false, msg: found.tech.name + ' é de um caminho que o capitão não segue.', blockedByRule: 'POWER-PATH' };
+    found.tech = own;
     const st = stageForXp(ps.mastery[found.systemId]);
     if (found.tech.stage > st.stage && !ps.learnedExtra.includes(found.tech.id)) {
       return { ok: false, msg: found.tech.name + ' exige estágio ' + found.tech.stage + '; o capitão está no estágio ' + st.stage + ' (' + st.label + ').', blockedByRule: 'POWER-STAGE' };
@@ -2731,7 +2901,9 @@
           injury = addInjury('Capitão', 'Custo de ' + found.tech.name, { part, severity: ovr.selfInjurySeverity || 'leve', cause: 'POWER_SELF_DAMAGE' });
         }
       }
-      const stage = gainMastery(ps, found.systemId, powerData().tuning.xpPerTechniqueUse, tx);
+      gainMastery(ps, found.systemId, powerData().tuning.xpPerTechniqueUse, tx);
+      if (overexert && found.systemId === ps.affinityId) noteFeat(ps, 'limite', tx);
+      const stage = stageForXp(ps.mastery[found.systemId]).stage;
       ps.lastTechnique = { id: found.tech.id, name: found.tech.name, systemId: found.systemId, day: (state && state.worldDay) || 1 };
       if (found.tech.selfDamage && window.UVP_ENGINES_V6) {
         const v = ensureState();
@@ -2753,7 +2925,28 @@
     });
   }
 
-  /** Cena de treino: maestria sem gastar energia em combate. */
+  /**
+   * Quem pode ensinar o capitão agora: alguém do bando ou um amigo vivo na ilha, da mesma afinidade
+   * e com estágio acima do dele; ou a gente de uma cultura amiga, na ilha dela.
+   * @returns {{id: (string|null), name: string}|null}
+   */
+  function masterHere() {
+    const ps = ensurePowerSheet();
+    if (!ps || !ps.affinityId) return null;
+    const R = POWER_MASTER_RULES;
+    const need = stageForXp(ps.mastery[ps.affinityId]).stage + R.minStageAbove;
+    const fits = (n) => Boolean(n) && n.affinityId === ps.affinityId && n.alive !== false && Number(n.stage) >= need;
+    const mate = (state.crew || []).find(m => m && fits(findKnownNpc(m.id) || m));
+    if (mate) return { id: mate.id, name: mate.name };
+    const friend = knownNpcs().find(n => fits(n) && npcLives(n) && n.islandCode && n.islandCode === state.islandCode && Number(n.relationScore) >= R.minRelation);
+    if (friend) return { id: friend.id, name: friend.name };
+    const isl = arcsHere();
+    const own = isl ? cultureIndexOf(isl) : -1;
+    const tradition = own >= 0 ? traditionOf(CULTURES[own]) : null;
+    return tradition && tradition.systemId === ps.affinityId && cultureBond(own) >= R.minCultureBond ? { id: null, name: '' } : null;
+  }
+
+  /** Cena de treino: maestria sem gastar energia em combate. Com mestre rende mais e conta para a virada. */
   function trainSystem(sysId, reason) {
     const ps = ensurePowerSheet();
     const id = String(sysId || (ps && ps.affinityId) || '').toLowerCase();
@@ -2761,21 +2954,197 @@
     const blocked = playerGate('train_power');
     if (blocked) return blocked;
     return runTx('Treino de poder (' + id + ')', ['UVP_POWER_ENGINE'], (tx) => {
-      const stage = gainMastery(ps, id, powerData().tuning.xpPerTrainingScene, tx);
+      const master = id === ps.affinityId ? masterHere() : null;
+      const before = stageForXp(ps.mastery[id]).stage;
+      const wasHeld = Boolean((gateView(ps, id, before) || {}).held);
+      gainMastery(ps, id, powerData().tuning.xpPerTrainingScene * (master ? POWER_MASTER_RULES.xpMult : 1), tx);
+      if (id === ps.affinityId) {
+        if (master) noteFeat(ps, 'mestre', tx);
+        if (wasHeld && stageForXp(ps.mastery[id]).stage === before) noteFeat(ps, 'solo', tx);
+      }
+      const stage = stageForXp(ps.mastery[id]).stage;
       if (tx) tx.queueEvent('POWER_TRAINED', { systemId: id, stage, reason: String(reason || 'Treino') }, { sourceEngine: 'UVP_POWER_ENGINE' });
       else safeSave();
-      return { ok: true, systemId: id, stage, xp: ps.mastery[id] };
+      return { ok: true, systemId: id, stage, xp: ps.mastery[id], stageUp: stage > before, master };
     });
+  }
+
+  /** Vias que o capitão ainda pode aprender como segunda (vazio quando não é a hora ou o poder é de nascença). */
+  function secondPathOptions() {
+    const ps = ensurePowerSheet();
+    if (!ps || !ps.affinityId || ps.secondPath || !POWER_PATH_RULES.learnable.includes(ps.affinityId)) return [];
+    if (stageForXp(ps.mastery[ps.affinityId]).stage < POWER_PATH_RULES.second.fromStage) return [];
+    return powerPathsOf(ps.affinityId).filter(p => POWER_PATH_RULES.drawWeight[p.rarity] && p.id !== ps.path)
+      .map(p => ({ id: p.id, name: p.name, rarity: p.rarity, summary: p.summary }));
+  }
+
+  /** O capitão começa uma segunda via. Uma vez na vida. */
+  function chooseSecondPath(pathId) {
+    const pick = secondPathOptions().find(p => p.id === pathId);
+    if (!pick) return { ok: false, msg: 'Esse caminho não está aberto para o capitão.' };
+    const blocked = playerGate('learn_second_path');
+    if (blocked) return blocked;
+    const ps = ensurePowerSheet();
+    return sheetWrite('Segunda via: ' + pick.name, (tx) => {
+      ps.secondPath = pick.id;
+      if (tx) tx.queueEvent('POWER_SECOND_PATH', { systemId: ps.affinityId, pathId: pick.id }, { sourceEngine: 'UVP_POWER_ENGINE' });
+      return { ok: true, path: pick };
+    });
+  }
+
+  /**
+   * O pacto que se oferece nesta cena, ou null. Raro, só no desespero e tirado da semente: a mesma
+   * cena dá sempre a mesma resposta.
+   * @param {number} scene
+   */
+  function pactOffer(scene) {
+    const ps = ensurePowerSheet();
+    const v = ensureState();
+    const R = POWER_PACT_RULES;
+    if (!ps || !v || !ps.affinityId || ps.pact || stageForXp(ps.mastery[ps.affinityId]).stage < R.minStage) return null;
+    const hurt = (state.injuries || []).some(i => i && i.target === 'Capitão' && (i.permanent || Number(i.daysRemaining) > 0));
+    if (!hurt && Number(v.combat.playerFatigue) < R.fatigueAt) return null;
+    if (npcRng('pacto|' + ((state.meta && state.meta.campaignSeed) || '') + '|' + Number(scene))() * 100 >= R.scenePct) return null;
+    const pact = powerPactOf(ps.affinityId);
+    return { id: pact.id, name: pact.name, offer: pact.offer, price: pact.price };
+  }
+
+  /** O capitão aceita o pacto oferecido na cena. Para sempre e um só. */
+  function sealPact(scene) {
+    const offer = pactOffer(scene);
+    if (!offer) return { ok: false, msg: 'Não há pacto nenhum na mesa.' };
+    const blocked = playerGate('seal_pact');
+    if (blocked) return blocked;
+    const ps = ensurePowerSheet();
+    return sheetWrite('Pacto: ' + offer.name, (tx) => {
+      ps.pact = { id: offer.id, day: Number(state.worldDay) || 1 };
+      ps.energy[ps.affinityId] = Math.min(ps.energy[ps.affinityId], maxEnergyFor(ps, ps.affinityId));
+      if (tx) tx.queueEvent('POWER_PACT_SEALED', { systemId: ps.affinityId, pactId: offer.id }, { sourceEngine: 'UVP_POWER_ENGINE' });
+      safeLedger('PODER', 'Pacto selado: ' + offer.name + '.');
+      return { ok: true, name: offer.name, sealed: powerPactOf(ps.affinityId).sealed };
+    });
+  }
+
+  /** Técnica de cura que o capitão pode usar em alguém agora, ou null. */
+  function healingAvailable() {
+    const ps = ensurePowerSheet();
+    if (!ps || !curableInjury()) return null;
+    const list = activeSystemIds(ps).flatMap(id => sheetTechniques(ps, id)).filter(t => t.kind === 'cura' && checkTechnique(t.id).ok);
+    const best = list.sort((a, b) => b.stage - a.stage)[0];
+    return best ? { id: best.id, name: best.name, target: curableInjury().target } : null;
+  }
+
+  /** O capitão gasta uma técnica de cura fora de luta: um ferimento que sara, sara antes. */
+  function healWithTechnique(techId) {
+    const ready = healingAvailable();
+    if (!ready || ready.id !== techId) return { ok: false, msg: 'O capitão não tem como curar ninguém agora.' };
+    const blocked = playerGate('heal_power');
+    if (blocked) return blocked;
+    return runTx('Cura: ' + ready.name, ['UVP_POWER_ENGINE'], () => {
+      const inj = curableInjury();
+      const used = useTechnique(ready.id);
+      if (!used.ok) return used;
+      return Object.assign({ ok: true, name: ready.name, target: inj.target }, applyHealing(used.technique, inj));
+    });
+  }
+
+  /** Efeito de uma técnica de cura: baixa a fadiga do capitão e adianta um ferimento que não é permanente. */
+  function applyHealing(tech, injury) {
+    const E = POWER_KIND_EFFECTS.cura;
+    const v = ensureState();
+    v.combat.playerFatigue = clamp(v.combat.playerFatigue - Math.round((tech.heal || 0) * E.healFatiguePerPoint), 0, 100);
+    if (injury) injury.daysRemaining = Math.max(1, injury.daysRemaining - E.healInjury);
+    return { injuryDays: injury ? injury.daysRemaining : null };
+  }
+
+  /**
+   * O que o alvo traz para a luta: sistemas, natureza, corpo, elemento e o que corta poder.
+   * Vem do dossiê ou do banco; quem não tem poder devolve o corpo comum.
+   */
+  function defenderProfile(actorId) {
+    const n = npcCombatProfile(actorId);
+    if (!n) return null;
+    const bank = n.bankId ? npcBankById(n.bankId) : npcBankById(n.id);
+    const systems = [n.affinityId, n.akumaType ? 'akuma_no_mi' : null].filter(Boolean);
+    const sys = getSystem(n.affinityId);
+    const cursed = n.body === 'maldito';
+    const logia = n.akumaType === 'Logia';
+    return {
+      systems,
+      nature: cursed ? 'MALDICAO' : sys ? sys.nature : n.akumaType ? powerData().akuma.natureByType[n.akumaType] : 'FISICO',
+      body: cursed ? 'maldito' : logia ? 'intangivel' : (sys && sys.nature === 'MALDICAO') ? 'humano' : null,
+      element: (logia && POWER_SCENE_RULES.logiaElement[String(n.bankId || n.id).toUpperCase()]) || null,
+      fruitType: n.akumaType || null,
+      nullifier: (bank && bank.nullifier) || null
+    };
+  }
+
+  /** O que as peças do capitão fazem com o corpo do alvo (pelo nome da peça da mão). */
+  function weaponPowerTraits() {
+    const arm = getGearBoost().pieces.find(x => x.slot === 'arma');
+    const name = arm ? arm.name : '';
+    const S = POWER_SCENE_RULES;
+    return { seaStone: S.seaStoneGear.test(name), solar: S.solarGear.test(name), blessed: S.blessedGear.test(name) };
+  }
+
+  /** Técnicas de luta que o capitão pode usar agora, da mais forte para a mais fraca. */
+  function combatTechniques(opts) {
+    const ps = ensurePowerSheet();
+    if (!ps) return [];
+    return activeSystemIds(ps).flatMap(sysId => sheetTechniques(ps, sysId).map(t => Object.assign({ systemId: sysId }, t)))
+      .filter(t => checkTechnique(t.id, opts).ok);
+  }
+
+  /**
+   * O que o capitão tem contra este alvo agora: a técnica que mais fere, uma que abre a guarda, se o
+   * aço comum encontra o corpo e se a água parada resolve. Só leitura; a cena monta as opções.
+   * @param {string} defenderId
+   */
+  function fightChoices(defenderId) {
+    const prof = defenderProfile(defenderId) || { systems: [], nature: 'FISICO', body: null, element: null, fruitType: null, nullifier: null };
+    const v = ensureState();
+    const ps = ensurePowerSheet();
+    const blade = weaponPowerTraits();
+    const nature = (t) => t.natureOverride || systemNature(t.systemId, ps.fruit);
+    const reach = (t) => resolveInteraction({
+      attackerNature: nature(t), attackerSystem: t.systemId, solarForge: blade.solar, nullifier: blade.seaStone ? 'kairouseki' : null,
+      element: t.element || (t.systemId === 'akuma_no_mi' && ps.fruit ? ps.fruit.element : null),
+      defenderSystem: prof.systems[0], defenderSystems: prof.systems, defenderNature: prof.nature, defenderBody: prof.body, defenderElement: prof.element,
+      defenderFruit: prof.fruitType ? { type: prof.fruitType } : null
+    }).multiplier;
+    const best = (list) => list.map(t => ({ t, worth: t.power * reach(t) })).filter(x => x.worth > 0).sort((a, b) => b.worth - a.worth)[0] || null;
+    const hits = (opts) => combatTechniques(opts).filter(t => t.kind === 'ataque');
+    const ready = best(hits());
+    const forced = ready ? null : best(hits({ overexert: true }));
+    const pick = ready || forced;
+    const opened = v && v.combat.opening && v.combat.opening.targetId === String(defenderId).toUpperCase();
+    const setup = opened ? null : combatTechniques().filter(t => ['controle', 'percepcao', 'mobilidade'].includes(t.kind) && !t.selfOnly && (t.kind !== 'controle' || reach(t) > 0)).pop() || null;
+    const steel = resolveInteraction({ attackerNature: blade.blessed ? 'VITAL' : 'FISICO', solarForge: blade.solar, nullifier: blade.seaStone ? 'kairouseki' : null, defenderSystem: prof.systems[0], defenderSystems: prof.systems, defenderNature: prof.nature, defenderBody: prof.body });
+    return {
+      technique: pick ? { id: pick.t.id, name: pick.t.name, note: pick.t.note, overexert: !ready } : null,
+      setup: setup ? { id: setup.id, name: setup.name, note: setup.note } : null,
+      steelTouches: !['intangivel', 'maldito'].includes(prof.body) || steel.touches,
+      water: prof.body === 'intangivel',
+      ownFruit: Boolean(ps && ps.fruit)
+    };
+  }
+
+  /** Sinais do que nasceu com o capitão, em prosa; nada aqui diz número nem nome de talento. */
+  function birthSigns() {
+    const ps = ensurePowerSheet();
+    if (!ps || !ps.affinityId) return [];
+    const lore = POWER_STAGE_LORE.find(l => l.id === ps.affinityId);
+    return [POWER_POTENTIAL[ps.potential] && POWER_POTENTIAL[ps.potential].sign, ps.birthright && !ps.birthrightAwake && lore ? lore.birthSign : ''].filter(Boolean);
   }
 
   function regenEnergy(amount) {
     const ps = ensurePowerSheet();
     if (!ps) return;
-    const ids = activeSystemIds(ps).filter(sysId => Number(ps.energy[sysId] || 0) < stageForXp(ps.mastery[sysId]).energy);
+    const ids = activeSystemIds(ps).filter(sysId => Number(ps.energy[sysId] || 0) < maxEnergyFor(ps, sysId));
     if (!ids.length) return;
     sheetWrite('Energia de poder recuperada', () => {
       ids.forEach(sysId => {
-        const max = stageForXp(ps.mastery[sysId]).energy;
+        const max = maxEnergyFor(ps, sysId);
         ps.energy[sysId] = clamp(Number(ps.energy[sysId] || 0) + amount, 0, max);
       });
       return { ok: true };
@@ -2788,7 +3157,7 @@
     const sheet = getPowerSheet();
     if (!sheet || !sheet.systems.length) return null;
     return {
-      powers: sheet.systems.map(s => s.label + ' (' + s.universe + ', estágio ' + s.stageLabel + ')'),
+      powers: sheet.systems.map(s => s.label + ' (' + s.universe + ', estágio ' + s.stageLabel + ')' + (s.id !== 'akuma_no_mi' && sheet.path ? ', ' + sheet.path.name : '')),
       lastTechnique: sheet.lastTechnique ? sheet.lastTechnique.name : null,
       weaknesses: sheet.systems.map(s => s.weakness).filter(Boolean)
     };
@@ -2857,6 +3226,17 @@
     elementEdge,
     useTechnique,
     trainSystem,
+    masterHere,
+    secondPathOptions,
+    chooseSecondPath,
+    pactOffer,
+    sealPact,
+    healingAvailable,
+    healWithTechnique,
+    combatTechniques,
+    fightChoices,
+    birthSigns,
+    defenderProfile,
     regenEnergy,
     checkTechnique: (techId, opts) => { const r = checkTechnique(techId, opts); return r.ok ? { ok: true, techniqueId: r.found.tech.id, systemId: r.found.systemId } : r; },
     getNarrativeSummary,
@@ -2921,10 +3301,20 @@
   }
 
   /**
-   * Confere os dados da criação. A fruta, se houver, tem de estar entre as sorteadas.
+   * Vias oferecidas em cada afinidade, sorteadas uma vez por criação (drawPowerPaths, módulo 02).
+   * @param {() => number} [rand] gerador em [0,1); padrão: crypto.
+   * @returns {Object<string, object[]>}
+   */
+  function drawPathOptions(rand) {
+    const rnd = typeof rand === 'function' ? rand : secureRandom;
+    return Object.fromEntries(powerData().systems.map(s => [s.id, drawPowerPaths(s.id, rnd).map(p => ({ id: p.id, name: p.name, rarity: p.rarity, summary: p.summary, limit: p.limit }))]));
+  }
+
+  /**
+   * Confere os dados da criação. A fruta, se houver, e a via têm de estar entre as sorteadas.
    * @returns {{ok:true, data:object}|{ok:false, errors:string[]}}
    */
-  function validateCreation(input, draw) {
+  function validateCreation(input, draw, pathDraw) {
     const rules = creationRules();
     const p = input || {};
     const errors = [];
@@ -2943,6 +3333,12 @@
     const mode = rules.powerModes[p.mode] ? p.mode : 'so_afinidade';
     const sys = getSystem(p.affinityId);
     if (!sys || sys.id === 'akuma_no_mi') errors.push('Escolha uma afinidade entre os 12 sistemas de poder.');
+    const path = sys && sys.id !== 'akuma_no_mi' ? (p.path ? powerPathById(p.path) : pathDraw ? null : defaultPowerPath(sys.id)) : null;
+    if (sys && sys.id !== 'akuma_no_mi') {
+      const offeredPaths = pathDraw ? (pathDraw[sys.id] || []).map(x => x.id) : null;
+      if (!path) errors.push('Escolha o caminho do poder.');
+      else if (path.systemId !== sys.id || path.rarity === 'lendaria' || (offeredPaths && !offeredPaths.includes(path.id))) errors.push('Esse caminho não está entre os sorteados.');
+    }
     let fruit = null;
     if (rules.powerModes[mode].fruit) {
       const offered = draw ? Object.values(draw).flat().map(f => f.value) : null;
@@ -2951,7 +3347,7 @@
       else fruit = String(p.fruit);
     }
     if (errors.length) return { ok: false, errors };
-    return { ok: true, data: { name, age, description, mode, affinityId: sys.id, affinityLabel: sys.label, fruit, classId: cls.id, classLabel: cls.label, subclass, seed: (typeof p.seed === 'string' && p.seed.trim()) ? p.seed.trim().slice(0, 64) : null } };
+    return { ok: true, data: { name, age, description, mode, affinityId: sys.id, affinityLabel: sys.label, path: path.id, pathName: path.name, fruit, classId: cls.id, classLabel: cls.label, subclass, seed: (typeof p.seed === 'string' && p.seed.trim()) ? p.seed.trim().slice(0, 64) : null } };
   }
 
   /** Semente nova de campanha (aleatória do navegador; o nome só entra como sal). */
@@ -2970,9 +3366,10 @@
    * @param {object} input {name, age, description, mode, affinityId, fruit, classId, subclass, seed?}
    *   seed (opcional) fixa a semente da campanha; sem ela, cada campanha nova sorteia a sua.
    * @param {object} [draw] frutas sorteadas mostradas ao jogador (para conferir a escolha)
+   * @param {object} [pathDraw] vias sorteadas mostradas ao jogador (para conferir a escolha)
    */
-  function startCampaign(input, draw) {
-    const v = validateCreation(input, draw);
+  function startCampaign(input, draw, pathDraw) {
+    const v = validateCreation(input, draw, pathDraw);
     if (!v.ok) return { ok: false, msg: v.errors[0], errors: v.errors };
     const d = v.data;
     if (typeof state === 'undefined' || !state) return { ok: false, msg: 'Estado indisponível.' };
@@ -3015,11 +3412,11 @@
         state.timeControl.ageSnapshot['captainCanon:age'] = d.age;
         state.timeControl.ageSnapshot['meta:captainAge'] = d.age;
       }
-      const sheet = setupPowerSheet({ affinityId: d.affinityId, fruit: d.fruit });
+      const sheet = setupPowerSheet({ affinityId: d.affinityId, fruit: d.fruit, path: d.path });
       if (!sheet || !sheet.ok) throw new Error((sheet && sheet.msg) || 'Ficha de poder recusada.');
 
       // A fruta escolhida fica guardada para o fim do arco 1; o diário fala só do que o capitão tem.
-      const powerText = 'afinidade ' + d.affinityLabel + ', classe ' + cc.crewClass;
+      const powerText = 'afinidade ' + d.affinityLabel + ' (' + d.pathName + '), classe ' + cc.crewClass;
       if (!state.crewDiaries || typeof state.crewDiaries !== 'object') state.crewDiaries = {};
       state.crewDiaries[d.name] = [{ day: state.worldDay || 1, scene: 1, text: 'Dia 1: ' + d.name + ' (' + d.age + ' anos) começa a jornada: ' + powerText + '.' }];
       if (typeof ensureVoicePriorityCasting === 'function') ensureVoicePriorityCasting(true);
@@ -3052,6 +3449,7 @@
     version: '1.0.0',
     rules: () => creationRules(),
     drawFruitOptions,
+    drawPathOptions,
     validateCreation,
     startCampaign,
     listAffinities: () => powerData().systems.map(s => ({ id: s.id, label: s.label, universe: s.universe, nature: s.nature, summary: s.summary, weakness: s.weakness })),
@@ -4323,7 +4721,7 @@
     const gate = rulesGateCheck('Promover NPC a combatente', { npcId: rec.id, classId: cls.id, rank });
     if (gate && gate.ok === false) return gate;
     return runTx('Civil vira combatente', ['UVP_NPC_ENGINE'], (tx) => {
-      applyCombatantChange(rec, cls, subclass, o.affinityId || null, rank, String(o.reason).trim(), Number(state.worldDay) || 1, tx);
+      applyCombatantChange(rec, cls, subclass, o.affinityId || rec.affinityId || null, rank, String(o.reason).trim(), Number(state.worldDay) || 1, tx);
       return { ok: true, npc: rec };
     });
   }
@@ -4437,7 +4835,9 @@
     const who = n.kind === 'civil' ? capitalizeFirst(n.profession || n.role || 'Morador') : (n.crewClass || n.role || 'Combatente');
     lines.push(who + (n.culture && n.culture !== 'Sem tradição' ? ' · ' + n.culture : ''));
     const aff = affinityText(n);
-    if (aff) lines.push('Afinidade: ' + aff + (n.stage ? ' (estágio ' + n.stage + ')' : ''));
+    const way = typeof npcPathOf === 'function' ? npcPathOf(n) : null;
+    if (n.kind === 'civil' && bank && bank.gift) lines.push('Dom: ' + bank.gift + (aff ? ' · ' + aff : '') + (bank.rank ? ' · Rank ' + bank.rank : ''));
+    else if (aff) lines.push('Afinidade: ' + aff + (way ? ' · ' + way.name : '') + (n.stage ? ' (' + (way ? powerStageName(n.affinityId, n.stage) : 'estágio ' + n.stage) + ')' : ''));
     if (bank) lines.push(bank.role);
     lines.push('Visto por último no dia ' + (n.lastSeenDay || 1) + (n.island ? ' em ' + n.island : '') + ' · ' + (n.alive === false ? 'morto' : 'vivo') + ' · relação ' + (n.relation || 'neutro') + (typeof n.relationScore === 'number' ? ' (' + (n.relationScore > 0 ? '+' : '') + n.relationScore + ')' : ''));
     if (n.memoryNote) lines.push(n.memoryNote);
@@ -4572,7 +4972,7 @@
     const subclass = npcPick(rnd, cls.subclasses);
     const rank = regionRankRange(region).min;
     const from = rec.island || region;
-    applyCombatantChange(rec, cls, subclass, null, rank, 'embarcou num navio pirata saindo de ' + from, day, tx);
+    applyCombatantChange(rec, cls, subclass, rec.affinityId || null, rank, 'embarcou num navio pirata saindo de ' + from, day, tx);
     rec.island = '';
     rec.islandCode = '';
     rec.subPlaceId = '';

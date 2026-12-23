@@ -1,0 +1,95 @@
+# Estágios de poder por cultura
+
+## ESTAGIOS-haki — Vontade Adormecida a Vontade de Lenda
+`coleção: POWER_STAGE_LORE`
+**Virada do terceiro estágio:** A vontade não cresce em treino de quintal. Ela quer uma briga que dê para perder.
+**Virada do quarto estágio:** Falta aguentar de pé quando o corpo já pediu para cair, ou aprender com quem já aguentou.
+**Virada do quinto estágio:** O último degrau só aparece na frente de alguém que o mundo inteiro teme.
+**Sinal do dom:** Às vezes, quando ele levanta a voz, as gaivotas param no ar e o cachorro do cais se deita.
+<!-- dados: {"_col":"POWER_STAGE_LORE","_ord":0,"id":"haki","names":["Vontade Adormecida","Vontade Acesa","Vontade Firme","Vontade Negra","Vontade de Lenda"],"gate3":"§Virada do terceiro estágio","gate4":"§Virada do quarto estágio","gate5":"§Virada do quinto estágio","birthSign":"§Sinal do dom"} -->
+
+## ESTAGIOS-chakra — Aprendiz de Selo a Sombra de Aldeia
+`coleção: POWER_STAGE_LORE`
+**Virada do terceiro estágio:** Selo decorado não basta: falta usar o chakra numa luta de verdade e sair dela inteiro.
+**Virada do quarto estágio:** Falta gastar tudo o que há no corpo e achar mais um pouco, ou ouvir quem já achou.
+**Virada do quinto estágio:** Aldeia nenhuma entrega esse nome. Ele vem depois de vencer alguém com nome próprio.
+**Sinal do dom:** O copo de chá congela na mão dele quando o sono é ruim, e ninguém comenta.
+<!-- dados: {"_col":"POWER_STAGE_LORE","_ord":1,"id":"chakra","names":["Aprendiz de Selo","Ninja Formado","Ninja de Campo","Ninja de Elite","Sombra de Aldeia"],"gate3":"§Virada do terceiro estágio","gate4":"§Virada do quarto estágio","gate5":"§Virada do quinto estágio","birthSign":"§Sinal do dom"} -->
+
+## ESTAGIOS-energia_amaldicoada — Quarto Grau a Grau Especial
+`coleção: POWER_STAGE_LORE`
+**Virada do terceiro estágio:** A energia só obedece depois de uma noite em que o medo foi maior e mesmo assim ele ficou.
+**Virada do quarto estágio:** O próximo grau pede um limite passado, desses que deixam a mão tremendo no outro dia.
+**Virada do quinto estágio:** Os inspetores só escrevem essas duas palavras quando algo grande deixou de existir.
+**Sinal do dom:** As lanternas chiam quando ele passa, e as moscas mudam de caminho.
+<!-- dados: {"_col":"POWER_STAGE_LORE","_ord":2,"id":"energia_amaldicoada","names":["Quarto Grau","Terceiro Grau","Segundo Grau","Primeiro Grau","Grau Especial"],"gate3":"§Virada do terceiro estágio","gate4":"§Virada do quarto estágio","gate5":"§Virada do quinto estágio","birthSign":"§Sinal do dom"} -->
+
+## ESTAGIOS-mana — Página em Branco a Livro de Capa Rara
+`coleção: POWER_STAGE_LORE`
+**Virada do terceiro estágio:** O grimório guarda páginas que só se abrem depois de uma luta que valha a pena escrever.
+**Virada do quarto estágio:** A página seguinte quer o fundo da reserva: magia feita quando já não havia mana.
+**Virada do quinto estágio:** O livro só escreve o último capítulo depois de uma vitória que alguém vá contar.
+**Sinal do dom:** Uma folha preta aparece no meio do livro, some, e volta em outra página.
+<!-- dados: {"_col":"POWER_STAGE_LORE","_ord":3,"id":"mana","names":["Página em Branco","Primeiro Capítulo","Livro Aberto","Livro Marcado","Livro de Capa Rara"],"gate3":"§Virada do terceiro estágio","gate4":"§Virada do quarto estágio","gate5":"§Virada do quinto estágio","birthSign":"§Sinal do dom"} -->
+
+## ESTAGIOS-reiatsu — Lâmina Calada a Liberação Final
+`coleção: POWER_STAGE_LORE`
+**Virada do terceiro estágio:** A espada sabe o próprio nome e ainda não disse. Quer ver uma luta séria antes.
+**Virada do quarto estágio:** O espírito da lâmina só senta para conversar com quem já ficou sem forças diante dele.
+**Virada do quinto estágio:** Falta vencer alguém à altura e continuar olhando a própria espada nos olhos.
+**Sinal do dom:** As lamparinas baixam quando ele se irrita, e a sombra dele demora a acompanhar.
+<!-- dados: {"_col":"POWER_STAGE_LORE","_ord":4,"id":"reiatsu","names":["Lâmina Calada","Lâmina que Sussurra","Nome da Lâmina","Diálogo com a Lâmina","Liberação Final"],"gate3":"§Virada do terceiro estágio","gate4":"§Virada do quarto estágio","gate5":"§Virada do quinto estágio","birthSign":"§Sinal do dom"} -->
+
+## ESTAGIOS-nen — Nós Abertos a Mestre de Aura
+`coleção: POWER_STAGE_LORE`
+**Virada do terceiro estágio:** O copo d’água já respondeu. Agora falta a aura responder numa briga de verdade.
+**Virada do quarto estágio:** Hatsu de verdade nasce de um limite, imposto ou sofrido, e de alguém que ensine a escolhê-lo.
+**Virada do quinto estágio:** O corpo já sabe tudo. Falta a luta que obriga a esquecer o que se sabe.
+**Sinal do dom:** A água do copo faz uma coisa diferente a cada teste, e o mestre muda de assunto.
+<!-- dados: {"_col":"POWER_STAGE_LORE","_ord":5,"id":"nen","names":["Nós Abertos","Quatro Princípios","Categoria Provada","Hatsu com Nome","Mestre de Aura"],"gate3":"§Virada do terceiro estágio","gate4":"§Virada do quarto estágio","gate5":"§Virada do quinto estágio","birthSign":"§Sinal do dom"} -->
+
+## ESTAGIOS-respiracao — Fôlego Curto a Fôlego de Pilar
+`coleção: POWER_STAGE_LORE`
+**Virada do terceiro estágio:** A pedra da serra só racha depois de uma noite de caça sem companhia.
+**Virada do quarto estágio:** Falta respirar certo com as costelas quebradas, ou ver de perto alguém que respire assim.
+**Virada do quinto estágio:** Pilar é quem ficou de pé quando a noite tinha dono. Falta essa noite.
+**Sinal do dom:** Ele repete, dormindo, um passo de dança que ninguém no navio lhe ensinou.
+<!-- dados: {"_col":"POWER_STAGE_LORE","_ord":6,"id":"respiracao","names":["Fôlego Curto","Fôlego de Serra","Postura Firme","Fôlego Contínuo","Fôlego de Pilar"],"gate3":"§Virada do terceiro estágio","gate4":"§Virada do quarto estágio","gate5":"§Virada do quinto estágio","birthSign":"§Sinal do dom"} -->
+
+## ESTAGIOS-ki — Braço Forte a Além do Muro
+`coleção: POWER_STAGE_LORE`
+**Virada do terceiro estágio:** O ki parou de crescer no saco de areia. Precisa de alguém que bata de volta.
+**Virada do quarto estágio:** O corpo já é o muro. Falta passar por cima dele, com treino pesado ou com surra.
+**Virada do quinto estágio:** Depois daqui não há escola. Só um rival que não dê para vencer do jeito de sempre.
+**Sinal do dom:** Ele acorda com uma fome que assusta o cozinheiro e uma ferida a menos.
+<!-- dados: {"_col":"POWER_STAGE_LORE","_ord":7,"id":"ki","names":["Braço Forte","Ki Sentido","Ki Solto","Ki Dobrado","Além do Muro"],"gate3":"§Virada do terceiro estágio","gate4":"§Virada do quarto estágio","gate5":"§Virada do quinto estágio","birthSign":"§Sinal do dom"} -->
+
+## ESTAGIOS-ferro_negro — Braço Contratado a Último da Companhia
+`coleção: POWER_STAGE_LORE`
+**Virada do terceiro estágio:** Nome de guerra não se escolhe. Vem depois de derrubar quem todo mundo achava que ficava de pé.
+**Virada do quarto estágio:** Falta uma noite ruim inteira, daquelas em que ninguém troca o turno.
+**Virada do quinto estágio:** O ferro já aprendeu tudo com homem. O resto se aprende com coisa maior.
+<!-- dados: {"_col":"POWER_STAGE_LORE","_ord":8,"id":"ferro_negro","names":["Braço Contratado","Veterano de Lama","Nome de Guerra","Matador de Monstro","Último da Companhia"],"gate3":"§Virada do terceiro estágio","gate4":"§Virada do quarto estágio","gate5":"§Virada do quinto estágio"} -->
+
+## ESTAGIOS-alquimia — Giz na Mão a Conta sem Erro
+`coleção: POWER_STAGE_LORE`
+**Virada do terceiro estágio:** A conta fecha no papel. Falta fechar com alguém tentando derrubar a mesa.
+**Virada do quarto estágio:** O próximo círculo cobra caro de quem erra; por isso se aprende com mestre ou com susto.
+**Virada do quinto estágio:** Falta uma obra que ninguém consiga desfazer, feita na frente de quem queria impedir.
+**Sinal do dom:** O giz se acaba antes de tocar o chão, e o círculo aparece assim mesmo.
+<!-- dados: {"_col":"POWER_STAGE_LORE","_ord":9,"id":"alquimia","names":["Giz na Mão","Conta Certa","Alquimista de Ofício","Alquimista de Estado","Conta sem Erro"],"gate3":"§Virada do terceiro estágio","gate4":"§Virada do quarto estágio","gate5":"§Virada do quinto estágio","birthSign":"§Sinal do dom"} -->
+
+## ESTAGIOS-fator_mutante — Dom Escondido a Dom de Lenda
+`coleção: POWER_STAGE_LORE`
+**Virada do terceiro estágio:** O dom responde ao susto, e não ao treino. Falta usá-lo de propósito, contra alguém perigoso.
+**Virada do quarto estágio:** Tem uma porta no dom que ele fechou com medo. Ela abre no cansaço ou com quem entende.
+**Virada do quinto estágio:** Falta parar de pedir desculpa pelo tamanho do dom, no dia em que ele for preciso.
+**Sinal do dom:** O dom faz, de vez em quando, uma coisa que não estava na lista, e o porto inteiro sente.
+<!-- dados: {"_col":"POWER_STAGE_LORE","_ord":10,"id":"fator_mutante","names":["Dom Escondido","Dom Desperto","Dom no Punho","Dom sem Rédea","Dom de Lenda"],"gate3":"§Virada do terceiro estágio","gate4":"§Virada do quarto estágio","gate5":"§Virada do quinto estágio","birthSign":"§Sinal do dom"} -->
+
+## ESTAGIOS-arsenal_vigilante — Curioso de Beco a Medo de Capa
+`coleção: POWER_STAGE_LORE`
+**Virada do terceiro estágio:** O beco ainda não sussurra o nome dele. Falta pegar alguém que se achava intocável.
+**Virada do quarto estágio:** Falta a noite em que o plano falha, o corpo falha, e ele termina o serviço.
+**Virada do quinto estágio:** Lenda precisa de um inimigo do tamanho dela. Ele já está na cidade.
+<!-- dados: {"_col":"POWER_STAGE_LORE","_ord":11,"id":"arsenal_vigilante","names":["Curioso de Beco","Vulto","Nome Sussurrado","Lenda de Telhado","Medo de Capa"],"gate3":"§Virada do terceiro estágio","gate4":"§Virada do quarto estágio","gate5":"§Virada do quinto estágio"} -->
