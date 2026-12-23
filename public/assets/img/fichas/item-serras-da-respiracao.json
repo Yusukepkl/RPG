@@ -1,5 +1,61 @@
 [
   {
+    "id": "facao-de-serra-com-fio-de-areia-solar",
+    "nome": "Facão de Serra com Fio de Areia Solar",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/serras-da-respiracao.md",
+    "aparencia": "Facão largo e robusto de mato visto inteiro na diagonal, com cabo firme encapado em couro cru marrom. Lâmina escura de aço mostrando sutil reflexo quente dourado-alaranjado ao longo do fio afiado e pequenos sinais de corte de madeira no dorso. Repousa sozinho sobre tábuas escuras de madeira sob luz morna.",
+    "arquivo": null
+  },
+  {
+    "id": "lanca-curta-de-ponta-de-glicinia",
+    "nome": "Lança Curta de Ponta de Glicínia",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/serras-da-respiracao.md",
+    "aparencia": "Lança curta de madeira tostada escura vista inteira em diagonal, terminando numa ponta metálica estreita e fina com sulco longitudinal escurecido cheio de resíduo roxo seco. Amarração firme de fibra clara abaixo da base da ponta, sem inscrições. Repousa sozinha sobre pergaminho envelhecido e madeira escura sob luz lateral suave.",
+    "arquivo": null
+  },
+  {
+    "id": "fole-de-mao-de-carvoeiro",
+    "nome": "Fole de Mão de Carvoeiro",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/serras-da-respiracao.md",
+    "aparencia": "Fole manual pequeno de couro marrom-escuro gasto nos vincos, com duas alças lisas de madeira envelhecida, tachas de ferro nos cantos e bico curto cônico de ferro enegrecido. Pequenos resquícios de pó seco de carvão nas dobras do fole. Objeto inteiro e sozinho sobre madeira escura iluminado suavemente.",
+    "arquivo": null
+  },
+  {
+    "id": "pilao-de-pedra-vulcanica",
+    "nome": "Pilão de Pedra Vulcânica",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/serras-da-respiracao.md",
+    "aparencia": "Tigela pesada e grossa de pedra vulcânica cinza-escura cheia de poros pequenos naturais, acompanhada do socador cilíndrico de ponta lisa apoiado inclinado sobre a borda. Restos secos de pétalas roxas trituradas no fundo da pedra, sem texto. Objeto centralizado sobre tábuas escuras de madeira sob iluminação lateral quente.",
+    "arquivo": null
+  },
+  {
+    "id": "sache-seco-de-glicinia-da-serra",
+    "nome": "Sachê Seco de Glicínia da Serra",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/serras-da-respiracao.md",
+    "aparencia": "Saquinho rústico de algodão cru bem cheio, fechado por voltas firmes de barbante grosso na boca, com um pequeno raminho seco de flores roxas de glicínia apoiado ao lado sobre pergaminho. Tecido simples sem estampa nem letras. Repousa inteiro sobre madeira escura iluminado por luz morna lateral.",
+    "arquivo": null
+  },
+  {
+    "id": "soroterapia-amarga-da-encosta",
+    "nome": "Soroterapia Amarga da Encosta",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/serras-da-respiracao.md",
+    "aparencia": "Frasco pequeno de vidro verde bem escuro com gargalo grosso lacrado por camada irregular de cera âmbar clara e pequeno pedaço de papel pardo liso sem escrita legível amarrado com barbante. Objeto inteiro visto de frente sobre pergaminho amarelado e madeira escura sob luz lateral suave.",
+    "arquivo": null
+  },
+  {
+    "id": "braseiro-giratorio-de-conves",
+    "nome": "Braseiro Giratório de Convés",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/serras-da-respiracao.md",
+    "aparencia": "Cesta metálica arredondada de ferro escuro vazado suspensa dentro de dois anéis concêntricos de giro com suporte inferior firme. No centro arde uma pequena brasa quente amarelada sem fumaça excessiva. Sem letras nem emblemas. Objeto inteiro e centralizado sobre pranchas escuras de madeira sob iluminação quente.",
+    "arquivo": null
+  },
+  {
     "id": "lanterna-de-oleo-solar-da-fornalha",
     "nome": "Lanterna de Óleo Solar da Fornalha",
     "tipo": "item",
