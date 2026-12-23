@@ -9,7 +9,7 @@
 - Sem trilho: sem a tripulação, o desfecho padrão roda e altera fama de torneios, rotas celestes e equilíbrio marcial.
 - Cada marco oferece quatro entradas (ajudar, atrapalhar, lucrar ou assistir) com preço concreto e dois desfechos alternativos.
 - Ranks, regiões-base e papéis respeitam exatamente `personagens-das-obras.md`, sem repetir os 6 eventos já escritos.
-- Sem alienígenas, sem planetas, sem viagem no tempo, sem salto de anos, sem Chapéu de Palha nem segredos dos arcos 2 a 5.
+- Mundo único sem alienígenas, viagem no tempo ou salto de anos, sem Chapéu de Palha nem segredos dos arcos 2 a 5.
 - Blocos de até 300 palavras prontos para consulta rápida da IA narradora em campanha.
 
 ## Marco 1 — O Grande Torneio do Sino Dourado
