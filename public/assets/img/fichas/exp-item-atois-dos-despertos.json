@@ -1,0 +1,146 @@
+[
+  {
+    "id": "ATO-ITM-01",
+    "nome": "Visor de Quartzo Rubi",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/atois-dos-despertos.md",
+    "aparencia": "Visor metálico escuro estreito com lente única rubra lisa e hastes laterais finas apoiado sobre tábua de carvalho escura gasta, sem mãos. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ITM-02",
+    "nome": "Capacete de Liga Isolante",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/atois-dos-despertos.md",
+    "aparencia": "Capacete arredondado metálico vinho e prata com abertura frontal curva simples pousado sobre pedra lisa fria de cais sob luz lateral calma. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas. Apoio limpo com luz lateral revelando sinais reais de uso.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ITM-03",
+    "nome": "Espada Rúnica de Maré",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/atois-dos-despertos.md",
+    "aparencia": "Espada longa reta clara de guarda simples com sulcos discretos perto da base deitada sobre pano cru limpo de oficina, sem gente. Objeto inteiro apoiado sobre pedra lisa fria de cais, luz natural lateral revelando textura e marcas antigas, sem mãos.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ITM-04",
+    "nome": "Luvas Isolantes de Couro Fino",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/atois-dos-despertos.md",
+    "aparencia": "Par de luvas altas macias em couro amarelo fosco costuradas com cuidado repousando sobre pergaminho amarelado gasto sob luz branda diurna. Peça inteira dobrada ou pousada sobre pano cru limpo de oficina, luz branda diurna e enquadramento aberto, sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ITM-05",
+    "nome": "Óculos Escuros Redondos de Rua",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/atois-dos-despertos.md",
+    "aparencia": "Óculos leves de aro amarelo fino com lentes redondas escuras limpas apoiados sobre tábua de carvalho escura gasta pelo sal, sem pessoas. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ITM-06",
+    "nome": "Seiva Medicinal de Krakoa",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/atois-dos-despertos.md",
+    "aparencia": "Frasco pequeno de vidro claro cheio de líquido verde suave selado com cera natural sobre pedra lisa fria de cais sob luz natural. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas. Apoio limpo com luz lateral revelando sinais reais de uso.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ITM-07",
+    "nome": "Chá Verde de Folha Alta",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/atois-dos-despertos.md",
+    "aparencia": "Lata redonda clara aberta deixando ver folhas verdes secas enroladas sobre pano cru limpo de mesa rústica sob luz suave. Objeto inteiro apoiado sobre pedra lisa fria de cais, luz natural lateral revelando textura e marcas antigas, sem mãos. Apoio limpo com luz lateral revelando sinais reais de uso.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ITM-08",
+    "nome": "Baralho Reforçado de Fibra",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/atois-dos-despertos.md",
+    "aparencia": "Maço compacto de cartas lisas escuras presas com fita simples de tecido sobre pergaminho amarelado gasto sob luz lateral calma, sem mãos. Peça inteira dobrada ou pousada sobre pano cru limpo de oficina, luz branda diurna e enquadramento aberto, sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ITM-09",
+    "nome": "Detector de Ferro de Bolso",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/atois-dos-despertos.md",
+    "aparencia": "Caixa pequena circular de latão fosco com dois ponteiros finos sob vidro grosso apoiada sobre tábua de carvalho escura gasta, sem gente. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ITM-10",
+    "nome": "Colete de Fibra sem Metal",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/atois-dos-despertos.md",
+    "aparencia": "Colete cinzento fosco trançado com tiras largas escuras e fivelas de osso dobrado aberto sobre pano cru limpo sob iluminação natural branda. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas. Apoio limpo com luz lateral revelando sinais reais de uso.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ITM-11",
+    "nome": "Sinalizador de Fumaça Roxa",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/atois-dos-despertos.md",
+    "aparencia": "Cilindro curto de papelão grosso amarrado com barbante escuro na ponta sobre pedra lisa fria de cais sob luz lateral discreta. Objeto inteiro apoiado sobre pedra lisa fria de cais, luz natural lateral revelando textura e marcas antigas, sem mãos.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ITM-12",
+    "nome": "Bússola de Cristal de Quartzo",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/atois-dos-despertos.md",
+    "aparencia": "Estojo pequeno de madeira clara aberto com agulha de pedra rosada transparente sobre pergaminho amarelado gasto sob luz suave diurna. Peça inteira dobrada ou pousada sobre pano cru limpo de oficina, luz branda diurna e enquadramento aberto, sem gente. Apoio limpo com luz lateral revelando sinais reais de uso.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ITM-13",
+    "nome": "Manto de Lona dos Túneis",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/atois-dos-despertos.md",
+    "aparencia": "Capa longa cinzenta escura com capuz largo e remendos simples dobrada limpa sobre tábua de carvalho escura gasta, sem pessoas. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente. Apoio limpo com luz lateral revelando sinais reais de uso.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ITM-14",
+    "nome": "Placa de Osso de Identificação",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/atois-dos-despertos.md",
+    "aparencia": "Pequena placa clara polida lisa presa em cordão trançado escuro gasto sobre pedra lisa fria de cais, sem texto legível. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas. Apoio limpo com luz lateral revelando sinais reais de uso.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ITM-15",
+    "nome": "Frasco de Óleo de Pinho Frio",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/atois-dos-despertos.md",
+    "aparencia": "Vidrinho baixo âmbar com tampa de cortiça simples e rótulo liso sobre pano cru limpo de oficina sob luz morna lateral. Objeto inteiro apoiado sobre pedra lisa fria de cais, luz natural lateral revelando textura e marcas antigas, sem mãos.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ITM-16",
+    "nome": "Cajado Leve de Madeira Pura",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/atois-dos-despertos.md",
+    "aparencia": "Bastão comprido liso castanho-claro com duas faixas de couro no centro repousando sobre tábua de carvalho escura gasta, sem mãos. Peça inteira dobrada ou pousada sobre pano cru limpo de oficina, luz branda diurna e enquadramento aberto, sem gente. Apoio limpo com luz lateral revelando sinais reais de uso.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ITM-17",
+    "nome": "Lente de Ampliação Telepática",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/atois-dos-despertos.md",
+    "aparencia": "Arco metálico fino com placa lisa clara central e fios discretos apoiado sobre pergaminho amarelado gasto sob luz fria lateral. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente. Apoio limpo com luz lateral revelando sinais reais de uso.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ITM-18",
+    "nome": "Tônico de Repouso Pós-Despertar",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/atois-dos-despertos.md",
+    "aparencia": "Garrafa pequena fosca azulada fechada com rolha firme e lacre simples de cera sobre pedra lisa fria de cais sob luz branda. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas. Apoio limpo com luz lateral revelando sinais reais de uso.",
+    "arquivo": null
+  }
+]

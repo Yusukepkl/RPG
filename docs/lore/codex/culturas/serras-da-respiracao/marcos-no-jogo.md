@@ -93,3 +93,67 @@
 [mestre] **Lucrar 3:** Prata, louça e um calendário com todos os dias riscados.
 [mestre] **Assistir 2:** Noventa e nove. Noventa e oito. O bando grita os números sem combinar.
 <!-- dados: {"_col":"CULTURE_MILESTONES","_ord":35,"key":"6-6","culture":6,"n":6,"title":"A nuvem parada","region":"Novo Mundo","figures":["CAN-MUZAN-KIBUTSUJI","CAN-GYOMEI-HIMEJIMA","CAN-GIYU-TOMIOKA","CAN-SHINOBU-KOCHO"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["fora:CAN-MUZAN-KIBUTSUJI","shock:batalha:6","ferido:CAN-GIYU-TOMIOKA"]],"melhor":["§Fim melhor 1",["paz","fora:CAN-MUZAN-KIBUTSUJI"]],"pior":["§Fim pior 1",["shock:batalha:9","ferido:CAN-GYOMEI-HIMEJIMA","ferido:CAN-SHINOBU-KOCHO"]],"ajudar":["Mirar os canhões do navio nas chaminés","O que está lá dentro também mira","casco","§Ajudar 4"],"atrapalhar":["Dar ao homem da janela a hora do ataque","Ele não gosta de dever a ninguém","nome","§Atrapalhar 4","paga"],"lucrar":["§Lucrar 1","Cinza quente e parede solta","§Lucrar 3"],"assistir":["Contar as chaminés do convés","§Assistir 2"]}} -->
+
+## SER-MAR-01 — A Noite do Carvão Molhado
+`cultura: Serras da Respiração (Demon Slayer) · região: South Blue · figuras: SER-ORG-02, SER-ORG-05 · coleção: SERRAS_MARCOS`
+[mestre] **Boato:** Dizem que chuvas pesadas inundaram os fornos da encosta em {ilha}, deixando famílias sem reserva para o inverno.
+[mestre] **Sinal:** Sacos de lenha secam debaixo de lonas em {ilha}; {1} empilha madeira firme enquanto {2} aquece chá para os velhos.
+[mestre] **Fim padrão 1:** A vila de {ilha} salva metade da fornada e segue o inverno apertando o cinto.
+[mestre] **Fim melhor 1:** {1} organiza abrigo seco em {ilha}, e todas as casas terminam aquecidas.
+[mestre] **Fim pior 1:** O barro cede à noite em {ilha}, atrasando o comércio de carvão até o verão.
+[mestre] **Ajudar 1:** Emprestar lonas secas do navio e reforçar o telhado da lenha
+[mestre] **Ajudar 4:** O trabalho duro suja as mãos mas rende cestos cheios de carvão bom.
+[mestre] **Atrapalhar 1:** Acelerar a saída derrubando sacos perto da ladeira
+[mestre] **Atrapalhar 4:** Os moradores fecham as portas ressentidos pela pressa egoísta.
+[mestre] **Lucrar 1:** Vender madeira seca sobrando por preço alto
+[mestre] **Lucrar 3:** O lucro fecha bonito mas pesa diante das famílias cansadas.
+[mestre] **Assistir 1:** Esperar sob o beiral ouvindo a chuva cair
+[mestre] **Assistir 2:** Dá para ver cedo quanto suor sustenta cada forno aceso na serra.
+
+## SER-MAR-02 — A Barra Falsa na Vila dos Ferreiros
+`cultura: Serras da Respiração (Demon Slayer) · região: South Blue · figuras: SER-CAN-sanemi-shinazugawa, SER-ORG-11 · coleção: SERRAS_MARCOS`
+[mestre] **Boato:** Mestres sussurram que um lote de areia solar misturada chegou ao cais de {ilha} antes da têmpera.
+[mestre] **Sinal:** Fornos esfriam cedo em {ilha}; {1} encara o carregador em silêncio enquanto {2} peneira os grãos escuros.
+[mestre] **Fim padrão 1:** Os ferreiros separam o lote ruim em {ilha} mas perdem dias de trabalho.
+[mestre] **Fim melhor 1:** {1} rastreia a troca suja em {ilha}, salvando o estoque inteiro da temporada.
+[mestre] **Fim pior 1:** Uma espada trinca no teste em {ilha}, abalando a confiança entre oficinas.
+[mestre] **Ajudar 1:** Apoiar a separação do minério puro sob luz forte da manhã
+[mestre] **Ajudar 4:** Os olhos cansam no pó mas o lote limpo é salvo a tempo.
+[mestre] **Atrapalhar 1:** Misturar caixas para despachar o barco antes da conferência
+[mestre] **Atrapalhar 4:** A oficina para inteira cobrando reparação no porto.
+[mestre] **Lucrar 1:** Oferecer transporte sigiloso para o minério rejeitado
+[mestre] **Lucrar 3:** As moedas chegam rápidas mas o risco de vingança fica alto.
+[mestre] **Assistir 1:** Observar o teste das faíscas atrás da cerca
+[mestre] **Assistir 2:** Nenhuma espada segura uma noite longa se o metal nascer fraco.
+
+## SER-MAR-03 — O Baile Calmo das Lanternas
+`cultura: Serras da Respiração (Demon Slayer) · região: Grand Line · figuras: SER-CAN-mitsuri-kanroji, SER-ORG-18 · coleção: SERRAS_MARCOS`
+[mestre] **Boato:** Viajantes dizem que duas casas musicais de {ilha} combinaram dividir a ronda depois de sumiços recentes.
+[mestre] **Sinal:** Lanternas vermelhas balançam em fila em {ilha}; {1} elogia os doces enquanto {2} tranca os fundos da cozinha.
+[mestre] **Fim padrão 1:** A festa de {ilha} fecha tranquila sem nenhum sinal de ataque.
+[mestre] **Fim melhor 1:** {1} encontra o intruso escondido em {ilha} antes de alguém se machucar.
+[mestre] **Fim pior 1:** Um grito assusta a rua inteira em {ilha}, fechando o comércio por semanas.
+[mestre] **Ajudar 1:** Ajudar a vigiar as portas laterais em silêncio
+[mestre] **Ajudar 4:** O cansaço bate tarde mas todos voltam salvos para casa.
+[mestre] **Atrapalhar 1:** Fazer barulho falso no telhado por travessura
+[mestre] **Atrapalhar 4:** A correria derruba barracas e irrita os guardas locais.
+[mestre] **Lucrar 1:** Cobrar escolta de mercadores nervosos até o barco
+[mestre] **Lucrar 3:** O pagamento sai alto sem precisar sacar arma.
+[mestre] **Assistir 1:** Ouvir os tamborins sentado perto da ponte
+[mestre] **Assistir 2:** Por trás das luzes alegres o cais sempre guarda olho atento.
+
+## SER-MAR-04 — O Eco no Castelo das Dobras
+`cultura: Serras da Respiração (Demon Slayer) · região: Novo Mundo · figuras: SER-CAN-obanai-iguro, SER-ORG-25 · coleção: SERRAS_MARCOS`
+[mestre] **Boato:** Batedores juram ouvir toques distantes de madeira ecoando sob a encosta de {ilha}.
+[mestre] **Sinal:** Névoa escura encobre o vale em {ilha}; {1} desenrola ataduras limpas enquanto {2} marca as estacas de retorno.
+[mestre] **Fim padrão 1:** A equipe recua de {ilha} trazendo avisos claros antes do pôr do sol.
+[mestre] **Fim melhor 1:** {1} trava uma passagem usada pelas sombras em {ilha} ganhando fôlego precioso.
+[mestre] **Fim pior 1:** Uma tábua cede em {ilha}, obrigando resgate corrido na chuva.
+[mestre] **Ajudar 1:** Firmar cordas fortes nas vigas de retorno da entrada
+[mestre] **Ajudar 4:** A volta custa suor frio mas salva dois batedores presos.
+[mestre] **Atrapalhar 1:** Mexer nas marcas de giz para enganar o grupo seguinte
+[mestre] **Atrapalhar 4:** A confusão quase fecha a saída de todos na serra.
+[mestre] **Lucrar 1:** Vender lanternas fortes e chá quente para a vigília
+[mestre] **Lucrar 3:** O estoque rende bem diante do frio pesado.
+[mestre] **Assistir 1:** Ficar no alto da pedra contando o tempo do sol
+[mestre] **Assistir 2:** Mostra claramente que ali dentro não se entra sem preparo firme.

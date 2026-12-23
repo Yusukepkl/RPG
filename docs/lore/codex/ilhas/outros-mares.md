@@ -163,6 +163,10 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 **Marca visível:** Os anéis grossos de coral reforçado na boca da bolha ainda guardam o remendo daquele primeiro rasgo.
 **Discordância:** Uns acham que abrir o porto enriqueceu o reino; outros dizem que cada navio de cima traz mais problema que moeda.
 **Ditado local:** "Entrou na bolha dupla, abaixa a vela e escuta a guarda."
+**Subcultura:** Reino Submerso dos Homens-Peixe e Sereias
+**Clima:** Água calma sob bolha dupla iluminada por raízes solares; umidade morna constante
+**Vizinhos e rotas:** Acesso obrigatório vindo de Sabaody e corredor para o Novo Mundo
+**Rivalidades:** Guardas da entrada fiscalizam cada navio humano com desconfiança de séculos
 
 ## atlas-recife-do-coral-cantante — Recife do Coral Cantante
 `mar: Ilha dos Homens-Peixe e recifes abissais · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -192,6 +196,10 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 **Marca visível:** Um arco rosado com a ponta lascada ainda soa um tom mais grave que os outros quando a maré muda.
 **Discordância:** As anciãs dizem que o coral canta para avisar perigo; os jovens riem e acham que ele só acompanha quem nada em paz.
 **Ditado local:** "Quando o coral muda o tom, fecha a escotilha."
+**Subcultura:** Reino Submerso dos Homens-Peixe e Sereias
+**Clima:** Correntes suaves que fazem o coral vibrar em som grave nas viradas de maré
+**Vizinhos e rotas:** Próximo à Floresta Marinha e às piscinas rasas de treino dos jovens
+**Rivalidades:** Famílias pescadoras disputam espaço com mercadores apressados de fora
 
 ## atlas-cupula-dos-esqueletos-de-barco-distrito-submerso — Cúpula dos Esqueletos de Barco (Distrito Submerso)
 `mar: Ilha dos Homens-Peixe e recifes abissais · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -221,6 +229,10 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 **Marca visível:** A proa partida de um galeão antigo ainda serve de portão para o beco central do distrito.
 **Discordância:** A cidade alta culpa as gangues pela miséria da cúpula; quem vive na lama diz que a cúpula só virou isso porque ninguém lá de cima olhou para baixo.
 **Ditado local:** "Onde a luz da raiz não chega, a lei é o braço mais duro."
+**Subcultura:** Reino Submerso dos Homens-Peixe e Sereias
+**Clima:** Água escura e pesada entre cascos partidos, quase sem alcance das raízes de luz
+**Vizinhos e rotas:** Ligado por túneis estreitos ao Porto das Bolhas Duplas e à Fenda Azul
+**Rivalidades:** Dissidentes locais hostilizam tanto a Guarda Real quanto bandos da superfície
 
 ## atlas-floresta-marinha-dos-cascos-antigos — Floresta Marinha dos Cascos Antigos
 `mar: Ilha dos Homens-Peixe e recifes abissais · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -250,6 +262,10 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 **Marca visível:** Os nomes gastos em madeira escura ainda aparecem sob camadas de coral azul nos navios maiores.
 **Discordância:** Alguns juram que há ouro escondido nos porões intactos; o guardião repete que tudo o que resta ali é memória de quem não voltou.
 **Ditado local:** "Tira o chapéu na floresta; ninguém desceu aqui por gosto."
+**Subcultura:** Reino Submerso dos Homens-Peixe e Sereias
+**Clima:** Água mansa e clara em torno de troncos submersos gigantes e correntes silenciosas
+**Vizinhos e rotas:** Caminho de volta aos portões da entrada e atalho secreto até o Recife dos Reis do Mar
+**Rivalidades:** Guardiões do bosque barram mergulhadores gananciosos que tentam arrancar pedras antigas
 
 ## atlas-atol-abissal-da-fenda-azul — Atol Abissal da Fenda Azul
 `mar: Ilha dos Homens-Peixe e recifes abissais · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -279,6 +295,10 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 **Marca visível:** A solda grossa em zigue-zague no domo central ainda brilha esverdeada sob as lanternas.
 **Discordância:** Os moradores de cima acham loucura viver tão fundo; os mergulhadores garantem que a pressão da fenda é mais honesta que qualquer corte.
 **Ditado local:** "Na Fenda Azul, quem segura a corda do outro não pergunta a origem."
+**Subcultura:** Conselho do Atol Vivo de Krakoa
+**Clima:** Correntes frias profundas sob nuvens baixas azuis e névoa salina
+**Vizinhos e rotas:** Escala submersa delicada entre os recifes abissais e os atóis externos
+**Rivalidades:** Pescadores disputam direitos de mergulho junto aos corais luminosos
 
 ## atlas-bolha-dos-revestidores-de-fundo — Bolha dos Revestidores de Fundo
 `mar: Ilha dos Homens-Peixe e recifes abissais · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -308,6 +328,10 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 **Marca visível:** O tanque mais velho de resina âmbar ainda tem a borda escurecida pelo calor daquele incêndio antigo.
 **Discordância:** Capitães apressados chamam o carimbo de monopólio caro; os vedadores lembram quantos cascos estouraram na subida sem ele.
 **Ditado local:** "Sem carimbo da Bolha, o mar lá fora cobra o troco."
+**Subcultura:** Reino Submerso dos Homens-Peixe e Sereias
+**Clima:** Calor abafado pelo cheiro de seiva de mangue e vapor contínuo dos tanques de resina
+**Vizinhos e rotas:** Parada obrigatória para barcos que saem das fontes quentes rumo à superfície
+**Rivalidades:** Mestres antigos acusam oficinas novas de vender bolhas finas para baratear preço
 
 ## atlas-recife-das-fontes-quentes-do-abismo — Recife das Fontes Quentes do Abismo
 `mar: Ilha dos Homens-Peixe e recifes abissais · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -337,6 +361,10 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 **Marca visível:** As válvulas largas de bronze polido no teto de pedra ainda regulam o vapor das piscinas.
 **Discordância:** Os zeladores dizem que o calor cura qualquer cansaço; os médicos mais velhos avisam que banho quente demais esconde febre perigosa.
 **Ditado local:** "Água quente no abismo solta o osso e a língua."
+**Subcultura:** Reino Submerso dos Homens-Peixe e Sereias
+**Clima:** Jatos de água fervente cruzando o frio escuro do fundo em fumaça mineral espessa
+**Vizinhos e rotas:** Borda sul dos domínios ryugu e rota arriscada até a Fenda Azul
+**Rivalidades:** Ervanários e lutadores disputam a coleta de raízes térmicas nas viradas de corrente
 
 ## atlas-posto-de-vigia-da-corrente-ascendente — Posto de Vigia da Corrente Ascendente
 `mar: Ilha dos Homens-Peixe e recifes abissais · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -366,6 +394,10 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 **Marca visível:** As vigas de coral que seguram a cúpula ainda mostram o risco fundo de um leme desgarrado naquela batida.
 **Discordância:** Os capitães juram que a fila demora por má vontade; a capitania diz que pressa ali vira madeira flutuando na superfície.
 **Ditado local:** "Sino calado, ancora parada; sinal verde, segura o timão."
+**Subcultura:** Reino Submerso dos Homens-Peixe e Sereias
+**Clima:** Empurrão brutal da água subindo em coluna, exigindo âncoras de ferro grosso
+**Vizinhos e rotas:** Trilha direta para quem sobe ao Novo Mundo pela corrente mais rápida
+**Rivalidades:** Confrontos frequentes entre escoltas reais e capitães piratas querendo furar a fila
 
 ## atlas-bolha-do-mercado-das-perolas-negras — Bolha do Mercado das Pérolas Negras
 `mar: Ilha dos Homens-Peixe e recifes abissais · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -395,6 +427,10 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 **Marca visível:** As lanternas roxas penduradas em correntes de bronze ainda marcam os limites exatos onde vale a paz do Síndico.
 **Discordância:** Uns dizem que o mercado movimenta riqueza que sustenta o fundo; a Guarda Real o vê como porta aberta para contrabando.
 **Ditado local:** "Nas Pérolas Negras, tudo tem preço — até o seu silêncio."
+**Subcultura:** Reino Submerso dos Homens-Peixe e Sereias
+**Clima:** Luz dourada de lanternas refletindo dentro da bolha úmida o dia inteiro
+**Vizinhos e rotas:** Ponto de encontro entre corretores do submundo e capitães de passagem
+**Rivalidades:** Cartéis da superfície tentam fixar preços de pérola contra artesãos nativos
 
 ## atlas-recife-dos-reis-do-mar-silenciosos — Recife dos Reis do Mar Silenciosos
 `mar: Ilha dos Homens-Peixe e recifes abissais · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -424,6 +460,10 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 **Marca visível:** Os sinos cobertos de sal branco ainda balançam devagar sem quase fazer ruído na porta do templo.
 **Discordância:** Uns juram que os sinos acalmam os Reis do Mar; os céticos dizem que os monstros apenas ignoram quem não faz barulho.
 **Ditado local:** "Na beira do breu, fala baixo e dorme leve."
+**Subcultura:** Reino Submerso dos Homens-Peixe e Sereias
+**Clima:** Silêncio denso onde até o estalo de uma corrente corre longe na água pesada
+**Vizinhos e rotas:** Afastado das trilhas comuns; conhecido apenas por velhos guardiões e pilotos raros
+**Rivalidades:** Caçadores ambiciosos já quebraram juramentos tentando atrair colossos daqui
 
 ## atlas-portal-das-nuvens-altas-estacao-do-mar-branco — Portal das Nuvens Altas (Estação do Mar Branco)
 `mar: Ilhas do Céu · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -453,6 +493,10 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 **Marca visível:** O arco branco na entrada ainda tem sulcos fundos cavados pelas cordas grossas dos primeiros guinchos.
 **Discordância:** A guarda chama a taxa de manutenção justa; quem chega do Mar Azul jura que é pedágio cobrado de quem já não pode descer.
 **Ditado local:** "Passou do arco branco, paga em Extol ou volta caindo."
+**Subcultura:** Povos Alados das Ilhas do Céu
+**Clima:** Ar fino e frio com vento limpo carregando névoa doce que não molha a roupa
+**Vizinhos e rotas:** Topo da corrente ascendente vindo da Grand Line e acesso direto à Praia dos Anjos
+**Rivalidades:** Cobrança de entrada irrita viajantes de baixo que chegam com o casco quebrado
 
 ## atlas-praia-dos-anjos — Praia dos Anjos
 `mar: Ilhas do Céu · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -483,6 +527,10 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Antes dele, a Patrulha Branca obede
 **Marca visível:** As estacas antigas de corrida ainda saem da areia branca, agora usadas para amarrar barcos da patrulha.
 **Discordância:** Visitantes acham a praia o lugar mais tranquilo do céu; os moradores sabem que sorrir demais é jeito de não chamar multa.
 **Ditado local:** "Na Praia dos Anjos, o vento leva a conversa mais longe que o ouvido."
+**Subcultura:** Povos Alados das Ilhas do Céu
+**Clima:** Brisa morna sobre nuvem branca fofa e pôr do sol cor de cobre muito largo
+**Vizinhos e rotas:** Ligada por canais de patim ao Jardim Superior e ao Mercado dos Descidos
+**Rivalidades:** Moradores temem novas ordens severas de patrulha vindas do alto do jardim
 
 ## atlas-jardim-superior-da-terra-real — Jardim Superior da Terra Real
 `mar: Ilhas do Céu · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -513,6 +561,10 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, Enel cai e deixa o cé
 **Marca visível:** Troncos antigos partidos por raios secos ainda marcam as clareiras mais fundas da mata.
 **Discordância:** Os mais velhos discutem se a terra real subiu do mar por uma corrente antiga ou se sempre esteve guardada ali para alguém.
 **Ditado local:** "Terra de verdade no céu sempre custa sangue."
+**Subcultura:** Povos Alados das Ilhas do Céu
+**Clima:** Selva úmida sobre terra rara de verdade, chuvas pesadas e relâmpagos secos à distância
+**Vizinhos e rotas:** Fronteira armada entre a Praia dos Anjos e as ruínas de ouro
+**Rivalidades:** Disputa histórica entre os antigos donos da terra e o conselho que governa as nuvens
 
 ## atlas-vila-dos-guerreiros-das-ruinas-de-ouro — Vila dos Guerreiros das Ruínas de Ouro
 `mar: Ilhas do Céu · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -543,6 +595,10 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, os guerreiros das ruí
 **Marca visível:** Os totens de madeira talhada na entrada ainda guardam marcas de lança das antigas tentativas de retorno.
 **Discordância:** Os guerreiros jovens querem atacar a floresta de novo; os mais velhos preferem esperar a hora certa para não perder outra geração.
 **Ditado local:** "Palavra quebrada na tenda não tem segunda chance."
+**Subcultura:** Povos Alados das Ilhas do Céu
+**Clima:** Vento seco entre árvores gigantes e névoa espessa protegendo as trilhas escondidas
+**Vizinhos e rotas:** Passagem alta rumo à Torre do Vazio e aos mirantes dos monges de Ki
+**Rivalidades:** Guerreiros orgulhosos ainda resistem a acordos que diluam a memória do sino antigo
 
 ## atlas-torre-do-vazio-e-do-templo-celeste — Torre do Vazio e do Templo Celeste
 `mar: Ilhas do Céu · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -572,6 +628,10 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, os guerreiros das ruí
 **Marca visível:** Os azulejos rachados na beira do pátio redondo ainda lembram o impacto daquela luta antiga.
 **Discordância:** Lá embaixo juram que o templo guarda segredos do começo do mundo; os guardiões dizem que só guarda silêncio e treino duro.
 **Ditado local:** "Quem sobe a Torre levando orgulho desce sem fôlego."
+**Subcultura:** Templo da Torre e Santuário Celeste
+**Clima:** Ar fino fresco acima das nuvens com luz dourada quase constante
+**Vizinhos e rotas:** Acesso vertical raro nas Ilhas do Céu ligado à Base de Korin
+**Rivalidades:** Guardas barram quem sobe sem calma ou buscando apenas vantagem fácil
 
 ## atlas-ilha-nuvem-da-tormenta-de-vento-atelie-dos-dials — Ilha-Nuvem da Tormenta de Vento (Ateliê dos Dials)
 `mar: Ilhas do Céu · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -601,6 +661,10 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, os guerreiros das ruí
 **Marca visível:** Os três moinhos mais velhos ainda têm pás remendadas com lona dupla após aquela explosão.
 **Discordância:** Os artífices dizem que o veto protege o céu; contrabandistas reclamam que só encareceu as conchas raras.
 **Ditado local:** "Concha mal fechada devolve o vento na cara do dono."
+**Subcultura:** Povos Alados das Ilhas do Céu
+**Clima:** Rajadas fortes o dia inteiro, perfeitas para carregar conchas de vento e som
+**Vizinhos e rotas:** Acesso estreito vindo do Mercado dos Descidos e ligações aéreas com Nuvem-de-Âmbar
+**Rivalidades:** Mestres artesãos brigam por aprendizes e por conchas raras pescadas na tempestade
 
 ## atlas-mirante-das-pedras-flutuantes — Mirante das Pedras Flutuantes
 `mar: Ilhas do Céu · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -630,6 +694,10 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, os guerreiros das ruí
 **Marca visível:** Os elos novos de ferro brilhando no meio das correntes enferrujadas mostram onde a laje foi presa de volta.
 **Discordância:** Alguns acham que as pedras flutuam por causa do minério escuro; os aprendizes acreditam que é o próprio vento circular que as segura.
 **Ditado local:** "Olha onde pisa: aqui o chão acaba antes do passo."
+**Subcultura:** Templo da Torre e Santuário Celeste
+**Clima:** Céu muito aberto com rajadas firmes limpando a poeira das lajes
+**Vizinhos e rotas:** Ponto elevado das Ilhas do Céu usado para meditação silenciosa
+**Rivalidades:** Debate antigo entre monges solitários e navegadores curiosos
 
 ## atlas-ilha-cais-do-balao-de-seda-mercado-dos-descidos — Ilha-Cais do Balão de Seda (Mercado dos Descidos)
 `mar: Ilhas do Céu · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -659,6 +727,10 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, os guerreiros das ruí
 **Marca visível:** A balança gigante de madeira e corda na boca do cais ainda pesa cada passageiro e saco antes do embarque.
 **Discordância:** Os viajantes reclamam do limite rígido de peso; os baloeiros respondem que seda rasgada não aceita desculpa no meio do ar.
 **Ditado local:** "Balão cheio demais desce depressa demais."
+**Subcultura:** Povos Alados das Ilhas do Céu
+**Clima:** Céu aberto e ventos constantes que empurram balões de seda para a costa abaixo
+**Vizinhos e rotas:** Ponte de comércio regular entre as nuvens e portos do East Blue
+**Rivalidades:** Mercadores de baixo reclamam das taxas altas cobradas por seda e conchas de impacto
 
 ## atlas-nuvem-tempestade-do-trovao-calado — Nuvem-Tempestade do Trovão Calado
 `mar: Ilhas do Céu · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -688,6 +760,10 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, os guerreiros das ruí
 **Marca visível:** Os mastros de ferro derretidos nas pontas ainda cercam o abrigo para puxar os raios silenciosos para longe do telhado.
 **Discordância:** Os sentinelas juram que o silêncio dos raios é sinal de ar raro; marinheiros que passam longe acham que há algo vivo dormindo na nuvem.
 **Ditado local:** "Raio que não faz barulho é o que pega distraído."
+**Subcultura:** Patrulheiros e Oficinas da Capital do Oeste
+**Clima:** Nuvens escuras paradas soltando faíscas mudas sem trovão alto
+**Vizinhos e rotas:** Faixa perigosa nas rotas altas exigindo casco leve e atenção firme
+**Rivalidades:** Pilotos disputam quem cruza o trecho mais rápido sem perder a bússola
 
 ## atlas-forte-das-correntes-frias-anel-de-quarentena-norte — Forte das Correntes Frias (Anel de Quarentena Norte)
 `mar: Portal do Inferno · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -717,6 +793,10 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, os guerreiros das ruí
 **Marca visível:** Os elos enormes da corrente principal ainda carregam marcas de proas que bateram antes de parar.
 **Discordância:** A quarentena diz que o bloqueio salva a Grand Line; mercadores presos na fila juram que só encarece o frete do setor.
 **Ditado local:** "Sem papel carimbado nas Correntes Frias, até vento dá meia-volta."
+**Subcultura:** Vilas e Estaleiros do East Blue
+**Clima:** Vento polar com nevasca fina e mar azul-escuro cortado por blocos de gelo
+**Vizinhos e rotas:** Ponto extremo perto da rota de saída para o Portal do Inferno
+**Rivalidades:** Guarnição mantém tensão permanente com barcos mercantes que tentam furar a quarentena
 
 ## atlas-escolho-dos-sete-selos — Escolho dos Sete Selos
 `mar: Portal do Inferno · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -746,6 +826,10 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, os guerreiros das ruí
 **Marca visível:** As cordas trançadas de papel consagrado ainda estalam sem parar ao vento entre os sete pilares.
 **Discordância:** Os monges afirmam que um pilar caído abriria passagem ruim; os marinheiros de fora duvidam se o papel segura mesmo ou só acalma quem vigia.
 **Ditado local:** "Dentro dos sete pilares, reza; fora deles, defende o pescoço."
+**Subcultura:** Clero das Tumbas e Guardiões
+**Clima:** Vento úmido cortante e ondas pesadas chocando contra sete pilares negros
+**Vizinhos e rotas:** Anel de contenção vizinho ao Portal do Inferno e às balsas do norte
+**Rivalidades:** Atrito ocasional com guardiões do Ferro Negro sobre prioridade de quarentena
 
 ## atlas-ilhota-da-fornalha-solar-bastiao-das-glicinias-negras — Ilhota da Fornalha Solar (Bastião das Glicínias Negras)
 `mar: Portal do Inferno · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -775,6 +859,10 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, os guerreiros das ruí
 **Marca visível:** A fumaça branca e contínua da fornalha alta ainda serve de farol seco para barcaças no canal.
 **Discordância:** Uns dizem que a cor quase preta das glicínias as deixou mais fortes; boticários temem que a água do setor esteja mudando a planta por dentro.
 **Ditado local:** "Fornalha acesa e flor escura: enquanto queima, o cais aguenta."
+**Subcultura:** Vila Oculta dos Ferreiros do Sol
+**Clima:** Ar quente constante subindo das chaminés cercadas por flores escuras
+**Vizinhos e rotas:** Bastião protegido em mares remotos apoiando a forja de reserva
+**Rivalidades:** Disputa secreta entre contrabandistas por lascas de minério solar
 
 ## atlas-rocha-do-sino-de-cinza — Rocha do Sino de Cinza
 `mar: Portal do Inferno · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -805,6 +893,10 @@ Códex: `ANT-04`, `EVT-003`
 **Marca visível:** A rachadura funda que atravessa o sino de ferro ainda balança muda contra o céu aberto.
 **Discordância:** Os vigias mais velhos juram que o sino só toca quando algo grande mexe lá embaixo; os céticos dizem que é apenas o vento no monólito partido.
 **Ditado local:** "Sino calado é turno bom; se tocar, larga a carga."
+**Subcultura:** Distritos Populares de Rukongai
+**Clima:** Ar pesado e seco onde cinza fina pousa sobre o sino gasto
+**Vizinhos e rotas:** Ponto remoto em mares afastados usado em despedidas antigas
+**Rivalidades:** Ninguém assume a guarda após os boatos de badaladas sozinhas
 
 ## atlas-plataforma-do-ferro-consagrado-penhasco-da-mina — Plataforma do Ferro Consagrado (Penhasco da Mina)
 `mar: Portal do Inferno · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -834,6 +926,10 @@ Códex: `ANT-04`, `EVT-003`
 **Marca visível:** As calhas largas de ferro polido pelo minério ainda descem a parede negra como cicatrizes retas.
 **Discordância:** Os ferreiros dizem que fechar o topo à noite evita acidente; os aprendizes sussurram que ninguém sobe lá por causa de passos ouvidos no escuro.
 **Ditado local:** "Minério de dia, porta trancada à noite."
+**Subcultura:** Forjas Solitárias da Serra Negra
+**Clima:** Frio limpo de altitude onde faíscas voam longe acima das ondas
+**Vizinhos e rotas:** Rota difícil de transporte próxima ao Portal e mares extremos
+**Rivalidades:** Ordem da Santa Sé disputa com mestres locais o selo das lâminas
 
 ## atlas-ilha-do-farol-de-sal-e-cera — Ilha do Farol de Sal e Cera
 `mar: Portal do Inferno · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -864,6 +960,10 @@ Códex: `ORG-004`
 **Marca visível:** Camadas grossas de cera pálida escorrem pelas paredes externas do farol como gelo derretido.
 **Discordância:** Uns juram que a cera muda de cor perto de gente marcada por dívida oculta; outros acham que é só truque de estalajadeiro para cobrar mais caro.
 **Ditado local:** "No Farol de Sal, confere a cor da chama antes de dividir a mesa."
+**Subcultura:** Becos Ocultistas de Soho
+**Clima:** Vento frio salgado com névoa espessa misturada ao cheiro de cera queimada
+**Vizinhos e rotas:** Posto extremo junto ao Portal do Inferno usado por exorcistas para avisar navios
+**Rivalidades:** Barqueiros desconfiados discutem sobre quanto sal basta para cruzar o canal
 
 ## atlas-recife-da-troca-proibida — Recife da Troca Proibida
 `mar: Portal do Inferno · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -893,6 +993,10 @@ Códex: `ORG-004`
 **Marca visível:** Círculos de giz antigo ainda aparecem queimados na pedra branca no meio dos escombros.
 **Discordância:** Sucateiros juram que ainda há livros valiosos sob os destroços; quem viu o rebote garante que nada ali vale o risco de virar pedra.
 **Ditado local:** "No Recife da Troca, quem desenha no chão não sai andando."
+**Subcultura:** Arquivos Ocultos da Sociedade do Ouro
+**Clima:** Névoa salgada densa acima de pedras vermelhas riscadas por ondas pesadas
+**Vizinhos e rotas:** Ponto afastado evitado por balsas regulares entre o West Blue e a Grand Line
+**Rivalidades:** Fiscais honestos vigiam a enseada tentando impedir contrabando de notas antigas
 
 ## atlas-torre-do-trevo-rachado-posto-de-anti-magia — Torre do Trevo Rachado (Posto de Anti-Magia)
 `mar: Portal do Inferno · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -922,6 +1026,10 @@ Códex: `ORG-004`
 **Marca visível:** A inclinação clara da torre clara sobre as pedras e as escoras de ferro ainda assustam quem atraca pela primeira vez.
 **Discordância:** Uns acham a torre perigosa demais para abrigar tropas; os treinadores riem e dizem que chão torto melhora o equilíbrio.
 **Ditado local:** "Torre torta, braço reto."
+**Subcultura:** Ordens dos Pactos e Anti-Magia
+**Clima:** Vento seco sobre pedra partida com nuvens escuras paradas no horizonte
+**Vizinhos e rotas:** Ponto afastado entre o West Blue e as rotas de fuga para o Novo Mundo
+**Rivalidades:** Fiscais reais tentam fechar o posto enquanto curiosos buscam lâminas negras
 
 ## atlas-cais-do-retorno-sem-nome-rochedo-da-descida-final — Cais do Retorno Sem Nome (Rochedo da Descida Final)
 `mar: Portal do Inferno · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -951,6 +1059,10 @@ Códex: `ORG-004`
 **Marca visível:** Centenas de nomes de navios gastos pela água salgada ainda cobrem o chão plano do rochedo.
 **Discordância:** Os sentinelas dizem que a lista na pedra lembra quem merece respeito; os marujos mais novos evitam ler os nomes antes de soltar o cabo.
 **Ditado local:** "Risca o nome na pedra se quiser; o mar embaixo não lê."
+**Subcultura:** Veteranos e Sobreviventes do Falcão
+**Clima:** Vento parado e névoa úmida pesada sobre degraus gastos de rocha escura
+**Vizinhos e rotas:** Ancoradouro austero perto da fronteira inferior evitando tráfego comum
+**Rivalidades:** Ninguém assume a guarda sem pagamento alto ou promessa antiga
 
 ## atlas-cais-da-cinza-fria-boca-inferior-de-gl-013 — Cais da Cinza Fria (Boca Inferior de Gl-013)
 `mar: Inferno · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -980,6 +1092,10 @@ Códex: `ORG-004`
 **Marca visível:** As argolas grossas de ferro cobertas por cinza que derrete na pele ainda alinham a borda do basalto.
 **Discordância:** Uns dizem que a cinza cai do teto da fenda; outros juram que ela sobe devagar do próprio mar negro.
 **Ditado local:** "Botou o pé na Cinza Fria, já pensa na volta."
+**Subcultura:** Santa Sé e Guardas do Tribunal
+**Clima:** Fuligem fina pairando sobre água parada cinzenta sem gaivotas
+**Vizinhos e rotas:** Posto de alerta extremo ligado à boca do Portal do Inferno
+**Rivalidades:** Tensão constante entre guardas religiosos e navegadores mercenários
 
 ## atlas-ilha-do-altar-dos-dedos-selados-cripta-do-rei — Ilha do Altar dos Dedos Selados (Cripta do Rei)
 `mar: Inferno · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -1009,6 +1125,10 @@ Códex: `ORG-004`
 **Marca visível:** Os talismãs largos cravados nos pilares de osso ainda vibram sem vento sobre a água vermelha.
 **Discordância:** Os estudiosos de cima discutem se o altar foi construído para prender algo ou se já estava ali antes dos primeiros selos.
 **Ditado local:** "Água vermelha quieta no altar não significa sono fundo."
+**Subcultura:** Mercenários do Véu
+**Clima:** Ar abafado cheirando a cinza antiga e trovões surdos sob céu fechado
+**Vizinhos e rotas:** Área vigiada próxima às passagens sombrias ligadas ao Inferno
+**Rivalidades:** Cultistas furtivos desafiam as rondas de freiras e exorcistas toda lua nova
 
 ## atlas-prisao-da-cadeira-negra-muken-das-profundezas — Prisão da Cadeira Negra (Muken das Profundezas)
 `mar: Inferno · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -1038,6 +1158,10 @@ Códex: `ORG-004`
 **Marca visível:** A boca lisa da espiral de pedra na superfície quase não mostra emenda, cercada por faixas gastas.
 **Discordância:** Quem voltou de perto diz que a cadeira segura tudo; os mais velhos temem que bastem cinco minutos de conversa para alguém sair mudado.
 **Ditado local:** "Na Cadeira Negra, ouvir demais machuca mais que espada."
+**Subcultura:** Treze Divisões da Costa Murada
+**Clima:** Frio imóvel sem vento nem luz solar no fundo da rocha selada
+**Vizinhos e rotas:** Subsolo proibido ligado apenas aos registros altos das divisões
+**Rivalidades:** Conselheiros debatem se manter o preso vivo vale o risco eterno
 
 ## atlas-ilha-do-eclipse-sem-lua-planicie-dos-apostolos — Ilha do Eclipse Sem Lua (Planície dos Apóstolos)
 `mar: Inferno · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -1067,6 +1191,10 @@ Códex: `ORG-004`
 **Marca visível:** O halo vermelho parado lá no alto e as fileiras de ferro antigo na cinza nunca mudam de lugar.
 **Discordância:** Uns acham que o halo é reflexo da fenda lá em cima; outros juram que ele já queimava ali antes de existir porto na superfície.
 **Ditado local:** "Saiu da trilha na planície, vira caça antes do próximo passo."
+**Subcultura:** Veteranos e Sobreviventes do Falcão
+**Clima:** Crepúsculo cinzento imóvel cobrindo planície pedregosa sem árvores
+**Vizinhos e rotas:** Local temido em mares remotos cercado por correntes traiçoeiras
+**Rivalidades:** Evitado por quase todas as bandeiras exceto caçadores solitários
 
 ## atlas-porto-dos-barqueiros-de-obsidiana-mercado-das-dividas — Porto dos Barqueiros de Obsidiana (Mercado das Dívidas)
 `mar: Inferno · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -1096,6 +1224,10 @@ Códex: `ORG-004`
 **Marca visível:** O vidro preto do cais ainda reflete as lanternas pálidas como espelho duro sem quebrar sob o passo.
 **Discordância:** Há quem diga que o mercado cumpre exatamente o que assina; sobreviventes avisam que o preço verdadeiro só aparece nas entrelinhas.
 **Ditado local:** "Na obsidiana, nunca pergunta o preço se não puder pagar."
+**Subcultura:** Becos Ocultistas de Soho
+**Clima:** Céu denso cinza-rubro refletido em águas paradas escuras de obsidiana
+**Vizinhos e rotas:** Entreposto arriscado do Inferno onde ocultistas cobram antigos favores em espécie
+**Rivalidades:** Exorcistas e cobradores ocultos disputam contratos velhos sem testemunha
 
 ## atlas-ilha-da-fornalha-do-fogo-frio — Ilha da Fornalha do Fogo Frio
 `mar: Inferno · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -1125,6 +1257,10 @@ Códex: `ORG-004`
 **Marca visível:** Crostas grossas de gelo azulado ainda cobrem o cais branco mesmo ao lado das chamas acesas.
 **Discordância:** Alguns artesãos juram que o fogo frio cria metal inquebrável; os marinheiros dizem que ele só congela quem chega perto demais.
 **Ditado local:** "Fogo branco lá embaixo queima congelando."
+**Subcultura:** Vila Oculta dos Ferreiros do Sol
+**Clima:** Vento cortante cobrindo cinzas claras acima de lava adormecida
+**Vizinhos e rotas:** Rota difícil de pesquisa mineral fora das linhas comuns
+**Rivalidades:** Ferreiros discutem se o aço frio serve para conter lâminas noturnas
 
 ## atlas-atol-dos-afogados-sem-nome-mar-morto-inferior — Atol dos Afogados Sem Nome (Mar Morto Inferior)
 `mar: Inferno · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -1154,6 +1290,10 @@ Códex: `ORG-004`
 **Marca visível:** Mastros inclinados de dezenas de eras diferentes ainda apontam para o teto escuro como ossos secos.
 **Discordância:** Uns dizem que a corrente joga ali todo navio esquecido; outros acreditam que o próprio atol puxa quem perdeu a vontade de voltar.
 **Ditado local:** "No Mar Morto, se o remo para, o casco fica."
+**Subcultura:** Povos das Dunas Brancas
+**Clima:** Calmaria imóvel sob céu cinza claro com água parada densa
+**Vizinhos e rotas:** Limite sombrio perto dos Portões do Inferno das Almas
+**Rivalidades:** Marujos fogem do local enquanto vigias observam rastros estranhos na maré
 
 ## atlas-ilha-da-porta-da-troca-quebrada — Ilha da Porta da Troca Quebrada
 `mar: Inferno · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -1183,6 +1323,10 @@ Códex: `ORG-004`
 **Marca visível:** A fenda funda na pedra branca cruza o chão inteiro bem debaixo do arco cinzento vazio.
 **Discordância:** Alquimistas de cima discutem se o arco já abriu passagem para algum lugar ou se foi só monumento de um fracasso antigo.
 **Ditado local:** "Porta quebrada não abre caminho; só cobra entrada."
+**Subcultura:** Arquivos Ocultos da Sociedade do Ouro
+**Clima:** Vento seco frio assoprando sobre arcos partidos de pedra branca
+**Vizinhos e rotas:** Ruína antiga ligada a boatos sobre o Portão da Verdade do Abismo
+**Rivalidades:** Estudiosos de Xing e Central discutem se o local deve ser selado ou estudado
 
 ## atlas-torre-do-grimorio-de-cinco-folhas-negras — Torre do Grimório de Cinco Folhas Negras
 `mar: Inferno · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -1212,6 +1356,10 @@ Códex: `ORG-004`
 **Marca visível:** O redemoinho lento de páginas chamuscadas ainda gira em torno do basalto negro dia e noite.
 **Discordância:** Alguns dizem que cada folha no ar pertence a um mago que perdeu a aposta; outros acham que são cópias queimadas de um único livro.
 **Ditado local:** "Não agarra página voando perto do basalto."
+**Subcultura:** Ordens dos Pactos e Anti-Magia
+**Clima:** Neblina densa cheirando a cinza antiga e chuva fina fria quase todo dia
+**Vizinhos e rotas:** Acesso vigiado no extremo próximo ao Portal e às rotas do Novo Mundo
+**Rivalidades:** Ordens religiosas e esquadrões disputam o controle das ruínas seladas
 
 ## atlas-nucleo-do-abismo-vermelho-o-campanario-submerso — Núcleo do Abismo Vermelho (O Campanário Submerso)
 `mar: Inferno · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -1476,3 +1624,332 @@ Códex: `MYS-001`, `EVT-006`
 **História:** Crônica viva ligada a Monte Targon em Ilhas do Céu: circula entre tavernas e mosteiros como aviso antes de grandes travessias.
 **Aparência:** Mural, pedra entalhada ou roda de pedra típica de Monte Targon, marcada por fitas e desgaste do vento de Ilhas do Céu.
 **Fonte:** lor/set9/09MT002
+
+**Subcultura:** Santa Sé e Guardas do Tribunal
+**Clima:** Água densa rubra ao entardecer e neblina pesada sem vento sobre o sino
+**Vizinhos e rotas:** Ligação direta com a boca inferior de Gl-013 e as vigílias do Portal do Inferno
+**Rivalidades:** Disputado em lendas por inquisidores, exorcistas dos Conventos e caçadores de ferro
+
+## COR-ZNP-triangulo-florian — Triângulo Florian (Mar da Névoa Muda)
+`mar: Grand Line · cultura: Corsários (One Piece) · zona: Zona Perigosa · tier: SS · coleção: CORSARIOS_ZONAS`
+**Autoridade:** Nenhuma autoridade viva; apenas botes de aviso e boias enferrujadas nas bordas externas.
+**Perigo ambiental:** Névoa tão densa que apaga o som das ondas, barcos sem leme à deriva e sombras imensas paradas no horizonte.
+**Criaturas e eventos:** Criaturas envolvidas: lobos da névoa, fantasmas de casco partido e vultos que seguem o rastro do leme. Eventos: perda de sombra, naufrágio sem vento e resgate de sobreviventes em botes mudos.
+**História:** Faixa cinzenta entre Sabaody e a rota das ilhas de ferro, temida porque navios entram com vela cheia e somem sem deixar tábua.
+**Fonte:** onepiece.fandom.com/wiki/Florian_Triangle
+[mestre] **Segredo:** Além de antigos truques de piratas em barcos-ilha, há silhuetas colossais no fundo da névoa cuja origem ninguém jamais mapeou.
+
+## COR-ZNP-impel-down-fossa — Impel Down (Fossa Submersa das Correntes)
+`mar: Grand Line · cultura: Corsários (One Piece) · zona: Zona Perigosa · tier: SS–SSS · coleção: CORSARIOS_ZONAS`
+**Autoridade:** Carcereiros navais de alta patente em anéis concêntricos de pedra e ferro negro.
+**Perigo ambiental:** Fossa vertical cercada por águas paradas cheias de colossos marinhos, onde cada andar castiga o corpo de um jeito diferente.
+**Criaturas e eventos:** Criaturas envolvidas: tubarões-martelo abissais, feras de guarda e monstros marinhos das águas calmas. Eventos: motim de cela, inspeção surpresa e fuga de prisioneiros famosos.
+**História:** Prisão submarina onde o Governo Mundial tranca piratas de peso, selada com algemas de Kairouseki e vigia contínua.
+**Fonte:** onepiece.fandom.com/wiki/Impel_Down
+[mestre] **Segredo:** Entre os níveis inferiores existe um andar escondido de exilados que vivem à margem dos registros da própria diretoria.
+
+## COR-ZNP-ilha-dos-raios-eternos — Ilha dos Raios Eternos (Mar da Chuva Branca)
+`mar: Novo Mundo · cultura: Corsários (One Piece) · zona: Zona Perigosa · tier: SSS · coleção: CORSARIOS_ZONAS`
+**Autoridade:** Sem dono fixo; apenas pequenos abrigos de cobre aterrados erguidos por veteranos de passagem.
+**Perigo ambiental:** Chuva ininterrupta de raios grossos que derretem mastros comuns e transformam o mar aberto em campo elétrico cegante.
+**Criaturas e eventos:** Criaturas envolvidas: serpentes celestes e feras blindadas adaptadas ao estrondo contínuo. Eventos: tempestade reversa, pane de bússola e abordagem desesperada por abrigo de pedra.
+**História:** Portal natural da entrada do Novo Mundo que obriga qualquer tripulação a provar domínio de leme e vontade firme.
+**Fonte:** onepiece.fandom.com/wiki/Raijin_Island
+[mestre] **Segredo:** Velhos diários indicam uma corrente subterrânea calma abaixo do recife norte que permite atravessar sem expor o mastro ao céu.
+
+## SEL-ZNP-floresta-da-morte — Floresta da Morte (Bosque dos Selos Rotos)
+`mar: North Blue · cultura: Clãs de Selos (Naruto) · zona: Zona Perigosa · tier: S · coleção: SELOS_ZONAS`
+**Autoridade:** Vigiada por portões de arame e guardas externos da Folha Costeira.
+**Perigo ambiental:** Árvores colossais cujas raízes engolem trilhas, névoa venenosa baixa e feras gigantes que caçam qualquer ruído.
+**Criaturas e eventos:** Criaturas envolvidas: cobras de escamas negras, sanguessugas de lama e lobos de névoa. Eventos: aprendiz perdido, coleta de pergaminho falso e quebra de cerca externa.
+**História:** Usada antigamente para provas severas; hoje é zona interditada onde só entram batedores com autorização dupla.
+**Fonte:** naruto.fandom.com/wiki/Forest_of_Death
+[mestre] **Segredo:** No miolo da mata existe uma torre silenciosa contendo registros lacrados de antigos pactos de invocação.
+
+## SEL-ZNP-caverna-ryuchi — Caverna Ryuchi (Gruta das Escamas Frias)
+`mar: Novo Mundo · cultura: Clãs de Selos (Naruto) · zona: Zona Perigosa · tier: SS · coleção: SELOS_ZONAS`
+**Autoridade:** Sem governo humano; serpentes antigas testam quem ousa pisar no salão úmido.
+**Perigo ambiental:** Salões de pedra escorregadia iluminados por fungos frios onde o ar exige equilíbrio perfeito de energia natural.
+**Criaturas e eventos:** Criaturas envolvidas: cobras de escamas negras e guardiãs de veneno. Eventos: provação de pacto, perda de equilíbrio e fuga de aprendiz desesperado.
+**História:** Refúgio antigo de um tipo perigoso de senjutsu que castiga quem aceita o treino sem firmeza mental.
+**Fonte:** naruto.fandom.com/wiki/Ry%C5%ABchi_Cave
+[mestre] **Segredo:** Quem falha na provação não morre de ferimento comum — permanece quieto e petrificado como aviso na galeria.
+
+## SEL-ZNP-cratera-das-bestas — Cratera das Bestas (Bacia da Maré Roxa)
+`mar: Novo Mundo · cultura: Clãs de Selos (Naruto) · zona: Zona Perigosa · tier: SSS · coleção: SELOS_ZONAS`
+**Autoridade:** Patrulha conjunta das cinco vilas em anéis distantes de pedra.
+**Perigo ambiental:** Terreno rachado que ainda exala calor súbito e ressonância de chakra selvagem capaz de enlouquecer animais pequenos.
+**Criaturas e eventos:** Criaturas envolvidas: feras gigantes corrompidas e sombras de chakra puro. Eventos: vazamento de selo, choque entre facções renegadas e resgate de guarda ferido.
+**História:** Cicatriz de um combate lendário onde selos gigantes foram cravados para segurar bestas de poder descomunal.
+**Fonte:** naruto.fandom.com/wiki/Tailed_Beast
+[mestre] **Segredo:** Os pilares cravados no fundo não contêm apenas uma criatura — seguram uma falha de chakra que cresce se os cinco anéis se desalinham.
+
+## CON-ZNP-cratera-de-shibuya — Cratera de Shibuya (Véu de Ferro)
+`mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · zona: Zona Perigosa · tier: SS · coleção: CONVENTOS_ZONAS`
+**Autoridade:** Cercada por cortinas externas erguidas pelos conventos e guardas portuários.
+**Perigo ambiental:** Ar pesado cheirando a cinza e metal, ruas afundadas em silêncio e maldições que brotam das rachaduras.
+**Criaturas e eventos:** Criaturas envolvidas: espíritos de vulcão, cadáveres costurados e moscas amaldiçoadas. Eventos: falha de cortina, resgate de sobreviventes e caçada a objeto roubado.
+**História:** Cicatriz deixada por um grande cerco urbano onde civis ficaram presos sob barreiras duplas.
+**Fonte:** jujutsu-kaisen.fandom.com/wiki/Shibuya_Incident
+[mestre] **Segredo:** No fundo da estação alagada ainda restam resíduos concentrados que multiplicam maldições pequenas a cada lua cheia.
+
+## CON-ZNP-tumbas-da-estrela-caida — Tumbas da Estrela Caída (Câmara Funda)
+`mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · zona: Zona Perigosa · tier: SS–SSS · coleção: CONVENTOS_ZONAS`
+**Autoridade:** Seladas por votos antigos do clero e vigiadas apenas em turnos curtos.
+**Perigo ambiental:** Escadarias escuras que parecem nunca acabar e corredores onde qualquer emoção forte ressoa como trovão.
+**Criaturas e eventos:** Criaturas envolvidas: sombras guardiãs e dragões malditos. Eventos: invasão de usurpador, voto quebrado e silêncio que apaga lamparinas.
+**História:** Subsolo sagrado construído para sustentar barreiras protetoras de todo o oceano.
+**Fonte:** jujutsu-kaisen.fandom.com/wiki/Tombs_of_the_Star
+[mestre] **Segredo:** Se a câmara central for profanada, o próprio equilíbrio das cortinas costeiras em três mares entra em colapso.
+
+## CON-ZNP-colonia-dos-jogos-sombrios — Colônia dos Jogos Sombrios
+`mar: Novo Mundo · cultura: Conventos de Barreiras (Jujutsu) · zona: Zona Perigosa · tier: SSS · coleção: CONVENTOS_ZONAS`
+**Autoridade:** Nenhuma lei civil; apenas regras gravadas nas cortinas que impedem saída fácil.
+**Perigo ambiental:** Bairro portuário envolto em cúpula translúcida onde conflitos forçados criam ondas densas de energia negativa.
+**Criaturas e eventos:** Criaturas envolvidas: espíritos antigos de alto grau e feras amaldiçoadas. Eventos: duelo imposto, quebra de regra e fuga de grupos pequenos.
+**História:** Terreno isolado usado por usurpadores para testar votos extremos e antigos feiticeiros despertados.
+**Fonte:** jujutsu-kaisen.fandom.com/wiki/Culling_Game
+[mestre] **Segredo:** As regras de entrada escondem brechas escritas em contratos velhos que podem libertar civis presos sem precisar derramar sangue.
+
+## GRI-ZNP-zona-de-mana-grande — Zona de Mana Grande (Mar em Ebulição)
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · zona: Zona Perigosa · tier: SS · coleção: GRIMORIOS_ZONAS`
+**Autoridade:** Nenhuma autoridade fixa; apenas boias de aviso instaladas pelos cavaleiros.
+**Perigo ambiental:** Tempestades instáveis de fogo, água e vento puro mudam de lugar em minutos sem respeitar o clima.
+**Criaturas e eventos:** Criaturas envolvidas: javalis de mana alta e serpentes de cristal. Eventos: tempestade arcana, pane de bússola e resgate de navio à deriva.
+**História:** Região selvagem onde a mana natural nunca acalma, testando até capitães veteranos.
+**Fonte:** blackclover.fandom.com/wiki/Grand_Magic_Region
+[mestre] **Segredo:** No centro calmo do olho existe uma ruína antiga guardando vestígios de feitiços compostos perdidos.
+
+## GRI-ZNP-masmorra-flutuante-diamante — Masmorra Flutuante do Diamante
+`mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · zona: Zona Perigosa · tier: S · coleção: GRIMORIOS_ZONAS`
+**Autoridade:** Disputada entre patrulhas do Diamante e exploradores do Trevo.
+**Perigo ambiental:** Salões suspensos em pedra que mudam de altura, armadilhas rúnicas antigas e ar rarefeito nas torres altas.
+**Criaturas e eventos:** Criaturas envolvidas: gárgulas de torre e serpentes de cristal. Eventos: desabamento de ponte, disputa de tesouro e trava de saída.
+**História:** Antigo depósito erguido para guardar armas e pergaminhos antes das fronteiras modernas.
+**Fonte:** blackclover.fandom.com/wiki/Dungeon
+[mestre] **Segredo:** Uma câmara oculta abaixo da base contém anotações provando experimentos antigos em gemas.
+
+## GRI-ZNP-abismo-do-submundo-espadas — Abismo do Submundo das Espadas
+`mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · zona: Zona Perigosa · tier: SSS · coleção: GRIMORIOS_ZONAS`
+**Autoridade:** Cerco militar permanente tentando manter os portões selados.
+**Perigo ambiental:** Frio negro sufocante, névoa roxa cortando a luz e ruídos metálicos vindo de baixo da rocha partida.
+**Criaturas e eventos:** Criaturas envolvidas: cães sombrios duplos e ursos de neve corrompidos. Eventos: abertura parcial de selo, avanço da Tríade e evacuação civil.
+**História:** Fenda perigosa aberta durante rituais desesperados da Tríade no norte gelado.
+**Fonte:** blackclover.fandom.com/wiki/Underworld
+[mestre] **Segredo:** Selar a abertura por força bruta sem cortar a âncora ritual só desloca a rachadura para a costa vizinha.
+
+## DOJ-ZNP-las-noches-dunas — Palácio Branco de Las Noches
+`mar: Novo Mundo · cultura: Dojôs da Lâmina Espiritual (Bleach) · zona: Zona Perigosa · tier: SS · coleção: DOJOS_ZONAS`
+**Autoridade:** Disputado entre facções sobreviventes das dunas.
+**Perigo ambiental:** Cúpulas enormes onde o ar pesa com pressão espiritual densa e tempestades de areia cegam batedores.
+**Criaturas e eventos:** Criaturas envolvidas: Adjuchas Pantera e Escorpiões das Dunas Brancas. Eventos: duelo de sucessão, tempestade branca e resgate perdido.
+**História:** Antigo bastião erguido para concentrar portadores de máscara no deserto.
+**Fonte:** bleach.fandom.com/wiki/Las_Noches
+[mestre] **Segredo:** Sob os salões principais há câmaras antigas escondendo frascos vazios de pesquisa proibida.
+
+## DOJ-ZNP-garganta-entre-mares — Garganta Entre Mares (Corredor Negro)
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · zona: Zona Perigosa · tier: S · coleção: DOJOS_ZONAS`
+**Autoridade:** Nenhuma autoridade fixa; vigiada apenas por boias de aviso.
+**Perigo ambiental:** Corredor estreito de névoa negra espessa onde vento some e bússolas param de responder.
+**Criaturas e eventos:** Criaturas envolvidas: Arraia da Garganta e Menos Grande da Neblina. Eventos: pane de leme, emboscada na névoa e desvio forçado.
+**História:** Trecho hostil de correntes escuras usado para atalhos perigosos entre mares.
+**Fonte:** bleach.fandom.com/wiki/Garganta
+[mestre] **Segredo:** As correntes do fundo abrem breves janelas seguras sempre que a lua nova puxa a maré.
+
+## DOJ-ZNP-portoes-do-inferno-almas — Portões do Inferno das Almas
+`mar: Portal do Inferno · cultura: Dojôs da Lâmina Espiritual (Bleach) · zona: Zona Perigosa · tier: SSS · coleção: DOJOS_ZONAS`
+**Autoridade:** Guarda fechada sob alerta permanente das divisões.
+**Perigo ambiental:** Portões colossais de pedra negra soltando cinza quente, eco constante de correntes e pressão sufocante.
+**Criaturas e eventos:** Criaturas envolvidas: Borboleta Infernal e Serpente de Osso Branco. Eventos: badalada súbita, fuga de espírito e cerco de contenção.
+**História:** Marco antigo que tranca almas demasiado corrompidas para seguir viagem.
+**Fonte:** bleach.fandom.com/wiki/Hell
+[mestre] **Segredo:** Rituais funerários apressados enfraquecem as trancas se feitos sem respeito ao sino de cinza.
+
+## CAC-ZNP-litoral-do-continente-proibido — Litoral do Continente Proibido
+`mar: Novo Mundo · cultura: Guildas de Caçadores (Hunter x Hunter) · zona: Zona Perigosa · tier: SSS · coleção: CACADORES_ZONAS`
+**Autoridade:** Sem autoridade fixa; apenas pactos precários de quarentena.
+**Perigo ambiental:** Fauna descomunal, pólen venenoso, tempestades imprevistas e perda total de orientação costeira.
+**Criaturas e eventos:** Criaturas envolvidas: Enguia Espinho do Abismo e Serpente de Névoa. Eventos: naufrágio sem sinal, quarentena urgente e resgate de diário.
+**História:** Orla inexplorada onde antigas frotas deixaram avisos desesperados antes de recuar.
+**Fonte:** hunterxhunter.fandom.com/wiki/Dark_Continent
+[mestre] **Segredo:** As correntes quentes só se acalmam por curtos ciclos antes de voltar ainda mais violentas.
+
+## CAC-ZNP-palacio-das-formigas — Palácio Abandonado das Formigas
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · zona: Zona Perigosa · tier: SS · coleção: CACADORES_ZONAS`
+**Autoridade:** Interditado por guardas discretos da Associação.
+**Perigo ambiental:** Muros marcados por combates antigos, poeira tóxica nas galerias baixas e túneis instáveis.
+**Criaturas e eventos:** Criaturas envolvidas: Formiga Soldado do Mar e Formiga Alquimista. Eventos: alarme de vestígio, saque proibido e resgate perdido.
+**História:** Sede antiga do cerco que quase consumiu o arquipélago verde.
+**Fonte:** hunterxhunter.fandom.com/wiki/Chimera_Ant
+[mestre] **Segredo:** Câmaras seladas ainda guardam ovos secos que não podem receber umidade nem calor.
+
+## CAC-ZNP-ninho-da-calamidade-bruma — Ninho da Calamidade da Bruma
+`mar: Novo Mundo · cultura: Guildas de Caçadores (Hunter x Hunter) · zona: Zona Perigosa · tier: SSS · coleção: CACADORES_ZONAS`
+**Autoridade:** Sem bandeira; evitado até por capitães veteranos.
+**Perigo ambiental:** Neblina densa espelhada que induz cansaço extremo e esconde predadores silenciosos em círculo.
+**Criaturas e eventos:** Criaturas envolvidas: Serpente de Névoa e Pantera de Nen. Eventos: perda de rumo, silêncio no convés e ataque coordenado.
+**História:** Ilhota envolta em névoa eterna citada em diários antigos de expedições perdidas.
+**Fonte:** adaptacao/guildas-de-cacadores
+[mestre] **Segredo:** O cheiro adocicado antes da tormenta indica aproximação do centro perigoso.
+
+## SER-ZNP-castelo-infinito-dobras — Castelo Infinito das Dobras
+`mar: Novo Mundo · cultura: Serras da Respiração (Demon Slayer) · zona: Zona Perigosa · tier: SSS · coleção: SERRAS_ZONAS`
+**Autoridade:** Domínio absoluto das Luas sob comando fechado.
+**Perigo ambiental:** Pavilhão subterrâneo imenso de passarelas móveis de madeira e escadas que giram com toques de biwa.
+**Criaturas e eventos:** Criaturas envolvidas: Oni do Tambor e Aranhas Demoníacas. Eventos: queda de ponte, emboscada em corredor e avanço das Luas.
+**História:** Fortaleza escondida debaixo da serra usada como abrigo definitivo dos inimigos do sol.
+**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Infinity_Castle
+[mestre] **Segredo:** A estrutura muda conforme o pulso sonoro de um único ponto central oculto nas vigas baixas.
+
+## SER-ZNP-pantano-das-luas-altas — Pântano das Luas Altas
+`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · zona: Zona Perigosa · tier: SS · coleção: SERRAS_ZONAS`
+**Autoridade:** Interditado por guardas discretos da corporação.
+**Perigo ambiental:** Lama densa traiçoeira, névoa sem vento e silêncio total mesmo no meio da tarde.
+**Criaturas e eventos:** Criaturas envolvidas: Oni do Pântano e Peixe de Jarro. Eventos: trilha apagada, cerco silencioso e resgate urgente.
+**História:** Mangue fundo onde várias rondas noturnas desapareceram sem deixar recado.
+**Fonte:** adaptacao/serras-da-respiracao
+[mestre] **Segredo:** Somente a luz solar direta no meio do dia seca brevemente os bolsões mais perigosos.
+
+## SER-ZNP-caverna-da-glicinia-negra — Caverna da Glicínia Negra
+`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · zona: Zona Perigosa · tier: S · coleção: SERRAS_ZONAS`
+**Autoridade:** Vigiada de longe pelos ferreiros e médicos.
+**Perigo ambiental:** Ar pesado com pólen amargo escuro capaz de tontear quem desce sem proteção.
+**Criaturas e eventos:** Criaturas envolvidas: Borboleta do Veneno e Serpente Branca. Eventos: pane de lanterna, febre súbita e disputa de ervas.
+**História:** Gruta profunda onde crescem espécies raras de glicínia escura usadas em antídotos.
+**Fonte:** adaptacao/serras-da-respiracao
+[mestre] **Segredo:** As flores negras perdem veneno se colhidas apenas depois do orvalho secar.
+
+## TKI-ZNP-sala-do-tempo-branco — Sala do Tempo Branco
+`mar: Ilhas do Céu · cultura: Ilhas-Templo de Ki (Dragon Ball) · zona: Zona Perigosa · tier: S · coleção: KI_ZONAS`
+**Autoridade:** Vigiada pelos guardiões do Templo Celeste.
+**Perigo ambiental:** Planície branca quase infinita de neblina parada onde o cansaço físico pesa dobrado e o calor varia brusco.
+**Criaturas e eventos:** Criaturas envolvidas: Condor da Torre. Eventos: perda de orientação, exaustão de treino e teste de disciplina.
+**História:** Câmara ritual antiga no alto das nuvens reservada apenas a quem busca preparo intenso.
+**Fonte:** dragonball.fandom.com/wiki/Hyperbolic_Time_Chamber
+[mestre] **Segredo:** Ficar além do limite sem suprimentos leva à perda total do senso de distância da porta.
+
+## TKI-ZNP-vale-dos-imperadores-ki — Vale dos Imperadores de Ki
+`mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · zona: Zona Perigosa · tier: SSS · coleção: KI_ZONAS`
+**Autoridade:** Sem bandeira firme; cobrado por tropas renegadas.
+**Perigo ambiental:** Crateras profundas marcadas por pressão bruta, tempestades secas e vento carregando faíscas.
+**Criaturas e eventos:** Criaturas envolvidas: Saibaiman Verde e Macaco Gigante da Lua. Eventos: desafio de elite, queda de pedra e resgate.
+**História:** Antigo campo de batalha que jamais recuperou vegetação completa.
+**Fonte:** adaptacao/ilhas-templo-ki
+[mestre] **Segredo:** A lua cheia amplifica instintos perigosos nas tribos solitárias do fundo do vale.
+
+## TKI-ZNP-atol-da-celula-arena — Atol da Arena Fechada
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · zona: Zona Perigosa · tier: SS · coleção: KI_ZONAS`
+**Autoridade:** Interditado apenas por boias de aviso antigas.
+**Perigo ambiental:** Anel de pedra lisa cercado por correntes violentas onde golpes passados deixaram rachaduras fundas.
+**Criaturas e eventos:** Criaturas envolvidas: Tubarão de Torneio e Serpente da Estrada. Eventos: duelo clandestino, vento súbito e resgate.
+**História:** Cenário árido onde ocorreu um dos confrontos mais temidos da geração atual.
+**Fonte:** dragonball.fandom.com/wiki/Cell_Games_Arena
+[mestre] **Segredo:** As fundações de pedra guardam restos metálicos que ainda atraem curiosos da antiga milícia.
+
+## FER-ZNP-eclipse-do-lago-rubro — Eclipse do Lago Rubro
+`mar: Portal do Inferno · cultura: Fortalezas do Ferro Negro (Berserk) · zona: Zona Perigosa · tier: SSS · coleção: FERRO_ZONAS`
+**Autoridade:** Nenhuma autoridade humana; apenas marcos antigos de aviso.
+**Perigo ambiental:** Crepúsculo imóvel sem vento, água parada cor de ferrugem e neblina densa que apaga sons de remo.
+**Criaturas e eventos:** Criaturas envolvidas: Cão de Fogo da Sombra e Javali Espectral. Eventos: silêncio súbito, pane de bússola e vigília de fuga.
+**História:** Planície costeira marcada nas canções tristes pela queda do antigo bando.
+**Fonte:** berserk.fandom.com/wiki/Eclipse
+[mestre] **Segredo:** Entrar sem selo de sal ou guia experiente leva à perda total de rumo sob a névoa.
+
+## FER-ZNP-abismo-da-conviccao — Abismo da Convicção
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · zona: Zona Perigosa · tier: SS · coleção: FERRO_ZONAS`
+**Autoridade:** Interditado por guardas discretos da Santa Sé.
+**Perigo ambiental:** Fendas fundas de pedra negra úmida soltando vapor frio e eco grave vindo das galerias abaixo.
+**Criaturas e eventos:** Criaturas envolvidas: Serpente de Lama e Troll de Caverna. Eventos: queda de ponte, alarme noturno e resgate perdido.
+**História:** Subsolo antigo abaixo da torre costeira após a ruína do tribunal.
+**Fonte:** berserk.fandom.com/wiki/Tower_of_Conviction
+[mestre] **Segredo:** As passagens inferiores comunicam-se com cavernas costeiras alagadas na maré cheia.
+
+## FER-ZNP-citadela-da-mao-escura — Cidadela da Mão Escura
+`mar: Portal do Inferno · cultura: Fortalezas do Ferro Negro (Berserk) · zona: Zona Perigosa · tier: SSS · coleção: FERRO_ZONAS`
+**Autoridade:** Território hostil evitado por frotas de todos os mares.
+**Perigo ambiental:** Torres escuras retorcidas acima de cinza fria onde o ar pesa forte no peito e lanternas apagam cedo.
+**Criaturas e eventos:** Criaturas envolvidas: Apóstolo Lobo de Ferro e Apóstolo Vespa Negra. Eventos: cerco de sombra, vento cortante e retirada.
+**História:** Ruína sombria descrita em registros proibidos perto da fenda inferior.
+**Fonte:** berserk.fandom.com/wiki/God_Hand
+[mestre] **Segredo:** O círculo de pedra central só se mostra visível em noites fechadas sem lua.
+
+## OFI-ZNP-laboratorio-cinco-subsolo — Laboratório Cinco do Subsolo
+`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · zona: Zona Perigosa · tier: SS · coleção: OFICINAS_ZONAS`
+**Autoridade:** Interditado por guardas discretos de Central.
+**Perigo ambiental:** Galpões vazios de concreto úmido, armadilhas antigas de ferro e ar pesado cheirando a enxofre.
+**Criaturas e eventos:** Criaturas envolvidas: Autômato de Ferro e Homúnculo Sombra Pequeno. Eventos: alarme velho, desabamento e documento escondido.
+**História:** Antiga ala de pesquisa fechada após suspeitas de uso proibido de matéria viva.
+**Fonte:** fma.fandom.com/wiki/Fifth_Laboratory
+[mestre] **Segredo:** As passagens inferiores ligam diretamente aos túneis antigos abaixo das docas.
+
+## OFI-ZNP-portao-da-verdade-abismo — Portão da Verdade do Abismo
+`mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · zona: Zona Perigosa · tier: SSS · coleção: OFICINAS_ZONAS`
+**Autoridade:** Nenhuma autoridade humana; vigiado apenas à distância.
+**Perigo ambiental:** Câmara subterrânea branca quase vazia onde a pressão mental cobra preço imediato de quem força a troca.
+**Criaturas e eventos:** Criaturas envolvidas: Homúnculo Sombra Pequeno. Eventos: silêncio súbito, pane de relógio e teste moral severo.
+**História:** Marco ancestral cercado por lendas de alquimistas que perderam parte do próprio corpo ao tentar burlar a lei.
+**Fonte:** fma.fandom.com/wiki/Gate_of_Truth
+[mestre] **Segredo:** Nenhuma moeda ou atalho compra saída limpa ali; só renunciar à arrogância abre retorno.
+
+## OFI-ZNP-tuneis-do-circulo-nacional — Túneis do Círculo Nacional
+`mar: North Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · zona: Zona Perigosa · tier: SS · coleção: OFICINAS_ZONAS`
+**Autoridade:** Patrulhado em partes pela guarnição de Briggs.
+**Perigo ambiental:** Galerias imensas escuras cavadas sob o nível do mar sujeitas a infiltrações e ecos metálicos.
+**Criaturas e eventos:** Criaturas envolvidas: Serpente de Mina e Quimera Urso de Briggs. Eventos: rachadura súbita, fumaça quente e emboscada.
+**História:** Obra clandestina escavada por gerações para ligar pontos estratégicos das ilhas.
+**Fonte:** fma.fandom.com/wiki/Amestrian_Transmutation_Circle
+[mestre] **Segredo:** Sinais gravados nas vigas revelam exatamente onde as junções principais ainda vibram.
+
+## ATO-ZNP-cratera-de-genosha — Cratera de Genosha
+`mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · zona: Zona Perigosa · tier: SSS · coleção: DESPERTOS_ZONAS`
+**Autoridade:** Nenhuma autoridade; cercada por boias de aviso.
+**Perigo ambiental:** Muralhas derretidas, bolsões de calor residual e nuvens de cinza carregadas de metal torcido.
+**Criaturas e eventos:** Criaturas envolvidas: Caranguejo Blindado de Genosha e Sentinela Caça-Ferro. Eventos: tempestade metálica, eco de alarme e resgate urgente.
+**História:** Ruína sombria que lembra a destruição da antiga tentativa de pátria segura.
+**Fonte:** x-men.fandom.com/wiki/Genosha
+[mestre] **Segredo:** No fundo da cratera ainda descansam registros intactos das famílias salvas na véspera.
+
+## ATO-ZNP-zona-das-sentinelas-ferro — Zona das Sentinelas de Ferro
+`mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · zona: Zona Perigosa · tier: SS · coleção: DESPERTOS_ZONAS`
+**Autoridade:** Interditada por acordos de segurança naval.
+**Perigo ambiental:** Recife gelado cheio de carcaças metálicas ativas que disparam alerta a qualquer sinal biológico.
+**Criaturas e eventos:** Criaturas envolvidas: Sentinela Caça-Ferro e Águia de Alumínio. Eventos: varredura automática, chuva de faíscas e cerco frio.
+**História:** Antigo depósito abandonado onde máquinas velhas continuam cumprindo ordens antigas.
+**Fonte:** x-men.fandom.com/wiki/Sentinels
+[mestre] **Segredo:** O comando central original desligou há anos mas um relé subterrâneo segue reativando unidades.
+
+## ATO-ZNP-terra-selvagem-caldeira — Caldeira da Terra Selvagem
+`mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · zona: Zona Perigosa · tier: SS · coleção: DESPERTOS_ZONAS`
+**Autoridade:** Vigiada apenas por rastreadores nativos.
+**Perigo ambiental:** Fumaça vulcânica espessa, rios ferventes e vegetação gigante onde bússolas giram sem parar.
+**Criaturas e eventos:** Criaturas envolvidas: Dinossauro da Terra Selvagem e Tigre de Dentes-de-Sabre da Selva. Eventos: erupção curta, caçada súbita e trilha fechada.
+**História:** Núcleo quente oculto no coração da ilha pré-histórica cercada de gelo.
+**Fonte:** x-men.fandom.com/wiki/Savage_Land
+[mestre] **Segredo:** As nascentes térmicas escondem veios raros de metal que repelem interferência magnética.
+
+## DET-ZNP-arkham-pavilhao-fundo — Pavilhão Fundo de Arkham
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · zona: Zona Perigosa · tier: SS · coleção: DETETIVES_ZONAS`
+**Autoridade:** Trancado sob vigilância pesada com poucos guardas confiáveis.
+**Perigo ambiental:** Corredores úmidos sem janela, celas reforçadas e cheiro doce de toxina vazada.
+**Criaturas e eventos:** Criaturas envolvidas: Crocodilo do Esgoto e Rato da Doca de Blüdhaven. Eventos: apagão de gás, fuga silenciosa e pista riscada na parede.
+**História:** Ala subterrânea reservada aos criminosos mais perigosos e manipuladores das docas.
+**Fonte:** dc.fandom.com/wiki/Arkham_Asylum
+[mestre] **Segredo:** Um arquivo de pacientes antigos guarda o nome verdadeiro do juiz que financiou o cartel.
+
+## DET-ZNP-catedral-das-corujas — Catedral das Corujas
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · zona: Zona Perigosa · tier: SS · coleção: DETETIVES_ZONAS`
+**Autoridade:** Nenhuma lei pública; controlada por máscaras brancas.
+**Perigo ambiental:** Salões altos cheios de eco frio, passagens falsas atrás de vitrais e lâminas escondidas.
+**Criaturas e eventos:** Criaturas envolvidas: Coruja de Máscara e Gárgula de Pedra Viva. Eventos: sinos sem badalo, emboscada dupla e livro antigo.
+**História:** Sede secreta sob antigos pilares góticos de onde a Corte vigia famílias ricas.
+**Fonte:** dc.fandom.com/wiki/Court_of_Owls
+[mestre] **Segredo:** As listas gravadas em latão mostram quais dívidas antigas ainda controlam portos inteiros.
+
+## DET-ZNP-pocos-de-lazaro-caverna — Caverna dos Poços de Lázaro
+`mar: Novo Mundo · cultura: Portos de Detetives (DC / Vertigo) · zona: Zona Perigosa · tier: SSS · coleção: DETETIVES_ZONAS`
+**Autoridade:** Protegida dia e noite pela Liga das Sombras.
+**Perigo ambiental:** Fenda escura quente com lagos verdes borbulhantes soltando vapor amargo tóxico.
+**Criaturas e eventos:** Criaturas envolvidas: Cobra do Poço de Lázaro e Lobo de Nanda Parbat. Eventos: vapor delirante, emboscada silenciosa e teste de coragem.
+**História:** Nascente mineral rara cercada de mitos sobre vigor súbito seguido de loucura curta.
+**Fonte:** dc.fandom.com/wiki/Lazarus_Pit
+[mestre] **Segredo:** O uso repetido corrói a memória deixando fúria fria difícil de conter mesmo com treino.

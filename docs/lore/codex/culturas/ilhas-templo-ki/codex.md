@@ -98,6 +98,13 @@ Mestres de topo nas regiões mais altas do mapa:
 | Vegeta | Capitão/Lutador | Ki (est. 5) | SSS | Novo Mundo | Príncipe da linhagem extinta; orgulho maior que o mar. |
 | Goku | Combatente/Lutador | Ki (est. 5) | SSS | Novo Mundo | Lutador ingênuo que vive para achar alguém mais forte. |
 
+## Síntese cultural, costumes e zonas — Ilhas-Templo de Ki
+Entre ilhotas de coqueiro, campos floridos de treino e altas torres de pedra acima das nuvens, o cotidiano das Ilhas-Templo gira em torno de postura, comida farta e superação alegre. Desde criança aprende-se a carregar baldes de água, subir escadas de pedra sob sol firme e respeitar qualquer velho quieto na praia — porque quase sempre o pescador sorridente esconde o golpe mais limpo da ilha.
+
+Nas roupas predominam quimonos leves laranjas, azuis ou verdes com faixas escuras na cintura, botas flexíveis de pano ou couro, coletes de oficina na Capital do Oeste e túnicas longas brancas nos templos altos. A cozinha é lendária em fartura: montanhas de arroz soltinho, peixe grelhado enorme, macarrão quente em tigela funda, carne assada no espeto, bolinhos no vapor e suco gelado de frutas tropicais.
+
+As sete subculturas reúnem a Escola da Tartaruga, a Escola da Garça, o Templo do Gato acima das nuvens, as aldeias tranquilas do Arquipélago Namek, os campeonatos do Império de Torneios, os clãs guerreiros do leste e a patrulha dos céus, vigiando três zonas perigosas: a Sala do Tempo Branco, o Vale dos Imperadores de Ki e o Atol da Arena Fechada. Na regra do mundo, **Ki** é força vital física e espiritual pura — o **Selo Shinobi** nunca sela Ki.
+
 ## Fontes
 Textos em paráfrase própria, baseados nas páginas oficiais da Dragon Ball Wiki:
 - Dragon Ball Wiki — [Ki](https://dragonball.fandom.com/wiki/Ki)

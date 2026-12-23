@@ -1,0 +1,98 @@
+[
+  {
+    "id": "ATO-BST-sentinela-caca-ferro",
+    "nome": "Sentinela Caça-Ferro",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/atois-dos-despertos.md",
+    "aparencia": "Autômato alto metálico antigo cinza-azulado parado imóvel entre rochas geladas costeiras com pequeno farol âmbar frontal, ao lado de âncora caída para escala. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real. Ambiente natural amplo e proporção visível ao lado.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-BST-dinossauro-terra-selvagem",
+    "nome": "Dinossauro da Terra Selvagem",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/atois-dos-despertos.md",
+    "aparencia": "Lagarto imenso verde-escuro de escamas grossas caminhando em clareira úmida cheia de samambaias gigantes, perto de pequeno tronco partido indicando porte. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte. Ambiente natural amplo e proporção visível ao lado.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-BST-tigre-dentes-sabre-selva",
+    "nome": "Tigre Dentes-de-Sabre da Selva",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/atois-dos-despertos.md",
+    "aparencia": "Felino musculoso de pelagem dourada listrada e presas longas curvas agachado em rocha musgosa quente, junto a cantil simples caído para escala. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real. Ambiente natural amplo e proporção visível ao lado.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-BST-brood-parasita-mar",
+    "nome": "Parasita Abissal de Casca",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/atois-dos-despertos.md",
+    "aparencia": "Crustáceo alongado marrom-avermelhado de patas curvas finas apoiado sobre tábua molhada de trapiche, ao lado de corda enrolada para mostrar tamanho. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte. Ambiente natural amplo e proporção visível ao lado.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-BST-lobo-da-ilha-muir",
+    "nome": "Lobo da Ilha Muir",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/atois-dos-despertos.md",
+    "aparencia": "Lobo cinzento robusto de pelo úmido espesso parado atento sobre penhasco verde sob neblina leve, perto de lanterna apagada para escala. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real. Ambiente natural amplo e proporção visível ao lado.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-BST-arvore-viva-krakoa",
+    "nome": "Árvore Viva de Krakoa",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/atois-dos-despertos.md",
+    "aparencia": "Tronco imenso de casca clara com raízes móveis grossas curvadas na margem do atol tropical, ao lado de cesto de palha indicando porte. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-BST-aguia-de-aluminio",
+    "nome": "Águia de Liga Metálica",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/atois-dos-despertos.md",
+    "aparencia": "Ave mecânica de asas prateadas retas pousada sobre pedra escura fria sob céu cinzento, junto a capacete caído próximo para escala. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real. Ambiente natural amplo e proporção visível ao lado.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-BST-cao-caca-mutante",
+    "nome": "Cão de Rastro da Maré",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/atois-dos-despertos.md",
+    "aparencia": "Cão grande preto de pelo curto e coleira larga parado firme em doca molhada, ao lado de barril pequeno de madeira para escala. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-BST-serpente-magnetica",
+    "nome": "Serpente de Minério Vivo",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/atois-dos-despertos.md",
+    "aparencia": "Serpente cinzenta de escamas metálicas brilhantes enrolada sobre rocha escura nas nuvens altas, perto de bússola simples pousada para escala. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real. Ambiente natural amplo e proporção visível ao lado.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-BST-morcego-sonico-morlock",
+    "nome": "Morcego de Eco dos Túneis",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/atois-dos-despertos.md",
+    "aparencia": "Morcego escuro grande de asas finas pendurado quieto sob arco úmido de pedra, junto a lamparina baixa apoiada na parede para escala. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte. Ambiente natural amplo e proporção visível ao lado.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-BST-caranguejo-blindado-genosha",
+    "nome": "Caranguejo Blindado de Genosha",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/atois-dos-despertos.md",
+    "aparencia": "Crustáceo robusto cinzento escuro com pinças grossas apoiado em vigas quebradas à beira do mar, perto de bota velha para referência de tamanho. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real. Ambiente natural amplo e proporção visível ao lado.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-BST-pantera-de-nevoa-madripoor",
+    "nome": "Pantera de Névoa de Madripoor",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/atois-dos-despertos.md",
+    "aparencia": "Felino preto elegante de olhos amarelos fixos parado em muro alto cercado de neblina noturna, junto a vaso pequeno indicando porte. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte. Ambiente natural amplo e proporção visível ao lado.",
+    "arquivo": null
+  }
+]

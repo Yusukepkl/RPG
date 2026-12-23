@@ -1,0 +1,146 @@
+[
+  {
+    "id": "OFI-ITM-01",
+    "nome": "Relógio de Prata de Estado",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/oficinas-da-troca.md",
+    "aparencia": "Relógio redondo de prata clara aberto ao lado de corrente fina enrolada sobre pergaminho amarelado gasto, gravura geométrica discreta na tampa sob luz lateral suave, sem mãos. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "OFI-ITM-02",
+    "nome": "Luva Branca de Ignição",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/oficinas-da-troca.md",
+    "aparencia": "Luva clara justa com pequeno círculo geométrico riscado no dorso e costuras reforçadas apoiada plana sobre pano cru dobrado limpo sob luz natural branda, sem gente. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas.",
+    "arquivo": null
+  },
+  {
+    "id": "OFI-ITM-03",
+    "nome": "Chave Inglesa de Aço Curto",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/oficinas-da-troca.md",
+    "aparencia": "Chave metálica reta brilhante de cabo gasto com marcas leves de graxa na ponta pousada sobre pedra lisa fria de cais sob luz lateral clara, sem mãos. Objeto inteiro apoiado sobre pedra lisa fria de cais, luz natural lateral revelando textura e marcas antigas, sem mãos.",
+    "arquivo": null
+  },
+  {
+    "id": "OFI-ITM-04",
+    "nome": "Braço Simples de Automail",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/oficinas-da-troca.md",
+    "aparencia": "Prótese articulada completa em aço claro polido e detalhes de latão com dobradiças precisas apoiada sobre tábua de carvalho escura gasta, sem pessoas. Peça inteira dobrada ou pousada sobre pano cru limpo de oficina, luz branda diurna e enquadramento aberto, sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "OFI-ITM-05",
+    "nome": "Bastão de Giz de Transmutação",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/oficinas-da-troca.md",
+    "aparencia": "Conjunto curto de bastões grossos claros amarrados em pano escuro limpo com pequeno pó branco ao lado sobre pedra lisa fria de cais, sem mãos. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "OFI-ITM-06",
+    "nome": "Lata de Óleo Fino para Frio",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/oficinas-da-troca.md",
+    "aparencia": "Lata cilíndrica cinza fosca com bico fino metálico sem texto nem rótulo apoiada sobre pano cru limpo de oficina sob luz lateral natural, sem gente. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas.",
+    "arquivo": null
+  },
+  {
+    "id": "OFI-ITM-07",
+    "nome": "Chá Preto Doce de Oficina",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/oficinas-da-troca.md",
+    "aparencia": "Pote pequeno de lata clara com tampa simples aberta deixando aparecer folhas escuras secas sobre tábua de carvalho escura gasta sob luz morna lateral. Objeto inteiro apoiado sobre pedra lisa fria de cais, luz natural lateral revelando textura e marcas antigas, sem mãos.",
+    "arquivo": null
+  },
+  {
+    "id": "OFI-ITM-08",
+    "nome": "Kunais Finas de Alcahestria",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/oficinas-da-troca.md",
+    "aparencia": "Conjunto pequeno de adagas leves escuras com pequeno laço claro na ponta do cabo alinhadas sobre pergaminho amarelado gasto sob iluminação suave, sem mãos. Peça inteira dobrada ou pousada sobre pano cru limpo de oficina, luz branda diurna e enquadramento aberto, sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "OFI-ITM-09",
+    "nome": "Caderno de Notas em Código",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/oficinas-da-troca.md",
+    "aparencia": "Volume médio de capa azul-escura gasta fechado com elástico fino e páginas amareladas sobre tábua de carvalho escura sob luz lateral suave, sem texto legível. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "OFI-ITM-10",
+    "nome": "Torta Quente de Maçã de Resemble",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/oficinas-da-troca.md",
+    "aparencia": "Torta dourada pequena de borda trançada apoiada em pano limpo xadrez claro sobre pedra lisa clara de mesa externa sob luz natural morna. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas. Apoio limpo com luz lateral revelando sinais reais de uso.",
+    "arquivo": null
+  },
+  {
+    "id": "OFI-ITM-11",
+    "nome": "Saco de Areia Fina de Cerâmica",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/oficinas-da-troca.md",
+    "aparencia": "Saco pequeno claro de algodão amarrado com barbante mostrando pó fino avermelhado escapando da boca sobre pergaminho amarelado gasto sob luz diurna branda. Objeto inteiro apoiado sobre pedra lisa fria de cais, luz natural lateral revelando textura e marcas antigas, sem mãos.",
+    "arquivo": null
+  },
+  {
+    "id": "OFI-ITM-12",
+    "nome": "Casaco Pesado Forrado de Briggs",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/oficinas-da-troca.md",
+    "aparencia": "Sobretudo cinzento escuro grosso com gola simples clara de pele e botões firmes dobrado aberto sobre pano cru amplo de oficina sob luz lateral. Peça inteira dobrada ou pousada sobre pano cru limpo de oficina, luz branda diurna e enquadramento aberto, sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "OFI-ITM-13",
+    "nome": "Mola Reforçada de Latão",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/oficinas-da-troca.md",
+    "aparencia": "Conjunto robusto de molas grossas douradas foscas alinhadas dentro de pequena bandeja de madeira escura sobre pedra lisa fria de cais sob luz clara. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "OFI-ITM-14",
+    "nome": "Caldeira Compacta de Vapor Limpo",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/oficinas-da-troca.md",
+    "aparencia": "Cilindro robusto de cobre escuro com pequeno manômetro redondo limpo e alça lateral apoiado inteiro sobre tábua de carvalho escura gasta pelo uso, sem gente. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas.",
+    "arquivo": null
+  },
+  {
+    "id": "OFI-ITM-15",
+    "nome": "Frasco de Pó de Carvão Seco",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/oficinas-da-troca.md",
+    "aparencia": "Garrafinha curta de vidro claro fechada com rolha simples cheia de pó preto fino apoiada sobre pergaminho amarelado gasto sob luz diurna branda. Objeto inteiro apoiado sobre pedra lisa fria de cais, luz natural lateral revelando textura e marcas antigas, sem mãos.",
+    "arquivo": null
+  },
+  {
+    "id": "OFI-ITM-16",
+    "nome": "Óculos Simples de Solda",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/oficinas-da-troca.md",
+    "aparencia": "Óculos redondos de aro escuro com lentes verdes grossas e tira firme de couro enrolada ao lado sobre pano cru limpo de oficina, sem mãos. Peça inteira dobrada ou pousada sobre pano cru limpo de oficina, luz branda diurna e enquadramento aberto, sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "OFI-ITM-17",
+    "nome": "Selante de Couro para Junções",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/oficinas-da-troca.md",
+    "aparencia": "Lata baixa escura aberta mostrando cera amarelada clara com pequeno pincel de madeira encostado ao lado sobre tábua de carvalho escura gasta. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "OFI-ITM-18",
+    "nome": "Fragmento Vermelho Fosco",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/oficinas-da-troca.md",
+    "aparencia": "Pequena pedra irregular vermelha profunda opaca guardada dentro de caixa aberta forrada de veludo cinza sobre pedra lisa fria de cais sob luz lateral fria. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas.",
+    "arquivo": null
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "mosteiro-do-veu-branco-terraco-alto",
+    "nome": "Mosteiro do Véu Branco (Terraço Alto)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar mostrando pavilhões claros de madeira e telhado escuro escondidos entre pinheiros altos acima de um pequeno cais silencioso. Portões fechados de madeira protegem escadas compridas sob névoa fina branca e céu cinza suave de manhã, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "capela-das-escadas-de-ferro",
+    "nome": "Capela das Escadas de Ferro",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar apontando para longa escadaria cinza cercada por lanternas baixas subindo até pátios tranquilos de telha escura. Pinheiros balançam ao lado de sinos grandes de bronze pendurados sob vento limpo de outono e nuvens leves, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "porto-de-shibuya-velha-bairro-fechado",
+    "nome": "Porto de Shibuya Velha (Bairro Fechado)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta da costa em direção a galpões escuros e vielas apertadas isoladas por barreiras simples em volta de antiga estação silenciosa. Lanternas amarelas pálidas brilham sob chuva fina constante e céu totalmente cinzento refletido na água escura, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "santuario-de-kamo-claustro-carmesim",
+    "nome": "Santuário de Kamo (Claustro Carmesim)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar revelando muros brancos altos com faixas vermelhas escuras ao redor de um pátio limpo e simétrico. Telhados tradicionais sombrios destacam-se acima de pequenas docas quietas sob luz suave e ar parado de fim de tarde, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "ilhota-das-tumbas-tengen",
+    "nome": "Ilhota das Tumbas Tengen",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar encarando pequena ilha de pedra cinza coroada por uma única árvore branca muito alta sobre antigas entradas subterrâneas. Água limpa bate quieta nos paredões baixos sob céu claro frio e silêncio completo, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "colonia-do-abismo-sul",
+    "nome": "Colônia do Abismo Sul",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar mostrando antigas docas em ruína cercadas por postes tortos e tiras brancas rasgadas balançando no vento abafado. Uma cúpula quase invisível recorta o horizonte escuro com relâmpagos distantes acima da água parada, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "cais-dos-amuletos-rotos",
+    "nome": "Cais dos Amuletos Rotos",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar diante de trapiches gastos iluminados por dezenas de lanternas vermelhas baixas refletindo na água escura. Galpões fechados e becos estreitos somem em nevoeiro grosso sob chuva morna pesada de noite, sem pessoas em destaque. Vista ampla a partir do mar com horizonte limpo, cores quentes contra azul profundo e nenhuma pessoa em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "mirante-dos-sinos-mudos",
+    "nome": "Mirante dos Sinos Mudos",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar olhando para um terraço elevado de pedra limpa onde três grandes sinos escuros sem badalo pendem de traves antigas. O céu claro ventoso amplia a vista de penhascos íngremes e espuma branca embaixo, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "encosta-do-sangue-seco-bastiao-zenin",
+    "nome": "Encosta do Sangue Seco (Bastião Zenin)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar encarando muros escuros de pedra e corredores fechados de madeira polida erguidos sobre encosta árida. Portões duplos reforçados guardam o acesso íngreme sob céu seco azul-pálido e luz dura de tarde, sem pessoas em destaque. Enquadramento aberto marítimo destacando o marco principal sob a luz própria do clima regional, sem texto.",
+    "arquivo": null
+  },
+  {
+    "id": "cratera-de-shibuya-veu-de-ferro",
+    "nome": "Cratera de Shibuya (Véu de Ferro)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta da costa em direção a uma grande bacia urbana afundada cercada por restos de prédios cinzentos e fumaça baixa constante. Uma película escura paira sobre as ruas partidas sob céu fechado cinza-azulado e água parada, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "tumbas-da-estrela-caida-camara-funda",
+    "nome": "Tumbas da Estrela Caída (Câmara Funda)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta de uma encosta rochosa fria revelando escadarias fundas de pedra descendo para arcos antigos escuros quase sem luz. Raízes claras grossas agarram as paredes úmidas sob nuvens pesadas paradas acima da água escura, sem pessoas em destaque. Vista ampla a partir do mar com horizonte limpo, cores quentes contra azul profundo e nenhuma pessoa em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "colonia-dos-jogos-sombrios",
+    "nome": "Colônia dos Jogos Sombrios",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar mostrando um bairro portuário cercado por enorme redoma translúcida cinzenta refletindo nuvens escuras e relâmpagos mudos. Torres antigas e pontes partidas apontam para o centro quieto sob entardecer pesado, sem pessoas em destaque. Enquadramento aberto marítimo destacando o marco principal sob a luz própria do clima regional, sem texto.",
+    "arquivo": null
+  }
+]

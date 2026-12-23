@@ -715,3 +715,507 @@
 **Limite:** Sem alvo firme ou quebrando a própria regra, o voto pesa de volta contra quem jurou.
 **Sistema base:** nen
 **Fonte:** universe/runeterra
+
+## COR-VIA-luta-dos-pes-negros — Estilo dos Pés Negros
+`sistema: haki · cultura: Corsários (One Piece) · raridade: comum · coleção: CORSARIOS_VIAS`
+**Resumo:** Combate exclusivo com pernas e chutes giratórios, protegendo as mãos para ofício ou cozinha, potencializado por Haki de Armamento.
+**Limite:** Exige equilíbrio firme em pisos molhados e sofre contra oponentes que travam joelhos ou atacam do alto sem base.
+**Quem usa:** CAN-SANJI e aprendizes de restaurantes flutuantes.
+**Fonte:** onepiece.fandom.com/wiki/Black_Leg_Style
+
+## COR-VIA-esgrima-tres-laminas — Esgrima de Lâminas Múltiplas
+`sistema: haki · cultura: Corsários (One Piece) · raridade: incomum · coleção: CORSARIOS_VIAS`
+**Resumo:** Técnica física que combina postura baixa, cortes rápidos em cruz e domínio de espadas graduadas vestidas com vontade.
+**Limite:** Cobra fôlego extremo e pescoço forte; perder uma lâmina quebra metade da cadência de guarda.
+**Quem usa:** CAN-RORONOA-ZORO e duelistas das ilhas de Wano.
+**Fonte:** onepiece.fandom.com/wiki/Santoryu
+
+## COR-VIA-carate-homem-peixe — Caratê de Homem-Peixe
+`sistema: haki · cultura: Corsários (One Piece) · raridade: incomum · coleção: CORSARIOS_VIAS`
+**Resumo:** Artes marciais que empurram a umidade do ar e da água em ondas de choque capazes de atravessar até couraças leves.
+**Limite:** Rende muito menos em desertos secos sem fonte de umidade ou sob calor extremo.
+**Quem usa:** CAN-JINBE e guardas do Reino Ryugu.
+**Fonte:** onepiece.fandom.com/wiki/Fish-Man_Karate
+
+## COR-VIA-navegacao-de-nuvens — Navegação de Correntes e Nuvens
+`sistema: haki · cultura: Corsários (One Piece) · raridade: comum · coleção: CORSARIOS_VIAS`
+**Resumo:** Leitura fina do barômetro, das nuvens de tempestade e do Log Pose para guiar o casco e enganar perseguições.
+**Limite:** Não substitui músculo direto em duelo fechado; depende de instrumentos conservados.
+**Quem usa:** CAN-NAMI e pilotos de Water Seven.
+**Fonte:** onepiece.fandom.com/wiki/Weather_Science
+
+## COR-VIA-artes-dos-dials — Engenharia das Conchas Dials
+`sistema: haki · cultura: Corsários (One Piece) · raridade: rara · coleção: CORSARIOS_VIAS`
+**Resumo:** Uso tático de conchas celestes que guardam vento, calor, impacto ou som para rebater golpes e acelerar botes.
+**Limite:** Conchas comuns racham após usos seguidos e exigem recarga paciente nas correntes das alturas.
+**Quem usa:** Artesãos celestes, Wyper e atiradores engenhosos.
+**Fonte:** onepiece.fandom.com/wiki/Dials
+
+## COR-VIA-rokushiki-da-marinha — Seis Artes do Corpo Naval
+`sistema: haki · cultura: Corsários (One Piece) · raridade: rara · coleção: CORSARIOS_VIAS`
+**Resumo:** Treino extremo dos quartéis que transforma corpo em arma: passos rápidos, ar cortante, endurecimento e salto no ar.
+**Limite:** Desgaste severo nas juntas; sem Haki real, cede a defesas intangíveis ou pressão de vontade superior.
+**Quem usa:** Oficiais treinados da Marinha e agentes do governo.
+**Fonte:** onepiece.fandom.com/wiki/Rokushiki
+
+## SEL-VIA-fuinjutsu-de-pergaminho — Fuinjutsu de Pergaminho e Maré
+`sistema: chakra · cultura: Clãs de Selos (Naruto) · raridade: incomum · coleção: SELOS_VIAS`
+**Resumo:** Escrita de selos em papel impermeável para guardar carga, bloquear chakra e conter maldições mediante preparo e contato.
+**Limite:** Exige pincel, tinta seca e tempo; **não** afeta Nen, Ki, Reiatsu nem Haki.
+**Quem usa:** Mestres do Redemoinho, Minato e escribas da Folha.
+**Fonte:** naruto.fandom.com/wiki/F%C5%ABinjutsu
+
+## SEL-VIA-genjutsu-de-espelho — Genjutsu de Névoa e Espelho
+`sistema: chakra · cultura: Clãs de Selos (Naruto) · raridade: incomum · coleção: SELOS_VIAS`
+**Resumo:** Ilusões sensoriais sutis que desviam visão, ouvido e noção de distância sem deixar rastro físico.
+**Limite:** Dor real, toque de aliado atento ou interrupção no fluxo desfazem a ilusão.
+**Quem usa:** Itachi, Kurenai e batedores de vigilância.
+**Fonte:** naruto.fandom.com/wiki/Genjutsu
+
+## SEL-VIA-kuchiyose-de-mar — Kuchiyose de Pacto e Sangue
+`sistema: chakra · cultura: Clãs de Selos (Naruto) · raridade: rara · coleção: SELOS_VIAS`
+**Resumo:** Contratos escritos com animais inteligentes que cruzam o oceano em socorro ao usuário quando chamados.
+**Limite:** Depende de pergaminho assinado e consome reserva pesada de chakra conforme o porte da fera.
+**Quem usa:** Jiraiya, Tsunade e Orochimaru.
+**Fonte:** naruto.fandom.com/wiki/Summoning_Technique
+
+## SEL-VIA-taijutsu-punho-suave — Punho Suave e Leitura de Fluxo
+`sistema: chakra · cultura: Clãs de Selos (Naruto) · raridade: incomum · coleção: SELOS_VIAS`
+**Resumo:** Golpes rápidos com a palma aberta voltados a travar pontos internos de chakra e desarmar oponentes sem sangue.
+**Limite:** Alcance curto; ineficaz contra inimigos sem sistema de chakra interno para bloquear.
+**Quem usa:** Neji, Hinata e linhagem Hyuga.
+**Fonte:** naruto.fandom.com/wiki/Gentle_Fist
+
+## SEL-VIA-senjutsu-do-monte — Senjutsu de Equilíbrio Natural
+`sistema: chakra · cultura: Clãs de Selos (Naruto) · raridade: lendaria · coleção: SELOS_VIAS`
+**Resumo:** Absorção paciente da energia do ambiente para ampliar força, reflexo e alcance de técnicas elementais.
+**Limite:** Desequilíbrio ao reunir energia demais transforma o corpo ou causa colapso físico.
+**Quem usa:** Jiraiya, Hashirama e Naruto.
+**Fonte:** naruto.fandom.com/wiki/Senjutsu
+
+## SEL-VIA-ninken-e-ferramentas — Tática de Ferramentas e Cães de Pista
+`sistema: chakra · cultura: Clãs de Selos (Naruto) · raridade: comum · coleção: SELOS_VIAS`
+**Resumo:** Coordenação entre faro adestrado, fios metálicos, kunais leves e papéis explosivos preparados com antecedência.
+**Limite:** Sofre quando chuva alaga o rastro ou quando o estoque de ferramentas acaba no meio da viagem.
+**Quem usa:** Kakashi, batedores e escoltas costeiras.
+**Fonte:** naruto.fandom.com/wiki/Ninken
+
+## CON-VIA-cortinas-e-dominios — Cortinas, Véus e Domínios
+`sistema: energia_amaldicoada · cultura: Conventos de Barreiras (Jujutsu) · raridade: rara · coleção: CONVENTOS_VIAS`
+**Resumo:** Construção de barreiras geométricas que ocultam combates, prendem maldições e no auge impõem território próprio.
+**Limite:** Cortina mal calculada deixa brecha fácil; quem perde o duelo dentro do domínio paga exaustão mental severa.
+**Quem usa:** Satoru Gojo, Tengen e mestres de barreira.
+**Fonte:** jujutsu-kaisen.fandom.com/wiki/Barrier_Techniques
+
+## CON-VIA-sangue-manipulado — Arte do Sangue Manipulado
+`sistema: energia_amaldicoada · cultura: Conventos de Barreiras (Jujutsu) · raridade: incomum · coleção: CONVENTOS_VIAS`
+**Resumo:** Controle preciso da própria circulação e de frascos selados para disparos, reforços internos e cortes finos.
+**Limite:** Risco grave de tontura e anemia se perder sangue demais fora de reserva.
+**Quem usa:** Choso e clã Kamo.
+**Fonte:** jujutsu-kaisen.fandom.com/wiki/Blood_Manipulation
+
+## CON-VIA-fala-amaldicoada — Fala Amaldiçoada
+`sistema: energia_amaldicoada · cultura: Conventos de Barreiras (Jujutsu) · raridade: rara · coleção: CONVENTOS_VIAS`
+**Resumo:** Palavras curtas carregadas de energia que ordenam parada, recuo ou choque imediato a quem ouve.
+**Limite:** Desgasta rapidamente a garganta; inimigos fortes devolvem o peso sobre a voz do próprio usuário.
+**Quem usa:** Toge Inumaki.
+**Fonte:** jujutsu-kaisen.fandom.com/wiki/Cursed_Speech
+
+## CON-VIA-shikigami-de-sombra — Invocação de Shikigami de Sombra
+`sistema: energia_amaldicoada · cultura: Conventos de Barreiras (Jujutsu) · raridade: incomum · coleção: CONVENTOS_VIAS`
+**Resumo:** Conjuração de aliados moldados em sombra ou papel para rastrear, cercar e dividir atenção do alvo.
+**Limite:** Se um shikigami cair, consome foco extra e enfraquece a rede de cobertura.
+**Quem usa:** Megumi Fushiguro e Geto.
+**Fonte:** jujutsu-kaisen.fandom.com/wiki/Shikigami
+
+## CON-VIA-tecnica-reversa-pura — Energia Positiva e Cura Reversa
+`sistema: energia_amaldicoada · cultura: Conventos de Barreiras (Jujutsu) · raridade: lendaria · coleção: CONVENTOS_VIAS`
+**Resumo:** Multiplica emoção negativa para gerar cura limpa capaz de fechar cortes profundos e purgar maldições.
+**Limite:** Custa o dobro da reserva comum e exige calma rara sob dor intensa.
+**Quem usa:** Shoko Ieiri, Yuta e Gojo.
+**Fonte:** jujutsu-kaisen.fandom.com/wiki/Reverse_Cursed_Technique
+
+## CON-VIA-restricao-celeste — Restrição Celeste do Corpo
+`sistema: energia_amaldicoada · cultura: Conventos de Barreiras (Jujutsu) · raridade: lendaria · coleção: CONVENTOS_VIAS`
+**Resumo:** Troca absoluta que elimina energia amaldiçoada em favor de força física, reflexo e sentidos aguçados.
+**Limite:** Sem ferramenta amaldiçoada especial não consegue ferir diretamente o corpo intangível de maldições.
+**Quem usa:** Toji Fushiguro e Maki Zenin.
+**Fonte:** jujutsu-kaisen.fandom.com/wiki/Heavenly_Restriction
+
+## GRI-VIA-magia-de-criacao — Magia de Criação e Forma
+`sistema: mana · cultura: Reinos de Grimórios (Black Clover) · raridade: comum · coleção: GRIMORIOS_VIAS`
+**Resumo:** Molda a própria mana elemental em escudos, pontes, armaduras e animais auxiliares.
+**Limite:** Sem grimório à mão, a forma desmorona rápido sob impacto físico.
+**Quem usa:** Noelle Silva, Fuegoleon e Nozel.
+**Fonte:** blackclover.fandom.com/wiki/Creation_Magic
+
+## GRI-VIA-armadilhas-runicas-copas — Armadilhas Rúnicas e Mana Natural
+`sistema: mana · cultura: Reinos de Grimórios (Black Clover) · raridade: incomum · coleção: GRIMORIOS_VIAS`
+**Resumo:** Risca círculos simples no chão que usam mana do lugar para devolver ou conter feitiços.
+**Limite:** Pede tempo e terreno estável; vulnerável a chuva forte que apaga o giz.
+**Quem usa:** Zora Ideale e guardiões de Copas.
+**Fonte:** blackclover.fandom.com/wiki/Trap_Magic
+
+## GRI-VIA-esgrima-anti-magia — Esgrima de Anti-Magia
+`sistema: mana · cultura: Reinos de Grimórios (Black Clover) · raridade: lendaria · coleção: GRIMORIOS_VIAS`
+**Resumo:** Lâminas pesadas capazes de cortar e dissipar feitiços ativos de mana com força física direta.
+**Limite:** Não corta Haki, Chakra, Aura, Ki, Reiatsu nem maldições; cobra vigor brutal nos braços.
+**Quem usa:** Asta.
+**Fonte:** blackclover.fandom.com/wiki/Anti_Magic
+
+## GRI-VIA-magia-de-espaco — Magia de Passagem e Espaço
+`sistema: mana · cultura: Reinos de Grimórios (Black Clover) · raridade: rara · coleção: GRIMORIOS_VIAS`
+**Resumo:** Abre pequenos portais curtos para mover suprimentos, aliados ou esquivar de rajadas.
+**Limite:** Não atravessa barreiras seladas nem lugares ainda nunca vistos pelo conjurador.
+**Quem usa:** Finral Roulacase e Langris.
+**Fonte:** blackclover.fandom.com/wiki/Spatial_Magic
+
+## GRI-VIA-magia-de-cura-vegetal — Magia de Cura e Botânica
+`sistema: mana · cultura: Reinos de Grimórios (Black Clover) · raridade: incomum · coleção: GRIMORIOS_VIAS`
+**Resumo:** Usa flores e seiva invocadas para fechar feridas e acalmar febres em pleno campo.
+**Limite:** Não ressuscita mortos nem repara membros já perdidos.
+**Quem usa:** Mimosa Vermillion e médicas de Copas.
+**Fonte:** blackclover.fandom.com/wiki/Healing_Magic
+
+## GRI-VIA-uniao-de-espirito — União com Espírito Elemental
+`sistema: mana · cultura: Reinos de Grimórios (Black Clover) · raridade: lendaria · coleção: GRIMORIOS_VIAS`
+**Resumo:** Parceria rara com salamandra, ondina ou sílfide elevando alcance e pureza do feitiço.
+**Limite:** Se o vínculo enfraquecer ou faltar confiança mútua, o espírito recolhe na hora.
+**Quem usa:** Yuno, Fuegoleon e Loropechika.
+**Fonte:** blackclover.fandom.com/wiki/Elemental_Spirit
+
+## DOJ-VIA-zanjutsu-de-corte — Zanjutsu da Lâmina Desperta
+`sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · raridade: comum · coleção: DOJOS_VIAS`
+**Resumo:** Esgrima espiritual precisa que transfere Reiatsu direto para o fio da Zanpakutō.
+**Limite:** Ferro comum sem sintonia desperdiça pressão e trinca rápido sob choque forte.
+**Quem usa:** Ichigo, Byakuya, Kenpachi e capitães.
+**Fonte:** bleach.fandom.com/wiki/Zanjutsu
+
+## DOJ-VIA-kido-hado-bakudo — Kidō de Hadō e Bakudō
+`sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · raridade: incomum · coleção: DOJOS_VIAS`
+**Resumo:** Versos recitados que projetam destruição, barreiras de contenção e cura leve.
+**Limite:** Interromper o encantamento derruba o alcance e gasta reserva extra.
+**Quem usa:** Rukia, Isane, Shunsui e Urahara.
+**Fonte:** bleach.fandom.com/wiki/Kid%C5%8D
+
+## DOJ-VIA-hoho-passo-veloz — Hohō e Passo Relâmpago
+`sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · raridade: incomum · coleção: DOJOS_VIAS`
+**Resumo:** Deslocamento explosivo em rajadas curtas que quebra distância antes do adversário reagir.
+**Limite:** Exige fôlego firme e chão estável; desliza mal em convés muito molhado.
+**Quem usa:** Yoruichi, Soifon e Byakuya.
+**Fonte:** bleach.fandom.com/wiki/Shunpo
+
+## DOJ-VIA-arcos-de-luz-quincy — Arcos de Luz da Cruz Branca
+`sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · raridade: rara · coleção: DOJOS_VIAS`
+**Resumo:** Reúne pressão espiritual do ambiente para formar arcos e flechas cortantes de luz.
+**Limite:** Em áreas pobres em energia livre, o carregamento fica muito mais lento.
+**Quem usa:** Uryu Ishida e Yhwach.
+**Fonte:** bleach.fandom.com/wiki/Quincy
+
+## DOJ-VIA-resurreccion-de-mascara — Resurrección das Máscaras
+`sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · raridade: rara · coleção: DOJOS_VIAS`
+**Resumo:** Desperta a forma instintiva oculta sob a máscara branca ampliando força e velocidade.
+**Limite:** Dura poucos minutos antes de cobrar exaustão grave ou perda de calma.
+**Quem usa:** Grimmjow, Ulquiorra, Starrk e Neliel.
+**Fonte:** bleach.fandom.com/wiki/Resurrecci%C3%B3n
+
+## DOJ-VIA-fullbring-de-objeto — Fullbring de Objeto Afetivo
+`sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · raridade: incomum · coleção: DOJOS_VIAS`
+**Resumo:** Desperta o espírito preso a um item querido para criar escudos, armas ou impulsos.
+**Limite:** Perder ou quebrar o objeto encerra a técnica até reconstruir o vínculo.
+**Quem usa:** Yasutora Sado e irmãos dos portos.
+**Fonte:** bleach.fandom.com/wiki/Fullbring
+
+## CAC-VIA-reforco-e-punho-puro — Reforço e Punho Puro
+`sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · raridade: comum · coleção: CACADORES_VIAS`
+**Resumo:** Concentra aura diretamente nos músculos, ossos ou armas para ampliar choque e defesa.
+**Limite:** Gasta fôlego rápido se usado de forma constante em golpes abertos.
+**Quem usa:** Gon Freecss, Uvogin, Phinks e Isaac Netero.
+**Fonte:** hunterxhunter.fandom.com/wiki/Enhancement
+
+## CAC-VIA-transmutacao-de-fio — Transmutação de Forma e Fio
+`sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · raridade: incomum · coleção: CACADORES_VIAS`
+**Resumo:** Muda as propriedades da própria aura dando elástico, eletricidade ou fio cortante.
+**Limite:** A técnica não pode superar a resistência pessoal do próprio corpo.
+**Quem usa:** Killua, Hisoka e Machi.
+**Fonte:** hunterxhunter.fandom.com/wiki/Transmutation
+
+## CAC-VIA-emissao-de-distancia — Emissão de Longo Alcance
+`sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · raridade: incomum · coleção: CACADORES_VIAS`
+**Resumo:** Separa a aura do corpo para disparar rajadas ou manter avisos à distância.
+**Limite:** Perde intensidade fora do campo de foco ou atrás de obstáculos grossos.
+**Quem usa:** Leorio, Razor e Knuckle.
+**Fonte:** hunterxhunter.fandom.com/wiki/Emission
+
+## CAC-VIA-conjuracao-de-regras — Conjuração de Regras e Itens
+`sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · raridade: rara · coleção: CACADORES_VIAS`
+**Resumo:** Materializa armas ou objetos únicos apoiados em condições rígidas de uso.
+**Limite:** Quebrar o voto próprio desliga a técnica e traz custo severo imediato.
+**Quem usa:** Kurapika, Kite e Knov.
+**Fonte:** hunterxhunter.fandom.com/wiki/Conjuration
+
+## CAC-VIA-manipulacao-de-agulhas — Manipulação de Agulhas e Fumaça
+`sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · raridade: incomum · coleção: CACADORES_VIAS`
+**Resumo:** Controla pequenos objetos, fumaça densa ou bonecos com comandos claros de aura.
+**Limite:** Exige contato prévio ou marcador específico para funcionar com firmeza.
+**Quem usa:** Illumi, Morel e Shalnark.
+**Fonte:** hunterxhunter.fandom.com/wiki/Manipulation
+
+## CAC-VIA-especializacao-de-contrato — Especialização de Contrato Único
+`sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · raridade: lendaria · coleção: CACADORES_VIAS`
+**Resumo:** Poderes raros fora das outras cinco naturezas ligados a promessas e condições extremas.
+**Limite:** Preços altos e falhas graves se qualquer regra do contrato for burlada.
+**Quem usa:** Chrollo Lucilfer, Pakunoda e Neferpitou.
+**Fonte:** hunterxhunter.fandom.com/wiki/Specialization
+
+## SER-VIA-respiracao-da-agua — Respiração da Água
+`sistema: respiracao · cultura: Serras da Respiração (Demon Slayer) · raridade: comum · coleção: SERRAS_VIAS`
+**Resumo:** Movimentos contínuos e fluidos que adaptam defesa e ataque como corrente calma.
+**Limite:** Perde força brutal contra oponentes muito acima do próprio preparo físico.
+**Quem usa:** Giyu Tomioka, Tanjiro e Urokodaki.
+**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Water_Breathing
+
+## SER-VIA-respiracao-do-trovao — Respiração do Trovão
+`sistema: respiracao · cultura: Serras da Respiração (Demon Slayer) · raridade: incomum · coleção: SERRAS_VIAS`
+**Resumo:** Explosão muscular veloz nas pernas levando a saques relâmpago em linha reta.
+**Limite:** Cobra extremo esforço nas coxas e tornozelos se repetido demais.
+**Quem usa:** Zenitsu Agatsuma.
+**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Thunder_Breathing
+
+## SER-VIA-respiracao-da-chama — Respiração da Chama
+`sistema: respiracao · cultura: Serras da Respiração (Demon Slayer) · raridade: incomum · coleção: SERRAS_VIAS`
+**Resumo:** Cortes ascendentes e frontais cheios de impulso ardente quebrando defesas firmes.
+**Limite:** Abre brechas nos flancos se o usuário perde o ritmo do fôlego.
+**Quem usa:** Kyojuro Rengoku.
+**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Flame_Breathing
+
+## SER-VIA-respiracao-da-nevoa — Respiração da Névoa
+`sistema: respiracao · cultura: Serras da Respiração (Demon Slayer) · raridade: rara · coleção: SERRAS_VIAS`
+**Resumo:** Alterna passos lentos e arranques curtos enganando o olhar do adversário.
+**Limite:** Pede roupas largas e controle muito calmo da postura em terreno variado.
+**Quem usa:** Muichiro Tokito.
+**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Mist_Breathing
+
+## SER-VIA-respiracao-do-inseto — Respiração do Inseto
+`sistema: respiracao · cultura: Serras da Respiração (Demon Slayer) · raridade: rara · coleção: SERRAS_VIAS`
+**Resumo:** Substitui corte pesado por estocadas velozes aplicando doses medidas de glicínia.
+**Limite:** Ineficaz contra inimigos que neutralizam veneno antes de circular.
+**Quem usa:** Shinobu Kocho.
+**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Insect_Breathing
+
+## SER-VIA-respiracao-da-pedra — Respiração da Pedra
+`sistema: respiracao · cultura: Serras da Respiração (Demon Slayer) · raridade: rara · coleção: SERRAS_VIAS`
+**Resumo:** Firmeza total nos joelhos e uso de machado e bola com corrente para quebrar armaduras.
+**Limite:** Exige porte robusto e domínio absoluto de ritmo respiratório contínuo.
+**Quem usa:** Gyomei Himejima.
+**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Stone_Breathing
+
+## TKI-VIA-escola-kame-ondas — Escola Kame de Ondas
+`sistema: ki · cultura: Ilhas-Templo de Ki (Dragon Ball) · raridade: comum · coleção: KI_VIAS`
+**Resumo:** Reúne o próprio Ki nas palmas e o libera em rajadas lineares de impacto limpo.
+**Limite:** Cansa os pulmões se disparado sem ritmo calmo de postura.
+**Quem usa:** Goku, Mestre Kame, Kuririn e Gohan.
+**Fonte:** dragonball.fandom.com/wiki/Turtle_School
+
+## TKI-VIA-escola-garca-ar — Escola Garça do Ar
+`sistema: ki · cultura: Ilhas-Templo de Ki (Dragon Ball) · raridade: incomum · coleção: KI_VIAS`
+**Resumo:** Prioriza leveza aérea, disparos finos de precisão e leitura fria de fraquezas.
+**Limite:** Exige concentração firme sob vento forte em campo aberto.
+**Quem usa:** Tenshinhan e antigos alunos.
+**Fonte:** dragonball.fandom.com/wiki/Crane_School
+
+## TKI-VIA-estilo-namek-regenerar — Estilo Namek de Vigor e Cura
+`sistema: ki · cultura: Ilhas-Templo de Ki (Dragon Ball) · raridade: rara · coleção: KI_VIAS`
+**Resumo:** Canaliza reservas internas para alongar alcance, estancar feridas leves e resistir.
+**Limite:** Recuperar membros machucados drena quase toda a energia de uma vez.
+**Quem usa:** Piccolo, Dende e Kami-Sama.
+**Fonte:** dragonball.fandom.com/wiki/Namekians
+
+## TKI-VIA-controle-de-ki-oculto — Controle de Ki Oculto
+`sistema: ki · cultura: Ilhas-Templo de Ki (Dragon Ball) · raridade: incomum · coleção: KI_VIAS`
+**Resumo:** Reduz ou esconde a própria assinatura vital para evitar ser sentido de longe.
+**Limite:** Exige disciplina constante; raiva súbita denuncia a posição na hora.
+**Quem usa:** Trunks do Norte, Piccolo e Kuririn.
+**Fonte:** dragonball.fandom.com/wiki/Ki_Control
+
+## TKI-VIA-artes-do-bastao — Artes do Bastão e Luta Livre
+`sistema: ki · cultura: Ilhas-Templo de Ki (Dragon Ball) · raridade: comum · coleção: KI_VIAS`
+**Resumo:** Combina acrobacias, esquiva ágil e uso preciso de bastão de madeira reforçada.
+**Limite:** Alcance depende do equipamento e sofre contra rajadas pesadas.
+**Quem usa:** Goku jovem, Yajirobe e Videl.
+**Fonte:** dragonball.fandom.com/wiki/Power_Pole
+
+## TKI-VIA-combate-por-gravidade — Treino de Carga e Gravidade
+`sistema: ki · cultura: Ilhas-Templo de Ki (Dragon Ball) · raridade: rara · coleção: KI_VIAS`
+**Resumo:** Endurece ossos e reflexos usando pesos extremos até romper limites físicos antigos.
+**Limite:** Sem descanso e comida farta, causa lesão grave antes do resultado.
+**Quem usa:** Vegeta, Goku e Bardock.
+**Fonte:** dragonball.fandom.com/wiki/Gravity_Training
+
+## FER-VIA-aco-pesado-de-campo — Aço Pesado de Campo
+`sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · raridade: comum · coleção: FERRO_VIAS`
+**Resumo:** Empunha lâminas muito largas usando impulso corporal inteiro para partir escudos e barreiras.
+**Limite:** Exige força bruta e cansa rápido ombros em lutas longas.
+**Quem usa:** Guts e veteranos de cerco.
+**Fonte:** berserk.fandom.com/wiki/Dragonslayer
+
+## FER-VIA-balestra-e-canhao — Balestra e Mecanismos de Cerco
+`sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · raridade: incomum · coleção: FERRO_VIAS`
+**Resumo:** Combina tiro preciso de besta curta, pólvora contida e próteses mecânicas em emboscadas.
+**Limite:** Depende de recarga seca; chuva forte atrapalha pólvora exposta.
+**Quem usa:** Guts, Rickert e artilheiros.
+**Fonte:** berserk.fandom.com/wiki/Repeater_Crossbow
+
+## FER-VIA-guarda-de-cavalaria — Guarda de Cavalaria e Lança
+`sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · raridade: comum · coleção: FERRO_VIAS`
+**Resumo:** Coordena escudo firme, estandarte e investida alinhada para quebrar frentes inimigas.
+**Limite:** Perde agilidade em becos estreitos ou conveses lotados.
+**Quem usa:** Griffith, Casca, Locus e cavaleiros.
+**Fonte:** berserk.fandom.com/wiki/Midland
+
+## FER-VIA-sal-e-prece-contra-sombra — Sal e Ritos Contra Sombra
+`sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · raridade: incomum · coleção: FERRO_VIAS`
+**Resumo:** Usa círculos simples de sal, preces curtas e lanternas firmes para acalmar medo noturno.
+**Limite:** Não substitui aço contra adversário físico nem impede flechas.
+**Quem usa:** Farnese e monges atentos.
+**Fonte:** berserk.fandom.com/wiki/Holy_See
+
+## FER-VIA-bruxaria-da-floresta — Bruxaria Serena da Floresta
+`sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · raridade: rara · coleção: FERRO_VIAS`
+**Resumo:** Reúne paciência, selos de giz e afinidade natural com vento, água e raízes da ilha.
+**Limite:** Exige calma absoluta e tempo de preparo fora do caos direto.
+**Quem usa:** Schierke e Flora.
+**Fonte:** berserk.fandom.com/wiki/Magic
+
+## FER-VIA-arma-kushan-curva — Lâminas Curvas e Névoa Kushan
+`sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · raridade: incomum · coleção: FERRO_VIAS`
+**Resumo:** Une acrobacias silenciosas, armas curvas gêmeas e bombas simples de fumaça seca.
+**Limite:** Vulnerável a golpes pesados diretos em espaço aberto sem fuga.
+**Quem usa:** Silat e batedores Kushan.
+**Fonte:** berserk.fandom.com/wiki/Silat
+
+## OFI-VIA-automail-e-mecanica — Automail e Engenharia de Latão
+`sistema: alquimia · cultura: Oficinas da Troca (Fullmetal Alchemist) · raridade: comum · coleção: OFICINAS_VIAS`
+**Resumo:** Integra próteses mecânicas resistentes, molas e ajustes rápidos para combate e ofício.
+**Limite:** Enferruja na maresia e trava no frio extremo sem óleo apropriado.
+**Quem usa:** Edward Elric, Winry Rockbell e Lan Fan.
+**Fonte:** fma.fandom.com/wiki/Automail
+
+## OFI-VIA-alcahestria-de-corrente — Alcahestria das Correntes do Solo
+`sistema: alquimia · cultura: Oficinas da Troca (Fullmetal Alchemist) · raridade: incomum · coleção: OFICINAS_VIAS`
+**Resumo:** Usa marcas leves de papel para mover energia natural do chão em cura e defesa à distância.
+**Limite:** Depende de calma mental e piso firme sem interferência severa.
+**Quem usa:** May Chang e mestres de Xing.
+**Fonte:** fma.fandom.com/wiki/Alkahestry
+
+## OFI-VIA-alquimia-de-chama — Alquimia de Chama e Ar
+`sistema: alquimia · cultura: Oficinas da Troca (Fullmetal Alchemist) · raridade: rara · coleção: OFICINAS_VIAS`
+**Resumo:** Manipula oxigênio seco com luva de faísca criando labaredas direcionadas com precisão.
+**Limite:** Inútil em chuva forte ou umidade alta que apague a fagulha.
+**Quem usa:** Roy Mustang.
+**Fonte:** fma.fandom.com/wiki/Flame_Alchemy
+
+## OFI-VIA-alquimia-de-deconstrucao — Alquimia de Desmonte Rápido
+`sistema: alquimia · cultura: Oficinas da Troca (Fullmetal Alchemist) · raridade: incomum · coleção: OFICINAS_VIAS`
+**Resumo:** Interrompe a transmutação no meio separando pedra, ferro ou tecido em instantes.
+**Limite:** Exige contato direto firme e conhecimento da composição do alvo.
+**Quem usa:** Scar e Kimblee.
+**Fonte:** fma.fandom.com/wiki/Scar
+
+## OFI-VIA-alquimia-de-terra-ferro — Alquimia de Terra e Aço
+`sistema: alquimia · cultura: Oficinas da Troca (Fullmetal Alchemist) · raridade: comum · coleção: OFICINAS_VIAS`
+**Resumo:** Reorganiza pedras, tijolos e barras de metal criando escudos, pontes ou lanças curtas.
+**Limite:** Só funciona com matéria já presente no chão ou no próprio equipamento.
+**Quem usa:** Edward, Alphonse e Alex Louis Armstrong.
+**Fonte:** fma.fandom.com/wiki/Alchemy
+
+## OFI-VIA-quimera-e-sintese — Síntese e Estudos de Quimera
+`sistema: alquimia · cultura: Oficinas da Troca (Fullmetal Alchemist) · raridade: rara · coleção: OFICINAS_VIAS`
+**Resumo:** Pesquisa proibições de mistura biológica buscando resistência e sentidos aguçados.
+**Limite:** Carrega custo ético e risco extremo de instabilidade sem preparo longo.
+**Quem usa:** Pesquisadores renegados e antigos experimentos.
+**Fonte:** fma.fandom.com/wiki/Chimera
+
+## ATO-VIA-telepatia-e-mente — Telepatia e Controle Mental
+`sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · raridade: rara · coleção: DESPERTOS_VIAS`
+**Resumo:** Lê emoções, troca mensagens silenciosas e ergue barreiras psíquicas para proteger aliados.
+**Limite:** Esgota a mente depressa; vontade férrea e capacetes isolantes bloqueiam o contato.
+**Quem usa:** Charles Xavier, Jean Grey, Emma Frost e Psylocke.
+**Fonte:** x-men.fandom.com/wiki/Telepathy
+
+## ATO-VIA-controle-climatico — Controle Climático e Ventos
+`sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · raridade: rara · coleção: DESPERTOS_VIAS`
+**Resumo:** Altera correntes de ar, neblina, chuva e descargas elétricas em céu aberto.
+**Limite:** Perde escala em ambientes fechados e cobra fôlego real sob tempestade pesada.
+**Quem usa:** Tempestade e navegadores raros.
+**Fonte:** x-men.fandom.com/wiki/Weather_Manipulation
+
+## ATO-VIA-magnetismo-e-metal — Magnetismo e Moldagem de Ferro
+`sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · raridade: rara · coleção: DESPERTOS_VIAS`
+**Resumo:** Desvia lâminas, ergue pontes metálicas e gera campos magnéticos protetores.
+**Limite:** Totalmente inútil contra madeira, pedra, osso ou cordas vegetais puras.
+**Quem usa:** Magneto e Polaris.
+**Fonte:** x-men.fandom.com/wiki/Magnetism_Manipulation
+
+## ATO-VIA-regeneracao-e-garras — Regeneração e Sentidos Ferais
+`sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · raridade: incomum · coleção: DESPERTOS_VIAS`
+**Resumo:** Fecha cortes depressa, resiste a venenos leves e aguça olfato e audição em campo.
+**Limite:** Dor física real permanece; afogamento prolongado e fogo contínuo vencem a cura.
+**Quem usa:** Logan (Wolverine) e Dentes de Sabre.
+**Fonte:** x-men.fandom.com/wiki/Healing_Factor
+
+## ATO-VIA-energia-cinetica-e-otica — Energia Cinética e Óptica
+`sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · raridade: incomum · coleção: DESPERTOS_VIAS`
+**Resumo:** Converte foco interno em rajadas diretas, faíscas luminosas ou carga de impacto.
+**Limite:** Exige contenção disciplinada e equipamento protetor como visores de quartzo.
+**Quem usa:** Ciclope, Havok, Gambit, Jubileu e Dazzler.
+**Fonte:** x-men.fandom.com/wiki/Optic_Blasts
+
+## ATO-VIA-fases-e-teleporte — Fases, Forma e Teleporte
+`sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · raridade: incomum · coleção: DESPERTOS_VIAS`
+**Resumo:** Atravessa paredes, salta em nuvem de enxofre ou altera feições físicas rapidamente.
+**Limite:** Precisa prender fôlego em fase; salto cego arrisca choque contra obstáculo sólido.
+**Quem usa:** Kitty Pryde, Noturno, Mística e Magia.
+**Fonte:** x-men.fandom.com/wiki/Teleportation
+
+## DET-VIA-deducao-e-forense — Dedução e Perícia de Docas
+`sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · raridade: comum · coleção: DETETIVES_VIAS`
+**Resumo:** Lê vestígios de lama, tinta, pólvora e mentira para prever movimentos antes da briga.
+**Limite:** Exige tempo de observação e pistas reais; falha diante de puro improviso caótico.
+**Quem usa:** Batman, Barbara Gordon, Tim Drake e Questão.
+**Fonte:** dc.fandom.com/wiki/Batman_(Bruce_Wayne)
+
+## DET-VIA-acrobacia-e-sombras — Acrobacia e Sombras Urbanas
+`sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · raridade: comum · coleção: DETETIVES_VIAS`
+**Resumo:** Escala gárgulas, usa ganchos e desaparece entre becos estreitos sem fazer barulho.
+**Limite:** Depende de pontos firmes de apoio e fôlego humano real.
+**Quem usa:** Dick Grayson, Damian Wayne, Caçadora e Jason Todd.
+**Fonte:** dc.fandom.com/wiki/Nightwing
+
+## DET-VIA-arqueria-de-precisao — Arqueria Tática e Cabos
+`sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · raridade: incomum · coleção: DETETIVES_VIAS`
+**Resumo:** Dispara flechas variadas de fumaça, corda, rede ou atordoamento em longa distância.
+**Limite:** Aljava limitada e precisão prejudicada por ventania lateral forte.
+**Quem usa:** Arqueiro Verde, Caçadora e vigias de Star City.
+**Fonte:** dc.fandom.com/wiki/Green_Arrow
+
+## DET-VIA-ocultismo-de-beco — Ocultismo de Beco e Talismãs
+`sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · raridade: rara · coleção: DETETIVES_VIAS`
+**Resumo:** Usa giz, sal, velas de cera e contratos antigos para conter maldições e banir assombrações.
+**Limite:** Sempre cobra conta pesada em sorte, favor, memória ou perigo para aliados próximos.
+**Quem usa:** John Constantine, Zatanna Zatara e Jasão Blood.
+**Fonte:** dc.fandom.com/wiki/John_Constantine
+
+## DET-VIA-quimica-do-medo — Química Tática e Toxinas
+`sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · raridade: incomum · coleção: DETETIVES_VIAS`
+**Resumo:** Formula gases de fumaça, antídotos rápidos, compostos frios e toxinas do medo.
+**Limite:** Exige laboratório bem ventilado, frascos contados e máscara protetora.
+**Quem usa:** Espantalho, Hera Venenosa, Senhor Frio e Batman.
+**Fonte:** dc.fandom.com/wiki/Utility_Belt
+
+## DET-VIA-estrategia-de-cartel — Estratégia de Cartel e Contingência
+`sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · raridade: incomum · coleção: DETETIVES_VIAS`
+**Resumo:** Prepara emboscadas urbanas, redes de informantes e planos sob medida para rivais específicos.
+**Limite:** Sem informação prévia perde vantagem contra inimigo novo desconhecido.
+**Quem usa:** Bane, Ra's al Ghul, Duas-Caras e Charada.
+**Fonte:** dc.fandom.com/wiki/Bane

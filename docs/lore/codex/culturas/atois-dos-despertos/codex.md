@@ -102,6 +102,13 @@ Veteranos da Grand Line e líderes despertos do Novo Mundo:
 | Charles Xavier | Especialista/Professor | Fator Mutante (est. 5, mente) | SS | Novo Mundo | Fundou um refúgio para jovens despertos. |
 | Magneto | Capitão/Estrategista | Fator Mutante (est. 5, metal) | SSS | Novo Mundo | Domina o metal; quer os despertos acima de todos. |
 
+## Síntese cultural, costumes e zonas — Atóis dos Despertos
+Entre atóis de areia clara, recifes magnéticos e ilhas-refúgio escondidas na neblina do East Blue, da Grand Line e do Novo Mundo, os Atóis dos Despertos reúnem povos marcados pelo Gene-X: famílias que aprenderam a conviver com dons biológicos raros, escolas que acolhem jovens assustados na adolescência e fortificações costeiras erguidas contra caçadores oficiais.
+
+As roupas misturam disciplina prática e identidade de abrigo: uniformes leves azul-amarelos na escola de refúgio, sobretudos escuros e capacetes metálicos nos seguidores do ferro, tecidos naturais de fibra viva em Krakoa, roupas remendadas secas nos túneis úmidos dos Morlocks, alfaiataria sóbria de veludo nos salões do Clube do Inferno e casacos grossos de lã no posto frio do norte. À mesa servem peixe grelhado com limão, sopa quente de algas, pão integral escuro, frutas tropicais do atol vivo e chá verde fresco de folha larga.
+
+As sete subculturas abrigam a Escola de Westchester no refúgio alto, a Irmandade de Magneto, o Atol Vivo de Krakoa, a Comunidade Morlock dos cais baixos, o Reino Caído de Genosha, a patrulha fria do norte e o Salão do Clube do Inferno, vigiando três zonas perigosas: a Cratera de Genosha, a Zona das Sentinelas de Ferro e a Caldeira da Terra Selvagem. Na regra do mundo, toda habilidade nasce exclusivamente do sistema `fator_mutante` — traço biológico herdado, enraizado apenas nas ilhas e linhagens deste oceano.
+
 ## Fontes
 Textos em paráfrase própria, baseados nas páginas oficiais da X-Men Wiki e Marvel Database:
 - X-Men Wiki — [Mutants](https://x-men.fandom.com/wiki/Mutants)

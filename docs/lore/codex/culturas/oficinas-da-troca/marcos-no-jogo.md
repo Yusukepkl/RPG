@@ -95,3 +95,67 @@
 [mestre] **Lucrar 3:** O mapa tem ouro em três lugares. O bando volta para conferir, e agora são dois.
 [mestre] **Assistir 2:** Um remo, dois remos. Param de medir quando o remo gruda.
 <!-- dados: {"_col":"CULTURE_MILESTONES","_ord":53,"key":"9-6","culture":9,"n":6,"title":"A pedra que cresce","region":"Inferno","figures":["CAN-VAN-HOHENHEIM","CAN-EDWARD-ELRIC","CAN-SCAR"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["fora:CAN-VAN-HOHENHEIM"]],"melhor":["§Fim melhor 1",["paz"]],"pior":["§Fim pior 1",["shock:ataque:9","ferido:CAN-EDWARD-ELRIC"]],"ajudar":["Fincar os marcos em volta da pedra","Ela cresce na direção de quem se mexe","ferida","§Ajudar 4"],"atrapalhar":["Quebrar um pedaço da pedra e levar","Ela continua crescendo na mala","casco","§Atrapalhar 4","paga"],"lucrar":["Marcar no mapa os veios que apareceram","O veio de hoje é outro amanhã","§Lucrar 3"],"assistir":["Medir o crescimento com um remo","§Assistir 2"]}} -->
+
+## OFI-MAR-01 — A Feira de Molas em Rush Valley
+`cultura: Oficinas da Troca (Fullmetal Alchemist) · região: West Blue · figuras: OFI-ORG-02, OFI-ORG-05 · coleção: OFICINAS_MARCOS`
+[mestre] **Boato:** Dizem que jovens mecânicos em {ilha} apostaram um barril de óleo em quem ajusta uma junta mais rápido.
+[mestre] **Sinal:** Mesas cheias de peças brilham no sol de {ilha}; {1} aperta o parafuso final enquanto {2} confere o cronômetro.
+[mestre] **Fim padrão 1:** Os aprendizes dividem o prêmio em {ilha} e comemoram com leite gelado e torta.
+[mestre] **Fim melhor 1:** {1} descobre um defeito sério numa peça de bordo em {ilha}, salvando viagens futuras.
+[mestre] **Fim pior 1:** Uma chave voa no aperto apressado em {ilha}, atrasando os pedidos da semana.
+[mestre] **Ajudar 1:** Emprestar braço firme para alinhar as placas na bancada
+[mestre] **Ajudar 4:** A graxa suja as mangas mas rende ótima troca de manutenção.
+[mestre] **Atrapalhar 1:** Trocar o óleo fino por gordura grossa por brincadeira
+[mestre] **Atrapalhar 4:** A junta trava na frente da fila e azeda o humor da feira.
+[mestre] **Lucrar 1:** Vender molas reservas trazidas de outro porto
+[mestre] **Lucrar 3:** O lucro fecha rápido com muitos pedidos novos.
+[mestre] **Assistir 1:** Acompanhar encostado na cerca de madeira
+[mestre] **Assistir 2:** Dá para ver cedo quem confia no próprio ofício sem pressa.
+
+## OFI-MAR-02 — A Água Limpa nas Ruínas Secas
+`cultura: Oficinas da Troca (Fullmetal Alchemist) · região: South Blue · figuras: OFI-CAN-marco-tim, OFI-ORG-14 · coleção: OFICINAS_MARCOS`
+[mestre] **Boato:** Viajantes avisam que o principal poço de {ilha} entupiu após vento forte cobrir a pedra.
+[mestre] **Sinal:** Famílias trazem baldes vazios até a praça de {ilha}; {1} mede a umidade da parede enquanto {2} amarra corda grossa.
+[mestre] **Fim padrão 1:** A comunidade reabre metade da vazão em {ilha} antes da tarde esquentar.
+[mestre] **Fim melhor 1:** {1} repara a cisterna antiga inteira em {ilha}, garantindo reserva para meses.
+[mestre] **Fim pior 1:** O barro cede de novo em {ilha}, obrigando racionamento duro entre casas.
+[mestre] **Ajudar 1:** Ajudar a puxar baldes de areia até limpar o fundo
+[mestre] **Ajudar 4:** O sol queima os ombros mas todos agradecem o alívio fresco.
+[mestre] **Atrapalhar 1:** Cobrar passagem para quem tenta usar a bomba manual
+[mestre] **Atrapalhar 4:** Os anciões expulsam o abuso fechando o mercado.
+[mestre] **Lucrar 1:** Vender barris de água doce com margem alta
+[mestre] **Lucrar 3:** As moedas entram depressa sob olhares cansados.
+[mestre] **Assistir 1:** Esperar na sombra baixa do muro restaurado
+[mestre] **Assistir 2:** Mostra claramente como a vila se sustenta unida.
+
+## OFI-MAR-03 — O Vapor Vermelho em Briggs
+`cultura: Oficinas da Troca (Fullmetal Alchemist) · região: North Blue · figuras: OFI-CAN-olivier-mira-armstrong, OFI-ORG-20 · coleção: OFICINAS_MARCOS`
+[mestre] **Boato:** Mineiros relatam que uma caldeira apitou alto dentro da galeria de {ilha} obrigando recuo curto.
+[mestre] **Sinal:** Nuvens quentes sobem brancas sob o frio em {ilha}; {1} analisa os tubos em silêncio enquanto {2} fecha a válvula lateral.
+[mestre] **Fim padrão 1:** As equipes trocam o tubo gasto em {ilha} retomando trabalho no turno seguinte.
+[mestre] **Fim melhor 1:** {1} expõe o corte proposital na válvula em {ilha}, protegendo a mina inteira.
+[mestre] **Fim pior 1:** O vapor toma um corredor em {ilha}, parando embarques por semanas.
+[mestre] **Ajudar 1:** Segurar as chapas de vedação enquanto o ajuste fecha
+[mestre] **Ajudar 4:** O calor cansa o rosto mas a confiança da muralha cresce.
+[mestre] **Atrapalhar 1:** Mexer na alavanca principal sem esperar aviso
+[mestre] **Atrapalhar 4:** O apito estridente para o turno e gera bronca severa.
+[mestre] **Lucrar 1:** Vender óleo de frio sobrando para as máquinas paradas
+[mestre] **Lucrar 3:** O negócio fecha bem sem perder tempo.
+[mestre] **Assistir 1:** Aguardar fora da linha segura de madeira
+[mestre] **Assistir 2:** Fica claro que ninguém sobrevive ali sem respeito à disciplina.
+
+## OFI-MAR-04 — O Diário Perdido no Laboratório
+`cultura: Oficinas da Troca (Fullmetal Alchemist) · região: West Blue · figuras: OFI-CAN-ling-yao, OFI-ORG-26 · coleção: OFICINAS_MARCOS`
+[mestre] **Boato:** Corretores falam baixo sobre um caderno velho esquecido nos fundos lacrados de {ilha}.
+[mestre] **Sinal:** Lanternas piscam fracas na porta escura de {ilha}; {1} escuta passos distantes enquanto {2} testa o ferrolho.
+[mestre] **Fim padrão 1:** Os investigadores retiram apenas mapas parciais de {ilha} antes da ronda chegar.
+[mestre] **Fim melhor 1:** {1} salva as notas verdadeiras em {ilha} evitando que caiam em mãos erradas.
+[mestre] **Fim pior 1:** A poeira fecha a passagem em {ilha}, escondendo tudo sob escombros.
+[mestre] **Ajudar 1:** Escorar a porta metálica mantendo rota clara de saída
+[mestre] **Ajudar 4:** Os ombros doem mas todos escapam em silêncio.
+[mestre] **Atrapalhar 1:** Forçar o cadeado fazendo barulho alto no corredor
+[mestre] **Atrapalhar 4:** A guarda chega rápido forçando recuo sem nada.
+[mestre] **Lucrar 1:** Negociar silêncio com curiosos fora do muro
+[mestre] **Lucrar 3:** A bolsa enche mas o perigo só aumenta adiante.
+[mestre] **Assistir 1:** Ficar atento junto à escada externa
+[mestre] **Assistir 2:** Dá para sentir quanto segredo velho ainda pesa debaixo de Central.

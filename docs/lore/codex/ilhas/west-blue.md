@@ -3095,6 +3095,10 @@ Códex: `LOC-011`, `MYS-003`, `ITEM-005`
 **Marca visível:** Gárgulas de pedra lascada ainda escorrem água preta sobre os becos estreitos perto do porto.
 **Discordância:** Uns dizem que as gárgulas foram esculpidas para espantar ladrões; outros juram que eram só vaidade de famílias ricas.
 **Ditado local:** "Na Gárgula, olha o telhado antes de contar o troco."
+**Subcultura:** Docas de Neblina de Gotham
+**Clima:** Chuva fina persistente com rajadas úmidas batendo em estátuas de pedra cinza
+**Vizinhos e rotas:** Acesso principal às docas de Gotham e aos mercados vigiados pelos cartéis
+**Rivalidades:** Inspetores honestos tentam impedir propina noturna perto dos guindastes
 
 ## atlas-ilha-do-gasometro — Ilha do Gasômetro
 `mar: West Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3124,6 +3128,10 @@ Códex: `LOC-011`, `MYS-003`, `ITEM-005`
 **Marca visível:** Os tanques enferrujados do cais leste ainda conservam manchas arco-íris na linha da maré.
 **Discordância:** A guarda diz que o ar pesado vem só das fábricas; velhos pescadores juram que algo vaza debaixo da rocha desde antes das chaminés.
 **Ditado local:** "Cheiro doce perto do cais é sinal de correr, não de respirar."
+**Subcultura:** Cartéis de Ferro e Armazéns
+**Clima:** Ar pesado de carvão e névoa amarelada cobrindo tanques redondos de ferro
+**Vizinhos e rotas:** Terminal industrial do West Blue ligando fábricas antigas ao porto de Gotham
+**Rivalidades:** Gangues locais disputam turnos de vigia e controle das caldeiras
 
 ## atlas-porto-das-tiras-de-papel — Porto das Tiras de Papel
 `mar: West Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3153,6 +3161,10 @@ Códex: `LOC-011`, `MYS-003`, `ITEM-005`
 **Marca visível:** Os batentes de pedra das vielas mais antigas têm camadas sobrepostas de cola seca de gerações de tiras.
 **Discordância:** Os pescadores reclamam que o toque de recolher espanta comércio; as noviças lembram que sem ele ninguém dormiria inteiro.
 **Ditado local:** "Tira inteira na porta, sono inteiro na rede."
+**Subcultura:** Mosteiro Costeiro de Tókio
+**Clima:** Garoa morna no fim de tarde, ruas úmidas e céu cinza-claro quase constante
+**Vizinhos e rotas:** Meia travessia do Porto de Cobre até o Cais do Boneco de Pedra
+**Rivalidades:** Rixas silenciosas entre mercadores barulhentos e sacerdotisas que exigem silêncio
 
 ## atlas-cais-do-boneco-de-pedra — Cais do Boneco de Pedra
 `mar: West Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3182,6 +3194,10 @@ Códex: `LOC-011`, `MYS-003`, `ITEM-005`
 **Marca visível:** Dezenas de bonecos de pedra gastos pela maresia ainda vigiam as escadas das casas de banho.
 **Discordância:** Uns acreditam que os bonecos guardam o porto; os artesãos mais novos dizem que servem mesmo é para segurar o barranco.
 **Ditado local:** "Pedra bem talhada aguenta mais que promessa de capitão."
+**Subcultura:** Mosteiro Costeiro de Tókio
+**Clima:** Vento constante limpando os telhados de ardósia entre pancadas rápidas de chuva
+**Vizinhos e rotas:** Rota costeira ligada ao Porto das Tiras de Papel e à Ilha da Arena Branca
+**Rivalidades:** Moradores temem que o crescimento das docas atraia mais maldições do que a guarda aguenta
 
 ## atlas-ilha-da-arena-branca — Ilha da Arena Branca
 `mar: West Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3211,6 +3227,10 @@ Códex: `LOC-011`, `MYS-003`, `ITEM-005`
 **Marca visível:** A linha vermelha gravada no chão em frente ao portão marca onde termina a rua e começa a paz da arena.
 **Discordância:** Os moradores discutem se a neutralidade salvou a ilha ou transformou o porto inteiro num balcão de apostas.
 **Ditado local:** "Fora do ringue, guarda a lâmina ou perde o barco."
+**Subcultura:** Torre Celestial e Arenas Brancas
+**Clima:** Céu claro seco e calor ameno quase todo o ano
+**Vizinhos e rotas:** Ponto movimentado do West Blue conectado a Yorknew e às linhas de aposta
+**Rivalidades:** Lutadores veteranos disputam discípulos promissores e bolsa de patrocínio
 
 ## atlas-porto-da-cruz-de-sal — Porto da Cruz de Sal
 `mar: West Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3240,6 +3260,10 @@ Códex: `LOC-011`, `MYS-003`, `ITEM-005`
 **Marca visível:** A cruz de madeira branca fincada no quebra-mar ainda recebe fitas de quem saiu curado da clínica.
 **Discordância:** Os mercadores dizem que sem eles faltaria remédio importado; a fila na calçada jura que eles só lucram com a doença.
 **Ditado local:** "Na Cruz de Sal, quem adoece paga duas vezes."
+**Subcultura:** Associação e Exames de Caçadores
+**Clima:** Brisa salgada firme formando crosta branca nos mourões e lonas
+**Vizinhos e rotas:** Porto comercial do West Blue frequentado por caçadores de contrato e corretores
+**Rivalidades:** Atrito discreto entre patrulha local e negociantes de leilão clandestino
 
 ## atlas-ilha-das-duas-torres — Ilha das Duas Torres
 `mar: West Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3269,6 +3293,10 @@ Códex: `LOC-011`, `MYS-003`, `ITEM-005`
 **Marca visível:** Os pilares quebrados da ponte antiga ainda aparecem no meio do canal principal na maré baixa.
 **Discordância:** Os nobres contam que as torres trouxeram ordem; os barqueiros juram que só trouxeram decreto e imposto.
 **Ditado local:** "Quem não tem grimório rema embaixo da ponte."
+**Subcultura:** Reino do Trevo e Torres Altas
+**Clima:** Brisa úmida e céu aberto entre duas torres altas de pedra clara
+**Vizinhos e rotas:** Ponto comercial no West Blue ligado à Escarpa das Três Bibliotecas
+**Rivalidades:** Tensão constante entre moradores sem magia e fiscais cobrando pedágio de torre
 
 ## atlas-ilha-da-ancora-partida — Ilha da Âncora Partida
 `mar: West Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3514,3 +3542,209 @@ Códex: `LOC-011`, `MYS-003`, `ITEM-005`
 **História:** Crônica viva ligada a Piltover em West Blue: circula entre tavernas e mosteiros como aviso antes de grandes travessias.
 **Aparência:** Mural, pedra entalhada ou roda de pedra típica de Piltover, marcada por fitas e desgaste do vento de West Blue.
 **Fonte:** lor/set9/09PZ044
+
+**Subcultura:** Vilas e Estaleiros do East Blue
+**Clima:** Neblina fina de manhã, chuva intermitente e vento salgado nas docas de pedra
+**Vizinhos e rotas:** Caminho comum de fuga entre o Porto de Cobre e os canais do West Blue
+**Rivalidades:** Velhos corsários disputam ancoradouros protegidos contra patrulhas corruptas do oeste
+
+
+## CON-ILH-mosteiro-do-veu-branco — Mosteiro do Véu Branco (Terraço Alto)
+`mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · subcultura: Mosteiro Costeiro de Tókio · tier: B–A · tipo: ilha · coleção: CONVENTOS_ILHAS`
+**Autoridade:** Reitoria escolar e professores de campo
+**Economia:** Talismãs, papel ritual, exorcismos pagos e formação de aprendizes
+**Conflito atual:** Falta de gente para atender todos os portos deixa alunos jovens encarando riscos grandes.
+**História:** Construções tradicionais de madeira clara escondidas entre pinheiros acima de um cais protegido por portões.
+**Clima e vizinhos:** Clima fresco úmido com neblina fina de manhã; acesso rápido ao Porto das Tiras de Papel.
+**Rivalidades:** Divergências recorrentes com o Alto Conselho e competição esportiva com a escola irmã.
+**Fonte:** jujutsu-kaisen.fandom.com/wiki/Tokyo_Jujutsu_High
+
+## CON-ILH-capela-das-escadas-de-ferro — Capela das Escadas de Ferro
+`mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · subcultura: Convento da Irmandade de Quioto · tier: B · tipo: ilha · coleção: CONVENTOS_ILHAS`
+**Autoridade:** Conselho tradicional e mestras da irmandade
+**Economia:** Sinos de bronze, incensos secos e escolta cerimonial
+**Conflito atual:** Conservadores resistem a reformas enquanto maldições menores testam os portões velhos.
+**História:** Longa escadaria cinza cercada por lanternas simples subindo até pátios silenciosos de telha escura.
+**Clima e vizinhos:** Outono frio ventoso quase todo o ano; ligada às docas do West Blue por balsa pequena.
+**Rivalidades:** Orgulho antigo contra os modos soltos da escola rival.
+**Fonte:** jujutsu-kaisen.fandom.com/wiki/Kyoto_Jujutsu_High
+
+## CON-ILH-porto-de-shibuya-velha — Porto de Shibuya Velha (Bairro Fechado)
+`mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · subcultura: Mosteiro Costeiro de Tókio · tier: A · tipo: ilha · coleção: CONVENTOS_ILHAS`
+**Autoridade:** Patrulhas provisórias e agentes de contenção
+**Economia:** Quase nenhum comércio aberto; pequenos abrigos civis nos subúrbios
+**Conflito atual:** O bairro ainda teme sair à noite após o trauma recente perto da antiga estação.
+**História:** Galpões escuros, vielas estreitas cheias de cartazes molhados e cordões isolando a praça central.
+**Clima e vizinhos:** Chuva fina frequente e luzes amareladas piscando sob céu nublado.
+**Rivalidades:** Tensão aberta entre moradores cansados de bloqueio e guardas tentando evitar novos surtos.
+**Fonte:** jujutsu-kaisen.fandom.com/wiki/Shibuya
+
+## CON-ILH-santuario-de-kamo — Santuário de Kamo (Claustro Carmesim)
+`mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · subcultura: Casa Kamo do Sangue Antigo · tier: B–A · tipo: ilha · coleção: CONVENTOS_ILHAS`
+**Autoridade:** Anciões da casa e conselheiros religiosos
+**Economia:** Tecidos vermelhos, tintas rituais e registros de linhagem
+**Conflito atual:** Disputas sucessórias dividem velhos e jovens sobre o futuro da família.
+**História:** Muros brancos com detalhes vermelhos escuros em volta de pátio limpo e silencioso.
+**Clima e vizinhos:** Tempo úmido moderado e noites quietas sem trânsito de barcos.
+**Rivalidades:** Rivalidade histórica com as demais grandes casas do códex.
+**Fonte:** jujutsu-kaisen.fandom.com/wiki/Kamo_Clan
+
+## GRI-ILH-fortaleza-do-diamante — Fortaleza do Diamante (Minas de Cristal)
+`mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · subcultura: Fortalezas e Minas do Diamante · tier: B–A · tipo: ilha · coleção: GRIMORIOS_ILHAS`
+**Autoridade:** Generais brilhantes e engenheiros
+**Economia:** Gemas de mana, ferro refinado e ferramentas de mina
+**Conflito atual:** Exploração pesada das minas gera revoltas silenciosas e deserções.
+**História:** Muralhas angulares de pedra escura sobre barrancos cheios de trilhos e cristais brilhantes.
+**Clima e vizinhos:** Frio seco ventoso quase o ano inteiro com poeira mineral nas estradas.
+**Rivalidades:** Atrito recorrente com mercadores do Trevo e fuga de jovens soldados.
+**Fonte:** blackclover.fandom.com/wiki/Diamond_Kingdom
+
+## GRI-ILH-porto-das-flores-mana — Porto das Flores de Mana
+`mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · subcultura: Aldeias de Campo e Sem Magia · tier: C–B · tipo: ilha · coleção: GRIMORIOS_ILHAS`
+**Autoridade:** Guilda de floricultores e médicos
+**Economia:** Essências florais, livros usados e remédios naturais
+**Conflito atual:** Cobradores tentam elevar taxa sobre flores raras vendidas para boticas.
+**História:** Cais colorido cheio de caixas de flores claras, tendas simples e pontes de madeira.
+**Clima e vizinhos:** Sol ameno com vento doce vindo dos jardins altos.
+**Rivalidades:** Rixa comercial leve com leiloeiros da capital.
+**Fonte:** adaptacao/reinos-de-grimorios
+
+## CAC-ILH-torre-celestial-arena — Torre Celestial (Cais das Lutas)
+`mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · subcultura: Torre Celestial e Arenas Brancas · tier: C–SS · tipo: ilha · coleção: CACADORES_ILHAS`
+**Autoridade:** Conselho da arena e donos de andar
+**Economia:** Apostas legais, escolas de luta, hospedagem e comércio
+**Conflito atual:** Novatos sem Nen sofrem quedas graves ao desafiar veteranos cedo demais.
+**História:** Torre alta esbelta de pedra clara dominando quarteirões cheios de bandeiras e barracas.
+**Clima e vizinhos:** Sol firme quase o ano inteiro com tardes ventosas.
+**Rivalidades:** Competição feroz por fama entre promotores de luta.
+**Fonte:** hunterxhunter.fandom.com/wiki/Heavens_Arena
+
+## CAC-ILH-yorknew-leilao-velho — Yorknew (Porto dos Leilões)
+`mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · subcultura: Associação e Exames de Caçadores · tier: B–SS · tipo: ilha · coleção: CACADORES_ILHAS`
+**Autoridade:** Guildas de leilão em disputa velada com famílias antigas
+**Economia:** Relíquias, joias, mapas raros, armas e finanças
+**Conflito atual:** O submundo disputa a segurança do grande leilão anual em plena luz do dia.
+**História:** Cais imponente de pedra escura, salões iluminados e becos fundos cheios de cofres.
+**Clima e vizinhos:** Chuva leve frequente no outono misturada à fumaça das chaminés.
+**Rivalidades:** Inimizade aberta entre máfia local e os ladrões da Cidade Meteoro.
+**Fonte:** hunterxhunter.fandom.com/wiki/Yorknew_City
+
+## CAC-ILH-cidade-meteoro-sucata — Cidade Meteoro (Ilha de Sucata)
+`mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · subcultura: Becos e Trupe da Cidade Meteoro · tier: A–SS · tipo: ilha · coleção: CACADORES_ILHAS`
+**Autoridade:** Anciões invisíveis e bandos locais organizados
+**Economia:** Sucata metálica, peças raras e refúgio discreto
+**Conflito atual:** Nenhum império consegue fiscalizar os becos onde nada é registrado.
+**História:** Montanhas de ferro velho e casas improvisadas erguidas sob céu cinzento seco.
+**Clima e vizinhos:** Ar poeirento e vento quente carregando cheiro metálico.
+**Rivalidades:** Rancor secular contra quem tenta explorar ou invadir o bairro.
+**Fonte:** hunterxhunter.fandom.com/wiki/Meteor_City
+
+## OFI-ILH-central-cais-do-comando — Central (Cais do Comando)
+`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · subcultura: Central e Quartéis de Amestris · tier: A–SS · tipo: ilha · coleção: OFICINAS_ILHAS`
+**Autoridade:** Comando militar e conselho civil
+**Economia:** Ferrovias, armas, relógios, livros técnicos e finanças
+**Conflito atual:** Tensão silenciosa entre oficiais reformistas e antigos guardas de gabinete.
+**História:** Grandes avenidas de pedra clara, prédios quadrados, cais alinhado e estação central de trem.
+**Clima e vizinhos:** Quatro estações nítidas com chuvas leves no outono.
+**Rivalidades:** Desconfiança mútua com as tropas duras de Briggs e os exilados de Ishval.
+**Fonte:** fma.fandom.com/wiki/Central_City
+
+## OFI-ILH-rush-valley-oficinas — Rush Valley (Oficinas)
+`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · subcultura: Oficinas de Próteses de Rush Valley · tier: D–A · tipo: ilha · coleção: OFICINAS_ILHAS`
+**Autoridade:** Guilda de mecânicos e comerciantes locais
+**Economia:** Próteses de latão, molas finas, óleo e ferramentas
+**Conflito atual:** Concorrência intensa entre oficinas às vezes gera furtos de projeto.
+**História:** Encostas íngremes cheias de placas metálicas, torres de vento e vitrines cheias de engrenagens.
+**Clima e vizinhos:** Dias claros mornos com brisa seca vindo do vale.
+**Rivalidades:** Rivalidade bem-humorada entre mestres antigos e jovens inventores.
+**Fonte:** fma.fandom.com/wiki/Rush_Valley
+
+## OFI-ILH-resemble-vila-do-ferro — Resemble (Vila do Ferro)
+`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · subcultura: Vilas e Campos de Resemble · tier: E–C · tipo: ilha · coleção: OFICINAS_ILHAS`
+**Autoridade:** Conselho rural de fazendeiros e mecânicos
+**Economia:** Lã, leite fresco, grãos e consertos leves
+**Conflito atual:** Jovens partem em busca de estudo deixando idosos cuidando dos campos.
+**História:** Colinas verdes tranquilas, moinhos girando devagar e casas de madeira clara.
+**Clima e vizinhos:** Verões quentes suaves e chuvas calmas de primavera.
+**Rivalidades:** Sem rixas fortes; acolhida aberta a quem chega em paz.
+**Fonte:** fma.fandom.com/wiki/Resembool
+
+## OFI-ILH-ilha-de-yock-treino — Ilha de Yock (Campo de Treino)
+`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · subcultura: Vilas e Campos de Resemble · tier: D–B · tipo: ilha · coleção: OFICINAS_ILHAS`
+**Autoridade:** Desabitada; visitada apenas por instrutores austeros
+**Economia:** Quase nenhuma; pesca simples e coleta de lenha
+**Conflito atual:** Serve para ensinar humildade prática sem confortos urbanos.
+**História:** Pequena ilha boscosa com rio limpo e acampamento rústico de pedra.
+**Clima e vizinhos:** Brisa fresca diurna e noites frias sob céu aberto.
+**Rivalidades:** Respeitada pelos aprendizes como prova real de sobrevivência.
+**Fonte:** fma.fandom.com/wiki/Yock_Island
+
+## OFI-ILH-laboratorio-de-east-city — Laboratório de East City
+`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · subcultura: Central e Quartéis de Amestris · tier: B–A · tipo: ilha · coleção: OFICINAS_ILHAS`
+**Autoridade:** Oficiais pesquisadores e guarda local
+**Economia:** Arquivos técnicos, química industrial e peças de ferro
+**Conflito atual:** Desconfiança popular após boatos sobre pesquisas militares mal explicadas.
+**História:** Cais de tijolo vermelho ao lado de galpões quadrados com grandes chaminés.
+**Clima e vizinhos:** Neblina rala matinal e tardes secas de vento firme.
+**Rivalidades:** Atrito recorrente com inspetores vindos diretamente de Central.
+**Fonte:** fma.fandom.com/wiki/East_City
+
+## ATO-ILH-tuneis-morlock-cais — Túneis Morlock do Cais
+`mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · subcultura: Comunidade Morlock dos Cais Baixos · tier: D–B · tipo: ilha · coleção: DESPERTOS_ILHAS`
+**Autoridade:** Conselho simples de moradores antigos
+**Economia:** Coleta de sucata útil, ervas de sombra e consertos
+**Conflito atual:** Sobreviver sob a cidade alta evitando prisões e enchentes da maré cheia.
+**História:** Rede extensa de galerias úmidas de pedra sob trapiches antigos com passagens secas escondidas.
+**Clima e vizinhos:** Umidade fria constante com goteiras regulares.
+**Rivalidades:** Desconfiança funda contra patrulhas da superfície.
+**Fonte:** x-men.fandom.com/wiki/Morlocks
+
+## DET-ILH-gotham-porto-nevoeiro — Gotham (Porto Nevoeiro)
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · subcultura: Docas de Neblina de Gotham · tier: C–SS · tipo: ilha · coleção: DETETIVES_ILHAS`
+**Autoridade:** Prefeitura frágil e guarda dividida
+**Economia:** Banco, estaleiros pesados, gás e comércio escuro
+**Conflito atual:** Equilíbrio tenso entre cartéis, polícia honesta e vigilantes noturnos.
+**História:** Torres cinzentas de pedra molhada, pontes suspensas de ferro e lampiões acesos na bruma.
+**Clima e vizinhos:** Chuva constante fina e inverno frio úmido.
+**Rivalidades:** Atrito eterno com bandos invasores e juízes vendidos.
+**Fonte:** dc.fandom.com/wiki/Gotham_City
+
+## DET-ILH-arkham-ilha-asilo — Arkham (Ilha Asilo)
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · subcultura: Docas de Neblina de Gotham · tier: B–S · tipo: ilha · coleção: DETETIVES_ILHAS`
+**Autoridade:** Diretoria médica fechada e escolta armada
+**Economia:** Quase nenhuma; verba pública e suprimentos navais
+**Conflito atual:** Fugas ocasionais espalham pânico rápido pelas docas vizinhas.
+**História:** Ilha rochosa cinzenta com mansão gradeada de telhado alto cercada por muro úmido.
+**Clima e vizinhos:** Neblina baixa espessa e ondas frias constantes.
+**Rivalidades:** Medo declarado entre moradores comuns da costa.
+**Fonte:** dc.fandom.com/wiki/Arkham_Asylum
+
+## DET-ILH-ilha-dos-tribunais — Ilha dos Tribunais
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · subcultura: Guarda Honesta do Porto · tier: C–A · tipo: ilha · coleção: DETETIVES_ILHAS`
+**Autoridade:** Conselho de magistrados e escrivães
+**Economia:** Cartórios, advogados, arquivos e seguros navais
+**Conflito atual:** Documentos somem fácil quando testemunhas chegam perto de condenar cartéis.
+**História:** Prédios altos de colunas brancas manchadas de chuva acima de escadaria comprida.
+**Clima e vizinhos:** Outonos cinzentos e vento constante vindo da baía.
+**Rivalidades:** Disputa aberta entre promotores honestos e patronos ricos.
+**Fonte:** dc.fandom.com/wiki/Gotham_City
+
+## DET-ILH-becos-de-soho-neblina — Becos de Soho na Neblina
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · subcultura: Becos Ocultistas de Soho · tier: B–S · tipo: ilha · coleção: DETETIVES_ILHAS`
+**Autoridade:** Livreiros antigos e donos de taverna
+**Economia:** Amuletos de sal, velas rituais, livros usados e fumo
+**Conflito atual:** Pequenos acordos quebrados atraem riscos sobrenaturais para civis desavisados.
+**História:** Ruas estreitas de paralelepípedo brilhando sob chuva com placas gastas de ferro.
+**Clima e vizinhos:** Céu nublado quase todo mês e umidade penetrante.
+**Rivalidades:** Tensão calma com inspetores que não acreditam em rituais.
+**Fonte:** dc.fandom.com/wiki/John_Constantine
+
+## DET-ILH-mansao-do-morcego-penhasco — Mansão do Morcego (Penhasco)
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · subcultura: Docas de Neblina de Gotham · tier: A–SS · tipo: ilha · coleção: DETETIVES_ILHAS`
+**Autoridade:** Administração discreta de mordomo fiel
+**Economia:** Financiamento próprio de oficinas e hospitais
+**Conflito atual:** Esconder sob aparência pacata um ponto de vigília contra o crime.
+**História:** Casarão antigo de pedra escura no alto de falésia cercada por pinheiros e caverna úmida.
+**Clima e vizinhos:** Noites calmas frias e névoa cobrindo o caminho baixo.
+**Rivalidades:** Desconfiança de repórteres curiosos atrás de histórias fáceis.
+**Fonte:** dc.fandom.com/wiki/Wayne_Manor

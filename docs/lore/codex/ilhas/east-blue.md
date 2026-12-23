@@ -3087,6 +3087,10 @@ Chapéu de Palha: Marco 2 (a cidade do palhaço). Antes dele, Buggy manda na vil
 **Marca visível:** O tronco queimado da primeira laranjeira ainda fica cercado de pedras no alto do morro.
 **Discordância:** Os agricultores dizem que o cheiro doce atrai piratas demais; os jovens retrucam que sem laranja a vila nem existiria no mapa.
 **Ditado local:** "Laranja boa aguenta vento forte, mas não aguenta mão preguiçosa."
+**Subcultura:** Vilas e Estaleiros do East Blue
+**Clima:** Sol ameno com brisa salgada da tarde e chuvas rápidas no fim da estação seca
+**Vizinhos e rotas:** Três dias de escuna até Encosta de Syrup e duas luas curtas rumo a Cocoyasi
+**Rivalidades:** Disputa freguesia de pomares com vilas vizinhas e desconfia da presença do palhaço no cais
 
 ## atlas-encosta-de-syrup — Encosta de Syrup
 `mar: East Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3117,6 +3121,10 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Kuro manda pela mansã
 **Marca visível:** As duas ladeiras estreitas ainda têm sulcos fundos onde os antigos arrastavam toras de carvalho.
 **Discordância:** Parte da vila agradece a proteção da mansão; outra parte reclama que nada anda no cais sem o aceno de lá de cima.
 **Ditado local:** "Quem sobe a Encosta correndo esqueceu alguma mentira lá embaixo."
+**Subcultura:** Vilas e Estaleiros do East Blue
+**Clima:** Manhãs claras de vento manso, neblina rara e noites frescas nas encostas altas
+**Vizinhos e rotas:** Rota direta para Vila Fuschia e desvio seguro até a Ilha de Sal-Frio
+**Rivalidades:** Famílias mercantes antigas rivalizam com construtores de barcos menores pelas encostas baixas
 
 ## atlas-ilhota-do-casco-de-tartaruga — Ilhota do Casco de Tartaruga
 `mar: East Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3146,6 +3154,10 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Kuro manda pela mansã
 **Marca visível:** A rachadura funda no centro do pátio de pedra continua lá, usada como linha de partida nos treinos.
 **Discordância:** Os moradores brigam se a ilha tem forma de casco de tartaruga de verdade ou se o nome veio da teimosia de quem mora nela.
 **Ditado local:** "Pedra pequena não faz barulho, mas derruba gigante distraído."
+**Subcultura:** Escola da Tartaruga e Ilhas de Praia
+**Clima:** Sol forte quase o ano inteiro com brisa mansa de mar morno
+**Vizinhos e rotas:** Ponto alegre no East Blue ligado à Ilha Kame e ao Porto do Sino Dourado
+**Rivalidades:** Discípulos novos apostam corridas contra alunos da Escola da Garça
 
 ## atlas-porto-do-sino-dourado — Porto do Sino Dourado
 `mar: East Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3175,6 +3187,10 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Kuro manda pela mansã
 **Marca visível:** Dois amassados largos na borda do gongo de bronze lembram a noite em que tentaram derrubá-lo.
 **Discordância:** Alguns juram que o sino já foi banhado a ouro de verdade; os ferreiros riem e dizem que é bronze bem polido.
 **Ditado local:** "Quando o sino bate, até o mar para para olhar."
+**Subcultura:** Escola da Garça e Cumes Secos
+**Clima:** Brisa fresca seca sacudindo flâmulas sobre degraus de pedra clara
+**Vizinhos e rotas:** Porto animado do East Blue frequente em rotas para o torneio
+**Rivalidades:** Atrito bem-marcado entre mestres formais e pescadores sem etiqueta
 
 ## atlas-atol-da-mare-rasa — Atol da Maré Rasa
 `mar: East Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3204,6 +3220,10 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Kuro manda pela mansã
 **Marca visível:** As estacas tortas do primeiro cais pintado de azul desbotado ainda seguram redes na maré baixa.
 **Discordância:** Os velhos querem manter o atol fora de qualquer mapa comercial; os mais novos acham que esconder demais só aumenta a desconfiança.
 **Ditado local:** "Maré rasa afunda quem vem com peso demais no coração."
+**Subcultura:** Escola de Refúgio do Alto
+**Clima:** Brisa morna de verão com águas rasas claras refletindo céu limpo
+**Vizinhos e rotas:** Abrigo discreto do East Blue procurado por jovens fugindo de boatos
+**Rivalidades:** Fiscais locais às vezes tentam cobrar taxas extras sob suspeita infundada
 
 ## atlas-ilha-das-lanternas-molhadas — Ilha das Lanternas Molhadas
 `mar: East Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3233,6 +3253,10 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Kuro manda pela mansã
 **Marca visível:** Os ganchos de ferro gastos ao longo dos degraus de pedra ainda sustentam lanternas acesas toda noite.
 **Discordância:** Uns dizem que o cemitério no alto traz paz à ilha; outros temem que tanta despedida atraia tristeza demais ao porto.
 **Ditado local:** "Lanterna acesa na chuva vale mais que bandeira alta."
+**Subcultura:** Distritos Populares de Rukongai
+**Clima:** Chuva miúda noturna e névoa fina iluminada por papel oleado branco
+**Vizinhos e rotas:** Escala humilde do East Blue ligada ao Porto de Karakura Velha
+**Rivalidades:** Moradores reclamam do atraso de patrulhas vindas das muralhas maiores
 
 ## atlas-ilha-da-balanca-torta — Ilha da Balança Torta
 `mar: East Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3388,3 +3412,98 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Kuro manda pela mansã
 **História:** Crônica viva ligada a Águas de Sentina em East Blue: circula entre tavernas e mosteiros como aviso antes de grandes travessias.
 **Aparência:** Mural, pedra entalhada ou roda de pedra típica de Águas de Sentina, marcada por fitas e desgaste do vento de East Blue.
 **Fonte:** lor/set9/09BW022
+
+**Subcultura:** Vilas Pesqueiras da Ilha da Baleia
+**Clima:** Sol brando com brisa úmida e nuvens altas mudando rápido no fim da tarde
+**Vizinhos e rotas:** Ponto humilde de passagem do East Blue ligado aos barcos pesqueiros da Baleia
+**Rivalidades:** Fiscais de carga discutem o peso real das balanças antigas contra capitães espertos
+
+## COR-ILH-fuschia-cais-baixo — Vila Fuschia (Cais Baixo)
+`mar: East Blue · cultura: Corsários (One Piece) · subcultura: Vilas e Estaleiros do East Blue · tier: E–D · tipo: ilha · coleção: CORSARIOS_ILHAS`
+**Autoridade:** Prefeito calmo e assembleia de pescadores
+**Economia:** Peixe fresco, farinha, leite de fazenda e reparo simples de bote
+**Conflito atual:** Jovens sonhando em zarpar enfrentam o medo dos mais velhos diante de bandos errantes.
+**História:** Enseada mansa aos pés de morros verdes, famosa pelo moinho antigo e pelo balcão acolhedor da taverna de madeira.
+**Clima e vizinhos:** Clima ameno de sol claro e vento curto vindo do morro; duas luas curtas de Cocoyasi e Loguetown.
+**Rivalidades:** Rivalidade amigável com vilas vizinhas nas regatas de bote e desconfiança de navios grandes demais.
+**Fonte:** onepiece.fandom.com/wiki/Foosha_Village
+
+## COR-ILH-cocoyasi-pomares — Vila Cocoyasi (Pomares da Costa)
+`mar: East Blue · cultura: Corsários (One Piece) · subcultura: Vilas e Estaleiros do East Blue · tier: D–C · tipo: ilha · coleção: CORSARIOS_ILHAS`
+**Autoridade:** Conselho comunitário após anos de cobrança dura
+**Economia:** Tangerinas doces, sal marinho e cartas costeiras
+**Conflito atual:** A reconstrução da estrada até a baía cobra suor e ainda traz memórias ruins de cobranças antigas.
+**História:** Morros cobertos por pomares alaranjados descendo até um cais pequeno onde crianças correm descalças.
+**Clima e vizinhos:** Verão longo de cheiro cítrico e brisa úmida; rota costeira direta para Vila do Laranjal.
+**Rivalidades:** Abertura cautelosa para forasteiros depois de anos sob tirania; orgulho feroz da colheita própria.
+**Fonte:** onepiece.fandom.com/wiki/Cocoyasi_Village
+
+## COR-ILH-loguetown-praca-alta — Loguetown (Praça do Primeiro Rumo)
+`mar: East Blue · cultura: Corsários (One Piece) · subcultura: Vilas e Estaleiros do East Blue · tier: C–B · tipo: ilha · coleção: CORSARIOS_ILHAS`
+**Autoridade:** Base forte da Marinha controlando os portões da saída
+**Economia:** Suprimentos de viagem, armas comuns, cordame e mapas do Paraíso
+**Conflito atual:** Todos os capitães novatos passam aqui antes da montanha, mas a guarda fecha o cerco em dias de chuva.
+**História:** Cidade clara de pedra com grande praça aberta, torres de aviso e ruas cheias de lojas de navio.
+**Clima e vizinhos:** Céu variável com nuvens rápidas e trovões baixos no fim da estação; vizinha da porta da Grand Line.
+**Rivalidades:** Atrito eterno entre comerciantes que vivem de viajantes e oficiais rígidos que exigem inspeção.
+**Fonte:** onepiece.fandom.com/wiki/Loguetown
+
+## DOJ-ILH-distrito-rukongai-leste — Distrito de Rukongai Leste
+`mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · subcultura: Distritos Populares de Rukongai · tier: E–C · tipo: ilha · coleção: DOJOS_ILHAS`
+**Autoridade:** Anciões de bairro e vigias simples
+**Economia:** Peixe seco, madeira barata, arroz e cerâmica simples
+**Conflito atual:** Falta proteção regular contra monstros que descem da neblina.
+**História:** Casas baixas de madeira enfileiradas ao redor de canais estreitos e pontes gastas.
+**Clima e vizinhos:** Sol brando de manhã e garoas finas ao anoitecer.
+**Rivalidades:** Ressentimento quieto com a riqueza das ilhas muradas.
+**Fonte:** bleach.fandom.com/wiki/Rukongai
+
+## DOJ-ILH-porto-de-karakura-velha — Porto de Karakura Velha
+`mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · subcultura: Irmandades Fullbringers dos Portos · tier: D–B · tipo: ilha · coleção: DOJOS_ILHAS`
+**Autoridade:** Conselho mercantil e patrulha discreta
+**Economia:** Lojas de esquina, ferragens, remédios urbanos e fretes leves
+**Conflito atual:** Espíritos soltos assustam pescadores noturnos sem que o povo saiba o motivo.
+**História:** Cais antigo com sobrados inclinados, oficinas de latão e uma ponte vermelha gasta.
+**Clima e vizinhos:** Clima ameno de quatro estações bem equilibradas.
+**Rivalidades:** Tensão silenciosa entre patrulheiros oficiais e oficinas independentes.
+**Fonte:** bleach.fandom.com/wiki/Karakura_Town
+
+## CAC-ILH-ilha-da-baleia-porto — Porto da Ilha da Baleia
+`mar: East Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · subcultura: Vilas Pesqueiras da Ilha da Baleia · tier: E–C · tipo: ilha · coleção: CACADORES_ILHAS`
+**Autoridade:** Conselho de pescadores e matriarcas da vila
+**Economia:** Peixe fresco, madeira comum, mel e ervas de mata
+**Conflito atual:** Famílias temem que todo jovem parta atrás do exame e esqueça o cais.
+**História:** Enseada verde tranquila com trapiche de madeira clara e floresta alta subindo a colina.
+**Clima e vizinhos:** Estações suaves e ventos mansos propícios para pesca costeira.
+**Rivalidades:** Paz calma, mas rixa leve com cobradores de imposto de passagem.
+**Fonte:** hunterxhunter.fandom.com/wiki/Whale_Island
+
+## TKI-ILH-ilha-kame-coqueiro — Ilha Kame do Coqueiro
+`mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · subcultura: Escola da Tartaruga e Ilhas de Praia · tier: E–C · tipo: ilha · coleção: KI_ILHAS`
+**Autoridade:** Mestre velho da casa cor-de-rosa
+**Economia:** Peixe fresco, cocos e pousada simples de treino
+**Conflito atual:** Discípulos bagunceiros atrapalham a sesta tranquila da praia.
+**História:** Pequena faixa de areia dourada com uma única casa rosada e coqueiros inclinados.
+**Clima e vizinhos:** Sol aberto quase sempre e água rasa calma.
+**Rivalidades:** Zomba amigavelmente da rigidez da Escola da Garça.
+**Fonte:** dragonball.fandom.com/wiki/Kame_House
+
+## TKI-ILH-arena-do-torneio-mundial — Arena do Torneio Mundial
+`mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · subcultura: Arenas e Feiras do Torneio Mundial · tier: D–S · tipo: ilha · coleção: KI_ILHAS`
+**Autoridade:** Comissão de juízes e apresentadores
+**Economia:** Ingressos, barracas de comida e apostas limpas
+**Conflito atual:** Todo ano lutadores vaidosos tentam burlar limites da quadra aberta.
+**História:** Ilha murada cheia de arquibancadas claras, pavilhões coloridos e ringue central largo.
+**Clima e vizinhos:** Dias claros com brisa suave de verão.
+**Rivalidades:** Palco favorito de rivalidades barulhentas e amizades súbitas.
+**Fonte:** dragonball.fandom.com/wiki/World_Martial_Arts_Tournament
+
+## TKI-ILH-montanha-paozu-floresta — Montanha Paozu (Vales Verdes)
+`mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · subcultura: Clãs Guerreiros das Encostas do Leste · tier: E–C · tipo: ilha · coleção: KI_ILHAS`
+**Autoridade:** Famílias rurais e caçadores tranquilos
+**Economia:** Madeira, caça de bosque, peixe de rio e horta
+**Conflito atual:** Animais enormes do mato às vezes assustam mercadores de fora.
+**História:** Picos arredondados verdes, rios claros rápidos e casas baixas de madeira.
+**Clima e vizinhos:** Quatro estações amenas boas para plantar e treinar.
+**Rivalidades:** Quase sem intrigas políticas; paz quebrada só por visitas barulhentas.
+**Fonte:** dragonball.fandom.com/wiki/Mount_Paozu

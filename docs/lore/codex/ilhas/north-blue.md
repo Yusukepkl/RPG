@@ -3027,6 +3027,10 @@ Códex: `NPC-003`, `ANT-04`, `EVT-003`, `LOC-003`, `MYS-004`, `ITEM-018`, `sn-02
 **Marca visível:** Os arcos inacabados de pedra e madeira podre ainda avançam sobre a água gelada sem chegar ao outro lado.
 **Discordância:** Uns juram que a ponte caiu por erro de engenharia; outros garantem que foi sabotada pelos donos das balsas.
 **Ditado local:** "Ponte parada enche o bolso de quem rema."
+**Subcultura:** Ilhas da Névoa Fria e Espadachins
+**Clima:** Nevoeiro denso constante, garoa congelante e vento agudo atravessando os pilares
+**Vizinhos e rotas:** Ligação obrigatória entre a Ilha da Folha Fria e os canais da Névoa
+**Rivalidades:** Barqueiros livres brigam com cobradores de pedágio ligados a mercenários do norte
 
 ## atlas-ilha-da-folha-fria — Ilha da Folha Fria
 `mar: North Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3056,6 +3060,10 @@ Códex: `NPC-003`, `ANT-04`, `EVT-003`, `LOC-003`, `MYS-004`, `ITEM-018`, `sn-02
 **Marca visível:** Os troncos mais antigos do muro ainda mostram marcas de machado da primeira paliçada.
 **Discordância:** Os professores acham que a academia mantém a ilha segura; os pescadores temem que ela chame atenção indesejada da Marinha.
 **Ditado local:** "Pinheiro torto aguenta o vento que quebra o mastro reto."
+**Subcultura:** Vilas da Folha Costeira
+**Clima:** Outono longo e fresco com manhãs limpas e chuvas rápidas no fim da tarde
+**Vizinhos e rotas:** Acesso regular ao Arquipélago de Névoa-Tinta e às rotas de cedro do norte
+**Rivalidades:** Atrito silencioso entre conselho velho e aprendizes que querem abrir escolas ao mar
 
 ## atlas-rocha-da-mina-do-velho-ferro — Rocha da Mina do Velho Ferro
 `mar: North Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3085,6 +3093,10 @@ Códex: `NPC-003`, `ANT-04`, `EVT-003`, `LOC-003`, `MYS-004`, `ITEM-018`, `sn-02
 **Marca visível:** O sino rachado de alerta ainda pende sobre a boca do primeiro túnel, nunca retirado por respeito.
 **Discordância:** O sindicato diz que os túneis fundos já deram tudo o que tinham; os velhos juram que o melhor ferro ainda está intocado lá embaixo.
 **Ditado local:** "Lampião firme na mão, pé firme na rocha."
+**Subcultura:** Forjas Solitárias da Serra Negra
+**Clima:** Vento seco frio trazendo poeira metálica sobre morros cinzentos
+**Vizinhos e rotas:** Ponto firme do North Blue abastecendo oficinas e a Cabana da Forja Velha
+**Rivalidades:** Ferreiros barram agentes reais querendo monopolizar o minério escuro
 
 ## atlas-fortaleza-do-falcao-de-gelo — Fortaleza do Falcão de Gelo
 `mar: North Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3114,6 +3126,10 @@ Códex: `NPC-003`, `ANT-04`, `EVT-003`, `LOC-003`, `MYS-004`, `ITEM-018`, `sn-02
 **Marca visível:** As pedras dentadas da muralha sul ainda guardam marcas pretas de óleo queimado do cerco antigo.
 **Discordância:** Os nobres do castelo dizem que a prata sustenta a fortaleza; os soldados no frio juram que quem segura a parede é o portão sul.
 **Ditado local:** "No Falcão de Gelo, amizade acaba quando atrasa o soldo."
+**Subcultura:** Veteranos e Sobreviventes do Falcão
+**Clima:** Neve fina quase constante sobre muralhas brancas batidas por rajada dura
+**Vizinhos e rotas:** Bastião estratégico do North Blue ligado à Cidadela de Windham
+**Rivalidades:** Sobreviventes dividem opiniões sobre quem realmente honra o antigo estandarte
 
 ## atlas-baia-das-espadas-enterradas — Baía das Espadas Enterradas
 `mar: North Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3143,6 +3159,10 @@ Códex: `NPC-003`, `ANT-04`, `EVT-003`, `LOC-003`, `MYS-004`, `ITEM-018`, `sn-02
 **Marca visível:** Centenas de espadas enferrujadas ainda espetam a encosta branca acima das casas de madeira.
 **Discordância:** Metade do porto chama o morro de cemitério sagrado; a outra metade diz que é só aviso para não começar guerra sem comida.
 **Ditado local:** "Espada fincada na neve não alimenta ninguém."
+**Subcultura:** Veteranos e Sobreviventes do Falcão
+**Clima:** Céu cinza baixo e névoa salgada passando entre lâminas fincadas na colina
+**Vizinhos e rotas:** Enseada silenciosa do North Blue visitada em datas de luto
+**Rivalidades:** Ladrões de ferro são expulsos na hora pelos vigias do memorial
 
 ## atlas-ilha-da-forja-silenciosa — Ilha da Forja Silenciosa
 `mar: North Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3173,6 +3193,10 @@ Códex: `NPC-008`, `ITEM-004`, `MYS-009`
 **Marca visível:** As pedras gastas na margem do lago ainda têm o desenho exato onde gerações mergulharam aço quente.
 **Discordância:** Os mestres dizem que o lago tem propriedade rara; os químicos de passagem juram que é só água mineral limpa em temperatura constante.
 **Ditado local:** "Aço bom não grita na água; só suspira."
+**Subcultura:** Grandes Casas Kuchiki e Shihouin
+**Clima:** Céu frio limpo e mar batendo firme sob oficinas sem martelada ruidosa
+**Vizinhos e rotas:** Acesso vigiado no North Blue abastecendo espadas para as divisões
+**Rivalidades:** Ferreiros locais disputam aço raro contra representantes da ordem Quincy
 
 ## atlas-cais-dos-afogados-brancos — Cais dos Afogados Brancos
 `mar: North Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3202,6 +3226,10 @@ Códex: `NPC-008`, `ITEM-004`, `MYS-009`
 **Marca visível:** Fileiras de sinos congelados ainda tilintam fraco atrás do mosteiro toda vez que o vento norte aperta.
 **Discordância:** Os monges afirmam que os sinos acalmam quem se perdeu no mar; os pescadores dizem que servem mesmo para avisar neblina.
 **Ditado local:** "Quando o bronze cala no morro, não solta a âncora."
+**Subcultura:** Ordem Quincy do Arco Branco
+**Clima:** Vento gelado seco trazendo sal branco que cobre cordas e mourões
+**Vizinhos e rotas:** Ancoradouro tenso do North Blue perto do caminho de Wahrwelt
+**Rivalidades:** Atrito constante com patrulhas espadachins que fiscalizam o cais
 
 ## atlas-porto-da-biblioteca-queimada — Porto da Biblioteca Queimada
 `mar: North Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3232,6 +3260,10 @@ Códex: `MYS-004`, `ITEM-018`
 **Marca visível:** As paredes enegrecidas sem teto ainda vigiam o cais, cheirando a madeira molhada toda vez que chove.
 **Discordância:** Os moradores discutem se o fogo começou por acidente de lampião ou se alguém mandou queimar o que estava guardado ali.
 **Ditado local:** "Papel queimado vira cinza, mas quem leu não esquece."
+**Subcultura:** Vilas e Estaleiros do East Blue
+**Clima:** Inverno cinzento e úmido, vento cortante de nordeste e neblina espessa nas pedras
+**Vizinhos e rotas:** Ligado por balsa gelada ao Fiorde do Casco Quebrado e às ilhas de selos do norte
+**Rivalidades:** Escribas clandestinos disputam restos de papel chamuscado contra fiscais navais
 
 ## atlas-fiorde-do-casco-quebrado — Fiorde do Casco Quebrado
 `mar: North Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3396,3 +3428,139 @@ Códex: `MYS-004`, `ITEM-018`
 **História:** Crônica viva ligada a Freljord em North Blue: circula entre tavernas e mosteiros como aviso antes de grandes travessias.
 **Aparência:** Mural, pedra entalhada ou roda de pedra típica de Freljord, marcada por fitas e desgaste do vento de North Blue.
 **Fonte:** lor/set9/09FR009
+
+**Subcultura:** Vilas e Estaleiros do East Blue
+**Clima:** Frio seco com placas de gelo à deriva e noites longas de vento uivante
+**Vizinhos e rotas:** Rota curta de lenha até a Baía das Espadas Enterradas e patrulhas do North Blue
+**Rivalidades:** Capitanias de pesca discutem passagem segura com mercenários do norte
+
+
+## SEL-ILH-vila-da-folha-oculta — Vila da Folha Oculta (Enseada dos Cedros)
+`mar: North Blue · cultura: Clãs de Selos (Naruto) · subcultura: Vilas da Folha Costeira · tier: C–B · tipo: ilha · coleção: SELOS_ILHAS`
+**Autoridade:** Conselho de anciões e chefe protetor
+**Economia:** Pergaminhos impermeáveis, tinta seca, remédios herbais e escolta naval
+**Conflito atual:** Desertores rondam a costa tentando vender mapas de canais e técnicas de selo.
+**História:** Casas de telhado curvo escondidas entre cedros altos acima de um porto discreto protegido por pedra.
+**Clima e vizinhos:** Clima temperado úmido com névoa matinal; vizinha direta da Ilha da Folha Fria.
+**Rivalidades:** Mantém comércio cauteloso com a Areia e rivalidade antiga com emissários da Névoa.
+**Fonte:** naruto.fandom.com/wiki/Konohagakure
+
+## SEL-ILH-ilhas-da-nevoa-fria — Ilhas da Névoa Fria (Baía do Silêncio)
+`mar: North Blue · cultura: Clãs de Selos (Naruto) · subcultura: Ilhas da Névoa Fria e Espadachins · tier: B · tipo: ilha · coleção: SELOS_ILHAS`
+**Autoridade:** Capitães da Névoa e conselho reservado
+**Economia:** Aço de têmpera fria, peixe defumado e guias de navegação cega
+**Conflito atual:** Linhagens antigas fogem da fiscalização rígida enquanto espadachins renegados cobram pedágio.
+**História:** Arquipélago de paredões cinzas ligados por passarelas de madeira sumindo dentro da bruma espessa.
+**Clima e vizinhos:** Umidade alta e frio constante durante quase todas as estações; rota curta até a Ponte da Geada.
+**Rivalidades:** Desconfiança permanente contra navios da Folha e da Nuvem que se aproximam sem aviso.
+**Fonte:** naruto.fandom.com/wiki/Kirigakure
+
+## SEL-ILH-bosque-do-sapo-antigo — Bosque do Sapo Antigo (Encosta do Orvalho)
+`mar: North Blue · cultura: Clãs de Selos (Naruto) · subcultura: Vilas da Folha Costeira · tier: B · tipo: ilha · coleção: SELOS_ILHAS`
+**Autoridade:** Monges reclusos e guardiões de pacto natural
+**Economia:** Chás amargos, óleos de treino e papel grosso de montanha
+**Conflito atual:** Forasteiros apressados costumam se perder tentando roubar segredos de treino sem paciência.
+**História:** Terraços úmidos cobertos por musgo espesso, fontes mornas e estátuas antigas de pedra coberta de verde.
+**Clima e vizinhos:** Chuva fina frequente e ar cheirando a folha molhada; isolada atrás das falésias do norte.
+**Rivalidades:** Recusa negócios com mercenários armados e só aceita visitantes trazidos por carta de mestre.
+**Fonte:** naruto.fandom.com/wiki/Mount_My%C5%8Dboku
+
+## DOJ-ILH-santuario-wahrwelt — Santuário de Wahrwelt
+`mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · subcultura: Ordem Quincy do Arco Branco · tier: S–SSS · tipo: ilha · coleção: DOJOS_ILHAS`
+**Autoridade:** Conselho alto da ordem da cruz branca
+**Economia:** Armas de luz refinada, mantos brancos e relíquias antigas
+**Conflito atual:** Prepara-se discretamente para impedir novas ofensivas das muralhas.
+**História:** Cidadela alva erguida em degraus simétricos sobre penhasco batido pela neve.
+**Clima e vizinhos:** Frio limpo cortante com céu azul claro quase metálico.
+**Rivalidades:** Inimizade antiga declarada contra Seireitei e desconfiança contra forasteiros.
+**Fonte:** bleach.fandom.com/wiki/Wahrwelt
+
+## TKI-ILH-vila-jingle-neve — Vila Jingle (Encostas de Neve)
+`mar: North Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · subcultura: Escola da Tartaruga e Ilhas de Praia · tier: D–B · tipo: ilha · coleção: KI_ILHAS`
+**Autoridade:** Prefeito simples e famílias unidas
+**Economia:** Peles grossas, peixe salgado e lenha de pinho
+**Conflito atual:** Cicatrizes antigas deixadas por ocupações armadas na torre vizinha.
+**História:** Casinhas baixas de telhado redondo cobertas de neve limpa ao lado de pinheiros.
+**Clima e vizinhos:** Frio intenso quase todo o ano com sol claro no inverno.
+**Rivalidades:** Ótima acolhida para viajantes honestos e rejeição imediata a milícias.
+**Fonte:** dragonball.fandom.com/wiki/Jingle_Village
+
+## FER-ILH-cidadela-de-windham — Cidadela de Windham
+`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · subcultura: Castelos e Cidadelas de Midland · tier: B–S · tipo: ilha · coleção: FERRO_ILHAS`
+**Autoridade:** Conselho real e capitães de muralha
+**Economia:** Lã grossa, armas de campo, grãos e pedágio
+**Conflito atual:** Reconstrói bairros inteiros tentando acalmar boatos sobre novos cercos.
+**História:** Grandes torres de pedra clara acima de ruas inclinadas e docas cheias de carroças.
+**Clima e vizinhos:** Invernos longos frios e outonos úmidos de neblina baixa.
+**Rivalidades:** Rivalidade política constante com representantes da Santa Sé.
+**Fonte:** berserk.fandom.com/wiki/Wyndham
+
+## FER-ILH-castelo-doldrey-ponte — Castelo Doldrey da Ponte
+`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · subcultura: Castelos e Cidadelas de Midland · tier: B–A · tipo: ilha · coleção: FERRO_ILHAS`
+**Autoridade:** Guarnição veterana da fronteira
+**Economia:** Taxa de passagem, suprimentos e ferraria leve
+**Conflito atual:** Ponte estreita gera atrito diário entre caravanas e fiscais exaustos.
+**História:** Fortaleza escura plantada sobre rochedo ligando duas margens por ponte alta.
+**Clima e vizinhos:** Ventania quase constante vindo do canal frio.
+**Rivalidades:** Marco antigo lembrado em disputas entre veteranos e novos recrutas.
+**Fonte:** berserk.fandom.com/wiki/Doldrey
+
+## FER-ILH-cabana-da-forja-velha — Cabana da Forja Velha
+`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · subcultura: Forjas Solitárias da Serra Negra · tier: C–A · tipo: ilha · coleção: FERRO_ILHAS`
+**Autoridade:** Mestres independentes da oficina
+**Economia:** Espadas pesadas, conserto de armadura e carvão bom
+**Conflito atual:** Fica longe das rotas oficiais para trabalhar sem intromissão de nobres.
+**História:** Oficina baixa de pedra e madeira escura junto a mina calma e riacho gelado.
+**Clima e vizinhos:** Noites frias silenciosas iluminadas apenas pela brasa da fornalha.
+**Rivalidades:** Desconfiança direta de agentes tentando comprar aço sem licença.
+**Fonte:** berserk.fandom.com/wiki/Godot
+
+## FER-ILH-campo-das-cem-lancas — Campo das Cem Lanças
+`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · subcultura: Veteranos e Sobreviventes do Falcão · tier: C–B · tipo: ilha · coleção: FERRO_ILHAS`
+**Autoridade:** Sem senhor fixo; ponto de encontro de companhias
+**Economia:** Abrigo simples, troca de selas e comida de fogueira
+**Conflito atual:** Mercenários rivais frequentemente acendem velhas brigas sob o vento.
+**História:** Planície fria de grama rala salpicada por bandeiras gastas e lanças antigas.
+**Clima e vizinhos:** Chuva fina frequente e céu encoberto quase o ano todo.
+**Rivalidades:** Disputado apenas como memória entre sobreviventes e novatos.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ILH-vila-enoch-colina — Vila Enoch da Colina
+`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · subcultura: Refúgios de Skellig e Florestas Calmas · tier: D–B · tipo: ilha · coleção: FERRO_ILHAS`
+**Autoridade:** Anciões rurais e vigias de bosque
+**Economia:** Lã, pão rústico, queijo curado e ervas secas
+**Conflito atual:** Precisa vigiar trilhas escuras após ataques antigos vindos da floresta.
+**História:** Casinhas de pedra coberta de musgo cercadas por muro baixo e igreja simples.
+**Clima e vizinhos:** Manhãs frescas de neblina rala e tardes claras calmas.
+**Rivalidades:** Acolhe viajantes sérios mas teme curiosos descuidados.
+**Fonte:** berserk.fandom.com/wiki/Enoch_Village
+
+## OFI-ILH-fortaleza-de-briggs — Fortaleza de Briggs
+`mar: North Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · subcultura: Muralha e Tropas de Briggs · tier: A–SS · tipo: ilha · coleção: OFICINAS_ILHAS`
+**Autoridade:** Alta comandante e guarnição veterana
+**Economia:** Aço frio, peles, combustível e proteção de fronteira
+**Conflito atual:** Resiste a interferências burocráticas de Central defendendo autonomia prática.
+**História:** Muralha enorme de pedra cinzenta cravada em pico nevado acima de doca protegida.
+**Clima e vizinhos:** Neve quase o ano inteiro com ventos duros constantes.
+**Rivalidades:** Rivalidade fria com oficiais de salão vindos da capital.
+**Fonte:** fma.fandom.com/wiki/Briggs
+
+## ATO-ILH-ilha-muir-laboratorio — Ilha Muir (Laboratório)
+`mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · subcultura: Patrulha do Norte (Sede da Neblina) · tier: C–S · tipo: ilha · coleção: DESPERTOS_ILHAS`
+**Autoridade:** Pesquisadora chefe e equipe médica discreta
+**Economia:** Diagnósticos biológicos, remédios frios e arquivo
+**Conflito atual:** Proteger prontuários delicados contra espiões de governos armados.
+**História:** Ilha verde ventosa de pedra cinza com farol baixo e casa de pesquisa de telhado inclinado.
+**Clima e vizinhos:** Neblina branca espessa e chuvas finas frequentes.
+**Rivalidades:** Atrito ocasional com inspetores externos pedindo acesso aos livros.
+**Fonte:** x-men.fandom.com/wiki/Muir_Island
+
+## ATO-ILH-sede-da-ilha-da-neblina — Sede da Ilha da Neblina
+`mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · subcultura: Patrulha do Norte (Sede da Neblina) · tier: B–S · tipo: ilha · coleção: DESPERTOS_ILHAS`
+**Autoridade:** Esquadrão costeiro do norte
+**Economia:** Resgate marítimo, madeira naval e peles leves
+**Conflito atual:** Garantir ajuda a náufragos sem virar braço de perseguição.
+**História:** Forte pequeno de pedra escura junto a enseada calma cercada por pinheiros nevados.
+**Clima e vizinhos:** Neve leve de inverno e noites claras geladas.
+**Rivalidades:** Rivalidade silenciosa com burocracias centrais distantes.
+**Fonte:** marvel.fandom.com/wiki/Alpha_Flight

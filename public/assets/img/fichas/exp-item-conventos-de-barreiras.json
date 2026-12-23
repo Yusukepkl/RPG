@@ -1,0 +1,146 @@
+[
+  {
+    "id": "tira-de-papel-de-vedacao",
+    "nome": "Tira de Papel de Vedação",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/conventos-de-barreiras.md",
+    "aparencia": "Tira retangular de papel creme espesso coberta por traços negros finos com fita vermelha no topo. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "bastao-negro-de-madeira-consagrada",
+    "nome": "Bastão Negro de Madeira Consagrada",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/conventos-de-barreiras.md",
+    "aparencia": "Bastão reto de madeira muito escura com faixas claras de pano enroladas no meio da empunhadura. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "lamina-curta-de-nuvem-partida",
+    "nome": "Lâmina Curta de Nuvem Partida",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/conventos-de-barreiras.md",
+    "aparencia": "Adaga curta de lâmina escura fosca, guarda oval simples em bronze e cordão vermelho gasto no cabo. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "lanca-invertida-quebra-tira",
+    "nome": "Lança Invertida Quebra-Tira",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/conventos-de-barreiras.md",
+    "aparencia": "Lâmina bifurcada estranha de ferro escurecido com cabo curto de madeira escura e anel na ponta. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "sino-de-cobre-de-alerta",
+    "nome": "Sino de Cobre de Alerta",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/conventos-de-barreiras.md",
+    "aparencia": "Sino pequeno de cobre fosco com badalo grosso e cabo liso de madeira marrom desgastada. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "caixa-de-madeira-para-reliquia",
+    "nome": "Caixa de Madeira para Relíquia",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/conventos-de-barreiras.md",
+    "aparencia": "Estojo quadrado de madeira escura vedado por duas tiras de pano claro e fecho de latão. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "frasco-de-xarope-para-garganta",
+    "nome": "Frasco de Xarope para Garganta",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/conventos-de-barreiras.md",
+    "aparencia": "Garrafinha baixa de vidro âmbar com tampa de cortiça e pano branco amarrado no gargalo. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "incenso-de-pinho-e-sal-grosso",
+    "nome": "Incenso de Pinho e Sal Grosso",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/conventos-de-barreiras.md",
+    "aparencia": "Maço fino de varetas escuras presas por fita de papel simples sobre pequeno prato de barro. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "oculos-de-lente-fume-de-campo",
+    "nome": "Óculos de Lente Fumê de Campo",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/conventos-de-barreiras.md",
+    "aparencia": "Óculos redondos leves de aro metálico escuro com lentes cinza-escuras foscas e cordão simples. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "boneco-de-pano-de-treino",
+    "nome": "Boneco de Pano de Treino",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/conventos-de-barreiras.md",
+    "aparencia": "Pequeno boneco robusto de feltro marrom escuro costurado à mão com olhos de botão simples. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "saco-de-sal-consagrado-de-escolta",
+    "nome": "Saco de Sal Consagrado de Escolta",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/conventos-de-barreiras.md",
+    "aparencia": "Saco pequeno de estopa clara fechado por cordão preto grosso com pequenas pedras brancas visíveis. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "aljava-de-flechas-de-madeira-branca",
+    "nome": "Aljava de Flechas de Madeira Branca",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/conventos-de-barreiras.md",
+    "aparencia": "Aljava estreita de couro escuro contendo flechas longas de madeira pálida e penas cinzentas alinhadas. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "corrente-de-ferro-com-fecho-de-selo",
+    "nome": "Corrente de Ferro com Fecho de Selo",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/conventos-de-barreiras.md",
+    "aparencia": "Corrente pesada de elos curtos foscos com gancho arredondado e tiras de pano nas pontas. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "manto-cinza-de-vigilia-noturna",
+    "nome": "Manto Cinza de Vigília Noturna",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/conventos-de-barreiras.md",
+    "aparencia": "Capa longa cinza-escura de lã fechada com fecho de madeira simples e capuz largo. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "lanterna-de-veu-fechado",
+    "nome": "Lanterna de Véu Fechado",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/conventos-de-barreiras.md",
+    "aparencia": "Lanterna quadrada de ferro escuro com vidros foscos esverdeados e pequena alça dobrada no topo. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "tabua-de-proa-gravada-em-selo",
+    "nome": "Tábua de Proa Gravada em Selo",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/conventos-de-barreiras.md",
+    "aparencia": "Prancha grossa de madeira escura entalhada com círculos finos e marcas esbranquiçadas de giz. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "cubo-de-pedra-de-contencao",
+    "nome": "Cubo de Pedra de Contenção",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/conventos-de-barreiras.md",
+    "aparencia": "Pequeno cubo pesado de pedra cinza-escura com sulcos geométricos profundos e cantos gastos. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "anel-de-cinza-de-kamo",
+    "nome": "Anel de Cinza de Kamo",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/conventos-de-barreiras.md",
+    "aparencia": "Anel largo de prata escura com pedra vermelha fosca lisa embutida no aro central. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
+    "arquivo": null
+  }
+]

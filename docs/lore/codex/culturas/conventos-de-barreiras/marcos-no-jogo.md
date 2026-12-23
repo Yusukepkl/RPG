@@ -100,3 +100,67 @@
 [mestre] **Lucrar 3:** O mapa fica pronto. No dia seguinte, tem um degrau a mais no papel.
 [mestre] **Assistir 2:** Os que voltam bebem água sem olhar para trás.
 <!-- dados: {"_col":"CULTURE_MILESTONES","_ord":11,"key":"2-6","culture":2,"n":6,"title":"Os carregadores da escada","region":"Inferno","figures":["CAN-YUJI-ITADORI","CAN-SATORU-GOJO","CAN-RYOMEN-SUKUNA"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["heat:fac-juju:1","shock:ataque:7"]],"melhor":["§Fim melhor 1",["paz","people:fac-juju:4"]],"pior":["§Fim pior 1",["shock:ataque:9","heat:fac-juju:3","ferido:CAN-YUJI-ITADORI"]],"ajudar":["§Ajudar 1","Cada degrau pesa mais que o anterior","ferida","§Ajudar 4"],"atrapalhar":["Pegar uma das caixas para si","A caixa também escolhe","nome","§Atrapalhar 4"],"lucrar":["Desenhar a escada para vender o mapa","A escada não gosta de ser desenhada","§Lucrar 3"],"assistir":["Esperar no alto, com água e cobertor","§Assistir 2"]}} -->
+
+## CON-MAR-01 — O Sino Rachado da Capela
+`cultura: Conventos de Barreiras (Jujutsu) · região: West Blue · figuras: CON-CAN-utahime-iori, CON-ORG-03 · coleção: CONVENTOS_MARCOS`
+[mestre] **Boato:** Dizem que o sino maior de {ilha} tocou fora de hora e ninguém achou o sacristão na torre.
+[mestre] **Sinal:** O pátio de {ilha} esvazia cedo; {1} segura duas fitas de papel diante da rachadura enquanto {2} prepara o incenso grosso.
+[mestre] **Fim padrão 1:** O convento de {ilha} troca a corda e mantém vigília dupla por semanas até a neblina esfriar.
+[mestre] **Fim melhor 1:** {1} e {2} acham o foco de pânico sob os degraus de {ilha} e devolvem a paz ao bairro.
+[mestre] **Fim pior 1:** O sino parte ao meio durante a madrugada em {ilha}, espalhando medo pelos cais vizinhos.
+[mestre] **Ajudar 1:** Subir a escada escura com lanternas fechadas e sal grosso
+[mestre] **Ajudar 4:** O trabalho cuidadoso calma as famílias e rende abrigo quente na próxima chuva.
+[mestre] **Atrapalhar 1:** Espalhar rumor de que o sino está amaldiçoado para esvaziar o mercado
+[mestre] **Atrapalhar 4:** As barracas fecham depressa abrindo passagem, mas a guarda anota o barco.
+[mestre] **Lucrar 1:** Vender amuletos e sinos comuns aos moradores assustados
+[mestre] **Lucrar 3:** O lucro vem rápido enquanto os vigias reprovam o oportunismo no cais.
+[mestre] **Assistir 1:** Aguardar em silêncio no terraço de baixo
+[mestre] **Assistir 2:** Dá para sentir como o silêncio da rua muda quando um sino falha.
+
+## CON-MAR-02 — A Revista dos Cofres de Shibuya
+`cultura: Conventos de Barreiras (Jujutsu) · região: West Blue · figuras: CON-CAN-kusakabe-atsuya, CON-ORG-09 · coleção: CONVENTOS_MARCOS`
+[mestre] **Boato:** Mercadores sussurram que baús velhos saíram de {ilha} sem selo de inspeção.
+[mestre] **Sinal:** Longe da praça de {ilha}, {1} confere uma caixa escura com cara cansada enquanto {2} fecha o portão lateral.
+[mestre] **Fim padrão 1:** Parte dos amuletos volta ao depósito de {ilha}, mantendo o resto sob investigação quieta.
+[mestre] **Fim melhor 1:** {1} intercepta o contrabando inteiro em {ilha} e evita um surto de maldição no mercado.
+[mestre] **Fim pior 1:** Um baú abre durante a briga em {ilha}, fechando metade do bairro até o amanhecer.
+[mestre] **Ajudar 1:** Apoiar a revista e carregar as caixas seladas até o barco
+[mestre] **Ajudar 4:** O ombro cansa mas a confiança dos exorcistas abre portas raras.
+[mestre] **Atrapalhar 1:** Abrir uma caixa falsa no meio da rua para dispersar os guardas
+[mestre] **Atrapalhar 4:** O truque livra aliados apressados mas irrita metade da vizinhança.
+[mestre] **Lucrar 1:** Cobrar caro para levar documentos sigilosos para fora da baía
+[mestre] **Lucrar 3:** O ouro entra fácil mas traz atenção perigosa dos corretores.
+[mestre] **Assistir 1:** Olhar da janela da estalagem sem interferir
+[mestre] **Assistir 2:** A tensão nos olhos da guarda diz mais que qualquer jornal do dia.
+
+## CON-MAR-03 — O Chá Frio nas Tumbas Altas
+`cultura: Conventos de Barreiras (Jujutsu) · região: Grand Line · figuras: CON-CAN-tengen, CON-ORG-14 · coleção: CONVENTOS_MARCOS`
+[mestre] **Boato:** Peregrinos contam que a árvore branca em {ilha} perdeu folhas no meio da estação clara.
+[mestre] **Sinal:** Monges caminham em fila muda em {ilha}; {1} responde apenas em eco baixo enquanto {2} acende velas nas lajes.
+[mestre] **Fim padrão 1:** Os selos externos de {ilha} são remendados com calma até o próximo ciclo de luas.
+[mestre] **Fim melhor 1:** {1} e {2} reforçam toda a trama de {ilha}, aliviando a pressão nos portos vizinhos.
+[mestre] **Fim pior 1:** Uma trinca profunda obriga a fechar as escadas de {ilha} por tempo indefinido.
+[mestre] **Ajudar 1:** Ajudar a transportar óleo e velas novas sem quebrar o silêncio
+[mestre] **Ajudar 4:** As pernas doem na subida mas o clero agradece com um selo de passagem.
+[mestre] **Atrapalhar 1:** Fazer barulho alto perto da porta inferior para testar os monges
+[mestre] **Atrapalhar 4:** Os guardas fecham o acesso imediatamente e expulsam o bando do cais.
+[mestre] **Lucrar 1:** Negociar provisões secas para os peregrinos retidos lá fora
+[mestre] **Lucrar 3:** As trocas rendem bem mas ninguém esquece quem cobrou no frio.
+[mestre] **Assistir 1:** Ouvir o cântico lento da entrada sem atrapalhar
+[mestre] **Assistir 2:** Fica claro que segurar o mar em paz exige gente invisível e paciente.
+
+## CON-MAR-04 — A Feira Secreta do Cais Partido
+`cultura: Conventos de Barreiras (Jujutsu) · região: Novo Mundo · figuras: CON-CAN-mei-mei, CON-ORG-20 · coleção: CONVENTOS_MARCOS`
+[mestre] **Boato:** Dizem que corretores de {ilha} vão leiloar uma ferramenta velha sem perguntar quem morreu segurando ela.
+[mestre] **Sinal:** Lanternas vermelhas balançam na garoa de {ilha}; {1} confere o livro de lances com sorriso frio enquanto {2} observa as saídas.
+[mestre] **Fim padrão 1:** O leilão termina rápido em {ilha} e os barcos somem no escuro antes da patrulha chegar.
+[mestre] **Fim melhor 1:** {1} entrega uma falsificação aos gananciosos em {ilha} e desvia a relíquia real para mãos seguras.
+[mestre] **Fim pior 1:** Uma briga rompe as caixas no píer de {ilha}, espalhando pânico em dois trapiches.
+[mestre] **Ajudar 1:** Alertar a ronda de fora e garantir a evacuação das bancas civis
+[mestre] **Ajudar 4:** O porto evita tragédia grande e deixa respeito quieto entre os mercadores.
+[mestre] **Atrapalhar 1:** Apagar as lanternas do galpão no lance mais alto
+[mestre] **Atrapalhar 4:** A correria ajuda quem foge mas desperta velhos inimigos no submundo.
+[mestre] **Lucrar 1:** Cobrar escolta para clientes ricos voltarem ao barco
+[mestre] **Lucrar 3:** O ganho enche o baú mas aproxima gente errada do navio.
+[mestre] **Assistir 1:** Sentar no fundo com um copo de gengibre
+[mestre] **Assistir 2:** Mostra bem quem compra medo por prazer e quem compra para sobreviver.

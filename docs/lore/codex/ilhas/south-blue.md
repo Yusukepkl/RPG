@@ -2984,6 +2984,10 @@ Códex: `ORG-005`, `NPC-011`, `NPC-005`, `LOC-004`, `EVT-004`, `ITEM-007`, `ORG-
 **Marca visível:** Os arcos de glicínia na boca da trilha ainda crescem dos mesmos troncos plantados na fundação.
 **Discordância:** Os velhos querem manter a vila fechada a qualquer navio; os jovens acham que sem minério de fora o aço piora.
 **Ditado local:** "Quem conta o caminho do vale não volta para ver o fogo."
+**Subcultura:** Vila Oculta dos Ferreiros do Sol
+**Clima:** Manhãs claras com cheiro de fumaça de carvão e água mineral quente
+**Vizinhos e rotas:** Porto discreto do South Blue ligado ao Monte Fujikasane
+**Rivalidades:** Mestres brigam por cada barra boa enquanto barram curiosos de fora
 
 ## atlas-serra-da-nevoa-de-glicinia — Serra da Névoa de Glicínia
 `mar: South Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3013,6 +3017,10 @@ Códex: `ORG-005`, `NPC-011`, `NPC-005`, `LOC-004`, `EVT-004`, `ITEM-007`, `ORG-
 **Marca visível:** As pedras escorregadias da trilha alta ainda têm degraus gastos pelas passadas de gerações de aprendizes.
 **Discordância:** Os pescadores dizem que o ar pesado da serra faz mal ao peito; quem desce do topo jura que é o melhor treino do sul.
 **Ditado local:** "Sobe de dia com fôlego; desce antes que o sol suma."
+**Subcultura:** Guardiões do Monte Fujikasane
+**Clima:** Neblina úmida perfumada com flores roxas o ano inteiro
+**Vizinhos e rotas:** Ponto calmo do South Blue usado para exames e descanso seguro
+**Rivalidades:** Divergência entre velhos instrutores sobre endurecer ou não a seleção
 
 ## atlas-encosta-do-pessego-seco — Encosta do Pêssego Seco
 `mar: South Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3042,6 +3050,10 @@ Códex: `ORG-005`, `NPC-011`, `NPC-005`, `LOC-004`, `EVT-004`, `ITEM-007`, `ORG-
 **Marca visível:** As trancas grossas de madeira nas janelas mais velhas ainda levam ramos secos de glicínia pregados.
 **Discordância:** Os produtores querem estender a feira até o escuro; os vigias lembram que moeda extra não devolve quem se perde na trilha.
 **Ditado local:** "Fruta doce de dia, porta fechada à noite."
+**Subcultura:** Encostas Enevoadas de Sagiri
+**Clima:** Vento fresco de outono secando pomares altos sob sol manso
+**Vizinhos e rotas:** Escala tranquila do South Blue ligada às vilas carvoeiras
+**Rivalidades:** Produtores reclamam de compradores apressados que pechincham demais
 
 ## atlas-porto-das-proteses-de-latao — Porto das Próteses de Latão
 `mar: South Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3072,6 +3084,10 @@ Códex: `CHAR-002`
 **Marca visível:** A primeira bigorna de latão polido continua presa na entrada da avenida como placa da Câmara.
 **Discordância:** Uns dizem que a Câmara protege a qualidade das peças; oficinas pequenas reclamam que ela cobra caro demais por licença.
 **Ditado local:** "Peça boa não aperta o osso nem falha no frio."
+**Subcultura:** Oficinas de Próteses de Rush Valley
+**Clima:** Sol firme quase todo dia misturado a fumaça fina clara das oficinas
+**Vizinhos e rotas:** Escala comercial movimentada do West Blue conectada a Rush Valley e Resemble
+**Rivalidades:** Oficinas competem por prazo e leveza sem deixar cair a qualidade
 
 ## atlas-mina-do-vapor-vermelho — Mina do Vapor Vermelho
 `mar: South Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3101,6 +3117,10 @@ Códex: `CHAR-002`
 **Marca visível:** Um guindaste antigo de ferro retorcido ainda fica parado ao lado do cais como aviso silencioso.
 **Discordância:** O quartel chama a cota de ordem necessária; os mineiros chamam de corrente sem cadeado.
 **Ditado local:** "No Vapor Vermelho, o apito manda mais que o sol."
+**Subcultura:** Muralha e Tropas de Briggs
+**Clima:** Ar frio cortante contrastando com nuvens quentes vermelhas saindo das chaminés
+**Vizinhos e rotas:** Rota industrial do North Blue abastecendo a Fortaleza de Briggs
+**Rivalidades:** Mineiros barram atravessadores que tentam forçar cotas acima do seguro
 
 ## atlas-cais-do-acougue-de-pedra — Cais do Açougue de Pedra
 `mar: South Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3130,6 +3150,10 @@ Códex: `CHAR-002`
 **Marca visível:** As argolas de ferro presas na parede externa do açougue ainda lembram onde os antigos penduravam peças para secar ao vento.
 **Discordância:** Os comerciantes se orgulham de não ter farda mandando no cais; viajantes desconfiam que a dona do açougue manda tanto quanto um quartel.
 **Ditado local:** "Aqui a balança é dura e a faca não erra o corte."
+**Subcultura:** Central e Quartéis de Amestris
+**Clima:** Chuva fina cinzenta cobrindo guindastes parados e lajes escuras úmidas
+**Vizinhos e rotas:** Doca austera usada para carga pesada e fiscalização severa
+**Rivalidades:** Povo local desconfia de qualquer barco militar atracando fora de hora
 
 ## atlas-baia-do-forno-doce — Baía do Forno Doce
 `mar: South Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3159,6 +3183,10 @@ Códex: `CHAR-002`
 **Marca visível:** Os três fornos de tijolo gigante perto do trapiche ainda funcionam desde o tempo do bloqueio.
 **Discordância:** Alguns acham que a cooperativa segura preço justo; mercadores de fora reclamam que ninguém vende um saco sem o selo dela.
 **Ditado local:** "Onde o forno cheira longe, o silo nunca dorme sozinho."
+**Subcultura:** Arquipélago das Águas de Copas
+**Clima:** Sol ameno com brisa perfumada de pão doce e chuvas rápidas à tarde
+**Vizinhos e rotas:** Escala festiva entre o South Blue e as ilhas de torre da Grand Line
+**Rivalidades:** Padeiros locais disputam farinha nobre contra corretores da capital
 
 ## atlas-porto-da-coroa-quebrada — Porto da Coroa Quebrada
 `mar: South Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3188,6 +3216,10 @@ Códex: `CHAR-002`
 **Marca visível:** As ruínas sem teto do palacete no alto do penhasco ainda dominam a vista de quem entra na baía.
 **Discordância:** Uns querem derrubar as ruínas de vez para usar as pedras no cais; outros preferem deixá-las de pé para ninguém esquecer o passado.
 **Ditado local:** "Coroa quebrada no morro, rede inteira na água."
+**Subcultura:** Vilas e Estaleiros do East Blue
+**Clima:** Calor seco de meio-dia seguido por brisa forte de serra vulcânica no fim da tarde
+**Vizinhos e rotas:** Escala entre o Estaleiro de Basalto e as vilas ferreiras do South Blue
+**Rivalidades:** Antigos nobres caídos disputam o comando do porto com comerciantes de carvão e sal
 
 ## atlas-ilha-do-estaleiro-de-basalto — Ilha do Estaleiro de Basalto
 `mar: South Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3290,3 +3322,69 @@ Códex: `sn-07`
 **História:** Oásis de Kalduga traz para o mar de South Blue os costumes de Shurima, ligando comércio costeiro, crenças antigas e rotas rivais.
 **Aparência:** Bacia funda cercada por palmeiras finas e muralha baixa de barro cozido.
 **Fonte:** universe/shurima
+
+**Subcultura:** Vilas e Estaleiros do East Blue
+**Clima:** Ar quente de fornalha, rocha negra escaldante e céu limpo quase todo o inverno
+**Vizinhos e rotas:** Abastece aço naval até o South Blue e conserta cascos avariados da saída sul
+**Rivalidades:** Carpinteiros de basalto rivalizam com a guilda livre de forja pelos melhores minérios
+
+
+## SER-ILH-monte-fujikasane-florido — Monte Fujikasane Florido
+`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · subcultura: Guardiões do Monte Fujikasane · tier: C–B · tipo: ilha · coleção: SERRAS_ILHAS`
+**Autoridade:** Instrutores e guardas da corporação
+**Economia:** Chá, sementes de glicínia e pousada de exame
+**Conflito atual:** Jovens despreparados correm perigo nas encostas altas durante a seleção.
+**História:** Montanha cercada por degraus de pedra e imensa faixa de flores roxas o ano inteiro.
+**Clima e vizinhos:** Clima suave úmido com vento perfumado quase sem tempestades.
+**Rivalidades:** Vigília firme contra qualquer infiltrado das Luas.
+**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Mt._Fujikasane
+
+## SER-ILH-vila-oculta-dos-ferreiros — Vila Oculta dos Ferreiros
+`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · subcultura: Vila Oculta dos Ferreiros do Sol · tier: B–A · tipo: ilha · coleção: SERRAS_ILHAS`
+**Autoridade:** Mestre chefe da forja e conselho de artesãos
+**Economia:** Minério solar, espadas Nichirin e fontes termais
+**Conflito atual:** Mantém acesso secreto temendo ataques noturnos contra as oficinas.
+**História:** Casas tradicionais de madeira entre picos verdes e fontes de vapor claro.
+**Clima e vizinhos:** Dias amenos e noites frescas nas águas quentes naturais.
+**Rivalidades:** Protegida com rigor contra mapas vendidos no mercado cinza.
+**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Swordsmith_Village
+
+## SER-ILH-serra-do-carvao-preto — Serra do Carvão Preto
+`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · subcultura: Clãs Carvoeiros das Serras Altas · tier: E–C · tipo: ilha · coleção: SERRAS_ILHAS`
+**Autoridade:** Famílias antigas de carvoeiros
+**Economia:** Carvão limpo, lenha seca, cestos e peles simples
+**Conflito atual:** Inverno rígido aperta reservas de comida nas casas isoladas.
+**História:** Encostas verdes altas salpicadas por fumaça branca de fornos familiares.
+**Clima e vizinhos:** Clima frio seco nas noites claras e nevasca ocasional.
+**Rivalidades:** Quase sem conflitos humanos; medo apenas de andar sozinho à noite.
+**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Kamado_Family
+
+## SER-ILH-vale-da-neve-alta — Vale da Neve Alta
+`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · subcultura: Encostas Enevoadas de Sagiri · tier: D–B · tipo: ilha · coleção: SERRAS_ILHAS`
+**Autoridade:** Mestres eremitas e lenhadores
+**Economia:** Madeira densa, resinas e abrigo de treino
+**Conflito atual:** Tempestades súbitas isolam cabanas de aprendizes por vários dias.
+**História:** Pinheiros altos pesados de neve ao redor de pequeno lago parado.
+**Clima e vizinhos:** Frio limpo quase todo o inverno e degelo breve no verão.
+**Rivalidades:** Respeitado por guerreiros que buscam foco sem distração.
+**Fonte:** adaptacao/serras-da-respiracao
+
+## OFI-ILH-ishval-ruinas-secas — Ishval (Ruínas Secas)
+`mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · subcultura: Sobreviventes e Exilados de Ishval · tier: C–S · tipo: ilha · coleção: OFICINAS_ILHAS`
+**Autoridade:** Anciões e conselho de reconstrução
+**Economia:** Cerâmica, tecidos leves, sal e ervas secas
+**Conflito atual:** Reergue casas pedra por pedra tentando curar lembranças da guerra passada.
+**História:** Planaltos ocres com paredes antigas restauradas e poços fundos protegidos.
+**Clima e vizinhos:** Calor seco de dia e noites frescas estreladas.
+**Rivalidades:** Cautela profunda diante de qualquer uniforme azul de Amestris.
+**Fonte:** fma.fandom.com/wiki/Ishval
+
+## OFI-ILH-porto-de-lioren — Porto de Lioren
+`mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · subcultura: Central e Quartéis de Amestris · tier: C–B · tipo: ilha · coleção: OFICINAS_ILHAS`
+**Autoridade:** Conselho civil reconduzido após quedas antigas
+**Economia:** Gesso, pedreiras, grãos e comércio costeiro
+**Conflito atual:** Aprender a reconstruir sem depender de promessas falsas de templos antigos.
+**História:** Casas claras amontoadas sob grande estátua antiga rachada junto ao cais seco.
+**Clima e vizinhos:** Sol forte quase constante e vento quente trazendo poeira.
+**Rivalidades:** Atrito leve entre crentes arrependidos e comerciantes apressados.
+**Fonte:** fma.fandom.com/wiki/Liore

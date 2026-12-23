@@ -201,3 +201,219 @@
 **Virada do quinto estágio:** Os monstros param de testar o casco e passam a vigiá-lo como ameaça igual.
 **Sinal do dom:** Água clara escura na palma ganha um reflexo roxo fino sob lua cheia.
 **Fonte:** adaptação/runeterra
+
+## COR-EST-espada-negra — Caminho da Lâmina Escurecida
+`sistema: haki · cultura: Corsários (One Piece) · coleção: CORSARIOS_ESTAGIOS`
+**Estágios:** Aço Gasto → Fio Firme → Sombra no Gume → Lâmina Envolta → Espada Negra
+**Virada do terceiro estágio:** A espada só deixa de lascar quando o espadachim sustenta a vontade durante uma luta em que quebrar a lâmina custaria a vida.
+**Virada do quarto estágio:** Falta ouvir o próprio aço sob silêncio absoluto e recusar força bruta desnecessária diante de um mestre.
+**Virada do quinto estágio:** O metal guarda o tom escuro em definitivo apenas depois de incontáveis choques contra vontades do mesmo peso.
+**Sinal do dom:** Até parada na bainha, a lâmina pesa diferente nas mãos de estranhos e faz velhos ferreiros calarem.
+**Fonte:** onepiece.fandom.com/wiki/Black_Blade
+
+## COR-EST-rota-do-imperador — Caminho da Bandeira Temida
+`sistema: haki · cultura: Corsários (One Piece) · coleção: CORSARIOS_ESTAGIOS`
+**Estágios:** Bandeira Nova → Nome de Cais → Rumo do Paraíso → Frota do Topo → Imperador
+**Virada do terceiro estágio:** Cartaz de papel não segura porto: a bandeira precisa voltar inteira após uma tempestade ou bloqueio real.
+**Virada do quarto estágio:** Falta escolher o que proteger quando aliados menores ficam no meio da disputa entre dois gigantes.
+**Virada do quinto estágio:** O último grau exige presença capaz de pacificar ilhas inteiras pelo simples anúncio do mastro no horizonte.
+**Sinal do dom:** Onde a bandeira sobe, tavernas baixam o volume e comerciantes recalculam dívidas sem ninguém mandar.
+**Fonte:** onepiece.fandom.com/wiki/Four_Emperors
+
+## SEL-EST-mestre-dos-selos — Caminho do Escriba de Contenção
+`sistema: chakra · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ESTAGIOS`
+**Estágios:** Tinta Borrada → Lacre Limpo → Tranca de Pergaminho → Guardião de Câmara → Mestre dos Selos
+**Virada do terceiro estágio:** Só fecha selo firme em combate quem manteve a mão imóvel sob tempestade ou ataque real.
+**Virada do quarto estágio:** Falta aprender a conter uma maldição ou reserva pesada sem rasgar o próprio braço.
+**Virada do quinto estágio:** O grau máximo ergue trancas que atravessam gerações mesmo depois de quem desenhou partir.
+**Sinal do dom:** Pincéis secos não escorrem perto dele, e papéis guardados em seu bolso nunca criam mofo.
+**Fonte:** naruto.fandom.com/wiki/F%C5%ABinjutsu
+
+## SEL-EST-sabio-da-mare — Caminho do Equilíbrio Natural
+`sistema: chakra · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ESTAGIOS`
+**Estágios:** Ouvido da Mata → Respiração Quieta → Mistura de Fluxo → Corpo Harmônico → Sábio da Maré
+**Virada do terceiro estágio:** É preciso escutar o ritmo do lugar parado por horas até distinguir chuva, pedra e passo humano.
+**Virada do quarto estágio:** Falta absorver energia natural enquanto luta sem deixar o próprio corpo virar estátua.
+**Virada do quinto estágio:** O último degrau une corpo, ambiente e intenção num golpe limpo quase impossível de prever.
+**Sinal do dom:** Gatos e pássaros do porto sentam sem medo perto dele mesmo durante tempestade.
+**Fonte:** naruto.fandom.com/wiki/Senjutsu
+
+## CON-EST-grau-de-barreira — Disciplina do Arquiteto de Cortinas
+`sistema: energia_amaldicoada · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_ESTAGIOS`
+**Estágios:** Giz Torto → Véu Simples → Cortina Dupla → Domínio Simples → Domínio Aberto
+**Virada do terceiro estágio:** A barreira só para de tremer quando levantada no escuro enquanto uma maldição bate do outro lado.
+**Virada do quarto estágio:** Falta segurar a casca por dentro e por fora ao mesmo tempo sem sangrar o nariz.
+**Virada do quinto estágio:** O último grau dobra regras locais sem precisar sequer de paredes visíveis.
+**Sinal do dom:** Vozes agitadas ficam abafadas perto dele e velas param de piscar em sua sala.
+**Fonte:** jujutsu-kaisen.fandom.com/wiki/Barrier_Techniques
+
+## CON-EST-caminho-do-voto — Caminho do Voto Vinculante
+`sistema: energia_amaldicoada · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_ESTAGIOS`
+**Estágios:** Promessa Leve → Juramento Seco → Limite Aceito → Voto de Risco → Peso Absoluto
+**Virada do terceiro estágio:** Só entende voto quem já aceitou uma regra dura e sentiu o custo no meio da briga.
+**Virada do quarto estágio:** Falta calibrar a troca sem deixar uma brecha que quebre o juramento na pior hora.
+**Virada do quinto estágio:** Quem cumpre votos extremos carrega presença que assusta até espíritos antigos.
+**Sinal do dom:** Quebrar até promessa pequena deixa dor gelada na nuca de quem pisa esse caminho.
+**Fonte:** jujutsu-kaisen.fandom.com/wiki/Binding_Vow
+
+## GRI-EST-ordem-do-grimorio — Carreira de Cavaleiro da Torre
+`sistema: mana · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_ESTAGIOS`
+**Estágios:** Página Simples → Escolhido da Torre → Cavaleiro de Campo → Vice-Capitão → Capitão de Esquadrão
+**Virada do terceiro estágio:** Sair de uma escaramuça real sem abandonar nenhum civil pesa mais que nota de exame.
+**Virada do quarto estágio:** Falta aprender a combinar feitiço com aliados que têm afinidade oposta.
+**Virada do quinto estágio:** O posto máximo exige proteger um porto inteiro sob cerco sem depender da coroa.
+**Sinal do dom:** As folhas do livro viram sozinhas quando alguém desafia a mesa com injustiça.
+**Fonte:** blackclover.fandom.com/wiki/Magic_Knight
+
+## GRI-EST-trevo-de-cinco-folhas — Caminho da Folha Escura
+`sistema: mana · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_ESTAGIOS`
+**Estágios:** Capa Rasgada → Peso do Aço → Corte Sem Mana → União Silenciosa → Marca de Cinco Folhas
+**Virada do terceiro estágio:** Quem segue aqui descobre a força só depois de falhar e levantar mais uma vez sem magia.
+**Virada do quarto estágio:** Falta equilibrar teimosia e confiança no companheiro sem se partir por dentro.
+**Virada do quinto estágio:** O topo desafia até grandes magos negando o conforto de depender de reserva.
+**Sinal do dom:** Velas de mana piscam fracas perto de quem segura um livro sem brilho.
+**Fonte:** blackclover.fandom.com/wiki/Anti_Magic
+
+## DOJ-EST-capitao-de-divisao — Ascensão nas Treze Divisões
+`sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ESTAGIOS`
+**Estágios:** Aprendiz de Asauchi → Oficial Numerado → Tenente → Candidato a Capitão → Capitão de Divisão
+**Virada do terceiro estágio:** Sustentar o próprio esquadrão no mar aberto sem ceder ao medo vale mais que duelo de pátio.
+**Virada do quarto estágio:** Falta segurar a calma sob pressão pesada enquanto protege feridos no convés.
+**Virada do quinto estágio:** O posto máximo exige ouvir o espírito inteiro da lâmina e arcar com vidas de todo um porto.
+**Sinal do dom:** A lâmina selada vibra quieta na bainha quando o dono enfrenta injustiça cara a cara.
+**Fonte:** bleach.fandom.com/wiki/Captain
+
+## DOJ-EST-lamina-desperta — Despertar da Lâmina Interior
+`sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ESTAGIOS`
+**Estágios:** Eco Mudo → Sussurro no Jinzen → Nome do Shikai → Sombra Materializada → Bankai Pleno
+**Virada do terceiro estágio:** Aprender o primeiro nome verdadeiro pede silêncio sincero diante das próprias falhas.
+**Virada do quarto estágio:** Falta enfrentar o reflexo da própria raiva sem fugir do medo interior.
+**Virada do quinto estágio:** O ápice sela pacto duradouro: quebrar a forma final marca perda quase irreparável.
+**Sinal do dom:** O suor escorre devagar e o ar ao redor pesa quando o dono medita em paz.
+**Fonte:** bleach.fandom.com/wiki/Bankai
+
+## CAC-EST-licenca-de-estrela — Carreira de Licença e Estrelas
+`sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_ESTAGIOS`
+**Estágios:** Candidato → Caçador Sem Estrela → Uma Estrela → Duas Estrelas → Mestre de Três Estrelas
+**Virada do terceiro estágio:** Manter contratos difíceis sem trair companheiros vale mais que vencer uma prova isolada.
+**Virada do quarto estágio:** Falta ensinar discípulos que realmente deixem legado útil em mares distantes.
+**Virada do quinto estágio:** O grau máximo exige feito histórico reconhecido pelo conselho inteiro.
+**Sinal do dom:** O cartão simples abre passagem mas a aura firme no olhar anuncia quem sobreviveu.
+**Fonte:** hunterxhunter.fandom.com/wiki/Hunter_License
+
+## CAC-EST-voto-extremo-nen — Disciplina do Voto de Nen
+`sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_ESTAGIOS`
+**Estágios:** Ten Básico → Zetsu e Ren → Hatsu Inicial → Voto Condicional → Domínio Pleno
+**Virada do terceiro estágio:** Criar uma regra honesta para o próprio dom multiplica a força sem depender de sorte.
+**Virada do quarto estágio:** Falta resistir à tentação de quebrar o limite na hora do desespero.
+**Virada do quinto estágio:** O domínio pleno transforma simples hábito diário em técnica impossível de copiar.
+**Sinal do dom:** A aura muda de calor quando a promessa é lembrada antes do passo inicial.
+**Fonte:** hunterxhunter.fandom.com/wiki/Nen
+
+## SER-EST-forja-do-sol — Disciplina do Aço Solar
+`sistema: respiracao · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_ESTAGIOS`
+**Estágios:** Lenhador da Serra → Recruta da Seleção → Espadachim de Cor → Veterano Noturno → Pilar do Amanhecer
+**Virada do terceiro estágio:** Sobreviver a uma noite inteira sem trair o fôlego define quem carrega espada real.
+**Virada do quarto estágio:** Falta segurar a Respiração de Concentração Total mesmo em repouso ou sono.
+**Virada do quinto estágio:** O grau máximo exige proteger uma ilha inteira sob ataque sem recuar da madrugada.
+**Sinal do dom:** O aço muda discretamente de cor quando sente a firmeza respiratória do dono.
+**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Hashira
+
+## SER-EST-marca-do-pilar — Despertar da Marca do Fôlego
+`sistema: respiracao · cultura: Serras da Respiração (Demon Slayer) · coleção: SERRAS_ESTAGIOS`
+**Estágios:** Fôlego Quebrado → Cadência Calma → Concentração Total → Pulso Rubro → Marca Solar
+**Virada do terceiro estágio:** Aprender a ouvir o próprio batimento sob exaustão abre a porta da força real.
+**Virada do quarto estágio:** Falta sustentar calma limpa com temperatura alta e coração acelerado.
+**Virada do quinto estágio:** A marca final eleva cada forma além do limite comum, cobrando preço duro no corpo.
+**Sinal do dom:** O ar da noite clareia com vapor fino saindo quente dos ombros e da boca.
+**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Demon_Slayer_Mark
+
+## TKI-EST-romper-do-limite — Rito do Limite Quebrado
+`sistema: ki · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_ESTAGIOS`
+**Estágios:** Fôlego Comum → Base Pesada → Salto do Casco → Aura Firme → Romper do Limite
+**Virada do terceiro estágio:** Carregar peso real sem atalho constrói força que não desaba no meio da batalha.
+**Virada do quarto estágio:** Falta segurar calma diante de adversário muito mais rápido sem perder o ritmo.
+**Virada do quinto estágio:** O quinto estágio exige coragem serena para proteger amigos mesmo exausto.
+**Sinal do dom:** O ar vibra leve e a poeira salta calma ao redor dos pés do lutador.
+**Fonte:** dragonball.fandom.com/wiki/Ki
+
+## TKI-EST-despertar-da-aura — Caminho da Aura Elevada
+`sistema: ki · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_ESTAGIOS`
+**Estágios:** Faísca Rasa → Controle Fino → Voo Estável → Rajada Plena → Aura Dourada
+**Virada do terceiro estágio:** Controlar a pressão antes de disparar evita esgotar energia no primeiro minuto.
+**Virada do quarto estágio:** Falta transformar emoção forte em foco claro sem cegar a visão.
+**Virada do quinto estágio:** No topo, a própria postura acalma tempestades curtas e inspira aliados cansados.
+**Sinal do dom:** O cabelo e as mangas balançam para cima mesmo sem brisa forte no pátio.
+**Fonte:** dragonball.fandom.com/wiki/Super_Saiyan
+
+## FER-EST-veterano-de-cerco — Carreira de Veterano de Cerco
+`sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_ESTAGIOS`
+**Estágios:** Recruta da Muralha → Homem de Lança → Capitão de Vanguarda → Escudo de Ponte → Veterano de Cerco
+**Virada do terceiro estágio:** Segurar uma ponte sob chuva sem recuar vale mais que mil desfiles na capital.
+**Virada do quarto estágio:** Falta aprender a ler o terreno e poupar companheiros antes da carga.
+**Virada do quinto estágio:** O grau máximo exige liderar sobreviventes através da pior noite sem perder a honra.
+**Sinal do dom:** As mãos calejadas não tremem nem quando o sino de alerta bate na neblina.
+**Fonte:** berserk.fandom.com/wiki/Band_of_the_Hawk
+
+## FER-EST-cacador-de-apostolos — Trilha do Caçador de Sombras
+`sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_ESTAGIOS`
+**Estágios:** Ferro Comum → Noite em Vigília → Lâmina Marcada → Vontade de Aço → Caçador de Apóstolos
+**Virada do terceiro estágio:** Descobrir que o medo nunca some mas deixa de mandar nas pernas marca a virada real.
+**Virada do quarto estágio:** Falta segurar a própria raiva para não esquecer quem está sendo protegido.
+**Virada do quinto estágio:** O topo desafia até horrores antigos usando teimosia, preparo e confiança mútua.
+**Sinal do dom:** O vento esfria e o aço pesado repousa firme quando a presença ruim se aproxima.
+**Fonte:** berserk.fandom.com/wiki/Apostle
+
+## OFI-EST-alquimista-de-estado — Carreira de Alquimista de Estado
+`sistema: alquimia · cultura: Oficinas da Troca (Fullmetal Alchemist) · coleção: OFICINAS_ESTAGIOS`
+**Estágios:** Aprendiz de Giz → Candidato Técnico → Portador do Relógio → Alquimista de Campo → Mestre de Estado
+**Virada do terceiro estágio:** Consertar um cais ou salvar civis sob prazo curto prova mais que exame em sala limpa.
+**Virada do quarto estágio:** Falta aprender a recusar ordens injustas mesmo diante de patente maior.
+**Virada do quinto estágio:** O grau máximo exige manter ciência fiel à vida humana sem buscar atalho cruel.
+**Sinal do dom:** O relógio de prata bate regular enquanto a poeira de giz sobe firme do desenho.
+**Fonte:** fma.fandom.com/wiki/State_Alchemist
+
+## OFI-EST-mestre-da-troca — Domínio da Troca Equivalente
+`sistema: alquimia · cultura: Oficinas da Troca (Fullmetal Alchemist) · coleção: OFICINAS_ESTAGIOS`
+**Estágios:** Risco em Papel → Círculo Estável → Transmutação Rápida → Leitura de Matéria → Mestre da Troca
+**Virada do terceiro estágio:** Saber exatamente o que não pode ser trocado separa o sábio do imprudente.
+**Virada do quarto estágio:** Falta unir cálculo frio e compaixão prática em situações de pânico real.
+**Virada do quinto estágio:** O topo corrige estruturas inteiras com precisão limpa usando apenas o disponível.
+**Sinal do dom:** Faíscas azuladas correm silenciosas pelas linhas de giz antes da matéria mudar.
+**Fonte:** fma.fandom.com/wiki/Alchemy
+
+## ATO-EST-controle-do-gene — Disciplina e Controle do Gene
+`sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · coleção: DESPERTOS_ESTAGIOS`
+**Estágios:** Desperto Instável → Aluno de Foco → Agente de Campo → Guardião Veterano → Mestre do Próprio Dom
+**Virada do terceiro estágio:** O terceiro passo prova que o desperto não fere aliados mesmo cercado de medo.
+**Virada do quarto estágio:** Falta unir técnica limpa com leitura fria de terreno e inimigos.
+**Virada do quinto estágio:** O auge preserva precisão cirúrgica mesmo sob esgotamento físico severo.
+**Sinal do dom:** A energia biológica surge estável sem tremer vidros nem acender faíscas à toa.
+**Fonte:** x-men.fandom.com/wiki/Mutant_Classification
+
+## ATO-EST-despertar-omega — Escala Ômega e Limite Corporal
+`sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · coleção: DESPERTOS_ESTAGIOS`
+**Estágios:** Faísca Inicial → Dom Ampliado → Escala de Bairro → Escala de Ilha → Despertar Ômega
+**Virada do terceiro estágio:** Dominar área inteira exige respiração regrada e apoio emocional constante.
+**Virada do quarto estágio:** Falta conter o desgaste orgânico que ameaça apagar a consciência em combate longo.
+**Virada do quinto estágio:** Pouquíssimos nomes alcançam escala sem teto aparente na própria especialidade.
+**Sinal do dom:** O ar vibra denso antes mesmo do movimento físico começar.
+**Fonte:** x-men.fandom.com/wiki/Omega-level_Mutants
+
+## DET-EST-detetive-da-noite — Ofício do Detetive da Noite
+`sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_ESTAGIOS`
+**Estágios:** Observador de Rua → Patrulheiro de Cinto → Investigador Veterano → Estrategista da Neblina → Mestre da Contingência
+**Virada do terceiro estágio:** O terceiro passo constrói mapa próprio de informantes e planos contra rivais fortes.
+**Virada do quarto estágio:** Falta segurar calma fria quando o plano quebra em meio a chuva e tiros.
+**Virada do quinto estágio:** O auge contém adversários acima da força humana apenas com preparo e precisão.
+**Sinal do dom:** Silêncio rápido sobre telhado molhado seguido de pista clara largada na mesa.
+**Fonte:** dc.fandom.com/wiki/Batman_(Bruce_Wayne)
+
+## DET-EST-pacto-de-ocultista — Trilha do Pacto de Ocultista
+`sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_ESTAGIOS`
+**Estágios:** Aprendiz de Giz → Vendedor de Amuleto → Exorcista de Beco → Mestre de Contratos → Portador de Dívidas
+**Virada do terceiro estágio:** Todo passo firme exige ler a letra pequena antes de riscar qualquer círculo.
+**Virada do quarto estágio:** Falta aceitar que o custo sempre chega mesmo para quem jura controlar tudo.
+**Virada do quinto estágio:** O nível máximo encara terrores do Portal sem recuar, pagando preço em cada passo.
+**Sinal do dom:** Cheiro breve de enxofre e giz claro apagando maldição sob chuva fina.
+**Fonte:** dc.fandom.com/wiki/John_Constantine

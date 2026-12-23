@@ -75,3 +75,237 @@
 **Falsificação:** Imitações usam óleo comum com corante verde, que solta fumaça preta e apaga no vento.
 **Quem procura:** Masao Fujita e a guarnição do Portal do Inferno.
 **Descrição:** "Uma lanterna pesada de bronze gasto com vidro espesso e chama pálida quase sem calor. Na névoa fechada, a luz recorta vultos que o olho comum não alcança."
+
+## DOJ-ITM-01 — Asauchi de Cabo Preto
+`tipo: arma · sistema: reiatsu · rank: D · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
+**Tipo:** arma
+**Sistema:** reiatsu
+**Origem:** Ilha da Forja Silenciosa
+**Quem usa:** Discípulos novos.
+**Feito por:** Mestres forjadores
+**Efeito:** Espada em branco capaz de absorver aos poucos a essência espiritual de um aprendiz.
+**Custo e limite:** Sem vínculo, corta apenas como aço firme comum.
+**Falsificação:** Espada comum de porto não vibra na palma sob silêncio.
+**Aparência:** Katana simples de lâmina clara limpa, guarda circular escura e cabo enrolado em cordão preto gasto.
+**Fonte:** bleach.fandom.com/wiki/Asauchi
+
+## DOJ-ITM-02 — Bengala Oca de Madeira Clara
+`tipo: arma · sistema: reiatsu · rank: A · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
+**Tipo:** arma
+**Sistema:** reiatsu
+**Origem:** Porto de Karakura Velha
+**Quem usa:** Oficiais disfarçados.
+**Feito por:** Oficina independente
+**Efeito:** Disfarce discreto que esconde uma lâmina bem equilibrada para patrulhas urbanas.
+**Custo e limite:** Se quebrar o fecho de latão, trava o saque rápido.
+**Falsificação:** Bengala comum pesa menos na ponta e soa oca demais.
+**Aparência:** Bastão liso de madeira clara com ponta escura de ferro e alça discreta perto do punho.
+**Fonte:** adaptacao/dojos-lamina-espiritual
+
+## DOJ-ITM-03 — Haori Branco de Capitão
+`tipo: comum · sistema: reiatsu · rank: B · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
+**Tipo:** comum
+**Sistema:** reiatsu
+**Origem:** Seireitei (Ilha da Muralha)
+**Quem usa:** Capitães das divisões.
+**Feito por:** Alfaiates da muralha
+**Efeito:** Identifica patente alta e impõe respeito imediato nos cais aliados.
+**Custo e limite:** Não confere força; falsificar acarreta captura imediata.
+**Falsificação:** Tecido simples amassa fácil e não traz o losango bordado nas costas.
+**Aparência:** Casaco curto branco sem mangas, bem cortado, trazendo número discreto nas costas sobre barra limpa.
+**Fonte:** bleach.fandom.com/wiki/Haori
+
+## DOJ-ITM-04 — Cruz de Prata da Ordem
+`tipo: ferramenta · sistema: reiatsu · rank: B · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
+**Tipo:** ferramenta
+**Sistema:** reiatsu
+**Origem:** Santuário de Wahrwelt
+**Quem usa:** Arqueiros da ordem.
+**Feito por:** Ourives Quincy
+**Efeito:** Serve como ponto de apoio para concentrar energia ambiente e formar arco de luz.
+**Custo e limite:** Perde brilho em porões úmidos fechados sem ar limpo.
+**Falsificação:** Metal comum fica quente rápido e sem corte fino.
+**Aparência:** Pequena cruz de prata clara com cinco pontas delicadas presa a corrente fina escura.
+**Fonte:** bleach.fandom.com/wiki/Quincy_Cross
+
+## DOJ-ITM-05 — Lanterna de Papel Oleado Branco
+`tipo: ferramenta · sistema: reiatsu · rank: E · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
+**Tipo:** ferramenta
+**Sistema:** reiatsu
+**Origem:** Ilha das Lanternas Molhadas
+**Quem usa:** Moradores de Rukongai.
+**Feito por:** Artesãos locais
+**Efeito:** Guia barcos pequenos na neblina durante ritos de despedida ou chuva fina.
+**Custo e limite:** Rasga fácil contra vento forte de alto-mar.
+**Falsificação:** Papel fino comum encharca na primeira garoa.
+**Aparência:** Lanterna redonda branca presa em armação de bambu fino com pequena alça de cordão escuro.
+**Fonte:** adaptacao/dojos-lamina-espiritual
+
+## DOJ-ITM-06 — Pedra de Amolar da Forja
+`tipo: ferramenta · sistema: reiatsu · rank: C · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
+**Tipo:** ferramenta
+**Sistema:** reiatsu
+**Origem:** Ilha da Forja Silenciosa
+**Quem usa:** Espadachins e ferreiros.
+**Feito por:** Ferreiros antigos
+**Efeito:** Preserva o fio de espadas espirituais após longas travessias salgadas.
+**Custo e limite:** Uso brusco demais entorta o gume de lâminas leves.
+**Falsificação:** Pedra de rio comum não segura água fina por igual.
+**Aparência:** Bloco retangular cinza muito liso pousado dentro de pequena caixa de madeira escura aberta.
+**Fonte:** adaptacao/dojos-lamina-espiritual
+
+## DOJ-ITM-07 — Chá Verde de Folha Seca
+`tipo: consumivel · sistema: reiatsu · rank: E · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
+**Tipo:** consumivel
+**Sistema:** reiatsu
+**Origem:** Mosteiro da Geada de Verão
+**Quem usa:** Discípulos e viajantes.
+**Feito por:** Monges do mosteiro
+**Efeito:** Acalma o corpo e ajuda a manter o foco em sessões longas de meditação.
+**Custo e limite:** Sem efeito curativo contra ferimentos abertos.
+**Falsificação:** Erva velha cheira a mofo e perde a cor clara.
+**Aparência:** Lata pequena de barro cozido com tampa de rolha e folhas verdes secas bem enroladas.
+**Fonte:** adaptacao/dojos-lamina-espiritual
+
+## DOJ-ITM-08 — Unguento da Quarta Enfermaria
+`tipo: consumivel · sistema: reiatsu · rank: B · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
+**Tipo:** consumivel
+**Sistema:** reiatsu
+**Origem:** Baía da Quarta Enfermaria
+**Quem usa:** Oficiais e marinheiros.
+**Feito por:** Médicos da Quarta Divisão
+**Efeito:** Alivia cortes fundos e acalma febre causada por choque espiritual.
+**Custo e limite:** Não fecha osso quebrado nem restaura membros.
+**Falsificação:** Pomada barata cheira a gordura sem nota fresca de cânfora.
+**Aparência:** Pote baixo de cerâmica branca tampado com pano atado contendo creme espesso claro.
+**Fonte:** adaptacao/dojos-lamina-espiritual
+
+## DOJ-ITM-09 — Sandálias de Palha Trançada
+`tipo: comum · sistema: reiatsu · rank: E · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
+**Tipo:** comum
+**Sistema:** reiatsu
+**Origem:** Distrito de Rukongai Leste
+**Quem usa:** Aprendizes e civis.
+**Feito por:** Artesãos de bairro
+**Efeito:** Leves e silenciosas em pisos secos de dojô e tábuas quentes de convés.
+**Custo e limite:** Desgastam rápido sobre pedra molhada afiada.
+**Falsificação:** Trança solta abre na primeira corrida.
+**Aparência:** Par simples de sandálias baixas de palha clara com tiras brancas bem firmes no peito do pé.
+**Fonte:** adaptacao/dojos-lamina-espiritual
+
+## DOJ-ITM-10 — Sino Pequeno de Cinza
+`tipo: reliquia · sistema: reiatsu · rank: A · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
+**Tipo:** reliquia
+**Sistema:** reiatsu
+**Origem:** Rocha do Sino de Cinza
+**Quem usa:** Guias funerários.
+**Feito por:** Origem antiga
+**Efeito:** Ressoa grave quando há espíritos perdidos por perto no nevoeiro.
+**Custo e limite:** Barulho chama atenção de monstros famintos se tocado demais.
+**Falsificação:** Sino de latão barato produz timbre agudo e curto.
+**Aparência:** Sino pequeno de ferro cinzento fosco com alça curta gasta e badalo escuro liso.
+**Fonte:** adaptacao/dojos-lamina-espiritual
+
+## DOJ-ITM-11 — Pergaminho de Versos de Bakudō
+`tipo: ferramenta · sistema: reiatsu · rank: B · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
+**Tipo:** ferramenta
+**Sistema:** reiatsu
+**Origem:** Seireitei (Ilha da Muralha)
+**Quem usa:** Alunos das divisões.
+**Feito por:** Arquivistas de Kidō
+**Efeito:** Ajuda aprendizes a memorizar encantamentos de ligação sem errar a cadência.
+**Custo e limite:** Inútil para quem nunca treinou controle de Reiatsu.
+**Falsificação:** Cópia de feira traz caracteres tortos e tinta borrada.
+**Aparência:** Rolo fino de papel creme preso por fita escura trazendo traços limpos em tinta preta.
+**Fonte:** adaptacao/dojos-lamina-espiritual
+
+## DOJ-ITM-12 — Máscara Quebrada das Dunas
+`tipo: reliquia · sistema: reiatsu · rank: A · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
+**Tipo:** reliquia
+**Sistema:** reiatsu
+**Origem:** Dunas Brancas de Hueco
+**Quem usa:** Colecionadores e caçadores.
+**Feito por:** Origem desconhecida
+**Efeito:** Lembrança rara de combates duros no deserto branco; muito disputada por estudiosos.
+**Custo e limite:** Não concede poder ao simples portador e inquieta animais próximos.
+**Falsificação:** Gesso pintado esfarela quando raspado de leve.
+**Aparência:** Metade de máscara branca lisa semelhante a osso antigo com bordas rachadas e marcas vermelhas tênues.
+**Fonte:** adaptacao/dojos-lamina-espiritual
+
+## DOJ-ITM-13 — Leme de Pinho Sagrado
+`tipo: peca_navio · sistema: reiatsu · rank: A · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
+**Tipo:** peca_navio
+**Sistema:** reiatsu
+**Origem:** Fortaleza das Mil Pétalas
+**Quem usa:** Barcos de patrulha.
+**Feito por:** Carpinteiros nobres
+**Efeito:** Mantém rumo sereno mesmo nas correntes fechadas da Garganta.
+**Custo e limite:** Exige verniz anual para não rachar com maresia salgada.
+**Falsificação:** Pinho comum entorta em poucas semanas de uso pesado.
+**Aparência:** Leme firme de madeira clara avermelhada com aros finos de ferro escuro bem ajustados.
+**Fonte:** adaptacao/dojos-lamina-espiritual
+
+## DOJ-ITM-14 — Sino de Proa Antimareia
+`tipo: peca_navio · sistema: reiatsu · rank: B · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
+**Tipo:** peca_navio
+**Sistema:** reiatsu
+**Origem:** Cais dos Afogados Brancos
+**Quem usa:** Escunas e patrulhas.
+**Feito por:** Ferreiros costeiros
+**Efeito:** Emite batida grave capaz de avisar navios amigos em neblina fechada.
+**Custo e limite:** Pode denunciar o casco para inimigos atentos.
+**Falsificação:** Bronze fino demais racha no primeiro inverno forte.
+**Aparência:** Sino de proa em metal escuro com argola grossa de amarração e pequena cruz gravada.
+**Fonte:** adaptacao/dojos-lamina-espiritual
+
+## DOJ-ITM-15 — Poção de Recuperação da Lagoa
+`tipo: consumivel · sistema: reiatsu · rank: S · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
+**Tipo:** consumivel
+**Sistema:** reiatsu
+**Origem:** Templo da Lagoa de Sangue
+**Quem usa:** Capitães de topo.
+**Feito por:** Curandeiros da Lagoa
+**Efeito:** Recupera exaustão severa após duelos longos devolvendo vigor rapidamente.
+**Custo e limite:** Raríssima; dose excessiva provoca calor insuportável por horas.
+**Falsificação:** Água corada comum não solta vapor leve ao abrir a rolha.
+**Aparência:** Frasco arredondado de vidro espesso escuro contendo líquido vermelho-claro morno e tampa de madeira.
+**Fonte:** adaptacao/dojos-lamina-espiritual
+
+## DOJ-ITM-16 — Faixa Branca de Treino Pesado
+`tipo: comum · sistema: reiatsu · rank: D · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
+**Tipo:** comum
+**Sistema:** reiatsu
+**Origem:** Ilha das Chamas de Yamamoto
+**Quem usa:** Soldados e tenentes.
+**Feito por:** Oficina da Primeira Divisão
+**Efeito:** Firma punhos e cintura durante treinos longos de esgrima e corrida.
+**Custo e limite:** Apenas suporte físico; encharcada pesa bastante.
+**Falsificação:** Algodão ralo desfia logo na primeira lavagem.
+**Aparência:** Tira comprida de tecido grosso branco enrolada em rolo limpo com costuras firmes nas pontas.
+**Fonte:** adaptacao/dojos-lamina-espiritual
+
+## DOJ-ITM-17 — Faca Curta de Resgate
+`tipo: arma · sistema: reiatsu · rank: C · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
+**Tipo:** arma
+**Sistema:** reiatsu
+**Origem:** Porto de Karakura Velha
+**Quem usa:** Fullbringers e marujos.
+**Feito por:** Oficina de cais
+**Efeito:** Boa para cortar cabos enroscados ou se defender em beco estreito.
+**Custo e limite:** Alcance curto demais contra lanças e katanas.
+**Falsificação:** Lâmina sem têmpera entorta contra madeira dura.
+**Aparência:** Faca reta de aço fosco com cabo escuro ranhurado e bainha prática de couro preto.
+**Fonte:** adaptacao/dojos-lamina-espiritual
+
+## DOJ-ITM-18 — Anel Antigo de Madeira Negra
+`tipo: artefato · sistema: reiatsu · rank: S · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
+**Tipo:** artefato
+**Sistema:** reiatsu
+**Origem:** Muken das Profundezas
+**Quem usa:** Guardas veteranos.
+**Feito por:** Origem selada
+**Efeito:** Acalma ruídos espirituais perto do pulso durante missões em áreas instáveis.
+**Custo e limite:** Não protege contra ataques diretos nem quebra selos.
+**Falsificação:** Madeira tingida flutua demais na mão e perde cor rápido.
+**Aparência:** Anel largo polido de madeira muito escura sem brilho exagerado trazendo risco fino interno.
+**Fonte:** adaptacao/dojos-lamina-espiritual

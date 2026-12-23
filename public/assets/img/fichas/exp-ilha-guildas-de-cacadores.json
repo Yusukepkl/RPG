@@ -1,0 +1,98 @@
+[
+  {
+    "id": "CAC-ILH-ilha-da-baleia-porto",
+    "nome": "Porto da Ilha da Baleia",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/east-blue.md",
+    "aparencia": "Enseada verde tranquila com pequeno trapiche de madeira clara, casas humildes de telhado inclinado e mata alta subindo a colina atrás, barcos pesqueiros amarrados em água mansa sob sol claro sem gente em foco. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-ILH-torre-celestial-arena",
+    "nome": "Torre Celestial (Cais das Lutas)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/west-blue.md",
+    "aparencia": "Grande torre esbelta de pedra clara dominando quarteirões cheios de toldos e pequenas bandeiras ao redor de docas cheias de embarcações, sol firme quase sem nuvens sobre mar azul limpo sem pessoas em destaque. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-ILH-yorknew-leilao-velho",
+    "nome": "Yorknew (Porto dos Leilões)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/west-blue.md",
+    "aparencia": "Cais imponente de pedra escura com edifícios altos iluminados por janelas quentes, armazéns largos e chaminés soltando fumaça leve sob chuva fina de outono e mar agitado diante das docas fechadas. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-ILH-cidade-meteoro-sucata",
+    "nome": "Cidade Meteoro (Ilha de Sucata)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/west-blue.md",
+    "aparencia": "Litoral áspero marcado por morros enormes de ferro velho e construções improvisadas de chapa escura sob céu cinzento seco, poeira baixa no cais deserto e ondas escuras batendo em pedras enferrujadas. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-ILH-ilha-da-ganancia-anel",
+    "nome": "Ilha da Ganância (Anel das Cartas)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/grand-line.md",
+    "aparencia": "Ilha circular verde cercada por anel simétrico de recifes claros e pequenas vilas de telhados coloridos espalhadas junto a enseadas calmas, céu estrelado claro ou entardecer sereno sem navios grandes próximos. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-ILH-porto-de-kakin",
+    "nome": "Porto Imperial de Kakin",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/grand-line.md",
+    "aparencia": "Grandes docas de pedra polida e guindastes altos erguidos para embarcações monumentais, bandeiras azul-escuras ao vento acima de edifícios claros alinhados sob céu limpo e mar firme sem gente em foco. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-ILH-arquipelago-ngl-verde",
+    "nome": "Arquipélago NGL (Costa Verde)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/grand-line.md",
+    "aparencia": "Ilhas de floresta densa sem estradas de metal nem torres altas, pequenas cabanas de palha escondidas atrás de praias desertas e enseadas rasas sob chuva fina quente e nuvens baixas. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-ILH-sede-da-associacao",
+    "nome": "Sede da Associação dos Caçadores",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/grand-line.md",
+    "aparencia": "Edifício moderno alto de linhas claras e janelas amplas junto a pátios limpos e cais organizado sobre canal azul largo, vento firme balançando bandeiras discretas sob luz diurna aberta. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-ILH-monte-kukuroo-portoes",
+    "nome": "Monte Kukuroo (Portões de Teste)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/novo-mundo.md",
+    "aparencia": "Pico vulcânico escuro cercado por floresta fechada sob neblina fria, enorme muro de pedra cinza com portões maciços de ferro no sopé e enseada solitária silenciosa em mar frio. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-ZNP-litoral-do-continente-proibido",
+    "nome": "Litoral do Continente Proibido",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/outros-mares.md",
+    "aparencia": "Costão imenso de árvores desconhecidas e falésias escuras sumindo sob tempestade cinza e neblina pesada, ondas violentas batendo em recifes traiçoeiros sem nenhum barco próximo nem sinal de civilização. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-ZNP-palacio-das-formigas",
+    "nome": "Palácio Abandonado das Formigas",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/outros-mares.md",
+    "aparencia": "Grande palácio parcialmente rachado sobre colina verde cercada por muros quebrados e poeira fina baixa, torres escuras silenciosas sob céu cinza claro e acesso costeiro vazio sem pessoas. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-ZNP-ninho-da-calamidade-bruma",
+    "nome": "Ninho da Calamidade da Bruma",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/outros-mares.md",
+    "aparencia": "Ilhota pedregosa quase invisível envolta em neblina branca espessa espelhando água imóvel cinzenta, raízes retorcidas escuras emergindo da praia rasa sob silêncio pesado sem figuras humanas visíveis. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
+    "arquivo": null
+  }
+]

@@ -1,0 +1,146 @@
+[
+  {
+    "id": "DET-ITM-01",
+    "nome": "Cinto de Utilidades Reforçado",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/portos-de-detetives.md",
+    "aparencia": "Cinto grosso de couro escuro com fivelas de latão fosco e oito estojos pequenos alinhados pousado sobre pergaminho amarelado gasto, sem mãos. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ITM-02",
+    "nome": "Bumerangue de Aço Escuro",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/portos-de-detetives.md",
+    "aparencia": "Lâmina curva leve cinza-escura em forma simples de asa metálica lisa apoiada sobre pedra lisa fria de cais sob luz lateral calma. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas. Apoio limpo com luz lateral revelando sinais reais de uso.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ITM-03",
+    "nome": "Arco Composto de Madeira Escura",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/portos-de-detetives.md",
+    "aparencia": "Arco curvo fino verde-escuro com empunhadura de couro gasto e roldanas discretas repousando inteiro sobre tábua de carvalho escura gasta, sem pessoas. Objeto inteiro apoiado sobre pedra lisa fria de cais, luz natural lateral revelando textura e marcas antigas, sem mãos.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ITM-04",
+    "nome": "Isqueiro de Latão de Soho",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/portos-de-detetives.md",
+    "aparencia": "Isqueiro retangular pequeno de latão riscado com tampa gasta aberta mostrando pequena chama firme sobre pano cru limpo de oficina. Peça inteira dobrada ou pousada sobre pano cru limpo de oficina, luz branda diurna e enquadramento aberto, sem gente. Apoio limpo com luz lateral revelando sinais reais de uso.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ITM-05",
+    "nome": "Lupa de Mesa com Lente Dupla",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/portos-de-detetives.md",
+    "aparencia": "Lupa curta de cabo escuro de madeira com aro redondo simples de latão sobre pergaminho amarelado gasto sob luz suave diurna. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ITM-06",
+    "nome": "Cápsula de Fumaça Densa",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/portos-de-detetives.md",
+    "aparencia": "Cilindro pequeno metálico cinza fosco lacrado com anel curto superior descansando sobre pedra lisa fria de cais sob luz branda. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas. Apoio limpo com luz lateral revelando sinais reais de uso.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ITM-07",
+    "nome": "Frasco de Antídoto Geral",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/portos-de-detetives.md",
+    "aparencia": "Vidro curto âmbar grosso fechado com tampa metálica justa e rótulo simples em branco sobre pano cru limpo sob iluminação natural. Objeto inteiro apoiado sobre pedra lisa fria de cais, luz natural lateral revelando textura e marcas antigas, sem mãos.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ITM-08",
+    "nome": "Selo de Giz e Sal Grosso",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/portos-de-detetives.md",
+    "aparencia": "Saquinho claro de tecido aberto mostrando sal branco grosso junto a bastão curto de giz sobre tábua de carvalho escura gasta. Peça inteira dobrada ou pousada sobre pano cru limpo de oficina, luz branda diurna e enquadramento aberto, sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ITM-09",
+    "nome": "Gancho de Telhado com Cabo",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/portos-de-detetives.md",
+    "aparencia": "Garra pequena escura de três pontas presa a bobina firme de corda fina preta apoiada sobre pedra lisa fria de cais, sem mãos. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ITM-10",
+    "nome": "Lanterna a Gás de Cobertura",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/portos-de-detetives.md",
+    "aparencia": "Lampião metálico escuro robusto com grade fina protetora e alça larga curva sobre tábua de carvalho escura gasta sob luz lateral morna. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas. Apoio limpo com luz lateral revelando sinais reais de uso.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ITM-11",
+    "nome": "Maça de Aço Celeste",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/portos-de-detetives.md",
+    "aparencia": "Maça curta de cabo escuro com cabeça metálica lisa de pontas rombas douradas foscas deitada inteira sobre pano cru limpo de oficina. Objeto inteiro apoiado sobre pedra lisa fria de cais, luz natural lateral revelando textura e marcas antigas, sem mãos.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ITM-12",
+    "nome": "Café Preto Forte em Garrafa",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/portos-de-detetives.md",
+    "aparencia": "Garrafa metálica pequena verde-escura gasta com copo de tampa simples aberta ao lado sobre tábua de carvalho escura sob luz natural. Peça inteira dobrada ou pousada sobre pano cru limpo de oficina, luz branda diurna e enquadramento aberto, sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ITM-13",
+    "nome": "Máscara de Filtro de Carvão",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/portos-de-detetives.md",
+    "aparencia": "Máscara curta preta flexível com dois cartuchos redondos pequenos laterais apoiada sobre pedra lisa fria de cais sob luz lateral calma. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ITM-14",
+    "nome": "Moeda Dupla Riscada",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/portos-de-detetives.md",
+    "aparencia": "Moeda grossa prateada gasta exibindo face riscada funda em cruz simples repousando sobre pergaminho amarelado gasto sob luz branda diurna. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas. Apoio limpo com luz lateral revelando sinais reais de uso.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ITM-15",
+    "nome": "Soro de Vigor em Ampola",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/portos-de-detetives.md",
+    "aparencia": "Tubo pequeno de vidro grosso cheio de fluido verde claro translúcido com tampa metálica sobre pano cru limpo de laboratório, sem pessoas. Objeto inteiro apoiado sobre pedra lisa fria de cais, luz natural lateral revelando textura e marcas antigas, sem mãos.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ITM-16",
+    "nome": "Caderno de Cópia de Provas",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/portos-de-detetives.md",
+    "aparencia": "Caderno compacto fechado de capa dura cinza preso por fita simples de tecido escuro sobre tábua de carvalho escura gasta. Peça inteira dobrada ou pousada sobre pano cru limpo de oficina, luz branda diurna e enquadramento aberto, sem gente. Apoio limpo com luz lateral revelando sinais reais de uso.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ITM-17",
+    "nome": "Bastão Retrátil de Choque Leve",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/portos-de-detetives.md",
+    "aparencia": "Dois bastões finos pretos lisos com detalhe azul discreto e empunhadura firme alinhados sobre pedra lisa fria de cais, sem mãos. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ITM-18",
+    "nome": "Baralho de Velas de Cera Negra",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/portos-de-detetives.md",
+    "aparencia": "Conjunto pequeno de velas escuras curtas amarradas juntas com fio fino de cânhamo sobre pergaminho amarelado gasto sob luz morna lateral. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas. Apoio limpo com luz lateral revelando sinais reais de uso.",
+    "arquivo": null
+  }
+]

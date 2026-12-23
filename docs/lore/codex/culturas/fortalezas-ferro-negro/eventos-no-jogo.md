@@ -64,3 +64,83 @@
 [mestre] **Escolha A 4:** O lampião pega. {1} diz o nome de quem o usava e bate o ferro duas vezes.
 [mestre] **Escolha B 4:** A sopa é grossa, e a cantoria é seca. No terceiro verso o bando já canta no tempo certo.
 <!-- dados: {"_col":"CULTURE_EVENTS","_ord":89,"id":"EVC-090","culture":8,"scope":"festa","title":"Dia do Lampião Limpo","regions":["North Blue"],"figures":["PESSOA-GERVASIO-CALDAS"],"t":{"sinal":"§Sinal","a":["Desfiar uma corda para o pavio","É corda do navio","casco","§Escolha A 4",1],"b":["Bater ferro na trave e entrar","Quem entra sem bater volta","","§Escolha B 4",1,["alegria"]]}} -->
+
+## FER-EV-01 — Pão Quente e Ferrugem
+`cultura: Fortalezas do Ferro Negro (Berserk) · região: North Blue · tipo: encontro · figuras: FER-ORG-01 · coleção: FERRO_EVENTOS`
+[mestre] **Sinal:** Cheiro de pão escuro e brasa quente escapa da porta em {ilha} enquanto {1} oferece caldo a viajantes molhados.
+[mestre] **Escolha A 1:** Aceitar uma caneca e dividir histórias honestas da estrada
+[mestre] **Escolha A 4:** O descanso aquece os dedos e rende dica boa sobre o canal.
+[mestre] **Escolha B 1:** Ajudar a empilhar madeira seca sob o toldo
+[mestre] **Escolha B 4:** A gentileza prática garante repouso seguro até amanhecer.
+[mestre] **Escolha C 1:** Reclamar da comida dura em voz alta
+[mestre] **Escolha C 4:** O silêncio seco encerra o convite na mesma hora.
+
+## FER-EV-02 — Saco de Sal na Encosta
+`cultura: Fortalezas do Ferro Negro (Berserk) · região: Grand Line · tipo: encontro · figuras: FER-CAN-farnese-vandimion · coleção: FERRO_EVENTOS`
+[mestre] **Sinal:** Debaixo da chuva mansa em {ilha}, {1} confere cuidadosamente nós de proteção ao redor da barraca pequena.
+[mestre] **Escolha A 1:** Oferecer ajuda para cobrir a linha seca antes do vento virar
+[mestre] **Escolha A 4:** A atenção calma rende agradecimento sincero e respeito novo.
+[mestre] **Escolha B 1:** Perguntar sobre a ordem e o cuidado dos feridos
+[mestre] **Escolha B 4:** A resposta honesta revela força humilde atrás do passado duro.
+[mestre] **Escolha C 1:** Zombar da superstição diante do grupo
+[mestre] **Escolha C 4:** O olhar sério fecha a conversa sem erguer a espada.
+
+## FER-EV-03 — Travessura de Pó Brilhante
+`cultura: Fortalezas do Ferro Negro (Berserk) · região: Grand Line · tipo: encontro · figuras: FER-CAN-puck · coleção: FERRO_EVENTOS`
+[mestre] **Sinal:** Uma pequena luz brincalhona gira acima dos barris em {ilha} enquanto {1} provoca quem está de cara feia.
+[mestre] **Escolha A 1:** Rir junto e dividir um pedaço de bolo doce
+[mestre] **Escolha A 4:** A brincadeira leve espanta o cansaço de toda a tripulação.
+[mestre] **Escolha B 1:** Perguntar sobre o caminho mais calmo até a floresta
+[mestre] **Escolha B 4:** A resposta animada indica ótimo atalho longe de recifes.
+[mestre] **Escolha C 1:** Tentar espantar a luz com pano molhado
+[mestre] **Escolha C 4:** O sorriso travesso some atrás da vela deixando zoeira na proa.
+
+## FER-EV-04 — Espada de Madeira na Praça
+`cultura: Fortalezas do Ferro Negro (Berserk) · região: North Blue · tipo: encontro · figuras: FER-CAN-isidro · coleção: FERRO_EVENTOS`
+[mestre] **Sinal:** No canto seco do cais em {ilha}, {1} treina golpes rápidos reclamando que quer ficar famoso logo.
+[mestre] **Escolha A 1:** Ensinar uma base simples firme com humor calmo
+[mestre] **Escolha A 4:** A empolgação rende um amigo leal e muitas perguntas.
+[mestre] **Escolha B 1:** Elogiar o esforço sem prometer atalho fácil
+[mestre] **Escolha B 4:** O conselho sincero faz o garoto respirar mais calmo.
+[mestre] **Escolha C 1:** Dizer que criança nunca sobrevive no norte
+[mestre] **Escolha C 4:** A careta teimosa promete prova dura na próxima parada.
+
+## FER-EV-05 — Névoa Imóvel no Lago Rubro
+`cultura: Fortalezas do Ferro Negro (Berserk) · região: Portal do Inferno · tipo: zona_perigosa · figuras: FER-ORG-28 · coleção: FERRO_EVENTOS`
+[mestre] **Sinal:** O vento morre de repente em {ilha} e {1} manda amarrar as luzes baixas perto da água parada.
+[mestre] **Escolha A 1:** Seguir na bússola firme sem acender sinalizador
+[mestre] **Escolha A 4:** A saída lenta atravessa a faixa ruim em segurança.
+[mestre] **Escolha B 1:** Marcar a borda com sal grosso e aguardar a brisa
+[mestre] **Escolha B 4:** O preparo evita pânico entre os marujos novatos.
+[mestre] **Escolha C 1:** Remar forte no escuro gritando pelo cais
+[mestre] **Escolha C 4:** O eco atrai sombras obrigando recuo desgastante.
+
+## FER-EV-06 — Galeria Fria do Abismo
+`cultura: Fortalezas do Ferro Negro (Berserk) · região: Grand Line · tipo: zona_perigosa · figuras: FER-ORG-20 · coleção: FERRO_EVENTOS`
+[mestre] **Sinal:** Vapor gelado sobe de fendas largas em {ilha}; {1} testa uma pedra antes de firmar o pé.
+[mestre] **Escolha A 1:** Avançar com corda ligada ao grupo inteiro
+[mestre] **Escolha A 4:** Ninguém escorrega na lama e a volta sai limpa.
+[mestre] **Escolha B 1:** Cobrir a abertura pequena com tábuas firmes
+[mestre] **Escolha B 4:** O conserto rápido ajuda outras patrulhas depois.
+[mestre] **Escolha C 1:** Descer sozinho atrás de metal abandonado
+[mestre] **Escolha C 4:** A queda curta machuca o ombro sem trazer prêmio.
+
+## FER-EV-07 — Ventos Pesados na Cidadela Escura
+`cultura: Fortalezas do Ferro Negro (Berserk) · região: Portal do Inferno · tipo: zona_perigosa · figuras: FER-ORG-29 · coleção: FERRO_EVENTOS`
+[mestre] **Sinal:** Cinza fina entra nos casacos em {ilha} enquanto {1} alerta para não olhar demais as torres altas.
+[mestre] **Escolha A 1:** Manter cabeça baixa e seguir pelo caminho marcado
+[mestre] **Escolha A 4:** O grupo sai inteiro sem perder lucidez na névoa.
+[mestre] **Escolha B 1:** Resgatar um saco de mantimentos de barco abandonado
+[mestre] **Escolha B 4:** O ganho prático ajuda a alimentar o posto adiante.
+[mestre] **Escolha C 1:** Gritar desafio diante dos muros escuros
+[mestre] **Escolha C 4:** O eco pesado traz frio súbito e pressa na fuga.
+
+## FER-EV-08 — Estalagem da Encosta
+`cultura: Fortalezas do Ferro Negro (Berserk) · região: North Blue · tipo: encontro · figuras: FER-CAN-luka · coleção: FERRO_EVENTOS`
+[mestre] **Sinal:** Sob uma lanterna limpa em {ilha}, {1} divide caldo quente com refugiados sem perguntar nome ou dívida.
+[mestre] **Escolha A 1:** Doar um pouco de pão seco e água boa da dispensa
+[mestre] **Escolha A 4:** A gentileza sincera ilumina a noite e ganha notícias úteis.
+[mestre] **Escolha B 1:** Ajudar a consertar a porta solta contra o vento
+[mestre] **Escolha B 4:** O trabalho firme protege famílias inteiras até a manhã.
+[mestre] **Escolha C 1:** Tratar os refugiados com desprezo seco
+[mestre] **Escolha C 4:** O olhar firme deixa claro quem manda naquela porta.

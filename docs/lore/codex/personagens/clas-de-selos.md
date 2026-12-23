@@ -345,3 +345,651 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "O Novo Mundo engole gente todo dia; pelo menos os nomes eu guardo direito."
 **Papel:** Escriba portuário; quer salvar arquivos civis longe de guerra.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":15,"id":"PESSOA-KOJIRO-SAITO","name":"Kojiro Saito","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Clãs de Selos (Naruto)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"escriba portuário","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Novo Mundo","locId":null,"place":"Arquipélago da Vila do Sol Selado","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":44,"ageGroup":"adulto","common":true,"tags":["civil","Novo Mundo"]} -->
+
+## SEL-CAN-sakura-haruno — Sakura Haruno
+`obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: A · região: North Blue · coleção: SELOS_CANON`
+**Cultura e subcultura:** Clãs de Selos (Naruto) (Vila da Folha Oculta)
+**Ilha:** Vila da Folha Oculta
+**Facção:** Vilas da Folha Costeira
+**Classe e poder:** Médico/Combatente · Chakra médico e força física
+**Aparência:** Jovem adulta de pele clara, olhos verdes firmes e cabelo rosa curto liso com franja presa atrás da orelha por bandana escura. Veste túnica vermelha sem mangas sobre calça escura de viagem, luvas pretas simples e bolsa médica na cintura diante de um jardim calmo de cedros sob manhã limpa.
+**Voz:** Direta, prática e decidida; não tolera preguiça nem descuido com ferimentos.
+**Gesto:** Ajusta a luva preta fechando o punho firme antes de falar.
+**Quer / Evita:** Salvar feridos e honrar o posto médico / depender dos outros em hora ruim.
+**Trato:** Acolhedora com pacientes, severa com descuidados, firme contra invasores.
+**Laços:** Tsunade, Naruto e Sasuke.
+**Fala 1:** Se veio aqui escondendo febre ou corte aberto, senta logo nesse banco antes que eu perca a paciência. Medicina não aceita teimosia.
+**Fala 2:** Força bruta ajuda a abrir passagem, mas cabeça limpa e mão firme salvam a tripulação inteira depois que a poeira baixa.
+**Fonte:** naruto.fandom.com/wiki/Sakura_Haruno
+
+## SEL-CAN-tsunade — Tsunade
+`obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: SS · região: Grand Line · coleção: SELOS_CANON`
+**Cultura e subcultura:** Clãs de Selos (Naruto) (Vila da Folha Oculta / Rotas da Grand Line)
+**Ilha:** Vila da Folha Oculta / Rotas da Grand Line
+**Facção:** Conselho dos Cinco Portos
+**Classe e poder:** Líder/Médico · Chakra médico e força extrema
+**Aparência:** Mulher alta de pele clara, cabelo loiro longo preso em dois rabos-de-cavalo baixos, olhos âmbar e pequena marca escura em losango na testa. Veste quimono cinza curto com faixa larga escura sob casaco verde comprido aberto nos ombros, apoiando uma mão no balcão de madeira ao lado de duas taças.
+**Voz:** Voz forte, impaciente e irônica; mistura bronca dura com coração enorme.
+**Gesto:** Bate os nós dos dedos na mesa e solta um suspiro alto.
+**Quer / Evita:** Proteger jovens aprendizes e manter clínicas abertas / perder outra pessoa amada em guerra.
+**Trato:** Exigente com estranhos, leal aos discípulos, arrasadora diante de covardia.
+**Laços:** Jiraiya, Orochimaru e Sakura.
+**Fala 1:** Aposta aqui não é sorte, é aviso: eu nunca perco uma briga quando tem gente ferida atrás da minha porta.
+**Fala 2:** Médico bom não chora antes de fechar a ferida. Lava as mãos, traz luz forte e sai da minha frente.
+**Fonte:** naruto.fandom.com/wiki/Tsunade
+
+## SEL-CAN-minato-namikaze — Minato Namikaze
+`obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: SS · região: North Blue · coleção: SELOS_CANON`
+**Cultura e subcultura:** Clãs de Selos (Naruto) (Vila da Folha Oculta)
+**Ilha:** Vila da Folha Oculta
+**Facção:** Conselho dos Cinco Portos
+**Classe e poder:** Capitão/Estrategista · Fuinjutsu e velocidade
+**Aparência:** Homem esguio de pele clara, cabelo loiro espetado com mechas longas dos lados, olhos azuis serenos e sorriso tranquilo. Veste colete verde escuro sobre uniforme naval escuro e capa branca longa marcada por chamas vermelhas na barra, segurando uma kunai de três pontas diante de muralhas de pedra ao entardecer.
+**Voz:** Educado, humilde e muito rápido no raciocínio; acalma o ambiente mesmo no perigo.
+**Gesto:** Gira uma kunai nos dedos com suavidade enquanto escuta.
+**Quer / Evita:** Evitar mortes desnecessárias nas fronteiras / chegar tarde demais onde um amigo precisa.
+**Trato:** Gentil com visitantes, firme com aliados, letal em fração de segundo contra ameaças.
+**Laços:** Jiraiya, Kakashi e Naruto.
+**Fala 1:** Desculpa se assustei seu vigia no cais, prometo que entrei pela escada principal. Prefiro conversar cinco minutos a gastar um selo à toa.
+**Fala 2:** Velocidade sem direção só leva a gente para o erro mais depressa. Escolhe bem o lugar onde quer estar quando a fumaça baixar.
+**Fonte:** naruto.fandom.com/wiki/Minato_Namikaze
+
+## SEL-CAN-hashirama-senju — Hashirama Senju
+`obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: SSS · região: Novo Mundo · coleção: SELOS_CANON`
+**Cultura e subcultura:** Clãs de Selos (Naruto) (Vale das Duas Estátuas)
+**Ilha:** Vale das Duas Estátuas
+**Facção:** Memória da Folha Antiga
+**Classe e poder:** Líder/Combatente · Senjutsu e madeira
+**Aparência:** Homem alto e robusto de pele bronzeada clara, cabelo preto muito longo liso e olhar acolhedor cheio de calma. Veste armadura tradicional vermelha escura sobre roupa simples negra com ombreiras largas e protetor de testa metálico, apoiando a mão aberta sobre um parapeito de madeira cercado por cedros altos.
+**Voz:** Franco, caloroso e às vezes dramático; ri alto mas fala muito sério sobre paz.
+**Gesto:** Cruza os braços satisfeito antes de cair em risada curta.
+**Quer / Evita:** Unir vilas rivais em acordos justos / repetir o sangue derramado entre clãs.
+**Trato:** Aberto com estranhos, protetor com aliados, incontornável quando a vila corre risco.
+**Laços:** Tobirama e Madara.
+**Fala 1:** Paredes de pedra servem só até alguém descobrir que uma mesa comprida com comida quente resolve metade das rixas antigas.
+**Fala 2:** Eu não busco vencedor perfeito numa briga de cais. Só quero que as crianças durmam em paz quando a lua subir.
+**Fonte:** naruto.fandom.com/wiki/Hashirama_Senju
+
+## SEL-CAN-tobirama-senju — Tobirama Senju
+`obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: SS · região: North Blue · coleção: SELOS_CANON`
+**Cultura e subcultura:** Clãs de Selos (Naruto) (Vila da Folha Oculta)
+**Ilha:** Vila da Folha Oculta
+**Facção:** Memória da Folha Antiga
+**Classe e poder:** Estrategista/Combatente · Água e selos
+**Aparência:** Homem alto de pele clara, cabelo branco curto espetado, olhos vermelhos severos e três marcas finas no rosto. Veste armadura azul-escura com gola alta de pelo claro sobre traje simples escuro, postura rígida e olhar vigilante junto a uma ponte de pedra molhada sob céu cinzento de inverno.
+**Voz:** Seco, analítico e prudente; sempre pensa nos riscos antes da festa.
+**Gesto:** Ajeita o punho na gola de pelo e mede o movimento em volta.
+**Quer / Evita:** Garantir instituições seguras e regras claras / apostar tudo em boa vontade cega.
+**Trato:** Rigoroso com forasteiros, objetivo com aliados, direto em duelo.
+**Laços:** Hashirama e Hiruzen.
+**Fala 1:** Respeito boas intenções, capitão, mas intenção não calafeta barco furado. Me diga como pretende pagar o preço se o acordo falhar.
+**Fala 2:** Uma vila dura mais quando aprende a escrever regra limpa do que quando depende da coragem de um único chefe.
+**Fonte:** naruto.fandom.com/wiki/Tobirama_Senju
+
+## SEL-CAN-madara-uchiha — Madara Uchiha
+`obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: SSS · região: Novo Mundo · coleção: SELOS_CANON`
+**Cultura e subcultura:** Clãs de Selos (Naruto) (Vale das Duas Estátuas)
+**Ilha:** Vale das Duas Estátuas
+**Facção:** Exilados do Vale
+**Classe e poder:** Combatente/Estrategista · Linhagem ocular e fogo
+**Aparência:** Homem alto de pele clara, cabelo preto volumoso e comprido cobrindo parte da testa e olhar intenso frio. Veste armadura vermelha antiga gasta sobre traje escuro de gola alta com leque grande de guerra apoiado nas costas, encarando o horizonte cinzento de um penhasco alto com vento forte.
+**Voz:** Solene, orgulhoso e calmo; fala como quem olha séculos de falha humana.
+**Gesto:** Cruza os braços diante do peito e fecha levemente um olho.
+**Quer / Evita:** Impor paz definitiva sem mentiras / aceitar acordos frágeis feitos por medo.
+**Trato:** Desdenhoso com comuns, respeitoso apenas com rivais de peso, devastador em combate.
+**Laços:** Hashirama e Obito.
+**Fala 1:** Vocês repetem a mesma promessa em cada porto novo esperando resultado diferente. Só a força de verdade muda o rumo das marés.
+**Fala 2:** Quando a esperança vira desculpa para adiar o choque, prefiro encerrar o assunto de uma vez antes que piore.
+**Fonte:** naruto.fandom.com/wiki/Madara_Uchiha
+
+## SEL-CAN-obito-uchiha — Obito Uchiha
+`obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: SS · região: Novo Mundo · coleção: SELOS_CANON`
+**Cultura e subcultura:** Clãs de Selos (Naruto) (Costa da Chuva Eterna)
+**Ilha:** Costa da Chuva Eterna
+**Facção:** Nuvem Vermelha (oculto)
+**Classe e poder:** Estrategista/Batedor · Linhagem ocular e espaço
+**Aparência:** Homem de porte médio com pele clara, cabelo preto curto espetado e metade do rosto marcada por cicatrizes antigas. Veste manto escuro largo com nuvens discretas ou capa de viagem simples, apoiando uma mão sobre o corrimão de ferro molhado sob chuva fina e luz alaranjada distante.
+**Voz:** Alterna ironia branda e frieza seca; evita pronunciar o próprio passado.
+**Gesto:** Inclina a máscara ou o rosto em sombra antes de responder.
+**Quer / Evita:** Apagar a dor que considera incurável / admitir que ainda duvida da própria escolha.
+**Trato:** Misterioso com estranhos, frio com parceiros, implacável contra quem cruza o plano.
+**Laços:** Kakashi e Minato.
+**Fala 1:** Não precisa decorar o nome de quem passa pela chuva só uma noite. A pergunta certa é se você quer sobreviver ao próximo porto.
+**Fala 2:** Promessas feitas no calor da juventude apodrecem rápido quando a estrada fecha. Aprende cedo a não apostar tudo em palavras.
+**Fonte:** naruto.fandom.com/wiki/Obito_Uchiha
+
+## SEL-CAN-pain-nagato — Pain (Nagato)
+`obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: SSS · região: Grand Line · coleção: SELOS_CANON`
+**Cultura e subcultura:** Clãs de Selos (Naruto) (Costa da Chuva Eterna)
+**Ilha:** Costa da Chuva Eterna
+**Facção:** Ordem da Nuvem Vermelha
+**Classe e poder:** Líder/Combatente · Gravidade e selos
+**Aparência:** Homem alto e magro de pele clara, cabelo laranja curto espetado, olhos claros em anéis concêntricos e pequenos pinos metálicos discretos no rosto. Veste manto preto comprido de gola alta com nuvens vermelhas bordadas e sandálias escuras, parado no topo de torre cinza sob chuva contínua.
+**Voz:** Grave, pausado e cerimonioso; fala como juiz cansado de guerras alheias.
+**Gesto:** Abre levemente as palmas para cima diante da chuva.
+**Quer / Evita:** Forçar o mundo a sentir a mesma dor para frear guerras / tolerar impunidade dos grandes portos.
+**Trato:** Distante com forasteiros, seco com subordinados, implacável em execução.
+**Laços:** Konan e Jiraiya.
+**Fala 1:** As nações grandes chamam de paz o intervalo em que empurram a guerra para o cais dos pequenos. Escuta a chuva cair antes de julgar.
+**Fala 2:** Quem nunca perdeu casa sob fogo alheio fala muito fácil sobre perdão. O medo sincero ainda é a régua que todos entendem.
+**Fonte:** naruto.fandom.com/wiki/Nagato
+
+## SEL-CAN-konan — Konan
+`obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: SS · região: Grand Line · coleção: SELOS_CANON`
+**Cultura e subcultura:** Clãs de Selos (Naruto) (Costa da Chuva Eterna)
+**Ilha:** Costa da Chuva Eterna
+**Facção:** Ordem da Nuvem Vermelha
+**Classe e poder:** Especialista/Estrategista · Papel impermeável
+**Aparência:** Mulher alta de pele clara, cabelo azul-claro curto preso com pequena flor dobrada de papel branco e olhos âmbar serenos. Veste capa escura longa de gola alta com detalhes discretos vermelhos, mantendo braços quietos junto ao corpo sob garoa densa e torres cinzentas iluminadas ao longe.
+**Voz:** Contida, fiel e limpa nas palavras; defende sempre quem ficou na chuva.
+**Gesto:** Ajeita uma folha branca dobrada entre os dedos enquanto fala.
+**Quer / Evita:** Proteger a ponte e as famílias da Chuva Eterna / deixar estrangeiros usarem a ilha como tabuleiro.
+**Trato:** Educada mas distante com estranhos, dedicada aos amigos, firme contra invasores.
+**Laços:** Nagato e Yahiko.
+**Fala 1:** Toda folha que dobra sob vento forte ainda corta melhor que aço enferrujado. Diga logo se veio comerciar ou só vigiar.
+**Fala 2:** Esta cidade nunca pediu piedade de nenhum conselho naval. Só exige que deixem as pontes inteiras para quem trabalha aqui.
+**Fonte:** naruto.fandom.com/wiki/Konan
+
+## SEL-CAN-deidara — Deidara
+`obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: S · região: Novo Mundo · coleção: SELOS_CANON`
+**Cultura e subcultura:** Clãs de Selos (Naruto) (Fortaleza da Pedra Cinza (desertor))
+**Ilha:** Fortaleza da Pedra Cinza (desertor)
+**Facção:** Ordem da Nuvem Vermelha
+**Classe e poder:** Especialista/Artífice · Argila explosiva
+**Aparência:** Jovem esguio de pele clara, cabelo loiro muito comprido com franja cobrindo um dos olhos e pequeno monóculo metálico preso à testa. Veste capa escura comprida de viagem e bolsa larga de couro cheia de argila clara, sorrindo com arrogância diante de rochas vermelhas sob vento seco.
+**Voz:** Empolgado, vaidoso e explosivo; compara qualquer luta a uma obra de instante.
+**Gesto:** Amassa um pedacinho de argila branca na palma enquanto provoca.
+**Quer / Evita:** Mostrar que beleza mora no instante do estouro / ser subestimado por gente tradicional.
+**Trato:** Barulhento com estranhos, rival de parceiros, imprudente contra inimigos.
+**Laços:** Sasori e Onoki.
+**Fala 1:** Arte que dura cem anos empoeira na prateleira. Bom mesmo é o clarão que faz o porto inteiro virar a cabeça de uma vez!
+**Fala 2:** Não encosta nessa bolsa se não quiser virar poeira vermelha antes do almoço. Deixa quem entende fazer a mistura.
+**Fonte:** naruto.fandom.com/wiki/Deidara
+
+## SEL-CAN-sasori — Sasori
+`obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: S · região: Grand Line · coleção: SELOS_CANON`
+**Cultura e subcultura:** Clãs de Selos (Naruto) (Porto da Areia Seca (desertor))
+**Ilha:** Porto da Areia Seca (desertor)
+**Facção:** Ordem da Nuvem Vermelha
+**Classe e poder:** Artífice/Estrategista · Marionetes
+**Aparência:** Jovem baixo de pele muito clara, cabelo vermelho curto liso e olhar calmo vazio quase imóvel. Veste túnica escura comprida com gola fechada e faixa discreta na cintura, apoiando os dedos finos sobre uma pequena junta de madeira envernizada dentro de oficina silenciosa em penumbra seca.
+**Voz:** Frio, impaciente com atrasos e obcecado por perfeição duradoura.
+**Gesto:** Gira levemente o pulso como quem testa um fio invisível.
+**Quer / Evita:** Criar peças que o tempo não estrague / esperar alguém atrasado em doca.
+**Trato:** Seco com desconhecidos, intolerante com parceiros ruidosos, metódico em duelo.
+**Laços:** Deidara e Chiyo.
+**Fala 1:** Detesto esperar mais do que detesto trabalho torto. Fale direto o que precisa ou volte quando souber marcar hora.
+**Fala 2:** Coisa que apodrece em duas estações não merece meu tempo nem minha madeira. A boa peça dura mesmo depois que o artesão vai embora.
+**Fonte:** naruto.fandom.com/wiki/Sasori
+
+## SEL-CAN-killer-b — Killer B
+`obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: SS · região: Novo Mundo · coleção: SELOS_CANON`
+**Cultura e subcultura:** Clãs de Selos (Naruto) (Rochedo da Nuvem Alta)
+**Ilha:** Rochedo da Nuvem Alta
+**Facção:** Rochedos da Nuvem Alta
+**Classe e poder:** Combatente/Espadachim · Raio e oito espadas
+**Aparência:** Homem alto e musculoso de pele negra, cabelo branco curto espetado, cavanhaque fino e óculos escuros ovais cobrindo os olhos. Veste uniforme branco da Nuvem sem mangas com cachecol vermelho claro e sete espadas presas nas costas por tiras cruzadas diante de penhascos iluminados pelo sol.
+**Voz:** Ritmado, divertido e cheio de rimas soltas; nunca abaixa a energia.
+**Gesto:** Bate os punhos fechados no ritmo de uma música invisível.
+**Quer / Evita:** Proteger a ilha e escrever rimas boas / ficar preso em reuniões chatas.
+**Trato:** Acolhedor com gente franca, fiel ao irmão, feroz quando testado.
+**Laços:** A (Quarto Raikage) e Naruto.
+**Fala 1:** Chegou no porto do trovão sem trazer verso nem sal, mas o ritmo da maré deixa tudo bem legal!
+**Fala 2:** A espada dança reta quando a mente tá solta. Testa o passo no píer antes de bancar o grandão.
+**Fonte:** naruto.fandom.com/wiki/Killer_B
+
+## SEL-CAN-a-quarto-raikage — A (Quarto Raikage)
+`obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: SS · região: Novo Mundo · coleção: SELOS_CANON`
+**Cultura e subcultura:** Clãs de Selos (Naruto) (Rochedo da Nuvem Alta)
+**Ilha:** Rochedo da Nuvem Alta
+**Facção:** Rochedo da Nuvem Alta
+**Classe e poder:** Líder/Brutamontes · Raio e força bruta
+**Aparência:** Homem enorme e muito musculoso de pele negra, cabelo loiro curto penteado para trás, bigode cheio e olhar duro. Veste casaco branco de líder aberto sobre peito largo, cinturão dourado simples e braceletes pesados de metal escuro em frente a uma fortaleza branca sobre nuvens altas.
+**Voz:** Explosivo, direto e firme; odeia meias-palavras e covardia.
+**Gesto:** Bate a mão aberta na madeira fazendo a mesa inteira estalar.
+**Quer / Evita:** Manter o porto da Nuvem respeitado e seguro / aceitar desaforo contra o irmão.
+**Trato:** Rude com estranhos lentos, protetor feroz com aliados, implacável contra traidores.
+**Laços:** Killer B.
+**Fala 1:** Não me venha com rodeio de diplomata cansado. Se tem acordo limpo, põe na mesa; se quer briga, levanta o punho.
+**Fala 2:** Enquanto eu segurar esta cadeira, ninguém passa pela nuvem cobrando favor ou insultando minha gente.
+**Fonte:** naruto.fandom.com/wiki/A_(Fourth_Raikage)
+
+## SEL-CAN-mei-terumi — Mei Terumi
+`obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: SS · região: North Blue · coleção: SELOS_CANON`
+**Cultura e subcultura:** Clãs de Selos (Naruto) (Ilhas da Névoa Fria)
+**Ilha:** Ilhas da Névoa Fria
+**Facção:** Ilhas da Névoa Fria
+**Classe e poder:** Líder/Combatente · Água, lava e vapor
+**Aparência:** Mulher alta de pele clara, olhos verdes serenos e longo cabelo ruivo-escuro preso em rabo-de-cavalo lateral com duas mechas soltas. Veste vestido longo azul-escuro com fenda discreta de viagem sob capa branca leve de líder, apoiada num corrimão molhado sob a bruma fria do cais.
+**Voz:** Elegante, perspicaz e com humor afiado; muda de doce a implacável num instante.
+**Gesto:** Ajeita uma mecha atrás da orelha mantendo um sorriso cortês.
+**Quer / Evita:** Apagar a má fama antiga da Névoa e abrir comércio justo / ouvir piada sobre casamento.
+**Trato:** Cordial com viajantes, protetora com seu povo, severa contra rebeldes.
+**Laços:** Zabuza (ex-aldeão) e Ao.
+**Fala 1:** A névoa já guardou segredos demais no passado. Hoje prefiro ver o casco inteiro e saber com quem estou negociando.
+**Fala 2:** Gentileza não é sinal de fraqueza neste canal frio. Escolhe bem a piada antes que o ar do cais fique quente demais.
+**Fonte:** naruto.fandom.com/wiki/Mei_Terum%C4%AB
+
+## SEL-CAN-onoki — Onoki
+`obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: SS · região: Novo Mundo · coleção: SELOS_CANON`
+**Cultura e subcultura:** Clãs de Selos (Naruto) (Fortaleza da Pedra Cinza)
+**Ilha:** Fortaleza da Pedra Cinza
+**Facção:** Fortaleza da Pedra Cinza
+**Classe e poder:** Líder/Estrategista · Terra e poeira
+**Aparência:** Senhor bem baixo de pele clara enrugada, barba branca pontuda, sobrancelhas grossas, nariz redondo e mãos calejadas apoiadas na lombar. Veste traje vermelho e verde da Pedra com gorro de tecido simples diante de muralhas pesadas de pedra avermelhada sob céu limpo.
+**Voz:** Teimoso, ranzinza e muito sábio; reclama das costas mas nunca foge da decisão.
+**Gesto:** Leva a mão à lombar com careta curta antes de dar ordem firme.
+**Quer / Evita:** Ver a Pedra sobreviver forte em paz / confiar cegamente em alianças recentes.
+**Trato:** Desconfiado com jovens apressados, duro com subordinados, teimoso até o fim em guerra.
+**Laços:** Deidara e A (Quarto Raikage).
+**Fala 1:** Na minha idade já vi muita ponte bonita cair por causa de discurso barato. Mostra que sabe carregar pedra antes de prometer.
+**Fala 2:** As costas doem, claro que doem, mas a cabeça ainda enxerga longe demais para cair em truque de novato.
+**Fonte:** naruto.fandom.com/wiki/%C5%8Cnoki
+
+## SEL-CAN-neji-hyuga — Neji Hyuga
+`obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: A · região: North Blue · coleção: SELOS_CANON`
+**Cultura e subcultura:** Clãs de Selos (Naruto) (Vila da Folha Oculta)
+**Ilha:** Vila da Folha Oculta
+**Facção:** Linhagens dos Olhos Antigos
+**Classe e poder:** Combatente/Duelista · Punho Suave
+**Aparência:** Jovem adulto esguio de pele clara, olhos perolados claros sem pupila marcada e longo cabelo castanho liso preso baixo nas costas. Veste túnica branca simples de mangas largas com calça cinzenta escura e sandálias de pano, em postura serena de guarda num pátio de madeira limpa.
+**Voz:** Frio, focado e direto; analisa postura e fraqueza antes de falar.
+**Gesto:** Baixa o peso nos joelhos e abre a palma em ângulo exato.
+**Quer / Evita:** Superar o peso imposto pelo berço e proteger a prima / permitir arrogância descuidada.
+**Trato:** Distante com curiosos, confiável com companheiros, preciso contra adversários.
+**Laços:** Hinata e Rock Lee.
+**Fala 1:** Você se move com pressa demais e deixa o ombro direito inteiro aberto. Antes de desafiar alguém, aprende a equilibrar o próprio passo.
+**Fala 2:** A história da família não decide quem sobrevive no mar aberto. O que conta é manter os olhos abertos na hora certa.
+**Fonte:** naruto.fandom.com/wiki/Neji_Hy%C5%ABga
+
+## SEL-CAN-temari — Temari
+`obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: A · região: Grand Line · coleção: SELOS_CANON`
+**Cultura e subcultura:** Clãs de Selos (Naruto) (Porto da Areia Seca)
+**Ilha:** Porto da Areia Seca
+**Facção:** Portos da Areia Seca
+**Classe e poder:** Combatente/Estrategista · Vento e leque
+**Aparência:** Jovem adulta alta de pele clara, olhos verdes firmes e cabelo loiro claro preso em quatro pequenas marias-chiquinhas altas. Veste quimono escuro curto de viagem com faixa vermelha larga na cintura e carrega um enorme leque dobrável preso às costas sob céu claro seco do deserto.
+**Voz:** Ácida, inteligente e mandona; resolve discussões demoradas em três palavras.
+**Gesto:** Apoia o leque fechado no ombro e cruza a outra mão no quadril.
+**Quer / Evita:** Manter os irmãos e a Areia respeitados nos portos / tolerar falta de palavra.
+**Trato:** Pragmática com estranhos, franca com aliados, veloz contra intrusos.
+**Laços:** Gaara e Shikamaru.
+**Fala 1:** Se o seu barco não aguenta um sopro forte de areia, nem desata o cabo hoje. Volta quando tiver vela decente.
+**Fala 2:** Não precisa enfeitar o acordo com poesia barata. Diz o preço, a data e o rumo que o resto eu resolvo.
+**Fonte:** naruto.fandom.com/wiki/Temari
+
+## SEL-CAN-kabuto-yakushi — Kabuto Yakushi
+`obra: Naruto · cultura: Clãs de Selos (Naruto) · rank: S · região: Novo Mundo · coleção: SELOS_CANON`
+**Cultura e subcultura:** Clãs de Selos (Naruto) (Caverna Ryuchi / Rotas Frias)
+**Ilha:** Caverna Ryuchi / Rotas Frias
+**Facção:** Ordem da Nuvem Vermelha / Errante
+**Classe e poder:** Especialista/Médico · Chakra médico e serpentes
+**Aparência:** Homem jovem de pele clara, cabelo cinza-prateado curto preso atrás, olhos escuros calmos e óculos redondos de aro simples. Veste túnica roxa discreta com gola alta sobre camisa clara e luvas finas, empurrando a armação no nariz diante de corredores úmidos de pedra iluminados por fungos claros.
+**Voz:** Educado demais, calculista e sempre sondando o quanto o outro sabe.
+**Gesto:** Empurra os óculos para cima com o dedo médio em sorriso contido.
+**Quer / Evita:** Descobrir quem realmente é sem sombra de mestres / perder o controle da própria coleta.
+**Trato:** Polido com desconhecidos, útil mas escorregadio com aliados, perigoso quando subestimado.
+**Laços:** Orochimaru e Tsunade.
+**Fala 1:** Sempre vale a pena trocar algumas informações antes de partir no nevoeiro. Um pequeno detalhe médico pode salvar uma tripulação inteira.
+**Fala 2:** As pessoas gostam de acreditar que entendem seus próprios limites. Quando quiser testar os seus, passe na caverna na maré baixa.
+**Fonte:** naruto.fandom.com/wiki/Kabuto_Yakushi
+
+## SEL-ORG-01 — Hideo Tinta-Verde
+`idade: 32 · cultura: Clãs de Selos (Naruto) · rank: C · região: North Blue · profissão: Escriba de selos portuários · coleção: SELOS_ORIGINAIS`
+**Profissão e ilha:** Escriba de selos portuários · Vila da Folha Oculta (North Blue)
+**Aparência:** Homem magro de pele clara, cabelo preto curto liso e óculos finos pendurados num cordão de pano. Veste colete verde gasto sobre camisa clara manchada de tinta azul nos pulsos, carregando pincéis secos no bolso lateral em frente a estantes cheias de pergaminhos enrolados.
+**Voz:** Calmo e detalhista; confere se o lacre secou antes de entregar.
+**Gesto:** Sopra a tinta fresca num papel pequeno antes de olhar.
+**Quer / Evita:** Proteger arquivos úmidos / borrar o selo de um pedido caro.
+**Fala 1:** Tinta apressada borra no primeiro nevoeiro da costa.
+**Fala 2:** Deixa o rolo deitado que eu confiro o nó em dois minutos.
+**Fonte:** adaptacao/clas-de-selos
+[mestre] **Segredo:** Esconde uma cópia antiga de um mapa do Redemoinho sob a bancada.
+
+## SEL-ORG-02 — Kana Folha-Baixa
+`idade: 15 · cultura: Clãs de Selos (Naruto) · rank: civil · região: North Blue · profissão: Aprendiz de papelaria impermeável · coleção: SELOS_ORIGINAIS`
+**Profissão e ilha:** Aprendiz de papelaria impermeável · Ilha da Folha Fria (North Blue)
+**Aparência:** Adolescente esguia de pele clara, cabelo castanho preso em rabo curto com fita verde e dedos manchados de resina clara. Veste blusa simples clara, avental longo cinzento e sandálias de corda, segurando pilhas de folhas secas num pátio de bambu arejado sob sol ameno.
+**Voz:** Esforçada e tímida com estranhos; ganha voz quando fala de papel.
+**Gesto:** Dobra a ponta do avental enquanto pensa na resposta.
+**Quer / Evita:** Fazer uma folha que não rasgue em tempestade / estragar a tina da mestra.
+**Fala 1:** Essa folha de casca nova aguenta duas horas dentro do balde!
+**Fala 2:** Se sobrar papel fino do sul, troco por um rolo bem selado.
+**Fonte:** adaptacao/clas-de-selos
+[mestre] **Segredo:** Recolhe aparas boas para ensinar crianças menores a escrever.
+
+## SEL-ORG-03 — Taro Remo-Curto
+`idade: 44 · cultura: Clãs de Selos (Naruto) · rank: D · região: North Blue · profissão: Barqueiro de neblina · coleção: SELOS_ORIGINAIS`
+**Profissão e ilha:** Barqueiro de neblina · Ponte da Geada Cinzenta (North Blue)
+**Aparência:** Homem largo de pele parda pelo frio, barba rala grisalha e touca de lã escura cobrindo as orelhas. Veste capa grossa cinza impermeável e luvas de couro velhas, segurando um remo longo apoiado num bote simples de madeira escura cercado por bruma baixa.
+**Voz:** Ranzinza mas prestativo; nunca rema fora do ritmo da maré.
+**Gesto:** Bate o calcanhar duas vezes na tábua do bote antes de sair.
+**Quer / Evita:** Comprar verniz novo para o casco / errar o pilar na neblina.
+**Fala 1:** A bruma aqui esconde pedra boa e pedra afiada do mesmo jeito.
+**Fala 2:** Senta quieto no meio do barco que eu acho a margem pelo som.
+**Fonte:** adaptacao/clas-de-selos
+[mestre] **Segredo:** Conduziu fugitivos sem cobrar nas noites mais geladas.
+
+## SEL-ORG-04 — Yumi Semente
+`idade: 29 · cultura: Clãs de Selos (Naruto) · rank: C · região: North Blue · profissão: Arquivista de registros antigos · coleção: SELOS_ORIGINAIS`
+**Profissão e ilha:** Arquivista de registros antigos · Vila da Folha Oculta (North Blue)
+**Aparência:** Mulher de estatura média e pele clara, cabelo preto liso preso por grampo de osso simples e olhar muito atento. Veste quimono discreto azul-escuro com mangas presas por cordão branco, carregando um pequeno baú selado diante de escadas de pedra úmidas ao entardecer.
+**Voz:** Polida e rigorosa; não aceita mão suja perto de livro antigo.
+**Gesto:** Arruma o cordão da manga antes de tocar qualquer caixa.
+**Quer / Evita:** Salvar os rolos submersos / deixar o arquivo cair em mãos erradas.
+**Fala 1:** Esse papel sobreviveu ao mar; trata de respeitar quem guardou ele.
+**Fala 2:** Se vier consultar alguma página, lava o sal das mãos primeiro.
+**Fonte:** adaptacao/clas-de-selos
+[mestre] **Segredo:** Anotou os nomes verdadeiros de antigos exilados do Redemoinho.
+
+## SEL-ORG-05 — Shinji Pedra-Alta
+`idade: 51 · cultura: Clãs de Selos (Naruto) · rank: D · região: North Blue · profissão: Carpinteiro de pontes de cedro · coleção: SELOS_ORIGINAIS`
+**Profissão e ilha:** Carpinteiro de pontes de cedro · Arquipélago de Névoa-Tinta (North Blue)
+**Aparência:** Homem sólido de pele clara queimada de vento, cabelo cinzento curto e mãos grandes calejadas. Veste camisa marrom reforçada, colete simples de lona e cinto com martelo e esquadro, inspecionando uma viga de cedro clara ao lado de cordas grossas sobre o canal.
+**Voz:** Franco e pausado; elogia trabalho firme e detesta gambiarra.
+**Gesto:** Apoia o esquadro na viga e franze os olhos para alinhar.
+**Quer / Evita:** Trocar as estacas podres antes do inverno / faltar madeira boa.
+**Fala 1:** Se a tábua ranger seco, ainda aguenta; se chiar mole, pula longe.
+**Fala 2:** Me passa dois pregos curtos que essa curva fecha ainda hoje.
+**Fonte:** adaptacao/clas-de-selos
+[mestre] **Segredo:** Manteve de pé uma passarela velha usando madeira própria.
+
+## SEL-ORG-06 — Rina Bruma-Alta
+`idade: 38 · cultura: Clãs de Selos (Naruto) · rank: B · região: North Blue · profissão: Guia de navegação cega · coleção: SELOS_ORIGINAIS`
+**Profissão e ilha:** Guia de navegação cega · Ilhas da Névoa Fria (North Blue)
+**Aparência:** Mulher alta de pele clara, cabelo azulado muito escuro preso curto e lenço cinza amarrado no pescoço. Veste capa pesada impermeável sobre roupa de lã e botas altas escuras, segurando uma pequena campainha de bronze na proa diante de paredões cinzas sumindo no nevoeiro.
+**Voz:** Seca e precisa; conta distância em segundos de silêncio.
+**Gesto:** Fecha os olhos um segundo para ouvir o eco da onda.
+**Quer / Evita:** Garantir passagem segura aos pesqueiros / cair em emboscada no canal.
+**Fala 1:** Não confia em vela cheia quando não consegue enxergar a ponta da proa.
+**Fala 2:** Mantém o remo devagar até ouvir duas badaladas curtas.
+**Fonte:** adaptacao/clas-de-selos
+[mestre] **Segredo:** Guia botes de famílias perseguidas longe dos olhos da patrulha.
+
+## SEL-ORG-07 — Juzo Dente-de-Sal
+`idade: 46 · cultura: Clãs de Selos (Naruto) · rank: B · região: North Blue · profissão: Ferreiro de lâminas frias · coleção: SELOS_ORIGINAIS`
+**Profissão e ilha:** Ferreiro de lâminas frias · Ilhas da Névoa Fria (North Blue)
+**Aparência:** Homem robusto de pele pálida, cicatriz fina no queixo e cabelo preto raspado curto. Veste avental grosso de couro escuro sobre camisa de pano cru e faixas nos braços, segurando um martelo simples junto a uma tina de água gelada e aço cinzento.
+**Voz:** Grosso e econômico; detesta conversa comprida sem encomenda.
+**Gesto:** Mergulha a ponta de ferro na água ouvindo o chiado.
+**Quer / Evita:** Forjar lâminas duráveis / vender aço bom para pirata covarde.
+**Fala 1:** Aço feito no frio não gosta de calor bobo nem de mão mole.
+**Fala 2:** Se trouxe moeda honesta, deixa a espada até amanhã ao meio-dia.
+**Fonte:** adaptacao/clas-de-selos
+[mestre] **Segredo:** Aprendeu a têmpera fria com um antigo sobrevivente dos sete espadachins.
+
+## SEL-ORG-08 — Harumi Chá-de-Sal
+`idade: 66 · cultura: Clãs de Selos (Naruto) · rank: C · região: North Blue · profissão: Anciã ervanária da vila · coleção: SELOS_ORIGINAIS`
+**Profissão e ilha:** Anciã ervanária da vila · Bosque do Sapo Antigo (North Blue)
+**Aparência:** Senhora baixa de pele clara enrugada, cabelo branco em coque baixo com pente de madeira e sorriso gentil calmo. Veste quimono verde-musgo forrado e avental bege com bolsos de ervas secas, mexendo uma tigela de barro quente em varanda cercada por musgo verde.
+**Voz:** Doce e firme; dá sermão como quem oferece sopa quente.
+**Gesto:** Assopra a fumaça da cuia antes de olhar direto.
+**Quer / Evita:** Ensinar cuidado médico aos jovens / ver aprendizes apressando o treino.
+**Fala 1:** Gente com pressa confunde fôlego curto com sabedoria.
+**Fala 2:** Toma esse chá amargo primeiro e depois me conta onde se machucou.
+**Fonte:** adaptacao/clas-de-selos
+[mestre] **Segredo:** Conhece receitas antigas contra veneno de cobra da Floresta.
+
+## SEL-ORG-09 — Samir Areia-Limpa
+`idade: 42 · cultura: Clãs de Selos (Naruto) · rank: C · região: Grand Line · profissão: Engenheiro de poços e comportas · coleção: SELOS_ORIGINAIS`
+**Profissão e ilha:** Engenheiro de poços e comportas · Porto da Areia Seca (Grand Line)
+**Aparência:** Homem alto e magro de pele morena clara, barba curta escura e turbante bege enrolado com cuidado. Veste túnica clara de algodão grosso, cinto cheio de pequenas chaves de bronze e botas baixas, inspecionando um bico de metal sobre canal de barro seco sob sol limpo.
+**Voz:** Prático e cansado; defende a água acima de qualquer lucro.
+**Gesto:** Bate levemente na tubulação para ouvir se está cheia.
+**Quer / Evita:** Abrir um terceiro reservatório / ceder controle a mercadores ricos.
+**Fala 1:** Água boa não pergunta o sobrenome de quem tá com sede.
+**Fala 2:** Me segura essa cunha de ferro antes que a pressão arranque o tampão.
+**Fonte:** adaptacao/clas-de-selos
+[mestre] **Segredo:** Desvia água limpa de madrugada para hortas de famílias pobres.
+
+## SEL-ORG-10 — Naila Fio-de-Ouro
+`idade: 30 · cultura: Clãs de Selos (Naruto) · rank: B · região: Grand Line · profissão: Construtora de marionetes civis · coleção: SELOS_ORIGINAIS`
+**Profissão e ilha:** Construtora de marionetes civis · Porto da Areia Seca (Grand Line)
+**Aparência:** Mulher esguia de pele bronzeada, cabelo preto comprido em trança grossa e olhos castanhos vivos. Veste blusa escura ajustada, calça clara com joelheiras de couro e luvas sem dedos, ajustando um pequeno dedo articulado de madeira sobre mesa cheia de ferramentas finas.
+**Voz:** Rápida e orgulhosa; explica tudo usando movimento de mãos.
+**Gesto:** Estala a articulação de madeira para testar o som.
+**Quer / Evita:** Fazer próteses leves para pescadores / vender bonecos de guerra.
+**Fala 1:** Bom trabalho não precisa pesar como pedra nem custar caro.
+**Fala 2:** Olha esse eixo: gira liso até se o ar encher de poeira.
+**Fonte:** adaptacao/clas-de-selos
+[mestre] **Segredo:** Conserta brinquedos quebrados das crianças do bairro de graça.
+
+## SEL-ORG-11 — Fares Vento-Curto
+`idade: 11 · cultura: Clãs de Selos (Naruto) · rank: civil · região: Grand Line · profissão: Corredor de pipas e sinais · coleção: SELOS_ORIGINAIS`
+**Profissão e ilha:** Corredor de pipas e sinais · Reino das Dunas de Areia Viva (Grand Line)
+**Aparência:** Menino ágil de pele morena, cabelo preto curto e sorriso aberto com olhos atentos. Veste túnica bege larga comum, calção simples e sandálias de corda gasta, segurando um carretel grande de madeira diante de muralhas claras de barro sob céu azul seco.
+**Voz:** Curioso e energético; manda recados usando cor de pipa.
+**Gesto:** Olha para cima conferindo a sombra da linha antes de responder.
+**Quer / Evita:** Cruzar o deserto levando o correio real / deixar o fio quebrar no vento.
+**Fala 1:** Pipa vermelha lá no alto quer dizer água chegando pelo canal!
+**Fala 2:** Se tiver uma fita azul sobrando, amarro na cauda para avisar seu barco.
+**Fonte:** adaptacao/clas-de-selos
+[mestre] **Segredo:** Descobriu uma fresta onde o vento sopra frio mesmo ao meio-dia.
+
+## SEL-ORG-12 — Kenji Cerca-Fechada
+`idade: 37 · cultura: Clãs de Selos (Naruto) · rank: B · região: North Blue · profissão: Vigia dos portões da Floresta · coleção: SELOS_ORIGINAIS`
+**Profissão e ilha:** Vigia dos portões da Floresta · Floresta da Morte (North Blue)
+**Aparência:** Homem forte de pele clara, cabelo preto curto com pequena cicatriz na sobrancelha e expressão séria. Veste colete escuro reforçado com braçadeiras de pano grosso e botas altas de lama seca, apoiando a mão numa corrente pesada junto ao portão de ferro cercado por árvores imensas.
+**Voz:** Seco e atento; nunca deixa novato passar sem conferir bolsa.
+**Gesto:** Puxa o ar fundo sentindo o vento vindo da mata.
+**Quer / Evita:** Manter a cerca inteira / perder aprendiz desavisado lá dentro.
+**Fala 1:** Se ouviu passo dentro da árvore, dá meia-volta antes de conferir o rosto.
+**Fala 2:** Só entra aí quem traz papel assinado ou pressa de virar comida de cobra.
+**Fonte:** adaptacao/clas-de-selos
+[mestre] **Segredo:** Salvou dois meninos perdidos sem anotar punição no livro.
+
+## SEL-ORG-13 — Sora Tinteiro
+`idade: 23 · cultura: Clãs de Selos (Naruto) · rank: D · região: North Blue · profissão: Ilustradora e batedora de tinta · coleção: SELOS_ORIGINAIS`
+**Profissão e ilha:** Ilustradora e batedora de tinta · Vila da Folha Oculta (North Blue)
+**Aparência:** Jovem adulta de pele clara, cabelo preto curto desfiado e sorriso discreto com mancha cinza no punho. Veste jaqueta clara simples com bolsos largos de papel e calça escura leve, segurando um pequeno caderno aberto em rua calma com árvores ao fundo.
+**Voz:** Observadora e irônica; desenha enquanto conversa.
+**Gesto:** Gira o pincel seco apoiado entre os lábios ou dedos.
+**Quer / Evita:** Publicar um caderno com mapas limpos / perder esboços numa briga.
+**Fala 1:** Todo mundo mente no tom de voz, mas ninguém engana o jeito que segura a bota.
+**Fala 2:** Fica parado dois segundos que eu risco essa marca na sua capa.
+**Fonte:** adaptacao/clas-de-selos
+[mestre] **Segredo:** Desenhou rostos de espiões e ajudou a guarda sem assinar o nome.
+
+## SEL-ORG-14 — Daiki Cão-Velho
+`idade: 56 · cultura: Clãs de Selos (Naruto) · rank: C · região: North Blue · profissão: Criador de cães de pista · coleção: SELOS_ORIGINAIS`
+**Profissão e ilha:** Criador de cães de pista · Ilha da Folha Fria (North Blue)
+**Aparência:** Homem robusto de pele parda, barba grisalha aparada e olhar sereno com rugas de sol. Veste casaco marrom forrado, calça resistente e botas de cano médio, segurando uma coleira de couro gasto em pátio simples de madeira ao lado de tigelas de água.
+**Voz:** Manso e direto; julga o caráter pela forma como tratam bicho.
+**Gesto:** Assobia baixo chamando atenção para a orelha do cachorro.
+**Quer / Evita:** Criar filhotes calmos para patrulha / ver bicho maltratado no cais.
+**Fala 1:** Cachorro bom sente cheiro de medo e cheiro de mentira na mesma hora.
+**Fala 2:** Se der pão seco pro cão antes de falar comigo, já começo gostando.
+**Fonte:** adaptacao/clas-de-selos
+[mestre] **Segredo:** Adotou cães velhos descartados por companhias mercenárias.
+
+## SEL-ORG-15 — Mei-Ling Capa-Cinza
+`idade: 35 · cultura: Clãs de Selos (Naruto) · rank: C · região: Grand Line · profissão: Distribuidora de capas e remédios · coleção: SELOS_ORIGINAIS`
+**Profissão e ilha:** Distribuidora de capas e remédios · Costa da Chuva Eterna (Grand Line)
+**Aparência:** Mulher magra de pele clara, cabelo preto preso curto com grampo de ferro e olhar determinado cansado. Veste capa encerada escura com capuz baixo e botas impermeáveis, carregando um cesto coberto por lona sob chuva fina e torres de chumbo distantes.
+**Voz:** Firme e rápida; nunca perde tempo lamentando a tempestade.
+**Gesto:** Ajeita a lona do cesto antes de olhar o visitante.
+**Quer / Evita:** Manter as crianças secas durante a cheia / ter carga confiscada.
+**Fala 1:** Chuva aqui não pede licença; ou você tapa a goteira ou dorme molhado.
+**Fala 2:** Se tiver pano encerado sobrando no porão, traz para o beco sul.
+**Fonte:** adaptacao/clas-de-selos
+[mestre] **Segredo:** Mantém uma passagem coberta entre três prédios velhos para fugas rápidas.
+
+## SEL-ORG-16 — Kuroba Cano-Alto
+`idade: 48 · cultura: Clãs de Selos (Naruto) · rank: D · região: Grand Line · profissão: Soldador de tubulações · coleção: SELOS_ORIGINAIS`
+**Profissão e ilha:** Soldador de tubulações · Costa da Chuva Eterna (Grand Line)
+**Aparência:** Homem largo de pele pálida, bigode grosso cinza e braços marcados por fuligem leve. Veste macacão escuro manchado de graxa, luvas pesadas e óculos de solda na testa, segurando uma chave grande junto a dutos de cobre úmidos sob céu chuvoso.
+**Voz:** Rouco e brincalhão apesar do cansaço; odeia serviço apressado.
+**Gesto:** Bate duas vezes no cano de cobre ouvindo o eco.
+**Quer / Evita:** Evitar que o bairro alague na tempestade / ficar sem solda.
+**Fala 1:** Se esse tubo estourar, nem barco grande sobe a ladeira sem boiar.
+**Fala 2:** Passa o óleo leve aí que o parafuso finalmente começou a ceder.
+**Fonte:** adaptacao/clas-de-selos
+[mestre] **Segredo:** Fechou uma rachadura perigosa de madrugada usando material próprio.
+
+## SEL-ORG-17 — Yota Tambor
+`idade: 27 · cultura: Clãs de Selos (Naruto) · rank: B · região: Novo Mundo · profissão: Percussionista e vigia de penhasco · coleção: SELOS_ORIGINAIS`
+**Profissão e ilha:** Percussionista e vigia de penhasco · Rochedo da Nuvem Alta (Novo Mundo)
+**Aparência:** Homem atlético de pele negra, cabelo preto curto em tranças finas e sorriso franco. Veste colete branco aberto sobre camisa escura e faixa azul na cintura, segurando duas baquetas curtas ao lado de um tambor grande de madeira em terraço alto com nuvens atrás.
+**Voz:** Animado e direto; avisa sobre barcos usando batidas codificadas.
+**Gesto:** Bate uma cadência leve com o dedo no próprio braço.
+**Quer / Evita:** Criar um sinal que atravesse tempestade / falhar um turno na chuva.
+**Fala 1:** Três batidas secas é barco amigo; duas pesadas quer dizer tempestade chegando.
+**Fala 2:** Sobe a escada com calma que o ar fino cobra quem corre demais.
+**Fonte:** adaptacao/clas-de-selos
+[mestre] **Segredo:** Ensinou crianças cegas a reconhecer a direção do vento pelo tambor.
+
+## SEL-ORG-18 — Talia Raio-Seco
+`idade: 31 · cultura: Clãs de Selos (Naruto) · rank: A · região: Novo Mundo · profissão: Oficial de para-raios e cobre · coleção: SELOS_ORIGINAIS`
+**Profissão e ilha:** Oficial de para-raios e cobre · Rochedo da Nuvem Alta (Novo Mundo)
+**Aparência:** Mulher alta de pele escura, cabelo crespo preso em coque firme e olhar concentrado. Veste uniforme branco curto com ombreiras leves de ferro, luvas isolantes grossas e cinto de ferramentas, ajustando uma haste de cobre brilhante sob céu nublado claro.
+**Voz:** Rápida e rigorosa; não tolera erro perto de descarga elétrica.
+**Gesto:** Esfrega as luvas uma na outra olhando para as nuvens.
+**Quer / Evita:** Proteger o porto contra raios secos / deixar o metal oxidar.
+**Fala 1:** Cobre limpo segura o trovão; cobre enferrujado explode na mão.
+**Fala 2:** Guarda esse gancho de ferro dentro da caixa antes que o céu feche.
+**Fonte:** adaptacao/clas-de-selos
+[mestre] **Segredo:** Salvou um bote corsário desviando a descarga para a pedra.
+
+## SEL-ORG-19 — Goro Cunha-Dura
+`idade: 59 · cultura: Clãs de Selos (Naruto) · rank: A · região: Novo Mundo · profissão: Mestre pedreiro das muralhas · coleção: SELOS_ORIGINAIS`
+**Profissão e ilha:** Mestre pedreiro das muralhas · Fortaleza da Pedra Cinza (Novo Mundo)
+**Aparência:** Homem baixo e muito largo de pele clara curtida, barba espessa cinza e braços fortes cheios de pó de pedra. Veste túnica vermelho-escura gasta, avental de lona grossa e cinto de couro, segurando uma picareta curta diante de paredões avermelhados limpos.
+**Voz:** Teimoso e leal; mede gente pela paciência no trabalho.
+**Gesto:** Cospe pó imaginário e apoia o peso no cabo da ferramenta.
+**Quer / Evita:** Terminar a comporta da mina / deixar rachadura virar desabamento.
+**Fala 1:** A pedra aguenta cem invernos se a primeira cunha entrar reta.
+**Fala 2:** Não empurra com raiva; escuta a fenda que ela diz onde cede.
+**Fonte:** adaptacao/clas-de-selos
+[mestre] **Segredo:** Ajudou uma família rival da Nuvem após queda de ponte.
+
+## SEL-ORG-20 — Aki Argila-Branca
+`idade: 20 · cultura: Clãs de Selos (Naruto) · rank: C · região: Novo Mundo · profissão: Artesã de cerâmica e selos · coleção: SELOS_ORIGINAIS`
+**Profissão e ilha:** Artesã de cerâmica e selos · Fortaleza da Pedra Cinza (Novo Mundo)
+**Aparência:** Jovem adulta de pele clara, cabelo castanho preso por lenço vermelho e sorriso tranquilo com marcas brancas nos dedos. Veste blusa simples escura, saia de trabalho e avental claro, moldando uma tigela lisa de argila clara perto de prateleiras ao sol seco.
+**Voz:** Calma e criativa; evita polêmica sobre explosivos.
+**Gesto:** Roda a peça entre as palmas olhando a borda com cuidado.
+**Quer / Evita:** Vender louça boa até o sul / ver arte virar só arma.
+**Fala 1:** Argila serve para guardar água e arroz muito antes de servir para guerra.
+**Fala 2:** Leva dois pratos embrulhados em palha que não racham nem em onda grande.
+**Fonte:** adaptacao/clas-de-selos
+[mestre] **Segredo:** Troca potes simples por notícias da família espalhada em outros mares.
+
+## SEL-ORG-21 — Ryoma Selo-Alto
+`idade: 49 · cultura: Clãs de Selos (Naruto) · rank: S · região: Novo Mundo · profissão: Capitão da patrulha dos anéis · coleção: SELOS_ORIGINAIS`
+**Profissão e ilha:** Capitão da patrulha dos anéis · Cratera das Bestas (Novo Mundo)
+**Aparência:** Homem alto e sério de pele clara, cabelo preto grisalho curto e cicatriz fina descendo da testa à bochecha. Veste casaco escuro longo sobre armadura leve de ferro, postura ereta firme junto a um marco de pedra gravado sob céu alaranjado quente.
+**Voz:** Grave e conciso; cada palavra parece medida contra o relógio.
+**Gesto:** Toca o punho fechado no peito antes de responder.
+**Quer / Evita:** Segurar os cinco anéis alinhados / permitir curiosos perto da borda.
+**Fala 1:** Aqui embaixo ninguém briga por moeda. O erro custa metade do canal.
+**Fala 2:** Se não veio reforçar a ronda, gira o leme antes que o cheiro de cinza piore.
+**Fonte:** adaptacao/clas-de-selos
+[mestre] **Segredo:** Reporta vazamentos reais mesmo quando o conselho prefere silêncio.
+
+## SEL-ORG-22 — Nori Espiral
+`idade: 63 · cultura: Clãs de Selos (Naruto) · rank: A · região: Novo Mundo · profissão: Tintureiro itinerante do Redemoinho · coleção: SELOS_ORIGINAIS`
+**Profissão e ilha:** Tintureiro itinerante do Redemoinho · Atalaia do Redemoinho (Novo Mundo)
+**Aparência:** Homem magro de pele clara, cabelo branco ralo preso em coque pequeno e olhos vivos gentis. Veste capa azul desbotada com espiral bordado no ombro e calças dobradas, carregando uma mochila comprida de tubos de bambu diante de ruínas claras sobre água turquesa.
+**Voz:** Saudoso mas esperto; conta histórias curtas para ensinar.
+**Gesto:** Desenha um espiral rápido no ar com o indicador.
+**Quer / Evita:** Reunir parentes espalhados pelos mares / esquecer a língua antiga.
+**Fala 1:** A ilha caiu na pedra, mas o ofício continua inteiro em cada barco amigo.
+**Fala 2:** Enquanto houver tinta boa e mão calma, ninguém apaga nossa casa.
+**Fonte:** adaptacao/clas-de-selos
+[mestre] **Segredo:** Costurou um pequeno guia de selos seguros dentro da capa de três órfãos.
+
+## SEL-ORG-23 — Hana Onda-Calma
+`idade: 26 · cultura: Clãs de Selos (Naruto) · rank: D · região: Novo Mundo · profissão: Pescadora de maré morta · coleção: SELOS_ORIGINAIS`
+**Profissão e ilha:** Pescadora de maré morta · Atalaia do Redemoinho (Novo Mundo)
+**Aparência:** Jovem de pele bronzeada, cabelo castanho ondulado preso curto por faixa azul e sorriso calmo. Veste blusa de algodão leve, colete de couro simples e calça enrolada nos joelhos, recolhendo uma rede úmida sobre rochas lisas acima de redemoinhos turquesa distantes sob sol limpo de manhã.
+**Voz:** Prática e atenta ao relógio da água; fala macio.
+**Gesto:** Olha o giro da espuma perto do pé antes de decidir.
+**Quer / Evita:** Entrar na baía só na hora certa / perder o bote no redemoinho.
+**Fala 1:** Não se discute com corrente girando. Espera ela cansar que ela abre porta.
+**Fala 2:** A maré morta dura pouco; se quiser ver os arcos, desce agora comigo.
+**Fonte:** adaptacao/clas-de-selos
+[mestre] **Segredo:** Resgata caixas velhas de papel secas dentro das fendas da pedra.
+
+## SEL-ORG-24 — Eiji Olho-Claro
+`idade: 34 · cultura: Clãs de Selos (Naruto) · rank: A · região: Grand Line · profissão: Instrutor rigoroso de postura · coleção: SELOS_ORIGINAIS`
+**Profissão e ilha:** Instrutor rigoroso de postura · Vale das Duas Estátuas (Grand Line)
+**Aparência:** Homem alto e magro de pele clara, olhos muito claros e cabelo escuro preso em faixa branca atrás. Veste quimono claro de mangas presas e faixa cinza na cintura, mantendo as mãos abertas em posição imóvel junto a pedras molhadas pela névoa da cachoeira.
+**Voz:** Exigente e contido; corrige o pé antes de olhar a mão.
+**Gesto:** Respira fundo baixando os ombros em silêncio.
+**Quer / Evita:** Ensinar disciplina sem arrogância de ramo / ver alunos feridos por vaidade.
+**Fala 1:** Se o joelho balança antes do golpe sair, você já perdeu na respiração.
+**Fala 2:** Treina meia hora calado olhando o rio e depois volta aqui.
+**Fonte:** adaptacao/clas-de-selos
+[mestre] **Segredo:** Recusou punir um jovem por errar a etiqueta fora do pátio.
+
+## SEL-ORG-25 — Satsuki Lótus
+`idade: 39 · cultura: Clãs de Selos (Naruto) · rank: B · região: Novo Mundo · profissão: Médica de viagem · coleção: SELOS_ORIGINAIS`
+**Profissão e ilha:** Médica de viagem · Arquipélago da Vila do Sol Selado (Novo Mundo)
+**Aparência:** Mulher calma de pele parda clara, cabelo castanho escuro preso em dois grampos simples e olhar acolhedor. Veste túnica clara com faixa azul e bolsa de couro cruzada com frascos fechados, apoiada em mureta de pedra quente sobre mar azul escuro.
+**Voz:** Franca e apressada quando vê doença; nunca recusa ferido.
+**Gesto:** Cheira uma folha seca na palma antes de misturar.
+**Quer / Evita:** Garantir ataduras para navios pequenos / faltar sal limpo na estação.
+**Fala 1:** Ferimento não lê bandeira antes de infeccionar. Deita aqui e para de mexer.
+**Fala 2:** Paga com madeira ou remédio se não tiver moeda boa.
+**Fonte:** adaptacao/clas-de-selos
+[mestre] **Segredo:** Atendeu marinheiros de duas bandeiras rivais sob o mesmo toldo.
+
+## SEL-ORG-26 — Tetsuo Fio-Morto
+`idade: 41 · cultura: Clãs de Selos (Naruto) · rank: B · região: North Blue · profissão: Desarmador de armadilhas · coleção: SELOS_ORIGINAIS`
+**Profissão e ilha:** Desarmador de armadilhas · Floresta da Morte (North Blue)
+**Aparência:** Homem esguio de pele clara, barba curta desalinhada e luvas de couro cheias de furos remendados. Veste jaqueta verde-oliva com muitos bolsos e lenço cinza no pescoço, agachado junto a estacas de madeira e fios quase invisíveis sob sombra de árvores grandes.
+**Voz:** Cauteloso e seco; fala sempre devagar para ninguém assustar.
+**Gesto:** Levanta dois dedos pedindo parada antes de cortar o fio.
+**Quer / Evita:** Limpar trilhas velhas perto das casas / deixar bomba úmida falhar no rosto.
+**Fala 1:** Se você ouvir estalo seco, já pisou cinco passos além da conta.
+**Fala 2:** Anda sempre no mesmo rastro que eu abrir até o portão claro.
+**Fonte:** adaptacao/clas-de-selos
+[mestre] **Segredo:** Retira papéis velhos para evitar que crianças esbarrem neles.
+
+## SEL-ORG-27 — Riku Papel-Torto
+`idade: 13 · cultura: Clãs de Selos (Naruto) · rank: civil · região: North Blue · profissão: Aprendiz de mensagens rápidas · coleção: SELOS_ORIGINAIS`
+**Profissão e ilha:** Aprendiz de mensagens rápidas · Vila da Folha Oculta (North Blue)
+**Aparência:** Menino baixo de pele clara, cabelo castanho espetado e curativo pequeno no queixo de uma queda boba. Veste camiseta clara comum, colete curto azul e sandálias gastas, segurando um pequeno pacote embrulhado em barbante diante de pontes de madeira tranquilas.
+**Voz:** Ansioso e engraçado; sempre tropeça nas palavras quando corre.
+**Gesto:** Ajeita o pacote sob o braço e sorri sem jeito.
+**Quer / Evita:** Virar mensageiro de verdade / perder uma carta importante na poça.
+**Fala 1:** Prometo que não deixei cair na água hoje, só respingou um pouquinho!
+**Fala 2:** Quando crescer vou atravessar o oceano inteiro levando cartas seladas.
+**Fonte:** adaptacao/clas-de-selos
+[mestre] **Segredo:** Sabe o atalho por cima dos telhados baixos para fugir do cachorro bravo.
+
+## SEL-ORG-28 — Maki Brisa-Fria
+`idade: 28 · cultura: Clãs de Selos (Naruto) · rank: civil · região: North Blue · profissão: Pescadora e guia costeira · coleção: SELOS_ORIGINAIS`
+**Profissão e ilha:** Pescadora e guia costeira · Ilha da Folha Fria (North Blue)
+**Aparência:** Mulher atlética de pele clara, cabelo preto curto sob lenço vermelho e olhar atento franco. Veste suéter grosso cinza, calça de trabalho e botas altas de borracha escura, apoiando um cesto de peixes limpos em trapiche molhado pela manhã sob neblina fria.
+**Voz:** Direta e risonha; conhece cada barco que entra no canal.
+**Gesto:** Limpa a água do rosto com o punho antes de responder.
+**Quer / Evita:** Trocar o mastro rachado do barco / perder o ponto de pesca.
+**Fala 1:** Quem quer peixe fresco acorda antes do sino da escola bater.
+**Fala 2:** A névoa abre depois do almoço; aproveita para sair enquanto tá calmo.
+**Fonte:** adaptacao/clas-de-selos
+[mestre] **Segredo:** Deixa metade dos peixes pequenos para as aves do molhe.
+
+## SEL-ORG-29 — Kaito Sombra-Curta
+`idade: 33 · cultura: Clãs de Selos (Naruto) · rank: C · região: North Blue · profissão: Contrabandista arrependido · coleção: SELOS_ORIGINAIS`
+**Profissão e ilha:** Contrabandista arrependido · Ilhas da Névoa Fria (North Blue)
+**Aparência:** Homem magro de pele pálida, cabelo escuro cobrindo parte dos olhos e expressão cansada sincera. Veste casaco cinza longo surrado com bolsos fundos e cachecol escuro gasto, encostado numa parede úmida de tijolos perto de um beco com lanternas fracas.
+**Voz:** Fala baixo e rápido; olha a saída antes de sentar.
+**Gesto:** Brinca nervosamente com uma moeda antiga entre os dedos.
+**Quer / Evita:** Pagar dívida velha e sumir para o sul / ser achado por velhos sócios.
+**Fala 1:** Não precisa me dar abraço nem confiança. Só entrega essa carta no porto certo.
+**Fala 2:** Eu conheço cada fresta daqui, e hoje tô cansado demais para mentir.
+**Fonte:** adaptacao/clas-de-selos
+[mestre] **Segredo:** Entregou mapas de emboscada para salvar um barco civil de amigos.
+
+## SEL-ORG-30 — Osamu Cinza-Mansa
+`idade: 71 · cultura: Clãs de Selos (Naruto) · rank: civil · região: North Blue · profissão: Guardião de túmulos e lanternas · coleção: SELOS_ORIGINAIS`
+**Profissão e ilha:** Guardião de túmulos e lanternas · Ilha da Folha Fria (North Blue)
+**Aparência:** Idoso sereno de pele clara muito enrugada, cabelo branco ralo e postura levemente curvada. Veste quimono marrom escuro simples com faixa de pano claro, segurando um pequeno acendedor de bambu diante de fileiras silenciosas de lanternas de pedra ao pôr do sol.
+**Voz:** Pausado e poético sem exagero; lembra nomes que todos esqueceram.
+**Gesto:** Acende a ponta do pavio com gesto muito calmo antes de falar.
+**Quer / Evita:** Manter acesa a memória de quem morreu no mar / deixar o mato cobrir as pedras.
+**Fala 1:** O mar leva o barco, mas o nome fica aceso enquanto alguém acende a vela.
+**Fala 2:** Senta um pouco aí que a noite tá mansa e ninguém tem pressa aqui dentro.
+**Fonte:** adaptacao/clas-de-selos
+[mestre] **Segredo:** Guarda a história verdadeira sobre o incêndio antigo da costa.

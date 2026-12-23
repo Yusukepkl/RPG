@@ -104,6 +104,13 @@ Figuras de topo das guildas e famílias do Novo Mundo:
 | Ging Freecss | Especialista/Arqueólogo | Nen (est. 5) | SS | Novo Mundo | Caçador de renome que some quando é procurado. |
 | Isaac Netero | Especialista/Mestre | Nen (est. 5) | SSS | Novo Mundo | Velho presidente das guildas, mais rápido que a oração. |
 
+## Síntese cultural, costumes e zonas — Guildas de Caçadores
+Dos ancoradouros verdes da Ilha da Baleia aos leilões cerrados de Yorknew e aos navios colossais de Kakin, a cultura dos caçadores gira em torno de contrato, licença e silêncio. Uma plaquinha fina de cartão no bolso abre portas de banco, docas proibidas e arquivos fechados, mas todo veterano sabe que a licença só garante entrada: quem sobrevive lá fora é quem mede o passo e respeita o limite do próprio Nen.
+
+As roupas misturam utilidade seca e identidade de grupo: jaquetas de bolso fundo, mochilas de lona impermeável, botas gastas de trilha, paletós discretos de leilão e capas escuras sem brasão perto da Cidade Meteoro. A comida acompanha a estrada: espetos grelhados de peixe de rio, caldos fortes de raízes, bolos salgados embrulhados em folha e frutas frescas colhidas na mata úmida.
+
+As sete subculturas equilibram a Associação de Caçadores, a montanha murada da família Zoldyck, os becos de sucata da Cidade Meteoro, a Torre Celestial, as vilas pesqueiras da Baleia, as frotas reais de Kakin e os postos da borda proibida, vigiando três zonas perigosas: o Litoral do Continente Proibido, o Palácio das Formigas e o Ninho da Calamidade da Bruma. Na regra do mundo, **Voto quebrado** desliga o próprio Hatsu, **Zetsu** desliga apenas a própria aura e o **Selo Shinobi** nunca afeta Nen.
+
 ## Fontes
 Textos em paráfrase própria, baseados nas páginas oficiais da Hunterpedia:
 - Hunterpedia — [Nen](https://hunterxhunter.fandom.com/wiki/Nen)

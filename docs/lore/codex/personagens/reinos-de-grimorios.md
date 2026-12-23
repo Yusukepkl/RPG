@@ -279,3 +279,537 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 - "Se trouxer história de ilha nova, conserto a capa do seu diário de graça."
 **Papel:** Aprendiz de encadernação; quer ler todos os mapas das torres.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":31,"id":"PESSOA-MAISA-DINIZ","name":"Maísa Diniz","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Reinos de Grimórios (Black Clover)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"aprendiz de encadernação","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Grand Line","locId":"LOC-005","place":"Escarpa das Três Bibliotecas","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":16,"ageGroup":"jovem","common":true,"tags":["civil","Grand Line"]} -->
+
+## GRI-CAN-fuegoleon-vermillion — Fuegoleon Vermillion
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: SS · papel: canônico · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Capital do Trevo Dourado
+**Facção:** Leões Carmesins
+**Via e sistema:** Magia de Criação e Forma / União com Espírito Elemental (mana)
+**Voz:** Voz firme e direta que nunca rebaixa o interlocutor pelo berço; elogia coragem prática antes de citar brasões.
+**Gesto:** Mão direita apoiada no peito ao lado da gola aberta do manto vermelho.
+**Objetivo:** Fogo da coragem e responsabilidade por cada rua da capital.
+**Laços:** Nozel Silva (rival respeitado), Mereoleona Vermillion (irmã), Leopold.
+**Aparência:** Homem alto e robusto de pele clara, cabelos ruivos compridos em ondas largas, olhos azuis serenos, sobrancelhas marcadas e manto branco com borda dourada sobre túnica vermelha escura.
+**Fonte:** blackclover.fandom.com/wiki/Fuegoleon_Vermillion
+
+## GRI-CAN-nozel-silva — Nozel Silva
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: SS · papel: canônico · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Capital do Trevo Dourado
+**Facção:** Águias de Prata
+**Via e sistema:** Magia de Criação e Forma (mana)
+**Voz:** Tom frio, medido e exigente, que mede cada frase como se fosse ordem de parada militar.
+**Gesto:** Endireita uma trança prateada fina que cai sobre a testa antes de dar resposta.
+**Objetivo:** Manter a ordem da capital enquanto carrega em silêncio a culpa familiar.
+**Laços:** Noelle Silva (irmã mais nova), Fuegoleon Vermillion (rival).
+**Aparência:** Homem esguio de pele muito clara, cabelos prateados compridos com pequena trança frontal sobre o nariz, olhos lilases frios e capa curta alva decorada com fecho de águia metálica.
+**Fonte:** blackclover.fandom.com/wiki/Nozel_Silva
+
+## GRI-CAN-mimosa-vermillion — Mimosa Vermillion
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · papel: canônico · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Capital do Trevo Dourado
+**Facção:** Alvorecer Dourado
+**Via e sistema:** Magia de Cura e Botânica (mana)
+**Voz:** Fala gentil e clara, às vezes soltando observações sinceras demais sobre o cansaço dos colegas.
+**Gesto:** Junta as mãos à frente da bolsa floral enquanto analisa o estado de um ferido.
+**Objetivo:** Aprender magia de campo firme sem viver só à sombra da família nobre.
+**Laços:** Noelle Silva (prima e amiga), Yuno, Asta.
+**Aparência:** Jovem de pele clara e postura delicada, cabelos ruivo-claros ondulados até os ombros com presilha discreta, olhos dourados atentos e manto dourado curto sobre vestido verde de viagem.
+**Fonte:** blackclover.fandom.com/wiki/Mimosa_Vermillion
+
+## GRI-CAN-charlotte-roselei — Charlotte Roselei
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: S · papel: canônico · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Capital do Trevo Dourado
+**Facção:** Trevo Dourado
+**Via e sistema:** Magia de Criação e Forma (mana)
+**Voz:** Cadência séria e disciplinada de comandante veterana que detesta rodeios em hora de serviço.
+**Gesto:** Cruza os braços com postura ereta e gira o anel simples do polegar ao pensar.
+**Objetivo:** Provar o mérito da própria companhia sem depender de favores de nobreza.
+**Laços:** Yami Sukehiro (respeito contido), Sol Marron (subordinada).
+**Aparência:** Mulher alta de porte marcial e pele clara, cabelos loiros compridos em coque firme com fios soltos nas têmporas, olhos azuis severos e armadura clara leve sob capa azul escura.
+**Fonte:** blackclover.fandom.com/wiki/Charlotte_Roselei
+
+## GRI-CAN-william-vengeance — William Vengeance
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: SS · papel: canônico · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Capital do Trevo Dourado
+**Facção:** Alvorecer Dourado
+**Via e sistema:** Magia de Criação e Forma (mana)
+**Voz:** Voz baixa, mansa e acolhedora que costuma acalmar até salas prestes a virar briga.
+**Gesto:** Toca de leve a borda da máscara de ouro que cobre o topo do rosto.
+**Objetivo:** Reconstruir a confiança do próprio esquadrão sem fugir do peso das escolhas antigas.
+**Laços:** Yami Sukehiro (amigo antigo), Yuno (pupilo).
+**Aparência:** Homem alto e sereno de pele clara, cabelos claros bem penteados sob elmo-máscara dourado cobrindo olhos e nariz, manto branco longo com ornamentos solares e luvas de couro claro.
+**Fonte:** blackclover.fandom.com/wiki/William_Vengeance
+
+## GRI-CAN-jack-o-estripador — Jack, o Estripador
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: S · papel: canônico · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Capital do Trevo Dourado
+**Facção:** Trevo Dourado
+**Via e sistema:** Magia de Criação e Forma (mana)
+**Voz:** Risada raspada e provocações curtas de quem só sossega quando o metal encosta em algo duro.
+**Gesto:** Estala os nós dos dedos secos enquanto encara o adversário por cima dos ombros.
+**Objetivo:** Superar duelos duros e provar que gente vinda de baixo aguenta qualquer guerra.
+**Laços:** Yami Sukehiro (rival constante).
+**Aparência:** Homem muito alto e magro de pele bronzeada, cabelo escuro arrepiado para cima em ponta fina, cicatriz fina junto à boca, olhar estreito atento e capa verde curta gasta sobre camisa aberta.
+**Fonte:** blackclover.fandom.com/wiki/Jack_the_Ripper
+
+## GRI-CAN-dorothy-unsworth — Dorothy Unsworth
+`mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: S · papel: canônico · ilha: Floresta das Bruxas (Círculo de Seiva) · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Floresta das Bruxas (Círculo de Seiva)
+**Facção:** Trevo Dourado
+**Via e sistema:** Magia de Passagem e Espaço (mana)
+**Voz:** Fala sonolenta e leve quando acorda, mas acelera alegre quando entra em conversa de ofício.
+**Gesto:** Boceja cobrindo a boca com a manga larga do chapéu caído sobre a testa.
+**Objetivo:** Viver em paz entre o descanso constante e a proteção das bruxas aliadas.
+**Laços:** Nozel Silva (colega capitão).
+**Aparência:** Mulher jovem de pele clara e baixa estatura, cabelos lilases soltos até a cintura sob chapéu de aba larga decorado com laço claro, olhos quase sempre fechados e capa bordada sobre vestido escuro.
+**Fonte:** blackclover.fandom.com/wiki/Dorothy_Unsworth
+
+## GRI-CAN-rill-boismortier — Rill Boismortier
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: S · papel: canônico · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Capital do Trevo Dourado
+**Facção:** Trevo Dourado
+**Via e sistema:** Magia de Criação e Forma (mana)
+**Voz:** Entusiasmo saltitante de artista jovem que mistura conversa de batalha com mistura de tintas.
+**Gesto:** Gira um pincel fino sujo de pigmento entre os dedos enquanto olha o horizonte.
+**Objetivo:** Achar uma inspiração verdadeira capaz de renovar o próprio estilo de pintura.
+**Laços:** Asta (amigo animado), Walter (mordomo).
+**Aparência:** Rapaz esguio de pele clara, cabelos azul-claros despenteados para o lado, olhos cintilantes curiosos, avental curto com manchas coloridas por cima de capa celeste e bolsa cheia de tubos de tinta.
+**Fonte:** blackclover.fandom.com/wiki/Rill_Boismortier
+
+## GRI-CAN-gordon-agrippa — Gordon Agrippa
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · papel: canônico · ilha: Rochedo dos Touros Negros · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Rochedo dos Touros Negros
+**Facção:** Touros Negros
+**Via e sistema:** Magia de Cura e Botânica (mana)
+**Voz:** Sussurros rapidíssimos e bem-humorados quase inaudíveis para quem não chega perto.
+**Gesto:** Aproxima o caderno de anotações do queixo enquanto junta as mãos em timidez.
+**Objetivo:** Ajudar os amigos sem assustar ninguém com o visual herdado da família.
+**Laços:** Asta, Grey e Henry (companheiros próximos).
+**Aparência:** Homem magro e muito pálido de olhos escuros fundos, cabelos pretos lisos penteados para trás, lábios escurecidos, casaco comprido preto de gola alta e capa curta bordada dos Touros.
+**Fonte:** blackclover.fandom.com/wiki/Gordon_Agrippa
+
+## GRI-CAN-gauche-adlai — Gauche Adlai
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · papel: canônico · ilha: Rochedo dos Touros Negros · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Rochedo dos Touros Negros
+**Facção:** Touros Negros
+**Via e sistema:** Magia de Criação e Forma (mana)
+**Voz:** Voz áspera e impaciente com todo mundo, menos quando fala da irmã pequena que protege.
+**Gesto:** Toca o espelho pequeno no olho esquerdo antes de responder com irritação.
+**Objetivo:** Garantir dinheiro limpo e segurança real para Marie longe de prisões e intrigas.
+**Laços:** Marie (irmã mais nova), Asta e Grey.
+**Aparência:** Jovem de porte fino e pele clara, cabelos castanhos curtos com franja cobrindo um dos olhos substituído por monóculo espelhado pequeno, jaqueta escura bem fechada e capa preta curta com fecho dourado.
+**Fonte:** blackclover.fandom.com/wiki/Gauche_Adlai
+
+## GRI-CAN-grey — Grey
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · papel: canônico · ilha: Rochedo dos Touros Negros · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Rochedo dos Touros Negros
+**Facção:** Touros Negros
+**Via e sistema:** Magia de Cura e Botânica (mana)
+**Voz:** Resmungos acanhados e pedidos de desculpa curtos antes de transformar objetos quebrados.
+**Gesto:** Esconde metade do rosto com as pontas dos dedos quando estranhos olham demais.
+**Objetivo:** Aceitar a própria aparência sem fugir das pessoas que gostam dela.
+**Laços:** Gauche Adlai, Gordon e Asta.
+**Aparência:** Jovem pequena de pele clara e rosto sardento, cabelos azul-acinzentados curtos e fofos, olhos grandes tímidos, blusa cinza simples de mangas largas e capa curta dos Touros presa nos ombros.
+**Fonte:** blackclover.fandom.com/wiki/Grey
+
+## GRI-CAN-henry-legolant — Henry Legolant
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · papel: canônico · ilha: Rochedo dos Touros Negros · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Rochedo dos Touros Negros
+**Facção:** Touros Negros
+**Via e sistema:** Magia de Criação e Forma (mana)
+**Voz:** Frases espaçadas e calmas de quem passou tempo demais isolado na própria casa.
+**Gesto:** Ajeita o xale grosso em torno dos ombros enquanto observa o movimento da porta.
+**Objetivo:** Proteger cada amigo que encheu o casarão de barulho e companhia verdadeira.
+**Laços:** Yami Sukehiro, Asta e todos os Touros Negros.
+**Aparência:** Rapaz alto e muito magro de pele alva, longos cabelos castanho-claros caindo sobre parte do rosto sereno, olhos fatigados gentis, túnica cinza larga coberta por cobertor escuro de viagem.
+**Fonte:** blackclover.fandom.com/wiki/Henry_Legolant
+
+## GRI-CAN-zora-ideale — Zora Ideale
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · papel: canônico · ilha: Vila de Hage (Campos de Batata) · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Vila de Hage (Campos de Batata)
+**Facção:** Touros Negros
+**Via e sistema:** Armadilhas Rúnicas e Mana Natural (mana)
+**Voz:** Ironia afiada e bronca direta contra nobres de capa limpa que esquecem quem paga imposto.
+**Gesto:** Puxa a máscara de couro preta até cobrir a boca antes de lançar um sorriso torto.
+**Objetivo:** Cobrar dos próprios cavaleiros a honra simples que o pai dele sempre defendeu.
+**Laços:** Asta (aliado de esforço), Zara Ideale (pai falecido).
+**Aparência:** Homem esguio de pele clara, cabelos vermelhos espetados em pontas largas, máscara preta simples de couro cobrindo boca e pescoço, olhar cínico atento e casaco gasto sobre botas de barro.
+**Fonte:** blackclover.fandom.com/wiki/Zora_Ideale
+
+## GRI-CAN-nacht-faust — Nacht Faust
+`mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: SS · papel: canônico · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Cidadela de Espadas Geladas
+**Facção:** Touros Negros
+**Via e sistema:** Esgrima de Anti-Magia (mana)
+**Voz:** Voz educada, fria e cortante de quem odeia barulho e diz verdades cruas sem alívio.
+**Gesto:** Ajusta as luvas escuras e fecha um olho enquanto analisa a rota de fuga.
+**Objetivo:** Redimir erros da juventude destruindo o pacto cruel que tomou o norte.
+**Laços:** Yami Sukehiro (parceria complicada), Asta (discípulo).
+**Aparência:** Homem esbelto de pele clara, cabelos negros lisos presos em laço baixo com mechas laterais, expressão fria serena, casaco comprido de gola alta preto com detalhes brancos e cinto fino metálico.
+**Fonte:** blackclover.fandom.com/wiki/Nacht_Faust
+
+## GRI-CAN-loropechika — Loropechika
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: S · papel: canônico · ilha: Átrio das Águas de Copas · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Átrio das Águas de Copas
+**Facção:** Patrulha das Águas Limpas
+**Via e sistema:** Armadilhas Rúnicas e Mana Natural (mana)
+**Voz:** Alterna entre sabedoria calma de rainha e atrapalhações simpáticas ao escorregar no piso.
+**Gesto:** Ajeita os óculos redondos sobre o nariz antes de apontar o mapa de rios.
+**Objetivo:** Achar força para defender Copas sem sacrificar a alegria das pessoas comuns.
+**Laços:** Noelle Silva, Undine (espírito guardião), Gaja.
+**Aparência:** Jovem de pele morena clara e sorriso gentil, longos cabelos castanhos escuros em duas tranças soltas com flores brancas, óculos redondos finos e vestido azul claro leve com adornos dourados.
+**Fonte:** blackclover.fandom.com/wiki/Loropechika
+
+## GRI-CAN-zenon-zogratis — Zenon Zogratis
+`mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: SS · papel: canônico · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Cidadela de Espadas Geladas
+**Facção:** Tríade Negra de Espadas
+**Via e sistema:** Magia de Criação e Forma (mana)
+**Voz:** Palavras mínimas e frias, tratando derrotas como conta errada a ser corrigida logo.
+**Gesto:** Mantém as mãos cruzadas atrás das costas mesmo durante chuva de gelo.
+**Objetivo:** Impor domínio estável sobre as fronteiras norte usando eficiência absoluta.
+**Laços:** Dante e Vanica (irmãos), Yuno (adversário).
+**Aparência:** Homem alto e angular de pele clara, cabelos pretos curtos com franja dividida ao centro, olhar escuro distante sem expressão, uniforme militar escuro de ombros largos com forro claro de inverno.
+**Fonte:** blackclover.fandom.com/wiki/Zenon_Zogratis
+
+## GRI-CAN-dante-zogratis — Dante Zogratis
+`mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: SSS · papel: canônico · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Cidadela de Espadas Geladas
+**Facção:** Tríade Negra de Espadas
+**Via e sistema:** Magia de Criação e Forma (mana)
+**Voz:** Tom teatral e arrogante de quem aprecia o caos desde que confirme o próprio poder.
+**Gesto:** Ajeita a barba curta com sorriso frio enquanto observa o estrago à frente.
+**Objetivo:** Provar que vontade egoísta vence qualquer virtude inventada pelas torres antigas.
+**Laços:** Zenon e Vanica (irmãos), Yami e Asta (rivais).
+**Aparência:** Homem imponente de pele clara e ombros largos, cabelos castanho-claros penteados para trás com cavanhaque fino, olhos claros intensos, casaco longo negro de botões dourados com gola de pele escura.
+**Fonte:** blackclover.fandom.com/wiki/Dante_Zogratis
+
+## GRI-CAN-vanica-zogratis — Vanica Zogratis
+`mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: SS · papel: canônico · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Cidadela de Espadas Geladas
+**Facção:** Tríade Negra de Espadas
+**Via e sistema:** Magia de Criação e Forma (mana)
+**Voz:** Risada inquieta e impaciente de quem só presta atenção quando o adversário reage forte.
+**Gesto:** Toca a faixa preta sobre o olho direito antes de dar um passo adiantado.
+**Objetivo:** Achar uma rivalidade digna em Copas que quebre o tédio da corte gelada.
+**Laços:** Dante e Zenon (irmãos), Noelle Silva e Loropechika.
+**Aparência:** Mulher esguia de pele clara e sorriso provocador, cabelos longos pretos desalinhados em mechas finas, tapa-olho escuro sobre um dos olhos, túnica militar curta bordada em vermelho e botas compridas.
+**Fonte:** blackclover.fandom.com/wiki/Vanica_Zogratis
+
+## GRI-ORG-01 — Telmo Lavrador
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: C · papel: original · ilha: Vila de Hage (Campos de Batata) · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Vila de Hage (Campos de Batata)
+**Facção:** Sem esquadrão
+**Via e sistema:** Nenhuma (civil) (mana)
+**Voz:** Resmunga contra o imposto cedo, mas não deixa ninguém sair sem um pão quente.
+**Aparência:** Homem robusto de pele queimada pelo sol, barba rala grisalha, chapéu largo de palha desfiado e camisa remendada com suspensórios gastos, segurando saco de batata diante de muro de pedra clara e horta verde aberta.
+**Fonte:** adaptacao/reinos-de-grimorios
+
+## GRI-ORG-02 — Nídia Costureira
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: D · papel: original · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Capital do Trevo Dourado
+**Facção:** Sem esquadrão
+**Via e sistema:** Nenhuma (civil) (mana)
+**Voz:** Conserta capas rasgadas ouvindo fofocas dos recrutas sem contar nada adiante.
+**Aparência:** Mulher de meia-idade de pele morena clara, cabelos castanhos presos com alfinetes, óculos de aro fino e avental escuro cheio de linhas coloridas, apoiada junto a mesa de tecido e prateleiras cheias de retalhos.
+**Fonte:** adaptacao/reinos-de-grimorios
+
+## GRI-ORG-03 — Eloi Arquivista
+`mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: C · papel: original · ilha: Ilha das Duas Torres · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Ilha das Duas Torres
+**Facção:** Sem esquadrão
+**Via e sistema:** Magia de Criação e Forma (mana)
+**Voz:** Protege registros velhos com carinho quase teimoso contra umidade e traças.
+**Aparência:** Senhor magro de pele clara, careca no topo com fios brancos nas têmporas, colete azul escuro e braçadeiras de couro, segurando volume encadernado diante de estantes altas de pedra clara iluminadas por janela estreita.
+**Fonte:** adaptacao/reinos-de-grimorios
+
+## GRI-ORG-04 — Bia Doceira
+`mar: South Blue · cultura: Reinos de Grimórios (Black Clover) · rank: D · papel: original · ilha: Baía do Forno Doce · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Baía do Forno Doce
+**Facção:** Sem esquadrão
+**Via e sistema:** Nenhuma (civil) (mana)
+**Voz:** Ri alto vendendo tortas quentes de maçã e desafiando marinheiros com pimenta.
+**Aparência:** Jovem alegre de pele parda, cabelos cacheados amarrados com lenço amarelo, avental branco polvilhado de farinha e sorriso largo, equilibrando bandeja de madeira morna com tortas diante de forno aceso e toldo simples.
+**Fonte:** adaptacao/reinos-de-grimorios
+
+## GRI-ORG-05 — Cássio Ferreiro
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · papel: original · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Capital do Trevo Dourado
+**Facção:** Frota Real do Trevo
+**Via e sistema:** Nenhuma (civil) (mana)
+**Voz:** Ajusta fivelas e bicos de lanterna de mana sem tolerar pressa de nobre mimado.
+**Aparência:** Homem largo de pele retinta, braços fortes marcados por fagulhas antigas, cabelo curto trançado junto ao crânio e avental pesado de couro escuro, apoiando tenaz metálica em frente a bigorna e braseiro de tijolo.
+**Fonte:** adaptacao/reinos-de-grimorios
+
+## GRI-ORG-06 — Marta Herborista
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: C · papel: original · ilha: Átrio das Águas de Copas · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Átrio das Águas de Copas
+**Facção:** Patrulha das Águas Limpas
+**Via e sistema:** Magia de Cura e Botânica (mana)
+**Voz:** Fala mansa enquanto escolhe raízes frescas e mede febre só com o pulso.
+**Aparência:** Mulher serena de pele clara sardenta, cabelos castanho-avermelhados em trança longa, vestido verde simples de mangas dobradas e bolsa lateral de cestaria leve, separando ervas úmidas sob varanda de madeira cercada por folhagem densa.
+**Fonte:** adaptacao/reinos-de-grimorios
+
+## GRI-ORG-07 — Júlio Mensageiro
+`mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: D · papel: original · ilha: Ilha das Duas Torres · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Ilha das Duas Torres
+**Facção:** Frota Real do Trevo
+**Via e sistema:** Nenhuma (civil) (mana)
+**Voz:** Corre pelas pontes com bolsas seladas e odeia rajada que derruba carta.
+**Aparência:** Rapaz esguio de pele clara, cabelos loiro-escuros despenteados pelo vento, jaqueta azul curta e bolsa de couro marrom encerado cruzada no peito, parado sobre ponte de pedra clara com torres distantes e nuvens leves.
+**Fonte:** adaptacao/reinos-de-grimorios
+
+## GRI-ORG-08 — Otávio Barqueiro
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: C · papel: original · ilha: Vila de Hage (Campos de Batata) · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Vila de Hage (Campos de Batata)
+**Facção:** Sem esquadrão
+**Via e sistema:** Nenhuma (civil) (mana)
+**Voz:** Leva batata e leite rio abaixo sabendo o humor da corrente pelo som do remo.
+**Aparência:** Homem grisalho de pele curtida pelo sol, bigode grosso bem aparado, camisa de linho arregaçada e boné de pano azul gasto, segurando remo liso junto a margem gramada e barco baixo de madeira.
+**Fonte:** adaptacao/reinos-de-grimorios
+
+## GRI-ORG-09 — Sônia Geóloga
+`mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: B · papel: original · ilha: Fortaleza do Diamante (Minas de Cristal) · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Fortaleza do Diamante (Minas de Cristal)
+**Facção:** Corsários da Gema Bruta
+**Via e sistema:** Armadilhas Rúnicas e Mana Natural (mana)
+**Voz:** Avalia veios de cristal com olho cirúrgico e desconfia de ordens vindas de cima.
+**Aparência:** Mulher firme de pele oliva, cabelos escuros curtos presos por faixa cinza, casaco pesado de mina cheio de bolsos com giz e martelinho no cinto, examinando pedra clara em entrada escura de galeria.
+**Fonte:** adaptacao/reinos-de-grimorios
+
+## GRI-ORG-10 — Ramon Mineiro
+`mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: C · papel: original · ilha: Fortaleza do Diamante (Minas de Cristal) · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Fortaleza do Diamante (Minas de Cristal)
+**Facção:** Corsários da Gema Bruta
+**Via e sistema:** Nenhuma (civil) (mana)
+**Voz:** Fala pouco e divide biscoito duro com qualquer companheiro de turno noturno.
+**Aparência:** Homem atarracado de pele parda suja de pó mineral, ombros largos, capacete metálico fosco com lanterna apagada e luvas grossas de lona, encostado junto a vagonete de ferro sobre trilhos estreitos e rocha cinza.
+**Fonte:** adaptacao/reinos-de-grimorios
+
+## GRI-ORG-11 — Olívia Cartógrafa
+`mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: B · papel: original · ilha: Porto das Flores de Mana · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Porto das Flores de Mana
+**Facção:** Sem esquadrão
+**Via e sistema:** Magia de Passagem e Espaço (mana)
+**Voz:** Rabisca atalhos costeiros em rolos de pergaminho que nunca vende pela metade.
+**Aparência:** Mulher jovem de pele clara, cabelos castanhos curtos com pena fina atrás da orelha, casaco creme ajustado e tubo de mapas preso às costas, desenrolando carta náutica em mesa de porto ao ar livre.
+**Fonte:** adaptacao/reinos-de-grimorios
+
+## GRI-ORG-12 — Breno Escriba
+`mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: B · papel: original · ilha: Fortaleza do Diamante (Minas de Cristal) · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Fortaleza do Diamante (Minas de Cristal)
+**Facção:** Sem esquadrão
+**Via e sistema:** Armadilhas Rúnicas e Mana Natural (mana)
+**Voz:** Testa cada degrau de pedra antiga com giz branco antes de deixar alguém avançar.
+**Aparência:** Rapaz alto e curvado de pele morena clara, óculos quadrados escuros, cabelo ondulado curto e túnica cinza coberta de riscos claros de giz, segurando bastão branco diante de escadaria antiga de pedra cinza.
+**Fonte:** adaptacao/reinos-de-grimorios
+
+## GRI-ORG-13 — Heloísa Florista
+`mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: D · papel: original · ilha: Porto das Flores de Mana · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Porto das Flores de Mana
+**Facção:** Sem esquadrão
+**Via e sistema:** Magia de Cura e Botânica (mana)
+**Voz:** Conhece o preço de cada pétala rara e espanta fiscal mal-educado com sorriso frio.
+**Aparência:** Mulher de pele clara, cabelos pretos presos em coque solto com flor azul pequena, blusa clara de mangas curtas e avental cinza simples, acomodando cesta larga de botões frescos sob toldo claro de praça.
+**Fonte:** adaptacao/reinos-de-grimorios
+
+## GRI-ORG-14 — Válter Vigia
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · papel: original · ilha: Templo Submerso da Corrente · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Templo Submerso da Corrente
+**Facção:** Patrulha das Águas Limpas
+**Via e sistema:** Magia de Criação e Forma (mana)
+**Voz:** Fala devagar perto das cúpulas e exige silêncio quando a corrente vira.
+**Aparência:** Homem forte de pele morena escura, cabelos raspados, barba curta alinhada, túnica azul marinho com bordas prateadas e lança curta sem enfeite, em postura ereta diante de arco úmido de pedra azulada clara.
+**Fonte:** adaptacao/reinos-de-grimorios
+
+## GRI-ORG-15 — Lígia Diplomata
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · papel: original · ilha: Átrio das Águas de Copas · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Átrio das Águas de Copas
+**Facção:** Patrulha das Águas Limpas
+**Via e sistema:** Armadilhas Rúnicas e Mana Natural (mana)
+**Voz:** Mantém o sorriso diplomático firme mesmo quando negocia com nobre orgulhoso.
+**Aparência:** Mulher elegante de pele clara, cabelos dourado-escuros em coque baixo liso, túnica verde-água longa com faixa branca e caderno fino seguro à frente do peito, parada junto a parapeito florido e canal claro.
+**Fonte:** adaptacao/reinos-de-grimorios
+
+## GRI-ORG-16 — Afonso Piloto
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · papel: original · ilha: Zona de Mana Grande (Mar em Ebulição) · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Zona de Mana Grande (Mar em Ebulição)
+**Facção:** Frota Real do Trevo
+**Via e sistema:** Magia de Passagem e Espaço (mana)
+**Voz:** Grita ordem seca para baixar vela antes mesmo da nuvem começar a faiscar.
+**Aparência:** Homem maduro de pele queimada pelo vento, cicatriz pequena na bochecha, cabelo castanho crespo grisalho e casaco impermeável verde-escuro fechado até o queixo, segurando corda grossa diante de céu cinzento e mar agitado.
+**Fonte:** adaptacao/reinos-de-grimorios
+
+## GRI-ORG-17 — Ícaro Carpinteiro
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: C · papel: original · ilha: Rochedo dos Touros Negros · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Rochedo dos Touros Negros
+**Facção:** Touros Negros
+**Via e sistema:** Nenhuma (civil) (mana)
+**Voz:** Vive com prego entre os dentes reclamando das paredes tortas que reconstrói toda semana.
+**Aparência:** Rapaz largo de pele parda, sorriso cansado simpático, cabelos castanhos curtos com serragem, camisa cinza aberta e cinto pesado de ferramentas, apoiando martelo no ombro diante de tábuas tortas e parede de madeira escura.
+**Fonte:** adaptacao/reinos-de-grimorios
+
+## GRI-ORG-18 — Selma Padeira
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: D · papel: original · ilha: Vila de Hage (Campos de Batata) · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Vila de Hage (Campos de Batata)
+**Facção:** Sem esquadrão
+**Via e sistema:** Nenhuma (civil) (mana)
+**Voz:** Mede o inverno pelo número de sacos de centeio guardados no porão seco.
+**Aparência:** Senhora baixa de pele clara rosada, cabelos brancos presos em lenço xadrez, braços fortes polvilhados de farinha e avental longo escuro, segurando pão redondo quente diante de porta simples de madeira e prateleira rústica.
+**Fonte:** adaptacao/reinos-de-grimorios
+
+## GRI-ORG-19 — Pietro Calafate
+`mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: C · papel: original · ilha: Torre do Trevo Rachado · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Torre do Trevo Rachado
+**Facção:** Sem esquadrão
+**Via e sistema:** Nenhuma (civil) (mana)
+**Voz:** Trabalha no casco em silêncio e não faz pergunta para quem paga em moeda boa.
+**Aparência:** Homem magro de pele bronzeada, cabelo escuro comprido preso em rabo curto, regata suja de breu e mãos grossas com espátula de ferro, encostado junto a costela de barco seco e balde de piche.
+**Fonte:** adaptacao/reinos-de-grimorios
+
+## GRI-ORG-20 — Raissa Herbalista
+`mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: S · papel: original · ilha: Floresta das Bruxas (Círculo de Seiva) · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Floresta das Bruxas (Círculo de Seiva)
+**Facção:** Galera das Bruxas do Norte
+**Via e sistema:** Magia de Cura e Botânica (mana)
+**Voz:** Observa estranhos da sombra das árvores até ter certeza de que trazem respeito.
+**Aparência:** Mulher alta de pele clara pálida, cabelos ruivo-escuros soltos, capa verde-musgo com capuz baixo e cinturão cheio de frascos âmbar, parada serena entre raízes enormes sob névoa verde suave de bosque fechado.
+**Fonte:** adaptacao/reinos-de-grimorios
+
+## GRI-ORG-21 — Boris Sentinela
+`mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: A · papel: original · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Cidadela de Espadas Geladas
+**Facção:** Sem esquadrão
+**Via e sistema:** Magia de Criação e Forma (mana)
+**Voz:** Fala baixo nas encostas brancas e só acende lanterna quando o sinal está certo.
+**Aparência:** Homem robusto de pele rosada pelo frio, barba ruiva fechada, casaco grosso cinza forrado de pele e gorro escuro cobrindo as orelhas, vigiando trilha de pinheiros brancos com lanterna apagada junto à cintura.
+**Fonte:** adaptacao/reinos-de-grimorios
+
+## GRI-ORG-22 — Natália Rebelde
+`mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: A · papel: original · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Cidadela de Espadas Geladas
+**Facção:** Sem esquadrão
+**Via e sistema:** Armadilhas Rúnicas e Mana Natural (mana)
+**Voz:** Guia famílias entre pinheiros cobertos de neve sem deixar rastro de bota.
+**Aparência:** Mulher ágil de pele clara, cabelos pretos curtos sob capuz de lã escura, cachecol cinzento cobrindo o queixo e adaga fria embainhada na cintura, parada atenta junto a muro baixo coberto de neve fina.
+**Fonte:** adaptacao/reinos-de-grimorios
+
+## GRI-ORG-23 — Tiago Batedor
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · papel: original · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Capital do Trevo Dourado
+**Facção:** Alvorecer Dourado
+**Via e sistema:** Magia de Criação e Forma (mana)
+**Voz:** Anota horários de patrulha com rigor de relógio e detesta atraso de cinco passos.
+**Aparência:** Jovem magro de pele clara, cabelos loiros bem cortados, olhos verdes claros, capa dourada alinhada sobre túnica branca e luneta de latão no cinto, observando o pátio alto sob céu limpo de primavera.
+**Fonte:** adaptacao/reinos-de-grimorios
+
+## GRI-ORG-24 — Dália Escudeira
+`mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: S · papel: original · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Cidadela de Espadas Geladas
+**Facção:** Sem esquadrão
+**Via e sistema:** Esgrima de Anti-Magia (mana)
+**Voz:** Finca estacas no gelo sob vento cortante sem deixar um resmungo escapar.
+**Aparência:** Mulher forte de pele retinta, cabelos crespos curtos, rosto marcado pelo frio, armadura escura leve sobre manto grosso e luvas pesadas gastas, segurando estaca de ferro diante de rochas negras e vento branco.
+**Fonte:** adaptacao/reinos-de-grimorios
+
+## GRI-ORG-25 — Gerson Lenhador
+`mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: B · papel: original · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Cidadela de Espadas Geladas
+**Facção:** Sem esquadrão
+**Via e sistema:** Nenhuma (civil) (mana)
+**Voz:** Corta pinho seco para manter porões aquecidos e sabe quais vizinhos estão sem comida.
+**Aparência:** Homem idoso alto e curvado de pele curtida, barba branca espessa, casaco escuro remendado com cinto de corda e machado simples apoiado no ombro, em frente a pilha de lenha nevada e cabana baixa.
+**Fonte:** adaptacao/reinos-de-grimorios
+
+## GRI-ORG-26 — Camille Boticária
+`mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: A · papel: original · ilha: Floresta das Bruxas (Círculo de Seiva) · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Floresta das Bruxas (Círculo de Seiva)
+**Facção:** Galera das Bruxas do Norte
+**Via e sistema:** Magia de Cura e Botânica (mana)
+**Voz:** Mistura seiva âmbar em paz, mas expulsa curioso barulhento com um olhar seco.
+**Aparência:** Mulher jovem de pele morena clara, cabelos negros cacheados sob chapéu pontudo discreto, avental escuro manchado e colar de sementes secas, segurando colher de madeira perto de mesa com vidros altos e ervas.
+**Fonte:** adaptacao/reinos-de-grimorios
+
+## GRI-ORG-27 — Elias Corretor
+`mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: C · papel: original · ilha: Porto das Flores de Mana · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Porto das Flores de Mana
+**Facção:** Sem esquadrão
+**Via e sistema:** Nenhuma (civil) (mana)
+**Voz:** Sabe distinguir vidro comum de gema bruta só batendo a unha leve na pedra.
+**Aparência:** Homem esguio de pele clara, bigode fino aparado, paletó marrom bem passado com relógio de bolso e lupa pequena pendurada no pescoço, apoiado em balcão claro de madeira com pequenas pedras brilhantes.
+**Fonte:** adaptacao/reinos-de-grimorios
+
+## GRI-ORG-28 — Priscila Vigia
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · papel: original · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Capital do Trevo Dourado
+**Facção:** Leões Carmesins
+**Via e sistema:** Magia de Criação e Forma (mana)
+**Voz:** Treina calouros cedo no pátio elogiando quem levanta rápido depois de cair.
+**Aparência:** Mulher atlética de pele parda, cabelos castanhos curtos com faixa vermelha, capa alva de borda rubra e botas reforçadas de marcha, braços apoiados na cintura diante de pátio murado de pedra clara ao amanhecer.
+**Fonte:** adaptacao/reinos-de-grimorios
+
+## GRI-ORG-29 — Arnaldo Pescador
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: D · papel: original · ilha: Templo Submerso da Corrente · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Templo Submerso da Corrente
+**Facção:** Patrulha das Águas Limpas
+**Via e sistema:** Nenhuma (civil) (mana)
+**Voz:** Avisa quando o mar clareia demais antes do redemoinho e nunca perde uma maré.
+**Aparência:** Homem maduro de pele queimada pelo sal, cabelo grisalho curto, camisa desbotada azul e rede fina de pesca enrolada nos braços fortes, parado junto a amurada baixa de cais com ondas claras atrás.
+**Fonte:** adaptacao/reinos-de-grimorios
+
+## GRI-ORG-30 — Sâmia Escriba
+`mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: A · papel: original · ilha: Torre do Grimório de Cinco Folhas Negras · coleção: GRIMORIOS_PERSONAGENS`
+**Cultura:** Reinos de Grimórios (Black Clover)
+**Ilha:** Torre do Grimório de Cinco Folhas Negras
+**Facção:** Sem esquadrão
+**Via e sistema:** Armadilhas Rúnicas e Mana Natural (mana)
+**Voz:** Copia riscos antigos em silêncio absoluto sabendo bem o perigo de acordar selo velho.
+**Aparência:** Mulher serena de pele retinta, tranças compridas com miçangas discretas, capa cinzenta de gola alta e caderno encapado em couro preto, segurando pincel seco junto a arco de pedra antiga coberto de neblina.
+**Fonte:** adaptacao/reinos-de-grimorios

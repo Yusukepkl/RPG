@@ -1,0 +1,386 @@
+[
+  {
+    "id": "sakura-haruno",
+    "nome": "Sakura Haruno",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Jovem adulta de pele clara, olhos verdes firmes e cabelo rosa curto liso com franja presa atrás da orelha por bandana escura. Veste túnica vermelha sem mangas sobre calça escura de viagem, luvas pretas simples e bolsa médica na cintura diante de um jardim calmo de cedros sob manhã limpa.",
+    "arquivo": null
+  },
+  {
+    "id": "tsunade",
+    "nome": "Tsunade",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Mulher alta de pele clara, cabelo loiro longo preso em dois rabos-de-cavalo baixos, olhos âmbar e pequena marca escura em losango na testa. Veste quimono cinza curto com faixa larga escura sob casaco verde comprido aberto nos ombros, apoiando uma mão no balcão de madeira ao lado de duas taças.",
+    "arquivo": null
+  },
+  {
+    "id": "minato-namikaze",
+    "nome": "Minato Namikaze",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Homem esguio de pele clara, cabelo loiro espetado com mechas longas dos lados, olhos azuis serenos e sorriso tranquilo. Veste colete verde escuro sobre uniforme naval escuro e capa branca longa marcada por chamas vermelhas na barra, segurando uma kunai de três pontas diante de muralhas de pedra ao entardecer.",
+    "arquivo": null
+  },
+  {
+    "id": "hashirama-senju",
+    "nome": "Hashirama Senju",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Homem alto e robusto de pele bronzeada clara, cabelo preto muito longo liso e olhar acolhedor cheio de calma. Veste armadura tradicional vermelha escura sobre roupa simples negra com ombreiras largas e protetor de testa metálico, apoiando a mão aberta sobre um parapeito de madeira cercado por cedros altos.",
+    "arquivo": null
+  },
+  {
+    "id": "tobirama-senju",
+    "nome": "Tobirama Senju",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Homem alto de pele clara, cabelo branco curto espetado, olhos vermelhos severos e três marcas finas no rosto. Veste armadura azul-escura com gola alta de pelo claro sobre traje simples escuro, postura rígida e olhar vigilante junto a uma ponte de pedra molhada sob céu cinzento de inverno.",
+    "arquivo": null
+  },
+  {
+    "id": "madara-uchiha",
+    "nome": "Madara Uchiha",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Homem alto de pele clara, cabelo preto volumoso e comprido cobrindo parte da testa e olhar intenso frio. Veste armadura vermelha antiga gasta sobre traje escuro de gola alta com leque grande de guerra apoiado nas costas, encarando o horizonte cinzento de um penhasco alto com vento forte.",
+    "arquivo": null
+  },
+  {
+    "id": "obito-uchiha",
+    "nome": "Obito Uchiha",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Homem de porte médio com pele clara, cabelo preto curto espetado e metade do rosto marcada por cicatrizes antigas. Veste manto escuro largo com nuvens discretas ou capa de viagem simples, apoiando uma mão sobre o corrimão de ferro molhado sob chuva fina e luz alaranjada distante.",
+    "arquivo": null
+  },
+  {
+    "id": "pain-nagato",
+    "nome": "Pain (Nagato)",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Homem alto e magro de pele clara, cabelo laranja curto espetado, olhos claros em anéis concêntricos e pequenos pinos metálicos discretos no rosto. Veste manto preto comprido de gola alta com nuvens vermelhas bordadas e sandálias escuras, parado no topo de torre cinza sob chuva contínua.",
+    "arquivo": null
+  },
+  {
+    "id": "konan",
+    "nome": "Konan",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Mulher alta de pele clara, cabelo azul-claro curto preso com pequena flor dobrada de papel branco e olhos âmbar serenos. Veste capa escura longa de gola alta com detalhes discretos vermelhos, mantendo braços quietos junto ao corpo sob garoa densa e torres cinzentas iluminadas ao longe.",
+    "arquivo": null
+  },
+  {
+    "id": "deidara",
+    "nome": "Deidara",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Jovem esguio de pele clara, cabelo loiro muito comprido com franja cobrindo um dos olhos e pequeno monóculo metálico preso à testa. Veste capa escura comprida de viagem e bolsa larga de couro cheia de argila clara, sorrindo com arrogância diante de rochas vermelhas sob vento seco.",
+    "arquivo": null
+  },
+  {
+    "id": "sasori",
+    "nome": "Sasori",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Jovem baixo de pele muito clara, cabelo vermelho curto liso e olhar calmo vazio quase imóvel. Veste túnica escura comprida com gola fechada e faixa discreta na cintura, apoiando os dedos finos sobre uma pequena junta de madeira envernizada dentro de oficina silenciosa em penumbra seca.",
+    "arquivo": null
+  },
+  {
+    "id": "killer-b",
+    "nome": "Killer B",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Homem alto e musculoso de pele negra, cabelo branco curto espetado, cavanhaque fino e óculos escuros ovais cobrindo os olhos. Veste uniforme branco da Nuvem sem mangas com cachecol vermelho claro e sete espadas presas nas costas por tiras cruzadas diante de penhascos iluminados pelo sol.",
+    "arquivo": null
+  },
+  {
+    "id": "a-quarto-raikage",
+    "nome": "A (Quarto Raikage)",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Homem enorme e muito musculoso de pele negra, cabelo loiro curto penteado para trás, bigode cheio e olhar duro. Veste casaco branco de líder aberto sobre peito largo, cinturão dourado simples e braceletes pesados de metal escuro em frente a uma fortaleza branca sobre nuvens altas.",
+    "arquivo": null
+  },
+  {
+    "id": "mei-terumi",
+    "nome": "Mei Terumi",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Mulher alta de pele clara, olhos verdes serenos e longo cabelo ruivo-escuro preso em rabo-de-cavalo lateral com duas mechas soltas. Veste vestido longo azul-escuro com fenda discreta de viagem sob capa branca leve de líder, apoiada num corrimão molhado sob a bruma fria do cais.",
+    "arquivo": null
+  },
+  {
+    "id": "onoki",
+    "nome": "Onoki",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Senhor bem baixo de pele clara enrugada, barba branca pontuda, sobrancelhas grossas, nariz redondo e mãos calejadas apoiadas na lombar. Veste traje vermelho e verde da Pedra com gorro de tecido simples diante de muralhas pesadas de pedra avermelhada sob céu limpo.",
+    "arquivo": null
+  },
+  {
+    "id": "neji-hyuga",
+    "nome": "Neji Hyuga",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Jovem adulto esguio de pele clara, olhos perolados claros sem pupila marcada e longo cabelo castanho liso preso baixo nas costas. Veste túnica branca simples de mangas largas com calça cinzenta escura e sandálias de pano, em postura serena de guarda num pátio de madeira limpa.",
+    "arquivo": null
+  },
+  {
+    "id": "temari",
+    "nome": "Temari",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Jovem adulta alta de pele clara, olhos verdes firmes e cabelo loiro claro preso em quatro pequenas marias-chiquinhas altas. Veste quimono escuro curto de viagem com faixa vermelha larga na cintura e carrega um enorme leque dobrável preso às costas sob céu claro seco do deserto.",
+    "arquivo": null
+  },
+  {
+    "id": "kabuto-yakushi",
+    "nome": "Kabuto Yakushi",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Homem jovem de pele clara, cabelo cinza-prateado curto preso atrás, olhos escuros calmos e óculos redondos de aro simples. Veste túnica roxa discreta com gola alta sobre camisa clara e luvas finas, empurrando a armação no nariz diante de corredores úmidos de pedra iluminados por fungos claros.",
+    "arquivo": null
+  },
+  {
+    "id": "hideo-tinta-verde",
+    "nome": "Hideo Tinta-Verde",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Homem magro de pele clara, cabelo preto curto liso e óculos finos pendurados num cordão de pano. Veste colete verde gasto sobre camisa clara manchada de tinta azul nos pulsos, carregando pincéis secos no bolso lateral em frente a estantes cheias de pergaminhos enrolados.",
+    "arquivo": null
+  },
+  {
+    "id": "kana-folha-baixa",
+    "nome": "Kana Folha-Baixa",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Adolescente esguia de pele clara, cabelo castanho preso em rabo curto com fita verde e dedos manchados de resina clara. Veste blusa simples clara, avental longo cinzento e sandálias de corda, segurando pilhas de folhas secas num pátio de bambu arejado sob sol ameno.",
+    "arquivo": null
+  },
+  {
+    "id": "taro-remo-curto",
+    "nome": "Taro Remo-Curto",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Homem largo de pele parda pelo frio, barba rala grisalha e touca de lã escura cobrindo as orelhas. Veste capa grossa cinza impermeável e luvas de couro velhas, segurando um remo longo apoiado num bote simples de madeira escura cercado por bruma baixa.",
+    "arquivo": null
+  },
+  {
+    "id": "yumi-semente",
+    "nome": "Yumi Semente",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Mulher de estatura média e pele clara, cabelo preto liso preso por grampo de osso simples e olhar muito atento. Veste quimono discreto azul-escuro com mangas presas por cordão branco, carregando um pequeno baú selado diante de escadas de pedra úmidas ao entardecer.",
+    "arquivo": null
+  },
+  {
+    "id": "shinji-pedra-alta",
+    "nome": "Shinji Pedra-Alta",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Homem sólido de pele clara queimada de vento, cabelo cinzento curto e mãos grandes calejadas. Veste camisa marrom reforçada, colete simples de lona e cinto com martelo e esquadro, inspecionando uma viga de cedro clara ao lado de cordas grossas sobre o canal.",
+    "arquivo": null
+  },
+  {
+    "id": "rina-bruma-alta",
+    "nome": "Rina Bruma-Alta",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Mulher alta de pele clara, cabelo azulado muito escuro preso curto e lenço cinza amarrado no pescoço. Veste capa pesada impermeável sobre roupa de lã e botas altas escuras, segurando uma pequena campainha de bronze na proa diante de paredões cinzas sumindo no nevoeiro.",
+    "arquivo": null
+  },
+  {
+    "id": "juzo-dente-de-sal",
+    "nome": "Juzo Dente-de-Sal",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Homem robusto de pele pálida, cicatriz fina no queixo e cabelo preto raspado curto. Veste avental grosso de couro escuro sobre camisa de pano cru e faixas nos braços, segurando um martelo simples junto a uma tina de água gelada e aço cinzento.",
+    "arquivo": null
+  },
+  {
+    "id": "harumi-cha-de-sal",
+    "nome": "Harumi Chá-de-Sal",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Senhora baixa de pele clara enrugada, cabelo branco em coque baixo com pente de madeira e sorriso gentil calmo. Veste quimono verde-musgo forrado e avental bege com bolsos de ervas secas, mexendo uma tigela de barro quente em varanda cercada por musgo verde.",
+    "arquivo": null
+  },
+  {
+    "id": "samir-areia-limpa",
+    "nome": "Samir Areia-Limpa",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Homem alto e magro de pele morena clara, barba curta escura e turbante bege enrolado com cuidado. Veste túnica clara de algodão grosso, cinto cheio de pequenas chaves de bronze e botas baixas, inspecionando um bico de metal sobre canal de barro seco sob sol limpo.",
+    "arquivo": null
+  },
+  {
+    "id": "naila-fio-de-ouro",
+    "nome": "Naila Fio-de-Ouro",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Mulher esguia de pele bronzeada, cabelo preto comprido em trança grossa e olhos castanhos vivos. Veste blusa escura ajustada, calça clara com joelheiras de couro e luvas sem dedos, ajustando um pequeno dedo articulado de madeira sobre mesa cheia de ferramentas finas.",
+    "arquivo": null
+  },
+  {
+    "id": "fares-vento-curto",
+    "nome": "Fares Vento-Curto",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Menino ágil de pele morena, cabelo preto curto e sorriso aberto com olhos atentos. Veste túnica bege larga comum, calção simples e sandálias de corda gasta, segurando um carretel grande de madeira diante de muralhas claras de barro sob céu azul seco.",
+    "arquivo": null
+  },
+  {
+    "id": "kenji-cerca-fechada",
+    "nome": "Kenji Cerca-Fechada",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Homem forte de pele clara, cabelo preto curto com pequena cicatriz na sobrancelha e expressão séria. Veste colete escuro reforçado com braçadeiras de pano grosso e botas altas de lama seca, apoiando a mão numa corrente pesada junto ao portão de ferro cercado por árvores imensas.",
+    "arquivo": null
+  },
+  {
+    "id": "sora-tinteiro",
+    "nome": "Sora Tinteiro",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Jovem adulta de pele clara, cabelo preto curto desfiado e sorriso discreto com mancha cinza no punho. Veste jaqueta clara simples com bolsos largos de papel e calça escura leve, segurando um pequeno caderno aberto em rua calma com árvores ao fundo.",
+    "arquivo": null
+  },
+  {
+    "id": "daiki-cao-velho",
+    "nome": "Daiki Cão-Velho",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Homem robusto de pele parda, barba grisalha aparada e olhar sereno com rugas de sol. Veste casaco marrom forrado, calça resistente e botas de cano médio, segurando uma coleira de couro gasto em pátio simples de madeira ao lado de tigelas de água.",
+    "arquivo": null
+  },
+  {
+    "id": "mei-ling-capa-cinza",
+    "nome": "Mei-Ling Capa-Cinza",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Mulher magra de pele clara, cabelo preto preso curto com grampo de ferro e olhar determinado cansado. Veste capa encerada escura com capuz baixo e botas impermeáveis, carregando um cesto coberto por lona sob chuva fina e torres de chumbo distantes.",
+    "arquivo": null
+  },
+  {
+    "id": "kuroba-cano-alto",
+    "nome": "Kuroba Cano-Alto",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Homem largo de pele pálida, bigode grosso cinza e braços marcados por fuligem leve. Veste macacão escuro manchado de graxa, luvas pesadas e óculos de solda na testa, segurando uma chave grande junto a dutos de cobre úmidos sob céu chuvoso.",
+    "arquivo": null
+  },
+  {
+    "id": "yota-tambor",
+    "nome": "Yota Tambor",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Homem atlético de pele negra, cabelo preto curto em tranças finas e sorriso franco. Veste colete branco aberto sobre camisa escura e faixa azul na cintura, segurando duas baquetas curtas ao lado de um tambor grande de madeira em terraço alto com nuvens atrás.",
+    "arquivo": null
+  },
+  {
+    "id": "talia-raio-seco",
+    "nome": "Talia Raio-Seco",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Mulher alta de pele escura, cabelo crespo preso em coque firme e olhar concentrado. Veste uniforme branco curto com ombreiras leves de ferro, luvas isolantes grossas e cinto de ferramentas, ajustando uma haste de cobre brilhante sob céu nublado claro.",
+    "arquivo": null
+  },
+  {
+    "id": "goro-cunha-dura",
+    "nome": "Goro Cunha-Dura",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Homem baixo e muito largo de pele clara curtida, barba espessa cinza e braços fortes cheios de pó de pedra. Veste túnica vermelho-escura gasta, avental de lona grossa e cinto de couro, segurando uma picareta curta diante de paredões avermelhados limpos.",
+    "arquivo": null
+  },
+  {
+    "id": "aki-argila-branca",
+    "nome": "Aki Argila-Branca",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Jovem adulta de pele clara, cabelo castanho preso por lenço vermelho e sorriso tranquilo com marcas brancas nos dedos. Veste blusa simples escura, saia de trabalho e avental claro, moldando uma tigela lisa de argila clara perto de prateleiras ao sol seco.",
+    "arquivo": null
+  },
+  {
+    "id": "ryoma-selo-alto",
+    "nome": "Ryoma Selo-Alto",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Homem alto e sério de pele clara, cabelo preto grisalho curto e cicatriz fina descendo da testa à bochecha. Veste casaco escuro longo sobre armadura leve de ferro, postura ereta firme junto a um marco de pedra gravado sob céu alaranjado quente.",
+    "arquivo": null
+  },
+  {
+    "id": "nori-espiral",
+    "nome": "Nori Espiral",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Homem magro de pele clara, cabelo branco ralo preso em coque pequeno e olhos vivos gentis. Veste capa azul desbotada com espiral bordado no ombro e calças dobradas, carregando uma mochila comprida de tubos de bambu diante de ruínas claras sobre água turquesa.",
+    "arquivo": null
+  },
+  {
+    "id": "hana-onda-calma",
+    "nome": "Hana Onda-Calma",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Jovem de pele bronzeada, cabelo castanho ondulado preso curto por faixa azul e sorriso calmo. Veste blusa de algodão leve, colete de couro simples e calça enrolada nos joelhos, recolhendo uma rede úmida sobre rochas lisas acima de redemoinhos turquesa distantes sob sol limpo de manhã.",
+    "arquivo": null
+  },
+  {
+    "id": "eiji-olho-claro",
+    "nome": "Eiji Olho-Claro",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Homem alto e magro de pele clara, olhos muito claros e cabelo escuro preso em faixa branca atrás. Veste quimono claro de mangas presas e faixa cinza na cintura, mantendo as mãos abertas em posição imóvel junto a pedras molhadas pela névoa da cachoeira.",
+    "arquivo": null
+  },
+  {
+    "id": "satsuki-lotus",
+    "nome": "Satsuki Lótus",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Mulher calma de pele parda clara, cabelo castanho escuro preso em dois grampos simples e olhar acolhedor. Veste túnica clara com faixa azul e bolsa de couro cruzada com frascos fechados, apoiada em mureta de pedra quente sobre mar azul escuro.",
+    "arquivo": null
+  },
+  {
+    "id": "tetsuo-fio-morto",
+    "nome": "Tetsuo Fio-Morto",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Homem esguio de pele clara, barba curta desalinhada e luvas de couro cheias de furos remendados. Veste jaqueta verde-oliva com muitos bolsos e lenço cinza no pescoço, agachado junto a estacas de madeira e fios quase invisíveis sob sombra de árvores grandes.",
+    "arquivo": null
+  },
+  {
+    "id": "riku-papel-torto",
+    "nome": "Riku Papel-Torto",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Menino baixo de pele clara, cabelo castanho espetado e curativo pequeno no queixo de uma queda boba. Veste camiseta clara comum, colete curto azul e sandálias gastas, segurando um pequeno pacote embrulhado em barbante diante de pontes de madeira tranquilas.",
+    "arquivo": null
+  },
+  {
+    "id": "maki-brisa-fria",
+    "nome": "Maki Brisa-Fria",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Mulher atlética de pele clara, cabelo preto curto sob lenço vermelho e olhar atento franco. Veste suéter grosso cinza, calça de trabalho e botas altas de borracha escura, apoiando um cesto de peixes limpos em trapiche molhado pela manhã sob neblina fria.",
+    "arquivo": null
+  },
+  {
+    "id": "kaito-sombra-curta",
+    "nome": "Kaito Sombra-Curta",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Homem magro de pele pálida, cabelo escuro cobrindo parte dos olhos e expressão cansada sincera. Veste casaco cinza longo surrado com bolsos fundos e cachecol escuro gasto, encostado numa parede úmida de tijolos perto de um beco com lanternas fracas.",
+    "arquivo": null
+  },
+  {
+    "id": "osamu-cinza-mansa",
+    "nome": "Osamu Cinza-Mansa",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/clas-de-selos.md",
+    "aparencia": "Idoso sereno de pele clara muito enrugada, cabelo branco ralo e postura levemente curvada. Veste quimono marrom escuro simples com faixa de pano claro, segurando um pequeno acendedor de bambu diante de fileiras silenciosas de lanternas de pedra ao pôr do sol.",
+    "arquivo": null
+  }
+]

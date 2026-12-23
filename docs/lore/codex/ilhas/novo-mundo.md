@@ -3447,6 +3447,10 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 **Marca visível:** Pedras azuladas e quentes ao toque ainda cercam o pequeno hospital no fundo do vale.
 **Discordância:** Os viajantes acreditam que o calor do solo cura sozinho; os moradores lembram que sem mão firme de médico ninguém levanta.
 **Ditado local:** "No Vale das Cinzas, entra quem sangra e sai quem respeita."
+**Subcultura:** Arquipélagos de Ferro do Novo Mundo
+**Clima:** Cinzas mornas sobre fontes termais, dias abafados e nevoeiro cheirando a enxofre leve
+**Vizinhos e rotas:** Três marés pesadas até as ilhas de fronteira de Wano e pontos de encontro de frotas livres
+**Rivalidades:** Remanescentes de antigos bandos disputam remédios raros contra traficantes de armas
 
 ## atlas-castelo-das-sombras-partidas — Castelo das Sombras Partidas
 `mar: Novo Mundo · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3476,6 +3480,10 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 **Marca visível:** Escudos partidos ao meio e muralhas cortadas em linha reta ainda cercam o caminho até o castelo.
 **Discordância:** Alguns juram que o reino caiu por maldição; os marinheiros mais velhos dizem que caiu por orgulho e ferro demais.
 **Ditado local:** "Na ilha do castelo, até macaco segura espada melhor que novato."
+**Subcultura:** Arquipélagos de Ferro do Novo Mundo
+**Clima:** Nuvens baixas escuras, chuva fina quase constante e vento gelado sobre penhascos pretos
+**Vizinhos e rotas:** Passagem vigiada perto do cinturão de neblina do Triângulo Florian
+**Rivalidades:** Guerreiros solitários vigiam o acesso para evitar invasão de saqueadores atrás de lâminas antigas
 
 ## atlas-arquipelago-da-vila-do-sol-selado — Arquipélago da Vila do Sol Selado
 `mar: Novo Mundo · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3505,6 +3513,10 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 **Marca visível:** Os pilares antigos de madeira queimada ainda aparecem sob a ponte central quando a névoa abre.
 **Discordância:** Os anciãos dizem que o isolamento manteve os clãs vivos; os jovens escribas temem que o segredo esteja sufocando o comércio.
 **Ditado local:** "Três ilhas, duas pontes e nenhum caminho aberto para curioso."
+**Subcultura:** Sobreviventes do Redemoinho
+**Clima:** Ventos quentes cruzando paredões úmidos e trovoadas rápidas no verão
+**Vizinhos e rotas:** Escala vigiada no Novo Mundo ligada a corredores de fuga discretos
+**Rivalidades:** Guardiões mantêm distância de frotas gananciosas interessadas em pergaminhos antigos
 
 ## atlas-porto-do-infinito-calado — Porto do Infinito Calado
 `mar: Novo Mundo · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3534,6 +3546,10 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 **Marca visível:** Os marcos de pedra clara fincados na água ainda mostram o limite exato onde o vento forte morre de repente.
 **Discordância:** Os monges afirmam que a cúpula protege a todos; capitães mercantes reclamam que ninguém sabe o que o convento guarda nos porões.
 **Ditado local:** "No Infinito Calado, a tempestade grita lá fora e a conta chega aqui dentro."
+**Subcultura:** Clero das Tumbas e Guardiões
+**Clima:** Frio limpo e seco no alto dos degraus, com bruma branca subindo ao anoitecer
+**Vizinhos e rotas:** Ponto mais guardado no Novo Mundo ligado às rotas de inspeção da Grand Line
+**Rivalidades:** Frieza diplomática com conselheiros conservadores e alerta permanente contra ladrões de relíquia
 
 ## atlas-fortaleza-das-mil-petalas-e-da-arena-de-ferro — Fortaleza das Mil Pétalas e da Arena de Ferro
 `mar: Novo Mundo · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3563,6 +3579,10 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 **Marca visível:** O chão da Arena de Ferro ainda exibe sulcos cruzados onde lâminas antigas rasgaram a chapa.
 **Discordância:** Os duelistas chamam a arena de prova suprema de honra; os barqueiros de suprimento dizem que é só barulho que atrapalha o frete.
 **Ditado local:** "Pétala cai leve, mas ferro aqui cobra pesado."
+**Subcultura:** Grandes Casas Kuchiki e Shihouin
+**Clima:** Sol suave filtrando pétalas sobre pátios fechados de pedra escura
+**Vizinhos e rotas:** Fortaleza estratégica do Novo Mundo ligada a Seireitei
+**Rivalidades:** Oficiais jovens contestam o peso excessivo da etiqueta nobre na arena
 
 ## atlas-montanha-murada-dos-cinco-portoes — Montanha Murada dos Cinco Portões
 `mar: Novo Mundo · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3592,6 +3612,10 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 **Marca visível:** Os cinco portões de pedra pesada ainda exibem marcas de mãos gastas nas folhas inferiores.
 **Discordância:** Visitantes discutem se os portões servem para manter invasores fora ou para mostrar força a quem chega.
 **Ditado local:** "Quem não abre o primeiro portão nem precisa bater no segundo."
+**Subcultura:** Casa Zoldyck do Monte Kukuroo
+**Clima:** Neblina fria constante sobre pinheiros altos e encostas pedregosas cinzentas
+**Vizinhos e rotas:** Área isolada no Novo Mundo longe das rotas comerciais comuns
+**Rivalidades:** Mercenários rivais evitam até ancorar nas enseadas abaixo da muralha
 
 ## atlas-templo-da-noite-sem-sol — Templo da Noite Sem Sol
 `mar: Novo Mundo · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3621,6 +3645,10 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 **Marca visível:** Os degraus de pedra úmida têm sulcos fundos bem no meio, gastos por milhares de subidas antes do amanhecer.
 **Discordância:** Os viajantes juram que o sol nunca bate lá em cima por maldição; os monges riem e dizem que é só altura e cedro fechado.
 **Ditado local:** "Sobe calado, respira fundo e não larga o cabo no escuro."
+**Subcultura:** Ordens Noturnas das Luas
+**Clima:** Neblina densa quase imóvel bloqueando o sol da manhã nas fendas
+**Vizinhos e rotas:** Área isolada no Novo Mundo evitada por barcos mercantes
+**Rivalidades:** Alvo principal de vigília da corporação contra movimentos noturnos
 
 ## atlas-atol-do-ferro-vivo — Atol do Ferro Vivo
 `mar: Novo Mundo · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3650,6 +3678,10 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 **Marca visível:** Pontes inteiras de aço retorcido ainda ficam curvadas no ar sobre a lagoa cinzenta sem tocar o chão.
 **Discordância:** Uns veem o atol como único lugar seguro contra caçadores; outros temem que tanta sucata suspensa acabe caindo sobre as casas.
 **Ditado local:** "No Ferro Vivo, prego no bolso pesa mais que âncora."
+**Subcultura:** Irmandade do Ferro e do Mar
+**Clima:** Vento seco elétrico sobre areia escura rica em partículas de minério
+**Vizinhos e rotas:** Ponto estratégico do Novo Mundo ligado ao Asteroide Flutuante de Ferro
+**Rivalidades:** Patrulhas navais mantêm distância temendo bússolas desreguladas
 
 ## atlas-cratera-do-punho-do-ceu — Cratera do Punho do Céu
 `mar: Novo Mundo · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3742,3 +3774,208 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 **História:** Vale das Árvores Pálidas (Arena de Aatrox) traz para o mar de Novo Mundo os costumes de Errantes e Reinos Antigos, ligando comércio costeiro, crenças antigas e rotas rivais.
 **Aparência:** Garganta rochosa de troncos brancos secos sob céu chumbo e vento cortante.
 **Fonte:** universe/aatrox
+
+**Subcultura:** Clãs Guerreiros das Encostas do Leste
+**Clima:** Vento seco levantando poeira clara sobre bordas de pedra vitrificada
+**Vizinhos e rotas:** Trecho temido do Novo Mundo evitado por barcos de carga lenta
+**Rivalidades:** Guerreiros locais desafiam qualquer capitão forte que ancora perto
+
+## COR-ILH-pais-de-wano-porto-kuri — Porto Kuri (Costas Fechadas de Wano)
+`mar: Novo Mundo · cultura: Corsários (One Piece) · subcultura: Reino Samurai de Wano · tier: S–SS · tipo: ilha · coleção: CORSARIOS_ILHAS`
+**Autoridade:** Conselho feudal e guardas de lâmina
+**Economia:** Aço fino, cerâmica, lanternas de papel, oden e saquê de arroz
+**Conflito atual:** A subida pela cachoeira afunda cascos despreparados enquanto oficinas secretas guardam segredos de forja.
+**História:** Paredões íngremes cercados por pinheiros retorcidos, pontes vermelhas e cerejeiras sobre canais calmos.
+**Clima e vizinhos:** Quatro estações marcadas por marés ferozes em torno da ilha; isolada a dias pesados da Ilha da Fênix Azul.
+**Rivalidades:** Desconfiança secular de navios de fora e rixa entre famílias tradicionais e jovens que querem abrir os portos.
+**Fonte:** onepiece.fandom.com/wiki/Wano_Country
+
+## COR-ILH-elbaf-porto-do-carvalho — Elbaf (Porto do Carvalho Gigante)
+`mar: Novo Mundo · cultura: Corsários (One Piece) · subcultura: Guerreiros Gigantes de Elbaf · tier: SS–SSS · tipo: ilha · coleção: CORSARIOS_ILHAS`
+**Autoridade:** Assembleia de anciões e chefes guerreiros
+**Economia:** Madeira ciclópica, escudos de ferro batido, hidromel e crônicas antigas
+**Conflito atual:** Pressão diplomática externa e duelos de honra mantêm os fiordes em vigília armada.
+**História:** Uma árvore monumental cobre o horizonte sobre fiordes de pedra escura e cabanas gigantes de madeira.
+**Clima e vizinhos:** Ventos gelados e dias claros muito longos no verão; rota temida no fundo do Novo Mundo.
+**Rivalidades:** Velha rivalidade contra bandos invasores e debates duros entre manter a paz ou retomar as grandes navegações.
+**Fonte:** onepiece.fandom.com/wiki/Elbaf
+
+## SEL-ILH-rochedo-da-nuvem-alta — Rochedo da Nuvem Alta (Penhasco do Trovão)
+`mar: Novo Mundo · cultura: Clãs de Selos (Naruto) · subcultura: Rochedos da Nuvem Alta · tier: S–SS · tipo: ilha · coleção: SELOS_ILHAS`
+**Autoridade:** Chefe marcial e conselho de oficiais de raio
+**Economia:** Cobre refinado, selos de peso, mapas de vento e escolta armada
+**Conflito atual:** Espiões tentam furtar registros de selos enquanto tempestades elétricas testam cada ancoragem.
+**História:** Cidadela branca encaixada entre nuvens densas e picos recortados com para-raios de bronze.
+**Clima e vizinhos:** Vento cortante, relâmpagos secos e frio claro; posição elevada no Novo Mundo.
+**Rivalidades:** Rivalidade acirrada contra a Fortaleza da Pedra Cinza por rotas de minério.
+**Fonte:** naruto.fandom.com/wiki/Kumogakure
+
+## SEL-ILH-fortaleza-da-pedra-cinza — Fortaleza da Pedra Cinza (Cumes de Basalto)
+`mar: Novo Mundo · cultura: Clãs de Selos (Naruto) · subcultura: Fortalezas da Pedra Cinza · tier: S–SS · tipo: ilha · coleção: SELOS_ILHAS`
+**Autoridade:** Anciões veteranos e engenheiros militares
+**Economia:** Argila fina, blocos de pedra trabalhada, ferro e correio blindado
+**Conflito atual:** Rixas com a Nuvem e desgaste nas galerias exigem mão de obra constante.
+**História:** Paredões avermelhados cheios de pontes de pedra e torres baixas resistentes a vento pesado.
+**Clima e vizinhos:** Seco e ventoso no verão, neve pesada sobre os desfiladeiros no inverno.
+**Rivalidades:** Atrito duradouro com batedores da Nuvem e desconfiança de navios desconhecidos.
+**Fonte:** naruto.fandom.com/wiki/Iwagakure
+
+## SEL-ILH-atalaia-do-redemoinho — Atalaia do Redemoinho (Ruína dos Espirais)
+`mar: Novo Mundo · cultura: Clãs de Selos (Naruto) · subcultura: Sobreviventes do Redemoinho · tier: S · tipo: ilha · coleção: SELOS_ILHAS`
+**Autoridade:** Pequenos grupos nômades de guardiões da memória
+**Economia:** Papel raro de selamento e relicários vazios de tinta antiga
+**Conflito atual:** Correntes fortes puxam cascos despreparados contra as pedras da antiga biblioteca.
+**História:** Arcos partidos de pedra clara emergindo de redemoinhos turquesa sob céu aberto e gaivotas.
+**Clima e vizinhos:** Mar revolto girando sem parar em torno das ruínas; acesso apenas na maré morta.
+**Rivalidades:** Rancor silencioso contra quem participou da destruição da velha ilha.
+**Fonte:** naruto.fandom.com/wiki/Uzushiogakure
+
+## CON-ILH-colonia-do-abismo-sul — Colônia do Abismo Sul
+`mar: Novo Mundo · cultura: Conventos de Barreiras (Jujutsu) · subcultura: Mercenários do Véu · tier: S–SS · tipo: ilha · coleção: CONVENTOS_ILHAS`
+**Autoridade:** Sem governo fixo; pequenos pactos de rua entre sobreviventes
+**Economia:** Troca clandestina de amuletos, comida enlatada e informação cara
+**Conflito atual:** Forças presas sob cortina velha cobram tributo de quem entra para buscar peças raras.
+**História:** Ruínas portuárias cercadas por postes tortos e tiras rasgadas balançando no ar parado.
+**Clima e vizinhos:** Ar abafado com relâmpagos mudos longe da costa.
+**Rivalidades:** Rixas sangrentas entre mercenários rivais e caçadores de fora.
+**Fonte:** adaptacao/conventos-de-barreiras
+
+## CON-ILH-cais-dos-amuletos-rotos — Cais dos Amuletos Rotos
+`mar: Novo Mundo · cultura: Conventos de Barreiras (Jujutsu) · subcultura: Mercenários do Véu · tier: A–S · tipo: ilha · coleção: CONVENTOS_ILHAS`
+**Autoridade:** Corretores de submundo sob acordo de silêncio
+**Economia:** Mercado negro de talismãs, sinos usados e remédios fortes
+**Conflito atual:** Venda de falsificações perigosas costuma desencadear surtos noturnos nos galpões.
+**História:** Trapiches velhos iluminados por lanternas vermelhas sob nevoeiro grosso quase todas as noites.
+**Clima e vizinhos:** Chuva morna pesada e cheiro forte de ferro molhado.
+**Rivalidades:** Desconfiança total contra fardas dos conventos e oficiais da Marinha.
+**Fonte:** adaptacao/conventos-de-barreiras
+
+## GRI-ILH-cidadela-de-espadas-geladas — Cidadela de Espadas Geladas
+`mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · subcultura: Cidadela Gelada das Espadas · tier: SS–SSS · tipo: ilha · coleção: GRIMORIOS_ILHAS`
+**Autoridade:** Tríade usurpadora em disputa com a resistência
+**Economia:** Aço frio, peles grossas e pedras raras de neve
+**Conflito atual:** O inverno duro e os pactos sombrios esmagam as vilas em silêncio.
+**História:** Castelo pontiagudo de pedra negra cercado por pinheiros brancos e tempestade de neve.
+**Clima e vizinhos:** Frio severo com noites compridas e nevascas súbitas.
+**Rivalidades:** Guerra aberta contra o Trevo e Copas e medo interno da própria guarda.
+**Fonte:** blackclover.fandom.com/wiki/Spade_Kingdom
+
+## GRI-ILH-floresta-das-bruxas — Floresta das Bruxas (Círculo de Seiva)
+`mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · subcultura: Povo Elfo Antigo · tier: S · tipo: ilha · coleção: GRIMORIOS_ILHAS`
+**Autoridade:** Rainha das Bruxas e guardiãs da mata
+**Economia:** Poções raras, vassouras leves, sedas e cura
+**Conflito atual:** A rainha desconfia de qualquer homem ou nobre que cruza a neblina.
+**História:** Árvores imensas retorcidas formando arcos naturais acima de telhados pontudos discretos.
+**Clima e vizinhos:** Névoa verde úmida cheirando a erva amarga e folhas caídas.
+**Rivalidades:** Rivalidade silenciosa contra esquadrões do Trevo e do Diamante.
+**Fonte:** blackclover.fandom.com/wiki/Witches%27_Forest
+
+## DOJ-ILH-dunas-brancas-hueco — Dunas Brancas de Hueco
+`mar: Novo Mundo · cultura: Dojôs da Lâmina Espiritual (Bleach) · subcultura: Povos das Dunas Brancas · tier: S–SSS · tipo: ilha · coleção: DOJOS_ILHAS`
+**Autoridade:** Os Espadas mais fortes do território
+**Economia:** Água de cisterna, ossos duros e escoltas perigosas
+**Conflito atual:** Guerra constante pela posse de poços e rotas através do deserto branco.
+**História:** Praias extensas de areia muito clara sob lua parada e árvores secas retorcidas.
+**Clima e vizinhos:** Noite seca interminável com brisa gelada levantando pó fino.
+**Rivalidades:** Alvo de incursões cautelosas das divisões e de traficantes ousados.
+**Fonte:** bleach.fandom.com/wiki/Hueco_Mundo
+
+## DOJ-ILH-ilha-das-chamas-yamamoto — Ilha das Chamas de Yamamoto
+`mar: Novo Mundo · cultura: Dojôs da Lâmina Espiritual (Bleach) · subcultura: Treze Divisões da Costa Murada · tier: S–SS · tipo: ilha · coleção: DOJOS_ILHAS`
+**Autoridade:** Posto avançado veterano da Primeira Divisão
+**Economia:** Aço temperado no calor e pedra vulcânica pesada
+**Conflito atual:** O chão quente exige cuidado extremo com barris de óleo e cordas.
+**História:** Rocha basáltica negra coroada por pavilhão vermelho escuro de madeira grossa.
+**Clima e vizinhos:** Ar seco e morno vindo de fendas subterrâneas antigas.
+**Rivalidades:** Respeitada até por capitães inimigos como símbolo de firmeza militar.
+**Fonte:** adaptacao/dojos-lamina-espiritual
+
+## DOJ-ILH-templo-da-lagoa-de-sangue — Templo da Lagoa de Sangue
+`mar: Novo Mundo · cultura: Dojôs da Lâmina Espiritual (Bleach) · subcultura: Guarda Real da Lagoa Alta · tier: SS–SSS · tipo: ilha · coleção: DOJOS_ILHAS`
+**Autoridade:** Os cinco guardiões da Guarda Real
+**Economia:** Quase nenhuma; apenas forja secreta e banhos curativos
+**Conflito atual:** Barram quase todo barco que tenta subir a corrente sem selo raro.
+**História:** Círculo de ilhas altas em torno de lagoas termais vermelhas e oficinas silenciosas.
+**Clima e vizinhos:** Vapor suave quente misturando cheiro de enxofre leve e ferro batido.
+**Rivalidades:** Observa distúrbios em todo o oceano mas só intervém em último caso.
+**Fonte:** bleach.fandom.com/wiki/Royal_Palace
+
+## CAC-ILH-monte-kukuroo-portoes — Monte Kukuroo (Portões de Teste)
+`mar: Novo Mundo · cultura: Guildas de Caçadores (Hunter x Hunter) · subcultura: Casa Zoldyck do Monte Kukuroo · tier: S–SSS · tipo: ilha · coleção: CACADORES_ILHAS`
+**Autoridade:** Família Zoldyck e mordomos chefes
+**Economia:** Nenhuma aberta; apenas contratos reservados
+**Conflito atual:** Ninguém entra sem força bastante para empurrar o portão pesado da montanha.
+**História:** Pico vulcânico adormecido envolto em floresta escura e grande muro de ferro.
+**Clima e vizinhos:** Nevoeiro frio quase diário com ventos fortes nos terraços altos.
+**Rivalidades:** Respeitada à distância por todo o submundo dos mares.
+**Fonte:** hunterxhunter.fandom.com/wiki/Kukuroo_Mountain
+
+## SER-ILH-capela-da-lua-seca — Capela da Lua Seca
+`mar: Novo Mundo · cultura: Serras da Respiração (Demon Slayer) · subcultura: Ordens Noturnas das Luas · tier: S–SSS · tipo: ilha · coleção: SERRAS_ILHAS`
+**Autoridade:** Culto fechado sob sombra das Luas Altas
+**Economia:** Oferendas e comércio secreto de ervas raras
+**Conflito atual:** Atrai viajantes desesperados prometendo paz e cura impossíveis.
+**História:** Templo antigo de madeira pálida sobre rocha seca sem árvores floridas.
+**Clima e vizinhos:** Ar frio imóvel e céu limpo de estrelas frias.
+**Rivalidades:** Inimiga jurada das patrulhas de glicínia e dos Pilares.
+**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Doma
+
+## TKI-ILH-pico-dos-guerreiros-sul — Pico dos Guerreiros do Sul
+`mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · subcultura: Clãs Guerreiros das Encostas do Leste · tier: S–SSS · tipo: ilha · coleção: KI_ILHAS`
+**Autoridade:** Guerreiros veteranos e chefes de clã
+**Economia:** Aço bruto, peles fortes e treinos pesados
+**Conflito atual:** Orgulho inflamado provoca duelos frequentes por quase nada.
+**História:** Cadeia de rochas avermelhadas erguidas acima de nuvens baixas e enseada dura.
+**Clima e vizinhos:** Vento forte seco durante o dia e noites frias estreladas.
+**Rivalidades:** Atrito recorrente com a frota do imperador frio.
+**Fonte:** adaptacao/ilhas-templo-ki
+
+## FER-ILH-cais-dos-apostolos — Cais dos Apóstolos (Fronteira)
+`mar: Novo Mundo · cultura: Fortalezas do Ferro Negro (Berserk) · subcultura: Clãs e Navegadores Kushan · tier: SS–SSS · tipo: ilha · coleção: FERRO_ILHAS`
+**Autoridade:** Batedores Kushan e vigias independentes
+**Economia:** Aço raro, tecidos escuros e informações de rota
+**Conflito atual:** Passagem perigosa onde barcos estranhos somem sem deixar recado.
+**História:** Ancoradouro negro de pedra basáltica cercado por neblina baixa e estacas altas.
+**Clima e vizinhos:** Frio úmido severo e mar escuro quebrando firme nas rochas.
+**Rivalidades:** Vigília armada contra patrulhas da Santa Sé e monstros do abismo.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## ATO-ILH-krakoa-atol-vivo — Krakoa (Atol Vivo)
+`mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · subcultura: Conselho do Atol Vivo de Krakoa · tier: A–SSS · tipo: ilha · coleção: DESPERTOS_ILHAS`
+**Autoridade:** Conselho circular de líderes despertos
+**Economia:** Flores medicinais, frutos raros e resinas
+**Conflito atual:** Equilibrar paz interna entre velhos inimigos dividindo o mesmo jardim.
+**História:** Grande atol circular coberto por árvores gigantes vivas e cais naturais de raiz trançada.
+**Clima e vizinhos:** Brisa perfumada morna sob céu tropical firme.
+**Rivalidades:** Desconfiança de governos externos contra autonomia plena da ilha.
+**Fonte:** x-men.fandom.com/wiki/Krakoa
+
+## ATO-ILH-genosha-porto-partido — Genosha (Porto Partido)
+`mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · subcultura: Sobreviventes de Genosha · tier: B–SS · tipo: ilha · coleção: DESPERTOS_ILHAS`
+**Autoridade:** Conselho local de reconstrução
+**Economia:** Pesca de costa, sucata aproveitada e reparos
+**Conflito atual:** Reconstruir bairros inteiros mantendo vigia contra antigos inimigos.
+**História:** Muralhas quebradas de cimento cinza cercadas por barracas novas e píeres de madeira.
+**Clima e vizinhos:** Vento salgado constante sobre águas cinzentas agitadas.
+**Rivalidades:** Tensão severa diante de qualquer bandeira armada sem aviso prévio.
+**Fonte:** x-men.fandom.com/wiki/Genosha
+
+## ATO-ILH-terra-selvagem-vulcao — Terra Selvagem (Vulcão)
+`mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · subcultura: Sobreviventes de Genosha · tier: A–SS · tipo: ilha · coleção: DESPERTOS_ILHAS`
+**Autoridade:** Clãs nativos isolados e expedições raras
+**Economia:** Plantas primitivas, âmbar e madeira dura
+**Conflito atual:** Impedir que caçadores gananciosos destruam o vale quente protegido pelo gelo.
+**História:** Caldeira verde exuberante cercada por picos nevados e rios quentes cheios de vapor.
+**Clima e vizinhos:** Calor úmido dentro da selva sob paredes externas glaciais.
+**Rivalidades:** Rivalidade entre protetores locais e mercenários invasores.
+**Fonte:** x-men.fandom.com/wiki/Savage_Land
+
+## DET-ILH-nanda-parbat-mosteiro — Nanda Parbat (Mosteiro)
+`mar: Novo Mundo · cultura: Portos de Detetives (DC / Vertigo) · subcultura: Mosteiros da Liga das Sombras · tier: A–SSS · tipo: ilha · coleção: DETETIVES_ILHAS`
+**Autoridade:** Mestres antigos do mosteiro alto
+**Economia:** Chás de serra, cópias manuscritas e treino fechado
+**Conflito atual:** Disputa interna sobre até onde levar a limpeza severa do mundo.
+**História:** Mosteiro escalonado de madeira escura encravado entre picos gelados silenciosos.
+**Clima e vizinhos:** Ar rarefeito frio e nevascas súbitas curtas.
+**Rivalidades:** Rixa filosófica profunda contra vigilantes que defendem julgamento civil.
+**Fonte:** dc.fandom.com/wiki/Nanda_Parbat

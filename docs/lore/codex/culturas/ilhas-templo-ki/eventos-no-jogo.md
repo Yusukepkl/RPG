@@ -62,3 +62,83 @@
 [mestre] **Escolha A 4:** {1} larga por último e chega em segundo. Perde para uma avó.
 [mestre] **Escolha B 4:** O capitão chega no topo sem fala. A vista responde por ele.
 <!-- dados: {"_col":"CULTURE_EVENTS","_ord":87,"id":"EVC-088","culture":7,"scope":"festa","title":"Corrida das Escadas de Nuvem","regions":["Ilhas do Céu"],"figures":["PESSOA-YARA-FONSECA"],"t":{"sinal":"§Sinal","a":["Fazer uma tira nova com couro da vela","A vela vai sentir","casco","§Escolha A 4",1],"b":["Subir também","Pular degrau é trapaça","","§Escolha B 4",1,["alegria"]]}} -->
+
+## TKI-EV-01 — Peixe Grande na Areia
+`cultura: Ilhas-Templo de Ki (Dragon Ball) · região: East Blue · tipo: encontro · figuras: TKI-ORG-01 · coleção: KI_EVENTOS`
+[mestre] **Sinal:** Um peixe enorme sacode o balde na beira de {ilha} enquanto {1} pede força para puxar a rede.
+[mestre] **Escolha A 1:** Segurar a ponta da corda junto com os jovens
+[mestre] **Escolha A 4:** A rede sai cheia garantindo almoço animado para toda a vila.
+[mestre] **Escolha B 1:** Amarrar o cabo no tronco firme do coqueiro
+[mestre] **Escolha B 4:** A ideia simples poupa os braços cansados de todo mundo.
+[mestre] **Escolha C 1:** Rir dizendo que pescar pequeno dá menos trabalho
+[mestre] **Escolha C 4:** O peixe foge e todos reclamam rindo da boca seca.
+
+## TKI-EV-02 — Bolinho Quente na Arquibancada
+`cultura: Ilhas-Templo de Ki (Dragon Ball) · região: East Blue · tipo: encontro · figuras: TKI-ORG-06 · coleção: KI_EVENTOS`
+[mestre] **Sinal:** O sino vibra suave em {ilha} enquanto {1} vende espetos quentes ao lado da entrada da arena.
+[mestre] **Escolha A 1:** Comprar uma porção e perguntar quem está em forma
+[mestre] **Escolha A 4:** O lanche bom vem acompanhado de ótimos palpites de luta.
+[mestre] **Escolha B 1:** Trocar peixe salgado do porão por pães frescos
+[mestre] **Escolha B 4:** Os dois lados saem felizes com despensa variada.
+[mestre] **Escolha C 1:** Tentar furar a fila mostrando braço forte
+[mestre] **Escolha C 4:** Um juiz simpático manda voltar para o fim sem discussão.
+
+## TKI-EV-03 — Sesta Interrompida na Torre
+`cultura: Ilhas-Templo de Ki (Dragon Ball) · região: Ilhas do Céu · tipo: encontro · figuras: TKI-CAN-korin · coleção: KI_EVENTOS`
+[mestre] **Sinal:** Esticado no piso claro de {ilha}, {1} coça a orelha observando o viajante recém-chegado com olhar esperto.
+[mestre] **Escolha A 1:** Sentar calmo e oferecer chá simples sem exigir nada
+[mestre] **Escolha A 4:** O respeito calmo arranca um sorriso raro e ótimo conselho.
+[mestre] **Escolha B 1:** Ajudar a recolher folhas secas caídas na beira
+[mestre] **Escolha B 4:** A paciência ganha simpatia imediata do guardião.
+[mestre] **Escolha C 1:** Tentar agarrar o pote de sementes escondido
+[mestre] **Escolha C 4:** Um salto rápido desvia da mão deixando o intruso no chão.
+
+## TKI-EV-04 — Chuva Leve na Ilha Verde
+`cultura: Ilhas-Templo de Ki (Dragon Ball) · região: Grand Line · tipo: encontro · figuras: TKI-CAN-androide-17 · coleção: KI_EVENTOS`
+[mestre] **Sinal:** De chapéu seco sob árvore larga em {ilha}, {1} vigia tranquilamente cervos raros bebendo na lagoa.
+[mestre] **Escolha A 1:** Desligar lanternas fortes e andar em passo baixo
+[mestre] **Escolha A 4:** O respeito à mata rende aceno calmo e aviso de caminho seguro.
+[mestre] **Escolha B 1:** Deixar restos limpos de fruta num cesto longe
+[mestre] **Escolha B 4:** A cortesia aproxima até os animais tímidos.
+[mestre] **Escolha C 1:** Gritar forte espantando os bichos da bebida
+[mestre] **Escolha C 4:** O olhar frio pede retirada imediata antes que o clima piore.
+
+## TKI-EV-05 — Ar Raro na Sala Branca
+`cultura: Ilhas-Templo de Ki (Dragon Ball) · região: Ilhas do Céu · tipo: zona_perigosa · figuras: TKI-ORG-20 · coleção: KI_EVENTOS`
+[mestre] **Sinal:** A neblina branca fica parada sem horizonte em {ilha}, e {1} recomenda amarrar corda antes de afastar.
+[mestre] **Escolha A 1:** Caminhar devagar mantendo sempre a porta marcada
+[mestre] **Escolha A 4:** O treino sai duro mas ninguém perde o caminho de volta.
+[mestre] **Escolha B 1:** Controlar respiração curta economizando água do cantil
+[mestre] **Escolha B 4:** O corpo aguenta bem a variação seca de temperatura.
+[mestre] **Escolha C 1:** Correr longe demais tentando provar fôlego
+[mestre] **Escolha C 4:** A tontura forte obriga descanso longo até recuperar rumo.
+
+## TKI-EV-06 — Poeira Faiscante no Vale
+`cultura: Ilhas-Templo de Ki (Dragon Ball) · região: Novo Mundo · tipo: zona_perigosa · figuras: TKI-ORG-28 · coleção: KI_EVENTOS`
+[mestre] **Sinal:** O chão vibra sob vento seco perto de {ilha} enquanto {1} aponta nuvens baixas de poeira quente.
+[mestre] **Escolha A 1:** Cobrir rosto com pano e buscar abrigo atrás da rocha
+[mestre] **Escolha A 4:** A espera calma evita ferimentos com estilhaços soltos.
+[mestre] **Escolha B 1:** Ajudar um batedor a descer uma encosta instável
+[mestre] **Escolha B 4:** Todos voltam inteiros agradecendo a mão firme.
+[mestre] **Escolha C 1:** Insistir em atravessar direto pelo meio do vale
+[mestre] **Escolha C 4:** Uma rajada seca rasga a capa e cansa toda a equipe.
+
+## TKI-EV-07 — Rachadura na Arena Antiga
+`cultura: Ilhas-Templo de Ki (Dragon Ball) · região: Grand Line · tipo: zona_perigosa · figuras: TKI-ORG-19 · coleção: KI_EVENTOS`
+[mestre] **Sinal:** Ondas fortes batem contra a pedra lisa de {ilha}, onde {1} observa marcas fundas na borda do canal.
+[mestre] **Escolha A 1:** Reforçar amarras do barco longe dos recifes baixos
+[mestre] **Escolha A 4:** O casco escapa sem risco quando a corrente gira.
+[mestre] **Escolha B 1:** Varrer restos metálicos para fora do atracadouro
+[mestre] **Escolha B 4:** A limpeza abre passagem segura para outros barcos.
+[mestre] **Escolha C 1:** Descer sozinho nas fendas buscando peças velhas
+[mestre] **Escolha C 4:** A pedra escorregadia torce o tornozelo sem recompensa.
+
+## TKI-EV-08 — Bolo Doce e Risada Alta
+`cultura: Ilhas-Templo de Ki (Dragon Ball) · região: East Blue · tipo: encontro · figuras: TKI-CAN-majin-buu · coleção: KI_EVENTOS`
+[mestre] **Sinal:** Um cheiro doce vem da padaria em {ilha} enquanto {1} aplaude contente diante de uma mesa cheia de bolos.
+[mestre] **Escolha A 1:** Dividir uma fatia quente sem demonstrar medo bobo
+[mestre] **Escolha A 4:** A gargalhada alta enche a rua inteira de bom humor.
+[mestre] **Escolha B 1:** Elogiar o cuidado do padeiro com as frutas
+[mestre] **Escolha B 4:** Todos ganham pão extra para o jantar no navio.
+[mestre] **Escolha C 1:** Puxar o último doce da bandeja sem pedir
+[mestre] **Escolha C 4:** A cara emburrada quase derruba as cadeiras da calçada.

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "FER-ILH-cidadela-de-windham",
+    "nome": "Cidadela de Windham",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/north-blue.md",
+    "aparencia": "Grandes muralhas e torres claras de pedra erguidas sobre ruas inclinadas descendo até docas organizadas com pequenas carroças, céu cinzento ameno e mar frio calmo sem pessoas em foco. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-ILH-castelo-doldrey-ponte",
+    "nome": "Castelo Doldrey da Ponte",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/north-blue.md",
+    "aparencia": "Fortaleza escura maciça fincada sobre rochedo costeiro ligada a outra margem por longa ponte alta de arcos de pedra, vento frio movendo nuvens baixas sobre água escura agitada. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-ILH-cabana-da-forja-velha",
+    "nome": "Cabana da Forja Velha",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/north-blue.md",
+    "aparencia": "Oficina solitária baixa de pedra escura e madeira pesada junto a riacho gelado e entrada de mina silenciosa, fio fino de fumaça clara subindo da chaminé sob serra fria. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-ILH-campo-das-cem-lancas",
+    "nome": "Campo das Cem Lanças",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/north-blue.md",
+    "aparencia": "Planície costeira vasta de grama rala salpicada por antigas lanças e estandartes gastos tremulando no vento úmido sob céu cinzento fechado, falésias baixas sobre mar escuro. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-ILH-vila-enoch-colina",
+    "nome": "Vila Enoch da Colina",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/north-blue.md",
+    "aparencia": "Casinhas simples de pedra cobertas de musgo verde cercadas por muro baixo e torre modesta de sino no alto da colina sob manhã fresca com neblina fina e mar tranquilo. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-ILH-porto-de-vritannis",
+    "nome": "Porto de Vritannis",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/grand-line.md",
+    "aparencia": "Grande baía cercada de palácios claros, fortes costeiros firmes e largos armazéns de pedra, mastros distantes sob sol ameno de fim de tarde e nenhuma pessoa em destaque. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-ILH-torre-da-conviccao-penhasco",
+    "nome": "Torre da Convicção",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/grand-line.md",
+    "aparencia": "Torre alta austera de pedra escura erguida sobre penhasco íngreme batido por ondas pesadas, nuvens baixas cinzentas encobrindo o topo sob vento frio constante e praia vazia. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-ILH-ilha-de-skellig-elfos",
+    "nome": "Ilha de Skellig (Clareira Clara)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/grand-line.md",
+    "aparencia": "Floresta luminosa verde envolvendo árvore enorme antiga e pontes leves de madeira atrás de neblina suave protetora, águas claras tranquilas na enseada escondida sem navios armados. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-ILH-cais-dos-apostolos",
+    "nome": "Cais dos Apóstolos (Fronteira)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/novo-mundo.md",
+    "aparencia": "Ancoradouro austero de pedra basáltica negra com estacas altas e neblina espessa baixa sobre mar escuro frio batendo nas rochas sem embarcações em destaque. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-ZNP-eclipse-do-lago-rubro",
+    "nome": "Eclipse do Lago Rubro",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/outros-mares.md",
+    "aparencia": "Planície costeira vazia junto a água parada cor de ferrugem escura sob crepúsculo cinzento imóvel e neblina densa sem vento, estacas antigas de aviso marcando a margem. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-ZNP-abismo-da-conviccao",
+    "nome": "Abismo da Convicção",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/outros-mares.md",
+    "aparencia": "Grandes fendas escuras em paredão de pedra úmida soltando vapor frio e eco fundo acima de água parada cinzenta, restos de ponte velha sob nuvens carregadas sem pessoas. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-ZNP-citadela-da-mao-escura",
+    "nome": "Cidadela da Mão Escura",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/outros-mares.md",
+    "aparencia": "Torres altas escuras retorcidas emergindo de terreno coberto por cinza fria sob céu fechado sem lua, rochas partidas entrando em mar imóvel negro sem barcos próximos. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
+    "arquivo": null
+  }
+]

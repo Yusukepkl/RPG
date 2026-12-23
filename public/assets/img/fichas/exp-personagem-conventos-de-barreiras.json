@@ -1,0 +1,386 @@
+[
+  {
+    "id": "suguru-geto",
+    "nome": "Suguru Geto",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Homem alto e sereno de pele clara, cabelo preto comprido preso em coque alto com franja longa sobre a testa e sorriso suave triste. Veste hábito escuro monástico sob faixa larga dourada e sandálias baixas diante de um santuário calmo coberto por neblina fina de fim de tarde.",
+    "arquivo": null
+  },
+  {
+    "id": "kenjaku",
+    "nome": "Kenjaku",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Homem alto de aparência calma, cabelo escuro preso em coque com cicatriz horizontal fina cruzando toda a testa e sorriso curioso. Veste traje monástico escuro limpo com faixa dourada gasta, parado sob arcadas antigas de pedra fria iluminadas por luz cinza de chuva.",
+    "arquivo": null
+  },
+  {
+    "id": "toge-inumaki",
+    "nome": "Toge Inumaki",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Jovem esguio de pele clara, cabelo cinza-prateado curto espetado e olhos castanhos atentos. Veste jaqueta azul-escura de gola muito alta cobrindo totalmente a boca e queixo, carregando pequeno frasco de xarope no bolso em frente a um pátio de madeira clara.",
+    "arquivo": null
+  },
+  {
+    "id": "hakari-kinji",
+    "nome": "Hakari Kinji",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Homem jovem alto e forte de pele bronzeada, cabelo claro raspado nas laterais com topo curto espetado e barba rala cuidada. Veste jaqueta clara aberta sobre camiseta escura e corrente grossa dourada, sorrindo empolgado diante de galpões iluminados por lanternas quentes.",
+    "arquivo": null
+  },
+  {
+    "id": "choso",
+    "nome": "Choso",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Homem magro de pele muito clara, cabelo preto preso em duas marias-chiquinhas grossas altas e faixa escura horizontal atravessando o nariz. Veste traje escuro simples com mangas largas e cinto claro, mantendo postura séria em rua úmida de pedra ao entardecer.",
+    "arquivo": null
+  },
+  {
+    "id": "mei-mei",
+    "nome": "Mei Mei",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Mulher alta de pele clara, cabelo azul-prateado muito comprido preso numa grossa trança caída sobre o rosto e sorriso sereno. Veste traje escuro elegante com cinto de couro largo e apoia um machado longo no ombro num terraço iluminado por lanternas vermelhas.",
+    "arquivo": null
+  },
+  {
+    "id": "nanako-e-mimiko",
+    "nome": "Nanako e Mimiko",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Duas jovens irmãs de pele clara e olhares atentos lado a lado, uma com cabelo louro curto e jaqueta clara leve, outra com cabelo preto liso e uniforme escuro com pequeno boneco de pano nos braços, em rua portuária úmida sob tarde nublada.",
+    "arquivo": null
+  },
+  {
+    "id": "jogo",
+    "nome": "Jogo",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Criatura baixa e curvada de pele cinza-escura, um único olho enorme no rosto e topo da cabeça moldado como pequeno vulcão soltando vapor quente. Veste capa simples clara sobre túnica escura e carrega cachimbo longo de pedra em galpão chamuscado sob céu cinza.",
+    "arquivo": null
+  },
+  {
+    "id": "hanami",
+    "nome": "Hanami",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Entidade alta e magra de pele clara quase branca, galhos escuros crescendo no lugar dos olhos e ombros cobertos por raízes retorcidas. Veste túnica curta cinzenta envolta por panos naturais e está parada sob árvores escuras em neblina silenciosa. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
+    "arquivo": null
+  },
+  {
+    "id": "dagon",
+    "nome": "Dagon",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Criatura volumosa avermelhada com traços marinhos, pequenos tentáculos ao redor do rosto e olhos grandes atentos. Usa túnica clara simples encharcada sobre ombros largos diante de rochas molhadas cobertas por espuma densa em fim de tarde nublado. Retrato em meio-corpo firme sob luz fria nublada, destacando textura úmida da pele, dobras da túnica e postura característica.",
+    "arquivo": null
+  },
+  {
+    "id": "uraume",
+    "nome": "Uraume",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Figura esguia de pele muito clara, cabelo branco curto com uma mecha vermelha na lateral e olhar sereno gélido. Veste quimono branco longo de mangas amplas preso por faixa escura, segurando um leque dobrado sob vento congelante e flocos leves.",
+    "arquivo": null
+  },
+  {
+    "id": "atsuya-kusakabe",
+    "nome": "Atsuya Kusakabe",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Homem adulto alto de pele clara, cabelo castanho bagunçado, barba rala cansada e expressão prática resignada. Veste terno escuro amarrotado com gravata frouxa e carrega espada simples na bainha junto ao peito num cais cinzento sob chuva leve. Silhueta bem recortada em meio-corpo, expressão natural sem pose exagerada e fundo simples do lugar onde atua.",
+    "arquivo": null
+  },
+  {
+    "id": "naoya-zenin",
+    "nome": "Naoya Zenin",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Homem jovem esguio de pele clara, cabelo loiro claro liso com pontas escuras e sorriso arrogante de canto. Veste quimono tradicional claro sob capa escura curta com faixa firme na cintura, mãos escondidas nas mangas diante de corredor polido de madeira.",
+    "arquivo": null
+  },
+  {
+    "id": "utahime-iori",
+    "nome": "Utahime Iori",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Mulher de estatura média e pele clara, cabelo preto muito longo preso em laço branco e cicatriz horizontal fina atravessando o nariz. Veste túnica clara superior e saia longa vermelha tradicional, segurando pequena varinha de papel diante de escadaria antiga de pedra.",
+    "arquivo": null
+  },
+  {
+    "id": "shoko-ieiri",
+    "nome": "Shoko Ieiri",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Mulher esguia de pele clara, olhos castanhos cansados com olheiras leves e cabelo castanho comprido liso solto. Veste jaleco branco comprido aberto sobre roupa escura simples, segurando uma caneca de café preto em sala clara de madeira com prateleiras de frascos.",
+    "arquivo": null
+  },
+  {
+    "id": "hiromi-higuruma",
+    "nome": "Hiromi Higuruma",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Homem alto e magro de pele clara, cabelo escuro penteado para trás com olheiras profundas e olhar melancólico firme. Veste terno escuro completo de alfaiataria gasta com gravata estreita, segurando um pequeno martelo de madeira em pátio úmido iluminado por poste baixo.",
+    "arquivo": null
+  },
+  {
+    "id": "hajime-kashimo",
+    "nome": "Hajime Kashimo",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Homem esguio de pele clara, cabelo azul-claro preso em dois pequenos coques altos e olhar afiado inquieto. Veste túnica clara simples presa por faixa escura e segura um bastão comprido fino num cais ventoso sob céu cinza claro. Plano de meio-corpo equilibrado, cores quentes contra sombras azuladas e foco claro nos detalhes da roupa.",
+    "arquivo": null
+  },
+  {
+    "id": "tengen",
+    "nome": "Tengen",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Figura ancestral alta e serena envolta em túnicas claras compridas sobre piso de pedra pálida, com rosto de traços antigos calmos e olhos atentos em meio a raízes brancas monumentais iluminadas por luz suave prateada. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
+    "arquivo": null
+  },
+  {
+    "id": "miyo-costura",
+    "nome": "Miyo Costura",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Mulher baixa e calma de pele clara, cabelo preto curto preso com fita vermelha e olhos atentos. Veste avental creme longo sobre camisa escura e calça confortável, dobrando tiras espessas de papel em bancada clara perto de uma janela molhada de garoa.",
+    "arquivo": null
+  },
+  {
+    "id": "kenta-balde",
+    "nome": "Kenta Balde",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Menino magro de pele clara, cabelo castanho espetado e sorriso aberto cheio de sardas leves. Veste camisa clara simples comum, calça escura dobrada e sapatos leves, segurando um esfregão de madeira num corredor calmo sob luz de manhã. Enquadramento de meio-corpo limpo, rosto e mãos bem desenhados, com fundo simples coerente com o clima local.",
+    "arquivo": null
+  },
+  {
+    "id": "soraia-badalo",
+    "nome": "Soraia Badalo",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Mulher alta de pele morena clara, cabelo castanho com fios grisalhos em coque firme e olhar sereno cansado. Veste túnica cinza comprida com faixa bordô simples e carrega chave de cobre presa à cintura diante de grandes sinos de bronze escuro.",
+    "arquivo": null
+  },
+  {
+    "id": "daisuke-laje",
+    "nome": "Daisuke Laje",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Homem sólido de pele parda, barba grisalha curta e mãos marcadas de pó cinzento. Veste camisa grossa marrom, colete de lona e botas gastas, encostado em grande bloco de pedra lisa cinza com cinzel preso ao cinto. Silhueta fácil de reconhecer em meio-corpo, luz diurna natural valorizando tecidos gastos e ferramentas simples.",
+    "arquivo": null
+  },
+  {
+    "id": "nadia-incenso",
+    "nome": "Nadia Incenso",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Mulher esguia de pele clara, cabelo castanho ondulado preso baixo e avental verde escuro cheio de saquinhos pequenos. Veste blusa clara simples e botas curtas, amarrando varetas de incenso de pinho sobre mesa rústica iluminada por vela quente. Plano de meio-corpo cotidiano com luz natural morna, mãos e roupa de trabalho nítidas, olhar atento para frente e fundo discreto.",
+    "arquivo": null
+  },
+  {
+    "id": "julio-vela-fina",
+    "nome": "Júlio Vela-Fina",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Senhor magro de pele clara, bigode branco caído e óculos pequenos de aro fino. Veste colete cinzento sobre camisa branca gasta e avental manchado de cera amarelada, segurando uma forma de lata com pavios pendurados sob luz suave. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
+    "arquivo": null
+  },
+  {
+    "id": "aya-lanterna-curta",
+    "nome": "Aya Lanterna-Curta",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Jovem adulta alta de pele clara, cabelo preto curto liso e olhar cansado mas determinado. Veste terno escuro ajustado de auxiliar e sapatos baixos confortáveis, segurando uma prancheta de ronda perto de um portão discreto sob nuvens claras. Enquadramento de meio-corpo limpo, rosto e mãos bem desenhados, com fundo simples coerente com o clima local.",
+    "arquivo": null
+  },
+  {
+    "id": "romulo-cordao",
+    "nome": "Rômulo Cordão",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Homem largo de pele parda, cabelo preto curto grisalho nas têmporas e cicatriz discreta na testa. Veste capa impermeável cinza sobre uniforme escuro reforçado e botas pesadas, segurando uma corda guia firme diante de rua afundada cercada por neblina baixa.",
+    "arquivo": null
+  },
+  {
+    "id": "tais-lacre",
+    "nome": "Taís Lacre",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Mulher ágil de pele morena, cabelo preto cacheado preso com faixa simples e expressão desconfiada. Veste jaqueta azul-marinho curta, cinto de couro e luvas grossas de lona, examinando um baú escuro com selo de cera junto a docas úmidas. Silhueta fácil de reconhecer em meio-corpo, luz diurna natural valorizando tecidos gastos e ferramentas simples.",
+    "arquivo": null
+  },
+  {
+    "id": "pedro-cais-seco",
+    "nome": "Pedro Cais-Seco",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Homem robusto de pele bronzeada, cabelo castanho ralo e chapéu gasto de feltro escuro. Veste casaco impermeável verde-escuro e cachecol cinzento, apoiando um remo curto no cais silencioso com pequenas ondas escuras ao fundo. Plano de meio-corpo cotidiano com luz natural morna, mãos e roupa de trabalho nítidas, olhar atento para frente e fundo discreto.",
+    "arquivo": null
+  },
+  {
+    "id": "fumiko-tinta-fina",
+    "nome": "Fumiko Tinta-Fina",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Mulher serena de pele clara, cabelo preto liso muito preso e dedos manchados de vermelho-escuro. Veste quimono discreto bege com borda bordô, apoiando um pincel fino sobre papel grosso numa mesa baixa iluminada por sol manso. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
+    "arquivo": null
+  },
+  {
+    "id": "gorozaemon-pincel",
+    "nome": "Gorozaemon Pincel",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Idoso magro de pele clara enrugada, sobrancelhas brancas longas e costas levemente curvas. Veste túnica cinza escura comprida com cinto largo, apoiando uma mão trêmula sobre uma estante cheia de livros velhos amarrados em barbante claro. Enquadramento de meio-corpo limpo, rosto e mãos bem desenhados, com fundo simples coerente com o clima local.",
+    "arquivo": null
+  },
+  {
+    "id": "sueli-pano-branco",
+    "nome": "Sueli Pano-Branco",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Jovem adulta de pele parda, cabelo preto preso em trança única e fita métrica pendurada no pescoço. Veste blusa clara limpa e saia longa cinza, segurando tesoura pequena em oficina clara cheia de rolos de tecido escuro. Silhueta fácil de reconhecer em meio-corpo, luz diurna natural valorizando tecidos gastos e ferramentas simples.",
+    "arquivo": null
+  },
+  {
+    "id": "eremita-haruto",
+    "nome": "Eremita Haruto",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Homem calvo de pele clara, olhos baixos serenos e mãos calejadas de segurar pedra fria. Veste hábito cinza simples sem enfeite e sandálias de palha, carregando duas velas grossas acesas junto a colunas brancas antigas silenciosas. Plano de meio-corpo cotidiano com luz natural morna, mãos e roupa de trabalho nítidas, olhar atento para frente e fundo discreto.",
+    "arquivo": null
+  },
+  {
+    "id": "reiko-giz-branco",
+    "nome": "Reiko Giz-Branco",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Mulher alta e esguia de pele clara, cabelo preto preso curto atrás e olhos frios concentrados. Veste túnica azul-escura reforçada com cinto cheio de bastões de giz claro, ajoelhada junto a linhas brancas geométricas sobre piso frio de pedra. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
+    "arquivo": null
+  },
+  {
+    "id": "kenzo-aco-cego",
+    "nome": "Kenzo Aço-Cego",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Homem musculoso de pele bronzeada, cabelo grisalho curto e barba espessa aparada. Veste avental escuro de couro grosso sobre camisa clara enrolada, segurando uma pinça comprida diante de elos escuros descansando sobre bigorna pesada. Enquadramento de meio-corpo limpo, rosto e mãos bem desenhados, com fundo simples coerente com o clima local.",
+    "arquivo": null
+  },
+  {
+    "id": "ligia-sino-claro",
+    "nome": "Lígia Sino-Claro",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Adolescente de pele clara, cabelo castanho liso em rabo alto e olhos atentos. Veste uniforme escuro simples comum, braçadeira leve de couro e sandálias de pano, segurando um arco de madeira pálida diante de jardim de pinheiros ao sol da manhã.",
+    "arquivo": null
+  },
+  {
+    "id": "beto-farol-baixo",
+    "nome": "Beto Farol-Baixo",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Homem forte de pele morena, cabelo preto curto e capa impermeável gasta. Usa botas altas e cinto com lanterna fechada esverdeada, apoiando uma mão na pedra molhada cercada por ondas pesadas sob céu cinzento. Silhueta fácil de reconhecer em meio-corpo, luz diurna natural valorizando tecidos gastos e ferramentas simples.",
+    "arquivo": null
+  },
+  {
+    "id": "yuki-sal-grosso",
+    "nome": "Yuki Sal-Grosso",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Jovem adulta de pele clara, cabelo castanho curto preso por lenço escuro e olhar esperto cansado. Veste blusa simples azul-escura, avental largo e botas firmes, amarrando pequenos sacos claros de estopa em barraca simples sob lanterna vermelha. Plano de meio-corpo cotidiano com luz natural morna, mãos e roupa de trabalho nítidas, olhar atento para frente e fundo discreto.",
+    "arquivo": null
+  },
+  {
+    "id": "vitor-escambo",
+    "nome": "Vítor Escambo",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Homem esguio de pele clara, cabelo escuro penteado para trás, cavanhaque fino e sorriso calmo calculado. Veste casaco longo cinza bem cortado, luvas escuras e segura um caderno pequeno diante de galpões iluminados na garoa. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
+    "arquivo": null
+  },
+  {
+    "id": "celio-coruja",
+    "nome": "Célio Coruja",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Homem magro de pele bronzeada, óculos escuros redondos finos e chapéu gasto escuro. Veste sobretudo marrom cheio de bolsos e botas fortes, examinando um objeto embrulhado em pano claro diante de prédios velhos sob céu cinzento. Enquadramento de meio-corpo limpo, rosto e mãos bem desenhados, com fundo simples coerente com o clima local.",
+    "arquivo": null
+  },
+  {
+    "id": "nara-flor-de-cinza",
+    "nome": "Nara Flor-de-Cinza",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Mulher alta de pele negra, cabelo crespo preso em tranças altas e cicatriz fina no antebraço. Veste jaqueta escura reforçada com faixa branca e carrega um bastão curto enrolado em tiras claras sob chuva morna. Silhueta fácil de reconhecer em meio-corpo, luz diurna natural valorizando tecidos gastos e ferramentas simples.",
+    "arquivo": null
+  },
+  {
+    "id": "helio-sombra-mansa",
+    "nome": "Hélio Sombra-Mansa",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Homem magro de pele clara, cabelo preto desalinhado e olhar vivo atento. Veste casaco verde gasto sobre camisa clara e tênis escuros simples, encostado em parede de tijolo úmido sob luz amarelada de poste. Plano de meio-corpo cotidiano com luz natural morna, mãos e roupa de trabalho nítidas, olhar atento para frente e fundo discreto.",
+    "arquivo": null
+  },
+  {
+    "id": "soraia-fita-azul",
+    "nome": "Soraia Fita-Azul",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Jovem ágil de pele clara, cabelo azulado escuro curto preso por fita simples e sorriso reservado. Veste túnica leve cinza com bolsa cruzada impermeável e sandálias baixas, em pé perto de um corrimão de pedra diante do mar aberto. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
+    "arquivo": null
+  },
+  {
+    "id": "koji-mirante",
+    "nome": "Koji Mirante",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Homem largo de pele curtida pelo vento, barba branca aparada e olhos cinzentos calmos. Veste capa grossa azul-escura sobre roupa simples e luvas de couro, apoiando a mão num sino antigo sem badalo sobre o oceano aberto. Enquadramento de meio-corpo limpo, rosto e mãos bem desenhados, com fundo simples coerente com o clima local.",
+    "arquivo": null
+  },
+  {
+    "id": "tania-lona-fina",
+    "nome": "Tânia Lona-Fina",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Mulher de estatura média e pele morena clara, cabelo castanho em coque baixo e dedal de latão no dedo. Veste blusa simples clara e avental pesado escuro, costurando uma lona cinzenta grossa sob teto de madeira ao som do mar.",
+    "arquivo": null
+  },
+  {
+    "id": "otavio-cripta",
+    "nome": "Otávio Cripta",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Homem robusto de pele parda, cabelo preto raspado e olhar severo firme. Veste túnica escura reforçada com braçadeiras metálicas simples e chave pesada na cintura, parado diante de portão de ferro grosso sob nuvens carregadas. Silhueta fácil de reconhecer em meio-corpo, luz diurna natural valorizando tecidos gastos e ferramentas simples.",
+    "arquivo": null
+  },
+  {
+    "id": "lina-patio-cinza",
+    "nome": "Lina Pátio-Cinza",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Menina miúda de pele clara, cabelo preto curto em dois grampos simples e sorriso tranquilo. Veste vestido simples azul-claro comum com suéter cinza e sapatos baixos, segurando pequenos pedaços de giz colorido sobre lajes secas no sol da tarde. Plano de meio-corpo cotidiano com luz natural morna, mãos e roupa de trabalho nítidas, olhar atento para frente e fundo discreto.",
+    "arquivo": null
+  },
+  {
+    "id": "fabio-escada-alta",
+    "nome": "Fábio Escada-Alta",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Homem forte de pele clara, cabelo castanho curto suado e sorriso simples. Veste camisa clara enrolada, calça grossa e sapatos firmes, apoiando um saco de farinha no ombro junto a degraus largos cercados de árvores verdes. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
+    "arquivo": null
+  },
+  {
+    "id": "julia-brasa-calma",
+    "nome": "Júlia Brasa-Calma",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
+    "aparencia": "Mulher sólida de pele morena, cabelo preto comprido preso firme com lenço cinza e olhos sérios calmos. Veste capa impermeável azul-escura sobre colete leve e botas grossas, segurando um pequeno livro de registro num píer batido por ondas. Enquadramento de meio-corpo limpo, rosto e mãos bem desenhados, com fundo simples coerente com o clima local.",
+    "arquivo": null
+  }
+]

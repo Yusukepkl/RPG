@@ -101,6 +101,13 @@ Figuras dos esquadrões e reinos de grimórios na Grand Line:
 | Yami Sukehiro | Capitão/Espadachim | Mana (est. 5, trevas) | SS | Grand Line | Capitão do esquadrão mais bagunçado e mais leal. |
 | Julius Novachrono | Capitão/Diplomata | Mana (est. 5, tempo) | SS | Grand Line | Rei-mago curioso por toda magia nova. |
 
+## Síntese cultural, costumes e zonas — Reinos de Grimórios
+Nos arquipélagos de torres da Grand Line e do West Blue, o livro que cada jovem recebe na torre define desde o tamanho da mesa até a vaga no barco. Nas capitais muradas, a fala é cerimoniosa e cheia de títulos de esquadrão; nas vilas camponesas, o sotaque é aberto e desconfiado, trocando zombaria sobre nobres de capa limpa que nunca sujaram as botas de barro.
+
+As roupas distinguem berço e posto logo de longe: mantos curtos com o brasão do esquadrão presos por broche metálico, botas altas de couro engraxado e bolsas laterais grossas onde o grimório viaja seco dentro de tecido impermeável. Nas tavernas e cozinhas dos quatro reinos, comem-se batatas assadas com sal grosso, sopas cremosas de abóbora, pães redondos de centeio quente e tortas de frutas secas servidas com chá de ervas ou sidra doce.
+
+As sete subculturas sustentam uma rivalidade constante entre nobreza maga, minas industriais, santuários de água e aldeias sem magia, vigiando três zonas perigosas: a Zona de Mana Grande, a Masmorra Flutuante do Diamante e o Abismo do Submundo das Espadas. Na regra do mundo, **Anti-Magia** corta apenas feitiços ativos de `mana` — nunca anula Haki, Chakra, Aura, Ki, Reiatsu nem maldições.
+
 ## Fontes
 Textos em paráfrase própria, baseados nas páginas oficiais da Black Clover Wiki:
 - Black Clover Wiki — [Mana](https://blackclover.fandom.com/wiki/Mana)

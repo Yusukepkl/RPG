@@ -1,0 +1,98 @@
+[
+  {
+    "id": "vila-da-folha-oculta-enseada-dos-cedros",
+    "nome": "Vila da Folha Oculta (Enseada dos Cedros)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar revelando casas claras de telhado curvo escondidas entre altos cedros verdes sobre uma encosta tranquila. Um pequeno cais de madeira se protege atrás de rochas cinzentas enquanto fumaça leve de chaminé sobe no ar fresco da manhã limpa, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "porto-da-areia-seca-canal-das-dunas",
+    "nome": "Porto da Areia Seca (Canal das Dunas)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta da costa em direção a muralhas claras de barro cozido subindo entre dunas douradas largas sob sol intenso. Torres baixas vigiam um canal estreito de abastecimento cercado por panos claros protegendo barracas contra poeira seca e céu azul pálido, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "ilhas-da-nevoa-fria-baia-do-silencio",
+    "nome": "Ilhas da Névoa Fria (Baía do Silêncio)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar entrando entre paredões cinzentos muito altos ligados por passarelas de madeira sumindo dentro de bruma espessa. Pequenos barcos escuros descansam quietos perto de trapiches úmidos e lanternas fracas acesas na luz difusa e gelada da manhã, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "rochedo-da-nuvem-alta-penhasco-do-trovao",
+    "nome": "Rochedo da Nuvem Alta (Penhasco do Trovão)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar olhando para picos altos claros recortados entre nuvens densas brancas com uma cidadela fortificada no topo. Hastes escuras de bronze se erguem sobre muralhas limpas contra vento forte e céu azul profundo com nuvens elétricas ao longe, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "fortaleza-da-pedra-cinza-cumes-de-basalto",
+    "nome": "Fortaleza da Pedra Cinza (Cumes de Basalto)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar encarando encostas vermelhas e cinzentas íngremes cortadas por pontes maciças de pedra e torres baixas fortificadas. Pequenas galerias escuras se abrem nas paredes rochosas sob céu claro ventoso e luz firme de fim de tarde, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "atalaia-do-redemoinho-ruina-dos-espirais",
+    "nome": "Atalaia do Redemoinho (Ruína dos Espirais)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar mostrando arcos partidos de pedra clara e antigas colunas emergindo de fortes redemoinhos turquesa girando em volta da ilhota. Gaivotas voam acima das pedras molhadas sob céu limpo azul e brisa salgada forte, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "vale-das-duas-estatuas-catarata-do-fim",
+    "nome": "Vale das Duas Estátuas (Catarata do Fim)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta da enseada apontando para uma grande cachoeira vertical emoldurada por duas estátuas monumentais esculpidas nos paredões escuros. Névoa clara sobe da água agitada onde pinheiros verdes cobrem o alto das falésias sob luz fresca cinza-azulada, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "costa-da-chuva-eterna-torres-de-chumbo",
+    "nome": "Costa da Chuva Eterna (Torres de Chumbo)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar diante de torres metálicas escuras ligadas por tubulações altas e pontes estreitas sob chuva ininterrupta pesada. Luzes âmbar fracas refletem na água cinza escura entre cais baixos de ferro sob céu totalmente fechado, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "bosque-do-sapo-antigo-encosta-do-orvalho",
+    "nome": "Bosque do Sapo Antigo (Encosta do Orvalho)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar revelando terraços verdes úmidos cobertos por musgo espesso, pequenas quedas d'água mornas e antigas estátuas de pedra cercadas de bambu alto. Névoa suave branca envolve o vale calmo sob manhã nublada clara, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "floresta-da-morte-bosque-dos-selos-rotos",
+    "nome": "Floresta da Morte (Bosque dos Selos Rotos)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do litoral diante de portões altos de ferro e cerca espessa barrando o acesso a uma floresta sombria de árvores gigantes retorcidas. Raízes grossas cobrem o solo úmido em névoa baixa esverdeada sob céu encoberto silencioso, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "caverna-ryuchi-gruta-das-escamas-frias",
+    "nome": "Caverna Ryuchi (Gruta das Escamas Frias)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta da entrada costeira de uma gruta larga de pedra negra escavada em falésias úmidas cercadas por água fria. Pequenos brilhos verdes de fungos iluminam as bordas de pedra escorregadia dentro da boca escura sob nuvens baixas, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "cratera-das-bestas-bacia-da-mare-roxa",
+    "nome": "Cratera das Bestas (Bacia da Maré Roxa)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar encarando uma bacia rochosa negra marcada por fendas brilhantes e enormes pilares de pedra inclinados em círculo. Fumaça rala sobe da água inquieta sob céu crepuscular arroxeado e nuvens pesadas esticadas pelo vento, sem pessoas em destaque.",
+    "arquivo": null
+  }
+]

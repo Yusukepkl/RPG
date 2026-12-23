@@ -285,3 +285,537 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "No Novo Mundo até o vento da briga rasga camisa; paga direito por pano grosso."
 **Papel:** Costureira de quimonos; quer criar tecido que aguente vento de aura.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":63,"id":"PESSOA-DALVA-MARQUES","name":"Dalva Marques","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"costureira de quimonos","entity":null,"body":null,"bodyNote":"","affinityId":"ki","akumaType":null,"stage":1,"rank":"A","gift":"tem fôlego para subir a montanha sem parar","regionBase":"Novo Mundo","locId":null,"place":"Cratera do Punho do Céu","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":38,"ageGroup":"adulto","common":true,"tags":["civil","Novo Mundo"]} -->
+
+## TKI-CAN-trunks-do-norte — Trunks do Norte
+`mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: SS · papel: canônico · ilha: Pico dos Guerreiros do Sul · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Pico dos Guerreiros do Sul
+**Facção:** Corporação Cápsula
+**Via e sistema:** Controle de Ki Oculto / Artes do Bastão e Luta Livre (ki)
+**Voz:** Voz educada e vigilante de quem chegou das ilhas do norte com pressa sincera para evitar desastre maior.
+**Gesto:** Ajeita a alça da espada longa presa às costas antes de falar sério sobre o mar adiante.
+**Objetivo:** Proteger os portos do sul contra remanescentes antigos sem depender de sorte.
+**Laços:** Bulma (mãe), Vegeta (pai).
+**Aparência:** Jovem atlético de pele clara, cabelos lilases curtos repartidos ao meio, olhos azuis atentos, jaqueta azul curta com brasão simples no ombro sobre camisa escura e grande espada reta embainhada nas costas.
+**Fonte:** dragonball.fandom.com/wiki/Trunks
+
+## TKI-CAN-chichi — Chi-Chi
+`mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · papel: canônico · ilha: Montanha Paozu (Vales Verdes) · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Montanha Paozu (Vales Verdes)
+**Facção:** Escola da Tartaruga
+**Via e sistema:** Artes do Bastão e Luta Livre (ki)
+**Voz:** Fala firme e acelerada que coloca estudo, comida quente e bons modos acima de qualquer torneio.
+**Gesto:** Apoia ambas as mãos na cintura batendo o pé leve enquanto cobra hora do jantar.
+**Objetivo:** Garantir futuro tranquilo aos filhos sem deixar a casa cair em bagunça eterna.
+**Laços:** Goku (marido), Gohan e Goten (filhos).
+**Aparência:** Mulher esguia de pele clara e postura determinada, cabelos pretos compridos presos em coque alto firme, vestido claro simples fechado até o pescoço com faixa vermelha e sapatos práticos.
+**Fonte:** dragonball.fandom.com/wiki/Chi-Chi
+
+## TKI-CAN-pual-e-oolong — Pual e Oolong
+`mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · papel: canônico · ilha: Ilha Kame do Coqueiro · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Ilha Kame do Coqueiro
+**Facção:** Corsários da Areia Quente
+**Via e sistema:** Controle de Ki Oculto (ki)
+**Voz:** Dupla contrastante: voz meiga e dedicada ao lado de resmungos covardes cheios de humor seco.
+**Gesto:** Enquanto um flutua baixo abanando as orelhas, o outro esconde um doce atrás da manga.
+**Objetivo:** Apoiar os velhos amigos evitando entrar em briga séria sem necessidade.
+**Laços:** Yamcha, Bulma e Mestre Kame.
+**Aparência:** Pequena dupla cômica de viajantes de praia reunindo um bichinho azul claro flutuante de orelhas compridas ao lado de um porquinho robusto de boné simples e camisa prática clara.
+**Fonte:** dragonball.fandom.com/wiki/Puar
+
+## TKI-CAN-yajirobe — Yajirobe
+`mar: Ilhas do Céu · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · papel: canônico · ilha: Base de Korin (Pilar Alto) · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Base de Korin (Pilar Alto)
+**Facção:** Guardiões do Templo Celeste
+**Via e sistema:** Artes do Bastão e Luta Livre (ki)
+**Voz:** Reclama de todo esforço físico mas aparece com a lâmina certa na hora mais difícil.
+**Gesto:** Mastiga peixe seco apoiado no cabo da espada antes de suspirar fundo.
+**Objetivo:** Comer bem, dormir em paz na torre e correr de duelo exagerado.
+**Laços:** Korin (parceiro fixo).
+**Aparência:** Homem baixo e robusto de pele clara, cabelos pretos longos bagunçados com faixa simples, túnica laranja gasta com listra escura, espada embainhada na cintura e bolsa de sementes verdes.
+**Fonte:** dragonball.fandom.com/wiki/Yajirobe
+
+## TKI-CAN-korin — Korin
+`mar: Ilhas do Céu · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · papel: canônico · ilha: Base de Korin (Pilar Alto) · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Base de Korin (Pilar Alto)
+**Facção:** Guardiões do Templo Celeste
+**Via e sistema:** Controle de Ki Oculto (ki)
+**Voz:** Tom tranquilo e maroto de sábio velho que mede caráter pela paciência na subida.
+**Gesto:** Apoia o queixo peludo no bastão de madeira inclinando os bigodes finos.
+**Objetivo:** Zelar pelas sementes raras e orientar jovens dignos sem dar atalho fácil.
+**Laços:** Yajirobe, Goku e Kami-Sama.
+**Aparência:** Pequeno felino branco robusto de bigodes compridos e olhos sábios serenos, apoiado em bastão fino de madeira clara diante de pilares altos e nuvens brancas calmas.
+**Fonte:** dragonball.fandom.com/wiki/Korin
+
+## TKI-CAN-dende — Dende
+`mar: Ilhas do Céu · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · papel: canônico · ilha: Arquipélago Namek Verde · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Arquipélago Namek Verde
+**Facção:** Guardiões do Templo Celeste
+**Via e sistema:** Estilo Namek de Vigor e Cura (ki)
+**Voz:** Voz gentil e responsável que cresceu rápido cuidando tanto das árvores quanto do santuário alto.
+**Gesto:** Mantém as mãos unidas à frente da túnica branca observando o vento no pátio.
+**Objetivo:** Preservar as tradições pacíficas de seu povo protegendo todos os mares vizinhos.
+**Laços:** Gohan, Kuririn e Piccolo.
+**Aparência:** Jovem de pele verde clara e pequenas antenas curvas na testa, orelhas pontudas atentas, túnica branca longa de gola alta com faixa vermelha e capa leve azulada sobre os ombros.
+**Fonte:** dragonball.fandom.com/wiki/Dende
+
+## TKI-CAN-kami-sama — Kami-Sama
+`mar: Ilhas do Céu · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: S · papel: canônico · ilha: Torre do Vazio e do Templo Celeste · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Torre do Vazio e do Templo Celeste
+**Facção:** Guardiões do Templo Celeste
+**Via e sistema:** Estilo Namek de Vigor e Cura (ki)
+**Voz:** Voz calma e grave de guardião cansado que vigia tempestades sem perder esperança nas pessoas.
+**Gesto:** Toca a ponta do cajado simples no ladrilho claro antes de olhar as nuvens abaixo.
+**Objetivo:** Manter equilíbrio limpo entre os templos altos e os portos de baixo.
+**Laços:** Piccolo (vínculo antigo), Korin e Dende.
+**Aparência:** Ancião alto de pele verde enrugada, antenas finas na testa, túnica branca ampla com capa clara pesada e cajado curvo de madeira escura sob luz dourada limpa.
+**Fonte:** dragonball.fandom.com/wiki/Kami
+
+## TKI-CAN-androide-18 — Androide 18
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: SS · papel: canônico · ilha: Ilha dos Androides de Ferro · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Ilha dos Androides de Ferro
+**Facção:** Corporação Cápsula
+**Via e sistema:** Treino de Carga e Gravidade (ki)
+**Voz:** Voz seca, prática e direta de quem odeia rodeio e cobra promessa em dinheiro limpo.
+**Gesto:** Passa os dedos atrás da orelha loira enquanto cruza os braços em calma fria.
+**Objetivo:** Viver em paz cuidando da família sem aceitar ordens de ninguém.
+**Laços:** Kuririn (marido), Androide 17 (irmão gêmeo).
+**Aparência:** Mulher esguia de pele clara e expressão calma, cabelos loiros lisos na altura dos ombros, olhos azuis serenos, jaqueta jeans curta sobre camisa listrada e calça escura prática.
+**Fonte:** dragonball.fandom.com/wiki/Android_18
+
+## TKI-CAN-androide-17 — Androide 17
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: SS · papel: canônico · ilha: Ilha dos Androides de Ferro · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Ilha dos Androides de Ferro
+**Facção:** Conselho Verde de Namek
+**Via e sistema:** Controle de Ki Oculto (ki)
+**Voz:** Humor calmo e independente que protege floresta e bichos raros com pouca paciência para caçadores.
+**Gesto:** Ajusta o lenço laranja no pescoço apoiando uma mão no bolso da calça.
+**Objetivo:** Manter a ilha verde segura contra ladrões e viver fora dos holofotes.
+**Laços:** Androide 18 (irmã gêmea).
+**Aparência:** Homem esguio de pele clara e postura relaxada, cabelos pretos lisos na altura dos ombros repartidos ao meio, lenço alaranjado no pescoço, camisa escura de mangas compridas e cinto simples.
+**Fonte:** dragonball.fandom.com/wiki/Android_17
+
+## TKI-CAN-androide-16 — Androide 16
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: S · papel: canônico · ilha: Ilha dos Androides de Ferro · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Ilha dos Androides de Ferro
+**Facção:** Sem bando
+**Via e sistema:** Treino de Carga e Gravidade (ki)
+**Voz:** Voz grossa e surpreendentemente mansa sempre encantada por pássaros e flores.
+**Gesto:** Levanta o dedo enorme devagar para que um passarinho pouse sem susto.
+**Objetivo:** Proteger a natureza pacífica sem usar força fora de defesa verdadeira.
+**Laços:** Gohan, Androides 17 e 18.
+**Aparência:** Homem muito alto e largo de pele clara, cabelo ruivo curto em corte reto, olhos claros tranquilos, colete verde pesado sobre camisa preta e braçadeiras metálicas discretas.
+**Fonte:** dragonball.fandom.com/wiki/Android_16
+
+## TKI-CAN-freeza-imperador — Freeza, o Imperador
+`mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: SSS · papel: canônico · ilha: Vale dos Imperadores de Ki · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Vale dos Imperadores de Ki
+**Facção:** Frota do Imperador Frio
+**Via e sistema:** Treino de Carga e Gravidade (ki)
+**Voz:** Cortesia impecável e venenosa que sorri devagar mesmo antes de destruir um porto.
+**Gesto:** Apoia um único dedo no queixo enquanto balança levemente a ponta da cauda lisa.
+**Objetivo:** Impor novamente o domínio absoluto da sua frota sobre todos os mares orientais.
+**Laços:** Vegeta, Goku e clãs guerreiros do leste.
+**Aparência:** Figura esguia baixa de pele branca lisa com placas roxas brilhantes na cabeça e ombros, olhos vermelhos frios e longa cauda clara curva atrás diante de deck escuro metálico.
+**Fonte:** dragonball.fandom.com/wiki/Frieza
+
+## TKI-CAN-cell — Cell
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: SSS · papel: canônico · ilha: Atol da Arena Fechada · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Atol da Arena Fechada
+**Facção:** Sem bando
+**Via e sistema:** Escola Kame de Ondas / Estilo Namek de Vigor e Cura (ki)
+**Voz:** Voz polida e orgulhosa de duelista teatral obcecado em testar a própria obra em público.
+**Gesto:** Mantém os braços cruzados com sorriso seguro no centro da quadra vazia.
+**Objetivo:** Provar superioridade absoluta desafiando os maiores mestres numa única arena.
+**Laços:** Gohan, Goku e antigos cientistas renegados.
+**Aparência:** Figura alta e esguia de pele verde manchada em preto com duas asas escuras recolhidas nas costas, elmo angular alto na cabeça e postura arrogante diante de lajes claras rachadas.
+**Fonte:** dragonball.fandom.com/wiki/Cell
+
+## TKI-CAN-majin-buu — Majin Buu
+`mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: SSS · papel: canônico · ilha: Arena do Torneio Mundial · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Arena do Torneio Mundial
+**Facção:** Sem bando
+**Via e sistema:** Estilo Namek de Vigor e Cura (ki)
+**Voz:** Risada infantil animada que muda rápido se alguém maltrata amigos ou rouba doce.
+**Gesto:** Bate palmas contente balançando a antena curta sobre a testa redonda.
+**Objetivo:** Comer bolos doces e brincar tranquilo ao lado das pessoas de quem gosta.
+**Laços:** Mr. Satan (grande amigo).
+**Aparência:** Figura grande arredondada de pele rosada lisa, capa roxa escura esvoaçante, colete preto curto aberto e calças largas brancas com faixa dourada sob sol aberto de praça.
+**Fonte:** dragonball.fandom.com/wiki/Majin_Buu
+
+## TKI-CAN-nappa — Nappa
+`mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: S · papel: canônico · ilha: Pico dos Guerreiros do Sul · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Pico dos Guerreiros do Sul
+**Facção:** Clãs Guerreiros das Encostas do Leste
+**Via e sistema:** Treino de Carga e Gravidade (ki)
+**Voz:** Voz estourada e arrogante de veterano que subestima qualquer adversário menor.
+**Gesto:** Estala os punhos enormes rindo antes de dar passo pesado à frente.
+**Objetivo:** Vencer rápido para impressionar os chefes antigos da encosta leste.
+**Laços:** Vegeta (antigo parceiro), Raditz.
+**Aparência:** Homem muito alto e musculoso de cabeça raspada, bigode preto espesso bem marcado, expressão irritadiça, armadura leve escura e clara de ombro aberto com faixa marrom na cintura.
+**Fonte:** dragonball.fandom.com/wiki/Nappa
+
+## TKI-CAN-raditz — Raditz
+`mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · papel: canônico · ilha: Pico dos Guerreiros do Sul · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Pico dos Guerreiros do Sul
+**Facção:** Clãs Guerreiros das Encostas do Leste
+**Via e sistema:** Treino de Carga e Gravidade (ki)
+**Voz:** Tom altivo e zombeteiro tentando intimidar antes mesmo de avaliar o terreno.
+**Gesto:** Passa os dedos na lente escura presa ao ouvido enquanto analisa a força alheia.
+**Objetivo:** Recrutar guerreiros fortes para sobreviver às disputas ferozes do leste.
+**Laços:** Goku (irmão mais novo), Bardock (pai).
+**Aparência:** Homem alto e forte de cabelos pretos muito longos e espetados até a cintura, armadura leve marrom e escura sem mangas, botas práticas e visor fino transparente sobre um olho.
+**Fonte:** dragonball.fandom.com/wiki/Raditz
+
+## TKI-CAN-bardock — Bardock
+`mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: SS · papel: canônico · ilha: Pico dos Guerreiros do Sul · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Pico dos Guerreiros do Sul
+**Facção:** Clãs Guerreiros das Encostas do Leste
+**Via e sistema:** Treino de Carga e Gravidade (ki)
+**Voz:** Poucas palavras rudes e corajosas de soldado veterano cansado de obedecer tiranos.
+**Gesto:** Amarra a faixa vermelha gasta na testa antes de encarar o vento seco de frente.
+**Objetivo:** Salvar o próprio povo de ser apagado pela ganância da frota imperial.
+**Laços:** Goku e Raditz (filhos).
+**Aparência:** Homem atlético de pele curtida pelo sol, cabelos pretos espetados para os lados, cicatriz fina em cruz na bochecha, faixa vermelha gasta na testa e armadura leve escura.
+**Fonte:** dragonball.fandom.com/wiki/Bardock
+
+## TKI-CAN-goten — Goten
+`mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · papel: canônico · ilha: Montanha Paozu (Vales Verdes) · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Montanha Paozu (Vales Verdes)
+**Facção:** Escola da Tartaruga
+**Via e sistema:** Escola Kame de Ondas (ki)
+**Voz:** Tom animado e ingênuo de menino curioso que gosta tanto de voar quanto de brincar no rio.
+**Gesto:** Sorri grande coçando a nuca bagunçada antes de correr atrás de uma borboleta.
+**Objetivo:** Treinar com os amigos e acompanhar o irmão mais velho em aventuras alegres.
+**Laços:** Gohan (irmão), Goku (pai), Chi-Chi (mãe), Trunks.
+**Aparência:** Menino alegre de pele clara e olhos escuros vivos, cabelos pretos espetados bagunçados, quimono laranja simples bem coberto com faixa azul escura e botas baixas de pano em pátio verde.
+**Fonte:** dragonball.fandom.com/wiki/Goten
+
+## TKI-CAN-broly — Broly
+`mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: SSS · papel: canônico · ilha: Cratera do Punho do Céu · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Cratera do Punho do Céu
+**Facção:** Sem bando
+**Via e sistema:** Treino de Carga e Gravidade (ki)
+**Voz:** Voz baixa e tímida no silêncio que só vira rugido se sente traição ou ameaça grave.
+**Gesto:** Baixa os ombros largos cobrindo a cicatriz do rosto ao ouvir gente gritando.
+**Objetivo:** Viver em paz longe de manipulações mantendo controle calmo sobre a própria força.
+**Laços:** Goku e Vegeta (rivais de treino).
+**Aparência:** Homem imenso e muito musculoso de pele clara, cabelos pretos espetados desalinhados, cicatriz fina na bochecha, faixa verde-escura presa na cintura sobre calças escuras simples em encosta árida.
+**Fonte:** dragonball.fandom.com/wiki/Broly_(DBS)
+
+## TKI-ORG-01 — Zeca Pescador
+`mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: E · papel: original · ilha: Ilha Kame do Coqueiro · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Ilha Kame do Coqueiro
+**Facção:** Escola da Tartaruga
+**Via e sistema:** Nenhuma (civil) (ki)
+**Voz:** Puxa peixe grande na praia rindo alto dos aprendizes que tropeçam na areia.
+**Aparência:** Homem robusto de pele bronzeada, barba curta castanha, camisa clara aberta arregaçada e chapéu largo de palha gasto, segurando rede úmida junto a balde cheio na praia ensolarada de águas calmas.
+**Fonte:** adaptacao/ilhas-templo-ki
+
+## TKI-ORG-02 — Nilda Leiteira
+`mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: E · papel: original · ilha: Ilhota do Casco de Tartaruga · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Ilhota do Casco de Tartaruga
+**Facção:** Escola da Tartaruga
+**Via e sistema:** Nenhuma (civil) (ki)
+**Voz:** Enche garrafas de vidro cedo e aposta que ninguém sobe a ladeira sem quebrar uma.
+**Aparência:** Mulher alegre de pele parda, cabelos pretos em rabo curto, avental claro limpo sobre blusa azul e mãos fortes apoiando grade de madeira cheia de garrafas na areia clara.
+**Fonte:** adaptacao/ilhas-templo-ki
+
+## TKI-ORG-03 — Geraldo Juiz
+`mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · papel: original · ilha: Arena do Torneio Mundial · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Arena do Torneio Mundial
+**Facção:** Comissão do Torneio Mundial
+**Via e sistema:** Nenhuma (civil) (ki)
+**Voz:** Anuncia lutas com voz limpa e nunca deixa torcedor invadir a quadra pintada.
+**Aparência:** Homem esguio de pele clara, óculos redondos finos, bigode aparado, terno claro simples bem passado com gravata escura e microfone de mão diante de arquibancada aberta e céu azul.
+**Fonte:** adaptacao/ilhas-templo-ki
+
+## TKI-ORG-04 — Cláudia Feirante
+`mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: E · papel: original · ilha: Montanha Paozu (Vales Verdes) · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Montanha Paozu (Vales Verdes)
+**Facção:** Sem bando
+**Via e sistema:** Nenhuma (civil) (ki)
+**Voz:** Vende frutas doces de bosque e avisa viajantes quando os lagartos rondam o rio.
+**Aparência:** Mulher de meia-idade de pele clara sardenta, cabelos castanhos presos em lenço verde, avental escuro e braços cheios segurando cesto largo de maçãs e peras silvestres sob toldo simples.
+**Fonte:** adaptacao/ilhas-templo-ki
+
+## TKI-ORG-05 — Edson Barqueiro
+`mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · papel: original · ilha: Porto do Sino Dourado · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Porto do Sino Dourado
+**Facção:** Sem bando
+**Via e sistema:** Nenhuma (civil) (ki)
+**Voz:** Leva discípulos apressados entre as praias sempre conferindo se amarraram o casco.
+**Aparência:** Homem maduro de pele queimada pelo sal, cabelo grisalho curto, camisa cinza desbotada e boné azul gasto, segurando cabo grosso de amarração no trapiche ensolarado sobre mar manso.
+**Fonte:** adaptacao/ilhas-templo-ki
+
+## TKI-ORG-06 — Patrícia Cozinheira
+`mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: E · papel: original · ilha: Arena do Torneio Mundial · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Arena do Torneio Mundial
+**Facção:** Navio do Torneio Mundial
+**Via e sistema:** Nenhuma (civil) (ki)
+**Voz:** Assa espetos e bolinhos quentes rápido para dar conta da fila antes da semifinal.
+**Aparência:** Jovem simpática de pele morena clara, cabelos cacheados presos sob lenço branco, avental laranja limpo sobre blusa clara, equilibrando bandeja de madeira fumegante sob toldo festivo colorido.
+**Fonte:** adaptacao/ilhas-templo-ki
+
+## TKI-ORG-07 — Arlindo Monge
+`mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · papel: original · ilha: Porto do Sino Dourado · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Porto do Sino Dourado
+**Facção:** Escola da Garça
+**Via e sistema:** Escola Garça do Ar (ki)
+**Voz:** Toca o sino dourado ao nascer do sol e cobra postura reta sem exceção.
+**Aparência:** Homem magro de pele oliva, cabeça raspada, sobrancelhas grossas sérias, túnica verde-escura limpa com faixa preta e bastão curto apoiado junto a degraus largos de pedra clara.
+**Fonte:** adaptacao/ilhas-templo-ki
+
+## TKI-ORG-08 — Ivone Sapateira
+`mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · papel: original · ilha: Porto do Sino Dourado · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Porto do Sino Dourado
+**Facção:** Sem bando
+**Via e sistema:** Nenhuma (civil) (ki)
+**Voz:** Costura solas flexíveis leves que aguentam salto alto sem rasgar no cais.
+**Aparência:** Senhora calma de pele clara, cabelos brancos presos em coque firme, óculos pequenos no nariz e avental marrom com ferramentas de couro diante de mesa clara de oficina.
+**Fonte:** adaptacao/ilhas-templo-ki
+
+## TKI-ORG-09 — Sérgio Caçador
+`mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · papel: original · ilha: Montanha Paozu (Vales Verdes) · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Montanha Paozu (Vales Verdes)
+**Facção:** Sem bando
+**Via e sistema:** Artes do Bastão e Luta Livre (ki)
+**Voz:** Conhece cada trilha verde e sabe evitar ninho de dinossauro sem disparar golpe.
+**Aparência:** Homem alto de pele bronzeada, barba escura curta, colete de couro marrom sobre camisa clara e olhar atento, apoiando bastão simples no ombro junto a riacho limpo na mata.
+**Fonte:** adaptacao/ilhas-templo-ki
+
+## TKI-ORG-10 — Lílian Aprendiz
+`mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · papel: original · ilha: Ilhota do Casco de Tartaruga · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Ilhota do Casco de Tartaruga
+**Facção:** Escola da Tartaruga
+**Via e sistema:** Escola Kame de Ondas (ki)
+**Voz:** Corre na praia de casco nas costas rindo mesmo quando o fôlego acaba cedo.
+**Aparência:** Jovem atlética de pele retinta, cabelos crespos curtos em duas maria-chiquinhas, quimono laranja simples com faixa azul escura e sorriso cansado sob sol aberto da praia clara.
+**Fonte:** adaptacao/ilhas-templo-ki
+
+## TKI-ORG-11 — Márcio Técnico
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · papel: original · ilha: Capital do Oeste (Cais Cápsula) · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Capital do Oeste (Cais Cápsula)
+**Facção:** Corporação Cápsula
+**Via e sistema:** Nenhuma (civil) (ki)
+**Voz:** Testa travas de cápsula mil vezes para ninguém perder comida no meio da onda.
+**Aparência:** Rapaz esguio de pele clara, cabelos castanhos curtos com óculos redondos de proteção na testa, macacão azul claro manchado e chave metálica presa ao cinto em oficina limpa.
+**Fonte:** adaptacao/ilhas-templo-ki
+
+## TKI-ORG-12 — Simone Engenheira
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · papel: original · ilha: Capital do Oeste (Cais Cápsula) · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Capital do Oeste (Cais Cápsula)
+**Facção:** Corporação Cápsula
+**Via e sistema:** Nenhuma (civil) (ki)
+**Voz:** Apresenta propulsores leves com orgulho firme e percebe sabotagem pelo som da hélice.
+**Aparência:** Mulher ágil de pele parda, cabelos pretos em coque alto com lápis preso, camisa branca sob colete cinza técnico e prancheta aberta diante de bancada metálica polida.
+**Fonte:** adaptacao/ilhas-templo-ki
+
+## TKI-ORG-13 — Rodolfo Piloto
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · papel: original · ilha: Nuvem-Tempestade do Trovão Calado · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Nuvem-Tempestade do Trovão Calado
+**Facção:** Frotilha da Corporação Cápsula
+**Via e sistema:** Nenhuma (civil) (ki)
+**Voz:** Cruza nuvens escuras mudas guiado por calma fria e radar antigo no pulso.
+**Aparência:** Homem maduro de pele queimada pelo vento, bigode grisalho aparado, jaqueta de aviador marrom fechada sobre camisa bege e óculos de aro escuro no pescoço sob céu cinzento.
+**Fonte:** adaptacao/ilhas-templo-ki
+
+## TKI-ORG-14 — Cíntia Guardiã
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · papel: original · ilha: Ilha dos Androides de Ferro · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Ilha dos Androides de Ferro
+**Facção:** Sem bando
+**Via e sistema:** Controle de Ki Oculto (ki)
+**Voz:** Vigia as trilhas da reserva espantando caçadores de bicho raro com um olhar seco.
+**Aparência:** Mulher forte de pele clara, cabelos castanho-avermelhados em trança longa, camisa verde-oliva prática com cinturão de ferramentas e botas altas de trilha diante de mata fechada úmida.
+**Fonte:** adaptacao/ilhas-templo-ki
+
+## TKI-ORG-15 — Humberto Mecânico
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · papel: original · ilha: Ilha dos Androides de Ferro · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Ilha dos Androides de Ferro
+**Facção:** Corporação Cápsula
+**Via e sistema:** Nenhuma (civil) (ki)
+**Voz:** Cuida de geradores velhos cobertos de hera mantendo silêncio para não assustar cervos.
+**Aparência:** Homem robusto de pele morena, cabelo preto curto com entradas, macacão cinza gasto com luvas grossas e lata pequena de óleo diante de galpão verde coberto de folhagens.
+**Fonte:** adaptacao/ilhas-templo-ki
+
+## TKI-ORG-16 — Talita Repórter
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · papel: original · ilha: Capital do Oeste (Cais Cápsula) · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Capital do Oeste (Cais Cápsula)
+**Facção:** Comissão do Torneio Mundial
+**Via e sistema:** Nenhuma (civil) (ki)
+**Voz:** Corre atrás de entrevistas nas docas sempre anotando detalhes curiosos de treino.
+**Aparência:** Mulher jovem de pele clara, cabelos curtos escuros com chapéu leve creme, blusa azul clara sob jaqueta bege aberta e caderno pequeno com lápis no cais claro.
+**Fonte:** adaptacao/ilhas-templo-ki
+
+## TKI-ORG-17 — Noro Plantador
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · papel: original · ilha: Arquipélago Namek Verde · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Arquipélago Namek Verde
+**Facção:** Conselho Verde de Namek
+**Via e sistema:** Estilo Namek de Vigor e Cura (ki)
+**Voz:** Cava covas fundas para brotos novos cantando baixo para agradecer a água limpa.
+**Aparência:** Figura alta calma de pele verde clara, antenas finas curvas, túnica branca simples sem enfeites e pá leve de madeira apoiada no chão junto a lagoa cristalina.
+**Fonte:** adaptacao/ilhas-templo-ki
+
+## TKI-ORG-18 — Velo Curador
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · papel: original · ilha: Arquipélago Namek Verde · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Arquipélago Namek Verde
+**Facção:** Conselho Verde de Namek
+**Via e sistema:** Estilo Namek de Vigor e Cura (ki)
+**Voz:** Mistura resinas suaves para acalmar febres depois de tormentas pesadas no recife.
+**Aparência:** Ancião sereno de pele verde enrugada, pequenas antenas finas na testa, capa clara leve sobre ombros estreitos e mãos longas segurando vaso branco simples diante de árvore jovem.
+**Fonte:** adaptacao/ilhas-templo-ki
+
+## TKI-ORG-19 — Kleberson Vigia
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: S · papel: original · ilha: Atol da Arena Fechada · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Atol da Arena Fechada
+**Facção:** Sem bando
+**Via e sistema:** Controle de Ki Oculto (ki)
+**Voz:** Checa as boias e rachaduras antigas antes que barcos leves encostem perto demais.
+**Aparência:** Homem forte de pele retinta, cabeça raspada brilhante, colete azul escuro sobre camiseta clara e binóculo preso ao pescoço junto a paredão cinzento rachado sob céu claro.
+**Fonte:** adaptacao/ilhas-templo-ki
+
+## TKI-ORG-20 — Joice Monja
+`mar: Ilhas do Céu · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: S · papel: original · ilha: Sala do Tempo Branco · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Sala do Tempo Branco
+**Facção:** Guardiões do Templo Celeste
+**Via e sistema:** Escola Garça do Ar (ki)
+**Voz:** Avisa cada visitante para amarrar corda na entrada antes da neblina branca fechar.
+**Aparência:** Mulher serena de pele clara, cabelos pretos em coque liso, túnica branca longa com faixa dourada discreta e rolo fino de corda em mãos sobre laje clara.
+**Fonte:** adaptacao/ilhas-templo-ki
+
+## TKI-ORG-21 — Everaldo Guideiro
+`mar: Ilhas do Céu · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · papel: original · ilha: Mirante das Pedras Flutuantes · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Mirante das Pedras Flutuantes
+**Facção:** Patrulha da Nuvem Dourada
+**Via e sistema:** Controle de Ki Oculto (ki)
+**Voz:** Mede vento seco acima das chuvas e conhece cada corrente até o templo alto.
+**Aparência:** Homem magro de pele bronzeada, barba branca rala, turbante claro simples sobre túnica bege larga e bastão liso apoiado diante de nuvens brancas baixas e horizonte limpo.
+**Fonte:** adaptacao/ilhas-templo-ki
+
+## TKI-ORG-22 — Marilda Botânica
+`mar: Ilhas do Céu · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · papel: original · ilha: Base de Korin (Pilar Alto) · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Base de Korin (Pilar Alto)
+**Facção:** Guardiões do Templo Celeste
+**Via e sistema:** Nenhuma (civil) (ki)
+**Voz:** Cuida dos vasos úmidos no terraço procurando folhas novas para sementes medicinais.
+**Aparência:** Senhora gentil de pele clara rosada, cabelos grisalhos em trança lateral, avental claro sobre túnica verde suave e regador de cobre apoiado em varanda alta ensolarada sobre nuvens.
+**Fonte:** adaptacao/ilhas-templo-ki
+
+## TKI-ORG-23 — Ítalo Lenhador
+`mar: North Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · papel: original · ilha: Vila Jingle (Encostas de Neve) · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Vila Jingle (Encostas de Neve)
+**Facção:** Sem bando
+**Via e sistema:** Nenhuma (civil) (ki)
+**Voz:** Derruba pinho seco e mantém o fogão da praça aceso nos dias mais frios.
+**Aparência:** Homem largo de pele rosada pelo frio, barba castanha cheia, casaco pesado marrom com gorro escuro de lã e machado simples apoiado junto a cabana baixa nevada.
+**Fonte:** adaptacao/ilhas-templo-ki
+
+## TKI-ORG-24 — Sueli Costureira
+`mar: North Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: E · papel: original · ilha: Vila Jingle (Encostas de Neve) · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Vila Jingle (Encostas de Neve)
+**Facção:** Sem bando
+**Via e sistema:** Nenhuma (civil) (ki)
+**Voz:** Faz casacos forrados e luvas grossas trocando por peixe salgado e chá quente.
+**Aparência:** Mulher madura de pele clara, cabelos castanhos presos em lenço vermelho grosso, casaco de lã cinza fechado e cachecol largo dobrado sobre banco simples diante de parede nevada.
+**Fonte:** adaptacao/ilhas-templo-ki
+
+## TKI-ORG-25 — Gael Guerreiro
+`mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: SS · papel: original · ilha: Pico dos Guerreiros do Sul · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Pico dos Guerreiros do Sul
+**Facção:** Clãs Guerreiros das Encostas do Leste
+**Via e sistema:** Treino de Carga e Gravidade (ki)
+**Voz:** Alerta barcos lentos sobre duelos nas falésias mas nunca nega desafio limpo.
+**Aparência:** Homem alto musculoso de pele bronzeada, cabelos pretos curtos espetados, armadura leve escura de ombro aberto com faixa vermelha e luvas gastas diante de rocha avermelhada.
+**Fonte:** adaptacao/ilhas-templo-ki
+
+## TKI-ORG-26 — Rômulo Desertor
+`mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: S · papel: original · ilha: Cratera do Punho do Céu · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Cratera do Punho do Céu
+**Facção:** Sem bando
+**Via e sistema:** Treino de Carga e Gravidade (ki)
+**Voz:** Fugiu da frota fria e vive agora consertando botes longe das grandes bandeiras.
+**Aparência:** Homem forte de pele oliva, cicatriz fina sobre sobrancelha, cabelo escuro comprido preso atrás e camisa cinza simples gasta apoiado junto a bote e rocha avermelhada.
+**Fonte:** adaptacao/ilhas-templo-ki
+
+## TKI-ORG-27 — Brenda Batedora
+`mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: S · papel: original · ilha: Vale dos Imperadores de Ki · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Vale dos Imperadores de Ki
+**Facção:** Patrulha da Nuvem Dourada
+**Via e sistema:** Controle de Ki Oculto (ki)
+**Voz:** Rastreia sobras de tropa renegada ocultando o próprio rastro entre crateras secas.
+**Aparência:** Mulher atlética de pele parda, cabelos pretos curtos sob lenço areia, capa leve marrom e cantil grosso preso ao cinto diante de céu claro seco sobre crateras.
+**Fonte:** adaptacao/ilhas-templo-ki
+
+## TKI-ORG-28 — Clodoaldo Sentinela
+`mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: S · papel: original · ilha: Vale dos Imperadores de Ki · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Vale dos Imperadores de Ki
+**Facção:** Sem bando
+**Via e sistema:** Escola Garça do Ar (ki)
+**Voz:** Manda cobrir o rosto antes do vento trazer poeira faiscante sobre o abrigo.
+**Aparência:** Homem maduro de pele curtida pelo sol, bigode grosso escuro, casaco reforçado cáqui com gola alta e pano cinza no pescoço junto a paredão seco poeirento.
+**Fonte:** adaptacao/ilhas-templo-ki
+
+## TKI-ORG-29 — Fabiana Mensageira
+`mar: North Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · papel: original · ilha: Vila Jingle (Encostas de Neve) · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Vila Jingle (Encostas de Neve)
+**Facção:** Frotilha da Corporação Cápsula
+**Via e sistema:** Nenhuma (civil) (ki)
+**Voz:** Traz peças e correspondências sobre a neve firme sem perder uma entrega.
+**Aparência:** Jovem ágil de pele clara, cabelos loiro-escuros em rabo sob gorro azul grosso, jaqueta acolchoada escura e mochila impermeável diante de pinheiros e trilha branca nevada.
+**Fonte:** adaptacao/ilhas-templo-ki
+
+## TKI-ORG-30 — Ademar Ferreiro
+`mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · papel: original · ilha: Porto do Sino Dourado · coleção: KI_PERSONAGENS`
+**Cultura:** Ilhas-Templo de Ki (Dragon Ball)
+**Ilha:** Porto do Sino Dourado
+**Facção:** Sem bando
+**Via e sistema:** Nenhuma (civil) (ki)
+**Voz:** Funde sinos dourados pequenos e conserta braçadeiras pesadas de treino no pátio.
+**Aparência:** Homem forte de pele retinta, braços largos brilhando de suor, avental escuro grosso gasto e tenaz metálica apoiada junto a pequeno sino de latão em pátio claro.
+**Fonte:** adaptacao/ilhas-templo-ki

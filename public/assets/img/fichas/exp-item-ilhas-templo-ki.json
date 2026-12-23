@@ -1,0 +1,146 @@
+[
+  {
+    "id": "TKI-ITM-01",
+    "nome": "Bastão Vermelho de Madeira",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/ilhas-templo-ki.md",
+    "aparencia": "Haste comprida reta de madeira polida laqueada em vermelho fosco com marcas suaves de uso no centro, inteira sobre pedra lisa fria de cais sob luz diurna branda, sem mãos. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ITM-02",
+    "nome": "Semente Verde de Korin",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/ilhas-templo-ki.md",
+    "aparencia": "Pequeno grão arredondado verde liso pousado ao lado de bolsinha aberta de tecido claro simples sobre pergaminho amarelado gasto, iluminação suave lateral destacando brilho fresco natural, sem pessoas. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ITM-03",
+    "nome": "Estojo Simples de Cápsulas",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/ilhas-templo-ki.md",
+    "aparencia": "Caixinha metálica prateada arredondada aberta mostrando pequenas cápsulas coloridas bem encaixadas sobre pano cru limpo de oficina sob luz lateral clara, sem mãos nem marcas escritas. Objeto inteiro apoiado sobre pedra lisa fria de cais, luz natural lateral revelando textura e marcas antigas, sem mãos.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ITM-04",
+    "nome": "Radar Redondo de Pulso",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/ilhas-templo-ki.md",
+    "aparencia": "Mostrador redondo branco com aro fino de metal e botão superior simples de latão, vidro limpo mostrando grade discreta sem texto sobre tábua de carvalho gasta, sem gente. Peça inteira dobrada ou pousada sobre pano cru limpo de oficina, luz branda diurna e enquadramento aberto, sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ITM-05",
+    "nome": "Quimono Laranja de Treino",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/ilhas-templo-ki.md",
+    "aparencia": "Uniforme laranja forte de pano grosso dobrado limpo junto a faixa larga azul escura enrolada sobre pano cru limpo sob luz natural diurna destacando costura reforçada, sem pessoas. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ITM-06",
+    "nome": "Casco Pesado de Treino",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/ilhas-templo-ki.md",
+    "aparencia": "Grande casco curvo marrom escuro com alças grossas gastas de corda trançada apoiado de lado sobre pedra lisa clara de porto sob luz lateral suave, sem mãos. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ITM-07",
+    "nome": "Botas Flexíveis de Luta",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/ilhas-templo-ki.md",
+    "aparencia": "Par de botas baixas escuras de sola fina com amarração firme amarela alinhadas sobre tábua de carvalho escura gasta pelo uso sob iluminação natural lateral, sem pessoas. Objeto inteiro apoiado sobre pedra lisa fria de cais, luz natural lateral revelando textura e marcas antigas, sem mãos.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ITM-08",
+    "nome": "Espada Larga de Caçador",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/ilhas-templo-ki.md",
+    "aparencia": "Espada média robusta de lâmina larga polida, guarda simples e cabo forrado em couro marrom com bainha ao lado sobre pedra lisa fria de cais, sem mãos. Peça inteira dobrada ou pousada sobre pano cru limpo de oficina, luz branda diurna e enquadramento aberto, sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ITM-09",
+    "nome": "Faixa Branca de Peso",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/ilhas-templo-ki.md",
+    "aparencia": "Par de munhequeiras grossas azuis escuras pesadas com costuras firmes e desgaste real repousando sobre pano cru limpo de oficina sob luz branda diurna, sem gente. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ITM-10",
+    "nome": "Bolinho de Arroz de Viagem",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/ilhas-templo-ki.md",
+    "aparencia": "Porção simples de bolinhos brancos triangulares envolvidos em tira fina de alga escura descansando sobre folha limpa sobre pergaminho claro gasto sob luz morna lateral. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ITM-11",
+    "nome": "Peixe Defumado da Praia",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/ilhas-templo-ki.md",
+    "aparencia": "Posta grossa de peixe dourado parcialmente embrulhada em papel oleado claro amarrado com barbante fino sobre tábua de carvalho escura gasta pelo sal, sem mãos. Objeto inteiro apoiado sobre pedra lisa fria de cais, luz natural lateral revelando textura e marcas antigas, sem mãos.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ITM-12",
+    "nome": "Nuvem Amarela de Fita",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/ilhas-templo-ki.md",
+    "aparencia": "Pequeno tufo sedoso dourado brilhando leve amarrado numa fita simples branca repousando sobre pergaminho amarelado antigo sob luz suave diurna destacando textura macia, sem gente. Peça inteira dobrada ou pousada sobre pano cru limpo de oficina, luz branda diurna e enquadramento aberto, sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ITM-13",
+    "nome": "Esfera Âmbar de Lenda",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/ilhas-templo-ki.md",
+    "aparencia": "Esfera lisa âmbar translúcida do tamanho de uma maçã trazendo quatro pequenas marcas estreladas internas, apoiada sobre pano cru escuro limpo sob luz lateral morna, sem mãos. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ITM-14",
+    "nome": "Escudo Leve de Alumínio",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/ilhas-templo-ki.md",
+    "aparencia": "Chapa curva metálica clara polida com rebites simples nas bordas e apoio traseiro discreto apoiada sobre pedra lisa fria de cais sob luz diurna branda, sem pessoas. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ITM-15",
+    "nome": "Propulsor Compacto de Ar",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/ilhas-templo-ki.md",
+    "aparencia": "Cilindro curto de metal cinza claro com hélices pequenas protegidas por grade fina e alça firme apoiado sobre tábua de carvalho escura gasta, sem mãos. Objeto inteiro apoiado sobre pedra lisa fria de cais, luz natural lateral revelando textura e marcas antigas, sem mãos.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ITM-16",
+    "nome": "Óculos de Proteção de Piloto",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/ilhas-templo-ki.md",
+    "aparencia": "Óculos redondos de aro escuro com lentes claras limpas e tira grossa marrom enrolada ao lado sobre pergaminho amarelado gasto sob iluminação suave, sem pessoas. Peça inteira dobrada ou pousada sobre pano cru limpo de oficina, luz branda diurna e enquadramento aberto, sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ITM-17",
+    "nome": "Sino Pequeno de Garça",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/ilhas-templo-ki.md",
+    "aparencia": "Pequeno sino dourado fosco com alça curva escura e badalo polido simples repousando sobre pano cru limpo sob luz lateral suave destacando metal envelhecido, sem mãos. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ITM-18",
+    "nome": "Garrafa Térmica de Campo",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/ilhas-templo-ki.md",
+    "aparencia": "Garrafa metálica azulada fosca com tampa rosqueável posta aberta ao lado sobre pedra lisa clara de porto sob luz natural uniforme sem rótulos escritos, sem gente. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas.",
+    "arquivo": null
+  }
+]
