@@ -9,6 +9,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 import http from 'node:http';
 import { execFileSync, spawn } from 'node:child_process';
+import { findChrome } from './lib/chrome-path.mjs';
 
 const ROOT = process.cwd();
 const MODULES = [
@@ -161,7 +162,7 @@ await test('B2-02: Enriquecimento real de ilhas, sub-locais, armas/itens, ITEM-0
     const subPlaces = generateDistinctIslandPlaces(isl0);
     const item1 = { id: 'ITEM-001', name: 'Manopla Arcana', kind: 'Artefato' };
     const bgItem1 = bg.enrichEntity('item', item1);
-    const weaponSample = ITEMS_5000[10];
+    const weaponSample = ITEMS_CATALOG[10];
     const bgWeapon = bg.enrichEntity('weapon', weaponSample);
     const fruitSample = (typeof FRUITS_CATALOG !== 'undefined' && FRUITS_CATALOG[0]) || { id: 'FR-001', name: 'Gomu Gomu no Mi', type: 'Paramecia', price: '500M B$' };
     const bgFruit = bg.enrichEntity('fruit', fruitSample);
@@ -257,20 +258,6 @@ await test('B2-04: Integração narrativa, auditoria de integridade e contrato d
 // =========================================================================
 // TESTE CHROMIUM REAL (DOM Desktop 1440x900 + Mobile 390x844)
 // =========================================================================
-function findChrome() {
-  const candidates = [
-    '/ms-playwright/chrome-headless-shell-linux64/chrome-headless-shell',
-    '/usr/bin/chromium',
-    '/usr/bin/chromium-browser',
-    '/usr/bin/google-chrome'
-  ];
-  for (const c of candidates) { if (fs.existsSync(c)) return c; }
-  try {
-    const out = execFileSync('bash', ['-lc', 'which chromium chromium-browser google-chrome 2>/dev/null | head -n1'], { encoding: 'utf8' }).trim();
-    if (out) return out;
-  } catch (e) { /* ignore */ }
-  return null;
-}
 
 async function httpJson(url) {
   return new Promise((resolve, reject) => {

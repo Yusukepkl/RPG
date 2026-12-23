@@ -228,8 +228,10 @@ t('11. Morte de NPC propaga entre 6 motores e impede movimento futuro', () => {
 t('12. Destruição de ilha fecha economia, evacua NPCs e bloqueia rotas', () => {
   const r = sb.window.UVP_CAUSALITY_ENGINE.executeIslandDestruction({ locId: 'LOC-012', causeText: 'Erupção anômala', worldDay: 6 });
   assert.equal(r.ok, true);
+  vm.runInContext("state.enginesV6.voyage.currentLocId = 'LOC-001'", sb); // o navio parte de onde está
   const voy = sb.window.UVP_VOYAGE_ENGINE.startVoyage('LOC-001', 'LOC-012', false);
   assert.equal(voy.ok, false);
+  assert.equal(voy.blockedByCausality, true);
   assert.equal(voy.blockedByCausality, true);
 });
 
@@ -261,11 +263,11 @@ t('15. Snapshot restaura estado anterior fielmente', () => {
 });
 
 // 16. UVP_WORLD_CODEX unificado, busca reversa e zero spoilers
-t('16. UVP_WORLD_CODEX indexa 116 entidades únicas com grafo reverso e 0 spoilers', () => {
+t('16. UVP_WORLD_CODEX indexa 118 entidades únicas com grafo reverso e 0 spoilers', () => {
   const audit = sb.window.UVP_WORLD_CODEX.auditReferences();
   assert.equal(audit.ok, true);
-  assert.equal(audit.totalEntries, 116);
-  assert.equal(audit.uniqueIds, 116);
+  assert.equal(audit.totalEntries, 118);
+  assert.equal(audit.uniqueIds, 118);
   assert.equal(audit.duplicates, 0);
   assert.equal(audit.spoilerLeaks.length, 0);
   const rel = sb.window.UVP_WORLD_CODEX.getRelated('LOC-001');

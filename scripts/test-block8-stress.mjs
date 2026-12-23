@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import { EXPECTED_CANON_LOCKS } from './lib/canon-locks.mjs';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
 
@@ -90,14 +91,21 @@ function check(id, name, fn) {
 // =========================================================================
 // BLOCO 3 — PERSISTÊNCIA, SLOTS, FALLBACK, CORRUPÇÃO E RELOAD F5
 // =========================================================================
-check('B3-01', 'listSaveSlots() lê uvp_slot_* e fallback legado ${STORAGE_KEY}_slot_*', () => {
+check('B3-01', 'listSaveSlots() lê só uvp_slot_*; o legado ${STORAGE_KEY}_slot_* entra pela migração', () => {
   const saved = vm.runInContext('saveToCampaignSlot(1)', sb);
   assert.equal(saved.ok, true);
   assert.ok(store.has('uvp_slot_1'));
-
   const storageKey = vm.runInContext('STORAGE_KEY', sb);
+  assert.equal(store.has(`${storageKey}_slot_1`), false, 'save novo não grava mais a chave legada');
+
   const slot2Payload = vm.runInContext('JSON.stringify(Object.assign({}, state, { worldDay: 22 }))', sb);
   store.set(`${storageKey}_slot_2`, slot2Payload);
+  assert.equal(vm.runInContext('listSaveSlots()', sb).find(x => x.slot === 2).occupied, false, 'legado não é lido fora da migração');
+
+  const report = vm.runInContext('UVP_PERSISTENCE.migrateLegacySaves()', sb);
+  assert.equal(report.slots.find(x => x.slot === 2).action, 'migrated');
+  assert.equal(store.has(`${storageKey}_slot_2`), false, 'chave legada apagada depois de migrar');
+  assert.equal(JSON.parse(store.get('uvp_slot_2')).__uvpSlotEnvelope, true);
 
   const slots = vm.runInContext('listSaveSlots()', sb);
   const s1 = slots.find(x => x.slot === 1);
@@ -107,9 +115,9 @@ check('B3-01', 'listSaveSlots() lê uvp_slot_* e fallback legado ${STORAGE_KEY}_
   assert.equal(s2.info.day, 22);
 });
 
-check('B3-02', 'Sanitização e re-hidratação de slot preservam 76/76 travas e agesLocked (contrato .bload-btn)', () => {
+check('B3-02', 'Sanitização e re-hidratação de slot preservam travas canônicas e agesLocked (contrato .bload-btn)', () => {
   const res = vm.runInContext(`(() => {
-    const raw = localStorage.getItem(STORAGE_KEY + '_slot_2') || localStorage.getItem('uvp_slot_2');
+    const raw = JSON.stringify(UVP_PERSISTENCE.readSlot(2).payload);
     const secRes = window.UVP_SEC.sanitizeImportJson(raw, state.locks);
     if (!secRes || !secRes.ok || !secRes.data) return { ok: false };
     // Simula restauração com adulteração prévia
@@ -138,7 +146,7 @@ check('B3-02', 'Sanitização e re-hidratação de slot preservam 76/76 travas e
   assert.equal(res.ok, true);
   assert.equal(res.okSave, true);
   assert.equal(res.day, 22);
-  assert.equal(res.locks, 76);
+  assert.equal(res.locks, EXPECTED_CANON_LOCKS);
   assert.equal(res.noPlotArmor, true);
   assert.equal(res.agesLocked, true);
   assert.equal(res.hasSys5, true);
@@ -176,7 +184,7 @@ check('B3-03', 'Recarga F5 simulada preserva estado confirmado, dia, berries e t
   assert.equal(reloaded.day, preDay);
   assert.equal(reloaded.berries, preBerries);
   assert.equal(reloaded.txV, preTxV);
-  assert.equal(reloaded.locks, 76);
+  assert.equal(reloaded.locks, EXPECTED_CANON_LOCKS);
   assert.equal(reloaded.agesLocked, true);
 });
 
@@ -199,7 +207,7 @@ check('B3-04', 'JSON corrompido no localStorage é recuperado com segurança sem
     }
   })()`, sbCorrupt);
   assert.equal(res.ok, true, res.error || 'Falha na recuperação de JSON corrompido');
-  assert.equal(res.locks, 76);
+  assert.equal(res.locks, EXPECTED_CANON_LOCKS);
   assert.ok(res.day >= 1);
 });
 
@@ -323,7 +331,7 @@ check('B8-04', 'Estresse de 56 operações mistas (comércio→viagem→combate�
     ops++;
     // 2. Viagem
     const [from, to] = routes[cycle % routes.length];
-    const vy = sb.window.UVP_VOYAGE_ENGINE.startVoyage(from, to, true);
+    const vy = sb.window.UVP_VOYAGE_ENGINE.startVoyage(null, to, true); // parte da ilha atual
     if (vy && vy.ok) {
       let guard = 0;
       const engState = sb.window.UVP_ENGINES_V6.ensureState();
@@ -374,7 +382,7 @@ check('B8-04', 'Estresse de 56 operações mistas (comércio→viagem→combate�
   assert.equal(integrity.ok, true, `Integridade causal falhou: ${JSON.stringify(integrity)}`);
 });
 
-check('B8-05', 'Invariantes canônicos globais após estresse (13/13, 76/76 travas, agesLocked, 0 leaks)', () => {
+check('B8-05', 'Invariantes canônicos globais após estresse (13/13, travas canônicas, agesLocked, 0 leaks)', () => {
   const res = vm.runInContext(`(() => {
     const audit = window.UVP_EXPANSAO_COLOSSAL.auditExpansao();
     const tabs = ['jogar', 'missoes', 'mundo', 'tripulacao', 'codex', 'banco', 'local', 'mecanicas', 'dossie'];
@@ -408,7 +416,7 @@ check('B8-05', 'Invariantes canônicos globais após estresse (13/13, 76/76 trav
   assert.equal(res.auditPassed, 13);
   assert.equal(res.auditTotal, 13);
   assert.equal(res.auditPct, 100);
-  assert.equal(res.locksCount, 76);
+  assert.equal(res.locksCount, EXPECTED_CANON_LOCKS);
   assert.equal(res.agesLocked, true);
   assert.equal(res.temporalMode, 'TIMELESS_SINGLE_ERA');
   assert.equal(res.leaks.length, 0, `Vazamentos encontrados: ${res.leaks.join(', ')}`);

@@ -1,7 +1,9 @@
 import { spawn } from 'node:child_process';
+import { EXPECTED_CANON_LOCKS } from './lib/canon-locks.mjs';
 import assert from 'node:assert/strict';
+import { requireChrome } from './lib/chrome-path.mjs';
 
-const CHROME_PATH = '/ms-playwright/chrome-headless-shell-linux64/chrome-headless-shell';
+const CHROME_PATH = requireChrome();
 const BASE_URL = 'http://localhost:3000';
 
 class CdpClient {
@@ -196,7 +198,7 @@ try {
 
   assert.equal(bootInfo.scriptsCount, 13);
   assert.equal(bootInfo.hasState, true);
-  assert.equal(bootInfo.locksCount, 76);
+  assert.equal(bootInfo.locksCount, EXPECTED_CANON_LOCKS);
   assert.equal(bootInfo.agesLocked, true);
   assert.equal(bootInfo.audit.ok, true);
   assert.equal(bootInfo.audit.passed, 13);
@@ -204,7 +206,7 @@ try {
   assert.equal(bootInfo.hasTx && bootInfo.hasBus && bootInfo.hasCause && bootInfo.hasSys5 && bootInfo.hasV6 && bootInfo.hasUnified && bootInfo.hasAliases, true);
   assert.equal(bootInfo.temporalMode, 'TIMELESS_SINGLE_ERA');
   assert.equal(exceptions.length, 0, `Exceptions on /game.html boot: ${exceptions.join(' | ')}`);
-  record('B4-02', 'Boot real de /game.html carrega 13 módulos, 76/76 travas e auditoria 13/13', `scripts=${bootInfo.scriptsCount}, diagErrors=${bootInfo.legacyDiag}`);
+  record('B4-02', 'Boot real de /game.html carrega 13 módulos, travas canônicas e auditoria 13/13', `scripts=${bootInfo.scriptsCount}, diagErrors=${bootInfo.legacyDiag}`);
 
   // -----------------------------------------------------------------------
   // B4-03: Navegação real pelos pilares, segmentos de Mecânicas e Mesa Mestre
@@ -275,6 +277,7 @@ try {
   const beforeReload = await cdp.eval(`(() => {
     state.meta.berries = 950000;
     state.meta.hull = 74;
+    state.meta.supplies = 50; // navio cheio não compra (economia viva)
     const tx0 = window.UVP_TRANSACTION_ENGINE.getStats().committed;
     const wd = window.UVP_WORLD_SIM.advanceDays(2, 'browser-e2e');
     const tr = window.UVP_SYSTEMIC_ENGINES.executeTradeAction('supplies');
@@ -321,7 +324,7 @@ try {
   assert.equal(afterReload.day, beforeReload.day, `worldDay divergiu após F5: ${beforeReload.day} -> ${afterReload.day}`);
   assert.equal(afterReload.berries, beforeReload.berries, `berries divergiu após F5: ${beforeReload.berries} -> ${afterReload.berries}`);
   assert.equal(afterReload.txV, beforeReload.txV, `txV divergiu após F5: ${beforeReload.txV} -> ${afterReload.txV}`);
-  assert.equal(afterReload.locks, 76);
+  assert.equal(afterReload.locks, EXPECTED_CANON_LOCKS);
   assert.equal(afterReload.agesLocked, true);
   assert.equal(afterReload.slots.find(s => s.slot === 1)?.occupied, true);
   assert.equal(afterReload.integrity, true);

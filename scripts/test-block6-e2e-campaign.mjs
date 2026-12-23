@@ -4,13 +4,15 @@
  * e Certificação Final dos 12 Critérios de Aceitação em Chromium Real + Express Live.
  */
 import assert from 'node:assert/strict';
+import { EXPECTED_CANON_LOCKS } from './lib/canon-locks.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { spawn } from 'node:child_process';
+import { requireChrome } from './lib/chrome-path.mjs';
 
 const ROOT = process.cwd();
 const BASE_URL = 'http://localhost:3000';
-const CHROME_PATH = '/ms-playwright/chrome-headless-shell-linux64/chrome-headless-shell';
+const CHROME_PATH = requireChrome();
 
 class CdpClient {
   constructor(wsUrl) {
@@ -186,7 +188,7 @@ try {
   // =========================================================================
   // E2E-02: Início Limpo Canônico & Invariantes Preservados
   // =========================================================================
-  await test('E2E-02: Início limpo (Dia 1, Cena 0, contadores zerados) e travas canônicas 76/76 + 13/13 motores', async () => {
+  await test('E2E-02: Início limpo (Dia 1, Cena 0, contadores zerados) e travas canônicas completas + 13/13 motores', async () => {
     await cdp.send('Emulation.setDeviceMetricsOverride', { width: 1440, height: 900, deviceScaleFactor: 1, mobile: false });
     await navigateAndWaitReady(`${BASE_URL}/game.html`);
     const clean = await cdp.eval(`(async () => {
@@ -225,11 +227,11 @@ try {
     assert.equal(clean.promises, 0);
     assert.equal(clean.moralDebts, 0);
     assert.equal(clean.activeEffects, 0);
-    assert.equal(clean.locksCount, 76);
+    assert.equal(clean.locksCount, EXPECTED_CANON_LOCKS);
     assert.equal(clean.grandLineLocked, false);
     assert.equal(clean.sameWorldNoMultiverse, true);
     assert.equal(clean.agesLocked, true);
-    assert.equal(clean.schemaVersion, 3);
+    assert.equal(clean.schemaVersion, 4);
     assert.equal(clean.enginesCount, 13);
     assert.equal(clean.healthOk, true);
     assert.equal(clean.hasHeroBanner, true);
@@ -248,8 +250,8 @@ try {
       // Concede fundos iniciais para seguro marítimo ORG-001 real
       state.meta.berries = 25000;
       const tradeRes = window.UVP_ECON_ENGINE.buyInsuranceOrg001('LOC-001', 120000);
-      // Inicia viagem marítima real e avança 1 dia pela narrativa transacional
-      const vStart = window.UVP_VOYAGE_ENGINE.startVoyage('LOC-001', 'LOC-002', 3);
+      // Inicia viagem marítima real (da ilha atual, dentro do mar inicial) e avança 1 dia pela narrativa
+      const vStart = window.UVP_VOYAGE_ENGINE.startVoyage(null, 'LOC-012', false);
       const waterBefore = state.survivalState ? state.survivalState.water : 100;
       const suppliesBefore = state.meta.supplies;
       const daysBefore = window.UVP_VOYAGE_ENGINE.getState().active.daysRemaining;
@@ -267,6 +269,7 @@ try {
         advOk: adv && adv.ok,
         daysBefore,
         daysAfter: vAfter.active ? vAfter.active.daysRemaining : 0,
+        seaDayAdvanced: vAfter.active && vAfter.active.lastSeaDay ? vAfter.active.lastSeaDay.advanced : null,
         waterBefore,
         waterAfter: state.survivalState ? state.survivalState.water : 100,
         suppliesBefore,
@@ -281,7 +284,9 @@ try {
     assert.ok(res.berriesAfterTrade < 25000, 'Compra real deve debitar berries');
     assert.equal(res.vStartOk, true);
     assert.equal(res.advOk, true);
-    assert.equal(res.daysAfter, res.daysBefore - 1, 'Viagem deve avançar exatamente 1 dia sem duplicação');
+    // Um dia de mar só (sem duplicação); o quanto ele rende vem da frente de tempo do trecho (Pacote V).
+    assert.ok(typeof res.seaDayAdvanced === 'number' && res.seaDayAdvanced > 0, 'O dia de mar registra quanto rendeu');
+    assert.equal(res.daysAfter, Number((res.daysBefore - res.seaDayAdvanced).toFixed(2)), 'Viagem deve avançar exatamente 1 dia de mar sem duplicação');
     assert.ok(res.waterAfter < res.waterBefore, 'Viagem deve consumir água real em survivalState');
     assert.ok(res.suppliesAfter < res.suppliesBefore, 'Viagem deve consumir suprimentos reais em state.meta.supplies');
   });
@@ -308,7 +313,7 @@ try {
       const hpAfter = window.UVP_COMBAT_RESOLVER.getActorVitals('NPC-001').hp;
 
       // Registra ferimento permanente real
-      state.enginesV6.combat.permanentInjuries.push('Corte profundo no antebraço direito');
+      addInjury('Capitão', 'Corte profundo no antebraço direito', { part: 'braço', severity: 'permanente' });
 
       // Executa morte causal de NPC-001
       const death = window.UVP_CAUSALITY_ENGINE.executeNpcDeath({
@@ -471,7 +476,7 @@ try {
     assert.equal(res.integrityOk, true, 'Grafo causal deve permanecer 100% íntegro após estresse');
     assert.equal(res.enginesCount, 13);
     assert.equal(res.codexCached, true);
-    assert.equal(res.codexEntries, 116);
+    assert.equal(res.codexEntries, 118);
   });
 
   // =========================================================================
@@ -514,7 +519,7 @@ try {
     assert.equal(afterF5.berries, before.berries);
     assert.equal(afterF5.npc001Dead, true, 'NPC-001 continua morto após F5');
     assert.equal(afterF5.injuryPresent, true, 'Ferimento permanente preservado após F5');
-    assert.equal(afterF5.locksCount, 76);
+    assert.equal(afterF5.locksCount, EXPECTED_CANON_LOCKS);
     assert.equal(afterF5.agesLocked, true);
     assert.equal(afterF5.integrityOk, true);
     assert.ok(afterF5.causesCount >= before.causesCount);

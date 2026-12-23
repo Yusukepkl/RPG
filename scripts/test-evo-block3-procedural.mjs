@@ -1,10 +1,9 @@
 #!/usr/bin/env node
 /**
- * EVOLUÇÃO — BLOCO 3: Trava de Ordem SOMENTE nos 3 Primeiros + Motor Procedural Completo (UVP_PROCEDURAL_ENGINE)
+ * EVOLUÇÃO — BLOCO 3: Recrutamento livre + Motor Procedural Completo (UVP_PROCEDURAL_ENGINE)
  *
  * Valida em VM Node e em Chromium real (http://localhost:3000):
- *  1. Trava de ordem de tripulação aplica-se SOMENTE aos 3 primeiros (1º Kaelen -> 2º Tavio -> 3º Sora);
- *     bloqueia Tavio/Sora/Mina/aleatório antes dos 3 primeiros e libera QUALQUER ordem (incluindo Mina Forja-Fina 19a e candidatos procedurais) a partir da vaga #4 até #12, respeitando maxCombatants=4 e idades travadas.
+ *  1. Recrutamento livre em qualquer ordem (sem ordem fixa e sem teto de combatentes): só bloqueiam o máximo de 12 e duplicatas; idades seguem travadas.
  *  2. UVP_PROCEDURAL_ENGINE gera NPCs locais (registrados em UVP_LOCATION_PRESENCE_ENGINE), encontros (docked vs sea), contratos (com multiplicador econômico), itens (bloqueando 2ª Manopla Arcana ITEM-001 e Akuma no Mi < 260M B$) e ganchos locais — todos com background rico e sem spoilers.
  *  3. Morte causal (ACTOR_DIED) remove automaticamente entidade procedural do pool e de state.recruitCandidates, e auditProceduralIntegrity() retorna ok=true.
  *  4. Integração narrativa (buildLiveNarrativeContext().proceduralContext) e contrato de saúde (13 core + extendedEngines inclui UVP_PROCEDURAL_ENGINE).
@@ -16,6 +15,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 import http from 'node:http';
 import { execFileSync, spawn } from 'node:child_process';
+import { findChrome } from './lib/chrome-path.mjs';
 
 const ROOT = process.cwd();
 const MODULES = [
@@ -115,119 +115,77 @@ async function test(name, fn) {
   }
 }
 
-await test('B3-01: Trava de ordem SOMENTE nos 3 primeiros (Kaelen -> Tavio -> Sora); #4-#12 livres (incl. Mina sem ordem fixa) + maxCombatants=4 + idades travadas', () => {
+await test('B3-01: Recrutamento livre (sem ordem fixa, sem teto de combatentes): só o máximo de 12 (com o capitão) e duplicatas bloqueiam; idades travadas', () => {
   const ctx = createBootedVm();
   const res = vm.runInContext(`(() => {
     const ra = window.UVP_RULES_AUTHORITY;
-    const orderLen = state.captainCanon.recruitOrder.length;
-    const hasMinaOptional = (state.captainCanon.optionalCanonAllies || []).some(a => /Mina Forja-Fina/i.test(a.name) && a.age === 19 && a.fixedOrder === false);
-
-    // 0 membros: bloqueia Tavio, Sora, Mina e aleatório; libera Kaelen
-    const blockTavioAt0 = ra.validateRecruitOrder({ name: 'Tavio Mira-Certa', role: 'Atirador' });
-    const blockMinaAt0 = ra.validateRecruitOrder({ name: 'Mina Forja-Fina', role: 'Inventora' });
-    const blockRandAt0 = ra.validateRecruitOrder({ name: 'Breno Carpinteiro', role: 'Carpinteiro Naval' });
-    const okKaelenAt0 = ra.validateRecruitOrder({ name: 'Kaelen Vento-Cortado', role: 'Espadachim', combatant: true });
-
-    state.crew.push({ id: 'c1', name: 'Kaelen Vento-Cortado', role: 'Espadachim', age: 19, combatant: true });
-    const blockSoraAt1 = ra.validateRecruitOrder({ name: 'Sora Maré-Alta', role: 'Navegadora' });
-    const okTavioAt1 = ra.validateRecruitOrder({ name: 'Tavio Mira-Certa', role: 'Atirador', combatant: true });
-
-    state.crew.push({ id: 'c2', name: 'Tavio Mira-Certa', role: 'Atirador', age: 18, combatant: true });
-    const blockMinaAt2 = ra.validateRecruitOrder({ name: 'Mina Forja-Fina', role: 'Inventora' });
-    const okSoraAt2 = ra.validateRecruitOrder({ name: 'Sora Maré-Alta', role: 'Navegadora', combatant: false });
-
-    state.crew.push({ id: 'c3', name: 'Sora Maré-Alta', role: 'Navegadora', age: 20, combatant: false });
-    // Agora 3 primeiros concluídos -> #4 pode ser QUALQUER ordem (aleatório ANTES de Mina, ou Mina em #5!)
-    const okRandAt3 = ra.validateRecruitOrder({ name: 'Renji da Quilha Brava', role: 'Carpinteiro Naval', combatant: false });
-    const okCombat4 = ra.validateRecruitOrder({ name: 'Kuroda Lâmina', role: 'Especialista de Combate', combatant: true });
-    state.crew.push({ id: 'c4', name: 'Kuroda Lâmina', role: 'Especialista de Combate', age: 22, combatant: true });
-    // Agora já temos 4 combatentes (Capitão + Kaelen + Tavio + Kuroda) -> 5º combatente DEVE ser bloqueado!
-    const blockCombat5 = ra.validateRecruitOrder({ name: 'Dante Lutador', role: 'Especialista de Combate', combatant: true });
-    // Mas Mina (suporte/Inventora) entra livremente em #5!
-    const okMinaAt4 = ra.validateRecruitOrder({ name: 'Mina Forja-Fina', role: 'Inventora', combatant: false });
-
-    // Testa trava de idade em optionalCanonAllies (Mina 19a)
+    state.crew = [];
+    const noOrderKey = !('recruitOrder' in state.captainCanon) && !('maxCombatants' in state.captainCanon);
+    // Qualquer pessoa pode ser a primeira, inclusive um combatente qualquer
+    const firstAny = ra.validateRecruitOrder({ name: 'Breno Carpinteiro', role: 'Carpinteiro Naval', combatant: true });
+    const names = [];
+    let dup = null;
+    for (let i = 0; i < 11; i++) {
+      if (i === 5) dup = ra.validateRecruitOrder({ name: 'Lutador 0', combatant: true });
+      const name = 'Lutador ' + i;
+      const r = ra.validateRecruitOrder({ name, role: 'Especialista de Combate', combatant: true });
+      if (!r.ok) return { failedAt: i, code: r.code };
+      state.crew.push({ id: 'c' + i, name, role: 'Especialista de Combate', age: 20 + i, combatant: true });
+      names.push(name);
+    }
+    // 11 tripulantes + capitão = 12: ninguém mais entra
+    const over = ra.validateRecruitOrder({ name: 'Excedente', combatant: false });
+    // Trava de idade continua valendo para tripulantes
     enforceLockedAges();
-    state.captainCanon.optionalCanonAllies[0].age = 45;
+    state.crew[0].age = 70;
     enforceLockedAges();
-    const minaAgeAfter = state.captainCanon.optionalCanonAllies[0].age;
-
     return {
-      orderLen, hasMinaOptional,
-      blockTavioAt0: blockTavioAt0.ok,
-      blockMinaAt0: blockMinaAt0.ok,
-      blockRandAt0: blockRandAt0.ok,
-      okKaelenAt0: okKaelenAt0.ok,
-      blockSoraAt1: blockSoraAt1.ok,
-      okTavioAt1: okTavioAt1.ok,
-      blockMinaAt2: blockMinaAt2.ok,
-      okSoraAt2: okSoraAt2.ok,
-      okRandAt3: okRandAt3.ok && okRandAt3.mode === 'free-4-to-12',
-      okCombat4: okCombat4.ok,
-      blockCombat5: blockCombat5.ok,
-      blockCombat5Code: blockCombat5.code,
-      okMinaAt4: okMinaAt4.ok,
-      minaAgeAfter
+      noOrderKey,
+      firstAnyOk: firstAny.ok && firstAny.mode === 'free',
+      combatants: state.crew.filter(c => c.combatant).length,
+      dupCode: dup.code,
+      overOk: over.ok, overCode: over.code,
+      ageAfter: state.crew[0].age
     };
   })()`, ctx);
 
-  assert.equal(res.orderLen, 3, 'recruitOrder deve conter exatamente 3 membros travados');
-  assert.equal(res.hasMinaOptional, true, 'Mina Forja-Fina (19a) preservada em optionalCanonAllies sem ordem fixa');
-  assert.equal(res.blockTavioAt0, false);
-  assert.equal(res.blockMinaAt0, false);
-  assert.equal(res.blockRandAt0, false);
-  assert.equal(res.okKaelenAt0, true);
-  assert.equal(res.blockSoraAt1, false);
-  assert.equal(res.okTavioAt1, true);
-  assert.equal(res.blockMinaAt2, false);
-  assert.equal(res.okSoraAt2, true);
-  assert.equal(res.okRandAt3, true, 'Vaga #4 deve aceitar recrutamento aleatório/orgânico');
-  assert.equal(res.okCombat4, true, '4º combatente total permitido');
-  assert.equal(res.blockCombat5, false, '5º combatente bloqueado por maxCombatants=4');
-  assert.equal(res.blockCombat5Code, 'LOCK-MAX-COMBATANTS-4');
-  assert.equal(res.okMinaAt4, true, 'Mina entra livremente em #5 sem ordem fixa');
-  assert.equal(res.minaAgeAfter, 19, 'Idade canônica de Mina (19a) travada por enforceLockedAges');
+  assert.equal(res.failedAt, undefined, 'Nenhum recrutamento livre deve ser bloqueado: ' + res.code);
+  assert.equal(res.noOrderKey, true, 'captainCanon não guarda mais ordem fixa nem teto de combatentes');
+  assert.equal(res.firstAnyOk, true, 'Primeiro recruta pode ser qualquer pessoa');
+  assert.equal(res.combatants, 11, 'Sem teto de 4 combatentes: 11 tripulantes combatentes + capitão');
+  assert.equal(res.dupCode, 'LOCK-CREW-DUPLICATE');
+  assert.equal(res.overOk, false);
+  assert.equal(res.overCode, 'LOCK-CREW-12');
+  assert.equal(res.ageAfter, 20, 'Idade do tripulante travada por enforceLockedAges');
 });
 
-await test('B3-02: UVP_PROCEDURAL_ENGINE gera candidatos (Top-3 -> livre #4-#12), NPCs locais em Presença Viva, encontros (docked/sea), contratos e itens respeitando travas', () => {
+await test('B3-02: UVP_PROCEDURAL_ENGINE gera candidatos livres, NPCs locais em Presença Viva, encontros (docked/sea), contratos e itens respeitando travas', () => {
   const ctx = createBootedVm();
   const res = vm.runInContext(`(() => {
     const pe = window.UVP_PROCEDURAL_ENGINE;
-    // 1. Candidato com crew vazio -> devolve Kaelen (Top-3)
-    const c1 = pe.generateCrewCandidate({ salt: 'a1' });
-    // Completa Top-3 e gera candidato livre #4 + Mina
-    state.crew = [
-      { id: 'k1', name: 'Kaelen Vento-Cortado', role: 'Espadachim', age: 19, combatant: true },
-      { id: 't2', name: 'Tavio Mira-Certa', role: 'Atirador', age: 18, combatant: true },
-      { id: 's3', name: 'Sora Maré-Alta', role: 'Navegadora', age: 20, combatant: false }
-    ];
-    const c4Free = pe.generateCrewCandidate({ preferMina: false, salt: 'free4' });
+    state.crew = [];
+    const c1 = pe.generateCrewCandidate({ preferMina: false, salt: 'a1' });
     const c5Mina = pe.generateCrewCandidate({ preferMina: true, salt: 'mina5' });
 
-    // 2. NPC local -> registrado automaticamente em UVP_LOCATION_PRESENCE_ENGINE
     const npcRes = pe.generateLocalNpc({ subPlaceId: 'sub-porto', subPlaceName: 'Porto Principal', salt: 'n1' });
     const presAfterNpc = window.UVP_LOCATION_PRESENCE_ENGINE.getPresenceSnapshot({ subPlaceId: 'sub-porto', subPlaceName: 'Porto Principal' });
     const npcInPresence = presAfterNpc.presentInSubPlace.some(p => p.id === npcRes.npc.id);
 
-    // 3. Contrato contextual + item normal + fruta de leilão clandestino (>= 260M B$)
     const qstRes = pe.generateContract({ salt: 'q1' });
     const itemRes = pe.generateProceduralItem({ salt: 'i1' });
     const fruitRes = pe.generateProceduralItem({ allowBlackMarketFruit: true, salt: 'f1' });
     const hookRes = pe.generateIslandHook({ salt: 'h1' });
 
-    // 4. Modo mar aberto: bloqueia generateLocalNpc, gera encontro naval em UVP_LOCATION_PRESENCE_ENGINE
-    state.meta.mode = 'sea';
+    state.enginesV6.voyage.active = { toLocId: 'EB-003', toName: 'Outra ilha', daysRemaining: 2 };
     const npcAtSea = pe.generateLocalNpc({ salt: 'sea-block' });
     const seaEnc = pe.generateEncounter({ salt: 'sea-enc' });
     const presSea = window.UVP_LOCATION_PRESENCE_ENGINE.getPresenceSnapshot();
     const encInSeaPresence = presSea.seaEncounters.some(e => e.id === seaEnc.encounter.id);
-    state.meta.mode = 'docked';
+    state.enginesV6.voyage.active = null;
 
     const audit = pe.auditProceduralIntegrity();
     return {
-      c1Name: c1.candidate && c1.candidate.name,
-      c1Locked: Boolean(c1.candidate && c1.candidate.orderLocked),
-      c4FreeOk: Boolean(c4Free.ok && c4Free.candidate && c4Free.candidate.orderLocked === false && c4Free.candidate.popInspiration),
+      c1FreeOk: Boolean(c1.ok && c1.candidate && c1.candidate.orderLocked === false && c1.candidate.popInspiration && !/Kaelen|Tavio|Sora/i.test(c1.candidate.name)),
       c5MinaOk: Boolean(c5Mina.ok && c5Mina.candidate && /Mina Forja-Fina/i.test(c5Mina.candidate.name) && c5Mina.candidate.age === 19),
       npcInPresence,
       qstInQuests: state.quests.some(q => q.id === qstRes.contract.id),
@@ -241,9 +199,7 @@ await test('B3-02: UVP_PROCEDURAL_ENGINE gera candidatos (Top-3 -> livre #4-#12)
     };
   })()`, ctx);
 
-  assert.match(res.c1Name || '', /Kaelen/i);
-  assert.equal(res.c1Locked, true);
-  assert.equal(res.c4FreeOk, true);
+  assert.equal(res.c1FreeOk, true, 'Primeiro candidato é livre e procedural, sem nomes de ordem fixa');
   assert.equal(res.c5MinaOk, true);
   assert.equal(res.npcInPresence, true, 'NPC procedural local deve aparecer imediatamente em UVP_LOCATION_PRESENCE_ENGINE');
   assert.equal(res.qstInQuests, true, 'Contrato procedural deve entrar em state.quests');
@@ -262,7 +218,7 @@ await test('B3-03: Morte causal (ACTOR_DIED) purga NPC procedural e integração
     const npcRes = pe.generateLocalNpc({ salt: 'kill-me' });
     const npcId = npcRes.npc.id;
     window.UVP_CAUSALITY_ENGINE.executeNpcDeath({ npcId, killerId: 'PLAYER', causeText: 'Duelo procedural', worldDay: 1 });
-    const stillInProc = (state.proceduralWorld.localNpcs || []).some(n => n.id === npcId);
+    const deadRec = state.npcs.find(n => n.id === npcId); const stillInProc = Boolean(deadRec && deadRec.alive !== false);
     const stillInPresence = window.UVP_LOCATION_PRESENCE_ENGINE.getPresenceSnapshot().presentOnIsland.some(p => p.id === npcId);
     const narr = window.UVP_NARRATIVE_ENGINE.buildLiveNarrativeContext();
     const health = window.UVP_WORLD_CODEX.getSystemHealthReport();
@@ -270,13 +226,13 @@ await test('B3-03: Morte causal (ACTOR_DIED) purga NPC procedural e integração
       stillInProc,
       stillInPresence,
       auditOk: pe.auditProceduralIntegrity().ok,
-      narrHasProc: Boolean(narr.proceduralContext && narr.proceduralContext.recruitPhase === 'locked-top3' && narr.proceduralContext.nextRequiredTop3),
+      narrHasProc: Boolean(narr.proceduralContext && ['free','full'].includes(narr.proceduralContext.recruitPhase) && narr.proceduralContext.nextRequiredTop3 === null),
       coreCount: health.engines.length,
       extHasProc: (health.extendedEngines || []).some(e => e.name === 'UVP_PROCEDURAL_ENGINE')
     };
   })()`, ctx);
 
-  assert.equal(res.stillInProc, false, 'ACTOR_DIED deve purgar NPC procedural do pool');
+  assert.equal(res.stillInProc, false, 'ACTOR_DIED marca o NPC procedural como morto em state.npcs');
   assert.equal(res.stillInPresence, false, 'ACTOR_DIED deve purgar NPC procedural da presença física');
   assert.equal(res.auditOk, true);
   assert.equal(res.narrHasProc, true, 'Narrativa recebe proceduralContext ao vivo');
@@ -287,20 +243,6 @@ await test('B3-03: Morte causal (ACTOR_DIED) purga NPC procedural e integração
 // =========================================================================
 // TESTE CHROMIUM REAL
 // =========================================================================
-function findChrome() {
-  const candidates = [
-    '/ms-playwright/chrome-headless-shell-linux64/chrome-headless-shell',
-    '/usr/bin/chromium',
-    '/usr/bin/chromium-browser',
-    '/usr/bin/google-chrome'
-  ];
-  for (const c of candidates) { if (fs.existsSync(c)) return c; }
-  try {
-    const out = execFileSync('bash', ['-lc', 'which chromium chromium-browser google-chrome 2>/dev/null | head -n1'], { encoding: 'utf8' }).trim();
-    if (out) return out;
-  } catch (e) { /* ignore */ }
-  return null;
-}
 
 async function httpJson(url) {
   return new Promise((resolve, reject) => {
@@ -345,7 +287,7 @@ class CdpClient {
   close() { try { this.ws.close(); } catch (e) { /* ignore */ } }
 }
 
-await test('B3-04: [Chromium Real] Explorar ponto procedural na aba Local + Mesa Mestre gera entidades reais + Missões/Tripulação refletem Top-3 e #4–#12 livre sem erros JS', async () => {
+await test('B3-04: [Chromium Real] Explorar ponto procedural na aba Local + Mesa Mestre gera entidades reais + Missões/Tripulação mostram recrutamento livre pela narração sem erros JS', async () => {
   const chrome = findChrome();
   assert.ok(chrome, 'Chromium precisa estar disponível');
   const port = 9455 + Math.floor(Math.random() * 100);
@@ -383,15 +325,15 @@ await test('B3-04: [Chromium Real] Explorar ponto procedural na aba Local + Mesa
       if (btnExplore) btnExplore.click();
       const afterCount = window.UVP_LOCATION_PRESENCE_ENGINE.getPresenceSnapshot().presentOnIsland.length;
 
-      // 2. Aba Missões -> verifica card 4º-12º Ordem Livre
+      // 2. Aba Missões -> card de recrutamento pela narração, sem ordem fixa
       jumpToTab('missoes');
       const missoesText = document.getElementById('tab-missoes')?.textContent || '';
-      const missoesShowsFree4 = /4º–12º Ordem Livre|Vagas #4–#12/i.test(missoesText);
+      const missoesShowsFree4 = /Recrutamento pela narração/i.test(missoesText) && !/Kaelen|Ordem Livre/i.test(missoesText);
 
-      // 3. Aba Tripulação -> verifica aviso Top 3 travados + #4-#12 livres
+      // 3. Aba Tripulação -> teto de 12 e nenhum nome ou ordem fixa
       jumpToTab('tripulacao');
       const tripText = document.getElementById('tab-tripulacao')?.textContent || '';
-      const tripShowsTop3AndFree = /Ordem travada somente nos 3 primeiros/i.test(tripText) && /#4–#12/i.test(tripText);
+      const tripShowsTop3AndFree = /[/][^0-9a-zA-Z]{0,12}12/.test(tripText) && !/Kaelen|Lavender|Fantasma das Chamas|Ordem travada/i.test(tripText);
 
       // 4. Mesa Mestre -> gera candidato + contrato pelos botões reais
       jumpToTab('mesa');
@@ -414,8 +356,8 @@ await test('B3-04: [Chromium Real] Explorar ponto procedural na aba Local + Mesa
     })()`);
 
     assert.ok(check.afterCount >= check.beforeCount + 1, 'Botão Explorar ponto (Procedural) deve adicionar NPC físico na ilha');
-    assert.equal(check.missoesShowsFree4, true, 'Aba Missões deve destacar vagas #4–#12 livres');
-    assert.equal(check.tripShowsTop3AndFree, true, 'Aba Tripulação deve exibir trava somente nos 3 primeiros');
+    assert.equal(check.missoesShowsFree4, true, 'Aba Missões deve mostrar recrutamento pela narração');
+    assert.equal(check.tripShowsTop3AndFree, true, 'Aba Tripulação deve mostrar o teto de 12 sem nomes ou ordem fixa');
     assert.equal(check.mesaShowsProc, true, 'Mesa Mestre exibe painel ao vivo do Motor Procedural');
     assert.ok(check.generatedTotal >= 3, 'Gerações reais registradas no Motor Procedural: ' + check.generatedTotal);
     assert.equal(check.overflowDesktop, false, 'Zero overflow horizontal em Desktop');
@@ -426,5 +368,5 @@ await test('B3-04: [Chromium Real] Explorar ponto procedural na aba Local + Mesa
   }
 });
 
-console.log(`\n=== EVOLUÇÃO BLOCO 3 (TRAVA TOP-3 + MOTOR PROCEDURAL): ${passed}/${passed + failed} PASSARAM ===`);
+console.log(`\n=== EVOLUÇÃO BLOCO 3 (RECRUTAMENTO LIVRE + MOTOR PROCEDURAL): ${passed}/${passed + failed} PASSARAM ===`);
 if (failed > 0) process.exit(1);

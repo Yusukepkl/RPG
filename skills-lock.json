@@ -21,6 +21,13 @@
       "source": "gamedev-skills/awesome-gamedev-agent-skills",
       "sourceType": "github"
     },
+    "brainstorming": {
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "computedHash": "4629ff83020929b4b2d17fe119a97f68146dc4b183f1c25294c6ed6282dd5789",
+      "skillPath": "skills/brainstorming/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "github"
+    },
     "camera-systems": {
       "commit": "47ad654288b1dfa9056d8109af64e0e337e9e4d9",
       "computedHash": "8e251db4188a58d83ac25712bd1ef84193563835c7728096f8d91b8dd00f2817",
@@ -33,6 +40,13 @@
       "computedHash": "736cee13df6815c77e8792029789967531e9f82e5ddea6c8c6cd59e53dcd1977",
       "skillPath": "skills/genres/card-game/SKILL.md",
       "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "codixel": {
+      "commit": "604a9dcbcc4e386bc48188b5f7f49099f5d04db7",
+      "computedHash": "988484411f436552b5e08d09ea183279164a88042aa99f7c58b48501517aa591",
+      "skillPath": "SKILL.md",
+      "source": "mankidev/codixel",
       "sourceType": "github"
     },
     "create-game-assets": {
@@ -49,6 +63,13 @@
       "source": "gamedev-skills/awesome-gamedev-agent-skills",
       "sourceType": "github"
     },
+    "diagnosing-superpowers": {
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "computedHash": "4a94f65ff15b1cce6815102917a0b15b545e98fc0e7ada7b73b1ef3d2ac9dc00",
+      "skillPath": "skills/diagnosing-superpowers/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "github"
+    },
     "dialogue-systems": {
       "commit": "47ad654288b1dfa9056d8109af64e0e337e9e4d9",
       "computedHash": "00f31a16985f8952a3d7b5008f4244a30ec420c81e5dc8aa3701529d235ab045",
@@ -56,11 +77,32 @@
       "source": "gamedev-skills/awesome-gamedev-agent-skills",
       "sourceType": "github"
     },
+    "dispatching-parallel-agents": {
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "computedHash": "d799e464fdfb0edc80b3b7ad7cce03e64ee07fc5db231c988688a81438503659",
+      "skillPath": "skills/dispatching-parallel-agents/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "github"
+    },
     "ebitengine-game": {
       "commit": "47ad654288b1dfa9056d8109af64e0e337e9e4d9",
       "computedHash": "c6698622c31a9358dea4217a1aa22ac2f43ffb04c373f1f8c16193c7a5384293",
       "skillPath": "skills/ebitengine/ebitengine-game/SKILL.md",
       "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "executing-plans": {
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "computedHash": "a8d6b5dbf885539b1892eebb2a7d80cc69b923cbc8c8f7c3c4ccaab59a179df9",
+      "skillPath": "skills/executing-plans/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "github"
+    },
+    "finishing-a-development-branch": {
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "computedHash": "00bdeb50326a4075f05891b90a24b057beffcb720dbfad59ad245a55ec58010b",
+      "skillPath": "skills/finishing-a-development-branch/SKILL.md",
+      "source": "obra/superpowers",
       "sourceType": "github"
     },
     "fps-shooter": {
@@ -75,6 +117,13 @@
       "computedHash": "f8e19076e9f79447fc94b553c656d15e8461e21d896e7d22b53c45a18c6e6bc6",
       "skillPath": "skills/disciplines/game-ai/SKILL.md",
       "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "game-assets-enhancement": {
+      "commit": "07cdd4ac17f7fa1a4bcfbeb38f145e3fb9965a6a",
+      "computedHash": "0532304740315573ca15c5d7e51492c92d92a599e7e64da762419bfb8461285c",
+      "skillPath": "SKILL.md",
+      "source": "adamlyttleapps/claude-skill-game-assets-enhancer",
       "sourceType": "github"
     },
     "game-docs": {
@@ -99,8 +148,8 @@
       "sourceType": "github"
     },
     "game-loop": {
-      "commit": "47ad654288b1dfa9056d8109af64e0e337e9e4d9",
-      "computedHash": "7a925dcacd4fa262ff0a9fb061cdc66a6ac355f1f8df6e7984e50fa82f7a5f05",
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "computedHash": "531ba20223af67043fd1f603e1c0f529923b722581dce9484522c004a6f40340",
       "skillPath": "skills/workflows/game-loop/SKILL.md",
       "source": "gamedev-skills/awesome-gamedev-agent-skills",
       "sourceType": "github"
@@ -329,6 +378,20 @@
       "source": "gamedev-skills/awesome-gamedev-agent-skills",
       "sourceType": "github"
     },
+    "receiving-code-review": {
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "computedHash": "528d336858d6f7d22cfcb887a249409ce682cb7d37a939cb15a82f2576a35876",
+      "skillPath": "skills/receiving-code-review/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "github"
+    },
+    "requesting-code-review": {
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "computedHash": "06427b61d50100719795e9376c9f001a2b7fc94ad6cf1053c89ea1b73c231790",
+      "skillPath": "skills/requesting-code-review/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "github"
+    },
     "roblox-characters": {
       "commit": "47ad654288b1dfa9056d8109af64e0e337e9e4d9",
       "computedHash": "aa547e3cbeaea5b8e8cf77caeb816cd6e49acdc73133314457660ea44314c115",
@@ -420,6 +483,83 @@
       "source": "gamedev-skills/awesome-gamedev-agent-skills",
       "sourceType": "github"
     },
+    "skill-creator": {
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "computedHash": "2d7f889e6ae93c6c27d699856942c336b5b8644537496987d5571043d059b1dc",
+      "skillPath": "skills/skill-creator/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github"
+    },
+    "sprite-stacking": {
+      "commit": "d375859b6950fd9b33c91dbf69a991bbf1e4a784",
+      "computedHash": "1138a0cdeb44b30162fd5e27aadf738d7f38139ec5847c59093642e3b07ad243",
+      "skillPath": "skills/sprite-stacking/SKILL.md",
+      "source": "danielwh2/ply2d",
+      "sourceType": "github"
+    },
+    "spritecook-animate-assets": {
+      "commit": "73e630132eb24507b2a8e1973c2521f9dd36d8c5",
+      "computedHash": "ddc0e5a545e7ff71c7ea17c3c3e26006a2376124968dde3c94af7e696b4b3b79",
+      "skillPath": "skills/spritecook-animate-assets/SKILL.md",
+      "source": "spritecook/skills",
+      "sourceType": "github"
+    },
+    "spritecook-build-ui-kits": {
+      "commit": "73e630132eb24507b2a8e1973c2521f9dd36d8c5",
+      "computedHash": "b547f14562df6df7599e5c9df14371ac411afc609b5b7b18b555daa3b87e322c",
+      "skillPath": "skills/spritecook-build-ui-kits/SKILL.md",
+      "source": "spritecook/skills",
+      "sourceType": "github"
+    },
+    "spritecook-generate-sprites": {
+      "commit": "73e630132eb24507b2a8e1973c2521f9dd36d8c5",
+      "computedHash": "a9ebb25e96e074acf62ad0d42a9de8cea19c890202e9101185f8ad9747ff4909",
+      "skillPath": "skills/spritecook-generate-sprites/SKILL.md",
+      "source": "spritecook/skills",
+      "sourceType": "github"
+    },
+    "spritecook-generate-tilesets": {
+      "commit": "73e630132eb24507b2a8e1973c2521f9dd36d8c5",
+      "computedHash": "363f2a719c4a8844ca475f0a5b2a355e9d3936812ad34cdca3c1e6ce37b61a8f",
+      "skillPath": "skills/spritecook-generate-tilesets/SKILL.md",
+      "source": "spritecook/skills",
+      "sourceType": "github"
+    },
+    "spritecook-polish-sprites": {
+      "commit": "73e630132eb24507b2a8e1973c2521f9dd36d8c5",
+      "computedHash": "9a64f40ffa0b202420a4113d3dd5d2a1470c1f3dc411c83695f4b21d45cf4da1",
+      "skillPath": "skills/spritecook-polish-sprites/SKILL.md",
+      "source": "spritecook/skills",
+      "sourceType": "github"
+    },
+    "spritecook-upload-assets": {
+      "commit": "73e630132eb24507b2a8e1973c2521f9dd36d8c5",
+      "computedHash": "73f714f4a7a7c7a5baac15d5fe6272449b7d8bb45675f20a1e6d308b9b55b882",
+      "skillPath": "skills/spritecook-upload-assets/SKILL.md",
+      "source": "spritecook/skills",
+      "sourceType": "github"
+    },
+    "spritecook-use-dual-grid-tilesets": {
+      "commit": "73e630132eb24507b2a8e1973c2521f9dd36d8c5",
+      "computedHash": "89f0af5e33f452d6a4a0e7f93246e0666638e55cb48893e465fdc5e13ef2cf65",
+      "skillPath": "skills/spritecook-use-dual-grid-tilesets/SKILL.md",
+      "source": "spritecook/skills",
+      "sourceType": "github"
+    },
+    "spritecook-use-presets": {
+      "commit": "73e630132eb24507b2a8e1973c2521f9dd36d8c5",
+      "computedHash": "ab35c3547494a6abd6d965c4f5a8cf5610ff14ba20eddbca4c6217dfa0004c47",
+      "skillPath": "skills/spritecook-use-presets/SKILL.md",
+      "source": "spritecook/skills",
+      "sourceType": "github"
+    },
+    "spritecook-workflow-essentials": {
+      "commit": "73e630132eb24507b2a8e1973c2521f9dd36d8c5",
+      "computedHash": "23b68eeedbf8e163b3f4223ddcd964c3bb2e1368179fb96e84beba5bfcf98755",
+      "skillPath": "skills/spritecook-workflow-essentials/SKILL.md",
+      "source": "spritecook/skills",
+      "sourceType": "github"
+    },
     "steam-publish": {
       "commit": "47ad654288b1dfa9056d8109af64e0e337e9e4d9",
       "computedHash": "09eba3f3b5f9f50f811519fae604afee917b639f76588ce4950213bb9957046d",
@@ -427,11 +567,32 @@
       "source": "gamedev-skills/awesome-gamedev-agent-skills",
       "sourceType": "github"
     },
+    "subagent-driven-development": {
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "computedHash": "a0ffb1420e28c615ca447f4c8c74f27da5b8668d725d3e27a83dcadcb8d7aa72",
+      "skillPath": "skills/subagent-driven-development/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "github"
+    },
     "survival-crafting": {
       "commit": "47ad654288b1dfa9056d8109af64e0e337e9e4d9",
       "computedHash": "92be358e06dd4cf07b26394147a5a84b391ab18a9011da5c2f2af90bd6915588",
       "skillPath": "skills/genres/survival-crafting/SKILL.md",
       "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "systematic-debugging": {
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "computedHash": "14693affd1af7c3c480d49856f25f3315dd19c418d9ec554da4890f533825153",
+      "skillPath": "skills/systematic-debugging/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "github"
+    },
+    "test-driven-development": {
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "computedHash": "2782702b2cf69ace085ed30d067b6f8bfd2d777ad51770fc5bdae9cb5c1b5c04",
+      "skillPath": "skills/test-driven-development/SKILL.md",
+      "source": "obra/superpowers",
       "sourceType": "github"
     },
     "threejs-gltf-loading": {
@@ -567,6 +728,27 @@
       "source": "gamedev-skills/awesome-gamedev-agent-skills",
       "sourceType": "github"
     },
+    "using-git-worktrees": {
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "computedHash": "1aea61c0f08ae7f0453b95396c792cd2a78c852bc0047b86dc7d343a381e6679",
+      "skillPath": "skills/using-git-worktrees/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "github"
+    },
+    "using-superpowers": {
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "computedHash": "cf497421f1f453fe906ddaf2191ac3bd5c8c9400a8e25c4f82bfabde1127523c",
+      "skillPath": "skills/using-superpowers/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "github"
+    },
+    "verification-before-completion": {
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "computedHash": "09b0e3a4689c1c38a3b8fc6ef57a1d4165aa33c0013d546dbde9dd348941a319",
+      "skillPath": "skills/verification-before-completion/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "github"
+    },
     "visual-novel": {
       "commit": "47ad654288b1dfa9056d8109af64e0e337e9e4d9",
       "computedHash": "9018900cb40b42f0bfcc20a463c1e872526c218f68170706034826ea80fb0720",
@@ -579,6 +761,20 @@
       "computedHash": "5538c61501a1f7c37665d9290601d1ba98bdb4c40efe7b4392e586624a9f0e60",
       "skillPath": "skills/web-engines/web-game-playtest/SKILL.md",
       "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github"
+    },
+    "writing-plans": {
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "computedHash": "58676190e2cbcc46fcf09e3046b68bbc9d0ef2d8efad9401ee889005a39384d3",
+      "skillPath": "skills/writing-plans/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "github"
+    },
+    "writing-skills": {
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "computedHash": "0b3c39bc6c169f920c6032b7ff65149f08e8c3bb645d2601c5e5c7cfceba94a2",
+      "skillPath": "skills/writing-skills/SKILL.md",
+      "source": "obra/superpowers",
       "sourceType": "github"
     }
   },

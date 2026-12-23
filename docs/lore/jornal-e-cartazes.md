@@ -182,10 +182,8 @@ Duas escalas decidem **onde** a notícia aparece e **com que tamanho**:
 - **Peso do evento:** o rank E a SSS de quem participou (o maior entre os
   envolvidos), o mesmo rank de NPCs, itens e técnicas.
 
-> **Conflito a resolver na auditoria:** `UVP_PROG.bountyPhases`
-> (`03-rules-authority.js`) tem outra escala (Desconhecido, Rumor, Procurado Local,
-> Ameaça Regional, Lenda) com cortes diferentes. Este documento usa
-> `getCrewPhaseByBounty`, que é a que o documento dos arcos cita. Fica uma escala só.
+> **Resolvido no Pacote V (etapa 4):** `UVP_PROG.bountyPhases` e `classifyBountyPhase`
+> (`03-rules-authority.js`) agora leem `getCrewPhaseByBounty`. Fica uma escala só.
 
 ### 5.1 Posição na página
 

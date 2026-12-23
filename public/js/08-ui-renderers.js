@@ -23,7 +23,7 @@ function preserveFocusRefresh(selector, fn) {
 
 
 function updateHeader() {
-  document.getElementById('hdr-crew').textContent = state.meta.crewName || 'Sem tripulação';
+  document.getElementById('hdr-crew').textContent = state.meta.crewName || ((state.crew || []).length ? 'Bando sem nome' : 'Sem tripulação');
   document.getElementById('hdr-chapter').textContent = state.started ? `Cap. ${state.meta.chapter} · Cena ${state.meta.sceneNumber}` : 'Campanha do 0 · Cena 0';
   document.getElementById('hdr-day').textContent = state.worldDay;
   if (typeof window !== 'undefined') {
@@ -36,28 +36,140 @@ function updateHeader() {
 // TAB RENDERERS
 // =========================================================================
 
+/** Rascunho da criação de personagem (só tela; vira estado do jogo ao começar a campanha). */
+function newCreationDraft() {
+  const r = (typeof CREATION_RULES !== 'undefined') ? CREATION_RULES : { ageDefault: 18 };
+  return { name: '', age: r.ageDefault, description: '', classId: '', subclass: '', mode: 'fruta_e_afinidade', affinityId: '', fruit: '', draw: null };
+}
+let uvpCreationDraft = newCreationDraft();
+
+/**
+ * Cartão do arco 1 na aba Jogar: os marcos (resultado fixo), quem é o antagonista, como está a
+ * relação com o bando rival, a hora e a maré. Só leitura (UVP_ARC1.status).
+ */
+function renderArc1Card() {
+  const A = (typeof window !== 'undefined') ? window.UVP_ARC1 : null;
+  const st = A ? A.status() : null;
+  if (!st) return '';
+  const tideLabel = { cheia: 'Maré cheia', vazante: 'Maré vazando', baixa: 'Maré baixa', enchente: 'Maré enchendo' }[st.tide.state] || 'Maré';
+  const nextFull = st.tide.full ? 'boa para zarpar' : ('cheia no dia ' + st.tide.nextFull.day + ' às ' + (window.UVP_CLOCK ? window.UVP_CLOCK.formatMinute(st.tide.nextFull.minute) : ''));
+  const rivalLabel = st.rival ? ({ rival: 'bando rival', aliada: 'bando aliado', inimiga: 'inimigo declarado' }[st.rival.estado] || 'bando rival') : '';
+  const done = st.milestones.filter(m => m.done).length;
+  return `
+    <div id="uvp-arc1-card" class="card p-3 space-y-2 text-xs border-emerald-500/30">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <span class="font-display text-xs font-bold uppercase tracking-wider text-emerald-200">${st.status === 'concluido' ? 'Arco 1 concluído' : 'Arco 1 · o começo'} <span class="text-slate-400 font-normal normal-case">(${done}/${st.milestones.length})</span></span>
+        <span class="pill bg-sky-500/15 text-sky-200 border-sky-400/35">Dia ${esc(String(st.day))} · ${esc(st.hour)} · ${esc(tideLabel)}, ${esc(nextFull)}</span>
+      </div>
+      <ul class="grid sm:grid-cols-2 gap-x-4 gap-y-1">
+        ${st.milestones.map(m => `<li class="${m.done ? 'text-emerald-200' : 'text-slate-400'}">${m.done ? '✓' : '○'} ${esc(m.label)}${m.done && m.text ? ` <span class="text-slate-500">· ${esc(m.text)}</span>` : ''}</li>`).join('')}
+      </ul>
+      <div class="flex flex-wrap gap-x-4 gap-y-1 border-t border-slate-800/80 pt-1.5 text-[11px]">
+        ${st.antagonist ? `<span><strong class="text-rose-300">Quem manda no cais:</strong> ${esc(st.antagonist.name)}${st.antagonist.beaten ? ' (vencido)' : ''}</span>` : '<span class="text-slate-500">Ninguém mostrou a cara ainda no cais.</span>'}
+        ${st.rival && st.rival.met ? `<span><strong class="text-amber-300">${esc(st.rival.name)}:</strong> ${esc(rivalLabel)}</span>` : '<span class="text-slate-500">O bando rival ainda não apareceu.</span>'}
+      </div>
+    </div>`;
+}
+
+/**
+ * Cartão dos arcos 2 a 5 na aba Jogar: a pergunta do arco, o rumo, o serviço em aberto, quem está
+ * preso e, depois da catástrofe, os marcos, a alcunha e os três cartazes. Só leitura (UVP_ARCS.status).
+ */
+function renderArcsCard() {
+  const A = (typeof window !== 'undefined') ? window.UVP_ARCS : null;
+  const st = A ? A.status() : null;
+  if (!st || !st.current) return '';
+  const num = { arc2: '2', arc3: '3', arc4: '4', arc5: '5' }[st.current] || '';
+  const ended = st.arcs.some(a => a.id === 'arc5' && a.status === 'concluido');
+  const alarm = st.phase === 'crise' || st.phase === 'fuga';
+  const phaseLabel = { chegada: 'Algo está calmo demais', escalada: 'Sinais estranhos', crise: 'A ilha está caindo', fuga: 'O bando é caçado', eco: 'O jornal ainda não parou' }[st.phase] || '';
+  const contractLabel = { oferecido: 'proposta na mesa', aceito: 'a caminho', entregue: 'entregue', recusado: 'recusado' };
+  const done = st.milestones.filter(m => m.done).length;
+  const facts = [];
+  if (st.contract) facts.push(`<span><strong class="text-amber-300">Serviço:</strong> ${esc(st.contract.title)} (${esc(contractLabel[st.contract.status] || st.contract.status)}${st.contract.status === 'aceito' ? ', entrega em ' + esc(st.contract.toName) : ''})</span>`);
+  if (st.captured && st.captured.status === 'preso') facts.push(`<span><strong class="text-rose-300">Preso:</strong> ${esc(st.captured.name)}, em ${esc(st.captured.place)}</span>`);
+  if (st.truth.done) facts.push('<span><strong class="text-emerald-300">A verdade:</strong> provada pelo bando</span>');
+  else if (st.truth.mysteryId && !alarm) facts.push(`<span><strong class="text-sky-300">A verdade:</strong> ${esc(String(st.truth.clues))} de ${esc(String(st.truth.needed))} pistas</span>`);
+  return `
+    <div id="uvp-arcs-card" class="card p-3 space-y-2 text-xs ${alarm ? 'border-rose-500/50' : 'border-emerald-500/30'}">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <span class="font-display text-xs font-bold uppercase tracking-wider ${alarm ? 'text-rose-200' : 'text-emerald-200'}">Arco ${num} · ${esc(st.name)}${ended ? ' <span class="text-slate-300 font-normal normal-case">(concluído)</span>' : ''}</span>
+        ${phaseLabel ? `<span class="pill ${alarm ? 'bg-rose-500/20 text-rose-100 border-rose-400/45' : 'bg-amber-500/15 text-amber-200 border-amber-400/35'}">${alarm ? '⚠ ' : ''}${esc(phaseLabel)}</span>` : ''}
+      </div>
+      ${st.question ? `<p class="text-slate-200 italic">${esc(st.question)}</p>` : ''}
+      ${st.objective && !ended ? `<p class="text-slate-300"><strong class="text-slate-100">Rumo:</strong> ${esc(st.objective)}</p>` : ''}
+      ${st.nickname ? `<p class="text-sm font-display text-amber-200 break-words">“${esc(st.nickname)}”</p>` : ''}
+      ${st.supernovas.length ? `<ul class="grid sm:grid-cols-3 gap-1.5">${st.supernovas.map(s => `<li class="p-1.5 rounded bg-slate-950/75 border border-slate-800/80"><strong class="text-amber-100">${esc(s.name)}</strong><div class="text-[11px] text-slate-300">${esc(s.role)}</div><div class="text-amber-300 tabular-nums">${fmtBerries(s.bounty)}</div></li>`).join('')}</ul>` : ''}
+      ${st.milestones.length ? `<details ${alarm ? 'open' : ''}><summary class="cursor-pointer text-slate-300">Marcos do arco (${done}/${st.milestones.length})</summary><ul class="grid sm:grid-cols-2 gap-x-4 gap-y-1 pt-1">${st.milestones.map(m => `<li class="${m.done ? 'text-emerald-200' : 'text-slate-400'}">${m.done ? '✓' : '○'} ${esc(m.label)}${m.done && m.text ? ` <span class="text-slate-400">· ${esc(m.text)}</span>` : ''}</li>`).join('')}</ul></details>` : ''}
+      ${facts.length ? `<div class="flex flex-wrap gap-x-4 gap-y-1 border-t border-slate-800/80 pt-1.5 text-[11px] text-slate-200">${facts.join('')}</div>` : ''}
+    </div>`;
+}
+
+/** Um bando da Pior Geração: navio, mar, lema e os nomes com cartaz. */
+function worstGenerationCrewHtml(sc, mine) {
+  return `
+    <div class="dossier-card p-3 space-y-1.5 ${mine ? 'border-amber-400/60 md:col-span-2' : ''}">
+      <div class="flex items-start justify-between gap-2">
+        <div class="min-w-0">
+          <strong class="text-amber-100 text-sm">${esc(sc.name)}</strong>${mine ? ' <span class="pill !py-0 !px-1.5 !text-[10px] bg-amber-500/20 text-amber-100">seu bando</span>' : ''}
+          <div class="text-[11px] text-slate-300">${esc(sc.sea)} · Navio: ${esc(sc.ship)} · ${sc.hasFruit ? 'Possui Akuma no Mi' : 'Sem Akuma no Mi'}</div>
+        </div>
+        <span class="pill !py-0 !px-1.5 !text-[10px] bg-violet-500/20 text-violet-200 tabular-nums shrink-0">${sc.supernovas.length} ${sc.supernovas.length === 1 ? 'nome' : 'nomes'}${mine ? '' : ' · ' + sc.progressPct + '%'}</span>
+      </div>
+      ${mine ? '' : `<div class="h-1.5 rounded-full bg-slate-950 overflow-hidden"><div class="h-full bg-gradient-to-r from-violet-400 to-amber-400" style="width:${sc.progressPct}%"></div></div>`}
+      <p class="text-[11px] text-slate-300 leading-snug"><em>"${esc(sc.motto)}"</em> ${esc(sc.background)}</p>
+      <div class="space-y-1 pt-1">
+        ${sc.supernovas.map(sn => `<div class="p-1.5 rounded bg-slate-950/75 border border-slate-800/80 flex justify-between gap-2 text-[11px]"><span><strong class="text-emerald-200">${esc(sn.name)}</strong> (${sn.age}a) · ${esc(sn.role)}${sn.style && sn.style !== sn.role ? ' · ' + esc(sn.style) : ''}</span><span class="text-amber-300 shrink-0 tabular-nums">${fmtBerries(sn.bounty)}</span></div>`).join('')}
+      </div>
+    </div>`;
+}
+
+/** A Pior Geração: o bando do capitão (quando entra), os bandos jovens e os nomes já famosos no mundo. */
+function renderWorstGenerationCard() {
+  const wg = window.UVP_ARCS.worstGeneration();
+  const total = wg.crews.length + (wg.player ? 1 : 0);
+  return `
+    <div id="uvp-worst-generation" class="card p-4 space-y-3 border-amber-500/40">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div class="min-w-0">
+          <h3 class="font-display text-base font-bold text-amber-200">A Pior Geração</h3>
+          <p class="text-[11px] text-slate-300">${wg.player ? 'O Governo pôs três nomes do seu bando nesta lista.' : 'Ninguém começa aqui. Um bando entra pelo que faz contra o Governo Mundial.'}</p>
+        </div>
+        <span class="pill bg-amber-500/20 text-amber-200">${total} tripulações</span>
+      </div>
+      ${wg.canon.length ? `<p class="text-[11px] text-slate-300"><strong class="text-slate-100">Também na lista:</strong> ${wg.canon.map(n => esc(n.name)).join(', ')}</p>` : ''}
+      <div class="grid md:grid-cols-2 gap-2.5 text-xs max-h-[420px] overflow-y-auto scroll-thin pr-1">
+        ${wg.player ? worstGenerationCrewHtml(wg.player, true) : ''}
+        ${wg.crews.map(sc => worstGenerationCrewHtml(sc, false)).join('')}
+      </div>
+    </div>`;
+}
+
 function renderJogar() {
   const el = document.getElementById('tab-jogar');
   if (typeof window !== 'undefined') {
     if (window.UVP_MEGA_UPGRADE && typeof window.UVP_MEGA_UPGRADE.ensureMegaState === 'function') window.UVP_MEGA_UPGRADE.ensureMegaState();
-    if (window.UVP_CAUSAL_BUS && typeof window.UVP_CAUSAL_BUS.ensureV3State === 'function') window.UVP_CAUSAL_BUS.ensureV3State();
+    if (window.UVP_WORLD_STEP_V3 && typeof window.UVP_WORLD_STEP_V3.ensureV3State === 'function') window.UVP_WORLD_STEP_V3.ensureV3State();
     if (state.started && state.currentScene) {
       if (window.UVP_MEGA_UPGRADE && typeof window.UVP_MEGA_UPGRADE.enrichCurrentScene === 'function') window.UVP_MEGA_UPGRADE.enrichCurrentScene();
       if (window.UVP_MEGA_UPGRADE_V2 && typeof window.UVP_MEGA_UPGRADE_V2.enrichSceneDeepV2 === 'function') window.UVP_MEGA_UPGRADE_V2.enrichSceneDeepV2();
       if (window.UVP_NARRATOR_V3 && typeof window.UVP_NARRATOR_V3.enrichSceneV3 === 'function') window.UVP_NARRATOR_V3.enrichSceneV3();
     }
   }
-  const STARTER_FRUITS = getStarterMythicTrio();
-  const AFFINITIES = [
-    { id: 'Haki', note: 'Em quase morte/momentos críticos, ainda no East Blue, libera Haki do Rei fraco sem perceber.' },
-    { id: 'Chakra', note: 'Afinidade com controle energético e técnicas corporais estilo Shinobi.' },
-    { id: 'Ki', note: 'Leitura corporal de intenção, impacto físico e foco em combate próximo.' },
-    { id: 'Energia Amaldiçoada', note: 'Afinidade rara com maldições e reforço físico estilo Jujutsu.' },
-    { id: 'Magia / Grimório', note: 'Afinidade arcana para encantamento de punhos e apoio em combate.' },
-    { id: 'Fator Mutante', note: 'Desenvolvimento biológico único ligado à resistência e reflexos.' }
-  ];
-
   if (!state.started) {
+    const CC = window.UVP_CHARACTER_CREATION;
+    const rules = CC.rules();
+    if (!uvpCreationDraft.draw) uvpCreationDraft.draw = CC.drawFruitOptions();
+    const draft = uvpCreationDraft;
+    const affinities = CC.listAffinities();
+    if (!draft.affinityId) draft.affinityId = affinities[0] ? affinities[0].id : 'haki';
+    const classes = CC.listClasses();
+    if (!draft.classId) draft.classId = classes[0] ? classes[0].id : '';
+    const pickedClass = classes.find(c => c.id === draft.classId) || null;
+    if (pickedClass && draft.subclass && !pickedClass.subclasses.includes(draft.subclass)) draft.subclass = '';
+    if (pickedClass && pickedClass.subclassRequired && !draft.subclass) draft.subclass = pickedClass.subclasses[0];
+    const withFruit = rules.powerModes[draft.mode] && rules.powerModes[draft.mode].fruit;
+    if (withFruit && !draft.fruit) draft.fruit = draft.draw.Paramecia && draft.draw.Paramecia[0] ? draft.draw.Paramecia[0].value : '';
     const worldBg = (window.UVP_BACKGROUND_ENGINE && typeof window.UVP_BACKGROUND_ENGINE.getWorldOverviewBackground === 'function')
       ? window.UVP_BACKGROUND_ENGINE.getWorldOverviewBackground({ forGm: false })
       : null;
@@ -67,13 +179,12 @@ function renderJogar() {
         <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/60 to-transparent"></div>
         <div class="relative sm:absolute sm:inset-x-0 sm:bottom-0 p-4 sm:p-5">
           <div class="flex flex-wrap gap-1.5 mb-1.5">
-            <span class="pill bg-amber-500/20 border-amber-400/40 text-amber-200">Fantasma das Chamas</span>
-            <span class="pill bg-sky-500/20 border-sky-400/40 text-sky-200">Navio futuro: Lavender</span>
-            <span class="pill bg-emerald-500/20 border-emerald-400/40 text-emerald-200">17a · Corpo a Corpo · Sem Profissão</span>
+            <span class="pill bg-amber-500/20 border-amber-400/40 text-amber-200">Criação rápida</span>
+            <span class="pill bg-sky-500/20 border-sky-400/40 text-sky-200">Bando, navio e tripulação vêm da história</span>
             ${worldBg ? `<span class="pill bg-violet-500/20 border-violet-400/40 text-violet-200">${esc(worldBg.archetypesTotal)} Tradições Anime/HQ · Único Oceano</span>` : ''}
           </div>
-          <h1 class="font-display text-xl sm:text-2xl font-bold text-white">Ficha Inicial — Capitão do Fantasma das Chamas</h1>
-          <p class="text-xs sm:text-sm text-slate-300 mt-1 max-w-3xl">Jovem moreno de 17 anos, corpo atlético e <strong>chapéu com um fantasma em chamas</strong>. Criado por bandidos, lutou nas ruas pela sobrevivência. Confiante, brincalhão e até bobo no dia a dia — <strong>muito sério em combate</strong>. Amigo de infância por 1 semana da Navegadora (<strong>nenhum sabe o passado do outro</strong>).</p>
+          <h1 class="font-display text-xl sm:text-2xl font-bold text-white">Seu capitão</h1>
+          <p class="text-xs sm:text-sm text-slate-300 mt-1 max-w-3xl">Nome, idade, uma descrição curta, a classe e um poder. O resto (bando, navio, quem entra na tripulação e em qual função) acontece na narração.</p>
         </div>
       </div>
 
@@ -84,197 +195,133 @@ function renderJogar() {
           <span class="text-[10px] text-amber-300">${esc(worldBg.atmospherePalette.motif)}</span>
         </div>
         <p class="text-[11px] text-slate-300 leading-relaxed">${esc(worldBg.loreSummary)}</p>
-        <div class="grid sm:grid-cols-2 gap-2 pt-1 text-[10px]">
-          <div class="p-2 rounded bg-slate-900/90 border border-slate-800"><strong class="text-amber-200">Marca do Oceano:</strong> ${esc(worldBg.signatureTrait)}</div>
-          <div class="p-2 rounded bg-slate-900/90 border border-slate-800"><strong class="text-sky-200">Gancho Vivo:</strong> ${esc(worldBg.hook)}</div>
-        </div>
       </div>` : ''}
 
       <div class="card p-4 sm:p-5 space-y-4 border-amber-500/35 text-xs">
+        <div class="grid sm:grid-cols-[2fr_1fr] gap-3">
+          <div>
+            <label for="init-cap-only" class="block text-[11px] font-bold uppercase text-amber-200 mb-1">1. Nome</label>
+            <input id="init-cap-only" type="text" maxlength="${rules.nameMax}" value="${esc(draft.name)}" placeholder="Nome do capitão" class="w-full px-3 py-2 rounded-lg bg-slate-950 border border-slate-700 text-slate-100 text-sm">
+          </div>
+          <div>
+            <label for="init-age" class="block text-[11px] font-bold uppercase text-amber-200 mb-1">2. Idade (${rules.ageMin}–${rules.ageMax})</label>
+            <input id="init-age" type="number" min="${rules.ageMin}" max="${rules.ageMax}" value="${esc(String(draft.age))}" class="w-full px-3 py-2 rounded-lg bg-slate-950 border border-slate-700 text-slate-100 text-sm">
+          </div>
+        </div>
         <div>
-          <label class="block text-[11px] font-bold uppercase text-amber-200 mb-1">1. Seu Nome (único campo de texto)</label>
-          <input id="init-cap-only" type="text" placeholder="Digite o nome do capitão..." class="w-full sm:max-w-md px-3 py-2 rounded-lg bg-slate-950 border border-slate-700 text-slate-100 text-sm">
+          <label for="init-desc" class="block text-[11px] font-bold uppercase text-amber-200 mb-1">3. Descrição rápida <span class="normal-case font-normal text-slate-400">(aparência, jeito, de onde vem · até ${rules.descriptionMax} caracteres)</span></label>
+          <textarea id="init-desc" rows="2" maxlength="${rules.descriptionMax}" placeholder="Ex.: Pescadora de olhar duro, cicatriz no queixo, fala pouco e não foge de briga." class="w-full px-3 py-2 rounded-lg bg-slate-950 border border-slate-700 text-slate-100 text-sm">${esc(draft.description)}</textarea>
         </div>
 
+        <fieldset class="space-y-2">
+          <legend class="text-[11px] font-bold uppercase text-emerald-200">4. Classe <span class="normal-case font-normal text-slate-400">(o capitão é o cargo; a classe é o que ele faz a bordo)</span></legend>
+          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2">
+            ${classes.map(c => `
+              <label class="p-2.5 rounded-lg bg-slate-950/80 border ${draft.classId === c.id ? 'border-emerald-400/70' : 'border-slate-800'} hover:border-emerald-400/50 cursor-pointer flex items-start gap-2">
+                <input type="radio" name="init-class" value="${esc(c.id)}" ${draft.classId === c.id ? 'checked' : ''} class="mt-0.5">
+                <div>
+                  <strong class="text-slate-100">${esc(c.label)}</strong>
+                  <div class="text-[10px] text-slate-400 leading-snug">${esc(c.duty)}</div>
+                </div>
+              </label>`).join('')}
+          </div>
+          ${pickedClass ? `
+          <div class="flex flex-wrap items-center gap-2">
+            <label for="init-subclass" class="text-[11px] text-emerald-200">Subclasse${pickedClass.subclassRequired ? '' : ' (opcional)'}:</label>
+            <select id="init-subclass" class="px-2 py-1.5 rounded-lg bg-slate-950 border border-slate-700 text-slate-100 text-xs">
+              ${pickedClass.subclassRequired ? '' : `<option value="" ${draft.subclass ? '' : 'selected'}>Nenhuma</option>`}
+              ${pickedClass.subclasses.map(sub => `<option value="${esc(sub)}" ${draft.subclass === sub ? 'selected' : ''}>${esc(sub)}</option>`).join('')}
+            </select>
+          </div>` : ''}
+        </fieldset>
+
+        <fieldset class="space-y-2">
+          <legend class="text-[11px] font-bold uppercase text-violet-200">5. Poder</legend>
+          <div class="flex flex-wrap gap-2">
+            ${Object.entries(rules.powerModes).map(([k, m]) => `
+              <label class="px-3 py-1.5 rounded-lg border cursor-pointer ${draft.mode === k ? 'bg-violet-500/25 border-violet-400 text-violet-100 font-bold' : 'bg-slate-900 border-slate-700 text-slate-300'}">
+                <input type="radio" name="init-power-mode" value="${esc(k)}" ${draft.mode === k ? 'checked' : ''} class="mr-1">${esc(m.label)}
+              </label>`).join('')}
+          </div>
+        </fieldset>
+
+        ${withFruit ? `
         <div class="space-y-2">
           <div class="flex flex-wrap items-center justify-between gap-2">
-            <div class="text-[11px] font-bold uppercase text-violet-200">2. Escolha sua Akuma no Mi Inicial (3 de cada + 200 Míticas Originais)</div>
-            <button id="btn-reroll-mythic" type="button" class="px-2.5 py-1 rounded-lg bg-violet-500/20 border border-violet-400/50 text-violet-200 text-[10px] font-semibold">↻ Sortear outras 3+3+3 míticas</button>
+            <div class="text-[11px] font-bold uppercase text-violet-200">Akuma no Mi (sorteio: ${rules.fruitDrawPerType} de cada tipo) <span class="normal-case font-normal text-slate-400">· o capitão só a encontra no fim do arco 1; até lá luta com a afinidade</span></div>
+            <button id="btn-reroll-mythic" type="button" class="px-2.5 py-1 rounded-lg bg-violet-500/20 border border-violet-400/50 text-violet-200 text-[10px] font-semibold">↻ Sortear de novo</button>
           </div>
-          <p class="text-[10px] text-slate-400">Você começa sem fruta: a opção escolhida aqui é a que você <strong>encontra e consome ao adentrar o lendário navio de casco negro (Lavender)</strong> na enseada norte.</p>
           <div class="grid md:grid-cols-3 gap-2.5">
-            ${Object.entries(STARTER_FRUITS).map(([cat, list]) => `
+            ${rules.fruitTypes.map(type => `
               <div class="p-3 rounded-xl bg-slate-950/75 border border-slate-800 space-y-2">
-                <div class="text-[11px] font-bold text-amber-300 uppercase">${cat} (3 opções)</div>
-                ${list.map((fr, i) => `
-                  <label class="block p-2 rounded-lg bg-slate-900/90 border border-slate-800 hover:border-amber-400/50 cursor-pointer space-y-0.5">
+                <div class="text-[11px] font-bold text-amber-300 uppercase">${esc(type)}</div>
+                ${(draft.draw[type] || []).map(fr => `
+                  <label class="block p-2 rounded-lg bg-slate-900/90 border border-slate-800 hover:border-amber-400/50 cursor-pointer">
                     <div class="flex items-start gap-2">
-                      <input type="radio" name="init-fruit" value="${esc(cat + ' — ' + fr.name)}" ${cat === 'Paramecia' && i === 0 ? 'checked' : ''} class="mt-0.5">
+                      <input type="radio" name="init-fruit" value="${esc(fr.value)}" ${draft.fruit === fr.value ? 'checked' : ''} class="mt-0.5">
                       <div>
-                        <strong class="text-slate-100 text-[11px]">${esc(fr.name)}</strong>
+                        <strong class="text-slate-100 text-[11px]">${esc(fr.name)}</strong>${fr.rank ? ` <span class="pill !py-0 !px-1 !text-[9px] ${getTierBadge(fr.rank)}">Rank ${esc(fr.rank)}</span>` : ''}
                         <div class="text-[10px] text-slate-400 leading-snug">${esc(fr.desc)}</div>
                       </div>
                     </div>
-                  </label>
-                `).join('')}
-              </div>
-            `).join('')}
+                  </label>`).join('')}
+              </div>`).join('')}
           </div>
-          <details class="p-3 rounded-xl bg-slate-950/85 border border-violet-500/35 space-y-2">
-            <summary class="cursor-pointer font-bold text-violet-200 text-[11px]">Explorar todas as 200 Akuma no Mi Míticas Originais (Zoan 70 · Logia 65 · Paramecia 65)</summary>
-            <div class="flex flex-wrap gap-1.5 pt-2">
-              ${[['todas','Todas (200)'],['Zoan Mítica','Zoan Mítica (70)'],['Logia Mítica','Logia Mítica (65)'],['Paramecia Mítica','Paramecia Mítica (65)']].map(([k,lbl]) => `<button type="button" data-mfilt="${k}" class="mfilt-btn px-2 py-0.5 rounded-full text-[10px] border ${mythicInitFilter === k ? 'bg-violet-500/30 border-violet-400 text-violet-100 font-bold' : 'bg-slate-900 border-slate-700 text-slate-300'}">${lbl}</button>`).join('')}
-            </div>
-            <input id="mythic-init-search" type="text" value="${esc(mythicInitQuery)}" placeholder="Buscar entre as 200 míticas (ex.: Dragão, Fenrir, Eclipse, Tempo...)" class="w-full px-2.5 py-1.5 rounded bg-slate-900 border border-slate-700 text-[11px] text-slate-100">
-            <div id="mythic-init-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-1.5 max-h-60 overflow-y-auto scroll-thin">
-              ${MYTHIC_FRUITS_200.filter(mf => (mythicInitFilter === 'todas' || mf.type === mythicInitFilter) && (!mythicInitQuery || (mf.name + ' ' + mf.desc).toLowerCase().includes(mythicInitQuery.toLowerCase()))).map(mf => `
-                <label class="block p-2 rounded-lg bg-slate-900 border border-slate-800 hover:border-violet-400/50 cursor-pointer space-y-0.5">
-                  <div class="flex items-start gap-1.5">
-                    <input type="radio" name="init-fruit" value="${esc(mf.type + ' — ' + mf.name)}" class="mt-0.5">
-                    <div class="min-w-0">
-                      <div class="text-[10px] font-bold text-slate-100 leading-snug">${esc(mf.name)}</div>
-                      <div class="text-[9px] text-violet-300">${esc(mf.type)} · ${esc(mf.tier)} · MN: ${fmtBerries(mf.price)}</div>
-                      <div class="text-[9px] text-slate-400 leading-snug">${esc(mf.desc)}</div>
-                    </div>
-                  </div>
-                </label>
-              `).join('')}
-            </div>
-          </details>
-        </div>
+        </div>` : ''}
 
         <div class="space-y-2">
-          <div class="text-[11px] font-bold uppercase text-sky-200">3. Escolha sua Afinidade de Poder</div>
+          <div class="text-[11px] font-bold uppercase text-sky-200">Afinidade (um dos 12 sistemas de poder)</div>
           <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2">
-            ${AFFINITIES.map((af, i) => `
-              <label class="p-2.5 rounded-lg bg-slate-950/80 border border-slate-800 hover:border-sky-400/50 cursor-pointer flex items-start gap-2">
-                <input type="radio" name="init-affinity" value="${esc(af.id)}" ${i === 0 ? 'checked' : ''} class="mt-0.5">
+            ${affinities.map(af => `
+              <label class="p-2.5 rounded-lg bg-slate-950/80 border ${draft.affinityId === af.id ? 'border-sky-400/70' : 'border-slate-800'} hover:border-sky-400/50 cursor-pointer flex items-start gap-2">
+                <input type="radio" name="init-affinity" value="${esc(af.id)}" ${draft.affinityId === af.id ? 'checked' : ''} class="mt-0.5">
                 <div>
-                  <strong class="text-slate-100">${esc(af.id)}</strong>
-                  <div class="text-[10px] text-slate-400 leading-snug">${esc(af.note)}</div>
+                  <strong class="text-slate-100">${esc(af.label)}</strong> <span class="text-[10px] text-violet-300">${esc(af.universe)}</span>
+                  <div class="text-[10px] text-slate-400 leading-snug">${esc(af.summary)}</div>
                 </div>
-              </label>
-            `).join('')}
+              </label>`).join('')}
           </div>
         </div>
 
-        <button id="btn-start-campaign" class="w-full py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-sm transition">Iniciar Aventura — Fantasma das Chamas (Cena 1)</button>
+        <p id="init-errors" role="alert" class="text-[11px] text-rose-300"></p>
+        <button id="btn-start-campaign" class="w-full py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-sm transition">Começar a aventura</button>
       </div>
     `;
 
-    const renderMythicGridInPlace = () => {
-      const grid = document.getElementById('mythic-init-grid');
-      if (!grid) return;
-      grid.innerHTML = MYTHIC_FRUITS_200.filter(mf => (mythicInitFilter === 'todas' || mf.type === mythicInitFilter) && (!mythicInitQuery || (mf.name + ' ' + mf.desc).toLowerCase().includes(mythicInitQuery.toLowerCase()))).map(mf => `
-        <label class="block p-2 rounded-lg bg-slate-900 border border-slate-800 hover:border-violet-400/50 cursor-pointer space-y-0.5">
-          <div class="flex items-start gap-1.5">
-            <input type="radio" name="init-fruit" value="${esc(mf.type + ' — ' + mf.name)}" class="mt-0.5">
-            <div class="min-w-0">
-              <div class="text-[10px] font-bold text-slate-100 leading-snug">${esc(mf.name)}</div>
-              <div class="text-[9px] text-violet-300">${esc(mf.type)} · ${esc(mf.tier)} · MN: ${fmtBerries(mf.price)}</div>
-              <div class="text-[9px] text-slate-400 leading-snug">${esc(mf.desc)}</div>
-            </div>
-          </div>
-        </label>
-      `).join('');
-      el.querySelectorAll('.mfilt-btn').forEach(b => {
-        const active = b.dataset.mfilt === mythicInitFilter;
-        b.className = 'mfilt-btn px-2 py-0.5 rounded-full text-[10px] border ' + (active ? 'bg-violet-500/30 border-violet-400 text-violet-100 font-bold' : 'bg-slate-900 border-slate-700 text-slate-300');
-      });
-    };
-    const btnRerollM = document.getElementById('btn-reroll-mythic');
-    if (btnRerollM) btnRerollM.onclick = () => {
-      const capSaved = (document.getElementById('init-cap-only') && document.getElementById('init-cap-only').value) || '';
-      mythicInitSeed = (mythicInitSeed + 3) % 65;
-      renderJogar();
-      const capInp = document.getElementById('init-cap-only');
-      if (capInp && capSaved) capInp.value = capSaved;
-    };
-    el.querySelectorAll('.mfilt-btn').forEach(b => b.addEventListener('click', () => { mythicInitFilter = b.dataset.mfilt; renderMythicGridInPlace(); }));
-    const mSearch = document.getElementById('mythic-init-search');
-    if (mSearch) mSearch.addEventListener('input', e => { mythicInitQuery = e.target.value; renderMythicGridInPlace(); });
-    document.getElementById('btn-start-campaign').onclick = () => {
-      const cap = (document.getElementById('init-cap-only').value || '').trim();
-      if (!cap) return showToast('Digite o nome do capitão para começar!', 'err');
-      const fruitEl = document.querySelector('input[name="init-fruit"]:checked');
-      const affEl = document.querySelector('input[name="init-affinity"]:checked');
-      const chosenFruit = fruitEl ? fruitEl.value : 'Paramecia — Tekken Tekken no Mi (Punho de Impacto)';
-      const chosenAffinity = affEl ? affEl.value : 'Haki';
-
-      const execStart = (tx) => {
-        state.started = true;
-        state.meta.captainName = cap;
-        state.meta.crewName = 'Fantasma das Chamas';
-        state.meta.shipName = 'Ainda sem navio (em busca do Lavender)';
-        const openingIsland = (typeof ALL_ISLANDS !== 'undefined' && ALL_ISLANDS[0]) ? ALL_ISLANDS[0] : null;
-        state.meta.startingSea = openingIsland ? openingIsland.sea : 'East Blue';
-        state.meta.location = openingIsland ? openingIsland.name : 'Enseada da Bruma Serena';
-        if (openingIsland) {
-          state.currentIsland = { ...openingIsland };
-          if (!Array.isArray(state.visitedIslands)) state.visitedIslands = [];
-          if (!state.visitedIslands.some(v => v.name && v.name.toLowerCase() === openingIsland.name.toLowerCase())) {
-            state.visitedIslands.unshift({ code: openingIsland.code, name: openingIsland.name, sea: openingIsland.sea, culture: openingIsland.culture, danger: openingIsland.danger, stance: openingIsland.stance, note: 'Ilha inicial (Dia 1).' });
-          }
-          if (typeof window !== 'undefined' && window.UVP_WORLD_SYNC && typeof window.UVP_WORLD_SYNC.syncLocationFromLegacy === 'function') {
-            window.UVP_WORLD_SYNC.syncLocationFromLegacy(openingIsland);
-          }
-        }
-        if (state.arc) {
-          state.arc.name = 'Capítulo 1 — O Navio Amaldiçoado';
-          state.arc.activePoint = 1;
-        }
-        state.meta.sceneNumber = 1;
-        state.meta.objective = 'Localizar a embarcação de casco negro na enseada norte e avaliar os combatentes solitários do quebra-mar.';
-
-        state.captainCanon.name = cap;
-        state.captainCanon.crewName = 'Fantasma das Chamas';
-        state.captainCanon.futureShipName = 'Lavender';
-        state.captainCanon.chosenArc1Fruit = chosenFruit;
-        state.captainCanon.affinity = chosenAffinity;
-        state.captainCanon.appearance = 'Jovem moreno de 17 anos, corpo atlético, chapéu com um fantasma em chamas.';
-        state.captainCanon.personality = 'Confiante, brincalhão e até bobo no dia a dia, mas muito sério em combate.';
-        state.captainCanon.past = 'Criado por bandidos; treinou combate e lutou nas ruas pela sobrevivência. Cresceu jurando ser Rei dos Piratas, zombado por todos. Foi amigo da Navegadora por apenas 1 semana na infância (nenhum conhece o passado do outro).';
-        state.captainCanon.noSecondaryProfession = true;
-        state.captainCanon.conquerorsHakiWeakBurstInEastBlue = (chosenAffinity === 'Haki');
-
-        if (!state.crewDiaries) state.crewDiaries = {};
-        state.crewDiaries[cap] = [
-          { day: state.worldDay || 1, scene: 1, text: `Dia 1: ${cap} inicia sua jornada nas docas sonhando em ser o Rei dos Piratas. Tripulação: Fantasma das Chamas. Navio em busca: Lavender. Afinidade: ${chosenAffinity}. Fruta lendária destinada: ${chosenFruit}.` }
-        ];
-
-        if (typeof ensureVoicePriorityCasting === 'function') ensureVoicePriorityCasting(true);
-        state.currentScene = buildOpeningScene1(cap, chosenFruit, chosenAffinity);
-        state.journal.unshift({ day: state.worldDay || 1, scene: 1, text: `Início de ${cap} (17a) — Fantasma das Chamas. Afinidade: ${chosenAffinity}. Fruta inicial: ${chosenFruit}.` });
-        addLedger('INÍCIO', `${cap} iniciou a jornada (Fantasma das Chamas · Lavender · ${chosenAffinity}).`);
-        if (typeof window !== 'undefined' && window.UVP_CAUSALITY_ENGINE && typeof window.UVP_CAUSALITY_ENGINE.recordCause === 'function') {
-          window.UVP_CAUSALITY_ENGINE.recordCause({
-            type: 'CAMPAIGN_STARTED',
-            label: `Início da campanha: ${cap} (Fantasma das Chamas)`,
-            worldDay: state.worldDay || 1,
-            entities: ['PLAYER', state.meta.location || 'East Blue'],
-            engines: ['UVP_NARRATOR', 'UVP_WORLD_SYNC']
-          });
-        }
-        if (tx) tx.queueEvent('CAMPAIGN_STARTED', { captain: cap, affinity: chosenAffinity, fruit: chosenFruit, location: state.meta.location }, { sourceEngine: 'UVP_NARRATOR' });
-        else saveState();
-        return { ok: true };
-      };
-
-      if (typeof window !== 'undefined' && window.UVP_TRANSACTION_ENGINE && typeof window.UVP_TRANSACTION_ENGINE.run === 'function') {
-        const txRes = window.UVP_TRANSACTION_ENGINE.run({
-          name: 'Início da campanha (' + cap + ')',
-          idempotencyKey: 'campaign-start-scene-1',
-          engines: ['UVP_NARRATOR', 'UVP_WORLD_SYNC'],
-          resources: ['campaign:start'],
-          execute: execStart
-        });
-        if (txRes.duplicate) return;
-        if (!txRes.ok) return showToast('Falha ao iniciar campanha: ' + (txRes.error || 'revertido'), 'err');
-      } else {
-        execStart(null);
+    const readDraft = () => {
+      const g = (id) => document.getElementById(id);
+      draft.name = (g('init-cap-only') && g('init-cap-only').value) || '';
+      draft.age = (g('init-age') && g('init-age').value) || draft.age;
+      draft.description = (g('init-desc') && g('init-desc').value) || '';
+      const m = document.querySelector('input[name="init-power-mode"]:checked');
+      if (m) draft.mode = m.value;
+      const a = document.querySelector('input[name="init-affinity"]:checked');
+      if (a) draft.affinityId = a.value;
+      const f = document.querySelector('input[name="init-fruit"]:checked');
+      draft.fruit = f ? f.value : (rules.powerModes[draft.mode].fruit ? draft.fruit : '');
+      const c = document.querySelector('input[name="init-class"]:checked');
+      if (c && c.value !== draft.classId) { draft.classId = c.value; draft.subclass = ''; }
+      else {
+        const sub = document.getElementById('init-subclass');
+        if (sub) draft.subclass = sub.value;
       }
+    };
+    el.querySelectorAll('input[name="init-power-mode"]').forEach(r => r.addEventListener('change', () => { readDraft(); renderJogar(); }));
+    el.querySelectorAll('input[name="init-class"]').forEach(r => r.addEventListener('change', () => { readDraft(); renderJogar(); }));
+    const btnReroll = document.getElementById('btn-reroll-mythic');
+    if (btnReroll) btnReroll.onclick = () => { readDraft(); draft.draw = CC.drawFruitOptions(); draft.fruit = ''; renderJogar(); };
+    document.getElementById('btn-start-campaign').onclick = () => {
+      readDraft();
+      const res = CC.startCampaign({ name: draft.name, age: draft.age, description: draft.description, classId: draft.classId, subclass: draft.subclass, mode: draft.mode, affinityId: draft.affinityId, fruit: draft.fruit }, draft.draw);
+      if (!res.ok) {
+        const errEl = document.getElementById('init-errors');
+        if (errEl) errEl.textContent = (res.errors || [res.msg]).join(' ');
+        return showToast(res.msg, 'err');
+      }
+      if (res.duplicate) return;
+      uvpCreationDraft = newCreationDraft();
       updateHeader(); renderAll();
-      showToast(`${cap} iniciou a jornada do Fantasma das Chamas!`, 'ok');
+      showToast(`${res.data.name} começou a jornada!`, 'ok');
     };
     if (typeof renderJogarExperienceOverlay === 'function') renderJogarExperienceOverlay(el);
     return;
@@ -283,8 +330,9 @@ function renderJogar() {
   if (!state.currentScene || !Array.isArray(state.currentScene.paragraphs) || !Array.isArray(state.currentScene.options)) {
     state.currentScene = buildOpeningScene1(
       (state.meta && state.meta.captainName) || 'Capitão',
-      (state.captainCanon && state.captainCanon.chosenArc1Fruit) || 'Paramecia — Tekken Tekken no Mi (Punho de Impacto)',
-      (state.captainCanon && state.captainCanon.affinity) || 'Haki'
+      (state.captainCanon && state.captainCanon.chosenArc1Fruit) || '',
+      (state.captainCanon && state.captainCanon.affinity) || '',
+      { age: state.captainCanon && state.captainCanon.age, description: state.captainCanon && state.captainCanon.description }
     );
   }
   const s = state.currentScene;
@@ -306,7 +354,7 @@ function renderJogar() {
   const capDisplay = state.meta.captainName || 'Capitão';
   const capMotto = (typeof window !== 'undefined' && window.UVP_NARRATIVE_ENGINE && typeof window.UVP_NARRATIVE_ENGINE.getCaptainMotto === 'function')
     ? window.UVP_NARRATIVE_ENGINE.getCaptainMotto(s)
-    : 'O mar pertence aos que têm coragem de içar as velas. O Fantasma das Chamas não recua diante de tempestade alguma.';
+    : 'O mar pertence aos que têm coragem de içar as velas. Quem navega com coragem não recua diante de tempestade alguma.';
   const curIslandForSea = (typeof getCurrentIslandInfo === 'function') ? getCurrentIslandInfo() : null;
   const currentSeaLabel = (curIslandForSea && curIslandForSea.sea)
     || (state.currentIsland && state.currentIsland.sea)
@@ -320,7 +368,7 @@ function renderJogar() {
       </div>
       <p class="text-xs text-slate-300 leading-relaxed">${esc((s && s.premise) || 'O mar segue em movimento enquanto o grupo decide o próximo passo.')}</p>
       <div class="space-y-2">
-        ${buildNarrativeBubbleHtml(capDisplay, capMotto, 'Capitão · 17 anos')}
+        ${buildNarrativeBubbleHtml(capDisplay, capMotto, ['Capitão', state.captainCanon && state.captainCanon.crewClass, state.captainCanon && state.captainCanon.age ? state.captainCanon.age + ' anos' : ''].filter(Boolean).join(' · '))}
         ${(state.crew || []).slice(0, 2).map(m => buildNarrativeBubbleHtml(m.name, m.lastActivity || 'Observando as correntes e atento a qualquer movimentação suspeita.', m.role)).join('')}
       </div>
       <div class="p-2.5 rounded-lg bg-slate-900/90 border border-amber-400/35 text-[11px] text-amber-100 flex items-center justify-between gap-2">
@@ -328,7 +376,7 @@ function renderJogar() {
         <span id="jogar-current-sea-label" class="text-[10px] text-slate-400 tabular-nums shrink-0">${esc(currentSeaLabel)}</span>
       </div>
     </div>`;
-  el.innerHTML = `${jqBanner}${vidDialoguePreview}
+  el.innerHTML = `${jqBanner}${vidDialoguePreview}${renderArcsCard() || renderArc1Card()}
     <div class="card p-3 border-amber-500/35 space-y-1.5 text-xs">
       <div class="flex flex-wrap items-center justify-between gap-2">
         <div><span class="text-amber-300 font-bold uppercase tracking-wider">Rumo Atual:</span> <span class="text-slate-100">${esc(state.meta.objective)}</span></div>
@@ -374,8 +422,9 @@ function renderJogar() {
             </div>
           </div>
           <div class="space-y-3 text-sm leading-relaxed text-slate-200">
-            ${s.paragraphs.map(p => `<div class="pl-3 border-l-2 ${p.speaker === 'Narrador' ? 'border-slate-600' : 'border-amber-400'}"><div class="text-xs font-bold ${p.speaker === 'Narrador' ? 'text-slate-400' : 'text-amber-300'} mb-0.5">${esc(p.speaker)} <span class="font-normal text-[10px] text-slate-500">[${esc(p.emotion)}]</span></div><p>${esc(p.text)}</p></div>`).join('')}
+            ${s.paragraphs.map(p => `<div class="pl-3 border-l-2 ${p.speaker === 'Narrador' ? 'border-slate-600' : 'border-amber-400'}"><div class="text-xs font-bold ${p.speaker === 'Narrador' ? 'text-slate-400' : 'text-amber-300'} mb-0.5">${esc(p.speaker)} <span class="font-normal text-[10px] text-slate-500">[${esc(p.emotion)}]</span></div><p class="${p.speaker === 'Narrador' ? 'uvp-narration prose-narrative' : 'uvp-line'}">${esc(p.text)}</p></div>`).join('')}
           </div>
+          ${Array.isArray(s.mechanicalNotes) && s.mechanicalNotes.length ? `<div class="uvp-logbook mt-3 p-2.5 text-[12px] space-y-0.5"><div class="uvp-logbook-title text-[11px] font-bold">Registro do diário de bordo</div>${s.mechanicalNotes.map(n => `<div>· ${esc(n)}</div>`).join('')}</div>` : ''}
         </div>
 
         <div class="card p-4 space-y-2">
@@ -445,7 +494,7 @@ function renderJogar() {
     if (st && nv) st.textContent = `Título · ${nv.name}`;
   };
   document.getElementById('btn-voice-play').onclick = () => {
-    const titleChunk = { speaker: 'Narrador (Reservado)', emotion: 'seria', text: `Capítulo ${state.meta.chapter || 1}, cena ${s.id || 1}. ${s.title || ''}.` };
+    const titleChunk = { speaker: 'Narrador (Reservado)', emotion: 'seria', text: `${s.title || ''}.` };
     speechSynthState.chunks = [titleChunk, ...(state.currentScene.paragraphs || [])];
     speechSynthState.rate = Number(document.getElementById('voice-rate').value || 1);
     speechSynthState.playing = true; speechSynthState.paused = false; speechSynthState.index = 0;
@@ -591,8 +640,8 @@ function renderMissoes() {
         </div>
         <div class="p-3 rounded-xl bg-slate-950/70 border border-emerald-500/30">
           <div class="text-[10px] uppercase text-emerald-300 font-semibold">Tripulação / Navio</div>
-          <div class="text-sm font-bold text-emerald-100 truncate mt-1">Capitão 17a · ${state.captainCanon && state.captainCanon.hasShip ? 'Com Navio' : 'SEM Navio'}</div>
-          <div class="text-[10px] text-slate-400">Máx. 12 tripulantes · 4 combatentes · Não inicia Supernova</div>
+          <div class="text-sm font-bold text-emerald-100 truncate mt-1">Capitão${state.captainCanon && state.captainCanon.age ? ' ' + Number(state.captainCanon.age) + 'a' : ''} · ${state.captainCanon && state.captainCanon.hasShip ? esc(shipDisplayName()) : 'Sem navio próprio'}</div>
+          <div class="text-[10px] text-slate-400">Máx. 12 tripulantes incluindo o capitão</div>
         </div>
       </div>
 
@@ -613,30 +662,17 @@ function renderMissoes() {
           <div class="h-2 rounded-full bg-slate-950 border border-slate-800 overflow-hidden"><div class="h-full bg-gradient-to-r from-amber-400 via-yellow-300 to-emerald-400 transition-all" style="width:${pct}%"></div></div>
           <div class="flex flex-wrap gap-x-4 gap-y-1 text-[11px] text-slate-300">
             <span><strong class="text-emerald-300">Foco do Arco:</strong> ${esc(tracked.focusCrew || 'Desenvolvimento em grupo')}</span>
-            <span><strong class="text-sky-300">Regra:</strong> Toda opção de diálogo progride a missão ou submissão (arco finito).</span>
+            
           </div>
         </div>`;
       })()}
 
-      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-2 text-[11px]">
-        ${((state.captainCanon && state.captainCanon.recruitOrder) || []).slice(0, 3).map(r => `
-          <div class="p-2.5 rounded-lg bg-slate-950/75 border border-slate-800 space-y-0.5">
-            <div class="flex items-center justify-between gap-1">
-              <strong class="text-slate-100">${r.order}º ${esc(r.role)} (${r.age}a)</strong>
-              <span class="pill py-0 px-1 text-[9px] ${r.combatant ? 'bg-rose-500/20 text-rose-200' : 'bg-sky-500/20 text-sky-200'}">${r.combatant ? 'Combatente' : 'Suporte'}</span>
-            </div>
-            <div class="text-amber-200 font-semibold">${esc(r.name)}</div>
-            <div class="text-[10px] text-slate-400 leading-snug">${esc(r.ref)}</div>
-          </div>
-        `).join('')}
-        <div class="p-2.5 rounded-lg bg-slate-950/75 border border-emerald-500/35 space-y-0.5">
-          <div class="flex items-center justify-between gap-1">
-            <strong class="text-emerald-200">4º–12º Ordem Livre</strong>
-            <span class="pill py-0 px-1 text-[9px] bg-emerald-500/20 text-emerald-200">Aleatório</span>
-          </div>
-          <div class="text-slate-100 font-semibold">Vagas #4–#12 Orgânicas</div>
-          <div class="text-[10px] text-slate-400 leading-snug">Após os 3 primeiros, qualquer aliado elegível pode entrar em qualquer ordem — incluindo <strong>Mina Forja-Fina (19a, Inventora)</strong> e candidatos procedurais.</div>
+      <div class="p-2.5 rounded-lg bg-slate-950/75 border border-emerald-500/35 space-y-0.5 text-[11px]">
+        <div class="flex items-center justify-between gap-1">
+          <strong class="text-emerald-200">Recrutamento pela narração</strong>
+          <span class="pill py-0 px-1 text-[9px] bg-emerald-500/20 text-emerald-200">${(state.crew || []).length + 1}/12</span>
         </div>
+        <div class="text-[10px] text-slate-400 leading-snug">Sem ordem fixa: cada tripulante entra quando a história o trouxer, na classe e subclasse que fizer sentido. Teto de 12 incluindo o capitão.</div>
       </div>
 
       <div class="flex flex-wrap items-center gap-1.5 pt-1">
@@ -741,6 +777,99 @@ function renderMissoes() {
   if (msInput) msInput.oninput = e => { missoesFilter.q = e.target.value; renderMissoes(); };
 }
 
+/** Calor de facção em palavras para a tela (o número vai junto, em cinza). */
+function livingHeatWord(h) {
+  const n = Number(h) || 0;
+  return n >= 4 ? 'Em alerta' : n >= 2 ? 'Agindo' : 'De olho';
+}
+
+/**
+ * Painel das facções do mundo vivo (Pacote V): meta, próximo passo, calor, como veem o bando e o último
+ * movimento. Só leitura de UVP_LIVING_WORLD.
+ */
+function livingFactionsPanelHtml() {
+  const LW = window.UVP_LIVING_WORLD;
+  if (!LW || typeof LW.factionsView !== 'function') return '<div class="text-slate-400 text-xs">Mundo vivo indisponível.</div>';
+  const v = LW.factionsView();
+  const stepText = (t) => (typeof FACTION_STEP_SCENE_TEXT !== 'undefined' && FACTION_STEP_SCENE_TEXT[t]) || String(t || '').toLowerCase();
+  const standingCls = { hostil: 'bg-rose-500/20 text-rose-200', desconfiada: 'bg-amber-500/20 text-amber-200', neutra: 'bg-slate-800 text-slate-200', respeitada: 'bg-sky-500/20 text-sky-200', aliada: 'bg-emerald-500/20 text-emerald-200' };
+  const hunts = v.hunts.filter(h => h.target === 'crew:PLAYER');
+  return `
+    <div id="mundo-faccoes" class="space-y-2">
+      ${v.blockades.length || hunts.length ? `<div class="p-2 rounded bg-rose-950/40 border border-rose-500/35 text-[11px] text-rose-100 space-y-0.5">
+        ${v.blockades.map(b => `<div>Bloqueio ${esc(b.region)} (${esc((state.factions.find(f => f.id === b.fac) || {}).name || b.fac)}) até o dia ${b.untilDay}.</div>`).join('')}
+        ${hunts.map(h => `<div>Caçada ao bando ${esc(h.region)} (${esc((state.factions.find(f => f.id === h.fac) || {}).name || h.fac)}) até o dia ${h.untilDay}.</div>`).join('')}
+      </div>` : ''}
+      ${v.factions.map(f => {
+        const sd = LW.standingWith(f.id);
+        return `
+        <div class="p-3 rounded-lg bg-slate-900 border border-slate-800 text-xs space-y-1" data-faction="${esc(f.id)}">
+          <div class="flex flex-wrap items-center justify-between gap-1">
+            <span class="font-bold text-slate-100">${esc(f.name)}</span>
+            <span class="flex flex-wrap gap-1">
+              <span class="pill ${f.heat >= 4 ? 'bg-rose-500/20 text-rose-200' : f.heat >= 2 ? 'bg-amber-500/20 text-amber-200' : 'bg-slate-800 text-slate-300'}">${livingHeatWord(f.heat)} <span class="text-slate-400 tabular-nums">${f.heat}/5</span></span>
+              <span class="pill ${standingCls[sd.id] || 'bg-slate-800 text-slate-200'}">Com o bando: ${esc(sd.label)}</span>
+            </span>
+          </div>
+          <div class="text-[11px] text-slate-300"><strong class="text-slate-400">Meta:</strong> ${esc(f.meta)}</div>
+          <div class="text-[11px] text-violet-200"><strong class="text-slate-400">Próximo passo:</strong> ${esc(stepText(f.next))}${f.pending && f.pending.waiting ? ' <span class="text-slate-400">(esperando: ' + esc(f.pending.waiting) + ')</span>' : ''} <span class="text-slate-500 tabular-nums">· relógio ${f.clock}/${f.maxClock}</span></div>
+          ${f.lastAction ? `<div class="text-[11px] text-emerald-300">${esc(f.lastAction)}</div>` : ''}
+        </div>`;
+      }).join('')}
+    </div>`;
+}
+
+/**
+ * Jornal do dia (edição entregue), cartazes BNT e a faixa de cada facção com o bando (Pacote V).
+ * Só leitura de UVP_LIVING_WORLD.pressView; a verdade por trás da notícia nunca aparece aqui.
+ */
+function livingPressPanelHtml() {
+  const LW = window.UVP_LIVING_WORLD;
+  if (!LW || typeof LW.pressView !== 'function') return '<div class="text-slate-400 text-xs">Jornal indisponível.</div>';
+  const pv = LW.pressView();
+  const ed = pv.edition;
+  const item = (n, big) => n ? `<div class="p-2 rounded bg-slate-950/80 border border-slate-800 space-y-0.5">
+      ${n.chapeu ? `<div class="text-[9px] uppercase tracking-widest text-amber-300">${esc(n.chapeu)}</div>` : ''}
+      <div class="${big ? 'font-display text-sm font-bold text-amber-100' : 'font-semibold text-slate-100'}">${esc(n.headline)}</div>
+      ${big && n.subtitulo ? `<div class="text-[11px] text-slate-300">${esc(n.subtitulo)}</div>` : ''}
+      <div class="text-[10px] text-slate-500">${esc(n.source || n.fonte || '')} · dia ${n.day}</div>
+    </div>` : '';
+  const posterState = { ativo: 'Procurado', capturado: 'Capturado', suspensa: 'Suspensa', morto: 'Morto' };
+  return `
+    <div id="mundo-jornal" class="space-y-3 text-xs">
+      ${ed ? `<div class="space-y-1.5">
+        <div class="text-[10px] text-slate-400">Edição nº ${ed.no || ed.edition || ''} · dia ${ed.day}${pv.waiting ? ` · ${pv.waiting} notícia(s) ainda a caminho` : ''}</div>
+        ${item(ed.leadNews, true)}
+        ${ed.columnNews.length ? `<div class="grid sm:grid-cols-2 gap-1.5">${ed.columnNews.map(n => item(n, false)).join('')}</div>` : ''}
+        ${ed.noteNews.length ? `<div class="space-y-1">${ed.noteNews.map(n => `<div class="text-[11px] text-slate-300">• ${esc(n.headline)} <span class="text-slate-500">(${esc(n.source || n.fonte || '')})</span></div>`).join('')}</div>` : ''}
+      </div>` : `<div class="text-slate-400">Nenhuma edição chegou ao navio ainda${pv.waiting ? ` (${pv.waiting} notícia(s) a caminho)` : ''}.</div>`}
+      <div class="space-y-1.5">
+        <div class="text-[10px] uppercase tracking-wider text-amber-300 font-semibold">Cartazes do bando (${pv.posters.length})</div>
+        ${pv.posters.length ? `<div class="grid grid-cols-2 sm:grid-cols-3 gap-2">${pv.posters.map(p => `
+          <div class="uvp-wanted-poster rounded-lg p-2 text-center space-y-0.5" data-poster="${esc(p.id)}">
+            <div class="uvp-wanted-ink text-[9px] font-bold uppercase tracking-widest">${esc(posterState[p.estado] || p.estado)}</div>
+            <div class="uvp-wanted-ink text-xs font-bold truncate">${esc(p.nomeImpresso)}</div>
+            <div class="text-[9px] opacity-80 truncate">${esc(p.bando || '')}</div>
+            <div class="uvp-wanted-ink text-[11px] font-bold tabular-nums">${esc(p.valorTexto)}</div>
+            <div class="text-[8px] uppercase opacity-70">${esc(String(p.condicao || '').replace(/-/g, ' '))} · ${esc(p.id)}</div>
+          </div>`).join('')}</div>` : '<div class="text-slate-400">O bando ainda não tem cartaz.</div>'}
+        <div class="text-[10px] text-slate-400">Recompensa total: <strong class="text-amber-200">${esc(fmtBerries(pv.totalBounty))}</strong> · Resposta: ${esc(pv.response)}</div>
+      </div>
+      <div class="space-y-1">
+        <div class="text-[10px] uppercase tracking-wider text-sky-300 font-semibold">Como cada facção vê o bando</div>
+        <div class="flex flex-wrap gap-1">${pv.standings.map(sd => `<span class="pill bg-slate-900 border border-slate-800 text-slate-200 text-[10px]">${esc(sd.name)}: ${esc(sd.label)}</span>`).join('')}</div>
+      </div>
+    </div>`;
+}
+
+/** Por que o preço do porto está assim: as partes do preço de islandMarketView (mar, tempo, bloqueio, faixa). */
+function livingMarketPartsHtml() {
+  const m = typeof islandMarketView === 'function' ? islandMarketView(state) : null;
+  if (!m || !Array.isArray(m.parts)) return '';
+  const pct = (x) => { const d = Math.round((Number(x) - 1) * 100); return (d > 0 ? '+' : '') + d + '%'; };
+  return `<div id="mundo-mercado-partes" class="text-[10px] text-slate-400 pt-1">Preço em ${esc(m.name)}: ${m.parts.map(p => `<span class="pill !py-0 !px-1.5 ${p.standing === 'hostil' ? 'bg-rose-500/20 text-rose-200' : p.standing === 'aliada' ? 'bg-emerald-500/20 text-emerald-200' : 'bg-slate-900 text-slate-300'} mr-1">${esc(p.label)} ${pct(p.mult)}</span>`).join('')}</div>`;
+}
+
 function renderMundo() {
   const el = document.getElementById('tab-mundo');
   const pendingNews = state.morgansNews.filter(n => n.scope === 'acumulando').length;
@@ -759,10 +888,10 @@ function renderMundo() {
     <div class="card p-4 space-y-3 border-violet-500/40">
       <div class="flex flex-wrap items-center justify-between gap-2">
         <div>
-          <h3 class="font-display text-base font-bold text-violet-200">Interação de Poderes & Regra do Haki (Nenhum Poder Anula o Outro)</h3>
-          <p class="text-[11px] text-slate-400">No começo (East Blue, mar mais calmo), todos esses poderes são <strong>raros</strong>. O <strong>Haki</strong> só é aprendido bem pra frente em um arco em que se torne necessário.</p>
+          <h3 class="font-display text-base font-bold text-violet-200">Interação de Poderes (nenhum poder anula todos os outros)</h3>
+          <p class="text-[11px] text-slate-400">O efeito de um golpe depende da <strong>natureza da energia</strong>: espírito fere maldição, força da natureza não. Cada anulação é específica (Kairouseki só desliga fruta, Anti-Magia só corta magia).</p>
         </div>
-        <span class="pill bg-violet-500/20 text-violet-200">Travado na Mesa Mestre</span>
+        <span class="pill bg-violet-500/20 text-violet-200">Regra aplicada no combate</span>
       </div>
       <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-2 text-xs">
         ${POWER_INTERACTION_MATRIX.map(p => `
@@ -775,38 +904,12 @@ function renderMundo() {
       </div>
     </div>
 
-    <div class="card p-4 space-y-3 border-amber-500/40">
-      <div class="flex flex-wrap items-center justify-between gap-2">
-        <div>
-          <h3 class="font-display text-base font-bold text-amber-200">A Pior Geração — 10 Tripulações Supernova (Separadas do Banco Comum)</h3>
-          <p class="text-[11px] text-slate-400">Você não começa como Supernova (máx. 3 na sua tripulação contando você). Cada tripulação rival tem no máximo 2 Supernovas, background próprio e evolução equiparada.</p>
-        </div>
-        <span class="pill bg-amber-500/20 text-amber-200">${(state.supernovaCrews || []).length} / 10 tripulações</span>
-      </div>
-      <div class="grid md:grid-cols-2 gap-2.5 text-xs max-h-[420px] overflow-y-auto scroll-thin pr-1">
-        ${(state.supernovaCrews || []).map(sc => `
-          <div class="dossier-card p-3 space-y-1.5">
-            <div class="flex items-start justify-between gap-2">
-              <div class="min-w-0">
-                <strong class="text-amber-100 text-sm">${esc(sc.name)}</strong>
-                <div class="text-[10px] text-slate-400">${esc(sc.sea)} · Navio: ${esc(sc.ship)} · ${sc.hasFruit ? 'Possui Akuma no Mi' : 'Sem Akuma no Mi'}</div>
-              </div>
-              <span class="pill !py-0 !px-1.5 !text-[9px] bg-violet-500/20 text-violet-200 tabular-nums">${sc.supernovas.length}/2 SN · ${sc.progressPct}%</span>
-            </div>
-            <div class="h-1.5 rounded-full bg-slate-950 overflow-hidden"><div class="h-full bg-gradient-to-r from-violet-400 to-amber-400" style="width:${sc.progressPct}%"></div></div>
-            <p class="text-[10px] text-slate-300 leading-snug"><em>"${esc(sc.motto)}"</em> — ${esc(sc.background)}</p>
-            <div class="space-y-1 pt-1">
-              ${sc.supernovas.map(sn => `<div class="p-1.5 rounded bg-slate-950/75 border border-slate-800/80 flex justify-between gap-2 text-[10px]"><span><strong class="text-emerald-200">${esc(sn.name)}</strong> (${sn.age}a) · ${esc(sn.role)} — ${esc(sn.style)}</span><span class="text-amber-300 shrink-0 tabular-nums">${fmtBerries(sn.bounty)}</span></div>`).join('')}
-            </div>
-          </div>
-        `).join('')}
-      </div>
-    </div>
+    ${renderWorstGenerationCard()}
 
     <div class="grid lg:grid-cols-2 gap-4 text-xs">
       <div class="card p-4 space-y-2">
         <h3 class="font-bold uppercase tracking-wider text-rose-300">Saúde & Ferimentos Reais (${(state.injuries || []).length})</h3>
-        ${(state.injuries || []).length ? state.injuries.map(inj => `<div class="p-2 rounded bg-slate-900 border border-rose-500/35"><strong>${esc(inj.who)}:</strong> ${esc(inj.type)} <span class="text-amber-300">(${esc(inj.recovery)})</span></div>`).join('') : '<div class="text-slate-400">Nenhum ferimento grave ativo no momento. Cicatrizes e lesões exigem tempo, remédio e berries em ilha segura.</div>'}
+        ${(state.injuries || []).length ? state.injuries.map(inj => `<div class="p-2 rounded bg-slate-900 border border-rose-500/35"><strong>${esc(inj.target || inj.who || 'Capitão')}:</strong> ${esc(inj.label || inj.name || inj.type || 'Ferimento')}${inj.part && inj.part !== 'corpo' ? ` <span class="text-slate-400">· ${esc(inj.part)}</span>` : ''} <span class="text-amber-300">(${inj.permanent ? 'permanente' : esc(String(inj.daysRemaining != null ? inj.daysRemaining : (inj.recovery || '?'))) + ' dia(s)'})</span></div>`).join('') : '<div class="text-slate-400">Nenhum ferimento grave ativo no momento. Cicatrizes e lesões exigem tempo, remédio e berries em ilha segura.</div>'}
       </div>
       <div class="card p-4 space-y-2">
         <h3 class="font-bold uppercase tracking-wider text-sky-300">Estaleiro & Partes do Navio</h3>
@@ -830,17 +933,8 @@ function renderMundo() {
 
     <div class="grid lg:grid-cols-2 gap-4">
       <div class="card p-4 space-y-2.5">
-        <h3 class="text-xs font-bold uppercase tracking-wider text-rose-300">Facções & Culturas de Anime (mesmo mundo)</h3>
-        ${state.factions.map(f => `
-          <div class="p-3 rounded-lg bg-slate-900 border border-slate-800 text-xs space-y-1">
-            <div class="flex flex-wrap items-center justify-between gap-1">
-              <span class="font-bold text-slate-100">${esc(f.name)}</span>
-              <span class="pill bg-violet-500/20 text-violet-200">${esc(f.culture)}</span>
-            </div>
-            <div class="text-[11px] text-slate-400">${esc(f.region)} · Relógio ${f.clock}/${f.maxClock} · Calor ${f.heat}/5</div>
-            <div class="text-[11px] text-emerald-300">${esc(f.lastAction)}</div>
-          </div>
-        `).join('')}
+        <h3 class="text-xs font-bold uppercase tracking-wider text-rose-300">Facções com agenda (mesmo mundo)</h3>
+        ${livingFactionsPanelHtml()}
       </div>
 
       <div class="space-y-4">
@@ -868,16 +962,15 @@ function renderMundo() {
           <div class="grid grid-cols-2 sm:grid-cols-3 gap-2 text-xs">
             ${state.economy.map(e => `<div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-slate-300 truncate">${esc(e.item)}</div><div class="font-bold text-amber-300">${e.price} B$ <span class="text-[10px] font-normal ${e.trend === 'subindo' ? 'text-rose-300' : e.trend === 'caindo' ? 'text-emerald-300' : 'text-slate-400'}">(${e.trend})</span></div></div>`).join('')}
           </div>
+          ${livingMarketPartsHtml()}
         </div>
       </div>
     </div>
 
     <div class="grid lg:grid-cols-2 gap-4">
       <div class="card p-4 space-y-2">
-        <h3 class="text-xs font-bold uppercase tracking-wider text-amber-300">Jornal do Morgans (acumulado)</h3>
-        <div class="space-y-1.5 max-h-48 overflow-y-auto scroll-thin text-xs">
-          ${state.morgansNews.length ? state.morgansNews.map(n => `<div class="p-2 rounded bg-slate-900 border border-slate-800"><span class="pill ${n.scope === 'entregue' ? 'bg-emerald-500/20 text-emerald-200' : 'bg-amber-500/20 text-amber-200'} mr-1">${esc(n.scope)}</span> Dia ${n.day}: ${esc(n.headline)}</div>`).join('') : '<div class="text-slate-400">Nenhuma edição acumulada ainda.</div>'}
-        </div>
+        <h3 class="text-xs font-bold uppercase tracking-wider text-amber-300">Jornal, cartazes e faixas</h3>
+        ${livingPressPanelHtml()}
       </div>
       <div class="card p-4 space-y-2.5">
         <div class="flex flex-wrap items-center justify-between gap-2">
@@ -978,7 +1071,7 @@ function renderMundo() {
       </div>
       ${(() => {
         const sea = crewsFilter.sea, tf = crewsFilter.tier, q = crewsFilter.q.trim().toLowerCase();
-        const filt = LIVING_CREWS_600.filter(c =>
+        const filt = livingCrewsView(state).filter(c =>
           (sea === 'Todas' || c.sea === sea) &&
           (tf === 'Todos' || c.tier === tf) &&
           (!q || c.name.toLowerCase().includes(q) || c.culture.toLowerCase().includes(q) || c.captain.toLowerCase().includes(q) || c.background.toLowerCase().includes(q))
@@ -1018,7 +1111,7 @@ function renderMundo() {
   const crNext = document.getElementById('cr-next');
   if (crNext) crNext.onclick = () => { crewsFilter.page++; renderMundo(); };
   el.querySelectorAll('.cr-card').forEach(card => card.addEventListener('click', () => {
-    const c = LIVING_CREWS_600.find(x => x.id === card.dataset.cr);
+    const c = livingCrewsView(state).find(x => x.id === card.dataset.cr);
     if (!c) return;
     openModal(`${c.code} — ${c.name}`, `
       <div class="space-y-3 text-xs">
@@ -1065,57 +1158,39 @@ function renderTripulacao() {
   hydrateCanonRulesAndSupernovas();
   const el = document.getElementById('tab-tripulacao');
   const slots12 = (state.captainCanon && state.captainCanon.shipSlots12) || [];
-  const epithets = (state.captainCanon && state.captainCanon.futureEpithetsCanon) || [];
-  const combatSlots = slots12.filter(s => s.category.startsWith('Combatente'));
-  const supportSlots = slots12.filter(s => !s.category.startsWith('Combatente'));
+  const crewNow = Array.isArray(state.crew) ? state.crew : [];
+  // Vaga 1 é o capitão; as demais são preenchidas na ordem em que a narração trouxe cada tripulante.
+  const filledSlots = slots12.map((sl, i) => {
+    if (i === 0) return Object.assign({}, sl, { holder: captainDisplayName() });
+    const m = crewNow[i - 1];
+    return m ? Object.assign({}, sl, { role: m.role || 'Tripulante', holder: m.name, status: m.combatant ? 'Combatente' : 'Suporte', effect: m.summary || sl.effect }) : sl;
+  });
+  const combatCount = crewNow.filter(m => m && m.combatant).length;
   el.innerHTML = `
     <div class="card p-4 sm:p-5 space-y-3 border-emerald-500/40">
       <div class="flex flex-wrap items-center justify-between gap-2">
         <div>
           <h2 class="font-display text-base font-bold text-emerald-200">Estrutura da Tripulação — 12 Vagas, Funções & Profissões</h2>
-          <p class="text-[11px] text-slate-400">Máximo de 12 tripulantes contando o Capitão (17a, Combatente Corpo a Corpo). Exatamente <strong>4 Combatentes distintos</strong> + <strong>8 Profissões de Suporte</strong>. Cada membro pode acumular especialidade secundária.</p>
+          <p class="text-[11px] text-slate-400">Máximo de 12 tripulantes contando o capitão. Sem ordem fixa e sem teto de combatentes: cada um entra quando a história o trouxer, na função que fizer sentido.</p>
         </div>
         <div class="flex flex-wrap gap-1.5">
-          <span class="pill bg-rose-500/20 text-rose-200 border-rose-400/40">Combatentes: ${combatSlots.length}/4</span>
-          <span class="pill bg-sky-500/20 text-sky-200 border-sky-400/40">Profissões: ${supportSlots.length}/8</span>
-          <span class="pill bg-amber-500/20 text-amber-200 border-amber-400/40">Total: ${slots12.length}/12</span>
+          <span class="pill bg-rose-500/20 text-rose-200 border-rose-400/40">Combatentes: ${combatCount}</span>
+          <span class="pill bg-amber-500/20 text-amber-200 border-amber-400/40">Total: ${crewNow.length + 1}/12</span>
         </div>
       </div>
 
-      <div class="space-y-2">
-        <div class="text-[10px] uppercase tracking-wider font-bold text-rose-300">Combatentes Dedicados (Máx. 4 — estilos distintos)</div>
-        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-2 text-xs">
-          ${combatSlots.map(s => `
-            <div class="dossier-card p-3 space-y-1 border-rose-500/35">
-              <div class="flex items-center justify-between gap-1">
-                <span class="text-[9px] uppercase font-bold text-rose-300">#${s.slot} · ${esc(s.category)}</span>
-                <span class="pill !py-0 !px-1 !text-[9px] ${s.holder === 'Vaga aberta' ? 'bg-slate-800 text-slate-400' : 'bg-emerald-500/20 text-emerald-200'}">${esc(s.status)}</span>
-              </div>
-              <div class="font-bold text-slate-100">${esc(s.role)}</div>
-              <div class="text-[11px] text-amber-200 font-semibold">${esc(s.holder)}</div>
-              <div class="text-[10px] text-slate-300 leading-snug">${esc(s.effect)}</div>
-              <div class="text-[9px] text-sky-300 pt-0.5">Profissão sec.: ${esc(s.secondary)}</div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-2 text-xs">
+        ${filledSlots.map(s => `
+          <div class="dossier-card p-3 space-y-1 ${s.holder === 'A encontrar' ? 'border-slate-700' : 'border-emerald-500/35'}">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-[9px] uppercase font-bold text-sky-300">#${s.slot} · ${esc(s.category)}</span>
+              <span class="pill !py-0 !px-1 !text-[9px] ${s.holder === 'A encontrar' ? 'bg-slate-800 text-slate-400' : 'bg-emerald-500/20 text-emerald-200'}">${esc(s.status)}</span>
             </div>
-          `).join('')}
-        </div>
-      </div>
-
-      <div class="space-y-2 pt-1">
-        <div class="text-[10px] uppercase tracking-wider font-bold text-sky-300">Categorias, Ofícios & Profissões do Navio (8 vagas de suporte)</div>
-        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-2 text-xs">
-          ${supportSlots.map(s => `
-            <div class="dossier-card p-3 space-y-1 border-sky-500/25">
-              <div class="flex items-center justify-between gap-1">
-                <span class="text-[9px] uppercase font-bold text-sky-300">#${s.slot} · ${esc(s.category)}</span>
-                <span class="pill !py-0 !px-1 !text-[9px] ${s.holder === 'Vaga aberta' ? 'bg-slate-800 text-slate-400' : 'bg-amber-500/20 text-amber-200'}">${esc(s.status)}</span>
-              </div>
-              <div class="font-bold text-slate-100">${esc(s.role)}</div>
-              <div class="text-[11px] text-amber-200 font-semibold">${esc(s.holder)}</div>
-              <div class="text-[10px] text-slate-300 leading-snug">${esc(s.effect)}</div>
-              <div class="text-[9px] text-emerald-300 pt-0.5">Profissão sec.: ${esc(s.secondary)}</div>
-            </div>
-          `).join('')}
-        </div>
+            <div class="font-bold text-slate-100">${esc(s.role)}</div>
+            <div class="text-[11px] text-amber-200 font-semibold">${esc(s.holder)}</div>
+            <div class="text-[10px] text-slate-300 leading-snug">${esc(s.effect)}</div>
+          </div>
+        `).join('')}
       </div>
     </div>
 
@@ -1143,7 +1218,7 @@ function renderTripulacao() {
             </div>
             ${m.restedThisScene ? '<div class="text-[10px] text-amber-300">Descansou nesta cena — liberado no próximo dia/cena.</div>' : ''}
           </div>
-        `).join('') : '<div class="p-3 rounded-lg bg-slate-950/75 border border-slate-800 text-slate-300">Tripulação vazia no início da campanha. <strong>Kaelen (Espadachim, 19a)</strong>, <strong>Tavio (Atirador, 18a)</strong> e <strong>Sora (Navegadora, 20a)</strong> entram organicamente no decorrer do <strong>Arco 1</strong>.</div>'}
+        `).join('') : '<div class="p-3 rounded-lg bg-slate-950/75 border border-slate-800 text-slate-300">Tripulação vazia no início. Quem entra, e em qual função, depende da história e das suas escolhas (até 12, contando o capitão).</div>'}
         <div class="pt-2 border-t border-slate-800/80 space-y-1">
           <div class="text-[10px] font-bold uppercase text-sky-300">Catálogo de Atividades do Navio & Ilha (${CREW_ACTIVITIES.length})</div>
           <div class="grid sm:grid-cols-2 gap-1 max-h-36 overflow-y-auto scroll-thin text-[10px]">
@@ -1152,24 +1227,17 @@ function renderTripulacao() {
         </div>
       </div>
 
-      <!-- Alcunhas Futuras (Todos Novatos no Arco 1) -->
+      <!-- Alcunhas conquistadas: nascem só de eventos da história -->
       <div class="card p-4 space-y-2.5 border-amber-500/35">
         <div class="flex items-center justify-between">
-          <h3 class="font-display text-base font-bold text-amber-200">Alcunhas Futuras & Supernovas (Novatos no Arco 1)</h3>
-          <span class="pill bg-slate-900 border-amber-400/40 text-amber-200">3 SN máx. no bando</span>
+          <h3 class="font-display text-base font-bold text-amber-200">Alcunhas & Fama do Bando</h3>
+          <span class="pill bg-slate-900 border-amber-400/40 text-amber-200">${[state.captainCanon, ...crewNow].filter(x => x && x.epithet).length} alcunhas</span>
         </div>
-        <p class="text-[10px] text-slate-400">Ninguém começa famoso ou procurado. Alcunhas e status de Supernova nascem apenas em eventos futuros.</p>
+        <p class="text-[10px] text-slate-400">Ninguém começa famoso ou procurado. Alcunhas e status de Supernova nascem apenas dos feitos narrados.</p>
         <div class="space-y-1.5 max-h-72 overflow-y-auto scroll-thin">
-          ${epithets.map(ep => `
-            <div class="p-2.5 rounded-lg bg-slate-950/80 border border-slate-800 space-y-0.5">
-              <div class="flex flex-wrap items-center justify-between gap-1">
-                <strong class="text-slate-100">${esc(ep.who)}</strong>
-                <span class="pill !py-0 !px-1.5 !text-[9px] bg-violet-500/20 text-violet-200">${esc(ep.supernova)}</span>
-              </div>
-              <div class="text-[11px] text-amber-300 font-semibold">Futura alcunha: ${esc(ep.futureTitle)}</div>
-              <div class="text-[10px] text-slate-400 leading-snug">${esc(ep.note)}</div>
-            </div>
-          `).join('')}
+          ${[{ name: captainDisplayName(), epithet: state.captainCanon && state.captainCanon.epithet }, ...crewNow].filter(x => x && x.epithet).map(x => `
+            <div class="p-2.5 rounded-lg bg-slate-950/80 border border-slate-800"><strong class="text-slate-100">${esc(x.name)}</strong> <span class="text-[11px] text-amber-300 font-semibold">“${esc(x.epithet)}”</span></div>
+          `).join('') || '<div class="p-2.5 rounded-lg bg-slate-950/75 border border-slate-800 text-slate-400">Nenhuma alcunha ainda.</div>'}
         </div>
       </div>
     </div>
@@ -1248,76 +1316,24 @@ function renderTripulacao() {
   `;
   el.querySelectorAll('.rc-accept-btn').forEach(btn => {
     btn.addEventListener('click', () => {
-      const rcId = btn.dataset.rc;
-      const cand = (state.recruitCandidates || []).find(x => String(x.id) === String(rcId));
-      if (!cand) return;
-      const rawCost = typeof cand.cost === 'number'
-        ? cand.cost
-        : Number(String(cand.cost || '0').replace(/[^\d]/g, '')) || 0;
-      if (typeof window !== 'undefined' && window.UVP_RULES_AUTHORITY && typeof window.UVP_RULES_AUTHORITY.validateAction === 'function') {
-        const gate = window.UVP_RULES_AUTHORITY.validateAction('Recrutar ' + cand.name, {
-          actionType: 'RECRUIT',
-          actorId: cand.id,
-          candidate: cand,
-          berriesDelta: rawCost > 0 ? -rawCost : 0,
-          strictCost: rawCost > 0
-        });
-        if (gate && gate.allowed === false) return showToast(gate.reason || 'Recrutamento bloqueado pelas regras.', 'err');
-      }
-      const execRecruit = (tx) => {
-        if (state.crew.length >= 12) return { ok: false, msg: 'Teto da tripulação (12) atingido.' };
-        const idx = state.recruitCandidates.findIndex(x => String(x.id) === String(rcId));
-        if (idx === -1) return { ok: false, msg: 'Candidato não encontrado.' };
-        if (rawCost > 0 && (state.meta.berries || 0) < rawCost) return { ok: false, msg: 'Berries insuficientes (' + rawCost + ' B$).' };
-        const rc = state.recruitCandidates.splice(idx, 1)[0];
-        if (rawCost > 0) state.meta.berries -= rawCost;
-        const memberAge = Number(rc.age || 20);
-        state.crew.push({
-          id: rc.id,
-          name: rc.name,
-          role: rc.role,
-          age: memberAge,
-          lockedAge: memberAge,
-          combatant: Boolean(rc.combatant),
-          voiceActor: rc.voiceActor,
-          timbre: rc.timbre,
-          culture: rc.culture || '',
-          popInspiration: rc.popInspiration || '',
-          stamina: 100
-        });
-        if (typeof enforceLockedAges === 'function') enforceLockedAges();
-        if (!Array.isArray(state.playerCrewHistory)) state.playerCrewHistory = [];
-        state.playerCrewHistory.unshift({ day: state.worldDay, who: rc.name, event: 'Entrada', detail: `Recrutado após evento vivo como ${rc.role}.` });
-        addLedger('TRIPULAÇÃO', `Candidato de evento recrutado: ${rc.name} (${rc.role}${rawCost > 0 ? ' · -' + rawCost + ' B$' : ''}).`);
-        if (typeof window !== 'undefined' && window.UVP_CAUSALITY_ENGINE && typeof window.UVP_CAUSALITY_ENGINE.recordCause === 'function') {
-          window.UVP_CAUSALITY_ENGINE.recordCause({ type: 'CREW_RECRUITED', label: `Recrutamento de ${rc.name} (${rc.role})`, worldDay: state.worldDay || 1, entities: [String(rc.id)], engines: ['UVP_SYSTEMIC_ENGINES', 'UVP_WORLD_SYNC'] });
-        }
-        if (tx) tx.queueEvent('CREW_RECRUITED', { id: rc.id, name: rc.name, role: rc.role, cost: rawCost }, { sourceEngine: 'UVP_SYSTEMIC_ENGINES' });
-        else saveState();
-        return { ok: true, name: rc.name };
-      };
-      let res;
-      if (typeof window !== 'undefined' && window.UVP_TRANSACTION_ENGINE && typeof window.UVP_TRANSACTION_ENGINE.run === 'function') {
-        const txRes = window.UVP_TRANSACTION_ENGINE.run({ name: 'Recrutamento (' + cand.name + ')', idempotencyKey: 'recruit-' + rcId, engines: ['UVP_SYSTEMIC_ENGINES', 'UVP_WORLD_SYNC'], resources: ['crew:roster', 'actor:' + rcId], throwOnResultFalse: true, execute: execRecruit });
-        if (txRes.duplicate) return;
-        res = txRes.ok ? (txRes.result || { ok: true, name: cand.name }) : { ok: false, msg: txRes.error || 'Recrutamento revertido.' };
-      } else {
-        res = execRecruit(null);
-      }
-      if (!res.ok) return showToast(res.msg || 'Não foi possível recrutar.', 'err');
+      // Um só caminho de recrutamento: o motor da tripulação (regras, teto de 12, transação, classe).
+      const ce = (typeof window !== 'undefined') ? window.UVP_CREW_ENGINE : null;
+      if (!ce) return showToast('Motor da tripulação indisponível.', 'err');
+      const res = ce.recruitCandidate(btn.dataset.rc, { source: 'Tripulação' });
+      if (!res || !res.ok) return showToast((res && res.msg) || 'Não foi possível recrutar.', 'err');
       if (typeof updateHeader === 'function') updateHeader();
       (typeof renderTripulacaoV2 === 'function' ? renderTripulacaoV2() : renderTripulacao());
-      showToast(`${res.name} entrou na tripulação!`, 'ok');
+      showToast(`${res.member.name} entrou no bando como ${res.crewClass}.`, 'ok');
     });
   });
     // manual btn-add-crew removed
     // manual routine-btn removed
   // Append Individual Crew Logbook (Diário de Bordo por Tripulante)
   if (!state.crewDiaries) state.crewDiaries = {};
-  const diaryNames = [state.meta.captainName || 'Capitão (17a)', ...(state.crew || []).map(m => m.name)];
+  const diaryNames = [state.meta.captainName || 'Capitão', ...(state.crew || []).map(m => m.name)];
   diaryNames.forEach(nm => {
     if (!Array.isArray(state.crewDiaries[nm])) {
-      state.crewDiaries[nm] = [{ day: state.worldDay || 1, scene: state.meta.sceneNumber || 0, text: `Diário de bordo aberto para ${nm} (Fantasma das Chamas · Lavender).` }];
+      state.crewDiaries[nm] = [{ day: state.worldDay || 1, scene: state.meta.sceneNumber || 0, text: `Diário de bordo aberto para ${nm} (${crewDisplayName()} · ${shipDisplayName()}).` }];
     }
   });
   const diaryWrap = document.createElement('div');
@@ -1325,8 +1341,8 @@ function renderTripulacao() {
   diaryWrap.innerHTML = `
     <div class="flex flex-wrap items-center justify-between gap-2">
       <div>
-        <h3 class="font-display text-base font-bold text-amber-200">Diário de Bordo Individual (${diaryNames.length}) — Fantasma das Chamas</h3>
-        <p class="text-[10px] text-slate-400">Cada tripulante mantém seu próprio diário salvo para continuidade total (navio travado: <strong>Lavender</strong>).</p>
+        <h3 class="font-display text-base font-bold text-amber-200">Diário de Bordo Individual (${diaryNames.length}) — ${esc(crewDisplayName())}</h3>
+        <p class="text-[10px] text-slate-400">Cada tripulante mantém seu próprio diário salvo para continuidade total (navio: <strong>${esc(shipDisplayName())}</strong>).</p>
       </div>
       <span class="pill bg-emerald-500/20 text-emerald-200">Auto-Save Local</span>
     </div>
@@ -1368,7 +1384,7 @@ function renderTripulacao() {
 }
 
 function renderCodex() {
-  ensureItems5000();
+  ensureItemsCatalog();
   const el = document.getElementById('tab-codex');
   if (el && typeof window !== 'undefined' && window.UVP_CODEX_HUB && typeof window.UVP_CODEX_HUB.renderUnifiedCodex === 'function') {
     window.UVP_CODEX_HUB.renderUnifiedCodex(el);
@@ -1394,7 +1410,7 @@ function renderCodex() {
       <div class="flex flex-wrap items-center justify-between gap-2">
         <div>
           <h2 class="font-display text-lg font-bold text-amber-200">Códex de ${ALL_ISLANDS.length.toLocaleString('pt-BR')} Ilhas (Mesmo Mundo)</h2>
-          <p class="text-xs text-slate-400">Inclui ilhas de culturas Naruto, Jujutsu, Black Clover, X-Men e Heroicas — todas como rumor até visita.</p>
+          <p class="text-xs text-slate-400">Ilhas das 12 tradições do mundo único, com rank preso à faixa da região. Só Ilhas Secretas e Lendárias ficam como rumor até a visita.</p>
         </div>
         <div class="flex flex-wrap gap-2">
           <select id="codex-sea" class="px-2 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-xs text-slate-100">
@@ -1497,10 +1513,10 @@ function renderCodex() {
   document.getElementById('codex-prev').onclick = () => { if (codexFilter.page > 1) { codexFilter.page--; renderCodex(); } };
   document.getElementById('codex-next').onclick = () => { if (codexFilter.page < pages) { codexFilter.page++; renderCodex(); } };
 
-  // Append 5.000 Items & Armas catalog inside Códex
+  // Catálogo de armas, artefatos e equipamentos (12 tradições + curados) dentro do Códex
   const itQ = itemsFilter.q.trim().toLowerCase();
-  ensureItems5000();
-  const itFiltered = ITEMS_5000.filter(it => {
+  ensureItemsCatalog();
+  const itFiltered = ITEMS_CATALOG.filter(it => {
     if (itemsFilter.kind !== 'Todos' && it.kind !== itemsFilter.kind) return false;
     if (itemsFilter.tier !== 'Todos' && it.tier !== itemsFilter.tier) return false;
     if (itemsFilter.method !== 'Todos' && !it.method.toLowerCase().includes(itemsFilter.method.toLowerCase())) return false;
@@ -1517,8 +1533,8 @@ function renderCodex() {
   itWrap.innerHTML = `
     <div class="flex flex-wrap items-center justify-between gap-2">
       <div>
-        <h2 class="font-display text-base font-bold text-amber-200">Códex de Armas & Itens (${ITEMS_5000.length.toLocaleString('pt-BR')} registros)</h2>
-        <p class="text-[11px] text-slate-400">Maioria armas (espadas, katanas, machados, adagas, lanças, arcos, rifles, manoplas, martelos...), mais itens lendários, de competição, da Marinha, do Mercado Negro e <strong>itens Meme</strong>. Inspirados em animes, Marvel e DC. <strong>Sem personalidade.</strong></p>
+        <h2 class="font-display text-base font-bold text-amber-200">Códex de Armas & Itens (${ITEMS_CATALOG.length.toLocaleString('pt-BR')} registros)</h2>
+        <p class="text-[11px] text-slate-400">Armas, defesas, acessórios e consumíveis das 12 tradições do mundo, mais as peças curadas (lendárias, da Marinha, do Mercado Negro e <strong>itens Meme</strong>). Cada item tem rank E–SSS, eixo de combate e ilha de origem dentro da faixa da região.</p>
       </div>
       <span class="pill bg-amber-500/20 text-amber-200 tabular-nums">${itFiltered.length.toLocaleString('pt-BR')} encontrados</span>
     </div>
@@ -1694,7 +1710,7 @@ function renderCodex() {
         <div class="p-2.5 rounded-lg bg-slate-900/90 border border-slate-800 text-xs space-y-1">
           <div class="flex items-start justify-between gap-1.5">
             <strong class="text-slate-100 leading-tight">${esc(j.name)}</strong>
-            <span class="pill !py-0 !px-1.5 !text-[9px] ${j.rank === 'SS' ? 'bg-rose-900/70 text-rose-200' : j.rank === 'S' ? 'bg-amber-900/70 text-amber-200' : 'bg-slate-800 text-slate-200'}">Rank ${esc(j.rank)}</span>
+            <span class="pill !py-0 !px-1.5 !text-[9px] ${getTierBadge(j.tier || j.rank)}">Rank ${esc(j.tier || j.rank)}</span>
           </div>
           <div class="flex flex-wrap gap-1 text-[10px] text-amber-200/90">
             <span>${esc(j.category)}</span> · <span>${esc(j.nature)}</span> · <span class="text-slate-400">${esc(j.origin)}</span>
@@ -1780,7 +1796,7 @@ function renderCodex() {
         <div class="p-2.5 rounded-lg bg-slate-900/90 border border-slate-800 text-xs space-y-1">
           <div class="flex items-start justify-between gap-1.5">
             <strong class="text-slate-100 leading-tight">${esc(j.name)}</strong>
-            <span class="pill !py-0 !px-1.5 !text-[9px] ${j.grade === 'Grau Especial' ? 'bg-rose-900/70 text-rose-200' : 'bg-slate-800 text-amber-200'}">${esc(j.grade)}</span>
+            <span class="flex items-center gap-1"><span class="text-[9px] text-amber-200">${esc(j.grade)}</span><span class="pill !py-0 !px-1.5 !text-[9px] ${getTierBadge(j.tier)}">Rank ${esc(j.tier)}</span></span>
           </div>
           <div class="flex flex-wrap gap-1 text-[10px] text-rose-200/90">
             <span>${esc(j.category)}</span> · <span class="text-slate-400">${esc(j.origin)}</span>
@@ -1859,7 +1875,7 @@ function renderCodex() {
         <div class="p-2.5 rounded-lg bg-slate-900/90 border border-slate-800 text-xs space-y-1">
           <div class="flex items-start justify-between gap-1.5">
             <strong class="text-slate-100 leading-tight">${esc(p.stage)}</strong>
-            <span class="pill !py-0 !px-1.5 !text-[9px] bg-slate-800 text-sky-200">${esc(p.system)}</span>
+            <span class="flex items-center gap-1"><span class="pill !py-0 !px-1.5 !text-[9px] bg-slate-800 text-sky-200">${esc(p.system)}</span><span class="pill !py-0 !px-1.5 !text-[9px] ${getTierBadge(p.tier)}">Rank ${esc(p.tier)}</span></span>
           </div>
           <div class="text-[10px] text-amber-200/90">${esc(p.sub)} · <span class="text-slate-400">${esc(p.rank)}</span></div>
           <div class="text-[11px] text-slate-300 leading-snug">${esc(p.desc)}</div>
@@ -1956,8 +1972,8 @@ function renderBanco() {
         <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Shichibukai</span><strong class="text-sky-200">${shichibukaiCount}</strong></div>
         <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Yonkou / Alm.</span><strong class="text-sky-200">${yonkouCount} / ${admiralsCount}</strong></div>
         <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Akuma no Mi</span><strong class="text-violet-200">${(state.fruits || []).length}</strong></div>
-        <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Personagens</span><strong class="text-emerald-200">${typeof CHARACTERS_2000 !== 'undefined' ? CHARACTERS_2000.length.toLocaleString('pt-BR') : 2000}</strong></div>
-        <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Itens Códex</span><strong class="text-amber-200">${typeof ITEMS_5000 !== 'undefined' ? ITEMS_5000.length.toLocaleString('pt-BR') : 5000}</strong></div>
+        <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Pessoas conhecidas</span><strong class="text-emerald-200">${(state.npcs || []).filter(n => n && n.status !== 'rumor').length}</strong></div>
+        <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Itens Códex</span><strong class="text-amber-200">${typeof ITEMS_CATALOG !== 'undefined' ? ITEMS_CATALOG.length.toLocaleString('pt-BR') : 0}</strong></div>
         <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Bestiário</span><strong class="text-rose-200">${(state.bestiary || []).length}</strong></div>
         <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Glossário</span><strong class="text-slate-100">${(state.glossary || []).length}</strong></div>
         <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Cartazes</span><strong class="text-amber-200">${(state.bountyBoard || []).length}</strong></div>
@@ -1969,30 +1985,14 @@ function renderBanco() {
     <div class="card p-4 space-y-3 border-sky-500/40">
       <div class="flex flex-wrap items-center justify-between gap-2">
         <div>
-          <h3 class="font-display text-base font-bold text-sky-200">Bateria de Testes (a cada 10 cenas) & Limpeza de Testes</h3>
-          <p class="text-[11px] text-slate-400">Exige Dossiês (NPC+Item), Combate Naval, Mercado/Dívida, Prisioneiro, Cartaz, Marinha, Moral, Clima e Auditoria.</p>
+          <h3 class="font-display text-base font-bold text-sky-200">Bateria de continuidade (a cada 10 cenas)</h3>
+          <p class="text-[11px] text-slate-400">Confere catálogos, travas, saves e auditoria, sem mexer na história.</p>
         </div>
         <div class="flex flex-wrap gap-1.5">
           <button id="btn-run-battery10" class="px-3 py-1.5 rounded-lg bg-emerald-500 text-slate-950 font-bold text-xs">Rodar Bateria Agora</button>
-          <button id="btn-run-2scenes" class="px-3 py-1.5 rounded-lg bg-sky-500/25 border border-sky-400/50 text-sky-100 font-semibold text-xs">Testar 2 Cenas</button>
-          <button id="btn-purge-tests" class="px-3 py-1.5 rounded-lg bg-rose-500/20 border border-rose-400/50 text-rose-200 font-semibold text-xs">Limpar Testes</button>
         </div>
       </div>
-      ${(state.savedTestScenes || []).length ? state.savedTestScenes.map(sc => `
-        <div class="p-3 rounded-lg bg-slate-900 border border-emerald-500/35 text-xs space-y-1.5">
-          <div class="flex flex-wrap items-center justify-between gap-2">
-            <strong class="text-emerald-200">${esc(sc.title)}</strong>
-            <span class="pill !py-0 !px-1.5 !text-[9px] bg-emerald-500/20 text-emerald-200">Salva · Dia ${sc.day} · Cena ${sc.sceneNumber}</span>
-          </div>
-          <p class="text-slate-300 text-[11px]">${esc(sc.premise)}</p>
-          <p class="text-amber-200/90 text-[11px]">${esc(sc.outcome)}</p>
-          <div class="flex flex-wrap gap-1 pt-1">
-            ${(sc.systemsChecked || []).map(tag => `<span class="pill !py-0 !px-1.5 !text-[9px] bg-slate-800 text-slate-200">${esc(tag)}</span>`).join('')}
-          </div>
-        </div>
-      `).join('') : '<div class="text-xs text-slate-400">Nenhuma cena de teste salva ainda. Clique no botão para rodar as 2 cenas em sequência e salvar a Cena 1.</div>'}
-      ${state.lastStressReport ? `<div class="p-2.5 rounded bg-slate-950 border border-slate-800 text-[11px] space-y-0.5 text-slate-300"><div class="text-sky-300 font-semibold">Relatório (${esc(state.lastStressReport.when)}):</div>${state.lastStressReport.lines.map(l => `<div>• ${esc(l)}</div>`).join('')}</div>` : ''}
-      ${(state.auditBatteryLogs || []).length ? `<div class="p-2.5 rounded-lg bg-slate-950/90 border border-emerald-500/35 text-[11px] space-y-1"><div class="flex justify-between"><strong class="text-emerald-300">Última Bateria (10 cenas): ${esc(state.auditBatteryLogs[0].when)}</strong><span class="text-amber-200 font-bold">${state.auditBatteryLogs[0].passed}/${state.auditBatteryLogs[0].total} OK</span></div><div class="grid sm:grid-cols-3 gap-1">${state.auditBatteryLogs[0].checks.map(ck => `<div class="${ck.ok ? 'text-emerald-200' : 'text-rose-300'}">${ck.ok ? '✓' : '✗'} ${esc(ck.name)}</div>`).join('')}</div></div>` : '<div class="text-[11px] text-slate-400">Nenhuma cena fictícia de teste salva. A bateria roda automaticamente a cada 10 cenas (ou clique em <strong>Rodar Bateria Agora</strong>).</div>'}
+      ${(state.auditBatteryLogs || []).length ? `<div class="p-2.5 rounded-lg bg-slate-950/90 border border-emerald-500/35 text-[11px] space-y-1"><div class="flex justify-between"><strong class="text-emerald-300">Última Bateria (10 cenas): ${esc(state.auditBatteryLogs[0].when)}</strong><span class="text-amber-200 font-bold">${state.auditBatteryLogs[0].passed}/${state.auditBatteryLogs[0].total} OK</span></div><div class="grid sm:grid-cols-3 gap-1">${state.auditBatteryLogs[0].checks.map(ck => `<div class="${ck.ok ? 'text-emerald-200' : 'text-rose-300'}">${ck.ok ? '✓' : '✗'} ${esc(ck.name)}</div>`).join('')}</div></div>` : '<div class="text-[11px] text-slate-400">Nenhuma bateria ainda. Ela roda automaticamente a cada 10 cenas (ou clique em <strong>Rodar Bateria Agora</strong>).</div>'}
     </div>
     <div class="card p-4 space-y-2.5 border-amber-500/30">
       <div class="flex flex-wrap items-center justify-between gap-2">
@@ -2069,98 +2069,6 @@ function renderBanco() {
   renderChronicle500Card(el);
   adb50EnsureTopButton();
   if (window.UVP_HUB && typeof window.UVP_HUB.renderUvpHub === 'function') window.UVP_HUB.renderUvpHub();
-}
-
-function renderLocal() {
-  const el = document.getElementById('tab-local');
-  const isl = getCurrentIslandInfo();
-  const locName = isl ? isl.name : '';
-  const linkedQuests = state.quests.filter(q => !q.island || q.island === locName || q.island === 'Geral');
-  const legacyPresence = (window.UVP_LOCATION_PRESENCE_ENGINE && typeof window.UVP_LOCATION_PRESENCE_ENGINE.getPresenceSnapshot === 'function')
-    ? window.UVP_LOCATION_PRESENCE_ENGINE.getPresenceSnapshot({ island: isl, includeRumors: false })
-    : null;
-  const linkedNpcs = legacyPresence
-    ? (legacyPresence.context.isAtSea ? legacyPresence.seaEncounters : legacyPresence.presentOnIsland)
-    : state.npcs.filter(n => n && n.alive !== false && n.status !== 'rumor' && n.island && n.island !== 'Geral' && n.island === locName);
-  const linkedFacs = isl ? state.factions.filter(f => f.culture === isl.culture || f.region.toLowerCase().includes('todos')) : state.factions;
-  const linkedFruits = isl ? (state.fruits || []).filter(fr => fr.sea === isl.sea) : [];
-  const linkedEvents = (state.rareEvents || []).filter(ev => !ev.island || ev.island === locName || ev.island === 'Mar aberto');
-
-  el.innerHTML = `
-    <div class="card p-4 space-y-3 border-amber-500/35">
-      <div class="flex flex-wrap items-center justify-between gap-2">
-        <div>
-          <span class="pill bg-amber-500/20 text-amber-200 border-amber-400/40 mb-1">Hub da Ilha Atual</span> ${isl && isl.islandType ? `<span class="pill ml-1 mb-1 ${getIslandTypeMeta(isl.islandType).badge}">${esc(getIslandTypeMeta(isl.islandType).label)}</span>` : ''}
-          <h2 class="font-display text-lg font-bold text-white">${esc(isl ? isl.name : 'Nenhuma ilha definida')}</h2>
-          <p class="text-xs text-slate-400">${isl ? `${esc(isl.sea)} · ${esc(isl.culture)} · Perigo ${isl.danger}/10 · Postura: ${esc(isl.stance)}` : 'Escolha uma ilha abaixo ou inicie a campanha em Jogar.'}</p>
-        </div>
-        <div class="flex flex-wrap items-center gap-2">
-          <select id="local-mode-toggle" class="px-2.5 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-xs text-slate-100">
-            <option value="docked" ${state.meta.mode === 'docked' ? 'selected' : ''}>Atracado na ilha</option>
-            <option value="sea" ${state.meta.mode === 'sea' ? 'selected' : ''}>Em mar aberto</option>
-          </select>
-          <select id="local-pick-island" class="max-w-[210px] px-2.5 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-xs text-slate-100">
-            <option value="">Ir para ilha do Códex...</option>
-            ${ALL_ISLANDS.slice(0, 60).map(i => `<option value="${i.code}">${i.code} — ${esc(i.name)} (${i.sea})</option>`).join('')}
-          </select>
-        </div>
-      </div>
-
-      ${isl && isl.background ? `
-      <div class="p-3 rounded-xl bg-slate-900/90 border border-slate-800 space-y-2 text-xs">
-        <div class="text-slate-200 leading-relaxed">${esc(isl.background)}</div>
-        <div class="grid sm:grid-cols-3 gap-2 pt-1">
-          <div class="p-2 rounded bg-slate-950 border border-slate-800"><span class="text-[10px] text-slate-400 block">Autoridade</span>${esc(isl.authority || 'Local')}</div>
-          <div class="p-2 rounded bg-slate-950 border border-slate-800"><span class="text-[10px] text-slate-400 block">Economia</span>${esc(isl.economy || 'Comércio local')}</div>
-          <div class="p-2 rounded bg-rose-950/30 border border-rose-500/30 text-rose-200"><span class="text-[10px] block font-bold">Problema atual</span>${esc(isl.currentConflict || 'Nenhum confirmado')}</div>
-        </div>
-        ${isl.rumorHook ? `<div class="text-[11px] text-violet-300">${esc(isl.rumorHook)}</div>` : ''}
-      </div>` : ''}
-
-      <div class="grid sm:grid-cols-4 gap-2 text-xs">
-        <div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Clima</div><div class="font-semibold text-slate-100">${esc(state.meta.weather)}</div></div>
-        <div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Mar</div><div class="font-semibold text-slate-100">${esc(state.meta.sea)}</div></div>
-        <div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Reputação no mar</div><div class="font-semibold text-sky-300">${esc((state.regionReputations.find(r => r.region === (isl ? isl.sea : state.meta.startingSea)) || { stance: 'Desconhecido' }).stance)}</div></div>
-        <div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Tempo</div><div class="font-semibold text-amber-300">Dia Mundial ${state.worldDay}</div></div>
-      </div>
-    </div>
-
-    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
-      <div class="card p-3.5 space-y-2">
-        <h3 class="font-bold uppercase tracking-wider text-amber-300">Missões ligadas (${linkedQuests.length})</h3>
-        ${linkedQuests.length ? linkedQuests.map(q => `<div class="p-2 rounded bg-slate-900 border border-slate-800"><strong>${esc(q.title)}</strong><div class="text-[10px] text-emerald-300">${esc(q.nextStep)}</div></div>`).join('') : '<div class="text-slate-400">Nenhuma missão nesta ilha.</div>'}
-      </div>
-      <div class="card p-3.5 space-y-2">
-        <h3 class="font-bold uppercase tracking-wider text-emerald-300">NPCs / Aliados (${linkedNpcs.length})</h3>
-        ${linkedNpcs.length ? linkedNpcs.map(n => `<div class="p-2 rounded bg-slate-900 border border-slate-800"><strong>${esc(n.name)}</strong> · ${esc(n.role)}</div>`).join('') : '<div class="text-slate-400">Nenhum NPC nesta ilha ainda.</div>'}
-      </div>
-      <div class="card p-3.5 space-y-2">
-        <h3 class="font-bold uppercase tracking-wider text-rose-300">Facções na área (${linkedFacs.length})</h3>
-        ${linkedFacs.map(f => `<div class="p-2 rounded bg-slate-900 border border-slate-800"><strong>${esc(f.name)}</strong><div class="text-[10px] text-slate-400">Relógio ${f.clock}/${f.maxClock} · Calor ${f.heat}/5</div></div>`).join('')}
-      </div>
-      <div class="card p-3.5 space-y-2">
-        <h3 class="font-bold uppercase tracking-wider text-violet-300">Frutas no mar (${linkedFruits.length})</h3>
-        ${linkedFruits.length ? linkedFruits.map(fr => `<div class="p-2 rounded bg-slate-900 border border-slate-800"><strong>${esc(fr.name)}</strong><div class="text-[10px] text-violet-200">${esc(fr.status)}</div></div>`).join('') : '<div class="text-slate-400">Nenhum rumor de fruta neste mar.</div>'}
-      </div>
-    </div>
-
-    <div class="card p-4 space-y-2 text-xs">
-      <h3 class="font-bold uppercase tracking-wider text-sky-300">Eventos ligados à ilha atual (${linkedEvents.length})</h3>
-      ${linkedEvents.length ? `<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2">${linkedEvents.slice(0, 6).map(ev => `<div class="p-2 rounded bg-slate-900 border border-slate-800"><strong>${esc(ev.title)}</strong><div class="text-[10px] text-amber-300">${esc(ev.result || '')}</div></div>`).join('')}</div>` : '<div class="text-slate-400">Nenhum evento registrado nesta ilha ainda.</div>'}
-    </div>
-  `;
-
-  document.getElementById('local-mode-toggle').onchange = e => {
-    state.meta.mode = e.target.value;
-    addLedger('LOCAL', `Situação alterada para ${state.meta.mode === 'docked' ? 'atracado na ilha' : 'em mar aberto'}.`);
-    saveState(); (typeof renderLocalV2 === 'function' ? renderLocalV2() : renderLocal());
-  };
-  document.getElementById('local-pick-island').onchange = e => {
-    const code = e.target.value;
-    if (!code) return;
-    const found = ALL_ISLANDS.find(i => i.code === code);
-    if (found) setCurrentIsland(found);
-  };
 }
 
 function renderMesa() {
@@ -2389,10 +2297,6 @@ function renderMesa() {
   };
   const btnBat = document.getElementById('btn-run-battery10');
   if (btnBat) btnBat.onclick = () => { const r = run10SceneAuditBattery('manual'); saveState(); renderMesa(); showToast(`Bateria concluída: ${r.passed}/${r.total} OK!`, 'ok'); };
-  const btnPurge = document.getElementById('btn-purge-tests');
-  if (btnPurge) btnPurge.onclick = () => purgeFictionalTestScenes();
-  const btn2s = document.getElementById('btn-run-2scenes');
-  if (btn2s) btn2s.onclick = () => runTwoSceneStressTest();
   document.getElementById('btn-vec-search').onclick = () => {
     const q = document.getElementById('vec-query').value.trim();
     const res = vectorSearch(q, { includeHiddenTruth: true });
@@ -2451,13 +2355,12 @@ function renderMesa() {
     if (window.UVP_MEGA_UPGRADE_V2 && typeof window.UVP_MEGA_UPGRADE_V2.injectMesaVerificationPanel === 'function') window.UVP_MEGA_UPGRADE_V2.injectMesaVerificationPanel(mEl);
     if (window.UVP_VISUAL_DIRECTOR_V3 && typeof window.UVP_VISUAL_DIRECTOR_V3.enhanceMesaPanelV3 === 'function') window.UVP_VISUAL_DIRECTOR_V3.enhanceMesaPanelV3(mEl);
     if (window.UVP_LORE_ATLAS && typeof window.UVP_LORE_ATLAS.renderMesaLoreAudit === 'function') window.UVP_LORE_ATLAS.renderMesaLoreAudit(mEl);
+    // Console único da Mesa Mestre (13 remove os painéis legados e desenha o console de 09).
     if (window.UVP_UNIFIED_PANELS && typeof window.UVP_UNIFIED_PANELS.renderMesa === 'function') {
       window.UVP_UNIFIED_PANELS.renderMesa(mEl);
-    } else {
-      if (window.UVP_ENGINES_V6 && typeof window.UVP_ENGINES_V6.renderMesaV6Panel === 'function') window.UVP_ENGINES_V6.renderMesaV6Panel(mEl);
-      if (window.UVP_CAUSALITY_ENGINE && typeof window.UVP_CAUSALITY_ENGINE.renderMesaCausalPanel === 'function') window.UVP_CAUSALITY_ENGINE.renderMesaCausalPanel(mEl);
+    } else if (window.UVP_CODEX_HUB && typeof window.UVP_CODEX_HUB.renderUnifiedMesa === 'function') {
+      window.UVP_CODEX_HUB.renderUnifiedMesa(mEl);
     }
-    if (window.UVP_CODEX_HUB && typeof window.UVP_CODEX_HUB.renderUnifiedMesa === 'function') window.UVP_CODEX_HUB.renderUnifiedMesa(mEl);
   }
 }
 
@@ -2512,12 +2415,13 @@ function renderMecanicas() {
           <div class="space-y-1.5">
             ${(state.blackMarketLots || []).map(lot => {
               const canAfford = state.meta.berries >= lot.price;
+              const lotRank = (typeof rankOf === 'function' ? rankOf('item', lot) : null) || 'C';
               const lbg = (window.UVP_BACKGROUND_ENGINE && typeof window.UVP_BACKGROUND_ENGINE.enrichEntity === 'function')
                 ? window.UVP_BACKGROUND_ENGINE.enrichEntity('item', lot, { forGm: false })
                 : null;
               return `
                 <div class="p-2 rounded bg-slate-900 border border-slate-800 flex items-center justify-between gap-2">
-                  <div class="min-w-0"><strong>${esc(lot.item)}</strong><div class="text-[10px] text-slate-400">${esc(lot.note)}</div>${lbg ? `<div class="text-[10px] text-violet-300/90">${esc(lbg.popInspiration)} · ${esc(lbg.signatureTrait)}</div>` : ''}</div>
+                  <div class="min-w-0"><strong>${esc(lot.item)}</strong> <span class="pill !py-0 !px-1 !text-[9px] ${getTierBadge(lotRank)}">Rank ${esc(lotRank)}</span><div class="text-[10px] text-slate-400">${esc(lot.note)}</div>${lbg ? `<div class="text-[10px] text-violet-300/90">${esc(lbg.popInspiration)} · ${esc(lbg.signatureTrait)}</div>` : ''}</div>
                   <button data-lot="${lot.id}" ${canAfford ? '' : 'disabled'} class="bm-buy-btn shrink-0 px-2 py-1 rounded text-[10px] font-semibold ${canAfford ? 'bg-amber-500/20 border border-amber-400/50 text-amber-200' : 'bg-slate-800 border border-slate-700 text-slate-500 cursor-not-allowed'}">${fmtBerries(lot.price)}</button>
                 </div>
               `;
@@ -2574,6 +2478,7 @@ function renderMecanicas() {
               <div class="flex gap-1">
                 <button data-pr="${pr.id}" data-act="interrogar" class="pr-btn px-2 py-0.5 rounded bg-amber-500/20 text-amber-200 text-[10px]">Interrogar</button>
                 <button data-pr="${pr.id}" data-act="libertar" class="pr-btn px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-200 text-[10px]">Libertar</button>
+                <button data-pr="${pr.id}" class="pr-deliver-btn px-2 py-0.5 rounded bg-sky-500/20 text-sky-200 text-[10px]" title="Só no porto, com a Marinha neste mar">Entregar à Marinha</button>
               </div>
             </div>
           `).join('') : '<div class="text-slate-400">Nenhum prisioneiro a bordo. Capturas só são registradas automaticamente quando ocorrem em cena na história (sem registro manual). Manter presos consome comida e aumenta risco de fuga.</div>'}
@@ -2612,9 +2517,9 @@ function renderMecanicas() {
           <div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Madeira</div><div class="font-bold text-amber-200">${sp.madeira ?? 10}</div></div>
           <div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Risco tempestade</div><div class="font-bold text-rose-200">${sv.stormRisk}%</div></div>
         </div>
+        <div id="sv-forecast" class="text-[10px] text-slate-300">${((fc) => fc.map(f => `<span class="inline-block mr-2"><span class="text-slate-400 tabular-nums">Dia ${f.day}</span> ${esc(f.forecast)}</span>`).join('') + (fc.every(f => f.kind === null) ? '<span class="text-slate-500">Sem navegador a bordo, o tempo de amanhã é palpite.</span>' : ''))(forecastWeather3Days())}</div>
         <div class="flex flex-wrap gap-1.5">
-          <button id="btn-sv-day" class="px-2.5 py-1 rounded bg-violet-500/25 border border-violet-400/50 text-violet-100 text-[10px] font-semibold">Simular 1 dia de travessia</button>
-          <button id="btn-sv-resupply" class="px-2.5 py-1 rounded bg-emerald-500/20 border border-emerald-400/50 text-emerald-200 text-[10px] font-semibold">Reabastecer no porto (-3.000 B$)</button>
+          <button id="btn-sv-resupply" class="px-2.5 py-1 rounded bg-emerald-500/20 border border-emerald-400/50 text-emerald-200 text-[10px] font-semibold">${(() => { const E = window.UVP_ECON_ENGINE; const qs = E ? ['water', 'supplies'].map(k => E.provisionQuote(k, true)) : []; const cost = qs.filter(q => q.ok).reduce((a, q) => a + q.cost, 0); return qs.length && qs.every(q => q.ok) ? (cost ? 'Reabastecer no porto (' + cost.toLocaleString('pt-BR') + ' B$)' : 'Navio abastecido') : 'Porto sem venda'; })()}</button>
         </div>
         <div class="text-[10px] text-slate-400 truncate">${esc((sv.log && sv.log[0]) || '')}</div>
       </div>
@@ -2647,19 +2552,23 @@ function renderMecanicas() {
     return spec.execute(null);
   };
 
+  /** Pergunta à autoridade de regras e avisa o jogador; true = barrada. */
+  const uiGate = (actionId, meta) => {
+    const blocked = playerGate(actionId, meta);
+    if (blocked) showToast(blocked.msg, 'err');
+    return Boolean(blocked);
+  };
+
   // Wire Black Market (only active when physically at a Black Market & enough Berries)
   el.querySelectorAll('.bm-buy-btn').forEach(b => b.addEventListener('click', () => {
     const lotId = b.dataset.lot;
     const lotPreview = (state.blackMarketLots || []).find(x => x.id === lotId);
     if (!lotPreview) return;
-    if (typeof window !== 'undefined' && window.UVP_RULES_AUTHORITY && typeof window.UVP_RULES_AUTHORITY.validateAction === 'function') {
-      const gate = window.UVP_RULES_AUTHORITY.validateAction('Comprar no Mercado Negro: ' + lotPreview.item, { berriesDelta: -lotPreview.price, strictCost: true });
-      if (gate && gate.allowed === false) return showToast(gate.reason || 'Compra bloqueada pelas regras.', 'err');
-    }
+    if (uiGate('black_market_buy', { berriesDelta: -lotPreview.price, strictCost: true })) return;
     const res = runUiTx({
       name: 'Compra Mercado Negro (' + lotPreview.item + ')',
       idempotencyKey: 'bm-buy-' + lotId,
-      engines: ['UVP_ECON_ENGINE', 'UVP_CRAFT_ENGINE', 'UVP_WORLD_SYNC'],
+      engines: ['UVP_ECON_ENGINE', 'UVP_CRAFT_ENGINE', 'UVP_WORLD_SYNC', 'UVP_LIVING_WORLD'],
       resources: ['player:berries', 'market:' + lotId],
       execute: (tx) => {
         if (!isAtBlackMarket()) return { ok: false, msg: 'Você não está em um Mercado Negro!' };
@@ -2670,10 +2579,11 @@ function renderMecanicas() {
         state.meta.berries -= lot.price;
         const itemEntry = ensureItemProfile({ id: 'inv-' + lot.id, item: lot.item, kind: lot.kind || 'Mercado Negro', qty: 1, note: 'Comprado no Mercado Negro.', background: lot.background, description: lot.description, traits: lot.traits, historyLog: [...(lot.historyLog || []), { day: state.worldDay, text: 'Adquirido no Mercado Negro.' }] }, lot.item, lot.kind);
         state.shipInventory.unshift(itemEntry);
-        if (typeof window !== 'undefined' && window.UVP_WORLD_SYNC) window.UVP_WORLD_SYNC.syncInventory('ship');
         state.reputationAxes.streetCred += 2;
         state.blackMarketLots.splice(idx, 1);
         addLedger('MERCADO', `Compra clandestina: ${lot.item} (${fmtBerries(lot.price)}).`);
+        // O balcão sabe quem comprou: a nota com a Rede do Lacre sobe quando a notícia chega a ela.
+        if (typeof window !== 'undefined' && window.UVP_LIVING_WORLD) window.UVP_LIVING_WORLD.recordDeed({ kind: 'mercado-negro', key: lot.id });
         if (typeof window !== 'undefined' && window.UVP_CAUSALITY_ENGINE) {
           window.UVP_CAUSALITY_ENGINE.recordCause({ type: 'BLACK_MARKET_PURCHASE', label: `Mercado Negro: ${lot.item} (-${lot.price} B$)`, worldDay: state.worldDay || 1, entities: [lot.id], engines: ['UVP_ECON_ENGINE', 'UVP_WORLD_SYNC'] });
         }
@@ -2690,6 +2600,7 @@ function renderMecanicas() {
 
   const loanBtn = document.getElementById('btn-take-loan');
   if (loanBtn) loanBtn.onclick = () => {
+    if (uiGate('clandestine_loan')) return;
     const res = runUiTx({
       name: 'Empréstimo clandestino (20.000 B$)',
       engines: ['UVP_ECON_ENGINE', 'UVP_SOCIAL_MEMORY'],
@@ -2718,6 +2629,10 @@ function renderMecanicas() {
   el.querySelectorAll('.pr-btn').forEach(b => b.addEventListener('click', () => {
     const prId = b.dataset.pr;
     const act = b.dataset.act;
+    const held = state.prisonersList.find(x => x.id === prId);
+    // Preso de save antigo só tem o texto do status.
+    const talked = Boolean(held && (held.interrogated || /^Interrogado/.test(String(held.status || ''))));
+    if (act === 'interrogar' ? uiGate('interrogate_prisoner', { actorId: prId, done: talked }) : uiGate('free_prisoner', { actorId: prId })) return;
     const res = runUiTx({
       name: 'Ação de prisioneiro (' + act + ')',
       engines: ['UVP_SOCIAL_MEMORY', 'UVP_WORLD_SYNC'],
@@ -2729,6 +2644,7 @@ function renderMecanicas() {
         if (act === 'interrogar') {
           state.rumors.unshift({ day: state.worldDay, source: `Interrogatório (${pr.name})`, trueVersion: 'Rota secreta de patrulha revelada sob pressão.', spreadVersion: 'Boato diz que houve tortura no cais.', state: 'novo' });
           state.reputationAxes.infamy += 1;
+          pr.interrogated = true;
           pr.status = 'Interrogado (pista gerada)';
           addLedger('INTERROGATÓRIO', `${pr.name} revelou pista (+1 Infâmia).`);
         } else {
@@ -2749,6 +2665,17 @@ function renderMecanicas() {
     if (res.act === 'interrogar') showToast('Pista adicionada em Rumores!', 'ok');
   }));
 
+  // Entregar preso à Marinha: o motor do mundo vivo decide (porto, Marinha no mar, cartaz) e paga.
+  el.querySelectorAll('.pr-deliver-btn').forEach(b => b.addEventListener('click', () => {
+    const LW = window.UVP_LIVING_WORLD;
+    if (!LW || typeof LW.deliverPrisoner !== 'function') return showToast('Mundo vivo indisponível.', 'err');
+    const res = LW.deliverPrisoner(b.dataset.pr);
+    if (!res || !res.ok) return showToast((res && res.msg) || 'A entrega não aconteceu.', 'warn');
+    saveState();
+    updateHeader(); renderMecanicas();
+    showToast(res.name + ' entregue à Marinha: +' + fmtBerries(res.reward) + '.', 'ok');
+  }));
+
   // Wire Marine Heat
   const syncHeat = () => {
     mh.level = Math.max(0, Math.min(5, mh.level));
@@ -2756,10 +2683,7 @@ function renderMecanicas() {
     mh.patrolAlert = ['Nulo', 'Baixo', 'Moderado', 'Alto', 'Crítico', 'Máximo'][mh.level];
   };
   document.getElementById('btn-mh-bribe').onclick = () => {
-    if (typeof window !== 'undefined' && window.UVP_RULES_AUTHORITY && typeof window.UVP_RULES_AUTHORITY.validateAction === 'function') {
-      const gate = window.UVP_RULES_AUTHORITY.validateAction('Subornar contato portuário', { berriesDelta: -5000, strictCost: true });
-      if (gate && gate.allowed === false) return showToast(gate.reason || 'Berries insuficientes!', 'err');
-    }
+    if (uiGate('bribe_patrol', { berriesDelta: -5000, strictCost: true })) return;
     const res = runUiTx({
       name: 'Suborno de patrulha da Marinha (-5.000 B$)',
       engines: ['UVP_ECON_ENGINE', 'UVP_SOCIAL_MEMORY'],
@@ -2783,12 +2707,13 @@ function renderMecanicas() {
     updateHeader(); renderMecanicas();
   };
   document.getElementById('btn-mh-hide').onclick = () => {
+    if (uiGate('hide_flag')) return;
     const res = runUiTx({
       name: 'Evasão discreta da Marinha',
       engines: ['UVP_SYSTEMIC_ENGINES', 'UVP_SOCIAL_MEMORY'],
       resources: ['marine:heat'],
       execute: (tx) => {
-        state.meta.supplies = Math.max(0, state.meta.supplies - 4);
+        state.meta.supplies = Math.max(0, state.meta.supplies - ACTION_RULES.hide_flag.minSupplies);
         mh.level = Math.max(0, mh.level - 1);
         syncHeat();
         mh.log.unshift(`Dia ${state.worldDay}: Bandeira ocultada em enseada (-4% suprimentos, -1★).`);
@@ -2805,65 +2730,30 @@ function renderMecanicas() {
     updateHeader(); renderMecanicas();
   };
 
-  // Wire Climate & Survival
-  document.getElementById('btn-sv-day').onclick = () => {
-    const res = runUiTx({
-      name: 'Simulação climática diária',
-      engines: ['UVP_SYSTEMIC_ENGINES', 'UVP_WORLD_SYNC'],
-      resources: ['ship:survival'],
-      execute: (tx) => {
-        const weathers = ['Céu Aberto', 'Neblina Densa', 'Chuva Forte', 'Calmaria', 'Tempestade Ciclônica'];
-        sv.weather = weathers[Math.floor(uvpRand('weather-sv') * weathers.length)];
-        sv.water = Math.max(0, sv.water - 8);
-        sv.rations = Math.max(0, sv.rations - 7);
-        let note = `Dia ${state.worldDay}: ${sv.weather} (-8% água, -7% rações).`;
-        if (sv.weather === 'Tempestade Ciclônica') {
-          state.meta.hull = Math.max(10, state.meta.hull - 9);
-          if (typeof window !== 'undefined' && window.UVP_WORLD_SYNC) window.UVP_WORLD_SYNC.syncShipHull('meta');
-          sv.stormRisk = Math.min(95, sv.stormRisk + 20);
-          note += ' Casco -9% pela tempestade!';
-        } else if (sv.weather === 'Chuva Forte') {
-          sv.water = Math.min(100, sv.water + 5);
-          sv.stormRisk = Math.min(90, sv.stormRisk + 5);
-          note += ' Água +5% coletada.';
-        } else {
-          sv.stormRisk = Math.max(10, sv.stormRisk - 5);
-        }
-        sv.log.unshift(note);
-        addLedger('CLIMA', note);
-        if (typeof window !== 'undefined' && window.UVP_CAUSALITY_ENGINE) {
-          window.UVP_CAUSALITY_ENGINE.recordCause({ type: 'WEATHER_STEP', label: note, worldDay: state.worldDay || 1, entities: ['PLAYER_SHIP'], engines: ['UVP_SYSTEMIC_ENGINES', 'UVP_WORLD_SYNC'] });
-        }
-        if (tx) tx.queueEvent('WEATHER_STEP_DONE', { weather: sv.weather, hull: state.meta.hull }, { sourceEngine: 'UVP_SYSTEMIC_ENGINES' });
-        else saveState();
-        return { ok: true };
-      }
-    });
-    if (!res.ok) return showToast(res.msg || 'Falha climática.', 'err');
-    updateHeader(); renderMecanicas(); renderMesa();
-  };
+  // Clima: só leitura (frente do dia e previsão do Navegador; Pacote V). Sobrevivência:
   document.getElementById('btn-sv-resupply').onclick = () => {
-    if (typeof window !== 'undefined' && window.UVP_RULES_AUTHORITY && typeof window.UVP_RULES_AUTHORITY.validateAction === 'function') {
-      const gate = window.UVP_RULES_AUTHORITY.validateAction('Reabastecimento completo no porto', { berriesDelta: -3000, strictCost: true });
-      if (gate && gate.allowed === false) return showToast(gate.reason || 'Berries insuficientes!', 'err');
-    }
+    // Enche água e víveres pelo preço do dia no porto e pelo que o porto tem (economia viva, Pacote V).
+    const E = window.UVP_ECON_ENGINE;
+    if (!E) return showToast('Mercado indisponível.', 'err');
+    const quotes = ['water', 'supplies'].map(k => E.provisionQuote(k, true));
+    const bad = quotes.find(q => !q.ok);
+    if (bad) return showToast(bad.msg, 'err');
+    const cost = quotes.reduce((a, q) => a + q.cost, 0);
+    if (uiGate('buy_provisions', { berriesDelta: -cost, strictCost: true })) return;
     const res = runUiTx({
-      name: 'Reabastecimento completo no porto (-3.000 B$)',
+      name: 'Reabastecimento completo no porto',
       engines: ['UVP_ECON_ENGINE', 'UVP_SYSTEMIC_ENGINES'],
       resources: ['player:berries', 'ship:survival'],
       execute: (tx) => {
-        if (state.meta.berries < 3000) return { ok: false, msg: 'Berries insuficientes!' };
-        state.meta.berries -= 3000;
-        sv.water = 100; sv.rations = 100;
-        state.meta.supplies = 100;
-        sv.log.unshift(`Dia ${state.worldDay}: Água e rações reabastecidos em 100%.`);
-        addLedger('SUPRIMENTOS', 'Reabastecimento completo no porto (-3.000 B$).');
+        const r = E.buyProvisions(['water', 'supplies'], true);
+        if (!r || !r.ok) return { ok: false, msg: (r && r.msg) || 'Compra recusada.' };
+        sv.log.unshift(`Dia ${state.worldDay}: ${r.msg}`);
         if (typeof window !== 'undefined' && window.UVP_CAUSALITY_ENGINE) {
-          window.UVP_CAUSALITY_ENGINE.recordCause({ type: 'PORT_RESUPPLY', label: 'Reabastecimento completo (-3.000 B$)', worldDay: state.worldDay || 1, entities: ['PLAYER_SHIP'], engines: ['UVP_ECON_ENGINE', 'UVP_SYSTEMIC_ENGINES'] });
+          window.UVP_CAUSALITY_ENGINE.recordCause({ type: 'PORT_RESUPPLY', label: 'Reabastecimento completo (' + r.cost.toLocaleString('pt-BR') + ' B$)', worldDay: state.worldDay || 1, entities: ['PLAYER_SHIP'], engines: ['UVP_ECON_ENGINE', 'UVP_SYSTEMIC_ENGINES'] });
         }
-        if (tx) tx.queueEvent('PORT_RESUPPLY_DONE', { cost: 3000 }, { sourceEngine: 'UVP_ECON_ENGINE' });
+        if (tx) tx.queueEvent('PORT_RESUPPLY_DONE', { cost: r.cost }, { sourceEngine: 'UVP_ECON_ENGINE' });
         else saveState();
-        return { ok: true };
+        return { ok: true, msg: r.msg };
       }
     });
     if (!res.ok) return showToast(res.msg || 'Berries insuficientes!', 'err');
@@ -2894,64 +2784,63 @@ function renderDossie() {
   const q = dossieFilter.q.trim().toLowerCase();
   const filterKind = dossieFilter.kind;
 
-  // Dynamic entries from active campaign (READ-ONLY: only facts/revealed info)
+  // Pessoas que o capitão conhece (state.npcs): quem já foi encontrado mostra a ficha; boato só o que se conta no porto.
   const enrichBg = (type, obj) => (window.UVP_BACKGROUND_ENGINE && typeof window.UVP_BACKGROUND_ENGINE.enrichEntity === 'function')
     ? window.UVP_BACKGROUND_ENGINE.enrichEntity(type, obj, { forGm: false })
     : null;
-  const dynamicEntries = [
-    ...(state.npcs || []).map(x => {
-      const bg = enrichBg('npc', x);
-      return { kind: 'Campanha (NPC)', title: x.name, subtitle: `${x.role || 'Figura'} · ${x.sea || 'Mar'} · ${x.alive === false ? 'Morto' : 'Vivo'}`, tier: x.tier || 'C', culture: x.culture || 'Misto', island: x.sea || '—', powers: x.powers || 'Conforme história', abilities: x.traits || '—', background: (bg && bg.loreSummary) || x.background || 'Background registrado.', bgMeta: bg, isLiving: true, concrete: true, historyLog: x.historyLog || [] };
-    }),
+  const npcCards = (state.npcs || []).map(n => {
+    const known = n.status !== 'rumor';
+    const card = (window.UVP_NPC_ENGINE && typeof window.UVP_NPC_ENGINE.dossierCard === 'function') ? window.UVP_NPC_ENGINE.dossierCard(n) : null;
+    return Object.assign({ npc: n, known }, card || { title: n.name, lines: [], tier: n.tier || '—', origin: n.origin || 'Original', techniques: [] });
+  });
+  const otherEntries = [
     ...(state.shipInventory || []).map(x => {
       const bg = enrichBg('item', x);
-      return { kind: 'Itens', title: x.item, subtitle: `${x.kind || 'Item'} · Qtd ${x.qty || 1}`, tier: '—', culture: 'Objeto', island: 'A bordo', powers: x.traits || '—', abilities: x.description || '—', background: (bg && bg.loreSummary) || x.background || 'Procedência registrada.', bgMeta: bg, isLiving: false, concrete: true, historyLog: x.historyLog || [] };
+      return { kind: 'Itens', title: x.item, subtitle: `${x.kind || 'Item'} · Qtd ${x.qty || 1}`, powers: x.traits || '—', background: (bg && bg.loreSummary) || x.background || 'Procedência registrada.', bgMeta: bg, historyLog: x.historyLog || [] };
     }),
     ...(state.fruits || []).map(x => {
       const bg = enrichBg('fruit', x);
-      return { kind: 'Akuma no Mi', title: x.name, subtitle: `${x.type || 'Rara'} · Tier ${x.tier || 'B'}`, tier: x.tier || 'B', culture: 'Akuma no Mi', island: 'Em circulação', powers: x.traits || '—', abilities: x.description || '—', background: (bg && bg.loreSummary) || x.background || 'Lenda registrada.', bgMeta: bg, isLiving: false, concrete: true, historyLog: x.historyLog || [] };
+      return { kind: 'Akuma no Mi', title: x.name, subtitle: `${x.type || 'Rara'} · Rank ${x.tier || 'B'}`, powers: x.traits || '—', background: (bg && bg.loreSummary) || x.background || 'Lenda registrada.', bgMeta: bg, historyLog: x.historyLog || [] };
     })
   ];
 
-  // Combine with 2.000 Characters Database (Canônicos + Originais)
-  const showChars2000 = filterKind === 'Todos' || filterKind === '2.000 Personagens' || filterKind === 'Canônicos' || filterKind === 'Originais';
-  const charFiltered = showChars2000 ? CHARACTERS_2000.filter(c => {
-    if (filterKind === 'Canônicos' && c.originType !== 'Canônico') return false;
-    if (filterKind === 'Originais' && c.originType !== 'Original') return false;
-    if (!q) return true;
-    return `${c.name} ${c.culture} ${c.islandName} ${c.islandCode} ${c.tier} ${c.powers} ${c.abilities}`.toLowerCase().includes(q);
-  }) : [];
-
-  const dynFiltered = dynamicEntries.filter(e => {
-    if (filterKind === '2.000 Personagens' || filterKind === 'Canônicos' || filterKind === 'Originais') return false;
-    if (filterKind !== 'Todos' && e.kind !== filterKind) return false;
-    if (!q) return true;
-    return `${e.title} ${e.subtitle} ${e.background} ${e.powers}`.toLowerCase().includes(q);
-  });
+  const npcFilters = {
+    'Todos': () => true,
+    'Conhecidos': c => c.known,
+    'Boatos': c => !c.known,
+    'Das obras': c => c.npc.origin === 'Canônico',
+    'Originais': c => c.npc.origin === 'Original',
+    'Gente do mar': c => c.npc.origin === 'Procedural'
+  };
+  const showNpcs = Boolean(npcFilters[filterKind]);
+  const npcFiltered = showNpcs ? npcCards.filter(c => npcFilters[filterKind](c) && (!q || `${c.title} ${c.lines.join(' ')}`.toLowerCase().includes(q)))
+    .sort((a, b) => (b.known - a.known) || (Number(b.npc.lastSeenDay || 0) - Number(a.npc.lastSeenDay || 0)) || a.title.localeCompare(b.title)) : [];
+  const otherFiltered = otherEntries.filter(e => (filterKind === 'Todos' || e.kind === filterKind)
+    && (!q || `${e.title} ${e.subtitle} ${e.background} ${e.powers}`.toLowerCase().includes(q)));
 
   const pageSize = 18;
-  const totalPages = Math.max(1, Math.ceil(charFiltered.length / pageSize));
+  const totalPages = Math.max(1, Math.ceil(npcFiltered.length / pageSize));
   if (dossiePage > totalPages) dossiePage = totalPages;
-  const charSlice = charFiltered.slice((dossiePage - 1) * pageSize, dossiePage * pageSize);
-
-  const cats = ['Todos', 'Canônicos', 'Originais', '2.000 Personagens', 'Campanha (NPC)', 'Itens', 'Akuma no Mi'];
+  const npcSlice = npcFiltered.slice((dossiePage - 1) * pageSize, dossiePage * pageSize);
+  const knownCount = npcCards.filter(c => c.known).length;
+  const cats = Object.keys(npcFilters).concat(['Itens', 'Akuma no Mi']);
 
   el.innerHTML = `
     <div class="card p-4 sm:p-5 space-y-3 border-amber-500/35">
       <div class="flex flex-wrap items-center justify-between gap-2">
         <div>
-          <h2 class="font-display text-base font-bold text-amber-200">Dossiês Concretos & Banco de ${CHARACTERS_2000.length.toLocaleString('pt-BR')} Personagens (Somente Leitura)</h2>
-          <p class="text-[11px] text-slate-400">Você não pode adicionar nem editar fichas. Personagens canônicos mantêm história primal e poderes originais; novos têm background raso que só se expande quando a história revela. <strong>Apenas fatos concretos e verdadeiros (zero rumores).</strong></p>
+          <h2 class="font-display text-base font-bold text-amber-200">Dossiê de Pessoas (Somente Leitura)</h2>
+          <p class="text-[11px] text-slate-400">Só entra aqui quem o capitão encontrou ou ouviu falar. A ficha completa aparece depois do encontro; boato mostra só o que se conta no porto.</p>
         </div>
         <div class="flex flex-wrap gap-1.5">
           <span class="pill bg-slate-900 border-amber-400/40 text-amber-200"><i data-lucide="lock" class="w-3 h-3"></i>Somente Leitura</span>
-          <span class="pill bg-emerald-500/20 text-emerald-200 tabular-nums">${CHARACTERS_2000.length.toLocaleString('pt-BR')} personagens</span>
+          <span class="pill bg-emerald-500/20 text-emerald-200 tabular-nums">${knownCount} conhecidos · ${npcCards.length - knownCount} boatos</span>
         </div>
       </div>
 
       <div class="flex flex-wrap items-center gap-1.5 pt-1">
         ${cats.map(c => `<button data-cat="${c}" class="dos-cat-btn px-2.5 py-1 rounded-full text-[11px] border ${filterKind === c ? 'bg-amber-500/25 border-amber-400/60 text-amber-100 font-semibold' : 'bg-slate-900 border-slate-700 text-slate-300'}">${c}</button>`).join('')}
-        <input id="dos-search" type="text" value="${esc(dossieFilter.q)}" placeholder="Buscar nome, cultura, poder, ilha ou tier..." class="ml-auto px-3 py-1.5 rounded-lg bg-slate-950 border border-slate-700 text-xs text-slate-100 min-w-[210px]">
+        <input id="dos-search" type="text" value="${esc(dossieFilter.q)}" placeholder="Buscar nome, classe, afinidade, ilha ou rank..." class="ml-auto px-3 py-1.5 rounded-lg bg-slate-950 border border-slate-700 text-xs text-slate-100 min-w-[210px]">
       </div>
       <div class="pt-2 border-t border-slate-800/80 space-y-2">
         <div class="flex flex-wrap items-center gap-2">
@@ -2963,59 +2852,50 @@ function renderDossie() {
       </div>
     </div>
 
-    ${dynFiltered.length ? `
-      <div class="card p-4 space-y-2.5 text-xs border-emerald-500/30">
-        <div class="text-[11px] font-bold uppercase text-emerald-300">Registros Ativos da Campanha (Fatos Concretos · ${dynFiltered.length})</div>
-        <div class="grid md:grid-cols-2 gap-2.5">
-          ${dynFiltered.map(e => `
-            <div class="dossier-card p-3 space-y-1.5">
-              <div class="flex items-center justify-between gap-2">
-                <strong class="text-slate-100">${esc(e.title)}</strong>
-                <span class="pill !py-0 !px-1.5 !text-[9px] ${e.isLiving ? 'bg-emerald-500/20 text-emerald-200' : 'bg-amber-500/20 text-amber-200'}">${e.isLiving ? 'Ser Vivo · Fato Concreto' : 'Item (sem personalidade)'}</span>
-              </div>
-              <div class="text-[10px] text-slate-400">${esc(e.subtitle)}</div>
-              <div class="text-[11px] text-slate-300"><strong class="text-amber-300">Background:</strong> ${esc(e.background)}</div>
-              <div class="text-[11px] text-slate-300"><strong class="text-sky-300">Propriedades / Poderes:</strong> ${esc(e.powers)}</div>
-              ${e.bgMeta ? `<div class="text-[10px] text-violet-300"><strong>Linhagem Pop/Oceano:</strong> ${esc(e.bgMeta.popInspiration)} · <strong class="text-amber-200">Gancho:</strong> ${esc(e.bgMeta.hook)}</div>` : ''}
-              ${(e.historyLog || []).length ? `<div class="pt-1 border-t border-slate-800/80 space-y-0.5">${e.historyLog.slice(0, 3).map(h => `<div class="text-[10px] text-slate-400"><span class="text-amber-200/90">[Dia ${h.day}]</span> ${esc(h.text)}</div>`).join('')}</div>` : ''}
-            </div>
-          `).join('')}
-        </div>
-      </div>
-    ` : ''}
-
-    ${showChars2000 ? `
+    ${showNpcs ? `
       <div class="card p-4 space-y-3 text-xs border-sky-500/30">
         <div class="flex flex-wrap items-center justify-between gap-2">
-          <div class="text-[11px] font-bold uppercase text-sky-300">Fichas Concretas — Canônicos & Originais (${charFiltered.length.toLocaleString('pt-BR')} encontrados)</div>
+          <div class="text-[11px] font-bold uppercase text-sky-300">Pessoas (${npcFiltered.length})</div>
           <div class="flex items-center gap-2 text-[11px]">
             <button id="dos-prev" class="px-2 py-0.5 rounded bg-slate-800 border border-slate-700">Anterior</button>
             <span class="tabular-nums text-slate-300">Pág. ${dossiePage}/${totalPages}</span>
             <button id="dos-next" class="px-2 py-0.5 rounded bg-slate-800 border border-slate-700">Próxima</button>
           </div>
         </div>
+        ${npcSlice.length ? '' : '<div class="text-[11px] text-slate-400">Ninguém nesta categoria ainda.</div>'}
         <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-2.5">
-          ${charSlice.map(c => `
+          ${npcSlice.map(c => `
             <div class="dossier-card p-3 space-y-1">
               <div class="flex items-start justify-between gap-1.5">
-                <div class="min-w-0">
-                  <div class="flex items-center gap-2"><img src="${getCharacterAvatarUri(c.name, c.culture)}" alt="${esc(c.name)}" class="w-8 h-8 rounded-md border border-amber-400/35 shrink-0" decoding="async" loading="lazy"><strong class="text-slate-100 text-xs block truncate">${esc(c.name)}</strong></div>
-                  <span class="text-[10px] text-slate-400">${esc(c.culture)} · ${esc(c.islandCode)} (${esc(c.islandName)})</span>
-                </div>
+                <div class="flex items-center gap-2 min-w-0"><img src="${getCharacterAvatarUri(c.title, c.npc.culture || '')}" alt="${esc(c.title)}" class="w-8 h-8 rounded-md border border-amber-400/35 shrink-0" decoding="async" loading="lazy"><strong class="text-slate-100 text-xs block truncate">${esc(c.title)}</strong></div>
                 <div class="flex items-center gap-1 shrink-0">
-                  <span class="pill !py-0 !px-1 !text-[9px] ${c.originType === 'Canônico' ? 'bg-violet-500/25 text-violet-200 border-violet-400/40' : 'bg-slate-800 text-slate-300'}">${c.originType}</span>
-                  <span class="pill !py-0 !px-1 !text-[9px] ${getTierBadge(c.tier)}">${c.tier}</span>
+                  <span class="pill !py-0 !px-1 !text-[9px] ${c.known ? 'bg-emerald-500/20 text-emerald-200' : 'bg-slate-800 text-slate-300'}">${c.known ? 'Conhecido' : 'Boato'}</span>
+                  <span class="pill !py-0 !px-1 !text-[9px] ${getTierBadge(c.tier)}">${esc(c.tier)}</span>
                 </div>
               </div>
-              <div class="text-[10px] text-sky-200"><strong>Poderes:</strong> ${esc(c.powers)}</div>
-              <div class="text-[10px] text-emerald-200"><strong>Habilidades:</strong> ${esc(c.abilities)}</div>
-              <div class="text-[10px] text-slate-300 leading-snug"><strong>Background (${c.depth}):</strong> ${esc(c.background)}</div>
-              ${(() => {
-                const pv = (typeof getVoicePreviewForCharacter === 'function') ? getVoicePreviewForCharacter(c) : null;
-                if (!pv || !pv.voice) return '';
-                return `<div class="pt-1.5 border-t border-slate-800/70 flex items-center justify-between gap-2 text-[10px]"><span class="text-slate-300 truncate">Voz: <strong class="text-sky-200">${esc(pv.voice.name)}</strong> · ${pv.voice.gender === 'F' ? 'Fem' : 'Masc'} · ${esc(pv.voice.ageLabel || pv.voice.ageRange)}</span><button type="button" data-dvoice="${esc(pv.voice.id)}" data-dname="${esc(c.name)}" class="dos-voice-btn px-2 py-0.5 rounded bg-slate-800 border border-slate-700 text-amber-200 shrink-0">Ouvir</button></div>`;
-              })()}
-              <div class="text-[9px] text-amber-300/90 pt-0.5">Ficha concreta e verdadeira (sem rumores) · ${c.alive ? 'Vivo' : 'Morto'}</div>
+              ${c.lines.map(line => `<div class="text-[10px] text-slate-300 leading-snug">${esc(line)}</div>`).join('')}
+              ${c.techniques.length ? `<div class="text-[10px] text-sky-200"><strong>Técnicas vistas:</strong> ${esc(c.techniques.join(', '))}</div>` : ''}
+              ${(c.npc.historyLog || []).length ? `<div class="pt-1 border-t border-slate-800/80 space-y-0.5">${c.npc.historyLog.slice(0, 2).map(h => `<div class="text-[10px] text-slate-400"><span class="text-amber-200/90">[Dia ${h.day}]</span> ${esc(h.text)}</div>`).join('')}</div>` : ''}
+            </div>
+          `).join('')}
+        </div>
+      </div>
+    ` : ''}
+
+    ${otherFiltered.length ? `
+      <div class="card p-4 space-y-2.5 text-xs border-emerald-500/30">
+        <div class="text-[11px] font-bold uppercase text-emerald-300">Itens e frutas registrados (${otherFiltered.length})</div>
+        <div class="grid md:grid-cols-2 gap-2.5">
+          ${otherFiltered.map(e => `
+            <div class="dossier-card p-3 space-y-1.5">
+              <div class="flex items-center justify-between gap-2">
+                <strong class="text-slate-100">${esc(e.title)}</strong>
+                <span class="pill !py-0 !px-1.5 !text-[9px] bg-amber-500/20 text-amber-200">${esc(e.kind)}</span>
+              </div>
+              <div class="text-[10px] text-slate-400">${esc(e.subtitle)}</div>
+              <div class="text-[11px] text-slate-300"><strong class="text-amber-300">Background:</strong> ${esc(e.background)}</div>
+              <div class="text-[11px] text-slate-300"><strong class="text-sky-300">Propriedades:</strong> ${esc(e.powers)}</div>
+              ${e.bgMeta ? `<div class="text-[10px] text-violet-300"><strong>Gancho:</strong> ${esc(e.bgMeta.hook)}</div>` : ''}
             </div>
           `).join('')}
         </div>
@@ -3030,12 +2910,6 @@ function renderDossie() {
   const dn = document.getElementById('dos-next');
   if (dp) dp.onclick = () => { if (dossiePage > 1) { dossiePage--; renderDossie(); } };
   if (dn) dn.onclick = () => { if (dossiePage < totalPages) { dossiePage++; renderDossie(); } };
-  el.querySelectorAll('.dos-voice-btn').forEach(b => b.addEventListener('click', () => {
-    const v = typeof VOICE_LIBRARY_PTBR !== 'undefined' ? VOICE_LIBRARY_PTBR.find(x => x.id === b.dataset.dvoice) : null;
-    if (v && typeof speakPtBr === 'function') {
-      speakPtBr(`Eu sou ${b.dataset.dname || 'um viajante deste mar'}. ${state.appConfig && state.appConfig.testPhrase ? state.appConfig.testPhrase : ''}`, v, 'confiante');
-    }
-  }));
   const runDossieVecSearch = () => {
     const inp = el.querySelector('#dossie-vec-q');
     const out = el.querySelector('#dossie-vec-results');
@@ -3096,9 +2970,9 @@ function renderVideoBancoIndexCard() {
     ['Estado do mundo (Keep)', `${(state.storyCards || []).length} escolhas`, 'mundo'],
     ['Tripulação e fichas', `${(state.crew || []).length}/12`, 'tripulacao'],
     ['Vida entre eles', `${Object.keys(state.crewDiaries || {}).length} diários`, 'tripulacao'],
-    ['Navio e porão', 'Lavender', 'tripulacao'],
-    ['Personagens e rostos', `${typeof CHARACTERS_2000 !== 'undefined' ? CHARACTERS_2000.length : 2000}`, 'dossie'],
-    ['Itens & Armas', `${typeof ITEMS_5000 !== 'undefined' ? ITEMS_5000.length.toLocaleString('pt-BR') : 5000}`, 'codex'],
+    ['Navio e porão', shipDisplayName(), 'tripulacao'],
+    ['Pessoas conhecidas', `${(state.npcs || []).filter(n => n && n.status !== 'rumor').length}`, 'dossie'],
+    ['Itens & Armas', `${typeof ITEMS_CATALOG !== 'undefined' ? ITEMS_CATALOG.length.toLocaleString('pt-BR') : 0}`, 'codex'],
     ['Cartazes vivos', `${(state.bountyBoard || []).length}`, 'dossie'],
     ['Diário de bordo', `${(state.journal || []).length}`, 'tripulacao'],
     ['Conferência e travas', 'auditoria', 'mesa']
@@ -3238,7 +3112,7 @@ function renderLongCampaignSystemsCard() {
         </div>
         <div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 space-y-1">
           <div class="font-bold text-rose-200">Sequelas persistentes</div>
-          <div class="text-[11px] text-slate-400">${state.injuries.length ? state.injuries.map(i => `${esc(i.target)}: ${esc(i.label)} (${i.scenesRemaining}c)`).join(' · ') : 'Nenhuma sequela ativa.'}</div>
+          <div class="text-[11px] text-slate-400">${state.injuries.length ? state.injuries.map(i => `${esc(i.target || 'Capitão')}: ${esc(i.label || i.name || 'Ferimento')} (${i.permanent ? 'perm.' : (i.daysRemaining != null ? i.daysRemaining : '?') + 'd'})`).join(' · ') : 'Nenhuma sequela ativa.'}</div>
         </div>
         <div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 space-y-1">
           <div class="font-bold text-amber-200">Economia por mar (${esc(curSea)})</div>
@@ -3331,7 +3205,7 @@ function renderIslandDeepBackgroundHtml(m) {
 
 function renderMundoAtlasSection() {
   const islands = (typeof ALL_ISLANDS !== 'undefined') ? ALL_ISLANDS : [];
-  const seas = ['East Blue','North Blue','South Blue','West Blue','Grand Line','Novo Mundo'];
+  const seas = MAP_SEAS.slice();
   const seaCounts = {};
   seas.forEach(s => { seaCounts[s] = islands.filter(i => i.sea === s).length; });
 
@@ -3392,6 +3266,7 @@ function renderMundoAtlasSection() {
               <div class="flex flex-wrap items-center gap-1 text-[10px]">
                 <span class="pill !py-0 !px-1.5 ${m.visited ? 'bg-emerald-500/20 text-emerald-200' : 'bg-slate-800 text-slate-300'}">${esc(m.statusTag)}</span>
                 <span class="pill !py-0 !px-1.5 bg-slate-800 text-amber-200">Perigo ${m.danger}/5</span>
+                <span class="pill !py-0 !px-1.5 bg-slate-800 text-sky-200">Rank ${esc(m.tier || 'E')}</span>
                 <span class="pill !py-0 !px-1.5 bg-sky-500/15 text-sky-200">${esc(m.posture)}</span>
               </div>
               <div class="font-bold text-slate-100 text-sm">${esc(m.name)}</div>
@@ -3459,6 +3334,10 @@ function renderLocalV2() {
   const npcsElsewhere = pres ? pres.presentElsewhereOnIsland : [];
   const seaEncounters = pres ? pres.seaEncounters : [];
   const seaRumors = pres ? pres.seaRumors : [];
+  // Rotina da ilha (Pacote V): quem conhecemos e está fora agora (mar, campos, casa) e o movimento de cada lugar.
+  const awayNow = pres && Array.isArray(pres.awayNow) ? pres.awayNow : [];
+  const bustle = pres && pres.bustle ? pres.bustle : {};
+  const bustleCls = { vazio: 'bg-slate-800 text-slate-400', calmo: 'bg-sky-500/15 text-sky-200', movimentado: 'bg-amber-500/20 text-amber-200', cheio: 'bg-rose-500/20 text-rose-200' };
   const opts = (sc && Array.isArray(sc.options)) ? sc.options : [];
   const clockPct = (state.worldClocks && state.worldClocks[0]) ? Math.min(100, Math.round(((state.worldClocks[0].progress || 0) / (state.worldClocks[0].max || 100)) * 100)) : 25;
 
@@ -3499,7 +3378,7 @@ function renderLocalV2() {
 
           <div class="space-y-1.5">
             <div class="text-[10px] uppercase text-slate-400 font-semibold">Tripulação a bordo (${crewHere.length}/12)</div>
-            ${crewHere.length ? `<div class="grid sm:grid-cols-2 gap-1.5">${crewHere.map(c => `<div class="flex items-center gap-2 p-2 rounded-lg bg-slate-900 border border-slate-800 text-xs"><img src="${getCharacterAvatarUri(c.name, c.role || '')}" class="w-8 h-8 rounded-md border border-amber-400/35 object-cover shrink-0" decoding="async" loading="lazy"><div class="min-w-0"><strong class="block truncate text-slate-100">${esc(c.name)}</strong><span class="text-[10px] text-slate-400 truncate block">${esc(c.role || 'Tripulante')}</span></div></div>`).join('')}</div>` : '<div class="text-xs text-slate-400">O bando Fantasma das Chamas começa vazio e recruta durante os arcos.</div>'}
+            ${crewHere.length ? `<div class="grid sm:grid-cols-2 gap-1.5">${crewHere.map(c => `<div class="flex items-center gap-2 p-2 rounded-lg bg-slate-900 border border-slate-800 text-xs"><img src="${getCharacterAvatarUri(c.name, c.role || '')}" class="w-8 h-8 rounded-md border border-amber-400/35 object-cover shrink-0" decoding="async" loading="lazy"><div class="min-w-0"><strong class="block truncate text-slate-100">${esc(c.name)}</strong><span class="text-[10px] text-slate-400 truncate block">${esc(c.role || 'Tripulante')}</span></div></div>`).join('')}</div>` : '<div class="text-xs text-slate-400">O bando começa vazio e recruta conforme a história.</div>'}
             ${prisonersHere.length ? `<div class="text-[10px] text-rose-300 pt-1">Prisioneiros a bordo (${prisonersHere.length}): ${prisonersHere.map(p => esc(p.name)).join(', ')}</div>` : ''}
           </div>
 
@@ -3516,6 +3395,12 @@ function renderLocalV2() {
               ${npcsInSub.length
                 ? `<div class="grid sm:grid-cols-2 gap-1.5">${npcsInSub.map(n => renderPresenceCard(n, n.status || 'em campo')).join('')}</div>`
                 : '<div class="text-xs text-slate-400">Nenhum NPC confirmado fisicamente neste ponto agora.</div>'}
+            </div>
+            <div class="space-y-1.5" data-presence-section="away-now">
+              <div class="text-[10px] uppercase text-slate-400 font-semibold">Conhecidos fora agora (${awayNow.length})</div>
+              ${awayNow.length
+                ? `<div class="flex flex-wrap gap-1">${awayNow.map(a => `<span class="pill bg-slate-900 border border-slate-800 text-slate-300 text-[10px]">${esc(a.name)} · ${esc(a.where)}</span>`).join('')}</div>`
+                : '<div class="text-[11px] text-slate-500">Ninguém conhecido saiu da ilha nesta hora.</div>'}
             </div>
             <div class="space-y-1.5" data-presence-section="island-other">
               <div class="text-[10px] uppercase text-slate-400 font-semibold">Presentes em outros pontos de ${esc(m.name)} (${npcsElsewhere.length})</div>
@@ -3571,7 +3456,7 @@ function renderLocalV2() {
         </div>
         <p class="text-[11px] text-slate-400">Cada ilha possui locais próprios. Novos pontos vão sendo adicionados aqui à medida que você os visita, todos com background único.</p>
         <div class="flex flex-wrap gap-1.5">
-          ${subPlaces.map((pl, idx) => `<button data-subp="${idx}" class="loc-subp-btn px-2.5 py-1.5 rounded-lg border text-xs ${idx === activeSubPlaceIdx ? 'bg-amber-500/25 border-amber-400 text-amber-200 font-semibold' : 'bg-slate-900 border-slate-700 text-slate-300'}">${esc(pl.name)}</button>`).join('')}
+          ${subPlaces.map((pl, idx) => `<button data-subp="${idx}" class="loc-subp-btn px-2.5 py-1.5 rounded-lg border text-xs ${idx === activeSubPlaceIdx ? 'bg-amber-500/25 border-amber-400 text-amber-200 font-semibold' : 'bg-slate-900 border-slate-700 text-slate-300'}">${esc(pl.name)}${bustle[String(pl.id)] ? ` <span class="pill !py-0 !px-1 !text-[9px] ml-1 ${bustleCls[bustle[String(pl.id)]] || ''}" data-bustle="${esc(bustle[String(pl.id)])}">${esc(bustle[String(pl.id)])}</span>` : ''}</button>`).join('')}
         </div>
         <div class="p-3 rounded-xl bg-slate-950/90 border border-slate-800 space-y-1.5">
           <div class="flex flex-wrap items-center justify-between gap-1.5">
@@ -3780,6 +3665,184 @@ function renderCrewFullSheetHtml(member) {
   `;
 }
 
+/** Texto curto de um efeito de classe para a tela (dados de CREW_CLASSES). */
+function describeCrewEffect(key, val) {
+  const pct = (m) => Math.round((1 - m) * 100);
+  const map = {
+    voyageDaysMult: v => `viagens ${pct(v)}% mais curtas`,
+    weatherRiskMult: v => `${pct(v)}% menos risco de tempo ruim`,
+    ambushRiskMult: v => `${pct(v)}% menos risco de emboscada`,
+    foodMult: v => `${pct(v)}% menos comida gasta`,
+    incidentWearMult: v => `${pct(v)}% menos dano de incidentes ao navio`,
+    repairCostMult: v => `reparo ${pct(v)}% mais barato`,
+    weaponWearMult: v => `armas se gastam ${pct(v)}% menos`,
+    fatiguePerDay: v => `${Math.abs(v)} de fadiga a menos por dia de mar`,
+    repairGain: v => `+${v}% em cada reparo`,
+    injuryHealBonusPerDay: v => `cada dia conta como ${1 + v} na cura de lesões`,
+    crewSupportPct: v => `+${v}% de dano do capitão no combate`,
+    moraleBonus: v => `+${v} de coesão do bando`,
+    clueBonus: v => `+${v} pista ao investigar mistérios`
+  };
+  return map[key] ? map[key](val) : '';
+}
+
+/** Painel "Funções a bordo": classes ativas, efeitos reais nos motores, funções vagas e pessoas já conhecidas. */
+function renderCrewClassesPanelHtml() {
+  const ce = (typeof window !== 'undefined') ? window.UVP_CREW_ENGINE : null;
+  if (!ce) return '';
+  const mods = ce.getCrewModifiers();
+  const classes = ce.listClasses().filter(c => !c.captainOnly);
+  const active = new Set(mods.activeClasses.map(a => a.id));
+  const met = state.recruitCandidates || [];
+  // Quem cobre a classe: titular (com a subclasse) ou alguém que a tem como subclasse (vale metade).
+  const holders = (cid) => (state.crew || []).map(m => {
+    const mc = ce.memberClass(m);
+    if (!mc) return '';
+    if (mc.classId === cid) return m.name + (mc.subclass ? ' (' + mc.subclass + ')' : '');
+    const sub = mc.subclass ? ce.findClass(mc.subclass) : null;
+    return (sub && sub.id === cid) ? m.name + ' (como subclasse, metade do efeito)' : '';
+  }).filter(Boolean);
+  return `
+    <div class="p-3 rounded-xl bg-slate-950/70 border border-sky-500/30 space-y-2 text-[11px]">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <strong class="text-sky-200 text-xs">Funções a bordo (Classe/Subclasse)</strong>
+        <span class="text-slate-400">Apoio no combate: <strong class="text-amber-200">+${mods.crewSupportPct}%</strong></span>
+      </div>
+      <div id="trip-class-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-1.5">
+        ${classes.map(c => `
+          <div class="p-2 rounded-lg border ${active.has(c.id) ? 'bg-emerald-500/10 border-emerald-400/40' : 'bg-slate-900/70 border-slate-800'}">
+            <div class="flex items-center justify-between gap-1"><strong class="${active.has(c.id) ? 'text-emerald-200' : 'text-slate-300'}">${esc(c.label)}</strong><span class="text-[9px] ${active.has(c.id) ? 'text-emerald-300' : 'text-slate-500'}">${active.has(c.id) ? 'a bordo' : 'vaga'}</span></div>
+            <div class="text-[10px] text-slate-400">${esc(c.duty)}</div>
+            ${holders(c.id).length ? `<div class="text-[10px] text-emerald-200">${esc(holders(c.id).join(', '))}</div>` : ''}
+            <div class="text-[10px] text-sky-300">${Object.entries(c.effects).map(([k, v]) => esc(describeCrewEffect(k, v))).filter(Boolean).join(' · ')}</div>
+          </div>`).join('')}
+      </div>
+      ${met.length ? `<div class="pt-1 border-t border-slate-800 space-y-1"><div class="text-[10px] uppercase font-bold text-amber-300">Gente que o capitão conheceu (${met.length})</div>
+        ${met.slice(0, 6).map(c => `<div class="text-slate-300">• <strong>${esc(c.name)}</strong> · ${esc(ce.crewClassText(c))} · ${esc(c.islandName || 'no caminho')} <span class="text-slate-500">— o convite acontece numa cena, onde a pessoa está.</span></div>`).join('')}</div>` : ''}
+    </div>`;
+}
+
+/** Rótulos do painel de equipamento (slot e estado da peça). */
+const GEAR_UI_LABELS = Object.freeze({
+  slot: { arma: 'Arma', defesa: 'Defesa', acessorio: 'Acessório', consumivel: 'Consumível' },
+  condition: { inteiro: 'inteiro', gasto: 'gasto (rende metade)', quebrado: 'quebrado (sem efeito até o reparo)', 'sem efeito': '' }
+});
+
+/** Efeito de uma peça em texto curto, a partir do que o motor calculou. */
+function gearEffectLabel(entry) {
+  const it = entry.item;
+  const e = entry.effect;
+  if (!it) return '';
+  if (it.slot === 'consumivel') return `devolve ${it.amount} de ${it.restores === 'energy' ? 'energia' : 'vida'}`;
+  const parts = [];
+  if (it.slot === 'arma') parts.push(`+${e.power} de dano físico`);
+  if (it.slot === 'defesa') parts.push(`armadura ${e.armor}`);
+  if (it.slot === 'acessorio') parts.push(`+${e.steps} em ${it.axis}`);
+  if (e.affinity) parts.push('afinidade');
+  if (e.overStage) parts.push(`acima do seu estágio (pede ${it.minStage})`);
+  return parts.join(' · ');
+}
+
+/**
+ * Painel "Equipamento do Capitão": slots equipados, baú com ações (equipar, usar, reparar, forjar,
+ * vender) e a loja do porto atual. Toda ação passa pelo UVP_EQUIPMENT_ENGINE (transação).
+ */
+function renderCaptainGearHtml() {
+  const eq = window.UVP_EQUIPMENT_ENGINE;
+  if (!eq) return '<div class="text-slate-400 text-xs">Motor de equipamento indisponível.</div>';
+  const bag = eq.listInventory();
+  const v = window.UVP_ENGINES_V6 ? window.UVP_ENGINES_V6.ensureState() : null;
+  const locId = v ? v.voyage.currentLocId : 'LOC-001';
+  const shop = eq.shopStock(locId);
+  const range = eq.locationRankRange(locId);
+  const boost = eq.getGearBoost();
+  const L = GEAR_UI_LABELS;
+  const rankPill = (r) => `<span class="pill bg-amber-500/20 text-amber-200 font-mono">${esc(r)}</span>`;
+  const durBar = (entry) => {
+    if (!entry.maxDurability) return '';
+    const pct = Math.round(100 * Math.max(0, entry.durability) / entry.maxDurability);
+    const color = pct === 0 ? 'bg-rose-500' : pct < 25 ? 'bg-amber-500' : 'bg-emerald-500';
+    return `<div class="flex items-center gap-2 text-[10px] text-slate-400"><div class="flex-1 h-1.5 rounded bg-slate-800 overflow-hidden"><div class="h-full ${color}" style="width:${pct}%"></div></div><span class="font-mono tabular-nums">${entry.durability}/${entry.maxDurability}</span></div>`;
+  };
+  const slotCard = (slot) => {
+    const entry = bag.find(b => b.equipped && b.item && b.item.slot === slot);
+    if (!entry) return `<div class="p-3 rounded-xl bg-slate-950 border border-dashed border-slate-700 text-xs text-slate-500"><div class="text-[10px] uppercase font-bold text-slate-400 mb-1">${L.slot[slot]}</div>Vazio</div>`;
+    return `<div class="p-3 rounded-xl bg-slate-900 border border-amber-500/40 space-y-1.5 text-xs">
+      <div class="flex items-center justify-between gap-2"><span class="text-[10px] uppercase font-bold text-slate-400">${L.slot[slot]}</span>${rankPill(entry.rank)}</div>
+      <div class="font-bold text-slate-100">${esc(entry.item.name)}</div>
+      <div class="text-[11px] text-emerald-300">${esc(gearEffectLabel(entry))}</div>
+      ${entry.effect.condition !== 'inteiro' ? `<div class="text-[11px] text-amber-300">${esc(L.condition[entry.effect.condition])}</div>` : ''}
+      ${durBar(entry)}
+      <button type="button" data-gear-act="unequip" data-gear-id="${slot}" class="px-2.5 py-1 rounded-lg bg-slate-800 border border-slate-700 text-[11px] text-slate-200 hover:bg-slate-700">Tirar</button>
+    </div>`;
+  };
+  const actBtn = (act, id, label, title) => `<button type="button" data-gear-act="${act}" data-gear-id="${esc(id)}" title="${esc(title || label)}" class="px-2 py-1 rounded-lg bg-slate-800 border border-slate-700 text-[11px] text-slate-200 hover:bg-slate-700">${esc(label)}</button>`;
+  const bagRows = bag.filter(b => !b.equipped).map(entry => {
+    const it = entry.item;
+    if (!it) return '';
+    const isCons = it.slot === 'consumivel';
+    const plan = isCons ? null : eq.forgePlan(entry.instId);
+    const repair = isCons ? 0 : eq.repairCost(entry.instId);
+    return `<div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 space-y-1.5 text-xs">
+      <div class="flex items-center justify-between gap-2"><span class="font-bold text-slate-100">${esc(it.name)}</span>${rankPill(entry.rank)}</div>
+      <div class="text-[11px] text-slate-400">${L.slot[it.slot]} · ${esc(it.origin)} · ${esc(gearEffectLabel(entry))} · obtido: ${esc(entry.source)}</div>
+      ${entry.effect.condition === 'gasto' || entry.effect.condition === 'quebrado' ? `<div class="text-[11px] text-amber-300">${esc(L.condition[entry.effect.condition])}</div>` : ''}
+      ${durBar(entry)}
+      <div class="flex flex-wrap gap-1.5">
+        ${isCons ? actBtn('use', entry.instId, 'Usar') : actBtn('equip', entry.instId, 'Equipar')}
+        ${repair > 0 ? actBtn('repair', entry.instId, `Reparar (${repair.toLocaleString('pt-BR')} B$)`) : ''}
+        ${plan && plan.ok ? actBtn('forge', entry.instId, `Forjar → ${plan.next.tier} (${plan.cost.toLocaleString('pt-BR')} B$)`, plan.next.name) : ''}
+        ${actBtn('sell', entry.instId, `Vender (${eq.sellValue(entry.instId).toLocaleString('pt-BR')} B$)`)}
+      </div>
+      ${plan && !plan.ok && !isCons ? `<div class="text-[10px] text-slate-500">Forja: ${esc(plan.msg)}</div>` : ''}
+    </div>`;
+  }).join('');
+  const shopRows = shop.items.map(o => `<div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 flex items-center justify-between gap-2 text-xs">
+      <div class="min-w-0"><div class="font-bold text-slate-100 truncate">${esc(o.name)}</div><div class="text-[11px] text-slate-400">${L.slot[o.slot]} · ${esc(itemOriginLabel(o.system))}</div></div>
+      <div class="flex items-center gap-2 shrink-0">${rankPill(o.rank)}${actBtn('buy', o.itemId, `Comprar (${o.price.toLocaleString('pt-BR')} B$)`)}</div>
+    </div>`).join('');
+  return `
+    <div class="p-3 rounded-xl bg-slate-950/80 border border-amber-500/30 text-[11px] text-slate-300 space-y-1">
+      <div><strong class="text-amber-200">Como as peças rendem:</strong> arma soma dano físico ao golpe, defesa corta parte do dano físico recebido, acessório reforça um eixo. Peça da sua afinidade rende mais; acima do seu estágio de domínio rende metade e cansa mais; gasta rende metade; quebrada não rende até o reparo.</div>
+      <div class="font-mono text-slate-400">Agora: arma +${boost.weaponPower} · armadura ${boost.armor} · ${esc(eq.describeForNarration())}</div>
+    </div>
+    <div class="grid sm:grid-cols-3 gap-2.5">${['arma', 'defesa', 'acessorio'].map(slotCard).join('')}</div>
+    <div class="grid lg:grid-cols-2 gap-3">
+      <div class="space-y-2">
+        <h3 class="font-display text-sm font-bold text-slate-100">Baú do capitão (${bag.filter(b => !b.equipped).length})</h3>
+        ${bagRows || '<div class="text-xs text-slate-400">Baú vazio: peças chegam por saque de quem você derrota, achados no mar, compras e recompensas da história.</div>'}
+      </div>
+      <div class="space-y-2">
+        <h3 class="font-display text-sm font-bold text-slate-100">Loja do porto · ${esc(range.region)} (ranks ${esc(range.min)}–${esc(range.max)})</h3>
+        <div class="text-[10px] text-slate-500">Estoque troca a cada ${ITEM_TUNING.shopRestockDays} dias. Preço segue a economia do porto.</div>
+        ${shopRows || '<div class="text-xs text-slate-400">Nenhum mercador vende equipamento neste lugar.</div>'}
+      </div>
+    </div>`;
+}
+
+/** Liga os botões do painel de equipamento às ações do motor e redesenha com o resultado. */
+function bindCaptainGearHandlers(el) {
+  const eq = window.UVP_EQUIPMENT_ENGINE;
+  if (!eq) return;
+  const actions = {
+    equip: (id) => eq.equip(id),
+    unequip: (id) => eq.unequip(id),
+    use: (id) => eq.useConsumable(id),
+    repair: (id) => eq.repair(id),
+    forge: (id) => eq.forgeUpgrade(id),
+    sell: (id) => eq.sell(id),
+    buy: (id) => eq.buy(id)
+  };
+  const okText = { equip: 'Peça equipada.', unequip: 'Peça guardada no baú.', use: 'Consumível usado.', repair: 'Peça reparada.', forge: 'Forja concluída.', sell: 'Peça vendida.', buy: 'Compra feita.' };
+  el.querySelectorAll('[data-gear-act]').forEach(btn => btn.addEventListener('click', () => {
+    const act = btn.getAttribute('data-gear-act');
+    const res = actions[act] ? actions[act](btn.getAttribute('data-gear-id')) : null;
+    if (typeof showToast === 'function') showToast(res && res.ok ? okText[act] : ((res && res.msg) || 'Ação recusada.'), res && res.ok ? 'ok' : 'warn');
+    if (typeof updateHeader === 'function') updateHeader();
+    renderTripulacaoV2();
+  }));
+}
+
 function renderTripulacaoV2() {
   ensureTripV2State();
   const el = document.getElementById('tab-tripulacao');
@@ -3796,7 +3859,8 @@ function renderTripulacaoV2() {
     const picked = selectedCrewSheetName ? members.find(m => m.name === selectedCrewSheetName) : null;
     bodyHtml = `
       <input id="trip-search-q" type="text" value="${esc(tripSearchQ)}" placeholder="Buscar por nome, função, estado..." class="w-full px-3 py-1.5 rounded-lg bg-slate-950 border border-slate-700 text-xs text-slate-100">
-      <div class="p-2 rounded-lg bg-slate-950/80 border border-amber-500/30 text-[11px] text-amber-200"><strong>Somente Leitura:</strong> novos tripulantes entram pelos arcos e eventos da história (teto: 12 incluindo o capitão, máx. 4 combatentes). <strong>Ordem travada somente nos 3 primeiros:</strong> 1º Kaelen (Espadachim) → 2º Tavio (Atirador) → 3º Sora (Navegadora). <strong>Vagas #4–#12: livres/aleatórias</strong> (incluindo Mina Forja-Fina e candidatos procedurais).</div>
+      <div class="p-2 rounded-lg bg-slate-950/80 border border-amber-500/30 text-[11px] text-amber-200"><strong>Somente Leitura:</strong> novos tripulantes entram pela narração, na ordem e na função que a história trouxer. Teto: 12 incluindo o capitão.</div>
+      ${renderCrewClassesPanelHtml()}
       ${picked ? renderCrewFullSheetHtml(picked) : ''}
       <div id="trip-fichas-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
         ${shown.map(m => `
@@ -3861,7 +3925,7 @@ function renderTripulacaoV2() {
     bodyHtml = `
       <div class="p-3 rounded-xl bg-slate-950/90 border border-amber-500/30 space-y-1 text-xs">
         <div class="font-bold text-amber-200 uppercase text-[11px]">Entre arcos, em mar aberto</div>
-        <div class="text-[11px] text-slate-300">Quando um arco fecha e o próximo ainda não começou, a tripulação convive, treina, discute e se reconcilia a bordo da <strong>Lavender</strong> automaticamente.</div>
+        <div class="text-[11px] text-slate-300">Quando um arco fecha e o próximo ainda não começou, a tripulação convive, treina, discute e se reconcilia a bordo do navio automaticamente.</div>
       </div>
       <div class="flex flex-wrap gap-1">${cats.map(c => `<button data-vcat="${c}" class="vcat-btn px-2.5 py-1 rounded-full text-[11px] border ${tripVidaCat === c ? 'bg-amber-500/25 border-amber-400 text-amber-200' : 'bg-slate-900 border-slate-700 text-slate-300'}">${c}</button>`).join('')}</div>
       <div class="space-y-2 text-xs">
@@ -3880,7 +3944,7 @@ function renderTripulacaoV2() {
           <details class="p-2.5 rounded-lg bg-slate-900 border border-slate-800">
             <summary class="cursor-pointer font-bold text-slate-100">${esc(it.item || it.name)} <span class="text-[10px] text-slate-400 font-normal">· Qtd. ${it.qty || 1}</span></summary>
             <div class="mt-2 space-y-1 text-[11px] text-slate-400">
-              <div><strong class="text-slate-200">Dono atual:</strong> ${esc(it.owner || 'Navio Lavender')}</div>
+              <div><strong class="text-slate-200">Dono atual:</strong> ${esc(it.owner || shipDisplayName())}</div>
               <div><strong class="text-slate-200">Custo / Limite:</strong> Manutenção e desgaste cobrados em cena quando o item é usado.</div>
               <div><strong class="text-slate-200">Se quebrar/perder:</strong> perde a função até conserto pago ou substituição.</div>
             </div>
@@ -3888,6 +3952,8 @@ function renderTripulacaoV2() {
         `).join('') : '<div class="text-slate-400">Inventário vazio — itens entram pelos arcos, compras e recompensas da história.</div>'}
       </div>
     `;
+  } else if (tripSubTab === 'equipamento') {
+    bodyHtml = renderCaptainGearHtml();
   } else if (tripSubTab === 'lavender') {
     const sysList = Object.values(state.shipSystems);
     bodyHtml = `
@@ -3910,14 +3976,14 @@ function renderTripulacaoV2() {
     <div class="space-y-4">
       <div class="card p-4 space-y-3 border-amber-500/35">
         <div>
-          <div class="text-[10px] uppercase tracking-wider text-amber-300 font-bold">A bordo da Lavender · Fantasma das Chamas</div>
+          <div class="text-[10px] uppercase tracking-wider text-amber-300 font-bold">A bordo: ${esc(shipDisplayName())} · ${esc(crewDisplayName())}</div>
           <h2 class="font-display text-lg font-bold text-slate-100">TRIPULAÇÃO / NAVIO</h2>
         </div>
         <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-center text-xs">
           <div class="p-2 rounded-lg bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Tripulação atual</div><div class="text-sm font-bold text-amber-200 tabular-nums">${(state.crew || []).length} / 12</div></div>
           <div class="p-2 rounded-lg bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Vida entre eles</div><div class="text-sm font-bold text-emerald-200 tabular-nums">${(state.crewLifeEvents || []).length} registros</div></div>
           <div class="p-2 rounded-lg bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Relações</div><div class="text-sm font-bold text-sky-200 tabular-nums">${relEntries.length}</div></div>
-          <div class="p-2 rounded-lg bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Navio</div><div class="text-sm font-bold text-violet-200">Lavender</div></div>
+          <div class="p-2 rounded-lg bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Navio</div><div class="text-sm font-bold text-violet-200">${esc(shipDisplayName())}</div></div>
         </div>
         <div class="space-y-2 pt-1">
           <div class="flex flex-wrap items-center gap-1.5">
@@ -3931,8 +3997,9 @@ function renderTripulacaoV2() {
             <span class="text-[10px] uppercase text-slate-400 font-bold mr-1">Vida a bordo:</span>
             ${subBtn('vida', `Vida entre eles (${(state.crewLifeEvents || []).length})`)}
             ${subBtn('inventario', `Inventário (${allInv.length})`)}
+            ${subBtn('equipamento', `Equipamento do Capitão (${window.UVP_EQUIPMENT_ENGINE ? window.UVP_EQUIPMENT_ENGINE.listInventory().length : 0})`)}
             <span class="text-[10px] uppercase text-slate-400 font-bold ml-2 mr-1">Navio:</span>
-            ${subBtn('lavender', 'Lavender')}
+            ${subBtn('lavender', 'Navio')}
           </div>
         </div>
       </div>
@@ -3941,6 +4008,7 @@ function renderTripulacaoV2() {
   `;
 
   el.querySelectorAll('.tsub-btn').forEach(b => b.addEventListener('click', () => { tripSubTab = b.dataset.tsub; renderTripulacaoV2(); }));
+  bindCaptainGearHandlers(el);
   el.querySelectorAll('.pick-crew-btn').forEach(b => b.addEventListener('click', () => { selectedCrewSheetName = b.dataset.pickcrew; renderTripulacaoV2(); }));
   const closeS = el.querySelector('#btn-close-sheet'); if (closeS) closeS.onclick = () => { selectedCrewSheetName = null; renderTripulacaoV2(); };
   const sEl = el.querySelector('#trip-search-q');
@@ -3977,7 +4045,7 @@ function renderTripulacaoV2() {
   el.querySelectorAll('.ssub-btn').forEach(b => b.addEventListener('click', () => { tripShipSub = b.dataset.ssub; renderTripulacaoV2(); }));
   el.querySelectorAll('.sheet-voice-btn').forEach(b => b.addEventListener('click', () => {
     const v = VOICE_LIBRARY_PTBR.find(x => x.id === b.dataset.svoice);
-    if (v) speakPtBr(`Eu sou ${b.dataset.sname || 'da Lavender'}. ${state.appConfig.testPhrase}`, v, 'confiante');
+    if (v) speakPtBr(`Eu sou ${b.dataset.sname || 'de bordo'}. ${state.appConfig.testPhrase}`, v, 'confiante');
   }));
   const btnApplySheetV = el.querySelector('#btn-sheet-voice-apply');
   if (btnApplySheetV) btnApplySheetV.addEventListener('click', () => {
@@ -4439,7 +4507,7 @@ function renderJogarExperienceOverlay(el) {
         <span class="pill bg-slate-800 text-amber-200">Dia ${state.worldDay || 1}</span>
         <span class="pill bg-slate-800 text-sky-200">Cena ${state.meta.sceneNumber || 0}</span>
         <span class="pill bg-slate-800 text-slate-200">${esc(m.name || state.meta.location || 'East Blue')}</span>
-        <span class="pill bg-slate-800 text-emerald-200">Lavender · ${state.meta.hull || 100}% casco</span>
+        <span class="pill bg-slate-800 text-emerald-200">${esc(shipDisplayName())} · ${state.meta.hull || 100}% casco</span>
         <span class="pill bg-slate-800 text-amber-300">${typeof formatBerries === 'function' ? formatBerries(state.meta.berries || 0) : (state.meta.berries || 0) + ' B$'}</span>
         <span class="pill bg-slate-800 text-rose-200">Pendências: ${pendTotal}</span>
       </div>

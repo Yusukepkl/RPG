@@ -140,7 +140,16 @@ t('01. UVP_ALIASES e UVP_NOMENCLATURE congelados com 7 pilares, 11 rotas e regra
   assert.equal(Object.isFrozen(aliases), true);
   assert.equal(Object.keys(aliases.pillars).length, 7);
   assert.equal(Object.keys(aliases.legacyTabToPillar).length, 11);
-  assert.equal(Object.keys(aliases.engines).length, 16);
+  // 16 aliases originais + 4 motores estendidos (presença, background, procedural, memória vetorial)
+  assert.deepEqual(Object.keys(aliases.engines).sort(), [
+    'agendaNpcs', 'autoridadeRegras', 'backgroundVivo', 'barramentoEventos', 'baseCanonica', 'codexUnificado',
+    'combateTatico', 'direcaoNarrativa', 'economiaPortuaria', 'forjaManutencao', 'geracaoProcedural', 'grafoCausal',
+    'memoriaSocial', 'memoriaVetorial', 'misterios', 'motoresSistemicosV5', 'navegacaoRotas', 'nucleoTransacional',
+    'presencaViva', 'relogioMundial'
+  ]);
+  Object.entries(aliases.engines).forEach(([alias, engineName]) => {
+    assert.ok(sb.window[engineName], 'alias ' + alias + ' aponta para motor inexistente: ' + engineName);
+  });
   assert.match(aliases.temporalRule, /TIMELESS_SINGLE_ERA/);
   assert.match(aliases.temporalRule, /EXCL-CM-DATES/);
   assert.equal(/1522|\bCM\b/.test(aliases.temporalRule.replace('EXCL-CM-DATES', '')), false);
@@ -211,7 +220,7 @@ t('04. renderMesa remove hosts legados e renderiza todos os 4 segmentos', () => 
     assert.ok(host.innerHTML.length > 100, `segmento ${seg} vazio`);
     assert.equal(sb.window.UVP_UNIFIED_PANELS.getActiveSegments().mesa, seg);
     if (seg === 'saude') {
-      assert.match(host.innerHTML, /116/);
+      assert.match(host.innerHTML, /118/);
       assert.match(host.innerHTML, /Era Única sem datas/);
       assert.match(host.innerHTML, /Nota Histórica de Cronologia/);
       assert.match(host.innerHTML, /1522 CM/);

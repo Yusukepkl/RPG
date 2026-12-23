@@ -17,6 +17,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 import http from 'node:http';
 import { execFileSync, spawn } from 'node:child_process';
+import { findChrome } from './lib/chrome-path.mjs';
 
 const ROOT = process.cwd();
 const MODULES = [
@@ -186,7 +187,7 @@ await test('B1-02: NPC morto, NPC em viagem e NPC de outra ilha são rigorosamen
 await test('B1-03: Modo "sea" ou viagem ativa retorna 0 moradores de ilha e apenas tripulação/encontros navais', () => {
   const ctx = createBootedVm();
   const res = vm.runInContext(`(() => {
-    state.meta.mode = 'sea';
+    window.UVP_ENGINES_V6.ensureState().voyage.active = { toLocId: 'EB-003', toName: 'Outra ilha', daysRemaining: 2 };
     state.crew.push({ id: 'crew-k', name: 'Kaelen Vento-Cortado', role: 'Espadachim', age: 19, alive: true });
     const snapSea = window.UVP_LOCATION_PRESENCE_ENGINE.getPresenceSnapshot();
     const narrSea = window.UVP_NARRATIVE_ENGINE.buildLiveNarrativeContext();
@@ -249,29 +250,6 @@ await test('B1-04: Mudar para outra ilha não-âncora (EB-042) NÃO vaza NPCs de
 // =========================================================================
 // TESTE CHROMIUM REAL (DOM real da aba Local + Mesa Mestre)
 // =========================================================================
-function findChrome() {
-  const candidates = [
-    '/ms-playwright/chrome-headless-shell-linux64/chrome-headless-shell',
-    '/usr/bin/chromium',
-    '/usr/bin/chromium-browser',
-    '/usr/bin/google-chrome'
-  ];
-  for (const c of candidates) { if (fs.existsSync(c)) return c; }
-  try {
-    const out = execFileSync('bash', ['-lc', 'which chromium chromium-browser google-chrome 2>/dev/null | head -n1'], { encoding: 'utf8' }).trim();
-    if (out) return out;
-  } catch (e) { /* ignore */ }
-  const pwDir = '/root/.cache/ms-playwright';
-  if (fs.existsSync(pwDir)) {
-    for (const d of fs.readdirSync(pwDir)) {
-      const p1 = path.join(pwDir, d, 'chrome-linux', 'chrome');
-      const p2 = path.join(pwDir, d, 'chrome-linux64', 'chrome');
-      if (fs.existsSync(p1)) return p1;
-      if (fs.existsSync(p2)) return p2;
-    }
-  }
-  return null;
-}
 
 async function httpJson(url) {
   return new Promise((resolve, reject) => {
@@ -357,7 +335,7 @@ await test('B1-05: [Chromium Real] Aba Local separa fisicamente presentes de rum
       const rumorsPresentInRumorSection = /Sasuke/i.test(rumorsText) && /Gojo/i.test(rumorsText);
 
       // Troca para modo mar aberto e re-renderiza aba Local
-      state.meta.mode = 'sea';
+      window.UVP_ENGINES_V6.ensureState().voyage.active = { toLocId: 'EB-003', toName: 'Outra ilha', daysRemaining: 2 };
       renderLocalV2();
       const panelSea = document.getElementById('loc-presence-panel');
       const hasSubplaceAtSea = Boolean(panelSea.querySelector('[data-presence-section="subplace"]'));
@@ -365,7 +343,7 @@ await test('B1-05: [Chromium Real] Aba Local separa fisicamente presentes de rum
       const badgeSea = document.getElementById('loc-presence-mode-badge')?.textContent || '';
 
       // Restaura docked e checa Mesa Mestre
-      state.meta.mode = 'docked';
+      state.enginesV6.voyage.active = null;
       if (typeof jumpToTab === 'function') jumpToTab('mesa');
       const mesaText = document.getElementById('tab-mesa')?.textContent || '';
       return {

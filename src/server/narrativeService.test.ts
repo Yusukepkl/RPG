@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
   NARRATIVE_MODEL,
+  buildNarrationPrompt,
   generateAiNarration,
   isGeminiConfigured,
   resetNarrateRateLimits,
@@ -46,6 +47,65 @@ test('validateNarrateRequest rejects invalid payloads and GM secret fields', () 
     assert.equal(valid.data.hull, 100);
     assert.deepEqual(valid.data.liveNpcNames, ['Bram', 'Kora']);
   }
+});
+
+test('validateNarrateRequest keeps the captain power summary as short prose only', () => {
+  const longLine = 'Ki (Dragon Ball, estágio Treinado) '.repeat(10);
+  const res = validateNarrateRequest({
+    captainName: 'Kairo',
+    location: 'Enseada da Bruma Serena',
+    powers: ['Ki (Dragon Ball, estágio Treinado)', '<b>Haki</b>', longLine, 'quarto', 42],
+  });
+  assert.equal(res.ok, true);
+  if (res.ok) {
+    assert.ok(res.data.powers.length <= 3);
+    assert.equal(res.data.powers[0], 'Ki (Dragon Ball, estágio Treinado)');
+    assert.ok(res.data.powers.every((p) => p.length <= 80 && !p.includes('<')));
+  }
+  const empty = validateNarrateRequest({ captainName: 'Kairo', location: 'Enseada' });
+  assert.ok(empty.ok && Array.isArray(empty.data.powers) && empty.data.powers.length === 0);
+});
+
+test('validateNarrateRequest keeps the crew list as short prose (max 11 members)', () => {
+  const crew = Array.from({ length: 14 }, (_, i) => 'Tripulante ' + i + ' (Navegador/Meteorologista)');
+  crew[1] = '<i>Mina</i> (Inventor/Alquimista)';
+  const res = validateNarrateRequest({ captainName: 'Kairo', location: 'Enseada', crew });
+  assert.equal(res.ok, true);
+  if (res.ok) {
+    assert.equal(res.data.crew.length, 11);
+    assert.equal(res.data.crew[0], 'Tripulante 0 (Navegador/Meteorologista)');
+    assert.ok(res.data.crew.every((c) => c.length <= 80 && !c.includes('<')));
+    const prompt = buildNarrationPrompt(res.data);
+    assert.ok(prompt.userPrompt.includes('"tripulacao"'));
+  }
+  const empty = validateNarrateRequest({ captainName: 'Kairo', location: 'Enseada' });
+  assert.ok(empty.ok && Array.isArray(empty.data.crew) && empty.data.crew.length === 0);
+});
+
+test('validateNarrateRequest keeps the captain gear as short prose (max 3 pieces)', () => {
+  const gear = ['Lâmina espiritual sem nome (feitura de mestre) (gasto)', '<b>Colete</b> tático de clã (em bom estado)', 'Bandana com placa de clã (em bom estado)', 'Peça extra'];
+  const res = validateNarrateRequest({ captainName: 'Kairo', location: 'Enseada', gear });
+  assert.equal(res.ok, true);
+  if (res.ok) {
+    assert.equal(res.data.gear.length, 3);
+    assert.ok(res.data.gear.every((g) => g.length <= 80 && !g.includes('<')));
+    assert.ok(buildNarrationPrompt(res.data).userPrompt.includes('"equipamentoDoCapitao"'));
+  }
+  const empty = validateNarrateRequest({ captainName: 'Kairo', location: 'Enseada' });
+  assert.ok(empty.ok && Array.isArray(empty.data.gear) && empty.data.gear.length === 0);
+});
+
+test('validateNarrateRequest keeps people in the scene as short prose (max 4, no markup)', () => {
+  const npcProfiles = ['Ana Rocha (pescadora)', '<i>Kaori</i> Takeda (selador de Clãs de Selos (Naruto))', 'Bento Dias (estivador)', 'Lia Maia (ferreira)', 'Extra (aprendiz)'];
+  const res = validateNarrateRequest({ captainName: 'Kairo', location: 'Enseada', npcProfiles });
+  assert.equal(res.ok, true);
+  if (res.ok) {
+    assert.equal(res.data.npcProfiles.length, 4);
+    assert.ok(res.data.npcProfiles.every((p) => p.length <= 120 && !p.includes('<')));
+    assert.ok(buildNarrationPrompt(res.data).userPrompt.includes('"pessoasNaCena"'));
+  }
+  const empty = validateNarrateRequest({ captainName: 'Kairo', location: 'Enseada' });
+  assert.ok(empty.ok && Array.isArray(empty.data.npcProfiles) && empty.data.npcProfiles.length === 0);
 });
 
 test('isGeminiConfigured treats empty and placeholder keys as unconfigured', () => {
@@ -131,4 +191,18 @@ test('generateAiNarration handles malformed JSON and rate limiting cleanly', asy
     lastStatus = r.status;
   }
   assert.equal(lastStatus, 429);
+});
+
+test('validateNarrateRequest keeps the living world summary as short prose (max 6 lines of 160)', () => {
+  const lines = Array.from({ length: 9 }, (_, i) => `Linha ${i} do mundo vivo: ` + 'mar '.repeat(60));
+  const res = validateNarrateRequest({ captainName: 'Kairo', location: 'Enseada', livingWorld: lines.concat(['<b>Boatos no cais</b>']) });
+  assert.equal(res.ok, true);
+  if (res.ok) {
+    assert.equal(res.data.livingWorld.length, 6);
+    assert.ok(res.data.livingWorld.every((l) => l.length <= 160 && !l.includes('<')));
+    assert.ok(buildNarrationPrompt(res.data).userPrompt.includes('"mundoVivo"'));
+  }
+  const empty = validateNarrateRequest({ captainName: 'Kairo', location: 'Enseada' });
+  assert.equal(empty.ok, true);
+  if (empty.ok) assert.deepEqual(empty.data.livingWorld, []);
 });

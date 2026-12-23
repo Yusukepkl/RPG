@@ -125,8 +125,7 @@ const vmMetrics = vm.runInContext(`(() => {
   const legacyMatrix = typeof POWER_INTERACTION_MATRIX !== 'undefined' ? POWER_INTERACTION_MATRIX : [];
 
   // Dossiers & docs
-  const coreChars = typeof CANON_CORE_CHARACTERS !== 'undefined' ? CANON_CORE_CHARACTERS : [];
-  const chars2000 = typeof CHARACTERS_2000 !== 'undefined' ? CHARACTERS_2000 : [];
+  const npcBank = typeof NPC_BANK !== 'undefined' ? NPC_BANK : [];
   const npcsState = state.npcs || [];
   const expChars = expDb.chars || [];
   const expNpcs = expDb.npcs || [];
@@ -139,7 +138,7 @@ const vmMetrics = vm.runInContext(`(() => {
   const expEras = expDb.eras || [];
   const expGlossary = expDb.glossary || [];
   const expItems = expDb.items || [];
-  const items5000 = typeof ITEMS_5000 !== 'undefined' ? ITEMS_5000 : [];
+  const itemsCatalog = typeof ITEMS_CATALOG !== 'undefined' ? ITEMS_CATALOG : [];
   const iconicItems = typeof CURATED_ICONIC_ITEMS !== 'undefined' ? CURATED_ICONIC_ITEMS : [];
   const islands = typeof ALL_ISLANDS !== 'undefined' ? ALL_ISLANDS : [];
   const livingCrews = typeof LIVING_CREWS_600 !== 'undefined' ? LIVING_CREWS_600 : [];
@@ -185,8 +184,8 @@ const vmMetrics = vm.runInContext(`(() => {
       dupFruits: dupCheck(fruitsAll, 'id'),
       dupJutsus: dupCheck(jutsusAll, 'id'),
       dupJujutsu: dupCheck(jujutsuAll, 'id'),
-      dupItems5000: dupCheck(items5000, 'id'),
-      dupChars2000: dupCheck(chars2000, 'id'),
+      dupItemsCatalog: dupCheck(itemsCatalog, 'id'),
+      dupNpcBank: dupCheck(npcBank, 'id'),
       dupVoices: dupCheck(voices, 'id'),
       dupIslands: dupCheck(islands, 'code'),
     },
@@ -194,12 +193,12 @@ const vmMetrics = vm.runInContext(`(() => {
       islands: islands.length,
       anchorLocations: expLocations.length,
       routes: expRoutes.length,
-      items5000: items5000.length,
+      itemsCatalog: itemsCatalog.length,
       iconicItems: iconicItems.length,
       expItems: expItems.length,
       relics: relics.length,
-      characters2000: chars2000.length,
-      canonCoreChars: coreChars.length,
+      npcBank: npcBank.length,
+      npcBankCanon: npcBank.filter(e => e.origin !== 'Original').length,
       expChars: expChars.length,
       npcsState: npcsState.length,
       expNpcs: expNpcs.length,
