@@ -1,6 +1,8 @@
 // === UVP MODULE 14: IMAGENS (acervo, aparelho e servidor) ===
 // As telas põem etiquetas <img data-ilu> com a silhueta (módulo 07). Aqui a silhueta vira imagem, nesta ordem:
 // acervo do repositório, imagem já guardada neste aparelho, desenho novo no servidor (/api/ilustracao).
+// Sem servidor (o jogo no celular), o botão vira um pedido no GitHub: o Antigravity desenha, guarda no branch
+// das imagens e o jogo busca o arquivo lá.
 // A imagem só ilustra: nada aqui escreve na partida, e as imagens ficam num banco à parte do save.
 (function initUvpIllustrations() {
   'use strict';
@@ -11,6 +13,15 @@
   /** Cerca de 15 MB no aparelho. Passou disso, sai a que está há mais tempo sem aparecer. */
   const DB_MAX = 400;
   const sizeOf = (kind) => ILLUSTRATION_WIDE.includes(kind) ? [1024, 576] : [512, 512];
+  /** Servidor de imagens na internet (o jogo no celular). Vazio = o servidor que entregou a página. */
+  const IMAGE_API = (document.querySelector('meta[name="uvp-imagens"]')?.content || '').replace(/\/$/, '') || '/api/ilustracao';
+  /** O código que libera a geração fica só neste aparelho, fora do save. */
+  const CODE_KEY = 'uma-vida-de-pirata-codigo-imagens';
+  /** Onde ficam os pedidos e as imagens que o Antigravity entrega (regras em GEMINI.md, seção 8). */
+  const ORDER_REPO = 'Yusukepkl/RPG';
+  const ORDER_BRANCH = 'imagens-do-jogo';
+  /** O GitHub guarda a resposta por 5 minutos; perguntar antes disso não traz nada novo. */
+  const ORDER_WAIT_MS = 5 * 60 * 1000;
   const BUSY_WAIT_MS = 6000;
   const BUSY_TRIES = 5;
 
@@ -267,9 +278,55 @@
     return webp && webp.type === 'image/webp' ? webp : as('image/jpeg');
   }
 
+  // ---------- Pedido ao Antigravity pelo GitHub ----------
+
+  /** O arquivo sai da identidade, da ficha e da versão: pedido igual aponta sempre para a mesma imagem. */
+  function orderOf(subject, variant) {
+    const f = fichaOf(subject);
+    const mark = `${f.key}|${f.appearance}|${variant}`;
+    const file = `${f.kind}-${illustrationHash(mark)}-${illustrationHash('ficha|' + mark)}.webp`;
+    const text = [
+      `Pedido de imagem do jogo, repositório ${ORDER_REPO}. Siga a seção 8 do GEMINI.md da main.`,
+      '', `arquivo: ${file}`, `branch: ${ORDER_BRANCH}`, `tipo: ${f.kind}`, `tamanho: ${sizeOf(f.kind).join('x')}`,
+      `menor de idade: ${f.minor ? 'sim' : 'não'}`, `aparência: ${f.appearance}`
+    ].join('\n');
+    const link = `https://github.com/${ORDER_REPO}/issues/new?title=${encodeURIComponent('Imagem: ' + file)}&body=${encodeURIComponent(text)}`;
+    return { file, text, link };
+  }
+
+  /** Imagem pedida → hora da última busca, para não insistir no GitHub. */
+  const askedAt = new Map();
+
+  /** Busca a imagem pedida. Enquanto não chegar, o pedido continua anotado no aparelho. */
+  async function fetchOrder(subject, row) {
+    const { key } = subject;
+    if (Date.now() - (askedAt.get(key) || 0) < ORDER_WAIT_MS) return;
+    askedAt.set(key, Date.now());
+    try {
+      const resp = await fetch(`https://raw.githubusercontent.com/${ORDER_REPO}/${ORDER_BRANCH}/${row.order}`);
+      if (!resp.ok) return;
+      const blob = await shrink(await resp.blob(), subject.kind);
+      setImage(key, { state: 'pronta', src: URL.createObjectURL(blob), variant: row.orderVariant, from: 'aparelho', order: '' });
+      await keep({ key, blob, variant: row.orderVariant });
+    } catch (err) {
+      // Sem internet ou arquivo quebrado: tenta de novo na próxima vez.
+      window.UVP.diag.log('imagens:pedido', err);
+    }
+  }
+
+  /** Anota o pedido. A imagem que já existe continua na tela até a nova chegar. */
+  async function placeOrder(subject, variant) {
+    const { key } = subject;
+    const { file } = orderOf(subject, variant);
+    const row = Object.assign({ variant: 0 }, await readKept(key), { key, order: file, orderVariant: variant });
+    askedAt.set(key, Date.now());
+    setImage(key, { state: images.get(key).src ? 'pronta' : 'pedida', order: file, orderVariant: variant });
+    await keep(row);
+  }
+
   // ---------- Estado de cada imagem nesta visita ----------
 
-  /** Identidade → {src, variant, from, state}. state: 'procurando' | 'pronta' | 'faltando' | 'fila' | 'desenhando' | 'recusada' | 'falhou'. */
+  /** Identidade → {src, variant, from, state, order, orderVariant}. state: 'procurando' | 'pronta' | 'faltando' | 'pedida' | 'fila' | 'desenhando' | 'recusada' | 'falhou'. */
   const images = new Map();
   const queue = [];
   let working = false;
@@ -287,17 +344,25 @@
       if (now.src && img.getAttribute('src') !== now.src) img.src = now.src;
       img.classList.toggle('ilu-desenhando', now.state === 'desenhando' || now.state === 'fila');
       const button = img.closest('.ilu-botao');
-      if (button) button.classList.toggle('ilu-pronta', Boolean(now.src));
+      if (button) {
+        button.classList.toggle('ilu-pronta', Boolean(now.src));
+        button.classList.toggle('ilu-pedida', Boolean(now.order));
+      }
     });
     if (openKey === key) paintViewer();
   }
 
   /** O selo "Gerar" só aparece quando dá mesmo para gerar. */
-  const showOffer = () => document.body.classList.toggle('ilu-gera', canDraw() && window.UVP_STORE.loadPrefs().images !== 'nunca');
+  const showOffer = () => document.body.classList.toggle('ilu-gera', (canDraw() || canOrder() || needsCode()) && window.UVP_STORE.loadPrefs().images !== 'nunca');
+
+  function codeHeader() {
+    const code = localStorage.getItem(CODE_KEY);
+    return code ? { 'X-Codigo': code } : {};
+  }
 
   async function askServer() {
     if (!server) {
-      server = await fetch('/api/ilustracao/status')
+      server = await fetch(IMAGE_API + '/status', { headers: codeHeader() })
         .then(r => (r.ok ? r.json() : { available: false }))
         .catch(() => ({ available: false }));
       showOffer();
@@ -314,17 +379,31 @@
     const kept = acervo.get(subject.kind + ':' + normal(subject.name));
     if (kept && kept.src) setImage(key, { state: 'pronta', src: kept.src, from: 'acervo' });
     else {
-      const row = await readKept(key);
-      if (row && row.blob) setImage(key, { state: 'pronta', src: URL.createObjectURL(row.blob), variant: row.variant, from: 'aparelho' });
-      else setImage(key, { state: 'faltando' });
+      await lookKept(subject);
     }
     return images.get(key);
   }
 
-  async function lookRumor({ key }) {
-    if (images.has(key)) return;
-    const row = await readKept(key);
-    setImage(key, row && row.blob ? { state: 'pronta', src: URL.createObjectURL(row.blob), variant: row.variant, from: 'aparelho' } : { state: 'faltando' });
+  /** O que está neste aparelho: a imagem, ou o pedido que ainda não voltou. */
+  async function lookKept(subject) {
+    const { key } = subject;
+    const row = (await readKept(key)) || {};
+    const order = { order: row.order || '', orderVariant: row.orderVariant || 0 };
+    if (row.blob) setImage(key, { state: 'pronta', src: URL.createObjectURL(row.blob), variant: row.variant, from: 'aparelho', ...order });
+    else setImage(key, { state: row.order ? 'pedida' : 'faltando', ...order });
+    if (row.order) await fetchOrder(subject, row);
+  }
+
+  async function lookRumor(subject) {
+    if (!images.has(subject.key)) await lookKept(subject);
+  }
+
+  /** Procura de novo as imagens pedidas: ao voltar para o jogo e ao abrir a janela. */
+  function recheckOrders() {
+    images.forEach((img, key) => {
+      const subject = ILLUSTRATION_SUBJECTS.get(key);
+      if (img.order && subject) void fetchOrder(subject, img);
+    });
   }
 
   function enqueue(subject, variant) {
@@ -352,7 +431,7 @@
     try {
       let resp;
       for (let i = 0; i < BUSY_TRIES; i++) {
-        resp = await fetch('/api/ilustracao', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...fichaOf(subject), variant }) });
+        resp = await fetch(IMAGE_API, { method: 'POST', headers: { 'Content-Type': 'application/json', ...codeHeader() }, body: JSON.stringify({ ...fichaOf(subject), variant }) });
         if (resp.status !== 503) break;
         await new Promise(r => setTimeout(r, BUSY_WAIT_MS));
       }
@@ -371,7 +450,7 @@
         showOffer();
         back('faltando');
         queue.splice(0).forEach(q => setImage(q.subject.key, { state: images.get(q.subject.key).src ? 'pronta' : 'faltando' }));
-        if (first) showToast('As imagens novas de hoje acabaram. Amanhã tem mais.', 'warn');
+        if (first) showToast(limitText(), 'warn');
         return;
       }
       back(resp.status === 422 ? 'recusada' : 'falhou', resp.status === 422 ? '' : why);
@@ -385,7 +464,13 @@
 
   // ---------- O que está na tela ----------
 
+  const limitText = () => (server.period === 'mes' ? 'As imagens novas deste mês acabaram. No mês que vem tem mais.' : 'As imagens novas de hoje acabaram. Amanhã tem mais.');
+
   const canDraw = () => Boolean(server && server.available && server.remaining !== 0);
+
+  /** Sem gerador à mão, o caminho é o pedido pelo GitHub. */
+  const needsCode = () => Boolean(server && server.reason === 'sem-codigo');
+  const canOrder = () => Boolean(server && !server.available && !needsCode());
 
   /** Chamado quando a etiqueta entra na área visível: procura e, se puder, desenha. */
   async function onVisible(key) {
@@ -411,6 +496,7 @@
     };
     scan(document.body);
     new MutationObserver(list => list.forEach(m => m.addedNodes.forEach(scan))).observe(document.body, { childList: true, subtree: true });
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) recheckOrders(); });
     document.addEventListener('click', ev => {
       const opener = ev.target.closest('[data-ilu-abrir]');
       if (!opener) return;
@@ -423,6 +509,7 @@
 
   const STATE_TEXT = Object.freeze({
     procurando: 'Procurando a imagem...', fila: 'Na fila para gerar...', desenhando: 'Gerando. Pode levar um ou dois minutos; dá para fechar e seguir jogando.',
+    pedida: 'Imagem pedida. Quando o Antigravity terminar, ela aparece aqui.',
     recusada: 'O gerador não quis desenhar esta ficha. Fica a silhueta.', falhou: 'Não deu para desenhar agora. Tente de novo mais tarde.'
   });
 
@@ -436,17 +523,57 @@
     let note = img.why || STATE_TEXT[img.state] || '';
     if (!note && subject.rumor && !never) note = 'O capitão só ouviu falar. A imagem sai como ele imagina.';
     else if (!busy && !img.src && !note && never) note = 'As imagens novas estão desligadas em Conforto e sistema, na aba Banco.';
-    else if (!busy && !note && server && !server.available && !img.src) note = server.reason === 'outro-aparelho' ? 'O Antigravity só gera no computador onde o jogo está rodando.' : 'Este jogo está sem gerador de imagens. Fica a silhueta.';
-    else if (!busy && !note && server && server.remaining === 0 && !img.src) note = 'As imagens novas de hoje acabaram. Amanhã tem mais.';
+    else if (!busy && !note && server && server.available && server.remaining === 0 && !img.src) note = limitText();
     const offer = !never && !busy && img.from !== 'acervo' && canDraw();
-    const left = offer && server.remaining !== null ? `<span class="text-[11px] text-slate-400">Restam ${server.remaining} hoje.</span>` : '';
+    const askCode = !never && !busy && img.from !== 'acervo' && needsCode();
+    if (askCode && !note) note = localStorage.getItem(CODE_KEY) ? 'Este código não confere. Tente de novo.' : 'Para gerar, digite uma vez o código das imagens.';
+    const nextVariant = img.order ? img.orderVariant : img.src ? (img.variant || 0) + 1 : 0;
+    const order = !never && !busy && img.from !== 'acervo' && canOrder() ? orderOf(subject, nextVariant) : null;
+    if (img.order && img.src) note = 'Outra versão foi pedida. Quando o Antigravity terminar, ela troca esta.';
+    const left = offer && server.remaining !== null ? `<span class="text-[11px] text-slate-400">Restam ${server.remaining} ${server.period === 'mes' ? 'neste mês' : 'hoje'}.</span>` : '';
     host.innerHTML = `
       ${illustrationImg(subject.kind, subject.data, ILLUSTRATION_WIDE.includes(subject.kind) ? 'w-full aspect-video rounded-xl border border-amber-400/45 object-cover' : 'w-full max-w-sm mx-auto aspect-square rounded-xl border border-amber-400/45 object-cover', { alt: subject.name })}
       <p role="status" class="text-xs text-amber-200">${esc(note)}</p>
       <p class="text-xs text-slate-300 leading-relaxed"><strong class="text-slate-100">O que se vê:</strong> ${esc(fichaOf(subject).appearance)}</p>
-      ${offer ? `<div class="flex flex-wrap items-center gap-2"><button type="button" id="ilu-desenhar" class="px-3 py-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs">${img.src ? 'Gerar de novo' : 'Gerar imagem'}</button>${left}</div>` : ''}`;
+      ${offer ? `<div class="flex flex-wrap items-center gap-2"><button type="button" id="ilu-desenhar" class="px-3 py-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs">${img.src ? 'Gerar de novo' : 'Gerar imagem'}</button>${left}</div>` : ''}
+      ${askCode ? `<form id="ilu-codigo" class="flex flex-wrap items-end gap-2">
+        <label class="text-xs text-slate-300">Código das imagens
+          <input name="codigo" type="password" autocomplete="off" required minlength="8" class="mt-1 block w-full rounded-lg bg-slate-950 border border-slate-700 text-slate-100 text-base px-3 py-2"></label>
+        <button type="submit" class="px-3 py-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs">Liberar</button>
+      </form>` : ''}
+      ${order ? `<div class="space-y-2">
+        <div class="flex flex-wrap items-center gap-2">
+          <a id="ilu-pedir" href="${esc(order.link)}" target="_blank" rel="noopener" class="px-3 py-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs">${img.order ? 'Pedir outra vez no GitHub' : img.src ? 'Gerar de novo pelo GitHub' : 'Gerar pelo GitHub'}</a>
+          <button type="button" id="ilu-copiar" class="px-3 py-2 rounded-lg bg-slate-900 border border-slate-700 text-slate-200 text-xs">Copiar pedido</button>
+        </div>
+        <p class="text-xs text-slate-400">No GitHub, confirme o envio. Ou copie e cole no Antigravity. O pedido fica público e leva só a descrição.</p>
+        <textarea id="ilu-pedido" readonly rows="5" aria-label="Texto do pedido" class="hidden w-full rounded-lg bg-slate-950 border border-slate-700 text-slate-200 text-xs p-2">${esc(order.text)}</textarea>
+      </div>` : ''}`;
     const go = document.getElementById('ilu-desenhar');
     if (go) go.onclick = () => enqueue(subject, img.src ? (img.variant || 0) + 1 : img.variant || 0);
+    const codeForm = document.getElementById('ilu-codigo');
+    if (codeForm) codeForm.onsubmit = async (ev) => {
+      ev.preventDefault();
+      localStorage.setItem(CODE_KEY, codeForm.elements.codigo.value.trim());
+      server = null;
+      await askServer();
+      paintViewer();
+    };
+    if (!order) return;
+    // O link abre antes de a janela ser redesenhada: por isso a anotação espera o toque terminar.
+    document.getElementById('ilu-pedir').onclick = () => { setTimeout(() => void placeOrder(subject, nextVariant), 0); };
+    document.getElementById('ilu-copiar').onclick = async () => {
+      let copied = true;
+      try { await navigator.clipboard.writeText(order.text); } catch (err) { copied = false; window.UVP.diag.log('imagens:copiar', err); }
+      await placeOrder(subject, nextVariant);
+      if (copied) return showToast('Pedido copiado. Cole no Antigravity.', 'ok');
+      // Navegador que não deixa copiar: o texto aparece selecionado para copiar à mão.
+      const box = document.getElementById('ilu-pedido');
+      if (!box) return;
+      box.classList.remove('hidden');
+      box.focus();
+      box.select();
+    };
   }
 
   async function openViewer(key) {
@@ -458,6 +585,7 @@
     // De boato, só o que o jogador já pediu: o rosto do acervo não aparece antes do encontro.
     await Promise.all([subject.rumor ? lookRumor(subject) : look(subject), askServer()]);
     paintViewer();
+    recheckOrders();
   }
 
   window.UVP_ILLUSTRATIONS = Object.freeze({ readySrc, fichaOf });

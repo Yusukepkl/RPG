@@ -21,16 +21,19 @@ O selo "Gerar" aparece em cada imagem que falta. Quem a narração apresenta pod
 |---|---|---|
 | Gerar sozinho, só ao tocar ou não gerar | Conforto e sistema | só ao tocar |
 | Quem gera | `IMAGE_PROVIDER` no servidor (`antigravity` ou `gemini`) | Antigravity, se instalado; senão a chave |
+| Servidor na internet (celular) | etiqueta `uvp-imagens` em `game.html` | vazio |
+| Imagens novas por mês nesse servidor | `IMAGE_MONTHLY_LIMIT` | 280 |
+| Código que libera a geração | `CODIGO_DO_JOGO` no servidor; digitado uma vez no aparelho | sem ele, desligado |
 | Endereço do Antigravity | `AGY_PATH` | procurado sozinho |
 | Imagens novas por dia | `IMAGE_DAILY_LIMIT` no servidor (0 desliga, `sem-limite` libera) | 20 pela chave; sem teto pelo Antigravity |
 | Pasta das imagens no servidor | `ILLUSTRATION_DIR` | `data/ilustracoes` |
 
 ## Casos de borda
 - Cota do dia no fim: um aviso só, e a silhueta fica até o dia seguinte.
-- Sem servidor ou sem gerador: só acervo e silhueta.
-- Antigravity sem conta, sem cota ou aberto de outro aparelho: a janela diz o motivo.
+- Sem gerador: o botão vira pedido no GitHub (selo "Pedida") e a imagem aparece quando o Antigravity a entrega.
+- Antigravity sem conta, sem cota: a janela diz o motivo.
 - O gerador recusa a ficha: fica a silhueta e a janela explica.
 - Falha no desenho: a cota volta.
 
 ## Critérios de aceite
-Os casos FIC-01 a FIC-07 e NAV-01 a NAV-11 de `scripts/test-imagens.mjs`.
+Os casos FIC-01 a FIC-07 e NAV-01 a NAV-14 de `scripts/test-imagens.mjs`.

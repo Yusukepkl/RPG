@@ -20,3 +20,4 @@ production/session-state/*
 .claude/agent-memory/
 .claude/worktrees/
 docs/consistency-failures.md
+dist-functions/

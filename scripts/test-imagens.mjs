@@ -117,11 +117,18 @@ const fakeServer = (plan) => page.eval(`(() => {
   const real = window.__realFetch || (window.__realFetch = window.fetch.bind(window));
   const plan = ${JSON.stringify(plan)};
   window.__asked = [];
+  window.__fetched = [];
+  window.__delivered = false;
   window.fetch = async (url, init) => {
-    if (url === '/api/ilustracao/status') return Response.json({ ok: true, available: plan.available !== false, reason: plan.reason || '', dailyLimit: 20, remaining: plan.remaining ?? 20 });
+    if (url === '/api/ilustracao/status' && plan.code && init.headers['X-Codigo'] !== plan.code) return Response.json({ ok: true, available: false, reason: 'sem-codigo', period: 'mes', remaining: 0 });
+    if (url === '/api/ilustracao/status') return Response.json({ ok: true, available: plan.available !== false, reason: plan.reason || '', period: plan.period, dailyLimit: 20, remaining: plan.remaining ?? 20 });
     if (url === '/assets/img/indice.json') return Response.json(plan.acervo || []);
-    if (url !== '/api/ilustracao') return real(url, init);
-    window.__asked.push(JSON.parse(init.body));
+    if (String(url).startsWith('https://raw.githubusercontent.com/')) {
+      window.__fetched.push(String(url));
+      if (!window.__delivered) return new Response('404', { status: 404 });
+    } else if (url !== '/api/ilustracao') return real(url, init);
+    else
+    window.__asked.push(Object.assign(JSON.parse(init.body), plan.code ? { code: init.headers['X-Codigo'] } : {}));
     if (plan.status && plan.status !== 200) return Response.json({ ok: false, error: plan.error }, { status: plan.status });
     const c = Object.assign(document.createElement('canvas'), { width: 1024, height: 1024 });
     c.getContext('2d').fillRect(0, 0, 1024, 1024);
@@ -237,7 +244,7 @@ try {
     assert.deepEqual(page.exceptions, []);
   });
 
-  await t('NAV-09 aviso do Antigravity chega ao jogador: sem conta e em outro aparelho', async () => {
+  await t('NAV-09 aviso do Antigravity chega ao jogador: sem conta; em outro aparelho vira pedido', async () => {
     const open = `(document.querySelector('#cena-imagens [data-ilu-abrir^="cena:"]').click(), 1)`;
     const note = `document.querySelector('#ilu-janela [role="status"]').textContent`;
     await fresh({ status: 502, error: 'O Antigravity deste computador está sem conta.' }, 'toque');
@@ -247,8 +254,69 @@ try {
     await until(`/sem conta/.test(${note})`, 'aviso de conta');
     await fresh({ available: false, reason: 'outro-aparelho' }, 'toque');
     await page.eval(open);
-    await until(`/computador onde o jogo/.test(${note})`, 'aviso de outro aparelho');
+    await until(`Boolean(document.getElementById('ilu-pedir'))`, 'em outro aparelho o caminho é o pedido');
     assert.equal(await page.eval(`Boolean(document.getElementById('ilu-desenhar'))`), false);
+  });
+
+  await t('NAV-12 no celular o botão vira pedido no GitHub; a imagem entregue aparece e fica no aparelho', async () => {
+    await fresh({ available: false }, 'toque');
+    const open = `(document.querySelector('#cena-imagens [data-ilu-abrir^="cena:"]').click(), 1)`;
+    const thumb = `document.querySelector('#cena-imagens [data-ilu^="cena:"]')`;
+    await page.eval(open);
+    await until(`Boolean(document.getElementById('ilu-pedir'))`, 'link do pedido');
+    const link = new URL(await page.eval(`document.getElementById('ilu-pedir').href`));
+    const body = link.searchParams.get('body');
+    assert.equal(link.origin + link.pathname, 'https://github.com/Yusukepkl/RPG/issues/new');
+    assert.ok(link.href.length < 8000, 'link curto o bastante para o GitHub: ' + link.href.length);
+    const file = /arquivo: (cena-[a-z0-9]+-[a-z0-9]+\.webp)/.exec(body)[1];
+    assert.equal(link.searchParams.get('title'), 'Imagem: ' + file);
+    assert.match(body, /seção 8 do GEMINI\.md[\s\S]*branch: imagens-do-jogo[\s\S]*tamanho: 1024x576[\s\S]*aparência: Lugar e momento/);
+    assert.ok(!body.includes('Nara'), 'o nome do capitão não sai no pedido público');
+    await page.eval(`(() => { const a = document.getElementById('ilu-pedir'); a.addEventListener('click', e => e.preventDefault()); a.click(); })()`);
+    await until(`/Imagem pedida/.test(document.querySelector('#ilu-janela [role="status"]').textContent)`, 'aviso de pedida');
+    await until(`${thumb}.closest('.ilu-botao').classList.contains('ilu-pedida')`, 'selo Pedida');
+    assert.deepEqual(await page.eval('window.__asked'), []);
+    const back = `document.dispatchEvent(new Event('visibilitychange'))`;
+    await page.eval(`(window.__delivered = true, window.__fetched = [], ${back}, 1)`);
+    await pause(300);
+    assert.deepEqual(await page.eval('window.__fetched'), [], 'não insiste no GitHub antes de 5 minutos');
+    await page.eval(`(() => { const now = Date.now.bind(Date); Date.now = () => now() + 6 * 60 * 1000; ${back}; })()`);
+    await until(`${thumb}.src.startsWith('blob:')`, 'imagem entregue na tela');
+    assert.deepEqual(await page.eval('window.__fetched'), ['https://raw.githubusercontent.com/Yusukepkl/RPG/imagens-do-jogo/' + file]);
+    await pause(300);
+    const row = await page.eval(`new Promise(done => { indexedDB.open('uma-vida-de-pirata-imagens').onsuccess = e => { const db = e.target.result;
+      db.transaction('imagens').objectStore('imagens').getAll().onsuccess = q => { db.close(); done(q.target.result.map(r => [Boolean(r.blob), r.order || ''])); }; }; })`);
+    assert.deepEqual(row, [[true, '']], 'guardada no aparelho, sem pedido pendente');
+    assert.deepEqual(page.exceptions, []);
+  });
+
+  await t('NAV-13 copiar o pedido: vai para a área de transferência ou aparece para copiar à mão', async () => {
+    await fresh({ available: false }, 'toque');
+    await page.eval(`(document.querySelector('#cena-imagens [data-ilu-abrir^="pessoa:"]:not(.ilu-pronta)').click(), 1)`);
+    await until(`Boolean(document.getElementById('ilu-copiar'))`, 'botão de copiar');
+    await page.eval(`(() => { Object.defineProperty(navigator, 'clipboard', { configurable: true, value: { writeText: async t => { window.__copied = t; } } }); document.getElementById('ilu-copiar').click(); })()`);
+    await until(`/^Pedido de imagem[\\s\\S]*arquivo: pessoa-/.test(window.__copied || '')`, 'texto copiado');
+    await until(`/Pedir outra vez/.test(document.getElementById('ilu-pedir').textContent)`, 'pedido anotado');
+    await page.eval(`(() => { Object.defineProperty(navigator, 'clipboard', { configurable: true, value: { writeText: async () => { throw new Error('bloqueado'); } } }); document.getElementById('ilu-copiar').click(); })()`);
+    await until(`!document.getElementById('ilu-pedido').classList.contains('hidden')`, 'texto à mostra');
+  });
+
+  await t('NAV-14 servidor com código: pede uma vez, avisa o errado, gera com o certo e não mostra o código no save', async () => {
+    await fresh({ code: 'mar-aberto-77', period: 'mes', remaining: 9 }, 'toque');
+    const note = `document.querySelector('#ilu-janela [role="status"]').textContent`;
+    const type = c => page.eval(`(() => { const f = document.getElementById('ilu-codigo'); f.elements.codigo.value = '${c}'; f.requestSubmit(); })()`);
+    await page.eval(`(document.querySelector('#cena-imagens [data-ilu-abrir^="cena:"]').click(), 1)`);
+    await until(`Boolean(document.getElementById('ilu-codigo'))`, 'campo do código');
+    assert.equal(await page.eval(`Boolean(document.getElementById('ilu-pedir') || document.getElementById('ilu-desenhar'))`), false);
+    await type('codigo-errado');
+    await until(`/não confere/.test(${note})`, 'aviso de código errado');
+    await type('mar-aberto-77');
+    await until(`Boolean(document.getElementById('ilu-desenhar'))`, 'botão liberado');
+    assert.match(await page.eval(`document.getElementById('ilu-janela').textContent`), /Restam 9 neste mês/);
+    await page.eval(`document.getElementById('ilu-desenhar').click()`);
+    await until(`(document.getElementById('ilu-desenhar') || {}).textContent === 'Gerar de novo'`, 'imagem gerada');
+    assert.equal((await page.eval('window.__asked'))[0].code, 'mar-aberto-77');
+    assert.equal(await page.eval(`JSON.stringify(state).includes('mar-aberto-77')`), false);
   });
 
   await t('NAV-10 a imagem aberta de dentro da ficha do códex fica por cima; Esc volta para a ficha', async () => {

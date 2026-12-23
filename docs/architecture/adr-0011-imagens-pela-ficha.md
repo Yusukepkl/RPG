@@ -1,7 +1,7 @@
 # ADR-0011: Imagens presas à ficha, com o servidor dono do gasto
 
 - **Status:** Accepted (2026-12-23)
-- **Revisão (2026-12-23):** o Jhon pediu um botão de gerar em tudo, com o Nano Banana pelo Antigravity, mantendo as imagens atuais. Mudaram os itens 3, 5, 6 e 8.
+- **Revisão (2026-12-23):** o Jhon pediu um botão de gerar em tudo, com o Nano Banana pelo Antigravity, mantendo as imagens atuais. Mudaram os itens 3, 5, 6 e 8. Depois disse que o jogo só roda no celular e que tem o plano Pro: entraram os itens 10 e 11.
 - **Contexto:** o Jhon pediu imagem em estilo anime para quem aparece na narração, para ilhas e itens, e para o que já existe. Receita em `design/art/guia-ilustracoes.md`; plano em `docs/superpowers/plans/2026-12-23-imagens-no-jogo.md`.
 
 ## Decisão
@@ -15,9 +15,13 @@
 7. **O índice do acervo é montado pelo Vite** a partir das fichas, sem arquivo gerado no repositório.
 8. **Tudo tem botão.** Além de pessoa, ilha e item há cena, criatura, poder, navio e bandeira, descritos pelo texto público do códex, sem nome de gente, código nem segredo. Imagem do acervo não ganha "Gerar de novo".
 9. **O Antigravity só atende o próprio computador.** Ele usa a conta de quem o instalou, e os termos (https://antigravity.google/terms, seção 6) não deixam repartir a conta. O servidor recusa pedido de outro aparelho; para jogo publicado, use a chave. O programa roda sem alteração, em pasta vazia, com `--sandbox` e sem a chave do Gemini no ambiente.
+10. **No celular, quem gera é um servidor no Supabase.** `supabase/functions/ilustracao` usa a mesma receita (`illustrationRecipe.ts`) e guarda a chave como segredo. O plano Google AI Pro dá US$ 10 por mês em créditos da API (https://aistudio.google.com/docs/google-ai-plans), perto de 297 imagens de 1K; o limite é 280 por mês (`IMAGE_MONTHLY_LIMIT`). Um código (`CODIGO_DO_JOGO`), digitado uma vez no aparelho, impede que outra pessoa gaste os créditos. O endereço do servidor entra na etiqueta `uvp-imagens` do `game.html`.
+11. **Sem servidor nenhum, o botão vira pedido no GitHub.** O pedido leva só a ficha; o Antigravity desenha pela seção 8 do `GEMINI.md` e guarda no branch `imagens-do-jogo`, de onde o jogo busca. Demora e depende da cota do Antigravity, por isso é a reserva.
 
 ## Alternativas recusadas
 
+- **Chave do Gemini dentro do jogo:** quem abrisse o link poderia copiá-la.
+- **Usar o login do Antigravity num servidor:** os termos não deixam repartir a conta.
 - **Imagem dentro do save:** o save já encosta no limite do navegador.
 - **Limite no navegador:** bastaria limpar os dados para gastar de novo.
 - **A IA escrever a aparência:** a mesma pessoa mudaria de rosto a cada pedido.
