@@ -11,21 +11,60 @@
     { id: 'diplomacy', title: 'Diplomacia, Facções & Reputação Regional', desc: 'Relógios de facção, repercussão no Morgans e postura das ilhas.' }
   ]);
 
-  function ensureState() {
-    if (typeof state === 'undefined' || !state) return null;
+  /** Valores iniciais das 5 fatias (save novo ou save antigo sem alguma delas). */
+  function fillMissingSlices() {
     if (!state.sys5Engines || typeof state.sys5Engines !== 'object') {
       state.sys5Engines = {};
     }
     const e = state.sys5Engines;
     if (!e.naval) e.naval = { readiness: 88, powderReserve: 85, boardingAdvantage: 0, distanceYards: 320, lastManeuver: 'Atracado em revisão preventiva' };
     if (!e.portEcology) e.portEcology = { priceIndex: 1.0, contrabandHeat: 12, tariffPct: 6, scarceGood: 'Pólvora seca', abundantGood: 'Peixe salgado' };
-    if (!e.oceanWeather) e.oceanWeather = { barometricHpa: 1013, windKnots: 12, currentDirection: 'Nordeste', hazardLevel: 'Baixo', stormTimer: 0 };
     if (!e.crewAgency) e.crewAgency = { cohesion: 82, watchEfficiency: 90, lastAutonomousAct: 'Vigília revezada sem incidentes', unresolvedTension: 0 };
     if (!e.diplomacy) e.diplomacy = { activeTreaties: 0, bountyHeatTier: 1, regionalInfluence: 8, lastEnvoyNote: 'Nenhuma comitiva formal ainda' };
-    return e;
+    return true;
   }
 
+  /**
+   * Fatias dos 5 motores (state.sys5Engines). Só escreve quando falta alguma, e então
+   * como estado derivado dentro de transação (junta-se à do chamador, se houver).
+   * @returns {object|null} state.sys5Engines
+   */
+  function ensureState() {
+    if (typeof state === 'undefined' || !state) return null;
+    const cur = state.sys5Engines;
+    const complete = cur && typeof cur === 'object' && cur.naval && cur.portEcology && cur.crewAgency && cur.diplomacy;
+    if (!complete) {
+      const eng = window.UVP_TRANSACTION_ENGINE;
+      if (eng && typeof eng.run === 'function') {
+        eng.run({ name: 'Motores sistêmicos: fatias iniciais', engines: ['UVP_SYSTEMIC_ENGINES'], derived: true, persist: false, execute: fillMissingSlices });
+      } else {
+        fillMissingSlices();
+      }
+    }
+    // Calor alfandegário é o mesmo do motor de economia, e oceanWeather é leitura da frente do dia
+    // na região do navio (UVP_SLICES, módulo 01).
+    if (typeof UVP_SLICES !== 'undefined') UVP_SLICES.install(state);
+    return state.sys5Engines;
+  }
+
+  /**
+   * Roda um passo dos motores dentro de transação: junta-se à do chamador (cena e relógio
+   * já abrem uma) ou abre a sua quando chamado sozinho. Devolve o que o passo devolver.
+   */
+  function runStepTx(name, fn) {
+    const eng = window.UVP_TRANSACTION_ENGINE;
+    if (!eng || typeof eng.run !== 'function') return fn();
+    let out = null;
+    eng.run({ name, engines: ['UVP_SYSTEMIC_ENGINES'], execute: () => { out = fn(); return true; } });
+    return out;
+  }
+
+  /** Passo dos 5 motores por cena (chamado por advanceScene, módulo 07). */
   function stepOnScene(sceneNumber, label, meta) {
+    return runStepTx('Motores sistêmicos: cena ' + Number(sceneNumber || 1), () => stepOnSceneInTx(sceneNumber, label, meta));
+  }
+
+  function stepOnSceneInTx(sceneNumber, label, meta) {
     const e = ensureState();
     if (!e) return null;
     const n = Number(sceneNumber || 1);
@@ -45,23 +84,11 @@
       e.naval.lastManeuver = 'Calafetagem e revisão de convés';
     }
 
-    // 2. Port Ecology
-    const sea = (state.meta && state.meta.startingSea) || 'East Blue';
-    const baseMult = typeof getSeaEconomyMultiplier === 'function' ? getSeaEconomyMultiplier(sea) : 1.0;
-    const heat = (state.marineHeat && state.marineHeat.level) || 1;
-    e.portEcology.priceIndex = Number((baseMult + (heat * 0.04) + ((n % 3) * 0.02)).toFixed(2));
-    e.portEcology.tariffPct = Math.min(45, 5 + heat * 4);
-    e.portEcology.contrabandHeat = Math.min(100, Math.max(0, e.portEcology.contrabandHeat + (/contrabando|mercado|boato/i.test(lbl) ? 4 : -1)));
+    // 2. Porto: índice, imposto e mercadorias são leitura do mercado da ilha (economia viva, Pacote V).
+    // A cena só esquenta o contrabando quando a escolha foi de contrabando; esfriar é do passo do dia.
+    if (/contrabando|mercado negro/i.test(lbl)) e.portEcology.contrabandHeat = Math.min(100, (Number(e.portEcology.contrabandHeat) || 0) + 4);
 
-    // 3. Ocean Weather
-    const wave = (n + (state.worldDay || 1)) % 4;
-    const hpaList = [1018, 1011, 1002, 994];
-    const windList = [9, 14, 22, 31];
-    const hazards = ['Baixo', 'Moderado', 'Elevado', 'Borrasca'];
-    e.oceanWeather.barometricHpa = hpaList[wave];
-    e.oceanWeather.windKnots = windList[wave];
-    e.oceanWeather.hazardLevel = hazards[wave];
-    e.oceanWeather.stormTimer = wave === 3 ? 2 : Math.max(0, e.oceanWeather.stormTimer - 1);
+    // 3. Clima: e.oceanWeather é leitura da frente do dia (Pacote V); a cena não sorteia o tempo.
 
     // 4. Crew Agency
     const crewLen = Array.isArray(state.crew) ? state.crew.length : 1;
@@ -74,9 +101,8 @@
     }
 
     // 5. Diplomacy
-    const rep = (state.regionReputations || []).find(r => r.region === sea);
-    e.diplomacy.regionalInfluence = rep ? rep.score : e.diplomacy.regionalInfluence + 1;
-    e.diplomacy.bountyHeatTier = heat;
+    // regionalInfluence é leitura da reputação no mar atual (UVP_SLICES, módulo 01).
+    e.diplomacy.bountyHeatTier = (state.marineHeat && state.marineHeat.level) || 1;
     if (/acordo|alian[çc]a|estivador|negociar/i.test(lbl)) {
       e.diplomacy.activeTreaties += 1;
       e.diplomacy.lastEnvoyNote = 'Acordo local firmado na cena ' + n;
@@ -85,12 +111,14 @@
     return e;
   }
 
+  /** Passo dos 5 motores por dia (chamado por stepLivingWorldDay, dentro de advanceDays). */
   function stepOnWorldPulse(sourceLabel) {
-    const e = ensureState();
-    if (!e) return null;
-    e.oceanWeather.currentDirection = ['Nordeste', 'Sudeste', 'Noroeste', 'Oeste'][(state.worldDay || 1) % 4];
-    e.portEcology.contrabandHeat = Math.max(0, e.portEcology.contrabandHeat - 2);
-    return e;
+    return runStepTx('Motores sistêmicos: dia (' + String(sourceLabel || 'mundo') + ')', () => {
+      const e = ensureState();
+      if (!e) return null;
+      // O calor do contrabando esfria no passo diário da economia (dono: UVP_ECON_ENGINE).
+      return e;
+    });
   }
 
   function runSysTx(name, engines, fn, opts) {
@@ -124,14 +152,13 @@
     if (!e) return { ok: false, msg: 'Estado ausente' };
     return runSysTx('Ação naval (' + kind + ')', ['UVP_SYSTEMIC_ENGINES', 'UVP_CRAFT_ENGINE'], (tx) => {
       if (kind === 'repair') {
-        if ((state.meta.berries || 0) < 2000) return { ok: false, msg: 'Saldo insuficiente (exige 2.000 B$).' };
-        state.meta.berries -= 2000;
+        // Reparo de emergência pelo preço do dia no porto (economia viva, Pacote V).
+        const mult = window.UVP_ECON_ENGINE ? (window.UVP_ECON_ENGINE.getIslandEconomy() || {}).effectiveMult || 1 : 1;
+        const cost = Math.round(2000 * mult);
+        if ((state.meta.berries || 0) < cost) return { ok: false, msg: 'Saldo insuficiente (exige ' + cost.toLocaleString('pt-BR') + ' B$).' };
+        state.meta.berries -= cost;
+        // Casco tem um dono só (enginesV6.craft.wear.hull); meta.hull é espelho dele.
         state.meta.hull = Math.min(100, (state.meta.hull || 80) + 12);
-        if (state.shipSystems && state.shipSystems.casco) state.shipSystems.casco.val = state.meta.hull;
-        if (window.UVP_CRAFT_ENGINE && typeof window.UVP_CRAFT_ENGINE.getState === 'function') {
-          const cs = window.UVP_CRAFT_ENGINE.getState();
-          if (cs && cs.wear) cs.wear.hull = Math.min(100, Math.max(cs.wear.hull || 0, state.meta.hull));
-        }
         e.naval.readiness = Math.min(100, e.naval.readiness + 10);
         e.naval.lastManeuver = 'Reparo emergencial de calafetagem (+12% casco)';
       } else {
@@ -146,26 +173,16 @@
     });
   }
 
+  /**
+   * Abastecimento no porto: quem vende é o mercado da ilha (UVP_ECON_ENGINE), pelo preço do dia e
+   * pelo estoque que o porto tem (economia viva, Pacote V).
+   * @param {'water'|'supplies'} kind
+   */
   function executeTradeAction(kind) {
     const e = ensureState();
     if (!e) return { ok: false, msg: 'Estado ausente' };
-    return runSysTx('Abastecimento portuário (' + kind + ')', ['UVP_SYSTEMIC_ENGINES', 'UVP_ECON_ENGINE'], (tx) => {
-      const unitCost = Math.round(1200 * e.portEcology.priceIndex);
-      if ((state.meta.berries || 0) < unitCost) return { ok: false, msg: 'Berries insuficientes (' + unitCost + ' B$).' };
-      state.meta.berries -= unitCost;
-      if (kind === 'water') {
-        if (state.survivalState) state.survivalState.water = Math.min(100, (state.survivalState.water || 70) + 18);
-      } else {
-        state.meta.supplies = Math.min(100, (state.meta.supplies || 70) + 15);
-        if (state.survivalState) state.survivalState.rations = Math.min(100, (state.survivalState.rations || 70) + 15);
-      }
-      const msg = 'Abastecimento portuário concluído (-' + unitCost + ' B$, índice ' + e.portEcology.priceIndex + 'x).';
-      if (typeof addLedger === 'function') addLedger('PORTO-V5', msg);
-      recordSysCause('PORT_TRADE', msg, ['UVP_SYSTEMIC_ENGINES', 'UVP_ECON_ENGINE'], []);
-      if (tx) tx.queueEvent('PORT_TRADE_EXECUTED', { kind, unitCost, priceIndex: e.portEcology.priceIndex }, { sourceEngine: 'UVP_SYSTEMIC_ENGINES' });
-      else if (typeof saveState === 'function') saveState();
-      return { ok: true, msg };
-    });
+    if (!window.UVP_ECON_ENGINE) return { ok: false, msg: 'Mercado indisponível.' };
+    return window.UVP_ECON_ENGINE.buyProvisions([kind === 'water' ? 'water' : 'supplies'], false);
   }
 
   function negotiateFactionAction(facIdx) {
@@ -174,7 +191,8 @@
     return runSysTx('Diplomacia de facção', ['UVP_SYSTEMIC_ENGINES', 'UVP_SOCIAL_MEMORY'], (tx) => {
       const fac = (state.factions || [])[Number(facIdx || 0)];
       if (!fac) return { ok: false, msg: 'Facção não encontrada.' };
-      fac.heat = Math.max(0, Number(fac.heat || 1) - 1);
+      // O calor da facção é do mundo vivo (UVP_LIVING_WORLD); a diplomacia esfria 1.
+      if (window.UVP_LIVING_WORLD && typeof window.UVP_LIVING_WORLD.adjustFactionHeat === 'function') window.UVP_LIVING_WORLD.adjustFactionHeat(fac.id, -1, 'Trégua tática negociada pelo bando');
       e.diplomacy.activeTreaties += 1;
       e.diplomacy.lastEnvoyNote = 'Trégua tática negociada com ' + fac.name;
       if (typeof addLedger === 'function') addLedger('DIPLO-V5', e.diplomacy.lastEnvoyNote);

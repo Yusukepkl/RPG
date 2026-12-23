@@ -23,9 +23,10 @@ import path from 'node:path';
 import vm from 'node:vm';
 import http from 'node:http';
 import { spawn } from 'node:child_process';
+import { findChrome } from './lib/chrome-path.mjs';
 
 const ROOT = process.cwd();
-const CHROME_BIN = '/ms-playwright/chrome-headless-shell-linux64/chrome-headless-shell';
+const CHROME_BIN = findChrome() || '';
 const MODULES = [
   'public/js/01-state-and-world-catalogs.js',
   'public/js/02-rules-and-power-catalogs.js',

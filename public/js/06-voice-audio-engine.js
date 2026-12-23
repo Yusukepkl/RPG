@@ -1,4 +1,31 @@
+/** Travas do contrato narrativo (mundo vivo, voz, jornal), somadas em canonLocksExpected() (01). */
+const NARRATIVE_CONTRACT_LOCKS = Object.freeze({
+  worldAliveNoPlotArmor: true,
+  singleTimelineNeverErase: true,
+  ordinaryPirateNoProphecy: true,
+  captainPlaysNoDice: true,
+  explicitRiskBeforeChoice: true,
+  crewActsBeforeDecision: true,
+  anotherCrewUnderPressure: true,
+  lifeBetweenCrewEveryScene: true,
+  morningNewspaperBatched: true,
+  rumorOrganizedAdvancing: true,
+  livingBountyPoster: true,
+  freshCoherentChoiceLock: true,
+  revealedNameUpdatesSameSheet: true,
+  noUnsolicitedTimeSkip: true,
+  protectedRareEncounter: true,
+  layeredMemoryWitnessFilter: true,
+  bankSeparatedFromCodex: true,
+  uniquePtBrVoicePerChar: true,
+  antiRepeatMixVoiceLock: true,
+  hashChainedLedgerEvents: true
+});
+
 // === UVP MODULE 06: MOTOR DE VOZES PT-BR (1.054 VOZES), TTS NEURAL, WEB AUDIO & FILA DE CENAS ===
+/** Nomes de recrutas de ordem fixa (retirados): vozes reservadas a eles em saves antigos são liberadas. */
+const RETIRED_RESERVED_VOICE_OWNERS = Object.freeze(['Kaelen Vento-Cortado', 'Tavio Mira-Certa', 'Sora Maré-Alta', 'Mina Forja-Fina']);
+
 function stopVoice() {
   if (typeof stopActiveTtsAudio === 'function') stopActiveTtsAudio();
   else {
@@ -472,26 +499,21 @@ function ensureVoicePriorityCasting(forceRecastAuto = false) {
   const jhonObj = VOICE_LIBRARY_PTBR.find(x => x.id === (Object.entries(state.voiceAssignments).find(([, o]) => o === 'Capitão') || ['jhon-capitao'])[0]);
   if (state.captainCanon && jhonObj) bindVoiceMetaToSheet(state.captainCanon, jhonObj, 'Prioridade principal da tripulação (Capitão · Jhon)', Boolean(state.appConfig.captainManualVoice));
 
-  // 3. Prioridade tripulação chave: Hiro (kit-hiro) para Kaelen Vento-Cortado (ou 1º tripulante recrutado)
-  const keyCrewName = (state.crew && state.crew[0] && state.crew[0].name) || 'Kaelen Vento-Cortado';
-  const keyOwner = Object.entries(state.voiceAssignments).find(([, o]) => o === keyCrewName);
-  if (!state.voiceAssignments['kit-hiro']) {
-    if (keyOwner && keyOwner[0] !== 'kit-hiro' && keyOwner[0] === 'pip-faber') delete state.voiceAssignments['pip-faber'];
+  // 3. Voz-chave da tripulação: o 1º tripulante que a narração trouxer recebe Hiro (kit-hiro).
+  //    Sem tripulantes, nenhuma voz fica reservada para nomes fixos.
+  const keyCrewName = (state.crew && state.crew[0] && state.crew[0].name) || null;
+  if (keyCrewName && !state.voiceAssignments['kit-hiro']) {
+    const keyOwner = Object.entries(state.voiceAssignments).find(([, o]) => o === keyCrewName);
+    if (keyOwner && keyOwner[0] === 'pip-faber') delete state.voiceAssignments['pip-faber'];
     if (!Object.entries(state.voiceAssignments).some(([, o]) => o === keyCrewName)) {
       state.voiceAssignments['kit-hiro'] = keyCrewName;
     }
   }
 
-  // 4. Demais tripulantes canônicos iniciais (únicos e sem duplicação)
-  const defaultsMap = [
-    ['pip-cadu', 'Tavio Mira-Certa'],
-    ['kit-emilia', 'Sora Maré-Alta'],
-    ['kit-frieren', 'Mina Forja-Fina']
-  ];
-  defaultsMap.forEach(([vid, name]) => {
-    const hasOwner = state.voiceAssignments[vid];
-    const charHasVoice = Object.values(state.voiceAssignments).includes(name);
-    if (!hasOwner && !charHasVoice) state.voiceAssignments[vid] = name;
+  // 4. Libera vozes que saves antigos reservavam para recrutas de ordem fixa que nunca entraram no bando.
+  const crewNamesNow = new Set((state.crew || []).map(m => m && m.name).filter(Boolean));
+  Object.entries(state.voiceAssignments).forEach(([vid, owner]) => {
+    if (RETIRED_RESERVED_VOICE_OWNERS.includes(owner) && !crewNamesNow.has(owner)) delete state.voiceAssignments[vid];
   });
 
   // 5. Vincular/recalcular automaticamente fichas da tripulação ativa e NPCs sem voz única válida
@@ -577,7 +599,7 @@ function stopActiveTtsAudio() {
 function ensureVideoIntegrationState() {
   if (!state.appConfig || typeof state.appConfig !== 'object') {
     state.appConfig = {
-      testPhrase: 'Eu sou uma voz da biblioteca da Lavender. Se o nome quer subir, que suba com a gente navegando!',
+      testPhrase: 'Eu sou uma voz da biblioteca de bordo. Se o nome quer subir, que suba com a gente navegando!',
       downloadExternalSample: false,
       antiRepeatVoiceLock: true,
       newCharCastingMode: 'somente-pt-BR',
@@ -592,11 +614,7 @@ function ensureVideoIntegrationState() {
   if (!state.voiceAssignments || typeof state.voiceAssignments !== 'object') {
     state.voiceAssignments = {
       'nar-epico-masc': 'Narrador (Reservado)',
-      'jhon-capitao': 'Capitão',
-      'kit-hiro': 'Kaelen Vento-Cortado',
-      'pip-cadu': 'Tavio Mira-Certa',
-      'kit-emilia': 'Sora Maré-Alta',
-      'kit-frieren': 'Mina Forja-Fina'
+      'jhon-capitao': 'Capitão'
     };
   }
   if (!Array.isArray(state.archivedVoiceIds)) state.archivedVoiceIds = [];
@@ -615,30 +633,8 @@ function ensureVideoIntegrationState() {
   if (!state.newspaperMeta || typeof state.newspaperMeta !== 'object') {
     state.newspaperMeta = { edition: 1, accumulated: 0, delivered: 0, rumorsHeard: 0 };
   }
-  const newLocks = {
-    worldAliveNoPlotArmor: true,
-    singleTimelineNeverErase: true,
-    ordinaryPirateNoProphecy: true,
-    captainPlaysNoDice: true,
-    explicitRiskBeforeChoice: true,
-    crewActsBeforeDecision: true,
-    anotherCrewUnderPressure: true,
-    lifeBetweenCrewEveryScene: true,
-    morningNewspaperBatched: true,
-    rumorOrganizedAdvancing: true,
-    livingBountyPoster: true,
-    freshCoherentChoiceLock: true,
-    revealedNameUpdatesSameSheet: true,
-    noUnsolicitedTimeSkip: true,
-    protectedRareEncounter: true,
-    layeredMemoryWitnessFilter: true,
-    bankSeparatedFromCodex: true,
-    uniquePtBrVoicePerChar: true,
-    antiRepeatMixVoiceLock: true,
-    hashChainedLedgerEvents: true
-  };
   state.locks = state.locks || {};
-  Object.entries(newLocks).forEach(([k, v]) => { if (!(k in state.locks)) state.locks[k] = v; });
+  Object.entries(NARRATIVE_CONTRACT_LOCKS).forEach(([k, v]) => { if (!(k in state.locks)) state.locks[k] = v; });
   if (Array.isArray(state.ledger)) {
     for (let i = state.ledger.length - 1; i >= 0; i--) {
       if (!state.ledger[i].hash) {
@@ -954,10 +950,6 @@ function renderVoiceAndRulesSection() {
 
   const charCandidates = [
     'Capitão',
-    'Kaelen Vento-Cortado',
-    'Tavio Mira-Certa',
-    'Sora Maré-Alta',
-    'Mina Forja-Fina',
     ...(state.crew || []).map(c => c.name),
     ...(state.npcs || []).map(n => n.name)
   ].filter((v, i, arr) => v && arr.indexOf(v) === i);
@@ -1198,12 +1190,12 @@ function wireVoiceAndRulesEvents(el) {
   const btnNarr = el.querySelector('#btn-test-narrator');
   if (btnNarr) btnNarr.addEventListener('click', () => {
     const nv = getNarratorVoice();
-    speakPtBr('Capítulo 1. O Chapéu em Chamas e o Cais da Névoa.', nv, 'seria');
+    speakPtBr('O primeiro dia no cais.', nv, 'seria');
   });
   const btnJhon = el.querySelector('#btn-test-jhon');
   if (btnJhon) btnJhon.addEventListener('click', () => {
     const v = VOICE_LIBRARY_PTBR.find(x => x.id === 'jhon-capitao');
-    if (v) speakPtBr('Eu sou o Capitão do Fantasma das Chamas. Bora zarpar para o horizonte!', v, 'confiante');
+    if (v) speakPtBr('Eu sou o capitão ' + ((state.meta && state.meta.captainName) || '') + '. Bora zarpar para o horizonte!', v, 'confiante');
   });
   const btnHiro = el.querySelector('#btn-test-hiro');
   if (btnHiro) btnHiro.addEventListener('click', () => {

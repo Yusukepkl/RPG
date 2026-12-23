@@ -115,7 +115,7 @@
   // Bind UI & hydrate on DOMContentLoaded
   if (typeof window !== 'undefined' && window.addEventListener) {
     window.addEventListener('DOMContentLoaded', () => {
-      if (typeof ensureItems5000 === 'function') ensureItems5000();
+      if (typeof ensureItemsCatalog === 'function') ensureItemsCatalog();
       if (typeof hydrateCanonRulesAndSupernovas === 'function') hydrateCanonRulesAndSupernovas();
       if (typeof hydrateAllProfiles === 'function') hydrateAllProfiles();
       if (typeof ensureVideoIntegrationState === 'function') ensureVideoIntegrationState();

@@ -1,49 +1,38 @@
 {
-  "capturedAt": "2026-12-19T20:24:18.231Z",
-  "sourceHtmlSha256": "1719761de7beaa522d5aab0a678b854968cd4210484b2091c00212226cbcf984",
+  "capturedAt": "2026-12-20T19:36:53.314Z",
+  "sourceHtmlSha256": "240aad0990851b5ca9081e9a1dcfc4fa8182b75f2cb7279320f88a1630d8621c",
   "characterization": {
-    "locksCount": 76,
+    "locksCount": 60,
     "locksKeys": [
       "anotherCrewUnderPressure",
-      "antiInfiniteArc",
       "antiRepeatMixVoiceLock",
       "antiSpoilerFogOfWar",
-      "arcFiniteWithProgress",
       "autoArcSnapshotDiffLock",
       "autonomyBeforeDecision",
       "bankSeparatedFromCodex",
-      "calmSeaRarePowersEarly",
       "canonCharactersKeepOriginalLore",
-      "captainCanonAndNavigatorWeekFriend",
       "captainPlaysNoDice",
       "choicePremiseRequired",
       "combatantNotLockedToRole",
-      "conquerorsHakiWeakBurstInEastBlue",
       "crewActsBeforeDecision",
-      "crewNameLockedFantasmaDasChamas",
       "crewRelationGraphLock",
       "crewStaminaAndFreeWill",
       "crewStartsEmptyAllJoinInStory",
       "delayedConsequenceLock",
-      "dialogueAlwaysProgressesQuest",
       "dossierFactsOnlyNoRumors",
       "dossierReadOnlyNoManualEdit",
       "explicitRiskBeforeChoice",
       "freshCoherentChoiceLock",
       "grandLineLockedUntilReady",
       "grandLineOpenHighDifficulty",
-      "hakiLearnedLaterArc",
       "hashChainedLedgerEvents",
-      "initialRecruitOrderLocked",
       "layeredMemoryWitnessFilter",
       "lifeBetweenCrewEveryScene",
       "livingBountyPoster",
-      "maxCrew12MaxCombat4",
+      "maxCrew12",
       "morningNewspaperBatched",
       "narratorDictatesEvents",
       "noDiceCombat",
-      "noEarlyHaki",
-      "noInitialShip",
       "noManualDocking",
       "noManualFruitAdd",
       "noManualJujutsuAdd",
@@ -67,22 +56,17 @@
       "rookiesNoEarlyFame",
       "rumorOrganizedAdvancing",
       "sameWorldNoMultiverse",
-      "santaIreneNoCloseArc",
       "sceneAudioQueueLock",
       "seaEconomyScalingLock",
       "seatTakeoverRequiresProximityAndVictory",
       "shichibukaiRequiresMarineInvite",
-      "shipNameLockedLavender",
       "singleTimelineNeverErase",
-      "supernovaEqualEvolution",
-      "supernovaMax3PlayerMax2Rivals",
-      "uniqueEnergyGauntletOnlyOne",
       "uniquePtBrVoicePerChar",
       "voiceLockUnique",
       "worldAliveNoPlotArmor"
     ],
     "agesLocked": true,
-    "islandsCount": 2200,
+    "islandsCount": 2213,
     "sampleIslands": [
       {
         "code": "EB-001",
@@ -115,7 +99,9 @@
         "danger": 5
       }
     ],
-    "itemsCount": 5000,
+    "itemsCount": 293,
+    "itemsExpected": 293,
+    "itemsIntegrityOk": true,
     "sampleItems": [
       {
         "id": "IT-0001",
@@ -143,29 +129,30 @@
         "unique": false
       }
     ],
-    "manoplaFound": false,
-    "manoplaUnique": false,
-    "charactersCount": 2000,
+    "manoplaFound": true,
+    "manoplaUnique": true,
+    "charactersCount": 186,
+    "npcBankOk": true,
     "sampleChars": [
       {
-        "id": "CH-0001",
-        "name": "Sasuke Uchiha"
+        "id": "CAN-BUGGY",
+        "name": "Buggy"
       },
       {
-        "id": "CH-0002",
-        "name": "Satoru Gojo"
+        "id": "CAN-KURO",
+        "name": "Kuro"
       },
       {
-        "id": "CH-0003",
-        "name": "Yami Sukehiro"
+        "id": "CAN-DON-KRIEG",
+        "name": "Don Krieg"
       },
       {
-        "id": "CH-0004",
-        "name": "Logan (Wolverine)"
+        "id": "CAN-ARLONG",
+        "name": "Arlong"
       },
       {
-        "id": "CH-0005",
-        "name": "Naruto Uzumaki"
+        "id": "CAN-TASHIGI",
+        "name": "Tashigi"
       }
     ],
     "fruitsCount": 376,
@@ -248,14 +235,18 @@
       {
         "id": "techniques_styles",
         "count": 90
+      },
+      {
+        "id": "power_systems_12",
+        "count": 119
       }
     ],
     "openOptsCount": 3,
-    "openTitle": "O Cais da Névoa e o Eco do Casco Negro",
+    "openTitle": "O primeiro dia em Enseada da Bruma Serena",
     "scene2": {
       "id": 1,
       "optionsCount": 4,
-      "paragraphsCount": 8,
+      "paragraphsCount": 5,
       "hasNoMetaArc1": true
     },
     "batteryPassed": 52,

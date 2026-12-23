@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 import fs from 'node:fs';
+import { EXPECTED_CANON_LOCKS } from './lib/canon-locks.mjs';
 import os from 'node:os';
 import path from 'node:path';
 import vm from 'node:vm';
@@ -47,10 +48,10 @@ suite.versionTested = reg.installedVersion;
 // =====================================================================
 runCase(suite.unitTests, 'CP6-UNIT-01', 'Boot VM sem erros e 100% da auditoria da Expansão', () => {
   assert.equal(boot.runtimeErrors.length, 0);
-  assert.equal(boot.locksCount, 76);
+  assert.equal(boot.locksCount, EXPECTED_CANON_LOCKS);
   assert.equal(boot.auditOk, true);
   assert.equal(boot.loreAntiSpoilerOk, true);
-  return `locks=${boot.locksCount}/76 · audit=${boot.auditScore}`;
+  return `locks=${boot.locksCount}/${EXPECTED_CANON_LOCKS} · audit=${boot.auditScore}`;
 });
 
 runCase(suite.unitTests, 'CP6-UNIT-02', 'Pure-JS SHA-256 parity e sincronia de versão UVP_QUALITY_META (5.0.0)', () => {
@@ -73,7 +74,7 @@ runCase(suite.unitTests, 'CP6-UNIT-02', 'Pure-JS SHA-256 parity e sincronia de v
   return `version=${probe.meta.version} · parity SHA-256 + 4 módulos núcleo OK`;
 });
 
-runCase(suite.unitTests, 'CP6-UNIT-03', 'UVP_SEC.sanitizeImportJson bloqueia prototype pollution e preserva 76/76 travas', () => {
+runCase(suite.unitTests, 'CP6-UNIT-03', 'UVP_SEC.sanitizeImportJson bloqueia prototype pollution e preserva travas canônicas', () => {
   const res = vm.runInContext(`(() => {
     const raw = JSON.stringify({
       meta: { campaign: 'Imported', sceneNumber: -12, location: 'Porto' },
@@ -96,7 +97,7 @@ runCase(suite.unitTests, 'CP6-UNIT-03', 'UVP_SEC.sanitizeImportJson bloqueia pro
     };
   })()`, boot.sandbox);
   assert.equal(res.ok, true);
-  assert.equal(res.locksCount, 76);
+  assert.equal(res.locksCount, EXPECTED_CANON_LOCKS);
   assert.equal(res.noPlotArmor, true);
   assert.equal(res.grandLineLocked, false);
   assert.equal(res.noManualFruitAdd, true);
@@ -104,11 +105,12 @@ runCase(suite.unitTests, 'CP6-UNIT-03', 'UVP_SEC.sanitizeImportJson bloqueia pro
   assert.equal(res.sceneNumber, 0);
   assert.equal(res.worldDay, 1);
   assert.equal(res.polluted, false);
-  return '76/76 travas blindadas · 0 prototype pollution';
+  return 'travas canônicas blindadas · 0 prototype pollution';
 });
 
 runCase(suite.unitTests, 'CP6-UNIT-04', 'enforceLockedAges trava TODOS os personagens (capitão, tripulação, NPCs e rivais Supernovas)', () => {
   const res = vm.runInContext(`(() => {
+    if (!state.captainCanon.age) state.captainCanon.age = 18; // idade escolhida na criação
     state.crew.push({ id: 'c-t', name: 'TripTeste', age: 23 });
     state.npcs.push({ id: 'n-t', name: 'NpcTeste', age: 40 });
     state.otherCrews[0].age = 31;
@@ -116,7 +118,6 @@ runCase(suite.unitTests, 'CP6-UNIT-04', 'enforceLockedAges trava TODOS os person
     enforceLockedAges();
     const snapBefore = {
       cap: state.captainCanon.age,
-      rec: state.captainCanon.recruitOrder[0].age,
       crew: state.crew[state.crew.length - 1].age,
       npc: state.npcs[state.npcs.length - 1].age,
       oc: state.otherCrews[0].age,
@@ -124,7 +125,6 @@ runCase(suite.unitTests, 'CP6-UNIT-04', 'enforceLockedAges trava TODOS os person
       rc: state.recruitCandidates[state.recruitCandidates.length - 1].age
     };
     state.captainCanon.age = 70;
-    state.captainCanon.recruitOrder[0].age = 71;
     state.crew[state.crew.length - 1].age = 72;
     state.npcs[state.npcs.length - 1].age = 73;
     state.otherCrews[0].age = 74;
@@ -133,7 +133,6 @@ runCase(suite.unitTests, 'CP6-UNIT-04', 'enforceLockedAges trava TODOS os person
     const enf = enforceLockedAges();
     const restoredAll =
       state.captainCanon.age === snapBefore.cap &&
-      state.captainCanon.recruitOrder[0].age === snapBefore.rec &&
       state.crew[state.crew.length - 1].age === snapBefore.crew &&
       state.npcs[state.npcs.length - 1].age === snapBefore.npc &&
       state.otherCrews[0].age === snapBefore.oc &&
@@ -145,7 +144,7 @@ runCase(suite.unitTests, 'CP6-UNIT-04', 'enforceLockedAges trava TODOS os person
     return { restoredCount: enf.restored, restoredAll };
   })()`, boot.sandbox);
   assert.equal(res.restoredAll, true);
-  assert.ok(res.restoredCount >= 7);
+  assert.ok(res.restoredCount >= 6);
   return `${res.restoredCount} adulterações revertidas com 100% de precisão`;
 });
 
@@ -270,7 +269,7 @@ runCase(suite.integrationTests, 'CP6-E2E-04', 'Bateria narrativa interna de 10 c
 // =====================================================================
 // 3. PERSISTENCE, SLOTS, BACKUPS & 2-STEP RESET
 // =====================================================================
-runCase(suite.persistenceTests, 'CP6-PERS-01', 'Ciclo saveState() + localStorage mantém schemaVersion=3 e 76/76 travas', () => {
+runCase(suite.persistenceTests, 'CP6-PERS-01', 'Ciclo saveState() + localStorage mantém schemaVersion=4 e travas canônicas', () => {
   const res = vm.runInContext(`(() => {
     saveState();
     const raw = localStorage.getItem(STORAGE_KEY);
@@ -282,9 +281,9 @@ runCase(suite.persistenceTests, 'CP6-PERS-01', 'Ciclo saveState() + localStorage
     };
   })()`, boot.sandbox);
   assert.equal(res.hasData, true);
-  assert.equal(res.schemaVersion, 3);
-  assert.equal(res.locksCount, 76);
-  return 'localStorage serializado com 76 travas e schema v3';
+  assert.equal(res.schemaVersion, 4);
+  assert.equal(res.locksCount, EXPECTED_CANON_LOCKS);
+  return `localStorage serializado com ${EXPECTED_CANON_LOCKS} travas e schema v4`;
 });
 
 runCase(suite.persistenceTests, 'CP6-PERS-02', 'Slot de backup (.bsave/.bload) sanitiza e rejeita alteração de travas canônicas', () => {
@@ -313,7 +312,7 @@ runCase(suite.persistenceTests, 'CP6-PERS-02', 'Slot de backup (.bsave/.bload) s
   return 'Slot restaurado sem violar travas canônicas';
 });
 
-runCase(suite.persistenceTests, 'CP6-PERS-03', 'Botão Zerar tudo exige 2 cliques, gera uvp_pre_reset_backup e re-hidrata 76/76 travas', () => {
+runCase(suite.persistenceTests, 'CP6-PERS-03', 'Botão Zerar tudo exige 2 cliques, gera uvp_pre_reset_backup e re-hidrata travas canônicas', () => {
   const res = vm.runInContext(`(() => {
     renderMesa();
     const btn = document.getElementById('btn-reset-campaign');
@@ -337,10 +336,10 @@ runCase(suite.persistenceTests, 'CP6-PERS-03', 'Botão Zerar tudo exige 2 clique
   assert.equal(res.after2Day, 1);
   assert.equal(res.snapDay, 15);
   assert.equal(res.snapKind, 'pre-reset-recovery');
-  assert.equal(res.locksAfterReset, 76);
+  assert.equal(res.locksAfterReset, EXPECTED_CANON_LOCKS);
   assert.equal(res.supernovasAfterReset, 10);
   assert.equal(res.agesLockedAfterReset, true);
-  return '2-cliques OK · snapshot Dia 15 salvo · 76/76 travas re-hidratadas';
+  return '2-cliques OK · snapshot Dia 15 salvo · travas canônicas re-hidratadas';
 });
 
 // =====================================================================

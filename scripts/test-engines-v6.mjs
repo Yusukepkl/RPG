@@ -86,12 +86,12 @@ function check(name, fn) {
   console.log('PASS:', name);
 }
 
-// 0. Base UVP_EXPANSAO_COLOSSAL frozen & 116 entities
-check('BASE UVP_EXPANSAO_COLOSSAL frozen (116 entities)', () => {
+// 0. Base UVP_EXPANSAO_COLOSSAL frozen & 118 entities (14 LOC com Homens-Peixe e Inferno)
+check('BASE UVP_EXPANSAO_COLOSSAL frozen (118 entities)', () => {
   const audit = sandbox.window.UVP_ENGINES_V6.selfAudit();
   assert.equal(audit.ok, true, 'selfAudit failed: ' + JSON.stringify(audit));
   assert.equal(audit.frozenReadOnly, true);
-  assert.equal(audit.totalEntities, 116);
+  assert.equal(audit.totalEntities, 118);
   assert.equal(audit.enginesReady.length, 9);
   const expAudit = sandbox.window.UVP_EXPANSAO_COLOSSAL.auditExpansao();
   assert.equal(expAudit.ok, true, 'expAudit failed: ' + JSON.stringify(expAudit.checks.filter(c => !c.ok)));
@@ -182,9 +182,14 @@ check('P2 UVP_ECON_ENGINE links multipliers, EVT-004 +25%, ORG-001 insurance & I
   assert.equal(eb.baseMult, 1);
   assert.equal(nm.baseMult, 6.5);
   assert.ok(eb.insuranceRatePct >= 2 && eb.insuranceRatePct <= 6);
+  const steelBefore = sandbox.window.UVP_ECON_ENGINE.priceOfGood('steel', 'LOC-004');
   sandbox.window.UVP_WORLD_SIM.triggerEvent('EVT-004', { force: true });
   const loc4 = sandbox.window.UVP_ECON_ENGINE.getIslandEconomy('LOC-004');
-  assert.equal(loc4.priceMod, 1.25);
+  // Greve da forja (economia viva): choque de +25% só no aço, com prazo, e o aço do porto cai.
+  const steel4 = loc4.goods.find(g => g.key === 'steel');
+  assert.equal(steel4.shock, 1.25);
+  assert.ok(steel4.price > steelBefore * 1.25, 'aço mais caro pela greve e pela falta');
+  assert.equal(sandbox.window.UVP_ENGINES_V6.ensureState().econ.strikeActiveEvt004, true);
   const ins = sandbox.window.UVP_ECON_ENGINE.buyInsuranceOrg001('LOC-002', 100000);
   assert.equal(ins.ok, true);
   const fake = sandbox.window.UVP_ECON_ENGINE.inspectItemForCounterfeit('ITEM-015', true);
@@ -215,13 +220,13 @@ check('P2 UVP_CRAFT_ENGINE enforces wear, multicultural recipe & ITEM-001 1/1 lo
 // 8. P2 UVP_VOYAGE_ENGINE
 check('P2 UVP_VOYAGE_ENGINE consumes water/food, tracks fatigue & arrives at destination', () => {
   const plan = sandbox.window.UVP_VOYAGE_ENGINE.planVoyage('LOC-001', 'LOC-012');
-  assert.equal(plan.days, 3);
+  assert.equal(plan.days, 2); // ilhas vizinhas na East Blue: VOYAGE_TUNING.regions['East Blue'].baseDays
+  vm.runInContext("state.enginesV6.voyage.currentLocId = 'LOC-001'", sandbox); // o navio parte de onde está
   const w0 = vm.runInContext('state.survivalState.water', sandbox);
   const s = sandbox.window.UVP_VOYAGE_ENGINE.startVoyage('LOC-001', 'LOC-012', false);
   assert.equal(s.ok, true);
-  sandbox.window.UVP_VOYAGE_ENGINE.advanceVoyageDay();
-  sandbox.window.UVP_VOYAGE_ENGINE.advanceVoyageDay();
-  const last = sandbox.window.UVP_VOYAGE_ENGINE.advanceVoyageDay();
+  let last = null;
+  for (let d = 0; d < plan.days; d++) last = sandbox.window.UVP_VOYAGE_ENGINE.advanceVoyageDay();
   assert.equal(last.arrived, true);
   assert.equal(sandbox.window.UVP_VOYAGE_ENGINE.getState().currentLocId, 'LOC-012');
   assert.ok(vm.runInContext('state.survivalState.water', sandbox) < w0);
@@ -231,7 +236,8 @@ check('P2 UVP_VOYAGE_ENGINE consumes water/food, tracks fatigue & arrives at des
 check('P3 UVP_DIRECTOR_ENGINE avoids repetition & respects permanent injuries', () => {
   sandbox.window.UVP_DIRECTOR_ENGINE.recordBeat('combate', 35);
   sandbox.window.UVP_DIRECTOR_ENGINE.recordBeat('combate', 35);
-  sandbox.window.UVP_DIRECTOR_ENGINE.syncInjury('Cicatriz permanente no ombro');
+  vm.runInContext("addInjury('Capitão', 'Cicatriz permanente no ombro', { part: 'ombro', severity: 'permanente' })", sandbox);
+  sandbox.window.UVP_DIRECTOR_ENGINE.syncInjury();
   const rec = sandbox.window.UVP_DIRECTOR_ENGINE.recommendNextBeat();
   assert.equal(rec.respectInjuries, true);
   assert.notEqual(rec.beat, 'combate');

@@ -8,9 +8,10 @@ import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
 import { spawn } from 'node:child_process';
+import { requireChrome } from './lib/chrome-path.mjs';
 
 const ROOT = process.cwd();
-const CHROME_PATH = '/ms-playwright/chrome-headless-shell-linux64/chrome-headless-shell';
+const CHROME_PATH = requireChrome();
 const MODULES = [
   '01-state-and-world-catalogs.js',
   '02-rules-and-power-catalogs.js',
@@ -126,7 +127,7 @@ await test('1. Higiene estática: 0 !important no CSS, 0 eval() executável e 0 
   }
 });
 
-await test('2. Memoização do índice UVP_WORLD_CODEX evita reconstruções repetidas (116 entidades em O(1))', () => {
+await test('2. Memoização do índice UVP_WORLD_CODEX evita reconstruções repetidas (118 entidades em O(1))', () => {
   const store = new Map();
   const sb = {
     console, Math, Date, JSON, Object, Array, Map, Set, String, Number, Boolean, RegExp, Error, Promise,
@@ -151,11 +152,11 @@ await test('2. Memoização do índice UVP_WORLD_CODEX evita reconstruções rep
   }
   const after = codex.getCacheStats();
   assert.equal(after.cached, true);
-  assert.equal(after.entries, 116);
+  assert.equal(after.entries, 118);
   assert.equal(after.buildCount - before, 1, 'Índice deve ser construído apenas 1 vez em 100 consultas');
 
   const audit = codex.auditReferences();
-  assert.equal(audit.totalEntries, 116);
+  assert.equal(audit.totalEntries, 118);
   assert.equal(audit.brokenRefs.length, 0);
 });
 

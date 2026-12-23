@@ -3,67 +3,67 @@
   "installedVersion": "5.0.0",
   "environment": "development",
   "createdAt": "2026-12-18T17:45:56.441Z",
-  "updatedAt": "2026-12-19T13:25:41.266Z",
+  "updatedAt": "2026-12-20T01:11:21.230Z",
   "installedComponents": {
     "public/game.html": {
-      "sha256": "19dbe59176479c8345c05e2738c03661c82e65d9dfe6db0862895a3facd1a546",
-      "size": 60741
+      "sha256": "240aad0990851b5ca9081e9a1dcfc4fa8182b75f2cb7279320f88a1630d8621c",
+      "size": 63104
     },
     "src/App.tsx": {
       "sha256": "6e6ed10911fe2d8196167a22c11ee42ef11a7822ece197fa2127ac7cf049d754",
       "size": 398
     },
     "public/js/01-state-and-world-catalogs.js": {
-      "sha256": "4f745b5b8bd7c4f5f4103d5752b3319caeb8be03a9af0cc6de136a66f8f355e5",
-      "size": 98966
+      "sha256": "20ce06e44e820b2f87826eb7c9f40bd31f8baea358e7bdaee6ddb5bb4f3aabe6",
+      "size": 199956
     },
     "public/js/02-rules-and-power-catalogs.js": {
-      "sha256": "180515dff29477c773d9353e3871d34694cb58c8b977c6ded689da01b4ae3f4a",
-      "size": 338297
+      "sha256": "b6181606ec90e29d7a91d9ce1d2fb2294a9d3c32c1add2a1a23fc23615a8bd0f",
+      "size": 643133
     },
     "public/js/03-rules-authority.js": {
-      "sha256": "2d5bde55753e622d35e9e8044ab4b8d46d6a3f70e47d5158a816f2643c15241b",
-      "size": 408972
+      "sha256": "454c53caa9bc14b876b8cad86337781d54c33fccee0e3a45e7ae009a4987f107",
+      "size": 241910
     },
     "public/js/04-core-engines.js": {
-      "sha256": "fd1d7a2aae6fbae5b03aedbafe9dcc7fad8371263765fb86e7136f718744b5ed",
-      "size": 101838
+      "sha256": "71da52e3ccf0ea6e55d1b255c903cd91d334107f11f48de46e3ca144926ca1f6",
+      "size": 103792
     },
     "public/js/05-systemic-engines-v5.js": {
-      "sha256": "dcfaeae61911b3fd85bc28658bc1397c71b206f12eb4d3e764bfe3d4bea92ffb",
-      "size": 15896
+      "sha256": "f2e836da04dceeff9cf55d480fe789368f350aec857c32c0ec7b470bb4dea19f",
+      "size": 16479
     },
     "public/js/06-voice-audio-engine.js": {
-      "sha256": "17d6fab3e0b1289051c3adf7b82368fb9eb2f5540518ec5f3e729a584adb74a2",
-      "size": 69987
+      "sha256": "100de1fbffed36a5d79fa9309dbfdc25ac9807d2a30c831d152b874bee6a9aac",
+      "size": 70033
     },
     "public/js/07-narrative-engine.js": {
-      "sha256": "4e1de87cfc35db65d2b9ecd0361484e5797a347106dd9fa83fe3a3326c5bcf2f",
-      "size": 40577
+      "sha256": "eb2ccf259beca73e9642bee638d3c03fdfa2e7e00a6652da67f235c88d6d66f0",
+      "size": 104441
     },
     "public/js/08-ui-renderers.js": {
-      "sha256": "11dca1bf007995080b0112bfcc25075fd4cf34e708dada75cdb48d7e6631242a",
-      "size": 320519
+      "sha256": "7558a6d6ac36b4b4981361115a7e44d12b2dde28cfd96a2fe67a7a0939534443",
+      "size": 366007
     },
     "public/js/09-hubs-and-architecture.js": {
-      "sha256": "bbae013ad8ec7bb1bf5d89106bad3fd8f6a007d1436eee7061a2e827f1ef74c4",
-      "size": 499641
+      "sha256": "662c22ab576ad2cd538ee0b566a52eec0c4856af19fe2c3e95e318466a5755e6",
+      "size": 518681
     },
     "public/js/10-app-bootstrap.js": {
-      "sha256": "97d09aded4684fa343b7073694161f28ba1bce5377b9f7d0ed92d7657d16c89f",
-      "size": 7152
+      "sha256": "88c8b8d5d33ad5b4ae4955a2fbe5615ac2f54c3f4a89b037f9bd88c5b799a12f",
+      "size": 7544
     },
     "public/js/11-expansion-engines-v6.js": {
-      "sha256": "142d4c34b4e8bcb3023c8108b0cae1d167cd265b7eed189f1ed2ae8eaec5e461",
-      "size": 90326
+      "sha256": "55ff85f54ad0c8bf85a21b1c446132d1dc4cfaaebbf1f2ce6fe6257ffb0163af",
+      "size": 433557
     },
     "public/js/12-core-infra-v5.js": {
-      "sha256": "042421e948971868a99a4fca39f69817c6ac81921878ee46f1ae00feb24d5814",
-      "size": 47304
+      "sha256": "2d7051a73c4ab236819fff9f2ee9d01956fa5391b48d715b0c542dc54beb028b",
+      "size": 213965
     },
     "public/js/13-unified-ui-and-aliases.js": {
-      "sha256": "7e6ee3ee20596097eedf1c1b27c907f61801acadc52de00b1001a5f268fb9c23",
-      "size": 29982
+      "sha256": "ccb754db6e506fb745cb0b416fbbe34a22d05f9d9afc43ec1a66a3d8ff237f4d",
+      "size": 41172
     }
   },
   "intentionalExclusions": [

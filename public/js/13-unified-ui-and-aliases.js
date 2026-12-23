@@ -3,17 +3,10 @@
   'use strict';
   if (typeof window === 'undefined' || window.UVP_UNIFIED_PANELS) return;
 
-  function escHtml(v) {
-    return String(v == null ? '' : v)
-      .replace(/&/g, '&amp;')
-      .replace(/</g, '&lt;')
-      .replace(/>/g, '&gt;')
-      .replace(/"/g, '&quot;');
-  }
+  // Utilidades comuns: UVP_UTIL (módulo 01).
+  const escHtml = UVP_UTIL.escHtml;
 
-  function safeToast(msg, kind) {
-    if (typeof showToast === 'function') showToast(msg, kind || 'info');
-  }
+  const safeToast = UVP_UTIL.safeToast;
 
   // ---------------------------------------------------------------------------
   // 1. REGISTRO OFICIAL DE NOMENCLATURA & ALIASES RETROCOMPATÍVEIS
@@ -104,9 +97,27 @@
 
   // UI state for segmented unified panels (survives re-renders cleanly)
   const uiSeg = {
-    mecanicas: 'combate', // combate | forja | misterios | sistemico
-    mesa: 'agentes'       // agentes | verdade | causal | saude
+    mecanicas: 'combate' // combate | forja | misterios | sistemico
   };
+
+  // A Mesa Mestre tem um único console (UVP_CODEX_HUB.renderUnifiedMesa, em 09).
+  // A aba ativa mora em UVP_CODEX_HUB.ui.mesaTab; este módulo só desenha o corpo
+  // dos segmentos abaixo dentro do #uvp-unified-mesa-host daquele console.
+  const MESA_SEGMENTS = Object.freeze(['agentes', 'verdade', 'causal', 'saude']);
+  let mesaFallbackTab = 'agentes';
+
+  function mesaHub() {
+    const hub = window.UVP_CODEX_HUB;
+    return hub && hub.ui && typeof hub.renderUnifiedMesa === 'function' ? hub : null;
+  }
+  function getMesaTab() {
+    const hub = mesaHub();
+    return hub ? hub.ui.mesaTab : mesaFallbackTab;
+  }
+  function setMesaTab(tab) {
+    const hub = mesaHub();
+    if (hub) hub.ui.mesaTab = tab; else mesaFallbackTab = tab;
+  }
 
   function segBtnClass(active) {
     return active
@@ -290,22 +301,37 @@
   // ---------------------------------------------------------------------------
   // 3. PAINEL ÚNICO UNIFICADO DA MESA MESTRE (Agentes · Verdade · Causal · Saúde)
   // ---------------------------------------------------------------------------
+  /**
+   * Entrada única da aba Mesa Mestre: remove os painéis legados e desenha o
+   * console de 09 (que chama renderMesaSegment para os segmentos deste módulo).
+   */
   function renderUnifiedMesa(container) {
-    if (!container || !window.UVP_ENGINES_V6) return;
-    const v = window.UVP_ENGINES_V6.ensureState();
-    if (!v) return;
-
+    if (!container) return;
     removeLegacyDuplicateHost(container, 'uvp-v6-mesa-host');
     removeLegacyDuplicateHost(container, 'uvp-causal-audit-host');
-
+    const hub = mesaHub();
+    if (hub) { hub.renderUnifiedMesa(container); return; }
+    // Sem o hub de 09: desenha só o segmento ativo num host próprio.
     let host = container.querySelector('#uvp-unified-mesa-host');
     if (!host) {
       host = document.createElement('div');
       host.id = 'uvp-unified-mesa-host';
       container.appendChild(host);
     }
+    const seg = MESA_SEGMENTS.includes(mesaFallbackTab) ? mesaFallbackTab : 'agentes';
+    renderMesaSegment(host, seg, () => renderUnifiedMesa(container));
+  }
 
-    const active = uiSeg.mesa;
+  /**
+   * Desenha o corpo de um segmento da Mesa (agentes | verdade | causal | saude)
+   * dentro de host. rerender é chamado depois das ações que mudam o painel.
+   */
+  function renderMesaSegment(host, seg, rerender) {
+    if (!host || !window.UVP_ENGINES_V6) return;
+    const v = window.UVP_ENGINES_V6.ensureState();
+    if (!v) return;
+    const redraw = typeof rerender === 'function' ? rerender : () => {};
+    const active = seg;
     const health = window.UVP_WORLD_CODEX ? window.UVP_WORLD_CODEX.getSystemHealthReport() : null;
     const exp = window.UVP_EXPANSAO_COLOSSAL;
     const gmOn = Boolean(exp && exp.ensureExpansaoState && exp.ensureExpansaoState().gmRevealTruth);
@@ -339,7 +365,7 @@
           '</div>' +
           (procSum
             ? '<div class="p-2 rounded bg-slate-950/90 border border-violet-500/30 text-[11px] text-slate-300 flex flex-wrap items-center justify-between gap-2 tabular-nums">' +
-                '<span>Motor Procedural v' + escHtml(procSum.version) + ' · Fase Recrutamento: <strong class="text-amber-200">' + (procSum.recruitPhase === 'locked-top3' ? ('Top 3 Travado (próx: ' + escHtml(procSum.nextRequiredTop3 || 'Kaelen') + ')') : 'Livre #4–#12 (Aleatório/Orgânico)') + '</strong> · Econ x' + procSum.econMultiplier + '</span>' +
+                '<span>Motor Procedural v' + escHtml(procSum.version) + ' · Fase Recrutamento: <strong class="text-amber-200">' + (procSum.recruitPhase === 'full' ? 'Bando completo (12)' : 'Livre (pela narração)') + '</strong> · Econ x' + procSum.econMultiplier + '</span>' +
                 '<span>Gerados: <strong>' + procSum.totalGenerated + '</strong> (NPCs ' + procSum.counts.localNpcs + ' · Cand ' + procSum.counts.crewCandidates + ' · Enc ' + procSum.counts.encounters + ' · Cont ' + procSum.counts.contracts + ' · Itens ' + procSum.counts.items + ') · <span class="' + (procAudit && procAudit.ok ? 'text-emerald-300' : 'text-rose-300') + '">' + (procAudit && procAudit.ok ? 'Íntegro' : 'Alerta') + '</span></span>' +
               '</div>'
             : '') +
@@ -402,7 +428,8 @@
       const tc = typeof ensureTimeControl === 'function' ? ensureTimeControl() : { agesLocked: false, manualOnly: true };
       const expAud = (exp && exp.auditExpansao) ? exp.auditExpansao() : null;
       const audLabel = expAud ? (expAud.passed + '/' + expAud.totalChecks) : '13/13';
-      const locksLabel = expAud ? (expAud.locksCount + '/76') : '76/76';
+      const locksExp = (typeof canonLocksExpected === 'function' ? canonLocksExpected() : 60);
+      const locksLabel = expAud ? (expAud.locksCount + '/' + locksExp) : (locksExp + '/' + locksExp);
       const agesLabel = tc.agesLocked === true ? 'travadas' : 'alerta';
       const vecStats = (window.UVP_VECTOR_MEMORY && typeof window.UVP_VECTOR_MEMORY.getStats === 'function')
         ? window.UVP_VECTOR_MEMORY.getStats()
@@ -412,7 +439,7 @@
         : null;
       bodyHtml = health
         ? '<div class="space-y-2.5">' +
-            '<div class="text-[11px] text-slate-300 tabular-nums">Códex unificado: <strong>' + health.codex.uniqueIds + '/116</strong> · Referências órfãs: ' + health.codex.brokenRefsCount + ' · Spoilers públicos: ' + health.codex.spoilerLeaks.length + ' · Auditoria: <strong>' + escHtml(audLabel) + '</strong> · Travas: <strong>' + escHtml(locksLabel) + '</strong> · Idades: <strong>' + agesLabel + '</strong></div>' +
+            '<div class="text-[11px] text-slate-300 tabular-nums">Códex unificado: <strong>' + health.codex.uniqueIds + '/' + health.codex.totalEntries + '</strong> · Referências órfãs: ' + health.codex.brokenRefsCount + ' · Spoilers públicos: ' + health.codex.spoilerLeaks.length + ' · Auditoria: <strong>' + escHtml(audLabel) + '</strong> · Travas: <strong>' + escHtml(locksLabel) + '</strong> · Idades: <strong>' + agesLabel + '</strong></div>' +
             '<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-1.5">' +
               list.map(e => '<div class="p-2 rounded bg-slate-950 border border-slate-800 flex items-center justify-between text-[11px]"><span class="text-slate-200 font-mono truncate">' + escHtml(e.name) + '</span><span class="' + (e.integrated ? 'text-emerald-300' : 'text-amber-300') + '">' + escHtml(e.status) + '</span></div>').join('') +
             '</div>' +
@@ -448,26 +475,8 @@
         : '<div class="text-slate-400">Relatório indisponível.</div>';
     }
 
-    host.innerHTML =
-      '<div class="card p-4 mt-4 border-amber-500/40 space-y-3 text-xs">' +
-        '<div class="flex flex-wrap items-center justify-between gap-2">' +
-          '<div>' +
-            '<div class="text-[11px] text-amber-300/80">Painel único administrativo · Era Única sem datas · Travas preservadas</div>' +
-            '<h3 class="font-display text-sm font-semibold text-amber-200">Console Unificado da Mesa Mestre</h3>' +
-          '</div>' +
-          '<div class="flex flex-wrap gap-1.5" role="tablist">' +
-            '<button type="button" data-uni-mesa="agentes" class="' + segBtnClass(active === 'agentes') + '">Agentes & Eventos</button>' +
-            '<button type="button" data-uni-mesa="verdade" class="' + segBtnClass(active === 'verdade') + '">Verdade do Autor</button>' +
-            '<button type="button" data-uni-mesa="causal" class="' + segBtnClass(active === 'causal') + '">Transações & Grafo</button>' +
-            '<button type="button" data-uni-mesa="saude" class="' + segBtnClass(active === 'saude') + '">Saúde & Códex</button>' +
-          '</div>' +
-        '</div>' +
-        bodyHtml +
-      '</div>';
+    host.innerHTML = bodyHtml;
 
-    host.querySelectorAll('[data-uni-mesa]').forEach(btn => {
-      btn.onclick = () => { uiSeg.mesa = btn.getAttribute('data-uni-mesa'); renderUnifiedMesa(container); };
-    });
     const bDay = host.querySelector('#uni-gm-day');
     const bE4 = host.querySelector('#uni-gm-evt4');
     const bProcNpc = host.querySelector('#uni-proc-npc');
@@ -488,13 +497,13 @@
     if (bProcCrew) bProcCrew.onclick = () => { const r = window.UVP_PROCEDURAL_ENGINE && window.UVP_PROCEDURAL_ENGINE.generateCrewCandidate(); safeToast(r && r.ok && r.candidate ? ('Candidato gerado: ' + r.candidate.name + ' (' + r.candidate.role + ')') : ((r && r.reason) || 'Não gerado.'), r && r.ok ? 'ok' : 'err'); if (typeof renderAll === 'function') renderAll(); };
     if (bProcEnc) bProcEnc.onclick = () => { const r = window.UVP_PROCEDURAL_ENGINE && window.UVP_PROCEDURAL_ENGINE.generateEncounter(); safeToast(r && r.ok && r.encounter ? ('Encontro gerado: ' + r.encounter.title) : ((r && r.reason) || 'Não gerado.'), r && r.ok ? 'ok' : 'err'); if (typeof renderAll === 'function') renderAll(); };
     if (bProcQst) bProcQst.onclick = () => { const r = window.UVP_PROCEDURAL_ENGINE && window.UVP_PROCEDURAL_ENGINE.generateContract(); safeToast(r && r.ok && r.contract ? ('Contrato gerado: ' + r.contract.title) : ((r && r.reason) || 'Não gerado.'), r && r.ok ? 'ok' : 'err'); if (typeof renderAll === 'function') renderAll(); };
-    if (bAud) bAud.onclick = () => { const rep = window.UVP_CAUSALITY_ENGINE.verifyIntegrity(); safeToast('Grafo: ' + rep.nodeCount + ' nós · ' + (rep.ok ? 'íntegro.' : 'alertas.'), rep.ok ? 'ok' : 'err'); renderUnifiedMesa(container); };
-    if (bAtk) bAtk.onclick = () => { const r = window.UVP_CAUSALITY_ENGINE.executeNavalAttack({ orgId: 'ORG-001', locId: 'LOC-002' }); safeToast(r.ok ? ('Cadeia naval confirmada (' + r.txId + ').') : r.error, r.ok ? 'ok' : 'err'); renderUnifiedMesa(container); };
+    if (bAud) bAud.onclick = () => { const rep = window.UVP_CAUSALITY_ENGINE.verifyIntegrity(); safeToast('Grafo: ' + rep.nodeCount + ' nós · ' + (rep.ok ? 'íntegro.' : 'alertas.'), rep.ok ? 'ok' : 'err'); redraw(); };
+    if (bAtk) bAtk.onclick = () => { const r = window.UVP_CAUSALITY_ENGINE.executeNavalAttack({ orgId: 'ORG-001', locId: 'LOC-002' }); safeToast(r.ok ? ('Cadeia naval confirmada (' + r.txId + ').') : r.error, r.ok ? 'ok' : 'err'); redraw(); };
     if (bRb) bRb.onclick = () => {
       const b0 = state.meta.berries;
       const r = window.UVP_TRANSACTION_ENGINE.run({ name: 'Teste controlado de rollback', engines: ['UVP_TRANSACTION_ENGINE'], execute: () => { state.meta.berries = 0; throw new Error('Falha simulada'); } });
       safeToast('Rollback ' + (r.rolledBack && state.meta.berries === b0 ? 'confirmado.' : 'divergente.'), r.rolledBack ? 'ok' : 'err');
-      renderUnifiedMesa(container);
+      redraw();
     };
     const runMesaVecSearch = () => {
       if (!bVecIn || !bVecOut || !window.UVP_VECTOR_MEMORY) return;
@@ -521,15 +530,20 @@
       if (!window.UVP_VECTOR_MEMORY) return;
       const n = window.UVP_VECTOR_MEMORY.rebuildIndex('mesa-mestre-manual');
       safeToast('Memória Vetorial reindexada: ' + n + ' documentos.', 'ok');
-      renderUnifiedMesa(container);
+      redraw();
     };
   }
 
   window.UVP_UNIFIED_PANELS = Object.freeze({
     version: '1.0.0',
-    getActiveSegments: () => ({ mecanicas: uiSeg.mecanicas, mesa: uiSeg.mesa }),
-    setSegment: (area, seg) => { if (area in uiSeg) uiSeg[area] = String(seg); },
+    mesaSegments: MESA_SEGMENTS,
+    getActiveSegments: () => ({ mecanicas: uiSeg.mecanicas, mesa: getMesaTab() }),
+    setSegment: (area, seg) => {
+      if (area === 'mesa') setMesaTab(String(seg));
+      else if (area in uiSeg) uiSeg[area] = String(seg);
+    },
     renderMecanicas: renderUnifiedMecanicas,
-    renderMesa: renderUnifiedMesa
+    renderMesa: renderUnifiedMesa,
+    renderMesaSegment
   });
 })();

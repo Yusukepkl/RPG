@@ -1,123 +1,28 @@
 // === UVP MODULE 04: MOTORES CENTRAIS (MUNDO VIVO, QUERIES, MEMÓRIA, UPDATE & REGISTRO DE PODERES) ===
-function pulseLivingWorld(sourceLabel = 'manual') {
-  const tc = ensureTimeControl();
-  const src = String(sourceLabel || '');
-  const isAuthorized = src === 'manual-autorizado' || src === 'autorizado-jogador' || src.startsWith('sim-v3-');
-  if (tc.manualOnly && !isAuthorized) {
-    enforceLockedAges();
-    return { blockedByTimeLock: true, day: state.worldDay };
-  }
-  const runPulseTx = (tx) => {
-  state.worldDay += 1;
+/**
+ * Efeitos do dia que acabou de começar que ainda moram aqui: consequências atrasadas,
+ * vazamento de segredo, juros, motores sistêmicos e evento aleatório a cada 3 dias
+ * (facções, bandos, 600 tripulações, jornal, metas das pessoas e frutas são do
+ * UVP_LIVING_WORLD e do UVP_NPC_ENGINE, Pacote V). NÃO avança o relógio: quem chama é
+ * UVP_WORLD_SIM.advanceDays (módulo 11), uma vez por dia, dentro da transação dele.
+ * @param {string} sourceLabel origem do avanço (ex.: 'automático', 'cena 12', 'Mesa Mestre')
+ * @param {object|null} tx transação corrente (para enfileirar eventos no UVP_EVENT_BUS)
+ * @returns {{ok: boolean, worldDay: number, triggeredRandom?: boolean}}
+ */
+function stepLivingWorldDay(sourceLabel = 'manual', tx = null) {
   enforceLockedAges();
-  // Pick a random faction/culture event
-  const ev = WORLD_TICK_EVENTS[(state.worldDay + state.factions.length) % WORLD_TICK_EVENTS.length];
 
-  // Advance independent clocks on factions & other crews
-  state.factions.forEach((f, idx) => {
-    if ((state.worldDay + idx) % 2 === 0) {
-      f.clock = (f.clock + 1) % (f.maxClock + 1);
-      if (f.clock === f.maxClock) {
-        f.heat = Math.min(5, f.heat + 1);
-        f.lastAction = `Movimento grande concluído em ${f.region} (sem esperar o capitão).`;
-      } else {
-        f.lastAction = `Relógio avançou para ${f.clock}/${f.maxClock} em ${f.region}.`;
-      }
-    }
-  });
-  const seasList = ['East Blue', 'West Blue', 'North Blue', 'South Blue', 'Grand Line', 'Novo Mundo'];
-  state.otherCrews.forEach((c, idx) => {
-    c.clock = (c.clock + 1) % (c.maxClock + 1);
-    if ((state.worldDay + idx) % 2 === 0) {
-      c.power = Math.min(99, (c.power || 50) + 1);
-      c.bounty = (c.bounty || 0) + 10000000;
-      c.tier = c.power >= 92 ? 'SSS' : c.power >= 84 ? 'SS' : c.power >= 74 ? 'S' : c.power >= 60 ? 'A' : c.power >= 48 ? 'B' : 'C';
-    }
-    if ((state.worldDay + idx) % 4 === 0) {
-      const gained = (state.worldDay % 2 === 0);
-      c.members = Math.max(2, (c.members || 5) + (gained ? 1 : -1));
-      c.status = gained ? `Recrutou 1 novo membro (${c.members} trip.).` : `Perdeu/saiu 1 membro após conflito (${c.members} trip.).`;
-    } else if (c.clock === 0) {
-      c.sea = seasList[(state.worldDay + idx) % seasList.length];
-      c.status = `Mudou de rota para ${c.sea} (${c.tier}).`;
-    } else {
-      c.status = `Ativa em ${c.sea} · Poder ${c.power} (${c.tier}).`;
-    }
-  });
-  // Sample evolution across the 600 living crews (power, bounty, member join/leave history)
-  for (let k = 0; k < 6; k++) {
-    const idx = (state.worldDay * 13 + k * 79) % LIVING_CREWS_600.length;
-    const lc = LIVING_CREWS_600[idx];
-    const gained = (state.worldDay + k) % 2 === 0;
-    lc.members = Math.max(2, lc.members + (gained ? 1 : -1));
-    lc.power = Math.min(99, Math.max(15, lc.power + (gained ? 1 : -1)));
-    const actor = CAP_NAMES[(state.worldDay + k * 3) % CAP_NAMES.length];
-    lc.memberHistory.unshift({
-      day: state.worldDay,
-      who: actor,
-      event: gained ? 'Entrada' : 'Saída',
-      detail: `${actor} ${gained ? 'entrou no bando' : 'saiu/foi perdido em confronto'} no ${lc.sea}.`
-    });
-    if (lc.memberHistory.length > 8) lc.memberHistory.length = 8;
-    lc.status = gained ? `Recrutou ${actor} (${lc.members} trip.).` : `Perdeu ${actor} (${lc.members} trip.).`;
-  }
+  // Facções e bandos andam pela agenda no relógio único (UVP_LIVING_WORLD.stepDayStart, Pacote V):
+  // relógio pela fórmula da seção 14.2, movimentos com efeito real, assentos só por marco.
+  // As 600 tripulações andam pelo motor (UVP_LIVING_WORLD.stepDayStart: um sétimo por dia, crewWeekStep).
 
-  // Occasional crew vs crew clash!
-  if (state.worldDay % 3 === 0 && state.otherCrews.length >= 2) {
-    const a = state.otherCrews[state.worldDay % state.otherCrews.length];
-    const b = state.otherCrews[(state.worldDay + 1) % state.otherCrews.length];
-    if (a && b && a.id !== b.id) {
-      const win = (a.power || 50) >= (b.power || 50) ? a : b;
-      const lose = win === a ? b : a;
-      win.power = Math.min(99, (win.power || 50) + 2);
-      lose.members = Math.max(2, (lose.members || 5) - 1);
-      addLedger('CONFRONTO', `${win.name} venceu confronto contra ${lose.name} (perdeu 1 membro).`);
-    }
-  }
+  // Jornal e boatos do mundo nascem dos movimentos reais de facção e bando, do tempo e dos atos do
+  // bando (UVP_LIVING_WORLD: publishNews e edições, Pacote V). Não há mais manchete de lista fixa.
 
-  // Accumulate Morgans Newspaper (never delivered instantly unless player opens/delivers)
-  state.morgansNews.unshift({
-    day: state.worldDay,
-    scope: 'acumulando',
-    source: ev.fac,
-    headline: ev.headline
-  });
-  if (state.morgansNews.length > 25) state.morgansNews.length = 25;
+  // Preços: state.economy é leitura do mercado da ilha atual (UVP_ECON_ENGINE, economia viva do Pacote V).
 
-  // Rumor Distortion (true version vs spread version)
-  state.rumors.unshift({
-    day: state.worldDay,
-    source: ev.fac,
-    trueVersion: ev.distTrue,
-    spreadVersion: ev.distSpread,
-    state: 'distorcido'
-  });
-  if (state.rumors.length > 15) state.rumors.length = 15;
-
-  // Living Economy fluctuation
-  const eco = state.economy.find(e => e.item === ev.ecoItem) || state.economy[state.worldDay % state.economy.length];
-  if (eco) {
-    const delta = (state.worldDay % 3 === 0 ? -1 : 1) * ev.ecoDelta;
-    eco.price = Math.max(50, eco.price + delta);
-    eco.trend = delta > 0 ? 'subindo' : 'caindo';
-  }
-
-  // Memory System: LIVING past NPCs (alive !== false) may organically return via rumor/news!
-  if (state.worldDay % 4 === 1 && Array.isArray(state.npcs) && state.npcs.length) {
-    const living = state.npcs.filter(n => n.alive !== false);
-    if (living.length) {
-      const ret = living[state.worldDay % living.length];
-      ret.lastSeenDay = state.worldDay;
-      ret.memoryNote = `Sinal de retorno no Dia ${state.worldDay} (relação: ${ret.relation || 'neutro'}).`;
-      state.morgansNews.unshift({
-        day: state.worldDay,
-        scope: 'acumulando',
-        source: 'Memória / Rumor',
-        headline: `${ret.name} (${ret.relation || 'neutro'}) voltou a ser visto em circulação — pessoa do passado ainda viva.`
-      });
-      addLedger('MEMÓRIA', `Retorno possível detectado (vivo): ${ret.name} [${ret.relation || 'neutro'}].`);
-    }
-  }
+  // Gente conhecida vive pela própria meta e rotina (UVP_NPC_ENGINE.stepDay, Pacote V): quem muda de
+  // ilha, quita dívida ou embarca vira conversa de cais de verdade, nunca uma volta sorteada.
 
   // Trigger Delayed Consequences countdown
   state.delayedConsequences.forEach(dc => {
@@ -131,70 +36,9 @@ function pulseLivingWorld(sourceLabel = 'manual') {
     }
   });
 
-  // Devil Fruits circulating in the living world
-  if (Array.isArray(state.fruits) && state.fruits.length && state.worldDay % 2 === 0) {
-    const fIdx = state.worldDay % state.fruits.length;
-    const fr = state.fruits[fIdx];
-    const seas = ['East Blue', 'West Blue', 'North Blue', 'South Blue', 'Grand Line', 'Novo Mundo'];
-    fr.sea = seas[(state.worldDay + fIdx) % seas.length];
-    fr.status = fr.status === 'rumor' ? 'em circulação' : 'rumor';
-    fr.rumorNote = `Último boato no Dia ${state.worldDay} vindo de ${fr.sea}.`;
-  }
+  // Frutas em circulação só mudam por leilão de facção (LEILAO no UVP_LIVING_WORLD) ou pela história.
 
-  // Organic Shichibukai, Yonkou & Admiral seat changes (lose seat, vacate, or return!)
-  // Player ONLY learns through Morgans Newspaper when delivered, or if nearby.
-  if (state.worldDay % 4 === 0 && Array.isArray(state.shichibukai) && state.shichibukai.length) {
-    const slot = state.shichibukai[state.worldDay % state.shichibukai.length];
-    if (slot.status === 'ativo' && slot.origin !== 'Jogador') {
-      slot.prevHolder = slot.name;
-      slot.name = `Vaga Aberta #${slot.seat}`;
-      slot.status = 'vago';
-      slot.note = `Cargo perdido em disputa/incidente no Dia ${state.worldDay}.`;
-      state.morgansNews.unshift({ day: state.worldDay, scope: 'acumulando', source: 'Governo Mundial', headline: `Shichibukai #${slot.seat}: ${slot.prevHolder} perdeu o cargo!` });
-    } else if (slot.status === 'vago') {
-      if (slot.prevHolder) {
-        slot.name = slot.prevHolder;
-        slot.status = 'ativo';
-        slot.note = `Retornou ao cargo no Dia ${state.worldDay}.`;
-        state.morgansNews.unshift({ day: state.worldDay, scope: 'acumulando', source: 'Governo Mundial', headline: `Shichibukai #${slot.seat}: ${slot.name} retornou ao cargo!` });
-      } else if (state.otherCrews && state.otherCrews.length) {
-        const rising = state.otherCrews[state.worldDay % state.otherCrews.length];
-        slot.name = `${rising.captain}`;
-        slot.status = 'ativo';
-        slot.tier = rising.tier || 'A';
-        slot.origin = rising.culture;
-        slot.note = `Assumiu vaga aberta no Dia ${state.worldDay}.`;
-        state.morgansNews.unshift({ day: state.worldDay, scope: 'acumulando', source: 'Jornal do Morgans', headline: `Novo Shichibukai no assento #${slot.seat}: ${slot.name}!` });
-      }
-    }
-  }
-  if (state.worldDay % 6 === 0 && Array.isArray(state.yonkou) && state.yonkou.length) {
-    const ySlot = state.yonkou[state.worldDay % state.yonkou.length];
-    const isNear = (state.meta.startingSea === 'Novo Mundo');
-    if (ySlot.status !== 'em disputa') {
-      ySlot.prevHolder = ySlot.name;
-      ySlot.status = 'em disputa';
-      state.morgansNews.unshift({ day: state.worldDay, scope: isNear ? 'entregue' : 'acumulando', source: 'Novo Mundo', headline: `Trono de Yonkou #${ySlot.seat} (${ySlot.prevHolder}) entrou em disputa após confronto.` });
-    } else {
-      ySlot.status = 'ativo';
-      state.morgansNews.unshift({ day: state.worldDay, scope: isNear ? 'entregue' : 'acumulando', source: 'Novo Mundo', headline: `${ySlot.name} retomou e firmou o assento de Yonkou #${ySlot.seat}.` });
-    }
-  }
-  if (state.worldDay % 7 === 0 && Array.isArray(state.admirals) && state.admirals.length) {
-    const ad = state.admirals[state.worldDay % state.admirals.length];
-    ad.stance = ad.stance === 'Afastado / em revisão' ? 'Retornou à ativa' : 'Afastado / em revisão';
-    state.morgansNews.unshift({ day: state.worldDay, scope: 'acumulando', source: 'QG da Marinha', headline: `Movimentação no alto comando: ${ad.name} — ${ad.stance}.` });
-  }
-
-  // Dynamic Climate per sea
-  if (Array.isArray(state.routeWeather)) {
-    const wPool = ['Brisa leve', 'Neblina densa', 'Chuva fina', 'Calmaria', 'Tempestade seca', 'Vento de proa'];
-    const rw = state.routeWeather[state.worldDay % state.routeWeather.length];
-    if (rw) {
-      rw.weather = wPool[(state.worldDay + rw.sea.length) % wPool.length];
-      rw.effect = rw.weather.includes('Tempestade') ? 'Desgaste maior em casco/mastro' : rw.weather === 'Calmaria' ? 'Viagem lenta, pesca estável' : 'Efeito moderado na rota';
-    }
-  }
+  // Clima por mar: state.routeWeather é leitura das frentes do dia (weatherFrontAt, Pacote V).
 
   // Secret Leak Risk grows organically
   if (Array.isArray(state.secrets)) {
@@ -203,7 +47,7 @@ function pulseLivingWorld(sourceLabel = 'manual') {
         sec.risk = Math.min(100, (sec.risk || 10) + 5);
         if (sec.risk >= 100) {
           sec.leaked = true;
-          state.morgansNews.unshift({ day: state.worldDay, scope: 'acumulando', source: 'Vazamento', headline: `Segredo vazado no mar: ${sec.title}` });
+          if (typeof window !== 'undefined' && window.UVP_LIVING_WORLD) window.UVP_LIVING_WORLD.publishNews({ tipo: 'segredo-vazado', fonte: 'Panfleto', fields: { segredo: sec.title }, verdade: sec.title, severity: 4 });
           addLedger('SEGREDO', `VAZOU: "${sec.title}" chegou ao Jornal do Morgans.`);
         }
       }
@@ -211,33 +55,15 @@ function pulseLivingWorld(sourceLabel = 'manual') {
   }
 
   // Autonomous evolution of the 20 advanced systems
-  if (state.advancedSystems) {
+  // Cipher Pol, bloqueios, mercado negro e guerra de território em advancedSystems são leitura do
+  // mundo vivo (UVP_SLICES.installLiving, Pacote V). Contra-medidas e cartas de destino ainda giram aqui.
+  if (state.advancedSystems && state.worldDay % 6 === 0) {
     const as = state.advancedSystems;
-    if (state.worldDay % 5 === 0) {
-      as.cipherPol.heat = Math.min(5, (as.cipherPol.heat || 1) + 1);
-      as.cipherPol.status = as.cipherPol.heat >= 4 ? 'alerta' : 'vigilante';
-    }
-    if (state.worldDay % 4 === 0) {
-      as.blackMarket.lots = 1 + (state.worldDay % 5);
-      as.tradeBlockades.blocked = state.worldDay % 3 === 0 ? 1 : 0;
-      as.tradeBlockades.status = as.tradeBlockades.blocked ? 'estreito bloqueado' : 'estável';
-    }
-    if (state.worldDay % 6 === 0) {
-      as.territoryWar.wars = (as.territoryWar.wars || 0) + 1;
-      as.enemyLearning.notes = (as.enemyLearning.notes || 0) + 1;
-      as.destinyCards.seeds = (as.destinyCards.seeds || 2) + 1;
-    }
+    if (as.enemyLearning) as.enemyLearning.notes = (as.enemyLearning.notes || 0) + 1;
+    if (as.destinyCards) as.destinyCards.seeds = (as.destinyCards.seeds || 2) + 1;
   }
 
-  // Natural disasters (#23) & debt interest (#27)
-  if (state.worldDay % 9 === 0) {
-    const disList = ['Ciclone no estreito', 'Maré anômala', 'Erupção costeira', 'Tempestade elétrica'];
-    const dName = disList[state.worldDay % disList.length];
-    if (!Array.isArray(state.naturalDisasters)) state.naturalDisasters = [];
-    state.naturalDisasters.unshift({ day: state.worldDay, name: dName, note: 'Afeta rotas e preços regionais.' });
-    if (state.naturalDisasters.length > 8) state.naturalDisasters.length = 8;
-    state.morgansNews.unshift({ day: state.worldDay, scope: 'acumulando', source: 'Clima Extremo', headline: `Desastre natural: ${dName} fecha rotas temporariamente.` });
-  }
+  // Desastres naturais nascem das frentes extremas (UVP_LIVING_WORLD.stepDay, Pacote V). Juros (#27):
   if (Array.isArray(state.debts)) {
     state.debts.forEach(db => { if (db.amount > 0) db.amount = Math.round(db.amount * 1.05); });
   }
@@ -251,12 +77,8 @@ function pulseLivingWorld(sourceLabel = 'manual') {
     if (window.UVP_SYSTEMIC_ENGINES && typeof window.UVP_SYSTEMIC_ENGINES.stepOnWorldPulse === 'function') {
       window.UVP_SYSTEMIC_ENGINES.stepOnWorldPulse(sourceLabel);
     }
-    if (window.UVP_ENGINES_V6 && typeof window.UVP_ENGINES_V6.stepOnWorldPulse === 'function') {
-      window.UVP_ENGINES_V6.stepOnWorldPulse(sourceLabel);
-    }
-    if (window.UVP_CAUSAL_BUS && typeof window.UVP_CAUSAL_BUS.stepCausalWorldV3 === 'function') {
-      window.UVP_CAUSAL_BUS.stepCausalWorldV3('pulse', null, { viaUnified: true, correlationId: pulseCorrId });
-    }
+    // Motores v6 e passo do mundo V3 não são chamados daqui: o v6 roda no próprio
+    // advanceDays e o V3 ouve WORLD_DAY_STARTED no UVP_EVENT_BUS (módulo 09).
     if (window.UVP_LORE_ATLAS && typeof window.UVP_LORE_ATLAS.revealByContext === 'function') {
       if (sourceLabel === 'manual-autorizado' || String(sourceLabel || '').startsWith('sim-v3-')) {
         window.UVP_LORE_ATLAS.revealByContext({ source: 'Jornal do Morgans (tempo autorizado)' });
@@ -279,14 +101,17 @@ function pulseLivingWorld(sourceLabel = 'manual') {
         type: 'WORLD_PULSE',
         label: `Pulso do Mundo Dia ${state.worldDay} (${sourceLabel})`,
         worldDay: state.worldDay || 1,
-        entities: [ev.fac || 'WORLD'],
+        entities: ['WORLD'],
         engines: ['UVP_WORLD_SIM', 'UVP_SYSTEMIC_ENGINES', 'UVP_ENGINES_V6']
       });
     }
+    const dayPayload = { day: state.worldDay || 1, source: sourceLabel };
     if (tx) {
-      tx.queueEvent('WORLD_PULSE_COMPLETED', { day: state.worldDay || 1, source: sourceLabel }, { sourceEngine: 'UVP_WORLD_SIM', correlationId: pulseCorrId });
+      tx.queueEvent('WORLD_DAY_STARTED', dayPayload, { sourceEngine: 'UVP_WORLD_SIM', correlationId: pulseCorrId + '-START' });
+      tx.queueEvent('WORLD_PULSE_COMPLETED', dayPayload, { sourceEngine: 'UVP_WORLD_SIM', correlationId: pulseCorrId });
     } else if (window.UVP_EVENT_BUS && typeof window.UVP_EVENT_BUS.emit === 'function') {
-      window.UVP_EVENT_BUS.emit('WORLD_PULSE_COMPLETED', { day: state.worldDay || 1, source: sourceLabel }, { sourceEngine: 'UVP_WORLD_SIM', correlationId: pulseCorrId });
+      window.UVP_EVENT_BUS.emit('WORLD_DAY_STARTED', dayPayload, { sourceEngine: 'UVP_WORLD_SIM', correlationId: pulseCorrId + '-START' });
+      window.UVP_EVENT_BUS.emit('WORLD_PULSE_COMPLETED', dayPayload, { sourceEngine: 'UVP_WORLD_SIM', correlationId: pulseCorrId });
     }
     if (window.UVP_MEGA_UPGRADE && typeof window.UVP_MEGA_UPGRADE.applyVisualAtmosphere === 'function') {
       window.UVP_MEGA_UPGRADE.applyVisualAtmosphere();
@@ -299,26 +124,39 @@ function pulseLivingWorld(sourceLabel = 'manual') {
   // Occasional autonomous random event during world tick
   if (state.worldDay % 3 === 0) {
     triggerRandomLivingEvent('mundo vivo');
-    return { ok: true, worldDay: state.worldDay, triggeredRandom: true, fac: ev.fac };
+    return { ok: true, worldDay: state.worldDay, triggeredRandom: true };
   }
 
-  addLedger('MUNDO', `Dia ${state.worldDay} (${sourceLabel}): ${ev.fac} avançou; notícia acumulada no Morgans e rumor distorcido.`);
-  if (!tx && typeof saveState === 'function') saveState();
-  return { ok: true, worldDay: state.worldDay, fac: ev.fac };
-  };
+  addLedger('MUNDO', `Dia ${state.worldDay} (${sourceLabel}): o mundo andou um dia.`);
+  return { ok: true, worldDay: state.worldDay };
+}
 
+/**
+ * Pulso do mundo vivo: avança 1 dia respeitando a trava de tempo manual.
+ * É só uma porta de entrada para UVP_WORLD_SIM.advanceDays(1), o único comando
+ * de tempo; por isso o botão da Mesa e o pulso dão o mesmo resultado.
+ * @param {string} sourceLabel origem ('automático', 'manual-autorizado', 'cena N'...)
+ * @returns {{ok: boolean, worldDay: number, fac?: string, triggeredRandom?: boolean}}
+ */
+function pulseLivingWorld(sourceLabel = 'manual') {
+  const tc = ensureTimeControl();
+  const src = String(sourceLabel || '');
+  const isAuthorized = src === 'manual-autorizado' || src === 'autorizado-jogador' || src.startsWith('sim-v3-');
+  if (tc.manualOnly && !isAuthorized) {
+    enforceLockedAges();
+    return { blockedByTimeLock: true, day: state.worldDay };
+  }
   let res;
-  if (typeof window !== 'undefined' && window.UVP_TRANSACTION_ENGINE && typeof window.UVP_TRANSACTION_ENGINE.run === 'function') {
-    const txRes = window.UVP_TRANSACTION_ENGINE.run({
-      name: 'Pulso do Mundo Vivo (' + sourceLabel + ')',
-      engines: ['UVP_WORLD_SIM', 'UVP_SYSTEMIC_ENGINES', 'UVP_ENGINES_V6'],
-      resources: ['world:clock'],
-      execute: runPulseTx
-    });
-    if (!txRes.ok) return { ok: false, rolledBack: Boolean(txRes.rolledBack), error: txRes.error };
-    res = txRes.result || { ok: true, worldDay: state.worldDay };
+  if (typeof window !== 'undefined' && window.UVP_WORLD_SIM && typeof window.UVP_WORLD_SIM.advanceDays === 'function') {
+    const adv = window.UVP_WORLD_SIM.advanceDays(1, src, { skipVoyageIfSceneAdvanced: true });
+    if (!adv || adv.ok === false) {
+      return { ok: false, rolledBack: Boolean(adv && adv.rolledBack), error: (adv && (adv.msg || adv.error)) || 'Avanço de dia recusado.' };
+    }
+    const living = (adv.livingWorld && adv.livingWorld[adv.livingWorld.length - 1]) || {};
+    res = Object.assign({ ok: true }, living, { worldDay: state.worldDay });
   } else {
-    res = runPulseTx(null);
+    // advanceDays (módulo 11) é o único comando de tempo; sem ele o dia não avança.
+    return { ok: false, error: 'Relógio mundial (UVP_WORLD_SIM) indisponível.' };
   }
   if (!res.triggeredRandom) {
     updateHeader();
@@ -375,9 +213,6 @@ function triggerRandomLivingEvent(source = 'sorteio') {
       island: state.meta.location || 'Mar aberto'
     });
     if (state.rareEvents.length > 16) state.rareEvents.length = 16;
-    if (typeof window !== 'undefined' && window.UVP_WORLD_SYNC && typeof window.UVP_WORLD_SYNC.syncShipHull === 'function') {
-      window.UVP_WORLD_SYNC.syncShipHull('meta');
-    }
     addLedger('EVENTO', `[${ev.label}] ${ev.title} → ${resultText}`);
     if (typeof window !== 'undefined' && window.UVP_CAUSALITY_ENGINE && typeof window.UVP_CAUSALITY_ENGINE.recordCause === 'function') {
       window.UVP_CAUSALITY_ENGINE.recordCause({
@@ -406,44 +241,33 @@ function triggerRandomLivingEvent(source = 'sorteio') {
   return out;
 }
 
-function triggerCrewClash() {
-  if (!state.otherCrews || state.otherCrews.length < 2) return { ok: false, reason: 'insufficient_crews' };
+/**
+ * Confronto entre dois bandos da mesma região, resolvido por força local no mundo vivo
+ * (UVP_LIVING_WORLD.crewClash, seção 14.2). Antes sorteava o par e o vencedor.
+ */
+function triggerCrewClash(aId, bId) {
+  const lw = (typeof window !== 'undefined') ? window.UVP_LIVING_WORLD : null;
+  if (!lw || typeof lw.crewClash !== 'function') return { ok: false, reason: 'living_world_unavailable' };
   const exec = (tx) => {
-    const i = Math.floor(uvpRand('clash-i') * state.otherCrews.length);
-    let j = Math.floor(uvpRand('clash-j') * state.otherCrews.length);
-    if (j === i) j = (i + 1) % state.otherCrews.length;
-    const a = state.otherCrews[i], b = state.otherCrews[j];
-    const win = (a.power || 50) >= (b.power || 50) ? a : b;
-    const lose = win === a ? b : a;
-    win.power = Math.min(99, (win.power || 50) + 3);
-    win.bounty = (win.bounty || 0) + 25000000;
-    lose.power = Math.max(20, (lose.power || 50) - 2);
-    lose.members = Math.max(1, (lose.members || 5) - 1);
-    win.status = `Venceu duelo contra ${lose.name}!`;
-    lose.status = `Derrotada por ${win.name} (-1 membro).`;
-    addLedger('CONFRONTO', `[Duelo Vivo] ${win.name} (${win.tier}) venceu ${lose.name} (${lose.tier}).`);
+    const res = lw.crewClash(aId, bId);
+    if (!res.ok) return res;
+    addLedger('CONFRONTO', '[Duelo Vivo] ' + res.text);
     if (typeof window !== 'undefined' && window.UVP_CAUSALITY_ENGINE && typeof window.UVP_CAUSALITY_ENGINE.recordCause === 'function') {
-      window.UVP_CAUSALITY_ENGINE.recordCause({
-        type: 'CREW_CLASH',
-        label: `${win.name} venceu ${lose.name}`,
-        worldDay: state.worldDay || 1,
-        entities: [win.name, lose.name],
-        engines: ['UVP_WORLD_SIM']
-      });
+      window.UVP_CAUSALITY_ENGINE.recordCause({ type: 'CREW_CLASH', label: res.text, worldDay: state.worldDay || 1, entities: [res.win.name, res.lose.name], engines: ['UVP_WORLD_SIM', 'UVP_LIVING_WORLD'] });
     }
-    if (tx) tx.queueEvent('CREW_CLASH_RESOLVED', { winner: win.name, loser: lose.name }, { sourceEngine: 'UVP_WORLD_SIM' });
+    if (tx) tx.queueEvent('CREW_CLASH_RESOLVED', { winner: res.win.name, loser: res.lose.name }, { sourceEngine: 'UVP_WORLD_SIM' });
     else saveState();
-    return { ok: true, win, lose };
+    return res;
   };
   let out;
   if (typeof window !== 'undefined' && window.UVP_TRANSACTION_ENGINE && typeof window.UVP_TRANSACTION_ENGINE.run === 'function') {
-    const txRes = window.UVP_TRANSACTION_ENGINE.run({ name: 'Confronto entre tripulações', engines: ['UVP_WORLD_SIM'], execute: exec });
+    const txRes = window.UVP_TRANSACTION_ENGINE.run({ name: 'Confronto entre tripulações', engines: ['UVP_WORLD_SIM', 'UVP_LIVING_WORLD'], execute: exec });
     if (!txRes.ok) return { ok: false, error: txRes.error };
     out = txRes.result;
   } else {
     out = exec(null);
   }
-  renderMundo();
+  if (typeof renderMundo === 'function') renderMundo();
   if (out && out.win) showToast(`Confronto: ${out.win.name} venceu ${out.lose.name}!`, 'info');
   return out;
 }
@@ -615,7 +439,6 @@ function applyCrewActivity(memberId, activityId) {
       if (act.id === 'pescar_conves' && state.survivalState) state.survivalState.rations = Math.min(100, (state.survivalState.rations || 80) + 4);
       if (act.id === 'manutencao_casco') {
         state.meta.hull = Math.min(100, (state.meta.hull || 100) + 3);
-        if (typeof window !== 'undefined' && window.UVP_WORLD_SYNC) window.UVP_WORLD_SYNC.syncShipHull('meta');
       }
       if (act.id === 'cozinhar_banquete' && state.crewMorale) state.crewMorale.morale = Math.min(100, (state.crewMorale.morale || 78) + 4);
       addLedger('TRIPULAÇÃO', `${target.name}: ${act.label} (-${act.cost}% estamina).`);
@@ -660,7 +483,28 @@ function advanceCrewStaminaAndFreeWill() {
   });
 }
 
+/**
+ * Refaz o índice da memória vetorial e grava o resumo em state.vectorIndex, dentro de uma
+ * transação (junta-se à do chamador, se houver).
+ * @returns {number} quantos documentos foram indexados
+ */
 function syncVectorMemory() {
+  if (typeof window !== 'undefined' && window.UVP_TRANSACTION_ENGINE && typeof window.UVP_TRANSACTION_ENGINE.run === 'function') {
+    let count = 0;
+    window.UVP_TRANSACTION_ENGINE.run({
+      name: 'Sincronizar memória vetorial',
+      engines: ['UVP_VECTOR_MEMORY'],
+      execute: () => { count = _syncVectorMemoryInTx(); return true; }
+    });
+    return count;
+  }
+  const count = _syncVectorMemoryInTx();
+  saveState();
+  return count;
+}
+
+/** Corpo de syncVectorMemory; só chamado dentro da transação dela (ou sem motor, em teste isolado). */
+function _syncVectorMemoryInTx() {
   ensureVideoIntegrationState();
   if (typeof window !== 'undefined' && window.UVP_VECTOR_MEMORY && typeof window.UVP_VECTOR_MEMORY.rebuildIndex === 'function') {
     const count = window.UVP_VECTOR_MEMORY.rebuildIndex('syncVectorMemory');
@@ -677,7 +521,6 @@ function syncVectorMemory() {
       importance: d.importance || 3
     }));
     addLedger('MEMORIA', `Memória Vetorial Unificada (UVP_VECTOR_MEMORY v${stats.version}) sincronizada: ${count} documentos (${stats.publicCount} públicos · ${stats.gmOnlyCount} GM · ${stats.vocabSize} termos).`);
-    saveState();
     return count;
   }
   const docs = [];
@@ -703,7 +546,6 @@ function syncVectorMemory() {
   (state.npcs || []).forEach(n => push('longa', 'personagem', n.name, n.name, `${n.role || ''} ${n.culture || ''} ${n.memoryNote || ''}`, 3));
   state.vectorIndex = docs;
   addLedger('MEMORIA', `Índice vetorial sincronizado (fallback): ${docs.length} documentos.`);
-  saveState();
   return docs.length;
 }
 
@@ -766,8 +608,8 @@ function buildSessionChecklist() {
 
 function exportCodexMarkdown() {
   const lines = [
-    '# Cofre do Códex — Uma Vida de Pirata (Fantasma das Chamas)',
-    `> Exportado em ${new Date().toLocaleString('pt-BR')} · Navio: Lavender · Dia ${state.worldDay || 1} · Cena ${state.meta.sceneNumber || 0}`,
+    '# Cofre do Códex — Uma Vida de Pirata (' + crewDisplayName() + ')',
+    `> Exportado em ${new Date().toLocaleString('pt-BR')} · Navio: ${shipDisplayName()} · Dia ${state.worldDay || 1} · Cena ${state.meta.sceneNumber || 0}`,
     '',
     '## Tripulação',
     ...((state.crew || []).length ? state.crew.map(c => `- [[${c.name}]] — ${c.role || 'Tripulante'} (${c.age || '?'} anos) · Voz: ${c.voiceActor || 'pt-BR'}`) : ['- Nenhum tripulante recrutado ainda.']),
@@ -797,7 +639,7 @@ function exportWorldPackageJson() {
   const pkg = {
     manifest: {
       format: 'covel-world-package-v1',
-      app: 'Uma Vida de Pirata — Fantasma das Chamas',
+      app: 'Uma Vida de Pirata — ' + crewDisplayName(),
       exportedAt: new Date().toISOString(),
       ledgerHeadHash: state.meta.ledgerHeadHash || '0000000000000000',
       modules: PROJECTS_INTEGRATED_16.map(p => p.name),
@@ -819,7 +661,7 @@ function exportWorldPackageJson() {
 }
 
 function fullRereadIntegration() {
-  ensureItems5000();
+  ensureItemsCatalog();
   hydrateCanonRulesAndSupernovas();
   hydrateAllProfiles();
   ensureVideoIntegrationState();
@@ -849,9 +691,7 @@ function fullRereadIntegration() {
     admin: ['read', 'write', 'run_tests', 'stage', 'backup', 'migrate', 'apply', 'rollback', 'read_logs', 'manage_versions']
   };
 
-  function escHtml(v) {
-    return String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  }
+  const escHtml = UVP_UTIL.escHtml;
   function redact(txt) {
     return String(txt ?? '')
       .replace(/(api[_-]?key|token|secret|password|authorization|bearer)\s*[:=]\s*(['"]?)([A-Za-z0-9._\-+/=]{6,})\2/gi, '$1=[REDACTED]')
@@ -859,55 +699,8 @@ function fullRereadIntegration() {
       .replace(/sk-[A-Za-z0-9]{16,}/g, '[REDACTED_TOKEN]');
   }
 
-  // Pure-JS SHA-256 matching Node crypto.createHash('sha256') identically in any environment
-  function sha256Hex(str) {
-    const utf8 = unescape(encodeURIComponent(typeof str === 'string' ? str : JSON.stringify(str ?? '')));
-    const bytes = [];
-    for (let i = 0; i < utf8.length; i++) bytes.push(utf8.charCodeAt(i));
-    const l = bytes.length * 8;
-    bytes.push(0x80);
-    while ((bytes.length % 64) !== 56) bytes.push(0);
-    const hi = Math.floor(l / 0x100000000);
-    const lo = l >>> 0;
-    bytes.push((hi >>> 24) & 255, (hi >>> 16) & 255, (hi >>> 8) & 255, hi & 255);
-    bytes.push((lo >>> 24) & 255, (lo >>> 16) & 255, (lo >>> 8) & 255, lo & 255);
-    const K = [
-      0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,
-      0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,
-      0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,
-      0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,
-      0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,
-      0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,
-      0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,
-      0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2
-    ];
-    let H = [0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19];
-    const rr = (x, n) => (x >>> n) | (x << (32 - n));
-    for (let i = 0; i < bytes.length; i += 64) {
-      const W = new Array(64);
-      for (let t = 0; t < 16; t++) {
-        W[t] = (bytes[i + t*4] << 24) | (bytes[i + t*4 + 1] << 16) | (bytes[i + t*4 + 2] << 8) | bytes[i + t*4 + 3];
-      }
-      for (let t = 16; t < 64; t++) {
-        const s0 = rr(W[t-15], 7) ^ rr(W[t-15], 18) ^ (W[t-15] >>> 3);
-        const s1 = rr(W[t-2], 17) ^ rr(W[t-2], 19) ^ (W[t-2] >>> 10);
-        W[t] = (W[t-16] + s0 + W[t-7] + s1) | 0;
-      }
-      let [a,b,c,d,e,f,g,h] = H;
-      for (let t = 0; t < 64; t++) {
-        const S1 = rr(e, 6) ^ rr(e, 11) ^ rr(e, 25);
-        const ch = (e & f) ^ (~e & g);
-        const t1 = (h + S1 + ch + K[t] + W[t]) | 0;
-        const S0 = rr(a, 2) ^ rr(a, 13) ^ rr(a, 22);
-        const maj = (a & b) ^ (a & c) ^ (b & c);
-        const t2 = (S0 + maj) | 0;
-        h = g; g = f; f = e; e = (d + t1) | 0;
-        d = c; c = b; b = a; a = (t1 + t2) | 0;
-      }
-      H = H.map((x, idx) => (x + [a,b,c,d,e,f,g,h][idx]) | 0);
-    }
-    return H.map(x => (x >>> 0).toString(16).padStart(8, '0')).join('');
-  }
+  // SHA-256 puro (igual ao crypto.createHash('sha256') do Node): UVP_UTIL, módulo 01.
+  const sha256Hex = UVP_UTIL.sha256Hex;
 
   function canonicalBody(pkg) {
     return JSON.stringify({
@@ -1001,7 +794,7 @@ function fullRereadIntegration() {
       requiredPermissions: ['read', 'write', 'stage', 'backup', 'migrate', 'apply', 'rollback'],
       installInstructions: 'Validar em staging, rodar testes e aplicar atomicamente.',
       requiredTests: ['manifest', 'security', 'compatibility', 'sandbox-migration', 'health', 'rollback'],
-      approvalCriteria: ['0 conflitos bloqueantes', '76/76 travas preservadas', 'idades travadas'],
+      approvalCriteria: ['0 conflitos bloqueantes', 'todas as travas canônicas preservadas', 'idades travadas'],
       rollbackSupported: true,
       payload: {
         runtimeConfig: { safeNotesEnabled: true, preserveAllData: true },
@@ -1138,11 +931,11 @@ function fullRereadIntegration() {
     const loreSp = window.UVP_LORE_ATLAS && window.UVP_LORE_ATLAS.auditAntiSpoiler ? window.UVP_LORE_ATLAS.auditAntiSpoiler() : { ok: false, leaks: [] };
     const tc = typeof ensureTimeControl === 'function' ? ensureTimeControl() : { agesLocked: false, manualOnly: true };
     const checks = [
-      { id: 'H-LOCKS', ok: expAud.locksCount >= 75 && state && state.locks && state.locks.grandLineLockedUntilReady === false, label: 'Travas canônicas', detail: expAud.locksCount + '/76 travas íntegras' },
+      { id: 'H-LOCKS', ok: expAud.locksCount >= (typeof canonLocksExpected === 'function' ? canonLocksExpected() : 60) && state && state.locks && state.locks.grandLineLockedUntilReady === false, label: 'Travas canônicas', detail: expAud.locksCount + '/' + (typeof canonLocksExpected === 'function' ? canonLocksExpected() : 60) + ' travas íntegras' },
       { id: 'H-EXP', ok: !!expAud.ok, label: 'Expansão & IDs únicos', detail: expAud.passed + '/' + expAud.totalChecks + ' (' + expAud.pct + '%) · ' + expAud.uniqueIds + '/116 IDs' },
       { id: 'H-AGES', ok: tc.agesLocked === true && tc.manualOnly === false, label: 'Tempo vivo & Idades travadas', detail: 'agesLocked=' + tc.agesLocked + ' · manualOnly=' + tc.manualOnly },
       { id: 'H-SPOILER', ok: !!loreSp.ok, label: 'Blindagem Anti-Spoiler', detail: loreSp.ok ? '0 vazamentos' : (loreSp.leaks.length + ' vazamentos') },
-      { id: 'H-PERSIST', ok: typeof STORAGE_KEY === 'string' && !!state && state.schemaVersion === 3, label: 'Persistência & Schema', detail: 'schemaVersion=' + (state ? state.schemaVersion : '?') + ' · backups=' + st.backups.length }
+      { id: 'H-PERSIST', ok: typeof STORAGE_KEY === 'string' && !!state && state.schemaVersion === CURRENT_SCHEMA_VERSION, label: 'Persistência & Schema', detail: 'schemaVersion=' + (state ? state.schemaVersion : '?') + ' · backups=' + st.backups.length }
     ];
     const ok = checks.every(c => c.ok);
     addLog(st, 'SAUDE', ok ? 'OK' : 'ALERTA', 'Verificação de saúde runtime concluída', { passed: checks.filter(c => c.ok).length, total: checks.length });
@@ -1182,7 +975,7 @@ function fullRereadIntegration() {
       { name: 'Compatibilidade & Exclusões', ok: a.blockingCount === 0 },
       { name: 'Migração Isolada Não-Destrutiva', ok: migOk },
       { name: 'Isolamento do Save Ativo (0 mutação)', ok: isolationOk },
-      { name: 'Saúde do Ecossistema (76 travas / 13 checks)', ok: health.ok }
+      { name: 'Saúde do Ecossistema (travas canônicas / 13 checks)', ok: health.ok }
     ];
     const allPassed = tests.every(t => t.ok);
     const stFresh = loadStore();
@@ -1215,7 +1008,7 @@ function fullRereadIntegration() {
     }
 
     // Verify 100-scene causal simulation keeps active state untouched
-    const sim = window.UVP_CAUSAL_BUS && window.UVP_CAUSAL_BUS.simulate100ScenesV3 ? window.UVP_CAUSAL_BUS.simulate100ScenesV3() : { ok: false };
+    const sim = window.UVP_WORLD_STEP_V3 && window.UVP_WORLD_STEP_V3.simulate100ScenesV3 ? window.UVP_WORLD_STEP_V3.simulate100ScenesV3() : { ok: false };
     const afterHash = sha256Hex(JSON.stringify(state || {}));
     const totalMs = Math.round((((typeof performance !== 'undefined' && performance.now) ? performance.now() : Date.now()) - t0) * 100) / 100;
     const integrityPreserved = baseHash === afterHash && errors === 0 && !!sim.ok;
@@ -1539,18 +1332,8 @@ function fullRereadIntegration() {
     perPage: 12
   };
 
-  function escHtml(v) {
-    return String(v == null ? '' : v)
-      .replace(/&/g, '&amp;')
-      .replace(/</g, '&lt;')
-      .replace(/>/g, '&gt;')
-      .replace(/"/g, '&quot;');
-  }
-
-  function norm(v) {
-    return String(v == null ? '' : v)
-      .normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
-  }
+  const escHtml = UVP_UTIL.escHtml;
+  const norm = UVP_UTIL.norm;
 
   function slugId(prefix, val, idx) {
     const clean = norm(val).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 36);
@@ -1665,6 +1448,10 @@ function fullRereadIntegration() {
   }
 
   // ---------- REGISTER 5 INDEPENDENT BUILT-IN PROVIDERS ----------
+  /** Rank da escala única (RANK_RULES, módulo 02) de um registro do Códex; '—' quando não é item, técnica, habilidade ou fruta. */
+  const codexRank = (kind, r) => (typeof rankOf === 'function' ? rankOf(kind, r) : null) || '—';
+  const rankBadge = (rank) => '<span class="pill !py-0 !px-1.5 !text-[10px] font-mono shrink-0 ' + (typeof getTierBadge === 'function' ? getTierBadge(rank) : '') + '">Rank ' + escHtml(rank) + '</span>';
+
   registerProvider({
     id: 'fruits',
     label: 'Akuma no Mi (Frutas)',
@@ -1686,7 +1473,7 @@ function fullRereadIntegration() {
       id: r.id || slugId('fruit', r.name, idx),
       name: r.name,
       category: r.type || 'Fruta',
-      tier: r.tier || '?',
+      tier: codexRank('fruit', r),
       cost: 'Vigor físico · perda permanente da natação',
       limit: 'Água do mar, Kairoseki e Haki do Armamento contra Logia',
       owner: r.owner || 'Sem usuário'
@@ -1695,7 +1482,7 @@ function fullRereadIntegration() {
       '<div class="uvp-pwr-card">' +
         '<div class="flex items-start justify-between gap-2">' +
           '<div class="font-semibold text-slate-100 leading-snug">' + escHtml(r.name) + '</div>' +
-          '<span class="font-mono text-xs text-amber-300 shrink-0">' + escHtml(r.tier || '-') + '</span>' +
+          rankBadge(codexRank('fruit', r)) +
         '</div>' +
         '<div class="uvp-pwr-meta">' +
           '<span>' + escHtml(r.type || 'Tipo indefinido') + '</span><span aria-hidden="true">·</span>' +
@@ -1731,7 +1518,7 @@ function fullRereadIntegration() {
       id: r.id,
       name: r.name,
       category: r.category + ' (' + r.nature + ')',
-      tier: r.rank,
+      tier: codexRank('ability', r),
       cost: r.cost || 'Chakra variável',
       limit: r.limit || 'Requer domínio de selos/natureza'
     }),
@@ -1739,7 +1526,7 @@ function fullRereadIntegration() {
       '<div class="uvp-pwr-card">' +
         '<div class="flex items-start justify-between gap-2">' +
           '<div class="font-semibold text-slate-100 leading-snug">' + escHtml(r.name) + '</div>' +
-          '<span class="font-mono text-xs text-sky-300 shrink-0">Rank ' + escHtml(r.rank || '-') + '</span>' +
+          rankBadge(codexRank('ability', r)) +
         '</div>' +
         '<div class="uvp-pwr-meta">' +
           '<span class="font-mono">' + escHtml(r.id) + '</span><span aria-hidden="true">·</span>' +
@@ -1775,7 +1562,7 @@ function fullRereadIntegration() {
       id: r.id,
       name: r.name,
       category: r.category,
-      tier: r.grade,
+      tier: codexRank('ability', r),
       cost: r.cost || 'Energia Amaldiçoada',
       limit: r.limit || 'Contrapedida via Domínio Simples ou Amplificação'
     }),
@@ -1783,7 +1570,7 @@ function fullRereadIntegration() {
       '<div class="uvp-pwr-card">' +
         '<div class="flex items-start justify-between gap-2">' +
           '<div class="font-semibold text-slate-100 leading-snug">' + escHtml(r.name) + '</div>' +
-          '<span class="font-mono text-xs text-amber-300 shrink-0">' + escHtml(r.grade || '-') + '</span>' +
+          '<span class="flex items-center gap-1 shrink-0"><span class="font-mono text-[10px] text-amber-300">' + escHtml(r.grade || '-') + '</span>' + rankBadge(codexRank('ability', r)) + '</span>' +
         '</div>' +
         '<div class="uvp-pwr-meta">' +
           '<span class="font-mono">' + escHtml(r.id) + '</span><span aria-hidden="true">·</span>' +
@@ -1819,7 +1606,7 @@ function fullRereadIntegration() {
       id: r.id,
       name: r.stage || (r.system + ' — ' + r.sub),
       category: r.system + ' · ' + r.sub,
-      tier: r.rank,
+      tier: codexRank('ability', r),
       cost: r.cost || 'Foco/Fôlego',
       limit: r.limit || 'Exige treino contínuo'
     }),
@@ -1827,7 +1614,7 @@ function fullRereadIntegration() {
       '<div class="uvp-pwr-card">' +
         '<div class="flex items-start justify-between gap-2">' +
           '<div class="font-semibold text-slate-100 leading-snug">' + escHtml(r.stage || r.sub) + '</div>' +
-          '<span class="font-mono text-xs text-emerald-300 shrink-0">' + escHtml(r.rank || '-') + '</span>' +
+          '<span class="flex items-center gap-1 shrink-0"><span class="text-[10px] text-emerald-300">' + escHtml(r.rank || '') + '</span>' + rankBadge(codexRank('ability', r)) + '</span>' +
         '</div>' +
         '<div class="uvp-pwr-meta">' +
           '<span class="font-mono">' + escHtml(r.id) + '</span><span aria-hidden="true">·</span>' +
@@ -1861,7 +1648,7 @@ function fullRereadIntegration() {
       (db.passives || []).forEach((p, i) => out.push(Object.assign({ id: p.id || ('PAS-' + (i + 1)), kind: 'Passiva', group: p.system || p.category || 'Atributo' }, p)));
       (db.powerSystems || []).forEach((s, i) => out.push(Object.assign({ id: s.id || ('SYS-' + (i + 1)), kind: 'Sistema', group: s.origin || 'Base', desc: s.summary || s.desc || '' }, s)));
       ((typeof POWER_ENGINE_50 !== 'undefined' && Array.isArray(POWER_ENGINE_50)) ? POWER_ENGINE_50 : []).forEach(e => {
-        out.push({ id: 'PE-' + String(e.id).padStart(2, '0'), kind: 'Motor de Combate', name: e.name, group: e.group || 'Resolução', desc: e.desc || '', cost: 'Automático na cena', limit: 'Submetido às 76 travas' });
+        out.push({ id: 'PE-' + String(e.id).padStart(2, '0'), kind: 'Motor de Combate', name: e.name, group: e.group || 'Resolução', desc: e.desc || '', cost: 'Automático na cena', limit: 'Submetido às travas canônicas' });
       });
       return out;
     },
@@ -1874,7 +1661,7 @@ function fullRereadIntegration() {
       id: r.id,
       name: r.name,
       category: r.kind + ' · ' + (r.group || ''),
-      tier: r.rank || r.tier || 'Padrão',
+      tier: r.kind === 'Técnica Ativa' ? codexRank('martial_technique', r) : r.kind === 'Passiva' ? codexRank('passive', r) : '—',
       cost: r.cost || 'Conforme técnica',
       limit: r.limit || 'Conforme pré-requisito'
     }),
@@ -1882,7 +1669,7 @@ function fullRereadIntegration() {
       '<div class="uvp-pwr-card">' +
         '<div class="flex items-start justify-between gap-2">' +
           '<div class="font-semibold text-slate-100 leading-snug">' + escHtml(r.name || r.id) + '</div>' +
-          '<span class="text-[11px] text-amber-300 shrink-0">' + escHtml(r.kind) + '</span>' +
+          '<span class="flex items-center gap-1 shrink-0"><span class="text-[11px] text-amber-300">' + escHtml(r.kind) + '</span>' + (r.kind === 'Técnica Ativa' ? rankBadge(codexRank('martial_technique', r)) : r.kind === 'Passiva' ? rankBadge(codexRank('passive', r)) : '') + '</span>' +
         '</div>' +
         '<div class="uvp-pwr-meta">' +
           '<span class="font-mono">' + escHtml(r.id) + '</span><span aria-hidden="true">·</span>' +
@@ -1893,6 +1680,69 @@ function fullRereadIntegration() {
           (r.cost ? '<div><strong class="text-slate-300">Custo:</strong> ' + escHtml(r.cost) + '</div>' : '') +
           (r.limit ? '<div><strong class="text-slate-300">Limite:</strong> ' + escHtml(r.limit) + '</div>' : '') +
         '</div>' : '') +
+      '</div>'
+  });
+
+  /**
+   * Provedor dos 12 sistemas de poder (um por universo do mundo único) e da Akuma no Mi.
+   * Os registros são as técnicas de POWER_SYSTEMS_12 e AKUMA_POWER_SYSTEM (02); a regra de
+   * quem afeta quem vem de POWER_NATURE_MATRIX e é aplicada pelo UVP_POWER_ENGINE (11).
+   */
+  registerProvider({
+    id: 'power_systems_12',
+    label: 'Sistemas de Poder (12 afinidades + Akuma no Mi)',
+    shortLabel: 'Afinidades',
+    domainType: 'Afinidade do personagem com estágios de domínio',
+    energySource: 'Reserva própria de cada sistema (sobe com o estágio)',
+    schemaFields: ['id', 'name', 'systemLabel', 'universe', 'nature', 'stage', 'cost', 'kind', 'power', 'note'],
+    rulesSummary: 'Na criação: 1 afinidade, ou 1 fruta + 1 afinidade. A técnica exige estágio e energia. Nenhum poder anula todos os outros: o efeito depende da natureza da energia (ex.: Haki fere maldição, chakra não).',
+    filterALabel: 'Sistema',
+    filterBLabel: 'Estágio',
+    isBuiltIn: true,
+    getRecords: () => {
+      const out = [];
+      const systems = (typeof POWER_SYSTEMS_12 !== 'undefined' && Array.isArray(POWER_SYSTEMS_12)) ? POWER_SYSTEMS_12 : [];
+      systems.forEach(sys => (sys.techniques || []).forEach(t => out.push(Object.assign({
+        systemId: sys.id, systemLabel: sys.label, universe: sys.universe, nature: t.natureOverride || sys.nature
+      }, t))));
+      if (typeof AKUMA_POWER_SYSTEM !== 'undefined' && AKUMA_POWER_SYSTEM && AKUMA_POWER_SYSTEM.techniquesByType) {
+        Object.keys(AKUMA_POWER_SYSTEM.techniquesByType).forEach(type => (AKUMA_POWER_SYSTEM.techniquesByType[type] || []).forEach(t => out.push(Object.assign({
+          systemId: 'akuma_no_mi', systemLabel: 'Akuma no Mi (' + type + ')', universe: 'One Piece',
+          nature: (AKUMA_POWER_SYSTEM.natureByType && AKUMA_POWER_SYSTEM.natureByType[type]) || 'MATERIA'
+        }, t))));
+      }
+      return out;
+    },
+    getFilterAOptions: () => ['Todos'].concat(((typeof POWER_SYSTEMS_12 !== 'undefined') ? POWER_SYSTEMS_12 : []).map(s => s.label), ['Akuma no Mi']),
+    getFilterBOptions: () => ['Todos', '1', '2', '3', '4', '5'],
+    matchFilterA: (r, val) => val === 'Todos' || norm(r.systemLabel).includes(norm(val)),
+    matchFilterB: (r, val) => val === 'Todos' || String(r.stage) === String(val),
+    toCombatAdapter: (r) => ({
+      providerId: 'power_systems_12',
+      id: r.id,
+      name: r.name,
+      category: r.systemLabel + ' · ' + r.kind,
+      tier: codexRank('technique', r),
+      cost: r.cost + ' de energia',
+      limit: 'Exige estágio ' + r.stage + ' de domínio'
+    }),
+    renderCard: (r) =>
+      '<div class="uvp-pwr-card">' +
+        '<div class="flex items-start justify-between gap-2">' +
+          '<div class="font-semibold text-slate-100 leading-snug">' + escHtml(r.name) + '</div>' +
+          '<span class="flex items-center gap-1 shrink-0"><span class="font-mono text-[10px] text-amber-300">Estágio ' + escHtml(String(r.stage)) + '</span>' + rankBadge(codexRank('technique', r)) + '</span>' +
+        '</div>' +
+        '<div class="uvp-pwr-meta">' +
+          '<span class="font-mono">' + escHtml(r.id) + '</span><span aria-hidden="true">·</span>' +
+          '<span>' + escHtml(r.systemLabel) + '</span><span aria-hidden="true">·</span>' +
+          '<span>' + escHtml(r.universe) + '</span><span aria-hidden="true">·</span>' +
+          '<span>' + escHtml(r.kind) + '</span>' +
+        '</div>' +
+        '<div class="text-xs text-slate-300 leading-relaxed">' + escHtml(r.note || '') + '</div>' +
+        '<div class="text-[11px] text-slate-400 space-y-1 pt-1.5 border-t border-slate-800/70">' +
+          '<div><strong class="text-slate-300">Custo:</strong> ' + escHtml(String(r.cost)) + ' de energia' + (r.power ? ' · <strong class="text-slate-300">Força:</strong> ' + escHtml(String(r.power)) : '') + '</div>' +
+          '<div><strong class="text-slate-300">Natureza:</strong> ' + escHtml(r.nature) + '</div>' +
+        '</div>' +
       '</div>'
   });
 

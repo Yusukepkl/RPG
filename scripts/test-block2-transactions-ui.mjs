@@ -9,13 +9,15 @@
  *   #btn-sv-resupply, #btn-sv-day e importação de save em #import-json-file.
  */
 import fs from 'node:fs';
+import { EXPECTED_CANON_LOCKS } from './lib/canon-locks.mjs';
 import path from 'node:path';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
+import { requireChrome } from './lib/chrome-path.mjs';
 
 const ROOT = process.cwd();
-const CHROME_PATH = '/ms-playwright/chrome-headless-shell-linux64/chrome-headless-shell';
+const CHROME_PATH = requireChrome();
 const BASE_URL = 'http://localhost:3000';
 
 const MODULE_ORDER = [
@@ -392,9 +394,11 @@ await test('A5. pulseLivingWorld, triggerRandomLivingEvent, triggerCrewClash, ch
   });
   assert.equal(tRes.allowed, true);
 
+  // O evento aleatório pode ter gasto casco (combate): a manutenção soma 3 ao casco de antes dela.
+  const hullBefore = s.meta.hull;
   const aRes = sb.applyCrewActivity('CREW-T1', 'manutencao_casco');
   assert.equal(aRes.ok, true);
-  assert.equal(s.meta.hull, 75);
+  assert.equal(s.meta.hull, Math.min(100, hullBefore + 3));
   assert.equal(s.shipParts.casco, s.meta.hull);
   assert.equal(s.enginesV6.craft.wear.hull, s.meta.hull);
 
@@ -582,7 +586,7 @@ try {
     assert.equal(res.hasCause, true);
   });
 
-  await test('B5. #btn-take-loan, .pr-btn, #btn-mh-bribe, #btn-mh-hide, #btn-sv-resupply e #btn-sv-day são 100% transacionais', async () => {
+  await test('B5. #btn-take-loan, .pr-btn, #btn-mh-bribe, #btn-mh-hide, e #btn-sv-resupply são 100% transacionais; o clima do painel é só leitura', async () => {
     const res = await cdp.eval(`(() => {
       state.atBlackMarket = true;
       state.prisonersList = [{ id: 'PR-TEST-1', name: 'Espião do Porto', role: 'Informante', status: 'Detido' }];
@@ -614,21 +618,25 @@ try {
       document.getElementById('btn-mh-hide').click();
       const hideOk = state.marineHeat.level === lvlBeforeHide - 1;
 
-      // 5) Reabastecimento completo (-3.000 B$, supplies=100)
+      // 5) Reabastecimento completo pelo preço do dia no porto (economia viva): cobra o orçamento e
+      // enche até onde o estoque do porto deixa.
       const bBeforeResup = state.meta.berries;
+      const supBefore = state.meta.supplies;
+      const quotes = ['water', 'supplies'].map(k => window.UVP_ECON_ENGINE.provisionQuote(k, true));
+      const quoteCost = quotes.reduce((a, q) => a + q.cost, 0);
       document.getElementById('btn-sv-resupply').click();
-      const resupOk = state.meta.supplies === 100 && state.meta.berries === bBeforeResup - 3000;
+      const resupOk = quoteCost > 0 && state.meta.supplies === Math.min(100, supBefore + quotes[1].gainPct) && state.meta.berries === bBeforeResup - quoteCost;
 
-      // 6) Passo climático diário (com sincronia de casco)
-      const logBeforeSv = state.survivalState.log.length;
-      document.getElementById('btn-sv-day').click();
-      const svDayOk = state.survivalState.log.length === logBeforeSv + 1 && state.shipParts.casco === state.meta.hull;
+      // 6) Clima do painel: sem botão de sorteio (Pacote V); o texto é a frente do dia e escrever nele não muda nada.
+      const wBefore = state.survivalState.weather;
+      state.survivalState.weather = 'Tempestade Ciclônica';
+      const svDayOk = !document.getElementById('btn-sv-day') && state.survivalState.weather === wBefore && state.weather === wBefore && !!document.getElementById('sv-forecast');
 
       const nodeTypes = new Set(Object.values(state.txInfra.causalityGraph.nodes).map(n => n.type));
       return {
         loanOk, prOk, bribeOk, hideOk, resupOk, svDayOk,
         txDelta: window.UVP_TRANSACTION_ENGINE.getStats().committed - tx0,
-        causesOk: ['CLANDESTINE_LOAN', 'PRISONER_ACTION', 'MARINE_BRIBE', 'MARINE_EVASION', 'PORT_RESUPPLY', 'WEATHER_STEP'].every(t => nodeTypes.has(t)),
+        causesOk: ['CLANDESTINE_LOAN', 'PRISONER_ACTION', 'MARINE_BRIBE', 'MARINE_EVASION', 'PORT_RESUPPLY'].every(t => nodeTypes.has(t)),
         integrity: window.UVP_CAUSALITY_ENGINE.verifyIntegrity().ok
       };
     })()`);
@@ -638,12 +646,12 @@ try {
     assert.equal(res.hideOk, true);
     assert.equal(res.resupOk, true);
     assert.equal(res.svDayOk, true);
-    assert.ok(res.txDelta >= 6);
+    assert.ok(res.txDelta >= 5);
     assert.equal(res.causesOk, true);
     assert.equal(res.integrity, true);
   });
 
-  await test('B6. #import-json-file rejeita JSON inválido sem corromper estado e importa JSON válido com snapshot + re-hidratação + travas 76/76', async () => {
+  await test('B6. #import-json-file rejeita JSON inválido sem corromper estado e importa JSON válido com snapshot + re-hidratação + travas canônicas', async () => {
     const res = await cdp.eval(`(async () => {
       const inp = document.getElementById('import-json-file');
       const beforeCaptain = state.meta.captainName;
@@ -662,8 +670,9 @@ try {
       exported.meta.captainName = 'Capitão Importado';
       exported.meta.berries = 777777;
       exported.meta.hull = 81;
-      exported.shipParts.casco = 50; // divergência proposital para testar UVP_WORLD_SYNC.reconcileAll()
+      exported.shipParts.casco = 50; // divergência proposital: save antigo com duas cópias do casco
       delete exported.txInfra;
+      delete exported.uvpSlices; // save antigo: ainda sem dono único das fatias (UVP_SLICES)
       exported.locks.grandLineLockedUntilReady = true; // tentativa de burlar trava canônica
       const payload = JSON.stringify(exported);
 
@@ -689,10 +698,10 @@ try {
     assert.equal(res.untouchedAfterBad, true, 'JSON inválido não pode corromper estado');
     assert.equal(res.captain, 'Capitão Importado');
     assert.equal(res.berries, 777777);
-    assert.equal(res.locksCount, 76);
+    assert.equal(res.locksCount, EXPECTED_CANON_LOCKS);
     assert.equal(res.grandLineLockPreserved, true, 'Trava canônica grandLineLockedUntilReady=false deve ser preservada');
     assert.equal(res.agesLocked, true);
-    assert.equal(res.hullSynced, true, 'UVP_WORLD_SYNC.reconcileAll() deve reconciliar casco após importação');
+    assert.equal(res.hullSynced, true, 'save antigo: meta.hull vira o casco único (dono enginesV6.craft.wear.hull) e os espelhos leem dele');
     assert.equal(res.hasSaveImportedCause, true);
     assert.equal(res.integrity, true);
   });

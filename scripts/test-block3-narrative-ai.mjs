@@ -8,10 +8,11 @@ import path from 'node:path';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
+import { requireChrome } from './lib/chrome-path.mjs';
 
 const ROOT = process.cwd();
 const BASE_URL = 'http://localhost:3000';
-const CHROME_PATH = '/ms-playwright/chrome-headless-shell-linux64/chrome-headless-shell';
+const CHROME_PATH = requireChrome();
 
 const MODULE_ORDER = [
   'public/js/01-state-and-world-catalogs.js',
@@ -230,8 +231,10 @@ await test('1. buildLiveNarrativeContext lê motores reais e exclui rigorosament
 
 await test('2. Cena gerada reflete NPCs vivos, ferimentos reais e manchetes sem jamais mencionar NPC morto', () => {
   vm.runInContext(`
-    state.enginesV6.combat.permanentInjuries.push('Cicatriz no ombro esquerdo');
-    window.UVP_WORLD_SIM.pushHeadline(1, 'mundo', 'teste', 'Bloqueio alfandegário altera rotas no East Blue');
+    addInjury('Capitão', 'Cicatriz no ombro esquerdo', { part: 'ombro', severity: 'permanente' });
+    window.UVP_WORLD_SIM.pushHeadline(1, 'East Blue', 'Jornal do Morgans', 'Bloqueio alfandegário altera rotas no East Blue', { tipo: 'faccao-ataque', severity: 7 });
+    // O jornal chega no dia seguinte, numa edição (Pacote V, etapa 4): a cena só conta o que o capitão leu.
+    window.UVP_WORLD_SIM.advanceDays(1, 'jornal chega');
   `, sb);
   const res = sb.advanceScene('Observar movimentação das docas', 'O capitão analisa o porto atento.', { silentRender: true });
   assert.equal(res.ok, true);
@@ -250,8 +253,7 @@ await test('2. Cena gerada reflete NPCs vivos, ferimentos reais e manchetes sem 
 await test('3. Opções tipadas da cena executam motores reais (combate, pista de mistério, memória social e respiro) dentro da transação', () => {
   const s = vm.runInContext('state', sb);
   // Limpa ferimentos para habilitar opção de combate com NPC-002 vivo
-  s.enginesV6.combat.permanentInjuries = [];
-  s.injuries = [];
+  s.injuries = []; // registro único: as sequelas do combate leem daqui
 
   // 3a) Combate real via engineAction em advanceScene
   const hpBefore = sb.window.UVP_COMBAT_RESOLVER.getActorVitals('NPC-002').hp;
@@ -286,6 +288,7 @@ await test('3. Opções tipadas da cena executam motores reais (combate, pista d
 });
 
 await test('4. Viagem ativa (UVP_VOYAGE_ENGINE) gera cena de travessia e opção real voyage_day avança a viagem', () => {
+  vm.runInContext("state.enginesV6.voyage.currentLocId = 'LOC-001'", sb); // o navio parte de onde está
   const start = sb.window.UVP_VOYAGE_ENGINE.startVoyage('LOC-001', 'LOC-012', false);
   assert.equal(start.ok, true);
   const days0 = sb.window.UVP_VOYAGE_ENGINE.getState().active.daysRemaining;

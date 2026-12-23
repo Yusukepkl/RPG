@@ -17,6 +17,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 import http from 'node:http';
 import { execFileSync, spawn } from 'node:child_process';
+import { findChrome } from './lib/chrome-path.mjs';
 
 const ROOT = process.cwd();
 const MODULES = [
@@ -249,29 +250,6 @@ await test('B1-04: Mudar para outra ilha não-âncora (EB-042) NÃO vaza NPCs de
 // =========================================================================
 // TESTE CHROMIUM REAL (DOM real da aba Local + Mesa Mestre)
 // =========================================================================
-function findChrome() {
-  const candidates = [
-    '/ms-playwright/chrome-headless-shell-linux64/chrome-headless-shell',
-    '/usr/bin/chromium',
-    '/usr/bin/chromium-browser',
-    '/usr/bin/google-chrome'
-  ];
-  for (const c of candidates) { if (fs.existsSync(c)) return c; }
-  try {
-    const out = execFileSync('bash', ['-lc', 'which chromium chromium-browser google-chrome 2>/dev/null | head -n1'], { encoding: 'utf8' }).trim();
-    if (out) return out;
-  } catch (e) { /* ignore */ }
-  const pwDir = '/root/.cache/ms-playwright';
-  if (fs.existsSync(pwDir)) {
-    for (const d of fs.readdirSync(pwDir)) {
-      const p1 = path.join(pwDir, d, 'chrome-linux', 'chrome');
-      const p2 = path.join(pwDir, d, 'chrome-linux64', 'chrome');
-      if (fs.existsSync(p1)) return p1;
-      if (fs.existsSync(p2)) return p2;
-    }
-  }
-  return null;
-}
 
 async function httpJson(url) {
   return new Promise((resolve, reject) => {

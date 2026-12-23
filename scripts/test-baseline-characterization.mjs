@@ -1,11 +1,16 @@
 #!/usr/bin/env node
 import fs from 'node:fs';
+import { EXPECTED_CANON_LOCKS } from './lib/canon-locks.mjs';
 import path from 'node:path';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
 import { bootGameInIsolatedVm, sha256 } from './update-engine.mjs';
 
-const mode = process.argv[2] || 'capture'; // 'capture' | 'verify'
+const mode = process.argv[2]; // 'capture' (regrava o baseline versionado) | 'verify' (só compara)
+if (mode !== 'capture' && mode !== 'verify') {
+  console.error('Uso: node scripts/test-baseline-characterization.mjs <verify|capture>\n  verify  compara o jogo atual com updates/audits/baseline-v410-snapshot.json (seguro)\n  capture REGRAVA o baseline versionado; use só ao mudar o baseline de propósito');
+  process.exit(2);
+}
 const rootDir = process.cwd();
 const htmlPath = path.join(rootDir, 'public', 'game.html');
 const baselinePath = path.join(rootDir, 'updates', 'audits', 'baseline-v410-snapshot.json');
@@ -16,9 +21,9 @@ const boot = bootGameInIsolatedVm(html);
 const characterization = JSON.parse(JSON.stringify(vm.runInContext(`(() => {
   const safeKeys = (o) => (o && typeof o === 'object') ? Object.keys(o).sort() : [];
   const sampleIslands = (ALL_ISLANDS || []).slice(0, 5).map(i => ({ code: i.code, name: i.name, sea: i.sea, danger: i.danger }));
-  const sampleItems = (ITEMS_5000 || []).slice(0, 5).map(i => ({ id: i.id, name: i.name, unique: i.unique || false }));
-  const manopla = (ITEMS_5000 || []).find(i => /Manopla do Rei/i.test(i.name || ''));
-  const sampleChars = (CHARACTERS_2000 || []).slice(0, 5).map(c => ({ id: c.id, name: c.name }));
+  const sampleItems = (ITEMS_CATALOG || []).slice(0, 5).map(i => ({ id: i.id, name: i.name, unique: i.unique || false }));
+  const manopla = (ITEMS_CATALOG || []).find(i => i.kind === 'Manopla');
+  const sampleChars = (NPC_BANK || []).slice(0, 5).map(c => ({ id: c.id, name: c.name }));
   const locksSnapshot = { ...state.locks };
   const pillarsSnapshot = window.UVP_ARCH_CORE ? window.UVP_ARCH_CORE.pillars.map(p => ({ id: p.id, defaultTab: p.defaultTab, subtabs: p.subtabs.map(s => s.tab) })) : [];
   const providersSnapshot = window.UVP_POWER_REGISTRY ? window.UVP_POWER_REGISTRY.listProviders().map(p => ({ id: p.id, count: p.count })) : [];
@@ -59,11 +64,14 @@ const characterization = JSON.parse(JSON.stringify(vm.runInContext(`(() => {
     agesLocked: ensureTimeControl().agesLocked,
     islandsCount: ALL_ISLANDS.length,
     sampleIslands,
-    itemsCount: ITEMS_5000.length,
+    itemsCount: ITEMS_CATALOG.length,
+    itemsExpected: itemsCatalogIntegrity().expected,
+    itemsIntegrityOk: itemsCatalogIntegrity().ok,
     sampleItems,
     manoplaFound: Boolean(manopla),
     manoplaUnique: Boolean(manopla && (manopla.unique || manopla.oneOfOne || /1\\/1/.test(JSON.stringify(manopla)))),
-    charactersCount: CHARACTERS_2000.length,
+    charactersCount: NPC_BANK.length,
+    npcBankOk: npcBankIntegrity().ok,
     sampleChars,
     fruitsCount: FRUITS_CATALOG.length,
     jutsusCount: JUTSUS_CATALOG_3000.length,
@@ -91,11 +99,13 @@ const characterization = JSON.parse(JSON.stringify(vm.runInContext(`(() => {
 })()`, boot.sandbox)));
 
 assert.equal(boot.runtimeErrors.length, 0, 'Boot runtime errors: ' + JSON.stringify(boot.runtimeErrors));
-assert.equal(characterization.locksCount, 76);
+assert.equal(characterization.locksCount, EXPECTED_CANON_LOCKS);
 assert.equal(characterization.agesLocked, true);
-assert.equal(characterization.islandsCount, 2200);
-assert.equal(characterization.itemsCount, 5000);
-assert.equal(characterization.charactersCount, 2000);
+assert.equal(characterization.islandsCount, 2213); // cotas (4 Blues, Grand Line, Novo Mundo, Homens-Peixe, Inferno) + 11 ilhas de marco
+assert.equal(characterization.itemsCount, characterization.itemsExpected);
+assert.equal(characterization.itemsIntegrityOk, true, 'Catálogo de itens com rank, preço ou slot fora da regra');
+assert.ok(characterization.charactersCount > 150, 'Banco de NPCs (obras e originais) encolheu: ' + characterization.charactersCount);
+assert.equal(characterization.npcBankOk, true, 'Banco de NPCs com problemas de integridade');
 assert.ok(characterization.batteryPassed >= 51, `Expected >=51 battery checks, got ${characterization.batteryPassed}`);
 assert.equal(characterization.expAuditPassed, characterization.expAuditTotal);
 
