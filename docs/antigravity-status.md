@@ -4,10 +4,11 @@ Branch oficial: `gemini/lore` (conforme `GEMINI.md`).
 
 ## Fazendo agora
 
-- Sequência de 5 blocos solicitada pelo Jhon na branch `gemini/lore`; blocos 2 (`itens-culturas/`) e 3 (`historia-ilhas/`) concluídos e empilhados no PR #46 aberto.
+- Sequência de 5 blocos solicitada pelo Jhon na branch `gemini/lore`; blocos 2 (`itens-culturas/`), 3 (`historia-ilhas/`) e 4 (`lacos-culturas.md`) concluídos e empilhados no PR #46 aberto.
 
 ## Pronto esperando revisão
 
+- **Bloco 4 — Laços entre as 12 culturas (`docs/lore/textos/lacos-culturas.md` — 66 pares):** seis commits de 11 pares, `## Resumo` de 10 linhas + 66 blocos `##` de até 110 palavras (máximo 101 palavras), equilibrando tons (`comércio`: 17, `desconfiança`: 14, `respeito`: 14, `aliança`: 12, `rixa`: 9), com motivo concreto, troca, fala pelas costas e cena de porto, alinhado a `faccoes-e-bandos.md` e às anulações oficiais.
 - **Bloco 3 — Passado das 100 ilhas (`docs/lore/textos/historia-ilhas/` — 10 arquivos por região):** um commit por região, cada arquivo com `## Resumo` de 10 linhas + 10 blocos `##` de até 150 palavras na ordem e com os nomes exatos de `atlas-100-ilhas.md` (origem, dois casos antigos sem ano numérico, marca visível, discordância e ditado local), sem revelar segredos dos arcos 2 a 5:
   - `east-blue.md`, `west-blue.md`, `north-blue.md`, `south-blue.md`, `grand-line.md`, `ilha-dos-homens-peixe.md`, `ilhas-do-ceu.md`, `novo-mundo.md`, `portal-do-inferno.md`, `inferno.md`
 - **Bloco 2 — Itens e relíquias das 12 culturas (`docs/lore/textos/itens-culturas/` — 96 objetos originais):** um commit por cultura, cada arquivo com `## Resumo` de 10 linhas (sem frases duplicadas) + 8 objetos (até 150 palavras cada: 2 armas, 2 ferramentas de ofício, 2 remédios/consumíveis, 1 peça de navio e 1 relíquia), respeitando faixa de rank da região (no máximo 1 item S+ por cultura), ilhas do atlas, anulações nomeadas, sinais de falsificação, quem procura e descrição de 2 frases sem rank nem números de jogo:
