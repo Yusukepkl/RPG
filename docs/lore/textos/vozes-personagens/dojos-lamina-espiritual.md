@@ -8,7 +8,7 @@
 - Figuras fora dos dojôs comuns (arqueiro espiritual, curandeira, exilado, traidor selado) têm vozes bem separadas.
 - Cada entrada traz gesto característico antes da fala, desejo imediato, assunto evitado e trato em três relações.
 - Duas falas originais por personagem, com até 2 frases e 30 palavras cada, livres de jargão de jogo.
-- O "outro lado" permanece mistério religioso do mar, sem mencionar Soul Society nem dimensões.
+- O "outro lado" permanece mistério religioso do mar, sem citar lugares fora deste mundo.
 - Nenhuma entrada entrega segredos dos arcos 2 a 5 nem escolhe pelo capitão.
 - Blocos curtos de até 120 palavras pensados para consulta rápida da IA narradora.
 

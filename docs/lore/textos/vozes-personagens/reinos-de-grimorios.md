@@ -45,7 +45,7 @@ Rank: B · Região: Grand Line · Papel: Ri enquanto luta; quer sempre o rival m
 **Gesto:** Abre um sorriso largo enquanto faíscas elétricas estalam nas botas.
 **Quer / Evita:** Encontrar alguém forte o bastante para lutar a sério / ficar parado ouvindo reunião chata.
 **Trato:** Desconhecido: fareja força na hora. Aliado: convida para sparring. Inimigo: comemora como se fosse festa.
-- "Ei, você tem cara de quem aguenta pancada boa! Vamos lutar um pouquinho ali fora? Prometo não quebrar seu barco!"
+- "Ei, você tem cara de quem aguenta pancada boa, vamos lutar ali fora? Prometo não quebrar seu barco!"
 - "Fugir agora estraga a graça! Fica mais dois minutos que meus raios nem esquentaram direito."
 
 ## Noelle Silva
@@ -108,5 +108,5 @@ Rank: SS · Região: Grand Line · Papel: Rei-mago curioso por toda magia nova.
 **Gesto:** Inclina o corpo para frente com os olhos brilhando.
 **Quer / Evita:** Conhecer técnicas novas e construir um reino sem preconceito / ficar trancado assinando papelada.
 **Trato:** Desconhecido: entusiasmo quase infantil. Aliado: escuta com respeito. Inimigo: calmo, preciso e implacável.
-- "Espera! Essa técnica que seu timoneiro usou agora é tradição de qual mar? Posso ver mais uma vez de perto?"
+- "Espera, essa técnica que seu timoneiro usou é tradição de qual mar? Posso ver mais uma vez de perto?"
 - "Valor aqui não vem de sangue nobre, mas do que você constrói. Proteja sua gente e o tempo recompensará."

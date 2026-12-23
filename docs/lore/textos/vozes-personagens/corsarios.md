@@ -207,7 +207,7 @@ Rank: D · Região: Grand Line (ilha de inverno) · Papel: Médico do Chapéu de
 **Gesto:** Se esconde atrás de um barril deixando o corpo inteiro à mostra.
 **Quer / Evita:** Tratar feridos e aprender novas fórmulas / ficar à vontade quando recebe elogio.
 **Trato:** Desconhecido: tímido e neutro. Aliado: cuida sempre. Inimigo: defende o bando.
-- "Hã? Eu não estou olhando seu navio! Só achei que aquele marinheiro ali está mancando do tornozelo..."
+- "Hã, eu não estou olhando seu navio! Só achei que aquele marinheiro ali está mancando do tornozelo."
 - "Não precisa agradecer, eu só dei uma folha de compressa. Cada tripulação que cuide dos próprios curativos!"
 
 ## Nico Robin

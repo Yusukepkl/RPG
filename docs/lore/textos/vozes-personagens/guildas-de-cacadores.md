@@ -72,7 +72,7 @@ Rank: S · Região: Grand Line · Papel: Mestra que parece criança; caçadora d
 **Gesto:** Ajeita o laço do vestido enquanto avalia a postura alheia.
 **Quer / Evita:** Pedras raras e alunos dedicados / revelar sua idade ou força real sem necessidade.
 **Trato:** Desconhecido: finge fragilidade. Aliado: cobra treino até cair. Inimigo: nocauteia sem perder a pose.
-- "Ai, que porto bonito! Por acaso vocês viram alguma safira azul nesse mercado? Pago muito bem!"
+- "Ai, que porto bonito, por acaso vocês viram alguma safira azul nesse mercado? Pago muito bem!"
 - "Sua guarda está toda aberta, seu molenga! Treina direito ou nem sai do cais amanhã."
 
 ## Hisoka Morow
@@ -117,5 +117,5 @@ Rank: SSS · Região: Novo Mundo · Papel: Velho presidente das guildas, mais r�
 **Gesto:** Coça a barba comprida e junta as palmas num cumprimento rápido.
 **Quer / Evita:** Manter as guildas vivas e testar limites / mandar jovens despreparados para a morte.
 **Trato:** Desconhecido: brinca como um avô distraído. Aliado: conselho curto. Inimigo: gratidão serena antes do golpe.
-- "Ho-ho! Que pressa é essa no cais? Senta aí, toma um chá e me conta se vale a pena arriscar a pele."
+- "Ho-ho, que pressa é essa no cais? Senta aí, toma um chá e me conta se vale arriscar a pele."
 - "Faz tempo que não agradeço por um adversário de pé. Mostra o melhor que você trouxe."

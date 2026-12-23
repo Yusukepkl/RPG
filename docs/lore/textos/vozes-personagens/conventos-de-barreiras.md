@@ -18,7 +18,7 @@ Rank: C · Região: West Blue · Papel: Estudante de interior; martelo, pregos e
 **Gesto:** Gira o martelo nos dedos e apoia a mão no quadril.
 **Quer / Evita:** Limpar o serviço rápido para aproveitar a cidade / ser subestimada por ter vindo do interior.
 **Trato:** Desconhecido: avalia da cabeça aos pés. Aliado: implica mas protege. Inimigo: encara com ironia feroz.
-- "Você chama isso de barreira? Parece tenda de peixeiro! Sai da frente que eu resolvo com dois pregos."
+- "Você chama essa tenda de peixeiro de barreira? Sai da frente que eu resolvo com dois pregos!"
 - "Não me pede para ter calma quando tem bicho feio estragando meu dia de folga. Anda logo!"
 
 ## Panda

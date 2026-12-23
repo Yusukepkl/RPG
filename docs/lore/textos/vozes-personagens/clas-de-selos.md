@@ -54,7 +54,7 @@ Rank: B · Região: Grand Line · Papel: Herdeira tímida de um clã de olhos qu
 **Gesto:** Encosta as pontas dos indicadores e desvia o olhar.
 **Quer / Evita:** Honrar seu próprio caminho sem endurecer o coração / falar das cobranças pesadas do clã.
 **Trato:** Desconhecido: cortês e atenta. Aliado: observa ferimentos ocultos. Inimigo: postura reta e guarda fechada.
-- "Desculpe atrapalhar... o fluxo de energia perto do armazém norte está estranho. Talvez seja bom olhar antes de ancorar."
+- "Desculpe atrapalhar, o fluxo perto do armazém norte está estranho. Talvez seja bom olhar antes de ancorar."
 - "Não gosto de briga, mas não vou recuar se vocês tentarem ferir quem está atrás de mim."
 
 ## Rock Lee

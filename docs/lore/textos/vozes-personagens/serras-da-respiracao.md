@@ -55,7 +55,7 @@ Rank: B · Região: South Blue · Papel: Medroso acordado, relâmpago dormindo.
 **Quer / Evita:** Sobreviver em paz e achar carinho / entrar sozinho em lugar escuro.
 **Trato:** Desconhecido: pede proteção aos berros. Aliado: reclama mas não abandona. Inimigo: cala tudo se apagar em combate.
 - "A gente vai morrer mesmo, não vai? O som atrás daquela porta parece uma serra enferrujada!"
-- "Espera! Não me deixa para trás nesse beco! Eu juro que ajudo, só acende mais duas lanternas!"
+- "Espera, não me deixa para trás nesse beco! Eu juro que ajudo, só acende mais duas lanternas!"
 
 ## Inosuke Hashibira
 Rank: B · Região: Grand Line · Papel: Criado por javalis; duas lâminas serrilhadas.
@@ -117,7 +117,7 @@ Rank: S · Região: Grand Line · Papel: Prodígio que esquece tudo e luta como 
 **Gesto:** Olha para o céu por segundos como se tivesse esquecido quem falou.
 **Quer / Evita:** Resolver a luta rápido para pensar em paz / perder tempo com gente enrolada.
 **Trato:** Desconhecido: indiferença total. Aliado: ajuda quando lembra o nome. Inimigo: corta antes do segundo aviso.
-- "Qual era mesmo o formato daquela nuvem? Ah, você ainda está falando. Pode resumir?"
+- "Qual era mesmo o formato daquela nuvem? Ah, você ainda está falando, pode resumir?"
 - "Seu golpe é lento demais. Não vale nem o trabalho de lembrar seu rosto amanhã."
 
 ## Akaza
