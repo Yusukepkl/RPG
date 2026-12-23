@@ -44,6 +44,7 @@ function setCurrentIsland(islandRef) {
   }
   const applyIsland = (tx) => {
     state.islandCode = islandObj.code;
+    recordIslandArrival(islandObj);
     if (!state.visitedIslands.some(v => v.name.toLowerCase() === islandObj.name.toLowerCase())) {
       state.visitedIslands.unshift({ code: islandObj.code, name: islandObj.name, sea: islandObj.sea, culture: islandObj.culture, danger: islandObj.danger, stance: islandObj.stance, note: `Visitada no Dia ${state.worldDay}.` });
     }
@@ -89,6 +90,19 @@ function setCurrentIsland(islandRef) {
 }
 
 const HERO_BANNER_URI = "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201280%20420%22%20preserveAspectRatio%3D%22xMidYMid%20slice%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22sky%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23050812%22%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%2242%25%22%20stop-color%3D%22%230f1d33%22%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%2272%25%22%20stop-color%3D%22%233a2926%22%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%2290%25%22%20stop-color%3D%22%23b4692c%22%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23e59e41%22%2F%3E%0A%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%3CradialGradient%20id%3D%22sun%22%20cx%3D%2268%25%22%20cy%3D%2268%25%22%20r%3D%2228%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23fff0b8%22%20stop-opacity%3D%220.95%22%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%2230%25%22%20stop-color%3D%22%23f59e0b%22%20stop-opacity%3D%220.55%22%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23b45309%22%20stop-opacity%3D%220%22%2F%3E%0A%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22sea%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%231e293b%22%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%2230%25%22%20stop-color%3D%22%230c1a2e%22%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23040810%22%2F%3E%0A%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22shimmer%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%220%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23f59e0b%22%20stop-opacity%3D%220%22%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%2250%25%22%20stop-color%3D%22%23fbbf24%22%20stop-opacity%3D%220.45%22%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23f59e0b%22%20stop-opacity%3D%220%22%2F%3E%0A%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%3C%2Fdefs%3E%0A%20%20%3Crect%20width%3D%221280%22%20height%3D%22305%22%20fill%3D%22url(%23sky)%22%2F%3E%0A%20%20%3Ccircle%20cx%3D%22870%22%20cy%3D%22285%22%20r%3D%22210%22%20fill%3D%22url(%23sun)%22%2F%3E%0A%20%20%3Cg%20fill%3D%22%23f8fafc%22%20opacity%3D%220.55%22%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22110%22%20cy%3D%2248%22%20r%3D%221.4%22%2F%3E%3Ccircle%20cx%3D%22240%22%20cy%3D%2282%22%20r%3D%221.1%22%2F%3E%3Ccircle%20cx%3D%22380%22%20cy%3D%2236%22%20r%3D%221.5%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22520%22%20cy%3D%2270%22%20r%3D%221%22%2F%3E%3Ccircle%20cx%3D%22640%22%20cy%3D%2232%22%20r%3D%221.3%22%2F%3E%3Ccircle%20cx%3D%22790%22%20cy%3D%2264%22%20r%3D%221.2%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22960%22%20cy%3D%2240%22%20r%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%221140%22%20cy%3D%2274%22%20r%3D%221.2%22%2F%3E%3Ccircle%20cx%3D%221210%22%20cy%3D%2238%22%20r%3D%221%22%2F%3E%0A%20%20%3C%2Fg%3E%0A%20%20%3Cpath%20d%3D%22M0%20245%20Q120%20205%20260%20232%20T540%20220%20T820%20236%20T1100%20218%20L1280%20238%20L1280%20305%20L0%20305Z%22%20fill%3D%22%230d1726%22%20opacity%3D%220.65%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M0%20272%20Q90%20238%20190%20264%20L265%20256%20Q310%20210%20340%20268%20L510%20276%20Q620%20260%20720%20282%20L1000%20272%20Q1120%20228%201190%20264%20L1280%20272%20L1280%20305%20L0%20305Z%22%20fill%3D%22%23070d18%22%2F%3E%0A%20%20%3Crect%20y%3D%22290%22%20width%3D%221280%22%20height%3D%22130%22%20fill%3D%22url(%23sea)%22%2F%3E%0A%20%20%3Cellipse%20cx%3D%22870%22%20cy%3D%22306%22%20rx%3D%22190%22%20ry%3D%2211%22%20fill%3D%22url(%23shimmer)%22%2F%3E%0A%20%20%3Cellipse%20cx%3D%22870%22%20cy%3D%22326%22%20rx%3D%22135%22%20ry%3D%227%22%20fill%3D%22url(%23shimmer)%22%20opacity%3D%220.7%22%2F%3E%0A%20%20%3Cellipse%20cx%3D%22870%22%20cy%3D%22350%22%20rx%3D%2285%22%20ry%3D%225%22%20fill%3D%22url(%23shimmer)%22%20opacity%3D%220.45%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M0%20330%20Q180%20315%20360%20332%20T720%20328%20T1080%20335%20T1280%20324%20L1280%20420%20L0%20420Z%22%20fill%3D%22%2306101f%22%20opacity%3D%220.8%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M0%20368%20Q210%20352%20420%20370%20T840%20365%20T1280%20372%20L1280%20420%20L0%20420Z%22%20fill%3D%22%2303070e%22%2F%3E%0A%20%20%3Cg%20transform%3D%22translate(230%2C220)%22%20fill%3D%22%23050912%22%3E%0A%20%20%20%20%3Cpath%20d%3D%22M0%2068%20L138%2068%20L120%2088%20L22%2088%20Z%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M120%2068%20L152%2054%20L132%2076%20Z%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2264%22%20y%3D%226%22%20width%3D%224%22%20height%3D%2264%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M68%2012%20Q108%2032%2068%2058%20Z%22%20fill%3D%22%23182235%22%20opacity%3D%220.9%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M64%2016%20Q26%2036%2064%2056%20Z%22%20fill%3D%22%23121b2b%22%20opacity%3D%220.9%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M64%206%20Q82%202%2092%208%20Q76%2013%2064%2011%20Z%22%20fill%3D%22%23f59e0b%22%20opacity%3D%220.85%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22122%22%20cy%3D%2264%22%20r%3D%223%22%20fill%3D%22%23fbbf24%22%2F%3E%0A%20%20%3C%2Fg%3E%0A%20%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%231e293b%22%20stroke-width%3D%222%22%20opacity%3D%220.75%22%3E%0A%20%20%20%20%3Cpath%20d%3D%22M740%20165%20Q752%20154%20762%20164%20Q772%20154%20784%20165%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M810%20142%20Q819%20134%20826%20141%20Q833%20134%20842%20142%22%2F%3E%0A%20%20%3C%2Fg%3E%0A%3C%2Fsvg%3E";
+
+/** A cena atual tem o que a tela precisa para jogar? */
+function hasPlayableScene() {
+  const s = state.currentScene;
+  return Boolean(s && Array.isArray(s.paragraphs) && Array.isArray(s.options));
+}
+
+/** Campanha começada com a cena perdida ou cortada (save velho): refaz a abertura com os dados do capitão. */
+function restoreOpeningScene() {
+  const cc = state.captainCanon || {};
+  state.currentScene = buildOpeningScene1(state.meta.captainName || 'Capitão', cc.chosenArc1Fruit || '', cc.affinity || '', { age: cc.age, description: cc.description });
+  window.UVP_NARRATOR_V3.enrichScene();
+}
 
 /**
  * Cena 1 neutra: o capitão no cais da ilha inicial, sem bando, navio ou recruta pré-definidos.
@@ -1762,22 +1776,8 @@ function advanceScene(label, outcome, meta = {}) {
       if (window.UVP_ENGINES_V6 && typeof window.UVP_ENGINES_V6.stepOnScene === 'function') {
         window.UVP_ENGINES_V6.stepOnScene(nextScene, label, meta);
       }
-      if (window.UVP_MEGA_UPGRADE) {
-        if (typeof window.UVP_MEGA_UPGRADE.ensureMegaState === 'function') window.UVP_MEGA_UPGRADE.ensureMegaState();
-        if (state.currentScene) {
-          state.currentScene._megaEnriched = false;
-          state.currentScene._megaEnrichedV2 = false;
-          if (typeof window.UVP_MEGA_UPGRADE.enrichCurrentScene === 'function') window.UVP_MEGA_UPGRADE.enrichCurrentScene();
-          if (window.UVP_MEGA_UPGRADE_V2 && typeof window.UVP_MEGA_UPGRADE_V2.enrichSceneDeepV2 === 'function') {
-            window.UVP_MEGA_UPGRADE_V2.enrichSceneDeepV2();
-          }
-        }
-      }
       // Passo do mundo V3 da cena: roda como ouvinte de SCENE_ADVANCED no UVP_EVENT_BUS (módulo 09).
-      if (window.UVP_NARRATOR_V3 && state.currentScene) {
-        state.currentScene._v3Enriched = false;
-        if (typeof window.UVP_NARRATOR_V3.enrichSceneV3 === 'function') window.UVP_NARRATOR_V3.enrichSceneV3();
-      }
+      if (state.currentScene) window.UVP_NARRATOR_V3.enrichScene();
       if (window.UVP_LORE_ATLAS && typeof window.UVP_LORE_ATLAS.revealByContext === 'function') {
         window.UVP_LORE_ATLAS.revealByContext({ discoverEra: (nextScene % 5 === 0), advanceMystery: true, source: 'Cena ' + nextScene });
         if (state.currentScene && !state.currentScene._loreEcoAdded && !state.currentScene.arcMoment && !(state.currentScene.liveContext && state.currentScene.liveContext.voyageActive) && state.currentIsland && typeof window.UVP_LORE_ATLAS.getIslandLore === 'function') {

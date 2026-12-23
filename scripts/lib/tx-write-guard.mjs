@@ -15,7 +15,8 @@ import vmMod from 'node:vm';
  * Instala o guarda no contexto `sb` (o objeto passado a vm.createContext).
  * @param {typeof vmMod} vm módulo node:vm
  * @param {object} sb contexto do jogo
- * @param {{ ignore?: RegExp[] }} [opts] caminhos a ignorar
+ * @param {{ ignore?: RegExp[], strict?: boolean }} [opts] caminhos a ignorar; strict conta também
+ *   as escritas feitas dentro de transação (desenho não pode abrir transação).
  */
 export function installTxWriteGuard(vm, sb, opts = {}) {
   const ignore = opts.ignore || [];
@@ -29,12 +30,12 @@ export function installTxWriteGuard(vm, sb, opts = {}) {
     return Boolean(eng && eng.isInTransaction());
   };
   const note = (path, op) => {
-    if (!armed || inTx()) return;
+    if (!armed || (!opts.strict && inTx())) return;
     if (ignore.some(rx => rx.test(path))) return;
     const stack = String(new Error().stack || '')
       .split('\n')
-      .slice(3)
-      .filter(l => l.includes('public/js/'))
+      .slice(2)
+      .filter(l => /js\/\d\d-[\w-]+\.js/.test(l))
       .slice(0, 6)
       .map(l => l.trim());
     records.push({ path, op, stack });

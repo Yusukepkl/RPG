@@ -179,10 +179,8 @@ t('02. resolveEngine e resolvePillar mapeiam aliases PT-BR e legados', () => {
   assert.equal(aliases.resolvePillar('missoes'), 'campanha');
 });
 
-t('03. renderMecanicas remove hosts legados e renderiza todos os 4 segmentos sem spoiler', () => {
+t('03. renderMecanicas renderiza todos os 4 segmentos sem spoiler', () => {
   const container = makeEl('div', 'mecanicas-root');
-  container.appendChild(makeEl('div', 'uvp-systemic-5-host'));
-  container.appendChild(makeEl('div', 'uvp-v6-mecanicas-host'));
 
   const secrets = sb.window.UVP_EXPANSAO_COLOSSAL.db.mysteries
     .map(m => m.authorTruth)
@@ -192,8 +190,6 @@ t('03. renderMecanicas remove hosts legados e renderiza todos os 4 segmentos sem
   for (const seg of ['combate', 'forja', 'misterios', 'sistemico']) {
     sb.window.UVP_UNIFIED_PANELS.setSegment('mecanicas', seg);
     sb.window.UVP_UNIFIED_PANELS.renderMecanicas(container);
-    assert.equal(container.querySelector('#uvp-systemic-5-host'), null, 'host legado v5 deve ser removido');
-    assert.equal(container.querySelector('#uvp-v6-mecanicas-host'), null, 'host legado v6 deve ser removido');
     const host = container.querySelector('#uvp-unified-mecanicas-host');
     assert.ok(host, 'host unificado de mecânicas deve existir');
     assert.ok(host.innerHTML.length > 100, `segmento ${seg} vazio`);
@@ -205,16 +201,12 @@ t('03. renderMecanicas remove hosts legados e renderiza todos os 4 segmentos sem
   }
 });
 
-t('04. renderMesa remove hosts legados e renderiza todos os 4 segmentos', () => {
+t('04. renderMesa renderiza todos os 4 segmentos', () => {
   const container = makeEl('div', 'mesa-root');
-  container.appendChild(makeEl('div', 'uvp-v6-mesa-host'));
-  container.appendChild(makeEl('div', 'uvp-causal-audit-host'));
 
   for (const seg of ['agentes', 'verdade', 'causal', 'saude']) {
     sb.window.UVP_UNIFIED_PANELS.setSegment('mesa', seg);
     sb.window.UVP_UNIFIED_PANELS.renderMesa(container);
-    assert.equal(container.querySelector('#uvp-v6-mesa-host'), null, 'host legado mesa v6 deve ser removido');
-    assert.equal(container.querySelector('#uvp-causal-audit-host'), null, 'host legado causal deve ser removido');
     const host = container.querySelector('#uvp-unified-mesa-host');
     assert.ok(host, 'host unificado da mesa deve existir');
     assert.ok(host.innerHTML.length > 100, `segmento ${seg} vazio`);

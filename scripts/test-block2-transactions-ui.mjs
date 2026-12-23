@@ -5,7 +5,7 @@
  *   setCurrentIsland, pulseLivingWorld, triggerRandomLivingEvent, briga semanal de bandos,
  *   trono tomado em luta, applyCrewActivity (com sincronia de casco).
  * - Parte B (Chromium Real via CDP): cliques reais em #btn-start-campaign, .opt-btn,
- *   .rc-accept-btn, .bm-buy-btn, #btn-take-loan, .pr-btn, #btn-mh-bribe, #btn-mh-hide,
+ *   convite de tripulante na cena (.opt-btn), .bm-buy-btn, #btn-take-loan, .pr-btn, #btn-mh-bribe, #btn-mh-hide,
  *   #btn-sv-resupply, #btn-sv-day e importação de save em #import-json-file.
  */
 import fs from 'node:fs';
@@ -496,7 +496,7 @@ try {
     assert.ok(res.txDelta >= 1);
   });
 
-  await test('B3. .rc-accept-btn valida NPC morto, berries insuficientes, recruta transacionalmente e trava duplo clique', async () => {
+  await test('B3. Convite na cena valida NPC morto, berries insuficientes, recruta transacionalmente e trava duplo clique', async () => {
     const res = await cdp.eval(`(() => {
       state.crew = [
         { id: 'top3-1', name: 'Kaelen Vento-Cortado', role: 'Espadachim', age: 19, lockedAge: 19, combatant: true },
@@ -512,22 +512,24 @@ try {
 
       // 1) Tentar recrutar candidato morto
       state.meta.berries = 20000;
-      document.querySelector('[data-tab="tripulacao"]').click();
-      const deadBtn = document.querySelector('.rc-accept-btn[data-rc="NPC-DEAD-99"]');
-      if (deadBtn) deadBtn.click();
+      // Quem entra no bando entra por uma escolha da cena: monta a cena com o convite e devolve o botão.
+      const inviteButton = (candidateId, candidateName) => {
+        state.currentScene.options = [{ id: 'convite', label: 'Convidar ' + candidateName, outcome: 'O capitão estende a mão.', engineAction: { type: 'recruit', candidateId, candidateName } }];
+        document.querySelector('[data-tab="jogar"]').click();
+        renderJogar();
+        return document.querySelector('.opt-btn[data-opt="convite"]');
+      };
+      inviteButton('NPC-DEAD-99', 'Espectro Falecido').click();
       const recruitedDead = state.crew.some(c => c.id === 'NPC-DEAD-99');
 
       // 2) Tentar recrutar candidato vivo sem berries suficientes
       state.meta.berries = 1000;
-      renderTripulacao();
-      const liveBtnPoor = document.querySelector('.rc-accept-btn[data-rc="NPC-LIVE-77"]');
-      if (liveBtnPoor) liveBtnPoor.click();
+      inviteButton('NPC-LIVE-77', 'Taro do Convés').click();
       const recruitedPoor = state.crew.some(c => c.id === 'NPC-LIVE-77');
 
       // 3) Recrutar com berries suficientes + duplo clique no mesmo botão
       state.meta.berries = 20000;
-      renderTripulacao();
-      const liveBtn = document.querySelector('.rc-accept-btn[data-rc="NPC-LIVE-77"]');
+      const liveBtn = inviteButton('NPC-LIVE-77', 'Taro do Convés');
       liveBtn.click();
       // Dispara segundo clique diretamente no mesmo nó DOM (listener ainda anexado no elemento destacado)
       liveBtn.dispatchEvent(new MouseEvent('click', { bubbles: true }));

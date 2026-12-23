@@ -147,7 +147,7 @@ await t('UI-07 progresso do mar e da ilha contam o que foi revelado e visitado',
   const sb = boot();
   const r = run(sb, `(() => {
     H.start('progresso'); const isl = state.currentIsland; visitNextPlaceOnIsland(isl);
-    const d = ensureDiscoveredPlacesForIsland(isl);
+    const d = islandPlacesView(isl);
     const b = UVP_NARRATOR_V3.buildNarratorBriefV3();
     return { sea: UVP_ATLAS.calcSeaProgress(ALL_ISLANDS, new Set([isl.code]))[isl.sea], loc: UVP_LOCAL.calcIslandDiscovery(d.all, d.visitedPlaces), brief: b && JSON.stringify(b).includes('"revealed":1') };
   })()`);
@@ -229,7 +229,7 @@ await t('MARK-03 marcador de ilha só em ilha revelada', () => {
 await t('MARK-04 etiqueta de lugar só em lugar visitado', () => {
   const sb = boot();
   const r = run(sb, `(() => {
-    H.start('lugar'); const d = ensureDiscoveredPlacesForIsland(state.currentIsland); const seen = d.visitedPlaces[0].id; const hid = d.all.find(p => p.id !== seen).id;
+    H.start('lugar'); const d = islandPlacesView(state.currentIsland); const seen = d.visitedPlaces[0].id; const hid = d.all.find(p => p.id !== seen).id;
     return { ok: UVP_LOCAL.setPlaceTag(d.code, seen, 'pista').ok, tag: UVP_LOCAL.getPlaceTag(seen), no: UVP_LOCAL.setPlaceTag(d.code, hid, 'pista').reason, off: UVP_LOCAL.setPlaceTag(d.code, seen, null).on, after: UVP_LOCAL.getPlaceTag(seen) };
   })()`);
   assert.deepEqual(r, { ok: true, tag: 'pista', no: 'lugar-nao-visitado', off: false, after: null });

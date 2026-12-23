@@ -64,7 +64,6 @@ const disconnectedRenderFns = renderFns.filter((fn) => fnRefCounts[fn] <= 1);
 
 // Duplicated legacy/V2 pairs
 const potentialDupPairs = [
-  ['renderTripulacao', 'renderTripulacaoV2'],
   ['renderLocal', 'renderLocalV2'],
   ['renderMundo', 'renderMundoAtlasSection'],
   ['renderJogar', 'renderJogarExperienceOverlay'],
@@ -147,12 +146,6 @@ const vmMetrics = vm.runInContext(`(() => {
   // Registered power providers
   const powerProviders = pr && typeof pr.listProviders === 'function' ? pr.listProviders().map(p => ({ id: p.id, label: p.label, count: p.count })) : [];
 
-  // Incomplete / placeholder check
-  const hasPlaceholderStrings = /TODO|FIXME|em breve|placeholder/i.test(JSON.stringify(typeof SYSTEMS_BASE_24 !== 'undefined' ? SYSTEMS_BASE_24 : []));
-  const systemsBase = typeof SYSTEMS_BASE_24 !== 'undefined' ? SYSTEMS_BASE_24 : [];
-  const systemsActive = systemsBase.filter(s => /em uso|ativo|pronto/i.test(s.status || '')).length;
-  const systemsPartial = systemsBase.filter(s => /parcial|pendente|planejad/i.test(s.status || '')).length;
-
   return {
     version: window.UVP_QUALITY_META && window.UVP_QUALITY_META.version,
     locksCount: safeLen(state.locks),
@@ -208,20 +201,8 @@ const vmMetrics = vm.runInContext(`(() => {
       bestiary: bestiary.length,
       voicesPtBr: voices.length,
       adventureRules33: safeLen(typeof ADVENTURE_RULES_33 !== 'undefined' ? ADVENTURE_RULES_33 : []),
-      systemsBase24: systemsBase.length,
-      systemsActive,
-      systemsPartial,
-      projectsIntegrated16: safeLen(typeof PROJECTS_INTEGRATED_16 !== 'undefined' ? PROJECTS_INTEGRATED_16 : []),
       appFunctions9: safeLen(typeof APP_FUNCTIONS_9 !== 'undefined' ? APP_FUNCTIONS_9 : []),
-      rpg100: safeLen(typeof RPG_100_CATALOG !== 'undefined' ? RPG_100_CATALOG : []),
-      improvements50: safeLen(typeof IMPROVEMENTS_50_CATALOG !== 'undefined' ? IMPROVEMENTS_50_CATALOG : []),
-      proPack50: safeLen(typeof PRO_PACK_50 !== 'undefined' ? PRO_PACK_50 : []),
-      appDb50: safeLen(typeof APP_DB_50 !== 'undefined' ? APP_DB_50 : []),
-      mobilePro100: safeLen(typeof MOBILE_PRO_100 !== 'undefined' ? MOBILE_PRO_100 : []),
-      roadmap500: safeLen(typeof ROADMAP_500_BLOCKS !== 'undefined' ? ROADMAP_500_BLOCKS : []),
-      chronicle500: safeLen(typeof CHRONICLE_500_BLOCKS !== 'undefined' ? CHRONICLE_500_BLOCKS : []),
     },
-    hasPlaceholderStrings,
     consistency: arch && typeof arch.runConsistencyAudit === 'function' ? arch.runConsistencyAudit() : null
   };
 })()`, boot.sandbox);

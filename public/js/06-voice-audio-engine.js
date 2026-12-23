@@ -1300,7 +1300,6 @@ function speakActiveSceneOrOpening() {
 }
 
 function renderVoiceAndRulesSection() {
-  ensureVideoIntegrationState();
   const usedCount = Object.keys(state.voiceAssignments || {}).length;
   const freeCount = VOICE_LIBRARY_PTBR.length - usedCount;
   const maleCount = VOICE_LIBRARY_PTBR.filter(v => v.gender === 'M').length;
@@ -1461,18 +1460,6 @@ function renderVoiceAndRulesSection() {
               <div class="flex justify-between gap-1"><strong class="text-slate-100">${esc(fn.name)}</strong><span class="text-[10px] text-emerald-300">${esc(fn.status)}</span></div>
               <div class="text-[10px] text-sky-300">${esc(fn.where)}</div>
               <div class="text-[11px] text-slate-400">${esc(fn.desc)}</div>
-            </div>
-          `).join('')}
-        </div>
-      </details>
-
-      <details class="rounded-xl bg-slate-950/90 border border-slate-800 p-3">
-        <summary class="cursor-pointer text-xs font-bold text-violet-200">Sistemas em Uso e Projetos Base (${SYSTEMS_BASE_24.length})</summary>
-        <div class="mt-2 grid sm:grid-cols-2 lg:grid-cols-3 gap-2 max-h-96 overflow-y-auto scroll-thin text-xs">
-          ${SYSTEMS_BASE_24.map(s => `
-            <div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 space-y-1">
-              <div class="flex justify-between gap-1"><strong class="text-slate-100">${esc(s.name)}</strong><span class="text-[10px] ${s.status === 'em uso' ? 'text-emerald-300' : 'text-amber-300'}">${esc(s.status)}</span></div>
-              <div class="text-[11px] text-slate-400">${esc(s.desc)}</div>
             </div>
           `).join('')}
         </div>

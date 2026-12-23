@@ -111,25 +111,12 @@
   // Bind UI & hydrate on DOMContentLoaded
   if (typeof window !== 'undefined' && window.addEventListener) {
     window.addEventListener('DOMContentLoaded', () => {
-      if (typeof ensureItemsCatalog === 'function') ensureItemsCatalog();
-      if (typeof hydrateCanonRulesAndSupernovas === 'function') hydrateCanonRulesAndSupernovas();
-      if (typeof hydrateAllProfiles === 'function') hydrateAllProfiles();
-      if (typeof ensureVideoIntegrationState === 'function') ensureVideoIntegrationState();
-      if (typeof ensureLongCampaignSystems === 'function') ensureLongCampaignSystems();
-      if (window.UVP_SYSTEMIC_ENGINES && typeof window.UVP_SYSTEMIC_ENGINES.ensureState === 'function') {
-        window.UVP_SYSTEMIC_ENGINES.ensureState();
-      }
-      if (window.UVP_ENGINES_V6 && typeof window.UVP_ENGINES_V6.ensureState === 'function') {
-        window.UVP_ENGINES_V6.ensureState();
-      }
-      if (window.UVP_WORLD_SYNC && typeof window.UVP_WORLD_SYNC.reconcileAll === 'function') {
-        window.UVP_WORLD_SYNC.reconcileAll();
-      }
-      if (window.UVP_TRANSACTION_ENGINE && typeof window.UVP_TRANSACTION_ENGINE.getStats === 'function') {
-        window.UVP_TRANSACTION_ENGINE.getStats();
-      }
+      hydrateGameState();
       window.UVP_STORE.applyPrefs();
       bindUiBootstrapEvents();
+      mobProBindLifecycle();
+      mobProEnsureThumbBar();
+      adb50EnsureTopButton();
       if (typeof updateHeader === 'function') updateHeader();
       if (typeof renderAll === 'function') renderAll();
       if (window.UVP_ARCH_CORE && typeof window.UVP_ARCH_CORE.syncPillarNav === 'function' && typeof _uvpGetActiveTab === 'function') {

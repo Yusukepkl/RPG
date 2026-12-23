@@ -124,12 +124,6 @@
       : 'px-3 py-1.5 rounded-md text-xs font-medium bg-slate-900 border border-slate-700/80 text-slate-300 hover:text-slate-100 whitespace-nowrap shrink-0';
   }
 
-  function removeLegacyDuplicateHost(container, id) {
-    if (!container) return;
-    const dup = container.querySelector('#' + id);
-    if (dup && dup.parentNode) dup.parentNode.removeChild(dup);
-  }
-
   // ---------------------------------------------------------------------------
   // 2. PAINEL ÚNICO UNIFICADO DE MECÂNICAS (Combate · Forja · Mistérios · 5 Eixos v5)
   // ---------------------------------------------------------------------------
@@ -137,10 +131,6 @@
     if (!container || !window.UVP_ENGINES_V6) return;
     const v = window.UVP_ENGINES_V6.ensureState();
     if (!v) return;
-
-    // Remove separated legacy hosts so only ONE unified panel renders
-    removeLegacyDuplicateHost(container, 'uvp-systemic-5-host');
-    removeLegacyDuplicateHost(container, 'uvp-v6-mecanicas-host');
 
     let host = container.querySelector('#uvp-unified-mecanicas-host');
     if (!host) {
@@ -301,13 +291,10 @@
   // 3. PAINEL ÚNICO UNIFICADO DA MESA MESTRE (Agentes · Verdade · Causal · Saúde)
   // ---------------------------------------------------------------------------
   /**
-   * Entrada única da aba Mesa Mestre: remove os painéis legados e desenha o
-   * console de 09 (que chama renderMesaSegment para os segmentos deste módulo).
+   * Entrada única da aba Mesa Mestre: desenha o console de 09 (que chama renderMesaSegment para os segmentos deste módulo).
    */
   function renderUnifiedMesa(container) {
     if (!container) return;
-    removeLegacyDuplicateHost(container, 'uvp-v6-mesa-host');
-    removeLegacyDuplicateHost(container, 'uvp-causal-audit-host');
     const hub = mesaHub();
     if (hub) { hub.renderUnifiedMesa(container); return; }
     // Sem o hub de 09: desenha só o segmento ativo num host próprio.
@@ -333,7 +320,7 @@
     const active = seg;
     const health = window.UVP_WORLD_CODEX ? window.UVP_WORLD_CODEX.getSystemHealthReport() : null;
     const exp = window.UVP_EXPANSAO_COLOSSAL;
-    const gmOn = Boolean(exp && exp.ensureExpansaoState && exp.ensureExpansaoState().gmRevealTruth);
+    const gmOn = Boolean(exp && exp.isTruthRevealed());
     let bodyHtml = '';
 
     if (active === 'agentes') {

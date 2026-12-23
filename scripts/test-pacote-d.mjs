@@ -332,11 +332,9 @@ await test('D2-03', 'Mapa único: a viagem parte da ilha atual (NOT_HERE) e o ar
 // ---------------------------------------------------------------------------
 // D3. Escritas de 04 e 05 dentro de transação
 // ---------------------------------------------------------------------------
-// A renderização (08/09) ainda cria estado e é o passo 12 da auditoria (PR F); aqui ela
-// é desligada para medir só o que 04 e 05 escrevem.
 await test('D3-01', 'Pulso, evento vivo, descanso, memória vetorial e passos dos 5 motores só escrevem em transação', async () => {
   const env = boot();
-  env.run(`state.meta.berries = 500000; renderAll = function () {}; updateHeader = function () {};`);
+  env.run(`state.meta.berries = 500000;`);
   const guard = installTxWriteGuard(vm, env.sb, { ignore: [/^state\._uvpTxVersion$/, /^state\.txInfra(\.|$)/, /^state\.rulesAuditLog(\.|$)/, /^state\.timeControl(\.|$)/] });
   const W = env.sb.window;
   const actions = [
