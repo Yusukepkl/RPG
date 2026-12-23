@@ -14,12 +14,12 @@
 
 ## Heber Dias
 ID: a definir; 75 anos; Zelador de ringue; Porto do Sino Dourado (East Blue); Sem poder (—)
-**Rotina:** Manhã varre as lajes do tablado; tarde pinta linhas brancas; noite toma caldo de carne; madrugada acorda com o galo.
-**Quer/Teme:** Ver mais um grande torneio limpo; o piso de pedra rachar de vez por falta de cimento.
-**Segredo/Laço:** Guarda no galpão as luvas rasgadas do primeiro torneio que venceu na juventude; avô de Natan Oliveira.
+**Rotina:** Manhã varre o tablado; tarde pinta linhas brancas; noite toma caldo; madrugada acorda com o galo.
+**Quer/Teme:** Ver mais um grande torneio limpo; o piso rachar de vez por falta de cimento.
+**Segredo/Laço:** Guarda no galpão as luvas do primeiro torneio que venceu jovem; avô de Natan Oliveira.
 **Costume:** Bate a vassoura três vezes no centro do tablado antes de abrir os portões.
-**Pedido/Sem ajuda:** Dois sacos de argamassa boa; remenda o piso com barro e um lutador escorrega na abertura.
-**Após Marco 1 (Torneio do Sino Dourado):** Ganha verba da Liga para reformar o tablado inteiro.
+**Pedido/Sem ajuda:** Dois sacos de argamassa; remenda com barro e um lutador escorrega na abertura.
+**Marco 1 (Torneio do Sino Dourado):** Ganha verba da Liga para reformar o tablado inteiro.
 - "Tablado sujo derruba lutador bom antes do primeiro soco. Limpa a bota!"
 - "Já vi muito campeão de gogó aqui; quem dura mesmo é quem varre o chão cedo."
 
@@ -57,45 +57,45 @@ ID: a definir; 51 anos; Consertadora de cápsulas; Ilhota do Casco de Tartaruga 
 - "Cápsula boa dura vinte anos se você tirar a areia salgada da rosca."
 
 ## Vitorino Gama
-ID: a definir; 46 anos; Barqueiro de travessia civil; Ilhota do Casco de Tartaruga (East Blue); Sem poder (—)
-**Rotina:** Manhã leva mantimentos à ilhota; tarde busca alunos de treino; noite pesca na borda; madrugada dorme no barco.
-**Quer/Teme:** Trocar o motor a remo por vela leve; bater no recife com maré baixa.
-**Segredo/Laço:** Sempre leva revistas velhas escondidas no cesto para um velho eremita da ilhota; marido de Dalva Marques.
+ID: a definir; 46 anos; Barqueiro civil; Ilhota do Casco de Tartaruga (East Blue); Sem poder (—)
+**Rotina:** Manhã leva mantimentos à ilhota; tarde busca alunos; noite pesca na borda; madrugada dorme no barco.
+**Quer/Teme:** Trocar o remo por vela leve; bater no recife com maré baixa.
+**Segredo/Laço:** Leva revistas velhas escondidas no cesto para um velho eremita; marido de Dalva Marques.
 **Costume:** Cumprimenta o mar batendo punho na palma antes de sair do trapiche.
 **Pedido/Sem ajuda:** Corda nova de âncora; o barco solta de madrugada e raspa na pedra.
-**Após Marco 6 (Esfera das mil ilhas):** Conta orgulhoso em todo porto que ergueu as mãos no convés na hora certa.
+**Marco 6 (Esfera das mil ilhas):** Conta orgulhoso que ergueu as mãos no convés na hora certa.
 - "Quer ir até a ilhota? Só não faz barulho perto da varanda do velho ou volta a nado."
 - "Mar calmo engana novato. Senta no meio do bote e equilibra esse peso."
 
 ## Yara Fonseca
-ID: a definir; 16 anos; Aprendiz de templo celeste; Mirante das Pedras Flutuantes (Ilhas do Céu); Ki (est. 1, salto leve) · Rank: B
-**Rotina:** Manhã carrega baldes de água escada acima; tarde treina golpes no pátio; noite medita; madrugada dorme exausta.
-**Quer/Teme:** Dominar o voo curto antes do inverno; desapontar os mestres por impaciência.
-**Segredo/Laço:** Sobe no ponto mais alto do mirante só para tentar enxergar navios lá embaixo; prima de Saulo Vieira.
+ID: a definir; 16 anos; Aprendiz de templo celeste; Mirante das Pedras Flutuantes (Ilhas do Céu); Ki (est. 1, salto leve); Rank B
+**Rotina:** Manhã sobe escada com baldes; tarde treina golpes; noite medita; madrugada dorme exausta.
+**Quer/Teme:** Dominar o voo curto antes do inverno; desapontar os mestres por pressa.
+**Segredo/Laço:** Sobe no alto do mirante só para tentar ver navios lá embaixo; prima de Saulo Vieira.
 **Costume:** Enrola faixa branca nos tornozelos e bebe água morna antes do treino.
-**Pedido/Sem ajuda:** Sandálias leves de palha firme; rasga o pé na pedra e perde uma semana de prática.
-**Após Marco 3 (Cerco à Torre do Vazio):** Ganha posto de vigia rápida das escadarias do templo.
+**Pedido/Sem ajuda:** Sandálias de palha firme; rasga o pé na pedra e perde uma semana.
+**Marco 3 (Cerco à Torre do Vazio):** Ganha posto de vigia rápida das escadarias do templo.
 - "Se a perna arde subindo os degraus, sinal que o treino começou de verdade!"
 - "Lá de baixo tudo parece pequeno, mas o vento aqui em cima cobra equilíbrio o tempo todo."
 
 ## Natan Oliveira
-ID: a definir; 10 anos; Ajudante de garrafas de água; Porto do Sino Dourado (East Blue); Sem poder (—)
-**Rotina:** Manhã enche cantis na fonte; tarde corre entregando água aos lutadores; noite imita golpes no quintal; madrugada dorme pesado.
-**Quer/Teme:** Entrar na chave infantil do torneio no ano que vem; tropeçar derrubando o balde na arena.
-**Segredo/Laço:** Treina dar cem pulos seguidos atrás do galpão sem ninguém ver; neto de Heber Dias.
-**Costume:** Faz pose séria antes de abrir a torneira da fonte como se fosse um golpe famoso.
-**Pedido/Sem ajuda:** Um cinto de pano colorido para prender o quimono velho; amarra com corda de saco e ri.
-**Após Marco 6 (Esfera das mil ilhas):** Passa o mês contando como viu faíscas brancas subirem das mãos do avô.
+ID: a definir; 10 anos; Ajudante de água; Porto do Sino Dourado (East Blue); Sem poder (—)
+**Rotina:** Manhã enche cantis na fonte; tarde leva água aos lutadores; noite imita golpes; madrugada dorme pesado.
+**Quer/Teme:** Entrar na chave infantil no próximo torneio; derrubar o balde na arena.
+**Segredo/Laço:** Treina cem pulos seguidos atrás do galpão sem ninguém ver; neto de Heber Dias.
+**Costume:** Faz pose séria antes de abrir a torneira como num golpe famoso.
+**Pedido/Sem ajuda:** Cinto de pano colorido para o quimono velho; amarra com corda e ri.
+**Marco 6 (Esfera das mil ilhas):** Conta o mês inteiro das faíscas brancas nas mãos do avô.
 - "Água geladinha da fonte! Meu avô disse que lutador bom bebe direito antes de entrar no ringue."
 - "Olha meu chute alto! Só falta não cair de bunda no final!"
 
 ## Dalva Marques
-ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo Mundo); Ki (est. 1, fôlego) · Rank: A
-**Rotina:** Manhã corta algodão grosso; tarde costura faixas e uniformes; noite remenda rasgos de treino; madrugada dorme tarde.
-**Quer/Teme:** Criar tecido que aguente vento de aura sem rasgar; faltar linha reforçada no torneio.
-**Segredo/Laço:** Reforça a costura dos ombros de lutadores pobres sem cobrar extra; irmã de Kika Monteiro e esposa de Vitorino Gama.
-**Costume:** Puxa o pano com as duas mãos até estalar para testar se aguenta soco.
-**Pedido/Sem ajuda:** Rolos de lona fina e linha dupla; entrega quimonos fracos que rasgam no primeiro round.
-**Após Marco 4 (Sobreviventes da ilha extinta):** Trabalha sem parar remendando uniformes rasgados pelo tremor na Cratera.
+ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo Mundo); Ki (est. 1, fôlego); Rank A
+**Rotina:** Manhã corta algodão grosso; tarde costura uniformes; noite remenda rasgos; madrugada dorme tarde.
+**Quer/Teme:** Criar tecido que aguente vento de aura; faltar linha reforçada no torneio.
+**Segredo/Laço:** Reforça ombros de lutadores pobres sem cobrar extra; irmã de Kika Monteiro e esposa de Vitorino Gama.
+**Costume:** Puxa o pano até estalar para testar se aguenta soco.
+**Pedido/Sem ajuda:** Lona fina e linha dupla; entrega quimonos que rasgam no primeiro round.
+**Marco 4 (Sobreviventes da ilha extinta):** Remenda uniformes rasgados pelo tremor na Cratera.
 - "Roupa frouxa prende o joelho e rasga no primeiro giro. Deixa eu ajustar essa manga."
 - "No Novo Mundo até o vento da briga rasga camisa; paga direito por pano grosso."

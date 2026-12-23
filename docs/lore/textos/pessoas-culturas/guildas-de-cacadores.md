@@ -29,11 +29,10 @@ ID: a definir; 36 anos; Bilheteira da arena; Ilha da Arena Branca (West Blue); S
 **Quer/Teme:** Comprar uma casa longe do barulho das lutas; uma briga de plateia estourar na bilheteria.
 **Segredo/Laço:** Guarda dez ingressos baratos escondidos para estivadores que nunca conseguem pagar; irmã de Hugo Paiva.
 **Costume:** Nunca entrega bilhete sem olhar primeiro as mãos do cliente para ver se há arma escondida.
-**Pedido/Sem ajuda:** Cadeado reforçado para a gaveta; ladrões abrem o caixa na distração e ela paga o rombo.
-**Após Marco 1 (Exame da licença):** Vê a fila dobrar com curiosos atrás de novos caçadores.
+**Pedido/Sem ajuda:** Cadeado reforçado pra gaveta; ladrões abrem o caixa na distração e ela paga o rombo.
+**Marco 1 (Exame da licença):** Vê a fila dobrar com curiosos atrás de novos caçadores.
 - "Fila anda para a direita e espada fica na chapelaria. Regra vale para todo mundo."
 - "Se quiser apostar alto, entra no salão. Aqui na porta só vendo ingresso limpo."
-
 ## Pietro Lemos
 ID: a definir; 11 anos; Recolhedor de fichas; Ilha da Arena Branca (West Blue); Sem poder (—)
 **Rotina:** Manhã varre arquibancadas; tarde devolve fichas perdidas por gorjeta; noite brinca de pega-pega no cais; madrugada dorme cedo.
@@ -57,16 +56,15 @@ ID: a definir; 59 anos; Lapidadora de pedras; Porto da Cruz de Sal (West Blue); 
 - "Quem tem pressa demais para vender joia quase sempre tem alguém correndo atrás."
 
 ## Hugo Paiva
-ID: a definir; 32 anos; Enfermeiro de ringue; Ilha da Arena Branca (West Blue); Nen (est. 1, Ten básico) · Rank: D
+ID: a definir; 32 anos; Enfermeiro de ringue; Ilha da Arena Branca (West Blue); Nen (est.1, Ten básico); Rank D
 **Rotina:** Manhã prepara faixas e gelo; tarde costura cortes nos fundos da arena; noite limpa a maca; madrugada descansa.
-**Quer/Teme:** Abrir clínica própria no cais; um lutador morrer na sua maca por teimosia.
+**Quer/Teme:** Abrir clínica própria; um lutador morrer na sua maca por teimosia.
 **Segredo/Laço:** Aprendeu o básico de Ten só para não desmaiar perto de lutadores agressivos; irmão de Mônica Braga.
-**Costume:** Cheira o álcool de limpeza antes de tocar qualquer ferida e guarda agulhas em lata seca.
+**Costume:** Cheira o álcool de limpeza antes tocar qualquer ferida e guarda agulhas em lata seca.
 **Pedido/Sem ajuda:** Linhas de sutura limpas; usa fio grosso e os lutadores reclamam das cicatrizes.
-**Após Marco 5 (Cerco da praga):** Recebe caçadores feridos voltando do Novo Mundo e ganha respeito médico.
+**Marco 5 (Cerco da praga):** Recebe caçadores feridos voltando do Novo Mundo e ganha respeito médico.
 - "Se quebrou o nariz na luta, senta quieto. Valente que desmaia dá mais trabalho."
 - "Não vem bancar o duro comigo não: esse corte precisa de seis pontos agora."
-
 ## Raíssa Melo
 ID: a definir; 16 anos; Remadora de bote de correio; Porto da Cruz de Sal (West Blue); Sem poder (—)
 **Rotina:** Manhã pega envelopes no cais neutro; tarde rema entre barcos ancorados; noite estuda mapas; madrugada dorme na pensão.
@@ -80,22 +78,22 @@ ID: a definir; 16 anos; Remadora de bote de correio; Porto da Cruz de Sal (West 
 
 ## Evandro Cordeiro
 ID: a definir; 48 anos; Barqueiro de leilão civil; Torre do Truque e das Correntes (Grand Line); Sem poder (—)
-**Rotina:** Manhã checa correntes da doca; tarde leva compradores até a Torre; noite janta peixe frito; madrugada vigia o bote.
-**Quer/Teme:** Juntar o bastante para sair da Grand Line; ser pego no meio de acerto de contas.
-**Segredo/Laço:** Sabe duas entradas secas sob a torre usadas para fugir de revistas; freguês antigo de Marli Guedes.
-**Costume:** Nunca pergunta sobrenome de passageiro; chama todo cliente de "chefe".
-**Pedido/Sem ajuda:** Tinta anti-craca para o casco; o barco pesa na corrente e perde duas corridas por dia.
-**Após Marco 2 (Grande Leilão do Cais):** Passa semanas cobrando dobrado de mercadores com medo da Trupe.
+**Rotina:** Manhã checa correntes; tarde leva compradores à Torre; noite janta peixe; madrugada vigia o bote.
+**Quer/Teme:** Juntar moedas para sair da Grand Line; cair em acerto de contas.
+**Segredo/Laço:** Sabe duas entradas secas sob a torre para fugir de revistas; freguês de Marli Guedes.
+**Costume:** Nunca pergunta sobrenome; chama todo cliente de "chefe".
+**Pedido/Sem ajuda:** Tinta anti-craca para o casco; o barco pesa e perde duas corridas por dia.
+**Marco 2 (Grande Leilão do Cais):** Cobra dobrado de mercadores tensos com a Trupe.
 - "Entra sem fazer barulho, chefe. O que você carrega na mala não é da minha conta."
 - "A corrente aqui puxa para a pedra. Senta firme e deixa o remo comigo."
 
 ## Marli Guedes
-ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo Mundo); Nen (est. 1, sentir hostilidade) · Rank: A
-**Rotina:** Manhã troca lençóis; tarde confere quartos e estoque; noite serve jantar no salão; madrugada vigia a porta trancada.
-**Quer/Teme:** Manter a estalagem neutra e inteira; dois bandos quebrarem o salão numa briga.
-**Segredo/Laço:** Sente quando um hóspede entra com intenção assassina e já entrega a chave do quarto mais perto da saída; amiga de Evandro Cordeiro.
-**Costume:** Pendura uma placa de latão na entrada avisando que dívida de sangue fica do lado de fora.
-**Pedido/Sem ajuda:** Cadeados novos e tábuas de carvalho; passa três noites sem dormir após tumulto no cais.
-**Após Marco 6 (Eleição da Bastilha):** Lotação máxima por um mês inteiro com delegados de todos os mares.
+ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo Mundo); Nen (est. 1, sentir hostilidade); Rank A
+**Rotina:** Manhã troca lençóis; tarde confere quartos; noite serve jantar; madrugada vigia a porta trancada.
+**Quer/Teme:** Manter a estalagem inteira; dois bandos quebrarem o salão numa briga.
+**Segredo/Laço:** Sente quando um hóspede chega com intenção assassina e já dá a chave perto da saída; amiga de Evandro Cordeiro.
+**Costume:** Pendura placa de latão avisando que dívida de sangue fica fora.
+**Pedido/Sem ajuda:** Cadeados novos e tábuas; passa três noites acordada após tumulto.
+**Marco 6 (Eleição da Bastilha):** Lotação máxima por um mês com delegados de todos os mares.
 - "Quarto pago adiantado, arma guardada na mala. Quebrou uma cadeira, paga cinco."
 - "Não me interessa quem está caçando você lá fora. Aqui dentro todo mundo dorme quieto."
