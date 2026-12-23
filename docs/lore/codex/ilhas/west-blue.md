@@ -3219,6 +3219,10 @@ Códex: `LOC-011`, `MYS-003`, `ITEM-005`
 **Marca visível:** A linha vermelha gravada no chão em frente ao portão marca onde termina a rua e começa a paz da arena.
 **Discordância:** Os moradores discutem se a neutralidade salvou a ilha ou transformou o porto inteiro num balcão de apostas.
 **Ditado local:** "Fora do ringue, guarda a lâmina ou perde o barco."
+**Subcultura:** Torre Celestial e Arenas Brancas
+**Clima:** Céu claro seco e calor ameno quase todo o ano
+**Vizinhos e rotas:** Ponto movimentado do West Blue conectado a Yorknew e às linhas de aposta
+**Rivalidades:** Lutadores veteranos disputam discípulos promissores e bolsa de patrocínio
 
 ## atlas-porto-da-cruz-de-sal — Porto da Cruz de Sal
 `mar: West Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3248,6 +3252,10 @@ Códex: `LOC-011`, `MYS-003`, `ITEM-005`
 **Marca visível:** A cruz de madeira branca fincada no quebra-mar ainda recebe fitas de quem saiu curado da clínica.
 **Discordância:** Os mercadores dizem que sem eles faltaria remédio importado; a fila na calçada jura que eles só lucram com a doença.
 **Ditado local:** "Na Cruz de Sal, quem adoece paga duas vezes."
+**Subcultura:** Associação e Exames de Caçadores
+**Clima:** Brisa salgada firme formando crosta branca nos mourões e lonas
+**Vizinhos e rotas:** Porto comercial do West Blue frequentado por caçadores de contrato e corretores
+**Rivalidades:** Atrito discreto entre patrulha local e negociantes de leilão clandestino
 
 ## atlas-ilha-das-duas-torres — Ilha das Duas Torres
 `mar: West Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3375,3 +3383,33 @@ Códex: `LOC-011`, `MYS-003`, `ITEM-005`
 **Clima e vizinhos:** Sol ameno com vento doce vindo dos jardins altos.
 **Rivalidades:** Rixa comercial leve com leiloeiros da capital.
 **Fonte:** adaptacao/reinos-de-grimorios
+
+## CAC-ILH-torre-celestial-arena — Torre Celestial (Cais das Lutas)
+`mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · subcultura: Torre Celestial e Arenas Brancas · tier: C–SS · tipo: ilha · coleção: CACADORES_ILHAS`
+**Autoridade:** Conselho da arena e donos de andar
+**Economia:** Apostas legais, escolas de luta, hospedagem e comércio
+**Conflito atual:** Novatos sem Nen sofrem quedas graves ao desafiar veteranos cedo demais.
+**História:** Torre alta esbelta de pedra clara dominando quarteirões cheios de bandeiras e barracas.
+**Clima e vizinhos:** Sol firme quase o ano inteiro com tardes ventosas.
+**Rivalidades:** Competição feroz por fama entre promotores de luta.
+**Fonte:** hunterxhunter.fandom.com/wiki/Heavens_Arena
+
+## CAC-ILH-yorknew-leilao-velho — Yorknew (Porto dos Leilões)
+`mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · subcultura: Associação e Exames de Caçadores · tier: B–SS · tipo: ilha · coleção: CACADORES_ILHAS`
+**Autoridade:** Guildas de leilão em disputa velada com famílias antigas
+**Economia:** Relíquias, joias, mapas raros, armas e finanças
+**Conflito atual:** O submundo disputa a segurança do grande leilão anual em plena luz do dia.
+**História:** Cais imponente de pedra escura, salões iluminados e becos fundos cheios de cofres.
+**Clima e vizinhos:** Chuva leve frequente no outono misturada à fumaça das chaminés.
+**Rivalidades:** Inimizade aberta entre máfia local e os ladrões da Cidade Meteoro.
+**Fonte:** hunterxhunter.fandom.com/wiki/Yorknew_City
+
+## CAC-ILH-cidade-meteoro-sucata — Cidade Meteoro (Ilha de Sucata)
+`mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · subcultura: Becos e Trupe da Cidade Meteoro · tier: A–SS · tipo: ilha · coleção: CACADORES_ILHAS`
+**Autoridade:** Anciões invisíveis e bandos locais organizados
+**Economia:** Sucata metálica, peças raras e refúgio discreto
+**Conflito atual:** Nenhum império consegue fiscalizar os becos onde nada é registrado.
+**História:** Montanhas de ferro velho e casas improvisadas erguidas sob céu cinzento seco.
+**Clima e vizinhos:** Ar poeirento e vento quente carregando cheiro metálico.
+**Rivalidades:** Rancor secular contra quem tenta explorar ou invadir o bairro.
+**Fonte:** hunterxhunter.fandom.com/wiki/Meteor_City

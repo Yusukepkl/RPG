@@ -378,6 +378,7 @@
 **Troca:** Guildas compram antídotos, pêssego seco e carvão limpo; serras compram mapas de rota e correio rápido entre ilhas.
 **Pelas costas:** "Caçador de contrato só caça à noite se o pagamento vier dobrado antes do escuro."
 **Cena de porto:** Na Encosta da Chama e do Veneno, uma mensageira da Cruz de Sal entrega um tubo lacrado na botica antes das cinco da tarde.
+**História do laço:** Caçadores respeitam a disciplina de montanha dos espadachins e compram remédios de glicínia.
 
 ## Guildas de Caçadores × Ilhas-Templo de Ki
 **Tom:** comércio
@@ -385,6 +386,7 @@
 **Troca:** Guildas compram cápsulas de carga e seda celeste; templos compram balanças aferidas, ingressos impressos e suturas de ringue.
 **Pelas costas:** "No Sino Dourado eles brigam por honra; na Arena Branca a gente briga por moeda na mesa."
 **Cena de porto:** Na Ilha da Arena Branca, uma vendedora de espetinhos do East Blue negocia espaço de barraca com a bilheteira antes da final.
+**História do laço:** Torneios amigáveis aproximam lutadores de aura e discípulos de ki em feiras abertas.
 
 ## Guildas de Caçadores × Fortalezas do Ferro Negro
 **Tom:** rixa
@@ -392,6 +394,7 @@
 **Troca:** Guildas compram carne defumada e correntes; fortalezas compram lupas, mapas e cartas pelo correio neutro.
 **Pelas costas:** "Caçador de licença foge quando o contrato pede segurar muralha no gelo."
 **Cena de porto:** Na Bastilha de Escória, dois mercenários do Falcão de Gelo encaram um caçador no salão até a estalajadeira bater a placa de latão.
+**História do laço:** Contratos secos de escolta e forja funcionam bem desde que ninguém quebre a palavra.
 
 ## Guildas de Caçadores × Oficinas da Troca
 **Tom:** comércio
@@ -399,6 +402,7 @@
 **Troca:** Guildas trazem ligas raras e pedras de leilão; oficinas fornecem próteses leves, balanças de precisão e engrenagens.
 **Pelas costas:** "Oficina do sul cobra cada parafuso separado, mas o braço aguenta puxar âncora."
 **Cena de porto:** No Porto das Próteses de Latão, uma lapidadora da Cruz de Sal troca pó abrasivo fino por duas limas de precisão.
+**História do laço:** Artesãos trocam peças de relógio, bússolas e livros técnicos em Yorknew.
 
 ## Guildas de Caçadores × Atóis dos Despertos
 **Tom:** rixa
@@ -406,6 +410,7 @@
 **Troca:** Estalagens neutras ainda abrigam viajantes de atol que pagam em moeda; atóis compram livros e remédios por intermediários.
 **Pelas costas:** "Licença de guilda no bolso não transforma caçador de gente em trabalhador honesto."
 **Cena de porto:** Na Ilha da Balança Torta, um pescador de atol pesa peixe seco depressa e sai do trapiche assim que vê dois caçadores descendo.
+**História do laço:** Contratos discretos protegem jovens raros longe dos leilões gananciosos.
 
 ## Guildas de Caçadores × Portos de Detetives
 **Tom:** desconfiança
@@ -413,6 +418,7 @@
 **Troca:** Guildas usam seguros da Balança de Prata e cafeterias do cais; portos contratam avaliadores de joias e correio neutro.
 **Pelas costas:** "A Guilda chama de neutralidade o jeito bonito de fechar o olho para cartel."
 **Cena de porto:** No Porto da Cruz de Sal, uma arquivista do Porto de Cobre confere com uma lapidadora se um anel de seguro foi roubado.
+**História do laço:** Investigações de desaparecimento em leilões unem métodos frios de ambos os lados.
 
 ## Serras da Respiração × Ilhas-Templo de Ki
 **Tom:** aliança
@@ -563,3 +569,12 @@
 **Pelas costas:** "Os monges de lá falam em versos compridos, mas seguram a lâmina sem tremer."
 **Cena de porto:** Num cais coberto de neblina, um veterano de quimono preto divide bule de chá com um espadachim viajante de Ionia.
 **História do laço:** Uma escolta conjunta para guiar afogados após tempestade selou confiança duradoura entre os dois povos.
+
+## CAC-LAC-runeterra — Guildas de Caçadores × Runeterra
+`cultura: Guildas de Caçadores (Hunter x Hunter) · par: Runeterra · coleção: CACADORES_LACOS`
+**Tom:** comércio
+**Motivo:** Corretores de Yorknew e mercadores de Bilgewater negociam cartas de monstros, contratos e mapas do leste.
+**Troca:** Peles raras, venenos catalogados, bússolas finas e escolta de navios pesados.
+**Pelas costas:** "Os piratas de lá cobram caro demais, mas pelo menos nunca mentem sobre o risco."
+**Cena de porto:** Num galpão úmido de cais, um caçador com mochila selada pesa amostras ao lado de um corretor tatuado de Bilgewater.
+**História do laço:** Um acordo de troca livre de mapas após uma tempestade salvou frotas mercantes dos dois lados.

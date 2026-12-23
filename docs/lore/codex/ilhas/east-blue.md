@@ -3274,6 +3274,10 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Kuro manda pela mansã
 **Marca visível:** A balança antiga com o braço remendado em cobre continua pendurada acima da porta da casa de câmbio.
 **Discordância:** Os mercadores dizem que a balança torta é aviso contra trapaça; os piratas juram que ela ainda pende para quem paga mais.
 **Ditado local:** "Na Balança Torta, só o peso da moeda fala direito."
+**Subcultura:** Vilas Pesqueiras da Ilha da Baleia
+**Clima:** Sol brando com brisa úmida e nuvens altas mudando rápido no fim da tarde
+**Vizinhos e rotas:** Ponto humilde de passagem do East Blue ligado aos barcos pesqueiros da Baleia
+**Rivalidades:** Fiscais de carga discutem o peso real das balanças antigas contra capitães espertos
 
 ## COR-ILH-fuschia-cais-baixo — Vila Fuschia (Cais Baixo)
 `mar: East Blue · cultura: Corsários (One Piece) · subcultura: Vilas e Estaleiros do East Blue · tier: E–D · tipo: ilha · coleção: CORSARIOS_ILHAS`
@@ -3324,3 +3328,13 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Kuro manda pela mansã
 **Clima e vizinhos:** Clima ameno de quatro estações bem equilibradas.
 **Rivalidades:** Tensão silenciosa entre patrulheiros oficiais e oficinas independentes.
 **Fonte:** bleach.fandom.com/wiki/Karakura_Town
+
+## CAC-ILH-ilha-da-baleia-porto — Porto da Ilha da Baleia
+`mar: East Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · subcultura: Vilas Pesqueiras da Ilha da Baleia · tier: E–C · tipo: ilha · coleção: CACADORES_ILHAS`
+**Autoridade:** Conselho de pescadores e matriarcas da vila
+**Economia:** Peixe fresco, madeira comum, mel e ervas de mata
+**Conflito atual:** Famílias temem que todo jovem parta atrás do exame e esqueça o cais.
+**História:** Enseada verde tranquila com trapiche de madeira clara e floresta alta subindo a colina.
+**Clima e vizinhos:** Estações suaves e ventos mansos propícios para pesca costeira.
+**Rivalidades:** Paz calma, mas rixa leve com cobradores de imposto de passagem.
+**Fonte:** hunterxhunter.fandom.com/wiki/Whale_Island

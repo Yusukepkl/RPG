@@ -1,0 +1,386 @@
+[
+  {
+    "id": "CAC-CAN-illumi-zoldyck",
+    "nome": "Illumi Zoldyck",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Homem alto e esguio de pele muito clara, cabelos pretos longos e lisos até a cintura, olhos escuros vazios e roupa justa escura com botões dourados redondos e pequenas agulhas no peito. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-CAN-zeno-zoldyck",
+    "nome": "Zeno Zoldyck",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Senhor baixo e ágil de pele clara, cabeça branca raspada no alto com cabelos ralos compridos atrás, bigode branco caído fino, olhos estreitos vivos e quimono simples de gola alta bordado discretamente. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-CAN-kalluto-zoldyck",
+    "nome": "Kalluto Zoldyck",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Jovem de pele muito clara e postura formal, cabelos pretos lisos curtos com franja reta, olhos escuros atentos e quimono escuro decorado com motivos leves segurando pequeno leque claro dobrável. Plano de meio-corpo limpo, foco claro nos detalhes da vestimenta, olhar atento para frente e ambiente discreto ao fundo.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-CAN-machi-komacine",
+    "nome": "Machi Komacine",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Mulher ágil de pele clara e feições firmes, cabelos rosados presos em rabo alto com mechas frontais, olhos claros frios, blusa escura justa de mangas compridas e faixa branca fina na cintura. Enquadramento frontal em meio-corpo, iluminação natural do horário local valorizando tecidos gastos, mãos e expressão calma.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-CAN-nobunaga-hazama",
+    "nome": "Nobunaga Hazama",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Homem magro de pele clara e postura relaxada, cabelos pretos compridos presos em coque alto desalinhado, barba rala curta, quimono escuro largo gasto e katana simples presa na faixa. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-CAN-phinks-magcub",
+    "nome": "Phinks Magcub",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Homem alto e musculoso de pele clara, cabelos loiros curtos penteados para trás, expressão carrancuda direta e agasalho esportivo escuro aberto sobre camisa clara simples de punhos firmes. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-CAN-uvogin",
+    "nome": "Uvogin",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Homem gigantesco e muito musculoso de pele bronzeada, cabelos escuros grossos arrepiados para cima, rosto angular de sorriso largo, vestes rústicas sem mangas com pele clara sobre os ombros largos. Plano de meio-corpo limpo, foco claro nos detalhes da vestimenta, olhar atento para frente e ambiente discreto ao fundo.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-CAN-shalnark",
+    "nome": "Shalnark",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Rapaz de estatura média e pele clara, cabelos loiros curtos bem repartidos com sorriso tranquilo, camisa clara simples sobre calças práticas escuras e pequeno dispositivo antigo preso à cintura. Enquadramento frontal em meio-corpo, iluminação natural do horário local valorizando tecidos gastos, mãos e expressão calma.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-CAN-pakunoda",
+    "nome": "Pakunoda",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Mulher alta e serena de pele clara, cabelos loiros lisos cortados na altura dos ombros, nariz fino marcado, casaco elegante escuro aberto com gola alta e olhar atento calmo. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-CAN-knuckle-bine",
+    "nome": "Knuckle Bine",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Homem forte e expressivo de pele bronzeada, cabelo escuro armado em topete comprido, casaco branco aberto sobre calças escuras largas e postura relaxada pronta para correr. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-CAN-shoot-mcmahon",
+    "nome": "Shoot McMahon",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Homem magro de pele clara e postura reservada, cabelos azul-escuros bagunçados caindo sobre um dos olhos, túnica clara de viagem com mangas largas e olhar atento sobressaltado. Plano de meio-corpo limpo, foco claro nos detalhes da vestimenta, olhar atento para frente e ambiente discreto ao fundo.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-CAN-morel-mackernasey",
+    "nome": "Morel Mackernasey",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Homem alto e largo de pele bronzeada, cabelos brancos compridos presos atrás, óculos escuros redondos pequenos, camisa aberta escura e grande cachimbo apoiado com naturalidade no ombro. Enquadramento frontal em meio-corpo, iluminação natural do horário local valorizando tecidos gastos, mãos e expressão calma.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-CAN-knov",
+    "nome": "Knov",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Homem alto e esguio de pele clara, cabelos escuros curtos bem alinhados, óculos finos retangulares, terno escuro impecável com gravata simples e postura sempre ereta. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-CAN-kite",
+    "nome": "Kite",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Homem muito alto e esguio de pele clara, cabelos brancos muito compridos soltos abaixo da cintura, boina cinza simples, camisa clara ajustada com faixa azul e olhos calmos firmes. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-CAN-meruem",
+    "nome": "Meruem",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Figura esguia e atlética de pele esverdeada clara com placas escuras rígidas no rosto e tórax, formato de coroa natural na cabeça, cauda firme curva atrás e postura imóvel soberana. Plano de meio-corpo limpo, foco claro nos detalhes da vestimenta, olhar atento para frente e ambiente discreto ao fundo.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-CAN-neferpitou",
+    "nome": "Neferpitou",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Figura ágil andrógina de pele muito clara, cabelos brancos cacheados curtos, orelhas felinas claras acima da testa, olhos grandes atentos e casaco escuro curto de mangas compridas. Enquadramento frontal em meio-corpo, iluminação natural do horário local valorizando tecidos gastos, mãos e expressão calma.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-CAN-shaiapouf",
+    "nome": "Shaiapouf",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Homem esbelto de pele clara, cabelos loiros ondulados na altura do queixo, antenas finas discretas, asas grandes claras parecidas com borboleta dobradas atrás e camisa social clara elegante. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-CAN-razor",
+    "nome": "Razor",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Homem muito alto e musculoso de pele bronzeada, cabelo escuro curto bem aparado, cicatriz fina no rosto, camisa clara justa com listra lateral escura e olhar calmo firme. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-ORG-01",
+    "nome": "Davi Pescador",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Homem robusto de pele queimada pelo sol, bigode castanho grosso, camisa de linho clara arregaçada e chapéu de palha gasto, segurando espeto de madeira diante de braseiro no trapiche. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-ORG-02",
+    "nome": "Vânia Feirante",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Mulher firme de pele parda, cabelos pretos enrolados em lenço vermelho, avental cinza com bolsos fundos e braços fortes, apoiada junto a bancada de balança de bronze e cestos. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-ORG-03",
+    "nome": "Jonas Lenhador",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Rapaz largo de pele clara, barba curta castanha, camisa xadrez gasta com mangas dobradas e machadinha presa ao cinto, parado sob árvores altas diante de pilha de lenha seca. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-ORG-04",
+    "nome": "Lúcia Boticária",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Senhora serena de pele clara sardenta, cabelos grisalhos presos em coque frouxo, vestido simples azul-acinzentado e bolsa de pano cheia de ervas diante de varanda coberta de vasos. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-ORG-05",
+    "nome": "Nilo Conferente",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Homem magro de pele oliva, óculos redondos simples, cabelo curto preto bem penteado e colete bege cheio de lápis, segurando prancheta de madeira diante de caixas empilhadas no cais. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-ORG-06",
+    "nome": "Renan Remador",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Jovem atlético de pele morena clara, cabelo crespo curto, camiseta branca desbotada e calça arregaçada, apoiando remo liso na beira de bote de madeira sobre mar calmo. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-ORG-07",
+    "nome": "Tânia Estalajadeira",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Mulher madura de pele clara rosada, cabelos castanhos curtos presos por grampos, blusa creme com avental escuro e chaveiro de latão diante de balcão simples de madeira. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-ORG-08",
+    "nome": "Beto Seleiro",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Homem idoso baixo de pele curtida, barba branca rala, avental marrom grosso sujo de cera e agulhão na mão, sentado diante de mesa cheia de couro cortado e fivelas. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-ORG-09",
+    "nome": "Íris Juíza",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Mulher esguia de pele retinta, tranças curtas bem presas, camisa clara alinhada com gravata escura fina e prancheta na mão, parada diante de grades claras de arena. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-ORG-10",
+    "nome": "Fabrício Promotor",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Homem de meia-idade de pele clara, bigode fino, paletó listrado claro aberto com lenço azul no bolso e chapéu leve apoiado no braço em entrada ensolarada. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-ORG-11",
+    "nome": "Sílvia Avaliadora",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Mulher elegante de pele clara, cabelos pretos em corte curto liso, óculos finos dourados e tailleur escuro impecável, examinando anel antigo sob luz suave de salão. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-ORG-12",
+    "nome": "César Guarda-Cofre",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Homem alto e largo de pele parda, cabeça raspada, cicatriz leve na sobrancelha, terno escuro reforçado e fone simples no ouvido diante de porta metálica fechada. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-ORG-13",
+    "nome": "Mila Catadora",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Jovem magra de pele bronzeada, cabelos castanhos curtos com lenço escuro na testa, jaqueta remendada e bolsa de lona suja diante de pilhas cinzentas de sucata. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-ORG-14",
+    "nome": "Guga Ferreiro",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Homem robusto de pele retinta, braços fortes sujos de fuligem, camiseta cinza rasgada na barra e avental pesado de couro diante de fogareiro improvisado. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-ORG-15",
+    "nome": "Kátia Guia",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Mulher ágil de pele clara, cabelos ruivo-escuros presos em rabo curto, capa bege gasta e caderno de mapas no cinto, parada perto de mourão coberto de sal branco. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-ORG-16",
+    "nome": "Heitor Lutador",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Rapaz atlético de pele morena, cabelos pretos bem curtos, faixas brancas nos punhos e regata escura úmida de suor diante de saco de areia no pátio. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-ORG-17",
+    "nome": "Noemi Secretária",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Mulher madura de pele clara, cabelos grisalhos em coque bem preso, óculos pequenos e blazer cinza sobre blusa branca diante de fileiras altas de pastas. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-ORG-18",
+    "nome": "Paulo Guardião",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Homem sereno de pele parda, cabelo preto liso preso atrás, túnica verde-oliva simples de algodão grosso e bolsa de panos de filtro junto a mata fechada. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-ORG-19",
+    "nome": "Lauro Engenheiro",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Homem esguio de pele clara, cabelo castanho ondulado curto, jaqueta azul cheia de ferramentas e giz branco no bolso diante de corredor de pedra rachada. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-ORG-20",
+    "nome": "Raquel Médica",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Mulher firme de pele morena clara, cabelos cacheados presos em lenço branco, jaleco curto claro sobre roupa prática e maleta pequena de primeiros socorros. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-ORG-21",
+    "nome": "Bruno Examinador",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Homem maduro de pele bronzeada, barba aparada escura, casaco cáqui simples de muitos bolsos e cronômetro pequeno no pulso junto a escada estreita de pedra. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-ORG-22",
+    "nome": "Cléo Jogadora",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Jovem esperta de pele clara, cabelos castanhos curtos com presilha verde, jaqueta leve bege e pequena bolsa de pano na cintura diante de praça verde aberta. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-ORG-23",
+    "nome": "Vítor Oficial",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Homem alto de pele clara, cabelos pretos bem cortados, uniforme azul-marinho com botões dourados simples e quepe reto sob o braço diante de doca polida. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-ORG-24",
+    "nome": "Dora Cozinheira",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Mulher robusta de pele retinta, lenço branco amarrado firme na cabeça, avental amplo limpo e colher grande de metal diante de caldeirão fumegante no navio. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-ORG-25",
+    "nome": "Mateus Botânico",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Rapaz esguio de pele oliva clara, óculos redondos, chapéu leve de tecido e bolsa com vidros claros, agachado junto a folhagens úmidas de mata verde. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-ORG-26",
+    "nome": "Ester Mordoma",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Mulher madura de pele clara, cabelos brancos puxados em coque liso, terno preto bem cortado com luvas brancas e mãos unidas à frente junto a muro escuro. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-ORG-27",
+    "nome": "Gustavo Guia",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Homem experiente de pele curtida pelo sal, barba grisalha fechada, capa impermeável escura com máscara de pano no pescoço e cantil grosso diante de neblina costeira. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-ORG-28",
+    "nome": "Tereza Cartógrafa",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Mulher serena de pele parda, cabelos pretos em trança presa ao ombro, jaqueta marrom com bolsos fundos e tubo metálico de mapas sob céu encoberto. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-ORG-29",
+    "nome": "Diego Vigia",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Homem magro de pele clara, olhos atentos estreitos, gorro escuro de lã, casaco impermeável verde-musgo e lanterna apagada presa ao cinto sob névoa densa. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-ORG-30",
+    "nome": "Alana Mensageira",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Jovem atlética de pele retinta, tranças finas presas em elástico amarelo, jaqueta azul curta e bolsa de couro cruzada no peito em cais ventoso. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
+    "arquivo": null
+  }
+]

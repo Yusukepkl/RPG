@@ -300,3 +300,537 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 - "Não me interessa quem está caçando você lá fora. Aqui dentro todo mundo dorme quieto."
 **Papel:** Estalajadeira de cais neutro; quer manter a estalagem inteira.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":47,"id":"PESSOA-MARLI-GUEDES","name":"Marli Guedes","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Guildas de Caçadores (Hunter x Hunter)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"estalajadeira de cais neutro","entity":null,"body":null,"bodyNote":"","affinityId":"nen","akumaType":null,"stage":1,"rank":"A","gift":"sente na nuca quando alguém quer o mal dela","regionBase":"Novo Mundo","locId":"LOC-010","place":"Bastilha de Escória","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":45,"ageGroup":"adulto","common":true,"tags":["civil","Novo Mundo"]} -->
+
+## CAC-CAN-illumi-zoldyck — Illumi Zoldyck
+`mar: Novo Mundo · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: SS · papel: canônico · ilha: Monte Kukuroo (Portões de Teste) · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Monte Kukuroo (Portões de Teste)
+**Facção:** Casa Zoldyck
+**Via e sistema:** Manipulação de Agulhas e Fumaça (nen)
+**Voz:** Voz plana e quase mecânica que fala de risco mortal como quem comenta rotina de compras.
+**Gesto:** Ajeita o cabelo liso atrás da orelha enquanto gira uma agulha metálica fina entre os dedos.
+**Objetivo:** Cumprir contratos da família mantendo o irmão mais novo sob controle rígido.
+**Laços:** Killua Zoldyck (irmão mais novo), Hisoka Morow (aliado instável).
+**Aparência:** Homem alto e esguio de pele muito clara, cabelos pretos longos e lisos até a cintura, olhos escuros vazios e roupa justa escura com botões dourados redondos e pequenas agulhas no peito.
+**Fonte:** hunterxhunter.fandom.com/wiki/Illumi_Zoldyck
+
+## CAC-CAN-zeno-zoldyck — Zeno Zoldyck
+`mar: Novo Mundo · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: SSS · papel: canônico · ilha: Monte Kukuroo (Portões de Teste) · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Monte Kukuroo (Portões de Teste)
+**Facção:** Casa Zoldyck
+**Via e sistema:** Emissão de Longo Alcance / Transmutação de Forma e Fio (nen)
+**Voz:** Tom calmo, econômico e bem-humorado de artesão velho que separa trabalho de ódio pessoal.
+**Gesto:** Cruza as mãos nas mangas largas balançando de leve a barba branca fina.
+**Objetivo:** Preservar a reputação limpa da casa sem desperdiçar esforço fora de contrato.
+**Laços:** Silva Zoldyck (filho), Isaac Netero (velho conhecido).
+**Aparência:** Senhor baixo e ágil de pele clara, cabeça branca raspada no alto com cabelos ralos compridos atrás, bigode branco caído fino, olhos estreitos vivos e quimono simples de gola alta bordado discretamente.
+**Fonte:** hunterxhunter.fandom.com/wiki/Zeno_Zoldyck
+
+## CAC-CAN-kalluto-zoldyck — Kalluto Zoldyck
+`mar: Novo Mundo · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: A · papel: canônico · ilha: Monte Kukuroo (Portões de Teste) · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Monte Kukuroo (Portões de Teste)
+**Facção:** Casa Zoldyck
+**Via e sistema:** Manipulação de Agulhas e Fumaça (nen)
+**Voz:** Fala educada e contida escondendo teimosia silenciosa para superar o próprio posto na família.
+**Gesto:** Desliza um pequeno leque de papel dobrado perto do queixo ao ouvir estranhos.
+**Objetivo:** Encontrar força própria bastante para trazer o irmão de volta para casa.
+**Laços:** Illumi e Killua (irmãos), Trupe Fantasma.
+**Aparência:** Jovem de pele muito clara e postura formal, cabelos pretos lisos curtos com franja reta, olhos escuros atentos e quimono escuro decorado com motivos leves segurando pequeno leque claro dobrável.
+**Fonte:** hunterxhunter.fandom.com/wiki/Kalluto_Zoldyck
+
+## CAC-CAN-machi-komacine — Machi Komacine
+`mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: S · papel: canônico · ilha: Cidade Meteoro (Ilha de Sucata) · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Cidade Meteoro (Ilha de Sucata)
+**Facção:** Trupe Fantasma (Aranha)
+**Via e sistema:** Transmutação de Forma e Fio (nen)
+**Voz:** Poucas palavras diretas e confiantes; nunca gasta fôlego com ameaça vazia.
+**Gesto:** Puxa um fio fino quase invisível do dedo enquanto observa o acabamento da costura.
+**Objetivo:** Manter os companheiros vivos e intactos mesmo em meio às guerras de leilão.
+**Laços:** Chrollo Lucilfer (líder respeitado), Hisoka Morow.
+**Aparência:** Mulher ágil de pele clara e feições firmes, cabelos rosados presos em rabo alto com mechas frontais, olhos claros frios, blusa escura justa de mangas compridas e faixa branca fina na cintura.
+**Fonte:** hunterxhunter.fandom.com/wiki/Machi_Komacine
+
+## CAC-CAN-nobunaga-hazama — Nobunaga Hazama
+`mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: S · papel: canônico · ilha: Cidade Meteoro (Ilha de Sucata) · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Cidade Meteoro (Ilha de Sucata)
+**Facção:** Trupe Fantasma (Aranha)
+**Via e sistema:** Reforço e Punho Puro (nen)
+**Voz:** Sotaque rústico franco de espadachim que valoriza companheirismo acima de cálculo frio.
+**Gesto:** Descansa o polegar sobre a guarda gasta da katana antes de avançar um passo.
+**Objetivo:** Honrar os parceiros perdidos sem deixar ninguém desrespeitar a memória do grupo.
+**Laços:** Uvogin (melhor amigo antigo), Chrollo Lucilfer.
+**Aparência:** Homem magro de pele clara e postura relaxada, cabelos pretos compridos presos em coque alto desalinhado, barba rala curta, quimono escuro largo gasto e katana simples presa na faixa.
+**Fonte:** hunterxhunter.fandom.com/wiki/Nobunaga_Hazama
+
+## CAC-CAN-phinks-magcub — Phinks Magcub
+`mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: S · papel: canônico · ilha: Cidade Meteoro (Ilha de Sucata) · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Cidade Meteoro (Ilha de Sucata)
+**Facção:** Trupe Fantasma (Aranha)
+**Via e sistema:** Reforço e Punho Puro (nen)
+**Voz:** Voz áspera e impaciente mas pratica humor seco entre aliados de longa data.
+**Gesto:** Gira lentamente o ombro direito aquecendo o braço antes da conversa endurecer.
+**Objetivo:** Garantir o respeito às ruas de onde saiu enfrentando qualquer rival de frente.
+**Laços:** Feitan Portor (parceiro constante), Chrollo Lucilfer.
+**Aparência:** Homem alto e musculoso de pele clara, cabelos loiros curtos penteados para trás, expressão carrancuda direta e agasalho esportivo escuro aberto sobre camisa clara simples de punhos firmes.
+**Fonte:** hunterxhunter.fandom.com/wiki/Phinks_Magcub
+
+## CAC-CAN-uvogin — Uvogin
+`mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: SS · papel: canônico · ilha: Cidade Meteoro (Ilha de Sucata) · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Cidade Meteoro (Ilha de Sucata)
+**Facção:** Trupe Fantasma (Aranha)
+**Via e sistema:** Reforço e Punho Puro (nen)
+**Voz:** Gargalhada estrondosa e franqueza brutal de quem resolve qualquer dúvida com o punho aberto.
+**Gesto:** Bate um punho fechado contra a palma larga fazendo o ar tremer leve.
+**Objetivo:** Medir força contra inimigos de peso sem fugir de luta aberta.
+**Laços:** Nobunaga Hazama (amigo leal).
+**Aparência:** Homem gigantesco e muito musculoso de pele bronzeada, cabelos escuros grossos arrepiados para cima, rosto angular de sorriso largo, vestes rústicas sem mangas com pele clara sobre os ombros largos.
+**Fonte:** hunterxhunter.fandom.com/wiki/Uvogin
+
+## CAC-CAN-shalnark — Shalnark
+`mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: A · papel: canônico · ilha: Cidade Meteoro (Ilha de Sucata) · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Cidade Meteoro (Ilha de Sucata)
+**Facção:** Trupe Fantasma (Aranha)
+**Via e sistema:** Manipulação de Agulhas e Fumaça (nen)
+**Voz:** Tom educado e sorridente que trata intrigas complexas como quebra-cabeça divertido.
+**Gesto:** Confere rapidamente uma pequena agenda de bolso enquanto sorri sem tensão.
+**Objetivo:** Manter os planos do bando funcionando redondos sem falhas bobas de informação.
+**Laços:** Chrollo Lucilfer, Uvogin e Phinks.
+**Aparência:** Rapaz de estatura média e pele clara, cabelos loiros curtos bem repartidos com sorriso tranquilo, camisa clara simples sobre calças práticas escuras e pequeno dispositivo antigo preso à cintura.
+**Fonte:** hunterxhunter.fandom.com/wiki/Shalnark
+
+## CAC-CAN-pakunoda — Pakunoda
+`mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: A · papel: canônico · ilha: Yorknew (Porto dos Leilões) · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Yorknew (Porto dos Leilões)
+**Facção:** Trupe Fantasma (Aranha)
+**Via e sistema:** Especialização de Contrato Único (nen)
+**Voz:** Voz madura e reservada que pesa consequências antes de abrir qualquer segredo.
+**Gesto:** Apoia os dedos finos de leve junto à lapela do casaco observando olhares nervosos.
+**Objetivo:** Proteger a união do grupo mesmo quando o custo pessoal se torna extremo.
+**Laços:** Chrollo Lucilfer (lealdade absoluta).
+**Aparência:** Mulher alta e serena de pele clara, cabelos loiros lisos cortados na altura dos ombros, nariz fino marcado, casaco elegante escuro aberto com gola alta e olhar atento calmo.
+**Fonte:** hunterxhunter.fandom.com/wiki/Pakunoda
+
+## CAC-CAN-knuckle-bine — Knuckle Bine
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: S · papel: canônico · ilha: Arquipélago NGL (Costa Verde) · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Arquipélago NGL (Costa Verde)
+**Facção:** Patrulha Verde de NGL
+**Via e sistema:** Emissão de Longo Alcance (nen)
+**Voz:** Bravata calorosa misturada a coração mole que não resiste a bicho machucado.
+**Gesto:** Coça o topete alto resmungando antes de estender a mão franca ao interlocutor.
+**Objetivo:** Honrar os mestres protegendo vidas inocentes em vez de só contar vitórias.
+**Laços:** Morel Mackernasey (mestre), Shoot McMahon (amigo).
+**Aparência:** Homem forte e expressivo de pele bronzeada, cabelo escuro armado em topete comprido, casaco branco aberto sobre calças escuras largas e postura relaxada pronta para correr.
+**Fonte:** hunterxhunter.fandom.com/wiki/Knuckle_Bine
+
+## CAC-CAN-shoot-mcmahon — Shoot McMahon
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: S · papel: canônico · ilha: Arquipélago NGL (Costa Verde) · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Arquipélago NGL (Costa Verde)
+**Facção:** Patrulha Verde de NGL
+**Via e sistema:** Manipulação de Agulhas e Fumaça (nen)
+**Voz:** Fala hesitante e cuidadosa que se transforma em coragem firme quando amigos dependem dele.
+**Gesto:** Cobre metade do rosto com a mão direita enquanto tenta respirar devagar.
+**Objetivo:** Superar o medo próprio mantendo cada promessa feita em batalha.
+**Laços:** Knuckle Bine (parceiro fiel), Morel Mackernasey.
+**Aparência:** Homem magro de pele clara e postura reservada, cabelos azul-escuros bagunçados caindo sobre um dos olhos, túnica clara de viagem com mangas largas e olhar atento sobressaltado.
+**Fonte:** hunterxhunter.fandom.com/wiki/Shoot_McMahon
+
+## CAC-CAN-morel-mackernasey — Morel Mackernasey
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: SS · papel: canônico · ilha: Arquipélago NGL (Costa Verde) · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Arquipélago NGL (Costa Verde)
+**Facção:** Patrulha Verde de NGL
+**Via e sistema:** Manipulação de Agulhas e Fumaça (nen)
+**Voz:** Voz rouca segura de lobo do mar que cobra cabeça fria mesmo em desvantagem feia.
+**Gesto:** Segura o cachimbo longo apoiado no ombro soltando anel fino de fumaça clara.
+**Objetivo:** Encerrar crises costeiras salvando o maior número possível de jovens.
+**Laços:** Knuckle e Shoot (pupilos), Knov (parceiro).
+**Aparência:** Homem alto e largo de pele bronzeada, cabelos brancos compridos presos atrás, óculos escuros redondos pequenos, camisa aberta escura e grande cachimbo apoiado com naturalidade no ombro.
+**Fonte:** hunterxhunter.fandom.com/wiki/Morel_Mackernasey
+
+## CAC-CAN-knov — Knov
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: S · papel: canônico · ilha: Sede da Associação dos Caçadores · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Sede da Associação dos Caçadores
+**Facção:** Associação dos Caçadores
+**Via e sistema:** Emissão de Longo Alcance / Conjuração de Regras e Itens (nen)
+**Voz:** Tom polido e metódico que organiza fugas e mapas com precisão severa.
+**Gesto:** Limpa cuidadosamente os óculos retangulares antes de revisar o plano.
+**Objetivo:** Apoiar missões de alto risco evitando quedas desnecessárias de novatos.
+**Laços:** Morel Mackernasey (aliado antigo).
+**Aparência:** Homem alto e esguio de pele clara, cabelos escuros curtos bem alinhados, óculos finos retangulares, terno escuro impecável com gravata simples e postura sempre ereta.
+**Fonte:** hunterxhunter.fandom.com/wiki/Knov
+
+## CAC-CAN-kite — Kite
+`mar: East Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: SS · papel: canônico · ilha: Porto da Ilha da Baleia · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Porto da Ilha da Baleia
+**Facção:** Associação dos Caçadores
+**Via e sistema:** Conjuração de Regras e Itens (nen)
+**Voz:** Fala serena e dura de veterano que respeita toda criatura antes de erguer arma.
+**Gesto:** Ajeita a aba da boina clara enquanto examina marcas antigas na terra úmida.
+**Objetivo:** Concluir expedições difíceis cuidando da natureza e dos jovens aprendizes.
+**Laços:** Ging Freecss (mentor), Gon Freecss (afilhado).
+**Aparência:** Homem muito alto e esguio de pele clara, cabelos brancos muito compridos soltos abaixo da cintura, boina cinza simples, camisa clara ajustada com faixa azul e olhos calmos firmes.
+**Fonte:** hunterxhunter.fandom.com/wiki/Kite
+
+## CAC-CAN-meruem — Meruem
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: SSS · papel: canônico · ilha: Palácio Abandonado das Formigas · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Palácio Abandonado das Formigas
+**Facção:** Sem bando
+**Via e sistema:** Especialização de Contrato Único (nen)
+**Voz:** Cadência soberana e reflexiva que passa de crueldade fria a respeito atento pela mente alheia.
+**Gesto:** Mantém as mãos cruzadas atrás das costas enquanto calcula jogadas futuras.
+**Objetivo:** Entender o verdadeiro valor da força e do destino em meio às contradições do mundo.
+**Laços:** Neferpitou e Shaiapouf (guardas reais).
+**Aparência:** Figura esguia e atlética de pele esverdeada clara com placas escuras rígidas no rosto e tórax, formato de coroa natural na cabeça, cauda firme curva atrás e postura imóvel soberana.
+**Fonte:** hunterxhunter.fandom.com/wiki/Meruem
+
+## CAC-CAN-neferpitou — Neferpitou
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: SSS · papel: canônico · ilha: Palácio Abandonado das Formigas · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Palácio Abandonado das Formigas
+**Facção:** Sem bando
+**Via e sistema:** Especialização de Contrato Único (nen)
+**Voz:** Voz leve e curiosa que salta de alegria infantil para alerta mortal num segundo.
+**Gesto:** Inclina a cabeça com sorriso atento mexendo de leve as mãos abertas.
+**Objetivo:** Proteger com lealdade absoluta a paz dentro do palácio verde.
+**Laços:** Meruem, Shaiapouf.
+**Aparência:** Figura ágil andrógina de pele muito clara, cabelos brancos cacheados curtos, orelhas felinas claras acima da testa, olhos grandes atentos e casaco escuro curto de mangas compridas.
+**Fonte:** hunterxhunter.fandom.com/wiki/Neferpitou
+
+## CAC-CAN-shaiapouf — Shaiapouf
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: SS · papel: canônico · ilha: Palácio Abandonado das Formigas · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Palácio Abandonado das Formigas
+**Facção:** Sem bando
+**Via e sistema:** Manipulação de Agulhas e Fumaça (nen)
+**Voz:** Voz dramática e cheia de cortesia exaltada sempre medindo o humor do rei.
+**Gesto:** Pousa uma mão no peito curvando levemente os ombros sob suas asas claras.
+**Objetivo:** Preservar o ideal que imaginou para o soberano acima de qualquer mudança.
+**Laços:** Meruem e Neferpitou.
+**Aparência:** Homem esbelto de pele clara, cabelos loiros ondulados na altura do queixo, antenas finas discretas, asas grandes claras parecidas com borboleta dobradas atrás e camisa social clara elegante.
+**Fonte:** hunterxhunter.fandom.com/wiki/Shaiapouf
+
+## CAC-CAN-razor — Razor
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: SS · papel: canônico · ilha: Ilha da Ganância (Anel das Cartas) · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Ilha da Ganância (Anel das Cartas)
+**Facção:** Associação dos Caçadores
+**Via e sistema:** Emissão de Longo Alcance (nen)
+**Voz:** Voz direta e respeitosa de juiz que cobra esforço total mas nunca trapaceia.
+**Gesto:** Estala os ombros largos firmando os pés no chão antes de segurar a bola.
+**Objetivo:** Testar com justiça quem tem fibra para cruzar o anel das cartas.
+**Laços:** Ging Freecss (amigo que lhe deu nova chance).
+**Aparência:** Homem muito alto e musculoso de pele bronzeada, cabelo escuro curto bem aparado, cicatriz fina no rosto, camisa clara justa com listra lateral escura e olhar calmo firme.
+**Fonte:** hunterxhunter.fandom.com/wiki/Razor
+
+## CAC-ORG-01 — Davi Pescador
+`mar: East Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: E · papel: original · ilha: Porto da Ilha da Baleia · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Porto da Ilha da Baleia
+**Facção:** Sem bando
+**Via e sistema:** Nenhuma (civil) (nen)
+**Voz:** Grelha peixe fresco na folha e adora ouvir histórias dos barcos recém-chegados.
+**Aparência:** Homem robusto de pele queimada pelo sol, bigode castanho grosso, camisa de linho clara arregaçada e chapéu de palha gasto, segurando espeto de madeira diante de braseiro no trapiche.
+**Fonte:** adaptacao/guildas-de-cacadores
+
+## CAC-ORG-02 — Vânia Feirante
+`mar: East Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: D · papel: original · ilha: Ilha da Balança Torta · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Ilha da Balança Torta
+**Facção:** Sem bando
+**Via e sistema:** Nenhuma (civil) (nen)
+**Voz:** Conhece cada grama do peixe vendido e não aceita peso falso no cais.
+**Aparência:** Mulher firme de pele parda, cabelos pretos enrolados em lenço vermelho, avental cinza com bolsos fundos e braços fortes, apoiada junto a bancada de balança de bronze e cestos.
+**Fonte:** adaptacao/guildas-de-cacadores
+
+## CAC-ORG-03 — Jonas Lenhador
+`mar: East Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: D · papel: original · ilha: Porto da Ilha da Baleia · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Porto da Ilha da Baleia
+**Facção:** Sem bando
+**Via e sistema:** Nenhuma (civil) (nen)
+**Voz:** Corta galhos caídos após tempestades mantendo as trilhas da mata abertas.
+**Aparência:** Rapaz largo de pele clara, barba curta castanha, camisa xadrez gasta com mangas dobradas e machadinha presa ao cinto, parado sob árvores altas diante de pilha de lenha seca.
+**Fonte:** adaptacao/guildas-de-cacadores
+
+## CAC-ORG-04 — Lúcia Boticária
+`mar: East Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: D · papel: original · ilha: Porto da Ilha da Baleia · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Porto da Ilha da Baleia
+**Facção:** Sem bando
+**Via e sistema:** Nenhuma (civil) (nen)
+**Voz:** Acalma arranhões e picadas de inseto com chá amargo de folha fresca.
+**Aparência:** Senhora serena de pele clara sardenta, cabelos grisalhos presos em coque frouxo, vestido simples azul-acinzentado e bolsa de pano cheia de ervas diante de varanda coberta de vasos.
+**Fonte:** adaptacao/guildas-de-cacadores
+
+## CAC-ORG-05 — Nilo Conferente
+`mar: East Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: C · papel: original · ilha: Ilha da Balança Torta · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Ilha da Balança Torta
+**Facção:** Associação dos Caçadores
+**Via e sistema:** Nenhuma (civil) (nen)
+**Voz:** Anota caixas de carga sem piscar e sabe quem rouba peso no porto.
+**Aparência:** Homem magro de pele oliva, óculos redondos simples, cabelo curto preto bem penteado e colete bege cheio de lápis, segurando prancheta de madeira diante de caixas empilhadas no cais.
+**Fonte:** adaptacao/guildas-de-cacadores
+
+## CAC-ORG-06 — Renan Remador
+`mar: East Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: D · papel: original · ilha: Ilha da Balança Torta · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Ilha da Balança Torta
+**Facção:** Chalupa dos Examinadores
+**Via e sistema:** Nenhuma (civil) (nen)
+**Voz:** Conduz candidatos assustados até a primeira ilha rindo das piadas do cais.
+**Aparência:** Jovem atlético de pele morena clara, cabelo crespo curto, camiseta branca desbotada e calça arregaçada, apoiando remo liso na beira de bote de madeira sobre mar calmo.
+**Fonte:** adaptacao/guildas-de-cacadores
+
+## CAC-ORG-07 — Tânia Estalajadeira
+`mar: East Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: E · papel: original · ilha: Porto da Ilha da Baleia · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Porto da Ilha da Baleia
+**Facção:** Sem bando
+**Via e sistema:** Nenhuma (civil) (nen)
+**Voz:** Guarda cartas velhas de viajantes esperando o dia em que os jovens voltem.
+**Aparência:** Mulher madura de pele clara rosada, cabelos castanhos curtos presos por grampos, blusa creme com avental escuro e chaveiro de latão diante de balcão simples de madeira.
+**Fonte:** adaptacao/guildas-de-cacadores
+
+## CAC-ORG-08 — Beto Seleiro
+`mar: East Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: D · papel: original · ilha: Ilha da Balança Torta · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Ilha da Balança Torta
+**Facção:** Sem bando
+**Via e sistema:** Nenhuma (civil) (nen)
+**Voz:** Costura mochilas impermeáveis grossas capazes de atravessar qualquer chuva forte.
+**Aparência:** Homem idoso baixo de pele curtida, barba branca rala, avental marrom grosso sujo de cera e agulhão na mão, sentado diante de mesa cheia de couro cortado e fivelas.
+**Fonte:** adaptacao/guildas-de-cacadores
+
+## CAC-ORG-09 — Íris Juíza
+`mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: B · papel: original · ilha: Torre Celestial (Cais das Lutas) · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Torre Celestial (Cais das Lutas)
+**Facção:** Sem bando
+**Via e sistema:** Nenhuma (civil) (nen)
+**Voz:** Conta pontos firme no meio da torcida sem se intimidar com lutador famoso.
+**Aparência:** Mulher esguia de pele retinta, tranças curtas bem presas, camisa clara alinhada com gravata escura fina e prancheta na mão, parada diante de grades claras de arena.
+**Fonte:** adaptacao/guildas-de-cacadores
+
+## CAC-ORG-10 — Fabrício Promotor
+`mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: C · papel: original · ilha: Ilha da Arena Branca · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Ilha da Arena Branca
+**Facção:** Sem bando
+**Via e sistema:** Nenhuma (civil) (nen)
+**Voz:** Vende entradas e conhece cada aposta do cais antes mesmo do sino tocar.
+**Aparência:** Homem de meia-idade de pele clara, bigode fino, paletó listrado claro aberto com lenço azul no bolso e chapéu leve apoiado no braço em entrada ensolarada.
+**Fonte:** adaptacao/guildas-de-cacadores
+
+## CAC-ORG-11 — Sílvia Avaliadora
+`mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: A · papel: original · ilha: Yorknew (Porto dos Leilões) · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Yorknew (Porto dos Leilões)
+**Facção:** Famílias Mercantis de Yorknew
+**Via e sistema:** Reforço e Punho Puro (nen)
+**Voz:** Distingue réplica de peça antiga num olhar seco sob lupa clara.
+**Aparência:** Mulher elegante de pele clara, cabelos pretos em corte curto liso, óculos finos dourados e tailleur escuro impecável, examinando anel antigo sob luz suave de salão.
+**Fonte:** adaptacao/guildas-de-cacadores
+
+## CAC-ORG-12 — César Guarda-Cofre
+`mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: A · papel: original · ilha: Yorknew (Porto dos Leilões) · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Yorknew (Porto dos Leilões)
+**Facção:** Frota do Leilão de Yorknew
+**Via e sistema:** Reforço e Punho Puro (nen)
+**Voz:** Vigia as portas pesadas do porão sem conversar nem com o próprio primo.
+**Aparência:** Homem alto e largo de pele parda, cabeça raspada, cicatriz leve na sobrancelha, terno escuro reforçado e fone simples no ouvido diante de porta metálica fechada.
+**Fonte:** adaptacao/guildas-de-cacadores
+
+## CAC-ORG-13 — Mila Catadora
+`mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: B · papel: original · ilha: Cidade Meteoro (Ilha de Sucata) · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Cidade Meteoro (Ilha de Sucata)
+**Facção:** Sem bando
+**Via e sistema:** Transmutação de Forma e Fio (nen)
+**Voz:** Acha engrenagem boa no meio da montanha de ferro e troca por pão quente.
+**Aparência:** Jovem magra de pele bronzeada, cabelos castanhos curtos com lenço escuro na testa, jaqueta remendada e bolsa de lona suja diante de pilhas cinzentas de sucata.
+**Fonte:** adaptacao/guildas-de-cacadores
+
+## CAC-ORG-14 — Guga Ferreiro
+`mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: B · papel: original · ilha: Cidade Meteoro (Ilha de Sucata) · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Cidade Meteoro (Ilha de Sucata)
+**Facção:** Sem bando
+**Via e sistema:** Nenhuma (civil) (nen)
+**Voz:** Derrete restos de corrente velha fazendo facas fortes para os vizinhos do beco.
+**Aparência:** Homem robusto de pele retinta, braços fortes sujos de fuligem, camiseta cinza rasgada na barra e avental pesado de couro diante de fogareiro improvisado.
+**Fonte:** adaptacao/guildas-de-cacadores
+
+## CAC-ORG-15 — Kátia Guia
+`mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: C · papel: original · ilha: Porto da Cruz de Sal · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Porto da Cruz de Sal
+**Facção:** Sem bando
+**Via e sistema:** Nenhuma (civil) (nen)
+**Voz:** Mostra atalhos seguros entre as docas evitando becos fechados e patrulhas duras.
+**Aparência:** Mulher ágil de pele clara, cabelos ruivo-escuros presos em rabo curto, capa bege gasta e caderno de mapas no cinto, parada perto de mourão coberto de sal branco.
+**Fonte:** adaptacao/guildas-de-cacadores
+
+## CAC-ORG-16 — Heitor Lutador
+`mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: B · papel: original · ilha: Ilha da Arena Branca · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Ilha da Arena Branca
+**Facção:** Sem bando
+**Via e sistema:** Reforço e Punho Puro (nen)
+**Voz:** Treina soco leve todo dia esperando juntar coragem para desafiar o andar alto.
+**Aparência:** Rapaz atlético de pele morena, cabelos pretos bem curtos, faixas brancas nos punhos e regata escura úmida de suor diante de saco de areia no pátio.
+**Fonte:** adaptacao/guildas-de-cacadores
+
+## CAC-ORG-17 — Noemi Secretária
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: B · papel: original · ilha: Sede da Associação dos Caçadores · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Sede da Associação dos Caçadores
+**Facção:** Associação dos Caçadores
+**Via e sistema:** Nenhuma (civil) (nen)
+**Voz:** Arquiva contratos pesados sem errar data nem deixar documento cair em mão errada.
+**Aparência:** Mulher madura de pele clara, cabelos grisalhos em coque bem preso, óculos pequenos e blazer cinza sobre blusa branca diante de fileiras altas de pastas.
+**Fonte:** adaptacao/guildas-de-cacadores
+
+## CAC-ORG-18 — Paulo Guardião
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: A · papel: original · ilha: Arquipélago NGL (Costa Verde) · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Arquipélago NGL (Costa Verde)
+**Facção:** Patrulha Verde de NGL
+**Via e sistema:** Emissão de Longo Alcance (nen)
+**Voz:** Vigia as trilhas sem barulho e distribui máscaras limpas aos visitantes sérios.
+**Aparência:** Homem sereno de pele parda, cabelo preto liso preso atrás, túnica verde-oliva simples de algodão grosso e bolsa de panos de filtro junto a mata fechada.
+**Fonte:** adaptacao/guildas-de-cacadores
+
+## CAC-ORG-19 — Lauro Engenheiro
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: A · papel: original · ilha: Palácio Abandonado das Formigas · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Palácio Abandonado das Formigas
+**Facção:** Associação dos Caçadores
+**Via e sistema:** Conjuração de Regras e Itens (nen)
+**Voz:** Testa rachaduras em paredes antigas batendo cabo de madeira com cuidado.
+**Aparência:** Homem esguio de pele clara, cabelo castanho ondulado curto, jaqueta azul cheia de ferramentas e giz branco no bolso diante de corredor de pedra rachada.
+**Fonte:** adaptacao/guildas-de-cacadores
+
+## CAC-ORG-20 — Raquel Médica
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: A · papel: original · ilha: Sede da Associação dos Caçadores · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Sede da Associação dos Caçadores
+**Facção:** Escuna dos Zodíacos
+**Via e sistema:** Emissão de Longo Alcance (nen)
+**Voz:** Acompanha exames difíceis cuidando de novatos que abusam do próprio limite.
+**Aparência:** Mulher firme de pele morena clara, cabelos cacheados presos em lenço branco, jaleco curto claro sobre roupa prática e maleta pequena de primeiros socorros.
+**Fonte:** adaptacao/guildas-de-cacadores
+
+## CAC-ORG-21 — Bruno Examinador
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: S · papel: original · ilha: Torre do Truque e das Correntes · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Torre do Truque e das Correntes
+**Facção:** Associação dos Caçadores
+**Via e sistema:** Reforço e Punho Puro (nen)
+**Voz:** Fala pouco durante as provas mas nota na hora quem trapaceia por vaidade.
+**Aparência:** Homem maduro de pele bronzeada, barba aparada escura, casaco cáqui simples de muitos bolsos e cronômetro pequeno no pulso junto a escada estreita de pedra.
+**Fonte:** adaptacao/guildas-de-cacadores
+
+## CAC-ORG-22 — Cléo Jogadora
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: A · papel: original · ilha: Ilha da Ganância (Anel das Cartas) · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Ilha da Ganância (Anel das Cartas)
+**Facção:** Sem bando
+**Via e sistema:** Conjuração de Regras e Itens (nen)
+**Voz:** Troca cartas simples em boa fé e evita duelo tolo fora das regras.
+**Aparência:** Jovem esperta de pele clara, cabelos castanhos curtos com presilha verde, jaqueta leve bege e pequena bolsa de pano na cintura diante de praça verde aberta.
+**Fonte:** adaptacao/guildas-de-cacadores
+
+## CAC-ORG-23 — Vítor Oficial
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: A · papel: original · ilha: Porto Imperial de Kakin · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Porto Imperial de Kakin
+**Facção:** Exército Imperial de Kakin
+**Via e sistema:** Reforço e Punho Puro (nen)
+**Voz:** Cumpre escala dura no convés sem tomar partido nas brigas dos príncipes.
+**Aparência:** Homem alto de pele clara, cabelos pretos bem cortados, uniforme azul-marinho com botões dourados simples e quepe reto sob o braço diante de doca polida.
+**Fonte:** adaptacao/guildas-de-cacadores
+
+## CAC-ORG-24 — Dora Cozinheira
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: D · papel: original · ilha: Porto Imperial de Kakin · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Porto Imperial de Kakin
+**Facção:** Frota Baleia Negra
+**Via e sistema:** Nenhuma (civil) (nen)
+**Voz:** Alimenta centenas de tripulantes em cozinha apertada mantendo bom humor firme.
+**Aparência:** Mulher robusta de pele retinta, lenço branco amarrado firme na cabeça, avental amplo limpo e colher grande de metal diante de caldeirão fumegante no navio.
+**Fonte:** adaptacao/guildas-de-cacadores
+
+## CAC-ORG-25 — Mateus Botânico
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: A · papel: original · ilha: Arquipélago NGL (Costa Verde) · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Arquipélago NGL (Costa Verde)
+**Facção:** Associação dos Caçadores
+**Via e sistema:** Especialização de Contrato Único (nen)
+**Voz:** Coleta folhas de antídoto com pinça cuidando para não matar a raiz da planta.
+**Aparência:** Rapaz esguio de pele oliva clara, óculos redondos, chapéu leve de tecido e bolsa com vidros claros, agachado junto a folhagens úmidas de mata verde.
+**Fonte:** adaptacao/guildas-de-cacadores
+
+## CAC-ORG-26 — Ester Mordoma
+`mar: Novo Mundo · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: S · papel: original · ilha: Monte Kukuroo (Portões de Teste) · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Monte Kukuroo (Portões de Teste)
+**Facção:** Casa Zoldyck
+**Via e sistema:** Manipulação de Agulhas e Fumaça (nen)
+**Voz:** Recebe visitas diante do portão com cortesia gélida e postura impecável.
+**Aparência:** Mulher madura de pele clara, cabelos brancos puxados em coque liso, terno preto bem cortado com luvas brancas e mãos unidas à frente junto a muro escuro.
+**Fonte:** adaptacao/guildas-de-cacadores
+
+## CAC-ORG-27 — Gustavo Guia
+`mar: Novo Mundo · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: SS · papel: original · ilha: Litoral do Continente Proibido · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Litoral do Continente Proibido
+**Facção:** Associação dos Caçadores
+**Via e sistema:** Emissão de Longo Alcance (nen)
+**Voz:** Fareja pólen estranho no ar e manda todo mundo recuar sem discutir.
+**Aparência:** Homem experiente de pele curtida pelo sal, barba grisalha fechada, capa impermeável escura com máscara de pano no pescoço e cantil grosso diante de neblina costeira.
+**Fonte:** adaptacao/guildas-de-cacadores
+
+## CAC-ORG-28 — Tereza Cartógrafa
+`mar: Novo Mundo · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: S · papel: original · ilha: Litoral do Continente Proibido · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Litoral do Continente Proibido
+**Facção:** Sem bando
+**Via e sistema:** Conjuração de Regras e Itens (nen)
+**Voz:** Registra recifes perigosos em cadernos duplos para nenhum mapa se perder.
+**Aparência:** Mulher serena de pele parda, cabelos pretos em trança presa ao ombro, jaqueta marrom com bolsos fundos e tubo metálico de mapas sob céu encoberto.
+**Fonte:** adaptacao/guildas-de-cacadores
+
+## CAC-ORG-29 — Diego Vigia
+`mar: Novo Mundo · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: S · papel: original · ilha: Ninho da Calamidade da Bruma · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Ninho da Calamidade da Bruma
+**Facção:** Associação dos Caçadores
+**Via e sistema:** Transmutação de Forma e Fio (nen)
+**Voz:** Bate de leve na madeira ouvindo eco diferente antes de liberar avanço.
+**Aparência:** Homem magro de pele clara, olhos atentos estreitos, gorro escuro de lã, casaco impermeável verde-musgo e lanterna apagada presa ao cinto sob névoa densa.
+**Fonte:** adaptacao/guildas-de-cacadores
+
+## CAC-ORG-30 — Alana Mensageira
+`mar: Novo Mundo · cultura: Guildas de Caçadores (Hunter x Hunter) · rank: A · papel: original · ilha: Porto Imperial de Kakin · coleção: CACADORES_PERSONAGENS`
+**Cultura:** Guildas de Caçadores (Hunter x Hunter)
+**Ilha:** Porto Imperial de Kakin
+**Facção:** Escuna dos Zodíacos
+**Via e sistema:** Emissão de Longo Alcance (nen)
+**Voz:** Cruza portos rápidos levando cartas lacradas sem abrir nem o primeiro nó.
+**Aparência:** Jovem atlética de pele retinta, tranças finas presas em elástico amarelo, jaqueta azul curta e bolsa de couro cruzada no peito em cais ventoso.
+**Fonte:** adaptacao/guildas-de-cacadores

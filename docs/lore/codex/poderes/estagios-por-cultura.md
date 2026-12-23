@@ -183,3 +183,21 @@
 **Virada do quinto estágio:** O ápice sela pacto duradouro: quebrar a forma final marca perda quase irreparável.
 **Sinal do dom:** O suor escorre devagar e o ar ao redor pesa quando o dono medita em paz.
 **Fonte:** bleach.fandom.com/wiki/Bankai
+
+## CAC-EST-licenca-de-estrela — Carreira de Licença e Estrelas
+`sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_ESTAGIOS`
+**Estágios:** Candidato → Caçador Sem Estrela → Uma Estrela → Duas Estrelas → Mestre de Três Estrelas
+**Virada do terceiro estágio:** Manter contratos difíceis sem trair companheiros vale mais que vencer uma prova isolada.
+**Virada do quarto estágio:** Falta ensinar discípulos que realmente deixem legado útil em mares distantes.
+**Virada do quinto estágio:** O grau máximo exige feito histórico reconhecido pelo conselho inteiro.
+**Sinal do dom:** O cartão simples abre passagem mas a aura firme no olhar anuncia quem sobreviveu.
+**Fonte:** hunterxhunter.fandom.com/wiki/Hunter_License
+
+## CAC-EST-voto-extremo-nen — Disciplina do Voto de Nen
+`sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_ESTAGIOS`
+**Estágios:** Ten Básico → Zetsu e Ren → Hatsu Inicial → Voto Condicional → Domínio Pleno
+**Virada do terceiro estágio:** Criar uma regra honesta para o próprio dom multiplica a força sem depender de sorte.
+**Virada do quarto estágio:** Falta resistir à tentação de quebrar o limite na hora do desespero.
+**Virada do quinto estágio:** O domínio pleno transforma simples hábito diário em técnica impossível de copiar.
+**Sinal do dom:** A aura muda de calor quando a promessa é lembrada antes do passo inicial.
+**Fonte:** hunterxhunter.fandom.com/wiki/Nen

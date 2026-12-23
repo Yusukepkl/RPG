@@ -687,3 +687,45 @@
 **Limite:** Perder ou quebrar o objeto encerra a técnica até reconstruir o vínculo.
 **Quem usa:** Yasutora Sado e irmãos dos portos.
 **Fonte:** bleach.fandom.com/wiki/Fullbring
+
+## CAC-VIA-reforco-e-punho-puro — Reforço e Punho Puro
+`sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · raridade: comum · coleção: CACADORES_VIAS`
+**Resumo:** Concentra aura diretamente nos músculos, ossos ou armas para ampliar choque e defesa.
+**Limite:** Gasta fôlego rápido se usado de forma constante em golpes abertos.
+**Quem usa:** Gon Freecss, Uvogin, Phinks e Isaac Netero.
+**Fonte:** hunterxhunter.fandom.com/wiki/Enhancement
+
+## CAC-VIA-transmutacao-de-fio — Transmutação de Forma e Fio
+`sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · raridade: incomum · coleção: CACADORES_VIAS`
+**Resumo:** Muda as propriedades da própria aura dando elástico, eletricidade ou fio cortante.
+**Limite:** A técnica não pode superar a resistência pessoal do próprio corpo.
+**Quem usa:** Killua, Hisoka e Machi.
+**Fonte:** hunterxhunter.fandom.com/wiki/Transmutation
+
+## CAC-VIA-emissao-de-distancia — Emissão de Longo Alcance
+`sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · raridade: incomum · coleção: CACADORES_VIAS`
+**Resumo:** Separa a aura do corpo para disparar rajadas ou manter avisos à distância.
+**Limite:** Perde intensidade fora do campo de foco ou atrás de obstáculos grossos.
+**Quem usa:** Leorio, Razor e Knuckle.
+**Fonte:** hunterxhunter.fandom.com/wiki/Emission
+
+## CAC-VIA-conjuracao-de-regras — Conjuração de Regras e Itens
+`sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · raridade: rara · coleção: CACADORES_VIAS`
+**Resumo:** Materializa armas ou objetos únicos apoiados em condições rígidas de uso.
+**Limite:** Quebrar o voto próprio desliga a técnica e traz custo severo imediato.
+**Quem usa:** Kurapika, Kite e Knov.
+**Fonte:** hunterxhunter.fandom.com/wiki/Conjuration
+
+## CAC-VIA-manipulacao-de-agulhas — Manipulação de Agulhas e Fumaça
+`sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · raridade: incomum · coleção: CACADORES_VIAS`
+**Resumo:** Controla pequenos objetos, fumaça densa ou bonecos com comandos claros de aura.
+**Limite:** Exige contato prévio ou marcador específico para funcionar com firmeza.
+**Quem usa:** Illumi, Morel e Shalnark.
+**Fonte:** hunterxhunter.fandom.com/wiki/Manipulation
+
+## CAC-VIA-especializacao-de-contrato — Especialização de Contrato Único
+`sistema: nen · cultura: Guildas de Caçadores (Hunter x Hunter) · raridade: lendaria · coleção: CACADORES_VIAS`
+**Resumo:** Poderes raros fora das outras cinco naturezas ligados a promessas e condições extremas.
+**Limite:** Preços altos e falhas graves se qualquer regra do contrato for burlada.
+**Quem usa:** Chrollo Lucilfer, Pakunoda e Neferpitou.
+**Fonte:** hunterxhunter.fandom.com/wiki/Specialization

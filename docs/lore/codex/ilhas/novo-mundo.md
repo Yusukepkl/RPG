@@ -3612,6 +3612,10 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 **Marca visível:** Os cinco portões de pedra pesada ainda exibem marcas de mãos gastas nas folhas inferiores.
 **Discordância:** Visitantes discutem se os portões servem para manter invasores fora ou para mostrar força a quem chega.
 **Ditado local:** "Quem não abre o primeiro portão nem precisa bater no segundo."
+**Subcultura:** Casa Zoldyck do Monte Kukuroo
+**Clima:** Neblina fria constante sobre pinheiros altos e encostas pedregosas cinzentas
+**Vizinhos e rotas:** Área isolada no Novo Mundo longe das rotas comerciais comuns
+**Rivalidades:** Mercenários rivais evitam até ancorar nas enseadas abaixo da muralha
 
 ## atlas-templo-da-noite-sem-sol — Templo da Noite Sem Sol
 `mar: Novo Mundo · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3819,3 +3823,13 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 **Clima e vizinhos:** Vapor suave quente misturando cheiro de enxofre leve e ferro batido.
 **Rivalidades:** Observa distúrbios em todo o oceano mas só intervém em último caso.
 **Fonte:** bleach.fandom.com/wiki/Royal_Palace
+
+## CAC-ILH-monte-kukuroo-portoes — Monte Kukuroo (Portões de Teste)
+`mar: Novo Mundo · cultura: Guildas de Caçadores (Hunter x Hunter) · subcultura: Casa Zoldyck do Monte Kukuroo · tier: S–SSS · tipo: ilha · coleção: CACADORES_ILHAS`
+**Autoridade:** Família Zoldyck e mordomos chefes
+**Economia:** Nenhuma aberta; apenas contratos reservados
+**Conflito atual:** Ninguém entra sem força bastante para empurrar o portão pesado da montanha.
+**História:** Pico vulcânico adormecido envolto em floresta escura e grande muro de ferro.
+**Clima e vizinhos:** Nevoeiro frio quase diário com ventos fortes nos terraços altos.
+**Rivalidades:** Respeitada à distância por todo o submundo dos mares.
+**Fonte:** hunterxhunter.fandom.com/wiki/Kukuroo_Mountain

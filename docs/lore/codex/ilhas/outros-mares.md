@@ -1469,3 +1469,30 @@ Códex: `MYS-001`, `EVT-006`
 **História:** Marco antigo que tranca almas demasiado corrompidas para seguir viagem.
 **Fonte:** bleach.fandom.com/wiki/Hell
 [mestre] **Segredo:** Rituais funerários apressados enfraquecem as trancas se feitos sem respeito ao sino de cinza.
+
+## CAC-ZNP-litoral-do-continente-proibido — Litoral do Continente Proibido
+`mar: Novo Mundo · cultura: Guildas de Caçadores (Hunter x Hunter) · zona: Zona Perigosa · tier: SSS · coleção: CACADORES_ZONAS`
+**Autoridade:** Sem autoridade fixa; apenas pactos precários de quarentena.
+**Perigo ambiental:** Fauna descomunal, pólen venenoso, tempestades imprevistas e perda total de orientação costeira.
+**Criaturas e eventos:** Criaturas envolvidas: Enguia Espinho do Abismo e Serpente de Névoa. Eventos: naufrágio sem sinal, quarentena urgente e resgate de diário.
+**História:** Orla inexplorada onde antigas frotas deixaram avisos desesperados antes de recuar.
+**Fonte:** hunterxhunter.fandom.com/wiki/Dark_Continent
+[mestre] **Segredo:** As correntes quentes só se acalmam por curtos ciclos antes de voltar ainda mais violentas.
+
+## CAC-ZNP-palacio-das-formigas — Palácio Abandonado das Formigas
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · zona: Zona Perigosa · tier: SS · coleção: CACADORES_ZONAS`
+**Autoridade:** Interditado por guardas discretos da Associação.
+**Perigo ambiental:** Muros marcados por combates antigos, poeira tóxica nas galerias baixas e túneis instáveis.
+**Criaturas e eventos:** Criaturas envolvidas: Formiga Soldado do Mar e Formiga Alquimista. Eventos: alarme de vestígio, saque proibido e resgate perdido.
+**História:** Sede antiga do cerco que quase consumiu o arquipélago verde.
+**Fonte:** hunterxhunter.fandom.com/wiki/Chimera_Ant
+[mestre] **Segredo:** Câmaras seladas ainda guardam ovos secos que não podem receber umidade nem calor.
+
+## CAC-ZNP-ninho-da-calamidade-bruma — Ninho da Calamidade da Bruma
+`mar: Novo Mundo · cultura: Guildas de Caçadores (Hunter x Hunter) · zona: Zona Perigosa · tier: SSS · coleção: CACADORES_ZONAS`
+**Autoridade:** Sem bandeira; evitado até por capitães veteranos.
+**Perigo ambiental:** Neblina densa espelhada que induz cansaço extremo e esconde predadores silenciosos em círculo.
+**Criaturas e eventos:** Criaturas envolvidas: Serpente de Névoa e Pantera de Nen. Eventos: perda de rumo, silêncio no convés e ataque coordenado.
+**História:** Ilhota envolta em névoa eterna citada em diários antigos de expedições perdidas.
+**Fonte:** adaptacao/guildas-de-cacadores
+[mestre] **Segredo:** O cheiro adocicado antes da tormenta indica aproximação do centro perigoso.

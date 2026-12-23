@@ -3831,6 +3831,10 @@ Chapéu de Palha: Marco 13 (a cidade dos estaleiros e a ilha judicial). Depois d
 **Marca visível:** Dois cortes fundos de lâmina no mármore da entrada do leilão foram deixados lá como aviso a quem quebra a trégua.
 **Discordância:** Os leiloeiros afirmam que o salão é justo para quem paga; os barqueiros juram que todo lance grande já entra combinado.
 **Ditado local:** "Na Torre do Truque, o martelo bate antes de você piscar."
+**Subcultura:** Associação e Exames de Caçadores
+**Clima:** Vento cortante no topo da pedra seca e ar úmido frio nas galerias baixas
+**Vizinhos e rotas:** Escala famosa de testes na Grand Line para candidatos ao cartão de licença
+**Rivalidades:** Examinadores vetam atalhos desleais enquanto candidatos disputam confiança curta
 
 ## atlas-mosteiro-da-geada-de-verao — Mosteiro da Geada de Verão
 `mar: Grand Line · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -4108,3 +4112,43 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Clima e vizinhos:** Vento firme quase constante soprando por cima dos paredões.
 **Rivalidades:** Símbolo de discórdia entre nobres tradicionalistas e defensores de reforma.
 **Fonte:** bleach.fandom.com/wiki/S%C5%8Dkyoku_Hill
+
+## CAC-ILH-ilha-da-ganancia-anel — Ilha da Ganância (Anel das Cartas)
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · subcultura: Associação e Exames de Caçadores · tier: A–S · tipo: ilha · coleção: CACADORES_ILHAS`
+**Autoridade:** Guardiões contratados sob regras rígidas de jogo
+**Economia:** Itens raros, ervas de cura e disputas de Nen
+**Conflito atual:** Apenas quem aceita os termos escritos consegue cruzar o cais protegido.
+**História:** Ilha circular verde cercada de recifes simétricos e pequenas vilas de desafio.
+**Clima e vizinhos:** Brisa quente estável com noites claras estreladas.
+**Rivalidades:** Cobiçada por colecionadores e bandos ousados tentando quebrar as regras.
+**Fonte:** hunterxhunter.fandom.com/wiki/Greed_Island
+
+## CAC-ILH-porto-de-kakin — Porto Imperial de Kakin
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · subcultura: Cortes e Frotas do Império de Kakin · tier: A–SSS · tipo: ilha · coleção: CACADORES_ILHAS`
+**Autoridade:** Corte imperial e ministros do conselho naval
+**Economia:** Armamentos pesados, finos tecidos e frotas de expedição
+**Conflito atual:** A sucessão real cria medo constante de traição até entre guardas próximos.
+**História:** Grandes docas de pedra polida construídas para receber embarcações colossais.
+**Clima e vizinhos:** Clima firme de vento moderado e céus limpos.
+**Rivalidades:** Atrito diplomático constante com guildas que barram expedições apressadas.
+**Fonte:** hunterxhunter.fandom.com/wiki/Kakin
+
+## CAC-ILH-arquipelago-ngl-verde — Arquipélago NGL (Costa Verde)
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · subcultura: Expedições da Borda Proibida · tier: A–SS · tipo: ilha · coleção: CACADORES_ILHAS`
+**Autoridade:** Pequenas comunidades fechadas avessas a máquinas
+**Economia:** Agricultura limpa, ervas e madeira artesanal
+**Conflito atual:** Cicatrizes fundas deixadas pela invasão antiga das formigas ainda marcam a costa.
+**História:** Matas densas sem estradas de metal, pequenas cabanas de palha e praias desertas.
+**Clima e vizinhos:** Calor úmido constante e chuvas diárias curtas.
+**Rivalidades:** Desconfiança total contra navios armados ou carregando motores barulhentos.
+**Fonte:** hunterxhunter.fandom.com/wiki/NGL
+
+## CAC-ILH-sede-da-associacao — Sede da Associação dos Caçadores
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · subcultura: Associação e Exames de Caçadores · tier: A–SSS · tipo: ilha · coleção: CACADORES_ILHAS`
+**Autoridade:** Conselho dos Zodíacos e presidente eleito
+**Economia:** Contratos oficiais, arquivos de campo e licenças
+**Conflito atual:** Pressões políticas crescentes testam a neutralidade tradicional da guilda.
+**História:** Edifício alto de linhas claras ao lado de pistas de embarque e pátios de votação.
+**Clima e vizinhos:** Clima equilibrado de brisa constante vinda do canal largo.
+**Rivalidades:** Vigiada de perto por governos e capitães ambiciosos.
+**Fonte:** hunterxhunter.fandom.com/wiki/Hunter_Association

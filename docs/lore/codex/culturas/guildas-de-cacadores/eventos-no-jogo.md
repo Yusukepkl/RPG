@@ -61,3 +61,83 @@
 [mestre] **Escolha A 4:** O gelo resolve três galos e uma briga de casal.
 [mestre] **Escolha B 4:** O capitão cai na segunda passada. A criança que ganha oferece uma revanche.
 <!-- dados: {"_col":"CULTURE_EVENTS","_ord":83,"id":"EVC-084","culture":5,"scope":"festa","title":"Noite das Fichas de Lata","regions":["West Blue"],"figures":["PESSOA-MONICA-BRAGA"],"t":{"sinal":"§Sinal","a":["Trazer o gelo da despensa","O peixe do bando vai reclamar","comida","§Escolha A 4",1],"b":["Entrar na corrida de saco","Sem arma e sem poder no pátio","","§Escolha B 4",1,["alegria"]]}} -->
+
+## CAC-EV-01 — Peixe na Folha no Trapiche
+`cultura: Guildas de Caçadores (Hunter x Hunter) · região: East Blue · tipo: encontro · figuras: CAC-ORG-01 · coleção: CACADORES_EVENTOS`
+[mestre] **Sinal:** Fumaça cheirosa sobe da brasa simples em {ilha} enquanto {1} convida viajantes a dividir peixe fresco.
+[mestre] **Escolha A 1:** Aceitar um prato e contar uma história curta do mar
+[mestre] **Escolha A 4:** O almoço animado anima o cais e rende dicas sobre ventos.
+[mestre] **Escolha B 1:** Ajudar a limpar as redes molhadas antes de comer
+[mestre] **Escolha B 4:** As mãos ficam com cheiro de sal, mas o cesto de peixe vem farto.
+[mestre] **Escolha C 1:** Dizer que o tempero simples não serve para capitão
+[mestre] **Escolha C 4:** A mesa ri sem raiva mas o prato acaba indo para outro.
+
+## CAC-EV-02 — Cachimbo e Vento na Torre
+`cultura: Guildas de Caçadores (Hunter x Hunter) · região: Grand Line · tipo: encontro · figuras: CAC-CAN-morel-mackernasey · coleção: CACADORES_EVENTOS`
+[mestre] **Sinal:** Encostado na grade alta de {ilha}, {1} observa as velas lá embaixo soprando anéis leves de fumaça.
+[mestre] **Escolha A 1:** Perguntar sobre correntes seguras antes de abrir mapa
+[mestre] **Escolha A 4:** A conversa calma entrega um atalho útil de verdade.
+[mestre] **Escolha B 1:** Elogiar o cuidado com o fôlego e oferecer água fresca
+[mestre] **Escolha B 4:** A gentileza prática conquista um aceno respeitoso.
+[mestre] **Escolha C 1:** Fazer piada dizendo que fumaça não vence espada
+[mestre] **Escolha C 4:** A risada grossa devolve o desafio em voz calma.
+
+## CAC-EV-03 — Corda de Costura no Beco
+`cultura: Guildas de Caçadores (Hunter x Hunter) · região: West Blue · tipo: encontro · figuras: CAC-CAN-machi-komacine · coleção: CACADORES_EVENTOS`
+[mestre] **Sinal:** Sob o toldo cinzento de {ilha}, {1} costura rapidamente uma mochila rasgada sem olhar para os lados.
+[mestre] **Escolha A 1:** Esperar em silêncio até o último ponto fechar
+[mestre] **Escolha A 4:** A postura quieta evita atrito e rende resposta franca.
+[mestre] **Escolha B 1:** Pagar conserto justo com moedas limpas
+[mestre] **Escolha B 4:** O serviço impecável reforça qualquer alça gasta.
+[mestre] **Escolha C 1:** Perguntar nomes de antigos parceiros do bando
+[mestre] **Escolha C 4:** A linha para seca no ar e o aviso vem gelado.
+
+## CAC-EV-04 — Chá Simples com o Velho
+`cultura: Guildas de Caçadores (Hunter x Hunter) · região: Novo Mundo · tipo: encontro · figuras: CAC-CAN-zeno-zoldyck · coleção: CACADORES_EVENTOS`
+[mestre] **Sinal:** Sentado num banco baixo de pedra em {ilha}, {1} aprecia a neblina com calma de quem nunca se apressa.
+[mestre] **Escolha A 1:** Cumprimentar com respeito sem puxar arma
+[mestre] **Escolha A 4:** Um comentário sereno sobre o tempo vale ouro naquela costa.
+[mestre] **Escolha B 1:** Servir chá morno em caneca limpa de viagem
+[mestre] **Escolha B 4:** O gesto educado ganha simpatia discreta e boa dica.
+[mestre] **Escolha C 1:** Gabar-se de vitórias passadas em voz alta
+[mestre] **Escolha C 4:** O sorriso gentil ignora metade do discurso.
+
+## CAC-EV-05 — Pólen Doce na Costa Proibida
+`cultura: Guildas de Caçadores (Hunter x Hunter) · região: Novo Mundo · tipo: zona_perigosa · figuras: CAC-ORG-27 · coleção: CACADORES_EVENTOS`
+[mestre] **Sinal:** Cheiro leve de flor invade o vento úmido perto de {ilha} enquanto {1} ordena cobrir boca e nariz.
+[mestre] **Escolha A 1:** Distribuir panos úmidos e desviar da nuvem baixa
+[mestre] **Escolha A 4:** A tripulação atravessa sem tontura nem baixa.
+[mestre] **Escolha B 1:** Ajudar um batedor cansado a voltar até o bote
+[mestre] **Escolha B 4:** O gesto custa tempo mas salva uma vida real.
+[mestre] **Escolha C 1:** Parar para colher flores raras sem proteção
+[mestre] **Escolha C 4:** A cabeça pesa em tontura longa atrasando a fuga.
+
+## CAC-EV-06 — Túnel Frágil no Palácio
+`cultura: Guildas de Caçadores (Hunter x Hunter) · região: Grand Line · tipo: zona_perigosa · figuras: CAC-ORG-19 · coleção: CACADORES_EVENTOS`
+[mestre] **Sinal:** Poeira fina desce do teto rachado em {ilha}; {1} avisa que qualquer grito pode soltar pedras.
+[mestre] **Escolha A 1:** Avançar em silêncio marcando o chão com giz
+[mestre] **Escolha A 4:** A retirada sai limpa sem acordar nada no escuro.
+[mestre] **Escolha B 1:** Escorar a trave solta usando remo firme
+[mestre] **Escolha B 4:** O apoio aguenta o suficiente para retirar a equipe.
+[mestre] **Escolha C 1:** Correr atrás de estilhaço brilhante no fundo
+[mestre] **Escolha C 4:** Uma pedra cai perto ferindo o ombro sem prêmio.
+
+## CAC-EV-07 — Espelhos na Bruma Densa
+`cultura: Guildas de Caçadores (Hunter x Hunter) · região: Novo Mundo · tipo: zona_perigosa · figuras: CAC-ORG-29 · coleção: CACADORES_EVENTOS`
+[mestre] **Sinal:** O silêncio fica espesso perto de {ilha}, e {1} bate baixo na amurada esperando eco voltar errado.
+[mestre] **Escolha A 1:** Seguir na bússola antiga e manter vigia dupla
+[mestre] **Escolha A 4:** O casco cruza a faixa ruim intacto.
+[mestre] **Escolha B 1:** Recolher uma lanterna perdida boiando devagar
+[mestre] **Escolha B 4:** A peça traz pista sobre o barco desaparecido.
+[mestre] **Escolha C 1:** Soltar tiro de sinalização no meio da bruma
+[mestre] **Escolha C 4:** O estrondo atrai sombra rápida forçando fuga dura.
+
+## CAC-EV-08 — Terno Limpo na Chuva
+`cultura: Guildas de Caçadores (Hunter x Hunter) · região: West Blue · tipo: encontro · figuras: CAC-CAN-knuckle-bine · coleção: CACADORES_EVENTOS`
+[mestre] **Sinal:** Debaixo da marquise molhada em {ilha}, {1} seca um filhote de cão dentro do casaco resmungando carinho.
+[mestre] **Escolha A 1:** Oferecer pano seco e espaço sob o toldo
+[mestre] **Escolha A 4:** A generosidade arranca um sorriso sincero e amizade fácil.
+[mestre] **Escolha B 1:** Dividir carne seca da bolsa com o animal
+[mestre] **Escolha B 4:** O papo solto anima o cais inteiro.
+[mestre] **Escolha C 1:** Reclamar que o bicho molhou o chão limpo
+[mestre] **Escolha C 4:** A resposta dura lembra que coragem e coração andam juntos.

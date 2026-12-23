@@ -75,3 +75,237 @@
 **Falsificação:** Cópias de osso amarelam rápido e não têm o vinco duplo no centro.
 **Quem procura:** A mesa diretora da Bastilha e colecionadores do Novo Mundo.
 **Descrição:** "Uma ficha redonda de marfim gasto, lisa nas bordas de tanto passar de mão em mão. O símbolo central ainda guarda traços de tinta vermelha seca."
+
+## CAC-ITM-01 — Cartão de Licença de Caçador
+`tipo: ferramenta · sistema: nen · rank: B · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_ITENS`
+**Tipo:** ferramenta
+**Sistema:** nen
+**Origem:** Sede da Associação dos Caçadores
+**Quem usa:** Caçadores licenciados.
+**Feito por:** Gráfica oficial
+**Efeito:** Abre linhas de crédito simples, docas privadas e acesso a arquivos oficiais.
+**Custo e limite:** Não dá poder nenhum; uso indevido gera caça imediata.
+**Falsificação:** Plástico comum entorta fácil e não resiste à água quente.
+**Aparência:** Cartão retangular fino claro com riscos simples coloridos e selo geométrico central discreto.
+**Fonte:** hunterxhunter.fandom.com/wiki/Hunter_License
+
+## CAC-ITM-02 — Vara de Pesca de Cedro Leve
+`tipo: arma · sistema: nen · rank: D · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_ITENS`
+**Tipo:** arma
+**Sistema:** nen
+**Origem:** Porto da Ilha da Baleia
+**Quem usa:** Jovens pescadores e exploradores.
+**Feito por:** Artesãos locais
+**Efeito:** Funciona para pesca diária e também como apoio para puxar cordas e desequilibrar inimigos.
+**Custo e limite:** Linha comum arrebenta sob peso bruto.
+**Falsificação:** Madeira verde dobra torto em poucos dias.
+**Aparência:** Vara longa polida em madeira clara com carretilha simples de bronze e cordão trançado.
+**Fonte:** hunterxhunter.fandom.com/wiki/Gon%27s_Fishing_Rod
+
+## CAC-ITM-03 — Cachimbo Longo de Casco Grosso
+`tipo: ferramenta · sistema: nen · rank: A · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_ITENS`
+**Tipo:** ferramenta
+**Sistema:** nen
+**Origem:** Porto de Kakin
+**Quem usa:** Especialistas de fumaça.
+**Feito por:** Artesãos navais
+**Efeito:** Serve de catalisador firme para técnicas de emissão ou fumaça moldada.
+**Custo e limite:** Pesado demais para combate curto sem treino.
+**Falsificação:** Tubo fino amassa fácil contra parede dura.
+**Aparência:** Cachimbo comprido escuro de madeira reforçada com bocal de metal fosco e haste reta.
+**Fonte:** adaptacao/guildas-de-cacadores
+
+## CAC-ITM-04 — Agulhas Finas de Aço Temperado
+`tipo: arma · sistema: nen · rank: B · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_ITENS`
+**Tipo:** arma
+**Sistema:** nen
+**Origem:** Monte Kukuroo (Portões de Teste)
+**Quem usa:** Assassinos e manipuladores.
+**Feito por:** Oficina Zoldyck
+**Efeito:** Ferramentas precisas para travar pontos de pressão ou conduzir manipulação.
+**Custo e limite:** Inúteis contra armadura grossa sem aura bem focada.
+**Falsificação:** Alfinetes comuns entortam na primeira batida.
+**Aparência:** Conjunto curto de agulhas escuras com cabeça redonda polida guardadas em pequeno pano dobrado.
+**Fonte:** adaptacao/guildas-de-cacadores
+
+## CAC-ITM-05 — Carta de Navegação de Yorknew
+`tipo: ferramenta · sistema: nen · rank: C · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_ITENS`
+**Tipo:** ferramenta
+**Sistema:** nen
+**Origem:** Yorknew (Porto dos Leilões)
+**Quem usa:** Comerciantes e batedores.
+**Feito por:** Cartógrafos do leilão
+**Efeito:** Indica atalhos comerciais discretos e zonas de inspeção no West Blue.
+**Custo e limite:** Desatualizada após tempestades fortes que mudam bancos de areia.
+**Falsificação:** Papel barato borra rápido sob garoa salgada.
+**Aparência:** Rolo pequeno de papel grosso marfim com traços finos em sépia e fita escura de fechamento.
+**Fonte:** adaptacao/guildas-de-cacadores
+
+## CAC-ITM-06 — Luva Fina de Seda Cinzenta
+`tipo: comum · sistema: nen · rank: D · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_ITENS`
+**Tipo:** comum
+**Sistema:** nen
+**Origem:** Torre Celestial (Cais das Lutas)
+**Quem usa:** Lutadores de arena.
+**Feito por:** Costureiros da arena
+**Efeito:** Evita bolhas nas mãos durante treinos longos de impacto e agarre.
+**Custo e limite:** Não oferece defesa contra corte de lâmina.
+**Falsificação:** Tecido comum rasga na primeira queda forte.
+**Aparência:** Par de luvas curtas sem dedos em tecido cinza firme com costuras reforçadas nos nós.
+**Fonte:** adaptacao/guildas-de-cacadores
+
+## CAC-ITM-07 — Antídoto Básico de Ervas da Mata
+`tipo: consumivel · sistema: nen · rank: B · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_ITENS`
+**Tipo:** consumivel
+**Sistema:** nen
+**Origem:** Arquipélago NGL (Costa Verde)
+**Quem usa:** Guias e exploradores.
+**Feito por:** Botânicos locais
+**Efeito:** Retarda efeitos leves de veneno vegetal e acalma febre de picada.
+**Custo e limite:** Não cura veneno raro vindo da borda proibida.
+**Falsificação:** Chá simples não deixa aroma amargo seco de folha fresca.
+**Aparência:** Frasco pequeno de vidro claro com líquido verde escuro espesso e rolha de cortiça limpa.
+**Fonte:** adaptacao/guildas-de-cacadores
+
+## CAC-ITM-08 — Ração Seca de Expedição
+`tipo: consumivel · sistema: nen · rank: E · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_ITENS`
+**Tipo:** consumivel
+**Sistema:** nen
+**Origem:** Porto da Cruz de Sal
+**Quem usa:** Marujos e candidatos.
+**Feito por:** Cozinhas portuárias
+**Efeito:** Sustenta o corpo por longas rondas sem precisar acender fogueira.
+**Custo e limite:** Dura e seca demais sem água limpa para acompanhar.
+**Falsificação:** Pacote estufado indica mofo interno estragado.
+**Aparência:** Tabletes compactos marrons embrulhados em pano oleado amarrado com barbante fino.
+**Fonte:** adaptacao/guildas-de-cacadores
+
+## CAC-ITM-09 — Correntes de Treino Pesado
+`tipo: ferramenta · sistema: nen · rank: C · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_ITENS`
+**Tipo:** ferramenta
+**Sistema:** nen
+**Origem:** Montanha Murada dos Cinco Portões
+**Quem usa:** Discípulos resistentes.
+**Feito por:** Ferreiros locais
+**Efeito:** Usadas no treino diário de força e postura junto a portões de pedra.
+**Custo e limite:** Desajeitadas para carregar em bote pequeno.
+**Falsificação:** Ferro barato solta ferrugem grossa na mão seca.
+**Aparência:** Rolo pesado de elos escuros foscos com pequenos ganchos lisos nas pontas.
+**Fonte:** adaptacao/guildas-de-cacadores
+
+## CAC-ITM-10 — Anel Simples de Leilão
+`tipo: reliquia · sistema: nen · rank: A · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_ITENS`
+**Tipo:** reliquia
+**Sistema:** nen
+**Origem:** Yorknew (Porto dos Leilões)
+**Quem usa:** Colecionadores discretos.
+**Feito por:** Ourives antigos
+**Efeito:** Identifica compradores confiáveis nas salas reservadas de venda.
+**Custo e limite:** Não concede vantagem em luta nem abre cofres alheios.
+**Falsificação:** Cópia de estanho perde brilho no primeiro dia.
+**Aparência:** Anel largo dourado fosco com pequena pedra escura lisa incrustada sem ornamento excessivo.
+**Fonte:** adaptacao/guildas-de-cacadores
+
+## CAC-ITM-11 — Saco Impermeável de Mochila
+`tipo: ferramenta · sistema: nen · rank: D · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_ITENS`
+**Tipo:** ferramenta
+**Sistema:** nen
+**Origem:** Ilha da Balança Torta
+**Quem usa:** Viajantes e examinadores.
+**Feito por:** Seleiros do cais
+**Efeito:** Mantém mapas, biscoitos e roupas secas sob chuva pesada de mar aberto.
+**Custo e limite:** Rasga fácil contra cracas ou pregos soltos.
+**Falsificação:** Lona fina encharca em poucos minutos.
+**Aparência:** Mochila compacta verde-oliva com alças grossas e fechos de latão oxidado simples.
+**Fonte:** adaptacao/guildas-de-cacadores
+
+## CAC-ITM-12 — Máscara de Pano Filtro de Pólen
+`tipo: comum · sistema: nen · rank: C · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_ITENS`
+**Tipo:** comum
+**Sistema:** nen
+**Origem:** Litoral do Continente Proibido
+**Quem usa:** Exploradores.
+**Feito por:** Médicos de campo
+**Efeito:** Filtra poeira pesada e pólen irritante nas bordas de floresta fechada.
+**Custo e limite:** Não impede gases densos ou fumaça de fogo forte.
+**Falsificação:** Pano comum fino deixa pó fino passar na primeira respirada.
+**Aparência:** Máscara simples de camadas grossas bege com tiras curtas de pano reforçado.
+**Fonte:** adaptacao/guildas-de-cacadores
+
+## CAC-ITM-13 — Carta-Talismã de Pedra Branca
+`tipo: artefato · sistema: nen · rank: S · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_ITENS`
+**Tipo:** artefato
+**Sistema:** nen
+**Origem:** Ilha da Ganância (Anel das Cartas)
+**Quem usa:** Caçadores veteranos.
+**Feito por:** Origem antiga
+**Efeito:** Peça rara que guarda efeito único de cura breve ou abrigo quando usada no anel.
+**Custo e limite:** Uso único; fora da ilha perde quase toda a força.
+**Falsificação:** Cartão pintado comum não esquenta de leve na palma.
+**Aparência:** Placa retangular lisa cor de marfim com borda fina dourada e símbolo geométrico central.
+**Fonte:** adaptacao/guildas-de-cacadores
+
+## CAC-ITM-14 — Luneta Curta de Caça
+`tipo: ferramenta · sistema: nen · rank: C · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_ITENS`
+**Tipo:** ferramenta
+**Sistema:** nen
+**Origem:** Sede da Associação dos Caçadores
+**Quem usa:** Batedores e examinadores.
+**Feito por:** Artífices da guilda
+**Efeito:** Mostra detalhes nítidos de costas e navios distantes sem reflexo exagerado.
+**Custo e limite:** Embaça sob névoa densa se esquecer aberta.
+**Falsificação:** Vidro comum risca rápido e distorce as bordas.
+**Aparência:** Cilindro pequeno de latão escurecido revestido de couro marrom com tampa dobrável.
+**Fonte:** adaptacao/guildas-de-cacadores
+
+## CAC-ITM-15 — Bússola de Maré Baixa
+`tipo: peca_navio · sistema: nen · rank: B · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_ITENS`
+**Tipo:** peca_navio
+**Sistema:** nen
+**Origem:** Porto de Kakin
+**Quem usa:** Navios de expedição.
+**Feito por:** Engenheiros reais
+**Efeito:** Ajuda o timoneiro a sentir correntes fortes mesmo quando o céu fecha.
+**Custo e limite:** Não substitui preparo contra o Litoral Proibido.
+**Falsificação:** Agulha solta gira louca longe do norte.
+**Aparência:** Bússola pesada em caixa redonda de cobre escuro com vidro grosso e aro graduado limpo.
+**Fonte:** adaptacao/guildas-de-cacadores
+
+## CAC-ITM-16 — Corda Encerada de Escalada
+`tipo: peca_navio · sistema: nen · rank: D · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_ITENS`
+**Tipo:** peca_navio
+**Sistema:** nen
+**Origem:** Torre do Truque e das Correntes
+**Quem usa:** Caçadores e marujos.
+**Feito por:** Artesãos portuários
+**Efeito:** Aguenta peso alto em falésias úmidas e reparos rápidos de velame.
+**Custo e limite:** Pode queimar atrito se puxada rápida demais sem luva.
+**Falsificação:** Corda seca simples desfia rápido no sal.
+**Aparência:** Rolo grosso de corda escura trançada brilhando levemente pela cera firme aplicada.
+**Fonte:** adaptacao/guildas-de-cacadores
+
+## CAC-ITM-17 — Diário Selado de Expedição
+`tipo: reliquia · sistema: nen · rank: A · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_ITENS`
+**Tipo:** reliquia
+**Sistema:** nen
+**Origem:** Arquipélago NGL (Costa Verde)
+**Quem usa:** Historiadores e Zodíacos.
+**Feito por:** Guia anônimo
+**Efeito:** Contém notas práticas sobre fauna rara e abrigos naturais no leste.
+**Custo e limite:** Sem tinta certa, páginas velhas se partem fácil.
+**Falsificação:** Cópia recente usa cola nova sem cheiro de papel antigo.
+**Aparência:** Caderno médio de couro escuro fechado com cordão e pingente liso de metal gasto.
+**Fonte:** adaptacao/guildas-de-cacadores
+
+## CAC-ITM-18 — Caneca de Latão da Guilda
+`tipo: comum · sistema: nen · rank: E · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_ITENS`
+**Tipo:** comum
+**Sistema:** nen
+**Origem:** Sede da Associação dos Caçadores
+**Quem usa:** Todo caçador novato.
+**Feito por:** Oficina local
+**Efeito:** Resiste a quedas, fogo baixo e décadas de viagem de bordo.
+**Custo e limite:** Apenas utensílio diário; esquenta rápido com caldo.
+**Falsificação:** Estanho fino amassa no primeiro aperto.
+**Aparência:** Caneca simples de latão fosco com alça grossa e leves riscos de uso na borda.
+**Fonte:** adaptacao/guildas-de-cacadores
