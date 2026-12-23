@@ -8,8 +8,8 @@ Regra: nenhum arquivo de código do jogo é editado aqui; apenas `docs/lore/code
 | Lote | Conteúdo | Status |
 |---|---|---|
 | Lote 0 | Setup do branch, coleta oficial (LoL `16.24.1`, Universe `pt_BR`, LoR `set1`–`set9`), inventário (`docs/lore/codex/guias/_runeterra-inventario.md`) | Concluído |
-| Lote 1 | Cultura Runeterra, 14 subculturas, festas, poder em cena, tradições e 12 laços | Pendente |
-| Lote 2 | Ilhas, arquipélagos, 81 monumentos de LoR e Portal do Vazio (`RUN-VZ-001` a `RUN-VZ-009`) | Pendente |
+| Lote 1 | Cultura Runeterra, 14 subculturas, festas, poder em cena, tradições e 12 laços | Concluído |
+| Lote 2 | Ilhas, arquipélagos, 81 monumentos de LoR e Portal do Vazio (`RUN-VZ-001` a `RUN-VZ-009`) | Em andamento |
 | Lote 3 | 34 escolas/vias (`poderes/vias.md`) e 12 conjuntos de estágios (`poderes/estagios-por-cultura.md`) | Pendente |
 | Lote 4A | Campeões 1 a 90 em `personagens/runeterra.md` | Pendente |
 | Lote 4B | Campeões 91 a 178 em `personagens/runeterra.md` | Pendente |
@@ -24,8 +24,8 @@ Regra: nenhum arquivo de código do jogo é editado aqui; apenas `docs/lore/code
 
 ## Progresso do Inventário (`3.159` IDs `RUN-`)
 
-- Feitos até aqui: **0 / 3.159**
-- Faltando no inventário: **3.159** (todas as categorias pendentes após o Lote 0)
+- Feitos até aqui: **26 / 3.159** (`14` subculturas + `12` laços, além de `codex.md`, `festas.md`, `poder-em-cena.md` e `RUN-TRAD-runeterra`)
+- Faltando no inventário: **3.133**
 
 ## Pendências de motor e regras para o Claude (não mexer no código)
 
