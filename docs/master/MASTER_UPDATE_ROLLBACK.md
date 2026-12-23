@@ -1,7 +1,9 @@
 # MASTER_UPDATE_ROLLBACK — Estratégia e Evidência de Rollback Separado
 
 - **ID:** `DOC-RB-UPD-001`
-- **Baseline Protegido Ativo:** `rp-1797616080145-BASELINE-CP0` (armazenado em `updates/backups/rp-1797616080145-BASELINE-CP0/`)
+- **Baseline Protegido Ativo:** `rp-1797616080145-BASELINE-CP0`
+
+> **Nota (2026-12):** os pontos de restauração em `updates/backups/` (BASELINE-CP0 e os dos pacotes 3.1.1 a 5.0.0) foram retirados do repositório. Todos guardavam o `game.html` monolítico de antes da divisão em `public/js/`, então restaurar qualquer um deles quebraria o jogo atual. Eles seguem recuperáveis pelo git (`git show 9ef2343:updates/backups/<restoreId>/...`). O `update-engine` continua criando um ponto novo em `updates/backups/` antes de cada aplicação; `rollbackUpdate` de um `restoreId` antigo responde "Ponto de restauração não encontrado".
 
 ## 1. Separação Estrita Entre Código e Dados (Seção 0.9)
 
