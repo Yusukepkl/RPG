@@ -3095,6 +3095,10 @@ Códex: `LOC-011`, `MYS-003`, `ITEM-005`
 **Marca visível:** Gárgulas de pedra lascada ainda escorrem água preta sobre os becos estreitos perto do porto.
 **Discordância:** Uns dizem que as gárgulas foram esculpidas para espantar ladrões; outros juram que eram só vaidade de famílias ricas.
 **Ditado local:** "Na Gárgula, olha o telhado antes de contar o troco."
+**Subcultura:** Docas de Neblina de Gotham
+**Clima:** Chuva fina persistente com rajadas úmidas batendo em estátuas de pedra cinza
+**Vizinhos e rotas:** Acesso principal às docas de Gotham e aos mercados vigiados pelos cartéis
+**Rivalidades:** Inspetores honestos tentam impedir propina noturna perto dos guindastes
 
 ## atlas-ilha-do-gasometro — Ilha do Gasômetro
 `mar: West Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3124,6 +3128,10 @@ Códex: `LOC-011`, `MYS-003`, `ITEM-005`
 **Marca visível:** Os tanques enferrujados do cais leste ainda conservam manchas arco-íris na linha da maré.
 **Discordância:** A guarda diz que o ar pesado vem só das fábricas; velhos pescadores juram que algo vaza debaixo da rocha desde antes das chaminés.
 **Ditado local:** "Cheiro doce perto do cais é sinal de correr, não de respirar."
+**Subcultura:** Cartéis de Ferro e Armazéns
+**Clima:** Ar pesado de carvão e névoa amarelada cobrindo tanques redondos de ferro
+**Vizinhos e rotas:** Terminal industrial do West Blue ligando fábricas antigas ao porto de Gotham
+**Rivalidades:** Gangues locais disputam turnos de vigia e controle das caldeiras
 
 ## atlas-porto-das-tiras-de-papel — Porto das Tiras de Papel
 `mar: West Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3473,3 +3481,53 @@ Códex: `LOC-011`, `MYS-003`, `ITEM-005`
 **Clima e vizinhos:** Umidade fria constante com goteiras regulares.
 **Rivalidades:** Desconfiança funda contra patrulhas da superfície.
 **Fonte:** x-men.fandom.com/wiki/Morlocks
+
+## DET-ILH-gotham-porto-nevoeiro — Gotham (Porto Nevoeiro)
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · subcultura: Docas de Neblina de Gotham · tier: C–SS · tipo: ilha · coleção: DETETIVES_ILHAS`
+**Autoridade:** Prefeitura frágil e guarda dividida
+**Economia:** Banco, estaleiros pesados, gás e comércio escuro
+**Conflito atual:** Equilíbrio tenso entre cartéis, polícia honesta e vigilantes noturnos.
+**História:** Torres cinzentas de pedra molhada, pontes suspensas de ferro e lampiões acesos na bruma.
+**Clima e vizinhos:** Chuva constante fina e inverno frio úmido.
+**Rivalidades:** Atrito eterno com bandos invasores e juízes vendidos.
+**Fonte:** dc.fandom.com/wiki/Gotham_City
+
+## DET-ILH-arkham-ilha-asilo — Arkham (Ilha Asilo)
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · subcultura: Docas de Neblina de Gotham · tier: B–S · tipo: ilha · coleção: DETETIVES_ILHAS`
+**Autoridade:** Diretoria médica fechada e escolta armada
+**Economia:** Quase nenhuma; verba pública e suprimentos navais
+**Conflito atual:** Fugas ocasionais espalham pânico rápido pelas docas vizinhas.
+**História:** Ilha rochosa cinzenta com mansão gradeada de telhado alto cercada por muro úmido.
+**Clima e vizinhos:** Neblina baixa espessa e ondas frias constantes.
+**Rivalidades:** Medo declarado entre moradores comuns da costa.
+**Fonte:** dc.fandom.com/wiki/Arkham_Asylum
+
+## DET-ILH-ilha-dos-tribunais — Ilha dos Tribunais
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · subcultura: Guarda Honesta do Porto · tier: C–A · tipo: ilha · coleção: DETETIVES_ILHAS`
+**Autoridade:** Conselho de magistrados e escrivães
+**Economia:** Cartórios, advogados, arquivos e seguros navais
+**Conflito atual:** Documentos somem fácil quando testemunhas chegam perto de condenar cartéis.
+**História:** Prédios altos de colunas brancas manchadas de chuva acima de escadaria comprida.
+**Clima e vizinhos:** Outonos cinzentos e vento constante vindo da baía.
+**Rivalidades:** Disputa aberta entre promotores honestos e patronos ricos.
+**Fonte:** dc.fandom.com/wiki/Gotham_City
+
+## DET-ILH-becos-de-soho-neblina — Becos de Soho na Neblina
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · subcultura: Becos Ocultistas de Soho · tier: B–S · tipo: ilha · coleção: DETETIVES_ILHAS`
+**Autoridade:** Livreiros antigos e donos de taverna
+**Economia:** Amuletos de sal, velas rituais, livros usados e fumo
+**Conflito atual:** Pequenos acordos quebrados atraem riscos sobrenaturais para civis desavisados.
+**História:** Ruas estreitas de paralelepípedo brilhando sob chuva com placas gastas de ferro.
+**Clima e vizinhos:** Céu nublado quase todo mês e umidade penetrante.
+**Rivalidades:** Tensão calma com inspetores que não acreditam em rituais.
+**Fonte:** dc.fandom.com/wiki/John_Constantine
+
+## DET-ILH-mansao-do-morcego-penhasco — Mansão do Morcego (Penhasco)
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · subcultura: Docas de Neblina de Gotham · tier: A–SS · tipo: ilha · coleção: DETETIVES_ILHAS`
+**Autoridade:** Administração discreta de mordomo fiel
+**Economia:** Financiamento próprio de oficinas e hospitais
+**Conflito atual:** Esconder sob aparência pacata um ponto de vigília contra o crime.
+**História:** Casarão antigo de pedra escura no alto de falésia cercada por pinheiros e caverna úmida.
+**Clima e vizinhos:** Noites calmas frias e névoa cobrindo o caminho baixo.
+**Rivalidades:** Desconfiança de repórteres curiosos atrás de histórias fáceis.
+**Fonte:** dc.fandom.com/wiki/Wayne_Manor

@@ -939,3 +939,45 @@
 **Limite:** Precisa prender fôlego em fase; salto cego arrisca choque contra obstáculo sólido.
 **Quem usa:** Kitty Pryde, Noturno, Mística e Magia.
 **Fonte:** x-men.fandom.com/wiki/Teleportation
+
+## DET-VIA-deducao-e-forense — Dedução e Perícia de Docas
+`sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · raridade: comum · coleção: DETETIVES_VIAS`
+**Resumo:** Lê vestígios de lama, tinta, pólvora e mentira para prever movimentos antes da briga.
+**Limite:** Exige tempo de observação e pistas reais; falha diante de puro improviso caótico.
+**Quem usa:** Batman, Barbara Gordon, Tim Drake e Questão.
+**Fonte:** dc.fandom.com/wiki/Batman_(Bruce_Wayne)
+
+## DET-VIA-acrobacia-e-sombras — Acrobacia e Sombras Urbanas
+`sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · raridade: comum · coleção: DETETIVES_VIAS`
+**Resumo:** Escala gárgulas, usa ganchos e desaparece entre becos estreitos sem fazer barulho.
+**Limite:** Depende de pontos firmes de apoio e fôlego humano real.
+**Quem usa:** Dick Grayson, Damian Wayne, Caçadora e Jason Todd.
+**Fonte:** dc.fandom.com/wiki/Nightwing
+
+## DET-VIA-arqueria-de-precisao — Arqueria Tática e Cabos
+`sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · raridade: incomum · coleção: DETETIVES_VIAS`
+**Resumo:** Dispara flechas variadas de fumaça, corda, rede ou atordoamento em longa distância.
+**Limite:** Aljava limitada e precisão prejudicada por ventania lateral forte.
+**Quem usa:** Arqueiro Verde, Caçadora e vigias de Star City.
+**Fonte:** dc.fandom.com/wiki/Green_Arrow
+
+## DET-VIA-ocultismo-de-beco — Ocultismo de Beco e Talismãs
+`sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · raridade: rara · coleção: DETETIVES_VIAS`
+**Resumo:** Usa giz, sal, velas de cera e contratos antigos para conter maldições e banir assombrações.
+**Limite:** Sempre cobra conta pesada em sorte, favor, memória ou perigo para aliados próximos.
+**Quem usa:** John Constantine, Zatanna Zatara e Jasão Blood.
+**Fonte:** dc.fandom.com/wiki/John_Constantine
+
+## DET-VIA-quimica-do-medo — Química Tática e Toxinas
+`sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · raridade: incomum · coleção: DETETIVES_VIAS`
+**Resumo:** Formula gases de fumaça, antídotos rápidos, compostos frios e toxinas do medo.
+**Limite:** Exige laboratório bem ventilado, frascos contados e máscara protetora.
+**Quem usa:** Espantalho, Hera Venenosa, Senhor Frio e Batman.
+**Fonte:** dc.fandom.com/wiki/Utility_Belt
+
+## DET-VIA-estrategia-de-cartel — Estratégia de Cartel e Contingência
+`sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · raridade: incomum · coleção: DETETIVES_VIAS`
+**Resumo:** Prepara emboscadas urbanas, redes de informantes e planos sob medida para rivais específicos.
+**Limite:** Sem informação prévia perde vantagem contra inimigo novo desconhecido.
+**Quem usa:** Bane, Ra's al Ghul, Duas-Caras e Charada.
+**Fonte:** dc.fandom.com/wiki/Bane

@@ -960,6 +960,10 @@ Códex: `ORG-004`
 **Marca visível:** Camadas grossas de cera pálida escorrem pelas paredes externas do farol como gelo derretido.
 **Discordância:** Uns juram que a cera muda de cor perto de gente marcada por dívida oculta; outros acham que é só truque de estalajadeiro para cobrar mais caro.
 **Ditado local:** "No Farol de Sal, confere a cor da chama antes de dividir a mesa."
+**Subcultura:** Becos Ocultistas de Soho
+**Clima:** Vento frio salgado com névoa espessa misturada ao cheiro de cera queimada
+**Vizinhos e rotas:** Posto extremo junto ao Portal do Inferno usado por exorcistas para avisar navios
+**Rivalidades:** Barqueiros desconfiados discutem sobre quanto sal basta para cruzar o canal
 
 ## atlas-recife-da-troca-proibida — Recife da Troca Proibida
 `mar: Portal do Inferno · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -1220,6 +1224,10 @@ Códex: `ORG-004`
 **Marca visível:** O vidro preto do cais ainda reflete as lanternas pálidas como espelho duro sem quebrar sob o passo.
 **Discordância:** Há quem diga que o mercado cumpre exatamente o que assina; sobreviventes avisam que o preço verdadeiro só aparece nas entrelinhas.
 **Ditado local:** "Na obsidiana, nunca pergunta o preço se não puder pagar."
+**Subcultura:** Becos Ocultistas de Soho
+**Clima:** Céu denso cinza-rubro refletido em águas paradas escuras de obsidiana
+**Vizinhos e rotas:** Entreposto arriscado do Inferno onde ocultistas cobram antigos favores em espécie
+**Rivalidades:** Exorcistas e cobradores ocultos disputam contratos velhos sem testemunha
 
 ## atlas-ilha-da-fornalha-do-fogo-frio — Ilha da Fornalha do Fogo Frio
 `mar: Inferno · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -1683,3 +1691,30 @@ Códex: `MYS-001`, `EVT-006`
 **História:** Núcleo quente oculto no coração da ilha pré-histórica cercada de gelo.
 **Fonte:** x-men.fandom.com/wiki/Savage_Land
 [mestre] **Segredo:** As nascentes térmicas escondem veios raros de metal que repelem interferência magnética.
+
+## DET-ZNP-arkham-pavilhao-fundo — Pavilhão Fundo de Arkham
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · zona: Zona Perigosa · tier: SS · coleção: DETETIVES_ZONAS`
+**Autoridade:** Trancado sob vigilância pesada com poucos guardas confiáveis.
+**Perigo ambiental:** Corredores úmidos sem janela, celas reforçadas e cheiro doce de toxina vazada.
+**Criaturas e eventos:** Criaturas envolvidas: Crocodilo do Esgoto e Rato da Doca de Blüdhaven. Eventos: apagão de gás, fuga silenciosa e pista riscada na parede.
+**História:** Ala subterrânea reservada aos criminosos mais perigosos e manipuladores das docas.
+**Fonte:** dc.fandom.com/wiki/Arkham_Asylum
+[mestre] **Segredo:** Um arquivo de pacientes antigos guarda o nome verdadeiro do juiz que financiou o cartel.
+
+## DET-ZNP-catedral-das-corujas — Catedral das Corujas
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · zona: Zona Perigosa · tier: SS · coleção: DETETIVES_ZONAS`
+**Autoridade:** Nenhuma lei pública; controlada por máscaras brancas.
+**Perigo ambiental:** Salões altos cheios de eco frio, passagens falsas atrás de vitrais e lâminas escondidas.
+**Criaturas e eventos:** Criaturas envolvidas: Coruja de Máscara e Gárgula de Pedra Viva. Eventos: sinos sem badalo, emboscada dupla e livro antigo.
+**História:** Sede secreta sob antigos pilares góticos de onde a Corte vigia famílias ricas.
+**Fonte:** dc.fandom.com/wiki/Court_of_Owls
+[mestre] **Segredo:** As listas gravadas em latão mostram quais dívidas antigas ainda controlam portos inteiros.
+
+## DET-ZNP-pocos-de-lazaro-caverna — Caverna dos Poços de Lázaro
+`mar: Novo Mundo · cultura: Portos de Detetives (DC / Vertigo) · zona: Zona Perigosa · tier: SSS · coleção: DETETIVES_ZONAS`
+**Autoridade:** Protegida dia e noite pela Liga das Sombras.
+**Perigo ambiental:** Fenda escura quente com lagos verdes borbulhantes soltando vapor amargo tóxico.
+**Criaturas e eventos:** Criaturas envolvidas: Cobra do Poço de Lázaro e Lobo de Nanda Parbat. Eventos: vapor delirante, emboscada silenciosa e teste de coragem.
+**História:** Nascente mineral rara cercada de mitos sobre vigor súbito seguido de loucura curta.
+**Fonte:** dc.fandom.com/wiki/Lazarus_Pit
+[mestre] **Segredo:** O uso repetido corrói a memória deixando fúria fria difícil de conter mesmo com treino.

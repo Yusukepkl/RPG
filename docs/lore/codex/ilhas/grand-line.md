@@ -4286,3 +4286,33 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Clima e vizinhos:** Noites abafadas úmidas com chuva rápida tropical.
 **Rivalidades:** Rivalidade eterna entre mercadores ricos e contrabandistas de beco.
 **Fonte:** x-men.fandom.com/wiki/Madripoor
+
+## DET-ILH-bludhaven-cais-sujo — Blüdhaven (Cais Sujo)
+`mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · subcultura: Cais Baixo de Blüdhaven · tier: B–S · tipo: ilha · coleção: DETETIVES_ILHAS`
+**Autoridade:** Conselho portuário pressionado por gangues
+**Economia:** Pesca pesada, oficinas navais e armazéns
+**Conflito atual:** Combate diário contra traficantes querendo comprar cada armazém da baía.
+**História:** Trapiches compridos escuros cercados por guindastes enferrujados e luzes de bar.
+**Clima e vizinhos:** Brisa salgada morna e noites úmidas abafadas.
+**Rivalidades:** Rivalidade prática com a arrogância de ricos de Gotham.
+**Fonte:** dc.fandom.com/wiki/Bl%C3%BCdhaven
+
+## DET-ILH-star-city-porto-verde — Star City (Porto Verde)
+`mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · subcultura: Florestas e Docas de Star City · tier: B–S · tipo: ilha · coleção: DETETIVES_ILHAS`
+**Autoridade:** Conselho urbano dividido
+**Economia:** Madeira nobre, arcos finos, frutas e portos de escala
+**Conflito atual:** Equilibrar renda comercial com justiça para os bairros operários.
+**História:** Docas limpas enfeitadas com árvores altas subindo até colinas verdes densas.
+**Clima e vizinhos:** Estações equilibradas com brisa fresca de pinheiro.
+**Rivalidades:** Atrito recorrente contra financistas gananciosos.
+**Fonte:** dc.fandom.com/wiki/Star_City
+
+## DET-ILH-docas-de-metropolis-alta — Docas de Metrópolis Alta
+`mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · subcultura: Guarda Honesta do Porto · tier: A–SS · tipo: ilha · coleção: DETETIVES_ILHAS`
+**Autoridade:** Câmara civil moderna e patrulha equipada
+**Economia:** Engenharia naval, imprensa, bancos e seguros
+**Conflito atual:** Orgulho da cidade limpa esconde negócios cinzentos nos porões portuários.
+**História:** Pontes largas de aço claro e torres espelhadas brilhando sob céu aberto.
+**Clima e vizinhos:** Dias claros ventilados e tardes ensolaradas.
+**Rivalidades:** Contraste constante com a neblina e dureza de Gotham.
+**Fonte:** dc.fandom.com/wiki/Metropolis

@@ -282,3 +282,537 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Lê a letra pequena antes de carimbar. No West Blue, pressa custa o navio."
 **Papel:** Arquivista de seguros; quer desmontar fraudes de seguros sem perder o emprego.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":95,"id":"PESSOA-ZULEICA-MATOS","name":"Zuleica Matos","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"arquivista de seguros","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":"LOC-002","place":"Porto de Cobre","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":25,"ageGroup":"adulto","common":true,"tags":["civil","West Blue"]} -->
+
+## DET-CAN-barbara-gordon — Barbara Gordon
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: canônico · ilha: Gotham (Porto Nevoeiro) · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Gotham (Porto Nevoeiro)
+**Facção:** Vigias da Família Morcego
+**Via e sistema:** Dedução e Perícia de Docas (arsenal_vigilante)
+**Voz:** Voz firme e rápida que organiza mapas, rotas e pistas em segundos sem perder o humor seco.
+**Gesto:** Ajeita os óculos leves enquanto risca duas linhas finas sobre o caderno de ocorrências.
+**Objetivo:** Manter os vigilantes vivos e um passo à frente das emboscadas dos cartéis.
+**Laços:** Jim Gordon (pai) e Bruce Wayne.
+**Aparência:** Mulher jovem de pele clara e olhar atento, cabelos ruivos compridos presos atrás, óculos finos, jaqueta azul-escura prática sobre blusa cinza com cinto de estojos e caderno sob o braço.
+**Fonte:** dc.fandom.com/wiki/Barbara_Gordon
+
+## DET-CAN-tim-drake — Tim Drake
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: canônico · ilha: Gotham (Porto Nevoeiro) · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Gotham (Porto Nevoeiro)
+**Facção:** Vigias da Família Morcego
+**Via e sistema:** Dedução e Perícia de Docas (arsenal_vigilante)
+**Voz:** Fala educada e analítica que desmonta mentiras fazendo uma pergunta simples depois da outra.
+**Gesto:** Gira devagar um pequeno bastão escuro de madeira enquanto observa o chão.
+**Objetivo:** Resolver casos esquecidos pela polícia antes que inocentes paguem a conta.
+**Laços:** Bruce Wayne e Dick Grayson.
+**Aparência:** Rapaz esguio de pele clara e expressão concentrada, cabelos pretos curtos caídos na testa, capa curta preta sobre túnica vermelha e escura com cinto tático e bastão retrátil na cintura.
+**Fonte:** dc.fandom.com/wiki/Tim_Drake
+
+## DET-CAN-jason-todd — Jason Todd
+`mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: S · papel: canônico · ilha: Blüdhaven (Cais Sujo) · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Blüdhaven (Cais Sujo)
+**Facção:** Vigias da Família Morcego
+**Via e sistema:** Acrobacia e Sombras Urbanas (arsenal_vigilante)
+**Voz:** Tom áspero e irônico de quem aprendeu nas docas duras que hesitar custa caro.
+**Gesto:** Apoia o ombro contra a parede úmida conferindo as luvas gastas antes de responder.
+**Objetivo:** Conter os traficantes de Blüdhaven sem esperar desculpas de tribunal comprado.
+**Laços:** Bruce Wayne (relação tensa) e Barbara Gordon.
+**Aparência:** Jovem largo e atlético de pele clara, cabelos pretos curtos com mecha branca frontal, jaqueta marrom desgastada sobre roupa preta tática e capacete vinho fosco apoiado no braço.
+**Fonte:** dc.fandom.com/wiki/Jason_Todd
+
+## DET-CAN-damian-wayne — Damian Wayne
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: canônico · ilha: Mansão do Morcego (Penhasco) · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Mansão do Morcego (Penhasco)
+**Facção:** Vigias da Família Morcego
+**Via e sistema:** Acrobacia e Sombras Urbanas (arsenal_vigilante)
+**Voz:** Orgulho cortante de menino disciplinado demais que ainda aprende a confiar em aliados.
+**Gesto:** Mantém os dedos junto ao punho simples da espada curta olhando de cima para o porto.
+**Objetivo:** Provar valor real mantendo honra própria acima dos métodos severos do avô.
+**Laços:** Bruce Wayne (pai) e Talia al Ghul (mãe).
+**Aparência:** Menino jovem de pele clara morena e postura ereta, cabelos pretos curtos bem aparados, túnica cinza e preta de treino com capa curta escura e botas leves sob luz suave.
+**Fonte:** dc.fandom.com/wiki/Damian_Wayne
+
+## DET-CAN-ra-s-al-ghul — Ra's al Ghul
+`mar: Novo Mundo · cultura: Portos de Detetives (DC / Vertigo) · rank: SSS · papel: canônico · ilha: Nanda Parbat (Mosteiro) · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Nanda Parbat (Mosteiro)
+**Facção:** Liga das Sombras
+**Via e sistema:** Estratégia de Cartel e Contingência (arsenal_vigilante)
+**Voz:** Voz calma e solene que trata cidades inteiras como jardins precisando de poda severa.
+**Gesto:** Cruza as mãos atrás das costas sob capa verde escura diante dos degraus nevados.
+**Objetivo:** Impor ordem austera pelo oceano mesmo que custe a queda de portos corrompidos.
+**Laços:** Talia al Ghul (filha) e Batman (respeito rival).
+**Aparência:** Homem maduro alto de pele clara olivácea, cabelos escuros grisalhos nas têmporas penteados para trás, barba curta aparada fina e capa longa verde escura sobre traje preto elegante.
+**Fonte:** dc.fandom.com/wiki/Ra%27s_al_Ghul
+
+## DET-CAN-talia-al-ghul — Talia al Ghul
+`mar: Novo Mundo · cultura: Portos de Detetives (DC / Vertigo) · rank: SS · papel: canônico · ilha: Nanda Parbat (Mosteiro) · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Nanda Parbat (Mosteiro)
+**Facção:** Liga das Sombras
+**Via e sistema:** Acrobacia e Sombras Urbanas (arsenal_vigilante)
+**Voz:** Cortesia fria e elegante que mede cada aliança pelo custo futuro para o próprio filho.
+**Gesto:** Ajusta silenciosamente a faixa escura da cintura mantendo postura imóvel.
+**Objetivo:** Equilibrar a lealdade antiga ao mosteiro com a proteção secreta de Damian.
+**Laços:** Ra's al Ghul (pai) e Bruce Wayne.
+**Aparência:** Mulher alta de pele olivácea e olhar decidido, cabelos castanho-escuros longos lisos, casaco longo escuro de gola alta com cinto firme e espada curta presa junto ao quadril.
+**Fonte:** dc.fandom.com/wiki/Talia_al_Ghul
+
+## DET-CAN-duas-caras-harvey — Duas-Caras (Harvey Dent)
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: canônico · ilha: Ilha dos Tribunais · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Ilha dos Tribunais
+**Facção:** Cartel Falcone
+**Via e sistema:** Estratégia de Cartel e Contingência (arsenal_vigilante)
+**Voz:** Alterna voz grave de promotor justo com riso seco e decisões tomadas no cara ou coroa.
+**Gesto:** Joga uma moeda prateada riscada devagar entre os dedos sem tirar os olhos do alvo.
+**Objetivo:** Provar que nenhuma lei nas docas funciona sem uma aposta dura para equilibrar.
+**Laços:** Jim Gordon e Bruce Wayne (velhos aliados).
+**Aparência:** Homem alto de pele clara com metade esquerda do rosto marcada por cicatriz antiga escura, cabelos curtos repartidos, terno dividido metade cinza claro metade preto riscado segurando moeda prateada.
+**Fonte:** dc.fandom.com/wiki/Two-Face
+
+## DET-CAN-charada-edward — Charada (Edward Nygma)
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: B · papel: canônico · ilha: Gotham (Porto Nevoeiro) · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Gotham (Porto Nevoeiro)
+**Facção:** Cartel Falcone
+**Via e sistema:** Estratégia de Cartel e Contingência (arsenal_vigilante)
+**Voz:** Tagarelice vaidosa cheia de trocadilhos que perde a calma quando alguém não aplaude.
+**Gesto:** Empurra os óculos retangulares para cima segurando bengala simples de topo curvo.
+**Objetivo:** Demonstrar inteligência superior enganando detetives e cartéis na mesma semana.
+**Laços:** Rivais das docas de Gotham.
+**Aparência:** Homem magro de pele clara e sorriso confiante, cabelos ruivo-castanhos curtos bem arrumados, terno verde escuro ajustado com gravata roxa simples, chapéu-coco verde e bengala dourada fosca.
+**Fonte:** dc.fandom.com/wiki/Riddler
+
+## DET-CAN-espantalho-jonathan — Espantalho (Jonathan Crane)
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: canônico · ilha: Arkham (Ilha Asilo) · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Arkham (Ilha Asilo)
+**Facção:** Cartel Falcone
+**Via e sistema:** Química Tática e Toxinas (arsenal_vigilante)
+**Voz:** Voz arrastada e seca de professor severo sempre perguntando do que o outro tem medo.
+**Gesto:** Fecha com calma um pequeno frasco âmbar sob a capa remendada de tecido grosso.
+**Objetivo:** Estudar o medo humano nas ruas molhadas espalhando gás discreto pelos becos.
+**Laços:** Pavilhões antigos de Arkham.
+**Aparência:** Homem muito magro e curvado de pele pálida, chapéu largo gasto de abas moles, máscara simples de pano cru amarrada com barbante sobre sobretudo escuro rasgado e cinto de frascos.
+**Fonte:** dc.fandom.com/wiki/Scarecrow
+
+## DET-CAN-bane — Bane
+`mar: Novo Mundo · cultura: Portos de Detetives (DC / Vertigo) · rank: SS · papel: canônico · ilha: Arkham (Ilha Asilo) · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Arkham (Ilha Asilo)
+**Facção:** Cartel Falcone
+**Via e sistema:** Estratégia de Cartel e Contingência (arsenal_vigilante)
+**Voz:** Tom calmo, articulado e firme contrastando forte com o porte gigantesco e brutal.
+**Gesto:** Ajusta a válvula discreta presa ao punho observando em silêncio todas as saídas.
+**Objetivo:** Quebrar os vigilantes que acreditam mandar nos cais apenas pela sombra e fama.
+**Laços:** Cartéis e veteranos de prisão.
+**Aparência:** Homem colossal e extremamente musculoso usando máscara fechada preta e branca de luta, colete tático cinza escuro sem braços cobertos, botas pesadas e tubo fino verde lateral discreto.
+**Fonte:** dc.fandom.com/wiki/Bane
+
+## DET-CAN-hera-venenosa-pamela — Hera Venenosa (Pamela Isley)
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: S · papel: canônico · ilha: Gotham (Porto Nevoeiro) · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Gotham (Porto Nevoeiro)
+**Facção:** Rede de Soho
+**Via e sistema:** Química Tática e Toxinas (arsenal_vigilante)
+**Voz:** Fala mansa que fica cortante num instante se alguém pisa em folha verde ou derrama óleo.
+**Gesto:** Acaricia devagar um broto fresco crescido entre pedras úmidas do cais.
+**Objetivo:** Proteger jardins costeiros e estufas contra ganância química das docas.
+**Laços:** Harley Quinn e botânicos de Soho.
+**Aparência:** Mulher alta de pele clara esverdeada sutil, cabelos ruivos compridos ondulados soltos, vestido longo simples composto por folhas escuras sobrepostas e pequenas vinhas nos pulsos em estufa clara.
+**Fonte:** dc.fandom.com/wiki/Poison_Ivy
+
+## DET-CAN-senhor-frio-victor — Senhor Frio (Victor Fries)
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: S · papel: canônico · ilha: Ilha do Gasômetro · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Ilha do Gasômetro
+**Facção:** Cartel Falcone
+**Via e sistema:** Química Tática e Toxinas (arsenal_vigilante)
+**Voz:** Voz fria e pausada carregando luto profundo atrás de uma couraça pesada de vidro e aço.
+**Gesto:** Confere o medidor lateral azulado da braçadeira antes de soltar sopro curto gelado.
+**Objetivo:** Conseguir recursos e calma para pesquisar cura rara sem ser atrapalhado pela polícia.
+**Laços:** Oficinas antigas de Gotham.
+**Aparência:** Homem alto e pálido dentro de traje cinza robusto blindado com capacete transparente redondo em cúpula, óculos vermelhos pequenos escuros e reservatório metálico azulado nas costas.
+**Fonte:** dc.fandom.com/wiki/Mister_Freeze
+
+## DET-CAN-zatanna-zatara — Zatanna Zatara
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: S · papel: canônico · ilha: Becos de Soho na Neblina · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Becos de Soho na Neblina
+**Facção:** Rede de Soho
+**Via e sistema:** Ocultismo de Beco e Talismãs (arsenal_vigilante)
+**Voz:** Charme leve e firme de artista de palco que fala curto ao contrário quando a coisa aperta.
+**Gesto:** Toca a aba da cartola preta sorrindo enquanto gira pequeno lenço branco limpo.
+**Objetivo:** Ajudar vítimas de maldição sem deixar John empurrar dívidas sujas para inocentes.
+**Laços:** John Constantine e Bruce Wayne.
+**Aparência:** Mulher elegante de pele clara e postura segura, cabelos pretos longos soltos, cartola preta clássica, casaco escuro curto de lapela limpa sobre camisa branca e luvas brancas finas.
+**Fonte:** dc.fandom.com/wiki/Zatanna_Zatara
+
+## DET-CAN-etrigan-jasao — Etrigan (Jasão Blood)
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: SS · papel: canônico · ilha: Ilha do Farol de Sal e Cera · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Ilha do Farol de Sal e Cera
+**Facção:** Rede de Soho
+**Via e sistema:** Ocultismo de Beco e Talismãs (arsenal_vigilante)
+**Voz:** Jasão fala fatigado e sério; ao invocar o verso antigo, solta rimas graves cortantes.
+**Gesto:** Fecha o pergaminho gasto com carimbo escuro respirando fundo sob a chuva.
+**Objetivo:** Vigiar ameaças vindas perto do Portal do Inferno mantendo o pacto sob rédea curta.
+**Laços:** John Constantine e Zatanna.
+**Aparência:** Homem maduro austero de pele clara, cabelos escuros curtos com mechas prateadas laterais, manto medieval vermelho escuro gasto sobre camisa simples preta segurando pequeno rolo selado.
+**Fonte:** dc.fandom.com/wiki/Jason_Blood
+
+## DET-CAN-questao-vic-sage — Questão (Vic Sage)
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: canônico · ilha: Ilha dos Tribunais · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Ilha dos Tribunais
+**Facção:** Guarda Honesta do Porto
+**Via e sistema:** Dedução e Perícia de Docas (arsenal_vigilante)
+**Voz:** Voz rouca desconfiada que enxerga esquema escondido até na lista de compra da padaria.
+**Gesto:** Puxa a aba do chapéu claro para baixo enquanto dobra um jornal amarelado.
+**Objetivo:** Arrancar máscaras de corruptos e revelar ao porto quem paga os juízes.
+**Laços:** Jim Gordon e repórteres.
+**Aparência:** Homem esguio usando sobretudo azul-escuro comprido, gravata simples escura, chapéu fedora claro e máscara lisa bege cobrindo totalmente as feições do rosto sob luz de beco.
+**Fonte:** dc.fandom.com/wiki/Question_(Vic_Sage)
+
+## DET-CAN-canario-negro-dinah — Canário Negro (Dinah Lance)
+`mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: S · papel: canônico · ilha: Star City (Porto Verde) · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Star City (Porto Verde)
+**Facção:** Vigias da Família Morcego
+**Via e sistema:** Acrobacia e Sombras Urbanas (arsenal_vigilante)
+**Voz:** Voz franca e calorosa de lutadora leal que nunca recua quando um bairro pede socorro.
+**Gesto:** Estala os dedos enluvados soltando os ombros antes de firmar base no cais.
+**Objetivo:** Proteger trabalhadores comuns e ajudar jovens vigilantes a manter equilíbrio fora da raiva.
+**Laços:** Arqueiro Verde e Barbara Gordon.
+**Aparência:** Mulher atlética de pele clara, cabelos loiros compridos ondulados, jaqueta preta curta de couro sobre blusa escura ajustada, cinto simples e botas altas práticas de combate.
+**Fonte:** dc.fandom.com/wiki/Black_Canary
+
+## DET-CAN-cacadora-helena — Caçadora (Helena Bertinelli)
+`mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: canônico · ilha: Blüdhaven (Cais Sujo) · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Blüdhaven (Cais Sujo)
+**Facção:** Vigias da Família Morcego
+**Via e sistema:** Arqueria Tática e Cabos (arsenal_vigilante)
+**Voz:** Tom direto e impaciente de quem não confia em conversa bonita de mafioso.
+**Gesto:** Confere a corda tensa da besta pequena enquanto encosta na esquina molhada.
+**Objetivo:** Encerrar abusos antigos de famílias criminosas sem deixar civis no meio do fogo.
+**Laços:** Barbara Gordon e Canário Negro.
+**Aparência:** Mulher forte de pele clara bronzeada, cabelos pretos longos presos em rabo alto, capa roxa escura sobre traje preto reforçado com faixa branca na cintura e pequena besta leve.
+**Fonte:** dc.fandom.com/wiki/Huntress_(Helena_Bertinelli)
+
+## DET-CAN-mulher-gaviao-shayera — Mulher-Gavião (Shayera)
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: SS · papel: canônico · ilha: Ilha do Farol de Sal e Cera · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Ilha do Farol de Sal e Cera
+**Facção:** Rede de Soho
+**Via e sistema:** Acrobacia e Sombras Urbanas (arsenal_vigilante)
+**Voz:** Fala firme e direta de guerreira vinda das Ilhas do Céu acostumada a encarar tempestade.
+**Gesto:** Dobra as grandes asas acastanhadas apoiando a maça dourada fosca no chão de pedra.
+**Objetivo:** Patrulhar o encontro frio entre as rotas altas do céu e a névoa perto do Portal.
+**Laços:** Exorcistas de Soho e sentinelas costeiras.
+**Aparência:** Mulher atlética de pele bronzeada, cabelos ruivos médios soltos, grandes asas marrons emplumadas dobradas atrás, capacete dourado aberto em ponta leve e maça metálica apoiada firme no ombro.
+**Fonte:** dc.fandom.com/wiki/Hawkgirl
+
+## DET-ORG-01 — Arnaldo Escrivão
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: E · papel: original · ilha: Ilha dos Tribunais · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Ilha dos Tribunais
+**Facção:** Guarda Honesta de Gordon
+**Via e sistema:** Dedução e Perícia de Docas (arsenal_vigilante)
+**Voz:** Voz cansada reclamando de chuva molhando carimbo importante na gaveta.
+**Aparência:** Idoso magro de pele clara com óculos de aro fino, casaco cinza escuro gasto sobre colete marrom e grande pasta de couro presa firme sob o braço.
+**Fonte:** adaptacao/portos-de-detetives
+
+## DET-ORG-02 — Sônia Arquivista
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: D · papel: original · ilha: Ilha dos Tribunais · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Ilha dos Tribunais
+**Facção:** Guarda Honesta de Gordon
+**Via e sistema:** Dedução e Perícia de Docas (arsenal_vigilante)
+**Voz:** Sabe exatamente onde fica cada recibo perdido mesmo com metade da sala apagada.
+**Aparência:** Mulher jovem pele parda clara, cabelos pretos presos em coque baixo simples, suéter azul-marinho sob avental claro de bolso fundo e lupa pequena na mão.
+**Fonte:** adaptacao/portos-de-detetives
+
+## DET-ORG-03 — Orestes Inspetor
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: C · papel: original · ilha: Gotham (Porto Nevoeiro) · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Gotham (Porto Nevoeiro)
+**Facção:** Guarda Honesta de Gordon
+**Via e sistema:** Dedução e Perícia de Docas (arsenal_vigilante)
+**Voz:** Fala rouca direta oferecendo café preto ralo antes de cada depoimento.
+**Aparência:** Homem de meia-idade pele clara, bigode grisalho grosso, chapéu de feltro molhado cinza, gabardina longa amarrotada e distintivo pequeno preso na lapela.
+**Fonte:** adaptacao/portos-de-detetives
+
+## DET-ORG-04 — Claudete Perita
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: B · papel: original · ilha: Gotham (Porto Nevoeiro) · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Gotham (Porto Nevoeiro)
+**Facção:** Guarda Honesta de Gordon
+**Via e sistema:** Química Tática e Toxinas (arsenal_vigilante)
+**Voz:** Analisa manchas de graxa e cinza com calma de professora paciente.
+**Aparência:** Mulher alta pele negra retinta, cabelos crespos curtos, jaleco claro limpo sobre blusa preta fechada e pequena maleta escura de vidro apoiada na cintura.
+**Fonte:** adaptacao/portos-de-detetives
+
+## DET-ORG-05 — Humberto Guarda
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: D · papel: original · ilha: Gotham (Porto Nevoeiro) · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Gotham (Porto Nevoeiro)
+**Facção:** Guarda Honesta de Gordon
+**Via e sistema:** Acrobacia e Sombras Urbanas (arsenal_vigilante)
+**Voz:** Nunca vira as costas para beco escuro depois da troca de turno.
+**Aparência:** Rapaz forte pele clara bronzeada, cabelos castanhos curtos, capa cinza impermeável sobre uniforme azul-escuro gasto e apito metálico no cordão.
+**Fonte:** adaptacao/portos-de-detetives
+
+## DET-ORG-06 — Ieda Repórter
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: E · papel: original · ilha: Gotham (Porto Nevoeiro) · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Gotham (Porto Nevoeiro)
+**Facção:** Guarda Honesta de Gordon
+**Via e sistema:** Dedução e Perícia de Docas (arsenal_vigilante)
+**Voz:** Pergunta rápido e anota cada nome sem medo de cara fechada.
+**Aparência:** Jovem pele morena clara, cabelos curtos ondulados, boina escura simples, casaco bege de chuva e pequeno caderno aberto encostado no peito.
+**Fonte:** adaptacao/portos-de-detetives
+
+## DET-ORG-07 — Teodoro Mordomo
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: D · papel: original · ilha: Mansão do Morcego (Penhasco) · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Mansão do Morcego (Penhasco)
+**Facção:** Vigias da Família Morcego
+**Via e sistema:** Dedução e Perícia de Docas (arsenal_vigilante)
+**Voz:** Cortesia impecável servindo chá morno sem comentar manchas de barro nas botas.
+**Aparência:** Homem idoso ereto pele clara, cabelos brancos bem penteados, terno preto clássico limpo com luvas brancas discretas diante de bandeja pequena prateada.
+**Fonte:** adaptacao/portos-de-detetives
+
+## DET-ORG-08 — Gisela Enfermeira
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: C · papel: original · ilha: Gotham (Porto Nevoeiro) · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Gotham (Porto Nevoeiro)
+**Facção:** Vigias da Família Morcego
+**Via e sistema:** Química Tática e Toxinas (arsenal_vigilante)
+**Voz:** Fala firme limpando cortes de madrugada sem perguntar onde ocorreu a briga.
+**Aparência:** Mulher serena pele parda, cabelos pretos em trança baixa, avental branco simples sobre blusa verde-escura com bolsa de ataduras pendurada no ombro.
+**Fonte:** adaptacao/portos-de-detetives
+
+## DET-ORG-09 — Rômulo Vigia
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: original · ilha: Arkham (Ilha Asilo) · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Arkham (Ilha Asilo)
+**Facção:** Guarda Honesta de Gordon
+**Via e sistema:** Acrobacia e Sombras Urbanas (arsenal_vigilante)
+**Voz:** Voz baixa firme conferindo trancas pesadas três vezes por ronda.
+**Aparência:** Homem robusto pele clara marcada pelo frio, barba curta castanha, uniforme cinza escuro acolchoado, máscara de carvão no pescoço e chaveiro pesado na cintura.
+**Fonte:** adaptacao/portos-de-detetives
+
+## DET-ORG-10 — Márcia Médica
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: B · papel: original · ilha: Arkham (Ilha Asilo) · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Arkham (Ilha Asilo)
+**Facção:** Guarda Honesta de Gordon
+**Via e sistema:** Química Tática e Toxinas (arsenal_vigilante)
+**Voz:** Cansaço sincero no olhar tentando manter pacientes calmos sem abuso.
+**Aparência:** Mulher madura pele clara, óculos redondos leves, cabelos loiros grisalhos presos atrás e jaleco longo sobre camisa azul simples segurando prancheta.
+**Fonte:** adaptacao/portos-de-detetives
+
+## DET-ORG-11 — Júlio Estivador
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: D · papel: original · ilha: Baía da Gárgula · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Baía da Gárgula
+**Facção:** Cartel Falcone
+**Via e sistema:** Estratégia de Cartel e Contingência (arsenal_vigilante)
+**Voz:** Resmunga contra juros altos mas fecha boca quando o terno caro passa.
+**Aparência:** Homem largo pele morena queimada de sol, gorro cinza gasto, camisa xadrez escura aberta sobre regata branca e corda grossa no ombro.
+**Fonte:** adaptacao/portos-de-detetives
+
+## DET-ORG-12 — Berenice Contadora
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: B · papel: original · ilha: Ilha do Gasômetro · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Ilha do Gasômetro
+**Facção:** Cartel Falcone
+**Via e sistema:** Estratégia de Cartel e Contingência (arsenal_vigilante)
+**Voz:** Voz mansa conferindo coluna por coluna sem deixar passar uma moeda.
+**Aparência:** Mulher elegante pele clara, cabelos pretos presos em coque rígido, terno vinho escuro com camisa clara fechada e óculos finos dourados.
+**Fonte:** adaptacao/portos-de-detetives
+
+## DET-ORG-13 — Osvaldo Capanga
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: C · papel: original · ilha: Baía da Gárgula · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Baía da Gárgula
+**Facção:** Cartel Falcone
+**Via e sistema:** Acrobacia e Sombras Urbanas (arsenal_vigilante)
+**Voz:** Frases curtas e olhar quieto bloqueando a porta do clube fechado.
+**Aparência:** Homem alto e largo pele branca, nariz quebrado antigo, sobretudo preto comprido sobre terno riscado cinza e chapéu de aba curta.
+**Fonte:** adaptacao/portos-de-detetives
+
+## DET-ORG-14 — Clarissa Livreiro
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: B · papel: original · ilha: Becos de Soho na Neblina · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Becos de Soho na Neblina
+**Facção:** Rede de Soho
+**Via e sistema:** Ocultismo de Beco e Talismãs (arsenal_vigilante)
+**Voz:** Humor ácido vendendo giz grosso para marujos assustados sem prometer milagre.
+**Aparência:** Mulher madura pele clara sardenta, cabelos ruivos presos com lápis, xale escuro de lã sobre vestido simples marrom segurando livro velho amarrado.
+**Fonte:** adaptacao/portos-de-detetives
+
+## DET-ORG-15 — Ezequiel Sacristão
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: original · ilha: Catedral das Corujas · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Catedral das Corujas
+**Facção:** Rede de Soho
+**Via e sistema:** Ocultismo de Beco e Talismãs (arsenal_vigilante)
+**Voz:** Voz grave falando baixo para não acordar ecos antigos no alto dos pilares.
+**Aparência:** Idoso alto pele negra escura, barba curta branca, batina simples cinza-escura gasta e pequeno castiçal apagado nas mãos firmes.
+**Fonte:** adaptacao/portos-de-detetives
+
+## DET-ORG-16 — Dirce Herbalista
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: C · papel: original · ilha: Becos de Soho na Neblina · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Becos de Soho na Neblina
+**Facção:** Rede de Soho
+**Via e sistema:** Química Tática e Toxinas (arsenal_vigilante)
+**Voz:** Mistura sálvia, sal e cera quente avisando quem entra com passo apressado.
+**Aparência:** Mulher baixa pele parda clara, cabelos castanhos grisalhos sob lenço escuro, avental verde oliva com bolsos cheios de saquinhos e vidrinhos simples.
+**Fonte:** adaptacao/portos-de-detetives
+
+## DET-ORG-17 — Norberto Faroleiro
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: original · ilha: Ilha do Farol de Sal e Cera · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Ilha do Farol de Sal e Cera
+**Facção:** Rede de Soho
+**Via e sistema:** Ocultismo de Beco e Talismãs (arsenal_vigilante)
+**Voz:** Fala mansa lembrando navios a reforçar sal no casco antes da névoa.
+**Aparência:** Homem maduro pele clara corada pelo vento, gorro azul-marinho gasto, casaco grosso impermeável amarelo-escuro e lanterna metálica firme na mão.
+**Fonte:** adaptacao/portos-de-detetives
+
+## DET-ORG-18 — Flávio Acrobata
+`mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: B · papel: original · ilha: Blüdhaven (Cais Sujo) · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Blüdhaven (Cais Sujo)
+**Facção:** Vigias da Família Morcego
+**Via e sistema:** Acrobacia e Sombras Urbanas (arsenal_vigilante)
+**Voz:** Sorriso curto confiante testando cordas presas entre dois galpões úmidos.
+**Aparência:** Rapaz ágil pele morena, cabelos pretos curtos bagunçados, jaqueta azul-escura justa sobre blusa cinza e bobina pequena de cabo na cintura.
+**Fonte:** adaptacao/portos-de-detetives
+
+## DET-ORG-19 — Lourdes Carpinteira
+`mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: C · papel: original · ilha: Star City (Porto Verde) · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Star City (Porto Verde)
+**Facção:** Vigias da Família Morcego
+**Via e sistema:** Arqueria Tática e Cabos (arsenal_vigilante)
+**Voz:** Exige madeira seca e cera boa em todo arco antes de liberar entrega.
+**Aparência:** Mulher forte pele parda escura, bandana verde escura na testa, avental de couro sobre camisa bege e arco inacabado apoiado no ombro.
+**Fonte:** adaptacao/portos-de-detetives
+
+## DET-ORG-20 — Sérgio Arqueiro
+`mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: B · papel: original · ilha: Star City (Porto Verde) · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Star City (Porto Verde)
+**Facção:** Vigias da Família Morcego
+**Via e sistema:** Arqueria Tática e Cabos (arsenal_vigilante)
+**Voz:** Poucas palavras atentas testando direção da brisa entre pinheiros altos.
+**Aparência:** Homem atlético pele clara bronzeada, cabelos castanhos curtos, capuz verde musgo sobre túnica leve de lona e aljava simples nas costas.
+**Fonte:** adaptacao/portos-de-detetives
+
+## DET-ORG-21 — Elisa Pescadora
+`mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: E · papel: original · ilha: Blüdhaven (Cais Sujo) · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Blüdhaven (Cais Sujo)
+**Facção:** Vigias da Família Morcego
+**Via e sistema:** Acrobacia e Sombras Urbanas (arsenal_vigilante)
+**Voz:** Riso franco reparando rede furada enquanto vigia barco suspeito na entrada.
+**Aparência:** Jovem pele negra clara, tranças curtas presas com fita simples, camisa larga clara arregaçada e bota baixa de borracha junto ao trapiche.
+**Fonte:** adaptacao/portos-de-detetives
+
+## DET-ORG-22 — Caetano Barqueiro
+`mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: D · papel: original · ilha: Blüdhaven (Cais Sujo) · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Blüdhaven (Cais Sujo)
+**Facção:** Cartel Falcone
+**Via e sistema:** Estratégia de Cartel e Contingência (arsenal_vigilante)
+**Voz:** Fala mansa demais quando oferece travessia noturna sem cobrar recibo.
+**Aparência:** Homem magro pele clara, chapéu de palha escuro molhado, capa preta gasta sobre camisa listrada e vara comprida de conduzir balsa.
+**Fonte:** adaptacao/portos-de-detetives
+
+## DET-ORG-23 — Adelaide Jornalista
+`mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: C · papel: original · ilha: Docas de Metrópolis Alta · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Docas de Metrópolis Alta
+**Facção:** Guarda Honesta de Gordon
+**Via e sistema:** Dedução e Perícia de Docas (arsenal_vigilante)
+**Voz:** Voz decidida exigindo datas limpas antes de publicar denúncia no papel.
+**Aparência:** Mulher alta pele clara, cabelos castanhos lisos médios, blazer cinza elegante sobre blusa branca e bloco de notas aberto seguro na mão.
+**Fonte:** adaptacao/portos-de-detetives
+
+## DET-ORG-24 — Evaristo Engenheiro
+`mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: B · papel: original · ilha: Docas de Metrópolis Alta · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Docas de Metrópolis Alta
+**Facção:** Guarda Honesta de Gordon
+**Via e sistema:** Química Tática e Toxinas (arsenal_vigilante)
+**Voz:** Explica projetos de ponte e iluminação com orgulho calmo e objetivo.
+**Aparência:** Homem de meia-idade pele parda, bigode aparado, capacete simples claro preso no cinto, camisa azul clara e rolo de papel cinza sob o braço.
+**Fonte:** adaptacao/portos-de-detetives
+
+## DET-ORG-25 — Fátima Sentinela
+`mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: original · ilha: Docas de Metrópolis Alta · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Docas de Metrópolis Alta
+**Facção:** Guarda Honesta de Gordon
+**Via e sistema:** Arqueria Tática e Cabos (arsenal_vigilante)
+**Voz:** Postura reta vigiando cais ensolarado sem relaxar diante de barco rico.
+**Aparência:** Mulher firme pele negra escura, cabelos curtos crespos, uniforme azul-claro alinhado com cinturão escuro e binóculo compacto pendurado no peito.
+**Fonte:** adaptacao/portos-de-detetives
+
+## DET-ORG-26 — Vítor Espião
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: original · ilha: Catedral das Corujas · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Catedral das Corujas
+**Facção:** Corte das Corujas
+**Via e sistema:** Acrobacia e Sombras Urbanas (arsenal_vigilante)
+**Voz:** Sussurro educado demais escondendo adaga curta na dobra da capa.
+**Aparência:** Homem esguio pele parda clara, cabelos pretos penteados para trás, terno cinza escuro impecável e pequena máscara branca lisa presa no bolso.
+**Fonte:** adaptacao/portos-de-detetives
+
+## DET-ORG-27 — Nádia Discípula
+`mar: Novo Mundo · cultura: Portos de Detetives (DC / Vertigo) · rank: S · papel: original · ilha: Nanda Parbat (Mosteiro) · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Nanda Parbat (Mosteiro)
+**Facção:** Liga das Sombras
+**Via e sistema:** Acrobacia e Sombras Urbanas (arsenal_vigilante)
+**Voz:** Fala mínima firme seguindo passos silenciosos sobre neve fina.
+**Aparência:** Jovem atlética pele morena, cabelos pretos presos em coque alto, roupa escura ajustada com faixa cinza na cintura e espada curta limpa.
+**Fonte:** adaptacao/portos-de-detetives
+
+## DET-ORG-28 — Bento Monge
+`mar: Novo Mundo · cultura: Portos de Detetives (DC / Vertigo) · rank: S · papel: original · ilha: Nanda Parbat (Mosteiro) · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Nanda Parbat (Mosteiro)
+**Facção:** Liga das Sombras
+**Via e sistema:** Química Tática e Toxinas (arsenal_vigilante)
+**Voz:** Voz mansa alertando novatos a jamais encostar no vapor verde do fundo.
+**Aparência:** Homem maduro pele clara curtida pelo frio, cabeça raspada, túnica escura grossa de montanha e pano claro enrolado junto ao ombro.
+**Fonte:** adaptacao/portos-de-detetives
+
+## DET-ORG-29 — Luísa Mensageira
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: B · papel: original · ilha: Ilha do Farol de Sal e Cera · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Ilha do Farol de Sal e Cera
+**Facção:** Rede de Soho
+**Via e sistema:** Ocultismo de Beco e Talismãs (arsenal_vigilante)
+**Voz:** Entrega cartas seladas com cera fria correndo depressa contra o anoitecer.
+**Aparência:** Jovem pele clara sardenta, cabelos castanhos curtos, capa vermelha escura curta sobre roupa preta e bolsa de couro cruzada no peito.
+**Fonte:** adaptacao/portos-de-detetives
+
+## DET-ORG-30 — Antônio Ferreiro
+`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: C · papel: original · ilha: Ilha do Gasômetro · coleção: DETETIVES_PERSONAGENS`
+**Cultura:** Portos de Detetives (DC / Vertigo)
+**Ilha:** Ilha do Gasômetro
+**Facção:** Vigias da Família Morcego
+**Via e sistema:** Dedução e Perícia de Docas (arsenal_vigilante)
+**Voz:** Trabalha à noite ajustando ganchos sem nunca perguntar o nome do freguês.
+**Aparência:** Homem robusto pele morena, barba espessa cinza, avental escuro queimado sobre camisa cinza grossa e martelo liso curto apoiado no quadril.
+**Fonte:** adaptacao/portos-de-detetives

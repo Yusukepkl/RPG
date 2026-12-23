@@ -102,6 +102,13 @@ Vigilantes e mercenários de arsenal atuando na Grand Line:
 
 `[adaptação]` **Regra do porto calmo:** Batman é SS no West Blue, mas age apenas no crime da própria cidade e nunca resolve as batalhas de outras tripulações.
 
+## Síntese cultural, costumes e zonas — Portos de Detetives
+Sob neblina baixa, lampiões a gás e chuva constante nos cais de pedra do West Blue e da Grand Line, os Portos de Detetives movem-se entre contratos de doca, cartéis de armazém, arquivos de polícia cansada e telhados vigiados em silêncio. Nenhuma capa ali substitui treino, fôlego e mapa: o poder humano nasce de disciplina noturna, estudo de pistas, preparo antes da briga e um cinto bem arrumado.
+
+O vestuário denuncia logo o lado da calçada: capas escuras impermeáveis e botas macias nos vigias noturnos, sobretudos amarrotados com cigarreira nos investigadores de beco, ternos riscados de lã nas mesas de cartel, uniformes cinzentos gastos nos guardas honestos e túnicas discretas com capuz nos monges de Nanda Parbat. Na mesa quente servem café preto forte, pão de centeio escuro, ensopado grosso de carne com ervilha, torta salgada de rim ou peixe e chá amargo para segurar a vigília até a aurora.
+
+As sete subculturas ligam as docas de neblina de Gotham, o cais baixo de Blüdhaven, as florestas costeiras de Star City, os becos ocultistas de Soho, os cartéis de ferro, a guarda honesta e os mosteiros da Liga das Sombras, vigiando três zonas perigosas: o Pavilhão Fundo de Arkham, a Catedral das Corujas e a Caverna dos Poços de Lázaro. Na regra do mundo, toda habilidade e até o ocultismo de beco — feito de talismãs, círculos de sal e pactos cobrados caro — operam exclusivamente dentro do sistema `arsenal_vigilante`, sem sistemas paralelos, fiel ao preparo humano e aos contratos de beco deste mar.
+
 ## Fontes
 Textos em paráfrase própria, baseados nas páginas oficiais da DC Database e referências:
 - DC Database — [Batman (Bruce Wayne)](https://dc.fandom.com/wiki/Batman_(Bruce_Wayne))

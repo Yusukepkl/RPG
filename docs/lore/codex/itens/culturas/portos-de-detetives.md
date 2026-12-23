@@ -75,3 +75,201 @@
 **Falsificação:** Cópias põem pó de cobre no pavio para ficar sempre verde.
 **Quem procura:** Wálter Prado e os fiscais honestos do Porto de Cobre.
 **Descrição:** "Um farol pesado de latão escurecido com grade de ferro e base cheia de gotas secas de cera pálida. Em noite fechada, a chama clara vigia mais que qualquer guarda."
+
+## DET-ITM-01 — Cinto de Utilidades Reforçado
+`tipo: ferramenta · rank: A · sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · origem: Mansão do Morcego (Penhasco) · coleção: DETETIVES_ITENS`
+**Origem:** Mansão do Morcego (Penhasco)
+**Artesão:** Oficinas discretas de Wayne
+**Efeito:** Organiza gancho, fumaça, lupa e antídotos de acesso imediato no escuro.
+**Custo e limite:** Peso limitado e exige reposição constante em porto.
+**Falsificação:** Imitação de couro fino rasga bolsos na primeira queda.
+**Quem quer:** Batman e aliados.
+**Descrição curta:** Cinto grosso de couro escuro e fivelas de latão fosco com oito estojos pequenos.
+**Fonte:** dc.fandom.com/wiki/Utility_Belt
+
+## DET-ITM-02 — Bumerangue de Aço Escuro
+`tipo: arma · rank: C · sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · origem: Mansão do Morcego (Penhasco) · coleção: DETETIVES_ITENS`
+**Origem:** Mansão do Morcego (Penhasco)
+**Artesão:** Forjas secretas
+**Efeito:** Desarma adversários, corta corda e aciona alavanca alta à distância.
+**Custo e limite:** Inútil contra armadura pesada sem mirar junta.
+**Falsificação:** Chapa comum não volta nem corta direito no vento.
+**Quem quer:** Vigilantes da família.
+**Descrição curta:** Lâmina curva leve cinza-escura em formato de asa sem fio serrilhado.
+**Fonte:** dc.fandom.com/wiki/Batarang
+
+## DET-ITM-03 — Arco Composto de Madeira Escura
+`tipo: arma · rank: B · sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · origem: Star City (Porto Verde) · coleção: DETETIVES_ITENS`
+**Origem:** Star City (Porto Verde)
+**Artesão:** Mestres arqueiros
+**Efeito:** Permite disparos longos silenciosos com flechas táticas diversas.
+**Custo e limite:** Perde alcance sob chuva muito forte se sem cera.
+**Falsificação:** Corda barata estala no primeiro puxão forte.
+**Quem quer:** Arqueiro Verde.
+**Descrição curta:** Arco curvo fino verde-escuro com empunhadura de couro gasto e roldanas discretas.
+**Fonte:** dc.fandom.com/wiki/Green_Arrow
+
+## DET-ITM-04 — Isqueiro de Latão de Soho
+`tipo: reliquia · rank: A · sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · origem: Becos de Soho na Neblina · coleção: DETETIVES_ITENS`
+**Origem:** Becos de Soho na Neblina
+**Artesão:** Oficina velha de Londres
+**Efeito:** Acende velas rituais sob chuva fina e ajuda a queimar papel de pacto.
+**Custo e limite:** Sempre lembra dívidas antigas quando usado em ritual.
+**Falsificação:** Cópia comum apaga no primeiro sopro úmido.
+**Quem quer:** John Constantine.
+**Descrição curta:** Isqueiro retangular de latão riscado com tampa batida gasta e chama amarela firme.
+**Fonte:** dc.fandom.com/wiki/John_Constantine
+
+## DET-ITM-05 — Lupa de Mesa com Lente Dupla
+`tipo: ferramenta · rank: E · sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · origem: Ilha dos Tribunais · coleção: DETETIVES_ITENS`
+**Origem:** Ilha dos Tribunais
+**Artesão:** Artesãos de óptica
+**Efeito:** Revela rasuras sutis em recibos, selos falsos e impressões de tinta.
+**Custo e limite:** Inútil no escuro completo sem lampião próximo.
+**Falsificação:** Vidro torto distorce bordas da letra fina.
+**Quem quer:** Jim Gordon e escrivães.
+**Descrição curta:** Lupa curta de cabo escuro de madeira com aro redondo simples de latão.
+**Fonte:** adaptacao/portos-de-detetives
+
+## DET-ITM-06 — Cápsula de Fumaça Densa
+`tipo: consumivel · rank: D · sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · origem: Gotham (Porto Nevoeiro) · coleção: DETETIVES_ITENS`
+**Origem:** Gotham (Porto Nevoeiro)
+**Artesão:** Laboratório secreto
+**Efeito:** Cobre fuga silenciosa em beco ou convés em segundos.
+**Custo e limite:** Incomoda quem está perto sem máscara de pano.
+**Falsificação:** Mistura úmida solta só chiado fraco.
+**Quem quer:** Vigilantes e ladrões.
+**Descrição curta:** Cilindro pequeno metálico cinza fosco lacrado com anel curto superior.
+**Fonte:** adaptacao/portos-de-detetives
+
+## DET-ITM-07 — Frasco de Antídoto Geral
+`tipo: consumivel · rank: B · sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · origem: Mansão do Morcego (Penhasco) · coleção: DETETIVES_ITENS`
+**Origem:** Mansão do Morcego (Penhasco)
+**Artesão:** Alfred e Batman
+**Efeito:** Acalma efeitos de gases irritantes e toxinas leves comuns.
+**Custo e limite:** Não cura veneno desconhecido sem ajuste prévio.
+**Falsificação:** Soro velho separa óleo claro da água.
+**Quem quer:** Vigilantes e médicos.
+**Descrição curta:** Vidro curto âmbar grosso com tampa metálica justa e rótulo simples em branco.
+**Fonte:** adaptacao/portos-de-detetives
+
+## DET-ITM-08 — Selo de Giz e Sal Grosso
+`tipo: consumivel · rank: C · sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · origem: Becos de Soho na Neblina · coleção: DETETIVES_ITENS`
+**Origem:** Becos de Soho na Neblina
+**Artesão:** Livreiros ocultos
+**Efeito:** Traça círculos de proteção contra assombrações leves e espíritos de porto.
+**Custo e limite:** Dissolve rápido sob água salgada ou passo descuidado.
+**Falsificação:** Sal refinado comum não segura nada em mar bravo.
+**Quem quer:** Ocultistas de beco.
+**Descrição curta:** Saquinho claro de pano cru cheio de pó branco grosso ao lado de bastão curto.
+**Fonte:** adaptacao/portos-de-detetives
+
+## DET-ITM-09 — Gancho de Telhado com Cabo
+`tipo: peca_navio · rank: C · sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · origem: Blüdhaven (Cais Sujo) · coleção: DETETIVES_ITENS`
+**Origem:** Blüdhaven (Cais Sujo)
+**Artesão:** Oficinas de estaleiro
+**Efeito:** Prende firme em parapeitos, vergas e bordas de navio para escalada.
+**Custo e limite:** Faz barulho agudo se bater solto em chapa de ferro.
+**Falsificação:** Ferro fundido racha sob peso de dois adultos.
+**Quem quer:** Dick Grayson e vigias.
+**Descrição curta:** Garra pequena de três pontas escura presa a bobina firme de corda fina preta.
+**Fonte:** adaptacao/portos-de-detetives
+
+## DET-ITM-10 — Lanterna a Gás de Cobertura
+`tipo: peca_navio · rank: D · sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · origem: Ilha do Gasômetro · coleção: DETETIVES_ITENS`
+**Origem:** Ilha do Gasômetro
+**Artesão:** Fábrica do porto
+**Efeito:** Ilumina neblina espessa sem apagar sob vento lateral forte.
+**Custo e limite:** Gasta gás regularmente exigindo troca de reserva.
+**Falsificação:** Vidro fino trinca na primeira rajada de chuva fria.
+**Quem quer:** Guardas e faroleiros.
+**Descrição curta:** Lampião metálico robusto escuro com grade fina protetora e alça larga curva.
+**Fonte:** adaptacao/portos-de-detetives
+
+## DET-ITM-11 — Maça de Aço Celeste
+`tipo: arma · rank: S · sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · origem: Ilha do Farol de Sal e Cera · coleção: DETETIVES_ITENS`
+**Origem:** Ilha do Farol de Sal e Cera
+**Artesão:** Forjas antigas do céu
+**Efeito:** Arma pesada trazida das Ilhas do Céu capaz de quebrar defesa de armadura e espantar sombra.
+**Custo e limite:** Exige braço forte e treino contínuo de equilíbrio.
+**Falsificação:** Réplica de ferro comum perde equilíbrio e lasca fácil.
+**Quem quer:** Mulher-Gavião (Shayera).
+**Descrição curta:** Maça curta de cabo escuro com cabeça metálica lisa de pontas rombas douradas foscas.
+**Fonte:** dc.fandom.com/wiki/Nth_Metal
+
+## DET-ITM-12 — Café Preto Forte em Garrafa
+`tipo: consumivel · rank: E · sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · origem: Gotham (Porto Nevoeiro) · coleção: DETETIVES_ITENS`
+**Origem:** Gotham (Porto Nevoeiro)
+**Artesão:** Taverneiros da doca
+**Efeito:** Mantém inspetor cansado alerta durante ronda chuvosa comprida.
+**Custo e limite:** Causa mão trêmula se tomado sem comer nada.
+**Falsificação:** Água escura aguada não segura sono nem por uma hora.
+**Quem quer:** Jim Gordon e guardas.
+**Descrição curta:** Garrafa metálica pequena verde-escura gasta com copo de tampa simples.
+**Fonte:** adaptacao/portos-de-detetives
+
+## DET-ITM-13 — Máscara de Filtro de Carvão
+`tipo: ferramenta · rank: C · sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · origem: Gotham (Porto Nevoeiro) · coleção: DETETIVES_ITENS`
+**Origem:** Gotham (Porto Nevoeiro)
+**Artesão:** Oficinas químicas
+**Efeito:** Bloqueia gases lacrimogêneos, fumaça e poeira tóxica de armazém.
+**Custo e limite:** Abafa a voz e dificulta fôlego em corrida longa.
+**Falsificação:** Pano sem carvão deixa veneno passar em segundos.
+**Quem quer:** Detetives e bombeiros.
+**Descrição curta:** Máscara curta preta flexível com dois cartuchos redondos pequenos laterais.
+**Fonte:** adaptacao/portos-de-detetives
+
+## DET-ITM-14 — Moeda Dupla Riscada
+`tipo: reliquia · rank: D · sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · origem: Ilha dos Tribunais · coleção: DETETIVES_ITENS`
+**Origem:** Ilha dos Tribunais
+**Artesão:** Cunhagem antiga
+**Efeito:** Amuleto pessoal gasto usado por Duas-Caras em negociações secas.
+**Custo e limite:** Sem uso prático além de intimidação psicológica.
+**Falsificação:** Cópia nova não traz arranhão fundo de um lado só.
+**Quem quer:** Duas-Caras.
+**Descrição curta:** Moeda grossa prateada gasta exibindo face riscada funda em cruz simples.
+**Fonte:** dc.fandom.com/wiki/Two-Face
+
+## DET-ITM-15 — Soro de Vigor em Ampola
+`tipo: consumivel · rank: A · sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · origem: Nanda Parbat (Mosteiro) · coleção: DETETIVES_ITENS`
+**Origem:** Nanda Parbat (Mosteiro)
+**Artesão:** Laboratórios de mercenário
+**Efeito:** Multiplica força muscular temporariamente para enfrentar cerco pesado.
+**Custo e limite:** Cobra dor severa nos músculos e risco sério de vício.
+**Falsificação:** Líquido turvo comum causa apenas enjoo forte.
+**Quem quer:** Bane.
+**Descrição curta:** Tubo pequeno de vidro grosso cheio de fluido verde translúcido com tampa metálica.
+**Fonte:** dc.fandom.com/wiki/Venom_(Drug)
+
+## DET-ITM-16 — Caderno de Cópia de Provas
+`tipo: ferramenta · rank: E · sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · origem: Ilha dos Tribunais · coleção: DETETIVES_ITENS`
+**Origem:** Ilha dos Tribunais
+**Artesão:** Papelarias velhas
+**Efeito:** Papel encerado resistente à chuva para registrar depoimentos na rua.
+**Custo e limite:** Página molhada demais ainda borra lápis macio.
+**Falsificação:** Caderno escolar comum desmancha no primeiro temporal.
+**Quem quer:** Guardas honestos e repórteres.
+**Descrição curta:** Caderno compacto de capa dura cinza preso por fita simples de pano escuro.
+**Fonte:** adaptacao/portos-de-detetives
+
+## DET-ITM-17 — Bastão Retrátil de Choque Leve
+`tipo: arma · rank: B · sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · origem: Blüdhaven (Cais Sujo) · coleção: DETETIVES_ITENS`
+**Origem:** Blüdhaven (Cais Sujo)
+**Artesão:** Oficina de Dick Grayson
+**Efeito:** Par de bastões curtos ágeis ótimos para desarme limpo em corredores.
+**Custo e limite:** Pede troca periódica de carga em oficina.
+**Falsificação:** Cano metálico comum dobra contra porrete pesado.
+**Quem quer:** Dick Grayson.
+**Descrição curta:** Dois bastões finos pretos lisos com detalhe azul discreto e empunhadura firme.
+**Fonte:** dc.fandom.com/wiki/Escrima_Sticks
+
+## DET-ITM-18 — Baralho de Velas de Cera Negra
+`tipo: consumivel · rank: C · sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · origem: Becos de Soho na Neblina · coleção: DETETIVES_ITENS`
+**Origem:** Becos de Soho na Neblina
+**Artesão:** Boticas rituais
+**Efeito:** Velas lentas que não apagam fácil durante vigília ou leitura de sigilo.
+**Custo e limite:** Cheiro forte revela esconderijo fechado.
+**Falsificação:** Parafina barata pinga demais e apaga no vento.
+**Quem quer:** Ocultistas de Soho.
+**Descrição curta:** Conjunto pequeno de velas escuras curtas amarradas juntas com fio de cânhamo.
+**Fonte:** adaptacao/portos-de-detetives

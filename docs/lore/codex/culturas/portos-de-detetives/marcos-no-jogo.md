@@ -92,3 +92,67 @@
 [mestre] **Lucrar 3:** Três papéis encharcados. O nome num deles é de alguém que o bando já viu sorrir no jornal.
 [mestre] **Assistir 2:** Uma mão de pedra oferece uma pena ao cozinheiro. O bando inteiro diz não ao mesmo tempo.
 <!-- dados: {"_col":"CULTURE_MILESTONES","_ord":65,"key":"11-6","culture":11,"n":6,"title":"O mesmo contrato três vezes","region":"Portal do Inferno","figures":["CAN-JOHN-CONSTANTINE","CAN-ARQUEIRO-VERDE-OLIVER-QUEEN","CAN-EXTERMINADOR-SLADE-WILSON"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["shock:ataque:5"]],"melhor":["§Fim melhor 1",["paz"]],"pior":["§Fim pior 1",["shock:ataque:8","ferido:CAN-JOHN-CONSTANTINE"]],"ajudar":["Segurar a escada enquanto ele fala","{3} cumpre contrato até o fim","ferida","§Ajudar 4"],"atrapalhar":["Contar o truque a um dos barqueiros","§Atrapalhar 2","nome","§Atrapalhar 4","paga"],"lucrar":["Pegar dívida de rico que caiu na água","O rico não vai querer lembrar","§Lucrar 3"],"assistir":["Ficar longe e não assinar nada","§Assistir 2"]}} -->
+
+## DET-MAR-01 — A Noite do Arquivo Molhado
+`cultura: Portos de Detetives (DC / Vertigo) · região: West Blue · figuras: DET-CAN-barbara-gordon, DET-ORG-02 · coleção: DETETIVES_MARCOS`
+[mestre] **Boato:** Corre conversa tensa de que caixas de processo sumiram do sótão úmido de {ilha} antes do amanhecer.
+[mestre] **Sinal:** Chove fino sobre a escada de pedra em {ilha}; {1} confere recibos sob lanterna enquanto {2} escuta o corredor.
+[mestre] **Fim padrão 1:** Os documentos principais são salvos a tempo em {ilha} mesmo com páginas encharcadas.
+[mestre] **Fim melhor 1:** {1} descobre o recibo secreto escondido no fundo da caixa em {ilha}.
+[mestre] **Fim pior 1:** A fechadura cede no escuro em {ilha} e metade dos processos vira cinza molhada.
+[mestre] **Ajudar 1:** Secar os volumes e proteger a escada até o dia clarear
+[mestre] **Ajudar 4:** O esforço discreto mantém a verdade viva para o julgamento.
+[mestre] **Atrapalhar 1:** Apagar a lamparina do corredor para causar confusão
+[mestre] **Atrapalhar 4:** A fuga bagunça as provas e irrita todos os guardas honestos.
+[mestre] **Lucrar 1:** Cobrar caro por um transporte rápido dos arquivos secos
+[mestre] **Lucrar 3:** As moedas entram depressa mas criam desconfiança no cartório.
+[mestre] **Assistir 1:** Esperar abrigado sob o arco de pedra da praça
+[mestre] **Assistir 2:** Dá para sentir quanto custa manter um papel limpo em cais podre.
+
+## DET-MAR-02 — A Dívida das Velas em Soho
+`cultura: Portos de Detetives (DC / Vertigo) · região: West Blue · figuras: DET-CAN-zatanna-zatara, DET-ORG-14 · coleção: DETETIVES_MARCOS`
+[mestre] **Boato:** Boticários comentam que todas as velas escuras de {ilha} apagaram juntas quando um navio cruzou a névoa.
+[mestre] **Sinal:** Cheiro de cera fria toma a rua estreita de {ilha}; {1} traça giz seco no batente enquanto {2} vigia a porta.
+[mestre] **Fim padrão 1:** O selo segura firme até o amanhecer em {ilha} e a rua volta ao normal.
+[mestre] **Fim melhor 1:** {1} encerra o contrato antigo em {ilha} livrando o bairro de azar futuro.
+[mestre] **Fim pior 1:** A linha de sal molha na chuva em {ilha}, obrigando todos a abandonar o beco.
+[mestre] **Ajudar 1:** Trazer sal grosso seco e segurar lona contra a garoa
+[mestre] **Ajudar 4:** As mangas molham mas a rua inteira dorme aliviada.
+[mestre] **Atrapalhar 1:** Pisar no círculo achando que era brincadeira de rua
+[mestre] **Atrapalhar 4:** Um vento gelado apaga tudo cobrando desculpas apressadas.
+[mestre] **Lucrar 1:** Vender velas extras e fósforos guardados a bordo
+[mestre] **Lucrar 3:** O lucro fecha rápido na pressa da noite fria.
+[mestre] **Assistir 1:** Observar da varanda seca em frente à livraria
+[mestre] **Assistir 2:** Mostra claramente que cada ajuda ocultista pede atenção dobrada.
+
+## DET-MAR-03 — As Flechas de Outono em Star City
+`cultura: Portos de Detetives (DC / Vertigo) · região: Grand Line · figuras: DET-CAN-canario-negro-dinah, DET-ORG-19 · coleção: DETETIVES_MARCOS`
+[mestre] **Boato:** Arqueiros contam que alguém cortou cordas de barcos pobres em {ilha} às vésperas da feira.
+[mestre] **Sinal:** Lanternas balançam entre pinheiros em {ilha}; {1} observa os telhados atentos enquanto {2} confere nós novos.
+[mestre] **Fim padrão 1:** Os pescadores amarram seus botes a tempo em {ilha} salvando o sustento da semana.
+[mestre] **Fim melhor 1:** {1} identifica o sabotador no alto do muro em {ilha}, devolvendo paz à feira.
+[mestre] **Fim pior 1:** Três barcas soltas batem no píer em {ilha}, gerando prejuízo grande.
+[mestre] **Ajudar 1:** Oferecer corda firme e revezar a ronda perto das docas
+[mestre] **Ajudar 4:** A cooperação sincera garante amizade no porto verde.
+[mestre] **Atrapalhar 1:** Soltar boato falso apontando um pescador inocente
+[mestre] **Atrapalhar 4:** A confusão separa vizinhos e estraga o movimento do mercado.
+[mestre] **Lucrar 1:** Vender cabos reservas por bom preço na manhã seguinte
+[mestre] **Lucrar 3:** O comércio fecha bem ajudando quem ficou sem linha.
+[mestre] **Assistir 1:** Acompanhar em silêncio sentado sobre caixa vazia
+[mestre] **Assistir 2:** Fica claro quem protege o bairro por respeito verdadeiro.
+
+## DET-MAR-04 — A Ronda Fria em Nanda Parbat
+`cultura: Portos de Detetives (DC / Vertigo) · região: Novo Mundo · figuras: DET-CAN-talia-al-ghul, DET-ORG-27 · coleção: DETETIVES_MARCOS`
+[mestre] **Boato:** Viajantes relatam que tambores pararam de soar no pátio alto de {ilha} durante a nevasca.
+[mestre] **Sinal:** Neve cobre os degraus lisos em {ilha}; {1} ajusta a espada curta enquanto {2} fecha o portão lateral.
+[mestre] **Fim padrão 1:** A guarda mantém disciplina silenciosa em {ilha} sem deixar visitantes cruzarem.
+[mestre] **Fim melhor 1:** {1} liberta passagem curta para um curandeiro ferido em {ilha}.
+[mestre] **Fim pior 1:** A nevasca fecha a trilha em {ilha}, isolando viajantes até o vento acalmar.
+[mestre] **Ajudar 1:** Limpar neve dos degraus principais dividindo chá quente
+[mestre] **Ajudar 4:** A postura firme rende respeito silencioso do mosteiro.
+[mestre] **Atrapalhar 1:** Gritar no pátio tentando chamar atenção dos mestres
+[mestre] **Atrapalhar 4:** O eco frio encerra qualquer acolhida na hora.
+[mestre] **Lucrar 1:** Trocar lã seca e mantimentos por ervas raras
+[mestre] **Lucrar 3:** A negociação sai direta sem sobra de conversa.
+[mestre] **Assistir 1:** Aguardar em silêncio atrás das lanternas da entrada
+[mestre] **Assistir 2:** Dá para ver que ali ninguém gasta fôlego à toa.

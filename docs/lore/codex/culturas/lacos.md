@@ -638,3 +638,12 @@
 **Pelas costas:** "Quem promete segurança trancando gente diferente nunca para na primeira porta."
 **Cena de porto:** Num cais silencioso de pedra, um vigia de luvas amarelas acompanha de longe a ronda organizada de sentinelas.
 **História do laço:** Um mal-entendido num posto costeiro quase virou prisão injusta até diplomatas de Ionia intercederem.
+
+## DET-LAC-runeterra — Portos de Detetives × Runeterra
+`cultura: Portos de Detetives (DC / Vertigo) · par: Runeterra · coleção: DETETIVES_LACOS`
+**Tom:** comércio
+**Motivo:** Investigadores de Gotham e inspetores de Piltover trocam lupas, cadernos cifrados e contratos contra contrabando.
+**Troca:** Óptica de precisão, mapas de beco, antídotos rápidos e remessas seladas de tinta seca.
+**Pelas costas:** "Os policiais de lá gostam demais de uniforme brilhante, mas pelo menos conferem recibo."
+**Cena de porto:** Sob chuva fina no trapiche, um inspetor de gabardina compara recibos de carga com uma agente atenta de Piltover.
+**História do laço:** Uma apreensão conjunta num armazém antigo rendeu acordo duradouro contra contrabandistas de ambos os mares.

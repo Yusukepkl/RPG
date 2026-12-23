@@ -3905,3 +3905,13 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 **Clima e vizinhos:** Calor úmido dentro da selva sob paredes externas glaciais.
 **Rivalidades:** Rivalidade entre protetores locais e mercenários invasores.
 **Fonte:** x-men.fandom.com/wiki/Savage_Land
+
+## DET-ILH-nanda-parbat-mosteiro — Nanda Parbat (Mosteiro)
+`mar: Novo Mundo · cultura: Portos de Detetives (DC / Vertigo) · subcultura: Mosteiros da Liga das Sombras · tier: A–SSS · tipo: ilha · coleção: DETETIVES_ILHAS`
+**Autoridade:** Mestres antigos do mosteiro alto
+**Economia:** Chás de serra, cópias manuscritas e treino fechado
+**Conflito atual:** Disputa interna sobre até onde levar a limpeza severa do mundo.
+**História:** Mosteiro escalonado de madeira escura encravado entre picos gelados silenciosos.
+**Clima e vizinhos:** Ar rarefeito frio e nevascas súbitas curtas.
+**Rivalidades:** Rixa filosófica profunda contra vigilantes que defendem julgamento civil.
+**Fonte:** dc.fandom.com/wiki/Nanda_Parbat

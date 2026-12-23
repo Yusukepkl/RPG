@@ -291,3 +291,21 @@
 **Virada do quinto estágio:** Pouquíssimos nomes alcançam escala sem teto aparente na própria especialidade.
 **Sinal do dom:** O ar vibra denso antes mesmo do movimento físico começar.
 **Fonte:** x-men.fandom.com/wiki/Omega-level_Mutants
+
+## DET-EST-detetive-da-noite — Ofício do Detetive da Noite
+`sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_ESTAGIOS`
+**Estágios:** Observador de Rua → Patrulheiro de Cinto → Investigador Veterano → Estrategista da Neblina → Mestre da Contingência
+**Virada do terceiro estágio:** O terceiro passo constrói mapa próprio de informantes e planos contra rivais fortes.
+**Virada do quarto estágio:** Falta segurar calma fria quando o plano quebra em meio a chuva e tiros.
+**Virada do quinto estágio:** O auge contém adversários acima da força humana apenas com preparo e precisão.
+**Sinal do dom:** Silêncio rápido sobre telhado molhado seguido de pista clara largada na mesa.
+**Fonte:** dc.fandom.com/wiki/Batman_(Bruce_Wayne)
+
+## DET-EST-pacto-de-ocultista — Trilha do Pacto de Ocultista
+`sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_ESTAGIOS`
+**Estágios:** Aprendiz de Giz → Vendedor de Amuleto → Exorcista de Beco → Mestre de Contratos → Portador de Dívidas
+**Virada do terceiro estágio:** Todo passo firme exige ler a letra pequena antes de riscar qualquer círculo.
+**Virada do quarto estágio:** Falta aceitar que o custo sempre chega mesmo para quem jura controlar tudo.
+**Virada do quinto estágio:** O nível máximo encara terrores do Portal sem recuar, pagando preço em cada passo.
+**Sinal do dom:** Cheiro breve de enxofre e giz claro apagando maldição sob chuva fina.
+**Fonte:** dc.fandom.com/wiki/John_Constantine
