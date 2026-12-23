@@ -121,33 +121,26 @@ t('RNK-04: preço segue o rank — faixas encostadas e crescentes, e todo preço
   assert.ok(r.nikaVsMythic[0] > r.nikaVsMythic[1], 'fruta SSS sempre mais cara que qualquer S');
 });
 
-t('RNK-05: loot da ilha respeita o teto (rank da ilha + 2) e o mais forte sai menos; mercado negro vende fruta real do catálogo', () => {
+t('RNK-05: loot da ilha respeita o teto (rank da ilha + 2) e o mais forte sai menos; a peça sai do catálogo', () => {
   const sb = boot();
   const r = run(sb, `(() => {
     const pe = window.UVP_PROCEDURAL_ENGINE;
     // Mapa único: o local é uma ilha real do atlas; leva o navio a uma ilha de rank E da East Blue.
     state.islandCode = ALL_ISLANDS.find(i => i.tier === 'E' && i.sea === 'East Blue' && !i.locId).code;
-    const ranks = [];
-    for (let i = 0; i < 60; i++) { const g = pe.generateProceduralItem({ salt: 'loot-' + i, persist: false }); if (g.ok) ranks.push(g.item.tier); }
+    const ranks = []; const found = [];
+    for (let i = 0; i < 60; i++) { const g = pe.generateProceduralItem({ salt: 'loot-' + i, persist: false }); if (g.ok) { ranks.push(g.item.tier); found.push(g.item.itemId); } }
     const count = (k) => ranks.filter(x => x === k).length;
-    const fruits = [];
-    for (let i = 0; i < 12; i++) { const g = pe.generateProceduralItem({ allowBlackMarketFruit: true, salt: 'bm-' + i, persist: false }); if (g.ok) fruits.push(g.item); }
-    const catalogNames = new Set(FRUITS_CATALOG.map(f => f.name));
     return {
       n: ranks.length, cap: maxLootRankForIsland('E'), above: ranks.filter(x => RANK_TIERS.indexOf(x) > RANK_TIERS.indexOf('C')).length,
       d: count('D'), c: count('C'),
-      fruitsReal: fruits.every(f => catalogNames.has(f.name)),
-      fruitRanks: fruits.every(f => ['A', 'S', 'SS'].includes(f.tier)),
-      fruitPrices: fruits.every(f => { const b = RANK_RULES.priceBand.fruit[f.tier]; return f.price >= b[0] && f.price < b[1]; })
+      real: found.every(x => Boolean(findCatalogItem(x)) && !findCatalogItem(x).curated)
     };
   })()`);
   assert.ok(r.n >= 50);
   assert.equal(r.cap, 'C');
   assert.equal(r.above, 0, 'nada acima de C numa ilha E');
   assert.ok(r.d > r.c, 'D (mais fraco) sai mais que C: ' + r.d + ' x ' + r.c);
-  assert.equal(r.fruitsReal, true);
-  assert.equal(r.fruitRanks, true);
-  assert.equal(r.fruitPrices, true);
+  assert.equal(r.real, true);
 });
 
 t('RNK-06: sorteio de frutas da criação usa o peso do rank — SS aparece bem menos que S, e cada opção mostra o rank', () => {

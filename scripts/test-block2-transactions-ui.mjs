@@ -2,8 +2,8 @@
 /**
  * Bloco 2 — Validação Real do Núcleo Transacional e Causal em 100% das Ações de Gameplay e UI:
  * - Parte A (VM Node): advanceScene, idempotência, stale-scene guard, rollback real,
- *   setCurrentIsland, pulseLivingWorld, triggerRandomLivingEvent, triggerCrewClash,
- *   challengeTitleSeat, applyCrewActivity (com sincronia de casco).
+ *   setCurrentIsland, pulseLivingWorld, triggerRandomLivingEvent, briga semanal de bandos,
+ *   trono tomado em luta, applyCrewActivity (com sincronia de casco).
  * - Parte B (Chromium Real via CDP): cliques reais em #btn-start-campaign, .opt-btn,
  *   .rc-accept-btn, .bm-buy-btn, #btn-take-loan, .pr-btn, #btn-mh-bribe, #btn-mh-hide,
  *   #btn-sv-resupply, #btn-sv-day e importação de save em #import-json-file.
@@ -359,7 +359,7 @@ await test('A4. setCurrentIsland executa transacionalmente, grava causa e rejeit
   assert.equal(rBlocked.blockedByCausality, true);
 });
 
-await test('A5. pulseLivingWorld, triggerRandomLivingEvent, triggerCrewClash, challengeTitleSeat e applyCrewActivity são transacionais', () => {
+await test('A5. pulseLivingWorld, triggerRandomLivingEvent, briga de bandos, trono tomado em luta e applyCrewActivity são transacionais', () => {
   const s = vm.runInContext('state', sb);
   const txStart = sb.window.UVP_TRANSACTION_ENGINE.getStats().committed;
   s.meta.hull = 72;
@@ -373,26 +373,30 @@ await test('A5. pulseLivingWorld, triggerRandomLivingEvent, triggerCrewClash, ch
   const eRes = sb.triggerRandomLivingEvent('teste-bloco2');
   assert.equal(eRes.ok, true);
 
-  const cRes = sb.triggerCrewClash();
-  assert.equal(cRes.ok, true);
+  // A briga semanal de bandos sai do relógio: em oito dias cai pelo menos uma.
+  assert.equal(sb.window.UVP_WORLD_SIM.advanceDays(8, 'teste-bloco2').ok, true);
 
-  // Rejeição remota (trava canônica noRemoteDuelOrSeatClaim) e sem convite da Marinha
-  const tRemote = sb.challengeTitleSeat('shichibukai', 1, { challengerName: 'Kairo', marineInvited: true });
-  assert.equal(tRemote.allowed, false);
-  assert.equal(tRemote.reason, 'noRemoteDuelOrSeatClaim');
-
-  const tDeny = sb.challengeTitleSeat('shichibukai', 1, { isNarratorEvent: true, challengerName: 'Kairo', marineInvited: false });
-  assert.equal(tDeny.allowed, false);
-
-  // Aprovação com evento narrativo e convite oficial da Marinha
-  const tRes = sb.challengeTitleSeat('shichibukai', 1, {
-    isNarratorEvent: true,
-    challengerName: 'Kairo',
-    marineInvited: true,
-    respectStory: true,
-    hasFeatsFamePower: true
-  });
-  assert.equal(tRes.allowed, true);
+  // Trono de Imperador só muda por luta de perto: de longe nada acontece, na mesma ilha o assento é tomado.
+  const NPC = sb.window.UVP_NPC_ENGINE;
+  NPC.meet('CAN-SHANKS', {});
+  const shanks = NPC.findKnown('CAN-SHANKS');
+  const beat = () => {
+    delete s.enginesV6.combat.actorVitals[shanks.id];
+    for (let i = 0; i < 400; i++) {
+      s.enginesV6.combat.playerFatigue = 0; s.enginesV6.combat.playerStamina = 100;
+      const r = sb.window.UVP_COMBAT_RESOLVER.resolveTurn({ attackerId: 'PLAYER', defenderId: shanks.id, techniqueId: 'TEC-001', surpriseBonus: 40 });
+      assert.equal(r.ok, true, r.msg);
+      if (r.result.defenderDefeated) return;
+    }
+    assert.fail('a luta não terminou');
+  };
+  const throne = () => s.yonkou.some(y => y.origin === 'Jogador');
+  shanks.islandCode = 'GL-395';
+  beat();
+  assert.equal(throne(), false);
+  shanks.islandCode = s.islandCode;
+  beat();
+  assert.equal(throne(), true);
 
   // O evento aleatório pode ter gasto casco (combate): a manutenção soma 3 ao casco de antes dela.
   const hullBefore = s.meta.hull;

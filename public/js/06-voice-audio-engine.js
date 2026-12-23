@@ -22,6 +22,360 @@ const NARRATIVE_CONTRACT_LOCKS = Object.freeze({
   hashChainedLedgerEvents: true
 });
 
+// === UVP_AUDIO (som do jogo: um contexto só, voz, ambiente e efeitos · docs/audio/trilha-e-efeitos-sonoros.md) ===
+// O áudio só escuta o barramento e lê o estado; nunca escreve nele. As escolhas do jogador ficam no
+// aparelho (UVP_STORE), não no save. Ambiente e efeitos são sintetizados aqui (ruído filtrado e batidas
+// curtas): o repositório não traz arquivo de som, então ainda não existe barramento de música.
+(function initUvpAudio() {
+  'use strict';
+  if (typeof window === 'undefined' || !window.UVP || window.UVP_AUDIO) return;
+  const UVP = window.UVP;
+
+  const BUSES = Object.freeze(['voice', 'ambience', 'effects']);
+  const CHANNELS = Object.freeze(['ondas', 'vento', 'chuva', 'madeira', 'porto']);
+  /** Som ligado para quem nunca escolheu (decisão do Jhon, 2026-12-20). */
+  const DEFAULTS = Object.freeze({ on: true, master: 0.6, voice: 1, ambience: 1, effects: 1 });
+  const TUNING = Object.freeze({
+    /** Nível alvo de cada barramento, em dB (guia de áudio, seção 3). */
+    busDb: Object.freeze({ voice: 0, ambience: -18, effects: -10 }),
+    /** Quanto cada barramento abaixa enquanto alguém fala. */
+    duckDb: Object.freeze({ voice: 0, ambience: -6, effects: -3 }),
+    duckReturnMs: 600, crossfadeMs: 2000, accentSec: Object.freeze([20, 60]), effectGapMs: 1500, volumeStep: 0.1,
+    dayFilterHz: 8500, nightFilterHz: 1400
+  });
+
+  // Mistura dos cinco canais de ambiente (0 a 1). accents são sons soltos que tocam de vez em quando.
+  const preset = (ondas, vento, chuva, madeira, porto, accents, filterHz) => Object.freeze({
+    channels: Object.freeze({ ondas, vento, chuva, madeira, porto }), accents: Object.freeze(accents || []), filterHz: filterHz || null
+  });
+  const PRESETS = Object.freeze({
+    calmaria: preset(0.45, 0.15, 0, 0.2, 0.1, ['madeira_range']),
+    mar_aberto: preset(0.8, 0.45, 0, 0.5, 0, ['madeira_range']),
+    mar_parado: preset(0.15, 0.03, 0, 0.5, 0, ['madeira_range']),
+    ventania: preset(0.7, 0.9, 0, 0.6, 0, ['madeira_range']),
+    chuva_conves: preset(0.5, 0.35, 0.8, 0.35, 0, ['madeira_range']),
+    chuva_porto: preset(0.3, 0.25, 0.75, 0.1, 0.25, ['sinos_porto']),
+    tempestade: preset(1, 1, 1, 0.8, 0, ['trovao_distante', 'madeira_range']),
+    abismo: preset(0.35, 0.1, 0, 0.35, 0, ['sino_boia'], 900),
+    gelo: preset(0.3, 0.8, 0, 0.3, 0.05, ['madeira_range'], 5200),
+    forja: preset(0.2, 0.3, 0, 0.15, 0.35, ['bigorna'], 3200),
+    floresta: preset(0.15, 0.45, 0, 0.05, 0.05, []),
+    porto: preset(0.4, 0.2, 0, 0.25, 0.7, ['sinos_porto']),
+    noite_porto: preset(0.4, 0.15, 0, 0.3, 0.25, ['sinos_porto']),
+    subterraneo: preset(0.3, 0, 0, 0.2, 0.1, [], 900),
+    ceu: preset(0, 0.7, 0, 0.05, 0.1, []),
+    inferno: preset(0, 0.6, 0, 0.1, 0, ['corrente'], 700)
+  });
+
+  const WEATHER_PRESET = Object.freeze({
+    tempestade: 'tempestade', ciclone: 'tempestade', anomalia: 'tempestade', nevoeiro: 'abismo', nevasca: 'gelo',
+    cinzas: 'forja', vento_proa: 'ventania', correnteza: 'subterraneo'
+  });
+  const BIOME_PRESET = Object.freeze([
+    [/vulc|fogo|magma|lava|cinza|brasa|forja/, 'forja'],
+    [/gelo|neve|inverno|glacial|ártico/, 'gelo'],
+    [/florest|selva|bambu|mata/, 'floresta']
+  ]);
+
+  /** Preset de ambiente de um lugar e de uma hora. Pura. minute é o minuto do dia (0 a 1439). */
+  function presetFor({ weather = 'ceu_aberto', atSea = false, islandType = '', region = '', minute = 720 } = {}) {
+    const night = minute >= 1140 || minute < 300;
+    let id = null;
+    if (region === 'Inferno' || region === 'Portal do Inferno') id = 'inferno';
+    else if (region === 'Ilha dos Homens-Peixe') id = 'subterraneo';
+    else if (WEATHER_PRESET[weather]) id = WEATHER_PRESET[weather];
+    else if (weather === 'chuva') id = atSea ? 'chuva_conves' : 'chuva_porto';
+    else if (region === 'Ilhas do Céu') id = 'ceu';
+    else if (atSea) id = weather === 'calmaria' ? 'mar_parado' : 'mar_aberto';
+    else {
+      const biome = BIOME_PRESET.find(([rx]) => rx.test(String(islandType).toLowerCase()));
+      id = biome ? biome[1] : (night ? 'noite_porto' : (weather === 'calmaria' ? 'calmaria' : 'porto'));
+    }
+    const base = PRESETS[id];
+    const hourHz = night ? TUNING.nightFilterHz : TUNING.dayFilterHz;
+    return { id, night, channels: base.channels, accents: base.accents, filterHz: Math.min(hourHz, base.filterHz || hourHz) };
+  }
+
+  /** O que tocar agora, lido do estado. Guerra declarada na ilha acrescenta canhões ao longe. */
+  function mixFor(s) {
+    const w = weatherViewFor(s);
+    const isl = s.currentIsland || {};
+    const live = s.islandStates && isl.name ? s.islandStates[isl.name] : null;
+    const mix = presetFor({
+      weather: w.kind, region: w.region, atSea: w.atSea,
+      islandType: [isl.islandType, isl.name, isl.background].filter(Boolean).join(' '),
+      minute: s.enginesV6 && s.enginesV6.worldSim && Number.isFinite(s.enginesV6.worldSim.minute) ? s.enginesV6.worldSim.minute : 720
+    });
+    const war = Boolean(live && live.warStatus === 'conflito ativo');
+    return { ...mix, war, accents: war ? [...mix.accents, 'canhao'] : [...mix.accents] };
+  }
+
+  // Receita de cada efeito: camadas curtas de ruído filtrado (n) ou de corpo ressonante (t).
+  // [tipo, início s, duração s, frequência Hz, Q ou queda de tom, volume]
+  const EFFECTS = Object.freeze({
+    virar_pagina: [['n', 0, 0.16, 3200, 0.7, 0.5], ['n', 0.1, 0.15, 5200, 0.9, 0.35]],
+    pena_risca: [['n', 0, 0.09, 4200, 3, 0.4], ['n', 0.12, 0.08, 4800, 3, 0.35], ['n', 0.23, 0.12, 3900, 3, 0.4]],
+    madeira_range: [['t', 0, 0.5, 180, 0.8, 0.22], ['n', 0, 0.5, 420, 14, 0.5]],
+    trovao_distante: [['n', 0, 2.6, 90, 0.7, 1], ['n', 0.25, 1.8, 160, 0.8, 0.6]],
+    sinos_porto: [['t', 0, 1.8, 880, 1, 0.22], ['t', 0, 1.4, 2210, 1, 0.09], ['t', 0.7, 1.8, 880, 1, 0.16]],
+    sino_boia: [['t', 0, 2.2, 520, 1, 0.2], ['t', 0, 1.6, 1390, 1, 0.07]],
+    canhao: [['n', 0, 1.2, 110, 0.7, 1], ['t', 0, 0.7, 62, 0.6, 0.5]],
+    bigorna: [['t', 0, 0.7, 1480, 1, 0.16], ['t', 0, 0.5, 3920, 1, 0.08], ['n', 0, 0.03, 5000, 0.7, 0.4]],
+    corrente: [['n', 0, 0.09, 2600, 6, 0.5], ['n', 0.13, 0.09, 2200, 6, 0.45], ['n', 0.28, 0.14, 1900, 6, 0.5]],
+    ancora: [['n', 0, 0.1, 1800, 5, 0.5], ['n', 0.15, 0.1, 1700, 5, 0.5], ['n', 0.3, 0.1, 1600, 5, 0.5], ['n', 0.5, 0.9, 500, 0.7, 0.7]],
+    jornal_chega: [['n', 0, 0.12, 900, 0.8, 0.45], ['n', 0.16, 0.12, 1000, 0.8, 0.4], ['n', 0.36, 0.25, 3600, 0.8, 0.45]],
+    cartaz_pregado: [['n', 0, 0.12, 3400, 0.8, 0.4], ['t', 0.2, 0.09, 230, 0.6, 0.6], ['t', 0.42, 0.09, 230, 0.6, 0.6]],
+    murmurio_boato: [['n', 0, 0.3, 620, 5, 0.35], ['n', 0.25, 0.35, 780, 5, 0.3], ['n', 0.55, 0.3, 560, 5, 0.25]],
+    moeda: [['t', 0, 0.25, 3150, 1, 0.1], ['t', 0.07, 0.3, 4210, 1, 0.08]],
+    golpe_seco: [['n', 0, 0.1, 700, 0.8, 0.8], ['t', 0, 0.14, 120, 0.5, 0.6]],
+    selo_cera: [['t', 0, 0.18, 150, 0.6, 0.5], ['n', 0.02, 0.2, 900, 0.7, 0.3]],
+    madeira_oca: [['t', 0, 0.12, 310, 0.8, 0.45]]
+  });
+  /** Evento do mundo → efeito. */
+  const EVENT_EFFECT = Object.freeze({
+    SCENE_ADVANCED: 'pena_risca', VOYAGE_DEPARTED: 'ancora', VOYAGE_ARRIVED: 'sinos_porto', NATURAL_DISASTER: 'trovao_distante',
+    NEWS_EDITION_DELIVERED: 'jornal_chega', BOUNTY_ISSUED: 'cartaz_pregado', RUMOR_PROPAGATED: 'murmurio_boato',
+    GEAR_BOUGHT: 'moeda', GEAR_SOLD: 'moeda', PORT_RESUPPLY_DONE: 'moeda', PORT_TRADE_EXECUTED: 'moeda',
+    GEAR_FORGED: 'bigorna', CRAFT_RECIPE_DONE: 'bigorna', GEAR_REPAIRED: 'bigorna', COMBAT_TURN_RESOLVED: 'golpe_seco',
+    POWER_STAGE_UP: 'selo_cera', CREW_RECRUITED: 'selo_cera', CREW_MEMBER_CAPTURED: 'corrente', CATASTROPHE_TRIGGERED: 'sino_boia'
+  });
+  /** Eventos que podem mudar lugar, tempo ou hora: o ambiente é refeito. */
+  const SYNC_EVENTS = Object.freeze([
+    'CAMPAIGN_STARTED', 'SAVE_RESTORED', 'SAVE_IMPORTED', 'SCENE_ADVANCED', 'WORLD_DAYS_ADVANCED', 'WEATHER_FRONT_CHANGED',
+    'ISLAND_CHANGED', 'VOYAGE_DEPARTED', 'VOYAGE_ARRIVED', 'WORLD_EVENT_PROPAGATED'
+  ]);
+
+  const dbToGain = (db) => Math.pow(10, db / 20);
+  const unit = (v, fallback) => UVP.utils.clamp(Number.isFinite(Number(v)) ? Number(v) : fallback, 0, 1);
+  const say = (e, where) => UVP.diag.log('audio:' + where, e);
+
+  let ctx = null;
+  let graph = null;
+  let ducking = false;
+  let current = null;
+  let accentTimer = null;
+  let accentIndex = 0;
+  let listening = false;
+  const lastPlayed = {};
+
+  function getSettings() {
+    const saved = window.UVP_STORE.loadPrefs().sound;
+    const s = saved && typeof saved === 'object' ? saved : {};
+    return {
+      on: typeof s.on === 'boolean' ? s.on : DEFAULTS.on,
+      master: unit(s.master ?? DEFAULTS.master, DEFAULTS.master),
+      voice: unit(s.voice ?? DEFAULTS.voice, DEFAULTS.voice),
+      ambience: unit(s.ambience ?? DEFAULTS.ambience, DEFAULTS.ambience),
+      effects: unit(s.effects ?? DEFAULTS.effects, DEFAULTS.effects)
+    };
+  }
+  /** Ganho final de cada barramento com as escolhas do jogador e a fala em curso. Pura sobre settings. */
+  function gainsFor(settings, isDucking) {
+    const out = { master: settings.on ? settings.master : 0 };
+    BUSES.forEach(b => { out[b] = settings[b] * dbToGain(TUNING.busDb[b] + (isDucking ? TUNING.duckDb[b] : 0)); });
+    return out;
+  }
+  function ramp(param, value, ms) {
+    const now = ctx.currentTime;
+    param.cancelScheduledValues(now);
+    param.setValueAtTime(param.value, now);
+    param.linearRampToValueAtTime(value, now + ms / 1000);
+  }
+  function applyGains(ms) {
+    if (!graph) return;
+    const g = gainsFor(getSettings(), ducking);
+    ramp(graph.master.gain, g.master, ms);
+    BUSES.forEach(b => ramp(graph.buses[b].gain, g[b], ms));
+  }
+
+  /** Ruído branco de sequência fixa (mesmo som em toda abertura, sem sortear nada do jogo). */
+  function noiseBuffer(seconds) {
+    const buf = ctx.createBuffer(1, Math.floor(ctx.sampleRate * seconds), ctx.sampleRate);
+    const data = buf.getChannelData(0);
+    let x = 0x2545F491;
+    for (let i = 0; i < data.length; i++) {
+      x ^= x << 13; x ^= x >>> 17; x ^= x << 5;
+      data[i] = (x | 0) / 2147483648;
+    }
+    return buf;
+  }
+  // Timbre de cada canal: [filtro, Hz, Q, ganho próprio, balanço Hz, profundidade do balanço]
+  const CHANNEL_VOICE = Object.freeze({
+    ondas: ['lowpass', 480, 0.5, 1.6, 0.11, 0.55],
+    vento: ['bandpass', 620, 0.8, 1.2, 0.07, 0.6],
+    chuva: ['highpass', 2400, 0.4, 0.5, 0.23, 0.12],
+    madeira: ['bandpass', 170, 9, 2.2, 0.31, 0.8],
+    porto: ['bandpass', 540, 1.4, 0.7, 0.9, 0.4]
+  });
+
+  function buildGraph() {
+    const master = ctx.createGain();
+    master.gain.value = 0;
+    const limiter = ctx.createDynamicsCompressor();
+    limiter.threshold.value = -6; limiter.knee.value = 0; limiter.ratio.value = 20; limiter.attack.value = 0.003; limiter.release.value = 0.25;
+    master.connect(limiter); limiter.connect(ctx.destination);
+    const buses = {};
+    BUSES.forEach(b => { buses[b] = ctx.createGain(); buses[b].gain.value = 0; buses[b].connect(master); });
+    const tone = ctx.createBiquadFilter();
+    tone.type = 'lowpass'; tone.frequency.value = TUNING.dayFilterHz;
+    tone.connect(buses.ambience);
+    const noise = noiseBuffer(5);
+    const channels = {};
+    CHANNELS.forEach((ch, i) => {
+      const [type, hz, q, own, lfoHz, depth] = CHANNEL_VOICE[ch];
+      const src = ctx.createBufferSource(); src.buffer = noise; src.loop = true;
+      const filter = ctx.createBiquadFilter(); filter.type = type; filter.frequency.value = hz; filter.Q.value = q;
+      const swell = ctx.createGain(); swell.gain.value = own;
+      const lfo = ctx.createOscillator(); lfo.frequency.value = lfoHz;
+      const lfoDepth = ctx.createGain(); lfoDepth.gain.value = own * depth;
+      const level = ctx.createGain(); level.gain.value = 0;
+      lfo.connect(lfoDepth); lfoDepth.connect(swell.gain);
+      src.connect(filter); filter.connect(swell); swell.connect(level); level.connect(tone);
+      src.start(0, i * 0.9); lfo.start();
+      channels[ch] = level;
+    });
+    return { master, buses, tone, noise, channels };
+  }
+
+  /** O contexto único do jogo. Nulo quando o navegador não tem Web Audio. */
+  function getContext() {
+    if (ctx) return ctx;
+    const AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return null;
+    try {
+      ctx = new AC();
+      graph = buildGraph();
+    } catch (e) { say(e, 'contexto'); ctx = null; graph = null; }
+    return ctx;
+  }
+  /** Primeiro toque do jogador: o navegador libera o som e o ambiente começa. */
+  function unlock() {
+    if (!getContext()) return false;
+    if (ctx.state === 'suspended') ctx.resume().catch(e => say(e, 'resume'));
+    applyGains(TUNING.crossfadeMs);
+    syncFromWorld();
+    scheduleAccent();
+    return true;
+  }
+  /** Onde a voz entra: no barramento de voz, que obedece ao mudo e ao volume. */
+  function voiceDestination() { return getContext() ? graph.buses.voice : null; }
+
+  function setDucking(on) {
+    ducking = Boolean(on);
+    applyGains(ducking ? 120 : TUNING.duckReturnMs);
+    return ducking;
+  }
+
+  function syncFromWorld() {
+    current = mixFor(state);
+    if (graph) {
+      CHANNELS.forEach(ch => ramp(graph.channels[ch].gain, current.channels[ch], TUNING.crossfadeMs));
+      ramp(graph.tone.frequency, current.filterHz, TUNING.crossfadeMs);
+    }
+    return current;
+  }
+
+  /** Toca um efeito do catálogo. O mesmo efeito não se repete em menos de effectGapMs. */
+  function playEffect(id) {
+    const recipe = EFFECTS[id];
+    if (!recipe || !graph || ctx.state !== 'running' || !getSettings().on) return false;
+    const now = ctx.currentTime;
+    if (lastPlayed[id] !== undefined && now - lastPlayed[id] < TUNING.effectGapMs / 1000) return false;
+    lastPlayed[id] = now;
+    recipe.forEach(([kind, at, dur, hz, shape, vol]) => {
+      const t0 = now + at;
+      const env = ctx.createGain();
+      env.gain.setValueAtTime(0.0001, t0);
+      // Faixa estreita e grave deixa passar pouca energia do ruído branco: o ganho compensa.
+      const level = kind === 'n' ? vol * UVP.utils.clamp(Math.sqrt(4000 * shape / hz), 1, 5) : vol;
+      env.gain.linearRampToValueAtTime(level, t0 + Math.min(0.012, dur / 4));
+      env.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
+      env.connect(graph.buses.effects);
+      if (kind === 'n') {
+        const src = ctx.createBufferSource(); src.buffer = graph.noise;
+        const f = ctx.createBiquadFilter(); f.type = 'bandpass'; f.frequency.value = hz; f.Q.value = shape;
+        src.connect(f); f.connect(env); src.start(t0, (hz % 40) / 10, dur + 0.05);
+      } else {
+        const osc = ctx.createOscillator(); osc.type = 'sine';
+        osc.frequency.setValueAtTime(hz, t0);
+        osc.frequency.exponentialRampToValueAtTime(hz * shape, t0 + dur);
+        osc.connect(env); osc.start(t0); osc.stop(t0 + dur + 0.05);
+      }
+    });
+    return true;
+  }
+
+  // Sons soltos do lugar (trovão, sino, madeira), em intervalos que variam em sequência fixa.
+  function scheduleAccent() {
+    if (accentTimer !== null) return;
+    const [min, max] = TUNING.accentSec;
+    accentIndex += 1;
+    const wait = min + ((accentIndex * 17) % (max - min + 1));
+    accentTimer = setTimeout(() => {
+      accentTimer = null;
+      if (current && current.accents.length && !ducking) playEffect(current.accents[accentIndex % current.accents.length]);
+      scheduleAccent();
+    }, wait * 1000);
+    if (accentTimer && typeof accentTimer.unref === 'function') accentTimer.unref();
+  }
+
+  function saveSettings(partial) {
+    const next = { ...getSettings(), ...partial };
+    window.UVP_STORE.savePrefs({ sound: next });
+    applyGains(80);
+    return next;
+  }
+  /** Liga ou desliga tudo, inclusive a voz que estiver falando. A escolha fica guardada. */
+  function setEnabled(on) {
+    const next = saveSettings({ on: Boolean(on) });
+    if (!next.on) { stopVoice(); stopSceneAudioQueue(); }
+    else unlock();
+    window.UVP_A11Y.announce(next.on ? 'Som ligado' : 'Som desligado');
+    paintSoundButton();
+    return next.on;
+  }
+  const toggleMute = () => setEnabled(!getSettings().on);
+  const setMasterVolume = (v) => saveSettings({ master: unit(v, DEFAULTS.master) }).master;
+  const setBusVolume = (bus, v) => (BUSES.includes(bus) ? saveSettings({ [bus]: unit(v, 1) })[bus] : null);
+
+  function paintSoundButton() {
+    const b = typeof document !== 'undefined' ? document.getElementById('btn-sound-top') : null;
+    if (!b) return;
+    const on = getSettings().on;
+    b.textContent = on ? 'Som ligado' : 'Som desligado';
+    b.setAttribute('aria-pressed', String(on));
+  }
+
+  /** Liga o áudio ao mundo e à página. Roda uma vez, no boot (módulo 10). */
+  function listen() {
+    if (listening) return false;
+    listening = true;
+    SYNC_EVENTS.forEach(type => window.UVP_EVENT_BUS.on(type, () => syncFromWorld()));
+    Object.keys(EVENT_EFFECT).forEach(type => window.UVP_EVENT_BUS.on(type, () => playEffect(EVENT_EFFECT[type])));
+    UVP.bus.on('ui:tabChanged', () => playEffect('virar_pagina'));
+    document.addEventListener('keydown', (ev) => {
+      if (ev.altKey && String(ev.key).toLowerCase() === 'm') { ev.preventDefault(); toggleMute(); window.UVP_HUB.renderUvpHub(); }
+    });
+    // Fora da aba o som para e volta de onde estava.
+    document.addEventListener('visibilitychange', () => {
+      if (!ctx) return;
+      (document.hidden ? ctx.suspend() : ctx.resume()).catch(e => say(e, 'visibilidade'));
+    });
+    const top = document.getElementById('btn-sound-top');
+    if (top) top.addEventListener('click', () => { toggleMute(); window.UVP_HUB.renderUvpHub(); });
+    paintSoundButton();
+    return true;
+  }
+
+  window.UVP_AUDIO = Object.freeze({
+    DEFAULTS, TUNING, PRESETS, EFFECTS, EVENT_EFFECT,
+    presetFor, mixFor, gainsFor, getSettings, getContext, unlock, voiceDestination, setDucking,
+    syncFromWorld, playEffect, toggleMute, setMasterVolume, setBusVolume, listen,
+    isDucking: () => ducking
+  });
+})();
+// === /UVP_AUDIO ===
+
 // === UVP MODULE 06: MOTOR DE VOZES PT-BR (1.054 VOZES), TTS NEURAL, WEB AUDIO & FILA DE CENAS ===
 /** Nomes de recrutas de ordem fixa (retirados): vozes reservadas a eles em saves antigos são liberadas. */
 const RETIRED_RESERVED_VOICE_OWNERS = Object.freeze(['Kaelen Vento-Cortado', 'Tavio Mira-Certa', 'Sora Maré-Alta', 'Mina Forja-Fina']);
@@ -332,7 +686,8 @@ let voiceLibAgeFilter = 'todas';
 let voiceLibQuery = '';
 let voiceLibPage = 1;
 let ttsServerStatus = { checked: false, online: false, engine: 'offline-fallback' };
-let activeAudioState = { ctx: null, source: null, audioEl: null, url: null, token: 0 };
+/** Fala em curso. O contexto de áudio é o único do jogo (UVP_AUDIO.getContext). */
+let activeAudioState = { source: null, rate: 1, token: 0 };
 
 function normalizeVoiceText(s) {
   return String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
@@ -440,26 +795,6 @@ function pickBestFreeVoiceForCharacter(charObj, opts = {}) {
   return best;
 }
 
-function getVoicePreviewForCharacter(charObj) {
-  if (!charObj) return null;
-  const targetName = charObj.isCaptain ? 'Capitão' : charObj.name;
-  const assignedEntry = Object.entries(state.voiceAssignments || {}).find(([, o]) => o === targetName || (charObj.name && o === charObj.name));
-  if (assignedEntry) {
-    const av = VOICE_LIBRARY_PTBR.find(x => x.id === assignedEntry[0]);
-    if (av) return { voice: av, assigned: true, reason: charObj.voiceFitReason || 'Vínculo ativo na ficha' };
-  }
-  // Preview determinístico sem ocupar vaga no mapa de travas
-  const gender = inferCharacterGender(charObj);
-  const bracket = inferCharacterAgeBracket(charObj.age);
-  const pool = VOICE_LIBRARY_PTBR.filter(v => !v.flagship && v.gender === gender && v.ageRange === bracket);
-  const fallback = pool.length ? pool : VOICE_LIBRARY_PTBR.filter(v => !v.flagship && v.gender === gender);
-  let h = 0;
-  const seed = String(charObj.id || charObj.name || 'x');
-  for (let i = 0; i < seed.length; i++) h = ((h << 5) - h + seed.charCodeAt(i)) | 0;
-  const voice = fallback[Math.abs(h) % fallback.length] || VOICE_LIBRARY_PTBR[1];
-  const sc = scoreVoiceForCharacter(voice, charObj);
-  return { voice, assigned: false, reason: `Sugestão pela ficha (${sc.reason})` };
-}
 
 function bindVoiceMetaToSheet(charObj, voiceObj, reason, manual = false) {
   if (!charObj || !voiceObj) return;
@@ -591,9 +926,31 @@ function checkLocalTtsStatus() {
 function stopActiveTtsAudio() {
   activeAudioState.token++;
   try { if (activeAudioState.source) { activeAudioState.source.stop(); activeAudioState.source = null; } } catch (e) { if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('audio:stop-source', e); }
-  try { if (activeAudioState.audioEl) { activeAudioState.audioEl.pause(); activeAudioState.audioEl = null; } } catch (e) { if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('audio:pause-el', e); }
-  try { if (activeAudioState.url) { URL.revokeObjectURL(activeAudioState.url); activeAudioState.url = null; } } catch (e) { if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('audio:revoke-url', e); }
   try { if (typeof window !== 'undefined' && 'speechSynthesis' in window) window.speechSynthesis.cancel(); } catch (e) { if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('audio:cancel-synth', e); }
+  markSpeaking(false);
+}
+
+/** Enquanto alguém fala, o ambiente e os efeitos abaixam e a tela fica acesa. */
+function markSpeaking(on) {
+  window.UVP_AUDIO.setDucking(on);
+  if (on) window.UVP_MOBILE.requestWakeLock();
+  else window.UVP_MOBILE.releaseWakeLock();
+}
+
+/** Pausa só a voz (o mar continua): velocidade zero guarda o ponto da fala. */
+function pauseVoicePlayback() {
+  if (activeAudioState.source) activeAudioState.source.playbackRate.value = 0;
+  try { if ('speechSynthesis' in window) window.speechSynthesis.pause(); } catch (e) { window.UVP.diag.log('audio:pause-synth', e); }
+  markSpeaking(false);
+}
+/** Continua a fala pausada. Devolve false quando não havia fala no meio. */
+function resumeVoicePlayback() {
+  const synth = 'speechSynthesis' in window ? window.speechSynthesis : null;
+  const midSpeech = Boolean(activeAudioState.source) || Boolean(synth && synth.paused && synth.speaking);
+  if (activeAudioState.source) activeAudioState.source.playbackRate.value = activeAudioState.rate;
+  try { if (synth) synth.resume(); } catch (e) { window.UVP.diag.log('audio:resume-synth', e); }
+  if (midSpeech) markSpeaking(true);
+  return midSpeech;
 }
 
 function ensureVideoIntegrationState() {
@@ -647,18 +1004,6 @@ function ensureVideoIntegrationState() {
   }
 }
 
-function unlockAudioContext() {
-  try {
-    const AudioCtx = (typeof window !== 'undefined') && (window.AudioContext || window.webkitAudioContext);
-    if (!AudioCtx) return false;
-    if (!activeAudioState.ctx) activeAudioState.ctx = new AudioCtx();
-    if (activeAudioState.ctx.state === 'suspended') {
-      activeAudioState.ctx.resume().catch(() => {});
-    }
-    return true;
-  } catch (e) { return false; }
-}
-
 function speakPtBrFallback(cleanText, voiceObj, emotionTag, opts) {
   if (typeof window === 'undefined' || !('speechSynthesis' in window)) {
     if (!(opts && opts.silentToast)) showToast('Síntese de voz indisponível neste navegador.', 'err');
@@ -668,6 +1013,8 @@ function speakPtBrFallback(cleanText, voiceObj, emotionTag, opts) {
   try {
     const utter = new SpeechSynthesisUtterance(cleanText);
     utter.lang = 'pt-BR';
+    const level = window.UVP_AUDIO.getSettings();
+    utter.volume = level.on ? level.master * level.voice : 0;
     const voices = window.speechSynthesis.getVoices() || [];
     const wantFemale = voiceObj && voiceObj.gender === 'F';
     const ptVoices = voices.filter(v => /pt[-_]BR/i.test(v.lang) || /^pt/i.test(v.lang));
@@ -708,16 +1055,15 @@ function speakPtBrFallback(cleanText, voiceObj, emotionTag, opts) {
 }
 
 function playWavWithDsp(arrayBuffer, voiceObj, rateMultiplier, myToken, onEnd) {
-  const AudioCtx = (typeof window !== 'undefined') && (window.AudioContext || window.webkitAudioContext);
-  if (!AudioCtx) return Promise.reject(new Error('Web Audio indisponível'));
-  if (!activeAudioState.ctx) activeAudioState.ctx = new AudioCtx();
-  const ctx = activeAudioState.ctx;
+  const ctx = window.UVP_AUDIO.getContext();
+  if (!ctx) return Promise.reject(new Error('Web Audio indisponível'));
   const resumeP = ctx.state === 'suspended' ? ctx.resume() : Promise.resolve();
   return resumeP.then(() => ctx.decodeAudioData(arrayBuffer.slice(0))).then(buf => {
     if (activeAudioState.token !== myToken) return;
     const src = ctx.createBufferSource();
     src.buffer = buf;
-    src.playbackRate.value = Math.max(0.75, Math.min(1.45, Number(rateMultiplier || 1)));
+    activeAudioState.rate = Math.max(0.75, Math.min(1.45, Number(rateMultiplier || 1)));
+    src.playbackRate.value = activeAudioState.rate;
 
     const low = ctx.createBiquadFilter();
     low.type = 'lowshelf';
@@ -735,7 +1081,7 @@ function playWavWithDsp(arrayBuffer, voiceObj, rateMultiplier, myToken, onEnd) {
     high.frequency.value = 3400;
     high.gain.value = voiceObj && Number.isFinite(voiceObj.eqHigh) ? voiceObj.eqHigh : 0;
 
-    src.connect(low); low.connect(mid); mid.connect(high); high.connect(ctx.destination);
+    src.connect(low); low.connect(mid); mid.connect(high); high.connect(window.UVP_AUDIO.voiceDestination());
     activeAudioState.source = src;
     src.onended = () => {
       if (activeAudioState.source === src) activeAudioState.source = null;
@@ -745,9 +1091,25 @@ function playWavWithDsp(arrayBuffer, voiceObj, rateMultiplier, myToken, onEnd) {
   });
 }
 
-function speakPtBr(text, voiceObj, emotionTag = '', opts = {}) {
+function speakPtBr(text, voiceObj, emotionTag = '', callerOpts = {}) {
   stopActiveTtsAudio();
   const myToken = activeAudioState.token;
+  if (!window.UVP_AUDIO.getSettings().on) {
+    // Som desligado cala a voz também: a fila para aqui em vez de correr muda.
+    speechSynthState.playing = false;
+    sceneAudioQueueState.playing = false;
+    showToast('O som está desligado. Alt+M liga.', 'info');
+    return;
+  }
+  // O fim da fala só conta se ela não foi trocada nem parada no meio.
+  const opts = {
+    ...callerOpts,
+    onEnd: () => {
+      if (activeAudioState.token !== myToken) return;
+      markSpeaking(false);
+      if (callerOpts && typeof callerOpts.onEnd === 'function') callerOpts.onEnd();
+    }
+  };
   let cleanText = String(text || '').trim();
   if (window.UVP_TTS && typeof window.UVP_TTS.cleanForSpeech === 'function') {
     cleanText = window.UVP_TTS.cleanForSpeech(cleanText, true);
@@ -758,9 +1120,7 @@ function speakPtBr(text, voiceObj, emotionTag = '', opts = {}) {
   }
   const v = voiceObj || getNarratorVoice();
   const useLocal = Boolean(state.appConfig && state.appConfig.useLocalNeuralServer !== false && typeof fetch === 'function');
-  if (window.UVP_TTS_EXT && typeof window.UVP_TTS_EXT.recordSpokenChars === 'function') {
-    window.UVP_TTS_EXT.recordSpokenChars(cleanText);
-  }
+  markSpeaking(true);
 
   let speedDsp = Number(v.dspSpeed || Math.round((v.rate || 1) * 160));
   let pitchDsp = Number(v.dspPitch || Math.round((v.pitch || 1) * 45));
@@ -773,7 +1133,7 @@ function speakPtBr(text, voiceObj, emotionTag = '', opts = {}) {
   speedDsp = Math.max(110, Math.min(220, speedDsp));
 
   if (useLocal && typeof window !== 'undefined' && (window.AudioContext || window.webkitAudioContext)) {
-    unlockAudioContext();
+    window.UVP_AUDIO.unlock();
     const ctrl = (typeof AbortController !== 'undefined') ? new AbortController() : null;
     const fetchTimer = ctrl ? setTimeout(() => { try { ctrl.abort(); } catch (e) { if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('audio:abort', e); } }, 4500) : null;
     fetch('/api/tts', {
@@ -910,13 +1270,13 @@ function playSceneAudioQueue() {
   return sceneAudioQueueState.items.length;
 }
 function skipSceneAudioItem() {
-  if (typeof window !== 'undefined' && 'speechSynthesis' in window) try { window.speechSynthesis.cancel(); } catch (e) { if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('caught', e); }
+  stopActiveTtsAudio();
   if (sceneAudioQueueState.playing) playNextSceneQueueItem();
 }
 function stopSceneAudioQueue() {
   sceneAudioQueueState.playing = false;
   sceneAudioQueueState.paused = false;
-  if (typeof window !== 'undefined' && 'speechSynthesis' in window) try { window.speechSynthesis.cancel(); } catch (e) { if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('caught', e); }
+  stopActiveTtsAudio();
 }
 
 function speakActiveSceneOrOpening() {

@@ -5,7 +5,6 @@
 
   const MAX_TX_HISTORY = 120;
   const MAX_EVENT_HISTORY = 200;
-  const MAX_SNAPSHOTS = 16;
   const MAX_CAUSAL_NODES = 250;
   const MAX_BUS_DEPTH = 8;
 
@@ -55,7 +54,6 @@
         seqNode: 0,
         transactions: [],
         idempotencyMap: {},
-        snapshots: [],
         causalityGraph: {
           nodes: {},
           order: [],
@@ -72,7 +70,7 @@
     const ti = state.txInfra;
     if (!Array.isArray(ti.transactions)) ti.transactions = [];
     if (!ti.idempotencyMap || typeof ti.idempotencyMap !== 'object') ti.idempotencyMap = {};
-    if (!Array.isArray(ti.snapshots)) ti.snapshots = [];
+    delete ti.snapshots; // saves antigos: cópias que nenhuma tela restaurava
     if (!ti.causalityGraph || typeof ti.causalityGraph !== 'object') {
       ti.causalityGraph = { nodes: {}, order: [], pending: [], failed: [] };
     }
@@ -376,13 +374,10 @@
   window.UVP_EVENT_BUS = Object.freeze({
     version: '5.1.0',
     on,
-    subscribe: on,
     off,
     emit,
     types: UVP_EVENT_TYPES,
     aliases: UVP_EVENT_ALIASES,
-    /** Ouvintes registrados agora, por tipo (nomes dos motores), para conferir com o catálogo. */
-    listenerEngines: (type) => (listeners.get(UVP_EVENT_ALIASES[type] || type) || []).map(e => e.engine),
     getHistory: () => { const ti = ensureInfraState(); return ti ? ti.eventLog.slice() : []; },
     getStats: getBusStats
   });
@@ -405,42 +400,6 @@
   const activeTxLockResources = new Set();
   const activeTxStack = [];
   let nestedJoinCount = 0;
-
-  function createSnapshot(label) {
-    const ti = ensureInfraState();
-    if (!ti || typeof state === 'undefined' || !state) return null;
-    const snapCopy = safeClone(state);
-    if (!snapCopy) return null;
-    // Strip embedded snapshots inside snapshot to avoid exponential growth
-    if (snapCopy.txInfra && Array.isArray(snapCopy.txInfra.snapshots)) {
-      snapCopy.txInfra.snapshots = [];
-    }
-    const snap = {
-      id: 'SNAP-' + Date.now() + '-' + (ti.snapshots.length + 1),
-      label: String(label || 'Snapshot manual'),
-      day: currentDay(),
-      txVersion: state._uvpTxVersion || 1,
-      createdAt: new Date().toISOString(),
-      data: snapCopy
-    };
-    ti.snapshots.unshift(snap);
-    if (ti.snapshots.length > MAX_SNAPSHOTS) ti.snapshots.length = MAX_SNAPSHOTS;
-    return { id: snap.id, label: snap.label, day: snap.day, txVersion: snap.txVersion };
-  }
-
-  function restoreSnapshot(snapId) {
-    const ti = ensureInfraState();
-    if (!ti) return { ok: false, error: 'Infraestrutura indisponível' };
-    const snap = ti.snapshots.find(s => s.id === snapId);
-    if (!snap || !snap.data) return { ok: false, error: 'Snapshot não encontrado: ' + snapId };
-    const keptSnapshots = ti.snapshots.slice();
-    const cloned = safeClone(snap.data);
-    if (!cloned) return { ok: false, error: 'Falha ao clonar snapshot' };
-    applySnapshotInPlace(state, cloned);
-    ensureInfraState().snapshots = keptSnapshots;
-    safePersistStrict();
-    return { ok: true, restoredId: snapId, day: currentDay(), txVersion: state._uvpTxVersion };
-  }
 
   let derivedTxCount = 0;
   function runTransaction(spec) {
@@ -522,8 +481,6 @@
     if (!beforeSnapshot) {
       return { ok: false, status: 'FAILED', txId, error: 'SNAPSHOT_CLONE_FAILED' };
     }
-    // Keep snapshots shallow inside rollback buffer
-    if (beforeSnapshot.txInfra) beforeSnapshot.txInfra.snapshots = [];
 
     const txCorrId = correlationId || ('CORR-' + txId);
     const txLog = {
@@ -547,7 +504,6 @@
     if (idemKey) activeTxKeys.add(idemKey);
     resources.forEach(r => activeTxLockResources.add(r));
 
-    const keptSnapshots = ti.snapshots.slice();
     const keptTransactions = ti.transactions.slice();
     const pendingEvents = [];
     const stackFrame = { txId, correlationId: txCorrId, engines, pendingEvents };
@@ -622,7 +578,6 @@
       // ATOMIC ROLLBACK
       applySnapshotInPlace(state, beforeSnapshot);
       const tiAfter = ensureInfraState();
-      tiAfter.snapshots = keptSnapshots;
       tiAfter.transactions = keptTransactions;
 
       let compensated = false;
@@ -670,7 +625,6 @@
       total: txs.length,
       committed: txs.filter(t => t.status === 'COMMITTED').length,
       rolledBack: txs.filter(t => t.status === 'ROLLED_BACK').length,
-      snapshots: ti ? ti.snapshots.length : 0,
       nestedJoins: nestedJoinCount,
       activeDepth: activeTxStack.length
     };
@@ -680,9 +634,6 @@
     version: '5.0.0',
     run: runTransaction,
     isInTransaction: () => activeTxStack.length > 0,
-    getActiveTxId: () => activeTxStack.length ? activeTxStack[activeTxStack.length - 1].txId : null,
-    createSnapshot,
-    restoreSnapshot,
     getHistory: () => { const ti = ensureInfraState(); return ti ? ti.transactions.slice() : []; },
     getStats: getTxStats
   });
@@ -889,6 +840,10 @@
         const ti = ensureInfraState();
         const v6 = window.UVP_ENGINES_V6 ? window.UVP_ENGINES_V6.ensureState() : null;
         ti.destroyedLocations[locId] = { locId, day, causeText };
+        // Refúgio: o porto seguro do mesmo mar.
+        const isl = atlasIsland(locId);
+        const harbor = isl ? safeHarborIn(isl.sea, placeKeys(locId)) : null;
+        const refuge = harbor ? String(harbor.locId || harbor.code) : 'LOC-002';
         let relocated = 0;
         if (v6) {
           // Porto fechado, estoque zerado e o mar em volta mais caro (economia viva, Pacote V).
@@ -896,7 +851,7 @@
           Object.values(v6.npcs).forEach(a => {
             if (a.status === 'morto') return;
             if (a.locationId === locId || a.destinationId === locId) {
-              a.locationId = 'LOC-002';
+              a.locationId = refuge;
               a.destinationId = null;
               a.travelDaysLeft = 0;
               a.status = 'em campo';
@@ -905,12 +860,15 @@
             }
           });
           if (v6.voyage.active && v6.voyage.active.toLocId === locId) {
-            v6.voyage.active.toLocId = 'LOC-002';
+            v6.voyage.active.toLocId = refuge;
+            if (harbor) { v6.voyage.active.toCode = harbor.code; v6.voyage.active.toName = harbor.name; }
             v6.voyage.active.incidents.push({ day, text: 'Rota desviada: ' + locId + ' destruída.' });
           }
         }
+        if (isl && harbor && window.UVP_NPC_ENGINE) relocated += window.UVP_NPC_ENGINE.evacuate(isl.code, harbor.code);
         syncIslandDestruction(locId, { day, causeText });
-        if (window.UVP_WORLD_SIM) {
+        // headline: false quando quem chamou já publicou a notícia (arco 5).
+        if (window.UVP_WORLD_SIM && p.headline !== false) {
           const where = window.UVP_LIVING_WORLD ? window.UVP_LIVING_WORLD.newsNameOf(locId) : locId;
           window.UVP_WORLD_SIM.pushHeadline(day, locId, 'Governo Mundial', 'Tragédia em ' + where + ': ilha devastada, sobreviventes evacuados', { tipo: 'catastrofe-culpa', island: where, verdade: where + ' devastada (' + causeText + ').', severity: 8 });
         }
@@ -943,7 +901,7 @@
         if (window.UVP_DIRECTOR_ENGINE) window.UVP_DIRECTOR_ENGINE.recordBeat('exploracao', 6);
         const root = recordCause({ type: 'SECRET_CLUE', label: 'Pista segura adicionada em ' + mysId, worldDay: day, entities: [mysId], engines: ['UVP_MYSTERY_ENGINE', 'UVP_DIRECTOR_ENGINE'], changes: { cluesCount: res.cluesCount, antiSpoiler: true } });
         tx.queueEvent('SECRET_CLUE_FOUND', { mysId, cluesCount: res.cluesCount, day }, { sourceEngine: 'UVP_CAUSALITY_ENGINE' });
-        return { ok: true, mysId, publicView: pubView, causeNodeId: root.node.id };
+        return { ok: true, mysId, cluesCount: res.cluesCount, publicView: pubView, causeNodeId: root.node.id };
       }
     });
   }
@@ -969,7 +927,7 @@
           techniqueId: p.techniqueId || 'TEC-001',
           attackerSystem: p.attackerSystem || 'SYS-008',
           defenderSystem: p.defenderSystem || 'SYS-001',
-          cancelPower: Boolean(p.cancelPower),
+          defenderNullifier: p.defenderNullifier || null,
           naval: true
         });
         window.UVP_CRAFT_ENGINE.applyWear('hull', 6);
@@ -993,21 +951,12 @@
   window.UVP_CAUSALITY_ENGINE = Object.freeze({
     version: '5.0.0',
     recordCause,
-    getNode: (id) => { const ti = ensureInfraState(); return ti ? (ti.causalityGraph.nodes[id] || null) : null; },
     getChain,
-    getByEntity: (entId) => {
-      const ti = ensureInfraState();
-      if (!ti) return [];
-      const key = String(entId || '').toUpperCase();
-      return Object.values(ti.causalityGraph.nodes).filter(n => n.entities.includes(key));
-    },
-    getPending: () => { const ti = ensureInfraState(); return ti ? ti.causalityGraph.pending.slice() : []; },
     verifyIntegrity,
     executeNpcDeath,
     executeIslandDestruction,
     executeSecretDiscovery,
     executeNavalAttack,
-    renderMesaCausalPanel
   });
 
   // ---------------------------------------------------------------------------
@@ -1542,41 +1491,6 @@
     });
   }
 
-  /**
-   * Põe um item no inventário do navio (o registro único; os materiais da forja são linhas dele
-   * e enginesV6.craft.inventory é só a vista código→quantidade, UVP_SLICES no módulo 01).
-   */
-  function addItemUnified(spec) {
-    if (typeof state === 'undefined' || !state || !spec) return { ok: false, msg: 'Item inválido' };
-    const id = String(spec.id || ('item-' + Date.now())).trim();
-    const label = String(spec.item || spec.name || id).trim();
-    const qty = Math.max(1, Number(spec.qty || 1));
-    const note = String(spec.note || 'Adquirido em campanha');
-    if (!Array.isArray(state.shipInventory)) state.shipInventory = [];
-    const existing = state.shipInventory.find(it => it && (String(it.id || '').toUpperCase() === id.toUpperCase() || String(it.item || '').toLowerCase() === label.toLowerCase()));
-    if (existing) existing.qty = Number(existing.qty || 0) + qty;
-    else state.shipInventory.push({ id, item: label, qty, note });
-    return { ok: true, id, item: label, qty };
-  }
-
-  /** Gasta um item do inventário do navio (registro único). */
-  function consumeItemUnified(idOrName, qtyToConsume) {
-    if (typeof state === 'undefined' || !state) return { ok: false, msg: 'Estado indisponível' };
-    const need = Math.max(1, Number(qtyToConsume || 1));
-    const raw = String(idOrName || '').trim();
-    const upper = raw.toUpperCase();
-    const lower = raw.toLowerCase();
-    const shipInv = Array.isArray(state.shipInventory) ? state.shipInventory : [];
-    const idx = shipInv.findIndex(it => it && (String(it.id || '').toUpperCase() === upper || String(it.item || '').toLowerCase() === lower));
-    const available = idx >= 0 ? Number(shipInv[idx].qty || 0) : 0;
-    if (available < need) {
-      return { ok: false, msg: 'Quantidade insuficiente de ' + raw + ' (disponível: ' + available + ', necessário: ' + need + ').' };
-    }
-    shipInv[idx].qty = available - need;
-    if (shipInv[idx].qty === 0) shipInv.splice(idx, 1);
-    return { ok: true, id: raw, remaining: available - need };
-  }
-
   function recoverLivingActorsOnNewDay(daysPassed) {
     return withSyncGuard(() => {
       const v6 = getV6Safe();
@@ -1677,16 +1591,9 @@
 
   window.UVP_WORLD_SYNC = Object.freeze({
     version: '5.1.0',
-    resolveLocMeta,
     isLocationDestroyed,
     isActorDead,
-    syncActorDeath,
-    syncIslandDestruction,
-    addItemUnified,
-    consumeItemUnified,
-    recoverLivingActorsOnNewDay,
     reconcileAll,
-    getReport: getWorldSyncReport
   });
 
   // ---------------------------------------------------------------------------
@@ -2142,37 +2049,6 @@
     return exec(null);
   }
 
-  function removeLocalPresence(locationKey, actorIdOrName) {
-    const key = String(locationKey || '').trim().toUpperCase();
-    const target = String(actorIdOrName || '').trim().toUpperCase();
-    if (!target) return { ok: false, msg: 'Ator inválido.' };
-    const exec = (tx) => {
-      const ps = ensurePresenceState();
-      if (!ps) return { ok: false };
-      let removed = 0;
-      const keys = key ? [key] : Object.keys(ps.byLocation);
-      keys.forEach(k => {
-        if (!Array.isArray(ps.byLocation[k])) return;
-        const before = ps.byLocation[k].length;
-        ps.byLocation[k] = ps.byLocation[k].filter(x => String(x.id || '').toUpperCase() !== target && String(x.name || '').trim().toUpperCase() !== target);
-        removed += (before - ps.byLocation[k].length);
-      });
-      ps.seaEncounters = ps.seaEncounters.filter(x => String(x.id || '').toUpperCase() !== target && String(x.name || '').trim().toUpperCase() !== target);
-      if (tx && removed > 0) tx.queueEvent('PRESENCE_REMOVED', { locationKey: key || 'ALL', actorId: target, removed }, { sourceEngine: 'UVP_LOCATION_PRESENCE_ENGINE' });
-      return { ok: true, removed };
-    };
-    if (window.UVP_TRANSACTION_ENGINE && typeof window.UVP_TRANSACTION_ENGINE.run === 'function') {
-      const txRes = window.UVP_TRANSACTION_ENGINE.run({
-        name: 'Remover presença local (' + target + ')',
-        engines: ['UVP_LOCATION_PRESENCE_ENGINE'],
-        resources: ['presence:' + (key || 'ALL')],
-        execute: exec
-      });
-      return txRes.ok ? txRes.result : { ok: false, msg: txRes.error };
-    }
-    return exec(null);
-  }
-
   function pruneInvalidPresences() {
     const ps = ensurePresenceState();
     if (!ps) return { pruned: 0 };
@@ -2256,12 +2132,9 @@
   window.UVP_LOCATION_PRESENCE_ENGINE = Object.freeze({
     version: '7.0.0',
     ensureState: ensurePresenceState,
-    resolveCurrentContext: resolveCurrentLocationContext,
     getPresenceSnapshot,
     registerLocalPresence,
     registerSeaEncounter,
-    removeLocalPresence,
-    pruneInvalidPresences,
     auditPresenceConsistency
   });
 
@@ -2578,33 +2451,6 @@
     });
   }
 
-  function getAppAtmosphere(tabName, opts) {
-    const s = (opts && opts.state) || (typeof state !== 'undefined' ? state : null);
-    const isl = (s && s.currentIsland) || (typeof ALL_ISLANDS !== 'undefined' && ALL_ISLANDS[0]) || { name: 'Enseada da Bruma Serena', sea: 'East Blue', culture: 'Corsários (One Piece)' };
-    const bg = buildStructuredBackground('island', isl, { forGm: false });
-    const weather = sanitizeBgStr((s && s.meta && s.meta.weather) || 'Brisa salgada');
-    return {
-      tab: String(tabName || 'jogar'),
-      sea: sanitizeBgStr(isl.sea || 'East Blue'),
-      islandName: sanitizeBgStr(isl.name || 'Ilha Inicial'),
-      weather,
-      popInspiration: bg.popInspiration,
-      motif: bg.atmospherePalette.motif,
-      accent: bg.atmospherePalette.accent,
-      tagline: `${bg.popInspiration} · ${isl.sea || 'East Blue'} · ${weather}`
-    };
-  }
-
-  function renderCompactBackgroundBadgeHtml(bg) {
-    if (!bg) return '';
-    return '<div class="mt-1.5 pt-1.5 border-t border-slate-800/80 space-y-0.5 text-[10px]">' +
-      '<div class="text-violet-300"><strong>Linhagem Pop/Oceano:</strong> ' + escHtml(bg.popInspiration) + '</div>' +
-      '<div class="text-slate-300"><strong>Origem:</strong> ' + escHtml(bg.origin) + '</div>' +
-      '<div class="text-amber-200/90"><strong>Marca:</strong> ' + escHtml(bg.signatureTrait) + '</div>' +
-      '<div class="text-sky-300/90"><strong>Gancho:</strong> ' + escHtml(bg.hook) + '</div>' +
-    '</div>';
-  }
-
   function auditBackgroundIntegrity() {
     const samples = [];
     if (typeof ALL_ISLANDS !== 'undefined' && ALL_ISLANDS.length) {
@@ -2650,10 +2496,7 @@
     getArchetypes: () => POP_ARCHETYPES_12,
     enrichEntity: buildStructuredBackground,
     getWorldOverviewBackground,
-    getAppAtmosphere,
-    renderCompactBackgroundBadgeHtml,
     auditBackgroundIntegrity,
-    clearCache: () => { _bgCache.clear(); return true; }
   });
 
   // ---------------------------------------------------------------------------
@@ -2710,11 +2553,6 @@
     return pw;
   }
 
-  const PROC_LOCAL_ROLES = Object.freeze([
-    'Estivador veterano', 'Ferreira de cais', 'Cartógrafo errante', 'Mercadora de especiarias',
-    'Ex-marinheiro aposentado', 'Vigia de farol', 'Selo-mestre itinerante', 'Alquimista de porto',
-    'Mensageiro de guilda', 'Curandeira local', 'Armeiro de beco', 'Cronista de taverna'
-  ]);
   const PROC_SEA_ENCOUNTERS = Object.freeze([
     { title: 'Corveta Corsária à Espreita', role: 'Corsários oportunistas', threat: 'Médio', kind: 'naval' },
     { title: 'Patrulha Costeira da Marinha', role: 'Inspeção de manifesto', threat: 'Médio-Alto', kind: 'marinha' },
@@ -2729,16 +2567,6 @@
     { title: 'Leilão Relâmpago de Sucata Rara', role: 'Peças e mapas de procedência duvidosa', threat: 'Baixo', kind: 'economia' },
     { title: 'Rixa entre Clãs Visitantes', role: 'Tensão cultural de dois mares', threat: 'Médio-Alto', kind: 'conflito' }
   ]);
-  const PROC_ITEM_TEMPLATES = Object.freeze([
-    { baseName: 'Sabre de Aço Salgado', kind: 'Espada', basePrice: 18500, tier: 'D', note: 'Lâmina temperada contra maresia.' },
-    { baseName: 'Luneta de Latão Duplo', kind: 'Instrumento', basePrice: 12000, tier: 'D', note: 'Amplia leitura de bandeiras na neblina.' },
-    { baseName: 'Cinto de Selos de Contenção', kind: 'Acessório', basePrice: 32000, tier: 'C', note: 'Inspirado em escolas shinobi e de feitiçaria portuária.' },
-    { baseName: 'Pistola de Pederneira Reforçada', kind: 'Arma de Fogo', basePrice: 24000, tier: 'C', note: 'Disparo firme em convés molhado.' },
-    { baseName: 'Frasco de Pó Alquímico Selado', kind: 'Consumível', basePrice: 9500, tier: 'D', note: 'Cria cortina de fumaça densa ou cauteriza cortes.' },
-    { baseName: 'Bússola de Corrente Fria', kind: 'Navegação', basePrice: 41000, tier: 'B', note: 'Aponta variações bruscas de correnteza costeira.' },
-    { baseName: 'Manopla de Couro e Bronze Comum', kind: 'Luva de Combate', basePrice: 16000, tier: 'D', note: 'Proteção física comum para brawler (não é artefato arcano).' }
-  ]);
-
   function getProceduralContextSnapshot(opts) {
     const o = opts || {};
     const s = o.state || (typeof state !== 'undefined' ? state : null);
@@ -3290,6 +3118,27 @@
     return r.ok ? (r.result || { ok: true }) : { ok: false, reason: r.error || 'Falha na geração procedural de contrato.' };
   }
 
+  /**
+   * Sorteia uma peça do catálogo (ITEMS_CATALOG) para a ilha: primeiro o rank (RANK_RULES, o mais forte
+   * é o mais raro), depois a peça, com preferência pela tradição da ilha. Curados nunca saem daqui.
+   */
+  function drawCatalogItem(rng, tradition, maxRank, minRank) {
+    const pool = ensureItemsCatalog().filter(i => !i.curated);
+    const lo = rankIndex(minRank || 'E');
+    let rank = rollRank(rng, maxRank, minRank);
+    let fits = pool.filter(i => i.tier === rank);
+    while (!fits.length && rankIndex(rank) > lo) {
+      rank = RANK_TIERS[rankIndex(rank) - 1];
+      fits = pool.filter(i => i.tier === rank);
+    }
+    const own = fits.filter(i => i.system === tradition);
+    return pickPrng(rng, own.length && rng() < 0.6 ? own : fits) || null;
+  }
+
+  /**
+   * Um achado da ilha: peça real do catálogo, até 2 ranks acima da ilha. Com toChest, vai para o baú.
+   * @param {{salt?: string, persist?: boolean, toChest?: boolean}} [opts]
+   */
   function generateProceduralItem(opts) {
     const o = opts || {};
     const blocked = playerGate('procedural_event');
@@ -3299,71 +3148,34 @@
     const rng = makePrng(ctx.contextSeed);
 
     const executeGen = (tx) => {
+      const found = drawCatalogItem(rng, state.currentIsland && state.currentIsland.tradition, maxLootRankForIsland(ctx.islandTier));
+      if (!found) return { ok: false, reason: 'Nada de valor por aqui.' };
       pw.seq += 1;
-      const id = 'PROC-ITEM-' + ctx.islandCode + '-' + pw.seq;
-      const isFruit = Boolean(o.allowBlackMarketFruit === true);
-      // Rank primeiro (RANK_RULES): o loot da ilha vai até 2 ranks acima dela; o mais forte é o mais raro.
-      const hasRank = typeof rollRank === 'function';
-      let tpl = null;
-      let fruit = null;
-      let rank;
-      if (isFruit) {
-        // Mercado negro: fruta real do catálogo, sem dono, rank A a SS sorteado pelo peso.
-        rank = hasRank ? rollRank(rng, 'SS', 'A') : 'S';
-        // A fruta do capitão é única: nunca aparece à venda.
-        const ownFruit = String((state.captainCanon && state.captainCanon.powerSheet && state.captainCanon.powerSheet.fruit && state.captainCanon.powerSheet.fruit.name) || '').toLowerCase();
-        const free = (typeof FRUITS_CATALOG !== 'undefined' ? FRUITS_CATALOG : []).filter(f => !/com usu[aá]rio/i.test(String(f.status || '')) && !/usu[aá]rio original|almirante|yonkou/i.test(String(f.owner || '')) && String(f.name || '').toLowerCase() !== ownFruit);
-        const same = free.filter(f => f.tier === rank);
-        fruit = pickPrng(rng, same.length ? same : free) || null;
-        if (fruit) rank = fruit.tier;
-      } else {
-        const maxRank = hasRank ? maxLootRankForIsland(ctx.islandTier) : 'B';
-        const rolled = hasRank ? rollRank(rng, maxRank) : 'D';
-        const fits = PROC_ITEM_TEMPLATES.filter(t => !hasRank || rankIndex(t.tier) <= rankIndex(rolled));
-        const best = fits.length ? Math.max(...fits.map(t => rankIndex(t.tier))) : -1;
-        const pool = fits.length ? fits.filter(t => rankIndex(t.tier) === best) : PROC_ITEM_TEMPLATES.filter(t => rankIndex(t.tier) === Math.min(...PROC_ITEM_TEMPLATES.map(x => rankIndex(x.tier))));
-        tpl = pickPrng(rng, pool);
-        rank = tpl.tier;
-      }
-      const price = isFruit
-        ? (fruit && hasRank ? clampPriceToRank('fruit', rank, fruit.price || fruit.bmPrice) : 260000000 + Math.floor(rng() * 1400000000))
-        : Math.round((hasRank ? clampPriceToRank('item', rank, tpl.basePrice) : tpl.basePrice) * ctx.econMultiplier);
-      const itemName = isFruit
-        ? (fruit ? fruit.name : 'Fruta Rara de Leilão Clandestino (' + ctx.sea + ')')
-        : (tpl.baseName + ' de ' + ctx.islandName);
-      // Trava inegociável: NUNCA duplica Manopla Arcana (ITEM-001 1/1)
-      if (/manopla\s+(arcana|do\s+rei|prot[óo]tipo)/i.test(itemName)) {
-        return { ok: false, reason: 'Bloqueado: ITEM-001 Manopla Arcana é única 1/1.' };
-      }
       const bg = window.UVP_BACKGROUND_ENGINE
-        ? window.UVP_BACKGROUND_ENGINE.enrichEntity(isFruit ? 'fruit' : 'weapon', {
-          id,
-          name: itemName,
-          kind: isFruit ? 'Akuma no Mi' : tpl.kind,
-          tier: rank,
-          sea: ctx.sea,
-          culture: ctx.islandCulture,
-          background: isFruit ? (fruit && (fruit.desc || fruit.description) || 'Fruta vendida às escondidas.') : tpl.note
-        }, { forGm: false })
+        ? window.UVP_BACKGROUND_ENGINE.enrichEntity('weapon', { id: found.id, name: found.name, kind: found.kind, tier: found.tier, sea: ctx.sea, culture: ctx.islandCulture, background: found.background }, { forGm: false })
         : null;
       const item = {
-        id,
-        name: itemName,
-        kind: isFruit ? 'Akuma no Mi' : tpl.kind,
-        tier: rank,
-        price,
+        id: 'PROC-ITEM-' + ctx.islandCode + '-' + pw.seq,
+        itemId: found.id,
+        name: found.name,
+        kind: found.kind,
+        tier: found.tier,
+        price: clampPriceToRank('item', found.tier, Math.round(found.price * ctx.econMultiplier)),
         sea: ctx.sea,
         islandCode: ctx.islandCode,
-        isFruit,
         popInspiration: bg ? bg.popInspiration : '',
         bgOrigin: bg ? bg.origin : '',
         signatureTrait: bg ? bg.signatureTrait : '',
         bgHook: bg ? bg.hook : '',
-        loreSummary: bg ? bg.loreSummary : (isFruit ? itemName : tpl.note),
+        loreSummary: bg ? bg.loreSummary : found.background,
         procedural: true,
         generatedDay: ctx.worldDay
       };
-
+      if (o.toChest) {
+        const got = window.UVP_EQUIPMENT_ENGINE.acquire(found.id, { source: 'Achado em ' + ctx.islandName });
+        if (!got.ok) return { ok: false, reason: got.msg };
+        item.instId = got.instId;
+      }
       pw.items.unshift(item);
       if (pw.items.length > 60) pw.items.length = 60;
       pw.history.unshift({ atDay: ctx.worldDay, kind: 'item', id: item.id, label: item.name, islandCode: ctx.islandCode });
@@ -3372,8 +3184,46 @@
       return { ok: true, item };
     };
 
-    const r = runProcTx('Geração Procedural de Item/Arma', 'proc-item-' + ctx.contextSeed + '-' + (o.salt || pw.seq), executeGen, o.persist);
+    const r = runProcTx('Achado na ilha', 'proc-item-' + ctx.contextSeed + '-' + (o.salt || pw.seq), executeGen, o.persist);
     return r.ok ? (r.result || { ok: true }) : { ok: false, reason: r.error || 'Falha na geração procedural de item.' };
+  }
+
+  /**
+   * Passo do mundo: o balcão clandestino troca de mercadoria (BLACK_MARKET_RULES). O lote mais velho sai
+   * quando não cabe outro. Roda dentro da transação do dia.
+   * @returns {object|null} o lote novo
+   */
+  function restockBlackMarket(day) {
+    const R = BLACK_MARKET_RULES;
+    if (day % R.everyDays !== 0 || !Array.isArray(state.blackMarketLots)) return null;
+    const lots = state.blackMarketLots;
+    if (lots.some(l => l.day === day)) return null;
+    const rng = makePrng(hashProc32('balcao|' + ((state.meta && state.meta.campaignSeed) || 'uvp') + '|' + day));
+    const it = drawCatalogItem(rng, null, R.maxRank, R.minRank);
+    if (!it) return null;
+    while (lots.length >= R.maxLots) lots.shift();
+    const lot = { id: 'bm-dia-' + day, itemId: it.id, item: it.name, price: it.price, kind: it.kind, tier: it.tier, note: it.properties, day };
+    lots.push(lot);
+    return lot;
+  }
+
+  /**
+   * Explorar o interior da ilha: sempre volta com uma história do lugar (gancho) e, às vezes, com uma
+   * peça para o baú (SCOUT_RULES, no máximo uma por ilha a cada findEveryDays).
+   */
+  function scoutIsland(opts) {
+    const o = opts || {};
+    const hook = generateIslandHook({ salt: 'explorar-' + o.salt });
+    if (!hook.ok) return hook;
+    const pw = ensureProceduralState();
+    const code = hook.hook.islandCode;
+    const day = Number(state.worldDay) || 1;
+    if (!pw.lastFind || typeof pw.lastFind !== 'object') pw.lastFind = {};
+    const rested = !pw.lastFind[code] || day - pw.lastFind[code] >= SCOUT_RULES.findEveryDays;
+    const lucky = hashProc32('achado|' + ((state.meta && state.meta.campaignSeed) || 'uvp') + '|' + code + '|' + o.salt) % 100 < SCOUT_RULES.findPct;
+    const find = rested && lucky ? generateProceduralItem({ salt: 'explorar-' + o.salt, toChest: true }) : null;
+    if (find && find.ok) pw.lastFind[code] = day;
+    return { ok: true, hook: hook.hook, item: find && find.ok ? find.item : null };
   }
 
   function generateIslandHook(opts) {
@@ -3388,10 +3238,12 @@
       pw.seq += 1;
       const id = 'PROC-HOOK-' + ctx.islandCode + '-' + pw.seq;
       const patterns = [
-        `Marinheiros sussurram sobre um mapa cortado ao meio escondido perto de ${ctx.islandName}.`,
-        `Uma guilda ligada a ${ctx.islandCulture} procura intermediários discretos no porto.`,
-        `O preço de provisões oscilou (x${ctx.econMultiplier}) após um navio chegar sem bandeira no cais.`,
-        `Um veterano afirma ter visto marcas de combate de outro mar nos rochedos de ${ctx.islandName}.`
+        `Metade de um mapa está pregada na parede de uma casa vazia, e alguém de ${ctx.islandName} sabe onde está a outra.`,
+        'Um ateliê fechado há anos tem luz acesa e procura quem carregue uma caixa sem perguntar o que tem dentro.',
+        'A farinha encareceu desde que um navio sem bandeira encostou de noite e ninguém viu descer a carga.',
+        `Nos rochedos de ${ctx.islandName} há marcas de uma luta antiga, fundas demais para lâmina comum.`,
+        'Uma trilha recém-aberta sai do mato e termina na água, com pegadas só de ida.',
+        'O velho do farol parou de acender a luz numa noite por semana, sempre na mesma, e não explica.'
       ];
       const text = pickPrng(rng, patterns);
       const bg = window.UVP_BACKGROUND_ENGINE
@@ -3516,6 +3368,8 @@
     generateContract,
     generateProceduralItem,
     generateIslandHook,
+    scoutIsland,
+    restockBlackMarket,
     getProceduralSummary,
     auditProceduralIntegrity
   });
@@ -4365,84 +4219,8 @@
     retrieveContextForScene,
     getStats: getVectorMemoryStats,
     auditIntegrity: auditVectorMemoryIntegrity,
-    markDirty: (reason) => { _vecStore.dirty = true; _vecStore.lastSyncReason = String(reason || 'dirty'); }
   });
 
   // ---------------------------------------------------------------------------
   // 5. PAINEL DE AUDITORIA CAUSAL & SAÚDE NA MESA DO MESTRE
-  // ---------------------------------------------------------------------------
-  function renderMesaCausalPanel(container) {
-    if (!container) return;
-    const ti = ensureInfraState();
-    if (!ti) return;
-    const health = getSystemHealthReport();
-    const recentTx = ti.transactions.slice(0, 6);
-    const recentNodes = ti.causalityGraph.order.slice(0, 6).map(id => ti.causalityGraph.nodes[id]).filter(Boolean);
-
-    let host = container.querySelector('#uvp-causal-audit-host');
-    if (!host) {
-      host = document.createElement('div');
-      host.id = 'uvp-causal-audit-host';
-      container.appendChild(host);
-    }
-
-    host.innerHTML =
-      '<div class="card p-4 mt-4 border-sky-500/40 space-y-3 text-xs">' +
-        '<div class="flex flex-wrap items-center justify-between gap-2">' +
-          '<div>' +
-            '<div class="text-[11px] text-sky-300/80">Infraestrutura P0 · Transações Atômicas · Grafo Causal · Event Bus</div>' +
-            '<h3 class="font-display text-sm font-semibold text-sky-200">Auditoria Causal e Integridade Global</h3>' +
-          '</div>' +
-          '<div class="flex flex-wrap gap-1.5">' +
-            '<button type="button" id="cau-btn-audit" class="px-2.5 py-1 rounded bg-sky-500/20 border border-sky-400/40 text-sky-200">Auditar grafo causal</button>' +
-            '<button type="button" id="cau-btn-attack" class="px-2.5 py-1 rounded bg-amber-500/20 border border-amber-400/40 text-amber-200">Testar cadeia naval</button>' +
-            '<button type="button" id="cau-btn-rollback" class="px-2.5 py-1 rounded bg-rose-500/20 border border-rose-400/40 text-rose-200">Testar rollback seguro</button>' +
-          '</div>' +
-        '</div>' +
-        '<div class="grid md:grid-cols-4 gap-2 text-[11px] tabular-nums">' +
-          '<div class="p-2 rounded bg-slate-950 border border-slate-800">Transações: <strong>' + health.txStats.committed + '</strong> OK · ' + health.txStats.rolledBack + ' revertidas (v' + health.txStats.txVersion + ')</div>' +
-          '<div class="p-2 rounded bg-slate-950 border border-slate-800">Event Bus: <strong>' + health.busStats.processed + '</strong> processados · ' + health.busStats.deduped + ' dedup</div>' +
-          '<div class="p-2 rounded bg-slate-950 border border-slate-800">Grafo causal: <strong>' + health.causality.nodeCount + '</strong> nós · ' + (health.causality.ok ? 'íntegro' : 'alerta') + '</div>' +
-          '<div class="p-2 rounded bg-slate-950 border border-slate-800">Códex único: <strong>' + health.codex.uniqueIds + '/' + health.codex.totalEntries + '</strong> · ' + health.codex.brokenRefsCount + ' refs órfãs</div>' +
-        '</div>' +
-        '<div class="grid md:grid-cols-2 gap-3">' +
-          '<div class="p-3 rounded bg-slate-950 border border-slate-800 space-y-1 max-h-44 overflow-y-auto scroll-thin">' +
-            '<div class="font-semibold text-slate-200 mb-1">Histórico de transações</div>' +
-            (recentTx.length
-              ? recentTx.map(t => '<div class="text-[11px] text-slate-300"><strong>' + escHtml(t.id) + '</strong> · ' + escHtml(t.status) + ' · ' + escHtml(t.name) + '</div>').join('')
-              : '<div class="text-[11px] text-slate-500">Nenhuma transação registrada nesta sessão.</div>') +
-          '</div>' +
-          '<div class="p-3 rounded bg-slate-950 border border-slate-800 space-y-1 max-h-44 overflow-y-auto scroll-thin">' +
-            '<div class="font-semibold text-slate-200 mb-1">Cadeias causais recentes</div>' +
-            (recentNodes.length
-              ? recentNodes.map(n => '<div class="text-[11px] text-slate-300"><strong>' + escHtml(n.id) + '</strong> (Dia ' + n.worldDay + ') · ' + escHtml(n.label) + (n.parentId ? ' ← ' + escHtml(n.parentId) : '') + '</div>').join('')
-              : '<div class="text-[11px] text-slate-500">Nenhuma cadeia causal registrada ainda.</div>') +
-          '</div>' +
-        '</div>' +
-      '</div>';
-
-    const bAudit = host.querySelector('#cau-btn-audit');
-    const bAtk = host.querySelector('#cau-btn-attack');
-    const bRb = host.querySelector('#cau-btn-rollback');
-    if (bAudit) bAudit.onclick = () => {
-      const rep = verifyIntegrity();
-      safeToast('Grafo causal: ' + rep.nodeCount + ' nós · ' + (rep.ok ? 'sem contradições.' : rep.issues.join(', ')), rep.ok ? 'ok' : 'err');
-      renderMesaCausalPanel(container);
-    };
-    if (bAtk) bAtk.onclick = () => {
-      const r = executeNavalAttack({ orgId: 'ORG-001', locId: 'LOC-002' });
-      safeToast(r.ok ? ('Cadeia naval confirmada (' + r.txId + ').') : ('Revertida: ' + r.error), r.ok ? 'ok' : 'err');
-      renderMesaCausalPanel(container);
-    };
-    if (bRb) bRb.onclick = () => {
-      const b0 = state.meta.berries;
-      const r = runTransaction({
-        name: 'Teste controlado de rollback',
-        engines: ['UVP_TRANSACTION_ENGINE'],
-        execute: () => { state.meta.berries = 0; throw new Error('Falha simulada para validar rollback'); }
-      });
-      safeToast('Rollback ' + (r.rolledBack && state.meta.berries === b0 ? 'comprovado — saldo preservado.' : 'com divergência.'), r.rolledBack ? 'ok' : 'err');
-      renderMesaCausalPanel(container);
-    };
-  }
 })();

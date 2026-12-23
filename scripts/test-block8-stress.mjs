@@ -348,7 +348,7 @@ check('B8-04', 'Estresse de 56 operações mistas (comércio→viagem→combate�
       techniqueId: 'TEC-001',
       attackerSystem: 'SYS-005',
       defenderSystem: 'SYS-001',
-      cancelPower: true
+      defenderNullifier: 'anti_magia'
     });
     assert.equal(cb.ok, true);
     ops++;
@@ -407,7 +407,7 @@ check('B8-05', 'Invariantes canônicos globais após estresse (13/13, travas can
       auditPct: audit.pct,
       locksCount: Object.keys(state.locks || {}).length,
       agesLocked: ensureTimeControl().agesLocked,
-      temporalMode: window.UVP_NOMENCLATURE && window.UVP_NOMENCLATURE.temporalPolicy && window.UVP_NOMENCLATURE.temporalPolicy.mode,
+      temporalMode: window.UVP_ALIASES && window.UVP_ALIASES.temporalPolicy && window.UVP_ALIASES.temporalPolicy.mode,
       leaks
     };
   })()`, sb);

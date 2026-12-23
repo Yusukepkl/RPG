@@ -760,6 +760,55 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     return out;
   }
 
+  /** Opções com gente do mundo: aparição rara, bando do chapéu de palha e o amigo que quer treinar. */
+  function buildPeopleOptions(who, ctx) {
+    const { cap, loc, sceneNumber } = ctx;
+    const out = [];
+    const add = (key, label, rumo, prioridade, risco, preco, outcome, engineAction) => out.push({ id: `opt-${sceneNumber}-gente-${key}`, label, rumo, prioridade, risco, preco, outcome, engineAction });
+    if (who.rare) add('rara', who.rare.label, 'Gente de passagem', 'Uma chance que não volta', 'Não se sabe com quem se está falando', 'Um pouco de coragem', `${cap} atravessa a rua antes que a coragem passe.`, { type: 'rare_meet' });
+    if (who.hatHere) {
+      who.hatHere.choices.forEach(id => {
+        const c = STRAW_HAT_SCENE.choices[id];
+        add('chapeu-' + id, c.label, 'Chapéu de palha', 'O que acontece em ' + loc, c.risco, c.preco, `${cap} escolhe um lado antes que a ilha escolha por ele.`, { type: 'straw_hat', choice: id });
+      });
+    }
+    if (who.hatAhead) {
+      const a = who.hatAhead;
+      add('chapeu-ir', a.invited ? `Atender ao chamado do garoto do chapéu e zarpar para ${a.name}` : `Seguir o boato do chapéu de palha até ${a.name}`, 'Chapéu de palha', 'Chegar antes de tudo acabar', 'Encrenca dos outros também sangra', 'Dias de mar', `${cap} abre a carta e procura ${a.name} com o dedo.`, { type: 'straw_hat', choice: 'ir' });
+      if (a.invited) add('chapeu-nao', 'Mandar dizer que desta vez o bando não vai', 'Chapéu de palha', 'O próprio rumo', 'Nenhum: amigo entende', 'Uma festa perdida', `${cap} lê o bilhete duas vezes e balança a cabeça.`, { type: 'straw_hat', choice: 'recusar' });
+    }
+    if (who.word.keep) add('cumprir', `Entregar o que foi prometido a ${who.word.keep.npc}`, 'Palavra dada', `A confiança de ${who.word.keep.npc}`, 'Nenhum', 'Um canto do porão', `${cap} desce do navio com o embrulho debaixo do braço.`, { type: 'give_word', choice: 'cumprir' });
+    if (who.word.ask) add('prometer', `Prometer a ${who.word.ask.name} ${who.word.ask.errand.ask}`, 'Palavra dada', `A confiança de ${who.word.ask.name}`, 'Promessa esquecida vira conversa de cais', 'Voltar aqui a tempo', `${cap} ouve o pedido até o fim.`, { type: 'give_word', choice: 'dar' });
+    if (who.friend) add('treino', `Ensinar ${who.friend.name} a se defender`, 'Amizade', `O futuro de ${who.friend.name}`, 'Quem aprende a lutar arruma briga', 'Uma tarde inteira', `${cap} separa dois pedaços de pau e chama ${who.friend.name} para o fundo do cais.`, { type: 'mentor_civil', npcId: who.friend.id });
+    return out;
+  }
+
+  /** O Governo no cais: resposta ao convite dos Corsários ou à ordem do pacto. */
+  function buildWarlordOptions(gov, ctx) {
+    const { cap, sceneNumber } = ctx;
+    return gov.choices.map(id => {
+      const c = WARLORD_RULES.choices[id];
+      return { id: `opt-${sceneNumber}-governo-${id}`, label: c.label, rumo: c.rumo, prioridade: gov.order ? gov.order.name : 'O assento vago', risco: c.risco, preco: c.preco, outcome: `${cap} ${c.outcome}`, engineAction: { type: 'warlord_pact', choice: id } };
+    });
+  }
+
+  /** Opções de ofício: treinar o poder, tirar material raro da ilha e explorar o interior. */
+  function buildCraftOptions(ctxNow, ctx) {
+    const { cap, loc, sceneNumber } = ctx;
+    const out = [];
+    const add = (key, label, rumo, prioridade, risco, preco, outcome, engineAction) => out.push({ id: `opt-${sceneNumber}-oficio-${key}`, label, rumo, prioridade, risco, preco, outcome, engineAction });
+    const mat = window.UVP_CRAFT_ENGINE.materialHere();
+    if (mat) add('material', mat.label, 'Oficina', mat.name, mat.risco, 'Meio dia de trabalho pesado', `${cap} arregaça as mangas e segue quem conhece o caminho.`, { type: 'collect_material', matId: mat.id });
+    const sheet = window.UVP_POWER_ENGINE.getPowerSheet();
+    if (sheet && sheet.systems.length && !ctxNow.needsRespiro && sceneNumber % 2 === 0) {
+      const sys = sheet.systems[(sceneNumber / 2) % sheet.systems.length];
+      const what = sys.id === 'akuma_no_mi' ? 'o poder da fruta, longe da água' : sys.label + ', longe dos olhos do cais';
+      add('treino', 'Treinar ' + what, 'Treino', 'Domínio do próprio poder', 'Chegar cansado na próxima briga', 'Uma tarde inteira e os braços do dia seguinte', `${cap} acha um canto vazio atrás de ${loc} e começa do começo.`, { type: 'train_power', systemId: sys.id });
+    }
+    if (sceneNumber % 3 === 1) add('explorar', `Deixar o cais e explorar o interior de ${loc}`, 'Exploração', 'O que a ilha não mostra a quem só vê o porto', 'Trilha que ninguém varre', 'Horas de caminhada', `${cap} deixa o cheiro de peixe para trás e sobe pela trilha.`, { type: 'scout_place' });
+    return out;
+  }
+
   function generateScene({ sceneNumber, worldDay, label, outcome, state, cap, sideCrew, snap }) {
     const liveCtx = buildLiveNarrativeContext(state);
     const loc = liveCtx ? liveCtx.locationName : sanitizeLiteraryText(state.meta.location || 'Enseada da Bruma Serena');
@@ -928,6 +977,17 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
         text: `Entre os barris da orla, corre um boato: "${sanitizeNarrativeOutput(latestRumor.spreadVersion)}" Quem conta já não lembra quem contou primeiro.`
       });
     }
+
+    // Gente de passagem e o bando do chapéu de palha: um sinal na prosa e o convite nas opções.
+    const people = (!voyageActive && !moment && typeof window !== 'undefined' && window.UVP_NPC_ENGINE) ? window.UVP_NPC_ENGINE : null;
+    const rare = people ? people.rareEventHere() : null;
+    const hatHere = people ? people.strawHatHere() : null;
+    const hatAhead = people && !hatHere ? people.strawHatAhead() : null;
+    const gov = people ? window.UVP_LIVING_WORLD.warlordHere() : null;
+    if (gov) paragraphs.push({ speaker: 'Narrador', emotion: 'Carta do Governo', text: gov.sign });
+    if (rare) paragraphs.push({ speaker: 'Narrador', emotion: 'Gente de passagem', text: rare.sign });
+    if (hatHere) paragraphs.push({ speaker: 'Narrador', emotion: 'Um navio diferente', text: `Um navio de bandeira engraçada está no porto: caveira com chapéu de palha. Em ${loc}, metade da rua ri deles e a outra metade fecha a janela.` });
+    else if (hatAhead && hatAhead.invited) paragraphs.push({ speaker: 'Narrador', emotion: 'Um recado', text: `Um pescador entrega um bilhete manchado de molho. A letra é péssima, mas dá para ler: o garoto do chapéu de palha espera o bando em ${hatAhead.name}, e não quer comer sozinho.` });
 
     const options = [];
     // Briga só com quem luta: civil e criança nunca viram alvo de confronto oferecido.
@@ -1114,6 +1174,10 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       }
     }
 
+    if (gov) options.push(...buildWarlordOptions(gov, { cap, sceneNumber }));
+    if (people) options.push(...buildCraftOptions({ needsRespiro }, { cap, loc, sceneNumber }));
+    if (people) options.push(...buildPeopleOptions({ rare, hatHere, hatAhead, friend: people.mentorCandidateHere(), word: people.wordHere() }, { cap, loc, sceneNumber }));
+
     // As escolhas do arco vêm na frente: são os marcos que a história ainda deve.
     if (arcOptions.length) options.unshift(...arcOptions);
 
@@ -1295,7 +1359,6 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
 
   window.UVP_NARRATIVE_ENGINE = Object.freeze({
     version: '5.0.0',
-    sanitizeLiteraryText,
     sanitizeNarrativeOutput,
     buildLiveNarrativeContext,
     getCaptainMotto,
@@ -1304,6 +1367,34 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
   });
 })();
 // === /UVP_NARRATIVE_ENGINE ===
+
+/** Ações de cena com gente do mundo (UVP_NPC_ENGINE). Todas devolvem {ok, prose, note, msg}. */
+const WORLD_SCENE_ACTIONS = {
+  rare_meet: () => window.UVP_NPC_ENGINE.actOnRare(),
+  straw_hat: (ea) => window.UVP_NPC_ENGINE.actWithStrawHat(ea.choice),
+  mentor_civil: (ea) => window.UVP_NPC_ENGINE.mentorCivil(ea.npcId),
+  give_word: (ea) => window.UVP_NPC_ENGINE.giveWord(ea.choice),
+  warlord_pact: (ea) => window.UVP_LIVING_WORLD.answerWarlord(ea.choice),
+  train_power: (ea) => {
+    const r = window.UVP_POWER_ENGINE.trainSystem(ea.systemId, 'Treino em cena');
+    if (!r.ok) return r;
+    const sys = window.UVP_POWER_ENGINE.getPowerSheet().systems.find(s => s.id === r.systemId);
+    return { ok: true, prose: 'No fim da tarde o corpo treme inteiro, mas o último golpe sai do jeito certo.', note: `Treino de ${sys.label}: estágio ${sys.stageLabel}, domínio ${sys.xp}${sys.nextStageXp ? ' de ' + sys.nextStageXp : ''}.` };
+  },
+  collect_material: (ea) => {
+    const r = window.UVP_CRAFT_ENGINE.collectMaterial(ea.matId);
+    return r.ok ? { ok: true, prose: CRAFT_MATERIALS.items[r.matId].after, note: `${r.name}: ${r.qty} no porão.` } : r;
+  },
+  scout_place: (ea, scene) => {
+    const r = window.UVP_PROCEDURAL_ENGINE.scoutIsland({ salt: String(scene) });
+    if (!r.ok) return { ok: false, msg: r.reason || r.msg };
+    return {
+      ok: true,
+      prose: r.hook.text + (r.item ? ` No caminho de volta, debaixo de uma lona podre, aparece coisa boa: ${r.item.name.replace(/\s*\([^)]*\)/g, '').toLowerCase()}.` : ''),
+      note: r.item ? `No baú: ${r.item.name}, rank ${r.item.tier}.` : 'Nada para o baú desta vez; a história do lugar ficou no Local.'
+    };
+  }
+};
 
 /** Ação tipada de cena de cada passo dos arcos 2 a 5. Todas devolvem {ok, prose, note, msg}. */
 const ARCS_SCENE_ACTIONS = {
@@ -1390,12 +1481,13 @@ function advanceScene(label, outcome, meta = {}) {
         } else if (cRes && cRes.blockedByRule) {
           mechNotes.push(`Ação contida pela regra: ${cRes.msg || cRes.blockedByRule}.`);
         }
-      } else if (ea.type === 'clue' && ea.mysteryId && window.UVP_MYSTERY_ENGINE && typeof window.UVP_MYSTERY_ENGINE.collectClue === 'function') {
-        const mRes = window.UVP_MYSTERY_ENGINE.collectClue(
-          ea.mysteryId,
-          `Pista levantada na Cena ${nextScene} em ${state.meta.location || 'porto'}`,
-          'Cena ' + nextScene
-        );
+      } else if (ea.type === 'clue' && ea.mysteryId && window.UVP_CAUSALITY_ENGINE) {
+        // Pela corrente de causas: a pista fica ligada ao que veio antes e ao ritmo do diretor.
+        const mRes = window.UVP_CAUSALITY_ENGINE.executeSecretDiscovery({
+          mysId: ea.mysteryId,
+          clueText: `Pista levantada na Cena ${nextScene} em ${state.meta.location || 'porto'}`,
+          source: 'Cena ' + nextScene
+        });
         if (mRes && mRes.ok) {
           mechNotes.push(`Mistério: ${ea.title || ea.mysteryId} — ${mRes.cluesCount || 1} pista(s) registrada(s).`);
         }
@@ -1416,6 +1508,16 @@ function advanceScene(label, outcome, meta = {}) {
         });
         if (sRes && sRes.ok) {
           mechNotes.push(`Reputação local: ${sRes.localRep >= 0 ? '+' : ''}${sRes.localRep}.`);
+          if (sRes.relation) {
+            const who = ea.actorName || ea.actorId;
+            mechNotes.push(`Relação com ${who}: ${sRes.relation.relation} (${sRes.relation.score >= 0 ? '+' : ''}${sRes.relation.score}).`);
+            // Quem recebeu o favor devolve com um nome da região.
+            const told = window.UVP_NPC_ENGINE.rumorFrom(ea.actorId);
+            if (told.ok) {
+              resolvedOutcome += ` Antes de ir, ${who} fala baixo de ${told.npc.name}, que anda por estes mares.`;
+              mechNotes.push(`Boato novo no dossiê: ${told.npc.name}.`);
+            }
+          }
         }
       } else if (ea.type === 'rest_respiro' && window.UVP_COMBAT_RESOLVER && typeof window.UVP_COMBAT_RESOLVER.restPlayer === 'function') {
         window.UVP_COMBAT_RESOLVER.restPlayer();
@@ -1466,8 +1568,8 @@ function advanceScene(label, outcome, meta = {}) {
         } else if (wRes && wRes.msg) {
           mechNotes.push(String(wRes.msg));
         }
-      } else if (ARCS_SCENE_ACTIONS[ea.type] && window.UVP_ARCS) {
-        const gRes = ARCS_SCENE_ACTIONS[ea.type](window.UVP_ARCS, ea);
+      } else if (WORLD_SCENE_ACTIONS[ea.type] || (ARCS_SCENE_ACTIONS[ea.type] && window.UVP_ARCS)) {
+        const gRes = WORLD_SCENE_ACTIONS[ea.type] ? WORLD_SCENE_ACTIONS[ea.type](ea, nextScene) : ARCS_SCENE_ACTIONS[ea.type](window.UVP_ARCS, ea);
         if (gRes && gRes.ok) {
           if (gRes.prose) resolvedOutcome += ' ' + gRes.prose;
           if (gRes.note) mechNotes.push(String(gRes.note));
@@ -1516,6 +1618,8 @@ function advanceScene(label, outcome, meta = {}) {
       const arcsNotes = window.UVP_ARCS.tick(nextScene, tx);
       if (arcsNotes.length) resolvedOutcome += ' ' + arcsNotes.join(' ');
     }
+    // Gente de passagem: começa ou encerra uma aparição rara.
+    if (typeof window !== 'undefined' && window.UVP_NPC_ENGINE) window.UVP_NPC_ENGINE.sceneTick(nextScene);
 
     // O tempo da cena é a frente do dia na região do navio (weatherViewFor, Pacote V): a cena não o troca.
     if (state.survivalState) {
@@ -1530,7 +1634,7 @@ function advanceScene(label, outcome, meta = {}) {
 
     // Update reputation slightly in current sea
     const reg = state.regionReputations.find(r => r.region === state.meta.startingSea);
-    // score é espelho da reputação do motor social; a postura sai da nota (UVP_SLICES.stanceOf).
+    // score é espelho da reputação do motor social; a postura sai da nota (UVP_SLICES).
     if (reg) reg.score += 1;
 
     // Crew life / routine evolves automatically

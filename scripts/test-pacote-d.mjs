@@ -178,7 +178,7 @@ await test('D1-02', 'Salvar slot grava só uvp_slot_N (envelope com checksum), n
   assert.equal(env1.__uvpSlotEnvelope, true);
   assert.equal(env1.slot, 1);
   assert.equal(env1.payload.meta.crewName, 'Formato Único');
-  assert.equal(env.run('UVP_SEC_EXT.getSlotStorageKey(1)'), 'uvp_slot_1');
+  assert.equal(env.run('UVP_SAVE_KEYS.slot(1)'), 'uvp_slot_1');
   assert.equal(env.run('UVP.storage.keys.main'), STORAGE_KEY);
 });
 
@@ -195,7 +195,7 @@ await test('D1-03', 'Boot migra o slot legado <STORAGE_KEY>_slot_N para uvp_slot
   const listed = env.run('listSaveSlots()').find(s => s.slot === 2);
   assert.equal(listed.occupied, true);
   assert.equal(listed.info.day, 41);
-  const loaded = await env.run('loadFromCampaignSlot(2)');
+  const loaded = await env.run('UVP_PERSISTENCE.loadSlot(2)');
   assert.equal(loaded.ok, true);
   assert.equal(env.run('state.meta.crewName'), 'Bando Antigo');
   assert.ok(env.idbBacking.has('uma-vida-de-pirata-db|saves:uvp_slot_2'), 'migração também espelha no IndexedDB');
@@ -255,7 +255,7 @@ await test('D1-07', 'Fora da migração, estado cru em uvp_slot_N não é aceito
   env.storage.set('uvp_slot_2', legacyStateJson('Gravado por fora', 9));
   env.run('state.meta.crewName = "Outro"');
   assert.equal(env.run('listSaveSlots()').find(s => s.slot === 2).corrupted, true);
-  const res = await env.run('loadFromCampaignSlot(2)');
+  const res = await env.run('UVP_PERSISTENCE.loadSlot(2)');
   assert.equal(res.ok, true);
   assert.equal(res.source, 'indexedDB-fallback');
   assert.equal(env.run('state.meta.crewName'), 'No IndexedDB');
@@ -290,7 +290,7 @@ await test('D2-01', 'Depois de salvar e carregar o slot, os campos antigos conti
   env.run(`state.meta.hull = 61; state.meta.supplies = 44; state.survivalState.water = 52; saveToCampaignSlot(1);`);
   await flush(env);
   env.run(`state.meta.hull = 99; state.meta.supplies = 99;`);
-  const res = await env.run('loadFromCampaignSlot(1)');
+  const res = await env.run('UVP_PERSISTENCE.loadSlot(1)');
   assert.equal(res.ok, true);
   const snap = env.run(`({
     hull: state.enginesV6.craft.wear.hull, metaHull: state.meta.hull, casco: state.shipParts.casco,
@@ -334,7 +334,7 @@ await test('D2-03', 'Mapa único: a viagem parte da ilha atual (NOT_HERE) e o ar
 // ---------------------------------------------------------------------------
 // A renderização (08/09) ainda cria estado e é o passo 12 da auditoria (PR F); aqui ela
 // é desligada para medir só o que 04 e 05 escrevem.
-await test('D3-01', 'Pulso, evento vivo, briga, memória vetorial e passos dos 5 motores só escrevem em transação', async () => {
+await test('D3-01', 'Pulso, evento vivo, descanso, memória vetorial e passos dos 5 motores só escrevem em transação', async () => {
   const env = boot();
   env.run(`state.meta.berries = 500000; renderAll = function () {}; updateHeader = function () {};`);
   const guard = installTxWriteGuard(vm, env.sb, { ignore: [/^state\._uvpTxVersion$/, /^state\.txInfra(\.|$)/, /^state\.rulesAuditLog(\.|$)/, /^state\.timeControl(\.|$)/] });
@@ -344,7 +344,7 @@ await test('D3-01', 'Pulso, evento vivo, briga, memória vetorial e passos dos 5
     ['pulso automático com a trava de tempo', () => env.run(`pulseLivingWorld('automático')`)],
     ['relógio +5 dias', () => env.run(`UVP_WORLD_SIM.advanceDays(5, 'teste')`)],
     ['evento vivo aleatório', () => env.run(`triggerRandomLivingEvent('teste')`)],
-    ['briga na tripulação', () => env.run('triggerCrewClash()')],
+    ['descanso do bando', () => env.run('UVP_COMBAT_RESOLVER.takeRest()')],
     ['memória vetorial', () => env.run('syncVectorMemory()')],
     ['5 motores: save antigo sem as fatias', () => {
       W.UVP_TRANSACTION_ENGINE.run({ name: 'teste: save antigo', engines: ['TEST'], persist: false, execute: () => { env.run('delete state.sys5Engines'); return true; } });

@@ -122,7 +122,7 @@ check('P0 UVP_COMBAT_RESOLVER preserves physical damage when cancelling mana/flu
     techniqueId: 'TEC-001',
     attackerSystem: 'SYS-005',
     defenderSystem: 'SYS-001',
-    cancelPower: true
+    defenderNullifier: 'anti_magia'
   });
   assert.equal(turn.ok, true);
   assert.equal(turn.result.sourceCancelled, true);
@@ -198,16 +198,16 @@ check('P2 UVP_ECON_ENGINE links multipliers, EVT-004 +25%, ORG-001 insurance & I
 
 // 7. P2 UVP_CRAFT_ENGINE
 check('P2 UVP_CRAFT_ENGINE enforces wear, multicultural recipe & ITEM-001 1/1 lock', () => {
-  const dup = sandbox.window.UVP_CRAFT_ENGINE.attemptDuplicateGauntlet();
-  assert.equal(dup.ok, false);
-  assert.equal(dup.blockedByLock, true);
   const skip = sandbox.window.UVP_CRAFT_ENGINE.evolveGauntlet1of1(4);
   assert.equal(skip.ok, false);
   assert.equal(skip.blockedByLock, true);
   const miss = sandbox.window.UVP_CRAFT_ENGINE.craftMulticulturalGauntletRecipe();
   assert.equal(miss.ok, false);
+  vm.runInContext("state.islandCode = UVP_SLICES.findIsland('LOC-004').code", sandbox); // cada material só existe na ilha dele
   sandbox.window.UVP_CRAFT_ENGINE.collectMaterial('ITEM-007');
+  vm.runInContext("state.islandCode = UVP_SLICES.findIsland('LOC-009').code", sandbox); // cada material só existe na ilha dele
   sandbox.window.UVP_CRAFT_ENGINE.collectMaterial('ITEM-008');
+  vm.runInContext("state.islandCode = UVP_SLICES.findIsland('LOC-003').code", sandbox); // cada material só existe na ilha dele
   sandbox.window.UVP_CRAFT_ENGINE.collectMaterial('RESINA-LOC-003');
   const okCraft = sandbox.window.UVP_CRAFT_ENGINE.craftMulticulturalGauntletRecipe();
   assert.equal(okCraft.ok, true);
@@ -215,6 +215,7 @@ check('P2 UVP_CRAFT_ENGINE enforces wear, multicultural recipe & ITEM-001 1/1 lo
   assert.equal(sandbox.window.UVP_CRAFT_ENGINE.evolveGauntlet1of1(2).ok, true);
   assert.equal(sandbox.window.UVP_CRAFT_ENGINE.evolveGauntlet1of1(3).ok, true);
   assert.equal(sandbox.window.UVP_CRAFT_ENGINE.evolveGauntlet1of1(4).ok, true);
+  vm.runInContext("state.islandCode = UVP_SLICES.findIsland('LOC-001').code", sandbox);
 });
 
 // 8. P2 UVP_VOYAGE_ENGINE

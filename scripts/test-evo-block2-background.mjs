@@ -233,14 +233,12 @@ await test('B2-04: Integração narrativa, auditoria de integridade e contrato d
     const bg = window.UVP_BACKGROUND_ENGINE;
     const audit = bg.auditBackgroundIntegrity();
     const narr = window.UVP_NARRATIVE_ENGINE.buildLiveNarrativeContext();
-    const atmos = bg.getAppAtmosphere('jogar');
     const health = window.UVP_WORLD_CODEX.getSystemHealthReport();
     return {
       auditOk: audit.ok,
       auditIssues: audit.issues,
       narrHasLocBg: Boolean(narr.locationBackground && narr.locationBackground.origin && narr.locationBackground.popInspiration && narr.locationBackground.hook),
       narrLeaksSecret: Boolean(narr.locationBackground && 'secretLayer' in narr.locationBackground),
-      atmosOk: Boolean(atmos && atmos.tagline && atmos.accent && atmos.popInspiration && atmos.motif),
       coreCount: health.engines.length,
       extNames: (health.extendedEngines || []).map(e => e.name)
     };
@@ -249,7 +247,6 @@ await test('B2-04: Integração narrativa, auditoria de integridade e contrato d
   assert.equal(res.auditOk, true, 'auditBackgroundIntegrity deve passar sem issues: ' + JSON.stringify(res.auditIssues));
   assert.equal(res.narrHasLocBg, true, 'buildLiveNarrativeContext() deve expor locationBackground estruturado');
   assert.equal(res.narrLeaksSecret, false, 'locationBackground na narrativa pública não pode expor secretLayer');
-  assert.equal(res.atmosOk, true, 'getAppAtmosphere deve retornar atmosfera coerente para abas');
   assert.equal(res.coreCount, 13, 'Contrato de 13 motores core preservado');
   assert.equal(res.extNames.includes('UVP_LOCATION_PRESENCE_ENGINE'), true);
   assert.equal(res.extNames.includes('UVP_BACKGROUND_ENGINE'), true);

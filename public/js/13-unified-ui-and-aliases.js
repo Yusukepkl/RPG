@@ -93,7 +93,6 @@
     resolveEngine: resolveAlias,
     resolvePillar
   });
-  window.UVP_NOMENCLATURE = window.UVP_ALIASES;
 
   // UI state for segmented unified panels (survives re-renders cleanly)
   const uiSeg = {
@@ -160,7 +159,7 @@
           '<div class="p-3 rounded bg-slate-950 border border-slate-800 space-y-2">' +
             '<div class="font-semibold text-slate-100">Resolução Tática (PD · HT · EI · RV · IP)</div>' +
             '<div class="text-[11px] text-slate-300 tabular-nums">Vigor ' + v.combat.playerStamina + '% · Fadiga ' + v.combat.playerFatigue + '% · Mental ' + v.combat.playerMental + '% · Ferimentos fixos: ' + v.combat.permanentInjuries.length + '</div>' +
-            '<div class="text-[11px] text-slate-400">Anular mana ou fluxo interrompe apenas energia ativa — dano físico já causado permanece irreversível (Matriz VOL05).</div>' +
+            '<div class="text-[11px] text-slate-400">Quem afeta quem segue a natureza de cada energia. Cortar um poder interrompe só a energia ativa: o dano físico já causado não volta.</div>' +
             '<div class="flex flex-wrap gap-2 pt-1">' +
               '<button type="button" id="uni-cbt-run" class="px-3 py-1.5 rounded bg-amber-500/20 border border-amber-400/50 text-amber-100 whitespace-nowrap">Resolver turno</button>' +
               '<button type="button" id="uni-cbt-rest" class="px-3 py-1.5 rounded bg-slate-800 border border-slate-600 text-slate-200 whitespace-nowrap">Descansar</button>' +
@@ -171,7 +170,7 @@
             (lastTurn
               ? '<div class="text-[11px] text-slate-300 tabular-nums">Turno ' + lastTurn.turn + ' · ' + escHtml(lastTurn.technique) + '</div>' +
                 '<div class="text-[11px] text-slate-200 tabular-nums">Dano físico: <strong>' + lastTurn.physicalDamageApplied + '</strong> (preservado) · Fluxo cancelado: ' + (lastTurn.sourceCancelled ? 'sim' : 'não') + '</div>' +
-                '<div class="text-[11px] text-slate-400">' + escHtml(lastTurn.matrixRule || '') + '</div>'
+                '<div class="text-[11px] text-slate-400">' + escHtml(lastTurn.interactionRule || '') + '</div>'
               : '<div class="text-[11px] text-slate-500">Nenhum turno resolvido nesta sessão.</div>') +
           '</div>' +
         '</div>';
@@ -189,7 +188,7 @@
           '</div>' +
           '<div class="p-3 rounded bg-slate-950 border border-slate-800 space-y-2">' +
             '<div class="font-semibold text-slate-100">Receita Multicultural & Manopla Arcana 1/1</div>' +
-            '<div class="text-[11px] text-slate-300 tabular-nums">ITEM-007: ' + (v.craft.inventory['ITEM-007'] || 0) + ' · ITEM-008: ' + (v.craft.inventory['ITEM-008'] || 0) + ' · Resina LOC-003: ' + (v.craft.inventory['RESINA-LOC-003'] || 0) + '</div>' +
+            '<div class="text-[11px] text-slate-300">' + Object.keys(CRAFT_MATERIALS.items).map(function (id) { var it = CRAFT_MATERIALS.items[id]; var home = window.UVP_SLICES.findIsland(it.locId); return '<div>' + escHtml(it.name) + ': <strong class="tabular-nums">' + (v.craft.inventory[id] || 0) + '</strong> <span class="text-slate-400">(' + escHtml(home ? home.name : '') + ')</span></div>'; }).join('') + '</div>' +
             '<div class="text-[11px] text-amber-200">' + escHtml(g.stageNames[g.stage]) + '</div>' +
             '<div class="flex flex-wrap gap-2 pt-1">' +
               '<button type="button" id="uni-crf-rec" class="px-3 py-1.5 rounded bg-emerald-500/20 border border-emerald-400/40 text-emerald-200 whitespace-nowrap">Forjar receita</button>' +
@@ -268,7 +267,7 @@
     const bS5D = host.querySelector('#uni-s5-diplo');
 
     if (bRun) bRun.onclick = () => {
-      const r = window.UVP_COMBAT_RESOLVER.resolveTurn({ attackerId: 'PLAYER', defenderId: 'NPC-004', techniqueId: 'TEC-001', attackerSystem: 'SYS-005', defenderSystem: 'SYS-001', cancelPower: true });
+      const r = window.UVP_COMBAT_RESOLVER.resolveTurn({ attackerId: 'PLAYER', defenderId: 'NPC-004', techniqueId: 'TEC-001', attackerSystem: 'SYS-005', defenderSystem: 'SYS-001', defenderNullifier: 'anti_magia' });
       safeToast(r.ok ? 'Turno ' + r.result.turn + ': físico ' + r.result.physicalDamageApplied + ' preservado mesmo com fluxo cancelado.' : r.msg, r.ok ? 'ok' : 'err');
       renderUnifiedMecanicas(container);
     };

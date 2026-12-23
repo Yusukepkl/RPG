@@ -240,7 +240,7 @@ t('PWR-10: combate legado por SYS-xxx sem ficha continua igual (dano físico pre
     delete state.captainCanon.powerSheet;
     state.captainCanon.affinity = '';
     state.captainCanon.chosenArc1Fruit = '';
-    const res = window.UVP_COMBAT_RESOLVER.resolveTurn({ attackerId: 'PLAYER', defenderId: 'NPC-004', techniqueId: 'TEC-001', attackerSystem: 'SYS-005', defenderSystem: 'SYS-001', cancelPower: true });
+    const res = window.UVP_COMBAT_RESOLVER.resolveTurn({ attackerId: 'PLAYER', defenderId: 'NPC-004', techniqueId: 'TEC-001', attackerSystem: 'SYS-005', defenderSystem: 'SYS-001', defenderNullifier: 'anti_magia' });
     return res.result || res;
   })()`);
   assert.ok(r.physicalDamageApplied >= 4);
@@ -311,7 +311,7 @@ t('PWR-12: integração — Autoridade de Regras valida POWER_USE, narrador rece
       allowed: allowed.allowed,
       powers: ctx.captain.powers,
       provCount: prov ? prov.count : 0,
-      matrixRows: POWER_INTERACTION_MATRIX.length
+      ruleRows: pe.describeInteractionRules().rows.length
     };
   })()`);
   assert.deepEqual(r.stageBlocked, { allowed: false, rule: 'POWER-STAGE' });
@@ -320,7 +320,7 @@ t('PWR-12: integração — Autoridade de Regras valida POWER_USE, narrador rece
   assert.equal(r.powers.length, 1);
   assert.match(r.powers[0], /Ki \(Dragon Ball, estágio Desperto\)/);
   assert.ok(r.provCount >= 100, 'provedor power_systems_12 lista as técnicas dos 12 sistemas e da fruta');
-  assert.ok(r.matrixRows >= 11);
+  assert.equal(r.ruleRows, 15, "12 afinidades + 3 tipos de fruta em quem afeta quem");
 });
 
 console.log(`\nSISTEMAS DE PODER: ${passed}/${total} aprovados.`);

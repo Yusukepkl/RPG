@@ -199,7 +199,7 @@ runCase(suite.integrationTests, 'CP6-E2E-01', 'Renderização completa das 10 ab
   return '10/10 abas renderizadas · 0 leaks';
 });
 
-runCase(suite.integrationTests, 'CP6-E2E-02', 'Codex Hub (10 categorias) e Mesa Mestre (5 sub-abas incluindo Atualizações)', () => {
+runCase(suite.integrationTests, 'CP6-E2E-02', 'Codex Hub (12 categorias) e Mesa Mestre (5 sub-abas incluindo Atualizações)', () => {
   const res = vm.runInContext(`(() => {
     function collectHtml(el) {
       if (!el) return '';
@@ -225,7 +225,7 @@ runCase(suite.integrationTests, 'CP6-E2E-02', 'Codex Hub (10 categorias) e Mesa 
     });
     return { catCount: catResults.length, allCatsClean: catResults.every(c => c.len > 50 && c.clean), mesaResults };
   })()`, boot.sandbox);
-  assert.equal(res.catCount, 10);
+  assert.equal(res.catCount, 12);
   assert.equal(res.allCatsClean, true);
   assert.equal(res.mesaResults.every(m => m.len > 50), true);
   return '10/10 categorias Codex + 5/5 sub-abas Mesa OK';
@@ -238,7 +238,7 @@ runCase(suite.integrationTests, 'CP6-E2E-03', 'Tempo Vivo avança dia/eventos na
     const capAgeBefore = state.captainCanon.age;
     const p1 = authorizeTimeAdvance('CP6 teste tempo vivo');
     const p2 = pulseLivingWorld('cp6-pulso');
-    const sim = window.UVP_CAUSAL_BUS.simulate100ScenesV3();
+    const sim = window.UVP_WORLD_STEP_V3.simulate100ScenesV3();
     return {
       dayBefore,
       dayAfter: state.worldDay,
@@ -378,7 +378,7 @@ runCase(suite.rulesAndRegressionTests, 'CP6-REGR-02', 'Fallback CSS offline, gua
     lucide: typeof window.lucide?.createIcons === 'function',
     jogar: !!window.UVP_JOGAR,
     mobile: !!window.UVP_MOBILE,
-    prog: !!window.UVP_PROG,
+    voyage: !!window.UVP_VOYAGE_ENGINE,
     tts: !!window.UVP_TTS,
     hub: !!window.UVP_CODEX_HUB,
     exp: !!window.UVP_EXPANSAO_COLOSSAL,

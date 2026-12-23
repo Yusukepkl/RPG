@@ -546,8 +546,6 @@ function itemsCatalogIntegrity() {
   if (gauntlets.length !== 1) problems.push(`Manopla única: ${gauntlets.length}`);
   return { ok: problems.length === 0, count: list.length, expected, problems: problems.slice(0, 12) };
 }
-let itemsFilter = { kind: 'Todos', tier: 'Todos', method: 'Todos', q: '', page: 1 };
-
 
 const FRUITS_CATALOG = [
   // Canônicas existentes (algumas com usuários originais, outras sem usuário/em evento)
@@ -593,27 +591,6 @@ const FRUITS_CATALOG = [
 ];
 
 /**
- * Resumo legível de quem afeta quem, mostrado na aba de poderes (08) e no registro (04).
- * A regra que vale no combate é POWER_NATURE_MATRIX + POWER_BODY_RULES + POWER_NULLIFIERS
- * (fim deste arquivo), aplicada por UVP_POWER_ENGINE.resolveInteraction (11).
- * Nenhum poder anula todos os outros; cada anulação é específica.
- */
-const POWER_INTERACTION_MATRIX = [
-  { system: 'Haki (espírito)', affects: 'Toca Logias intangíveis e fere maldições com força extra (x1,25).', limits: 'Não desliga frutas nem magia; Alquimia e matéria resistem em parte.' },
-  { system: 'Reiatsu (espírito)', affects: 'Pressão espiritual: toca Logias e corta maldições com força extra.', limits: 'Não anula outros poderes; perde força contra matéria transmutada.' },
-  { system: 'Akuma no Mi', affects: 'Logia (natureza) fica intangível; Paramecia molda matéria; Zoan muda o corpo.', limits: 'Kairouseki desliga a fruta. Matéria não fere maldição; Logia só é tocada por espírito ou pelo elemento que vence o seu.' },
-  { system: 'Chakra (natureza)', affects: 'Elementos em ciclo: fogo vence vento, vento vence raio, raio vence terra, terra vence água, água vence fogo.', limits: 'Força da natureza: não fere maldições. Selos Shinobi suprimem chakra e maldição.' },
-  { system: 'Energia Amaldiçoada (maldição)', affects: 'Fere maldições e corpos vivos com força extra (biológico x1,25).', limits: 'Selo Vinculante e Selo Shinobi suprimem; espírito a fere com força extra.' },
-  { system: 'Mana (arcano)', affects: 'Feitiços versáteis; fere maldições pela metade.', limits: 'Anti-Magia corta qualquer poder arcano.' },
-  { system: 'Nen, Respiração e Ki (vital)', affects: 'Força vital: fere maldições pela metade e toca corpos amaldiçoados.', limits: 'Zetsu e Selo Vinculante cortam o Nen; não tocam Logia sem o elemento certo.' },
-  { system: 'Alquimia (matéria)', affects: 'Transmuta o ambiente, conserta casco e arma.', limits: 'Não fere maldição e enfraquece contra espírito (x0,75).' },
-  { system: 'Ferro Negro (físico)', affects: 'Aço e técnica bruta contra corpos comuns.', limits: 'Não fere maldição nem toca Logia intangível.' },
-  { system: 'Fator Mutante (biológico)', affects: 'Corpo alterado: cura, garras, sentidos.', limits: 'Não fere maldição; maldição o fere com força extra.' },
-  { system: 'Arsenal Vigilante (técnico)', affects: 'Equipamento e preparo; o Selo Ocultista conta como arcano.', limits: 'Sem o selo, não fere maldição nem toca Logia.' }
-];
-
-
-/**
  * Regra de cada ação do jogador (Pacote E). A autoridade de regras (03) confere antes de o motor
  * mexer no estado; ação fora da tabela é barrada.
  *  port: navio atracado em ilha inteira; island: se atracado, a ilha está inteira;
@@ -650,6 +627,11 @@ const ACTION_RULES = Object.freeze(Object.fromEntries(Object.entries({
   unequip_item: { label: 'Guardar peça' },
   use_consumable: { label: 'Usar consumível' },
   recruit_member: { label: 'Chamar para o bando' },
+  give_word: { label: 'Dar ou cumprir a palavra', port: true },
+  mentor_civil: { label: 'Treinar um amigo', port: true },
+  rare_meet: { label: 'Falar com quem está de passagem', port: true },
+  straw_hat: { label: 'Entrar na história do bando do chapéu de palha', port: true },
+  warlord_pact: { label: 'Tratar com o Governo Mundial', port: true },
   set_member_class: { label: 'Trocar a função de um tripulante' },
   crew_activity: { label: 'Dar tarefa a um tripulante' },
   // Investigação, convívio e oficina de bordo
@@ -658,7 +640,7 @@ const ACTION_RULES = Object.freeze(Object.fromEntries(Object.entries({
   cross_clues: { label: 'Cruzar pistas' },
   confirm_mystery: { label: 'Provar um mistério' },
   authenticate_item: { label: 'Autenticar uma peça' },
-  collect_material: { label: 'Recolher material' },
+  collect_material: { label: 'Recolher material', port: true, island: true },
   craft_gauntlet: { label: 'Forjar a manopla' },
   evolve_gauntlet: { label: 'Evoluir a manopla' },
   // Mar e história
@@ -681,6 +663,8 @@ const SCENE_ACTION_RULES = Object.freeze({
   voyage_day: 'voyage_day', seek_companion: 'procedural_place', faction_step: 'faction_step',
   arc_rival_act: 'rival_act', arc_treasure: 'claim_treasure', arc_wait_tide: 'wait_tide', arc_depart: 'arc_depart',
   arc_voyage: 'arc_act', arc_contract: 'arc_act', arc_member_deed: 'arc_act', arc_prep: 'arc_act', arc_climax: 'arc_act',
+  train_power: 'train_power', collect_material: 'collect_material', scout_place: 'procedural_place',
+  give_word: 'give_word', mentor_civil: 'mentor_civil', rare_meet: 'rare_meet', straw_hat: 'straw_hat', warlord_pact: 'warlord_pact',
   arc_third: 'arc_act', arc_escape: 'arc_act', arc_rescue: 'arc_act', arc_truth: 'arc_act'
 });
 
@@ -705,12 +689,13 @@ function checkActionRule(actionId, facts) {
 }
 
 function isAtBlackMarket() {
+  if (state.enginesV6 && state.enginesV6.voyage && state.enginesV6.voyage.active) return false;
   if (state.atBlackMarket === true) return true;
   const loc = String(state.meta.location || '').toLowerCase();
   if (loc.includes('mercado negro') || loc.includes('sem lei') || loc.includes('submundo')) return true;
-  const isl = (typeof ALL_ISLANDS !== 'undefined') ? ALL_ISLANDS.find(i => i.name && i.name.toLowerCase() === loc) : null;
-  if (isl && (isl.classification === 'sem_lei' || isl.kind === 'sem_lei')) return true;
-  return false;
+  // Toda ilha sem lei do atlas tem balcão clandestino.
+  const isl = state.currentIsland;
+  return Boolean(isl && isl.islandType === 'sem_lei');
 }
 
 
@@ -1217,7 +1202,9 @@ function enrichIslandMetadata(isl) {
   const gov = isl.government || ATLAS_GOVERNMENTS[(h >>> 5) % ATLAS_GOVERNMENTS.length];
   const posture = visited ? ATLAS_POSTURES[(h >>> 7) % 5] : 'Neutra';
   const marineStance = ATLAS_MARINE_STANCES[(h >>> 9) % ATLAS_MARINE_STANCES.length];
-  const statusTag = visited ? 'Visitadas' : (revealed ? 'Conhecidas' : (h % 5 === 0 ? 'Rumores' : (h % 3 === 0 ? 'No horizonte' : 'Bloqueadas')));
+  // "Rumores" é a ilha de que o bando já ouviu falar (boato entregue com o código dela), não um sorteio.
+  const heard = !revealed && (state.rumors || []).some(r => r && r.islandCode === isl.code && (Number(r.deliveryDay) || 0) <= (Number(state.worldDay) || 1));
+  const statusTag = visited ? 'Visitadas' : revealed ? 'Conhecidas' : heard ? 'Rumores' : (h % 3 === 0 ? 'No horizonte' : 'Bloqueadas');
   const corrTier = corruption < 35 ? 'baixa' : corruption < 65 ? 'media' : 'alta';
   const prospTier = prosperity < 40 ? 'pobres' : prosperity < 65 ? 'remediadas' : 'prosperas';
   const defaultPlaces = Array.isArray(isl.places) && isl.places.length
@@ -1364,24 +1351,12 @@ function visitNextPlaceOnIsland(m) {
   return next;
 }
 
-function visitPlaceByNameFromStory(m, placeName) {
-  const info = ensureDiscoveredPlacesForIsland(m);
-  const target = info.all.find(p => p.name.toLowerCase() === String(placeName || '').toLowerCase()) || info.all.find(p => !info.visitedPlaces.some(v => v.id === p.id));
-  if (!target) return null;
-  const existing = state.discoveredPlacesByIsland[info.code].find(d => d.placeId === target.id);
-  if (existing) { existing.visits = (existing.visits || 1) + 1; return target; }
-  state.discoveredPlacesByIsland[info.code].push({ placeId: target.id, visitedDay: state.worldDay || 1, visits: 1, source: 'História' });
-  if (typeof addLedger === 'function') addLedger('LUGAR', `Descoberto pela história em ${m.name}: ${target.name}.`);
-  if (typeof saveState === 'function') saveState();
-  return target;
-}
-
 
 let tripSubTab = 'fichas';
 let tripSearchQ = '';
 let tripRelFilterPerson = 'todas';
 let tripVidaCat = 'Todos';
-let tripConvCat = 'Todos';
+
 let tripInvOnlyInUse = false;
 let tripShipSub = 'estado';
 let selectedCrewSheetName = null;
@@ -1699,9 +1674,8 @@ const MYTHIC_FRUITS_200 = [
   }))
 ];
 
-let mythicInitFilter = 'todas';
-let mythicInitQuery = '';
-let mythicInitSeed = 0;
+
+
 
 function ensureMythicFruits200() {
   if (typeof FRUITS_CATALOG !== 'undefined') {
@@ -1722,21 +1696,6 @@ function ensureMythicFruits200() {
       }
     });
   }
-}
-
-function getStarterMythicTrio() {
-  const z = _MYTHIC_ZOAN_70;
-  const p = _MYTHIC_PARAMECIA_65;
-  const l = _MYTHIC_LOGIA_65;
-  const pick3 = (arr, offset, catLabel) => [0, 1, 2].map(k => {
-    const idx = (offset + k * 7) % arr.length;
-    return { id: `${catLabel[0]}-${idx}`, name: arr[idx][0], desc: `${catLabel} · ${arr[idx][1]}` };
-  });
-  return {
-    Zoan: pick3(z, mythicInitSeed, 'Zoan Mítica'),
-    Paramecia: pick3(p, mythicInitSeed, 'Paramecia Mítica'),
-    Logia: pick3(l, mythicInitSeed, 'Logia Mítica')
-  };
 }
 
 
@@ -2217,13 +2176,6 @@ function buildJutsusCatalog3000() {
 }
 
 const JUTSUS_CATALOG_3000 = buildJutsusCatalog3000();
-let jutsuCodexFilter = { q: '', category: 'Todas', rank: 'Todos', origin: 'Todas', page: 1 };
-
-function getJutsuCategoryCounts() {
-  const counts = {};
-  JUTSUS_CATALOG_3000.forEach(j => { counts[j.category] = (counts[j.category] || 0) + 1; });
-  return counts;
-}
 
 
 function capturePrisonerFromStory(info) {
@@ -2866,12 +2818,6 @@ const JUJUTSU_CATALOG = (() => {
   return out;
 })();
 
-let jjkFilter = { q: '', category: 'Todas', grade: 'Todos', origin: 'Todas', page: 1 };
-function getJujutsuCategoryCounts() {
-  const c = {};
-  JUJUTSU_CATALOG.forEach(j => { c[j.category] = (c[j.category] || 0) + 1; });
-  return c;
-}
 
 
 // ============================================================================
@@ -2948,219 +2894,8 @@ const UNIVERSAL_POWERS_4 = [
   { id: 'KI-15', system: 'Ki', sub: 'Ápice Divino', stage: 'Ultra Ego (Hakai)', rank: 'Destruição', cost: 'Converte dano recebido em crescimento — risco real de colapso.', limit: 'Exige mentalidade pura de destruição e tolerância à dor extrema.', desc: 'Quanto mais luta e apanha, mais elevado fica o poder de destruição do usuário.' }
 ];
 
-let up4Filter = { system: 'Todos', q: '', page: 1 };
-function getUniversalPowerCounts() {
-  const c = {};
-  UNIVERSAL_POWERS_4.forEach(p => { c[p.system] = (c[p.system] || 0) + 1; });
-  return c;
-}
 
 
-// ============================================================================
-// POWER_ENGINE_50 — 50 MELHORIAS INTEGRADAS DOS SISTEMAS DE PODER
-// (Akuma no Mi · Jutsus · Jujutsu Kaisen · Haki · Respiração · Nen · Ki)
-// ============================================================================
-const POWER_ENGINE_50 = [
-  // 1. Regras de Interação & Contrapesos (1-5)
-  { id: 1, group: 'Interação & Contrapesos', name: 'Matriz de compatibilidade entre sistemas', fn: 'pe50CompatibilityMatrix', desc: 'Define interação entre Haki, Chakra, Energia Amaldiçoada, Nen, Ki, Akuma no Mi e Respiração.' },
-  { id: 2, group: 'Interação & Contrapesos', name: 'Anulação parcial por disputa de maestria', fn: 'pe50PartialNullification', desc: 'Substitui anulação absoluta por redução proporcional à diferença de domínio.' },
-  { id: 3, group: 'Interação & Contrapesos', name: 'Vantagem elemental unificada', fn: 'pe50ElementalAdvantage', desc: 'Unifica reações de Katon/Suiton/Raiton/Fūton/Doton, Logias e Respirações.' },
-  { id: 4, group: 'Interação & Contrapesos', name: 'Custo cruzado de energia', fn: 'pe50CrossSystemStrain', desc: 'Calcula penalidade de fadiga ao misturar dois sistemas distintos no mesmo turno.' },
-  { id: 5, group: 'Interação & Contrapesos', name: 'Conflito de aura e vontade', fn: 'pe50AuraClash', desc: 'Resolve choques entre Haki do Rei, Ren intenso, Ki elevado e Grau Especial.' },
-
-  // 2. Akuma no Mi (6-10)
-  { id: 6, group: 'Akuma no Mi', name: 'Fraqueza dinâmica à água e Kairoseki', fn: 'pe50SeaWaterPenalty', desc: 'Penalidade gradual por nível de submersão (tornozelo, cintura, total).' },
-  { id: 7, group: 'Akuma no Mi', name: 'Estágios de domínio (0–100%)', fn: 'pe50FruitDomainStage', desc: 'Progressão exclusiva por cenas reais até Despertar Total.' },
-  { id: 8, group: 'Akuma no Mi', name: 'Taxonomia de despertares', fn: 'pe50AwakeningEffect', desc: 'Efeitos distintos para Paramecia, Zoan e Logia.' },
-  { id: 9, group: 'Akuma no Mi', name: 'Risco de fúria em Zoan Mítica', fn: 'pe50ZoanWillRisk', desc: 'Avalia risco de a vontade da fera influenciar a cena sob fadiga.' },
-  { id: 10, group: 'Akuma no Mi', name: 'Ciclo de reencarnação de fruta', fn: 'pe50ReincarnationDays', desc: 'Agenda retorno de fruta ao mar após queda definitiva do portador.' },
-
-  // 3. Jutsus — Naruto & Boruto (11-15)
-  { id: 11, group: 'Jutsus (Naruto/Boruto)', name: 'Regra de selos e interrupção', fn: 'pe50HandSealInterrupt', desc: 'Alto rank exige tempo de selo e pode ser interrompido.' },
-  { id: 12, group: 'Jutsus (Naruto/Boruto)', name: 'Afinidade elemental inata', fn: 'pe50NatureAffinityCost', desc: 'Custo reduzido no elemento principal e ampliado no oposto.' },
-  { id: 13, group: 'Jutsus (Naruto/Boruto)', name: 'Desgaste ocular de Dōjutsu', fn: 'pe50DojutsuWear', desc: 'Mede fadiga visual e risco de cegueira em Mangekyō/Jōgan.' },
-  { id: 14, group: 'Jutsus (Naruto/Boruto)', name: 'Barra de extração do Karma', fn: 'pe50KarmaProgress', desc: 'Controla avanço genético a cada uso intenso do selo.' },
-  { id: 15, group: 'Jutsus (Naruto/Boruto)', name: 'Restrição de chakra por rank (E–SS)', fn: 'pe50ChakraRankGate', desc: 'Bloqueia uso repetido de rank S/SS sem reserva compatível.' },
-
-  // 4. Jujutsu Kaisen (16-20)
-  { id: 16, group: 'Jujutsu Kaisen', name: 'Disputa formal de Expansão de Domínio', fn: 'pe50DomainClash', desc: 'Compara refinamento, energia e barreira aberta vs. fechada.' },
-  { id: 17, group: 'Jujutsu Kaisen', name: 'Burnout pós-domínio', fn: 'pe50DomainBurnoutTurns', desc: 'Estima turnos de indisponibilidade da técnica inata após colapso.' },
-  { id: 18, group: 'Jujutsu Kaisen', name: 'Punição de Voto Vinculativo', fn: 'pe50BindingVowPenalty', desc: 'Aplica consequência ao quebrar um voto pessoal ou mútuo.' },
-  { id: 19, group: 'Jujutsu Kaisen', name: 'Estado Zona do Raio Negro (Kokusen)', fn: 'pe50BlackFlashZone', desc: 'Registra bônus de foco e eficiência de reversa após acerto raro.' },
-  { id: 20, group: 'Jujutsu Kaisen', name: 'Custo de Fala Amaldiçoada & RCT', fn: 'pe50RctDoubleCost', desc: 'Calcula gasto dobrado de energia positiva e dano de garganta.' },
-
-  // 5. Haki em Estágios (21-25)
-  { id: 21, group: 'Haki em Estágios', name: 'Haki pela ficha de poder', fn: 'pe50HakiArcCheck', desc: 'Mostra se o capitão tem Haki e em qual estágio de domínio.' },
-  { id: 22, group: 'Haki em Estágios', name: 'Restrição de Haki do Rei', fn: 'pe50ConquerorEligible', desc: 'Impede liberação de Haoshoku sem traço inato/evento chave.' },
-  { id: 23, group: 'Haki em Estágios', name: 'Degradação em combate longo', fn: 'pe50HakiStaminaDecay', desc: 'Reduz estabilidade de Koka e Visão do Futuro sob exaustão.' },
-  { id: 24, group: 'Haki em Estágios', name: 'Interação Ryuo vs. defesas internas', fn: 'pe50RyuoPenetration', desc: 'Calcula penetração contra armaduras mantendo custo contra domínios.' },
-  { id: 25, group: 'Haki em Estágios', name: 'Desarme de Visão do Futuro', fn: 'pe50FutureSightCounter', desc: 'Verifica anulação por Matador de Observação ou instinto puro.' },
-
-  // 6. Respirações — Demon Slayer (26-30)
-  { id: 26, group: 'Respirações', name: 'Fadiga pulmonar e ritmo', fn: 'pe50BreathRhythmCheck', desc: 'Avalia quebra de sequência quando o fôlego cai.' },
-  { id: 27, group: 'Respirações', name: 'Risco térmico da Marca do Caçador', fn: 'pe50DemonSlayerMarkRisk', desc: 'Monitora febre (>39°C) e batimento (>200 bpm).' },
-  { id: 28, group: 'Respirações', name: 'Compatibilidade de lâmina Nichirin', fn: 'pe50NichirinMatch', desc: 'Vincula cor e material da espada à afinidade do estilo.' },
-  { id: 29, group: 'Respirações', name: 'Bônus de combo de formas', fn: 'pe50BreathComboBonus', desc: 'Calcula ganho tático ao encadear formas do mesmo estilo.' },
-  { id: 30, group: 'Respirações', name: 'Munição de veneno (Inseto)', fn: 'pe50WisteriaPoisonStock', desc: 'Controla doses disponíveis de veneno de glicínia.' },
-
-  // 7. Nen — Hunter x Hunter (31-35)
-  { id: 31, group: 'Nen (Hunter x Hunter)', name: 'Hexágono de eficiência percentual', fn: 'pe50NenEfficiency', desc: 'Retorna 100%, 80%, 60%, 40% ou 0% entre categorias de Hatsu.' },
-  { id: 32, group: 'Nen (Hunter x Hunter)', name: 'Reserva real MOP / POP', fn: 'pe50NenMopPop', desc: 'Distingue aura total (MOP) da aura liberada por segundo (POP).' },
-  { id: 33, group: 'Nen (Hunter x Hunter)', name: 'Risco de exposição em Ko', fn: 'pe50KoExposureRisk', desc: 'Sinaliza vulnerabilidade de 0% de aura fora do ponto de ataque.' },
-  { id: 34, group: 'Nen (Hunter x Hunter)', name: 'Validador de Contrato Nen', fn: 'pe50ValidateNenVow', desc: 'Multiplica poder proporcionalmente à severidade da condição.' },
-  { id: 35, group: 'Nen (Hunter x Hunter)', name: 'Detecção Gyo vs. In', fn: 'pe50GyoVsIn', desc: 'Define se a aura oculta é revelada ou permanece invisível.' },
-
-  // 8. Ki — Dragon Ball (36-40)
-  { id: 36, group: 'Ki (Dragon Ball)', name: 'Furtividade por supressão de Ki', fn: 'pe50KiStealthScore', desc: 'Integra ocultação de Ki ao sistema de discrição em ilhas.' },
-  { id: 37, group: 'Ki (Dragon Ball)', name: 'Erosão corporal do Kaio-ken', fn: 'pe50KaiokenBacklash', desc: 'Mede dano interno acumulado conforme o multiplicador.' },
-  { id: 38, group: 'Ki (Dragon Ball)', name: 'Duração útil de transformações', fn: 'pe50TransformDuration', desc: 'Calcula tempo sustentável antes do dreno colapsar o estágio.' },
-  { id: 39, group: 'Ki (Dragon Ball)', name: 'Estado mental UI vs. Ultra Ego', fn: 'pe50MentalStatePower', desc: 'Serenidade sustenta Instinto Superior; fúria sustenta Ultra Ego.' },
-  { id: 40, group: 'Ki (Dragon Ball)', name: 'Custo vital de técnicas proibidas', fn: 'pe50LifeForceCost', desc: 'Controla drenagem de vida real em Shin Kikōhō e Mafuba.' },
-
-  // 9. Ficha, Progressão & Equilíbrio (41-45)
-  { id: 41, group: 'Ficha & Equilíbrio', name: 'Ficha de poder unificada (somente leitura)', fn: 'pe50GetAwakenedPowers', desc: 'Mostra apenas poderes despertados em cena, nunca o catálogo todo.' },
-  { id: 42, group: 'Ficha & Equilíbrio', name: 'Limite de carga cognitiva', fn: 'pe50CognitiveLoadCap', desc: 'Evita acúmulo excessivo de técnicas supremas sem foco narrativo.' },
-  { id: 43, group: 'Ficha & Equilíbrio', name: 'Árvore de pré-requisitos', fn: 'pe50CheckPrerequisite', desc: 'Informa treino, mestre ou arco exigido para evoluir estágio.' },
-  { id: 44, group: 'Ficha & Equilíbrio', name: 'Registro de origem por cena', fn: 'pe50LogPowerOrigin', desc: 'Salva em qual cena, dia e mentor a técnica foi obtida.' },
-  { id: 45, group: 'Ficha & Equilíbrio', name: 'Calibração de raridade por mar', fn: 'pe50SeaRarityCap', desc: 'Mantém East Blue equilibrado e escala raridades na Grand Line.' },
-
-  // 10. Interface, Simulação & Busca (46-50)
-  { id: 46, group: 'Interface & Simulação', name: 'Comparador lado a lado', fn: 'pe50CompareTwo', desc: 'Compara custo, limite e nível de duas técnicas ou sistemas.' },
-  { id: 47, group: 'Interface & Simulação', name: 'Simulador rápido (sem salvar)', fn: 'pe50SimulateMatchup', desc: 'Testa confrontos hipotéticos sem alterar o estado da campanha.' },
-  { id: 48, group: 'Interface & Simulação', name: 'Filtro por tipo de custo', fn: 'pe50FilterByCostType', desc: 'Filtra técnicas por custo de vida, visão, sangue, selo ou voto.' },
-  { id: 49, group: 'Interface & Simulação', name: 'Selo de raridade por mar', fn: 'pe50SeaRarityBadge', desc: 'Sinaliza automaticamente raridade no mar atual.' },
-  { id: 50, group: 'Interface & Simulação', name: 'Resumo de contrapesos em 1 linha', fn: 'pe50OneLineCounterplay', desc: 'Gera texto pronto para copiar durante a cena narrativa.' }
-];
-
-// Implementações reais (1-50)
-function pe50CompatibilityMatrix() {
-  return {
-    Haki: { AkumaNoMi: 'Atinge corpo real de Logia', Nen: 'Resiste parcialmente a Ren hostil', Jutsu: 'Não anula ninjutsu puro sem Ryuo', Jujutsu: 'Não cancela acerto garantido de Domínio', Ki: 'Lê intenção, mas não acompanha velocidade divina', Respiração: 'Amplia defesa e leitura' },
-    Jujutsu: { Haki: 'Acerto garantido ignora Infinito físico comum', Nen: 'Energia negativa comparável a aura densa', Jutsu: 'Domínio Simples reduz ataques em área' },
-    Nen: { Jutsu: 'In equivale a camuflagem de chakra; Gyo detecta', Haki: 'Zetsu dificulta leitura de presença básica' },
-    Ki: { Haki: 'Ocultação de Ki confunde Observação nível 1–2', Jutsu: 'Disparo de Ki não absorvível por Karma (se natural)' }
-  };
-}
-function pe50PartialNullification(attackerMastery, defenderMastery) {
-  const diff = Number(attackerMastery || 50) - Number(defenderMastery || 50);
-  const reduction = Math.max(0.1, Math.min(0.85, 0.5 - diff / 200));
-  return { keptRatio: Number((1 - reduction).toFixed(2)), mitigatedPct: Math.round(reduction * 100) };
-}
-function pe50ElementalAdvantage(atk, def) {
-  const beats = { Katon: 'Fūton', Fūton: 'Raiton', Raiton: 'Doton', Doton: 'Suiton', Suiton: 'Katon', Água: 'Chama', Chama: 'Vento', Trovão: 'Água' };
-  if (beats[atk] === def) return { status: 'Vantagem', mult: 1.35 };
-  if (beats[def] === atk) return { status: 'Desvantagem', mult: 0.7 };
-  return { status: 'Neutro', mult: 1.0 };
-}
-function pe50CrossSystemStrain(systemsCount) {
-  const n = Math.max(1, Number(systemsCount || 1));
-  return n === 1 ? 0 : (n - 1) * 22;
-}
-function pe50AuraClash(powerA, powerB) {
-  const d = Number(powerA || 0) - Number(powerB || 0);
-  if (Math.abs(d) <= 10) return 'Empate de vontades (pressão mútua)';
-  return d > 0 ? 'Vantagem de aura para Lado A' : 'Vantagem de aura para Lado B';
-}
-function pe50SeaWaterPenalty(level) {
-  const map = { seco: 0, tornozelo: 15, cintura: 55, total: 95 };
-  return map[level] ?? 0;
-}
-function pe50FruitDomainStage(pct) { return typeof pro50FruitMasteryStage === 'function' ? pro50FruitMasteryStage(pct) : 'Adaptação'; }
-function pe50AwakeningEffect(type) {
-  const t = String(type || '').toLowerCase();
-  if (t.includes('logia')) return 'Alteração climática e ambiental permanente temporária.';
-  if (t.includes('zoan')) return 'Força, regeneração e forma híbrida aprimorada (risco de perda de mente).';
-  return 'Transmuta o ambiente ao redor conforme a regra da fruta.';
-}
-function pe50ZoanWillRisk(fatiguePct) { return fatiguePct >= 75 ? 'Alto' : fatiguePct >= 45 ? 'Moderado' : 'Baixo'; }
-function pe50ReincarnationDays() { return 30; }
-function pe50HandSealInterrupt(rank) { return ['A', 'S', 'SS'].includes(rank) ? 'Alta janela de interrupção' : 'Execução rápida'; }
-function pe50NatureAffinityCost(match) { return match === 'principal' ? 0.75 : match === 'oposto' ? 1.6 : 1.0; }
-function pe50DojutsuWear(usesToday) { return Math.min(100, Math.max(0, Number(usesToday || 0) * 20)); }
-function pe50KarmaProgress(pct) { return Math.max(0, Math.min(100, Number(pct || 0))); }
-function pe50ChakraRankGate(rank, reserveLevel) {
-  const need = { E: 1, D: 1, C: 2, B: 3, A: 4, S: 5, SS: 6 }[rank] || 1;
-  return { ok: Number(reserveLevel || 1) >= need, need };
-}
-function pe50DomainClash(refA, refB, openBarrierA) {
-  const scoreA = Number(refA || 50) + (openBarrierA ? 12 : 0);
-  const scoreB = Number(refB || 50);
-  return scoreA === scoreB ? 'Confronto equilibrado (disputa contínua)' : scoreA > scoreB ? 'Domínio A prevalece' : 'Domínio B prevalece';
-}
-function pe50DomainBurnoutTurns(grade) { return grade === 'Grau Especial' ? 3 : 4; }
-function pe50BindingVowPenalty(isMutual) { return isMutual ? 'Punição grave inevitável (perda de poder ou vida)' : 'Perda imediata do bônus obtido'; }
-function pe50BlackFlashZone(hits) { return Number(hits || 0) > 0 ? 'Zona Ativa (+20% precisão energética)' : 'Fora da Zona'; }
-function pe50RctDoubleCost(base) { return Math.round(Number(base || 0) * 2); }
-function pe50HakiArcCheck() {
-  // Haki não é mais travado por arco: depende de ter a afinidade e do estágio de domínio.
-  const pe = (typeof window !== 'undefined') ? window.UVP_POWER_ENGINE : null;
-  const sheet = pe && typeof pe.getPowerSheet === 'function' ? pe.getPowerSheet() : null;
-  const haki = sheet && sheet.systems ? sheet.systems.find(x => x.id === 'haki') : null;
-  return haki ? ('Liberado · estágio ' + haki.stageLabel) : 'Sem afinidade com Haki';
-}
-function pe50ConquerorEligible(hasInnateTrait) { return Boolean(hasInnateTrait); }
-function pe50HakiStaminaDecay(turns) { return Math.max(20, 100 - Math.max(0, Number(turns || 0)) * 8); }
-function pe50RyuoPenetration(stage) { return Number(stage || 1) >= 4 ? 'Destruição Interna (ignora casca)' : Number(stage || 1) === 3 ? 'Emissão sem contato' : 'Contato direto'; }
-function pe50FutureSightCounter(hasObsKill) { return hasObsKill ? 'Visão do Futuro anulada' : 'Visão do Futuro ativa (exige calma)'; }
-function pe50BreathRhythmCheck(fatiguePct) { return fatiguePct < 70 ? 'Ritmo estável' : 'Risco de quebra respiratória'; }
-function pe50DemonSlayerMarkRisk(active) { return active ? 'Febre >39°C · FC >200 bpm · Custo vital' : 'Inativa'; }
-function pe50NichirinMatch(style) {
-  const m = { Sol: 'Negra / Carmesim', Água: 'Azul', Chama: 'Vermelha', Trovão: 'Amarela', Vento: 'Verde', Rocha: 'Cinza', Névoa: 'Branco-azul' };
-  return m[style] || 'Aço padrão';
-}
-function pe50BreathComboBonus(chainLen) { return Math.min(40, Math.max(0, Number(chainLen || 0) * 10)); }
-function pe50WisteriaPoisonStock(doses) { return Math.max(0, Number(doses || 0)); }
-function pe50NenEfficiency(nativeCat, targetCat) {
-  const ring = ['Reforço', 'Transmutação', 'Conjuração', 'Especialização', 'Manipulação', 'Emissão'];
-  const i = ring.indexOf(nativeCat), j = ring.indexOf(targetCat);
-  if (i === -1 || j === -1) return 0;
-  const dist = Math.min((i - j + 6) % 6, (j - i + 6) % 6);
-  if (targetCat === 'Especialização' && nativeCat !== 'Especialização') return 0;
-  return [100, 80, 60, 40][dist] ?? 0;
-}
-function pe50NenMopPop(mop, popPct) { return { mop: Number(mop || 1000), pop: Math.round(Number(mop || 1000) * (Number(popPct || 10) / 100)) }; }
-function pe50KoExposureRisk() { return '0% de aura fora do ponto de foco (risco mortal em contra-ataque)'; }
-function pe50ValidateNenVow(severity) { return { mult: severity === 'mortal' ? 3.0 : severity === 'alta' ? 1.8 : 1.25 }; }
-function pe50GyoVsIn(hasGyo) { return hasGyo ? 'Aura oculta detectada!' : 'Permanece invisível'; }
-function pe50KiStealthScore(suppressed) { return suppressed ? 90 : 25; }
-function pe50KaiokenBacklash(mult) { return Math.max(0, (Number(mult || 1) - 1) * 8); }
-function pe50TransformDuration(stage) { return stage === 'SSJ3' ? 'Curta (alto dreno)' : stage === 'Blue' ? 'Estável (exige controle)' : 'Longa'; }
-function pe50MentalStatePower(calmPct) { return calmPct >= 70 ? 'Favorável ao Instinto Superior' : 'Favorável ao Ultra Ego'; }
-function pe50LifeForceCost(tech) { return ['Shin Kikōhō', 'Mafuba'].includes(tech) ? 'Consome energia vital real' : 'Consome Ki/estamina'; }
-function pe50GetAwakenedPowers() { return Array.isArray(state.awakenedPowers) ? state.awakenedPowers : []; }
-function pe50CognitiveLoadCap(count) { return { used: Number(count || 0), cap: 6, over: Number(count || 0) > 6 }; }
-function pe50CheckPrerequisite(arc) { return arc === 'East Blue' ? 'Apenas fundamentos e raros despertares narrativos' : 'Treino com mestre + cena dedicada'; }
-function pe50LogPowerOrigin(power, sceneId, mentor) {
-  if (!Array.isArray(state.awakenedPowers)) state.awakenedPowers = [];
-  state.awakenedPowers.push({ power, sceneId: sceneId || 'história', mentor: mentor || 'N/A', day: state.worldDay || 1 });
-  return true;
-}
-function pe50SeaRarityCap(sea) { return String(sea || '').includes('East') ? 'Raridade máxima recomendada: Comum/Incomum' : 'Raridades altas liberadas conforme arco'; }
-function pe50CompareTwo(a, b) { return { a, b, note: 'Comparação estrutural sem alterar o save.' }; }
-function pe50SimulateMatchup(key) {
-  const sims = {
-    'dom-vs-simple': 'Domínio Simples segura o acerto garantido por poucos segundos contra Grau Especial; excelente janela de fuga ou contra-ataque, mas quebra sob pressão contínua.',
-    'katon-vs-suiton': 'Suiton tem vantagem elemental (+35% efetividade) contra Katon em volume equivalente.',
-    'ryuo-vs-logia': 'Haki de Armamento (Estágio 3 Ryuo) atinge o corpo real da Logia sem contato físico direto, exigindo gasto contínuo.',
-    'ui-vs-ue': 'Instinto Superior vence em esquiva se a calma permanecer >70%; Ultra Ego escala poder a cada golpe recebido, punindo lutas longas.',
-    'gyo-vs-in': 'Gyo concentrado nos olhos revela imediatamente armadilhas e projéteis ocultos com In, reduzindo defesa no restante do corpo.'
-  };
-  return sims[key] || 'Selecione um confronto para simular.';
-}
-function pe50FilterByCostType(keyword) {
-  const k = pro50NormalizeText ? pro50NormalizeText(keyword) : String(keyword || '').toLowerCase();
-  const pool = [
-    ...(typeof FRUITS_CATALOG !== 'undefined' ? FRUITS_CATALOG : []),
-    ...(typeof JUTSUS_CATALOG_3000 !== 'undefined' ? JUTSUS_CATALOG_3000 : []),
-    ...(typeof JUJUTSU_CATALOG !== 'undefined' ? JUJUTSU_CATALOG : []),
-    ...(typeof UNIVERSAL_POWERS_4 !== 'undefined' ? UNIVERSAL_POWERS_4 : [])
-  ];
-  return pool.filter(x => (pro50NormalizeText ? pro50NormalizeText(x.cost || '') : (x.cost || '').toLowerCase()).includes(k)).length;
-}
-function pe50SeaRarityBadge(sea) { return String(sea || state.meta.sea || 'East Blue').includes('East') ? 'Raro no East Blue' : 'Compatível com Grand Line'; }
-function pe50OneLineCounterplay(name, cost, limit) { return `${name} | Custo: ${cost} | Limite: ${limit}`; }
-
-let pe50State = { group: 'Todos', q: '', sim: 'dom-vs-simple', nenNat: 'Reforço', nenTgt: 'Transmutação' };
 
 
 const APP_DB_50 = [
@@ -3743,18 +3478,7 @@ const AppEventBus = (() => {
   });
 })();
 function formatBerries(v) { return `${Number(v || 0).toLocaleString('pt-BR')} B$`; }
-function deepFreezeSafe(obj, seen = new WeakSet()) {
-  if (!obj || typeof obj !== 'object' || seen.has(obj)) return obj;
-  seen.add(obj);
-  try { Object.freeze(obj); } catch (e) { if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('caught', e); }
-  return obj;
-}
-function createUnifiedPaginator(arr, page, pageSize) {
-  const ps = Math.max(1, Number(pageSize || 12));
-  const pages = Math.max(1, Math.ceil((arr || []).length / ps));
-  const cur = Math.max(1, Math.min(pages, Number(page || 1)));
-  return { page: cur, pages, pageSize: ps, slice: (arr || []).slice((cur - 1) * ps, cur * ps), total: (arr || []).length };
-}
+
 const PRO_PACK_50_REGISTRY = {
   pro50CreateBackupSlot, pro50ComputeStateChecksum, pro50ExportSanitizedJson, pro50DryRunRestore, pro50CheckStorageHealth,
   pro50VerifyChronology, pro50GetOpenHooks, pro50TrackNpcSecret, pro50DetectRepeatedScenes, pro50CheckSpatialCoherence,
@@ -3789,39 +3513,13 @@ function sanitizeImportedObject(raw) {
 function listSaveSlots() { return UVP_PERSISTENCE.listSlots(); }
 /** Grava o estado atual no slot (delegado a UVP_PERSISTENCE). */
 function saveToCampaignSlot(slot) { return UVP_PERSISTENCE.saveSlot(slot); }
-/** Restaura o slot (delegado a UVP_PERSISTENCE). */
-function loadFromCampaignSlot(slot) { return UVP_PERSISTENCE.loadSlot(slot); }
 function exportLedgerCsv() {
   const rows = [['Hash', 'Tipo', 'Resumo']];
   (state.ledger || []).forEach(l => rows.push([l.hash || '', l.type || l.kind || '', String(l.text || l.msg || '').replace(/"/g, '""')]));
   return rows.map(r => r.map(c => `"${c}"`).join(',')).join('\n');
 }
-function repairDatabaseSafe() {
-  if (!Array.isArray(state.crew)) state.crew = [];
-  if (!Array.isArray(state.prisonersList)) state.prisonersList = [];
-  if (!Array.isArray(state.sceneArchive)) state.sceneArchive = [];
-  if (!Array.isArray(state.ledger)) state.ledger = [];
-  if (!Array.isArray(state.promises)) state.promises = [];
-  if (!Array.isArray(state.moralDebts)) state.moralDebts = [];
-  return { ok: true, repairedAtDay: state.worldDay || 1 };
-}
 
 // Bloco 3: Narrativa & Continuidade (Promessas, Dívidas Morais, Coerência de Viagem, Recap)
-function addNarrativePromise(targetNpc, summary, dueDay) {
-  if (!Array.isArray(state.promises)) state.promises = [];
-  if (!targetNpc || !summary) return false;
-  state.promises.unshift({ npc: targetNpc, summary, dueDay: Number(dueDay || (state.worldDay || 1) + 7), status: 'aberta' });
-  return true;
-}
-function addMoralDebt(npc, note, direction) {
-  if (!Array.isArray(state.moralDebts)) state.moralDebts = [];
-  if (!npc || !note) return false;
-  state.moralDebts.unshift({ npc, note, direction: direction || 'devemos', day: state.worldDay || 1 });
-  return true;
-}
-function checkTravelCoherence(daysSpent, minDaysRequired) {
-  return { ok: Number(daysSpent || 0) >= Number(minDaysRequired || 1), delta: Number(daysSpent || 0) - Number(minDaysRequired || 1) };
-}
 function getPreviousEpisodeRecap() {
   const arch = state.sceneArchive || [];
   if (!arch.length) return 'Nenhuma cena arquivada ainda — campanha pronta para começar no Dia 1.';
@@ -3831,7 +3529,6 @@ function getPreviousEpisodeRecap() {
 function getPendingLivingWorldSummary() {
   return {
     promisesOpen: (state.promises || []).filter(p => p.status === 'aberta').length,
-    moralDebts: (state.moralDebts || []).length,
     prisoners: (state.prisonersList || []).length,
     delayed: (state.delayedConsequences || []).filter(d => d.status === 'aguardando').length
   };
@@ -3849,27 +3546,14 @@ function getLocalTimePhase(hour) {
   if (h < 18) return 'Tarde';
   return 'Noite';
 }
-function recordIslandVisit(code) {
-  if (!state.islandVisits) state.islandVisits = {};
-  state.islandVisits[code] = (state.islandVisits[code] || 0) + 1;
-  return state.islandVisits[code];
-}
-function estimatePortFee(sizeClass, bounty) {
-  const base = { bote: 200, caravela: 1500, brigue: 3200, galeao: 6500 }[sizeClass] || 1500;
-  const risk = Number(bounty || 0) >= 50000000 ? 1.8 : 1.0;
-  return Math.round(base * risk);
-}
+
 
 // Bloco 5: Tripulação, NPCs & Navio (Capacidade, Enfermaria, Munição, Saúde do Bando)
 function checkShipCrewCapacity() {
   const used = (state.crew || []).length + (state.prisonersList || []).length;
   return { used, max: APP_CONFIG.shipMaxCapacity, overloaded: used > APP_CONFIG.shipMaxCapacity };
 }
-function getAmmoInventorySummary() {
-  const inv = state.shipInventory || [];
-  const count = (kw) => inv.filter(i => String(i.item || i.name || '').toLowerCase().includes(kw)).length;
-  return { cannonballs: count('bal'), powder: count('pólv') + count('polv'), medkits: count('reméd') + count('kit') };
-}
+
 function getCrewHealthSummary() {
   const cap = checkShipCrewCapacity();
   const supply = typeof pro50CalcDailySupplyBurn === 'function' ? pro50CalcDailySupplyBurn() : { dailyUnits: cap.used };
@@ -3910,12 +3594,7 @@ function checkSevenDayRunway(dailyCost) {
   const have = Number((state.meta && state.meta.berries) || 0);
   return { ok: have >= need, need, have, deficit: Math.max(0, need - have) };
 }
-function addWishlistItem(name, note) {
-  if (!Array.isArray(state.wishlist)) state.wishlist = [];
-  if (!name) return false;
-  state.wishlist.unshift({ name, note: note || '', day: state.worldDay || 1 });
-  return true;
-}
+
 function getSeaEconomySummary() {
   const sea = (state.meta && state.meta.sea) || 'East Blue';
   const inf = typeof pro50SeaInflationIndex === 'function' ? pro50SeaInflationIndex(sea) : 1.0;
@@ -3923,21 +3602,7 @@ function getSeaEconomySummary() {
   return { sea, inflation: inf, runway, wishlistCount: (state.wishlist || []).length };
 }
 
-// Bloco 7: Busca Global de Poderes, Validação 100% Custo/Limite & Efeitos Ativos
-function searchAllPowersGlobal(query) {
-  const q = typeof pro50NormalizeText === 'function' ? pro50NormalizeText(query) : String(query || '').toLowerCase();
-  if (!q) return [];
-  const hits = [];
-  const scan = (arr, kind) => (arr || []).forEach(x => {
-    const hay = typeof pro50NormalizeText === 'function' ? pro50NormalizeText(`${x.name || x.stage || ''} ${x.category || x.sub || x.system || ''} ${x.cost || ''} ${x.limit || ''}`) : '';
-    if (hay.includes(q) && hits.length < 40) hits.push({ kind, name: x.name || x.stage, cost: x.cost || '', limit: x.limit || '' });
-  });
-  scan(typeof FRUITS_CATALOG !== 'undefined' ? FRUITS_CATALOG : [], 'Akuma no Mi');
-  scan(typeof JUTSUS_CATALOG_3000 !== 'undefined' ? JUTSUS_CATALOG_3000 : [], 'Jutsu');
-  scan(typeof JUJUTSU_CATALOG !== 'undefined' ? JUJUTSU_CATALOG : [], 'Jujutsu Kaisen');
-  scan(typeof UNIVERSAL_POWERS_4 !== 'undefined' ? UNIVERSAL_POWERS_4 : [], 'Sistema Universal');
-  return hits;
-}
+
 function validateAllPowerCostsAndLimits() {
   const check = (arr) => (arr || []).filter(x => !x.cost || !x.limit).length;
   const missing = {
@@ -3947,16 +3612,7 @@ function validateAllPowerCostsAndLimits() {
   };
   return { ...missing, totalMissing: missing.jutsus + missing.jujutsu + missing.powers4, ok: (missing.jutsus + missing.jujutsu + missing.powers4) === 0 };
 }
-function addActiveSceneEffect(label, turnsLeft) {
-  if (!Array.isArray(state.activeSceneEffects)) state.activeSceneEffects = [];
-  state.activeSceneEffects.push({ label, turnsLeft: Math.max(1, Number(turnsLeft || 1)) });
-  return state.activeSceneEffects.length;
-}
-function tickActiveSceneEffects() {
-  if (!Array.isArray(state.activeSceneEffects)) return 0;
-  state.activeSceneEffects = state.activeSceneEffects.map(e => ({ ...e, turnsLeft: e.turnsLeft - 1 })).filter(e => e.turnsLeft > 0);
-  return state.activeSceneEffects.length;
-}
+
 
 // Bloco 8: Modo Jogador Limpo vs. Modo Mestre + Modal de Atalhos (?)
 let playerCleanMode = false;
@@ -3981,6 +3637,10 @@ function openShortcutsModal() {
     <div class="space-y-1 text-slate-300">
       <div><strong>Cmd/Ctrl + K:</strong> Abrir Busca Rápida</div>
       <div><strong>Alt + 1..9:</strong> Trocar entre as abas principais</div>
+      <div><strong>Alt + 0:</strong> Abrir a Banco</div>
+      <div><strong>Alt + M:</strong> Calar ou devolver todo o som</div>
+      <div><strong>[ e ]:</strong> Diminuir ou aumentar a fonte</div>
+      <div><strong>F:</strong> Leitura cinematográfica</div>
       <div><strong>?:</strong> Abrir esta lista de atalhos</div>
       <div><strong>Escape:</strong> Fechar modais abertos</div>
     </div>
@@ -4012,31 +3672,6 @@ function splitTtsChunks(text, maxLen) {
   if (cur) parts.push(cur);
   return parts;
 }
-let _ambientAudioState = { on: false, ctx: null, src: null };
-function toggleAmbientSeaSound(forceVal) {
-  const target = typeof forceVal === 'boolean' ? forceVal : !_ambientAudioState.on;
-  if (!target) {
-    try { if (_ambientAudioState.src) _ambientAudioState.src.stop(); if (_ambientAudioState.ctx) _ambientAudioState.ctx.close(); } catch (e) { if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('caught', e); }
-    _ambientAudioState = { on: false, ctx: null, src: null };
-    return false;
-  }
-  _ambientAudioState.on = true;
-  if (typeof window !== 'undefined' && (window.AudioContext || window.webkitAudioContext)) {
-    try {
-      const AC = window.AudioContext || window.webkitAudioContext;
-      const ctx = new AC();
-      const buf = ctx.createBuffer(1, ctx.sampleRate * 2, ctx.sampleRate);
-      const data = buf.getChannelData(0);
-      for (let i = 0; i < data.length; i++) data[i] = (Math.random() * 2 - 1) * 0.04;
-      const src = ctx.createBufferSource(); src.buffer = buf; src.loop = true;
-      const gain = ctx.createGain(); gain.gain.value = 0.08;
-      src.connect(gain); gain.connect(ctx.destination); src.start();
-      _ambientAudioState = { on: true, ctx, src };
-    } catch (e) { if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('caught', e); }
-  }
-  return true;
-}
-
 // Bloco 10: QA Final & Roadmap Vivo (10/10 Blocos · 500 Melhorias)
 const BLOCKS_6_TO_10 = {
   b6: { name: 'Economia, Mercado, Itens & Facções', status: 'implementado', items: 50 },
@@ -4056,7 +3691,6 @@ function verifyAll10BlocksIntegrity() {
     powerCostLimitAudit: validateAllPowerCostsAndLimits(),
     saveSlotsReady: listSaveSlots().length === 3,
     ttsCleanTest: sanitizeTtsText('**500 B$**').includes('berries'),
-    costLifeHits: typeof pe50FilterByCostType === 'function' ? pe50FilterByCostType('vida') : 0,
     noEvalRegistry: typeof PRO_PACK_50_REGISTRY !== 'undefined' && typeof APP_DB_50_REGISTRY !== 'undefined'
   };
 }
@@ -5603,8 +5237,27 @@ function rollCivilVessel(rnd, ctx) {
 // Aparições raras fora da região (personagens-das-obras.md, seção 3)
 // ---------------------------------------------------------------------------
 
-/** Regras: no máximo um evento por arco, nunca em dois arcos seguidos, de 1 a 3 cenas. */
-const RARE_APPEARANCE_RULES = Object.freeze({ maxPerArc: 1, minArcGap: 2, scenes: Object.freeze([1, 3]) });
+/**
+ * Regras: no máximo um evento por arco, nunca em dois arcos seguidos, de 1 a 3 cenas.
+ * sceneChancePct é a chance de começar em cada cena de porto na região certa.
+ */
+const RARE_APPEARANCE_RULES = Object.freeze({ maxPerArc: 1, minArcGap: 2, scenes: Object.freeze([1, 3]), sceneChancePct: 8 });
+
+/** Como cada aparição rara é notada (sign), o convite da cena (label) e o que se vê ao chegar perto (after). */
+const RARE_APPEARANCE_SCENES = Object.freeze({
+  'RARE-01': Object.freeze({ sign: 'Um corvo pousa no mastro e fica. No mercado, um homem de capa escura compra um pergaminho velho pelo primeiro preço, sem olhar para mais nada.', label: 'Puxar conversa com o homem da capa escura', after: 'Ele responde baixo, poucas palavras, e guarda o pergaminho. Quando o capitão pisca, só o corvo continua ali.' }),
+  'RARE-02': Object.freeze({ sign: 'Um barco do tamanho de um caixão está amarrado entre os pesqueiros, e nenhum pescador quer atracar do lado. O dono dorme sentado, com uma espada enorme nas costas.', label: 'Ir até o barco pequeno e falar com o espadachim', after: 'Ele abre um olho só, mede o capitão da bota ao chapéu e parece quase achar graça. Já é mais atenção do que o porto inteiro ganhou.' }),
+  'RARE-03': Object.freeze({ sign: 'Uma risada atravessa a rua antes do dono dela. Um velho de farda branca come biscoito sentado num canhão, e os soldados fingem que não viram.', label: 'Sentar perto do velho de farda e aceitar um biscoito', after: 'Ele fala de família o tempo todo e de serviço nenhuma vez. Na saída, bate no ombro do capitão com força de derrubar parede.' }),
+  'RARE-04': Object.freeze({ sign: 'Entre a peixaria e o ferreiro há uma loja de doces que ontem não estava lá. O dono abana um leque na porta e cumprimenta todo mundo pelo nome.', label: 'Entrar na loja que ontem não estava ali', after: 'O homem do leque vende um doce, faz três perguntas que parecem bobas e fecha a porta. No dia seguinte, a parede é só parede.' }),
+  'RARE-05': Object.freeze({ sign: 'Um menino de cabelo claro come chocolate no telhado da casa mais rica do porto. Um homem parecido com ele espera na sombra, sem fazer barulho nenhum.', label: 'Oferecer ao menino do telhado outro pedaço de chocolate', after: 'O menino aceita e conta mais do que devia. O homem da sombra ouve tudo e não se mexe, o que assusta mais do que uma ameaça.' }),
+  'RARE-06': Object.freeze({ sign: 'Os cães do porto não chegam perto de uma caixa de madeira largada no armazém. Quem dorme ali perto acorda com a mesma palavra na boca e não sabe o que ela quer dizer.', label: 'Abrir a caixa de que os cães têm medo', after: 'Dentro da caixa, enrolado em papel de selo, um dedo que não apodrece. O bando embrulha tudo de novo, com mais nós do que antes.' }),
+  'RARE-07': Object.freeze({ sign: 'Montaram um tablado de luta na praça, e um homem de roupa laranja já venceu três rodadas pedindo desculpa a cada tombo. O prêmio é comida, e ele parece feliz com isso.', label: 'Dividir a mesa com o lutador de roupa laranja', after: 'Ele come por oito e pergunta, de boca cheia, quem é a pessoa mais forte que o capitão conhece. A resposta deixa o homem com pressa de ir embora.' }),
+  'RARE-08': Object.freeze({ sign: 'Chegam à praia pedaços de três navios diferentes. Do alto do penhasco, um guerreiro grande demais para ser gente olha o mar como quem espera visita.', label: 'Subir o penhasco e falar com o guerreiro', after: 'Ele pergunta se há alguém ali que valha o cansaço da espada. O silêncio do capitão parece bastar, e ele volta a olhar o mar.' }),
+  'RARE-09': Object.freeze({ sign: 'Um homem de barba dourada paga a conta de toda a taberna e pergunta pela mina fechada. Os mineiros velhos param de rir quando ouvem o nome dela.', label: 'Contar ao homem de barba dourada o que se diz da mina', after: 'Ele agradece com jeito de quem já viveu muito e pede uma coisa só: que ninguém traga nada vermelho lá de dentro.' }),
+  'RARE-10': Object.freeze({ sign: 'Uma luz azul cruza o céu contra o vento. Depois, no cais, um homem de jeito cansado compra todo o remédio da botica e pergunta se tem mais.', label: 'Ajudar o homem cansado a achar o remédio que falta', after: 'Ele fala da ilha dele e de gente doente, e nunca do próprio nome. Vai embora quando a rua fica vazia, e a luz azul volta ao céu.' }),
+  'RARE-11': Object.freeze({ sign: 'Uma criança se esconde atrás dos barris com as mãos fumegando. Do outro lado da rua, um homem enorme fareja o ar e sorri com dentes demais.', label: 'Tirar a criança de perto do homem que fareja', after: 'O bando leva a criança pelos fundos. O homem enorme guarda o rosto de cada um e desiste sem pressa, como quem deixa para depois.' }),
+  'RARE-12': Object.freeze({ sign: 'Um homem de sobretudo fuma na chuva e discute com a água do porto. O estranho é que a água parece responder.', label: 'Perguntar ao homem do sobretudo com quem ele fala', after: 'Ele ri sem vontade e diz que um pescador assinou o que não devia. De manhã o mar está calmo, e ninguém sabe quanto isso custou a ele.' })
+});
 
 /** Eventos prontos. figures = ids do banco (ou objeto, quando é uma relíquia). */
 const RARE_APPEARANCE_EVENTS = Object.freeze([
@@ -5679,6 +5332,120 @@ const STRAW_HAT_RELATION_RULES = Object.freeze({
   allowed: Object.freeze(['neutro', 'amizade', 'aliado', 'rival', 'inimigo']),
   strongMotives: Object.freeze(['atacou_o_bando', 'feriu_um_membro', 'traiu_alianca', 'entregou_ao_governo', 'matou_inocentes_na_frente_deles'])
 });
+
+/** Da pior à melhor relação: uma escolha em cena anda no máximo um degrau (inimigo só com motivo forte). */
+const STRAW_HAT_LADDER = Object.freeze(['inimigo', 'rival', 'neutro', 'amizade', 'aliado']);
+
+/**
+ * O jogador no marco do bando (personagens-das-obras.md, "Como o jogador participa"). O resultado
+ * do marco nunca muda; mudam a relação, o custo, a fama e quem o capitão conhece.
+ * step: degraus na relação; betrayal: motivo forte; supplies: mantimentos gastos; profit: vezes o
+ * lucro de confusão da região; deed: ato do bando (DEED_TYPES).
+ */
+const STRAW_HAT_SCENE = Object.freeze({
+  noticeDays: 8, daysBefore: 2, daysAfter: 2,
+  choices: Object.freeze({
+    ajudar: Object.freeze({ step: 1, supplies: 6, deed: 'salvamento', news: 'ao lado deles',
+      label: 'Ajudar o bando do chapéu de palha a tirar gente do meio da confusão', risco: 'Quem perde com isso também guarda o rosto do capitão', preco: 'Mantimentos e ferida',
+      after: 'O garoto do chapéu ri como se já fossem amigos, e a gente dele divide a comida que sobrou.' }),
+    atrapalhar: Object.freeze({ step: -1, betrayalIfAlly: 'traiu_alianca', deed: 'briga', news: 'no caminho deles',
+      label: 'Atrapalhar o bando do chapéu de palha e ver do que eles são feitos', risco: 'Eles não esquecem quem ficou no caminho', preco: 'A chance de uma amizade',
+      after: 'Eles passam assim mesmo, mais tarde e mais machucados, e o espadachim olha para trás uma vez.' }),
+    lucrar: Object.freeze({ step: 0, stepIfAlly: -1, profit: 1, news: 'vendendo no meio da confusão',
+      label: 'Vender corda, água e passagem enquanto a ilha pega fogo', risco: 'Ninguém gosta de quem faz conta na desgraça', preco: 'O respeito de quem viu',
+      after: 'As moedas são muitas. A moça de cabelo laranja do outro bando conta as dela e reconhece o truque.' }),
+    assistir: Object.freeze({ step: 0,
+      label: 'Assistir de longe ao que o bando do chapéu de palha vai fazer', risco: 'Nenhum, além de não ter feito nada', preco: 'Tempo',
+      after: 'Do telhado dá para ver tudo: um garoto pequeno demais para a encrenca que arrumou, e que não recua.' }),
+    entregar: Object.freeze({ motive: 'entregou_ao_governo', profit: 2, deed: 'entregar-procurado', marine: true, news: 'apontando o caminho para a Marinha',
+      label: 'Contar à Marinha onde o bando do chapéu de palha está escondido', risco: 'Um bando desses não perdoa quem entrega companheiro', preco: 'A palavra do capitão diante de todo pirata',
+      after: 'O oficial paga sem apertar a mão. Eles escapam do cerco por pouco, e agora sabem quem falou.' })
+  })
+});
+
+/** O degrau seguinte na escada da relação com o bando. Pura. */
+function strawHatNextRelation(current, step) {
+  const at = Math.max(0, STRAW_HAT_LADDER.indexOf(current));
+  const next = Math.min(STRAW_HAT_LADDER.length - 1, Math.max(0, at + step));
+  // Descer até inimigo pede motivo forte; sem ele, a relação para em rival.
+  return STRAW_HAT_LADDER[step < 0 ? Math.max(Math.min(at, 1), next) : next];
+}
+
+/** Quanto cada ato em cena mexe com quem o viu de perto (escala -5..+5). Um ato de cada tipo por dia. */
+const NPC_RELATION_ACTS = Object.freeze({
+  favor: Object.freeze({ delta: 1, text: 'O capitão fez um favor.' }),
+  promessa: Object.freeze({ delta: 1, text: 'O capitão deu a palavra.' }),
+  divida: Object.freeze({ delta: -1, text: 'O capitão ficou devendo.' }),
+  traicao: Object.freeze({ delta: -3, text: 'O capitão traiu a confiança.' }),
+  golpe: Object.freeze({ delta: -2, text: 'O capitão partiu para a briga.' }),
+  derrota: Object.freeze({ delta: -1, text: 'Perdeu a luta para o capitão.' })
+});
+
+/**
+ * Materiais raros da receita da Manopla: cada um só existe na sua ilha de marco. everyDays é o
+ * intervalo até a mesma ilha ceder outro.
+ */
+const CRAFT_MATERIALS = Object.freeze({
+  everyDays: 7,
+  items: Object.freeze({
+    'ITEM-007': Object.freeze({ name: 'Lingote de liga da cratera', locId: 'LOC-004', label: 'Descer com os mineiros atrás da liga que não enferruja', risco: 'O túnel é velho, e o ar lá embaixo é pouco', after: 'Lá no fundo, a pedra canta diferente quando a picareta acerta. O bando sobe com um lingote pequeno e pesado demais para o tamanho.' }),
+    'ITEM-008': Object.freeze({ name: 'Cristal de âmbar celeste', locId: 'LOC-009', label: 'Colher um cristal na beira das nuvens', risco: 'Um passo errado, e a queda é longa', after: 'O cristal sai da nuvem morno como pão. Os cabelos de quem segura ficam de pé, e ninguém acha graça por muito tempo.' }),
+    'RESINA-LOC-003': Object.freeze({ name: 'Resina da névoa', locId: 'LOC-003', label: 'Sangrar as árvores da névoa antes de o sol abrir', risco: 'A névoa muda o caminho de volta', after: 'A resina escorre devagar, preta e cheirosa. Quando a névoa abre, o balde está cheio e a trilha está em outro lugar.' })
+  })
+});
+
+/** Explorar o interior: chance (%) de achar uma peça e intervalo entre achados na mesma ilha. */
+const SCOUT_RULES = Object.freeze({ findPct: 35, findEveryDays: 7 });
+
+/** Balcão clandestino: quantos lotes cabem, de quantos em quantos dias muda e a faixa de rank. */
+const BLACK_MARKET_RULES = Object.freeze({ maxLots: 5, everyDays: 3, minRank: 'C', maxRank: 'A' });
+
+/**
+ * Palavra dada: quem gosta do capitão pede uma coisa de outra ilha. Cumprir é voltar antes do prazo,
+ * tendo passado por outro porto; passar do prazo (e da folga) quebra a promessa.
+ */
+const PROMISE_RULES = Object.freeze({
+  minRelation: 1, dueDays: 14, graceDays: 3, maxOpen: 3, supplies: 4,
+  errands: Object.freeze([
+    Object.freeze({ id: 'remedio', ask: 'trazer remédio de outra ilha', title: 'levar remédio para {quem}, em {ilha}', kept: '{quem} aperta o vidrinho com as duas mãos e demora a achar o que dizer.' }),
+    Object.freeze({ id: 'carta', ask: 'levar uma carta e voltar com a resposta', title: 'voltar com a resposta da carta de {quem}, em {ilha}', kept: '{quem} lê a resposta de costas para todo mundo. Quando se vira, está sorrindo.' }),
+    Object.freeze({ id: 'semente', ask: 'trazer sementes que peguem em terra salgada', title: 'trazer sementes para {quem}, em {ilha}', kept: '{quem} já tinha revirado a terra. Só faltava alguém voltar.' }),
+    Object.freeze({ id: 'ferramenta', ask: 'procurar uma ferramenta boa em outro porto', title: 'trazer uma ferramenta para {quem}, em {ilha}', kept: '{quem} testa o peso na mão, acena uma vez e guarda no lugar de honra da parede.' })
+  ])
+});
+
+/** Um amigo civil que treina com o bando: relação mínima, sessões até virar combatente. */
+const MENTOR_RULES = Object.freeze({ minRelation: 3, sessions: 3 });
+
+/**
+ * Convite dos Corsários do Governo (faccoes-e-bandos.md, 3.4): só depois do arco 5, com assento vago,
+ * feitos, fama e poder. O pacto suspende os cartazes e cobra: de tempos em tempos o Governo manda
+ * caçar um bando da região. Ordem ignorada, aviso descoberto ou rompimento acaba com o pacto de vez.
+ */
+const WARLORD_RULES = Object.freeze({
+  minBounty: 100000000, minFeats: 3, minStage: 3, offerDays: 20, retryDays: 45,
+  loyaltyCost: 15, breakPosterSteps: 2, order: Object.freeze({ everyDays: 15, dueDays: 20, profit: 2, failSupplies: 8 }),
+  sign: 'Um funcionário de terno claro espera no cais com uma carta de selo azul. O Governo Mundial oferece um assento entre os seus Corsários, e a rua inteira finge que não viu.',
+  orderSign: 'O homem de terno claro está de volta, com um nome num papel dobrado: ',
+  choices: Object.freeze({
+    aceitar: Object.freeze({ label: 'Assinar o pacto e virar Corsário do Governo', rumo: 'Governo Mundial', risco: 'As letras miúdas da carta', preco: 'O respeito de quem confiava no bando', outcome: 'pega a pena e lê a carta até a última linha.',
+      after: 'A tinta seca. Os cartazes somem dos muros, e com eles alguns acenos no cais.' }),
+    recusar: Object.freeze({ label: 'Devolver a carta do Governo sem assinar', rumo: 'Governo Mundial', risco: 'O Governo não gosta de ouvir não', preco: 'Um mar sem perseguição', outcome: 'dobra a carta e a devolve.',
+      after: 'O homem guarda a carta, limpa os óculos e vai embora sem pressa. Na taverna, alguém paga uma rodada.' }),
+    cumprir: Object.freeze({ label: 'Cumprir a ordem do Governo e caçar o bando do papel', rumo: 'Pacto', risco: 'Eles sabem que alguém vem', preco: 'Fazer o serviço sujo dos outros', outcome: 'manda içar a âncora antes do sol.',
+      after: 'A luta é curta e feia. O homem de terno conta os presos e risca o nome do papel.', fail: 'Eles estavam esperando. O bando volta com a vela rasgada e o papel ainda no bolso.' }),
+    avisar: Object.freeze({ label: 'Avisar o bando do papel e dizer ao Governo que sumiram', rumo: 'Pacto', risco: 'Mentira para o Governo tem prazo', preco: 'Dormir com um olho aberto', outcome: 'manda um recado por quem não faz pergunta.',
+      after: 'De madrugada um navio sai sem lanterna. De manhã o capitão conta a sua história, e o homem de terno anota tudo devagar.' }),
+    romper: Object.freeze({ label: 'Rasgar o pacto na frente do homem de terno', rumo: 'Pacto', risco: 'A caçada volta maior', preco: 'O assento', outcome: 'rasga o papel em quatro.',
+      after: 'Os pedaços caem na água. O homem de terno olha para eles, depois para o capitão, e vai atrás de um caramujo de comunicação.' })
+  })
+});
+
+/** De quantos em quantos dias dois bandos do mesmo mar se enfrentam (o dia certo sai da semente). */
+const CREW_CLASH_EVERY_DAYS = 7;
+
+/** Chance diária (%) de um ato sem testemunha ser descoberto, e por quantos dias ele ainda pode ser. */
+const DEED_DISCOVERY = Object.freeze({ dailyPct: 4, maxDays: 30 });
 
 /** Membros do bando no banco, na ordem de entrada. */
 function strawHatMembers() {
@@ -6060,7 +5827,9 @@ const ARC1_RULES = Object.freeze({
   hoursByAction: Object.freeze({
     default: 3, combat: 1, recruit: 1, social: 2, clue: 3, seek_companion: 3,
     rest_respiro: 8, voyage_day: 24, arc_rival: 2, arc_treasure: 2, arc_depart: 1, faction_step: 2,
-    arc_voyage: 1, arc_contract: 2, arc_member_deed: 4, arc_prep: 3, arc_climax: 2, arc_escape: 1, arc_rescue: 4, arc_truth: 3
+    arc_voyage: 1, arc_contract: 2, arc_member_deed: 4, arc_prep: 3, arc_climax: 2, arc_escape: 1, arc_rescue: 4, arc_truth: 3,
+    train_power: 4, collect_material: 3, scout_place: 4,
+    mentor_civil: 4, rare_meet: 1, straw_hat: 4, warlord_pact: 3, give_word: 1
   }),
   /** Maré: duas cheias por dia, cada uma 25 minutos mais tarde que a do ciclo anterior. */
   tide: Object.freeze({ firstHighMinute: 6 * 60, periodMinutes: 745, fullWindowMinutes: 90 }),
@@ -6426,21 +6195,6 @@ function seaConditionFor(st) {
   const tideText = { cheia: 'Maré cheia', baixa: 'Maré baixa', vazante: 'Maré vazando', enchente: 'Maré enchendo' }[tide] || 'Maré enchendo';
   const swell = { Baixo: 'mar calmo', Moderado: 'ondulação moderada', Elevado: 'mar grosso', Extremo: 'mar em fúria' }[w.hazard] || 'mar calmo';
   return tideText + ', ' + swell;
-}
-
-/**
- * Previsão de 3 dias no lugar do navio (antiga função de sorteio fixo). Sem Navegador a bordo, o
- * capitão só sabe o tempo de hoje; os dias seguintes saem como "incerto".
- * @param {number} [seedDay] dia de partida (padrão: hoje)
- */
-function forecastWeather3Days(seedDay) {
-  const st = (typeof state !== 'undefined') ? state : {};
-  const w = weatherViewFor(st);
-  const d = Number(seedDay || (st.enginesV6 && st.enginesV6.worldSim && st.enginesV6.worldSim.day) || st.worldDay || 1);
-  const seedKey = String((st.meta && st.meta.campaignSeed) || 'uvp');
-  const cm = (typeof window !== 'undefined' && window.UVP_CREW_ENGINE && typeof window.UVP_CREW_ENGINE.getCrewModifiers === 'function') ? window.UVP_CREW_ENGINE.getCrewModifiers() : null;
-  const seesAhead = Boolean(cm && Array.isArray(cm.activeClasses) && cm.activeClasses.some(a => a.id === 'navegador'));
-  return weatherForecast(w.region, d + 1, 3, seedKey).map(f => ({ day: f.day, forecast: seesAhead ? f.label : 'Incerto', kind: seesAhead ? f.kind : null }));
 }
 
 // ---------------------------------------------------------------------------
@@ -7739,6 +7493,11 @@ const DEED_TYPES = freezeDeep({
   'resgate-preso': { tipo: 'fuga-prisao', rep: { 'fac-mar': -15, 'fac-gov': -10, 'fac-rev': 5 }, povo: 0, feat: 2, econ: null, marineDefeat: true, verdade: 'O bando de {capitao} tirou um dos seus da cela da Marinha em {ilha}.' },
   // Clímax do arco 5: o cartaz e a manchete saem do próprio marco (UVP_ARCS), não daqui.
   'ato-contra-governo': { tipo: null, tag: 'ACT_AGAINST_WG', rep: { 'fac-mar': -30, 'fac-gov': -40, 'fac-rev': 15, 'fac-mn': 5 }, povo: 10, feat: 0, econ: 'guerra', marineDefeat: false, verdade: 'O bando de {capitao} desafiou o Governo Mundial diante de todos em {ilha}.' },
+  // Pacto dos Corsários do Governo (WARLORD_RULES): a manchete da posse sai do próprio pacto.
+  'aceitar-pacto': { tipo: null, rep: { 'fac-mar': 20, 'fac-gov': 30, 'fac-rev': -50 }, povo: -10, feat: 0, econ: null, marineDefeat: false, verdade: 'O bando de {capitao} assinou o pacto do Governo Mundial em {ilha}.' },
+  'recusar-pacto': { tipo: null, rep: { 'fac-gov': -5, 'fac-rev': 10 }, povo: 3, feat: 0, econ: null, marineDefeat: false, verdade: 'O bando de {capitao} recusou o pacto do Governo Mundial em {ilha}.' },
+  'romper-pacto': { tipo: null, rep: { 'fac-mar': -15, 'fac-gov': -30, 'fac-rev': 10 }, povo: 5, feat: 0, econ: null, marineDefeat: false, verdade: 'O pacto entre o Governo Mundial e o bando de {capitao} acabou.' },
+  'avisar-procurado': { tipo: null, rep: { 'fac-mar': -10, 'fac-gov': -15, 'fac-rev': 10 }, povo: 3, feat: 0, econ: null, marineDefeat: false, verdade: 'O bando de {capitao} avisou {oficial} de que o Governo vinha atrás dele.' },
   'arco1-fim': { tipo: 'arco1-fim', rep: {}, povo: 5, feat: 0, econ: null, marineDefeat: false, verdade: 'O bando de {capitao} deixou {ilha} com gente nova a bordo.' }
 });
 
@@ -8537,7 +8296,7 @@ const CATASTROPHE_TYPES = freezeDeep([
     event: 'No meio do discurso, o emissário cai do palanque. A praça corre, os portões fecham, e as ruas esmagam quem não achou saída.',
     official: 'LUTO EM {ilha}: emissário do Conselho é morto, e {bando} é apontado como culpado', crime: 'Matou o emissário do Conselho Mundial em {ilha}.',
     mystery: 'Quem matou o emissário em {ilha}?', truth: 'alugou o telhado e pagou o atirador', debris: 'a praça pisoteada' },
-  { id: 'ilha-que-cai', label: 'Ilha que cai', structure: 'os pilares velhos que seguram metade da ilha', links: ['EVT-008', 'MYS-002'],
+  { id: 'ilha-que-cai', label: 'Ilha que cai', destroysIsland: true, structure: 'os pilares velhos que seguram metade da ilha', links: ['EVT-008', 'MYS-002'],
     weights: { carpinteiro: 3, inventor: 2, ruina: 2 },
     peace: 'Metade de {ilha} fica de pé sobre pilares velhos, e o povo se orgulha disso: tem mercado, escola e varal lá em cima.',
     signs: ['Pó de pedra cai dos pilares nas horas em que ninguém deveria estar lá.', 'Os homens da manutenção foram dispensados, com pagamento adiantado.', 'Um dos pilares tem marca nova de broca, coberta com cal.'],

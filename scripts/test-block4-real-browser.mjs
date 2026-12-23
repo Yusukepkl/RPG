@@ -192,7 +192,7 @@ try {
     hasV6: !!window.UVP_ENGINES_V6,
     hasUnified: !!window.UVP_UNIFIED_PANELS,
     hasAliases: !!window.UVP_ALIASES,
-    temporalMode: window.UVP_NOMENCLATURE && window.UVP_NOMENCLATURE.temporalPolicy && window.UVP_NOMENCLATURE.temporalPolicy.mode,
+    temporalMode: window.UVP_ALIASES && window.UVP_ALIASES.temporalPolicy && window.UVP_ALIASES.temporalPolicy.mode,
     legacyDiag: (window.UVP && window.UVP.diag && Array.isArray(window.UVP.diag.errors)) ? window.UVP.diag.errors.length : -1
   }))()`);
 
@@ -284,7 +284,7 @@ try {
     const rp = window.UVP_SYSTEMIC_ENGINES.executeNavalAction('repair');
     const cb = window.UVP_COMBAT_RESOLVER.resolveTurn({
       attackerId: 'PLAYER', defenderId: 'NPC-004', techniqueId: 'TEC-001',
-      attackerSystem: 'SYS-005', defenderSystem: 'SYS-001', cancelPower: true
+      attackerSystem: 'SYS-005', defenderSystem: 'SYS-001', defenderNullifier: 'anti_magia'
     });
     const cl = window.UVP_MYSTERY_ENGINE.collectClue('MYS-001', 'Pista E2E Chrome', 'browser-e2e');
     const slotRes = saveToCampaignSlot(1);

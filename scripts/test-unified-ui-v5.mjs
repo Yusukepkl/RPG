@@ -133,10 +133,10 @@ function t(name, fn) {
   console.log('APROVADO:', name);
 }
 
-t('01. UVP_ALIASES e UVP_NOMENCLATURE congelados com 7 pilares, 11 rotas e regra Era Única', () => {
+t('01. UVP_ALIASES congelado com 7 pilares, 11 rotas e regra Era Única', () => {
   const aliases = sb.window.UVP_ALIASES;
   assert.ok(aliases);
-  assert.equal(sb.window.UVP_NOMENCLATURE, aliases);
+  assert.equal(sb.window.UVP_NOMENCLATURE, undefined);
   assert.equal(Object.isFrozen(aliases), true);
   assert.equal(Object.keys(aliases.pillars).length, 7);
   assert.equal(Object.keys(aliases.legacyTabToPillar).length, 11);

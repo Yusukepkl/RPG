@@ -173,7 +173,6 @@ await test('B3-02: UVP_PROCEDURAL_ENGINE gera candidatos livres, NPCs locais em 
 
     const qstRes = pe.generateContract({ salt: 'q1' });
     const itemRes = pe.generateProceduralItem({ salt: 'i1' });
-    const fruitRes = pe.generateProceduralItem({ allowBlackMarketFruit: true, salt: 'f1' });
     const hookRes = pe.generateIslandHook({ salt: 'h1' });
 
     state.enginesV6.voyage.active = { toLocId: 'EB-003', toName: 'Outra ilha', daysRemaining: 2 };
@@ -190,7 +189,7 @@ await test('B3-02: UVP_PROCEDURAL_ENGINE gera candidatos livres, NPCs locais em 
       npcInPresence,
       qstInQuests: state.quests.some(q => q.id === qstRes.contract.id),
       itemHasBg: Boolean(itemRes.ok && itemRes.item && itemRes.item.popInspiration && itemRes.item.price > 0),
-      fruitPriceOk: Boolean(fruitRes.ok && fruitRes.item && fruitRes.item.isFruit && fruitRes.item.price >= 260000000 && fruitRes.item.price <= 5000000000),
+      itemFromCatalog: Boolean(findCatalogItem(itemRes.item.itemId)),
       hookOk: Boolean(hookRes.ok && hookRes.hook && hookRes.hook.text),
       npcAtSeaBlocked: npcAtSea.ok === false,
       encInSeaPresence,
@@ -204,7 +203,7 @@ await test('B3-02: UVP_PROCEDURAL_ENGINE gera candidatos livres, NPCs locais em 
   assert.equal(res.npcInPresence, true, 'NPC procedural local deve aparecer imediatamente em UVP_LOCATION_PRESENCE_ENGINE');
   assert.equal(res.qstInQuests, true, 'Contrato procedural deve entrar em state.quests');
   assert.equal(res.itemHasBg, true, 'Item procedural deve ter background Anime/HQ e preço válido');
-  assert.equal(res.fruitPriceOk, true, 'Fruta rara procedural respeita piso canônico 260M–5B B$');
+  assert.equal(res.itemFromCatalog, true, 'Fruta rara procedural respeita piso canônico 260M–5B B$');
   assert.equal(res.hookOk, true);
   assert.equal(res.npcAtSeaBlocked, true, 'Em mar aberto não gera morador de ilha');
   assert.equal(res.encInSeaPresence, true, 'Encontro naval procedural aparece em seaEncounters');

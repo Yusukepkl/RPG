@@ -61,7 +61,7 @@ function canonLocksExpected() {
   return _uvpCanonLocksExpected;
 }
 
-const VIRTUAL_PAGE_SIZE = 24;
+
 const PRO_IDB_NAME = 'uma-vida-de-pirata-db';
 const PRO_IDB_STORE = 'saves';
 /**
@@ -118,7 +118,7 @@ function _uvpComputeFnv1a(str) {
   }
   return 'CHK-' + ((h >>> 0).toString(16).toUpperCase().padStart(8, '0'));
 }
-const CREW_LIFE_STAGES = ['combinado', 'provocacao', 'apoio', 'treino', 'conflito', 'romance_estagio', 'luto_medo', 'segredo'];
+
 const VOICE_STAGES = ['Neural PT-BR Local', 'Kitsune', 'Piper', 'Kokoro', 'Chatterbox'];
 /**
  * As 12 tradições do mundo único (uma por universo; docs/lore/mapa-e-ilhas.md, seção 2).
@@ -731,8 +731,8 @@ function getHarmonizedEpithet(base, isFem) {
     .replace(/Cinzenta$/, 'Cinzento')
     .replace(/Luminosa$/, 'Luminoso');
 }
-const ISL_A = ISL_TYPES_LEX;
-const ISL_B = ISL_ROOTS_LEX;
+
+
 const ISL_STANCE = ['neutra', 'desconfiada', 'tolera', 'hostil', 'desconhecida'];
 const ISLAND_TYPES = [
   { key: 'aliada', label: 'Aliada', badge: 'bg-emerald-500/20 text-emerald-200 border-emerald-400/40' },
@@ -789,9 +789,6 @@ const WORLD_LORE_GENERAL = {
     ])
 };
 
-function getIslandTypeMeta(key) {
-  return ISLAND_TYPES.find(t => t.key === key) || ISLAND_TYPES[6];
-}
 
 const BG_GEO = [
   'encravada em falésias de basalto cinza onde a neblina mal recua ao meio-dia',
@@ -1654,7 +1651,7 @@ const UVP_CLOCK = (function createUvpClock() {
     return state.worldDay;
   }
 
-  return Object.freeze({ install, getDay, setDay, getMinute, setMinute, formatMinute, parseHour, START_MINUTE });
+  return Object.freeze({ install, getDay, setDay, getMinute, setMinute, formatMinute, START_MINUTE });
 })();
 UVP_CLOCK.install(state);
 if (typeof window !== 'undefined') window.UVP_CLOCK = UVP_CLOCK;
@@ -2090,7 +2087,7 @@ const UVP_SLICES = (function createUvpSlices() {
     return out;
   }
 
-  return Object.freeze({ install, report, stanceOf, setAtlas, findIsland, SCALARS });
+  return Object.freeze({ install, report, setAtlas, findIsland, SCALARS });
 })();
 UVP_SLICES.install(state);
 if (typeof window !== 'undefined') window.UVP_SLICES = UVP_SLICES;
@@ -2099,7 +2096,7 @@ const ALL_ISLANDS = generateIslandsCatalog(); // ISLANDS_TOTAL registros (cotas 
 // O local atual só existe depois do atlas: registra e instala o espelho de local.
 UVP_SLICES.setAtlas(ALL_ISLANDS);
 UVP_SLICES.install(state);
-let codexFilter = { sea: 'Todas', culture: 'Todas', kind: 'Todas', tier: 'Todos', q: '', page: 1 };
+
 let speechSynthState = { playing: false, paused: false, rate: 1, index: 0, chunks: [] };
 let autoTickTimer = null;
 
@@ -2169,16 +2166,7 @@ function isIslandRevealed(code) {
   if (state.currentIsland && state.currentIsland.code === code) return true;
   return (state.visitedIslands || []).includes(code) || state.revealedIslands.includes(code);
 }
-function isFactionRevealed(name) {
-  ensureLongCampaignSystems();
-  if (!state.locks.antiSpoilerFogOfWar) return true;
-  return state.revealedFactions.includes(name);
-}
-function revealEntity(kind, idOrName) {
-  ensureLongCampaignSystems();
-  if (kind === 'island' && idOrName && !state.revealedIslands.includes(idOrName)) state.revealedIslands.push(idOrName);
-  if (kind === 'faction' && idOrName && !state.revealedFactions.includes(idOrName)) state.revealedFactions.push(idOrName);
-}
+
 
 // 2. Lesões temporárias (contadas em dias do relógio único)
 // Regras ajustáveis: dias por gravidade e penalidade por parte do corpo.
@@ -2317,7 +2305,7 @@ function uvpRunListenerTx(name, engines, fn) {
 }
 
 if (typeof window !== 'undefined') {
-  window.UVP_INJURIES = Object.freeze({ rules: INJURY_RULES, add: addInjury, penalty: getInjuryPenalty, tickDays: tickInjuriesByDays });
+  window.UVP_INJURIES = Object.freeze({ rules: INJURY_RULES, add: addInjury, });
   (window.UVP_BUS_PENDING_SUBSCRIPTIONS = window.UVP_BUS_PENDING_SUBSCRIPTIONS || []).push((bus) => {
     bus.on('WORLD_DAYS_ADVANCED', (evt) => uvpRunListenerTx('Lesões: passagem de dias', ['UVP_INJURIES'], () => tickInjuriesByDays(((evt && evt.payload) || {}).days || 1)), { engine: 'UVP_INJURIES', priority: 80 });
   });
@@ -2333,22 +2321,7 @@ function getScaledPrice(baseBerries, seaName) {
   return Math.round(Number(baseBerries || 0) * mult);
 }
 
-// 4. Consequência atrasada programada (relógio de efeito)
-function scheduleDelayedConsequence(title, triggerInScenes, consequenceText, source = 'Escolha do capitão') {
-  ensureLongCampaignSystems();
-  const dueScene = (state.meta.sceneNumber || 0) + Math.max(1, Number(triggerInScenes || 8));
-  const item = {
-    id: uvpMakeId('DC'),
-    title: String(title || 'Eco de escolha'),
-    dueScene,
-    consequenceText: String(consequenceText || ''),
-    source,
-    fired: false
-  };
-  state.delayedConsequences.push(item);
-  addLedger('EFEITO-AGENDADO', `Gatilho oculto "${item.title}" armado para a Cena ${dueScene}.`);
-  return item;
-}
+
 function processDelayedConsequences() {
   ensureLongCampaignSystems();
   const cur = state.meta.sceneNumber || 0;
@@ -2362,21 +2335,6 @@ function processDelayedConsequences() {
   return due;
 }
 
-// 5. Grafo de relações e fofoca entre tripulantes
-function updateCrewRelation(a, b, dAffinity = 0, dTension = 0, note = '') {
-  ensureLongCampaignSystems();
-  if (!a || !b || a === b) return null;
-  const key = [String(a), String(b)].sort().join(' | ');
-  if (!state.crewRelations[key]) {
-    state.crewRelations[key] = { affinity: 50, tension: 10, note: 'Convívio inicial.', lastUpdated: `Cena ${state.meta.sceneNumber || 0}` };
-  }
-  const rel = state.crewRelations[key];
-  rel.affinity = Math.max(0, Math.min(100, rel.affinity + Number(dAffinity || 0)));
-  rel.tension = Math.max(0, Math.min(100, rel.tension + Number(dTension || 0)));
-  if (note) rel.note = note;
-  rel.lastUpdated = `Cena ${state.meta.sceneNumber || 0}`;
-  return rel;
-}
 
 // 6. Fila "Ouvir a Cena" com voz única pt-BR por personagem + narrador reservado
 
@@ -2557,7 +2515,7 @@ function migrateStateSchema(target) {
   if (!Array.isArray(target.ledger)) target.ledger = [];
   if (!Array.isArray(target.prisonersList)) target.prisonersList = [];
   if (!Array.isArray(target.promises)) target.promises = [];
-  if (!Array.isArray(target.moralDebts)) target.moralDebts = [];
+  delete target.moralDebts; // contador antigo que nada preenchia; a palavra dada mora em promises
   if (!Array.isArray(target.injuries)) target.injuries = [];
   if (!Array.isArray(target.shipInventory)) target.shipInventory = [];
   if (!Array.isArray(target.activeEffects)) target.activeEffects = [];
@@ -2639,9 +2597,6 @@ function applyStateTransactional(rawOrObj, opts) {
       validated = parsed;
     }
     const migrated = migrateStateSchema(validated);
-    if (typeof window !== 'undefined' && window.UVP_TRANSACTION_ENGINE && typeof window.UVP_TRANSACTION_ENGINE.createSnapshot === 'function') {
-      window.UVP_TRANSACTION_ENGINE.createSnapshot(options.snapshotName || 'pre-state-apply');
-    }
     const execApply = (tx) => {
       // Substituição in-place preserva referências ao objeto state em todos os módulos
       Object.keys(state).forEach(k => { if (!(k in migrated)) delete state[k]; });
@@ -2703,7 +2658,6 @@ async function restoreFromIndexedDb(opts) {
     return false;
   }
   const res = applyStateTransactional(saved, {
-    snapshotName: options.snapshotName || 'pre-idb-restore',
     causeType: options.causeType || 'SAVE_RESTORED_IDB',
     eventType: 'SAVE_RESTORED',
     label: options.label || ('Restauração via IndexedDB (' + recoveredKey + ')'),
@@ -2854,11 +2808,7 @@ const UVP_PERSISTENCE = {
   version: '5.1.0',
   bootStatus: _UVP_PERSISTENCE_BOOT,
   readyPromise: _uvpInitialReadyPromise,
-  computeChecksum: _uvpComputeFnv1a,
-  hasMeaningfulProgress: _uvpHasMeaningfulProgress,
-  migrateStateSchema,
   applyStateTransactional,
-  restoreFromIndexedDb,
   attemptBootAutoRecovery() {
     const run = (async () => {
       let result;
@@ -2881,7 +2831,6 @@ const UVP_PERSISTENCE = {
           }
           if (candidate && _uvpHasMeaningfulProgress(candidate)) {
             const res = applyStateTransactional(candidate, {
-              snapshotName: 'pre-idb-auto-recovery',
               causeType: 'SAVE_AUTO_RECOVERED_IDB',
               eventType: 'SAVE_RESTORED',
               label: 'Auto-recuperação automática via IndexedDB (' + keyUsed + ')',
@@ -2962,7 +2911,6 @@ const UVP_PERSISTENCE = {
       return { ok: false, slot: s, error: found.lsCorrupted ? ('Slot ' + s + ' corrompido e sem cópia íntegra no IndexedDB.') : ('Slot ' + s + ' vazio.') };
     }
     const res = applyStateTransactional(found.payload, {
-      snapshotName: 'pre-slot-' + s,
       causeType: 'SLOT_LOADED',
       eventType: 'SAVE_RESTORED',
       label: 'Restauração do Slot ' + s + ' (' + found.source + ')',
@@ -3000,8 +2948,8 @@ const UVP_PERSISTENCE = {
   },
   resetCampaignTransactional() {
     try {
-      if (typeof window !== 'undefined' && window.UVP_STORE_EXT && typeof window.UVP_STORE_EXT.createPreResetSnapshot === 'function') {
-        const snap = window.UVP_STORE_EXT.createPreResetSnapshot(state, Date.now());
+      if (typeof window !== 'undefined' && window.UVP_STORE) {
+        const snap = window.UVP_STORE.createPreResetSnapshot(state, Date.now());
         if (typeof localStorage !== 'undefined') localStorage.setItem(UVP_SAVE_KEYS.preResetSnapshot, JSON.stringify(snap));
         proDbSave(UVP_SAVE_KEYS.preReset, state);
       }
@@ -3066,13 +3014,6 @@ function archiveColdScenes(keepRecent = 50) {
   return moved.length;
 }
 
-// 5. Virtual pagination helper
-function sliceVirtualPage(arr, page = 1, size = VIRTUAL_PAGE_SIZE) {
-  const list = Array.isArray(arr) ? arr : [];
-  const totalPages = Math.max(1, Math.ceil(list.length / size));
-  const p = Math.max(1, Math.min(totalPages, Number(page || 1)));
-  return { items: list.slice((p - 1) * size, p * size), page: p, totalPages, total: list.length };
-}
 
 // 6. Transactional atomic publishScene with automatic rollback
 function publishSceneAtomic(label, applyFn) {
@@ -3108,18 +3049,8 @@ function recordEventWitness(eventId, islandCode, subPlace, witnesses = []) {
   };
   return state.eventWitnessMap[eventId];
 }
-function whoWitnessed(eventId) {
-  return (state.eventWitnessMap && state.eventWitnessMap[eventId]) ? state.eventWitnessMap[eventId].witnesses : [];
-}
 
-// 8. Canonical fact contradiction detector (immutable deaths, ages, published bounties)
-function lockImmutableFact(factKey, value, source = 'Cânone') {
-  migrateStateSchema(state);
-  if (!(factKey in state.immutableFacts)) {
-    state.immutableFacts[factKey] = { value, source, lockedAt: `Cena ${state.meta.sceneNumber || 0}` };
-  }
-  return state.immutableFacts[factKey];
-}
+
 function checkCanonicalContradiction(factKey, proposedValue) {
   migrateStateSchema(state);
   const existing = state.immutableFacts[factKey];
@@ -3131,20 +3062,7 @@ function checkCanonicalContradiction(factKey, proposedValue) {
   return { ok: true, conflict: false };
 }
 
-// 9. Dynamic island supply/demand economy simulator
-// Dono único: UVP_ECON_ENGINE (Pacote V, etapa 3). Estas duas ficam como atalho para quem já as chama.
-/**
- * Choque de preço numa ilha: vira choque com prazo no mercado da ilha (gravidade pelo tamanho da alta).
- * @returns {object|null} o mercado da ilha depois do choque
- */
-function applyIslandEconomyShock(islandCode, dPriceMult = 0.1, dProsperity = 0, dCorruption = 0, reason = 'Evento') {
-  const E = typeof window !== 'undefined' ? window.UVP_ECON_ENGINE : null;
-  if (!E) return null;
-  const sev = Math.max(1, Math.min(10, Math.round(Math.abs(Number(dPriceMult) || 0) / 0.02)));
-  E.applyEventShock(islandCode, Number(dPriceMult) < 0 ? 'paz' : 'abalo', sev, reason);
-  addLedger('ECONOMIA', `Choque econômico em ${islandCode} (${reason}).`);
-  return E.market(islandCode);
-}
+
 /** Preço de um valor-base na ilha pelo índice do dia (mar, tempo, bloqueio, choques e falta). */
 function getDynamicIslandPrice(baseBerries, islandCode, seaName) {
   const m = (typeof islandMarketView === 'function') ? islandMarketView(state, islandCode) : null;
@@ -3161,17 +3079,8 @@ function buildVisualTimelineEvents() {
   return events.sort((a, b) => (a.scene || 0) - (b.scene || 0));
 }
 
-// 12. Draft undo stack (for player input only — never rewrites timeline)
-function pushDraftMove(text) {
-  migrateStateSchema(state);
-  if (!text) return;
-  state.draftMoveHistory.push(String(text));
-  if (state.draftMoveHistory.length > 15) state.draftMoveHistory.shift();
-}
-function popDraftMove() {
-  migrateStateSchema(state);
-  return state.draftMoveHistory.pop() || '';
-}
+
+
 function updateLastSavedBadge() {
   const el = document.getElementById('pro-autosave-badge');
   if (!el) return;
@@ -3241,20 +3150,5 @@ function proDebounce(fn, wait = 180) {
   };
 }
 
-
-function runProSelfDiagnostics() {
-  migrateStateSchema(state);
-  return {
-    schemaOk: state.schemaVersion === CURRENT_SCHEMA_VERSION,
-    coldArchiveOk: Array.isArray(state.coldSceneArchive),
-    witnessGraphOk: typeof recordEventWitness === 'function' && typeof whoWitnessed === 'function',
-    contradictionOk: typeof lockImmutableFact === 'function' && typeof checkCanonicalContradiction === 'function',
-    atomicOk: typeof publishSceneAtomic === 'function',
-    economyDynOk: typeof applyIslandEconomyShock === 'function' && typeof getDynamicIslandPrice === 'function',
-    timelineOk: typeof buildVisualTimelineEvents === 'function',
-    quickFinderOk: typeof proQuickSearch === 'function',
-    debounceOk: typeof proDebounce === 'function'
-  };
-}
 
 

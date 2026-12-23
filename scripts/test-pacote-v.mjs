@@ -255,18 +255,17 @@ t('V1-09', 'Ciclone: vira desastre natural no dia em que chega (registro, manche
   assert.equal(r.closed.code, 'PORT_CLOSED');
 });
 
-t('V1-10', 'Previsão: sem Navegador só o dia de hoje ("incerto" adiante); com Navegador, as frentes de verdade', () => {
+t('V1-10', 'Previsão: sem Navegador só o dia de hoje; com Navegador, as frentes de verdade', () => {
   const sb = boot();
   campaign(sb);
-  const a = run(sb, `({ here: UVP_LIVING_WORLD.forecastHere(), f3: forecastWeather3Days() })`);
+  const a = run(sb, `({ here: UVP_LIVING_WORLD.forecastHere() })`);
   assert.equal(a.here.navigator, false);
   assert.equal(a.here.days.length, 1);
-  assert.ok(a.f3.every(x => x.forecast === 'Incerto'));
   run(sb, `state.crew.push({ id: 'CREW-NAV', name: 'Ilo Rumo', role: 'Navegador', crewClass: 'Navegador/Cartógrafo', classId: 'navegador', subclass: 'Cartógrafo', alive: true, loyalty: 70, age: 30 }); true`);
-  const b = run(sb, `(() => { const w = weatherViewFor(state); return { here: UVP_LIVING_WORLD.forecastHere(), f3: forecastWeather3Days(), real: [1, 2, 3].map(i => WEATHER_KINDS[weatherFrontAt(w.region, state.worldDay + i, state.meta.campaignSeed).kind].label) }; })()`);
+  const b = run(sb, `(() => { const w = weatherViewFor(state); return { here: UVP_LIVING_WORLD.forecastHere(), real: [0, 1, 2].map(i => WEATHER_KINDS[weatherFrontAt(w.region, state.worldDay + i, state.meta.campaignSeed).kind].label) }; })()`);
   assert.equal(b.here.navigator, true);
   assert.equal(b.here.days.length, 3);
-  assert.deepEqual(b.f3.map(x => x.forecast), b.real);
+  assert.deepEqual(b.here.days.map(x => x.label), b.real);
 });
 
 t('V1-11', 'O pulso do mundo (04) e os motores sistêmicos (05) não escrevem clima; só o registro de desastre muda no dia do ciclone', () => {
@@ -510,23 +509,15 @@ t('V2-11', 'Outras tripulações com os ajustes da seção 11.5, também em save
   assert.equal(r.yami, true);
 });
 
-t('V2-12', 'Sabotagem do jogador devolve 1 ou 2 casas; rosto que cai pausa a facção na região', () => {
+t('V2-12', 'Rosto que cai pausa a facção na região', () => {
   const sb = boot(); campaign(sb);
   const r = run(sb, `(() => {
     const f = state.factions.find(x => x.id === 'fac-mar');
     f.clock = 4; f.maxClock = 5;
-    const small = UVP_LIVING_WORLD.sabotageFaction('fac-mar', 'pequena');
-    const c1 = f.clock;
-    const big = UVP_LIVING_WORLD.sabotageFaction('fac-mar', 'grande');
-    const c2 = f.clock;
     const p = UVP_LIVING_WORLD.pauseForLeader('fac-mar', 'East Blue', 'O capitão da base caiu');
     const day = state.enginesV6.worldSim.day;
-    return { small: small.ok, c1, big: big.ok, c2, until: p.untilDay - day, stored: state.enginesV6.living.pauses['fac-mar|East Blue'] === p.untilDay, last: f.lastAction };
+    return { until: p.untilDay - day, stored: state.enginesV6.living.pauses['fac-mar|East Blue'] === p.untilDay, last: f.lastAction };
   })()`);
-  assert.equal(r.small, true);
-  assert.equal(r.c1, 3);
-  assert.equal(r.big, true);
-  assert.equal(r.c2, 1);
   assert.ok(r.until >= 3 && r.until <= 7);
   assert.equal(r.stored, true);
   assert.match(r.last, /sucessor/);
@@ -541,7 +532,7 @@ t('V2-13', 'O estado das facções sobrevive a salvar e carregar e volta inteiro
       && JSON.stringify(loaded.factions) === JSON.stringify(state.factions)
       && JSON.stringify(loaded.shichibukai) === JSON.stringify(state.shichibukai);
     const before = JSON.stringify({ l: state.enginesV6.living, f: state.factions });
-    const tx = UVP_TRANSACTION_ENGINE.run({ name: 'teste de rollback', engines: ['UVP_LIVING_WORLD'], execute: () => { UVP_LIVING_WORLD.sabotageFaction('fac-gov', 'grande'); state.enginesV6.living.relations['fac-gov|fac-rev'] = 'alianca'; throw new Error('falha proposital'); } });
+    const tx = UVP_TRANSACTION_ENGINE.run({ name: 'teste de rollback', engines: ['UVP_LIVING_WORLD'], execute: () => { UVP_LIVING_WORLD.adjustFactionHeat('fac-gov', 3, 'teste'); state.enginesV6.living.relations['fac-gov|fac-rev'] = 'alianca'; throw new Error('falha proposital'); } });
     const after = JSON.stringify({ l: state.enginesV6.living, f: state.factions });
     return { same, rolled: tx.ok === false, restored: before === after };
   })()`);
@@ -551,7 +542,7 @@ t('V2-13', 'O estado das facções sobrevive a salvar e carregar e volta inteiro
 t('V2-14', 'Os sorteios antigos de facção saíram: 04 não gira relógio, assento nem duelo; 09 não sorteia evento nem dono de ilha', () => {
   const r = run(SB, `(() => {
     const s04 = String(stepLivingWorldDay);
-    const clash = String(triggerCrewClash);
+    const clash = String(UVP_LIVING_WORLD.crewClash);
     const s09a = String(UVP_MEGA_UPGRADE.stepAutonomousWorld);
     const s09b = String(UVP_MEGA_UPGRADE.propagateWorldEvent);
     return {
@@ -1005,17 +996,15 @@ t('V4-09', 'Reputação por facção: faixas 13.1, Hostil +25% e Aliada -15% no 
     LW.adjustPlayerRep('fac-mar', 130, 'teste');
     const ally = islandMarketView(state);
     const bands = [-100, -50, -49, -15, -14, 14, 15, 49, 50, 100].map(x => factionStanding(x).id);
-    const perk = [UVP_RULES_AUTHORITY_PERK(-60), UVP_RULES_AUTHORITY_PERK(60), UVP_RULES_AUTHORITY_PERK(0)];
-    const phases = [0, 9999999, 10000000, 60000000, 200000000, 600000000].map(b => [UVP_PROG.classifyBountyPhase(b), getCrewPhaseByBounty(b)]);
-    return { base, hostile: { eff: hostile.effectiveMult, part: hostile.parts.find(p => p.standing) }, ally: { eff: ally.effectiveMult, part: ally.parts.find(p => p.standing) }, bands, perk, phases, rep: state.enginesV6.living.playerRep['fac-mar'] };
-  })()`.replace(/UVP_RULES_AUTHORITY_PERK\(/g, 'UVP_WORLD.getFactionPerk('));
+    const mults = [-60, 60, 0].map(x => factionStanding(x).priceMult);
+    return { base, hostile: { eff: hostile.effectiveMult, part: hostile.parts.find(p => p.standing) }, ally: { eff: ally.effectiveMult, part: ally.parts.find(p => p.standing) }, bands, mults, rep: state.enginesV6.living.playerRep['fac-mar'] };
+  })()`);
   assert.equal(r.hostile.part.mult, 1.25);
   assert.equal(r.ally.part.mult, 0.85);
   assert.ok(r.hostile.eff > r.base && r.ally.eff < r.base);
   assert.equal(r.rep, 70);
   assert.deepEqual(r.bands, ['hostil', 'hostil', 'desconfiada', 'desconfiada', 'neutra', 'neutra', 'respeitada', 'respeitada', 'aliada', 'aliada']);
-  assert.deepEqual(r.perk.map(p => p.discountPct), [-25, 15, 0]);
-  r.phases.forEach(([a, b]) => assert.equal(a, b));
+  assert.deepEqual(r.mults, [1.25, 0.85, 1]);
 });
 
 t('V4-10', 'Caçada: com 30 milhões ou mais e o navio na região, a Marinha caça o bando do jogador e avisa os portos', () => {
