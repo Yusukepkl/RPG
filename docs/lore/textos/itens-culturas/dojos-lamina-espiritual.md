@@ -1,0 +1,77 @@
+# Itens e Relíquias: Dojôs da Lâmina Espiritual
+
+## Resumo
+- Reúne oito objetos originais das ilhas de espada: duas armas, duas ferramentas, dois consumíveis, uma peça de navio e uma relíquia.
+- Percorre ilhas do East Blue, North Blue, Grand Line, Novo Mundo e Portal do Inferno presentes no atlas.
+- Mantém cada item dentro da faixa de rank da região de origem, com apenas um objeto de rank S no arquivo.
+- Todas as peças são criações inéditas de forjas frias, mosteiros e cais de lanternas — sem lâminas famosas das obras.
+- Explica quem forjou ou preparou, por quais mãos passou, efeito prático, custo, limite e contramedida.
+- Detalha sinais concretos de falsificação que enganam viajantes apressados.
+- Indica quem ainda busca recuperar cada peça se ela reaparecer num porto.
+- Entrega descrição curta de duas frases por peça para a mesa, sem revelar rank.
+- Mantém coerência com as anulações oficiais: nenhuma lâmina ou lanterna aqui desliga afinidades alheias.
+- Textos de até 150 palavras feitos para a IA narradora, deixando números de combate para o código.
+
+## Katana de Têmpera Fria
+**Ficha:** Arma · Rank C · Ilha da Forja Silenciosa (North Blue)
+**Histórico:** Forjada por um mestre de têmpera em água de degelo e usada por um escolta de barcaça até aposentar o braço.
+**Uso/Custo/Limite/Contra:** Segura fio limpo em névoa salgada e conduz leve pressão espiritual sem aquecer a mão; fica frágil em pancada lateral contra martelo pesado; exige óleo seco toda semana; contramedida é quebrar o ritmo com escudo grosso.
+**Falsificação:** Cópias têm linha de têmpera pintada a ácido que some após duas passadas na pedra.
+**Quem procura:** A forja principal da Ilha da Forja Silenciosa, que registra o selo do punho.
+**Descrição:** "Uma espada curva de aço pálido e fosco, fria mesmo sob o sol do meio-dia. O punho trançado em algodão índigo já mostra o desenho dos dedos de quem a usou."
+
+## Bastão de Bronze de Campanário
+**Ficha:** Arma · Rank A · Fortaleza das Mil Pétalas (Novo Mundo)
+**Histórico:** Feito com o eixo de um sino de guarda partido e entregue a vigias de canal que enfrentavam almas famintas.
+**Uso/Custo/Limite/Contra:** Repele investidas espirituais com choque seco e vibra alto ao aparar aço; pesa demais para golpes rápidos seguidos; denuncia a posição pelo eco metálico; contramedida é recuar e atacar à distância.
+**Falsificação:** Imitações de ferro banhado a cobre não ressoam no golpe e descascam na borda.
+**Quem procura:** A guarnição das Mil Pétalas, que perdeu duas peças num naufrágio de suprimentos.
+**Descrição:** "Uma barra pesada de bronze escuro com ranhuras fundas no centro para firmeza das mãos. Ao encostar em qualquer metal, devolve um zumbido grave e demorado."
+
+## Pedra de Amolar de Água Turva
+**Ficha:** Ferramenta de ofício · Rank D · Ilha da Forja Silenciosa (North Blue)
+**Histórico:** Cortada no leito gelado da ilha e usada por aprendizes como Taro Yoshida antes de parar numa banca de cais.
+**Uso/Custo/Limite/Contra:** Devolve corte fino a facas e espadas sem comer aço bom; precisa ficar de molho antes do uso e gasta rápido em lâmina muito denteada; não serve para martelos; contramedida é água quente, que racha a pedra.
+**Falsificação:** Cópias usam arenito macio que esfarela na primeira passagem e risca o fio inteiro.
+**Quem procura:** Um ferreiro veterano da Forja Silenciosa que perdeu sua melhor pedra numa enchente.
+**Descrição:** "Um bloco retangular de pedra cinza-azulada, gasto no centro pelo vai e vem de centenas de lâminas. Molhado, solta uma lama fina e fria que limpa o aço."
+
+## Tesoura de Trançado de Punho
+**Ficha:** Ferramenta de ofício · Rank D · Ilha da Forja Silenciosa (North Blue)
+**Histórico:** Pertenceu à mestra de Chiyo Aoki e passou por três bancas de tecelãs de punho no norte.
+**Uso/Custo/Limite/Contra:** Corta tiras de algodão grosso, couro fino e corda encerada sem desfiar a ponta; perde fio rápido se usada em arame ou metal; exige limpeza após chuva; contramedida é ferrugem no parafuso central.
+**Falsificação:** Imitações têm cabo frouxo que belisca o dedo e mastiga o tecido em vez de cortar.
+**Quem procura:** Chiyo Aoki, que reconhece o pequeno fio vermelho enrolado no anel do cabo.
+**Descrição:** "Uma tesoura curta de aço escuro com argolas largas e um fio vermelho gasto no cabo. Fecha com estalo seco e corta pano grosso como se fosse papel."
+
+## Chá Amargo de Vigília
+**Ficha:** Remédio ou consumível · Rank B · Mosteiro da Geada de Verão (Grand Line)
+**Histórico:** Seco na varanda do mosteiro por cozinheiras como Hanae Kimura e vendido em pacotes dobrados de papel grosso.
+**Uso/Custo/Limite/Contra:** Espanta o sono no turno da madrugada e firma a respiração após choque espiritual; amarga a boca por horas e dá tremor se tomado demais; não fecha feridas; contramedida é umidade que mofa as folhas.
+**Falsificação:** Falsificações misturam casca comum moída, que escurece a água sem dar o cheiro fresco de folha.
+**Quem procura:** Os vigias do mosteiro, que encomendaram o lote da temporada fria.
+**Descrição:** "Um pacote quadrado de papel pardo cheio de folhas escuras bem enroladas. Um gole quente acorda os olhos pesados e deixa um amargor limpo na garganta."
+
+## Incenso de Pétala e Sal
+**Ficha:** Remédio ou consumível · Rank E · Ilha das Lanternas Molhadas (East Blue)
+**Histórico:** Enrolado por famílias de lanternas perto da oficina de Shinji Matsuda para acalmar tripulações em maré de névoa.
+**Uso/Custo/Limite/Contra:** Limpa cheiro de mofo da cabine e reduz mal-estar leve de pressão espiritual ambiente; fumaça visível à distância em noite clara; apaga com qualquer rajada de vento aberto; contramedida é água ou vento direto.
+**Falsificação:** Cópias usam serragem perfumada que arde os olhos e apaga antes da metade.
+**Quem procura:** Barqueiros funerários do Cais dos Afogados Brancos, que compram caixas inteiras.
+**Descrição:** "Varetas finas cor de cinza claro cheirando a flor seca e maré baixa. Queimam devagar com fumaça reta e deixam o ar da cabine mais leve."
+
+## Leme de Cedro com Saquinho de Vigília
+**Ficha:** Peça de navio · Rank A · Fortaleza das Mil Pétalas (Novo Mundo)
+**Histórico:** Trabalhado por carpinteiros do canal para os barcos de suprimento como o de Rina Mori, retirado de uma escuna aposentada.
+**Uso/Custo/Limite/Contra:** Responde firme em correntes pesadas e absorve parte do tremor de ondas de pressão no canal; exige lubrificação frequente no pino de bronze; pesado para timoneiros sem prática; contramedida é travar a dobradiça com ferro torto.
+**Falsificação:** Cópias usam madeira comum envernizada que estala na primeira guinada dura.
+**Quem procura:** A guilda de barqueiros das Mil Pétalas, dona da escuna original.
+**Descrição:** "Um leme maciço de cedro escuro com ferragens de bronze limpo e gancho para saquinho de sal. Mesmo em mar grosso, o timão devolve firmeza direta às mãos."
+
+## Lanterna de Bronze do Sino de Cinza
+**Ficha:** Relíquia · Rank S · Rocha do Sino de Cinza (Portal do Inferno)
+**Histórico:** Fundida junto ao primeiro campanário de GL-013 para guiar barcas de resgate na Fenda; sumiu quando um vigia abandonou o posto.
+**Uso/Custo/Limite/Contra:** Sua chama fria revela presenças espirituais escondidas na névoa e firma o ânimo de quem está perto; consome óleo caro rápido e atrai atenção de entidades maiores a grande distância; não fere nem anula poderes; contramedida é quebrar o vidro ou abafar o pavio.
+**Falsificação:** Imitações usam óleo comum com corante verde, que solta fumaça preta e apaga no vento.
+**Quem procura:** Masao Fujita e a guarnição do Portal do Inferno.
+**Descrição:** "Uma lanterna pesada de bronze gasto com vidro espesso e chama pálida quase sem calor. Na névoa fechada, a luz recorta vultos que o olho comum não alcança."
