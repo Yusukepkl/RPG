@@ -75,3 +75,237 @@
 **Falsificação:** Imitações são chapas de ferro pintadas que dobram fácil e não esfriam o ar ao redor de mana.
 **Quem procura:** A diretoria das Três Bibliotecas e caçadores de relíquias da Grand Line.
 **Descrição:** "Uma tira fina de metal negro e áspero com um cordão gasto na ponta. Quando encosta em tinta mágica, um estalo seco apaga o brilho na hora."
+
+## GRI-ITM-01 — Grimório de Capa Simples de Três Folhas
+`tipo: ferramenta · sistema: mana · rank: D · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_ITENS`
+**Tipo:** ferramenta
+**Sistema:** mana
+**Origem:** Vila de Hage
+**Quem usa:** Cavaleiros e moradores.
+**Feito por:** Torre das aldeias
+**Efeito:** Livro pessoal que registra feitiços conforme o dono cresce em treino.
+**Custo e limite:** Perder ou rasgar a capa impede feitiços complexos.
+**Falsificação:** Livros falsos não viram páginas sozinhos perto de mana.
+**Aparência:** Livro médio de capa de couro marrom gasta com três folhas simples gravadas no centro.
+**Fonte:** blackclover.fandom.com/wiki/Grimoire
+
+## GRI-ITM-02 — Espada Larga Sem Brilho
+`tipo: arma · sistema: mana · rank: SS · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_ITENS`
+**Tipo:** arma
+**Sistema:** mana
+**Origem:** Torre do Trevo Rachado
+**Quem usa:** Portadores raros como Asta.
+**Feito por:** Forja antiga esquecida
+**Efeito:** Lâmina pesada e áspera usada em Anti-Magia para cortar feitiços ativos de mana.
+**Custo e limite:** Não corta Haki, Chakra, Aura, Ki, Reiatsu nem maldições; pesa demais para mãos comuns.
+**Falsificação:** Cópia de ferro pintado pesa leve demais na guarda.
+**Aparência:** Espada grande larga de aço preto fosco, cabo enrolado em pano gasto e marca velha na guarda.
+**Fonte:** blackclover.fandom.com/wiki/Demon-Slayer_Sword
+
+## GRI-ITM-03 — Vassoura Leve de Pinho Encantado
+`tipo: ferramenta · sistema: mana · rank: C · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_ITENS`
+**Tipo:** ferramenta
+**Sistema:** mana
+**Origem:** Capital do Trevo Dourado
+**Quem usa:** Cavaleiros de campo.
+**Feito por:** Artesãos reais
+**Efeito:** Permite pequenos deslocamentos baixos sobre muros e rios para quem tem controle estável.
+**Custo e limite:** Instável em rajadas de alto-mar e não sustenta carga pesada.
+**Falsificação:** Vassoura comum não flutua nem ao receber mana forte.
+**Aparência:** Cabo comprido de madeira polida escura com feixe firme de cerdas claras presas por aro metálico.
+**Fonte:** blackclover.fandom.com/wiki/Magic_Broom
+
+## GRI-ITM-04 — Broche de Esquadrão em Latão
+`tipo: comum · sistema: mana · rank: D · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_ITENS`
+**Tipo:** comum
+**Sistema:** mana
+**Origem:** Capital do Trevo Dourado
+**Quem usa:** Oficiais e cavaleiros.
+**Feito por:** Ourives da capital
+**Efeito:** Identifica o bando e facilita passagem livre em portos aliados ao Trevo.
+**Custo e limite:** Não dá poder nenhum; usar sem licença gera prisão.
+**Falsificação:** Liga barata descasca rápido sob chuva salgada.
+**Aparência:** Pequeno broche circular de latão brilhante com brasão simples de esquadrão e agulha traseira.
+**Fonte:** adaptacao/reinos-de-grimorios
+
+## GRI-ITM-05 — Gema de Mana Bruta do Diamante
+`tipo: ferramenta · sistema: mana · rank: B · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_ITENS`
+**Tipo:** ferramenta
+**Sistema:** mana
+**Origem:** Fortaleza do Diamante
+**Quem usa:** Engenheiros e navegadores.
+**Feito por:** Minas profundas
+**Efeito:** Reserva energia leve para alimentar lanternas, barcos e pequenos selos.
+**Custo e limite:** Racha com choque térmico e aquece rápido demais.
+**Falsificação:** Vidro colorido comum não esquenta na palma fechada.
+**Aparência:** Cristal lapidado irregular azul-pálido brilhando levemente em sua base áspera de pedra escura.
+**Fonte:** adaptacao/reinos-de-grimorios
+
+## GRI-ITM-06 — Bolsa Impermeável de Livro
+`tipo: ferramenta · sistema: mana · rank: E · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_ITENS`
+**Tipo:** ferramenta
+**Sistema:** mana
+**Origem:** Ilha das Duas Torres
+**Quem usa:** Viajantes e escribas.
+**Feito por:** Seleiros locais
+**Efeito:** Protege grimórios e cartas da maresia, chuva e respingo de convés.
+**Custo e limite:** Costura gasta solta óleo se esquecer ao sol quente.
+**Falsificação:** Couro sem cera molha logo na primeira onda.
+**Aparência:** Bolsa lateral retangular de couro marrom encerado com fivela de bronze simples e alça grossa.
+**Fonte:** adaptacao/reinos-de-grimorios
+
+## GRI-ITM-07 — Bastão Curto de Cristal Verde
+`tipo: arma · sistema: mana · rank: C · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_ITENS`
+**Tipo:** arma
+**Sistema:** mana
+**Origem:** Átrio das Águas de Copas
+**Quem usa:** Aprendizes elementais.
+**Feito por:** Artesãos de Copas
+**Efeito:** Ajuda aprendizes a alinhar runas naturais com gasto mais leve.
+**Custo e limite:** Quebra fácil se usado como porrete direto.
+**Falsificação:** A cópia não vibra nem suavemente perto da água.
+**Aparência:** Cajado curto de madeira clara polida trazendo pequena pedra verde lisa presa em fios de cobre.
+**Fonte:** adaptacao/reinos-de-grimorios
+
+## GRI-ITM-08 — Tônico de Erva de Copas
+`tipo: consumivel · sistema: mana · rank: C · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_ITENS`
+**Tipo:** consumivel
+**Sistema:** mana
+**Origem:** Átrio das Águas de Copas
+**Quem usa:** Cavaleiros e viajantes.
+**Feito por:** Médicas florais
+**Efeito:** Recupera fôlego cansado e alivia dores depois de treino pesado de mana.
+**Custo e limite:** Excesso causa sono profundo por várias horas.
+**Falsificação:** Chá doce comum não deixa aroma fresco de hortelã e folha.
+**Aparência:** Frasco arredondado de vidro verde claro com rolha simples contendo líquido translúcido brilhante.
+**Fonte:** adaptacao/reinos-de-grimorios
+
+## GRI-ITM-09 — Sopa Enlatada de Batata de Hage
+`tipo: consumivel · sistema: mana · rank: E · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_ITENS`
+**Tipo:** consumivel
+**Sistema:** mana
+**Origem:** Vila de Hage
+**Quem usa:** Viajantes humildes.
+**Feito por:** Cozinheiras da vila
+**Efeito:** Alimento quente fácil de esquentar que segura a fome em travessia longa.
+**Custo e limite:** Sem tempero forte, enjoativa depois de semanas seguidas.
+**Falsificação:** Lata amassada com cheiro azedo revela estrago interno.
+**Aparência:** Pote pequeno de lata clara sem pintura cheio de caldo grosso amarelado com pedaços de batata.
+**Fonte:** adaptacao/reinos-de-grimorios
+
+## GRI-ITM-10 — Giz de Runa de Calcário
+`tipo: ferramenta · sistema: mana · rank: D · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_ITENS`
+**Tipo:** ferramenta
+**Sistema:** mana
+**Origem:** Baía do Forno Doce
+**Quem usa:** Zora e aprendizes.
+**Feito por:** Mercadores de Copas
+**Efeito:** Permite desenhar armadilhas simples em pisos secos de madeira ou pedra.
+**Custo e limite:** Dissolve na primeira chuva ou balde de água salgada.
+**Falsificação:** Giz de escola comum esfarela sem fixar brilho fino.
+**Aparência:** Conjunto pequeno de bastões grossos de giz branco embrulhados em pano escuro limpo.
+**Fonte:** adaptacao/reinos-de-grimorios
+
+## GRI-ITM-11 — Manto Curto de Lã Escura
+`tipo: comum · sistema: mana · rank: D · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_ITENS`
+**Tipo:** comum
+**Sistema:** mana
+**Origem:** Rochedo dos Touros Negros
+**Quem usa:** Tripulações e cavaleiros.
+**Feito por:** Costureiros locais
+**Efeito:** Aguenta chuva leve e vento de proa durante patrulhas noturnas.
+**Custo e limite:** Pouco útil contra frio extremo do norte.
+**Falsificação:** Pano fino desfia fácil nos primeiros nós.
+**Aparência:** Capa curta preta bem costurada com fecho dourado simples e barra marcada por uso.
+**Fonte:** adaptacao/reinos-de-grimorios
+
+## GRI-ITM-12 — Anel de Prata das Águias
+`tipo: reliquia · sistema: mana · rank: A · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_ITENS`
+**Tipo:** reliquia
+**Sistema:** mana
+**Origem:** Capital do Trevo Dourado
+**Quem usa:** Casa Silva e capitães.
+**Feito por:** Ourives nobres
+**Efeito:** Ajuda a manter foco firme em feitiços de precisão ou forma metálica.
+**Custo e limite:** Não aumenta a reserva total de quem usa.
+**Falsificação:** Anel de lata comum entorta sob leve pressão.
+**Aparência:** Anel delicado de prata clara com pequena águia estilizada gravada sem brilho exagerado.
+**Fonte:** adaptacao/reinos-de-grimorios
+
+## GRI-ITM-13 — Adaga de Obsidiana Fria
+`tipo: arma · sistema: mana · rank: B · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_ITENS`
+**Tipo:** arma
+**Sistema:** mana
+**Origem:** Cidadela de Espadas Geladas
+**Quem usa:** Rebeldes de Espadas.
+**Feito por:** Ferreiros do norte
+**Efeito:** Arma curta afiada que resiste bem ao frio severo sem trincar no impacto.
+**Custo e limite:** Perde equilíbrio se usada por mãos não treinadas.
+**Falsificação:** Aço escurecido comum lasca fácil na neve.
+**Aparência:** Adaga estreita de lâmina muito escura, cabo forrado de couro cinzento e bainha simples.
+**Fonte:** adaptacao/reinos-de-grimorios
+
+## GRI-ITM-14 — Frasco de Seiva da Floresta
+`tipo: consumivel · sistema: mana · rank: B · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_ITENS`
+**Tipo:** consumivel
+**Sistema:** mana
+**Origem:** Floresta das Bruxas
+**Quem usa:** Curandeiras e exploradores.
+**Feito por:** Bruxas herbalistas
+**Efeito:** Acalma queimaduras de mana e fecha arranhões fundos sem deixar cicatriz feia.
+**Custo e limite:** Causa tontura curta em quem não tem resistência.
+**Falsificação:** Óleo vegetal comum não brilha suave na sombra.
+**Aparência:** Garrafinha alta de vidro escuro com líquido âmbar grosso e etiqueta simples em barbante.
+**Fonte:** adaptacao/reinos-de-grimorios
+
+## GRI-ITM-15 — Leme Encantado de Carvalho Branco
+`tipo: peca_navio · sistema: mana · rank: A · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_ITENS`
+**Tipo:** peca_navio
+**Sistema:** mana
+**Origem:** Templo Submerso da Corrente
+**Quem usa:** Navios de esquadrão.
+**Feito por:** Carpinteiros de Copas
+**Efeito:** Responde leve mesmo em correntes instáveis da Zona de Mana Grande.
+**Custo e limite:** Caro de consertar longe das ilhas de torre.
+**Falsificação:** Madeira pintada comum incha em poucos dias.
+**Aparência:** Roda de leme polida em madeira clara com detalhes discretos de prata e cordas novas.
+**Fonte:** adaptacao/reinos-de-grimorios
+
+## GRI-ITM-16 — Vela Clara de Tecido Fino
+`tipo: peca_navio · sistema: mana · rank: B · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_ITENS`
+**Tipo:** peca_navio
+**Sistema:** mana
+**Origem:** Porto das Flores de Mana
+**Quem usa:** Escunas e barcos leves.
+**Feito por:** Tecelões de torre
+**Efeito:** Mantém forma cheia mesmo sob brisa fraca entre ilhas fechadas.
+**Custo e limite:** Rasga rápido em tempestade dura se não for recolhida.
+**Falsificação:** Lona barata absorve umidade e fica pesada.
+**Aparência:** Pano claro resistente dobrado com linhas finas azuladas tecidas nas bordas principais.
+**Fonte:** adaptacao/reinos-de-grimorios
+
+## GRI-ITM-17 — Diário Antigo das Quatro Casas
+`tipo: reliquia · sistema: mana · rank: A · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_ITENS`
+**Tipo:** reliquia
+**Sistema:** mana
+**Origem:** Escarpa das Três Bibliotecas
+**Quem usa:** Estudiosos e diplomatas.
+**Feito por:** Arquivistas
+**Efeito:** Registra genealogias e notas rúnicas valiosas para negociar em portos nobres.
+**Custo e limite:** Frágil diante de fogo ou água salgada.
+**Falsificação:** Cópias recentes têm papel liso demais sem marcas de dobra.
+**Aparência:** Volume grosso de capa azul-escura com cantos de bronze gastos e fita marcadora vermelha.
+**Fonte:** adaptacao/reinos-de-grimorios
+
+## GRI-ITM-18 — Fivela de Cinco Folhas Partida
+`tipo: artefato · sistema: mana · rank: S · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_ITENS`
+**Tipo:** artefato
+**Sistema:** mana
+**Origem:** Torre do Grimório de Cinco Folhas Negras
+**Quem usa:** Rastreadores e colecionadores.
+**Feito por:** Origem esquecida
+**Efeito:** Lembrança rara de antigos pactos que permite sentir proximidade de magia proibida.
+**Custo e limite:** Não concede poder próprio nem protege contra dano.
+**Falsificação:** Metal comum pintado não esfria perto de runas sombrias.
+**Aparência:** Pequena fivela antiga de ferro preto marcada por cinco riscos em forma de folha partida.
+**Fonte:** adaptacao/reinos-de-grimorios

@@ -147,3 +147,21 @@
 **Virada do quinto estágio:** Quem cumpre votos extremos carrega presença que assusta até espíritos antigos.
 **Sinal do dom:** Quebrar até promessa pequena deixa dor gelada na nuca de quem pisa esse caminho.
 **Fonte:** jujutsu-kaisen.fandom.com/wiki/Binding_Vow
+
+## GRI-EST-ordem-do-grimorio — Carreira de Cavaleiro da Torre
+`sistema: mana · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_ESTAGIOS`
+**Estágios:** Página Simples → Escolhido da Torre → Cavaleiro de Campo → Vice-Capitão → Capitão de Esquadrão
+**Virada do terceiro estágio:** Sair de uma escaramuça real sem abandonar nenhum civil pesa mais que nota de exame.
+**Virada do quarto estágio:** Falta aprender a combinar feitiço com aliados que têm afinidade oposta.
+**Virada do quinto estágio:** O posto máximo exige proteger um porto inteiro sob cerco sem depender da coroa.
+**Sinal do dom:** As folhas do livro viram sozinhas quando alguém desafia a mesa com injustiça.
+**Fonte:** blackclover.fandom.com/wiki/Magic_Knight
+
+## GRI-EST-trevo-de-cinco-folhas — Caminho da Folha Escura
+`sistema: mana · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_ESTAGIOS`
+**Estágios:** Capa Rasgada → Peso do Aço → Corte Sem Mana → União Silenciosa → Marca de Cinco Folhas
+**Virada do terceiro estágio:** Quem segue aqui descobre a força só depois de falhar e levantar mais uma vez sem magia.
+**Virada do quarto estágio:** Falta equilibrar teimosia e confiança no companheiro sem se partir por dentro.
+**Virada do quinto estágio:** O topo desafia até grandes magos negando o conforto de depender de reserva.
+**Sinal do dom:** Velas de mana piscam fracas perto de quem segura um livro sem brilho.
+**Fonte:** blackclover.fandom.com/wiki/Anti_Magic

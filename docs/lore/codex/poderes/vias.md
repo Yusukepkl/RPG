@@ -603,3 +603,45 @@
 **Limite:** Sem ferramenta amaldiçoada especial não consegue ferir diretamente o corpo intangível de maldições.
 **Quem usa:** Toji Fushiguro e Maki Zenin.
 **Fonte:** jujutsu-kaisen.fandom.com/wiki/Heavenly_Restriction
+
+## GRI-VIA-magia-de-criacao — Magia de Criação e Forma
+`sistema: mana · cultura: Reinos de Grimórios (Black Clover) · raridade: comum · coleção: GRIMORIOS_VIAS`
+**Resumo:** Molda a própria mana elemental em escudos, pontes, armaduras e animais auxiliares.
+**Limite:** Sem grimório à mão, a forma desmorona rápido sob impacto físico.
+**Quem usa:** Noelle Silva, Fuegoleon e Nozel.
+**Fonte:** blackclover.fandom.com/wiki/Creation_Magic
+
+## GRI-VIA-armadilhas-runicas-copas — Armadilhas Rúnicas e Mana Natural
+`sistema: mana · cultura: Reinos de Grimórios (Black Clover) · raridade: incomum · coleção: GRIMORIOS_VIAS`
+**Resumo:** Risca círculos simples no chão que usam mana do lugar para devolver ou conter feitiços.
+**Limite:** Pede tempo e terreno estável; vulnerável a chuva forte que apaga o giz.
+**Quem usa:** Zora Ideale e guardiões de Copas.
+**Fonte:** blackclover.fandom.com/wiki/Trap_Magic
+
+## GRI-VIA-esgrima-anti-magia — Esgrima de Anti-Magia
+`sistema: mana · cultura: Reinos de Grimórios (Black Clover) · raridade: lendaria · coleção: GRIMORIOS_VIAS`
+**Resumo:** Lâminas pesadas capazes de cortar e dissipar feitiços ativos de mana com força física direta.
+**Limite:** Não corta Haki, Chakra, Aura, Ki, Reiatsu nem maldições; cobra vigor brutal nos braços.
+**Quem usa:** Asta.
+**Fonte:** blackclover.fandom.com/wiki/Anti_Magic
+
+## GRI-VIA-magia-de-espaco — Magia de Passagem e Espaço
+`sistema: mana · cultura: Reinos de Grimórios (Black Clover) · raridade: rara · coleção: GRIMORIOS_VIAS`
+**Resumo:** Abre pequenos portais curtos para mover suprimentos, aliados ou esquivar de rajadas.
+**Limite:** Não atravessa barreiras seladas nem lugares ainda nunca vistos pelo conjurador.
+**Quem usa:** Finral Roulacase e Langris.
+**Fonte:** blackclover.fandom.com/wiki/Spatial_Magic
+
+## GRI-VIA-magia-de-cura-vegetal — Magia de Cura e Botânica
+`sistema: mana · cultura: Reinos de Grimórios (Black Clover) · raridade: incomum · coleção: GRIMORIOS_VIAS`
+**Resumo:** Usa flores e seiva invocadas para fechar feridas e acalmar febres em pleno campo.
+**Limite:** Não ressuscita mortos nem repara membros já perdidos.
+**Quem usa:** Mimosa Vermillion e médicas de Copas.
+**Fonte:** blackclover.fandom.com/wiki/Healing_Magic
+
+## GRI-VIA-uniao-de-espirito — União com Espírito Elemental
+`sistema: mana · cultura: Reinos de Grimórios (Black Clover) · raridade: lendaria · coleção: GRIMORIOS_VIAS`
+**Resumo:** Parceria rara com salamandra, ondina ou sílfide elevando alcance e pureza do feitiço.
+**Limite:** Se o vínculo enfraquecer ou faltar confiança mútua, o espírito recolhe na hora.
+**Quem usa:** Yuno, Fuegoleon e Loropechika.
+**Fonte:** blackclover.fandom.com/wiki/Elemental_Spirit

@@ -258,6 +258,7 @@
 **Troca:** Torres compram aço bem polido e faixas de punho; dojôs compram papel grosso, tinta firme e mapas náuticos.
 **Pelas costas:** "Espadachim trata a lâmina como gente e trata livro caro como peso de papel."
 **Cena de porto:** Na Escarpa das Três Bibliotecas, uma aprendiz de encadernação costura a capa de um manual de esgrima trazido do norte.
+**História do laço:** Mestres de espada respeitam a firmeza dos esquadrões, mas acham os nobres barulhentos demais.
 
 ## Reinos de Grimórios × Guildas de Caçadores
 **Tom:** comércio
@@ -265,6 +266,7 @@
 **Troca:** Torres pagam por escoltas e achados raros; guildas compram pergaminhos selados, lanternas e farinha do South Blue.
 **Pelas costas:** "Nobre de grimório paga caro para mostrar status e pechincha na gorjeta do barqueiro."
 **Cena de porto:** Na Torre do Truque e das Correntes, um representante de biblioteca disputa um atlas antigo contra um caçador de rosto coberto.
+**História do laço:** Mercados neutros aceitam pedras de mana em troca de mapas e escolta discreta.
 
 ## Reinos de Grimórios × Serras da Respiração
 **Tom:** comércio
@@ -272,6 +274,7 @@
 **Troca:** Torres compram carvão limpo, pêssego seco e sachês de glicínia; serras compram farinha, mel de forno e livros de botica.
 **Pelas costas:** "Pessoal das torres passa o dia discutindo título enquanto o sol já está sumindo no pico."
 **Cena de porto:** Na Baía do Forno Doce, uma barqueira de trigo carrega sacos de farinha na barcaça de minério vinda da Forja Salgada.
+**História do laço:** Trocas de ervas de Copas e pêssegos secos do sul reforçam a confiança nos cais.
 
 ## Reinos de Grimórios × Ilhas-Templo de Ki
 **Tom:** respeito
@@ -279,6 +282,7 @@
 **Troca:** Torres compram seda celeste e bálsamo de nuvem; templos compram livros de anatomia, mapas e pão doce de viagem.
 **Pelas costas:** "Mago de grimório lê dez livros para fazer um vento que um bom soco resolve de graça."
 **Cena de porto:** No Porto do Sino Dourado, uma pintora de bandeiras da Escarpa negocia tinta amarela para as faixas do próximo torneio.
+**História do laço:** Lutas amigáveis entre cavaleiros e discípulos de ki animam feiras de verão sem rancor.
 
 ## Reinos de Grimórios × Fortalezas do Ferro Negro
 **Tom:** rixa
@@ -286,6 +290,7 @@
 **Troca:** Torres compram ferro de muralha e carne salgada; fortalezas compram mapas náuticos e farinha do South Blue.
 **Pelas costas:** "Nobre de torre nunca aguentou uma noite de inverno sem aquecer a cama com feitiço."
 **Cena de porto:** Na Fortaleza do Falcão de Gelo, um emissário das Duas Torres reclama da lama enquanto o seleiro cobra o dobro por uma correia.
+**História do laço:** Um cerco passado envolvendo mercenários contratados por nobres deixou desconfiança de ambos os lados.
 
 ## Reinos de Grimórios × Oficinas da Troca
 **Tom:** rixa
@@ -293,6 +298,7 @@
 **Troca:** Plebeus das torres compram próteses e compassos; oficinas compram papel grosso, couro e tinta fina de biblioteca.
 **Pelas costas:** "Mago jura que tudo vem do berço, mas corre na oficina quando o relógio da torre quebra."
 **Cena de porto:** No Porto das Próteses de Latão, um estudante sem grimório compra um compasso de precisão escondido de um fiscal nobre.
+**História do laço:** Engenheiros de latão e artesãos de cristal comparam cálculos em portos do oeste com curiosidade.
 
 ## Reinos de Grimórios × Atóis dos Despertos
 **Tom:** rixa
@@ -300,6 +306,7 @@
 **Troca:** Encadernadores livres mandam livros didáticos aos refúgios; atóis trocam frutas, peixe e rotas de fuga na Grand Line.
 **Pelas costas:** "Torre alta só sabe medir gente pelo selo na capa do livro."
 **Cena de porto:** Na Escarpa das Três Bibliotecas, um velho encadernador esconde livros infantis num saco de trigo destinado ao Refúgio de Raiz-Dura.
+**História do laço:** Famílias sem magia entendem bem o medo de quem nasce diferente e trocam abrigo discreto.
 
 ## Reinos de Grimórios × Portos de Detetives
 **Tom:** desconfiança
@@ -307,6 +314,7 @@
 **Troca:** Torres contratam seguros na Balança de Prata e compram capas de chuva; portos compram livros de lei e mapas.
 **Pelas costas:** "Nobre das Duas Torres assina decreto de manhã e janta no clube do cartel à noite."
 **Cena de porto:** No Porto de Cobre, uma arquivista de seguros confere uma apólice assinada por um barão mago procurando rasura na cera.
+**História do laço:** Investigações de fraude com pedras de mana criaram diálogo firme mas reservado.
 
 ## Dojôs da Lâmina Espiritual × Guildas de Caçadores
 **Tom:** respeito
@@ -530,3 +538,12 @@
 **Pelas costas:** "Sentinelas chegam depois do estrago, mas pelo menos nunca viram as costas na hora da bruma."
 **Cena de porto:** Num píer frio ao entardecer, uma priora entrega duas caixas de sal benzido a uma dupla de Sentinelas antes da saída.
 **História do laço:** A aliança começou quando uma neblina negra subiu ao West Blue e só recuou com cortina e lanterna juntas.
+
+## GRI-LAC-runeterra — Reinos de Grimórios × Runeterra
+`cultura: Reinos de Grimórios (Black Clover) · par: Runeterra · coleção: GRIMORIOS_LACOS`
+**Tom:** rixa
+**Motivo:** A nobreza maga das torres despreza a desconfiança de Demacia contra magia e disputa o comércio rúnico com Ixtal.
+**Troca:** Apesar do atrito aberto, estudiosos trocam tomos velhos e lentes de observação no mercado cinza.
+**Pelas costas:** "Guardas de pedra branca têm medo até de acender vela; vamos ver se seguram uma tempestade de verdade."
+**Cena de porto:** No cais de Porto de Prata, um fiscal demaciano abre um baú de livros enquanto um mensageiro de torre ergue o queixo irritado.
+**História do laço:** Um navio carregado de grimórios foi barrado em Demacia décadas atrás, acendendo o orgulho ferido dos esquadrões.

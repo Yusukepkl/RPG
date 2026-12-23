@@ -990,6 +990,10 @@ Códex: `ORG-004`
 **Marca visível:** A inclinação clara da torre clara sobre as pedras e as escoras de ferro ainda assustam quem atraca pela primeira vez.
 **Discordância:** Uns acham a torre perigosa demais para abrigar tropas; os treinadores riem e dizem que chão torto melhora o equilíbrio.
 **Ditado local:** "Torre torta, braço reto."
+**Subcultura:** Ordens dos Pactos e Anti-Magia
+**Clima:** Vento seco sobre pedra partida com nuvens escuras paradas no horizonte
+**Vizinhos e rotas:** Ponto afastado entre o West Blue e as rotas de fuga para o Novo Mundo
+**Rivalidades:** Fiscais reais tentam fechar o posto enquanto curiosos buscam lâminas negras
 
 ## atlas-cais-do-retorno-sem-nome-rochedo-da-descida-final — Cais do Retorno Sem Nome (Rochedo da Descida Final)
 `mar: Portal do Inferno · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -1284,6 +1288,10 @@ Códex: `ORG-004`
 **Marca visível:** O redemoinho lento de páginas chamuscadas ainda gira em torno do basalto negro dia e noite.
 **Discordância:** Alguns dizem que cada folha no ar pertence a um mago que perdeu a aposta; outros acham que são cópias queimadas de um único livro.
 **Ditado local:** "Não agarra página voando perto do basalto."
+**Subcultura:** Ordens dos Pactos e Anti-Magia
+**Clima:** Neblina densa cheirando a cinza antiga e chuva fina fria quase todo dia
+**Vizinhos e rotas:** Acesso vigiado no extremo próximo ao Portal e às rotas do Novo Mundo
+**Rivalidades:** Ordens religiosas e esquadrões disputam o controle das ruínas seladas
 
 ## atlas-nucleo-do-abismo-vermelho-o-campanario-submerso — Núcleo do Abismo Vermelho (O Campanário Submerso)
 `mar: Inferno · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -1395,3 +1403,30 @@ Códex: `MYS-001`, `EVT-006`
 **História:** Terreno isolado usado por usurpadores para testar votos extremos e antigos feiticeiros despertados.
 **Fonte:** jujutsu-kaisen.fandom.com/wiki/Culling_Game
 [mestre] **Segredo:** As regras de entrada escondem brechas escritas em contratos velhos que podem libertar civis presos sem precisar derramar sangue.
+
+## GRI-ZNP-zona-de-mana-grande — Zona de Mana Grande (Mar em Ebulição)
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · zona: Zona Perigosa · tier: SS · coleção: GRIMORIOS_ZONAS`
+**Autoridade:** Nenhuma autoridade fixa; apenas boias de aviso instaladas pelos cavaleiros.
+**Perigo ambiental:** Tempestades instáveis de fogo, água e vento puro mudam de lugar em minutos sem respeitar o clima.
+**Criaturas e eventos:** Criaturas envolvidas: javalis de mana alta e serpentes de cristal. Eventos: tempestade arcana, pane de bússola e resgate de navio à deriva.
+**História:** Região selvagem onde a mana natural nunca acalma, testando até capitães veteranos.
+**Fonte:** blackclover.fandom.com/wiki/Grand_Magic_Region
+[mestre] **Segredo:** No centro calmo do olho existe uma ruína antiga guardando vestígios de feitiços compostos perdidos.
+
+## GRI-ZNP-masmorra-flutuante-diamante — Masmorra Flutuante do Diamante
+`mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · zona: Zona Perigosa · tier: S · coleção: GRIMORIOS_ZONAS`
+**Autoridade:** Disputada entre patrulhas do Diamante e exploradores do Trevo.
+**Perigo ambiental:** Salões suspensos em pedra que mudam de altura, armadilhas rúnicas antigas e ar rarefeito nas torres altas.
+**Criaturas e eventos:** Criaturas envolvidas: gárgulas de torre e serpentes de cristal. Eventos: desabamento de ponte, disputa de tesouro e trava de saída.
+**História:** Antigo depósito erguido para guardar armas e pergaminhos antes das fronteiras modernas.
+**Fonte:** blackclover.fandom.com/wiki/Dungeon
+[mestre] **Segredo:** Uma câmara oculta abaixo da base contém anotações provando experimentos antigos em gemas.
+
+## GRI-ZNP-abismo-do-submundo-espadas — Abismo do Submundo das Espadas
+`mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · zona: Zona Perigosa · tier: SSS · coleção: GRIMORIOS_ZONAS`
+**Autoridade:** Cerco militar permanente tentando manter os portões selados.
+**Perigo ambiental:** Frio negro sufocante, névoa roxa cortando a luz e ruídos metálicos vindo de baixo da rocha partida.
+**Criaturas e eventos:** Criaturas envolvidas: cães sombrios duplos e ursos de neve corrompidos. Eventos: abertura parcial de selo, avanço da Tríade e evacuação civil.
+**História:** Fenda perigosa aberta durante rituais desesperados da Tríade no norte gelado.
+**Fonte:** blackclover.fandom.com/wiki/Underworld
+[mestre] **Segredo:** Selar a abertura por força bruta sem cortar a âncora ritual só desloca a rachadura para a costa vizinha.

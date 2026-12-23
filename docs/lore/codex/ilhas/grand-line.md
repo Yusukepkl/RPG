@@ -4024,3 +4024,53 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Clima e vizinhos:** Clima seco e frio à noite; afastada das rotas civis.
 **Rivalidades:** Inimizade antiga com desertores e com a Casa Gojo.
 **Fonte:** jujutsu-kaisen.fandom.com/wiki/Zenin_Clan
+
+## GRI-ILH-capital-do-trevo-dourado — Capital do Trevo Dourado
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · subcultura: Reino do Trevo e Torres Altas · tier: A–S · tipo: ilha · coleção: GRIMORIOS_ILHAS`
+**Autoridade:** Monarquia real, Parlamento e capitães de esquadrão
+**Economia:** Livros, pedras de mana, tecidos finos e contratos de escolta
+**Conflito atual:** Desigualdade entre o bairro alto e as docas comuns acende greves e conspirações.
+**História:** Muralhas brancas concêntricas subindo até castelos com torres altas e estandartes coloridos.
+**Clima e vizinhos:** Clima temperado claro com brisa suave de primavera quase o ano todo.
+**Rivalidades:** Rivalidade política constante entre casas nobres e resistência contra reformas populares.
+**Fonte:** blackclover.fandom.com/wiki/Royal_Capital
+
+## GRI-ILH-vila-de-hage-campo — Vila de Hage (Campos de Batata)
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · subcultura: Aldeias de Campo e Sem Magia · tier: C–B · tipo: ilha · coleção: GRIMORIOS_ILHAS`
+**Autoridade:** Padre local e assembleia de lavradores
+**Economia:** Batatas, lã grossa, leite fresco e madeira comum
+**Conflito atual:** Jovens partem buscando respeito nas torres enquanto impostos apertam os velhos.
+**História:** Igreja simples de pedra clara cercada por campos verdes e o crânio antigo na colina seca.
+**Clima e vizinhos:** Manhãs frescas de sol claro e chuvas suaves no inverno.
+**Rivalidades:** Orgulho humilde contra a arrogância de fiscais enviados pela capital.
+**Fonte:** blackclover.fandom.com/wiki/Hage
+
+## GRI-ILH-atrio-das-aguas-copas — Átrio das Águas de Copas
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · subcultura: Arquipélago das Águas de Copas · tier: A–S · tipo: ilha · coleção: GRIMORIOS_ILHAS`
+**Autoridade:** Rainha e cinco guardiões elementais
+**Economia:** Ervas medicinais, peixe fresco, pergaminhos rúnicos e mel
+**Conflito atual:** Precisa vigiar suas fronteiras contra incursões frias sem abandonar a calma local.
+**História:** Ilhotas verdes cortadas por cachoeiras límpidas e arcos de pedra cobertos de flores.
+**Clima e vizinhos:** Clima quente úmido com chuvas mansas que renovam as nascentes.
+**Rivalidades:** Tensão direta contra a Tríade de Espadas e desconfiança de navios armados.
+**Fonte:** blackclover.fandom.com/wiki/Heart_Kingdom
+
+## GRI-ILH-templo-submerso-corrente — Templo Submerso da Corrente
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · subcultura: Arquipélago das Águas de Copas · tier: S · tipo: ilha · coleção: GRIMORIOS_ILHAS`
+**Autoridade:** Sacerdote do mar e guardiões do fundo
+**Economia:** Pérolas de mana, conchas resistentes e pesca funda
+**Conflito atual:** Correntes fortes testam barcos sem proteção enquanto invasores espreitam as relíquias.
+**História:** Cúpula antiga sob o mar onde peixes brilham perto de pilares de pedra esculpidos.
+**Clima e vizinhos:** Água morna e turbulenta ao redor da barreira externa; calmaria lá dentro.
+**Rivalidades:** Cautela firme com forasteiros que ignoram os ritos do templo.
+**Fonte:** blackclover.fandom.com/wiki/Underwater_Temple
+
+## GRI-ILH-rochedo-dos-touros — Rochedo dos Touros Negros
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · subcultura: Reino do Trevo e Torres Altas · tier: A · tipo: ilha · coleção: GRIMORIOS_ILHAS`
+**Autoridade:** Capitão desleixado e tripulação barulhenta
+**Economia:** Quase nenhuma comercial; oficinas tortas e horta improvisada
+**Conflito atual:** Casa que muda de forma e vive sendo consertada depois de cada jantar caótico.
+**História:** Casarão estranho de madeira escura empoleirado num morro verde com chaminés tortas.
+**Clima e vizinhos:** Brisa fresca entre árvores altas; vizinho distante da capital.
+**Rivalidades:** Desprezado por esquadrões nobres, mas respeitado por quem já foi salvo por eles.
+**Fonte:** blackclover.fandom.com/wiki/Black_Bull_Hideout

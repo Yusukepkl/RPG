@@ -3159,6 +3159,10 @@ Códex: `CHAR-002`
 **Marca visível:** Os três fornos de tijolo gigante perto do trapiche ainda funcionam desde o tempo do bloqueio.
 **Discordância:** Alguns acham que a cooperativa segura preço justo; mercadores de fora reclamam que ninguém vende um saco sem o selo dela.
 **Ditado local:** "Onde o forno cheira longe, o silo nunca dorme sozinho."
+**Subcultura:** Arquipélago das Águas de Copas
+**Clima:** Sol ameno com brisa perfumada de pão doce e chuvas rápidas à tarde
+**Vizinhos e rotas:** Escala festiva entre o South Blue e as ilhas de torre da Grand Line
+**Rivalidades:** Padeiros locais disputam farinha nobre contra corretores da capital
 
 ## atlas-porto-da-coroa-quebrada — Porto da Coroa Quebrada
 `mar: South Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`

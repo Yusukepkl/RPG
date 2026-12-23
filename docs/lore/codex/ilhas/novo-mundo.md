@@ -3765,3 +3765,23 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 **Clima e vizinhos:** Chuva morna pesada e cheiro forte de ferro molhado.
 **Rivalidades:** Desconfiança total contra fardas dos conventos e oficiais da Marinha.
 **Fonte:** adaptacao/conventos-de-barreiras
+
+## GRI-ILH-cidadela-de-espadas-geladas — Cidadela de Espadas Geladas
+`mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · subcultura: Cidadela Gelada das Espadas · tier: SS–SSS · tipo: ilha · coleção: GRIMORIOS_ILHAS`
+**Autoridade:** Tríade usurpadora em disputa com a resistência
+**Economia:** Aço frio, peles grossas e pedras raras de neve
+**Conflito atual:** O inverno duro e os pactos sombrios esmagam as vilas em silêncio.
+**História:** Castelo pontiagudo de pedra negra cercado por pinheiros brancos e tempestade de neve.
+**Clima e vizinhos:** Frio severo com noites compridas e nevascas súbitas.
+**Rivalidades:** Guerra aberta contra o Trevo e Copas e medo interno da própria guarda.
+**Fonte:** blackclover.fandom.com/wiki/Spade_Kingdom
+
+## GRI-ILH-floresta-das-bruxas — Floresta das Bruxas (Círculo de Seiva)
+`mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · subcultura: Povo Elfo Antigo · tier: S · tipo: ilha · coleção: GRIMORIOS_ILHAS`
+**Autoridade:** Rainha das Bruxas e guardiãs da mata
+**Economia:** Poções raras, vassouras leves, sedas e cura
+**Conflito atual:** A rainha desconfia de qualquer homem ou nobre que cruza a neblina.
+**História:** Árvores imensas retorcidas formando arcos naturais acima de telhados pontudos discretos.
+**Clima e vizinhos:** Névoa verde úmida cheirando a erva amarga e folhas caídas.
+**Rivalidades:** Rivalidade silenciosa contra esquadrões do Trevo e do Diamante.
+**Fonte:** blackclover.fandom.com/wiki/Witches%27_Forest

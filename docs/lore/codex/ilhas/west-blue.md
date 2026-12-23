@@ -3277,6 +3277,10 @@ Códex: `LOC-011`, `MYS-003`, `ITEM-005`
 **Marca visível:** Os pilares quebrados da ponte antiga ainda aparecem no meio do canal principal na maré baixa.
 **Discordância:** Os nobres contam que as torres trouxeram ordem; os barqueiros juram que só trouxeram decreto e imposto.
 **Ditado local:** "Quem não tem grimório rema embaixo da ponte."
+**Subcultura:** Reino do Trevo e Torres Altas
+**Clima:** Brisa úmida e céu aberto entre duas torres altas de pedra clara
+**Vizinhos e rotas:** Ponto comercial no West Blue ligado à Escarpa das Três Bibliotecas
+**Rivalidades:** Tensão constante entre moradores sem magia e fiscais cobrando pedágio de torre
 
 ## atlas-ilha-da-ancora-partida — Ilha da Âncora Partida
 `mar: West Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3351,3 +3355,23 @@ Códex: `LOC-011`, `MYS-003`, `ITEM-005`
 **Clima e vizinhos:** Tempo úmido moderado e noites quietas sem trânsito de barcos.
 **Rivalidades:** Rivalidade histórica com as demais grandes casas do códex.
 **Fonte:** jujutsu-kaisen.fandom.com/wiki/Kamo_Clan
+
+## GRI-ILH-fortaleza-do-diamante — Fortaleza do Diamante (Minas de Cristal)
+`mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · subcultura: Fortalezas e Minas do Diamante · tier: B–A · tipo: ilha · coleção: GRIMORIOS_ILHAS`
+**Autoridade:** Generais brilhantes e engenheiros
+**Economia:** Gemas de mana, ferro refinado e ferramentas de mina
+**Conflito atual:** Exploração pesada das minas gera revoltas silenciosas e deserções.
+**História:** Muralhas angulares de pedra escura sobre barrancos cheios de trilhos e cristais brilhantes.
+**Clima e vizinhos:** Frio seco ventoso quase o ano inteiro com poeira mineral nas estradas.
+**Rivalidades:** Atrito recorrente com mercadores do Trevo e fuga de jovens soldados.
+**Fonte:** blackclover.fandom.com/wiki/Diamond_Kingdom
+
+## GRI-ILH-porto-das-flores-mana — Porto das Flores de Mana
+`mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · subcultura: Aldeias de Campo e Sem Magia · tier: C–B · tipo: ilha · coleção: GRIMORIOS_ILHAS`
+**Autoridade:** Guilda de floricultores e médicos
+**Economia:** Essências florais, livros usados e remédios naturais
+**Conflito atual:** Cobradores tentam elevar taxa sobre flores raras vendidas para boticas.
+**História:** Cais colorido cheio de caixas de flores claras, tendas simples e pontes de madeira.
+**Clima e vizinhos:** Sol ameno com vento doce vindo dos jardins altos.
+**Rivalidades:** Rixa comercial leve com leiloeiros da capital.
+**Fonte:** adaptacao/reinos-de-grimorios
