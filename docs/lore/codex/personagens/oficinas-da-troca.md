@@ -24,9 +24,8 @@
 - Blocos de até 150 palavras feitos para a IA narradora povoar oficinas e cais industriais com gente real.
 
 ## CAN-WINRY-ROCKBELL — Winry Rockbell
-`gênero: f · origem: Canônico · obra: Fullmetal Alchemist · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: civil · profissão: mecânica de próteses · estágio: 0 · região: South Blue · fonte: jogo`
+`obra: Fullmetal Alchemist · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: civil · estágio: 0 · região: South Blue · coleção: NPC_BANK`
 **Papel:** Faz membros mecânicos; bate com chave inglesa em quem os quebra.
-**Marcas:** civil; South Blue
 **Voz (lore nova):**
 Rank: — · Região: South Blue · Papel: Faz membros mecânicos; bate com chave inglesa em quem os quebra.
 **Jeito:** Frases rápidas e bravas; puxa parafusos, liga boa e cuidado.
@@ -35,11 +34,11 @@ Rank: — · Região: South Blue · Papel: Faz membros mecânicos; bate com chav
 **Trato:** Desconhecido: olha logo para peças e engrenagens. Aliado: cuida cobrando juízo. Inimigo: ameaça com ferramenta.
 - "Você mergulhou esse braço de aço na água salgada sem óleo? Senta aí antes que eu perca a paciência!"
 - "Prótese boa exige cuidado diário, capitão. Traz para a bancada que eu troco essa junta agora."
+<!-- dados: {"_col":"NPC_BANK","_ord":124,"id":"CAN-WINRY-ROCKBELL","name":"Winry Rockbell","aliases":[],"gender":"f","origin":"Canônico","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"mecânica de próteses","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","South Blue"]} -->
 
 ## CAN-MAES-HUGHES — Maes Hughes
-`gênero: m · origem: Canônico · obra: Fullmetal Alchemist · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Especialista/Detetive · subclasse: Detetive · estágio: 0 · rank: C · região: Grand Line · marcas: combatant · fonte: jogo`
+`obra: Fullmetal Alchemist · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Especialista/Detetive · estágio: 0 · rank: C · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Oficial investigador que fala da filha o tempo todo.
-**Marcas:** combatente; Grand Line; especialista; governo
 **Voz (lore nova):**
 Rank: C · Região: Grand Line · Papel: Oficial investigador que fala da filha o tempo todo.
 **Jeito:** Frases calorosas e tagarelas que viram agudas ao cheirar fraude; puxa fotos da família e relatórios.
@@ -48,11 +47,11 @@ Rank: C · Região: Grand Line · Papel: Oficial investigador que fala da filha 
 **Trato:** Desconhecido: simpático e observador. Aliado: amigo fiel. Inimigo: frio ao descobrir sujeira.
 - "Antes de olhar essa guia de carga, dá uma olhada no desenho que minha menina fez ontem! Não é um talento?"
 - "Essas contas do porto não fecham há três semanas. Melhor conversar fora do alcance desses guardas."
+<!-- dados: {"_col":"NPC_BANK","_ord":125,"id":"CAN-MAES-HUGHES","name":"Maes Hughes","aliases":[],"gender":"m","origin":"Canônico","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Detetive","crewClass":"Especialista/Detetive","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"C","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","especialista","governo"]} -->
 
 ## CAN-RIZA-HAWKEYE — Riza Hawkeye
-`gênero: f · origem: Canônico · obra: Fullmetal Alchemist · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Combatente/Atirador · subclasse: Atirador · estágio: 0 · rank: A · região: Grand Line · marcas: combatant · fonte: jogo`
+`obra: Fullmetal Alchemist · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Combatente/Atirador · estágio: 0 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Atiradora de elite; guarda o segredo do Mustang.
-**Marcas:** combatente; Grand Line; governo
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Atiradora de elite; guarda o segredo do Mustang.
 **Jeito:** Frases enxutas, calmas e exatas; ritmo de mira firme, puxando dever, disciplina e erro que não se repete.
@@ -61,13 +60,11 @@ Rank: A · Região: Grand Line · Papel: Atiradora de elite; guarda o segredo do
 **Trato:** Desconhecido: cortês e reservada. Aliado: cobre a retaguarda sem falhar. Inimigo: aviso curto antes do tiro.
 - "Se o coronel prometeu pressa, conte o dobro do tempo. Diga o fato direto que eu anoto."
 - "Abaixe essa arma devagar. Não costumo errar o primeiro disparo."
+<!-- dados: {"_col":"NPC_BANK","_ord":126,"id":"CAN-RIZA-HAWKEYE","name":"Riza Hawkeye","aliases":[],"gender":"f","origin":"Canônico","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Atirador","crewClass":"Combatente/Atirador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","governo"]} -->
 
 ## CAN-ALPHONSE-ELRIC — Alphonse Elric
-`gênero: m · origem: Canônico · obra: Fullmetal Alchemist · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Combatente/Lutador · subclasse: Lutador · afinidade: alquimia · estágio: 4 · rank: A · região: South Blue · marcas: combatant · fonte: jogo`
-**Corpo:** alma numa armadura
+`obra: Fullmetal Alchemist · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: A · região: South Blue · coleção: NPC_BANK`
 **Papel:** Alma presa numa armadura vazia: a exceção nascida do tabu.
-**bandException:** discreto
-**Marcas:** combatente; South Blue
 **Voz (lore nova):**
 Rank: A · Região: South Blue · Papel: Alma presa numa armadura vazia: a exceção nascida do tabu.
 **Jeito:** Frases gentis, calmas e ponderadas; ritmo educado, puxando livros, gatos de rua e paciência com o irmão.
@@ -76,12 +73,11 @@ Rank: A · Região: South Blue · Papel: Alma presa numa armadura vazia: a exce�
 **Trato:** Desconhecido: educado e conciliador. Aliado: escudo firme. Inimigo: luta sem crueldade.
 - "Desculpe o barulho do ferro, capitão. Meu irmão perde a calma rápido, mas não viemos arranjar briga."
 - "Não vou deixar você ferir ninguém aqui. Mesmo sem carne, ainda sei segurar um soco."
+<!-- dados: {"_col":"NPC_BANK","_ord":127,"id":"CAN-ALPHONSE-ELRIC","name":"Alphonse Elric","aliases":[],"gender":"m","origin":"Canônico","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"alma numa armadura","affinityId":"alquimia","akumaType":null,"stage":4,"rank":"A","regionBase":"South Blue","locId":null,"place":"","role":"§Papel","bandException":"discreto","sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","South Blue"]} -->
 
 ## CAN-EDWARD-ELRIC — Edward Elric
-`gênero: m · origem: Canônico · obra: Fullmetal Alchemist · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Inventor/Alquimista · subclasse: Alquimista · afinidade: alquimia · estágio: 4 · rank: A · região: South Blue · marcas: combatant · fonte: jogo`
+`obra: Fullmetal Alchemist · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Inventor/Alquimista · estágio: 4 · rank: A · região: South Blue · coleção: NPC_BANK`
 **Papel:** Alquimista jovem de braço mecânico que busca reparar um erro.
-**bandException:** discreto
-**Marcas:** combatente; South Blue; inventor
 **Voz (lore nova):**
 Rank: A · Região: South Blue · Papel: Alquimista jovem de braço mecânico que busca reparar um erro.
 **Jeito:** Frases rápidas, afiadas e teimosas; ritmo impaciente, puxando estudo, dívida moral e revolta com altura.
@@ -90,11 +86,11 @@ Rank: A · Região: South Blue · Papel: Alquimista jovem de braço mecânico qu
 **Trato:** Desconhecido: desconfiado de autoridade. Aliado: resolve problemas na ciência. Inimigo: ataca usando o chão.
 - "Quem você está chamando de garoto pequeno? Olha para o mapa que eu já achei o defeito da comporta!"
 - "Ninguém aqui precisa de milagre mentiroso. Se tem ferro e pedra no chão, eu refaço essa ponte agora."
+<!-- dados: {"_col":"NPC_BANK","_ord":128,"id":"CAN-EDWARD-ELRIC","name":"Edward Elric","aliases":[],"gender":"m","origin":"Canônico","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"inventor","subclass":"Alquimista","crewClass":"Inventor/Alquimista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"alquimia","akumaType":null,"stage":4,"rank":"A","regionBase":"South Blue","locId":null,"place":"","role":"§Papel","bandException":"discreto","sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","South Blue","inventor"]} -->
 
 ## CAN-ALEX-LOUIS-ARMSTRONG — Alex Louis Armstrong
-`gênero: m · origem: Canônico · obra: Fullmetal Alchemist · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Combatente/Brutamontes · subclasse: Brutamontes · afinidade: alquimia · estágio: 4 · rank: A · região: Grand Line · marcas: combatant · fonte: jogo`
+`obra: Fullmetal Alchemist · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Alquimista de punhos e músculos; chora com facilidade.
-**Marcas:** combatente; Grand Line; governo
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Alquimista de punhos e músculos; chora com facilidade.
 **Jeito:** Frases grandiosas, emocionadas e solenes; ritmo cheio de vigor, puxando ofício de família, esforço e compaixão.
@@ -103,12 +99,11 @@ Rank: A · Região: Grand Line · Papel: Alquimista de punhos e músculos; chora
 **Trato:** Desconhecido: aperto de mão que quase quebra ossos. Aliado: orgulho ruidoso. Inimigo: avança como muro.
 - "Que bela demonstração de coragem neste cais! Meus olhos até enchem de água ao ver tripulação unida assim!"
 - "Recue agora, malfeitor! Nenhuma casa deste porto cai diante dos meus punhos!"
+<!-- dados: {"_col":"NPC_BANK","_ord":129,"id":"CAN-ALEX-LOUIS-ARMSTRONG","name":"Alex Louis Armstrong","aliases":[],"gender":"m","origin":"Canônico","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"alquimia","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","governo"]} -->
 
 ## CAN-IZUMI-CURTIS — Izumi Curtis
-`gênero: f · origem: Canônico · obra: Fullmetal Alchemist · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Cozinheiro/Combatente · subclasse: Combatente · afinidade: alquimia · estágio: 4 · rank: S · região: South Blue · marcas: combatant · fonte: jogo`
+`obra: Fullmetal Alchemist · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Cozinheiro/Combatente · estágio: 4 · rank: S · região: South Blue · coleção: NPC_BANK`
 **Papel:** Dona de açougue e mestra severa dos irmãos Elric.
-**bandException:** aposentado
-**Marcas:** combatente; South Blue; cozinheiro
 **Voz (lore nova):**
 Rank: S · Região: South Blue · Papel: Dona de açougue e mestra severa dos irmãos Elric.
 **Jeito:** Frases duras de balcão; puxa comida, suor e realidade.
@@ -117,11 +112,11 @@ Rank: S · Região: South Blue · Papel: Dona de açougue e mestra severa dos ir
 **Trato:** Desconhecido: mede se tem vergonha na cara. Aliado: cobra duro mas protege. Inimigo: derruba num golpe seco.
 - "Eu sou só uma dona de açougue, capitão. Se veio comprar carne boa, paga direito; se veio arranjar confusão, sai."
 - "Acha que força resolve tudo? Passa uma semana numa ilha vazia sem ferramenta e depois conversa comigo."
+<!-- dados: {"_col":"NPC_BANK","_ord":130,"id":"CAN-IZUMI-CURTIS","name":"Izumi Curtis","aliases":[],"gender":"f","origin":"Canônico","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"cozinheiro","subclass":"Combatente","crewClass":"Cozinheiro/Combatente","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"alquimia","akumaType":null,"stage":4,"rank":"S","regionBase":"South Blue","locId":null,"place":"","role":"§Papel","bandException":"aposentado","sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","South Blue","cozinheiro"]} -->
 
 ## CAN-SCAR — Scar
-`gênero: m · origem: Canônico · obra: Fullmetal Alchemist · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Combatente/Lutador · subclasse: Lutador · afinidade: alquimia · estágio: 4 · rank: S · região: Grand Line · marcas: combatant · fonte: jogo`
+`obra: Fullmetal Alchemist · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Sobrevivente de um massacre que caça alquimistas.
-**Marcas:** combatente; Grand Line
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Sobrevivente de um massacre que caça alquimistas.
 **Jeito:** Frases graves, lentas e austeras; ritmo de sentença, puxando fé, perda e acerto de contas.
@@ -130,11 +125,11 @@ Rank: S · Região: Grand Line · Papel: Sobrevivente de um massacre que caça a
 **Trato:** Desconhecido: aviso seco para não interferir. Aliado: raro e calado. Inimigo: encara sem piscar.
 - "Meu assunto não é com marinheiros comuns. Afaste-se da porta se não usa patente do Estado."
 - "Quem constrói poder sobre cinzas alheias um dia paga a conta. Esteja pronto."
+<!-- dados: {"_col":"NPC_BANK","_ord":131,"id":"CAN-SCAR","name":"Scar","aliases":[],"gender":"m","origin":"Canônico","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"alquimia","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-ROY-MUSTANG — Roy Mustang
-`gênero: m · origem: Canônico · obra: Fullmetal Alchemist · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Capitão/Estrategista · subclasse: Estrategista · afinidade: alquimia · estágio: 4 · rank: S · região: Grand Line · marcas: combatant · fonte: jogo`
+`obra: Fullmetal Alchemist · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Capitão/Estrategista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Coronel de fogo com ambição de mudar o governo.
-**Marcas:** combatente; Grand Line; capitao; governo
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Coronel de fogo com ambição de mudar o governo.
 **Jeito:** Frases charmosas e preguiçosas que endurecem na hora séria; puxa política, chuva e peças no tabuleiro.
@@ -143,12 +138,11 @@ Rank: S · Região: Grand Line · Papel: Coronel de fogo com ambição de mudar 
 **Trato:** Desconhecido: negocia sorrindo. Aliado: exige confiança mútua. Inimigo: frio e implacável.
 - "Que dia seco e agradável para conversar, capitão. Conte-me o que viu no porto antes que o tempo vire."
 - "Não confunda preguiça com descuido. Um estalo meu e esse convés inteiro vira cinza."
+<!-- dados: {"_col":"NPC_BANK","_ord":132,"id":"CAN-ROY-MUSTANG","name":"Roy Mustang","aliases":[],"gender":"m","origin":"Canônico","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"alquimia","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","capitao","governo"]} -->
 
 ## CAN-GREED — Greed
-`gênero: m · origem: Canônico · obra: Fullmetal Alchemist · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: entidade · entidade: homúnculo · corpo: maldito · afinidade: alquimia · estágio: 4 · rank: S · região: Grand Line · marcas: combatant · fonte: jogo`
-**Corpo:** homúnculo
+`obra: Fullmetal Alchemist · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: entidade · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Homúnculo que quer tudo e cuida dos seus.
-**Marcas:** entidade; Grand Line
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Homúnculo que quer tudo e cuida dos seus.
 **Jeito:** Frases debochadas, francas e provocadoras; ritmo de bar, puxando dinheiro, posse e lealdade aos seus.
@@ -157,12 +151,10 @@ Rank: S · Região: Grand Line · Papel: Homúnculo que quer tudo e cuida dos se
 **Trato:** Desconhecido: oferece negócio vantajoso. Aliado: protege como tesouro. Inimigo: ri apanhando de pé.
 - "Dinheiro, navio, bebida e gente fiel: eu quero tudo mesmo, sem discurso bonito. O que você traz para a mesa?"
 - "Mexeu com alguém do meu bando? Agora a conversa não custa moedas, custa os dentes."
+<!-- dados: {"_col":"NPC_BANK","_ord":133,"id":"CAN-GREED","name":"Greed","aliases":[],"gender":"m","origin":"Canônico","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"entidade","combatant":true,"classId":null,"subclass":"","crewClass":"","profession":"","entity":"homúnculo","body":"maldito","bodyNote":"homúnculo","affinityId":"alquimia","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["entidade","Grand Line"]} -->
 
 ## CAN-KING-BRADLEY — King Bradley
-`gênero: m · origem: Canônico · obra: Fullmetal Alchemist · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Capitão/Duelista · subclasse: Duelista · corpo: maldito · estágio: 0 · rank: SS · região: Novo Mundo · marcas: combatant · fonte: jogo`
-**Corpo:** homúnculo
-**Papel:** Líder militar que prevê cada golpe.
-**Marcas:** combatente; Novo Mundo; capitao; governo
+`obra: Fullmetal Alchemist · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Capitão/Duelista · estágio: 0 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
 **Voz (lore nova):**
 Rank: SS · Região: Novo Mundo · Papel: Líder militar que prevê cada golpe.
 **Jeito:** Frases calmas, paternais e geladas; ritmo de general veterano, puxando ordem, inevitabilidade e aço.
@@ -171,11 +163,11 @@ Rank: SS · Região: Novo Mundo · Papel: Líder militar que prevê cada golpe.
 **Trato:** Desconhecido: cortesia que dá arrepio. Aliado: exige obediência. Inimigo: corta antes do primeiro passo.
 - "Não há motivo para pânico, capitão. A ordem do porto será restaurada antes do almoço."
 - "Você acha que me cercou? Olhe direito para a porta por onde entrou."
+<!-- dados: {"_col":"NPC_BANK","_ord":134,"id":"CAN-KING-BRADLEY","name":"King Bradley","aliases":[],"gender":"m","origin":"Canônico","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Duelista","crewClass":"Capitão/Duelista","profession":"","entity":null,"body":"maldito","bodyNote":"homúnculo","affinityId":null,"akumaType":null,"stage":0,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"Líder militar que prevê cada golpe.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","capitao","governo"]} -->
 
 ## CAN-VAN-HOHENHEIM — Van Hohenheim
-`gênero: m · origem: Canônico · obra: Fullmetal Alchemist · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Inventor/Alquimista · subclasse: Alquimista · afinidade: alquimia · estágio: 5 · rank: SSS · região: Novo Mundo · marcas: combatant · fonte: jogo`
+`obra: Fullmetal Alchemist · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Inventor/Alquimista · estágio: 5 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Andarilho imortal; guarda séculos de culpa.
-**Marcas:** combatente; Novo Mundo; inventor
 **Voz (lore nova):**
 Rank: SSS · Região: Novo Mundo · Papel: Andarilho imortal; guarda séculos de culpa.
 **Jeito:** Frases cansadas, gentis e sábias; ritmo lento de viajante antigo, puxando tempo, erros e redenção.
@@ -184,97 +176,22 @@ Rank: SSS · Região: Novo Mundo · Papel: Andarilho imortal; guarda séculos de
 **Trato:** Desconhecido: conselho calmo. Aliado: protege sem pedir crédito. Inimigo: serenidade triste e firme.
 - "Já vi muitos portos erguidos e apagados pelo mar. Não desperdice seus dias com rancor pequeno."
 - "Não preciso de círculo desenhado para encerrar isso. Afaste os civis e deixe o velho resolver."
+<!-- dados: {"_col":"NPC_BANK","_ord":135,"id":"CAN-VAN-HOHENHEIM","name":"Van Hohenheim","aliases":[],"gender":"m","origin":"Canônico","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"inventor","subclass":"Alquimista","crewClass":"Inventor/Alquimista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"alquimia","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","inventor"]} -->
 
 ## NPC-011 — Sílvia Rocha
-`gênero: f · origem: Original · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: civil · profissão: médica · estágio: 0 · região: South Blue · local: LOC-004 · fonte: jogo`
+`cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: civil · estágio: 0 · região: South Blue · local: LOC-004 · coleção: NPC_BANK`
 **Papel:** Médica da Forja Salgada; usa remédios de alquimistas, mas não transmuta.
-**Marcas:** civil; South Blue
-**Papel:** Médica da Forja Salgada
-**Onde está:** Enfrentando escassez sazonal de ervas limpas.
-**Personalidade:** Direta, empática, exausta mas inquebrável sob pressão.
-**Ambição:** Montar um banco de ervas frescas fora da fumaça da cratera.
-**Resumo público:** Direta, empática, exausta mas inquebrável sob pressão.
-**Nome completo:** Sílvia Regina Rocha
-**Idade:** 47 anos
-**Aparência:** Robusta, cabelos grisalhos em coque apertado, mãos firmes, jaleco manchado de ervas medicinais.
-**Vestimentas:** Jaleco de linho cinza sobre vestido escuro funcional e bolsa médica pesada.
-**Características marcantes:** Não faz discurso moral — primeiro costura o corte, depois pergunta quem você é.
-**Personalidade:** Direta, empática, exausta mas inquebrável sob pressão.
-**Temperamento:** Objetivo e firme; fica furiosa com negligência médica.
-**Valores:** Vida humana acima de bandeira, recompensa ou espécie/linhagem.
-**Crenças:** Ética médica neutra (ORG-009).
-**Medos:** Ficar sem antibióticos naturais durante uma epidemia respiratória em LOC-004.
-**Ambições:** Montar um banco de ervas frescas fora da fumaça da cratera.
-**Objetivos imediatos:** Conseguir uma entrega de ervas raras de LOC-008 (Refúgio de Raiz-Dura) sem comprometer o sigilo do refúgio.
-**Objetivos de longo prazo:** Treinar 12 jovens cirurgiões para espalhar clínicas neutras pelos Blues.
-**História pessoal:** Trabalhou em navios-hospital antes de se fixar em LOC-004 logo após outrora.
-**Passado familiar:** Filha de farmacêutica.
-**Relações:** Amiga de NPC-005 (Heitor) e elo médico confidencial com NPC-013 (Davi Cardoso).
-**Alianças:** Ordem da Cruz de Sal (ORG-009).
-**Rivalidades:** Mercadores que especulam sobre remédios em épocas de crise.
-**Contradições internas:** Defende neutralidade absoluta, mas odeia abertamente quem recusa tratamento aos operários.
-**Competências:** Cirurgia de campo, toxicologia, farmacologia de ervas e gestão de triagem.
-**Fraquezas:** Sobrecarga física constante e recusa em abandonar pacientes mesmo sob ataque.
-**Combate:** Nenhum (defesa com bisturi/sedativos apenas em último caso).
-**Equipamentos:** Maleta cirúrgica completa, frascos de anestésico e caderno de ervas.
-**Poderes:** Nenhum.
-**Reputação:** Quase intocável no South Blue — até piratas costumam respeitar sua bandeira médica.
-**Recursos:** Clínica simples em LOC-004 e estoque variável de remédios.
-**Influência:** Moral e humanitária muito alta.
-**Situação atual:** Enfrentando escassez sazonal de ervas limpas.
-**Possíveis desenvolvimentos:** Pode pedir ajuda discreta para buscar suprimentos ou cuidar de ferimentos permanentes graves na tripulação.
-[mestre] **secretNote:** Já tratou ferimentos biológicos incomuns de mutantes fugitivos sem registrar nome no prontuário.
-[mestre] **Segredos:** Já tratou ferimentos biológicos incomuns de mutantes fugitivos sem registrar nome no prontuário.
+<!-- dados: {"_col":"NPC_BANK","_ord":172,"id":"NPC-011","name":"Sílvia Rocha","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"médica","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":"LOC-004","place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","South Blue"]} -->
 
 ## CHAR-002 — Helena Mourão
-`gênero: f · origem: Original · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Inventor/Alquimista · subclasse: Alquimista · afinidade: alquimia · estágio: 3 · rank: B · região: South Blue · marcas: combatant · fonte: jogo`
+`cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Inventor/Alquimista · estágio: 3 · rank: B · região: South Blue · coleção: NPC_BANK`
 **Papel:** Inventora itinerante, mentora natural da Mina e da manopla.
-**Marcas:** combatente; South Blue; inventor
-**Papel:** Inventora Itinerante · Mentora do Elo da Manopla 1/1
-**Onde está:** Viajando entre portos secundários reunindo componentes sem usar o nome real.
-**Personalidade:** Brilhante, teimosa, idealista com limites práticos e horrorizada com armas de destruição indiscriminada.
-**Ambição:** Concluir com segurança seu projeto único da Manopla Arcana (ITEM-001 — 1/1, projeto futuro canônico).
-**Resumo público:** Brilhante, teimosa, idealista com limites práticos e horrorizada com armas de destruição indiscriminada.
-**harmonizationNote:** Decisão canônica confirmada: Helena Mourão (27a) atua como mentora técnica e autora do protótipo descartado em LOC-012. A tripulante canônica Mina Forja-Fina (19a, vaga #5 · Prodígio da Manopla) herda e concluirá a única Manopla Arcana (1/1) em arcos futuros.
-**linkedCrewCanon:** Mina Forja-Fina (19a)
-**Nome completo:** Helena Duarte Mourão
-**Idade:** 27 anos
-**Aparência:** Estatura média, olhos atentos sempre cheios de reflexo de lupa, manchas de graxa e tinta na bochecha.
-**Vestimentas:** Avental técnico cheio de compartimentos sobre calça reforçada e luvas isolantes de couro.
-**Características marcantes:** Desmonta fechaduras ou relógios alheios distraidamente enquanto conversa — depois remonta mais rápido do que antes.
-**Personalidade:** Brilhante, teimosa, idealista com limites práticos e horrorizada com armas de destruição indiscriminada.
-**Temperamento:** Energético quando fala de engenharia; gélido quando tentam roubar seu trabalho.
-**Valores:** Autoria, segurança de quem usa suas invenções e curiosidade disciplinada.
-**Crenças:** Ciência aplicada como ponte entre culturas.
-**Medos:** Que sua pesquisa de contenção energética vire arma de guerra nas mãos de um império ou Yonkou.
-**Ambições:** Preservar seus estudos em segurança e preparar uma sucessora confiável (Mina Forja-Fina, 19a) para concluir a única Manopla Arcana (ITEM-001, 1/1) sem entregá-la a impérios.
-**Objetivos imediatos:** Encontrar uma liga metálica estável (como o veio de LOC-004) e cristais de carga de LOC-009 sem chamar atenção militar.
-**Objetivos de longo prazo:** Entender como diferentes sistemas (chakra, energia amaldiçoada, magia) dissipam calor em condutores metálicos.
-**História pessoal:** Estudou em LOC-005 por 3 anos; saiu antes de concluir a tese quando percebeu que um patrocinador queria transformar sua pesquisa em artilharia.
-**Passado familiar:** Filha de relojoeiros do East Blue.
-**Relações:** Ex-aluna respeitada por NPC-007 (Beatriz Alencar); contato cauteloso com NPC-008 (Renji).
-**Alianças:** Independente (evita se vincular a facções).
-**Rivalidades:** Engenheiros mercenários que tentam copiar seus rascunhos.
-**Contradições internas:** Quer criar algo único que mude a história da engenharia, mas morre de medo das consequências políticas dessa criação.
-**Competências:** Mecânica fina, química de ligas, eletrônica/energia arcana básica e improviso de campo.
-**Fraquezas:** Pouquíssima resistência física; esquece de dormir e comer durante projetos críticos.
-**Combate:** Não combatente (usa pequenos dispositivos de distração/fumaça apenas para fugir).
-**Equipamentos:** Bolsa de ferramentas de precisão, lupa dupla e caderno de esquemas cifrado.
-**Poderes:** SYS-007 (Tecnologia Arcana — ainda em fase teórica/protótipo no Ano agora).
-**Reputação:** Quase anônima hoje; potencial de virar figura central em arcos avançados.
-**Recursos:** Oficinas temporárias alugadas e economias modestas.
-**Influência:** Potencial científico enorme, política quase nula no Dia 1.
-**Situação atual:** Viajando entre portos secundários reunindo componentes sem usar o nome real.
-**Possíveis desenvolvimentos:** Seu arco acompanha a criação futura e rigorosa da única Manopla Arcana (1/1), preservando integralmente a trava canônica de que ela não está pronta no início da campanha.
-**Harmonização canônica:** Decisão canônica confirmada: Helena Mourão (27a) atua como mentora técnica e autora do protótipo descartado em LOC-012. A tripulante canônica Mina Forja-Fina (19a, vaga #5 · Prodígio da Manopla) herda e concluirá a única Manopla Arcana (1/1) em arcos futuros.
-[mestre] **secretNote:** Deixou propositalmente um protótipo falho descartado em LOC-012 (Baía dos Cascos Mortos) há anos — ver MYS-008.
-[mestre] **Segredos:** Deixou propositalmente um protótipo falho descartado em LOC-012 (Baía dos Cascos Mortos) há anos — ver MYS-008.
+<!-- dados: {"_col":"NPC_BANK","_ord":177,"id":"CHAR-002","name":"Helena Mourão","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"inventor","subclass":"Alquimista","crewClass":"Inventor/Alquimista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"alquimia","akumaType":null,"stage":3,"rank":"B","regionBase":"South Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","South Blue","inventor"]} -->
 
 ## ORIG-KAIRO — Kairo da Forja Negra
-`gênero: m · origem: Original · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Carpinteiro Naval/Forjador · subclasse: Forjador · afinidade: alquimia · estágio: 3 · rank: B · região: South Blue · marcas: combatant · fonte: jogo`
-**Outros nomes:** Kairo da Forja Negra (original)
+`cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Carpinteiro Naval/Forjador · estágio: 3 · rank: B · região: South Blue · coleção: NPC_BANK`
 **Papel:** Artesão que forja aço escuro raro fora dos registros oficiais.
-**Marcas:** combatente; South Blue; carpinteiro
+<!-- dados: {"_col":"NPC_BANK","_ord":185,"id":"ORIG-KAIRO","name":"Kairo da Forja Negra","aliases":["Kairo da Forja Negra (original)"],"gender":"m","origin":"Original","universe":null,"culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"carpinteiro","subclass":"Forjador","crewClass":"Carpinteiro Naval/Forjador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"alquimia","akumaType":null,"stage":3,"rank":"B","regionBase":"South Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","South Blue","carpinteiro"]} -->
 
 ## pessoa-julio-braga — Júlio Braga
 `cultura: Oficinas da Troca (Fullmetal Alchemist) · fonte: lore nova (pessoa comum)`

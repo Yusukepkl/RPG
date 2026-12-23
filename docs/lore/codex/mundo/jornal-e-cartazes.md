@@ -16,7 +16,7 @@ isto ao jogo é a auditoria (PR 7) ou uma tarefa depois dela.
 > e as imagens `jornal-e-cartazes-desk.webp` e `jornal-e-cartazes-mobile.webp` na
 > mesma pasta.
 >
-> **Dados prontos para o motor:** [`jornal-e-cartazes.modelos.json`](jornal-e-cartazes.modelos.json)
+> **Dados prontos para o motor:** [`jornal-modelos.md`](jornal-modelos.md)
 > (os mesmos modelos deste documento, em formato que o código pode ler).
 
 ---
@@ -439,7 +439,7 @@ E para cada cartaz (id `BNT-###`, já previsto em 7.2 do documento dos arcos):
 ```
 
 Os modelos de manchete, região, viés e faixas de valor estão em
-[`jornal-e-cartazes.modelos.json`](jornal-e-cartazes.modelos.json).
+[`jornal-modelos.md`](jornal-modelos.md).
 
 ---
 

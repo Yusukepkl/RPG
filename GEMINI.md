@@ -33,14 +33,14 @@ Nos dois documentos que já existem, mude só a prosa. Não mude nomes, IDs (`LO
 `NPC-004`, `fac-mar`), ranks, números, tabelas, títulos nem a ordem das seções: o jogo
 já usa parte desses dados.
 
-Em toda entrada do códex (`## ID — Nome`), nunca mude o ID, o nome nem a linha de dados entre crases. `public/lore/codex/` é gerado a partir do códex: não edite.
+Em toda entrada do códex (`## ID — Nome`), nunca mude o ID, o nome, a linha entre crases nem o comentário `<!-- dados: ... -->`. Nas linhas `**Rótulo:** texto`, mude só o texto depois dos dois pontos, numa linha só: o jogo usa esse texto. `public/js/00-codex-dados.js` é gerado a partir do códex: não edite.
 
 **Todo o resto é do Claude e você não edita.** Isso inclui o resto de `public/`, `src/`,
 `scripts/`, `updates/`, `design/`, `production/`, `.claude/`, `package.json`,
 `PROGRESSO.md`, `CLAUDE.md`, este arquivo e estes textos do códex:
 
 - `arcos-*`: o Claude está transformando em jogo agora.
-- `jornal-e-cartazes.md` e `jornal-e-cartazes.modelos.json`: um teste compara o JSON com o código.
+- `jornal-e-cartazes.md` e `jornal-modelos.md`: os modelos do jornal que o jogo usa.
 - `doze-universos-e-tripulacao.md`, `personagens-das-obras.md` e `mapa-e-ilhas.md`: o código copia dados deles.
 - `narrador-tom-e-falas.md`: é o guia que o narrador do jogo segue.
 

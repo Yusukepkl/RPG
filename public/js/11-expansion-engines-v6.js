@@ -2887,10 +2887,10 @@
   }
 
   function fruitPoolByType(type) {
-    const src = type === 'Logia' ? (typeof _MYTHIC_LOGIA_65 !== 'undefined' ? _MYTHIC_LOGIA_65 : [])
-      : type === 'Zoan' ? (typeof _MYTHIC_ZOAN_70 !== 'undefined' ? _MYTHIC_ZOAN_70 : [])
-        : (typeof _MYTHIC_PARAMECIA_65 !== 'undefined' ? _MYTHIC_PARAMECIA_65 : []);
-    return src.map(([name, desc]) => ({ name, desc, type }));
+    // Frutas míticas do códex único (MYTHIC_FRUITS_200), sem a linha de custo que o catálogo acrescenta.
+    const tipo = type === 'Logia' ? 'Logia Mítica' : (type === 'Zoan' ? 'Zoan Mítica' : 'Paramecia Mítica');
+    const src = typeof MYTHIC_FRUITS_200 !== 'undefined' ? MYTHIC_FRUITS_200 : [];
+    return src.filter(f => f.type === tipo).map(f => ({ name: f.name, desc: String(f.desc || '').replace(/\s*Custo: [^]*$/, ''), type }));
   }
 
   /**

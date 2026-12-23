@@ -2083,6 +2083,7 @@ function renderDossie() {
               </div>
               ${c.lines.map(line => `<div class="text-[10px] text-slate-300 leading-snug">${esc(line)}</div>`).join('')}
               ${c.techniques.length ? `<div class="text-[10px] text-sky-200"><strong>Técnicas vistas:</strong> ${esc(c.techniques.join(', '))}</div>` : ''}
+              ${c.known && c.npc.bankId && window.UVP_CODEX_UNICO && window.UVP_CODEX_UNICO.loreDe(c.npc.bankId) ? `<details class="text-[10px] text-slate-300"><summary class="cursor-pointer text-amber-200">Do códex</summary>${String(window.UVP_CODEX_UNICO.loreDe(c.npc.bankId)).replace(/\*\*/g, '').split(/\n+/).filter(l => l.trim()).map(l => `<p class="mt-1 leading-snug">${esc(l.trim())}</p>`).join('')}</details>` : ''}
               ${(c.npc.historyLog || []).length ? `<div class="pt-1 border-t border-slate-800/80 space-y-0.5">${c.npc.historyLog.slice(0, 2).map(h => `<div class="text-[10px] text-slate-400"><span class="text-amber-200/90">[Dia ${h.day}]</span> ${esc(h.text)}</div>`).join('')}</div>` : ''}
             </div>
           `).join('')}

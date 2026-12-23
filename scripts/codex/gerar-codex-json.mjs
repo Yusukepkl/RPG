@@ -1,13 +1,17 @@
 #!/usr/bin/env node
-// Gera o arquivo que o jogo lê a partir do códex único (docs/lore/codex).
-// Uso (na raiz do repositório): node scripts/codex/gerar-codex-json.mjs [--check]
-// Saída: public/lore/codex/indice.json e public/lore/codex/<categoria>.json.
+// Gera os dados que o jogo lê a partir do códex único (docs/lore/codex).
+// Uso (na raiz do repositório): node scripts/codex/gerar-codex-json.mjs [--check]   (ou: npm run codex)
+// Saída: public/js/00-codex-dados.js, que define window.UVP_CODEX_DADOS antes dos módulos do jogo.
 // Com --check, só confere se a saída está em dia com docs/lore/codex (sai com 1 se não estiver).
-// Regras de leitura:
+//
+// Como o códex é lido:
 // - Cada "## " abre uma entrada. Na forma "## ID — Nome", o ID vem antes do travessão.
-// - A primeira linha entre crases (`chave: valor · chave: valor`) é a linha de dados.
-// - Linhas que começam com [mestre] ficam só para o mestre (o jogador nunca vê).
-// - Arquivos que começam com "_", README.md e a pasta guias/ são referência: ficam no códex, fora do arquivo do jogo.
+// - A linha entre crases logo abaixo é só para leitura.
+// - <!-- dados: {...} --> guarda o objeto do jogo; cada "§Rótulo" ali dentro é preenchido com a
+//   linha "**Rótulo:** texto" da mesma entrada. É assim que o jogo remonta cada coleção.
+// - Qualquer outra linha da entrada é lore livre (voz, história, acréscimos do Gemini).
+// - Linha que começa com [mestre] é só do mestre. Arquivos com "_" na frente, README.md e guias/
+//   são referência: ficam fora dos dados do jogo.
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -15,7 +19,7 @@ import { culturaSlug, slug, CULTURAS, MARES } from './comum.mjs';
 
 const ROOT = process.cwd();
 const SRC = path.join(ROOT, 'docs', 'lore', 'codex');
-const OUT = path.join(ROOT, 'public', 'lore', 'codex');
+const OUT = path.join(ROOT, 'public', 'js', '00-codex-dados.js');
 const SO_MESTRE = [/^mundo\/arcos-2-a-5/, /^misterios\/segredos/];
 const culturaNome = (s) => (CULTURAS.find(c => c[0] === s) || [])[2] || '';
 
@@ -26,20 +30,9 @@ function walk(dir) {
   });
 }
 
-function parseData(line) {
-  const out = {};
-  line.replace(/^`|`$/g, '').split(' · ').forEach(part => {
-    const i = part.indexOf(':');
-    if (i > 0) out[part.slice(0, i).trim()] = part.slice(i + 1).trim();
-  });
-  return out;
-}
-
-function contextFromPath(rel) {
-  const parts = rel.replace(/\.md$/, '').split('/');
-  let cultura = '';
-  let mar = '';
-  for (const p of parts) {
+function contextoDoCaminho(rel) {
+  let cultura = ''; let mar = '';
+  for (const p of rel.replace(/\.md$/, '').split('/')) {
     if (!cultura && CULTURAS.some(c => c[0] === p)) cultura = culturaNome(p);
     const m = MARES.find(x => slug(x) === p);
     if (m) mar = m;
@@ -47,90 +40,127 @@ function contextFromPath(rel) {
   return { cultura, mar };
 }
 
-export function buildCodex() {
-  const cats = {};
-  const ids = new Set();
+function preencher(v, prosa, faltou) {
+  if (typeof v === 'string' && v.startsWith('§')) {
+    const r = v.slice(1);
+    if (!prosa.has(r)) { faltou.push(r); return ''; }
+    return prosa.get(r);
+  }
+  if (Array.isArray(v)) return v.map(x => preencher(x, prosa, faltou));
+  if (v && typeof v === 'object') { const o = {}; for (const [k, x] of Object.entries(v)) o[k] = preencher(x, prosa, faltou); return o; }
+  return v;
+}
+function placeholders(v, set = new Set()) {
+  if (typeof v === 'string' && v.startsWith('§')) set.add(v.slice(1));
+  else if (Array.isArray(v)) v.forEach(x => placeholders(x, set));
+  else if (v && typeof v === 'object') Object.values(v).forEach(x => placeholders(x, set));
+  return set;
+}
+
+export function lerCodex() {
+  const colecoes = {};
+  const lore = {};
+  const loreMestre = {};
+  const textos = [];
+  const entradas = [];
   const referencias = [];
-  const files = walk(SRC).filter(f => f.endsWith('.md')).sort();
-  for (const full of files) {
+  const problemas = [];
+  const ids = new Set();
+  for (const full of walk(SRC).filter(f => f.endsWith('.md')).sort()) {
     const rel = path.relative(SRC, full).split(path.sep).join('/');
     const base = path.basename(rel);
     if (base === 'README.md' || base.startsWith('_') || rel.startsWith('guias/')) { referencias.push(rel); continue; }
     const cat = rel.includes('/') ? rel.split('/')[0] : 'geral';
-    const ctx = contextFromPath(rel);
-    const fileMestre = SO_MESTRE.some(re => re.test(rel));
+    const ctx = contextoDoCaminho(rel);
+    const arquivoMestre = SO_MESTRE.some(re => re.test(rel));
     const text = fs.readFileSync(full, 'utf8').replace(/\r/g, '');
     const parts = text.split(/^## /m);
     const head = parts.shift();
     const titulo = (head.match(/^#\s+(.+)$/m) || [])[1] || rel;
-    const blocks = [];
+    const blocos = [];
     const intro = head.replace(/^#\s+.+$/m, '').trim();
-    if (intro) blocks.push({ heading: `Notas — ${titulo}`, body: intro, nota: true });
-    for (const p of parts) {
-      const nl = p.indexOf('\n');
-      blocks.push({ heading: (nl < 0 ? p : p.slice(0, nl)).trim(), body: nl < 0 ? '' : p.slice(nl + 1).trim() });
-    }
-    const list = cats[cat] || (cats[cat] = []);
-    for (const b of blocks) {
+    if (intro) blocos.push({ heading: `Notas — ${titulo}`, body: intro, nota: true });
+    for (const p of parts) { const nl = p.indexOf('\n'); blocos.push({ heading: (nl < 0 ? p : p.slice(0, nl)).trim(), body: nl < 0 ? '' : p.slice(nl + 1) }); }
+    for (const b of blocos) {
       if (/^fontes\b/i.test(b.heading)) continue;
-      let id;
-      let nome = b.heading;
+      let id; let nome = b.heading;
       const m = b.heading.match(/^(\S+) — (.+)$/);
       if (m && /[-\d]/.test(m[1])) { id = m[1]; nome = m[2]; } else id = `${slug(rel.replace(/\.md$/, ''))}--${slug(b.heading)}`;
-      let uid = id; let n = 2;
-      while (ids.has(uid)) uid = `${id}~${n++}`;
-      ids.add(uid);
-      const lines = b.body.split('\n');
-      let dados = {};
-      if (lines[0] && /^`[^`]+`$/.test(lines[0].trim())) dados = parseData(lines.shift().trim());
-      const pub = []; const gm = [];
-      for (const l of lines) {
-        if (/^\[mestre\]\s*/.test(l)) gm.push(l.replace(/^\[mestre\]\s*/, ''));
-        else (fileMestre ? gm : pub).push(l);
+      if (ids.has(id)) { problemas.push(`ID repetido: ${id} (${rel})`); continue; }
+      ids.add(id);
+      let dados = null;
+      const resto = [];
+      for (const l of b.body.split('\n')) {
+        const dm = l.match(/^<!-- dados: (.*) -->$/);
+        if (dm) { try { dados = JSON.parse(dm[1]); } catch (e) { problemas.push(`dados inválidos em ${id}: ${e.message}`); } continue; }
+        resto.push(l);
       }
-      const cultura = dados.cultura ? (culturaNome(culturaSlug(dados.cultura)) || dados.cultura) : ctx.cultura;
-      const marDados = MARES.find(x => String(dados.mar || dados['região'] || '').startsWith(x)) || dados.mar || '';
-      const e = { id: uid, nome, cat, arq: rel, cultura, mar: marDados || ctx.mar, rank: dados.rank || dados.tier || dados.grau || '', dados, texto: pub.join('\n').trim() };
-      if (gm.length) e.mestre = gm.join('\n').trim();
-      if (b.nota) e.nota = true;
-      list.push(e);
+      const ph = dados ? placeholders(dados) : new Set();
+      const prosa = new Map();
+      const pub = []; const gm = [];
+      let primeira = true;
+      for (const l of resto) {
+        if (primeira && /^`[^`]+`$/.test(l.trim())) { primeira = false; continue; }
+        if (l.trim()) primeira = false;
+        const pm = l.match(/^(\[mestre\] )?\*\*(.+?):\*\* (.*)$/);
+        if (pm && ph.has(pm[2]) && !prosa.has(pm[2])) { prosa.set(pm[2], pm[3]); continue; }
+        if (/^\[mestre\]\s*/.test(l)) gm.push(l.replace(/^\[mestre\]\s*/, ''));
+        else (arquivoMestre ? gm : pub).push(l);
+      }
+      const textoLivre = pub.join('\n').trim();
+      const textoMestre = gm.join('\n').trim();
+      if (dados) {
+        const { _col: col, _ord: ord, ...esq } = dados;
+        const faltou = [];
+        let obj = preencher(esq, prosa, faltou);
+        if (faltou.length) problemas.push(`${id}: faltam as linhas ${faltou.map(f => '**' + f + ':**').join(', ')}`);
+        if (Object.keys(obj).length === 1 && '_v' in obj) obj = obj._v;
+        const lista = colecoes[col] || (colecoes[col] = []);
+        if (lista[ord] !== undefined) problemas.push(`${id}: posição ${ord} de ${col} repetida`);
+        lista[ord] = obj;
+        if (textoLivre) lore[id] = textoLivre;
+        if (textoMestre) loreMestre[id] = textoMestre;
+        const o = (obj && typeof obj === 'object') ? obj : {};
+        const cultura = o.culture ? (culturaNome(culturaSlug(o.culture)) || o.culture) : ctx.cultura;
+        const mar = MARES.find(x => String(o.sea || o.regionBase || o.region || '').startsWith(x)) || ctx.mar;
+        entradas.push([id, nome, cat, rel, cultura, mar, String(o.rank || o.tier || o.grade || o.baseRank || ''), col, ord]);
+      } else {
+        const e = { id, nome, cat, arq: rel, cultura: ctx.cultura, mar: ctx.mar, texto: textoLivre };
+        if (textoMestre) e.mestre = textoMestre;
+        if (b.nota) e.nota = true;
+        textos.push(e);
+      }
     }
   }
-  return { cats, referencias };
+  for (const [col, lista] of Object.entries(colecoes)) {
+    for (let i = 0; i < lista.length; i++) if (lista[i] === undefined) problemas.push(`${col}: falta a posição ${i}`);
+  }
+  return { colecoes, lore, loreMestre, textos, entradas, referencias, problemas };
+}
+
+export function gerar() {
+  const d = lerCodex();
+  if (d.problemas.length) { const err = new Error('Problemas no códex:\n- ' + d.problemas.slice(0, 40).join('\n- ')); err.problemas = d.problemas; throw err; }
+  const corpo = { colecoes: d.colecoes, lore: d.lore, loreMestre: d.loreMestre, textos: d.textos, entradas: d.entradas, referencias: d.referencias };
+  const json = JSON.stringify(corpo);
+  const hash = crypto.createHash('sha256').update(json).digest('hex').slice(0, 16);
+  const contagem = Object.fromEntries(Object.entries(d.colecoes).map(([k, v]) => [k, v.length]));
+  const js = '// Gerado por scripts/codex/gerar-codex-json.mjs a partir de docs/lore/codex. Não edite à mão: edite o códex e rode npm run codex.\n' +
+    `window.UVP_CODEX_DADOS = Object.freeze(Object.assign(${json}, { versao: 2, hash: '${hash}' }));\n`;
+  return { js, hash, contagem, total: d.entradas.length + d.textos.length };
 }
 
 function main() {
-  const check = process.argv.includes('--check');
-  const { cats, referencias } = buildCodex();
-  const outFiles = {};
-  const indice = { versao: 1, fonte: 'docs/lore/codex', total: 0, categorias: {}, partes: [], referencias };
-  for (const [cat, list] of Object.entries(cats).sort()) {
-    const byArq = new Map();
-    for (const e of list) { if (!byArq.has(e.arq)) byArq.set(e.arq, []); byArq.get(e.arq).push(e); }
-    indice.categorias[cat] = { entradas: list.length, mestre: list.filter(e => e.mestre).length, partes: byArq.size };
-    for (const [arq, items] of byArq) {
-      const nome = slug(arq.replace(/\.md$/, '')) + '.json';
-      const json = JSON.stringify(items);
-      outFiles[nome] = json;
-      const culturas = [...new Set(items.map(e => e.cultura).filter(Boolean))];
-      const mares = [...new Set(items.map(e => e.mar).filter(Boolean))];
-      indice.partes.push({ arquivo: nome, cat, arq, entradas: items.length, bytes: Buffer.byteLength(json), cultura: culturas.length === 1 ? culturas[0] : '', mar: mares.length === 1 ? mares[0] : '' });
-    }
-    indice.total += list.length;
-  }
-  indice.hash = crypto.createHash('sha256').update(Object.values(outFiles).join('\n')).digest('hex').slice(0, 16);
-  outFiles['indice.json'] = JSON.stringify(indice, null, 2) + '\n';
-  if (check) {
-    const stale = Object.entries(outFiles).filter(([f, c]) => !fs.existsSync(path.join(OUT, f)) || fs.readFileSync(path.join(OUT, f), 'utf8') !== c).map(([f]) => f);
-    const extra = fs.existsSync(OUT) ? fs.readdirSync(OUT).filter(f => !outFiles[f]) : [];
-    if (stale.length || extra.length) { console.error('Códex fora de dia: rode node scripts/codex/gerar-codex-json.mjs', stale, extra); process.exit(1); }
-    console.log(`Códex em dia: ${indice.total} entradas, hash ${indice.hash}`);
+  let r;
+  try { r = gerar(); } catch (e) { console.error(e.message); process.exit(1); }
+  if (process.argv.includes('--check')) {
+    const atual = fs.existsSync(OUT) ? fs.readFileSync(OUT, 'utf8') : '';
+    if (atual !== r.js) { console.error('Códex fora de dia: rode npm run codex (node scripts/codex/gerar-codex-json.mjs)'); process.exit(1); }
+    console.log(`Códex em dia: ${r.total} entradas, hash ${r.hash}`);
     return;
   }
-  fs.rmSync(OUT, { recursive: true, force: true });
-  fs.mkdirSync(OUT, { recursive: true });
-  for (const [f, c] of Object.entries(outFiles)) fs.writeFileSync(path.join(OUT, f), c);
-  console.log(JSON.stringify(Object.fromEntries(Object.entries(indice.categorias).map(([k, v]) => [k, v.entradas])), null, 0), 'total', indice.total, 'referências', referencias.length);
+  fs.writeFileSync(OUT, r.js);
+  console.log(JSON.stringify({ total: r.total, hash: r.hash, bytes: Buffer.byteLength(r.js), colecoes: r.contagem }));
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) main();

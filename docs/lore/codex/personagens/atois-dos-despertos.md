@@ -24,9 +24,8 @@
 - Blocos de até 150 palavras feitos para a IA narradora povoar atóis e refúgios com rostos humanos.
 
 ## CAN-JUBILEU — Jubileu
-`gênero: f · origem: Canônico · obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Lutador · subclasse: Lutador · afinidade: fator_mutante · estágio: 1 · rank: D · região: East Blue · marcas: combatant · fonte: jogo`
+`obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Lutador · estágio: 1 · rank: D · região: East Blue · coleção: NPC_BANK`
 **Papel:** Garota de rua que solta faíscas coloridas.
-**Marcas:** combatente; East Blue
 **Voz (lore nova):**
 Rank: D · Região: East Blue · Papel: Garota de rua que solta faíscas coloridas.
 **Jeito:** Frases rápidas, soltas e cheias de gíria de rua; ritmo agitado, puxando novidades, comida e liberdade.
@@ -35,11 +34,10 @@ Rank: D · Região: East Blue · Papel: Garota de rua que solta faíscas colorid
 **Trato:** Desconhecido: desconfiada e falante. Aliado: anima o grupo. Inimigo: cega com clarão e corre.
 - "Ei, relaxa, é só faísca de mão e não vai botar fogo no seu barquinho. Tem fruta fresca aí?"
 - "Se vier com papo de captura, vai sair daqui enxergando estrelinha até amanhã!"
+<!-- dados: {"_col":"NPC_BANK","_ord":136,"id":"CAN-JUBILEU","name":"Jubileu","aliases":[],"gender":"f","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":1,"rank":"D","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","East Blue"]} -->
 
 ## CAN-KITTY-PRYDE — Kitty Pryde
-`gênero: f · origem: Canônico · obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Vigia/Infiltrador · subclasse: Infiltrador · afinidade: fator_mutante · estágio: 3 · rank: B · região: Grand Line · marcas: combatant · fonte: jogo`
-**Papel:** Atravessa paredes e cascos de navio.
-**Marcas:** combatente; Grand Line; vigia
+`obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
 **Voz (lore nova):**
 Rank: B · Região: Grand Line · Papel: Atravessa paredes e cascos de navio.
 **Jeito:** Frases espertas, diretas e calorosas; ritmo ligeiro, puxando rotas escondidas, livros e bom senso.
@@ -48,11 +46,11 @@ Rank: B · Região: Grand Line · Papel: Atravessa paredes e cascos de navio.
 **Trato:** Desconhecido: educada e atenta. Aliado: entra onde ninguém entra. Inimigo: desarma atravessando o golpe.
 - "Tranca de ferro só segura quem precisa abrir porta, capitão. Me mostra onde guardaram os papéis."
 - "Não tenta agarrar meu braço. Você só vai abraçar o ar e cair no chão."
+<!-- dados: {"_col":"NPC_BANK","_ord":137,"id":"CAN-KITTY-PRYDE","name":"Kitty Pryde","aliases":[],"gender":"f","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"Atravessa paredes e cascos de navio.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","vigia"]} -->
 
 ## CAN-HOMEM-DE-GELO-BOBBY-DRAKE — Homem de Gelo (Bobby Drake)
-`gênero: m · origem: Canônico · obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Duelista · subclasse: Duelista · afinidade: fator_mutante · estágio: 3 · rank: B · região: Grand Line · marcas: combatant · fonte: jogo`
+`obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Duelista · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Brincalhão que congela pontes sobre o mar.
-**Marcas:** combatente; Grand Line
 **Voz (lore nova):**
 Rank: B · Região: Grand Line · Papel: Brincalhão que congela pontes sobre o mar.
 **Jeito:** Frases soltas, bem-humoradas e provocadoras; ritmo leve, puxando piadas de frio e alívio de tensão.
@@ -61,11 +59,10 @@ Rank: B · Região: Grand Line · Papel: Brincalhão que congela pontes sobre o 
 **Trato:** Desconhecido: quebra o gelo rindo. Aliado: cobre a fuga com pontes. Inimigo: esfria o convés inteiro.
 - "Esquenta a cabeça não, capitão! Se o cais quebrou, eu faço uma ponte nova em cinco segundos."
 - "Calma aí, amigo, você está nervoso demais. Um banho gelado resolve essa pressa rapidinho."
+<!-- dados: {"_col":"NPC_BANK","_ord":138,"id":"CAN-HOMEM-DE-GELO-BOBBY-DRAKE","name":"Homem de Gelo (Bobby Drake)","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Duelista","crewClass":"Combatente/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-CICLOPE-SCOTT-SUMMERS — Ciclope (Scott Summers)
-`gênero: m · origem: Canônico · obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Capitão/Estrategista · subclasse: Estrategista · afinidade: fator_mutante · estágio: 4 · rank: A · região: Grand Line · marcas: combatant · fonte: jogo`
-**Papel:** Líder de campo; nunca tira o visor.
-**Marcas:** combatente; Grand Line; capitao
+`obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Capitão/Estrategista · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Líder de campo; nunca tira o visor.
 **Jeito:** Frases curtas, firmes e táticas; ritmo de comandante, puxando formação, plano e responsabilidade.
@@ -74,11 +71,11 @@ Rank: A · Região: Grand Line · Papel: Líder de campo; nunca tira o visor.
 **Trato:** Desconhecido: avalia disciplina. Aliado: coordena cada passo. Inimigo: aviso seco antes do disparo.
 - "Mantenham a linha no cais e cubram a saída norte. Improviso sem plano só custa feridos."
 - "Não me obrigue a abrir o visor neste porto, capitão. Recue sua tripulação agora."
+<!-- dados: {"_col":"NPC_BANK","_ord":139,"id":"CAN-CICLOPE-SCOTT-SUMMERS","name":"Ciclope (Scott Summers)","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"Líder de campo; nunca tira o visor.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","capitao"]} -->
 
 ## CAN-VAMPIRA-ROGUE — Vampira (Rogue)
-`gênero: f · origem: Canônico · obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Lutador · subclasse: Lutador · afinidade: fator_mutante · estágio: 4 · rank: A · região: Grand Line · marcas: combatant · fonte: jogo`
+`obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Absorve poder e memória pelo toque; vive de luvas.
-**Marcas:** combatente; Grand Line
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Absorve poder e memória pelo toque; vive de luvas.
 **Jeito:** Frases francas, calorosas e um pouco ásperas; ritmo arrastado de porto, puxando espaço pessoal e coragem.
@@ -87,11 +84,11 @@ Rank: A · Região: Grand Line · Papel: Absorve poder e memória pelo toque; vi
 **Trato:** Desconhecido: simpática mas mantém distância. Aliado: segura a linha de frente. Inimigo: aviso direto antes do soco.
 - "Fica a um passo de distância, querido, que eu não quero carregar suas lembranças de graça."
 - "Você bate forte, mas eu aguento bem mais. Quer testar ou prefere deixar a rua livre?"
+<!-- dados: {"_col":"NPC_BANK","_ord":140,"id":"CAN-VAMPIRA-ROGUE","name":"Vampira (Rogue)","aliases":[],"gender":"f","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-NOTURNO-KURT-WAGNER — Noturno (Kurt Wagner)
-`gênero: m · origem: Canônico · obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Vigia/Infiltrador · subclasse: Infiltrador · afinidade: fator_mutante · estágio: 4 · rank: A · região: Grand Line · marcas: combatant · fonte: jogo`
+`obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Acrobata azul de fé profunda; some num estalo.
-**Marcas:** combatente; Grand Line; vigia
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Acrobata azul de fé profunda; some num estalo.
 **Jeito:** Frases gentis, alegres e teatrais; ritmo ágil, puxando fé, esperança e humor leve apesar da aparência.
@@ -100,11 +97,10 @@ Rank: A · Região: Grand Line · Papel: Acrobata azul de fé profunda; some num
 **Trato:** Desconhecido: cortesia sincera. Aliado: tira amigos do perigo num estalo. Inimigo: desorienta sem matar.
 - "Não se assuste com o cheiro de enxofre, meu amigo — é só o meu jeito apressado de chegar!"
 - "Preferia um brinde honesto, mas se insistir em brigar, boa sorte tentando acertar onde eu estava."
+<!-- dados: {"_col":"NPC_BANK","_ord":141,"id":"CAN-NOTURNO-KURT-WAGNER","name":"Noturno (Kurt Wagner)","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","vigia"]} -->
 
 ## CAN-COLOSSUS — Colossus
-`gênero: m · origem: Canônico · obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Brutamontes · subclasse: Brutamontes · afinidade: fator_mutante · estágio: 4 · rank: A · região: Grand Line · marcas: combatant · fonte: jogo`
-**Papel:** Gigante gentil de pele metálica.
-**Marcas:** combatente; Grand Line
+`obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Gigante gentil de pele metálica.
 **Jeito:** Frases pausadas, educadas e calmas; ritmo grave e gentil, puxando família, pintura e proteção de fracos.
@@ -113,11 +109,10 @@ Rank: A · Região: Grand Line · Papel: Gigante gentil de pele metálica.
 **Trato:** Desconhecido: respeito tranquilo. Aliado: segura o teto se cair. Inimigo: firme como aço.
 - "Por favor, não empurre os civis no trapiche. Podemos resolver essa disputa sem quebrar nenhum osso."
 - "Não gosto de lutar, capitão, mas ninguém atravessa esta porta enquanto eu estiver de pé."
+<!-- dados: {"_col":"NPC_BANK","_ord":142,"id":"CAN-COLOSSUS","name":"Colossus","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"Gigante gentil de pele metálica.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-GAMBIT — Gambit
-`gênero: m · origem: Canônico · obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Atirador · subclasse: Atirador · afinidade: fator_mutante · estágio: 4 · rank: A · região: Grand Line · marcas: combatant · fonte: jogo`
-**Papel:** Ladrão de cartas carregadas de energia.
-**Marcas:** combatente; Grand Line
+`obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Atirador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Ladrão de cartas carregadas de energia.
 **Jeito:** Frases sedutoras, malandras e relaxadas; ritmo de mesa de jogo, puxando sorte, apostas e charme.
@@ -126,11 +121,11 @@ Rank: A · Região: Grand Line · Papel: Ladrão de cartas carregadas de energia
 **Trato:** Desconhecido: conversa mansa enquanto mede o bolso. Aliado: abre caminhos. Inimigo: explode a brecha sorrindo.
 - "Aposte direito, capitão: nesse porto a casa sempre vicia o baralho, menos quando eu dou as cartas."
 - "Calma com essa lâmina, amigo. Esta carta na minha mão já está quente demais para abraço."
+<!-- dados: {"_col":"NPC_BANK","_ord":143,"id":"CAN-GAMBIT","name":"Gambit","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Atirador","crewClass":"Combatente/Atirador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"Ladrão de cartas carregadas de energia.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-MISTICA — Mística
-`gênero: f · origem: Canônico · obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Vigia/Infiltrador · subclasse: Infiltrador · afinidade: fator_mutante · estágio: 4 · rank: A · região: Grand Line · marcas: combatant · fonte: jogo`
+`obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Muda de rosto; espiã de causas próprias.
-**Marcas:** combatente; Grand Line; vigia
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Muda de rosto; espiã de causas próprias.
 **Jeito:** Frases frias, sedutoras e pragmáticas; ritmo calculado, puxando máscaras, interesse e sobrevivência.
@@ -139,11 +134,10 @@ Rank: A · Região: Grand Line · Papel: Muda de rosto; espiã de causas própri
 **Trato:** Desconhecido: usa o rosto que convém. Aliado: parceria só enquanto serve. Inimigo: engana antes de golpear.
 - "Você acha mesmo que sabe com quem conversou hoje cedo no cais? Olhe mais de perto."
 - "Não venha falar de confiança comigo. Cada um sobrevive com a face que consegue segurar."
+<!-- dados: {"_col":"NPC_BANK","_ord":144,"id":"CAN-MISTICA","name":"Mística","aliases":[],"gender":"f","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","vigia"]} -->
 
 ## CAN-DENTES-DE-SABRE — Dentes de Sabre
-`gênero: m · origem: Canônico · obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Brutamontes · subclasse: Brutamontes · afinidade: fator_mutante · estágio: 4 · rank: A · região: Grand Line · marcas: combatant · fonte: jogo`
-**Papel:** Caçador selvagem, rival de Logan.
-**Marcas:** combatente; Grand Line
+`obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Caçador selvagem, rival de Logan.
 **Jeito:** Frases rudes, rosnadas e provocadoras; ritmo de fera farejando sangue, puxando caça e fraqueza.
@@ -152,11 +146,11 @@ Rank: A · Região: Grand Line · Papel: Caçador selvagem, rival de Logan.
 **Trato:** Desconhecido: fareja medo. Aliado: perigoso até para quem paga. Inimigo: parte para rasgar.
 - "O cheiro da sua tripulação é de gente que ainda não apanhou de verdade. Quem vai primeiro?"
 - "Corre, capitão! A graça da caçada estraga quando a presa cai rápido demais."
+<!-- dados: {"_col":"NPC_BANK","_ord":145,"id":"CAN-DENTES-DE-SABRE","name":"Dentes de Sabre","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"Caçador selvagem, rival de Logan.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-TEMPESTADE-ORORO — Tempestade (Ororo)
-`gênero: f · origem: Canônico · obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Navegador/Meteorologista · subclasse: Meteorologista · afinidade: fator_mutante · estágio: 4 · rank: S · região: Grand Line · marcas: combatant · fonte: jogo`
+`obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Navegador/Meteorologista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Comanda ventos e raios; respeitada por marinheiros.
-**Marcas:** combatente; Grand Line; navegador
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Comanda ventos e raios; respeitada por marinheiros.
 **Jeito:** Frases serenas, firmes e nobres; ritmo amplo de mar aberto, puxando clima, equilíbrio e dignidade.
@@ -165,11 +159,11 @@ Rank: S · Região: Grand Line · Papel: Comanda ventos e raios; respeitada por 
 **Trato:** Desconhecido: respeito calmo. Aliado: abre vento favorável. Inimigo: chama o trovão sem hesitar.
 - "O mar avisa antes de punir quem abusa dele. Ouça o vento e escolha bem seu próximo passo."
 - "Afaste seus canhões desses barcos de abrigo, ou a tempestade inteira desce sobre o seu mastro."
+<!-- dados: {"_col":"NPC_BANK","_ord":146,"id":"CAN-TEMPESTADE-ORORO","name":"Tempestade (Ororo)","aliases":[],"gender":"f","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"navegador","subclass":"Meteorologista","crewClass":"Navegador/Meteorologista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","navegador"]} -->
 
 ## CAN-LOGAN-WOLVERINE — Logan (Wolverine)
-`gênero: m · origem: Canônico · obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Vigia/Caçador · subclasse: Caçador · afinidade: fator_mutante · estágio: 4 · rank: S · região: Grand Line · marcas: combatant · fonte: jogo`
+`obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Vigia/Caçador · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Sobrevivente velho de garras e memória quebrada.
-**Marcas:** combatente; Grand Line; vigia
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Sobrevivente velho de garras e memória quebrada.
 **Jeito:** Frases curtíssimas, grossas e cansadas; ritmo seco, puxando bebida, silêncio e falta de paciência.
@@ -178,11 +172,11 @@ Rank: S · Região: Grand Line · Papel: Sobrevivente velho de garras e memória
 **Trato:** Desconhecido: manda cair fora. Aliado: protege resmungando. Inimigo: avança direto sem aviso longo.
 - "Você está tampando minha luz e cheirando a problema. Anda logo com o que quer."
 - "Avisa seus rapazes para guardarem essas armas antes que eu faça serviço sujo na taberna."
+<!-- dados: {"_col":"NPC_BANK","_ord":147,"id":"CAN-LOGAN-WOLVERINE","name":"Logan (Wolverine)","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Caçador","crewClass":"Vigia/Caçador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","vigia"]} -->
 
 ## CAN-JEAN-GREY — Jean Grey
-`gênero: f · origem: Canônico · obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Médico/Curandeiro Arcano · subclasse: Curandeiro Arcano · afinidade: fator_mutante · estágio: 5 · rank: SS · região: Novo Mundo · marcas: combatant · fonte: jogo`
+`obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Médico/Curandeiro Arcano · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Telepata poderosa que guarda uma força que assusta.
-**Marcas:** combatente; Novo Mundo; medico
 **Voz (lore nova):**
 Rank: SS · Região: Novo Mundo · Papel: Telepata poderosa que guarda uma força que assusta.
 **Jeito:** Frases suaves, empáticas e atentas; ritmo cuidadoso, puxando mente, dor escondida e autocontrole.
@@ -191,11 +185,11 @@ Rank: SS · Região: Novo Mundo · Papel: Telepata poderosa que guarda uma forç
 **Trato:** Desconhecido: gentil mas percebe mentira. Aliado: acalma e cura a mente. Inimigo: firmeza que gela o ar.
 - "Não precisa mentir sobre o que aconteceu naquela ilha, capitão. O medo de vocês está alto demais."
 - "Recue enquanto ainda estou pedindo com calma. Você não quer acordar o que eu seguro aqui dentro."
+<!-- dados: {"_col":"NPC_BANK","_ord":148,"id":"CAN-JEAN-GREY","name":"Jean Grey","aliases":[],"gender":"f","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"medico","subclass":"Curandeiro Arcano","crewClass":"Médico/Curandeiro Arcano","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","medico"]} -->
 
 ## CAN-CHARLES-XAVIER — Charles Xavier
-`gênero: m · origem: Canônico · obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Capitão/Diplomata · subclasse: Diplomata · afinidade: fator_mutante · estágio: 5 · rank: SS · região: Novo Mundo · marcas: combatant · fonte: jogo`
+`obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Capitão/Diplomata · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Fundou um refúgio para jovens despertos.
-**Marcas:** combatente; Novo Mundo; capitao
 **Voz (lore nova):**
 Rank: SS · Região: Novo Mundo · Papel: Fundou um refúgio para jovens despertos.
 **Jeito:** Frases cultas, calmas e persuasivas; ritmo de professor paciente, puxando diálogo, futuro e convivência.
@@ -204,11 +198,11 @@ Rank: SS · Região: Novo Mundo · Papel: Fundou um refúgio para jovens despert
 **Trato:** Desconhecido: acolhe e escuta. Aliado: conselho sereno. Inimigo: tenta convencer antes de travar.
 - "O medo costuma nascer do que não entendemos, capitão. Sente-se um pouco e conheça quem vive aqui."
 - "Não desejo ferir sua tripulação, mas também não permitirei que levem uma criança desta ilha."
+<!-- dados: {"_col":"NPC_BANK","_ord":149,"id":"CAN-CHARLES-XAVIER","name":"Charles Xavier","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Diplomata","crewClass":"Capitão/Diplomata","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","capitao"]} -->
 
 ## CAN-MAGNETO — Magneto
-`gênero: m · origem: Canônico · obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Capitão/Estrategista · subclasse: Estrategista · afinidade: fator_mutante · estágio: 5 · rank: SSS · região: Novo Mundo · marcas: combatant · fonte: jogo`
+`obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Capitão/Estrategista · estágio: 5 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Domina o metal; quer os despertos acima de todos.
-**Marcas:** combatente; Novo Mundo; capitao
 **Voz (lore nova):**
 Rank: SSS · Região: Novo Mundo · Papel: Domina o metal; quer os despertos acima de todos.
 **Jeito:** Frases graves, eloquentes e inflexíveis; ritmo solene, puxando história, poder e proteção dos seus.
@@ -217,47 +211,12 @@ Rank: SSS · Região: Novo Mundo · Papel: Domina o metal; quer os despertos aci
 **Trato:** Desconhecido: testa de que lado está. Aliado: respeito rígido. Inimigo: esmaga o ferro ao redor.
 - "Você traz espadas de aço e canhões de ferro para conversar comigo? Que escolha ingênua."
 - "A história já mostrou o preço de abaixar a cabeça. Saia do nosso caminho ou fique preso às próprias âncoras."
+<!-- dados: {"_col":"NPC_BANK","_ord":150,"id":"CAN-MAGNETO","name":"Magneto","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","capitao"]} -->
 
 ## NPC-013 — Davi Cardoso
-`gênero: m · origem: Original · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Brutamontes · subclasse: Brutamontes · afinidade: fator_mutante · estágio: 3 · rank: B · região: Grand Line · local: LOC-008 · marcas: combatant · fonte: jogo`
+`cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 3 · rank: B · região: Grand Line · local: LOC-008 · coleção: NPC_BANK`
 **Papel:** Coordenador do Refúgio de Raiz-Dura; protege despertos de caçadores.
-**Marcas:** combatente; Grand Line
-**Papel:** Coordenador do Refúgio de Raiz-Dura
-**Onde está:** Monitorando boatos de um caçador especializado rondando o West Blue.
-**Personalidade:** Protetor, cauteloso, firme nas reuniões mas gentil com crianças e feridos.
-**Ambição:** Garantir que as crianças mutantes do refúgio cresçam sem medo de serem caçadas como troféus.
-**Resumo público:** Protetor, cauteloso, firme nas reuniões mas gentil com crianças e feridos.
-**Nome completo:** Davi Lucas Cardoso
-**Idade:** 37 anos
-**Aparência:** Altura mediana, ombros fortes, barba curta, olhos cor de âmbar claro.
-**Vestimentas:** Roupas verdes e marrons camufladas em fibra leve, botas silenciosas.
-**Características marcantes:** Escuta o som das folhas antes de responder a qualquer abordagem na mata.
-**Personalidade:** Protetor, cauteloso, firme nas reuniões mas gentil com crianças e feridos.
-**Temperamento:** Paciente e desconfiado de forasteiros.
-**Valores:** Dignidade, anonimato seguro e liberdade para quem nasceu diferente.
-**Crenças:** Pacto do Sangue Mutável.
-**Medos:** Um traidor interno ou rastreador revelar LOC-008 a caçadores de recompensas.
-**Ambições:** Garantir que as crianças mutantes do refúgio cresçam sem medo de serem caçadas como troféus.
-**Objetivos imediatos:** Negociar uma remessa discreta de ferro e remédios sem deixar rastro de rota.
-**Objetivos de longo prazo:** Criar uma segunda rota de evacuação marítima de emergência.
-**História pessoal:** Fugiu de uma perseguição no West Blue aos 19 anos; encontrou LOC-008 por acidente em uma tempestade.
-**Passado familiar:** Perdeu contato com os pais para não colocá-los em perigo.
-**Relações:** Contato de confiança com NPC-011 (Dra. Sílvia).
-**Alianças:** Rede do Abrigo Verde (ORG-006).
-**Rivalidades:** Mercenários e colecionadores clandestinos do Novo Mundo.
-**Contradições internas:** Quer viver em paz, mas sabe que treinar jovens para lutar pode ser inevitável.
-**Competências:** Camuflagem em floresta, tática de emboscada não-letal, primeiros socorros e liderança comunitária.
-**Fraquezas:** Falta de recursos metálicos e aversão a expor aliados fora do refúgio.
-**Combate:** Lutador ágil de emboscada (Tier B).
-**Equipamentos:** Arco recurvo silencioso, apito imitador de coruja e faca de mato.
-**Poderes:** SYS-006 (Fator Mutante moderado: percepção acústica ampliada + resistência física leve; sem poder destrutivo exagerado).
-**Reputação:** Inexistente no mundo aberto (e ele quer que continue assim).
-**Recursos:** 45 voluntários e toda a rede de passarelas de LOC-008.
-**Influência:** Comunitária local.
-**Situação atual:** Monitorando boatos de um caçador especializado rondando o West Blue.
-**Possíveis desenvolvimentos:** Pode se tornar abrigo seguro temporário para fugitivos ou precisar evacuar toda a vila às pressas.
-[mestre] **secretNote:** Guarda o diário de logo depois daquele incêndio do cartógrafo que apagou LOC-008 dos mapas oficiais (MYS-004).
-[mestre] **Segredos:** Guarda o diário de logo depois daquele incêndio do cartógrafo que apagou LOC-008 dos mapas oficiais (MYS-004).
+<!-- dados: {"_col":"NPC_BANK","_ord":174,"id":"NPC-013","name":"Davi Cardoso","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":"LOC-008","place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## pessoa-clovis-chaves — Clóvis Chaves
 `cultura: Atóis dos Despertos (X-Men / Marvel) · fonte: lore nova (pessoa comum)`

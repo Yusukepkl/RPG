@@ -1,61 +1,72 @@
 # Juramentos
 
 ## oath-01 — Juramento do Chapéu em Chamas
-`mar: East Blue · situação: ativo · fonte: jogo`
-**Boato:** Nunca recuar do sonho de cruzar o oceano e se tornar o Rei dos Piratas.
+`mar: East Blue · coleção: OATHS_SEED_12`
+**Rumor:** Nunca recuar do sonho de cruzar o oceano e se tornar o Rei dos Piratas.
 [mestre] **Lore confirmada:** Pacto pessoal do Capitão de 17 anos desde a infância nas ruas.
+<!-- dados: {"_col":"OATHS_SEED_12","_ord":0,"id":"oath-01","title":"Juramento do Chapéu em Chamas","sea":"East Blue","status":"ativo","rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
 
 ## oath-02 — Pacto das Sete Lanternas
-`mar: West Blue · situação: rumor · fonte: jogo`
-**Boato:** Proteger quem não pode pagar escolta nos portos escuros.
+`mar: West Blue · coleção: OATHS_SEED_12`
+**Rumor:** Proteger quem não pode pagar escolta nos portos escuros.
 [mestre] **Lore confirmada:** Código antigo ainda seguido por vigílias anônimas.
+<!-- dados: {"_col":"OATHS_SEED_12","_ord":1,"id":"oath-02","title":"Pacto das Sete Lanternas","sea":"West Blue","status":"rumor","rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
 
 ## oath-03 — Voto da Lâmina Cravada
-`mar: South Blue · situação: rumor · fonte: jogo`
-**Boato:** Não sacar aço contra quem já baixou a guarda.
+`mar: South Blue · coleção: OATHS_SEED_12`
+**Rumor:** Não sacar aço contra quem já baixou a guarda.
 [mestre] **Lore confirmada:** Código herdado da Lâmina que Recusou a Coroa.
+<!-- dados: {"_col":"OATHS_SEED_12","_ord":2,"id":"oath-03","title":"Voto da Lâmina Cravada","sea":"South Blue","status":"rumor","rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
 
 ## oath-04 — Silêncio dos Despertos
-`mar: North Blue · situação: rumor · fonte: jogo`
-**Boato:** Nunca expor o nome de outro portador de mutação sem consentimento.
+`mar: North Blue · coleção: OATHS_SEED_12`
+**Rumor:** Nunca expor o nome de outro portador de mutação sem consentimento.
 [mestre] **Lore confirmada:** Regra de sobrevivência do Refúgio dos Despertos.
+<!-- dados: {"_col":"OATHS_SEED_12","_ord":3,"id":"oath-04","title":"Silêncio dos Despertos","sea":"North Blue","status":"rumor","rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
 
 ## oath-05 — Selo de Ferro do Convento
-`mar: Grand Line · situação: rumor · fonte: jogo`
-**Boato:** Não abrir o sino de GL-013 fora da maré prevista.
+`mar: Grand Line · coleção: OATHS_SEED_12`
+**Rumor:** Não abrir o sino de GL-013 fora da maré prevista.
 [mestre] **Lore confirmada:** Proteção espiritual acordada na Era das Cinzas.
+<!-- dados: {"_col":"OATHS_SEED_12","_ord":4,"id":"oath-05","title":"Selo de Ferro do Convento","sea":"Grand Line","status":"rumor","rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
 
 ## oath-06 — Palavra da Guilda Honrada
-`mar: East Blue · situação: rumor · fonte: jogo`
-**Boato:** Cumprir o contrato sem ferir civis desarmados.
+`mar: East Blue · coleção: OATHS_SEED_12`
+**Rumor:** Cumprir o contrato sem ferir civis desarmados.
 [mestre] **Lore confirmada:** Linha divisória entre caçadores veteranos e mercenários.
+<!-- dados: {"_col":"OATHS_SEED_12","_ord":5,"id":"oath-06","title":"Palavra da Guilda Honrada","sea":"East Blue","status":"rumor","rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
 
 ## oath-07 — Juramento do Primeiro Navio
-`mar: East Blue · situação: futuro · fonte: jogo`
-**Boato:** Cuidar do primeiro navio como membro vivo do bando.
+`mar: East Blue · coleção: OATHS_SEED_12`
+**Rumor:** Cuidar do primeiro navio como membro vivo do bando.
 [mestre] **Lore confirmada:** Desperta quando o bando consegue o próprio navio.
+<!-- dados: {"_col":"OATHS_SEED_12","_ord":6,"id":"oath-07","title":"Juramento do Primeiro Navio","sea":"East Blue","status":"futuro","rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
 
 ## oath-08 — Pacto da Tinta Cinza
-`mar: West Blue · situação: rumor · fonte: jogo`
-**Boato:** Nunca rasgar uma página verdadeira de registro histórico.
+`mar: West Blue · coleção: OATHS_SEED_12`
+**Rumor:** Nunca rasgar uma página verdadeira de registro histórico.
 [mestre] **Lore confirmada:** Regra dos escribas da Ordem dos Selos Ocultos.
+<!-- dados: {"_col":"OATHS_SEED_12","_ord":7,"id":"oath-08","title":"Pacto da Tinta Cinza","sea":"West Blue","status":"rumor","rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
 
 ## oath-09 — Código de Escolta das Nuvens
-`mar: Grand Line · situação: rumor · fonte: jogo`
-**Boato:** Guiar perdidos de volta ao mar baixo antes da tempestade.
-[mestre] **Lore confirmada:** Tradição das Ilhas do Céu.
+`mar: Grand Line · coleção: OATHS_SEED_12`
+**Rumor:** Guiar perdidos de volta ao mar baixo antes da tempestade.
+<!-- dados: {"_col":"OATHS_SEED_12","_ord":8,"id":"oath-09","title":"Código de Escolta das Nuvens","sea":"Grand Line","status":"rumor","rumorSummary":"§Rumor","confirmedLore":"Tradição das Ilhas do Céu."} -->
 
 ## oath-10 — Promessa do Espelho Frio
-`mar: North Blue · situação: rumor · fonte: jogo`
-**Boato:** Lembrar o nome verdadeiro de cada companheiro caído.
+`mar: North Blue · coleção: OATHS_SEED_12`
+**Rumor:** Lembrar o nome verdadeiro de cada companheiro caído.
 [mestre] **Lore confirmada:** Costume funerário das tripulações do norte.
+<!-- dados: {"_col":"OATHS_SEED_12","_ord":9,"id":"oath-10","title":"Promessa do Espelho Frio","sea":"North Blue","status":"rumor","rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
 
 ## oath-11 — Voto de Equilíbrio Arcano
-`mar: Grand Line · situação: rumor · fonte: jogo`
-**Boato:** Estudar antes de usar qualquer relíquia desconhecida da Memória Antiga.
+`mar: Grand Line · coleção: OATHS_SEED_12`
+**Rumor:** Estudar antes de usar qualquer relíquia desconhecida da Memória Antiga.
 [mestre] **Lore confirmada:** Mandamento das Ordens do Grimório e inventores prudentes.
+<!-- dados: {"_col":"OATHS_SEED_12","_ord":10,"id":"oath-11","title":"Voto de Equilíbrio Arcano","sea":"Grand Line","status":"rumor","rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
 
 ## oath-12 — Trégua de Cinza e Sal
-`mar: Novo Mundo · situação: rumor · fonte: jogo`
-**Boato:** Respeitar bandeira branca em portos atingidos por desastre natural.
+`mar: Novo Mundo · coleção: OATHS_SEED_12`
+**Rumor:** Respeitar bandeira branca em portos atingidos por desastre natural.
 [mestre] **Lore confirmada:** Costume raro respeitado mesmo por facções inimigas.
+<!-- dados: {"_col":"OATHS_SEED_12","_ord":11,"id":"oath-12","title":"Trégua de Cinza e Sal","sea":"Novo Mundo","status":"rumor","rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->

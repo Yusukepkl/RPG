@@ -99,6 +99,7 @@ sb.globalThis = sb;
 vm.createContext(sb);
 
 const files = [
+  'public/js/00-codex-dados.js',
   'public/js/01-state-and-world-catalogs.js',
   'public/js/02-rules-and-power-catalogs.js',
   'public/js/03-rules-authority.js',

@@ -46,25 +46,29 @@
 - Compõe o arquivo 9 de 10 da coleção regional `docs/lore/textos/historia-ilhas/`.
 
 ## HP-001 — Ilha dos Homens-Peixe
-`mar: Ilha dos Homens-Peixe · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Ilha dos Homens-Peixe · zona: Submarina · tradição: haki · tipo de ilha: neutra · postura: desconfiada · local: LOC-013 · fonte: jogo · local da base: LOC-013`
+`mar: Ilha dos Homens-Peixe · cultura: Corsários (One Piece) · perigo: 6 · tier: B · região: Ilha dos Homens-Peixe · zona: Submarina · tradição: haki · tipo de ilha: neutra · postura: desconfiada · local: LOC-013 · coleção: ALL_ISLANDS`
 **Autoridade:** Reino dos homens-peixe e sereias sob a Red Line
 **Economia:** Corais, resina de revestimento e guia de descida submarina
 **Conflito atual:** O preconceito antigo entre humanos e homens-peixe ameaça cada navio que chega.
 **História:** Ilha dos Homens-Peixe fica a dez mil metros abaixo do mar, sob a Red Line, protegida por uma bolha de ar. É a passagem submarina entre a Grand Line e o Novo Mundo; navios descem revestidos de resina e só chegam com correntes favoráveis.
 **Boato:** Conversa de cais em Ilha dos Homens-Peixe (Ilha dos Homens-Peixe): O preconceito antigo entre humanos e homens-peixe ameaça cada navio que chega.
-**Resumo:** Reino submarino sob uma bolha de ar, com praça real, distrito de coral e uma floresta de algas no fundo.
-**Clima:** Ar úmido e estável dentro da bolha; luz filtrada por raízes de uma árvore que guarda o sol da superfície.
-**População:** ~5 milhões de homens-peixe e sereias, com poucos humanos de passagem.
-**cultura:** Orgulho do reino, festas na praça real e memória de séculos de perseguição na superfície.
-**authorities:** O rei e a guarda real dos homens-peixe.
-**Riscos:** Reis do Mar no caminho de descida e bandos que querem dominar a passagem.
-**Lore ligada:** HP-001
-**Nome:** Ilha dos Homens-Peixe
+<!-- dados: {"_col":"ALL_ISLANDS","_ord":2200,"id":2201,"code":"HP-001","name":"Ilha dos Homens-Peixe","sea":"Ilha dos Homens-Peixe","culture":"Corsários (One Piece)","danger":6,"tier":"B","region":"Ilha dos Homens-Peixe","specialZone":"Submarina","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato","locId":"LOC-013"} -->
+
+## IF-001 — Inferno (Fenda Profunda)
+`mar: Inferno · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 10 · tier: SSS · região: Inferno · zona: Inferno · tradição: ferro_negro · tipo de ilha: hostil · postura: hostil · local: LOC-014 · coleção: ALL_ISLANDS`
+**Autoridade:** Nenhuma lei conhecida; maldições, demônios e apóstolos nativos
+**Economia:** Nenhuma: só relíquias, almas presas e o preço de sair
+**Conflito atual:** Algo antigo empurra a fenda de baixo para cima.
+**História:** Inferno (Fenda Profunda) é o mundo abaixo da Fenda Rubra, alcançado apenas pela ilha-portal GL-013. Calor que racha casco, ecos de ameaças antigas e nenhuma lei conhecida; quem desce sem preparo não volta.
+**Boato:** Conversa de cais em Inferno (Fenda Profunda) (Inferno): Algo antigo empurra a fenda de baixo para cima.
+<!-- dados: {"_col":"ALL_ISLANDS","_ord":2201,"id":2202,"code":"IF-001","name":"Inferno (Fenda Profunda)","sea":"Inferno","culture":"Fortalezas do Ferro Negro (Berserk)","danger":10,"tier":"SSS","region":"Inferno","specialZone":"Inferno","tradition":"ferro_negro","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato","locId":"LOC-014"} -->
+
+## LOC-013 — Ilha dos Homens-Peixe
+`mar: Ilha dos Homens-Peixe · região: Ilha dos Homens-Peixe · tradição: Corsários (One Piece) · tier: B–A · coleção: DB.locations`
 **Localização:** Dez mil metros abaixo do mar, aos pés da Red Line, no meio do caminho entre a Grand Line e o Novo Mundo.
 **Dimensões aproximadas:** Reino dentro de uma bolha de ar de ~12 km, cercado por recifes de coral e florestas de algas.
 **Clima:** Ar úmido e estável dentro da bolha; luz filtrada por raízes de uma árvore que guarda o sol da superfície.
 **Geografia:** Reino submarino sob uma bolha de ar, com praça real, distrito de coral e uma floresta de algas no fundo.
-**Ecossistema:** Marinho profundo com bolsões de ar.
 **Fauna:** Peixes-lanterna, raias gigantes e Reis do Mar que rondam o perímetro.
 **Flora:** Corais de cor viva, algas-árvore e flores de bolha.
 **Recursos naturais:** Coral, resina de revestimento de casco e pérolas de pressão.
@@ -75,10 +79,7 @@
 **Costumes:** Visitantes declaram a carga no portão da bolha; ofender o reino diante do trono é crime grave.
 **Arquitetura:** Palácio de coral, casas em conchas gigantes e túneis de bolha entre os distritos.
 **Religião:** Respeito ao mar profundo e às rainhas antigas do reino.
-**Idiomas / particularidades linguísticas:** Comum com gírias do fundo do mar.
 **Estrutura política:** Monarquia com conselho de guardas reais.
-**Governo:** Reino sob a Red Line.
-**Autoridades:** O rei e a guarda real dos homens-peixe.
 **Forças militares:** Guarda real e soldados treinados em luta de água.
 **Organizações presentes:** Guarda real, guias de descida e piratas homens-peixe.
 **Comércio:** Escala obrigatória de quem desce para o Novo Mundo; revestimento e guia são caros.
@@ -87,32 +88,23 @@
 **Conflitos internos:** Uma parte do reino quer fechar a bolha aos humanos; a coroa insiste na convivência.
 **Ameaças externas:** Reis do Mar no caminho de descida e bandos que querem dominar a passagem.
 **História da região:** O reino guarda a única passagem submarina para o Novo Mundo desde outrora.
-**Personagens relevantes:** A família real e os guias de descida.
+[mestre] **Segredos locais:** Sob o palácio há um registro antigo que fala de navios que desceram e nunca chegaram ao outro lado.
 **Locais de interesse:** Praça Real, Distrito de Coral, Floresta de Algas e o Portão da Bolha.
 **Possíveis acontecimentos narrativos:** Descida com Rei do Mar no encalço; conflito entre humanos e homens-peixe na praça; pedágio cobrado por piratas.
-[mestre] **secretHook:** Sob o palácio há um registro antigo que fala de navios que desceram e nunca chegaram ao outro lado.
-[mestre] **Segredos locais:** Sob o palácio há um registro antigo que fala de navios que desceram e nunca chegaram ao outro lado.
+**Resumo:** Reino submarino sob uma bolha de ar, com praça real, distrito de coral e uma floresta de algas no fundo.
+**climate:** Ar úmido e estável dentro da bolha; luz filtrada por raízes de uma árvore que guarda o sol da superfície.
+**population:** ~5 milhões de homens-peixe e sereias, com poucos humanos de passagem.
+**culture:** Orgulho do reino, festas na praça real e memória de séculos de perseguição na superfície.
+**risks:** Reis do Mar no caminho de descida e bandos que querem dominar a passagem.
+[mestre] **Gancho secreto:** Sob o palácio há um registro antigo que fala de navios que desceram e nunca chegaram ao outro lado.
+<!-- dados: {"_col":"DB.locations","_ord":12,"id":"LOC-013","name":"Ilha dos Homens-Peixe","sea":"Ilha dos Homens-Peixe","region":"Ilha dos Homens-Peixe","tradition":"Corsários (One Piece)","tier":"B–A","meta":"Ilha dos Homens-Peixe · Tier B–A","fields":{"Nome":"Ilha dos Homens-Peixe","Localização":"§Localização","Dimensões aproximadas":"§Dimensões aproximadas","Clima":"§Clima","Geografia":"§Geografia","Ecossistema":"Marinho profundo com bolsões de ar.","Fauna":"§Fauna","Flora":"§Flora","Recursos naturais":"§Recursos naturais","Recursos econômicos":"§Recursos econômicos","População":"§População","Civilização predominante":"§Civilização predominante","Cultura":"§Cultura","Costumes":"§Costumes","Arquitetura":"§Arquitetura","Religião":"§Religião","Idiomas / particularidades linguísticas":"Comum com gírias do fundo do mar.","Estrutura política":"§Estrutura política","Governo":"Reino sob a Red Line.","Autoridades":"O rei e a guarda real dos homens-peixe.","Forças militares":"§Forças militares","Organizações presentes":"§Organizações presentes","Comércio":"§Comércio","Atividades ilegais":"§Atividades ilegais","Problemas sociais":"§Problemas sociais","Conflitos internos":"§Conflitos internos","Ameaças externas":"§Ameaças externas","História da região":"§História da região","Personagens relevantes":"A família real e os guias de descida.","Segredos locais":"§Segredos locais","Locais de interesse":"§Locais de interesse","Possíveis acontecimentos narrativos":"§Possíveis acontecimentos narrativos"},"summary":"§Resumo","climate":"§climate","population":"§population","culture":"§culture","authorities":"O rei e a guarda real dos homens-peixe.","risks":"§risks","secretHook":"§Gancho secreto","linkedLore":"HP-001"} -->
 
-## IF-001 — Inferno (Fenda Profunda)
-`mar: Inferno · cultura: Fortalezas do Ferro Negro (Berserk) · perigo: 10 · tier: SSS · região: Inferno · zona: Inferno · tradição: ferro_negro · tipo de ilha: hostil · postura: hostil · local: LOC-014 · fonte: jogo · local da base: LOC-014`
-**Autoridade:** Nenhuma lei conhecida; maldições, demônios e apóstolos nativos
-**Economia:** Nenhuma: só relíquias, almas presas e o preço de sair
-**Conflito atual:** Algo antigo empurra a fenda de baixo para cima.
-**História:** Inferno (Fenda Profunda) é o mundo abaixo da Fenda Rubra, alcançado apenas pela ilha-portal GL-013. Calor que racha casco, ecos de ameaças antigas e nenhuma lei conhecida; quem desce sem preparo não volta.
-**Boato:** Conversa de cais em Inferno (Fenda Profunda) (Inferno): Algo antigo empurra a fenda de baixo para cima.
-**Resumo:** Planícies de cinza, rios de fogo frio e cavernas que ecoam vozes antigas.
-**Clima:** Calor que racha casco, fogo frio e chuva de cinza.
-**População:** Nenhum civil; almas presas, demônios e quem desceu e não voltou.
-**cultura:** Não há cultura humana; só pactos e a lei do mais forte.
-**authorities:** Nenhuma; as entidades mais fortes dominam cada região.
-**Riscos:** Algo antigo empurra a fenda de baixo para cima.
-**Lore ligada:** IF-001
-**Nome:** Inferno (Fenda Profunda)
+## LOC-014 — Inferno (Fenda Profunda)
+`mar: Inferno · região: Inferno · tradição: Fortalezas do Ferro Negro (Berserk) · tier: SS–SSS · coleção: DB.locations`
 **Localização:** Abaixo da Fenda Rubra; só se chega pela ilha-portal GL-013 (LOC-007).
 **Dimensões aproximadas:** Desconhecidas; cavernas e planícies de cinza que se perdem no escuro.
 **Clima:** Calor que racha casco, fogo frio e chuva de cinza.
 **Geografia:** Planícies de cinza, rios de fogo frio e cavernas que ecoam vozes antigas.
-**Ecossistema:** Hostil a toda vida da superfície.
 **Fauna:** Demônios, maldições antigas e apóstolos nativos.
 **Flora:** Nenhuma; só fungos de brasa perto dos rios.
 **Recursos naturais:** Ferro negro bruto, cristais de cinza e relíquias perdidas.
@@ -122,24 +114,25 @@
 **Cultura:** Não há cultura humana; só pactos e a lei do mais forte.
 **Costumes:** Quem desce leva uma corrente de ferro negro para achar o caminho de volta.
 **Arquitetura:** Ruínas de uma fortaleza antiga e altares de pacto.
-**Religião:** Pactos com entidades antigas.
 **Idiomas / particularidades linguísticas:** Ecos e sussurros; nenhuma língua da superfície serve.
-**Estrutura política:** Nenhuma.
-**Governo:** Nenhuma lei conhecida.
 **Autoridades:** Nenhuma; as entidades mais fortes dominam cada região.
 **Forças militares:** Demônios e apóstolos que caçam qualquer intruso.
 **Organizações presentes:** Nenhuma da superfície; só expedições perdidas.
-**Comércio:** Inexistente.
 **Atividades ilegais:** Pactos proibidos feitos por quem desce em busca de poder.
-**Problemas sociais:** Não se aplica.
 **Conflitos internos:** Entidades antigas disputam território entre si.
 **Ameaças externas:** Algo antigo empurra a fenda de baixo para cima.
 **História da região:** Selado em outrora sob a Fenda Rubra; só a ilha-portal GL-013 dá acesso.
-**Personagens relevantes:** Nenhum conhecido na superfície.
+[mestre] **Segredos locais:** A fenda é uma válvula: o que sobe por ela muda o equilíbrio de todo o oceano (MYS-001).
 **Locais de interesse:** Rio de Fogo Frio, Altar do Pacto e a Escada de Cinza.
 **Possíveis acontecimentos narrativos:** Descida com prazo para voltar; pacto oferecido a quem está morrendo; algo que tenta subir junto.
-[mestre] **secretHook:** A fenda é uma válvula: o que sobe por ela muda o equilíbrio de todo o oceano (MYS-001).
-[mestre] **Segredos locais:** A fenda é uma válvula: o que sobe por ela muda o equilíbrio de todo o oceano (MYS-001).
+**Resumo:** Planícies de cinza, rios de fogo frio e cavernas que ecoam vozes antigas.
+**climate:** Calor que racha casco, fogo frio e chuva de cinza.
+**population:** Nenhum civil; almas presas, demônios e quem desceu e não voltou.
+**culture:** Não há cultura humana; só pactos e a lei do mais forte.
+**authorities:** Nenhuma; as entidades mais fortes dominam cada região.
+**risks:** Algo antigo empurra a fenda de baixo para cima.
+[mestre] **Gancho secreto:** A fenda é uma válvula: o que sobe por ela muda o equilíbrio de todo o oceano (MYS-001).
+<!-- dados: {"_col":"DB.locations","_ord":13,"id":"LOC-014","name":"Inferno (Fenda Profunda)","sea":"Inferno","region":"Inferno","tradition":"Fortalezas do Ferro Negro (Berserk)","tier":"SS–SSS","meta":"Inferno · Tier SS–SSS","fields":{"Nome":"Inferno (Fenda Profunda)","Localização":"§Localização","Dimensões aproximadas":"§Dimensões aproximadas","Clima":"§Clima","Geografia":"§Geografia","Ecossistema":"Hostil a toda vida da superfície.","Fauna":"§Fauna","Flora":"§Flora","Recursos naturais":"§Recursos naturais","Recursos econômicos":"§Recursos econômicos","População":"§População","Civilização predominante":"§Civilização predominante","Cultura":"§Cultura","Costumes":"§Costumes","Arquitetura":"§Arquitetura","Religião":"Pactos com entidades antigas.","Idiomas / particularidades linguísticas":"§Idiomas / particularidades linguísticas","Estrutura política":"Nenhuma.","Governo":"Nenhuma lei conhecida.","Autoridades":"§Autoridades","Forças militares":"§Forças militares","Organizações presentes":"§Organizações presentes","Comércio":"Inexistente.","Atividades ilegais":"§Atividades ilegais","Problemas sociais":"Não se aplica.","Conflitos internos":"§Conflitos internos","Ameaças externas":"§Ameaças externas","História da região":"§História da região","Personagens relevantes":"Nenhum conhecido na superfície.","Segredos locais":"§Segredos locais","Locais de interesse":"§Locais de interesse","Possíveis acontecimentos narrativos":"§Possíveis acontecimentos narrativos"},"summary":"§Resumo","climate":"§climate","population":"§population","culture":"§culture","authorities":"§authorities","risks":"§risks","secretHook":"§Gancho secreto","linkedLore":"IF-001"} -->
 
 ## atlas-porto-das-bolhas-duplas-entrada-do-reino — Porto das Bolhas Duplas (Entrada do Reino)
 `mar: Ilha dos Homens-Peixe e recifes abissais · fonte: lore nova (atlas, fora do catálogo do jogo)`

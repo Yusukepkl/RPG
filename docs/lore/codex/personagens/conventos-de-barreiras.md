@@ -24,9 +24,8 @@
 - Blocos de até 150 palavras feitos para a IA narradora povoar portos do Convento com rostos concretos.
 
 ## CAN-NOBARA-KUGISAKI — Nobara Kugisaki
-`gênero: f · origem: Canônico · obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Duelista · subclasse: Duelista · afinidade: energia_amaldicoada · estágio: 2 · rank: C · região: West Blue · marcas: combatant · fonte: jogo`
+`obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Duelista · estágio: 2 · rank: C · região: West Blue · coleção: NPC_BANK`
 **Papel:** Estudante de interior; martelo, pregos e boneco de palha.
-**Marcas:** combatente; West Blue
 **Voz (lore nova):**
 Rank: C · Região: West Blue · Papel: Estudante de interior; martelo, pregos e boneco de palha.
 **Jeito:** Frases rápidas, afiadas e cheias de atitude; ritmo impaciente, puxando estilo, lojas e gente chata.
@@ -35,12 +34,11 @@ Rank: C · Região: West Blue · Papel: Estudante de interior; martelo, pregos e
 **Trato:** Desconhecido: avalia da cabeça aos pés. Aliado: implica mas protege. Inimigo: encara com ironia feroz.
 - "Você chama essa tenda de peixeiro de barreira? Sai da frente que eu resolvo com dois pregos!"
 - "Não me pede para ter calma quando tem bicho feio estragando meu dia de folga. Anda logo!"
+<!-- dados: {"_col":"NPC_BANK","_ord":41,"id":"CAN-NOBARA-KUGISAKI","name":"Nobara Kugisaki","aliases":[],"gender":"f","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Duelista","crewClass":"Combatente/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"energia_amaldicoada","akumaType":null,"stage":2,"rank":"C","regionBase":"West Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue"]} -->
 
 ## CAN-PANDA — Panda
-`gênero: m · origem: Canônico · obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Brutamontes · subclasse: Brutamontes · estágio: 0 · rank: C · região: West Blue · marcas: combatant · fonte: jogo`
-**Corpo:** corpo amaldiçoado
+`obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 0 · rank: C · região: West Blue · coleção: NPC_BANK`
 **Papel:** Corpo feito por feitiçaria que pensa e sente.
-**Marcas:** combatente; West Blue
 **Voz (lore nova):**
 Rank: C · Região: West Blue · Papel: Corpo feito por feitiçaria que pensa e sente.
 **Jeito:** Frases soltas, bem-humoradas e sensatas; ritmo calmo, puxando convivência, comida e paciência com humanos.
@@ -49,11 +47,11 @@ Rank: C · Região: West Blue · Papel: Corpo feito por feitiçaria que pensa e 
 **Trato:** Desconhecido: quebra o gelo com humor. Aliado: conselheiro tranquilo. Inimigo: golpe pesado sem perder a calma.
 - "Relaxa, capitão, não mordo ninguém que não mereça. Só avisa sua tripulação para não jogar bambu no meu ombro."
 - "Humano adora complicar o que é simples. Vamos resolver isso antes que o cais inteiro acorde."
+<!-- dados: {"_col":"NPC_BANK","_ord":42,"id":"CAN-PANDA","name":"Panda","aliases":[],"gender":"m","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"corpo amaldiçoado","affinityId":null,"akumaType":null,"stage":0,"rank":"C","regionBase":"West Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue"]} -->
 
 ## CAN-YUJI-ITADORI — Yuji Itadori
-`gênero: m · origem: Canônico · obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Lutador · subclasse: Lutador · afinidade: energia_amaldicoada · estágio: 3 · rank: B · região: Grand Line · marcas: combatant · fonte: jogo`
+`obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Lutador · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Jovem forte demais que carrega um rei amaldiçoado dentro de si.
-**Marcas:** combatente; Grand Line
 **Voz (lore nova):**
 Rank: B · Região: Grand Line · Papel: Jovem forte demais que carrega um rei amaldiçoado dentro de si.
 **Jeito:** Frases simples e calorosas; ritmo ligeiro, puxando comida e morte digna.
@@ -62,11 +60,11 @@ Rank: B · Região: Grand Line · Papel: Jovem forte demais que carrega um rei a
 **Trato:** Desconhecido: amigável e prestativo. Aliado: se joga na frente do golpe. Inimigo: duro quando ferem civis.
 - "Ei, você está bem? Se esse cais ficar feio de noite, leva o pessoal para o lado claro da rua."
 - "Não me interessa quem mandou você fazer isso. Ferir gente que só estava trabalhando não tem desculpa."
+<!-- dados: {"_col":"NPC_BANK","_ord":43,"id":"CAN-YUJI-ITADORI","name":"Yuji Itadori","aliases":[],"gender":"m","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"energia_amaldicoada","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-MEGUMI-FUSHIGURO — Megumi Fushiguro
-`gênero: m · origem: Canônico · obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Arcano · subclasse: Arcano · afinidade: energia_amaldicoada · estágio: 3 · rank: B · região: Grand Line · marcas: combatant · fonte: jogo`
+`obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Arcano · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Invoca feras de sombra; sério e protetor.
-**Marcas:** combatente; Grand Line
 **Voz (lore nova):**
 Rank: B · Região: Grand Line · Papel: Invoca feras de sombra; sério e protetor.
 **Jeito:** Frases curtas, secas e contidas; ritmo sério, puxando risco real, inocentes e falta de juízo alheio.
@@ -75,11 +73,11 @@ Rank: B · Região: Grand Line · Papel: Invoca feras de sombra; sério e protet
 **Trato:** Desconhecido: reservado e alerta. Aliado: protege reclamando. Inimigo: frio e calculado.
 - "Não entra nesse beco sem saber o que está respirando lá dentro. Se não tiver preparo, espera no cais."
 - "Eu não escolho quem salvo por dinheiro, mas também não vou morrer por teimosia sua."
+<!-- dados: {"_col":"NPC_BANK","_ord":44,"id":"CAN-MEGUMI-FUSHIGURO","name":"Megumi Fushiguro","aliases":[],"gender":"m","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Arcano","crewClass":"Combatente/Arcano","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"energia_amaldicoada","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-KENTO-NANAMI — Kento Nanami
-`gênero: m · origem: Canônico · obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Duelista · subclasse: Duelista · afinidade: energia_amaldicoada · estágio: 4 · rank: A · região: Grand Line · marcas: combatant · fonte: jogo`
+`obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Duelista · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Ex-funcionário de escritório; luta por hora marcada.
-**Marcas:** combatente; Grand Line
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Ex-funcionário de escritório; luta por hora marcada.
 **Jeito:** Frases formais, secas e exatas; ritmo de relatório, puxando relógio, pão bom e absurdo do trabalho.
@@ -88,11 +86,11 @@ Rank: A · Região: Grand Line · Papel: Ex-funcionário de escritório; luta po
 **Trato:** Desconhecido: educado e distante. Aliado: assume o risco para poupar jovens. Inimigo: corta no ponto exato.
 - "Tenho quarenta minutos antes do fim do expediente. Se tem algo útil a dizer, comece pelo fato principal."
 - "Adultos resolvem o estrago para que os novos não precisem. Fique atrás da linha e deixe-me trabalhar."
+<!-- dados: {"_col":"NPC_BANK","_ord":45,"id":"CAN-KENTO-NANAMI","name":"Kento Nanami","aliases":[],"gender":"m","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Duelista","crewClass":"Combatente/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"energia_amaldicoada","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-AOI-TODO — Aoi Todo
-`gênero: m · origem: Canônico · obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Lutador · subclasse: Lutador · afinidade: energia_amaldicoada · estágio: 4 · rank: A · região: Grand Line · marcas: combatant · fonte: jogo`
+`obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Lutador excêntrico que troca de lugar com um bater de palmas.
-**Marcas:** combatente; Grand Line
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Lutador excêntrico que troca de lugar com um bater de palmas.
 **Jeito:** Frases intensas e imprevisíveis; puxa gosto pessoal e luta honesta.
@@ -101,12 +99,11 @@ Rank: A · Região: Grand Line · Papel: Lutador excêntrico que troca de lugar 
 **Trato:** Desconhecido: faz uma pergunta estranha logo de cara. Aliado: entusiasmo avassalador. Inimigo: esmaga se achar entediante.
 - "Antes de trocar um único soco, capitão: qual é o tipo de pessoa que faz seu coração bater mais forte?"
 - "Resposta sem sal! Vamos ver se seu punho tem mais verdade do que essa língua preguiçosa."
+<!-- dados: {"_col":"NPC_BANK","_ord":46,"id":"CAN-AOI-TODO","name":"Aoi Todo","aliases":[],"gender":"m","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"energia_amaldicoada","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-MAKI-ZENIN — Maki Zenin
-`gênero: f · origem: Canônico · obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Duelista · subclasse: Duelista · estágio: 0 · rank: A · região: Grand Line · marcas: combatant · fonte: jogo`
-**Corpo:** restrição celestial
+`obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Duelista · estágio: 0 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Nasceu sem energia; compensa com corpo e armas amaldiçoadas.
-**Marcas:** combatente; Grand Line
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Nasceu sem energia; compensa com corpo e armas amaldiçoadas.
 **Jeito:** Frases secas e firmes; puxa aço, treino e desprezo por nobres.
@@ -115,12 +112,11 @@ Rank: A · Região: Grand Line · Papel: Nasceu sem energia; compensa com corpo 
 **Trato:** Desconhecido: avalia postura e armas. Aliado: dura no treino, leal na hora H. Inimigo: parte para cima sem rodeio.
 - "Você confia demais em truque invisível e esquece de segurar o cabo direito. Tenta parar essa haste no braço."
 - "Se veio pagar de nobre dono da ilha, escolheu a porta errada. Sai da frente ou apanha."
+<!-- dados: {"_col":"NPC_BANK","_ord":47,"id":"CAN-MAKI-ZENIN","name":"Maki Zenin","aliases":[],"gender":"f","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Duelista","crewClass":"Combatente/Duelista","profession":"","entity":null,"body":null,"bodyNote":"restrição celestial","affinityId":null,"akumaType":null,"stage":0,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-MAHITO — Mahito
-`gênero: m · origem: Canônico · obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: entidade · entidade: maldição · corpo: maldito · afinidade: energia_amaldicoada · estágio: 4 · rank: S · região: Grand Line · marcas: combatant · fonte: jogo`
-**Corpo:** maldição
+`obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: entidade · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Maldição que remodela a carne de quem toca.
-**Marcas:** entidade; Grand Line
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Maldição que remodela a carne de quem toca.
 **Jeito:** Frases leves, infantis e cruéis; ritmo brincalhão, puxando forma humana, medo e experimentos.
@@ -129,12 +125,11 @@ Rank: S · Região: Grand Line · Papel: Maldição que remodela a carne de quem
 **Trato:** Desconhecido: curiosidade perigosa. Aliado: trata como brinquedo temporário. Inimigo: ri enquanto provoca.
 - "Que engraçado como vocês se apegam tanto ao formato do próprio rosto. Será que continua valente se eu dobrar um ombro?"
 - "Não faz essa cara séria, capitão! Eu só queria ver o que sobra quando o medo passa da conta."
+<!-- dados: {"_col":"NPC_BANK","_ord":48,"id":"CAN-MAHITO","name":"Mahito","aliases":[],"gender":"m","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"entidade","combatant":true,"classId":null,"subclass":"","crewClass":"","profession":"","entity":"maldição","body":"maldito","bodyNote":"maldição","affinityId":"energia_amaldicoada","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["entidade","Grand Line"]} -->
 
 ## CAN-TOJI-FUSHIGURO — Toji Fushiguro
-`gênero: m · origem: Canônico · obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Vigia/Caçador · subclasse: Caçador · estágio: 0 · rank: S · região: Grand Line · marcas: combatant · fonte: jogo`
-**Corpo:** restrição celestial
+`obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Vigia/Caçador · estágio: 0 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Assassino de aluguel sem energia, que caça feiticeiros.
-**Marcas:** combatente; Grand Line; vigia
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Assassino de aluguel sem energia, que caça feiticeiros.
 **Jeito:** Frases preguiçosas, cínicas e curtas; ritmo relaxado, puxando dinheiro, apostas e desprezo por feiticeiros.
@@ -143,11 +138,11 @@ Rank: S · Região: Grand Line · Papel: Assassino de aluguel sem energia, que c
 **Trato:** Desconhecido: ignora se não houver contrato. Aliado: parceria só enquanto o ouro cai. Inimigo: golpe limpo e fatal.
 - "Quanto o contratante pagou para você ficar no meu caminho? Se for menos que a minha diária, sai da frente."
 - "Vocês cheio de energia fazem barulho demais. Quando percebem que cheguei, o serviço já acabou."
+<!-- dados: {"_col":"NPC_BANK","_ord":49,"id":"CAN-TOJI-FUSHIGURO","name":"Toji Fushiguro","aliases":[],"gender":"m","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Caçador","crewClass":"Vigia/Caçador","profession":"","entity":null,"body":null,"bodyNote":"restrição celestial","affinityId":null,"akumaType":null,"stage":0,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","vigia"]} -->
 
 ## CAN-YUTA-OKKOTSU — Yuta Okkotsu
-`gênero: m · origem: Canônico · obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Espadachim · subclasse: Espadachim · afinidade: energia_amaldicoada · estágio: 5 · rank: SS · região: Novo Mundo · marcas: combatant · fonte: jogo`
+`obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Espadachim · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Feiticeiro de reserva enorme, assombrado por uma amiga.
-**Marcas:** combatente; Novo Mundo
 **Voz (lore nova):**
 Rank: SS · Região: Novo Mundo · Papel: Feiticeiro de reserva enorme, assombrado por uma amiga.
 **Jeito:** Frases gentis, baixas e hesitantes que viram firmes em perigo; ritmo calmo, puxando amigos e cuidado.
@@ -156,11 +151,11 @@ Rank: SS · Região: Novo Mundo · Papel: Feiticeiro de reserva enorme, assombra
 **Trato:** Desconhecido: educado e cuidadoso. Aliado: assume a linha de frente. Inimigo: frio quando ameaçam inocentes.
 - "Desculpe o ar pesado, às vezes esqueço de segurar a pressão. Vocês estão precisando de ajuda nesse cais?"
 - "Eu realmente preferia conversar. Mas se continuar apontando essa arma para os civis, vou encerrar isso agora."
+<!-- dados: {"_col":"NPC_BANK","_ord":50,"id":"CAN-YUTA-OKKOTSU","name":"Yuta Okkotsu","aliases":[],"gender":"m","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"energia_amaldicoada","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo"]} -->
 
 ## CAN-SATORU-GOJO — Satoru Gojo
-`gênero: m · origem: Canônico · obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Especialista/Exorcista · subclasse: Exorcista · afinidade: energia_amaldicoada · estágio: 5 · rank: SSS · região: Novo Mundo · marcas: combatant · fonte: jogo`
+`obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Especialista/Exorcista · estágio: 5 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** O feiticeiro mais forte; ninguém consegue tocá-lo.
-**Marcas:** combatente; Novo Mundo; especialista
 **Voz (lore nova):**
 Rank: SSS · Região: Novo Mundo · Papel: O feiticeiro mais forte; ninguém consegue tocá-lo.
 **Jeito:** Frases soltas e provocadoras que gelam rápido; puxa doces e alunos.
@@ -169,12 +164,11 @@ Rank: SSS · Região: Novo Mundo · Papel: O feiticeiro mais forte; ninguém con
 **Trato:** Desconhecido: brinca como se fossem velhos conhecidos. Aliado: protege com leveza. Inimigo: desprezo tranquilo.
 - "Opa, calma que eu comprei doce na esquina e não quero amassar a caixa! Qual é o drama da vez?"
 - "Pode tentar encostar o quanto quiser, capitão. Só avisa quando cansar para eu não dormir em pé."
+<!-- dados: {"_col":"NPC_BANK","_ord":51,"id":"CAN-SATORU-GOJO","name":"Satoru Gojo","aliases":[],"gender":"m","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Exorcista","crewClass":"Especialista/Exorcista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"energia_amaldicoada","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","especialista"]} -->
 
 ## CAN-RYOMEN-SUKUNA — Ryomen Sukuna
-`gênero: m · origem: Canônico · obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: entidade · entidade: maldição · corpo: maldito · afinidade: energia_amaldicoada · estágio: 5 · rank: SSS · região: Inferno · marcas: combatant, sealed · fonte: jogo`
-**Corpo:** maldição
+`obra: Jujutsu Kaisen · cultura: Conventos de Barreiras (Jujutsu) · tipo: entidade · estágio: 5 · rank: SSS · região: Inferno · coleção: NPC_BANK`
 **Papel:** Rei das maldições; o corpo está selado no Inferno e os dedos, espalhados pelo mundo.
-**Marcas:** entidade; Inferno
 **Voz (lore nova):**
 Rank: SSS · Região: Inferno (selado) · Papel: Rei das maldições; o corpo está selado no Inferno e os dedos, espalhados pelo mundo.
 **Jeito:** Frases lentas, majestosas e brutais; ritmo de quem saboreia o medo, puxando fraqueza, carne e tédio.
@@ -183,53 +177,17 @@ Rank: SSS · Região: Inferno (selado) · Papel: Rei das maldições; o corpo es
 **Trato:** Desconhecido: desprezo. Aliado: só servos úteis. Inimigo: corta sem pressa.
 - "Você arrastou esse corpo frágil até aqui só para falar? Faz tempo que não vejo tanta falta de noção."
 - "Ajoelha ou tenta cortar. Qualquer das duas opções me distrai por três segundos."
+<!-- dados: {"_col":"NPC_BANK","_ord":52,"id":"CAN-RYOMEN-SUKUNA","name":"Ryomen Sukuna","aliases":[],"gender":"m","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"entidade","combatant":true,"classId":null,"subclass":"","crewClass":"","profession":"","entity":"maldição","body":"maldito","bodyNote":"maldição","affinityId":"energia_amaldicoada","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Inferno","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":true,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["entidade","Inferno"]} -->
 
 ## NPC-009 — Haruki Nishi
-`gênero: m · origem: Original · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Especialista/Exorcista · subclasse: Exorcista · afinidade: energia_amaldicoada · estágio: 4 · rank: A · região: Grand Line · local: LOC-006 · marcas: combatant · fonte: jogo`
+`cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Especialista/Exorcista · estágio: 4 · rank: A · região: Grand Line · local: LOC-006 · coleção: NPC_BANK`
 **Papel:** Abade de Cinza-Branca; rituais noturnos contêm maldições.
-**Marcas:** combatente; Grand Line; especialista
-**Papel:** Líder de Cinza-Branca
-**Onde está:** Reforçando rituais noturnos após vibrações anômalas recentes.
-**Personalidade:** Compassivo, severo consigo mesmo e realisticamente pessimista sobre ambição humana.
-**Ambição:** Formar novos monges que não enlouqueçam com o peso da vigilância.
-**Resumo público:** Compassivo, severo consigo mesmo e realisticamente pessimista sobre ambição humana.
-**harmonizationNote:** Nome fixado como Haruki Nishi (sem colisão com CH-0002 Satoru Gojo).
-**Nome completo:** Haruki Nishi
-**Idade:** 58 anos
-**Aparência:** Calvo, rosto marcado por rugas de cansaço, colar de contas de barro escuro no pescoço.
-**Vestimentas:** Túnica cinza de linho pesado sem adornos.
-**Características marcantes:** Antes de responder perguntas difíceis, conta três segundos em silêncio absoluto.
-**Personalidade:** Compassivo, severo consigo mesmo e realisticamente pessimista sobre ambição humana.
-**Temperamento:** Pacífico e firme.
-**Valores:** Contenção emocional, proteção dos frágeis e vigilância silenciosa.
-**Crenças:** Doutrina da Cinza Medida.
-**Medos:** Que os sinos de LOC-006 e GL-013 parem de sincronizar, sinalizando ruptura fora do portal principal.
-**Ambições:** Formar novos monges que não enlouqueçam com o peso da vigilância.
-**Objetivos imediatos:** Conter o aumento de maldições aquáticas ao redor da lagoa de LOC-006.
-**Objetivos de longo prazo:** Descobrir se há como estabilizar o Campanário submerso sem destruí-lo.
-**História pessoal:** Treinou como exorcista na juventude; viu um colega perder a sanidade ao tentar destruir uma fenda secundária.
-**Passado familiar:** Órfão criado no santuário de LOC-006.
-**Relações:** Alinhado com NPC-012 (Íris Monteiro) em GL-013.
-**Alianças:** Monges da Maré Cinza (ORG-007).
-**Rivalidades:** Traficantes que roubam cinza filtrante da lagoa.
-**Contradições internas:** Prega paz mental, mas esconde o pânico crescente desde O Silêncio das Três Luas (recentemente).
-**Competências:** Barreiras Jujutsu defensivas, acalmamento emocional, cura paliativa e história de selos.
-**Fraquezas:** Saúde debilitada e recusa absoluta em usar energia amaldiçoada para ataque letal contra humanos.
-**Combate:** Especialista em contenção e véus (Tier A defensivo; B ofensivo).
-**Equipamentos:** Sino de cinza baixa e incenso mineral de contenção.
-**Poderes:** SYS-004 (Energia Amaldiçoada — barreiras e supressão de área).
-**Reputação:** Venerado nas ilhas de feitiçaria da Grand Line.
-**Recursos:** Mosteiro de LOC-006 e 90 sentinelas monges.
-**Influência:** Espiritual e tática na zona central da Grand Line.
-**Situação atual:** Reforçando rituais noturnos após vibrações anômalas recentes.
-**Possíveis desenvolvimentos:** Pode orientar personagens sobre como resistir a maldições ou sacrificar o próprio selo para conter uma brecha.
-[mestre] **secretNote:** Sabe que a lagoa esconde um alicerce da Memória Esquecida ligado diretamente à GL-013 (MYS-001).
-[mestre] **Segredos:** Sabe que a lagoa esconde um alicerce da Memória Esquecida ligado diretamente à GL-013 (MYS-001).
+<!-- dados: {"_col":"NPC_BANK","_ord":170,"id":"NPC-009","name":"Haruki Nishi","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Exorcista","crewClass":"Especialista/Exorcista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"energia_amaldicoada","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":"LOC-006","place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","especialista"]} -->
 
 ## ANT-05 — Irmão Caelo
-`gênero: m · origem: Original · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Especialista/Exorcista · subclasse: Exorcista · afinidade: energia_amaldicoada · estágio: 4 · rank: A · região: Grand Line · marcas: combatant, antagonist · fonte: jogo`
+`cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Especialista/Exorcista · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Exorcista renegado que quer romper barreiras e soltar maldições.
-**Marcas:** combatente; Grand Line; especialista
+<!-- dados: {"_col":"NPC_BANK","_ord":182,"id":"ANT-05","name":"Irmão Caelo","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Exorcista","crewClass":"Especialista/Exorcista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"energia_amaldicoada","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":true,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","especialista"]} -->
 
 ## pessoa-otoniel-prado — Otoniel Prado
 `cultura: Conventos de Barreiras (Jujutsu) · fonte: lore nova (pessoa comum)`

@@ -163,7 +163,7 @@ t('MAP-08 saves antigos: nomes das 7 culturas viram as 12 tradições', () => {
 });
 
 t('MAP-09 outros bandos ficam no rank da região onde atuam', () => {
-  const out = run(sb, `(typeof OTHER_CREWS_CATALOG !== 'undefined' ? OTHER_CREWS_CATALOG : generateOtherCrewsCatalog()).filter(c => {
+  const out = run(sb, `(typeof OTHER_CREWS_CATALOG !== 'undefined' ? OTHER_CREWS_CATALOG : LIVING_CREWS_600).filter(c => {
     const r = regionRankRange(c.sea); const i = RANK_TIERS.indexOf(c.tier);
     return i < RANK_TIERS.indexOf(r.min) || i > RANK_TIERS.indexOf(r.max);
   }).map(c => c.id + ':' + c.sea + ':' + c.tier)`);

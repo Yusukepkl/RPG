@@ -24,9 +24,8 @@
 - Blocos de até 150 palavras feitos para a IA narradora povoar arenas e portos neutros com gente real.
 
 ## CAN-LEORIO-PARADINIGHT — Leorio Paradinight
-`gênero: m · origem: Canônico · obra: Hunter x Hunter · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Médico/Cirurgião · subclasse: Cirurgião · afinidade: nen · estágio: 2 · rank: C · região: West Blue · marcas: combatant · fonte: jogo`
+`obra: Hunter x Hunter · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Médico/Cirurgião · estágio: 2 · rank: C · região: West Blue · coleção: NPC_BANK`
 **Papel:** Quer ser médico de graça para quem não pode pagar.
-**Marcas:** combatente; West Blue; medico
 **Voz (lore nova):**
 Rank: C · Região: West Blue · Papel: Quer ser médico de graça para quem não pode pagar.
 **Jeito:** Frases altas, francas e esquentadas; ritmo rápido, puxando preço justo, saúde e indignação.
@@ -35,11 +34,11 @@ Rank: C · Região: West Blue · Papel: Quer ser médico de graça para quem nã
 **Trato:** Desconhecido: negocia mas ajuda. Aliado: barulhento. Inimigo: grito e soco.
 - "Dinheiro importa sim, porque remédio não cai do céu! Mas cobrar um braço de pescador doente é safadeza."
 - "Senta direito nesse banco que eu vou costurar isso de graça. Só não inventa de correr antes de secar!"
+<!-- dados: {"_col":"NPC_BANK","_ord":76,"id":"CAN-LEORIO-PARADINIGHT","name":"Leorio Paradinight","aliases":[],"gender":"m","origin":"Canônico","universe":"Hunter x Hunter","culture":"Guildas de Caçadores (Hunter x Hunter)","kind":"combatente","combatant":true,"classId":"medico","subclass":"Cirurgião","crewClass":"Médico/Cirurgião","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"nen","akumaType":null,"stage":2,"rank":"C","regionBase":"West Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue","medico"]} -->
 
 ## CAN-WING — Wing
-`gênero: m · origem: Canônico · obra: Hunter x Hunter · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Especialista/Estrategista · subclasse: Estrategista · afinidade: nen · estágio: 3 · rank: B · região: West Blue · marcas: combatant · fonte: jogo`
+`obra: Hunter x Hunter · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Especialista/Estrategista · estágio: 3 · rank: B · região: West Blue · coleção: NPC_BANK`
 **Papel:** Mestre de Nen que ensina com paciência e severidade.
-**Marcas:** combatente; West Blue; especialista
 **Voz (lore nova):**
 Rank: B · Região: West Blue · Papel: Mestre de Nen que ensina com paciência e severidade.
 **Jeito:** Frases calmas, didáticas e firmes; ritmo medido, puxando base, paciência e perigo de atalhos.
@@ -48,11 +47,11 @@ Rank: B · Região: West Blue · Papel: Mestre de Nen que ensina com paciência 
 **Trato:** Desconhecido: cortês e reservado. Aliado: orienta sem pressa. Inimigo: postura dura e aviso claro.
 - "Antes de correr atrás de truques raros, aprenda a ficar quieto e respirar direito. Atalho aqui costuma aleijar."
 - "Não vou abrir porta nenhuma para quem só quer briga. Volte quando tiver paciência para aprender o básico."
+<!-- dados: {"_col":"NPC_BANK","_ord":77,"id":"CAN-WING","name":"Wing","aliases":[],"gender":"m","origin":"Canônico","universe":"Hunter x Hunter","culture":"Guildas de Caçadores (Hunter x Hunter)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Estrategista","crewClass":"Especialista/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"nen","akumaType":null,"stage":3,"rank":"B","regionBase":"West Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue","especialista"]} -->
 
 ## CAN-GON-FREECSS — Gon Freecss
-`gênero: m · origem: Canônico · obra: Hunter x Hunter · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Combatente/Lutador · subclasse: Lutador · afinidade: nen · estágio: 3 · rank: B · região: Grand Line · marcas: combatant · fonte: jogo`
+`obra: Hunter x Hunter · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Combatente/Lutador · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Garoto de ilha procurando o pai caçador.
-**Marcas:** combatente; Grand Line
 **Voz (lore nova):**
 Rank: B · Região: Grand Line · Papel: Garoto de ilha procurando o pai caçador.
 **Jeito:** Frases curtas, curiosas e diretas demais; ritmo vivo, puxando trilhas, bichos e promessas simples.
@@ -61,11 +60,11 @@ Rank: B · Região: Grand Line · Papel: Garoto de ilha procurando o pai caçado
 **Trato:** Desconhecido: confiança aberta. Aliado: lealdade total. Inimigo: calma assustadora quando cruza o limite.
 - "Seu barco veio do mar norte? Você ouviu falar de um caçador que nunca para no mesmo porto?"
 - "Se você quebrou a palavra que deu para aquela família, não importa o tamanho da sua tripulação."
+<!-- dados: {"_col":"NPC_BANK","_ord":78,"id":"CAN-GON-FREECSS","name":"Gon Freecss","aliases":[],"gender":"m","origin":"Canônico","universe":"Hunter x Hunter","culture":"Guildas de Caçadores (Hunter x Hunter)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"nen","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-KILLUA-ZOLDYCK — Killua Zoldyck
-`gênero: m · origem: Canônico · obra: Hunter x Hunter · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Vigia/Infiltrador · subclasse: Infiltrador · afinidade: nen · estágio: 4 · rank: A · região: Grand Line · marcas: combatant · fonte: jogo`
+`obra: Hunter x Hunter · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Herdeiro fugido de uma família de assassinos.
-**Marcas:** combatente; Grand Line; vigia
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Herdeiro fugido de uma família de assassinos.
 **Jeito:** Frases rápidas, irônicas e práticas; ritmo descolado que gela na hora, puxando doces, risco e fuga limpa.
@@ -74,11 +73,11 @@ Rank: A · Região: Grand Line · Papel: Herdeiro fugido de uma família de assa
 **Trato:** Desconhecido: calcula perigo em dois segundos. Aliado: protege sem drama. Inimigo: aviso frio e letal.
 - "Ei, essa emboscada na esquina está tão óbvia que dá vergonha. Quer dar a volta ou testar a sorte?"
 - "Não me importa quem pagou você. Encosta nos meus amigos e eu corto a conversa antes de terminar a frase."
+<!-- dados: {"_col":"NPC_BANK","_ord":79,"id":"CAN-KILLUA-ZOLDYCK","name":"Killua Zoldyck","aliases":[],"gender":"m","origin":"Canônico","universe":"Hunter x Hunter","culture":"Guildas de Caçadores (Hunter x Hunter)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"nen","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","vigia"]} -->
 
 ## CAN-KURAPIKA — Kurapika
-`gênero: m · origem: Canônico · obra: Hunter x Hunter · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Especialista/Caçador de Recompensas · subclasse: Caçador de Recompensas · afinidade: nen · estágio: 4 · rank: A · região: Grand Line · marcas: combatant · fonte: jogo`
+`obra: Hunter x Hunter · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Especialista/Caçador de Recompensas · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Último de um clã; caça quem roubou os olhos do seu povo.
-**Marcas:** combatente; Grand Line; especialista
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Último de um clã; caça quem roubou os olhos do seu povo.
 **Jeito:** Frases formais, tensas e precisas; ritmo contido, puxando contratos, pistas e justiça dura.
@@ -87,11 +86,11 @@ Rank: A · Região: Grand Line · Papel: Último de um clã; caça quem roubou o
 **Trato:** Desconhecido: educado e impenetrável. Aliado: confiável, mas distante. Inimigo: frieza absoluta.
 - "Não tenho tempo para boatos sem prova. Se viu uma carga rara vinda de leilão, diga o porto e o preço."
 - "Pense bem antes de mentir para mim, capitão. Algumas dívidas não aceitam desculpa."
+<!-- dados: {"_col":"NPC_BANK","_ord":80,"id":"CAN-KURAPIKA","name":"Kurapika","aliases":[],"gender":"m","origin":"Canônico","universe":"Hunter x Hunter","culture":"Guildas de Caçadores (Hunter x Hunter)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Caçador de Recompensas","crewClass":"Especialista/Caçador de Recompensas","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"nen","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","especialista"]} -->
 
 ## CAN-FEITAN-PORTOR — Feitan Portor
-`gênero: m · origem: Canônico · obra: Hunter x Hunter · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Combatente/Lutador · subclasse: Lutador · afinidade: nen · estágio: 4 · rank: A · região: Grand Line · marcas: combatant · fonte: jogo`
+`obra: Hunter x Hunter · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Torturador da Trupe Fantasma; quanto mais apanha, pior fica.
-**Marcas:** combatente; Grand Line
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Torturador da Trupe Fantasma; quanto mais apanha, pior fica.
 **Jeito:** Frases curtíssimas, quebradas e secas; ritmo áspero, puxando dor, impaciência e desprezo.
@@ -100,11 +99,11 @@ Rank: A · Região: Grand Line · Papel: Torturador da Trupe Fantasma; quanto ma
 **Trato:** Desconhecido: ignora ou ameaça seco. Aliado: frio até com colegas. Inimigo: saboreia devolver a dor.
 - "Você fala demais. Entrega a caixa logo ou eu testo quanto tempo aguenta gritar."
 - "Bate mais forte na próxima. Quando eu esquento de verdade, não sobra nada para enterrar."
+<!-- dados: {"_col":"NPC_BANK","_ord":81,"id":"CAN-FEITAN-PORTOR","name":"Feitan Portor","aliases":[],"gender":"m","origin":"Canônico","universe":"Hunter x Hunter","culture":"Guildas de Caçadores (Hunter x Hunter)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"nen","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-BISCUIT-KRUEGER — Biscuit Krueger
-`gênero: f · origem: Canônico · obra: Hunter x Hunter · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Combatente/Lutador · subclasse: Lutador · afinidade: nen · estágio: 4 · rank: S · região: Grand Line · marcas: combatant · fonte: jogo`
+`obra: Hunter x Hunter · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Mestra que parece criança; caçadora de joias.
-**Marcas:** combatente; Grand Line
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Mestra que parece criança; caçadora de joias.
 **Jeito:** Frases doces de menina que viram bronca seca de sargento; puxa joias, pele e base malfeita.
@@ -113,11 +112,11 @@ Rank: S · Região: Grand Line · Papel: Mestra que parece criança; caçadora d
 **Trato:** Desconhecido: finge fragilidade. Aliado: cobra treino até cair. Inimigo: nocauteia sem perder a pose.
 - "Ai, que porto bonito, por acaso vocês viram alguma safira azul nesse mercado? Pago muito bem!"
 - "Sua guarda está toda aberta, seu molenga! Treina direito ou nem sai do cais amanhã."
+<!-- dados: {"_col":"NPC_BANK","_ord":82,"id":"CAN-BISCUIT-KRUEGER","name":"Biscuit Krueger","aliases":[],"gender":"f","origin":"Canônico","universe":"Hunter x Hunter","culture":"Guildas de Caçadores (Hunter x Hunter)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"nen","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-HISOKA-MOROW — Hisoka Morow
-`gênero: m · origem: Canônico · obra: Hunter x Hunter · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Combatente/Duelista · subclasse: Duelista · afinidade: nen · estágio: 4 · rank: S · região: Grand Line · marcas: combatant · fonte: jogo`
+`obra: Hunter x Hunter · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Combatente/Duelista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Mágico que caça lutadores fortes por diversão.
-**Marcas:** combatente; Grand Line
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Mágico que caça lutadores fortes por diversão.
 **Jeito:** Frases cantadas, provocadoras e teatrais; ritmo sinuoso, puxando frutas maduras, cartas e emoção do duelo.
@@ -126,11 +125,11 @@ Rank: S · Região: Grand Line · Papel: Mágico que caça lutadores fortes por 
 **Trato:** Desconhecido: mede potencial como quem escolhe fruta. Aliado: parceria instável. Inimigo: prazer aberto na caça.
 - "Que olhar interessante você tem, capitão. Ainda está verde, mas vou gostar de ver como amadurece no mar."
 - "Não estrague o truque correndo antes da hora. Vamos ver qual carta cai primeiro."
+<!-- dados: {"_col":"NPC_BANK","_ord":83,"id":"CAN-HISOKA-MOROW","name":"Hisoka Morow","aliases":[],"gender":"m","origin":"Canônico","universe":"Hunter x Hunter","culture":"Guildas de Caçadores (Hunter x Hunter)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Duelista","crewClass":"Combatente/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"nen","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-SILVA-ZOLDYCK — Silva Zoldyck
-`gênero: m · origem: Canônico · obra: Hunter x Hunter · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Vigia/Infiltrador · subclasse: Infiltrador · afinidade: nen · estágio: 5 · rank: SS · região: Novo Mundo · marcas: combatant · fonte: jogo`
+`obra: Hunter x Hunter · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Chefe da família de assassinos, numa montanha murada.
-**Marcas:** combatente; Novo Mundo; vigia
 **Voz (lore nova):**
 Rank: SS · Região: Novo Mundo · Papel: Chefe da família de assassinos, numa montanha murada.
 **Jeito:** Frases graves, curtas e profissionais; ritmo pesado, puxando contrato, sangue e preço exato.
@@ -139,11 +138,11 @@ Rank: SS · Região: Novo Mundo · Papel: Chefe da família de assassinos, numa 
 **Trato:** Desconhecido: silêncio avaliador. Aliado: cumpre o contrato à risca. Inimigo: executa sem raiva.
 - "Não trabalhamos por rancor, capitão. Se o nome está no contrato, o serviço termina hoje."
 - "Você não está na minha lista. Afaste-se do corredor e continue vivo."
+<!-- dados: {"_col":"NPC_BANK","_ord":84,"id":"CAN-SILVA-ZOLDYCK","name":"Silva Zoldyck","aliases":[],"gender":"m","origin":"Canônico","universe":"Hunter x Hunter","culture":"Guildas de Caçadores (Hunter x Hunter)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"nen","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","vigia"]} -->
 
 ## CAN-CHROLLO-LUCILFER — Chrollo Lucilfer
-`gênero: m · origem: Canônico · obra: Hunter x Hunter · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Capitão/Estrategista · subclasse: Estrategista · afinidade: nen · estágio: 5 · rank: SS · região: Novo Mundo · marcas: combatant · fonte: jogo`
+`obra: Hunter x Hunter · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Capitão/Estrategista · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Líder da Trupe Fantasma; rouba habilidades.
-**Marcas:** combatente; Novo Mundo; capitao
 **Voz (lore nova):**
 Rank: SS · Região: Novo Mundo · Papel: Líder da Trupe Fantasma; rouba habilidades.
 **Jeito:** Frases calmas, cultas e filosóficas; ritmo suave de leitor, puxando livros, tempo e o valor das coisas.
@@ -152,11 +151,11 @@ Rank: SS · Região: Novo Mundo · Papel: Líder da Trupe Fantasma; rouba habili
 **Trato:** Desconhecido: cortesia tranquila. Aliado: ouve a equipe inteira. Inimigo: observa antes de tomar tudo.
 - "Curioso como cada marinheiro defende o que possui até perceber que o mar leva tudo igual."
 - "Não leve para o lado pessoal. A técnica que seu amigo usa me interessou muito."
+<!-- dados: {"_col":"NPC_BANK","_ord":85,"id":"CAN-CHROLLO-LUCILFER","name":"Chrollo Lucilfer","aliases":[],"gender":"m","origin":"Canônico","universe":"Hunter x Hunter","culture":"Guildas de Caçadores (Hunter x Hunter)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"nen","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","capitao"]} -->
 
 ## CAN-GING-FREECSS — Ging Freecss
-`gênero: m · origem: Canônico · obra: Hunter x Hunter · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Especialista/Arqueólogo · subclasse: Arqueólogo · afinidade: nen · estágio: 5 · rank: SS · região: Novo Mundo · marcas: combatant · fonte: jogo`
+`obra: Hunter x Hunter · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Especialista/Arqueólogo · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Caçador lendário que some quando é procurado.
-**Marcas:** combatente; Novo Mundo; especialista
 **Voz (lore nova):**
 Rank: SS · Região: Novo Mundo · Papel: Caçador de renome que some quando é procurado.
 **Jeito:** Frases soltas e espertas; puxa ruínas, apostas e o que vem depois.
@@ -165,11 +164,11 @@ Rank: SS · Região: Novo Mundo · Papel: Caçador de renome que some quando é 
 **Trato:** Desconhecido: testa inteligência na conversa. Aliado: deixa pistas em vez de ficar. Inimigo: desmonta o plano rindo.
 - "Você está olhando para o tesouro errado, capitão. O que importa de verdade nunca fica na vitrine."
 - "Se veio me entregar intimação da guilda, perdeu a viagem. Daqui a cinco minutos já estou noutro barco."
+<!-- dados: {"_col":"NPC_BANK","_ord":86,"id":"CAN-GING-FREECSS","name":"Ging Freecss","aliases":[],"gender":"m","origin":"Canônico","universe":"Hunter x Hunter","culture":"Guildas de Caçadores (Hunter x Hunter)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Arqueólogo","crewClass":"Especialista/Arqueólogo","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"nen","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","especialista"]} -->
 
 ## CAN-ISAAC-NETERO — Isaac Netero
-`gênero: m · origem: Canônico · obra: Hunter x Hunter · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Combatente/Lutador · subclasse: Lutador · afinidade: nen · estágio: 5 · rank: SSS · região: Novo Mundo · marcas: combatant · fonte: jogo`
+`obra: Hunter x Hunter · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Combatente/Lutador · estágio: 5 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Velho presidente das guildas, mais rápido que a oração.
-**Marcas:** combatente; Novo Mundo
 **Voz (lore nova):**
 Rank: SSS · Região: Novo Mundo · Papel: Velho presidente das guildas, mais rápido que a oração.
 **Jeito:** Frases malandras que pesam quando fica sério; puxa gratidão e desafio.
@@ -178,52 +177,17 @@ Rank: SSS · Região: Novo Mundo · Papel: Velho presidente das guildas, mais r�
 **Trato:** Desconhecido: brinca como um avô distraído. Aliado: conselho curto. Inimigo: gratidão serena antes do golpe.
 - "Ho-ho, que pressa é essa no cais? Senta aí, toma um chá e me conta se vale arriscar a pele."
 - "Faz tempo que não agradeço por um adversário de pé. Mostra o melhor que você trouxe."
+<!-- dados: {"_col":"NPC_BANK","_ord":87,"id":"CAN-ISAAC-NETERO","name":"Isaac Netero","aliases":[],"gender":"m","origin":"Canônico","universe":"Hunter x Hunter","culture":"Guildas de Caçadores (Hunter x Hunter)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"nen","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo"]} -->
 
 ## NPC-006 — Kiko Ferraz
-`gênero: m · origem: Original · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: civil · profissão: leiloeiro clandestino · estágio: 0 · região: Grand Line · local: LOC-010 · fonte: jogo`
+`cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: civil · estágio: 0 · região: Grand Line · local: LOC-010 · coleção: NPC_BANK`
 **Papel:** Leiloeiro clandestino do Anel Zero; só vende.
-**Marcas:** civil; Grand Line; crime
-**Papel:** Leiloeiro Clandestino do Anel Zero
-**Onde está:** Tentando descobrir quem mandou o bilhete que salvou sua vida em há algum tempo.
-**Personalidade:** Charmoso, oportunista, covarde diante de violência real e brilhante em ler desespero alheio.
-**Ambição:** Juntar 30.000.000 B$, mudar de rosto/nome e abrir uma pousada legal no East Blue.
-**Resumo público:** Charmoso, oportunista, covarde diante de violência real e brilhante em ler desespero alheio.
-**Nome completo:** Francisco "Kiko" Ferraz
-**Idade:** 36 anos
-**Aparência:** Magro, sorriso fácil, cabelos oleosos penteados para trás, um brinco de ouro pequeno na orelha direita.
-**Vestimentas:** Colete de veludo bordô gasto, camisa branca solta e anéis falsos misturados com um verdadeiro.
-**Características marcantes:** Fala baixo demais em ambientes ruidosos para obrigar o interlocutor a se inclinar.
-**Personalidade:** Charmoso, oportunista, covarde diante de violência real e brilhante em ler desespero alheio.
-**Temperamento:** Nervoso sob silêncio longo; sempre tenta preencher o ar com piadas secas.
-**Valores:** Lucro líquido e continuar vivo amanhã.
-**Crenças:** Nenhuma fixa; superstitiona moedas dobradas.
-**Medos:** Ser pego tanto pela Marinha quanto pelos donos verdadeiros das falsificações que repassa.
-**Ambições:** Juntar 30.000.000 B$, mudar de rosto/nome e abrir uma pousada legal no East Blue.
-**Objetivos imediatos:** Desovar um lote suspeito de "frutas raras" (falsificações alquímicas) antes que descubram.
-**Objetivos de longo prazo:** Sair da órbita do Anel Zero vivo.
-**História pessoal:** Ex-escrivão expulso de banco por adulterar recibos; sobreviveu vendendo boatos confiáveis.
-**Passado familiar:** Nunca conheceu o pai; mãe costureira no cais alagadiço de LOC-002.
-**Relações:** Deve favores à ORG-003; tenta evitar cruzar com NPC-002.
-**Alianças:** Rede informal de atravessadores e informantes portuários.
-**Rivalidades:** Caçadores de fraude e um leiloeiro rival do West Blue.
-**Contradições internas:** Trai informações com facilidade, mas ainda envia metade do lucro para a mãe doente em segredo.
-**Competências:** Falsificação de lacres, avaliação rápida de raridades, fuga urbana e leitura emocional.
-**Fraquezas:** Pânico sob ameaça física direta e vício em apostas de dados.
-**Combate:** Nenhum (corre e joga pó de cal nos olhos).
-**Equipamentos:** Lupa de bolso, três passaportes falsos e pequeno vidro de fumaça irritante.
-**Poderes:** Nenhum.
-**Reputação:** Conhecido como "fonte útil mas venenosa" no submundo do West Blue.
-**Recursos:** 1.800.000 B$ escondidos em três cofres alugados e rede de garotos de recado.
-**Influência:** Submundo local de LOC-002.
-**Situação atual:** Tentando descobrir quem mandou o bilhete que salvou sua vida em há algum tempo.
-**Possíveis desenvolvimentos:** Pode ser peça-chave de um escândalo no Anel Zero, informante arrependido ou vítima de queima de arquivo.
-[mestre] **secretNote:** Sobreviveu ao Incidente do Cais de Vidro (há algum tempo) porque saiu 10 minutos antes após receber um bilhete anônimo (MYS-007).
-[mestre] **Segredos:** Sobreviveu ao Incidente do Cais de Vidro (há algum tempo) porque saiu 10 minutos antes após receber um bilhete anônimo (MYS-007).
+<!-- dados: {"_col":"NPC_BANK","_ord":167,"id":"NPC-006","name":"Kiko Ferraz","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Guildas de Caçadores (Hunter x Hunter)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"leiloeiro clandestino","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Grand Line","locId":"LOC-010","place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","Grand Line","crime"]} -->
 
 ## ANT-03 — Renata "Agulha" Mendes
-`gênero: f · origem: Original · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Vigia/Caçador · subclasse: Caçador · afinidade: nen · estágio: 4 · rank: A · região: Grand Line · marcas: combatant, antagonist · fonte: jogo`
+`cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Vigia/Caçador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Caçadora de recompensa que mira despertos.
-**Marcas:** combatente; Grand Line; vigia
+<!-- dados: {"_col":"NPC_BANK","_ord":180,"id":"ANT-03","name":"Renata \"Agulha\" Mendes","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Guildas de Caçadores (Hunter x Hunter)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Caçador","crewClass":"Vigia/Caçador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"nen","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":true,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","vigia"]} -->
 
 ## pessoa-celio-furtado — Célio Furtado
 `cultura: Guildas de Caçadores (Hunter x Hunter) · fonte: lore nova (pessoa comum)`

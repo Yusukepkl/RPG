@@ -76,7 +76,7 @@ t('RNK-02: tudo tem rank da escala — frutas, itens, jutsus, técnicas amaldiç
     return {
       fruits: bad(FRUITS_CATALOG, f => f.tier), mythic: bad(MYTHIC_FRUITS_200, f => f.tier),
       items: bad(ensureItemsCatalog(), i => i.tier), curated: bad(CURATED_ICONIC_ITEMS, i => i.tier),
-      jutsu: bad(JUTSUS_CANON_CORE, j => j.tier), jjk: bad(JUJUTSU_CATALOG, j => j.tier), univ: bad(UNIVERSAL_POWERS_4, u => u.tier),
+      jutsu: bad(JUTSUS_CATALOG_3000, j => j.rank), jjk: bad(JUJUTSU_CATALOG, j => j.tier), univ: bad(UNIVERSAL_POWERS_4, u => u.tier),
       powerTechs: bad(techs, techniqueRank),
       dbTech: bad(db.techniques, x => rankOf('martial_technique', x)), dbPassive: bad(db.passives, x => rankOf('passive', x)), dbItems: bad(db.items, x => rankOf('item', x)),
       lots: bad(state.blackMarketLots, x => rankOf('item', x)),

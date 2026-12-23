@@ -24,9 +24,8 @@
 - Blocos de até 150 palavras escritos para a IA narradora dar rosto vivo às ilhas de disciplina e torneio.
 
 ## CAN-MR-SATAN — Mr. Satan
-`gênero: m · origem: Canônico · obra: Dragon Ball · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: civil · profissão: lutador de palco · estágio: 0 · região: East Blue · fonte: jogo`
+`obra: Dragon Ball · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: civil · estágio: 0 · região: East Blue · coleção: NPC_BANK`
 **Papel:** Campeão de torneio famoso que nunca enfrentou ninguém forte.
-**Marcas:** civil; East Blue
 **Voz (lore nova):**
 Rank: — · Região: East Blue · Papel: Campeão de torneio famoso que nunca enfrentou ninguém forte.
 **Jeito:** Frases pomposas de palanque; puxa fama, cinturão e "truques".
@@ -35,11 +34,11 @@ Rank: — · Região: East Blue · Papel: Campeão de torneio famoso que nunca e
 **Trato:** Desconhecido: oferece autógrafo. Aliado: paga bem para manter o segredo. Inimigo: inventa dor de barriga.
 - "Calma, pessoal, o campeão chegou! Tudo isso que vocês viram aí no cais foi só truque de espelho e pólvora!"
 - "Ai, minha coluna travou bem na hora da luta! Segure essa confusão aí que eu cuido da plateia."
+<!-- dados: {"_col":"NPC_BANK","_ord":103,"id":"CAN-MR-SATAN","name":"Mr. Satan","aliases":[],"gender":"m","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"lutador de palco","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","East Blue"]} -->
 
 ## CAN-BULMA — Bulma
-`gênero: f · origem: Canônico · obra: Dragon Ball · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: civil · profissão: inventora · estágio: 0 · região: East Blue · fonte: jogo`
+`obra: Dragon Ball · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: civil · estágio: 0 · região: East Blue · coleção: NPC_BANK`
 **Papel:** Gênia de engenhocas de uma família rica.
-**Marcas:** civil; East Blue
 **Voz (lore nova):**
 Rank: — · Região: East Blue · Papel: Gênia de engenhocas de uma família rica.
 **Jeito:** Frases rápidas e afiadas; puxa peças, cápsulas e pressa.
@@ -48,11 +47,11 @@ Rank: — · Região: East Blue · Papel: Gênia de engenhocas de uma família r
 **Trato:** Desconhecido: mede utilidade na hora. Aliado: equipa o bando. Inimigo: manda sair da oficina aos gritos.
 - "Quem mexeu no regulador dessa cápsula? Se apertar esse parafuso errado, seu barco vira foguete sem leme!"
 - "Para de olhar com essa cara e passa a graxa. Eu conserto seu equipamento, mas o frete é caro."
+<!-- dados: {"_col":"NPC_BANK","_ord":104,"id":"CAN-BULMA","name":"Bulma","aliases":[],"gender":"f","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"inventora","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","East Blue"]} -->
 
 ## CAN-YAMCHA — Yamcha
-`gênero: m · origem: Canônico · obra: Dragon Ball · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · subclasse: Lutador · afinidade: ki · estágio: 2 · rank: C · região: East Blue · marcas: combatant · fonte: jogo`
+`obra: Dragon Ball · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · estágio: 2 · rank: C · região: East Blue · coleção: NPC_BANK`
 **Papel:** Ex-bandido do deserto; luta bem, perde na hora errada.
-**Marcas:** combatente; East Blue
 **Voz (lore nova):**
 Rank: C · Região: East Blue · Papel: Ex-bandido do deserto; luta bem, perde na hora errada.
 **Jeito:** Frases descontraídas e confiantes que ficam nervosas em apuro; puxa lutas antigas, sorte e companheirismo.
@@ -61,11 +60,10 @@ Rank: C · Região: East Blue · Papel: Ex-bandido do deserto; luta bem, perde n
 **Trato:** Desconhecido: amigável e falante. Aliado: cobre os amigos. Inimigo: avança rápido antes de pensar demais.
 - "Pode deixar comigo que eu já enfrentei coisa pior no deserto! Só me dá um segundo para aquecer o ombro."
 - "Ei, essa emboscada não estava no combinado! Fica atento que eu cubro o lado direito do cais."
+<!-- dados: {"_col":"NPC_BANK","_ord":105,"id":"CAN-YAMCHA","name":"Yamcha","aliases":[],"gender":"m","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ki","akumaType":null,"stage":2,"rank":"C","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","East Blue"]} -->
 
 ## CAN-VIDEL — Videl
-`gênero: f · origem: Canônico · obra: Dragon Ball · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · subclasse: Lutador · afinidade: ki · estágio: 2 · rank: C · região: East Blue · marcas: combatant · fonte: jogo`
-**Papel:** Filha do campeão; justiceira de cidade.
-**Marcas:** combatente; East Blue
+`obra: Dragon Ball · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · estágio: 2 · rank: C · região: East Blue · coleção: NPC_BANK`
 **Voz (lore nova):**
 Rank: C · Região: East Blue · Papel: Filha do campeão; justiceira de cidade.
 **Jeito:** Frases firmes, diretas e teimosas; ritmo enérgico, puxando justiça local, treino e independência.
@@ -74,12 +72,11 @@ Rank: C · Região: East Blue · Papel: Filha do campeão; justiceira de cidade.
 **Trato:** Desconhecido: desconfiada de piratas. Aliado: parceira confiável. Inimigo: parte para cima sem esperar guarda.
 - "Não interessa quem é o seu capitão: quem rouba mercador neste porto responde na hora."
 - "Esquece o nome do meu pai. Eu cheguei aqui sozinha e vou encerrar essa bagunça agora."
+<!-- dados: {"_col":"NPC_BANK","_ord":106,"id":"CAN-VIDEL","name":"Videl","aliases":[],"gender":"f","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ki","akumaType":null,"stage":2,"rank":"C","regionBase":"East Blue","locId":null,"place":"","role":"Filha do campeão; justiceira de cidade.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","East Blue"]} -->
 
 ## CAN-MESTRE-KAME-ROSHI — Mestre Kame (Roshi)
-`gênero: m · origem: Canônico · obra: Dragon Ball · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · subclasse: Lutador · afinidade: ki · estágio: 5 · rank: S · região: East Blue · marcas: combatant · fonte: jogo`
+`obra: Dragon Ball · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · estágio: 5 · rank: S · região: East Blue · coleção: NPC_BANK`
 **Papel:** Eremita velho numa ilhota; só luta se o mundo pedir.
-**bandException:** aposentado
-**Marcas:** combatente; East Blue
 **Voz (lore nova):**
 Rank: S · Região: East Blue (aposentado) · Papel: Eremita velho numa ilhota; só luta se o mundo pedir.
 **Jeito:** Frases malandras e brincalhonas que ficam solenes de repente; puxa descanso, praia e base bem feita.
@@ -88,11 +85,11 @@ Rank: S · Região: East Blue (aposentado) · Papel: Eremita velho numa ilhota; 
 **Trato:** Desconhecido: finge ser um velho comum. Aliado: conselho certeiro. Inimigo: sereno e devastador.
 - "Trabalhar duro, comer bem e dormir direito: o resto é pressa de gente que esquece de viver."
 - "Não me faça largar o cajado à toa, rapaz. Ossos velhos ainda lembram como derrubar fanfarrão."
+<!-- dados: {"_col":"NPC_BANK","_ord":107,"id":"CAN-MESTRE-KAME-ROSHI","name":"Mestre Kame (Roshi)","aliases":[],"gender":"m","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ki","akumaType":null,"stage":5,"rank":"S","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":"aposentado","sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","East Blue"]} -->
 
 ## CAN-KURIRIN — Kuririn
-`gênero: m · origem: Canônico · obra: Dragon Ball · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · subclasse: Lutador · afinidade: ki · estágio: 4 · rank: A · região: Grand Line · marcas: combatant · fonte: jogo`
+`obra: Dragon Ball · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Monge baixinho e leal, cheio de truques.
-**Marcas:** combatente; Grand Line
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Monge baixinho e leal, cheio de truques.
 **Jeito:** Frases práticas, bem-humoradas e cautelosas; ritmo ágil, puxando família, bom senso e plano de fuga.
@@ -101,11 +98,10 @@ Rank: A · Região: Grand Line · Papel: Monge baixinho e leal, cheio de truques
 **Trato:** Desconhecido: simpático e pé no chão. Aliado: nunca abandona. Inimigo: usa truque de luz e corte.
 - "Olha, esse cara parece bem mais pesado do que a gente. Vamos usar a cabeça antes de levar soco de graça?"
 - "Eu posso ser o menor do grupo, mas quem subestima meu disco costuma perder o chapéu."
+<!-- dados: {"_col":"NPC_BANK","_ord":108,"id":"CAN-KURIRIN","name":"Kuririn","aliases":[],"gender":"m","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ki","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-TENSHINHAN — Tenshinhan
-`gênero: m · origem: Canônico · obra: Dragon Ball · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · subclasse: Lutador · afinidade: ki · estágio: 4 · rank: A · região: Grand Line · marcas: combatant · fonte: jogo`
-**Papel:** Disciplina rígida e terceiro olho.
-**Marcas:** combatente; Grand Line
+`obra: Dragon Ball · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Disciplina rígida e terceiro olho.
 **Jeito:** Frases curtas, sérias e econômicas; ritmo marcial, puxando treino, foco e dívidas de honra.
@@ -114,12 +110,11 @@ Rank: A · Região: Grand Line · Papel: Disciplina rígida e terceiro olho.
 **Trato:** Desconhecido: reservado e reto. Aliado: lealdade silenciosa. Inimigo: aviso direto antes do ataque total.
 - "Sua postura oscila quando muda de passo. Treine o equilíbrio antes de procurar briga na Grand Line."
 - "Não recuo quando há inocentes atrás de mim, mesmo que o preço cobre o fôlego inteiro."
+<!-- dados: {"_col":"NPC_BANK","_ord":109,"id":"CAN-TENSHINHAN","name":"Tenshinhan","aliases":[],"gender":"m","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ki","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"Disciplina rígida e terceiro olho.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-PICCOLO — Piccolo
-`gênero: m · origem: Canônico · obra: Dragon Ball · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · subclasse: Lutador · afinidade: ki · estágio: 5 · rank: SS · região: Ilhas do Céu · marcas: combatant · fonte: jogo`
-**Corpo:** povo verde de ilha isolada
+`obra: Dragon Ball · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · estágio: 5 · rank: SS · região: Ilhas do Céu · coleção: NPC_BANK`
 **Papel:** Do povo verde; regenera membros e treina guerreiros.
-**Marcas:** combatente; Ilhas do Céu
 **Voz (lore nova):**
 Rank: SS · Região: Ilhas do Céu · Papel: Do povo verde; regenera membros e treina guerreiros.
 **Jeito:** Frases graves, secas e diretas; ritmo calmo de vigia, puxando disciplina, estratégia e cuidado disfarçado.
@@ -128,11 +123,11 @@ Rank: SS · Região: Ilhas do Céu · Papel: Do povo verde; regenera membros e t
 **Trato:** Desconhecido: desconfiança fria. Aliado: bronca dura que salva vidas. Inimigo: precisão sem piedade.
 - "Você pensa com os punhos e esquece de olhar o céu. Fique quieto e observe antes de pular."
 - "Se veio atrapalhar o silêncio destas nuvens, vai descer mais rápido do que subiu."
+<!-- dados: {"_col":"NPC_BANK","_ord":110,"id":"CAN-PICCOLO","name":"Piccolo","aliases":[],"gender":"m","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"povo verde de ilha isolada","affinityId":"ki","akumaType":null,"stage":5,"rank":"SS","regionBase":"Ilhas do Céu","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Ilhas do Céu"]} -->
 
 ## CAN-GOHAN — Gohan
-`gênero: m · origem: Canônico · obra: Dragon Ball · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · subclasse: Lutador · afinidade: ki · estágio: 5 · rank: SS · região: Novo Mundo · marcas: combatant · fonte: jogo`
+`obra: Dragon Ball · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Prefere estudar; poder enorme quando os seus correm perigo.
-**Marcas:** combatente; Novo Mundo
 **Voz (lore nova):**
 Rank: SS · Região: Novo Mundo · Papel: Prefere estudar; poder enorme quando os seus correm perigo.
 **Jeito:** Frases educadas, calmas e atenciosas; ritmo gentil que engrossa na crise, puxando livros, paz e família.
@@ -141,12 +136,11 @@ Rank: SS · Região: Novo Mundo · Papel: Prefere estudar; poder enorme quando o
 **Trato:** Desconhecido: cortesia sincera. Aliado: ajuda no que puder. Inimigo: frio e avassalador se ferirem os seus.
 - "Prefiro resolver isso conversando, capitão. Uma guerra nesse porto só destrói gente que não tem culpa."
 - "Eu avisei para não encostar neles. Agora não vou segurar o golpe."
+<!-- dados: {"_col":"NPC_BANK","_ord":111,"id":"CAN-GOHAN","name":"Gohan","aliases":[],"gender":"m","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ki","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo"]} -->
 
 ## CAN-VEGETA — Vegeta
-`gênero: m · origem: Canônico · obra: Dragon Ball · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Capitão/Duelista · subclasse: Duelista · afinidade: ki · estágio: 5 · rank: SSS · região: Novo Mundo · marcas: combatant · fonte: jogo`
-**Corpo:** linhagem de cauda de ilha extinta
+`obra: Dragon Ball · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Capitão/Duelista · estágio: 5 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Príncipe da linhagem extinta; orgulho maior que o mar.
-**Marcas:** combatente; Novo Mundo; capitao
 **Voz (lore nova):**
 Rank: SSS · Região: Novo Mundo · Papel: Príncipe da linhagem extinta; orgulho maior que o mar.
 **Jeito:** Frases curtas, rudes e altivas; ritmo cortante, puxando orgulho, treino extremo e desprezo por preguiça.
@@ -155,12 +149,11 @@ Rank: SSS · Região: Novo Mundo · Papel: Príncipe da linhagem extinta; orgulh
 **Trato:** Desconhecido: ignora ou insulta seco. Aliado: ajuda resmungando. Inimigo: esmaga sem conversa.
 - "Tira essa cara assustada da minha frente. Se não aguenta o vento do Novo Mundo, volta para o mar calmo."
 - "Ninguém dita o meu limite. Mostra o que sabe fazer antes que eu perca a paciência."
+<!-- dados: {"_col":"NPC_BANK","_ord":112,"id":"CAN-VEGETA","name":"Vegeta","aliases":[],"gender":"m","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Duelista","crewClass":"Capitão/Duelista","profession":"","entity":null,"body":null,"bodyNote":"linhagem de cauda de ilha extinta","affinityId":"ki","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","capitao"]} -->
 
 ## CAN-GOKU — Goku
-`gênero: m · origem: Canônico · obra: Dragon Ball · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · subclasse: Lutador · afinidade: ki · estágio: 5 · rank: SSS · região: Novo Mundo · marcas: combatant · fonte: jogo`
-**Corpo:** linhagem de cauda de ilha extinta
+`obra: Dragon Ball · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · estágio: 5 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Lutador ingênuo que vive para achar alguém mais forte.
-**Marcas:** combatente; Novo Mundo
 **Voz (lore nova):**
 Rank: SSS · Região: Novo Mundo · Papel: Lutador ingênuo que vive para achar alguém mais forte.
 **Jeito:** Frases simples, alegres e sem malícia; ritmo leve, puxando comida, treino e vontade de testar rivais.
@@ -169,52 +162,17 @@ Rank: SSS · Região: Novo Mundo · Papel: Lutador ingênuo que vive para achar 
 **Trato:** Desconhecido: aberto e curioso. Aliado: proteção leve e firme. Inimigo: sério quando ferem inocentes.
 - "Uau, você tem uma energia bem firme! Quando terminar o almoço, topa trocar uns golpes ali na praia?"
 - "Ei, brigar com quem não consegue se defender não tem graça nenhuma. Vem contra mim que eu aguento!"
+<!-- dados: {"_col":"NPC_BANK","_ord":113,"id":"CAN-GOKU","name":"Goku","aliases":[],"gender":"m","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"linhagem de cauda de ilha extinta","affinityId":"ki","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo"]} -->
 
 ## NPC-014 — Clarice Ventura
-`gênero: f · origem: Original · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Navegador/Meteorologista · subclasse: Meteorologista · afinidade: ki · estágio: 3 · rank: B · região: Ilhas do Céu · local: LOC-009 · marcas: combatant · fonte: jogo`
+`cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Navegador/Meteorologista · estágio: 3 · rank: B · região: Ilhas do Céu · local: LOC-009 · coleção: NPC_BANK`
 **Papel:** Mestra-navegadora de Nuvem-de-Âmbar; sente o ki e voa curto.
-**Marcas:** combatente; Ilhas do Céu; navegador
-**Papel:** Nuvem-de-Âmbar
-**Onde está:** Investigando a queda de densidade da nuvem leste.
-**Personalidade:** Prática, espirituosa, ousada em voo e severa com quem desperdiça equipamento de segurança.
-**Ambição:** Mapear as correntes ascendentes que conectam LOC-009 a outras Ilhas do Céu.
-**Resumo público:** Prática, espirituosa, ousada em voo e severa com quem desperdiça equipamento de segurança.
-**Nome completo:** Clarice Sofia Ventura
-**Idade:** 44 anos
-**Aparência:** Baixa e atlética, pele bronzeada pelo sol de altitude, cabelos castanho-claros cortados no ombro.
-**Vestimentas:** Jaqueta de voo branca e dourada com cintos de segurança e óculos de lente âmbar.
-**Características marcantes:** Solta uma fita fina de pano no ar toda vez que sai de uma sala para sentir a direção da corrente.
-**Personalidade:** Prática, espirituosa, ousada em voo e severa com quem desperdiça equipamento de segurança.
-**Temperamento:** Otimista realista.
-**Valores:** Equilíbrio aéreo, curiosidade responsável e cuidado comunitário.
-**Crenças:** Veneração dos ventos antigos.
-**Medos:** A perda contínua de densidade da nuvem principal colapsar parte da cidade de LOC-009.
-**Ambições:** Mapear as correntes ascendentes que conectam LOC-009 a outras Ilhas do Céu.
-**Objetivos imediatos:** Estancar o contrabando de cristais de carga antes que enfraqueçam a sustentação da ilha central.
-**Objetivos de longo prazo:** Firmar comércio controlado com o mar abaixo sem perder autonomia política.
-**História pessoal:** Foi a mais jovem piloto de planador de LOC-009 a atravessar uma tempestade seca inteira sozinha.
-**Passado familiar:** Família tradicional de construtores de velas celestes.
-**Relações:** Troca cartas aéreas ocasionais com NPC-007 (Beatriz Alencar).
-**Alianças:** Conselho de Pilotos de LOC-009.
-**Rivalidades:** Contrabandistas de cristais e facção isolacionista extrema.
-**Contradições internas:** Ama a pureza do céu isolado, mas admite que precisa da tecnologia do mar de baixo para sobreviver.
-**Competências:** Voo em planador, leitura de pressão atmosférica, óptica e coordenação de resgate.
-**Fraquezas:** Dificuldade de respirar em ar muito úmido/pesado ao nível do mar.
-**Combate:** Mobilidade aérea e dardos de pressão (Tier B).
-**Equipamentos:** Planador dobrável de fibra leve, lentes de âmbar e corda de resgate.
-**Poderes:** Nenhum sobrenatural (maestria técnica e equipamento celeste).
-**Reputação:** Celebridade local acima das nuvens; mito para marinheiros abaixo.
-**Recursos:** Esquadra de planadores e reservas controladas de resina de âmbar.
-**Influência:** Alta nas Ilhas do Céu.
-**Situação atual:** Investigando a queda de densidade da nuvem leste.
-**Possíveis desenvolvimentos:** Pode servir de ponte aérea rara ou requisitar ajuda para estabilizar o pilar oculto.
-[mestre] **secretNote:** Encontrou o pilar oculto sob LOC-009 que vibra em sincronia com GL-013 (MYS-001).
-[mestre] **Segredos:** Encontrou o pilar oculto sob LOC-009 que vibra em sincronia com GL-013 (MYS-001).
+<!-- dados: {"_col":"NPC_BANK","_ord":175,"id":"NPC-014","name":"Clarice Ventura","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"navegador","subclass":"Meteorologista","crewClass":"Navegador/Meteorologista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ki","akumaType":null,"stage":3,"rank":"B","regionBase":"Ilhas do Céu","locId":"LOC-009","place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Ilhas do Céu","navegador"]} -->
 
 ## ANT-02 — Marechal de Doca Vítor Andrade
-`gênero: m · origem: Original · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · subclasse: Lutador · afinidade: ki · estágio: 4 · rank: A · região: Novo Mundo · local: LOC-010 · marcas: combatant, antagonist · fonte: jogo`
+`cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: A · região: Novo Mundo · local: LOC-010 · coleção: NPC_BANK`
 **Papel:** Lei do respeito prático na Bastilha: ganha quem aguenta.
-**Marcas:** combatente; Novo Mundo
+<!-- dados: {"_col":"NPC_BANK","_ord":179,"id":"ANT-02","name":"Marechal de Doca Vítor Andrade","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ki","akumaType":null,"stage":4,"rank":"A","regionBase":"Novo Mundo","locId":"LOC-010","place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":true,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo"]} -->
 
 ## pessoa-heber-dias — Heber Dias
 `cultura: Ilhas-Templo de Ki (Dragon Ball) · fonte: lore nova (pessoa comum)`

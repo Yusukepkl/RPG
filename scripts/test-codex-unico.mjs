@@ -1,6 +1,7 @@
 #!/usr/bin/env node
-// Códex único (docs/lore/codex → public/lore/codex): nada do códex do jogo nem da lore nova
-// fica de fora, o texto de mestre nunca vaza, o jogo busca e lista, e o narrador recebe trechos.
+// Códex único (docs/lore/codex → public/js/00-codex-dados.js): o jogo inteiro lê a lore daqui,
+// nada do códex do jogo nem da lore nova fica de fora, nada de lore volta a ser copiado no código,
+// o texto de mestre nunca vaza, o jogo busca e lista, e o narrador recebe trechos.
 // Roda em VM Node, sem servidor.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -8,10 +9,11 @@ import vm from 'node:vm';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import { bootGameInIsolatedVm } from './update-engine.mjs';
+import { COLECOES } from './codex/formato.mjs';
+import { lerCodex } from './codex/gerar-codex-json.mjs';
 
 const ROOT = process.cwd();
 const CODEX = path.join(ROOT, 'docs', 'lore', 'codex');
-const OUT = path.join(ROOT, 'public', 'lore', 'codex');
 const html = fs.readFileSync(path.join(ROOT, 'public', 'game.html'), 'utf8');
 const CULTURAS = ['corsarios', 'clas-de-selos', 'conventos-de-barreiras', 'reinos-de-grimorios', 'dojos-lamina-espiritual', 'guildas-de-cacadores', 'serras-da-respiracao', 'ilhas-templo-ki', 'fortalezas-ferro-negro', 'oficinas-da-troca', 'atois-dos-despertos', 'portos-de-detetives'];
 
@@ -21,12 +23,12 @@ async function t(name, fn) {
   catch (e) { failed++; console.log('FALHOU:', name, '\n  ->', e && e.message); }
 }
 
-const indice = JSON.parse(fs.readFileSync(path.join(OUT, 'indice.json'), 'utf8'));
-const listas = indice.partes.map(p => JSON.parse(fs.readFileSync(path.join(OUT, p.arquivo), 'utf8')));
-const todas = listas.flat();
+const D = lerCodex();
+const todas = D.entradas.map(([id, nome, cat, arq]) => ({ id, nome, cat, arq })).concat(D.textos.map(x => ({ id: x.id, nome: x.nome, cat: x.cat, arq: x.arq, texto: x.texto, mestre: !!x.mestre })));
 const ids = new Set(todas.map(e => e.id));
 const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap(x => x.isDirectory() ? walk(path.join(d, x.name)) : [path.join(d, x.name)]);
-const codexMd = walk(CODEX).filter(f => f.endsWith('.md')).map(f => fs.readFileSync(f, 'utf8')).join('\n');
+const mdFiles = walk(CODEX).filter(f => f.endsWith('.md'));
+const codexMd = mdFiles.map(f => fs.readFileSync(f, 'utf8')).join('\n');
 
 function boot() {
   const r = bootGameInIsolatedVm(html);
@@ -36,30 +38,34 @@ function boot() {
 const sb = boot();
 const g = (e) => JSON.parse(JSON.stringify(vm.runInContext(e, sb)) ?? 'null');
 
-await t('CU-01 o arquivo do jogo está em dia com docs/lore/codex', () => {
+await t('CU-01 o arquivo do jogo está em dia com docs/lore/codex e tem todas as coleções', () => {
   execFileSync(process.execPath, ['scripts/codex/gerar-codex-json.mjs', '--check'], { stdio: 'pipe' });
-  assert.equal(indice.total, todas.length);
   assert.equal(ids.size, todas.length, 'IDs únicos');
+  const faltam = COLECOES.map(c => c.nomeColecao).filter(n => !Array.isArray(D.colecoes[n]) || !D.colecoes[n].length);
+  assert.deepEqual(faltam, [], 'coleções que faltam no códex');
 });
 
-await t('CU-02 todo o códex do jogo está no códex único (ilhas, personagens, itens, poderes, tripulações, mundo)', () => {
-  const faltam = [];
-  const conferir = (nome, lista) => { const f = lista.filter(id => !ids.has(id)); if (f.length) faltam.push(`${nome}: ${f.length} (ex.: ${f.slice(0, 3).join(', ')})`); };
-  conferir('ilhas', g('ALL_ISLANDS.map(i => i.code)'));
-  conferir('personagens', g('NPC_BANK.map(n => n.id)'));
-  conferir('itens', g('ITEMS_CATALOG.map(i => i.id).concat(ITEM_BASES.map(i => i.id))'));
-  conferir('jutsus', g('JUTSUS_CATALOG_3000.map(j => j.id)'));
-  conferir('feitiçaria', g('JUJUTSU_CATALOG.map(j => j.id)'));
-  conferir('estágios', g('UNIVERSAL_POWERS_4.map(j => j.id)'));
-  conferir('tripulações', g('LIVING_CREWS_600.map(c => c.code || c.id)'));
-  conferir('atlas do jogo', g('[].concat(UVP_LORE_ATLAS.bestiary, UVP_LORE_ATLAS.relics, UVP_LORE_ATLAS.legends, UVP_LORE_ATLAS.mysteriesSeed, UVP_LORE_ATLAS.oathsSeed, UVP_LORE_ATLAS.secretsSeed, UVP_LORE_ATLAS.eras).map(x => x.id)'));
-  const db = 'UVP_EXPANSAO_COLOSSAL.db';
-  conferir('base canônica', g(`[].concat(${db}.npcs, ${db}.chars, ${db}.items, ${db}.organizations, ${db}.events, ${db}.mysteries, ${db}.powerSystems, ${db}.passives, ${db}.techniques, ${db}.antagonists, ${db}.eras).map(x => x.id)`));
-  const frutas = g('FRUITS_CATALOG.map(f => f.name)');
-  const nomes = new Set(todas.filter(e => e.cat === 'poderes').map(e => e.nome));
-  const semFruta = frutas.filter(n => !nomes.has(n));
-  if (semFruta.length) faltam.push('frutas: ' + semFruta.length);
-  assert.deepEqual(faltam, []);
+await t('CU-02 cada catálogo de lore do jogo é exatamente o que está no códex (ilhas, personagens, itens, poderes, bestiário, mistérios, facções, tripulações, mundo)', () => {
+  const dif = [];
+  for (const c of COLECOES) {
+    let l = g(c.expr);
+    if (!Array.isArray(l)) l = Object.entries(l).map(([k, v]) => ({ _k: k, _v: v }));
+    if (JSON.stringify(l) !== JSON.stringify(D.colecoes[c.nomeColecao])) dif.push(c.nomeColecao);
+  }
+  assert.deepEqual(dif, []);
+});
+
+await t('CU-02b a lore não volta a ser copiada no código: nenhuma frase longa do códex aparece nos módulos do jogo', () => {
+  const js = fs.readdirSync(path.join(ROOT, 'public', 'js')).filter(f => f.endsWith('.js') && !f.startsWith('00-'))
+    .map(f => fs.readFileSync(path.join(ROOT, 'public', 'js', f), 'utf8')).join('\n');
+  // Frase única de uma entrada (as que se repetem em muitas entradas são moldes de gerador, que o código pode ter).
+  const vezes = new Map();
+  const juntar = (v) => { if (typeof v === 'string') { if (v.length >= 90 && !v.includes('${')) vezes.set(v, (vezes.get(v) || 0) + 1); } else if (Array.isArray(v)) v.forEach(juntar); else if (v && typeof v === 'object') Object.values(v).forEach(juntar); };
+  Object.values(D.colecoes).forEach(juntar);
+  const frases = new Set([...vezes].filter(([, n]) => n <= 2).map(([f]) => f));
+  const copiadas = [...frases].filter(f => js.includes(f));
+  assert.ok(frases.size > 3000, 'frases: ' + frases.size);
+  assert.deepEqual(copiadas.slice(0, 5), [], copiadas.length + ' frase(s) do códex copiada(s) no código');
 });
 
 await t('CU-03 a lore nova de docs/lore entrou inteira (culturas, vozes, pessoas, história, atlas, itens)', () => {
@@ -81,16 +87,19 @@ await t('CU-03 a lore nova de docs/lore entrou inteira (culturas, vozes, pessoas
 await t('CU-04 texto de mestre nunca vai para o texto público', () => {
   const segredos = todas.filter(e => e.arq.startsWith('misterios/segredos') || e.arq.startsWith('mundo/arcos-2-a-5'));
   assert.ok(segredos.length > 20);
-  assert.ok(segredos.every(e => !e.texto), 'segredos e arcos só no campo de mestre');
-  const verdades = g('UVP_EXPANSAO_COLOSSAL.db.mysteries.map(m => m.authorTruth)').filter(Boolean);
-  const publico = todas.map(e => e.texto).join('\n');
-  assert.ok(verdades.every(v => !publico.includes(v.slice(0, 60))), 'verdade do autor fora do texto público');
+  const publico = g(`(() => { const cu = UVP_CODEX_UNICO; const out = []; let p = 1, n = 1; do { const r = cu.listar({ pagina: p, porPagina: 500 }); r.itens.forEach(i => out.push(i.texto)); n = r.paginas; p++; } while (p <= n); return out.join('\\n'); })()`);
+  assert.ok(publico.length > 1e6, 'texto público: ' + publico.length);
+  const mestre = [];
+  for (const linha of codexMd.split('\n')) if (linha.startsWith('[mestre] ')) mestre.push(linha.replace(/^\[mestre\] (\*\*[^*]+:\*\* )?/, ''));
+  const verdades = g('UVP_EXPANSAO_COLOSSAL.db.mysteries.map(m => m.authorTruth)').filter(Boolean)
+    .concat(g('UVP_LORE_ATLAS.secretsSeed.map(s => s.secret || s.truth || s.desc || "")').filter(x => x && x.length > 40));
+  assert.ok(mestre.length > 50, 'linhas de mestre: ' + mestre.length);
+  const vazou = mestre.concat(verdades).filter(v => v.length >= 40 && publico.includes(v.slice(0, 80)));
+  assert.deepEqual(vazou.slice(0, 3), [], vazou.length + ' trecho(s) de mestre no texto público');
   assert.ok(!/\[mestre\]/.test(publico));
 });
 
-await t('CU-05 o jogo carrega, busca e lista o códex único', () => {
-  const n = vm.runInContext(`UVP_CODEX_UNICO.carregarDados(${JSON.stringify(indice)}, ${JSON.stringify(listas)})`, sb);
-  assert.equal(n, todas.length);
+await t('CU-05 o jogo busca, lista e abre o códex único, com a lore livre de cada ID', () => {
   const sanji = g(`UVP_CODEX_UNICO.buscar('Sanji cozinheiro', { topK: 3 })`);
   assert.equal(sanji[0].id, 'CAN-SANJI');
   const mera = g(`UVP_CODEX_UNICO.buscar('Mera Mera no Mi', { cats: ['poderes'], topK: 3 })`);
@@ -99,7 +108,16 @@ await t('CU-05 o jogo carrega, busca e lista o códex único', () => {
   const lista = g(`UVP_CODEX_UNICO.listar({ cat: 'ilhas', mar: 'East Blue', pagina: 2, porPagina: 10 })`);
   assert.equal(lista.itens.length, 10);
   assert.ok(lista.total >= 352);
-  assert.equal(g(`UVP_CODEX_UNICO.estado().total`), todas.length);
+  const est = g('UVP_CODEX_UNICO.estado()');
+  assert.equal(est.disponivel, true);
+  assert.equal(est.colecoes, COLECOES.length);
+  assert.ok(est.total > 8000, 'entradas: ' + est.total);
+  const ilha = g(`UVP_CODEX_UNICO.obter('EB-001')`);
+  assert.equal(ilha.colecao, 'ALL_ISLANDS');
+  assert.equal(ilha.dados.code, 'EB-001');
+  assert.match(g(`UVP_CODEX_UNICO.loreDe('EB-001')`), /Atlas \(lore nova\)/);
+  assert.match(g(`UVP_CODEX_UNICO.loreDe('CAN-SANJI')`), /Voz \(lore nova\)/);
+  assert.equal(g(`UVP_CODEX_UNICO.loreDe('EB-351')`).includes('secretHook'), false, 'loreDe não traz mestre');
 });
 
 await t('CU-06 o narrador recebe até 4 trechos públicos da cena (até 600 caracteres)', () => {

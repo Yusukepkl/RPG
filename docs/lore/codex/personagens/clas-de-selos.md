@@ -24,9 +24,8 @@
 - Blocos de até 150 palavras feitos para a IA narradora dar rosto vivo às ilhas de selos.
 
 ## CAN-KONOHAMARU-SARUTOBI — Konohamaru Sarutobi
-`gênero: m · origem: Canônico · obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Combatente/Lutador · subclasse: Lutador · afinidade: chakra · estágio: 1 · rank: E · região: North Blue · marcas: combatant · fonte: jogo`
+`obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Combatente/Lutador · estágio: 1 · rank: E · região: North Blue · coleção: NPC_BANK`
 **Papel:** Aprendiz barulhento de uma vila de selos.
-**Marcas:** combatente; North Blue
 **Voz (lore nova):**
 Rank: E · Região: North Blue · Papel: Aprendiz barulhento de uma vila de selos.
 **Jeito:** Frases apressadas e cheias de entusiasmo; ritmo saltado, puxando desafios, treino e respeito de veteranos.
@@ -35,11 +34,11 @@ Rank: E · Região: North Blue · Papel: Aprendiz barulhento de uma vila de selo
 **Trato:** Desconhecido: testa para ver se é forte. Aliado: corre para ajudar. Inimigo: encara mesmo em desvantagem.
 - "Ei, você chegou de barco hoje? Me mostra um golpe bom aí que eu já consigo acompanhar!"
 - "Não me chama de moleque só porque ainda erro dois selos. Na próxima semana eu passo os veteranos!"
+<!-- dados: {"_col":"NPC_BANK","_ord":25,"id":"CAN-KONOHAMARU-SARUTOBI","name":"Konohamaru Sarutobi","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":1,"rank":"E","regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","North Blue"]} -->
 
 ## CAN-HAKU — Haku
-`gênero: m · origem: Canônico · obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Vigia/Infiltrador · subclasse: Infiltrador · afinidade: chakra · estágio: 2 · rank: C · região: North Blue · marcas: combatant · fonte: jogo`
+`obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 2 · rank: C · região: North Blue · coleção: NPC_BANK`
 **Papel:** Fiel a um único mestre; agulhas e espelhos de gelo.
-**Marcas:** combatente; North Blue; vigia
 **Voz (lore nova):**
 Rank: C · Região: North Blue · Papel: Fiel a um único mestre; agulhas e espelhos de gelo.
 **Jeito:** Frases suaves, longas e educadas; ritmo calmo de neve caindo, puxando dever, ervas e afeto.
@@ -48,11 +47,11 @@ Rank: C · Região: North Blue · Papel: Fiel a um único mestre; agulhas e espe
 **Trato:** Desconhecido: gentil e prestativo. Aliado: cuida em silêncio. Inimigo: pede desculpa antes de atacar.
 - "Se procura raiz contra febre, colhi um maço perto da ponte. A neblina aqui castiga quem chega sem agasalho."
 - "Não tenho raiva de você, capitão. Apenas não posso deixá-lo atravessar enquanto meu mestre precisar de mim."
+<!-- dados: {"_col":"NPC_BANK","_ord":26,"id":"CAN-HAKU","name":"Haku","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":2,"rank":"C","regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","North Blue","vigia"]} -->
 
 ## CAN-ZABUZA-MOMOCHI — Zabuza Momochi
-`gênero: m · origem: Canônico · obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Combatente/Espadachim · subclasse: Espadachim · afinidade: chakra · estágio: 3 · rank: B · região: North Blue · marcas: combatant · fonte: jogo`
+`obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Combatente/Espadachim · estágio: 3 · rank: B · região: North Blue · coleção: NPC_BANK`
 **Papel:** Espadachim desertor da névoa, mercenário caro.
-**Marcas:** combatente; North Blue
 **Voz (lore nova):**
 Rank: B · Região: North Blue · Papel: Espadachim desertor da névoa, mercenário caro.
 **Jeito:** Frases secas, cortantes e cínicas; ritmo lento, puxando preço, névoa e sobrevivência sem ilusão.
@@ -61,11 +60,11 @@ Rank: B · Região: North Blue · Papel: Espadachim desertor da névoa, mercená
 **Trato:** Desconhecido: mede valor em moedas. Aliado: cobra silêncio e serviço. Inimigo: avança sem discurso longo.
 - "Fala quanto paga e quem precisa cair. O resto é conversa de gente que nunca dormiu no gelo."
 - "Na neblina grossa você só ouve o próprio medo. Se tremer a mão agora, nem puxa o aço."
+<!-- dados: {"_col":"NPC_BANK","_ord":27,"id":"CAN-ZABUZA-MOMOCHI","name":"Zabuza Momochi","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":3,"rank":"B","regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","North Blue"]} -->
 
 ## CAN-IRUKA-UMINO — Iruka Umino
-`gênero: m · origem: Canônico · obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Especialista/Estrategista · subclasse: Estrategista · afinidade: chakra · estágio: 2 · rank: D · região: North Blue · marcas: combatant · fonte: jogo`
+`obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Especialista/Estrategista · estágio: 2 · rank: D · região: North Blue · coleção: NPC_BANK`
 **Papel:** Professor de academia que protege os órfãos da vila.
-**Marcas:** combatente; North Blue; especialista
 **Voz (lore nova):**
 Rank: D · Região: North Blue · Papel: Professor de academia que protege os órfãos da vila.
 **Jeito:** Frases calorosas e firmes; ritmo paciente, puxando disciplina e cuidado.
@@ -74,11 +73,11 @@ Rank: D · Região: North Blue · Papel: Professor de academia que protege os ó
 **Trato:** Desconhecido: protetor. Aliado: oferece sopa. Inimigo: defende os alunos.
 - "Se quiser conversar com os aprendizes, passa por mim primeiro. Aqui ninguém recruta garoto com promessa fácil."
 - "Acertar o selo exige calma, não pressa. Senta aí que sobrou caldo quente da cozinha da escola."
+<!-- dados: {"_col":"NPC_BANK","_ord":28,"id":"CAN-IRUKA-UMINO","name":"Iruka Umino","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Estrategista","crewClass":"Especialista/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":2,"rank":"D","regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","North Blue","especialista"]} -->
 
 ## CAN-HINATA-HYUGA — Hinata Hyuga
-`gênero: f · origem: Canônico · obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Combatente/Lutador · subclasse: Lutador · afinidade: chakra · estágio: 3 · rank: B · região: Grand Line · marcas: combatant · fonte: jogo`
+`obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Combatente/Lutador · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Herdeira tímida de um clã de olhos que veem o chakra.
-**Marcas:** combatente; Grand Line
 **Voz (lore nova):**
 Rank: B · Região: Grand Line · Papel: Herdeira tímida de um clã de olhos que veem o chakra.
 **Jeito:** Frases baixas e pausadas que firmam na crise; puxa cuidado e perseverança.
@@ -87,11 +86,11 @@ Rank: B · Região: Grand Line · Papel: Herdeira tímida de um clã de olhos qu
 **Trato:** Desconhecido: cortês e atenta. Aliado: observa ferimentos ocultos. Inimigo: postura reta e guarda fechada.
 - "Desculpe atrapalhar, o fluxo perto do armazém norte está estranho. Talvez seja bom olhar antes de ancorar."
 - "Não gosto de briga, mas não vou recuar se vocês tentarem ferir quem está atrás de mim."
+<!-- dados: {"_col":"NPC_BANK","_ord":29,"id":"CAN-HINATA-HYUGA","name":"Hinata Hyuga","aliases":[],"gender":"f","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-ROCK-LEE — Rock Lee
-`gênero: m · origem: Canônico · obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Combatente/Lutador · subclasse: Lutador · afinidade: chakra · estágio: 3 · rank: B · região: Grand Line · marcas: combatant · fonte: jogo`
+`obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Combatente/Lutador · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Não molda chakra; vence por treino e portões do corpo.
-**Marcas:** combatente; Grand Line
 **Voz (lore nova):**
 Rank: B · Região: Grand Line · Papel: Não molda chakra; vence por treino e portões do corpo.
 **Jeito:** Frases diretas, formais e cheias de ardor; ritmo cadenciado de contagem, puxando esforço, suor e disciplina.
@@ -100,11 +99,11 @@ Rank: B · Região: Grand Line · Papel: Não molda chakra; vence por treino e p
 **Trato:** Desconhecido: cumprimenta com respeito sincero. Aliado: chama para correr. Inimigo: encara com espírito limpo.
 - "Se hoje não consigo quebrar essa pedra em cem golpes, faço duzentos amanhã! Quer aquecer comigo no cais?"
 - "Não preciso de truque de selo para ficar de pé. Vamos ver se sua guarda aguenta velocidade pura."
+<!-- dados: {"_col":"NPC_BANK","_ord":30,"id":"CAN-ROCK-LEE","name":"Rock Lee","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-SHIKAMARU-NARA — Shikamaru Nara
-`gênero: m · origem: Canônico · obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Especialista/Estrategista · subclasse: Estrategista · afinidade: chakra · estágio: 3 · rank: B · região: Grand Line · marcas: combatant · fonte: jogo`
+`obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Especialista/Estrategista · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Estrategista preguiçoso que prende inimigos na sombra.
-**Marcas:** combatente; Grand Line; especialista
 **Voz (lore nova):**
 Rank: B · Região: Grand Line · Papel: Estrategista preguiçoso que prende inimigos na sombra.
 **Jeito:** Frases curtas, arrastadas e cheias de suspiros; ritmo lento, puxando problemas evitáveis, nuvens e jogadas seguintes.
@@ -113,11 +112,11 @@ Rank: B · Região: Grand Line · Papel: Estrategista preguiçoso que prende ini
 **Trato:** Desconhecido: avalia saídas e sombras. Aliado: monta o plano inteiro. Inimigo: prende antes de explicar.
 - "Que trabalheira... Se você der mais dois passos para a esquerda, entra na sombra do poste e a conversa acaba."
 - "Não precisa correr. Já fechei as três rotas de fuga do cais enquanto você escolhia o discurso."
+<!-- dados: {"_col":"NPC_BANK","_ord":31,"id":"CAN-SHIKAMARU-NARA","name":"Shikamaru Nara","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Estrategista","crewClass":"Especialista/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","especialista"]} -->
 
 ## CAN-KAKASHI-HATAKE — Kakashi Hatake
-`gênero: m · origem: Canônico · obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Capitão/Estrategista · subclasse: Estrategista · afinidade: chakra · estágio: 4 · rank: S · região: Grand Line · marcas: combatant · fonte: jogo`
+`obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Capitão/Estrategista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Mestre de equipe que copia técnicas alheias.
-**Marcas:** combatente; Grand Line; capitao
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Mestre de equipe que copia técnicas alheias.
 **Jeito:** Frases relaxadas que ficam afiadas em alerta; puxa grupo e desculpas.
@@ -126,11 +125,11 @@ Rank: S · Região: Grand Line · Papel: Mestre de equipe que copia técnicas al
 **Trato:** Desconhecido: sorriso preguiçoso sob a máscara. Aliado: confia e cobre falhas. Inimigo: olho frio e leitura imediata.
 - "Desculpa a demora, um gato preto atravessou a ponte e tive que dar a volta. Então, qual é o problema?"
 - "Quem abandona companheiro por dinheiro não dura dois mares. Pensa bem antes de sacar essa lâmina."
+<!-- dados: {"_col":"NPC_BANK","_ord":32,"id":"CAN-KAKASHI-HATAKE","name":"Kakashi Hatake","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","capitao"]} -->
 
 ## CAN-MIGHT-GUY — Might Guy
-`gênero: m · origem: Canônico · obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Combatente/Lutador · subclasse: Lutador · afinidade: chakra · estágio: 4 · rank: S · região: Grand Line · marcas: combatant · fonte: jogo`
+`obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Lutador de corpo puro, rival eterno de Kakashi.
-**Marcas:** combatente; Grand Line
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Lutador de corpo puro, rival eterno de Kakashi.
 **Jeito:** Frases sonoras e dramáticas; ritmo acelerado, puxando vigor, rivalidade saudável e garra.
@@ -139,11 +138,11 @@ Rank: S · Região: Grand Line · Papel: Lutador de corpo puro, rival eterno de 
 **Trato:** Desconhecido: empolgação instantânea. Aliado: protege como rocha. Inimigo: fúria física sem hesitação.
 - "Olha essa postura firme, capitão! Se o sangue corre quente assim, o mar inteiro fica pequeno!"
 - "Quando a conversa acaba e alguém ameaça inocentes, só o punho limpo resolve. Segura firme!"
+<!-- dados: {"_col":"NPC_BANK","_ord":33,"id":"CAN-MIGHT-GUY","name":"Might Guy","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-GAARA — Gaara
-`gênero: m · origem: Canônico · obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Capitão/Estrategista · subclasse: Estrategista · afinidade: chakra · estágio: 4 · rank: S · região: Grand Line · marcas: combatant · fonte: jogo`
+`obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Capitão/Estrategista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Líder de uma ilha de deserto que controla a areia.
-**Marcas:** combatente; Grand Line; capitao
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Líder de uma ilha de deserto que controla a areia.
 **Jeito:** Frases curtíssimas, baixas e graves; ritmo imóvel, puxando dever, proteção do povo e consequência.
@@ -152,11 +151,10 @@ Rank: S · Região: Grand Line · Papel: Líder de uma ilha de deserto que contr
 **Trato:** Desconhecido: silêncio pesado até ver intenção. Aliado: palavra firme e sem rodeio. Inimigo: cerco implacável.
 - "Água aqui vale sangue. Se respeitar as eclusas e o povo, seu navio tem passagem segura."
 - "A areia se move antes do meu comando. Não tente testar quanta paciência ainda me resta."
+<!-- dados: {"_col":"NPC_BANK","_ord":34,"id":"CAN-GAARA","name":"Gaara","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","capitao"]} -->
 
 ## CAN-KISAME-HOSHIGAKI — Kisame Hoshigaki
-`gênero: m · origem: Canônico · obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Combatente/Espadachim · subclasse: Espadachim · afinidade: chakra · estágio: 4 · rank: S · região: Novo Mundo · marcas: combatant · fonte: jogo`
-**Papel:** Espadachim de espada que devora chakra.
-**Marcas:** combatente; Novo Mundo
+`obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: S · região: Novo Mundo · coleção: NPC_BANK`
 **Voz (lore nova):**
 Rank: S · Região: Novo Mundo · Papel: Espadachim de espada que devora chakra.
 **Jeito:** Frases polidas com ironia feroz; ritmo tranquilo de predador, puxando tubarões, mentira e apetite de luta.
@@ -165,11 +163,11 @@ Rank: S · Região: Novo Mundo · Papel: Espadachim de espada que devora chakra.
 **Trato:** Desconhecido: cortesia ameaçadora. Aliado: companheiro disciplinado. Inimigo: ri enquanto drena a força.
 - "Que energia saborosa você carrega, capitão. Minha lâmina já está remexendo nas faixas só de sentir."
 - "Não leve a mal o sorriso, é só o formato da boca. Agora vamos ver se você nada melhor que corre."
+<!-- dados: {"_col":"NPC_BANK","_ord":35,"id":"CAN-KISAME-HOSHIGAKI","name":"Kisame Hoshigaki","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":4,"rank":"S","regionBase":"Novo Mundo","locId":null,"place":"","role":"Espadachim de espada que devora chakra.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo"]} -->
 
 ## CAN-JIRAIYA — Jiraiya
-`gênero: m · origem: Canônico · obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Vigia/Infiltrador · subclasse: Infiltrador · afinidade: chakra · estágio: 5 · rank: SS · região: Novo Mundo · marcas: combatant · fonte: jogo`
+`obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Sábio errante que espiona organizações e escreve livros.
-**Marcas:** combatente; Novo Mundo; vigia
 **Voz (lore nova):**
 Rank: SS · Região: Novo Mundo · Papel: Sábio errante que espiona organizações e escreve livros.
 **Jeito:** Frases boêmias de piada e virada séria; puxa boatos e livros.
@@ -178,11 +176,11 @@ Rank: SS · Região: Novo Mundo · Papel: Sábio errante que espiona organizaç�
 **Trato:** Desconhecido: finge bobo para ouvir. Aliado: conselho firme. Inimigo: sério na hora.
 - "Olha, anotei sua cara no meu rascunho de viagem! Paga uma caneca que eu te conto onde o vento anda estranho."
 - "Brincadeira tem hora, rapaz. Quando o assunto vira sangue de inocente, o velho aqui perde o humor rápido."
+<!-- dados: {"_col":"NPC_BANK","_ord":36,"id":"CAN-JIRAIYA","name":"Jiraiya","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","vigia"]} -->
 
 ## CAN-OROCHIMARU — Orochimaru
-`gênero: m · origem: Canônico · obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Inventor/Alquimista · subclasse: Alquimista · afinidade: chakra · estágio: 5 · rank: SS · região: Novo Mundo · marcas: combatant · fonte: jogo`
+`obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Inventor/Alquimista · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Cientista renegado que busca imortalidade.
-**Marcas:** combatente; Novo Mundo; inventor
 **Voz (lore nova):**
 Rank: SS · Região: Novo Mundo · Papel: Cientista renegado que busca imortalidade.
 **Jeito:** Frases longas, sibilantes e curiosas; ritmo hipnótico, puxando tempo, carne, segredos e experiências.
@@ -191,11 +189,11 @@ Rank: SS · Região: Novo Mundo · Papel: Cientista renegado que busca imortalid
 **Trato:** Desconhecido: observa como espécime. Aliado: oferece poder com preço escondido. Inimigo: testa sem pressa.
 - "Que curiosa a forma como sua tripulação mistura tradições. Quanto tempo acha que esse vigor todo dura antes de apodrecer?"
 - "Não tenho interesse em matar você hoje. Prefiro ver até onde sua ambição chega quando a dor apertar."
+<!-- dados: {"_col":"NPC_BANK","_ord":37,"id":"CAN-OROCHIMARU","name":"Orochimaru","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"inventor","subclass":"Alquimista","crewClass":"Inventor/Alquimista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","inventor"]} -->
 
 ## CAN-ITACHI-UCHIHA — Itachi Uchiha
-`gênero: m · origem: Canônico · obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Vigia/Infiltrador · subclasse: Infiltrador · afinidade: chakra · estágio: 5 · rank: SS · região: Novo Mundo · marcas: combatant · fonte: jogo`
+`obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Membro de uma organização secreta; esconde a verdade.
-**Marcas:** combatente; Novo Mundo; vigia
 **Voz (lore nova):**
 Rank: SS · Região: Novo Mundo · Papel: Membro de uma organização secreta; esconde a verdade.
 **Jeito:** Frases breves, calmas e quase sem emoção; ritmo medido, puxando ilusão, escolha e custo silencioso.
@@ -204,11 +202,10 @@ Rank: SS · Região: Novo Mundo · Papel: Membro de uma organização secreta; e
 **Trato:** Desconhecido: aviso sereno para não interferir. Aliado: distante mesmo quando protege. Inimigo: encerra sem crueldade inútil.
 - "Você enxerga apenas a superfície do que acontece neste porto. Siga seu rumo antes de virar peça de outro."
 - "Não busco luta sem propósito. Se erguer a arma, garanta que suporta o peso do que vem depois."
+<!-- dados: {"_col":"NPC_BANK","_ord":38,"id":"CAN-ITACHI-UCHIHA","name":"Itachi Uchiha","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","vigia"]} -->
 
 ## CAN-SASUKE-UCHIHA — Sasuke Uchiha
-`gênero: m · origem: Canônico · obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Combatente/Espadachim · subclasse: Espadachim · afinidade: chakra · estágio: 5 · rank: SS · região: Novo Mundo · marcas: combatant · fonte: jogo`
-**Papel:** Vingador solitário com olhos de clã.
-**Marcas:** combatente; Novo Mundo
+`obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Combatente/Espadachim · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
 **Voz (lore nova):**
 Rank: SS · Região: Novo Mundo · Papel: Vingador solitário com olhos de clã.
 **Jeito:** Frases mínimas, secas e diretas; ritmo cortado, puxando rastro, dívida e caminho próprio.
@@ -217,11 +214,11 @@ Rank: SS · Região: Novo Mundo · Papel: Vingador solitário com olhos de clã.
 **Trato:** Desconhecido: ignora se não atrapalhar. Aliado: ajuda de passagem e some. Inimigo: neutraliza antes do segundo passo.
 - "Saia da frente. Não tenho tempo para briga pequena de cais."
 - "Se sabe para onde foi quem deixou esse rastro de chakra, fala logo. Se não sabe, cala a boca."
+<!-- dados: {"_col":"NPC_BANK","_ord":39,"id":"CAN-SASUKE-UCHIHA","name":"Sasuke Uchiha","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"Vingador solitário com olhos de clã.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo"]} -->
 
 ## CAN-NARUTO-UZUMAKI — Naruto Uzumaki
-`gênero: m · origem: Canônico · obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Capitão/Carismático · subclasse: Carismático · afinidade: chakra · estágio: 5 · rank: SSS · região: Novo Mundo · marcas: combatant · fonte: jogo`
+`obra: Naruto · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Capitão/Carismático · estágio: 5 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Herói de uma vila com uma fera selada dentro de si.
-**Marcas:** combatente; Novo Mundo; capitao
 **Voz (lore nova):**
 Rank: SSS · Região: Novo Mundo · Papel: Herói de uma vila com uma fera selada dentro de si.
 **Jeito:** Frases francas e vivas; puxa promessa, laços e caldo quente.
@@ -230,48 +227,12 @@ Rank: SSS · Região: Novo Mundo · Papel: Herói de uma vila com uma fera selad
 **Trato:** Desconhecido: igual de cara. Aliado: leal. Inimigo: enfrenta, mas escuta.
 - "Ei, se estiver com fome, conheço uma barraca aqui perto com caldo quente de verdade! Depois a gente resolve essa confusão."
 - "Não vou deixar você pisar nessa vila só porque acha que tem mais força. Escolhe outro alvo ou encara a mim."
+<!-- dados: {"_col":"NPC_BANK","_ord":40,"id":"CAN-NARUTO-UZUMAKI","name":"Naruto Uzumaki","aliases":[],"gender":"m","origin":"Canônico","universe":"Naruto","culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Carismático","crewClass":"Capitão/Carismático","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","capitao"]} -->
 
 ## NPC-003 — Kaori Takeda
-`gênero: f · origem: Original · cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Especialista/Selador · subclasse: Selador · afinidade: chakra · estágio: 4 · rank: A · região: North Blue · local: LOC-003 · marcas: combatant · fonte: jogo`
+`cultura: Clãs de Selos (Naruto) · tipo: combatente · classe: Especialista/Selador · estágio: 4 · rank: A · região: North Blue · local: LOC-003 · coleção: NPC_BANK`
 **Papel:** Anciã shinobi de Névoa-Tinta, guardiã de pergaminhos selados.
-**bandException:** aposentado
-**Marcas:** combatente; North Blue; especialista
-**Papel:** Representante Shinobi de Névoa-Tinta
-**Onde está:** Tentando conter vazamentos internos sobre a câmara submersa.
-**Personalidade:** Austera, paciente, profundamente observadora e avessa a promessas vazias.
-**Ambição:** Unificar o acesso aos canais de LOC-003 sem desencadear guerra entre os 7 clãs.
-**Resumo público:** Austera, paciente, profundamente observadora e avessa a promessas vazias.
-**Nome completo:** Kaori Takeda
-**Idade:** 63 anos
-**Aparência:** Magra, postura reta, cabelos brancos presos por agulha de ardósia, olhos escuros calmos.
-**Vestimentas:** Haori cinza-escuro impermeabilizado com resina de pinheiro e sandálias de corda tratada.
-**Características marcantes:** Nunca entra em sala sem deixar a porta entreaberta por exatamente um palmo.
-**Personalidade:** Austera, paciente, profundamente observadora e avessa a promessas vazias.
-**Temperamento:** Sereno, quase imóvel — transmite pressão apenas pelo silêncio.
-**Valores:** Preservação da memória dos clãs e equilíbrio entre tradição e sobrevivência.
-**Crenças:** Caminho da Lâmina Muda.
-**Medos:** Ver os jovens de LOC-003 abandonarem as ilhas e os arquivos de selo se perderem para sempre.
-**Ambições:** Unificar o acesso aos canais de LOC-003 sem desencadear guerra entre os 7 clãs.
-**Objetivos imediatos:** Impedir que o clã mais impetuoso abra à força a gruta da Dinastia Koryo.
-**Objetivos de longo prazo:** Treinar um sucessor capaz de negociar com a Grand Line sem vender os segredos de selamento.
-**História pessoal:** Sobreviveu a três escaramuças costeiras durante a juventude; perdeu o marido em uma missão de escolta naval.
-**Passado familiar:** Descendente de escribas sobreviventes de outrora.
-**Relações:** Mentora distante de NPC-008 (ferreiro Renji); troca cartas codificadas com NPC-007.
-**Alianças:** Assembleia dos Sete Clãs e contato limitado com ORG-002.
-**Rivalidades:** Líder da facção jovem expansionista em LOC-003.
-**Contradições internas:** Pregava isolamento total, mas sabe que sem comércio externo a ilha morre em duas gerações.
-**Competências:** Selamento avançado, leitura de mentira por respiração, tática de neblina e diplomacia fria.
-**Fraquezas:** Pulmões fragilizados pelo ar gelado de décadas e lealdade excessiva aos protocolos antigos.
-**Combate:** Shinobi veterana de contenção/restrição (Tier B+; perigosa em ambiente fechado/neblina).
-**Equipamentos:** Agulhas de ardósia seladas, pergaminhos impermeáveis e sino de alerta silencioso.
-**Poderes:** SYS-003 (Chakra/Selos — nível especialista em Fuinjutsu defensivo).
-**Reputação:** Lenda discreta no North Blue; desconhecida no East Blue.
-**Recursos:** Acesso a cofres de pergaminho e fidelidade de ~40 patrulheiros.
-**Influência:** Alta dentro do North Blue clânico.
-**Situação atual:** Tentando conter vazamentos internos sobre a câmara submersa.
-**Possíveis desenvolvimentos:** Pode entregar uma cópia parcial do arquivo de outrora sob juramento, ou cair em traição interna caso os jovens rompam o acordo.
-[mestre] **secretNote:** Conhece a localização exata da câmara seca onde restam cópias da biblioteca queimada em outrora (MYS-004).
-[mestre] **Segredos:** Conhece a localização exata da câmara seca onde restam cópias da biblioteca queimada em outrora (MYS-004).
+<!-- dados: {"_col":"NPC_BANK","_ord":164,"id":"NPC-003","name":"Kaori Takeda","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Clãs de Selos (Naruto)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Selador","crewClass":"Especialista/Selador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"chakra","akumaType":null,"stage":4,"rank":"A","regionBase":"North Blue","locId":"LOC-003","place":"","role":"§Papel","bandException":"aposentado","sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","North Blue","especialista"]} -->
 
 ## pessoa-hideo-tanaka — Hideo Tanaka
 `cultura: Clãs de Selos (Naruto) · fonte: lore nova (pessoa comum)`
