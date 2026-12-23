@@ -2,7 +2,7 @@
 
 > **Status**: Direção aprovada pelo Jhon em 2026-12-20 (A · Diário de Bordo); detalhes abertos a revisão
 > **Owned By**: art-director
-> **Last Updated**: 2026-12-20
+> **Last Updated**: 2026-12-23 (ilustrações em estilo anime, ver `guia-ilustracoes.md`)
 > **Art Director Sign-Off (AD-ART-BIBLE)**: Not yet reviewed
 > **Quadro das direções**: https://claude.ai/artifact/9mR8AewteBX6vwffnUvc2V
 
@@ -28,7 +28,7 @@ Princípios:
    luz do fundo antes de inventar um acento.* Serve ao pilar "mundo vivo".
 3. **Um oceano só.** As 12 tradições aparecem como sotaques dentro da mesma
    linguagem (um ícone e uma cor de afinidade), nunca como telas com cara de outra
-   obra. *Teste: se um elemento parece tirado de outro jogo ou anime, redesenhe com a
+   obra. *Teste: se um elemento parece tirado de outra obra, redesenhe com a
    linguagem náutica.* Serve à regra "mundo único, sem multiverso".
 
 ## 2. Mood & Atmosphere
@@ -139,6 +139,8 @@ Sangue por azul `#5AA9E6` e laranja `#F08A3C`, porque todo o resto já tem texto
 
 ## 5. Character Design Direction
 
+- **Traço (decisão do Jhon, 2026-12-23):** ilustrações em estilo anime/cartunesco, com a
+  receita de `design/art/guia-ilustracoes.md`. A interface continua Diário de Bordo.
 - **Capitão:** pirata comum que cresce; o retrato começa simples e ganha peças com a
   fama (casaco, cicatriz, arma de rank alto). O cartaz de procurado é o retrato
   oficial e muda de valor e de foto com a recompensa.
@@ -185,7 +187,8 @@ Sangue por azul `#5AA9E6` e laranja `#F08A3C`, porque todo o resto já tem texto
   jornal em WebP até 1200 px de largura.
 - **Nomes:** `kebab-case`, prefixo por tipo: `icone-afinidade-clas-de-selos.svg`,
   `retrato-npc-<id>-ferido.webp`, `emblema.svg`.
-- **Pastas:** fonte da marca em `design/art/brand/`; o que o jogo carrega em
+- **Pastas:** ilustrações em `public/assets/img/`; fonte da marca em
+  `design/art/brand/`; o que o jogo carrega em
   `public/assets/brand/` quando for ligado.
 - **Peso:** ícone SVG até 4 KB; retrato até 60 KB; o jogo inteiro roda no celular
   (PlayDrop), então cada imagem conta.
