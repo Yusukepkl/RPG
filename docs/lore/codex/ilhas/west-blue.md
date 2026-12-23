@@ -3463,3 +3463,13 @@ Códex: `LOC-011`, `MYS-003`, `ITEM-005`
 **Clima e vizinhos:** Neblina rala matinal e tardes secas de vento firme.
 **Rivalidades:** Atrito recorrente com inspetores vindos diretamente de Central.
 **Fonte:** fma.fandom.com/wiki/East_City
+
+## ATO-ILH-tuneis-morlock-cais — Túneis Morlock do Cais
+`mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · subcultura: Comunidade Morlock dos Cais Baixos · tier: D–B · tipo: ilha · coleção: DESPERTOS_ILHAS`
+**Autoridade:** Conselho simples de moradores antigos
+**Economia:** Coleta de sucata útil, ervas de sombra e consertos
+**Conflito atual:** Sobreviver sob a cidade alta evitando prisões e enchentes da maré cheia.
+**História:** Rede extensa de galerias úmidas de pedra sob trapiches antigos com passagens secas escondidas.
+**Clima e vizinhos:** Umidade fria constante com goteiras regulares.
+**Rivalidades:** Desconfiança funda contra patrulhas da superfície.
+**Fonte:** x-men.fandom.com/wiki/Morlocks

@@ -4266,3 +4266,23 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Clima e vizinhos:** Clima ameno úmido com brisa perfumada do canal.
 **Rivalidades:** Desconfiança moderada contra métodos bruscos de alquimia de Amestris.
 **Fonte:** fma.fandom.com/wiki/Xing
+
+## ATO-ILH-mansao-do-refugio-alto — Mansão do Refúgio Alto
+`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · subcultura: Escola de Refúgio do Alto · tier: B–SS · tipo: ilha · coleção: DESPERTOS_ILHAS`
+**Autoridade:** Conselho de professores e mentores
+**Economia:** Ervas medicinais, livros raros e ensino discreto
+**Conflito atual:** Viver em paz sem atrair caçadores oficiais às águas calmas do jardim.
+**História:** Casarão amplo de tijolo claro cercado por pinheiros e píer escondido atrás de recife.
+**Clima e vizinhos:** Verões suaves e outonos frescos de vento manso.
+**Rivalidades:** Tensão política silenciosa com a Irmandade e fiscais da Marinha.
+**Fonte:** x-men.fandom.com/wiki/Xavier_Institute
+
+## ATO-ILH-porto-de-madripoor — Porto de Madripoor
+`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · subcultura: Salão do Clube do Inferno · tier: B–S · tipo: ilha · coleção: DESPERTOS_ILHAS`
+**Autoridade:** Sindicato de comércio e salões discretos
+**Economia:** Leilões, tecidos raros, especiarias e favores
+**Conflito atual:** Cidade alta luxuosa contrasta forte com o cais baixo cheio de contrabando.
+**História:** Enseada em degraus iluminada por lanternas vermelhas, cais sujo embaixo e terraços dourados em cima.
+**Clima e vizinhos:** Noites abafadas úmidas com chuva rápida tropical.
+**Rivalidades:** Rivalidade eterna entre mercadores ricos e contrabandistas de beco.
+**Fonte:** x-men.fandom.com/wiki/Madripoor

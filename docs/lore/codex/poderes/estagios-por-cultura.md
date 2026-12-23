@@ -273,3 +273,21 @@
 **Virada do quinto estágio:** O topo corrige estruturas inteiras com precisão limpa usando apenas o disponível.
 **Sinal do dom:** Faíscas azuladas correm silenciosas pelas linhas de giz antes da matéria mudar.
 **Fonte:** fma.fandom.com/wiki/Alchemy
+
+## ATO-EST-controle-do-gene — Disciplina e Controle do Gene
+`sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · coleção: DESPERTOS_ESTAGIOS`
+**Estágios:** Desperto Instável → Aluno de Foco → Agente de Campo → Guardião Veterano → Mestre do Próprio Dom
+**Virada do terceiro estágio:** O terceiro passo prova que o desperto não fere aliados mesmo cercado de medo.
+**Virada do quarto estágio:** Falta unir técnica limpa com leitura fria de terreno e inimigos.
+**Virada do quinto estágio:** O auge preserva precisão cirúrgica mesmo sob esgotamento físico severo.
+**Sinal do dom:** A energia biológica surge estável sem tremer vidros nem acender faíscas à toa.
+**Fonte:** x-men.fandom.com/wiki/Mutant_Classification
+
+## ATO-EST-despertar-omega — Escala Ômega e Limite Corporal
+`sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · coleção: DESPERTOS_ESTAGIOS`
+**Estágios:** Faísca Inicial → Dom Ampliado → Escala de Bairro → Escala de Ilha → Despertar Ômega
+**Virada do terceiro estágio:** Dominar área inteira exige respiração regrada e apoio emocional constante.
+**Virada do quarto estágio:** Falta conter o desgaste orgânico que ameaça apagar a consciência em combate longo.
+**Virada do quinto estágio:** Pouquíssimos nomes alcançam escala sem teto aparente na própria especialidade.
+**Sinal do dom:** O ar vibra denso antes mesmo do movimento físico começar.
+**Fonte:** x-men.fandom.com/wiki/Omega-level_Mutants

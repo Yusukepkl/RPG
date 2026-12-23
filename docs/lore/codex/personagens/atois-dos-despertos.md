@@ -329,3 +329,537 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Confere os bolsos antes de largar o casaco no cesto, porque eu não devolvo segredo."
 **Papel:** Lavadeira de uniformes; quer manter a lavanderia neutra.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":87,"id":"PESSOA-DALIA-SOARES","name":"Dália Soares","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"lavadeira de uniformes","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Novo Mundo","locId":null,"place":"Atol do Ferro Vivo","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":46,"ageGroup":"adulto","common":true,"tags":["civil","Novo Mundo"]} -->
+
+## ATO-CAN-moira-mactaggert — Moira MacTaggert
+`mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: canônico · ilha: Ilha Muir (Laboratório) · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Ilha Muir (Laboratório)
+**Facção:** Patrulha do Norte (Sede da Neblina)
+**Via e sistema:** Telepatia e Controle Mental (fator_mutante)
+**Voz:** Voz firme e prática de médica escocesa que corta ilusão com fatos clínicos simples.
+**Gesto:** Fecha o caderno de prontuário e ajeita os óculos leves antes de responder.
+**Objetivo:** Proteger registros genéticos contra espiões e garantir abrigo seguro na ilha fria.
+**Laços:** Charles Xavier e equipe da Ilha Muir.
+**Aparência:** Mulher madura de pele clara e postura serena, cabelos castanhos presos em coque frouxo com fios grisalhos, jaleco longo branco sobre suéter escuro de lã e prancheta simples junto a parede clara.
+**Fonte:** x-men.fandom.com/wiki/Moira_MacTaggert
+
+## ATO-CAN-fera-hank-mccoy — Fera (Hank McCoy)
+`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: canônico · ilha: Mansão do Refúgio Alto · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Mansão do Refúgio Alto
+**Facção:** Escola de Xavier
+**Via e sistema:** Regeneração e Sentidos Ferais (fator_mutante)
+**Voz:** Vocabulário polido e bem-humorado misturado à gentileza paciente de professor dedicado.
+**Gesto:** Ajusta os óculos redondos sobre o focinho azul enquanto vira página grossa de livro.
+**Objetivo:** Encontrar caminhos pacíficos para evitar medo e ignorância nos portos vizinhos.
+**Laços:** Charles Xavier, Ciclope e Jean Grey.
+**Aparência:** Homem robusto coberto por pelagem azul escura espessa, óculos pequenos redondos, mãos grandes e expressão estudiosa usando jaleco branco aberto sobre camisa clara em biblioteca simples.
+**Fonte:** x-men.fandom.com/wiki/Beast
+
+## ATO-CAN-anjo-warren — Anjo (Warren Worthington)
+`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: canônico · ilha: Mansão do Refúgio Alto · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Mansão do Refúgio Alto
+**Facção:** Escola de Xavier
+**Via e sistema:** Controle Climático e Ventos (fator_mutante)
+**Voz:** Tom educado e caloroso de herdeiro que prefere pagar dívidas de abrigo a exibir riqueza.
+**Gesto:** Recolhe calmamente as duas grandes asas brancas atrás dos ombros ao entrar na doca.
+**Objetivo:** Apoiar financeiramente jovens perseguidos usando barcos rápidos de resgate.
+**Laços:** Ciclope, Jean Grey e Hank McCoy.
+**Aparência:** Homem alto e atlético de pele clara, cabelos loiros ondulados médios, grandes asas brancas emplumadas dobradas nas costas e jaqueta azul simples sobre camisa branca em cais limpo.
+**Fonte:** x-men.fandom.com/wiki/Angel
+
+## ATO-CAN-psylocke-betsy — Psylocke (Betsy Braddock)
+`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: S · papel: canônico · ilha: Porto de Madripoor · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Porto de Madripoor
+**Facção:** Escola de Xavier
+**Via e sistema:** Telepatia e Controle Mental (fator_mutante)
+**Voz:** Poucas palavras calmas e firmes com postura disciplinada de vigia experiente.
+**Gesto:** Mantém os dedos próximos à faixa escura pronta para acender lâmina sutil de foco.
+**Objetivo:** Conter espiões perigosos nas docas baixas de Madripoor sem ferir civis.
+**Laços:** Logan (Wolverine) e Noturno.
+**Aparência:** Mulher esguia de pele clara e olhar atento, cabelos longos violeta-escuros lisos, roupa prática azul-escura de couro leve com faixa na cintura e botas firmes sob luz branda.
+**Fonte:** x-men.fandom.com/wiki/Psylocke
+
+## ATO-CAN-cable-nathan — Cable (Nathan Summers)
+`mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: SS · papel: canônico · ilha: Genosha (Porto Partido) · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Genosha (Porto Partido)
+**Facção:** Sobreviventes de Genosha
+**Via e sistema:** Energia Cinética e Óptica (fator_mutante)
+**Voz:** Voz áspera e cansada de veterano criado em ilhas devastadas por guerra antiga.
+**Gesto:** Apoia a coronha de madeira da espingarda pesada no ombro enquanto avalia cada saída.
+**Objetivo:** Evitar que jovens de Genosha caiam nos mesmos cercos cruéis que destruíram seu antigo lar.
+**Laços:** Ciclope e Bishop.
+**Aparência:** Homem muito largo e alto com cabelos brancos curtos e cicatriz fina no rosto, olho claro brilhante, braço esquerdo metálico fosco e colete tático cinza gasto com ombreiras firmes.
+**Fonte:** x-men.fandom.com/wiki/Cable
+
+## ATO-CAN-bishop-lucas — Bishop (Lucas Bishop)
+`mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: S · papel: canônico · ilha: Genosha (Porto Partido) · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Genosha (Porto Partido)
+**Facção:** Sobreviventes de Genosha
+**Via e sistema:** Energia Cinética e Óptica (fator_mutante)
+**Voz:** Fala grave e direta de patrulheiro sobrevivente de um posto colonial em ruínas.
+**Gesto:** Cruza os braços largos observando o horizonte cinza com desconfiança calma.
+**Objetivo:** Impedir que programas de perseguição ganhem força nos arquipélagos do Novo Mundo.
+**Laços:** Cable e Tempestade.
+**Aparência:** Homem alto e musculoso de pele negra escura, cabelos pretos curtos em tranças finas presas atrás, pequena marca escura junto ao olho e casaco longo azul-escuro sobre peitoral simples.
+**Fonte:** x-men.fandom.com/wiki/Bishop
+
+## ATO-CAN-emma-frost — Emma Frost
+`mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: SS · papel: canônico · ilha: Porto de Madripoor · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Porto de Madripoor
+**Facção:** Clube do Inferno
+**Via e sistema:** Telepatia e Controle Mental (fator_mutante)
+**Voz:** Ironia polida e cortante que esconde carinho sincero pela segurança dos jovens alunos.
+**Gesto:** Apoia o queixo sobre dedos enluvados brancos enquanto analisa cada convidado em silêncio.
+**Objetivo:** Usar ouro e contatos de salão para proteger escolas e comunidades despertas.
+**Laços:** Ciclope e Conselho de Krakoa.
+**Aparência:** Mulher elegante de pele clara e postura ereta, cabelos loiros compridos bem penteados, capa longa branca de ombro estruturado sobre casaco claro abotoado e botas brancas limpas.
+**Fonte:** x-men.fandom.com/wiki/Emma_Frost
+
+## ATO-CAN-apocalipse-en-sabah — Apocalipse (En Sabah Nur)
+`mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: SSS · papel: canônico · ilha: Cratera de Genosha · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Cratera de Genosha
+**Facção:** Conselho de Krakoa
+**Via e sistema:** Magnetismo e Moldagem de Ferro (fator_mutante)
+**Voz:** Voz profunda e antiga pregando sobrevivência dura contra fraqueza e acomodação.
+**Gesto:** Permanece imóvel com braços cruzados sob ombros maciços de armadura cinza-azulada.
+**Objetivo:** Testar se os atóis atuais têm firmeza bastante para resistir a cercos navais.
+**Laços:** Senhor Sinistro (rivalidade antiga) e Conselho de Krakoa.
+**Aparência:** Homem colossal de pele cinza-azulada firme, traços retos marcados, barba ausente, armadura antiga azul escura pesada de gola alta e capa escura caída sobre ombros largos.
+**Fonte:** x-men.fandom.com/wiki/Apocalypse
+
+## ATO-CAN-senhor-sinistro — Senhor Sinistro
+`mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: SS · papel: canônico · ilha: Porto de Madripoor · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Porto de Madripoor
+**Facção:** Clube do Inferno
+**Via e sistema:** Telepatia e Controle Mental (fator_mutante)
+**Voz:** Teatro elegante e frio sempre tratando experimentos biológicos como peças de salão.
+**Gesto:** Alisa a lapela negra brilhante soltando riso curto e vaidoso antes de anotar algo.
+**Objetivo:** Catalogar linhagens raras buscando criar corpo imune a qualquer cansaço ou ferida.
+**Laços:** Apocalipse e antigos pesquisadores.
+**Aparência:** Homem alto e pálido de cabelos pretos penteados para trás, olhos vermelhos finos discretos, capa escura recortada em tiras longas e traje azul-escuro ornamentado com pequeno losango claro no peito.
+**Fonte:** x-men.fandom.com/wiki/Mister_Sinister
+
+## ATO-CAN-juggernaut-cain — Juggernaut (Cain Marko)
+`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: SS · papel: canônico · ilha: Mansão do Refúgio Alto · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Mansão do Refúgio Alto
+**Facção:** Irmandade de Magneto
+**Via e sistema:** Regeneração e Sentidos Ferais (fator_mutante)
+**Voz:** Voz grossa impaciente que ri fácil depois de atravessar parede de pedra inteira.
+**Gesto:** Bate o punho fechado no peitoral metálico fazendo eco surdo no pátio vazio.
+**Objetivo:** Provar força bruta e conquistar descanso tranquilo longe de ordens militares.
+**Laços:** Charles Xavier (meio-irmão em atrito antigo).
+**Aparência:** Homem imenso e extremamente largo usando capacete arredondado marrom-avermelhado metálico fosco com fenda estreita, ombros pesados protegidos por placas escuras e cinturão largo de couro.
+**Fonte:** x-men.fandom.com/wiki/Juggernaut
+
+## ATO-CAN-banshee-sean — Banshee (Sean Cassidy)
+`mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: canônico · ilha: Ilha Muir (Laboratório) · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Ilha Muir (Laboratório)
+**Facção:** Patrulha do Norte (Sede da Neblina)
+**Via e sistema:** Controle Climático e Ventos (fator_mutante)
+**Voz:** Sotaque caloroso e tom protetor de veterano sempre pronto a vigiar neblina e mar.
+**Gesto:** Coloca a mão junto à gola amarela escutando o eco do vento no penhasco.
+**Objetivo:** Ajudar jovens novatos a atravessar rotas frias sem cair em emboscadas navais.
+**Laços:** Moira MacTaggert e Patrulha do Norte.
+**Aparência:** Homem maduro de pele clara sardenta, cabelos ruivos curtos e costeletas largas, casaco verde escuro com gola alta clara amarela e botas pesadas de couro.
+**Fonte:** x-men.fandom.com/wiki/Banshee
+
+## ATO-CAN-magia-illyana — Magia (Illyana Rasputin)
+`mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: SS · papel: canônico · ilha: Sede da Ilha da Neblina · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Sede da Ilha da Neblina
+**Facção:** Escola de Xavier
+**Via e sistema:** Fases, Forma e Teleporte (fator_mutante)
+**Voz:** Humor seco e olhar atento de quem aprendeu cedo a encarar o frio sem piscar.
+**Gesto:** Gira devagar o cabo simples da espada rúnica enquanto avalia a direção da bruma.
+**Objetivo:** Proteger rotas costeiras e manter seu irmão mais velho longe de perigos cegos.
+**Laços:** Colossus (irmão mais velho) e Kitty Pryde.
+**Aparência:** Jovem esguia de pele clara, cabelos loiros compridos retos com franja curta, jaqueta preta fechada com detalhe metálico simples no braço e espada longa reta apoiada no ombro.
+**Fonte:** x-men.fandom.com/wiki/Magik
+
+## ATO-CAN-dazzler-alison — Dazzler (Alison Blaire)
+`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · papel: canônico · ilha: Porto de Madripoor · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Porto de Madripoor
+**Facção:** Escola de Xavier
+**Via e sistema:** Energia Cinética e Óptica (fator_mutante)
+**Voz:** Voz leve e animada transformando música simples em coragem no cais cansado.
+**Gesto:** Ergue dois dedos acendendo pequeno ponto de luz clara ao lado do rosto.
+**Objetivo:** Fazer as pessoas verem despertos como gente comum de talento e alegria.
+**Laços:** Jubileu e Ciclope.
+**Aparência:** Mulher jovem de pele clara e sorriso franco, cabelos loiros ondulados soltos, jaqueta curta branca brilhante sobre calça azul e botas claras em cais iluminado.
+**Fonte:** x-men.fandom.com/wiki/Dazzler
+
+## ATO-CAN-polaris-lorna — Polaris (Lorna Dane)
+`mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: SS · papel: canônico · ilha: Genosha (Porto Partido) · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Genosha (Porto Partido)
+**Facção:** Irmandade de Magneto
+**Via e sistema:** Magnetismo e Moldagem de Ferro (fator_mutante)
+**Voz:** Tom firme e emotivo carregando o peso de reconstruir Genosha sem repetir erros antigos.
+**Gesto:** Fecha a mão fazendo pequenas limalhas metálicas girarem calmas acima dos dedos.
+**Objetivo:** Defender a independência do porto partido evitando guerras desnecessárias.
+**Laços:** Magneto (pai distante) e Havok.
+**Aparência:** Mulher alta de pele clara, cabelos verde-esmeralda longos ondulados, traje escuro prático com manto verde longo e luvas simples sob brisa salgada.
+**Fonte:** x-men.fandom.com/wiki/Polaris
+
+## ATO-CAN-havok-alex — Havok (Alex Summers)
+`mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: S · papel: canônico · ilha: Genosha (Porto Partido) · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Genosha (Porto Partido)
+**Facção:** Escola de Xavier
+**Via e sistema:** Energia Cinética e Óptica (fator_mutante)
+**Voz:** Voz franca e algo inquieta tentando viver além da sombra do irmão mais velho.
+**Gesto:** Mantém os braços abertos para conter calor claro saindo do centro do peito.
+**Objetivo:** Equilibrar paz e força firme na defesa de ilhas pequenas.
+**Laços:** Ciclope (irmão) e Polaris.
+**Aparência:** Homem atlético de pele clara, cabelos loiros curtos bagunçados, casaco preto fechado com pequeno círculo branco claro no centro do peito e calça escura de viagem.
+**Fonte:** x-men.fandom.com/wiki/Havok
+
+## ATO-CAN-forge — Forge
+`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: canônico · ilha: Mansão do Refúgio Alto · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Mansão do Refúgio Alto
+**Facção:** Escola de Xavier
+**Via e sistema:** Energia Cinética e Óptica (fator_mutante)
+**Voz:** Fala prática de artesão que entende mecanismos num olhar rápido.
+**Gesto:** Passa um pano limpo na lente de vidro antes de apertar o parafuso lateral.
+**Objetivo:** Criar ferramentas úteis e sensores seguros para que ninguém seja surpreendido.
+**Laços:** Tempestade e Charles Xavier.
+**Aparência:** Homem maduro de pele morena avermelhada, cabelos pretos longos presos em rabo com faixa vermelha, bigode fino, colete de oficina azul-amarelo e mão mecânica escura limpa.
+**Fonte:** x-men.fandom.com/wiki/Forge
+
+## ATO-CAN-toad-mortimer — Toad (Mortimer Toynbee)
+`mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · papel: canônico · ilha: Túneis Morlock do Cais · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Túneis Morlock do Cais
+**Facção:** Comunidade Morlock
+**Via e sistema:** Fases, Forma e Teleporte (fator_mutante)
+**Voz:** Voz baixa e desconfiada que amolece rápido quando alguém trata seu povo com respeito.
+**Gesto:** Agacha-se rápido perto do barranco apoiando as mãos nos joelhos para pular.
+**Objetivo:** Garantir rotas secas e alimento simples para os moradores sob o cais.
+**Laços:** Irmandade de Magneto e Morlocks.
+**Aparência:** Homem baixo e magro de pele esverdeada clara e olhos atentos, cabelos escuros despenteados, jaqueta cinza larga remendada e botas altas de canal.
+**Fonte:** x-men.fandom.com/wiki/Toad
+
+## ATO-CAN-pyro-st-john — Pyro (St. John Allerdyce)
+`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: canônico · ilha: Atol do Ferro Vivo · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Atol do Ferro Vivo
+**Facção:** Irmandade de Magneto
+**Via e sistema:** Energia Cinética e Óptica (fator_mutante)
+**Voz:** Tom teatral e sarcástico sempre escrevendo anotações entre uma faísca e outra.
+**Gesto:** Gira uma pequena chama acesa na palma esquerda rindo baixo.
+**Objetivo:** Escrever histórias grandiosas e provar coragem sem virar peça descartável.
+**Laços:** Irmandade de Magneto.
+**Aparência:** Homem esguio de pele clara, cabelos loiros compridos para trás, sorriso irônico, casaco longo escuro amarelo e preto com pequeno reservatório lateral preso nas costas.
+**Fonte:** x-men.fandom.com/wiki/Pyro
+
+## ATO-ORG-01 — Aldo Barqueiro
+`mar: East Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: E · papel: original · ilha: Atol da Maré Rasa · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Atol da Maré Rasa
+**Facção:** Escola de Xavier
+**Via e sistema:** Energia Cinética e Óptica (fator_mutante)
+**Voz:** Voz mansa que avisa quando a maré baixa esconde pedra lisa.
+**Aparência:** Homem de meia-idade pele clara bronzeada, cabelos castanhos curtos, camisa bege simples aberta no colarinho e calça enrolada até a canela segurando remo de madeira gasta.
+**Fonte:** adaptacao/atois-dos-despertos
+
+## ATO-ORG-02 — Nívia Professora
+`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · papel: original · ilha: Mansão do Refúgio Alto · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Mansão do Refúgio Alto
+**Facção:** Escola de Xavier
+**Via e sistema:** Telepatia e Controle Mental (fator_mutante)
+**Voz:** Fala paciente sempre lembrando jovens novatos a respirar antes de falar.
+**Aparência:** Mulher serena pele morena clara, cabelos pretos cacheados presos com grampo simples, óculos leves e blusa azul-marinho sob casaco de tricô creme no pátio.
+**Fonte:** adaptacao/atois-dos-despertos
+
+## ATO-ORG-03 — Otávio Jardineiro
+`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · papel: original · ilha: Mansão do Refúgio Alto · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Mansão do Refúgio Alto
+**Facção:** Escola de Xavier
+**Via e sistema:** Controle Climático e Ventos (fator_mutante)
+**Voz:** Poucas palavras atentas sobre chuva de outono e raiz forte.
+**Aparência:** Idoso baixo pele parda, chapéu de palha gasto, bigode branco cheio, avental de pano escuro com bolsos e tesoura pequena de poda junto ao cinto.
+**Fonte:** adaptacao/atois-dos-despertos
+
+## ATO-ORG-04 — Lígia Cozinheira
+`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: E · papel: original · ilha: Mansão do Refúgio Alto · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Mansão do Refúgio Alto
+**Facção:** Escola de Xavier
+**Via e sistema:** Energia Cinética e Óptica (fator_mutante)
+**Voz:** Humor acolhedor servindo chá doce em caneca quente aos assustados.
+**Aparência:** Mulher forte pele negra retinta, lenço estampado claro no cabelo, avental branco engomado sobre vestido azul simples e sorriso aberto diante de bandeja limpa.
+**Fonte:** adaptacao/atois-dos-despertos
+
+## ATO-ORG-05 — Cássio Aprendiz
+`mar: East Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · papel: original · ilha: Atol da Maré Rasa · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Atol da Maré Rasa
+**Facção:** Escola de Xavier
+**Via e sistema:** Fases, Forma e Teleporte (fator_mutante)
+**Voz:** Fala rápida curiosa perguntando como evitar tropeçar atravessando porta.
+**Aparência:** Rapaz adolescente pele clara sardenta, cabelos ruivos bagunçados, moletom azul-escuro simples com bolso frontal e mochila leve de lona nos ombros.
+**Fonte:** adaptacao/atois-dos-despertos
+
+## ATO-ORG-06 — Dionísio Vigia
+`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · papel: original · ilha: Mansão do Refúgio Alto · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Mansão do Refúgio Alto
+**Facção:** Escola de Xavier
+**Via e sistema:** Regeneração e Sentidos Ferais (fator_mutante)
+**Voz:** Olhar quieto que avisa passos estranhos muito antes do portão abrir.
+**Aparência:** Homem alto pele morena, cabelos castanhos curtos com barba rasa, capa leve escura sobre camisa cinza e lanterna pequena apagada na cintura.
+**Fonte:** adaptacao/atois-dos-despertos
+
+## ATO-ORG-07 — Érica Curadora
+`mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: original · ilha: Krakoa (Atol Vivo) · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Krakoa (Atol Vivo)
+**Facção:** Conselho de Krakoa
+**Via e sistema:** Controle Climático e Ventos (fator_mutante)
+**Voz:** Voz gentil cheirando a erva doce e folha recém-colhida.
+**Aparência:** Mulher alta pele parda clara, cabelos negros compridos em trança única grossa, túnica verde clara solta de fibra vegetal e pequena bolsa de frascos.
+**Fonte:** adaptacao/atois-dos-despertos
+
+## ATO-ORG-08 — Breno Diplomata
+`mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: S · papel: original · ilha: Krakoa (Atol Vivo) · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Krakoa (Atol Vivo)
+**Facção:** Conselho de Krakoa
+**Via e sistema:** Telepatia e Controle Mental (fator_mutante)
+**Voz:** Cortesia equilibrada defendendo o atol sem levantar a voz na mesa.
+**Aparência:** Homem maduro pele clara, cabelos grisalhos alinhados para trás, capa fina verde-musgo sobre colete dourado discreto e caderno limpo dobrado no braço.
+**Fonte:** adaptacao/atois-dos-despertos
+
+## ATO-ORG-09 — Suelen Botânica
+`mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · papel: original · ilha: Krakoa (Atol Vivo) · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Krakoa (Atol Vivo)
+**Facção:** Conselho de Krakoa
+**Via e sistema:** Fases, Forma e Teleporte (fator_mutante)
+**Voz:** Empolgação serena descrevendo cada broto novo que surge após chuva.
+**Aparência:** Jovem pele negra escura, cabelos crespos em dois coques altos, avental claro de lona sobre túnica verde e pequenos ramos guardados no cesto.
+**Fonte:** adaptacao/atois-dos-despertos
+
+## ATO-ORG-10 — Vasco Guardião
+`mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: original · ilha: Krakoa (Atol Vivo) · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Krakoa (Atol Vivo)
+**Facção:** Conselho de Krakoa
+**Via e sistema:** Regeneração e Sentidos Ferais (fator_mutante)
+**Voz:** Fala curta garantindo que ninguém pisa nas raízes sagradas sem aviso.
+**Aparência:** Homem robusto pele morena, barba fechada escura, faixa larga verde no peito descoberto parcialmente por túnica leve de fibra e bastão liso de madeira.
+**Fonte:** adaptacao/atois-dos-despertos
+
+## ATO-ORG-11 — Tássia Pedreira
+`mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · papel: original · ilha: Genosha (Porto Partido) · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Genosha (Porto Partido)
+**Facção:** Sobreviventes de Genosha
+**Via e sistema:** Magnetismo e Moldagem de Ferro (fator_mutante)
+**Voz:** Tom firme e direto contando cada tijolo reerguido em mutirão.
+**Aparência:** Mulher forte pele parda escura, lenço azul claro amarrado na testa, camiseta cinza suada com avental de couro e luvas grossas de obra.
+**Fonte:** adaptacao/atois-dos-despertos
+
+## ATO-ORG-12 — Gérson Pescador
+`mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · papel: original · ilha: Genosha (Porto Partido) · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Genosha (Porto Partido)
+**Facção:** Sobreviventes de Genosha
+**Via e sistema:** Controle Climático e Ventos (fator_mutante)
+**Voz:** Sabe apontar nuvem de chuva duas horas antes do vento virar.
+**Aparência:** Homem maduro pele bronzeada pelo sal, bigode grosso grisalho, camisa de linho gasto com calça arregaçada e rede leve dobrada sobre o ombro.
+**Fonte:** adaptacao/atois-dos-despertos
+
+## ATO-ORG-13 — Mirela Menina
+`mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: E · papel: original · ilha: Genosha (Porto Partido) · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Genosha (Porto Partido)
+**Facção:** Sobreviventes de Genosha
+**Via e sistema:** Energia Cinética e Óptica (fator_mutante)
+**Voz:** Voz tímida sorrindo ao acender pequenas faíscas para iluminar a mesa.
+**Aparência:** Menina jovem pele clara morena, cabelos castanhos curtos com presilha simples, blusa amarela larga e saia escura modesta segurando pequena lanterna vazia.
+**Fonte:** adaptacao/atois-dos-despertos
+
+## ATO-ORG-14 — Ítalo Ferreiro
+`mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: original · ilha: Genosha (Porto Partido) · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Genosha (Porto Partido)
+**Facção:** Irmandade de Magneto
+**Via e sistema:** Magnetismo e Moldagem de Ferro (fator_mutante)
+**Voz:** Poucas palavras pesadas sobre vigas retas que não cedem na tempestade.
+**Aparência:** Homem largo pele branca queimada de sol, cabelos escuros curtos, avental escuro longo sobre camisa preta e martelo simples de cabo liso.
+**Fonte:** adaptacao/atois-dos-despertos
+
+## ATO-ORG-15 — Cíntia Vigia
+`mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: S · papel: original · ilha: Asteroide Flutuante de Ferro · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Asteroide Flutuante de Ferro
+**Facção:** Irmandade de Magneto
+**Via e sistema:** Magnetismo e Moldagem de Ferro (fator_mutante)
+**Voz:** Disciplina fria checando bússolas e fendas no minério a cada turno.
+**Aparência:** Mulher ereta pele negra clara, cabelos pretos curtos lisos, casaco longo cinza-escuro de ombro reto e botas altas limpas sem metal solto.
+**Fonte:** adaptacao/atois-dos-despertos
+
+## ATO-ORG-16 — Heitor Ferreiro
+`mar: Ilhas do Céu · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: original · ilha: Asteroide Flutuante de Ferro · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Asteroide Flutuante de Ferro
+**Facção:** Irmandade de Magneto
+**Via e sistema:** Energia Cinética e Óptica (fator_mutante)
+**Voz:** Voz grave elogiando liga metálica que aguenta vento cortante alto.
+**Aparência:** Homem maduro pele clara robusta, barba cheia castanha, jaqueta grossa vinho fechada com cinto simples de couro escuro e luvas reforçadas.
+**Fonte:** adaptacao/atois-dos-despertos
+
+## ATO-ORG-17 — Joana Barqueira
+`mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: D · papel: original · ilha: Túneis Morlock do Cais · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Túneis Morlock do Cais
+**Facção:** Comunidade Morlock
+**Via e sistema:** Fases, Forma e Teleporte (fator_mutante)
+**Voz:** Sussurro calmo guiando botes baixos pelos arcos escuros do canal.
+**Aparência:** Mulher jovem pele parda, cabelos pretos presos sob capuz de lona cinza, capa remendada seca e vara longa de madeira para empurrar barca.
+**Fonte:** adaptacao/atois-dos-despertos
+
+## ATO-ORG-18 — Raimundo Costureiro
+`mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: E · papel: original · ilha: Túneis Morlock do Cais · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Túneis Morlock do Cais
+**Facção:** Comunidade Morlock
+**Via e sistema:** Regeneração e Sentidos Ferais (fator_mutante)
+**Voz:** Orgulho quieto costurando lona que aguenta frio de inverno inteiro.
+**Aparência:** Idoso magro pele clara pálida, óculos de aro fino, casaco grosso marrom gasto com fita de medir no pescoço e agulha simples.
+**Fonte:** adaptacao/atois-dos-despertos
+
+## ATO-ORG-19 — Kátia Sentinela
+`mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · papel: original · ilha: Túneis Morlock do Cais · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Túneis Morlock do Cais
+**Facção:** Comunidade Morlock
+**Via e sistema:** Telepatia e Controle Mental (fator_mutante)
+**Voz:** Sempre escuta eco de bota no piso acima antes de abrir a grade.
+**Aparência:** Mulher esguia pele negra escura, cabelos trançados curtos, capa preta impermeável fechada sobre blusa cinza e pequena corda enrolada na mão.
+**Fonte:** adaptacao/atois-dos-despertos
+
+## ATO-ORG-20 — Fábio Médico
+`mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · papel: original · ilha: Ilha Muir (Laboratório) · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Ilha Muir (Laboratório)
+**Facção:** Patrulha do Norte (Sede da Neblina)
+**Via e sistema:** Telepatia e Controle Mental (fator_mutante)
+**Voz:** Voz calma explicando dosagens de tônico para febre pós-despertar.
+**Aparência:** Homem jovem pele clara, cabelos castanhos curtos bem penteados, suéter cinza sob jaleco branco limpo com pequeno caderno azul no bolso.
+**Fonte:** adaptacao/atois-dos-despertos
+
+## ATO-ORG-21 — Sílvia Rastreio
+`mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: original · ilha: Sede da Ilha da Neblina · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Sede da Ilha da Neblina
+**Facção:** Patrulha do Norte (Sede da Neblina)
+**Via e sistema:** Regeneração e Sentidos Ferais (fator_mutante)
+**Voz:** Tom rápido prático conferindo óleo de pinho e mantas de emergência.
+**Aparência:** Mulher atlética pele clara corada pelo frio, cabelos loiros em trança curta, parka vermelha e branca forrada de lã e luvas escuras.
+**Fonte:** adaptacao/atois-dos-despertos
+
+## ATO-ORG-22 — Nélson Faroleiro
+`mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · papel: original · ilha: Ilha Muir (Laboratório) · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Ilha Muir (Laboratório)
+**Facção:** Patrulha do Norte (Sede da Neblina)
+**Via e sistema:** Energia Cinética e Óptica (fator_mutante)
+**Voz:** Conta histórias leves de tempestade enquanto limpa espelho de vidro.
+**Aparência:** Homem idoso pele clara enrugada, gorro escuro de lã, casaco grosso azul-escuro abotoado e lata de óleo claro segurada firme.
+**Fonte:** adaptacao/atois-dos-despertos
+
+## ATO-ORG-23 — Alana Piloto
+`mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · papel: original · ilha: Sede da Ilha da Neblina · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Sede da Ilha da Neblina
+**Facção:** Patrulha do Norte (Sede da Neblina)
+**Via e sistema:** Controle Climático e Ventos (fator_mutante)
+**Voz:** Riso curto confiante guiando barco pequeno em neblina espessa.
+**Aparência:** Jovem pele morena clara, cabelos escuros curtos sob toca de lã vermelha, casaco acolchoado branco com detalhes escuros e botas altas.
+**Fonte:** adaptacao/atois-dos-despertos
+
+## ATO-ORG-24 — Damião Porteiro
+`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · papel: original · ilha: Porto de Madripoor · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Porto de Madripoor
+**Facção:** Clube do Inferno
+**Via e sistema:** Regeneração e Sentidos Ferais (fator_mutante)
+**Voz:** Educação fria pedindo convite sem levantar um tom acima do necessário.
+**Aparência:** Homem largo pele branca, cabelos escuros lisos curtos, terno preto bem cortado com camisa branca fechada e postura imóvel junto à porta.
+**Fonte:** adaptacao/atois-dos-despertos
+
+## ATO-ORG-25 — Celeste Leiloeira
+`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: original · ilha: Porto de Madripoor · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Porto de Madripoor
+**Facção:** Clube do Inferno
+**Via e sistema:** Telepatia e Controle Mental (fator_mutante)
+**Voz:** Voz aveludada conduzindo lances altos sem jamais piscar primeiro.
+**Aparência:** Mulher elegante pele morena, cabelos pretos longos em coque alto, vestido comprido cinza-prateado sob xale branco leve e leque simples fechado.
+**Fonte:** adaptacao/atois-dos-despertos
+
+## ATO-ORG-26 — Válter Mercador
+`mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: C · papel: original · ilha: Porto de Madripoor · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Porto de Madripoor
+**Facção:** Clube do Inferno
+**Via e sistema:** Fases, Forma e Teleporte (fator_mutante)
+**Voz:** Fala mansa negociando cartas de crédito e sedas sem revelar nome.
+**Aparência:** Homem de meia-idade pele clara, bigode fino aparado, colete escuro bordado sobre camisa branca e chapéu baixo apoiado no braço.
+**Fonte:** adaptacao/atois-dos-despertos
+
+## ATO-ORG-27 — Patrícia Mensageira
+`mar: West Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · papel: original · ilha: Porto de Madripoor · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Porto de Madripoor
+**Facção:** Clube do Inferno
+**Via e sistema:** Energia Cinética e Óptica (fator_mutante)
+**Voz:** Entrega cartas seladas depressa sumindo na curva antes da resposta.
+**Aparência:** Mulher ágil pele parda, cabelos castanhos curtos, capa curta azul-petróleo sobre blusa clara e bolsa fina de couro presa ao ombro.
+**Fonte:** adaptacao/atois-dos-despertos
+
+## ATO-ORG-28 — Tadeu Oficial
+`mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: original · ilha: Zona das Sentinelas de Ferro · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Zona das Sentinelas de Ferro
+**Facção:** Programa das Sentinelas
+**Via e sistema:** Energia Cinética e Óptica (fator_mutante)
+**Voz:** Tom burocrático tenso tentando manter máquinas velhas apenas isoladas.
+**Aparência:** Homem maduro pele clara, cabelos cinzentos curtos, uniforme naval cinza-aço com quepe baixo e pasta metálica simples sob o braço.
+**Fonte:** adaptacao/atois-dos-despertos
+
+## ATO-ORG-29 — Yara Rastreadora
+`mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: A · papel: original · ilha: Terra Selvagem (Vulcão) · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Terra Selvagem (Vulcão)
+**Facção:** Sobreviventes de Genosha
+**Via e sistema:** Regeneração e Sentidos Ferais (fator_mutante)
+**Voz:** Voz firme apontando pegadas frescas no barro quente perto da mata.
+**Aparência:** Mulher musculosa pele parda avermelhada, cabelos negros compridos presos em faixa de couro, túnica leve marrom e cajado liso de madeira.
+**Fonte:** adaptacao/atois-dos-despertos
+
+## ATO-ORG-30 — Gilmar Recruta
+`mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · rank: B · papel: original · ilha: Terra Selvagem (Vulcão) · coleção: DESPERTOS_PERSONAGENS`
+**Cultura:** Atóis dos Despertos (X-Men / Marvel)
+**Ilha:** Terra Selvagem (Vulcão)
+**Facção:** Sobreviventes de Genosha
+**Via e sistema:** Controle Climático e Ventos (fator_mutante)
+**Voz:** Fala atenta lembrando todos de evitar rios ferventes durante neblina.
+**Aparência:** Jovem robusto pele negra escura, cabelos curtos crespos, colete simples de fibra bege sobre calça escura reforçada e bolsa de água.
+**Fonte:** adaptacao/atois-dos-despertos

@@ -3408,3 +3408,23 @@ Códex: `MYS-004`, `ITEM-018`
 **Clima e vizinhos:** Neve quase o ano inteiro com ventos duros constantes.
 **Rivalidades:** Rivalidade fria com oficiais de salão vindos da capital.
 **Fonte:** fma.fandom.com/wiki/Briggs
+
+## ATO-ILH-ilha-muir-laboratorio — Ilha Muir (Laboratório)
+`mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · subcultura: Patrulha do Norte (Sede da Neblina) · tier: C–S · tipo: ilha · coleção: DESPERTOS_ILHAS`
+**Autoridade:** Pesquisadora chefe e equipe médica discreta
+**Economia:** Diagnósticos biológicos, remédios frios e arquivo
+**Conflito atual:** Proteger prontuários delicados contra espiões de governos armados.
+**História:** Ilha verde ventosa de pedra cinza com farol baixo e casa de pesquisa de telhado inclinado.
+**Clima e vizinhos:** Neblina branca espessa e chuvas finas frequentes.
+**Rivalidades:** Atrito ocasional com inspetores externos pedindo acesso aos livros.
+**Fonte:** x-men.fandom.com/wiki/Muir_Island
+
+## ATO-ILH-sede-da-ilha-da-neblina — Sede da Ilha da Neblina
+`mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · subcultura: Patrulha do Norte (Sede da Neblina) · tier: B–S · tipo: ilha · coleção: DESPERTOS_ILHAS`
+**Autoridade:** Esquadrão costeiro do norte
+**Economia:** Resgate marítimo, madeira naval e peles leves
+**Conflito atual:** Garantir ajuda a náufragos sem virar braço de perseguição.
+**História:** Forte pequeno de pedra escura junto a enseada calma cercada por pinheiros nevados.
+**Clima e vizinhos:** Neve leve de inverno e noites claras geladas.
+**Rivalidades:** Rivalidade silenciosa com burocracias centrais distantes.
+**Fonte:** marvel.fandom.com/wiki/Alpha_Flight

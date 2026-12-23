@@ -897,3 +897,45 @@
 **Limite:** Carrega custo ético e risco extremo de instabilidade sem preparo longo.
 **Quem usa:** Pesquisadores renegados e antigos experimentos.
 **Fonte:** fma.fandom.com/wiki/Chimera
+
+## ATO-VIA-telepatia-e-mente — Telepatia e Controle Mental
+`sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · raridade: rara · coleção: DESPERTOS_VIAS`
+**Resumo:** Lê emoções, troca mensagens silenciosas e ergue barreiras psíquicas para proteger aliados.
+**Limite:** Esgota a mente depressa; vontade férrea e capacetes isolantes bloqueiam o contato.
+**Quem usa:** Charles Xavier, Jean Grey, Emma Frost e Psylocke.
+**Fonte:** x-men.fandom.com/wiki/Telepathy
+
+## ATO-VIA-controle-climatico — Controle Climático e Ventos
+`sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · raridade: rara · coleção: DESPERTOS_VIAS`
+**Resumo:** Altera correntes de ar, neblina, chuva e descargas elétricas em céu aberto.
+**Limite:** Perde escala em ambientes fechados e cobra fôlego real sob tempestade pesada.
+**Quem usa:** Tempestade e navegadores raros.
+**Fonte:** x-men.fandom.com/wiki/Weather_Manipulation
+
+## ATO-VIA-magnetismo-e-metal — Magnetismo e Moldagem de Ferro
+`sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · raridade: rara · coleção: DESPERTOS_VIAS`
+**Resumo:** Desvia lâminas, ergue pontes metálicas e gera campos magnéticos protetores.
+**Limite:** Totalmente inútil contra madeira, pedra, osso ou cordas vegetais puras.
+**Quem usa:** Magneto e Polaris.
+**Fonte:** x-men.fandom.com/wiki/Magnetism_Manipulation
+
+## ATO-VIA-regeneracao-e-garras — Regeneração e Sentidos Ferais
+`sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · raridade: incomum · coleção: DESPERTOS_VIAS`
+**Resumo:** Fecha cortes depressa, resiste a venenos leves e aguça olfato e audição em campo.
+**Limite:** Dor física real permanece; afogamento prolongado e fogo contínuo vencem a cura.
+**Quem usa:** Logan (Wolverine) e Dentes de Sabre.
+**Fonte:** x-men.fandom.com/wiki/Healing_Factor
+
+## ATO-VIA-energia-cinetica-e-otica — Energia Cinética e Óptica
+`sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · raridade: incomum · coleção: DESPERTOS_VIAS`
+**Resumo:** Converte foco interno em rajadas diretas, faíscas luminosas ou carga de impacto.
+**Limite:** Exige contenção disciplinada e equipamento protetor como visores de quartzo.
+**Quem usa:** Ciclope, Havok, Gambit, Jubileu e Dazzler.
+**Fonte:** x-men.fandom.com/wiki/Optic_Blasts
+
+## ATO-VIA-fases-e-teleporte — Fases, Forma e Teleporte
+`sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · raridade: incomum · coleção: DESPERTOS_VIAS`
+**Resumo:** Atravessa paredes, salta em nuvem de enxofre ou altera feições físicas rapidamente.
+**Limite:** Precisa prender fôlego em fase; salto cego arrisca choque contra obstáculo sólido.
+**Quem usa:** Kitty Pryde, Noturno, Mística e Magia.
+**Fonte:** x-men.fandom.com/wiki/Teleportation

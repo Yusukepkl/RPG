@@ -3220,6 +3220,10 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Kuro manda pela mansã
 **Marca visível:** As estacas tortas do primeiro cais pintado de azul desbotado ainda seguram redes na maré baixa.
 **Discordância:** Os velhos querem manter o atol fora de qualquer mapa comercial; os mais novos acham que esconder demais só aumenta a desconfiança.
 **Ditado local:** "Maré rasa afunda quem vem com peso demais no coração."
+**Subcultura:** Escola de Refúgio do Alto
+**Clima:** Brisa morna de verão com águas rasas claras refletindo céu limpo
+**Vizinhos e rotas:** Abrigo discreto do East Blue procurado por jovens fugindo de boatos
+**Rivalidades:** Fiscais locais às vezes tentam cobrar taxas extras sob suspeita infundada
 
 ## atlas-ilha-das-lanternas-molhadas — Ilha das Lanternas Molhadas
 `mar: East Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`

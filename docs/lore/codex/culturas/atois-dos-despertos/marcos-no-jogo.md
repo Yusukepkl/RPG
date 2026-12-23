@@ -93,3 +93,67 @@
 [mestre] **Lucrar 3:** Assinado em duas vias. {2} testa a caneta: é de pena.
 [mestre] **Assistir 2:** As brancas ganham em quatro. Nenhum dos dois avisou o outro.
 <!-- dados: {"_col":"CULTURE_MILESTONES","_ord":59,"key":"10-6","culture":10,"n":6,"title":"Duas bandeiras num mastro","region":"Novo Mundo","figures":["CAN-CHARLES-XAVIER","CAN-MAGNETO","CAN-TEMPESTADE-ORORO"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["paz","people:fac-x:3"]],"melhor":["§Fim melhor 1",["paz","people:fac-x:5","pact:fac-x|fac-mar"]],"pior":["§Fim pior 1",["shock:guerra:8","heat:fac-x:2","ferido:CAN-CHARLES-XAVIER"]],"ajudar":["Revistar o cais enquanto conversam","Alguém trouxe uma caixa que faz tique","ferida","§Ajudar 4"],"atrapalhar":["Mostrar a um as cartas do outro","Um deles lê pensamento","nome","§Atrapalhar 4","paga"],"lucrar":["Fechar o frete entre os dois atóis","O contrato proíbe prego","§Lucrar 3"],"assistir":["Olhar o tabuleiro","§Assistir 2"]}} -->
+
+## ATO-MAR-01 — A Noite das Lanternas na Mansão
+`cultura: Atóis dos Despertos (X-Men / Marvel) · região: Grand Line · figuras: ATO-CAN-fera-hank-mccoy, ATO-ORG-02 · coleção: DESPERTOS_MARCOS`
+[mestre] **Boato:** Corre conversa discreta de que estudantes novos chegaram assustados em {ilha} precisando de recepção calma.
+[mestre] **Sinal:** Lanternas amarelas balançam nas árvores de {ilha}; {1} arruma livros sob a varanda enquanto {2} acende a mesa de chá.
+[mestre] **Fim padrão 1:** Os jovens dormem em paz em {ilha} depois de ouvir histórias tranquilas sobre controle.
+[mestre] **Fim melhor 1:** {1} consegue acalmar um jovem assustado em {ilha} antes que uma janela trinque.
+[mestre] **Fim pior 1:** O susto derruba lanternas no pátio em {ilha}, chamando atenção curiosa do porto.
+[mestre] **Ajudar 1:** Trazer lenha seca e mantas extras sem fazer barulho
+[mestre] **Ajudar 4:** O gesto simples tranquiliza os alunos e abre conversa sincera.
+[mestre] **Atrapalhar 1:** Bater o sino do píer fingindo fiscalização naval
+[mestre] **Atrapalhar 4:** O medo espalha correria rápida e fecha as portas da casa.
+[mestre] **Lucrar 1:** Vender chá doce e cobertores extras a preço justo
+[mestre] **Lucrar 3:** O negócio fecha sem atrito deixando o bando bem visto.
+[mestre] **Assistir 1:** Observar da cerca baixa com as mãos nos bolsos
+[mestre] **Assistir 2:** Dá para notar como paciência vale mais que ordem dura ali.
+
+## ATO-MAR-02 — A Chegada das Flores em Genosha
+`cultura: Atóis dos Despertos (X-Men / Marvel) · região: Novo Mundo · figuras: ATO-CAN-polaris-lorna, ATO-ORG-11 · coleção: DESPERTOS_MARCOS`
+[mestre] **Boato:** Barqueiros contam que mudas raras trazidas de Krakoa chegaram para tentar alegrar as ruas de {ilha}.
+[mestre] **Sinal:** Baldes de madeira alinham-se no muro cinza de {ilha}; {1} levanta caixas metálicas enquanto {2} prepara terra escura.
+[mestre] **Fim padrão 1:** Metade dos vasos floresce em {ilha} quebrando a cor fria da pedra quebrada.
+[mestre] **Fim melhor 1:** {1} planta uma fila inteira junto ao píer em {ilha}, virando ponto de encontro alegre.
+[mestre] **Fim pior 1:** Um vendaval salgado derruba os vasos em {ilha}, frustrando o esforço da manhã.
+[mestre] **Ajudar 1:** Carregar água doce para molhar as raízes novas
+[mestre] **Ajudar 4:** O suor compensa quando as famílias sorriem junto ao muro.
+[mestre] **Atrapalhar 1:** Espalhar sal grosso perto das caixas na distração
+[mestre] **Atrapalhar 4:** As folhas murcham cedo causando bronca seca do cais.
+[mestre] **Lucrar 1:** Trocar vasos de barro reforçados por mantimentos locais
+[mestre] **Lucrar 3:** Todos saem satisfeitos com a mercadoria útil.
+[mestre] **Assistir 1:** Acompanhar em silêncio sentado sobre o cabeço do píer
+[mestre] **Assistir 2:** Mostra claramente que reconstrução também se faz de pequenos gestos.
+
+## ATO-MAR-03 — O Farol da Ilha Muir
+`cultura: Atóis dos Despertos (X-Men / Marvel) · região: North Blue · figuras: ATO-CAN-moira-mactaggert, ATO-ORG-20 · coleção: DESPERTOS_MARCOS`
+[mestre] **Boato:** Pescadores avisam que a luz alta do farol de {ilha} piscou estranho sob neblina fechada.
+[mestre] **Sinal:** Ondas cinzentas batem fortes em {ilha}; {1} revisa tubos de vidro enquanto {2} segura cordas na porta.
+[mestre] **Fim padrão 1:** A chama volta regular em {ilha} guiando dois botes cansados para casa.
+[mestre] **Fim melhor 1:** {1} limpa os espelhos e encontra falha antiga no cabo em {ilha}, evitando apagão maior.
+[mestre] **Fim pior 1:** O vidro trinca com o vento frio em {ilha}, atrasando barcos até o amanhecer.
+[mestre] **Ajudar 1:** Subir latas de óleo quente pela escada molhada
+[mestre] **Ajudar 4:** Os dedos ficam gelados mas a luz firme tranquiliza a costa.
+[mestre] **Atrapalhar 1:** Deixar a porta inferior aberta puxando rajada fria
+[mestre] **Atrapalhar 4:** A chama oscila forte rendendo bronca imediata.
+[mestre] **Lucrar 1:** Vender mechas novas e vidro fino para o farol
+[mestre] **Lucrar 3:** A troca é limpa e rende boas moedas.
+[mestre] **Assistir 1:** Esperar na enseada protegida olhando o clarão
+[mestre] **Assistir 2:** Fica evidente quanto trabalho silencioso mantém a rota segura.
+
+## ATO-MAR-04 — A Passagem de Madripoor
+`cultura: Atóis dos Despertos (X-Men / Marvel) · região: Grand Line · figuras: ATO-CAN-emma-frost, ATO-ORG-25 · coleção: DESPERTOS_MARCOS`
+[mestre] **Boato:** Mercadores sussurram sobre um leilão reservado de mapas limpos marcado no salão alto de {ilha}.
+[mestre] **Sinal:** Lanternas vermelhas refletem na água calma de {ilha}; {1} analisa convidados da escada enquanto {2} vigia o portão.
+[mestre] **Fim padrão 1:** Os lances seguem calmos em {ilha} sem briga nem confusão no cais baixo.
+[mestre] **Fim melhor 1:** {1} fecha acordo honesto protegendo rotas de refúgio em {ilha}.
+[mestre] **Fim pior 1:** Um intruso vira a mesa de chá em {ilha}, encerrando o encontro cedo.
+[mestre] **Ajudar 1:** Conferir credenciais na porta sem espalhar nomes
+[mestre] **Ajudar 4:** A discrição rende respeito valioso dentro do salão.
+[mestre] **Atrapalhar 1:** Anunciar alto os nomes de quem entra no terraço
+[mestre] **Atrapalhar 4:** A noite esfria em segundos e os seguranças mostram a saída.
+[mestre] **Lucrar 1:** Negociar informações neutras sobre ventos e correntes
+[mestre] **Lucrar 3:** O lucro sai discreto sem comprar briga.
+[mestre] **Assistir 1:** Observar o movimento da rua baixa perto do trapiche
+[mestre] **Assistir 2:** Dá para sentir que ali cada sorriso cobra preço.

@@ -75,3 +75,201 @@
 **Falsificação:** Cópias pintam vidro branco com tinta verde que descasca no calor da chama.
 **Quem procura:** Eliane Lacerda, Miriam Porto e os líderes dos refúgios do Novo Mundo.
 **Descrição:** "Uma lanterna de madeira dura e osso com vidro verde grosso sem nenhuma peça de ferro. A chama lá dentro brilha firme e calma mesmo quando o vento assobia."
+
+## ATO-ITM-01 — Visor de Quartzo Rubi
+`tipo: arma · rank: A · sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · origem: Mansão do Refúgio Alto · coleção: DESPERTOS_ITENS`
+**Origem:** Mansão do Refúgio Alto
+**Artesão:** Forge e oficinas da escola
+**Efeito:** Contém e regula rajada óptica permitindo mira reta precisa sem risco constante.
+**Custo e limite:** Sem manutenção na trava pode soltar feixe aberto.
+**Falsificação:** Vidro vermelho comum derrete ou trinca na hora.
+**Quem quer:** Ciclope.
+**Descrição curta:** Visor metálico escuro fino com lente única rubra estreita e hastes ajustáveis laterais.
+**Fonte:** x-men.fandom.com/wiki/Cyclops%27_Visor
+
+## ATO-ITM-02 — Capacete de Liga Isolante
+`tipo: reliquia · rank: S · sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · origem: Asteroide Flutuante de Ferro · coleção: DESPERTOS_ITENS`
+**Origem:** Asteroide Flutuante de Ferro
+**Artesão:** Forjas de Magneto
+**Efeito:** Impede invasão telepática comum e leitura direta de pensamentos.
+**Custo e limite:** Bloqueia também recados mentais aliados e pesa nos ombros.
+**Falsificação:** Metal comum sem liga dupla vibra diante de ondas mentais.
+**Quem quer:** Magneto.
+**Descrição curta:** Capacete arredondado metálico vinho e prata com abertura frontal curva simples.
+**Fonte:** x-men.fandom.com/wiki/Magneto%27s_Helmet
+
+## ATO-ITM-03 — Espada Rúnica de Maré
+`tipo: arma · rank: S · sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · origem: Ilha Muir (Laboratório) · coleção: DESPERTOS_ITENS`
+**Origem:** Ilha Muir (Laboratório)
+**Artesão:** Magia (Illyana)
+**Efeito:** Lâmina curva forjada para cortar barreiras mágicas simples e proteger travessias.
+**Custo e limite:** Cobra concentração emocional firme e não fere matéria sem motivo.
+**Falsificação:** Cópia de ferro polido não mantém runa acesa no fio.
+**Quem quer:** Magia (Illyana).
+**Descrição curta:** Espada longa reta de guarda clara simples com pequenos sulcos riscados perto da base.
+**Fonte:** x-men.fandom.com/wiki/Soulsword
+
+## ATO-ITM-04 — Luvas Isolantes de Couro Fino
+`tipo: ferramenta · rank: C · sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · origem: Mansão do Refúgio Alto · coleção: DESPERTOS_ITENS`
+**Origem:** Mansão do Refúgio Alto
+**Artesão:** Alfaiates da escola
+**Efeito:** Protegem mãos sensíveis evitando absorção acidental por toque direto.
+**Custo e limite:** Desgastam na ponta após uso constante no mar.
+**Falsificação:** Tecido comum rasga fácil revelando pele nua.
+**Quem quer:** Vampira e jovens despertos.
+**Descrição curta:** Par de luvas altas macias em couro amarelo fosco com costura reforçada.
+**Fonte:** x-men.fandom.com/wiki/Rogue
+
+## ATO-ITM-05 — Óculos Escuros Redondos de Rua
+`tipo: ferramenta · rank: D · sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · origem: Atol da Maré Rasa · coleção: DESPERTOS_ITENS`
+**Origem:** Atol da Maré Rasa
+**Artesão:** Oficinas locais
+**Efeito:** Protegem olhos contra clarões luminosos de faíscas e reflexo forte no convés.
+**Custo e limite:** Não bloqueiam impactos físicos nem vento forte.
+**Falsificação:** Lente fina plástica distorce horizonte de longe.
+**Quem quer:** Jubileu e marujos.
+**Descrição curta:** Óculos leves de aro amarelo estreito e lentes escuras redondas limpas.
+**Fonte:** adaptacao/atois-dos-despertos
+
+## ATO-ITM-06 — Seiva Medicinal de Krakoa
+`tipo: consumivel · rank: A · sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · origem: Krakoa (Atol Vivo) · coleção: DESPERTOS_ITENS`
+**Origem:** Krakoa (Atol Vivo)
+**Artesão:** Curadores botânicos
+**Efeito:** Acalma febre alta e ajuda recuperação após viagens longas e cortes leves.
+**Custo e limite:** Perde eficácia se fervida ou exposta a sal puro.
+**Falsificação:** Seiva comum escurece e cheira azedo fora do frasco.
+**Quem quer:** Conselho de Krakoa.
+**Descrição curta:** Frasco pequeno de vidro claro cheio de líquido verde luminoso selado com cera natural.
+**Fonte:** x-men.fandom.com/wiki/Krakoa
+
+## ATO-ITM-07 — Chá Verde de Folha Alta
+`tipo: consumivel · rank: E · sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · origem: Mansão do Refúgio Alto · coleção: DESPERTOS_ITENS`
+**Origem:** Mansão do Refúgio Alto
+**Artesão:** Cozinha do refúgio
+**Efeito:** Acalma nervos trêmulos ajudando estudantes recém-despertos a descansar em paz.
+**Custo e limite:** Não substitui sono real nem cura doença grave.
+**Falsificação:** Erva velha perde perfume antes mesmo da água ferver.
+**Quem quer:** Estudantes e professores.
+**Descrição curta:** Lata redonda simples aberta mostrando folhas verdes claras enroladas secas.
+**Fonte:** adaptacao/atois-dos-despertos
+
+## ATO-ITM-08 — Baralho Reforçado de Fibra
+`tipo: ferramenta · rank: C · sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · origem: Porto de Madripoor · coleção: DESPERTOS_ITENS`
+**Origem:** Porto de Madripoor
+**Artesão:** Oficina clandestina
+**Efeito:** Cartas flexíveis resistentes à umidade do mar ideais para treino de precisão.
+**Custo e limite:** Rasgam sob corte afiado de ferro.
+**Falsificação:** Papel barato dobra e absorve água no primeiro minuto.
+**Quem quer:** Gambit.
+**Descrição curta:** Maço compacto de cartas lisas escuras presas por faixa estreita de pano.
+**Fonte:** x-men.fandom.com/wiki/Gambit
+
+## ATO-ITM-09 — Detector de Ferro de Bolso
+`tipo: peca_navio · rank: B · sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · origem: Ilha Muir (Laboratório) · coleção: DESPERTOS_ITENS`
+**Origem:** Ilha Muir (Laboratório)
+**Artesão:** Forge e técnicos
+**Efeito:** Bússola dupla que alerta quando campo magnético altera o rumo do casco.
+**Custo e limite:** Não indica posição de inimigo sem metal.
+**Falsificação:** Bússola comum gira cega perto do atol magnético.
+**Quem quer:** Navegadores da Grand Line.
+**Descrição curta:** Caixa pequena circular de latão fosco com dois ponteiros finos sob vidro grosso.
+**Fonte:** adaptacao/atois-dos-despertos
+
+## ATO-ITM-10 — Colete de Fibra sem Metal
+`tipo: peca_navio · rank: B · sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · origem: Sede da Ilha da Neblina · coleção: DESPERTOS_ITENS`
+**Origem:** Sede da Ilha da Neblina
+**Artesão:** Oficinas do norte
+**Efeito:** Proteção leve que não sofre interferência de magnetismo nem enferruja no mar.
+**Custo e limite:** Resiste pouco a golpes contundentes muito pesados.
+**Falsificação:** Peça falsa contém rebites de ferro escondidos na costura.
+**Quem quer:** Patrulha do Norte.
+**Descrição curta:** Colete cinzento fosco trançado com tiras largas de tecido escuro e fivelas de osso.
+**Fonte:** adaptacao/atois-dos-despertos
+
+## ATO-ITM-11 — Sinalizador de Fumaça Roxa
+`tipo: consumivel · rank: D · sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · origem: Genosha (Porto Partido) · coleção: DESPERTOS_ITENS`
+**Origem:** Genosha (Porto Partido)
+**Artesão:** Oficina do cais
+**Efeito:** Marca ponto seguro de resgate na neblina sem depender de fogos altos.
+**Custo e limite:** Visível também para navios inimigos próximos.
+**Falsificação:** Tubo úmido solta apenas cheiro seco sem fumaça densa.
+**Quem quer:** Sobreviventes de Genosha.
+**Descrição curta:** Cilindro curto de papelão grosso lacrado com barbante escuro na ponta.
+**Fonte:** adaptacao/atois-dos-despertos
+
+## ATO-ITM-12 — Bússola de Cristal de Quartzo
+`tipo: ferramenta · rank: C · sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · origem: Atol do Ferro Vivo · coleção: DESPERTOS_ITENS`
+**Origem:** Atol do Ferro Vivo
+**Artesão:** Artesãos da Irmandade
+**Efeito:** Usa agulha de pedra não metálica para guiar botes perto de recifes magnéticos.
+**Custo e limite:** Menos exata em nevasca fechada ou calmaria total.
+**Falsificação:** Vidro comum não estabiliza sob campo forte.
+**Quem quer:** Irmandade.
+**Descrição curta:** Pequeno estojo de madeira clara com ponteiro de pedra rosada transparente.
+**Fonte:** adaptacao/atois-dos-despertos
+
+## ATO-ITM-13 — Manto de Lona dos Túneis
+`tipo: ferramenta · rank: E · sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · origem: Túneis Morlock do Cais · coleção: DESPERTOS_ITENS`
+**Origem:** Túneis Morlock do Cais
+**Artesão:** Costureiros Morlock
+**Efeito:** Repele goteira fria e esconde brilho de roupa clara na ronda noturna.
+**Custo e limite:** Pesado quando molhado em tempestade forte.
+**Falsificação:** Lona fina nova rasga em pedra pontuda.
+**Quem quer:** Comunidade Morlock.
+**Descrição curta:** Capa longa cinzenta escura com capuz largo e remendos simples limpos.
+**Fonte:** adaptacao/atois-dos-despertos
+
+## ATO-ITM-14 — Placa de Osso de Identificação
+`tipo: reliquia · rank: C · sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · origem: Genosha (Porto Partido) · coleção: DESPERTOS_ITENS`
+**Origem:** Genosha (Porto Partido)
+**Artesão:** Artesãos locais
+**Efeito:** Guarda nome de família e porto de origem sem atrair controle magnético.
+**Custo e limite:** Valor apenas sentimental e comunitário.
+**Falsificação:** Cópia nova não tem desgaste natural no furo do cordão.
+**Quem quer:** Exilados de Genosha.
+**Descrição curta:** Retângulo pequeno polido claro preso em cordão trançado escuro gasto.
+**Fonte:** adaptacao/atois-dos-despertos
+
+## ATO-ITM-15 — Frasco de Óleo de Pinho Frio
+`tipo: consumivel · rank: E · sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · origem: Sede da Ilha da Neblina · coleção: DESPERTOS_ITENS`
+**Origem:** Sede da Ilha da Neblina
+**Artesão:** Botica do norte
+**Efeito:** Aquece mãos rígidas pelo frio permitindo segurar cordas molhadas com firmeza.
+**Custo e limite:** Cheiro forte facilita rastreio por faro aguçado.
+**Falsificação:** Mistura barata fica pegajosa e seca na pele.
+**Quem quer:** Patrulheiros e pescadores.
+**Descrição curta:** Vidrinho baixo âmbar com tampa de cortiça simples e rótulo liso.
+**Fonte:** adaptacao/atois-dos-despertos
+
+## ATO-ITM-16 — Cajado Leve de Madeira Pura
+`tipo: arma · rank: D · sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · origem: Terra Selvagem (Vulcão) · coleção: DESPERTOS_ITENS`
+**Origem:** Terra Selvagem (Vulcão)
+**Artesão:** Artesãos nativos
+**Efeito:** Bastão elástico resistente sem nenhum prego, ótimo contra oponentes magnéticos.
+**Custo e limite:** Queima em fogo alto e pode trincar sob aço pesado.
+**Falsificação:** Madeira verde entorta úmida na primeira semana.
+**Quem quer:** Viajantes dos atóis.
+**Descrição curta:** Bastão comprido liso castanho-claro com duas faixas de couro enroladas no centro.
+**Fonte:** adaptacao/atois-dos-despertos
+
+## ATO-ITM-17 — Lente de Ampliação Telepática
+`tipo: reliquia · rank: A · sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · origem: Mansão do Refúgio Alto · coleção: DESPERTOS_ITENS`
+**Origem:** Mansão do Refúgio Alto
+**Artesão:** Forge
+**Efeito:** Aumenta alcance de mensagens mentais em áreas calmas sobre o mar aberto.
+**Custo e limite:** Não substitui treino mental e cansa se usada por horas.
+**Falsificação:** Cópia de latão simples não ressoa com o usuário.
+**Quem quer:** Charles Xavier.
+**Descrição curta:** Arco fino metálico com placa lisa clara no centro e fiação discreta.
+**Fonte:** x-men.fandom.com/wiki/Cerebro
+
+## ATO-ITM-18 — Tônico de Repouso Pós-Despertar
+`tipo: consumivel · rank: C · sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · origem: Ilha Muir (Laboratório) · coleção: DESPERTOS_ITENS`
+**Origem:** Ilha Muir (Laboratório)
+**Artesão:** Moira MacTaggert
+**Efeito:** Diminui tremores e enxaqueca depois de esforço intenso com o dom biológico.
+**Custo e limite:** Causa sono pesado por horas exigindo local seguro.
+**Falsificação:** Líquido falso tem gosto doce enjoativo e nenhum efeito.
+**Quem quer:** Médicos de atol.
+**Descrição curta:** Garrafa pequena fosca azulada com rolha firme e lacre simples de cera.
+**Fonte:** adaptacao/atois-dos-despertos

@@ -1,0 +1,386 @@
+[
+  {
+    "id": "ATO-CAN-moira-mactaggert",
+    "nome": "Moira MacTaggert",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Mulher madura de pele clara e postura serena, cabelos castanhos presos em coque frouxo com fios grisalhos, jaleco longo branco sobre suéter escuro de lã e prancheta simples junto a parede clara. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-CAN-fera-hank-mccoy",
+    "nome": "Fera (Hank McCoy)",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Homem robusto coberto por pelagem azul escura espessa, óculos pequenos redondos, mãos grandes e expressão estudiosa usando jaleco branco aberto sobre camisa clara em biblioteca simples. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-CAN-anjo-warren",
+    "nome": "Anjo (Warren Worthington)",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Homem alto e atlético de pele clara, cabelos loiros ondulados médios, grandes asas brancas emplumadas dobradas nas costas e jaqueta azul simples sobre camisa branca em cais limpo. Plano de meio-corpo limpo, foco claro nos detalhes da vestimenta, olhar atento para frente e ambiente discreto ao fundo.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-CAN-psylocke-betsy",
+    "nome": "Psylocke (Betsy Braddock)",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Mulher esguia de pele clara e olhar atento, cabelos longos violeta-escuros lisos, roupa prática azul-escura de couro leve com faixa na cintura e botas firmes sob luz branda. Enquadramento frontal em meio-corpo, iluminação natural do horário local valorizando tecidos gastos, mãos e expressão calma.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-CAN-cable-nathan",
+    "nome": "Cable (Nathan Summers)",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Homem muito largo e alto com cabelos brancos curtos e cicatriz fina no rosto, olho claro brilhante, braço esquerdo metálico fosco e colete tático cinza gasto com ombreiras firmes. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-CAN-bishop-lucas",
+    "nome": "Bishop (Lucas Bishop)",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Homem alto e musculoso de pele negra escura, cabelos pretos curtos em tranças finas presas atrás, pequena marca escura junto ao olho e casaco longo azul-escuro sobre peitoral simples. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-CAN-emma-frost",
+    "nome": "Emma Frost",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Mulher elegante de pele clara e postura ereta, cabelos loiros compridos bem penteados, capa longa branca de ombro estruturado sobre casaco claro abotoado e botas brancas limpas. Plano de meio-corpo limpo, foco claro nos detalhes da vestimenta, olhar atento para frente e ambiente discreto ao fundo.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-CAN-apocalipse-en-sabah",
+    "nome": "Apocalipse (En Sabah Nur)",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Homem colossal de pele cinza-azulada firme, traços retos marcados, barba ausente, armadura antiga azul escura pesada de gola alta e capa escura caída sobre ombros largos. Enquadramento frontal em meio-corpo, iluminação natural do horário local valorizando tecidos gastos, mãos e expressão calma.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-CAN-senhor-sinistro",
+    "nome": "Senhor Sinistro",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Homem alto e pálido de cabelos pretos penteados para trás, olhos vermelhos finos discretos, capa escura recortada em tiras longas e traje azul-escuro ornamentado com pequeno losango claro no peito. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-CAN-juggernaut-cain",
+    "nome": "Juggernaut (Cain Marko)",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Homem imenso e extremamente largo usando capacete arredondado marrom-avermelhado metálico fosco com fenda estreita, ombros pesados protegidos por placas escuras e cinturão largo de couro. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-CAN-banshee-sean",
+    "nome": "Banshee (Sean Cassidy)",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Homem maduro de pele clara sardenta, cabelos ruivos curtos e costeletas largas, casaco verde escuro com gola alta clara amarela e botas pesadas de couro. Plano de meio-corpo limpo, foco claro nos detalhes da vestimenta, olhar atento para frente e ambiente discreto ao fundo.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-CAN-magia-illyana",
+    "nome": "Magia (Illyana Rasputin)",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Jovem esguia de pele clara, cabelos loiros compridos retos com franja curta, jaqueta preta fechada com detalhe metálico simples no braço e espada longa reta apoiada no ombro. Enquadramento frontal em meio-corpo, iluminação natural do horário local valorizando tecidos gastos, mãos e expressão calma.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-CAN-dazzler-alison",
+    "nome": "Dazzler (Alison Blaire)",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Mulher jovem de pele clara e sorriso franco, cabelos loiros ondulados soltos, jaqueta curta branca brilhante sobre calça azul e botas claras em cais iluminado. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-CAN-polaris-lorna",
+    "nome": "Polaris (Lorna Dane)",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Mulher alta de pele clara, cabelos verde-esmeralda longos ondulados, traje escuro prático com manto verde longo e luvas simples sob brisa salgada. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua. Luz natural suave e ambiente coerente com o clima regional.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-CAN-havok-alex",
+    "nome": "Havok (Alex Summers)",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Homem atlético de pele clara, cabelos loiros curtos bagunçados, casaco preto fechado com pequeno círculo branco claro no centro do peito e calça escura de viagem. Plano de meio-corpo limpo, foco claro nos detalhes da vestimenta, olhar atento para frente e ambiente discreto ao fundo.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-CAN-forge",
+    "nome": "Forge",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Homem maduro de pele morena avermelhada, cabelos pretos longos presos em rabo com faixa vermelha, bigode fino, colete de oficina azul-amarelo e mão mecânica escura limpa. Enquadramento frontal em meio-corpo, iluminação natural do horário local valorizando tecidos gastos, mãos e expressão calma.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-CAN-toad-mortimer",
+    "nome": "Toad (Mortimer Toynbee)",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Homem baixo e magro de pele esverdeada clara e olhos atentos, cabelos escuros despenteados, jaqueta cinza larga remendada e botas altas de canal. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-CAN-pyro-st-john",
+    "nome": "Pyro (St. John Allerdyce)",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Homem esguio de pele clara, cabelos loiros compridos para trás, sorriso irônico, casaco longo escuro amarelo e preto com pequeno reservatório lateral preso nas costas. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ORG-01",
+    "nome": "Aldo Barqueiro",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Homem de meia-idade pele clara bronzeada, cabelos castanhos curtos, camisa bege simples aberta no colarinho e calça enrolada até a canela segurando remo de madeira gasta. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ORG-02",
+    "nome": "Nívia Professora",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Mulher serena pele morena clara, cabelos pretos cacheados presos com grampo simples, óculos leves e blusa azul-marinho sob casaco de tricô creme no pátio. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ORG-03",
+    "nome": "Otávio Jardineiro",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Idoso baixo pele parda, chapéu de palha gasto, bigode branco cheio, avental de pano escuro com bolsos e tesoura pequena de poda junto ao cinto. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ORG-04",
+    "nome": "Lígia Cozinheira",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Mulher forte pele negra retinta, lenço estampado claro no cabelo, avental branco engomado sobre vestido azul simples e sorriso aberto diante de bandeja limpa. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ORG-05",
+    "nome": "Cássio Aprendiz",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Rapaz adolescente pele clara sardenta, cabelos ruivos bagunçados, moletom azul-escuro simples com bolso frontal e mochila leve de lona nos ombros. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ORG-06",
+    "nome": "Dionísio Vigia",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Homem alto pele morena, cabelos castanhos curtos com barba rasa, capa leve escura sobre camisa cinza e lanterna pequena apagada na cintura. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ORG-07",
+    "nome": "Érica Curadora",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Mulher alta pele parda clara, cabelos negros compridos em trança única grossa, túnica verde clara solta de fibra vegetal e pequena bolsa de frascos. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ORG-08",
+    "nome": "Breno Diplomata",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Homem maduro pele clara, cabelos grisalhos alinhados para trás, capa fina verde-musgo sobre colete dourado discreto e caderno limpo dobrado no braço. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ORG-09",
+    "nome": "Suelen Botânica",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Jovem pele negra escura, cabelos crespos em dois coques altos, avental claro de lona sobre túnica verde e pequenos ramos guardados no cesto. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ORG-10",
+    "nome": "Vasco Guardião",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Homem robusto pele morena, barba fechada escura, faixa larga verde no peito descoberto parcialmente por túnica leve de fibra e bastão liso de madeira. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ORG-11",
+    "nome": "Tássia Pedreira",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Mulher forte pele parda escura, lenço azul claro amarrado na testa, camiseta cinza suada com avental de couro e luvas grossas de obra. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ORG-12",
+    "nome": "Gérson Pescador",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Homem maduro pele bronzeada pelo sal, bigode grosso grisalho, camisa de linho gasto com calça arregaçada e rede leve dobrada sobre o ombro. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ORG-13",
+    "nome": "Mirela Menina",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Menina jovem pele clara morena, cabelos castanhos curtos com presilha simples, blusa amarela larga e saia escura modesta segurando pequena lanterna vazia. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ORG-14",
+    "nome": "Ítalo Ferreiro",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Homem largo pele branca queimada de sol, cabelos escuros curtos, avental escuro longo sobre camisa preta e martelo simples de cabo liso. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ORG-15",
+    "nome": "Cíntia Vigia",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Mulher ereta pele negra clara, cabelos pretos curtos lisos, casaco longo cinza-escuro de ombro reto e botas altas limpas sem metal solto. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ORG-16",
+    "nome": "Heitor Ferreiro",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Homem maduro pele clara robusta, barba cheia castanha, jaqueta grossa vinho fechada com cinto simples de couro escuro e luvas reforçadas. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ORG-17",
+    "nome": "Joana Barqueira",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Mulher jovem pele parda, cabelos pretos presos sob capuz de lona cinza, capa remendada seca e vara longa de madeira para empurrar barca. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ORG-18",
+    "nome": "Raimundo Costureiro",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Idoso magro pele clara pálida, óculos de aro fino, casaco grosso marrom gasto com fita de medir no pescoço e agulha simples. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ORG-19",
+    "nome": "Kátia Sentinela",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Mulher esguia pele negra escura, cabelos trançados curtos, capa preta impermeável fechada sobre blusa cinza e pequena corda enrolada na mão. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ORG-20",
+    "nome": "Fábio Médico",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Homem jovem pele clara, cabelos castanhos curtos bem penteados, suéter cinza sob jaleco branco limpo com pequeno caderno azul no bolso. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ORG-21",
+    "nome": "Sílvia Rastreio",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Mulher atlética pele clara corada pelo frio, cabelos loiros em trança curta, parka vermelha e branca forrada de lã e luvas escuras. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ORG-22",
+    "nome": "Nélson Faroleiro",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Homem idoso pele clara enrugada, gorro escuro de lã, casaco grosso azul-escuro abotoado e lata de óleo claro segurada firme. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ORG-23",
+    "nome": "Alana Piloto",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Jovem pele morena clara, cabelos escuros curtos sob toca de lã vermelha, casaco acolchoado branco com detalhes escuros e botas altas. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ORG-24",
+    "nome": "Damião Porteiro",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Homem largo pele branca, cabelos escuros lisos curtos, terno preto bem cortado com camisa branca fechada e postura imóvel junto à porta. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ORG-25",
+    "nome": "Celeste Leiloeira",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Mulher elegante pele morena, cabelos pretos longos em coque alto, vestido comprido cinza-prateado sob xale branco leve e leque simples fechado. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ORG-26",
+    "nome": "Válter Mercador",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Homem de meia-idade pele clara, bigode fino aparado, colete escuro bordado sobre camisa branca e chapéu baixo apoiado no braço. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ORG-27",
+    "nome": "Patrícia Mensageira",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Mulher ágil pele parda, cabelos castanhos curtos, capa curta azul-petróleo sobre blusa clara e bolsa fina de couro presa ao ombro. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ORG-28",
+    "nome": "Tadeu Oficial",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Homem maduro pele clara, cabelos cinzentos curtos, uniforme naval cinza-aço com quepe baixo e pasta metálica simples sob o braço. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ORG-29",
+    "nome": "Yara Rastreadora",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Mulher musculosa pele parda avermelhada, cabelos negros compridos presos em faixa de couro, túnica leve marrom e cajado liso de madeira. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ORG-30",
+    "nome": "Gilmar Recruta",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
+    "aparencia": "Jovem robusto pele negra escura, cabelos curtos crespos, colete simples de fibra bege sobre calça escura reforçada e bolsa de água. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  }
+]

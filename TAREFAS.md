@@ -24,7 +24,7 @@ Lista de conferência: `docs/lore/codex/guias/_culturas-inventario.md` (`2.040` 
 | 8 | Ilhas-Templo de Ki (`ilhas-templo-ki` / `TKI`) | 170 / 170 | 90 / 90 | Concluído |
 | 9 | Fortalezas do Ferro Negro (`fortalezas-ferro-negro` / `FER`) | 170 / 170 | 90 / 90 | Concluído |
 | 10 | Oficinas da Troca (`oficinas-da-troca` / `OFI`) | 170 / 170 | 90 / 90 | Concluído |
-| 11 | Atóis dos Despertos (`atois-dos-despertos` / `ATO`) | 0 / 170 | 0 / 90 | Pendente |
+| 11 | Atóis dos Despertos (`atois-dos-despertos` / `ATO`) | 170 / 170 | 90 / 90 | Concluído |
 | 12 | Portos de Detetives (`portos-de-detetives` / `DET`) | 0 / 170 | 0 / 90 | Pendente |
 | 13 | Conferência final (12 culturas × inventário = 0 lacunas) e PR | 0 / 2.040 | 0 / 1.080 | Pendente |
 
@@ -45,10 +45,11 @@ Lista de conferência: `docs/lore/codex/guias/_culturas-inventario.md` (`2.040` 
   - *Ilhas-Templo de Ki:* **Selo Shinobi** nunca afeta `ki`, detecção de presença não lê máquinas nem civis sem treino, **Semente Verde** rara de recuperação e zonas perigosas (`TKI-ZNP-sala-do-tempo-branco`, `TKI-ZNP-vale-dos-imperadores-ki`, `TKI-ZNP-atol-da-celula-arena`).
   - *Fortalezas do Ferro Negro:* peso físico/recarga de **besta e mão de ferro**, círculos de **sal** e bruxaria de floresta com tempo de preparo, conexão cruzada com `atlas-nucleo-do-abismo-vermelho-o-campanario-submerso` e zonas perigosas (`FER-ZNP-eclipse-do-lago-rubro`, `FER-ZNP-abismo-da-conviccao`, `FER-ZNP-citadela-da-mao-escura`).
   - *Oficinas da Troca:* **Troca Equivalente** estrita (exige matéria disponível), manutenção/óleo de **Automail** contra frio e maresia, **Alcahestria** dependente de corrente contínua no solo, **alquimia de chama** bloqueada por chuva/umidade e zonas perigosas (`OFI-ZNP-laboratorio-cinco-subsolo`, `OFI-ZNP-portao-da-verdade-abismo`, `OFI-ZNP-tuneis-do-circulo-nacional`).
+  - *Atóis dos Despertos:* `fator_mutante` puramente biológico (sem anulação por Kairouseki, Anti-Magia nem Selo Shinobi), controle genético em telepatia/magnetismo/clima/fases, escala Ômega com desgaste corporal severo e zonas perigosas (`ATO-ZNP-cratera-de-genosha`, `ATO-ZNP-zona-das-sentinelas-ferro`, `ATO-ZNP-terra-selvagem-caldeira`).
 
-## Testes rodados (último lote: Lote 10 — Oficinas da Troca)
+## Testes rodados (último lote: Lote 11 — Atóis dos Despertos)
 
-- `npm run codex`: `10.524` entradas, hash `5c54c9a9fae73a45`.
+- `npm run codex`: `10.703` entradas, hash `694aa61e08378b35`.
 - `node scripts/test-codex-unico.mjs`: `8/8 APROVADOS`.
 - `node scripts/test-culturas.mjs`: `27/27 testes passaram`.
-- `audit_culturas12.py --lote oficinas-da-troca`: `inv=170 faltando=0 fichas_exp=90`, `0 erros`.
+- `audit_culturas12.py --lote atois-dos-despertos`: `inv=170 faltando=0 fichas_exp=90`, `0 erros`.

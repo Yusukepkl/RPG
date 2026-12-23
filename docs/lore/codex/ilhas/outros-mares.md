@@ -295,6 +295,10 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 **Marca visível:** A solda grossa em zigue-zague no domo central ainda brilha esverdeada sob as lanternas.
 **Discordância:** Os moradores de cima acham loucura viver tão fundo; os mergulhadores garantem que a pressão da fenda é mais honesta que qualquer corte.
 **Ditado local:** "Na Fenda Azul, quem segura a corda do outro não pergunta a origem."
+**Subcultura:** Conselho do Atol Vivo de Krakoa
+**Clima:** Correntes frias profundas sob nuvens baixas azuis e névoa salina
+**Vizinhos e rotas:** Escala submersa delicada entre os recifes abissais e os atóis externos
+**Rivalidades:** Pescadores disputam direitos de mergulho junto aos corais luminosos
 
 ## atlas-bolha-dos-revestidores-de-fundo — Bolha dos Revestidores de Fundo
 `mar: Ilha dos Homens-Peixe e recifes abissais · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -1652,3 +1656,30 @@ Códex: `MYS-001`, `EVT-006`
 **História:** Obra clandestina escavada por gerações para ligar pontos estratégicos das ilhas.
 **Fonte:** fma.fandom.com/wiki/Amestrian_Transmutation_Circle
 [mestre] **Segredo:** Sinais gravados nas vigas revelam exatamente onde as junções principais ainda vibram.
+
+## ATO-ZNP-cratera-de-genosha — Cratera de Genosha
+`mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · zona: Zona Perigosa · tier: SSS · coleção: DESPERTOS_ZONAS`
+**Autoridade:** Nenhuma autoridade; cercada por boias de aviso.
+**Perigo ambiental:** Muralhas derretidas, bolsões de calor residual e nuvens de cinza carregadas de metal torcido.
+**Criaturas e eventos:** Criaturas envolvidas: Caranguejo Blindado de Genosha e Sentinela Caça-Ferro. Eventos: tempestade metálica, eco de alarme e resgate urgente.
+**História:** Ruína sombria que lembra a destruição da antiga tentativa de pátria segura.
+**Fonte:** x-men.fandom.com/wiki/Genosha
+[mestre] **Segredo:** No fundo da cratera ainda descansam registros intactos das famílias salvas na véspera.
+
+## ATO-ZNP-zona-das-sentinelas-ferro — Zona das Sentinelas de Ferro
+`mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · zona: Zona Perigosa · tier: SS · coleção: DESPERTOS_ZONAS`
+**Autoridade:** Interditada por acordos de segurança naval.
+**Perigo ambiental:** Recife gelado cheio de carcaças metálicas ativas que disparam alerta a qualquer sinal biológico.
+**Criaturas e eventos:** Criaturas envolvidas: Sentinela Caça-Ferro e Águia de Alumínio. Eventos: varredura automática, chuva de faíscas e cerco frio.
+**História:** Antigo depósito abandonado onde máquinas velhas continuam cumprindo ordens antigas.
+**Fonte:** x-men.fandom.com/wiki/Sentinels
+[mestre] **Segredo:** O comando central original desligou há anos mas um relé subterrâneo segue reativando unidades.
+
+## ATO-ZNP-terra-selvagem-caldeira — Caldeira da Terra Selvagem
+`mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · zona: Zona Perigosa · tier: SS · coleção: DESPERTOS_ZONAS`
+**Autoridade:** Vigiada apenas por rastreadores nativos.
+**Perigo ambiental:** Fumaça vulcânica espessa, rios ferventes e vegetação gigante onde bússolas giram sem parar.
+**Criaturas e eventos:** Criaturas envolvidas: Dinossauro da Terra Selvagem e Tigre de Dentes-de-Sabre da Selva. Eventos: erupção curta, caçada súbita e trilha fechada.
+**História:** Núcleo quente oculto no coração da ilha pré-histórica cercada de gelo.
+**Fonte:** x-men.fandom.com/wiki/Savage_Land
+[mestre] **Segredo:** As nascentes térmicas escondem veios raros de metal que repelem interferência magnética.

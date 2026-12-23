@@ -3678,6 +3678,10 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 **Marca visível:** Pontes inteiras de aço retorcido ainda ficam curvadas no ar sobre a lagoa cinzenta sem tocar o chão.
 **Discordância:** Uns veem o atol como único lugar seguro contra caçadores; outros temem que tanta sucata suspensa acabe caindo sobre as casas.
 **Ditado local:** "No Ferro Vivo, prego no bolso pesa mais que âncora."
+**Subcultura:** Irmandade do Ferro e do Mar
+**Clima:** Vento seco elétrico sobre areia escura rica em partículas de minério
+**Vizinhos e rotas:** Ponto estratégico do Novo Mundo ligado ao Asteroide Flutuante de Ferro
+**Rivalidades:** Patrulhas navais mantêm distância temendo bússolas desreguladas
 
 ## atlas-cratera-do-punho-do-ceu — Cratera do Punho do Céu
 `mar: Novo Mundo · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3871,3 +3875,33 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 **Clima e vizinhos:** Frio úmido severo e mar escuro quebrando firme nas rochas.
 **Rivalidades:** Vigília armada contra patrulhas da Santa Sé e monstros do abismo.
 **Fonte:** adaptacao/fortalezas-ferro-negro
+
+## ATO-ILH-krakoa-atol-vivo — Krakoa (Atol Vivo)
+`mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · subcultura: Conselho do Atol Vivo de Krakoa · tier: A–SSS · tipo: ilha · coleção: DESPERTOS_ILHAS`
+**Autoridade:** Conselho circular de líderes despertos
+**Economia:** Flores medicinais, frutos raros e resinas
+**Conflito atual:** Equilibrar paz interna entre velhos inimigos dividindo o mesmo jardim.
+**História:** Grande atol circular coberto por árvores gigantes vivas e cais naturais de raiz trançada.
+**Clima e vizinhos:** Brisa perfumada morna sob céu tropical firme.
+**Rivalidades:** Desconfiança de governos externos contra autonomia plena da ilha.
+**Fonte:** x-men.fandom.com/wiki/Krakoa
+
+## ATO-ILH-genosha-porto-partido — Genosha (Porto Partido)
+`mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · subcultura: Sobreviventes de Genosha · tier: B–SS · tipo: ilha · coleção: DESPERTOS_ILHAS`
+**Autoridade:** Conselho local de reconstrução
+**Economia:** Pesca de costa, sucata aproveitada e reparos
+**Conflito atual:** Reconstruir bairros inteiros mantendo vigia contra antigos inimigos.
+**História:** Muralhas quebradas de cimento cinza cercadas por barracas novas e píeres de madeira.
+**Clima e vizinhos:** Vento salgado constante sobre águas cinzentas agitadas.
+**Rivalidades:** Tensão severa diante de qualquer bandeira armada sem aviso prévio.
+**Fonte:** x-men.fandom.com/wiki/Genosha
+
+## ATO-ILH-terra-selvagem-vulcao — Terra Selvagem (Vulcão)
+`mar: Novo Mundo · cultura: Atóis dos Despertos (X-Men / Marvel) · subcultura: Sobreviventes de Genosha · tier: A–SS · tipo: ilha · coleção: DESPERTOS_ILHAS`
+**Autoridade:** Clãs nativos isolados e expedições raras
+**Economia:** Plantas primitivas, âmbar e madeira dura
+**Conflito atual:** Impedir que caçadores gananciosos destruam o vale quente protegido pelo gelo.
+**História:** Caldeira verde exuberante cercada por picos nevados e rios quentes cheios de vapor.
+**Clima e vizinhos:** Calor úmido dentro da selva sob paredes externas glaciais.
+**Rivalidades:** Rivalidade entre protetores locais e mercenários invasores.
+**Fonte:** x-men.fandom.com/wiki/Savage_Land

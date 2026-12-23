@@ -538,6 +538,7 @@
 **Troca:** Atóis fornecem barcos silenciosos de madeira pura e peixe fresco; portos fornecem capas de chuva, livros usados e jornais.
 **Pelas costas:** "No Porto de Cobre tem cartel demais, mas quando um vigia honesto estende a mão, não solta."
 **Cena de porto:** No Porto de Cobre, uma barqueira de neblina passa um maço de jornais e um aviso de patrulha para uma prima vinda do Refúgio de Raiz-Dura.
+**História do laço:** Detetives discretos ajudam a esconder famílias perseguidas nos becos escuros das docas.
 
 ## COR-LAC-runeterra — Corsários × Runeterra
 `cultura: Corsários (One Piece) · par: Runeterra · coleção: CORSARIOS_LACOS`
@@ -628,3 +629,12 @@
 **Pelas costas:** "Os inventores de lá exageram no brilho dourado, mas fazem parafuso que não solta em tempestade."
 **Cena de porto:** Numa bancada aberta perto do guindaste, uma mecânica de bandana compara molas finas com uma aprendiz de Piltover.
 **História do laço:** Uma feira técnica conjunta salvou rotas mercantes no inverno ao padronizar peças de leme.
+
+## ATO-LAC-runeterra — Atóis dos Despertos × Runeterra
+`cultura: Atóis dos Despertos (X-Men / Marvel) · par: Runeterra · coleção: DESPERTOS_LACOS`
+**Tom:** desconfiança
+**Motivo:** A lembrança de perseguições oficiais faz os despertos olharem com cautela para os fiscais rígidos de Demacia.
+**Troca:** Seiva medicinal, tecidos leves de fibra e cartas sobre correntes isoladas.
+**Pelas costas:** "Quem promete segurança trancando gente diferente nunca para na primeira porta."
+**Cena de porto:** Num cais silencioso de pedra, um vigia de luvas amarelas acompanha de longe a ronda organizada de sentinelas.
+**História do laço:** Um mal-entendido num posto costeiro quase virou prisão injusta até diplomatas de Ionia intercederem.

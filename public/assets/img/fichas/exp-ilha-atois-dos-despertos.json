@@ -1,0 +1,98 @@
+[
+  {
+    "id": "ATO-ILH-mansao-do-refugio-alto",
+    "nome": "Mansão do Refúgio Alto",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/grand-line.md",
+    "aparencia": "Casarão amplo de tijolo claro cercado por pinheiros altos verdes e pequeno píer reservado atrás de recife calmo sob céu suave de verão, sem gente em foco. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ILH-porto-de-madripoor",
+    "nome": "Porto de Madripoor",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/grand-line.md",
+    "aparencia": "Enseada em degraus iluminada por lanternas vermelhas, cais rústico embaixo contrastando com terraços claros elegantes na encosta alta sob noite úmida. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional. Céu típico da estação e águas abertas em volta.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ILH-krakoa-atol-vivo",
+    "nome": "Krakoa (Atol Vivo)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/novo-mundo.md",
+    "aparencia": "Grande atol circular coberto por árvores enormes vivas de raízes trançadas formando docas naturais sobre águas turquesa sob céu tropical aberto. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque. Céu típico da estação e águas abertas em volta.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ILH-genosha-porto-partido",
+    "nome": "Genosha (Porto Partido)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/novo-mundo.md",
+    "aparencia": "Muralhas quebradas de concreto cinza rodeadas por novas casas simples e píeres de madeira sólida diante de mar cinzento agitado sob céu alto. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional. Céu típico da estação e águas abertas em volta.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ILH-terra-selvagem-vulcao",
+    "nome": "Terra Selvagem (Vulcão)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/novo-mundo.md",
+    "aparencia": "Caldeira verde exuberante cercada por picos cobertos de neve branca com rios quentes soltando vapor leve sob nuvens claras distantes. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque. Céu típico da estação e águas abertas em volta.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ILH-tuneis-morlock-cais",
+    "nome": "Túneis Morlock do Cais",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/west-blue.md",
+    "aparencia": "Entrada baixa arqueada de pedra escura sob trapiches antigos de madeira molhada com água rasa escorrendo devagar na maré baixa sob céu nublado. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional. Céu típico da estação e águas abertas em volta.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ILH-ilha-muir-laboratorio",
+    "nome": "Ilha Muir (Laboratório)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/north-blue.md",
+    "aparencia": "Ilha verde ventosa de rochas cinzas com farol baixo e casa de pesquisa de telhado inclinado envolta em neblina branca fria. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque. Céu típico da estação e águas abertas em volta.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ILH-sede-da-ilha-da-neblina",
+    "nome": "Sede da Ilha da Neblina",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/north-blue.md",
+    "aparencia": "Forte modesto de pedra escura junto a enseada calma cercada por pinheiros nevados sob céu cinza claro de inverno. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional. Céu típico da estação e águas abertas em volta.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ILH-asteroide-flutuante-ferro",
+    "nome": "Asteroide Flutuante de Ferro",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/ilhas-do-ceu.md",
+    "aparencia": "Ilha rochosa suspensa acima de nuvens densas com veios escuros de minério metálico expostos sob ventos altos e céu aberto amplo. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque. Céu típico da estação e águas abertas em volta.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ZNP-cratera-de-genosha",
+    "nome": "Cratera de Genosha",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/outros-mares.md",
+    "aparencia": "Vasta bacia de pedra queimada e placas de metal retorcido cercada por névoa fina de cinza escura junto a mar parado sem barcos. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional. Céu típico da estação e águas abertas em volta.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ZNP-zona-das-sentinelas-ferro",
+    "nome": "Zona das Sentinelas de Ferro",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/outros-mares.md",
+    "aparencia": "Recife gelado escuro coberto por carcaças altas de autômatos antigos parados sob neve leve e mar frio cinza. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque. Céu típico da estação e águas abertas em volta.",
+    "arquivo": null
+  },
+  {
+    "id": "ATO-ZNP-terra-selvagem-caldeira",
+    "nome": "Caldeira da Terra Selvagem",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/outros-mares.md",
+    "aparencia": "Fenda vulcânica densa com lagos quentes fumegantes entre árvores gigantes primitivas cercadas por paredões rochosos cinzentos cobertos de musgo espesso e névoa quente. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional. Céu típico da estação e águas abertas em volta.",
+    "arquivo": null
+  }
+]

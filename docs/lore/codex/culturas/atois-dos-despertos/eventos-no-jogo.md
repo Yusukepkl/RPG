@@ -66,3 +66,83 @@
 [mestre] **Escolha A 4:** {1} escreve no quadro o nome de quem chegou este ano. Tem um espaço no fim, e ela deixa.
 [mestre] **Escolha B 4:** É a história de um peixe que não sabia nadar. O contramestre pede para repetirem o fim.
 <!-- dados: {"_col":"CULTURE_EVENTS","_ord":93,"id":"EVC-094","culture":10,"scope":"festa","title":"Noite da Lanterna Verde","regions":["Grand Line"],"figures":["PESSOA-ELIANE-LACERDA"],"t":{"sinal":"§Sinal","a":["Dar o giz da mesa de cartas","A próxima rota vai a olho","dia","§Escolha A 4",1],"b":["Sentar e ouvir a leitura","Aqui não se anota nome","","§Escolha B 4",1,["alegria"]]}} -->
+
+## ATO-EV-01 — Canção no Cais de Lanternas
+`cultura: Atóis dos Despertos (X-Men / Marvel) · região: Grand Line · tipo: encontro · figuras: ATO-CAN-dazzler-alison · coleção: DESPERTOS_EVENTOS`
+[mestre] **Sinal:** Pequenas luzes brancas dançam sobre o trapiche em {ilha} enquanto {1} testa um ritmo alegre ao violão.
+[mestre] **Escolha A 1:** Bater palmas no compasso animando os marinheiros cansados
+[mestre] **Escolha A 4:** O clima leve vira festa curta e traz boa companhia.
+[mestre] **Escolha B 1:** Pedir uma música calma de viagem antes de zarpar
+[mestre] **Escolha B 4:** A melodia mansa deixa o bando mais sereno.
+[mestre] **Escolha C 1:** Reclamar do barulho mandando desligar a música
+[mestre] **Escolha C 4:** As luzes apagam secas deixando o píer silencioso.
+
+## ATO-EV-02 — Voz no Vento Forte
+`cultura: Atóis dos Despertos (X-Men / Marvel) · região: North Blue · tipo: encontro · figuras: ATO-CAN-banshee-sean · coleção: DESPERTOS_EVENTOS`
+[mestre] **Sinal:** Um aviso claro corta a neblina gelada de {ilha} quando {1} aponta recife raso escondido.
+[mestre] **Escolha A 1:** Seguir o rumo indicado agradecendo com chá quente
+[mestre] **Escolha A 4:** O barco escapa intacto das pedras ocultas.
+[mestre] **Escolha B 1:** Marcar o ponto perigoso com boia simples de madeira
+[mestre] **Escolha B 4:** A ajuda prática rende boa fama entre pescadores.
+[mestre] **Escolha C 1:** Ignorar o grito seguindo direto no rumo antigo
+[mestre] **Escolha C 4:** O casco raspa forte na pedra custando trabalho extra.
+
+## ATO-EV-03 — Asas sobre o Píer Alto
+`cultura: Atóis dos Despertos (X-Men / Marvel) · região: Grand Line · tipo: encontro · figuras: ATO-CAN-anjo-warren · coleção: DESPERTOS_EVENTOS`
+[mestre] **Sinal:** Uma sombra branca ampla desce mansa junto às docas de {ilha} onde {1} observa embarques civis.
+[mestre] **Escolha A 1:** Ajudar a levar mantimentos até a escuna estacionada
+[mestre] **Escolha A 4:** A cortesia aproxima aliados confiáveis da escola.
+[mestre] **Escolha B 1:** Conversar sobre correntes de vento fora da costa
+[mestre] **Escolha B 4:** As dicas aéreas encurtam o próximo trecho.
+[mestre] **Escolha C 1:** Tentar bloquear o cais exigindo pedágio inventado
+[mestre] **Escolha C 4:** Duas batidas firmes de asa afastam o abuso na hora.
+
+## ATO-EV-04 — Chave de Aço na Bancada
+`cultura: Atóis dos Despertos (X-Men / Marvel) · região: Grand Line · tipo: encontro · figuras: ATO-CAN-forge · coleção: DESPERTOS_EVENTOS`
+[mestre] **Sinal:** Faíscas curtas saltam da pequena oficina de {ilha} onde {1} ajusta um detector de ferro sem levantar os olhos.
+[mestre] **Escolha A 1:** Perguntar com cuidado como evitar desvio de bússola
+[mestre] **Escolha A 4:** O artesão explica paciente como proteger agulha de ferro.
+[mestre] **Escolha B 1:** Trocar peça boa de bronze por reparo rápido
+[mestre] **Escolha B 4:** O negócio honesto rende aparelho confiável.
+[mestre] **Escolha C 1:** Mexer nas ferramentas expostas sem pedir licença
+[mestre] **Escolha C 4:** Um estalo firme fecha a caixa encerrando o papo.
+
+## ATO-EV-05 — Cinzas Quentes na Cratera
+`cultura: Atóis dos Despertos (X-Men / Marvel) · região: Novo Mundo · tipo: zona_perigosa · figuras: ATO-ORG-14 · coleção: DESPERTOS_EVENTOS`
+[mestre] **Sinal:** Metal torcido estala com o calor residual de {ilha} enquanto {1} segura bússola de pedra firme.
+[mestre] **Escolha A 1:** Caminhar só sobre rocha firme evitando chapas soltas
+[mestre] **Escolha A 4:** A prudência evita cortes e alarme desnecessário.
+[mestre] **Escolha B 1:** Marcar saída segura com fitas claras nos muros
+[mestre] **Escolha B 4:** Todo o grupo retorna sem perder o rumo.
+[mestre] **Escolha C 1:** Remexer carcaça antiga buscando metal solto
+[mestre] **Escolha C 4:** Um alarme velho dispara assustando toda a encosta.
+
+## ATO-EV-06 — Olho Amarelo na Neve
+`cultura: Atóis dos Despertos (X-Men / Marvel) · região: North Blue · tipo: zona_perigosa · figuras: ATO-ORG-21 · coleção: DESPERTOS_EVENTOS`
+[mestre] **Sinal:** Um farol âmbar acende devagar na neblina espessa de {ilha} enquanto {1} sinaliza silêncio absoluto.
+[mestre] **Escolha A 1:** Apagar lanternas e deslizar atrás das rochas baixas
+[mestre] **Escolha A 4:** A máquina segue cega sem notar o grupo.
+[mestre] **Escolha B 1:** Rolar barril vazio longe para distrair a ronda
+[mestre] **Escolha B 4:** O ruído afasta o perigo abrindo passagem limpa.
+[mestre] **Escolha C 1:** Lançar pedra direto no visor brilhante
+[mestre] **Escolha C 4:** A resposta pesada obriga retirada imediata.
+
+## ATO-EV-07 — Vapor da Selva Antiga
+`cultura: Atóis dos Despertos (X-Men / Marvel) · região: Novo Mundo · tipo: zona_perigosa · figuras: ATO-ORG-29 · coleção: DESPERTOS_EVENTOS`
+[mestre] **Sinal:** Folhas gigantes balançam sobre rio quente em {ilha} enquanto {1} escuta rugido grave vindo da mata.
+[mestre] **Escolha A 1:** Subir por encosta pedregosa longe da trilha larga
+[mestre] **Escolha A 4:** O grupo contorna a fera sem chamar atenção.
+[mestre] **Escolha B 1:** Acender tocha pequena na margem para afastar bicho
+[mestre] **Escolha B 4:** A fumaça leve mantém a clareira segura.
+[mestre] **Escolha C 1:** Correr gritando em direção à clareira aberta
+[mestre] **Escolha C 4:** O susto fecha a passagem obrigando volta apressada.
+
+## ATO-EV-08 — Goteira sob o Trapiche
+`cultura: Atóis dos Despertos (X-Men / Marvel) · região: West Blue · tipo: encontro · figuras: ATO-CAN-toad-mortimer · coleção: DESPERTOS_EVENTOS`
+[mestre] **Sinal:** Um bote baixo encosta na sombra de {ilha} enquanto {1} esfrega as mãos olhando para cima atento.
+[mestre] **Escolha A 1:** Dividir pão seco respeitando o espaço do guia
+[mestre] **Escolha A 4:** A cautela cede lugar a uma dica honesta de saída.
+[mestre] **Escolha B 1:** Oferecer corda nova para prender a lona da barca
+[mestre] **Escolha B 4:** A ajuda útil garante passagem tranquila na maré baixa.
+[mestre] **Escolha C 1:** Zombar da aparência pedindo passagem à força
+[mestre] **Escolha C 4:** A barca some rápido debaixo do cais escuro.
