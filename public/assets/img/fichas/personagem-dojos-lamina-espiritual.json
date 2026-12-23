@@ -1,0 +1,10 @@
+[
+  {
+    "id": "rukia-kuchiki",
+    "nome": "Rukia Kuchiki",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Jovem espadachim de estatura baixa e postura rígida, olhos violeta-escuros sérios e cabelo preto curto com uma mecha solta entre as sobrancelhas. Veste quimono escuro de dojô marítimo com faixa branca, ajeitando a manga larga enquanto fixa o olhar reto. Na cintura, empunhadura branca de espada curva cercada por leve névoa gelada. Fundo simples de cais frio sob céu nublado de mar aberto.",
+    "arquivo": "assets/img/personagens/rukia-kuchiki.webp"
+  }
+]

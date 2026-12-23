@@ -1,0 +1,10 @@
+[
+  {
+    "id": "lanterna-de-oleo-solar-da-fornalha",
+    "nome": "Lanterna de Óleo Solar da Fornalha",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/serras-da-respiracao.md",
+    "aparencia": "Lanterna marítima maciça de cobre escurecido e gasto, vista por inteiro em leve ângulo frontal. Possui grade protetora de ferro, vidro grosso levemente enfumaçado e refletor interno de latão dourado fosco irradiando uma chama viva quente cor de amanhecer. Alça grossa de metal revestida de couro marrom costurado no topo. O objeto repousa sozinho sobre pergaminho envelhecido e madeira escura, sem letras nem inscrições.",
+    "arquivo": "assets/img/itens/lanterna-de-oleo-solar-da-fornalha.webp"
+  }
+]

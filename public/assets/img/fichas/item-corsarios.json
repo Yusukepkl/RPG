@@ -1,0 +1,10 @@
+[
+  {
+    "id": "sabre-de-tres-ranhuras",
+    "nome": "Sabre de Três Ranhuras",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/corsarios.md",
+    "aparencia": "Sabre naval curto e inteiro em diagonal, com lâmina curva de aço fosco marcada por exatamente três ranhuras finas paralelas perto do dorso e leves riscos de uso. Guarda simples de latão escurecido e cabo enrolado firmemente em corda grossa alcatroada marrom-escura com nó seguro no pomo. O objeto repousa sozinho sobre tábuas de madeira escura de convés sob luz quente lateral de lamparina.",
+    "arquivo": "assets/img/itens/sabre-de-tres-ranhuras.webp"
+  }
+]
