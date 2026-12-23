@@ -6,16 +6,16 @@
   "updatedAt": "2026-12-20T01:11:21.230Z",
   "installedComponents": {
     "public/game.html": {
-      "sha256": "65c2a5924777fdd30e00a54afd00e2301a05fe9d0bd52bdf9af8d28ccf00e66d",
-      "size": 61455
+      "sha256": "ac65e64124ae83a09cbbf13c40f9616b717f5af93b15f483d196a0cb2e3bba69",
+      "size": 61515
     },
     "src/App.tsx": {
       "sha256": "6e6ed10911fe2d8196167a22c11ee42ef11a7822ece197fa2127ac7cf049d754",
       "size": 398
     },
     "public/js/01-state-and-world-catalogs.js": {
-      "sha256": "7d81f7721f3fe9cedb32bf91f255fa9befa198e7a0b400ab57a924ffa96d9286",
-      "size": 182914
+      "sha256": "1c3b019707ce36bcd8a2bd95048c2d8bfd3b02530583a74cd032e6a5e0ac9039",
+      "size": 183077
     },
     "public/js/02-rules-and-power-catalogs.js": {
       "sha256": "0ce598f8148bd35babfd1c8f73d7acf754501ea6d2aae5166e7d3224767717ac",

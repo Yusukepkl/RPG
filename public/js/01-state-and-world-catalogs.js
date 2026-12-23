@@ -3131,6 +3131,8 @@ function buildVisualTimelineEvents() {
 function updateLastSavedBadge() {
   const el = document.getElementById('pro-autosave-badge');
   if (!el) return;
+  // O selo só aparece quando nada foi salvo; o aviso (toast) some, o selo fica até o save voltar.
+  el.classList.toggle('hidden', _uvpSaveHealth !== 'failed');
   if (_uvpSaveHealth === 'failed') { el.textContent = 'Não salvo: sem espaço'; return; }
   el.textContent = state.meta && state.meta.lastSavedAt ? `Salvo ${state.meta.lastSavedAt}` : 'Auto-save pronto';
 }
