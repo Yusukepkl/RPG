@@ -268,3 +268,537 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Leva extra no porão, capitão: inverno aqui sempre chega mais cedo do que o calendário."
 **Papel:** Cozinheira de carne salgada; quer manter a despensa seca.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":71,"id":"PESSOA-NEIDE-FARIAS","name":"Neide Farias","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Fortalezas do Ferro Negro (Berserk)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"cozinheira de carne salgada","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"Baía das Espadas Enterradas","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":48,"ageGroup":"adulto","common":true,"tags":["civil","North Blue"]} -->
+
+## FER-CAN-farnese-vandimion — Farnese Vandimion
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · rank: A · papel: canônico · ilha: Porto de Vritannis · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Porto de Vritannis
+**Facção:** Ordem da Corrente de Ferro
+**Via e sistema:** Sal e Ritos Contra Sombra (ferro_negro)
+**Voz:** Começa rígida e ansiosa mas ganha calma firme ao aprender a cuidar de amigos reais.
+**Gesto:** Amarra firme o cordão de sal no cinto antes de segurar o cajado simples com ambas as mãos.
+**Objetivo:** Superar medos antigos aprendendo ofício útil para proteger quem caminha ao lado.
+**Laços:** Serpico (companheiro leal), Schierke (mestra paciente).
+**Aparência:** Jovem nobre de pele clara, cabelos loiro-escuros curtos com tiara discreta, olhos azuis atentos, túnica branca bem fechada sob capa cinzenta simples e pequeno cordão de sal preso à cintura.
+**Fonte:** berserk.fandom.com/wiki/Farnese
+
+## FER-CAN-isidro — Isidro
+`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: C · papel: canônico · ilha: Campo das Cem Lanças · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Campo das Cem Lanças
+**Facção:** Companhia Negra do Mar
+**Via e sistema:** Balestra e Mecanismos de Cerco (ferro_negro)
+**Voz:** Voz tagarela e autoconfiante de menino sonhador que corre atrás de ser espadachim famoso.
+**Gesto:** Joga a espada curta no ombro com sorriso largo procurando aplauso no cais.
+**Objetivo:** Aprender golpes de verdade enfrentando o mar duro sem depender só de sorte.
+**Laços:** Guts (admiração constante), Puck.
+**Aparência:** Menino ágil de pele clara sardenta, cabelos castanhos espetados curtos, bandana simples na testa, colete cinza prático bem fechado sobre camisa bege e espada curta embainhada na cintura.
+**Fonte:** berserk.fandom.com/wiki/Isidro
+
+## FER-CAN-schierke — Schierke
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · rank: S · papel: canônico · ilha: Ilha de Skellig (Clareira Clara) · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Ilha de Skellig (Clareira Clara)
+**Facção:** Guardiões da Árvore de Skellig
+**Via e sistema:** Bruxaria Serena da Floresta (ferro_negro)
+**Voz:** Fala educada e séria além da idade mas fica encabulada com elogio direto.
+**Gesto:** Ajeita a aba larga do chapéu pontudo com as duas mãos enquanto consulta o caderno antigo.
+**Objetivo:** Honrar o legado da mestra acalmando tempestades e ajudando os amigos cansados.
+**Laços:** Flora (mestra), Farnese e Guts.
+**Aparência:** Jovem aprendiza de pele clara e postura serena, cabelos verde-escuros sob grande chapéu pontudo escuro, manto amplo cinzento de viagem cobrindo vestido simples e cajado claro de madeira.
+**Fonte:** berserk.fandom.com/wiki/Schierke
+
+## FER-CAN-puck — Puck
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · rank: C · papel: canônico · ilha: Ilha de Skellig (Clareira Clara) · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Ilha de Skellig (Clareira Clara)
+**Facção:** Guardiões da Árvore de Skellig
+**Via e sistema:** Bruxaria Serena da Floresta (ferro_negro)
+**Voz:** Humor rápido e carinhoso que quebra qualquer silêncio pesado no acampamento.
+**Gesto:** Voa em círculos pequenos em cima da mochila soltando brilho suave.
+**Objetivo:** Manter os companheiros vivos e de bom humor mesmo nos piores portos.
+**Laços:** Guts (amigo inseparável), Isidro.
+**Aparência:** Pequena figura alada de pele clara e cabelos claros espetados usando folhagem verde leve, flutuando próxima a mochila de viagem de couro para dar noção clara de seu tamanho diminuto.
+**Fonte:** berserk.fandom.com/wiki/Puck
+
+## FER-CAN-corkus — Corkus
+`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: C · papel: canônico · ilha: Castelo Doldrey da Ponte · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Castelo Doldrey da Ponte
+**Facção:** Veteranos e Sobreviventes do Falcão
+**Via e sistema:** Balestra e Mecanismos de Cerco (ferro_negro)
+**Voz:** Resmungão prático que cobra pagamento justo e reclama de idealismo barato.
+**Gesto:** Cruza os braços com sorriso enviesado conferindo sempre a bolsa de moedas.
+**Objetivo:** Garantir um canto seguro e comida quente para si e para os velhos colegas.
+**Laços:** Guts, Casca e Judeau.
+**Aparência:** Homem esguio de pele clara, cabelos castanhos curtos com franja torta, expressão cínica esperta, armadura leve gasta sobre camisa escura e cinto largo com bolsa simples de couro.
+**Fonte:** berserk.fandom.com/wiki/Corkus
+
+## FER-CAN-gaston — Gaston
+`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: B · papel: canônico · ilha: Cidadela de Windham · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Cidadela de Windham
+**Facção:** Veteranos e Sobreviventes do Falcão
+**Via e sistema:** Guarda de Cavalaria e Lança (ferro_negro)
+**Voz:** Voz franca e calorosa de soldado leal que sonha abrir pequena loja de roupas em paz.
+**Gesto:** Passa a mão na nuca rindo tímido enquanto segura o elmo debaixo do braço.
+**Objetivo:** Cuidar dos camaradas de unidade até todos voltarem em paz para casa.
+**Laços:** Guts (capitão respeitado).
+**Aparência:** Homem alto e largo de pele bronzeada, cabelo escuro curto, sorriso leal simpático, couraça fosca de infantaria sobre gibão cinza gasto e escudo redondo simples nas costas.
+**Fonte:** berserk.fandom.com/wiki/Gaston
+
+## FER-CAN-charlotte-midland — Charlotte de Midland
+`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: C · papel: canônico · ilha: Cidadela de Windham · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Cidadela de Windham
+**Facção:** Exército de Midland
+**Via e sistema:** Sal e Ritos Contra Sombra (ferro_negro)
+**Voz:** Fala delicada e tímida que tenta sustentar esperança da corte em tempos pesados.
+**Gesto:** Mantém as mãos unidas diante do vestido claro olhando quieta pela janela da torre.
+**Objetivo:** Ver a cidadela reconstruída sem precisar sacrificar o próprio povo em cercos.
+**Laços:** Griffith (laço político difícil).
+**Aparência:** Jovem nobre de pele clara, cabelos longos castanhos ondulados presos com fita simples clara, olhos castanhos doces e vestido longo formal azul claro com mangas bordadas discretas.
+**Fonte:** berserk.fandom.com/wiki/Charlotte
+
+## FER-CAN-mozgus — Mozgus
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SS · papel: canônico · ilha: Torre da Convicção · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Torre da Convicção
+**Facção:** Santa Sé e Tribunal Costeiro
+**Via e sistema:** Sal e Ritos Contra Sombra (ferro_negro)
+**Voz:** Voz retumbante e severa de quem acredita impor paz absoluta pela dureza cega.
+**Gesto:** Aperta com força o livro pesado de capa escura contra o peito ereto.
+**Objetivo:** Conter a agitação do porto impondo ordem rígida sobre qualquer heresia.
+**Laços:** Farnese e guardas do tribunal.
+**Aparência:** Homem alto e largo de pele cinzenta, queixo quadrado austero, olhos fundos fixos, vestes religiosas escuras fechadas com capa branca pesada e grande livro de metal nas mãos.
+**Fonte:** berserk.fandom.com/wiki/Mozgus
+
+## FER-CAN-luka — Luka
+`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: D · papel: canônico · ilha: Vila Enoch da Colina · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Vila Enoch da Colina
+**Facção:** Sem bando
+**Via e sistema:** Sal e Ritos Contra Sombra (ferro_negro)
+**Voz:** Fala prática e solidária de quem protege vizinhas e viajantes sem pedir fama.
+**Gesto:** Dobra com cuidado um pano limpo enquanto acende lanterna calma na entrada.
+**Objetivo:** Garantir abrigo seguro e comida quente para quem perdeu tudo nas estradas.
+**Laços:** Refugiados da encosta.
+**Aparência:** Mulher jovem de pele clara e expressão firme acolhedora, cabelos castanhos curtos presos por lenço cinza, vestido simples de viagem marrom com avental limpo e bolsa lateral pequena.
+**Fonte:** berserk.fandom.com/wiki/Luca
+
+## FER-CAN-silat — Silat
+`mar: Novo Mundo · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SS · papel: canônico · ilha: Cais dos Apóstolos (Fronteira) · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Cais dos Apóstolos (Fronteira)
+**Facção:** Clã Guerreiro Bakiraka
+**Via e sistema:** Lâminas Curvas e Névoa Kushan (ferro_negro)
+**Voz:** Tom orgulhoso e reservado de duelista pragmático que só respeita quem luta limpo.
+**Gesto:** Ajusta a faixa da cabeça girando levemente as lâminas curvas entre as mãos.
+**Objetivo:** Preservar a independência do próprio clã longe de tiranos cruéis.
+**Laços:** Guts (rival respeitado), clã Bakiraka.
+**Aparência:** Homem esbelto e atlético de pele morena clara, cabelos escuros compridos presos sob turbante claro ajustado, máscara fina escura no cinto, túnica leve creme e lâminas curvas gêmeas.
+**Fonte:** berserk.fandom.com/wiki/Silat
+
+## FER-CAN-ganishka — Ganishka
+`mar: Novo Mundo · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SSS · papel: canônico · ilha: Cais dos Apóstolos (Fronteira) · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Cais dos Apóstolos (Fronteira)
+**Facção:** Clã Guerreiro Bakiraka
+**Via e sistema:** Lâminas Curvas e Névoa Kushan (ferro_negro)
+**Voz:** Voz rouca soberana e distante de imperador ambicioso cercado por névoa densa.
+**Gesto:** Ergue levemente a mão coberta por anéis antigos dentro do manto bordado.
+**Objetivo:** Dominar todas as docas do oeste desafiando até o poder da Santa Sé.
+**Laços:** Silat e o Novo Bando do Falcão.
+**Aparência:** Homem idoso alto de pele morena, barba branca comprida trançada, turbante escuro ornamentado, capa ampla roxa e dourada pesada sobre túnica fechada em neblina baixa.
+**Fonte:** berserk.fandom.com/wiki/Ganishka
+
+## FER-CAN-grunbeld — Grunbeld
+`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SSS · papel: canônico · ilha: Fortaleza do Falcão de Gelo · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Fortaleza do Falcão de Gelo
+**Facção:** Novo Bando do Falcão
+**Via e sistema:** Aço Pesado de Campo (ferro_negro)
+**Voz:** Voz grave e cavaleiresca de gigante que valoriza combate franco acima de truques.
+**Gesto:** Apoia o enorme escudo escuro no chão com batida metálica limpa.
+**Objetivo:** Defender a nova fortaleza honrando cada duelo de frente.
+**Laços:** Griffith e Locus.
+**Aparência:** Homem gigantesco e largo de pele clara, cabelos ruivos espessos presos em trança curta, barba cheia, armadura escura pesada avermelhada com detalhes prateados e grande escudo metálico.
+**Fonte:** berserk.fandom.com/wiki/Grunbeld
+
+## FER-CAN-locus — Locus
+`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SS · papel: canônico · ilha: Fortaleza do Falcão de Gelo · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Fortaleza do Falcão de Gelo
+**Facção:** Novo Bando do Falcão
+**Via e sistema:** Guarda de Cavalaria e Lança (ferro_negro)
+**Voz:** Cadência solene e cortês de cavaleiro disciplinado fiel à bandeira do Falcão.
+**Gesto:** Inclina a lança comprida em saudação firme mantendo o rosto imóvel.
+**Objetivo:** Construir disciplina exemplar entre os cavaleiros da fortaleza branca.
+**Laços:** Griffith e Grunbeld.
+**Aparência:** Homem muito alto e esguio de pele clara, cabelos escuros lisos na altura do queixo, expressão serena fria, armadura prateada elegante bem ajustada com capa branca comprida.
+**Fonte:** berserk.fandom.com/wiki/Locus
+
+## FER-CAN-irvine — Irvine
+`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SS · papel: canônico · ilha: Fortaleza do Falcão de Gelo · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Fortaleza do Falcão de Gelo
+**Facção:** Novo Bando do Falcão
+**Via e sistema:** Balestra e Mecanismos de Cerco (ferro_negro)
+**Voz:** Quase mudo perto de estranhos; toca flauta baixa longe da fogueira.
+**Gesto:** Passa os dedos leves na corda do arco longo antes de olhar a mata fechada.
+**Objetivo:** Vigiar fronteiras em silêncio evitando contato desnecessário nos acampamentos.
+**Laços:** Novo Bando do Falcão.
+**Aparência:** Homem magro de pele muito clara, cabelos castanho-escuros caindo sobre os olhos serenos, manto longo marrom com peles leves nos ombros e arco comprido de madeira escura.
+**Fonte:** berserk.fandom.com/wiki/Irvine
+
+## FER-CAN-rakshas — Rakshas
+`mar: Novo Mundo · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SS · papel: canônico · ilha: Cais dos Apóstolos (Fronteira) · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Cais dos Apóstolos (Fronteira)
+**Facção:** Novo Bando do Falcão
+**Via e sistema:** Lâminas Curvas e Névoa Kushan (ferro_negro)
+**Voz:** Sussurro irônico e calmo vindo debaixo de um capuz imóvel na sombra.
+**Gesto:** Ajusta a máscara clara vazia sem deixar nenhum movimento escapar.
+**Objetivo:** Observar quedas de inimigos orgulhosos sem jurar lealdade eterna a ninguém.
+**Laços:** Silat e clã Bakiraka.
+**Aparência:** Figura esbelta completamente envolta em capa escura larga fluida com máscara lisa branca de olhos escuros vazios parada em silêncio diante de muro frio enevoado.
+**Fonte:** berserk.fandom.com/wiki/Rakshas
+
+## FER-CAN-slann-sombra — Slann das Sombras
+`mar: Portal do Inferno · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SSS · papel: canônico · ilha: Cidadela da Mão Escura · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Cidadela da Mão Escura
+**Facção:** Sem bando
+**Via e sistema:** Bruxaria Serena da Floresta (ferro_negro)
+**Voz:** Voz fria e teatral que observa intrusos de cima como peça passageira de teatro.
+**Gesto:** Cruza levemente os braços cobertos pelo manto escuro em meio à névoa baixa.
+**Objetivo:** Assistir conflitos humanos no limite do Portal sem intervir diretamente.
+**Laços:** Figuras antigas da Cidadela da Mão Escura.
+**Aparência:** Figura esguia majestosa de pele muito pálida e longos cabelos escuros ondulados, vestindo manto longo escuro fechado de gola alta e capa de sombra diante de colunas cinzentas.
+**Fonte:** berserk.fandom.com/wiki/Slan
+
+## FER-CAN-wyald — Wyald
+`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SS · papel: canônico · ilha: Abismo da Convicção · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Abismo da Convicção
+**Facção:** Sem bando
+**Via e sistema:** Aço Pesado de Campo (ferro_negro)
+**Voz:** Risada rouca fanfarrona e crueldade impulsiva que assusta até os próprios aliados.
+**Gesto:** Bate o cajado grosso no chão rindo alto antes de encarar o portão.
+**Objetivo:** Viver sem freio nem lei desafiando qualquer ordem que tente trancá-lo.
+**Laços:** Guarda antiga de Midland.
+**Aparência:** Homem robusto muito largo de pele escura curtida, cabelo preto desalinhado, expressão feroz irônica, colete grosso de couro gasto e manto escuro surrado apoiado em cajado pesado.
+**Fonte:** berserk.fandom.com/wiki/Wyald
+
+## FER-CAN-flora — Flora
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SS · papel: canônico · ilha: Ilha de Skellig (Clareira Clara) · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Ilha de Skellig (Clareira Clara)
+**Facção:** Guardiões da Árvore de Skellig
+**Via e sistema:** Bruxaria Serena da Floresta (ferro_negro)
+**Voz:** Voz doce e sábia de velha mestra que enxerga calma atrás de qualquer tempestade.
+**Gesto:** Pousa a mão leve sobre o ombro da pupila sorrindo tranquila perto das ervas.
+**Objetivo:** Passar seu conhecimento gentil adiante antes de repousar em paz sob a árvore.
+**Laços:** Schierke (discípula), Cavaleiro da Caveira.
+**Aparência:** Senhora miúda de pele clara enrugada e sorriso gentil, cabelos brancos presos sob chapéu simples de tecido escuro, túnica longa cinza e cajado liso apoiado junto a plantas verdes.
+**Fonte:** berserk.fandom.com/wiki/Flora
+
+## FER-ORG-01 — Dário Estalajadeiro
+`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: E · papel: original · ilha: Cidadela de Windham · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Cidadela de Windham
+**Facção:** Sem bando
+**Via e sistema:** Nenhuma (civil) (ferro_negro)
+**Voz:** Serve caldo quente de cevada cedo para soldados cansados da chuva.
+**Aparência:** Homem robusto de pele clara, barba grisalha curta, avental escuro grosso sobre camisa simples de lã e caneca de barro firme diante de balcão antigo de madeira.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ORG-02 — Alda Tecelã
+`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: E · papel: original · ilha: Vila Enoch da Colina · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Vila Enoch da Colina
+**Facção:** Sem bando
+**Via e sistema:** Nenhuma (civil) (ferro_negro)
+**Voz:** Tece capas grossas de chuva trocando por farinha escura e leite quente.
+**Aparência:** Mulher de meia-idade de pele clara sardenta, cabelos castanhos presos em trança simples, xale grosso cinza sobre vestido escuro e novelo de lã no colo.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ORG-03 — Osório Ferreiro
+`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: C · papel: original · ilha: Rocha da Mina do Velho Ferro · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Rocha da Mina do Velho Ferro
+**Facção:** Sem bando
+**Via e sistema:** Nenhuma (civil) (ferro_negro)
+**Voz:** Defende os recibos da oficina sem abaixar o martelo para fiscal folgado.
+**Aparência:** Homem maduro de pele bronzeada, barba escura cheia, avental pesado de couro escuro manchado e martelo apoiado junto a barras escuras diante da porta.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ORG-04 — Bárbara Parteira
+`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: D · papel: original · ilha: Vila Enoch da Colina · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Vila Enoch da Colina
+**Facção:** Sem bando
+**Via e sistema:** Nenhuma (civil) (ferro_negro)
+**Voz:** Cruza a neblina noturna sem medo levando ervas mornas para casas afastadas.
+**Aparência:** Senhora serena de pele clara rosada, cabelos brancos sob lenço escuro, vestido azul grosso fechado e bolsa simples de pano junto a muro de pedra musgosa.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ORG-05 — Nélson Mineiro
+`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: C · papel: original · ilha: Rocha da Mina do Velho Ferro · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Rocha da Mina do Velho Ferro
+**Facção:** Sem bando
+**Via e sistema:** Nenhuma (civil) (ferro_negro)
+**Voz:** Tira minério duro cantando baixo e nunca perde uma lanterna no túnel.
+**Aparência:** Homem largo de pele parda suja de poeira, capacete de couro gasto, casaco cinza grosso e picareta curta apoiada no ombro em entrada escura de mina.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ORG-06 — Marta Padeira
+`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: E · papel: original · ilha: Cidadela de Windham · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Cidadela de Windham
+**Facção:** Sem bando
+**Via e sistema:** Nenhuma (civil) (ferro_negro)
+**Voz:** Assa broas escuras firmes antes do sino da manhã avisar troca de turno.
+**Aparência:** Mulher simpática de pele clara, cabelos castanhos presos em lenço branco, avental longo polvilhado de farinha e cesta de pão escuro diante de forno morno.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ORG-07 — Teo Escrivão
+`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: D · papel: original · ilha: Rocha da Mina do Velho Ferro · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Rocha da Mina do Velho Ferro
+**Facção:** Sem bando
+**Via e sistema:** Nenhuma (civil) (ferro_negro)
+**Voz:** Guarda cadernos de peso e recibo secos dentro de saco encerado de couro.
+**Aparência:** Homem magro de pele clara, óculos pequenos redondos, casaco marrom gasto com punhos dobrados e livro aberto diante de bancada de pedra clara na oficina fria.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ORG-08 — Gina Costureira
+`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: E · papel: original · ilha: Campo das Cem Lanças · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Campo das Cem Lanças
+**Facção:** Companhia Negra do Mar
+**Via e sistema:** Nenhuma (civil) (ferro_negro)
+**Voz:** Remenda capas velhas e mochilas rasgadas ouvindo saudade dos antigos soldados.
+**Aparência:** Jovem de pele morena clara, cabelos pretos em coque baixo, camisa simples cinza com avental escuro e tesoura pequena junto a tenda montada no campo.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ORG-09 — Ciro Cavalariço
+`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: C · papel: original · ilha: Cidadela de Windham · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Cidadela de Windham
+**Facção:** Exército de Midland
+**Via e sistema:** Nenhuma (civil) (ferro_negro)
+**Voz:** Escova cavalos blindados com calma sabendo reconhecer medo antes da marcha.
+**Aparência:** Homem atarracado de pele bronzeada, cabelo grisalho curto, gibão de couro gasto sobre camisa bege simples e escova firme de crina diante de estábulo escuro de madeira.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ORG-10 — Zulmira Herborista
+`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: D · papel: original · ilha: Vila Enoch da Colina · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Vila Enoch da Colina
+**Facção:** Sem bando
+**Via e sistema:** Nenhuma (civil) (ferro_negro)
+**Voz:** Seca folhas amargas em feixes pequenos para acalmar tosse de inverno duro.
+**Aparência:** Idosa baixa de pele clara enrugada, lenço verde escuro na cabeça, xale grosso cinza e molho de ervas secas segurado diante de porta de madeira gasta.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ORG-11 — Hélio Carreteiro
+`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: C · papel: original · ilha: Castelo Doldrey da Ponte · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Castelo Doldrey da Ponte
+**Facção:** Sem bando
+**Via e sistema:** Nenhuma (civil) (ferro_negro)
+**Voz:** Puxa vagão de ferro firme sobre a ponte ventosa reclamando sempre da taxa.
+**Aparência:** Homem robusto de pele curtida, bigode castanho grosso, capa impermeável cinza com gorro escuro e rédeas grossas firmes na mão diante de arco alto de pedra.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ORG-12 — Olga Conferente
+`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: B · papel: original · ilha: Castelo Doldrey da Ponte · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Castelo Doldrey da Ponte
+**Facção:** Exército de Midland
+**Via e sistema:** Guarda de Cavalaria e Lança (ferro_negro)
+**Voz:** Conta cada carroça na chuva e não deixa ninguém atravessar com roda rachada.
+**Aparência:** Mulher alta e firme de pele clara, cabelos loiro-escuros presos em trança curta, elmo simples preso ao braço e capa vermelha escura diante da ponte cinzenta.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ORG-13 — Moisés Carvoeiro
+`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: D · papel: original · ilha: Cabana da Forja Velha · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Cabana da Forja Velha
+**Facção:** Sem bando
+**Via e sistema:** Nenhuma (civil) (ferro_negro)
+**Voz:** Fornece carvão bem seco para manter fornalha alta no rigor da serra.
+**Aparência:** Homem magro de pele parda marcada por cinza, barba rala preta, casaco grosso remendado e saco grande de estopa apoiado junto ao muro frio.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ORG-14 — Ivete Taverneira
+`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: D · papel: original · ilha: Baía das Espadas Enterradas · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Baía das Espadas Enterradas
+**Facção:** Sem bando
+**Via e sistema:** Nenhuma (civil) (ferro_negro)
+**Voz:** Recebe viajantes que sobem a colina em luto com silêncio e cerveja leve.
+**Aparência:** Mulher madura de pele clara, cabelos escuros com fios grisalhos em coque baixo, avental escuro limpo e jarro de cerâmica em balcão rústico.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ORG-15 — Valdir Guardião
+`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: B · papel: original · ilha: Baía das Espadas Enterradas · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Baía das Espadas Enterradas
+**Facção:** Companhia Negra do Mar
+**Via e sistema:** Aço Pesado de Campo (ferro_negro)
+**Voz:** Espanta ladrões de sucata longe do memorial sem erguer voz nem arma à toa.
+**Aparência:** Homem alto de pele retinta, cabelo raspado, cicatriz discreta na testa, capa cinzenta gasta sobre couraça simples diante de encosta fria cheia de espadas fincadas.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ORG-16 — Renilda Lavadeira
+`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: E · papel: original · ilha: Fortaleza do Falcão de Gelo · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Fortaleza do Falcão de Gelo
+**Facção:** Sem bando
+**Via e sistema:** Nenhuma (civil) (ferro_negro)
+**Voz:** Lava mantos brancos no vapor quente mesmo quando a neve cobre o pátio.
+**Aparência:** Mulher forte de pele clara rosada, cabelos castanhos amarrados em pano claro, avental impermeável escuro e cesto de linho dobrado perto de muro branco.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ORG-17 — Félix Seleiro
+`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: C · papel: original · ilha: Fortaleza do Falcão de Gelo · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Fortaleza do Falcão de Gelo
+**Facção:** Galera do Falcão
+**Via e sistema:** Nenhuma (civil) (ferro_negro)
+**Voz:** Ajusta fivelas de couro grosso para cavaleiros sem tolerar sela frouxa.
+**Aparência:** Homem de meia-idade de pele bronzeada, bigode fino aparado, colete de couro escuro sobre camisa branca e furador pequeno junto a bancada firme.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ORG-18 — Breno Escrivão
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · rank: B · papel: original · ilha: Porto de Vritannis · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Porto de Vritannis
+**Facção:** Santa Sé e Tribunal Costeiro
+**Via e sistema:** Sal e Ritos Contra Sombra (ferro_negro)
+**Voz:** Conferindo selos de carga com calma fria, evita confusão no cais cheio.
+**Aparência:** Homem esguio de pele clara, cabelos pretos bem penteados, batina escura simples de gola fechada e rolo de pergaminho lacrado diante de arco claro.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ORG-19 — Clarice Mercadora
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · rank: B · papel: original · ilha: Porto de Vritannis · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Porto de Vritannis
+**Facção:** Nau de Vritannis
+**Via e sistema:** Nenhuma (civil) (ferro_negro)
+**Voz:** Negocia especiarias e tecido bom olhando sempre o peso real das moedas.
+**Aparência:** Mulher elegante de pele parda, cabelos cacheados presos em lenço azul, casaco curto bordado escuro e balança pequena de latão em cais claro ensolarado.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ORG-20 — Maurício Engenheiro
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · rank: A · papel: original · ilha: Abismo da Convicção · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Abismo da Convicção
+**Facção:** Santa Sé e Tribunal Costeiro
+**Via e sistema:** Balestra e Mecanismos de Cerco (ferro_negro)
+**Voz:** Testa pedras e cordas antes de descer na fenda fria abaixo da torre.
+**Aparência:** Homem firme de pele clara, barba curta castanha, jaqueta cinza cheia de bolsos com martelo e corda enrolada diante de rocha escura muito úmida.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ORG-21 — Eloísa Enfermeira
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · rank: B · papel: original · ilha: Torre da Convicção · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Torre da Convicção
+**Facção:** Sem bando
+**Via e sistema:** Sal e Ritos Contra Sombra (ferro_negro)
+**Voz:** Atende refugiados assustados com calma firme usando água limpa e pano seco.
+**Aparência:** Mulher serena de pele clara sardenta, cabelos castanhos curtos sob véu simples claro, avental branco sobre vestido cinza e cesta limpa de ataduras dobradas.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ORG-22 — Ítala Aprendiz
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · rank: A · papel: original · ilha: Ilha de Skellig (Clareira Clara) · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Ilha de Skellig (Clareira Clara)
+**Facção:** Guardiões da Árvore de Skellig
+**Via e sistema:** Bruxaria Serena da Floresta (ferro_negro)
+**Voz:** Varre folhas limpas no círculo e estuda ervas em silêncio paciente.
+**Aparência:** Jovem de pele morena clara, cabelos escuros lisos sob chapéu largo cinza, túnica verde suave bem fechada e caderno fino junto a árvore enorme.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ORG-23 — Tomás Timoneiro
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · rank: A · papel: original · ilha: Ilha de Skellig (Clareira Clara) · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Ilha de Skellig (Clareira Clara)
+**Facção:** Escuna de Skellig
+**Via e sistema:** Nenhuma (civil) (ferro_negro)
+**Voz:** Conduz o casco suave na névoa doce sabendo respeitar cada aviso das bruxas.
+**Aparência:** Homem maduro de pele queimada pelo sal, barba castanha bem aparada, casaco azul-escuro de marujo sobre camisa branca e mão firme no leme de madeira.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ORG-24 — Nídia Boticária
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · rank: B · papel: original · ilha: Ilha de Skellig (Clareira Clara) · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Ilha de Skellig (Clareira Clara)
+**Facção:** Guardiões da Árvore de Skellig
+**Via e sistema:** Nenhuma (civil) (ferro_negro)
+**Voz:** Prepara unguentos de mel e pinho guardados em potes claros de cerâmica.
+**Aparência:** Mulher calma de pele clara, cabelos ruivo-escuros presos em trança lateral, avental claro sobre vestido verde e almofariz pequeno em mesa iluminada de madeira.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ORG-25 — Karem Vigia
+`mar: Novo Mundo · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SS · papel: original · ilha: Cais dos Apóstolos (Fronteira) · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Cais dos Apóstolos (Fronteira)
+**Facção:** Clã Guerreiro Bakiraka
+**Via e sistema:** Lâminas Curvas e Névoa Kushan (ferro_negro)
+**Voz:** Escuta passos na pedra molhada sem precisar levantar a lanterna.
+**Aparência:** Homem ágil de pele morena escura, turbante cinza enrolado firme, manto escuro amplo de viagem e cabo curvo aparecendo na cintura sob neblina.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ORG-26 — Djalma Ferreiro
+`mar: Novo Mundo · cultura: Fortalezas do Ferro Negro (Berserk) · rank: A · papel: original · ilha: Cais dos Apóstolos (Fronteira) · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Cais dos Apóstolos (Fronteira)
+**Facção:** Clã Guerreiro Bakiraka
+**Via e sistema:** Nenhuma (civil) (ferro_negro)
+**Voz:** Temperou tantas lâminas curvas que reconhece aço fraco pelo tilintar fino.
+**Aparência:** Homem forte de pele bronzeada, cabeça raspada com lenço preto, avental pesado de couro escuro e tenaz firme apoiada junto a braseiro baixo quente.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ORG-27 — Luciana Sentinela
+`mar: Portal do Inferno · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SS · papel: original · ilha: Cais da Cinza Fria · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Cais da Cinza Fria
+**Facção:** Santa Sé e Tribunal Costeiro
+**Via e sistema:** Sal e Ritos Contra Sombra (ferro_negro)
+**Voz:** Reforça estacas de corrente e sacos de sal antes da maré cinzenta subir.
+**Aparência:** Mulher forte de pele retinta, cabelos crespos curtos, armadura escura leve sobre capa cinza grossa e saco de sal firme diante de rocha cinza.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ORG-28 — Hebert Timoneiro
+`mar: Portal do Inferno · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SS · papel: original · ilha: Eclipse do Lago Rubro · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Eclipse do Lago Rubro
+**Facção:** Companhia Negra do Mar
+**Via e sistema:** Aço Pesado de Campo (ferro_negro)
+**Voz:** Mantém calma muda e luz baixa quando o vento morre sobre o lago parado.
+**Aparência:** Homem experiente de pele curtida, barba branca rala, casaco impermeável preto fechado até o queixo e mão firme na bússola antiga sob névoa baixa.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ORG-29 — Marisa Batedora
+`mar: Portal do Inferno · cultura: Fortalezas do Ferro Negro (Berserk) · rank: S · papel: original · ilha: Cidadela da Mão Escura · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Cidadela da Mão Escura
+**Facção:** Companhia Negra do Mar
+**Via e sistema:** Balestra e Mecanismos de Cerco (ferro_negro)
+**Voz:** Sabe exatamente onde pisar na cinza fria sem acordar nada no silêncio.
+**Aparência:** Mulher ágil de pele clara, cabelos escuros curtos sob capuz cinzento, capa impermeável gasta e besta curta embainhada junto a rocha escura fria.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ORG-30 — Adalto Mineiro
+`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: A · papel: original · ilha: Plataforma do Ferro Consagrado · coleção: FERRO_PERSONAGENS`
+**Cultura:** Fortalezas do Ferro Negro (Berserk)
+**Ilha:** Plataforma do Ferro Consagrado
+**Facção:** Sem bando
+**Via e sistema:** Nenhuma (civil) (ferro_negro)
+**Voz:** Iça caixas de minério puro sobre a falésia cuidando para nenhum elo quebrar.
+**Aparência:** Homem largo de pele parda, ombros fortes marcados de suor, casaco pesado escuro aberto e luvas grossas de couro diante de guindaste de madeira.
+**Fonte:** adaptacao/fortalezas-ferro-negro

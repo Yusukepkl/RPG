@@ -1,0 +1,98 @@
+[
+  {
+    "id": "GRI-ILH-capital-do-trevo-dourado",
+    "nome": "Capital do Trevo Dourado",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/grand-line.md",
+    "aparencia": "Vista a partir do mar de grandes muralhas brancas concêntricas subindo até torres altas e castelo claro com estandartes coloridos tremulando no topo, cais organizado com barcos de esquadrão, céu azul limpo de primavera e nenhuma pessoa em destaque. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "GRI-ILH-vila-de-hage-campo",
+    "nome": "Vila de Hage (Campos de Batata)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/grand-line.md",
+    "aparencia": "Vista costeira de pequena aldeia rural com campos verdes bem cuidados, igreja modesta de pedra clara, casas de telhado simples e um grande crânio antigo de pedra erguido sobre colina seca sob sol suave da manhã e nuvens brancas. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
+    "arquivo": null
+  },
+  {
+    "id": "GRI-ILH-atrio-das-aguas-copas",
+    "nome": "Átrio das Águas de Copas",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/grand-line.md",
+    "aparencia": "Ilhotas verdes cortadas por cachoeiras límpidas, arcos naturais de pedra cobertos de flores claras, canais tranquilos refletindo luz quente úmida, pequenas pontes de madeira curva e barcos baixos atracados sob céu tropical manso sem gente em foco. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "GRI-ILH-templo-submerso-corrente",
+    "nome": "Templo Submerso da Corrente",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/grand-line.md",
+    "aparencia": "Vista marítima mostrando uma grande cúpula luminosa sob águas azul-escuras agitadas, colunas antigas esculpidas aparecendo através da correnteza clara e recifes ao redor sob céu aberto de fim de tarde sem embarcações em destaque. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
+    "arquivo": null
+  },
+  {
+    "id": "GRI-ILH-rochedo-dos-touros",
+    "nome": "Rochedo dos Touros Negros",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/grand-line.md",
+    "aparencia": "Pequeno morro verde cercado de pinheiros onde repousa um casarão torto de madeira escura cheio de chaminés inclinadas, anexos desiguais e um pequeno pátio cercado, com trilha simples descendo até cais de tábuas velhas sob céu calmo. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "GRI-ILH-fortaleza-do-diamante",
+    "nome": "Fortaleza do Diamante (Minas de Cristal)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/west-blue.md",
+    "aparencia": "Paredões angulares escuros cercados de trilhos de mina e torres pesadas de pedra cinza, fendas na encosta revelando cristais azul-pálidos discretos, poeira seca sobre a estrada do cais e nuvens finas soprando sobre mar frio. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
+    "arquivo": null
+  },
+  {
+    "id": "GRI-ILH-porto-das-flores-mana",
+    "nome": "Porto das Flores de Mana",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/west-blue.md",
+    "aparencia": "Cais claro cheio de bancadas com flores coloridas, pontes baixas de madeira enfeitadas e jardins em terraços subindo a colina atrás de casas brancas simples, banhado por sol ameno e vento doce sob céu limpo. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "GRI-ILH-cidadela-de-espadas-geladas",
+    "nome": "Cidadela de Espadas Geladas",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/novo-mundo.md",
+    "aparencia": "Costa pedregosa tomada por neve branca sob tempestade cinza, castelo escuro de torres pontiagudas erguido acima de pinheiros congelados, cais sombrio de madeira úmida e águas escuras quebrando em blocos de gelo rasos. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
+    "arquivo": null
+  },
+  {
+    "id": "GRI-ILH-floresta-das-bruxas",
+    "nome": "Floresta das Bruxas (Círculo de Seiva)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/novo-mundo.md",
+    "aparencia": "Litoral coberto por árvores enormes de troncos retorcidos formando arcos sobre telhados pontudos quase ocultos, neblina verde-clara pairando baixa sobre água calma e um ancoradouro antigo de pedra úmida sem pessoas visíveis. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "GRI-ZNP-zona-de-mana-grande",
+    "nome": "Zona de Mana Grande (Mar em Ebulição)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/outros-mares.md",
+    "aparencia": "Trecho turbulento de oceano cercado por boias de madeira gasta onde chuvas fortes, ondas altas, colunas de vento e faíscas claras surgem lado a lado sob nuvens espessas girando em círculo acima de recifes partidos. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
+    "arquivo": null
+  },
+  {
+    "id": "GRI-ZNP-masmorra-flutuante-diamante",
+    "nome": "Masmorra Flutuante do Diamante",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/outros-mares.md",
+    "aparencia": "Grandes blocos antigos de pedra cinza suspensos acima de falésia costeira, ligados por pontes estreitas gastas e portas rúnicas quebradas, com poeira subindo das fendas sob céu claro seco e mar agitado na base. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "GRI-ZNP-abismo-do-submundo-espadas",
+    "nome": "Abismo do Submundo das Espadas",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/outros-mares.md",
+    "aparencia": "Costão negro partido por enorme fenda escura exalando névoa roxa espessa sob neve cinzenta, estacas de vigília cravadas no entorno vazio e mar gélido escuro batendo nas rochas sem nenhum barco próximo. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
+    "arquivo": null
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "CAC-BST-urso-raposa-baleia",
+    "nome": "Urso-Raposa das Encostas",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/guildas-de-cacadores.md",
+    "aparencia": "Animal robusto castanho-avermelhado de focinho fino e patas fortes parado em trilha verde de floresta úmida com olhar atento, perto de pequeno cesto de palha pousado no chão para escala. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-BST-sapo-da-ilha-pantano",
+    "nome": "Sapo Engolidor do Pântano",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/guildas-de-cacadores.md",
+    "aparencia": "Sapo gigantesco verde-oliva de boca larga e pele úmida parado em lama escura de charco raso entre juncos, ao lado de uma bota simples caída na margem para indicar escala. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-BST-kiriko-metamorfose",
+    "nome": "Kiriko das Neblinas",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/guildas-de-cacadores.md",
+    "aparencia": "Criatura esguia de pele clara acinzentada e asas curtas parada na entrada de cabana de madeira sob névoa leve, junto a uma lanterna pequena apoiada na porta para escala. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-BST-formiga-soldado-mar",
+    "nome": "Formiga Soldado da Costa",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/guildas-de-cacadores.md",
+    "aparencia": "Inseto alto bípede de carapaça escura esverdeada e garras curtas em postura rígida diante de muro baixo partido coberto de musgo, mostrando porte bem maior que um cesto próximo. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-BST-formiga-alquimista",
+    "nome": "Formiga Alquimista",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/guildas-de-cacadores.md",
+    "aparencia": "Criatura magra de casca clara e antenas longas agachada em galeria de pedra úmida diante de pequenos potes de barro antigos alinhados para dar noção clara de tamanho. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-BST-dragao-de-lago-verde",
+    "nome": "Lagarto Alado do Lago Verde",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/guildas-de-cacadores.md",
+    "aparencia": "Grande réptil esguio verde-escuro de escamas firmes e membranas curtas junto a margem musgosa de rio calmo, ao lado de remo simples de madeira encostado na pedra para escala. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-BST-pantera-de-nen",
+    "nome": "Pantera Sombra da Bruma",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/guildas-de-cacadores.md",
+    "aparencia": "Pantera escura esguia quase camuflada na neblina clara parada sobre pedra úmida com olhos atentos, diante de pequeno saco de lona caído próximo para referência clara de porte. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-BST-passaro-de-ferro-kakin",
+    "nome": "Ave de Bico Duro de Kakin",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/guildas-de-cacadores.md",
+    "aparencia": "Ave robusta de penas cinza-escuras e bico curto metálico pousada firme em mourão grosso de cais, ao lado de caneca simples de latão pousada ao pé para escala. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-BST-serpente-de-nevoa-ngl",
+    "nome": "Serpente de Névoa Doce",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/guildas-de-cacadores.md",
+    "aparencia": "Serpente espessa cinza-clara enrolada em galho grosso molhado sob névoa branca baixa entre folhas densas, perto de lanterna pequena pendurada para dar referência clara de tamanho. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-BST-macaco-de-leilao",
+    "nome": "Macaco Esperto de Leilão",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/guildas-de-cacadores.md",
+    "aparencia": "Pequeno macaco claro de cauda comprida usando lenço colorido simples no pescoço pousado em caixa de madeira de porto, ao lado de maçã comum para indicar estatura. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-BST-cao-guarda-kukuroo",
+    "nome": "Cão Gigante dos Portões",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/guildas-de-cacadores.md",
+    "aparencia": "Cão gigantesco de pelo cinzento claro e mandíbula larga deitado atento diante de muro alto escuro sob neblina fina, com barraca pequena armada próxima para mostrar escala imensa. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
+    "arquivo": null
+  },
+  {
+    "id": "CAC-BST-enguia-espinho-abismo",
+    "nome": "Enguia Espinho do Abismo",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/guildas-de-cacadores.md",
+    "aparencia": "Enguia descomunal escura coberta por espinhos claros afiados emergindo de onda pesada em mar agitado, perto de bote pequeno de madeira afastado para mostrar proporção real. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
+    "arquivo": null
+  }
+]

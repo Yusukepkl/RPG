@@ -105,6 +105,13 @@ Figuras de topo dos clãs de selos, restritas ao Novo Mundo (fora dele, apenas p
 | Sasuke Uchiha | Combatente/Espadachim | Chakra (est. 5, fogo e raio) | SS | Novo Mundo | Vingador solitário com olhos de clã. |
 | Naruto Uzumaki | Capitão/Lutador | Chakra (est. 5, sábio) | SSS | Novo Mundo | Herói de uma vila com uma fera selada dentro de si. |
 
+## Síntese cultural, costumes e zonas — Clãs de Selos
+Nos arquipélagos de névoa do North Blue e nas rotas secretas da Grand Line, a vida dos Clãs de Selos gira em torno de papel impermeável, pincel fino e juramentos de portão. O idioma mistura termos de navegação costeira com códigos curtos para vento, sombra e tinta: uma saudação com dois dedos erguidos indica passagem pacífica, enquanto um laço vermelho na porta avisa sobre quarentena de selo.
+
+O vestuário prioriza silêncio e proteção contra umidade: coletes escuros cheios de bolsos planos para pergaminhos, sandálias leves de sola flexível, protetores de testa metálicos amarrados com pano grosso e capas cinzentas que somem na bruma. À mesa, a comida é simples e quente para suportar o frio do norte: caldo de missô com algas e ovos cozidos, bolinhos de arroz envolvidos em alga seca, chá verde forte e castanhas assadas para vigílias longas.
+
+As sete subculturas equilibram tradição de clã e sobrevivência portuária, mantendo sob contenção três zonas perigosas: a Floresta da Morte, a Caverna Ryuchi e a Cratera das Bestas. O Selo Shinobi continua restrito à sua regra oficial: sela apenas reserva de chakra e contém maldições com preparo e contato, nunca interferindo em Nen, Ki, Reiatsu ou Haki.
+
 ## Fontes
 Textos em paráfrase própria, baseados nas páginas oficiais da Narutopedia:
 - Narutopedia — [Chakra](https://naruto.fandom.com/wiki/Chakra)

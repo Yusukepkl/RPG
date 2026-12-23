@@ -1,0 +1,98 @@
+[
+  {
+    "id": "DOJ-ILH-seireitei-ilha-muralha",
+    "nome": "Seireitei (Ilha da Muralha)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/grand-line.md",
+    "aparencia": "Vista a partir do mar de grandes muralhas brancas cercando fileiras de telhados escuros inclinados, torres de sino de madeira e portões imensos sob céu claro tranquilo, cais de pedra limpa e nenhuma pessoa em destaque. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-ILH-baia-da-quarta-enfermaria",
+    "nome": "Baía da Quarta Enfermaria",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/grand-line.md",
+    "aparencia": "Enseada mansa cercada de pavilhões brancos e claros de madeira, pequenas hortas verdes bem cuidadas em terraços e píer baixo calmo refletindo luz macia de manhã sobre mar sereno sem barcos em destaque. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-ILH-cemiterio-de-sokkyoku",
+    "nome": "Cemitério de Sokkyoku",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/grand-line.md",
+    "aparencia": "Colina alta de pedra cinza cortada por longas escadarias gastas que sobem até mastros antigos sob vento firme, falésias íngremes descendo para mar agitado e nuvens claras rápidas acima sem gente visível. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-ILH-distrito-rukongai-leste",
+    "nome": "Distrito de Rukongai Leste",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/east-blue.md",
+    "aparencia": "Bairro simples de casas baixas de madeira alinhadas junto a canais estreitos e pontes gastas, pequenas roupas secando ao vento brando, barcos humildes amarrados em estacas e garoa leve sob céu aberto. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-ILH-porto-de-karakura-velha",
+    "nome": "Porto de Karakura Velha",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/east-blue.md",
+    "aparencia": "Cais antigo com sobrados inclinados, oficinas de telhado escuro e uma ponte vermelha gasta atravessando o canal principal, refletindo luz amena de fim de tarde sobre água calma sem gente em foco. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-ILH-santuario-wahrwelt",
+    "nome": "Santuário de Wahrwelt",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/north-blue.md",
+    "aparencia": "Cidadela alva simétrica erguida em degraus claros sobre penhasco escuro batido por neve fina, torres afiladas de pedra branca sob céu azul metálico frio e mar escuro quebrando lá embaixo. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-ILH-dunas-brancas-hueco",
+    "nome": "Dunas Brancas de Hueco",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/novo-mundo.md",
+    "aparencia": "Praias longas de areia muito clara subindo em dunas secas sob lua parada clara e árvores tortas desfolhadas, pequeno ancoradouro escuro de pedra solta na margem imóvel sob céu noturno cinza. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-ILH-ilha-das-chamas-yamamoto",
+    "nome": "Ilha das Chamas de Yamamoto",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/novo-mundo.md",
+    "aparencia": "Ilha de rocha basáltica negra erguendo-se firme sobre mar escuro coroada por pavilhão vermelho de madeira pesada e colunas grossas, fios leves de vapor saindo de fendas secas sob céu alaranjado calmo. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-ILH-templo-da-lagoa-de-sangue",
+    "nome": "Templo da Lagoa de Sangue",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/novo-mundo.md",
+    "aparencia": "Círculo de morros claros envolvendo lagoas termais avermelhadas com vapor quente constante, oficinas baixas de madeira e telhados curvos discretos acima de falésias altas envoltas em neblina suave sem gente. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-ZNP-las-noches-dunas",
+    "nome": "Palácio Branco de Las Noches",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/outros-mares.md",
+    "aparencia": "Vasta construção branca de cúpulas grandes e muros lisos no meio de deserto claro sob luar imóvel, tempestade fina de areia cinza soprando perto da costa rochosa deserta e silenciosa. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-ZNP-garganta-entre-mares",
+    "nome": "Garganta Entre Mares (Corredor Negro)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/outros-mares.md",
+    "aparencia": "Passagem estreita entre paredões escuros de pedra sumindo sob neblina negra muito espessa, boias gastas de madeira marcando a água parada e céu encoberto sem sol visível nem barcos em destaque. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-ZNP-portoes-do-inferno-almas",
+    "nome": "Portões do Inferno das Almas",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/outros-mares.md",
+    "aparencia": "Paredão colossal de pedra negra fechando dois portões gigantescos marcados por correntes grossas e cinza quente pairando no ar, mar escuro imóvel diante da base rochosa e nenhuma figura humana próxima. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional.",
+    "arquivo": null
+  }
+]

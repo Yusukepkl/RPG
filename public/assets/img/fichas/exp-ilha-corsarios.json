@@ -1,0 +1,98 @@
+[
+  {
+    "id": "vila-fuschia-cais-baixo",
+    "nome": "Vila Fuschia (Cais Baixo)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar mostrando uma enseada mansa cercada por morros verdes baixos com moinho de madeira antigo girando devagar. Barcos pequenos balançam diante de casas claras de telhado simples e uma taverna acolhedora de varanda larga perto do cais. Céu limpo de manhã azul e água calma, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "vila-cocoyasi-pomares-da-costa",
+    "nome": "Vila Cocoyasi (Pomares da Costa)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar revelando encostas verdes cobertas por extensos pomares carregados de frutas alaranjadas que descem até um pequeno cais de madeira. Casas claras com cercas baixas se agrupam ao longo de estradas de terra vermelha entre árvores baixas. Brisa luminosa de fim de tarde e nuvens suaves, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "loguetown-praca-do-primeiro-rumo",
+    "nome": "Loguetown (Praça do Primeiro Rumo)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar apontando para uma cidade portuária limpa de casas de pedra clara e telhados escuros ao redor de uma grande praça central. Torres altas de aviso e armazéns de suprimento cercam cais largos cheios de mastros distantes. Céu variável com nuvens rápidas antes de chuva leve, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "alubarna-cidadela-das-dunas-de-alabasta",
+    "nome": "Alubarna (Cidadela das Dunas de Alabasta)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta da costa em direção a grandes dunas douradas de onde sobem escadarias largas de pedra clara até cúpulas ocre e tamareiras altas. Muralhas antigas cercam terraços secos refletindo o calor intenso do meio-dia sob céu azul desbotado e poeira fina no horizonte distante, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "water-seven-arquipelago-dos-sete-canais",
+    "nome": "Water Seven (Arquipélago dos Sete Canais)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar mostrando uma cidade erguida em degraus de pedra clara cortada por canais largos de água azulada e pontes curvas. Grandes estaleiros de madeira escura e docas movimentadas cercam um jato alto de água clara ao centro sob céu úmido de manhã, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "sabaody-bosque-das-raizes-de-bolha",
+    "nome": "Sabaody (Bosque das Raízes de Bolha)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar revelando raízes monumentais de árvores gigantes formando pequenas ilhas sobre a água enquanto centenas de bolhas translúcidas sobem devagar no ar úmido. Casas simples de madeira e pequenas oficinas ficam abrigadas sob copas imensas filtrando sol morno dourado, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "ilha-dos-tambores-cumes-de-neve-branca",
+    "nome": "Ilha dos Tambores (Cumes de Neve Branca)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar diante de montanhas altas e cilíndricas completamente cobertas de neve branca sob céu cinzento claro. No pico mais alto destaca-se a silhueta escura de um castelo solitário acima de cabanas baixas junto ao pequeno cais de pedra gelada, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "porto-kuri-costas-fechadas-de-wano",
+    "nome": "Porto Kuri (Costas Fechadas de Wano)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar encarando paredões rochosos íngremes e cachoeiras fortes cercadas por pinheiros retorcidos. Acima da encosta despontam telhados curvados tradicionais, uma ponte arqueada vermelha e cerejeiras claras sobre canais tranquilos sob luz limpa de entardecer alaranjado, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "elbaf-porto-do-carvalho-gigante",
+    "nome": "Elbaf (Porto do Carvalho Gigante)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar diante de fiordes de rocha escura dominados pelo tronco e pelas copas colossais de uma árvore antiga cobrindo todo o céu. Casas enormes de madeira clara e pilares de pedra marcam a encosta fria sob vento limpo e luz dourada de verão tardio, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "triangulo-florian-mar-da-nevoa-muda",
+    "nome": "Triângulo Florian (Mar da Névoa Muda)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar entrando numa parede espessa de névoa cinzenta que esconde o horizonte e abafa o contorno de dois mastros partidos à deriva. Boias enferrujadas balançam na água escura e imóvel sob nuvens muito baixas e claridade opaca fria, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "impel-down-fossa-submersa-das-correntes",
+    "nome": "Impel Down (Fossa Submersa das Correntes)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar mostrando uma torre circular maciça de pedra escura surgindo no centro de um redemoinho parado cercado por portões enormes de ferro. Muralhas verticais sem janelas mergulham na água profunda sob céu carregado cinza-azulado e espuma espessa, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "ilha-dos-raios-eternos-mar-da-chuva-branca",
+    "nome": "Ilha dos Raios Eternos (Mar da Chuva Branca)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar diante de rochedos negros e baixos castigados por uma cortina contínua de raios brancos caindo sobre a costa. Pequenos abrigos baixos de pedra e hastes escuras de metal se destacam contra o céu violeta tempestuoso e o mar agitado, sem pessoas em destaque.",
+    "arquivo": null
+  }
+]

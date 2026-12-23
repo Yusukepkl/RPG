@@ -297,3 +297,537 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Quando a pressão pesa nesse canal, segura o timão com as duas mãos e não olha para trás."
 **Papel:** Timoneira de barco de suprimentos; quer comprar casco reforçado contra névoa.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":39,"id":"PESSOA-RINA-MORI","name":"Rina Mori","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"timoneira de barco de suprimentos","entity":null,"body":null,"bodyNote":"","affinityId":"reiatsu","akumaType":null,"stage":1,"rank":"A","gift":"fica de pé onde a presença dos fortes derruba os outros","regionBase":"Novo Mundo","locId":null,"place":"Fortaleza das Mil Pétalas","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":31,"ageGroup":"adulto","common":true,"tags":["civil","Novo Mundo"]} -->
+
+## DOJ-CAN-genryusai-yamamoto — Genryusai Yamamoto
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: SSS · papel: canônico · ilha: Ilha das Chamas de Yamamoto · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Ilha das Chamas de Yamamoto
+**Facção:** Gotei Treze Marítimo
+**Via e sistema:** Zanjutsu da Lâmina Desperta (reiatsu)
+**Voz:** Poucas palavras pesadas que calam uma sala inteira; cobra disciplina antes de aceitar qualquer desculpa.
+**Gesto:** Apoia ambas as mãos secas sobre o cabo gasto da bengala escura diante do peito.
+**Objetivo:** Manter as muralhas firmes mesmo quando novas guerras exigem mudanças difíceis.
+**Laços:** Shunsui Kyoraku e Jushiro Ukitake (antigos discípulos).
+**Aparência:** Ancião musculoso de cabeça raspada, cicatrizes cruzadas na testa, sobrancelhas e barba branca muito compridas presas por faixa roxa, vestindo quimono preto e haori branco longo apoiado em bengala de madeira escura.
+**Fonte:** bleach.fandom.com/wiki/Genry%C5%ABsai_Shigekuni_Yamamoto
+
+## DOJ-CAN-shunsui-kyoraku — Shunsui Kyoraku
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: SSS · papel: canônico · ilha: Seireitei (Ilha da Muralha) · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Seireitei (Ilha da Muralha)
+**Facção:** Gotei Treze Marítimo
+**Via e sistema:** Zanjutsu da Lâmina Desperta / Kidō de Hadō e Bakudō (reiatsu)
+**Voz:** Voz mansa e divertida de quem evita burocracia, mas endurece instantâneo quando ameaçam os jovens.
+**Gesto:** Abaixa o chapéu de palha largo com um dedo antes de oferecer chá calmo.
+**Objetivo:** Preservar as divisões vivas sem repetir a crueldade fria das velhas eras.
+**Laços:** Jushiro Ukitake (amigo próximo), Genryusai Yamamoto (mestre).
+**Aparência:** Homem alto de pele bronzeada, barba curta despenteada, cabelos escuros ondulados presos em rabo baixo, chapéu amplo de palha clara, quimono preto sob haori branco e manto rosado florido jogado nos ombros.
+**Fonte:** bleach.fandom.com/wiki/Shunsui_Ky%C5%8Draku
+
+## DOJ-CAN-jushiro-ukitake — Jushiro Ukitake
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: SS · papel: canônico · ilha: Seireitei (Ilha da Muralha) · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Seireitei (Ilha da Muralha)
+**Facção:** Gotei Treze Marítimo
+**Via e sistema:** Zanjutsu da Lâmina Desperta (reiatsu)
+**Voz:** Tom afetuoso, sereno e paciente que sempre elogia esforço antes de apontar erro.
+**Gesto:** Põe a mão no peito tossindo baixo no lenço branco antes de sorrir de volta.
+**Objetivo:** Guiar oficiais novos com compaixão sem deixar a doença travar o dever.
+**Laços:** Shunsui Kyoraku (melhor amigo), Rukia Kuchiki.
+**Aparência:** Homem alto e pálido de longos cabelos brancos lisos caindo soltos pelas costas, expressão branda e cansada, vestindo quimono preto bem fechado e haori branco limpo sob luz suave de pátio.
+**Fonte:** bleach.fandom.com/wiki/J%C5%ABshir%C5%8D_Ukitake
+
+## DOJ-CAN-retsu-unohana — Retsu Unohana
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: SS · papel: canônico · ilha: Baía da Quarta Enfermaria · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Baía da Quarta Enfermaria
+**Facção:** Navio da Quarta Enfermaria
+**Via e sistema:** Kidō de Hadō e Bakudō / Zanjutsu da Lâmina Desperta (reiatsu)
+**Voz:** Fala educadíssima e calma capaz de acalmar feridos e fazer capitães brutos recuarem sem grito.
+**Gesto:** Mantém as mãos unidas à frente da cintura inclinando a cabeça em cortesia firme.
+**Objetivo:** Cuidar dos feridos das divisões escondendo o passado implacável de espadachim.
+**Laços:** Isane Kotetsu (tenente), Kenpachi Zaraki (rival antigo).
+**Aparência:** Mulher madura de pele clara e feições serenas, cabelos pretos muito longos em trança grossa repousando sobre o ombro dianteiro, olhos azuis tranquilos, quimono preto e haori branco impecável diante da enfermaria.
+**Fonte:** bleach.fandom.com/wiki/Retsu_Unohana
+
+## DOJ-CAN-mayuri-kurotsuchi — Mayuri Kurotsuchi
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: SS · papel: canônico · ilha: Seireitei (Ilha da Muralha) · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Seireitei (Ilha da Muralha)
+**Facção:** Gotei Treze Marítimo
+**Via e sistema:** Kidō de Hadō e Bakudō (reiatsu)
+**Voz:** Humor ácido e curiosidade sem freio que trata qualquer crise como experiência de oficina.
+**Gesto:** Inclina a cabeça pintada estalando os dedos finos sob a manga escura.
+**Objetivo:** Avançar estudos sobre espíritos e armas sem se preocupar com boas maneiras.
+**Laços:** Kisuke Urahara (rival intelectual), Nemu.
+**Aparência:** Figura esguia de pele inteiramente branca e marcas negras finas em torno dos olhos dourados atentos, touca escura larga em formato de leque curto, quimono preto decorado e haori branco de ombros largos.
+**Fonte:** bleach.fandom.com/wiki/Mayuri_Kurotsuchi
+
+## DOJ-CAN-shinji-hirako — Shinji Hirako
+`mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: SS · papel: canônico · ilha: Porto de Karakura Velha · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Porto de Karakura Velha
+**Facção:** Exilados da Máscara
+**Via e sistema:** Zanjutsu da Lâmina Desperta / Resurrección das Máscaras (reiatsu)
+**Voz:** Sotaque zombeteiro e olhar cansado de quem já viu mentiras grandes demais nas muralhas.
+**Gesto:** Põe as mãos no bolso e entorta o pescoço em sorriso largo irônico.
+**Objetivo:** Proteger companheiros exilados enquanto vigia quem tenta repetir velhas traições.
+**Laços:** Kisuke Urahara (aliado), Sosuke Aizen (inimigo antigo).
+**Aparência:** Homem magro de pele clara, cabelos loiros lisos cortados na altura do queixo, olhos castanhos estreitos com sorriso largo irônico, camisa clara de colarinho aberto sob casaco escuro simples e gravata torta.
+**Fonte:** bleach.fandom.com/wiki/Shinji_Hirako
+
+## DOJ-CAN-soifon — Soifon
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: S · papel: canônico · ilha: Seireitei (Ilha da Muralha) · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Seireitei (Ilha da Muralha)
+**Facção:** Guarda das Borboletas
+**Via e sistema:** Hohō e Passo Relâmpago (reiatsu)
+**Voz:** Ordens rápidas e secas sem tolerar conversa paralela em serviço de vigia.
+**Gesto:** Ajusta a faixa preta do pulso esquerdo mantendo o corpo reto e alerta.
+**Objetivo:** Honrar o cargo na patrulha silenciosa sem mostrar afeto facilmente.
+**Laços:** Yoruichi Shihoin (antiga mestra e admiração).
+**Aparência:** Mulher baixa e ágil de pele clara, cabelos pretos curtos com duas tranças longas presas por anéis brancos claros, olhar severo atento, uniforme escuro sem mangas com faixa clara e haori branco curto.
+**Fonte:** bleach.fandom.com/wiki/Su%C3%AC-F%C4%93ng
+
+## DOJ-CAN-rangiku-matsumoto — Rangiku Matsumoto
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · papel: canônico · ilha: Seireitei (Ilha da Muralha) · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Seireitei (Ilha da Muralha)
+**Facção:** Gotei Treze Marítimo
+**Via e sistema:** Zanjutsu da Lâmina Desperta (reiatsu)
+**Voz:** Tom expansivo e animado que foge de papelada mas aparece primeiro quando alguém precisa de apoio.
+**Gesto:** Joga as mechas loiras onduladas para trás antes de soltar um suspiro divertido.
+**Objetivo:** Cuidar do capitão jovem que lidera com rigor e recordar o amigo que partiu.
+**Laços:** Toshiro Hitsugaya (capitão), Gin Ichimaru (laço doloroso).
+**Aparência:** Mulher alta de pele clara e postura relaxada, cabelos loiro-alaranjados ondulados até a cintura, olhos cinza-azulados expressivos, quimono preto ajustado por faixa clara larga e pequeno colar simples junto ao pescoço.
+**Fonte:** bleach.fandom.com/wiki/Rangiku_Matsumoto
+
+## DOJ-CAN-gin-ichimaru — Gin Ichimaru
+`mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: SS · papel: canônico · ilha: Distrito de Rukongai Leste · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Distrito de Rukongai Leste
+**Facção:** Sem bandeira
+**Via e sistema:** Zanjutsu da Lâmina Desperta / Hohō e Passo Relâmpago (reiatsu)
+**Voz:** Sorriso constante e fala mansa cheia de brincadeira leve que esconde intenção impossível de ler.
+**Gesto:** Apoia os dois dedos no queixo mantendo os olhos estreitos quase fechados.
+**Objetivo:** Executar um plano paciente e solitário para reparar a injustiça feita à amiga.
+**Laços:** Rangiku Matsumoto (único laço verdadeiro), Sosuke Aizen.
+**Aparência:** Homem esguio de pele muito pálida, cabelos prateados curtos liso-espetados, olhos quase sempre fechados com sorriso fino largo, vestindo quimono preto bem passado sob manto branco simples em cais enevoado.
+**Fonte:** bleach.fandom.com/wiki/Gin_Ichimaru
+
+## DOJ-CAN-kaname-tosen — Kaname Tosen
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: S · papel: canônico · ilha: Seireitei (Ilha da Muralha) · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Seireitei (Ilha da Muralha)
+**Facção:** Sem bandeira
+**Via e sistema:** Zanjutsu da Lâmina Desperta / Kidō de Hadō e Bakudō (reiatsu)
+**Voz:** Voz calma e filosófica de quem busca paz exata mesmo trilhando caminho amargo.
+**Gesto:** Inclina o rosto ouvindo os sons ao redor antes de ajustar o visor claro.
+**Objetivo:** Impor justiça sem derramamento inútil de sangue cego pelo rancor antigo.
+**Laços:** Sosuke Aizen (aliado perigoso).
+**Aparência:** Homem alto de pele retinta e postura muito serena, cabelos escuros curtos em tranças finas presas para trás, visor liso cobrindo os olhos, cachecol claro no pescoço e quimono escuro sem mangas.
+**Fonte:** bleach.fandom.com/wiki/Kaname_T%C5%8Dsen
+
+## DOJ-CAN-ulquiorra-cifer — Ulquiorra Cifer
+`mar: Novo Mundo · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: SSS · papel: canônico · ilha: Dunas Brancas de Hueco · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Dunas Brancas de Hueco
+**Facção:** Espadas das Dunas Brancas
+**Via e sistema:** Resurrección das Máscaras (reiatsu)
+**Voz:** Voz plana, fria e silenciosa que pergunta o motivo de sentimentos que não entende.
+**Gesto:** Mantém as mãos nos bolsos da túnica branca observando o interlocutor sem piscar.
+**Objetivo:** Compreender o que une mortais apesar da fragilidade aparente do corpo.
+**Laços:** Orihime Inoue (contato curioso), Grimmjow.
+**Aparência:** Homem magro de pele branca pálida, cabelos pretos bagunçados em mechas curtas, linhas verdes escorrendo sob olhos claros melancólicos, metade de elmo ósseo branco no lado da cabeça e túnica alva de gola alta.
+**Fonte:** bleach.fandom.com/wiki/Ulquiorra_Cifer
+
+## DOJ-CAN-grimmjow-jaegerjaquez — Grimmjow Jaegerjaquez
+`mar: Novo Mundo · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: SS · papel: canônico · ilha: Dunas Brancas de Hueco · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Dunas Brancas de Hueco
+**Facção:** Corsários da Máscara Quebrada
+**Via e sistema:** Resurrección das Máscaras (reiatsu)
+**Voz:** Tom agressivo e direto de quem odeia rodeios e quer duelo na hora.
+**Gesto:** Coça a nuca com sorriso afiado antes de dar um passo à frente.
+**Objetivo:** Provar que continua no topo entre os lutadores das dunas brancas.
+**Laços:** Ichigo Kurosaki (rival favorito).
+**Aparência:** Homem atlético de pele clara, cabelos azul-elétricos espetados para trás, olhos felinos azuis intensos, fragmento branco ósseo na mandíbula direita e jaqueta branca aberta sobre faixa preta na cintura.
+**Fonte:** bleach.fandom.com/wiki/Grimmjow_Jaegerjaquez
+
+## DOJ-CAN-starrk-coyote — Coyote Starrk
+`mar: Novo Mundo · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: SSS · papel: canônico · ilha: Dunas Brancas de Hueco · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Dunas Brancas de Hueco
+**Facção:** Espadas das Dunas Brancas
+**Via e sistema:** Resurrección das Máscaras (reiatsu)
+**Voz:** Voz sonolenta e simpática de quem prefere tirar soneca a disputar liderança.
+**Gesto:** Solta um bocejo lento passando a mão pelos cabelos castanhos compridos.
+**Objetivo:** Encontrar companhia tranquila onde a própria força não afaste os outros.
+**Laços:** Shunsui Kyoraku (adversário respeitado).
+**Aparência:** Homem alto e desleixado de pele clara, cabelos castanhos ondulados até os ombros, cavanhaque fino ralo, colar ósseo pequeno junto à gola alta aberta e casaco branco gasto com faixa escura.
+**Fonte:** bleach.fandom.com/wiki/Coyote_Starrk
+
+## DOJ-CAN-neliel-tu-odelschwanck — Neliel Tu Odelschwanck
+`mar: Novo Mundo · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: SS · papel: canônico · ilha: Dunas Brancas de Hueco · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Dunas Brancas de Hueco
+**Facção:** Espadas das Dunas Brancas
+**Via e sistema:** Resurrección das Máscaras (reiatsu)
+**Voz:** Voz firme e leal que condena brutalidade gratuita e protege amigos sem hesitar.
+**Gesto:** Toca a marca clara sob os olhos enquanto segura a lança apoiada no ombro.
+**Objetivo:** Evitar que as dunas brancas virem carnificina contra portos mais fracos.
+**Laços:** Ichigo Kurosaki (aliado fiel).
+**Aparência:** Mulher alta e atlética de pele clara, longos cabelos verde-claros soltos até a cintura, faixa rosada cruzando o rosto, restos de máscara branca no alto da cabeça e túnica verde gasta com capa leve.
+**Fonte:** bleach.fandom.com/wiki/Nelliel_Tu_Odelschwanck
+
+## DOJ-CAN-yhwach — Yhwach
+`mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: SSS · papel: canônico · ilha: Santuário de Wahrwelt · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Santuário de Wahrwelt
+**Facção:** Ordem Quincy da Cruz Branca
+**Via e sistema:** Arcos de Luz da Cruz Branca (reiatsu)
+**Voz:** Voz solene, profunda e inapelável que trata cada encontro como destino já decidido.
+**Gesto:** Cruza as mãos dentro das mangas negras mirando o horizonte imóvel.
+**Objetivo:** Reunir poder total para reescrever a ordem fria entre muralhas e dunas.
+**Laços:** Uryu Ishida (sucessor disputado), Genryusai Yamamoto.
+**Aparência:** Homem alto de presença severa e pele clara, cabelos negros longos caindo sobre os ombros, bigode escuro espesso unido à barba curta, olhos escuros calmos e capa branca e preta militar de gola alta.
+**Fonte:** bleach.fandom.com/wiki/Yhwach
+
+## DOJ-CAN-yasutora-sado — Yasutora Sado
+`mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · papel: canônico · ilha: Porto de Karakura Velha · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Porto de Karakura Velha
+**Facção:** Patrulha de Karakura Velha
+**Via e sistema:** Fullbring de Objeto Afetivo (reiatsu)
+**Voz:** Poucas palavras graves e tranquilas; prefere agir em silêncio protegendo quem está ao lado.
+**Gesto:** Erguendo levemente o antebraço direito, confere a tira do amuleto no pescoço.
+**Objetivo:** Usar o próprio tamanho para proteger amigos sem nunca começar briga injusta.
+**Laços:** Ichigo Kurosaki (melhor amigo), Orihime Inoue.
+**Aparência:** Rapaz muito alto e largo de pele morena, cabelos castanhos escuros ondulados cobrindo parcialmente os olhos calmos, camisa aberta simples escura, calça prática e pequeno colar metálico discreto junto ao peito.
+**Fonte:** bleach.fandom.com/wiki/Yasutora_Sado
+
+## DOJ-CAN-shuhei-hisagi — Shuhei Hisagi
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · papel: canônico · ilha: Seireitei (Ilha da Muralha) · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Seireitei (Ilha da Muralha)
+**Facção:** Gotei Treze Marítimo
+**Via e sistema:** Zanjutsu da Lâmina Desperta / Hohō e Passo Relâmpago (reiatsu)
+**Voz:** Tom equilibrado e responsável de repórter cuidadoso que respeita o peso da própria espada.
+**Gesto:** Passa a mão pelas três cicatrizes da bochecha antes de conferir o caderno.
+**Objetivo:** Registrar fatos honestos das divisões sem esconder perdas nem glorificar guerra.
+**Laços:** Kaname Tosen (antigo mentor), Renji Abarai.
+**Aparência:** Homem atlético de pele clara, cabelos escuros curtos espetados, três riscos de cicatriz no lado direito do rosto, marca escura pequena na bochecha esquerda e quimono preto sem mangas sobre braços fortes.
+**Fonte:** bleach.fandom.com/wiki/Sh%C5%ABhei_Hisagi
+
+## DOJ-CAN-isane-kotetsu — Isane Kotetsu
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · papel: canônico · ilha: Baía da Quarta Enfermaria · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Baía da Quarta Enfermaria
+**Facção:** Navio da Quarta Enfermaria
+**Via e sistema:** Kidō de Hadō e Bakudō (reiatsu)
+**Voz:** Fala gentil e cautelosa que ganha firmeza imediata quando precisa socorrer um ferido.
+**Gesto:** Acomoda a bolsa branca de bandagens no braço e inclina a cabeça atenta.
+**Objetivo:** Manter os padrões humanos da enfermaria com calma mesmo sob pressão pesada.
+**Laços:** Retsu Unohana (mentora).
+**Aparência:** Mulher muito alta de pele clara e postura doce, cabelos prateados curtos com pequenas tranças laterais presas por broches simples, olhos castanhos calmos, quimono preto e capa branca de enfermaria limpa.
+**Fonte:** bleach.fandom.com/wiki/Isane_Kotetsu
+
+## DOJ-ORG-01 — Hideo Tano
+`mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: E · papel: original · ilha: Distrito de Rukongai Leste · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Distrito de Rukongai Leste
+**Facção:** Sem bando
+**Via e sistema:** Nenhuma (civil) (reiatsu)
+**Voz:** Vende tigelas de caldo quente rindo dos meninos que fingem duelar com vara.
+**Aparência:** Senhor baixo de pele queimada, cabeça quase raspada com fios brancos nas orelhas, avental cinza claro sobre quimono marrom gasto e concha de madeira diante de panela fumegante no mercado.
+**Fonte:** adaptacao/dojos-lamina-espiritual
+
+## DOJ-ORG-02 — Nori Fujimoto
+`mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · papel: original · ilha: Ilha das Lanternas Molhadas · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Ilha das Lanternas Molhadas
+**Facção:** Sem bando
+**Via e sistema:** Nenhuma (civil) (reiatsu)
+**Voz:** Cola papel oleado em aros de bambu sem errar um único nó na chuva.
+**Aparência:** Mulher de meia-idade de pele clara, cabelos escuros presos em coque com grampo de madeira, mangas amarradas com cordão branco e pincel fino na mão perto de lanternas brancas secando.
+**Fonte:** adaptacao/dojos-lamina-espiritual
+
+## DOJ-ORG-03 — Satoru Hasegawa
+`mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · papel: original · ilha: Distrito de Rukongai Leste · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Distrito de Rukongai Leste
+**Facção:** Sem bando
+**Via e sistema:** Nenhuma (civil) (reiatsu)
+**Voz:** Cuida do cão guardião da escada e não deixa ninguém passar gritando.
+**Aparência:** Homem magro de pele bronzeada, bigode ralo grisalho, quimono simples verde-musgo preso por faixa crua e tamancos de madeira gastos, segurando corda de cão branco diante de portão antigo.
+**Fonte:** adaptacao/dojos-lamina-espiritual
+
+## DOJ-ORG-04 — Yume Takahashi
+`mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · papel: original · ilha: Ilha das Lanternas Molhadas · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Ilha das Lanternas Molhadas
+**Facção:** Sem bando
+**Via e sistema:** Nenhuma (civil) (reiatsu)
+**Voz:** Acende pires de óleo nas despedidas falando baixo com respeito aos antigos.
+**Aparência:** Jovem de pele clara sardenta, cabelos pretos lisos na altura do ombro com laço branco simples, quimono azul desbotado e bandeja de madeira com pequenas velas junto ao canal úmido.
+**Fonte:** adaptacao/dojos-lamina-espiritual
+
+## DOJ-ORG-05 — Tetsuo Morita
+`mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: C · papel: original · ilha: Porto de Karakura Velha · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Porto de Karakura Velha
+**Facção:** Patrulha de Karakura Velha
+**Via e sistema:** Fullbring de Objeto Afetivo (reiatsu)
+**Voz:** Conserta motores velhos e guardou o relógio do pai como maior tesouro.
+**Aparência:** Homem robusto de pele parda clara, cabelo preto curto despenteado, camisa cinza aberta com manchas de óleo e relógio antigo preso no bolso diante de bancada de ferramentas de porto.
+**Fonte:** adaptacao/dojos-lamina-espiritual
+
+## DOJ-ORG-06 — Keiko Hayashi
+`mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: D · papel: original · ilha: Porto de Karakura Velha · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Porto de Karakura Velha
+**Facção:** Sem bando
+**Via e sistema:** Nenhuma (civil) (reiatsu)
+**Voz:** Anuncia a hora da barca com sino pequeno e sempre dá troco exato.
+**Aparência:** Mulher serena de pele clara, cabelos castanho-escuros em trança simples, jaqueta curta marrom sobre blusa bege e sacola de couro ao lado, parada perto de ponte vermelha desgastada.
+**Fonte:** adaptacao/dojos-lamina-espiritual
+
+## DOJ-ORG-07 — Daiki Ogawa
+`mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: C · papel: original · ilha: Porto de Karakura Velha · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Porto de Karakura Velha
+**Facção:** Patrulha de Karakura Velha
+**Via e sistema:** Fullbring de Objeto Afetivo (reiatsu)
+**Voz:** Usa as botas gastas de corredor para saltar cercas atrás de espírito perdido.
+**Aparência:** Rapaz ágil de pele clara, cabelos castanhos espetados, jaqueta escura simples com cachecol cinzento e botas gastas bem amarradas, em pé num beco calmo de tábuas e muros baixos.
+**Fonte:** adaptacao/dojos-lamina-espiritual
+
+## DOJ-ORG-08 — Fumiko Sakai
+`mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: E · papel: original · ilha: Distrito de Rukongai Leste · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Distrito de Rukongai Leste
+**Facção:** Sem bando
+**Via e sistema:** Nenhuma (civil) (reiatsu)
+**Voz:** Trança sandálias de palha ouvindo fofocas do cais sem julgar ninguém.
+**Aparência:** Idosa miúda de pele clara enrugada, cabelos brancos presos sob lenço simples bege, quimono cinza remendado e feixe de palha limpa no colo sobre banco baixo de madeira.
+**Fonte:** adaptacao/dojos-lamina-espiritual
+
+## DOJ-ORG-09 — Kazuma Nakano
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · papel: original · ilha: Seireitei (Ilha da Muralha) · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Seireitei (Ilha da Muralha)
+**Facção:** Gotei Treze Marítimo
+**Via e sistema:** Zanjutsu da Lâmina Desperta (reiatsu)
+**Voz:** Mede o ângulo de cada saque no pátio antes mesmo do sol aquecer o chão.
+**Aparência:** Homem esguio de pele clara, cabelos pretos amarrados em rabo alto, quimono preto limpo bem alinhado e espada selada presa à faixa branca, diante de muralha clara e pátio de areia.
+**Fonte:** adaptacao/dojos-lamina-espiritual
+
+## DOJ-ORG-10 — Sae Inoue
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · papel: original · ilha: Baía da Quarta Enfermaria · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Baía da Quarta Enfermaria
+**Facção:** Navio da Quarta Enfermaria
+**Via e sistema:** Kidō de Hadō e Bakudō (reiatsu)
+**Voz:** Troca bandagens limpas rápido sem perder a paciência nem com soldado teimoso.
+**Aparência:** Mulher jovem de pele clara, cabelos castanhos lisos em coque firme com fita branca, quimono preto com avental claro e cesto de rolos limpos junto à varanda de enfermaria.
+**Fonte:** adaptacao/dojos-lamina-espiritual
+
+## DOJ-ORG-11 — Haru Nishimura
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · papel: original · ilha: Mosteiro da Geada de Verão · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Mosteiro da Geada de Verão
+**Facção:** Gotei Treze Marítimo
+**Via e sistema:** Kidō de Hadō e Bakudō (reiatsu)
+**Voz:** Serve chá morno devagar e corrige respiração de novato sem levantar o tom.
+**Aparência:** Monge maduro de pele oliva clara, cabeça raspada limpa, quimono cinza escuro com faixa simples branca e pequena bandeja de bule de barro diante de pinheiros com geada leve.
+**Fonte:** adaptacao/dojos-lamina-espiritual
+
+## DOJ-ORG-12 — Goro Ishikawa
+`mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · papel: original · ilha: Ilha da Forja Silenciosa · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Ilha da Forja Silenciosa
+**Facção:** Sem bando
+**Via e sistema:** Zanjutsu da Lâmina Desperta (reiatsu)
+**Voz:** Trabalha aço sem fazer alarde e detesta corretor querendo pressa na têmpera.
+**Aparência:** Homem forte de pele queimada pelo calor, cabelo grisalho curto preso por pano escuro, avental grosso de couro preto e martelo apoiado junto a bigorna limpa sob luz fria.
+**Fonte:** adaptacao/dojos-lamina-espiritual
+
+## DOJ-ORG-13 — Mina Abe
+`mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · papel: original · ilha: Ilha da Forja Silenciosa · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Ilha da Forja Silenciosa
+**Facção:** Sem bando
+**Via e sistema:** Nenhuma (civil) (reiatsu)
+**Voz:** Testa pedras de amolar molhando o polegar com cuidado de mestre antigo.
+**Aparência:** Mulher de meia-idade de pele clara, cabelos pretos com mechas prateadas presos atrás, jaqueta escura simples e caixa de madeira cheia de pedras lisas sobre bancada de cais.
+**Fonte:** adaptacao/dojos-lamina-espiritual
+
+## DOJ-ORG-14 — Klaus Berger
+`mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · papel: original · ilha: Cais dos Afogados Brancos · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Cais dos Afogados Brancos
+**Facção:** Ordem Quincy da Cruz Branca
+**Via e sistema:** Arcos de Luz da Cruz Branca (reiatsu)
+**Voz:** Dobra lonas brancas na tempestade mantendo a cruz de prata sempre limpa.
+**Aparência:** Homem alto e magro de pele muito clara, cabelos loiros curtos bem aparados, uniforme branco frio com capa longa e luvas cinzentas, parado junto a mourão branco coberto de sal.
+**Fonte:** adaptacao/dojos-lamina-espiritual
+
+## DOJ-ORG-15 — Helga Dorn
+`mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: S · papel: original · ilha: Santuário de Wahrwelt · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Santuário de Wahrwelt
+**Facção:** Ordem Quincy da Cruz Branca
+**Via e sistema:** Arcos de Luz da Cruz Branca (reiatsu)
+**Voz:** Fala frases curtas e frias enquanto afina o brilho da medalha no peito.
+**Aparência:** Mulher séria de pele pálida, cabelos ruivo-escuros presos em coque alto rígido, capa branca pesada de gola alta e cruz de prata fina sobre peito, diante de escadaria nevada.
+**Fonte:** adaptacao/dojos-lamina-espiritual
+
+## DOJ-ORG-16 — Toma Endo
+`mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · papel: original · ilha: Cais dos Afogados Brancos · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Cais dos Afogados Brancos
+**Facção:** Frota da Cruz Branca
+**Via e sistema:** Nenhuma (civil) (reiatsu)
+**Voz:** Toca o sino antimareia com calma firme quando a neblina fecha o canal.
+**Aparência:** Homem robusto de pele rosada pelo frio, barba loira curta, casaco grosso branco-acinzentado com gorro de lã escura e mão apoiada em corda de sino perto de proa gelada.
+**Fonte:** adaptacao/dojos-lamina-espiritual
+
+## DOJ-ORG-17 — Akane Murata
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · papel: original · ilha: Seireitei (Ilha da Muralha) · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Seireitei (Ilha da Muralha)
+**Facção:** Guarda das Borboletas
+**Via e sistema:** Hohō e Passo Relâmpago (reiatsu)
+**Voz:** Desce do telhado sem barulho só para entregar um recado lacrado e sumir.
+**Aparência:** Mulher atlética de pele clara, cabelos escuros curtos bem alinhados, roupa justa preta com faixa clara na cintura e tubo lacrado preso nas costas, em corredor aberto de madeira.
+**Fonte:** adaptacao/dojos-lamina-espiritual
+
+## DOJ-ORG-18 — Junpei Kondo
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · papel: original · ilha: Cemitério de Sokkyoku · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Cemitério de Sokkyoku
+**Facção:** Gotei Treze Marítimo
+**Via e sistema:** Zanjutsu da Lâmina Desperta (reiatsu)
+**Voz:** Vigia as escadarias antigas sob vento constante sem largar o cabo da arma.
+**Aparência:** Homem maduro de pele bronzeada, cicatriz curta no queixo, cabelo preto amarrado atrás, quimono preto ajustado e braços cruzados junto a mastro antigo de pedra cinza.
+**Fonte:** adaptacao/dojos-lamina-espiritual
+
+## DOJ-ORG-19 — Koji Maeda
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · papel: original · ilha: Garganta Entre Mares (Corredor Negro) · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Garganta Entre Mares (Corredor Negro)
+**Facção:** Gotei Treze Marítimo
+**Via e sistema:** Hohō e Passo Relâmpago (reiatsu)
+**Voz:** Sabe ouvir o casco antes da arraia chegar e nunca permite tocha alta.
+**Aparência:** Homem magro de pele curtida pelo sal, olhos atentos estreitos, bandana escura sobre cabelo grisalho curto e capa impermeável preta sobre quimono simples, junto a amurada de navio.
+**Fonte:** adaptacao/dojos-lamina-espiritual
+
+## DOJ-ORG-20 — Chie Sasaki
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · papel: original · ilha: Baía da Quarta Enfermaria · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Baía da Quarta Enfermaria
+**Facção:** Navio da Quarta Enfermaria
+**Via e sistema:** Kidō de Hadō e Bakudō (reiatsu)
+**Voz:** Prepara caldos medicinais cedo reclamando dos capitães que somem antes do curativo.
+**Aparência:** Mulher madura de pele clara, cabelos castanhos curtos com presa simples de pano, avental claro sobre quimono escuro e colher de madeira junto a ervas secas penduradas.
+**Fonte:** adaptacao/dojos-lamina-espiritual
+
+## DOJ-ORG-21 — Eita Kawakami
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: B · papel: original · ilha: Mosteiro da Geada de Verão · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Mosteiro da Geada de Verão
+**Facção:** Sem bando
+**Via e sistema:** Zanjutsu da Lâmina Desperta (reiatsu)
+**Voz:** Varre folhas molhadas ao amanhecer achando que silêncio ensina mais que grito.
+**Aparência:** Jovem alto de pele clara, cabelos pretos rasos bem cortados, quimono azul escuro amarrado simples e vassoura de bambu apoiada no ombro diante de jardim com névoa.
+**Fonte:** adaptacao/dojos-lamina-espiritual
+
+## DOJ-ORG-22 — Nanae Suzuki
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · papel: original · ilha: Fortaleza das Mil Pétalas e da Arena de Ferro · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Fortaleza das Mil Pétalas e da Arena de Ferro
+**Facção:** Gotei Treze Marítimo
+**Via e sistema:** Zanjutsu da Lâmina Desperta (reiatsu)
+**Voz:** Defende etiqueta clara mas elogia qualquer soldado que respeita o companheiro.
+**Aparência:** Mulher elegante de pele clara, cabelos escuros presos com lenço branco fino, quimono preto impecável com bordado discreto de pétala clara diante de pátio murado calmo.
+**Fonte:** adaptacao/dojos-lamina-espiritual
+
+## DOJ-ORG-23 — Ramiro Duna
+`mar: Novo Mundo · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: S · papel: original · ilha: Dunas Brancas de Hueco · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Dunas Brancas de Hueco
+**Facção:** Corsários da Máscara Quebrada
+**Via e sistema:** Resurrección das Máscaras (reiatsu)
+**Voz:** Divide água de cisterna sem sorriso mas cumpre sempre a palavra que dá.
+**Aparência:** Homem forte de pele morena clara, cabelos pretos despenteados pelo vento, faixa escura no pulso e resto pequeno de osso branco na têmpora, vestindo túnica alva gasta sobre areia clara.
+**Fonte:** adaptacao/dojos-lamina-espiritual
+
+## DOJ-ORG-24 — Sonia Areia
+`mar: Novo Mundo · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: S · papel: original · ilha: Palácio Branco de Las Noches · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Palácio Branco de Las Noches
+**Facção:** Espadas das Dunas Brancas
+**Via e sistema:** Resurrección das Máscaras (reiatsu)
+**Voz:** Amarra lenço no rosto ao primeiro sinal de vento e nunca perde o norte.
+**Aparência:** Mulher ágil de pele bronzeada, olhos claros severos, cabelos curtos escuros parcialmente cobertos por lenço branco, túnica leve rasgada na barra e cantil de couro diante de colunas claras.
+**Fonte:** adaptacao/dojos-lamina-espiritual
+
+## DOJ-ORG-25 — Bento Cinza
+`mar: Portal do Inferno · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: S · papel: original · ilha: Rocha do Sino de Cinza · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Rocha do Sino de Cinza
+**Facção:** Gotei Treze Marítimo
+**Via e sistema:** Kidō de Hadō e Bakudō (reiatsu)
+**Voz:** Anota cada toque estranho no sino mesmo quando ninguém acredita no caderno.
+**Aparência:** Homem idoso firme de pele cinzenta pelo pó, barba branca rala, casaco escuro grosso com pequeno sino de ferro no cinto e caderno gasto aberto junto a laje negra.
+**Fonte:** adaptacao/dojos-lamina-espiritual
+
+## DOJ-ORG-26 — Daisuke Ota
+`mar: Novo Mundo · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: S · papel: original · ilha: Ilha das Chamas de Yamamoto · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Ilha das Chamas de Yamamoto
+**Facção:** Gotei Treze Marítimo
+**Via e sistema:** Zanjutsu da Lâmina Desperta (reiatsu)
+**Voz:** Aguenta calor seco o dia inteiro forjando pregos e lâminas sem reclamar.
+**Aparência:** Homem largo de pele queimada, cabeça raspada brilhando de suor, faixa branca na testa e quimono sem mangas preto diante de pavilhão vermelho escuro e rocha vulcânica.
+**Fonte:** adaptacao/dojos-lamina-espiritual
+
+## DOJ-ORG-27 — Rina Kuroda
+`mar: Novo Mundo · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: S · papel: original · ilha: Templo da Lagoa de Sangue · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Templo da Lagoa de Sangue
+**Facção:** Guarda Real da Lagoa Alta
+**Via e sistema:** Kidō de Hadō e Bakudō (reiatsu)
+**Voz:** Testa ervas quentes nas fontes e expulsa visitante sem selo com humor seco.
+**Aparência:** Mulher alta de pele clara, cabelos pretos compridos em trança alta, manto claro largo com símbolos geométricos escuros e cesto de raízes junto a vapor leve de lagoa.
+**Fonte:** adaptacao/dojos-lamina-espiritual
+
+## DOJ-ORG-28 — Tatsuo Miura
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: S · papel: original · ilha: Rocha do Sino de Cinza · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Rocha do Sino de Cinza
+**Facção:** Gotei Treze Marítimo
+**Via e sistema:** Zanjutsu da Lâmina Desperta (reiatsu)
+**Voz:** Checa correntes de vigília sem piscar e dorme pouco quando a maré muda.
+**Aparência:** Homem maduro de pele oliva, cicatriz fina sobre o nariz, cabelos grisalhos presos atrás e capa escura sobre uniforme preto, segurando corrente grossa perto de pedra cinza.
+**Fonte:** adaptacao/dojos-lamina-espiritual
+
+## DOJ-ORG-29 — Lina Matsu
+`mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: A · papel: original · ilha: Santuário de Wahrwelt · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Santuário de Wahrwelt
+**Facção:** Ordem Quincy da Cruz Branca
+**Via e sistema:** Arcos de Luz da Cruz Branca (reiatsu)
+**Voz:** Guarda registros antigos escondendo cartas de parentes que ainda vivem no sul.
+**Aparência:** Mulher jovem de pele clara, cabelos castanhos em rabo baixo, capa branca fechada e caderno fino junto ao peito, parada sob arco claro de pedra batido pela neve.
+**Fonte:** adaptacao/dojos-lamina-espiritual
+
+## DOJ-ORG-30 — Osamu Kinoshita
+`mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: C · papel: original · ilha: Porto de Karakura Velha · coleção: DOJOS_PERSONAGENS`
+**Cultura:** Dojôs da Lâmina Espiritual (Bleach)
+**Ilha:** Porto de Karakura Velha
+**Facção:** Patrulha de Karakura Velha
+**Via e sistema:** Nenhuma (civil) (reiatsu)
+**Voz:** Leva caixotes de ferragem no carrinho sabendo exatamente qual beco esfria à noite.
+**Aparência:** Homem forte de meia-idade de pele bronzeada, cabelo preto curto com entradas, camisa azul simples arregaçada e avental escuro de lona apoiado em carrinho de madeira no cais.
+**Fonte:** adaptacao/dojos-lamina-espiritual

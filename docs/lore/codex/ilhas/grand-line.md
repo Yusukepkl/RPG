@@ -3730,6 +3730,10 @@ Chapéu de Palha: Marco 6 (a cidade da execução). Depois dele, Smoker e Tashig
 **Marca visível:** Uma torre de vigia cortada ao meio por um raio antigo ainda mostra pedra vitrificada no topo.
 **Discordância:** O quartel diz que a disciplina mantém a cidade de pé; os mercadores reclamam que tanta revista espanta bons clientes.
 **Ditado local:** "Na Fumaça Branca, o raio avisa antes da farda."
+**Subcultura:** Portos de Bússola da Grand Line
+**Clima:** Céu carregado com pancadas súbitas de chuva e rajadas frias vindas da corrente de entrada
+**Vizinhos e rotas:** Porta imediata depois de Loguetown e escala obrigatória para quem entra no Paraíso
+**Rivalidades:** Atrito diário entre o posto rígido da Marinha e contrabandistas que furam o bloqueio noturno
 
 ## atlas-reino-das-dunas-de-areia-viva — Reino das Dunas de Areia Viva
 `mar: Grand Line · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3760,6 +3764,10 @@ Chapéu de Palha: Marco 10 (o reino do deserto) acontece no reino vizinho. Depoi
 **Marca visível:** As comportas antigas de bronze no canal central ainda trazem riscos de faca marcando a maior seca já vista.
 **Discordância:** Uns dizem que a areia move sozinha por causa do vento; velhos pilotos juram que há ruínas enterradas desviando o rio lá embaixo.
 **Ditado local:** "Desviar água nas Dunas custa mais caro que roubar ouro."
+**Subcultura:** Portos da Areia Seca
+**Clima:** Sol seco intenso de dia, vento quente com poeira e madrugadas frias
+**Vizinhos e rotas:** Três marés da costa até Porto da Areia Seca e rotas longas de escuna no Paraíso
+**Rivalidades:** Disputa direitos de água limpa contra comerciantes oportunistas e torres rivais
 
 ## atlas-cidade-das-aguas-e-dos-estaleiros — Cidade das Águas e dos Estaleiros
 `mar: Grand Line · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3790,6 +3798,10 @@ Chapéu de Palha: Marco 13 (a cidade dos estaleiros e a ilha judicial). Depois d
 **Marca visível:** As marcas escuras daquela maré antiga ainda cortam a altura do segundo degrau nas pontes velhas.
 **Discordância:** O centro diz que a união dos estaleiros salvou a cidade; os becos de sucata juram que só concentrou o ouro nas mesmas mãos.
 **Ditado local:** "Casco que sai destes canais aguenta até o fim do mar."
+**Subcultura:** Portos de Bússola da Grand Line
+**Clima:** Ventos úmidos sobre canais fundos, marcados pela grande maré alta de fim de estação
+**Vizinhos e rotas:** Linha regular de barcas até Sabaody e contato indireto com oficinas de aço do sul
+**Rivalidades:** Competições ferozes entre docas rivais pelo melhor lote de madeira Adam
 
 ## atlas-torre-do-truque-e-das-correntes — Torre do Truque e das Correntes
 `mar: Grand Line · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3819,6 +3831,10 @@ Chapéu de Palha: Marco 13 (a cidade dos estaleiros e a ilha judicial). Depois d
 **Marca visível:** Dois cortes fundos de lâmina no mármore da entrada do leilão foram deixados lá como aviso a quem quebra a trégua.
 **Discordância:** Os leiloeiros afirmam que o salão é justo para quem paga; os barqueiros juram que todo lance grande já entra combinado.
 **Ditado local:** "Na Torre do Truque, o martelo bate antes de você piscar."
+**Subcultura:** Associação e Exames de Caçadores
+**Clima:** Vento cortante no topo da pedra seca e ar úmido frio nas galerias baixas
+**Vizinhos e rotas:** Escala famosa de testes na Grand Line para candidatos ao cartão de licença
+**Rivalidades:** Examinadores vetam atalhos desleais enquanto candidatos disputam confiança curta
 
 ## atlas-mosteiro-da-geada-de-verao — Mosteiro da Geada de Verão
 `mar: Grand Line · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3848,6 +3864,10 @@ Chapéu de Palha: Marco 13 (a cidade dos estaleiros e a ilha judicial). Depois d
 **Marca visível:** As palmeiras inclinadas junto ao trapiche ainda crescem tortas desde o peso daquela nevasca rara.
 **Discordância:** Os pescadores dizem que o frio vem de correntes fundas; os novatos do mosteiro acreditam que o gelo responde às lâminas treinadas lá em cima.
 **Ditado local:** "Sol forte no mar não esquenta a sombra do Mosteiro."
+**Subcultura:** Treze Divisões da Costa Murada
+**Clima:** Brisa fresca inesperada cobrindo pinheiros verdes com geada leve
+**Vizinhos e rotas:** Rota tranquila na Grand Line para meditação e reposição de ervas
+**Rivalidades:** Mestres conservadores discutem se forasteiros devem entrar no pátio interno
 
 ## atlas-encosta-da-chama-e-do-veneno — Encosta da Chama e do Veneno
 `mar: Grand Line · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3877,6 +3897,10 @@ Chapéu de Palha: Marco 13 (a cidade dos estaleiros e a ilha judicial). Depois d
 **Marca visível:** Um vagão de ferro enferrujado tombado perto dos gêiseres ainda lembra o primeiro acidente da linha.
 **Discordância:** A administração diz que a ferrovia trouxe progresso; os moradores reclamam que o barulho dos trilhos afasta os pássaros e não os perigos noturnos.
 **Ditado local:** "De dia o trilho apita; de noite a glicínia vigia."
+**Subcultura:** Corporação e Pilares de Ubuyashiki
+**Clima:** Dias quentes de céu claro e noites frias cheirando a erva amarga
+**Vizinhos e rotas:** Posto avançado da Grand Line ligado à Mansão Borboleta
+**Rivalidades:** Atrito constante entre táticas diretas de chama e emboscadas de veneno
 
 ## atlas-arquipelago-dos-mangues-de-resina — Arquipélago dos Mangues de Resina
 `mar: Grand Line · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -4546,3 +4570,389 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **História:** Crônica viva ligada a Ilhas das Sombras em Grand Line: circula entre tavernas e mosteiros como aviso antes de grandes travessias.
 **Aparência:** Mural, pedra entalhada ou roda de pedra típica de Ilhas das Sombras, marcada por fitas e desgaste do vento de Grand Line.
 **Fonte:** lor/set9/09SI015
+
+**Subcultura:** Portos de Bússola da Grand Line
+**Clima:** Ar quente saturado de bolhas flutuantes, neblina doce e chuvas mornas de fim de tarde
+**Vizinhos e rotas:** Último ponto seco antes da descida para a Ilha dos Homens-Peixe
+**Rivalidades:** Tensão aberta entre zonas de comércio livre, caçadores de recompensas e patrulhas perto do leilão
+
+
+## COR-ILH-alabasta-alubarna — Alubarna (Cidadela das Dunas de Alabasta)
+`mar: Grand Line · cultura: Corsários (One Piece) · subcultura: Portos de Bússola da Grand Line · tier: B–A · tipo: ilha · coleção: CORSARIOS_ILHAS`
+**Autoridade:** Monarquia antiga apoiada pela guarda real
+**Economia:** Água de cisterna, tecidos finos, perfumes e tâmaras secas
+**Conflito atual:** Estiagens longas e lembranças de conspiração mantêm cada bairro atento ao racionamento de água.
+**História:** Escadarias largas de pedra clara subindo acima do deserto dourado, cercadas por cúpulas ocre e tamareiras.
+**Clima e vizinhos:** Calor seco ofuscante de dia e frio cortante à noite; rota regular vindo de Porto da Fumaça Branca.
+**Rivalidades:** Desconfiança popular contra mercadores que especulam preço de poço em época de poeira.
+**Fonte:** onepiece.fandom.com/wiki/Alubarna
+
+## COR-ILH-water-seven-canais — Water Seven (Arquipélago dos Sete Canais)
+`mar: Grand Line · cultura: Corsários (One Piece) · subcultura: Portos de Bússola da Grand Line · tier: B–A · tipo: ilha · coleção: CORSARIOS_ILHAS`
+**Autoridade:** Prefeito-mestre da guilda naval e conselho de docas
+**Economia:** Construção de caravelas, madeira tratada, conserto pesado e trens de mar
+**Conflito atual:** A maré anual ameaça os becos baixos enquanto agentes discretos rondam projetos guardados a sete chaves.
+**História:** Casas em degraus sobre canais azulados cortados por gôndolas e estaleiros monumentais de som constante.
+**Clima e vizinhos:** Brisa úmida o ano todo e chuvas grossas na temporada da grande maré; acesso direto a Sabaody.
+**Rivalidades:** Rivalidade técnica entre oficinas pequenas e a grande guilda central pelos contratos do governo.
+**Fonte:** onepiece.fandom.com/wiki/Water_7
+
+## COR-ILH-sabaody-bosque-raiz — Sabaody (Bosque das Raízes de Bolha)
+`mar: Grand Line · cultura: Corsários (One Piece) · subcultura: Portos de Bússola da Grand Line · tier: A–S · tipo: ilha · coleção: CORSARIOS_ILHAS`
+**Autoridade:** Patrulhas navais nos groves numerados e mercado velado nos becos
+**Economia:** Revestimento de bolha, informação, leilões e peças raras
+**Conflito atual:** Caçadores de recompensa e nobres de passagem tornam cada encruzilhada um risco caro.
+**História:** Árvores colossais cujas raízes formam ilhas soltas cobertas por bolhas iridescentes que flutuam sem peso.
+**Clima e vizinhos:** Luz filtrada e úmida sob nuvens finas; último porto antes da descida para a Ilha dos Homens-Peixe.
+**Rivalidades:** Rixa constante entre bairros de artesãos simples e zonas vigiadas pelos cartéis do submundo.
+**Fonte:** onepiece.fandom.com/wiki/Sabaody_Archipelago
+
+## COR-ILH-ilha-dos-tambores — Ilha dos Tambores (Cumes de Neve Branca)
+`mar: Grand Line · cultura: Corsários (One Piece) · subcultura: Portos de Bússola da Grand Line · tier: B–A · tipo: ilha · coleção: CORSARIOS_ILHAS`
+**Autoridade:** Médicos e conselho popular de aldeias alpinas
+**Economia:** Ervas medicinais, pomadas de gelo, lã grossa e tratamento de feridas graves
+**Conflito atual:** Falta de remédios raros e nevascas fecham as trilhas entre o porto e as clínicas no alto.
+**História:** Montanhas cilíndricas cobertas de neve limpa sob céu cinza claro, coroadas por um castelo solitário.
+**Clima e vizinhos:** Frio severo com neve quase o ano todo; rota de inverno entre o início do Paraíso e Alubarna.
+**Rivalidades:** Memória amarga de nobres que fugiram levando médicos e deixaram vilas desamparadas.
+**Fonte:** onepiece.fandom.com/wiki/Drum_Island
+
+## SEL-ILH-porto-da-areia-seca — Porto da Areia Seca (Canal das Dunas)
+`mar: Grand Line · cultura: Clãs de Selos (Naruto) · subcultura: Portos da Areia Seca · tier: B–A · tipo: ilha · coleção: SELOS_ILHAS`
+**Autoridade:** Conselho das cisternas e guarda do vento
+**Economia:** Tecidos leves, vidro de areia, marionetes de ofício e água medida
+**Conflito atual:** Tempestades de poeira fecham o ancoradouro e encarecem madeira boa de reparo.
+**História:** Cais de barro cozido protegido por torres baixas que seguram o vento contra o deserto aberto.
+**Clima e vizinhos:** Calor intenso ao meio-dia e noites secas muito frias; vizinho do Reino das Dunas de Areia Viva.
+**Rivalidades:** Rivalidade comercial com oficinas do sul por acesso a madeiras fortes para reparo.
+**Fonte:** naruto.fandom.com/wiki/Sunagakure
+
+## SEL-ILH-vale-das-duas-estatuas — Vale das Duas Estátuas (Catarata do Fim)
+`mar: Grand Line · cultura: Clãs de Selos (Naruto) · subcultura: Linhagens dos Olhos Antigos · tier: A–S · tipo: ilha · coleção: SELOS_ILHAS`
+**Autoridade:** Neutro; vigiado apenas por patrulhas esporádicas de fronteira
+**Economia:** Nenhuma comercial; ponto de peregrinação e duelo de honra
+**Conflito atual:** Dois monumentos antigos lembram a velha rixa entre linhagens que ainda divide mestres atuais.
+**História:** Duas figuras gigantes esculpidas nos paredões de uma cachoeira alta dividindo águas claras e escuras.
+**Clima e vizinhos:** Neblina úmida e rugido constante da queda d'água; passagem perigosa para barcos sem prático.
+**Rivalidades:** Símbolo da rivalidade eterna entre ramos familiares que não conseguem esquecer velhos erros.
+**Fonte:** naruto.fandom.com/wiki/Valley_of_the_End
+
+## SEL-ILH-costa-da-chuva-eterna — Costa da Chuva Eterna (Torres de Chumbo)
+`mar: Grand Line · cultura: Clãs de Selos (Naruto) · subcultura: Sobreviventes do Redemoinho · tier: A–S · tipo: ilha · coleção: SELOS_ILHAS`
+**Autoridade:** Vigilantes mascarados sob comando reservado
+**Economia:** Tubulações de cobre, capas enceradas, informação discreta e ferragens
+**Conflito atual:** Pobreza persistente alimenta mágoa antiga contra as grandes vilas que lutaram sobre suas pontes.
+**História:** Torres metálicas escuras ligadas por canos altos sob chuva ininterrupta que reflete lanternas âmbar.
+**Clima e vizinhos:** Tempestade quase diária e vento encanado frio; escala tensa entre o Paraíso e o Novo Mundo.
+**Rivalidades:** Hostilidade fria contra fardas dos cinco grandes portos e refúgio discreto de mensageiros.
+**Fonte:** naruto.fandom.com/wiki/Amegakure
+
+## CON-ILH-ilhota-das-tumbas-tengen — Ilhota das Tumbas Tengen
+`mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · subcultura: Clero das Tumbas e Guardiões · tier: S–SS · tipo: ilha · coleção: CONVENTOS_ILHAS`
+**Autoridade:** Monges reclusos sob vigilância rigorosa
+**Economia:** Nenhuma feira comum; apenas entrega silenciosa de alimentos
+**Conflito atual:** A barreira principal sente o peso das crises e atrai invasores atrás do coração do santuário.
+**História:** Pequena ilha de pedra cinza com árvore branca enorme sobre túneis fundos que descem ao subsolo.
+**Clima e vizinhos:** Silêncio absoluto e vento fino frio durante o dia todo.
+**Rivalidades:** Guarda feroz contra qualquer visitante sem selo duplo de entrada.
+**Fonte:** jujutsu-kaisen.fandom.com/wiki/Tombs_of_the_Star
+
+## CON-ILH-mirante-dos-sinos-mudos — Mirante dos Sinos Mudos
+`mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · subcultura: Casa Gojo da Vigília Clara · tier: S · tipo: ilha · coleção: CONVENTOS_ILHAS`
+**Autoridade:** Escribas e vigias das grandes casas
+**Economia:** Mensagens cifradas, relíquias raras e arquivos antigos
+**Conflito atual:** O equilíbrio da ilha balança toda vez que os líderes se ausentam para grandes crises.
+**História:** Terraço alto de pedra limpa com três sinos antigos sem badalo pendurados diante do mar aberto.
+**Clima e vizinhos:** Vento constante seco e manhãs claras iluminando a costa inteira.
+**Rivalidades:** Cobranças constantes vindas dos tribunais tradicionais.
+**Fonte:** adaptacao/conventos-de-barreiras
+
+## CON-ILH-encosta-do-sangue-seco — Encosta do Sangue Seco (Bastião Zenin)
+`mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · subcultura: Casa Zenin dos Portos Armados · tier: S · tipo: ilha · coleção: CONVENTOS_ILHAS`
+**Autoridade:** Conselho patriarcal da casa
+**Economia:** Forja de ferramentas amaldiçoadas e cofres de armas antigas
+**Conflito atual:** Tensões familiares internas ameaçam partir o paiol de armas ao meio.
+**História:** Paredões escuros e corredores de madeira polida vigiados por homens de quimono fechado.
+**Clima e vizinhos:** Clima seco e frio à noite; afastada das rotas civis.
+**Rivalidades:** Inimizade antiga com desertores e com a Casa Gojo.
+**Fonte:** jujutsu-kaisen.fandom.com/wiki/Zenin_Clan
+
+## GRI-ILH-capital-do-trevo-dourado — Capital do Trevo Dourado
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · subcultura: Reino do Trevo e Torres Altas · tier: A–S · tipo: ilha · coleção: GRIMORIOS_ILHAS`
+**Autoridade:** Monarquia real, Parlamento e capitães de esquadrão
+**Economia:** Livros, pedras de mana, tecidos finos e contratos de escolta
+**Conflito atual:** Desigualdade entre o bairro alto e as docas comuns acende greves e conspirações.
+**História:** Muralhas brancas concêntricas subindo até castelos com torres altas e estandartes coloridos.
+**Clima e vizinhos:** Clima temperado claro com brisa suave de primavera quase o ano todo.
+**Rivalidades:** Rivalidade política constante entre casas nobres e resistência contra reformas populares.
+**Fonte:** blackclover.fandom.com/wiki/Royal_Capital
+
+## GRI-ILH-vila-de-hage-campo — Vila de Hage (Campos de Batata)
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · subcultura: Aldeias de Campo e Sem Magia · tier: C–B · tipo: ilha · coleção: GRIMORIOS_ILHAS`
+**Autoridade:** Padre local e assembleia de lavradores
+**Economia:** Batatas, lã grossa, leite fresco e madeira comum
+**Conflito atual:** Jovens partem buscando respeito nas torres enquanto impostos apertam os velhos.
+**História:** Igreja simples de pedra clara cercada por campos verdes e o crânio antigo na colina seca.
+**Clima e vizinhos:** Manhãs frescas de sol claro e chuvas suaves no inverno.
+**Rivalidades:** Orgulho humilde contra a arrogância de fiscais enviados pela capital.
+**Fonte:** blackclover.fandom.com/wiki/Hage
+
+## GRI-ILH-atrio-das-aguas-copas — Átrio das Águas de Copas
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · subcultura: Arquipélago das Águas de Copas · tier: A–S · tipo: ilha · coleção: GRIMORIOS_ILHAS`
+**Autoridade:** Rainha e cinco guardiões elementais
+**Economia:** Ervas medicinais, peixe fresco, pergaminhos rúnicos e mel
+**Conflito atual:** Precisa vigiar suas fronteiras contra incursões frias sem abandonar a calma local.
+**História:** Ilhotas verdes cortadas por cachoeiras límpidas e arcos de pedra cobertos de flores.
+**Clima e vizinhos:** Clima quente úmido com chuvas mansas que renovam as nascentes.
+**Rivalidades:** Tensão direta contra a Tríade de Espadas e desconfiança de navios armados.
+**Fonte:** blackclover.fandom.com/wiki/Heart_Kingdom
+
+## GRI-ILH-templo-submerso-corrente — Templo Submerso da Corrente
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · subcultura: Arquipélago das Águas de Copas · tier: S · tipo: ilha · coleção: GRIMORIOS_ILHAS`
+**Autoridade:** Sacerdote do mar e guardiões do fundo
+**Economia:** Pérolas de mana, conchas resistentes e pesca funda
+**Conflito atual:** Correntes fortes testam barcos sem proteção enquanto invasores espreitam as relíquias.
+**História:** Cúpula antiga sob o mar onde peixes brilham perto de pilares de pedra esculpidos.
+**Clima e vizinhos:** Água morna e turbulenta ao redor da barreira externa; calmaria lá dentro.
+**Rivalidades:** Cautela firme com forasteiros que ignoram os ritos do templo.
+**Fonte:** blackclover.fandom.com/wiki/Underwater_Temple
+
+## GRI-ILH-rochedo-dos-touros — Rochedo dos Touros Negros
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · subcultura: Reino do Trevo e Torres Altas · tier: A · tipo: ilha · coleção: GRIMORIOS_ILHAS`
+**Autoridade:** Capitão desleixado e tripulação barulhenta
+**Economia:** Quase nenhuma comercial; oficinas tortas e horta improvisada
+**Conflito atual:** Casa que muda de forma e vive sendo consertada depois de cada jantar caótico.
+**História:** Casarão estranho de madeira escura empoleirado num morro verde com chaminés tortas.
+**Clima e vizinhos:** Brisa fresca entre árvores altas; vizinho distante da capital.
+**Rivalidades:** Desprezado por esquadrões nobres, mas respeitado por quem já foi salvo por eles.
+**Fonte:** blackclover.fandom.com/wiki/Black_Bull_Hideout
+
+## DOJ-ILH-seireitei-ilha-muralha — Seireitei (Ilha da Muralha)
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · subcultura: Treze Divisões da Costa Murada · tier: A–SS · tipo: ilha · coleção: DOJOS_ILHAS`
+**Autoridade:** Comandante-geral e capitães das divisões
+**Economia:** Aço espiritual, pergaminhos de Kidō, chás finos e remédios
+**Conflito atual:** Tensão entre famílias antigas e jovens capitães que cobram transparência.
+**História:** Grandes muralhas brancas dividindo pátios silenciosos, telhados escuros e torres de sino.
+**Clima e vizinhos:** Estações bem marcadas com brisas limpas e tardes quietas.
+**Rivalidades:** Rivalidade histórica aberta contra a ordem Quincy.
+**Fonte:** bleach.fandom.com/wiki/Seireitei
+
+## DOJ-ILH-baia-da-quarta-enfermaria — Baía da Quarta Enfermaria
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · subcultura: Treze Divisões da Costa Murada · tier: B–S · tipo: ilha · coleção: DOJOS_ILHAS`
+**Autoridade:** Mestres curandeiros da Quarta Divisão
+**Economia:** Bandagens, caldos medicinais, chás e unguentos limpos
+**Conflito atual:** Sempre sem braços suficientes depois de grandes escaramuças marítimas.
+**História:** Enseada mansa cercada de pavilhões claros de madeira e hortas de ervas.
+**Clima e vizinhos:** Clima suave sem vendaval, bom para recuperar feridos.
+**Rivalidades:** Sofre zombaria boba de divisões mais brutas, mas todos acabam voltando lá.
+**Fonte:** bleach.fandom.com/wiki/4th_Division
+
+## DOJ-ILH-cemiterio-de-sokkyoku — Cemitério de Sokkyoku
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · subcultura: Treze Divisões da Costa Murada · tier: A–S · tipo: ilha · coleção: DOJOS_ILHAS`
+**Autoridade:** Guarda restrita das divisões superiores
+**Economia:** Nenhuma atividade comercial comum
+**Conflito atual:** Local marcado por velhas execuções e vigiado contra invasores curiosos.
+**História:** Colina alta de pedra cinza com longas escadarias e mastros antigos.
+**Clima e vizinhos:** Vento firme quase constante soprando por cima dos paredões.
+**Rivalidades:** Símbolo de discórdia entre nobres tradicionalistas e defensores de reforma.
+**Fonte:** bleach.fandom.com/wiki/S%C5%8Dkyoku_Hill
+
+## CAC-ILH-ilha-da-ganancia-anel — Ilha da Ganância (Anel das Cartas)
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · subcultura: Associação e Exames de Caçadores · tier: A–S · tipo: ilha · coleção: CACADORES_ILHAS`
+**Autoridade:** Guardiões contratados sob regras rígidas de jogo
+**Economia:** Itens raros, ervas de cura e disputas de Nen
+**Conflito atual:** Apenas quem aceita os termos escritos consegue cruzar o cais protegido.
+**História:** Ilha circular verde cercada de recifes simétricos e pequenas vilas de desafio.
+**Clima e vizinhos:** Brisa quente estável com noites claras estreladas.
+**Rivalidades:** Cobiçada por colecionadores e bandos ousados tentando quebrar as regras.
+**Fonte:** hunterxhunter.fandom.com/wiki/Greed_Island
+
+## CAC-ILH-porto-de-kakin — Porto Imperial de Kakin
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · subcultura: Cortes e Frotas do Império de Kakin · tier: A–SSS · tipo: ilha · coleção: CACADORES_ILHAS`
+**Autoridade:** Corte imperial e ministros do conselho naval
+**Economia:** Armamentos pesados, finos tecidos e frotas de expedição
+**Conflito atual:** A sucessão real cria medo constante de traição até entre guardas próximos.
+**História:** Grandes docas de pedra polida construídas para receber embarcações colossais.
+**Clima e vizinhos:** Clima firme de vento moderado e céus limpos.
+**Rivalidades:** Atrito diplomático constante com guildas que barram expedições apressadas.
+**Fonte:** hunterxhunter.fandom.com/wiki/Kakin
+
+## CAC-ILH-arquipelago-ngl-verde — Arquipélago NGL (Costa Verde)
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · subcultura: Expedições da Borda Proibida · tier: A–SS · tipo: ilha · coleção: CACADORES_ILHAS`
+**Autoridade:** Pequenas comunidades fechadas avessas a máquinas
+**Economia:** Agricultura limpa, ervas e madeira artesanal
+**Conflito atual:** Cicatrizes fundas deixadas pela invasão antiga das formigas ainda marcam a costa.
+**História:** Matas densas sem estradas de metal, pequenas cabanas de palha e praias desertas.
+**Clima e vizinhos:** Calor úmido constante e chuvas diárias curtas.
+**Rivalidades:** Desconfiança total contra navios armados ou carregando motores barulhentos.
+**Fonte:** hunterxhunter.fandom.com/wiki/NGL
+
+## CAC-ILH-sede-da-associacao — Sede da Associação dos Caçadores
+`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · subcultura: Associação e Exames de Caçadores · tier: A–SSS · tipo: ilha · coleção: CACADORES_ILHAS`
+**Autoridade:** Conselho dos Zodíacos e presidente eleito
+**Economia:** Contratos oficiais, arquivos de campo e licenças
+**Conflito atual:** Pressões políticas crescentes testam a neutralidade tradicional da guilda.
+**História:** Edifício alto de linhas claras ao lado de pistas de embarque e pátios de votação.
+**Clima e vizinhos:** Clima equilibrado de brisa constante vinda do canal largo.
+**Rivalidades:** Vigiada de perto por governos e capitães ambiciosos.
+**Fonte:** hunterxhunter.fandom.com/wiki/Hunter_Association
+
+## SER-ILH-monte-natagumo-teia — Monte Natagumo (Matas da Teia)
+`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · subcultura: Ordens Noturnas das Luas · tier: A–S · tipo: ilha · coleção: SERRAS_ILHAS`
+**Autoridade:** Disputado entre patrulhas da corporação e monstros ocultos
+**Economia:** Nenhuma aberta; madeira nobre abandonada
+**Conflito atual:** Trilhas fechadas por fios densos ainda assustam carregadores.
+**História:** Serra escura de árvores retorcidas sob nuvens baixas paradas.
+**Clima e vizinhos:** Noites úmidas frias sem som de pássaros.
+**Rivalidades:** Cena constante de resgates e buscas noturnas.
+**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Mt._Natagumo
+
+## SER-ILH-distrito-das-lanternas-sul — Distrito das Lanternas do Sul
+`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · subcultura: Distrito das Lanternas e Casas de Música · tier: B–A · tipo: ilha · coleção: SERRAS_ILHAS`
+**Autoridade:** Associação de estalajadeiras e vigias discretos
+**Economia:** Sedas, música, hospedagem fina e comércio noturno
+**Conflito atual:** Mistura de festas ruidosas facilita o sumiço de viajantes distraídos.
+**História:** Ruas cheias de telhados curvos vermelhos refletindo lanternas em canais estreitos.
+**Clima e vizinhos:** Tardes mornas e brisa doce à noite.
+**Rivalidades:** Tensão velada entre comerciantes honestos e intrusos ricos.
+**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Entertainment_District
+
+## SER-ILH-mansao-borboleta-ervas — Mansão Borboleta das Ervas
+`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · subcultura: Corporação e Pilares de Ubuyashiki · tier: A–S · tipo: ilha · coleção: SERRAS_ILHAS`
+**Autoridade:** Mestres médicos da casa da borboleta
+**Economia:** Remédios de glicínia, chás calmantes e reabilitação
+**Conflito atual:** Salas lotadas de espadachins feridos após cada grande ronda.
+**História:** Casarão amplo claro cercado por jardins floridos e borboletas soltas.
+**Clima e vizinhos:** Sol manso quase todo o ano favorecendo ervas frescas.
+**Rivalidades:** Refúgio neutro sagrado dentro da corporação.
+**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Butterfly_Mansion
+
+## SER-ILH-estacao-do-trem-de-ferro — Estação do Trem de Ferro
+`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · subcultura: Corporação e Pilares de Ubuyashiki · tier: B–S · tipo: ilha · coleção: SERRAS_ILHAS`
+**Autoridade:** Chefes de linha e patrulhas móveis
+**Economia:** Carvão mineral, carga costeira e passagens
+**Conflito atual:** Viagens longas à noite exigem escolta constante contra emboscadas.
+**História:** Cais industrial de ferro e tijolo ligado a ponte alta de trilhos sobre a baía.
+**Clima e vizinhos:** Fumaça leve e vento firme quase o dia inteiro.
+**Rivalidades:** Disputa prática entre pressa comercial e segurança de passageiros.
+**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Mugen_Train
+
+## TKI-ILH-capital-do-oeste-capsula — Capital do Oeste (Cais Cápsula)
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · subcultura: Patrulheiros e Oficinas da Capital do Oeste · tier: B–S · tipo: ilha · coleção: KI_ILHAS`
+**Autoridade:** Diretoria civil e engenheiros da Corporação Cápsula
+**Economia:** Barcos rápidos, oficinas, cápsulas e pesquisa
+**Conflito atual:** Competição industrial intensa e tentativas ocasionais de furtar projetos.
+**História:** Cais limpo cheio de prédios claros arredondados, hangares amplos e jardins.
+**Clima e vizinhos:** Clima temperado claro com ventos suaves vindos do canal.
+**Rivalidades:** Desconfiança permanente contra sobras do antigo Exército Laço Vermelho.
+**Fonte:** dragonball.fandom.com/wiki/West_City
+
+## TKI-ILH-arquipelago-namek-verde — Arquipélago Namek Verde
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · subcultura: Aldeias Verdes do Arquipélago Namek · tier: A–SS · tipo: ilha · coleção: KI_ILHAS`
+**Autoridade:** Patriarcas sábios das vilas
+**Economia:** Plantas aquáticas, resinas curativas e água limpa
+**Conflito atual:** Medo antigo de frotas gananciosas tentando tomar suas relíquias.
+**História:** Ilhotas gramadas de tom verde-água com casas brancas arredondadas e lagoas claras.
+**Clima e vizinhos:** Brisa quente serena e águas límpidas quase imóveis.
+**Rivalidades:** Recusa violência sem motivo mas defende vizinhos com coragem calma.
+**Fonte:** dragonball.fandom.com/wiki/Namek
+
+## TKI-ILH-ilha-dos-androides-ferro — Ilha dos Androides de Ferro
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · subcultura: Patrulheiros e Oficinas da Capital do Oeste · tier: A–SS · tipo: ilha · coleção: KI_ILHAS`
+**Autoridade:** Guardas florestais calmos e técnicos aposentados
+**Economia:** Reservas naturais e oficinas de manutenção
+**Conflito atual:** Caçadores furtivos tentam invadir o refúgio de animais raros.
+**História:** Ilha verde de mata intacta com velhos armazéns de metal cobertos de hera.
+**Clima e vizinhos:** Chuva leve frequente e dias frescos agradáveis.
+**Rivalidades:** Protegida firmemente contra contrabandistas de bichos e sucatas.
+**Fonte:** dragonball.fandom.com/wiki/Monster_Island
+
+## FER-ILH-porto-de-vritannis — Porto de Vritannis
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · subcultura: Santa Sé e Guardas do Tribunal · tier: A–S · tipo: ilha · coleção: FERRO_ILHAS`
+**Autoridade:** Mercadores ricos e guarda da Santa Sé
+**Economia:** Especiarias, frota naval, ferro refinado e bancos
+**Conflito atual:** Docas cheias de tensões entre patrulheiros religiosos e estrangeiros.
+**História:** Grande baía cercada de palácios claros, fortes costeiros e armazéns de pedra.
+**Clima e vizinhos:** Sol firme de verão e brisa salgada pesada no fim da tarde.
+**Rivalidades:** Rivalidade histórica contra frotas Kushan.
+**Fonte:** berserk.fandom.com/wiki/Vritannis
+
+## FER-ILH-torre-da-conviccao-penhasco — Torre da Convicção
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · subcultura: Santa Sé e Guardas do Tribunal · tier: A–SS · tipo: ilha · coleção: FERRO_ILHAS`
+**Autoridade:** Tribunal antigo agora sob reconstrução
+**Economia:** Quase nenhuma; apenas abrigo precário de viagem
+**Conflito atual:** O pânico popular deixou cicatrizes fundas nas encostas ao redor.
+**História:** Torre alta austera de pedra escura acima de penhascos batidos pelo mar.
+**Clima e vizinhos:** Céu nublado cinza quase constante com rajadas frias.
+**Rivalidades:** Desconfiança popular contra qualquer ordem severa vinda da cidade.
+**Fonte:** berserk.fandom.com/wiki/Tower_of_Conviction
+
+## FER-ILH-ilha-de-skellig-elfos — Ilha de Skellig (Clareira Clara)
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · subcultura: Refúgios de Skellig e Florestas Calmas · tier: A–SS · tipo: ilha · coleção: FERRO_ILHAS`
+**Autoridade:** Conselho sereno de bruxas e guardiões
+**Economia:** Ervas raras, chás calmos e descanso seguro
+**Conflito atual:** Muro natural de neblina esconde o cais de expedições armadas.
+**História:** Floresta clara luminosa envolvendo árvore antiga imensa e pontes de madeira.
+**Clima e vizinhos:** Clima suave ameno protegido de tempestades pesadas.
+**Rivalidades:** Evita envolver-se diretamente em guerras de reinos distantes.
+**Fonte:** berserk.fandom.com/wiki/Skellig
+
+## OFI-ILH-cais-de-xing-oriente — Cais de Xing (Oriente)
+`mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · subcultura: Clãs da Alcahestria de Xing · tier: A–SS · tipo: ilha · coleção: OFICINAS_ILHAS`
+**Autoridade:** Conselho de clãs e enviados imperiais
+**Economia:** Ervas raras, seda fina, porcelana e papel de rito
+**Conflito atual:** Casas nobres disputam rotas comerciais sem abrir guerra aberta.
+**História:** Docas amplas decoradas com arcos vermelhos, jardins altos e pavilhões de papel.
+**Clima e vizinhos:** Clima ameno úmido com brisa perfumada do canal.
+**Rivalidades:** Desconfiança moderada contra métodos bruscos de alquimia de Amestris.
+**Fonte:** fma.fandom.com/wiki/Xing
+
+## ATO-ILH-mansao-do-refugio-alto — Mansão do Refúgio Alto
+`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · subcultura: Escola de Refúgio do Alto · tier: B–SS · tipo: ilha · coleção: DESPERTOS_ILHAS`
+**Autoridade:** Conselho de professores e mentores
+**Economia:** Ervas medicinais, livros raros e ensino discreto
+**Conflito atual:** Viver em paz sem atrair caçadores oficiais às águas calmas do jardim.
+**História:** Casarão amplo de tijolo claro cercado por pinheiros e píer escondido atrás de recife.
+**Clima e vizinhos:** Verões suaves e outonos frescos de vento manso.
+**Rivalidades:** Tensão política silenciosa com a Irmandade e fiscais da Marinha.
+**Fonte:** x-men.fandom.com/wiki/Xavier_Institute
+
+## ATO-ILH-porto-de-madripoor — Porto de Madripoor
+`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · subcultura: Salão do Clube do Inferno · tier: B–S · tipo: ilha · coleção: DESPERTOS_ILHAS`
+**Autoridade:** Sindicato de comércio e salões discretos
+**Economia:** Leilões, tecidos raros, especiarias e favores
+**Conflito atual:** Cidade alta luxuosa contrasta forte com o cais baixo cheio de contrabando.
+**História:** Enseada em degraus iluminada por lanternas vermelhas, cais sujo embaixo e terraços dourados em cima.
+**Clima e vizinhos:** Noites abafadas úmidas com chuva rápida tropical.
+**Rivalidades:** Rivalidade eterna entre mercadores ricos e contrabandistas de beco.
+**Fonte:** x-men.fandom.com/wiki/Madripoor
+
+## DET-ILH-bludhaven-cais-sujo — Blüdhaven (Cais Sujo)
+`mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · subcultura: Cais Baixo de Blüdhaven · tier: B–S · tipo: ilha · coleção: DETETIVES_ILHAS`
+**Autoridade:** Conselho portuário pressionado por gangues
+**Economia:** Pesca pesada, oficinas navais e armazéns
+**Conflito atual:** Combate diário contra traficantes querendo comprar cada armazém da baía.
+**História:** Trapiches compridos escuros cercados por guindastes enferrujados e luzes de bar.
+**Clima e vizinhos:** Brisa salgada morna e noites úmidas abafadas.
+**Rivalidades:** Rivalidade prática com a arrogância de ricos de Gotham.
+**Fonte:** dc.fandom.com/wiki/Bl%C3%BCdhaven
+
+## DET-ILH-star-city-porto-verde — Star City (Porto Verde)
+`mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · subcultura: Florestas e Docas de Star City · tier: B–S · tipo: ilha · coleção: DETETIVES_ILHAS`
+**Autoridade:** Conselho urbano dividido
+**Economia:** Madeira nobre, arcos finos, frutas e portos de escala
+**Conflito atual:** Equilibrar renda comercial com justiça para os bairros operários.
+**História:** Docas limpas enfeitadas com árvores altas subindo até colinas verdes densas.
+**Clima e vizinhos:** Estações equilibradas com brisa fresca de pinheiro.
+**Rivalidades:** Atrito recorrente contra financistas gananciosos.
+**Fonte:** dc.fandom.com/wiki/Star_City
+
+## DET-ILH-docas-de-metropolis-alta — Docas de Metrópolis Alta
+`mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · subcultura: Guarda Honesta do Porto · tier: A–SS · tipo: ilha · coleção: DETETIVES_ILHAS`
+**Autoridade:** Câmara civil moderna e patrulha equipada
+**Economia:** Engenharia naval, imprensa, bancos e seguros
+**Conflito atual:** Orgulho da cidade limpa esconde negócios cinzentos nos porões portuários.
+**História:** Pontes largas de aço claro e torres espelhadas brilhando sob céu aberto.
+**Clima e vizinhos:** Dias claros ventilados e tardes ensolaradas.
+**Rivalidades:** Contraste constante com a neblina e dureza de Gotham.
+**Fonte:** dc.fandom.com/wiki/Metropolis

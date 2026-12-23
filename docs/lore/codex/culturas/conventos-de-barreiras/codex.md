@@ -99,6 +99,13 @@ Figuras de topo da cultura amaldiçoada (fora da região-base, só por evento ra
 | Satoru Gojo | Especialista/Professor | Energia Amaldiçoada (est. 5) | SSS | Novo Mundo | O feiticeiro mais forte; ninguém consegue tocá-lo. |
 | Ryomen Sukuna | — (maldição) | Energia Amaldiçoada (est. 5) | SSS | Inferno (selado) | Rei das maldições; corpo selado no Inferno e dedos espalhados pelo mundo. |
 
+## Síntese cultural, costumes e zonas — Conventos de Barreiras
+Nos portos fechados do West Blue e nas ilhas próximas ao Portal do Inferno, os Conventos de Barreiras tratam o silêncio noturno como questão de sobrevivência. Quando o sino de cobre toca ao pôr do sol, janelas recebem tiras de papel encerado, barracas fecham sem discussão e pescadores caminham em duplas sem gritar nomes sobre a água parada.
+
+O vestuário combina sobriedade monástica e praticidade portuária: uniformes escuros de botão fechado, sandálias ou botas de borracha silenciosas, luvas grossas para mexer em relíquias antigas e pequenas caixas de incenso presas à cintura. Nas mesas simples dos conventos e hospedarias, servem-se caldos claros de legumes com gengibre, bolinhos de trigo cozidos no vapor, chá preto bem forte para atravessar turnos noturnos e conservas secas para patrulhas no nevoeiro.
+
+O idioma dos portos usa cautelas curtas: diz-se 'véu baixo' para noite tranquila, 'barulho demais' para lugar onde a maldição está crescendo e 'tributo pago' para voto cumprido. As sete subculturas sustentam três zonas perigosas de alta ameaça: a Cratera de Shibuya, as Tumbas da Estrela Caída e a Colônia dos Jogos Sombrios. Na regra do mundo, quem quebra um voto vinculante perde a técnica ligada a ele por um tempo; Haki e Reiatsu alcançam maldições com vantagem, enquanto força elemental pura não as toca.
+
 ## Fontes
 Textos em paráfrase própria, baseados nas páginas oficiais da Jujutsu Kaisen Wiki:
 - Jujutsu Kaisen Wiki — [Cursed Energy](https://jujutsu-kaisen.fandom.com/wiki/Cursed_Energy)

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "FER-BST-troll-de-caverna",
+    "nome": "Troll das Encostas Frias",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/fortalezas-ferro-negro.md",
+    "aparencia": "Criatura alta e corcunda de pele acinzentada e pelo ralo escuro diante de entrada rochosa úmida sob luz fria, ao lado de barril simples de madeira para mostrar porte grande. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-BST-kelpie-de-rio",
+    "nome": "Kelpie da Água Turva",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/fortalezas-ferro-negro.md",
+    "aparencia": "Cavalo esguio escuro com crina parecendo algas úmidas parado em margem rasa enevoada de rio frio, perto de lanterna pequena caída na pedra para indicar escala. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-BST-ogro-da-encosta",
+    "nome": "Ogro das Pedras Cinzentas",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/fortalezas-ferro-negro.md",
+    "aparencia": "Gigante robusto de ombros largos e pele terrosa cinzenta parado em desfiladeiro úmido sob nuvens baixas, ao lado de árvore baixa para evidenciar grande altura. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-BST-incubus-noturno",
+    "nome": "Mariposa da Vigília Cinza",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/fortalezas-ferro-negro.md",
+    "aparencia": "Criatura pequena cinzenta alada de asas foscas pousada quieta sobre pedra baixa gasta sob neblina fina, junto a sino pequeno de ferro para mostrar escala. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-BST-apostolo-lobo-ferro",
+    "nome": "Lobo de Ferro do Eclipse",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/fortalezas-ferro-negro.md",
+    "aparencia": "Lobo gigantesco escuro com placas foscas de ferro nas costas parado firme sobre terreno de cinza fria, diante de elmo simples caído ao lado para referência de tamanho. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-BST-apostolo-vespa-negra",
+    "nome": "Vespa Negra das Torres",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/fortalezas-ferro-negro.md",
+    "aparencia": "Inseto enorme escuro de asas translúcidas foscas planando acima de coluna rachada sob céu cinza, perto de lança simples encostada para mostrar proporção. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-BST-cavalo-de-guerra-blindado",
+    "nome": "Cavalo de Carga Blindado",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/fortalezas-ferro-negro.md",
+    "aparencia": "Cavalo grande castanho escuro vestindo manta cinza e peitoral simples de ferro diante de cocheira de madeira clara sob luz fria, postura calma firme. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-BST-corvo-de-carne-campo",
+    "nome": "Corvo Cinza de Vigia",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/fortalezas-ferro-negro.md",
+    "aparencia": "Corvo escuro grande de plumagem cinzenta e bico fino pousado quieto sobre punho de espada antiga fincada na relva seca sob neblina leve para referência de porte. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-BST-serpente-de-lama",
+    "nome": "Serpente de Lama do Abismo",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/fortalezas-ferro-negro.md",
+    "aparencia": "Serpente espessa cinza-escura de escamas úmidas deslizando sobre rochas molhadas junto a galeria fria, ao lado de balde simples de madeira na margem para referência de escala. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-BST-javali-espectral",
+    "nome": "Javali de Névoa do Lago",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/fortalezas-ferro-negro.md",
+    "aparencia": "Javali enorme cinzento escuro soltando vapor frio entre pedras baixas sob neblina espessa, ao lado de lanterna pequena caída na cinza para referência de porte. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-BST-dragao-de-cristal-grunbeld",
+    "nome": "Dragão de Aço Rubro",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/fortalezas-ferro-negro.md",
+    "aparencia": "Dragão grande de escamas escuras avermelhadas lembrando placas de aço grosso sobre paredão rochoso seco, diante de tenda pequena armada longe para mostrar escala colossal. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-BST-cao-de-fogo-sombra",
+    "nome": "Cão Cinzento das Brasas",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/fortalezas-ferro-negro.md",
+    "aparencia": "Cão esguio muito escuro de olhar âmbar baixo parado atento sobre terreno cinzento frio sob névoa fina, junto a escudo pequeno apoiado próximo para escala. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
+    "arquivo": null
+  }
+]

@@ -1,0 +1,386 @@
+[
+  {
+    "id": "sabo",
+    "nome": "Sabo",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Jovem de cabelo loiro cacheado, cicatriz clara sobre o olho esquerdo e cartola escura com óculos de proteção presos na aba. Veste casaco azul-escuro de lapela limpa sobre camisa branca, luvas negras e apoia um cano de ferro gasto no ombro direito, sorrindo com calma em frente a um muro de pedra portuário ao amanhecer.",
+    "arquivo": null
+  },
+  {
+    "id": "portgas-d-ace",
+    "nome": "Portgas D. Ace",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Jovem esguio de pele clara com sardas leves no rosto, cabelo preto ondulado e chapéu alaranjado com contas vermelhas caído nas costas. Usa peito descoberto com colar de esferas grandes, bermuda escura e cinto de couro frouxo, inclinando a cabeça com sorriso confiante num pátio quente de pedra sob céu azul intenso.",
+    "arquivo": null
+  },
+  {
+    "id": "boa-hancock",
+    "nome": "Boa Hancock",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Mulher alta de pele clara, cabelo preto liso muito comprido com franja reta e olhos escuros firmes. Veste túnica longa vermelha de gola alta com capa curta branca presa aos ombros e brincos dourados em espiral, mantendo queixo erguido e postura altiva sob arcadas de pedra clara junto ao mar turquesa de tarde.",
+    "arquivo": null
+  },
+  {
+    "id": "silvers-rayleigh",
+    "nome": "Silvers Rayleigh",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Homem idoso de porte atlético, cabelo grisalho comprido repartido ao meio, barba aparada, óculos redondos pequenos e cicatriz vertical fina cruzando o olho direito. Veste camiseta clara simples sob capa fina aberta e sandálias de corda, segurando uma caneca de cerâmica na sombra fresca de uma oficina repleta de madeira e bolhas flutuantes.",
+    "arquivo": null
+  },
+  {
+    "id": "yamato",
+    "nome": "Yamato",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Jovem adulta alta de pele clara, cabelo branco comprido preso em rabo-de-cavalo com pontas azuladas e dois chifres vermelhos curtos na testa. Veste blusa branca sem mangas, faixa grossa roxa na cintura e calça escura larga, apoiando um bastão de ferro escuro cheio de pinos sobre o ombro diante de cerejeiras ao entardecer.",
+    "arquivo": null
+  },
+  {
+    "id": "charlotte-katakuri",
+    "nome": "Charlotte Katakuri",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Homem muito alto e musculoso de pele clara, cabelo curto magenta espetado e cachecol escuro largo cobrindo toda a parte baixa do rosto. Veste colete curto de couro negro aberto sobre ombros largos com tatuagens discretas, braceletes pesados e segura um tridente escuro junto a um corredor de espelhos sob luz fria de tarde.",
+    "arquivo": null
+  },
+  {
+    "id": "charlotte-linlin",
+    "nome": "Charlotte Linlin",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Mulher gigantesca e larga de pele clara, cabelo rosa comprido encaracolado, sorriso imenso e olhar arregalado. Veste vestido claro largo com rendas, chapéu bicorne negro com enfeites dourados e capa vermelha pesada sobre os ombros, erguendo uma taça grande de bebida diante de telhados doces coloridos sob céu nublado de fim de tarde.",
+    "arquivo": null
+  },
+  {
+    "id": "kaido",
+    "nome": "Kaido",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Homem colossal de tronco largo, pele bronzeada, cabelo preto espesso muito comprido, bigodes finos longos e dois grandes chifres curvos cinzentos saindo da testa. Veste capa pesada de penas escuras sobre os ombros, calça clara com cordão grosso roxo e apoia uma enorme clava negra com pinos diante de fumaça vermelha vulcânica.",
+    "arquivo": null
+  },
+  {
+    "id": "marshall-d-teach",
+    "nome": "Marshall D. Teach",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Homem robusto e largo de pele bronzeada, barba preta cheia e desalinhada, sorriso largo com dentes faltando e olhos astutos. Veste casaco negro de capitão aberto sobre camisa clara, chapéu escuro simples, cinto vermelho com pistolas e vários anéis dourados nas mãos erguidas sob neblina alaranjada de um porto cheio de tendas.",
+    "arquivo": null
+  },
+  {
+    "id": "kuzan-aokiji",
+    "nome": "Kuzan (Aokiji)",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Homem muito alto e esguio de pele morena clara, cabelo preto encaracolado, óculos escuros redondos pequenos e máscara de dormir repousando na testa. Veste colete escuro confortável sobre camisa clara de gola aberta e calça solta, mãos nos bolsos enquanto respira calmamente sobre um cais coberto por geada fina ao nascer do dia.",
+    "arquivo": null
+  },
+  {
+    "id": "borsalino-kizaru",
+    "nome": "Borsalino (Kizaru)",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Homem alto e magro de pele clara, cabelo preto curto ondulado, barba rala cuidada e óculos escuros de aro dourado fino. Veste terno listrado amarelo sob sobretudo branco da Marinha caído nos ombros e luvas pretas, erguendo um dedo com expressão sonolenta em frente a fachadas brancas navais sob sol forte.",
+    "arquivo": null
+  },
+  {
+    "id": "sakazuki-akainu",
+    "nome": "Sakazuki (Akainu)",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Homem alto e maciço de pele clara, rosto quadrado severo com cicatriz fina descendo pelo pescoço, olhos escuros rígidos e boné branco naval. Veste terno escuro bordô com flor discreta na lapela sob casaco branco pesado de oficial, braços cruzados e expressão dura num pátio de pedra iluminado por luz quente de fim de tarde.",
+    "arquivo": null
+  },
+  {
+    "id": "fujitora-issho",
+    "nome": "Fujitora (Issho)",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Homem corpulento de meia-idade com pele clara, cabelo preto curto grisalho, olhos fechados marcados por cicatriz em cruz e barba curta limpa. Veste quimono roxo preso por faixa escura sob casaco branco naval, apoiando ambas as mãos numa bengala-espada de madeira lisa num cais silencioso sob céu azulado de chuva fina.",
+    "arquivo": null
+  },
+  {
+    "id": "koby",
+    "nome": "Koby",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Jovem adulto atlético de pele clara, cabelo rosa curto espetado, olhos castanhos francos e óculos redondos apoiados na testa junto à bandana escura. Veste jaqueta azul-escura limpa sobre camisa branca sob capa naval nos ombros, segurando uma prancheta de ronda no cais ensolarado com sorriso sincero e postura ereta.",
+    "arquivo": null
+  },
+  {
+    "id": "nefertari-vivi",
+    "nome": "Nefertari Vivi",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Jovem adulta esguia de pele clara, longo cabelo azul-claro ondulado preso atrás com faixa simples e olhos atentos. Veste túnica clara de viagem com detalhes dourados e lenço azul na cintura, apoiando uma mão no peito diante de um terraço de pedra arenito sob céu límpido e palmeiras secas ao vento.",
+    "arquivo": null
+  },
+  {
+    "id": "donquixote-doflamingo",
+    "nome": "Donquixote Doflamingo",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Homem muito alto e esguio de pele clara, cabelo loiro curto espetado, óculos escuros angulares de lente rosa-escura e sorriso largo provocador. Veste camisa clara justa sob enorme casaco de penas cor-de-rosa apoiado nos ombros largos, gesticulando com os dedos abertos no terraço de uma cidade ensolarada de pedra branca.",
+    "arquivo": null
+  },
+  {
+    "id": "perona",
+    "nome": "Perona",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Jovem de pele clara, olhos grandes redondos escuros, cabelo rosa claro comprido em duas marias-chiquinhas longas e pequena coroa inclinada na cabeça. Veste vestido preto e vermelho com babados simples e segura um guarda-chuva escuro listado sob céu cinzento com árvores secas e névoa fina no alto da encosta.",
+    "arquivo": null
+  },
+  {
+    "id": "carrot",
+    "nome": "Carrot",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Jovem mink de pelo branco macio, orelhas longas de coelho erguidas, olhos castanhos vivos e nariz claro. Veste capa curta laranja-clara com capuz, vestido verde simples, botas curtas marrons e luvas sem dedos de combate, sorrindo animada e pronta para saltar sobre uma praça de madeira sombreada por árvores enormes.",
+    "arquivo": null
+  },
+  {
+    "id": "dario-valente",
+    "nome": "Dário Valente",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Homem robusto de pele parda, barba curta cerrada e cabelos pretos crespos sob boné azul simples. Veste camisa clara de linho arregaçada, colete de lona com bolsos para bandeirinhas de sinal e calça escura presa por cinto largo, conferindo um cronômetro de bolso sobre o trapiche de pedra molhada ao amanhecer.",
+    "arquivo": null
+  },
+  {
+    "id": "bento-serralha",
+    "nome": "Bento Serralha",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Homem forte e atarracado de pele bronzeada, cabelo castanho raspado nas laterais e bigode espesso voltado para baixo. Usa regata escura manchada de alcatrão, avental de couro curto e braçadeiras de pano sujo de giz, apoiando os cotovelos grossos sobre uma mesa marcada na taverna iluminada por sol de tarde.",
+    "arquivo": null
+  },
+  {
+    "id": "lucia-laranjeira",
+    "nome": "Lúcia Laranjeira",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Mulher de porte médio e pele morena, cabelo preto ondulado preso por lenço amarelo e sorriso acolhedor com covinhas. Veste blusa clara de algodão, saia longa arregaçada sobre botas gastas de barro e avental com bolsos cheios de barbante, carregando cesto de tangerinas num caminho de terra com pomares ao fundo.",
+    "arquivo": null
+  },
+  {
+    "id": "tomas-canela",
+    "nome": "Tomás Canela",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Menino magro de pele parda, olhos curiosos brilhantes, cabelo preto bagunçado e um dente da frente ligeiramente torto. Veste camiseta larga listrada de azul e branco, calção simples de algodão e sandálias de tira gasta, segurando uma bolsa de pano cruzada no peito diante de barcos pequenos sob sol limpo.",
+    "arquivo": null
+  },
+  {
+    "id": "nadia-alencar",
+    "nome": "Nádia Alencar",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Mulher alta e magra de pele clara queimada de sol, cabelo castanho liso preso com pino de cobre e olhos atentos. Veste túnica leve cor de areia com lenço fino na gola, cinto cheio de réguas de latão e botas curtas de camurça, examinando um pequeno nível de água junto a muralhas claras do deserto.",
+    "arquivo": null
+  },
+  {
+    "id": "heitor-bussola",
+    "nome": "Heitor Bússola",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Homem grisalho de estatura mediana e pele clara, óculos com lupa acoplada num dos lados e dedos manchados de óleo fino. Usa colete marrom de lã sobre camisa dobrada nos antebraços e avental escuro cheio de chaves minúsculas, inclinado sobre bancada de madeira escura cercada por esferas de vidro à luz da janela.",
+    "arquivo": null
+  },
+  {
+    "id": "celia-tinta-fina",
+    "nome": "Célia Tinta-Fina",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Jovem esguia de pele clara, cabelo ruivo curto preso atrás da orelha com lápis fino e manchas azuis nos dedos. Veste camisa bege com punhos amarrados, suspensão de couro e bolsa de pergaminho impermeável a tiracolo, sorrindo levemente junto a um canal azul claro cortado por pequenas gôndolas sob manhã úmida.",
+    "arquivo": null
+  },
+  {
+    "id": "osvaldo-guindaste",
+    "nome": "Osvaldo Guindaste",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Senhor forte de pele curtida pelo sal, cabelo branco ralo, sobrancelhas espessas e cicatriz antiga no antebraço esquerdo. Veste macacão cinza reforçado com tiras de couro e chapéu de palha curto gasto, segurando um malho pequeno de madeira escura ao lado de tábuas recém-aparelhadas num estaleiro ensolarado.",
+    "arquivo": null
+  },
+  {
+    "id": "beatriz-estaleiro",
+    "nome": "Beatriz Estaleiro",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Adolescente de pele parda, olhos vivos e cabelo preto cacheado amarrado em dois coques baixos presos com fitas brancas. Veste camiseta clara comum, macacão azul-gasto manchado de resina seca e sapatos simples de lona, segurando um balde de estopa perto de uma escada de madeira sobre o canal ensolarado.",
+    "arquivo": null
+  },
+  {
+    "id": "guto-cordame",
+    "nome": "Guto Cordame",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Homem magro de pele clara, cabelo castanho liso em rabo-de-cavalo baixo e braços marcados por calos. Veste camisa de algodão cru sem gola, faixa escura na cintura e calça dobrada, manipulando um rolo grosso de cabo claro diante de prateleiras de lona dobrada sob teto alto de madeira.",
+    "arquivo": null
+  },
+  {
+    "id": "silvia-resina",
+    "nome": "Sílvia Resina",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Mulher de estatura baixa e pele morena clara, cabelo preto liso com fios grisalhos preso por grampo de madeira e olhar calmo. Veste bata longa verde-escura sobre calça leve, avental manchado de seiva brilhante e sandálias de corda, segurando um aro de cobre enquanto bolhas sobem perto das raízes gigantes.",
+    "arquivo": null
+  },
+  {
+    "id": "renan-leilao",
+    "nome": "Renan Leilão",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Homem esguio de pele clara, cabelo castanho penteado para o lado, bigode fino e expressão desconfiada. Veste terno cinza leve já gasto nos cotovelos, gravata frouxa e óculos de aro metálico, apertando um livro-caixa grosso sob o braço diante de portas fechadas e lanternas verdes no fim da tarde.",
+    "arquivo": null
+  },
+  {
+    "id": "mirela-nuvem-branca",
+    "nome": "Mirela Nuvem-Branca",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Mulher alada de pele clara, cabelo louro curto ondulado, pequenas asas brancas dobradas nas costas e olhos azuis claros. Veste túnica curta creme com faixa turquesa e bolsa de couro cheia de conchas claras, polindo um pequeno espiralado ao vento alto diante de nuvens macias sob sol claro.",
+    "arquivo": null
+  },
+  {
+    "id": "tadeu-ervanario",
+    "nome": "Tadeu Ervanário",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Homem largo de pele vermelha pelo frio, barba castanha com fios brancos e gorro de lã tricotada. Veste casaco grosso cinza forrado, cachecol verde enrolado no pescoço e bolsa de couro cheia de frascos claros, preparando compressa quente junto a parede de pedra clara com neve caindo além da janela.",
+    "arquivo": null
+  },
+  {
+    "id": "ze-nevoeiro",
+    "nome": "Zé Nevoeiro",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Homem magro de pele clara, cabelo escuro úmido cobrindo parte da testa e olhar atento que quase não pisca. Veste capa encerada verde-musgo sobre suéter grosso de lã, luvas gastas sem dedo e bota alta, segurando um sino pequeno de latão na proa de um bote diante de névoa densa e cinza.",
+    "arquivo": null
+  },
+  {
+    "id": "irma-tabua",
+    "nome": "Irma Tábua",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Mulher forte de pele negra, cabelo crespo preso em tranças curtas com contas de madeira e sorriso franco. Veste camisa sem mangas manchada de serragem, cinto largo de ferramentas e calça reforçada, apoiando um formão brilhante na bancada de pedra quente perto de rochas vulcânicas sob céu limpo.",
+    "arquivo": null
+  },
+  {
+    "id": "caetano-gelo-sal",
+    "nome": "Caetano Gelo-Sal",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Homem alto e magro de pele clara, bochechas coradas de frio, cabelo castanho curto sob touca escura e olhos cinzentos atentos. Veste casaco pesado azul-marinho com gola de lã, calça impermeável e botas grossas, segurando uma vara de sondar gelo sobre pedras molhadas cercadas por blocos brancos à deriva.",
+    "arquivo": null
+  },
+  {
+    "id": "olivia-perola",
+    "nome": "Olívia Pérola",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Jovem sereia de pele azulada clara, cauda esverdeada cintilante e cabelo negro comprido decorado com concha branca pequena. Veste blusa leve de seda clara com cordão de pérolas pequenas, segurando uma bandeja rasa de coral polido sob luz dourada de lanternas dentro de grande bolha úmida.",
+    "arquivo": null
+  },
+  {
+    "id": "breno-corrente",
+    "nome": "Breno Corrente",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Homem musculoso e largo de pele bronzeada, rosto cheio de pequenas cicatrizes, cabelo preto curto e olhar rígido. Veste uniforme escuro abotoado até o pescoço com ombreiras leves, luvas grossas pretas e chaveiro pesado na cintura, apoiando a mão numa corrente grossa junto ao portão cinza úmido da prisão.",
+    "arquivo": null
+  },
+  {
+    "id": "aoi-lanterna",
+    "nome": "Aoi Lanterna",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Mulher serena de pele clara, cabelo preto liso preso em coque firme por grampo de bambu e olhos escuros calmos. Veste quimono verde-oliva discreto com faixa clara e sandálias de corda, segurando uma bandeja de madeira com duas tigelas quentes de chá diante de ponte vermelha e cerejeiras.",
+    "arquivo": null
+  },
+  {
+    "id": "kengo-forja-fria",
+    "nome": "Kengo Forja-Fria",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Homem sólido de pele morena, cabelo grisalho curto preso em faixa clara, braços fortes marcados por faíscas antigas e bigode aparado. Usa avental escuro sobre quimono de manga amarrada e sandálias pesadas, segurando uma tenaz longa junto a pequena bigorna clara iluminada pelo brilho quente da fornalha.",
+    "arquivo": null
+  },
+  {
+    "id": "ragnar-tronco",
+    "nome": "Ragnar Tronco",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Homem gigantesco e largo de pele clara avermelhada, barba ruiva trançada em dois cordões e sorriso largo franco. Veste colete de couro grosso sobre camisa clara, cinto de bronze e botas pesadas, apoiando um machado enorme de cabo limpo junto a troncos gigantes de carvalho num fiorde ensolarado.",
+    "arquivo": null
+  },
+  {
+    "id": "astrid-escudo",
+    "nome": "Astrid Escudo",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Mulher gigante alta e forte de pele clara, longas tranças loiras presas com anéis de cobre e olhar atento. Veste túnica azul-escura com ombreiras de couro leve e avental de trabalho, segurando um livro grande encadernado em couro diante de salão de madeira e lanternas mornas ao entardecer.",
+    "arquivo": null
+  },
+  {
+    "id": "teo-espuma",
+    "nome": "Teo Espuma",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Jovem homem-peixe esguio de pele verde-clara, barbatanas discretas nos antebraços e olhos redondos atentos. Veste calção escuro de fibra leve, cinto com rede de coleta e colar de conchas simples, segurando uma cesta molhada sobre pedras claras de coral sob água iluminada por feixes solares.",
+    "arquivo": null
+  },
+  {
+    "id": "marta-salina",
+    "nome": "Marta Salina",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Senhora miúda e firme de pele clara enrugada pelo sol, cabelo branco preso em coque firme com alfinete simples e sorriso esperto. Veste vestido azul-claro coberto por avental branco limpo e xale de tricô cinza nos ombros, segurando um pano de prato perto do balcão de madeira iluminado pela manhã.",
+    "arquivo": null
+  },
+  {
+    "id": "jonas-polvora",
+    "nome": "Jonas Pólvora",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Homem de altura média e pele morena, cabelo preto curto, cavanhaque ralo e manchas cinzentas de fuligem nas bochechas. Veste jaqueta curta marrom sem mangas sobre camisa clara, luvas grossas de couro e cinto de sacos pequenos, conferindo uma mecha seca diante de barris cobertos sob sol nublado.",
+    "arquivo": null
+  },
+  {
+    "id": "ester-bico-fino",
+    "nome": "Ester Bico-Fino",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Jovem adulta de pele parda, pequenas asas cinzentas claras dobradas, cabelo preto curto espetado e óculos redondos de vento presos à testa. Veste jaqueta leve alaranjada, calça de tecido grosso e botas leves amarradas, segurando uma corda guia perto de grandes balões brancos inchando contra o céu azul.",
+    "arquivo": null
+  },
+  {
+    "id": "claudio-moinho",
+    "nome": "Cláudio Moinho",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Homem largo de pele curtida pelo mar, calvície na frente, cabelo castanho grisalho nas têmporas e rosto marcado por linhas de riso. Veste camiseta azul desbotada, macacão de lona cinzenta e chapéu mole de pano, remendando uma rede verde de pesca sentado num caixote de cais tranquilo.",
+    "arquivo": null
+  },
+  {
+    "id": "yasmin-tamara",
+    "nome": "Yasmin Tâmara",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Adolescente de pele morena, olhos castanhos vivos, cabelo preto longo em trança única com fita clara. Veste túnica comum bege com manga dobrada, avental polvilhado de farinha e lenço leve preso à cintura, carregando uma bandeja de pães redondos mornos perto de parede clara de barro sob sol manso.",
+    "arquivo": null
+  },
+  {
+    "id": "valdemar-vigia",
+    "nome": "Valdemar Vigia",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/corsarios.md",
+    "aparencia": "Homem alto e magro de pele clara, barba branca curta aparada, rosto vincado e olhos azuis calmos. Veste casaco grosso azul-escuro de botão duplo, luvas de lã e gorro de pano escuro, segurando uma lamparina pesada de vidro limpo diante de escada de pedra com o mar gelado ao fundo.",
+    "arquivo": null
+  }
+]

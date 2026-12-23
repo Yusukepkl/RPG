@@ -96,3 +96,67 @@
 [mestre] **Lucrar 3:** O mapa é perfeito. Perfeito demais para estar jogado na mesa.
 [mestre] **Assistir 2:** Canção de bebida serve. A voz do outro lado espera o refrão acabar, educada.
 <!-- dados: {"_col":"CULTURE_MILESTONES","_ord":23,"key":"4-6","culture":4,"n":6,"title":"A voz da cadeira","region":"Inferno","figures":["CAN-SOSUKE-AIZEN","CAN-ICHIGO-KUROSAKI","CAN-BYAKUYA-KUCHIKI","CAN-KENPACHI-ZARAKI"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["heat:fac-gov:1"]],"melhor":["§Fim melhor 1",["paz"]],"pior":["§Fim pior 1",["shock:ataque:9","heat:fac-gov:2","ferido:CAN-BYAKUYA-KUCHIKI"]],"ajudar":["§Ajudar 1","A voz não precisa de ouvido","ferida","§Ajudar 4"],"atrapalhar":["Sentar e ouvir a proposta do preso","Ele já sabia que o bando vinha","nome","§Atrapalhar 4"],"lucrar":["§Lucrar 1","O mapa tem a letra do preso","§Lucrar 3"],"assistir":["Ficar no corredor, cantando alto","§Assistir 2"]}} -->
+
+## DOJ-MAR-01 — O Velório das Lanternas Molhadas
+`cultura: Dojôs da Lâmina Espiritual (Bleach) · região: East Blue · figuras: DOJ-CAN-isane-kotetsu, DOJ-ORG-04 · coleção: DOJOS_MARCOS`
+[mestre] **Boato:** Contam que um nevoeiro frio parou sobre os canais de {ilha} apagando as luzes do velório inteiro.
+[mestre] **Sinal:** Barcos baixos alinham lanternas brancas em {ilha}; {1} confere os amuletos enquanto {2} acende pires de óleo.
+[mestre] **Fim padrão 1:** A vigília de {ilha} atravessa a noite sem perdas e os pescadores retomam a maré.
+[mestre] **Fim melhor 1:** {1} conduz a despedida em paz em {ilha}, espantando qualquer sombra curiosa do canal.
+[mestre] **Fim pior 1:** O pânico derruba metade das lanternas em {ilha}, e barcos passam semanas evitando a doca.
+[mestre] **Ajudar 1:** Ajudar a reacender as lanternas nas pontes baixas
+[mestre] **Ajudar 4:** As roupas molham na garoa mas as famílias agradecem o respeito.
+[mestre] **Atrapalhar 1:** Espalhar grito de alarme falso perto dos botes
+[mestre] **Atrapalhar 4:** O cais esvazia rápido deixando clima pesado entre os moradores.
+[mestre] **Lucrar 1:** Cobrar caro por óleo limpo e papel encerado novo
+[mestre] **Lucrar 3:** O lucro fecha alto sob olhares silenciosos dos parentes.
+[mestre] **Assistir 1:** Ficar quieto encostado na ponte de madeira
+[mestre] **Assistir 2:** Dá para sentir quanto peso um adeus bem feito carrega no mar.
+
+## DOJ-MAR-02 — A Disputa da Forja Silenciosa
+`cultura: Dojôs da Lâmina Espiritual (Bleach) · região: North Blue · figuras: DOJ-CAN-soifon, DOJ-ORG-12 · coleção: DOJOS_MARCOS`
+[mestre] **Boato:** Ferreiros dizem que carregadores estranhos tentaram comprar aço raro de {ilha} antes da manhã.
+[mestre] **Sinal:** Bigornas param em silêncio em {ilha}; {1} observa do telhado enquanto {2} fecha o depósito de barras.
+[mestre] **Fim padrão 1:** O aço de {ilha} segue dividido entre contratos antigos sem briga aberta.
+[mestre] **Fim melhor 1:** {1} desmascara o desvio em {ilha}, reforçando a guarda da forja.
+[mestre] **Fim pior 1:** Um carregamento some na névoa de {ilha}, atrasando lâminas por meses.
+[mestre] **Ajudar 1:** Vigiar a porta lateral enquanto a oficina inventaria os fardos
+[mestre] **Ajudar 4:** A noite passa gelada mas nenhuma barra cruza o portão.
+[mestre] **Atrapalhar 1:** Puxar conversa alta distraindo os guardas da doca
+[mestre] **Atrapalhar 4:** O furo custa caro à confiança dos mestres ferreiros.
+[mestre] **Lucrar 1:** Vender transporte rápido fora dos registros normais
+[mestre] **Lucrar 3:** A bolsa enche depressa sob o olhar desconfiado do porto.
+[mestre] **Assistir 1:** Esperar sentado no paredão frio do cais
+[mestre] **Assistir 2:** Fica claro que uma espada sem aço certo não protege nada.
+
+## DOJ-MAR-03 — O Encontro das Dunas Brancas
+`cultura: Dojôs da Lâmina Espiritual (Bleach) · região: Novo Mundo · figuras: DOJ-CAN-neliel-tu-odelschwanck, DOJ-ORG-23 · coleção: DOJOS_MARCOS`
+[mestre] **Boato:** Batedores juram que duas bandeiras opostas acenderam fogo calmo na fronteira de {ilha}.
+[mestre] **Sinal:** A poeira baixa no fim da tarde em {ilha}; {1} segura a bainha fechada enquanto {2} prepara água fria.
+[mestre] **Fim padrão 1:** Os grupos trocam avisos sobre a tempestade em {ilha} e seguem rumos opostos.
+[mestre] **Fim melhor 1:** {1} garante passagem segura para feridos saindo de {ilha} sem derramar sangue.
+[mestre] **Fim pior 1:** Um insulto antigo acende luta curta em {ilha}, ferindo batedores dos dois lados.
+[mestre] **Ajudar 1:** Levar cantis cheios até o ponto neutro da conversa
+[mestre] **Ajudar 4:** O gesto simples quebra a tensão e ganha respeito calado.
+[mestre] **Atrapalhar 1:** Incitar duelo dizendo que um lado recuou cedo
+[mestre] **Atrapalhar 4:** As lâminas cantam rápido e fecham o caminho pela areia.
+[mestre] **Lucrar 1:** Negociar provisões raras por preços salgados
+[mestre] **Lucrar 3:** O ganho chega fácil enquanto a água some depressa.
+[mestre] **Assistir 1:** Acompanhar de cima da duna seca
+[mestre] **Assistir 2:** Mesmo em terras ásperas alguns ainda guardam palavra dada.
+
+## DOJ-MAR-04 — O Sino de Cinza no Portal
+`cultura: Dojôs da Lâmina Espiritual (Bleach) · região: Grand Line · figuras: DOJ-CAN-shunsui-kyoraku, DOJ-ORG-28 · coleção: DOJOS_MARCOS`
+[mestre] **Boato:** Marinheiros juram ter ouvido o sino antigo de {ilha} bater sem nenhum vento forte.
+[mestre] **Sinal:** Cinza fina cai parada sobre as lajes de {ilha}; {1} inclina o chapéu atento enquanto {2} checa as trancas.
+[mestre] **Fim padrão 1:** Os guardas reforçam as rondas de {ilha} esperando a maré baixar.
+[mestre] **Fim melhor 1:** {1} identifica a rachadura discreta em {ilha} e evita fuga maior.
+[mestre] **Fim pior 1:** Ninguém escuta o aviso em {ilha}, deixando uma sombra atravessar o cais.
+[mestre] **Ajudar 1:** Apoiar o reforço das estacas em torno da laje
+[mestre] **Ajudar 4:** As mãos sujam de fuligem mas a vigia fecha mais segura.
+[mestre] **Atrapalhar 1:** Zombar do medo local batendo no sino por brincadeira
+[mestre] **Atrapalhar 4:** O eco acorda raiva imediata em toda a praça.
+[mestre] **Lucrar 1:** Vender amuletos comuns para navegadores assustados
+[mestre] **Lucrar 3:** O ouro entra fácil mas traz reputação ruim no cais.
+[mestre] **Assistir 1:** Ficar em silêncio no degrau de baixo
+[mestre] **Assistir 2:** Dá para ver que até veteranos ficam quietos perto daquele som.

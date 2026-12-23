@@ -1,0 +1,146 @@
+[
+  {
+    "id": "GRI-ITM-01",
+    "nome": "Grimório de Capa Simples de Três Folhas",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/reinos-de-grimorios.md",
+    "aparencia": "Livro médio de capa de couro marrom gasta com três folhas simples gravadas no centro, fechado sobre pergaminho amarelado gasto, costuras visíveis na lombada e luz natural suave destacando pequenas marcas de uso diário, sem mãos nem pessoas. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "GRI-ITM-02",
+    "nome": "Espada Larga Sem Brilho",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/reinos-de-grimorios.md",
+    "aparencia": "Espada grande e larga de aço preto fosco com marcas antigas na guarda, cabo enrolado em pano grosso gasto, inteira sobre pedra lisa fria de cais sob luz lateral clara que mostra seu peso maciço, sem gente. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas.",
+    "arquivo": null
+  },
+  {
+    "id": "GRI-ITM-03",
+    "nome": "Vassoura Leve de Pinho Encantado",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/reinos-de-grimorios.md",
+    "aparencia": "Vassoura comprida de cabo liso de madeira escura polida e feixe firme de cerdas claras presas por aro metálico simples, repousando inteira sobre tábua de carvalho escura gasta pelo sal, sem mãos e sem gente. Objeto inteiro apoiado sobre pedra lisa fria de cais, luz natural lateral revelando textura e marcas antigas, sem mãos.",
+    "arquivo": null
+  },
+  {
+    "id": "GRI-ITM-04",
+    "nome": "Broche de Esquadrão em Latão",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/reinos-de-grimorios.md",
+    "aparencia": "Pequeno broche circular de latão brilhante com brasão simples e agulha traseira visível de lado, centralizado sobre pano cru dobrado limpo de oficina, luz branda diurna realçando o relevo metálico leve, sem pessoas. Peça inteira dobrada ou pousada sobre pano cru limpo de oficina, luz branda diurna e enquadramento aberto, sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "GRI-ITM-05",
+    "nome": "Gema de Mana Bruta do Diamante",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/reinos-de-grimorios.md",
+    "aparencia": "Cristal azul-pálido lapidado de modo irregular ainda preso em pequena base áspera de rocha escura, pousado sobre tábua de carvalho gasta sob iluminação lateral suave destacando faces translúcidas discretas, sem mãos. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "GRI-ITM-06",
+    "nome": "Bolsa Impermeável de Livro",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/reinos-de-grimorios.md",
+    "aparencia": "Bolsa lateral retangular de couro marrom encerado com fivela de bronze simples, costura reforçada e alça grossa enrolada ao lado, disposta sobre pedra lisa clara de porto sob luz natural uniforme, sem gente. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas.",
+    "arquivo": null
+  },
+  {
+    "id": "GRI-ITM-07",
+    "nome": "Bastão Curto de Cristal Verde",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/reinos-de-grimorios.md",
+    "aparencia": "Cajado curto de madeira clara bem lixada com pequena pedra verde lisa presa por fios de cobre enrolados na ponta, inteiro sobre pergaminho gasto amarelado, luz suave mostrando veios naturais, sem mãos. Objeto inteiro apoiado sobre pedra lisa fria de cais, luz natural lateral revelando textura e marcas antigas, sem mãos.",
+    "arquivo": null
+  },
+  {
+    "id": "GRI-ITM-08",
+    "nome": "Tônico de Erva de Copas",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/reinos-de-grimorios.md",
+    "aparencia": "Frasco arredondado de vidro verde claro fechado com rolha simples contendo líquido translúcido levemente esverdeado, apoiado sobre pano cru dobrado sob luz diurna branda destacando pequenas bolhas finas na borda, sem pessoas. Peça inteira dobrada ou pousada sobre pano cru limpo de oficina, luz branda diurna e enquadramento aberto, sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "GRI-ITM-09",
+    "nome": "Sopa Enlatada de Batata de Hage",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/reinos-de-grimorios.md",
+    "aparencia": "Pote pequeno de lata clara sem rótulo pintado, tampa aberta de lado mostrando caldo amarelado grosso com pedaços cozidos de batata, repousando sobre tábua de carvalho gasta com colher simples próxima, sem gente. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "GRI-ITM-10",
+    "nome": "Giz de Runa de Calcário",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/reinos-de-grimorios.md",
+    "aparencia": "Conjunto pequeno de bastões grossos de giz branco inteiros embrulhados pela metade em pano escuro limpo, pousado sobre pedra lisa fria de cais com pouco pó claro ao redor, sem mãos e sem pessoas. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas.",
+    "arquivo": null
+  },
+  {
+    "id": "GRI-ITM-11",
+    "nome": "Manto Curto de Lã Escura",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/reinos-de-grimorios.md",
+    "aparencia": "Capa curta preta bem costurada com fecho dourado simples e barra marcada por uso real, dobrada aberta sobre pano cru limpo de oficina sob luz lateral natural destacando textura grossa da lã, sem gente. Objeto inteiro apoiado sobre pedra lisa fria de cais, luz natural lateral revelando textura e marcas antigas, sem mãos.",
+    "arquivo": null
+  },
+  {
+    "id": "GRI-ITM-12",
+    "nome": "Anel de Prata das Águias",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/reinos-de-grimorios.md",
+    "aparencia": "Anel delicado de prata clara com pequena águia estilizada gravada sem brilho exagerado, inteiro sobre pergaminho amarelado antigo, luz suave realçando detalhes finos do metal e desgaste mínimo no aro, sem mãos. Peça inteira dobrada ou pousada sobre pano cru limpo de oficina, luz branda diurna e enquadramento aberto, sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "GRI-ITM-13",
+    "nome": "Adaga de Obsidiana Fria",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/reinos-de-grimorios.md",
+    "aparencia": "Adaga estreita de lâmina muito escura lisa, cabo forrado em couro cinzento e bainha simples pousada paralela ao lado sobre pedra lisa fria de cais, iluminação clara lateral sem mãos nem pessoas. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "GRI-ITM-14",
+    "nome": "Frasco de Seiva da Floresta",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/reinos-de-grimorios.md",
+    "aparencia": "Garrafinha alta de vidro escuro com líquido âmbar grosso visível contra a luz lateral e etiqueta simples presa em barbante fino, inteira sobre tábua de carvalho escura gasta, sem mãos e sem gente. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas.",
+    "arquivo": null
+  },
+  {
+    "id": "GRI-ITM-15",
+    "nome": "Leme Encantado de Carvalho Branco",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/reinos-de-grimorios.md",
+    "aparencia": "Roda de leme polida em madeira clara com pequenos encaixes discretos de prata e cabos novos enrolados ao lado, apoiada inteira sobre pano cru grande de oficina, luz natural limpa destacando os raios torneados, sem pessoas. Objeto inteiro apoiado sobre pedra lisa fria de cais, luz natural lateral revelando textura e marcas antigas, sem mãos.",
+    "arquivo": null
+  },
+  {
+    "id": "GRI-ITM-16",
+    "nome": "Vela Clara de Tecido Fino",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/reinos-de-grimorios.md",
+    "aparencia": "Peça dobrada de tecido claro resistente de vela náutica mostrando linhas finas azuladas tecidas nas bordas reforçadas e ilhós simples de latão, pousada sobre pedra lisa de cais, luz branda diurna sem pessoas. Peça inteira dobrada ou pousada sobre pano cru limpo de oficina, luz branda diurna e enquadramento aberto, sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "GRI-ITM-17",
+    "nome": "Diário Antigo das Quatro Casas",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/reinos-de-grimorios.md",
+    "aparencia": "Volume grosso de capa azul-escura gasta com cantos de bronze simples e fita vermelha marcando páginas amareladas, inteiro sobre pergaminho gasto claro sob iluminação suave lateral, sem mãos nem texto legível. Objeto inteiro centralizado sobre tábua de carvalho escura gasta pelo sal, luz lateral morna, sem mãos e sem gente.",
+    "arquivo": null
+  },
+  {
+    "id": "GRI-ITM-18",
+    "nome": "Fivela de Cinco Folhas Partida",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/reinos-de-grimorios.md",
+    "aparencia": "Pequena fivela antiga de ferro preto fosco marcada por cinco riscos em forma de folha partida e pino curvo atrás, centralizada sobre pano cru dobrado limpo sob luz lateral fria, sem pessoas. Peça inteira repousando sobre pergaminho amarelado gasto, iluminação suave destacando desgaste real de uso, sem pessoas.",
+    "arquivo": null
+  }
+]

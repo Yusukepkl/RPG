@@ -1,0 +1,98 @@
+[
+  {
+    "id": "DET-BST-morcego-gigante-caverna",
+    "nome": "Morcego Gigante da Caverna",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/portos-de-detetives.md",
+    "aparencia": "Morcego grande escuro de asas largas estendidas empoleirado em rocha úmida sob teto de gruta costeira, perto de lanterna apagada para escala. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real. Ambiente natural amplo e proporção visível ao lado.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-BST-coruja-de-mascara",
+    "nome": "Coruja de Máscara",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/portos-de-detetives.md",
+    "aparencia": "Coruja grande cinza-marrom com rosto claro em arco pousada silenciosa sobre parapeito molhado de pedra, ao lado de sino pequeno para escala. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte. Ambiente natural amplo e proporção visível ao lado.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-BST-cao-policial-neblina",
+    "nome": "Cão de Ronda da Neblina",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/portos-de-detetives.md",
+    "aparencia": "Cão forte preto de pelo espesso parado atento sob chuva leve em doca de pedra, perto de balde pequeno de madeira indicando porte. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real. Ambiente natural amplo e proporção visível ao lado.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-BST-crocodilo-do-esgoto",
+    "nome": "Crocodilo do Esgoto",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/portos-de-detetives.md",
+    "aparencia": "Réptil grande de escamas escuras pesadas apoiado quieto na margem rasa de canal frio sob arco de pedra, ao lado de bota velha para escala. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-BST-planta-carnivora-hera",
+    "nome": "Trepadeira Mordedora",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/portos-de-detetives.md",
+    "aparencia": "Planta grande de folhas verde-escuras espessas e gavinhas curvas crescendo dentro de estufa molhada, ao lado de vaso comum para referência de tamanho. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real. Ambiente natural amplo e proporção visível ao lado.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-BST-corvo-da-taverna-constantine",
+    "nome": "Corvo dos Becos de Soho",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/portos-de-detetives.md",
+    "aparencia": "Corvo preto lustroso de olhar esperto pousado sobre placa antiga de ferro sob garoa fina, junto a xícara pequena caída para escala. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte. Ambiente natural amplo e proporção visível ao lado.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-BST-rato-da-doca-bludhaven",
+    "nome": "Rato Grande de Doca",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/portos-de-detetives.md",
+    "aparencia": "Roedor robusto cinza áspero apoiado atento sobre caixa molhada perto de barris escuros, ao lado de chave inglesa curta indicando tamanho. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real. Ambiente natural amplo e proporção visível ao lado.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-BST-lobo-de-nanda-parbat",
+    "nome": "Lobo Branco de Mosteiro",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/portos-de-detetives.md",
+    "aparencia": "Lobo alto de pelagem clara espessa parado sereno em degrau nevado de montanha, perto de bastão simples de madeira para escala. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte. Ambiente natural amplo e proporção visível ao lado.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-BST-cobra-do-poco-lazaro",
+    "nome": "Cobra Verde do Poço",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/portos-de-detetives.md",
+    "aparencia": "Serpente ágil de escamas verde-escuras brilhantes enrolada em rocha úmida junto a vapor claro, ao lado de frasco pequeno indicando porte. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real. Ambiente natural amplo e proporção visível ao lado.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-BST-gargula-de-pedra-viva",
+    "nome": "Gárgula de Pedra Guardiã",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/portos-de-detetives.md",
+    "aparencia": "Escultura alta cinza riscada de musgo e chuva pousada firme em beiral escuro sob nuvens baixas, perto de lamparina pequena para escala. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte. Ambiente natural amplo e proporção visível ao lado.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-BST-peixe-cego-canal",
+    "nome": "Peixe Cego de Canal Fundo",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/portos-de-detetives.md",
+    "aparencia": "Peixe claro fino quase translúcido nadando em poça escura quieta sob ponte baixa de pedra, ao lado de moeda simples indicando tamanho. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real. Ambiente natural amplo e proporção visível ao lado.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-BST-mariposa-da-lanterna",
+    "nome": "Mariposa de Lampião",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/portos-de-detetives.md",
+    "aparencia": "Mariposa grande dourada clara com manchas cinzentas pousada sobre vidro úmido de poste a gás, junto a chave pequena para escala. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte. Ambiente natural amplo e proporção visível ao lado.",
+    "arquivo": null
+  }
+]

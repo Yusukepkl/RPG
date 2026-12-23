@@ -88,3 +88,67 @@
 [mestre] **Lucrar 3:** Passo por passo, a planície cabe no papel. Falta o canto onde {1} estava parado.
 [mestre] **Assistir 2:** A fila anda um passo. O bando inteiro prende a respiração junto com ela.
 <!-- dados: {"_col":"CULTURE_MILESTONES","_ord":47,"key":"8-6","culture":8,"n":6,"title":"A planície em fila","region":"Inferno","figures":["CAN-CAVALEIRO-DA-CAVEIRA","CAN-GRIFFITH","CAN-GUTS","CAN-NOSFERATU-ZODD"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["shock:batalha:6","heat:fac-gov:1"]],"melhor":["§Fim melhor 1",["paz"]],"pior":["§Fim pior 1",["shock:guerra:9","fora:CAN-CAVALEIRO-DA-CAVEIRA","heat:fac-gov:2"]],"ajudar":["Segurar o cais para quem quer voltar","A fila olha para trás de vez em quando","ferida","§Ajudar 4"],"atrapalhar":["Entrar na fila e dar o nome do bando","O livro não tem borracha","nome","§Atrapalhar 4","paga"],"lucrar":["Mapear a planície enquanto ninguém olha","O mapa fica igual ao caderno de {2}","§Lucrar 3"],"assistir":["Ficar no navio de luz apagada","§Assistir 2"]}} -->
+
+## FER-MAR-01 — O Aço Retido na Mina Velha
+`cultura: Fortalezas do Ferro Negro (Berserk) · região: North Blue · figuras: FER-ORG-03, FER-ORG-07 · coleção: FERRO_MARCOS`
+[mestre] **Boato:** Dizem que cobradores reais trancaram a saída de {ilha} exigindo barras escuras sem pagar o preço combinado.
+[mestre] **Sinal:** Fornos esfriam cedo em {ilha}; {1} apoia o martelo na porta enquanto {2} mostra os recibos gastos.
+[mestre] **Fim padrão 1:** Os ferreiros de {ilha} entregam parte menor e mantêm as portas abertas até o verão.
+[mestre] **Fim melhor 1:** {1} desmascara a cobrança torta em {ilha}, e toda a serra retoma trabalho justo.
+[mestre] **Fim pior 1:** Uma confusão fecha a mina de {ilha}, encarecendo ferraduras e pregos na região inteira.
+[mestre] **Ajudar 1:** Apoiar os ferreiros conferindo peso e recibos no portão
+[mestre] **Ajudar 4:** O clima fica tenso mas os oficiais recuam sem briga aberta.
+[mestre] **Atrapalhar 1:** Espalhar boato falso sobre inspeção imediata na estrada
+[mestre] **Atrapalhar 4:** A fila dispersa em desordem atrasando o carregamento limpo.
+[mestre] **Lucrar 1:** Comprar barras sobrando por preço baixo antes do bloqueio
+[mestre] **Lucrar 3:** O baú enche bem sob olhares cansados dos mineiros.
+[mestre] **Assistir 1:** Acompanhar em silêncio perto da pilha de lenha
+[mestre] **Assistir 2:** Dá para sentir cedo quanto peso carrega quem forja sem protetor.
+
+## FER-MAR-02 — A Vigília Silenciosa da Ponte
+`cultura: Fortalezas do Ferro Negro (Berserk) · região: North Blue · figuras: FER-CAN-corkus, FER-ORG-12 · coleção: FERRO_MARCOS`
+[mestre] **Boato:** Mercadores avisam que nevoeiro pesado parou carroças na ponte de {ilha} com medo de saque noturno.
+[mestre] **Sinal:** Lanternas grossas balançam na pedra fria em {ilha}; {1} resmunga conferindo selas enquanto {2} conta os vagões.
+[mestre] **Fim padrão 1:** As caravanas cruzam em grupo devagar por {ilha} antes da madrugada fechar.
+[mestre] **Fim melhor 1:** {1} espanta batedores oportunistas em {ilha} garantindo passagem sem perda.
+[mestre] **Fim pior 1:** Uma roda quebra no meio da ponte em {ilha}, travando o comércio por dias.
+[mestre] **Ajudar 1:** Emprestar lanterna firme e guiar as primeiras carroças
+[mestre] **Ajudar 4:** A chuva molha até os ossos mas todos agradecem o abrigo.
+[mestre] **Atrapalhar 1:** Cobrar taxa apressada no meio do nevoeiro
+[mestre] **Atrapalhar 4:** Os carroceiros brigam e travam ainda mais a fila.
+[mestre] **Lucrar 1:** Vender capa seca e óleo quente para quem espera
+[mestre] **Lucrar 3:** As moedas entram fáceis diante do vento gelado.
+[mestre] **Assistir 1:** Observar o brilho das lanternas do paredão seco
+[mestre] **Assistir 2:** Mostra claramente como confiança vira moeda cara no inverno.
+
+## FER-MAR-03 — O Encontro Reservado em Vritannis
+`cultura: Fortalezas do Ferro Negro (Berserk) · região: Grand Line · figuras: FER-CAN-silat, FER-ORG-18 · coleção: FERRO_MARCOS`
+[mestre] **Boato:** Barqueiros contam que enviados rivais marcaram conversa discreta num armazém vazio de {ilha}.
+[mestre] **Sinal:** Guardas reduzem a conversa na esquina de {ilha}; {1} observa os telhados enquanto {2} verifica os selos da porta.
+[mestre] **Fim padrão 1:** Os grupos trocam mapas curtos em {ilha} sem selar trégua maior.
+[mestre] **Fim melhor 1:** {1} evita uma emboscada em {ilha} salvando os dois emissários.
+[mestre] **Fim pior 1:** Um alarme precipitado fecha as docas de {ilha} durante semanas.
+[mestre] **Ajudar 1:** Vigiar o beco lateral mantendo silêncio total
+[mestre] **Ajudar 4:** A espera fria rende agradecimento curto e passagem calma.
+[mestre] **Atrapalhar 1:** Denunciar a reunião aos guardas do tribunal
+[mestre] **Atrapalhar 4:** A perseguição espalha caos pelas tavernas próximas.
+[mestre] **Lucrar 1:** Vender rota de saída rápida para o lado que pagar primeiro
+[mestre] **Lucrar 3:** O lucro fecha rápido mas deixa inimigos atentos nos cais.
+[mestre] **Assistir 1:** Esperar na borda da doca ouvindo o sino distante
+[mestre] **Assistir 2:** Fica nítido quanto custa negociar sem baixar a guarda.
+
+## FER-MAR-04 — A Cinza Fria Perto do Portal
+`cultura: Fortalezas do Ferro Negro (Berserk) · região: Portal do Inferno · figuras: FER-CAN-schierke, FER-ORG-27 · coleção: FERRO_MARCOS`
+[mestre] **Boato:** Sentinelas alertam que a cinza quente aumentou em volta das estacas de {ilha} após a maré baixa.
+[mestre] **Sinal:** Névoa cinza para baixa sobre a rocha de {ilha}; {1} risca círculos limpos enquanto {2} reforça a corrente da boia.
+[mestre] **Fim padrão 1:** As estacas de {ilha} aguentam a noite permitindo recuo seguro.
+[mestre] **Fim melhor 1:** {1} acalma a agitação no ar em {ilha} devolvendo visibilidade às lanternas.
+[mestre] **Fim pior 1:** O sal solta no vento forte em {ilha}, obrigando fuga apressada do cais.
+[mestre] **Ajudar 1:** Carregar sacos de sal grosso até a borda mais exposta
+[mestre] **Ajudar 4:** O braço arde cansado mas a barreira fecha mais firme.
+[mestre] **Atrapalhar 1:** Mexer nas pedras marcadas buscando lembrança rara
+[mestre] **Atrapalhar 4:** A linha quebra assustando toda a guarda do posto.
+[mestre] **Lucrar 1:** Vender corda extra e óleo grosso para barcos em fuga
+[mestre] **Lucrar 3:** As moedas chegam bem enquanto o céu fica mais fechado.
+[mestre] **Assistir 1:** Ficar quieto junto ao abrigo de pedra atrás da linha
+[mestre] **Assistir 2:** Cada cinza parada mostra por que ninguém descansa perto do Portal.

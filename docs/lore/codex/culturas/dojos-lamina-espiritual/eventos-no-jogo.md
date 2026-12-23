@@ -65,3 +65,83 @@
 [mestre] **Escolha A 4:** {1} termina o punho, vira o rosto e finge que foi o vento.
 [mestre] **Escolha B 4:** Ao lado, um velho limpa uma espada sem fio. Diz que é a melhor que já teve.
 <!-- dados: {"_col":"CULTURE_EVENTS","_ord":81,"id":"EVC-082","culture":4,"scope":"festa","title":"Dia do Aço Limpo","regions":["North Blue"],"figures":["PESSOA-CHIYO-AOKI"],"t":{"sinal":"§Sinal","a":["Achar índigo com os barqueiros","Barqueiro sabe quando se precisa","moedas","§Escolha A 4",1],"b":["Sentar e limpar as armas do bando","Ponta de lâmina nunca para o vizinho","","§Escolha B 4",1,["alegria"]]}} -->
+
+## DOJ-EV-01 — Chá Verde no Pátio da Enfermaria
+`cultura: Dojôs da Lâmina Espiritual (Bleach) · região: Grand Line · tipo: encontro · figuras: DOJ-CAN-retsu-unohana · coleção: DOJOS_EVENTOS`
+[mestre] **Sinal:** O cheiro leve de erva fresca cobre a varanda de {ilha} enquanto {1} convida viajantes cansados a sentar.
+[mestre] **Escolha A 1:** Aceitar uma xícara e agradecer com calma sincera
+[mestre] **Escolha A 4:** O descanso breve alivia o cansaço e rende boas recomendações.
+[mestre] **Escolha B 1:** Ajudar a dobrar panos limpos sobre a bancada
+[mestre] **Escolha B 4:** A cortesia mansa garante unguento reserva para viagem.
+[mestre] **Escolha C 1:** Fazer piada sobre a fama pacata da enfermaria
+[mestre] **Escolha C 4:** O sorriso gentil não muda, mas o frio repentino no ar encerra a graça.
+
+## DOJ-EV-02 — Chapéu Caído na Taverna
+`cultura: Dojôs da Lâmina Espiritual (Bleach) · região: Grand Line · tipo: encontro · figuras: DOJ-CAN-shunsui-kyoraku · coleção: DOJOS_EVENTOS`
+[mestre] **Sinal:** Num banco simples de madeira em {ilha}, {1} gira o copo observando o movimento da doca com preguiça aparente.
+[mestre] **Escolha A 1:** Pagar um bule simples sem fazer pergunta apressada
+[mestre] **Escolha A 4:** A conversa solta traz um aviso valioso sobre tempestade adiante.
+[mestre] **Escolha B 1:** Perguntar sobre o humor das divisões vizinhas
+[mestre] **Escolha B 4:** A resposta curta vem cheia de humor seco e dicas práticas.
+[mestre] **Escolha C 1:** Tentar desafiar para duelo logo diante das mesas
+[mestre] **Escolha C 4:** O sorriso sonolento recusa a briga com elegância desconcertante.
+
+## DOJ-EV-03 — Faixa Branca no Vento Frio
+`cultura: Dojôs da Lâmina Espiritual (Bleach) · região: North Blue · tipo: encontro · figuras: DOJ-ORG-14 · coleção: DOJOS_EVENTOS`
+[mestre] **Sinal:** Perto do cais gelado de {ilha}, {1} recolhe fardos de pano branco antes da rajada molhar tudo.
+[mestre] **Escolha A 1:** Segurar as pontas enquanto o nó é refeito firme
+[mestre] **Escolha A 4:** A ajuda prática rende boa conversa sobre as rotas do norte.
+[mestre] **Escolha B 1:** Indicar um galpão seco mais acima na ladeira
+[mestre] **Escolha B 4:** Os carregadores agradecem deixando um mapa de pedra.
+[mestre] **Escolha C 1:** Passar reto fingindo não ver o vento virar
+[mestre] **Escolha C 4:** Parte da lona voa para o mar deixando má impressão no píer.
+
+## DOJ-EV-04 — Cão Branco na Escada
+`cultura: Dojôs da Lâmina Espiritual (Bleach) · região: East Blue · tipo: encontro · figuras: DOJ-ORG-03 · coleção: DOJOS_EVENTOS`
+[mestre] **Sinal:** Na entrada silenciosa do pátio em {ilha}, {1} segura um cão atento que fareja a mochila de viagem.
+[mestre] **Escolha A 1:** Baixar as armas devagar e mostrar as palmas abertas
+[mestre] **Escolha A 4:** O animal abana o rabo manso abrindo caminho tranquilo.
+[mestre] **Escolha B 1:** Oferecer um pedaço pequeno de peixe seco limpo
+[mestre] **Escolha B 4:** O cão aprova rápido e garante simpatia imediata do guarda.
+[mestre] **Escolha C 1:** Ameaçar o bicho falando alto para passar logo
+[mestre] **Escolha C 4:** O latido grave junta vizinhos fechando a entrada na hora.
+
+## DOJ-EV-05 — Tempestade Branca em Las Noches
+`cultura: Dojôs da Lâmina Espiritual (Bleach) · região: Novo Mundo · tipo: zona_perigosa · figuras: DOJ-ORG-24 · coleção: DOJOS_EVENTOS`
+[mestre] **Sinal:** Areia fina sobe cobrindo as colunas de {ilha} enquanto {1} amarra um lenço no rosto apontando o abrigo.
+[mestre] **Escolha A 1:** Seguir rente ao muro baixo até a tormenta baixar
+[mestre] **Escolha A 4:** As roupas voltam brancas mas ninguém se perde na duna.
+[mestre] **Escolha B 1:** Ajudar um batedor desgastado a alcançar a cisterna
+[mestre] **Escolha B 4:** O gesto firme rende água limpa e gratidão rara.
+[mestre] **Escolha C 1:** Correr adiante sozinho procurando tesouro abandonado
+[mestre] **Escolha C 4:** A neblina de pó desorienta a volta e gasta água demais.
+
+## DOJ-EV-06 — Calmaria Densa na Garganta
+`cultura: Dojôs da Lâmina Espiritual (Bleach) · região: Grand Line · tipo: zona_perigosa · figuras: DOJ-ORG-19 · coleção: DOJOS_EVENTOS`
+[mestre] **Sinal:** A bússola para reta e a neblina fecha tudo em {ilha}, enquanto {1} baixa a voz pedindo silêncio no convés.
+[mestre] **Escolha A 1:** Desligar lanternas fortes e remar bem devagar
+[mestre] **Escolha A 4:** A passagem tensa sai ilesa deixando as sombras para trás.
+[mestre] **Escolha B 1:** Bater levemente no casco para sondar profundidade
+[mestre] **Escolha B 4:** O som ecoa claro evitando raspar um banco de pedra.
+[mestre] **Escolha C 1:** Acender tochas grandes para enxergar rápido
+[mestre] **Escolha C 4:** A luz chama sombras curiosas obrigando fuga apressada.
+
+## DOJ-EV-07 — Cinza Quente Junto aos Portões
+`cultura: Dojôs da Lâmina Espiritual (Bleach) · região: Portal do Inferno · tipo: zona_perigosa · figuras: DOJ-CAN-shuhei-hisagi · coleção: DOJOS_EVENTOS`
+[mestre] **Sinal:** Brasas frias caem lentas perto da pedra escura em {ilha}; {1} testa o fio da corrente antes de avançar.
+[mestre] **Escolha A 1:** Reforçar o cordame da âncora mantendo recuo pronto
+[mestre] **Escolha A 4:** O preparo prudente garante saída limpa caso o sino toque.
+[mestre] **Escolha B 1:** Trocar sinais curtos com os vigias no rochedo acima
+[mestre] **Escolha B 4:** A sintonia ajuda a detectar a brecha cedo.
+[mestre] **Escolha C 1:** Encostar a mão na pedra preta por curiosidade
+[mestre] **Escolha C 4:** O calor seco queima a palma deixando tremor por horas.
+
+## DOJ-EV-08 — Sorriso Suspeito no Mercado
+`cultura: Dojôs da Lâmina Espiritual (Bleach) · região: East Blue · tipo: encontro · figuras: DOJ-CAN-gin-ichimaru · coleção: DOJOS_EVENTOS`
+[mestre] **Sinal:** Encostado na barraca de doces em {ilha}, {1} observa as compras com sorriso fino que nunca alcança os olhos.
+[mestre] **Escolha A 1:** Responder curto sem revelar para onde o barco vai
+[mestre] **Escolha A 4:** A cautela ganha um aceno divertido e nenhum problema.
+[mestre] **Escolha B 1:** Comprar caqui seco e seguir o caminho tranquilo
+[mestre] **Escolha B 4:** O passeio fecha calmo sem despertar atenção desnecessária.
+[mestre] **Escolha C 1:** Falar demais sobre cargas caras guardadas no porão
+[mestre] **Escolha C 4:** O sorriso aumenta um fio prometendo dor de cabeça adiante.

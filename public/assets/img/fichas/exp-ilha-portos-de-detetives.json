@@ -1,0 +1,98 @@
+[
+  {
+    "id": "DET-ILH-gotham-porto-nevoeiro",
+    "nome": "Gotham (Porto Nevoeiro)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/west-blue.md",
+    "aparencia": "Torres altas de pedra cinza molhada, pontes suspensas de ferro escuro e lampiões acesos atravessando neblina densa sob chuva fina persistente, sem gente em foco. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ILH-arkham-ilha-asilo",
+    "nome": "Arkham (Ilha Asilo)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/west-blue.md",
+    "aparencia": "Ilha rochosa escura com mansão antiga gradeada de telhado alto cercada por muros úmidos e ondas cinzas frias sob céu pesado enevoado. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional. Céu típico da estação e águas abertas em volta.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ILH-ilha-dos-tribunais",
+    "nome": "Ilha dos Tribunais",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/west-blue.md",
+    "aparencia": "Edifícios altos de colunas brancas manchadas de chuva erguidos sobre escadaria longa de pedra diante da baía cinzenta em tarde fria nublada. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ILH-becos-de-soho-neblina",
+    "nome": "Becos de Soho na Neblina",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/west-blue.md",
+    "aparencia": "Ruas estreitas de paralelepípedo úmido brilhando sob luz amarelada de postes baixos com fachadas de tijolo escuro e placas simples de ferro. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional. Céu típico da estação e águas abertas em volta.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ILH-mansao-do-morcego-penhasco",
+    "nome": "Mansão do Morcego (Penhasco)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/west-blue.md",
+    "aparencia": "Casarão antigo amplo de pedra escura no alto de falésia íngreme cercado por pinheiros densos e boca de gruta junto à maré sob neblina calma. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ILH-bludhaven-cais-sujo",
+    "nome": "Blüdhaven (Cais Sujo)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/grand-line.md",
+    "aparencia": "Trapiches compridos úmidos cercados por guindastes enferrujados e armazéns baixos de madeira escura sob brisa salgada noturna com luzes quentes distantes. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional. Céu típico da estação e águas abertas em volta.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ILH-star-city-porto-verde",
+    "nome": "Star City (Porto Verde)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/grand-line.md",
+    "aparencia": "Docas limpas de madeira clara cercadas por árvores altas verdes que sobem por colinas suaves de pinheiros sob céu limpo temperado. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque. Céu típico da estação e águas abertas em volta.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ILH-docas-de-metropolis-alta",
+    "nome": "Docas de Metrópolis Alta",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/grand-line.md",
+    "aparencia": "Pontes largas modernas de aço claro e torres altas brilhantes erguidas junto ao porto limpo sob céu azul ventilado e mar tranquilo. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional. Céu típico da estação e águas abertas em volta.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ILH-nanda-parbat-mosteiro",
+    "nome": "Nanda Parbat (Mosteiro)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/novo-mundo.md",
+    "aparencia": "Mosteiro antigo escalonado de madeira escura e pedra clara encravado entre picos cobertos de neve branca espessa acima de mar frio silencioso. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ZNP-arkham-pavilhao-fundo",
+    "nome": "Pavilhão Fundo de Arkham",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/outros-mares.md",
+    "aparencia": "Entrada maciça de pedra escura úmida com grades grossas enferrujadas descendo abaixo da linha do mar sob neblina parada e céu fechado. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional. Céu típico da estação e águas abertas em volta.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ZNP-catedral-das-corujas",
+    "nome": "Catedral das Corujas",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/outros-mares.md",
+    "aparencia": "Catedral alta gótica silenciosa de pedra cinza com arcos estreitos escuros e vitrais altos foscos erguida em penhasco chuvoso sem movimento. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque. Céu típico da estação e águas abertas em volta.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ZNP-pocos-de-lazaro-caverna",
+    "nome": "Caverna dos Poços de Lázaro",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/outros-mares.md",
+    "aparencia": "Abertura rochosa profunda na encosta fria revelando lagos internos verde-claros borbulhantes soltando vapor denso claro em meio a pedras úmidas. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional. Céu típico da estação e águas abertas em volta.",
+    "arquivo": null
+  }
+]

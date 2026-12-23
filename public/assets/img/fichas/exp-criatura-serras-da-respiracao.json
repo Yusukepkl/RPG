@@ -1,0 +1,98 @@
+[
+  {
+    "id": "SER-BST-corvo-kasugai",
+    "nome": "Corvo Mensageiro Kasugai",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/serras-da-respiracao.md",
+    "aparencia": "Corvo preto liso de olhos brilhantes com pequena fita vermelha no peito pousado atento sobre galho claro de madeira, junto a moeda simples próxima para indicar porte real. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
+    "arquivo": null
+  },
+  {
+    "id": "SER-BST-pardal-mensageiro",
+    "nome": "Pardal Mensageiro da Serra",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/serras-da-respiracao.md",
+    "aparencia": "Pardal castanho pequeno e redondo de asas atentas pousado sobre ponta de bambu seco, ao lado de flor roxa pequena de glicínia para mostrar sua pequena estatura. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
+    "arquivo": null
+  },
+  {
+    "id": "SER-BST-aranha-demoniaca",
+    "nome": "Aranha Noturna da Teia",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/serras-da-respiracao.md",
+    "aparencia": "Aranha grande escura de patas compridas com marcas claras nas costas parada sobre tronco úmido musgoso, ao lado de bota simples caída para indicar escala assustadora. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
+    "arquivo": null
+  },
+  {
+    "id": "SER-BST-peixe-de-jarro-gyokko",
+    "nome": "Peixe de Jarro Sombrio",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/serras-da-respiracao.md",
+    "aparencia": "Peixe deformado escuro de espinhos finos emergindo de vaso rachado de barro na água rasa lamacenta, perto de remo simples encostado para dar noção clara de tamanho. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
+    "arquivo": null
+  },
+  {
+    "id": "SER-BST-oni-do-pantano",
+    "nome": "Oni do Pântano Escuro",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/serras-da-respiracao.md",
+    "aparencia": "Vulto baixo escuro de pele cinzenta e olhos claros saindo da lama rasa entre juncos sob névoa fina, perto de lanterna pequena caída na beira para escala. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
+    "arquivo": null
+  },
+  {
+    "id": "SER-BST-oni-do-tambor",
+    "nome": "Oni do Tambor das Dobras",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/serras-da-respiracao.md",
+    "aparencia": "Criatura cinza robusta com pequenos tambores presos nos ombros agachada sobre tábua escura inclinada, junto a espada simples encostada para mostrar porte robusto. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
+    "arquivo": null
+  },
+  {
+    "id": "SER-BST-cao-da-serra",
+    "nome": "Cão Branco da Serra",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/serras-da-respiracao.md",
+    "aparencia": "Cão peludo claro de cauda espessa e olhar firme parado em trilha nevada de montanha, ao lado de cesto alto de carvão apoiado perto para referência de tamanho. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
+    "arquivo": null
+  },
+  {
+    "id": "SER-BST-urso-negro-carvao",
+    "nome": "Urso Negro das Encostas",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/serras-da-respiracao.md",
+    "aparencia": "Urso negro pesado de ombros largos parado entre folhas secas e pedras de mata fechada, diante de machadinha pequena fincada em tronco próximo para escala. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
+    "arquivo": null
+  },
+  {
+    "id": "SER-BST-serpente-branca-kaburamaru",
+    "nome": "Serpente Branca dos Pomares",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/serras-da-respiracao.md",
+    "aparencia": "Serpente branca lisa pequena enrolada calma sobre ramo florido claro sob sol suave, ao lado de caneca simples pousada próxima para indicar proporção real. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
+    "arquivo": null
+  },
+  {
+    "id": "SER-BST-javali-da-encosta",
+    "nome": "Javali Bravo da Encosta",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/serras-da-respiracao.md",
+    "aparencia": "Javali peludo marrom-escuro de presas curvas curtas parado na grama rala de encosta seca, diante de pequeno cesto de palha caído para dar referência de porte. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
+    "arquivo": null
+  },
+  {
+    "id": "SER-BST-borboleta-do-veneno",
+    "nome": "Borboleta da Glicínia Negra",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/serras-da-respiracao.md",
+    "aparencia": "Grande borboleta escura com marcas lilases pálidas soltando pó ralo sobre rocha úmida escura, junto a frasco pequeno de vidro pousado próximo para escala. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
+    "arquivo": null
+  },
+  {
+    "id": "SER-BST-touro-de-pedra-vulcao",
+    "nome": "Touro de Pedra das Fornalhas",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/serras-da-respiracao.md",
+    "aparencia": "Touro robusto cinzento escuro de chifres curtos parado sobre pedra vulcânica quente sob vapor leve, perto de pequeno carrinho de mina abandonado para escala. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
+    "arquivo": null
+  }
+]

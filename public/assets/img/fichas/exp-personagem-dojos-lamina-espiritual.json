@@ -1,0 +1,386 @@
+[
+  {
+    "id": "DOJ-CAN-genryusai-yamamoto",
+    "nome": "Genryusai Yamamoto",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Ancião musculoso de cabeça raspada, cicatrizes cruzadas na testa, sobrancelhas e barba branca muito compridas presas por faixa roxa, vestindo quimono preto e haori branco longo apoiado em bengala de madeira escura. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-CAN-shunsui-kyoraku",
+    "nome": "Shunsui Kyoraku",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Homem alto de pele bronzeada, barba curta despenteada, cabelos escuros ondulados presos em rabo baixo, chapéu amplo de palha clara, quimono preto sob haori branco e manto rosado florido jogado nos ombros. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-CAN-jushiro-ukitake",
+    "nome": "Jushiro Ukitake",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Homem alto e pálido de longos cabelos brancos lisos caindo soltos pelas costas, expressão branda e cansada, vestindo quimono preto bem fechado e haori branco limpo sob luz suave de pátio. Plano de meio-corpo limpo, foco claro nos detalhes da vestimenta, olhar atento para frente e ambiente discreto ao fundo.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-CAN-retsu-unohana",
+    "nome": "Retsu Unohana",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Mulher madura de pele clara e feições serenas, cabelos pretos muito longos em trança grossa repousando sobre o ombro dianteiro, olhos azuis tranquilos, quimono preto e haori branco impecável diante da enfermaria. Enquadramento frontal em meio-corpo, iluminação natural do horário local valorizando tecidos gastos, mãos e expressão calma.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-CAN-mayuri-kurotsuchi",
+    "nome": "Mayuri Kurotsuchi",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Figura esguia de pele inteiramente branca e marcas negras finas em torno dos olhos dourados atentos, touca escura larga em formato de leque curto, quimono preto decorado e haori branco de ombros largos. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-CAN-shinji-hirako",
+    "nome": "Shinji Hirako",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Homem magro de pele clara, cabelos loiros lisos cortados na altura do queixo, olhos castanhos estreitos com sorriso largo irônico, camisa clara de colarinho aberto sob casaco escuro simples e gravata torta. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-CAN-soifon",
+    "nome": "Soifon",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Mulher baixa e ágil de pele clara, cabelos pretos curtos com duas tranças longas presas por anéis brancos claros, olhar severo atento, uniforme escuro sem mangas com faixa clara e haori branco curto. Plano de meio-corpo limpo, foco claro nos detalhes da vestimenta, olhar atento para frente e ambiente discreto ao fundo.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-CAN-rangiku-matsumoto",
+    "nome": "Rangiku Matsumoto",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Mulher alta de pele clara e postura relaxada, cabelos loiro-alaranjados ondulados até a cintura, olhos cinza-azulados expressivos, quimono preto ajustado por faixa clara larga e pequeno colar simples junto ao pescoço. Enquadramento frontal em meio-corpo, iluminação natural do horário local valorizando tecidos gastos, mãos e expressão calma.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-CAN-gin-ichimaru",
+    "nome": "Gin Ichimaru",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Homem esguio de pele muito pálida, cabelos prateados curtos liso-espetados, olhos quase sempre fechados com sorriso fino largo, vestindo quimono preto bem passado sob manto branco simples em cais enevoado. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-CAN-kaname-tosen",
+    "nome": "Kaname Tosen",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Homem alto de pele retinta e postura muito serena, cabelos escuros curtos em tranças finas presas para trás, visor liso cobrindo os olhos, cachecol claro no pescoço e quimono escuro sem mangas. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-CAN-ulquiorra-cifer",
+    "nome": "Ulquiorra Cifer",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Homem magro de pele branca pálida, cabelos pretos bagunçados em mechas curtas, linhas verdes escorrendo sob olhos claros melancólicos, metade de elmo ósseo branco no lado da cabeça e túnica alva de gola alta. Plano de meio-corpo limpo, foco claro nos detalhes da vestimenta, olhar atento para frente e ambiente discreto ao fundo.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-CAN-grimmjow-jaegerjaquez",
+    "nome": "Grimmjow Jaegerjaquez",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Homem atlético de pele clara, cabelos azul-elétricos espetados para trás, olhos felinos azuis intensos, fragmento branco ósseo na mandíbula direita e jaqueta branca aberta sobre faixa preta na cintura. Enquadramento frontal em meio-corpo, iluminação natural do horário local valorizando tecidos gastos, mãos e expressão calma.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-CAN-starrk-coyote",
+    "nome": "Coyote Starrk",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Homem alto e desleixado de pele clara, cabelos castanhos ondulados até os ombros, cavanhaque fino ralo, colar ósseo pequeno junto à gola alta aberta e casaco branco gasto com faixa escura. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-CAN-neliel-tu-odelschwanck",
+    "nome": "Neliel Tu Odelschwanck",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Mulher alta e atlética de pele clara, longos cabelos verde-claros soltos até a cintura, faixa rosada cruzando o rosto, restos de máscara branca no alto da cabeça e túnica verde gasta com capa leve. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-CAN-yhwach",
+    "nome": "Yhwach",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Homem alto de presença severa e pele clara, cabelos negros longos caindo sobre os ombros, bigode escuro espesso unido à barba curta, olhos escuros calmos e capa branca e preta militar de gola alta. Plano de meio-corpo limpo, foco claro nos detalhes da vestimenta, olhar atento para frente e ambiente discreto ao fundo.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-CAN-yasutora-sado",
+    "nome": "Yasutora Sado",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Rapaz muito alto e largo de pele morena, cabelos castanhos escuros ondulados cobrindo parcialmente os olhos calmos, camisa aberta simples escura, calça prática e pequeno colar metálico discreto junto ao peito. Enquadramento frontal em meio-corpo, iluminação natural do horário local valorizando tecidos gastos, mãos e expressão calma.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-CAN-shuhei-hisagi",
+    "nome": "Shuhei Hisagi",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Homem atlético de pele clara, cabelos escuros curtos espetados, três riscos de cicatriz no lado direito do rosto, marca escura pequena na bochecha esquerda e quimono preto sem mangas sobre braços fortes. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-CAN-isane-kotetsu",
+    "nome": "Isane Kotetsu",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Mulher muito alta de pele clara e postura doce, cabelos prateados curtos com pequenas tranças laterais presas por broches simples, olhos castanhos calmos, quimono preto e capa branca de enfermaria limpa. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-ORG-01",
+    "nome": "Hideo Tano",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Senhor baixo de pele queimada, cabeça quase raspada com fios brancos nas orelhas, avental cinza claro sobre quimono marrom gasto e concha de madeira diante de panela fumegante no mercado. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-ORG-02",
+    "nome": "Nori Fujimoto",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Mulher de meia-idade de pele clara, cabelos escuros presos em coque com grampo de madeira, mangas amarradas com cordão branco e pincel fino na mão perto de lanternas brancas secando. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-ORG-03",
+    "nome": "Satoru Hasegawa",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Homem magro de pele bronzeada, bigode ralo grisalho, quimono simples verde-musgo preso por faixa crua e tamancos de madeira gastos, segurando corda de cão branco diante de portão antigo. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-ORG-04",
+    "nome": "Yume Takahashi",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Jovem de pele clara sardenta, cabelos pretos lisos na altura do ombro com laço branco simples, quimono azul desbotado e bandeja de madeira com pequenas velas junto ao canal úmido. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-ORG-05",
+    "nome": "Tetsuo Morita",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Homem robusto de pele parda clara, cabelo preto curto despenteado, camisa cinza aberta com manchas de óleo e relógio antigo preso no bolso diante de bancada de ferramentas de porto. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-ORG-06",
+    "nome": "Keiko Hayashi",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Mulher serena de pele clara, cabelos castanho-escuros em trança simples, jaqueta curta marrom sobre blusa bege e sacola de couro ao lado, parada perto de ponte vermelha desgastada. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-ORG-07",
+    "nome": "Daiki Ogawa",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Rapaz ágil de pele clara, cabelos castanhos espetados, jaqueta escura simples com cachecol cinzento e botas gastas bem amarradas, em pé num beco calmo de tábuas e muros baixos. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-ORG-08",
+    "nome": "Fumiko Sakai",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Idosa miúda de pele clara enrugada, cabelos brancos presos sob lenço simples bege, quimono cinza remendado e feixe de palha limpa no colo sobre banco baixo de madeira. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-ORG-09",
+    "nome": "Kazuma Nakano",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Homem esguio de pele clara, cabelos pretos amarrados em rabo alto, quimono preto limpo bem alinhado e espada selada presa à faixa branca, diante de muralha clara e pátio de areia. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-ORG-10",
+    "nome": "Sae Inoue",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Mulher jovem de pele clara, cabelos castanhos lisos em coque firme com fita branca, quimono preto com avental claro e cesto de rolos limpos junto à varanda de enfermaria. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-ORG-11",
+    "nome": "Haru Nishimura",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Monge maduro de pele oliva clara, cabeça raspada limpa, quimono cinza escuro com faixa simples branca e pequena bandeja de bule de barro diante de pinheiros com geada leve. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-ORG-12",
+    "nome": "Goro Ishikawa",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Homem forte de pele queimada pelo calor, cabelo grisalho curto preso por pano escuro, avental grosso de couro preto e martelo apoiado junto a bigorna limpa sob luz fria. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-ORG-13",
+    "nome": "Mina Abe",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Mulher de meia-idade de pele clara, cabelos pretos com mechas prateadas presos atrás, jaqueta escura simples e caixa de madeira cheia de pedras lisas sobre bancada de cais. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-ORG-14",
+    "nome": "Klaus Berger",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Homem alto e magro de pele muito clara, cabelos loiros curtos bem aparados, uniforme branco frio com capa longa e luvas cinzentas, parado junto a mourão branco coberto de sal. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-ORG-15",
+    "nome": "Helga Dorn",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Mulher séria de pele pálida, cabelos ruivo-escuros presos em coque alto rígido, capa branca pesada de gola alta e cruz de prata fina sobre peito, diante de escadaria nevada. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-ORG-16",
+    "nome": "Toma Endo",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Homem robusto de pele rosada pelo frio, barba loira curta, casaco grosso branco-acinzentado com gorro de lã escura e mão apoiada em corda de sino perto de proa gelada. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-ORG-17",
+    "nome": "Akane Murata",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Mulher atlética de pele clara, cabelos escuros curtos bem alinhados, roupa justa preta com faixa clara na cintura e tubo lacrado preso nas costas, em corredor aberto de madeira. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-ORG-18",
+    "nome": "Junpei Kondo",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Homem maduro de pele bronzeada, cicatriz curta no queixo, cabelo preto amarrado atrás, quimono preto ajustado e braços cruzados junto a mastro antigo de pedra cinza. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-ORG-19",
+    "nome": "Koji Maeda",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Homem magro de pele curtida pelo sal, olhos atentos estreitos, bandana escura sobre cabelo grisalho curto e capa impermeável preta sobre quimono simples, junto a amurada de navio. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-ORG-20",
+    "nome": "Chie Sasaki",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Mulher madura de pele clara, cabelos castanhos curtos com presa simples de pano, avental claro sobre quimono escuro e colher de madeira junto a ervas secas penduradas. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-ORG-21",
+    "nome": "Eita Kawakami",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Jovem alto de pele clara, cabelos pretos rasos bem cortados, quimono azul escuro amarrado simples e vassoura de bambu apoiada no ombro diante de jardim com névoa. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-ORG-22",
+    "nome": "Nanae Suzuki",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Mulher elegante de pele clara, cabelos escuros presos com lenço branco fino, quimono preto impecável com bordado discreto de pétala clara diante de pátio murado calmo. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-ORG-23",
+    "nome": "Ramiro Duna",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Homem forte de pele morena clara, cabelos pretos despenteados pelo vento, faixa escura no pulso e resto pequeno de osso branco na têmpora, vestindo túnica alva gasta sobre areia clara. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-ORG-24",
+    "nome": "Sonia Areia",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Mulher ágil de pele bronzeada, olhos claros severos, cabelos curtos escuros parcialmente cobertos por lenço branco, túnica leve rasgada na barra e cantil de couro diante de colunas claras. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-ORG-25",
+    "nome": "Bento Cinza",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Homem idoso firme de pele cinzenta pelo pó, barba branca rala, casaco escuro grosso com pequeno sino de ferro no cinto e caderno gasto aberto junto a laje negra. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-ORG-26",
+    "nome": "Daisuke Ota",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Homem largo de pele queimada, cabeça raspada brilhando de suor, faixa branca na testa e quimono sem mangas preto diante de pavilhão vermelho escuro e rocha vulcânica. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-ORG-27",
+    "nome": "Rina Kuroda",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Mulher alta de pele clara, cabelos pretos compridos em trança alta, manto claro largo com símbolos geométricos escuros e cesto de raízes junto a vapor leve de lagoa. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-ORG-28",
+    "nome": "Tatsuo Miura",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Homem maduro de pele oliva, cicatriz fina sobre o nariz, cabelos grisalhos presos atrás e capa escura sobre uniforme preto, segurando corrente grossa perto de pedra cinza. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-ORG-29",
+    "nome": "Lina Matsu",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Mulher jovem de pele clara, cabelos castanhos em rabo baixo, capa branca fechada e caderno fino junto ao peito, parada sob arco claro de pedra batido pela neve. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-ORG-30",
+    "nome": "Osamu Kinoshita",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/dojos-lamina-espiritual.md",
+    "aparencia": "Homem forte de meia-idade de pele bronzeada, cabelo preto curto com entradas, camisa azul simples arregaçada e avental escuro de lona apoiado em carrinho de madeira no cais. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
+    "arquivo": null
+  }
+]

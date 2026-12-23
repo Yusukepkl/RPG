@@ -1,0 +1,98 @@
+[
+  {
+    "id": "GRI-BST-salamandra-de-fogo",
+    "nome": "Salamandra de Brasas",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/reinos-de-grimorios.md",
+    "aparencia": "Grande salamandra alaranjada de corpo robusto cercada por brasas baixas e fumaça rala sobre rocha escura quente, olhar calmo firme, com uma lança simples pequena apoiada no chão ao lado para mostrar escala. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
+    "arquivo": null
+  },
+  {
+    "id": "GRI-BST-ondina-das-aguas",
+    "nome": "Ondina das Nascentes",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/reinos-de-grimorios.md",
+    "aparencia": "Criatura fluida de água azul-clara translúcida com feições suaves e cabelos ondulando como espuma erguendo gotas brilhantes acima de piscina natural limpa, ao lado de uma caneca pequena pousada na pedra para escala. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
+    "arquivo": null
+  },
+  {
+    "id": "GRI-BST-silfide-do-vento",
+    "nome": "Sílfide da Brisa Alta",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/reinos-de-grimorios.md",
+    "aparencia": "Pequena figura esguia verde-clara de asas finas translúcidas planando acima de mesa simples de madeira com expressão curiosa, posicionada perto de um livro fechado comum para deixar clara sua pequena estatura. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
+    "arquivo": null
+  },
+  {
+    "id": "GRI-BST-gnomo-da-terra",
+    "nome": "Guardião Gnomo das Minas",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/reinos-de-grimorios.md",
+    "aparencia": "Criatura pequena e atarracada de pele terrosa firme com barba lisa e brilho âmbar suave no cinto em pé sobre trilho de galeria escura, junto a uma picareta pequena apoiada na rocha para escala. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
+    "arquivo": null
+  },
+  {
+    "id": "GRI-BST-javali-de-mana-alta",
+    "nome": "Javali de Mana Alta",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/reinos-de-grimorios.md",
+    "aparencia": "Javali escuro volumoso de pelo grosso eriçado com pequenas faíscas claras nas presas curtas parado em clareira de mata densa, diante de uma cerca baixa simples de madeira para mostrar porte robusto. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
+    "arquivo": null
+  },
+  {
+    "id": "GRI-BST-corvo-da-torre",
+    "nome": "Corvo de Mensagem das Torres",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/reinos-de-grimorios.md",
+    "aparencia": "Corvo preto de plumagem lisa e olhos vivos com fina fita azul amarrada na pata pousado sobre parapeito claro de pedra, ao lado de uma pena solta pequena para referência clara de tamanho. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
+    "arquivo": null
+  },
+  {
+    "id": "GRI-BST-lobo-da-floresta-escura",
+    "nome": "Lobo de Musgo das Bruxas",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/reinos-de-grimorios.md",
+    "aparencia": "Lobo alto e magro de pelagem escura com tufos claros esverdeados no dorso e olhos atentos parado entre raízes grossas sob neblina leve, perto de um cajado baixo apoiado no musgo para escala. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
+    "arquivo": null
+  },
+  {
+    "id": "GRI-BST-serpente-de-cristal-mana",
+    "nome": "Serpente de Cristal das Minas",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/reinos-de-grimorios.md",
+    "aparencia": "Serpente média azul-translúcida de escamas facetadas brilhando suavemente enrolada sobre rocha escura de caverna iluminada por clarão baixo, ao lado de um capacete pequeno de mineiro caído para referência de tamanho. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
+    "arquivo": null
+  },
+  {
+    "id": "GRI-BST-aguia-do-trevo",
+    "nome": "Águia Real das Torres",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/reinos-de-grimorios.md",
+    "aparencia": "Águia clara de asas largas e bico cinzento firme pousada em bloco de pedra no alto de muralha sob céu azul limpo, junto a um elmo metálico pequeno repousando próximo para indicar escala real. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
+    "arquivo": null
+  },
+  {
+    "id": "GRI-BST-urso-de-neve-espadas",
+    "nome": "Urso Branco das Fronteiras",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/reinos-de-grimorios.md",
+    "aparencia": "Urso branco imenso de ombros pesados e garras grossas caminhando devagar na neve funda entre pinheiros brancos sob céu cinza frio, com um trenó pequeno de madeira abandonado ao lado para escala. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
+    "arquivo": null
+  },
+  {
+    "id": "GRI-BST-gargula-de-torre",
+    "nome": "Gárgula de Pedra Ativa",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/reinos-de-grimorios.md",
+    "aparencia": "Estátua alada cinzenta de corpo robusto e pedra rachada agachada em arco antigo com pequeno cristal claro apagado no peito, ao lado de um escudo redondo pequeno encostado na parede para referência. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
+    "arquivo": null
+  },
+  {
+    "id": "GRI-BST-cao-sombrio-duplo",
+    "nome": "Cão Sombrio do Abismo",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/reinos-de-grimorios.md",
+    "aparencia": "Cão gigantesco negro de pelo áspero com duas cabeças distintas e olhar claro parado sobre pedra partida sob névoa roxa baixa, diante de uma tocha pequena fincada no chão frio para escala. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
+    "arquivo": null
+  }
+]

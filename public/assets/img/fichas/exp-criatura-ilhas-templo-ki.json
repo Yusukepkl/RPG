@@ -1,0 +1,98 @@
+[
+  {
+    "id": "TKI-BST-dinossauro-paozu",
+    "nome": "Dinossauro Verde de Paozu",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/ilhas-templo-ki.md",
+    "aparencia": "Grande réptil verde-escuro de cauda grossa caminhando perto de riacho claro em mata alta úmida, ao lado de barraca simples de lona armada na margem para indicar grande escala. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-BST-tigre-ladrao-estrada",
+    "nome": "Tigre de Bigodes das Estradas",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/ilhas-templo-ki.md",
+    "aparencia": "Tigre grande listrado de bigodes longos parado atento em estrada seca de terra entre moitas baixas, junto a caixa de feira caída próxima para dar referência de porte. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-BST-peixe-gigante-kame",
+    "nome": "Peixe Gigante de Praia",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/ilhas-templo-ki.md",
+    "aparencia": "Peixe azulado imenso de nadadeiras largas saltando alto acima da espuma clara perto de pequeno barco pesqueiro de madeira flutuando na maré para mostrar escala real. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-BST-tubarao-de-torneio",
+    "nome": "Tubarão de Anel Fechado",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/ilhas-templo-ki.md",
+    "aparencia": "Tubarão grande cinzento-escuro de barbatana afiada deslizando próximo à superfície clara espumante junto a pedra lisa e boia simples de madeira boiando perto para indicar comprimento real. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-BST-saibaiman-verde",
+    "nome": "Saibaiman das Crateras",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/ilhas-templo-ki.md",
+    "aparencia": "Criatura pequena verde enrugada com garras curtas em postura agachada entre fendas secas de rocha cinzenta, ao lado de capacete antigo caído na poeira para referência de tamanho. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-BST-dragao-shenlong-lenda",
+    "nome": "Dragão Esmeralda das Lendas",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/ilhas-templo-ki.md",
+    "aparencia": "Imenso dragão esmeralda longo de bigodes finos erguendo-se entre nuvens cinzentas pesadas e raios claros acima de pequena ilha verde lá embaixo mostrando proporção colossal. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-BST-macaco-gigante-lua",
+    "nome": "Macaco Gigante da Lua",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/ilhas-templo-ki.md",
+    "aparencia": "Macaco gigantesco castanho escuro erguido entre rochas avermelhadas sob lua cheia brilhante e poeira baixa, diante de fileira de árvores pequenas na encosta para dar noção real de altura. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-BST-tartaruga-marinha-sabia",
+    "nome": "Tartaruga Marinha Sábia",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/ilhas-templo-ki.md",
+    "aparencia": "Tartaruga marinha grande de casco marrom liso descansando serena em areia dourada clara junto a mar calmo azulado, ao lado de chapéu de palha simples para escala. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-BST-condor-da-torre",
+    "nome": "Condor Branco da Torre",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/ilhas-templo-ki.md",
+    "aparencia": "Condor branco grande de bico claro planando calmo próximo a coluna antiga de pedra clara acima das nuvens, junto a pequena cesta de pano apoiada perto para escala. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-BST-sapo-de-capsula",
+    "nome": "Sapo Saltador de Jardim",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/ilhas-templo-ki.md",
+    "aparencia": "Sapo verde pequeno redondo sentado contente sobre folha úmida de jardim claro após chuva rápida, ao lado de caneca simples pousada na pedra próxima para escala. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-BST-javali-de-chifres-ouro",
+    "nome": "Javali de Chifres Dourados",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/ilhas-templo-ki.md",
+    "aparencia": "Javali forte de pelo escuro e chifres curtos amarelados parado na relva alta de morro verde ensolarado, diante de balde simples de madeira para mostrar porte robusto. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-BST-serpente-estrada-nuvem",
+    "nome": "Serpente da Nuvem Calada",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/ilhas-templo-ki.md",
+    "aparencia": "Serpente longa azulada clara passando silenciosa entre nuvens cinzentas baixas carregadas de bruma, próxima a pequena boia aérea de sinalização para indicar comprimento real. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
+    "arquivo": null
+  }
+]

@@ -1,0 +1,386 @@
+[
+  {
+    "id": "DET-CAN-barbara-gordon",
+    "nome": "Barbara Gordon",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Mulher jovem de pele clara e olhar atento, cabelos ruivos compridos presos atrás, óculos finos, jaqueta azul-escura prática sobre blusa cinza com cinto de estojos e caderno sob o braço. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-CAN-tim-drake",
+    "nome": "Tim Drake",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Rapaz esguio de pele clara e expressão concentrada, cabelos pretos curtos caídos na testa, capa curta preta sobre túnica vermelha e escura com cinto tático e bastão retrátil na cintura. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-CAN-jason-todd",
+    "nome": "Jason Todd",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Jovem largo e atlético de pele clara, cabelos pretos curtos com mecha branca frontal, jaqueta marrom desgastada sobre roupa preta tática e capacete vinho fosco apoiado no braço. Plano de meio-corpo limpo, foco claro nos detalhes da vestimenta, olhar atento para frente e ambiente discreto ao fundo.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-CAN-damian-wayne",
+    "nome": "Damian Wayne",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Menino jovem de pele clara morena e postura ereta, cabelos pretos curtos bem aparados, túnica cinza e preta de treino com capa curta escura e botas leves sob luz suave. Enquadramento frontal em meio-corpo, iluminação natural do horário local valorizando tecidos gastos, mãos e expressão calma.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-CAN-ra-s-al-ghul",
+    "nome": "Ra's al Ghul",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Homem maduro alto de pele clara olivácea, cabelos escuros grisalhos nas têmporas penteados para trás, barba curta aparada fina e capa longa verde escura sobre traje preto elegante. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-CAN-talia-al-ghul",
+    "nome": "Talia al Ghul",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Mulher alta de pele olivácea e olhar decidido, cabelos castanho-escuros longos lisos, casaco longo escuro de gola alta com cinto firme e espada curta presa junto ao quadril. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-CAN-duas-caras-harvey",
+    "nome": "Duas-Caras (Harvey Dent)",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Homem alto de pele clara com metade esquerda do rosto marcada por cicatriz antiga escura, cabelos curtos repartidos, terno dividido metade cinza claro metade preto riscado segurando moeda prateada. Plano de meio-corpo limpo, foco claro nos detalhes da vestimenta, olhar atento para frente e ambiente discreto ao fundo.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-CAN-charada-edward",
+    "nome": "Charada (Edward Nygma)",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Homem magro de pele clara e sorriso confiante, cabelos ruivo-castanhos curtos bem arrumados, terno verde escuro ajustado com gravata roxa simples, chapéu-coco verde e bengala dourada fosca. Enquadramento frontal em meio-corpo, iluminação natural do horário local valorizando tecidos gastos, mãos e expressão calma.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-CAN-espantalho-jonathan",
+    "nome": "Espantalho (Jonathan Crane)",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Homem muito magro e curvado de pele pálida, chapéu largo gasto de abas moles, máscara simples de pano cru amarrada com barbante sobre sobretudo escuro rasgado e cinto de frascos. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-CAN-bane",
+    "nome": "Bane",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Homem colossal e extremamente musculoso usando máscara fechada preta e branca de luta, colete tático cinza escuro sem braços cobertos, botas pesadas e tubo fino verde lateral discreto. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-CAN-hera-venenosa-pamela",
+    "nome": "Hera Venenosa (Pamela Isley)",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Mulher alta de pele clara esverdeada sutil, cabelos ruivos compridos ondulados soltos, vestido longo simples composto por folhas escuras sobrepostas e pequenas vinhas nos pulsos em estufa clara. Plano de meio-corpo limpo, foco claro nos detalhes da vestimenta, olhar atento para frente e ambiente discreto ao fundo.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-CAN-senhor-frio-victor",
+    "nome": "Senhor Frio (Victor Fries)",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Homem alto e pálido dentro de traje cinza robusto blindado com capacete transparente redondo em cúpula, óculos vermelhos pequenos escuros e reservatório metálico azulado nas costas. Enquadramento frontal em meio-corpo, iluminação natural do horário local valorizando tecidos gastos, mãos e expressão calma.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-CAN-zatanna-zatara",
+    "nome": "Zatanna Zatara",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Mulher elegante de pele clara e postura segura, cabelos pretos longos soltos, cartola preta clássica, casaco escuro curto de lapela limpa sobre camisa branca e luvas brancas finas. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-CAN-etrigan-jasao",
+    "nome": "Etrigan (Jasão Blood)",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Homem maduro austero de pele clara, cabelos escuros curtos com mechas prateadas laterais, manto medieval vermelho escuro gasto sobre camisa simples preta segurando pequeno rolo selado. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-CAN-questao-vic-sage",
+    "nome": "Questão (Vic Sage)",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Homem esguio usando sobretudo azul-escuro comprido, gravata simples escura, chapéu fedora claro e máscara lisa bege cobrindo totalmente as feições do rosto sob luz de beco. Plano de meio-corpo limpo, foco claro nos detalhes da vestimenta, olhar atento para frente e ambiente discreto ao fundo.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-CAN-canario-negro-dinah",
+    "nome": "Canário Negro (Dinah Lance)",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Mulher atlética de pele clara, cabelos loiros compridos ondulados, jaqueta preta curta de couro sobre blusa escura ajustada, cinto simples e botas altas práticas de combate. Enquadramento frontal em meio-corpo, iluminação natural do horário local valorizando tecidos gastos, mãos e expressão calma.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-CAN-cacadora-helena",
+    "nome": "Caçadora (Helena Bertinelli)",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Mulher forte de pele clara bronzeada, cabelos pretos longos presos em rabo alto, capa roxa escura sobre traje preto reforçado com faixa branca na cintura e pequena besta leve. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-CAN-mulher-gaviao-shayera",
+    "nome": "Mulher-Gavião (Shayera)",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Mulher atlética de pele bronzeada, cabelos ruivos médios soltos, grandes asas marrons emplumadas dobradas atrás, capacete dourado aberto em ponta leve e maça metálica apoiada firme no ombro. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ORG-01",
+    "nome": "Arnaldo Escrivão",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Idoso magro de pele clara com óculos de aro fino, casaco cinza escuro gasto sobre colete marrom e grande pasta de couro presa firme sob o braço. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ORG-02",
+    "nome": "Sônia Arquivista",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Mulher jovem pele parda clara, cabelos pretos presos em coque baixo simples, suéter azul-marinho sob avental claro de bolso fundo e lupa pequena na mão. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ORG-03",
+    "nome": "Orestes Inspetor",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Homem de meia-idade pele clara, bigode grisalho grosso, chapéu de feltro molhado cinza, gabardina longa amarrotada e distintivo pequeno preso na lapela. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ORG-04",
+    "nome": "Claudete Perita",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Mulher alta pele negra retinta, cabelos crespos curtos, jaleco claro limpo sobre blusa preta fechada e pequena maleta escura de vidro apoiada na cintura. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ORG-05",
+    "nome": "Humberto Guarda",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Rapaz forte pele clara bronzeada, cabelos castanhos curtos, capa cinza impermeável sobre uniforme azul-escuro gasto e apito metálico no cordão. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ORG-06",
+    "nome": "Ieda Repórter",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Jovem pele morena clara, cabelos curtos ondulados, boina escura simples, casaco bege de chuva e pequeno caderno aberto encostado no peito. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ORG-07",
+    "nome": "Teodoro Mordomo",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Homem idoso ereto pele clara, cabelos brancos bem penteados, terno preto clássico limpo com luvas brancas discretas diante de bandeja pequena prateada. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ORG-08",
+    "nome": "Gisela Enfermeira",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Mulher serena pele parda, cabelos pretos em trança baixa, avental branco simples sobre blusa verde-escura com bolsa de ataduras pendurada no ombro. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ORG-09",
+    "nome": "Rômulo Vigia",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Homem robusto pele clara marcada pelo frio, barba curta castanha, uniforme cinza escuro acolchoado, máscara de carvão no pescoço e chaveiro pesado na cintura. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ORG-10",
+    "nome": "Márcia Médica",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Mulher madura pele clara, óculos redondos leves, cabelos loiros grisalhos presos atrás e jaleco longo sobre camisa azul simples segurando prancheta. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ORG-11",
+    "nome": "Júlio Estivador",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Homem largo pele morena queimada de sol, gorro cinza gasto, camisa xadrez escura aberta sobre regata branca e corda grossa no ombro. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ORG-12",
+    "nome": "Berenice Contadora",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Mulher elegante pele clara, cabelos pretos presos em coque rígido, terno vinho escuro com camisa clara fechada e óculos finos dourados. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ORG-13",
+    "nome": "Osvaldo Capanga",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Homem alto e largo pele branca, nariz quebrado antigo, sobretudo preto comprido sobre terno riscado cinza e chapéu de aba curta. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ORG-14",
+    "nome": "Clarissa Livreiro",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Mulher madura pele clara sardenta, cabelos ruivos presos com lápis, xale escuro de lã sobre vestido simples marrom segurando livro velho amarrado. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ORG-15",
+    "nome": "Ezequiel Sacristão",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Idoso alto pele negra escura, barba curta branca, batina simples cinza-escura gasta e pequeno castiçal apagado nas mãos firmes. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ORG-16",
+    "nome": "Dirce Herbalista",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Mulher baixa pele parda clara, cabelos castanhos grisalhos sob lenço escuro, avental verde oliva com bolsos cheios de saquinhos e vidrinhos simples. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ORG-17",
+    "nome": "Norberto Faroleiro",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Homem maduro pele clara corada pelo vento, gorro azul-marinho gasto, casaco grosso impermeável amarelo-escuro e lanterna metálica firme na mão. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ORG-18",
+    "nome": "Flávio Acrobata",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Rapaz ágil pele morena, cabelos pretos curtos bagunçados, jaqueta azul-escura justa sobre blusa cinza e bobina pequena de cabo na cintura. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ORG-19",
+    "nome": "Lourdes Carpinteira",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Mulher forte pele parda escura, bandana verde escura na testa, avental de couro sobre camisa bege e arco inacabado apoiado no ombro. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ORG-20",
+    "nome": "Sérgio Arqueiro",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Homem atlético pele clara bronzeada, cabelos castanhos curtos, capuz verde musgo sobre túnica leve de lona e aljava simples nas costas. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ORG-21",
+    "nome": "Elisa Pescadora",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Jovem pele negra clara, tranças curtas presas com fita simples, camisa larga clara arregaçada e bota baixa de borracha junto ao trapiche. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ORG-22",
+    "nome": "Caetano Barqueiro",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Homem magro pele clara, chapéu de palha escuro molhado, capa preta gasta sobre camisa listrada e vara comprida de conduzir balsa. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ORG-23",
+    "nome": "Adelaide Jornalista",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Mulher alta pele clara, cabelos castanhos lisos médios, blazer cinza elegante sobre blusa branca e bloco de notas aberto seguro na mão. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ORG-24",
+    "nome": "Evaristo Engenheiro",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Homem de meia-idade pele parda, bigode aparado, capacete simples claro preso no cinto, camisa azul clara e rolo de papel cinza sob o braço. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ORG-25",
+    "nome": "Fátima Sentinela",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Mulher firme pele negra escura, cabelos curtos crespos, uniforme azul-claro alinhado com cinturão escuro e binóculo compacto pendurado no peito. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ORG-26",
+    "nome": "Vítor Espião",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Homem esguio pele parda clara, cabelos pretos penteados para trás, terno cinza escuro impecável e pequena máscara branca lisa presa no bolso. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ORG-27",
+    "nome": "Nádia Discípula",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Jovem atlética pele morena, cabelos pretos presos em coque alto, roupa escura ajustada com faixa cinza na cintura e espada curta limpa. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ORG-28",
+    "nome": "Bento Monge",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Homem maduro pele clara curtida pelo frio, cabeça raspada, túnica escura grossa de montanha e pano claro enrolado junto ao ombro. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ORG-29",
+    "nome": "Luísa Mensageira",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Jovem pele clara sardenta, cabelos castanhos curtos, capa vermelha escura curta sobre roupa preta e bolsa de couro cruzada no peito. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "DET-ORG-30",
+    "nome": "Antônio Ferreiro",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Homem robusto pele morena, barba espessa cinza, avental escuro queimado sobre camisa cinza grossa e martelo liso curto apoiado no quadril. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  }
+]

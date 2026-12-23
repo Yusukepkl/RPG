@@ -70,3 +70,83 @@
 [mestre] **Escolha A 4:** {1} remenda as capas do bando e devolve ao capitão um botão que ele nem sabia ter perdido.
 [mestre] **Escolha B 4:** Todos ficam misteriosos por dez minutos. O cozinheiro não quer tirar.
 <!-- dados: {"_col":"CULTURE_EVENTS","_ord":95,"id":"EVC-096","culture":11,"scope":"festa","title":"Feira das Capas Secas","regions":["West Blue"],"figures":["PESSOA-NORMA-SEIXAS"],"t":{"sinal":"§Sinal","a":["Carregar a caixa até a loja","Lona molhada pesa o dobro","dia","§Escolha A 4",1],"b":["Experimentar capas","Bota pingando fica na porta","","§Escolha B 4",1,["alegria"]]}} -->
+
+## DET-EV-01 — Pista no Café Frio
+`cultura: Portos de Detetives (DC / Vertigo) · região: West Blue · tipo: encontro · figuras: DET-CAN-questao-vic-sage · coleção: DETETIVES_EVENTOS`
+[mestre] **Sinal:** Sentado no canto quieto de {ilha}, {1} dobra um jornal velho anotando nomes de armazéns suspeitos.
+[mestre] **Escolha A 1:** Trocar detalhes observados no cais por uma pista limpa
+[mestre] **Escolha A 4:** As anotações batem com exatidão evitando uma emboscada.
+[mestre] **Escolha B 1:** Perguntar por que ninguém fala da doca fechada
+[mestre] **Escolha B 4:** A resposta seca revela onde os vigias trocam turno.
+[mestre] **Escolha C 1:** Rir dizendo que paranoia não paga frete
+[mestre] **Escolha C 4:** O chapéu abaixa devagar encerrando o assunto.
+
+## DET-EV-02 — Enigma na Caixa Verde
+`cultura: Portos de Detetives (DC / Vertigo) · região: West Blue · tipo: encontro · figuras: DET-CAN-charada-edward · coleção: DETETIVES_EVENTOS`
+[mestre] **Sinal:** Um envelope dobrado espera sobre barril seco em {ilha} enquanto {1} observa de longe sorrindo satisfeito.
+[mestre] **Escolha A 1:** Ler com calma resolvendo o trocadilho antes de abrir
+[mestre] **Escolha A 4:** A paciência acha o caminho certo sem cair em trapaça.
+[mestre] **Escolha B 1:** Devolver a carta fechada sem entrar no jogo
+[mestre] **Escolha B 4:** O sorriso azeda um pouco por perder plateia.
+[mestre] **Escolha C 1:** Chutar a caixa para mostrar pressa
+[mestre] **Escolha C 4:** Um estalo de pó verde suja as botas e atrasa o passo.
+
+## DET-EV-03 — Sombra sobre o Telhado
+`cultura: Portos de Detetives (DC / Vertigo) · região: Grand Line · tipo: encontro · figuras: DET-CAN-cacadora-helena · coleção: DETETIVES_EVENTOS`
+[mestre] **Sinal:** Corda fina vibra no beiral molhado de {ilha} enquanto {1} examina o movimento do beco abaixo.
+[mestre] **Escolha A 1:** Avisar de duas sombras chegando pelo flanco esquerdo
+[mestre] **Escolha A 4:** O aviso rápido rende aceno franco de gratidão.
+[mestre] **Escolha B 1:** Perguntar se há caminho livre fora dos cartéis
+[mestre] **Escolha B 4:** Uma indicação breve encurta a saída até o mar.
+[mestre] **Escolha C 1:** Ameaçar denunciar a ronda ao guarda da esquina
+[mestre] **Escolha C 4:** A figura some no telhado sem dizer uma palavra.
+
+## DET-EV-04 — Maça Dourada na Neblina
+`cultura: Portos de Detetives (DC / Vertigo) · região: West Blue · tipo: encontro · figuras: DET-CAN-mulher-gaviao-shayera · coleção: DETETIVES_EVENTOS`
+[mestre] **Sinal:** Asas largas fecham com som leve no parapeito de {ilha} onde {1} limpa lama da própria maça.
+[mestre] **Escolha A 1:** Perguntar pelos ventos altos acima das Ilhas do Céu
+[mestre] **Escolha A 4:** A veterana troca conselhos úteis sobre correntes cruzadas.
+[mestre] **Escolha B 1:** Oferecer água limpa e pano seco para o equipamento
+[mestre] **Escolha B 4:** O gesto honesto conquista respeito imediato.
+[mestre] **Escolha C 1:** Pedir para segurar a arma sem pedir permissão
+[mestre] **Escolha C 4:** Um olhar firme basta para afastar a mão curiosa.
+
+## DET-EV-05 — Apagão no Pavilhão
+`cultura: Portos de Detetives (DC / Vertigo) · região: West Blue · tipo: zona_perigosa · figuras: DET-ORG-09 · coleção: DETETIVES_EVENTOS`
+[mestre] **Sinal:** Todas as luzes do corredor apagam de uma vez em {ilha}; {1} testa filtro de carvão rápido.
+[mestre] **Escolha A 1:** Seguir junto à parede guiando pelo som de gota
+[mestre] **Escolha A 4:** Ninguém se separa nem respira vapor ruim.
+[mestre] **Escolha B 1:** Abrir escotilha alta buscando ar fresco imediato
+[mestre] **Escolha B 4:** A brisa limpa a névoa salvando o fôlego do grupo.
+[mestre] **Escolha C 1:** Correr cego tentando empurrar porta pesada
+[mestre] **Escolha C 4:** O choque no escuro machuca o ombro sem abrir nada.
+
+## DET-EV-06 — Sino Sem Badalo
+`cultura: Portos de Detetives (DC / Vertigo) · região: West Blue · tipo: zona_perigosa · figuras: DET-ORG-15 · coleção: DETETIVES_EVENTOS`
+[mestre] **Sinal:** Um eco grave vibra nos pilares altos de {ilha} enquanto {1} aponta riscos de pena branca.
+[mestre] **Escolha A 1:** Apagar lanterna e checar cada canto devagar
+[mestre] **Escolha A 4:** A emboscada é descoberta antes do primeiro salto.
+[mestre] **Escolha B 1:** Deixar marca de giz na entrada para orientar saída
+[mestre] **Escolha B 4:** O caminho de volta permanece seguro na penumbra.
+[mestre] **Escolha C 1:** Puxar cortina antiga sem olhar atrás dela
+[mestre] **Escolha C 4:** Gárgula solta derruba poeira obrigando recuo curto.
+
+## DET-EV-07 — Vapor Verde na Gruta
+`cultura: Portos de Detetives (DC / Vertigo) · região: Novo Mundo · tipo: zona_perigosa · figuras: DET-ORG-28 · coleção: DETETIVES_EVENTOS`
+[mestre] **Sinal:** Bolhas espessas estouram no poço fundo de {ilha} enquanto {1} segura pano molhado contra o rosto.
+[mestre] **Escolha A 1:** Dar a volta pelo degrau alto longe do vapor
+[mestre] **Escolha A 4:** A cabeça permanece fria fora da névoa amarga.
+[mestre] **Escolha B 1:** Coletar amostra pequena sem encostar na água
+[mestre] **Escolha B 4:** O frasco fecha limpo evitando qualquer tontura.
+[mestre] **Escolha C 1:** Inclinar o rosto perto demais da superfície
+[mestre] **Escolha C 4:** O vapor queima os olhos forçando recuo imediato.
+
+## DET-EV-08 — Estufa Trancada na Chuva
+`cultura: Portos de Detetives (DC / Vertigo) · região: West Blue · tipo: encontro · figuras: DET-CAN-hera-venenosa-pamela · coleção: DETETIVES_EVENTOS`
+[mestre] **Sinal:** Cheiro verde forte escapa por frestas de vidro em {ilha} enquanto {1} poda folhas com calma fria.
+[mestre] **Escolha A 1:** Ficar na porta avisando em voz mansa sobre a visita
+[mestre] **Escolha A 4:** O respeito às plantas garante passagem livre seca.
+[mestre] **Escolha B 1:** Oferecer terra boa trazida de ilha tropical
+[mestre] **Escolha B 4:** A troca rende sementes úteis contra febre leve.
+[mestre] **Escolha C 1:** Quebrar um ramo distraído na entrada
+[mestre] **Escolha C 4:** Cipós fecham rápido mandando o bando sair na chuva.

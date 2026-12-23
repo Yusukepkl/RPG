@@ -75,3 +75,83 @@
 [mestre] **Escolha A 4:** Descem trinta cestos e {1}, que torceu o pé de tanto rir. Pagam em bolo.
 [mestre] **Escolha B 4:** O cozinheiro joga uma casca na água, e uma senhora de noventa anos lhe dá uma bronca que ele merece.
 <!-- dados: {"_col":"CULTURE_EVENTS","_ord":73,"id":"EVC-074","culture":0,"scope":"festa","title":"Colheita da Laranja Salgada","regions":["East Blue"],"figures":["PESSOA-NESTOR-MOTTA"],"t":{"sinal":"§Sinal","a":["Descer os cestos no ombro","O morro é comprido","dia","§Escolha A 4",1],"b":["Dançar a colheita","Casca vai no cesto, nunca no mar","","§Escolha B 4",1,["alegria"]]}} -->
+
+## COR-EV-01 — Duelo de Pão e Sal na Taverna
+`cultura: Corsários (One Piece) · região: East Blue · tipo: encontro · figuras: COR-ORG-02 · coleção: CORSARIOS_EVENTOS`
+[mestre] **Sinal:** No salão cheio de {ilha}, {1} bate a caneca exigindo revanche na queda de braço antes da maré descer.
+[mestre] **Escolha A 1:** Aceitar o desafio em silêncio e bancar a aposta da casa
+[mestre] **Escolha A 4:** A mesa range até o fim e termina em gargalhada franca, rendendo respeito imediato no balcão.
+[mestre] **Escolha B 1:** Trocar a briga por um prato compartilhado de peixe na brasa
+[mestre] **Escolha B 4:** A fome acalma o orgulho dos dois lados e garante boas dicas de canal para a manhã.
+[mestre] **Escolha C 1:** Cobrar aposta paralela dos curiosos da porta
+[mestre] **Escolha C 4:** As moedas chegam depressa, mas o taverneiro torce o nariz e anota a dívida do convés.
+
+## COR-EV-02 — Carga de Laranjas Derrubada no Cais
+`cultura: Corsários (One Piece) · região: East Blue · tipo: encontro · figuras: COR-ORG-03 · coleção: CORSARIOS_EVENTOS`
+[mestre] **Sinal:** Um eixo cede na ladeira de {ilha} e frutas rolam pela pedra enquanto {1} tenta segurar as caixas sozinho.
+[mestre] **Escolha A 1:** Ajudar a recolher cada cesto antes da maré encher
+[mestre] **Escolha A 4:** Os braços doem pela ladeira, mas a colheita salva rende caixas frescas no porão.
+[mestre] **Escolha B 1:** Emprestar tábuas velhas para firmar o carrinho quebrado
+[mestre] **Escolha B 4:** O conserto feio aguenta o tranco e deixa um amigo grato esperando na próxima escala.
+[mestre] **Escolha C 1:** Cobrar caro para emprestar a prancha do navio
+[mestre] **Escolha C 4:** A bolsa enche na hora, embora a vizinhança comente a falta de jeito o resto do dia.
+
+## COR-EV-03 — Patrulha de Capa Branca na Neblina
+`cultura: Corsários (One Piece) · região: Grand Line · tipo: encontro · figuras: COR-CAN-koby · coleção: CORSARIOS_EVENTOS`
+[mestre] **Sinal:** Um farol aponta direito para o trapiche de {ilha} e {1} desce a prancha conferindo cada bandeira com rigor.
+[mestre] **Escolha A 1:** Abrir o porão com calma e mostrar a carga declarada
+[mestre] **Escolha A 4:** A revista atrasa a saída, mas termina com aviso gentil sobre tempestades adiante.
+[mestre] **Escolha B 1:** Desviar conversa oferecendo ajuda com um cabo partido da escuna
+[mestre] **Escolha B 4:** O gesto sincero tira o peso da abordagem e deixa passagem limpa pela manhã.
+[mestre] **Escolha C 1:** Escapar pelo canal lateral sem apagar a lamparina
+[mestre] **Escolha C 4:** O barco sai inteiro da bruma, mas o nome do casco entra no caderno do porto.
+
+## COR-EV-04 — Chá Amargo no Bosque de Bolhas
+`cultura: Corsários (One Piece) · região: Grand Line · tipo: encontro · figuras: COR-CAN-silvers-rayleigh · coleção: CORSARIOS_EVENTOS`
+[mestre] **Sinal:** Debaixo das raízes úmidas de {ilha}, {1} gira uma caneca pequena enquanto observa os novatos passarem apressados.
+[mestre] **Escolha A 1:** Sentar para ouvir histórias velhas sem fazer perguntas invasivas
+[mestre] **Escolha A 4:** O silêncio confortável rende um conselho preciso sobre como firmar a vontade sob susto.
+[mestre] **Escolha B 1:** Oferecer reparo rápido na polia da pequena oficina
+[mestre] **Escolha B 4:** As mãos sujas de graxa fecham uma amizade calma que pode salvar uma viagem futura.
+[mestre] **Escolha C 1:** Tentar comprar informação sobre atalhos escondidos
+[mestre] **Escolha C 4:** A risada curta corta o negócio na hora, deixando apenas um aviso sobre não apressar o mar.
+
+## COR-EV-05 — Bruma Sem Som no Triângulo
+`cultura: Corsários (One Piece) · região: Grand Line · tipo: zona_perigosa · figuras: COR-ORG-15 · coleção: CORSARIOS_EVENTOS`
+[mestre] **Sinal:** Os sinos da proa calam de uma vez perto de {ilha}, e {1} aponta uma sombra parada onde deveria haver horizonte.
+[mestre] **Escolha A 1:** Manter as lamparinas acesas e conduzir a barca em fila calma
+[mestre] **Escolha A 4:** As mãos gelam no leme até o vento voltar, mas ninguém se perde na parede cinza.
+[mestre] **Escolha B 1:** Soltar um bote curto para puxar um náufrago silencioso
+[mestre] **Escolha B 4:** O sobrevivente sobe exausto e traz um caderno molhado com as correntes de saída.
+[mestre] **Escolha C 1:** Recolher destroços boiando antes de girar o leme
+[mestre] **Escolha C 4:** Pedaços de ferro entram no porão, porém a demora quase prende a quilha na calmaria.
+
+## COR-EV-06 — Alarme de Fuga na Fossa Submersa
+`cultura: Corsários (One Piece) · região: Grand Line · tipo: zona_perigosa · figuras: COR-ORG-19 · coleção: CORSARIOS_EVENTOS`
+[mestre] **Sinal:** O sino de ferro toca em alerta nas águas de {ilha}, enquanto {1} fecha os portões de corrente com o rosto tenso.
+[mestre] **Escolha A 1:** Ajudar a segurar as amarrações contra a corrente agitada
+[mestre] **Escolha A 4:** O esforço firme impede um bote fugitivo de virar sobre as pedras, rendendo passagem livre.
+[mestre] **Escolha B 1:** Oferecer silêncio discreto para o barco pequeno escapar na espuma
+[mestre] **Escolha B 4:** Ninguém sabe quem soltou o nó, e um rosto desconhecido promete pagar o favor adiante.
+[mestre] **Escolha C 1:** Aproveitar o caos para abastecer remédios e madeira sem fila
+[mestre] **Escolha C 4:** O navio zarpa mais leve e bem suprido, embora sob olhares atentos da guarnição.
+
+## COR-EV-07 — Chuva de Raios sobre o Mastro
+`cultura: Corsários (One Piece) · região: Novo Mundo · tipo: zona_perigosa · figuras: COR-CAN-fujitora-issho · coleção: CORSARIOS_EVENTOS`
+[mestre] **Sinal:** O céu claro racha sobre o cais de {ilha}, e {1} ergue o chapéu de palha sentindo o ar vibrar antes do trovão.
+[mestre] **Escolha A 1:** Baixar as velas e amarrar correntes no mar para descarregar o clarão
+[mestre] **Escolha A 4:** A madeira aguenta o tranco com cheiro de fumaça, e todos chegam secos ao abrigo.
+[mestre] **Escolha B 1:** Apoiar os moradores que levam idosos para a gruta de pedra
+[mestre] **Escolha B 4:** A ajuda calma no aperto aproxima até estranhos desconfiados que dividem caldo quente.
+[mestre] **Escolha C 1:** Sair no meio do temporal para chegar antes de um mercante rival
+[mestre] **Escolha C 4:** A ousadia poupa dias de viagem, mas deixa o velame chamuscado e a tripulação tensa.
+
+## COR-EV-08 — Encontro Sob as Cerejeiras de Kuri
+`cultura: Corsários (One Piece) · região: Novo Mundo · tipo: encontro · figuras: COR-CAN-yamato · coleção: CORSARIOS_EVENTOS`
+[mestre] **Sinal:** Pétalas caem devagar junto ao porto de {ilha}, onde {1} observa a cachoeira esperando notícias dos mares distantes.
+[mestre] **Escolha A 1:** Contar relatos sinceros das ilhas por onde o navio passou
+[mestre] **Escolha A 4:** O brilho curioso nos olhos acende uma longa conversa que anima o anoitecer inteiro.
+[mestre] **Escolha B 1:** Trocar uma garrafa de tempero do sul por lanternas pintadas
+[mestre] **Escolha B 4:** O comércio simples vira lembrança querida e enfeita a cabine contra noites cinzas.
+[mestre] **Escolha C 1:** Desafiar para uma prova curta de força no píer de pedra
+[mestre] **Escolha C 4:** O choque levanta espuma até o telhado, terminando em respeito mútuo e braços doloridos.

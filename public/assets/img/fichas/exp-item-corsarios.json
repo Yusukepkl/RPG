@@ -1,0 +1,146 @@
+[
+  {
+    "id": "espada-graduada-de-bainha-lacada",
+    "nome": "Espada Graduada de Bainha Lacada",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/corsarios.md",
+    "aparencia": "Espada curva com bainha negra polida, guarda circular em bronze simples e cordão de algodão cru gasto no cabo. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "bastao-de-madeira-macica-com-ponta-de-ferro",
+    "nome": "Bastão de Madeira Maciça com Ponta de Ferro",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/corsarios.md",
+    "aparencia": "Bastão longo de madeira clara marcada por uso diário, ponteiras de ferro escurecido e tiras finas de couro na pega. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "algemas-de-kairouseki-da-marinha",
+    "nome": "Algemas de Kairouseki da Marinha",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/corsarios.md",
+    "aparencia": "Par grosso de algemas cinzentas foscas com rebites quadrados, corrente curta reforçada e fecho pesado sem enfeite. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "concha-dial-de-vento-guardado",
+    "nome": "Concha Dial de Vento Guardado",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/corsarios.md",
+    "aparencia": "Concha branca em espiral perfeita, lisa na base e amarrada por tiras estreitas de couro claro com pequeno tampão de madeira. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "concha-dial-de-impacto-curto",
+    "nome": "Concha Dial de Impacto Curto",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/corsarios.md",
+    "aparencia": "Concha compacta de tons creme e âmbar escuro, envolta em faixas de pano grosso para proteger os dedos no disparo. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "log-pose-de-uma-agulha",
+    "nome": "Log Pose de Uma Agulha",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/corsarios.md",
+    "aparencia": "Pulseira de couro escuro segurando uma esfera de vidro límpido onde uma agulha fina de cobre repousa dentro de líquido claro. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "log-pose-de-tres-agulhas",
+    "nome": "Log Pose de Três Agulhas",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/corsarios.md",
+    "aparencia": "Caixa estreita de latão fosco presa ao pulso por duas fivelas, exibindo três esferas alinhadas com agulhas finas e móveis. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "bussola-eterna-em-estojo-de-cobre",
+    "nome": "Bússola Eterna em Estojo de Cobre",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/corsarios.md",
+    "aparencia": "Esfera de vidro espesso dentro de estojo octogonal de cobre envelhecido com tampa de dobra e cordão grosso de cânhamo. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "resina-de-mangue-em-barril-selado",
+    "nome": "Resina de Mangue em Barril Selado",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/corsarios.md",
+    "aparencia": "Barril curto de madeira clara cintado em ferro com tampo encerado e escorrimento translúcido brilhando na junção das aduelas. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "den-den-mushi-portatil-de-pulso",
+    "nome": "Den Den Mushi Portátil de Pulso",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/corsarios.md",
+    "aparencia": "Pequena criatura de concha listrada azulada presa em bracelete de couro macio, com bocal de latão dobrado na lateral. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "selo-de-cera-e-carta-de-corso",
+    "nome": "Selo de Cera e Carta de Corso",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/corsarios.md",
+    "aparencia": "Pergaminho creme dobrado em três partes e lacrado por disco vermelho grosso de cera com relevo prensado de âncora simples. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "pomada-branca-dos-tambores",
+    "nome": "Pomada Branca dos Tambores",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/corsarios.md",
+    "aparencia": "Pote pequeno de cerâmica clara vedado com tampa de cortiça e pano azul, contendo pasta espessa esbranquiçada de brilho suave. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "pao-duro-de-navio-em-lata",
+    "nome": "Pão Duro de Navio em Lata",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/corsarios.md",
+    "aparencia": "Lata quadrada de folha-de-flandres sem rótulo, amassada nas quinas, mostrando biscoitos quadrados secos e pálidos em seu interior. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "sopa-engarrafada-de-algas-do-recife",
+    "nome": "Sopa Engarrafada de Algas do Recife",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/corsarios.md",
+    "aparencia": "Garrafa baixa de vidro verde grosso fechada com rolha encerada, cheia de líquido escuro com pequenos pedaços de alga. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "leme-reserva-de-carvalho-gigante",
+    "nome": "Leme Reserva de Carvalho Gigante",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/corsarios.md",
+    "aparencia": "Roda de leme maciça de madeira escura com aros de bronze escurecido, cavilhas grossas e punhos polidos pelo suor. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "ancora-curta-de-aco-negro",
+    "nome": "Âncora Curta de Aço Negro",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/corsarios.md",
+    "aparencia": "Âncora compacta e muito pesada de ferro quase preto, com patas largas e argola espessa coberta de cracas leves. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "luneta-de-latao-com-lente-de-sal",
+    "nome": "Luneta de Latão com Lente de Sal",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/corsarios.md",
+    "aparencia": "Luneta retrátil de três tubos de latão amarelado, envolvida em capa de couro marrom com cordão para pendurar no pescoço. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "bainha-do-sino-antigo-fragmento-dourado",
+    "nome": "Bainha do Sino Antigo (Fragmento Dourado)",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/corsarios.md",
+    "aparencia": "Lasca curva de ouro fosco cravejada por riscos geométricos antigos, amarrada a cordão grosso de cânhamo branco gasto. Objeto inteiro apoiado sobre bancada lisa de madeira escura desgastada pelo sal, com luz quente lateral destacando textura, desgaste real de uso e sombras suaves. Enquadramento limpo sem mãos, sem gente, sem letras e sem marca-d'água.",
+    "arquivo": null
+  }
+]

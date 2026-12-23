@@ -75,3 +75,237 @@
 **Falsificação:** Imitações são lanças comuns com pano rasgado pintado de escuro, sem marca de sal no aço.
 **Quem procura:** A guarnição da Cidadela da Fenda Rubra e Jandira Campos.
 **Descrição:** "Uma haste maciça de ferro escurecido com um pano cinza rasgado pelas pontas e cheio de crosta de sal antigo. Mesmo fincado na pedra fria, parece segurar o vento."
+
+## FER-ITM-01 — Espada Larga de Ferro Negro
+`tipo: arma · sistema: ferro_negro · rank: SS · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_ITENS`
+**Tipo:** arma
+**Sistema:** ferro_negro
+**Origem:** Cabana da Forja Velha
+**Quem usa:** Guerreiros excepcionais.
+**Feito por:** Mestre Godot
+**Efeito:** Bloco colossal de aço temperado capaz de quebrar escudos grossos e afastar horrores.
+**Custo e limite:** Pesada demais para braços comuns; atrasa o passo em terreno mole.
+**Falsificação:** Réplica de ferro oco soa fina e entorta na primeira pancada.
+**Aparência:** Espada imensa e larga de aço cinza-escuro áspero com cabo grosso enrolado em pano gasto.
+**Fonte:** berserk.fandom.com/wiki/Dragonslayer
+
+## FER-ITM-02 — Besta Curta de Repetição
+`tipo: arma · sistema: ferro_negro · rank: A · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_ITENS`
+**Tipo:** arma
+**Sistema:** ferro_negro
+**Origem:** Cabana da Forja Velha
+**Quem usa:** Batedores e caçadores.
+**Feito por:** Rickert
+**Efeito:** Dispara virotes rápidos em sequência curta durante emboscadas.
+**Custo e limite:** Exige manutenção contra sal e mola reserva.
+**Falsificação:** Madeira mole racha sob tensão do arco.
+**Aparência:** Besta compacta escura de madeira reforçada com caixa pequena de virotes metálicos.
+**Fonte:** berserk.fandom.com/wiki/Repeater_Crossbow
+
+## FER-ITM-03 — Saco de Sal Grosso de Rito
+`tipo: ferramenta · sistema: ferro_negro · rank: D · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_ITENS`
+**Tipo:** ferramenta
+**Sistema:** ferro_negro
+**Origem:** Porto de Vritannis
+**Quem usa:** Viajantes e sentinelas.
+**Feito por:** Monges costeiros
+**Efeito:** Usado para traçar círculos simples ao redor de acampamentos em mares ruins.
+**Custo e limite:** Chuva pesada desmancha a marca rápido.
+**Falsificação:** Areia branca comum não dissolve em água fria.
+**Aparência:** Pequeno saco de pano cru fechado com cordão contendo cristais grossos claros.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ITM-04 — Capa de Lã Cinzenta Impermeável
+`tipo: comum · sistema: ferro_negro · rank: D · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_ITENS`
+**Tipo:** comum
+**Sistema:** ferro_negro
+**Origem:** Cidadela de Windham
+**Quem usa:** Soldados e mercenários.
+**Feito por:** Alfaiates locais
+**Efeito:** Segura chuva fria e vento cortante em rondas noturnas na muralha.
+**Custo e limite:** Pesada quando encharcada por horas.
+**Falsificação:** Pano ralo desfia fácil na primeira tempestade.
+**Aparência:** Manto amplo cinza-escuro com capuz largo e fecho simples de ferro fosco.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ITM-05 — Lâminas Curvas Gêmeas
+`tipo: arma · sistema: ferro_negro · rank: A · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_ITENS`
+**Tipo:** arma
+**Sistema:** ferro_negro
+**Origem:** Cais dos Apóstolos (Fronteira)
+**Quem usa:** Guerreiros Kushan.
+**Feito por:** Ferreiros Kushan
+**Efeito:** Armas ágeis equilibradas para aparar e contra-atacar em becos estreitos.
+**Custo e limite:** Curto alcance contra lanças compridas.
+**Falsificação:** Liga barata lasca no primeiro encontro com aço denso.
+**Aparência:** Par de lâminas curvas estreitas de aço fosco com cabos enrolados em tecido escuro.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ITM-06 — Lanterna de Óleo Grosso de Cerco
+`tipo: ferramenta · sistema: ferro_negro · rank: C · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_ITENS`
+**Tipo:** ferramenta
+**Sistema:** ferro_negro
+**Origem:** Castelo Doldrey da Ponte
+**Quem usa:** Sentinelas de ponte.
+**Feito por:** Ferreiros locais
+**Efeito:** Resiste ao vento forte da ponte iluminando guardas durante neblina.
+**Custo e limite:** Consome bastante óleo em turnos longos.
+**Falsificação:** Lata fina entorta fácil e apaga na primeira rajada.
+**Aparência:** Lanterna robusta de ferro escuro com vidro grosso limpo e alça rígida acima.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ITM-07 — Pote de Unguento de Ervas Claras
+`tipo: consumivel · sistema: ferro_negro · rank: B · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_ITENS`
+**Tipo:** consumivel
+**Sistema:** ferro_negro
+**Origem:** Ilha de Skellig (Clareira Clara)
+**Quem usa:** Viajantes e feridos.
+**Feito por:** Bruxas de Skellig
+**Efeito:** Acalma cortes cansados, febres leves e ferimentos de frio intenso.
+**Custo e limite:** Não cura danos graves internos nem substitui repouso.
+**Falsificação:** Pomada comum não traz aroma fresco de pinho e mel.
+**Aparência:** Pote pequeno de cerâmica clara tampado com pano atado contendo bálsamo suave.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ITM-08 — Pão Escuro de Viagem
+`tipo: consumivel · sistema: ferro_negro · rank: E · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_ITENS`
+**Tipo:** consumivel
+**Sistema:** ferro_negro
+**Origem:** Vila Enoch da Colina
+**Quem usa:** Camponeses e soldados.
+**Feito por:** Padeiras rurais
+**Efeito:** Mantém força em marchas frias sem estragar facilmente no alforje.
+**Custo e limite:** Muito duro; pede sopa quente ou água para acompanhar.
+**Falsificação:** Manchas verdes denunciam umidade velha.
+**Aparência:** Broa redonda escura e firme embrulhada parcialmente em pano limpo simples.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ITM-09 — Sopa Seca de Raízes e Cevada
+`tipo: consumivel · sistema: ferro_negro · rank: E · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_ITENS`
+**Tipo:** consumivel
+**Sistema:** ferro_negro
+**Origem:** Cidadela de Windham
+**Quem usa:** Tropas de campo.
+**Feito por:** Cozinhas militares
+**Efeito:** Rende caldo quente rápido em fogueiras pequenas durante vigílias.
+**Custo e limite:** Sem sal extra fica insossa em poucas semanas.
+**Falsificação:** Saco furado atrai umidade e perde cheiro.
+**Aparência:** Pacote simples de tecido amarrado mostrando grãos secos claros e cenoura seca.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ITM-10 — Cajado de Madeira da Floresta
+`tipo: ferramenta · sistema: ferro_negro · rank: A · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_ITENS`
+**Tipo:** ferramenta
+**Sistema:** ferro_negro
+**Origem:** Ilha de Skellig (Clareira Clara)
+**Quem usa:** Aprendizes de bruxaria.
+**Feito por:** Artesãs elfas
+**Efeito:** Ajuda aprendizes a manter foco em ritos naturais e equilibrar passos.
+**Custo e limite:** Não resiste como porrete contra aço pesado.
+**Falsificação:** Galho seco comum não segura entalhes limpos.
+**Aparência:** Cajado esguio de madeira clara polida com curva suave no topo e laço simples.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ITM-11 — Martelo Curto de Forja
+`tipo: ferramenta · sistema: ferro_negro · rank: C · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_ITENS`
+**Tipo:** ferramenta
+**Sistema:** ferro_negro
+**Origem:** Rocha da Mina do Velho Ferro
+**Quem usa:** Artesãos e marujos.
+**Feito por:** Ferreiros da serra
+**Efeito:** Conserta rebites, pregos de casco e fivelas de armadura em alto-mar.
+**Custo e limite:** Desequilibrado como arma de duelo rápido.
+**Falsificação:** Ferro mole marca na primeira batida forte.
+**Aparência:** Martelo pesado de cabeça quadrada escura e cabo curto gasto de madeira dura.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ITM-12 — Elmo Leve de Aba Larga
+`tipo: comum · sistema: ferro_negro · rank: C · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_ITENS`
+**Tipo:** comum
+**Sistema:** ferro_negro
+**Origem:** Fortaleza do Falcão de Gelo
+**Quem usa:** Infantaria e sentinelas.
+**Feito por:** Armeiros antigos
+**Efeito:** Protege cabeça contra chuva pesada, pedras soltas e cortes rasos.
+**Custo e limite:** Cobre parte da visão lateral em becos apertados.
+**Falsificação:** Chapa fina amassa só com aperto firme.
+**Aparência:** Elmo de aço fosco com aba frontal simples e tira de couro escuro no queixo.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ITM-13 — Pó de Fumaça Seca
+`tipo: consumivel · sistema: ferro_negro · rank: C · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_ITENS`
+**Tipo:** consumivel
+**Sistema:** ferro_negro
+**Origem:** Cais dos Apóstolos (Fronteira)
+**Quem usa:** Batedores discretos.
+**Feito por:** Oficinas Kushan
+**Efeito:** Cobre retiradas rápidas em becos úmidos ou conveses lotados.
+**Custo e limite:** Vento forte aberto dispersa a nuvem rápido.
+**Falsificação:** Cinza simples não exala cheiro picante de cravo.
+**Aparência:** Pequenas esferas escuras embrulhadas em papel oleado cinza com cordão curto.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ITM-14 — Amuleto Simples de Prata Velha
+`tipo: reliquia · sistema: ferro_negro · rank: B · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_ITENS`
+**Tipo:** reliquia
+**Sistema:** ferro_negro
+**Origem:** Torre da Convicção
+**Quem usa:** Peregrinos e guardas.
+**Feito por:** Ourives antigos
+**Efeito:** Traz alívio moral aos fiéis durante noites tensas perto da neblina.
+**Custo e limite:** Não bloqueia golpes nem substitui vigia atenta.
+**Falsificação:** Metal pintado escurece feio na maresia.
+**Aparência:** Medalhão pequeno prateado fosco com símbolo geométrico simples em corrente curta.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ITM-15 — Pranchas de Ferro para Proa
+`tipo: peca_navio · sistema: ferro_negro · rank: A · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_ITENS`
+**Tipo:** peca_navio
+**Sistema:** ferro_negro
+**Origem:** Plataforma do Ferro Consagrado
+**Quem usa:** Galés do norte.
+**Feito por:** Ferreiros da serra
+**Efeito:** Reforça o bico do casco contra gelo flutuante e recifes afiados.
+**Custo e limite:** Deixa o navio mais pesado e lento em vento fraco.
+**Falsificação:** Ferro comum enferruja fundo em poucos dias de sal.
+**Aparência:** Chapas grossas cinzentas escuras com furos alinhados e rebites pesados de cobre.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ITM-16 — Cabo Grosso de Corrente Náutica
+`tipo: peca_navio · sistema: ferro_negro · rank: B · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_ITENS`
+**Tipo:** peca_navio
+**Sistema:** ferro_negro
+**Origem:** Porto de Vritannis
+**Quem usa:** Navios de guerra.
+**Feito por:** Estaleiros locais
+**Efeito:** Segura âncoras pesadas mesmo em correntes violentas perto das falésias.
+**Custo e limite:** Exige polia firme para puxar em poucos braços.
+**Falsificação:** Elo fino entorta logo no primeiro puxão.
+**Aparência:** Trecho enrolado de elos largos escuros foscos com leve brilho de graxa protetora.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ITM-17 — Diário de Campanha do Falcão
+`tipo: reliquia · sistema: ferro_negro · rank: A · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_ITENS`
+**Tipo:** reliquia
+**Sistema:** ferro_negro
+**Origem:** Baía das Espadas Enterradas
+**Quem usa:** Sobreviventes e historiadores.
+**Feito por:** Cronista veterano
+**Efeito:** Guarda relatos honestos sobre pontes, rotas antigas e erros de guerra.
+**Custo e limite:** Papel frágil sob chuva direta ou fogo.
+**Falsificação:** Cópia recente cheira a tinta nova sem manchas de viagem.
+**Aparência:** Caderno gasto de capa marrom escura com tira de couro e páginas amareladas.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ITM-18 — Anel de Cinza do Abismo
+`tipo: artefato · sistema: ferro_negro · rank: S · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_ITENS`
+**Tipo:** artefato
+**Sistema:** ferro_negro
+**Origem:** Cais da Cinza Fria
+**Quem usa:** Caçadores veteranos.
+**Feito por:** Origem desconhecida
+**Efeito:** Esfria perceptivelmente perto de fendas perigosas servindo como aviso discreto.
+**Custo e limite:** Não dá poder ofensivo nem protege contra ataque.
+**Falsificação:** Ferro tingido comum permanece morno na palma.
+**Aparência:** Anel grosso liso de metal cinzento fosco sem brilho exagerado nem pedra.
+**Fonte:** adaptacao/fortalezas-ferro-negro

@@ -1,0 +1,386 @@
+[
+  {
+    "id": "FER-CAN-farnese-vandimion",
+    "nome": "Farnese Vandimion",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Jovem nobre de pele clara, cabelos loiro-escuros curtos com tiara discreta, olhos azuis atentos, túnica branca bem fechada sob capa cinzenta simples e pequeno cordão de sal preso à cintura. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-CAN-isidro",
+    "nome": "Isidro",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Menino ágil de pele clara sardenta, cabelos castanhos espetados curtos, bandana simples na testa, colete cinza prático bem fechado sobre camisa bege e espada curta embainhada na cintura. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-CAN-schierke",
+    "nome": "Schierke",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Jovem aprendiza de pele clara e postura serena, cabelos verde-escuros sob grande chapéu pontudo escuro, manto amplo cinzento de viagem cobrindo vestido simples e cajado claro de madeira. Plano de meio-corpo limpo, foco claro nos detalhes da vestimenta, olhar atento para frente e ambiente discreto ao fundo.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-CAN-puck",
+    "nome": "Puck",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Pequena figura alada de pele clara e cabelos claros espetados usando folhagem verde leve, flutuando próxima a mochila de viagem de couro para dar noção clara de seu tamanho diminuto. Enquadramento frontal em meio-corpo, iluminação natural do horário local valorizando tecidos gastos, mãos e expressão calma.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-CAN-corkus",
+    "nome": "Corkus",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Homem esguio de pele clara, cabelos castanhos curtos com franja torta, expressão cínica esperta, armadura leve gasta sobre camisa escura e cinto largo com bolsa simples de couro. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-CAN-gaston",
+    "nome": "Gaston",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Homem alto e largo de pele bronzeada, cabelo escuro curto, sorriso leal simpático, couraça fosca de infantaria sobre gibão cinza gasto e escudo redondo simples nas costas. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-CAN-charlotte-midland",
+    "nome": "Charlotte de Midland",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Jovem nobre de pele clara, cabelos longos castanhos ondulados presos com fita simples clara, olhos castanhos doces e vestido longo formal azul claro com mangas bordadas discretas. Plano de meio-corpo limpo, foco claro nos detalhes da vestimenta, olhar atento para frente e ambiente discreto ao fundo.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-CAN-mozgus",
+    "nome": "Mozgus",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Homem alto e largo de pele cinzenta, queixo quadrado austero, olhos fundos fixos, vestes religiosas escuras fechadas com capa branca pesada e grande livro de metal nas mãos. Enquadramento frontal em meio-corpo, iluminação natural do horário local valorizando tecidos gastos, mãos e expressão calma.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-CAN-luka",
+    "nome": "Luka",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Mulher jovem de pele clara e expressão firme acolhedora, cabelos castanhos curtos presos por lenço cinza, vestido simples de viagem marrom com avental limpo e bolsa lateral pequena. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-CAN-silat",
+    "nome": "Silat",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Homem esbelto e atlético de pele morena clara, cabelos escuros compridos presos sob turbante claro ajustado, máscara fina escura no cinto, túnica leve creme e lâminas curvas gêmeas. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-CAN-ganishka",
+    "nome": "Ganishka",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Homem idoso alto de pele morena, barba branca comprida trançada, turbante escuro ornamentado, capa ampla roxa e dourada pesada sobre túnica fechada em neblina baixa. Plano de meio-corpo limpo, foco claro nos detalhes da vestimenta, olhar atento para frente e ambiente discreto ao fundo.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-CAN-grunbeld",
+    "nome": "Grunbeld",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Homem gigantesco e largo de pele clara, cabelos ruivos espessos presos em trança curta, barba cheia, armadura escura pesada avermelhada com detalhes prateados e grande escudo metálico. Enquadramento frontal em meio-corpo, iluminação natural do horário local valorizando tecidos gastos, mãos e expressão calma.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-CAN-locus",
+    "nome": "Locus",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Homem muito alto e esguio de pele clara, cabelos escuros lisos na altura do queixo, expressão serena fria, armadura prateada elegante bem ajustada com capa branca comprida. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-CAN-irvine",
+    "nome": "Irvine",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Homem magro de pele muito clara, cabelos castanho-escuros caindo sobre os olhos serenos, manto longo marrom com peles leves nos ombros e arco comprido de madeira escura. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-CAN-rakshas",
+    "nome": "Rakshas",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Figura esbelta completamente envolta em capa escura larga fluida com máscara lisa branca de olhos escuros vazios parada em silêncio diante de muro frio enevoado. Plano de meio-corpo limpo, foco claro nos detalhes da vestimenta, olhar atento para frente e ambiente discreto ao fundo.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-CAN-slann-sombra",
+    "nome": "Slann das Sombras",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Figura esguia majestosa de pele muito pálida e longos cabelos escuros ondulados, vestindo manto longo escuro fechado de gola alta e capa de sombra diante de colunas cinzentas. Enquadramento frontal em meio-corpo, iluminação natural do horário local valorizando tecidos gastos, mãos e expressão calma.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-CAN-wyald",
+    "nome": "Wyald",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Homem robusto muito largo de pele escura curtida, cabelo preto desalinhado, expressão feroz irônica, colete grosso de couro gasto e manto escuro surrado apoiado em cajado pesado. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-CAN-flora",
+    "nome": "Flora",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Senhora miúda de pele clara enrugada e sorriso gentil, cabelos brancos presos sob chapéu simples de tecido escuro, túnica longa cinza e cajado liso apoiado junto a plantas verdes. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-ORG-01",
+    "nome": "Dário Estalajadeiro",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Homem robusto de pele clara, barba grisalha curta, avental escuro grosso sobre camisa simples de lã e caneca de barro firme diante de balcão antigo de madeira. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-ORG-02",
+    "nome": "Alda Tecelã",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Mulher de meia-idade de pele clara sardenta, cabelos castanhos presos em trança simples, xale grosso cinza sobre vestido escuro e novelo de lã no colo. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-ORG-03",
+    "nome": "Osório Ferreiro",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Homem maduro de pele bronzeada, barba escura cheia, avental pesado de couro escuro manchado e martelo apoiado junto a barras escuras diante da porta. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-ORG-04",
+    "nome": "Bárbara Parteira",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Senhora serena de pele clara rosada, cabelos brancos sob lenço escuro, vestido azul grosso fechado e bolsa simples de pano junto a muro de pedra musgosa. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-ORG-05",
+    "nome": "Nélson Mineiro",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Homem largo de pele parda suja de poeira, capacete de couro gasto, casaco cinza grosso e picareta curta apoiada no ombro em entrada escura de mina. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-ORG-06",
+    "nome": "Marta Padeira",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Mulher simpática de pele clara, cabelos castanhos presos em lenço branco, avental longo polvilhado de farinha e cesta de pão escuro diante de forno morno. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-ORG-07",
+    "nome": "Teo Escrivão",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Homem magro de pele clara, óculos pequenos redondos, casaco marrom gasto com punhos dobrados e livro aberto diante de bancada de pedra clara na oficina fria. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-ORG-08",
+    "nome": "Gina Costureira",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Jovem de pele morena clara, cabelos pretos em coque baixo, camisa simples cinza com avental escuro e tesoura pequena junto a tenda montada no campo. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-ORG-09",
+    "nome": "Ciro Cavalariço",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Homem atarracado de pele bronzeada, cabelo grisalho curto, gibão de couro gasto sobre camisa bege simples e escova firme de crina diante de estábulo escuro de madeira. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-ORG-10",
+    "nome": "Zulmira Herborista",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Idosa baixa de pele clara enrugada, lenço verde escuro na cabeça, xale grosso cinza e molho de ervas secas segurado diante de porta de madeira gasta. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-ORG-11",
+    "nome": "Hélio Carreteiro",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Homem robusto de pele curtida, bigode castanho grosso, capa impermeável cinza com gorro escuro e rédeas grossas firmes na mão diante de arco alto de pedra. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-ORG-12",
+    "nome": "Olga Conferente",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Mulher alta e firme de pele clara, cabelos loiro-escuros presos em trança curta, elmo simples preso ao braço e capa vermelha escura diante da ponte cinzenta. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-ORG-13",
+    "nome": "Moisés Carvoeiro",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Homem magro de pele parda marcada por cinza, barba rala preta, casaco grosso remendado e saco grande de estopa apoiado junto ao muro frio. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-ORG-14",
+    "nome": "Ivete Taverneira",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Mulher madura de pele clara, cabelos escuros com fios grisalhos em coque baixo, avental escuro limpo e jarro de cerâmica em balcão rústico. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-ORG-15",
+    "nome": "Valdir Guardião",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Homem alto de pele retinta, cabelo raspado, cicatriz discreta na testa, capa cinzenta gasta sobre couraça simples diante de encosta fria cheia de espadas fincadas. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-ORG-16",
+    "nome": "Renilda Lavadeira",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Mulher forte de pele clara rosada, cabelos castanhos amarrados em pano claro, avental impermeável escuro e cesto de linho dobrado perto de muro branco. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-ORG-17",
+    "nome": "Félix Seleiro",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Homem de meia-idade de pele bronzeada, bigode fino aparado, colete de couro escuro sobre camisa branca e furador pequeno junto a bancada firme. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-ORG-18",
+    "nome": "Breno Escrivão",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Homem esguio de pele clara, cabelos pretos bem penteados, batina escura simples de gola fechada e rolo de pergaminho lacrado diante de arco claro. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-ORG-19",
+    "nome": "Clarice Mercadora",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Mulher elegante de pele parda, cabelos cacheados presos em lenço azul, casaco curto bordado escuro e balança pequena de latão em cais claro ensolarado. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-ORG-20",
+    "nome": "Maurício Engenheiro",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Homem firme de pele clara, barba curta castanha, jaqueta cinza cheia de bolsos com martelo e corda enrolada diante de rocha escura muito úmida. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-ORG-21",
+    "nome": "Eloísa Enfermeira",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Mulher serena de pele clara sardenta, cabelos castanhos curtos sob véu simples claro, avental branco sobre vestido cinza e cesta limpa de ataduras dobradas. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-ORG-22",
+    "nome": "Ítala Aprendiz",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Jovem de pele morena clara, cabelos escuros lisos sob chapéu largo cinza, túnica verde suave bem fechada e caderno fino junto a árvore enorme. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-ORG-23",
+    "nome": "Tomás Timoneiro",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Homem maduro de pele queimada pelo sal, barba castanha bem aparada, casaco azul-escuro de marujo sobre camisa branca e mão firme no leme de madeira. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-ORG-24",
+    "nome": "Nídia Boticária",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Mulher calma de pele clara, cabelos ruivo-escuros presos em trança lateral, avental claro sobre vestido verde e almofariz pequeno em mesa iluminada de madeira. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-ORG-25",
+    "nome": "Karem Vigia",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Homem ágil de pele morena escura, turbante cinza enrolado firme, manto escuro amplo de viagem e cabo curvo aparecendo na cintura sob neblina. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-ORG-26",
+    "nome": "Djalma Ferreiro",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Homem forte de pele bronzeada, cabeça raspada com lenço preto, avental pesado de couro escuro e tenaz firme apoiada junto a braseiro baixo quente. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-ORG-27",
+    "nome": "Luciana Sentinela",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Mulher forte de pele retinta, cabelos crespos curtos, armadura escura leve sobre capa cinza grossa e saco de sal firme diante de rocha cinza. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-ORG-28",
+    "nome": "Hebert Timoneiro",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Homem experiente de pele curtida, barba branca rala, casaco impermeável preto fechado até o queixo e mão firme na bússola antiga sob névoa baixa. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-ORG-29",
+    "nome": "Marisa Batedora",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Mulher ágil de pele clara, cabelos escuros curtos sob capuz cinzento, capa impermeável gasta e besta curta embainhada junto a rocha escura fria. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão. Luz diurna simples destacando o lugar habitual de trabalho.",
+    "arquivo": null
+  },
+  {
+    "id": "FER-ORG-30",
+    "nome": "Adalto Mineiro",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Homem largo de pele parda, ombros fortes marcados de suor, casaco pesado escuro aberto e luvas grossas de couro diante de guindaste de madeira. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
+    "arquivo": null
+  }
+]

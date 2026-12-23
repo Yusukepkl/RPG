@@ -66,3 +66,83 @@
 [mestre] **Escolha A 4:** Destrava de repente. O capitão gira meia volta com ela, e a roda aplaude achando que é dança.
 [mestre] **Escolha B 4:** O bando não recusa nenhum. Dormem todos sentados.
 <!-- dados: {"_col":"CULTURE_EVENTS","_ord":79,"id":"EVC-080","culture":3,"scope":"festa","title":"Noite dos Fornos Abertos","regions":["South Blue"],"figures":["PESSOA-IOLANDA-BASTOS"],"t":{"sinal":"§Sinal","a":["Consertar a pá do moinho","A pá destrava de repente","ferida","§Escolha A 4",1],"b":["Aceitar o primeiro pão","Recusar pão partido à mão é ofensa","","§Escolha B 4",1,["alegria"]]}} -->
+
+## GRI-EV-01 — Pão Quente e Aposta na Baía
+`cultura: Reinos de Grimórios (Black Clover) · região: South Blue · tipo: encontro · figuras: GRI-ORG-04 · coleção: GRIMORIOS_EVENTOS`
+[mestre] **Sinal:** Um cheiro doce atravessa as docas de {ilha} enquanto {1} desafia os marinheiros a provar uma torta apimentada.
+[mestre] **Escolha A 1:** Aceitar um pedaço e elogiar o tempero sem reclamar
+[mestre] **Escolha A 4:** A cozinha toda ri junta e entrega cestos de pão fresco.
+[mestre] **Escolha B 1:** Trocar farinha do navio por bolos secos de viagem
+[mestre] **Escolha B 4:** A despensa fica mais feliz e bem abastecida.
+[mestre] **Escolha C 1:** Apostar moedas dizendo que ninguém aguenta a pimenta
+[mestre] **Escolha C 4:** A risada acaba quando o primeiro marinheiro pede três baldes de água.
+
+## GRI-EV-02 — Capa Perdida no Vento das Torres
+`cultura: Reinos de Grimórios (Black Clover) · região: West Blue · tipo: encontro · figuras: GRI-ORG-07 · coleção: GRIMORIOS_EVENTOS`
+[mestre] **Sinal:** A rajada leva uma bolsa de couro em {ilha}, e {1} corre pela ponte tentando salvar um livro antes de cair na água.
+[mestre] **Escolha A 1:** Estender um gancho de madeira e pescar a bolsa seca
+[mestre] **Escolha A 4:** O livro volta ileso e garante um bom conselho sobre rotas.
+[mestre] **Escolha B 1:** Descer o degrau com calma para alcançar a correnteza
+[mestre] **Escolha B 4:** A bota encharca mas a gratidão sincera abre portas na torre.
+[mestre] **Escolha C 1:** Pedir recompensa antes de devolver o couro molhado
+[mestre] **Escolha C 4:** O dinheiro aparece rápido sob olhar frio de quem esperava ajuda.
+
+## GRI-EV-03 — Pintura Improvisada no Cais
+`cultura: Reinos de Grimórios (Black Clover) · região: Grand Line · tipo: encontro · figuras: GRI-CAN-rill-boismortier · coleção: GRIMORIOS_EVENTOS`
+[mestre] **Sinal:** Telas coloridas secam ao vento em {ilha}, onde {1} procura tinta azul nova para terminar o horizonte.
+[mestre] **Escolha A 1:** Doar um resto de pigmento limpo do paiol do navio
+[mestre] **Escolha A 4:** A gratidão animada rende um belo quadro do casco e boas risadas.
+[mestre] **Escolha B 1:** Posar quieto perto da proa para ajudar no esboço
+[mestre] **Escolha B 4:** O tempo passa manso e anima a tripulação cansada.
+[mestre] **Escolha C 1:** Tentar vender tinta cara fora do preço de praça
+[mestre] **Escolha C 4:** A proposta é recusada com um sorriso distraído.
+
+## GRI-EV-04 — Chá Amargo com a Capitã
+`cultura: Reinos de Grimórios (Black Clover) · região: Grand Line · tipo: encontro · figuras: GRI-CAN-charlotte-roselei · coleção: GRIMORIOS_EVENTOS`
+[mestre] **Sinal:** Debaixo das roseiras claras de {ilha}, {1} observa em silêncio a fila de recrutas treinando esgrima.
+[mestre] **Escolha A 1:** Cumprimentar com firmeza sem fazer piada de romance
+[mestre] **Escolha A 4:** O respeito sincero rende aviso útil sobre patrulhas adiante.
+[mestre] **Escolha B 1:** Oferecer ajuda para arrumar os bancos de treino
+[mestre] **Escolha B 4:** A cortesia prática fecha um trato cordial rápido.
+[mestre] **Escolha C 1:** Comentar boatos de taverna sobre o passado da casa
+[mestre] **Escolha C 4:** O olhar frio encerra o papo no meio da frase.
+
+## GRI-EV-05 — Garuas de Fogo na Zona de Mana
+`cultura: Reinos de Grimórios (Black Clover) · região: Grand Line · tipo: zona_perigosa · figuras: GRI-ORG-16 · coleção: GRIMORIOS_EVENTOS`
+[mestre] **Sinal:** O céu gira entre chuva fria e faísca clara perto de {ilha}, enquanto {1} manda recolher as velas altas.
+[mestre] **Escolha A 1:** Abaixar o velame e atravessar só no remo curto
+[mestre] **Escolha A 4:** O braço cansa muito mas o navio cruza intacto o redemoinho.
+[mestre] **Escolha B 1:** Ajudar um pescador encurralado a puxar a âncora presa
+[mestre] **Escolha B 4:** Todos escapam juntos antes da tormenta virar.
+[mestre] **Escolha C 1:** Tentar recolher uma pedra brilhante boiando perto
+[mestre] **Escolha C 4:** A pedra vale bem, porém a proa volta chamuscada.
+
+## GRI-EV-06 — Ponte Quebrada na Masmorra Alta
+`cultura: Reinos de Grimórios (Black Clover) · região: West Blue · tipo: zona_perigosa · figuras: GRI-ORG-12 · coleção: GRIMORIOS_EVENTOS`
+[mestre] **Sinal:** Pedras rolam abaixo das tábuas suspensas em {ilha}; {1} testa o giz no chão antes de dar mais um passo.
+[mestre] **Escolha A 1:** Improvisar prancha firme com tábuas reservas de bordo
+[mestre] **Escolha A 4:** A ponte improvisada segura a equipe inteira na volta.
+[mestre] **Escolha B 1:** Guiar os novatos pelo desvio de pedra lateral
+[mestre] **Escolha B 4:** Demora mais tempo mas evita qualquer queda grave.
+[mestre] **Escolha C 1:** Atravessar correndo para pegar um baú aberto primeiro
+[mestre] **Escolha C 4:** O salto rende peças úteis mas quase parte o degrau atrás.
+
+## GRI-EV-07 — Rachadura Escura no Norte Gelado
+`cultura: Reinos de Grimórios (Black Clover) · região: Novo Mundo · tipo: zona_perigosa · figuras: GRI-ORG-24 · coleção: GRIMORIOS_EVENTOS`
+[mestre] **Sinal:** Névoa roxa escapa de uma pedra partida em {ilha}, e {1} fecha o casaco avisando que o ar não está normal.
+[mestre] **Escolha A 1:** Ajudar a fincar estacas de vigília em torno da borda
+[mestre] **Escolha A 4:** A barreira simples aguenta tempo suficiente para a guarda chegar.
+[mestre] **Escolha B 1:** Recuar rápido trazendo os moradores próximos
+[mestre] **Escolha B 4:** Ninguém se machuca e o abrigo noturno ganha reforço.
+[mestre] **Escolha C 1:** Olhar perto demais procurando relíquia escondida
+[mestre] **Escolha C 4:** A mão gela dolorida por horas sem nenhum ganho real.
+
+## GRI-EV-08 — Duelo Curto na Floresta das Bruxas
+`cultura: Reinos de Grimórios (Black Clover) · região: Novo Mundo · tipo: encontro · figuras: GRI-CAN-dorothy-unsworth · coleção: GRIMORIOS_EVENTOS`
+[mestre] **Sinal:** Nuvens baixas e sonolentas envolvem o pátio em {ilha} enquanto {1} boceja sorrindo perto das estantes.
+[mestre] **Escolha A 1:** Falar calmo oferecendo café forte da despensa
+[mestre] **Escolha A 4:** A conversa animada revela detalhes raros sobre magia de sonho.
+[mestre] **Escolha B 1:** Ajudar a separar ervas secas caídas na mesa
+[mestre] **Escolha B 4:** A gentileza leve rende um frasco de descanso tranquilo.
+[mestre] **Escolha C 1:** Tentar sair sem aviso levando um livro aberto
+[mestre] **Escolha C 4:** Os portões somem num piscar e mandam o intruso de volta à porta.

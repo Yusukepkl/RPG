@@ -101,3 +101,67 @@
 [mestre] **Assistir 1:** Entrar na fila só para ouvir as histórias
 [mestre] **Assistir 2:** Quatro horas, onze histórias, nenhuma igual sobre o velho da cadeira.
 <!-- dados: {"_col":"CULTURE_MILESTONES","_ord":29,"key":"5-6","culture":5,"n":6,"title":"A fila da cadeira vazia","region":"Novo Mundo","figures":["CAN-GING-FREECSS","CAN-LEORIO-PARADINIGHT","CAN-CHROLLO-LUCILFER"],"t":{"at":"NM-401","boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["people:fac-hun:3"]],"melhor":["§Fim melhor 1",["paz","people:fac-hun:5"]],"pior":["§Fim pior 1",["shock:levante:5","people:fac-mn:3","people:fac-hun:-4"]],"ajudar":["Sentar em cima da urna até a contagem","Tem gente paga para derrubar cadeira","ferida","§Ajudar 4"],"atrapalhar":["§Atrapalhar 1","Um deles esconde bem","nome","§Atrapalhar 4","paga"],"lucrar":["Alugar rede e travesseiro para a fila","A fila também vota em quem cobra caro","§Lucrar 3"],"assistir":["§Assistir 1","§Assistir 2"]}} -->
+
+## CAC-MAR-01 — A Balança Torta da Ilha Verde
+`cultura: Guildas de Caçadores (Hunter x Hunter) · região: East Blue · figuras: CAC-ORG-02, CAC-ORG-05 · coleção: CACADORES_MARCOS`
+[mestre] **Boato:** Contam que pescadores de {ilha} recusaram embarcar carga depois de descobrir um peso falso na balança do cais.
+[mestre] **Sinal:** Sacos de peixe secam parados em {ilha}; {1} testa os pesos de bronze enquanto {2} acalma a fila.
+[mestre] **Fim padrão 1:** Os corretores trocam o peso em {ilha} e o mercado volta devagar.
+[mestre] **Fim melhor 1:** {1} desmascara o trapaceiro em {ilha}, e os barcos dividem o lucro justo.
+[mestre] **Fim pior 1:** A desconfiança fecha o cais de {ilha}, atrasando comida fresca por semanas.
+[mestre] **Ajudar 1:** Conferir os pesos de ferro usando lastro confiável do barco
+[mestre] **Ajudar 4:** O gesto limpo devolve confiança e rende peixe bom para viagem.
+[mestre] **Atrapalhar 1:** Misturar caixas antes da conferência para acelerar a saída
+[mestre] **Atrapalhar 4:** A confusão azeda o cais e atrasa todos os botes.
+[mestre] **Lucrar 1:** Comprar o estoque barato enquanto a briga paralisa o porto
+[mestre] **Lucrar 3:** O lucro fecha rápido mas deixa fama ruim entre pescadores.
+[mestre] **Assistir 1:** Acompanhar de cima do trapiche tomando café quente
+[mestre] **Assistir 2:** Dá para ver cedo quanto vale uma balança honesta num porto pequeno.
+
+## CAC-MAR-02 — O Leilão Silencioso de Yorknew
+`cultura: Guildas de Caçadores (Hunter x Hunter) · região: West Blue · figuras: CAC-CAN-pakunoda, CAC-ORG-11 · coleção: CACADORES_MARCOS`
+[mestre] **Boato:** Corretores dizem que um lote raro vai entrar em leilão fechado em {ilha} fora da vista dos jornais.
+[mestre] **Sinal:** Carruagens discretas cruzam os portões de {ilha}; {1} observa a fila da esquina enquanto {2} confere os convites.
+[mestre] **Fim padrão 1:** O lote sai vendido rápido em {ilha} e o salão fecha sem alarde.
+[mestre] **Fim melhor 1:** {1} recupera uma peça furtada em {ilha} sem ferir nenhum civil.
+[mestre] **Fim pior 1:** A luz apaga no meio do lance em {ilha}, deixando confusão e prejuízo.
+[mestre] **Ajudar 1:** Apoiar a revista limpa na entrada para evitar intrusos
+[mestre] **Ajudar 4:** A calma no salão rende agradecimento firme e contato discreto.
+[mestre] **Atrapalhar 1:** Espalhar boato falso sobre inspeção imediata na porta
+[mestre] **Atrapalhar 4:** O tumulto esvazia o salão e irrita seguranças experientes.
+[mestre] **Lucrar 1:** Oferecer transporte discreto para quem quer sair cedo
+[mestre] **Lucrar 3:** A bolsa enche depressa sem perguntar nome do passageiro.
+[mestre] **Assistir 1:** Ficar quieto encostado na coluna da saída
+[mestre] **Assistir 2:** Vê-se logo quem comanda pelo dinheiro e quem comanda pelo medo.
+
+## CAC-MAR-03 — A Travessia Calma de NGL
+`cultura: Guildas de Caçadores (Hunter x Hunter) · região: Grand Line · figuras: CAC-CAN-morel-mackernasey, CAC-ORG-18 · coleção: CACADORES_MARCOS`
+[mestre] **Boato:** Guias verdes alertam que um barco com fumaça de óleo forçou entrada nos canais de {ilha}.
+[mestre] **Sinal:** Moradores fecham suas redes em {ilha}; {1} aponta o vento parado enquanto {2} entrega máscaras simples.
+[mestre] **Fim padrão 1:** O barco recua devagar de {ilha} evitando choque aberto no recife.
+[mestre] **Fim melhor 1:** {1} negocia passagem limpa em {ilha} e protege os vilarejos da mata.
+[mestre] **Fim pior 1:** Um barulho alto acorda feras na encosta de {ilha}, ferindo guardas.
+[mestre] **Ajudar 1:** Ajudar a rebocar o barco sem barulho de motor
+[mestre] **Ajudar 4:** O esforço pesado nos remos ganha gratidão sincera dos moradores.
+[mestre] **Atrapalhar 1:** Buzinar forte tentando furar a corrente antes dos outros
+[mestre] **Atrapalhar 4:** A mata inteira agita forçando recuo apressado para o largo.
+[mestre] **Lucrar 1:** Vender filtros e remédios simples para viajantes nervosos
+[mestre] **Lucrar 3:** O lucro chega seguro mas gasta parte da reserva médica.
+[mestre] **Assistir 1:** Esperar na borda mansa do mangue
+[mestre] **Assistir 2:** Fica nítido quanto cuidado aquelas praias ainda exigem.
+
+## CAC-MAR-04 — O Peso dos Portões de Kukuroo
+`cultura: Guildas de Caçadores (Hunter x Hunter) · região: Novo Mundo · figuras: CAC-CAN-zeno-zoldyck, CAC-ORG-26 · coleção: CACADORES_MARCOS`
+[mestre] **Boato:** Mensageiros juram que um visitante estranho pediu passagem oficial diante dos portões de {ilha}.
+[mestre] **Sinal:** Neblina fria cobre o caminho em {ilha}; {1} cruza os braços sereno enquanto {2} verifica a corrente.
+[mestre] **Fim padrão 1:** O aviso segue entregue em {ilha} sem nenhum duelo desnecessário.
+[mestre] **Fim melhor 1:** {1} encerra uma intriga velha em {ilha} antes de ameaçar os portões.
+[mestre] **Fim pior 1:** Um erro de etiqueta fecha a trilha de {ilha} obrigando recuo imediato.
+[mestre] **Ajudar 1:** Respeitar o silêncio da fila e entregar o recado limpo
+[mestre] **Ajudar 4:** A cortesia firme evita problemas e ganha respeito discreto.
+[mestre] **Atrapalhar 1:** Tentar escalar a parede lateral para ver lá dentro
+[mestre] **Atrapalhar 4:** O cão do pátio rosna baixo obrigando corrida imediata.
+[mestre] **Lucrar 1:** Cobrar guia de curiosos dispostos a ver a entrada
+[mestre] **Lucrar 3:** As moedas entram mas ninguém gosta de voltar lá perto.
+[mestre] **Assistir 1:** Olhar os portões fechados de baixo da colina
+[mestre] **Assistir 2:** Só o peso daquela porta mostra por que o mar evita o monte.
