@@ -3413,3 +3413,53 @@ Códex: `LOC-011`, `MYS-003`, `ITEM-005`
 **Clima e vizinhos:** Ar poeirento e vento quente carregando cheiro metálico.
 **Rivalidades:** Rancor secular contra quem tenta explorar ou invadir o bairro.
 **Fonte:** hunterxhunter.fandom.com/wiki/Meteor_City
+
+## OFI-ILH-central-cais-do-comando — Central (Cais do Comando)
+`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · subcultura: Central e Quartéis de Amestris · tier: A–SS · tipo: ilha · coleção: OFICINAS_ILHAS`
+**Autoridade:** Comando militar e conselho civil
+**Economia:** Ferrovias, armas, relógios, livros técnicos e finanças
+**Conflito atual:** Tensão silenciosa entre oficiais reformistas e antigos guardas de gabinete.
+**História:** Grandes avenidas de pedra clara, prédios quadrados, cais alinhado e estação central de trem.
+**Clima e vizinhos:** Quatro estações nítidas com chuvas leves no outono.
+**Rivalidades:** Desconfiança mútua com as tropas duras de Briggs e os exilados de Ishval.
+**Fonte:** fma.fandom.com/wiki/Central_City
+
+## OFI-ILH-rush-valley-oficinas — Rush Valley (Oficinas)
+`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · subcultura: Oficinas de Próteses de Rush Valley · tier: D–A · tipo: ilha · coleção: OFICINAS_ILHAS`
+**Autoridade:** Guilda de mecânicos e comerciantes locais
+**Economia:** Próteses de latão, molas finas, óleo e ferramentas
+**Conflito atual:** Concorrência intensa entre oficinas às vezes gera furtos de projeto.
+**História:** Encostas íngremes cheias de placas metálicas, torres de vento e vitrines cheias de engrenagens.
+**Clima e vizinhos:** Dias claros mornos com brisa seca vindo do vale.
+**Rivalidades:** Rivalidade bem-humorada entre mestres antigos e jovens inventores.
+**Fonte:** fma.fandom.com/wiki/Rush_Valley
+
+## OFI-ILH-resemble-vila-do-ferro — Resemble (Vila do Ferro)
+`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · subcultura: Vilas e Campos de Resemble · tier: E–C · tipo: ilha · coleção: OFICINAS_ILHAS`
+**Autoridade:** Conselho rural de fazendeiros e mecânicos
+**Economia:** Lã, leite fresco, grãos e consertos leves
+**Conflito atual:** Jovens partem em busca de estudo deixando idosos cuidando dos campos.
+**História:** Colinas verdes tranquilas, moinhos girando devagar e casas de madeira clara.
+**Clima e vizinhos:** Verões quentes suaves e chuvas calmas de primavera.
+**Rivalidades:** Sem rixas fortes; acolhida aberta a quem chega em paz.
+**Fonte:** fma.fandom.com/wiki/Resembool
+
+## OFI-ILH-ilha-de-yock-treino — Ilha de Yock (Campo de Treino)
+`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · subcultura: Vilas e Campos de Resemble · tier: D–B · tipo: ilha · coleção: OFICINAS_ILHAS`
+**Autoridade:** Desabitada; visitada apenas por instrutores austeros
+**Economia:** Quase nenhuma; pesca simples e coleta de lenha
+**Conflito atual:** Serve para ensinar humildade prática sem confortos urbanos.
+**História:** Pequena ilha boscosa com rio limpo e acampamento rústico de pedra.
+**Clima e vizinhos:** Brisa fresca diurna e noites frias sob céu aberto.
+**Rivalidades:** Respeitada pelos aprendizes como prova real de sobrevivência.
+**Fonte:** fma.fandom.com/wiki/Yock_Island
+
+## OFI-ILH-laboratorio-de-east-city — Laboratório de East City
+`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · subcultura: Central e Quartéis de Amestris · tier: B–A · tipo: ilha · coleção: OFICINAS_ILHAS`
+**Autoridade:** Oficiais pesquisadores e guarda local
+**Economia:** Arquivos técnicos, química industrial e peças de ferro
+**Conflito atual:** Desconfiança popular após boatos sobre pesquisas militares mal explicadas.
+**História:** Cais de tijolo vermelho ao lado de galpões quadrados com grandes chaminés.
+**Clima e vizinhos:** Neblina rala matinal e tardes secas de vento firme.
+**Rivalidades:** Atrito recorrente com inspetores vindos diretamente de Central.
+**Fonte:** fma.fandom.com/wiki/East_City

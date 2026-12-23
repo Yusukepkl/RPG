@@ -101,6 +101,13 @@ Figuras de topo ligadas à alquimia e aos homúnculos no Novo Mundo:
 | King Bradley | Capitão/Espadachim | — (homúnculo, olho) | SS | Novo Mundo | Líder militar que prevê cada golpe. |
 | Van Hohenheim | Especialista/Errante | Alquimia (est. 5) | SSS | Novo Mundo | Andarilho imortal; guarda séculos de culpa. |
 
+## Síntese cultural, costumes e zonas — Oficinas da Troca
+Nos portos de ferro, tijolo escuro e vapor claro do West Blue e do North Blue, as Oficinas da Troca funcionam pelo som regular de pistões, giz raspando laje seca e engrenagens de latão girando sob relógio exato. Nenhuma oficina confunde promessa com resultado: para moldar um braço de metal ou fechar uma rachadura no cais, é preciso pesar antes o que entra no círculo e aceitar que nada sai do nada.
+
+As roupas mostram profissão logo de relance: casacos militares azuis alinhados em Central, luvas de lona engraxada e aventais escuros de oficina em Rush Valley, mantos soltos de viagem nos grupos de Xing, casacos pesados forrados de pele em Briggs e panos claros leves contra o pó seco de Ishval. A comida é prática e farta: ensopado grosso de batata com carne, torta salgada de maçã, pão de trigo firme, chá preto doce e leite quente servido em caneca de esmalte.
+
+As sete subculturas reúnem o comando militar de Central, a Alcahestria de Xing, os sobreviventes de Ishval, a muralha gelada de Briggs, os mecânicos de Rush Valley, as fazendas de Resemble e os arquivos sombrios da Sociedade do Ouro, vigiando três zonas perigosas: o Laboratório Cinco do Subsolo, o Portão da Verdade do Abismo e os Túneis do Círculo Nacional. Na regra do mundo, toda técnica nasce exclusivamente do sistema `alquimia` — **Troca Equivalente** estrita.
+
 ## Fontes
 Textos em paráfrase própria, baseados nas páginas oficiais da Fullmetal Alchemist Wiki:
 - Fullmetal Alchemist Wiki — [Alchemy](https://fma.fandom.com/wiki/Alchemy)

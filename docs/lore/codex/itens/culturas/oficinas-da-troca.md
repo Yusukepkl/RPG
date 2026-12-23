@@ -75,3 +75,237 @@
 **Falsificação:** Cópias gravam riscos tortos em latão comum, que derrete no primeiro rebote.
 **Quem procura:** Osmar Assis e os estudiosos livres do Recife da Troca Proibida.
 **Descrição:** "Uma chapa octogonal de cobre escuro coberta por sulcos geométricos finos e uma trinca antiga no canto. Fica fria na palma, mas zumbe perto de giz recém-riscado."
+
+## OFI-ITM-01 — Relógio de Prata de Estado
+`tipo: reliquia · sistema: alquimia · rank: A · cultura: Oficinas da Troca (Fullmetal Alchemist) · coleção: OFICINAS_ITENS`
+**Tipo:** reliquia
+**Sistema:** alquimia
+**Origem:** Central (Cais do Comando)
+**Quem usa:** Alquimistas de Estado.
+**Feito por:** Ourives oficiais
+**Efeito:** Identifica alquimista licenciado e amplifica disciplina de foco em exames.
+**Custo e limite:** Não dá poder novo; roubo acarreta busca rigorosa.
+**Falsificação:** Cópia de estanho não fecha a tampa com estalo limpo.
+**Aparência:** Relógio redondo de prata clara com corrente fina e gravação geométrica discreta na tampa.
+**Fonte:** fma.fandom.com/wiki/State_Alchemist
+
+## OFI-ITM-02 — Luva Branca de Ignição
+`tipo: arma · sistema: alquimia · rank: A · cultura: Oficinas da Troca (Fullmetal Alchemist) · coleção: OFICINAS_ITENS`
+**Tipo:** arma
+**Sistema:** alquimia
+**Origem:** Central (Cais do Comando)
+**Quem usa:** Alquimistas de chama.
+**Feito por:** Artesãos militares
+**Efeito:** Tecido especial capaz de gerar faísca seca ao estalar o dedo.
+**Custo e limite:** Completamente inútil se molhar com chuva ou água de mar.
+**Falsificação:** Pano comum rasga e não produz faísca.
+**Aparência:** Luva clara justa com pequeno círculo desenhado no dorso e bordas reforçadas.
+**Fonte:** fma.fandom.com/wiki/Flame_Alchemy
+
+## OFI-ITM-03 — Chave Inglesa de Aço Curto
+`tipo: ferramenta · sistema: alquimia · rank: D · cultura: Oficinas da Troca (Fullmetal Alchemist) · coleção: OFICINAS_ITENS`
+**Tipo:** ferramenta
+**Sistema:** alquimia
+**Origem:** Rush Valley (Oficinas)
+**Quem usa:** Winry e mecânicos.
+**Feito por:** Oficinas locais
+**Efeito:** Aperta juntas de prótese, parafusos de leme e molas finas sem escorregar.
+**Custo e limite:** Pesa demais para carregar várias juntas.
+**Falsificação:** Ferro fundido barato entorta na primeira torção forte.
+**Aparência:** Chave metálica reta brilhante de cabo gasto com marcas leves de graxa na ponta.
+**Fonte:** fma.fandom.com/wiki/Winry_Rockbell
+
+## OFI-ITM-04 — Braço Simples de Automail
+`tipo: ferramenta · sistema: alquimia · rank: B · cultura: Oficinas da Troca (Fullmetal Alchemist) · coleção: OFICINAS_ITENS`
+**Tipo:** ferramenta
+**Sistema:** alquimia
+**Origem:** Porto das Próteses de Latão
+**Quem usa:** Viajantes e feridos.
+**Feito por:** Engenheiros de Rush Valley
+**Efeito:** Devolve força e encaixe seguro para quem perdeu membro em acidente.
+**Custo e limite:** Exige óleo regular contra maresia e cuidados no frio.
+**Falsificação:** Peça vazia pesa pouco e trava no cotovelo.
+**Aparência:** Prótese articulada em aço claro polido e latão com dobradiças precisas sobre suporte simples.
+**Fonte:** fma.fandom.com/wiki/Automail
+
+## OFI-ITM-05 — Bastão de Giz de Transmutação
+`tipo: ferramenta · sistema: alquimia · rank: E · cultura: Oficinas da Troca (Fullmetal Alchemist) · coleção: OFICINAS_ITENS`
+**Tipo:** ferramenta
+**Sistema:** alquimia
+**Origem:** Laboratório de East City
+**Quem usa:** Aprendizes e engenheiros.
+**Feito por:** Oficinas químicas
+**Efeito:** Traça círculos nítidos sobre pedra seca ou convés limpo.
+**Custo e limite:** Apaga depressa se chover ou passar bota molhada.
+**Falsificação:** Giz de escola esfarela sem fixar linha fina.
+**Aparência:** Conjunto curto de bastões grossos claros amarrados em pano escuro limpo.
+**Fonte:** adaptacao/oficinas-da-troca
+
+## OFI-ITM-06 — Lata de Óleo Fino para Frio
+`tipo: consumivel · sistema: alquimia · rank: C · cultura: Oficinas da Troca (Fullmetal Alchemist) · coleção: OFICINAS_ITENS`
+**Tipo:** consumivel
+**Sistema:** alquimia
+**Origem:** Fortaleza de Briggs
+**Quem usa:** Pilotos e mecânicos.
+**Feito por:** Técnicos do norte
+**Efeito:** Impede juntas metálicas e motores de travar durante nevascas severas.
+**Custo e limite:** Pouco útil contra ferrugem salgada de calor tropical.
+**Falsificação:** Óleo grosso comum endurece na primeira geada.
+**Aparência:** Lata cilíndrica cinza com bico fino metálico e rótulo simples sem texto.
+**Fonte:** adaptacao/oficinas-da-troca
+
+## OFI-ITM-07 — Chá Preto Doce de Oficina
+`tipo: consumivel · sistema: alquimia · rank: E · cultura: Oficinas da Troca (Fullmetal Alchemist) · coleção: OFICINAS_ITENS`
+**Tipo:** consumivel
+**Sistema:** alquimia
+**Origem:** Resemble (Vila do Ferro)
+**Quem usa:** Mecânicos e fazendeiros.
+**Feito por:** Cozinhas rurais
+**Efeito:** Aquece noites compridas de reparo e mantém atenção calma.
+**Custo e limite:** Sem propriedade médica além de descanso e calor.
+**Falsificação:** Folhas velhas perdem aroma quente seco.
+**Aparência:** Pote pequeno de lata clara com tampa simples cheio de folhas escuras secas.
+**Fonte:** adaptacao/oficinas-da-troca
+
+## OFI-ITM-08 — Kunais Finas de Alcahestria
+`tipo: arma · sistema: alquimia · rank: B · cultura: Oficinas da Troca (Fullmetal Alchemist) · coleção: OFICINAS_ITENS`
+**Tipo:** arma
+**Sistema:** alquimia
+**Origem:** Cais de Xing (Oriente)
+**Quem usa:** Praticantes de Xing.
+**Feito por:** Ferreiros de Xing
+**Efeito:** Fincam pontos rápidos no solo para ativar correntes à distância.
+**Custo e limite:** Curto alcance contra lanças ou armaduras pesadas.
+**Falsificação:** Metal mole dobra ao bater em calçamento duro.
+**Aparência:** Conjunto pequeno de adagas leves escuras com pequeno laço claro na ponta do cabo.
+**Fonte:** adaptacao/oficinas-da-troca
+
+## OFI-ITM-09 — Caderno de Notas em Código
+`tipo: reliquia · sistema: alquimia · rank: A · cultura: Oficinas da Troca (Fullmetal Alchemist) · coleção: OFICINAS_ITENS`
+**Tipo:** reliquia
+**Sistema:** alquimia
+**Origem:** Central (Cais do Comando)
+**Quem usa:** Alquimistas dedicados.
+**Feito por:** Pesquisador reservado
+**Efeito:** Guarda cálculos valiosos sobre ligas leves, cura e círculos antigos.
+**Custo e limite:** Inútil para quem não estuda técnica e difícil de decifrar.
+**Falsificação:** Caderno novo não tem cheiro de tinta seca nem dobras antigas.
+**Aparência:** Volume médio de capa azul-escura gasta fechado com elástico fino e páginas amareladas.
+**Fonte:** adaptacao/oficinas-da-troca
+
+## OFI-ITM-10 — Torta Quente de Maçã de Resemble
+`tipo: consumivel · sistema: alquimia · rank: E · cultura: Oficinas da Troca (Fullmetal Alchemist) · coleção: OFICINAS_ITENS`
+**Tipo:** consumivel
+**Sistema:** alquimia
+**Origem:** Resemble (Vila do Ferro)
+**Quem usa:** Famílias e marinheiros.
+**Feito por:** Cozinhas familiares
+**Efeito:** Alimento querido que renova o ânimo de viajantes fatigados.
+**Custo e limite:** Estraga se deixada dias em porão quente.
+**Falsificação:** Cheiro ácido denuncia massa passada.
+**Aparência:** Torta dourada pequena de borda trançada servida em pano limpo xadrez claro.
+**Fonte:** adaptacao/oficinas-da-troca
+
+## OFI-ITM-11 — Saco de Areia Fina de Cerâmica
+`tipo: ferramenta · sistema: alquimia · rank: D · cultura: Oficinas da Troca (Fullmetal Alchemist) · coleção: OFICINAS_ITENS`
+**Tipo:** ferramenta
+**Sistema:** alquimia
+**Origem:** Ishval (Ruínas Secas)
+**Quem usa:** Artesãos e pedreiros.
+**Feito por:** Oleiros locais
+**Efeito:** Matéria-prima limpa para consertar potes, tijolos e moldes.
+**Custo e limite:** Pesado para carregar à mão em longas subidas.
+**Falsificação:** Areia comum traz conchas e sal que racham no forno.
+**Aparência:** Saco pequeno claro de algodão amarrado com barbante mostrando pó fino avermelhado.
+**Fonte:** adaptacao/oficinas-da-troca
+
+## OFI-ITM-12 — Casaco Pesado Forrado de Briggs
+`tipo: comum · sistema: alquimia · rank: C · cultura: Oficinas da Troca (Fullmetal Alchemist) · coleção: OFICINAS_ITENS`
+**Tipo:** comum
+**Sistema:** alquimia
+**Origem:** Fortaleza de Briggs
+**Quem usa:** Sentinelas do norte.
+**Feito por:** Alfaiates da muralha
+**Efeito:** Suporta ventos cortantes e neve funda mantendo mobilidade nos ombros.
+**Custo e limite:** Quente demais em mares tropicais.
+**Falsificação:** Forro sintético barato não segura geada longa.
+**Aparência:** Sobretudo cinzento escuro grosso com gola de pele simples clara e botões firmes.
+**Fonte:** adaptacao/oficinas-da-troca
+
+## OFI-ITM-13 — Mola Reforçada de Latão
+`tipo: peca_navio · sistema: alquimia · rank: B · cultura: Oficinas da Troca (Fullmetal Alchemist) · coleção: OFICINAS_ITENS`
+**Tipo:** peca_navio
+**Sistema:** alquimia
+**Origem:** Rush Valley (Oficinas)
+**Quem usa:** Navios de vapor e balsas.
+**Feito por:** Mestres mecânicos
+**Efeito:** Suaviza o esforço do leme e mantém travas de carga firmes em tempestade.
+**Custo e limite:** Pede limpeza após longas semanas no sal.
+**Falsificação:** Metal fraco cede já na primeira curva fechada.
+**Aparência:** Conjunto robusto de molas grossas douradas foscas dentro de pequena bandeja de madeira.
+**Fonte:** adaptacao/oficinas-da-troca
+
+## OFI-ITM-14 — Caldeira Compacta de Vapor Limpo
+`tipo: peca_navio · sistema: alquimia · rank: A · cultura: Oficinas da Troca (Fullmetal Alchemist) · coleção: OFICINAS_ITENS`
+**Tipo:** peca_navio
+**Sistema:** alquimia
+**Origem:** Mina do Vapor Vermelho
+**Quem usa:** Barcos de patrulha.
+**Feito por:** Engenheiros navais
+**Efeito:** Dá impulso extra constante para manobrar em canais estreitos.
+**Custo e limite:** Exige carvão seco e checagem regular da válvula.
+**Falsificação:** Latão fino vaza vapor já no aquecimento.
+**Aparência:** Cilindro robusto de cobre escuro com pequeno manômetro redondo limpo e alça lateral.
+**Fonte:** adaptacao/oficinas-da-troca
+
+## OFI-ITM-15 — Frasco de Pó de Carvão Seco
+`tipo: consumivel · sistema: alquimia · rank: E · cultura: Oficinas da Troca (Fullmetal Alchemist) · coleção: OFICINAS_ITENS`
+**Tipo:** consumivel
+**Sistema:** alquimia
+**Origem:** Porto de Lioren
+**Quem usa:** Oficinas e viajantes.
+**Feito por:** Carvoeiros locais
+**Efeito:** Útil tanto para desenhar círculos quanto para secar óleo derramado no convés.
+**Custo e limite:** Sujado por água perde função imediatamente.
+**Falsificação:** Terra úmida não mancha liso igual ao pó fino.
+**Aparência:** Garrafinha curta de vidro claro com rolha simples cheia de pó preto seco.
+**Fonte:** adaptacao/oficinas-da-troca
+
+## OFI-ITM-16 — Óculos Simples de Solda
+`tipo: ferramenta · sistema: alquimia · rank: D · cultura: Oficinas da Troca (Fullmetal Alchemist) · coleção: OFICINAS_ITENS`
+**Tipo:** ferramenta
+**Sistema:** alquimia
+**Origem:** Laboratório de East City
+**Quem usa:** Ferreiros e alquimistas.
+**Feito por:** Oficina técnica
+**Efeito:** Protege os olhos contra fagulhas e brilho intenso de alquimia.
+**Custo e limite:** Escurece demais para uso noturno.
+**Falsificação:** Vidro comum não reduz clarão nem suporta calor.
+**Aparência:** Óculos redondos de aro escuro com lentes verdes grossas e tira firme de couro.
+**Fonte:** adaptacao/oficinas-da-troca
+
+## OFI-ITM-17 — Selante de Couro para Junções
+`tipo: ferramenta · sistema: alquimia · rank: D · cultura: Oficinas da Troca (Fullmetal Alchemist) · coleção: OFICINAS_ITENS`
+**Tipo:** ferramenta
+**Sistema:** alquimia
+**Origem:** Porto das Próteses de Latão
+**Quem usa:** Mecânicos e marujos.
+**Feito por:** Artesãos locais
+**Efeito:** Veda costuras de bolsa, botas e mangas contra umidade de mar aberto.
+**Custo e limite:** Derrete se encostar direto em brasa.
+**Falsificação:** Gordura comum cheira forte e não seca firme.
+**Aparência:** Lata baixa escura aberta mostrando cera amarelada clara com pequeno pincel ao lado.
+**Fonte:** adaptacao/oficinas-da-troca
+
+## OFI-ITM-18 — Fragmento Vermelho Fosco
+`tipo: artefato · sistema: alquimia · rank: S · cultura: Oficinas da Troca (Fullmetal Alchemist) · coleção: OFICINAS_ITENS`
+**Tipo:** artefato
+**Sistema:** alquimia
+**Origem:** Recife da Troca Proibida
+**Quem usa:** Pesquisadores e conselheiros.
+**Feito por:** Origem obscura
+**Efeito:** Raridade antiga cercada de medo; estudiosos disputam apenas examiná-la com segurança.
+**Custo e limite:** Carregá-la traz risco extremo de atrair ganância e intriga pesada.
+**Falsificação:** Vidro vermelho comum não aquece suavemente na mão.
+**Aparência:** Pequena pedra irregular vermelha profunda opaca guardada dentro de caixa forrada de veludo cinza.
+**Fonte:** fma.fandom.com/wiki/Philosopher%27s_Stone

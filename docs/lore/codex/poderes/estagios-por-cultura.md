@@ -255,3 +255,21 @@
 **Virada do quinto estágio:** O topo desafia até horrores antigos usando teimosia, preparo e confiança mútua.
 **Sinal do dom:** O vento esfria e o aço pesado repousa firme quando a presença ruim se aproxima.
 **Fonte:** berserk.fandom.com/wiki/Apostle
+
+## OFI-EST-alquimista-de-estado — Carreira de Alquimista de Estado
+`sistema: alquimia · cultura: Oficinas da Troca (Fullmetal Alchemist) · coleção: OFICINAS_ESTAGIOS`
+**Estágios:** Aprendiz de Giz → Candidato Técnico → Portador do Relógio → Alquimista de Campo → Mestre de Estado
+**Virada do terceiro estágio:** Consertar um cais ou salvar civis sob prazo curto prova mais que exame em sala limpa.
+**Virada do quarto estágio:** Falta aprender a recusar ordens injustas mesmo diante de patente maior.
+**Virada do quinto estágio:** O grau máximo exige manter ciência fiel à vida humana sem buscar atalho cruel.
+**Sinal do dom:** O relógio de prata bate regular enquanto a poeira de giz sobe firme do desenho.
+**Fonte:** fma.fandom.com/wiki/State_Alchemist
+
+## OFI-EST-mestre-da-troca — Domínio da Troca Equivalente
+`sistema: alquimia · cultura: Oficinas da Troca (Fullmetal Alchemist) · coleção: OFICINAS_ESTAGIOS`
+**Estágios:** Risco em Papel → Círculo Estável → Transmutação Rápida → Leitura de Matéria → Mestre da Troca
+**Virada do terceiro estágio:** Saber exatamente o que não pode ser trocado separa o sábio do imprudente.
+**Virada do quarto estágio:** Falta unir cálculo frio e compaixão prática em situações de pânico real.
+**Virada do quinto estágio:** O topo corrige estruturas inteiras com precisão limpa usando apenas o disponível.
+**Sinal do dom:** Faíscas azuladas correm silenciosas pelas linhas de giz antes da matéria mudar.
+**Fonte:** fma.fandom.com/wiki/Alchemy

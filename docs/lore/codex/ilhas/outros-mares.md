@@ -985,6 +985,10 @@ Códex: `ORG-004`
 **Marca visível:** Círculos de giz antigo ainda aparecem queimados na pedra branca no meio dos escombros.
 **Discordância:** Sucateiros juram que ainda há livros valiosos sob os destroços; quem viu o rebote garante que nada ali vale o risco de virar pedra.
 **Ditado local:** "No Recife da Troca, quem desenha no chão não sai andando."
+**Subcultura:** Arquivos Ocultos da Sociedade do Ouro
+**Clima:** Névoa salgada densa acima de pedras vermelhas riscadas por ondas pesadas
+**Vizinhos e rotas:** Ponto afastado evitado por balsas regulares entre o West Blue e a Grand Line
+**Rivalidades:** Fiscais honestos vigiam a enseada tentando impedir contrabando de notas antigas
 
 ## atlas-torre-do-trevo-rachado-posto-de-anti-magia — Torre do Trevo Rachado (Posto de Anti-Magia)
 `mar: Portal do Inferno · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -1307,6 +1311,10 @@ Códex: `ORG-004`
 **Marca visível:** A fenda funda na pedra branca cruza o chão inteiro bem debaixo do arco cinzento vazio.
 **Discordância:** Alquimistas de cima discutem se o arco já abriu passagem para algum lugar ou se foi só monumento de um fracasso antigo.
 **Ditado local:** "Porta quebrada não abre caminho; só cobra entrada."
+**Subcultura:** Arquivos Ocultos da Sociedade do Ouro
+**Clima:** Vento seco frio assoprando sobre arcos partidos de pedra branca
+**Vizinhos e rotas:** Ruína antiga ligada a boatos sobre o Portão da Verdade do Abismo
+**Rivalidades:** Estudiosos de Xing e Central discutem se o local deve ser selado ou estudado
 
 ## atlas-torre-do-grimorio-de-cinco-folhas-negras — Torre do Grimório de Cinco Folhas Negras
 `mar: Inferno · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -1617,3 +1625,30 @@ Códex: `MYS-001`, `EVT-006`
 **História:** Ruína sombria descrita em registros proibidos perto da fenda inferior.
 **Fonte:** berserk.fandom.com/wiki/God_Hand
 [mestre] **Segredo:** O círculo de pedra central só se mostra visível em noites fechadas sem lua.
+
+## OFI-ZNP-laboratorio-cinco-subsolo — Laboratório Cinco do Subsolo
+`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · zona: Zona Perigosa · tier: SS · coleção: OFICINAS_ZONAS`
+**Autoridade:** Interditado por guardas discretos de Central.
+**Perigo ambiental:** Galpões vazios de concreto úmido, armadilhas antigas de ferro e ar pesado cheirando a enxofre.
+**Criaturas e eventos:** Criaturas envolvidas: Autômato de Ferro e Homúnculo Sombra Pequeno. Eventos: alarme velho, desabamento e documento escondido.
+**História:** Antiga ala de pesquisa fechada após suspeitas de uso proibido de matéria viva.
+**Fonte:** fma.fandom.com/wiki/Fifth_Laboratory
+[mestre] **Segredo:** As passagens inferiores ligam diretamente aos túneis antigos abaixo das docas.
+
+## OFI-ZNP-portao-da-verdade-abismo — Portão da Verdade do Abismo
+`mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · zona: Zona Perigosa · tier: SSS · coleção: OFICINAS_ZONAS`
+**Autoridade:** Nenhuma autoridade humana; vigiado apenas à distância.
+**Perigo ambiental:** Câmara subterrânea branca quase vazia onde a pressão mental cobra preço imediato de quem força a troca.
+**Criaturas e eventos:** Criaturas envolvidas: Homúnculo Sombra Pequeno. Eventos: silêncio súbito, pane de relógio e teste moral severo.
+**História:** Marco ancestral cercado por lendas de alquimistas que perderam parte do próprio corpo ao tentar burlar a lei.
+**Fonte:** fma.fandom.com/wiki/Gate_of_Truth
+[mestre] **Segredo:** Nenhuma moeda ou atalho compra saída limpa ali; só renunciar à arrogância abre retorno.
+
+## OFI-ZNP-tuneis-do-circulo-nacional — Túneis do Círculo Nacional
+`mar: North Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · zona: Zona Perigosa · tier: SS · coleção: OFICINAS_ZONAS`
+**Autoridade:** Patrulhado em partes pela guarnição de Briggs.
+**Perigo ambiental:** Galerias imensas escuras cavadas sob o nível do mar sujeitas a infiltrações e ecos metálicos.
+**Criaturas e eventos:** Criaturas envolvidas: Serpente de Mina e Quimera Urso de Briggs. Eventos: rachadura súbita, fumaça quente e emboscada.
+**História:** Obra clandestina escavada por gerações para ligar pontos estratégicos das ilhas.
+**Fonte:** fma.fandom.com/wiki/Amestrian_Transmutation_Circle
+[mestre] **Segredo:** Sinais gravados nas vigas revelam exatamente onde as junções principais ainda vibram.

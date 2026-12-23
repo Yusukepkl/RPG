@@ -63,3 +63,83 @@
 [mestre] **Escolha A 4:** O brinquedo anda em círculos e atropela o pé do capitão. O menino acha perfeito.
 [mestre] **Escolha B 4:** O bando desenha o navio. Uma menina corrige o mastro, com paciência.
 <!-- dados: {"_col":"CULTURE_EVENTS","_ord":91,"id":"EVC-092","culture":9,"scope":"festa","title":"Noite do Giz na Praça","regions":["South Blue"],"figures":["PESSOA-ARLETE-SAMPAIO"],"t":{"sinal":"§Sinal","a":["Procurar uma mola na sucata do porão","Tem muita sucata","dia","§Escolha A 4",1],"b":["Desenhar alguma coisa","Bota nenhuma pisa em desenho","","§Escolha B 4",1,["alegria"]]}} -->
+
+## OFI-EV-01 — Torta Quente na Varanda
+`cultura: Oficinas da Troca (Fullmetal Alchemist) · região: West Blue · tipo: encontro · figuras: OFI-ORG-04 · coleção: OFICINAS_EVENTOS`
+[mestre] **Sinal:** Cheiro doce de maçã assada atravessa a estrada em {ilha} enquanto {1} chama viajantes cansados para a mesa.
+[mestre] **Escolha A 1:** Aceitar um pedaço e ajudar a fechar a cerca da horta
+[mestre] **Escolha A 4:** O lanche simples anima o dia e rende leite fresco para bordo.
+[mestre] **Escolha B 1:** Trocar sal fino por queijo curado caseiro
+[mestre] **Escolha B 4:** Os dois lados ficam contentes com a troca honesta.
+[mestre] **Escolha C 1:** Dizer que vila pequena não tem nada de útil
+[mestre] **Escolha C 4:** A varanda fecha calma deixando a comida para os vizinhos.
+
+## OFI-EV-02 — Arroz Picante no Cais
+`cultura: Oficinas da Troca (Fullmetal Alchemist) · região: Grand Line · tipo: encontro · figuras: OFI-CAN-ling-yao · coleção: OFICINAS_EVENTOS`
+[mestre] **Sinal:** Diante de cinco tigelas vazias em {ilha}, {1} sorri tranquilo perguntando se alguém conhece restaurante bom.
+[mestre] **Escolha A 1:** Dividir uma refeição sincera ouvindo sobre Xing
+[mestre] **Escolha A 4:** O papo animado rende ótima dica sobre rotas calmas do oriente.
+[mestre] **Escolha B 1:** Pagar a conta pendente antes do dono reclamar
+[mestre] **Escolha B 4:** A gratidão sincera garante ajuda futura se o barco precisar.
+[mestre] **Escolha C 1:** Rir da fome exagerada e fechar a carteira
+[mestre] **Escolha C 4:** O sorriso permanece educado mas a conversa acaba rápido.
+
+## OFI-EV-03 — Peça Frouxa no Convés
+`cultura: Oficinas da Troca (Fullmetal Alchemist) · região: West Blue · tipo: encontro · figuras: OFI-CAN-sig-curtis · coleção: OFICINAS_EVENTOS`
+[mestre] **Sinal:** Encostado na loja limpa de {ilha}, {1} ergue um barril inteiro com um único braço elogiando trabalho honesto.
+[mestre] **Escolha A 1:** Ajudar a alinhar caixas com esforço sincero
+[mestre] **Escolha A 4:** Um aperto de mão forte sela amizade franca.
+[mestre] **Escolha B 1:** Pedir conselho simples sobre postura de carga
+[mestre] **Escolha B 4:** As poucas palavras diretas poupam dores nas costas.
+[mestre] **Escolha C 1:** Gabar-se sem nunca ajudar a levantar peso
+[mestre] **Escolha C 4:** Um olhar calmo basta para encerrar a conversa.
+
+## OFI-EV-04 — Chá de Ervas em Xing
+`cultura: Oficinas da Troca (Fullmetal Alchemist) · região: Grand Line · tipo: encontro · figuras: OFI-CAN-may-chang · coleção: OFICINAS_EVENTOS`
+[mestre] **Sinal:** Acomodando papéis finos sobre o banco em {ilha}, {1} examina uma pequena panda curiosa perto do muro.
+[mestre] **Escolha A 1:** Trazer um broto fresco com cuidado sem assustar o bicho
+[mestre] **Escolha A 4:** A simpatia abre conversa gentil sobre técnicas de cura.
+[mestre] **Escolha B 1:** Perguntar sobre caminhos seguros fora dos canais
+[mestre] **Escolha B 4:** A resposta atenciosa evita bancos rasos adiante.
+[mestre] **Escolha C 1:** Tentar pegar o animal pelo pescoço para brincar
+[mestre] **Escolha C 4:** Um risco fino no chão manda o curioso dar três passos atrás.
+
+## OFI-EV-05 — Alarme Velho no Subsolo
+`cultura: Oficinas da Troca (Fullmetal Alchemist) · região: West Blue · tipo: zona_perigosa · figuras: OFI-ORG-25 · coleção: OFICINAS_EVENTOS`
+[mestre] **Sinal:** Luz vermelha fraca pisca na parede úmida em {ilha}; {1} manda conferir cordas antes de seguir.
+[mestre] **Escolha A 1:** Avançar devagar testando cada laje com vara
+[mestre] **Escolha A 4:** Ninguém dispara armadilha antiga na descida.
+[mestre] **Escolha B 1:** Recuar rápido trazendo notas já achadas
+[mestre] **Escolha B 4:** A prudência salva tempo e evita encontro com máquinas.
+[mestre] **Escolha C 1:** Correr adiante tentando abrir sala trancada
+[mestre] **Escolha C 4:** O piso cede leve machucando a perna sem recompensa.
+
+## OFI-EV-06 — Silêncio no Portão Branco
+`cultura: Oficinas da Troca (Fullmetal Alchemist) · região: Grand Line · tipo: zona_perigosa · figuras: OFI-ORG-29 · coleção: OFICINAS_EVENTOS`
+[mestre] **Sinal:** O relógio de bolso para sozinho perto de {ilha}, enquanto {1} lembra que nada ali sai de graça.
+[mestre] **Escolha A 1:** Deixar oferenda simbólica simples e recuar sereno
+[mestre] **Escolha A 4:** A saída permanece limpa sem cobrança severa.
+[mestre] **Escolha B 1:** Marcar o caminho externo com giz branco
+[mestre] **Escolha B 4:** A disciplina mantém a cabeça calma no vazio.
+[mestre] **Escolha C 1:** Forçar entrada buscando atalho proibido
+[mestre] **Escolha C 4:** A pressão tonteia forte obrigando fuga imediata.
+
+## OFI-EV-07 — Vazamento nos Túneis
+`cultura: Oficinas da Troca (Fullmetal Alchemist) · região: North Blue · tipo: zona_perigosa · figuras: OFI-ORG-21 · coleção: OFICINAS_EVENTOS`
+[mestre] **Sinal:** Água gelada vaza de fenda nova em {ilha} enquanto {1} segura a lanterna firme sobre as vigas.
+[mestre] **Escolha A 1:** Ajudar a travar madeira firme contra a rachadura
+[mestre] **Escolha A 4:** O reforço aguenta até os técnicos chegarem.
+[mestre] **Escolha B 1:** Avisar rápido as equipes da superfície
+[mestre] **Escolha B 4:** Todos evacuam sem perda antes do alagamento.
+[mestre] **Escolha C 1:** Puxar um pedaço de metal solto da parede
+[mestre] **Escolha C 4:** A pressão molha tudo atrasando a saída.
+
+## OFI-EV-08 — Gelo e Disciplina
+`cultura: Oficinas da Troca (Fullmetal Alchemist) · região: North Blue · tipo: encontro · figuras: OFI-CAN-olivier-mira-armstrong · coleção: OFICINAS_EVENTOS`
+[mestre] **Sinal:** Acima do vento duro de {ilha}, {1} observa os recrutas treinando sem tirar a mão do sabre.
+[mestre] **Escolha A 1:** Responder direto com postura firme e sem bajulação
+[mestre] **Escolha A 4:** A franqueza ganha respeito raro da comandante.
+[mestre] **Escolha B 1:** Mostrar relatórios limpos sobre rotas da costa
+[mestre] **Escolha B 4:** O aviso prático rende abrigo seguro na muralha.
+[mestre] **Escolha C 1:** Citar títulos nobres exigindo privilégio
+[mestre] **Escolha C 4:** A ordem seca aponta o portão de saída na neve.

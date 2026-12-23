@@ -3398,3 +3398,13 @@ Códex: `MYS-004`, `ITEM-018`
 **Clima e vizinhos:** Manhãs frescas de neblina rala e tardes claras calmas.
 **Rivalidades:** Acolhe viajantes sérios mas teme curiosos descuidados.
 **Fonte:** berserk.fandom.com/wiki/Enoch_Village
+
+## OFI-ILH-fortaleza-de-briggs — Fortaleza de Briggs
+`mar: North Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · subcultura: Muralha e Tropas de Briggs · tier: A–SS · tipo: ilha · coleção: OFICINAS_ILHAS`
+**Autoridade:** Alta comandante e guarnição veterana
+**Economia:** Aço frio, peles, combustível e proteção de fronteira
+**Conflito atual:** Resiste a interferências burocráticas de Central defendendo autonomia prática.
+**História:** Muralha enorme de pedra cinzenta cravada em pico nevado acima de doca protegida.
+**Clima e vizinhos:** Neve quase o ano inteiro com ventos duros constantes.
+**Rivalidades:** Rivalidade fria com oficiais de salão vindos da capital.
+**Fonte:** fma.fandom.com/wiki/Briggs

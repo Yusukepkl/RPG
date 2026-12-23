@@ -522,6 +522,7 @@
 **Troca:** Oficinas livres fornecem gesso, ferramentas sem ferro e livros de química; atóis fornecem resina, algas e peixe seco.
 **Pelas costas:** "Alquimista com patente estatal carimba gente do mesmo jeito que carimba chapa de latão."
 **Cena de porto:** No Oásis de Marfim, um zelador de cisterna troca cimento fino por máscaras de mergulho trazidas da Fenda Azul.
+**História do laço:** Oficinas independentes acolhem jovens diferentes sem pedir registro oficial.
 
 ## Oficinas da Troca × Portos de Detetives
 **Tom:** comércio
@@ -529,6 +530,7 @@
 **Troca:** Oficinas vendem limas de aço, engrenagens e chaves de registro; portos vendem lona encerada, café e contratos de seguro.
 **Pelas costas:** "Chaveiro da Baía da Gárgula abre em dois segundos o cadeado que levou uma semana para fundir no sul."
 **Cena de porto:** Na Baía da Gárgula, uma aprendiz de chaveira compra limas finas direto da mala de uma barqueira do Porto das Próteses.
+**História do laço:** Detetives contratam peritos químicos para desvendar fraudes em docas antigas.
 
 ## Atóis dos Despertos × Portos de Detetives
 **Tom:** aliança
@@ -617,3 +619,12 @@
 **Pelas costas:** "Os nobres de bandeira brilhante sempre deixam a conta do cerco para quem segura o escudo."
 **Cena de porto:** Na doca fria de pedra, um ferreiro de avental escuro pesa minério enquanto um emissário de Noxus observa sem sorrir.
 **História do laço:** Um contrato quebrado numa ponte antiga deixou ambas as frotas desconfiando até de recados simples.
+
+## OFI-LAC-runeterra — Oficinas da Troca × Runeterra
+`cultura: Oficinas da Troca (Fullmetal Alchemist) · par: Runeterra · coleção: OFICINAS_LACOS`
+**Tom:** comércio
+**Motivo:** Engenheiros de Rush Valley e inventores de Piltover compartilham paixão por engrenagens limpas e próteses úteis.
+**Troca:** Molas finas de latão, vidros de precisão, relógios, óleo para frio e cadernos de cálculo.
+**Pelas costas:** "Os inventores de lá exageram no brilho dourado, mas fazem parafuso que não solta em tempestade."
+**Cena de porto:** Numa bancada aberta perto do guindaste, uma mecânica de bandana compara molas finas com uma aprendiz de Piltover.
+**História do laço:** Uma feira técnica conjunta salvou rotas mercantes no inverno ao padronizar peças de leme.

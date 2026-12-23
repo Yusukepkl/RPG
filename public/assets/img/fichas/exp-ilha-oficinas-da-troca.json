@@ -1,0 +1,98 @@
+[
+  {
+    "id": "OFI-ILH-central-cais-do-comando",
+    "nome": "Central (Cais do Comando)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/west-blue.md",
+    "aparencia": "Avenidas amplas de pedra clara, edifícios simétricos altos com estação de ferro e cais alinhado sob céu limpo temperado, embarcações de balsa ao longe sem gente em foco. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "OFI-ILH-rush-valley-oficinas",
+    "nome": "Rush Valley (Oficinas)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/west-blue.md",
+    "aparencia": "Encostas íngremes cheias de casas claras com placas metálicas, torres de vento girando e vitrines de latão brilhando sob sol ameno em vale seco aberto. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional. Céu típico da estação e águas abertas em volta.",
+    "arquivo": null
+  },
+  {
+    "id": "OFI-ILH-resemble-vila-do-ferro",
+    "nome": "Resemble (Vila do Ferro)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/west-blue.md",
+    "aparencia": "Colinas verdes calmas com moinhos girando devagar, pequenas casas de madeira clara e riacho limpo descendo até píer humilde sob céu azul suave de verão. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "OFI-ILH-ilha-de-yock-treino",
+    "nome": "Ilha de Yock (Campo de Treino)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/west-blue.md",
+    "aparencia": "Pequena ilha boscosa verde cercada por águas claras calmas, acampamento simples de pedra junto a rio limpo e praia deserta silenciosa sob sol fresco. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional. Céu típico da estação e águas abertas em volta.",
+    "arquivo": null
+  },
+  {
+    "id": "OFI-ILH-laboratorio-de-east-city",
+    "nome": "Laboratório de East City",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/west-blue.md",
+    "aparencia": "Cais de tijolo vermelho escuro junto a galpões quadrados altos e chaminés lançando fumaça leve cinzenta sob névoa matinal rala e água calma. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "OFI-ILH-fortaleza-de-briggs",
+    "nome": "Fortaleza de Briggs",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/north-blue.md",
+    "aparencia": "Muralha colossal de pedra cinzenta cravada em pico coberto de neve branca espessa acima de doca protegida contra gelo flutuante sob céu frio cinza. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional. Céu típico da estação e águas abertas em volta.",
+    "arquivo": null
+  },
+  {
+    "id": "OFI-ILH-ishval-ruinas-secas",
+    "nome": "Ishval (Ruínas Secas)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/south-blue.md",
+    "aparencia": "Planaltos ocres secos com muros antigos restaurados pedra por pedra, poços protegidos por sombra de pano claro e mar azul brilhante sob sol forte. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "OFI-ILH-porto-de-lioren",
+    "nome": "Porto de Lioren",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/south-blue.md",
+    "aparencia": "Casas claras amontoadas sob grande estátua antiga rachada junto ao cais seco, colinas áridas atrás e barcos leves atracados sob céu limpo quente. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional. Céu típico da estação e águas abertas em volta.",
+    "arquivo": null
+  },
+  {
+    "id": "OFI-ILH-cais-de-xing-oriente",
+    "nome": "Cais de Xing (Oriente)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/grand-line.md",
+    "aparencia": "Docas amplas enfeitadas com arcos vermelhos limpos, jardins altos verdes e pavilhões de papel sobre canal manso banhado por luz suave da tarde. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "OFI-ZNP-laboratorio-cinco-subsolo",
+    "nome": "Laboratório Cinco do Subsolo",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/outros-mares.md",
+    "aparencia": "Complexo antigo abandonado de concreto cinza úmido parcialmente rachado sob céu fechado, portões escuros de ferro travados junto a cais solitário vazio. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional. Céu típico da estação e águas abertas em volta.",
+    "arquivo": null
+  },
+  {
+    "id": "OFI-ZNP-portao-da-verdade-abismo",
+    "nome": "Portão da Verdade do Abismo",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/outros-mares.md",
+    "aparencia": "Grande arco branco liso esculpido no centro de vasta fenda de pedra clara envolta em silêncio e névoa fina imóvel acima de mar parado. Vista ampla a partir do mar com horizonte limpo, luz própria da região e nenhuma pessoa em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "OFI-ZNP-tuneis-do-circulo-nacional",
+    "nome": "Túneis do Círculo Nacional",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/outros-mares.md",
+    "aparencia": "Boca escura enorme de galeria cavada na encosta costeira de pedra cinza com trilhos gastos e vapor frio escapando sobre mar agitado cinzento. Enquadramento aberto marítimo destacando o marco principal sob o céu típico do clima regional. Céu típico da estação e águas abertas em volta.",
+    "arquivo": null
+  }
+]

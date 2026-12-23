@@ -855,3 +855,45 @@
 **Limite:** Vulnerável a golpes pesados diretos em espaço aberto sem fuga.
 **Quem usa:** Silat e batedores Kushan.
 **Fonte:** berserk.fandom.com/wiki/Silat
+
+## OFI-VIA-automail-e-mecanica — Automail e Engenharia de Latão
+`sistema: alquimia · cultura: Oficinas da Troca (Fullmetal Alchemist) · raridade: comum · coleção: OFICINAS_VIAS`
+**Resumo:** Integra próteses mecânicas resistentes, molas e ajustes rápidos para combate e ofício.
+**Limite:** Enferruja na maresia e trava no frio extremo sem óleo apropriado.
+**Quem usa:** Edward Elric, Winry Rockbell e Lan Fan.
+**Fonte:** fma.fandom.com/wiki/Automail
+
+## OFI-VIA-alcahestria-de-corrente — Alcahestria das Correntes do Solo
+`sistema: alquimia · cultura: Oficinas da Troca (Fullmetal Alchemist) · raridade: incomum · coleção: OFICINAS_VIAS`
+**Resumo:** Usa marcas leves de papel para mover energia natural do chão em cura e defesa à distância.
+**Limite:** Depende de calma mental e piso firme sem interferência severa.
+**Quem usa:** May Chang e mestres de Xing.
+**Fonte:** fma.fandom.com/wiki/Alkahestry
+
+## OFI-VIA-alquimia-de-chama — Alquimia de Chama e Ar
+`sistema: alquimia · cultura: Oficinas da Troca (Fullmetal Alchemist) · raridade: rara · coleção: OFICINAS_VIAS`
+**Resumo:** Manipula oxigênio seco com luva de faísca criando labaredas direcionadas com precisão.
+**Limite:** Inútil em chuva forte ou umidade alta que apague a fagulha.
+**Quem usa:** Roy Mustang.
+**Fonte:** fma.fandom.com/wiki/Flame_Alchemy
+
+## OFI-VIA-alquimia-de-deconstrucao — Alquimia de Desmonte Rápido
+`sistema: alquimia · cultura: Oficinas da Troca (Fullmetal Alchemist) · raridade: incomum · coleção: OFICINAS_VIAS`
+**Resumo:** Interrompe a transmutação no meio separando pedra, ferro ou tecido em instantes.
+**Limite:** Exige contato direto firme e conhecimento da composição do alvo.
+**Quem usa:** Scar e Kimblee.
+**Fonte:** fma.fandom.com/wiki/Scar
+
+## OFI-VIA-alquimia-de-terra-ferro — Alquimia de Terra e Aço
+`sistema: alquimia · cultura: Oficinas da Troca (Fullmetal Alchemist) · raridade: comum · coleção: OFICINAS_VIAS`
+**Resumo:** Reorganiza pedras, tijolos e barras de metal criando escudos, pontes ou lanças curtas.
+**Limite:** Só funciona com matéria já presente no chão ou no próprio equipamento.
+**Quem usa:** Edward, Alphonse e Alex Louis Armstrong.
+**Fonte:** fma.fandom.com/wiki/Alchemy
+
+## OFI-VIA-quimera-e-sintese — Síntese e Estudos de Quimera
+`sistema: alquimia · cultura: Oficinas da Troca (Fullmetal Alchemist) · raridade: rara · coleção: OFICINAS_VIAS`
+**Resumo:** Pesquisa proibições de mistura biológica buscando resistência e sentidos aguçados.
+**Limite:** Carrega custo ético e risco extremo de instabilidade sem preparo longo.
+**Quem usa:** Pesquisadores renegados e antigos experimentos.
+**Fonte:** fma.fandom.com/wiki/Chimera

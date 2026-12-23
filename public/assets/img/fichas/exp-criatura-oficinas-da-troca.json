@@ -1,0 +1,98 @@
+[
+  {
+    "id": "OFI-BST-quimera-cao-de-guarda",
+    "nome": "Cão Rastreador de Síntese",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/oficinas-da-troca.md",
+    "aparencia": "Cão grande peludo cinzento claro de olhar melancólico parado quieto perto de galpão úmido de tijolo, ao lado de barril gasto de madeira para referência de porte. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
+    "arquivo": null
+  },
+  {
+    "id": "OFI-BST-quimera-urso-briggs",
+    "nome": "Urso Blindado de Briggs",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/oficinas-da-troca.md",
+    "aparencia": "Urso imenso de ombros largos e pelagem cinzenta espessa em trilha nevada de montanha, ao lado de trenó pequeno de madeira abandonado para escala. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
+    "arquivo": null
+  },
+  {
+    "id": "OFI-BST-quimera-leao-sombra",
+    "nome": "Leão de Névoa do Túnel",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/oficinas-da-troca.md",
+    "aparencia": "Felino robusto cinzento escuro com juba curta parado atento em corredor de tijolo escuro, junto a lanterna pequena pousada no chão para escala. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real. Ambiente natural amplo e proporção visível ao lado.",
+    "arquivo": null
+  },
+  {
+    "id": "OFI-BST-quimera-sapo-pantano",
+    "nome": "Sapo de Fenda Úmida",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/oficinas-da-troca.md",
+    "aparencia": "Sapo grande verde-acinzentado agachado sobre laje molhada perto de canal escuro, ao lado de chave inglesa caída próxima para indicar tamanho. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte. Ambiente natural amplo e proporção visível ao lado.",
+    "arquivo": null
+  },
+  {
+    "id": "OFI-BST-automato-de-ferro",
+    "nome": "Autômato Guardião de Ferro",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/oficinas-da-troca.md",
+    "aparencia": "Armadura cinzenta pesada articulada de pé imóvel diante de porta de aço velha, com caixa pequena de madeira ao lado para escala. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real. Ambiente natural amplo e proporção visível ao lado.",
+    "arquivo": null
+  },
+  {
+    "id": "OFI-BST-lobo-de-briggs",
+    "nome": "Lobo Branco das Encostas",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/oficinas-da-troca.md",
+    "aparencia": "Lobo alto de pelagem branca espessa parado calmo sobre neve limpa entre pinheiros frios, ao lado de saco de lona para escala. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte. Ambiente natural amplo e proporção visível ao lado.",
+    "arquivo": null
+  },
+  {
+    "id": "OFI-BST-serpente-de-mina",
+    "nome": "Serpente de Mina de Vapor",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/oficinas-da-troca.md",
+    "aparencia": "Serpente média escura avermelhada enrolada sobre tubulação metálica quente soltando vapor ralo, ao lado de martelo pequeno pousado próximo para escala. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real. Ambiente natural amplo e proporção visível ao lado.",
+    "arquivo": null
+  },
+  {
+    "id": "OFI-BST-cavalo-de-carga-resemble",
+    "nome": "Cavalo de Carga de Resemble",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/oficinas-da-troca.md",
+    "aparencia": "Cavalo castanho robusto de crina escura parado tranquilo em pasto verde cercado de madeira clara, perto de balde de madeira para escala. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte. Ambiente natural amplo e proporção visível ao lado.",
+    "arquivo": null
+  },
+  {
+    "id": "OFI-BST-falcao-de-ishval",
+    "nome": "Falcão das Ruínas Secas",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/oficinas-da-troca.md",
+    "aparencia": "Falcão claro de asas longas pousado atento sobre muro ocre restaurado sob sol forte, ao lado de cantil simples para referência de porte. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real. Ambiente natural amplo e proporção visível ao lado.",
+    "arquivo": null
+  },
+  {
+    "id": "OFI-BST-homunculo-sombra-pequeno",
+    "nome": "Sombra Rasteira do Círculo",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/oficinas-da-troca.md",
+    "aparencia": "Silhueta baixa escura quase lisa saindo de fenda em piso branco liso, junto a relógio de bolso caído ao lado para mostrar escala. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
+    "arquivo": null
+  },
+  {
+    "id": "OFI-BST-urso-das-neves-norte",
+    "nome": "Urso Claro de Fronteira",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/oficinas-da-troca.md",
+    "aparencia": "Urso branco robusto caminhando lento em rocha nevada junto a praia gelada, diante de barril simples de madeira para referência de porte. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real. Ambiente natural amplo e proporção visível ao lado.",
+    "arquivo": null
+  },
+  {
+    "id": "OFI-BST-escorpiao-de-lioren",
+    "nome": "Escorpião Ocre de Lioren",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/oficinas-da-troca.md",
+    "aparencia": "Escorpião ocre claro apoiado sobre pedra seca ensolarada de pedreira antiga, ao lado de caneca pequena de lata para mostrar tamanho. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte. Ambiente natural amplo e proporção visível ao lado.",
+    "arquivo": null
+  }
+]

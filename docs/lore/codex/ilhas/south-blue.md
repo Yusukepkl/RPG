@@ -3084,6 +3084,10 @@ Códex: `CHAR-002`
 **Marca visível:** A primeira bigorna de latão polido continua presa na entrada da avenida como placa da Câmara.
 **Discordância:** Uns dizem que a Câmara protege a qualidade das peças; oficinas pequenas reclamam que ela cobra caro demais por licença.
 **Ditado local:** "Peça boa não aperta o osso nem falha no frio."
+**Subcultura:** Oficinas de Próteses de Rush Valley
+**Clima:** Sol firme quase todo dia misturado a fumaça fina clara das oficinas
+**Vizinhos e rotas:** Escala comercial movimentada do West Blue conectada a Rush Valley e Resemble
+**Rivalidades:** Oficinas competem por prazo e leveza sem deixar cair a qualidade
 
 ## atlas-mina-do-vapor-vermelho — Mina do Vapor Vermelho
 `mar: South Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3113,6 +3117,10 @@ Códex: `CHAR-002`
 **Marca visível:** Um guindaste antigo de ferro retorcido ainda fica parado ao lado do cais como aviso silencioso.
 **Discordância:** O quartel chama a cota de ordem necessária; os mineiros chamam de corrente sem cadeado.
 **Ditado local:** "No Vapor Vermelho, o apito manda mais que o sol."
+**Subcultura:** Muralha e Tropas de Briggs
+**Clima:** Ar frio cortante contrastando com nuvens quentes vermelhas saindo das chaminés
+**Vizinhos e rotas:** Rota industrial do North Blue abastecendo a Fortaleza de Briggs
+**Rivalidades:** Mineiros barram atravessadores que tentam forçar cotas acima do seguro
 
 ## atlas-cais-do-acougue-de-pedra — Cais do Açougue de Pedra
 `mar: South Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3142,6 +3150,10 @@ Códex: `CHAR-002`
 **Marca visível:** As argolas de ferro presas na parede externa do açougue ainda lembram onde os antigos penduravam peças para secar ao vento.
 **Discordância:** Os comerciantes se orgulham de não ter farda mandando no cais; viajantes desconfiam que a dona do açougue manda tanto quanto um quartel.
 **Ditado local:** "Aqui a balança é dura e a faca não erra o corte."
+**Subcultura:** Central e Quartéis de Amestris
+**Clima:** Chuva fina cinzenta cobrindo guindastes parados e lajes escuras úmidas
+**Vizinhos e rotas:** Doca austera usada para carga pesada e fiscalização severa
+**Rivalidades:** Povo local desconfia de qualquer barco militar atracando fora de hora
 
 ## atlas-baia-do-forno-doce — Baía do Forno Doce
 `mar: South Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3283,3 +3295,23 @@ Códex: `sn-07`
 **Clima e vizinhos:** Frio limpo quase todo o inverno e degelo breve no verão.
 **Rivalidades:** Respeitado por guerreiros que buscam foco sem distração.
 **Fonte:** adaptacao/serras-da-respiracao
+
+## OFI-ILH-ishval-ruinas-secas — Ishval (Ruínas Secas)
+`mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · subcultura: Sobreviventes e Exilados de Ishval · tier: C–S · tipo: ilha · coleção: OFICINAS_ILHAS`
+**Autoridade:** Anciões e conselho de reconstrução
+**Economia:** Cerâmica, tecidos leves, sal e ervas secas
+**Conflito atual:** Reergue casas pedra por pedra tentando curar lembranças da guerra passada.
+**História:** Planaltos ocres com paredes antigas restauradas e poços fundos protegidos.
+**Clima e vizinhos:** Calor seco de dia e noites frescas estreladas.
+**Rivalidades:** Cautela profunda diante de qualquer uniforme azul de Amestris.
+**Fonte:** fma.fandom.com/wiki/Ishval
+
+## OFI-ILH-porto-de-lioren — Porto de Lioren
+`mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · subcultura: Central e Quartéis de Amestris · tier: C–B · tipo: ilha · coleção: OFICINAS_ILHAS`
+**Autoridade:** Conselho civil reconduzido após quedas antigas
+**Economia:** Gesso, pedreiras, grãos e comércio costeiro
+**Conflito atual:** Aprender a reconstruir sem depender de promessas falsas de templos antigos.
+**História:** Casas claras amontoadas sob grande estátua antiga rachada junto ao cais seco.
+**Clima e vizinhos:** Sol forte quase constante e vento quente trazendo poeira.
+**Rivalidades:** Atrito leve entre crentes arrependidos e comerciantes apressados.
+**Fonte:** fma.fandom.com/wiki/Liore

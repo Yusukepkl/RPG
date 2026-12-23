@@ -4256,3 +4256,13 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Clima e vizinhos:** Clima suave ameno protegido de tempestades pesadas.
 **Rivalidades:** Evita envolver-se diretamente em guerras de reinos distantes.
 **Fonte:** berserk.fandom.com/wiki/Skellig
+
+## OFI-ILH-cais-de-xing-oriente — Cais de Xing (Oriente)
+`mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · subcultura: Clãs da Alcahestria de Xing · tier: A–SS · tipo: ilha · coleção: OFICINAS_ILHAS`
+**Autoridade:** Conselho de clãs e enviados imperiais
+**Economia:** Ervas raras, seda fina, porcelana e papel de rito
+**Conflito atual:** Casas nobres disputam rotas comerciais sem abrir guerra aberta.
+**História:** Docas amplas decoradas com arcos vermelhos, jardins altos e pavilhões de papel.
+**Clima e vizinhos:** Clima ameno úmido com brisa perfumada do canal.
+**Rivalidades:** Desconfiança moderada contra métodos bruscos de alquimia de Amestris.
+**Fonte:** fma.fandom.com/wiki/Xing
