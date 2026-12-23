@@ -1669,6 +1669,13 @@ function fullRereadIntegration() {
       '<div class="uvp-pwr-card">' + interactionRulesHtml() + '</div>';
   }
 
+  /** Fruta é um objeto que se desenha; o resto aparece pelo efeito descrito no registro. */
+  function powerThumb(r) {
+    const name = r.name || [r.sub, r.stage].filter(Boolean).join(', ') || r.id;
+    if (/ no mi\b/i.test(name)) return illustrationThumb('item', { name, kind: r.type });
+    return illustrationThumb('poder', { name, look: r.desc || r.description || r.effect || r.summary || [r.category, r.nature, r.systemLabel, r.sub].filter(Boolean).join(', ') });
+  }
+
   function renderHub(targetEl) {
     const el = targetEl || (typeof document !== 'undefined' ? document.getElementById('tab-poderes') : null);
     if (!el) return;
@@ -1715,7 +1722,7 @@ function fullRereadIntegration() {
           '</div>' +
         '</div>' +
         (pageItems.length
-          ? '<div class="uvp-pwr-grid">' + pageItems.map(r => curProv.renderCard(r)).join('') + '</div>'
+          ? '<div class="uvp-pwr-grid">' + pageItems.map(r => curProv.renderCard(r).replace(/^<div[^>]*>/, tag => tag + powerThumb(r))).join('') + '</div>'
           : '<div class="uvp-pwr-empty space-y-2"><div class="text-slate-200 font-semibold">Nenhum registro encontrado</div><div class="text-xs">Tente ajustar a busca ou limpar os filtros ativos.</div></div>') +
         '<div class="flex items-center justify-between gap-2 text-xs text-slate-400 pt-1">' +
           '<span class="font-mono tabular-nums">Página ' + uiState.page + ' de ' + totalPages + '</span>' +

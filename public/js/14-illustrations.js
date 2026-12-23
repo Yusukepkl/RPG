@@ -10,7 +10,7 @@
   const DB_STORE = 'imagens';
   /** Cerca de 15 MB no aparelho. Passou disso, sai a que está há mais tempo sem aparecer. */
   const DB_MAX = 400;
-  const SIZE = Object.freeze({ pessoa: [512, 512], item: [512, 512], ilha: [1024, 576] });
+  const sizeOf = (kind) => ILLUSTRATION_WIDE.includes(kind) ? [1024, 576] : [512, 512];
   const BUSY_WAIT_MS = 6000;
   const BUSY_TRIES = 5;
 
@@ -85,6 +85,10 @@
     ['uma cicatriz na sobrancelha', 'um brinco de argola', 'um dente de ouro', 'uma pinta no queixo', 'uma tatuagem de âncora no braço', 'nenhum enfeite']
   ]);
 
+  const FRUIT_SHAPE = Object.freeze(['melão', 'pera', 'cacho de uvas', 'abacaxi', 'maçã', 'banana', 'carambola', 'romã', 'pinha', 'caju']);
+  const FRUIT_COLOR = Object.freeze(['roxa', 'laranja', 'azul-clara', 'verde', 'vermelha', 'amarela', 'preta com veios dourados', 'branca', 'rosa']);
+  const FLAG_COLOR = Object.freeze(['pano azul-escuro', 'pano vermelho', 'pano preto', 'pano branco encardido', 'pano verde', 'pano cor de vinho']);
+
   const SLOT_LOOK = Object.freeze({ arma: 'arma', defesa: 'peça de proteção', acessorio: 'acessório', consumivel: 'frasco ou mantimento' });
 
   const normal = (t) => String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
@@ -129,24 +133,58 @@
     return sentence(['Ilha', land && ('com relevo assim: ' + land), type, culture && culture[1]]) + ` Céu e luz: ${SEA_LOOK[m.sea] || SEA_LOOK['East Blue']}.`;
   }
 
+  /** Tira as frases que citam um código interno (SYS-007): sem ele a frase fica quebrada e nada diz ao desenho. */
+  const withoutCodes = text => String(text || '').split(/(?<=[.;!?])\s+/).filter(s => !/\b[A-Z]{2,5}-\d+\b/.test(s)).join(' ');
+
   function itemAppearance(subject) {
     const it = subject.data;
     const sys = POWER_SYSTEMS_12.find(x => x.id === it.system);
     // O catálogo de poderes diz a obra; a cultura correspondente tem a mesma obra entre parênteses.
     const culture = sys ? lookOf(CULTURE_LOOK, CULTURES.find(c => c.includes('(' + sys.universe.split(' ')[0]))) : null;
-    const fruit = subject.mark === 'fruta' ? 'fruta estranha coberta de espirais, com cabo torcido' : '';
-    return sentence([fruit || subject.name, !fruit && (SLOT_LOOK[it.slot] || normal(it.kind)), withoutNames(it.bg, it.owner).replace(/\.$/, ''), culture && ('com feitio de quem usa ' + culture[0])]);
+    const pick = (i, list) => list[parseInt(illustrationHash(subject.key + '|' + i), 36) % list.length];
+    const fruit = subject.mark === 'fruta' ? `fruta estranha coberta de espirais, com cabo torcido, em formato de ${pick(0, FRUIT_SHAPE)}, cor ${pick(1, FRUIT_COLOR)}` : '';
+    return sentence([fruit || subject.name, !fruit && (SLOT_LOOK[it.slot] || normal(it.kind)), withoutNames(withoutCodes(it.bg), it.owner).replace(/\.$/, ''), culture && ('com feitio de quem usa ' + culture[0])]);
   }
+
+  /** Todo nome de gente que o jogo conhece, do mais comprido ao mais curto. */
+  const peopleNames = () => [...NPC_BANK, ...state.npcs, ...state.crew, { name: state.meta.captainName }]
+    .map(p => p && p.name).filter(n => n && n.length > 3).sort((a, b) => b.length - a.length);
+
+  /** Tipos descritos por um texto público: cena, criatura, poder, navio e bandeira. Nome de gente vira "alguém". */
+  function toldAppearance(subject) {
+    const { look, sea } = subject.data;
+    const plain = peopleNames().reduce((t, n) => t.split(n).join('alguém'), withoutNames(withoutCodes(look) || subject.name, ''));
+    const text = plain.slice(0, 420).replace(/\s+\S*$/, plain.length > 420 ? '' : '$&').replace(/[.\s]+$/, '');
+    const light = sea && SEA_LOOK[sea] ? ` Luz e clima: ${SEA_LOOK[sea]}.` : '';
+    const lead = {
+      criatura: `Criatura: ${normal(subject.name)}. O que se conta dela: ${text}.`,
+      poder: `Efeito do poder: ${text}.`,
+      navio: `Navio pirata: ${text}.`,
+      bandeira: `Bandeira de ${FLAG_COLOR[parseInt(illustrationHash(subject.key), 36) % FLAG_COLOR.length]}, com um símbolo simples que lembre esta ideia: ${text}.`,
+      cena: `Lugar e momento: ${text}.`
+    }[subject.kind];
+    return lead + light;
+  }
+
+  /** Texto que fala de criança, ou de alguém do jogo que é criança, pede os cuidados de criança. */
+  function toldMinor(look) {
+    const text = String(look || '');
+    return /crian[çc]|menin[oa]|garot[oa]|adolescente|beb[êe]/i.test(text)
+      || [...NPC_BANK, ...state.npcs, ...state.crew].some(p => p && p.name && isMinor(p) && text.includes(p.name));
+  }
+
+  const isMinor = (p) => (Number(p.age) > 0 && Number(p.age) < 18) || p.ageGroup === 'crianca';
 
   /** A ficha que vai ao servidor. O nome próprio só entra na identidade, que o servidor não repassa. */
   function fichaOf(subject) {
     const kept = acervo.get(subject.kind + ':' + normal(subject.name));
     const written = kept && kept.appearance;
-    const appearance = written || (subject.kind === 'pessoa' ? personAppearance(subject) : subject.kind === 'ilha' ? islandAppearance(subject) : itemAppearance(subject));
+    const describe = { pessoa: personAppearance, ilha: islandAppearance, item: itemAppearance }[subject.kind] || toldAppearance;
+    const appearance = written || describe(subject);
     const p = subject.data;
     return {
       kind: subject.kind, key: subject.key, appearance: appearance.charAt(0).toUpperCase() + appearance.slice(1, 700),
-      minor: subject.kind === 'pessoa' && ((Number(p.age) > 0 && Number(p.age) < 18) || p.ageGroup === 'crianca')
+      minor: subject.kind === 'pessoa' ? isMinor(p) : ILLUSTRATION_TOLD.includes(subject.kind) && toldMinor(p.look)
     };
   }
 
@@ -218,7 +256,7 @@
 
   /** Reduz ao tamanho da tela: a imagem do servidor tem 1K e pesaria dez vezes mais no aparelho. */
   async function shrink(blob, kind) {
-    const [w, h] = SIZE[kind];
+    const [w, h] = sizeOf(kind);
     const bmp = await createImageBitmap(blob);
     const canvas = Object.assign(document.createElement('canvas'), { width: w, height: h });
     const scale = Math.max(w / bmp.width, h / bmp.height);
@@ -248,15 +286,21 @@
     each(key, img => {
       if (now.src && img.getAttribute('src') !== now.src) img.src = now.src;
       img.classList.toggle('ilu-desenhando', now.state === 'desenhando' || now.state === 'fila');
+      const button = img.closest('.ilu-botao');
+      if (button) button.classList.toggle('ilu-pronta', Boolean(now.src));
     });
     if (openKey === key) paintViewer();
   }
+
+  /** O selo "Gerar" só aparece quando dá mesmo para gerar. */
+  const showOffer = () => document.body.classList.toggle('ilu-gera', canDraw() && window.UVP_STORE.loadPrefs().images !== 'nunca');
 
   async function askServer() {
     if (!server) {
       server = await fetch('/api/ilustracao/status')
         .then(r => (r.ok ? r.json() : { available: false }))
         .catch(() => ({ available: false }));
+      showOffer();
     }
     return server;
   }
@@ -275,6 +319,12 @@
       else setImage(key, { state: 'faltando' });
     }
     return images.get(key);
+  }
+
+  async function lookRumor({ key }) {
+    if (images.has(key)) return;
+    const row = await readKept(key);
+    setImage(key, row && row.blob ? { state: 'pronta', src: URL.createObjectURL(row.blob), variant: row.variant, from: 'aparelho' } : { state: 'faltando' });
   }
 
   function enqueue(subject, variant) {
@@ -297,8 +347,8 @@
   async function draw(subject, variant) {
     const { key } = subject;
     const before = images.get(key);
-    const back = (state) => setImage(key, { state: before.src ? 'pronta' : state });
-    setImage(key, { state: 'desenhando' });
+    const back = (state, why = '') => setImage(key, { state: before.src ? 'pronta' : state, why });
+    setImage(key, { state: 'desenhando', why: '' });
     try {
       let resp;
       for (let i = 0; i < BUSY_TRIES; i++) {
@@ -313,16 +363,20 @@
         await keep({ key, blob, variant });
         return;
       }
+      const why = String((await resp.json().catch(() => ({}))).error || '');
       if (resp.status === 429) {
         // Acabou a cota do dia: o resto da fila volta para a silhueta e o aviso sai uma vez.
         const first = server.remaining !== 0;
         server.remaining = 0;
+        showOffer();
         back('faltando');
         queue.splice(0).forEach(q => setImage(q.subject.key, { state: images.get(q.subject.key).src ? 'pronta' : 'faltando' }));
         if (first) showToast('As imagens novas de hoje acabaram. Amanhã tem mais.', 'warn');
         return;
       }
-      back(resp.status === 422 ? 'recusada' : 'falhou');
+      back(resp.status === 422 ? 'recusada' : 'falhou', resp.status === 422 ? '' : why);
+      // Gerador fora do ar, sem conta ou sem cota: o resto da fila teria o mesmo fim.
+      if (resp.status !== 422) queue.splice(0).forEach(q => setImage(q.subject.key, { state: images.get(q.subject.key).src ? 'pronta' : 'falhou', why }));
     } catch (err) {
       window.UVP.diag.log('imagens:desenho', err);
       back('falhou');
@@ -336,10 +390,11 @@
   /** Chamado quando a etiqueta entra na área visível: procura e, se puder, desenha. */
   async function onVisible(key) {
     const subject = ILLUSTRATION_SUBJECTS.get(key);
-    if (!subject || subject.rumor) return;
+    if (!subject) return;
+    await askServer();
+    if (subject.rumor) return;
     await look(subject);
     if (!subject.auto || window.UVP_STORE.loadPrefs().images !== 'auto') return;
-    await askServer();
     if (images.get(key).state === 'faltando' && canDraw()) enqueue(subject, 0);
   }
 
@@ -367,7 +422,7 @@
   // ---------- A janela da imagem ----------
 
   const STATE_TEXT = Object.freeze({
-    procurando: 'Procurando a imagem...', fila: 'Na fila para desenhar...', desenhando: 'Desenhando. Leva alguns segundos...',
+    procurando: 'Procurando a imagem...', fila: 'Na fila para gerar...', desenhando: 'Gerando. Pode levar um ou dois minutos; dá para fechar e seguir jogando.',
     recusada: 'O gerador não quis desenhar esta ficha. Fica a silhueta.', falhou: 'Não deu para desenhar agora. Tente de novo mais tarde.'
   });
 
@@ -378,18 +433,18 @@
     const img = images.get(openKey) || { state: 'procurando', src: '', variant: 0 };
     const busy = img.state === 'fila' || img.state === 'desenhando' || img.state === 'procurando';
     const never = window.UVP_STORE.loadPrefs().images === 'nunca';
-    let note = STATE_TEXT[img.state] || '';
-    if (subject.rumor) note = 'O capitão só ouviu falar. A imagem aparece depois do encontro.';
+    let note = img.why || STATE_TEXT[img.state] || '';
+    if (!note && subject.rumor && !never) note = 'O capitão só ouviu falar. A imagem sai como ele imagina.';
     else if (!busy && !img.src && !note && never) note = 'As imagens novas estão desligadas em Conforto e sistema, na aba Banco.';
-    else if (!busy && !note && server && !server.available && !img.src) note = 'Este jogo está sem servidor de imagens. Fica a silhueta.';
+    else if (!busy && !note && server && !server.available && !img.src) note = server.reason === 'outro-aparelho' ? 'O Antigravity só gera no computador onde o jogo está rodando.' : 'Este jogo está sem gerador de imagens. Fica a silhueta.';
     else if (!busy && !note && server && server.remaining === 0 && !img.src) note = 'As imagens novas de hoje acabaram. Amanhã tem mais.';
-    const offer = !subject.rumor && !never && !busy && img.from !== 'acervo' && canDraw();
+    const offer = !never && !busy && img.from !== 'acervo' && canDraw();
     const left = offer && server.remaining !== null ? `<span class="text-[11px] text-slate-400">Restam ${server.remaining} hoje.</span>` : '';
     host.innerHTML = `
-      ${illustrationImg(subject.kind, subject.data, subject.kind === 'ilha' ? 'w-full aspect-video rounded-xl border border-amber-400/45 object-cover' : 'w-full max-w-sm mx-auto aspect-square rounded-xl border border-amber-400/45 object-cover', { alt: subject.name })}
+      ${illustrationImg(subject.kind, subject.data, ILLUSTRATION_WIDE.includes(subject.kind) ? 'w-full aspect-video rounded-xl border border-amber-400/45 object-cover' : 'w-full max-w-sm mx-auto aspect-square rounded-xl border border-amber-400/45 object-cover', { alt: subject.name })}
       <p role="status" class="text-xs text-amber-200">${esc(note)}</p>
-      ${subject.rumor ? '' : `<p class="text-xs text-slate-300 leading-relaxed"><strong class="text-slate-100">O que se vê:</strong> ${esc(fichaOf(subject).appearance)}</p>`}
-      ${offer ? `<div class="flex flex-wrap items-center gap-2"><button type="button" id="ilu-desenhar" class="px-3 py-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs">${img.src ? 'Desenhar de novo' : 'Desenhar agora'}</button>${left}</div>` : ''}`;
+      <p class="text-xs text-slate-300 leading-relaxed"><strong class="text-slate-100">O que se vê:</strong> ${esc(fichaOf(subject).appearance)}</p>
+      ${offer ? `<div class="flex flex-wrap items-center gap-2"><button type="button" id="ilu-desenhar" class="px-3 py-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs">${img.src ? 'Gerar de novo' : 'Gerar imagem'}</button>${left}</div>` : ''}`;
     const go = document.getElementById('ilu-desenhar');
     if (go) go.onclick = () => enqueue(subject, img.src ? (img.variant || 0) + 1 : img.variant || 0);
   }
@@ -400,8 +455,8 @@
     openKey = key;
     openModal(subject.name, '<div id="ilu-janela" class="space-y-3"></div>');
     paintViewer();
-    if (subject.rumor) return;
-    await Promise.all([look(subject), askServer()]);
+    // De boato, só o que o jogador já pediu: o rosto do acervo não aparece antes do encontro.
+    await Promise.all([subject.rumor ? lookRumor(subject) : look(subject), askServer()]);
     paintViewer();
   }
 

@@ -19,7 +19,7 @@ function fakeModel(data: string | null = JPEG) {
 
 test('ficha sem tipo, identidade ou aparência é recusada antes de gastar', async () => {
   const m = fakeModel();
-  for (const body of [null, [], { ...ficha(), kind: 'navio' }, { ...ficha(), key: '' }, { ...ficha(), appearance: 'oi' }]) {
+  for (const body of [null, [], { ...ficha(), kind: 'foguete' }, { ...ficha(), key: '' }, { ...ficha(), appearance: 'oi' }]) {
     const r = await generateIllustration(body, { env: env(), dir: tmp(), ...m });
     assert.equal(!r.ok && r.status, 400);
   }

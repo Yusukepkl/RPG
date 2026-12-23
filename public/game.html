@@ -748,6 +748,9 @@ select { max-width: 100%; }
   background: radial-gradient(circle at 50% 95%, rgba(249, 115, 22, 0.12), transparent 45%);
 }
 /* Imagem sendo desenhada no servidor (módulo 14) */
+.ilu-botao { position: relative; }
+.uvp-pwr-grid .ilu-botao { align-self: flex-start; }
+body.ilu-gera .ilu-botao:not(.ilu-pronta)::after { content: 'Gerar'; position: absolute; left: 50%; bottom: 3px; transform: translateX(-50%); padding: 0 4px; white-space: nowrap; border-radius: 999px; background: rgba(8, 14, 26, 0.88); color: #fde68a; font: 600 0.75rem/1.35 var(--uvp-font-ui, Inter, sans-serif); pointer-events: none; }
 .ilu-desenhando { animation: uvpIluPulse 1.6s ease-in-out infinite; }
 @keyframes uvpIluPulse { 50% { opacity: 0.45; } }
 @media (prefers-reduced-motion: reduce) { .ilu-desenhando { animation: none; opacity: 0.7; } }

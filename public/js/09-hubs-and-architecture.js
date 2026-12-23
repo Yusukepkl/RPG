@@ -1940,6 +1940,21 @@
     '</div>';
   }
 
+  /** Tipo e dados da imagem de uma ficha. Só entra o que a ficha pública mostra, nunca o segredo. */
+  function entityPicture(ent) {
+    const name = ent.name || ent.title || ent.question || ent.id;
+    const id = String(ent.id);
+    const kind = ent._kind || id.split('-')[0];
+    if (kind === 'ILHA') return { kind: 'ilha', data: ALL_ISLANDS.find(i => i.code === id) };
+    if (kind === 'LOC' || ent.code) return { kind: 'ilha', data: { name, code: ent.code || id, sea: ent.sea, culture: ent.culture, background: ent.summary || ent.background } };
+    if (kind === 'NPC' || kind === 'CHAR') return { kind: 'pessoa', data: ent };
+    if (kind === 'ITEM' || kind === 'ITM') return { kind: 'item', data: { name, bg: ent.summary } };
+    if (kind === 'ORG') return { kind: 'bandeira', data: { name, look: ent.ideology } };
+    if (['SYS', 'SKL', 'TEC'].includes(kind)) return { kind: 'poder', data: { name, look: ent.description || ent.effect || ent.summary } };
+    const look = kind === 'MYS' ? getPublicMystery(ent).knowledge : ent.summary || ent.consequences || name;
+    return { kind: 'cena', data: { name, look, sea: ent.sea } };
+  }
+
   function openEntityModal(id, allowGmTruth) {
     const all = getAllEntities();
     // Entrada criada na partida (camada dinâmica do códex) entra pelo códex, já sem a verdade escondida.
@@ -1999,6 +2014,8 @@
         ((!showTruth && hasSecret) ? '<p class="mt-3 text-[11px] text-slate-400">Segredos internos ocultos nesta ficha pública (anti-spoiler). Disponíveis apenas na Mesa Mestre.</p>' : '');
     }
 
+    const pic = entityPicture(ent);
+    bodyHtml = '<div class="mb-3">' + illustrationButton(pic.kind, pic.data, ILLUSTRATION_WIDE.includes(pic.kind) ? 'w-full aspect-video max-h-56 rounded-lg border border-slate-700 object-cover' : 'w-32 h-32 rounded-lg border border-slate-700 object-cover', { wide: ILLUSTRATION_WIDE.includes(pic.kind) }) + '</div>' + bodyHtml;
     bodyHtml += codexLoreHtml(ent.id);
 
     const wrap = document.createElement('div');
@@ -2046,6 +2063,7 @@
     revealByWorldContext,
     auditExpansao,
     openEntityModal,
+    entityPicture,
     ensureExpansaoState,
     isTruthRevealed,
     toggleTruthRevealed,
@@ -2251,6 +2269,17 @@
 
   function plainCodex(t) { return String(t || '').replace(/\*\*/g, '').replace(/`/g, '').replace(/\s*\n\s*/g, ' ').trim(); }
 
+  /** Que tipo de imagem cada parte do códex pede; o que falta aqui é cena. */
+  const UNICO_CAT_IMAGE = { ilhas: 'ilha', personagens: 'pessoa', itens: 'item', poderes: 'poder', bestiario: 'criatura', faccoes: 'bandeira', tripulacoes: 'bandeira' };
+  const HIT_CAT_IMAGE = { islands: 'ilha', people: 'pessoa', bestiary: 'criatura', factions: 'bandeira', powers: 'poder', items: 'item' };
+
+  const anchorPicture = (l) => ({ name: l.name, code: l.id, sea: l.sea, culture: l.culture, background: l.summary });
+  const entityPicture = (ent) => window.UVP_EXPANSAO_COLOSSAL.entityPicture(ent);
+  function culturePicture(name) {
+    const t = codexColecao('ISLAND_TRADITIONS').find(x => illustrationPlainName(x.culture) === illustrationPlainName(name));
+    return { name: illustrationPlainName(name), look: (t && t.flavor) || name };
+  }
+
   const UNICO_CAT_LABELS = { todas: 'Todas as categorias', ilhas: 'Ilhas', personagens: 'Personagens', itens: 'Itens e relíquias', poderes: 'Poderes e técnicas', culturas: 'Culturas', bestiario: 'Bestiário', misterios: 'Mistérios', faccoes: 'Facções', tripulacoes: 'Tripulações', eventos: 'Eventos', mundo: 'Mundo' };
   const UNICO_CULTURAS = ['Corsários (One Piece)', 'Clãs de Selos (Naruto)', 'Conventos de Barreiras (Jujutsu)', 'Reinos de Grimórios (Black Clover)', 'Dojôs da Lâmina Espiritual (Bleach)', 'Guildas de Caçadores (Hunter x Hunter)', 'Serras da Respiração (Demon Slayer)', 'Ilhas-Templo de Ki (Dragon Ball)', 'Fortalezas do Ferro Negro (Berserk)', 'Oficinas da Troca (Fullmetal Alchemist)', 'Atóis dos Despertos (X-Men / Marvel)', 'Portos de Detetives (DC / Vertigo)'];
 
@@ -2280,7 +2309,7 @@
       '<div class="uvp-hub-meta mb-2">' + res.total + ' resultado(s) · página ' + res.pagina + ' de ' + res.paginas + '</div>' +
       '<div class="grid sm:grid-cols-2 gap-2.5">' +
         res.itens.map(it =>
-          '<div class="uvp-hub-card space-y-1">' +
+          '<div class="uvp-hub-card space-y-1">' + illustrationThumb(UNICO_CAT_IMAGE[it.cat] || 'cena', { name: it.nome, look: plainCodex(it.texto), sea: it.mar, culture: it.cultura, bg: plainCodex(it.texto), background: plainCodex(it.texto) }) + '' +
             '<div class="uvp-hub-meta">' + esc([UNICO_CAT_LABELS[it.cat] || it.cat, it.cultura, it.mar, it.rank].filter(Boolean).join(' · ')) + '</div>' +
             '<div class="text-xs font-bold text-slate-100">' + esc(it.nome) + '</div>' +
             '<div class="text-[11px] text-slate-300 line-clamp-4">' + esc(plainCodex(it.texto).slice(0, 420)) + '</div>' +
@@ -2315,7 +2344,7 @@
             '</div>' +
             '<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5">' +
               g.items.map(it =>
-                '<div class="uvp-hub-card space-y-1">' +
+                '<div class="uvp-hub-card space-y-1">' + illustrationThumb(HIT_CAT_IMAGE[g.cat] || 'cena', { name: it.title, look: it.text, code: it.islCode || (g.cat === 'islands' ? it.openId : ''), bg: it.text, background: it.text }) + '' +
                   '<div class="uvp-hub-meta">' + esc(it.kind) + ' · ' + esc(it.meta) + '</div>' +
                   '<div class="text-xs font-bold text-slate-100 truncate">' + esc(it.title) + '</div>' +
                   '<div class="text-[11px] text-slate-300 line-clamp-2">' + esc(it.text) + '</div>' +
@@ -2387,7 +2416,7 @@
         '<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5">' +
           anchors.map(l => {
             const lbg = (bgEngIsl && typeof bgEngIsl.enrichEntity === 'function') ? bgEngIsl.enrichEntity('island', l, { forGm: false }) : null;
-            return '<div class="uvp-hub-card space-y-1">' +
+            return '<div class="uvp-hub-card space-y-1">' + illustrationThumb('ilha', anchorPicture(l)) + '' +
               '<div class="uvp-hub-meta">' + esc(l.id) + ' · ' + esc(l.region && l.region !== l.sea ? l.region + ' (' + l.sea + ')' : l.sea) + ' · Tier ' + esc(l.tier) + (l.linkedLore ? ' · ' + esc(l.linkedLore) : '') + '</div>' +
               '<div class="text-xs font-bold text-slate-100">' + esc(l.name) + '</div>' +
               '<div class="text-[11px] text-slate-300 line-clamp-2">' + esc(l.summary) + '</div>' +
@@ -2413,7 +2442,7 @@
           '</div>' +
           '<div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-2">' +
             slice.map(i =>
-              '<div class="uvp-hub-card space-y-0.5">' +
+              '<div class="uvp-hub-card space-y-0.5">' + illustrationThumb('ilha', i) +
                 '<div class="uvp-hub-meta">' + esc(i.code) + ' · ' + esc(i.sea) + ' · ' + esc(i.tier) + '</div>' +
                 '<div class="text-xs font-semibold text-slate-100 truncate">' + esc(i.name) + '</div>' +
                 '<div class="text-[11px] text-slate-400 truncate">' + esc(i.culture) + '</div>' +
@@ -2434,7 +2463,7 @@
         '<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5">' +
           coreChars.map(c => {
             const cbg = (bgEngP && typeof bgEngP.enrichEntity === 'function') ? bgEngP.enrichEntity('npc', c, { forGm: false }) : null;
-            return '<div class="uvp-hub-card space-y-1">' +
+            return '<div class="uvp-hub-card space-y-1">' + illustrationThumb('pessoa', { id: c.id, name: c.name }) + '' +
               '<div class="uvp-hub-meta">' + esc(c.id) + ' · ' + esc(c.culture) + ' · Tier ' + esc(c.tier) + '</div>' +
               '<div class="text-xs font-bold text-slate-100">' + esc(c.name) + '</div>' +
               '<div class="text-[11px] text-slate-300 line-clamp-3">' + esc(c.background) + '</div>' +
@@ -2447,7 +2476,7 @@
           '<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5">' +
             metOriginals.map(n => {
               const nbg = (bgEngP && typeof bgEngP.enrichEntity === 'function') ? bgEngP.enrichEntity('npc', n, { forGm: false }) : null;
-              return '<div class="uvp-hub-card space-y-1">' +
+              return '<div class="uvp-hub-card space-y-1">' + illustrationThumb('pessoa', n) + '' +
                 '<div class="uvp-hub-meta">' + esc(n.id) + ' · ' + (n.type === 'CHAR' ? 'Original' : 'NPC') + (n.age ? ' · ' + esc(n.age) : '') + '</div>' +
                 '<div class="text-xs font-bold text-slate-100">' + esc(n.name) + '</div>' +
                 '<div class="text-[11px] text-amber-200 line-clamp-1">' + esc(n.role) + '</div>' +
@@ -2467,7 +2496,7 @@
         '<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5">' +
           list.map(b => {
             const pv = lore.getPublicView(b);
-            return '<div class="uvp-hub-card space-y-1">' +
+            return '<div class="uvp-hub-card space-y-1">' + illustrationThumb('criatura', { name: pv.title, look: pv.summary, sea: b.sea }) + '' +
               '<div class="uvp-hub-meta">' + esc(b.id) + ' · ' + esc(b.family) + ' · ' + esc(b.sea) + ' · Perigo ' + esc(b.danger) + '</div>' +
               '<div class="text-xs font-bold text-slate-100">' + esc(pv.title) + '</div>' +
               '<div class="text-[11px] text-slate-300 line-clamp-3">' + esc(pv.summary) + '</div>' +
@@ -2481,7 +2510,7 @@
       return '<h3 class="font-display text-sm font-bold text-slate-100 mb-2">Facções principais (' + facs.length + ')</h3>' +
         '<div class="grid sm:grid-cols-2 gap-2.5">' +
           facs.map(f =>
-            '<div class="uvp-hub-card space-y-1">' +
+            '<div class="uvp-hub-card space-y-1">' + illustrationThumb('bandeira', { name: f.name, look: [f.symbol, f.publicDoctrine].filter(Boolean).join('. ') }) + '' +
               '<div class="uvp-hub-meta">' + esc(f.founded || 'Era Única') + ' · ' + esc(f.symbol || '') + '</div>' +
               '<div class="text-xs font-bold text-slate-100">' + esc(f.name) + '</div>' +
               '<div class="text-[11px] text-slate-300">' + esc(f.publicDoctrine) + '</div>' +
@@ -2492,7 +2521,7 @@
           '<h3 class="font-display text-sm font-bold text-slate-100 mb-2">Organizações regionais e globais (' + db.organizations.length + ')</h3>' +
           '<div class="grid sm:grid-cols-2 gap-2.5">' +
             db.organizations.map(o =>
-              '<div class="uvp-hub-card space-y-1">' +
+              '<div class="uvp-hub-card space-y-1">' + illustrationThumb('bandeira', { name: o.name, look: o.ideology }) + '' +
                 '<div class="uvp-hub-meta">' + esc(o.id) + ' · Econômico: ' + esc(o.econPower || '—') + ' · Militar: ' + esc(o.milPower || '—') + '</div>' +
                 '<div class="text-xs font-bold text-slate-100">' + esc(o.name) + '</div>' +
                 '<div class="text-[11px] text-slate-300">' + esc(o.ideology) + '</div>' +
@@ -2510,7 +2539,7 @@
         '<div class="uvp-hub-meta mb-3">Um mundo só. Aqui fica o que o bando já soube de cada uma, e como ela vê o bando.</div>' +
         '<div class="grid sm:grid-cols-2 gap-2.5">' +
           window.UVP_CULTURE_ENGINE.view().map(c =>
-            '<article class="uvp-hub-card space-y-2" data-culture="' + c.index + '">' +
+            '<article class="uvp-hub-card space-y-2" data-culture="' + c.index + '">' + illustrationThumb('cena', culturePicture(c.name)) +
               '<div class="flex flex-wrap items-center justify-between gap-2"><h4 class="text-xs font-bold text-slate-100">' + esc(c.name) + '</h4><span class="uvp-hub-meta">' + esc(c.bondLabel) + '</span></div>' +
               '<div class="text-[11px] text-slate-400">' + tones.map(([k, label]) => { const list = c.ties.filter(t => t.tone === k).map(t => t.name); return list.length ? '<div><strong class="text-slate-300">' + label + ':</strong> ' + esc(list.join(', ')) + '.</div>' : ''; }).join('') + '</div>' +
               (c.milestones.length
@@ -2525,7 +2554,7 @@
       return '<h3 class="font-display text-sm font-bold text-slate-100 mb-2">Sistemas de poder (' + db.powerSystems.length + ')</h3>' +
         '<div class="grid sm:grid-cols-2 gap-2.5">' +
           db.powerSystems.map(s =>
-            '<div class="uvp-hub-card space-y-1">' +
+            '<div class="uvp-hub-card space-y-1">' + illustrationThumb('poder', { name: s.name, look: s.summary }) + '' +
               '<div class="uvp-hub-meta">' + esc(s.id) + ' · ' + esc(s.tag) + '</div>' +
               '<div class="text-xs font-bold text-slate-100">' + esc(s.name) + '</div>' +
               '<div class="text-[11px] text-slate-300 line-clamp-2">' + esc(s.summary) + '</div>' +
@@ -2536,10 +2565,10 @@
         '<div class="uvp-hub-divider">' +
           '<h3 class="font-display text-sm font-bold text-slate-100 mb-2">Passivas (' + db.passives.length + ') e Técnicas (' + db.techniques.length + ')</h3>' +
           '<div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-2 mb-3">' +
-            db.passives.map(s => '<div class="uvp-hub-card space-y-1"><div class="uvp-hub-meta">' + esc(s.id) + ' · ' + esc(s.systemRef) + '</div><div class="text-xs font-semibold text-slate-100">' + esc(s.name) + '</div><button data-hub-open="' + esc(s.id) + '" class="uvp-hub-btn">Ver</button></div>').join('') +
+            db.passives.map(s => '<div class="uvp-hub-card space-y-1">' + illustrationThumb('poder', { name: s.name, look: s.effect }) + '<div class="uvp-hub-meta">' + esc(s.id) + ' · ' + esc(s.systemRef) + '</div><div class="text-xs font-semibold text-slate-100">' + esc(s.name) + '</div><button data-hub-open="' + esc(s.id) + '" class="uvp-hub-btn">Ver</button></div>').join('') +
           '</div>' +
           '<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2">' +
-            db.techniques.map(t => '<div class="uvp-hub-card space-y-1"><div class="uvp-hub-meta">' + esc(t.id) + ' · ' + esc(t.systemRef) + '</div><div class="text-xs font-semibold text-slate-100">' + esc(t.name) + '</div><div class="text-[11px] text-slate-300 line-clamp-2">' + esc(t.description) + '</div><button data-hub-open="' + esc(t.id) + '" class="uvp-hub-btn">Ver</button></div>').join('') +
+            db.techniques.map(t => '<div class="uvp-hub-card space-y-1">' + illustrationThumb('poder', { name: t.name, look: t.description }) + '<div class="uvp-hub-meta">' + esc(t.id) + ' · ' + esc(t.systemRef) + '</div><div class="text-xs font-semibold text-slate-100">' + esc(t.name) + '</div><div class="text-[11px] text-slate-300 line-clamp-2">' + esc(t.description) + '</div><button data-hub-open="' + esc(t.id) + '" class="uvp-hub-btn">Ver</button></div>').join('') +
           '</div>' +
         '</div>' +
         '<div class="uvp-hub-divider">' +
@@ -2563,7 +2592,7 @@
         '<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5">' +
           db.items.map(it => {
             const ibg = (bgEngIt && typeof bgEngIt.enrichEntity === 'function') ? bgEngIt.enrichEntity('weapon', it, { forGm: false }) : null;
-            return '<div class="uvp-hub-card space-y-1">' +
+            return '<div class="uvp-hub-card space-y-1">' + illustrationThumb('item', { name: it.name, bg: it.summary }) + '' +
               '<div class="uvp-hub-meta">' + esc(it.id) + ' · ' + esc(it.rarity) + (it.uniqueCanonLock ? ' · Única ' + esc(it.uniqueCanonLock) : '') + '</div>' +
               '<div class="text-xs font-bold text-slate-100">' + esc(it.name) + '</div>' +
               '<div class="text-[11px] text-slate-300 line-clamp-2">' + esc(it.summary) + '</div>' +
@@ -2574,7 +2603,7 @@
           }).join('') +
         '</div>' +
         (catalogItems.length ? '<div class="uvp-hub-divider"><h3 class="font-display text-sm font-bold text-slate-100 mb-2">Catálogo de Armas & Itens (' + catalogItems.length.toLocaleString('pt-BR') + ' de ' + ensureItemsCatalog().length.toLocaleString('pt-BR') + ')</h3><div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5">' +
-          catalogItems.map(it => '<div class="uvp-hub-card space-y-1">' +
+          catalogItems.map(it => '<div class="uvp-hub-card space-y-1">' + illustrationThumb('item', it) + '' +
             '<div class="uvp-hub-meta">' + esc(slotLabel[it.slot] || it.slot) + ' · ' + esc(it.kind) + ' · <span class="pill bg-amber-500/20 text-amber-200 font-mono">' + esc(it.tier) + '</span></div>' +
             '<div class="text-xs font-bold text-slate-100">' + esc(it.name) + '</div>' +
             '<div class="text-[11px] text-emerald-300">' + esc(it.properties) + '</div>' +
@@ -2588,7 +2617,7 @@
             relics.map(r => {
               const pv = lore.getPublicView(r);
               const rbg = (bgEngIt && typeof bgEngIt.enrichEntity === 'function') ? bgEngIt.enrichEntity('item', r, { forGm: false }) : null;
-              return '<div class="uvp-hub-card space-y-1"><div class="uvp-hub-meta">' + esc(r.id) + ' · ' + esc(r.category) + ' · ' + esc(r.sea) + '</div><div class="text-xs font-bold text-slate-100">' + esc(pv.title) + '</div><div class="text-[11px] text-slate-300 line-clamp-2">' + esc(pv.summary) + '</div>' + (rbg ? '<div class="text-[10px] text-violet-300"><strong>Linhagem:</strong> ' + esc(rbg.popInspiration) + '</div>' : '') + '</div>';
+              return '<div class="uvp-hub-card space-y-1">' + illustrationThumb('item', { name: pv.title, kind: r.category, bg: pv.summary }) + '<div class="uvp-hub-meta">' + esc(r.id) + ' · ' + esc(r.category) + ' · ' + esc(r.sea) + '</div><div class="text-xs font-bold text-slate-100">' + esc(pv.title) + '</div><div class="text-[11px] text-slate-300 line-clamp-2">' + esc(pv.summary) + '</div>' + (rbg ? '<div class="text-[10px] text-violet-300"><strong>Linhagem:</strong> ' + esc(rbg.popInspiration) + '</div>' : '') + '</div>';
             }).join('') +
           '</div>' +
         '</div>';
@@ -2601,7 +2630,7 @@
         '<div class="grid sm:grid-cols-2 gap-2.5">' +
           db.mysteries.map(m => {
             const pv = exp.getPublicMystery(m);
-            return '<div class="uvp-hub-card space-y-1">' +
+            return '<div class="uvp-hub-card space-y-1">' + illustrationThumb('cena', { name: pv.question, look: pv.knowledge }) + '' +
               '<div class="uvp-hub-meta">' + esc(pv.id) + ' · ' + esc(pv.statusLabel) + (pv.linkedLoreId ? ' · Elo: ' + esc(pv.linkedLoreId) : '') + '</div>' +
               '<div class="text-xs font-bold text-slate-100">' + esc(pv.question) + '</div>' +
               '<div class="text-[11px] text-slate-300 line-clamp-2">' + esc(pv.knowledge) + '</div>' +
@@ -2615,7 +2644,7 @@
             seeds.map(x => {
               const pv = lore.getPublicView(x);
               const kind = x.id.startsWith('mys-') ? 'Mistério' : x.id.startsWith('oath-') ? 'Juramento' : 'Segredo';
-              return '<div class="uvp-hub-card space-y-1"><div class="uvp-hub-meta">' + esc(kind) + ' · ' + esc(x.sea) + ' · ' + (pv.unlocked ? 'Descoberto' : 'Rumor') + '</div><div class="text-xs font-bold text-slate-100 truncate">' + esc(pv.title) + '</div><div class="text-[11px] text-slate-300 line-clamp-2">' + esc(pv.summary) + '</div></div>';
+              return '<div class="uvp-hub-card space-y-1">' + illustrationThumb('cena', { name: pv.title, look: pv.summary, sea: x.sea }) + '<div class="uvp-hub-meta">' + esc(kind) + ' · ' + esc(x.sea) + ' · ' + (pv.unlocked ? 'Descoberto' : 'Rumor') + '</div><div class="text-xs font-bold text-slate-100 truncate">' + esc(pv.title) + '</div><div class="text-[11px] text-slate-300 line-clamp-2">' + esc(pv.summary) + '</div></div>';
             }).join('') +
           '</div>' +
         '</div>';
@@ -2630,7 +2659,7 @@
         (list.length
           ? '<div class="space-y-2.5">' + list.slice(0, 60).map(sc => {
               const on = window.UVP_JOGAR.isSceneMarked(sc.id);
-              return '<div class="uvp-hub-card space-y-1">' +
+              return '<div class="uvp-hub-card space-y-1">' + illustrationThumb('cena', { name: sc.title, look: sc.premise }) + '' +
                 '<div class="flex flex-wrap items-center justify-between gap-2">' +
                   '<div class="uvp-hub-meta">' + esc(sc.id) + ' · Dia ' + esc(sc.day) + ' · ' + esc(sc.location) + ' · ' + esc(sc.weather) + '</div>' +
                   '<button data-hub-scene="' + esc(sc.id) + '" class="uvp-hub-btn ' + (on ? 'active' : '') + '" aria-pressed="' + on + '">' + (on ? '★ Marcada' : '☆ Marcar') + '</button>' +
@@ -2651,7 +2680,7 @@
         .filter(Boolean);
       return cards.length
         ? '<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5">' + cards.map(c =>
-            '<div class="uvp-hub-card space-y-1">' +
+            '<div class="uvp-hub-card space-y-1">' + illustrationThumb(entityPicture(c).kind, entityPicture(c).data) + '' +
               '<div class="uvp-hub-meta">★ ' + esc(c.id) + '</div>' +
               '<div class="text-xs font-bold text-slate-100">' + esc(c.name || c.title || c.question || c.id) + '</div>' +
               '<button data-hub-open="' + esc(c.id) + '" class="uvp-hub-btn mt-1">Abrir ficha</button>' +
@@ -2666,7 +2695,7 @@
         '<div class="grid sm:grid-cols-2 gap-2.5">' +
           evts.map(e => {
             const on = exp.isEventActivated(e.id);
-            return '<div class="uvp-hub-card space-y-1">' +
+            return '<div class="uvp-hub-card space-y-1">' + illustrationThumb('cena', { name: e.title, look: e.consequences, sea: e.sea }) + '' +
               '<div class="uvp-hub-meta">' + esc(e.id) + ' · ' + (on ? 'Em andamento · mundo vivo' : 'Aguardando ciclo do mundo') + '</div>' +
               '<div class="text-xs font-bold text-slate-100">' + esc(e.title) + '</div>' +
               '<div class="text-[11px] text-slate-300 line-clamp-2">' + esc(e.consequences) + '</div>' +
@@ -2680,7 +2709,7 @@
         '<div class="uvp-hub-divider">' +
           '<h3 class="font-display text-sm font-bold text-slate-100 mb-2">Antagonistas e ameaças complexas (' + db.antagonists.length + ')</h3>' +
           '<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5">' +
-            db.antagonists.map(a => '<div class="uvp-hub-card space-y-1"><div class="uvp-hub-meta">' + esc(a.id) + '</div><div class="text-xs font-bold text-slate-100">' + esc(a.title) + '</div><div class="text-[11px] text-slate-300 line-clamp-3">' + esc(a.details.join(' ')) + '</div></div>').join('') +
+            db.antagonists.map(a => '<div class="uvp-hub-card space-y-1">' + illustrationThumb('pessoa', { name: illustrationPlainName(a.title), role: 'antagonista do mar' }) + '<div class="uvp-hub-meta">' + esc(a.id) + '</div><div class="text-xs font-bold text-slate-100">' + esc(a.title) + '</div><div class="text-[11px] text-slate-300 line-clamp-3">' + esc(a.details.join(' ')) + '</div></div>').join('') +
           '</div>' +
         '</div>';
     }
@@ -2690,16 +2719,16 @@
     const legends = lore && lore.legends ? lore.legends.filter(l => seaOk(l.sea)) : [];
     return '<h3 class="font-display text-sm font-bold text-slate-100 mb-2">Memórias da Era Única (sem datas)</h3>' +
       '<div class="grid md:grid-cols-2 gap-2.5">' +
-        db.eras.map(e => '<div class="uvp-hub-card space-y-1"><div class="uvp-hub-meta">' + esc(e.span) + '</div><div class="text-xs font-bold text-slate-100">' + esc(e.title) + '</div><div class="text-[11px] text-slate-300 line-clamp-3">' + esc(e.details.slice(0, 2).join(' ')) + '</div></div>').join('') +
+        db.eras.map(e => '<div class="uvp-hub-card space-y-1">' + illustrationThumb('cena', { name: e.title, look: e.summary }) + '<div class="uvp-hub-meta">' + esc(e.span) + '</div><div class="text-xs font-bold text-slate-100">' + esc(e.title) + '</div><div class="text-[11px] text-slate-300 line-clamp-3">' + esc(e.details.slice(0, 2).join(' ')) + '</div></div>').join('') +
       '</div>' +
       '<div class="uvp-hub-divider">' +
         '<h3 class="font-display text-sm font-bold text-slate-100 mb-2">Tradições, mitos oficiais (anti-spoiler) e lendas (' + legends.length + ')</h3>' +
         '<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5 mb-3">' +
-          db.religions.map(r => '<div class="uvp-hub-card space-y-1"><div class="uvp-hub-meta">' + esc(r.region) + '</div><div class="text-xs font-semibold text-amber-200">' + esc(r.name) + '</div><div class="text-[11px] text-slate-300">' + esc(r.doctrine) + '</div></div>').join('') +
-          db.propaganda.map(p => { const pv = exp.getPublicPropaganda(p); return '<div class="uvp-hub-card space-y-1"><div class="uvp-hub-meta">Mito oficial · Verdade protegida</div><div class="text-xs font-semibold text-slate-100">"' + esc(pv.officialMyth) + '"</div><div class="text-[11px] text-slate-400">' + esc(pv.publicHint) + '</div></div>'; }).join('') +
+          db.religions.map(r => '<div class="uvp-hub-card space-y-1">' + illustrationThumb('cena', { name: r.name, look: r.doctrine }) + '<div class="uvp-hub-meta">' + esc(r.region) + '</div><div class="text-xs font-semibold text-amber-200">' + esc(r.name) + '</div><div class="text-[11px] text-slate-300">' + esc(r.doctrine) + '</div></div>').join('') +
+          db.propaganda.map(p => { const pv = exp.getPublicPropaganda(p); return '<div class="uvp-hub-card space-y-1">' + illustrationThumb('cena', { name: pv.officialMyth, look: pv.officialMyth }) + '<div class="uvp-hub-meta">Mito oficial · Verdade protegida</div><div class="text-xs font-semibold text-slate-100">"' + esc(pv.officialMyth) + '"</div><div class="text-[11px] text-slate-400">' + esc(pv.publicHint) + '</div></div>'; }).join('') +
         '</div>' +
         '<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2">' +
-          legends.slice(0, 12).map(l => { const pv = lore.getPublicView(l); return '<div class="uvp-hub-card space-y-1"><div class="uvp-hub-meta">' + esc(l.id) + ' · ' + esc(l.sea) + '</div><div class="text-xs font-semibold text-slate-100">' + esc(pv.title) + '</div><div class="text-[11px] text-slate-300 line-clamp-2">' + esc(pv.summary) + '</div></div>'; }).join('') +
+          legends.slice(0, 12).map(l => { const pv = lore.getPublicView(l); return '<div class="uvp-hub-card space-y-1">' + illustrationThumb('cena', { name: pv.title, look: pv.summary, sea: l.sea }) + '<div class="uvp-hub-meta">' + esc(l.id) + ' · ' + esc(l.sea) + '</div><div class="text-xs font-semibold text-slate-100">' + esc(pv.title) + '</div><div class="text-[11px] text-slate-300 line-clamp-2">' + esc(pv.summary) + '</div></div>'; }).join('') +
         '</div>' +
       '</div>' +
       '<div class="uvp-hub-divider">' +
@@ -2826,11 +2855,11 @@
     let inner = '';
     if (ui.mundoTab === 'memorias') {
       inner = '<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5">' +
-        db.eras.map(e => '<div class="uvp-hub-card space-y-1"><div class="uvp-hub-meta">' + esc(e.span) + '</div><div class="text-xs font-bold text-slate-100">' + esc(e.title) + '</div><div class="text-[11px] text-slate-300 line-clamp-2">' + esc(e.summary) + '</div></div>').join('') +
+        db.eras.map(e => '<div class="uvp-hub-card space-y-1">' + illustrationThumb('cena', { name: e.title, look: e.summary }) + '<div class="uvp-hub-meta">' + esc(e.span) + '</div><div class="text-xs font-bold text-slate-100">' + esc(e.title) + '</div><div class="text-[11px] text-slate-300 line-clamp-2">' + esc(e.summary) + '</div></div>').join('') +
       '</div>';
     } else if (ui.mundoTab === 'ancoras') {
       inner = '<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5">' +
-        db.locations.map(l => '<div class="uvp-hub-card space-y-1"><div class="uvp-hub-meta">' + esc(l.id) + ' · ' + esc(l.sea) + ' · Tier ' + esc(l.tier) + '</div><div class="text-xs font-bold text-slate-100">' + esc(l.name) + '</div><div class="text-[11px] text-slate-300 line-clamp-2">' + esc(l.summary) + '</div><button data-m-open="' + esc(l.id) + '" class="uvp-hub-btn mt-1">Ver ilha</button></div>').join('') +
+        db.locations.map(l => '<div class="uvp-hub-card space-y-1">' + illustrationThumb('ilha', anchorPicture(l)) + '<div class="uvp-hub-meta">' + esc(l.id) + ' · ' + esc(l.sea) + ' · Tier ' + esc(l.tier) + '</div><div class="text-xs font-bold text-slate-100">' + esc(l.name) + '</div><div class="text-[11px] text-slate-300 line-clamp-2">' + esc(l.summary) + '</div><button data-m-open="' + esc(l.id) + '" class="uvp-hub-btn mt-1">Ver ilha</button></div>').join('') +
       '</div>';
     } else {
       inner = '<div class="overflow-x-auto"><table class="uvp-hub-table"><thead><tr><th>Origem</th><th>Destino</th><th>Travessia</th><th>Risco</th><th>Carga</th></tr></thead><tbody>' +
@@ -2889,12 +2918,12 @@
     if (ui.dossieTab === 'people') ui.dossieTab = 'orgs';
     if (ui.dossieTab === 'orgs') {
       inner = '<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2">' +
-        db.organizations.map(o => '<div class="uvp-hub-card space-y-1"><div class="uvp-hub-meta">' + esc(o.id) + ' · ' + esc(o.econPower || '—') + '</div><div class="text-xs font-bold text-slate-100">' + esc(o.name) + '</div><button data-d-open="' + esc(o.id) + '" class="uvp-hub-btn">Abrir</button></div>').join('') +
+        db.organizations.map(o => '<div class="uvp-hub-card space-y-1">' + illustrationThumb('bandeira', { name: o.name, look: o.ideology }) + '<div class="uvp-hub-meta">' + esc(o.id) + ' · ' + esc(o.econPower || '—') + '</div><div class="text-xs font-bold text-slate-100">' + esc(o.name) + '</div><button data-d-open="' + esc(o.id) + '" class="uvp-hub-btn">Abrir</button></div>').join('') +
       '</div>';
     } else {
       const facs = getFactionsList(lore);
       inner = '<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2">' +
-        facs.map(f => '<div class="uvp-hub-card space-y-1"><div class="uvp-hub-meta">' + esc(f.symbol || 'Facção') + '</div><div class="text-xs font-bold text-slate-100">' + esc(f.name) + '</div><div class="text-[11px] text-slate-300 line-clamp-2">' + esc(f.publicDoctrine) + '</div></div>').join('') +
+        facs.map(f => '<div class="uvp-hub-card space-y-1">' + illustrationThumb('bandeira', { name: f.name, look: [f.symbol, f.publicDoctrine].filter(Boolean).join('. ') }) + '<div class="uvp-hub-meta">' + esc(f.symbol || 'Facção') + '</div><div class="text-xs font-bold text-slate-100">' + esc(f.name) + '</div><div class="text-[11px] text-slate-300 line-clamp-2">' + esc(f.publicDoctrine) + '</div></div>').join('') +
       '</div>';
     }
     const box = document.createElement('div');

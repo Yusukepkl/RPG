@@ -204,6 +204,11 @@ const ILLUSTRATION_PALETTES = Object.freeze([
 
 /** Marca da silhueta: a ferramenta de cada classe, a construção de cada tipo de ilha e a forma de cada peça. */
 const ILLUSTRATION_MARKS = Object.freeze({
+  criatura: '<path d="M12 50Q20 24 44 28Q58 30 60 42L72 32Q70 56 52 58Q30 62 12 50Z"/>',
+  poder: '<path d="M40 12l7 19 20-4-13 15 13 15-20-4-7 19-7-19-20 4 13-15-13-15 20 4z"/>',
+  bandeira: '<path d="M20 12h4v58h-4zM26 16Q40 10 50 17T68 16V44Q58 51 48 44T26 45Z"/>',
+  navio: '<path d="M78 14h3v44h-3zM83 18Q106 26 104 48H83zM75 24Q58 32 58 48h17z"/>',
+  cena: '<path d="M80 18a14 14 0 1 0 .1 0z"/>',
   capitao: '<path d="M20 26Q40 4 60 26Q40 19 20 26Z"/>',
   combatente: '<path d="M60 10l4 3-20 34-4-3zM54 26l11 7-2 3-11-7z"/>',
   artilheiro: '<circle cx="60" cy="58" r="9"/><path d="M64 49q3-7 9-6" fill="none" stroke-width="2.5"/>',
@@ -243,16 +248,26 @@ function illustrationSlug(name) {
   return illustrationPlainName(name).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 }
 
+/** Tipos descritos só por um texto público do jogo: {name, look, sea}. */
+const ILLUSTRATION_TOLD = Object.freeze(['criatura', 'poder', 'navio', 'bandeira', 'cena']);
+/** Tipos de imagem deitada (16:9); o resto é quadrado. */
+const ILLUSTRATION_WIDE = Object.freeze(['ilha', 'navio', 'cena']);
+
 /**
  * Quem ou o que vai na imagem, com o que o jogo sabe agora.
- * `auto`: pode ser desenhado sem o jogador tocar. `rumor`: o capitão ainda não viu, fica a silhueta.
- * @param {'pessoa'|'ilha'|'item'} kind
- * @param {object} data registro do jogo, ou só {name, role}
+ * `auto`: pode ser desenhado sem o jogador tocar. `rumor`: o capitão ainda não viu; só ganha imagem se o jogador pedir.
+ * @param {'pessoa'|'ilha'|'item'|'criatura'|'poder'|'navio'|'bandeira'|'cena'} kind
+ * @param {object} data registro do jogo, ou só {name, role}; nos tipos de ILLUSTRATION_TOLD, {name, look, sea}
  * @returns {{kind: string, key: string, name: string, data: object, mark: string, auto: boolean, rumor: boolean}}
  */
 function illustrationSubject(kind, data) {
   const d = data || {};
   const name = String(d.name || d.item || '').trim();
+  if (ILLUSTRATION_TOLD.includes(kind)) {
+    // Cena, navio e lugar podem repetir o nome com outra história: o texto entra na identidade.
+    const own = kind === 'cena' ? ':' + illustrationHash(d.look) : '';
+    return { kind, key: `${kind}:${illustrationSlug(name).slice(0, 60)}-${illustrationHash(name)}${own}`, name, data: d, mark: kind, auto: false, rumor: false };
+  }
   if (kind === 'ilha') {
     const naval = /marinha/.test(String(d.islandType));
     return { kind, key: 'ilha:' + (d.code || illustrationSlug(name)), name, data: d, mark: naval ? 'marinha' : d.islandType === 'sem_lei' ? 'sem_lei' : 'ilha', auto: false, rumor: false };
@@ -284,9 +299,9 @@ function illustrationSubject(kind, data) {
 function illustrationPlaceholder(subject) {
   const [bg, ink, dark] = ILLUSTRATION_PALETTES[parseInt(illustrationHash(subject.key), 36) % ILLUSTRATION_PALETTES.length];
   const mark = `<g fill="${ink}" stroke="${ink}" stroke-width="0" stroke-linejoin="round">${ILLUSTRATION_MARKS[subject.mark]}</g>`;
-  const svg = subject.kind === 'ilha'
+  const svg = ILLUSTRATION_WIDE.includes(subject.kind)
     ? `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 90"><rect width="160" height="90" fill="${bg}"/><circle cx="38" cy="24" r="9" fill="${ink}" opacity=".35"/>${mark}<path d="M22 66Q48 24 72 44Q96 52 142 56L150 66Z" fill="${dark}"/><path d="M0 66h160v24H0z" fill="${dark}" opacity=".75"/><path d="M14 74h34M66 80h42M118 73h28" stroke="${ink}" stroke-width="2" opacity=".5"/></svg>`
-    : subject.kind === 'item'
+    : subject.kind !== 'pessoa'
       ? `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80"><rect width="80" height="80" fill="${bg}"/><ellipse cx="40" cy="70" rx="26" ry="4" fill="${dark}"/>${mark}</svg>`
       : `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80"><rect width="80" height="80" fill="${bg}"/><circle cx="40" cy="40" r="34" fill="${ink}" opacity=".22"/><path d="M10 80Q11 52 40 51Q69 52 70 80Z" fill="${dark}"/><path d="M34 42h12v12H34z" fill="${dark}"/><ellipse cx="40" cy="32" rx="13" ry="15" fill="${dark}"/>${mark}</svg>`;
   return 'data:image/svg+xml;utf8,' + encodeURIComponent(svg);
@@ -306,14 +321,21 @@ function illustrationImg(kind, data, cls, opts) {
   const before = ILLUSTRATION_SUBJECTS.get(subject.key);
   if (before && before.auto) subject.auto = true;
   ILLUSTRATION_SUBJECTS.set(subject.key, subject);
-  const ready = window.UVP_ILLUSTRATIONS && !subject.rumor ? window.UVP_ILLUSTRATIONS.readySrc(subject.key) : '';
+  const ready = window.UVP_ILLUSTRATIONS ? window.UVP_ILLUSTRATIONS.readySrc(subject.key) : '';
   return `<img src="${ready || o.placeholder || illustrationPlaceholder(subject)}" alt="${esc(o.alt || '')}" data-ilu="${esc(subject.key)}" class="${cls}" decoding="async" loading="lazy">`;
 }
 
-/** A mesma imagem num botão que abre a janela com a imagem grande e a ficha visual. `opts.wide` ocupa a linha. */
+/** A mesma imagem num botão que abre a janela de ver e gerar. `opts.wide` ocupa a linha. */
 function illustrationButton(kind, data, cls, opts) {
   const key = illustrationSubject(kind, data).key;
-  return `<button type="button" data-ilu-abrir="${esc(key)}" aria-label="Ver a imagem de ${esc((data && (data.name || data.item)) || 'pessoa')}" class="${opts && opts.wide ? 'block w-full' : 'block shrink-0'} rounded-lg">${illustrationImg(kind, data, cls, opts)}</button>`;
+  const ready = window.UVP_ILLUSTRATIONS && window.UVP_ILLUSTRATIONS.readySrc(key);
+  return `<button type="button" data-ilu-abrir="${esc(key)}" aria-label="Ver ou gerar a imagem de ${esc((data && (data.name || data.item)) || 'pessoa')}" class="ilu-botao${ready ? ' ilu-pronta' : ''} ${opts && opts.wide ? 'block w-full' : 'block shrink-0'} ${(opts && opts.box) || ''} rounded-lg">${illustrationImg(kind, data, cls, opts)}</button>`;
+}
+
+/** Imagem pequena no canto de um cartão de códex, com o texto correndo ao lado. */
+function illustrationThumb(kind, data) {
+  const size = ILLUSTRATION_WIDE.includes(kind) ? 'w-24 h-14' : 'w-14 h-14';
+  return illustrationButton(kind, data, size + ' rounded-lg border border-slate-700 object-cover', { box: 'float-left mr-2.5 mb-1' });
 }
 
 /**

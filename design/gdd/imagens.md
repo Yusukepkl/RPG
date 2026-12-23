@@ -3,30 +3,34 @@
 > Status: implementado (2026-12-23). Decisão técnica: `docs/architecture/adr-0011-imagens-pela-ficha.md`. Traço: `design/art/guia-ilustracoes.md`.
 
 ## Resumo
-Personagens, ilhas e itens ganham ilustração em estilo anime, presa à ficha: aparência, ofício, gênio, cultura e lugar.
+Tudo no jogo (personagens, ilhas, itens, cenas, criaturas, poderes, navios e bandeiras) pode ganhar ilustração em estilo anime, presa à ficha: aparência, ofício, gênio, cultura e lugar.
 
 ## O que o jogador sente
-Quem a narração apresenta passa a ter rosto, e o mesmo rosto volta em toda tela.
+O selo "Gerar" aparece em cada imagem que falta. Quem a narração apresenta pode ganhar rosto na hora, e o mesmo rosto volta em toda tela.
 
 ## Regras
 1. Ordem de busca: acervo, imagem guardada no aparelho, desenho novo no servidor. Sem nenhuma, fica a silhueta.
 2. Quem já tem ficha visual no acervo é desenhado por ela. Os outros saem dos dados do jogo, sempre com os mesmos traços.
-3. Boato não tem imagem: ela aparece depois do encontro.
+3. Boato não mostra o rosto do acervo antes do encontro, mas o jogador pode gerar como o imagina.
 4. O nome próprio nunca vai no pedido ao gerador.
-5. No modo automático, só se desenha o que está na tela: gente encontrada, tripulação, ilha atual e peças do baú. Atlas e loja esperam o toque.
+5. Imagem do acervo fica como está, sem "Gerar de novo".
+6. O padrão é gerar só ao tocar. No modo automático, só se desenha o que está na tela: gente encontrada, tripulação, ilha atual e peças do baú. Atlas e loja esperam o toque.
 
 ## Ajustes
 | Ajuste | Onde | Padrão |
 |---|---|---|
-| Desenhar sozinho, só ao tocar ou não desenhar | Conforto e sistema | sozinho |
-| Imagens novas por dia | `IMAGE_DAILY_LIMIT` no servidor (0 desliga, `sem-limite` libera) | 20 |
+| Gerar sozinho, só ao tocar ou não gerar | Conforto e sistema | só ao tocar |
+| Quem gera | `IMAGE_PROVIDER` no servidor (`antigravity` ou `gemini`) | Antigravity, se instalado; senão a chave |
+| Endereço do Antigravity | `AGY_PATH` | procurado sozinho |
+| Imagens novas por dia | `IMAGE_DAILY_LIMIT` no servidor (0 desliga, `sem-limite` libera) | 20 pela chave; sem teto pelo Antigravity |
 | Pasta das imagens no servidor | `ILLUSTRATION_DIR` | `data/ilustracoes` |
 
 ## Casos de borda
 - Cota do dia no fim: um aviso só, e a silhueta fica até o dia seguinte.
-- Sem servidor ou sem chave: só acervo e silhueta.
+- Sem servidor ou sem gerador: só acervo e silhueta.
+- Antigravity sem conta, sem cota ou aberto de outro aparelho: a janela diz o motivo.
 - O gerador recusa a ficha: fica a silhueta e a janela explica.
 - Falha no desenho: a cota volta.
 
 ## Critérios de aceite
-Os casos FIC-01 a FIC-06 e NAV-01 a NAV-07 de `scripts/test-imagens.mjs`.
+Os casos FIC-01 a FIC-07 e NAV-01 a NAV-11 de `scripts/test-imagens.mjs`.

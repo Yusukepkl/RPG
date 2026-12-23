@@ -73,7 +73,7 @@ await t('FIC-04 mesmo nome com registro diferente tem identidade diferente; recr
   assert.notEqual(out.a, out.b);
 });
 
-await t('FIC-05 criança e adolescente vão marcados; boato não ganha imagem', () => {
+await t('FIC-05 criança e adolescente vão marcados; boato não gera sozinho', () => {
   const out = run(`
     const f = d => UVP_ILLUSTRATIONS.fichaOf(illustrationSubject('pessoa', d)).minor;
     const rumor = state.npcs.find(n => n.status === 'rumor');
@@ -91,6 +91,21 @@ await t('FIC-06 desenhar as telas não escreve na partida', () => {
   assert.equal(out, true);
 });
 
+await t('FIC-07 cena, criatura, poder, navio e bandeira têm ficha sem nome de gente, código nem segredo', () => {
+  const out = run(`
+    const f = (kind, d) => UVP_ILLUSTRATIONS.fichaOf(illustrationSubject(kind, d));
+    const db = UVP_EXPANSAO_COLOSSAL;
+    const all = db.getAllEntities().map(e => ({ e, p: db.entityPicture(e) })).map(({ e, p }) => ({ e, f: f(p.kind, p.data) }));
+    const names = NPC_BANK.map(b => b.name);
+    const bad = all.filter(({ e, f }) => f.appearance.length < 12 || f.appearance.length > 700 || /undefined|null|NaN|\\[object|[A-Z]{3}-\\d/.test(f.appearance) || names.some(n => f.appearance.includes(n))
+      || [e.secretNote, e.authorTruth, e.secretHook].some(x => x && f.appearance.includes(String(x).slice(0, 30)))).map(x => x.e.id + ': ' + x.f.appearance);
+    return { total: all.length, bad: bad.slice(0, 5), kid: f('cena', { name: 'x', look: 'Uma menina corre no cais com um balde.' }).minor, adult: f('cena', { name: 'x', look: 'Um pescador conserta a rede no cais.' }).minor,
+      twoScenes: illustrationSubject('cena', { name: 'Porto', look: 'a' }).key !== illustrationSubject('cena', { name: 'Porto', look: 'b' }).key };`);
+  assert.ok(out.total > 50);
+  assert.deepEqual(out.bad, []);
+  assert.deepEqual([out.kid, out.adult, out.twoScenes], [true, false, true]);
+});
+
 const { page, close } = await openRealBrowser();
 const pause = ms => new Promise(res => setTimeout(res, ms));
 const until = async (expr, what) => {
@@ -103,23 +118,23 @@ const fakeServer = (plan) => page.eval(`(() => {
   const plan = ${JSON.stringify(plan)};
   window.__asked = [];
   window.fetch = async (url, init) => {
-    if (url === '/api/ilustracao/status') return Response.json({ ok: true, available: plan.available !== false, dailyLimit: 20, remaining: plan.remaining ?? 20 });
+    if (url === '/api/ilustracao/status') return Response.json({ ok: true, available: plan.available !== false, reason: plan.reason || '', dailyLimit: 20, remaining: plan.remaining ?? 20 });
     if (url === '/assets/img/indice.json') return Response.json(plan.acervo || []);
     if (url !== '/api/ilustracao') return real(url, init);
     window.__asked.push(JSON.parse(init.body));
-    if (plan.status && plan.status !== 200) return Response.json({ ok: false }, { status: plan.status });
+    if (plan.status && plan.status !== 200) return Response.json({ ok: false, error: plan.error }, { status: plan.status });
     const c = Object.assign(document.createElement('canvas'), { width: 1024, height: 1024 });
     c.getContext('2d').fillRect(0, 0, 1024, 1024);
     const blob = await new Promise(done => c.toBlob(done, 'image/jpeg'));
     return new Response(blob, { headers: { 'Content-Type': 'image/jpeg', 'X-Ilustracao-Guardada': 'nao' } });
   };
 })()`);
-async function fresh(plan) {
+async function fresh(plan, mode = 'auto') {
   await page.openGame();
   await page.eval(`(async () => { localStorage.clear(); const dbs = await indexedDB.databases(); await Promise.all(dbs.map(d => new Promise(done => { const q = indexedDB.deleteDatabase(d.name); q.onsuccess = q.onerror = q.onblocked = done; }))); })()`);
   await page.openGame();
   await fakeServer(plan);
-  await page.eval(`${START}, ${MEET}, renderAll(), window.scrollTo(0, 0), 1`);
+  await page.eval(`UVP_A11Y.setImageMode('${mode}'), ${START}, ${MEET}, renderAll(), window.scrollTo(0, 0), 1`);
 }
 
 try {
@@ -172,27 +187,91 @@ try {
     assert.deepEqual(page.exceptions, []);
   });
 
-  await t('NAV-05 "Só quando eu tocar": espera o toque; a janela desenha e desenha de novo', async () => {
-    await fresh({});
-    await page.eval(`(UVP_A11Y.setImageMode('toque'), document.getElementById('cena-imagens').scrollIntoView(), 1)`);
+  await t('NAV-05 o jogo novo espera o toque; a janela gera e gera de novo', async () => {
+    await fresh({}, 'toque');
+    assert.equal(await page.eval(`(localStorage.clear(), UVP_STORE.loadPrefs().images)`), 'toque');
+    await page.eval(`(document.getElementById('cena-imagens').scrollIntoView(), 1)`);
     await pause(800);
     assert.deepEqual(await page.eval('window.__asked'), []);
     await page.eval(`document.querySelector('#cena-imagens [data-ilu-abrir^="ilha:"]').click()`);
-    await until(`Boolean(document.getElementById('ilu-desenhar'))`, 'botão Desenhar agora');
-    assert.equal(await page.eval(`document.getElementById('ilu-desenhar').textContent`), 'Desenhar agora');
+    await until(`Boolean(document.getElementById('ilu-desenhar'))`, 'botão Gerar imagem');
+    assert.equal(await page.eval(`document.getElementById('ilu-desenhar').textContent`), 'Gerar imagem');
     await page.eval(`document.getElementById('ilu-desenhar').click()`);
-    await until(`(document.getElementById('ilu-desenhar') || {}).textContent === 'Desenhar de novo'`, 'imagem pronta');
+    await until(`(document.getElementById('ilu-desenhar') || {}).textContent === 'Gerar de novo'`, 'imagem pronta');
     await page.eval(`document.getElementById('ilu-desenhar').click()`);
     await until(`window.__asked.length === 2 && Boolean(document.getElementById('ilu-desenhar'))`, 'segunda versão');
     assert.deepEqual((await page.eval('window.__asked')).map(a => a.variant), [0, 1]);
   });
 
-  await t('NAV-06 boato abre com explicação e sem botão de desenhar', async () => {
+  await t('NAV-06 boato abre com explicação, sem o rosto do acervo, e gera se o jogador pedir', async () => {
     await page.eval(`(closeDialog(document.getElementById('modal-overlay')), jumpToTab('dossie'), 1)`);
     await pause(400);
-    const rumor = await page.eval(`(() => { const n = state.npcs.find(x => x.status === 'rumor'); illustrationButton('pessoa', n, ''); const b = document.createElement('button'); b.dataset.iluAbrir = illustrationSubject('pessoa', n).key; document.body.append(b); b.click(); b.remove(); return document.getElementById('ilu-janela').textContent; })()`);
-    assert.match(rumor, /só ouviu falar/);
+    const rumor = await page.eval(`(() => { const n = state.npcs.find(x => x.status === 'rumor'); illustrationButton('pessoa', n, ''); const b = document.createElement('button'); b.dataset.iluAbrir = illustrationSubject('pessoa', n).key; document.body.append(b); b.click(); b.remove(); return document.querySelector('#ilu-janela img').src; })()`);
+    assert.match(rumor, /^data:image\/svg/);
+    await until(`/só ouviu falar/.test(document.getElementById('ilu-janela').textContent)`, 'explicação do boato');
+    await until(`(document.getElementById('ilu-desenhar') || {}).textContent === 'Gerar imagem'`, 'botão no boato');
+  });
+
+  await t('NAV-08 todo cartão de imagem do códex, dos poderes e das telas do mundo tem botão; um toque gera', async () => {
+    await fresh({}, 'toque');
+    const tabs = await page.eval(`(() => {
+      const out = {};
+      const count = id => { const el = document.getElementById(id); return el.querySelectorAll('[data-ilu-abrir]').length; };
+      for (const t of ['mundo', 'tripulacao', 'local', 'dossie']) { jumpToTab(t); out[t] = count('tab-' + t); }
+      jumpToTab('poderes');
+      for (const p of UVP_POWER_REGISTRY.listProviders()) { document.querySelector('#tab-poderes [data-pwr-tab="' + p.id + '"]').click(); out['poderes:' + p.id] = count('tab-poderes'); }
+      jumpToTab('codex');
+      const hub = document.getElementById('tab-codex');
+      for (const c of ['unico', 'islands', 'bestiary', 'factions', 'cultures', 'powers', 'items', 'mysteries', 'moments', 'lore']) {
+        const b = hub.querySelector('[data-hub-cat="' + c + '"], [data-hub-jump="' + c + '"]');
+        b.click(); out['codex:' + c] = count('tab-codex');
+      }
+      return out;
+    })()`);
+    assert.deepEqual(Object.entries(tabs).filter(([, n]) => !n), []);
+    await page.eval(`(document.querySelector('#tab-codex [data-ilu-abrir^="cena:"]').click(), 1)`);
+    await until(`Boolean(document.getElementById('ilu-desenhar'))`, 'botão na janela');
+    await page.eval(`document.getElementById('ilu-desenhar').click()`);
+    await until(`(document.getElementById('ilu-desenhar') || {}).textContent === 'Gerar de novo'`, 'cena gerada');
+    assert.deepEqual((await page.eval('window.__asked')).map(a => a.kind), ['cena']);
+    assert.deepEqual(page.exceptions, []);
+  });
+
+  await t('NAV-09 aviso do Antigravity chega ao jogador: sem conta e em outro aparelho', async () => {
+    const open = `(document.querySelector('#cena-imagens [data-ilu-abrir^="cena:"]').click(), 1)`;
+    const note = `document.querySelector('#ilu-janela [role="status"]').textContent`;
+    await fresh({ status: 502, error: 'O Antigravity deste computador está sem conta.' }, 'toque');
+    await page.eval(open);
+    await until(`Boolean(document.getElementById('ilu-desenhar'))`, 'botão');
+    await page.eval(`document.getElementById('ilu-desenhar').click()`);
+    await until(`/sem conta/.test(${note})`, 'aviso de conta');
+    await fresh({ available: false, reason: 'outro-aparelho' }, 'toque');
+    await page.eval(open);
+    await until(`/computador onde o jogo/.test(${note})`, 'aviso de outro aparelho');
     assert.equal(await page.eval(`Boolean(document.getElementById('ilu-desenhar'))`), false);
+  });
+
+  await t('NAV-10 a imagem aberta de dentro da ficha do códex fica por cima; Esc volta para a ficha', async () => {
+    await fresh({}, 'toque');
+    const seen = await page.eval(`(() => {
+      UVP_EXPANSAO_COLOSSAL.openEntityModal(UVP_EXPANSAO_COLOSSAL.getAllEntities()[0].id);
+      document.querySelector('#uvp-exp-modal-root [data-ilu-abrir]').click();
+      const r = document.getElementById('modal-close').getBoundingClientRect();
+      const top = document.getElementById('modal-overlay').contains(document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2));
+      document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
+      const over = document.getElementById('modal-overlay');
+      return [top, over.classList.contains('hidden'), over.style.zIndex, Boolean(document.getElementById('uvp-exp-modal-root'))];
+    })()`);
+    assert.deepEqual(seen, [true, true, '', true]);
+  });
+
+  await t('NAV-11 o selo "Gerar" cabe em uma linha até na miniatura menor', async () => {
+    await fresh({}, 'toque');
+    await until(`document.body.classList.contains('ilu-gera')`, 'gerador pronto');
+    const lines = await page.eval(`(() => { jumpToTab('codex'); document.querySelector('#tab-codex [data-hub-cat="bestiary"]').click();
+      const s = getComputedStyle(document.querySelector('#tab-codex .ilu-botao'), '::after');
+      return [s.content, s.whiteSpace]; })()`);
+    assert.deepEqual(lines, ['"Gerar"', 'nowrap']);
   });
 
   await t('NAV-07 a rota do servidor responde sem chave e recusa ficha vazia', async () => {

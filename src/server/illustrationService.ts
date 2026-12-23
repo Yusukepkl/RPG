@@ -2,15 +2,17 @@ import { GoogleGenAI } from '@google/genai';
 import crypto from 'crypto';
 import fs from 'fs';
 import path from 'path';
+import { DrawError, drawWithAntigravity, findAntigravity, type DrawErrorCode } from './antigravityImages';
 import { isGeminiConfigured, sanitizeNarrativeText } from './narrativeService';
 
 /**
- * Desenha a imagem de uma pessoa, ilha ou peça a partir da ficha visual que o jogo manda.
+ * Desenha a imagem de qualquer coisa do jogo a partir da ficha visual que ele manda, pelo Antigravity deste
+ * computador (cota do plano) ou pela API do Gemini (chave do servidor).
  * Receita: design/art/guia-ilustracoes.md. Preço conferido em 2026-12-23: US$ 0,0336 por imagem de 1K,
  * sem cota grátis (https://aistudio.google.com/docs/pricing).
  */
 export const ILLUSTRATION_MODEL = 'gemini-nano-banana-3';
-/** Imagens novas por dia, no servidor inteiro, quando IMAGE_DAILY_LIMIT não diz outra coisa. */
+/** Imagens novas por dia pela chave paga, quando IMAGE_DAILY_LIMIT não diz outra coisa. */
 export const DEFAULT_DAILY_LIMIT = 20;
 const TIMEOUT_MS = 60_000;
 const MAX_PARALLEL = 2;
@@ -26,13 +28,18 @@ export const ILLUSTRATION_STYLE =
   'profundo, com a luz do lugar e da hora. Sem texto, sem letras, sem moldura, sem ' +
   'marca-d\'água.';
 
-export type IllustrationKind = 'pessoa' | 'ilha' | 'item';
+export type IllustrationKind = 'pessoa' | 'ilha' | 'item' | 'criatura' | 'poder' | 'navio' | 'bandeira' | 'cena';
 
 /** Seção 3 do guia: formato e enquadramento de cada tipo. */
 const FRAMING: Record<IllustrationKind, { ratio: '1:1' | '16:9'; text: string }> = {
   pessoa: { ratio: '1:1', text: 'Meio-corpo de uma pessoa só, olhando de frente ou quase, com fundo simples do lugar onde ela vive.' },
   ilha: { ratio: '16:9', text: 'Vista a partir do mar, com um marco principal, céu e clima da região. Sem gente em destaque.' },
   item: { ratio: '1:1', text: 'Um objeto só, inteiro, sobre pergaminho ou madeira escura. Sem mãos e sem gente.' },
+  criatura: { ratio: '1:1', text: 'Uma criatura só, de corpo inteiro, no lugar onde vive, com algo pequeno ao lado para mostrar o tamanho dela.' },
+  poder: { ratio: '1:1', text: 'O efeito do poder em ação, visto de perto, saindo de uma figura sem rosto visível.' },
+  navio: { ratio: '16:9', text: 'O navio inteiro, de lado, navegando, com velas e casco bem visíveis.' },
+  bandeira: { ratio: '1:1', text: 'Uma bandeira de pano ao vento com um símbolo simples, sem letras.' },
+  cena: { ratio: '16:9', text: 'O lugar e o momento vistos de meia distância, com as pessoas pequenas no quadro.' },
 };
 
 const LIMITS = 'Sem nudez, sem pose sensual e sem sangue. Não imite foto nem rosto de pessoa real, nem o desenho de uma obra conhecida.';
@@ -49,7 +56,9 @@ export interface IllustrationRequest {
 }
 
 export type IllustrationErrorCode =
-  | 'INVALID_PAYLOAD' | 'AI_NOT_CONFIGURED' | 'DAILY_LIMIT' | 'BUSY' | 'NO_IMAGE' | 'AI_TIMEOUT' | 'AI_ERROR';
+  | 'INVALID_PAYLOAD' | 'AI_NOT_CONFIGURED' | 'NOT_THIS_COMPUTER' | 'DAILY_LIMIT' | 'BUSY' | 'NO_IMAGE' | DrawErrorCode;
+
+export type ImageProvider = 'antigravity' | 'gemini';
 
 export type IllustrationResult =
   | { ok: true; image: Buffer; mime: string; cached: boolean; remaining: number | null }
@@ -64,6 +73,8 @@ export interface IllustrationOptions {
   dir?: string;
   now?: () => Date;
   timeoutMs?: number;
+  /** O pedido veio do próprio computador do servidor? O Antigravity só atende esse caso. */
+  ownComputer?: boolean;
   createInteraction?: CreateInteraction;
 }
 
@@ -73,13 +84,13 @@ export function validateIllustrationRequest(
   if (!body || typeof body !== 'object' || Array.isArray(body)) return { ok: false, error: 'Ficha visual inválida.' };
   const obj = body as Record<string, unknown>;
   const kind = obj.kind;
-  if (kind !== 'pessoa' && kind !== 'ilha' && kind !== 'item') return { ok: false, error: 'Tipo de imagem desconhecido.' };
+  if (typeof kind !== 'string' || !Object.hasOwn(FRAMING, kind)) return { ok: false, error: 'Tipo de imagem desconhecido.' };
   const key = sanitizeNarrativeText(obj.key, KEY_MAX);
   const appearance = sanitizeNarrativeText(obj.appearance, APPEARANCE_MAX);
   if (!key || appearance.length < 12) return { ok: false, error: 'A ficha visual precisa de identidade e aparência.' };
   const v = Number(obj.variant);
   const variant = Number.isInteger(v) && v > 0 ? Math.min(v, MAX_VARIANT) : 0;
-  return { ok: true, data: { kind, key, appearance, minor: obj.minor === true, variant } };
+  return { ok: true, data: { kind: kind as IllustrationKind, key, appearance, minor: obj.minor === true, variant } };
 }
 
 export function buildIllustrationPrompt(req: IllustrationRequest): string {
@@ -88,11 +99,22 @@ export function buildIllustrationPrompt(req: IllustrationRequest): string {
     .join('\n');
 }
 
-/** @returns quantas imagens novas por dia; `null` é sem limite */
+/**
+ * Quem desenha. IMAGE_PROVIDER manda; vazio usa o Antigravity se ele estiver neste computador, e senão a chave.
+ * Escolhido o Antigravity, uma falha dele nunca passa para a chave paga.
+ */
+export function imageProviderOf(env: NodeJS.ProcessEnv): ImageProvider | null {
+  const set = String(env.IMAGE_PROVIDER || '').trim().toLowerCase();
+  if (set !== 'gemini' && findAntigravity(env)) return 'antigravity';
+  if (set !== 'antigravity' && isGeminiConfigured(env)) return 'gemini';
+  return null;
+}
+
+/** @returns quantas imagens novas por dia; `null` é sem limite. Vazio limita só a chave paga. */
 export function dailyLimitOf(env: NodeJS.ProcessEnv): number | null {
   const raw = String(env.IMAGE_DAILY_LIMIT ?? '').trim().toLowerCase();
   if (raw === 'sem-limite') return null;
-  if (raw === '') return DEFAULT_DAILY_LIMIT;
+  if (raw === '') return imageProviderOf(env) === 'antigravity' ? null : DEFAULT_DAILY_LIMIT;
   const n = Number(raw);
   return Number.isInteger(n) && n >= 0 ? n : DEFAULT_DAILY_LIMIT;
 }
@@ -145,15 +167,18 @@ function sniffImage(buf: Buffer): 'image/jpeg' | 'image/png' | 'image/webp' | nu
 }
 
 export function getIllustrationStatus(opts: IllustrationOptions = {}): {
-  ok: true; available: boolean; model: string; dailyLimit: number | null; remaining: number | null;
+  ok: true; available: boolean; provider: ImageProvider | null; reason: 'sem-gerador' | 'outro-aparelho' | ''; dailyLimit: number | null; remaining: number | null;
 } {
   const env = opts.env || process.env;
   const dailyLimit = dailyLimitOf(env);
   const used = readUsage(storeDir(opts), dayKey((opts.now || (() => new Date()))()));
+  const provider = imageProviderOf(env);
+  const reason = !provider ? 'sem-gerador' : provider === 'antigravity' && opts.ownComputer === false ? 'outro-aparelho' : '';
   return {
     ok: true,
-    available: isGeminiConfigured(env) && dailyLimit !== 0,
-    model: ILLUSTRATION_MODEL,
+    available: !reason && dailyLimit !== 0,
+    provider,
+    reason,
     dailyLimit,
     remaining: dailyLimit === null ? null : Math.max(0, dailyLimit - used),
   };
@@ -187,8 +212,12 @@ export async function generateIllustration(body: unknown, opts: IllustrationOpti
   }
   const same = running.get(file);
   if (same) return same;
-  if (!opts.createInteraction && !isGeminiConfigured(env)) {
-    return { ok: false, status: 503, code: 'AI_NOT_CONFIGURED', error: 'O servidor não tem chave para desenhar imagens.' };
+  const provider: ImageProvider | null = opts.createInteraction ? 'gemini' : imageProviderOf(env);
+  if (!provider) {
+    return { ok: false, status: 501, code: 'AI_NOT_CONFIGURED', error: 'O servidor não tem Antigravity nem chave para desenhar imagens.' };
+  }
+  if (provider === 'antigravity' && opts.ownComputer === false) {
+    return { ok: false, status: 403, code: 'NOT_THIS_COMPUTER', error: 'O Antigravity só desenha no computador onde o jogo está rodando.' };
   }
   if (getIllustrationStatus(opts).remaining === 0) {
     return { ok: false, status: 429, code: 'DAILY_LIMIT', error: 'As imagens novas de hoje acabaram.' };
@@ -196,17 +225,39 @@ export async function generateIllustration(body: unknown, opts: IllustrationOpti
   if (running.size >= MAX_PARALLEL) {
     return { ok: false, status: 503, code: 'BUSY', error: 'Já há imagens sendo desenhadas. Tente de novo em instantes.' };
   }
-  const job = draw(req, prompt, file, dir, env, opts).finally(() => running.delete(file));
+  const job = draw(provider, req, prompt, file, dir, env, opts).finally(() => running.delete(file));
   running.set(file, job);
   return job;
 }
 
 async function draw(
-  req: IllustrationRequest, prompt: string, file: string, dir: string, env: NodeJS.ProcessEnv, opts: IllustrationOptions
+  provider: ImageProvider, req: IllustrationRequest, prompt: string, file: string, dir: string, env: NodeJS.ProcessEnv, opts: IllustrationOptions
 ): Promise<IllustrationResult> {
   const day = dayKey((opts.now || (() => new Date()))());
   // A cota sai antes do pedido, para dois pedidos juntos não passarem do limite.
   takeQuota(dir, day);
+  try {
+    const image = provider === 'antigravity'
+      ? await drawWithAntigravity(prompt, FRAMING[req.kind].ratio, { bin: String(findAntigravity(env)), env, timeoutMs: opts.timeoutMs })
+      : await drawWithGemini(req, prompt, env, opts);
+    const mime = image && sniffImage(image);
+    if (!mime) {
+      returnQuota(dir, day);
+      return { ok: false, status: 422, code: 'NO_IMAGE', error: 'O gerador não desenhou esta ficha.' };
+    }
+    writeAtomic(file, image);
+    return { ok: true, image, mime, cached: false, remaining: getIllustrationStatus(opts).remaining };
+  } catch (err) {
+    const known = err instanceof DrawError ? err : null;
+    // No tempo esgotado a imagem pode ter sido cobrada: a cota não volta.
+    if (known?.code !== 'AI_TIMEOUT') returnQuota(dir, day);
+    console.error('[ilustracao]', err instanceof Error ? err.message : err);
+    if (known) return { ok: false, status: known.code === 'AI_TIMEOUT' ? 504 : 502, code: known.code, error: known.message };
+    return { ok: false, status: 502, code: 'AI_ERROR', error: 'O gerador de imagens falhou.' };
+  }
+}
+
+async function drawWithGemini(req: IllustrationRequest, prompt: string, env: NodeJS.ProcessEnv, opts: IllustrationOptions): Promise<Buffer> {
   let timer: ReturnType<typeof setTimeout> | undefined;
   try {
     const create = opts.createInteraction || geminiInteraction(env);
@@ -218,22 +269,11 @@ async function draw(
         generation_config: { thinking_level: 'minimal' },
         response_format: { type: 'image', mime_type: 'image/jpeg', aspect_ratio: FRAMING[req.kind].ratio, image_size: '1K' },
       }),
-      new Promise<'timeout'>((resolve) => { timer = setTimeout(() => resolve('timeout'), opts.timeoutMs ?? TIMEOUT_MS); }),
+      new Promise<never>((_, reject) => {
+        timer = setTimeout(() => reject(new DrawError('AI_TIMEOUT', 'A imagem demorou demais.')), opts.timeoutMs ?? TIMEOUT_MS);
+      }),
     ]);
-    // No tempo esgotado a imagem pode ter sido cobrada: a cota não volta.
-    if (interaction === 'timeout') return { ok: false, status: 504, code: 'AI_TIMEOUT', error: 'A imagem demorou demais.' };
-    const image = Buffer.from(String(interaction?.output_image?.data || ''), 'base64');
-    const mime = sniffImage(image);
-    if (!mime) {
-      returnQuota(dir, day);
-      return { ok: false, status: 422, code: 'NO_IMAGE', error: 'O gerador não desenhou esta ficha.' };
-    }
-    writeAtomic(file, image);
-    return { ok: true, image, mime, cached: false, remaining: getIllustrationStatus(opts).remaining };
-  } catch (err) {
-    returnQuota(dir, day);
-    console.error('[ilustracao]', err instanceof Error ? err.message : err);
-    return { ok: false, status: 502, code: 'AI_ERROR', error: 'O gerador de imagens falhou.' };
+    return Buffer.from(String(interaction?.output_image?.data || ''), 'base64');
   } finally {
     clearTimeout(timer);
   }

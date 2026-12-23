@@ -804,7 +804,7 @@ function run10SceneAuditBattery(reason = 'manual') {
   /** Valor de cada preferência em quem nunca escolheu. O som fica em UVP_AUDIO.DEFAULTS (módulo 06). */
   const DEFAULT_PREFS = Object.freeze({
     fontScale: 'M', theme: 'obsidian', readingWidth: '72ch', density: 'default',
-    dyslexiaFont: false, colorblind: false, econ: false, handedness: 'right', cleanMode: false, images: 'auto'
+    dyslexiaFont: false, colorblind: false, econ: false, handedness: 'right', cleanMode: false, images: 'toque'
   });
   const LEGACY_KEYS = Object.freeze([
     'uvp_fav_quotes_v1', 'uvp_scene_bookmarks_v1', 'uvp_scene_scroll_v1', 'uvp_atlas_markers_v1', 'uvp_fog_rumors_v1',
@@ -1280,7 +1280,7 @@ function run10SceneAuditBattery(reason = 'manual') {
             btn(snd.on ? 'Som ligado' : 'Som desligado', 'ui:toggleSound', '', snd.on) + '<span class="self-center text-[11px] text-slate-400">Alt+M</span>',
             volume('Geral', 'master'), volume('Voz', 'voice'), volume('Ambiente', 'ambience'), volume('Efeitos', 'effects'))}
           ${group('Imagens novas',
-            btn('Desenhar sozinho', 'ui:setImages', 'auto', prefs.images === 'auto') + btn('Só quando eu tocar', 'ui:setImages', 'toque', prefs.images === 'toque') + btn('Não desenhar', 'ui:setImages', 'nunca', prefs.images === 'nunca'),
+            btn('Gerar sozinho', 'ui:setImages', 'auto', prefs.images === 'auto') + btn('Só quando eu tocar', 'ui:setImages', 'toque', prefs.images === 'toque') + btn('Não gerar', 'ui:setImages', 'nunca', prefs.images === 'nunca'),
             '<span class="self-center text-[11px] text-slate-400">As imagens prontas aparecem sempre.</span>')}
           ${group('Sistema',
             btn('Jogador Limpo', 'ui:toggleCleanPlayer', '', prefs.cleanMode) + btn('Exportar diagnóstico', 'diag:exportTxt') + btn('Exportar os 3 slots', 'save:exportSlots'),

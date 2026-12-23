@@ -114,6 +114,7 @@ function renderArcsCard() {
 function worstGenerationCrewHtml(sc, mine) {
   return `
     <div class="dossier-card p-3 space-y-1.5 ${mine ? 'border-amber-400/60 md:col-span-2' : ''}">
+      ${illustrationThumb('bandeira', { name: sc.name, look: sc.motto })}
       <div class="flex items-start justify-between gap-2">
         <div class="min-w-0">
           <strong class="text-amber-100 text-sm">${esc(sc.name)}</strong>${mine ? ' <span class="pill !py-0 !px-1.5 !text-[10px] bg-amber-500/20 text-amber-100">seu bando</span>' : ''}
@@ -441,10 +442,12 @@ function renderJogar() {
   // Em mar aberto não há ilha para mostrar: o topo fica com o mar.
   const sceneIsland = state.meta.mode === 'sea' ? null : curIslandForSea;
   const cast = sceneIllustrationCast(s);
-  const castStrip = sceneIsland || cast.length ? `
+  const told = (s.paragraphs.find(p => p.speaker === 'Narrador') || {}).text;
+  const castStrip = s.title ? `
           <div id="cena-imagens" class="pt-3 border-t border-slate-800 space-y-1.5">
             <h2 class="text-xs font-bold uppercase tracking-wider text-amber-300">Nesta cena</h2>
             <div class="flex gap-3 overflow-x-auto scroll-thin pb-1" tabindex="0" role="region" aria-label="Imagens desta cena">
+              <div class="shrink-0 w-32 text-[11px] text-slate-300">${illustrationButton('cena', { name: s.title, look: [s.premise, told].filter(Boolean).join(' '), sea: (curIslandForSea || {}).sea }, 'w-32 h-20 rounded-lg border border-amber-400/35 object-cover')}<span class="block mt-1 leading-snug">A cena</span></div>
               ${sceneIsland ? `<div class="shrink-0 w-32 text-[11px] text-slate-300">${illustrationButton('ilha', sceneIsland, 'w-32 h-20 rounded-lg border border-amber-400/35 object-cover', { auto: true })}<span class="block mt-1 leading-snug">${esc(sceneIsland.name)}</span></div>` : ''}
               ${cast.map(c => `<div class="shrink-0 w-20 text-[11px] text-slate-300">${illustrationButton(c.kind, c.data, 'w-20 h-20 rounded-lg border border-amber-400/35 object-cover', { auto: true })}<span class="block mt-1 leading-snug">${esc(illustrationPlainName(c.data.name))}</span></div>`).join('')}
             </div>
@@ -752,6 +755,7 @@ function renderMissoes() {
         <div class="space-y-2.5 max-h-[520px] overflow-y-auto scroll-thin pr-1">
           ${filteredQuests.length ? filteredQuests.map(q => `
             <div class="dossier-card p-3.5 space-y-2">
+              ${illustrationThumb('cena', { name: q.title, look: [q.nextStep, q.impact].filter(Boolean).join(' ') })}
               <div class="flex flex-wrap items-start justify-between gap-2">
                 <div class="min-w-0">
                   <div class="flex flex-wrap items-center gap-1.5">
@@ -858,6 +862,7 @@ function strawHatPanelHtml() {
   const s = LW.factionsView().strawHat;
   return `
     <div id="mundo-chapeu-de-palha" class="card p-4 space-y-2 text-xs">
+      ${illustrationThumb('bandeira', { name: 'Bando do Chapéu de Palha', look: 'liberdade, aventura e um chapéu de palha' })}
       <div class="flex flex-wrap items-center justify-between gap-2">
         <h3 class="text-xs font-bold uppercase tracking-wider text-amber-300">Bando do Chapéu de Palha</h3>
         <span class="pill ${STRAW_HAT_UI.tone[s.relation] || STRAW_HAT_UI.tone.neutro}">Com o bando: ${esc(STRAW_HAT_UI.relation[s.relation] || s.relation)}</span>
@@ -889,6 +894,7 @@ function culturesPanelHtml() {
       </div>
       ${rows.map(c => `
         <div class="p-2.5 rounded bg-slate-900 border border-slate-800 space-y-1">
+          ${c.last ? illustrationThumb('cena', { name: c.last.title, look: c.last.text }) : ''}
           <div class="flex flex-wrap items-center justify-between gap-2">
             <strong class="text-slate-100">${esc(c.name)}</strong>
             <span class="pill ${CULTURE_UI.tone(c.bond)}">${esc(c.bondLabel)}</span>
@@ -935,6 +941,7 @@ function livingFactionsPanelHtml() {
         const sd = LW.standingWith(f.id);
         return `
         <div class="p-3 rounded-lg bg-slate-900 border border-slate-800 text-xs space-y-1" data-faction="${esc(f.id)}">
+          ${illustrationThumb('bandeira', { name: f.name, look: f.meta })}
           <div class="flex flex-wrap items-center justify-between gap-1">
             <span class="font-bold text-slate-100">${esc(f.name)}</span>
             <span class="flex flex-wrap gap-1">
@@ -960,6 +967,7 @@ function livingPressPanelHtml() {
   const pv = LW.pressView();
   const ed = pv.edition;
   const item = (n, big) => n ? `<div class="p-2 rounded bg-slate-950/80 border border-slate-800 space-y-0.5">
+      ${big ? illustrationThumb('cena', { name: n.headline, look: [n.headline, n.subtitulo].filter(Boolean).join('. ') }) : ''}
       ${n.chapeu ? `<div class="text-[9px] uppercase tracking-widest text-amber-300">${esc(n.chapeu)}</div>` : ''}
       <div class="${big ? 'font-display text-sm font-bold text-amber-100' : 'font-semibold text-slate-100'}">${esc(n.headline)}</div>
       ${big && n.subtitulo ? `<div class="text-[11px] text-slate-300">${esc(n.subtitulo)}</div>` : ''}
@@ -978,6 +986,7 @@ function livingPressPanelHtml() {
         <div class="text-[10px] uppercase tracking-wider text-amber-300 font-semibold">Cartazes do bando (${pv.posters.length})</div>
         ${pv.posters.length ? `<div class="grid grid-cols-2 sm:grid-cols-3 gap-2">${pv.posters.map(p => `
           <div class="uvp-wanted-poster rounded-lg p-2 text-center space-y-0.5" data-poster="${esc(p.id)}">
+            ${illustrationButton('pessoa', { name: p.alvo === 'crew:capitao' ? captainDisplayName() : p.nomeImpresso }, 'w-16 h-16 object-cover', { box: 'mx-auto' })}
             <div class="uvp-wanted-ink text-[9px] font-bold uppercase tracking-widest">${esc(posterState[p.estado] || p.estado)}</div>
             <div class="uvp-wanted-ink text-xs font-bold truncate">${esc(p.nomeImpresso)}</div>
             <div class="text-[9px] opacity-80 truncate">${esc(p.bando || '')}</div>
@@ -2331,6 +2340,14 @@ function wireVideoMesaEvents(el) {
   };
 }
 
+/** O navio do bando como está hoje, para a imagem: tamanho pela tripulação, estado pelo casco. */
+function shipPicture() {
+  const hull = Number((state.shipParts || {}).casco ?? 100);
+  const wear = hull < 40 ? 'casco muito avariado, com remendos e tábuas soltas' : hull < 80 ? 'casco com marcas de luta e alguns remendos' : 'casco firme e bem cuidado';
+  const size = (state.crew || []).length > 6 ? 'navio de três mastros' : (state.crew || []).length > 2 ? 'navio de dois mastros' : 'barco pequeno de um mastro';
+  return { name: shipDisplayName(), look: `${size}, ${wear}, velas claras e bandeira pirata no alto`, sea: (state.currentIsland || {}).sea };
+}
+
 /** Um ato por conta própria: quem, marca, o que fez, por quê, resultado e custo. */
 function crewActHtml(a) {
   return `<div class="p-2.5 rounded-lg bg-slate-900 border ${a.defies ? 'border-rose-400/50' : 'border-slate-800'} text-xs space-y-0.5" data-crew-act="${esc(a.mark || 'Mundo')}">
@@ -2682,6 +2699,7 @@ function renderLocalV2() {
       <div class="grid lg:grid-cols-2 gap-4">
         <div id="loc-presence-panel" class="card p-4 space-y-3">
           <div class="flex flex-wrap items-center justify-between gap-2">
+            ${isAtSea ? '' : illustrationThumb('cena', { name: activeSub.name, look: [activeSub.name, activeSub.desc || activeSub.description].filter(Boolean).join('. '), sea: m.sea })}
             <h3 class="text-xs font-bold uppercase tracking-wider text-amber-200">Pessoas aqui</h3>
             <div class="flex flex-wrap items-center gap-2 min-w-0">
               <span class="text-[10px] text-slate-400">${isAtSea ? 'Navio em mar aberto' : esc(activeSub.name)}</span>
@@ -3375,6 +3393,7 @@ function renderTripulacaoV2() {
           <details class="p-2.5 rounded-lg bg-slate-900 border border-slate-800">
             <summary class="cursor-pointer font-bold text-slate-100">${esc(it.item || it.name)} <span class="text-[10px] text-slate-400 font-normal">· Qtd. ${it.qty || 1}</span></summary>
             <div class="mt-2 space-y-1 text-[11px] text-slate-400">
+              ${illustrationThumb('item', { name: it.item || it.name, bg: it.background })}
               ${sheetRowsHtml([['Dono atual', it.owner || shipDisplayName()], ['Procedência', it.source || it.background || 'Ninguém anotou como chegou ao navio.'], ['Uso', 'Carga do porão. Só rende em luta o que está no baú do capitão, em Equipamento do Capitão.']])}
             </div>
           </details>
@@ -3405,6 +3424,7 @@ function renderTripulacaoV2() {
     <div class="space-y-4">
       <div class="card p-4 space-y-3 border-amber-500/35">
         <div>
+          ${illustrationThumb('navio', shipPicture())}
           <div class="text-[10px] uppercase tracking-wider text-amber-300 font-bold">A bordo: ${esc(shipDisplayName())} · ${esc(crewDisplayName())}</div>
           <h2 class="font-display text-lg font-bold text-slate-100">TRIPULAÇÃO / NAVIO</h2>
         </div>
