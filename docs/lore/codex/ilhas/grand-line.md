@@ -3860,6 +3860,10 @@ Chapéu de Palha: Marco 13 (a cidade dos estaleiros e a ilha judicial). Depois d
 **Marca visível:** As palmeiras inclinadas junto ao trapiche ainda crescem tortas desde o peso daquela nevasca rara.
 **Discordância:** Os pescadores dizem que o frio vem de correntes fundas; os novatos do mosteiro acreditam que o gelo responde às lâminas treinadas lá em cima.
 **Ditado local:** "Sol forte no mar não esquenta a sombra do Mosteiro."
+**Subcultura:** Treze Divisões da Costa Murada
+**Clima:** Brisa fresca inesperada cobrindo pinheiros verdes com geada leve
+**Vizinhos e rotas:** Rota tranquila na Grand Line para meditação e reposição de ervas
+**Rivalidades:** Mestres conservadores discutem se forasteiros devem entrar no pátio interno
 
 ## atlas-encosta-da-chama-e-do-veneno — Encosta da Chama e do Veneno
 `mar: Grand Line · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -4074,3 +4078,33 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Clima e vizinhos:** Brisa fresca entre árvores altas; vizinho distante da capital.
 **Rivalidades:** Desprezado por esquadrões nobres, mas respeitado por quem já foi salvo por eles.
 **Fonte:** blackclover.fandom.com/wiki/Black_Bull_Hideout
+
+## DOJ-ILH-seireitei-ilha-muralha — Seireitei (Ilha da Muralha)
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · subcultura: Treze Divisões da Costa Murada · tier: A–SS · tipo: ilha · coleção: DOJOS_ILHAS`
+**Autoridade:** Comandante-geral e capitães das divisões
+**Economia:** Aço espiritual, pergaminhos de Kidō, chás finos e remédios
+**Conflito atual:** Tensão entre famílias antigas e jovens capitães que cobram transparência.
+**História:** Grandes muralhas brancas dividindo pátios silenciosos, telhados escuros e torres de sino.
+**Clima e vizinhos:** Estações bem marcadas com brisas limpas e tardes quietas.
+**Rivalidades:** Rivalidade histórica aberta contra a ordem Quincy.
+**Fonte:** bleach.fandom.com/wiki/Seireitei
+
+## DOJ-ILH-baia-da-quarta-enfermaria — Baía da Quarta Enfermaria
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · subcultura: Treze Divisões da Costa Murada · tier: B–S · tipo: ilha · coleção: DOJOS_ILHAS`
+**Autoridade:** Mestres curandeiros da Quarta Divisão
+**Economia:** Bandagens, caldos medicinais, chás e unguentos limpos
+**Conflito atual:** Sempre sem braços suficientes depois de grandes escaramuças marítimas.
+**História:** Enseada mansa cercada de pavilhões claros de madeira e hortas de ervas.
+**Clima e vizinhos:** Clima suave sem vendaval, bom para recuperar feridos.
+**Rivalidades:** Sofre zombaria boba de divisões mais brutas, mas todos acabam voltando lá.
+**Fonte:** bleach.fandom.com/wiki/4th_Division
+
+## DOJ-ILH-cemiterio-de-sokkyoku — Cemitério de Sokkyoku
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · subcultura: Treze Divisões da Costa Murada · tier: A–S · tipo: ilha · coleção: DOJOS_ILHAS`
+**Autoridade:** Guarda restrita das divisões superiores
+**Economia:** Nenhuma atividade comercial comum
+**Conflito atual:** Local marcado por velhas execuções e vigiado contra invasores curiosos.
+**História:** Colina alta de pedra cinza com longas escadarias e mastros antigos.
+**Clima e vizinhos:** Vento firme quase constante soprando por cima dos paredões.
+**Rivalidades:** Símbolo de discórdia entre nobres tradicionalistas e defensores de reforma.
+**Fonte:** bleach.fandom.com/wiki/S%C5%8Dkyoku_Hill

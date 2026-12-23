@@ -3181,6 +3181,10 @@ Códex: `NPC-008`, `ITEM-004`, `MYS-009`
 **Marca visível:** As pedras gastas na margem do lago ainda têm o desenho exato onde gerações mergulharam aço quente.
 **Discordância:** Os mestres dizem que o lago tem propriedade rara; os químicos de passagem juram que é só água mineral limpa em temperatura constante.
 **Ditado local:** "Aço bom não grita na água; só suspira."
+**Subcultura:** Grandes Casas Kuchiki e Shihouin
+**Clima:** Céu frio limpo e mar batendo firme sob oficinas sem martelada ruidosa
+**Vizinhos e rotas:** Acesso vigiado no North Blue abastecendo espadas para as divisões
+**Rivalidades:** Ferreiros locais disputam aço raro contra representantes da ordem Quincy
 
 ## atlas-cais-dos-afogados-brancos — Cais dos Afogados Brancos
 `mar: North Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3210,6 +3214,10 @@ Códex: `NPC-008`, `ITEM-004`, `MYS-009`
 **Marca visível:** Fileiras de sinos congelados ainda tilintam fraco atrás do mosteiro toda vez que o vento norte aperta.
 **Discordância:** Os monges afirmam que os sinos acalmam quem se perdeu no mar; os pescadores dizem que servem mesmo para avisar neblina.
 **Ditado local:** "Quando o bronze cala no morro, não solta a âncora."
+**Subcultura:** Ordem Quincy do Arco Branco
+**Clima:** Vento gelado seco trazendo sal branco que cobre cordas e mourões
+**Vizinhos e rotas:** Ancoradouro tenso do North Blue perto do caminho de Wahrwelt
+**Rivalidades:** Atrito constante com patrulhas espadachins que fiscalizam o cais
 
 ## atlas-porto-da-biblioteca-queimada — Porto da Biblioteca Queimada
 `mar: North Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3308,3 +3316,13 @@ Códex: `MYS-004`, `ITEM-018`
 **Clima e vizinhos:** Chuva fina frequente e ar cheirando a folha molhada; isolada atrás das falésias do norte.
 **Rivalidades:** Recusa negócios com mercenários armados e só aceita visitantes trazidos por carta de mestre.
 **Fonte:** naruto.fandom.com/wiki/Mount_My%C5%8Dboku
+
+## DOJ-ILH-santuario-wahrwelt — Santuário de Wahrwelt
+`mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · subcultura: Ordem Quincy do Arco Branco · tier: S–SSS · tipo: ilha · coleção: DOJOS_ILHAS`
+**Autoridade:** Conselho alto da ordem da cruz branca
+**Economia:** Armas de luz refinada, mantos brancos e relíquias antigas
+**Conflito atual:** Prepara-se discretamente para impedir novas ofensivas das muralhas.
+**História:** Cidadela alva erguida em degraus simétricos sobre penhasco batido pela neve.
+**Clima e vizinhos:** Frio limpo cortante com céu azul claro quase metálico.
+**Rivalidades:** Inimizade antiga declarada contra Seireitei e desconfiança contra forasteiros.
+**Fonte:** bleach.fandom.com/wiki/Wahrwelt

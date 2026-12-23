@@ -1,0 +1,98 @@
+[
+  {
+    "id": "DOJ-BST-hollow-pescador-cais",
+    "nome": "Hollow Pescador do Cais",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/dojos-lamina-espiritual.md",
+    "aparencia": "Silhueta alta e curva negra usando máscara branca rachada com olhos escuros sobre cais úmido enevoado à noite, ombros estreitos tensionados, ao lado de um remo simples caído na madeira para escala. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-BST-menos-grande-neblina",
+    "nome": "Menos Grande da Neblina",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/dojos-lamina-espiritual.md",
+    "aparencia": "Gigante encapuzado negro de máscara pálida comprida erguendo-se acima de neblina densa sobre água parada cinzenta, manto escuro caindo reto, diante de pequeno barco à vela afastado para escala. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-BST-adjuchas-pantera",
+    "nome": "Adjuchas Pantera",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/dojos-lamina-espiritual.md",
+    "aparencia": "Grande pantera magra coberta por placas brancas ósseas agachada atenta em duna de areia clara sob luar frio, cauda firme estendida, ao lado de espada simples cravada no chão para escala. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-BST-vasto-lorde-espirito",
+    "nome": "Soberano Vasto Lorde",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/dojos-lamina-espiritual.md",
+    "aparencia": "Figura esguia branca de máscara fechada com dois chifres curtos claros parada imóvel sob luar cinza entre pedras secas, manto esfarrapado parado, diante de rocha alta para referência de porte. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-BST-borboleta-infernal",
+    "nome": "Borboleta Negra dos Avisos",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/dojos-lamina-espiritual.md",
+    "aparencia": "Pequena borboleta negra de asas foscas limpas pousada quieta sobre ponta de cabo de madeira escura sob luz calma, junto a uma moeda simples de cobre ao lado para escala. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-BST-cao-espiritual-dojo",
+    "nome": "Cão Guardião do Pátio",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/dojos-lamina-espiritual.md",
+    "aparencia": "Cão robusto de pelagem branca espessa com faixa escura no pescoço e orelhas atentas parado sobre pedra clara de pátio tranquilo, diante de lanterna baixa de jardim para mostrar porte. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-BST-serpente-de-osso-branco",
+    "nome": "Serpente de Osso Branco",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/dojos-lamina-espiritual.md",
+    "aparencia": "Serpente longa composta de vértebras claras secas deslizando firme entre rochas negras úmidas sob poeira fina cinzenta, ao lado de um elmo pequeno caído na borda para referência real. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-BST-aguia-de-reiatsu",
+    "nome": "Águia da Muralha Branca",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/dojos-lamina-espiritual.md",
+    "aparencia": "Águia clara de asas longas abertas e patas cinzentas pousada em telha escura alta sob céu limpo frio, perto de chapéu de palha simples encostado para mostrar tamanho. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-BST-peixe-fantasma-rukongai",
+    "nome": "Peixe Translúcido de Canal",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/dojos-lamina-espiritual.md",
+    "aparencia": "Peixe esguio prateado quase translúcido nadando calmo em água rasa escura iluminada por reflexo branco suave, junto a pequena folha seca boiando próxima na borda de pedra para escala. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-BST-escorpiao-das-dunas-brancas",
+    "nome": "Escorpião das Dunas Brancas",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/dojos-lamina-espiritual.md",
+    "aparencia": "Escorpião grande claro de casca dura cinzenta e pinças firmes apoiado em areia branca sob vento seco suave, ao lado de pequeno cantil de couro caído para referência de escala. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-BST-tigre-de-tinta-espiritual",
+    "nome": "Tigre de Tinta do Templo",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/dojos-lamina-espiritual.md",
+    "aparencia": "Grande tigre de aparência escura lembrando traços largos de pincel sobre pedra clara úmida, olhar atento e postura contida diante de portal alto de madeira clara para mostrar tamanho. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
+    "arquivo": null
+  },
+  {
+    "id": "DOJ-BST-arraia-da-garganta",
+    "nome": "Arraia da Garganta",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/dojos-lamina-espiritual.md",
+    "aparencia": "Arraia escura larga de cauda fina deslizando devagar sobre água negra coberta por névoa densa, perto de boia simples de madeira gasta boiando ao lado para indicar escala. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
+    "arquivo": null
+  }
+]

@@ -3579,6 +3579,10 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 **Marca visível:** O chão da Arena de Ferro ainda exibe sulcos cruzados onde lâminas antigas rasgaram a chapa.
 **Discordância:** Os duelistas chamam a arena de prova suprema de honra; os barqueiros de suprimento dizem que é só barulho que atrapalha o frete.
 **Ditado local:** "Pétala cai leve, mas ferro aqui cobra pesado."
+**Subcultura:** Grandes Casas Kuchiki e Shihouin
+**Clima:** Sol suave filtrando pétalas sobre pátios fechados de pedra escura
+**Vizinhos e rotas:** Fortaleza estratégica do Novo Mundo ligada a Seireitei
+**Rivalidades:** Oficiais jovens contestam o peso excessivo da etiqueta nobre na arena
 
 ## atlas-montanha-murada-dos-cinco-portoes — Montanha Murada dos Cinco Portões
 `mar: Novo Mundo · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3785,3 +3789,33 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 **Clima e vizinhos:** Névoa verde úmida cheirando a erva amarga e folhas caídas.
 **Rivalidades:** Rivalidade silenciosa contra esquadrões do Trevo e do Diamante.
 **Fonte:** blackclover.fandom.com/wiki/Witches%27_Forest
+
+## DOJ-ILH-dunas-brancas-hueco — Dunas Brancas de Hueco
+`mar: Novo Mundo · cultura: Dojôs da Lâmina Espiritual (Bleach) · subcultura: Povos das Dunas Brancas · tier: S–SSS · tipo: ilha · coleção: DOJOS_ILHAS`
+**Autoridade:** Os Espadas mais fortes do território
+**Economia:** Água de cisterna, ossos duros e escoltas perigosas
+**Conflito atual:** Guerra constante pela posse de poços e rotas através do deserto branco.
+**História:** Praias extensas de areia muito clara sob lua parada e árvores secas retorcidas.
+**Clima e vizinhos:** Noite seca interminável com brisa gelada levantando pó fino.
+**Rivalidades:** Alvo de incursões cautelosas das divisões e de traficantes ousados.
+**Fonte:** bleach.fandom.com/wiki/Hueco_Mundo
+
+## DOJ-ILH-ilha-das-chamas-yamamoto — Ilha das Chamas de Yamamoto
+`mar: Novo Mundo · cultura: Dojôs da Lâmina Espiritual (Bleach) · subcultura: Treze Divisões da Costa Murada · tier: S–SS · tipo: ilha · coleção: DOJOS_ILHAS`
+**Autoridade:** Posto avançado veterano da Primeira Divisão
+**Economia:** Aço temperado no calor e pedra vulcânica pesada
+**Conflito atual:** O chão quente exige cuidado extremo com barris de óleo e cordas.
+**História:** Rocha basáltica negra coroada por pavilhão vermelho escuro de madeira grossa.
+**Clima e vizinhos:** Ar seco e morno vindo de fendas subterrâneas antigas.
+**Rivalidades:** Respeitada até por capitães inimigos como símbolo de firmeza militar.
+**Fonte:** adaptacao/dojos-lamina-espiritual
+
+## DOJ-ILH-templo-da-lagoa-de-sangue — Templo da Lagoa de Sangue
+`mar: Novo Mundo · cultura: Dojôs da Lâmina Espiritual (Bleach) · subcultura: Guarda Real da Lagoa Alta · tier: SS–SSS · tipo: ilha · coleção: DOJOS_ILHAS`
+**Autoridade:** Os cinco guardiões da Guarda Real
+**Economia:** Quase nenhuma; apenas forja secreta e banhos curativos
+**Conflito atual:** Barram quase todo barco que tenta subir a corrente sem selo raro.
+**História:** Círculo de ilhas altas em torno de lagoas termais vermelhas e oficinas silenciosas.
+**Clima e vizinhos:** Vapor suave quente misturando cheiro de enxofre leve e ferro batido.
+**Rivalidades:** Observa distúrbios em todo o oceano mas só intervém em último caso.
+**Fonte:** bleach.fandom.com/wiki/Royal_Palace

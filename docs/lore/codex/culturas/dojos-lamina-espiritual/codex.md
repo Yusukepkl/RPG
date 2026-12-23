@@ -105,6 +105,13 @@ Mestres de topo e figuras fora da Grand Line:
 | Ichigo Kurosaki | Combatente/Espadachim | Reiatsu (est. 5) | SS | Novo Mundo | Protetor teimoso com poder misturado de várias linhagens. |
 | Sosuke Aizen | Especialista/Estrategista | Reiatsu (est. 5, ilusão) | SSS | Inferno (selado) | Traidor brilhante, preso nas profundezas, mas que ainda mexe peças. |
 
+## Síntese cultural, costumes e zonas — Dojôs da Lâmina Espiritual
+Dos cais enevoados do East Blue às muralhas brancas da Grand Line e do Novo Mundo, os dojôs da lâmina cuidam tanto da esgrima quanto da despedida dos afogados. O respeito começa na maneira de amarrar a faixa da katana, lavar as mãos antes de atravessar o portão de madeira e baixar a voz perto das lanternas de papel branco que marcam funerais de marinheiro.
+
+Nas vestes do dia a dia aparecem quimonos pretos ou cinzentos presos por faixa larga, haoris brancos reservados a mestres de divisão, sandálias de palha seca nos pátios secos e mantos grossos de viagem nas travessias geladas do North Blue. A mesa serve caldos claros de alga com gengibre, arroz branco recém-cozido, peixe grelhado no sal grosso, bolinhos simples de arroz macio e chá verde servido sem pressa.
+
+As sete subculturas mantêm equilíbrio delicado entre as Treze Divisões costeiras, os bairros humildes de Rukongai, os arcos claros da ordem Quincy, as dunas brancas onde erram os portadores de máscara e os cais independentes de Fullbringers, vigiando três zonas perigosas: as Dunas de Las Noches, a Garganta Entre Mares e os Portões do Inferno das Almas. Na regra do mundo, **Reiatsu** toca o imaterial — fere maldições e corpos Logia — e o **Selo Shinobi** nunca sela Reiatsu nem Zanpakutō.
+
 ## Fontes
 Textos em paráfrase própria, baseados nas páginas oficiais da Bleach Wiki:
 - Bleach Wiki — [Reiatsu (Spiritual Pressure)](https://bleach.fandom.com/wiki/Spiritual_Pressure)

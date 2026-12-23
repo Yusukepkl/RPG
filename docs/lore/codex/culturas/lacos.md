@@ -322,6 +322,7 @@
 **Troca:** Dojôs compram lupas, suturas e entregas rápidas de correio; guildas compram lâminas frias e faixas bem trançadas.
 **Pelas costas:** "Caçador só faz contrato se der lucro, mas quando assina o papel, não foge da briga."
 **Cena de porto:** Na Ilha da Forja Silenciosa, um enfermeiro da Arena Branca troca linhas de sutura por um jogo de facas bem afiadas.
+**História do laço:** Mercados neutros negociam pedras de amolar e mapas da Garganta com rigor contratual.
 
 ## Dojôs da Lâmina Espiritual × Serras da Respiração
 **Tom:** aliança
@@ -329,6 +330,7 @@
 **Troca:** Dojôs compram carvão limpo, glicínia seca e antídotos; serras compram pedras de amolar frias e faixas de algodão índigo.
 **Pelas costas:** "Pessoal das serras respira tão alto antes de golpear que parece fole de forja, mas o corte é limpo."
 **Cena de porto:** Na Cidadela da Forja Salgada, uma tecelã do norte ajusta o trançado do cabo de um caçador da serra antes do pôr do sol.
+**História do laço:** Oficinas de forja e treinos matinais reforçam amizade firme e respeito de ofício.
 
 ## Dojôs da Lâmina Espiritual × Ilhas-Templo de Ki
 **Tom:** respeito
@@ -336,6 +338,7 @@
 **Troca:** Dojôs compram arroz farto, seda celeste e bálsamo muscular; templos compram lanternas de água e lâminas cerimoniais.
 **Pelas costas:** "Espadachim passa uma hora limpando o aço antes de almoçar; se esperasse mais, a comida esfriava."
 **Cena de porto:** No Porto do Sino Dourado, uma cozinheira de espetinhos serve tigela dupla a dois viajantes da Ilha das Lanternas Molhadas.
+**História do laço:** Mestres antigos apreciam chás longos e duelos amistosos sem ódio.
 
 ## Dojôs da Lâmina Espiritual × Fortalezas do Ferro Negro
 **Tom:** desconfiança
@@ -343,6 +346,7 @@
 **Troca:** Dojôs compram minério bruto da Mina do Velho Ferro; fortalezas compram pedras de amolar e óleo de lâmina.
 **Pelas costas:** "Mercenário do ferro trata espada boa igual enxada de quebrar gelo."
 **Cena de porto:** Na Rocha do Sino de Cinza, uma timoneira das Mil Pétalas descarrega incenso enquanto um operador de guincho do ferro checa os cabos.
+**História do laço:** Pouca conversa formal, mas respeito calado por quem encara o escuro sem fugir.
 
 ## Dojôs da Lâmina Espiritual × Oficinas da Troca
 **Tom:** comércio
@@ -350,6 +354,7 @@
 **Troca:** Dojôs compram óleo anticongelante e peças de leme; oficinas compram pedras de acabamento e carvão limpo.
 **Pelas costas:** "Alquimista tenta consertar lâmina quebrada num estalo e nunca entende por que o fio perde a alma."
 **Cena de porto:** No Porto das Próteses de Latão, um ferreiro do norte escolhe limas finas na banca de um velho torneiro.
+**História do laço:** Ferreiros discutem têmpera de aço em portos do norte com curiosidade mútua.
 
 ## Dojôs da Lâmina Espiritual × Atóis dos Despertos
 **Tom:** respeito
@@ -357,6 +362,7 @@
 **Troca:** Dojôs compram peixe fresco, redes e botes de madeira pura; atóis compram lanternas de papel, facas de pesca e chá.
 **Pelas costas:** "Espadachim do morro fala sério demais, mas nunca deixou um pescador se afogar na rebentação."
 **Cena de porto:** Na Ilha das Lanternas Molhadas, uma avó do Atol da Maré Rasa compra papel branco fino para a neta dobrar barquinhos.
+**História do laço:** Famílias perseguidas encontram abrigo discreto nos bairros humildes de Rukongai.
 
 ## Dojôs da Lâmina Espiritual × Portos de Detetives
 **Tom:** comércio
@@ -364,6 +370,7 @@
 **Troca:** Dojôs compram capas de chuva e café torrado para vigílias; portos compram sinos pequenos e aço fino para chaveiros.
 **Pelas costas:** "Gente do Porto de Cobre enxerga golpe até em enterro de pescador."
 **Cena de porto:** Na Ilha do Farol de Sal e Cera, um sineiro de GL-013 compra dois rolos de pavio duplo de um barqueiro de lanterna.
+**História do laço:** Casos de desaparecimento perto de cais enevoados abrem troca pragmática de pistas.
 
 ## Guildas de Caçadores × Serras da Respiração
 **Tom:** comércio
@@ -547,3 +554,12 @@
 **Pelas costas:** "Guardas de pedra branca têm medo até de acender vela; vamos ver se seguram uma tempestade de verdade."
 **Cena de porto:** No cais de Porto de Prata, um fiscal demaciano abre um baú de livros enquanto um mensageiro de torre ergue o queixo irritado.
 **História do laço:** Um navio carregado de grimórios foi barrado em Demacia décadas atrás, acendendo o orgulho ferido dos esquadrões.
+
+## DOJ-LAC-runeterra — Dojôs da Lâmina Espiritual × Runeterra
+`cultura: Dojôs da Lâmina Espiritual (Bleach) · par: Runeterra · coleção: DOJOS_LACOS`
+**Tom:** respeito
+**Motivo:** Mestres de esgrima reconhecem nas ordens antigas de Ionia a mesma disciplina austera da espada e do luto.
+**Troca:** Intercâmbio discreto de técnicas de respiração, chá verde fino e pedras de amolar raras.
+**Pelas costas:** "Os monges de lá falam em versos compridos, mas seguram a lâmina sem tremer."
+**Cena de porto:** Num cais coberto de neblina, um veterano de quimono preto divide bule de chá com um espadachim viajante de Ionia.
+**História do laço:** Uma escolta conjunta para guiar afogados após tempestade selou confiança duradoura entre os dois povos.

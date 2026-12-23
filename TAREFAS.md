@@ -18,7 +18,7 @@ Lista de conferência: `docs/lore/codex/guias/_culturas-inventario.md` (`2.040` 
 | 2 | Clãs de Selos (`clas-de-selos` / `SEL`) | 170 / 170 | 90 / 90 | Concluído |
 | 3 | Conventos de Barreiras (`conventos-de-barreiras` / `CON`) | 170 / 170 | 90 / 90 | Concluído |
 | 4 | Reinos de Grimórios (`reinos-de-grimorios` / `GRI`) | 170 / 170 | 90 / 90 | Concluído |
-| 5 | Dojôs da Lâmina Espiritual (`dojos-lamina-espiritual` / `DOJ`) | 0 / 170 | 0 / 90 | Pendente |
+| 5 | Dojôs da Lâmina Espiritual (`dojos-lamina-espiritual` / `DOJ`) | 170 / 170 | 90 / 90 | Concluído |
 | 6 | Guildas de Caçadores (`guildas-de-cacadores` / `CAC`) | 0 / 170 | 0 / 90 | Pendente |
 | 7 | Serras da Respiração (`serras-da-respiracao` / `SER`) | 0 / 170 | 0 / 90 | Pendente |
 | 8 | Ilhas-Templo de Ki (`ilhas-templo-ki` / `TKI`) | 0 / 170 | 0 / 90 | Pendente |
@@ -39,10 +39,11 @@ Lista de conferência: `docs/lore/codex/guias/_culturas-inventario.md` (`2.040` 
   - *Clãs de Selos:* **Selo Shinobi** restrito a chakra e maldição (com preparo/contato), **Senjutsu** por equilíbrio natural e zonas perigosas (`SEL-ZNP-floresta-da-morte`, `SEL-ZNP-caverna-ryuchi`, `SEL-ZNP-cratera-das-bestas`).
   - *Conventos de Barreiras:* **Cortinas/Domínios**, **Energia Reversa** (custo dobrado), **Voto Vinculante** (quebra desliga a técnica), **Restrição Celeste** (invisível a barreiras mas depende de ferramenta especial contra maldições) e zonas perigosas (`CON-ZNP-cratera-de-shibuya`, `CON-ZNP-tumbas-da-estrela-caida`, `CON-ZNP-colonia-dos-jogos-sombrios`).
   - *Reinos de Grimórios:* **Anti-Magia** restrita a feitiços ativos de `mana` (não anula Haki, Chakra, Aura, Ki, Reiatsu nem maldições), vínculo com **Espíritos Elementais**, **Armadilhas Rúnicas** dependentes de mana natural do terreno e zonas perigosas (`GRI-ZNP-zona-de-mana-grande`, `GRI-ZNP-masmorra-flutuante-diamante`, `GRI-ZNP-abismo-do-submundo-espadas`).
+  - *Dojôs da Lâmina Espiritual:* **Reiatsu** toca o imaterial (fere maldições e Logia), dano permanente em **Bankai** quebrado, **Kidō** com tempo de encantamento, **Fullbring** ligado ao objeto afetivo e zonas perigosas (`DOJ-ZNP-las-noches-dunas`, `DOJ-ZNP-garganta-entre-mares`, `DOJ-ZNP-portoes-do-inferno-almas`).
 
-## Testes rodados (último lote: Lote 4 — Reinos de Grimórios)
+## Testes rodados (último lote: Lote 5 — Dojôs da Lâmina Espiritual)
 
-- `npm run codex`: `9.450` entradas, hash `3ad1f2a76043aa40`.
+- `npm run codex`: `9.629` entradas, hash `b4ef1cf2f693f53e`.
 - `node scripts/test-codex-unico.mjs`: `8/8 APROVADOS`.
 - `node scripts/test-culturas.mjs`: `27/27 testes passaram`.
-- `audit_culturas12.py --lote reinos-de-grimorios`: `inv=170 faltando=0 fichas_exp=90`, `0 erros`.
+- `audit_culturas12.py --lote dojos-lamina-espiritual`: `inv=170 faltando=0 fichas_exp=90`, `0 erros`.

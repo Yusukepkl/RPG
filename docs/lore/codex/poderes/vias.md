@@ -645,3 +645,45 @@
 **Limite:** Se o vínculo enfraquecer ou faltar confiança mútua, o espírito recolhe na hora.
 **Quem usa:** Yuno, Fuegoleon e Loropechika.
 **Fonte:** blackclover.fandom.com/wiki/Elemental_Spirit
+
+## DOJ-VIA-zanjutsu-de-corte — Zanjutsu da Lâmina Desperta
+`sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · raridade: comum · coleção: DOJOS_VIAS`
+**Resumo:** Esgrima espiritual precisa que transfere Reiatsu direto para o fio da Zanpakutō.
+**Limite:** Ferro comum sem sintonia desperdiça pressão e trinca rápido sob choque forte.
+**Quem usa:** Ichigo, Byakuya, Kenpachi e capitães.
+**Fonte:** bleach.fandom.com/wiki/Zanjutsu
+
+## DOJ-VIA-kido-hado-bakudo — Kidō de Hadō e Bakudō
+`sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · raridade: incomum · coleção: DOJOS_VIAS`
+**Resumo:** Versos recitados que projetam destruição, barreiras de contenção e cura leve.
+**Limite:** Interromper o encantamento derruba o alcance e gasta reserva extra.
+**Quem usa:** Rukia, Isane, Shunsui e Urahara.
+**Fonte:** bleach.fandom.com/wiki/Kid%C5%8D
+
+## DOJ-VIA-hoho-passo-veloz — Hohō e Passo Relâmpago
+`sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · raridade: incomum · coleção: DOJOS_VIAS`
+**Resumo:** Deslocamento explosivo em rajadas curtas que quebra distância antes do adversário reagir.
+**Limite:** Exige fôlego firme e chão estável; desliza mal em convés muito molhado.
+**Quem usa:** Yoruichi, Soifon e Byakuya.
+**Fonte:** bleach.fandom.com/wiki/Shunpo
+
+## DOJ-VIA-arcos-de-luz-quincy — Arcos de Luz da Cruz Branca
+`sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · raridade: rara · coleção: DOJOS_VIAS`
+**Resumo:** Reúne pressão espiritual do ambiente para formar arcos e flechas cortantes de luz.
+**Limite:** Em áreas pobres em energia livre, o carregamento fica muito mais lento.
+**Quem usa:** Uryu Ishida e Yhwach.
+**Fonte:** bleach.fandom.com/wiki/Quincy
+
+## DOJ-VIA-resurreccion-de-mascara — Resurrección das Máscaras
+`sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · raridade: rara · coleção: DOJOS_VIAS`
+**Resumo:** Desperta a forma instintiva oculta sob a máscara branca ampliando força e velocidade.
+**Limite:** Dura poucos minutos antes de cobrar exaustão grave ou perda de calma.
+**Quem usa:** Grimmjow, Ulquiorra, Starrk e Neliel.
+**Fonte:** bleach.fandom.com/wiki/Resurrecci%C3%B3n
+
+## DOJ-VIA-fullbring-de-objeto — Fullbring de Objeto Afetivo
+`sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · raridade: incomum · coleção: DOJOS_VIAS`
+**Resumo:** Desperta o espírito preso a um item querido para criar escudos, armas ou impulsos.
+**Limite:** Perder ou quebrar o objeto encerra a técnica até reconstruir o vínculo.
+**Quem usa:** Yasutora Sado e irmãos dos portos.
+**Fonte:** bleach.fandom.com/wiki/Fullbring

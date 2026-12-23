@@ -165,3 +165,21 @@
 **Virada do quinto estágio:** O topo desafia até grandes magos negando o conforto de depender de reserva.
 **Sinal do dom:** Velas de mana piscam fracas perto de quem segura um livro sem brilho.
 **Fonte:** blackclover.fandom.com/wiki/Anti_Magic
+
+## DOJ-EST-capitao-de-divisao — Ascensão nas Treze Divisões
+`sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ESTAGIOS`
+**Estágios:** Aprendiz de Asauchi → Oficial Numerado → Tenente → Candidato a Capitão → Capitão de Divisão
+**Virada do terceiro estágio:** Sustentar o próprio esquadrão no mar aberto sem ceder ao medo vale mais que duelo de pátio.
+**Virada do quarto estágio:** Falta segurar a calma sob pressão pesada enquanto protege feridos no convés.
+**Virada do quinto estágio:** O posto máximo exige ouvir o espírito inteiro da lâmina e arcar com vidas de todo um porto.
+**Sinal do dom:** A lâmina selada vibra quieta na bainha quando o dono enfrenta injustiça cara a cara.
+**Fonte:** bleach.fandom.com/wiki/Captain
+
+## DOJ-EST-lamina-desperta — Despertar da Lâmina Interior
+`sistema: reiatsu · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ESTAGIOS`
+**Estágios:** Eco Mudo → Sussurro no Jinzen → Nome do Shikai → Sombra Materializada → Bankai Pleno
+**Virada do terceiro estágio:** Aprender o primeiro nome verdadeiro pede silêncio sincero diante das próprias falhas.
+**Virada do quarto estágio:** Falta enfrentar o reflexo da própria raiva sem fugir do medo interior.
+**Virada do quinto estágio:** O ápice sela pacto duradouro: quebrar a forma final marca perda quase irreparável.
+**Sinal do dom:** O suor escorre devagar e o ar ao redor pesa quando o dono medita em paz.
+**Fonte:** bleach.fandom.com/wiki/Bankai

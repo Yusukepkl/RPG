@@ -873,6 +873,10 @@ Códex: `ANT-04`, `EVT-003`
 **Marca visível:** A rachadura funda que atravessa o sino de ferro ainda balança muda contra o céu aberto.
 **Discordância:** Os vigias mais velhos juram que o sino só toca quando algo grande mexe lá embaixo; os céticos dizem que é apenas o vento no monólito partido.
 **Ditado local:** "Sino calado é turno bom; se tocar, larga a carga."
+**Subcultura:** Distritos Populares de Rukongai
+**Clima:** Ar pesado e seco onde cinza fina pousa sobre o sino gasto
+**Vizinhos e rotas:** Ponto remoto em mares afastados usado em despedidas antigas
+**Rivalidades:** Ninguém assume a guarda após os boatos de badaladas sozinhas
 
 ## atlas-plataforma-do-ferro-consagrado-penhasco-da-mina — Plataforma do Ferro Consagrado (Penhasco da Mina)
 `mar: Portal do Inferno · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -1114,6 +1118,10 @@ Códex: `ORG-004`
 **Marca visível:** A boca lisa da espiral de pedra na superfície quase não mostra emenda, cercada por faixas gastas.
 **Discordância:** Quem voltou de perto diz que a cadeira segura tudo; os mais velhos temem que bastem cinco minutos de conversa para alguém sair mudado.
 **Ditado local:** "Na Cadeira Negra, ouvir demais machuca mais que espada."
+**Subcultura:** Treze Divisões da Costa Murada
+**Clima:** Frio imóvel sem vento nem luz solar no fundo da rocha selada
+**Vizinhos e rotas:** Subsolo proibido ligado apenas aos registros altos das divisões
+**Rivalidades:** Conselheiros debatem se manter o preso vivo vale o risco eterno
 
 ## atlas-ilha-do-eclipse-sem-lua-planicie-dos-apostolos — Ilha do Eclipse Sem Lua (Planície dos Apóstolos)
 `mar: Inferno · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -1230,6 +1238,10 @@ Códex: `ORG-004`
 **Marca visível:** Mastros inclinados de dezenas de eras diferentes ainda apontam para o teto escuro como ossos secos.
 **Discordância:** Uns dizem que a corrente joga ali todo navio esquecido; outros acreditam que o próprio atol puxa quem perdeu a vontade de voltar.
 **Ditado local:** "No Mar Morto, se o remo para, o casco fica."
+**Subcultura:** Povos das Dunas Brancas
+**Clima:** Calmaria imóvel sob céu cinza claro com água parada densa
+**Vizinhos e rotas:** Limite sombrio perto dos Portões do Inferno das Almas
+**Rivalidades:** Marujos fogem do local enquanto vigias observam rastros estranhos na maré
 
 ## atlas-ilha-da-porta-da-troca-quebrada — Ilha da Porta da Troca Quebrada
 `mar: Inferno · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -1430,3 +1442,30 @@ Códex: `MYS-001`, `EVT-006`
 **História:** Fenda perigosa aberta durante rituais desesperados da Tríade no norte gelado.
 **Fonte:** blackclover.fandom.com/wiki/Underworld
 [mestre] **Segredo:** Selar a abertura por força bruta sem cortar a âncora ritual só desloca a rachadura para a costa vizinha.
+
+## DOJ-ZNP-las-noches-dunas — Palácio Branco de Las Noches
+`mar: Novo Mundo · cultura: Dojôs da Lâmina Espiritual (Bleach) · zona: Zona Perigosa · tier: SS · coleção: DOJOS_ZONAS`
+**Autoridade:** Disputado entre facções sobreviventes das dunas.
+**Perigo ambiental:** Cúpulas enormes onde o ar pesa com pressão espiritual densa e tempestades de areia cegam batedores.
+**Criaturas e eventos:** Criaturas envolvidas: Adjuchas Pantera e Escorpiões das Dunas Brancas. Eventos: duelo de sucessão, tempestade branca e resgate perdido.
+**História:** Antigo bastião erguido para concentrar portadores de máscara no deserto.
+**Fonte:** bleach.fandom.com/wiki/Las_Noches
+[mestre] **Segredo:** Sob os salões principais há câmaras antigas escondendo frascos vazios de pesquisa proibida.
+
+## DOJ-ZNP-garganta-entre-mares — Garganta Entre Mares (Corredor Negro)
+`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · zona: Zona Perigosa · tier: S · coleção: DOJOS_ZONAS`
+**Autoridade:** Nenhuma autoridade fixa; vigiada apenas por boias de aviso.
+**Perigo ambiental:** Corredor estreito de névoa negra espessa onde vento some e bússolas param de responder.
+**Criaturas e eventos:** Criaturas envolvidas: Arraia da Garganta e Menos Grande da Neblina. Eventos: pane de leme, emboscada na névoa e desvio forçado.
+**História:** Trecho hostil de correntes escuras usado para atalhos perigosos entre mares.
+**Fonte:** bleach.fandom.com/wiki/Garganta
+[mestre] **Segredo:** As correntes do fundo abrem breves janelas seguras sempre que a lua nova puxa a maré.
+
+## DOJ-ZNP-portoes-do-inferno-almas — Portões do Inferno das Almas
+`mar: Portal do Inferno · cultura: Dojôs da Lâmina Espiritual (Bleach) · zona: Zona Perigosa · tier: SSS · coleção: DOJOS_ZONAS`
+**Autoridade:** Guarda fechada sob alerta permanente das divisões.
+**Perigo ambiental:** Portões colossais de pedra negra soltando cinza quente, eco constante de correntes e pressão sufocante.
+**Criaturas e eventos:** Criaturas envolvidas: Borboleta Infernal e Serpente de Osso Branco. Eventos: badalada súbita, fuga de espírito e cerco de contenção.
+**História:** Marco antigo que tranca almas demasiado corrompidas para seguir viagem.
+**Fonte:** bleach.fandom.com/wiki/Hell
+[mestre] **Segredo:** Rituais funerários apressados enfraquecem as trancas se feitos sem respeito ao sino de cinza.

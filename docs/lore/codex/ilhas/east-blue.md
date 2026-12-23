@@ -3241,6 +3241,10 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Kuro manda pela mansã
 **Marca visível:** Os ganchos de ferro gastos ao longo dos degraus de pedra ainda sustentam lanternas acesas toda noite.
 **Discordância:** Uns dizem que o cemitério no alto traz paz à ilha; outros temem que tanta despedida atraia tristeza demais ao porto.
 **Ditado local:** "Lanterna acesa na chuva vale mais que bandeira alta."
+**Subcultura:** Distritos Populares de Rukongai
+**Clima:** Chuva miúda noturna e névoa fina iluminada por papel oleado branco
+**Vizinhos e rotas:** Escala humilde do East Blue ligada ao Porto de Karakura Velha
+**Rivalidades:** Moradores reclamam do atraso de patrulhas vindas das muralhas maiores
 
 ## atlas-ilha-da-balanca-torta — Ilha da Balança Torta
 `mar: East Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3300,3 +3304,23 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Kuro manda pela mansã
 **Clima e vizinhos:** Céu variável com nuvens rápidas e trovões baixos no fim da estação; vizinha da porta da Grand Line.
 **Rivalidades:** Atrito eterno entre comerciantes que vivem de viajantes e oficiais rígidos que exigem inspeção.
 **Fonte:** onepiece.fandom.com/wiki/Loguetown
+
+## DOJ-ILH-distrito-rukongai-leste — Distrito de Rukongai Leste
+`mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · subcultura: Distritos Populares de Rukongai · tier: E–C · tipo: ilha · coleção: DOJOS_ILHAS`
+**Autoridade:** Anciões de bairro e vigias simples
+**Economia:** Peixe seco, madeira barata, arroz e cerâmica simples
+**Conflito atual:** Falta proteção regular contra monstros que descem da neblina.
+**História:** Casas baixas de madeira enfileiradas ao redor de canais estreitos e pontes gastas.
+**Clima e vizinhos:** Sol brando de manhã e garoas finas ao anoitecer.
+**Rivalidades:** Ressentimento quieto com a riqueza das ilhas muradas.
+**Fonte:** bleach.fandom.com/wiki/Rukongai
+
+## DOJ-ILH-porto-de-karakura-velha — Porto de Karakura Velha
+`mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · subcultura: Irmandades Fullbringers dos Portos · tier: D–B · tipo: ilha · coleção: DOJOS_ILHAS`
+**Autoridade:** Conselho mercantil e patrulha discreta
+**Economia:** Lojas de esquina, ferragens, remédios urbanos e fretes leves
+**Conflito atual:** Espíritos soltos assustam pescadores noturnos sem que o povo saiba o motivo.
+**História:** Cais antigo com sobrados inclinados, oficinas de latão e uma ponte vermelha gasta.
+**Clima e vizinhos:** Clima ameno de quatro estações bem equilibradas.
+**Rivalidades:** Tensão silenciosa entre patrulheiros oficiais e oficinas independentes.
+**Fonte:** bleach.fandom.com/wiki/Karakura_Town
