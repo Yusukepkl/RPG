@@ -32,7 +32,7 @@ Execução nativa, em etapas, na branch `jhonatan/project-thread-xpu80e` (saída
 - Classe nova do Tailwind pede `node scripts/build-game-assets.mjs`; hashes do registro no fim.
 
 ## Interfaces
-- 02: `ARC_PATHS`, `ARC_PATH_WEIGHTS`, `arcPathOf(tally) → id`, `ARC_SEED_FORMS`, `ARC_FAR_ACTS`, `ARC1_RULES.antagonist.ways`.
+- 02: `ARC_PATHS`, `ARC_PATH_WEIGHTS`, `arcPathOf(tally) → id`, `WITNESS_ENTRANCES`, `ARC_FAR_ACTS`, `ARC_OFFPATH_SIGNS`, `ARC1_RULES.antagonist.ways`.
 - 11: `UVP_ARC1.dealWithAntagonist('povo'|'acordo')`; `UVP_ARCS.holdStill()`, `UVP_ARCS.hide()`; `status().path`, `status().far`; `beats().far`, `.hold`, `.hide`.
 - 07: ações `arc_antagonist`, `arc_hold`, `arc_hide`.
 
@@ -44,8 +44,8 @@ Execução nativa, em etapas, na branch `jhonatan/project-thread-xpu80e` (saída
 5. Antagonista morto ou vencido enquanto seguia o bando.
 
 ## Etapas (teste primeiro, em `scripts/test-arcos-sem-trilho.mjs`, `ST_ONLY=ID`)
-- [ ] 1. Fama e sementes: ST-01 a ST-05.
-- [ ] 2. Arco 1 sem trava: ST-06 a ST-11.
-- [ ] 3. Tragédia à distância e fora do caminho: ST-12 a ST-17.
-- [ ] 4. Crise, fuga e convites: ST-18 a ST-20.
-- [ ] 5. Telas, narrador, ADR 0008, GDD, evidência, suítes, `PROGRESSO.md`, PR: ST-21 a ST-23.
+- [x] 1. Fama e sementes: ST-01 a ST-05.
+- [x] 2. Arco 1 sem trava: ST-06 a ST-11.
+- [x] 3. Tragédia à distância e fora do caminho: ST-12 a ST-17.
+- [x] 4. Crise, fuga e convites: ST-18 a ST-20.
+- [x] 5. Telas, narrador, ADR 0008, GDD, evidência, suítes, `PROGRESSO.md`, PR: ST-21 a ST-23.

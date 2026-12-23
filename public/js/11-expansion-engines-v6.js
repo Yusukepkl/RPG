@@ -7853,6 +7853,7 @@
     if (day > a.phaseDay && arcsHasPress(isl) && !clashesWithStrawHat(isl.code, day, livingSeed())) arcsSiege(a, isl, tx);
   }
 
+  const ARC_SIEGE_OBJECTIVE = 'Sair vivo de um porto que acredita no jornal.';
   /** O jornal e a farda chegam juntos ao porto onde o bando está. */
   function arcsSiege(a, isl, tx) {
     const c = a.conspirator;
@@ -7860,8 +7861,8 @@
     const npc = findKnownNpc(c.npcId);
     if (npc && !npcIsDead(c.npcId)) { npc.island = isl.name; npc.islandCode = isl.code; }
     arcsSetPhase(a, 'crise');
-    if (state.meta) state.meta.objective = 'Sair vivo de um porto que acredita no jornal.';
-    const text = 'O barco do correio chega antes da hora. ' + arcText(arcsType(a).event, arcsFields(a)) + ' Foi em ' + a.stage.name + ', e a primeira página diz que foi o bando.';
+    if (state.meta) state.meta.objective = ARC_SIEGE_OBJECTIVE;
+    const text = 'O barco do correio chega antes da hora, e o porto lê em voz alta o que houve em ' + a.stage.name + ', longe daqui: "' + arcText(arcsType(a).event, arcsFields(a)) + '" A primeira página diz que foi o bando.';
     arcsJournal(livingDay(), text);
     a.notes.push(text, 'Atrás do correio vem um navio branco. ' + c.name + ' desce com um papel na mão, e o porto abre espaço em volta do bando.');
   }
@@ -8392,7 +8393,7 @@
     if (a.phase === 'fuga') {
       out.replace = true;
       if (a.pendingThird) out.third = a.pendingThird.map(id => ({ id, name: ((state.crew || []).find(m => m.id === id) || {}).name || id }));
-      else out.escape = suggestDestinations(8).filter(d => d.code !== here.code).slice(0, 3).map(d => ({ code: d.code, name: d.name }));
+      else out.escape = suggestDestinations(8).filter(d => d.code !== here.code && d.code !== a.stage.code).slice(0, 3).map(d => ({ code: d.code, name: d.name }));
       if (!a.pendingThird && (Number(a.hidden) || 0) < ARC_TUNING.hide.max) out.hide = true;
       return out;
     }
@@ -8517,7 +8518,7 @@
     const c1 = Boolean(a.milestones.C1) && !(a.phase === 'longe');
     const path = arcsPath(a);
     return {
-      current: a.current, name: def ? def.name : '', question: def ? def.question : '', objective: def && !(def.fixed && !c1) ? def.objective : '',
+      current: a.current, name: def ? def.name : '', question: def ? def.question : '', objective: a.siege ? ARC_SIEGE_OBJECTIVE : (def && !(def.fixed && !c1) ? def.objective : ''),
       path: { id: path.id, label: path.label }, far: Boolean(a.siege), place: a.siege ? a.siege.name : (a.stage ? a.stage.name : ''),
       phase: a.phase === 'longe' ? null : a.phase, waiting: Boolean(a.arcs.arc5 && a.arcs.arc5.status === 'esperando'),
       arcs: ARC_DEFS.filter(d => a.arcs[d.id]).map(d => Object.assign({ id: d.id, name: d.name }, a.arcs[d.id])),

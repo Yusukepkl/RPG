@@ -29,6 +29,10 @@ test('voice block carries every rule, beat and region line', () => {
   assert.ok(block.includes('Novo Mundo'));
 });
 
+test('voice rules never let the narrator steer the player', () => {
+  assert.ok(NARRATOR_VOICE_RULES.some(rule => rule.startsWith('O RUMO É DO JOGADOR')));
+});
+
 test('voice rules keep the world-rule words that the sanitizer strips', () => {
   // As regras de voz não podem pedir nada que sanitizeNarrativeText apaga ou troca.
   const block = buildNarratorVoiceBlock();

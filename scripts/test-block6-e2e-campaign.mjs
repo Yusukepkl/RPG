@@ -248,7 +248,7 @@ try {
       // Concede fundos iniciais para seguro marítimo ORG-001 real
       state.meta.berries = 25000;
       const tradeRes = window.UVP_ECON_ENGINE.buyInsuranceOrg001('LOC-001', 120000);
-      // Inicia viagem marítima real (da ilha atual, dentro do mar inicial) e avança 1 dia pela narrativa
+      // Inicia viagem marítima real (da ilha atual) e avança 1 dia pela narrativa
       const vStart = window.UVP_VOYAGE_ENGINE.startVoyage(null, 'LOC-012', false);
       const waterBefore = state.survivalState ? state.survivalState.water : 100;
       const suppliesBefore = state.meta.supplies;

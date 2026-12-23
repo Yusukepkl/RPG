@@ -235,13 +235,15 @@ t('ST-14: bando no mar quando a tragédia acontece: o cerco espera o porto, e a 
   const r = run(boot(), `
     H.start('t14'); H.go('GL-230'); H.scene(); H.go('GL-385'); H.scene(); const v = UVP_VOYAGE_ENGINE.startVoyage('GL-385', 'GL-010');
     H.days(5); const a = H.A(); const sea = { active: Boolean(state.enginesV6.voyage.active), c1: Boolean(a.milestones.C1), phase: a.phase, st: UVP_ARCS.status(), card: renderArcsCard(), line: UVP_ARCS.narratorLine() };
-    H.go('GL-010'); H.days(2); return { ok: v.ok, sea, now: a.phase, siege: a.siege && a.siege.code, stage: a.stage.code, line: UVP_ARCS.narratorLine(), who: state.npcs.find(n => n.id === a.conspirator.npcId).islandCode };`);
+    H.go('GL-010'); H.days(2); return { ok: v.ok, sea, now: a.phase, line: UVP_ARCS.narratorLine(), siege: a.siege && a.siege.code, stage: a.stage.code, obj: UVP_ARCS.status().objective, back: (() => { UVP_ARCS.climax('tirar-civis'); if (H.beats().third) UVP_ARCS.chooseThird(H.beats().third[0].id); return H.beats().escape.some(d => d.code === a.stage.code); })(), who: state.npcs.find(n => n.id === a.conspirator.npcId).islandCode };`);
   assert.equal(r.ok, true);
   assert.deepEqual([r.sea.active, r.sea.c1, r.sea.phase], [true, true, 'longe']);
   assert.deepEqual([r.sea.st.phase, r.sea.st.milestones, r.sea.st.proofs, r.sea.st.truth.mysteryId], [null, [], [], null]);
   assert.doesNotMatch(r.sea.card + r.sea.line, /tragédia|longe/);
   assert.deepEqual([r.now, r.siege, r.stage, r.who], ['crise', 'GL-010', 'GL-385', 'GL-010']);
   assert.match(r.line, /nem estava/);
+  assert.match(r.obj, /acredita no jornal/);
+  assert.equal(r.back, false, 'a fuga não oferece a ilha da tragédia');
   clean([r.line]);
 });
 

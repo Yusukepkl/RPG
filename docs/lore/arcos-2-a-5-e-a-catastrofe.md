@@ -17,7 +17,8 @@ que já está em andamento no código central.
 
 - **Arcos 2, 3 e 4 são molduras, não trilhos.** Cada um tem uma região, um
   objetivo que o mundo empurra e as sementes que o arco 5 vai usar. Nenhum tem
-  resultado fixo, ordem de cenas ou membro obrigatório. A narrativa continua livre,
+  resultado fixo, ordem de cenas ou membro obrigatório. O que o bando faz dá a ele uma
+  fama, e a fama muda a forma das sementes (ADR-0008). A narrativa continua livre,
   como decidido depois do arco 1.
 - **O arco 5 tem resultado fixo, como o arco 1.** Acontece uma catástrofe de que o
   bando não tem culpa. A versão oficial culpa o bando. No clímax, o capitão faz um
@@ -195,9 +196,14 @@ algo que fizer contra o Governo".
 - **Atrasado:** se o bando ficar no Paraíso mais que `ARC5_MAX_DAYS_IN_PARADISE`
   dias depois do fim do arco 3, a catástrofe acontece na ilha onde ele está, com
   o mesmo tipo e o mesmo conspirador. O mundo não espera.
+- **Sem o bando (ADR-0008):** quem sai do palco antes, fica nos Blues, volta para eles
+  ou não pisa em lugar que sirva não leva a tragédia junto. Ela acontece no lugar
+  previsto, e o jornal com a culpa alcança o bando no próximo porto que tenha jornal.
+  O cerco é lá.
 - **Bloqueio:** a catástrofe não dispara enquanto o bando tiver menos de 3
-  membros vivos (capitão, um Combatente e mais um). O diretor puxa recrutamento
-  pela cena até isso existir. Isso não força **quem** entra, só abre convites.
+  membros vivos (capitão, um Combatente e mais um). O diretor oferece até três
+  convites de recrutamento pela cena. Se depois de trinta dias o capitão continua com
+  menos gente, a história segue com os nomes que houver (ADR-0008).
 
 ### 5.3 Estrutura em quatro tempos
 
