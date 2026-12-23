@@ -20,7 +20,8 @@ import { culturaSlug, slug, CULTURAS, MARES } from './comum.mjs';
 const ROOT = process.cwd();
 const SRC = path.join(ROOT, 'docs', 'lore', 'codex');
 const OUT = path.join(ROOT, 'public', 'js', '00-codex-dados.js');
-const SO_MESTRE = [/^mundo\/arcos-2-a-5/, /^misterios\/segredos/];
+// Marcos das culturas contam o fim antes de acontecer: quem conta ao jogador é o motor (UVP_CULTURE_ENGINE).
+const SO_MESTRE = [/^mundo\/arcos-2-a-5/, /^misterios\/segredos/, /^culturas\/[^/]+\/marcos/];
 const culturaNome = (s) => (CULTURAS.find(c => c[0] === s) || [])[2] || '';
 
 function walk(dir) {
@@ -105,7 +106,7 @@ export function lerCodex() {
         const pm = l.match(/^(\[mestre\] )?\*\*(.+?):\*\* (.*)$/);
         if (pm && ph.has(pm[2]) && !prosa.has(pm[2])) { prosa.set(pm[2], pm[3]); continue; }
         if (/^\[mestre\]\s*/.test(l)) gm.push(l.replace(/^\[mestre\]\s*/, ''));
-        else (arquivoMestre ? gm : pub).push(l);
+        else (arquivoMestre || /^\*\*Após Marco /.test(l) ? gm : pub).push(l);
       }
       const textoLivre = pub.join('\n').trim();
       const textoMestre = gm.join('\n').trim();

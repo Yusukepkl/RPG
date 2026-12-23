@@ -388,6 +388,8 @@ ID: a definir; 67 anos; Carpinteiro de botes; Enseada da Bruma Serena (East Blue
 **Após Marco 5 (Ilha libertada):** Comércio do East Blue respira e contrata dois ajudantes jovens.
 - "Madeira não mente, capitão: se estala seca assim, apodreceu faz meses."
 - "Segura essa plaina direito ou o casco sai torto igual nariz de pirata."
+**Papel:** Carpinteiro de botes; quer passar a oficina à neta.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":0,"id":"PESSOA-ADEMAR-PACHECO","name":"Ademar Pacheco","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"carpinteiro de botes","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"Enseada da Bruma Serena","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":67,"ageGroup":"idoso","common":true,"tags":["civil","East Blue"]} -->
 
 ## pessoa-dora-barreto — Dora Barreto
 `cultura: Corsários (One Piece) · fonte: lore nova (pessoa comum)`
@@ -400,6 +402,8 @@ ID: a definir; 41 anos; Timoneira de barcaça civil; Ilha de Sal-Frio (East Blue
 **Após Marco 1 (Garoto de borracha zarpa):** Checa duas vezes se há novatos encrenqueiros na base vizinha.
 - "Sobe essa carga logo que a maré não espera discurso de ninguém."
 - "Sal paga o pão, mas é olho na espuma que traz o barco inteiro."
+**Papel:** Timoneira de barcaça civil; quer comprar vela nova de linho.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":1,"id":"PESSOA-DORA-BARRETO","name":"Dora Barreto","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"timoneira de barcaça civil","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":"LOC-001","place":"Ilha de Sal-Frio","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":41,"ageGroup":"adulto","common":true,"tags":["civil","East Blue"]} -->
 
 ## pessoa-nestor-motta — Nestor Motta
 `cultura: Corsários (One Piece) · fonte: lore nova (pessoa comum)`
@@ -412,6 +416,8 @@ ID: a definir; 10 anos; Ajudante de pomar e cais; Vila do Laranjal (East Blue); 
 **Após Marco 2 (Cidade do palhaço):** Volta a brincar no cais sem medo de canhões.
 - "Meu barquinho já passou daquela boia vermelha sem virar nenhuma vez!"
 - "Se achar um botão dourado no convés, troca por duas laranjas bem doces?"
+**Papel:** Ajudante de pomar e cais; quer montar jangada firme.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":2,"id":"PESSOA-NESTOR-MOTTA","name":"Nestor Motta","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ajudante de pomar e cais","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"Vila do Laranjal","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":10,"ageGroup":"crianca","common":true,"tags":["civil","East Blue"]} -->
 
 ## pessoa-ligia-rezende — Lígia Rezende
 `cultura: Corsários (One Piece) · fonte: lore nova (pessoa comum)`
@@ -424,6 +430,8 @@ ID: a definir; 34 anos; Revestidora de bolhas; Bolha dos Revestidores de Fundo (
 **Após Marco 20 (Ilha dos Homens-Peixe):** Trabalha dobrado com a volta dos mercantes humanos.
 - "Não encosta espada quente nessa bolha ou você sobe nadando."
 - "Resina boa canta baixo quando seca. Se não ouvir nada, não zarpa."
+**Papel:** Revestidora de bolhas; quer dominar bolha para correntes fundas.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":3,"id":"PESSOA-LIGIA-REZENDE","name":"Lígia Rezende","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"revestidora de bolhas","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Ilha dos Homens-Peixe","locId":null,"place":"Bolha dos Revestidores de Fundo","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":34,"ageGroup":"adulto","common":true,"tags":["civil","Ilha dos Homens-Peixe"]} -->
 
 ## pessoa-plinio-peixoto — Plínio Peixoto
 `cultura: Corsários (One Piece) · fonte: lore nova (pessoa comum)`
@@ -436,6 +444,8 @@ ID: a definir; 72 anos; Consertador de Dials; Ilha-Cais do Balão de Seda (Ilhas
 **Após Marco 12 (Ilha no céu):** Vive sem medo de raios e reabre a banca na praça.
 - "Essa concha está rouca porque você guardou molhada."
 - "A água lá de baixo faz mesmo barulho de trovão quando bate na pedra?"
+**Papel:** Consertador de Dials; quer conhecer o Mar Azul antes de morrer.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":4,"id":"PESSOA-PLINIO-PEIXOTO","name":"Plínio Peixoto","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"consertador de Dials","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Ilhas do Céu","locId":null,"place":"Ilha-Cais do Balão de Seda","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":72,"ageGroup":"idoso","common":true,"tags":["civil","Ilhas do Céu"]} -->
 
 ## pessoa-cassia-coutinho — Cássia Coutinho
 `cultura: Corsários (One Piece) · fonte: lore nova (pessoa comum)`
@@ -448,6 +458,8 @@ ID: a definir; 15 anos; Costureira de velas; Enseada da Bruma Serena (East Blue)
 **Após Marco 6 (Cidade da execução):** Recebe pedidos de jovens capitães sonhando com a Grand Line.
 - "Se a vela abriu na costura e não no pano, quem remendou era preguiçoso."
 - "Meu avô acha que só seguro agulha, mas ainda desenho um navio inteiro!"
+**Papel:** Costureira de velas; quer desenhar velas para a Grand Line.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":5,"id":"PESSOA-CASSIA-COUTINHO","name":"Cássia Coutinho","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"costureira de velas","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"Enseada da Bruma Serena","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":15,"ageGroup":"jovem","common":true,"tags":["civil","East Blue"]} -->
 
 ## pessoa-dirceu-salgado — Dirceu Salgado
 `cultura: Corsários (One Piece) · fonte: lore nova (pessoa comum)`
@@ -460,6 +472,8 @@ ID: a definir; 29 anos; Vigia de doca; Cidade das Águas e dos Estaleiros (Grand
 **Após Marco 13 (Cidade dos estaleiros):** Passa meses ajudando carpinteiros a refazer o dique.
 - "Seu marinheiro disse que não traz pólvora, mas o pulso dele disparou."
 - "A maré aqui sobe sem aviso. Amarre duplo ou amanheça sem casco."
+**Papel:** Vigia de doca; quer comprar casa longe da água alta.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":6,"id":"PESSOA-DIRCEU-SALGADO","name":"Dirceu Salgado","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"vigia de doca","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Grand Line","locId":null,"place":"Cidade das Águas e dos Estaleiros","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":29,"ageGroup":"adulto","common":true,"tags":["civil","Grand Line"]} -->
 
 ## pessoa-ivete-borges — Ivete Borges
 `cultura: Corsários (One Piece) · fonte: lore nova (pessoa comum)`
@@ -472,3 +486,5 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Após Marco 18 (Guerra no QG da Marinha):** Dobra as panelas para o cais cheio de refugiados.
 - "Quem entra na minha cozinha de bota suja lava o convés antes de comer."
 - "No mar você aguenta canhão, mas barriga vazia derruba qualquer valente."
+**Papel:** Cozinheira de cargueiro civil; quer abrir pensão em terra seca.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":7,"id":"PESSOA-IVETE-BORGES","name":"Ivete Borges","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"cozinheira de cargueiro civil","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":null,"place":"Ilha da Âncora Partida","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":53,"ageGroup":"adulto","common":true,"tags":["civil","West Blue"]} -->

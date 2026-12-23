@@ -1,0 +1,66 @@
+# Eventos e festas no jogo: Serras da Respiração (Demon Slayer)
+
+## EVC-037 — A aposta da fornada
+`cultura: Serras da Respiração (Demon Slayer) · coleção: CULTURE_EVENTS`
+[mestre] **Sinal:** É festa da primeira fornada, e dois aprendizes apostaram quem tempera mais rápido. A brasa pulou. O galpão dos pêssegos solta fumaça doce, e os dois ainda discutem quem estava ganhando.
+[mestre] **Escolha A 4:** O galpão fica preto e em pé. {1} chega, olha os dois aprendizes e aponta a fila dos baldes vazios. Para a vida toda.
+[mestre] **Escolha B 4:** Metade da safra sai a tempo, pela metade do preço da safra.
+[mestre] **Escolha C 1:** Molhar o telhado do lado com a bomba do navio
+[mestre] **Escolha C 4:** O fogo morre de tédio. Alguém traz pêssego assado sem querer, e é o melhor da festa.
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":36,"id":"EVC-037","culture":6,"scope":"local","title":"A aposta da fornada","regions":["South Blue"],"figures":["NPC-005"],"t":{"sinal":"§Sinal","a":["Entrar na fila dos baldes","Telha quente escolhe a cabeça","ferida","§Escolha A 4",2,["paz"]],"b":["Salvar os pêssegos e cobrar frete","O dono do pomar está olhando","","§Escolha B 4",-1,["paga"]],"c":["§Escolha C 1","O navio fica sem água de beber","comida","§Escolha C 4",1]}} -->
+
+## EVC-038 — Flores roxas antes do escuro
+`cultura: Serras da Respiração (Demon Slayer) · coleção: CULTURE_EVENTS`
+[mestre] **Sinal:** O sino bateu cedo. Um menino subiu a serra para colher flor para a avó, e o vento derrubou a cerca que segura a mata. A mãe dele pede lanterna de porta em porta. O sol está na altura do ombro.
+[mestre] **Escolha A 4:** O menino vem com os braços cheios de flor. O que vinha atrás dele cheira as flores e não passa.
+[mestre] **Escolha B 4:** Deixam um vão do tamanho dele. Ele chega correndo, e fecham.
+[mestre] **Escolha C 4:** Ela paga com a aliança e corre. O capitão fica com a aliança na mão por muito tempo.
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":37,"id":"EVC-038","culture":6,"scope":"local","title":"Flores roxas antes do escuro","regions":["South Blue"],"figures":[],"t":{"sinal":"§Sinal","a":["Subir a trilha com tochas","Alguma coisa desce quando o sol desce","ferida","§Escolha A 4",2],"b":["Levantar a cerca com os carpinteiros","O menino ainda está do lado de lá","dia","§Escolha B 4",1,["paz"]],"c":["Vender lanternas à mãe","Ela não vai pechinchar","","§Escolha C 4",-2,["paga"]]}} -->
+
+## EVC-039 — O telhado da viúva
+`cultura: Serras da Respiração (Demon Slayer) · coleção: CULTURE_EVENTS`
+[mestre] **Sinal:** {1} conserta um telhado que não é dele, com pregos na boca. Lá embaixo, um cobrador de terras chuta os cestos de fruta de uma viúva e pede a escritura. {1} desce a escada, ainda educado.
+[mestre] **Escolha A 4:** O juro foi inventado duas vezes. O porrete sai, e {1} pede desculpa antes e depois.
+[mestre] **Escolha B 4:** O navio cheira a pêssego por uma semana. A viúva manda o bando sentar e comer.
+[mestre] **Escolha C 4:** {1} não grita. Pergunta se o bando dorme bem, e parece querer saber.
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":38,"id":"EVC-039","culture":6,"scope":"local","title":"O telhado da viúva","regions":["South Blue"],"figures":["CAN-TANJIRO-KAMADO"],"t":{"sinal":"§Sinal","a":["Conferir os recibos junto com ele","Conta errada irrita quem errou","ferida","§Escolha A 4",2,["paz"]],"b":["Comprar a safra para ela pagar","Fruta madura não espera porto","moedas","§Escolha B 4",1],"c":["Ajudar o cobrador a medir o pomar","O rapaz do telhado tem bom faro","nome","§Escolha C 4",-2,["paga"]]}} -->
+
+## EVC-040 — Tosse roxa
+`cultura: Serras da Respiração (Demon Slayer) · coleção: CULTURE_EVENTS`
+[mestre] **Sinal:** Três vilas tossem roxo, e nenhum barqueiro atravessa o canal. {1} empilha caixas de remédio na areia, sorrindo, e procura um capitão que não tenha medo de flor.
+[mestre] **Escolha A 4:** {1} dá ao bando uma colher amarga antes e outra depois. Na terceira vila, já tem criança pedindo doce.
+[mestre] **Escolha B 4:** As casas ficam em paz. {1} agradece, sorrindo, e o bando não sabe se foi bronca.
+[mestre] **Escolha C 4:** O pano não serve para nada, e o bando sabia.
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":39,"id":"EVC-040","culture":6,"scope":"regional","title":"Tosse roxa","regions":["Grand Line"],"figures":["CAN-SHINOBU-KOCHO"],"t":{"sinal":"§Sinal","a":["Levar as caixas pelo canal","O ar do canal arranha","ferida","§Escolha A 4",2,["paz"]],"b":["Espantar quem saqueia as casas vazias","O remédio vai esperar por isso","casco","§Escolha B 4",1],"c":["Vender pano molhado na fila","A fila está doente, não surda","","§Escolha C 4",-2,["paga"]]}} -->
+
+## EVC-041 — O braseiro apagado
+`cultura: Serras da Respiração (Demon Slayer) · coleção: CULTURE_EVENTS`
+[mestre] **Sinal:** Uma onda apagou o braseiro que mantém longe o que mora no escuro. Os guardas batem pederneira de mão molhada. No muro leste, uma pedra cai sozinha. Depois outra.
+[mestre] **Escolha A 4:** Uma faísca, duas, e o muro inteiro fica cor de laranja. Do outro lado, muitos passos descem.
+[mestre] **Escolha B 4:** Pega de uma vez, com um pedaço da proa junto. Ninguém reclama da proa.
+[mestre] **Escolha C 4:** Embarcam onze. Os que ficam não acenam, estão de costas, olhando o muro.
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":40,"id":"EVC-041","culture":6,"scope":"regional","title":"O braseiro apagado","regions":["Portal do Inferno"],"figures":[],"t":{"sinal":"§Sinal","a":["Segurar o muro até o fogo pegar","O que sobe não cansa","ferida","§Escolha A 4",2,["paz"]],"b":["Dar o óleo e a resina do navio","Óleo e faísca no mesmo cais","casco","§Escolha B 4",1],"c":["Cobrar lugar no navio de quem quer sair","A noite é longa para quem fica","","§Escolha C 4",-2,["paga"]]}} -->
+
+## EVC-042 — Delicioso
+`cultura: Serras da Respiração (Demon Slayer) · coleção: CULTURE_EVENTS`
+[mestre] **Sinal:** {1} come ensopado e elogia aos gritos, a cada colher. O velho cozinheiro ri. Cinco piratas entram para cobrar proteção, e o mais novo põe a mão na panela.
+[mestre] **Escolha A 4:** Sai o último freguês, e tudo já terminou. {1} pede outra tigela e paga também a dos piratas.
+[mestre] **Escolha B 1:** Propor aos piratas que se sentem e comam
+[mestre] **Escolha B 4:** O bando paga cinco tigelas. No meio da segunda, um deles pergunta a receita.
+[mestre] **Escolha C 4:** {1} para de comer. O silêncio é a pior parte.
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":41,"id":"EVC-042","culture":6,"scope":"raro","title":"Delicioso","regions":["East Blue"],"figures":["CAN-KYOJURO-RENGOKU"],"t":{"sinal":"§Sinal","a":["Levar os fregueses para fora","Uma cadeira sempre voa","ferida","§Escolha A 4",2],"b":["§Escolha B 1","Eles querem dinheiro, não sopa","moedas","§Escolha B 4",1],"c":["Ficar com a parte dos piratas","O homem da capa ouve bem","nome","§Escolha C 4",-2]}} -->
+
+## EVC-085 — Florada da Cerca Roxa
+`cultura: Serras da Respiração (Demon Slayer) · coleção: CULTURE_EVENTS`
+[mestre] **Sinal:** A cerca floriu toda na mesma noite, e a vila cheira a roxo. Abelhas trabalham sem olhar para ninguém. {1} cutuca a terra seca do canteiro do cais e balança a cabeça.
+[mestre] **Escolha A 4:** O cheiro acompanha o bando até a noite. {1} pendura um ramo na proa, contra o que anda no escuro.
+[mestre] **Escolha B 4:** O bando pede um galho. {1} manda escolher, e a escolha leva uma hora.
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":84,"id":"EVC-085","culture":6,"scope":"festa","title":"Florada da Cerca Roxa","regions":["South Blue"],"figures":["PESSOA-FATIMA-BEZERRA"],"t":{"sinal":"§Sinal","a":["Carregar adubo da serra","É adubo","dia","§Escolha A 4",1],"b":["Beber chá de flor na varanda","Galho não se arranca sem pedir","","§Escolha B 4",1,["alegria"]]}} -->
+
+## EVC-086 — Colheita do Pêssego de Ouro
+`cultura: Serras da Respiração (Demon Slayer) · coleção: CULTURE_EVENTS`
+[mestre] **Sinal:** Pêssegos abertos secam ao sol em cima de esteiras, e a praça parece um mapa de ilhas. Uma escada de colheita perdeu dois degraus. {1} sobe nela assim mesmo, e a vila fecha os olhos.
+[mestre] **Escolha A 4:** Tábua do navio, prego da vila. {1} nem desceu. Joga dois pêssegos na cabeça do bando, em agradecimento.
+[mestre] **Escolha B 2:** Caroço não vai no fogo, e de noite não se assobia
+[mestre] **Escolha B 4:** Ninguém sabe quantos o bando virou, nem quantos comeu.
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":85,"id":"EVC-086","culture":6,"scope":"festa","title":"Colheita do Pêssego de Ouro","regions":["South Blue"],"figures":["PESSOA-EURICO-ROCHA"],"t":{"sinal":"§Sinal","a":["Pregar os degraus que faltam","Com ele em cima","casco","§Escolha A 4",1],"b":["Virar pêssego na esteira","§Escolha B 2","","§Escolha B 4",1,["alegria"]]}} -->

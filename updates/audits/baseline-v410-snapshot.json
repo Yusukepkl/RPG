@@ -1,6 +1,6 @@
 {
-  "capturedAt": "2026-12-20T19:36:53.314Z",
-  "sourceHtmlSha256": "240aad0990851b5ca9081e9a1dcfc4fa8182b75f2cb7279320f88a1630d8621c",
+  "capturedAt": "2026-12-23T14:45:31.541Z",
+  "sourceHtmlSha256": "e0c69bb0e0abb4202f659e2738afe764a741f4d6ebc4a8160ae26527624807a9",
   "characterization": {
     "locksCount": 60,
     "locksKeys": [
@@ -131,7 +131,7 @@
     ],
     "manoplaFound": true,
     "manoplaUnique": true,
-    "charactersCount": 186,
+    "charactersCount": 282,
     "npcBankOk": true,
     "sampleChars": [
       {
@@ -234,7 +234,7 @@
       },
       {
         "id": "techniques_styles",
-        "count": 90
+        "count": 40
       },
       {
         "id": "power_systems_12",
@@ -246,11 +246,11 @@
     "scene2": {
       "id": 1,
       "optionsCount": 4,
-      "paragraphsCount": 5,
+      "paragraphsCount": 4,
       "hasNoMetaArc1": true
     },
-    "batteryPassed": 52,
-    "batteryTotal": 52,
+    "batteryPassed": 49,
+    "batteryTotal": 49,
     "auditErrors": 0,
     "expAuditPassed": 13,
     "expAuditTotal": 13,

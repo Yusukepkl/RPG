@@ -946,6 +946,17 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     return out;
   }
 
+  /** Opções das culturas: o marco na ilha, o que acontece no porto e o boato que dá para seguir. */
+  function buildCultureOptions(what, ctx) {
+    const { cap, loc, sceneNumber } = ctx;
+    const out = [];
+    const add = (key, o, rumo, prioridade, outcome, engineAction) => out.push({ id: `opt-${sceneNumber}-cultura-${key}`, label: o.label, rumo, prioridade, risco: o.risco, preco: o.preco, outcome, engineAction });
+    if (what.mark) what.mark.options.forEach(o => add('marco-' + o.choice, o, cultureName(what.mark.culture), 'O que está para acontecer em ' + loc, CULTURE_ACT_OUTCOMES[o.choice].replace('{cap}', cap), { type: 'culture_act', choice: o.choice }));
+    if (what.event) what.event.options.forEach(o => add('porto-' + o.choice, o, what.event.scope === 'festa' ? 'Festa' : 'No porto', what.event.title, `${cap} deixa o navio com a vigia e vai ver de perto.`, { type: 'culture_event', choice: o.choice }));
+    if (what.ahead) add('ir', { label: `Seguir a conversa do cais até ${what.ahead.name}`, risco: 'Pode ser só conversa', preco: 'Dias de mar' }, cultureName(what.ahead.culture), 'Chegar antes de tudo acontecer', `${cap} pergunta o rumo duas vezes, a duas pessoas diferentes.`, { type: 'culture_act', choice: 'ir' });
+    return out;
+  }
+
   /** O Governo no cais: resposta ao convite dos Corsários ou à ordem do pacto. */
   function buildWarlordOptions(gov, ctx) {
     const { cap, sceneNumber } = ctx;
@@ -1148,6 +1159,20 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       : hatAhead && hatAhead.invited ? fresh([{ key: 'chapeu-recado|' + hatAhead.name, text: `Um pescador entrega um bilhete manchado de molho. A letra é péssima, mas dá para ler: o garoto do chapéu de palha espera o bando em ${hatAhead.name}, e não quer comer sozinho.` }]) : '';
     if (hatSign) paragraphs.push({ speaker: 'Narrador', emotion: hatHere ? 'Um navio diferente' : 'Um recado', text: hatSign });
 
+    // As culturas: o que está para acontecer nesta ilha, o que acabou de acontecer, a cena do porto e o boato que dá para seguir.
+    const cult = (people && window.UVP_CULTURE_ENGINE) ? window.UVP_CULTURE_ENGINE : null;
+    const cultMark = cult ? cult.milestoneHere() : null;
+    const cultEvent = cult && !cultMark ? cult.eventHere() : null;
+    const cultAhead = cult ? cult.milestoneAhead() : null;
+    const cultAfter = cult ? cult.aftermathHere() : null;
+    const cultSay = (emotion, key, text) => {
+      const line = fresh([{ key, text: sanitizeNarrativeOutput(text) }], { once: true });
+      if (line) paragraphs.push({ speaker: 'Narrador', emotion, text: line });
+    };
+    if (cultAfter) cultSay('O que ficou', 'cultura-fim|' + cultAfter.key, cultAfter.text);
+    if (cultMark) cultSay('O assunto da ilha', 'cultura-marco|' + cultMark.key, cultMark.sign);
+    if (cultEvent) cultSay(cultEvent.scope === 'festa' ? 'Festa no porto' : 'No porto', 'cultura-evento|' + cultEvent.id + '|' + worldDay, cultEvent.sign);
+
     const options = [];
     // Briga só com quem luta: civil e criança nunca viram alvo de confronto oferecido.
     const npcEngine = (typeof window !== 'undefined') ? window.UVP_NPC_ENGINE : null;
@@ -1347,6 +1372,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     if (gov) options.push(...buildWarlordOptions(gov, { cap, sceneNumber }));
     if (people) options.push(...buildCraftOptions({ needsRespiro }, { cap, loc, sceneNumber }));
     if (people) options.push(...buildPeopleOptions({ rare, hatHere, hatAhead, friend: people.mentorCandidateHere(), word: people.wordHere() }, { cap, loc, sceneNumber }));
+    options.push(...buildCultureOptions({ mark: cultMark, event: cultEvent, ahead: cultAhead }, { cap, loc, sceneNumber }));
 
     // As escolhas do arco vêm na frente porque são as que somem se o capitão deixar para lá; nenhuma é obrigatória.
     if (arcOptions.length) options.unshift(...arcOptions);
@@ -1547,6 +1573,8 @@ const WORLD_SCENE_ACTIONS = {
   arc_antagonist: (ea) => window.UVP_ARC1.dealWithAntagonist(ea.way),
   rare_meet: () => window.UVP_NPC_ENGINE.actOnRare(),
   straw_hat: (ea) => window.UVP_NPC_ENGINE.actWithStrawHat(ea.choice),
+  culture_act: (ea) => window.UVP_CULTURE_ENGINE.act(ea.choice),
+  culture_event: (ea) => window.UVP_CULTURE_ENGINE.actOnEvent(ea.choice),
   mentor_civil: (ea) => window.UVP_NPC_ENGINE.mentorCivil(ea.npcId),
   give_word: (ea) => window.UVP_NPC_ENGINE.giveWord(ea.choice),
   warlord_pact: (ea) => window.UVP_LIVING_WORLD.answerWarlord(ea.choice),
@@ -1634,6 +1662,8 @@ function advanceScene(label, outcome, meta = {}) {
     // Resultado mecânico (dano, pista, reputação) vai para o registro da cena, não para a prosa:
     // o narrador não fala número nem nome de sistema (docs/lore/codex/guias/narrador-tom-e-falas.md).
     const mechNotes = [];
+    // Preço em tempo: a ação que toma o dia inteiro diz quantas horas levou.
+    let actionHours = null;
     let actionCombatState = null;
     if (meta && meta.engineAction && typeof window !== 'undefined') {
       const ea = meta.engineAction;
@@ -1748,6 +1778,7 @@ function advanceScene(label, outcome, meta = {}) {
       } else if (WORLD_SCENE_ACTIONS[ea.type] || (ARCS_SCENE_ACTIONS[ea.type] && window.UVP_ARCS)) {
         const gRes = WORLD_SCENE_ACTIONS[ea.type] ? WORLD_SCENE_ACTIONS[ea.type](ea, nextScene) : ARCS_SCENE_ACTIONS[ea.type](window.UVP_ARCS, ea);
         if (gRes && gRes.ok) {
+          if (gRes.hours) actionHours = gRes.hours;
           if (gRes.prose) resolvedOutcome += ' ' + gRes.prose;
           if (gRes.note) mechNotes.push(String(gRes.note));
         } else {
@@ -1779,7 +1810,7 @@ function advanceScene(label, outcome, meta = {}) {
     // passar da meia-noite vira o dia com todos os passos do mundo. Esperar a maré já andou o relógio.
     const eaType = meta && meta.engineAction ? meta.engineAction.type : '';
     const hourTable = (typeof ARC1_RULES !== 'undefined') ? ARC1_RULES.hoursByAction : { default: 3 };
-    const sceneHours = eaType === 'arc_wait_tide' ? 0.25 : (Number(meta && meta.hours) || hourTable[eaType] || hourTable.default);
+    const sceneHours = eaType === 'arc_wait_tide' ? 0.25 : actionHours || (Number(meta && meta.hours) || hourTable[eaType] || hourTable.default);
     if (typeof window !== 'undefined' && window.UVP_WORLD_SIM && typeof window.UVP_WORLD_SIM.advanceHours === 'function') {
       const hRes = window.UVP_WORLD_SIM.advanceHours(sceneHours, 'cena ' + nextScene, { skipVoyageIfSceneAdvanced: true });
       if (!hRes || !hRes.ok) throw new Error((hRes && hRes.msg) || 'O relógio da cena não andou.');
@@ -1797,6 +1828,8 @@ function advanceScene(label, outcome, meta = {}) {
     }
     // Gente de passagem: começa ou encerra uma aparição rara.
     if (typeof window !== 'undefined' && window.UVP_NPC_ENGINE) window.UVP_NPC_ENGINE.sceneTick(nextScene);
+    // As culturas: evento de porto ou festa que começa ou termina.
+    if (typeof window !== 'undefined' && window.UVP_CULTURE_ENGINE) window.UVP_CULTURE_ENGINE.sceneTick(nextScene);
 
     // O tempo da cena é a frente do dia na região do navio (weatherViewFor, Pacote V): a cena não o troca.
     if (state.survivalState) {

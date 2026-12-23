@@ -2146,6 +2146,7 @@
       { id: 'people',    label: 'Personagens e NPCs',  count: coreChars.length + metOriginals.length },
       { id: 'bestiary',  label: 'Bestiário',           count: bestCount },
       { id: 'factions',  label: 'Facções e Orgs',      count: facCount },
+      { id: 'cultures',  label: 'Culturas',            count: CULTURES.length },
       { id: 'powers',    label: 'Poderes e Técnicas',  count: db.powerSystems.length + db.passives.length + db.techniques.length },
       { id: 'items',     label: 'Itens e Relíquias',   count: relCount },
       { id: 'mysteries', label: 'Mistérios e Segredos',count: mysCount },
@@ -2189,6 +2190,10 @@
       ...db.organizations.filter(o => hit(o.id + ' ' + o.name + ' ' + o.ideology + ' ' + o.territories)).map(o => ({ kind: 'Organização', id: o.id, title: o.name, meta: o.id + ' · ' + (o.territories || 'Móvel'), text: o.ideology, openId: o.id }))
     ];
     if (facHits.length) groups.push({ cat: 'factions', title: 'Facções e Organizações', items: facHits });
+
+    const cultHits = window.UVP_CULTURE_ENGINE.view().flatMap(c => (hit(c.name) ? [{ kind: 'Cultura', id: 'cultura-' + c.index, title: c.name, meta: c.bondLabel, text: c.milestones[0] ? c.milestones[0].title + ', em ' + c.milestones[0].islandName + '.' : 'Nenhuma história dela chegou ao navio ainda.' }] : [])
+      .concat(c.milestones.filter(m => hit(m.title + ' ' + m.islandName + ' ' + m.text)).map(m => ({ kind: 'História', id: c.index + m.title, title: m.title, meta: c.name + ' · ' + m.islandName, text: m.text }))));
+    if (cultHits.length) groups.push({ cat: 'cultures', title: 'Culturas', items: cultHits.slice(0, 12) });
 
     const pHits = [
       ...db.powerSystems.filter(s => hit(s.id + ' ' + s.name + ' ' + s.summary)).map(s => ({ kind: 'Sistema', id: s.id, title: s.name, meta: s.id, text: s.summary, openId: s.id })),
@@ -2495,6 +2500,24 @@
               '</div>'
             ).join('') +
           '</div>' +
+        '</div>';
+    }
+
+    if (ui.cat === 'cultures') {
+      const known = { ajudar: 'O bando ajudou.', atrapalhar: 'O bando atrapalhou.', lucrar: 'O bando lucrou.', assistir: 'O bando assistiu.', entregar: 'O bando contou à Marinha.' };
+      const tones = [['a', 'Alianças'], ['x', 'Rixas'], ['d', 'Desconfiança'], ['e', 'Respeito'], ['c', 'Comércio']];
+      return '<h3 class="font-display text-sm font-bold text-slate-100 mb-1">As culturas do mar (' + CULTURES.length + ')</h3>' +
+        '<div class="uvp-hub-meta mb-3">Um mundo só. Aqui fica o que o bando já soube de cada uma, e como ela vê o bando.</div>' +
+        '<div class="grid sm:grid-cols-2 gap-2.5">' +
+          window.UVP_CULTURE_ENGINE.view().map(c =>
+            '<article class="uvp-hub-card space-y-2" data-culture="' + c.index + '">' +
+              '<div class="flex flex-wrap items-center justify-between gap-2"><h4 class="text-xs font-bold text-slate-100">' + esc(c.name) + '</h4><span class="uvp-hub-meta">' + esc(c.bondLabel) + '</span></div>' +
+              '<div class="text-[11px] text-slate-400">' + tones.map(([k, label]) => { const list = c.ties.filter(t => t.tone === k).map(t => t.name); return list.length ? '<div><strong class="text-slate-300">' + label + ':</strong> ' + esc(list.join(', ')) + '.</div>' : ''; }).join('') + '</div>' +
+              (c.milestones.length
+                ? c.milestones.map(m => '<div class="text-[11px] text-slate-300"><strong class="text-slate-100">' + esc(m.title) + '</strong> · ' + esc(m.islandName) + ', dia ' + m.day + '. ' + esc(m.text) + (known[m.act] ? ' <span class="text-amber-200">' + known[m.act] + '</span>' : '') + '</div>').join('')
+                : '<div class="text-[11px] text-slate-400">Nenhuma história dela chegou ao navio ainda.</div>') +
+            '</article>'
+          ).join('') +
         '</div>';
     }
 

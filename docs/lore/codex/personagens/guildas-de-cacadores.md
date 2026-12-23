@@ -200,6 +200,8 @@ ID: a definir; 65 anos; Aferidor de balanças; Ilha da Balança Torta (East Blue
 **Após Marco 1 (Exame da licença):** Passa a conferir equipamentos de candidatos recém-chegados ao porto.
 - "Balança não tem partido, capitão. Se pendeu para um lado, alguém pôs o dedo."
 - "Ouro de verdade canta fino na pedra. Essa moeda aí é lata pintada."
+**Papel:** Aferidor de balanças; quer aposentar com o nome limpo.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":40,"id":"PESSOA-CELIO-FURTADO","name":"Célio Furtado","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Guildas de Caçadores (Hunter x Hunter)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"aferidor de balanças","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"Ilha da Balança Torta","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":65,"ageGroup":"idoso","common":true,"tags":["civil","East Blue"]} -->
 
 ## pessoa-monica-braga — Mônica Braga
 `cultura: Guildas de Caçadores (Hunter x Hunter) · fonte: lore nova (pessoa comum)`
@@ -212,6 +214,8 @@ ID: a definir; 36 anos; Bilheteira da arena; Ilha da Arena Branca (West Blue); S
 **Marco 1 (Exame da licença):** Vê a fila dobrar com curiosos atrás de novos caçadores.
 - "Fila anda para a direita e espada fica na chapelaria. Regra vale para todo mundo."
 - "Se quiser apostar alto, entra no salão. Aqui na porta só vendo ingresso limpo."
+**Papel:** Bilheteira da arena; quer comprar uma casa longe do barulho das lutas.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":41,"id":"PESSOA-MONICA-BRAGA","name":"Mônica Braga","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Guildas de Caçadores (Hunter x Hunter)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"bilheteira da arena","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":null,"place":"Ilha da Arena Branca","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":36,"ageGroup":"adulto","common":true,"tags":["civil","West Blue"]} -->
 
 ## pessoa-pietro-lemos — Pietro Lemos
 `cultura: Guildas de Caçadores (Hunter x Hunter) · fonte: lore nova (pessoa comum)`
@@ -224,6 +228,8 @@ ID: a definir; 11 anos; Recolhedor de fichas; Ilha da Arena Branca (West Blue); 
 **Após Marco 3 (Porto fechado da ilha-jogo):** Passa a colecionar cartinhas desenhadas à mão imitando os contratos.
 - "Achado na arquibancada devolvido dá moeda certa! O senhor perdeu alguma ficha azul aí?"
 - "Um dia eu ainda sento naquela cadeira vermelha da frente sem precisar varrer antes!"
+**Papel:** Recolhedor de fichas; quer ver uma final inteira da primeira fila.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":42,"id":"PESSOA-PIETRO-LEMOS","name":"Pietro Lemos","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Guildas de Caçadores (Hunter x Hunter)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"recolhedor de fichas","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":null,"place":"Ilha da Arena Branca","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":11,"ageGroup":"crianca","common":true,"tags":["civil","West Blue"]} -->
 
 ## pessoa-zilda-tavares — Zilda Tavares
 `cultura: Guildas de Caçadores (Hunter x Hunter) · fonte: lore nova (pessoa comum)`
@@ -236,6 +242,8 @@ ID: a definir; 59 anos; Lapidadora de pedras; Porto da Cruz de Sal (West Blue); 
 **Após Marco 2 (Grande Leilão do Cais):** Dobra o serviço avaliando peças vendidas às pressas por cartéis assustados.
 - "Não me importa onde achou essa pedra, só se o brilho é de verdade."
 - "Quem tem pressa demais para vender joia quase sempre tem alguém correndo atrás."
+**Papel:** Lapidadora de pedras; quer achar uma água-marinha sem rachadura.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":43,"id":"PESSOA-ZILDA-TAVARES","name":"Zilda Tavares","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Guildas de Caçadores (Hunter x Hunter)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"lapidadora de pedras","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":null,"place":"Porto da Cruz de Sal","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":59,"ageGroup":"idoso","common":true,"tags":["civil","West Blue"]} -->
 
 ## pessoa-hugo-paiva — Hugo Paiva
 `cultura: Guildas de Caçadores (Hunter x Hunter) · fonte: lore nova (pessoa comum)`
@@ -248,6 +256,8 @@ ID: a definir; 32 anos; Enfermeiro de ringue; Ilha da Arena Branca (West Blue); 
 **Marco 5 (Cerco da praga):** Recebe caçadores feridos voltando do Novo Mundo e ganha respeito médico.
 - "Se quebrou o nariz na luta, senta quieto. Valente que desmaia dá mais trabalho."
 - "Não vem bancar o duro comigo não: esse corte precisa de seis pontos agora."
+**Papel:** Enfermeiro de ringue; quer abrir clínica própria.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":44,"id":"PESSOA-HUGO-PAIVA","name":"Hugo Paiva","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Guildas de Caçadores (Hunter x Hunter)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"enfermeiro de ringue","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":null,"place":"Ilha da Arena Branca","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":32,"ageGroup":"adulto","common":true,"tags":["civil","West Blue"]} -->
 
 ## pessoa-raissa-melo — Raíssa Melo
 `cultura: Guildas de Caçadores (Hunter x Hunter) · fonte: lore nova (pessoa comum)`
@@ -260,6 +270,8 @@ ID: a definir; 16 anos; Remadora de bote de correio; Porto da Cruz de Sal (West 
 **Após Marco 6 (Eleição da Bastilha):** Ganha emprego fixo levando atas e boletins entre portos neutros.
 - "Encomenda lacrada vai direto na mão do capitão. Assina aqui que tenho mais quatro barcos."
 - "Se a maré virar antes do meio-dia, o frete dobra. Combinado?"
+**Papel:** Remadora de bote de correio; quer tirar licença de piloto de escuna.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":45,"id":"PESSOA-RAISSA-MELO","name":"Raíssa Melo","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Guildas de Caçadores (Hunter x Hunter)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"remadora de bote de correio","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":null,"place":"Porto da Cruz de Sal","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":16,"ageGroup":"jovem","common":true,"tags":["civil","West Blue"]} -->
 
 ## pessoa-evandro-cordeiro — Evandro Cordeiro
 `cultura: Guildas de Caçadores (Hunter x Hunter) · fonte: lore nova (pessoa comum)`
@@ -272,6 +284,8 @@ ID: a definir; 48 anos; Barqueiro de leilão civil; Torre do Truque e das Corren
 **Marco 2 (Grande Leilão do Cais):** Cobra dobrado de mercadores tensos com a Trupe.
 - "Entra sem fazer barulho, chefe. O que você carrega na mala não é da minha conta."
 - "A corrente aqui puxa para a pedra. Senta firme e deixa o remo comigo."
+**Papel:** Barqueiro de leilão civil; quer juntar moedas para sair da Grand Line.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":46,"id":"PESSOA-EVANDRO-CORDEIRO","name":"Evandro Cordeiro","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Guildas de Caçadores (Hunter x Hunter)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"barqueiro de leilão civil","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Grand Line","locId":null,"place":"Torre do Truque e das Correntes","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":48,"ageGroup":"adulto","common":true,"tags":["civil","Grand Line"]} -->
 
 ## pessoa-marli-guedes — Marli Guedes
 `cultura: Guildas de Caçadores (Hunter x Hunter) · fonte: lore nova (pessoa comum)`
@@ -284,3 +298,5 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 **Marco 6 (Eleição da Bastilha):** Lotação máxima por um mês com delegados de todos os mares.
 - "Quarto pago adiantado, arma guardada na mala. Quebrou uma cadeira, paga cinco."
 - "Não me interessa quem está caçando você lá fora. Aqui dentro todo mundo dorme quieto."
+**Papel:** Estalajadeira de cais neutro; quer manter a estalagem inteira.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":47,"id":"PESSOA-MARLI-GUEDES","name":"Marli Guedes","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Guildas de Caçadores (Hunter x Hunter)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"estalajadeira de cais neutro","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Novo Mundo","locId":"LOC-010","place":"Bastilha de Escória","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":45,"ageGroup":"adulto","common":true,"tags":["civil","Novo Mundo"]} -->

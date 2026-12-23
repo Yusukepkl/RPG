@@ -245,6 +245,8 @@ ID: a definir; 71 anos; Fabricante de papel de selo; Arquipélago de Névoa-Tint
 **Após Marco 1 (Quebra da Ponte da Névoa):** Com a ponte livre, triplica entregas às ilhas vizinhas.
 - "Passa o dedo na borda: se raspar, é papel ruim de mercador apressado."
 - "Sem fibra firme, a melhor tinta do mar abre igual vela podre."
+**Papel:** Fabricante de papel de selo; quer manter o papel puro da família.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":8,"id":"PESSOA-HIDEO-TANAKA","name":"Hideo Tanaka","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Clãs de Selos (Naruto)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"fabricante de papel de selo","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":"LOC-003","place":"Arquipélago de Névoa-Tinta","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":71,"ageGroup":"idoso","common":true,"tags":["civil","North Blue"]} -->
 
 ## pessoa-mikael-fujimoto — Mikael Fujimoto
 `cultura: Clãs de Selos (Naruto) · fonte: lore nova (pessoa comum)`
@@ -257,6 +259,8 @@ ID: a definir; 38 anos; Barqueiro de balsa civil; Ponte da Geada Cinzenta (North
 **Após Marco 1 (Quebra da Ponte da Névoa):** Perde parte do frete, mas vira guia bem pago nos recifes.
 - "Não liga para o breu: conta dez remadas e vira para o sino."
 - "Quem grita na balsa me faz perder o eco da pedra."
+**Papel:** Barqueiro de balsa civil; quer quitar a última parcela da balsa.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":9,"id":"PESSOA-MIKAEL-FUJIMOTO","name":"Mikael Fujimoto","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Clãs de Selos (Naruto)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"barqueiro de balsa civil","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"Ponte da Geada Cinzenta","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":38,"ageGroup":"adulto","common":true,"tags":["civil","North Blue"]} -->
 
 ## pessoa-satsuki-ono — Satsuki Ono
 `cultura: Clãs de Selos (Naruto) · fonte: lore nova (pessoa comum)`
@@ -269,6 +273,8 @@ ID: a definir; 11 anos; Entregadora de recados; Arquipélago de Névoa-Tinta (No
 **Após Marco 6 (Cúpula das cinco bandeiras):** Passa a entregar cartas de ilhas distantes que nunca ouvira falar.
 - "Corre, moço, se a névoa baixar antes da entrega meu avô me dá bronca!"
 - "Quando eu crescer vou fazer um caderno inteiro que não molha nem na chuva!"
+**Papel:** Entregadora de recados; quer dobrar pássaros de papel que voem longe.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":10,"id":"PESSOA-SATSUKI-ONO","name":"Satsuki Ono","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Clãs de Selos (Naruto)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"entregadora de recados","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":"LOC-003","place":"Arquipélago de Névoa-Tinta","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":11,"ageGroup":"crianca","common":true,"tags":["civil","North Blue"]} -->
 
 ## pessoa-tomoaki-abe — Tomoaki Abe
 `cultura: Clãs de Selos (Naruto) · fonte: lore nova (pessoa comum)`
@@ -281,6 +287,8 @@ ID: a definir; 16 anos; Aprendiz de vigia; Ilha da Folha Fria (North Blue); Chak
 **Após Marco 2 (Exames do cais fechado):** É chamado para escoltar suprimentos rumo à Grand Line.
 - "Mantém a prancha firme que preciso anotar o barco antes do sino."
 - "Não parece muito ainda, mas já subo aquele mastro sem fazer barulho."
+**Papel:** Aprendiz de vigia; quer passar na prova de escolta da Ordem.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":11,"id":"PESSOA-TOMOAKI-ABE","name":"Tomoaki Abe","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Clãs de Selos (Naruto)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"aprendiz de vigia","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"Ilha da Folha Fria","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":16,"ageGroup":"jovem","common":true,"tags":["civil","North Blue"]} -->
 
 ## pessoa-yoko-hayashi — Yoko Hayashi
 `cultura: Clãs de Selos (Naruto) · fonte: lore nova (pessoa comum)`
@@ -293,6 +301,8 @@ ID: a definir; 49 anos; Dona de barraca de caldo; Ponte da Geada Cinzenta (North
 **Após Marco 4 (Caçada da capa de nuvens):** Vê a barraca encher de viajantes trocando boatos tensos.
 - "Tira esse casaco molhado e come quente. Problema de mar espera cinco minutos."
 - "Aqui todo mundo paga igual, tenha selo na testa ou calo na mão."
+**Papel:** Dona de barraca de caldo; quer manter o caldo barato para barqueiros.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":12,"id":"PESSOA-YOKO-HAYASHI","name":"Yoko Hayashi","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Clãs de Selos (Naruto)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"dona de barraca de caldo","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"Ponte da Geada Cinzenta","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":49,"ageGroup":"adulto","common":true,"tags":["civil","North Blue"]} -->
 
 ## pessoa-eiji-morimoto — Eiji Morimoto
 `cultura: Clãs de Selos (Naruto) · fonte: lore nova (pessoa comum)`
@@ -305,6 +315,8 @@ ID: a definir; 33 anos; Piloto de barcaça fluvial; Reino das Dunas de Areia Viv
 **Após Marco 3 (Pacto das areias e das flores):** Navega em comboios protegidos e quita suas dívidas.
 - "No deserto, quem desperdiça água perde amigo mais rápido que ladrão."
 - "Segura firme na corda quando a comporta abrir ou o casco bate no muro."
+**Papel:** Piloto de barcaça fluvial; quer comprar moinho pequeno.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":13,"id":"PESSOA-EIJI-MORIMOTO","name":"Eiji Morimoto","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Clãs de Selos (Naruto)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"piloto de barcaça fluvial","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Grand Line","locId":null,"place":"Reino das Dunas de Areia Viva","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":33,"ageGroup":"adulto","common":true,"tags":["civil","Grand Line"]} -->
 
 ## pessoa-noemi-shimizu — Noemi Shimizu
 `cultura: Clãs de Selos (Naruto) · fonte: lore nova (pessoa comum)`
@@ -317,6 +329,8 @@ ID: a definir; 26 anos; Curandeira de ervas; Ilha da Folha Fria (North Blue); Ch
 **Após Marco 5 (Cerco da Vila do Sol Selado):** Recebe feridos vindos do Novo Mundo e ganha respeito médico.
 - "Tira a mão da cicatriz e deixa limpar direito. Valente morto não navega."
 - "Não me importa quem começou a briga. Senta e bebe esse chá amargo."
+**Papel:** Curandeira de ervas; quer montar enfermaria com telhado seco.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":14,"id":"PESSOA-NOEMI-SHIMIZU","name":"Noemi Shimizu","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Clãs de Selos (Naruto)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"curandeira de ervas","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"Ilha da Folha Fria","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":26,"ageGroup":"adulto","common":true,"tags":["civil","North Blue"]} -->
 
 ## pessoa-kojiro-saito — Kojiro Saito
 `cultura: Clãs de Selos (Naruto) · fonte: lore nova (pessoa comum)`
@@ -329,3 +343,5 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 **Após Marco 5 (Cerco da Vila do Sol Selado):** Passa semanas secando prateleiras sob as pontes partidas.
 - "Sem carimbo de entrada você não cruza a ponte, capitão."
 - "O Novo Mundo engole gente todo dia; pelo menos os nomes eu guardo direito."
+**Papel:** Escriba portuário; quer salvar arquivos civis longe de guerra.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":15,"id":"PESSOA-KOJIRO-SAITO","name":"Kojiro Saito","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Clãs de Selos (Naruto)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"escriba portuário","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Novo Mundo","locId":null,"place":"Arquipélago da Vila do Sol Selado","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":44,"ageGroup":"adulto","common":true,"tags":["civil","Novo Mundo"]} -->

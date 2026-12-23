@@ -179,6 +179,8 @@ ID: a definir; 69 anos; Encadernador de cais; Escarpa das Três Bibliotecas (Gra
 **Após Marco 3 (Julgamento na Escarpa):** Ganha fôlego contra censores e expõe cartas abertas na vitrine.
 - "Livro molhado de maresia não morre se você secar na sombra, capitão."
 - "Nobre só olha capa brilhante; metade das rotas seguras está nesses cadernos velhos."
+**Papel:** Encadernador de cais; quer salvar cartas náuticas do mofo.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":24,"id":"PESSOA-ODAIR-MESQUITA","name":"Odair Mesquita","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Reinos de Grimórios (Black Clover)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"encadernador de cais","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Grand Line","locId":"LOC-005","place":"Escarpa das Três Bibliotecas","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":69,"ageGroup":"idoso","common":true,"tags":["civil","Grand Line"]} -->
 
 ## pessoa-iolanda-bastos — Iolanda Bastos
 `cultura: Reinos de Grimórios (Black Clover) · fonte: lore nova (pessoa comum)`
@@ -191,6 +193,8 @@ ID: a definir; 44 anos; Barqueira de trigo civil; Baía do Forno Doce (South Blu
 **Após Marco 1 (Revolta do trevo sem mana):** Emprega famílias plebeias chegadas do West Blue nos silos.
 - "Saca rasgada no meu convés sai do seu bolso. Carrega com jeito!"
 - "Sem o pão daqui nenhum cavaleiro aguenta duas horas de mar."
+**Papel:** Barqueira de trigo civil; quer comprar segunda barcaça para a cooperativa.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":25,"id":"PESSOA-IOLANDA-BASTOS","name":"Iolanda Bastos","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Reinos de Grimórios (Black Clover)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"barqueira de trigo civil","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":null,"place":"Baía do Forno Doce","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":44,"ageGroup":"adulto","common":true,"tags":["civil","South Blue"]} -->
 
 ## pessoa-gael-pinheiro — Gael Pinheiro
 `cultura: Reinos de Grimórios (Black Clover) · fonte: lore nova (pessoa comum)`
@@ -203,6 +207,8 @@ ID: a definir; 10 anos; Ajudante de moinho; Baía do Forno Doce (South Blue); Se
 **Após Marco 4 (Cerco dos vulcões de mana):** Olha o céu assustado com a cinza roxa nos pomares.
 - "Olha minha mãe na barcaça! Ainda vou ter um barco com duas velas gigantes!"
 - "Lá nas torres as páginas dos livros viram sozinhas sem vento mesmo?"
+**Papel:** Ajudante de moinho; quer ganhar grimório de vento aos quinze anos.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":26,"id":"PESSOA-GAEL-PINHEIRO","name":"Gael Pinheiro","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Reinos de Grimórios (Black Clover)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ajudante de moinho","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":null,"place":"Baía do Forno Doce","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":10,"ageGroup":"crianca","common":true,"tags":["civil","South Blue"]} -->
 
 ## pessoa-elvira-souto — Elvira Souto
 `cultura: Reinos de Grimórios (Black Clover) · fonte: lore nova (pessoa comum)`
@@ -215,6 +221,8 @@ ID: a definir; 58 anos; Vendedora de lanternas; Ilha das Duas Torres (West Blue)
 **Após Marco 1 (Revolta do trevo sem mana):** Apoia artesãos plebeus abertamente e perde medo dos fiscais.
 - "Pedra fraca não corta neblina, capitão. Paga direito e enxerga o recife."
 - "Sobem o imposto todo mês e ainda reclamam da rua escura."
+**Papel:** Vendedora de lanternas; quer pagar imposto sem demitir ninguém.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":27,"id":"PESSOA-ELVIRA-SOUTO","name":"Elvira Souto","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Reinos de Grimórios (Black Clover)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"vendedora de lanternas","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":null,"place":"Ilha das Duas Torres","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":58,"ageGroup":"idoso","common":true,"tags":["civil","West Blue"]} -->
 
 ## pessoa-romulo-aguiar — Rômulo Aguiar
 `cultura: Reinos de Grimórios (Black Clover) · fonte: lore nova (pessoa comum)`
@@ -227,6 +235,8 @@ ID: a definir; 31 anos; Barqueiro de balsa de correio; Ilha das Duas Torres (Wes
 **Após Marco 1 (Revolta do trevo sem mana):** Vira mensageiro informal dos plebeus em portos livres.
 - "Meu livro só faz ventinho de leque, mas já salvou três entregas."
 - "Recado sem carimbo da torre? Paga antes e não põe sobrenome."
+**Papel:** Barqueiro de balsa de correio; quer comprar barco maior.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":28,"id":"PESSOA-ROMULO-AGUIAR","name":"Rômulo Aguiar","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Reinos de Grimórios (Black Clover)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"barqueiro de balsa de correio","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":null,"place":"Ilha das Duas Torres","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":31,"ageGroup":"adulto","common":true,"tags":["civil","West Blue"]} -->
 
 ## pessoa-nora-cavalcanti — Nora Cavalcanti
 `cultura: Reinos de Grimórios (Black Clover) · fonte: lore nova (pessoa comum)`
@@ -239,6 +249,8 @@ ID: a definir; 27 anos; Pintora de bandeiras; Escarpa das Três Bibliotecas (Gra
 **Após Marco 2 (Expedição da masmorra submersa):** Recebe encomendas de exploradores atraídos pelas bibliotecas.
 - "Bandeira que aguenta sal precisa secar dois dias antes de subir."
 - "Brasão de nobre é sempre igual. Me conta o que seu bando fez."
+**Papel:** Pintora de bandeiras; quer pintar bandeiras livres em vez de brasões nobres.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":29,"id":"PESSOA-NORA-CAVALCANTI","name":"Nora Cavalcanti","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Reinos de Grimórios (Black Clover)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"pintora de bandeiras","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Grand Line","locId":"LOC-005","place":"Escarpa das Três Bibliotecas","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":27,"ageGroup":"adulto","common":true,"tags":["civil","Grand Line"]} -->
 
 ## pessoa-decio-ferraz — Décio Ferraz
 `cultura: Reinos de Grimórios (Black Clover) · fonte: lore nova (pessoa comum)`
@@ -251,6 +263,8 @@ ID: a definir; 22 anos; Vigia de ponte suspensa; Escarpa das Três Bibliotecas (
 **Após Marco 5 (Assalto à Torre do Trevo Rachado):** Começa treino físico puro admirado pela resistência sem mana.
 - "Não corre nessa ponte com vento de lado ou vai voar sem vassoura."
 - "O cabo range quando a mana sobe. Espera cinco minutos que passa."
+**Papel:** Vigia de ponte suspensa; quer entrar num esquadrão de resgate.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":30,"id":"PESSOA-DECIO-FERRAZ","name":"Décio Ferraz","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Reinos de Grimórios (Black Clover)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"vigia de ponte suspensa","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Grand Line","locId":"LOC-005","place":"Escarpa das Três Bibliotecas","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":22,"ageGroup":"jovem","common":true,"tags":["civil","Grand Line"]} -->
 
 ## pessoa-maisa-diniz — Maísa Diniz
 `cultura: Reinos de Grimórios (Black Clover) · fonte: lore nova (pessoa comum)`
@@ -263,3 +277,5 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Após Marco 6 (Cerco às Cinco Folhas Negras):** Consegue matrícula aberta nas estantes públicas com a reforma.
 - "Sem mana não subo a escada alta, mas acho qualquer mapa pelo cheiro!"
 - "Se trouxer história de ilha nova, conserto a capa do seu diário de graça."
+**Papel:** Aprendiz de encadernação; quer ler todos os mapas das torres.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":31,"id":"PESSOA-MAISA-DINIZ","name":"Maísa Diniz","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Reinos de Grimórios (Black Clover)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"aprendiz de encadernação","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Grand Line","locId":"LOC-005","place":"Escarpa das Três Bibliotecas","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":16,"ageGroup":"jovem","common":true,"tags":["civil","Grand Line"]} -->

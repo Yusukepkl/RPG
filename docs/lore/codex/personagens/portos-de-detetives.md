@@ -182,6 +182,8 @@ ID: a definir; 68 anos; Acendedor de lampiões; Ilha do Gasômetro (West Blue); 
 **Marco 2 (Noite das risadas no Gasômetro):** Lidera a troca das válvulas com apoio de Gordon.
 - "Rua escura no West Blue tem dono rápido, capitão. Deixa eu acender esse poste primeiro."
 - "Se sentir cheiro doce perto do cano de gás, corre sem acender cigarro."
+**Papel:** Acendedor de lampiões; quer manter a avenida clara até aposentar.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":88,"id":"PESSOA-EDSON-BARCELLOS","name":"Edson Barcellos","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"acendedor de lampiões","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":null,"place":"Ilha do Gasômetro","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":68,"ageGroup":"idoso","common":true,"tags":["civil","West Blue"]} -->
 
 ## pessoa-neusa-pecanha — Neusa Peçanha
 `cultura: Portos de Detetives (DC / Vertigo) · fonte: lore nova (pessoa comum)`
@@ -194,6 +196,8 @@ ID: a definir; 43 anos; Barqueira de travessia na neblina; Porto de Cobre (West 
 **Marco 1 (Comissários comprados):** Respira aliviada sem pagar propina semanal para atracar.
 - "Sobe rápido e segura o chapéu. A neblina aqui molha até segredo guardado no bolso."
 - "Não pergunto quem está correndo atrás de você, só se trouxe a moeda certa."
+**Papel:** Barqueira de travessia na neblina; quer pagar a reforma do motor leve.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":89,"id":"PESSOA-NEUSA-PECANHA","name":"Neusa Peçanha","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"barqueira de travessia na neblina","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":"LOC-002","place":"Porto de Cobre","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":43,"ageGroup":"adulto","common":true,"tags":["civil","West Blue"]} -->
 
 ## pessoa-mario-reis — Mário Reis
 `cultura: Portos de Detetives (DC / Vertigo) · fonte: lore nova (pessoa comum)`
@@ -206,6 +210,8 @@ ID: a definir; 10 anos; Engraxate de praça; Ilha do Gasômetro (West Blue); Sem
 **Marco 5 (Bloqueio do Porto sem Lei):** Vira entregador querido de recados curtos entre bairros isolados.
 - "Bota limpa abre porta até em clube caro, capitão! Deixa eu tirar esse sal aí!"
 - "Vi um sujeito de sapato branco correndo para o beco três; a notícia sai de brinde!"
+**Papel:** Engraxate de praça; quer comprar uma bicicleta de entrega.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":90,"id":"PESSOA-MARIO-REIS","name":"Mário Reis","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"engraxate de praça","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":null,"place":"Ilha do Gasômetro","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":10,"ageGroup":"crianca","common":true,"tags":["civil","West Blue"]} -->
 
 ## pessoa-norma-seixas — Norma Seixas
 `cultura: Portos de Detetives (DC / Vertigo) · fonte: lore nova (pessoa comum)`
@@ -218,6 +224,8 @@ ID: a definir; 74 anos; Costureira de capas de chuva; Baía da Gárgula (West Bl
 **Marco 5 (Bloqueio do Porto sem Lei):** Costura lonas de abrigo para famílias desabrigadas pelo terremoto.
 - "Capa fina na Baía da Gárgula vira pano de chão em dez minutos."
 - "Não olho quem deixou o rasgo na minha porta: costuro bem feito e devolvo limpo."
+**Papel:** Costureira de capas de chuva; quer manter a loja aberta sem dever a cartel.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":91,"id":"PESSOA-NORMA-SEIXAS","name":"Norma Seixas","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"costureira de capas de chuva","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":null,"place":"Baía da Gárgula","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":74,"ageGroup":"idoso","common":true,"tags":["civil","West Blue"]} -->
 
 ## pessoa-agenor-novaes — Agenor Novaes
 `cultura: Portos de Detetives (DC / Vertigo) · fonte: lore nova (pessoa comum)`
@@ -230,6 +238,8 @@ ID: a definir; 37 anos; Garçom de clube noturno; Porto de Cobre (West Blue); Se
 **Marco 1 (Comissários comprados):** Aproveita a queda do esquema para abrir seu café.
 - "Um conselho de graça, capitão: bebe o que pediu, paga em moeda e não assina nada aqui."
 - "Ouvido aberto demais dura pouco nesse salão. Só sirvo o copo e sigo andando."
+**Papel:** Garçom de clube noturno; quer abrir um café honesto de manhã.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":92,"id":"PESSOA-AGENOR-NOVAES","name":"Agenor Novaes","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"garçom de clube noturno","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":"LOC-002","place":"Porto de Cobre","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":37,"ageGroup":"adulto","common":true,"tags":["civil","West Blue"]} -->
 
 ## pessoa-carmen-lobato — Cármen Lobato
 `cultura: Portos de Detetives (DC / Vertigo) · fonte: lore nova (pessoa comum)`
@@ -242,6 +252,8 @@ ID: a definir; 16 anos; Aprendiz de chaveira; Baía da Gárgula (West Blue); Ars
 **Marco 4 (Praga do pacto quebrado):** Faz trancas de ferro e sal para moradores assustados.
 - "Fechadura barata segura só gente honesta. Se quer dormir em paz, troca esse miolo."
 - "Não abro cofre de ninguém sem prova de dono, capitão. Procura outro beco."
+**Papel:** Aprendiz de chaveira; quer abrir oficina própria limpa.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":93,"id":"PESSOA-CARMEN-LOBATO","name":"Cármen Lobato","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"aprendiz de chaveira","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":null,"place":"Baía da Gárgula","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":16,"ageGroup":"jovem","common":true,"tags":["civil","West Blue"]} -->
 
 ## pessoa-walter-prado — Wálter Prado
 `cultura: Portos de Detetives (DC / Vertigo) · fonte: lore nova (pessoa comum)`
@@ -254,6 +266,8 @@ ID: a definir; 52 anos; Barqueiro de lanterna civil; Ilha do Farol de Sal e Cera
 **Marco 6 (Mercado das Dívidas):** Trabalha tranquilo com os cobradores empurrados ao Inferno.
 - "Se você assinou papel esquisito num beco do West Blue, avisa antes de subir no bote."
 - "Cera que queima verde significa dívida perto. Não sou eu que pago sua conta."
+**Papel:** Barqueiro de lanterna civil; quer aposentar longe da Fenda Rubra.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":94,"id":"PESSOA-WALTER-PRADO","name":"Wálter Prado","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"barqueiro de lanterna civil","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Portal do Inferno","locId":null,"place":"Ilha do Farol de Sal e Cera","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":52,"ageGroup":"adulto","common":true,"tags":["civil","Portal do Inferno"]} -->
 
 ## pessoa-zuleica-matos — Zuleica Matos
 `cultura: Portos de Detetives (DC / Vertigo) · fonte: lore nova (pessoa comum)`
@@ -266,3 +280,5 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Marco 3 (Mercenário de um olho só):** Recebe proteção das vigílias e ajuda a fechar dois golpes na Grand Line.
 - "Seguro sem selo da Balança é papel de embrulhar peixe, capitão."
 - "Lê a letra pequena antes de carimbar. No West Blue, pressa custa o navio."
+**Papel:** Arquivista de seguros; quer desmontar fraudes de seguros sem perder o emprego.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":95,"id":"PESSOA-ZULEICA-MATOS","name":"Zuleica Matos","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"arquivista de seguros","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":"LOC-002","place":"Porto de Cobre","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":25,"ageGroup":"adulto","common":true,"tags":["civil","West Blue"]} -->

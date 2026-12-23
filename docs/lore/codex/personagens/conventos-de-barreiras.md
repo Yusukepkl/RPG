@@ -200,6 +200,8 @@ ID: a definir; 66 anos; Fundidor de sinos; Porto das Tiras de Papel (West Blue);
 **Após Marco 1 (Primeiro dedo na maré baixa):** Recebe encomenda dobrada de lanternas para rondas noturnas.
 - "Quando o sino toca seco assim, fecha a janela e não olha quem passou."
 - "Bronze barato engana de dia, mas na primeira noite ruim racha no meio."
+**Papel:** Fundidor de sinos; quer fundir sino que dure cem anos.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":16,"id":"PESSOA-OTONIEL-PRADO","name":"Otoniel Prado","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Conventos de Barreiras (Jujutsu)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"fundidor de sinos","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":null,"place":"Porto das Tiras de Papel","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":66,"ageGroup":"idoso","common":true,"tags":["civil","West Blue"]} -->
 
 ## pessoa-cibele-amaral — Cibele Amaral
 `cultura: Conventos de Barreiras (Jujutsu) · fonte: lore nova (pessoa comum)`
@@ -212,6 +214,8 @@ ID: a definir; 35 anos; Remadora de barcaça silenciosa; Atol de Cinza-Branca (G
 **Após Marco 2 (Torneio quebrado das duas escolas):** Perde três dias de frete com o atol fechado.
 - "Fala baixo no píer, capitão. Depois do sol baixo, até tosse custa caro."
 - "O remo não pode bater nem de leve. Entra sem arrastar a bota."
+**Papel:** Remadora de barcaça silenciosa; quer morar numa ilha onde possa cantar alto.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":17,"id":"PESSOA-CIBELE-AMARAL","name":"Cibele Amaral","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Conventos de Barreiras (Jujutsu)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"remadora de barcaça silenciosa","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Grand Line","locId":"LOC-006","place":"Atol de Cinza-Branca","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":35,"ageGroup":"adulto","common":true,"tags":["civil","Grand Line"]} -->
 
 ## pessoa-enzo-teles — Enzo Teles
 `cultura: Conventos de Barreiras (Jujutsu) · fonte: lore nova (pessoa comum)`
@@ -224,6 +228,8 @@ ID: a definir; 9 anos; Ajudante de velas; Cais do Boneco de Pedra (West Blue); S
 **Após Marco 1 (Primeiro dedo na maré baixa):** A avó o proíbe de brincar perto do trapiche sul.
 - "Olha essa tartaruga de cera! Se chegar perto do lampião ela derrete!"
 - "Não pode gritar no beco de noite, então eu só conto segredo sussurrando!"
+**Papel:** Ajudante de velas; quer fazer a vela mais alta do festival.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":18,"id":"PESSOA-ENZO-TELES","name":"Enzo Teles","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Conventos de Barreiras (Jujutsu)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ajudante de velas","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":null,"place":"Cais do Boneco de Pedra","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":9,"ageGroup":"crianca","common":true,"tags":["civil","West Blue"]} -->
 
 ## pessoa-odete-vasconcelos — Odete Vasconcelos
 `cultura: Conventos de Barreiras (Jujutsu) · fonte: lore nova (pessoa comum)`
@@ -236,6 +242,8 @@ ID: a definir; 73 anos; Fabricante de velas de sal; Cais do Boneco de Pedra (Wes
 **Após Marco 4 (Noite da barreira fechada):** Vende estoque inteiro para barcos rumo ao Novo Mundo.
 - "Vela de sal não espanta maldição grande, mas avisa quando o ar mudou."
 - "Leva duas no bolso. Gente cansada enxerga sombra onde não tem."
+**Papel:** Fabricante de velas de sal; quer ver o neto crescer sem medo.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":19,"id":"PESSOA-ODETE-VASCONCELOS","name":"Odete Vasconcelos","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Conventos de Barreiras (Jujutsu)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"fabricante de velas de sal","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":null,"place":"Cais do Boneco de Pedra","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":73,"ageGroup":"idoso","common":true,"tags":["civil","West Blue"]} -->
 
 ## pessoa-cleber-nogueira — Cleber Nogueira
 `cultura: Conventos de Barreiras (Jujutsu) · fonte: lore nova (pessoa comum)`
@@ -248,6 +256,8 @@ ID: a definir; 42 anos; Carpinteiro de cedro; Porto do Infinito Calado (Novo Mun
 **Após Marco 4 (Noite da barreira fechada):** Trabalha dobrado fabricando caixas após o estrago no cais norte.
 - "Caixa de cedro bem fechada segura cheiro e ruído. Serviço malfeito mata gente."
 - "Madeira verde aqui não entra. Dá meia-volta com essa carga."
+**Papel:** Carpinteiro de cedro; quer tirar uma semana de folga.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":20,"id":"PESSOA-CLEBER-NOGUEIRA","name":"Cleber Nogueira","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Conventos de Barreiras (Jujutsu)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"carpinteiro de cedro","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Novo Mundo","locId":null,"place":"Porto do Infinito Calado","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":42,"ageGroup":"adulto","common":true,"tags":["civil","Novo Mundo"]} -->
 
 ## pessoa-lila-camargo — Lila Camargo
 `cultura: Conventos de Barreiras (Jujutsu) · fonte: lore nova (pessoa comum)`
@@ -260,6 +270,8 @@ ID: a definir; 15 anos; Ajudante de talismãs; Porto das Tiras de Papel (West Bl
 **Após Marco 3 (Contrato do caçador sem energia):** Dobra atenção ao ouvir falar de quem passa sensores.
 - "O ar nesse canto esfriou de repente. Melhor não mexer naquele baú."
 - "Meu tio acha que é friagem do mar, mas esse beco está pesado."
+**Papel:** Ajudante de talismãs; quer desenhar barreiras limpas.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":21,"id":"PESSOA-LILA-CAMARGO","name":"Lila Camargo","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Conventos de Barreiras (Jujutsu)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ajudante de talismãs","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":null,"place":"Porto das Tiras de Papel","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":15,"ageGroup":"jovem","common":true,"tags":["civil","West Blue"]} -->
 
 ## pessoa-laercio-pimenta — Laércio Pimenta
 `cultura: Conventos de Barreiras (Jujutsu) · fonte: lore nova (pessoa comum)`
@@ -272,6 +284,8 @@ ID: a definir; 51 anos; Piloto de rebocador civil; Porto do Infinito Calado (Nov
 **Após Marco 5 (Pressão nos Sete Selos):** Reboca barcos de socorro saindo em fila para GL-013.
 - "Segue meu cabo, capitão. Quem cruza o véu sozinho volta sem leme."
 - "Quando a água chia no casco, ninguém fala até sair do canal."
+**Papel:** Piloto de rebocador civil; quer manter o canal seguro.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":22,"id":"PESSOA-LAERCIO-PIMENTA","name":"Laércio Pimenta","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Conventos de Barreiras (Jujutsu)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"piloto de rebocador civil","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Novo Mundo","locId":null,"place":"Porto do Infinito Calado","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":51,"ageGroup":"adulto","common":true,"tags":["civil","Novo Mundo"]} -->
 
 ## pessoa-nilza-queiroz — Nilza Queiroz
 `cultura: Conventos de Barreiras (Jujutsu) · fonte: lore nova (pessoa comum)`
@@ -284,3 +298,5 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Após Marco 6 (Despertar contido da Cripta):** Serve caldo grátis por uma noite na volta dos barcos.
 - "Deixa a espada na entrada e come em paz. Aqui ninguém grita à mesa."
 - "O mar lá fora já cobra caro; pelo menos o caldo precisa sair quente."
+**Papel:** Dona de casa de caldos; quer manter o salão calmo.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":23,"id":"PESSOA-NILZA-QUEIROZ","name":"Nilza Queiroz","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Conventos de Barreiras (Jujutsu)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"dona de casa de caldos","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Novo Mundo","locId":null,"place":"Porto do Infinito Calado","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":47,"ageGroup":"adulto","common":true,"tags":["civil","Novo Mundo"]} -->

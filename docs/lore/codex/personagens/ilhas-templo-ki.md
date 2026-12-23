@@ -185,6 +185,8 @@ ID: a definir; 75 anos; Zelador de ringue; Porto do Sino Dourado (East Blue); Se
 **Marco 1 (Torneio do Sino Dourado):** Ganha verba da Liga para reformar o tablado inteiro.
 - "Tablado sujo derruba lutador bom antes do primeiro soco. Limpa a bota!"
 - "Já vi muito campeão de gogó aqui; quem dura mesmo é quem varre o chão cedo."
+**Papel:** Zelador de ringue; quer ver mais um grande torneio limpo.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":56,"id":"PESSOA-HEBER-DIAS","name":"Heber Dias","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"zelador de ringue","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"Porto do Sino Dourado","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":75,"ageGroup":"idoso","common":true,"tags":["civil","East Blue"]} -->
 
 ## pessoa-kika-monteiro — Kika Monteiro
 `cultura: Ilhas-Templo de Ki (Dragon Ball) · fonte: lore nova (pessoa comum)`
@@ -197,6 +199,8 @@ ID: a definir; 34 anos; Vendedora de espetinhos e arroz; Porto do Sino Dourado (
 **Após Marco 1 (Torneio do Sino Dourado):** Vende todo o estoque em dois dias e compra toldo novo.
 - "Come primeiro, briga depois! Barriga roncando não segura nem vento de praia."
 - "O cheiro da brasa já puxou sua tripulação inteira até aqui, capitão."
+**Papel:** Vendedora de espetinhos e arroz; quer abrir uma cozinha coberta perto da arena.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":57,"id":"PESSOA-KIKA-MONTEIRO","name":"Kika Monteiro","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"vendedora de espetinhos e arroz","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"Porto do Sino Dourado","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":34,"ageGroup":"adulto","common":true,"tags":["civil","East Blue"]} -->
 
 ## pessoa-saulo-vieira — Saulo Vieira
 `cultura: Ilhas-Templo de Ki (Dragon Ball) · fonte: lore nova (pessoa comum)`
@@ -209,6 +213,8 @@ ID: a definir; 42 anos; Piloto de balão de carga civil; Nuvem-de-Âmbar (Ilhas 
 **Após Marco 3 (Cerco à Torre do Vazio):** Ganha contrato fixo levando suprimentos protegidos entre templos.
 - "Não pula dentro do cesto, capitão! Aqui em cima quem balança demais desce sem corda."
 - "Nuvem escura na ponta leste significa raio certo em dez minutos."
+**Papel:** Piloto de balão de carga civil; quer comprar cesto reforçado contra raios.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":58,"id":"PESSOA-SAULO-VIEIRA","name":"Saulo Vieira","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"piloto de balão de carga civil","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Ilhas do Céu","locId":"LOC-009","place":"Nuvem-de-Âmbar","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":42,"ageGroup":"adulto","common":true,"tags":["civil","Ilhas do Céu"]} -->
 
 ## pessoa-dulce-pacheco — Dulce Pacheco
 `cultura: Ilhas-Templo de Ki (Dragon Ball) · fonte: lore nova (pessoa comum)`
@@ -221,6 +227,8 @@ ID: a definir; 51 anos; Consertadora de cápsulas; Ilhota do Casco de Tartaruga 
 **Após Marco 2 (Exército das fitas vermelhas):** Passa a verificar duas vezes quem compra peças para não armar milícias.
 - "Se você apertar isso dentro da minha oficina, paga o telhado novo na hora."
 - "Cápsula boa dura vinte anos se você tirar a areia salgada da rosca."
+**Papel:** Consertadora de cápsulas; quer montar uma oficina maior no cais.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":59,"id":"PESSOA-DULCE-PACHECO","name":"Dulce Pacheco","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"consertadora de cápsulas","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"Ilhota do Casco de Tartaruga","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":51,"ageGroup":"adulto","common":true,"tags":["civil","East Blue"]} -->
 
 ## pessoa-vitorino-gama — Vitorino Gama
 `cultura: Ilhas-Templo de Ki (Dragon Ball) · fonte: lore nova (pessoa comum)`
@@ -233,6 +241,8 @@ ID: a definir; 46 anos; Barqueiro civil; Ilhota do Casco de Tartaruga (East Blue
 **Marco 6 (Esfera das mil ilhas):** Conta orgulhoso que ergueu as mãos no convés na hora certa.
 - "Quer ir até a ilhota? Só não faz barulho perto da varanda do velho ou volta a nado."
 - "Mar calmo engana novato. Senta no meio do bote e equilibra esse peso."
+**Papel:** Barqueiro civil; quer trocar o remo por vela leve.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":60,"id":"PESSOA-VITORINO-GAMA","name":"Vitorino Gama","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"barqueiro civil","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"Ilhota do Casco de Tartaruga","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":46,"ageGroup":"adulto","common":true,"tags":["civil","East Blue"]} -->
 
 ## pessoa-yara-fonseca — Yara Fonseca
 `cultura: Ilhas-Templo de Ki (Dragon Ball) · fonte: lore nova (pessoa comum)`
@@ -245,6 +255,8 @@ ID: a definir; 16 anos; Aprendiz de templo celeste; Mirante das Pedras Flutuante
 **Marco 3 (Cerco à Torre do Vazio):** Ganha posto de vigia rápida das escadarias do templo.
 - "Se a perna arde subindo os degraus, sinal que o treino começou de verdade!"
 - "Lá de baixo tudo parece pequeno, mas o vento aqui em cima cobra equilíbrio o tempo todo."
+**Papel:** Aprendiz de templo celeste; quer dominar o voo curto antes do inverno.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":61,"id":"PESSOA-YARA-FONSECA","name":"Yara Fonseca","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"aprendiz de templo celeste","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Ilhas do Céu","locId":null,"place":"Mirante das Pedras Flutuantes","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":16,"ageGroup":"jovem","common":true,"tags":["civil","Ilhas do Céu"]} -->
 
 ## pessoa-natan-oliveira — Natan Oliveira
 `cultura: Ilhas-Templo de Ki (Dragon Ball) · fonte: lore nova (pessoa comum)`
@@ -257,6 +269,8 @@ ID: a definir; 10 anos; Ajudante de água; Porto do Sino Dourado (East Blue); Se
 **Marco 6 (Esfera das mil ilhas):** Conta o mês inteiro das faíscas brancas nas mãos do avô.
 - "Água geladinha da fonte! Meu avô disse que lutador bom bebe direito antes de entrar no ringue."
 - "Olha meu chute alto! Só falta não cair de bunda no final!"
+**Papel:** Ajudante de água; quer entrar na chave infantil no próximo torneio.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":62,"id":"PESSOA-NATAN-OLIVEIRA","name":"Natan Oliveira","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ajudante de água","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"Porto do Sino Dourado","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":10,"ageGroup":"crianca","common":true,"tags":["civil","East Blue"]} -->
 
 ## pessoa-dalva-marques — Dalva Marques
 `cultura: Ilhas-Templo de Ki (Dragon Ball) · fonte: lore nova (pessoa comum)`
@@ -269,3 +283,5 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Marco 4 (Sobreviventes da ilha extinta):** Remenda uniformes rasgados pelo tremor na Cratera.
 - "Roupa frouxa prende o joelho e rasga no primeiro giro. Deixa eu ajustar essa manga."
 - "No Novo Mundo até o vento da briga rasga camisa; paga direito por pano grosso."
+**Papel:** Costureira de quimonos; quer criar tecido que aguente vento de aura.
+<!-- dados: {"_col":"WORLD_FOLK","_ord":63,"id":"PESSOA-DALVA-MARQUES","name":"Dalva Marques","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"costureira de quimonos","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Novo Mundo","locId":null,"place":"Cratera do Punho do Céu","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":38,"ageGroup":"adulto","common":true,"tags":["civil","Novo Mundo"]} -->

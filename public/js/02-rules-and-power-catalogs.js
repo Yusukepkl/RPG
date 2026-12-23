@@ -609,6 +609,8 @@ const ACTION_RULES = Object.freeze(Object.fromEntries(Object.entries({
   rare_meet: { label: 'Falar com quem está de passagem', port: true },
   straw_hat: { label: 'Entrar na história do bando do chapéu de palha', port: true },
   warlord_pact: { label: 'Tratar com o Governo Mundial', port: true },
+  culture_act: { label: 'Entrar na história de uma cultura', port: true },
+  culture_event: { label: 'Tomar parte no que acontece no porto', port: true },
   set_member_class: { label: 'Trocar a função de um tripulante' },
   crew_activity: { label: 'Dar tarefa a um tripulante' },
   // Investigação, convívio e oficina de bordo
@@ -643,6 +645,7 @@ const SCENE_ACTION_RULES = Object.freeze({
   arc_voyage: 'arc_act', arc_contract: 'arc_act', arc_member_deed: 'arc_act', arc_prep: 'arc_act', arc_climax: 'arc_act',
   train_power: 'train_power', collect_material: 'collect_material', scout_place: 'procedural_place',
   give_word: 'give_word', mentor_civil: 'mentor_civil', rare_meet: 'rare_meet', straw_hat: 'straw_hat', warlord_pact: 'warlord_pact',
+  culture_act: 'culture_act', culture_event: 'culture_event',
   arc_antagonist: 'antagonist_deal', arc_hold: 'arc_act', arc_hide: 'arc_act',
   arc_third: 'arc_act', arc_escape: 'arc_act', arc_rescue: 'arc_act', arc_truth: 'arc_act'
 });
@@ -2686,8 +2689,10 @@ const NPC_NAME_GROUP_BY_SYSTEM = Object.freeze({
 /**
  * Banco único de NPCs prontos: personagens das obras (origin 'Canônico') e originais do mundo
  * (origin 'Original'). Substitui CANON_CORE_CHARACTERS e o antigo banco de 2.000 nomes repetidos.
+ * No fim vêm as 96 pessoas comuns das culturas (common: true): civis que aparecem no cais e viram
+ * conhecidos, mas de quem ninguém espalha boato.
  */
-const NPC_BANK = codexCongelar(codexColecao('NPC_BANK'));
+const NPC_BANK = codexCongelar(codexColecao('NPC_BANK').concat(codexColecao('WORLD_FOLK')));
 
 const NPC_BANK_BY_ID = Object.freeze(NPC_BANK.reduce((m, e) => { m[e.id] = e; return m; }, {}));
 
@@ -3495,7 +3500,7 @@ const ARC1_RULES = Object.freeze({
     rest_respiro: 8, voyage_day: 24, arc_rival: 2, arc_antagonist: 4, arc_treasure: 2, arc_depart: 1, faction_step: 2,
     arc_voyage: 1, arc_contract: 2, arc_member_deed: 4, arc_prep: 3, arc_climax: 2, arc_hold: 1, arc_hide: 24, arc_escape: 1, arc_rescue: 4, arc_truth: 3,
     train_power: 4, collect_material: 3, scout_place: 4,
-    mentor_civil: 4, rare_meet: 1, straw_hat: 4, warlord_pact: 3, give_word: 1
+    mentor_civil: 4, rare_meet: 1, straw_hat: 4, warlord_pact: 3, give_word: 1, culture_act: 4, culture_event: 2
   }),
   /** Maré: duas cheias por dia, cada uma 25 minutos mais tarde que a do ciclo anterior. */
   tide: Object.freeze({ firstHighMinute: 6 * 60, periodMinutes: 745, fullWindowMinutes: 90 }),
@@ -4672,7 +4677,11 @@ const ROUTINE_KEYWORDS = Object.freeze([
   [/cart[oó]graf|arque[oó]l|reitor|bibliot|estudios|pesquisad/, 'estudioso'],
   [/pescad/, 'pescador'],
   [/navega/, 'navegador'],
-  [/taberne|estalaj/, 'taberneiro']
+  [/taberne|estalaj|gar[cç]om/, 'taberneiro'],
+  [/cozinh|caldo/, 'cozinheiro'],
+  [/barque|balsa|remador|timoneir|piloto|barca[cç]a/, 'barqueiro'],
+  [/^aprendiz|^ajudante/, 'aprendiz'],
+  [/costur|tecel|encadern|lapid|polid|fundid|fabricante|consertad|remendad|torneir|montador|seleiro|revestid|construtor|curtid/, 'oficio']
 ]);
 
 /** Lugar fora das cenas da ilha (casa, campo) e fora da ilha (mar). */
@@ -5517,4 +5526,311 @@ function climaxNickname(actId, classId, affinityId) {
 /** Saídas do clímax que cabem neste tipo de catástrofe (não responder é outra opção: `hold`). */
 function climaxActsFor(typeId) {
   return ARC_CLIMAX_ACTS.filter(a => !a.hold && (!a.types || a.types.includes(typeId)));
+}
+
+
+// ============================================================================
+// AS 12 CULTURAS NA HISTÓRIA (UVP_CULTURE_ENGINE, módulo 11; ADR 0010)
+// ============================================================================
+// Dados e contas puras. One Piece (cultura 0) já tem os 24 marcos do Chapéu de Palha: aqui ela ganha
+// eventos e festas. As outras 11 têm seis marcos cada, que acontecem com ou sem o capitão. A semente,
+// o fim do marco anterior e o ato do capitão pesam no fim (melhor, padrão ou pior); nada é garantido.
+
+const CULTURE_TUNING = freezeDeep({
+  /** Dia do primeiro marco e folga entre um marco e o seguinte (cada marco é de uma cultura diferente). */
+  firstDay: 24, stepDays: 7, jitterDays: 3,
+  /** O boato corre antes; a escolha abre dias antes e fecha no dia em que o marco se resolve. */
+  noticeDays: 8, daysBefore: 3,
+  /** Marco do Chapéu de Palha e marco de cultura não dividem ilha. Candidatas guardadas por marco. */
+  candidates: 6,
+  /** Dias que uma figura ferida num marco fica fora dos eventos de porto. */
+  hurtDays: 30,
+  bondMin: -5, bondMax: 5,
+  /** Laço que um ato num marco muda. Lucrar com a desgraça custa; assistir não muda nada. */
+  bondByAct: { ajudar: 2, atrapalhar: -2, lucrar: -1, assistir: 0 },
+  /** Nota com a facção que anda com a cultura. */
+  repByAct: { ajudar: 5, atrapalhar: -8, lucrar: -2, assistir: 0 },
+  /** A partir daqui a cultura chama o capitão de amigo (boato de longe, ajuda no arco 5); até aqui, ninguém conta nada. */
+  friendAt: 3, shunnedAt: -3,
+  /** Peso de cada fim (melhor, padrao, pior) pelo ato do capitão; 'nenhum' = o mundo sozinho. */
+  outcomes: {
+    nenhum: { melhor: 20, padrao: 60, pior: 20 },
+    ajudar: { melhor: 70, padrao: 28, pior: 2 },
+    atrapalhar: { melhor: 5, padrao: 35, pior: 60 }
+  },
+  /** O fim anterior puxa o seguinte; faltar a figura principal pesa para o pior. */
+  carryOver: 10, absentLead: 20,
+  event: {
+    /** Chance por cena no porto, cenas de folga entre dois eventos e duração em cenas. */
+    sceneChancePct: 35, gapScenes: 4, scenes: 2,
+    weight: { local: 6, regional: 3, raro: 1 },
+    /** Festa: volta a cada tantos dias, fica aberta por alguns, e o dia sai da semente. */
+    festaEveryDays: 60, festaOpenDays: 5, festaMorale: 6
+  },
+  /** Casco poupado na fuga do arco 5 quando o palco é de uma cultura amiga. */
+  arcHullSaved: 5
+});
+
+/**
+ * Preço de cada ato. A mesma linha mostra o preço na escolha e cobra depois (UVP_CULTURE_ENGINE).
+ * `keep` é o que precisa sobrar: sem isso a escolha não aparece. `share` é a parte do ganho da região.
+ */
+const CULTURE_COSTS = freezeDeep({
+  comida: { preco: 'Comida do porão', supplies: 8, keep: 5 },
+  casco: { preco: 'Madeira do próprio casco', hull: 8, keep: 20 },
+  ferida: { preco: 'O capitão sai machucado', injuryDays: 4 },
+  dia: { preco: 'Um dia inteiro', hours: 24 },
+  moedas: { preco: 'Moedas do cofre', share: 0.25 },
+  nome: { preco: 'O nome do bando na boca da guarda', heat: 1 },
+  '': { preco: 'Umas horas' }
+});
+
+/** Ferimentos do preço 'ferida' (leves; saram em dias). */
+const CULTURE_INJURIES = freezeDeep([
+  { label: 'Corte no braço', part: 'braço' }, { label: 'Joelho inchado', part: 'perna' },
+  { label: 'Costela dolorida', part: 'tronco' }, { label: 'Mão queimada de corda', part: 'mão' }
+]);
+
+/** Nome curto para a prosa, quando o primeiro nome não serve. */
+const CULTURE_SHORT_NAMES = freezeDeep({
+  'CAN-MIGHT-GUY': 'Guy', 'CAN-MR-SATAN': 'Mr. Satan', 'CAN-NOSFERATU-ZODD': 'Zodd', 'CAN-CAVALEIRO-DA-CAVEIRA': 'o Cavaleiro da Caveira',
+  'CAN-JEAN-GREY': 'Jean Grey', 'CAN-CHARLES-XAVIER': 'Xavier', 'CAN-VAMPIRA-ROGUE': 'Vampira', 'CAN-MISTICA': 'Mística',
+  'CAN-CICLOPE-SCOTT-SUMMERS': 'Ciclope', 'CAN-TEMPESTADE-ORORO': 'Tempestade', 'CAN-DENTES-DE-SABRE': 'Dentes de Sabre',
+  'CAN-HOMEM-DE-GELO-BOBBY-DRAKE': 'Bobby', 'CAN-NOTURNO-KURT-WAGNER': 'Kurt', 'CAN-LOGAN-WOLVERINE': 'Logan',
+  'CAN-JIM-GORDON': 'Gordon', 'CAN-BRUCE-WAYNE-BATMAN': 'o Morcego', 'CAN-OSWALD-COBBLEPOT-PINGUIM': 'o Pinguim', 'CAN-CORINGA': 'o Coringa',
+  'CAN-HARLEY-QUINN': 'Harley', 'CAN-SELINA-KYLE-MULHER-GATO': 'Selina', 'CAN-EXTERMINADOR-SLADE-WILSON': 'Slade',
+  'CAN-ARQUEIRO-VERDE-OLIVER-QUEEN': 'Oliver', 'CAN-JOHN-CONSTANTINE': 'Constantine', 'CAN-VAN-HOHENHEIM': 'Hohenheim',
+  'CAN-ROY-MUSTANG': 'Mustang', 'CAN-KING-BRADLEY': 'Bradley', 'CAN-ALEX-LOUIS-ARMSTRONG': 'Armstrong', 'CAN-MAES-HUGHES': 'Hughes',
+  'CAN-RIZA-HAWKEYE': 'Hawkeye', 'CAN-KISUKE-URAHARA': 'Urahara', 'CAN-SOSUKE-AIZEN': 'Aizen', 'CAN-ISAAC-NETERO': 'Netero',
+  'CAN-RYOMEN-SUKUNA': 'Sukuna', 'CAN-SATORU-GOJO': 'Gojo', 'CAN-KENTO-NANAMI': 'Nanami', 'CAN-AOI-TODO': 'Todo',
+  'CAN-EUSTASS-KID': 'Kid', 'CAN-HOTARU-HAGANEZUKA': 'Haganezuka', 'CAN-IRUKA-UMINO': 'Iruka', 'ANT-04': 'Kuroda', 'ANT-05': 'Irmão Caelo', 'ANT-06': 'a Sombra do Cais'
+});
+
+/** Facção que anda com cada cultura (índice de CULTURES), quando existe uma. */
+const CULTURE_FACTIONS = freezeDeep({ 1: 'fac-shino', 2: 'fac-juju', 3: 'fac-bc', 5: 'fac-hun', 10: 'fac-x' });
+
+/** Como a gente de uma cultura vê o bando, pelo laço (do pior ao melhor). */
+const CULTURE_BONDS = freezeDeep([
+  { min: -5, label: 'Portas fechadas' }, { min: -2, label: 'Olhar torto' }, { min: 0, label: 'Desconhecidos' },
+  { min: 1, label: 'Bem recebidos' }, { min: 3, label: 'Amigos' }, { min: 5, label: 'Gente da casa' }
+]);
+
+/**
+ * Laços entre as culturas (docs/lore/codex/culturas/lacos.md): os 66 pares. Ajudar uma cultura num
+ * marco agrada as aliadas dela e desagrada as que têm rixa com ela.
+ * Linha i: tom com as culturas i+1, i+2, … (a = aliança, c = comércio, d = desconfiança, e = respeito, x = rixa).
+ */
+const CULTURE_TIES = freezeDeep(['cdxeceadcad', 'adedecxcex', 'dadaeedca', 'eccexxxd', 'eaedcec', 'ccxcxd', 'aecae', 'daac', 'cxd', 'dc', 'a']);
+const CULTURE_TIE_LABELS = freezeDeep({ a: 'aliança', c: 'comércio', d: 'desconfiança', e: 'respeito', x: 'rixa' });
+
+/** O que o jornal conta do bando num marco. Assistir não é notícia. */
+const CULTURE_ACT_NEWS = freezeDeep({ ajudar: 'foi visto ajudando', atrapalhar: 'foi visto no meio da confusão', lucrar: 'foi visto vendendo na porta' });
+
+/** Como a cena abre cada escolha de marco, antes do que acontece depois. */
+const CULTURE_ACT_OUTCOMES = freezeDeep({
+  ajudar: '{cap} arregaça as mangas antes que alguém peça.', atrapalhar: '{cap} espera o cais esvaziar.',
+  lucrar: '{cap} faz as contas e gosta do resultado.', assistir: '{cap} acha um lugar com boa vista e fica quieto.'
+});
+
+const CULTURE_ACTS = freezeDeep(['ajudar', 'atrapalhar', 'lucrar', 'assistir']);
+
+const CULTURE_MILESTONES = codexCongelar(codexColecao('CULTURE_MILESTONES'));
+
+/** Eventos de porto e festas, na ordem de CULTURES (docs/lore/codex/culturas/<cultura>/eventos-no-jogo.md). */
+const CULTURE_EVENTS = codexCongelar(codexColecao('CULTURE_EVENTS'));
+
+/** Nome da cultura sem a obra entre parênteses. */
+function cultureName(index) { return String(CULTURES[index] || '').replace(/\s*\(.*\)$/, ''); }
+
+/** Índice da cultura de uma ilha do atlas (ou -1). */
+function cultureIndexOf(isl) { return isl ? CULTURES.indexOf(normalizeCulture(isl.culture)) : -1; }
+
+/** Rótulo do laço (CULTURE_BONDS). */
+function cultureBondLabel(score) {
+  const n = Number(score) || 0;
+  return CULTURE_BONDS.reduce((best, b) => (n >= b.min ? b : best), CULTURE_BONDS[0]).label;
+}
+
+/** Tom entre duas culturas: 'a', 'c', 'd', 'e' ou 'x' (null para a própria). */
+function cultureTie(a, b) {
+  const lo = Math.min(a, b);
+  const hi = Math.max(a, b);
+  return lo === hi || !CULTURE_TIES[lo] ? null : CULTURE_TIES[lo][hi - lo - 1] || null;
+}
+
+/** Nome da figura na prosa. */
+function cultureShortName(id) {
+  if (CULTURE_SHORT_NAMES[id]) return CULTURE_SHORT_NAMES[id];
+  const e = npcBankById(id);
+  return e ? (e.id.startsWith('CAN-') ? e.name.replace(/\s*\(.*\)$/, '').split(' ')[0] : e.name) : 'alguém';
+}
+
+/**
+ * Troca {ilha} e {1}, {2}… pelo nome. Quem falta (morto, no bando ou fora de cena) vira "quem ficou no
+ * lugar de X". Cuida da maiúscula no começo da frase e da contração (de + o = do).
+ * @param {string} text
+ * @param {{ilha?: string, figures?: string[], absent?: Set<string>|string[]}} vars
+ */
+function cultureText(text, vars) {
+  const v = vars || {};
+  const gone = new Set(v.absent || []);
+  const nameOf = (k) => {
+    const id = (v.figures || [])[Number(k) - 1];
+    if (!id) return 'alguém';
+    const name = cultureShortName(id);
+    return gone.has(id) ? ('quem ficou no lugar de ' + name).replace(/ de (o|a) (?=[A-Z])/, (_m, g) => ' d' + g + ' ') : name;
+  };
+  const JOIN = { de: { o: 'do', a: 'da' }, em: { o: 'no', a: 'na' }, por: { o: 'pelo', a: 'pela' }, a: { o: 'ao', a: 'à' } };
+  return String(text || '')
+    .replace(/\{ilha\}/g, () => v.ilha || 'uma ilha')
+    .replace(/([.!?] )?((?:\b(?:de|em|por|a) )?)\{(\d)\}/g, (_m, start, prep, k, at) => {
+      let name = nameOf(k);
+      const p = prep.trim();
+      const art = /^(o|a) /.exec(name);
+      const joined = p && art && JOIN[p] ? JOIN[p][art[1]] + name.slice(1) : prep + name;
+      return (start || '') + (start || at === 0 ? capitalizeFirst(joined) : joined);
+    });
+}
+
+/**
+ * Agenda dos 66 marcos para uma semente (função pura): dia e ilhas candidatas de cada um, em ordem de dia.
+ * A primeira candidata que ainda existe é a ilha do marco (UVP_CULTURE_ENGINE).
+ * @returns {ReadonlyArray<{key: string, culture: number, n: number, title: string, region: string, day: number, codes: string[]}>}
+ */
+const _cultureScheduleMemo = new Map();
+function cultureSchedule(seedKey) {
+  const key = String(seedKey || 'uvp');
+  if (!_cultureScheduleMemo.has(key)) _cultureScheduleMemo.set(key, freezeDeep(buildCultureSchedule(key)));
+  return _cultureScheduleMemo.get(key);
+}
+function buildCultureSchedule(seedKey) {
+  const T = CULTURE_TUNING;
+  const rnd = npcRng('culturas-ordem|' + seedKey);
+  const order = Array.from(new Set(CULTURE_MILESTONES.map(m => m.culture)));
+  for (let i = order.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [order[i], order[j]] = [order[j], order[i]]; }
+  const taken = new Set(strawHatSchedule(seedKey).map(m => m.code));
+  const stage = pickPassageStage(seedKey);
+  if (stage) taken.add(stage.code);
+  CULTURE_MILESTONES.forEach(m => { if (m.t.at) taken.add(m.t.at); });
+  return CULTURE_MILESTONES.map(m => {
+    const slot = (m.n - 1) * order.length + order.indexOf(m.culture);
+    const h = npcHash32('cultura-marco|' + seedKey + '|' + m.key);
+    const all = islandsOfRegion(m.region).filter(i => !i.rumorOnly);
+    const free = all.filter(i => !taken.has(i.code));
+    const own = free.filter(i => cultureIndexOf(i) === m.culture);
+    // Primeiro as ilhas da própria cultura; região de uma ilha só (Portal, Inferno) usa a que tem.
+    const pool = own.length ? own : free.length ? free : all;
+    const codes = [];
+    if (m.t.at) codes.push(m.t.at);
+    for (let k = 0; k < pool.length && codes.length < T.candidates; k++) { const c = pool[(h + k) % pool.length].code; if (!codes.includes(c)) codes.push(c); }
+    if (own.length || free.length) codes.forEach(c => taken.add(c));
+    return { key: m.key, culture: m.culture, n: m.n, title: m.title, region: m.region, day: T.firstDay + slot * T.stepDays + (h >>> 8) % T.jitterDays, codes };
+  }).sort((a, b) => a.day - b.day || a.culture - b.culture);
+}
+
+/**
+ * Peso de cada fim de um marco. Pura.
+ * @param {{prev?: string|null, act?: string|null, absent?: boolean}} facts fim anterior, ato do capitão, falta da figura principal
+ */
+function cultureOutcomeWeights(facts) {
+  const f = facts || {};
+  const T = CULTURE_TUNING;
+  const w = Object.assign({}, T.outcomes[f.act] || T.outcomes.nenhum);
+  if (f.prev === 'melhor' || f.prev === 'pior') w[f.prev] += T.carryOver;
+  if (f.absent) w.pior += T.absentLead;
+  return w;
+}
+
+/** Fim sorteado pela semente com os pesos de cultureOutcomeWeights. */
+function cultureOutcome(seedKey, key, facts) {
+  const w = cultureOutcomeWeights(facts);
+  let x = npcRng('cultura-fim|' + seedKey + '|' + key)() * (w.melhor + w.padrao + w.pior);
+  return ['melhor', 'padrao', 'pior'].find(k => (x -= w[k]) < 0) || 'padrao';
+}
+
+/** A festa está aberta neste dia? O calendário sai da semente e volta a cada CULTURE_TUNING.event.festaEveryDays. */
+function cultureFestaOpen(seedKey, eventId, day) {
+  const E = CULTURE_TUNING.event;
+  return (Number(day) + npcHash32('festa|' + seedKey + '|' + eventId) % E.festaEveryDays) % E.festaEveryDays < E.festaOpenDays;
+}
+
+/** Lê a mini-linguagem de efeitos (["shock:guerra:5", "people:fac-mn:3", "fora:CAN-X"]). Pura. */
+function parseCultureFx(fx) {
+  return (fx || []).map(part => {
+    const [op, a, b] = part.split(':');
+    if (op === 'pact') { const [x, y] = a.split('|'); return { op, a: x, b: y }; }
+    if (op === 'fora' || op === 'ferido') return { op, id: a };
+    if (op === 'shock') return { op, kind: a, severity: Number(b) };
+    if (op === 'heat' || op === 'people') return { op, fac: a, delta: Number(b) };
+    return { op };
+  });
+}
+
+/**
+ * Confere os dados das culturas: contagens, figuras, regiões, preços, efeitos e texto sem número nem código.
+ * @returns {{ok: boolean, milestones: number, events: number, festas: number, issues: string[]}}
+ */
+function cultureDataIntegrity() {
+  const issues = [];
+  const facs = new Set(FACTION_SHEETS.map(s => s.id));
+  const OPS = ['shock', 'heat', 'people', 'pact', 'fora', 'ferido', 'paz', 'paga', 'alegria'];
+  const fxOk = (where, fx) => parseCultureFx(fx).forEach(e => {
+    if (!OPS.includes(e.op)) issues.push(where + ': efeito desconhecido ' + e.op);
+    [e.fac, e.a, e.b].filter(Boolean).forEach(f => { if (!facs.has(f)) issues.push(where + ': facção desconhecida ' + f); });
+    if (e.id && !npcBankById(e.id)) issues.push(where + ': figura desconhecida ' + e.id);
+    if (e.op === 'shock' && (!ECONOMY_TUNING.conflictKinds.includes(e.kind) || !(e.severity > 0))) issues.push(where + ': choque inválido');
+    if ((e.op === 'heat' || e.op === 'people') && !e.delta) issues.push(where + ': efeito vazio ' + e.op);
+  });
+  const textOk = (where, text, figures) => {
+    if (!text || typeof text !== 'string') { issues.push(where + ': texto vazio'); return; }
+    (text.match(/\{[^}]*\}/g) || []).forEach(tok => { if (tok !== '{ilha}' && !figures[Number(tok.slice(1, -1)) - 1]) issues.push(where + ': marcador sem dono ' + tok); });
+    const bare = text.replace(/\{[^}]*\}/g, '');
+    if (/\d/.test(bare)) issues.push(where + ': número na prosa');
+    if (/\b(rank|missão|objetivo|NPC|CAN-)\b/i.test(bare)) issues.push(where + ': palavra de sistema na prosa');
+    if (/—/.test(bare)) issues.push(where + ': travessão');
+  };
+  const optionOk = (where, o, figures, paid) => {
+    [0, 1, paid ? 3 : 2].forEach(i => textOk(where, o[i], figures));
+    if (paid && !Object.prototype.hasOwnProperty.call(CULTURE_COSTS, o[2])) issues.push(where + ': preço desconhecido ' + o[2]);
+  };
+  const common = (where, x) => {
+    x.figures.forEach(id => { if (!npcBankById(id)) issues.push(where + ': figura desconhecida ' + id); });
+    textOk(where, x.t.sinal, x.figures);
+  };
+  CULTURES.forEach((_c, c) => {
+    const list = CULTURE_MILESTONES.filter(m => m.culture === c);
+    const want = c === 0 ? 0 : 6;
+    if (list.length !== want || list.some((m, i) => m.n !== i + 1)) issues.push('cultura ' + c + ': marcos fora da ordem');
+    ['local', 'local', 'local', 'regional', 'regional', 'raro', 'festa', 'festa'].forEach((scope, i, all) => {
+      if (CULTURE_EVENTS.filter(e => e.culture === c && e.scope === scope).length !== all.filter(s => s === scope).length) issues.push('cultura ' + c + ': eventos ' + scope);
+    });
+  });
+  CULTURE_MILESTONES.forEach(m => {
+    const w = 'marco ' + m.key;
+    common(w, m);
+    if (!REGION_DIFFICULTY.regions[m.region]) issues.push(w + ': região inválida');
+    if (m.t.at && !ALL_ISLANDS.some(i => i.code === m.t.at && regionOfPlace(i) === m.region)) issues.push(w + ': ilha fixa fora da região');
+    textOk(w, m.t.boato, m.figures);
+    if ((m.n > 1) !== (Array.isArray(m.t.antes) && m.t.antes.length === 2)) issues.push(w + ': elo com o marco anterior');
+    (m.t.antes || []).forEach(x => textOk(w, x, m.figures));
+    ['melhor', 'padrao', 'pior'].forEach(k => { textOk(w, m.t[k][0], m.figures); fxOk(w, m.t[k][1]); });
+    ['ajudar', 'atrapalhar'].forEach(k => optionOk(w + ' ' + k, m.t[k], m.figures, true));
+    optionOk(w + ' lucrar', m.t.lucrar, m.figures, false);
+    m.t.assistir.forEach(x => textOk(w, x, m.figures));
+  });
+  CULTURE_EVENTS.forEach(e => {
+    const w = 'evento ' + e.id;
+    common(w, e);
+    if (e.regions.some(r => !REGION_DIFFICULTY.regions[r])) issues.push(w + ': região inválida');
+    ['a', 'b', 'c'].filter(k => e.t[k]).forEach(k => {
+      optionOk(w + ' ' + k, e.t[k], e.figures, true);
+      if (!(Math.abs(e.t[k][4]) <= 2)) issues.push(w + ': laço fora da escala');
+      fxOk(w, e.t[k][5]);
+    });
+  });
+  if (CULTURE_TIES.some((row, i) => row.length !== CULTURES.length - 1 - i || /[^acdex]/.test(row))) issues.push('laços entre culturas incompletos');
+  return {
+    ok: issues.length === 0, milestones: CULTURE_MILESTONES.length,
+    events: CULTURE_EVENTS.filter(e => e.scope !== 'festa').length, festas: CULTURE_EVENTS.filter(e => e.scope === 'festa').length, issues
+  };
 }
