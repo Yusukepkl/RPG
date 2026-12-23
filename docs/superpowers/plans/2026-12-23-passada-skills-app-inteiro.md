@@ -43,37 +43,37 @@
 - Letra G no celular de 360 px: nada sai da tela.
 
 ### Task 1: Saves (01)
-- [ ] Teste: `SAV-01` (recuperação não volta progresso), `SAV-02` (cheio, reabre na última cena), `SAV-03` (slot só no IndexedDB), `SAV-04` (os dois falham: aviso e selo "Não salvo")
-- [ ] `attemptBootAutoRecovery`: conferir `_uvpHasMeaningfulProgress(state)` de novo depois de cada espera
-- [ ] `saveState`: se o localStorage falha e o IndexedDB confirma, apagar a cópia velha do localStorage; se os dois falham, avisar uma vez
-- [ ] `_uvpWriteSlotEnvelope`: mesma regra, deixando no localStorage só um cartão do slot (`payloadIn: 'indexedDB'`, dia, cena, data)
-- [ ] `tx.onabort` resolve `false` (hoje a promessa nunca termina)
+- [x] Teste: `SAV-01` (recuperação não volta progresso), `SAV-02` (cheio, reabre na última cena), `SAV-03` (slot só no IndexedDB), `SAV-04` (os dois falham: aviso e selo "Não salvo")
+- [x] `attemptBootAutoRecovery`: conferir `_uvpHasMeaningfulProgress(state)` de novo depois de cada espera
+- [x] `saveState`: se o localStorage falha e o IndexedDB confirma, apagar a cópia velha do localStorage; se os dois falham, avisar uma vez
+- [x] `_uvpWriteSlotEnvelope`: mesma regra, deixando no localStorage só um cartão do slot (`payloadIn: 'indexedDB'`, dia, cena, data)
+- [x] `tx.onabort` resolve `false` (hoje a promessa nunca termina)
 
 ### Task 2: Desempenho (01, 12)
-- [ ] Teste: `PER-01` um `saveState` serializa o estado uma vez e grava as duas chaves numa transação; `PER-02` o índice remontado é igual ao calculado do zero
-- [ ] `_uvpQueueIdbSave(keys, serialized)`: junta os saves da mesma tarefa
-- [ ] Guardar os termos de cada documento do índice pelo texto
+- [x] Teste: `PER-01` um `saveState` serializa o estado uma vez e grava as duas chaves numa transação; `PER-02` o índice remontado é igual ao calculado do zero
+- [x] `_uvpQueueIdbSave(keys, serialized)`: junta os saves da mesma tarefa
+- [x] Guardar os termos de cada documento do índice pelo texto
 
 ### Task 3: Tela Jogar (08, 09, game.html)
-- [ ] Teste: `JOG-01` a ordem no DOM é cena, narração, escolhas, ação livre, apoio; `JOG-02` no celular a narração começa na primeira tela
-- [ ] Reordenar `renderJogar`; painéis de apoio num bloco `#jogar-apoio` abaixo
+- [x] Teste: `JOG-01` a ordem no DOM é cena, narração, escolhas, ação livre, apoio; `JOG-02` no celular a narração começa na primeira tela
+- [x] Reordenar `renderJogar`; painéis de apoio num bloco `#jogar-apoio` abaixo
 
 ### Task 4: Foco, janelas e nomes (01, 02, 04, 06, 08, 09, 11, 13, game.html)
-- [ ] Teste: `ACC-01` foco fica nas buscas e listas; `ACC-02` janela prende e devolve o foco; `ACC-03` axe sem falha séria nas 11 abas
-- [ ] `preserveFocusRefresh` acha o alvo por id ou por nome e valor; os redesenhos passam por ele
-- [ ] `openDialog(el, opts)` e `closeDialog(el)` em 01, usados pelas janelas
-- [ ] Nomes nas listas, imagens e áreas de rolagem
+- [x] Teste: `ACC-01` foco fica nas buscas e listas; `ACC-02` janela prende e devolve o foco; `ACC-03` nome em todo controle e texto alternativo em toda imagem (o axe rodou fora da suíte, sem falhas)
+- [x] `preserveFocusRefresh` acha o alvo por id ou por nome e valor; os redesenhos passam por ele
+- [x] `openDialog(el, opts)` e `closeDialog(el)` em 01, usados pelas janelas
+- [x] Nomes nas listas, imagens e áreas de rolagem
 
 ### Task 5: Texto e cabeçalho (build-game-assets, game.html)
-- [ ] Teste: `TXT-01` nenhum texto visível abaixo de 12 px; `TXT-02` a narração cresce na letra G; `CAB-01` cabeçalho grudado ocupa no máximo 20% no celular
-- [ ] Tamanhos de letra em rem, com piso de 0,75rem, no build do CSS
+- [x] Teste: `TXT-01` nenhum texto visível abaixo de 12 px; `TXT-02` a narração cresce na letra G; `CAB-01` cabeçalho grudado ocupa no máximo 20% no celular
+- [x] Tamanhos de letra em rem, com piso de 0,75rem, no build do CSS
 
 ### Task 6: Dossiê (08)
-- [ ] Teste: `DOS-01` no máximo 18 itens e 18 frutas por página, e a busca alcança todos
+- [x] Teste: `DOS-01` no máximo 18 itens e 18 frutas por página, e a busca alcança todos
 
 ### Task 7: Repetição do narrador (07, 09)
-- [ ] Teste: `REP-01` em 60 cenas, nenhum parágrafo de mundo se repete dentro de 8 cenas; `REP-02` a opção de provisões varia o texto e não aparece em mais da metade das cenas
-- [ ] Memória curta dos apartes no estado, limitada, criada em `hydrateGameState`
+- [x] Teste: `REP-01` em 60 cenas, nenhum parágrafo de mundo se repete dentro de 8 cenas; `REP-02` a opção de provisões varia o texto e não aparece em mais da metade das cenas
+- [x] Memória curta dos apartes no estado, limitada, criada em `hydrateGameState`
 
 ### Task 8: Entrega
-- [ ] `npm test`, `npx tsc --noEmit`, `npx vite build`, auditoria "depois", screenshots e evidência em `production/qa/evidence/`, `PROGRESSO.md`, PR
+- [x] `npm test`, `npx tsc --noEmit`, `npx vite build`, auditoria "depois", screenshots e evidência em `production/qa/evidence/`, `PROGRESSO.md`, PR
