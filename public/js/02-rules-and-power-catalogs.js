@@ -659,7 +659,7 @@ const ACTION_RULES = Object.freeze(Object.fromEntries(Object.entries({
   cross_clues: { label: 'Cruzar pistas' },
   confirm_mystery: { label: 'Provar um mistério' },
   authenticate_item: { label: 'Autenticar uma peça' },
-  collect_material: { label: 'Recolher material' },
+  collect_material: { label: 'Recolher material', port: true, island: true },
   craft_gauntlet: { label: 'Forjar a manopla' },
   evolve_gauntlet: { label: 'Evoluir a manopla' },
   // Mar e história
@@ -682,6 +682,7 @@ const SCENE_ACTION_RULES = Object.freeze({
   voyage_day: 'voyage_day', seek_companion: 'procedural_place', faction_step: 'faction_step',
   arc_rival_act: 'rival_act', arc_treasure: 'claim_treasure', arc_wait_tide: 'wait_tide', arc_depart: 'arc_depart',
   arc_voyage: 'arc_act', arc_contract: 'arc_act', arc_member_deed: 'arc_act', arc_prep: 'arc_act', arc_climax: 'arc_act',
+  train_power: 'train_power', collect_material: 'collect_material', scout_place: 'procedural_place',
   mentor_civil: 'mentor_civil', rare_meet: 'rare_meet', straw_hat: 'straw_hat',
   arc_third: 'arc_act', arc_escape: 'arc_act', arc_rescue: 'arc_act', arc_truth: 'arc_act'
 });
@@ -707,12 +708,13 @@ function checkActionRule(actionId, facts) {
 }
 
 function isAtBlackMarket() {
+  if (state.enginesV6 && state.enginesV6.voyage && state.enginesV6.voyage.active) return false;
   if (state.atBlackMarket === true) return true;
   const loc = String(state.meta.location || '').toLowerCase();
   if (loc.includes('mercado negro') || loc.includes('sem lei') || loc.includes('submundo')) return true;
-  const isl = (typeof ALL_ISLANDS !== 'undefined') ? ALL_ISLANDS.find(i => i.name && i.name.toLowerCase() === loc) : null;
-  if (isl && (isl.classification === 'sem_lei' || isl.kind === 'sem_lei')) return true;
-  return false;
+  // Toda ilha sem lei do atlas tem balcão clandestino.
+  const isl = state.currentIsland;
+  return Boolean(isl && isl.islandType === 'sem_lei');
 }
 
 
@@ -5621,6 +5623,25 @@ const NPC_RELATION_ACTS = Object.freeze({
   derrota: Object.freeze({ delta: -1, text: 'Perdeu a luta para o capitão.' })
 });
 
+/**
+ * Materiais raros da receita da Manopla: cada um só existe na sua ilha de marco. everyDays é o
+ * intervalo até a mesma ilha ceder outro.
+ */
+const CRAFT_MATERIALS = Object.freeze({
+  everyDays: 7,
+  items: Object.freeze({
+    'ITEM-007': Object.freeze({ name: 'Lingote de liga da cratera', locId: 'LOC-004', label: 'Descer com os mineiros atrás da liga que não enferruja', risco: 'O túnel é velho, e o ar lá embaixo é pouco', after: 'Lá no fundo, a pedra canta diferente quando a picareta acerta. O bando sobe com um lingote pequeno e pesado demais para o tamanho.' }),
+    'ITEM-008': Object.freeze({ name: 'Cristal de âmbar celeste', locId: 'LOC-009', label: 'Colher um cristal na beira das nuvens', risco: 'Um passo errado, e a queda é longa', after: 'O cristal sai da nuvem morno como pão. Os cabelos de quem segura ficam de pé, e ninguém acha graça por muito tempo.' }),
+    'RESINA-LOC-003': Object.freeze({ name: 'Resina da névoa', locId: 'LOC-003', label: 'Sangrar as árvores da névoa antes de o sol abrir', risco: 'A névoa muda o caminho de volta', after: 'A resina escorre devagar, preta e cheirosa. Quando a névoa abre, o balde está cheio e a trilha está em outro lugar.' })
+  })
+});
+
+/** Explorar o interior: chance (%) de achar uma peça e intervalo entre achados na mesma ilha. */
+const SCOUT_RULES = Object.freeze({ findPct: 35, findEveryDays: 7 });
+
+/** Balcão clandestino: quantos lotes cabem, de quantos em quantos dias muda e a faixa de rank. */
+const BLACK_MARKET_RULES = Object.freeze({ maxLots: 5, everyDays: 3, minRank: 'C', maxRank: 'A' });
+
 /** Um amigo civil que treina com o bando: relação mínima, sessões até virar combatente. */
 const MENTOR_RULES = Object.freeze({ minRelation: 3, sessions: 3 });
 
@@ -6008,6 +6029,7 @@ const ARC1_RULES = Object.freeze({
     default: 3, combat: 1, recruit: 1, social: 2, clue: 3, seek_companion: 3,
     rest_respiro: 8, voyage_day: 24, arc_rival: 2, arc_treasure: 2, arc_depart: 1, faction_step: 2,
     arc_voyage: 1, arc_contract: 2, arc_member_deed: 4, arc_prep: 3, arc_climax: 2, arc_escape: 1, arc_rescue: 4, arc_truth: 3,
+    train_power: 4, collect_material: 3, scout_place: 4,
     mentor_civil: 4, rare_meet: 1, straw_hat: 4
   }),
   /** Maré: duas cheias por dia, cada uma 25 minutos mais tarde que a do ciclo anterior. */
@@ -6374,21 +6396,6 @@ function seaConditionFor(st) {
   const tideText = { cheia: 'Maré cheia', baixa: 'Maré baixa', vazante: 'Maré vazando', enchente: 'Maré enchendo' }[tide] || 'Maré enchendo';
   const swell = { Baixo: 'mar calmo', Moderado: 'ondulação moderada', Elevado: 'mar grosso', Extremo: 'mar em fúria' }[w.hazard] || 'mar calmo';
   return tideText + ', ' + swell;
-}
-
-/**
- * Previsão de 3 dias no lugar do navio (antiga função de sorteio fixo). Sem Navegador a bordo, o
- * capitão só sabe o tempo de hoje; os dias seguintes saem como "incerto".
- * @param {number} [seedDay] dia de partida (padrão: hoje)
- */
-function forecastWeather3Days(seedDay) {
-  const st = (typeof state !== 'undefined') ? state : {};
-  const w = weatherViewFor(st);
-  const d = Number(seedDay || (st.enginesV6 && st.enginesV6.worldSim && st.enginesV6.worldSim.day) || st.worldDay || 1);
-  const seedKey = String((st.meta && st.meta.campaignSeed) || 'uvp');
-  const cm = (typeof window !== 'undefined' && window.UVP_CREW_ENGINE && typeof window.UVP_CREW_ENGINE.getCrewModifiers === 'function') ? window.UVP_CREW_ENGINE.getCrewModifiers() : null;
-  const seesAhead = Boolean(cm && Array.isArray(cm.activeClasses) && cm.activeClasses.some(a => a.id === 'navegador'));
-  return weatherForecast(w.region, d + 1, 3, seedKey).map(f => ({ day: f.day, forecast: seesAhead ? f.label : 'Incerto', kind: seesAhead ? f.kind : null }));
 }
 
 // ---------------------------------------------------------------------------
@@ -8485,7 +8492,7 @@ const CATASTROPHE_TYPES = freezeDeep([
     event: 'No meio do discurso, o emissário cai do palanque. A praça corre, os portões fecham, e as ruas esmagam quem não achou saída.',
     official: 'LUTO EM {ilha}: emissário do Conselho é morto, e {bando} é apontado como culpado', crime: 'Matou o emissário do Conselho Mundial em {ilha}.',
     mystery: 'Quem matou o emissário em {ilha}?', truth: 'alugou o telhado e pagou o atirador', debris: 'a praça pisoteada' },
-  { id: 'ilha-que-cai', label: 'Ilha que cai', structure: 'os pilares velhos que seguram metade da ilha', links: ['EVT-008', 'MYS-002'],
+  { id: 'ilha-que-cai', label: 'Ilha que cai', destroysIsland: true, structure: 'os pilares velhos que seguram metade da ilha', links: ['EVT-008', 'MYS-002'],
     weights: { carpinteiro: 3, inventor: 2, ruina: 2 },
     peace: 'Metade de {ilha} fica de pé sobre pilares velhos, e o povo se orgulha disso: tem mercado, escola e varal lá em cima.',
     signs: ['Pó de pedra cai dos pilares nas horas em que ninguém deveria estar lá.', 'Os homens da manutenção foram dispensados, com pagamento adiantado.', 'Um dos pilares tem marca nova de broca, coberta com cal.'],

@@ -884,11 +884,8 @@
       }
     });
 
-    // Black market lot rotation (read-only world flow every 3 days)
-    if (source === 'pulse' && day % 3 === 0 && arr(state.blackMarketLots).length > 1) {
-      const first = state.blackMarketLots.shift();
-      state.blackMarketLots.push(first);
-    }
+    // O balcão clandestino recebe mercadoria nova (UVP_PROCEDURAL_ENGINE, peças do catálogo).
+    if (source === 'pulse' && window.UVP_PROCEDURAL_ENGINE) window.UVP_PROCEDURAL_ENGINE.restockBlackMarket(day);
 
     // Crew diaries & relations (respecting relationNeverRegresses!)
     const capName = (state.meta && state.meta.captainName) || 'Capitão';

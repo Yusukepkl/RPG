@@ -250,7 +250,7 @@ function run10SceneAuditBattery(reason = 'manual') {
     { name: 'Bloco 1: Arquitetura SemVer & EventBus (zero eval)', ok: typeof APP_CONFIG !== 'undefined' && typeof AppEventBus !== 'undefined' && typeof PRO_PACK_50_REGISTRY !== 'undefined' },
     { name: 'Bloco 2: Save Slots 1/2/3 & CSV Ledger', ok: listSaveSlots().length === 3 && typeof exportLedgerCsv === 'function' && typeof sanitizeImportedObject === 'function' },
     { name: 'Bloco 3: Promessas, Dívidas Morais & Recap', ok: typeof addNarrativePromise === 'function' && typeof getPreviousEpisodeRecap === 'function' },
-    { name: 'Bloco 4: Viagem, Clima 3 Dias & Taxa Portuária', ok: estimateTravelDays(60, 6, 1) >= 1 && forecastWeather3Days(1).length === 3 },
+    { name: 'Bloco 4: Viagem, Clima 3 Dias & Taxa Portuária', ok: estimateTravelDays(60, 6, 1) >= 1 && window.UVP_LIVING_WORLD.forecastHere().days.length >= 1 },
     { name: 'Bloco 5: Capacidade do navio & Saúde do Bando', ok: checkShipCrewCapacity().max === 12 && getCrewHealthSummary().cohesion === 100 },
     { name: 'Bloco 6: Espólio Justo & Runway 7 dias', ok: splitLootFairly(1000, 2).shipShare === 300 && typeof getSeaEconomySummary === 'function' },
     { name: 'Bloco 7: Busca Global Poderes & Custo/Limite 100%', ok: validateAllPowerCostsAndLimits().ok === true && pe50FilterByCostType('vida') > 0 },

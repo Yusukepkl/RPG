@@ -189,7 +189,7 @@
           '</div>' +
           '<div class="p-3 rounded bg-slate-950 border border-slate-800 space-y-2">' +
             '<div class="font-semibold text-slate-100">Receita Multicultural & Manopla Arcana 1/1</div>' +
-            '<div class="text-[11px] text-slate-300 tabular-nums">ITEM-007: ' + (v.craft.inventory['ITEM-007'] || 0) + ' · ITEM-008: ' + (v.craft.inventory['ITEM-008'] || 0) + ' · Resina LOC-003: ' + (v.craft.inventory['RESINA-LOC-003'] || 0) + '</div>' +
+            '<div class="text-[11px] text-slate-300">' + Object.keys(CRAFT_MATERIALS.items).map(function (id) { var it = CRAFT_MATERIALS.items[id]; var home = window.UVP_SLICES.findIsland(it.locId); return '<div>' + escHtml(it.name) + ': <strong class="tabular-nums">' + (v.craft.inventory[id] || 0) + '</strong> <span class="text-slate-400">(' + escHtml(home ? home.name : '') + ')</span></div>'; }).join('') + '</div>' +
             '<div class="text-[11px] text-amber-200">' + escHtml(g.stageNames[g.stage]) + '</div>' +
             '<div class="flex flex-wrap gap-2 pt-1">' +
               '<button type="button" id="uni-crf-rec" class="px-3 py-1.5 rounded bg-emerald-500/20 border border-emerald-400/40 text-emerald-200 whitespace-nowrap">Forjar receita</button>' +

@@ -192,8 +192,10 @@ test('3. UVP_EVENT_BUS possui inscritos reais e executa handlers em operações 
   const statsBefore = sb.window.UVP_EVENT_BUS.getStats();
   assert.ok(statsBefore.registeredTypes.length >= 10, `Esperado >=10 tipos inscritos, obteve ${statsBefore.registeredTypes.length}`);
 
+  const back = vm.runInContext("(() => { const c = state.islandCode; state.islandCode = UVP_SLICES.findIsland('LOC-004').code; return c; })()", sb);
   const rCraft = sb.window.UVP_CRAFT_ENGINE.collectMaterial('ITEM-007');
   assert.equal(rCraft.ok, true);
+  vm.runInContext(`state.islandCode = '${back}'`, sb);
   // Coletar material é evento informativo (o inventário tem dono único); avançar o dia tem ouvintes.
   const rDay = sb.window.UVP_WORLD_SIM.advanceDays(1, 'teste do barramento');
   assert.equal(rDay.ok, true);

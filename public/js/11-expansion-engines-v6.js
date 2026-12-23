@@ -1812,7 +1812,7 @@
         return {
           ok: false,
           missing: { 'ITEM-007': !has7, 'ITEM-008': !has8, 'RESINA-LOC-003': !hasRes },
-          msg: 'Receita exige ITEM-007 (liga de LOC-004) + ITEM-008 (cristal de LOC-009) + resina de LOC-003.'
+          msg: 'A receita pede ' + Object.values(CRAFT_MATERIALS.items).map(m => m.name.toLowerCase() + ' (' + atlasIsland(m.locId).name + ')').join(', ') + '.'
         };
       }
       inv['ITEM-007'] -= 1;
@@ -1865,18 +1865,38 @@
     return { ok: false, blockedByLock: true, uniqueCount: 1, msg: 'Trava canônica ativa: ITEM-001 (Manopla Arcana) é estritamente única (1/1).' };
   }
 
+  /** A ilha já pode ceder outro material deste? (CRAFT_MATERIALS.everyDays) */
+  function materialReady(v, matId) {
+    const last = Number((v.craft.collectedDay || {})[matId]) || 0;
+    return !last || v.worldSim.day - last >= CRAFT_MATERIALS.everyDays;
+  }
+
+  /** Material raro que dá para tirar da ilha do capitão agora, ou null. Só leitura. */
+  function materialHere() {
+    const v = ensureState();
+    const here = v && !v.voyage.active ? atlasIsland(state.islandCode) : null;
+    if (!here || !here.locId) return null;
+    const id = Object.keys(CRAFT_MATERIALS.items).find(k => CRAFT_MATERIALS.items[k].locId === here.locId && materialReady(v, k));
+    return id ? { id, ...CRAFT_MATERIALS.items[id] } : null;
+  }
+
   function collectMaterial(matId) {
     const v = ensureState();
     if (!v) return { ok: false };
     const blocked = playerGate('collect_material');
     if (blocked) return blocked;
     return runTx('Coleta de material (' + matId + ')', ['UVP_CRAFT_ENGINE'], (tx) => {
-      const allowed = ['ITEM-007', 'ITEM-008', 'RESINA-LOC-003'];
-      if (!allowed.includes(matId)) return { ok: false, msg: 'Material inválido.' };
+      const def = CRAFT_MATERIALS.items[matId];
+      if (!def) return { ok: false, msg: 'Material inválido.' };
+      const here = atlasIsland(state.islandCode);
+      if (!here || here.locId !== def.locId) return { ok: false, code: 'NOT_HERE', msg: def.name + ' só existe em ' + atlasIsland(def.locId).name + '.' };
+      if (!materialReady(v, matId)) return { ok: false, code: 'TOO_SOON', msg: 'Ainda não há outro ' + def.name.toLowerCase() + ' para tirar daqui.' };
       v.craft.inventory[matId] = (v.craft.inventory[matId] || 0) + 1;
+      if (!v.craft.collectedDay) v.craft.collectedDay = {};
+      v.craft.collectedDay[matId] = v.worldSim.day;
       if (tx) tx.queueEvent('MATERIAL_COLLECTED', { matId, qty: v.craft.inventory[matId] }, { sourceEngine: 'UVP_CRAFT_ENGINE' });
       else safeSave();
-      return { ok: true, matId, qty: v.craft.inventory[matId] };
+      return { ok: true, matId, name: def.name, qty: v.craft.inventory[matId] };
     });
   }
 
@@ -1886,6 +1906,7 @@
     applyWear,
     repairPart,
     collectMaterial,
+    materialHere,
     craftMulticulturalGauntletRecipe,
     evolveGauntlet1of1,
     attemptDuplicateGauntlet,
@@ -4680,6 +4701,18 @@
     return r.ok ? { ok: true, npc: r.npc, from: rec.name } : r;
   }
 
+  /** Quem o capitão conhece e morava numa ilha que deixou de existir passa a viver no porto de refúgio. */
+  function evacuateKnown(fromCode, toCode) {
+    const to = atlasIsland(toCode);
+    if (!to) return 0;
+    const moved = knownNpcs().filter(n => n.islandCode === fromCode && !npcIsDead(n.id));
+    moved.forEach(n => {
+      n.islandCode = to.code; n.island = to.name; n.sea = to.sea;
+      npcHistory(n, livingDay(), 'Fugiu para ' + to.name + ' quando a ilha caiu.');
+    });
+    return moved.length;
+  }
+
   const inPort = () => { const v = ensureState(); return Boolean(state.islandCode) && !(v.voyage && v.voyage.active); };
 
   /** Aparição rara em curso na ilha do capitão, com o texto da cena. Só leitura. */
@@ -4774,6 +4807,7 @@
     if (!m || L.strawHat.noticed !== m.n || !m.code || m.code === state.islandCode || w.strawHat.refused === m.n) return null;
     const ally = w.strawHat.relation === 'aliado';
     const sameRegion = m.region === hereRegion();
+    if (window.UVP_WORLD_SYNC.isLocationDestroyed(m.code)) return null;
     if (!sameRegion && (!ally || !v.arc1 || v.arc1.status !== 'concluido')) return null;
     if (weatherHere().region && portClosedIn(weatherHere().region)) return null;
     const plan = planVoyage(null, m.code);
@@ -4892,6 +4926,7 @@
     recordRareAppearance,
     applyDeedToRelation,
     rumorFrom,
+    evacuate: evacuateKnown,
     sceneTick: peopleSceneTick,
     rareEventHere,
     actOnRare,
@@ -7709,6 +7744,13 @@
     arcsMark(a, 'C7', text, tx, a.milestones.C6.causeId);
     arcsJournal(livingDay(), text);
     a.notes.push(text);
+    // A ilha que cai termina de cair com o bando já longe: ninguém volta, e quem viveu vai para outro porto.
+    const type = arcsType(a);
+    if (type && type.destroysIsland) {
+      const fall = window.UVP_CAUSALITY_ENGINE.executeIslandDestruction({ locId: placeKey(atlasIsland(a.stage.code)), causeText: type.label, worldDay: livingDay(), headline: false });
+      if (!fall.ok) throw new Error(fall.error || 'A ilha não caiu.');
+      a.notes.push('Na popa, o resto de ' + a.stage.name + ' desce para o mar sem pressa, telhado por telhado.');
+    }
     arcsSetPhase(a, 'eco');
   }
 

@@ -2062,7 +2062,7 @@ function renderMecanicas() {
           <div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Madeira</div><div class="font-bold text-amber-200">${sp.madeira ?? 10}</div></div>
           <div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Risco tempestade</div><div class="font-bold text-rose-200">${sv.stormRisk}%</div></div>
         </div>
-        <div id="sv-forecast" class="text-[10px] text-slate-300">${((fc) => fc.map(f => `<span class="inline-block mr-2"><span class="text-slate-400 tabular-nums">Dia ${f.day}</span> ${esc(f.forecast)}</span>`).join('') + (fc.every(f => f.kind === null) ? '<span class="text-slate-500">Sem navegador a bordo, o tempo de amanhã é palpite.</span>' : ''))(forecastWeather3Days())}</div>
+        <div id="sv-forecast" class="text-[10px] text-slate-300">${((view) => view.days.map(f => `<span class="inline-block mr-2"><span class="text-slate-400 tabular-nums">Dia ${f.day}</span> ${esc(f.label)}</span>`).join('') + (view.navigator ? '' : '<span class="text-slate-500">Sem navegador a bordo, o tempo de amanhã é palpite.</span>'))(window.UVP_LIVING_WORLD.forecastHere())}</div>
         <div class="flex flex-wrap gap-1.5">
           <button id="btn-sv-resupply" class="px-2.5 py-1 rounded bg-emerald-500/20 border border-emerald-400/50 text-emerald-200 text-[10px] font-semibold">${(() => { const E = window.UVP_ECON_ENGINE; const qs = E ? ['water', 'supplies'].map(k => E.provisionQuote(k, true)) : []; const cost = qs.filter(q => q.ok).reduce((a, q) => a + q.cost, 0); return qs.length && qs.every(q => q.ok) ? (cost ? 'Reabastecer no porto (' + cost.toLocaleString('pt-BR') + ' B$)' : 'Navio abastecido') : 'Porto sem venda'; })()}</button>
         </div>
@@ -2122,8 +2122,11 @@ function renderMecanicas() {
         const lot = state.blackMarketLots[idx];
         if (state.meta.berries < lot.price) return { ok: false, msg: 'Berries insuficientes!' };
         state.meta.berries -= lot.price;
-        const itemEntry = ensureItemProfile({ id: 'inv-' + lot.id, item: lot.item, kind: lot.kind || 'Mercado Negro', qty: 1, note: 'Comprado no Mercado Negro.', background: lot.background, description: lot.description, traits: lot.traits, historyLog: [...(lot.historyLog || []), { day: state.worldDay, text: 'Adquirido no Mercado Negro.' }] }, lot.item, lot.kind);
-        state.shipInventory.unshift(itemEntry);
+        // Peça do catálogo vai para o baú, pronta para equipar; o resto é carga do navio.
+        const gear = lot.itemId ? window.UVP_EQUIPMENT_ENGINE.acquire(lot.itemId, { source: 'Mercado Negro' }) : null;
+        if (gear && !gear.ok) return gear;
+        const itemEntry = gear ? null : ensureItemProfile({ id: 'inv-' + lot.id, item: lot.item, kind: lot.kind || 'Mercado Negro', qty: 1, note: 'Comprado no Mercado Negro.', background: lot.background, description: lot.description, traits: lot.traits, historyLog: [...(lot.historyLog || []), { day: state.worldDay, text: 'Adquirido no Mercado Negro.' }] }, lot.item, lot.kind);
+        if (itemEntry) state.shipInventory.unshift(itemEntry);
         state.reputationAxes.streetCred += 2;
         state.blackMarketLots.splice(idx, 1);
         addLedger('MERCADO', `Compra clandestina: ${lot.item} (${fmtBerries(lot.price)}).`);
@@ -3035,6 +3038,15 @@ function renderLocalV2() {
           </div>
         </div>
       </div>
+
+      ${(() => {
+        const hooks = ((state.proceduralWorld && state.proceduralWorld.islandHooks) || []).filter(h => h.islandCode === m.code).slice(0, 4);
+        return hooks.length ? `
+          <div id="local-historias" class="card p-3 space-y-1.5 text-xs">
+            <h3 class="font-bold uppercase tracking-wider text-amber-300 text-[11px]">O que o bando descobriu andando por aqui</h3>
+            ${hooks.map(h => `<div class="p-2 rounded bg-slate-900 border border-slate-800 text-slate-300">${esc(h.text)} <span class="text-[10px] text-slate-500 tabular-nums">Dia ${h.generatedDay}</span></div>`).join('')}
+          </div>` : '';
+      })()}
 
       ${(() => {
         const vecHits = (window.UVP_VECTOR_MEMORY && typeof window.UVP_VECTOR_MEMORY.search === 'function')

@@ -6,6 +6,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
 import { bootGameInIsolatedVm } from './update-engine.mjs';
+import { ARCS_DRIVER } from './lib/arcs-driver.mjs';
 
 const ROOT = process.cwd();
 const html = fs.readFileSync(path.join(ROOT, 'public', 'game.html'), 'utf8');
@@ -507,6 +508,121 @@ await t('NPC-07 trocar função na tela da Tripulação', () => {
     return { form: htmlForm.includes('trip-class-save') && nav.includes('value="Astrônomo"') && !nav.includes('value="Cartógrafo"'), noWhy, ok: ok.ok, msg: ok.msg, cls: state.crew[0].classId };
   })()`);
   assert.deepEqual([r.form, r.noWhy, r.ok, r.cls], [true, false, true, 'cozinheiro'], JSON.stringify(r));
+});
+
+// ---------------------------------------------------------------------------
+// Etapa 5: treino, oficina, achados e a ilha que cai
+// ---------------------------------------------------------------------------
+
+/** Joga cenas até a opção pedida aparecer e a escolhe. */
+const PICK = `const pick = (type, max) => {
+  for (let i = 0; i < (max || 8); i++) {
+    const o = ((state.currentScene || {}).options || []).find(x => x.engineAction && x.engineAction.type === type);
+    if (o) { const h0 = UVP_CLOCK.getMinute() + state.worldDay * 1440; advanceScene(o.label, o.outcome, { engineAction: o.engineAction }); return { o, minutes: UVP_CLOCK.getMinute() + state.worldDay * 1440 - h0, prose: state.currentScene.premise, notes: state.currentScene.mechanicalNotes || [] }; }
+    advanceScene('Esperar no cais', '');
+  }
+  return null;
+};`;
+
+await t('PWR-01 treinar pela cena dá domínio e gasta horas', () => {
+  const sb = boot();
+  const r = run(sb, `(() => { H.start('treino'); ${PICK} state.injuries = []; const x0 = UVP_POWER_ENGINE.getPowerSheet().systems[0].xp; const p = pick('train_power'); return { p, gain: UVP_POWER_ENGINE.getPowerSheet().systems[0].xp - x0 }; })()`);
+  assert.ok(r.p, 'a cena ofereceu treino');
+  assert.ok(r.gain > 0);
+  assert.equal(r.p.minutes, 240);
+  assert.ok(!/\d/.test(r.p.prose), 'prosa sem número: ' + r.p.prose);
+});
+
+await t('CRF-01 cada material só na sua ilha, e a receita fecha', () => {
+  const sb = boot();
+  const r = run(sb, `(() => {
+    H.start('forja'); ${PICK} const C = UVP_CRAFT_ENGINE; const out = { got: [], wrong: null, soon: null };
+    out.wrong = C.collectMaterial('ITEM-007').code;
+    for (const [id, m] of Object.entries(CRAFT_MATERIALS.items)) {
+      H.place(UVP_SLICES.findIsland(m.locId).code); advanceScene('Olhar o porto', '');
+      const p = pick('collect_material', 2); out.got.push(p ? C.getState().inventory[id] : JSON.stringify(state.currentScene.options.map(o => o.label)));
+      out.soon = C.collectMaterial(id).code;
+    }
+    out.recipe = C.craftMulticulturalGauntletRecipe().ok; out.left = Object.keys(CRAFT_MATERIALS.items).map(k => C.getState().inventory[k] || 0);
+    return out;
+  })()`);
+  assert.deepEqual(r, { got: [1, 1, 1], wrong: 'NOT_HERE', soon: 'TOO_SOON', recipe: true, left: [0, 0, 0] });
+});
+
+await t('PROC-01 achado sai do catálogo e vai para o baú; o balcão clandestino vende peça de verdade', () => {
+  const sb = boot();
+  const r = run(sb, `(() => {
+    H.start('achado'); const P = UVP_PROCEDURAL_ENGINE; const chest = () => Object.values(UVP_EQUIPMENT_ENGINE.getState ? UVP_EQUIPMENT_ENGINE.getState().items : state.enginesV6.gear.items);
+    const n0 = chest().length; const g = P.generateProceduralItem({ salt: 'a', toChest: true });
+    const n1 = chest().length;
+    state.blackMarketLots = []; for (let d = 3; d <= 30; d += 3) P.restockBlackMarket(d);
+    const lots = state.blackMarketLots.map(l => ({ real: Boolean(findCatalogItem(l.itemId)), rank: rankIndex(l.tier), price: l.price }));
+    const lawless = ALL_ISLANDS.find(i => i.islandType === 'sem_lei' && i.sea === 'East Blue'); const shut = isAtBlackMarket(); H.place(lawless.code); const open = isAtBlackMarket();
+    return { ok: g.ok, real: Boolean(findCatalogItem(g.item.itemId)), added: n1 - n0, lots, shut, open, lo: rankIndex('C'), hi: rankIndex('A') };
+  })()`);
+  assert.deepEqual([r.ok, r.real, r.added, r.shut, r.open, r.lots.length], [true, true, 1, false, true, 5]);
+  assert.ok(r.lots.every(l => l.real && l.rank >= r.lo && l.rank <= r.hi && l.price > 0));
+});
+
+await t('PROC-02 explorar gera gancho da ilha, às vezes uma peça, e nunca duas em uma semana', () => {
+  const sb = boot();
+  const r = run(sb, `(() => {
+    H.start('explorar'); ${PICK} const p = pick('scout_place'); const hooks = state.proceduralWorld.islandHooks.length; state.proceduralWorld.lastFind = {};
+    let finds = 0; for (let i = 0; i < 30; i++) if (UVP_PROCEDURAL_ENGINE.scoutIsland({ salt: 'z' + i }).item) finds += 1;
+    renderLocalV2(); return { p: Boolean(p), prose: p && p.prose, hooks, finds, here: state.proceduralWorld.islandHooks[0].islandCode === state.islandCode };
+  })()`);
+  assert.ok(r.p && r.hooks >= 1 && r.here);
+  assert.equal(r.finds, 1);
+  assert.ok(!/\d|PROC|\(/.test(r.prose), r.prose);
+});
+
+await t('SEC-01 pista de cena entra na corrente de causas', () => {
+  const sb = boot();
+  const r = run(sb, `(() => {
+    H.start('pista'); const id = Object.keys(state.enginesV6.mysteries)[0];
+    advanceScene('Investigar', '', { engineAction: { type: 'clue', mysteryId: id, title: 'x' } });
+    const ev = UVP_EVENT_BUS.getHistory().some(e => e.type === 'SECRET_CLUE_FOUND');
+    return { ev, clues: state.enginesV6.mysteries[id].discoveredClues.length, note: (state.currentScene.mechanicalNotes || []).some(n => /pista/.test(n)) };
+  })()`);
+  assert.equal(r.ev, true);
+  assert.ok(r.clues >= 1);
+  assert.equal(r.note, true);
+});
+
+await t('ISL-01 a ilha que cai no arco 5 fica destruída depois da fuga, e o bando segue viagem', () => {
+  const sb = bootGameInIsolatedVm(html).sandbox;
+  vm.runInContext(ARCS_DRIVER, sb);
+  const r = run(sb, `(() => {
+    H.start('queda'); const orig = H.toCrisis; const W = UVP_WORLD_SYNC;
+    for (let i = 0; i < 1; i++) H.toCrisis({ stage: 'GL-385' });
+    const a = H.A(); a.typeId = 'ilha-que-cai'; const code = a.stage.code; const before = W.isLocationDestroyed(code);
+    UVP_ARCS.climax('tirar-civis'); if (H.beats().third) UVP_ARCS.chooseThird(H.beats().third[0].id);
+    const news0 = UVP_LIVING_WORLD.pressView ? state.morgansNews.length : 0;
+    const e = UVP_ARCS.escape(H.beats().escape[0].code); const to = state.enginesV6.voyage.active && state.enginesV6.voyage.active.toCode;
+    const gone = W.isLocationDestroyed(code); const back = UVP_VOYAGE_ENGINE.startVoyage(null, code, false).ok; const still = knownStill(code);
+    H.days(12);
+    return { before, ok: e.ok, msg: e.msg, gone, back, arrived: state.islandCode === to && !state.enginesV6.voyage.active, still, phase: H.A().arcs.arc5.status };
+    function knownStill(c) { return (state.npcs || []).filter(n => n.islandCode === c && !state.txInfra.deadActors[n.id]).length; }
+  })()`);
+  assert.deepEqual(r, { before: false, ok: true, gone: true, back: false, arrived: true, still: 0, phase: 'concluido' });
+});
+
+await t('ISL-02 catástrofe que não derruba a ilha deixa a ilha de pé', () => {
+  const sb = bootGameInIsolatedVm(html).sandbox;
+  vm.runInContext(ARCS_DRIVER, sb);
+  const r = run(sb, `(() => { H.start('queda'); H.toCrisis({ stage: 'GL-385' }); H.A().typeId = 'selo-rompido'; UVP_ARCS.climax('tirar-civis'); if (H.beats().third) UVP_ARCS.chooseThird(H.beats().third[0].id); const ok = UVP_ARCS.escape(H.beats().escape[0].code).ok; return [ok, UVP_WORLD_SYNC.isLocationDestroyed('GL-385')]; })()`);
+  assert.deepEqual(r, [true, false]);
+});
+
+await t('WTH-01 a tela mostra os dias que o navegador enxerga', () => {
+  const sb = boot();
+  const r = run(sb, `(() => {
+    H.start('tempo'); const count = () => { const m = /id="sv-forecast"[^]*?<\\/div>/.exec(document.getElementById('tab-mecanicas').innerHTML); return m ? { n: (m[0].match(/Dia /g) || []).length, guess: /palpite/.test(m[0]) } : null; };
+    renderMecanicas(); const a = count();
+    state.crew = [{ id: 'n', name: 'Ilo', role: 'Navegador', classId: 'navegador', subclass: 'Cartógrafo', alive: true, loyalty: 70, age: 30 }];
+    renderMecanicas(); return { a, b: count() };
+  })()`);
+  assert.deepEqual(r, { a: { n: 1, guess: true }, b: { n: 3, guess: false } });
 });
 
 console.log(`[test-pacote-g] ${passed}/${total}`);

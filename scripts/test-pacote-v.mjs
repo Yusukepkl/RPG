@@ -255,18 +255,17 @@ t('V1-09', 'Ciclone: vira desastre natural no dia em que chega (registro, manche
   assert.equal(r.closed.code, 'PORT_CLOSED');
 });
 
-t('V1-10', 'Previsão: sem Navegador só o dia de hoje ("incerto" adiante); com Navegador, as frentes de verdade', () => {
+t('V1-10', 'Previsão: sem Navegador só o dia de hoje; com Navegador, as frentes de verdade', () => {
   const sb = boot();
   campaign(sb);
-  const a = run(sb, `({ here: UVP_LIVING_WORLD.forecastHere(), f3: forecastWeather3Days() })`);
+  const a = run(sb, `({ here: UVP_LIVING_WORLD.forecastHere() })`);
   assert.equal(a.here.navigator, false);
   assert.equal(a.here.days.length, 1);
-  assert.ok(a.f3.every(x => x.forecast === 'Incerto'));
   run(sb, `state.crew.push({ id: 'CREW-NAV', name: 'Ilo Rumo', role: 'Navegador', crewClass: 'Navegador/Cartógrafo', classId: 'navegador', subclass: 'Cartógrafo', alive: true, loyalty: 70, age: 30 }); true`);
-  const b = run(sb, `(() => { const w = weatherViewFor(state); return { here: UVP_LIVING_WORLD.forecastHere(), f3: forecastWeather3Days(), real: [1, 2, 3].map(i => WEATHER_KINDS[weatherFrontAt(w.region, state.worldDay + i, state.meta.campaignSeed).kind].label) }; })()`);
+  const b = run(sb, `(() => { const w = weatherViewFor(state); return { here: UVP_LIVING_WORLD.forecastHere(), real: [0, 1, 2].map(i => WEATHER_KINDS[weatherFrontAt(w.region, state.worldDay + i, state.meta.campaignSeed).kind].label) }; })()`);
   assert.equal(b.here.navigator, true);
   assert.equal(b.here.days.length, 3);
-  assert.deepEqual(b.f3.map(x => x.forecast), b.real);
+  assert.deepEqual(b.here.days.map(x => x.label), b.real);
 });
 
 t('V1-11', 'O pulso do mundo (04) e os motores sistêmicos (05) não escrevem clima; só o registro de desastre muda no dia do ciclone', () => {

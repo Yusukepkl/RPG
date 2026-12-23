@@ -206,8 +206,11 @@ check('P2 UVP_CRAFT_ENGINE enforces wear, multicultural recipe & ITEM-001 1/1 lo
   assert.equal(skip.blockedByLock, true);
   const miss = sandbox.window.UVP_CRAFT_ENGINE.craftMulticulturalGauntletRecipe();
   assert.equal(miss.ok, false);
+  vm.runInContext("state.islandCode = UVP_SLICES.findIsland('LOC-004').code", sandbox); // cada material só existe na ilha dele
   sandbox.window.UVP_CRAFT_ENGINE.collectMaterial('ITEM-007');
+  vm.runInContext("state.islandCode = UVP_SLICES.findIsland('LOC-009').code", sandbox); // cada material só existe na ilha dele
   sandbox.window.UVP_CRAFT_ENGINE.collectMaterial('ITEM-008');
+  vm.runInContext("state.islandCode = UVP_SLICES.findIsland('LOC-003').code", sandbox); // cada material só existe na ilha dele
   sandbox.window.UVP_CRAFT_ENGINE.collectMaterial('RESINA-LOC-003');
   const okCraft = sandbox.window.UVP_CRAFT_ENGINE.craftMulticulturalGauntletRecipe();
   assert.equal(okCraft.ok, true);
@@ -215,6 +218,7 @@ check('P2 UVP_CRAFT_ENGINE enforces wear, multicultural recipe & ITEM-001 1/1 lo
   assert.equal(sandbox.window.UVP_CRAFT_ENGINE.evolveGauntlet1of1(2).ok, true);
   assert.equal(sandbox.window.UVP_CRAFT_ENGINE.evolveGauntlet1of1(3).ok, true);
   assert.equal(sandbox.window.UVP_CRAFT_ENGINE.evolveGauntlet1of1(4).ok, true);
+  vm.runInContext("state.islandCode = UVP_SLICES.findIsland('LOC-001').code", sandbox);
 });
 
 // 8. P2 UVP_VOYAGE_ENGINE

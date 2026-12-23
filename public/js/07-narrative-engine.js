@@ -781,6 +781,23 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     return out;
   }
 
+  /** Opções de ofício: treinar o poder, tirar material raro da ilha e explorar o interior. */
+  function buildCraftOptions(ctxNow, ctx) {
+    const { cap, loc, sceneNumber } = ctx;
+    const out = [];
+    const add = (key, label, rumo, prioridade, risco, preco, outcome, engineAction) => out.push({ id: `opt-${sceneNumber}-oficio-${key}`, label, rumo, prioridade, risco, preco, outcome, engineAction });
+    const mat = window.UVP_CRAFT_ENGINE.materialHere();
+    if (mat) add('material', mat.label, 'Oficina', mat.name, mat.risco, 'Meio dia de trabalho pesado', `${cap} arregaça as mangas e segue quem conhece o caminho.`, { type: 'collect_material', matId: mat.id });
+    const sheet = window.UVP_POWER_ENGINE.getPowerSheet();
+    if (sheet && sheet.systems.length && !ctxNow.needsRespiro && sceneNumber % 2 === 0) {
+      const sys = sheet.systems[(sceneNumber / 2) % sheet.systems.length];
+      const what = sys.id === 'akuma_no_mi' ? 'o poder da fruta, longe da água' : sys.label + ', longe dos olhos do cais';
+      add('treino', 'Treinar ' + what, 'Treino', 'Domínio do próprio poder', 'Chegar cansado na próxima briga', 'Uma tarde inteira e os braços do dia seguinte', `${cap} acha um canto vazio atrás de ${loc} e começa do começo.`, { type: 'train_power', systemId: sys.id });
+    }
+    if (sceneNumber % 3 === 1) add('explorar', `Deixar o cais e explorar o interior de ${loc}`, 'Exploração', 'O que a ilha não mostra a quem só vê o porto', 'Trilha que ninguém varre', 'Horas de caminhada', `${cap} deixa o cheiro de peixe para trás e sobe pela trilha.`, { type: 'scout_place' });
+    return out;
+  }
+
   function generateScene({ sceneNumber, worldDay, label, outcome, state, cap, sideCrew, snap }) {
     const liveCtx = buildLiveNarrativeContext(state);
     const loc = liveCtx ? liveCtx.locationName : sanitizeLiteraryText(state.meta.location || 'Enseada da Bruma Serena');
@@ -1144,6 +1161,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       }
     }
 
+    if (people) options.push(...buildCraftOptions({ needsRespiro }, { cap, loc, sceneNumber }));
     if (people) options.push(...buildPeopleOptions({ rare, hatHere, hatAhead, friend: people.mentorCandidateHere() }, { cap, loc, sceneNumber }));
 
     // As escolhas do arco vêm na frente: são os marcos que a história ainda deve.
@@ -1341,7 +1359,26 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
 const WORLD_SCENE_ACTIONS = {
   rare_meet: () => window.UVP_NPC_ENGINE.actOnRare(),
   straw_hat: (ea) => window.UVP_NPC_ENGINE.actWithStrawHat(ea.choice),
-  mentor_civil: (ea) => window.UVP_NPC_ENGINE.mentorCivil(ea.npcId)
+  mentor_civil: (ea) => window.UVP_NPC_ENGINE.mentorCivil(ea.npcId),
+  train_power: (ea) => {
+    const r = window.UVP_POWER_ENGINE.trainSystem(ea.systemId, 'Treino em cena');
+    if (!r.ok) return r;
+    const sys = window.UVP_POWER_ENGINE.getPowerSheet().systems.find(s => s.id === r.systemId);
+    return { ok: true, prose: 'No fim da tarde o corpo treme inteiro, mas o último golpe sai do jeito certo.', note: `Treino de ${sys.label}: estágio ${sys.stageLabel}, domínio ${sys.xp}${sys.nextStageXp ? ' de ' + sys.nextStageXp : ''}.` };
+  },
+  collect_material: (ea) => {
+    const r = window.UVP_CRAFT_ENGINE.collectMaterial(ea.matId);
+    return r.ok ? { ok: true, prose: CRAFT_MATERIALS.items[r.matId].after, note: `${r.name}: ${r.qty} no porão.` } : r;
+  },
+  scout_place: (ea, scene) => {
+    const r = window.UVP_PROCEDURAL_ENGINE.scoutIsland({ salt: String(scene) });
+    if (!r.ok) return { ok: false, msg: r.reason || r.msg };
+    return {
+      ok: true,
+      prose: r.hook.text + (r.item ? ` No caminho de volta, debaixo de uma lona podre, aparece coisa boa: ${r.item.name.replace(/\s*\([^)]*\)/g, '').toLowerCase()}.` : ''),
+      note: r.item ? `No baú: ${r.item.name}, rank ${r.item.tier}.` : 'Nada para o baú desta vez; a história do lugar ficou no Local.'
+    };
+  }
 };
 
 /** Ação tipada de cena de cada passo dos arcos 2 a 5. Todas devolvem {ok, prose, note, msg}. */
@@ -1429,12 +1466,13 @@ function advanceScene(label, outcome, meta = {}) {
         } else if (cRes && cRes.blockedByRule) {
           mechNotes.push(`Ação contida pela regra: ${cRes.msg || cRes.blockedByRule}.`);
         }
-      } else if (ea.type === 'clue' && ea.mysteryId && window.UVP_MYSTERY_ENGINE && typeof window.UVP_MYSTERY_ENGINE.collectClue === 'function') {
-        const mRes = window.UVP_MYSTERY_ENGINE.collectClue(
-          ea.mysteryId,
-          `Pista levantada na Cena ${nextScene} em ${state.meta.location || 'porto'}`,
-          'Cena ' + nextScene
-        );
+      } else if (ea.type === 'clue' && ea.mysteryId && window.UVP_CAUSALITY_ENGINE) {
+        // Pela corrente de causas: a pista fica ligada ao que veio antes e ao ritmo do diretor.
+        const mRes = window.UVP_CAUSALITY_ENGINE.executeSecretDiscovery({
+          mysId: ea.mysteryId,
+          clueText: `Pista levantada na Cena ${nextScene} em ${state.meta.location || 'porto'}`,
+          source: 'Cena ' + nextScene
+        });
         if (mRes && mRes.ok) {
           mechNotes.push(`Mistério: ${ea.title || ea.mysteryId} — ${mRes.cluesCount || 1} pista(s) registrada(s).`);
         }
@@ -1516,7 +1554,7 @@ function advanceScene(label, outcome, meta = {}) {
           mechNotes.push(String(wRes.msg));
         }
       } else if (WORLD_SCENE_ACTIONS[ea.type] || (ARCS_SCENE_ACTIONS[ea.type] && window.UVP_ARCS)) {
-        const gRes = WORLD_SCENE_ACTIONS[ea.type] ? WORLD_SCENE_ACTIONS[ea.type](ea) : ARCS_SCENE_ACTIONS[ea.type](window.UVP_ARCS, ea);
+        const gRes = WORLD_SCENE_ACTIONS[ea.type] ? WORLD_SCENE_ACTIONS[ea.type](ea, nextScene) : ARCS_SCENE_ACTIONS[ea.type](window.UVP_ARCS, ea);
         if (gRes && gRes.ok) {
           if (gRes.prose) resolvedOutcome += ' ' + gRes.prose;
           if (gRes.note) mechNotes.push(String(gRes.note));
