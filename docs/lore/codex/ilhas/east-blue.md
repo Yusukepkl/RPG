@@ -3262,3 +3262,129 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Kuro manda pela mansã
 **Marca visível:** A balança antiga com o braço remendado em cobre continua pendurada acima da porta da casa de câmbio.
 **Discordância:** Os mercadores dizem que a balança torta é aviso contra trapaça; os piratas juram que ela ainda pende para quem paga mais.
 **Ditado local:** "Na Balança Torta, só o peso da moeda fala direito."
+
+## RUN-ILH-arquipelago-das-ilhas-da-serpente — Arquipélago das Ilhas da Serpente
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: C-B · coleção: RUNETERRA_ILHAS`
+**Autoridade:** Frota de capitães independentes e sacerdotes Buhru
+**Economia:** Caça a monstros marinhos, sal, reparos e apostas
+**Conflito atual:** Disputa por ancoradouro após a queda do antigo senhor do porto.
+**História:** Arquipélago das Ilhas da Serpente traz para o mar de East Blue os costumes de Águas de Sentina, ligando comércio costeiro, crenças antigas e rotas rivais.
+**Aparência:** Conjunto de ilhas recortadas por canais escuros, balizas de osso de baleia e névoa morna o ano inteiro.
+**Fonte:** universe/bilgewater
+
+## RUN-ILH-porto-de-aguas-de-sentina — Porto de Águas de Sentina
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: D-B · coleção: RUNETERRA_ILHAS`
+**Autoridade:** Conselho instável de capitães e guilda de cobradores
+**Economia:** Contrabando, estaleiros rápidos, taverna e recompensa
+**Conflito atual:** Tiros de aviso entre bandos que cobram pedágio diferente em cada cais.
+**História:** Porto de Águas de Sentina traz para o mar de East Blue os costumes de Águas de Sentina, ligando comércio costeiro, crenças antigas e rotas rivais.
+**Aparência:** Baía curvada onde cascos velhos viram barracos empilhados uns sobre os outros até o alto do penhasco.
+**Fonte:** universe/bilgewater
+
+## RUN-ILH-baia-da-matanca — Baía da Matança
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: C · coleção: RUNETERRA_ILHAS`
+**Autoridade:** Matadores de monstros marinhos
+**Economia:** Corte de carne gigante, óleo, dente e couro salgado
+**Conflito atual:** Dívidas antigas entre equipes que caçam o mesmo peixe-jaula.
+**História:** Baía da Matança traz para o mar de East Blue os costumes de Águas de Sentina, ligando comércio costeiro, crenças antigas e rotas rivais.
+**Aparência:** Água tingida de ferrugem, guindastes de ferro pingando graxa e varais enormes de arpão secando ao sol.
+**Fonte:** universe/bilgewater
+
+## RUN-ILH-docas-do-matadouro — Docas do Matadouro
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: D-C · coleção: RUNETERRA_ILHAS`
+**Autoridade:** Capatazes das mesas de corte
+**Economia:** Desmanche naval, carne salgada e cordas grossas
+**Conflito atual:** Gente cansada de pagar caro pelo sal enquanto os chefes disputam a praça.
+**História:** Docas do Matadouro traz para o mar de East Blue os costumes de Águas de Sentina, ligando comércio costeiro, crenças antigas e rotas rivais.
+**Aparência:** Passarelas escorregadias entre galpões de madeira preta com cheiro forte de maré e fumaça de forno.
+**Fonte:** universe/bilgewater
+
+## RUN-ILH-ilha-da-chama-azul-buhru — Ilha da Chama Azul (Buhru)
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: C-B · coleção: RUNETERRA_ILHAS`
+**Autoridade:** Sacerdotes de Nagakabouros
+**Economia:** Oferendas, ervas marinhas e bênçãos de travessia
+**Conflito atual:** Forasteiros que riem da fé local ou recusam a prova de coragem no templo.
+**História:** Ilha da Chama Azul (Buhru) traz para o mar de East Blue os costumes de Águas de Sentina, ligando comércio costeiro, crenças antigas e rotas rivais.
+**Aparência:** Templo de pedra verde-escura cercado por espirais talhadas e fogueiras que ardem sem medo do vento úmido.
+**Fonte:** universe/bilgewater
+
+## RUN-ILH-baia-do-sussurro — Baía do Sussurro
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: E-D · coleção: RUNETERRA_ILHAS`
+**Autoridade:** Pescadores e guardiões de pequenas tavernas
+**Economia:** Peixe seco, lanternas de óleo e boatos de rota
+**Conflito atual:** Barcos fantasmas avistados sempre na maré baixa da lua nova.
+**História:** Baía do Sussurro traz para o mar de East Blue os costumes de Águas de Sentina, ligando comércio costeiro, crenças antigas e rotas rivais.
+**Aparência:** Enseada rasa e tranquila onde barcos pequenos dormem encostados em trapiches baixos de cedro cinzento.
+**Fonte:** lor/bilgewater
+
+## RUN-ILH-taverna-do-peixe-podre — Taverna do Peixe Podre
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: D · coleção: RUNETERRA_ILHAS`
+**Autoridade:** Dono do cais e capangas de aluguel
+**Economia:** Bebida barata, cartas, mapas raspados e troca de recado
+**Conflito atual:** Rixa constante entre capitães que apostam metade da carga numa rodada.
+**História:** Taverna do Peixe Podre traz para o mar de East Blue os costumes de Águas de Sentina, ligando comércio costeiro, crenças antigas e rotas rivais.
+**Aparência:** Construção torta montada sobre um casco virado, iluminada por lampiões de óleo verde e música rouca.
+**Fonte:** universe/bilgewater
+
+## RUN-ILH-cais-de-bandopolis-portal-oriental — Cais de Bandópolis (Portal Oriental)
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · tier: D · coleção: RUNETERRA_ILHAS`
+**Autoridade:** Batedores yordles e barqueiros discretos
+**Economia:** Bugigangas feéricas, tortas e atalhos na neblina
+**Conflito atual:** Pescadores curiosos que tentam seguir a corrente depois que o arco some.
+**História:** Cais de Bandópolis (Portal Oriental) traz para o mar de East Blue os costumes de Bandópolis, ligando comércio costeiro, crenças antigas e rotas rivais.
+**Aparência:** Três estacas pintadas de azul onde um arco de musgo abre somente quando a névoa encosta na água.
+**Fonte:** adaptação marítima
+
+## RUN-MON-docas-da-matanca — Docas da Matança
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: D-C · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+**Autoridade:** Guardiões e frequentadores de Águas de Sentina.
+**Economia:** Abrigo de viagem, rito local, oferta ou encontro entre navegadores.
+**Conflito atual:** Disputa silenciosa pelo controle de acesso e pela memória guardada em Docas da Matança.
+**História:** Marco conhecido nos portos de Águas de Sentina (Marco regional), citado em cartas e relatos de cais em East Blue. Serve como ponto de descanso, prova ou emboscada fora das docas principais.
+**Aparência:** Construção ou formação típica de Águas de Sentina, marcada pelo clima de East Blue e pelo desgaste de peregrinos e ventos.
+**Fonte:** lor/set3/03BW001
+
+## RUN-MON-baia-do-estripador — Baía do Estripador
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: D-C · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+**Autoridade:** Guardiões e frequentadores de Águas de Sentina.
+**Economia:** Abrigo de viagem, rito local, oferta ou encontro entre navegadores.
+**Conflito atual:** Disputa silenciosa pelo controle de acesso e pela memória guardada em Baía do Estripador.
+**História:** Marco conhecido nos portos de Águas de Sentina (Marco regional), citado em cartas e relatos de cais em East Blue. Serve como ponto de descanso, prova ou emboscada fora das docas principais.
+**Aparência:** Construção ou formação típica de Águas de Sentina, marcada pelo clima de East Blue e pelo desgaste de peregrinos e ventos.
+**Fonte:** lor/set4/04BW009
+
+## RUN-MON-angra-do-ladrao — Angra do Ladrão
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: D-C · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+**Autoridade:** Guardiões e frequentadores de Águas de Sentina.
+**Economia:** Abrigo de viagem, rito local, oferta ou encontro entre navegadores.
+**Conflito atual:** Disputa silenciosa pelo controle de acesso e pela memória guardada em Angra do Ladrão.
+**História:** Marco conhecido nos portos de Águas de Sentina (Marco regional), citado em cartas e relatos de cais em East Blue. Serve como ponto de descanso, prova ou emboscada fora das docas principais.
+**Aparência:** Construção ou formação típica de Águas de Sentina, marcada pelo clima de East Blue e pelo desgaste de peregrinos e ventos.
+**Fonte:** lor/set4/04BW013
+
+## RUN-MON-o-covil-do-vigarista — O Covil do Vigarista
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: D-C · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+**Autoridade:** Guardiões e frequentadores de Águas de Sentina.
+**Economia:** Abrigo de viagem, rito local, oferta ou encontro entre navegadores.
+**Conflito atual:** Disputa silenciosa pelo controle de acesso e pela memória guardada em O Covil do Vigarista.
+**História:** Marco conhecido nos portos de Águas de Sentina (Marco regional), citado em cartas e relatos de cais em East Blue. Serve como ponto de descanso, prova ou emboscada fora das docas principais.
+**Aparência:** Construção ou formação típica de Águas de Sentina, marcada pelo clima de East Blue e pelo desgaste de peregrinos e ventos.
+**Fonte:** lor/set7b/07BW035
+
+## RUN-MON-pinaculo-coralino-marai — Pináculo Coralino Marai
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: D-C · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+**Autoridade:** Guardiões e frequentadores de Águas de Sentina.
+**Economia:** Abrigo de viagem, rito local, oferta ou encontro entre navegadores.
+**Conflito atual:** Disputa silenciosa pelo controle de acesso e pela memória guardada em Pináculo Coralino Marai.
+**História:** Marco conhecido nos portos de Águas de Sentina (Marco regional), citado em cartas e relatos de cais em East Blue. Serve como ponto de descanso, prova ou emboscada fora das docas principais.
+**Aparência:** Construção ou formação típica de Águas de Sentina, marcada pelo clima de East Blue e pelo desgaste de peregrinos e ventos.
+**Fonte:** lor/set8/08BW036
+
+## RUN-MON-a-campea-da-arena — A Campeã da Arena
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: D-C · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+**Autoridade:** Guardiões e frequentadores de Águas de Sentina.
+**Economia:** Abrigo de viagem, rito local, oferta ou encontro entre navegadores.
+**Conflito atual:** Disputa silenciosa pelo controle de acesso e pela memória guardada em A Campeã da Arena.
+**História:** Marco conhecido nos portos de Águas de Sentina (HISTÓRIA), citado em cartas e relatos de cais em East Blue. Serve como ponto de descanso, prova ou emboscada fora das docas principais.
+**Aparência:** Construção ou formação típica de Águas de Sentina, marcada pelo clima de East Blue e pelo desgaste de peregrinos e ventos.
+**Fonte:** lor/set9/09BW022

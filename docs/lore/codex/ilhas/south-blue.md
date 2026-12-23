@@ -3218,3 +3218,75 @@ Códex: `sn-07`
 **Marca visível:** As comportas de ferro grosso nos três diques ainda têm marcas de tiros de teste de canhão nas bordas.
 **Discordância:** A Irmandade diz que a dureza mantém os diques vivos; capitães de passagem juram que o basalto é mais macio que o coração dos mestres.
 **Ditado local:** "Entrou no basalto, paga em moeda ou deixa o leme."
+
+## RUN-ILH-ixaocan-cidadela-de-ixtal — Ixaocan (Cidadela de Ixtal)
+`mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Ixtal · tier: C-B · coleção: RUNETERRA_ILHAS`
+**Autoridade:** Conselho dos Yun Tal
+**Economia:** Pedra talhada, ervas elementais e arte de vidro verde
+**Conflito atual:** Jovens desconfiados das histórias oficiais sobre o mundo lá fora.
+**História:** Ixaocan (Cidadela de Ixtal) traz para o mar de South Blue os costumes de Ixtal, ligando comércio costeiro, crenças antigas e rotas rivais.
+**Aparência:** Pirâmides de pedra verde encobertas por árvores enormes e aquedutos de água clara.
+**Fonte:** universe/ixtal
+
+## RUN-ILH-selvas-elementais-de-ixtal — Selvas Elementais de Ixtal
+`mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Ixtal · tier: C-B · coleção: RUNETERRA_ILHAS`
+**Autoridade:** Batedores de fronteira e aldeias isoladas
+**Economia:** Fruta rara, resina brilhante e madeira de ferro
+**Conflito atual:** Feras que mudam de forma perto de nascentes quentes.
+**História:** Selvas Elementais de Ixtal traz para o mar de South Blue os costumes de Ixtal, ligando comércio costeiro, crenças antigas e rotas rivais.
+**Aparência:** Floresta fechada de folhas largas onde o chão vibra levemente sob correntes elementais.
+**Fonte:** universe/ixtal
+
+## RUN-ILH-muralha-de-jade — Muralha de Jade
+`mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Ixtal · tier: B · coleção: RUNETERRA_ILHAS`
+**Autoridade:** Guardiões de selva dos Yun Tal
+**Economia:** Vigia de passo e pedágio proibido
+**Conflito atual:** Contrabandistas tentando atravessar a barreira verde de madrugada.
+**História:** Muralha de Jade traz para o mar de South Blue os costumes de Ixtal, ligando comércio costeiro, crenças antigas e rotas rivais.
+**Aparência:** Paredão alto de pedra esverdeada tomado por cipós que esconde a entrada das ilhas interiores.
+**Fonte:** universe/ixtal
+
+## RUN-ILH-aldeia-de-kumungu — Aldeia de Kumungu
+`mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Ixtal · tier: D-C · coleção: RUNETERRA_ILHAS`
+**Autoridade:** Anciões da vila
+**Economia:** Caça, raízes medicinais e cestaria de fibra
+**Conflito atual:** Saqueadores de relíquias vindos de navios desconhecidos.
+**História:** Aldeia de Kumungu traz para o mar de South Blue os costumes de Ixtal, ligando comércio costeiro, crenças antigas e rotas rivais.
+**Aparência:** Casas de palha elevadas entre raízes grossas à beira de um rio calmo cheio de neblina.
+**Fonte:** universe/ixtal
+
+## RUN-ILH-belzhun — Bel'Zhun
+`mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: C-B · coleção: RUNETERRA_ILHAS`
+**Autoridade:** Mercadores locais e guarnição remanescente
+**Economia:** Especiarias, vidro fino, seda e sal grosso
+**Conflito atual:** Disputa entre quem aceita a volta do império antigo e quem prefere independência.
+**História:** Bel'Zhun traz para o mar de South Blue os costumes de Shurima, ligando comércio costeiro, crenças antigas e rotas rivais.
+**Aparência:** Porto claro de telhados chatos e docas de pedra quente voltadas ao vento do sul.
+**Fonte:** universe/shurima
+
+## RUN-ILH-nashramae — Nashramae
+`mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: C · coleção: RUNETERRA_ILHAS`
+**Autoridade:** Conselho mercante de oásis
+**Economia:** Água armazenada, tapetes, tâmaras e barcos de rio
+**Conflito atual:** Bandidos do deserto cobrando taxa alta nas caravanas de água.
+**História:** Nashramae traz para o mar de South Blue os costumes de Shurima, ligando comércio costeiro, crenças antigas e rotas rivais.
+**Aparência:** Cidade de cúpulas ocre e toldos brancos cortada por canais largos de pedra clara.
+**Fonte:** universe/shurima
+
+## RUN-ILH-portos-do-deserto-exterior — Portos do Deserto Exterior
+`mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: D-C · coleção: RUNETERRA_ILHAS`
+**Autoridade:** Pequenos capitães e donos de armazém
+**Economia:** Reparo de casco, água salobra e troca rápida
+**Conflito atual:** Sede no verão longo e chegada de mercenários sem bandeira.
+**História:** Portos do Deserto Exterior traz para o mar de South Blue os costumes de Shurima, ligando comércio costeiro, crenças antigas e rotas rivais.
+**Aparência:** Trapiches simples apoiados em areia dura sob sol seco e velas bege remendadas.
+**Fonte:** universe/shurima
+
+## RUN-ILH-oasis-de-kalduga — Oásis de Kalduga
+`mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: D · coleção: RUNETERRA_ILHAS`
+**Autoridade:** Famílias guardiãs das cisternas
+**Economia:** Ervas secas, pão chato e guia de trilha
+**Conflito atual:** Cisterna baixando rápido depois de duas estações sem chuva.
+**História:** Oásis de Kalduga traz para o mar de South Blue os costumes de Shurima, ligando comércio costeiro, crenças antigas e rotas rivais.
+**Aparência:** Bacia funda cercada por palmeiras finas e muralha baixa de barro cozido.
+**Fonte:** universe/shurima

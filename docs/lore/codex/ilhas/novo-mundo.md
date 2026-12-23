@@ -3679,3 +3679,66 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 **Marca visível:** As paredes vermelhas da cratera ainda guardam marcas redondas de impactos antigos e vento cortante.
 **Discordância:** Os estudiosos discutem se o peso do chão vem do minério sob a ilha ou de algum golpe antigo que abriu a cratera.
 **Ditado local:** "Quem aguenta ficar de pé na Cratera já ganhou metade da luta."
+
+## RUN-ILH-ruinas-de-camavor — Ruínas de Camavor
+`mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · tier: S-SS · coleção: RUNETERRA_ILHAS`
+**Autoridade:** Sem governo vivo
+**Economia:** Sucata real, aço antigo e registros partidos
+**Conflito atual:** Fantasmas de guerra antiga rondando o velho quebra-mar.
+**História:** Ruínas de Camavor traz para o mar de Novo Mundo os costumes de Errantes e Reinos Antigos, ligando comércio costeiro, crenças antigas e rotas rivais.
+**Aparência:** Castelos quebrados e torres inclinadas sobre mar agitado de nuvens baixas.
+**Fonte:** universe/shadow-isles
+
+## RUN-ILH-ilhas-de-kathkan — Ilhas de Kathkan
+`mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · tier: A-S · coleção: RUNETERRA_ILHAS`
+**Autoridade:** Conselhos de porto e cultos locais
+**Economia:** Especiarias raras, tecidos tingidos e navegação longa
+**Conflito atual:** Lendas vivas de demônios de alegria presos em lagos antigos.
+**História:** Ilhas de Kathkan traz para o mar de Novo Mundo os costumes de Errantes e Reinos Antigos, ligando comércio costeiro, crenças antigas e rotas rivais.
+**Aparência:** Arquipélago colorido de palácios baixos e cais perfumados sob sol forte de oceano aberto.
+**Fonte:** universe/nilah
+
+## RUN-ILH-santuarios-das-runas-globais — Santuários das Runas Globais
+`mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · tier: SS · coleção: RUNETERRA_ILHAS`
+**Autoridade:** Guardiões silenciosos e viajantes errantes
+**Economia:** Nenhuma: território proibido por pacto antigo
+**Conflito atual:** Risco de algum ambicioso tentar abrir um selo sem saber o preço.
+**História:** Santuários das Runas Globais traz para o mar de Novo Mundo os costumes de Errantes e Reinos Antigos, ligando comércio costeiro, crenças antigas e rotas rivais.
+**Aparência:** Círculos de obeliscos rachados isolados num rochedo batido por raios claros.
+**Fonte:** universe/ryze
+
+## RUN-ILH-campos-de-batalha-darkin — Campos de Batalha Darkin
+`mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · tier: S-SS · coleção: RUNETERRA_ILHAS`
+**Autoridade:** Nenhuma autoridade
+**Economia:** Lixo metálico antigo e armas perigosas demais
+**Conflito atual:** Eco de lâminas presas no chão chamando quem chega perto demais.
+**História:** Campos de Batalha Darkin traz para o mar de Novo Mundo os costumes de Errantes e Reinos Antigos, ligando comércio costeiro, crenças antigas e rotas rivais.
+**Aparência:** Planície cinzenta cheia de armaduras partidas e crateras lisas de guerra velha.
+**Fonte:** universe/aatrox
+
+## RUN-ILH-borda-de-icathia-mar-de-lavanda — Borda de Icathia (Mar de Lavanda)
+`mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: O Vazio · tier: SS · coleção: RUNETERRA_ILHAS`
+**Autoridade:** Patrulha avançada da Vigília
+**Economia:** Suprimento de quarentena e barcos queimados
+**Conflito atual:** Água tingida de roxo subindo além das boias de aviso.
+**História:** Borda de Icathia (Mar de Lavanda) traz para o mar de Novo Mundo os costumes de O Vazio, ligando comércio costeiro, crenças antigas e rotas rivais.
+**Aparência:** Faixa de mar inquieto onde espuma violeta ferve sem calor contra rochedos rachados.
+**Fonte:** universe/void
+
+## RUN-ILH-cidadela-de-ferro-de-mordekaiser — Cidadela de Ferro de Mordekaiser
+`mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: Noxus · tier: SS-SSS · coleção: RUNETERRA_ILHAS`
+**Autoridade:** Sem lei humana
+**Economia:** Relíquias de aço preto e correntes de contenção
+**Conflito atual:** Sinais de martelo ecoando de dentro das muralhas vazias.
+**História:** Cidadela de Ferro de Mordekaiser traz para o mar de Novo Mundo os costumes de Noxus, ligando comércio costeiro, crenças antigas e rotas rivais.
+**Aparência:** Fortaleza enorme de metal escuro cercada por névoa fria sob relâmpagos parados.
+**Fonte:** universe/mordekaiser
+
+## RUN-ILH-vale-das-arvores-palidas-arena-de-aatrox — Vale das Árvores Pálidas (Arena de Aatrox)
+`mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · tier: SS · coleção: RUNETERRA_ILHAS`
+**Autoridade:** Sem governo
+**Economia:** Nenhuma
+**Conflito atual:** Chão manchado de cinza onde a madeira não brota há gerações.
+**História:** Vale das Árvores Pálidas (Arena de Aatrox) traz para o mar de Novo Mundo os costumes de Errantes e Reinos Antigos, ligando comércio costeiro, crenças antigas e rotas rivais.
+**Aparência:** Garganta rochosa de troncos brancos secos sob céu chumbo e vento cortante.
+**Fonte:** universe/aatrox
