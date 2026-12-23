@@ -1,0 +1,98 @@
+[
+  {
+    "id": "rei-dos-mares-listrado",
+    "nome": "Rei dos Mares Listrado",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/corsarios.md",
+    "aparencia": "Serpente marinha gigantesca com listras escuras e barriga clara ao lado de uma pequena chalupa de madeira para mostrar escala. Corpo inteiro bem enquadrado em seu ambiente natural típico com iluminação limpa e duas camadas de sombra, contorno de tinta marrom-escura expressivo, cores quentes contra azul profundo, sem texto e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "baleia-ilha-dos-cabos",
+    "nome": "Baleia-Ilha dos Cabos",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/corsarios.md",
+    "aparencia": "Baleia colosso de pele azul-acinzentada cheia de cicatrizes antigas diante de um bote a remo pequeno para dar escala. Corpo inteiro bem enquadrado em seu ambiente natural típico com iluminação limpa e duas camadas de sombra, contorno de tinta marrom-escura expressivo, cores quentes contra azul profundo, sem texto e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "caranguejo-movente-das-dunas",
+    "nome": "Caranguejo-Movente das Dunas",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/corsarios.md",
+    "aparencia": "Caranguejo gigante alaranjado de casca achatada na areia seca com uma pequena tenda e um homem sentado ao lado para escala. Corpo inteiro bem enquadrado em seu ambiente natural típico com iluminação limpa e duas camadas de sombra, contorno de tinta marrom-escura expressivo, cores quentes contra azul profundo, sem texto e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "pato-corredor-de-bico-chato",
+    "nome": "Pato-Corredor de Bico Chato",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/corsarios.md",
+    "aparencia": "Pato grande e ágil amarelo-pálido com faixa de pano azul no pescoço e pequena mochila diante de um barril baixo para escala. Corpo inteiro bem enquadrado em seu ambiente natural típico com iluminação limpa e duas camadas de sombra, contorno de tinta marrom-escura expressivo, cores quentes contra azul profundo, sem texto e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "lagarto-de-borda-cega",
+    "nome": "Lagarto de Borda Cega",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/corsarios.md",
+    "aparencia": "Lagarto comprido de escamas cor de areia e pescoço eriçado perto de uma caixa de madeira pequena para mostrar tamanho. Corpo inteiro bem enquadrado em seu ambiente natural típico com iluminação limpa e duas camadas de sombra, contorno de tinta marrom-escura expressivo, cores quentes contra azul profundo, sem texto e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "serpente-celeste-das-ruinas",
+    "nome": "Serpente Celeste das Ruínas",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/corsarios.md",
+    "aparencia": "Serpente colossal azul-clara de olhos redondos brilhantes enrolada num tronco grosso ao lado de uma lança pequena para escala. Corpo inteiro bem enquadrado em seu ambiente natural típico com iluminação limpa e duas camadas de sombra, contorno de tinta marrom-escura expressivo, cores quentes contra azul profundo, sem texto e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "javali-montes-das-cachoeiras",
+    "nome": "Javali Montês das Cachoeiras",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/corsarios.md",
+    "aparencia": "Javali branco gigantesco de presas curvadas e crina espessa ao lado de uma cabana de madeira pequena para mostrar tamanho. Corpo inteiro bem enquadrado em seu ambiente natural típico com iluminação limpa e duas camadas de sombra, contorno de tinta marrom-escura expressivo, cores quentes contra azul profundo, sem texto e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "touro-barco-dos-canais",
+    "nome": "Touro-Barco dos Canais",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/corsarios.md",
+    "aparencia": "Animal aquático simpático com rosto arredondado azulado, crina fina e arreios simples de couro junto a uma escada pequena para escala. Corpo inteiro bem enquadrado em seu ambiente natural típico com iluminação limpa e duas camadas de sombra, contorno de tinta marrom-escura expressivo, cores quentes contra azul profundo, sem texto e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "peixe-lutador-de-chifres",
+    "nome": "Peixe-Lutador de Chifres",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/corsarios.md",
+    "aparencia": "Peixe volumoso escuro de barbatanas serrilhadas e dois chifres curvados ao lado de um remo partido para mostrar porte. Corpo inteiro bem enquadrado em seu ambiente natural típico com iluminação limpa e duas camadas de sombra, contorno de tinta marrom-escura expressivo, cores quentes contra azul profundo, sem texto e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "lobo-branco-das-encostas",
+    "nome": "Lobo Branco das Encostas",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/corsarios.md",
+    "aparencia": "Lobo grande de pelagem branca grossa e orelhas atentas na neve ao lado de uma lanterna de mão pequena para escala. Corpo inteiro bem enquadrado em seu ambiente natural típico com iluminação limpa e duas camadas de sombra, contorno de tinta marrom-escura expressivo, cores quentes contra azul profundo, sem texto e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "tubarao-martelo-da-fossa",
+    "nome": "Tubarão-Martelo da Fossa",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/corsarios.md",
+    "aparencia": "Tubarão robusto de cabeça em martelo cinza-escura nadando junto a uma âncora pequena para mostrar escala. Corpo inteiro bem enquadrado em seu ambiente natural típico com iluminação limpa e duas camadas de sombra, contorno de tinta marrom-escura expressivo, cores quentes contra azul profundo, sem texto e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "passaro-bussola-do-sul",
+    "nome": "Pássaro-Bússola do Sul",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/corsarios.md",
+    "aparencia": "Ave pequena de peito laranja, bico comprido fino e olhar atento empoleirada junto a uma maçã pequena para escala. Corpo inteiro bem enquadrado em seu ambiente natural típico com iluminação limpa e duas camadas de sombra, contorno de tinta marrom-escura expressivo, cores quentes contra azul profundo, sem texto e sem marca-d'água.",
+    "arquivo": null
+  }
+]

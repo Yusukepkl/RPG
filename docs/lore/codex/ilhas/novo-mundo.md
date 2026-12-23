@@ -3447,6 +3447,10 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 **Marca visível:** Pedras azuladas e quentes ao toque ainda cercam o pequeno hospital no fundo do vale.
 **Discordância:** Os viajantes acreditam que o calor do solo cura sozinho; os moradores lembram que sem mão firme de médico ninguém levanta.
 **Ditado local:** "No Vale das Cinzas, entra quem sangra e sai quem respeita."
+**Subcultura:** Arquipélagos de Ferro do Novo Mundo
+**Clima:** Cinzas mornas sobre fontes termais, dias abafados e nevoeiro cheirando a enxofre leve
+**Vizinhos e rotas:** Três marés pesadas até as ilhas de fronteira de Wano e pontos de encontro de frotas livres
+**Rivalidades:** Remanescentes de antigos bandos disputam remédios raros contra traficantes de armas
 
 ## atlas-castelo-das-sombras-partidas — Castelo das Sombras Partidas
 `mar: Novo Mundo · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3476,6 +3480,10 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 **Marca visível:** Escudos partidos ao meio e muralhas cortadas em linha reta ainda cercam o caminho até o castelo.
 **Discordância:** Alguns juram que o reino caiu por maldição; os marinheiros mais velhos dizem que caiu por orgulho e ferro demais.
 **Ditado local:** "Na ilha do castelo, até macaco segura espada melhor que novato."
+**Subcultura:** Arquipélagos de Ferro do Novo Mundo
+**Clima:** Nuvens baixas escuras, chuva fina quase constante e vento gelado sobre penhascos pretos
+**Vizinhos e rotas:** Passagem vigiada perto do cinturão de neblina do Triângulo Florian
+**Rivalidades:** Guerreiros solitários vigiam o acesso para evitar invasão de saqueadores atrás de lâminas antigas
 
 ## atlas-arquipelago-da-vila-do-sol-selado — Arquipélago da Vila do Sol Selado
 `mar: Novo Mundo · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3679,3 +3687,23 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 **Marca visível:** As paredes vermelhas da cratera ainda guardam marcas redondas de impactos antigos e vento cortante.
 **Discordância:** Os estudiosos discutem se o peso do chão vem do minério sob a ilha ou de algum golpe antigo que abriu a cratera.
 **Ditado local:** "Quem aguenta ficar de pé na Cratera já ganhou metade da luta."
+
+## COR-ILH-pais-de-wano-porto-kuri — Porto Kuri (Costas Fechadas de Wano)
+`mar: Novo Mundo · cultura: Corsários (One Piece) · subcultura: Reino Samurai de Wano · tier: S–SS · tipo: ilha · coleção: CORSARIOS_ILHAS`
+**Autoridade:** Conselho feudal e guardas de lâmina
+**Economia:** Aço fino, cerâmica, lanternas de papel, oden e saquê de arroz
+**Conflito atual:** A subida pela cachoeira afunda cascos despreparados enquanto oficinas secretas guardam segredos de forja.
+**História:** Paredões íngremes cercados por pinheiros retorcidos, pontes vermelhas e cerejeiras sobre canais calmos.
+**Clima e vizinhos:** Quatro estações marcadas por marés ferozes em torno da ilha; isolada a dias pesados da Ilha da Fênix Azul.
+**Rivalidades:** Desconfiança secular de navios de fora e rixa entre famílias tradicionais e jovens que querem abrir os portos.
+**Fonte:** onepiece.fandom.com/wiki/Wano_Country
+
+## COR-ILH-elbaf-porto-do-carvalho — Elbaf (Porto do Carvalho Gigante)
+`mar: Novo Mundo · cultura: Corsários (One Piece) · subcultura: Guerreiros Gigantes de Elbaf · tier: SS–SSS · tipo: ilha · coleção: CORSARIOS_ILHAS`
+**Autoridade:** Assembleia de anciões e chefes guerreiros
+**Economia:** Madeira ciclópica, escudos de ferro batido, hidromel e crônicas antigas
+**Conflito atual:** Pressão diplomática externa e duelos de honra mantêm os fiordes em vigília armada.
+**História:** Uma árvore monumental cobre o horizonte sobre fiordes de pedra escura e cabanas gigantes de madeira.
+**Clima e vizinhos:** Ventos gelados e dias claros muito longos no verão; rota temida no fundo do Novo Mundo.
+**Rivalidades:** Velha rivalidade contra bandos invasores e debates duros entre manter a paz ou retomar as grandes navegações.
+**Fonte:** onepiece.fandom.com/wiki/Elbaf

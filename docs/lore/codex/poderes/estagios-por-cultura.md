@@ -93,3 +93,21 @@
 **Virada do quarto estágio:** Falta a noite em que o plano falha, o corpo falha, e ele termina o serviço.
 **Virada do quinto estágio:** Lenda precisa de um inimigo do tamanho dela. Ele já está na cidade.
 <!-- dados: {"_col":"POWER_STAGE_LORE","_ord":11,"id":"arsenal_vigilante","names":["Curioso de Beco","Vulto","Nome Sussurrado","Lenda de Telhado","Medo de Capa"],"gate3":"§Virada do terceiro estágio","gate4":"§Virada do quarto estágio","gate5":"§Virada do quinto estágio"} -->
+
+## COR-EST-espada-negra — Caminho da Lâmina Escurecida
+`sistema: haki · cultura: Corsários (One Piece) · coleção: CORSARIOS_ESTAGIOS`
+**Estágios:** Aço Gasto → Fio Firme → Sombra no Gume → Lâmina Envolta → Espada Negra
+**Virada do terceiro estágio:** A espada só deixa de lascar quando o espadachim sustenta a vontade durante uma luta em que quebrar a lâmina custaria a vida.
+**Virada do quarto estágio:** Falta ouvir o próprio aço sob silêncio absoluto e recusar força bruta desnecessária diante de um mestre.
+**Virada do quinto estágio:** O metal guarda o tom escuro em definitivo apenas depois de incontáveis choques contra vontades do mesmo peso.
+**Sinal do dom:** Até parada na bainha, a lâmina pesa diferente nas mãos de estranhos e faz velhos ferreiros calarem.
+**Fonte:** onepiece.fandom.com/wiki/Black_Blade
+
+## COR-EST-rota-do-imperador — Caminho da Bandeira Temida
+`sistema: haki · cultura: Corsários (One Piece) · coleção: CORSARIOS_ESTAGIOS`
+**Estágios:** Bandeira Nova → Nome de Cais → Rumo do Paraíso → Frota do Topo → Imperador
+**Virada do terceiro estágio:** Cartaz de papel não segura porto: a bandeira precisa voltar inteira após uma tempestade ou bloqueio real.
+**Virada do quarto estágio:** Falta escolher o que proteger quando aliados menores ficam no meio da disputa entre dois gigantes.
+**Virada do quinto estágio:** O último grau exige presença capaz de pacificar ilhas inteiras pelo simples anúncio do mastro no horizonte.
+**Sinal do dom:** Onde a bandeira sobe, tavernas baixam o volume e comerciantes recalculam dívidas sem ninguém mandar.
+**Fonte:** onepiece.fandom.com/wiki/Four_Emperors

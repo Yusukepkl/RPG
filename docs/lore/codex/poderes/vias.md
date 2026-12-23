@@ -477,3 +477,45 @@
 **Resumo:** Frascos sem rótulo e um riso que não combina. O cheiro chega antes, e isso é de propósito.
 **Técnica 2 › Nota:** Os olhos lacrimejam, e as pernas esquecem.
 <!-- dados: {"_col":"POWER_PATHS","_ord":66,"id":"VIA-VIG-QUIMICO","systemId":"arsenal_vigilante","name":"Química de Beco","rarity":"incomum","summary":"§Resumo","limit":"O vento muda; o frasco quebra no bolso.","uses":[],"techniques":[{"id":"VIG-50","name":"Frasco Verde","stage":1,"cost":8,"kind":"ataque","power":12,"note":"Ninguém quer saber o que tinha dentro."},{"id":"VIG-51","name":"Riso no Gás","stage":2,"cost":12,"kind":"controle","power":7,"note":"§Técnica 2 › Nota","status":"confuso"},{"id":"VIG-52","name":"Reação em Cadeia","stage":3,"cost":16,"kind":"ataque","power":20,"note":"Um frasco chama o outro."},{"id":"VIG-53","name":"Fórmula Errada","stage":4,"cost":22,"kind":"ataque","power":23,"note":"Errada para quem está na frente.","selfDamage":4}],"known":["CAN-HARLEY-QUINN","CAN-CORINGA"]} -->
+
+## COR-VIA-luta-dos-pes-negros — Estilo dos Pés Negros
+`sistema: haki · cultura: Corsários (One Piece) · raridade: comum · coleção: CORSARIOS_VIAS`
+**Resumo:** Combate exclusivo com pernas e chutes giratórios, protegendo as mãos para ofício ou cozinha, potencializado por Haki de Armamento.
+**Limite:** Exige equilíbrio firme em pisos molhados e sofre contra oponentes que travam joelhos ou atacam do alto sem base.
+**Quem usa:** CAN-SANJI e aprendizes de restaurantes flutuantes.
+**Fonte:** onepiece.fandom.com/wiki/Black_Leg_Style
+
+## COR-VIA-esgrima-tres-laminas — Esgrima de Lâminas Múltiplas
+`sistema: haki · cultura: Corsários (One Piece) · raridade: incomum · coleção: CORSARIOS_VIAS`
+**Resumo:** Técnica física que combina postura baixa, cortes rápidos em cruz e domínio de espadas graduadas vestidas com vontade.
+**Limite:** Cobra fôlego extremo e pescoço forte; perder uma lâmina quebra metade da cadência de guarda.
+**Quem usa:** CAN-RORONOA-ZORO e duelistas das ilhas de Wano.
+**Fonte:** onepiece.fandom.com/wiki/Santoryu
+
+## COR-VIA-carate-homem-peixe — Caratê de Homem-Peixe
+`sistema: haki · cultura: Corsários (One Piece) · raridade: incomum · coleção: CORSARIOS_VIAS`
+**Resumo:** Artes marciais que empurram a umidade do ar e da água em ondas de choque capazes de atravessar até couraças leves.
+**Limite:** Rende muito menos em desertos secos sem fonte de umidade ou sob calor extremo.
+**Quem usa:** CAN-JINBE e guardas do Reino Ryugu.
+**Fonte:** onepiece.fandom.com/wiki/Fish-Man_Karate
+
+## COR-VIA-navegacao-de-nuvens — Navegação de Correntes e Nuvens
+`sistema: haki · cultura: Corsários (One Piece) · raridade: comum · coleção: CORSARIOS_VIAS`
+**Resumo:** Leitura fina do barômetro, das nuvens de tempestade e do Log Pose para guiar o casco e enganar perseguições.
+**Limite:** Não substitui músculo direto em duelo fechado; depende de instrumentos conservados.
+**Quem usa:** CAN-NAMI e pilotos de Water Seven.
+**Fonte:** onepiece.fandom.com/wiki/Weather_Science
+
+## COR-VIA-artes-dos-dials — Engenharia das Conchas Dials
+`sistema: haki · cultura: Corsários (One Piece) · raridade: rara · coleção: CORSARIOS_VIAS`
+**Resumo:** Uso tático de conchas celestes que guardam vento, calor, impacto ou som para rebater golpes e acelerar botes.
+**Limite:** Conchas comuns racham após usos seguidos e exigem recarga paciente nas correntes das alturas.
+**Quem usa:** Artesãos celestes, Wyper e atiradores engenhosos.
+**Fonte:** onepiece.fandom.com/wiki/Dials
+
+## COR-VIA-rokushiki-da-marinha — Seis Artes do Corpo Naval
+`sistema: haki · cultura: Corsários (One Piece) · raridade: rara · coleção: CORSARIOS_VIAS`
+**Resumo:** Treino extremo dos quartéis que transforma corpo em arma: passos rápidos, ar cortante, endurecimento e salto no ar.
+**Limite:** Desgaste severo nas juntas; sem Haki real, cede a defesas intangíveis ou pressão de vontade superior.
+**Quem usa:** Oficiais treinados da Marinha e agentes do governo.
+**Fonte:** onepiece.fandom.com/wiki/Rokushiki

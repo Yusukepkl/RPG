@@ -3730,6 +3730,10 @@ Chapéu de Palha: Marco 6 (a cidade da execução). Depois dele, Smoker e Tashig
 **Marca visível:** Uma torre de vigia cortada ao meio por um raio antigo ainda mostra pedra vitrificada no topo.
 **Discordância:** O quartel diz que a disciplina mantém a cidade de pé; os mercadores reclamam que tanta revista espanta bons clientes.
 **Ditado local:** "Na Fumaça Branca, o raio avisa antes da farda."
+**Subcultura:** Portos de Bússola da Grand Line
+**Clima:** Céu carregado com pancadas súbitas de chuva e rajadas frias vindas da corrente de entrada
+**Vizinhos e rotas:** Porta imediata depois de Loguetown e escala obrigatória para quem entra no Paraíso
+**Rivalidades:** Atrito diário entre o posto rígido da Marinha e contrabandistas que furam o bloqueio noturno
 
 ## atlas-reino-das-dunas-de-areia-viva — Reino das Dunas de Areia Viva
 `mar: Grand Line · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3790,6 +3794,10 @@ Chapéu de Palha: Marco 13 (a cidade dos estaleiros e a ilha judicial). Depois d
 **Marca visível:** As marcas escuras daquela maré antiga ainda cortam a altura do segundo degrau nas pontes velhas.
 **Discordância:** O centro diz que a união dos estaleiros salvou a cidade; os becos de sucata juram que só concentrou o ouro nas mesmas mãos.
 **Ditado local:** "Casco que sai destes canais aguenta até o fim do mar."
+**Subcultura:** Portos de Bússola da Grand Line
+**Clima:** Ventos úmidos sobre canais fundos, marcados pela grande maré alta de fim de estação
+**Vizinhos e rotas:** Linha regular de barcas até Sabaody e contato indireto com oficinas de aço do sul
+**Rivalidades:** Competições ferozes entre docas rivais pelo melhor lote de madeira Adam
 
 ## atlas-torre-do-truque-e-das-correntes — Torre do Truque e das Correntes
 `mar: Grand Line · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3907,3 +3915,48 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Marca visível:** Os números grandes pintados a piche nos troncos principais ainda guiam quem entra sem se perder entre os mangues.
 **Discordância:** A Marinha diz que os bosques oficiais garantem ordem; os revestidores murmuram que a melhor resina nasce nos bosques onde ninguém olha.
 **Ditado local:** "Bolha bem fechada desce fundo; bolha apressada estoura no cais."
+**Subcultura:** Portos de Bússola da Grand Line
+**Clima:** Ar quente saturado de bolhas flutuantes, neblina doce e chuvas mornas de fim de tarde
+**Vizinhos e rotas:** Último ponto seco antes da descida para a Ilha dos Homens-Peixe
+**Rivalidades:** Tensão aberta entre zonas de comércio livre, caçadores de recompensas e patrulhas perto do leilão
+
+
+## COR-ILH-alabasta-alubarna — Alubarna (Cidadela das Dunas de Alabasta)
+`mar: Grand Line · cultura: Corsários (One Piece) · subcultura: Portos de Bússola da Grand Line · tier: B–A · tipo: ilha · coleção: CORSARIOS_ILHAS`
+**Autoridade:** Monarquia antiga apoiada pela guarda real
+**Economia:** Água de cisterna, tecidos finos, perfumes e tâmaras secas
+**Conflito atual:** Estiagens longas e lembranças de conspiração mantêm cada bairro atento ao racionamento de água.
+**História:** Escadarias largas de pedra clara subindo acima do deserto dourado, cercadas por cúpulas ocre e tamareiras.
+**Clima e vizinhos:** Calor seco ofuscante de dia e frio cortante à noite; rota regular vindo de Porto da Fumaça Branca.
+**Rivalidades:** Desconfiança popular contra mercadores que especulam preço de poço em época de poeira.
+**Fonte:** onepiece.fandom.com/wiki/Alubarna
+
+## COR-ILH-water-seven-canais — Water Seven (Arquipélago dos Sete Canais)
+`mar: Grand Line · cultura: Corsários (One Piece) · subcultura: Portos de Bússola da Grand Line · tier: B–A · tipo: ilha · coleção: CORSARIOS_ILHAS`
+**Autoridade:** Prefeito-mestre da guilda naval e conselho de docas
+**Economia:** Construção de caravelas, madeira tratada, conserto pesado e trens de mar
+**Conflito atual:** A maré anual ameaça os becos baixos enquanto agentes discretos rondam projetos guardados a sete chaves.
+**História:** Casas em degraus sobre canais azulados cortados por gôndolas e estaleiros monumentais de som constante.
+**Clima e vizinhos:** Brisa úmida o ano todo e chuvas grossas na temporada da grande maré; acesso direto a Sabaody.
+**Rivalidades:** Rivalidade técnica entre oficinas pequenas e a grande guilda central pelos contratos do governo.
+**Fonte:** onepiece.fandom.com/wiki/Water_7
+
+## COR-ILH-sabaody-bosque-raiz — Sabaody (Bosque das Raízes de Bolha)
+`mar: Grand Line · cultura: Corsários (One Piece) · subcultura: Portos de Bússola da Grand Line · tier: A–S · tipo: ilha · coleção: CORSARIOS_ILHAS`
+**Autoridade:** Patrulhas navais nos groves numerados e mercado velado nos becos
+**Economia:** Revestimento de bolha, informação, leilões e peças raras
+**Conflito atual:** Caçadores de recompensa e nobres de passagem tornam cada encruzilhada um risco caro.
+**História:** Árvores colossais cujas raízes formam ilhas soltas cobertas por bolhas iridescentes que flutuam sem peso.
+**Clima e vizinhos:** Luz filtrada e úmida sob nuvens finas; último porto antes da descida para a Ilha dos Homens-Peixe.
+**Rivalidades:** Rixa constante entre bairros de artesãos simples e zonas vigiadas pelos cartéis do submundo.
+**Fonte:** onepiece.fandom.com/wiki/Sabaody_Archipelago
+
+## COR-ILH-ilha-dos-tambores — Ilha dos Tambores (Cumes de Neve Branca)
+`mar: Grand Line · cultura: Corsários (One Piece) · subcultura: Portos de Bússola da Grand Line · tier: B–A · tipo: ilha · coleção: CORSARIOS_ILHAS`
+**Autoridade:** Médicos e conselho popular de aldeias alpinas
+**Economia:** Ervas medicinais, pomadas de gelo, lã grossa e tratamento de feridas graves
+**Conflito atual:** Falta de remédios raros e nevascas fecham as trilhas entre o porto e as clínicas no alto.
+**História:** Montanhas cilíndricas cobertas de neve limpa sob céu cinza claro, coroadas por um castelo solitário.
+**Clima e vizinhos:** Frio severo com neve quase o ano todo; rota de inverno entre o início do Paraíso e Alubarna.
+**Rivalidades:** Memória amarga de nobres que fugiram levando médicos e deixaram vilas desamparadas.
+**Fonte:** onepiece.fandom.com/wiki/Drum_Island

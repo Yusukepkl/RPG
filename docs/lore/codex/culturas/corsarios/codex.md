@@ -142,6 +142,13 @@ O bando é **neutro** com o capitão e cumpre os próprios marcos pelo relógio 
 | Brook | Músico/Espadachim | Paramecia (est. 2) | B | Grand Line (navio fantasma na névoa) |
 | Jinbe | Timoneiro/Lutador | Homem-peixe + Haki | A | Ilha dos Homens-Peixe |
 
+## Síntese cultural, costumes e zonas — Corsários
+Nos portos corsários, o dia começa pelo sino do estaleiro e pela maré de sal. Cada região fala seu próprio sotaque de cais: nos Blues predomina a língua direta de pescador, com gírias curtas para vento, dívida e corda; na Grand Line os pilotos misturam termos de bússola e clima; nas Ilhas do Céu a fala ganha pausas suaves e saudações com a palma voltada às nuvens; no fundo do mar, os homens-peixe usam expressões ligadas à corrente e ao coral.
+
+A roupa acompanha o serviço antes do brasão. Faixas de pano largo seguram a lombar de quem puxa cabo, botas grossas e capas enceradas enfrentam a chuva de costado, e chapéus de palha ou tricórnios gastos protegem do sol branco. Na mesa, o básico nunca falta: peixe seco na brasa, sopa grossa de raízes com pimenta do sul, pão duro de viagem e frutas cítricas contra o cansaço de alto-mar. Nas vilas dos Blues, um copo cheio sobre a mesa do falecido encerra a despedida antes da zarpada.
+
+A cultura se divide em sete subculturas costeiras e vigia três zonas perigosas de alto risco: a névoa muda do Triângulo Florian, a fossa carcerária de Impel Down e o mar de raios constantes ao largo do Novo Mundo. Os laços com as outras onze tradições e com os portos de Runeterra movem estaleiros, salinas e rotas de suprimento sem alterar o equilíbrio neutro do bando do Chapéu de Palha.
+
 ## Fontes
 Textos em paráfrase própria, baseados nas páginas oficiais da One Piece Wiki:
 - One Piece Wiki — [Haki](https://onepiece.fandom.com/wiki/Haki)

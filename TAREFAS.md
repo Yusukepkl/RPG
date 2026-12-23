@@ -14,7 +14,7 @@ Lista de conferência: `docs/lore/codex/guias/_culturas-inventario.md` (`2.040` 
 | Lote | Cultura (`slug` / prefixo) | IDs feitos / inv | Fichas `exp-*.json` | Status |
 |---:|---|---:|---:|---|
 | 0 | Setup, inventário (`_culturas-inventario.md`) e auditor | 0 / 0 | 0 | Concluído |
-| 1 | Corsários (`corsarios` / `COR`) | 0 / 170 | 0 / 90 | Pendente |
+| 1 | Corsários (`corsarios` / `COR`) | 170 / 170 | 90 / 90 | Concluído |
 | 2 | Clãs de Selos (`clas-de-selos` / `SEL`) | 0 / 170 | 0 / 90 | Pendente |
 | 3 | Conventos de Barreiras (`conventos-de-barreiras` / `CON`) | 0 / 170 | 0 / 90 | Pendente |
 | 4 | Reinos de Grimórios (`reinos-de-grimorios` / `GRI`) | 0 / 170 | 0 / 90 | Pendente |
@@ -34,8 +34,12 @@ Lista de conferência: `docs/lore/codex/guias/_culturas-inventario.md` (`2.040` 
 - **Zonas perigosas (`*-ZNP-*`):** implementar suporte de mapa, dificuldade até `SSS`, criaturas nativas e eventos de crise espelhando `GL-013`/`IF-001` (Portal do Inferno).
 - **Acervo de criaturas (`src/server/acervoIndex.ts`):** incluir `criatura: 'criatura'` no mapa `KINDS` para indexar os arquivos `public/assets/img/fichas/exp-criatura-*.json`.
 - **Coexistência de laços com Runeterra:** ao mesclar tanto o PR #60 (`RUN-LAC-01..12`) quanto este branch (`<PREF>-LAC-runeterra`), decidir a visão unificada dos 12 pares em `culturas/lacos.md`.
-- **Mecânicas de técnicas especiais:** serão detalhadas aqui à medida que cada lote for concluído.
+- **Mecânicas de técnicas especiais:**
+  - *Corsários:* recarga atmosférica das **Conchas Dials** (vento/impacto/luz), limite de **Kairouseki** só para frutas (não Haki puro) e três zonas perigosas (`COR-ZNP-triangulo-florian`, `COR-ZNP-impel-down-fossa`, `COR-ZNP-ilha-dos-raios-eternos`).
 
-## Testes rodados (Lote 0)
+## Testes rodados (Lote 1 — Corsários)
 
-- Pendente execução logo abaixo antes do commit do Lote 0.
+- `npm run codex`: `8.913` entradas, hash `30b5065704f81504`.
+- `node scripts/test-codex-unico.mjs`: `8/8 APROVADOS`.
+- `node scripts/test-culturas.mjs`: `27/27 testes passaram`.
+- `audit_culturas12.py --lote corsarios`: `inv=170 faltando=0 fichas_exp=90`, `0 erros`.

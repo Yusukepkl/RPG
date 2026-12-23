@@ -3188,6 +3188,10 @@ Códex: `CHAR-002`
 **Marca visível:** As ruínas sem teto do palacete no alto do penhasco ainda dominam a vista de quem entra na baía.
 **Discordância:** Uns querem derrubar as ruínas de vez para usar as pedras no cais; outros preferem deixá-las de pé para ninguém esquecer o passado.
 **Ditado local:** "Coroa quebrada no morro, rede inteira na água."
+**Subcultura:** Vilas e Estaleiros do East Blue
+**Clima:** Calor seco de meio-dia seguido por brisa forte de serra vulcânica no fim da tarde
+**Vizinhos e rotas:** Escala entre o Estaleiro de Basalto e as vilas ferreiras do South Blue
+**Rivalidades:** Antigos nobres caídos disputam o comando do porto com comerciantes de carvão e sal
 
 ## atlas-ilha-do-estaleiro-de-basalto — Ilha do Estaleiro de Basalto
 `mar: South Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3218,3 +3222,8 @@ Códex: `sn-07`
 **Marca visível:** As comportas de ferro grosso nos três diques ainda têm marcas de tiros de teste de canhão nas bordas.
 **Discordância:** A Irmandade diz que a dureza mantém os diques vivos; capitães de passagem juram que o basalto é mais macio que o coração dos mestres.
 **Ditado local:** "Entrou no basalto, paga em moeda ou deixa o leme."
+**Subcultura:** Vilas e Estaleiros do East Blue
+**Clima:** Ar quente de fornalha, rocha negra escaldante e céu limpo quase todo o inverno
+**Vizinhos e rotas:** Abastece aço naval até o South Blue e conserta cascos avariados da saída sul
+**Rivalidades:** Carpinteiros de basalto rivalizam com a guilda livre de forja pelos melhores minérios
+

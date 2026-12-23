@@ -3232,6 +3232,10 @@ Códex: `MYS-004`, `ITEM-018`
 **Marca visível:** As paredes enegrecidas sem teto ainda vigiam o cais, cheirando a madeira molhada toda vez que chove.
 **Discordância:** Os moradores discutem se o fogo começou por acidente de lampião ou se alguém mandou queimar o que estava guardado ali.
 **Ditado local:** "Papel queimado vira cinza, mas quem leu não esquece."
+**Subcultura:** Vilas e Estaleiros do East Blue
+**Clima:** Inverno cinzento e úmido, vento cortante de nordeste e neblina espessa nas pedras
+**Vizinhos e rotas:** Ligado por balsa gelada ao Fiorde do Casco Quebrado e às ilhas de selos do norte
+**Rivalidades:** Escribas clandestinos disputam restos de papel chamuscado contra fiscais navais
 
 ## atlas-fiorde-do-casco-quebrado — Fiorde do Casco Quebrado
 `mar: North Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3261,3 +3265,8 @@ Códex: `MYS-004`, `ITEM-018`
 **Marca visível:** As costelas gigantes da primeira escuna ainda sustentam o teto do galpão principal de madeira.
 **Discordância:** Os baleeiros dizem que o fiorde pertence a quem enfrenta o gelo; os corsários lembram que sem o dinheiro deles o guincho enferrujaria.
 **Ditado local:** "No Fiorde, quem não paga o guincho sai remando."
+**Subcultura:** Vilas e Estaleiros do East Blue
+**Clima:** Frio seco com placas de gelo à deriva e noites longas de vento uivante
+**Vizinhos e rotas:** Rota curta de lenha até a Baía das Espadas Enterradas e patrulhas do North Blue
+**Rivalidades:** Capitanias de pesca discutem passagem segura com mercenários do norte
+

@@ -163,6 +163,10 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 **Marca visível:** Os anéis grossos de coral reforçado na boca da bolha ainda guardam o remendo daquele primeiro rasgo.
 **Discordância:** Uns acham que abrir o porto enriqueceu o reino; outros dizem que cada navio de cima traz mais problema que moeda.
 **Ditado local:** "Entrou na bolha dupla, abaixa a vela e escuta a guarda."
+**Subcultura:** Reino Submerso dos Homens-Peixe e Sereias
+**Clima:** Água calma sob bolha dupla iluminada por raízes solares; umidade morna constante
+**Vizinhos e rotas:** Acesso obrigatório vindo de Sabaody e corredor para o Novo Mundo
+**Rivalidades:** Guardas da entrada fiscalizam cada navio humano com desconfiança de séculos
 
 ## atlas-recife-do-coral-cantante — Recife do Coral Cantante
 `mar: Ilha dos Homens-Peixe e recifes abissais · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -192,6 +196,10 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 **Marca visível:** Um arco rosado com a ponta lascada ainda soa um tom mais grave que os outros quando a maré muda.
 **Discordância:** As anciãs dizem que o coral canta para avisar perigo; os jovens riem e acham que ele só acompanha quem nada em paz.
 **Ditado local:** "Quando o coral muda o tom, fecha a escotilha."
+**Subcultura:** Reino Submerso dos Homens-Peixe e Sereias
+**Clima:** Correntes suaves que fazem o coral vibrar em som grave nas viradas de maré
+**Vizinhos e rotas:** Próximo à Floresta Marinha e às piscinas rasas de treino dos jovens
+**Rivalidades:** Famílias pescadoras disputam espaço com mercadores apressados de fora
 
 ## atlas-cupula-dos-esqueletos-de-barco-distrito-submerso — Cúpula dos Esqueletos de Barco (Distrito Submerso)
 `mar: Ilha dos Homens-Peixe e recifes abissais · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -221,6 +229,10 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 **Marca visível:** A proa partida de um galeão antigo ainda serve de portão para o beco central do distrito.
 **Discordância:** A cidade alta culpa as gangues pela miséria da cúpula; quem vive na lama diz que a cúpula só virou isso porque ninguém lá de cima olhou para baixo.
 **Ditado local:** "Onde a luz da raiz não chega, a lei é o braço mais duro."
+**Subcultura:** Reino Submerso dos Homens-Peixe e Sereias
+**Clima:** Água escura e pesada entre cascos partidos, quase sem alcance das raízes de luz
+**Vizinhos e rotas:** Ligado por túneis estreitos ao Porto das Bolhas Duplas e à Fenda Azul
+**Rivalidades:** Dissidentes locais hostilizam tanto a Guarda Real quanto bandos da superfície
 
 ## atlas-floresta-marinha-dos-cascos-antigos — Floresta Marinha dos Cascos Antigos
 `mar: Ilha dos Homens-Peixe e recifes abissais · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -250,6 +262,10 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 **Marca visível:** Os nomes gastos em madeira escura ainda aparecem sob camadas de coral azul nos navios maiores.
 **Discordância:** Alguns juram que há ouro escondido nos porões intactos; o guardião repete que tudo o que resta ali é memória de quem não voltou.
 **Ditado local:** "Tira o chapéu na floresta; ninguém desceu aqui por gosto."
+**Subcultura:** Reino Submerso dos Homens-Peixe e Sereias
+**Clima:** Água mansa e clara em torno de troncos submersos gigantes e correntes silenciosas
+**Vizinhos e rotas:** Caminho de volta aos portões da entrada e atalho secreto até o Recife dos Reis do Mar
+**Rivalidades:** Guardiões do bosque barram mergulhadores gananciosos que tentam arrancar pedras antigas
 
 ## atlas-atol-abissal-da-fenda-azul — Atol Abissal da Fenda Azul
 `mar: Ilha dos Homens-Peixe e recifes abissais · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -308,6 +324,10 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 **Marca visível:** O tanque mais velho de resina âmbar ainda tem a borda escurecida pelo calor daquele incêndio antigo.
 **Discordância:** Capitães apressados chamam o carimbo de monopólio caro; os vedadores lembram quantos cascos estouraram na subida sem ele.
 **Ditado local:** "Sem carimbo da Bolha, o mar lá fora cobra o troco."
+**Subcultura:** Reino Submerso dos Homens-Peixe e Sereias
+**Clima:** Calor abafado pelo cheiro de seiva de mangue e vapor contínuo dos tanques de resina
+**Vizinhos e rotas:** Parada obrigatória para barcos que saem das fontes quentes rumo à superfície
+**Rivalidades:** Mestres antigos acusam oficinas novas de vender bolhas finas para baratear preço
 
 ## atlas-recife-das-fontes-quentes-do-abismo — Recife das Fontes Quentes do Abismo
 `mar: Ilha dos Homens-Peixe e recifes abissais · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -337,6 +357,10 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 **Marca visível:** As válvulas largas de bronze polido no teto de pedra ainda regulam o vapor das piscinas.
 **Discordância:** Os zeladores dizem que o calor cura qualquer cansaço; os médicos mais velhos avisam que banho quente demais esconde febre perigosa.
 **Ditado local:** "Água quente no abismo solta o osso e a língua."
+**Subcultura:** Reino Submerso dos Homens-Peixe e Sereias
+**Clima:** Jatos de água fervente cruzando o frio escuro do fundo em fumaça mineral espessa
+**Vizinhos e rotas:** Borda sul dos domínios ryugu e rota arriscada até a Fenda Azul
+**Rivalidades:** Ervanários e lutadores disputam a coleta de raízes térmicas nas viradas de corrente
 
 ## atlas-posto-de-vigia-da-corrente-ascendente — Posto de Vigia da Corrente Ascendente
 `mar: Ilha dos Homens-Peixe e recifes abissais · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -366,6 +390,10 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 **Marca visível:** As vigas de coral que seguram a cúpula ainda mostram o risco fundo de um leme desgarrado naquela batida.
 **Discordância:** Os capitães juram que a fila demora por má vontade; a capitania diz que pressa ali vira madeira flutuando na superfície.
 **Ditado local:** "Sino calado, ancora parada; sinal verde, segura o timão."
+**Subcultura:** Reino Submerso dos Homens-Peixe e Sereias
+**Clima:** Empurrão brutal da água subindo em coluna, exigindo âncoras de ferro grosso
+**Vizinhos e rotas:** Trilha direta para quem sobe ao Novo Mundo pela corrente mais rápida
+**Rivalidades:** Confrontos frequentes entre escoltas reais e capitães piratas querendo furar a fila
 
 ## atlas-bolha-do-mercado-das-perolas-negras — Bolha do Mercado das Pérolas Negras
 `mar: Ilha dos Homens-Peixe e recifes abissais · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -395,6 +423,10 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 **Marca visível:** As lanternas roxas penduradas em correntes de bronze ainda marcam os limites exatos onde vale a paz do Síndico.
 **Discordância:** Uns dizem que o mercado movimenta riqueza que sustenta o fundo; a Guarda Real o vê como porta aberta para contrabando.
 **Ditado local:** "Nas Pérolas Negras, tudo tem preço — até o seu silêncio."
+**Subcultura:** Reino Submerso dos Homens-Peixe e Sereias
+**Clima:** Luz dourada de lanternas refletindo dentro da bolha úmida o dia inteiro
+**Vizinhos e rotas:** Ponto de encontro entre corretores do submundo e capitães de passagem
+**Rivalidades:** Cartéis da superfície tentam fixar preços de pérola contra artesãos nativos
 
 ## atlas-recife-dos-reis-do-mar-silenciosos — Recife dos Reis do Mar Silenciosos
 `mar: Ilha dos Homens-Peixe e recifes abissais · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -424,6 +456,10 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 **Marca visível:** Os sinos cobertos de sal branco ainda balançam devagar sem quase fazer ruído na porta do templo.
 **Discordância:** Uns juram que os sinos acalmam os Reis do Mar; os céticos dizem que os monstros apenas ignoram quem não faz barulho.
 **Ditado local:** "Na beira do breu, fala baixo e dorme leve."
+**Subcultura:** Reino Submerso dos Homens-Peixe e Sereias
+**Clima:** Silêncio denso onde até o estalo de uma corrente corre longe na água pesada
+**Vizinhos e rotas:** Afastado das trilhas comuns; conhecido apenas por velhos guardiões e pilotos raros
+**Rivalidades:** Caçadores ambiciosos já quebraram juramentos tentando atrair colossos daqui
 
 ## atlas-portal-das-nuvens-altas-estacao-do-mar-branco — Portal das Nuvens Altas (Estação do Mar Branco)
 `mar: Ilhas do Céu · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -453,6 +489,10 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 **Marca visível:** O arco branco na entrada ainda tem sulcos fundos cavados pelas cordas grossas dos primeiros guinchos.
 **Discordância:** A guarda chama a taxa de manutenção justa; quem chega do Mar Azul jura que é pedágio cobrado de quem já não pode descer.
 **Ditado local:** "Passou do arco branco, paga em Extol ou volta caindo."
+**Subcultura:** Povos Alados das Ilhas do Céu
+**Clima:** Ar fino e frio com vento limpo carregando névoa doce que não molha a roupa
+**Vizinhos e rotas:** Topo da corrente ascendente vindo da Grand Line e acesso direto à Praia dos Anjos
+**Rivalidades:** Cobrança de entrada irrita viajantes de baixo que chegam com o casco quebrado
 
 ## atlas-praia-dos-anjos — Praia dos Anjos
 `mar: Ilhas do Céu · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -483,6 +523,10 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Antes dele, a Patrulha Branca obede
 **Marca visível:** As estacas antigas de corrida ainda saem da areia branca, agora usadas para amarrar barcos da patrulha.
 **Discordância:** Visitantes acham a praia o lugar mais tranquilo do céu; os moradores sabem que sorrir demais é jeito de não chamar multa.
 **Ditado local:** "Na Praia dos Anjos, o vento leva a conversa mais longe que o ouvido."
+**Subcultura:** Povos Alados das Ilhas do Céu
+**Clima:** Brisa morna sobre nuvem branca fofa e pôr do sol cor de cobre muito largo
+**Vizinhos e rotas:** Ligada por canais de patim ao Jardim Superior e ao Mercado dos Descidos
+**Rivalidades:** Moradores temem novas ordens severas de patrulha vindas do alto do jardim
 
 ## atlas-jardim-superior-da-terra-real — Jardim Superior da Terra Real
 `mar: Ilhas do Céu · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -513,6 +557,10 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, Enel cai e deixa o cé
 **Marca visível:** Troncos antigos partidos por raios secos ainda marcam as clareiras mais fundas da mata.
 **Discordância:** Os mais velhos discutem se a terra real subiu do mar por uma corrente antiga ou se sempre esteve guardada ali para alguém.
 **Ditado local:** "Terra de verdade no céu sempre custa sangue."
+**Subcultura:** Povos Alados das Ilhas do Céu
+**Clima:** Selva úmida sobre terra rara de verdade, chuvas pesadas e relâmpagos secos à distância
+**Vizinhos e rotas:** Fronteira armada entre a Praia dos Anjos e as ruínas de ouro
+**Rivalidades:** Disputa histórica entre os antigos donos da terra e o conselho que governa as nuvens
 
 ## atlas-vila-dos-guerreiros-das-ruinas-de-ouro — Vila dos Guerreiros das Ruínas de Ouro
 `mar: Ilhas do Céu · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -543,6 +591,10 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, os guerreiros das ruí
 **Marca visível:** Os totens de madeira talhada na entrada ainda guardam marcas de lança das antigas tentativas de retorno.
 **Discordância:** Os guerreiros jovens querem atacar a floresta de novo; os mais velhos preferem esperar a hora certa para não perder outra geração.
 **Ditado local:** "Palavra quebrada na tenda não tem segunda chance."
+**Subcultura:** Povos Alados das Ilhas do Céu
+**Clima:** Vento seco entre árvores gigantes e névoa espessa protegendo as trilhas escondidas
+**Vizinhos e rotas:** Passagem alta rumo à Torre do Vazio e aos mirantes dos monges de Ki
+**Rivalidades:** Guerreiros orgulhosos ainda resistem a acordos que diluam a memória do sino antigo
 
 ## atlas-torre-do-vazio-e-do-templo-celeste — Torre do Vazio e do Templo Celeste
 `mar: Ilhas do Céu · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -601,6 +653,10 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, os guerreiros das ruí
 **Marca visível:** Os três moinhos mais velhos ainda têm pás remendadas com lona dupla após aquela explosão.
 **Discordância:** Os artífices dizem que o veto protege o céu; contrabandistas reclamam que só encareceu as conchas raras.
 **Ditado local:** "Concha mal fechada devolve o vento na cara do dono."
+**Subcultura:** Povos Alados das Ilhas do Céu
+**Clima:** Rajadas fortes o dia inteiro, perfeitas para carregar conchas de vento e som
+**Vizinhos e rotas:** Acesso estreito vindo do Mercado dos Descidos e ligações aéreas com Nuvem-de-Âmbar
+**Rivalidades:** Mestres artesãos brigam por aprendizes e por conchas raras pescadas na tempestade
 
 ## atlas-mirante-das-pedras-flutuantes — Mirante das Pedras Flutuantes
 `mar: Ilhas do Céu · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -659,6 +715,10 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, os guerreiros das ruí
 **Marca visível:** A balança gigante de madeira e corda na boca do cais ainda pesa cada passageiro e saco antes do embarque.
 **Discordância:** Os viajantes reclamam do limite rígido de peso; os baloeiros respondem que seda rasgada não aceita desculpa no meio do ar.
 **Ditado local:** "Balão cheio demais desce depressa demais."
+**Subcultura:** Povos Alados das Ilhas do Céu
+**Clima:** Céu aberto e ventos constantes que empurram balões de seda para a costa abaixo
+**Vizinhos e rotas:** Ponte de comércio regular entre as nuvens e portos do East Blue
+**Rivalidades:** Mercadores de baixo reclamam das taxas altas cobradas por seda e conchas de impacto
 
 ## atlas-nuvem-tempestade-do-trovao-calado — Nuvem-Tempestade do Trovão Calado
 `mar: Ilhas do Céu · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -717,6 +777,10 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, os guerreiros das ruí
 **Marca visível:** Os elos enormes da corrente principal ainda carregam marcas de proas que bateram antes de parar.
 **Discordância:** A quarentena diz que o bloqueio salva a Grand Line; mercadores presos na fila juram que só encarece o frete do setor.
 **Ditado local:** "Sem papel carimbado nas Correntes Frias, até vento dá meia-volta."
+**Subcultura:** Vilas e Estaleiros do East Blue
+**Clima:** Vento polar com nevasca fina e mar azul-escuro cortado por blocos de gelo
+**Vizinhos e rotas:** Ponto extremo perto da rota de saída para o Portal do Inferno
+**Rivalidades:** Guarnição mantém tensão permanente com barcos mercantes que tentam furar a quarentena
 
 ## atlas-escolho-dos-sete-selos — Escolho dos Sete Selos
 `mar: Portal do Inferno · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -1242,3 +1306,30 @@ Códex: `MYS-001`, `EVT-006`
 **Marca visível:** As arcadas rachadas do campanário ainda despontam metade fora da água vermelha e escura.
 **Discordância:** Ninguém concorda sobre quem construiu o campanário nem por que o sino fica submerso — só se sabe que, quando ele vibra, até o mar de cima sente.
 **Ditado local:** "Quando o sino lá do fundo mexe, ninguém pergunta quem bateu."
+
+## COR-ZNP-triangulo-florian — Triângulo Florian (Mar da Névoa Muda)
+`mar: Grand Line · cultura: Corsários (One Piece) · zona: Zona Perigosa · tier: SS · coleção: CORSARIOS_ZONAS`
+**Autoridade:** Nenhuma autoridade viva; apenas botes de aviso e boias enferrujadas nas bordas externas.
+**Perigo ambiental:** Névoa tão densa que apaga o som das ondas, barcos sem leme à deriva e sombras imensas paradas no horizonte.
+**Criaturas e eventos:** Criaturas envolvidas: lobos da névoa, fantasmas de casco partido e vultos que seguem o rastro do leme. Eventos: perda de sombra, naufrágio sem vento e resgate de sobreviventes em botes mudos.
+**História:** Faixa cinzenta entre Sabaody e a rota das ilhas de ferro, temida porque navios entram com vela cheia e somem sem deixar tábua.
+**Fonte:** onepiece.fandom.com/wiki/Florian_Triangle
+[mestre] **Segredo:** Além de antigos truques de piratas em barcos-ilha, há silhuetas colossais no fundo da névoa cuja origem ninguém jamais mapeou.
+
+## COR-ZNP-impel-down-fossa — Impel Down (Fossa Submersa das Correntes)
+`mar: Grand Line · cultura: Corsários (One Piece) · zona: Zona Perigosa · tier: SS–SSS · coleção: CORSARIOS_ZONAS`
+**Autoridade:** Carcereiros navais de alta patente em anéis concêntricos de pedra e ferro negro.
+**Perigo ambiental:** Fossa vertical cercada por águas paradas cheias de colossos marinhos, onde cada andar castiga o corpo de um jeito diferente.
+**Criaturas e eventos:** Criaturas envolvidas: tubarões-martelo abissais, feras de guarda e monstros marinhos das águas calmas. Eventos: motim de cela, inspeção surpresa e fuga de prisioneiros famosos.
+**História:** Prisão submarina onde o Governo Mundial tranca piratas de peso, selada com algemas de Kairouseki e vigia contínua.
+**Fonte:** onepiece.fandom.com/wiki/Impel_Down
+[mestre] **Segredo:** Entre os níveis inferiores existe um andar escondido de exilados que vivem à margem dos registros da própria diretoria.
+
+## COR-ZNP-ilha-dos-raios-eternos — Ilha dos Raios Eternos (Mar da Chuva Branca)
+`mar: Novo Mundo · cultura: Corsários (One Piece) · zona: Zona Perigosa · tier: SSS · coleção: CORSARIOS_ZONAS`
+**Autoridade:** Sem dono fixo; apenas pequenos abrigos de cobre aterrados erguidos por veteranos de passagem.
+**Perigo ambiental:** Chuva ininterrupta de raios grossos que derretem mastros comuns e transformam o mar aberto em campo elétrico cegante.
+**Criaturas e eventos:** Criaturas envolvidas: serpentes celestes e feras blindadas adaptadas ao estrondo contínuo. Eventos: tempestade reversa, pane de bússola e abordagem desesperada por abrigo de pedra.
+**História:** Portal natural da entrada do Novo Mundo que obriga qualquer tripulação a provar domínio de leme e vontade firme.
+**Fonte:** onepiece.fandom.com/wiki/Raijin_Island
+[mestre] **Segredo:** Velhos diários indicam uma corrente subterrânea calma abaixo do recife norte que permite atravessar sem expor o mastro ao céu.

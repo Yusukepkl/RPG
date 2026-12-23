@@ -3087,6 +3087,10 @@ Chapéu de Palha: Marco 2 (a cidade do palhaço). Antes dele, Buggy manda na vil
 **Marca visível:** O tronco queimado da primeira laranjeira ainda fica cercado de pedras no alto do morro.
 **Discordância:** Os agricultores dizem que o cheiro doce atrai piratas demais; os jovens retrucam que sem laranja a vila nem existiria no mapa.
 **Ditado local:** "Laranja boa aguenta vento forte, mas não aguenta mão preguiçosa."
+**Subcultura:** Vilas e Estaleiros do East Blue
+**Clima:** Sol ameno com brisa salgada da tarde e chuvas rápidas no fim da estação seca
+**Vizinhos e rotas:** Três dias de escuna até Encosta de Syrup e duas luas curtas rumo a Cocoyasi
+**Rivalidades:** Disputa freguesia de pomares com vilas vizinhas e desconfia da presença do palhaço no cais
 
 ## atlas-encosta-de-syrup — Encosta de Syrup
 `mar: East Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3117,6 +3121,10 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Kuro manda pela mansã
 **Marca visível:** As duas ladeiras estreitas ainda têm sulcos fundos onde os antigos arrastavam toras de carvalho.
 **Discordância:** Parte da vila agradece a proteção da mansão; outra parte reclama que nada anda no cais sem o aceno de lá de cima.
 **Ditado local:** "Quem sobe a Encosta correndo esqueceu alguma mentira lá embaixo."
+**Subcultura:** Vilas e Estaleiros do East Blue
+**Clima:** Manhãs claras de vento manso, neblina rara e noites frescas nas encostas altas
+**Vizinhos e rotas:** Rota direta para Vila Fuschia e desvio seguro até a Ilha de Sal-Frio
+**Rivalidades:** Famílias mercantes antigas rivalizam com construtores de barcos menores pelas encostas baixas
 
 ## atlas-ilhota-do-casco-de-tartaruga — Ilhota do Casco de Tartaruga
 `mar: East Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3262,3 +3270,33 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Kuro manda pela mansã
 **Marca visível:** A balança antiga com o braço remendado em cobre continua pendurada acima da porta da casa de câmbio.
 **Discordância:** Os mercadores dizem que a balança torta é aviso contra trapaça; os piratas juram que ela ainda pende para quem paga mais.
 **Ditado local:** "Na Balança Torta, só o peso da moeda fala direito."
+
+## COR-ILH-fuschia-cais-baixo — Vila Fuschia (Cais Baixo)
+`mar: East Blue · cultura: Corsários (One Piece) · subcultura: Vilas e Estaleiros do East Blue · tier: E–D · tipo: ilha · coleção: CORSARIOS_ILHAS`
+**Autoridade:** Prefeito calmo e assembleia de pescadores
+**Economia:** Peixe fresco, farinha, leite de fazenda e reparo simples de bote
+**Conflito atual:** Jovens sonhando em zarpar enfrentam o medo dos mais velhos diante de bandos errantes.
+**História:** Enseada mansa aos pés de morros verdes, famosa pelo moinho antigo e pelo balcão acolhedor da taverna de madeira.
+**Clima e vizinhos:** Clima ameno de sol claro e vento curto vindo do morro; duas luas curtas de Cocoyasi e Loguetown.
+**Rivalidades:** Rivalidade amigável com vilas vizinhas nas regatas de bote e desconfiança de navios grandes demais.
+**Fonte:** onepiece.fandom.com/wiki/Foosha_Village
+
+## COR-ILH-cocoyasi-pomares — Vila Cocoyasi (Pomares da Costa)
+`mar: East Blue · cultura: Corsários (One Piece) · subcultura: Vilas e Estaleiros do East Blue · tier: D–C · tipo: ilha · coleção: CORSARIOS_ILHAS`
+**Autoridade:** Conselho comunitário após anos de cobrança dura
+**Economia:** Tangerinas doces, sal marinho e cartas costeiras
+**Conflito atual:** A reconstrução da estrada até a baía cobra suor e ainda traz memórias ruins de cobranças antigas.
+**História:** Morros cobertos por pomares alaranjados descendo até um cais pequeno onde crianças correm descalças.
+**Clima e vizinhos:** Verão longo de cheiro cítrico e brisa úmida; rota costeira direta para Vila do Laranjal.
+**Rivalidades:** Abertura cautelosa para forasteiros depois de anos sob tirania; orgulho feroz da colheita própria.
+**Fonte:** onepiece.fandom.com/wiki/Cocoyasi_Village
+
+## COR-ILH-loguetown-praca-alta — Loguetown (Praça do Primeiro Rumo)
+`mar: East Blue · cultura: Corsários (One Piece) · subcultura: Vilas e Estaleiros do East Blue · tier: C–B · tipo: ilha · coleção: CORSARIOS_ILHAS`
+**Autoridade:** Base forte da Marinha controlando os portões da saída
+**Economia:** Suprimentos de viagem, armas comuns, cordame e mapas do Paraíso
+**Conflito atual:** Todos os capitães novatos passam aqui antes da montanha, mas a guarda fecha o cerco em dias de chuva.
+**História:** Cidade clara de pedra com grande praça aberta, torres de aviso e ruas cheias de lojas de navio.
+**Clima e vizinhos:** Céu variável com nuvens rápidas e trovões baixos no fim da estação; vizinha da porta da Grand Line.
+**Rivalidades:** Atrito eterno entre comerciantes que vivem de viajantes e oficiais rígidos que exigem inspeção.
+**Fonte:** onepiece.fandom.com/wiki/Loguetown

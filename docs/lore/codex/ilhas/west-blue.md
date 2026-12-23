@@ -3298,3 +3298,8 @@ Códex: `LOC-011`, `MYS-003`, `ITEM-005`
 **Marca visível:** Uma âncora gigante partida ao meio fincada na pedra da entrada marca o limite onde tiro algum é permitido.
 **Discordância:** Os taverneiros dizem que a Lei da Âncora vale para todo mundo; os novatos descobrem rápido que ela vale mais para quem paga bem.
 **Ditado local:** "Dentro da meia-lua, bebe; passou da pedra, corre."
+**Subcultura:** Vilas e Estaleiros do East Blue
+**Clima:** Neblina fina de manhã, chuva intermitente e vento salgado nas docas de pedra
+**Vizinhos e rotas:** Caminho comum de fuga entre o Porto de Cobre e os canais do West Blue
+**Rivalidades:** Velhos corsários disputam ancoradouros protegidos contra patrulhas corruptas do oeste
+

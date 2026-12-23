@@ -75,3 +75,237 @@
 **Falsificação:** Cópias pintam ferro comum de cinza fosco, mas ficam quentes no sol e não pesam como pedra do mar.
 **Quem procura:** A Marinha da Grand Line e dois traficantes de armas do Novo Mundo.
 **Descrição:** "Uma corrente grossa de ferro escurecido ligada a um pino cinza-azulado frio ao toque. Mesmo sob sol forte, o metal central nunca esquenta."
+
+## COR-ITM-01 — Espada Graduada de Bainha Lacada
+`tipo: arma · sistema: haki · rank: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
+**Tipo:** arma
+**Sistema:** haki
+**Origem:** Porto Kuri (Wano)
+**Quem usa:** Espadachins de cais e oficiais da Marinha.
+**Feito por:** Ferreiros locais
+**Efeito:** Lâmina curva bem equilibrada que segura revestimento de Armamento sem lascar.
+**Custo e limite:** Pede óleo regular contra a maresia e cuidado com sal acumulado na guarda.
+**Falsificação:** A cópia comum vibra frouxo na bainha e perde o brilho perto da ponta.
+**Aparência:** Espada curva com bainha negra polida, guarda circular em bronze simples e cordão de algodão cru gasto no cabo.
+**Fonte:** onepiece.fandom.com/wiki/Meito
+
+## COR-ITM-02 — Bastão de Madeira Maciça com Ponta de Ferro
+`tipo: arma · sistema: haki · rank: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
+**Tipo:** arma
+**Sistema:** haki
+**Origem:** Loguetown
+**Quem usa:** Vigilantes de cais e marinheiros jovens.
+**Feito por:** Carpinteiros de porto
+**Efeito:** Haste comprida usada para afastar abordagens sem derramar sangue desnecessário.
+**Custo e limite:** Pesado em cabine baixa e lento diante de esgrima curta.
+**Falsificação:** Falsificações usam miolo oco que racha na primeira batida contra escudo.
+**Aparência:** Bastão longo de madeira clara marcada por uso diário, ponteiras de ferro escurecido e tiras finas de couro na pega.
+**Fonte:** adaptacao/corsarios
+
+## COR-ITM-03 — Algemas de Kairouseki da Marinha
+`tipo: artefato · sistema: haki · rank: S · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
+**Tipo:** artefato
+**Sistema:** haki
+**Origem:** Impel Down
+**Quem usa:** Quartéis da Marinha e carcereiros de alto escalão.
+**Feito por:** Fundições do Governo Mundial
+**Efeito:** Em contato contínuo com a pele, desliga os poderes de Akuma no Mi e drena as forças do portador da fruta.
+**Custo e limite:** Não afeta quem não comeu fruta nem desliga Haki puro sem fruta; extremamente raras e vigiadas.
+**Falsificação:** A versão falsa pesa igual a chumbo comum e não esfria a palma ao contato.
+**Aparência:** Par grosso de algemas cinzentas foscas com rebites quadrados, corrente curta reforçada e fecho pesado sem enfeite.
+**Fonte:** onepiece.fandom.com/wiki/Seastone
+
+## COR-ITM-04 — Concha Dial de Vento Guardado
+`tipo: ferramenta · sistema: haki · rank: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
+**Tipo:** ferramenta
+**Sistema:** haki
+**Origem:** Ateliê dos Dials (Ilhas do Céu)
+**Quem usa:** Pilotos de nuvem e navegadores.
+**Feito por:** Artesãos celestes
+**Efeito:** Solta rajada limpa de ar quando apertada, útil para empurrar velas ou limpar fumaça.
+**Custo e limite:** Gasta a carga após disparos seguidos e precisa ficar dias aberta ao vento alto.
+**Falsificação:** Concha comum de praia não guarda pressão nem emite assobio baixo ao sacudir.
+**Aparência:** Concha branca em espiral perfeita, lisa na base e amarrada por tiras estreitas de couro claro com pequeno tampão de madeira.
+**Fonte:** onepiece.fandom.com/wiki/Dials
+
+## COR-ITM-05 — Concha Dial de Impacto Curto
+`tipo: arma · sistema: haki · rank: B · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
+**Tipo:** arma
+**Sistema:** haki
+**Origem:** Praia dos Anjos (Ilhas do Céu)
+**Quem usa:** Guerreiros das ruínas e capitães experientes.
+**Feito por:** Artesãos celestes
+**Efeito:** Guarda energia de um impacto direto e devolve quando pressionada contra madeira ou alvo.
+**Custo e limite:** Trinca o pulso de quem dispara sem faixa grossa ou preparo muscular.
+**Falsificação:** A imitação aquece demais na palma antes mesmo de absorver qualquer batida.
+**Aparência:** Concha compacta de tons creme e âmbar escuro, envolta em faixas de pano grosso para proteger os dedos no disparo.
+**Fonte:** onepiece.fandom.com/wiki/Dials
+
+## COR-ITM-06 — Log Pose de Uma Agulha
+`tipo: ferramenta · sistema: haki · rank: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
+**Tipo:** ferramenta
+**Sistema:** haki
+**Origem:** Porto da Fumaça Branca
+**Quem usa:** Navegadores da Grand Line.
+**Feito por:** Relojoeiros do Paraíso
+**Efeito:** Fixa o campo magnético da ilha atual e aponta o rumo da próxima sem depender do norte.
+**Custo e limite:** Inútil no Novo Mundo onde as ilhas alternam magnetismo, e demora a carregar em cada escala.
+**Falsificação:** O vidro barato embassa fácil e a agulha balança sem parar perto de facas comuns.
+**Aparência:** Pulseira de couro escuro segurando uma esfera de vidro límpido onde uma agulha fina de cobre repousa dentro de líquido claro.
+**Fonte:** onepiece.fandom.com/wiki/Log_Pose
+
+## COR-ITM-07 — Log Pose de Três Agulhas
+`tipo: ferramenta · sistema: haki · rank: A · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
+**Tipo:** ferramenta
+**Sistema:** haki
+**Origem:** Sabaody
+**Quem usa:** Capitães do Novo Mundo.
+**Feito por:** Mestres de navegação do Novo Mundo
+**Efeito:** Mostra ao mesmo tempo três destinos possíveis, indicando o mais instável pela vibração.
+**Custo e limite:** Custa caro para consertar e pode confundir marinheiros sem experiência em tempestade.
+**Falsificação:** As cópias têm agulhas soldadas no mesmo eixo que giram juntas sem reagir ao mar.
+**Aparência:** Caixa estreita de latão fosco presa ao pulso por duas fivelas, exibindo três esferas alinhadas com agulhas finas e móveis.
+**Fonte:** onepiece.fandom.com/wiki/Log_Pose
+
+## COR-ITM-08 — Bússola Eterna em Estojo de Cobre
+`tipo: reliquia · sistema: haki · rank: B · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
+**Tipo:** reliquia
+**Sistema:** haki
+**Origem:** Water Seven
+**Quem usa:** Oficiais da Marinha e contrabandistas.
+**Feito por:** Cartógrafos veteranos
+**Efeito:** Aponta sempre para uma única ilha gravada no vidro, permitindo furar escalas inteiras.
+**Custo e limite:** Não ajuda a desviar de tempestades nem revela monstros no caminho.
+**Falsificação:** Sem o selo raspado no fundo do cobre, a agulha pode ter sido imantada para desviar navios.
+**Aparência:** Esfera de vidro espesso dentro de estojo octogonal de cobre envelhecido com tampa de dobra e cordão grosso de cânhamo.
+**Fonte:** onepiece.fandom.com/wiki/Eternal_Pose
+
+## COR-ITM-09 — Resina de Mangue em Barril Selado
+`tipo: ferramenta · sistema: haki · rank: B · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
+**Tipo:** ferramenta
+**Sistema:** haki
+**Origem:** Sabaody
+**Quem usa:** Estaleiros de descida e homens-peixe.
+**Feito por:** Revestidores de fundo
+**Efeito:** Cria bolha resistente em torno do casco inteiro para descer até os recifes abissais.
+**Custo e limite:** Estoura em contato com calor aberto ou lascas afiadas antes de ganhar profundidade.
+**Falsificação:** Resina misturada com cera fica opaca e solta bolhas pequenas ainda na superfície.
+**Aparência:** Barril curto de madeira clara cintado em ferro com tampo encerado e escorrimento translúcido brilhando na junção das aduelas.
+**Fonte:** onepiece.fandom.com/wiki/Yarukiman_Mangrove
+
+## COR-ITM-10 — Den Den Mushi Portátil de Pulso
+`tipo: ferramenta · sistema: haki · rank: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
+**Tipo:** ferramenta
+**Sistema:** haki
+**Origem:** Loguetown
+**Quem usa:** Comandantes, repórteres e batedores.
+**Feito por:** Traficantes e oficiais
+**Efeito:** Caracol mensageiro adaptado para recados curtos entre convés e porto vizinho.
+**Custo e limite:** Pode ter a linha escutada sem filtro e exige folha fresca e água doce para não adormecer.
+**Falsificação:** Conchas ocas pintadas imitam a carcaça, mas não piscam nem vibram ao toque.
+**Aparência:** Pequena criatura de concha listrada azulada presa em bracelete de couro macio, com bocal de latão dobrado na lateral.
+**Fonte:** onepiece.fandom.com/wiki/Den_Den_Mushi
+
+## COR-ITM-11 — Selo de Cera e Carta de Corso
+`tipo: comum · sistema: haki · rank: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
+**Tipo:** comum
+**Sistema:** haki
+**Origem:** Porto da Fumaça Branca
+**Quem usa:** Mercadores, fiscais e corsários.
+**Feito por:** Escrivães navais
+**Efeito:** Documento formal que registra passagem de carga ou autorização de patrulha costeira.
+**Custo e limite:** Perde efeito se o selo trincar ou se o nome do navio divergir do casco.
+**Falsificação:** Papel fino sem marca de água revela rasura quando colocado contra a luz do sol.
+**Aparência:** Pergaminho creme dobrado em três partes e lacrado por disco vermelho grosso de cera com desenho de âncora simples.
+**Fonte:** adaptacao/corsarios
+
+## COR-ITM-12 — Pomada Branca dos Tambores
+`tipo: consumivel · sistema: haki · rank: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
+**Tipo:** consumivel
+**Sistema:** haki
+**Origem:** Ilha dos Tambores
+**Quem usa:** Médicos de bordo e pescadores.
+**Feito por:** Clínicas alpinas
+**Efeito:** Acalma febre de vento gelado, cortes de corda e queimaduras de sol em viagem longa.
+**Custo e limite:** Não fecha feridas profundas de espada nem cura venenos raros.
+**Falsificação:** A mistura falsificada tem cheiro forte de sebo velho em vez de pinho e gengibre.
+**Aparência:** Pote pequeno de cerâmica clara vedado com tampa de cortiça e pano azul, contendo pasta espessa esbranquiçada de brilho suave.
+**Fonte:** onepiece.fandom.com/wiki/Drum_Island
+
+## COR-ITM-13 — Pão Duro de Navio em Lata
+`tipo: consumivel · sistema: haki · rank: E · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
+**Tipo:** consumivel
+**Sistema:** haki
+**Origem:** Vila Fuschia
+**Quem usa:** Todas as tripulações dos Blues.
+**Feito por:** Padeiros do cais
+**Efeito:** Mantimento seco que atravessa meses de maresia sem estragar dentro da despensa.
+**Custo e limite:** Exige água ou caldo para mastigar sem ferir o céu da boca.
+**Falsificação:** Se a lata ranger inchada ou soltar ar azedo, a umidade já estragou tudo.
+**Aparência:** Lata quadrada de folha-de-flandres sem rótulo, amassada nas quinas, mostrando biscoitos quadrados secos e pálidos em seu interior.
+**Fonte:** adaptacao/corsarios
+
+## COR-ITM-14 — Sopa Engarrafada de Algas do Recife
+`tipo: consumivel · sistema: haki · rank: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
+**Tipo:** consumivel
+**Sistema:** haki
+**Origem:** Porto das Bolhas Duplas
+**Quem usa:** Mergulhadores e guardas de bolha.
+**Feito por:** Cozinheiros ryugu
+**Efeito:** Recarrega o fôlego e aquece o corpo depois de mergulhos fundos ou chuva fria.
+**Custo e limite:** Estraga depressa se ficar aberta sob o sol forte do meio-dia.
+**Falsificação:** Caldo verdadeiro forma fio espesso verde-escuro quando sacudido dentro do vidro.
+**Aparência:** Garrafa baixa de vidro verde grosso fechada com rolha encerada, cheia de líquido escuro com pequenos pedaços de alga.
+**Fonte:** adaptacao/corsarios
+
+## COR-ITM-15 — Leme Reserva de Carvalho Gigante
+`tipo: peca_navio · sistema: haki · rank: A · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
+**Tipo:** peca_navio
+**Sistema:** haki
+**Origem:** Elbaf
+**Quem usa:** Frotas grandes e estaleiros de Water Seven.
+**Feito por:** Mestres carpinteiros gigantes
+**Efeito:** Aguenta ondas brutais do Novo Mundo sem partir o eixo em curva fechada.
+**Custo e limite:** Exige ferragens pesadas e espaço largo no convés traseiro para instalação.
+**Falsificação:** Madeira comum envernizada afunda mais devagar na água salgada e racha sob torção.
+**Aparência:** Roda de leme maciça de madeira escura com aros de bronze escurecido, cavilhas grossas e punhos polidos pelo suor.
+**Fonte:** adaptacao/corsarios
+
+## COR-ITM-16 — Âncora Curta de Aço Negro
+`tipo: peca_navio · sistema: haki · rank: B · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
+**Tipo:** peca_navio
+**Sistema:** haki
+**Origem:** Ilha do Estaleiro de Basalto
+**Quem usa:** Navios de guerra e corsários.
+**Feito por:** Ferreiros de basalto
+**Efeito:** Crava firme até em corrente forte sem arrastar o casco contra recifes.
+**Custo e limite:** Dobra o esforço para recolher quando o vento vira de repente.
+**Falsificação:** Ferro fundido barato mostra bolhas porosas perto da argola principal.
+**Aparência:** Âncora compacta e muito pesada de ferro quase preto, com patas largas e argola espessa coberta de cracas leves.
+**Fonte:** adaptacao/corsarios
+
+## COR-ITM-17 — Luneta de Latão com Lente de Sal
+`tipo: ferramenta · sistema: haki · rank: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
+**Tipo:** ferramenta
+**Sistema:** haki
+**Origem:** Encosta de Syrup
+**Quem usa:** Vigias de cesto e navegadores.
+**Feito por:** Ópticos costeiros
+**Efeito:** Alcança sinais de bandeira e formações de nuvem bem antes da costa aparecer.
+**Custo e limite:** A água salgada deixa a borda turva se não for limpa com pano seco.
+**Falsificação:** Lentes de garrafa distorcem mastros distantes em linhas curvas nas bordas.
+**Aparência:** Luneta retrátil de três tubos de latão amarelado, envolvida em capa de couro marrom com cordão para pendurar no pescoço.
+**Fonte:** adaptacao/corsarios
+
+## COR-ITM-18 — Bainha do Sino Antigo (Fragmento Dourado)
+`tipo: reliquia · sistema: haki · rank: SS · cultura: Corsários (One Piece) · coleção: CORSARIOS_ITENS`
+**Tipo:** reliquia
+**Sistema:** haki
+**Origem:** Vila dos Guerreiros das Ruínas de Ouro
+**Quem usa:** Guardiões das ruínas e colecionadores raros.
+**Feito por:** Antigos fundidores celestes
+**Efeito:** Quando golpeada com metal, emite nota limpa que acalma animais marinhos próximos por instantes e quebra o silêncio da neblina.
+**Custo e limite:** Não fere ninguém nem substitui arma; o som pode denunciar a posição do navio inteiro a léguas.
+**Falsificação:** Bronze comum pintado produz som curto e fanho que apaga logo após a batida.
+**Aparência:** Lasca curva de ouro fosco cravejada por riscos geométricos antigos, amarrada a cordão grosso de cânhamo branco gasto.
+**Fonte:** onepiece.fandom.com/wiki/Shandorian_Golden_Belfry_Bell

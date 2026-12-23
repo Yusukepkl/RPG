@@ -18,6 +18,7 @@
 **Troca:** Corsários compram tinta seca e rotas de neblina; clãs compram madeira de carvalho e laranja contra escorbuto.
 **Pelas costas:** "Corsário entra no canal cantando e entrega o rumo para metade do oceano."
 **Cena de porto:** No cais de Sal-Frio, um barqueiro de selos confere o lacre de um caixote enquanto dois marujos corsários discutem se o papel aguenta chuva.
+**História do laço:** Antigos acordos de balsa nos invernos frios garantiram passagem para entregas de papel resistente sem pedágio.
 
 ## Corsários × Conventos de Barreiras
 **Tom:** desconfiança
@@ -25,6 +26,7 @@
 **Troca:** Corsários compram velas de sal e chá calmante; conventos contratam cascos rápidos para evacuar civis.
 **Pelas costas:** "Freira de barreira acha que todo capitão esconde um demônio debaixo do leme."
 **Cena de porto:** No Porto das Tiras de Papel, um imediato corsário negocia licença de atracação falando baixo para não acordar a vigília da priora.
+**História do laço:** Um naufrágio perto do West Blue levou freiras a salvarem marujos corsários, criando respeito cauteloso mas distante.
 
 ## Corsários × Reinos de Grimórios
 **Tom:** rixa
@@ -32,6 +34,7 @@
 **Troca:** Corsários compram cartas bem encadernadas e pão doce do South Blue; plebeus de torre contratam carona discreta para sair da ilha.
 **Pelas costas:** "Mago de torre nunca segurou um cabo molhado e quer mandar na maré."
 **Cena de porto:** Sob a ponte da Ilha das Duas Torres, um bote corsário encosta no escuro para trocar mapas por dois sacos de trigo.
+**História do laço:** Uma frota de torres fechou canais para escunas pequenas duas gerações atrás, deixando mágoa que ainda dura.
 
 ## Corsários × Dojôs da Lâmina Espiritual
 **Tom:** respeito
@@ -39,6 +42,7 @@
 **Troca:** Corsários compram aço bem temperado e faixas de punho; dojôs compram óleo de cedro e peixe salgado.
 **Pelas costas:** "Espadachim de dojô fala pouco, mas quando promete guardar seu barco, ninguém encosta."
 **Cena de porto:** Na Ilha das Lanternas Molhadas, um carpinteiro corsário ajuda um velho artesão a calafetar um bote funerário antes da vazante.
+**História do laço:** Barqueiros funerários devolveram náufragos do norte aos parentes sem exigir recompensa, selando confiança calma.
 
 ## Corsários × Guildas de Caçadores
 **Tom:** comércio
@@ -46,6 +50,7 @@
 **Troca:** Corsários usam estalagens neutras e balanças aferidas; guildas contratam escunas rápidas para levar malotes e licenças.
 **Pelas costas:** "Caçador de contrato só sorri enquanto a moeda ainda está quente na palma."
 **Cena de porto:** Na Bastilha de Escória, um capitão corsário deixa o sabre na portaria enquanto um caçador confere o peso do ouro no balcão.
+**História do laço:** Tratado antigo de porto neutro permite que navios corsários reparem cascos em paz enquanto pagarem taxa justa.
 
 ## Corsários × Serras da Respiração
 **Tom:** respeito
@@ -53,6 +58,7 @@
 **Troca:** Corsários compram carvão limpo, sachês de glicínia e pêssego seco; serras compram ferro bruto e óleo de lamparina.
 **Pelas costas:** "Povo de serra fecha a porta cedo demais, mas tem o melhor carvão do sul."
 **Cena de porto:** Na Cidadela da Forja Salgada, um marujo corsário ajuda a empilhar areia solar correndo antes que a sombra cubra o píer.
+**História do laço:** Na grande seca de carvão do sul, cargueiros corsários mantiveram as forjas solares acesas durante toda a estação.
 
 ## Corsários × Ilhas-Templo de Ki
 **Tom:** aliança
@@ -60,6 +66,7 @@
 **Troca:** Corsários compram seda celeste e cápsulas de carga; templos compram temperos, arroz e peças de reparo.
 **Pelas costas:** "Lutador de templo come por quatro, mas limpa o convés inteiro se o mar apertar."
 **Cena de porto:** No Porto do Sino Dourado, uma tripulação corsária aposta queda de braço na barraca de espetinhos com aprendizes do tablado.
+**História do laço:** Pilotos de nuvem e capitães dos Blues dividiram mapas de vento vertical desde os primeiros torneios no porto.
 
 ## Corsários × Fortalezas do Ferro Negro
 **Tom:** desconfiança
@@ -67,6 +74,7 @@
 **Troca:** Corsários entregam sal, couro e pólvora seca; fortalezas vendem correntes pesadas e carne defumada de longa duração.
 **Pelas costas:** "Mercenário do norte só confia em bota grossa e nunca paga antes da carga descer."
 **Cena de porto:** Na Baía das Espadas Enterradas, uma barqueira corsária exige moedas adiantadas antes de soltar a corrente de ferro no trapiche.
+**História do laço:** Um calote de inverno num frete de aço esfriou contratos antigos e obrigou pagamento adiantado no norte.
 
 ## Corsários × Oficinas da Troca
 **Tom:** comércio
@@ -74,6 +82,7 @@
 **Troca:** Corsários levam minério e sucata fina; oficinas entregam próteses leves, engrenagens e óleo anticongelante.
 **Pelas costas:** "Alquimista pesa até o bom dia para ver se a troca fecha exata."
 **Cena de porto:** Numa bancada do Porto das Próteses, um timoneiro corsário testa a dobra de um braço de latão segurando uma garrafa de rum.
+**História do laço:** Mestres de prótese salvaram tantos timoneiros feridos que hoje quase toda escuna leva endereço de oficina.
 
 ## Corsários × Atóis dos Despertos
 **Tom:** aliança
@@ -81,6 +90,7 @@
 **Troca:** Corsários levam livros, sabão e linha de rede; atóis fornecem botes sem ferro e práticos de recifes rasos.
 **Pelas costas:** "Gente de atol não pergunta sua recompensa, só se você respeita criança na praia."
 **Cena de porto:** No Atol da Maré Rasa, um marinheiro corsário entrega caixas de giz escolar em troca de peixe fresco e água limpa.
+**História do laço:** Rotas discretas abertas por capitães livres ajudaram famílias inteiras a escapar de batidas em cais hostis.
 
 ## Corsários × Portos de Detetives
 **Tom:** desconfiança
@@ -88,6 +98,7 @@
 **Troca:** Corsários compram capas enceradas, café forte e seguros na Balança de Prata; portos recebem carga de outros mares.
 **Pelas costas:** "No Porto de Cobre, metade quer te prender e a outra metade quer cobrar seguro do roubo."
 **Cena de porto:** Na garoa da Baía da Gárgula, um capitão corsário compra três capas enceradas enquanto um engraxate avisa que a guarda vem dobrando a esquina.
+**História do laço:** Um acordo de seguro marítimo garante cobertura de carga, mas a rixa com fiscais corruptos nunca morreu.
 
 ## Clãs de Selos × Conventos de Barreiras
 **Tom:** aliança
@@ -473,3 +484,12 @@
 **Troca:** Atóis fornecem barcos silenciosos de madeira pura e peixe fresco; portos fornecem capas de chuva, livros usados e jornais.
 **Pelas costas:** "No Porto de Cobre tem cartel demais, mas quando um vigia honesto estende a mão, não solta."
 **Cena de porto:** No Porto de Cobre, uma barqueira de neblina passa um maço de jornais e um aviso de patrulha para uma prima vinda do Refúgio de Raiz-Dura.
+
+## COR-LAC-runeterra — Corsários × Runeterra
+`cultura: Corsários (One Piece) · par: Runeterra · coleção: CORSARIOS_LACOS`
+**Tom:** comércio
+**Motivo:** Águas de Sentina divide tavernas, apostas de dado e gosto por docas rápidas com qualquer bando corsário.
+**Troca:** Corsários compram arpões Buhru, conserto veloz e peças Hextec simples; Runeterra leva sal, pólvora seca e cartas náuticas.
+**Pelas costas:** "Capitão de Sentina jura paz no primeiro gole e vende a âncora no segundo."
+**Cena de porto:** Num trapiche de Loguetown, um artilheiro corsário compara pistolas de latão com uma piloto de Sentina sob chuva fina.
+**História do laço:** A primeira escuna a cruzar o canal até Sentina trouxe laranjas do East Blue e voltou com ferro pesado e histórias de serpentes.
