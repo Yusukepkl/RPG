@@ -4,11 +4,11 @@ Branch oficial: `gemini/lore` (conforme `GEMINI.md`).
 
 ## Fazendo agora
 
-- Sequência de 5 blocos solicitada pelo Jhon na branch `gemini/lore`; bloco 1 (`festas-culturas/`) concluído e enviado no PR aberto.
+- Sequência de 5 blocos solicitada pelo Jhon na branch `gemini/lore`; bloco 2 (`itens-culturas/`) concluído e enviado no PR aberto.
 
 ## Pronto esperando revisão
 
-- **Bloco 1 — Festas e costumes das 12 culturas (`docs/lore/textos/festas-culturas/`):** um commit por cultura, cada arquivo com `## Resumo` de 10 linhas (sem frases repetidas entre arquivos) + 5 blocos `##` de até 180 palavras (2 festas, 1 luto/despedida, 1 costume de comida e 1 superstição de mar), usando ilhas do atlas, épocas por estação/maré, moradores de `pessoas-culturas/`, gafe de forasteiro com custo, impacto no porto e gancho opcional:
+- **Bloco 2 — Itens e relíquias das 12 culturas (`docs/lore/textos/itens-culturas/` — 96 objetos originais):** um commit por cultura, cada arquivo com `## Resumo` de 10 linhas (sem frases duplicadas) + 8 objetos (até 150 palavras cada: 2 armas, 2 ferramentas de ofício, 2 remédios/consumíveis, 1 peça de navio e 1 relíquia), respeitando faixa de rank da região (no máximo 1 item S+ por cultura), ilhas do atlas, anulações nomeadas, sinais de falsificação, quem procura e descrição de 2 frases sem rank nem números de jogo:
   - `corsarios.md`
   - `clas-de-selos.md`
   - `conventos-de-barreiras.md`
@@ -24,6 +24,7 @@ Branch oficial: `gemini/lore` (conforme `GEMINI.md`).
 
 ## Terminado
 
+- **PR #45 (mesclado na `main`):** Bloco 1 — Festas e costumes das 12 culturas em `docs/lore/textos/festas-culturas/`.
 - **PR #44 (mesclado na `main`):** Pessoas comuns das 12 culturas em `docs/lore/textos/pessoas-culturas/` (96 personagens originais).
 - **PR #42 (mesclado na `main`):** Marcos das 11 culturas em `docs/lore/textos/marcos-culturas/` (todas menos `corsarios`, que já tem os marcos do Chapéu de Palha).
 - **PR #39 (mesclado na `main`):** Vozes dos 162 personagens das 12 culturas (`docs/lore/textos/vozes-personagens/`) + correção do rank de Íris Monteiro em `eventos-culturas/fortalezas-ferro-negro.md`.
