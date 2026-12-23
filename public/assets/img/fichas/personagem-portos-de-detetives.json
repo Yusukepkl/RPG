@@ -1,10 +1,90 @@
 [
   {
+    "id": "alfred-pennyworth",
+    "nome": "Alfred Pennyworth",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/portos-de-detetives.md",
+    "aparencia": "Homem idoso magro e muito ereto de pele clara, cabelo grisalho ralo penteado com perfeição, bigode fino aparado e expressão calma e atenta. Veste terno preto impecável de mordomo com gravata borboleta discreta e luvas brancas, equilibrando uma bandeja lisa de prata polida enquanto observa o ambiente. Ao fundo, uma biblioteca escura de mansão com estantes altas e janela de chuva.",
+    "arquivo": null
+  },
+  {
+    "id": "oswald-cobblepot",
+    "nome": "Oswald Cobblepot (Pinguim)",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/portos-de-detetives.md",
+    "aparencia": "Homem baixo e muito atarracado de pele clara, nariz comprido pontudo, cabelo ralo escuro, cartola preta inclinada e monóculo redondo preso no olho. Veste casaco elegante escuro com colete bordado claro e segura um guarda-chuva preto fechado girando a ponta no chão com sorriso cínico. Ao fundo, a entrada iluminada de um clube de tijolos escuros em noite de garoa.",
+    "arquivo": null
+  },
+  {
     "id": "jim-gordon",
     "nome": "Jim Gordon",
     "tipo": "personagem",
     "fonte": "docs/lore/textos/vozes-personagens/portos-de-detetives.md",
     "aparencia": "Homem de meia-idade com rosto cansado e firme, bigode espesso castanho-grisalho e óculos redondos de aro fino molhados de garoa. Veste sobretudo bege gasto sobre gravata escura, chapéu de feltro úmido e distintivo liso de latão no peito. Uma mão ajeita os óculos enquanto a outra segura a aba do chapéu. Fundo simples de cais chuvoso com tijolo escuro e luz morna de lampião.",
     "arquivo": "assets/img/personagens/jim-gordon.webp"
+  },
+  {
+    "id": "harley-quinn",
+    "nome": "Harley Quinn",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/portos-de-detetives.md",
+    "aparencia": "Jovem mulher ágil de pele clara pálida, sorriso travesso e cabelo loiro preso em duas marias-chiquinhas longas com pontas pintadas de azul e vermelho. Veste jaqueta curta clara sobre camiseta simples e calça prática, apoiando uma grande marreta de madeira decorada no ombro enquanto faz uma meia-volta animada. Ao fundo, uma rua úmida de porto com vitrines coloridas sob neblina.",
+    "arquivo": null
+  },
+  {
+    "id": "coringa",
+    "nome": "Coringa",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/portos-de-detetives.md",
+    "aparencia": "Homem muito magro e alto de pele alva pintada, cabelo verde curto penteado para trás, boca desenhada em sorriso largo vermelho e olhar agitado. Veste terno roxo de tecido bom sobre colete verde com flor pequena na lapela, batendo palmas devagar inclinando a cabeça de lado. Ao fundo, um beco úmido iluminado por postes amarelos de gás.",
+    "arquivo": null
+  },
+  {
+    "id": "selina-kyle",
+    "nome": "Selina Kyle (Mulher-Gato)",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/portos-de-detetives.md",
+    "aparencia": "Jovem mulher esguia e flexível de pele clara, olhos verdes espertos e cabelo preto muito curto bem aparado. Veste roupa preta fechada simples de couro prático com óculos de proteção claros erguidos na cabeça, apoiando o peso num pé enquanto segura um chicote enrolado na cintura. Ao fundo, um telhado úmido de pedra acima da baía enevoada à noite.",
+    "arquivo": null
+  },
+  {
+    "id": "dick-grayson",
+    "nome": "Dick Grayson",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/portos-de-detetives.md",
+    "aparencia": "Jovem adulto atlético de pele clara, olhos azuis alegres, cabelo preto curto despenteado e sorriso aberto de quem gosta de conversar. Veste jaqueta azul-escura simples de manga comprida sobre calça escura prática, girando dois bastões lisos curtos entre os dedos ágeis. Ao fundo, uma plataforma alta de cais ao entardecer com guindastes escuros ao longe.",
+    "arquivo": null
+  },
+  {
+    "id": "arqueiro-verde",
+    "nome": "Arqueiro Verde (Oliver Queen)",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/portos-de-detetives.md",
+    "aparencia": "Homem adulto atlético de pele clara, cabelo loiro curto bagunçado, cavanhaque pontudo bem aparado e olhar firme. Veste casaco verde com capuz aberto sobre túnica prática e aljava cheia nas costas, puxando uma flecha enquanto apoia o arco curvo de madeira no ombro. Ao fundo, o topo de um armazém costeiro com céu limpo azul-acinzentado.",
+    "arquivo": null
+  },
+  {
+    "id": "john-constantine",
+    "nome": "John Constantine",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/portos-de-detetives.md",
+    "aparencia": "Homem adulto magro de pele clara, rosto marcado por noites sem dormir, barba rala, cabelo loiro bagunçado e olhar irônico. Veste sobretudo bege amassado sobre camisa branca frouxa e gravata vermelha torta, protegendo a chama de um isqueiro com a mão para acender um cigarro na garoa. Ao fundo, uma viela de pedra cinzenta com portas fechadas à noite.",
+    "arquivo": null
+  },
+  {
+    "id": "exterminador",
+    "nome": "Exterminador (Slade Wilson)",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/portos-de-detetives.md",
+    "aparencia": "Homem de meia-idade alto e muito musculoso de pele clara, cabelo grisalho curto, barba branca aparada e tapa-olho escuro no olho direito. Veste armadura tática escura e alaranjada sem texto ou marca, ajustando a luva de couro enquanto descansa a mão no cabo da espada nas costas. Ao fundo, uma ponte metálica de cais molhada pela neblina fria.",
+    "arquivo": null
+  },
+  {
+    "id": "bruce-wayne",
+    "nome": "Bruce Wayne (Batman)",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/portos-de-detetives.md",
+    "aparencia": "Homem adulto alto e muito musculoso de pele clara com maxilar firme, usando máscara escura de orelhas pontudas cobrindo olhos e cabelos e deixando o queixo sério visível. Veste armadura cinza-escura lisa e capa comprida preta fechada em volta dos ombros enquanto mede a saída de longe. Ao fundo, o alto de uma gárgula de pedra em noite de chuva.",
+    "arquivo": null
   }
 ]

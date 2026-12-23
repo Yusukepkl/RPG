@@ -1,0 +1,66 @@
+[
+  {
+    "id": "fio-de-aco-de-tres-nos",
+    "nome": "Fio de Aço de Três Nós",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/clas-de-selos.md",
+    "aparencia": "Carretel compacto de madeira escura polida visto de lado no centro, enrolado com voltas muito finas de fio metálico prateado quase translúcido. Na ponta estendida, três nós pequenos e bem espaçados marcam o trecho de apoio. Nenhum risco ou texto no objeto. Repousa inteiro e sozinho sobre pergaminho envelhecido e madeira escura sob luz fria lateral.",
+    "arquivo": null
+  },
+  {
+    "id": "kunai-de-lamina-oca",
+    "nome": "Kunai de Lâmina Oca",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/clas-de-selos.md",
+    "aparencia": "Faca curta de arremesso em aço escuro fosco, em formato de folha estreita, vista inteira em diagonal. Argola circular larga na base e cabo cilíndrico de metal com rosca fina visível e tira discreta de pano cinza enrolada. Sem inscrições nem ornamentos. Objeto isolado sobre tábuas escuras de madeira iluminadas lateralmente por luz quente suave.",
+    "arquivo": null
+  },
+  {
+    "id": "prensa-portatil-de-papel-selo",
+    "nome": "Prensa Portátil de Papel-Selo",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/clas-de-selos.md",
+    "aparencia": "Pequena prensa portátil formada por duas tábuas grossas e planas de cerejeira avermelhada unidas por quatro parafusos de latão gasto nos cantos. Entre as pranchas aparece a borda de uma folha branca bem prensada e traços leves de cinza limpa. Objeto inteiro visto em três quartos sobre madeira escura, sem texto nem marcas escritas.",
+    "arquivo": null
+  },
+  {
+    "id": "pincel-de-cerda-de-areia",
+    "nome": "Pincel de Cerda de Areia",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/clas-de-selos.md",
+    "aparencia": "Pincel esguio e longo de caligrafia com cabo de bambu tostado marrom-claro e virola fina de metal fosco. Cerdas firmes e afiladas em tom dourado de areia seca, levemente escuras na ponta pelo uso antigo. Repousa sozinho na diagonal sobre pergaminho creme enrolado e madeira escura, sem mãos, letras ou gotas borradas.",
+    "arquivo": null
+  },
+  {
+    "id": "pilula-de-raiz-de-gengibre-e-sal",
+    "nome": "Pílula de Raiz de Gengibre e Sal",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/clas-de-selos.md",
+    "aparencia": "Tubo estreito de bambu seco com tampa removida encostada ao lado, acompanhado de seis bolinhas pequenas e uniformes de cor marrom-escura espalhadas diante da abertura. Textura fosca e seca, sem rótulo escrito nem selo legível. Objeto centralizado sobre pergaminho envelhecido e tábua de madeira escura sob luz quente serena.",
+    "arquivo": null
+  },
+  {
+    "id": "pomada-de-cinza-de-folha-fria",
+    "nome": "Pomada de Cinza de Folha Fria",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/clas-de-selos.md",
+    "aparencia": "Pote baixo e largo de barro cinzento queimado, sem tampa desenhada, com lacre de cera pálida parcialmente quebrado na borda e pasta densa esverdeada-cinza visível dentro. Pequena espátula lisa de bambu apoiada de lado. Objeto inteiro e sozinho sobre madeira escura sob iluminação lateral clara, sem escrita nem símbolos no barro.",
+    "arquivo": null
+  },
+  {
+    "id": "vela-de-tecido-de-nevoa",
+    "nome": "Vela de Tecido de Névoa",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/clas-de-selos.md",
+    "aparencia": "Vela náutica triangular dobrada e parcialmente aberta em leque sobre tábuas escuras, feita de algodão fosco manchado em camadas suaves de cinza, branco sujo e névoa. Costuras reforçadas com ilhós de latão opaco nos cantos e corda fina presa. Repousa inteira e sozinha sem mastro nem texto, sob iluminação difusa e fria.",
+    "arquivo": null
+  },
+  {
+    "id": "selo-shinobi-de-lacracao-em-bronze",
+    "nome": "Selo Shinobi de Lacração em Bronze",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/clas-de-selos.md",
+    "aparencia": "Sinete pesado e compacto de bronze escuro com base quadrada espessa e pegador superior em arco gasto pelo toque contínuo. Na borda inferior visível em ângulo aparecem sulcos geométricos fechados e leves vestígios de tinta preta seca, sem caracteres legíveis. Repousa sozinho sobre pergaminho envelhecido e madeira escura sob luz quente.",
+    "arquivo": null
+  }
+]

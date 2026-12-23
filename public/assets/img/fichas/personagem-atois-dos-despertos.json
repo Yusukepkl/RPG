@@ -1,0 +1,122 @@
+[
+  {
+    "id": "jubileu",
+    "nome": "Jubileu",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/atois-dos-despertos.md",
+    "aparencia": "Adolescente ágil de pele clara e traços orientais, cabelo preto curto bagunçado e sorriso travesso enquanto masca chiclete. Veste jaqueta amarela larga aberta sobre camiseta escura e calção simples com luvas curtas rosadas, soltando pequenas faíscas coloridas entre os dedos. Ao fundo, uma esquina ensolarada de porto movimentado cheia de barracas e roupas no varal.",
+    "arquivo": null
+  },
+  {
+    "id": "kitty-pryde",
+    "nome": "Kitty Pryde",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/atois-dos-despertos.md",
+    "aparencia": "Adolescente esguia de pele clara, olhos castanhos vivos e cabelo castanho comprido preso num rabo-de-cavalo alto com pequena franja solta. Veste jaqueta clara prática de mangas dobradas sobre calça escura, apoiando a palma contra uma parede grossa de madeira onde a ponta dos dedos parece atravessar de leve. Ao fundo, o corredor iluminado de uma casa costeira simples.",
+    "arquivo": null
+  },
+  {
+    "id": "homem-de-gelo",
+    "nome": "Homem de Gelo (Bobby Drake)",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/atois-dos-despertos.md",
+    "aparencia": "Jovem atlético de pele clara, cabelo castanho curto espetado e sorriso bem-humorado de sobrancelha erguida. Veste camiseta clara simples sob jaqueta azul-escura aberta e calça leve, girando uma pequena bola branca de neve na palma da mão mesmo sob calor forte. Ao fundo, um trapiche ensolarado de praia clara sob céu azul aberto de verão.",
+    "arquivo": null
+  },
+  {
+    "id": "ciclope",
+    "nome": "Ciclope (Scott Summers)",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/atois-dos-despertos.md",
+    "aparencia": "Homem jovem alto e atlético de pele clara, cabelo castanho curto bem cortado e postura reta de quem lidera em campo. Veste jaqueta escura simples de couro sobre camisa azul e usa um visor retangular fino dourado cobrindo os olhos inteiros, tocando a lateral dele com dois dedos. Ao fundo, um pátio aberto de pedra sob céu limpo.",
+    "arquivo": null
+  },
+  {
+    "id": "vampira",
+    "nome": "Vampira (Rogue)",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/atois-dos-despertos.md",
+    "aparencia": "Jovem mulher esguia de pele clara, olhos verdes firmes e cabelo castanho volumoso marcado por uma grossa mecha branca na testa. Veste jaqueta curta marrom sobre blusa verde-escura, calça prática e longas luvas amarelas de couro, ajustando um punho enquanto mantém as mãos afastadas do corpo. Ao fundo, uma varanda arborizada de madeira pintada em manhã calma.",
+    "arquivo": null
+  },
+  {
+    "id": "noturno",
+    "nome": "Noturno (Kurt Wagner)",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/atois-dos-despertos.md",
+    "aparencia": "Homem jovem ágil de pele azul profunda aveludada, olhos amarelos luminosos, orelhas pontudas, mãos e pés de três dedos e cauda fina comprida terminando em ponta triangular. Veste traje escuro leve com gola vermelha simples, apoiado num pé sobre um caixote enquanto faz pequena reverência sorrindo. Ao fundo, um telhado alto de pedra ao entardecer.",
+    "arquivo": null
+  },
+  {
+    "id": "colossus",
+    "nome": "Colossus",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/atois-dos-despertos.md",
+    "aparencia": "Homem muito alto e extremamente musculoso com corpo inteiro revestido de metal cinza-prateado articulado em faixas suaves, olhos claros gentis e cabelo preto muito curto quadrado. Veste camisa clara sem mangas rasgada nos ombros e calça escura simples, fechando as mãos enormes com cuidado para não amassar um caderno pequeno. Ao fundo, um jardim calmo de escola com árvores verdes.",
+    "arquivo": null
+  },
+  {
+    "id": "gambit",
+    "nome": "Gambit",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/atois-dos-despertos.md",
+    "aparencia": "Homem jovem alto e esguio de pele clara, cabelo castanho bagunçado até o pescoço, barba fina rala e olhos avermelhados em sorriso confiante. Veste casaco comprido marrom de couro aberto sobre traje escuro e luvas sem dedos, fazendo uma carta de baralho brilhar com leve aura rosada girar entre os dedos. Ao fundo, uma doca movimentada ao cair da tarde.",
+    "arquivo": null
+  },
+  {
+    "id": "mistica",
+    "nome": "Mística",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/atois-dos-despertos.md",
+    "aparencia": "Mulher atlética de pele inteiramente azul clara lisa, cabelos vermelhos curtos penteados para trás e olhos amarelos frios sem pupilas marcadas. Veste vestido longo branco simples de corte reto com cinto largo claro, inclinando a cabeça com sorriso curto e ambíguo. Ao fundo, uma rua úmida de tijolos antigos sob luz baixa de fim de tarde.",
+    "arquivo": null
+  },
+  {
+    "id": "dentes-de-sabre",
+    "nome": "Dentes de Sabre",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/atois-dos-despertos.md",
+    "aparencia": "Homem imenso e muito musculoso de pele bronzeada, rosto largo com grandes costeletas loiras desgrenhadas, cabelo longo claro bagunçado e sorriso feroz mostrando caninos pontudos. Veste casaco grosso marrom de gola peluda sobre roupa escura de caça, estalando o pescoço largo com postura ameaçadora. Ao fundo, uma mata fechada de pinheiros nevados sob céu cinzento.",
+    "arquivo": null
+  },
+  {
+    "id": "tempestade",
+    "nome": "Tempestade (Ororo)",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/atois-dos-despertos.md",
+    "aparencia": "Mulher alta e altiva de pele negra escura, olhos claros serenos e longos cabelos brancos esvoaçantes na brisa. Veste traje escuro simples com capa longa presa nos ombros e pequenos braceletes dourados lisos, erguendo o rosto para nuvens carregadas enquanto o vento agita seu manto. Ao fundo, um penhasco aberto diante do oceano azul profundo antes da chuva.",
+    "arquivo": null
+  },
+  {
+    "id": "logan",
+    "nome": "Logan (Wolverine)",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/atois-dos-despertos.md",
+    "aparencia": "Homem baixo e muito atarracado de pele bronzeada clara, ombros imensos, cabelo preto despenteado em pontas laterais altas, costeletas espessas e olhar endurecido. Veste camisa xadrez gasta sob jaqueta marrom pesada de couro e fecha os punhos onde três pequenas lâminas de aço despontam curtas entre os nós dos dedos. Ao fundo, o balcão de uma taverna rústica de madeira.",
+    "arquivo": null
+  },
+  {
+    "id": "jean-grey",
+    "nome": "Jean Grey",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/atois-dos-despertos.md",
+    "aparencia": "Mulher alta e esguia de pele clara, olhos verdes tranquilos e longos cabelos ruivos-alaranjados soltos nas costas. Veste jaqueta verde simples sobre camisa clara de gola alta e calça escura, encostando dois dedos delicadamente numa têmpora enquanto respira fundo de olhos quase fechados. Ao fundo, um pátio silencioso de cerejeiras ao sol suave da tarde.",
+    "arquivo": null
+  },
+  {
+    "id": "charles-xavier",
+    "nome": "Charles Xavier",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/atois-dos-despertos.md",
+    "aparencia": "Homem de meia-idade de porte sereno e pele clara, cabeça inteiramente careca, rosto limpo e olhar muito atento e acolhedor. Veste terno escuro simples com colete e gravata discreta, sentado em cadeira de rodas metálica de encosto baixo com as mãos apoiadas nos braços da cadeira. Ao fundo, um escritório espaçoso cheio de estantes de livros e janela ensolarada.",
+    "arquivo": null
+  },
+  {
+    "id": "magneto",
+    "nome": "Magneto",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/atois-dos-despertos.md",
+    "aparencia": "Homem idoso alto e firme de pele clara, cabelos prateados curtos penteados para trás e sobrancelhas grossas marcando olhar determinado. Veste armadura vermelha e roxa de placas lisas com capa longa presa nos ombros e luvas escuras, erguendo a palma aberta fazendo pequenas moedas e pregos flutuarem no ar. Ao fundo, um atol de aço curvo acima da água cinzenta.",
+    "arquivo": null
+  }
+]

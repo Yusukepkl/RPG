@@ -1,0 +1,66 @@
+[
+  {
+    "id": "geraldo-siqueira",
+    "nome": "Geraldo Siqueira",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/textos/pessoas-culturas/fortalezas-ferro-negro.md",
+    "aparencia": "Idoso robusto de ombros largos de setenta anos, pele clara avermelhada, barba branca curta e mãos grossas calejadas. Expressão severa e paciente. Veste camisa de flanela xadrez escura, avental pesado de couro tratado e óculos simples de trabalho. Segura um furador de cabo de chifre e uma correia grossa de armadura com fivela de ferro. Fundo quente de oficina pequena com peles curtidas e fogão baixo.",
+    "arquivo": null
+  },
+  {
+    "id": "vanda-correia",
+    "nome": "Vanda Correia",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/textos/pessoas-culturas/fortalezas-ferro-negro.md",
+    "aparencia": "Mulher enxuta de quarenta e cinco anos, pele clara pálida, cabelo preto com mechas grisalhas preso sob touca simples de linho e olheiras fundas de pouco sono. Expressão direta e firme. Veste casaco grosso escuro sobre vestido prático cinza e avental branco gasto. Segura uma agulha curva aquecida acima de uma chama pequena e rolos de linho. Fundo simples de enfermaria de pedra com prateleiras de ervas.",
+    "arquivo": null
+  },
+  {
+    "id": "igor-machado",
+    "nome": "Igor Machado",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/textos/pessoas-culturas/fortalezas-ferro-negro.md",
+    "aparencia": "Menino de onze anos, corado do frio e de bochechas redondas, pele parda clara, cabelo castanho espetado sob gorro de lã marrom. Veste casaco acolchoado simples cinza, cachecol escuro e botas gastas. Carrega dois baldes de madeira cheios de água limpa, sorrindo com esforço animado. Fundo frio de entrada de mina de pedra com lanterna pendurada em trave de madeira.",
+    "arquivo": null
+  },
+  {
+    "id": "marlene-nunes",
+    "nome": "Marlene Nunes",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/textos/pessoas-culturas/fortalezas-ferro-negro.md",
+    "aparencia": "Mulher forte de trinta e seis anos, estatura média, pele morena clara, cabelo ruivo-castanho trançado com lenço preto e rosto curtido de vento frio. Veste capa pesada impermeável cinzenta, luvas sem dedos e botas de couro grosso. Apoia o braço numa corrente de ferro e mantém um saco pequeno de sal amarrado atrás do assento. Fundo frio de cais cinzento com pilhas de barras metálicas.",
+    "arquivo": null
+  },
+  {
+    "id": "gervasio-caldas",
+    "nome": "Gervásio Caldas",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/textos/pessoas-culturas/fortalezas-ferro-negro.md",
+    "aparencia": "Idoso alto e curvado de sessenta e seis anos, pele clara encardida de poeira de ferro, bigode grisalho caído e cachimbo curto de madeira apagado no canto da boca. Olhar atento e calmo. Veste casaco velho de lã cinza, colete acolchoado e boné gasto. Ergue um lampião de cobre com tela fina para observar a chama. Fundo de entrada escura de galeria de pedra sob neve fina.",
+    "arquivo": null
+  },
+  {
+    "id": "jandira-campos",
+    "nome": "Jandira Campos",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/textos/pessoas-culturas/fortalezas-ferro-negro.md",
+    "aparencia": "Adolescente de dezesseis anos, corpo firme e postura ereta, pele negra média, cabelo crespo preso em coque baixo com lenço cinza e expressão séria e decidida. Veste túnica de couro simples sobre camisa grossa cinza e braçadeiras de pano com sal nos antebraços. Gira a manivela de um rebolo de pedra molhada lavando uma lâmina curta comum. Fundo de oficina fria de pedra com faíscas leves.",
+    "arquivo": null
+  },
+  {
+    "id": "diogo-batista",
+    "nome": "Diogo Batista",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/textos/pessoas-culturas/fortalezas-ferro-negro.md",
+    "aparencia": "Homem forte e calado de trinta e três anos, pele clara barbada, cabelo castanho raspado e expressão fechada e firme. Veste casaco espesso de couro escuro com ombreiras gastas, cachecol preto e luvas grossas de trabalho. Segura firme a manivela de ferro de um guincho pesado com olhos voltados para a frente, nunca para baixo. Fundo de plataforma alta de basalto escuro sob névoa avermelhada.",
+    "arquivo": null
+  },
+  {
+    "id": "neide-farias",
+    "nome": "Neide Farias",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/textos/pessoas-culturas/fortalezas-ferro-negro.md",
+    "aparencia": "Mulher robusta de quarenta e oito anos, pele parda, cabelo castanho preso num lenço xadrez e expressão franca de quem negocia duro. Veste camisa clara grossa, colete acolchoado marrom e avental encardido de fumaça. Segura uma tábua com tiras escuras de carne salgada recém-defumada e faca curta de cozinha. Fundo quente de defumadouro simples com chaminé de pedra soltando fumaça leve.",
+    "arquivo": null
+  }
+]

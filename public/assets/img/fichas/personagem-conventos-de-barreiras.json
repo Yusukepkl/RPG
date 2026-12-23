@@ -1,0 +1,98 @@
+[
+  {
+    "id": "nobara-kugisaki",
+    "nome": "Nobara Kugisaki",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/conventos-de-barreiras.md",
+    "aparencia": "Adolescente esguia de pele clara, olhos castanhos decididos e cabelo castanho-alaranjado curto e liso na altura do queixo. Veste jaqueta escura simples de botões dourados com saia escura na altura do joelho e cinto prático de couro, girando um martelo pequeno de ferro entre os dedos. Ao fundo, uma rua de pedra ladeada por casas de madeira com toldos claros sob céu nublado.",
+    "arquivo": null
+  },
+  {
+    "id": "panda",
+    "nome": "Panda",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/conventos-de-barreiras.md",
+    "aparencia": "Criatura grande e roliça com aparência de urso bípede de pelagem branca e preta fofa, manchas escuras ao redor dos olhos, postura tranquila e olhar simpático. Veste munhequeiras escuras simples nos antebraços largos e coça a barriga peluda com expressão despreocupada. Ao fundo, o pátio arborizado de um templo antigo com pedras claras e sombra de árvores verdes numa tarde morna.",
+    "arquivo": null
+  },
+  {
+    "id": "yuji-itadori",
+    "nome": "Yuji Itadori",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/conventos-de-barreiras.md",
+    "aparencia": "Adolescente atlético de pele clara, cabelo rosado curto raspado nas laterais e olhos castanhos francos. Veste jaqueta escura fechada de colarinho claro sobre moletom vermelho com capuz caído atrás do pescoço, coçando a bochecha num sorriso aberto antes de firmar os punhos. Ao fundo, uma escadaria de pedra diante de um convento silencioso sob luz limpa de tarde.",
+    "arquivo": null
+  },
+  {
+    "id": "megumi-fushiguro",
+    "nome": "Megumi Fushiguro",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/conventos-de-barreiras.md",
+    "aparencia": "Adolescente alto e magro de pele clara, olhos azul-escuros sérios e cabelo preto espetado para todas as direções. Veste jaqueta escura simples de gola fechada e calça reta combinando, juntando as mãos em ângulo baixo à frente do peito enquanto observa o chão. Ao fundo, um corredor externo de madeira com sombras longas projetadas por lanternas claras no fim de tarde.",
+    "arquivo": null
+  },
+  {
+    "id": "kento-nanami",
+    "nome": "Kento Nanami",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/conventos-de-barreiras.md",
+    "aparencia": "Homem adulto de porte firme e pele clara, cabelo loiro curto bem penteado para o lado, óculos pequenos retangulares escuros sem aro superior e rosto cansado. Veste terno claro impecável sobre camisa azul e gravata amarela lisa de pontinhos escuros, olhando o relógio de pulso com seriedade. Ao fundo, uma sala estreita de escritório com janelas cinzentas de garoa.",
+    "arquivo": null
+  },
+  {
+    "id": "aoi-todo",
+    "nome": "Aoi Todo",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/conventos-de-barreiras.md",
+    "aparencia": "Jovem adulto muito alto e extremamente musculoso de pele clara, cabelo preto raspado dos lados com coque no alto e cicatriz fina horizontal no rosto. Veste jaqueta escura simples aberta no colarinho e calça larga, estalando os ombros largos com as palmas abertas como quem vai bater palmas. Ao fundo, um ginásio aberto de pedra sob luz forte de meio-dia.",
+    "arquivo": null
+  },
+  {
+    "id": "maki-zenin",
+    "nome": "Maki Zenin",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/conventos-de-barreiras.md",
+    "aparencia": "Jovem atlética de pele clara, olhos escuros firmes, cabelo verde-escuro preso num rabo-de-cavalo alto e óculos redondos finos. Veste jaqueta escura simples sobre saia plissada prática e apoia uma haste longa de lança metálica atrás dos ombros enquanto ajusta os óculos. Ao fundo, uma varanda de madeira de dojô com armas de treino guardadas na parede sob céu claro.",
+    "arquivo": null
+  },
+  {
+    "id": "mahito",
+    "nome": "Mahito",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/conventos-de-barreiras.md",
+    "aparencia": "Figura humanoide magra de pele clara pálida, cabelo longo azul-cinzento amarrado atrás em tufos desiguais, olhos de cores diferentes e costuras finas escuras cruzando o rosto e o pescoço. Veste roupa simples de gola larga cinza-escura, inclinando a cabeça com sorriso aberto e palma erguida devagar. Ao fundo, uma passagem subterrânea de tijolo úmido iluminada por lâmpada amarela fraca.",
+    "arquivo": null
+  },
+  {
+    "id": "toji-fushiguro",
+    "nome": "Toji Fushiguro",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/conventos-de-barreiras.md",
+    "aparencia": "Homem adulto alto e muito musculoso de pele clara, olhos escuros frios, cabelo preto curto liso e pequena cicatriz discreta no canto da boca. Veste camiseta preta justa de manga curta sobre calça clara larga com faixa escura na cintura, girando uma adaga curta de cabo simples entre os dedos. Ao fundo, um beco úmido de pedra escura entre muros altos sob fim de tarde.",
+    "arquivo": null
+  },
+  {
+    "id": "yuta-okkotsu",
+    "nome": "Yuta Okkotsu",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/conventos-de-barreiras.md",
+    "aparencia": "Jovem alto e magro de pele clara, olheiras leves, olhos azul-escuros calmos e cabelo preto liso caído sobre a testa. Veste jaqueta branca simples de colarinho alto e calça escura, tocando discretamente um anel liso de metal no dedo enquanto segura a alça da bainha de espada nas costas. Ao fundo, uma praça chuvosa de pedra cinza com árvore seca ao fundo.",
+    "arquivo": null
+  },
+  {
+    "id": "satoru-gojo",
+    "nome": "Satoru Gojo",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/conventos-de-barreiras.md",
+    "aparencia": "Homem alto e esguio de pele clara, cabelo branco curto e espetado para cima e sorriso largo e despreocupado. Veste jaqueta preta reta de gola alta e mantém uma faixa escura grossa sobre os olhos, puxando um canto dela para baixo com um dedo. Ao fundo, um terraço amplo aberto acima de uma cidade de telhados claros sob céu azul limpo.",
+    "arquivo": null
+  },
+  {
+    "id": "ryomen-sukuna",
+    "nome": "Ryomen Sukuna",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/conventos-de-barreiras.md",
+    "aparencia": "Figura masculina alta e musculosa de pele clara, cabelo curto rosado-avermelhado espetado para trás, quatro olhos estreitos e linhas escuras geométricas marcando testa, bochechas e ombros. Veste quimono claro de gola aberta preso com faixa escura larga, apoiando o queixo na mão com sorriso de desprezo absoluto. Ao fundo, um altar de pedra escura cercado por névoa vermelha baixa.",
+    "arquivo": null
+  }
+]

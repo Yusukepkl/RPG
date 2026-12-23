@@ -1,10 +1,66 @@
 [
   {
+    "id": "arpao-de-ponta-salgada",
+    "nome": "Arpão de Ponta Salgada",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/corsarios.md",
+    "aparencia": "Arpão naval pesado visto inteiro na diagonal, com haste longa de madeira escura encerada e ponta de ferro farpada escurecida por sal e graxa. Argola metálica gasta na traseira com pequeno trecho de corda grossa amarrado. Três riscos finos discretos junto à base do ferro. Objeto sozinho sobre tábuas de madeira escura sob luz quente lateral.",
+    "arquivo": null
+  },
+  {
     "id": "sabre-de-tres-ranhuras",
     "nome": "Sabre de Três Ranhuras",
     "tipo": "item",
     "fonte": "docs/lore/textos/itens-culturas/corsarios.md",
     "aparencia": "Sabre naval curto e inteiro em diagonal, com lâmina curva de aço fosco marcada por exatamente três ranhuras finas paralelas perto do dorso e leves riscos de uso. Guarda simples de latão escurecido e cabo enrolado firmemente em corda grossa alcatroada marrom-escura com nó seguro no pomo. O objeto repousa sozinho sobre tábuas de madeira escura de convés sob luz quente lateral de lamparina.",
     "arquivo": "assets/img/itens/sabre-de-tres-ranhuras.webp"
+  },
+  {
+    "id": "martelo-de-calafete-de-cedro",
+    "nome": "Martelo de Calafete de Cedro",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/corsarios.md",
+    "aparencia": "Malho estreito de carpinteiro naval esculpido inteiro em cedro escuro liso, visto em ângulo lateral centralizado. A cabeça alongada apresenta duas marcas circulares gastas de pregos antigos e cantos polidos pelo uso contínuo. Cabo anatômico envolto parcialmente em resina seca opaca. O objeto repousa sozinho sobre pergaminho amarelado e madeira escura, sem mãos nem inscrições.",
+    "arquivo": null
+  },
+  {
+    "id": "agulha-de-bolha-tripla",
+    "nome": "Agulha de Bolha Tripla",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/corsarios.md",
+    "aparencia": "Agulha grossa e inteira de osso claro polido, posicionada no centro sobre madeira escura de bancada. Possui três sulcos estreitos e paralelos percorrendo a haste até a ponta fina, onde restam gotículas secas de resina âmbar brilhante. Olho largo reforçado na extremidade oposta. Objeto isolado sob luz suave amarela vinda de lado, sem letras nem marcas.",
+    "arquivo": null
+  },
+  {
+    "id": "tintura-de-casca-de-laranja-amarga",
+    "nome": "Tintura de Casca de Laranja Amarga",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/corsarios.md",
+    "aparencia": "Frasco pequeno e bojudinho de vidro transparente grosso, vedado com rolha de cortiça amarrada em barbante cru. Contém líquido âmbar alaranjado límpido com pequena tira seca de casca enrolada no fundo. Nenhum rótulo escrito ou letra no vidro. O objeto repousa inteiro e sozinho sobre pergaminho velho e tábuas escuras sob luz morna.",
+    "arquivo": null
+  },
+  {
+    "id": "po-de-alga-seca-de-pressao",
+    "nome": "Pó de Alga Seca de Pressão",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/corsarios.md",
+    "aparencia": "Envelope pequeno de papel encerado amarronzado parcialmente aberto no topo, revelando um montinho fino de pó verde-escuro seco e uniforme. Fio de linho fino dobrado ao lado do pacote, sem carimbo nem escrita alguma. Objeto inteiro e centralizado sobre tábua de madeira escura fosca, iluminado por brilho lateral suave de lamparina.",
+    "arquivo": null
+  },
+  {
+    "id": "leme-de-casco-duplo-com-dial-de-sopro",
+    "nome": "Leme de Casco-Duplo com Dial de Sopro",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/corsarios.md",
+    "aparencia": "Leme naval robusto de madeira clara reforçada com ferragens de latão gasto, apoiado deitado inteiro sobre pranchas escuras. Na borda traseira, duas conchas espiraladas brancas encaixam-se simetricamente com pequena alavanca lateral de bronze. Dobradiças firmes e sinais discretos de sal seco. Iluminação quente lateral destacando os relevos da madeira e do metal, sem texto.",
+    "arquivo": null
+  },
+  {
+    "id": "corrente-de-ancora-com-eixo-de-kairouseki",
+    "nome": "Corrente de Âncora com Eixo de Kairouseki",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/corsarios.md",
+    "aparencia": "Trecho curto de corrente grossa de ferro escurecido enrolado em curva fechada ao redor de um pino central maciço cinza-azulado fosco. Contrastando com os elos pesados enferrujados nas dobras, o núcleo liso parece frio e seco sob luz quente indireta. Repousa sozinho sobre madeira escura gasta, sem símbolos, sem letras nem molduras.",
+    "arquivo": null
   }
 ]

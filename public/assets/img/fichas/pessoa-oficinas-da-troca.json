@@ -1,0 +1,66 @@
+[
+  {
+    "id": "julio-braga",
+    "nome": "Júlio Braga",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/textos/pessoas-culturas/oficinas-da-troca.md",
+    "aparencia": "Idoso de sessenta e sete anos, tronco compacto, pele clara manchada de graxa, cabelos brancos ralos e bigode aparado. Olhos atentos atrás de óculos de aro redondo. Veste camisa azul desbotada de mangas arregaçadas, avental cinza de oficina e tira de pano úmido enrolada num pulso. Pesa uma engrenagem de latão reluzente na palma aberta. Fundo claro de oficina cheia de tornos e brocas.",
+    "arquivo": null
+  },
+  {
+    "id": "suelen-mendes",
+    "nome": "Suelen Mendes",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/textos/pessoas-culturas/oficinas-da-troca.md",
+    "aparencia": "Mulher ágil de trinta e cinco anos, pele negra clara, cabelo trançado preso para trás com faixa de óleo e expressão prática e decidida. Veste macacão de brim escuro sobre blusa branca, botas de borracha e giz branco despontando do bolso do peito. Segura uma válvula redonda de vapor de cobre com pano limpo. Fundo de pequena cabine fluvial com tubos de latão e janela para o canal.",
+    "arquivo": null
+  },
+  {
+    "id": "luan-rangel",
+    "nome": "Luan Rangel",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/textos/pessoas-culturas/oficinas-da-troca.md",
+    "aparencia": "Menino de dez anos, miúdo e esperto, pele parda clara, nariz sardento e cabelo preto arrepiado com gorro torto. Veste camiseta listrada velha, bermuda com bolsos cheios e sandálias de couro. Segura uma latinha de chá cheia de parafusos e um carrinho de madeira com mola simples, rindo animado. Fundo diurno claro de rua de paralelepípedos perto de trilhos enferrujados.",
+    "arquivo": null
+  },
+  {
+    "id": "arlete-sampaio",
+    "nome": "Arlete Sampaio",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/textos/pessoas-culturas/oficinas-da-troca.md",
+    "aparencia": "Idosa bem miúda de setenta e dois anos, pele clara cheia de rugas finas, cabelo branco preso com grampo simples e sorriso manso. Veste vestido simples verde-musgo, cardigã cinza tricotado e avental branco empoeirado de giz. Segura um compasso de latão e um bastão de giz branco sobre a mesa de trabalho. Fundo diurno de banca aberta de rua com caixinhas de réguas.",
+    "arquivo": null
+  },
+  {
+    "id": "flavio-gusmao",
+    "nome": "Flávio Gusmão",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/textos/pessoas-culturas/oficinas-da-troca.md",
+    "aparencia": "Homem magro e firme de quarenta e um anos, pele bronzeada de sol seco, barba castanha curta e cabelo ondulado preso atrás. Expressão serena e concentrada. Veste camisa clara solta, calça arregaçada e avental cinza com pó calcário nos joelhos. Segura um bastão de giz molhado ajoelhado junto a uma borda de pedra clara. Fundo claro ensolarado de cisterna com toldo branco.",
+    "arquivo": null
+  },
+  {
+    "id": "cleusa-teles",
+    "nome": "Cleusa Teles",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/textos/pessoas-culturas/oficinas-da-troca.md",
+    "aparencia": "Adolescente de quinze anos, corpo forte, pele morena escura, cabelo crespo preso em rabo alto com elástico simples e olhar curioso e atento. Veste blusa clara limpa, avental grosso cinza manchado e lenço fino nos cabelos. Segura um pacote bem dobrado em papel pardo na palma aberta para sentir o peso exato. Fundo claro de açougue organizado com balcão limpo de pedra.",
+    "arquivo": null
+  },
+  {
+    "id": "osmar-assis",
+    "nome": "Osmar Assis",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/textos/pessoas-culturas/oficinas-da-troca.md",
+    "aparencia": "Homem parrudo de cinquenta anos, pele clara curtida, cabelo grisalho curto e barba rala de alguns dias. Olhar atento e desconfiado. Veste jaqueta pesada cinza-chumbo com gola alta, cachecol escuro e luvas de couro no cinto. Bate levemente o cabo de uma faca curta na borda de madeira para ouvir o som. Fundo de convés molhado de barcaça de sucata sob névoa espessa.",
+    "arquivo": null
+  },
+  {
+    "id": "paloma-freire",
+    "nome": "Paloma Freire",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/textos/pessoas-culturas/oficinas-da-troca.md",
+    "aparencia": "Mulher jovem de vinte e nove anos, estatura média e mãos firmes, pele clara com marcas leves de serragem nas bochechas, cabelo castanho em coque alto com lápis preso. Olhar concentrado e gentil. Veste camisa bege arregaçada, colete marrom com bolsos de chaves finas e avental limpo de lona. Ajusta uma pequena mola num braço articulado de latão sobre a bancada. Fundo claro de oficina organizada.",
+    "arquivo": null
+  }
+]

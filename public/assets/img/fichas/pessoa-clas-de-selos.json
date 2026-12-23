@@ -1,0 +1,66 @@
+[
+  {
+    "id": "hideo-tanaka",
+    "nome": "Hideo Tanaka",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/textos/pessoas-culturas/clas-de-selos.md",
+    "aparencia": "Idoso esguio de costas eretas, pele amarelada vincada, cabelo branco curto e bigode fino aparado. Olhar exigente e mãos estreitas manchadas de tinta preta. Veste casaco tradicional cinza-chumbo sobre camisa branca, avental de pano cru e sandálias de palha. Segura uma folha fina de papel claro contra a luz para checar a secagem. Fundo de telheiro frio com varais de folhas brancas secando.",
+    "arquivo": null
+  },
+  {
+    "id": "mikael-fujimoto",
+    "nome": "Mikael Fujimoto",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/textos/pessoas-culturas/clas-de-selos.md",
+    "aparencia": "Homem corpulento de quase quarenta anos, pele clara avermelhada pelo frio, rosto largo com barba cerrada ruiva e gorro de lã escura. Veste capa pesada forrada de pelo claro, luvas grossas de couro e cachecol cinzento enrolado no queixo. Empurra um longo remo de madeira contra a borda do barco com firmeza. Fundo de estreito gelado com arcos de pedra na neblina fria.",
+    "arquivo": null
+  },
+  {
+    "id": "satsuki-ono",
+    "nome": "Satsuki Ono",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/textos/pessoas-culturas/clas-de-selos.md",
+    "aparencia": "Menina de onze anos, pequena e veloz, pele clara, cabelo preto liso preso num rabo alto com cordão escuro manchado de tinta e expressão viva. Veste casaco acolchoado simples cor de musgo, calça de pano grosso e bolsa tiracolo de lona encerada. Abraça um pacote bem amarrado em pano oleado contra o corpo. Fundo de ruela de pedra úmida com telhados baixos e névoa fina.",
+    "arquivo": null
+  },
+  {
+    "id": "tomoaki-abe",
+    "nome": "Tomoaki Abe",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/textos/pessoas-culturas/clas-de-selos.md",
+    "aparencia": "Adolescente de dezesseis anos, atlético e magro, pele clara, cabelo castanho espetado e olhos atentos. Veste jaqueta azul-escura de treino com capuz baixo, calça ajustada nos tornozelos e faixa cinza no antebraço. Posiciona as mãos em sinal simples à frente do peito, postura leve e pronta. Fundo de escadaria fria de pedra entre pinheiros altos sob céu acinzentado de inverno.",
+    "arquivo": null
+  },
+  {
+    "id": "yoko-hayashi",
+    "nome": "Yoko Hayashi",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/textos/pessoas-culturas/clas-de-selos.md",
+    "aparencia": "Mulher de quase cinquenta anos, porte forte e mãos firmes, pele amarelada, cabelo preto preso em rede simples e expressão direta de quem não tolera bagunça. Veste túnica escura de algodão, avental bege comprido e lenço branco amarrado na testa. Segura uma tigela funda fumegante com macarrão e algas usando pano dobrado. Fundo de barraca de rua cheia de vapor quente ao anoitecer frio.",
+    "arquivo": null
+  },
+  {
+    "id": "eiji-morimoto",
+    "nome": "Eiji Morimoto",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/textos/pessoas-culturas/clas-de-selos.md",
+    "aparencia": "Homem seco e musculoso de trinta e três anos, pele bronzeada de deserto, olhos escuros apertados pelo sol e cabelo preto raspado dos lados. Veste túnica leve cor de areia, pano de linho solto sobre o pescoço e faixa larga na cintura. Segura um cantil fechado e uma corda fina enrolada no ombro. Fundo de comporta fluvial entre muralhas de barro sob sol quente dourado.",
+    "arquivo": null
+  },
+  {
+    "id": "noemi-shimizu",
+    "nome": "Noemi Shimizu",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/textos/pessoas-culturas/clas-de-selos.md",
+    "aparencia": "Mulher jovem de vinte e seis anos, baixa e serena, pele clara, cabelo castanho-avermelhado longo em trança lateral e olhar calmo. Veste casaco curto verde-escuro com bolsos de ervas, saia prática cinza e faixa clara no pulso. Segura um pequeno pilão e um pano limpo morno dobrado entre as mãos. Fundo de sala clara com feixes de ervas secas pendurados e luz suave.",
+    "arquivo": null
+  },
+  {
+    "id": "kojiro-saito",
+    "nome": "Kojiro Saito",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/textos/pessoas-culturas/clas-de-selos.md",
+    "aparencia": "Homem magro de quarenta e quatro anos, ombros estreitos, pele parda clara, cavanhaque aparado e cabelos pretos com fios brancos nas têmporas. Olhos atentos sob sobrancelhas arqueadas. Veste túnica azul-marinho de mangas presas, avental de couro fino e cordão com pequena chave de metal no pescoço. Segura um pincel fino e um carimbo de pedra verde. Fundo de arquivo organizado com estantes e rolos.",
+    "arquivo": null
+  }
+]

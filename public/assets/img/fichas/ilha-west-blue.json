@@ -6,5 +6,77 @@
     "fonte": "docs/lore/atlas-100-ilhas.md",
     "aparencia": "Vista aberta do mar aproximando-se de um porto industrial de pedra escura mergulhado em neblina baixa e garoa fina. Armazéns altos de tijolo vermelho-escuro alinham-se ao longo de docas molhadas e escadas sombreadas sob os cais. Como marco central, grandes guindastes de bronze esverdeado erguem-se contra o céu nublado azul-acinzentado, pontilhados por luzes quentes de lampiões de gás refletindo na água escura, sem pessoas em destaque.",
     "arquivo": "assets/img/ilhas/porto-de-cobre.webp"
+  },
+  {
+    "id": "oasis-de-marfim",
+    "nome": "Oásis de Marfim",
+    "tipo": "ilha",
+    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "aparencia": "Vista aberta do mar avistando muralhas grossas de pedra clara que seguram dunas de areia quente fora de uma bacia costeira funda. Dentro do abrigo erguem-se cisternas amplas cobertas por toldos brancos esticados e becos marcados com bicas de cobre. Sob sol alto de verão e céu azul esbranquiçado, uma nuvem fina de poeira dourada paira acima do cais, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "baia-da-gargula",
+    "nome": "Baía da Gárgula",
+    "tipo": "ilha",
+    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "aparencia": "Vista aberta do mar entrando numa baía de prédios altos de pedra escura e becos espremidos onde a chuva fina cai sobre postes de gás acesos. No alto do morro nevoento erguem-se mansões muradas de telhados pontudos e estátuas de pedra que vigiam o porto abaixo. O céu pesa em nuvens chumbo-azuladas refletindo luz amarelada na água oleosa, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "ilha-do-gasometro",
+    "nome": "Ilha do Gasômetro",
+    "tipo": "ilha",
+    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "aparencia": "Vista aberta do mar diante de um cais escuro cercado por chaminés velhas de tijolo e grandes tanques cilíndricos enferrujados que soltam vapor ralo. A água oleosa perto das docas reflete manchas furta-cor sob lanternas amarelas de ferro. No fundo destaca-se um prédio quadrado de janelas com grade dupla sob céu crepuscular cinzento-alaranjado, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "porto-das-tiras-de-papel",
+    "nome": "Porto das Tiras de Papel",
+    "tipo": "ilha",
+    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "aparencia": "Vista aberta do mar revelando vielas íngremes de madeira escura descendo o morro com longas tiras de papel presas em batentes e postes. As janelas ficam fechadas com trancas pesadas sob um convento austero de telhado inclinado que domina o ponto mais alto. Ao anoitecer, uma névoa azulada sobe das pedras enquanto lampiões tímidos iluminam os degraus molhados, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "cais-do-boneco-de-pedra",
+    "nome": "Cais do Boneco de Pedra",
+    "tipo": "ilha",
+    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "aparencia": "Vista aberta do mar em direção a uma enseada parada onde santuários pequenos de madeira cinzenta se misturam a oficinas de talha e casas de banho quente. Vapor branco sobe dos telhados baixos junto a fileiras de pequenas figuras esculpidas em pedra alinhadas na beira da água. Uma neblina fria cobre o céu quase noturno de azul profundo, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "ilha-da-arena-branca",
+    "nome": "Ilha da Arena Branca",
+    "tipo": "ilha",
+    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "aparencia": "Vista aberta do mar mostrando um quebra-mar largo em torno de uma grande torre redonda de pedra clara que domina todo o porto neutro. Ao redor aglomeram-se telhados de alojamentos simples, barracas de lona e chaminés de pequenas ferrarias trabalhando até tarde. O céu alaranjado de entardecer contrasta com lanternas quentes acesas nos arcos externos da arena, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "porto-da-cruz-de-sal",
+    "nome": "Porto da Cruz de Sal",
+    "tipo": "ilha",
+    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "aparencia": "Vista aberta do mar revelando um cais enlameado rodeado por casas simples de madeira cinzenta com telhados remendados. Na rua principal próxima à água destaca-se uma clínica caiada de branco com alpendre largo e janelas iluminadas por lampiões amarelos. Sob o céu nublado da manhã, vapor leve de caldeirão e névoa salgada cobrem a beira da praia, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "ilha-das-duas-torres",
+    "nome": "Ilha das Duas Torres",
+    "tipo": "ilha",
+    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "aparencia": "Vista aberta do mar mostrando um porto recortado por canais estreitos onde pontes arqueadas de mármore claro cruzam acima da fumaça baixa das docas. Como marco central, duas torres altíssimas de pedra clara sobem lado a lado com bandeiras coloridas balançando nas janelas superiores. A luz limpa da tarde reflete o dourado nas pontes e azul profundo na água, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "ilha-da-ancora-partida",
+    "nome": "Ilha da Âncora Partida",
+    "tipo": "ilha",
+    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "aparencia": "Vista aberta do mar diante de uma meia-lua natural de pedras negras que abriga escunas escuras amarradas em fila frente a tavernas de madeira salgada. No meio da praça aberta à beira do cais ergue-se uma âncora colossal de ferro rachada ao meio e cravada na pedra. O pôr do sol cobre o horizonte de cobre e violeta, sem pessoas em destaque.",
+    "arquivo": null
   }
 ]
