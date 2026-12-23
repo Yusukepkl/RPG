@@ -1019,7 +1019,11 @@ function openDialog(el, opts) {
   el.tabIndex = -1;
   let entry = _uvpDialogs.find(d => d.el === el);
   if (!entry) {
-    entry = { el, restore: rememberFocus(document.activeElement) };
+    entry = { el, restore: rememberFocus(document.activeElement), layer: el.style.zIndex };
+    // Janela aberta de dentro de outra fica por cima dela, seja qual for a camada de cada uma.
+    const layerOf = d => Number(getComputedStyle(d).zIndex) || 0;
+    const below = Math.max(0, ..._uvpDialogs.map(d => layerOf(d.el)));
+    if (_uvpDialogs.length && layerOf(el) <= below) el.style.zIndex = String(below + 1);
     _uvpDialogs.push(entry);
   }
   entry.hide = opts.hide;
@@ -1035,6 +1039,7 @@ function closeDialog(el) {
   if (i < 0) return false;
   const [entry] = _uvpDialogs.splice(i, 1);
   entry.hide();
+  el.style.zIndex = entry.layer;
   entry.restore();
   return true;
 }

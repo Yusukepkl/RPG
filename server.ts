@@ -13,6 +13,8 @@ import {
   generateAiNarration,
   isGeminiConfigured,
 } from './src/server/narrativeService';
+import { isOwnComputer } from './src/server/antigravityImages';
+import { generateIllustration, getIllustrationStatus } from './src/server/illustrationService';
 
 const PORT = 3000;
 const MAX_CACHE_ENTRIES = 160;
@@ -205,6 +207,26 @@ async function startServer() {
       model: result.model,
       narration: result.narration,
     });
+  });
+
+  app.get('/api/ilustracao/status', (req, res) => {
+    res.json(getIllustrationStatus({ ownComputer: isOwnComputer(req.socket.remoteAddress, req.headers) }));
+  });
+
+  app.post('/api/ilustracao', async (req, res) => {
+    const result = await generateIllustration(req.body, { ownComputer: isOwnComputer(req.socket.remoteAddress, req.headers) }).catch((err: unknown) => {
+      // Disco cheio ou conta do dia ilegível: sem conferir o gasto, não desenha.
+      console.error('[ilustracao]', err);
+      return { ok: false as const, status: 500, code: 'STORAGE_ERROR', error: 'O servidor não conseguiu guardar a imagem.' };
+    });
+    if (!result.ok) {
+      res.status(result.status).json({ ok: false, code: result.code, error: result.error });
+      return;
+    }
+    res.setHeader('Content-Type', result.mime);
+    res.setHeader('Cache-Control', 'no-store');
+    res.setHeader('X-Ilustracao-Guardada', result.cached ? 'sim' : 'nao');
+    res.send(result.image);
   });
 
   const httpServer = http.createServer(app);

@@ -1,5 +1,8 @@
 import { GoogleGenAI } from '@google/genai';
 import { buildNarratorVoiceBlock } from './narratorVoice';
+import { sanitizeNarrativeText } from './sanitizeText';
+
+export { sanitizeNarrativeText };
 
 export const NARRATIVE_MODEL = 'gemini-helium';
 const NARRATE_TIMEOUT_MS = 12000;
@@ -54,22 +57,6 @@ export interface NarrateServiceResult {
 }
 
 const rateBuckets = new Map<string, { count: number; resetAt: number }>();
-
-export function sanitizeNarrativeText(raw: unknown, maxLen = 420): string {
-  return String(raw ?? '')
-    .replace(/<[^>]*>/g, '')
-    .replace(/[\u0000-\u001F\u007F]/g, ' ')
-    .replace(/authorTruth/gi, '')
-    .replace(/trueVersion/gi, '')
-    .replace(/\bEXCL-\d+\b/gi, '')
-    .replace(/\b1522\b/g, '')
-    .replace(/\bCM\b/g, '')
-    .replace(/timeskip/gi, '')
-    .replace(/multiverso/gi, 'único oceano')
-    .replace(/\s+/g, ' ')
-    .trim()
-    .slice(0, maxLen);
-}
 
 function sanitizeStringList(raw: unknown, maxItems: number, maxItemLen: number): string[] {
   if (!Array.isArray(raw)) return [];

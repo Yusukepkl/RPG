@@ -4,6 +4,8 @@
 <meta charset="UTF-8">
 <meta http-equiv="X-Content-Type-Options" content="nosniff">
 <link rel="manifest" href="data:application/manifest+json;utf8,%7B%22name%22%3A%22Uma%20Vida%20de%20Pirata%22%2C%22short_name%22%3A%22Pirata%20RPG%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%2306080c%22%2C%22theme_color%22%3A%22%23d4af37%22%7D">
+<!-- Servidor de imagens na internet. Jogo aberto em localhost usa o próprio servidor local. -->
+<meta name="uvp-imagens" content="https://ajmfetzczgibwartnrfj.supabase.co/functions/v1/ilustracao">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Uma Vida de Pirata — Mundo Vivo Multiculturas</title>
@@ -747,6 +749,15 @@ select { max-width: 100%; }
   box-shadow: inset 0 0 140px rgba(225, 29, 72, 0.28);
   background: radial-gradient(circle at 50% 95%, rgba(249, 115, 22, 0.12), transparent 45%);
 }
+/* Imagem sendo desenhada no servidor (módulo 14) */
+.ilu-botao { position: relative; }
+.uvp-pwr-grid .ilu-botao { align-self: flex-start; }
+body.ilu-gera .ilu-botao:not(.ilu-pronta)::after { content: 'Gerar'; position: absolute; left: 50%; bottom: 3px; transform: translateX(-50%); padding: 0 4px; white-space: nowrap; border-radius: 999px; background: rgba(8, 14, 26, 0.88); color: #fde68a; font: 600 0.75rem/1.35 var(--uvp-font-ui, Inter, sans-serif); pointer-events: none; }
+body.ilu-gera .ilu-botao.ilu-pedida:not(.ilu-pronta)::after { content: 'Pedida'; color: #cbd5e1; }
+.ilu-desenhando { animation: uvpIluPulse 1.6s ease-in-out infinite; }
+@keyframes uvpIluPulse { 50% { opacity: 0.45; } }
+@media (prefers-reduced-motion: reduce) { .ilu-desenhando { animation: none; opacity: 0.7; } }
+body.uvp-econ-mode .ilu-desenhando { animation: none; opacity: 0.7; }
 #uvp-dynamic-backdrop[data-marine="1"] .uvp-marine-beam {
   opacity: 0.35;
   background: linear-gradient(115deg, transparent 32%, rgba(56, 189, 248, 0.14) 48%, transparent 62%);
@@ -1364,6 +1375,7 @@ html body #uvp-legacy-tab-proxies { display: none; }
 <script src="/js/12-core-infra-v5.js"></script>
 <script src="/js/11-expansion-engines-v6.js"></script>
 <script src="/js/13-unified-ui-and-aliases.js"></script>
+<script src="/js/14-illustrations.js"></script>
 <script src="/js/10-app-bootstrap.js"></script>
 </body>
 </html>

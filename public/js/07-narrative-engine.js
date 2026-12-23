@@ -190,35 +190,178 @@ function buildOpeningScene1(cap, chosenFruit, chosenAffinity, profile) {
   };
 }
 
-function getCharacterAvatarUri(name, seedExtra = '') {
-  const s = String(name || 'Pirata') + '|' + String(seedExtra || '');
-  let h = 0;
-  for (let i = 0; i < s.length; i++) h = ((h << 5) - h + s.charCodeAt(i)) | 0;
-  const palettes = [
-    ['#1e293b', '#f5b942', '#38bdf8'],
-    ['#1c1917', '#fb7185', '#fde68a'],
-    ['#0f172a', '#34d399', '#a78bfa'],
-    ['#172554', '#f97316', '#e2e8f0'],
-    ['#27272a', '#2dd4bf', '#facc15'],
-    ['#1e1b4b', '#60a5fa', '#f472b6']
-  ];
-  const [bg, primary, accent] = palettes[Math.abs(h) % palettes.length];
-  const initials = String(name || 'P').trim().split(/\s+/).slice(0, 2).map(w => w[0] || '').join('').toUpperCase() || 'P';
-  const ring = Math.abs(h >> 3) % 3;
-  const hatShape = ring === 0
-    ? `<path d="M18 32 Q40 16 62 32 Z" fill="${primary}" opacity="0.9"/><rect x="14" y="30" width="52" height="5" rx="2.5" fill="${accent}"/>`
-    : ring === 1
-      ? `<circle cx="40" cy="24" r="14" fill="${primary}" opacity="0.35"/><path d="M24 30 Q40 12 56 30" stroke="${accent}" stroke-width="3" fill="none"/>`
-      : `<polygon points="40,12 56,30 24,30" fill="${primary}" opacity="0.8"/>`;
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80"><rect width="80" height="80" rx="14" fill="${bg}"/><circle cx="40" cy="44" r="18" fill="#0f172a" stroke="${accent}" stroke-width="2"/>${hatShape}<text x="40" y="51" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="700" fill="#f8fafc" text-anchor="middle">${initials}</text></svg>`;
+// === ILUSTRAÇÕES: O ASSUNTO, A SILHUETA E A ETIQUETA <img> ===
+// Aqui só se desenha. Quem busca a imagem de verdade (acervo, aparelho ou servidor) é o módulo 14,
+// que acha as etiquetas por data-ilu. Nada disso entra no save. Receita: design/art/guia-ilustracoes.md.
+
+/** Assunto de cada imagem já pedida por uma tela, pela identidade. Vive só enquanto a página está aberta. */
+const ILLUSTRATION_SUBJECTS = new Map();
+
+const ILLUSTRATION_PALETTES = Object.freeze([
+  ['#1e293b', '#f5b942', '#0b1220'], ['#1c1917', '#fb7185', '#0c0a09'], ['#0f172a', '#34d399', '#060a14'],
+  ['#172554', '#f97316', '#0a1130'], ['#27272a', '#2dd4bf', '#0f0f11'], ['#1e1b4b', '#60a5fa', '#0d0b26']
+]);
+
+/** Marca da silhueta: a ferramenta de cada classe, a construção de cada tipo de ilha e a forma de cada peça. */
+const ILLUSTRATION_MARKS = Object.freeze({
+  criatura: '<path d="M12 50Q20 24 44 28Q58 30 60 42L72 32Q70 56 52 58Q30 62 12 50Z"/>',
+  poder: '<path d="M40 12l7 19 20-4-13 15 13 15-20-4-7 19-7-19-20 4 13-15-13-15 20 4z"/>',
+  bandeira: '<path d="M20 12h4v58h-4zM26 16Q40 10 50 17T68 16V44Q58 51 48 44T26 45Z"/>',
+  navio: '<path d="M78 14h3v44h-3zM83 18Q106 26 104 48H83zM75 24Q58 32 58 48h17z"/>',
+  cena: '<path d="M80 18a14 14 0 1 0 .1 0z"/>',
+  capitao: '<path d="M20 26Q40 4 60 26Q40 19 20 26Z"/>',
+  combatente: '<path d="M60 10l4 3-20 34-4-3zM54 26l11 7-2 3-11-7z"/>',
+  artilheiro: '<circle cx="60" cy="58" r="9"/><path d="M64 49q3-7 9-6" fill="none" stroke-width="2.5"/>',
+  navegador: '<circle cx="60" cy="58" r="10" fill="none" stroke-width="2.5"/><path d="M60 50l3 8-3 8-3-8z"/>',
+  inventor: '<circle cx="34" cy="30" r="5" fill="none" stroke-width="2.5"/><circle cx="46" cy="30" r="5" fill="none" stroke-width="2.5"/>',
+  carpinteiro: '<path d="M56 46h16v7H56zM62 53h4v20h-4z"/>',
+  cozinheiro: '<path d="M28 21q-7-11 5-12 7-8 14 0 12 1 5 12z"/>',
+  medico: '<path d="M56 50h7v7h7v7h-7v7h-7v-7h-7v-7h7z"/>',
+  timoneiro: '<circle cx="60" cy="59" r="8" fill="none" stroke-width="2.5"/><path d="M60 46v26M47 59h26M51 50l18 18M69 50L51 68" stroke-width="2"/>',
+  vigia: '<path d="M50 31l22-7 2 6-22 7z"/>',
+  musico: '<path d="M58 48l12-3v18a4 4 0 1 1-3-4V51l-6 2v13a4 4 0 1 1-3-4z"/>',
+  especialista: '<path d="M22 40Q20 13 40 12Q60 13 58 40L52 31Q40 22 28 31Z"/>',
+  civil: '<path d="M27 27Q40 11 53 27L56 30H24Z"/>',
+  marinha: '<path d="M92 54V22h5v-5h5v5h6v-5h5v5h6v-5h5v5h5v32z"/>',
+  sem_lei: '<path d="M106 54V12h3v42zM109 13h22l-6 7 6 7h-22z"/>',
+  ilha: '<path d="M86 54V40l9-8 9 8v14zM108 54V36l10-9 10 9v18z"/>',
+  arma: '<path d="M58 14l8 8-32 32-8-8zM22 44l14 14-4 4-14-14zM20 60l6 6-6 4z"/>',
+  defesa: '<path d="M40 14l22 8v16q0 20-22 30-22-10-22-30V22z"/>',
+  acessorio: '<circle cx="40" cy="46" r="16" fill="none" stroke-width="6"/><path d="M32 22h16l-8 11z"/>',
+  consumivel: '<path d="M35 14h10v12q13 6 13 22 0 18-18 18T22 48q0-16 13-22z"/>',
+  fruta: '<path d="M40 28q20-9 22 12 0 24-22 26-22-2-22-26 2-21 22-12z"/><path d="M40 28q0-12 10-14" fill="none" stroke-width="4"/>',
+  item: '<path d="M18 30h44v32H18zM18 30l6-10h32l6 10z"/>'
+});
+
+function illustrationHash(text) {
+  let h = 5381;
+  for (const ch of String(text)) h = ((h * 33) ^ ch.codePointAt(0)) >>> 0;
+  return h.toString(36);
+}
+
+/** Nome sem o que está entre parênteses: "Casaco (feitura de mestre)" usa a imagem do casaco. */
+function illustrationPlainName(name) {
+  return String(name || '').replace(/\s*\([^)]*\)/g, '').trim();
+}
+
+function illustrationSlug(name) {
+  return illustrationPlainName(name).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+}
+
+/** Tipos descritos só por um texto público do jogo: {name, look, sea}. */
+const ILLUSTRATION_TOLD = Object.freeze(['criatura', 'poder', 'navio', 'bandeira', 'cena']);
+/** Tipos de imagem deitada (16:9); o resto é quadrado. */
+const ILLUSTRATION_WIDE = Object.freeze(['ilha', 'navio', 'cena']);
+
+/**
+ * Quem ou o que vai na imagem, com o que o jogo sabe agora.
+ * `auto`: pode ser desenhado sem o jogador tocar. `rumor`: o capitão ainda não viu; só ganha imagem se o jogador pedir.
+ * @param {'pessoa'|'ilha'|'item'|'criatura'|'poder'|'navio'|'bandeira'|'cena'} kind
+ * @param {object} data registro do jogo, ou só {name, role}; nos tipos de ILLUSTRATION_TOLD, {name, look, sea}
+ * @returns {{kind: string, key: string, name: string, data: object, mark: string, auto: boolean, rumor: boolean}}
+ */
+function illustrationSubject(kind, data) {
+  const d = data || {};
+  const name = String(d.name || d.item || '').trim();
+  if (ILLUSTRATION_TOLD.includes(kind)) {
+    // Cena, navio e lugar podem repetir o nome com outra história: o texto entra na identidade.
+    const own = kind === 'cena' ? ':' + illustrationHash(d.look) : '';
+    return { kind, key: `${kind}:${illustrationSlug(name).slice(0, 60)}-${illustrationHash(name)}${own}`, name, data: d, mark: kind, auto: false, rumor: false };
+  }
+  if (kind === 'ilha') {
+    const naval = /marinha/.test(String(d.islandType));
+    return { kind, key: 'ilha:' + (d.code || illustrationSlug(name)), name, data: d, mark: naval ? 'marinha' : d.islandType === 'sem_lei' ? 'sem_lei' : 'ilha', auto: false, rumor: false };
+  }
+  if (kind === 'item') {
+    const mark = ILLUSTRATION_MARKS[d.slot] ? d.slot : / no mi\b|fruta/i.test(name) ? 'fruta' : 'item';
+    return { kind, key: 'item:' + illustrationSlug(name), name: illustrationPlainName(name), data: d, mark, auto: false, rumor: false };
+  }
+  const cc = state.captainCanon || {};
+  if (state.started && name === (state.meta.captainName || 'Capitão')) {
+    const who = { name, age: cc.age, description: cc.description, classId: cc.classId, subclass: cc.subclass, isCaptain: true };
+    return { kind, key: 'pessoa:capitao:' + illustrationHash([name, cc.age, cc.description, cc.classId].join('|')), name, data: who, mark: ILLUSTRATION_MARKS[cc.classId] ? cc.classId : 'capitao', auto: true, rumor: false };
+  }
+  const npc = (state.npcs || []).find(n => n && n.name === name) || null;
+  const mate = (state.crew || []).find(c => c && c.name === name) || null;
+  const bank = npcBankById(npc ? npc.bankId : d.id) || null;
+  const who = Object.assign({}, d, bank, npc, mate, { name });
+  // Gente das obras e originais têm um rosto só; gente gerada leva o próprio registro na identidade.
+  const own = bank ? '' : ':' + illustrationHash(npc ? [npc.id, npc.culture, npc.gender].join('|') : mate ? String(mate.id || '') : String(d.role || ''));
+  return {
+    kind, key: 'pessoa:' + illustrationSlug(name) + own, name, data: who,
+    mark: ILLUSTRATION_MARKS[who.classId] ? who.classId : 'civil',
+    auto: Boolean(mate || (npc && npc.status !== 'rumor')),
+    rumor: Boolean(npc && npc.status === 'rumor' && !mate)
+  };
+}
+
+/** Desenho de espera, feito no aparelho: silhueta da classe, da ilha ou da peça. */
+function illustrationPlaceholder(subject) {
+  const [bg, ink, dark] = ILLUSTRATION_PALETTES[parseInt(illustrationHash(subject.key), 36) % ILLUSTRATION_PALETTES.length];
+  const mark = `<g fill="${ink}" stroke="${ink}" stroke-width="0" stroke-linejoin="round">${ILLUSTRATION_MARKS[subject.mark]}</g>`;
+  const svg = ILLUSTRATION_WIDE.includes(subject.kind)
+    ? `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 90"><rect width="160" height="90" fill="${bg}"/><circle cx="38" cy="24" r="9" fill="${ink}" opacity=".35"/>${mark}<path d="M22 66Q48 24 72 44Q96 52 142 56L150 66Z" fill="${dark}"/><path d="M0 66h160v24H0z" fill="${dark}" opacity=".75"/><path d="M14 74h34M66 80h42M118 73h28" stroke="${ink}" stroke-width="2" opacity=".5"/></svg>`
+    : subject.kind !== 'pessoa'
+      ? `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80"><rect width="80" height="80" fill="${bg}"/><ellipse cx="40" cy="70" rx="26" ry="4" fill="${dark}"/>${mark}</svg>`
+      : `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80"><rect width="80" height="80" fill="${bg}"/><circle cx="40" cy="40" r="34" fill="${ink}" opacity=".22"/><path d="M10 80Q11 52 40 51Q69 52 70 80Z" fill="${dark}"/><path d="M34 42h12v12H34z" fill="${dark}"/><ellipse cx="40" cy="32" rx="13" ry="15" fill="${dark}"/>${mark}</svg>`;
   return 'data:image/svg+xml;utf8,' + encodeURIComponent(svg);
 }
 
+/**
+ * Etiqueta <img> de uma pessoa, ilha ou peça. Já sai com a imagem se ela estiver pronta.
+ * @param {'pessoa'|'ilha'|'item'} kind
+ * @param {object} data registro do jogo
+ * @param {string} cls classes do Tailwind
+ * @param {{alt?: string, auto?: boolean, placeholder?: string}} [opts] `alt` vazio quando o nome já está escrito ao lado
+ */
+function illustrationImg(kind, data, cls, opts) {
+  const o = opts || {};
+  const subject = illustrationSubject(kind, data);
+  if (o.auto !== undefined) subject.auto = o.auto;
+  const before = ILLUSTRATION_SUBJECTS.get(subject.key);
+  if (before && before.auto) subject.auto = true;
+  ILLUSTRATION_SUBJECTS.set(subject.key, subject);
+  const ready = window.UVP_ILLUSTRATIONS ? window.UVP_ILLUSTRATIONS.readySrc(subject.key) : '';
+  return `<img src="${ready || o.placeholder || illustrationPlaceholder(subject)}" alt="${esc(o.alt || '')}" data-ilu="${esc(subject.key)}" class="${cls}" decoding="async" loading="lazy">`;
+}
+
+/** A mesma imagem num botão que abre a janela de ver e gerar. `opts.wide` ocupa a linha. */
+function illustrationButton(kind, data, cls, opts) {
+  const key = illustrationSubject(kind, data).key;
+  const ready = window.UVP_ILLUSTRATIONS && window.UVP_ILLUSTRATIONS.readySrc(key);
+  return `<button type="button" data-ilu-abrir="${esc(key)}" aria-label="Ver ou gerar a imagem de ${esc((data && (data.name || data.item)) || 'pessoa')}" class="ilu-botao${ready ? ' ilu-pronta' : ''} ${opts && opts.wide ? 'block w-full' : 'block shrink-0'} ${(opts && opts.box) || ''} rounded-lg">${illustrationImg(kind, data, cls, opts)}</button>`;
+}
+
+/** Imagem pequena no canto de um cartão de códex, com o texto correndo ao lado. */
+function illustrationThumb(kind, data) {
+  const size = ILLUSTRATION_WIDE.includes(kind) ? 'w-24 h-14' : 'w-14 h-14';
+  return illustrationButton(kind, data, size + ' rounded-lg border border-slate-700 object-cover', { box: 'float-left mr-2.5 mb-1' });
+}
+
+/**
+ * Quem aparece na cena e que peça entrou no baú nela, para a faixa "Nesta cena" (só leitura).
+ * Vale quem fala e quem o texto cita, se o capitão já conhece.
+ * @returns {Array<{kind: 'pessoa'|'item', data: object}>} até 6
+ */
+function sceneIllustrationCast(scene) {
+  const paras = (scene && scene.paragraphs) || [];
+  const told = [scene && scene.title, scene && scene.premise, ...paras.map(p => p.speaker + ' ' + p.text)].join(' ');
+  const notes = ((scene && scene.mechanicalNotes) || []).join(' ');
+  const cap = state.meta.captainName || 'Capitão';
+  const people = [...(state.npcs || []).filter(n => n && n.status !== 'rumor'), ...(state.crew || [])]
+    .filter((p, i, all) => p && p.name && p.name !== cap && (told + ' ' + notes).includes(p.name) && all.findIndex(q => q.name === p.name) === i)
+    .map(data => ({ kind: 'pessoa', data }));
+  const bag = window.UVP_EQUIPMENT_ENGINE ? window.UVP_EQUIPMENT_ENGINE.listInventory() : [];
+  const things = bag.map(b => b.item)
+    .filter((it, i, all) => it && notes.includes(it.name) && all.findIndex(q => q && q.name === it.name) === i)
+    .map(data => ({ kind: 'item', data }));
+  return [...people, ...things].slice(0, 6);
+}
+
 function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
-  const av = getCharacterAvatarUri(speaker, roleTag);
   return `
     <div class="flex items-start gap-2.5 p-2.5 rounded-xl bg-slate-950/90 border border-slate-800/90">
-      <img src="${av}" alt="${esc(speaker)}" class="w-10 h-10 rounded-lg border border-amber-400/35 shrink-0 object-cover" decoding="async" loading="lazy">
+      ${illustrationButton('pessoa', { name: speaker, role: roleTag }, 'w-10 h-10 rounded-lg border border-amber-400/35 object-cover')}
       <div class="min-w-0 space-y-0.5">
         <div class="flex items-center gap-1.5">
           <strong class="text-[11px] uppercase tracking-wider text-amber-200">${esc(speaker)}</strong>
