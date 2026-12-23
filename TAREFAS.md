@@ -1,0 +1,41 @@
+# TAREFAS — Enriquecimento Completo das 12 Culturas
+
+Branch: `gemini/culturas-12` (baseado em `origin/main` `89068e6`; não mexe em `gemini/runeterra` / PR #60).
+Lista de conferência: `docs/lore/codex/guias/_culturas-inventario.md` (`2.040` IDs planejados + enriquecimento de `codex.md`, ilhas `atlas-*`, `66` pares de `lacos.md` e `1.080` fichas visuais `exp-*.json`).
+
+## Verificação de `jhonatan/project-thread-nxwcge`
+
+- Commit `29c2878` já é ancestral de `origin/main` (`89068e6`).
+- Os 66 marcos, 72 eventos, 24 festas e 96 pessoas comuns criados em `d2f03c6` já moram em `docs/lore/codex/culturas/<slug>/{marcos-no-jogo,eventos-no-jogo}.md` e `docs/lore/codex/personagens/<slug>.md`.
+- Regras no código (`CULTURE_FACTIONS`, `CULTURE_BONDS`, `CULTURE_COSTS`, `CULTURE_TIES`) foram preservadas sem alteração de código nem de `**Tom:**` em `culturas/lacos.md`.
+
+## Status dos Lotes
+
+| Lote | Cultura (`slug` / prefixo) | IDs feitos / inv | Fichas `exp-*.json` | Status |
+|---:|---|---:|---:|---|
+| 0 | Setup, inventário (`_culturas-inventario.md`) e auditor | 0 / 0 | 0 | Concluído |
+| 1 | Corsários (`corsarios` / `COR`) | 0 / 170 | 0 / 90 | Pendente |
+| 2 | Clãs de Selos (`clas-de-selos` / `SEL`) | 0 / 170 | 0 / 90 | Pendente |
+| 3 | Conventos de Barreiras (`conventos-de-barreiras` / `CON`) | 0 / 170 | 0 / 90 | Pendente |
+| 4 | Reinos de Grimórios (`reinos-de-grimorios` / `GRI`) | 0 / 170 | 0 / 90 | Pendente |
+| 5 | Dojôs da Lâmina Espiritual (`dojos-lamina-espiritual` / `DOJ`) | 0 / 170 | 0 / 90 | Pendente |
+| 6 | Guildas de Caçadores (`guildas-de-cacadores` / `CAC`) | 0 / 170 | 0 / 90 | Pendente |
+| 7 | Serras da Respiração (`serras-da-respiracao` / `SER`) | 0 / 170 | 0 / 90 | Pendente |
+| 8 | Ilhas-Templo de Ki (`ilhas-templo-ki` / `TKI`) | 0 / 170 | 0 / 90 | Pendente |
+| 9 | Fortalezas do Ferro Negro (`fortalezas-ferro-negro` / `FER`) | 0 / 170 | 0 / 90 | Pendente |
+| 10 | Oficinas da Troca (`oficinas-da-troca` / `OFI`) | 0 / 170 | 0 / 90 | Pendente |
+| 11 | Atóis dos Despertos (`atois-dos-despertos` / `ATO`) | 0 / 170 | 0 / 90 | Pendente |
+| 12 | Portos de Detetives (`portos-de-detetives` / `DET`) | 0 / 170 | 0 / 90 | Pendente |
+| 13 | Conferência final (12 culturas × inventário = 0 lacunas) e PR | 0 / 2.040 | 0 / 1.080 | Pendente |
+
+## Pendências de motor e regras para o Claude (não mexer no código)
+
+- **Comentários `<!-- dados: ... -->`:** todas as novas entradas `COR-*`..`DET-*` nascem sem comentário de dados para o Claude ligar às coleções do jogo.
+- **Zonas perigosas (`*-ZNP-*`):** implementar suporte de mapa, dificuldade até `SSS`, criaturas nativas e eventos de crise espelhando `GL-013`/`IF-001` (Portal do Inferno).
+- **Acervo de criaturas (`src/server/acervoIndex.ts`):** incluir `criatura: 'criatura'` no mapa `KINDS` para indexar os arquivos `public/assets/img/fichas/exp-criatura-*.json`.
+- **Coexistência de laços com Runeterra:** ao mesclar tanto o PR #60 (`RUN-LAC-01..12`) quanto este branch (`<PREF>-LAC-runeterra`), decidir a visão unificada dos 12 pares em `culturas/lacos.md`.
+- **Mecânicas de técnicas especiais:** serão detalhadas aqui à medida que cada lote for concluído.
+
+## Testes rodados (Lote 0)
+
+- Pendente execução logo abaixo antes do commit do Lote 0.
