@@ -1,0 +1,66 @@
+[
+  {
+    "id": "bastao-de-bambu-chumbado",
+    "nome": "Bastão de Bambu Chumbado",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/ilhas-templo-ki.md",
+    "aparencia": "Bastão longo e reto de bambu escuro envernizado e polido pelo uso, visto inteiro em diagonal. Ambas as extremidades são fechadas com tampas firmes de latão gasto com três anéis queimados discretos perto da ponta. Sem letras nem símbolos. Repousa sozinho sobre tábuas escuras de madeira sob luz quente.",
+    "arquivo": null
+  },
+  {
+    "id": "manopla-de-lona-dupla-da-cratera",
+    "nome": "Manopla de Lona Dupla da Cratera",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/ilhas-templo-ki.md",
+    "aparencia": "Par de faixas-manoplas grossas de lona crua bege com costura dupla reforçada sobre os nós dos dedos, pousadas lado a lado sobre madeira escura. Bordas levemente sujas de poeira avermelhada fina e tiras longas dobradas para amarrar no pulso. Sem símbolos nem inscrições, sob luz quente lateral.",
+    "arquivo": null
+  },
+  {
+    "id": "chave-de-rosca-de-capsula",
+    "nome": "Chave de Rosca de Cápsula",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/ilhas-templo-ki.md",
+    "aparencia": "Chave minúscula e delicada de aço polido com haste recartilhada no meio e duas pontas finas achatadas opostas. Manchas discretas de graxa seca nas ranhuras, vista inteira em destaque sobre pergaminho claro para mostrar a silhueta pequena. Sem texto nem gravação, sob luz clara de bancada.",
+    "arquivo": null
+  },
+  {
+    "id": "prumo-de-vento-de-nuvem-de-ambar",
+    "nome": "Prumo de Vento de Nuvem-de-Âmbar",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/ilhas-templo-ki.md",
+    "aparencia": "Anel pequeno de bronze claro pendurado em cordão curto com um peso fino cilíndrico na base e três fitas leves de seda amarelo-dourada suavemente onduladas. Peça inteira e sem nós enrolados, sem inscrições. Repousa sozinha sobre pergaminho envelhecido e madeira escura sob iluminação quente suave.",
+    "arquivo": null
+  },
+  {
+    "id": "caldo-seco-de-treino-em-barra",
+    "nome": "Caldo Seco de Treino em Barra",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/ilhas-templo-ki.md",
+    "aparencia": "Tablete compacto marrom-escuro com textura seca e granulada, parcialmente desembrulhado de papel encerado pardo dobrado nas pontas e amarrado por barbante fino. Nenhuma etiqueta ou letra visível no embrulho. Objeto inteiro e centralizado sobre madeira escura de bancada sob luz quente e aconchegante.",
+    "arquivo": null
+  },
+  {
+    "id": "balsamo-de-raiz-de-nuvem",
+    "nome": "Bálsamo de Raiz de Nuvem",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/ilhas-templo-ki.md",
+    "aparencia": "Potinho redondo baixo de madeira clara lisa com tampa removida encostada ao lado, revelando pasta branca densa e levemente brilhante com textura fresca. Superfície externa sem pintura nem escrita alguma. Repousa inteiro sobre pergaminho amarelado e tábua escura iluminado por luz lateral suave.",
+    "arquivo": null
+  },
+  {
+    "id": "lona-de-balao-de-seda-celeste",
+    "nome": "Lona de Balão de Seda Celeste",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/ilhas-templo-ki.md",
+    "aparencia": "Rolo compacto e macio de tecido cor de creme quase translúcido nas dobras, parcialmente desenrolado para mostrar costura dupla reforçada em fio cor de mel. Dobras suaves e textura fina sem emblema nem letras. Repousa inteiro e sozinho sobre madeira escura sob luz natural clara.",
+    "arquivo": null
+  },
+  {
+    "id": "sino-de-mao-da-cratera-do-punho",
+    "nome": "Sino de Mão da Cratera do Punho",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/ilhas-templo-ki.md",
+    "aparencia": "Sino pequeno de ferro cinza-escuro com superfície martelada fosca e cabo reto firmemente envolto em pano branco gasto pelo uso. Badalo curto visível sob a boca alargada do sino, sem texto nem símbolos. Repousa inteiro em pé sobre pergaminho envelhecido e madeira escura sob luz lateral quente.",
+    "arquivo": null
+  }
+]
