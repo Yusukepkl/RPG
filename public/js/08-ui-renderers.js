@@ -1,26 +1,31 @@
 // === UVP MODULE 08: RENDERIZADORES DE INTERFACE & PRESERVAÇÃO DE FOCO/DOM ===
 
-function preserveFocusRefresh(selector, fn) {
-  if (typeof document === 'undefined') { return fn(); }
-  const active = document.activeElement;
-  const activeId = (active && active.id) ? active.id : null;
-  const selStart = (active && typeof active.selectionStart === 'number') ? active.selectionStart : null;
-  const selEnd = (active && typeof active.selectionEnd === 'number') ? active.selectionEnd : null;
+/** Redesenha a tela e deixa o foco (e o cursor do texto) onde estava. */
+function preserveFocusRefresh(fn) {
+  if (typeof document === 'undefined') return fn();
+  const restore = rememberFocus(document.activeElement);
   const res = fn();
-  if (activeId) {
-    const target = (selector && active.matches && active.matches(selector)) ? document.getElementById(activeId) : document.getElementById(activeId);
-    if (target && typeof target.focus === 'function') {
-      try {
-        target.focus();
-        if (selStart !== null && typeof target.setSelectionRange === 'function') {
-          target.setSelectionRange(selStart, selEnd !== null ? selEnd : selStart);
-        }
-      } catch (e) { if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('ui:focus', e); }
-    }
-  }
+  restore();
   return res;
 }
 
+/**
+ * Cada clique, letra ou escolha pode redesenhar a tela inteira, e o elemento usado some com o foco.
+ * Um guarda só, no documento, devolve o foco ao elemento equivalente em qualquer aba.
+ */
+function bindFocusKeeper() {
+  ['click', 'input', 'change'].forEach((type) => {
+    let restore = null;
+    let used = null;
+    document.addEventListener(type, () => { used = document.activeElement; restore = rememberFocus(used); }, true);
+    window.addEventListener(type, () => {
+      const lost = used && !used.isConnected && (!document.activeElement || document.activeElement === document.body);
+      if (lost && restore) restore();
+      restore = null;
+      used = null;
+    });
+  });
+}
 
 function updateHeader() {
   document.getElementById('hdr-crew').textContent = state.meta.crewName || ((state.crew || []).length ? 'Bando sem nome' : 'Sem tripulação');
@@ -168,7 +173,7 @@ function renderWorstGenerationCard() {
         <span class="pill bg-amber-500/20 text-amber-200">${total} tripulações</span>
       </div>
       ${wg.canon.length ? `<p class="text-[11px] text-slate-300"><strong class="text-slate-100">Também na lista:</strong> ${wg.canon.map(n => esc(n.name)).join(', ')}</p>` : ''}
-      <div class="grid md:grid-cols-2 gap-2.5 text-xs max-h-[420px] overflow-y-auto scroll-thin pr-1">
+      <div class="grid md:grid-cols-2 gap-2.5 text-xs max-h-[420px] overflow-y-auto scroll-thin pr-1" tabindex="0" role="region" aria-label="A Pior Geração">
         ${wg.player ? worstGenerationCrewHtml(wg.player, true) : ''}
         ${wg.crews.map(sc => worstGenerationCrewHtml(sc, false)).join('')}
       </div>
@@ -180,15 +185,26 @@ function scrollToCurrentScene() {
   const scene = document.getElementById('cena-atual');
   if (!scene || typeof scene.scrollIntoView !== 'function') return;
   const header = document.querySelector('.app-header');
-  scene.style.scrollMarginTop = ((header && header.offsetHeight) || 0) + 8 + 'px';
-  scene.scrollIntoView({ block: 'start' });
+  // Do cabeçalho, conta só o que fica grudado: no celular a linha da marca sai com a rolagem (top negativo)
+  // e na tela deitada ele não gruda.
+  const style = header ? getComputedStyle(header) : null;
+  const stuck = style && style.position === 'sticky' ? header.offsetHeight + (parseFloat(style.top) || 0) : 0;
+  scene.style.scrollMarginTop = stuck + 8 + 'px';
+  // Uma rolagem suave ainda em curso (Tab até a escolha, por exemplo) seguiria por cima desta e largaria a tela
+  // no meio da cena nova. Ir a outro ponto primeiro encerra a rolagem antiga mesmo se a cena já está no lugar.
+  if (typeof window.scrollTo === 'function') window.scrollTo({ top: window.scrollY > 0 ? 0 : 1, behavior: 'instant' });
+  scene.scrollIntoView({ block: 'start', behavior: 'instant' });
 }
 
 /** Joga a escolha do capitão e, se a história andou, mostra a cena nova desde o começo. */
 function playAndShowScene(label, outcome, meta) {
   const before = state.meta.sceneNumber;
   advanceScene(label, outcome, meta);
-  if (state.meta.sceneNumber !== before) scrollToCurrentScene();
+  if (state.meta.sceneNumber === before) return;
+  scrollToCurrentScene();
+  // O botão da escolha sumiu com a cena velha: o foco segue para o título da nova.
+  const title = document.getElementById('cena-titulo');
+  if (title) title.focus({ preventScroll: true });
 }
 
 function renderJogar() {
@@ -361,7 +377,6 @@ function renderJogar() {
       scrollToCurrentScene();
       showToast(`${res.data.name} começou a jornada!`, 'ok');
     };
-    if (typeof renderJogarExperienceOverlay === 'function') renderJogarExperienceOverlay(el);
     return;
   }
 
@@ -410,7 +425,8 @@ function renderJogar() {
         <span id="jogar-current-sea-label" class="text-[10px] text-slate-400 tabular-nums shrink-0">${esc(currentSeaLabel)}</span>
       </div>
     </div>`;
-  el.innerHTML = `${jqBanner}${vidDialoguePreview}${renderArcsCard() || renderArc1Card()}
+  const arcCard = renderArcsCard() || renderArc1Card();
+  const rumoCard = `
     <div class="card p-3 border-amber-500/35 space-y-1.5 text-xs">
       <div class="flex flex-wrap items-center justify-between gap-2">
         <div><span class="text-amber-300 font-bold uppercase tracking-wider">Rumo Atual:</span> <span class="text-slate-100">${esc(state.meta.objective)}</span></div>
@@ -421,16 +437,20 @@ function renderJogar() {
         <span><strong>Briefing (ME):</strong> Ameaça local ${getCurrentIslandInfo() ? getTierByDanger(getCurrentIslandInfo().danger) : 'E'} · Rota de fuga: ${state.meta.supplies >= 30 ? 'Viável' : 'Crítica (pouca comida)'}.</span>
       </div>
       ${s.readSnapshot ? `<div class="text-[10px] text-slate-400/80 border-t border-slate-800/80 pt-1 flex items-center justify-between"><span>Ecossistema Marítimo: Sincronizado</span><span class="tabular-nums text-slate-500">${s.readSnapshot.factionsCount} facções ativas · ${s.readSnapshot.rumorsCount} rumores em circulação</span></div>` : ''}
-    </div>
-
+    </div>`;
+  // No celular a premissa não aparece duas vezes seguidas: se a narração já a conta, o topo só mostra o título.
+  const premiseInNarration = !!s.premise && s.paragraphs.some(p => String(p.text || '').includes(s.premise));
+  // Ordem da tela: a cena, a narração e a decisão primeiro; o resto apoia a história, embaixo.
+  // Só o cartão de um momento de arco (crise, fuga) sobe acima da cena.
+  el.innerHTML = `${s.arcMoment ? arcCard : ''}
     <div id="cena-atual" class="card overflow-hidden relative">
-      <img src="${HERO_BANNER_URI}" alt="Navio" class="w-full h-40 sm:h-48 object-cover opacity-55" decoding="async" loading="lazy">
+      <img src="${HERO_BANNER_URI}" alt="" class="hidden md:block w-full h-48 object-cover opacity-55" decoding="async" loading="lazy">
       <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/60 to-transparent"></div>
-      <div class="relative sm:absolute sm:inset-x-0 sm:bottom-0 p-4 flex flex-col md:flex-row md:items-end justify-between gap-3">
+      <div class="relative md:absolute md:inset-x-0 md:bottom-0 p-4 flex flex-col md:flex-row md:items-end justify-between gap-3">
         <div>
           <span class="pill bg-amber-500/20 border-amber-400/40 text-amber-200 mb-1">Cap. ${state.meta.chapter} · Cena ${s.id} · ${esc(state.arc.name)}</span>
-          <h1 class="font-display text-lg sm:text-2xl font-bold text-white">${esc(s.title)}</h1>
-          <p class="text-xs text-slate-300 mt-0.5 max-w-2xl">${esc(s.premise)}</p>
+          <h1 id="cena-titulo" tabindex="-1" class="font-display text-lg sm:text-2xl font-bold text-white">${esc(s.title)}</h1>
+          <p class="${premiseInNarration ? 'hidden md:block ' : ''}text-xs text-slate-300 mt-1 max-w-2xl">${esc(s.premise)}</p>
         </div>
         <div class="grid grid-cols-4 gap-2 text-center shrink-0">
           <div class="px-2 py-1 rounded-lg bg-slate-950/80 border border-slate-700"><div class="text-[10px] text-slate-400">Caixa</div><div class="text-xs font-bold text-amber-300">${fmtBerries(state.meta.berries)}</div></div>
@@ -441,12 +461,15 @@ function renderJogar() {
       </div>
     </div>
 
-    <div class="grid lg:grid-cols-3 gap-4">
-      <div class="lg:col-span-2 space-y-4">
-        <div class="card p-4 space-y-3">
-          <div class="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-slate-800">
+    <div class="grid lg:grid-cols-3 lg:grid-rows-[auto_auto_1fr] gap-4">
+        <div id="cena-narracao" class="card p-4 space-y-3 lg:col-span-2">
+          <div class="space-y-3 text-sm leading-relaxed text-slate-200">
+            ${s.paragraphs.map(p => `<div class="pl-3 border-l-2 ${p.speaker === 'Narrador' ? 'border-slate-600' : 'border-amber-400'}"><div class="text-xs font-bold ${p.speaker === 'Narrador' ? 'text-slate-400' : 'text-amber-300'} mb-0.5">${esc(p.speaker)} <span class="font-normal text-[10px] text-slate-500">[${esc(p.emotion)}]</span></div><p class="${p.speaker === 'Narrador' ? 'uvp-narration prose-narrative' : 'uvp-line'}">${esc(p.text)}</p></div>`).join('')}
+          </div>
+          ${Array.isArray(s.mechanicalNotes) && s.mechanicalNotes.length ? `<div class="uvp-logbook mt-3 p-2.5 text-[12px] space-y-0.5"><div class="uvp-logbook-title text-[11px] font-bold">Registro do diário de bordo</div>${s.mechanicalNotes.map(n => `<div>· ${esc(n)}</div>`).join('')}</div>` : ''}
+          <div class="flex flex-wrap items-center justify-between gap-2 pt-3 border-t border-slate-800">
             <div class="flex items-center gap-2"><i data-lucide="volume-2" class="w-4 h-4 text-amber-400"></i><span class="text-xs font-semibold text-amber-200">Ouvir a cena</span><span id="voice-status" class="text-[11px] text-slate-400">Pronto · ${esc(state.meta.voiceStage)}</span></div>
-            <div class="flex items-center gap-1.5">
+            <div class="flex flex-wrap items-center gap-1.5">
               <button id="btn-voice-title" class="px-2.5 py-1 rounded-lg bg-slate-800 border border-amber-500/40 text-amber-200 text-[11px] font-semibold">Ouvir título</button>
               <button id="btn-voice-play" class="px-2.5 py-1 rounded-lg bg-amber-500/20 border border-amber-400/50 text-amber-200 text-[11px] font-semibold">Ouvir</button>
               <button id="btn-voice-pause" class="px-2 py-1 rounded-lg bg-slate-800 border border-slate-700 text-[11px]">Pausar</button>
@@ -455,21 +478,14 @@ function renderJogar() {
               <select id="voice-rate" aria-label="Velocidade da narração" class="px-1.5 py-1 rounded-lg bg-slate-900 border border-slate-700 text-[11px]"><option value="1">1×</option><option value="1.25">1,25×</option><option value="1.5">1,5×</option></select>
             </div>
           </div>
-          <div class="space-y-3 text-sm leading-relaxed text-slate-200">
-            ${s.paragraphs.map(p => `<div class="pl-3 border-l-2 ${p.speaker === 'Narrador' ? 'border-slate-600' : 'border-amber-400'}"><div class="text-xs font-bold ${p.speaker === 'Narrador' ? 'text-slate-400' : 'text-amber-300'} mb-0.5">${esc(p.speaker)} <span class="font-normal text-[10px] text-slate-500">[${esc(p.emotion)}]</span></div><p class="${p.speaker === 'Narrador' ? 'uvp-narration prose-narrative' : 'uvp-line'}">${esc(p.text)}</p></div>`).join('')}
-          </div>
-          ${Array.isArray(s.mechanicalNotes) && s.mechanicalNotes.length ? `<div class="uvp-logbook mt-3 p-2.5 text-[12px] space-y-0.5"><div class="uvp-logbook-title text-[11px] font-bold">Registro do diário de bordo</div>${s.mechanicalNotes.map(n => `<div>· ${esc(n)}</div>`).join('')}</div>` : ''}
         </div>
 
-        ${crewActsCardHtml(s)}
-      </div>
-
-      <div class="card p-4 space-y-3 border-amber-500/40">
+      <div id="cena-decisao" class="card p-4 space-y-3 border-amber-500/40 lg:col-start-3 lg:row-start-1 lg:row-span-3 lg:self-start">
         <h2 class="text-xs font-bold uppercase tracking-wider text-amber-300">Decisão do Capitão</h2>
         <div class="space-y-2">
           ${s.options.map(o => `
             <button data-opt="${o.id}" class="opt-btn w-full text-left p-3 rounded-xl bg-slate-900/90 border border-slate-700 hover:border-amber-400/70 transition space-y-1">
-              <div class="text-xs font-bold text-amber-100">${esc(o.label)}</div>
+              <div class="text-sm font-bold text-amber-100">${esc(o.label)}</div>
               <div class="text-[11px] text-slate-300"><span class="text-sky-300 font-semibold">Rumo:</span> ${esc(o.rumo)} · <span class="text-emerald-300 font-semibold">Prioridade:</span> ${esc(o.prioridade)}</div>
               <div class="text-[11px] text-rose-300"><span class="font-semibold">Risco:</span> ${esc(o.risco)}</div>
               <div class="text-[11px] text-amber-300/90"><span class="font-semibold">Preço:</span> ${esc(o.preco)}</div>
@@ -477,10 +493,15 @@ function renderJogar() {
           `).join('')}
         </div>
         <div class="pt-2 border-t border-slate-800 space-y-2">
-          <textarea id="free-move-input" rows="2" placeholder="Ação livre do capitão..." class="w-full px-3 py-2 rounded-lg bg-slate-950 border border-slate-700 text-xs text-slate-100"></textarea>
+          <textarea id="free-move-input" aria-label="Ação livre do capitão" rows="2" placeholder="Ação livre do capitão..." class="w-full px-3 py-2 rounded-lg bg-slate-950 border border-slate-700 text-xs text-slate-100"></textarea>
           <button id="btn-submit-free-move" class="w-full py-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs">Publicar cena (e pulsar mundo)</button>
         </div>
       </div>
+        ${crewActsCardHtml(s)}
+        <div id="jogar-apoio" class="space-y-4 min-w-0 lg:col-span-2">
+          ${jqBanner}${s.arcMoment ? '' : arcCard}${rumoCard}${vidDialoguePreview}
+          <div id="jogar-tempo"></div>
+        </div>
     </div>
   `;
 
@@ -571,22 +592,24 @@ function renderJogar() {
       idempotencyKey: 'ui-free-' + curNum + '-' + val.slice(0, 32)
     });
   };
-  if (typeof renderJogarExperienceOverlay === 'function') renderJogarExperienceOverlay(el);
+  const support = document.getElementById('jogar-apoio');
+  const timeHost = document.getElementById('jogar-tempo');
+  renderJogarExperienceOverlay(support);
   if (typeof window !== 'undefined' && state.started) {
     if (window.UVP_VISUAL_DIRECTOR_V3 && typeof window.UVP_VISUAL_DIRECTOR_V3.buildParallaxStageV3 === 'function') {
       const holder = document.createElement('div');
       holder.innerHTML = window.UVP_VISUAL_DIRECTOR_V3.buildParallaxStageV3();
-      if (holder.firstElementChild) el.insertBefore(holder.firstElementChild, el.firstChild);
+      if (holder.firstElementChild) support.insertBefore(holder.firstElementChild, timeHost);
     } else if (window.UVP_MEGA_UPGRADE_V2 && typeof window.UVP_MEGA_UPGRADE_V2.buildSceneStageSvg === 'function') {
       const holder = document.createElement('div');
       holder.innerHTML = window.UVP_MEGA_UPGRADE_V2.buildSceneStageSvg();
-      if (holder.firstElementChild) el.insertBefore(holder.firstElementChild, el.firstChild);
+      if (holder.firstElementChild) support.insertBefore(holder.firstElementChild, timeHost);
     }
     if (window.UVP_EXPANSAO_COLOSSAL && typeof window.UVP_EXPANSAO_COLOSSAL.renderTimeControlBar === 'function') {
-      window.UVP_EXPANSAO_COLOSSAL.renderTimeControlBar(el, 'uvp-time-control-jogar');
+      window.UVP_EXPANSAO_COLOSSAL.renderTimeControlBar(timeHost, 'uvp-time-control-jogar');
     }
     if (window.UVP_ENGINES_V6 && typeof window.UVP_ENGINES_V6.renderJogarV6Strip === 'function') {
-      window.UVP_ENGINES_V6.renderJogarV6Strip(el);
+      window.UVP_ENGINES_V6.renderJogarV6Strip(support);
     }
     if (window.UVP_MEGA_UPGRADE && typeof window.UVP_MEGA_UPGRADE.applyVisualAtmosphere === 'function') window.UVP_MEGA_UPGRADE.applyVisualAtmosphere();
     if (window.UVP_VISUAL_DIRECTOR_V3 && typeof window.UVP_VISUAL_DIRECTOR_V3.syncAtmosphere === 'function') window.UVP_VISUAL_DIRECTOR_V3.syncAtmosphere();
@@ -703,7 +726,7 @@ function renderMissoes() {
 
       <div class="flex flex-wrap items-center gap-1.5 pt-1">
         ${['Todas', 'Ativas', 'Concluídas', 'Falhadas'].map(st => `<button data-mst="${st}" class="ms-filter-btn px-2.5 py-1 rounded-full text-[11px] border ${missoesFilter.status === st ? 'bg-amber-500/25 border-amber-400/60 text-amber-100 font-semibold' : 'bg-slate-900 border-slate-700 text-slate-300'}">${st}</button>`).join('')}
-        <input id="ms-search" type="text" value="${esc(missoesFilter.q)}" placeholder="Filtrar por missão, ilha, NPC, item ou facção..." class="ml-auto px-3 py-1.5 rounded-lg bg-slate-950 border border-slate-700 text-xs text-slate-100 min-w-[220px]">
+        <input id="ms-search" type="text" value="${esc(missoesFilter.q)}" aria-label="Filtrar por missão, ilha, NPC, item ou facção" placeholder="Filtrar por missão, ilha, NPC, item ou facção..." class="ml-auto px-3 py-1.5 rounded-lg bg-slate-950 border border-slate-700 text-xs text-slate-100 min-w-[220px]">
       </div>
     </div>
 
@@ -774,19 +797,19 @@ function renderMissoes() {
     <div class="grid md:grid-cols-3 gap-4 text-xs">
       <div class="card p-4 space-y-2">
         <h3 class="font-bold uppercase text-amber-300 text-[11px]">Cartazes de Recompensa (${activeBounties.length} ativos)</h3>
-        <div class="space-y-1.5 max-h-36 overflow-y-auto scroll-thin">
+        <div class="space-y-1.5 max-h-36 overflow-y-auto scroll-thin" tabindex="0" role="region" aria-label="Cartazes de recompensa">
           ${activeBounties.length ? activeBounties.map(b => `<div class="p-2 rounded bg-slate-950/70 border border-slate-800 flex justify-between gap-2"><span class="truncate"><strong>${esc(b.target)}</strong> · ${esc(b.sea)}</span><span class="text-amber-300 shrink-0">${esc(b.status)}</span></div>`).join('') : '<div class="text-slate-400">Nenhum cartaz ativo.</div>'}
         </div>
       </div>
       <div class="card p-4 space-y-2">
         <h3 class="font-bold uppercase text-rose-300 text-[11px]">Dívidas & Pressão Financeira (${activeDebts.length})</h3>
-        <div class="space-y-1.5 max-h-36 overflow-y-auto scroll-thin">
+        <div class="space-y-1.5 max-h-36 overflow-y-auto scroll-thin" tabindex="0" role="region" aria-label="Dívidas">
           ${activeDebts.length ? activeDebts.map(d => `<div class="p-2 rounded bg-slate-950/70 border border-slate-800 flex justify-between gap-2"><span class="truncate">${esc(d.title)}</span><strong class="text-rose-200 shrink-0">${fmtBerries(d.amount)}</strong></div>`).join('') : '<div class="text-slate-400">Nenhuma dívida em aberto.</div>'}
         </div>
       </div>
       <div class="card p-4 space-y-2">
         <h3 class="font-bold uppercase text-sky-300 text-[11px]">Rumores Recentes (${recentRumors.length})</h3>
-        <div class="space-y-1.5 max-h-36 overflow-y-auto scroll-thin">
+        <div class="space-y-1.5 max-h-36 overflow-y-auto scroll-thin" tabindex="0" role="region" aria-label="Rumores recentes">
           ${recentRumors.length ? recentRumors.map(r => `<div class="p-2 rounded bg-slate-950/70 border border-slate-800"><div class="text-[10px] text-sky-300 font-semibold">${esc(r.source)} · Dia ${r.day}</div><div class="text-[11px] text-slate-300">${esc(r.spreadVersion || r.trueVersion)}</div></div>`).join('') : '<div class="text-slate-400">Sem rumores em circulação.</div>'}
         </div>
       </div>
@@ -974,7 +997,7 @@ function renderMundo() {
 
         <div class="card p-4 space-y-2 text-xs">
       <h3 class="font-bold uppercase tracking-wider text-amber-300">Histórico da sua tripulação (${(state.playerCrewHistory || []).length})</h3>
-      <div class="space-y-1.5 max-h-40 overflow-y-auto scroll-thin">
+      <div class="space-y-1.5 max-h-40 overflow-y-auto scroll-thin" tabindex="0" role="region" aria-label="Histórico da tripulação">
         ${(state.playerCrewHistory || []).length ? state.playerCrewHistory.map(h => `<div class="p-2 rounded bg-slate-900 border border-slate-800"><span class="pill !py-0 !px-1 !text-[9px] bg-slate-800 text-amber-200 mr-1">Dia ${h.day} · ${esc(h.event)}</span><strong>${esc(h.who)}:</strong> ${esc(h.detail)}</div>`).join('') : '<div class="text-slate-400">Nenhum marco de membro registrado ainda.</div>'}
       </div>
     </div>
@@ -989,7 +1012,7 @@ function renderMundo() {
         ${strawHatPanelHtml()}
         <div class="card p-4 space-y-2">
           <h3 class="text-xs font-bold uppercase tracking-wider text-amber-300">Rumores que distorcem (verdade × espalhado)</h3>
-          <div class="space-y-2 max-h-56 overflow-y-auto scroll-thin text-xs">
+          <div class="space-y-2 max-h-56 overflow-y-auto scroll-thin text-xs" tabindex="0" role="region" aria-label="Rumores que distorcem">
             ${state.rumors.length ? state.rumors.map(r => `
               <div class="p-2.5 rounded bg-slate-900 border border-slate-800 space-y-0.5">
                 <div class="text-[10px] text-amber-300 font-semibold">Dia ${r.day} · ${esc(r.source)}</div>
@@ -1026,7 +1049,7 @@ function renderMundo() {
           <h3 class="text-xs font-bold uppercase tracking-wider text-sky-300">Tripulações vivas (${state.otherCrews.length})</h3>
           <span class="text-[10px] text-slate-400">Confrontos ocorrem sozinhos</span>
         </div>
-        <div class="space-y-1.5 max-h-60 overflow-y-auto scroll-thin">
+        <div class="space-y-1.5 max-h-60 overflow-y-auto scroll-thin" tabindex="0" role="region" aria-label="Tripulações vivas">
           ${state.otherCrews.map(c => `
             <div class="p-2.5 rounded bg-slate-900 border border-slate-800 text-xs space-y-0.5">
               <div class="flex flex-wrap items-center justify-between gap-1">
@@ -1048,7 +1071,7 @@ function renderMundo() {
         <h3 class="text-xs font-bold uppercase tracking-wider text-violet-300">Eventos aleatórios vivos (${(state.rareEvents || []).length})</h3>
         <span class="text-[11px] text-slate-400">Combate · Inimigo · Tripulante · Aliado · Contratempo (curto no arco) · Recompensa boa e item novo (raros)</span>
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2 max-h-60 overflow-y-auto scroll-thin text-xs">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2 max-h-60 overflow-y-auto scroll-thin text-xs" tabindex="0" role="region" aria-label="Eventos aleatórios vivos">
         ${(state.rareEvents || []).length ? state.rareEvents.map(ev => `
           <div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 space-y-1">
             <div class="flex items-center justify-between gap-1">
@@ -1108,15 +1131,15 @@ function renderMundo() {
           <p class="text-[11px] text-slate-400">6 destaques + 600 bandos vivos com background, evolução e histórico de membros. Clique em qualquer tripulação.</p>
         </div>
         <div class="flex flex-wrap gap-2">
-          <select id="cr-sea" class="px-2 py-1 rounded bg-slate-900 border border-slate-700 text-xs text-slate-100">
+          <select id="cr-sea" aria-label="Mar dos bandos" class="px-2 py-1 rounded bg-slate-900 border border-slate-700 text-xs text-slate-100">
             <option ${crewsFilter.sea === 'Todas' ? 'selected' : ''}>Todas</option>
             ${SEA_QUOTAS.map(sq => `<option ${crewsFilter.sea === sq.sea ? 'selected' : ''}>${sq.sea}</option>`).join('')}
           </select>
-          <select id="cr-tier" class="px-2 py-1 rounded bg-slate-900 border border-slate-700 text-xs text-slate-100">
+          <select id="cr-tier" aria-label="Rank dos bandos" class="px-2 py-1 rounded bg-slate-900 border border-slate-700 text-xs text-slate-100">
             <option ${crewsFilter.tier === 'Todos' ? 'selected' : ''}>Todos</option>
             ${RANK_TIERS.map(t => `<option ${crewsFilter.tier === t ? 'selected' : ''}>${t}</option>`).join('')}
           </select>
-          <input id="cr-q" type="text" value="${esc(crewsFilter.q)}" placeholder="Buscar bando ou cultura..." class="px-2.5 py-1 rounded bg-slate-900 border border-slate-700 text-xs text-slate-100">
+          <input id="cr-q" type="text" value="${esc(crewsFilter.q)}" aria-label="Buscar bando ou cultura" placeholder="Buscar bando ou cultura..." class="px-2.5 py-1 rounded bg-slate-900 border border-slate-700 text-xs text-slate-100">
         </div>
       </div>
       ${(() => {
@@ -1293,7 +1316,7 @@ function renderBanco() {
           ${['todos','aliado','inimigo','neutro','morto'].map(k => `<button data-nf="${k}" class="nf-btn px-2.5 py-1 rounded text-[11px] font-semibold border ${npcFilter === k ? 'bg-amber-500/25 border-amber-400 text-amber-200' : 'bg-slate-900 border-slate-700 text-slate-300'}">${k}</button>`).join('')}
         </div>
         <div class="p-2 rounded-lg bg-slate-950/80 border border-amber-500/30 text-[11px] text-amber-200"><strong>Somente Leitura:</strong> não é possível criar memórias, amigos ou aliados manualmente — todos surgem apenas no decorrer da história.</div>
-        <div class="space-y-2 max-h-96 overflow-y-auto scroll-thin text-xs">
+        <div class="space-y-2 max-h-96 overflow-y-auto scroll-thin text-xs" tabindex="0" role="region" aria-label="Pessoas conhecidas">
           ${shownNpcs.length ? shownNpcs.map(n => {
             const isDead = n.alive === false;
             const rel = n.relation || 'neutro';
@@ -1355,7 +1378,7 @@ function renderMesa() {
       <div class="card p-4 space-y-3">
         <h2 class="font-display text-base font-bold text-amber-200">Busca na memória da campanha</h2>
         <div class="flex gap-2">
-          <input id="vec-query" type="text" placeholder="Ex.: shinobi, maldição, grimório..." class="flex-1 px-3 py-1.5 rounded-lg bg-slate-950 border border-slate-700 text-xs text-slate-100">
+          <input id="vec-query" type="text" aria-label="Buscar na memória da campanha" placeholder="Ex.: shinobi, maldição, grimório..." class="flex-1 px-3 py-1.5 rounded-lg bg-slate-950 border border-slate-700 text-xs text-slate-100">
           <button id="btn-vec-search" class="px-3 py-1.5 rounded-lg bg-amber-500 text-slate-950 font-bold text-xs">Buscar</button>
         </div>
         <div id="vec-results" class="text-xs text-slate-400">Busque sobre cenas, facções, rumores, NPCs ou Story Cards.</div>
@@ -1380,11 +1403,11 @@ function renderMesa() {
       </div>
       <div class="card p-4 space-y-2">
         <h3 class="text-xs font-bold uppercase text-violet-300">Linha do Tempo / Auditoria (a cada 10 cenas)</h3>
-        <div class="space-y-1 max-h-28 overflow-y-auto scroll-thin text-[11px]">
+        <div class="space-y-1 max-h-28 overflow-y-auto scroll-thin text-[11px]" tabindex="0" role="region" aria-label="Linha do tempo">
           ${(state.timelineSnapshots || []).length ? state.timelineSnapshots.map(ts => `<div class="p-2 rounded bg-slate-900 border border-slate-800 text-slate-200">${esc(ts.summary)}</div>`).join('') : '<div class="text-slate-400">O primeiro snapshot automático é salvo na Cena 10.</div>'}
         </div>
         <h3 class="text-xs font-bold uppercase text-amber-300 pt-2">Ledger (${state.ledger.length})</h3>
-        <div class="space-y-1 max-h-44 overflow-y-auto scroll-thin text-xs">
+        <div class="space-y-1 max-h-44 overflow-y-auto scroll-thin text-xs" tabindex="0" role="region" aria-label="Ledger">
           ${state.ledger.length ? state.ledger.map(l => `<div class="p-2 rounded bg-slate-900 border border-slate-800">[${esc(l.ts)}] <strong>${esc(l.type)}</strong>: ${esc(l.msg)}</div>`).join('') : '<div class="text-slate-400">Ledger vazio.</div>'}
         </div>
       </div>
@@ -1444,16 +1467,19 @@ function renderMesa() {
     const a = document.createElement('a'); a.href = url; a.download = 'enciclopedia-uma-vida-de-pirata.md'; a.click();
     URL.revokeObjectURL(url); showToast('Enciclopédia exportada (.md)!', 'ok');
   };
-  el.querySelectorAll('.bsave-btn').forEach(b => b.addEventListener('click', () => {
+  el.querySelectorAll('.bsave-btn').forEach(b => b.addEventListener('click', async () => {
     const slotNum = Number(b.dataset.bsave || 1);
-    const res = (window.UVP_PERSISTENCE && typeof window.UVP_PERSISTENCE.saveSlot === 'function')
-      ? window.UVP_PERSISTENCE.saveSlot(slotNum)
-      : saveToCampaignSlot(slotNum);
-    if (res && res.ok) {
+    const res = saveToCampaignSlot(slotNum);
+    // Sem espaço no localStorage, o slot só está salvo quando o IndexedDB confirma.
+    if (res.ok && !res.localStorageOk && !(await res.idbPromise)) {
+      res.ok = false;
+      res.error = 'falta espaço neste aparelho. Use Exportar JSON para guardar a campanha em arquivo.';
+    }
+    if (res.ok) {
       showToast(`Backup salvo no Slot ${slotNum} (${res.kb} KB · ${res.checksum || 'OK'})!`, 'ok');
       renderMesa();
     } else {
-      showToast('Erro ao salvar slot: ' + ((res && res.error) || 'falha de armazenamento'), 'err');
+      showToast('Erro ao salvar slot: ' + (res.error || 'falha de armazenamento'), 'err');
     }
   }));
   el.querySelectorAll('.bname-in').forEach(inp => inp.addEventListener('change', () => {
@@ -1573,7 +1599,7 @@ function renderMecanicas() {
           <span class="pill !py-0 !px-2 bg-emerald-500/15 text-emerald-200 border-emerald-500/30">Somente Leitura</span>
         </div>
         <p class="text-[11px] text-slate-400">A tripulação decide sozinha se conversa, descansa ou não faz nada à noite — guiada pela personalidade e pelos acontecimentos do dia.</p>
-        <div class="space-y-1.5 max-h-36 overflow-y-auto scroll-thin">
+        <div class="space-y-1.5 max-h-36 overflow-y-auto scroll-thin" tabindex="0" role="region" aria-label="Vida a bordo">
           ${state.crewLife.length ? state.crewLife.slice(0, 6).map(cl => `<div class="p-2 rounded bg-slate-950 border border-slate-800 text-[11px]"><span class="text-emerald-300 font-semibold">[${esc(cl.stage)}]</span> ${esc(cl.detail)}</div>`).join('') : '<div class="text-slate-400">Nenhum registro noturno ainda — acontece automaticamente quando a tripulação se formar.</div>'}
         </div>
       </div>
@@ -1624,7 +1650,7 @@ function renderMecanicas() {
           <span class="pill bg-amber-500/20 text-amber-200">${state.bountyBoard.filter(b => b.status !== 'capturado').length} em circulação</span>
         </div>
         <p class="text-[10px] text-slate-400">Sem botão de entregar: só vira encontro se houver rumor de um alvo perto e você decidir caçar (ou derrotar/matar na cena).</p>
-        <div class="space-y-1.5 max-h-48 overflow-y-auto scroll-thin">
+        <div class="space-y-1.5 max-h-48 overflow-y-auto scroll-thin" tabindex="0" role="region" aria-label="Cartazes em circulação">
           ${state.bountyBoard.map(b => `
             <div class="p-2 rounded bg-slate-900 border border-slate-800 flex flex-wrap items-center justify-between gap-2">
               <div class="min-w-0">
@@ -1647,7 +1673,7 @@ function renderMecanicas() {
           <h2 class="font-display text-base font-bold text-sky-200">Prisioneiros & Interrogatório</h2>
           <span class="pill bg-slate-800 border border-amber-500/40 text-amber-200 text-[10px] font-semibold">🔒 Automático pela história</span>
         </div>
-        <div class="space-y-1.5 max-h-40 overflow-y-auto scroll-thin">
+        <div class="space-y-1.5 max-h-40 overflow-y-auto scroll-thin" tabindex="0" role="region" aria-label="Prisioneiros">
           ${(state.prisonersList || []).length ? state.prisonersList.map(pr => `
             <div class="p-2 rounded bg-slate-900 border border-slate-800 flex flex-wrap items-center justify-between gap-2">
               <div><strong>${esc(pr.name)}</strong><div class="text-[10px] text-slate-400">${esc(pr.status)}</div></div>
@@ -1710,7 +1736,7 @@ function renderMecanicas() {
       <!-- 8. GLOSSÁRIO -->
       <div class="card p-4 space-y-2">
         <h3 class="font-bold uppercase text-violet-300">Glossário do Mundo</h3>
-        <div class="space-y-1.5 max-h-40 overflow-y-auto scroll-thin">
+        <div class="space-y-1.5 max-h-40 overflow-y-auto scroll-thin" tabindex="0" role="region" aria-label="Glossário do mundo">
           ${(state.glossary || []).map(g => `<div class="p-2 rounded bg-slate-900 border border-slate-800"><strong>${esc(g.term)}:</strong> <span class="text-slate-300">${esc(g.def)}</span></div>`).join('')}
         </div>
       </div>
@@ -1964,17 +1990,18 @@ function renderDossie() {
     const card = (window.UVP_NPC_ENGINE && typeof window.UVP_NPC_ENGINE.dossierCard === 'function') ? window.UVP_NPC_ENGINE.dossierCard(n) : null;
     return Object.assign({ npc: n, known }, card || { title: n.name, lines: [], tier: n.tier || '—', origin: n.origin || 'Original', techniques: [] });
   });
+  // A ficha de cada item ou fruta só é montada quando aparece na página (ou quando a busca precisa ler o texto).
   const otherEntries = [
-    ...(state.shipInventory || []).map(it => {
+    ...(state.shipInventory || []).map(it => ({ kind: 'Itens', build: () => {
       const x = ensureItemProfile({ ...it }, it.item, 'Inventário do Navio');
       const bg = enrichBg('item', x);
       return { kind: 'Itens', title: x.item, subtitle: `${x.kind || 'Item'} · Qtd ${x.qty || 1}`, powers: x.traits || '—', background: (bg && bg.loreSummary) || x.background || 'Procedência registrada.', bgMeta: bg, historyLog: x.historyLog || [] };
-    }),
-    ...(state.fruits || []).map(fr => {
+    } })),
+    ...(state.fruits || []).map(fr => ({ kind: 'Akuma no Mi', build: () => {
       const x = ensureItemProfile({ ...fr }, fr.name, `Akuma no Mi (${fr.type || 'Rara'})`);
       const bg = enrichBg('fruit', x);
       return { kind: 'Akuma no Mi', title: x.name, subtitle: `${x.type || 'Rara'} · Rank ${x.tier || 'B'}`, powers: x.traits || '—', background: (bg && bg.loreSummary) || x.background || 'Lenda registrada.', bgMeta: bg, historyLog: x.historyLog || [] };
-    })
+    } }))
   ];
 
   const npcFilters = {
@@ -1988,13 +2015,25 @@ function renderDossie() {
   const showNpcs = Boolean(npcFilters[filterKind]);
   const npcFiltered = showNpcs ? npcCards.filter(c => npcFilters[filterKind](c) && (!q || `${c.title} ${c.lines.join(' ')}`.toLowerCase().includes(q)))
     .sort((a, b) => (b.known - a.known) || (Number(b.npc.lastSeenDay || 0) - Number(a.npc.lastSeenDay || 0)) || a.title.localeCompare(b.title)) : [];
-  const otherFiltered = otherEntries.filter(e => (filterKind === 'Todos' || e.kind === filterKind)
-    && (!q || `${e.title} ${e.subtitle} ${e.background} ${e.powers}`.toLowerCase().includes(q)));
+  const otherFiltered = otherEntries.filter(e => filterKind === 'Todos' || e.kind === filterKind).filter(e => {
+    if (!q) return true;
+    const x = e.build();
+    return `${x.title} ${x.subtitle} ${x.background} ${x.powers}`.toLowerCase().includes(q);
+  });
 
   const pageSize = 18;
   const totalPages = Math.max(1, Math.ceil(npcFiltered.length / pageSize));
   if (dossiePage > totalPages) dossiePage = totalPages;
   const npcSlice = npcFiltered.slice((dossiePage - 1) * pageSize, dossiePage * pageSize);
+  const otherPages = Math.max(1, Math.ceil(otherFiltered.length / pageSize));
+  if (dossieOtherPage > otherPages) dossieOtherPage = otherPages;
+  const otherSlice = otherFiltered.slice((dossieOtherPage - 1) * pageSize, dossieOtherPage * pageSize).map(e => e.build());
+  const pager = (prefix, page, pages) => `
+          <div class="flex items-center gap-2 text-[11px]">
+            <button id="${prefix}-prev" type="button" ${page <= 1 ? 'disabled' : ''} class="px-2 py-0.5 rounded bg-slate-800 border border-slate-700 disabled:opacity-40">Anterior</button>
+            <span class="tabular-nums text-slate-300">Pág. ${page}/${pages}</span>
+            <button id="${prefix}-next" type="button" ${page >= pages ? 'disabled' : ''} class="px-2 py-0.5 rounded bg-slate-800 border border-slate-700 disabled:opacity-40">Próxima</button>
+          </div>`;
   const knownCount = npcCards.filter(c => c.known).length;
   const cats = Object.keys(npcFilters).concat(['Itens', 'Akuma no Mi']);
 
@@ -2013,12 +2052,12 @@ function renderDossie() {
 
       <div class="flex flex-wrap items-center gap-1.5 pt-1">
         ${cats.map(c => `<button data-cat="${c}" class="dos-cat-btn px-2.5 py-1 rounded-full text-[11px] border ${filterKind === c ? 'bg-amber-500/25 border-amber-400/60 text-amber-100 font-semibold' : 'bg-slate-900 border-slate-700 text-slate-300'}">${c}</button>`).join('')}
-        <input id="dos-search" type="text" value="${esc(dossieFilter.q)}" placeholder="Buscar nome, classe, afinidade, ilha ou rank..." class="ml-auto px-3 py-1.5 rounded-lg bg-slate-950 border border-slate-700 text-xs text-slate-100 min-w-[210px]">
+        <input id="dos-search" type="text" value="${esc(dossieFilter.q)}" aria-label="Buscar nome, classe, afinidade, ilha ou rank" placeholder="Buscar nome, classe, afinidade, ilha ou rank..." class="ml-auto px-3 py-1.5 rounded-lg bg-slate-950 border border-slate-700 text-xs text-slate-100 min-w-[210px]">
       </div>
       <div class="pt-2 border-t border-slate-800/80 space-y-2">
         <div class="flex flex-wrap items-center gap-2">
           <span class="text-[11px] font-semibold text-violet-300">Memória Vetorial Semântica (Anti-Spoiler):</span>
-          <input id="dossie-vec-q" type="text" placeholder="Ex.: espadachim, manopla arcana, East Blue, facção..." class="flex-1 min-w-[180px] px-2.5 py-1 rounded-lg bg-slate-950 border border-violet-500/40 text-xs text-slate-100">
+          <input id="dossie-vec-q" type="text" aria-label="Buscar na memória da campanha" placeholder="Ex.: espadachim, manopla arcana, East Blue, facção..." class="flex-1 min-w-[180px] px-2.5 py-1 rounded-lg bg-slate-950 border border-violet-500/40 text-xs text-slate-100">
           <button type="button" id="dossie-vec-go" class="px-2.5 py-1 rounded-lg bg-violet-500/25 border border-violet-400/50 text-violet-100 text-xs font-semibold">Buscar na Memória</button>
         </div>
         <div id="dossie-vec-results" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2"></div>
@@ -2029,11 +2068,7 @@ function renderDossie() {
       <div class="card p-4 space-y-3 text-xs border-sky-500/30">
         <div class="flex flex-wrap items-center justify-between gap-2">
           <div class="text-[11px] font-bold uppercase text-sky-300">Pessoas (${npcFiltered.length})</div>
-          <div class="flex items-center gap-2 text-[11px]">
-            <button id="dos-prev" class="px-2 py-0.5 rounded bg-slate-800 border border-slate-700">Anterior</button>
-            <span class="tabular-nums text-slate-300">Pág. ${dossiePage}/${totalPages}</span>
-            <button id="dos-next" class="px-2 py-0.5 rounded bg-slate-800 border border-slate-700">Próxima</button>
-          </div>
+          ${pager('dos', dossiePage, totalPages)}
         </div>
         ${npcSlice.length ? '' : '<div class="text-[11px] text-slate-400">Ninguém nesta categoria ainda.</div>'}
         <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-2.5">
@@ -2057,9 +2092,12 @@ function renderDossie() {
 
     ${otherFiltered.length ? `
       <div class="card p-4 space-y-2.5 text-xs border-emerald-500/30">
-        <div class="text-[11px] font-bold uppercase text-emerald-300">Itens e frutas registrados (${otherFiltered.length})</div>
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="text-[11px] font-bold uppercase text-emerald-300">Itens e frutas registrados (${otherFiltered.length})</div>
+          ${pager('dos-other', dossieOtherPage, otherPages)}
+        </div>
         <div class="grid md:grid-cols-2 gap-2.5">
-          ${otherFiltered.map(e => `
+          ${otherSlice.map(e => `
             <div class="dossier-card p-3 space-y-1.5">
               <div class="flex items-center justify-between gap-2">
                 <strong class="text-slate-100">${esc(e.title)}</strong>
@@ -2076,13 +2114,17 @@ function renderDossie() {
     ` : ''}
   `;
 
-  el.querySelectorAll('.dos-cat-btn').forEach(b => b.onclick = () => { dossieFilter.kind = b.dataset.cat; dossiePage = 1; renderDossie(); });
+  el.querySelectorAll('.dos-cat-btn').forEach(b => b.onclick = () => { dossieFilter.kind = b.dataset.cat; dossiePage = 1; dossieOtherPage = 1; renderDossie(); });
   const ds = document.getElementById('dos-search');
-  if (ds) ds.oninput = e => { dossieFilter.q = e.target.value; dossiePage = 1; renderDossie(); };
+  if (ds) ds.oninput = e => { dossieFilter.q = e.target.value; dossiePage = 1; dossieOtherPage = 1; renderDossie(); };
   const dp = document.getElementById('dos-prev');
   const dn = document.getElementById('dos-next');
   if (dp) dp.onclick = () => { if (dossiePage > 1) { dossiePage--; renderDossie(); } };
   if (dn) dn.onclick = () => { if (dossiePage < totalPages) { dossiePage++; renderDossie(); } };
+  const dop = document.getElementById('dos-other-prev');
+  const don = document.getElementById('dos-other-next');
+  if (dop) dop.onclick = () => { dossieOtherPage--; renderDossie(); };
+  if (don) don.onclick = () => { dossieOtherPage++; renderDossie(); };
   const runDossieVecSearch = () => {
     const inp = el.querySelector('#dossie-vec-q');
     const out = el.querySelector('#dossie-vec-results');
@@ -2197,7 +2239,7 @@ function renderVideoMesaUpgradeBlocks() {
             Memória da campanha: <strong>${(state.vectorIndex || []).length}</strong> docs · curta ${layerCounts.curta} · média ${layerCounts.media} · longa ${layerCounts.longa} · memória ${layerCounts.memoria}
           </div>
           <div class="flex gap-1.5">
-            <input id="hybrid-vec-q" type="text" placeholder="Buscar na memória da campanha..." class="flex-1 px-2.5 py-1.5 rounded bg-slate-900 border border-slate-700 text-xs text-slate-100">
+            <input id="hybrid-vec-q" type="text" aria-label="Buscar na memória da campanha" placeholder="Buscar na memória da campanha..." class="flex-1 px-2.5 py-1.5 rounded bg-slate-900 border border-slate-700 text-xs text-slate-100">
             <button id="btn-hybrid-search" class="px-3 py-1.5 rounded bg-amber-500 text-slate-950 font-bold text-xs">Buscar</button>
           </div>
           <div id="hybrid-vec-results" class="text-[11px] text-slate-400 max-h-32 overflow-y-auto scroll-thin"></div>
@@ -2260,7 +2302,7 @@ function crewActsCardHtml(scene) {
   const empty = (state.crew || []).some(c => c && c.alive !== false)
     ? 'Ninguém agiu sozinho nesta cena: estavam com as tarefas do capitão ou sem fôlego.'
     : 'O navio ainda não tem tripulação. Quem entrar no bando vai agir por vontade própria.';
-  return `<div id="crew-acts-card" class="card p-4 space-y-2">
+  return `<div id="crew-acts-card" class="card p-4 space-y-2 lg:col-span-2 lg:self-start">
           <h2 class="text-xs font-bold uppercase tracking-wider text-emerald-300">A tripulação agiu por conta própria</h2>
           ${crew.length ? `<div class="grid sm:grid-cols-2 gap-2">${crew.map(crewActHtml).join('')}</div>` : `<div class="text-xs text-slate-400">${esc(empty)}</div>`}
           ${world.length ? `<div class="text-[11px] text-slate-400 font-semibold pt-1">Enquanto isso, em volta</div><div class="grid sm:grid-cols-2 gap-2">${world.map(crewActHtml).join('')}</div>` : ''}
@@ -2439,7 +2481,7 @@ function renderMundoAtlasSection() {
       <div class="grid grid-cols-3 sm:grid-cols-6 gap-2 text-center text-xs">
         ${seas.map(s => `<div class="p-2 rounded-lg bg-slate-900 border border-slate-800"><div class="text-sm font-bold text-amber-200 tabular-nums">${seaCounts[s] || 0}</div><div class="text-[10px] text-slate-400">${esc(s)}</div></div>`).join('')}
       </div>
-      <input id="atlas-search-q" type="text" value="${esc(atlasFilter.q)}" placeholder="Buscar nome, cultura, quem manda, ilha..." class="w-full px-3 py-1.5 rounded-lg bg-slate-950 border border-slate-700 text-xs text-slate-100">
+      <input id="atlas-search-q" type="text" value="${esc(atlasFilter.q)}" aria-label="Buscar nome, cultura, quem manda, ilha" placeholder="Buscar nome, cultura, quem manda, ilha..." class="w-full px-3 py-1.5 rounded-lg bg-slate-950 border border-slate-700 text-xs text-slate-100">
       <div class="space-y-1.5">
         <div class="flex flex-wrap gap-1">${['todas','Visitadas','Conhecidas','Rumores','No horizonte','Bloqueadas','Marcadas'].map(v => chip('status', v, v === 'todas' ? 'Todas' : v)).join('')}</div>
         <div class="flex flex-wrap gap-1">${['todas', ...seas].map(v => chip('region', v, v === 'todas' ? 'Todas as regiões' : v)).join('')}</div>
@@ -2471,9 +2513,9 @@ function renderMundoAtlasSection() {
         `).join('')}
       </div>
       <div class="flex items-center justify-between text-[11px] text-slate-400 pt-1">
-        <button id="atlas-prev" class="px-2.5 py-1 rounded bg-slate-900 border border-slate-700 text-slate-200 ${atlasFilter.page <= 1 ? 'opacity-40' : ''}">Anterior</button>
+        <button id="atlas-prev" class="px-2.5 py-1 rounded bg-slate-900 border border-slate-700 text-slate-200 disabled:opacity-40" ${atlasFilter.page <= 1 ? 'disabled' : ''}>Anterior</button>
         <span>Página ${atlasFilter.page} de ${totalPages}</span>
-        <button id="atlas-next" class="px-2.5 py-1 rounded bg-slate-900 border border-slate-700 text-slate-200 ${atlasFilter.page >= totalPages ? 'opacity-40' : ''}">Próxima</button>
+        <button id="atlas-next" class="px-2.5 py-1 rounded bg-slate-900 border border-slate-700 text-slate-200 disabled:opacity-40" ${atlasFilter.page >= totalPages ? 'disabled' : ''}>Próxima</button>
       </div>
     </div>
   `;
@@ -2564,7 +2606,7 @@ function renderLocalV2() {
     const rel = k ? ' · ' + (k.relation || 'neutro') : '';
     return `
     <${k ? `button type="button" data-open-npc="${esc(k.name)}"` : 'div'} class="text-left flex items-center gap-2 p-2 rounded-lg bg-slate-900 border border-slate-800 text-xs">
-      <img src="${getCharacterAvatarUri(n.name, n.role || '')}" class="w-8 h-8 rounded-md border border-slate-700 object-cover shrink-0" decoding="async" loading="lazy">
+      <img src="${getCharacterAvatarUri(n.name, n.role || '')}" alt="" class="w-8 h-8 rounded-md border border-slate-700 object-cover shrink-0" decoding="async" loading="lazy">
       <div class="min-w-0 flex-1">
         <strong class="block truncate text-slate-100">${esc(n.name)}</strong>
         <span class="text-[10px] text-slate-400 truncate block">${esc(n.role || 'Morador')}${badgeText ? ' · ' + esc(badgeText) : ''}${esc(rel)}</span>
@@ -2635,7 +2677,7 @@ function renderLocalV2() {
           <div class="space-y-1.5 pt-2 border-t border-slate-800/80" data-presence-section="sea-rumors">
             <div class="text-[10px] uppercase text-violet-300 font-semibold">Rumores e viajantes no mar — não estão aqui (${seaRumors.length})</div>
             ${seaRumors.length
-              ? `<div class="space-y-1 max-h-28 overflow-y-auto scroll-thin">${seaRumors.slice(0, 6).map(r => `<div class="p-1.5 rounded bg-slate-950/90 border border-slate-800/80 text-[11px] flex items-center justify-between gap-2"><span class="text-slate-300 truncate"><strong>${esc(r.name)}</strong> · ${esc(r.role)}</span><span class="text-[10px] text-violet-300 shrink-0">${esc(r.where)}</span></div>`).join('')}</div>`
+              ? `<div class="space-y-1 max-h-28 overflow-y-auto scroll-thin" tabindex="0" role="region" aria-label="Rumores no mar">${seaRumors.slice(0, 6).map(r => `<div class="p-1.5 rounded bg-slate-950/90 border border-slate-800/80 text-[11px] flex items-center justify-between gap-2"><span class="text-slate-300 truncate"><strong>${esc(r.name)}</strong> · ${esc(r.role)}</span><span class="text-[10px] text-violet-300 shrink-0">${esc(r.where)}</span></div>`).join('')}</div>`
               : '<div class="text-[11px] text-slate-500">Nenhum rumor distante circulando neste momento.</div>'}
           </div>
         </div>
@@ -2703,7 +2745,7 @@ function renderLocalV2() {
               }).join('')}
             </div>
             <button id="loc-speak-bg" class="px-2 py-0.5 rounded bg-sky-900/50 border border-sky-400/40 text-sky-200 text-[10px]">🔊 Ouvir background</button>
-            <input id="loc-place-note" value="${esc((state.placeNotes && state.placeNotes[activeSub.id]) || '')}" placeholder="Anotação pessoal sobre este lugar..." class="flex-1 min-w-[160px] px-2 py-0.5 rounded bg-slate-900 border border-slate-700 text-slate-100 text-[10px]">
+            <input id="loc-place-note" value="${esc((state.placeNotes && state.placeNotes[activeSub.id]) || '')}" aria-label="Anotação pessoal sobre este lugar" placeholder="Anotação pessoal sobre este lugar..." class="flex-1 min-w-[160px] px-2 py-0.5 rounded bg-slate-900 border border-slate-700 text-slate-100 text-[10px]">
           </div>
         </div>
       </div>
@@ -2883,7 +2925,7 @@ function renderCrewFullSheetHtml(member) {
             ${voice ? `<button data-svoice="${esc(voice.id)}" data-sname="${esc(member.name)}" class="sheet-voice-btn px-3 py-1.5 rounded bg-amber-500/20 border border-amber-400/50 text-amber-200 text-[11px] font-semibold whitespace-nowrap">Ouvir voz</button>` : ''}
           </div>
           <div class="flex flex-wrap items-center gap-2 pt-2 border-t border-slate-800/80">
-            <select id="sheet-voice-select" data-owner="${esc(ownerKey)}" class="flex-1 min-w-[180px] px-2.5 py-1.5 rounded bg-slate-900 border border-slate-700 text-[11px] text-slate-100">
+            <select id="sheet-voice-select" aria-label="Voz desta pessoa" data-owner="${esc(ownerKey)}" class="flex-1 min-w-[180px] px-2.5 py-1.5 rounded bg-slate-900 border border-slate-700 text-[11px] text-slate-100">
               ${voice ? `<option value="${esc(voice.id)}" selected>Atual: ${esc(voice.name)}</option>` : ''}
               ${freeCompatible.map(fv => `<option value="${esc(fv.id)}">${esc(fv.name)} (${fv.gender === 'F' ? 'F' : 'M'} · ${fv.ageRange} · ${esc(fv.engine)})</option>`).join('')}
             </select>
@@ -3196,7 +3238,7 @@ function renderTripulacaoV2() {
     const shown = members.filter(m => !tripSearchQ || `${m.name} ${m.role} ${m.epithet}`.toLowerCase().includes(tripSearchQ.toLowerCase()));
     const picked = selectedCrewSheetName ? members.find(m => m.name === selectedCrewSheetName) : null;
     bodyHtml = `
-      <input id="trip-search-q" type="text" value="${esc(tripSearchQ)}" placeholder="Buscar por nome, função, estado..." class="w-full px-3 py-1.5 rounded-lg bg-slate-950 border border-slate-700 text-xs text-slate-100">
+      <input id="trip-search-q" type="text" value="${esc(tripSearchQ)}" aria-label="Buscar por nome, função, estado" placeholder="Buscar por nome, função, estado..." class="w-full px-3 py-1.5 rounded-lg bg-slate-950 border border-slate-700 text-xs text-slate-100">
       <div class="p-2 rounded-lg bg-slate-950/80 border border-amber-500/30 text-[11px] text-amber-200"><strong>Somente Leitura:</strong> novos tripulantes entram pela narração, na ordem e na função que a história trouxer. Teto: 12 incluindo o capitão.</div>
       ${renderCrewClassesPanelHtml()}
       ${renderCrewClassFormHtml()}
@@ -3205,7 +3247,7 @@ function renderTripulacaoV2() {
         ${shown.map(m => `
           <button data-pickcrew="${esc(m.name)}" class="pick-crew-btn text-left p-3 rounded-xl bg-slate-900/90 hover:bg-slate-800 border ${picked && picked.name === m.name ? 'border-amber-400' : 'border-slate-800'} space-y-1.5 transition">
             <div class="flex items-center gap-2.5">
-              <img src="${getCharacterAvatarUri(m.name, m.role)}" class="w-11 h-11 rounded-lg border border-amber-400/35 object-cover shrink-0" decoding="async" loading="lazy">
+              <img src="${getCharacterAvatarUri(m.name, m.role)}" alt="" class="w-11 h-11 rounded-lg border border-amber-400/35 object-cover shrink-0" decoding="async" loading="lazy">
               <div class="min-w-0">
                 <div class="font-bold text-slate-100 text-sm truncate">${esc(m.name)}</div>
                 <div class="text-[10px] text-amber-200 truncate">${esc(m.role)} · ${m.age}a</div>
@@ -3222,7 +3264,7 @@ function renderTripulacaoV2() {
       <div class="grid sm:grid-cols-2 gap-2.5 text-xs">
         ${members.map(m => `
           <div class="p-3 rounded-xl bg-slate-900 border border-slate-800 space-y-1">
-            <div class="flex items-center gap-2"><img src="${getCharacterAvatarUri(m.name, m.role)}" class="w-9 h-9 rounded-lg object-cover border border-amber-400/35" decoding="async" loading="lazy"><div><strong class="text-amber-200">${esc(m.name)}</strong><div class="text-[10px] text-slate-400">${esc(m.role)} · ${m.age}a · ${fmtBerries(m.bounty)}</div></div></div>
+            <div class="flex items-center gap-2"><img src="${getCharacterAvatarUri(m.name, m.role)}" alt="" class="w-9 h-9 rounded-lg object-cover border border-amber-400/35" decoding="async" loading="lazy"><div><strong class="text-amber-200">${esc(m.name)}</strong><div class="text-[10px] text-slate-400">${esc(m.role)} · ${m.age}a · ${fmtBerries(m.bounty)}</div></div></div>
             <div class="text-[11px] text-slate-300">${esc(m.personality)}</div>
             <div class="text-[10px] text-emerald-300">Habilidades: ${m.skills.length ? m.skills.map(s => esc(s.name)).join(', ') : 'a revelar em cena'}</div>
           </div>
@@ -3362,7 +3404,7 @@ function renderTripulacaoV2() {
       grid.innerHTML = shown.map(m => `
         <button data-pickcrew="${esc(m.name)}" class="pick-crew-btn text-left p-3 rounded-xl bg-slate-900/90 hover:bg-slate-800 border ${pickedNow && pickedNow.name === m.name ? 'border-amber-400' : 'border-slate-800'} space-y-1.5 transition">
           <div class="flex items-center gap-2.5">
-            <img src="${getCharacterAvatarUri(m.name, m.role)}" class="w-11 h-11 rounded-lg border border-amber-400/35 object-cover shrink-0" decoding="async" loading="lazy">
+            <img src="${getCharacterAvatarUri(m.name, m.role)}" alt="" class="w-11 h-11 rounded-lg border border-amber-400/35 object-cover shrink-0" decoding="async" loading="lazy">
             <div class="min-w-0">
               <div class="font-bold text-slate-100 text-sm truncate">${esc(m.name)}</div>
               <div class="text-[10px] text-amber-200 truncate">${esc(m.role)} · ${m.age}a</div>
@@ -3374,7 +3416,7 @@ function renderTripulacaoV2() {
       `).join('');
       grid.querySelectorAll('.pick-crew-btn').forEach(b => b.addEventListener('click', () => { selectedCrewSheetName = b.dataset.pickcrew; renderTripulacaoV2(); }));
     } else {
-      preserveFocusRefresh('#trip-search-q', renderTripulacaoV2);
+      renderTripulacaoV2();
     }
   });
   el.querySelectorAll('.rperson-btn').forEach(b => b.addEventListener('click', () => { tripRelFilterPerson = b.dataset.rperson; renderTripulacaoV2(); }));
@@ -3436,7 +3478,7 @@ function renderProTelemetryAndTimelineCard() {
       </div>
       <div class="p-2.5 rounded-lg bg-slate-950/90 border border-slate-800 space-y-1.5 text-xs">
         <div class="text-[10px] font-bold uppercase text-amber-300">Linha do Tempo Visual (${tl.length} eventos)</div>
-        <div class="space-y-1 max-h-36 overflow-y-auto scroll-thin">
+        <div class="space-y-1 max-h-36 overflow-y-auto scroll-thin" tabindex="0" role="region" aria-label="Linha do tempo visual">
           ${tl.length ? tl.map(e => `<div class="flex justify-between gap-2 p-1.5 rounded bg-slate-900 border border-slate-800 text-[11px]"><span><strong class="text-sky-200">Cena ${e.scene}</strong> · ${esc(e.title)}</span><span class="text-slate-400 shrink-0">${esc(e.detail)}</span></div>`).join('') : '<div class="text-slate-400 text-[11px]">A linha do tempo preenche conforme cenas, snapshots e consequências acontecem.</div>'}
         </div>
       </div>
@@ -3649,7 +3691,7 @@ function renderAtlasInteractiveSvgMap(container) {
         <ellipse cx="465" cy="160" rx="145" ry="42" fill="url(#fogGrad)"/>
         <ellipse cx="755" cy="160" rx="120" ry="62" fill="url(#fogGrad)"/>
         <!-- Rótulos dos mares -->
-        <g fill="#94a3b8" font-size="11" font-family="sans-serif" letter-spacing="1.2">
+        <g fill="#94a3b8" font-size="12" font-family="sans-serif" letter-spacing="1.2">
           <text x="415" y="22">EAST BLUE</text>
           <text x="420" y="164" fill="#d4a64a" fill-opacity="0.65">GRAND LINE</text>
           <text x="705" y="164" fill="#f87171" fill-opacity="0.65">NOVO MUNDO</text>
@@ -3666,7 +3708,7 @@ function renderAtlasInteractiveSvgMap(container) {
           return `<g class="atlas-pin cursor-pointer" data-pcode="${esc(p.code)}">
             <circle cx="${p.coords.x}" cy="${p.coords.y}" r="${isSel ? 12 : 8}" fill="${isCur ? '#f59e0b' : '#38bdf8'}" fill-opacity="0.24"/>
             <circle cx="${p.coords.x}" cy="${p.coords.y}" r="${isSel ? 6 : 4.5}" fill="${isCur ? '#fbbf24' : '#38bdf8'}" stroke="#0b0e14" stroke-width="1.5"/>
-            <text x="${p.coords.x + 10}" y="${p.coords.y + 4}" fill="#fde68a" font-size="10.5" font-weight="bold">${esc(((window.UVP_ATLAS.getMarker(p.code) || {}).icon || '') + ' ' + p.name).trim()}</text>
+            <text x="${p.coords.x + 10}" y="${p.coords.y + 4}" fill="#fde68a" font-size="12" font-weight="bold">${esc(((window.UVP_ATLAS.getMarker(p.code) || {}).icon || '') + ' ' + p.name).trim()}</text>
           </g>`;
         }).join('')}
       </svg>
@@ -3745,7 +3787,7 @@ function _uvpRenderTabById(tab) {
   }
 }
 function renderAll(forceAll = false) {
-  return preserveFocusRefresh(null, () => {
+  return preserveFocusRefresh(() => {
   const allTabs = ['jogar','missoes','mundo','tripulacao','poderes','codex','banco','local','mecanicas','dossie','mesa'];
   if (forceAll || (typeof window !== 'undefined' && window.UVP_RENDER_FORCE === true)) {
     allTabs.forEach(t => {

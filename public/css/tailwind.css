@@ -744,11 +744,11 @@ video {
 .h-4 {
   height: 1rem;
 }
-.h-40 {
-  height: 10rem;
-}
 .h-44 {
   height: 11rem;
+}
+.h-48 {
+  height: 12rem;
 }
 .h-8 {
   height: 2rem;
@@ -1702,29 +1702,29 @@ video {
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
 }
 .\!text-\[10px\] {
-  font-size: 10px !important;
+  font-size: 0.75rem !important;
 }
 .\!text-\[9px\] {
-  font-size: 9px !important;
+  font-size: 0.75rem !important;
 }
 .text-2xl {
   font-size: 1.5rem;
   line-height: 2rem;
 }
 .text-\[10px\] {
-  font-size: 10px;
+  font-size: 0.75rem;
 }
 .text-\[11px\] {
-  font-size: 11px;
+  font-size: 0.75rem;
 }
 .text-\[12px\] {
-  font-size: 12px;
+  font-size: 0.75rem;
 }
 .text-\[8px\] {
-  font-size: 8px;
+  font-size: 0.75rem;
 }
 .text-\[9px\] {
-  font-size: 9px;
+  font-size: 0.75rem;
 }
 .text-base {
   font-size: 1rem;
@@ -1919,7 +1919,7 @@ video {
 }
 .text-slate-500 {
   --tw-text-opacity: 1;
-  color: rgb(123 139 160 / var(--tw-text-opacity, 1));
+  color: rgb(132 148 169 / var(--tw-text-opacity, 1));
 }
 .text-slate-950 {
   --tw-text-opacity: 1;
@@ -1950,13 +1950,10 @@ video {
 }
 .placeholder-slate-500::placeholder {
   --tw-placeholder-opacity: 1;
-  color: rgb(123 139 160 / var(--tw-placeholder-opacity, 1));
+  color: rgb(132 148 169 / var(--tw-placeholder-opacity, 1));
 }
 .accent-amber-400 {
   accent-color: #D4A24C;
-}
-.opacity-40 {
-  opacity: 0.4;
 }
 .opacity-55 {
   opacity: 0.55;
@@ -2125,10 +2122,6 @@ video {
     height: 7rem;
   }
 
-  .sm\:h-48 {
-    height: 12rem;
-  }
-
   .sm\:h-52 {
     height: 13rem;
   }
@@ -2192,8 +2185,25 @@ video {
 }
 @media (min-width: 768px) {
 
+  .md\:absolute {
+    position: absolute;
+  }
+
+  .md\:inset-x-0 {
+    left: 0px;
+    right: 0px;
+  }
+
+  .md\:bottom-0 {
+    bottom: 0px;
+  }
+
   .md\:col-span-2 {
     grid-column: span 2 / span 2;
+  }
+
+  .md\:block {
+    display: block;
   }
 
   .md\:grid-cols-2 {
@@ -2218,6 +2228,18 @@ video {
     grid-column: span 2 / span 2;
   }
 
+  .lg\:col-start-3 {
+    grid-column-start: 3;
+  }
+
+  .lg\:row-span-3 {
+    grid-row: span 3 / span 3;
+  }
+
+  .lg\:row-start-1 {
+    grid-row-start: 1;
+  }
+
   .lg\:grid-cols-2 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -2236,6 +2258,14 @@ video {
 
   .lg\:grid-cols-6 {
     grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+
+  .lg\:grid-rows-\[auto_auto_1fr\] {
+    grid-template-rows: auto auto 1fr;
+  }
+
+  .lg\:self-start {
+    align-self: flex-start;
   }
 }
 @media (min-width: 1280px) {

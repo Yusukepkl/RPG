@@ -273,11 +273,11 @@ await test('D1-08', 'Duplicar e exportar slot usam o formato único (envelope re
   assert.equal(s3.savedAt, JSON.parse(env.storage.get('uvp_slot_1')).savedAt, 'data do save original preservada');
   assert.ok(env.idbBacking.has('uma-vida-de-pirata-db|saves:uvp_slot_3'));
   assert.equal(env.run('UVP_STORE.getSlotMeta(3).name'), 'Campanha A (Cópia)');
-  const bundle = env.run('UVP_STORE.exportSlotBundle(3)');
+  const bundle = await env.run('UVP_STORE.exportSlotBundle(3)');
   assert.equal(bundle.slot, 3);
   assert.equal(bundle.checksum, s3.checksum);
   assert.equal(bundle.payload.worldDay, 17);
-  assert.equal(env.run('UVP_STORE.exportAllSlotsBundle().slots.length'), 2);
+  assert.equal((await env.run('UVP_STORE.exportAllSlotsBundle()')).slots.length, 2);
   const bad = await env.run('UVP_STORE.duplicateSlot(2, 1)');
   assert.equal(bad.ok, false);
 });

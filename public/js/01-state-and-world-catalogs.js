@@ -324,6 +324,7 @@ function createEmptyState() {
     morgansNews: [],
     rumors: [],
     delayedConsequences: [],
+    narratorLines: {}, // frases que o narrador disse há pouco: marca -> número da cena (freshLine, 07)
     regionReputations: [
       { region: 'East Blue', score: 0, stance: 'Desconhecido', heat: 0 },
       { region: 'West Blue', score: 0, stance: 'Desconhecido', heat: 0 },
@@ -1125,9 +1126,12 @@ function loadState() {
     if (prevSchema < CURRENT_SCHEMA_VERSION) _UVP_PERSISTENCE_BOOT.migratedFrom = prevSchema;
     const migrated = migrateStateSchema(parsed);
     _UVP_PERSISTENCE_BOOT.source = 'localStorage';
-    _UVP_PERSISTENCE_BOOT.needsIdbRecovery = false;
-    _UVP_PERSISTENCE_BOOT.idbRecoveryPending = false;
-    _UVP_PERSISTENCE_BOOT.completed = true;
+    // Um save vazio no localStorage não prova que não há campanha: ela pode estar só no IndexedDB
+    // (armazenamento cheio). Nesse caso a recuperação do boot confere antes de dar por perdido.
+    const emptySave = !_uvpHasMeaningfulProgress(migrated);
+    _UVP_PERSISTENCE_BOOT.needsIdbRecovery = emptySave;
+    _UVP_PERSISTENCE_BOOT.idbRecoveryPending = emptySave;
+    _UVP_PERSISTENCE_BOOT.completed = !emptySave;
     return migrated;
   } catch (e) {
     try {
@@ -1177,13 +1181,49 @@ function saveStateOnLeave() {
   return saveState();
 }
 
+/** Onde o último save ficou: 'ok' (localStorage), 'indexedDB' (só lá, sem espaço no outro) ou 'failed'. */
+let _uvpSaveHealth = 'ok';
+
+/** Guarda onde o save ficou, atualiza o selo e avisa o jogador uma vez quando nada foi salvo. */
+function _uvpSetSaveHealth(health) {
+  const before = _uvpSaveHealth;
+  _uvpSaveHealth = health;
+  _UVP_PERSISTENCE_BOOT.saveHealth = health;
+  if (typeof document === 'undefined' || !document.getElementById) return;
+  updateLastSavedBadge();
+  if (health === 'failed' && before !== 'failed' && document.getElementById('toast-box')) {
+    showToast('Não deu para salvar neste aparelho: falta espaço. Antes de fechar o jogo, use Exportar JSON na aba Mesa Mestre.', 'err');
+  }
+}
+
+/**
+ * O localStorage não aceitou o save e o IndexedDB já respondeu. Se o save está lá, a cópia velha do
+ * localStorage sai: senão o jogo reabriria nela e a campanha voltaria no tempo.
+ */
+function _uvpSettleSpilledSave(idbOk) {
+  if (_uvpSaveHealth === 'ok') return; // um save mais novo já coube no localStorage
+  if (!idbOk) { _uvpSetSaveHealth('failed'); return; }
+  try {
+    // Só apaga a cópia que esta aba conhece; se outra aba gravou, o save dela fica.
+    if (typeof localStorage !== 'undefined' && localStorage.getItem(STORAGE_KEY) === _uvpLastStoredSave) {
+      localStorage.removeItem(STORAGE_KEY);
+      _uvpLastStoredSave = null;
+    }
+  } catch (e) { /* sem localStorage: não há cópia velha */ }
+  _uvpSetSaveHealth('indexedDB');
+}
+
+/**
+ * Salva o estado no localStorage e no IndexedDB. Devolve true se o save ficou ou vai ficar em algum
+ * dos dois; false se não há onde guardar.
+ */
 function saveState(opts) {
   const options = opts || {};
   let localOk = false;
   try {
     if (state && state.meta) state.meta.lastSavedAt = new Date().toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
     if (state) state.schemaVersion = CURRENT_SCHEMA_VERSION;
-    let serialized = JSON.stringify(state);
+    const serialized = JSON.stringify(state);
     try {
       if (typeof localStorage !== 'undefined') {
         localStorage.setItem(STORAGE_KEY, serialized);
@@ -1191,36 +1231,29 @@ function saveState(opts) {
         localOk = true;
       }
     } catch (lsErr) {
-      // Tentativa de compactação de arquivo frio em caso de cota excedida
-      if (state && Array.isArray(state.sceneArchive) && state.sceneArchive.length > 50 && typeof archiveColdScenes === 'function') {
-        try {
-          archiveColdScenes(50);
-          serialized = JSON.stringify(state);
-          localStorage.setItem(STORAGE_KEY, serialized);
-          _uvpLastStoredSave = serialized;
-          localOk = true;
-        } catch (retryErr) {
-          _UVP_PERSISTENCE_BOOT.lastError = String((retryErr && retryErr.message) || retryErr);
-          if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('storage:saveState:quota-retry', retryErr);
-        }
-      } else {
-        _UVP_PERSISTENCE_BOOT.lastError = String((lsErr && lsErr.message) || lsErr);
-        if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('storage:saveState:localStorage', lsErr);
-      }
+      _UVP_PERSISTENCE_BOOT.lastError = String((lsErr && lsErr.message) || lsErr);
+      // Sem espaço, isto se repete a cada save: o diagnóstico guarda só a primeira vez.
+      if (_uvpSaveHealth === 'ok' && typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('storage:saveState:localStorage', lsErr);
     }
     const hasProgress = _uvpHasMeaningfulProgress(state);
     if (hasProgress && _UVP_PERSISTENCE_BOOT.idbRecoveryPending) {
       _UVP_PERSISTENCE_BOOT.idbRecoveryPending = false;
     }
     const skipIdb = _UVP_PERSISTENCE_BOOT.idbRecoveryPending && !hasProgress && !options.forceIdb;
-    if (!skipIdb && typeof proDbSave === 'function') {
-      _uvpTrackIdb(proDbSave(STORAGE_KEY, state));
-      if (hasProgress) {
-        _uvpTrackIdb(proDbSave(UVP_SAVE_KEYS.lastGood, state));
-      }
+    const idbJob = skipIdb ? null
+      : _uvpTrackIdb(_uvpQueueIdbSave(hasProgress ? [STORAGE_KEY, UVP_SAVE_KEYS.lastGood] : [STORAGE_KEY], serialized));
+    if (localOk) {
+      _uvpSetSaveHealth('ok');
+      return true;
     }
-    if (typeof updateLastSavedBadge === 'function') updateLastSavedBadge();
-    return localOk;
+    const idbAvailable = Boolean(idbJob) && typeof indexedDB !== 'undefined';
+    if (!idbAvailable) {
+      if (hasProgress) _uvpSetSaveHealth('failed');
+      return false;
+    }
+    if (_uvpSaveHealth === 'ok') _uvpSaveHealth = 'indexedDB';
+    idbJob.then(_uvpSettleSpilledSave);
+    return true;
   } catch (e) {
     _UVP_PERSISTENCE_BOOT.lastError = String((e && e.message) || e);
     if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('storage:saveState', e);
@@ -1320,11 +1353,97 @@ function showToast(msg, kind = 'info') {
   box.appendChild(el);
   setTimeout(() => el.remove(), 3800);
 }
+/**
+ * Guarda onde está o foco e devolve uma função que o põe de volta. As telas são redesenhadas inteiras,
+ * então o elemento antigo some; o novo é achado pelo id, por nome e valor (rádio) ou pelos data-*.
+ */
+function rememberFocus(el) {
+  if (!el || el === document.body || typeof el.focus !== 'function') return () => false;
+  const panel = el.closest && el.closest('.tab-panel');
+  const esCss = (v) => String(v).replace(/["\\]/g, '\\$&');
+  const data = Object.keys(el.dataset || {}).filter(k => k !== 'armed');
+  let selector = '';
+  if (el.id) selector = '#' + CSS.escape(el.id);
+  else if (el.name) selector = `${el.tagName}[name="${esCss(el.name)}"]` + (el.type === 'radio' ? `[value="${esCss(el.value)}"]` : '');
+  else if (data.length) selector = el.tagName + data.map(k => `[data-${k.replace(/[A-Z]/g, c => '-' + c.toLowerCase())}="${esCss(el.dataset[k])}"]`).join('');
+  const isText = typeof el.selectionStart === 'number';
+  const range = isText ? [el.selectionStart, el.selectionEnd] : null;
+  return () => {
+    const root = panel && panel.id ? document.getElementById(panel.id) : document;
+    const target = el.isConnected ? el : (selector && root ? root.querySelector(selector) : null);
+    if (!target || document.activeElement === target) return Boolean(target);
+    target.focus({ preventScroll: true });
+    if (range && typeof target.setSelectionRange === 'function') {
+      try { target.setSelectionRange(range[0], range[1]); } catch (e) { /* campo de número não tem cursor marcável */ }
+    }
+    return document.activeElement === target;
+  };
+}
+
+// --- Janelas: papel de diálogo, foco preso dentro, Esc fecha e o foco volta para onde estava ---
+const _uvpDialogs = [];
+const _uvpDialogBound = new WeakSet();
+const DIALOG_FOCUSABLE = 'a[href], button:not([disabled]), input:not([disabled]):not([type="hidden"]), select:not([disabled]), textarea:not([disabled]), [tabindex="0"]';
+
+function dialogFocusables(el) {
+  return [...el.querySelectorAll(DIALOG_FOCUSABLE)].filter(x => x.getClientRects().length > 0);
+}
+function hasOpenDialog() { return _uvpDialogs.length > 0; }
+
+/**
+ * Trata `el` (o fundo escuro com a janela dentro) como diálogo.
+ * @param {HTMLElement} el elemento já na tela
+ * @param {{label: string, hide: () => void, focus?: HTMLElement}} opts nome lido em voz alta, como sumir com ela e onde o foco começa
+ */
+function openDialog(el, opts) {
+  el.setAttribute('role', 'dialog');
+  el.setAttribute('aria-modal', 'true');
+  el.setAttribute('aria-label', opts.label);
+  el.tabIndex = -1;
+  let entry = _uvpDialogs.find(d => d.el === el);
+  if (!entry) {
+    entry = { el, restore: rememberFocus(document.activeElement) };
+    _uvpDialogs.push(entry);
+  }
+  entry.hide = opts.hide;
+  if (!_uvpDialogBound.has(el)) {
+    _uvpDialogBound.add(el);
+    el.addEventListener('click', (e) => { if (e.target === el) closeDialog(el); });
+  }
+  (opts.focus || dialogFocusables(el)[0] || el).focus({ preventScroll: true });
+}
+
+function closeDialog(el) {
+  const i = _uvpDialogs.findIndex(d => d.el === el);
+  if (i < 0) return false;
+  const [entry] = _uvpDialogs.splice(i, 1);
+  entry.hide();
+  entry.restore();
+  return true;
+}
+
+/** Esc fecha a janela de cima; Tab dá a volta dentro dela. Ligado uma vez no boot (10). */
+function handleDialogKeys(ev) {
+  const top = _uvpDialogs[_uvpDialogs.length - 1];
+  if (!top) return;
+  if (ev.key === 'Escape') { ev.preventDefault(); closeDialog(top.el); return; }
+  if (ev.key !== 'Tab') return;
+  const list = dialogFocusables(top.el);
+  if (!list.length) { ev.preventDefault(); top.el.focus(); return; }
+  const at = list.indexOf(document.activeElement);
+  if (ev.shiftKey ? at <= 0 : at === list.length - 1 || at < 0) {
+    ev.preventDefault();
+    list[ev.shiftKey ? list.length - 1 : 0].focus();
+  }
+}
+
 function openModal(title, html) {
+  const overlay = document.getElementById('modal-overlay');
   document.getElementById('modal-title').textContent = title;
   document.getElementById('modal-body').innerHTML = html;
-  document.getElementById('modal-overlay').classList.remove('hidden');
+  overlay.classList.remove('hidden');
   if (window.lucide) lucide.createIcons();
+  openDialog(overlay, { label: title, hide: () => overlay.classList.add('hidden'), focus: document.getElementById('modal-close') });
 }
 
 let state = loadState();
@@ -2238,16 +2357,16 @@ function _proDbOpen() {
   } catch (e) { return Promise.resolve(null); }
 }
 
-function _wrapIdbEnvelope(obj) {
-  const payload = JSON.parse(JSON.stringify(obj));
-  const payloadStr = JSON.stringify(payload);
+/** Monta o envelope do IndexedDB a partir do JSON já pronto do estado (uma leitura só, sem nova cópia). */
+function _wrapIdbEnvelope(serialized) {
+  const payload = JSON.parse(serialized);
   return {
     __uvpEnvelope: true,
     schemaVersion: CURRENT_SCHEMA_VERSION,
     savedAt: new Date().toISOString(),
     sceneNumber: payload && payload.meta ? Number(payload.meta.sceneNumber || 0) : 0,
     worldDay: payload ? Number(payload.worldDay || 1) : 1,
-    checksum: _uvpComputeFnv1a(payloadStr),
+    checksum: _uvpComputeFnv1a(serialized),
     payload
   };
 }
@@ -2267,25 +2386,60 @@ function _unwrapIdbRecord(rec) {
   return { ok: false, reason: 'invalid-shape', data: null };
 }
 
+/** Fecha o banco; se não der, só registra. */
+function _proDbClose(db) {
+  try { db.close(); } catch (ce) { if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('idb:close', ce); }
+}
+
+/** Grava vários registros numa transação só: ou entram todos, ou nenhum. Resolve true ou false. */
+function _proDbPutAll(records) {
+  return _proDbOpen().then((db) => {
+    if (!db) return false;
+    return new Promise((resolve) => {
+      const finish = (ok) => { _proDbClose(db); resolve(ok); };
+      try {
+        const tx = db.transaction(PRO_IDB_STORE, 'readwrite');
+        const store = tx.objectStore(PRO_IDB_STORE);
+        records.forEach(([key, value]) => store.put(value, key));
+        tx.oncomplete = () => finish(true);
+        tx.onerror = () => finish(false);
+        tx.onabort = () => finish(false); // sem espaço, o navegador aborta em vez de dar erro
+      } catch (e) { finish(false); }
+    });
+  }).catch(() => false);
+}
+
 function proDbSave(key, obj) {
   try {
     if (typeof indexedDB === 'undefined') return Promise.resolve(false);
-    const envelope = _wrapIdbEnvelope(obj);
-    return _proDbOpen().then((db) => {
-      if (!db) return false;
-      return new Promise((resolve) => {
-        try {
-          const tx = db.transaction(PRO_IDB_STORE, 'readwrite');
-          tx.objectStore(PRO_IDB_STORE).put(envelope, key);
-          tx.oncomplete = () => { try { db.close(); } catch (ce) { if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('idb:close', ce); } resolve(true); };
-          tx.onerror = () => { try { db.close(); } catch (ce) { if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('idb:close', ce); } resolve(false); };
-        } catch (e) {
-          try { db.close(); } catch (ce) { if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('idb:close', ce); }
-          resolve(false);
-        }
-      });
-    });
+    return _proDbPutAll([[key, _wrapIdbEnvelope(JSON.stringify(obj))]]);
   } catch (e) { return Promise.resolve(false); }
+}
+
+/** Saves da campanha à espera de ir para o IndexedDB: chave -> JSON do estado. */
+let _uvpIdbQueue = null;
+
+/**
+ * Põe o save na fila do IndexedDB. Os saves pedidos na mesma tarefa viram uma gravação só, com o
+ * mais novo de cada chave (uma escolha do jogador salva mais de uma vez).
+ */
+function _uvpQueueIdbSave(keys, serialized) {
+  if (typeof indexedDB === 'undefined') return Promise.resolve(false);
+  if (!_uvpIdbQueue) {
+    const queue = { byKey: new Map(), promise: null };
+    queue.promise = Promise.resolve().then(() => {
+      _uvpIdbQueue = null;
+      const envelopes = new Map();
+      const records = [...queue.byKey].map(([key, json]) => {
+        if (!envelopes.has(json)) envelopes.set(json, _wrapIdbEnvelope(json));
+        return [key, envelopes.get(json)];
+      });
+      return records.length ? _proDbPutAll(records) : true;
+    }).catch(() => false);
+    _uvpIdbQueue = queue;
+  }
+  keys.forEach((key) => _uvpIdbQueue.byKey.set(key, serialized));
+  return _uvpIdbQueue.promise;
 }
 
 function proDbLoad(key) {
@@ -2320,6 +2474,7 @@ function proDbLoad(key) {
 }
 
 function proDbDelete(key) {
+  if (_uvpIdbQueue) _uvpIdbQueue.byKey.delete(key);
   try {
     if (typeof indexedDB === 'undefined') return Promise.resolve(false);
     return _proDbOpen().then((db) => {
@@ -2572,12 +2727,14 @@ function _uvpBuildSlotEnvelope(slot, stateObj, savedAt) {
 }
 /**
  * Lê um texto de slot. status: 'empty', 'ok' (envelope íntegro), 'legacy' (estado cru antigo, sem
- * envelope; só a migração o aceita) ou 'corrupt' (JSON inválido, checksum errado ou forma estranha).
+ * envelope; só a migração o aceita), 'idb' (cartão do slot: o save está só no IndexedDB) ou 'corrupt'
+ * (JSON inválido, checksum errado ou forma estranha).
  */
 function _uvpParseSlotRaw(raw) {
   if (raw == null || raw === '') return { status: 'empty' };
   try {
     const parsed = JSON.parse(raw);
+    if (parsed && parsed.__uvpSlotEnvelope === true && parsed.payloadIn === 'indexedDB') return { status: 'idb', envelope: parsed };
     if (parsed && parsed.__uvpSlotEnvelope === true && parsed.payload && typeof parsed.payload === 'object') {
       const expected = _uvpComputeFnv1a(JSON.stringify(parsed.payload));
       if (parsed.checksum && parsed.checksum !== expected) return { status: 'corrupt', reason: 'checksum-mismatch' };
@@ -2607,12 +2764,21 @@ function _uvpLsSet(key, value) {
 function _uvpLsRemove(key) {
   try { if (typeof localStorage !== 'undefined') localStorage.removeItem(key); } catch (e) { /* sem localStorage: nada a remover */ }
 }
-/** Grava um envelope de slot no localStorage e no IndexedDB (mesma chave nos dois). */
+/**
+ * Grava um envelope de slot no localStorage e no IndexedDB (mesma chave nos dois). Se não couber no
+ * localStorage, o save fica no IndexedDB e aqui fica só um cartão com dia, cena e tamanho.
+ * `idbPromise` resolve true quando o slot está guardado e aparece na lista.
+ */
 function _uvpWriteSlotEnvelope(envelope) {
   const key = UVP_SAVE_KEYS.slot(envelope.slot);
   const serialized = JSON.stringify(envelope);
   const localStorageOk = _uvpLsSet(key, serialized);
-  const idbPromise = _uvpTrackIdb(proDbSave(key, envelope.payload));
+  const idbPromise = _uvpTrackIdb(proDbSave(key, envelope.payload).then((idbOk) => {
+    if (localStorageOk || !idbOk) return idbOk;
+    const card = Object.assign({}, envelope, { payload: null, payloadIn: 'indexedDB', kb: Number((serialized.length / 1024).toFixed(1)) });
+    _uvpLsRemove(key);
+    return _uvpLsSet(key, JSON.stringify(card));
+  }));
   return { serialized, localStorageOk, idbPromise };
 }
 /** Apaga um banco IndexedDB antigo; resolve true se apagou ou se não havia o que apagar. */
@@ -2643,7 +2809,7 @@ function migrateLegacySaves() {
     const current = _uvpParseSlotRaw(_uvpLsGet(key));
     let action = 'none';
     let source = null;
-    if (current.status === 'ok') {
+    if (current.status === 'ok' || current.status === 'idb') {
       action = legacyKeys.length ? 'cleaned' : 'none';
     } else if (current.status === 'legacy') {
       _uvpWriteSlotEnvelope(_uvpBuildSlotEnvelope(slot, current.payload));
@@ -2700,7 +2866,12 @@ const UVP_PERSISTENCE = {
             keyUsed = UVP_SAVE_KEYS.lastGood;
             candidate = await proDbLoad(keyUsed);
           }
-          if (candidate && _uvpHasMeaningfulProgress(candidate)) {
+          if (_uvpHasMeaningfulProgress(state)) {
+            // O jogador começou a jogar enquanto o banco respondia: o que ele fez agora vale mais.
+            _UVP_PERSISTENCE_BOOT.idbRecoveryPending = false;
+            _UVP_PERSISTENCE_BOOT.completed = true;
+            result = { recovered: false, reason: 'memory_already_progressed', source: _UVP_PERSISTENCE_BOOT.source };
+          } else if (candidate && _uvpHasMeaningfulProgress(candidate)) {
             const res = applyStateTransactional(candidate, {
               causeType: 'SAVE_AUTO_RECOVERED_IDB',
               eventType: 'SAVE_RESTORED',
@@ -2771,8 +2942,9 @@ const UVP_PERSISTENCE = {
     const parsed = _uvpParseSlotRaw(_uvpLsGet(UVP_SAVE_KEYS.slot(s)));
     if (parsed.status === 'ok') return { payload: parsed.payload, savedAt: parsed.envelope.savedAt || null, source: 'localStorage', lsCorrupted: false };
     const idbPayload = await proDbLoad(UVP_SAVE_KEYS.slot(s));
-    const lsCorrupted = parsed.status !== 'empty';
-    if (idbPayload && idbPayload.meta) return { payload: idbPayload, savedAt: null, source: lsCorrupted ? 'indexedDB-fallback' : 'indexedDB', lsCorrupted };
+    const lsCorrupted = parsed.status !== 'empty' && parsed.status !== 'idb';
+    const cardDate = parsed.status === 'idb' ? parsed.envelope.savedAt || null : null;
+    if (idbPayload && idbPayload.meta) return { payload: idbPayload, savedAt: cardDate, source: lsCorrupted ? 'indexedDB-fallback' : 'indexedDB', lsCorrupted };
     return { payload: null, source: null, lsCorrupted };
   },
   async loadSlot(slot) {
@@ -2814,6 +2986,10 @@ const UVP_PERSISTENCE = {
         const info = { day: env.day || parsed.payload.worldDay || 1, scene: env.scene || (parsed.payload.meta ? parsed.payload.meta.sceneNumber : 0), kb: Number((raw.length / 1024).toFixed(1)), verified: true, savedAt: env.savedAt || null };
         return { slot, occupied: true, corrupted: false, info };
       }
+      if (parsed.status === 'idb') {
+        const card = parsed.envelope;
+        return { slot, occupied: true, corrupted: false, info: { day: card.day || 1, scene: card.scene || 0, kb: card.kb || 0, verified: true, savedAt: card.savedAt || null } };
+      }
       return { slot, occupied: false, corrupted: parsed.status !== 'empty', info: null };
     });
   },
@@ -2821,8 +2997,8 @@ const UVP_PERSISTENCE = {
     try {
       if (typeof window !== 'undefined' && window.UVP_STORE) {
         const snap = window.UVP_STORE.createPreResetSnapshot(state, Date.now());
-        if (typeof localStorage !== 'undefined') localStorage.setItem(UVP_SAVE_KEYS.preResetSnapshot, JSON.stringify(snap));
         proDbSave(UVP_SAVE_KEYS.preReset, state);
+        if (typeof localStorage !== 'undefined') localStorage.setItem(UVP_SAVE_KEYS.preResetSnapshot, JSON.stringify(snap));
       }
     } catch (e) {
       if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('storage:pre-reset', e);
@@ -2955,6 +3131,9 @@ function buildVisualTimelineEvents() {
 function updateLastSavedBadge() {
   const el = document.getElementById('pro-autosave-badge');
   if (!el) return;
+  // O selo só aparece quando nada foi salvo; o aviso (toast) some, o selo fica até o save voltar.
+  el.classList.toggle('hidden', _uvpSaveHealth !== 'failed');
+  if (_uvpSaveHealth === 'failed') { el.textContent = 'Não salvo: sem espaço'; return; }
   el.textContent = state.meta && state.meta.lastSavedAt ? `Salvo ${state.meta.lastSavedAt}` : 'Auto-save pronto';
 }
 
@@ -2979,21 +3158,21 @@ function openQuickFinderModal() {
   let modal = document.getElementById('pro-quickfinder-modal');
   if (!modal) {
     modal = document.createElement('div');
+    const close = () => closeDialog(modal);
     modal.id = 'pro-quickfinder-modal';
     modal.className = 'fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-start justify-center pt-16 p-4';
     modal.innerHTML = `
       <div class="w-full max-w-lg rounded-2xl bg-slate-950 border border-amber-400/50 shadow-2xl p-4 space-y-3">
         <div class="flex items-center justify-between gap-2">
           <strong class="text-xs uppercase tracking-wider text-amber-200">Busca Rápida Global (Cmd+K / Ctrl+K)</strong>
-          <button id="qf-close" class="px-2 py-0.5 rounded bg-slate-800 text-slate-300 text-xs">Esc</button>
+          <button id="qf-close" type="button" class="px-2 py-0.5 rounded bg-slate-800 text-slate-300 text-xs">Fechar (Esc)</button>
         </div>
-        <input id="qf-input" type="text" placeholder="Ilha, personagem, fruta, regra ou cena..." class="w-full px-3 py-2 rounded-lg bg-slate-900 border border-slate-700 text-sm text-slate-100">
-        <div id="qf-results" class="space-y-1 max-h-72 overflow-y-auto scroll-thin text-xs text-slate-400">Digite pelo menos 2 caracteres...</div>
+        <input id="qf-input" type="text" aria-label="O que você procura" placeholder="Ilha, personagem, fruta, regra ou cena..." class="w-full px-3 py-2 rounded-lg bg-slate-900 border border-slate-700 text-sm text-slate-100">
+        <div id="qf-results" aria-live="polite" class="space-y-1 max-h-72 overflow-y-auto scroll-thin text-xs text-slate-400">Digite pelo menos 2 caracteres...</div>
       </div>
     `;
     document.body.appendChild(modal);
-    modal.querySelector('#qf-close').onclick = () => modal.remove();
-    modal.addEventListener('click', (e) => { if (e.target === modal) modal.remove(); });
+    modal.querySelector('#qf-close').onclick = close;
     const inp = modal.querySelector('#qf-input');
     const doSearch = proDebounce(() => {
       const hits = proQuickSearch(inp.value);
@@ -3003,12 +3182,12 @@ function openQuickFinderModal() {
         ? hits.map(h => `<button data-qftab="${esc(h.tab)}" class="qf-hit w-full text-left p-2 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-800 flex justify-between"><span class="text-slate-100">${esc(h.title)}</span><span class="pill !py-0 !px-1.5 !text-[9px] bg-amber-500/20 text-amber-200">${esc(h.kind)}</span></button>`).join('')
         : '<div>Nenhum resultado encontrado.</div>';
       box.querySelectorAll('.qf-hit').forEach(b => b.addEventListener('click', () => {
+        close();
         if (typeof jumpToTab === 'function') jumpToTab(b.dataset.qftab);
-        modal.remove();
       }));
     }, 150);
     inp.addEventListener('input', doSearch);
-    setTimeout(() => inp.focus(), 20);
+    openDialog(modal, { label: 'Busca rápida', hide: () => modal.remove(), focus: inp });
   }
 }
 

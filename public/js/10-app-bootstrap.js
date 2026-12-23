@@ -14,10 +14,9 @@
     });
 
     // 2. Modal listeners
-    document.getElementById('modal-close').addEventListener('click', () => document.getElementById('modal-overlay').classList.add('hidden'));
-    document.getElementById('modal-overlay').addEventListener('click', e => {
-      if (e.target.id === 'modal-overlay') document.getElementById('modal-overlay').classList.add('hidden');
-    });
+    document.getElementById('modal-close').addEventListener('click', () => closeDialog(document.getElementById('modal-overlay')));
+    document.addEventListener('keydown', handleDialogKeys, true);
+    bindFocusKeeper();
 
     // 3. Import JSON save listener (transacional com snapshot de rollback e re-hidratação completa)
     document.getElementById('import-json-file').addEventListener('change', (e) => {
@@ -92,15 +91,9 @@
     };
     
 
-    // 5. Atalhos globais de teclado: ?, F e Alt+1 a 9 em pro50InitKeyboardNav (02); aqui, Esc fecha o modal
+    // 5. Atalhos globais de teclado: ?, F e Alt+1 a 9 em pro50InitKeyboardNav (02); Esc e Tab nas janelas em handleDialogKeys (01)
     pro50InitKeyboardNav();
     window.UVP_AUDIO.listen();
-    document.addEventListener('keydown', (ev) => {
-      if (ev.key === 'Escape') {
-        const mo = document.getElementById('modal-overlay');
-        if (mo && !mo.classList.contains('hidden')) mo.classList.add('hidden');
-      }
-    });
   }
 
   // Scroll listener for cinematic reading bar

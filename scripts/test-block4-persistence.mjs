@@ -421,31 +421,23 @@ await test('4. Slots transacionais (1-3) com checksum FNV-1a e fallback automát
   assert.equal(vm.runInContext('state.meta.sceneNumber', sb), 2);
 });
 
-await test('5. Resiliência a QuotaExceededError: compacta arquivo frio e espelha no IndexedDB sem exceção não tratada', async () => {
-  const sb = createSandbox();
-  vm.runInContext(`
-    state.meta.crewName = 'Campanha Longa';
-    state.meta.sceneNumber = 65;
-    state.worldDay = 30;
-    state.sceneArchive = Array.from({ length: 65 }, (_, i) => ({ id: 'S-' + i, title: 'Cena ' + i, day: i + 1 }));
-  `, sb);
-
-  let failedOnce = false;
-  sb._setFailSetItem((key) => {
-    if (key === 'uma_vida_de_pirata_mundo_vivo_v2' && !failedOnce) {
-      failedOnce = true;
-      return true;
-    }
-    return false;
-  });
-
-  const savedOk = sb.saveState();
+await test('5. Sem espaço no localStorage: o save fica no IndexedDB, a cópia velha sai e o jogo reabre na cena certa', async () => {
+  const idb = new Map();
+  const sb = createSandbox({ idbBacking: idb });
+  vm.runInContext(`state.started = true; state.meta.crewName = 'Campanha Longa'; state.meta.sceneNumber = 2; saveState();`, sb);
   await sb.window.UVP_PERSISTENCE.flushIdb();
-  assert.equal(savedOk, true, 'saveState deve recuperar gravando após arquivar cenas frias');
-  assert.equal(vm.runInContext('state.sceneArchive.length', sb), 50, 'sceneArchive compactado para 50 recentes');
-  assert.equal(vm.runInContext('state.coldSceneArchive.length', sb), 15, '15 cenas movidas sem perda para coldSceneArchive');
-  const fromIdb = await sb.proDbLoad('uma_vida_de_pirata_mundo_vivo_v2');
-  assert.equal(fromIdb.meta.crewName, 'Campanha Longa');
+  assert.ok(sb._storage.get('uma_vida_de_pirata_mundo_vivo_v2'), 'cena 2 no localStorage');
+
+  sb._setFailSetItem((key) => key === 'uma_vida_de_pirata_mundo_vivo_v2');
+  assert.equal(vm.runInContext('state.meta.sceneNumber = 65; saveState()', sb), true, 'o save vai para o IndexedDB');
+  await sb.window.UVP_PERSISTENCE.flushIdb();
+  assert.equal(sb._storage.get('uma_vida_de_pirata_mundo_vivo_v2') ?? null, null, 'a cópia da cena 2 não fica para trás');
+  assert.equal(sb.window.UVP_PERSISTENCE.getStatus().saveHealth, 'indexedDB');
+
+  const sb2 = createSandbox({ idbBacking: idb });
+  const rec = await sb2.window.UVP_PERSISTENCE.attemptBootAutoRecovery();
+  assert.equal(rec.recovered, true);
+  assert.equal(vm.runInContext('state.meta.sceneNumber', sb2), 65);
 });
 
 await test('6. Reset intencional salva snapshot pré-reset, limpa _last_good e não ressuscita campanha após reload', async () => {

@@ -29,6 +29,23 @@ function packageDir(name) {
   return path.join(ROOT, 'node_modules', ...name.split('/'));
 }
 
+/** Menor letra das telas (Art Bible): 0,75rem, 12 px no tamanho padrão. */
+const MIN_FONT_REM = 0.75;
+
+/**
+ * Tamanhos de letra em px (`text-[11px]`) viram rem, com piso. Em px o texto não cresce com a opção
+ * "letra G" do jogo nem com a letra grande do navegador, e abaixo de 12 px não se lê no celular.
+ */
+const readableFontSizes = {
+  postcssPlugin: 'uvp-letra-legivel',
+  Declaration: {
+    'font-size': (decl) => {
+      const px = /^([\d.]+)px$/.exec(decl.value);
+      if (px) decl.value = Number(Math.max(MIN_FONT_REM, Number(px[1]) / 16).toFixed(4)) + 'rem';
+    }
+  }
+};
+
 /** @returns {Promise<string>} o CSS só com as classes que a página e os módulos usam */
 async function buildTailwindCss() {
   const tailwind = require('tailwindcss-v3');
@@ -36,7 +53,7 @@ async function buildTailwindCss() {
   const result = await postcss([tailwind({
     content: [path.join(ROOT, 'public/game.html'), path.join(ROOT, 'public/js/*.js')],
     theme: GAME_TAILWIND_THEME
-  })]).process('@tailwind base;\n@tailwind components;\n@tailwind utilities;\n', { from: undefined });
+  }), readableFontSizes]).process('@tailwind base;\n@tailwind components;\n@tailwind utilities;\n', { from: undefined });
   return '/* Gerado por scripts/build-game-assets.mjs. Não edite à mão. */\n' + result.css;
 }
 

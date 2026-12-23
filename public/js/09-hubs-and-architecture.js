@@ -305,13 +305,23 @@
     if (!Array.isArray(s.paragraphs)) s.paragraphs = [];
     // A ilha pelo que se vê (guia do narrador): sem "tensão x/100" nem porcentagem de estrago.
     // Clima e ferimentos já estão na abertura da cena; aqui entra só o humor da ilha.
-    const envBits = [];
-    if (brief.tension >= 60) envBits.push(`${brief.islandName} tá a um empurrão da briga; até as crianças andam em grupo.`);
-    else if (brief.tension >= 30) envBits.push(`Tem gente nervosa demais no cais de ${brief.islandName}, e os portões fecham mais cedo.`);
-    if (brief.destructionLevel >= 40) envBits.push('Metade da rua ainda tá sem telhado desde a última briga.');
-    else if (brief.destructionLevel > 0) envBits.push('Ainda tem tábua nova remendando parede velha pela rua do porto.');
     // Na crise e na fuga dos arcos a cena já é toda sobre a ilha; no mar, a ilha ficou para trás.
-    if (envBits.length && !s.arcMoment && !(s.liveContext && s.liveContext.voyageActive)) {
+    const onIsland = !s.arcMoment && !(s.liveContext && s.liveContext.voyageActive);
+    const say = list => window.UVP_NARRATIVE_ENGINE.freshLine(list, s.id);
+    const envBits = !onIsland ? [] : [
+      brief.tension >= 60 ? say([
+        { key: 'tensa-1', text: `${brief.islandName} tá a um empurrão da briga; até as crianças andam em grupo.` },
+        { key: 'tensa-2', text: 'Tem barricada de mesa virada na esquina, e o dono do bar serve por cima dela.' },
+        { key: 'tensa-3', text: 'Ninguém deixa ninguém passar pelas costas hoje.' }
+      ]) : brief.tension >= 30 ? say([
+        { key: 'nervosa-1', text: `Tem gente nervosa demais no cais de ${brief.islandName}, e os portões fecham mais cedo.` },
+        { key: 'nervosa-2', text: 'Uma discussão por causa de troco junta gente demais em volta.' },
+        { key: 'nervosa-3', text: 'As lanternas da guarda passam duas vezes onde passavam uma.' }
+      ]) : '',
+      brief.destructionLevel >= 40 ? say(['Metade da rua ainda tá sem telhado desde a última briga.', 'Uma família janta no meio da rua, onde antes era a sala.', 'O entulho virou atalho, e já tem quem cobre passagem.'])
+        : brief.destructionLevel > 0 ? say(['Ainda tem tábua nova remendando parede velha pela rua do porto.', 'Um pedreiro assobia em cima do que sobrou de um muro.', 'Tem cal fresca numa parede só, e todo mundo sabe por quê.']) : ''
+    ].filter(Boolean);
+    if (envBits.length) {
       s.paragraphs.push({
         speaker: 'Narrador',
         emotion: 'A ilha',
@@ -342,35 +352,47 @@
     const alreadyNamed = s.paragraphs.map(p => String(p && p.text || '')).join(' ');
     const others = brief.localNpcs.filter(nm => nm && !alreadyNamed.includes(nm)).slice(0, 2);
     if (others.length && !s.arcMoment && !(s.liveContext && s.liveContext.voyageActive)) {
-      s.paragraphs.push({
-        speaker: 'Narrador',
-        emotion: 'Na ilha',
-        text: `${others.join(' e ')} também ${others.length > 1 ? 'andam' : 'anda'} pela ilha; alguém viu passar pela rua do mercado hoje cedo.`
-      });
+      const who = others.join(' e ');
+      const many = others.length > 1;
+      const seen = window.UVP_NARRATIVE_ENGINE.freshLine([
+        { key: 'na-ilha-1', text: `${who} também ${many ? 'andam' : 'anda'} pela ilha; alguém viu passar pela rua do mercado hoje cedo.` },
+        { key: 'na-ilha-2', text: `Na taverna, a cadeira de ${who} ainda tá quente.` },
+        { key: 'na-ilha-3', text: `${who} ${many ? 'compraram' : 'comprou'} corda e fósforo hoje, e não ${many ? 'disseram' : 'disse'} para quê.` }
+      ], s.id);
+      if (seen) s.paragraphs.push({ speaker: 'Narrador', emotion: 'Na ilha', text: seen });
     }
     // Overdue promises echo
     if (brief.overduePromises.length && !s.arcMoment) {
-      s.paragraphs.push({
-        speaker: 'Narrador',
-        emotion: 'Dívida de Palavra',
-        text: `Uma promessa em aberto pesa no ambiente: ${brief.overduePromises[0]}.`
-      });
+      const owed = window.UVP_NARRATIVE_ENGINE.freshLine(brief.overduePromises.map(p => ({ key: 'promessa|' + p, text: `Uma promessa em aberto pesa no ambiente: ${p}.` })), s.id);
+      if (owed) s.paragraphs.push({ speaker: 'Narrador', emotion: 'Dívida de Palavra', text: owed });
     }
     // Ensure 4 tactical situational choices anchored to tracked quest / island war state
     // Na crise e na fuga valem só as saídas que o diretor dos arcos deu.
-    if (s.options.length < 4 && !s.arcMoment) {
+    if (s.options.length < 4 && !s.arcMoment && !(s.liveContext && s.liveContext.voyageActive)) {
       const jq = safeArray(state.quests).find(q => q.id === state.trackedQuestId) || safeArray(state.quests).find(q => q.isMain);
-      const qLabel = jq ? jq.title : 'reconhecer o terreno local';
+      const atWar = brief.warStatus === 'conflito ativo';
+      const isl = brief.islandName;
+      const cap = state.meta.captainName;
+      const ways = atWar ? [
+        { label: `Avançar pelas sombras para contornar o conflito em ${isl}`, outcome: `${cap} dá a volta pelos fundos de ${isl}, de muro em muro, enquanto a briga come a rua da frente.` },
+        { label: 'Passar pelo porão das casas enquanto a rua briga', outcome: `${cap} atravessa três porões e uma cozinha, e ninguém na rua percebe.` }
+      ] : jq ? [
+        { label: `Inspecionar pistas discretas ligadas a "${jq.title}"`, outcome: `${cap} pergunta pouco, olha muito, e volta com um detalhe que não batia.` },
+        { label: `Rever com calma o que já se sabe sobre "${jq.title}"`, outcome: `${cap} espalha papel, moeda e migalha na mesa e refaz o caminho até a parte que não encaixa.` }
+      ] : [
+        { label: `Seguir de longe quem parece conhecer cada beco de ${isl}`, outcome: `${cap} segue o passo de um carregador por meia ${isl} e aprende dois atalhos e uma porta que não abre.` },
+        { label: `Subir no telhado mais alto e olhar ${isl} de cima`, outcome: `Do telhado, ${cap} vê o que a rua esconde: quem anda em dupla, quem anda depressa e qual janela nunca abre.` },
+        { label: 'Puxar conversa com quem tá sozinho no balcão', outcome: `${cap} paga uma rodada e ouve a história errada primeiro. A certa vem na segunda caneca.` }
+      ];
+      const label = window.UVP_NARRATIVE_ENGINE.freshLine(ways.map(w => w.label), s.id, { always: true });
       s.options.push({
         id: 'opt-mega-tatico',
-        label: brief.warStatus === 'conflito ativo'
-          ? `Avançar pelas sombras para contornar o conflito em ${brief.islandName}`
-          : `Inspecionar pistas discretas ligadas a "${qLabel}"`,
-        rumo: 'Ação tática situacional (Mundo Vivo)',
-        prioridade: brief.warStatus === 'conflito ativo' ? 'Alta — evita desgaste desnecessário' : 'Média — prepara o próximo passo',
-        risco: brief.tension >= 60 ? 'Alto — patrulhas e rivais em alerta' : 'Baixo — observação sem exposição',
-        preco: 'Tempo da cena e atenção redobrada',
-        outcome: `A decisão tática prioriza leitura real do ambiente em ${brief.islandName} antes de partir para o choque aberto.`,
+        label,
+        rumo: 'Olhos na ilha',
+        prioridade: atWar ? 'Alta: evita desgaste desnecessário' : 'Média: prepara o próximo passo',
+        risco: brief.tension >= 60 ? 'Alto: patrulhas e rivais em alerta' : 'Baixo: observação sem exposição',
+        preco: 'Tempo e atenção redobrada',
+        outcome: ways.find(w => w.label === label).outcome,
         suppliesDelta: -1
       });
     }
@@ -966,17 +988,24 @@
     if (!s || s._v3Enriched) return s;
     const b = buildNarratorBriefV3();
     if (!Array.isArray(s.paragraphs)) s.paragraphs = [];
-    const notes = [];
     // Prosa do mundo andando (guia do narrador): sem nível, sem "x/5", sem rótulo de sistema.
-    if (b.nearbySupernovas.length) notes.push(`${/^Grand Line/.test(b.sea) ? 'Pela' : 'Pelo'} ${b.sea}, corre o nome de ${b.nearbySupernovas.slice(0, 2).join(' e ')}: outro bando que também tá subindo.`);
-    if (b.marineHeatLevel >= 4) notes.push('Patrulha dobrada no porto, e os soldados olham rosto por rosto.');
-    else if (b.marineHeatLevel >= 3) notes.push('Os cartazes da Marinha no cais são novos, e a tinta ainda borra.');
-    if (b.activeOaths.length) notes.push(`A palavra dada ainda pesa: ${b.activeOaths[0]}.`);
-    if (b.overdueDeadlines.length) notes.push(`Tem prazo vencendo: ${b.overdueDeadlines[0]}.`);
-    if (b.openMysteries.length) notes.push(`E ninguém esqueceu ${b.openMysteries[0]}.`);
-    if (notes.length && !s.arcMoment) {
-      // Uma notícia por cena, em rodízio: a mesma lista toda cena vira ladainha.
-      s.paragraphs.push({ speaker: 'Narrador', emotion: 'Notícia do mar', text: notes[(Number(s.id) || 0) % notes.length] });
+    const inSea = `${/^Grand Line/.test(b.sea) ? 'Pela' : 'Pelo'} ${b.sea}`;
+    const notes = b.nearbySupernovas.map((name, k) => ({
+      key: 'bando|' + name,
+      text: k % 2 ? `Um barqueiro jura que viu a bandeira de ${name} passar ao largo.` : `${inSea}, corre o nome de ${name}: outro bando que também tá subindo.`
+    }));
+    if (b.marineHeatLevel >= 4) notes.push({ key: 'patrulha-4', text: 'Patrulha dobrada no porto, e os soldados olham rosto por rosto.' });
+    else if (b.marineHeatLevel >= 3) notes.push({ key: 'patrulha-3', text: 'Os cartazes da Marinha no cais são novos, e a tinta ainda borra.' });
+    b.activeOaths.forEach(o => notes.push({ key: 'palavra|' + o, text: `A palavra dada ainda pesa: ${o}.` }));
+    b.overdueDeadlines.forEach(d => notes.push({ key: 'prazo|' + d, text: `Tem prazo vencendo: ${d}.` }));
+    b.openMysteries.forEach(m => notes.push({
+      key: 'misterio|' + m,
+      text: /\?$/.test(m) ? `Numa mesa de canto, a pergunta volta: ${m.charAt(0).toLowerCase() + m.slice(1)}` : `Por aqui, ninguém esqueceu ${m}.`
+    }));
+    if (!s.arcMoment) {
+      // Uma notícia por cena, e nenhuma volta antes de o porto ter tempo de esquecer.
+      const news = window.UVP_NARRATIVE_ENGINE.freshLine(notes, s.id, { rest: 15 });
+      if (news) s.paragraphs.push({ speaker: 'Narrador', emotion: 'Notícia do mar', text: news });
     }
     s._v3Enriched = true;
     return s;
@@ -2267,7 +2296,7 @@
   const favLabel = (id) => (window.UVP_CODEX.isFavorite(id) ? '★ Favorita' : '☆ Favoritar');
   function closeModal() {
     const old = document.getElementById('uvp-exp-modal-root');
-    if (old) old.remove();
+    if (old) closeDialog(old);
   }
 
   function openEntityModal(id, allowGmTruth) {
@@ -2333,7 +2362,7 @@
     wrap.id = 'uvp-exp-modal-root';
     wrap.className = 'uvp-exp-modal-bg';
     wrap.innerHTML =
-      '<div class="uvp-exp-modal" role="dialog" aria-modal="true" aria-label="' + esc(title) + '">' +
+      '<div class="uvp-exp-modal">' +
         '<div class="flex items-start justify-between gap-4 pb-3 mb-3 border-b border-slate-800">' +
           '<div class="min-w-0">' +
             '<div class="uvp-exp-meta">' + esc(subtitle) + '</div>' +
@@ -2346,10 +2375,10 @@
         '</div>' +
         bodyHtml +
       '</div>';
-    wrap.addEventListener('click', e => { if (e.target === wrap) closeModal(); });
     document.body.appendChild(wrap);
     const btn = document.getElementById('uvp-exp-modal-close');
-    if (btn) btn.addEventListener('click', closeModal);
+    btn.addEventListener('click', closeModal);
+    openDialog(wrap, { label: title, hide: () => wrap.remove(), focus: btn });
     const fav = document.getElementById('uvp-exp-modal-fav');
     if (fav) fav.addEventListener('click', () => {
       window.UVP_CODEX.toggleFavorite(ent.id);
@@ -2671,9 +2700,9 @@
           '<div class="flex flex-wrap items-center justify-between gap-2 mb-3">' +
             '<h3 class="font-display text-sm font-bold text-slate-100">Atlas de ilhas procedurais (' + filtIsl.length.toLocaleString('pt-BR') + ')</h3>' +
             '<div class="flex flex-wrap gap-2">' +
-              '<select id="hub-isl-tier" class="px-2 py-1 rounded bg-slate-950 border border-slate-700 text-xs text-slate-100"><option>Todos</option>' + tiers.map(t => '<option ' + (ui.islandTier === t ? 'selected' : '') + '>' + esc(t) + '</option>').join('') + '</select>' +
-              '<select id="hub-isl-kind" class="px-2 py-1 rounded bg-slate-950 border border-slate-700 text-xs text-slate-100"><option value="Todas">Todos tipos</option>' + kinds.map(k => '<option value="' + esc(k.key) + '" ' + (ui.islandKind === k.key ? 'selected' : '') + '>' + esc(k.label) + '</option>').join('') + '</select>' +
-              '<select id="hub-isl-cult" class="px-2 py-1 rounded bg-slate-950 border border-slate-700 text-xs text-slate-100"><option value="Todas">Todas culturas</option>' + cults.map(c => '<option ' + (ui.islandCult === c ? 'selected' : '') + '>' + esc(c) + '</option>').join('') + '</select>' +
+              '<select id="hub-isl-tier" aria-label="Rank da ilha" class="px-2 py-1 rounded bg-slate-950 border border-slate-700 text-xs text-slate-100"><option>Todos</option>' + tiers.map(t => '<option ' + (ui.islandTier === t ? 'selected' : '') + '>' + esc(t) + '</option>').join('') + '</select>' +
+              '<select id="hub-isl-kind" aria-label="Tipo da ilha" class="px-2 py-1 rounded bg-slate-950 border border-slate-700 text-xs text-slate-100"><option value="Todas">Todos tipos</option>' + kinds.map(k => '<option value="' + esc(k.key) + '" ' + (ui.islandKind === k.key ? 'selected' : '') + '>' + esc(k.label) + '</option>').join('') + '</select>' +
+              '<select id="hub-isl-cult" aria-label="Cultura da ilha" class="px-2 py-1 rounded bg-slate-950 border border-slate-700 text-xs text-slate-100"><option value="Todas">Todas culturas</option>' + cults.map(c => '<option ' + (ui.islandCult === c ? 'selected' : '') + '>' + esc(c) + '</option>').join('') + '</select>' +
             '</div>' +
           '</div>' +
           '<div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-2">' +
@@ -2871,7 +2900,7 @@
     if (ui.cat === 'scenes') {
       const list = window.UVP_JOGAR.searchSceneArchive(ui.sceneQ, ui.sceneMarked);
       return '<div class="flex flex-wrap items-center gap-2 mb-3">' +
-          '<input id="hub-scene-q" type="text" value="' + esc(ui.sceneQ) + '" placeholder="Buscar nas cenas vividas..." class="flex-1 min-w-[180px] px-2.5 py-1.5 rounded-md bg-slate-950 border border-slate-700 text-xs text-slate-100">' +
+          '<input id="hub-scene-q" type="text" value="' + esc(ui.sceneQ) + '" aria-label="Buscar nas cenas vividas" placeholder="Buscar nas cenas vividas..." class="flex-1 min-w-[180px] px-2.5 py-1.5 rounded-md bg-slate-950 border border-slate-700 text-xs text-slate-100">' +
           '<button id="hub-scene-marked" class="uvp-hub-btn ' + (ui.sceneMarked ? 'active' : '') + '" aria-pressed="' + ui.sceneMarked + '">Só as marcadas</button>' +
         '</div>' +
         (list.length
@@ -2978,8 +3007,8 @@
           '<p class="uvp-hub-meta">Tudo o que o bando sabe, por categoria · Era Única sem datas · anti-spoiler ativo</p>' +
         '</div>' +
         '<div class="flex flex-wrap gap-2 flex-1 max-w-xl justify-end">' +
-          '<input id="hub-global-q" type="text" value="' + esc(ui.q) + '" placeholder="Buscar em todo o Códex (nome, ID ou tema)..." class="flex-1 min-w-[200px] px-3 py-1.5 rounded-md bg-slate-950 border border-slate-700 text-xs text-slate-100">' +
-          '<select id="hub-global-sea" class="px-2.5 py-1.5 rounded-md bg-slate-950 border border-slate-700 text-xs text-slate-100">' +
+          '<input id="hub-global-q" type="text" value="' + esc(ui.q) + '" aria-label="Buscar em todo o Códex (nome, ID ou tema)" placeholder="Buscar em todo o Códex (nome, ID ou tema)..." class="flex-1 min-w-[200px] px-3 py-1.5 rounded-md bg-slate-950 border border-slate-700 text-xs text-slate-100">' +
+          '<select id="hub-global-sea" aria-label="Mar" class="px-2.5 py-1.5 rounded-md bg-slate-950 border border-slate-700 text-xs text-slate-100">' +
             ['Todos'].concat(MAP_SEAS).map(s => '<option ' + (ui.sea === s ? 'selected' : '') + '>' + s + '</option>').join('') +
           '</select>' +
           (ui.q ? '<button id="hub-global-clear" class="uvp-hub-btn">Limpar</button>' : '') +
@@ -3409,11 +3438,27 @@
     return p ? p.defaultTab : 'jogar';
   }
 
+  /**
+   * Rola só a própria linha de abas até a aba ativa aparecer inteira (no celular a linha é maior que a tela).
+   * @param {Element|null} row
+   * @param {string} selector
+   */
+  function showActiveInRow(row, selector) {
+    const active = row && typeof row.querySelector === 'function' ? row.querySelector(selector) : null;
+    if (!active || typeof active.getBoundingClientRect !== 'function') return;
+    const box = row.getBoundingClientRect();
+    const item = active.getBoundingClientRect();
+    if (item.left < box.left) row.scrollLeft -= box.left - item.left;
+    else if (item.right > box.right) row.scrollLeft += item.right - box.right;
+  }
+
   function syncPillarNav(activeTabId) {
     if (typeof document === 'undefined') return;
     const route = resolveRoute(activeTabId);
     document.querySelectorAll('.uvp-pillar-btn').forEach(btn => {
-      btn.classList.toggle('active', btn.dataset.pillar === route.pillar);
+      const on = btn.dataset.pillar === route.pillar;
+      btn.classList.toggle('active', on);
+      if (on) btn.setAttribute('aria-current', 'page'); else btn.removeAttribute('aria-current');
     });
     const subWrap = document.getElementById('uvp-pillar-subnav-wrap');
     const subHost = document.getElementById('uvp-pillar-subnav');
@@ -3429,6 +3474,8 @@
       });
     }
     if (subWrap) subWrap.classList.remove('hidden');
+    showActiveInRow(document.getElementById('main-nav'), '.uvp-pillar-btn.active');
+    showActiveInRow(subHost && subHost.parentElement, '.uvp-subnav-btn.active');
   }
 
   function runConsistencyAudit() {

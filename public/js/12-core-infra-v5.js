@@ -20,6 +20,15 @@
     }
   }
 
+  function safeStringify(obj) {
+    try {
+      return JSON.stringify(obj) || null;
+    } catch (err) {
+      recordDiagError('CLONE_FAIL', String((err && err.message) || err));
+      return null;
+    }
+  }
+
   function applySnapshotInPlace(target, snapshot) {
     if (!target || typeof target !== 'object' || !snapshot || typeof snapshot !== 'object') return false;
     // Remove keys not present in snapshot (except protected runtime meta if needed)
@@ -478,8 +487,9 @@
 
     const txId = derived ? ('TXD-' + (++derivedTxCount)) : ('TX-' + (++ti.seqTx));
     const beforeVersion = state._uvpTxVersion;
-    const beforeSnapshot = safeClone(state);
-    if (!beforeSnapshot) {
+    // A foto de antes fica em texto; só vira objeto de novo se a transação precisar voltar atrás.
+    const beforeJson = safeStringify(state);
+    if (!beforeJson) {
       return { ok: false, status: 'FAILED', txId, error: 'SNAPSHOT_CLONE_FAILED' };
     }
 
@@ -577,7 +587,7 @@
     } catch (err) {
       const errMsg = String((err && err.message) || err);
       // ATOMIC ROLLBACK
-      applySnapshotInPlace(state, beforeSnapshot);
+      applySnapshotInPlace(state, JSON.parse(beforeJson));
       const tiAfter = ensureInfraState();
       tiAfter.transactions = keptTransactions;
 
@@ -3427,7 +3437,24 @@
         }
       }
     }
-    return { terms, tf, len: terms.length };
+    return { tf, len: terms.length };
+  }
+
+  /**
+   * Termos de cada documento do índice, pelo texto. Entre uma cena e outra quase todo o corpus é igual:
+   * só o texto novo é lido de novo. Cada remontagem fica só com o que ainda está no índice.
+   */
+  let _vecFeatureCache = new Map();
+
+  function vecDocFeatures(text, nextCache) {
+    let feat = nextCache.get(text) || _vecFeatureCache.get(text);
+    if (!feat) {
+      const base = vecExtractFeatures(text);
+      const keys = Object.keys(base.tf);
+      feat = { tf: base.tf, len: base.len, keys, logTf: Float64Array.from(keys, k => Math.log(1 + base.tf[k])) };
+    }
+    nextCache.set(text, feat);
+    return feat;
   }
 
   const _vecStore = {
@@ -3897,32 +3924,39 @@
   // O índice é cache refeito a partir do estado: os números dele ficam em _vecStore, nunca no save.
   function finalizeIndexVectors(docs) {
     const t0 = (typeof performance !== 'undefined' && performance.now) ? performance.now() : Date.now();
-    const df = Object.create(null);
+    const dfCount = new Map();
+    const nextCache = new Map();
     let totalLen = 0;
 
+    const feats = [];
     const prepared = docs.map(d => {
-      const feat = vecExtractFeatures(d.title + ' ' + d.text + ' ' + d.kind + ' ' + d.domain);
+      const feat = vecDocFeatures(d.title + ' ' + d.text + ' ' + d.kind + ' ' + d.domain, nextCache);
+      feats.push(feat);
       totalLen += feat.len;
-      for (const k in feat.tf) {
-        df[k] = (df[k] || 0) + 1;
-      }
+      for (let i = 0; i < feat.keys.length; i++) dfCount.set(feat.keys[i], (dfCount.get(feat.keys[i]) || 0) + 1);
       return Object.assign({}, d, { _tf: feat.tf, _len: feat.len, _norm: 1 });
     });
+    _vecFeatureCache = nextCache;
 
     const N = Math.max(1, prepared.length);
+    const idfOf = new Map();
+    const df = Object.create(null);
     const idf = Object.create(null);
-    for (const k in df) {
-      idf[k] = Math.log(1 + (N - df[k] + 0.5) / (df[k] + 0.5));
-    }
+    dfCount.forEach((count, k) => {
+      const value = Math.log(1 + (N - count + 0.5) / (count + 0.5));
+      df[k] = count;
+      idf[k] = value;
+      idfOf.set(k, value);
+    });
 
     for (let i = 0; i < prepared.length; i++) {
-      const d = prepared[i];
+      const { keys, logTf } = feats[i];
       let sumSq = 0;
-      for (const k in d._tf) {
-        const w = Math.log(1 + d._tf[k]) * (idf[k] || 0.1);
+      for (let j = 0; j < keys.length; j++) {
+        const w = logTf[j] * (idfOf.get(keys[j]) || 0.1);
         sumSq += w * w;
       }
-      d._norm = Math.sqrt(sumSq) || 1;
+      prepared[i]._norm = Math.sqrt(sumSq) || 1;
     }
 
     _vecStore.docs = prepared;
