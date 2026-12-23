@@ -12,8 +12,8 @@ Regra: nenhum arquivo de código do jogo é editado aqui; apenas `docs/lore/code
 | Lote 2 | Ilhas, arquipélagos, 81 monumentos de LoR e Portal do Vazio (`RUN-VZ-001` a `RUN-VZ-009`) | Concluído |
 | Lote 3 | 34 escolas/vias (`poderes/vias.md`) e 12 conjuntos de estágios (`poderes/estagios-por-cultura.md`) | Concluído |
 | Lote 4 | 178 campeões em `personagens/runeterra.md` | Concluído |
-| Lote 5 | 685 personagens das cartas de LoR + 36 personagens originais em `personagens/runeterra.md` | Em andamento |
-| Lote 6 | Bestiário completo (191 criaturas) em `bestiario/runeterra.md` | Pendente |
+| Lote 5 | 685 personagens das cartas de LoR + 36 personagens originais em `personagens/runeterra.md` | Concluído |
+| Lote 6 | Bestiário completo (191 criaturas) em `bestiario/runeterra.md` | Em andamento |
 | Lote 7A–7B | 865 habilidades de campeões + 566 feitiços de LoR em `poderes/` | Pendente |
 | Lote 8 | 284 itens/equipamentos + 14 relíquias icônicas em `itens/` | Pendente |
 | Lote 9 | 24 facções (`faccoes/runeterra.md`) e 14 tripulações/frotas (`tripulacoes/runeterra.md`) | Pendente |
@@ -23,8 +23,8 @@ Regra: nenhum arquivo de código do jogo é editado aqui; apenas `docs/lore/code
 
 ## Progresso do Inventário (`3.159` IDs `RUN-`)
 
-- Feitos até aqui: **414 / 3.159** (`+178 campeões`)
-- Faltando no inventário: **2.745**
+- Feitos até aqui: **1.135 / 3.159** (`+685 personagens LoR + 36 originais`)
+- Faltando no inventário: **2.024**
 
 ## Pendências de motor e regras para o Claude (não mexer no código)
 

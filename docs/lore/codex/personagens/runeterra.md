@@ -2319,3 +2319,8660 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 **Fonte:** lor/set9/09DE001
 - "Quem cruza águas de Demacia aprende cedo a olhar o vento antes de abrir a bolsa."
 - "Não prometa o que o casco não aguenta. O mar aqui lembra de cada mentira."
+
+# Personagens das cartas de Legends of Runeterra
+
+## RUN-CRT-porta-estandarte-da-vanguarda — Porta-Estandarte da Vanguarda
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (ELITE), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala ereta e disciplinada de guarda de Demacia. Gesto: Alinha o escudo antes de responder.
+**Fonte:** lor/set1/01DE001
+- "Ordem limpa evita metade dos enterros no cais."
+
+## RUN-CRT-tianna-stemmaguarda — Tianna Stemmaguarda
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01DE002
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-espadeiro-dos-laurent — Espadeiro dos Laurent
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01DE003
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-vanguarda-de-rapinas-prateadas — Vanguarda de Rapinas Prateadas
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (AVE, ELITE), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala ereta e disciplinada de guarda de Demacia. Gesto: Alinha o escudo antes de responder.
+**Fonte:** lor/set1/01DE004
+- "Ordem limpa evita metade dos enterros no cais."
+
+## RUN-CRT-sargento-da-vanguarda — Sargento da Vanguarda
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (ELITE), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala ereta e disciplinada de guarda de Demacia. Gesto: Alinha o escudo antes de responder.
+**Fonte:** lor/set1/01DE006
+- "Ordem limpa evita metade dos enterros no cais."
+
+## RUN-CRT-protetora-aciaria — Protetora Aciária
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01DE009
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-lanceiro-de-rapina — Lanceiro de Rapina
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (AVE, ELITE), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala ereta e disciplinada de guarda de Demacia. Gesto: Alinha o escudo antes de responder.
+**Fonte:** lor/set1/01DE010
+- "Ordem limpa evita metade dos enterros no cais."
+
+## RUN-CRT-protegido-dos-laurent — Protegido dos Laurent
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01DE011
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-guardia-radiante — Guardiã Radiante
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01DE015
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-defensora-da-vanguarda — Defensora da Vanguarda
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (ELITE), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala ereta e disciplinada de guarda de Demacia. Gesto: Alinha o escudo antes de responder.
+**Fonte:** lor/set1/01DE020
+- "Ordem limpa evita metade dos enterros no cais."
+
+## RUN-CRT-investigadora-dos-cacadores-de-magos — Investigadora dos Caçadores de Magos
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01DE023
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-tutor-dos-cacadores-de-magos — Tutor dos Caçadores de Magos
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01DE024
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-cavalaria-da-vanguarda — Cavalaria da Vanguarda
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (ELITE), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala ereta e disciplinada de guarda de Demacia. Gesto: Alinha o escudo antes de responder.
+**Fonte:** lor/set1/01DE028
+- "Ordem limpa evita metade dos enterros no cais."
+
+## RUN-CRT-oradores-da-alvorada — Oradores da Alvorada
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01DE031
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-ferreiro-de-batalha — Ferreiro de Batalha
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01DE034
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-escudeira-da-vanguarda — Escudeira da Vanguarda
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (ELITE), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala ereta e disciplinada de guarda de Demacia. Gesto: Alinha o escudo antes de responder.
+**Fonte:** lor/set1/01DE036
+- "Ordem limpa evita metade dos enterros no cais."
+
+## RUN-CRT-senna-sentinela-da-luz — Senna, Sentinela da Luz
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01DE038
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-cithria-de-campinuvem — Cithria de Campinuvem
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (ELITE), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala ereta e disciplinada de guarda de Demacia. Gesto: Alinha o escudo antes de responder.
+**Fonte:** lor/set1/01DE039
+- "Ordem limpa evita metade dos enterros no cais."
+
+## RUN-CRT-doutrinador-dos-cacadores-de-magos — Doutrinador dos Caçadores de Magos
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01DE040
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-chefs-de-guerra — Chefs de Guerra
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01DE043
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-vigia-da-vanguarda — Vigia da Vanguarda
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (ELITE), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala ereta e disciplinada de guarda de Demacia. Gesto: Alinha o escudo antes de responder.
+**Fonte:** lor/set1/01DE046
+- "Ordem limpa evita metade dos enterros no cais."
+
+## RUN-CRT-instigador-dos-cacadores-de-magos — Instigador dos Caçadores de Magos
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01DE048
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-cithria-a-audaciosa — Cithria, a Audaciosa
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (ELITE), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala ereta e disciplinada de guarda de Demacia. Gesto: Alinha o escudo antes de responder.
+**Fonte:** lor/set1/01DE051
+- "Ordem limpa evita metade dos enterros no cais."
+
+## RUN-CRT-formacao-aciaria — Formação Aciária
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: S · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01DE052
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-cavaleiro-dos-laurent — Cavaleiro dos Laurent
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01DE053
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-redentora-da-vanguarda — Redentora da Vanguarda
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (ELITE), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala ereta e disciplinada de guarda de Demacia. Gesto: Alinha o escudo antes de responder.
+**Fonte:** lor/set1/01DE054
+- "Ordem limpa evita metade dos enterros no cais."
+
+## RUN-CRT-duelista-dos-laurent — Duelista dos Laurent
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01DE055
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-primeira-espada-da-vanguarda — Primeira-Espada da Vanguarda
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (ELITE), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala ereta e disciplinada de guarda de Demacia. Gesto: Alinha o escudo antes de responder.
+**Fonte:** lor/set1/01DE056
+- "Ordem limpa evita metade dos enterros no cais."
+
+## RUN-CRT-vigilante-avarosiano — Vigilante Avarosiano
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01FR003
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-bjerg-balbuciador — Bjerg Balbuciador
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01FR007
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-arqueiro-do-vale-de-gelo — Arqueiro do Vale de Gelo
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01FR011
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-vrynna-mae-das-cicatrizes — Vrynna, Mãe das Cicatrizes
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01FR013
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-tarkaz-o-desgarrado — Tarkaz, o Desgarrado
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01FR021
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-pastor-de-poros — Pastor de Poros
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01FR025
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-vidente-constelado — Vidente Constelado
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01FR032
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-pedras-destinadas — Pedras Destinadas
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01FR033
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-aqueles-que-perduram — Aqueles que Perduram
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01FR034
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-rapinadora-incolume — Rapinadora Incólume
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01FR035
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-atirador-avarosiano — Atirador Avarosiano
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01FR036
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-batedores-avarosianos — Batedores Avarosianos
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01FR037
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-xama-das-glacipresas — Xamã das Glacipresas
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01FR040
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-guarda-termestre-avarosiano — Guarda Termestre Avarosiano 
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01FR041
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-steffen-tano-das-cicatrizes — Steffen, Tano das Cicatrizes
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01FR045
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-mistico-selvagem — Místico Selvagem
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01FR047
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-armadilheiro-avarosiano — Armadilheiro Avarosiano
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01FR048
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-taverneiro-gentil — Taverneiro Gentil
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01FR050
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-aquela-que-vaga — Aquela que Vaga
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: S · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01FR052
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-rapinadora-cicatrizela — Rapinadora Cicatrizela
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01FR054
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-dupla-da-clareira-verdejante — Dupla da Clareira Verdejante
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01IO006
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-ren-lamina-sombria — Ren Lâmina Sombria
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01IO007
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-fada-das-laminas — Fada das Lâminas
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala rápida e curiosa típica de Ionia, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set1/01IO008
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-anciao-da-clareira-verdejante — Ancião da Clareira Verdejante
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01IO014
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-batedor-navori — Batedor Navori
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala rápida e curiosa típica de Ionia, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set1/01IO017
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-defensora-da-clareira-verdejante — Defensora da Clareira Verdejante
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: E · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01IO019
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-guardia-das-mascaras — Guardiã das Máscaras
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01IO020
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-cria-do-vento — Cria do Vento
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01IO021
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-protetora-adornada — Protetora Adornada
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01IO023
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-mentor-inspirador — Mentor Inspirador
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: E · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01IO026
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-vidente-taciturna — Vidente Taciturna
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01IO027
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-sorvedor-de-nuvens — Sorvedor de Nuvens
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01IO031
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-minah-pes-ligeiros — Minah Pés Ligeiros
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: S · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01IO033
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-vigia-da-clareira-verdejante — Vigia da Clareira Verdejante
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala rápida e curiosa típica de Ionia, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set1/01IO036
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-monja-solitaria — Monja Solitária
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01IO038
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-lamina-vital-kinkou — Lâmina Vital Kinkou
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: chakra · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Ordem Kinkou (`chakra`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01IO040
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-aluno-em-treinamento — Aluno em Treinamento
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: E · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01IO042
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-moldador-de-rios — Moldador de Rios
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01IO043
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-conspirador-navori — Conspirador Navori
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01IO044
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-arauto-da-primavera — Arauto da Primavera
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01IO045
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-yusari — Yusari
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01IO048
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-desbravadora-kinkou — Desbravadora Kinkou
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: chakra · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Ordem Kinkou (`chakra`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01IO050
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-salteador-navori — Salteador Navori
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01IO052
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-evocador-esmeralda — Evocador Esmeralda
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01IO053
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-yone-o-perseguidor-de-ventos — Yone, o Perseguidor de Ventos
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01IO056
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-assassina-das-sombras — Assassina das Sombras
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: chakra · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Ordem das Sombras (`chakra`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01IO057
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-agente-de-apostas-da-arena — Agente de Apostas da Arena
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala rápida e curiosa típica de Noxus, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set1/01NX003
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-aristocrata-carmesim — Aristocrata Carmesim
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01NX005
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-apresentador-da-arena — Apresentador da Arena
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01NX007
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-basilisqueiro — Basilisqueiro
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01NX008
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-favorito-do-publico — Favorito do Público
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01NX009
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-general-da-legiao — General da Legião
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01NX010
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-retaguarda-da-legiao — Retaguarda da Legião
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01NX012
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-shiraza-a-lamina — Shiraza, a Lâmina
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01NX014
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-aspirante-a-trifariano — Aspirante a Trifariano
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01NX016
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-percussionista-da-legiao — Percussionista da Legião
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01NX017
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-saqueador-da-legiao — Saqueador da Legião
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01NX021
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-kato-o-braco — Kato, o Braço
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01NX024
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-trifariano-imprudente — Trifariano Imprudente
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01NX026
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-veterano-da-legiao — Veterano da Legião
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01NX029
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-discipula-carmesim — Discípula Carmesim
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01NX030
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-trifariana-ambiciosa — Trifariana Ambiciosa
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01NX031
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-evocador-carmesim — Evocador Carmesim
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01NX032
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-avaliadora-trifariana — Avaliadora Trifariana
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01NX033
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-fa-numero-1-do-draven — Fã Número 1 do Draven
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01NX035
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-desafiador-minotauro — Desafiador Minotauro
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01NX036
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-granadeiro-da-legiao — Granadeiro da Legião
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01NX037
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-sabotadora-da-legiao — Sabotadora da Legião
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01NX040
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-quebra-escudos-trifariano — Quebra-escudos Trifariano
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01NX041
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-ariete — Aríete
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01NX044
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-desafiador-selvagem — Desafiador Selvagem
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01NX045
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-vigia-aracnidea — Vigia Aracnídea
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (ARANHA), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01NX046
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-curador-carmesim — Curador Carmesim
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01NX048
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-capitao-farron — Capitão Farron
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01NX051
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-barman-do-beco — Barman do Beco
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set1/01PZ002
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-guardiao-da-praca — Guardião da Praça
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: S · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set1/01PZ006
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-carro-alegorico — Carro Alegórico
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set1/01PZ007
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-aeronauta-amador — Aeronauta Amador
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set1/01PZ009
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-mordidinha-flamejante — Mordidinha Flamejante!
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set1/01PZ012
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-experimentador-aprimorado — Experimentador Aprimorado
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set1/01PZ013
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-vendedor-de-barris-usados — Vendedor de Barris Usados
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set1/01PZ017
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-prodigio-da-academia — Prodígio da Academia
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set1/01PZ018
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-aprendiz-dedicado — Aprendiz Dedicado
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set1/01PZ019
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-capangas-de-midenstokke — Capangas de Midenstokke
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set1/01PZ021
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-professor-von-yipp — Professor Von Yipp
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (FELINO), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set1/01PZ023
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-volticista-instavel — Volticista Instável
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set1/01PZ024
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-comerciante-de-cogumelos — Comerciante de Cogumelos
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set1/01PZ025
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-benfeitor-ilustre — Benfeitor Ilustre
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set1/01PZ029
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-individuo-suspeito — Indivíduo Suspeito
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (YORDLE), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala rápida e curiosa típica de Piltover, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set1/01PZ030
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-catador-do-sumidouro — Catador do Sumidouro
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set1/01PZ034
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-jae-medarda — Jae Medarda
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set1/01PZ035
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-draga-do-sumidouro — Draga do Sumidouro
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set1/01PZ038
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-marinheira-intrepida — Marinheira Intrépida
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set1/01PZ042
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-ladrao-quimiopunk — Ladrão Quimiopunk
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set1/01PZ043
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-detonador-quimiopunk — Detonador Quimiopunk
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set1/01PZ044
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-pedinte-zaunita — Pedinte Zaunita
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: E · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set1/01PZ045
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-barril-caustico — Barril Cáustico
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set1/01PZ047
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-corina-veraza — Corina Veraza
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: S · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set1/01PZ048
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-malucanica — Malucânica
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set1/01PZ051
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-bando-de-raxinins — Bando de Raxinins
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set1/01PZ053
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-bombardeiro-novato — Bombardeiro Novato
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set1/01PZ054
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-academica-astuta — Acadêmica Astuta
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: E · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set1/01PZ055
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-raxinim-grandona — Raxinim Grandona
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (YORDLE), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala rápida e curiosa típica de Piltover, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set1/01PZ058
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-esmagobo-dourado — Esmagobô Dourado
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (TECNOLÓGICO), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set1/01PZ059
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-perdicao-das-aguas-sombrias — Perdição das Águas Sombrias
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01SI004
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-crustageist — Crustageist
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: S · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01SI005
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-espiritos-agitados — Espíritos Agitados
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01SI009
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-acougueiro-voraz — Açougueiro Voraz
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01SI011
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-pescador-distraido — Pescador Distraído
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: E · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01SI012
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-evocadora-de-espectros — Evocadora de Espectros
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01SI016
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-escriba-das-lamentacoes — Escriba das Lamentações
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01SI018
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-o-reacendedor — O Reacendedor
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: A · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01SI020
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-carruagem-de-tubaroes — Carruagem de Tubarões
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01SI021
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-pastora-de-almas — Pastora de Almas
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01SI023
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-presa-do-guardiao — Presa do Guardião
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: E · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01SI026
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-precursor-de-ferro — Precursor de Ferro
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01SI031
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-cronista-da-ruina — Cronista da Ruína
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01SI032
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-comandante-ledros — Comandante Ledros
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: S · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01SI033
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-rhasa-o-ruptor — Rhasa, o Ruptor
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: A · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01SI035
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-fantasma-travessa — Fantasma Travessa
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01SI038
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-o-imortal — O Imortal
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01SI041
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-aristocrata-azarado — Aristocrata Azarado
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: E · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01SI043
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-matrona-espectral — Matrona Espectral
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: A · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01SI044
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-guardiao-amaldicoado — Guardião Amaldiçoado
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01SI048
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-prodigio-atormentado — Prodígio Atormentado
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: B · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01SI051
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-devora-almas — Devora-Almas
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: B · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01SI055
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-mensageiro-etereo — Mensageiro Etéreo
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: B · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set1/01SI058
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-o-apavorador — O Apavorador
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: A · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set2/02BW002
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-ajudante-do-apavorador — Ajudante do Apavorador
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set2/02BW004
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-assassina-de-aluguel — Assassina de Aluguel
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set2/02BW005
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-magico-mistificador — Mágico Mistificador
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set2/02BW006
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-apostadora-audaciosa — Apostadora Audaciosa
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set2/02BW007
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-suboficial — Suboficial
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (YORDLE), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rápida e curiosa típica de Águas de Sentina, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set2/02BW008
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-malandro-da-sinuca — Malandro da Sinuca
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: E · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set2/02BW009
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-yordle-vigarista — Yordle Vigarista
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (YORDLE), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rápida e curiosa típica de Águas de Sentina, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set2/02BW011
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-degoladora-a-espreita — Degoladora à Espreita
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: E · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set2/02BW013
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-criaturas-coralinas — Criaturas Coralinas
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set2/02BW014
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-a-sereia — A Sereia
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: A · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set2/02BW015
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-cassinobo — Cassinobô
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set2/02BW016
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-caixeiro-citrico — Caixeiro Cítrico
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set2/02BW017
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-bolhurso — Bolhurso
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set2/02BW019
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-cacador-de-escamaminas — Caçador de Escamâminas
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set2/02BW021
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-frota-cacadora — Frota Caçadora
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set2/02BW027
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-rex-correnteza — Rex Correnteza
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: A · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set2/02BW028
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-mercador-clandestino — Mercador Clandestino
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set2/02BW033
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-xerife-lariette-rose — Xerife Lariette Rose
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set2/02BW035
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-narval-dourado — Narval Dourado
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set2/02BW036
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-zap-nadajato — Zap Nadajato
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set2/02BW038
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-cacadores-de-peixe-jaula — Caçadores de Peixe-Jaula
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set2/02BW039
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-artilharia-cascuda — Artilharia Cascuda
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: E · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set2/02BW040
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-catadores-de-refugo — Catadores de Refugo
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: E · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set2/02BW047
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-solista-serena — Solista Serena
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: A · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set2/02BW050
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-capataz-farpada — Capataz Farpada
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set2/02BW055
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-mergulhador-evasivo — Mergulhador Evasivo
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set2/02BW057
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-carniceiro-farpado — Carniceiro Farpado
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: E · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set2/02BW058
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-corsaria-atiradora — Corsária Atiradora
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (YORDLE), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rápida e curiosa típica de Águas de Sentina, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set2/02BW060
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-navegadora-nativa — Navegadora Nativa
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set2/02BW062
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-texurso-leal — Texurso Leal
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set2/02DE003
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-guardiao-da-presa-verde — Guardião da Presa Verde
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (ELITE), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala ereta e disciplinada de guarda de Demacia. Gesto: Alinha o escudo antes de responder.
+**Fonte:** lor/set2/02DE004
+- "Ordem limpa evita metade dos enterros no cais."
+
+## RUN-CRT-companheiro-chifrideo — Companheiro Chifrídeo
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set2/02DE008
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-guarda-grisalho — Guarda Grisalho
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (YORDLE), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala rápida e curiosa típica de Demacia, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set2/02DE009
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-genevieve-cordielmo — Genevieve Cordielmo
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set2/02DE010
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-guerreira-incandescente — Guerreira Incandescente
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set2/02FR001
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-ursine-caminhalma — Ursine Caminhalma
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set2/02FR005
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-guerreira-impiedosa — Guerreira Impiedosa
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set2/02FR006
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-a-colmilhadora — A Colmilhadora
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set2/02FR008
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-guerreira-lupina — Guerreira Lupina
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set2/02FR009
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-garras-do-dragao — Garras do Dragão
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set2/02IO001
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-escamas-do-dragao — Escamas do Dragão
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set2/02IO002
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-olho-do-dragao — Olho do Dragão
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set2/02IO003
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-chifres-do-dragao — Chifres do Dragão
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set2/02IO004
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-o-leviata — O Leviatã
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set2/02NX001
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-aurok-chifreluzente — Aurok Chifreluzente
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set2/02NX002
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-demolidora-imperial — Demolidora Imperial
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set2/02NX004
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-balista-de-ferro — Balista de Ferro
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set2/02NX005
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-devasta-cidades — Devasta-Cidades
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set2/02NX006
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-montapresa-encouracado — Montapresa Encouraçado
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set2/02NX010
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-mecanica-chefe-zevi — Mecânica Chefe Zevi
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set2/02PZ002
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-vigias-da-ronda — Vigias da Ronda
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set2/02PZ005
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-investigadora-perspicaz — Investigadora Perspicaz
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set2/02PZ007
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-investigador-veterano — Investigador Veterano
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (YORDLE), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala rápida e curiosa típica de Piltover, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set2/02PZ010
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-colecionador-da-nunclareira — Colecionador da Nunclareira
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: B · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set2/02SI001
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-videira-vigorosa — Videira Vigorosa
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: B · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set2/02SI002
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-defensora-arruinada — Defensora Arruinada
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set2/02SI004
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-florimorta-errante — Florimorta Errante
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set2/02SI010
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-sabichao — Sabichão
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set3/03BW003
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-jack-o-vencedor — Jack, o Vencedor
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set3/03BW006
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-radivinha — Rãdivinha
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set3/03BW008
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-senhor-resmunguejo — Senhor Resmunguejo
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: E · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set3/03BW015
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-bolheixe-ondulante — Bolheixe Ondulante
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: A · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set3/03BW017
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-vigia-da-dracoguarda — Vigia da Dracoguarda
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03DE003
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-capita-arrika — Capitã Arrika
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (ELITE), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala ereta e disciplinada de guarda de Demacia. Gesto: Alinha o escudo antes de responder.
+**Fonte:** lor/set3/03DE004
+- "Ordem limpa evita metade dos enterros no cais."
+
+## RUN-CRT-pesquisador-academico — Pesquisador Acadêmico
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03DE005
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-tenente-da-dracoguarda — Tenente da Dracoguarda
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03DE008
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-supressor-petreo — Supressor Pétreo
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03DE015
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-aquele-que-encara — Aquele que Encara
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03FR003
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-troll-devastadora — Troll Devastadora
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03FR005
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-troll-catador — Troll Catador
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03FR007
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-rostos-dos-ancestrais — Rostos dos Ancestrais
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03FR010
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-uzgar-o-anciao — Uzgar, o Ancião
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03FR011
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-pressagio-dos-ancestrais — Presságio dos Ancestrais
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03FR017
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-guia-feerico — Guia Feérico
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala rápida e curiosa típica de Ionia, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set3/03IO003
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-trevor-dorminhao — Trevor Dorminhão
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala rápida e curiosa típica de Ionia, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set3/03IO007
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-jovem-bruxa — Jovem Bruxa
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03IO010
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-cuidador-felpudo — Cuidador Felpudo
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala rápida e curiosa típica de Ionia, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set3/03IO018
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-furins-furtivos — Furins Furtivos
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03MT001
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-estrelacornio-inexperiente — Estrelacórnio Inexperiente
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03MT007
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-arbitro-do-pico — Árbitro do Pico
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: S · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03MT012
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-arauta-dos-dragoes — Arauta dos Dragões
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03MT014
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-esmagador-assustado — Esmagador Assustado
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03MT016
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-estrelacornio-resplandecente — Estrelacórnio Resplandecente
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03MT020
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-rahvun-a-lanca-da-alvorada — Rahvun, a Lança da Alvorada
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03MT026
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-escudeira-solari — Escudeira Solari
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03MT028
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-pastora-de-estrelas — Pastora de Estrelas
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03MT029
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-contempladora-de-estrelas — Contempladora de Estrelas
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03MT030
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-vovo-rumul — Vovô Rumul
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: A · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03MT033
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-brilhoboleta — Brilhoboleta
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03MT040
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-mentor-das-pedras — Mentor das Pedras
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (YORDLE), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala rápida e curiosa típica de Monte Targon, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set3/03MT041
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-guardiao-do-sol — Guardião do Sol
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03MT044
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-cygnus-o-cacador-da-lua — Cygnus, o Caçador da Lua
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03MT047
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-doadora-de-dadivas — Doadora de Dádivas
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03MT048
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-forjassol-solari — Forjassol Solari
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03MT057
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-protetor-vigoroso — Protetor Vigoroso
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03MT060
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-faiscologa-avoada — Faiscóloga Avoada
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03MT062
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-sonhaluna — Sonhaluna
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03MT063
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-ibex-de-cristal — Íbex de Cristal
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03MT067
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-viajante-tyari — Viajante Tyari
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03MT071
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-lunari-portadora-do-anoitecer — Lunari Portadora do Anoitecer
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Lunari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03MT073
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-sacerdotisa-lunari — Sacerdotisa Lunari
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Lunari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03MT075
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-vidente-da-montanha — Vidente da Montanha
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03MT076
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-pestinha-estelar — Pestinha Estelar
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03MT079
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-guardiao-da-nascente — Guardião da Nascente
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03MT080
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-peregrinos-da-montanha — Peregrinos da Montanha
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03MT081
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-artista-sonhadora — Artista Sonhadora
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03MT086
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-soldado-solari — Soldado Solari
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03MT088
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-guardia-crescente — Guardiã Crescente
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03MT089
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-cabra-da-montanha — Cabra da Montanha
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03MT092
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-lunari-espreitadora — Lunari Espreitadora
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Lunari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03MT094
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-sacerdotisa-solari — Sacerdotisa Solari
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03MT096
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-sombras-celestes — Sombras Celestes
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: chakra · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem das Sombras (`chakra`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03MT216
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-a-encruzilhada — A Encruzilhada
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03MT220
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-as-presas — As Presas
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03MT221
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-tecela-de-runas — Tecelã de Runas
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03NX001
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-arrel-a-rastreadora — Arrel, a Rastreadora
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03NX002
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-escudeiro-da-lamina — Escudeiro da Lâmina
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03NX003
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-cacadora-brutal — Caçadora Brutal
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03NX005
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-cavaleira-colerica — Cavaleira Colérica
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03NX009
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-balisticobo — Balísticobô
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set3/03PZ005
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-mimica-mecanizada — Mímica Mecanizada
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set3/03PZ010
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-equipaniaco-armado — Equipaníaco Armado
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: E · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set3/03PZ012
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-espreitador-eternebroso — Espreitador Eternebroso
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03SI001
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-assombrofera — Assombrofera
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03SI006
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-cavaleiro-do-crepusculo — Cavaleiro do Crepúsculo
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03SI010
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-observador-inoportuno — Observador Inoportuno
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set3/03SI015
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-rex-destruido — Rex Destruído
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set4/04BW016
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-lorde-honroso — Lorde Honroso
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (ELITE), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala ereta e disciplinada de guarda de Demacia. Gesto: Alinha o escudo antes de responder.
+**Fonte:** lor/set4/04DE001
+- "Ordem limpa evita metade dos enterros no cais."
+
+## RUN-CRT-rastreadora-fervente — Rastreadora Fervente
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (ELITE), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala ereta e disciplinada de guarda de Demacia. Gesto: Alinha o escudo antes de responder.
+**Fonte:** lor/set4/04DE004
+- "Ordem limpa evita metade dos enterros no cais."
+
+## RUN-CRT-cithria-dama-das-nuvens — Cithria, Dama das Nuvens
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: S · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (ELITE), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala ereta e disciplinada de guarda de Demacia. Gesto: Alinha o escudo antes de responder.
+**Fonte:** lor/set4/04DE005
+- "Ordem limpa evita metade dos enterros no cais."
+
+## RUN-CRT-escudeira-penitente — Escudeira Penitente
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04DE007
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-cavaleiro-galante — Cavaleiro Galante
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (ELITE), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala ereta e disciplinada de guarda de Demacia. Gesto: Alinha o escudo antes de responder.
+**Fonte:** lor/set4/04DE009
+- "Ordem limpa evita metade dos enterros no cais."
+
+## RUN-CRT-rei-jarvan-iii — Rei Jarvan III
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (ELITE), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala ereta e disciplinada de guarda de Demacia. Gesto: Alinha o escudo antes de responder.
+**Fonte:** lor/set4/04DE010
+- "Ordem limpa evita metade dos enterros no cais."
+
+## RUN-CRT-petricornio-imponente — Petricórnio Imponente
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04DE013
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-lanchinho-de-dragao — Lanchinho de Dragão
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04DE014
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-esquadrilha-de-rapina — Esquadrilha de Rapina
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (AVE, ELITE), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala ereta e disciplinada de guarda de Demacia. Gesto: Alinha o escudo antes de responder.
+**Fonte:** lor/set4/04DE015
+- "Ordem limpa evita metade dos enterros no cais."
+
+## RUN-CRT-dracoguarda-destruido — Dracoguarda Destruído
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04DE020
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-inquisidor-draklorn — Inquisidor Draklorn
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04FR006
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-musicos-de-batalha — Músicos de Batalha
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04IO001
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-zinneia-crescendo-de-aco — Zinneia, Crescendo de Aço
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04IO002
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-lamina-florescente — Lâmina Florescente
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04IO004
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-defensor-costeiro — Defensor Costeiro
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04IO006
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-dancarina-das-fitas — Dançarina das Fitas
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04IO009
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-protetor-sagrado — Protetor Sagrado
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04IO013
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-aprendiz-das-sombras — Aprendiz das Sombras
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: E · sistema: chakra · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Ordem das Sombras (`chakra`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04IO014
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-gotinha-dancante — Gotinha Dançante
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: E · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04IO015
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-cardume-disperso — Cardume Disperso
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04IO020
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-quebra-pedras — Quebra-pedras
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04MT002
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-azupora — Azuporã
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04MT004
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-lasquinha — Lasquinha
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04MT005
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-ibex-amedrontado — Íbex Amedrontado
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04MT018
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-espia-da-rosa-negra — Espiã da Rosa Negra
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04NX006
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-atakhan-emissario-da-devastacao — Atakhan, Emissário da Devastação
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: S · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04NX007
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-estrategista-indomavel — Estrategista Indomável
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04NX008
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-espinho-da-rosa — Espinho da Rosa
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04NX010
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-desafiador-emerito — Desafiador Emérito
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04NX021
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-desafiadora-destruida — Desafiadora Destruída
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04NX022
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-skatista-sagaz — Skatista Sagaz
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: E · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set4/04PZ004
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-chireano-do-sumidouro — Chireano do Sumidouro
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set4/04PZ005
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-perfeccionista-pratica — Perfeccionista Prática
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set4/04PZ012
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-adaptatron-3000 — Adaptatron 3000
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: E · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (TECNOLÓGICO), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set4/04PZ015
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-bumbuino — Bumbuíno
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set4/04PZ016
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-trocobo-defeituoso — Trocobô Defeituoso
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set4/04PZ020
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-aprendiz-de-cronomante — Aprendiz de Cronomante
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04SH001
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-ceifeiro-baccai — Ceifeiro Baccai
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04SH002
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-saqueador-sanguinario — Saqueador Sanguinário
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04SH005
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-baccai-enfurecido — Baccai Enfurecido
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04SH009
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-pesquisadoras-de-xenotipo — Pesquisadoras de Xenótipo
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04SH011
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-hierofante-consagrado — Hierofante Consagrado
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04SH012
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-raz-sanguescama — Raz Sanguescama
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: A · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04SH015
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-khahiri-o-regressado — Khahiri, o Regressado
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04SH021
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-vigilante-das-dunas — Vigilante das Dunas
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04SH026
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-trituradora-impiedosa — Trituradora Impiedosa
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04SH032
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-a-mao-do-relogio — A Mão do Relógio
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: A · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04SH034
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-saltador-de-pedras — Saltador de Pedras
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04SH038
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-vigilante-do-sai — Vigilante do Sai
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04SH041
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-curador-mecanizado — Curador Mecanizado
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04SH044
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-quimera-de-arenito — Quimera de Arenito
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: S · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04SH046
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-cacadora-de-tesouros — Caçadora de Tesouros
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04SH054
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-exploradora-das-ruinas — Exploradora das Ruínas
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04SH055
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-barganhadora — Barganhadora
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04SH056
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-marechal-inspiradora — Marechal Inspiradora
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04SH057
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-artifice-das-areias — Artífice das Areias
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04SH058
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-profetisa — Profetisa
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04SH072
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-voz-dos-reerguidos — Voz dos Reerguidos
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04SH077
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-fiandeira-baccai — Fiandeira Baccai
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04SH081
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-naturalista-do-deserto — Naturalista do Deserto
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04SH089
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-khahiri-o-aluno — Khahiri, o Aluno
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04SH091
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-guardia-do-sacrario — Guardiã do Sacrário
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: A · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04SH097
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-conselheiros-devotos — Conselheiros Devotos
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04SH101
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-embaixadora-dourada — Embaixadora Dourada
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04SH102
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-cacadora-implacavel — Caçadora Implacável
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04SH103
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-preservacionista — Preservacionista
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04SH104
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-larapia-de-vekaura — Larápia de Vekaura
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04SH125
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-errante-de-vekaura — Errante de Vekaura
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04SH128
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-brutamontes-de-vekaura — Brutamontes de Vekaura
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04SH129
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-enxame-ruidoso — Enxame Ruidoso
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: A · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04SH137
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-icone-decadente — Ícone Decadente
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04SI003
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-as-asas-e-a-onda — As Asas e a Onda
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: E · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04SI004
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-mae-mascarada — Mãe Mascarada
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04SI013
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-parasita-espiritual — Parasita Espiritual 
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04SI016
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-hidravinha-intrusa — Hidravinha Intrusa
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: A · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04SI053
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-soldada-camavorana — Soldada Camavorana
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set4/04SI054
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-arirolvo — Arirolvo
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala direta de morador de Bandópolis, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05BC004
+- "Por aqui em Bandópolis, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-donzelas-das-algas — Donzelas das Algas
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala direta de morador de Bandópolis, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05BC005
+- "Por aqui em Bandópolis, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-o-arsenal — O Arsenal
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: A · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set5/05BC006
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-empilhadores-de-pedras — Empilhadores de Pedras
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set5/05BC007
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-treinador-de-tubaroes — Treinador de Tubarões
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: A · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set5/05BC010
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-cavaleiro-pomposo — Cavaleiro Pomposo
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set5/05BC018
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-peximboi — Peximboi
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: A · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala direta de morador de Bandópolis, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05BC023
+- "Por aqui em Bandópolis, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-granadeiro-bronco — Granadeiro Bronco
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set5/05BC039
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-punho-de-trovao — Punho de Trovão
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set5/05BC046
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-conquiliologista — Conquiliologista
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set5/05BC049
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-benemona — Benêmona
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala direta de morador de Bandópolis, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05BC050
+- "Por aqui em Bandópolis, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-monja-dos-ventos — Monja dos Ventos
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set5/05BC056
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-alfaiate-esnobe — Alfaiate Esnobe
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set5/05BC057
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-guerreira-do-tornado — Guerreira do Tornado
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set5/05BC063
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-yordle-palestrinha — Yordle Palestrinha
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set5/05BC069
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-ava-dedicada — Ava Dedicada
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set5/05BC070
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-quimica-criativa — Química Criativa
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set5/05BC073
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-chio — Chio
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala direta de morador de Bandópolis, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05BC084
+- "Por aqui em Bandópolis, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-sentinato-arruaceiro — Sentinato Arruaceiro
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set5/05BC085
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-promoter-da-arena — Promoter da Arena
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set5/05BC091
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-acolito-bulboscuro — Acólito Bulboscuro
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set5/05BC094
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-tenor-do-terror — Tenor do Terror
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set5/05BC096
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-catalisador-desequilibrado — Catalisador Desequilibrado
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set5/05BC098
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-escoteiro-bombado — Escoteiro Bombado
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set5/05BC099
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-feiticeiro-fastidioso — Feiticeiro Fastidioso
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set5/05BC102
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-fuzinusculos — Fuzinúsculos
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: S · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set5/05BC105
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-resmunguesma — Resmunguesma
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala direta de morador de Bandópolis, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05BC106
+- "Por aqui em Bandópolis, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-yordle-explorador — Yordle Explorador
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set5/05BC108
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-alpinista-erudito — Alpinista Erudito
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set5/05BC110
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-prefeito-de-bandopolis — Prefeito de Bandópolis
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set5/05BC116
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-tropa — Tropa
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala direta de morador de Bandópolis, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05BC119
+- "Por aqui em Bandópolis, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-capitao-yordle — Capitão Yordle
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set5/05BC120
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-yordle-novato — Yordle Novato
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set5/05BC122
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-rissu-a-tempestade-silenciosa — Rissu, a Tempestade Silenciosa
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set5/05BC127
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-mandante-da-arena — Mandante da Arena
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set5/05BC129
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-chapa-quente — Chapa Quente
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set5/05BC130
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-gambiarreiros — Gambiarreiros
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala direta de morador de Bandópolis, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05BC138
+- "Por aqui em Bandópolis, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-escudeira-yordle — Escudeira Yordle
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set5/05BC145
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-pintora-de-bandopolis — Pintora de Bandópolis
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set5/05BC146
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-maga-dos-espelhos — Maga dos Espelhos
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: A · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set5/05BC151
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-viajantes-aborrecidos — Viajantes Aborrecidos
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set5/05BC152
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-monge-da-brasa — Monge da Brasa
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set5/05BC155
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-lider-nakotak — Líder Nakotak
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set5/05BC162
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-soldada-de-bandopolis — Soldada de Bandópolis
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set5/05BC167
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-desbravador-yordle — Desbravador Yordle
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set5/05BC179
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-bardos-barulhentos — Bardos Barulhentos
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set5/05BC184
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-conchianos-curiosos — Conchianos Curiosos
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala direta de morador de Bandópolis, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05BC188
+- "Por aqui em Bandópolis, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-mechapresentador-da-arena — Mechapresentador da Arena
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set5/05BC190
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-gemeos-bombardeiros — Gêmeos Bombardeiros
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set5/05BC192
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-inspetor-de-seguranca — Inspetor de Segurança
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set5/05BC212
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-ferreiro-yordle — Ferreiro Yordle
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set5/05BC235
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-vigia-marai — Vigia Marai
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set5/05BW001
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-aventureiro-saltareias — Aventureiro Saltareias
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set5/05BW002
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-avatar-das-mares — Avatar das Marés
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set5/05BW004
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-guarda-abissal — Guarda Abissal
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set5/05BW008
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-grande-mae-marai — Grande Mãe Marai
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set5/05BW010
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-almirante-shelly — Almirante Shelly
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set5/05BW011
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-cantora-marai — Cantora Marai
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set5/05BW013
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-gorlith-o-inescalavel — Gorlith, o Inescalável
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: S · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05DE003
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-escultora-de-durand — Escultora de Durand
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05DE010
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-asalonga-de-petricita — Asalonga de Petricita
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05DE012
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-pupila-de-durand — Pupila de Durand
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05DE014
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-arquiteto-de-durand — Arquiteto de Durand
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05DE019
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-xama-trevoguari — Xamã Trevoguari
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05FR001
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-xama-mamute — Xamã Mamute
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05FR002
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-errante-vulpina — Errante Vulpina
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05FR004
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-ossividente — Ossividente
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05FR005
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-orador-das-presas — Orador das Presas
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05FR006
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-vidente-hyara — Vidente Hyara
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05FR012
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-ira-de-freljord — Ira de Freljord
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05FR014
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-guardia-do-arvoredo — Guardiã do Arvoredo
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05IO001
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-ancestral-sem-rumo — Ancestral Sem Rumo
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05IO003
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-cantaventos — Cantaventos
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05IO020
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-matriarca-caudamanto — Matriarca Caudamanto
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05IO025
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-os-lamentados — Os Lamentados
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: E · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05IO026
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-camphor-a-duvida — Camphor, a Dúvida
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05MT004
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-idealizador-de-sagas — Idealizador de Sagas
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05MT005
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-mistica-cega — Mística Cega
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05MT010
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-colosso-liberto — Colosso Liberto
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05MT012
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-iula — Iula
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05MT013
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-nobre-rebelde — Nobre Rebelde
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05NX002
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-medico-sepulcral — Médico Sepulcral
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05NX004
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-belicista-ancestral — Belicista Ancestral
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05NX005
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-granadeiro-renascido — Granadeiro Renascido
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05NX006
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-alma-perdida — Alma Perdida
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05NX009
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-cavaleiro-caido — Cavaleiro Caído
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05NX013
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-desafiador-caido — Desafiador Caído
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05NX015
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-a-senhora-do-sangue — A Senhora do Sangue
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05NX016
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-esquadrao-policial — Esquadrão Policial
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set5/05PZ004
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-policial-infiltrado — Policial Infiltrado
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set5/05PZ009
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-arquivista-da-delegacia — Arquivista da Delegacia
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set5/05PZ012
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-corina-mestra-do-crime — Corina, Mestra do Crime
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set5/05PZ014
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-motoqueira-da-justica — Motoqueira da Justiça
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set5/05PZ015
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-financista-dos-ferros — Financista dos Ferros
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set5/05PZ024
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-chefe-da-forja — Chefe da Forja
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: E · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set5/05PZ025
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-cruza-ceu-dos-ferros — Cruza-céu dos Ferros
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set5/05PZ028
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-portador-hextec — Portador Hextec
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (TECNOLÓGICO), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set5/05PZ029
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-albus-ferros — Albus Ferros
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: A · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set5/05PZ031
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-raxinim-fedorento — Raxinim Fedorento
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: E · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set5/05PZ035
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-errante-das-ruinas — Errante das Ruínas
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05SH002
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-devoto-eterno — Devoto Eterno
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05SH011
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-vidente-das-areias — Vidente das Areias
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05SH015
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-acolito-ruinoso — Acólito Ruinoso
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05SH016
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-arauta-do-mago — Arauta do Mago
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05SH017
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-vigilante-das-ilhas — Vigilante das Ilhas
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05SI004
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-sentinela-ixtalense — Sentinela Ixtalense
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: B · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05SI008
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-dess-e-ada — Dess e Ada
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: A · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05SI010
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-sentinela-prodigio — Sentinela Prodígio
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: E · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05SI011
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-sentinela-solari — Sentinela Solari
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05SI012
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-guardioes-da-nevoa — Guardiões da Névoa
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: B · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05SI013
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-sentinela-buhru — Sentinela Buhru
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set5/05SI015
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-byrdo-tocante-de-sinos — Byrdo, Tocante de Sinos
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala direta de morador de Bandópolis, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6/06BC026
+- "Por aqui em Bandópolis, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-maduli-guarda-do-portao — Maduli, Guarda do Portão
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala direta de morador de Bandópolis, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6/06BC031
+- "Por aqui em Bandópolis, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-paparo-o-grande — Paparo, o Grande
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set6/06BC036
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-idolo-vigilante — Ídolo Vigilante
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: E · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set6/06BW007
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-lider-buhru — Líder Buhru
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set6/06BW009
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-nagacaburos — Nagacáburos
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: A · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set6/06BW011
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-vigia-buhru — Vigia Buhru
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set6/06BW016
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-steem — Steem
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set6/06BW018
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-a-voz-do-mar — A Voz do Mar
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set6/06BW035
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-rato-do-cais — Rato do Cais
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set6/06BW036
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-lorde-eldred-lider-dos-cacadores-de-magos — Lorde Eldred, Líder dos Caçadores de Magos
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6/06DE038
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-revna-a-guardia-mitologica — Revna, a Guardiã Mitológica
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6/06FR028
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-a-contrarregra — A Contrarregra
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6/06IO003
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-a-criadora — A Criadora
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6/06IO004
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-estudante-kinkou — Estudante Kinkou
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: chakra · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Ordem Kinkou (`chakra`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6/06IO035
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-esmus-sopro-do-mundo — Esmus, Sopro do Mundo
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6/06MT029
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-a-luz-sinuosa — A Luz Sinuosa
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: A · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6/06MT038
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-estrelacornio-solari — Estrelacórnio Solari
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6/06MT044
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-a-monitora — A Monitora
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6/06NX008
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-cinzento-em-cativeiro — Cinzento em Cativeiro
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6/06NX009
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-estudante-manalma — Estudante Manalma
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6/06NX015
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-lorde-jubalarga — Lorde Jubalarga
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6/06NX024
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-desertor-da-legiao — Desertor da Legião
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6/06NX030
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-solidao — Solidão
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set6/06PZ025
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-imperfeccionista-maligna — Imperfeccionista Maligna
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set6/06PZ042
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-voidling — Voidling
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6/06SH007
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-ancia-belvethiana — Anciã Belvethiana
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6/06SH008
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-detonadora-do-vazio — Detonadora do Vazio
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6/06SH010
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-arauto-do-enxame — Arauto do Enxame
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6/06SH016
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-dominacao — Dominação
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6/06SH034
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-definharra-baccai — Definharra Baccai
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6/06SH037
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-eternas-dancarinas — Eternas Dançarinas
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: B · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6/06SI013
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-anfitriao-animado — Anfitrião Animado
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: E · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6/06SI016
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-vora — Vora
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6/06SI018
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-sultur — Sultur
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6/06SI019
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-amante-espectral — Amante Espectral
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6/06SI022
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-regente-das-nevoas — Regente das Névoas
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6/06SI026
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-mordomo-espectral — Mordomo Espectral
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6/06SI028
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-cultista-florente — Cultista Florente
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (CULTISTA), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala baixa e arrastada, puxando presságio e pacto antigo. Gesto: Encosta os dedos no metal frio em silêncio.
+**Fonte:** lor/set6cde/06BC028
+- "O aço antigo não pede permissão para cobrar o preço."
+
+## RUN-CRT-metamorfos-curiosos — Metamorfos Curiosos
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala direta de morador de Bandópolis, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6cde/06BC042
+- "Por aqui em Bandópolis, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-atiradora-de-bananas — Atiradora de Bananas
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set6cde/06BC051
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-cultista-buhru — Cultista Buhru
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: E · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (CULTISTA), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala baixa e arrastada, puxando presságio e pacto antigo. Gesto: Encosta os dedos no metal frio em silêncio.
+**Fonte:** lor/set6cde/06BW026
+- "O aço antigo não pede permissão para cobrar o preço."
+
+## RUN-CRT-naufrago-piltovense — Náufrago Piltovense
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (MESTRE DE ARMAS), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set6cde/06BW029
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-marai-arteira — Marai Arteira
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set6cde/06BW047
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-cozinheiro-de-combate — Cozinheiro de Combate
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (MESTRE DE ARMAS), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6cde/06DE006
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-desertora-dos-cavaleiros-patrulheiros — Desertora dos Cavaleiros-Patrulheiros
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (CULTISTA), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala baixa e arrastada, puxando presságio e pacto antigo. Gesto: Encosta os dedos no metal frio em silêncio.
+**Fonte:** lor/set6cde/06DE010
+- "O aço antigo não pede permissão para cobrar o preço."
+
+## RUN-CRT-cacadora-viuva — Caçadora Viúva
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6cde/06DE019
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-recruta-benevolente — Recruta Benevolente
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6cde/06DE025
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-cavaleiro-patrulheiro-zeloso — Cavaleiro-Patrulheiro Zeloso
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6cde/06DE027
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-harpia-maldissangue — Harpia Maldissangue
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6cde/06DE028
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-elkin-inabalavel — Elkin Inabalável
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6cde/06DE029
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-texurso-seguranca — Texurso Segurança
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (ELITE), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala ereta e disciplinada de guarda de Demacia. Gesto: Alinha o escudo antes de responder.
+**Fonte:** lor/set6cde/06DE048
+- "Ordem limpa evita metade dos enterros no cais."
+
+## RUN-CRT-ferreira-aprendiz — Ferreira Aprendiz
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6cde/06FR004
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-reparador-sangue-da-fornalha — Reparador Sangue da Fornalha
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6cde/06FR008
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-ferreiro-perito — Ferreiro Perito
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6cde/06FR009
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-artesa-aprimorada — Artesã Aprimorada
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6cde/06FR012
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-cultista-do-vale-de-gelo — Cultista do Vale de Gelo
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (CULTISTA), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala baixa e arrastada, puxando presságio e pacto antigo. Gesto: Encosta os dedos no metal frio em silêncio.
+**Fonte:** lor/set6cde/06FR017
+- "O aço antigo não pede permissão para cobrar o preço."
+
+## RUN-CRT-colosso-forjado — Colosso Forjado
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6cde/06FR023
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-lesmamute-felpudo — Lesmamute Felpudo
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6cde/06FR027
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-vigia-das-tribos — Vigia das Tribos
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: S · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6cde/06FR040
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-discipula-de-doran — Discípula de Doran
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6cde/06IO001
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-jun-a-prodigio — Jun, a Prodígio
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6cde/06IO011
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-discipulo-vastayes — Discípulo Vastayês
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: E · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6cde/06IO014
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-a-testemunha — A Testemunha
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6cde/06IO015
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-evocadora-de-dragoes — Evocadora de Dragões
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6cde/06IO016
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-fanatico-da-lamina-sombria — Fanático da Lâmina Sombria
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (CULTISTA), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala baixa e arrastada, puxando presságio e pacto antigo. Gesto: Encosta os dedos no metal frio em silêncio.
+**Fonte:** lor/set6cde/06IO025
+- "O aço antigo não pede permissão para cobrar o preço."
+
+## RUN-CRT-o-espirito-do-wuju — O Espírito do Wuju
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6cde/06IO029
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-caudalonga-navori — Caudalonga Navori
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6cde/06IO039
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-melodia-celeste — Melodia Celeste
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6cde/06IO044
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-pastor-errante — Pastor Errante
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (MESTRE DE ARMAS), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6cde/06MT004
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-mensageiro-alado — Mensageiro Alado
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6cde/06MT016
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-clerigo-divino — Clérigo Divino
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6cde/06MT017
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-guardiao-da-lei — Guardião da Lei
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6cde/06MT018
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-mihira-o-aspecto-da-justica — Mihira, o Aspecto da Justiça
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6cde/06MT031
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-cultista-lunari — Cultista Lunari
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (CULTISTA), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala baixa e arrastada, puxando presságio e pacto antigo. Gesto: Encosta os dedos no metal frio em silêncio.
+**Fonte:** lor/set6cde/06MT032
+- "O aço antigo não pede permissão para cobrar o preço."
+
+## RUN-CRT-xolaani-a-tecela-de-sangue — Xolaani, a Tecelã de Sangue
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: A · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (DARKIN), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala baixa e arrastada, puxando presságio e pacto antigo. Gesto: Encosta os dedos no metal frio em silêncio.
+**Fonte:** lor/set6cde/06MT035
+- "O aço antigo não pede permissão para cobrar o preço."
+
+## RUN-CRT-artesa-generosa — Artesã Generosa
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6cde/06MT053
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-desertor-noxiano — Desertor Noxiano
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (CULTISTA), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala baixa e arrastada, puxando presságio e pacto antigo. Gesto: Encosta os dedos no metal frio em silêncio.
+**Fonte:** lor/set6cde/06NX019
+- "O aço antigo não pede permissão para cobrar o preço."
+
+## RUN-CRT-pescadora-ioniana — Pescadora Ioniana
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (MESTRE DE ARMAS), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6cde/06NX023
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-escudeiro-runico — Escudeiro Rúnico
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6cde/06NX036
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-cultista-ambicioso — Cultista Ambicioso
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (CULTISTA), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala baixa e arrastada, puxando presságio e pacto antigo. Gesto: Encosta os dedos no metal frio em silêncio.
+**Fonte:** lor/set6cde/06PZ007
+- "O aço antigo não pede permissão para cobrar o preço."
+
+## RUN-CRT-acusticista — Acusticista
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set6cde/06PZ010
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-presidente-do-fa-clube — Presidente do Fã-clube
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set6cde/06PZ014
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-seguranca-zaunita — Segurança Zaunita
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set6cde/06PZ019
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-bolota-o-hextecnico — Bolota, o Hextécnico
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: E · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set6cde/06PZ020
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-a-diva-de-zaun — A Diva de Zaun
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: A · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set6cde/06PZ036
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-baccai-esquecido — Baccai Esquecido
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: E · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (CULTISTA), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala baixa e arrastada, puxando presságio e pacto antigo. Gesto: Encosta os dedos no metal frio em silêncio.
+**Fonte:** lor/set6cde/06SH005
+- "O aço antigo não pede permissão para cobrar o preço."
+
+## RUN-CRT-pastora-de-pedregursos — Pastora de Pedregursos
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6cde/06SH051
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-sacerdotisa-da-luz-do-deserto — Sacerdotisa da Luz do Deserto
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6cde/06SH055
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-fireth-a-ceifadora-das-areias — Fireth, a Ceifadora das Areias
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (MESTRE DE ARMAS), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6cde/06SI003
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-guardia-da-caixa — Guardiã da Caixa
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (CULTISTA), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala baixa e arrastada, puxando presságio e pacto antigo. Gesto: Encosta os dedos no metal frio em silêncio.
+**Fonte:** lor/set6cde/06SI006
+- "O aço antigo não pede permissão para cobrar o preço."
+
+## RUN-CRT-prodigio-redimido — Prodígio Redimido
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6cde/06SI038
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-vigilante-do-vale-enluarado — Vigilante do Vale Enluarado
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6cde/06SI041
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-cavaleiro-imortal — Cavaleiro Imortal
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: B · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6cde/06SI042
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-vigilante-determinado — Vigilante Determinado
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set6cde/06SI046
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-produtor-perfido — Produtor Pérfido
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set7/07BW001
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-trombadinha — Trombadinha
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: E · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set7/07BW003
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-a-corte-do-rei — A Corte do Rei
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: A · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set7/07BW004
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-anjinho — Anjinho
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set7/07BW013
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-pablo-cinco-socos — Pablo Cinco-Socos
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set7/07BW014
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-babs-delirante — Babs Delirante
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set7/07BW018
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-corsaria-ousada — Corsária Ousada
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set7/07BW021
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-inferna — Inferna
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set7/07BW025
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-pai-furia — Pai Fúria
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set7/07BW027
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-nukkle — Nukkle
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set7/07BW040
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-bastiao-de-servos — Bastião de Servos
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set7/07FR005
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-ferreira-inovadora — Ferreira Inovadora
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (MESTRE DE ARMAS), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set7/07FR009
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-contadora-cuidadosa — Contadora Cuidadosa
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set7/07IO009
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-seguranca-temporario — Segurança Temporário
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set7/07IO012
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-profissional-da-arena — Profissional da Arena
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set7/07IO013
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-mestre-bingwen-o-analista — Mestre Bingwen, o Analista
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set7/07IO014
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-mixologista-cativante — Mixologista Cativante
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set7/07IO019
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-veterano — Veterano
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set7/07IO023
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-filhote-cosmico — Filhote Cósmico
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set7/07MT003
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-estudioso-imolado — Estudioso Imolado
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set7/07MT007
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-demolidora-destemida — Demolidora Destemida
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set7/07NX001
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-artifice-astuta — Artífice Astuta
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set7/07NX004
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-capita-indari — Capitã Indari
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (MESTRE DE ARMAS), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set7/07NX005
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-cavalheiro-cortes — Cavalheiro Cortês
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set7/07NX006
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-elegancia-afiada — Elegância Afiada
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set7/07NX008
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-a-dama-saqueadora — A Dama Saqueadora
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set7/07NX015
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-relologi-aprimorado — Relologi Aprimorado
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set7/07PZ009
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-comerciante-de-bombas-de-clarao — Comerciante de Bombas de Clarão
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set7/07PZ017
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-guardiao-do-segredo — Guardião do Segredo
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set7/07SH018
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-general-das-areias-caidas — General das Areias Caídas
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: A · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set7/07SH023
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-senhor-catatreco — Senhor Catatreco
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala direta de morador de Bandópolis, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set7b/07BC020
+- "Por aqui em Bandópolis, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-grinzo-o-principe-dragao — Grinzo, o Príncipe Dragão
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (DRAGÃO), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set7b/07BW039
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-cacador-do-conves — Caçador do Convés
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (FELINO), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set7b/07BW042
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-cacador-de-magos-novato — Caçador de Magos Novato
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set7b/07DE011
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-sargento-fiscalizador — Sargento Fiscalizador
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (ELITE), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala ereta e disciplinada de guarda de Demacia. Gesto: Alinha o escudo antes de responder.
+**Fonte:** lor/set7b/07DE014
+- "Ordem limpa evita metade dos enterros no cais."
+
+## RUN-CRT-balen-o-benevolente — Balen, o Benevolente
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set7b/07DE016
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-ingvar-a-jovem — Ingvar, a Jovem
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set7b/07FR015
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-oraculo-que-tudo-ve — Oráculo Que Tudo Vê
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set7b/07IO043
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-airis — Airis
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set7b/07IO049
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-amantes-desafortunados — Amantes Desafortunados
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set7b/07MT006
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-capitao-kalrix — Capitão Kalrix
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set7b/07NX028
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-lagartuagem-quimtec — Lagartuagem Quimtec
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set7b/07PZ019
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-furtivista-de-dirigivel — Furtivista de Dirigível
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set7b/07SH003
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-magnata-magnanimo — Magnata Magnânimo
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: A · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set7b/07SH005
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-vingador-vastayes — Vingador Vastayês
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set7b/07SH009
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-soldado-adaptavel — Soldado Adaptável
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set7b/07SH039
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-porcourico — Porcouriço
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set7b/07SH040
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-parofante-grandioso — Parofante Grandioso
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set7b/07SH043
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-espectreva-proliferante — Espectreva Proliferante
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: E · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set7b/07SI013
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-skip-o-rei-do-recife — Skip, o "Rei do Recife"
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala direta de morador de Bandópolis, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set8/08BC002
+- "Por aqui em Bandópolis, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-pioneira-dos-portais — Pioneira dos Portais
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set8/08BC006
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-timoneiro-experiente — Timoneiro Experiente
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: A · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set8/08BW009
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-o-dancarino-das-mares — O Dançarino das Marés
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set8/08BW015
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-vikrash-o-exuberante — Vikrash, o Exuberante
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set8/08BW023
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-mestre-vigia — Mestre Vigia
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: E · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set8/08BW025
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-devoto-do-desafio — Devoto do Desafio
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set8/08BW026
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-polvaventureiro — Polvaventureiro
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set8/08BW028
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-crupie-honesto — Crupiê Honesto
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set8/08BW037
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-dancarina-dos-chakrans — Dançarina dos Chakrans
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set8/08BW038
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-pioneiro-erudito — Pioneiro Erudito
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set8/08DE006
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-aliado-dos-dragoes — Aliado dos Dragões
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set8/08DE013
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-inquisidor-dos-cacadores-de-magos — Inquisidor dos Caçadores de Magos
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set8/08DE017
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-o-martim-pescador — O Martim-Pescador
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: S · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set8/08DE022
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-profetisa-de-valhir — Profetisa de Valhir
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set8/08FR002
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-ursine-berserker — Ursine Berserker
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set8/08FR003
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-caprina-chamabrasas — Caprina Chamabrasas
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set8/08FR011
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-berserker-vinculamina — Berserker Vinculâmina
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set8/08FR033
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-adnere-o-confiavel — Adnere, o Confiável
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set8/08IO019
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-espiritos-maritimos-saltitantes — Espíritos Marítimos Saltitantes
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set8/08IO023
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-mihira-aspecto-ascendente — Mihira, Aspecto Ascendente
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: A · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set8/08MT005
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-protetor-velado — Protetor Velado
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set8/08MT009
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-lisa-e-dolly — Lisa e Dolly
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set8/08MT015
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-conjurador-do-olho-rubi — Conjurador do Olho-Rubi
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set8/08MT024
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-adorante-de-dragoes-ottrani — Adorante de Dragões Ottrani
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set8/08MT031
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-conjurador-acorrentado — Conjurador Acorrentado
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set8/08MT045
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-lorde-mallat — Lorde Mallat
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set8/08NX009
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-obtentor-armado — Obtentor Armado
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set8/08NX012
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-diretora-telsi — Diretora Telsi
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set8/08NX014
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-legionario-de-ferro — Legionário de Ferro
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set8/08NX024
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-revena-terebrado — Revenã Terebrado
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set8/08NX025
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-iascylla-acrostolio-das-profundezas — Iascylla, Acrostólio das Profundezas
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set8/08PZ006
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-maryam-a-protetora-do-templo — Maryam, a Protetora do Templo
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set8/08PZ008
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-marinheiro-ventonato — Marinheiro Ventonato
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set8/08PZ018
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-eolinuvem-glorioso — Eolinuvem Glorioso
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set8/08PZ020
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-peixeiro-picareta — Peixeiro Picareta
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set8/08PZ024
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-bocarra-dunesco — Bocarra-Dunesco
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set8/08SH002
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-general-das-dunas — General das Dunas
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (ELITE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala ereta e disciplinada de guarda de Shurima. Gesto: Alinha o escudo antes de responder.
+**Fonte:** lor/set8/08SH004
+- "Ordem limpa evita metade dos enterros no cais."
+
+## RUN-CRT-defensores-do-disco-solar — Defensores do Disco Solar
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (ELITE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala ereta e disciplinada de guarda de Shurima. Gesto: Alinha o escudo antes de responder.
+**Fonte:** lor/set8/08SH005
+- "Ordem limpa evita metade dos enterros no cais."
+
+## RUN-CRT-barbara-a-cacadora-de-reliquias — Barbara, a Caçadora de Relíquias
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (RÉPTIL), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set8/08SH012
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-espectros-agrilhoados — Espectros Agrilhoados
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: E · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set8/08SI003
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-legiao-dos-desgarrados — Legião dos Desgarrados
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set8/08SI007
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-amalgama-de-ritos-vis — Amálgama de Ritos Vis
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: B · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set8/08SI015
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-espectrografo — Espectrógrafo
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set8/08SI018
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-sinuoso-solitario — Sinuoso Solitário
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set8/08SI021
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-cultista-do-aperto-mortal — Cultista do Aperto Mortal
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set8/08SI026
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-caniferrus-espectral — Caniferrus Espectral
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: B · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set8/08SI037
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-tio-milty — Tio Milty
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set9/09BC002
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-presente-grotesco — Presente Grotesco
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala direta de morador de Bandópolis, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set9/09BC003
+- "Por aqui em Bandópolis, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-sossega-o-facho — Sossega o Facho
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set9/09BC004
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-prefeito-bombadao — Prefeito Bombadão
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala rápida e curiosa típica de Bandópolis, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set9/09BC006
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-espiritos-melancolicos — Espíritos Melancólicos
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala direta de morador de Bandópolis, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set9/09BC011
+- "Por aqui em Bandópolis, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-sombra — Sombra
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: B · sistema: chakra · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Bandópolis (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Bandópolis, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Árvore-Mãe de Bandópolis
+**Facção:** Bandópolis
+**Escola e sistema:** Ordem das Sombras (`chakra`)
+**Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
+**Voz:** Jeito: Fala direta de morador de Bandópolis, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set9/09BC018
+- "Por aqui em Bandópolis, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-devoto-dedicado — Devoto Dedicado
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: E · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Águas de Sentina (Morador ou combatente local), presente nas rotas de East Blue.
+**Aparência:** Traços e trajes práticos de Águas de Sentina, marcados pelo ofício e pelo clima de East Blue.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
+**Voz:** Jeito: Fala rouca de taverna e negócio rápido de doca. Gesto: Bate uma moeda no balcão enquanto avalia o barco.
+**Fonte:** lor/set9/09BW028
+- "Ou paga a dívida antes da vazante, ou o mar cobra com juros."
+
+## RUN-CRT-luminispirito — Luminispírito
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set9/09DE029
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-jarro-plumaluz — Jarro Plumaluz
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set9/09DE031
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-espiritinhos — Espiritinhos
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set9/09DE033
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-espiritos-arboreos — Espíritos Arbóreos
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set9/09DE036
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-cacador-de-magos-estrambolico — Caçador de Magos Estrambólico
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set9/09DE040
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-alina-sonhaluz — Alina Sonhaluz
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Demacia (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Demacia, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Grande Cidade de Demacia
+**Facção:** Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
+**Voz:** Jeito: Fala direta de morador de Demacia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set9/09DE045
+- "Por aqui em Demacia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-brynhir-cantotrovejante — Brynhir Cantotrovejante
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Freljord (Morador ou combatente local), presente nas rotas de North Blue.
+**Aparência:** Traços e trajes práticos de Freljord, marcados pelo ofício e pelo clima de North Blue.
+**Ilha:** Terras Avarosanas
+**Facção:** Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
+**Voz:** Jeito: Fala direta de morador de Freljord, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set9/09FR014
+- "Por aqui em Freljord, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-jardineira-ophelis — Jardineira Ophelis
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set9/09IO046
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-mae-espirito — Mãe-Espírito
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set9/09IO048
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-dona-raiz — Dona Raiz
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set9/09IO053
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-fadinha-floral — Fadinha Floral
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ionia (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ionia, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Placidium de Navori
+**Facção:** Ionia
+**Escola e sistema:** Estilo Wuju (`reiatsu`)
+**Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
+**Voz:** Jeito: Fala direta de morador de Ionia, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set9/09IO055
+- "Por aqui em Ionia, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-sonhadora-da-cancao-draconica — Sonhadora da Canção Dracônica
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Monte Targon (Morador ou combatente local), presente nas rotas de Ilhas do Céu.
+**Aparência:** Traços e trajes práticos de Monte Targon, marcados pelo ofício e pelo clima de Ilhas do Céu.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: Fala direta de morador de Monte Targon, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set9/09MT005
+- "Por aqui em Monte Targon, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-domador-de-yetis — Domador de Yetis
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Noxus (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Noxus, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
+**Voz:** Jeito: Fala direta de morador de Noxus, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set9/09NX032
+- "Por aqui em Noxus, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-cartografia-alada — Cartografia Alada
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Piltover (Morador ou combatente local), presente nas rotas de West Blue.
+**Aparência:** Traços e trajes práticos de Piltover, marcados pelo ofício e pelo clima de West Blue.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
+**Voz:** Jeito: Fala ligeira cheia de nomes de ferramenta e pressa de oficina. Gesto: Limpa a graxa da manga antes de apontar.
+**Fonte:** lor/set9/09PZ045
+- "Se a peça não chiar na terceira volta, o ajuste ainda não fechou."
+
+## RUN-CRT-reconstrutora-do-imperio — Reconstrutora do Império
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Shurima (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Shurima, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
+**Voz:** Jeito: Fala direta de morador de Shurima, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set9/09SH010
+- "Por aqui em Shurima, quem ignora o aviso do cais paga na volta."
+
+## RUN-CRT-tristalio — Tristálio
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (YORDLE), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala rápida e curiosa típica de Ilhas das Sombras, com humor leve. Gesto: Ajusta o chapéu antes de começar.
+**Fonte:** lor/set9/09SI014
+- "Se esse caminho tem fumaça ou barulho, vale dar uma espiada."
+
+## RUN-CRT-kharox — Kharox
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: B · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+**Papel:** Figura de Ilhas das Sombras (Morador ou combatente local), presente nas rotas de Grand Line.
+**Aparência:** Traços e trajes práticos de Ilhas das Sombras, marcados pelo ofício e pelo clima de Grand Line.
+**Ilha:** Helia Arruinada (Ilhas das Sombras)
+**Facção:** Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
+**Voz:** Jeito: Fala direta de morador de Ilhas das Sombras, ligada à rotina e aos perigos da ilha. Gesto: Olha o vento e as amarras antes de responder.
+**Fonte:** lor/set9/09SI017
+- "Por aqui em Ilhas das Sombras, quem ignora o aviso do cais paga na volta."
+
+
+# Personagens originais de Runeterra
+
+## RUN-ORI-branca-do-casco-de-pedra — Branca do Casco de Pedra
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_ORIGINAIS`
+**Papel:** Pedreira de petricita que testa casco de navio com pó branco antes de liberar saída.
+**Aparência:** Mãos cobertas de giz branco e avental de couro pesado sobre túnica azul limpa.
+**Ilha:** Porto de Prata
+**Facção:** Civil / oficio de Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Convive diariamente com os moradores e visitantes de Porto de Prata.
+**Voz:** Jeito: fala direta e prática do próprio dia em Demacia. Gesto: mantém as ferramentas à mão enquanto observa.
+**Fonte:** original (adaptação)
+- "Poeira branca não esconde rachadura. Mostra o convés inteiro antes do sino."
+
+## RUN-ORI-tadeu-alvorada — Tadeu Alvorada
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_ORIGINAIS`
+**Papel:** Escudeiro novo que patrulha a estrada do moinho com medo de errar o relatório.
+**Aparência:** Armadura clara polida grande demais nos ombros e olhos atentos.
+**Ilha:** Alta Prata
+**Facção:** Civil / oficio de Demacia
+**Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
+**Laços:** Convive diariamente com os moradores e visitantes de Alta Prata.
+**Voz:** Jeito: fala direta e prática do próprio dia em Demacia. Gesto: mantém as ferramentas à mão enquanto observa.
+**Fonte:** original (adaptação)
+- "A ronda só termina quando o último carro de trigo fecha o portão."
+
+## RUN-ORI-helena-cordeiro — Helena Cordeiro
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: E · sistema: mana · coleção: RUNETERRA_ORIGINAIS`
+**Papel:** Costureira jovem que esconde pequenas faíscas úteis enquanto cerze velas de barco.
+**Aparência:** Xale cinza modesto, agulha de osso e trança clara sempre presa.
+**Ilha:** Fossbarrow
+**Facção:** Civil / oficio de Demacia
+**Escola e sistema:** Magia de Petricita e Luz de Demacia (`mana`)
+**Laços:** Convive diariamente com os moradores e visitantes de Fossbarrow.
+**Voz:** Jeito: fala direta e prática do próprio dia em Demacia. Gesto: mantém as ferramentas à mão enquanto observa.
+**Fonte:** original (adaptação)
+- "Não é feitiço, é só nó bem dado... e talvez um pouco de sorte na lamparina."
+
+## RUN-ORI-severo-lamina-rubra — Severo Lâmina-Rubra
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_ORIGINAIS`
+**Papel:** Sargento veterano que treina recrutas no quebra-mar com espada sem fio.
+**Aparência:** Cicatriz no queixo, peitoral escuro arranhado e capa vermelha desbotada.
+**Ilha:** Bastião Imortal (Noxus)
+**Facção:** Civil / oficio de Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Convive diariamente com os moradores e visitantes de Bastião Imortal (Noxus).
+**Voz:** Jeito: fala direta e prática do próprio dia em Noxus. Gesto: mantém as ferramentas à mão enquanto observa.
+**Fonte:** original (adaptação)
+- "Se o pé escorregar no cais, o machado não te segura. Tenta de novo."
+
+## RUN-ORI-vanda-de-rokrund — Vanda de Rokrund
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_ORIGINAIS`
+**Papel:** Ferreira de correntes navais que prefere vender para quem não perde guerra.
+**Aparência:** Braços fortes sujos de fuligem, cabelo raspado de lado e pinça pesada.
+**Ilha:** Rokrund
+**Facção:** Civil / oficio de Noxus
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Convive diariamente com os moradores e visitantes de Rokrund.
+**Voz:** Jeito: fala direta e prática do próprio dia em Noxus. Gesto: mantém as ferramentas à mão enquanto observa.
+**Fonte:** original (adaptação)
+- "Aço ruim afunda navio antes do canhão. Pesa esta liga primeiro."
+
+## RUN-ORI-dario-da-garca-preta — Dário da Garça Preta
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: arsenal_vigilante · coleção: RUNETERRA_ORIGINAIS`
+**Papel:** Vigia de mastro que anota barcos estrangeiros escondido atrás da fumaça.
+**Aparência:** Casaco grosso de lã escura, luneta rachada e bigode fino.
+**Ilha:** Posto Naval Noxiano de Freljord
+**Facção:** Civil / oficio de Noxus
+**Escola e sistema:** Tiro de Precisão e Pistoleiros de Sentina (`arsenal_vigilante`)
+**Laços:** Convive diariamente com os moradores e visitantes de Posto Naval Noxiano de Freljord.
+**Voz:** Jeito: fala direta e prática do próprio dia em Noxus. Gesto: mantém as ferramentas à mão enquanto observa.
+**Fonte:** original (adaptação)
+- "Quem atraca sem bandeira no gelo paga o dobro em lenha ou em resposta."
+
+## RUN-ORI-kaelen-vento-calmo — Kaelen Vento-Calmo
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: respiracao · coleção: RUNETERRA_ORIGINAIS`
+**Papel:** Espadachim de Ionia que ensina postura e fôlego para jovens pescadores sem cobrar moeda.
+**Aparência:** Quimono claro remendado, cabelo preso baixo e espada de treino presa por pano.
+**Ilha:** Porto de Weh'le
+**Facção:** Civil / oficio de Ionia
+**Escola e sistema:** Escola do Vento (`respiracao`)
+**Laços:** Convive diariamente com os moradores e visitantes de Porto de Weh'le.
+**Voz:** Jeito: fala direta e prática do próprio dia em Ionia. Gesto: mantém as ferramentas à mão enquanto observa.
+**Fonte:** original (adaptação)
+- "A onda avisa três segundos antes de quebrar. Respira junto com ela."
+
+## RUN-ORI-yumi-das-folhas-de-sal — Yumi das Folhas de Sal
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: chakra · coleção: RUNETERRA_ORIGINAIS`
+**Papel:** Artesã de papel encerado que resiste à chuva e segura alertas nos postes da praia.
+**Aparência:** Dedos manchados de tinta preta, lenço verde e sorriso calmo.
+**Ilha:** Placidium de Navori
+**Facção:** Civil / oficio de Ionia
+**Escola e sistema:** Selos de Barreira de Ionia (`chakra`)
+**Laços:** Convive diariamente com os moradores e visitantes de Placidium de Navori.
+**Voz:** Jeito: fala direta e prática do próprio dia em Ionia. Gesto: mantém as ferramentas à mão enquanto observa.
+**Fonte:** original (adaptação)
+- "Selo torto cai no primeiro vento de leste. Deixa secar à sombra."
+
+## RUN-ORI-soren-tranca-de-sino — Soren Trança-de-Sino
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: ki · coleção: RUNETERRA_ORIGINAIS`
+**Papel:** Cozinheiro e aprendiz de monge que carrega panelas pesadas sem balançar os ombros.
+**Aparência:** Túnica simples cor de ocre, cabelos em trança curta e sandálias de corda.
+**Ilha:** Santuário de Shojin
+**Facção:** Civil / oficio de Ionia
+**Escola e sistema:** Monges de Shojin (`ki`)
+**Laços:** Convive diariamente com os moradores e visitantes de Santuário de Shojin.
+**Voz:** Jeito: fala direta e prática do próprio dia em Ionia. Gesto: mantém as ferramentas à mão enquanto observa.
+**Fonte:** original (adaptação)
+- "Sopa quente antes da luta dobra a paciência de qualquer barco."
+
+## RUN-ORI-bjorn-quebra-gelo — Bjorn Quebra-Gelo
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_ORIGINAIS`
+**Papel:** Carpinteiro naval especialista em reforçar proas para rasgar gelo fino no inverno.
+**Aparência:** Barba loura congelada nas pontas, casaco de pele grossa e machado curto.
+**Ilha:** Rakelstake
+**Facção:** Civil / oficio de Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Convive diariamente com os moradores e visitantes de Rakelstake.
+**Voz:** Jeito: fala direta e prática do próprio dia em Freljord. Gesto: mantém as ferramentas à mão enquanto observa.
+**Fonte:** original (adaptação)
+- "Casco mole no norte não vira naufrágio, vira comida de nevasca."
+
+## RUN-ORI-astrid-da-foice-branca — Astrid da Foice Branca
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: mana · coleção: RUNETERRA_ORIGINAIS`
+**Papel:** Curandeira de tribo que usa geada leve e chá de casca para baixar febre alta.
+**Aparência:** Capa azul claro bordada, trança longa e bolsa de couro no quadril.
+**Ilha:** Terras Avarosanas
+**Facção:** Civil / oficio de Freljord
+**Escola e sistema:** Gelo Verdadeiro e Semideuses (`mana`)
+**Laços:** Convive diariamente com os moradores e visitantes de Terras Avarosanas.
+**Voz:** Jeito: fala direta e prática do próprio dia em Freljord. Gesto: mantém as ferramentas à mão enquanto observa.
+**Fonte:** original (adaptação)
+- "Quem divide fogo no inverno nunca dorme sozinho na travessia."
+
+## RUN-ORI-tarek-dente-de-foca — Tarek Dente-de-Foca
+`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_ORIGINAIS`
+**Papel:** Arpoador calado que conhece as correntes seguras entre as ilhotas de neve.
+**Aparência:** Gorro grosso de lã, luvas remendadas e olhar curto de quem mede tempestade.
+**Ilha:** Arquipélago dos Yetis
+**Facção:** Civil / oficio de Freljord
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Convive diariamente com os moradores e visitantes de Arquipélago dos Yetis.
+**Voz:** Jeito: fala direta e prática do próprio dia em Freljord. Gesto: mantém as ferramentas à mão enquanto observa.
+**Fonte:** original (adaptação)
+- "Se o vento virar para leste agora, amarra o bote antes de falar."
+
+## RUN-ORI-otavio-engrenagem — Otávio Engrenagem
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_ORIGINAIS`
+**Papel:** Relojoeiro aprendiz fascinado por peças marítimas e sempre atrasado para entrega.
+**Aparência:** Colete marrom cheio de bolsos, óculos de lupa na testa e mão limpa de pano.
+**Ilha:** Platô do Progresso (Piltover)
+**Facção:** Civil / oficio de Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Convive diariamente com os moradores e visitantes de Platô do Progresso (Piltover).
+**Voz:** Jeito: fala direta e prática do próprio dia em Piltover. Gesto: mantém as ferramentas à mão enquanto observa.
+**Fonte:** original (adaptação)
+- "Mais meia volta no parafuso e essa bússola não erra nem dentro da névoa."
+
+## RUN-ORI-camila-lente-de-vidro — Camila Lente-de-Vidro
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: arsenal_vigilante · coleção: RUNETERRA_ORIGINAIS`
+**Papel:** Inspetora minuciosa de balanças e manifestos que detesta suborno disfarçado.
+**Aparência:** Jaqueta azul escura de botões lisos, prancheta e olhar firme.
+**Ilha:** Ponte do Sol
+**Facção:** Civil / oficio de Piltover
+**Escola e sistema:** Tiro de Precisão e Pistoleiros de Sentina (`arsenal_vigilante`)
+**Laços:** Convive diariamente com os moradores e visitantes de Ponte do Sol.
+**Voz:** Jeito: fala direta e prática do próprio dia em Piltover. Gesto: mantém as ferramentas à mão enquanto observa.
+**Fonte:** original (adaptação)
+- "Peso certo não briga com selo nenhum. Abre o último caixote."
+
+## RUN-ORI-mario-do-relogio-seco — Mário do Relógio Seco
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: E · sistema: alquimia · coleção: RUNETERRA_ORIGINAIS`
+**Papel:** Escriba idoso que cataloga patentes velhas e conhece todos os inventores que faliram.
+**Aparência:** Cabelo branco ralo, manga protegida por pano preto e pena gasta.
+**Ilha:** Academia e Bairros Altos de Piltover
+**Facção:** Civil / oficio de Piltover
+**Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
+**Laços:** Convive diariamente com os moradores e visitantes de Academia e Bairros Altos de Piltover.
+**Voz:** Jeito: fala direta e prática do próprio dia em Piltover. Gesto: mantém as ferramentas à mão enquanto observa.
+**Fonte:** original (adaptação)
+- "Toda grande invenção começou queimando a mesa do sujeito que achava que sabia."
+
+## RUN-ORI-ze-do-vapor-verde — Zé do Vapor Verde
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · rank: C · sistema: alquimia · coleção: RUNETERRA_ORIGINAIS`
+**Papel:** Engenhoqueiro de Zaun que remenda válvulas de barco e filtros de ar com lata usada.
+**Aparência:** Máscara de pano no pescoço, luvas grossas de borracha e óculos verdes tortos.
+**Ilha:** Fendas Baixas de Zaun
+**Facção:** Civil / oficio de Zaun
+**Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
+**Laços:** Convive diariamente com os moradores e visitantes de Fendas Baixas de Zaun.
+**Voz:** Jeito: fala direta e prática do próprio dia em Zaun. Gesto: mantém as ferramentas à mão enquanto observa.
+**Fonte:** original (adaptação)
+- "Tosse de cano verde não mata hoje, mas não deixa ninguém correr amanhã."
+
+## RUN-ORI-nivea-lata-velha — Nívea Lata-Velha
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · rank: D · sistema: alquimia · coleção: RUNETERRA_ORIGINAIS`
+**Papel:** Sucateira esperta que sabe separar cobre bom de tubo condenado no escuro.
+**Aparência:** Cabelo curto espetado, avental cheio de bolsos e chave inglesa curta.
+**Ilha:** Calçadão do Sumidouro
+**Facção:** Civil / oficio de Zaun
+**Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
+**Laços:** Convive diariamente com os moradores e visitantes de Calçadão do Sumidouro.
+**Voz:** Jeito: fala direta e prática do próprio dia em Zaun. Gesto: mantém as ferramentas à mão enquanto observa.
+**Fonte:** original (adaptação)
+- "Não chama de lixo antes de eu olhar a rosca de dentro."
+
+## RUN-ORI-beto-garganta-de-cobre — Beto Garganta-de-Cobre
+`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · rank: B · sistema: fator_mutante · coleção: RUNETERRA_ORIGINAIS`
+**Papel:** Vigia de elevador que sobreviveu a um vazamento e agora ouve o motor chiar a três andares.
+**Aparência:** Tronco largo, voz rouca de metal e braço direito apoiado em cinta de latão.
+**Ilha:** Galerias Quimtec
+**Facção:** Civil / oficio de Zaun
+**Escola e sistema:** Mutação Quimtec e Simbiose do Vazio (`fator_mutante`)
+**Laços:** Convive diariamente com os moradores e visitantes de Galerias Quimtec.
+**Voz:** Jeito: fala direta e prática do próprio dia em Zaun. Gesto: mantém as ferramentas à mão enquanto observa.
+**Fonte:** original (adaptação)
+- "Desce devagar que o cabo da esquerda tá mais quente que o normal."
+
+## RUN-ORI-amira-da-cisterna-dourada — Amira da Cisterna Dourada
+`mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_ORIGINAIS`
+**Papel:** Guardiã de poços que mede cada caneca de água com rigor e ajuda retirantes sem barulho.
+**Aparência:** Lenço bege sobre os cabelos escuros, olhos atentos e caneca de cobre na cintura.
+**Ilha:** Nashramae
+**Facção:** Civil / oficio de Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Convive diariamente com os moradores e visitantes de Nashramae.
+**Voz:** Jeito: fala direta e prática do próprio dia em Shurima. Gesto: mantém as ferramentas à mão enquanto observa.
+**Fonte:** original (adaptação)
+- "Água desperdiçada hoje vira briga de faca antes de a lua subir."
+
+## RUN-ORI-khalid-guia-de-duna — Khalid Guia-de-Duna
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: arsenal_vigilante · coleção: RUNETERRA_ORIGINAIS`
+**Papel:** Batedor que conduz caravanas entre ruínas antigas sem acordar bicho sob a areia.
+**Aparência:** Manto leve ocre, rosto bronzeado e cajado longo de ponta fina.
+**Ilha:** Capital do Disco Solar (Shurima)
+**Facção:** Civil / oficio de Shurima
+**Escola e sistema:** Tiro de Precisão e Pistoleiros de Sentina (`arsenal_vigilante`)
+**Laços:** Convive diariamente com os moradores e visitantes de Capital do Disco Solar (Shurima).
+**Voz:** Jeito: fala direta e prática do próprio dia em Shurima. Gesto: mantém as ferramentas à mão enquanto observa.
+**Fonte:** original (adaptação)
+- "Pisa leve nas pedras mornas e nunca chuta uma moeda pela metade na areia."
+
+## RUN-ORI-samir-sombra-de-palmeira — Samir Sombra-de-Palmeira
+`mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: D · sistema: mana · coleção: RUNETERRA_ORIGINAIS`
+**Papel:** Vendedor de pão quente e tâmara salgada que escuta todo rumor que desce do rio.
+**Aparência:** Avental manchado de farinha, bigode grosso e sorriso curto.
+**Ilha:** Bel'Zhun
+**Facção:** Civil / oficio de Shurima
+**Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
+**Laços:** Convive diariamente com os moradores e visitantes de Bel'Zhun.
+**Voz:** Jeito: fala direta e prática do próprio dia em Shurima. Gesto: mantém as ferramentas à mão enquanto observa.
+**Fonte:** original (adaptação)
+- "O deserto é grande, mas a fila da padaria sabe de tudo primeiro."
+
+## RUN-ORI-liria-da-brasa-solar — Líria da Brasa Solar
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_ORIGINAIS`
+**Papel:** Sentinela solar jovem que mantém os braseiros do pátio acesos em qualquer vento.
+**Aparência:** Armadura clara polida, manto amarelo gasto e lança de ferro aquecido.
+**Ilha:** Templo Solari
+**Facção:** Civil / oficio de Monte Targon
+**Escola e sistema:** Ordem Solari (`mana`)
+**Laços:** Convive diariamente com os moradores e visitantes de Templo Solari.
+**Voz:** Jeito: fala direta e prática do próprio dia em Monte Targon. Gesto: mantém as ferramentas à mão enquanto observa.
+**Fonte:** original (adaptação)
+- "Enquanto o pátio estiver claro, nenhuma sombra descansa na escada."
+
+## RUN-ORI-ciro-do-arco-prateado — Ciro do Arco Prateado
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: A · sistema: mana · coleção: RUNETERRA_ORIGINAIS`
+**Papel:** Batedor noturno que desenha rotas seguras entre cavernas brancas nas alturas.
+**Aparência:** Capa cinza prateada, olhos calmos e pequeno arco de madeira clara.
+**Ilha:** Santuários Lunari
+**Facção:** Civil / oficio de Monte Targon
+**Escola e sistema:** Ordem Lunari (`mana`)
+**Laços:** Convive diariamente com os moradores e visitantes de Santuários Lunari.
+**Voz:** Jeito: fala direta e prática do próprio dia em Monte Targon. Gesto: mantém as ferramentas à mão enquanto observa.
+**Fonte:** original (adaptação)
+- "O sol brilha alto demais para quem precisa ouvir o passo que vem atrás."
+
+## RUN-ORI-maelo-do-degrau-frio — Maelo do Degrau Frio
+`mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: ferro_negro · coleção: RUNETERRA_ORIGINAIS`
+**Papel:** Carregador experiente que vende corda boa e conta quem desistiu no meio da subida.
+**Aparência:** Costas largas, bota de cravo e manto grosso de lã de cabra.
+**Ilha:** Aldeias Rakkor (Encosta de Targon)
+**Facção:** Civil / oficio de Monte Targon
+**Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
+**Laços:** Convive diariamente com os moradores e visitantes de Aldeias Rakkor (Encosta de Targon).
+**Voz:** Jeito: fala direta e prática do próprio dia em Monte Targon. Gesto: mantém as ferramentas à mão enquanto observa.
+**Fonte:** original (adaptação)
+- "Metade da montanha é pedra. A outra metade é orgulho pesado demais."
+
+## RUN-ORI-ines-da-lanterna-apagada — Inês da Lanterna Apagada
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: A · sistema: energia_amaldicoada · coleção: RUNETERRA_ORIGINAIS`
+**Papel:** Barqueira teimosa que resgata náufragos perto da bruma escura usando vela azul.
+**Aparência:** Capa encerada preta, trança branca cedo e lanterna de ferro no cinto.
+**Ilha:** Costa da Névoa Negra
+**Facção:** Civil / oficio de Ilhas das Sombras
+**Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
+**Laços:** Convive diariamente com os moradores e visitantes de Costa da Névoa Negra.
+**Voz:** Jeito: fala direta e prática do próprio dia em Ilhas das Sombras. Gesto: mantém as ferramentas à mão enquanto observa.
+**Fonte:** original (adaptação)
+- "Não responde a voz que chama seu nome de dentro da água. Só segura o remo."
+
+## RUN-ORI-cassio-remo-de-cinza — Cássio Remo-de-Cinza
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: B · sistema: arsenal_vigilante · coleção: RUNETERRA_ORIGINAIS`
+**Papel:** Sentinela aprendiz encarregado de lavar sal e cinza das correntes depois de cada travessia.
+**Aparência:** Sobretudo claro sujo de ferrugem, luvas curtas e pequeno caderno no bolso.
+**Ilha:** Costa da Névoa Negra
+**Facção:** Civil / oficio de Ilhas das Sombras
+**Escola e sistema:** Sentinelas da Luz e Caçadores de Feras (`arsenal_vigilante`)
+**Laços:** Convive diariamente com os moradores e visitantes de Costa da Névoa Negra.
+**Voz:** Jeito: fala direta e prática do próprio dia em Ilhas das Sombras. Gesto: mantém as ferramentas à mão enquanto observa.
+**Fonte:** original (adaptação)
+- "A neblina não esquece cheiro de culpa; troca a camisa antes de deitar."
+
+## RUN-ORI-damiao-caca-ossos — Damião Caça-Ossos
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_ORIGINAIS`
+**Papel:** Cortador de monstros marinhos que conhece o preço de cada dente no mercado negro.
+**Aparência:** Avental encerado grosso, braços marcados de sal e gancho curto no cinto.
+**Ilha:** Baía da Matança
+**Facção:** Civil / oficio de Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Convive diariamente com os moradores e visitantes de Baía da Matança.
+**Voz:** Jeito: fala direta e prática do próprio dia em Águas de Sentina. Gesto: mantém as ferramentas à mão enquanto observa.
+**Fonte:** original (adaptação)
+- "Carne fresca segura a taverna inteira quieta por duas noites."
+
+## RUN-ORI-lucia-arpao-firme — Lúcia Arpão-Firme
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_ORIGINAIS`
+**Papel:** Calafate e arpoeira de confiança que aluga o próprio bote apenas a capitão pontual.
+**Aparência:** Camisa clara arregaçada, bandana vermelha e olhar franco.
+**Ilha:** Porto de Águas de Sentina
+**Facção:** Civil / oficio de Águas de Sentina
+**Escola e sistema:** Vontade de Sentina (`haki`)
+**Laços:** Convive diariamente com os moradores e visitantes de Porto de Águas de Sentina.
+**Voz:** Jeito: fala direta e prática do próprio dia em Águas de Sentina. Gesto: mantém as ferramentas à mão enquanto observa.
+**Fonte:** original (adaptação)
+- "Promessa de bar não fecha buraco de quilha. Traz moeda e a madeira boa."
+
+## RUN-ORI-bento-dente-de-ouro — Bento Dente-de-Ouro
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: E · sistema: nen · coleção: RUNETERRA_ORIGINAIS`
+**Papel:** Taberneiro malandro que anota dívidas numa tábua presa atrás do balcão.
+**Aparência:** Colete manchado, bigode grosso e riso largo que nunca chega aos olhos.
+**Ilha:** Taverna do Peixe Podre
+**Facção:** Civil / oficio de Águas de Sentina
+**Escola e sistema:** Votos de Caça e Recompensa (`nen`)
+**Laços:** Convive diariamente com os moradores e visitantes de Taverna do Peixe Podre.
+**Voz:** Jeito: fala direta e prática do próprio dia em Águas de Sentina. Gesto: mantém as ferramentas à mão enquanto observa.
+**Fonte:** original (adaptação)
+- "Bebida fiada sai com história de graça — e eu cobro a história primeiro."
+
+## RUN-ORI-iara-da-muralha-verde — Iara da Muralha Verde
+`mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Ixtal · rank: B · sistema: mana · coleção: RUNETERRA_ORIGINAIS`
+**Papel:** Guardiã de fronteira que finge acreditar nas histórias antigas enquanto observa o mar.
+**Aparência:** Vestes verdes leves, arco curto de jade e olhar curioso para o horizonte.
+**Ilha:** Muralha de Jade
+**Facção:** Civil / oficio de Ixtal
+**Escola e sistema:** Axiomas Elementais de Ixtal (`mana`)
+**Laços:** Convive diariamente com os moradores e visitantes de Muralha de Jade.
+**Voz:** Jeito: fala direta e prática do próprio dia em Ixtal. Gesto: mantém as ferramentas à mão enquanto observa.
+**Fonte:** original (adaptação)
+- "Dizem que não sobrou nada depois da neblina. Então de onde veio aquela vela?"
+
+## RUN-ORI-jairo-folha-de-pedra — Jairo Folha-de-Pedra
+`mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Ixtal · rank: C · sistema: mana · coleção: RUNETERRA_ORIGINAIS`
+**Papel:** Herbalista de rio que cura mordida de fera sem cobrar mais que um favor honesto.
+**Aparência:** Cabelo comprido preso em cipó, bolsa de folhas secas e sorriso paciente.
+**Ilha:** Aldeia de Kumungu
+**Facção:** Civil / oficio de Ixtal
+**Escola e sistema:** Axiomas Elementais de Ixtal (`mana`)
+**Laços:** Convive diariamente com os moradores e visitantes de Aldeia de Kumungu.
+**Voz:** Jeito: fala direta e prática do próprio dia em Ixtal. Gesto: mantém as ferramentas à mão enquanto observa.
+**Fonte:** original (adaptação)
+- "A mata não ataca quem avisa antes de cortar o galho."
+
+## RUN-ORI-pipa-do-chapeu-de-cogumelo — Pipa do Chapéu de Cogumelo
+`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_ORIGINAIS`
+**Papel:** Yordle confeiteira que guarda portais com cheiro de torta quente e recados curtos.
+**Aparência:** Chapéu grande roxo, avental enfarinhado e colher de pau maior que o braço.
+**Ilha:** Clareira dos Portais de Bandópolis
+**Facção:** Civil / oficio de Bandópolis
+**Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
+**Laços:** Convive diariamente com os moradores e visitantes de Clareira dos Portais de Bandópolis.
+**Voz:** Jeito: fala direta e prática do próprio dia em Bandópolis. Gesto: mantém as ferramentas à mão enquanto observa.
+**Fonte:** original (adaptação)
+- "Se o caminho fechou, prova um bolinho que o outro arco abre num pulo."
+
+## RUN-ORI-tico-da-bussola-torta — Tico da Bússola Torta
+`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: arsenal_vigilante · coleção: RUNETERRA_ORIGINAIS`
+**Papel:** Batedor yordle que guia barcos perdidos para fora da névoa em troca de botões brilhantes.
+**Aparência:** Capa verde curta, óculos tortos e bússola que gira para todo lado.
+**Ilha:** Cais de Bandópolis (Portal Oriental)
+**Facção:** Civil / oficio de Bandópolis
+**Escola e sistema:** Tiro de Precisão e Pistoleiros de Sentina (`arsenal_vigilante`)
+**Laços:** Convive diariamente com os moradores e visitantes de Cais de Bandópolis (Portal Oriental).
+**Voz:** Jeito: fala direta e prática do próprio dia em Bandópolis. Gesto: mantém as ferramentas à mão enquanto observa.
+**Fonte:** original (adaptação)
+- "Não olha o norte, olha onde a gaivota tá rindo — dali sai vento limpo!"
+
+## RUN-ORI-sargento-veridiana-do-limiar — Sargento Veridiana do Limiar
+`mar: Portal do Vazio · cultura: Runeterra (League of Legends) · subcultura: O Vazio · rank: SS · sistema: ferro_negro · coleção: RUNETERRA_ORIGINAIS`
+**Papel:** Comandante de quarentena que mantém capitães rivais em paz sob o sino da fenda roxa.
+**Aparência:** Armadura cinzenta sem brasão, olho atento e bastão curto de apito.
+**Ilha:** Vigília do Limiar (Quarentena Conjunta)
+**Facção:** Civil / oficio de O Vazio
+**Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
+**Laços:** Convive diariamente com os moradores e visitantes de Vigília do Limiar (Quarentena Conjunta).
+**Voz:** Jeito: fala direta e prática do próprio dia em O Vazio. Gesto: mantém as ferramentas à mão enquanto observa.
+**Fonte:** original (adaptação)
+- "Briga de bandeira fica do lado de fora da boia. Aqui só entra quem queima cinza roxa."
+
+## RUN-ORI-ibrahim-olho-de-sal — Ibrahim Olho-de-Sal
+`mar: Portal do Vazio · cultura: Runeterra (League of Legends) · subcultura: O Vazio · rank: S · sistema: nen · coleção: RUNETERRA_ORIGINAIS`
+**Papel:** Batedor veterano que lê o tremor da água para avisar quando uma leva do Vazio vai subir.
+**Aparência:** Manto grosso escuro, máscara de pano no queixo e orelha sempre voltada para o mar.
+**Ilha:** Muralha de Kassadin (Contenção Norte)
+**Facção:** Civil / oficio de O Vazio
+**Escola e sistema:** Votos de Caça e Recompensa (`nen`)
+**Laços:** Convive diariamente com os moradores e visitantes de Muralha de Kassadin (Contenção Norte).
+**Voz:** Jeito: fala direta e prática do próprio dia em O Vazio. Gesto: mantém as ferramentas à mão enquanto observa.
+**Fonte:** original (adaptação)
+- "Quando o peixe foge e a espuma fica lisa demais, acende os fogos da muralha."
+
+## RUN-ORI-nora-sem-patente — Nora Sem-Patente
+`mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: S · sistema: arsenal_vigilante · coleção: RUNETERRA_ORIGINAIS`
+**Papel:** Cartógrafa errante que nunca vende mapa inteiro de lugar proibido.
+**Aparência:** Casaco gasto de bolso fundo, bota cheia de barro e tubo de lata nas costas.
+**Ilha:** Santuários das Runas Globais
+**Facção:** Civil / oficio de Errantes e Reinos Antigos
+**Escola e sistema:** Sentinelas da Luz e Caçadores de Feras (`arsenal_vigilante`)
+**Laços:** Convive diariamente com os moradores e visitantes de Santuários das Runas Globais.
+**Voz:** Jeito: fala direta e prática do próprio dia em Errantes e Reinos Antigos. Gesto: mantém as ferramentas à mão enquanto observa.
+**Fonte:** original (adaptação)
+- "Tem ilha que só fica em paz enquanto ninguém aprende a soletrar a rota."
