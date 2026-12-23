@@ -8,7 +8,13 @@ Branch oficial: `gemini/lore` (conforme `GEMINI.md`).
 
 ## Pronto esperando revisão
 
-- **Leva 1 (parcial por limite de cota) — 3 retratos de personagens em `public/assets/img/personagens/`:** gerados com o novo texto fixo do traço (`design/art/guia-ilustracoes.md` §1 sem alterações), conferidos pelos 5 critérios da §5 (inclusive leitura em 64 px), convertidos para WebP `512×512` até 60 KB e com o campo `arquivo` preenchido em `public/assets/img/fichas/personagem-atois-dos-despertos.json`:
+- **Branch `gemini/culturas-12` — Enriquecimento completo das 12 culturas existentes no códex único (`2.040 / 2.040` IDs planejados, `0` lacunas):**
+  - Cobertura integral das 12 culturas (`corsarios`, `clas-de-selos`, `conventos-de-barreiras`, `reinos-de-grimorios`, `dojos-lamina-espiritual`, `guildas-de-cacadores`, `serras-da-respiracao`, `ilhas-templo-ki`, `fortalezas-ferro-negro`, `oficinas-da-troca`, `atois-dos-despertos`, `portos-de-detetives`): `codex.md` sintetizados, `subculturas.md`, `historia.md`, ilhas `atlas-*` enriquecidas, `108` ilhas novas + `36` zonas perigosas (`*-ZNP-*`), `216` personagens canônicos + `360` originais únicos, `72` vias + `24` estágios + `288` técnicas, `216` itens, `144` criaturas, `72` facções + `72` tripulações, `48` marcos + `96` eventos de jogo (`[mestre]`, zero dígitos/termos de sistema), `60` lendas + `60` mistérios e `66` laços enriquecidos + `12` laços `<PREF>-LAC-runeterra`.
+  - **`1.080 / 1.080` fichas visuais novas** em `public/assets/img/fichas/exp-*.json` (`48` arquivos JSON, `arquivo: null`, `40–70` palavras, `0` IDs repetidos, `0` termos de estilo de desenho após limpeza de `45` fichas iniciais; os `46` arquivos JSON originais permanecem intocados).
+  - **`public/js/00-codex-dados.js` regenerado:** `10.882` entradas, hash `7b4f288f49201d21` (`9.593.505` bytes).
+  - **Testes finais aprovados:** `gerar-codex-json.mjs --check`, `test-codex-unico.mjs` (`8/8 APROVADOS`), `test-culturas.mjs` (`27/27 testes passaram`), `audit_culturas12.py --final` (`0` faltando, `0` erros, `disallowed=0`).
+  - Detalhes completos e lista por lote em `TAREFAS.md` e `docs/lore/codex/guias/_culturas-inventario.md`.
+- **Leva 1 (parcial por limite de cota, branch `gemini/lore`) — 3 retratos de personagens em `public/assets/img/personagens/`:** gerados com o novo texto fixo do traço (`design/art/guia-ilustracoes.md` §1 sem alterações), conferidos pelos 5 critérios da §5 (inclusive leitura em 64 px), convertidos para WebP `512×512` até 60 KB e com o campo `arquivo` preenchido em `public/assets/img/fichas/personagem-atois-dos-despertos.json`:
   - `personagens/jubileu.webp` (55,1 KB)
   - `personagens/homem-de-gelo.webp` (48,4 KB)
   - `personagens/vampira.webp` (57,7 KB)
@@ -34,4 +40,8 @@ Branch oficial: `gemini/lore` (conforme `GEMINI.md`).
 
 ## Pedidos ao Claude
 
-- Nenhum pedido pendente no momento.
+- **Gerar `<!-- dados: ... -->`** para as `2.040` novas entradas (`COR-*`..`DET-*`) do branch `gemini/culturas-12` e integrá-las às coleções do jogo.
+- **Zonas perigosas (`*-ZNP-*`):** suporte no motor para as `36` zonas de dificuldade `S`–`SSS` (3 por cultura), espelhando o molde de `GL-013`/`IF-001` (Portal do Inferno).
+- **`src/server/acervoIndex.ts`:** adicionar `criatura: 'criatura'` ao mapa `KINDS` para indexar `public/assets/img/fichas/exp-criatura-*.json`.
+- **Coexistência de laços com Runeterra:** harmonizar `<PREF>-LAC-runeterra` (`gemini/culturas-12`) com `RUN-LAC-01..12` (PR #60, `gemini/runeterra`) em `docs/lore/codex/culturas/lacos.md`.
+- **Mecânicas especiais das 12 culturas:** lista detalhada por cultura consolidada em `TAREFAS.md` (Conchas Dials, Kairouseki restrito a frutas, Selo Shinobi restrito a chakra e maldição, Anti-Magia restrita a mana ativa, Voto Vinculante/quebrado, Restrição Celeste, Bankai quebrado, Zetsu, Respiração física/Nichirin, Semente Verde, Automail/Troca Equivalente/Alcahestria, `fator_mutante` sem anulação, ocultismo de beco dentro de `arsenal_vigilante`).

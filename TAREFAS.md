@@ -25,13 +25,13 @@ Lista de conferência: `docs/lore/codex/guias/_culturas-inventario.md` (`2.040` 
 | 9 | Fortalezas do Ferro Negro (`fortalezas-ferro-negro` / `FER`) | 170 / 170 | 90 / 90 | Concluído |
 | 10 | Oficinas da Troca (`oficinas-da-troca` / `OFI`) | 170 / 170 | 90 / 90 | Concluído |
 | 11 | Atóis dos Despertos (`atois-dos-despertos` / `ATO`) | 170 / 170 | 90 / 90 | Concluído |
-| 12 | Portos de Detetives (`portos-de-detetives` / `DET`) | 0 / 170 | 0 / 90 | Pendente |
-| 13 | Conferência final (12 culturas × inventário = 0 lacunas) e PR | 0 / 2.040 | 0 / 1.080 | Pendente |
+| 12 | Portos de Detetives (`portos-de-detetives` / `DET`) | 170 / 170 | 90 / 90 | Concluído |
+| 13 | Conferência final (12 culturas × inventário = 0 lacunas) e PR | 2.040 / 2.040 | 1.080 / 1.080 | Concluído |
 
 ## Pendências de motor e regras para o Claude (não mexer no código)
 
 - **Comentários `<!-- dados: ... -->`:** todas as novas entradas `COR-*`..`DET-*` nascem sem comentário de dados para o Claude ligar às coleções do jogo.
-- **Zonas perigosas (`*-ZNP-*`):** implementar suporte de mapa, dificuldade até `SSS`, criaturas nativas e eventos de crise espelhando `GL-013`/`IF-001` (Portal do Inferno).
+- **Zonas perigosas (`*-ZNP-*`):** implementar suporte de mapa, dificuldade até `SSS`, criaturas nativas e eventos de crise espelhando `GL-013`/`IF-001` (Portal do Inferno) para as `36` zonas (`3` por cultura).
 - **Acervo de criaturas (`src/server/acervoIndex.ts`):** incluir `criatura: 'criatura'` no mapa `KINDS` para indexar os arquivos `public/assets/img/fichas/exp-criatura-*.json`.
 - **Coexistência de laços com Runeterra:** ao mesclar tanto o PR #60 (`RUN-LAC-01..12`) quanto este branch (`<PREF>-LAC-runeterra`), decidir a visão unificada dos 12 pares em `culturas/lacos.md`.
 - **Mecânicas de técnicas especiais:**
@@ -46,10 +46,18 @@ Lista de conferência: `docs/lore/codex/guias/_culturas-inventario.md` (`2.040` 
   - *Fortalezas do Ferro Negro:* peso físico/recarga de **besta e mão de ferro**, círculos de **sal** e bruxaria de floresta com tempo de preparo, conexão cruzada com `atlas-nucleo-do-abismo-vermelho-o-campanario-submerso` e zonas perigosas (`FER-ZNP-eclipse-do-lago-rubro`, `FER-ZNP-abismo-da-conviccao`, `FER-ZNP-citadela-da-mao-escura`).
   - *Oficinas da Troca:* **Troca Equivalente** estrita (exige matéria disponível), manutenção/óleo de **Automail** contra frio e maresia, **Alcahestria** dependente de corrente contínua no solo, **alquimia de chama** bloqueada por chuva/umidade e zonas perigosas (`OFI-ZNP-laboratorio-cinco-subsolo`, `OFI-ZNP-portao-da-verdade-abismo`, `OFI-ZNP-tuneis-do-circulo-nacional`).
   - *Atóis dos Despertos:* `fator_mutante` puramente biológico (sem anulação por Kairouseki, Anti-Magia nem Selo Shinobi), controle genético em telepatia/magnetismo/clima/fases, escala Ômega com desgaste corporal severo e zonas perigosas (`ATO-ZNP-cratera-de-genosha`, `ATO-ZNP-zona-das-sentinelas-ferro`, `ATO-ZNP-terra-selvagem-caldeira`).
+  - *Portos de Detetives:* dedução/preparo/planos de contingência, **ocultismo de beco** tratado como talismãs/contratos pagos caro dentro de `arsenal_vigilante` (sem sistema paralelo), química do medo/frio e zonas perigosas (`DET-ZNP-arkham-pavilhao-fundo`, `DET-ZNP-catedral-das-corujas`, `DET-ZNP-pocos-de-lazaro-caverna`).
 
-## Testes rodados (último lote: Lote 11 — Atóis dos Despertos)
+## Conferência final (12 culturas × inventário)
 
-- `npm run codex`: `10.703` entradas, hash `694aa61e08378b35`.
+- **IDs no inventário:** `2.040 / 2.040` presentes (`0` lacunas nas 12 culturas).
+- **Fichas visuais `exp-*.json`:** `1.080 / 1.080` em `48` arquivos (`0` IDs repetidos, `0` fora de 40–70 palavras, `0` termos de estilo de desenho, `46` JSONs originais intocados).
+- **Regras de mundo e texto:** `0` linhas de escolha repetidas, `0` palavras proibidas de mundo único, `0` anos numéricos adicionados, `corsarios/marcos.md` ausente.
+
+## Testes rodados (Lote 12 e Conferência Final)
+
+- `npm run codex`: `10.882` entradas, hash `7b4f288f49201d21`, `9.593.505` bytes.
+- `node scripts/codex/gerar-codex-json.mjs --check`: `Códex em dia: 10882 entradas, hash 7b4f288f49201d21`.
 - `node scripts/test-codex-unico.mjs`: `8/8 APROVADOS`.
 - `node scripts/test-culturas.mjs`: `27/27 testes passaram`.
-- `audit_culturas12.py --lote atois-dos-despertos`: `inv=170 faltando=0 fichas_exp=90`, `0 erros`.
+- `audit_culturas12.py --final`: `Total faltando (escopo): 0`, `Erros: 0`, `Git files vs origin/main: 201 (disallowed=0)`.

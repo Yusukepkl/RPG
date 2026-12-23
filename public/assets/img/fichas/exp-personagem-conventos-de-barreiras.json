@@ -76,7 +76,7 @@
     "nome": "Dagon",
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
-    "aparencia": "Criatura volumosa avermelhada com traços marinhos, pequenos tentáculos ao redor do rosto e olhos grandes atentos. Usa túnica clara simples encharcada sobre ombros largos diante de rochas molhadas cobertas por espuma densa em fim de tarde nublado. Retrato em meio-corpo com contorno de tinta variado e sombras em duas camadas ressaltando a postura característica.",
+    "aparencia": "Criatura volumosa avermelhada com traços marinhos, pequenos tentáculos ao redor do rosto e olhos grandes atentos. Usa túnica clara simples encharcada sobre ombros largos diante de rochas molhadas cobertas por espuma densa em fim de tarde nublado. Retrato em meio-corpo firme sob luz fria nublada, destacando textura úmida da pele, dobras da túnica e postura característica.",
     "arquivo": null
   },
   {
@@ -180,7 +180,7 @@
     "nome": "Nadia Incenso",
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
-    "aparencia": "Mulher esguia de pele clara, cabelo castanho ondulado preso baixo e avental verde escuro cheio de saquinhos pequenos. Veste blusa clara simples e botas curtas, amarrando varetas de incenso de pinho sobre mesa rústica iluminada por vela quente. Plano de meio-corpo descontraído, duas camadas de sombra, olhar atento para frente e fundo discreto do porto.",
+    "aparencia": "Mulher esguia de pele clara, cabelo castanho ondulado preso baixo e avental verde escuro cheio de saquinhos pequenos. Veste blusa clara simples e botas curtas, amarrando varetas de incenso de pinho sobre mesa rústica iluminada por vela quente. Plano de meio-corpo cotidiano com luz natural morna, mãos e roupa de trabalho nítidas, olhar atento para frente e fundo discreto.",
     "arquivo": null
   },
   {
@@ -220,7 +220,7 @@
     "nome": "Pedro Cais-Seco",
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
-    "aparencia": "Homem robusto de pele bronzeada, cabelo castanho ralo e chapéu gasto de feltro escuro. Veste casaco impermeável verde-escuro e cachecol cinzento, apoiando um remo curto no cais silencioso com pequenas ondas escuras ao fundo. Plano de meio-corpo descontraído, duas camadas de sombra, olhar atento para frente e fundo discreto do porto.",
+    "aparencia": "Homem robusto de pele bronzeada, cabelo castanho ralo e chapéu gasto de feltro escuro. Veste casaco impermeável verde-escuro e cachecol cinzento, apoiando um remo curto no cais silencioso com pequenas ondas escuras ao fundo. Plano de meio-corpo cotidiano com luz natural morna, mãos e roupa de trabalho nítidas, olhar atento para frente e fundo discreto.",
     "arquivo": null
   },
   {
@@ -252,7 +252,7 @@
     "nome": "Eremita Haruto",
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
-    "aparencia": "Homem calvo de pele clara, olhos baixos serenos e mãos calejadas de segurar pedra fria. Veste hábito cinza simples sem enfeite e sandálias de palha, carregando duas velas grossas acesas junto a colunas brancas antigas silenciosas. Plano de meio-corpo descontraído, duas camadas de sombra, olhar atento para frente e fundo discreto do porto.",
+    "aparencia": "Homem calvo de pele clara, olhos baixos serenos e mãos calejadas de segurar pedra fria. Veste hábito cinza simples sem enfeite e sandálias de palha, carregando duas velas grossas acesas junto a colunas brancas antigas silenciosas. Plano de meio-corpo cotidiano com luz natural morna, mãos e roupa de trabalho nítidas, olhar atento para frente e fundo discreto.",
     "arquivo": null
   },
   {
@@ -292,7 +292,7 @@
     "nome": "Yuki Sal-Grosso",
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
-    "aparencia": "Jovem adulta de pele clara, cabelo castanho curto preso por lenço escuro e olhar esperto cansado. Veste blusa simples azul-escura, avental largo e botas firmes, amarrando pequenos sacos claros de estopa em barraca simples sob lanterna vermelha. Plano de meio-corpo descontraído, duas camadas de sombra, olhar atento para frente e fundo discreto do porto.",
+    "aparencia": "Jovem adulta de pele clara, cabelo castanho curto preso por lenço escuro e olhar esperto cansado. Veste blusa simples azul-escura, avental largo e botas firmes, amarrando pequenos sacos claros de estopa em barraca simples sob lanterna vermelha. Plano de meio-corpo cotidiano com luz natural morna, mãos e roupa de trabalho nítidas, olhar atento para frente e fundo discreto.",
     "arquivo": null
   },
   {
@@ -324,7 +324,7 @@
     "nome": "Hélio Sombra-Mansa",
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
-    "aparencia": "Homem magro de pele clara, cabelo preto desalinhado e olhar vivo atento. Veste casaco verde gasto sobre camisa clara e tênis escuros simples, encostado em parede de tijolo úmido sob luz amarelada de poste. Plano de meio-corpo descontraído, duas camadas de sombra, olhar atento para frente e fundo discreto do porto.",
+    "aparencia": "Homem magro de pele clara, cabelo preto desalinhado e olhar vivo atento. Veste casaco verde gasto sobre camisa clara e tênis escuros simples, encostado em parede de tijolo úmido sob luz amarelada de poste. Plano de meio-corpo cotidiano com luz natural morna, mãos e roupa de trabalho nítidas, olhar atento para frente e fundo discreto.",
     "arquivo": null
   },
   {
@@ -364,7 +364,7 @@
     "nome": "Lina Pátio-Cinza",
     "tipo": "pessoa",
     "fonte": "docs/lore/codex/personagens/conventos-de-barreiras.md",
-    "aparencia": "Menina miúda de pele clara, cabelo preto curto em dois grampos simples e sorriso tranquilo. Veste vestido simples azul-claro comum com suéter cinza e sapatos baixos, segurando pequenos pedaços de giz colorido sobre lajes secas no sol da tarde. Plano de meio-corpo descontraído, duas camadas de sombra, olhar atento para frente e fundo discreto do porto.",
+    "aparencia": "Menina miúda de pele clara, cabelo preto curto em dois grampos simples e sorriso tranquilo. Veste vestido simples azul-claro comum com suéter cinza e sapatos baixos, segurando pequenos pedaços de giz colorido sobre lajes secas no sol da tarde. Plano de meio-corpo cotidiano com luz natural morna, mãos e roupa de trabalho nítidas, olhar atento para frente e fundo discreto.",
     "arquivo": null
   },
   {
