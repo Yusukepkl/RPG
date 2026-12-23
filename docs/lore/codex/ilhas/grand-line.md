@@ -4226,3 +4226,33 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Clima e vizinhos:** Chuva leve frequente e dias frescos agradáveis.
 **Rivalidades:** Protegida firmemente contra contrabandistas de bichos e sucatas.
 **Fonte:** dragonball.fandom.com/wiki/Monster_Island
+
+## FER-ILH-porto-de-vritannis — Porto de Vritannis
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · subcultura: Santa Sé e Guardas do Tribunal · tier: A–S · tipo: ilha · coleção: FERRO_ILHAS`
+**Autoridade:** Mercadores ricos e guarda da Santa Sé
+**Economia:** Especiarias, frota naval, ferro refinado e bancos
+**Conflito atual:** Docas cheias de tensões entre patrulheiros religiosos e estrangeiros.
+**História:** Grande baía cercada de palácios claros, fortes costeiros e armazéns de pedra.
+**Clima e vizinhos:** Sol firme de verão e brisa salgada pesada no fim da tarde.
+**Rivalidades:** Rivalidade histórica contra frotas Kushan.
+**Fonte:** berserk.fandom.com/wiki/Vritannis
+
+## FER-ILH-torre-da-conviccao-penhasco — Torre da Convicção
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · subcultura: Santa Sé e Guardas do Tribunal · tier: A–SS · tipo: ilha · coleção: FERRO_ILHAS`
+**Autoridade:** Tribunal antigo agora sob reconstrução
+**Economia:** Quase nenhuma; apenas abrigo precário de viagem
+**Conflito atual:** O pânico popular deixou cicatrizes fundas nas encostas ao redor.
+**História:** Torre alta austera de pedra escura acima de penhascos batidos pelo mar.
+**Clima e vizinhos:** Céu nublado cinza quase constante com rajadas frias.
+**Rivalidades:** Desconfiança popular contra qualquer ordem severa vinda da cidade.
+**Fonte:** berserk.fandom.com/wiki/Tower_of_Conviction
+
+## FER-ILH-ilha-de-skellig-elfos — Ilha de Skellig (Clareira Clara)
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · subcultura: Refúgios de Skellig e Florestas Calmas · tier: A–SS · tipo: ilha · coleção: FERRO_ILHAS`
+**Autoridade:** Conselho sereno de bruxas e guardiões
+**Economia:** Ervas raras, chás calmos e descanso seguro
+**Conflito atual:** Muro natural de neblina esconde o cais de expedições armadas.
+**História:** Floresta clara luminosa envolvendo árvore antiga imensa e pontes de madeira.
+**Clima e vizinhos:** Clima suave ameno protegido de tempestades pesadas.
+**Rivalidades:** Evita envolver-se diretamente em guerras de reinos distantes.
+**Fonte:** berserk.fandom.com/wiki/Skellig

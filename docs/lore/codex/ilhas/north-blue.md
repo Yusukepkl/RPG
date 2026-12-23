@@ -3093,6 +3093,10 @@ Códex: `NPC-003`, `ANT-04`, `EVT-003`, `LOC-003`, `MYS-004`, `ITEM-018`, `sn-02
 **Marca visível:** O sino rachado de alerta ainda pende sobre a boca do primeiro túnel, nunca retirado por respeito.
 **Discordância:** O sindicato diz que os túneis fundos já deram tudo o que tinham; os velhos juram que o melhor ferro ainda está intocado lá embaixo.
 **Ditado local:** "Lampião firme na mão, pé firme na rocha."
+**Subcultura:** Forjas Solitárias da Serra Negra
+**Clima:** Vento seco frio trazendo poeira metálica sobre morros cinzentos
+**Vizinhos e rotas:** Ponto firme do North Blue abastecendo oficinas e a Cabana da Forja Velha
+**Rivalidades:** Ferreiros barram agentes reais querendo monopolizar o minério escuro
 
 ## atlas-fortaleza-do-falcao-de-gelo — Fortaleza do Falcão de Gelo
 `mar: North Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3122,6 +3126,10 @@ Códex: `NPC-003`, `ANT-04`, `EVT-003`, `LOC-003`, `MYS-004`, `ITEM-018`, `sn-02
 **Marca visível:** As pedras dentadas da muralha sul ainda guardam marcas pretas de óleo queimado do cerco antigo.
 **Discordância:** Os nobres do castelo dizem que a prata sustenta a fortaleza; os soldados no frio juram que quem segura a parede é o portão sul.
 **Ditado local:** "No Falcão de Gelo, amizade acaba quando atrasa o soldo."
+**Subcultura:** Veteranos e Sobreviventes do Falcão
+**Clima:** Neve fina quase constante sobre muralhas brancas batidas por rajada dura
+**Vizinhos e rotas:** Bastião estratégico do North Blue ligado à Cidadela de Windham
+**Rivalidades:** Sobreviventes dividem opiniões sobre quem realmente honra o antigo estandarte
 
 ## atlas-baia-das-espadas-enterradas — Baía das Espadas Enterradas
 `mar: North Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3151,6 +3159,10 @@ Códex: `NPC-003`, `ANT-04`, `EVT-003`, `LOC-003`, `MYS-004`, `ITEM-018`, `sn-02
 **Marca visível:** Centenas de espadas enferrujadas ainda espetam a encosta branca acima das casas de madeira.
 **Discordância:** Metade do porto chama o morro de cemitério sagrado; a outra metade diz que é só aviso para não começar guerra sem comida.
 **Ditado local:** "Espada fincada na neve não alimenta ninguém."
+**Subcultura:** Veteranos e Sobreviventes do Falcão
+**Clima:** Céu cinza baixo e névoa salgada passando entre lâminas fincadas na colina
+**Vizinhos e rotas:** Enseada silenciosa do North Blue visitada em datas de luto
+**Rivalidades:** Ladrões de ferro são expulsos na hora pelos vigias do memorial
 
 ## atlas-ilha-da-forja-silenciosa — Ilha da Forja Silenciosa
 `mar: North Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3336,3 +3348,53 @@ Códex: `MYS-004`, `ITEM-018`
 **Clima e vizinhos:** Frio intenso quase todo o ano com sol claro no inverno.
 **Rivalidades:** Ótima acolhida para viajantes honestos e rejeição imediata a milícias.
 **Fonte:** dragonball.fandom.com/wiki/Jingle_Village
+
+## FER-ILH-cidadela-de-windham — Cidadela de Windham
+`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · subcultura: Castelos e Cidadelas de Midland · tier: B–S · tipo: ilha · coleção: FERRO_ILHAS`
+**Autoridade:** Conselho real e capitães de muralha
+**Economia:** Lã grossa, armas de campo, grãos e pedágio
+**Conflito atual:** Reconstrói bairros inteiros tentando acalmar boatos sobre novos cercos.
+**História:** Grandes torres de pedra clara acima de ruas inclinadas e docas cheias de carroças.
+**Clima e vizinhos:** Invernos longos frios e outonos úmidos de neblina baixa.
+**Rivalidades:** Rivalidade política constante com representantes da Santa Sé.
+**Fonte:** berserk.fandom.com/wiki/Wyndham
+
+## FER-ILH-castelo-doldrey-ponte — Castelo Doldrey da Ponte
+`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · subcultura: Castelos e Cidadelas de Midland · tier: B–A · tipo: ilha · coleção: FERRO_ILHAS`
+**Autoridade:** Guarnição veterana da fronteira
+**Economia:** Taxa de passagem, suprimentos e ferraria leve
+**Conflito atual:** Ponte estreita gera atrito diário entre caravanas e fiscais exaustos.
+**História:** Fortaleza escura plantada sobre rochedo ligando duas margens por ponte alta.
+**Clima e vizinhos:** Ventania quase constante vindo do canal frio.
+**Rivalidades:** Marco antigo lembrado em disputas entre veteranos e novos recrutas.
+**Fonte:** berserk.fandom.com/wiki/Doldrey
+
+## FER-ILH-cabana-da-forja-velha — Cabana da Forja Velha
+`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · subcultura: Forjas Solitárias da Serra Negra · tier: C–A · tipo: ilha · coleção: FERRO_ILHAS`
+**Autoridade:** Mestres independentes da oficina
+**Economia:** Espadas pesadas, conserto de armadura e carvão bom
+**Conflito atual:** Fica longe das rotas oficiais para trabalhar sem intromissão de nobres.
+**História:** Oficina baixa de pedra e madeira escura junto a mina calma e riacho gelado.
+**Clima e vizinhos:** Noites frias silenciosas iluminadas apenas pela brasa da fornalha.
+**Rivalidades:** Desconfiança direta de agentes tentando comprar aço sem licença.
+**Fonte:** berserk.fandom.com/wiki/Godot
+
+## FER-ILH-campo-das-cem-lancas — Campo das Cem Lanças
+`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · subcultura: Veteranos e Sobreviventes do Falcão · tier: C–B · tipo: ilha · coleção: FERRO_ILHAS`
+**Autoridade:** Sem senhor fixo; ponto de encontro de companhias
+**Economia:** Abrigo simples, troca de selas e comida de fogueira
+**Conflito atual:** Mercenários rivais frequentemente acendem velhas brigas sob o vento.
+**História:** Planície fria de grama rala salpicada por bandeiras gastas e lanças antigas.
+**Clima e vizinhos:** Chuva fina frequente e céu encoberto quase o ano todo.
+**Rivalidades:** Disputado apenas como memória entre sobreviventes e novatos.
+**Fonte:** adaptacao/fortalezas-ferro-negro
+
+## FER-ILH-vila-enoch-colina — Vila Enoch da Colina
+`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · subcultura: Refúgios de Skellig e Florestas Calmas · tier: D–B · tipo: ilha · coleção: FERRO_ILHAS`
+**Autoridade:** Anciões rurais e vigias de bosque
+**Economia:** Lã, pão rústico, queijo curado e ervas secas
+**Conflito atual:** Precisa vigiar trilhas escuras após ataques antigos vindos da floresta.
+**História:** Casinhas de pedra coberta de musgo cercadas por muro baixo e igreja simples.
+**Clima e vizinhos:** Manhãs frescas de neblina rala e tardes claras calmas.
+**Rivalidades:** Acolhe viajantes sérios mas teme curiosos descuidados.
+**Fonte:** berserk.fandom.com/wiki/Enoch_Village

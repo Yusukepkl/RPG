@@ -237,3 +237,21 @@
 **Virada do quinto estágio:** No topo, a própria postura acalma tempestades curtas e inspira aliados cansados.
 **Sinal do dom:** O cabelo e as mangas balançam para cima mesmo sem brisa forte no pátio.
 **Fonte:** dragonball.fandom.com/wiki/Super_Saiyan
+
+## FER-EST-veterano-de-cerco — Carreira de Veterano de Cerco
+`sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_ESTAGIOS`
+**Estágios:** Recruta da Muralha → Homem de Lança → Capitão de Vanguarda → Escudo de Ponte → Veterano de Cerco
+**Virada do terceiro estágio:** Segurar uma ponte sob chuva sem recuar vale mais que mil desfiles na capital.
+**Virada do quarto estágio:** Falta aprender a ler o terreno e poupar companheiros antes da carga.
+**Virada do quinto estágio:** O grau máximo exige liderar sobreviventes através da pior noite sem perder a honra.
+**Sinal do dom:** As mãos calejadas não tremem nem quando o sino de alerta bate na neblina.
+**Fonte:** berserk.fandom.com/wiki/Band_of_the_Hawk
+
+## FER-EST-cacador-de-apostolos — Trilha do Caçador de Sombras
+`sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · coleção: FERRO_ESTAGIOS`
+**Estágios:** Ferro Comum → Noite em Vigília → Lâmina Marcada → Vontade de Aço → Caçador de Apóstolos
+**Virada do terceiro estágio:** Descobrir que o medo nunca some mas deixa de mandar nas pernas marca a virada real.
+**Virada do quarto estágio:** Falta segurar a própria raiva para não esquecer quem está sendo protegido.
+**Virada do quinto estágio:** O topo desafia até horrores antigos usando teimosia, preparo e confiança mútua.
+**Sinal do dom:** O vento esfria e o aço pesado repousa firme quando a presença ruim se aproxima.
+**Fonte:** berserk.fandom.com/wiki/Apostle

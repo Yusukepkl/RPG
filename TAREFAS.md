@@ -22,7 +22,7 @@ Lista de conferência: `docs/lore/codex/guias/_culturas-inventario.md` (`2.040` 
 | 6 | Guildas de Caçadores (`guildas-de-cacadores` / `CAC`) | 170 / 170 | 90 / 90 | Concluído |
 | 7 | Serras da Respiração (`serras-da-respiracao` / `SER`) | 170 / 170 | 90 / 90 | Concluído |
 | 8 | Ilhas-Templo de Ki (`ilhas-templo-ki` / `TKI`) | 170 / 170 | 90 / 90 | Concluído |
-| 9 | Fortalezas do Ferro Negro (`fortalezas-ferro-negro` / `FER`) | 0 / 170 | 0 / 90 | Pendente |
+| 9 | Fortalezas do Ferro Negro (`fortalezas-ferro-negro` / `FER`) | 170 / 170 | 90 / 90 | Concluído |
 | 10 | Oficinas da Troca (`oficinas-da-troca` / `OFI`) | 0 / 170 | 0 / 90 | Pendente |
 | 11 | Atóis dos Despertos (`atois-dos-despertos` / `ATO`) | 0 / 170 | 0 / 90 | Pendente |
 | 12 | Portos de Detetives (`portos-de-detetives` / `DET`) | 0 / 170 | 0 / 90 | Pendente |
@@ -43,10 +43,11 @@ Lista de conferência: `docs/lore/codex/guias/_culturas-inventario.md` (`2.040` 
   - *Guildas de Caçadores:* **Voto quebrado** desliga o próprio Hatsu, **Zetsu** desliga apenas a própria aura (não a do inimigo), **Selo Shinobi** nunca afeta Nen, **En** como rede de percepção espacial e zonas perigosas (`CAC-ZNP-litoral-do-continente-proibido`, `CAC-ZNP-palacio-das-formigas`, `CAC-ZNP-ninho-da-calamidade-bruma`).
   - *Serras da Respiração:* `respiracao` puramente física/pulmonar (sem magia elemental real), espada **Nichirin** / areia solar, veneno de **glicínia**, **Marca Solar** com custo corporal severo e zonas perigosas (`SER-ZNP-castelo-infinito-dobras`, `SER-ZNP-pantano-das-luas-altas`, `SER-ZNP-caverna-da-glicinia-negra`).
   - *Ilhas-Templo de Ki:* **Selo Shinobi** nunca afeta `ki`, detecção de presença não lê máquinas nem civis sem treino, **Semente Verde** rara de recuperação e zonas perigosas (`TKI-ZNP-sala-do-tempo-branco`, `TKI-ZNP-vale-dos-imperadores-ki`, `TKI-ZNP-atol-da-celula-arena`).
+  - *Fortalezas do Ferro Negro:* peso físico/recarga de **besta e mão de ferro**, círculos de **sal** e bruxaria de floresta com tempo de preparo, conexão cruzada com `atlas-nucleo-do-abismo-vermelho-o-campanario-submerso` e zonas perigosas (`FER-ZNP-eclipse-do-lago-rubro`, `FER-ZNP-abismo-da-conviccao`, `FER-ZNP-citadela-da-mao-escura`).
 
-## Testes rodados (último lote: Lote 8 — Ilhas-Templo de Ki)
+## Testes rodados (último lote: Lote 9 — Fortalezas do Ferro Negro)
 
-- `npm run codex`: `10.166` entradas, hash `b12bde084c3091b8`.
+- `npm run codex`: `10.345` entradas, hash `419545341dedc849`.
 - `node scripts/test-codex-unico.mjs`: `8/8 APROVADOS`.
 - `node scripts/test-culturas.mjs`: `27/27 testes passaram`.
-- `audit_culturas12.py --lote ilhas-templo-ki`: `inv=170 faltando=0 fichas_exp=90`, `0 erros`.
+- `audit_culturas12.py --lote fortalezas-ferro-negro`: `inv=170 faltando=0 fichas_exp=90`, `0 erros`.

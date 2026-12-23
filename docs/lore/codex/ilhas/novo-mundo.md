@@ -3861,3 +3861,13 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 **Clima e vizinhos:** Vento forte seco durante o dia e noites frias estreladas.
 **Rivalidades:** Atrito recorrente com a frota do imperador frio.
 **Fonte:** adaptacao/ilhas-templo-ki
+
+## FER-ILH-cais-dos-apostolos — Cais dos Apóstolos (Fronteira)
+`mar: Novo Mundo · cultura: Fortalezas do Ferro Negro (Berserk) · subcultura: Clãs e Navegadores Kushan · tier: SS–SSS · tipo: ilha · coleção: FERRO_ILHAS`
+**Autoridade:** Batedores Kushan e vigias independentes
+**Economia:** Aço raro, tecidos escuros e informações de rota
+**Conflito atual:** Passagem perigosa onde barcos estranhos somem sem deixar recado.
+**História:** Ancoradouro negro de pedra basáltica cercado por neblina baixa e estacas altas.
+**Clima e vizinhos:** Frio úmido severo e mar escuro quebrando firme nas rochas.
+**Rivalidades:** Vigília armada contra patrulhas da Santa Sé e monstros do abismo.
+**Fonte:** adaptacao/fortalezas-ferro-negro

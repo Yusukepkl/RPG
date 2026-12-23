@@ -922,6 +922,10 @@ Códex: `ANT-04`, `EVT-003`
 **Marca visível:** As calhas largas de ferro polido pelo minério ainda descem a parede negra como cicatrizes retas.
 **Discordância:** Os ferreiros dizem que fechar o topo à noite evita acidente; os aprendizes sussurram que ninguém sobe lá por causa de passos ouvidos no escuro.
 **Ditado local:** "Minério de dia, porta trancada à noite."
+**Subcultura:** Forjas Solitárias da Serra Negra
+**Clima:** Frio limpo de altitude onde faíscas voam longe acima das ondas
+**Vizinhos e rotas:** Rota difícil de transporte próxima ao Portal e mares extremos
+**Rivalidades:** Ordem da Santa Sé disputa com mestres locais o selo das lâminas
 
 ## atlas-ilha-do-farol-de-sal-e-cera — Ilha do Farol de Sal e Cera
 `mar: Portal do Inferno · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -1043,6 +1047,10 @@ Códex: `ORG-004`
 **Marca visível:** Centenas de nomes de navios gastos pela água salgada ainda cobrem o chão plano do rochedo.
 **Discordância:** Os sentinelas dizem que a lista na pedra lembra quem merece respeito; os marujos mais novos evitam ler os nomes antes de soltar o cabo.
 **Ditado local:** "Risca o nome na pedra se quiser; o mar embaixo não lê."
+**Subcultura:** Veteranos e Sobreviventes do Falcão
+**Clima:** Vento parado e névoa úmida pesada sobre degraus gastos de rocha escura
+**Vizinhos e rotas:** Ancoradouro austero perto da fronteira inferior evitando tráfego comum
+**Rivalidades:** Ninguém assume a guarda sem pagamento alto ou promessa antiga
 
 ## atlas-cais-da-cinza-fria-boca-inferior-de-gl-013 — Cais da Cinza Fria (Boca Inferior de Gl-013)
 `mar: Inferno · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -1072,6 +1080,10 @@ Códex: `ORG-004`
 **Marca visível:** As argolas grossas de ferro cobertas por cinza que derrete na pele ainda alinham a borda do basalto.
 **Discordância:** Uns dizem que a cinza cai do teto da fenda; outros juram que ela sobe devagar do próprio mar negro.
 **Ditado local:** "Botou o pé na Cinza Fria, já pensa na volta."
+**Subcultura:** Santa Sé e Guardas do Tribunal
+**Clima:** Fuligem fina pairando sobre água parada cinzenta sem gaivotas
+**Vizinhos e rotas:** Posto de alerta extremo ligado à boca do Portal do Inferno
+**Rivalidades:** Tensão constante entre guardas religiosos e navegadores mercenários
 
 ## atlas-ilha-do-altar-dos-dedos-selados-cripta-do-rei — Ilha do Altar dos Dedos Selados (Cripta do Rei)
 `mar: Inferno · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -1167,6 +1179,10 @@ Códex: `ORG-004`
 **Marca visível:** O halo vermelho parado lá no alto e as fileiras de ferro antigo na cinza nunca mudam de lugar.
 **Discordância:** Uns acham que o halo é reflexo da fenda lá em cima; outros juram que ele já queimava ali antes de existir porto na superfície.
 **Ditado local:** "Saiu da trilha na planície, vira caça antes do próximo passo."
+**Subcultura:** Veteranos e Sobreviventes do Falcão
+**Clima:** Crepúsculo cinzento imóvel cobrindo planície pedregosa sem árvores
+**Vizinhos e rotas:** Local temido em mares remotos cercado por correntes traiçoeiras
+**Rivalidades:** Evitado por quase todas as bandeiras exceto caçadores solitários
 
 ## atlas-porto-dos-barqueiros-de-obsidiana-mercado-das-dividas — Porto dos Barqueiros de Obsidiana (Mercado das Dívidas)
 `mar: Inferno · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -1354,6 +1370,10 @@ Códex: `MYS-001`, `EVT-006`
 **Marca visível:** As arcadas rachadas do campanário ainda despontam metade fora da água vermelha e escura.
 **Discordância:** Ninguém concorda sobre quem construiu o campanário nem por que o sino fica submerso — só se sabe que, quando ele vibra, até o mar de cima sente.
 **Ditado local:** "Quando o sino lá do fundo mexe, ninguém pergunta quem bateu."
+**Subcultura:** Santa Sé e Guardas do Tribunal
+**Clima:** Água densa rubra ao entardecer e neblina pesada sem vento sobre o sino
+**Vizinhos e rotas:** Ligação direta com a boca inferior de Gl-013 e as vigílias do Portal do Inferno
+**Rivalidades:** Disputado em lendas por inquisidores, exorcistas dos Conventos e caçadores de ferro
 
 ## COR-ZNP-triangulo-florian — Triângulo Florian (Mar da Névoa Muda)
 `mar: Grand Line · cultura: Corsários (One Piece) · zona: Zona Perigosa · tier: SS · coleção: CORSARIOS_ZONAS`
@@ -1570,3 +1590,30 @@ Códex: `MYS-001`, `EVT-006`
 **História:** Cenário árido onde ocorreu um dos confrontos mais temidos da geração atual.
 **Fonte:** dragonball.fandom.com/wiki/Cell_Games_Arena
 [mestre] **Segredo:** As fundações de pedra guardam restos metálicos que ainda atraem curiosos da antiga milícia.
+
+## FER-ZNP-eclipse-do-lago-rubro — Eclipse do Lago Rubro
+`mar: Portal do Inferno · cultura: Fortalezas do Ferro Negro (Berserk) · zona: Zona Perigosa · tier: SSS · coleção: FERRO_ZONAS`
+**Autoridade:** Nenhuma autoridade humana; apenas marcos antigos de aviso.
+**Perigo ambiental:** Crepúsculo imóvel sem vento, água parada cor de ferrugem e neblina densa que apaga sons de remo.
+**Criaturas e eventos:** Criaturas envolvidas: Cão de Fogo da Sombra e Javali Espectral. Eventos: silêncio súbito, pane de bússola e vigília de fuga.
+**História:** Planície costeira marcada nas canções tristes pela queda do antigo bando.
+**Fonte:** berserk.fandom.com/wiki/Eclipse
+[mestre] **Segredo:** Entrar sem selo de sal ou guia experiente leva à perda total de rumo sob a névoa.
+
+## FER-ZNP-abismo-da-conviccao — Abismo da Convicção
+`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · zona: Zona Perigosa · tier: SS · coleção: FERRO_ZONAS`
+**Autoridade:** Interditado por guardas discretos da Santa Sé.
+**Perigo ambiental:** Fendas fundas de pedra negra úmida soltando vapor frio e eco grave vindo das galerias abaixo.
+**Criaturas e eventos:** Criaturas envolvidas: Serpente de Lama e Troll de Caverna. Eventos: queda de ponte, alarme noturno e resgate perdido.
+**História:** Subsolo antigo abaixo da torre costeira após a ruína do tribunal.
+**Fonte:** berserk.fandom.com/wiki/Tower_of_Conviction
+[mestre] **Segredo:** As passagens inferiores comunicam-se com cavernas costeiras alagadas na maré cheia.
+
+## FER-ZNP-citadela-da-mao-escura — Cidadela da Mão Escura
+`mar: Portal do Inferno · cultura: Fortalezas do Ferro Negro (Berserk) · zona: Zona Perigosa · tier: SSS · coleção: FERRO_ZONAS`
+**Autoridade:** Território hostil evitado por frotas de todos os mares.
+**Perigo ambiental:** Torres escuras retorcidas acima de cinza fria onde o ar pesa forte no peito e lanternas apagam cedo.
+**Criaturas e eventos:** Criaturas envolvidas: Apóstolo Lobo de Ferro e Apóstolo Vespa Negra. Eventos: cerco de sombra, vento cortante e retirada.
+**História:** Ruína sombria descrita em registros proibidos perto da fenda inferior.
+**Fonte:** berserk.fandom.com/wiki/God_Hand
+[mestre] **Segredo:** O círculo de pedra central só se mostra visível em noites fechadas sem lua.

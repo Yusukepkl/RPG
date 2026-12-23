@@ -498,6 +498,7 @@
 **Troca:** Fortalezas compram próteses resistentes ao frio, óleo anticongelante e engrenagens de guincho; oficinas compram barras de ferro.
 **Pelas costas:** "Alquimista do Estado acha que manda na guerra até passar uma semana sem carne seca no gelo."
 **Cena de porto:** No Porto das Próteses de Latão, um veterano do Falcão de Gelo testa um braço mecânico novo levantando um saco de sal grosso.
+**História do laço:** Artesãos de prótese e ferreiros de armadura trocam peças e soluções de liga.
 
 ## Fortalezas do Ferro Negro × Atóis dos Despertos
 **Tom:** rixa
@@ -505,6 +506,7 @@
 **Troca:** Apenas trocas raras de madeira dura por sal grosso em cais neutros, sempre sem falar nomes.
 **Pelas costas:** "Mercenário de armadura inteira vira lata amassada no primeiro passo dentro do Atol do Ferro Vivo."
 **Cena de porto:** Na Baía das Espadas Enterradas, um barqueiro de atol descarrega madeira longe das tendas mercenárias e parte antes do anoitecer.
+**História do laço:** Sobreviventes entendem bem o peso de carregar marcas que os outros temem.
 
 ## Fortalezas do Ferro Negro × Portos de Detetives
 **Tom:** desconfiança
@@ -512,6 +514,7 @@
 **Troca:** Fortalezas compram capas enceradas, lampiões e pólvora segurada; portos compram correntes de doca e carne salgada.
 **Pelas costas:** "Vigília de cidade acha que conhece violência porque brigou em beco com capanga de clube."
 **Cena de porto:** No Porto de Cobre, uma barqueira de ferro paga seguro de carga enquanto a arquivista confere se há armas fora da lista.
+**História do laço:** Investigações perto do cais de cinza fria aproximam detetives e guardas honestos.
 
 ## Oficinas da Troca × Atóis dos Despertos
 **Tom:** desconfiança
@@ -605,3 +608,12 @@
 **Pelas costas:** "Os mestres de lá comem por três, mas levantam de qualquer queda sorrindo."
 **Cena de porto:** Num pátio aberto sob sol firme, um aluno de quimono laranja cumpre saudações diante de um viajante de Ionia.
 **História do laço:** Um torneio amistoso num verão calmo selou laço de admiração sincera entre os dois povos.
+
+## FER-LAC-runeterra — Fortalezas do Ferro Negro × Runeterra
+`cultura: Fortalezas do Ferro Negro (Berserk) · par: Runeterra · coleção: FERRO_LACOS`
+**Tom:** desconfiança
+**Motivo:** Mercenários das fortalezas veem o orgulho de Noxus e a pompa de Demacia como duas caras da mesma ambição nobre.
+**Troca:** Comércio discreto de aço frio, lanças pesadas e remédios de serra em portos neutros.
+**Pelas costas:** "Os nobres de bandeira brilhante sempre deixam a conta do cerco para quem segura o escudo."
+**Cena de porto:** Na doca fria de pedra, um ferreiro de avental escuro pesa minério enquanto um emissário de Noxus observa sem sorrir.
+**História do laço:** Um contrato quebrado numa ponte antiga deixou ambas as frotas desconfiando até de recados simples.

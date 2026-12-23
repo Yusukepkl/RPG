@@ -99,6 +99,13 @@ Entidades e figuras ligadas aos apóstolos e ao Portal do Inferno:
 | Nosferatu Zodd | — (apóstolo) | Energia Amaldiçoada (est. 5) | SS | Inferno (sobe pelo Portal) | Fera imortal que busca a luta perfeita. |
 | Cavaleiro da Caveira | Especialista/Guardião | — (mistério) | SSS | Novo Mundo | Figura antiga que aparece quando apóstolos se movem. |
 
+## Síntese cultural, costumes e zonas — Fortalezas do Ferro Negro
+Nas costas pedregosas do North Blue e nas bordas duras próximas ao Portal, a vida nas Fortalezas do Ferro Negro cheira a carvão molhado, óleo de armadura e sopa grossa de pão preto. Quem vive sob muralhas frias mede respeito pela palavra cumprida na chuva, pela espessura do aço batido e pela disposição de vigiar a fogueira até o último clarão cinza da madrugada.
+
+No cotidiano predominam mantos pesados de lã cinzenta, gibões de couro remendado, chapas foscas de ferro nas patrulhas de cerco, botas altas de marcha e amuletos simples de sal grosso contra ventos ruins perto do cais. À mesa chegam caldo denso de nabo com carne seca, pão escuro assado em pedra quente, queijo curado firme, cerveja leve de cevada e chá amargo de casca de pinho.
+
+As sete subculturas reúnem os veteranos do Bando do Falcão, os castelos de Midland, a rigidez da Santa Sé, os guerreiros Kushan de arma curva, a ilha serena dos elfos de Skellig, as forjas solitárias da serra e a ordem da Corrente de Ferro, vigiando três zonas perigosas: o Eclipse do Lago Rubro, o Abismo da Convicção e a Cidadela da Mão Escura. Na regra do mundo, toda técnica desta tradição pertence exclusivamente ao sistema `ferro_negro` — vigor brutal, aço pesado e ritos discretos de sal e círculo.
+
 ## Fontes
 Textos em paráfrase própria, baseados nas páginas oficiais da Berserk Wiki:
 - Berserk Wiki — [Brand of Sacrifice](https://berserk.fandom.com/wiki/Brand_of_Sacrifice)

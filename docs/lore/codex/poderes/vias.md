@@ -813,3 +813,45 @@
 **Limite:** Sem descanso e comida farta, causa lesão grave antes do resultado.
 **Quem usa:** Vegeta, Goku e Bardock.
 **Fonte:** dragonball.fandom.com/wiki/Gravity_Training
+
+## FER-VIA-aco-pesado-de-campo — Aço Pesado de Campo
+`sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · raridade: comum · coleção: FERRO_VIAS`
+**Resumo:** Empunha lâminas muito largas usando impulso corporal inteiro para partir escudos e barreiras.
+**Limite:** Exige força bruta e cansa rápido ombros em lutas longas.
+**Quem usa:** Guts e veteranos de cerco.
+**Fonte:** berserk.fandom.com/wiki/Dragonslayer
+
+## FER-VIA-balestra-e-canhao — Balestra e Mecanismos de Cerco
+`sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · raridade: incomum · coleção: FERRO_VIAS`
+**Resumo:** Combina tiro preciso de besta curta, pólvora contida e próteses mecânicas em emboscadas.
+**Limite:** Depende de recarga seca; chuva forte atrapalha pólvora exposta.
+**Quem usa:** Guts, Rickert e artilheiros.
+**Fonte:** berserk.fandom.com/wiki/Repeater_Crossbow
+
+## FER-VIA-guarda-de-cavalaria — Guarda de Cavalaria e Lança
+`sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · raridade: comum · coleção: FERRO_VIAS`
+**Resumo:** Coordena escudo firme, estandarte e investida alinhada para quebrar frentes inimigas.
+**Limite:** Perde agilidade em becos estreitos ou conveses lotados.
+**Quem usa:** Griffith, Casca, Locus e cavaleiros.
+**Fonte:** berserk.fandom.com/wiki/Midland
+
+## FER-VIA-sal-e-prece-contra-sombra — Sal e Ritos Contra Sombra
+`sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · raridade: incomum · coleção: FERRO_VIAS`
+**Resumo:** Usa círculos simples de sal, preces curtas e lanternas firmes para acalmar medo noturno.
+**Limite:** Não substitui aço contra adversário físico nem impede flechas.
+**Quem usa:** Farnese e monges atentos.
+**Fonte:** berserk.fandom.com/wiki/Holy_See
+
+## FER-VIA-bruxaria-da-floresta — Bruxaria Serena da Floresta
+`sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · raridade: rara · coleção: FERRO_VIAS`
+**Resumo:** Reúne paciência, selos de giz e afinidade natural com vento, água e raízes da ilha.
+**Limite:** Exige calma absoluta e tempo de preparo fora do caos direto.
+**Quem usa:** Schierke e Flora.
+**Fonte:** berserk.fandom.com/wiki/Magic
+
+## FER-VIA-arma-kushan-curva — Lâminas Curvas e Névoa Kushan
+`sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · raridade: incomum · coleção: FERRO_VIAS`
+**Resumo:** Une acrobacias silenciosas, armas curvas gêmeas e bombas simples de fumaça seca.
+**Limite:** Vulnerável a golpes pesados diretos em espaço aberto sem fuga.
+**Quem usa:** Silat e batedores Kushan.
+**Fonte:** berserk.fandom.com/wiki/Silat
