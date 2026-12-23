@@ -1,0 +1,10 @@
+[
+  {
+    "id": "jim-gordon",
+    "nome": "Jim Gordon",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/portos-de-detetives.md",
+    "aparencia": "Homem de meia-idade com rosto cansado e firme, bigode espesso castanho-grisalho e óculos redondos de aro fino molhados de garoa. Veste sobretudo bege gasto sobre gravata escura, chapéu de feltro úmido e distintivo liso de latão no peito. Uma mão ajeita os óculos enquanto a outra segura a aba do chapéu. Fundo simples de cais chuvoso com tijolo escuro e luz morna de lampião.",
+    "arquivo": "assets/img/personagens/jim-gordon.webp"
+  }
+]

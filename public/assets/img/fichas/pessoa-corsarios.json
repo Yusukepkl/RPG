@@ -1,0 +1,10 @@
+[
+  {
+    "id": "dora-barreto",
+    "nome": "Dora Barreto",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/textos/pessoas-culturas/corsarios.md",
+    "aparencia": "Mulher de quarenta anos, pele curtida de sol, ombros firmes e mãos calejadas de corda e sal. Cabelo castanho-escuro preso num coque apertado, olhar atento e meio sorriso seco. Veste camisa de linho arregaçada, colete marrom gasto e uma corda fina com nó no pulso, apoiando a mão num timão de madeira. Fundo simples de cais claro sob sol forte e brisa marinha.",
+    "arquivo": "assets/img/pessoas/dora-barreto.webp"
+  }
+]

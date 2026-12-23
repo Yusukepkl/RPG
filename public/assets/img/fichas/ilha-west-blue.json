@@ -1,0 +1,10 @@
+[
+  {
+    "id": "porto-de-cobre",
+    "nome": "Porto de Cobre",
+    "tipo": "ilha",
+    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "aparencia": "Vista aberta do mar aproximando-se de um porto industrial de pedra escura mergulhado em neblina baixa e garoa fina. Armazéns altos de tijolo vermelho-escuro alinham-se ao longo de docas molhadas e escadas sombreadas sob os cais. Como marco central, grandes guindastes de bronze esverdeado erguem-se contra o céu nublado azul-acinzentado, pontilhados por luzes quentes de lampiões de gás refletindo na água escura, sem pessoas em destaque.",
+    "arquivo": "assets/img/ilhas/porto-de-cobre.webp"
+  }
+]

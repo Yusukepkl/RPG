@@ -1,0 +1,10 @@
+[
+  {
+    "id": "caua-silveira",
+    "nome": "Cauã Silveira",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/textos/pessoas-culturas/serras-da-respiracao.md",
+    "aparencia": "Menino de nove anos, rosto redondo e alegre, bochechas coradas de sol e cabelo preto despenteado. Veste túnica simples de algodão cru, lenço claro no pescoço e avental de pano gasto. Segura um cesto trançado com pêssegos maduros contra o peito e carrega uma pequena cabaça vazia presa na cintura, em postura animada do dia a dia. Fundo simples de pomar ensolarado na encosta amarelada.",
+    "arquivo": "assets/img/pessoas/caua-silveira.webp"
+  }
+]
