@@ -1,0 +1,66 @@
+[
+  {
+    "id": "odair-mesquita",
+    "nome": "Odair Mesquita",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
+    "aparencia": "Idoso magro de dedos compridos manchados de cola, pele clara, cabelos brancos despenteados atrás das orelhas e bigode branco caído. Óculos redondos apoiados na ponta do nariz e olhar manso. Veste colete verde-oliva sobre camisa creme arregaçada e avental de pano escuro com bolsos. Segura uma agulha grossa encerada costurando a lombada de um caderno grande. Fundo de bancada de encadernação com livros empilhados.",
+    "arquivo": null
+  },
+  {
+    "id": "iolanda-bastos",
+    "nome": "Iolanda Bastos",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
+    "aparencia": "Mulher forte de quarenta e quatro anos, pele parda dourada, ombros largos e cabelo castanho ondulado preso em rabo baixo. Expressão prática e aberta, com leve poeira branca no rosto. Veste blusa clara de linho, avental grosso cor de trigo e lenço azul no pescoço. Segura um punhado de grãos de trigo abertos na palma para cheirar. Fundo ensolarado de armazém cheio de sacos de farinha.",
+    "arquivo": null
+  },
+  {
+    "id": "gael-pinheiro",
+    "nome": "Gael Pinheiro",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
+    "aparencia": "Menino de dez anos, magrinho e animado, pele morena clara, nariz pequeno cheio de sardas e cabelo castanho-claro todo empoeirado de farinha. Veste camisa simples de manga curta, calção largo com suspensório gasto e sapatos de pano. Abre os braços imitando o giro de uma pá de moinho com sorriso travesso. Fundo diurno claro de pátio de moinho com pás de madeira ao longe.",
+    "arquivo": null
+  },
+  {
+    "id": "elvira-souto",
+    "nome": "Elvira Souto",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
+    "aparencia": "Mulher de cinquenta e oito anos, estatura média e porte firme, pele clara com linhas finas no rosto, cabelo castanho-grisalho cortado no ombro e olhar desconfiado. Veste vestido escuro de gola fechada, colete vinho de botões e xale fino. Segura uma lanterna de vidro limpo contra o peito testando uma pedra luminosa clara. Fundo de lojinha apertada com prateleiras de lampiões ao anoitecer.",
+    "arquivo": null
+  },
+  {
+    "id": "romulo-aguiar",
+    "nome": "Rômulo Aguiar",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
+    "aparencia": "Homem esguio de trinta e um anos, pele morena, cabelo preto ondulado e cavanhaque leve, com expressão calma e bem-humorada. Veste camisa branca aberta no pescoço, jaqueta curta azul-marinho gasta e bolsa lateral de couro cheia de envelopes. Apoia uma mão num pequeno livro surrado de capa gasta aberto na cintura, gerando uma brisa leve nos cabelos. Fundo de balsa simples em canal claro.",
+    "arquivo": null
+  },
+  {
+    "id": "nora-cavalcanti",
+    "nome": "Nora Cavalcanti",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
+    "aparencia": "Mulher jovem de vinte e sete anos, baixa e ágil, pele negra clara, cabelo crespo volumoso preso por uma faixa amarela e marcas de tinta nas bochechas. Sorriso concentrado e olhar vivo. Veste camiseta clara manchada de pigmentos, macacão curto bege com bolsos e luva sem dedos na mão direita. Segura um pincel chato molhado em tinta azul. Fundo de ateliê aberto com bandeiras coloridas secando.",
+    "arquivo": null
+  },
+  {
+    "id": "decio-ferraz",
+    "nome": "Décio Ferraz",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
+    "aparencia": "Homem jovem de vinte e dois anos, alto e magro, pele clara, cabelo castanho-escuro liso e olhar atento voltado para o horizonte. Veste casaco curto cinza de vigia, cinto largo de couro com ganchos, luvas sem dedos e um pano cinza amarrado no pulso esquerdo. Segura uma lanterna de latão e testa a firmeza de um cabo grosso. Fundo de ponte alta de pedra sob vento fresco.",
+    "arquivo": null
+  },
+  {
+    "id": "maisa-diniz",
+    "nome": "Maísa Diniz",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/reinos-de-grimorios.md",
+    "aparencia": "Adolescente de dezesseis anos, baixa e esguia, pele parda, cabelo preto longo preso com lápis de madeira no coque e olhos curiosos. Veste blusa simples azul-clara, avental longo cinza-esverdeado manchado de tinta e saia até os joelhos. Segura uma pequena lata de folhas soltas e dois cadernos recém-dobrados contra o peito. Fundo de sótão aconchegante iluminado por claraboia e pilhas de papel.",
+    "arquivo": null
+  }
+]

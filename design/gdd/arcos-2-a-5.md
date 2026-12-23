@@ -1,7 +1,7 @@
 # Arcos 2 a 5 (GDD curto)
 
 Depois do arco 1 a história é livre até o arco 5, que tem marcos fixos e forma sempre diferente.
-Desenho completo: `docs/lore/arcos-2-a-5-e-a-catastrofe.md`. Implementação: ADR-0004 e ADR-0008.
+Desenho completo: `docs/lore/codex/mundo/arcos-2-a-5-e-a-catastrofe.md`. Implementação: ADR-0004 e ADR-0008.
 
 ## Arcos livres
 - **2, Bandeira própria (Blues):** aparece quem vai armar tudo, e o primeiro tripulante ganha nome.

@@ -1,0 +1,1281 @@
+# Jutsus: Kinjutsu
+
+## JT-0088 — Kuchiyose: Edo Tensei
+`categoria: Kinjutsu · rank: SS · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Exige DNA do falecido e um corpo vivo como sacrifício.
+**Limite:** Reanimados podem escapar do controle se quebrarem o selo ou conhecerem os selos de liberação.
+**Descrição:** Invoca almas do mundo puro em corpos imortais com chakra regenerativo.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":87,"id":"JT-0088","name":"Kuchiyose: Edo Tensei","category":"Kinjutsu","rank":"SS","nature":"Yin-Yang","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-0089 — Byakugō no In (Selo da Força de Cem)
+`categoria: Kinjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Anos acumulando chakra continuamente na testa.
+**Limite:** Regeneração acelerada encurta a expectativa de vida celular.
+**Descrição:** Libera reservas gigantescas e ativa cura automática instantânea.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":88,"id":"JT-0089","name":"Byakugō no In (Selo da Força de Cem)","category":"Kinjutsu","rank":"S","nature":"Yin","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-0090 — Kishō Tensei
+`categoria: Kinjutsu · rank: SS · natureza: Yang · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Consome toda a vida do usuário para ressuscitar o alvo.
+**Limite:** Fatal para quem executa em casos de morte recente.
+**Descrição:** Transfere a própria energia vital para devolver a vida a outro ser.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":89,"id":"JT-0090","name":"Kishō Tensei","category":"Kinjutsu","rank":"SS","nature":"Yang","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-0091 — Fushi Tensei
+`categoria: Kinjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Intervalo obrigatório de três anos entre trocas de corpo.
+**Limite:** Vulnerável a genjutsus oculares durante o ritual mental.
+**Descrição:** Transfere a alma do usuário para um novo corpo hospedeiro jovem.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":90,"id":"JT-0091","name":"Fushi Tensei","category":"Kinjutsu","rank":"S","nature":"Yin","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-0092 — Jashin: Shiji Hyōketsu
+`categoria: Kinjutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Exige ingerir sangue do alvo e permanecer dentro do círculo ritual.
+**Limite:** Se o usuário sair do círculo, a maldição é interrompida.
+**Descrição:** Espelha toda ferida sofrida pelo usuário diretamente no corpo amaldiçoado do inimigo.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":91,"id":"JT-0092","name":"Jashin: Shiji Hyōketsu","category":"Kinjutsu","rank":"S","nature":"Sem Elemento","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2396 — Eco Proibido da Cachoeira
+`categoria: Kinjutsu · rank: C · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Moderado (consome reserva padrão de combate).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Yin-Yang) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2395,"id":"JT-2396","name":"Eco Proibido da Cachoeira","category":"Kinjutsu","rank":"C","nature":"Yin-Yang","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2397 — Maldição de Areia
+`categoria: Kinjutsu · rank: E · natureza: Yang · coleção: JUTSUS_CATALOG_3000`
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Yang) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2396,"id":"JT-2397","name":"Maldição de Areia","category":"Kinjutsu","rank":"E","nature":"Yang","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2398 — Pacto Sombrio do Lobo (Calor)
+`categoria: Kinjutsu · rank: C · natureza: Calor (Shakuton) · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Moderado (consome reserva padrão de combate).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Calor (Shakuton)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2397,"id":"JT-2398","name":"Pacto Sombrio do Lobo (Calor)","category":"Kinjutsu","rank":"C","nature":"Calor (Shakuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2399 — Sombra Morta de Lava
+`categoria: Kinjutsu · rank: C · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Moderado (consome reserva padrão de combate).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Divino (Shinjutsu)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2398,"id":"JT-2399","name":"Sombra Morta de Lava","category":"Kinjutsu","rank":"C","nature":"Divino (Shinjutsu)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2400 — Colapso da Raposa (Lava)
+`categoria: Kinjutsu · rank: D · natureza: Lava (Yōton) · coleção: JUTSUS_CATALOG_3000`
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Lava (Yōton)) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2399,"id":"JT-2400","name":"Colapso da Raposa (Lava)","category":"Kinjutsu","rank":"D","nature":"Lava (Yōton)","origin":"Canônico (Naruto)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2401 — Colapso do Eclipse
+`categoria: Kinjutsu · rank: C · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Moderado (consome reserva padrão de combate).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Sem Elemento) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2400,"id":"JT-2401","name":"Colapso do Eclipse","category":"Kinjutsu","rank":"C","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2402 — Sacrifício do Céu Aberto (Explosão)
+`categoria: Kinjutsu · rank: C · natureza: Explosão (Bakuton) · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Moderado (consome reserva padrão de combate).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Explosão (Bakuton)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2401,"id":"JT-2402","name":"Sacrifício do Céu Aberto (Explosão)","category":"Kinjutsu","rank":"C","nature":"Explosão (Bakuton)","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2403 — Sacrifício do Lobo
+`categoria: Kinjutsu · rank: E · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Sem Elemento) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2402,"id":"JT-2403","name":"Sacrifício do Lobo","category":"Kinjutsu","rank":"E","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2404 — Selo de Sangue da Tempestade (Doton)
+`categoria: Kinjutsu · rank: C · natureza: Doton · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Moderado (consome reserva padrão de combate).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Doton) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2403,"id":"JT-2404","name":"Selo de Sangue da Tempestade (Doton)","category":"Kinjutsu","rank":"C","nature":"Doton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2405 — Tormenta Proibida de Chumbo
+`categoria: Kinjutsu · rank: S · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Severo (risco real de exaustão física ou dano colateral).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Yin-Yang) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2404,"id":"JT-2405","name":"Tormenta Proibida de Chumbo","category":"Kinjutsu","rank":"S","nature":"Yin-Yang","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2406 — Rito Proibido do Trovão (Madeira)
+`categoria: Kinjutsu · rank: S · natureza: Madeira (Mokuton) · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Severo (risco real de exaustão física ou dano colateral).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Madeira (Mokuton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2405,"id":"JT-2406","name":"Rito Proibido do Trovão (Madeira)","category":"Kinjutsu","rank":"S","nature":"Madeira (Mokuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2407 — Selo de Sangue de Prata (Lava)
+`categoria: Kinjutsu · rank: D · natureza: Lava (Yōton) · coleção: JUTSUS_CATALOG_3000`
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Lava (Yōton)) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2406,"id":"JT-2407","name":"Selo de Sangue de Prata (Lava)","category":"Kinjutsu","rank":"D","nature":"Lava (Yōton)","origin":"Canônico (Shippūden)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2408 — Sacrifício de Aço
+`categoria: Kinjutsu · rank: B · natureza: Yang · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Alto (exige controle rigoroso e recuperação breve).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Yang) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2407,"id":"JT-2408","name":"Sacrifício de Aço","category":"Kinjutsu","rank":"B","nature":"Yang","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2409 — Pacto Sombrio de Sangue (Raiton)
+`categoria: Kinjutsu · rank: E · natureza: Raiton · coleção: JUTSUS_CATALOG_3000`
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Raiton) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2408,"id":"JT-2409","name":"Pacto Sombrio de Sangue (Raiton)","category":"Kinjutsu","rank":"E","nature":"Raiton","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2410 — Rito Proibido do Vendaval (Chama)
+`categoria: Kinjutsu · rank: SS · natureza: Chama (Enton) · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Chama (Enton)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2409,"id":"JT-2410","name":"Rito Proibido do Vendaval (Chama)","category":"Kinjutsu","rank":"SS","nature":"Chama (Enton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2411 — Sacrifício do Falcão (Tufão)
+`categoria: Kinjutsu · rank: C · natureza: Tufão (Taifū) · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Moderado (consome reserva padrão de combate).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Tufão (Taifū)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2410,"id":"JT-2411","name":"Sacrifício do Falcão (Tufão)","category":"Kinjutsu","rank":"C","nature":"Tufão (Taifū)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2412 — Eco Proibido do Norte (Fūton)
+`categoria: Kinjutsu · rank: SS · natureza: Fūton · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Fūton) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2411,"id":"JT-2412","name":"Eco Proibido do Norte (Fūton)","category":"Kinjutsu","rank":"SS","nature":"Fūton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2413 — Rito Proibido do Relâmpago (Lava)
+`categoria: Kinjutsu · rank: A · natureza: Lava (Yōton) · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Elevado (limita repetições seguidas no mesmo dia).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Lava (Yōton)) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2412,"id":"JT-2413","name":"Rito Proibido do Relâmpago (Lava)","category":"Kinjutsu","rank":"A","nature":"Lava (Yōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2414 — Tormenta Proibida do Tigre (Chama)
+`categoria: Kinjutsu · rank: S · natureza: Chama (Enton) · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Severo (risco real de exaustão física ou dano colateral).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Chama (Enton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2413,"id":"JT-2414","name":"Tormenta Proibida do Tigre (Chama)","category":"Kinjutsu","rank":"S","nature":"Chama (Enton)","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2415 — Eco Proibido do Norte
+`categoria: Kinjutsu · rank: D · natureza: Yang · coleção: JUTSUS_CATALOG_3000`
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Yang) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2414,"id":"JT-2415","name":"Eco Proibido do Norte","category":"Kinjutsu","rank":"D","nature":"Yang","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2416 — Quebra de Limite de Bronze (Madeira)
+`categoria: Kinjutsu · rank: S · natureza: Madeira (Mokuton) · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Severo (risco real de exaustão física ou dano colateral).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Madeira (Mokuton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2415,"id":"JT-2416","name":"Quebra de Limite de Bronze (Madeira)","category":"Kinjutsu","rank":"S","nature":"Madeira (Mokuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2417 — Sombra Morta das Profundezas (Vapor)
+`categoria: Kinjutsu · rank: S · natureza: Vapor (Futton) · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Severo (risco real de exaustão física ou dano colateral).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Vapor (Futton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2416,"id":"JT-2417","name":"Sombra Morta das Profundezas (Vapor)","category":"Kinjutsu","rank":"S","nature":"Vapor (Futton)","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2418 — Selo de Sangue da Cicatriz (Tufão)
+`categoria: Kinjutsu · rank: E · natureza: Tufão (Taifū) · coleção: JUTSUS_CATALOG_3000`
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Tufão (Taifū)) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2417,"id":"JT-2418","name":"Selo de Sangue da Cicatriz (Tufão)","category":"Kinjutsu","rank":"E","nature":"Tufão (Taifū)","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2419 — Sombra Morta do Juramento (Tempestade)
+`categoria: Kinjutsu · rank: S · natureza: Tempestade (Ranton) · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Severo (risco real de exaustão física ou dano colateral).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Tempestade (Ranton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2418,"id":"JT-2419","name":"Sombra Morta do Juramento (Tempestade)","category":"Kinjutsu","rank":"S","nature":"Tempestade (Ranton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2420 — Corrupção de Geada (Vapor)
+`categoria: Kinjutsu · rank: E · natureza: Vapor (Futton) · coleção: JUTSUS_CATALOG_3000`
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Vapor (Futton)) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2419,"id":"JT-2420","name":"Corrupção de Geada (Vapor)","category":"Kinjutsu","rank":"E","nature":"Vapor (Futton)","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2421 — Pacto Sombrio do Trovão (Fūton)
+`categoria: Kinjutsu · rank: D · natureza: Fūton · coleção: JUTSUS_CATALOG_3000`
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Fūton) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2420,"id":"JT-2421","name":"Pacto Sombrio do Trovão (Fūton)","category":"Kinjutsu","rank":"D","nature":"Fūton","origin":"Canônico (Boruto)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2422 — Quebra de Limite das Profundezas (Raiton)
+`categoria: Kinjutsu · rank: B · natureza: Raiton · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Quebra de Limite das Profundezas (Raiton)
+**Custo:** Alto (exige controle rigoroso e recuperação breve).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Raiton) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2421,"id":"JT-2422","name":"§Nome","category":"Kinjutsu","rank":"B","nature":"Raiton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2423 — Reanimação de Cristal (Aço)
+`categoria: Kinjutsu · rank: E · natureza: Aço (Kōton) · coleção: JUTSUS_CATALOG_3000`
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Aço (Kōton)) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2422,"id":"JT-2423","name":"Reanimação de Cristal (Aço)","category":"Kinjutsu","rank":"E","nature":"Aço (Kōton)","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2424 — Quebra de Limite de Âmbar
+`categoria: Kinjutsu · rank: E · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Espaço-Tempo) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2423,"id":"JT-2424","name":"Quebra de Limite de Âmbar","category":"Kinjutsu","rank":"E","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2425 — Rito Proibido da Cachoeira (Explosão)
+`categoria: Kinjutsu · rank: B · natureza: Explosão (Bakuton) · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Alto (exige controle rigoroso e recuperação breve).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Explosão (Bakuton)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2424,"id":"JT-2425","name":"Rito Proibido da Cachoeira (Explosão)","category":"Kinjutsu","rank":"B","nature":"Explosão (Bakuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2426 — Quebra de Limite de Cinzas (Suiton)
+`categoria: Kinjutsu · rank: D · natureza: Suiton · coleção: JUTSUS_CATALOG_3000`
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Suiton) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2425,"id":"JT-2426","name":"Quebra de Limite de Cinzas (Suiton)","category":"Kinjutsu","rank":"D","nature":"Suiton","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2427 — Maldição de Bronze
+`categoria: Kinjutsu · rank: D · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Yin) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2426,"id":"JT-2427","name":"Maldição de Bronze","category":"Kinjutsu","rank":"D","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2428 — Sacrifício da Cachoeira (Doton)
+`categoria: Kinjutsu · rank: E · natureza: Doton · coleção: JUTSUS_CATALOG_3000`
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Doton) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2427,"id":"JT-2428","name":"Sacrifício da Cachoeira (Doton)","category":"Kinjutsu","rank":"E","nature":"Doton","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2429 — Quebra de Limite do Sul (Tempestade)
+`categoria: Kinjutsu · rank: SS · natureza: Tempestade (Ranton) · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Tempestade (Ranton)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2428,"id":"JT-2429","name":"Quebra de Limite do Sul (Tempestade)","category":"Kinjutsu","rank":"SS","nature":"Tempestade (Ranton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2430 — Pacto Sombrio de Âmbar (Magnetismo)
+`categoria: Kinjutsu · rank: S · natureza: Magnetismo (Jiton) · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Severo (risco real de exaustão física ou dano colateral).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Magnetismo (Jiton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2429,"id":"JT-2430","name":"Pacto Sombrio de Âmbar (Magnetismo)","category":"Kinjutsu","rank":"S","nature":"Magnetismo (Jiton)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2431 — Eco Proibido do Juramento
+`categoria: Kinjutsu · rank: B · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Alto (exige controle rigoroso e recuperação breve).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Espaço-Tempo) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2430,"id":"JT-2431","name":"Eco Proibido do Juramento","category":"Kinjutsu","rank":"B","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2432 — Maldição de Aço (Tempestade)
+`categoria: Kinjutsu · rank: A · natureza: Tempestade (Ranton) · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Elevado (limita repetições seguidas no mesmo dia).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Tempestade (Ranton)) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2431,"id":"JT-2432","name":"Maldição de Aço (Tempestade)","category":"Kinjutsu","rank":"A","nature":"Tempestade (Ranton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2433 — Selo de Sangue do Eclipse (Calor)
+`categoria: Kinjutsu · rank: A · natureza: Calor (Shakuton) · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Elevado (limita repetições seguidas no mesmo dia).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Calor (Shakuton)) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2432,"id":"JT-2433","name":"Selo de Sangue do Eclipse (Calor)","category":"Kinjutsu","rank":"A","nature":"Calor (Shakuton)","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2434 — Pacto Sombrio do Lobo
+`categoria: Kinjutsu · rank: SS · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Yin-Yang) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2433,"id":"JT-2434","name":"Pacto Sombrio do Lobo","category":"Kinjutsu","rank":"SS","nature":"Yin-Yang","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2435 — Tormenta Proibida de Jade (Cristal)
+`categoria: Kinjutsu · rank: C · natureza: Cristal (Shōton) · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Moderado (consome reserva padrão de combate).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Cristal (Shōton)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2434,"id":"JT-2435","name":"Tormenta Proibida de Jade (Cristal)","category":"Kinjutsu","rank":"C","nature":"Cristal (Shōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2436 — Eco Proibido da Tempestade (Gelo)
+`categoria: Kinjutsu · rank: SS · natureza: Gelo (Hyōton) · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Gelo (Hyōton)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2435,"id":"JT-2436","name":"Eco Proibido da Tempestade (Gelo)","category":"Kinjutsu","rank":"SS","nature":"Gelo (Hyōton)","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2437 — Colapso do Leão (Katon)
+`categoria: Kinjutsu · rank: A · natureza: Katon · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Elevado (limita repetições seguidas no mesmo dia).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Katon) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2436,"id":"JT-2437","name":"Colapso do Leão (Katon)","category":"Kinjutsu","rank":"A","nature":"Katon","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2438 — Rito Proibido do Corvo (Raiton)
+`categoria: Kinjutsu · rank: SS · natureza: Raiton · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Raiton) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2437,"id":"JT-2438","name":"Rito Proibido do Corvo (Raiton)","category":"Kinjutsu","rank":"SS","nature":"Raiton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2439 — Sombra Morta da Fênix (Magnetismo)
+`categoria: Kinjutsu · rank: C · natureza: Magnetismo (Jiton) · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Moderado (consome reserva padrão de combate).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Magnetismo (Jiton)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2438,"id":"JT-2439","name":"Sombra Morta da Fênix (Magnetismo)","category":"Kinjutsu","rank":"C","nature":"Magnetismo (Jiton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2440 — Rito Proibido do Lobo (Explosão)
+`categoria: Kinjutsu · rank: C · natureza: Explosão (Bakuton) · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Moderado (consome reserva padrão de combate).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Explosão (Bakuton)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2439,"id":"JT-2440","name":"Rito Proibido do Lobo (Explosão)","category":"Kinjutsu","rank":"C","nature":"Explosão (Bakuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2441 — Maldição da Raposa (Cristal)
+`categoria: Kinjutsu · rank: A · natureza: Cristal (Shōton) · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Elevado (limita repetições seguidas no mesmo dia).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Cristal (Shōton)) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2440,"id":"JT-2441","name":"Maldição da Raposa (Cristal)","category":"Kinjutsu","rank":"A","nature":"Cristal (Shōton)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2442 — Selo de Sangue do Juramento
+`categoria: Kinjutsu · rank: C · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Moderado (consome reserva padrão de combate).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Espaço-Tempo) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2441,"id":"JT-2442","name":"Selo de Sangue do Juramento","category":"Kinjutsu","rank":"C","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2443 — Sombra Morta de Ferro (Calor)
+`categoria: Kinjutsu · rank: A · natureza: Calor (Shakuton) · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Elevado (limita repetições seguidas no mesmo dia).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Calor (Shakuton)) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2442,"id":"JT-2443","name":"Sombra Morta de Ferro (Calor)","category":"Kinjutsu","rank":"A","nature":"Calor (Shakuton)","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2444 — Tormenta Proibida do Eclipse (Madeira) — Forma 7
+`categoria: Kinjutsu · rank: C · natureza: Madeira (Mokuton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Tormenta Proibida do Eclipse (Madeira) — Forma 7
+**Custo:** Moderado (consome reserva padrão de combate).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Madeira (Mokuton)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2443,"id":"JT-2444","name":"§Nome","category":"Kinjutsu","rank":"C","nature":"Madeira (Mokuton)","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2445 — Sacrifício da Maré Alta — Forma 3
+`categoria: Kinjutsu · rank: B · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Alto (exige controle rigoroso e recuperação breve).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Yin-Yang) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2444,"id":"JT-2445","name":"Sacrifício da Maré Alta — Forma 3","category":"Kinjutsu","rank":"B","nature":"Yin-Yang","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2446 — Reanimação da Raposa (Raiton) — Forma 5
+`categoria: Kinjutsu · rank: E · natureza: Raiton · coleção: JUTSUS_CATALOG_3000`
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Raiton) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2445,"id":"JT-2446","name":"Reanimação da Raposa (Raiton) — Forma 5","category":"Kinjutsu","rank":"E","nature":"Raiton","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2447 — Sombra Morta de Cinzas (Chama) — Forma 10
+`categoria: Kinjutsu · rank: S · natureza: Chama (Enton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Sombra Morta de Cinzas (Chama) — Forma 10
+**Custo:** Severo (risco real de exaustão física ou dano colateral).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Chama (Enton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2446,"id":"JT-2447","name":"§Nome","category":"Kinjutsu","rank":"S","nature":"Chama (Enton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2448 — Reanimação de Obsidiana (Tempestade) — Forma 10
+`categoria: Kinjutsu · rank: SS · natureza: Tempestade (Ranton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Reanimação de Obsidiana (Tempestade) — Forma 10
+**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Tempestade (Ranton)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2447,"id":"JT-2448","name":"§Nome","category":"Kinjutsu","rank":"SS","nature":"Tempestade (Ranton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2449 — Sombra Morta de Geada (Katon) — Forma 3
+`categoria: Kinjutsu · rank: S · natureza: Katon · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Severo (risco real de exaustão física ou dano colateral).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Katon) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2448,"id":"JT-2449","name":"Sombra Morta de Geada (Katon) — Forma 3","category":"Kinjutsu","rank":"S","nature":"Katon","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2450 — Maldição da Serpente (Aço) — Forma 6
+`categoria: Kinjutsu · rank: A · natureza: Aço (Kōton) · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Elevado (limita repetições seguidas no mesmo dia).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Aço (Kōton)) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2449,"id":"JT-2450","name":"Maldição da Serpente (Aço) — Forma 6","category":"Kinjutsu","rank":"A","nature":"Aço (Kōton)","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2451 — Reanimação de Sangue — Forma 5
+`categoria: Kinjutsu · rank: E · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Yin-Yang) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2450,"id":"JT-2451","name":"Reanimação de Sangue — Forma 5","category":"Kinjutsu","rank":"E","nature":"Yin-Yang","origin":"Canônico (Shippūden)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2452 — Maldição de Areia (Poeira) — Forma 10
+`categoria: Kinjutsu · rank: B · natureza: Poeira (Jinton) · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Alto (exige controle rigoroso e recuperação breve).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Poeira (Jinton)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2451,"id":"JT-2452","name":"Maldição de Areia (Poeira) — Forma 10","category":"Kinjutsu","rank":"B","nature":"Poeira (Jinton)","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2453 — Sacrifício do Falcão (Vapor) — Forma 6
+`categoria: Kinjutsu · rank: A · natureza: Vapor (Futton) · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Elevado (limita repetições seguidas no mesmo dia).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Vapor (Futton)) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2452,"id":"JT-2453","name":"Sacrifício do Falcão (Vapor) — Forma 6","category":"Kinjutsu","rank":"A","nature":"Vapor (Futton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2454 — Quebra de Limite da Cachoeira (Gelo) — Forma 8
+`categoria: Kinjutsu · rank: SS · natureza: Gelo (Hyōton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Quebra de Limite da Cachoeira (Gelo) — Forma 8
+**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Gelo (Hyōton)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2453,"id":"JT-2454","name":"§Nome","category":"Kinjutsu","rank":"SS","nature":"Gelo (Hyōton)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2455 — Reanimação das Profundezas (Calor) — Forma 5
+`categoria: Kinjutsu · rank: D · natureza: Calor (Shakuton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Reanimação das Profundezas (Calor) — Forma 5
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Calor (Shakuton)) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2454,"id":"JT-2455","name":"§Nome","category":"Kinjutsu","rank":"D","nature":"Calor (Shakuton)","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2456 — Pacto Sombrio de Prata (Katon) — Forma 6
+`categoria: Kinjutsu · rank: A · natureza: Katon · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Pacto Sombrio de Prata (Katon) — Forma 6
+**Custo:** Elevado (limita repetições seguidas no mesmo dia).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Katon) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2455,"id":"JT-2456","name":"§Nome","category":"Kinjutsu","rank":"A","nature":"Katon","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2457 — Tormenta Proibida do Corvo — Forma 2
+`categoria: Kinjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2456,"id":"JT-2457","name":"Tormenta Proibida do Corvo — Forma 2","category":"Kinjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2458 — Sombra Morta do Céu Aberto — Forma 8
+`categoria: Kinjutsu · rank: B · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Alto (exige controle rigoroso e recuperação breve).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Yin-Yang) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2457,"id":"JT-2458","name":"Sombra Morta do Céu Aberto — Forma 8","category":"Kinjutsu","rank":"B","nature":"Yin-Yang","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2459 — Reanimação de Sangue (Fūton) — Forma 5
+`categoria: Kinjutsu · rank: SS · natureza: Fūton · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Fūton) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2458,"id":"JT-2459","name":"Reanimação de Sangue (Fūton) — Forma 5","category":"Kinjutsu","rank":"SS","nature":"Fūton","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2460 — Sacrifício da Alvorada — Forma 9
+`categoria: Kinjutsu · rank: C · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Moderado (consome reserva padrão de combate).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Espaço-Tempo) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2459,"id":"JT-2460","name":"Sacrifício da Alvorada — Forma 9","category":"Kinjutsu","rank":"C","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2461 — Maldição de Sangue (Tempestade) — Forma 2
+`categoria: Kinjutsu · rank: B · natureza: Tempestade (Ranton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Maldição de Sangue (Tempestade) — Forma 2
+**Custo:** Alto (exige controle rigoroso e recuperação breve).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Tempestade (Ranton)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2460,"id":"JT-2461","name":"§Nome","category":"Kinjutsu","rank":"B","nature":"Tempestade (Ranton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2462 — Colapso da Maré Alta — Forma 9
+`categoria: Kinjutsu · rank: E · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Yin-Yang) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2461,"id":"JT-2462","name":"Colapso da Maré Alta — Forma 9","category":"Kinjutsu","rank":"E","nature":"Yin-Yang","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2463 — Sombra Morta de Obsidiana (Fūton) — Forma 3
+`categoria: Kinjutsu · rank: S · natureza: Fūton · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Sombra Morta de Obsidiana (Fūton) — Forma 3
+**Custo:** Severo (risco real de exaustão física ou dano colateral).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Fūton) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2462,"id":"JT-2463","name":"§Nome","category":"Kinjutsu","rank":"S","nature":"Fūton","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2464 — Sombra Morta de Cinzas (Suiton) — Forma 3
+`categoria: Kinjutsu · rank: B · natureza: Suiton · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Sombra Morta de Cinzas (Suiton) — Forma 3
+**Custo:** Alto (exige controle rigoroso e recuperação breve).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Suiton) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2463,"id":"JT-2464","name":"§Nome","category":"Kinjutsu","rank":"B","nature":"Suiton","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2465 — Reanimação de Jade (Vapor) — Forma 3
+`categoria: Kinjutsu · rank: A · natureza: Vapor (Futton) · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Elevado (limita repetições seguidas no mesmo dia).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Vapor (Futton)) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2464,"id":"JT-2465","name":"Reanimação de Jade (Vapor) — Forma 3","category":"Kinjutsu","rank":"A","nature":"Vapor (Futton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2466 — Selo de Sangue de Obsidiana (Suiton) — Forma 3
+`categoria: Kinjutsu · rank: B · natureza: Suiton · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Selo de Sangue de Obsidiana (Suiton) — Forma 3
+**Custo:** Alto (exige controle rigoroso e recuperação breve).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Suiton) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2465,"id":"JT-2466","name":"§Nome","category":"Kinjutsu","rank":"B","nature":"Suiton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2467 — Eco Proibido da Maré Alta (Aço) — Forma 5
+`categoria: Kinjutsu · rank: A · natureza: Aço (Kōton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Eco Proibido da Maré Alta (Aço) — Forma 5
+**Custo:** Elevado (limita repetições seguidas no mesmo dia).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Aço (Kōton)) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2466,"id":"JT-2467","name":"§Nome","category":"Kinjutsu","rank":"A","nature":"Aço (Kōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2468 — Sacrifício da Maré Alta (Cristal) — Forma 5
+`categoria: Kinjutsu · rank: SS · natureza: Cristal (Shōton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Sacrifício da Maré Alta (Cristal) — Forma 5
+**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Cristal (Shōton)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2467,"id":"JT-2468","name":"§Nome","category":"Kinjutsu","rank":"SS","nature":"Cristal (Shōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2469 — Pacto Sombrio da Fênix (Lava) — Forma 4
+`categoria: Kinjutsu · rank: B · natureza: Lava (Yōton) · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Alto (exige controle rigoroso e recuperação breve).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Lava (Yōton)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2468,"id":"JT-2469","name":"Pacto Sombrio da Fênix (Lava) — Forma 4","category":"Kinjutsu","rank":"B","nature":"Lava (Yōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2470 — Eco Proibido do Leão — Forma 4
+`categoria: Kinjutsu · rank: E · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Espaço-Tempo) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2469,"id":"JT-2470","name":"Eco Proibido do Leão — Forma 4","category":"Kinjutsu","rank":"E","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2471 — Sombra Morta da Maré Alta (Tempestade) — Forma 4
+`categoria: Kinjutsu · rank: S · natureza: Tempestade (Ranton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Sombra Morta da Maré Alta (Tempestade) — Forma 4
+**Custo:** Severo (risco real de exaustão física ou dano colateral).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Tempestade (Ranton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2470,"id":"JT-2471","name":"§Nome","category":"Kinjutsu","rank":"S","nature":"Tempestade (Ranton)","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2472 — Rito Proibido do Crepúsculo (Vapor) — Forma 3
+`categoria: Kinjutsu · rank: A · natureza: Vapor (Futton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Rito Proibido do Crepúsculo (Vapor) — Forma 3
+**Custo:** Elevado (limita repetições seguidas no mesmo dia).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Vapor (Futton)) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2471,"id":"JT-2472","name":"§Nome","category":"Kinjutsu","rank":"A","nature":"Vapor (Futton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2473 — Maldição de Sangue (Suiton) — Forma 5
+`categoria: Kinjutsu · rank: E · natureza: Suiton · coleção: JUTSUS_CATALOG_3000`
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Suiton) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2472,"id":"JT-2473","name":"Maldição de Sangue (Suiton) — Forma 5","category":"Kinjutsu","rank":"E","nature":"Suiton","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2474 — Rito Proibido da Cicatriz — Forma 3
+`categoria: Kinjutsu · rank: C · natureza: Yang · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Moderado (consome reserva padrão de combate).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Yang) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2473,"id":"JT-2474","name":"Rito Proibido da Cicatriz — Forma 3","category":"Kinjutsu","rank":"C","nature":"Yang","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2475 — Sacrifício do Sol Poente (Tufão) — Forma 9
+`categoria: Kinjutsu · rank: C · natureza: Tufão (Taifū) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Sacrifício do Sol Poente (Tufão) — Forma 9
+**Custo:** Moderado (consome reserva padrão de combate).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Tufão (Taifū)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2474,"id":"JT-2475","name":"§Nome","category":"Kinjutsu","rank":"C","nature":"Tufão (Taifū)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2476 — Eco Proibido de Geada — Forma 7
+`categoria: Kinjutsu · rank: B · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Alto (exige controle rigoroso e recuperação breve).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Espaço-Tempo) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2475,"id":"JT-2476","name":"Eco Proibido de Geada — Forma 7","category":"Kinjutsu","rank":"B","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2477 — Sacrifício do Redemoinho (Gelo) — Forma 4
+`categoria: Kinjutsu · rank: D · natureza: Gelo (Hyōton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Sacrifício do Redemoinho (Gelo) — Forma 4
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Gelo (Hyōton)) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2476,"id":"JT-2477","name":"§Nome","category":"Kinjutsu","rank":"D","nature":"Gelo (Hyōton)","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2478 — Colapso do Leão (Chama) — Forma 7
+`categoria: Kinjutsu · rank: S · natureza: Chama (Enton) · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Severo (risco real de exaustão física ou dano colateral).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Chama (Enton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2477,"id":"JT-2478","name":"Colapso do Leão (Chama) — Forma 7","category":"Kinjutsu","rank":"S","nature":"Chama (Enton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2479 — Pacto Sombrio de Geada (Vapor) — Forma 5
+`categoria: Kinjutsu · rank: B · natureza: Vapor (Futton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Pacto Sombrio de Geada (Vapor) — Forma 5
+**Custo:** Alto (exige controle rigoroso e recuperação breve).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Vapor (Futton)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2478,"id":"JT-2479","name":"§Nome","category":"Kinjutsu","rank":"B","nature":"Vapor (Futton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2480 — Selo de Sangue de Âmbar (Explosão) — Forma 5
+`categoria: Kinjutsu · rank: D · natureza: Explosão (Bakuton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Selo de Sangue de Âmbar (Explosão) — Forma 5
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Explosão (Bakuton)) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2479,"id":"JT-2480","name":"§Nome","category":"Kinjutsu","rank":"D","nature":"Explosão (Bakuton)","origin":"Canônico (Boruto)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2481 — Quebra de Limite de Geada (Aço) — Forma 3
+`categoria: Kinjutsu · rank: S · natureza: Aço (Kōton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Quebra de Limite de Geada (Aço) — Forma 3
+**Custo:** Severo (risco real de exaustão física ou dano colateral).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Aço (Kōton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2480,"id":"JT-2481","name":"§Nome","category":"Kinjutsu","rank":"S","nature":"Aço (Kōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2482 — Corrupção do Tigre (Fūton) — Forma 6
+`categoria: Kinjutsu · rank: S · natureza: Fūton · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Severo (risco real de exaustão física ou dano colateral).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Fūton) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2481,"id":"JT-2482","name":"Corrupção do Tigre (Fūton) — Forma 6","category":"Kinjutsu","rank":"S","nature":"Fūton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2483 — Quebra de Limite do Lobo — Forma 9
+`categoria: Kinjutsu · rank: D · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Divino (Shinjutsu)) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2482,"id":"JT-2483","name":"Quebra de Limite do Lobo — Forma 9","category":"Kinjutsu","rank":"D","nature":"Divino (Shinjutsu)","origin":"Canônico (Boruto)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2484 — Selo de Sangue do Horizonte (Gelo) — Forma 2
+`categoria: Kinjutsu · rank: A · natureza: Gelo (Hyōton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Selo de Sangue do Horizonte (Gelo) — Forma 2
+**Custo:** Elevado (limita repetições seguidas no mesmo dia).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Gelo (Hyōton)) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2483,"id":"JT-2484","name":"§Nome","category":"Kinjutsu","rank":"A","nature":"Gelo (Hyōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2485 — Quebra de Limite do Juramento — Forma 7
+`categoria: Kinjutsu · rank: SS · natureza: Yang · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Yang) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2484,"id":"JT-2485","name":"Quebra de Limite do Juramento — Forma 7","category":"Kinjutsu","rank":"SS","nature":"Yang","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2486 — Sacrifício do Abismo (Madeira) — Forma 10
+`categoria: Kinjutsu · rank: C · natureza: Madeira (Mokuton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Sacrifício do Abismo (Madeira) — Forma 10
+**Custo:** Moderado (consome reserva padrão de combate).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Madeira (Mokuton)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2485,"id":"JT-2486","name":"§Nome","category":"Kinjutsu","rank":"C","nature":"Madeira (Mokuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2487 — Sombra Morta do Sul (Chama) — Forma 10
+`categoria: Kinjutsu · rank: B · natureza: Chama (Enton) · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Alto (exige controle rigoroso e recuperação breve).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Chama (Enton)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2486,"id":"JT-2487","name":"Sombra Morta do Sul (Chama) — Forma 10","category":"Kinjutsu","rank":"B","nature":"Chama (Enton)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2488 — Quebra de Limite da Cicatriz — Forma 3
+`categoria: Kinjutsu · rank: A · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Elevado (limita repetições seguidas no mesmo dia).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Divino (Shinjutsu)) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2487,"id":"JT-2488","name":"Quebra de Limite da Cicatriz — Forma 3","category":"Kinjutsu","rank":"A","nature":"Divino (Shinjutsu)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2489 — Quebra de Limite de Areia (Vapor) — Forma 10
+`categoria: Kinjutsu · rank: B · natureza: Vapor (Futton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Quebra de Limite de Areia (Vapor) — Forma 10
+**Custo:** Alto (exige controle rigoroso e recuperação breve).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Vapor (Futton)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2488,"id":"JT-2489","name":"§Nome","category":"Kinjutsu","rank":"B","nature":"Vapor (Futton)","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2490 — Selo de Sangue da Raposa (Explosão) — Forma 8
+`categoria: Kinjutsu · rank: S · natureza: Explosão (Bakuton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Selo de Sangue da Raposa (Explosão) — Forma 8
+**Custo:** Severo (risco real de exaustão física ou dano colateral).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Explosão (Bakuton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2489,"id":"JT-2490","name":"§Nome","category":"Kinjutsu","rank":"S","nature":"Explosão (Bakuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2491 — Tormenta Proibida de Obsidiana (Poeira) — Forma 9
+`categoria: Kinjutsu · rank: B · natureza: Poeira (Jinton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Tormenta Proibida de Obsidiana (Poeira) — Forma 9
+**Custo:** Alto (exige controle rigoroso e recuperação breve).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Poeira (Jinton)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2490,"id":"JT-2491","name":"§Nome","category":"Kinjutsu","rank":"B","nature":"Poeira (Jinton)","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2492 — Sombra Morta do Horizonte (Raiton) — Forma 3
+`categoria: Kinjutsu · rank: S · natureza: Raiton · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Sombra Morta do Horizonte (Raiton) — Forma 3
+**Custo:** Severo (risco real de exaustão física ou dano colateral).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Raiton) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2491,"id":"JT-2492","name":"§Nome","category":"Kinjutsu","rank":"S","nature":"Raiton","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2493 — Rito Proibido do Dragão (Aço) — Forma 3
+`categoria: Kinjutsu · rank: D · natureza: Aço (Kōton) · coleção: JUTSUS_CATALOG_3000`
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Aço (Kōton)) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2492,"id":"JT-2493","name":"Rito Proibido do Dragão (Aço) — Forma 3","category":"Kinjutsu","rank":"D","nature":"Aço (Kōton)","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2494 — Rito Proibido do Lobo (Cristal) — Forma 7
+`categoria: Kinjutsu · rank: C · natureza: Cristal (Shōton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Rito Proibido do Lobo (Cristal) — Forma 7
+**Custo:** Moderado (consome reserva padrão de combate).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Cristal (Shōton)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2493,"id":"JT-2494","name":"§Nome","category":"Kinjutsu","rank":"C","nature":"Cristal (Shōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2495 — Rito Proibido de Espinhos — Forma 6
+`categoria: Kinjutsu · rank: S · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Severo (risco real de exaustão física ou dano colateral).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Yin-Yang) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2494,"id":"JT-2495","name":"Rito Proibido de Espinhos — Forma 6","category":"Kinjutsu","rank":"S","nature":"Yin-Yang","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2496 — Selo de Sangue de Obsidiana — Forma 7
+`categoria: Kinjutsu · rank: D · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Sem Elemento) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2495,"id":"JT-2496","name":"Selo de Sangue de Obsidiana — Forma 7","category":"Kinjutsu","rank":"D","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2497 — Reanimação da Serpente (Fūton) — Forma 3
+`categoria: Kinjutsu · rank: SS · natureza: Fūton · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Reanimação da Serpente (Fūton) — Forma 3
+**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Fūton) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2496,"id":"JT-2497","name":"§Nome","category":"Kinjutsu","rank":"SS","nature":"Fūton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2498 — Selo de Sangue do Oeste — Forma 7
+`categoria: Kinjutsu · rank: SS · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Espaço-Tempo) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2497,"id":"JT-2498","name":"Selo de Sangue do Oeste — Forma 7","category":"Kinjutsu","rank":"SS","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2499 — Eco Proibido da Lua Negra (Fūton) — Forma 4
+`categoria: Kinjutsu · rank: S · natureza: Fūton · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Eco Proibido da Lua Negra (Fūton) — Forma 4
+**Custo:** Severo (risco real de exaustão física ou dano colateral).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Fūton) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2498,"id":"JT-2499","name":"§Nome","category":"Kinjutsu","rank":"S","nature":"Fūton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2500 — Eco Proibido da Neblina (Doton) — Forma 10
+`categoria: Kinjutsu · rank: B · natureza: Doton · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Eco Proibido da Neblina (Doton) — Forma 10
+**Custo:** Alto (exige controle rigoroso e recuperação breve).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Doton) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2499,"id":"JT-2500","name":"§Nome","category":"Kinjutsu","rank":"B","nature":"Doton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2501 — Colapso do Sul (Calor) — Forma 9
+`categoria: Kinjutsu · rank: SS · natureza: Calor (Shakuton) · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Calor (Shakuton)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2500,"id":"JT-2501","name":"Colapso do Sul (Calor) — Forma 9","category":"Kinjutsu","rank":"SS","nature":"Calor (Shakuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2502 — Pacto Sombrio de Espinhos (Tempestade) — Forma 5
+`categoria: Kinjutsu · rank: D · natureza: Tempestade (Ranton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Pacto Sombrio de Espinhos (Tempestade) — Forma 5
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Tempestade (Ranton)) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2501,"id":"JT-2502","name":"§Nome","category":"Kinjutsu","rank":"D","nature":"Tempestade (Ranton)","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2503 — Sombra Morta de Obsidiana — Forma 10
+`categoria: Kinjutsu · rank: B · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Alto (exige controle rigoroso e recuperação breve).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Espaço-Tempo) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2502,"id":"JT-2503","name":"Sombra Morta de Obsidiana — Forma 10","category":"Kinjutsu","rank":"B","nature":"Espaço-Tempo","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2504 — Selo de Sangue do Vendaval (Katon) — Forma 8
+`categoria: Kinjutsu · rank: A · natureza: Katon · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Selo de Sangue do Vendaval (Katon) — Forma 8
+**Custo:** Elevado (limita repetições seguidas no mesmo dia).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Katon) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2503,"id":"JT-2504","name":"§Nome","category":"Kinjutsu","rank":"A","nature":"Katon","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2505 — Selo de Sangue de Obsidiana (Chama) — Forma 4
+`categoria: Kinjutsu · rank: SS · natureza: Chama (Enton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Selo de Sangue de Obsidiana (Chama) — Forma 4
+**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Chama (Enton)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2504,"id":"JT-2505","name":"§Nome","category":"Kinjutsu","rank":"SS","nature":"Chama (Enton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2506 — Quebra de Limite do Eclipse (Poeira) — Forma 7
+`categoria: Kinjutsu · rank: D · natureza: Poeira (Jinton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Quebra de Limite do Eclipse (Poeira) — Forma 7
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Poeira (Jinton)) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2505,"id":"JT-2506","name":"§Nome","category":"Kinjutsu","rank":"D","nature":"Poeira (Jinton)","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2507 — Maldição de Aço (Lava) — Forma 9
+`categoria: Kinjutsu · rank: E · natureza: Lava (Yōton) · coleção: JUTSUS_CATALOG_3000`
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Lava (Yōton)) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2506,"id":"JT-2507","name":"Maldição de Aço (Lava) — Forma 9","category":"Kinjutsu","rank":"E","nature":"Lava (Yōton)","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2508 — Maldição do Eclipse (Katon) — Forma 7
+`categoria: Kinjutsu · rank: B · natureza: Katon · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Alto (exige controle rigoroso e recuperação breve).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Katon) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2507,"id":"JT-2508","name":"Maldição do Eclipse (Katon) — Forma 7","category":"Kinjutsu","rank":"B","nature":"Katon","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2509 — Maldição de Cinzas (Lava) — Forma 3
+`categoria: Kinjutsu · rank: SS · natureza: Lava (Yōton) · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Lava (Yōton)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2508,"id":"JT-2509","name":"Maldição de Cinzas (Lava) — Forma 3","category":"Kinjutsu","rank":"SS","nature":"Lava (Yōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2510 — Corrupção de Sangue (Tufão) — Forma 6
+`categoria: Kinjutsu · rank: A · natureza: Tufão (Taifū) · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Elevado (limita repetições seguidas no mesmo dia).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Tufão (Taifū)) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2509,"id":"JT-2510","name":"Corrupção de Sangue (Tufão) — Forma 6","category":"Kinjutsu","rank":"A","nature":"Tufão (Taifū)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2511 — Rito Proibido da Tempestade — Forma 3
+`categoria: Kinjutsu · rank: E · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Espaço-Tempo) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2510,"id":"JT-2511","name":"Rito Proibido da Tempestade — Forma 3","category":"Kinjutsu","rank":"E","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2512 — Quebra de Limite de Obsidiana (Lava) — Forma 9
+`categoria: Kinjutsu · rank: B · natureza: Lava (Yōton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Quebra de Limite de Obsidiana (Lava) — Forma 9
+**Custo:** Alto (exige controle rigoroso e recuperação breve).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Lava (Yōton)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2511,"id":"JT-2512","name":"§Nome","category":"Kinjutsu","rank":"B","nature":"Lava (Yōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2513 — Tormenta Proibida do Tigre — Forma 7
+`categoria: Kinjutsu · rank: D · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Yin-Yang) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2512,"id":"JT-2513","name":"Tormenta Proibida do Tigre — Forma 7","category":"Kinjutsu","rank":"D","nature":"Yin-Yang","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2514 — Sacrifício da Maré Alta (Tempestade) — Forma 6
+`categoria: Kinjutsu · rank: SS · natureza: Tempestade (Ranton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Sacrifício da Maré Alta (Tempestade) — Forma 6
+**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Tempestade (Ranton)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2513,"id":"JT-2514","name":"§Nome","category":"Kinjutsu","rank":"SS","nature":"Tempestade (Ranton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2515 — Pacto Sombrio de Prata (Cristal) — Forma 3
+`categoria: Kinjutsu · rank: E · natureza: Cristal (Shōton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Pacto Sombrio de Prata (Cristal) — Forma 3
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Cristal (Shōton)) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2514,"id":"JT-2515","name":"§Nome","category":"Kinjutsu","rank":"E","nature":"Cristal (Shōton)","origin":"Canônico (Naruto)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2516 — Colapso de Bronze (Madeira) — Forma 3
+`categoria: Kinjutsu · rank: A · natureza: Madeira (Mokuton) · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Elevado (limita repetições seguidas no mesmo dia).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Madeira (Mokuton)) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2515,"id":"JT-2516","name":"Colapso de Bronze (Madeira) — Forma 3","category":"Kinjutsu","rank":"A","nature":"Madeira (Mokuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2517 — Rito Proibido do Vazio (Poeira) — Forma 3
+`categoria: Kinjutsu · rank: S · natureza: Poeira (Jinton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Rito Proibido do Vazio (Poeira) — Forma 3
+**Custo:** Severo (risco real de exaustão física ou dano colateral).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Poeira (Jinton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2516,"id":"JT-2517","name":"§Nome","category":"Kinjutsu","rank":"S","nature":"Poeira (Jinton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2518 — Tormenta Proibida do Crepúsculo (Calor) — Forma 2
+`categoria: Kinjutsu · rank: B · natureza: Calor (Shakuton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Tormenta Proibida do Crepúsculo (Calor) — Forma 2
+**Custo:** Alto (exige controle rigoroso e recuperação breve).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Calor (Shakuton)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2517,"id":"JT-2518","name":"§Nome","category":"Kinjutsu","rank":"B","nature":"Calor (Shakuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2519 — Reanimação de Jade (Suiton) — Forma 9
+`categoria: Kinjutsu · rank: B · natureza: Suiton · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Alto (exige controle rigoroso e recuperação breve).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Suiton) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2518,"id":"JT-2519","name":"Reanimação de Jade (Suiton) — Forma 9","category":"Kinjutsu","rank":"B","nature":"Suiton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2520 — Quebra de Limite do Vendaval — Forma 3
+`categoria: Kinjutsu · rank: D · natureza: Divino (Shinjutsu) · coleção: JUTSUS_CATALOG_3000`
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Divino (Shinjutsu)) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2519,"id":"JT-2520","name":"Quebra de Limite do Vendaval — Forma 3","category":"Kinjutsu","rank":"D","nature":"Divino (Shinjutsu)","origin":"Canônico (Naruto)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2521 — Rito Proibido de Obsidiana (Tufão) — Forma 3
+`categoria: Kinjutsu · rank: S · natureza: Tufão (Taifū) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Rito Proibido de Obsidiana (Tufão) — Forma 3
+**Custo:** Severo (risco real de exaustão física ou dano colateral).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Tufão (Taifū)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2520,"id":"JT-2521","name":"§Nome","category":"Kinjutsu","rank":"S","nature":"Tufão (Taifū)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2522 — Maldição do Trovão (Gelo) — Forma 2
+`categoria: Kinjutsu · rank: E · natureza: Gelo (Hyōton) · coleção: JUTSUS_CATALOG_3000`
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Gelo (Hyōton)) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2521,"id":"JT-2522","name":"Maldição do Trovão (Gelo) — Forma 2","category":"Kinjutsu","rank":"E","nature":"Gelo (Hyōton)","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2523 — Maldição da Neblina (Fūton) — Forma 5
+`categoria: Kinjutsu · rank: S · natureza: Fūton · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Severo (risco real de exaustão física ou dano colateral).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Fūton) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2522,"id":"JT-2523","name":"Maldição da Neblina (Fūton) — Forma 5","category":"Kinjutsu","rank":"S","nature":"Fūton","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2524 — Tormenta Proibida da Neblina (Calor) — Forma 9
+`categoria: Kinjutsu · rank: E · natureza: Calor (Shakuton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Tormenta Proibida da Neblina (Calor) — Forma 9
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Calor (Shakuton)) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2523,"id":"JT-2524","name":"§Nome","category":"Kinjutsu","rank":"E","nature":"Calor (Shakuton)","origin":"Canônico (Shippūden)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2525 — Selo de Sangue do Leão (Tempestade) — Forma 2
+`categoria: Kinjutsu · rank: B · natureza: Tempestade (Ranton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Selo de Sangue do Leão (Tempestade) — Forma 2
+**Custo:** Alto (exige controle rigoroso e recuperação breve).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Tempestade (Ranton)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2524,"id":"JT-2525","name":"§Nome","category":"Kinjutsu","rank":"B","nature":"Tempestade (Ranton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2526 — Colapso de Areia (Calor) — Forma 2
+`categoria: Kinjutsu · rank: C · natureza: Calor (Shakuton) · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Moderado (consome reserva padrão de combate).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Calor (Shakuton)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2525,"id":"JT-2526","name":"Colapso de Areia (Calor) — Forma 2","category":"Kinjutsu","rank":"C","nature":"Calor (Shakuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2527 — Pacto Sombrio do Norte (Raiton) — Forma 3
+`categoria: Kinjutsu · rank: B · natureza: Raiton · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Pacto Sombrio do Norte (Raiton) — Forma 3
+**Custo:** Alto (exige controle rigoroso e recuperação breve).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Raiton) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2526,"id":"JT-2527","name":"§Nome","category":"Kinjutsu","rank":"B","nature":"Raiton","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2528 — Pacto Sombrio de Ferro (Doton) — Forma 10
+`categoria: Kinjutsu · rank: D · natureza: Doton · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Pacto Sombrio de Ferro (Doton) — Forma 10
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Doton) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2527,"id":"JT-2528","name":"§Nome","category":"Kinjutsu","rank":"D","nature":"Doton","origin":"Canônico (Boruto)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2529 — Selo de Sangue do Leste (Explosão) — Forma 4
+`categoria: Kinjutsu · rank: S · natureza: Explosão (Bakuton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Selo de Sangue do Leste (Explosão) — Forma 4
+**Custo:** Severo (risco real de exaustão física ou dano colateral).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Explosão (Bakuton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2528,"id":"JT-2529","name":"§Nome","category":"Kinjutsu","rank":"S","nature":"Explosão (Bakuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2530 — Sacrifício do Relâmpago (Aço) — Forma 6
+`categoria: Kinjutsu · rank: E · natureza: Aço (Kōton) · coleção: JUTSUS_CATALOG_3000`
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Aço (Kōton)) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2529,"id":"JT-2530","name":"Sacrifício do Relâmpago (Aço) — Forma 6","category":"Kinjutsu","rank":"E","nature":"Aço (Kōton)","origin":"Canônico (Boruto)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2531 — Sombra Morta de Âmbar (Explosão) — Forma 8
+`categoria: Kinjutsu · rank: S · natureza: Explosão (Bakuton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Sombra Morta de Âmbar (Explosão) — Forma 8
+**Custo:** Severo (risco real de exaustão física ou dano colateral).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Explosão (Bakuton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2530,"id":"JT-2531","name":"§Nome","category":"Kinjutsu","rank":"S","nature":"Explosão (Bakuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2532 — Rito Proibido das Profundezas — Forma 4
+`categoria: Kinjutsu · rank: C · natureza: Yang · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Moderado (consome reserva padrão de combate).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Yang) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2531,"id":"JT-2532","name":"Rito Proibido das Profundezas — Forma 4","category":"Kinjutsu","rank":"C","nature":"Yang","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2533 — Eco Proibido do Juramento (Cristal) — Forma 9
+`categoria: Kinjutsu · rank: C · natureza: Cristal (Shōton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Eco Proibido do Juramento (Cristal) — Forma 9
+**Custo:** Moderado (consome reserva padrão de combate).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Cristal (Shōton)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2532,"id":"JT-2533","name":"§Nome","category":"Kinjutsu","rank":"C","nature":"Cristal (Shōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2534 — Colapso de Fumaça (Gelo) — Forma 3
+`categoria: Kinjutsu · rank: C · natureza: Gelo (Hyōton) · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Moderado (consome reserva padrão de combate).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Gelo (Hyōton)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2533,"id":"JT-2534","name":"Colapso de Fumaça (Gelo) — Forma 3","category":"Kinjutsu","rank":"C","nature":"Gelo (Hyōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2535 — Maldição do Vendaval (Fūton) — Forma 6
+`categoria: Kinjutsu · rank: D · natureza: Fūton · coleção: JUTSUS_CATALOG_3000`
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Fūton) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2534,"id":"JT-2535","name":"Maldição do Vendaval (Fūton) — Forma 6","category":"Kinjutsu","rank":"D","nature":"Fūton","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2536 — Rito Proibido de Bronze (Poeira) — Forma 5
+`categoria: Kinjutsu · rank: S · natureza: Poeira (Jinton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Rito Proibido de Bronze (Poeira) — Forma 5
+**Custo:** Severo (risco real de exaustão física ou dano colateral).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Poeira (Jinton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2535,"id":"JT-2536","name":"§Nome","category":"Kinjutsu","rank":"S","nature":"Poeira (Jinton)","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2537 — Eco Proibido de Fumaça (Aço) — Forma 3
+`categoria: Kinjutsu · rank: A · natureza: Aço (Kōton) · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Elevado (limita repetições seguidas no mesmo dia).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Aço (Kōton)) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2536,"id":"JT-2537","name":"Eco Proibido de Fumaça (Aço) — Forma 3","category":"Kinjutsu","rank":"A","nature":"Aço (Kōton)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2538 — Tormenta Proibida de Prata (Calor) — Forma 7
+`categoria: Kinjutsu · rank: B · natureza: Calor (Shakuton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Tormenta Proibida de Prata (Calor) — Forma 7
+**Custo:** Alto (exige controle rigoroso e recuperação breve).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Calor (Shakuton)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2537,"id":"JT-2538","name":"§Nome","category":"Kinjutsu","rank":"B","nature":"Calor (Shakuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2539 — Corrupção do Norte (Doton) — Forma 4
+`categoria: Kinjutsu · rank: E · natureza: Doton · coleção: JUTSUS_CATALOG_3000`
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Doton) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2538,"id":"JT-2539","name":"Corrupção do Norte (Doton) — Forma 4","category":"Kinjutsu","rank":"E","nature":"Doton","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2540 — Sombra Morta do Sol Poente (Cristal) — Forma 9
+`categoria: Kinjutsu · rank: B · natureza: Cristal (Shōton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Sombra Morta do Sol Poente (Cristal) — Forma 9
+**Custo:** Alto (exige controle rigoroso e recuperação breve).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Cristal (Shōton)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2539,"id":"JT-2540","name":"§Nome","category":"Kinjutsu","rank":"B","nature":"Cristal (Shōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2541 — Reanimação da Cachoeira (Fūton) — Forma 10
+`categoria: Kinjutsu · rank: A · natureza: Fūton · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Reanimação da Cachoeira (Fūton) — Forma 10
+**Custo:** Elevado (limita repetições seguidas no mesmo dia).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Fūton) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2540,"id":"JT-2541","name":"§Nome","category":"Kinjutsu","rank":"A","nature":"Fūton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2542 — Maldição do Falcão (Explosão) — Forma 3
+`categoria: Kinjutsu · rank: B · natureza: Explosão (Bakuton) · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Alto (exige controle rigoroso e recuperação breve).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Explosão (Bakuton)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2541,"id":"JT-2542","name":"Maldição do Falcão (Explosão) — Forma 3","category":"Kinjutsu","rank":"B","nature":"Explosão (Bakuton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2543 — Pacto Sombrio de Geada (Tempestade) — Forma 3
+`categoria: Kinjutsu · rank: E · natureza: Tempestade (Ranton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Pacto Sombrio de Geada (Tempestade) — Forma 3
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Tempestade (Ranton)) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2542,"id":"JT-2543","name":"§Nome","category":"Kinjutsu","rank":"E","nature":"Tempestade (Ranton)","origin":"Canônico (Shippūden)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2544 — Rito Proibido do Céu Aberto (Doton) — Forma 3
+`categoria: Kinjutsu · rank: B · natureza: Doton · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Rito Proibido do Céu Aberto (Doton) — Forma 3
+**Custo:** Alto (exige controle rigoroso e recuperação breve).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Doton) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2543,"id":"JT-2544","name":"§Nome","category":"Kinjutsu","rank":"B","nature":"Doton","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2545 — Reanimação do Sul (Cristal) — Forma 4
+`categoria: Kinjutsu · rank: E · natureza: Cristal (Shōton) · coleção: JUTSUS_CATALOG_3000`
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Cristal (Shōton)) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2544,"id":"JT-2545","name":"Reanimação do Sul (Cristal) — Forma 4","category":"Kinjutsu","rank":"E","nature":"Cristal (Shōton)","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2546 — Pacto Sombrio do Corvo (Cristal) — Forma 9
+`categoria: Kinjutsu · rank: SS · natureza: Cristal (Shōton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Pacto Sombrio do Corvo (Cristal) — Forma 9
+**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Cristal (Shōton)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2545,"id":"JT-2546","name":"§Nome","category":"Kinjutsu","rank":"SS","nature":"Cristal (Shōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2547 — Reanimação da Maré Alta (Fūton) — Forma 6
+`categoria: Kinjutsu · rank: B · natureza: Fūton · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Reanimação da Maré Alta (Fūton) — Forma 6
+**Custo:** Alto (exige controle rigoroso e recuperação breve).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Fūton) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2546,"id":"JT-2547","name":"§Nome","category":"Kinjutsu","rank":"B","nature":"Fūton","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2548 — Quebra de Limite da Raposa (Poeira) — Forma 8
+`categoria: Kinjutsu · rank: E · natureza: Poeira (Jinton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Quebra de Limite da Raposa (Poeira) — Forma 8
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Poeira (Jinton)) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2547,"id":"JT-2548","name":"§Nome","category":"Kinjutsu","rank":"E","nature":"Poeira (Jinton)","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2549 — Corrupção de Areia — Forma 2
+`categoria: Kinjutsu · rank: D · natureza: Yang · coleção: JUTSUS_CATALOG_3000`
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Yang) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2548,"id":"JT-2549","name":"Corrupção de Areia — Forma 2","category":"Kinjutsu","rank":"D","nature":"Yang","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2550 — Corrupção de Jade (Tempestade) — Forma 2
+`categoria: Kinjutsu · rank: C · natureza: Tempestade (Ranton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Corrupção de Jade (Tempestade) — Forma 2
+**Custo:** Moderado (consome reserva padrão de combate).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Tempestade (Ranton)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2549,"id":"JT-2550","name":"§Nome","category":"Kinjutsu","rank":"C","nature":"Tempestade (Ranton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2551 — Selo de Sangue da Neblina (Tufão) — Forma 5
+`categoria: Kinjutsu · rank: A · natureza: Tufão (Taifū) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Selo de Sangue da Neblina (Tufão) — Forma 5
+**Custo:** Elevado (limita repetições seguidas no mesmo dia).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Tufão (Taifū)) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2550,"id":"JT-2551","name":"§Nome","category":"Kinjutsu","rank":"A","nature":"Tufão (Taifū)","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2552 — Eco Proibido das Profundezas (Lava) — Forma 5
+`categoria: Kinjutsu · rank: C · natureza: Lava (Yōton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Eco Proibido das Profundezas (Lava) — Forma 5
+**Custo:** Moderado (consome reserva padrão de combate).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Lava (Yōton)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2551,"id":"JT-2552","name":"§Nome","category":"Kinjutsu","rank":"C","nature":"Lava (Yōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2553 — Rito Proibido do Corvo — Forma 6
+`categoria: Kinjutsu · rank: SS · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Yin) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2552,"id":"JT-2553","name":"Rito Proibido do Corvo — Forma 6","category":"Kinjutsu","rank":"SS","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2554 — Sombra Morta do Vazio (Fūton) — Forma 7
+`categoria: Kinjutsu · rank: A · natureza: Fūton · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Elevado (limita repetições seguidas no mesmo dia).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Fūton) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2553,"id":"JT-2554","name":"Sombra Morta do Vazio (Fūton) — Forma 7","category":"Kinjutsu","rank":"A","nature":"Fūton","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2555 — Rito Proibido da Maré Alta (Chama) — Forma 10
+`categoria: Kinjutsu · rank: C · natureza: Chama (Enton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Rito Proibido da Maré Alta (Chama) — Forma 10
+**Custo:** Moderado (consome reserva padrão de combate).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Chama (Enton)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2554,"id":"JT-2555","name":"§Nome","category":"Kinjutsu","rank":"C","nature":"Chama (Enton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2556 — Eco Proibido do Leste (Poeira) — Forma 3
+`categoria: Kinjutsu · rank: C · natureza: Poeira (Jinton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Eco Proibido do Leste (Poeira) — Forma 3
+**Custo:** Moderado (consome reserva padrão de combate).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Poeira (Jinton)) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2555,"id":"JT-2556","name":"§Nome","category":"Kinjutsu","rank":"C","nature":"Poeira (Jinton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2557 — Sombra Morta do Eclipse (Gelo) — Forma 2
+`categoria: Kinjutsu · rank: E · natureza: Gelo (Hyōton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Sombra Morta do Eclipse (Gelo) — Forma 2
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Gelo (Hyōton)) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2556,"id":"JT-2557","name":"§Nome","category":"Kinjutsu","rank":"E","nature":"Gelo (Hyōton)","origin":"Canônico (Naruto)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2558 — Rito Proibido de Fumaça — Forma 10
+`categoria: Kinjutsu · rank: SS · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Yin-Yang) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2557,"id":"JT-2558","name":"Rito Proibido de Fumaça — Forma 10","category":"Kinjutsu","rank":"SS","nature":"Yin-Yang","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2559 — Pacto Sombrio do Vazio — Forma 5
+`categoria: Kinjutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Elevado (limita repetições seguidas no mesmo dia).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Sem Elemento) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2558,"id":"JT-2559","name":"Pacto Sombrio do Vazio — Forma 5","category":"Kinjutsu","rank":"A","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2560 — Pacto Sombrio do Sul — Forma 10
+`categoria: Kinjutsu · rank: S · natureza: Yin · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Severo (risco real de exaustão física ou dano colateral).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Yin) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2559,"id":"JT-2560","name":"Pacto Sombrio do Sul — Forma 10","category":"Kinjutsu","rank":"S","nature":"Yin","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2561 — Rito Proibido do Céu Aberto (Katon) — Forma 2
+`categoria: Kinjutsu · rank: D · natureza: Katon · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Rito Proibido do Céu Aberto (Katon) — Forma 2
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Katon) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2560,"id":"JT-2561","name":"§Nome","category":"Kinjutsu","rank":"D","nature":"Katon","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2562 — Reanimação das Profundezas (Tufão) — Forma 2
+`categoria: Kinjutsu · rank: SS · natureza: Tufão (Taifū) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Reanimação das Profundezas (Tufão) — Forma 2
+**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Tufão (Taifū)) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2561,"id":"JT-2562","name":"§Nome","category":"Kinjutsu","rank":"SS","nature":"Tufão (Taifū)","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2563 — Selo de Sangue de Chumbo — Forma 3
+`categoria: Kinjutsu · rank: E · natureza: Yang · coleção: JUTSUS_CATALOG_3000`
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Yang) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2562,"id":"JT-2563","name":"Selo de Sangue de Chumbo — Forma 3","category":"Kinjutsu","rank":"E","nature":"Yang","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2564 — Eco Proibido do Tigre (Poeira) — Forma 2
+`categoria: Kinjutsu · rank: D · natureza: Poeira (Jinton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Eco Proibido do Tigre (Poeira) — Forma 2
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Poeira (Jinton)) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2563,"id":"JT-2564","name":"§Nome","category":"Kinjutsu","rank":"D","nature":"Poeira (Jinton)","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2565 — Pacto Sombrio do Trovão — Forma 3
+`categoria: Kinjutsu · rank: C · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Moderado (consome reserva padrão de combate).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Yin-Yang) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2564,"id":"JT-2565","name":"Pacto Sombrio do Trovão — Forma 3","category":"Kinjutsu","rank":"C","nature":"Yin-Yang","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2566 — Eco Proibido do Corvo (Aço) — Forma 10
+`categoria: Kinjutsu · rank: B · natureza: Aço (Kōton) · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Alto (exige controle rigoroso e recuperação breve).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Aço (Kōton)) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2565,"id":"JT-2566","name":"Eco Proibido do Corvo (Aço) — Forma 10","category":"Kinjutsu","rank":"B","nature":"Aço (Kōton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2567 — Pacto Sombrio do Céu Aberto — Forma 10
+`categoria: Kinjutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Severo (risco real de exaustão física ou dano colateral).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Sem Elemento) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2566,"id":"JT-2567","name":"Pacto Sombrio do Céu Aberto — Forma 10","category":"Kinjutsu","rank":"S","nature":"Sem Elemento","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2568 — Tormenta Proibida do Corvo — Forma 3
+`categoria: Kinjutsu · rank: B · natureza: Espaço-Tempo · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Alto (exige controle rigoroso e recuperação breve).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Espaço-Tempo) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2567,"id":"JT-2568","name":"Tormenta Proibida do Corvo — Forma 3","category":"Kinjutsu","rank":"B","nature":"Espaço-Tempo","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2569 — Corrupção da Cicatriz — Forma 7
+`categoria: Kinjutsu · rank: C · natureza: Yang · coleção: JUTSUS_CATALOG_3000`
+**Custo:** Moderado (consome reserva padrão de combate).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Yang) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2568,"id":"JT-2569","name":"Corrupção da Cicatriz — Forma 7","category":"Kinjutsu","rank":"C","nature":"Yang","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
+
+## JT-2570 — Sombra Morta de Bronze (Tempestade) — Forma 5
+`categoria: Kinjutsu · rank: S · natureza: Tempestade (Ranton) · coleção: JUTSUS_CATALOG_3000`
+**Nome:** Sombra Morta de Bronze (Tempestade) — Forma 5
+**Custo:** Severo (risco real de exaustão física ou dano colateral).
+**Limite:** Proibido por alto risco de morte, sequela permanente ou custo de vida.
+**Descrição:** Técnica de Kinjutsu (Tempestade (Ranton)) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":2569,"id":"JT-2570","name":"§Nome","category":"Kinjutsu","rank":"S","nature":"Tempestade (Ranton)","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->

@@ -4,6 +4,35 @@
 // Todas as fantasias (Naruto, Jujutsu, Black Clover, X-Men, Marvel/DC...)
 // são ILHAS E CULTURAS deste mesmo mundo One Piece (zero multiverso).
 // =========================================================================
+// -------------------------------------------------------------------------
+// CÓDEX ÚNICO: toda a lore do jogo (ilhas, personagens, itens, poderes, bestiário, mistérios,
+// facções, tripulações, eras e glossário) vem de docs/lore/codex, gerado em
+// public/js/00-codex-dados.js (npm run codex). O código guarda só regras e números.
+// -------------------------------------------------------------------------
+/** Lista de uma coleção do códex, na ordem em que o jogo sempre usou. */
+function codexColecao(nome) {
+  const dados = (typeof window !== 'undefined' && window.UVP_CODEX_DADOS) || null;
+  const lista = dados && dados.colecoes ? dados.colecoes[nome] : null;
+  if (!Array.isArray(lista)) throw new Error('Códex único sem a coleção ' + nome + ': rode npm run codex.');
+  return lista;
+}
+/** Congela a lista e tudo dentro dela (para catálogos que o jogo nunca muda). */
+function codexCongelar(valor) {
+  if (valor && typeof valor === 'object' && !Object.isFrozen(valor)) {
+    Object.values(valor).forEach(codexCongelar);
+    Object.freeze(valor);
+  }
+  return valor;
+}
+/** Base canônica (UVP_EXPANSAO_COLOSSAL.db) remontada do códex, com as chaves na ordem de sempre. */
+function codexBaseCanonica() {
+  const meta = codexColecao('DB.meta')[0] || {};
+  const ordem = ['version', 'campaignYear', 'harmonization', 'eras', 'religions', 'propaganda', 'lostTech', 'locations', 'routes', 'npcs', 'chars', 'powerSystems', 'goldenRules', 'scalingAxes', 'passives', 'techniques', 'evolutionTrees', 'items', 'organizations', 'events', 'antagonists', 'dramaArcs', 'mysteries', 'economyTable', 'economyRules', 'causalChains', 'glossary'];
+  const db = {};
+  ordem.forEach(k => { db[k] = Object.prototype.hasOwnProperty.call(meta, k) ? meta[k] : codexColecao('DB.' + k); });
+  return db;
+}
+
 const STORAGE_KEY = 'uma_vida_de_pirata_mundo_vivo_v2';
 const CURRENT_SCHEMA_VERSION = 4;
 
@@ -64,7 +93,6 @@ function canonLocksExpected() {
   return _uvpCanonLocksExpected;
 }
 
-
 const PRO_IDB_NAME = 'uma-vida-de-pirata-db';
 const PRO_IDB_STORE = 'saves';
 /**
@@ -124,7 +152,7 @@ function _uvpComputeFnv1a(str) {
 
 const VOICE_STAGES = ['Neural PT-BR Local', 'Kitsune', 'Piper', 'Kokoro', 'Chatterbox'];
 /**
- * As 12 tradições do mundo único (uma por universo; docs/lore/mapa-e-ilhas.md, seção 2).
+ * As 12 tradições do mundo único (uma por universo; docs/lore/codex/ilhas/mapa-e-ilhas.md, seção 2).
  * São culturas de ilhas e clãs deste oceano, nunca outros universos. A primeira é a cultura
  * comum do mar; as demais têm terra natal e presença por região (ISLAND_TRADITIONS, abaixo).
  */
@@ -444,8 +472,6 @@ const SEA_QUOTAS = [
   { sea: 'Inferno', count: 1, prefix: 'IF', danger: [10, 10], fixedName: 'Inferno (Fenda Profunda)', islandType: 'hostil', specialZone: 'Inferno',
     fixed: { culture: 'Fortalezas do Ferro Negro (Berserk)', authority: 'Nenhuma lei conhecida; maldições, demônios e apóstolos nativos', economy: 'Nenhuma: só relíquias, almas presas e o preço de sair', conflict: 'Algo antigo empurra a fenda de baixo para cima.' } }
 ];
-/** Dados fixos da ilha-portal GL-013 (docs/lore/mapa-e-ilhas.md, Regiões especiais). */
-const HELL_GATE_FIXED = Object.freeze({ culture: 'Fortalezas do Ferro Negro (Berserk)', authority: 'Sentinelas do Ferro Negro, feiticeiros de barreira e caçadores de demônios', economy: 'Suprimentos selados e aço consagrado', conflict: 'Os anéis de ferro negro que selam a fenda estão rachando.' });
 /**
  * Ilhas de marco: os 14 locais da campanha (LOC-001..014, lore em UVP_EXPANSAO_COLOSSAL.db) são
  * ilhas do atlas, cada uma no seu mar. O mapa é um só (decisão do Jhon, Pacote D): o LOC-xxx vira
@@ -454,57 +480,11 @@ const HELL_GATE_FIXED = Object.freeze({ culture: 'Fortalezas do Ferro Negro (Ber
  * - Sem `code`: a ilha entra no fim da cota do mar (EB-351, EB-352...), sem mudar os ids das outras.
  * danger segue o tier do local (getTierByDanger); o rank final ainda fica preso à faixa da região.
  */
-const ATLAS_LANDMARKS = Object.freeze([
-  { locId: 'LOC-001', sea: 'East Blue', name: 'Ilha de Sal-Frio', culture: 'Corsários (One Piece)', danger: 3, islandType: 'marinha',
-    authority: 'Conselho de cinco salineiros sob supervisão de um tenente da Marinha', economy: 'Sal marinho, conservas de peixe e taxa de ancoragem',
-    conflict: 'A inspeção extraordinária da Marinha aperta o porto e os salineiros falam em revolta.',
-    background: 'Falésias brancas de sal ao norte, baía abrigada ao sul e salinas em terraços. Neblina salina toda manhã.' },
-  { locId: 'LOC-012', sea: 'East Blue', name: 'Baía dos Cascos Mortos', culture: 'Corsários (One Piece)', danger: 4, islandType: 'sem_lei',
-    authority: 'Mestre sucateiro do desmanche, sem Marinha no cais', economy: 'Desmanche naval e peças usadas',
-    conflict: 'Sucateiros e bandos disputam cada casco que encalha na baía.',
-    background: 'Areia escura, mangues baixos e dezenas de cascos apodrecendo meio submersos. Abrigo de barcos avariados.' },
-  { locId: 'LOC-002', sea: 'West Blue', name: 'Porto de Cobre', culture: 'Portos de Detetives (DC / Vertigo)', danger: 5, islandType: 'neutra',
-    authority: 'Alta tesouraria do porto e guarda portuária', economy: 'Câmbio, seguros marítimos e leilões',
-    conflict: 'Uma divergência nas contas do cofre do porto atrai investigadores e bandos de crime.',
-    background: 'Anfiteatro de morros vermelhos cercado por cais em anéis. Dinheiro, contratos e segredos mudam de mão a cada maré.' },
-  { locId: 'LOC-011', sea: 'West Blue', name: 'Oásis de Marfim', culture: 'Oficinas da Troca (Fullmetal Alchemist)', danger: 5, islandType: 'aliada',
-    authority: 'Conselho das Águas Claras', economy: 'Água doce da travessia oeste e vidro óptico',
-    conflict: 'A seca aperta e quem controla o lago controla a travessia.',
-    background: 'Um lago fundo alimentado por lençol freático, cercado por muralhas de adobe polido. Única aguada da travessia oeste.' },
-  { locId: 'LOC-003', sea: 'North Blue', name: 'Arquipélago de Névoa-Tinta', culture: 'Clãs de Selos (Naruto)', danger: 6, islandType: 'neutra',
-    authority: 'Anciã do clã de selos', economy: 'Pergaminhos impermeáveis e escolta discreta',
-    conflict: 'Pergaminhos selados somem na noite da tinta e o clã fecha os fiordes.',
-    background: 'Fiordes negros, pontes de madeira petrificada e vilas esculpidas nos paredões.' },
-  { locId: 'LOC-004', sea: 'South Blue', name: 'Cidadela da Forja Salgada', culture: 'Serras da Respiração (Demon Slayer)', danger: 6, islandType: 'neutra',
-    authority: 'Mestre-diretor da forja', economy: 'Canhões, correntes de âncora e chapas navais',
-    conflict: 'A greve dos operários parou metade das fornalhas.',
-    background: 'Cratera aterrada com escória de ferro, cais de basalto e trilhos de minério. O ar tem gosto de metal.' },
-  { locId: 'LOC-005', sea: 'Grand Line', name: 'Escarpa das Três Bibliotecas', culture: 'Reinos de Grimórios (Black Clover)', danger: 7, islandType: 'neutra',
-    authority: 'Reitoria das três bibliotecas', economy: 'Mapas restaurados, encadernação e grimórios',
-    conflict: 'Ordens de censura ameaçam os arquivos das bibliotecas.',
-    background: 'Cidade vertical em três níveis ligados por elevadores de contrapeso. Daqui partem a descida submarina e a corrente para o céu.' },
-  { locId: 'LOC-006', sea: 'Grand Line', name: 'Atol de Cinza-Branca', culture: 'Conventos de Barreiras (Jujutsu)', danger: 7, islandType: 'neutra',
-    authority: 'Abade-guardião do convento', economy: 'Água purificada e amuletos de contenção',
-    conflict: 'Os rituais noturnos mal seguram as maldições que sobem da água rasa.',
-    background: 'Areia branca com cinza vulcânica, toriis de pedra quebrados e palafitas. Última escala antes da quarentena da Fenda Rubra.' },
-  { locId: 'LOC-008', sea: 'Grand Line', name: 'Refúgio de Raiz-Dura', culture: 'Atóis dos Despertos (X-Men / Marvel)', danger: 6, islandType: 'aliada',
-    authority: 'Coordenação do refúgio', economy: 'Autossuficiência e trocas com barcos de confiança',
-    conflict: 'Caçadores de despertos rondam a costa atrás do refúgio.',
-    background: 'Floresta gigante sobre raízes entrelaçadas e lagos de água filtrada. Esconderijo de quem nasceu desperto.' },
-  { locId: 'LOC-009', sea: 'Grand Line', name: 'Nuvem-de-Âmbar', culture: 'Ilhas-Templo de Ki (Dragon Ball)', danger: 7, islandType: 'neutra', specialZone: 'Ilha do Céu',
-    authority: 'Mestra-navegadora do templo', economy: 'Lentes leves e instrumentos de navegação aérea',
-    conflict: 'Contrabandistas querem os cristais de carga que mantêm a ilha no alto.',
-    background: 'Bancos de nuvem compacta sobre rochas de âmbar leve. Só se chega por uma corrente vertical rara.' },
-  { locId: 'LOC-010', sea: 'Novo Mundo', name: 'Bastilha de Escória', culture: 'Guildas de Caçadores (Hunter x Hunter)', danger: 8, islandType: 'hostil',
-    authority: 'Marechal de doca da bastilha', economy: 'Reparos de frota, informação de combate e resgate naval',
-    conflict: 'Na bastilha, manda quem aguenta: cada desafio na arena muda quem dá as ordens.',
-    background: 'Fortaleza portuária sobre restos de navios afundados e concreto vulcânico. Primeiro porto de quem sobe do fundo do mar.' },
-  { locId: 'LOC-007', code: 'GL-013', name: 'Cidadela da Fenda Rubra' },
-  { locId: 'LOC-013', code: 'HP-001' },
-  { locId: 'LOC-014', code: 'IF-001' }
-]);
+const ATLAS_LANDMARKS = Object.freeze(codexColecao('ALL_ISLANDS').filter(i => i.locId)); // ilhas de marco (LOC-xxx), vindas do códex único
+/** Marcos que ocupam a vaga de uma ilha das cotas (portal, Homens-Peixe, Inferno); os demais somam ao total. */
+const ATLAS_LANDMARKS_EM_COTA = Object.freeze(['GL-013', 'HP-001', 'IF-001']);
 /** Total de ilhas do atlas: cotas dos mares mais as ilhas de marco acrescentadas (as checagens de saúde usam este número). */
-const ISLANDS_TOTAL = SEA_QUOTAS.reduce((n, q) => n + q.count, 0) + ATLAS_LANDMARKS.filter(l => !l.code).length;
+const ISLANDS_TOTAL = SEA_QUOTAS.reduce((n, q) => n + q.count, 0) + ATLAS_LANDMARKS.filter(l => !ATLAS_LANDMARKS_EM_COTA.includes(l.code)).length;
 
 /**
  * Dificuldade por região (pedido do Jhon): rege inimigos, NPCs, loot, preços e eventos.
@@ -678,54 +658,7 @@ function clampRankToRegion(rank, place) {
   const hi = RANK_TIERS.indexOf(range.max);
   return RANK_TIERS[Math.min(hi, Math.max(lo, i))];
 }
-const ISL_TYPES_LEX = [
-  'Enseada', 'Cabo', 'Recife', 'Ilha', 'Atol', 'Baía', 'Pontal', 'Farol', 'Rocha', 'Vila',
-  'Forte', 'Santuário', 'Ilhote', 'Península', 'Angra', 'Refúgio', 'Fondeadouro', 'Abrigo',
-  'Costa', 'Estreito', 'Canal', 'Planalto', 'Monte', 'Pico', 'Porto', 'Passagem', 'Praia',
-  'Garganta', 'Escarpada', 'Cais'
-];
-const ISL_FEM_TYPES = new Set(['Enseada', 'Ilha', 'Baía', 'Costa', 'Rocha', 'Angra', 'Península', 'Garganta', 'Passagem', 'Praia', 'Escarpada', 'Vila']);
-const ISL_ROOTS_LEX = [
-  'da Bruma', 'do Vento', 'da Névoa', 'das Gaivotas', 'do Naufrágio', 'da Calmaria', 'do Temporal', 'do Salitre',
-  'do Coral', 'das Conchas', 'dos Corvos', 'da Maré', 'do Trovão', 'da Alvorada', 'do Crepúsculo', 'das Almas',
-  'do Faroleiro', 'dos Golfinhos', 'da Baleia', 'do Tubarão', 'do Falcão', 'do Penedo', 'do Abismo', 'das Sombras',
-  'do Vulcão', 'da Cascata', 'do Luar', 'do Horizonte', 'dos Pescadores', 'do Segredo', 'da Serpente', 'do Dragão',
-  'do Marinheiro', 'das Estrelas', 'do Ouro Velho', 'de Ferro', 'de Prata', 'do Fogo Morto', 'do Vagalume', 'dos Naufragados'
-];
-const ISL_EPITHETS_LEX = [
-  'Serena', 'Velha', 'Alta', 'Sombria', 'Branca', 'Negra', 'Dourada', 'Perdida', 'Selvagem',
-  'Profunda', 'Brava', 'Esquecida', 'Solitária', 'Mística', 'Antiga', 'Oculta', 'Silenciosa',
-  'Vibrante', 'Fértil', 'Gelada', 'Ardente', 'Escarpada', 'Rochosa', 'Distante', 'Nebulosa',
-  'Eterna', 'Misteriosa', 'Soberana', 'Sagrada', 'Pacífica', 'Feroz', 'Esmeralda', 'Cinzenta',
-  'Luminosa'
-];
-function getHarmonizedEpithet(base, isFem) {
-  if (isFem) return base;
-  return base
-    .replace(/a$/, 'o')
-    .replace(/Branca$/, 'Branco')
-    .replace(/Negra$/, 'Negro')
-    .replace(/Dourada$/, 'Dourado')
-    .replace(/Solitária$/, 'Solitário')
-    .replace(/Mística$/, 'Místico')
-    .replace(/Antiga$/, 'Antigo')
-    .replace(/Oculta$/, 'Oculto')
-    .replace(/Silenciosa$/, 'Silencioso')
-    .replace(/Gelada$/, 'Gelado')
-    .replace(/Escarpada$/, 'Escarpado')
-    .replace(/Rochosa$/, 'Rochoso')
-    .replace(/Nebulosa$/, 'Nebuloso')
-    .replace(/Eterna$/, 'Eterno')
-    .replace(/Misteriosa$/, 'Misterioso')
-    .replace(/Soberana$/, 'Soberano')
-    .replace(/Sagrada$/, 'Sagrado')
-    .replace(/Pacífica$/, 'Pacífico')
-    .replace(/Cinzenta$/, 'Cinzento')
-    .replace(/Luminosa$/, 'Luminoso');
-}
 
-
-const ISL_STANCE = ['neutra', 'desconfiada', 'tolera', 'hostil', 'desconhecida'];
 const ISLAND_TYPES = [
   { key: 'aliada', label: 'Aliada', badge: 'bg-emerald-500/20 text-emerald-200 border-emerald-400/40' },
   { key: 'hostil', label: 'Hostil', badge: 'bg-rose-500/20 text-rose-200 border-rose-400/40' },
@@ -757,112 +690,14 @@ function getTierBadge(t) {
   return 'bg-slate-800 text-slate-300 border-slate-700';
 }
 
-const WORLD_LORE_GENERAL = {
-  title: 'Background Geral — Um Único Oceano',
-  summary: 'Os quatro mares (East Blue, West Blue, North Blue e South Blue) cercam a Grand Line e o Novo Mundo, ligados pela Ilha dos Homens-Peixe no fundo do mar, sob a Red Line. Além da superfície existem Ilhas do Céu acima das nuvens densas, Ilhas Secretas apagadas das cartas náuticas, Ilhas Lendárias envoltas em mito e um único Local de Inferno acessível apenas por uma ilha-portal específica. Não existe multiverso: as 12 tradições (corsários, clãs de selos, conventos de barreiras, reinos de grimórios, dojôs da lâmina espiritual, guildas de caçadores, serras da respiração, templos de ki, fortalezas do ferro negro, oficinas da troca, atóis dos despertos e portos de detetives) são culturas, clãs e poderes nascidos neste mesmo mundo, lado a lado com Akuma no Mi, Marinha e piratas.',
-  hellGateIslandCode: 'GL-013',
-  hellGateName: 'Ilha-Portal da Fenda Rubra (acesso ao Inferno)',
-  // Faixas de rank tiradas de REGION_DIFFICULTY (uma fonte só); owner/note são o texto do códex.
-  territories: [
-    { zone: 'East Blue', owner: 'Marinha & conselhos locais', note: 'Mar de entrada, o mais calmo, mas com ilhas corruptas e boatos raros.' },
-    { zone: 'West Blue', owner: 'Famílias mercantes, cartéis & guildas', note: 'Rotas longas de leilões discretos, escolas de feitiçaria e caçadores ativos.' },
-    { zone: 'North Blue', owner: 'Clãs fechados & bases navais', note: 'Mares frios, névoa e presença de clãs de selo, dojôs e fortalezas de guerra.' },
-    { zone: 'South Blue', owner: 'Forjas, minas & rotas de guerra', note: 'Serras vulcânicas, oficinas de alquimia e forte economia de ferro.' },
-    { zone: 'Grand Line', owner: 'Marinha (QG) / Piratas / Reinos', note: 'Perigosa: clima imprevisível e Log Pose essencial.' },
-    { zone: 'Ilha dos Homens-Peixe', owner: 'Reino dos homens-peixe e sereias', note: 'Passagem submarina sob a Red Line entre a Grand Line e o Novo Mundo.' },
-    { zone: 'Ilhas do Céu', owner: 'Povos celestes & templos de ki', note: 'Acima das nuvens da Grand Line e do Novo Mundo; acesso por correntes ascendentes.' },
-    { zone: 'Novo Mundo', owner: 'Grandes potências & lendas', note: 'Extremamente perigoso; topo da cadeia alimentar do oceano, sem plot armor.' },
-    { zone: 'Portal do Inferno', owner: 'Sentinelas do Ferro Negro', note: 'Ilha GL-013, a única porta conhecida para o Inferno, sob quarentena.' },
-    { zone: 'Inferno', owner: 'Ameaça extrema', note: 'Alcançado só pela ilha-portal GL-013. Custo mortal.' }
-  ].map(t => Object.assign(t, { tier: REGION_DIFFICULTY.regions[t.zone].min + '–' + REGION_DIFFICULTY.regions[t.zone].max }))
-    .concat([
-      { zone: 'Ilhas Secretas', tier: 'teto do mar +1', owner: 'Desconhecido', note: 'Fora dos mapas da Marinha; guardam segredos, frutas e linhagens antigas.' },
-      { zone: 'Ilhas Lendárias', tier: 'teto do mar +2', owner: 'Mito / Ninguém confirmado', note: 'Quase nunca vistas; exigem pistas reais acumuladas.' }
-    ])
-};
+const WORLD_LORE_GENERAL = codexColecao('WORLD_LORE_GENERAL')[0];
 
-
-const BG_GEO = [
-  'encravada em falésias de basalto cinza onde a neblina mal recua ao meio-dia',
-  'formada por três anéis de recife que forçam todo navio a passar por um único canal estreito',
-  'cercada por baixios de sal e bancos de areia que mudam de forma a cada maré cheia',
-  'erguida sobre raízes gigantes de mangue que abrigam palafitas e pontes pênseis',
-  'dominada por um vulcão adormecido de encostas férteis e fontes termais sulfurosas',
-  'espalhada por ilhotas planas ligadas por barcas a remo e correntes de ferro antigas',
-  'coberta por pinheiros tortos e ruínas de faróis erguidos antes da era atual',
-  'cortada por cânions ventosos que transformam qualquer aproximação em teste de navegação'
-];
-const BG_HIST = [
-  'nasceu como entreposto de pescadores que se recusavam a pagar taxa a corsários locais',
-  'prosperou séculos atrás com uma rota de comércio apagada dos mapas oficiais da Marinha',
-  'foi palco de uma disputa antiga entre famílias mercantes que dividiu a vila em dois bairros rivais',
-  'cresceu ao redor de um estaleiro abandonado cujo casco-mestre nunca saiu da água',
-  'serviu de refúgio para navegadores feridos durante uma longa estação de tempestades',
-  'ficou famosa por um pacto de silêncio assinado em ferro após um incêndio nas docas',
-  'teve seu antigo porto engolido pela maré, restando a parte alta erguida sobre pedra viva',
-  'sobreviveu a três cercos seguidos apenas negociando informação e suprimento básico'
-];
-const BG_AUTH = [
-  'Posto pequeno da Marinha com ordens fechadas',
-  'Conselho mercante local (corrupção moderada)',
-  'Sem Marinha — lideranças de cais disputam cada amarra',
-  'Clã discreto que cobra respeito antes de liberar o porto',
-  'Guilda de ferreiros e estaleiros independentes',
-  'Autoridade fraca disputada por caçadores e contrabandistas',
-  'Anciãos isolacionistas que toleram estrangeiros por pouco tempo',
-  'Governo portuário dividido entre legalidade e acordo clandestino'
-];
-const BG_CONFLICT = [
-  'Disputa aberta pelo controle da única fonte de água doce do lado oeste.',
-  'Falta súbita de madeira tratada elevou o preço de reparo nas docas.',
-  'Patrulhas distantes passaram a exigir registro manual de todo navio recém-chegado.',
-  'Um desaparecimento recente nas docas deixou os moradores desconfiados de forasteiros.',
-  'Tensão silenciosa entre jovens locais querendo partir e famílias presas à pesca.',
-  'Rumor de carga valiosa desviada atrai olhos de caçadores independentes.',
-  'Taxa portuária subiu após duas noites de saque nos armazéns externos.',
-  'Inverno úmido comprometeu estoques de sal e conservas secas.'
-];
-const BG_ECON = [
-  'Peixe seco, sal marinho e cordame grosso',
-  'Madeira de lei, pregos forjados e reparo de casco',
-  'Ervas medicinais, chá amargo e conservas de viagem',
-  'Tinta especial, papel selado e cartografia simples',
-  'Minério bruto, lâminas comuns e ferraria pesada',
-  'Tecidos impermeáveis, velas de reserva e alcatrão',
-  'Temperos raros, óleo de lanterna e vidraria',
-  'Grãos, água potável filtrada e suprimento naval'
-];
 /**
- * Traço de cada tradição na ilha (docs/lore/mapa-e-ilhas.md, seções 2 e 3).
+ * Traço de cada tradição na ilha (docs/lore/codex/ilhas/mapa-e-ilhas.md, seções 2 e 3).
  * systemId: sistema de poder (afinidade) de POWER_SYSTEMS_12 ligado à tradição.
  * weights: % de ilhas da tradição em cada região (as ilhas que sobram são Corsários).
  */
-const ISLAND_TRADITIONS = Object.freeze([
-  { culture: CULTURES[0], systemId: 'haki', weights: { 'East Blue': 70, 'West Blue': 40, 'North Blue': 35, 'South Blue': 40, 'Grand Line': 30, 'Ilha dos Homens-Peixe': 100, 'Novo Mundo': 25, 'Ilhas do Céu': 60, 'Portal do Inferno': 20, 'Inferno': 0 },
-    flavor: 'Cais cheio e taverna de boatos; aqui só se respeita quem paga ou vence.', authority: 'Posto da Marinha ou conselho mercante', economy: 'Peixe, sal, cordame e reparo de casco', conflict: 'Taxa nova da Marinha e um bando pequeno cobrando proteção no cais.' },
-  { culture: CULTURES[1], systemId: 'chakra', weights: { 'East Blue': 2, 'West Blue': 2, 'North Blue': 20, 'South Blue': 2, 'Grand Line': 6, 'Novo Mundo': 8 },
-    flavor: 'Vila escondida na névoa; o forasteiro é vigiado desde o primeiro passo.', authority: 'Conselho de anciões do clã', economy: 'Pergaminhos, armas de arremesso e serviço de escolta', conflict: 'Um desertor com segredos do clã está solto no mar.' },
-  { culture: CULTURES[2], systemId: 'energia_amaldicoada', weights: { 'East Blue': 2, 'West Blue': 12, 'North Blue': 2, 'South Blue': 2, 'Grand Line': 6, 'Novo Mundo': 7, 'Portal do Inferno': 20, 'Inferno': 40 },
-    flavor: 'Barreiras nos becos e toque de recolher quando a maldição cresce.', authority: 'Escola de feiticeiros e sacerdotes', economy: 'Talismãs, relíquias e exorcismo pago', conflict: 'Uma maldição nasceu de uma tragédia recente no porto.' },
-  { culture: CULTURES[3], systemId: 'mana', weights: { 'East Blue': 1, 'West Blue': 5, 'North Blue': 2, 'South Blue': 2, 'Grand Line': 10, 'Novo Mundo': 7 },
-    flavor: 'Torres e castelo; o grimório decide quem é alguém nesta ilha.', authority: 'Nobreza maga e esquadrões de cavaleiros', economy: 'Livros, pedras de mana e serviço de cavaleiros', conflict: 'Plebeus sem magia são desprezados e falam em rebelião.' },
-  { culture: CULTURES[4], systemId: 'reiatsu', weights: { 'East Blue': 2, 'West Blue': 2, 'North Blue': 12, 'South Blue': 2, 'Grand Line': 6, 'Novo Mundo': 7, 'Inferno': 30 },
-    flavor: 'Mosteiro de espada ao lado de um cemitério de afogados.', authority: 'Capitão do dojô', economy: 'Lâminas, funerais e guarda de almas', conflict: 'Almas de afogados que não descansam rondam a praia.' },
-  { culture: CULTURES[5], systemId: 'nen', weights: { 'East Blue': 3, 'West Blue': 14, 'North Blue': 3, 'South Blue': 3, 'Grand Line': 7, 'Novo Mundo': 7 },
-    flavor: 'Porto neutro com arena, leilão e mural de recompensas.', authority: 'Guilda de caçadores', economy: 'Recompensas, leilões e venda de informação', conflict: 'Uma caçada valiosa está atraindo gente perigosa.' },
-  { culture: CULTURES[6], systemId: 'respiracao', weights: { 'East Blue': 2, 'West Blue': 2, 'North Blue': 2, 'South Blue': 18, 'Grand Line': 6, 'Novo Mundo': 6, 'Portal do Inferno': 20 },
-    flavor: 'Serra vulcânica, forjas e glicínias plantadas na entrada da vila.', authority: 'Mestre de caçadores e ferreiros', economy: 'Lâminas solares, carvão e ervas', conflict: 'Um demônio ataca à noite e ninguém o acha de dia.' },
-  { culture: CULTURES[7], systemId: 'ki', weights: { 'East Blue': 8, 'West Blue': 2, 'North Blue': 2, 'South Blue': 2, 'Grand Line': 5, 'Novo Mundo': 6, 'Ilhas do Céu': 40 },
-    flavor: 'Templo no alto e torneio anual no porto.', authority: 'Mestre do templo', economy: 'Treino, peregrinos e apostas do torneio', conflict: 'O torneio foi comprado por um nobre ou por um bando.' },
-  { culture: CULTURES[8], systemId: 'ferro_negro', weights: { 'East Blue': 2, 'West Blue': 2, 'North Blue': 16, 'South Blue': 2, 'Grand Line': 5, 'Novo Mundo': 6, 'Portal do Inferno': 40, 'Inferno': 30 },
-    flavor: 'Muralhas, campo de batalha e mercenários em todo canto.', authority: 'Senhor da guerra ou companhia mercenária', economy: 'Aço, mercenários e sucata de guerra', conflict: 'Um cerco antigo que ninguém lembra por que começou.' },
-  { culture: CULTURES[9], systemId: 'alquimia', weights: { 'East Blue': 2, 'West Blue': 2, 'North Blue': 2, 'South Blue': 22, 'Grand Line': 6, 'Novo Mundo': 7 },
-    flavor: 'Mina e oficina; círculos riscados no chão das casas.', authority: 'Quartel com alquimistas do governo', economy: 'Minério, próteses e reparos', conflict: 'O governo está recrutando alquimistas à força.' },
-  { culture: CULTURES[10], systemId: 'fator_mutante', weights: { 'East Blue': 4, 'West Blue': 3, 'North Blue': 2, 'South Blue': 3, 'Grand Line': 8, 'Novo Mundo': 7 },
-    flavor: 'Atol isolado ou bairro escondido; olhar desconfiado para qualquer farda.', authority: 'Refúgio comunitário', economy: 'Pesca, artesanato e contrabando de proteção', conflict: 'Caçadores de despertos chegaram ao porto.' },
-  { culture: CULTURES[11], systemId: 'arsenal_vigilante', weights: { 'East Blue': 2, 'West Blue': 14, 'North Blue': 2, 'South Blue': 2, 'Grand Line': 5, 'Novo Mundo': 7 },
-    flavor: 'Cidade de neblina, becos, mansões e cartéis.', authority: 'Polícia de porto comprada', economy: 'Contrabando, bancos e clubes', conflict: 'Guerra de cartéis e um vigilante que ninguém controla.' }
-].map(t => Object.freeze(Object.assign({}, t, { weights: Object.freeze(t.weights) }))));
+const ISLAND_TRADITIONS = codexCongelar(codexColecao('ISLAND_TRADITIONS'));
 
 /** Tradição (registro de ISLAND_TRADITIONS) de um nome de cultura. */
 function traditionOf(culture) {
@@ -871,228 +706,10 @@ function traditionOf(culture) {
 }
 
 /**
- * Sorteio determinístico da tradição de uma ilha pelo peso da região.
- * @param {string} region chave de REGION_DIFFICULTY.regions
- * @param {number} seed inteiro estável (id da ilha, índice do bando)
- * @returns {string} nome da cultura
- */
-function pickTraditionForRegion(region, seed) {
-  const weights = ISLAND_TRADITIONS.map(t => Number(t.weights[region] || 0));
-  const total = weights.reduce((a, b) => a + b, 0);
-  if (total <= 0) return CULTURES[0];
-  // Mistura de inteiro (passo do mulberry32): espalha sementes vizinhas por toda a faixa de pesos.
-  let h = ((Number(seed) || 0) + 0x6D2B79F5) | 0;
-  h = Math.imul(h ^ (h >>> 15), h | 1);
-  h ^= h + Math.imul(h ^ (h >>> 7), h | 61);
-  let roll = ((h ^ (h >>> 14)) >>> 0) % total;
-  for (let k = 0; k < weights.length; k++) {
-    if (roll < weights[k]) return ISLAND_TRADITIONS[k].culture;
-    roll -= weights[k];
-  }
-  return CULTURES[0];
-}
-
-/**
- * Monta uma ilha do atlas. lm (opcional) é a ilha de marco (ATLAS_LANDMARKS) com os dados fixos
- * do local da campanha; sem lm, tudo nasce do gerador determinístico.
- * @param {object} q cota do mar (SEA_QUOTAS)
- * @param {number} i índice da ilha dentro do mar (0 = primeira)
- * @param {number} id id sequencial no atlas
- * @param {object|null} lm ilha de marco
- */
-function buildAtlasIsland(q, i, id, lm) {
-  const totalCombos = ISL_TYPES_LEX.length * ISL_ROOTS_LEX.length * ISL_EPITHETS_LEX.length;
-  // Permutação coprima determinística: nomes únicos em todo o atlas, sem '#'.
-  const code = ((id - 1) * 1741) % totalCombos;
-  const t = ISL_TYPES_LEX[code % ISL_TYPES_LEX.length];
-  const r = ISL_ROOTS_LEX[Math.floor(code / ISL_TYPES_LEX.length) % ISL_ROOTS_LEX.length];
-  const epBase = ISL_EPITHETS_LEX[Math.floor(code / (ISL_TYPES_LEX.length * ISL_ROOTS_LEX.length)) % ISL_EPITHETS_LEX.length];
-  const name = (lm && lm.name) || q.fixedName || `${t} ${r} ${getHarmonizedEpithet(epBase, ISL_FEM_TYPES.has(t))}`;
-  const danger = lm ? lm.danger : q.danger[0] + (i % (q.danger[1] - q.danger[0] + 1));
-  const islCode = `${q.prefix}-${String(i + 1).padStart(3, '0')}`;
-  const isHellGate = REGION_DIFFICULTY.hellGateCodes.includes(islCode);
-  // Ilhas do Céu só existem acima da Grand Line e do Novo Mundo (REGION_DIFFICULTY.skySeas).
-  // A primeira ilha de cada mar (i = 0) é o QG da Marinha daquele mar: fica na superfície e é real,
-  // nunca Secreta, Lendária ou do Céu (antes ela era as três coisas ao mesmo tempo, e a EB-001 é o início).
-  const specialZone = isHellGate ? 'Portal do Inferno'
-    : lm ? (lm.specialZone || 'Superfície')
-    : q.specialZone ? q.specialZone
-    : i === 0 ? 'Superfície'
-    : (i % 67 === 0 && REGION_DIFFICULTY.skySeas.includes(q.sea)) ? 'Ilha do Céu'
-    : (i % 89 === 0 ? 'Ilha Secreta'
-    : (i % 131 === 0 ? 'Ilha Lendária' : 'Superfície'));
-  const region = regionOfPlace({ code: islCode, sea: q.sea, specialZone });
-  // Tradição da ilha pelo peso da região (docs/lore/mapa-e-ilhas.md, seção 2).
-  const fixed = lm || (isHellGate ? HELL_GATE_FIXED : (q.fixed || null));
-  const culture = fixed ? fixed.culture : pickTraditionForRegion(region, id * 7 + i);
-  const trad = traditionOf(culture);
-  const geo = BG_GEO[(i * 3 + id) % BG_GEO.length];
-  const hist = BG_HIST[(i * 5 + id * 2) % BG_HIST.length];
-  let islandType = 'neutra';
-  if (lm) islandType = lm.islandType || 'neutra';
-  else if (q.islandType) islandType = q.islandType;
-  else if (i === 0 || (q.sea === 'Grand Line' && i % 97 === 0) || (q.sea === 'Novo Mundo' && i % 113 === 0)) islandType = 'qg_marinha';
-  else if (culture !== CULTURES[0] && i % 15 === 0) islandType = 'qg_faccao';
-  else if (i % 8 === 0) islandType = 'marinha';
-  else if (i % 6 === 0) islandType = 'hostil';
-  else if (i % 9 === 0) islandType = 'aliada';
-  else if (i % 7 === 0) islandType = 'sem_lei';
-
-  const authority = fixed ? fixed.authority : islandType === 'qg_marinha' ? 'Quartel-General da Marinha (alta patente e defesa pesada)'
-    : islandType === 'marinha' ? 'Base oficial da Marinha e patrulha constante'
-    : islandType === 'qg_faccao' ? `Quartel-General da tradição ${culture}: ${trad.authority.toLowerCase()}`
-    : islandType === 'aliada' ? 'Liderança local aberta a acordo e abrigo discreto'
-    : islandType === 'hostil' ? 'Governo ou bando hostil a piratas forasteiros'
-    : islandType === 'sem_lei' ? 'Sem Marinha — disputas corruptas de porto e cais'
-    : (i % 2 === 0 ? trad.authority : BG_AUTH[(i * 7 + id * 3) % BG_AUTH.length]);
-  // Metade das ilhas vive o conflito e a economia típicos da tradição; a outra metade, os comuns do mar.
-  const currentConflict = fixed ? fixed.conflict : (i % 2 === 1) ? trad.conflict : BG_CONFLICT[(i * 11 + id) % BG_CONFLICT.length];
-  const economy = fixed ? fixed.economy : (i % 3 !== 2) ? trad.economy : BG_ECON[(i * 13 + id * 2) % BG_ECON.length];
-  const cultFlavor = `Tradição ${culture}: ${trad.flavor}`;
-  const background = lm
-    ? `${name} (${q.sea}): ${lm.background} ${cultFlavor}`
-    : isHellGate
-    ? `${name} (Grand Line) é a única ilha-portal conhecida para o Inferno (Fenda Profunda). ${cultFlavor} Atravessar sem preparo significa morte quase certa.`
-    : q.sea === 'Ilha dos Homens-Peixe'
-      ? `${name} fica a dez mil metros abaixo do mar, sob a Red Line, protegida por uma bolha de ar. É a passagem submarina entre a Grand Line e o Novo Mundo; navios descem revestidos de resina e só chegam com correntes favoráveis.`
-      : q.sea === 'Inferno'
-        ? `${name} é o mundo abaixo da Fenda Rubra, alcançado apenas pela ilha-portal GL-013. Calor que racha casco, ecos de ameaças antigas e nenhuma lei conhecida; quem desce sem preparo não volta.`
-        : `${name} (${q.sea}) é ${geo}. Historicamente, ${hist}. ${cultFlavor}`;
-  // Só Ilhas Secretas e Lendárias são rumor; ilha de tradição é real (mapa-e-ilhas.md, seção 3).
-  const rumorOnly = specialZone === 'Ilha Secreta' || specialZone === 'Ilha Lendária';
-  const rumorHook = rumorOnly
-    ? `Rumor em circulação (${q.sea}): viajantes dizem que ${name} existe fora das cartas da Marinha, mas ninguém confirmou de perto.`
-    : `Conversa de cais em ${name} (${q.sea}): ${currentConflict}`;
-  // O rank da ilha nasce do perigo, sobe 1 (Secreta) ou 2 (Lendária) e fica preso à faixa da região.
-  const zoneBonus = REGION_DIFFICULTY.ceilingBonusByZone[specialZone] || 0;
-  const rawTier = RANK_TIERS[Math.min(RANK_TIERS.length - 1, RANK_TIERS.indexOf(getTierByDanger(danger)) + zoneBonus)];
-  const island = {
-    id,
-    code: islCode,
-    name,
-    sea: q.sea,
-    culture,
-    danger,
-    tier: clampRankToRegion(rawTier, { code: islCode, sea: q.sea, specialZone }),
-    region,
-    specialZone,
-    tradition: trad.systemId,
-    rumorOnly,
-    islandType,
-    stance: islandType === 'aliada' ? 'aliada' : islandType === 'hostil' ? 'hostil' : islandType === 'qg_marinha' || islandType === 'marinha' ? 'vigilante' : ISL_STANCE[(i * 3 + id) % ISL_STANCE.length],
-    authority,
-    economy,
-    currentConflict,
-    background,
-    rumorHook
-  };
-  if (lm) island.locId = lm.locId;
-  return island;
-}
-
-function generateIslandsCatalog() {
-  const list = [];
-  let id = 1;
-  for (const q of SEA_QUOTAS) {
-    for (let i = 0; i < q.count; i++) {
-      list.push(buildAtlasIsland(q, i, id, null));
-      id++;
-    }
-  }
-  // Ilhas de marco: as já geradas recebem nome e locId; as novas entram no fim da cota do seu mar.
-  const nextIndex = {};
-  ATLAS_LANDMARKS.forEach(lm => {
-    if (lm.code) {
-      const hit = list.find(isl => isl.code === lm.code);
-      if (hit) {
-        hit.locId = lm.locId;
-        if (lm.name && lm.name !== hit.name) {
-          hit.background = hit.background.split(hit.name).join(lm.name);
-          hit.rumorHook = hit.rumorHook.split(hit.name).join(lm.name);
-          hit.name = lm.name;
-        }
-      }
-      return;
-    }
-    const q = SEA_QUOTAS.find(x => x.sea === lm.sea);
-    if (!q) return;
-    const i = nextIndex[q.sea] === undefined ? q.count : nextIndex[q.sea];
-    nextIndex[q.sea] = i + 1;
-    list.push(buildAtlasIsland(q, i, id, lm));
-    id++;
-  });
-  return list;
-}
-
-const CR_PRE = ['Piratas', 'Corsários', 'Bando', 'Frota', 'Lâminas', 'Selo', 'Grimório', 'Irmandade', 'Matilha', 'Veleiros'];
-const CR_MID = ['da Cinza', 'de Ferro', 'do Vento', 'da Maré', 'Sombrios', 'Rubros', 'de Prata', 'do Eco', 'da Névoa', 'do Corvo', 'de Sal', 'da Lua', 'do Sino', 'do Eclipse', 'do Norte', 'da Fenda'];
-const CAP_NAMES = ['Dario', 'Mirella', 'Kenji', 'Vane', 'Sora', 'Brutus', 'Talia', 'Renzo', 'Nora', 'Kael', 'Hector', 'Zara', 'Orlan', 'Livia', 'Dante', 'Yuri', 'Ayla', 'Gideon', 'Haru', 'Vespera'];
-const HIST_ACTIONS = [
-  'invadiu um depósito portuário para conseguir madeira de reparo.',
-  'perdeu o imediato após emboscada de caçadores independentes.',
-  'recrutou um navegador fugitivo que conhecia correntes cegas.',
-  'escapou de uma patrulha da Marinha sob neblina pesada.',
-  'quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.',
-  'resgatou náufragos que depois viraram vigias leais.',
-  'enfrentou bando rival pelo controle de uma rota de sal.',
-  'trocou o capitão após motim silencioso no convés.'
-];
-const CREW_BG_ORIGINS = [
-  'Formada por antigos pescadores cansados de pagar taxas injustas.',
-  'Nasceu após sobreviventes de um naufrágio jurarem navegar juntos.',
-  'Criada por renegados que abandonaram uma base local sem olhar para trás.',
-  'Uniu duelistas e artesãos atrás de fama real fora dos Blues.',
-  'Surgiu de um acordo clandestino entre contrabandistas de porto.',
-  'Começou como escolta mercante e virou bando pirata após traição de contratante.'
-];
-
-function generateOtherCrewsCatalog() {
-  const list = [];
-  const seas = ['East Blue', 'West Blue', 'North Blue', 'South Blue', 'Grand Line', 'Novo Mundo'];
-  for (let i = 1; i <= 600; i++) {
-    const sea = seas[(i * 7) % seas.length];
-    const culture = pickTraditionForRegion(sea, i * 13 + 5);
-    const name = `${CR_PRE[(i * 3) % CR_PRE.length]} ${CR_MID[(i * 5) % CR_MID.length]} #${i}`;
-    const captain = `${CAP_NAMES[(i * 7) % CAP_NAMES.length]} ${CAP_NAMES[(i * 11 + 3) % CAP_NAMES.length].slice(0, 4)}.`;
-    const power = sea === 'Novo Mundo' ? 68 + (i % 28) : sea === 'Grand Line' ? 48 + (i % 34) : 18 + (i % 42);
-    // O rank do bando fica na faixa do mar onde ele atua (REGION_DIFFICULTY).
-    const tier = clampRankToRegion(power >= 92 ? 'SSS' : power >= 84 ? 'SS' : power >= 74 ? 'S' : power >= 60 ? 'A' : power >= 48 ? 'B' : power >= 34 ? 'C' : power >= 24 ? 'D' : 'E', sea);
-    const members = 3 + (i % 12);
-    const bounty = power * 2500000;
-    const background = `${name} atua no ${sea} (${culture}). ${CREW_BG_ORIGINS[i % CREW_BG_ORIGINS.length]} Liderada por ${captain}.`;
-    const m1 = CAP_NAMES[(i * 5 + 1) % CAP_NAMES.length];
-    const m2 = CAP_NAMES[(i * 9 + 2) % CAP_NAMES.length];
-    const memberHistory = [
-      { day: 1, who: m1, event: 'Entrada', detail: `${m1} entrou na tripulação e ${HIST_ACTIONS[i % HIST_ACTIONS.length]}` },
-      { day: 1, who: m2, event: i % 3 === 0 ? 'Saída' : 'Feito', detail: `${m2} ${i % 3 === 0 ? 'deixou o bando após divergência de rumo.' : HIST_ACTIONS[(i + 3) % HIST_ACTIONS.length]}` }
-    ];
-    list.push({
-      id: `cr-${String(i).padStart(3, '0')}`,
-      code: `TR-${String(i).padStart(3, '0')}`,
-      name,
-      origin: i % 10 === 0 ? 'Mista / Inspirada' : 'Original',
-      captain,
-      sea,
-      culture,
-      tier,
-      power,
-      members,
-      bounty,
-      clock: i % 5,
-      maxClock: 5,
-      status: `Ativa no ${sea} · Poder ${power} (${tier}).`,
-      background,
-      memberHistory
-    });
-  }
-  return list;
-}
-
-/**
  * Catálogo de partida das 600 tripulações (congelado). O que o mundo muda nelas fica em
  * state.enginesV6.living.crews600 (UVP_LIVING_WORLD); a tela lê livingCrewsView(state), módulo 02.
  */
-const LIVING_CREWS_600 = Object.freeze(generateOtherCrewsCatalog().map(c => Object.freeze(Object.assign({}, c, {
+const LIVING_CREWS_600 = Object.freeze(codexColecao('LIVING_CREWS_600').map(c => Object.freeze(Object.assign({}, c, {
   memberHistory: Object.freeze(c.memberHistory.map(h => Object.freeze(h)))
 }))));
 let crewsFilter = { sea: 'Todas', tier: 'Todos', q: '', page: 1 };
@@ -2051,7 +1668,7 @@ const UVP_SLICES = (function createUvpSlices() {
 UVP_SLICES.install(state);
 if (typeof window !== 'undefined') window.UVP_SLICES = UVP_SLICES;
 
-const ALL_ISLANDS = generateIslandsCatalog(); // ISLANDS_TOTAL registros (cotas de SEA_QUOTAS + ilhas de marco)
+const ALL_ISLANDS = codexColecao('ALL_ISLANDS'); // ISLANDS_TOTAL registros (cotas de SEA_QUOTAS + ilhas de marco)
 // O local atual só existe depois do atlas: registra e instala o espelho de local.
 UVP_SLICES.setAtlas(ALL_ISLANDS);
 UVP_SLICES.install(state);
@@ -2129,7 +1746,6 @@ function isIslandRevealed(code) {
   if (state.currentIsland && state.currentIsland.code === code) return true;
   return isIslandVisited(code) || state.revealedIslands.includes(code);
 }
-
 
 // 2. Lesões temporárias (contadas em dias do relógio único)
 // Regras ajustáveis: dias por gravidade e penalidade por parte do corpo.
@@ -2284,7 +1900,6 @@ function getScaledPrice(baseBerries, seaName) {
   return Math.round(Number(baseBerries || 0) * mult);
 }
 
-
 function processDelayedConsequences() {
   ensureLongCampaignSystems();
   const cur = state.meta.sceneNumber || 0;
@@ -2297,7 +1912,6 @@ function processDelayedConsequences() {
   });
   return due;
 }
-
 
 // 6. Fila "Ouvir a Cena" com voz única pt-BR por personagem + narrador reservado
 
@@ -2337,7 +1951,6 @@ function computeSessionDiff() {
     ledgerDelta: (state.ledger || []).length - base.ledgerCount
   };
 }
-
 
 // 1. IndexedDB persistence mirror (beyond 5MB localStorage limit, checksummed & safe)
 function _proDbOpen() {
@@ -3061,7 +2674,6 @@ function archiveColdScenes(keepRecent = 50) {
   return moved.length;
 }
 
-
 // 6. Transactional atomic publishScene with automatic rollback
 function publishSceneAtomic(label, applyFn) {
   const backupJson = JSON.stringify(state);
@@ -3097,7 +2709,6 @@ function recordEventWitness(eventId, islandCode, subPlace, witnesses = []) {
   return state.eventWitnessMap[eventId];
 }
 
-
 function checkCanonicalContradiction(factKey, proposedValue) {
   migrateStateSchema(state);
   const existing = state.immutableFacts[factKey];
@@ -3108,7 +2719,6 @@ function checkCanonicalContradiction(factKey, proposedValue) {
   }
   return { ok: true, conflict: false };
 }
-
 
 /** Preço de um valor-base na ilha pelo índice do dia (mar, tempo, bloqueio, choques e falta). */
 function getDynamicIslandPrice(baseBerries, islandCode, seaName) {
@@ -3125,8 +2735,6 @@ function buildVisualTimelineEvents() {
   (state.delayedConsequences || []).forEach(d => events.push({ kind: 'consequence', scene: d.dueScene, day: '?', title: `Efeito: ${d.title}`, detail: d.fired ? 'Disparado' : `Armado (Cena ${d.dueScene})` }));
   return events.sort((a, b) => (a.scene || 0) - (b.scene || 0));
 }
-
-
 
 function updateLastSavedBadge() {
   const el = document.getElementById('pro-autosave-badge');
@@ -3199,6 +2807,4 @@ function proDebounce(fn, wait = 180) {
     t = setTimeout(() => fn.apply(this, args), wait);
   };
 }
-
-
 

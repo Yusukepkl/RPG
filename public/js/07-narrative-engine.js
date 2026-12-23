@@ -1477,6 +1477,13 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     const fromCampaign = target === state.currentScene;
     const askedFor = sceneKey();
 
+    // Códex único: trechos de lore ligados à cena (cultura e mar da ilha). Espera no máximo 1,5 s pelo carregamento.
+    let codexLore = [];
+    if (typeof window !== 'undefined' && window.UVP_CODEX_UNICO) {
+      try { codexLore = window.UVP_CODEX_UNICO.trechosParaCena(state, 4).map(sanitizeNarrativeOutput).filter(Boolean); }
+      catch (err) { codexLore = []; }
+    }
+
     const payload = {
       captainName: liveCtx.captain.name,
       affinity: liveCtx.captain.affinity,
@@ -1505,6 +1512,8 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       publicMysteries: liveCtx.publicMysteries.map(m => m.title).slice(0, 2),
       // Mundo vivo em texto (até 6 linhas): a IA usa como cenário, não muda nada.
       livingWorld: (liveCtx.livingWorld || []).slice(0, 6),
+      // Lore do códex único (só texto público; o servidor limita a 4 trechos de 600).
+      codexLore,
       localReputation: liveCtx.reputation.local,
       injuries: liveCtx.injuries.slice(0, 3),
       hull: liveCtx.ship.hull,
@@ -1651,7 +1660,7 @@ function advanceScene(label, outcome, meta = {}) {
     // 2B. EXECUÇÃO REAL DE AÇÃO TIPADA DE MOTOR DENTRO DA MESMA TRANSAÇÃO ATÔMICA
     let resolvedOutcome = String(outcome || '');
     // Resultado mecânico (dano, pista, reputação) vai para o registro da cena, não para a prosa:
-    // o narrador não fala número nem nome de sistema (docs/lore/narrador-tom-e-falas.md).
+    // o narrador não fala número nem nome de sistema (docs/lore/codex/guias/narrador-tom-e-falas.md).
     const mechNotes = [];
     // Preço em tempo: a ação que toma o dia inteiro diz quantas horas levou.
     let actionHours = null;

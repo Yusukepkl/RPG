@@ -1,0 +1,82 @@
+[
+  {
+    "id": "cais-da-cinza-fria",
+    "nome": "Cais da Cinza Fria (Boca Inferior de Gl-013)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta de um mar negro e quase parado sob um teto distante de rocha escura, diante de um cais de basalto polvilhado de cinza branca. Correntes colossais de ferro sobem verticalmente desaparecendo numa fenda distante iluminada por brilho vermelho quente. Lampiões frios azulados marcam a borda da água espelhada e deserta, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "ilha-do-altar-dos-dedos-selados",
+    "nome": "Ilha do Altar dos Dedos Selados (Cripta do Rei)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta de água rasa e avermelhada cercando um altar escuro de pedra cercado por altos pilares retorcidos de osso petrificado. Tiras compridas de papel pálido tremem presas aos pilares sem vento aparente sob o teto de penumbra roxa. O horizonte fechado mistura névoa escura, reflexo escarlate na maré parada e pedra fria, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "prisao-da-cadeira-negra",
+    "nome": "Prisão da Cadeira Negra (Muken das Profundezas)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta de uma ilha lisa de rocha negra completamente nua e sem árvores, onde uma escadaria larga em espiral desce para dentro do solo. Lá no centro vislumbra-se a abertura de um salão profundo iluminado apenas por fracas linhas frias azuladas ao redor de faixas escuras. A água imóvel reflete um céu subterrâneo cinza-preto, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "ilha-do-eclipse-sem-lua",
+    "nome": "Ilha do Eclipse Sem Lua (Planície dos Apóstolos)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta de uma planície vasta de cinza compactada à beira de um mar imóvel sob um grande halo vermelho parado no alto de rocha escura. Centenas de espadas enferrujadas estão fincadas no chão cinzento como estacas inclinadas. A luz escarlate opaca ilumina longas rachaduras no solo seco contra névoa azul-carvão distante, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "porto-dos-barqueiros-de-obsidiana",
+    "nome": "Porto dos Barqueiros de Obsidiana (Mercado das Dívidas)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta de docas polidas cortadas em vidro vulcânico preto que refletem lanternas pálidas amarelo-esbranquiçadas sob um teto subterrâneo sem estrelas. Barcos estreitos sem vela descansam parados junto a mesas baixas cobertas por caixas seladas e frascos luminosos. O brilho frio na obsidiana contrasta com o mar negro espelhado, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "ilha-da-fornalha-do-fogo-frio",
+    "nome": "Ilha da Fornalha do Fogo Frio",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta de um cais gelado cercado por chaminés naturais de rocha branca que cospem chamas azul-claras e esbranquiçadas em vez de brasa comum. Espuma congelada e estalactites grossas de geada dura cobrem a beira da água e os postes de madeira. O contraste entre o fogo azul gélido e o fundo azul-noite ilumina o porto inteiro, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "atol-dos-afogados-sem-nome",
+    "nome": "Atol dos Afogados Sem Nome (Mar Morto Inferior)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta de um mar tão parado que parece óleo preto espelhado, cercado por um anel fechado de navios encalhados e podres com velas rasgadas caídas. Lanternas esverdeadas fracas balançam nos mastros inclinados em meio a uma névoa baixa cinzenta. O horizonte sem sol mistura tons de chumbo, azul-preto e madeira encharcada, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "ilha-da-porta-da-troca-quebrada",
+    "nome": "Ilha da Porta da Troca Quebrada",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta de uma ilha redonda de pedra branca rachada coberta por areia fina de vidro derretido brilhando no escuro subterrâneo. Como marco central ergue-se um grande arco de pedra cinzenta entalhada que abre para o vazio sobre a água parada. Pequenas faíscas secas azul-violetas iluminam as bordas quebradas da escadaria antiga, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "torre-do-grimorio-de-cinco-folhas-negras",
+    "nome": "Torre do Grimório de Cinco Folhas Negras",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta de um recife afiado de onde se ergue uma torre alta e espiralada de basalto negro com janelas estreitas soltando clarão roxo frio. Folhas queimadas escuras giram devagar no ar ao redor do topo em uma corrente seca sem cair na água. O brilho violeta corta a neblina escura e reflete nas ondas negras abaixo, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "nucleo-do-abismo-vermelho",
+    "nome": "Núcleo do Abismo Vermelho (O Campanário Submerso)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar inferior mostrando um campanário colossal de pedra rachada e bronze negro meio afundado entre água escura e brasa fria avermelhada. Correntes grossas do tamanho de navios mergulham dos arcos altos para o fundo oculto sob nuvens finas de vapor cinzento. O brilho escarlate baixo contrasta com o azul-preto profundo do espaço subterrâneo, sem pessoas em destaque.",
+    "arquivo": null
+  }
+]

@@ -980,7 +980,7 @@
   let _codexIndexDynSig = '';
   let _codexIndexBuildCount = 0;
 
-  // Camada dinâmica (Pacote A5; docs/lore/arcos-2-a-5-e-a-catastrofe.md, seção 7): o que nasce na
+  // Camada dinâmica (Pacote A5; docs/lore/codex/mundo/arcos-2-a-5-e-a-catastrofe.md, seção 7): o que nasce na
   // partida (arcos, conspirador, catástrofe, mistério) fica em state.codexDynamic, no formato do índice.
   // Os cartazes BNT são lidos do dono deles (enginesV6.living.posters), sem cópia.
   const CODEX_DYNAMIC_KINDS = Object.freeze(['ARC', 'NPC', 'EVT', 'MYS', 'ORG', 'PROP']);
@@ -4260,4 +4260,225 @@
 
   // ---------------------------------------------------------------------------
   // 5. PAINEL DE AUDITORIA CAUSAL & SAÚDE NA MESA DO MESTRE
+})();
+
+// =============================================================================
+// CÓDEX ÚNICO (docs/lore/codex → public/js/00-codex-dados.js)
+// Toda a lore do jogo num lugar só: ilhas, personagens, itens, poderes, culturas,
+// bestiário, mistérios, facções, tripulações e mundo. Os catálogos do jogo (01, 02
+// e 09) já leem as coleções deste arquivo; aqui fica a busca por texto, a lista da
+// tela do códex e os trechos do narrador. O texto de mestre ([mestre], segredos e
+// verdades do autor) nunca chega ao jogador nem ao narrador público.
+// =============================================================================
+(function () {
+  'use strict';
+  const STOP = new Set(['que', 'com', 'para', 'por', 'uma', 'dos', 'das', 'nos', 'nas', 'mas', 'sem', 'seu', 'sua', 'ele', 'ela', 'est', 'mais', 'como', 'quem', 'onde', 'tem', 'pelo', 'pela', 'num', 'numa', 'ser', 'foi', 'sao', 'nao', 'ate', 'entre', 'sobre', 'cada', 'este', 'esta', 'isso', 'jogo', 'fonte']);
+  /** Campos que são do mestre (mesma regra de scripts/codex/formato.mjs). */
+  const CAMPOS_MESTRE = new Set(['authorTruth', 'hiddenTension', 'secretNote', 'secretHook', 'trueVersion', 'secret']);
+  const MESTRE_EXTRA = { MYSTERIES_SEED_18: ['confirmedLore'], OATHS_SEED_12: ['confirmedLore'], LEGENDS_MYTHS_30: ['confirmedLore'] };
+  const COLECAO_MESTRE = new Set(['SECRETS_SEED_20', 'CULTURE_MILESTONES', 'CULTURE_EVENTS']);
+  const PROSA_MIN = 40;
+  const store = { entradas: null, porId: new Map(), df: null, avgLen: 1, erro: '' };
+
+  function dados() { return (typeof window !== 'undefined' && window.UVP_CODEX_DADOS) || null; }
+  function norm(s) { return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); }
+  function tokens(s) { return norm(s).split(/[^a-z0-9]+/).filter(t => t.length > 2 && !STOP.has(t)); }
+  function plain(s) { return String(s || '').replace(/\*\*/g, '').replace(/`/g, '').replace(/\s*\n\s*/g, ' ').trim(); }
+
+  /** Frases públicas de um objeto do catálogo: o texto longo de cada campo, sem os campos de mestre. */
+  function prosaPublica(obj, col) {
+    if (COLECAO_MESTRE.has(col)) return [];
+    const extra = new Set(MESTRE_EXTRA[col] || []);
+    const out = [];
+    const walk = (v, chave, topo) => {
+      if (typeof v === 'string') { if (v.length >= PROSA_MIN) out.push(v); return; }
+      if (Array.isArray(v)) { v.forEach(x => walk(x, chave, topo)); return; }
+      if (v && typeof v === 'object') {
+        for (const [k, x] of Object.entries(v)) {
+          const t = topo === null ? k : topo;
+          if (CAMPOS_MESTRE.has(k) || extra.has(t) || /segredo|secret/i.test(k)) continue;
+          walk(x, k, t);
+        }
+      }
+    };
+    walk(obj, '', null);
+    return out;
+  }
+
+  function indexar(e) {
+    const t = tokens(e.nome + ' ' + e.nome + ' ' + e.texto + ' ' + (e.cultura || '') + ' ' + (e.mar || '') + ' ' + e.cat);
+    const tf = Object.create(null);
+    for (const k of t) tf[k] = (tf[k] || 0) + 1;
+    e._tf = tf;
+    e._len = t.length || 1;
+  }
+
+  /** Monta as entradas (uma vez): objetos dos catálogos, textos do códex e a lore livre de cada ID. */
+  function montar() {
+    if (store.entradas) return store.entradas;
+    store.entradas = [];
+    const D = dados();
+    if (!D) { store.erro = 'Códex único não carregado (public/js/00-codex-dados.js).'; return store.entradas; }
+    try {
+      for (const [id, nome, cat, arq, cultura, mar, rank, col, ord] of D.entradas || []) {
+        if (store.porId.has(id)) continue;
+        const obj = D.colecoes[col] ? D.colecoes[col][ord] : null;
+        const partes = prosaPublica(obj, col);
+        if (D.lore && D.lore[id]) partes.push(D.lore[id]);
+        const e = { id, nome, cat, arq, cultura: cultura || '', mar: mar || '', rank: rank || '', col, ord, texto: partes.join('\n'), mestre: (D.loreMestre && D.loreMestre[id]) || '' };
+        indexar(e);
+        store.entradas.push(e);
+        store.porId.set(id, e);
+      }
+      for (const t of D.textos || []) {
+        if (!t || !t.id || store.porId.has(t.id)) continue;
+        const e = { id: t.id, nome: t.nome, cat: t.cat, arq: t.arq, cultura: t.cultura || '', mar: t.mar || '', rank: '', texto: t.mestre ? '' : String(t.texto || ''), mestre: t.mestre ? String(t.texto || '') : '', nota: !!t.nota };
+        if (!e.texto && !e.mestre) continue;
+        indexar(e);
+        store.entradas.push(e);
+        store.porId.set(e.id, e);
+      }
+    } catch (err) { store.erro = String(err && err.message || err); }
+    store.df = null;
+    return store.entradas;
+  }
+
+  function contextoDaCena(s) {
+    const st = s || (typeof state !== 'undefined' ? state : null) || {};
+    const isl = st.currentIsland || {};
+    return {
+      cultura: isl.culture || '',
+      mar: isl.sea || (st.meta && st.meta.startingSea) || 'East Blue',
+      local: isl.name || (st.meta && st.meta.location) || ''
+    };
+  }
+
+  function prepararDf() {
+    if (store.df) return;
+    const df = Object.create(null);
+    let soma = 0;
+    for (const e of store.entradas) { soma += e._len; for (const k in e._tf) df[k] = (df[k] || 0) + 1; }
+    store.df = df;
+    store.avgLen = store.entradas.length ? soma / store.entradas.length : 1;
+  }
+
+  /**
+   * Busca em todo o códex (BM25). opções: { cats, cultura, mar, topK, mestre }.
+   * Sem mestre: true, o texto de mestre nunca sai daqui.
+   */
+  function buscar(q, opcoes) {
+    const o = opcoes || {};
+    const qt = [...new Set(tokens(q))];
+    if (!qt.length || !montar().length) return [];
+    prepararDf();
+    const N = store.entradas.length;
+    const k1 = 1.3; const b = 0.72;
+    const out = [];
+    for (const e of store.entradas) {
+      if (o.cats && !o.cats.includes(e.cat)) continue;
+      if (!e.texto && !o.mestre) continue;
+      let sc = 0;
+      for (const k of qt) {
+        const tf = e._tf[k];
+        if (!tf) continue;
+        const idf = Math.log(1 + (N - store.df[k] + 0.5) / (store.df[k] + 0.5));
+        sc += idf * ((tf * (k1 + 1)) / (tf + k1 * (1 - b + b * (e._len / store.avgLen))));
+      }
+      if (sc <= 0) continue;
+      if (o.cultura && e.cultura === o.cultura) sc *= 1.25;
+      if (o.mar && e.mar === o.mar) sc *= 1.2;
+      if (e.nota) sc *= 0.8;
+      out.push({ e, sc });
+    }
+    out.sort((a, c) => c.sc - a.sc);
+    return out.slice(0, Number(o.topK || 8)).map(({ e, sc }) => {
+      const r = { id: e.id, nome: e.nome, cat: e.cat, cultura: e.cultura, mar: e.mar, rank: e.rank, texto: e.texto, score: Number(sc.toFixed(3)) };
+      if (o.mestre && e.mestre) r.mestre = e.mestre;
+      return r;
+    });
+  }
+
+  /** Trechos curtos (até 600 caracteres) para o narrador, ligados à cena atual. Nunca traz texto de mestre. */
+  function trechosParaCena(s, topK) {
+    const st = s || (typeof state !== 'undefined' ? state : null) || {};
+    const ctx = contextoDaCena(st);
+    const quest = (st.quests || []).find(x => x && x.status === 'ativa');
+    const npcs = (st.npcs || []).slice(0, 4).map(n => n && n.name).filter(Boolean).join(' ');
+    const scene = st.currentScene ? [st.currentScene.title, st.currentScene.premise].filter(Boolean).join(' ') : '';
+    const q = [ctx.local, ctx.mar, ctx.cultura, quest ? quest.title : '', npcs, scene].filter(Boolean).join(' ');
+    return buscar(q, { cultura: ctx.cultura, mar: ctx.mar, topK: Number(topK || 4) })
+      .map(h => (h.nome + ': ' + plain(h.texto)).slice(0, 600))
+      .filter(t => t.length > 20);
+  }
+
+  /** Lista para a tela do códex: { cat, texto, cultura, mar, pagina, porPagina }. */
+  function listar(opcoes) {
+    const o = opcoes || {};
+    const porPagina = Number(o.porPagina || 30);
+    montar();
+    let base;
+    if (o.texto && o.texto.trim()) {
+      base = buscar(o.texto, { cats: o.cat && o.cat !== 'todas' ? [o.cat] : null, cultura: o.cultura, mar: o.mar, topK: 400 })
+        .map(h => store.porId.get(h.id));
+    } else {
+      base = store.entradas.filter(e => e.texto && (!o.cat || o.cat === 'todas' || e.cat === o.cat) && (!o.cultura || e.cultura === o.cultura) && (!o.mar || !e.mar || e.mar === o.mar));
+    }
+    const total = base.length;
+    const pagina = Math.max(1, Number(o.pagina || 1));
+    const itens = base.slice((pagina - 1) * porPagina, pagina * porPagina)
+      .map(e => ({ id: e.id, nome: e.nome, cat: e.cat, cultura: e.cultura, mar: e.mar, rank: e.rank, texto: e.texto }));
+    return { total, pagina, paginas: Math.max(1, Math.ceil(total / porPagina)), itens };
+  }
+
+  /** Uma entrada pelo ID, com o objeto do catálogo em dados (sem texto de mestre). */
+  function obter(id) {
+    montar();
+    const e = store.porId.get(id);
+    if (!e) return null;
+    const D = dados();
+    const obj = e.col && D && D.colecoes[e.col] ? D.colecoes[e.col][e.ord] : null;
+    return { id: e.id, nome: e.nome, cat: e.cat, cultura: e.cultura, mar: e.mar, rank: e.rank, colecao: e.col || '', dados: obj || {}, texto: e.texto };
+  }
+
+  /** Lore livre (vozes, atlas, história) escrita no códex para um ID; vazio se não houver. Pessoa comum: PESSOA-… no jogo, pessoa-… no códex. */
+  function loreDe(id) {
+    const D = dados();
+    return (D && D.lore && id != null && (D.lore[String(id)] || D.lore[String(id).toLowerCase()])) || '';
+  }
+
+  function estado() {
+    const lista = montar();
+    const categorias = {};
+    for (const e of lista) if (e.texto) categorias[e.cat] = (categorias[e.cat] || 0) + 1;
+    const D = dados();
+    return {
+      disponivel: !!D,
+      versao: D ? D.versao : 0,
+      hash: D ? D.hash : '',
+      total: Object.values(categorias).reduce((a, n) => a + n, 0),
+      colecoes: D ? Object.keys(D.colecoes).length : 0,
+      categorias,
+      entradasCarregadas: lista.length,
+      erro: store.erro
+    };
+  }
+
+  /** Para testes e ferramentas: acrescenta entradas no formato { id, nome, cat, texto, cultura, mar }. */
+  function carregarDados(_indice, listas) {
+    montar();
+    for (const l of [].concat(listas || [])) for (const t of (Array.isArray(l) ? l : [])) {
+      if (!t || !t.id || store.porId.has(t.id)) continue;
+      const e = { id: t.id, nome: t.nome || t.id, cat: t.cat || 'mundo', cultura: t.cultura || '', mar: t.mar || '', rank: t.rank || '', texto: String(t.texto || ''), mestre: String(t.mestre || '') };
+      indexar(e);
+      store.entradas.push(e);
+      store.porId.set(e.id, e);
+    }
+    store.df = null;
+    return store.entradas.length;
+  }
+
+  window.UVP_CODEX_UNICO = Object.freeze({
+    version: '2.0.0',
+    buscar, trechosParaCena, listar, obter, loreDe, estado, carregarDados
+  });
 })();

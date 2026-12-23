@@ -1,0 +1,82 @@
+[
+  {
+    "id": "escarpa-das-tres-bibliotecas",
+    "nome": "Escarpa das Três Bibliotecas",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar diante de um penhasco alto onde três torres estreitas de mármore cinzento se equilibram ligadas por pontes suspensas de madeira e corda. Folhas soltas giram no vento forte acima de um cais apertado escondido na base da rocha. Sob céu ventoso azul-acinzentado com nuvens rápidas, as janelas altas guardam luz âmbar fraca, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "atol-de-cinza-branca",
+    "nome": "Atol de Cinza-Branca",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar mostrando uma faixa circular de areia fina cor de osso cercando lagunas imóveis e rasas. Postes baixos de madeira à beira da água exibem pequenas placas lisas sem letras e amarras envoltas em pano claro. O sol poente tinge o céu de pêssego e azul-violáceo silencioso, sem ondas quebrando ou pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "refugio-de-raiz-dura",
+    "nome": "Refúgio de Raiz-Dura",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar entrando numa baía secreta fechada por árvores colossais de troncos retorcidos e raízes altas mergulhadas na água verde-escura. Casas de madeira simples pendem presas entre os galhos espessos, ligadas por pontes retráteis de cipó grosso. Raios quentes de sol atravessam a chuva fina e o vapor da mata úmida, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "porto-da-fumaca-branca",
+    "nome": "Porto da Fumaça Branca",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar avistando muralhas altas de pedra clara cercando uma cidade portuária antes de montanhas gigantes que somem nas nuvens. Uma praça aberta próxima às docas exibe um palanque antigo de madeira sob céu estranhamente claro onde relâmpagos brancos riscam o horizonte calmo. Barcos alinham-se no quebra-mar em luz alaranjada de tarde, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "reino-das-dunas-de-areia-viva",
+    "nome": "Reino das Dunas de Areia Viva",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar olhando para muralhas largas de barro cozido que contêm grandes dunas douradas fora de um porto seco ligado a um rio de eclusas. Cúpulas claras e toldos bege estendem-se ao longo dos canais de pedra ressecada. O céu arde em luz ocre sob sol quente de tarde sem nuvens, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "cidade-das-aguas-e-dos-estaleiros",
+    "nome": "Cidade das Águas e dos Estaleiros",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar revelando uma cidade inteira construída em degraus de pedra branca cortada por canais azuis e pontes baixas. Diques largos de madeira clara se empilham ao redor de uma fonte alta que domina o topo da encosta. Uma maré baixa deixa parte dos degraus brilhando ao sol limpo da manhã azulada, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "torre-do-truque-e-das-correntes",
+    "nome": "Torre do Truque e das Correntes",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar mostrando fachadas douradas e janelas gradeadas agrupadas ao redor de um prédio alto e quadrado de telhado de cobre. Carruagens escuras aguardam perto do cais de pedra polida sob uma transição brusca entre sol forte de um lado e garoa cinzenta do outro. O contraste pinta a água de dourado e azul-escuro, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "mosteiro-da-geada-de-verao",
+    "nome": "Mosteiro da Geada de Verão",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar diante de uma praia clara com palmeiras inclinadas carregando gelo fino nas folhas verdes sobre um mar cheio de vapor morno. Neve leve cai em cima de uma escadaria longa congelada que sobe até um mosteiro de telhado azul-vivo. O céu claro une tons frios de inverno e brilho dourado suave, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "encosta-da-chama-e-do-veneno",
+    "nome": "Encosta da Chama e do Veneno",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar mostrando um vulcão manso contornado por trilhos de ferro enferrujado e jatos altos de vapor branco entre vilas baixas. Sebes densas de glicínias roxas cercam o cais iluminado por lanternas quentes de óleo junto à estação de madeira. A noite se aproxima em céu violeta-azulado com brilho tênue no topo da montanha, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "arquipelago-dos-mangues-de-resina",
+    "nome": "Arquipélago dos Mangues de Resina",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar avistando troncos colossais que brotam direto da água formando bosques iluminados com passarelas, cais e casas coloridas. Grandes bolhas translúcidas de resina sobem do solo alagado e flutuam brilhando sob o sol quente da tarde. O céu azul profundo contrasta com o reflexo âmbar e arco-íris das bolhas, sem pessoas em destaque.",
+    "arquivo": null
+  }
+]

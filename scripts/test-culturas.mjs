@@ -13,7 +13,7 @@ import { installTxWriteGuard, summarizeWrites } from './lib/tx-write-guard.mjs';
 const html = fs.readFileSync(path.join(process.cwd(), 'public', 'game.html'), 'utf8');
 const ONLY = (process.env.CU_ONLY || '').split(',').map(s => s.trim()).filter(Boolean);
 /** Prosa: sem número, código nem palavra de sistema. */
-const FORBIDDEN = /\d|%|\b(?:NPC|CAN|ANT|CHAR|EVT|EVC|GEN|LOC|GL)-\w|\brank\b|\bmissão\b|\bobjetivo\b|\[|\{|undefined|null|—/i;
+const FORBIDDEN = /\d|%|\b(?:NPC|CAN|ANT|CHAR|EVT|EVC|MARCO|LOC|GL)-\w|\brank\b|\bmissão\b|\bobjetivo\b|\[|\{|undefined|null|—/i;
 
 const DRIVER = String.raw`(() => {
   H.quiet = () => { renderAll = function () {}; updateHeader = function () {}; };
@@ -115,14 +115,15 @@ t('CU-07: 96 pessoas comuns: civis, 8 por cultura, com idade e ofício, em regi�
     const g = NPC_BANK.filter(e => e.common);
     H.start('CU-07', { crew: [] }); H.quiet(); H.go('EB-001');
     const by = CULTURES.map(c => g.filter(e => e.culture === c).length);
-    const friend = UVP_NPC_ENGINE.meet('GEN-SHINJI-MATSUDA', {}); const heard = [];
-    for (let i = 0; i < 25; i++) { const x = UVP_NPC_ENGINE.rumorFrom('GEN-SHINJI-MATSUDA'); if (x.ok) heard.push(x.npc.id); H.days(1); }
-    return { n: g.length, by, bad: g.filter(e => e.kind !== 'civil' || !e.age || !e.ageGroup || !e.profession || !e.place).map(e => e.id), bank: npcBankIntegrity().issues, rec: [friend.npc.age, friend.npc.ageGroup, friend.npc.profession], heard: heard.length, common: heard.filter(x => /^GEN-/.test(x)).length,
-      kids: g.filter(e => e.ageGroup === 'crianca').length, kidRoutine: npcRoutineIdOf(npcRecordFrom(g.find(e => e.ageGroup === 'crianca'), { day: 1 })), boat: npcRoutineIdOf(npcRecordFrom(NPC_BANK_BY_ID['GEN-MIKAEL-FUJIMOTO'], { day: 1 })) };`);
+    const friend = UVP_NPC_ENGINE.meet('PESSOA-SHINJI-MATSUDA', {}); const heard = [];
+    for (let i = 0; i < 25; i++) { const x = UVP_NPC_ENGINE.rumorFrom('PESSOA-SHINJI-MATSUDA'); if (x.ok) heard.push(x.npc.id); H.days(1); }
+    return { n: g.length, by, bad: g.filter(e => e.kind !== 'civil' || !e.age || !e.ageGroup || !e.profession || !e.place).map(e => e.id), bank: npcBankIntegrity().issues, lore: UVP_CODEX_UNICO.loreDe('PESSOA-SHINJI-MATSUDA'), rec: [friend.npc.age, friend.npc.ageGroup, friend.npc.profession], heard: heard.length, common: heard.filter(x => /^PESSOA-/.test(x)).length,
+      kids: g.filter(e => e.ageGroup === 'crianca').length, kidRoutine: npcRoutineIdOf(npcRecordFrom(g.find(e => e.ageGroup === 'crianca'), { day: 1 })), boat: npcRoutineIdOf(npcRecordFrom(NPC_BANK_BY_ID['PESSOA-MIKAEL-FUJIMOTO'], { day: 1 })) };`);
   assert.equal(r.n, 96); r.by.forEach(x => assert.equal(x, 8));
   assert.deepEqual(r.bad, []); assert.deepEqual(r.bank, []);
   assert.equal(r.rec[0], 74); assert.equal(r.rec[1], 'idoso');
   assert.ok(r.heard > 0); assert.equal(r.common, 0);
+  assert.match(r.lore, /Costume/); assert.doesNotMatch(r.lore, /Após Marco/);
   assert.ok(r.kids > 0); assert.equal(r.kidRoutine, 'crianca'); assert.equal(r.boat, 'barqueiro');
 });
 

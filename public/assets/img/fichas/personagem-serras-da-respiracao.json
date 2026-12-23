@@ -1,0 +1,122 @@
+[
+  {
+    "id": "hotaru-haganezuka",
+    "nome": "Hotaru Haganezuka",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
+    "aparencia": "Homem adulto de porte firme e pele clara, cabelo preto preso atrás sob chapéu de palha largo com pingentes claros e máscara rústica de madeira pálida cobrindo todo o rosto. Veste quimono simples de trabalho azul-escuro com avental de forja chamuscado, segurando duas facas de cozinha enquanto gesticula nervoso. Ao fundo, uma forja quente de madeira cercada por glicínias roxas e vapor termal.",
+    "arquivo": null
+  },
+  {
+    "id": "nezuko-kamado",
+    "nome": "Nezuko Kamado",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
+    "aparencia": "Adolescente baixa de pele muito clara, olhos rosados suaves, cabelos pretos longos ondulados com pontas alaranjadas e pequeno laço claro preso na lateral. Veste quimono rosa estampado sob casaco escuro largo com faixa xadrez na cintura e uma peça cilíndrica de bambu amarrada à boca com fita vermelha. Ao fundo, um caminho sombreado entre pinheiros altos e cestos de madeira.",
+    "arquivo": null
+  },
+  {
+    "id": "sakonji-urokodaki",
+    "nome": "Sakonji Urokodaki",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
+    "aparencia": "Homem idoso de porte sólido e ombros firmes, usando máscara vermelha esculpida de nariz longo com sobrancelhas brancas pintadas e lenço claro amarrado sobre os cabelos grisalhos. Veste quimono azul-claro estampado de nuvens brancas sobre calça escura prática, mantendo as mãos escondidas dentro das mangas largas. Ao fundo, a varanda de uma cabana simples na montanha envolta em névoa prateada.",
+    "arquivo": null
+  },
+  {
+    "id": "tanjiro-kamado",
+    "nome": "Tanjiro Kamado",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
+    "aparencia": "Adolescente atlético de pele clara, olhos avermelhados francos, cabelo castanho-avermelhado curto e cicatriz antiga discreta na testa esquerda. Veste casaco xadrez verde-e-preto sobre traje escuro simples de botões e brincos retangulares compridos pintados de sol, levando a mão à bainha da espada enquanto ergue o rosto ao vento. Ao fundo, uma trilha de pedra molhada entre flores roxas.",
+    "arquivo": null
+  },
+  {
+    "id": "zenitsu-agatsuma",
+    "nome": "Zenitsu Agatsuma",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
+    "aparencia": "Adolescente esguio de pele clara, olhos dourados arregalados, sobrancelhas caídas e cabelo loiro-alaranjado curto em mechas quadradas nas pontas. Veste casaco amarelo degradê estampado com triângulos brancos sobre uniforme escuro de viagem, agarrando uma dobra do próprio casaco com olhar assustado por cima do ombro. Ao fundo, uma estrada empoeirada de pomar de pessegueiros ao entardecer.",
+    "arquivo": null
+  },
+  {
+    "id": "inosuke-hashibira",
+    "nome": "Inosuke Hashibira",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
+    "aparencia": "Adolescente musculoso de pele clara usando uma máscara grande de cabeça de javali cinzenta de olhos azuis brilhantes e dentes curtos. Veste colete curto de pele escura sobre o tronco com faixa de pelo marrom enrolada na cintura, cruzando duas espadas serrilhadas de cabo enfaixado na altura do peito. Ao fundo, um acampamento de madeira na encosta verde de montanha.",
+    "arquivo": null
+  },
+  {
+    "id": "kanao-tsuyuri",
+    "nome": "Kanao Tsuyuri",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
+    "aparencia": "Adolescente esguia de pele muito clara, olhos violeta quietos, cabelo preto preso num rabo-de-cavalo lateral com presilha de borboleta rosada e postura serena. Veste capa curta branca de fecho simples sobre uniforme escuro com saia plissada, girando uma moeda pequena entre o polegar e o indicador. Ao fundo, um jardim ensolarado cheio de canteiros de ervas e borboletas brancas.",
+    "arquivo": null
+  },
+  {
+    "id": "shinobu-kocho",
+    "nome": "Shinobu Kocho",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
+    "aparencia": "Jovem mulher baixa e delicada de pele muito clara, olhos roxos brilhantes e cabelo preto curto preso atrás com pontas violetas sob grande enfeite de borboleta. Veste casaco branco estampado como asas claras com bordas verdes e alaranjadas sobre traje escuro, tocando levemente o cabo fino da espada com sorriso suave. Ao fundo, uma botica clara cheia de frascos de vidro e ervas secas.",
+    "arquivo": null
+  },
+  {
+    "id": "giyu-tomioka",
+    "nome": "Giyu Tomioka",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
+    "aparencia": "Homem jovem alto e magro de pele clara, olhos azul-escuros imóveis e cabelo preto bagunçado preso baixo atrás do pescoço. Veste casaco dividido ao meio entre lado vermelho liso e lado estampado geométrico verde-amarelo sobre traje escuro, mantendo os ombros retos e a mão quieta junto à bainha. Ao fundo, uma ponte úmida sobre rio de montanha sob garoa fria.",
+    "arquivo": null
+  },
+  {
+    "id": "kyojuro-rengoku",
+    "nome": "Kyojuro Rengoku",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
+    "aparencia": "Homem jovem atlético de pele clara, olhos dourados-avermelhados acesos, sobrancelhas escuras grossas e cabelo loiro espetado com pontas vermelhas como labaredas. Veste capa branca estampada de chamas nas barras sobre uniforme escuro, cruzando os braços com o peito aberto e sorriso largo e firme. Ao fundo, uma plataforma de trem a vapor cercada por braseiros ao pôr do sol.",
+    "arquivo": null
+  },
+  {
+    "id": "tengen-uzui",
+    "nome": "Tengen Uzui",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
+    "aparencia": "Homem muito alto e musculoso de pele clara, cabelo branco preso atrás com duas mechas soltas, faixa escura repleta de joias reluzentes na testa e pintura geométrica discreta num dos olhos. Veste uniforme escuro sem mangas com anéis dourados nos braços, apoiando duas lâminas largas ligadas por corrente metálica. Ao fundo, um telhado colorido repleto de lanternas de papel à noite.",
+    "arquivo": null
+  },
+  {
+    "id": "muichiro-tokito",
+    "nome": "Muichiro Tokito",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
+    "aparencia": "Pré-adolescente baixo e esguio de pele clara, olhos verde-menta sonhadores e cabelos longos pretos lisos com pontas azul-claras soltos até a cintura. Veste uniforme escuro largo com mangas compridas demais e cinto simples, olhando distraído para o céu como se esquecesse a conversa. Ao fundo, um deque aberto de madeira imerso em neblina branca suave da manhã.",
+    "arquivo": null
+  },
+  {
+    "id": "akaza",
+    "nome": "Akaza",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
+    "aparencia": "Homem adulto atlético e musculoso de pele pálida azulada, olhos amarelos intensos, cabelo rosado curto espetado e faixas escuras simétricas marcando rosto e braços. Veste colete curto aberto vinho sobre calça larga clara presa com faixa azul, estalando os punhos em postura baixa de luta. Ao fundo, uma clareira de pedra fria cercada por bambus sob luar intenso.",
+    "arquivo": null
+  },
+  {
+    "id": "gyomei-himejima",
+    "nome": "Gyomei Himejima",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
+    "aparencia": "Homem gigantesco e muito musculoso de pele bronzeada, cabelo preto muito curto, olhos inteiramente brancos e cicatriz horizontal cruzando a testa, com lágrimas quietas descendo pelo rosto. Veste casaco verde-oliva comprido sobre traje escuro de monge e esfrega um grande rosário de contas redondas de madeira entre as mãos. Ao fundo, um pátio amplo de templo com grandes sinos sob chuva leve.",
+    "arquivo": null
+  },
+  {
+    "id": "muzan-kibutsuji",
+    "nome": "Muzan Kibutsuji",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/serras-da-respiracao.md",
+    "aparencia": "Homem adulto alto e esguio de pele muito pálida, cabelo preto ondulado curto, olhos avermelhados frios e postura impecável. Veste terno escuro refinado de três peças com gravata clara e chapéu branco elegante de fita escura, ajustando a aba com dedos longos sem manchar as luvas. Ao fundo, uma avenida urbana molhada com lampiões de gás à noite.",
+    "arquivo": null
+  }
+]

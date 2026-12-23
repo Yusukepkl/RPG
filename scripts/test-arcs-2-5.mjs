@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Pacote A5: arcos 2 a 5, catástrofe e Supernovas (docs/lore/arcos-2-a-5-e-a-catastrofe.md).
+// Pacote A5: arcos 2 a 5, catástrofe e Supernovas (docs/lore/codex/mundo/arcos-2-a-5-e-a-catastrofe.md).
 // COD: códex e mistérios criados na partida. ARCS: diretor dos arcos (UVP_ARCS, módulo 11).
 // A5_ONLY=ID[,ID] roda só os testes com esses prefixos.
 import fs from 'node:fs';

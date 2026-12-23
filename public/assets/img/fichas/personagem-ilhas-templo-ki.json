@@ -1,0 +1,90 @@
+[
+  {
+    "id": "mr-satan",
+    "nome": "Mr. Satan",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Homem adulto grande e robusto de pele bronzeada, bigode preto muito cheio, cabelo preto encaracolado volumoso e queixo largo. Veste terno branco simples com capa comprida vermelha presa por cinturão largo dourado liso, erguendo os dois braços num sorriso largo para uma plateia invisível. Ao fundo, a entrada de uma arena aberta cheia de bandeirinhas coloridas sob sol forte.",
+    "arquivo": null
+  },
+  {
+    "id": "bulma",
+    "nome": "Bulma",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Jovem mulher esguia de pele clara, olhos azuis atentos e cabelo azul-turquesa curto com laço vermelho alto na cabeça. Veste camisa clara de trabalho, lenço amarrado no pescoço e cinto utilitário de couro com bolsos para chaves, batendo uma chave de fenda pequena na palma da mão. Ao fundo, uma oficina iluminada de bancadas cheias de peças de latão e engrenagens.",
+    "arquivo": null
+  },
+  {
+    "id": "yamcha",
+    "nome": "Yamcha",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Jovem adulto atlético de pele bronzeada clara, cabelo preto comprido espetado, olhar tranquilo e duas cicatrizes antigas discretas no rosto. Veste quimono alaranjado simples de treino com faixa azul escura na cintura e botas baixas, passando a mão no cabelo com sorriso aberto. Ao fundo, um caminho de areia dourada junto a muralhas claras de barro sob sol quente.",
+    "arquivo": null
+  },
+  {
+    "id": "videl",
+    "nome": "Videl",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Adolescente ágil de pele clara, olhos azuis decididos e cabelo preto curto bem penteado até o queixo. Veste camiseta branca simples sem mangas com calção escuro confortável e luvas pretas sem dedos, ajustando o punho da luva enquanto firma a base dos pés. Ao fundo, o telhado ensolarado de um ginásio costeiro com céu azul limpo e vento leve.",
+    "arquivo": null
+  },
+  {
+    "id": "mestre-kame",
+    "nome": "Mestre Kame (Roshi)",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Homem muito idoso e baixo de pele bronzeada, cabeça completamente careca, barba branca comprida e bigode farto, usando óculos escuros grandes e redondos. Veste camisa floral laranja aberta sobre calção claro e carrega um casco verde liso de tartaruga amarrado nas costas, apoiando-se num cajado torto de madeira. Ao fundo, uma prainha clara com coqueiros e cabana de palha ao sol.",
+    "arquivo": null
+  },
+  {
+    "id": "kuririn",
+    "nome": "Kuririn",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Homem adulto muito baixo e compacto de pele clara, cabeça totalmente raspada com seis pontinhos alinhados na testa e sorriso esperto. Veste quimono alaranjado simples de treino com camiseta azul por baixo, coçando a cabeça enquanto observa os lados com atenção. Ao fundo, uma avenida costeira limpa próxima a um grande gongo dourado sob sol quente de verão.",
+    "arquivo": null
+  },
+  {
+    "id": "tenshinhan",
+    "nome": "Tenshinhan",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Homem alto e muito musculoso de pele clara, cabeça totalmente raspada, ombros imensos e um terceiro olho vertical discreto no meio da testa. Veste quimono verde-escuro de um ombro só com faixa vermelha na cintura e munhequeiras claras, fechando os olhos comuns enquanto mantém o terceiro atento. Ao fundo, um platô de pedra alta acima de nuvens brancas finas.",
+    "arquivo": null
+  },
+  {
+    "id": "piccolo",
+    "nome": "Piccolo",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Guerreiro alto e muito musculoso de pele verde-clara, orelhas pontudas, duas antenas finas na testa e manchas rosadas discretas nos braços. Veste turbante branco arredondado e capa branca comprida e pesada sobre roupa roxa de treino, cruzando os braços largos de olhos fechados. Ao fundo, uma torre de pedra clara aberta sobre o céu azul profundo acima das nuvens.",
+    "arquivo": null
+  },
+  {
+    "id": "gohan",
+    "nome": "Gohan",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Jovem adulto alto e esguio de pele clara, cabelo preto curto despenteado com mecha sobre a testa, óculos redondos de aro fino e expressão gentil. Veste camisa branca de botões com colete bege claro de tecido simples, ajeitando os óculos enquanto segura um caderno fechado sob o braço. Ao fundo, um terraço amplo de biblioteca ensolarada rodeada por árvores verdes.",
+    "arquivo": null
+  },
+  {
+    "id": "vegeta",
+    "nome": "Vegeta",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Homem baixo e muito musculoso de pele clara, testa alta em bico, cabelo preto rígido espetado todo para cima e cenho eternamente fechado. Veste traje azul justo sob peitoral branco liso de placas com luvas e botas brancas, cruzando os braços e virando o rosto de lado com desprezo. Ao fundo, uma cratera avermelhada de arenito sob vento forte e céu azul seco.",
+    "arquivo": null
+  },
+  {
+    "id": "goku",
+    "nome": "Goku",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Homem adulto atlético e largo de pele bronzeada clara, cabelo preto espetado em grandes pontas desiguais e olhos escuros francos. Veste quimono alaranjado gasto de treino sobre camiseta azul-escura com faixa azul na cintura, coçando a nuca num sorriso aberto e faminto. Ao fundo, um campo verde aberto com montanhas redondas ao longe sob sol brilhante de tarde.",
+    "arquivo": null
+  }
+]

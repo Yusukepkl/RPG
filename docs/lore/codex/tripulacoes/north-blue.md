@@ -1,0 +1,701 @@
+# Tripulações vivas: North Blue
+
+## TR-002 — Grimório de Sal #2
+`capitão: Dante Brut. · mar: North Blue · cultura: Corsários (One Piece) · tier: D · poder: 20 · membros: 5 · recompensa: 50000000 · coleção: LIVING_CREWS_600`
+**História:** Grimório de Sal #2 atua no North Blue (Corsários (One Piece)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Dante Brut..
+**memberHistory 1 › detail:** Zara entrou na tripulação e recrutou um navegador fugitivo que conhecia correntes cegas.
+**memberHistory 2 › detail:** Dario resgatou náufragos que depois viraram vigias leais.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":1,"id":"cr-002","code":"TR-002","name":"Grimório de Sal #2","origin":"Original","captain":"Dante Brut.","sea":"North Blue","culture":"Corsários (One Piece)","tier":"D","power":20,"members":5,"bounty":50000000,"clock":2,"maxClock":5,"status":"Ativa no North Blue · Poder 20 (D).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dario","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-008 — Lâminas da Névoa #8
+`capitão: Ayla Zara. · mar: North Blue · cultura: Corsários (One Piece) · tier: D · poder: 26 · membros: 11 · recompensa: 65000000 · coleção: LIVING_CREWS_600`
+**História:** Lâminas da Névoa #8 atua no North Blue (Corsários (One Piece)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Ayla Zara..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e invadiu um depósito portuário para conseguir madeira de reparo.
+**memberHistory 2 › detail:** Dante escapou de uma patrulha da Marinha sob neblina pesada.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":7,"id":"cr-008","code":"TR-008","name":"Lâminas da Névoa #8","origin":"Original","captain":"Ayla Zara.","sea":"North Blue","culture":"Corsários (One Piece)","tier":"D","power":26,"members":11,"bounty":65000000,"clock":3,"maxClock":5,"status":"Ativa no North Blue · Poder 26 (D).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dante","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-014 — Bando de Prata #14
+`capitão: Haru Gide. · mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · tier: D · poder: 32 · membros: 5 · recompensa: 80000000 · coleção: LIVING_CREWS_600`
+**História:** Bando de Prata #14 atua no North Blue (Dojôs da Lâmina Espiritual (Bleach)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Haru Gide..
+**memberHistory 1 › detail:** Zara entrou na tripulação e enfrentou bando rival pelo controle de uma rota de sal.
+**memberHistory 2 › detail:** Nora perdeu o imediato após emboscada de caçadores independentes.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":13,"id":"cr-014","code":"TR-014","name":"Bando de Prata #14","origin":"Original","captain":"Haru Gide.","sea":"North Blue","culture":"Dojôs da Lâmina Espiritual (Bleach)","tier":"D","power":32,"members":5,"bounty":80000000,"clock":4,"maxClock":5,"status":"Ativa no North Blue · Poder 32 (D).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Nora","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-020 — Piratas Sombrios #20
+`capitão: Dario Vane. · mar: North Blue · cultura: Corsários (One Piece) · tier: C · poder: 38 · membros: 11 · recompensa: 95000000 · coleção: LIVING_CREWS_600`
+**História:** Piratas Sombrios #20 atua no North Blue (Corsários (One Piece)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Dario Vane..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
+**memberHistory 2 › detail:** Kenji trocou o capitão após motim silencioso no convés.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":19,"id":"cr-020","code":"TR-020","name":"Piratas Sombrios #20","origin":"Mista / Inspirada","captain":"Dario Vane.","sea":"North Blue","culture":"Corsários (One Piece)","tier":"C","power":38,"members":11,"bounty":95000000,"clock":0,"maxClock":5,"status":"Ativa no North Blue · Poder 38 (C).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Kenji","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-026 — Matilha do Vento #26
+`capitão: Kenji Kael. · mar: North Blue · cultura: Clãs de Selos (Naruto) · tier: C · poder: 44 · membros: 5 · recompensa: 110000000 · coleção: LIVING_CREWS_600`
+**História:** Matilha do Vento #26 atua no North Blue (Clãs de Selos (Naruto)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Kenji Kael..
+**memberHistory 1 › detail:** Zara entrou na tripulação e recrutou um navegador fugitivo que conhecia correntes cegas.
+**memberHistory 2 › detail:** Ayla resgatou náufragos que depois viraram vigias leais.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":25,"id":"cr-026","code":"TR-026","name":"Matilha do Vento #26","origin":"Original","captain":"Kenji Kael.","sea":"North Blue","culture":"Clãs de Selos (Naruto)","tier":"C","power":44,"members":5,"bounty":110000000,"clock":1,"maxClock":5,"status":"Ativa no North Blue · Poder 44 (C).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Ayla","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-032 — Grimório da Cinza #32
+`capitão: Sora Yuri. · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · tier: B · poder: 50 · membros: 11 · recompensa: 125000000 · coleção: LIVING_CREWS_600`
+**História:** Grimório da Cinza #32 atua no North Blue (Fortalezas do Ferro Negro (Berserk)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Sora Yuri..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e invadiu um depósito portuário para conseguir madeira de reparo.
+**memberHistory 2 › detail:** Hector escapou de uma patrulha da Marinha sob neblina pesada.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":31,"id":"cr-032","code":"TR-032","name":"Grimório da Cinza #32","origin":"Original","captain":"Sora Yuri.","sea":"North Blue","culture":"Fortalezas do Ferro Negro (Berserk)","tier":"B","power":50,"members":11,"bounty":125000000,"clock":2,"maxClock":5,"status":"Ativa no North Blue · Poder 50 (B).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Hector","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-038 — Lâminas do Norte #38
+`capitão: Talia Mire. · mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · tier: B · poder: 56 · membros: 5 · recompensa: 140000000 · coleção: LIVING_CREWS_600`
+**História:** Lâminas do Norte #38 atua no North Blue (Dojôs da Lâmina Espiritual (Bleach)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Talia Mire..
+**memberHistory 1 › detail:** Zara entrou na tripulação e enfrentou bando rival pelo controle de uma rota de sal.
+**memberHistory 2 › detail:** Sora perdeu o imediato após emboscada de caçadores independentes.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":37,"id":"cr-038","code":"TR-038","name":"Lâminas do Norte #38","origin":"Original","captain":"Talia Mire.","sea":"North Blue","culture":"Dojôs da Lâmina Espiritual (Bleach)","tier":"B","power":56,"members":5,"bounty":140000000,"clock":3,"maxClock":5,"status":"Ativa no North Blue · Poder 56 (B).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Sora","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-044 — Bando do Sino #44
+`capitão: Nora Renz. · mar: North Blue · cultura: Clãs de Selos (Naruto) · tier: D · poder: 20 · membros: 11 · recompensa: 50000000 · coleção: LIVING_CREWS_600`
+**História:** Bando do Sino #44 atua no North Blue (Clãs de Selos (Naruto)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Nora Renz..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
+**memberHistory 2 › detail:** Haru trocou o capitão após motim silencioso no convés.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":43,"id":"cr-044","code":"TR-044","name":"Bando do Sino #44","origin":"Original","captain":"Nora Renz.","sea":"North Blue","culture":"Clãs de Selos (Naruto)","tier":"D","power":20,"members":11,"bounty":50000000,"clock":4,"maxClock":5,"status":"Ativa no North Blue · Poder 20 (D).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Haru","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-050 — Piratas de Sal #50
+`capitão: Hector Livi. · mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · tier: D · poder: 26 · membros: 5 · recompensa: 65000000 · coleção: LIVING_CREWS_600`
+**História:** Piratas de Sal #50 atua no North Blue (Dojôs da Lâmina Espiritual (Bleach)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Hector Livi..
+**memberHistory 1 › detail:** Zara entrou na tripulação e recrutou um navegador fugitivo que conhecia correntes cegas.
+**memberHistory 2 › detail:** Orlan resgatou náufragos que depois viraram vigias leais.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":49,"id":"cr-050","code":"TR-050","name":"Piratas de Sal #50","origin":"Mista / Inspirada","captain":"Hector Livi.","sea":"North Blue","culture":"Dojôs da Lâmina Espiritual (Bleach)","tier":"D","power":26,"members":5,"bounty":65000000,"clock":0,"maxClock":5,"status":"Ativa no North Blue · Poder 26 (D).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Orlan","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-056 — Matilha da Névoa #56
+`capitão: Orlan Vesp. · mar: North Blue · cultura: Clãs de Selos (Naruto) · tier: D · poder: 32 · membros: 11 · recompensa: 80000000 · coleção: LIVING_CREWS_600`
+**História:** Matilha da Névoa #56 atua no North Blue (Clãs de Selos (Naruto)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Orlan Vesp..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e invadiu um depósito portuário para conseguir madeira de reparo.
+**memberHistory 2 › detail:** Talia escapou de uma patrulha da Marinha sob neblina pesada.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":55,"id":"cr-056","code":"TR-056","name":"Matilha da Névoa #56","origin":"Original","captain":"Orlan Vesp.","sea":"North Blue","culture":"Clãs de Selos (Naruto)","tier":"D","power":32,"members":11,"bounty":80000000,"clock":1,"maxClock":5,"status":"Ativa no North Blue · Poder 32 (D).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Talia","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-062 — Grimório de Prata #62
+`capitão: Dante Brut. · mar: North Blue · cultura: Clãs de Selos (Naruto) · tier: C · poder: 38 · membros: 5 · recompensa: 95000000 · coleção: LIVING_CREWS_600`
+**História:** Grimório de Prata #62 atua no North Blue (Clãs de Selos (Naruto)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Dante Brut..
+**memberHistory 1 › detail:** Zara entrou na tripulação e enfrentou bando rival pelo controle de uma rota de sal.
+**memberHistory 2 › detail:** Dario perdeu o imediato após emboscada de caçadores independentes.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":61,"id":"cr-062","code":"TR-062","name":"Grimório de Prata #62","origin":"Original","captain":"Dante Brut.","sea":"North Blue","culture":"Clãs de Selos (Naruto)","tier":"C","power":38,"members":5,"bounty":95000000,"clock":2,"maxClock":5,"status":"Ativa no North Blue · Poder 38 (C).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dario","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-068 — Lâminas Sombrios #68
+`capitão: Ayla Zara. · mar: North Blue · cultura: Corsários (One Piece) · tier: C · poder: 44 · membros: 11 · recompensa: 110000000 · coleção: LIVING_CREWS_600`
+**História:** Lâminas Sombrios #68 atua no North Blue (Corsários (One Piece)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Ayla Zara..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
+**memberHistory 2 › detail:** Dante trocou o capitão após motim silencioso no convés.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":67,"id":"cr-068","code":"TR-068","name":"Lâminas Sombrios #68","origin":"Original","captain":"Ayla Zara.","sea":"North Blue","culture":"Corsários (One Piece)","tier":"C","power":44,"members":11,"bounty":110000000,"clock":3,"maxClock":5,"status":"Ativa no North Blue · Poder 44 (C).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dante","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-074 — Bando do Vento #74
+`capitão: Haru Gide. · mar: North Blue · cultura: Clãs de Selos (Naruto) · tier: B · poder: 50 · membros: 5 · recompensa: 125000000 · coleção: LIVING_CREWS_600`
+**História:** Bando do Vento #74 atua no North Blue (Clãs de Selos (Naruto)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Haru Gide..
+**memberHistory 1 › detail:** Zara entrou na tripulação e recrutou um navegador fugitivo que conhecia correntes cegas.
+**memberHistory 2 › detail:** Nora resgatou náufragos que depois viraram vigias leais.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":73,"id":"cr-074","code":"TR-074","name":"Bando do Vento #74","origin":"Original","captain":"Haru Gide.","sea":"North Blue","culture":"Clãs de Selos (Naruto)","tier":"B","power":50,"members":5,"bounty":125000000,"clock":4,"maxClock":5,"status":"Ativa no North Blue · Poder 50 (B).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Nora","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-080 — Piratas da Cinza #80
+`capitão: Dario Vane. · mar: North Blue · cultura: Clãs de Selos (Naruto) · tier: B · poder: 56 · membros: 11 · recompensa: 140000000 · coleção: LIVING_CREWS_600`
+**História:** Piratas da Cinza #80 atua no North Blue (Clãs de Selos (Naruto)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Dario Vane..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e invadiu um depósito portuário para conseguir madeira de reparo.
+**memberHistory 2 › detail:** Kenji escapou de uma patrulha da Marinha sob neblina pesada.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":79,"id":"cr-080","code":"TR-080","name":"Piratas da Cinza #80","origin":"Mista / Inspirada","captain":"Dario Vane.","sea":"North Blue","culture":"Clãs de Selos (Naruto)","tier":"B","power":56,"members":11,"bounty":140000000,"clock":0,"maxClock":5,"status":"Ativa no North Blue · Poder 56 (B).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Kenji","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-086 — Matilha do Norte #86
+`capitão: Kenji Kael. · mar: North Blue · cultura: Corsários (One Piece) · tier: D · poder: 20 · membros: 5 · recompensa: 50000000 · coleção: LIVING_CREWS_600`
+**História:** Matilha do Norte #86 atua no North Blue (Corsários (One Piece)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Kenji Kael..
+**memberHistory 1 › detail:** Zara entrou na tripulação e enfrentou bando rival pelo controle de uma rota de sal.
+**memberHistory 2 › detail:** Ayla perdeu o imediato após emboscada de caçadores independentes.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":85,"id":"cr-086","code":"TR-086","name":"Matilha do Norte #86","origin":"Original","captain":"Kenji Kael.","sea":"North Blue","culture":"Corsários (One Piece)","tier":"D","power":20,"members":5,"bounty":50000000,"clock":1,"maxClock":5,"status":"Ativa no North Blue · Poder 20 (D).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Ayla","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-092 — Grimório do Sino #92
+`capitão: Sora Yuri. · mar: North Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · tier: D · poder: 26 · membros: 11 · recompensa: 65000000 · coleção: LIVING_CREWS_600`
+**História:** Grimório do Sino #92 atua no North Blue (Ilhas-Templo de Ki (Dragon Ball)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Sora Yuri..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
+**memberHistory 2 › detail:** Hector trocou o capitão após motim silencioso no convés.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":91,"id":"cr-092","code":"TR-092","name":"Grimório do Sino #92","origin":"Original","captain":"Sora Yuri.","sea":"North Blue","culture":"Ilhas-Templo de Ki (Dragon Ball)","tier":"D","power":26,"members":11,"bounty":65000000,"clock":2,"maxClock":5,"status":"Ativa no North Blue · Poder 26 (D).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Hector","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-098 — Lâminas de Sal #98
+`capitão: Talia Mire. · mar: North Blue · cultura: Corsários (One Piece) · tier: D · poder: 32 · membros: 5 · recompensa: 80000000 · coleção: LIVING_CREWS_600`
+**História:** Lâminas de Sal #98 atua no North Blue (Corsários (One Piece)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Talia Mire..
+**memberHistory 1 › detail:** Zara entrou na tripulação e recrutou um navegador fugitivo que conhecia correntes cegas.
+**memberHistory 2 › detail:** Sora resgatou náufragos que depois viraram vigias leais.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":97,"id":"cr-098","code":"TR-098","name":"Lâminas de Sal #98","origin":"Original","captain":"Talia Mire.","sea":"North Blue","culture":"Corsários (One Piece)","tier":"D","power":32,"members":5,"bounty":80000000,"clock":3,"maxClock":5,"status":"Ativa no North Blue · Poder 32 (D).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Sora","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-104 — Bando da Névoa #104
+`capitão: Nora Renz. · mar: North Blue · cultura: Corsários (One Piece) · tier: C · poder: 38 · membros: 11 · recompensa: 95000000 · coleção: LIVING_CREWS_600`
+**História:** Bando da Névoa #104 atua no North Blue (Corsários (One Piece)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Nora Renz..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e invadiu um depósito portuário para conseguir madeira de reparo.
+**memberHistory 2 › detail:** Haru escapou de uma patrulha da Marinha sob neblina pesada.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":103,"id":"cr-104","code":"TR-104","name":"Bando da Névoa #104","origin":"Original","captain":"Nora Renz.","sea":"North Blue","culture":"Corsários (One Piece)","tier":"C","power":38,"members":11,"bounty":95000000,"clock":4,"maxClock":5,"status":"Ativa no North Blue · Poder 38 (C).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Haru","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-110 — Piratas de Prata #110
+`capitão: Hector Livi. · mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · tier: C · poder: 44 · membros: 5 · recompensa: 110000000 · coleção: LIVING_CREWS_600`
+**História:** Piratas de Prata #110 atua no North Blue (Dojôs da Lâmina Espiritual (Bleach)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Hector Livi..
+**memberHistory 1 › detail:** Zara entrou na tripulação e enfrentou bando rival pelo controle de uma rota de sal.
+**memberHistory 2 › detail:** Orlan perdeu o imediato após emboscada de caçadores independentes.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":109,"id":"cr-110","code":"TR-110","name":"Piratas de Prata #110","origin":"Mista / Inspirada","captain":"Hector Livi.","sea":"North Blue","culture":"Dojôs da Lâmina Espiritual (Bleach)","tier":"C","power":44,"members":5,"bounty":110000000,"clock":0,"maxClock":5,"status":"Ativa no North Blue · Poder 44 (C).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Orlan","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-116 — Matilha Sombrios #116
+`capitão: Orlan Vesp. · mar: North Blue · cultura: Clãs de Selos (Naruto) · tier: B · poder: 50 · membros: 11 · recompensa: 125000000 · coleção: LIVING_CREWS_600`
+**História:** Matilha Sombrios #116 atua no North Blue (Clãs de Selos (Naruto)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Orlan Vesp..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
+**memberHistory 2 › detail:** Talia trocou o capitão após motim silencioso no convés.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":115,"id":"cr-116","code":"TR-116","name":"Matilha Sombrios #116","origin":"Original","captain":"Orlan Vesp.","sea":"North Blue","culture":"Clãs de Selos (Naruto)","tier":"B","power":50,"members":11,"bounty":125000000,"clock":1,"maxClock":5,"status":"Ativa no North Blue · Poder 50 (B).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Talia","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-122 — Grimório do Vento #122
+`capitão: Dante Brut. · mar: North Blue · cultura: Clãs de Selos (Naruto) · tier: B · poder: 56 · membros: 5 · recompensa: 140000000 · coleção: LIVING_CREWS_600`
+**História:** Grimório do Vento #122 atua no North Blue (Clãs de Selos (Naruto)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Dante Brut..
+**memberHistory 1 › detail:** Zara entrou na tripulação e recrutou um navegador fugitivo que conhecia correntes cegas.
+**memberHistory 2 › detail:** Dario resgatou náufragos que depois viraram vigias leais.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":121,"id":"cr-122","code":"TR-122","name":"Grimório do Vento #122","origin":"Original","captain":"Dante Brut.","sea":"North Blue","culture":"Clãs de Selos (Naruto)","tier":"B","power":56,"members":5,"bounty":140000000,"clock":2,"maxClock":5,"status":"Ativa no North Blue · Poder 56 (B).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dario","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-128 — Lâminas da Cinza #128
+`capitão: Ayla Zara. · mar: North Blue · cultura: Clãs de Selos (Naruto) · tier: D · poder: 20 · membros: 11 · recompensa: 50000000 · coleção: LIVING_CREWS_600`
+**História:** Lâminas da Cinza #128 atua no North Blue (Clãs de Selos (Naruto)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Ayla Zara..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e invadiu um depósito portuário para conseguir madeira de reparo.
+**memberHistory 2 › detail:** Dante escapou de uma patrulha da Marinha sob neblina pesada.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":127,"id":"cr-128","code":"TR-128","name":"Lâminas da Cinza #128","origin":"Original","captain":"Ayla Zara.","sea":"North Blue","culture":"Clãs de Selos (Naruto)","tier":"D","power":20,"members":11,"bounty":50000000,"clock":3,"maxClock":5,"status":"Ativa no North Blue · Poder 20 (D).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dante","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-134 — Bando do Norte #134
+`capitão: Haru Gide. · mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · tier: D · poder: 26 · membros: 5 · recompensa: 65000000 · coleção: LIVING_CREWS_600`
+**História:** Bando do Norte #134 atua no North Blue (Dojôs da Lâmina Espiritual (Bleach)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Haru Gide..
+**memberHistory 1 › detail:** Zara entrou na tripulação e enfrentou bando rival pelo controle de uma rota de sal.
+**memberHistory 2 › detail:** Nora perdeu o imediato após emboscada de caçadores independentes.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":133,"id":"cr-134","code":"TR-134","name":"Bando do Norte #134","origin":"Original","captain":"Haru Gide.","sea":"North Blue","culture":"Dojôs da Lâmina Espiritual (Bleach)","tier":"D","power":26,"members":5,"bounty":65000000,"clock":4,"maxClock":5,"status":"Ativa no North Blue · Poder 26 (D).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Nora","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-140 — Piratas do Sino #140
+`capitão: Dario Vane. · mar: North Blue · cultura: Corsários (One Piece) · tier: D · poder: 32 · membros: 11 · recompensa: 80000000 · coleção: LIVING_CREWS_600`
+**História:** Piratas do Sino #140 atua no North Blue (Corsários (One Piece)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Dario Vane..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
+**memberHistory 2 › detail:** Kenji trocou o capitão após motim silencioso no convés.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":139,"id":"cr-140","code":"TR-140","name":"Piratas do Sino #140","origin":"Mista / Inspirada","captain":"Dario Vane.","sea":"North Blue","culture":"Corsários (One Piece)","tier":"D","power":32,"members":11,"bounty":80000000,"clock":0,"maxClock":5,"status":"Ativa no North Blue · Poder 32 (D).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Kenji","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-146 — Matilha de Sal #146
+`capitão: Kenji Kael. · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · tier: C · poder: 38 · membros: 5 · recompensa: 95000000 · coleção: LIVING_CREWS_600`
+**História:** Matilha de Sal #146 atua no North Blue (Fortalezas do Ferro Negro (Berserk)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Kenji Kael..
+**memberHistory 1 › detail:** Zara entrou na tripulação e recrutou um navegador fugitivo que conhecia correntes cegas.
+**memberHistory 2 › detail:** Ayla resgatou náufragos que depois viraram vigias leais.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":145,"id":"cr-146","code":"TR-146","name":"Matilha de Sal #146","origin":"Original","captain":"Kenji Kael.","sea":"North Blue","culture":"Fortalezas do Ferro Negro (Berserk)","tier":"C","power":38,"members":5,"bounty":95000000,"clock":1,"maxClock":5,"status":"Ativa no North Blue · Poder 38 (C).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Ayla","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-152 — Grimório da Névoa #152
+`capitão: Sora Yuri. · mar: North Blue · cultura: Clãs de Selos (Naruto) · tier: C · poder: 44 · membros: 11 · recompensa: 110000000 · coleção: LIVING_CREWS_600`
+**História:** Grimório da Névoa #152 atua no North Blue (Clãs de Selos (Naruto)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Sora Yuri..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e invadiu um depósito portuário para conseguir madeira de reparo.
+**memberHistory 2 › detail:** Hector escapou de uma patrulha da Marinha sob neblina pesada.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":151,"id":"cr-152","code":"TR-152","name":"Grimório da Névoa #152","origin":"Original","captain":"Sora Yuri.","sea":"North Blue","culture":"Clãs de Selos (Naruto)","tier":"C","power":44,"members":11,"bounty":110000000,"clock":2,"maxClock":5,"status":"Ativa no North Blue · Poder 44 (C).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Hector","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-158 — Lâminas de Prata #158
+`capitão: Talia Mire. · mar: North Blue · cultura: Corsários (One Piece) · tier: B · poder: 50 · membros: 5 · recompensa: 125000000 · coleção: LIVING_CREWS_600`
+**História:** Lâminas de Prata #158 atua no North Blue (Corsários (One Piece)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Talia Mire..
+**memberHistory 1 › detail:** Zara entrou na tripulação e enfrentou bando rival pelo controle de uma rota de sal.
+**memberHistory 2 › detail:** Sora perdeu o imediato após emboscada de caçadores independentes.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":157,"id":"cr-158","code":"TR-158","name":"Lâminas de Prata #158","origin":"Original","captain":"Talia Mire.","sea":"North Blue","culture":"Corsários (One Piece)","tier":"B","power":50,"members":5,"bounty":125000000,"clock":3,"maxClock":5,"status":"Ativa no North Blue · Poder 50 (B).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Sora","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-164 — Bando Sombrios #164
+`capitão: Nora Renz. · mar: North Blue · cultura: Corsários (One Piece) · tier: B · poder: 56 · membros: 11 · recompensa: 140000000 · coleção: LIVING_CREWS_600`
+**História:** Bando Sombrios #164 atua no North Blue (Corsários (One Piece)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Nora Renz..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
+**memberHistory 2 › detail:** Haru trocou o capitão após motim silencioso no convés.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":163,"id":"cr-164","code":"TR-164","name":"Bando Sombrios #164","origin":"Original","captain":"Nora Renz.","sea":"North Blue","culture":"Corsários (One Piece)","tier":"B","power":56,"members":11,"bounty":140000000,"clock":4,"maxClock":5,"status":"Ativa no North Blue · Poder 56 (B).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Haru","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-170 — Piratas do Vento #170
+`capitão: Hector Livi. · mar: North Blue · cultura: Corsários (One Piece) · tier: D · poder: 20 · membros: 5 · recompensa: 50000000 · coleção: LIVING_CREWS_600`
+**História:** Piratas do Vento #170 atua no North Blue (Corsários (One Piece)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Hector Livi..
+**memberHistory 1 › detail:** Zara entrou na tripulação e recrutou um navegador fugitivo que conhecia correntes cegas.
+**memberHistory 2 › detail:** Orlan resgatou náufragos que depois viraram vigias leais.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":169,"id":"cr-170","code":"TR-170","name":"Piratas do Vento #170","origin":"Mista / Inspirada","captain":"Hector Livi.","sea":"North Blue","culture":"Corsários (One Piece)","tier":"D","power":20,"members":5,"bounty":50000000,"clock":0,"maxClock":5,"status":"Ativa no North Blue · Poder 20 (D).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Orlan","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-176 — Matilha da Cinza #176
+`capitão: Orlan Vesp. · mar: North Blue · cultura: Corsários (One Piece) · tier: D · poder: 26 · membros: 11 · recompensa: 65000000 · coleção: LIVING_CREWS_600`
+**História:** Matilha da Cinza #176 atua no North Blue (Corsários (One Piece)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Orlan Vesp..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e invadiu um depósito portuário para conseguir madeira de reparo.
+**memberHistory 2 › detail:** Talia escapou de uma patrulha da Marinha sob neblina pesada.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":175,"id":"cr-176","code":"TR-176","name":"Matilha da Cinza #176","origin":"Original","captain":"Orlan Vesp.","sea":"North Blue","culture":"Corsários (One Piece)","tier":"D","power":26,"members":11,"bounty":65000000,"clock":1,"maxClock":5,"status":"Ativa no North Blue · Poder 26 (D).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Talia","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-182 — Grimório do Norte #182
+`capitão: Dante Brut. · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · tier: D · poder: 32 · membros: 5 · recompensa: 80000000 · coleção: LIVING_CREWS_600`
+**História:** Grimório do Norte #182 atua no North Blue (Fortalezas do Ferro Negro (Berserk)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Dante Brut..
+**memberHistory 1 › detail:** Zara entrou na tripulação e enfrentou bando rival pelo controle de uma rota de sal.
+**memberHistory 2 › detail:** Dario perdeu o imediato após emboscada de caçadores independentes.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":181,"id":"cr-182","code":"TR-182","name":"Grimório do Norte #182","origin":"Original","captain":"Dante Brut.","sea":"North Blue","culture":"Fortalezas do Ferro Negro (Berserk)","tier":"D","power":32,"members":5,"bounty":80000000,"clock":2,"maxClock":5,"status":"Ativa no North Blue · Poder 32 (D).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dario","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-188 — Lâminas do Sino #188
+`capitão: Ayla Zara. · mar: North Blue · cultura: Clãs de Selos (Naruto) · tier: C · poder: 38 · membros: 11 · recompensa: 95000000 · coleção: LIVING_CREWS_600`
+**História:** Lâminas do Sino #188 atua no North Blue (Clãs de Selos (Naruto)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Ayla Zara..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
+**memberHistory 2 › detail:** Dante trocou o capitão após motim silencioso no convés.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":187,"id":"cr-188","code":"TR-188","name":"Lâminas do Sino #188","origin":"Original","captain":"Ayla Zara.","sea":"North Blue","culture":"Clãs de Selos (Naruto)","tier":"C","power":38,"members":11,"bounty":95000000,"clock":3,"maxClock":5,"status":"Ativa no North Blue · Poder 38 (C).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dante","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-194 — Bando de Sal #194
+`capitão: Haru Gide. · mar: North Blue · cultura: Corsários (One Piece) · tier: C · poder: 44 · membros: 5 · recompensa: 110000000 · coleção: LIVING_CREWS_600`
+**História:** Bando de Sal #194 atua no North Blue (Corsários (One Piece)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Haru Gide..
+**memberHistory 1 › detail:** Zara entrou na tripulação e recrutou um navegador fugitivo que conhecia correntes cegas.
+**memberHistory 2 › detail:** Nora resgatou náufragos que depois viraram vigias leais.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":193,"id":"cr-194","code":"TR-194","name":"Bando de Sal #194","origin":"Original","captain":"Haru Gide.","sea":"North Blue","culture":"Corsários (One Piece)","tier":"C","power":44,"members":5,"bounty":110000000,"clock":4,"maxClock":5,"status":"Ativa no North Blue · Poder 44 (C).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Nora","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-200 — Piratas da Névoa #200
+`capitão: Dario Vane. · mar: North Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · tier: B · poder: 50 · membros: 11 · recompensa: 125000000 · coleção: LIVING_CREWS_600`
+**História:** Piratas da Névoa #200 atua no North Blue (Oficinas da Troca (Fullmetal Alchemist)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Dario Vane..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e invadiu um depósito portuário para conseguir madeira de reparo.
+**memberHistory 2 › detail:** Kenji escapou de uma patrulha da Marinha sob neblina pesada.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":199,"id":"cr-200","code":"TR-200","name":"Piratas da Névoa #200","origin":"Mista / Inspirada","captain":"Dario Vane.","sea":"North Blue","culture":"Oficinas da Troca (Fullmetal Alchemist)","tier":"B","power":50,"members":11,"bounty":125000000,"clock":0,"maxClock":5,"status":"Ativa no North Blue · Poder 50 (B).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Kenji","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-206 — Matilha de Prata #206
+`capitão: Kenji Kael. · mar: North Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · tier: B · poder: 56 · membros: 5 · recompensa: 140000000 · coleção: LIVING_CREWS_600`
+**História:** Matilha de Prata #206 atua no North Blue (Ilhas-Templo de Ki (Dragon Ball)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Kenji Kael..
+**memberHistory 1 › detail:** Zara entrou na tripulação e enfrentou bando rival pelo controle de uma rota de sal.
+**memberHistory 2 › detail:** Ayla perdeu o imediato após emboscada de caçadores independentes.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":205,"id":"cr-206","code":"TR-206","name":"Matilha de Prata #206","origin":"Original","captain":"Kenji Kael.","sea":"North Blue","culture":"Ilhas-Templo de Ki (Dragon Ball)","tier":"B","power":56,"members":5,"bounty":140000000,"clock":1,"maxClock":5,"status":"Ativa no North Blue · Poder 56 (B).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Ayla","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-212 — Grimório Sombrios #212
+`capitão: Sora Yuri. · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · tier: D · poder: 20 · membros: 11 · recompensa: 50000000 · coleção: LIVING_CREWS_600`
+**História:** Grimório Sombrios #212 atua no North Blue (Fortalezas do Ferro Negro (Berserk)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Sora Yuri..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
+**memberHistory 2 › detail:** Hector trocou o capitão após motim silencioso no convés.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":211,"id":"cr-212","code":"TR-212","name":"Grimório Sombrios #212","origin":"Original","captain":"Sora Yuri.","sea":"North Blue","culture":"Fortalezas do Ferro Negro (Berserk)","tier":"D","power":20,"members":11,"bounty":50000000,"clock":2,"maxClock":5,"status":"Ativa no North Blue · Poder 20 (D).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Hector","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-218 — Lâminas do Vento #218
+`capitão: Talia Mire. · mar: North Blue · cultura: Corsários (One Piece) · tier: D · poder: 26 · membros: 5 · recompensa: 65000000 · coleção: LIVING_CREWS_600`
+**História:** Lâminas do Vento #218 atua no North Blue (Corsários (One Piece)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Talia Mire..
+**memberHistory 1 › detail:** Zara entrou na tripulação e recrutou um navegador fugitivo que conhecia correntes cegas.
+**memberHistory 2 › detail:** Sora resgatou náufragos que depois viraram vigias leais.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":217,"id":"cr-218","code":"TR-218","name":"Lâminas do Vento #218","origin":"Original","captain":"Talia Mire.","sea":"North Blue","culture":"Corsários (One Piece)","tier":"D","power":26,"members":5,"bounty":65000000,"clock":3,"maxClock":5,"status":"Ativa no North Blue · Poder 26 (D).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Sora","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-224 — Bando da Cinza #224
+`capitão: Nora Renz. · mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · tier: D · poder: 32 · membros: 11 · recompensa: 80000000 · coleção: LIVING_CREWS_600`
+**História:** Bando da Cinza #224 atua no North Blue (Dojôs da Lâmina Espiritual (Bleach)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Nora Renz..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e invadiu um depósito portuário para conseguir madeira de reparo.
+**memberHistory 2 › detail:** Haru escapou de uma patrulha da Marinha sob neblina pesada.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":223,"id":"cr-224","code":"TR-224","name":"Bando da Cinza #224","origin":"Original","captain":"Nora Renz.","sea":"North Blue","culture":"Dojôs da Lâmina Espiritual (Bleach)","tier":"D","power":32,"members":11,"bounty":80000000,"clock":4,"maxClock":5,"status":"Ativa no North Blue · Poder 32 (D).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Haru","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-230 — Piratas do Norte #230
+`capitão: Hector Livi. · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · tier: C · poder: 38 · membros: 5 · recompensa: 95000000 · coleção: LIVING_CREWS_600`
+**História:** Piratas do Norte #230 atua no North Blue (Fortalezas do Ferro Negro (Berserk)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Hector Livi..
+**memberHistory 1 › detail:** Zara entrou na tripulação e enfrentou bando rival pelo controle de uma rota de sal.
+**memberHistory 2 › detail:** Orlan perdeu o imediato após emboscada de caçadores independentes.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":229,"id":"cr-230","code":"TR-230","name":"Piratas do Norte #230","origin":"Mista / Inspirada","captain":"Hector Livi.","sea":"North Blue","culture":"Fortalezas do Ferro Negro (Berserk)","tier":"C","power":38,"members":5,"bounty":95000000,"clock":0,"maxClock":5,"status":"Ativa no North Blue · Poder 38 (C).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Orlan","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-236 — Matilha do Sino #236
+`capitão: Orlan Vesp. · mar: North Blue · cultura: Corsários (One Piece) · tier: C · poder: 44 · membros: 11 · recompensa: 110000000 · coleção: LIVING_CREWS_600`
+**História:** Matilha do Sino #236 atua no North Blue (Corsários (One Piece)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Orlan Vesp..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
+**memberHistory 2 › detail:** Talia trocou o capitão após motim silencioso no convés.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":235,"id":"cr-236","code":"TR-236","name":"Matilha do Sino #236","origin":"Original","captain":"Orlan Vesp.","sea":"North Blue","culture":"Corsários (One Piece)","tier":"C","power":44,"members":11,"bounty":110000000,"clock":1,"maxClock":5,"status":"Ativa no North Blue · Poder 44 (C).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Talia","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-242 — Grimório de Sal #242
+`capitão: Dante Brut. · mar: North Blue · cultura: Corsários (One Piece) · tier: B · poder: 50 · membros: 5 · recompensa: 125000000 · coleção: LIVING_CREWS_600`
+**História:** Grimório de Sal #242 atua no North Blue (Corsários (One Piece)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Dante Brut..
+**memberHistory 1 › detail:** Zara entrou na tripulação e recrutou um navegador fugitivo que conhecia correntes cegas.
+**memberHistory 2 › detail:** Dario resgatou náufragos que depois viraram vigias leais.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":241,"id":"cr-242","code":"TR-242","name":"Grimório de Sal #242","origin":"Original","captain":"Dante Brut.","sea":"North Blue","culture":"Corsários (One Piece)","tier":"B","power":50,"members":5,"bounty":125000000,"clock":2,"maxClock":5,"status":"Ativa no North Blue · Poder 50 (B).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dario","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-248 — Lâminas da Névoa #248
+`capitão: Ayla Zara. · mar: North Blue · cultura: Clãs de Selos (Naruto) · tier: B · poder: 56 · membros: 11 · recompensa: 140000000 · coleção: LIVING_CREWS_600`
+**História:** Lâminas da Névoa #248 atua no North Blue (Clãs de Selos (Naruto)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Ayla Zara..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e invadiu um depósito portuário para conseguir madeira de reparo.
+**memberHistory 2 › detail:** Dante escapou de uma patrulha da Marinha sob neblina pesada.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":247,"id":"cr-248","code":"TR-248","name":"Lâminas da Névoa #248","origin":"Original","captain":"Ayla Zara.","sea":"North Blue","culture":"Clãs de Selos (Naruto)","tier":"B","power":56,"members":11,"bounty":140000000,"clock":3,"maxClock":5,"status":"Ativa no North Blue · Poder 56 (B).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dante","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-254 — Bando de Prata #254
+`capitão: Haru Gide. · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · tier: D · poder: 20 · membros: 5 · recompensa: 50000000 · coleção: LIVING_CREWS_600`
+**História:** Bando de Prata #254 atua no North Blue (Fortalezas do Ferro Negro (Berserk)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Haru Gide..
+**memberHistory 1 › detail:** Zara entrou na tripulação e enfrentou bando rival pelo controle de uma rota de sal.
+**memberHistory 2 › detail:** Nora perdeu o imediato após emboscada de caçadores independentes.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":253,"id":"cr-254","code":"TR-254","name":"Bando de Prata #254","origin":"Original","captain":"Haru Gide.","sea":"North Blue","culture":"Fortalezas do Ferro Negro (Berserk)","tier":"D","power":20,"members":5,"bounty":50000000,"clock":4,"maxClock":5,"status":"Ativa no North Blue · Poder 20 (D).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Nora","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-260 — Piratas Sombrios #260
+`capitão: Dario Vane. · mar: North Blue · cultura: Corsários (One Piece) · tier: D · poder: 26 · membros: 11 · recompensa: 65000000 · coleção: LIVING_CREWS_600`
+**História:** Piratas Sombrios #260 atua no North Blue (Corsários (One Piece)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Dario Vane..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
+**memberHistory 2 › detail:** Kenji trocou o capitão após motim silencioso no convés.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":259,"id":"cr-260","code":"TR-260","name":"Piratas Sombrios #260","origin":"Mista / Inspirada","captain":"Dario Vane.","sea":"North Blue","culture":"Corsários (One Piece)","tier":"D","power":26,"members":11,"bounty":65000000,"clock":0,"maxClock":5,"status":"Ativa no North Blue · Poder 26 (D).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Kenji","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-266 — Matilha do Vento #266
+`capitão: Kenji Kael. · mar: North Blue · cultura: Corsários (One Piece) · tier: D · poder: 32 · membros: 5 · recompensa: 80000000 · coleção: LIVING_CREWS_600`
+**História:** Matilha do Vento #266 atua no North Blue (Corsários (One Piece)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Kenji Kael..
+**memberHistory 1 › detail:** Zara entrou na tripulação e recrutou um navegador fugitivo que conhecia correntes cegas.
+**memberHistory 2 › detail:** Ayla resgatou náufragos que depois viraram vigias leais.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":265,"id":"cr-266","code":"TR-266","name":"Matilha do Vento #266","origin":"Original","captain":"Kenji Kael.","sea":"North Blue","culture":"Corsários (One Piece)","tier":"D","power":32,"members":5,"bounty":80000000,"clock":1,"maxClock":5,"status":"Ativa no North Blue · Poder 32 (D).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Ayla","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-272 — Grimório da Cinza #272
+`capitão: Sora Yuri. · mar: North Blue · cultura: Clãs de Selos (Naruto) · tier: C · poder: 38 · membros: 11 · recompensa: 95000000 · coleção: LIVING_CREWS_600`
+**História:** Grimório da Cinza #272 atua no North Blue (Clãs de Selos (Naruto)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Sora Yuri..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e invadiu um depósito portuário para conseguir madeira de reparo.
+**memberHistory 2 › detail:** Hector escapou de uma patrulha da Marinha sob neblina pesada.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":271,"id":"cr-272","code":"TR-272","name":"Grimório da Cinza #272","origin":"Original","captain":"Sora Yuri.","sea":"North Blue","culture":"Clãs de Selos (Naruto)","tier":"C","power":38,"members":11,"bounty":95000000,"clock":2,"maxClock":5,"status":"Ativa no North Blue · Poder 38 (C).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Hector","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-278 — Lâminas do Norte #278
+`capitão: Talia Mire. · mar: North Blue · cultura: Corsários (One Piece) · tier: C · poder: 44 · membros: 5 · recompensa: 110000000 · coleção: LIVING_CREWS_600`
+**História:** Lâminas do Norte #278 atua no North Blue (Corsários (One Piece)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Talia Mire..
+**memberHistory 1 › detail:** Zara entrou na tripulação e enfrentou bando rival pelo controle de uma rota de sal.
+**memberHistory 2 › detail:** Sora perdeu o imediato após emboscada de caçadores independentes.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":277,"id":"cr-278","code":"TR-278","name":"Lâminas do Norte #278","origin":"Original","captain":"Talia Mire.","sea":"North Blue","culture":"Corsários (One Piece)","tier":"C","power":44,"members":5,"bounty":110000000,"clock":3,"maxClock":5,"status":"Ativa no North Blue · Poder 44 (C).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Sora","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-284 — Bando do Sino #284
+`capitão: Nora Renz. · mar: North Blue · cultura: Clãs de Selos (Naruto) · tier: B · poder: 50 · membros: 11 · recompensa: 125000000 · coleção: LIVING_CREWS_600`
+**História:** Bando do Sino #284 atua no North Blue (Clãs de Selos (Naruto)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Nora Renz..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
+**memberHistory 2 › detail:** Haru trocou o capitão após motim silencioso no convés.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":283,"id":"cr-284","code":"TR-284","name":"Bando do Sino #284","origin":"Original","captain":"Nora Renz.","sea":"North Blue","culture":"Clãs de Selos (Naruto)","tier":"B","power":50,"members":11,"bounty":125000000,"clock":4,"maxClock":5,"status":"Ativa no North Blue · Poder 50 (B).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Haru","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-290 — Piratas de Sal #290
+`capitão: Hector Livi. · mar: North Blue · cultura: Conventos de Barreiras (Jujutsu) · tier: B · poder: 56 · membros: 5 · recompensa: 140000000 · coleção: LIVING_CREWS_600`
+**História:** Piratas de Sal #290 atua no North Blue (Conventos de Barreiras (Jujutsu)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Hector Livi..
+**memberHistory 1 › detail:** Zara entrou na tripulação e recrutou um navegador fugitivo que conhecia correntes cegas.
+**memberHistory 2 › detail:** Orlan resgatou náufragos que depois viraram vigias leais.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":289,"id":"cr-290","code":"TR-290","name":"Piratas de Sal #290","origin":"Mista / Inspirada","captain":"Hector Livi.","sea":"North Blue","culture":"Conventos de Barreiras (Jujutsu)","tier":"B","power":56,"members":5,"bounty":140000000,"clock":0,"maxClock":5,"status":"Ativa no North Blue · Poder 56 (B).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Orlan","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-296 — Matilha da Névoa #296
+`capitão: Orlan Vesp. · mar: North Blue · cultura: Corsários (One Piece) · tier: D · poder: 20 · membros: 11 · recompensa: 50000000 · coleção: LIVING_CREWS_600`
+**História:** Matilha da Névoa #296 atua no North Blue (Corsários (One Piece)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Orlan Vesp..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e invadiu um depósito portuário para conseguir madeira de reparo.
+**memberHistory 2 › detail:** Talia escapou de uma patrulha da Marinha sob neblina pesada.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":295,"id":"cr-296","code":"TR-296","name":"Matilha da Névoa #296","origin":"Original","captain":"Orlan Vesp.","sea":"North Blue","culture":"Corsários (One Piece)","tier":"D","power":20,"members":11,"bounty":50000000,"clock":1,"maxClock":5,"status":"Ativa no North Blue · Poder 20 (D).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Talia","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-302 — Grimório de Prata #302
+`capitão: Dante Brut. · mar: North Blue · cultura: Corsários (One Piece) · tier: D · poder: 26 · membros: 5 · recompensa: 65000000 · coleção: LIVING_CREWS_600`
+**História:** Grimório de Prata #302 atua no North Blue (Corsários (One Piece)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Dante Brut..
+**memberHistory 1 › detail:** Zara entrou na tripulação e enfrentou bando rival pelo controle de uma rota de sal.
+**memberHistory 2 › detail:** Dario perdeu o imediato após emboscada de caçadores independentes.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":301,"id":"cr-302","code":"TR-302","name":"Grimório de Prata #302","origin":"Original","captain":"Dante Brut.","sea":"North Blue","culture":"Corsários (One Piece)","tier":"D","power":26,"members":5,"bounty":65000000,"clock":2,"maxClock":5,"status":"Ativa no North Blue · Poder 26 (D).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dario","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-308 — Lâminas Sombrios #308
+`capitão: Ayla Zara. · mar: North Blue · cultura: Conventos de Barreiras (Jujutsu) · tier: D · poder: 32 · membros: 11 · recompensa: 80000000 · coleção: LIVING_CREWS_600`
+**História:** Lâminas Sombrios #308 atua no North Blue (Conventos de Barreiras (Jujutsu)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Ayla Zara..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
+**memberHistory 2 › detail:** Dante trocou o capitão após motim silencioso no convés.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":307,"id":"cr-308","code":"TR-308","name":"Lâminas Sombrios #308","origin":"Original","captain":"Ayla Zara.","sea":"North Blue","culture":"Conventos de Barreiras (Jujutsu)","tier":"D","power":32,"members":11,"bounty":80000000,"clock":3,"maxClock":5,"status":"Ativa no North Blue · Poder 32 (D).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dante","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-314 — Bando do Vento #314
+`capitão: Haru Gide. · mar: North Blue · cultura: Corsários (One Piece) · tier: C · poder: 38 · membros: 5 · recompensa: 95000000 · coleção: LIVING_CREWS_600`
+**História:** Bando do Vento #314 atua no North Blue (Corsários (One Piece)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Haru Gide..
+**memberHistory 1 › detail:** Zara entrou na tripulação e recrutou um navegador fugitivo que conhecia correntes cegas.
+**memberHistory 2 › detail:** Nora resgatou náufragos que depois viraram vigias leais.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":313,"id":"cr-314","code":"TR-314","name":"Bando do Vento #314","origin":"Original","captain":"Haru Gide.","sea":"North Blue","culture":"Corsários (One Piece)","tier":"C","power":38,"members":5,"bounty":95000000,"clock":4,"maxClock":5,"status":"Ativa no North Blue · Poder 38 (C).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Nora","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-320 — Piratas da Cinza #320
+`capitão: Dario Vane. · mar: North Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · tier: C · poder: 44 · membros: 11 · recompensa: 110000000 · coleção: LIVING_CREWS_600`
+**História:** Piratas da Cinza #320 atua no North Blue (Oficinas da Troca (Fullmetal Alchemist)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Dario Vane..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e invadiu um depósito portuário para conseguir madeira de reparo.
+**memberHistory 2 › detail:** Kenji escapou de uma patrulha da Marinha sob neblina pesada.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":319,"id":"cr-320","code":"TR-320","name":"Piratas da Cinza #320","origin":"Mista / Inspirada","captain":"Dario Vane.","sea":"North Blue","culture":"Oficinas da Troca (Fullmetal Alchemist)","tier":"C","power":44,"members":11,"bounty":110000000,"clock":0,"maxClock":5,"status":"Ativa no North Blue · Poder 44 (C).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Kenji","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-326 — Matilha do Norte #326
+`capitão: Kenji Kael. · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · tier: B · poder: 50 · membros: 5 · recompensa: 125000000 · coleção: LIVING_CREWS_600`
+**História:** Matilha do Norte #326 atua no North Blue (Fortalezas do Ferro Negro (Berserk)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Kenji Kael..
+**memberHistory 1 › detail:** Zara entrou na tripulação e enfrentou bando rival pelo controle de uma rota de sal.
+**memberHistory 2 › detail:** Ayla perdeu o imediato após emboscada de caçadores independentes.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":325,"id":"cr-326","code":"TR-326","name":"Matilha do Norte #326","origin":"Original","captain":"Kenji Kael.","sea":"North Blue","culture":"Fortalezas do Ferro Negro (Berserk)","tier":"B","power":50,"members":5,"bounty":125000000,"clock":1,"maxClock":5,"status":"Ativa no North Blue · Poder 50 (B).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Ayla","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-332 — Grimório do Sino #332
+`capitão: Sora Yuri. · mar: North Blue · cultura: Clãs de Selos (Naruto) · tier: B · poder: 56 · membros: 11 · recompensa: 140000000 · coleção: LIVING_CREWS_600`
+**História:** Grimório do Sino #332 atua no North Blue (Clãs de Selos (Naruto)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Sora Yuri..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
+**memberHistory 2 › detail:** Hector trocou o capitão após motim silencioso no convés.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":331,"id":"cr-332","code":"TR-332","name":"Grimório do Sino #332","origin":"Original","captain":"Sora Yuri.","sea":"North Blue","culture":"Clãs de Selos (Naruto)","tier":"B","power":56,"members":11,"bounty":140000000,"clock":2,"maxClock":5,"status":"Ativa no North Blue · Poder 56 (B).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Hector","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-338 — Lâminas de Sal #338
+`capitão: Talia Mire. · mar: North Blue · cultura: Corsários (One Piece) · tier: D · poder: 20 · membros: 5 · recompensa: 50000000 · coleção: LIVING_CREWS_600`
+**História:** Lâminas de Sal #338 atua no North Blue (Corsários (One Piece)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Talia Mire..
+**memberHistory 1 › detail:** Zara entrou na tripulação e recrutou um navegador fugitivo que conhecia correntes cegas.
+**memberHistory 2 › detail:** Sora resgatou náufragos que depois viraram vigias leais.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":337,"id":"cr-338","code":"TR-338","name":"Lâminas de Sal #338","origin":"Original","captain":"Talia Mire.","sea":"North Blue","culture":"Corsários (One Piece)","tier":"D","power":20,"members":5,"bounty":50000000,"clock":3,"maxClock":5,"status":"Ativa no North Blue · Poder 20 (D).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Sora","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-344 — Bando da Névoa #344
+`capitão: Nora Renz. · mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · tier: D · poder: 26 · membros: 11 · recompensa: 65000000 · coleção: LIVING_CREWS_600`
+**História:** Bando da Névoa #344 atua no North Blue (Dojôs da Lâmina Espiritual (Bleach)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Nora Renz..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e invadiu um depósito portuário para conseguir madeira de reparo.
+**memberHistory 2 › detail:** Haru escapou de uma patrulha da Marinha sob neblina pesada.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":343,"id":"cr-344","code":"TR-344","name":"Bando da Névoa #344","origin":"Original","captain":"Nora Renz.","sea":"North Blue","culture":"Dojôs da Lâmina Espiritual (Bleach)","tier":"D","power":26,"members":11,"bounty":65000000,"clock":4,"maxClock":5,"status":"Ativa no North Blue · Poder 26 (D).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Haru","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-350 — Piratas de Prata #350
+`capitão: Hector Livi. · mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · tier: D · poder: 32 · membros: 5 · recompensa: 80000000 · coleção: LIVING_CREWS_600`
+**História:** Piratas de Prata #350 atua no North Blue (Dojôs da Lâmina Espiritual (Bleach)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Hector Livi..
+**memberHistory 1 › detail:** Zara entrou na tripulação e enfrentou bando rival pelo controle de uma rota de sal.
+**memberHistory 2 › detail:** Orlan perdeu o imediato após emboscada de caçadores independentes.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":349,"id":"cr-350","code":"TR-350","name":"Piratas de Prata #350","origin":"Mista / Inspirada","captain":"Hector Livi.","sea":"North Blue","culture":"Dojôs da Lâmina Espiritual (Bleach)","tier":"D","power":32,"members":5,"bounty":80000000,"clock":0,"maxClock":5,"status":"Ativa no North Blue · Poder 32 (D).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Orlan","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-356 — Matilha Sombrios #356
+`capitão: Orlan Vesp. · mar: North Blue · cultura: Corsários (One Piece) · tier: C · poder: 38 · membros: 11 · recompensa: 95000000 · coleção: LIVING_CREWS_600`
+**História:** Matilha Sombrios #356 atua no North Blue (Corsários (One Piece)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Orlan Vesp..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
+**memberHistory 2 › detail:** Talia trocou o capitão após motim silencioso no convés.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":355,"id":"cr-356","code":"TR-356","name":"Matilha Sombrios #356","origin":"Original","captain":"Orlan Vesp.","sea":"North Blue","culture":"Corsários (One Piece)","tier":"C","power":38,"members":11,"bounty":95000000,"clock":1,"maxClock":5,"status":"Ativa no North Blue · Poder 38 (C).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Talia","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-362 — Grimório do Vento #362
+`capitão: Dante Brut. · mar: North Blue · cultura: Clãs de Selos (Naruto) · tier: C · poder: 44 · membros: 5 · recompensa: 110000000 · coleção: LIVING_CREWS_600`
+**História:** Grimório do Vento #362 atua no North Blue (Clãs de Selos (Naruto)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Dante Brut..
+**memberHistory 1 › detail:** Zara entrou na tripulação e recrutou um navegador fugitivo que conhecia correntes cegas.
+**memberHistory 2 › detail:** Dario resgatou náufragos que depois viraram vigias leais.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":361,"id":"cr-362","code":"TR-362","name":"Grimório do Vento #362","origin":"Original","captain":"Dante Brut.","sea":"North Blue","culture":"Clãs de Selos (Naruto)","tier":"C","power":44,"members":5,"bounty":110000000,"clock":2,"maxClock":5,"status":"Ativa no North Blue · Poder 44 (C).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dario","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-368 — Lâminas da Cinza #368
+`capitão: Ayla Zara. · mar: North Blue · cultura: Corsários (One Piece) · tier: B · poder: 50 · membros: 11 · recompensa: 125000000 · coleção: LIVING_CREWS_600`
+**História:** Lâminas da Cinza #368 atua no North Blue (Corsários (One Piece)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Ayla Zara..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e invadiu um depósito portuário para conseguir madeira de reparo.
+**memberHistory 2 › detail:** Dante escapou de uma patrulha da Marinha sob neblina pesada.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":367,"id":"cr-368","code":"TR-368","name":"Lâminas da Cinza #368","origin":"Original","captain":"Ayla Zara.","sea":"North Blue","culture":"Corsários (One Piece)","tier":"B","power":50,"members":11,"bounty":125000000,"clock":3,"maxClock":5,"status":"Ativa no North Blue · Poder 50 (B).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dante","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-374 — Bando do Norte #374
+`capitão: Haru Gide. · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · tier: B · poder: 56 · membros: 5 · recompensa: 140000000 · coleção: LIVING_CREWS_600`
+**História:** Bando do Norte #374 atua no North Blue (Fortalezas do Ferro Negro (Berserk)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Haru Gide..
+**memberHistory 1 › detail:** Zara entrou na tripulação e enfrentou bando rival pelo controle de uma rota de sal.
+**memberHistory 2 › detail:** Nora perdeu o imediato após emboscada de caçadores independentes.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":373,"id":"cr-374","code":"TR-374","name":"Bando do Norte #374","origin":"Original","captain":"Haru Gide.","sea":"North Blue","culture":"Fortalezas do Ferro Negro (Berserk)","tier":"B","power":56,"members":5,"bounty":140000000,"clock":4,"maxClock":5,"status":"Ativa no North Blue · Poder 56 (B).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Nora","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-380 — Piratas do Sino #380
+`capitão: Dario Vane. · mar: North Blue · cultura: Clãs de Selos (Naruto) · tier: D · poder: 20 · membros: 11 · recompensa: 50000000 · coleção: LIVING_CREWS_600`
+**História:** Piratas do Sino #380 atua no North Blue (Clãs de Selos (Naruto)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Dario Vane..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
+**memberHistory 2 › detail:** Kenji trocou o capitão após motim silencioso no convés.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":379,"id":"cr-380","code":"TR-380","name":"Piratas do Sino #380","origin":"Mista / Inspirada","captain":"Dario Vane.","sea":"North Blue","culture":"Clãs de Selos (Naruto)","tier":"D","power":20,"members":11,"bounty":50000000,"clock":0,"maxClock":5,"status":"Ativa no North Blue · Poder 20 (D).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Kenji","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-386 — Matilha de Sal #386
+`capitão: Kenji Kael. · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · tier: D · poder: 26 · membros: 5 · recompensa: 65000000 · coleção: LIVING_CREWS_600`
+**História:** Matilha de Sal #386 atua no North Blue (Fortalezas do Ferro Negro (Berserk)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Kenji Kael..
+**memberHistory 1 › detail:** Zara entrou na tripulação e recrutou um navegador fugitivo que conhecia correntes cegas.
+**memberHistory 2 › detail:** Ayla resgatou náufragos que depois viraram vigias leais.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":385,"id":"cr-386","code":"TR-386","name":"Matilha de Sal #386","origin":"Original","captain":"Kenji Kael.","sea":"North Blue","culture":"Fortalezas do Ferro Negro (Berserk)","tier":"D","power":26,"members":5,"bounty":65000000,"clock":1,"maxClock":5,"status":"Ativa no North Blue · Poder 26 (D).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Ayla","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-392 — Grimório da Névoa #392
+`capitão: Sora Yuri. · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · tier: D · poder: 32 · membros: 11 · recompensa: 80000000 · coleção: LIVING_CREWS_600`
+**História:** Grimório da Névoa #392 atua no North Blue (Fortalezas do Ferro Negro (Berserk)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Sora Yuri..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e invadiu um depósito portuário para conseguir madeira de reparo.
+**memberHistory 2 › detail:** Hector escapou de uma patrulha da Marinha sob neblina pesada.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":391,"id":"cr-392","code":"TR-392","name":"Grimório da Névoa #392","origin":"Original","captain":"Sora Yuri.","sea":"North Blue","culture":"Fortalezas do Ferro Negro (Berserk)","tier":"D","power":32,"members":11,"bounty":80000000,"clock":2,"maxClock":5,"status":"Ativa no North Blue · Poder 32 (D).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Hector","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-398 — Lâminas de Prata #398
+`capitão: Talia Mire. · mar: North Blue · cultura: Clãs de Selos (Naruto) · tier: C · poder: 38 · membros: 5 · recompensa: 95000000 · coleção: LIVING_CREWS_600`
+**História:** Lâminas de Prata #398 atua no North Blue (Clãs de Selos (Naruto)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Talia Mire..
+**memberHistory 1 › detail:** Zara entrou na tripulação e enfrentou bando rival pelo controle de uma rota de sal.
+**memberHistory 2 › detail:** Sora perdeu o imediato após emboscada de caçadores independentes.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":397,"id":"cr-398","code":"TR-398","name":"Lâminas de Prata #398","origin":"Original","captain":"Talia Mire.","sea":"North Blue","culture":"Clãs de Selos (Naruto)","tier":"C","power":38,"members":5,"bounty":95000000,"clock":3,"maxClock":5,"status":"Ativa no North Blue · Poder 38 (C).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Sora","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-404 — Bando Sombrios #404
+`capitão: Nora Renz. · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · tier: C · poder: 44 · membros: 11 · recompensa: 110000000 · coleção: LIVING_CREWS_600`
+**História:** Bando Sombrios #404 atua no North Blue (Fortalezas do Ferro Negro (Berserk)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Nora Renz..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
+**memberHistory 2 › detail:** Haru trocou o capitão após motim silencioso no convés.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":403,"id":"cr-404","code":"TR-404","name":"Bando Sombrios #404","origin":"Original","captain":"Nora Renz.","sea":"North Blue","culture":"Fortalezas do Ferro Negro (Berserk)","tier":"C","power":44,"members":11,"bounty":110000000,"clock":4,"maxClock":5,"status":"Ativa no North Blue · Poder 44 (C).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Haru","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-410 — Piratas do Vento #410
+`capitão: Hector Livi. · mar: North Blue · cultura: Reinos de Grimórios (Black Clover) · tier: B · poder: 50 · membros: 5 · recompensa: 125000000 · coleção: LIVING_CREWS_600`
+**História:** Piratas do Vento #410 atua no North Blue (Reinos de Grimórios (Black Clover)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Hector Livi..
+**memberHistory 1 › detail:** Zara entrou na tripulação e recrutou um navegador fugitivo que conhecia correntes cegas.
+**memberHistory 2 › detail:** Orlan resgatou náufragos que depois viraram vigias leais.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":409,"id":"cr-410","code":"TR-410","name":"Piratas do Vento #410","origin":"Mista / Inspirada","captain":"Hector Livi.","sea":"North Blue","culture":"Reinos de Grimórios (Black Clover)","tier":"B","power":50,"members":5,"bounty":125000000,"clock":0,"maxClock":5,"status":"Ativa no North Blue · Poder 50 (B).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Orlan","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-416 — Matilha da Cinza #416
+`capitão: Orlan Vesp. · mar: North Blue · cultura: Clãs de Selos (Naruto) · tier: B · poder: 56 · membros: 11 · recompensa: 140000000 · coleção: LIVING_CREWS_600`
+**História:** Matilha da Cinza #416 atua no North Blue (Clãs de Selos (Naruto)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Orlan Vesp..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e invadiu um depósito portuário para conseguir madeira de reparo.
+**memberHistory 2 › detail:** Talia escapou de uma patrulha da Marinha sob neblina pesada.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":415,"id":"cr-416","code":"TR-416","name":"Matilha da Cinza #416","origin":"Original","captain":"Orlan Vesp.","sea":"North Blue","culture":"Clãs de Selos (Naruto)","tier":"B","power":56,"members":11,"bounty":140000000,"clock":1,"maxClock":5,"status":"Ativa no North Blue · Poder 56 (B).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Talia","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-422 — Grimório do Norte #422
+`capitão: Dante Brut. · mar: North Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · tier: D · poder: 20 · membros: 5 · recompensa: 50000000 · coleção: LIVING_CREWS_600`
+**História:** Grimório do Norte #422 atua no North Blue (Ilhas-Templo de Ki (Dragon Ball)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Dante Brut..
+**memberHistory 1 › detail:** Zara entrou na tripulação e enfrentou bando rival pelo controle de uma rota de sal.
+**memberHistory 2 › detail:** Dario perdeu o imediato após emboscada de caçadores independentes.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":421,"id":"cr-422","code":"TR-422","name":"Grimório do Norte #422","origin":"Original","captain":"Dante Brut.","sea":"North Blue","culture":"Ilhas-Templo de Ki (Dragon Ball)","tier":"D","power":20,"members":5,"bounty":50000000,"clock":2,"maxClock":5,"status":"Ativa no North Blue · Poder 20 (D).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dario","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-428 — Lâminas do Sino #428
+`capitão: Ayla Zara. · mar: North Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · tier: D · poder: 26 · membros: 11 · recompensa: 65000000 · coleção: LIVING_CREWS_600`
+**História:** Lâminas do Sino #428 atua no North Blue (Guildas de Caçadores (Hunter x Hunter)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Ayla Zara..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
+**memberHistory 2 › detail:** Dante trocou o capitão após motim silencioso no convés.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":427,"id":"cr-428","code":"TR-428","name":"Lâminas do Sino #428","origin":"Original","captain":"Ayla Zara.","sea":"North Blue","culture":"Guildas de Caçadores (Hunter x Hunter)","tier":"D","power":26,"members":11,"bounty":65000000,"clock":3,"maxClock":5,"status":"Ativa no North Blue · Poder 26 (D).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dante","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-434 — Bando de Sal #434
+`capitão: Haru Gide. · mar: North Blue · cultura: Corsários (One Piece) · tier: D · poder: 32 · membros: 5 · recompensa: 80000000 · coleção: LIVING_CREWS_600`
+**História:** Bando de Sal #434 atua no North Blue (Corsários (One Piece)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Haru Gide..
+**memberHistory 1 › detail:** Zara entrou na tripulação e recrutou um navegador fugitivo que conhecia correntes cegas.
+**memberHistory 2 › detail:** Nora resgatou náufragos que depois viraram vigias leais.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":433,"id":"cr-434","code":"TR-434","name":"Bando de Sal #434","origin":"Original","captain":"Haru Gide.","sea":"North Blue","culture":"Corsários (One Piece)","tier":"D","power":32,"members":5,"bounty":80000000,"clock":4,"maxClock":5,"status":"Ativa no North Blue · Poder 32 (D).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Nora","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-440 — Piratas da Névoa #440
+`capitão: Dario Vane. · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · tier: C · poder: 38 · membros: 11 · recompensa: 95000000 · coleção: LIVING_CREWS_600`
+**História:** Piratas da Névoa #440 atua no North Blue (Fortalezas do Ferro Negro (Berserk)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Dario Vane..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e invadiu um depósito portuário para conseguir madeira de reparo.
+**memberHistory 2 › detail:** Kenji escapou de uma patrulha da Marinha sob neblina pesada.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":439,"id":"cr-440","code":"TR-440","name":"Piratas da Névoa #440","origin":"Mista / Inspirada","captain":"Dario Vane.","sea":"North Blue","culture":"Fortalezas do Ferro Negro (Berserk)","tier":"C","power":38,"members":11,"bounty":95000000,"clock":0,"maxClock":5,"status":"Ativa no North Blue · Poder 38 (C).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Kenji","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-446 — Matilha de Prata #446
+`capitão: Kenji Kael. · mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · tier: C · poder: 44 · membros: 5 · recompensa: 110000000 · coleção: LIVING_CREWS_600`
+**História:** Matilha de Prata #446 atua no North Blue (Dojôs da Lâmina Espiritual (Bleach)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Kenji Kael..
+**memberHistory 1 › detail:** Zara entrou na tripulação e enfrentou bando rival pelo controle de uma rota de sal.
+**memberHistory 2 › detail:** Ayla perdeu o imediato após emboscada de caçadores independentes.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":445,"id":"cr-446","code":"TR-446","name":"Matilha de Prata #446","origin":"Original","captain":"Kenji Kael.","sea":"North Blue","culture":"Dojôs da Lâmina Espiritual (Bleach)","tier":"C","power":44,"members":5,"bounty":110000000,"clock":1,"maxClock":5,"status":"Ativa no North Blue · Poder 44 (C).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Ayla","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-452 — Grimório Sombrios #452
+`capitão: Sora Yuri. · mar: North Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · tier: B · poder: 50 · membros: 11 · recompensa: 125000000 · coleção: LIVING_CREWS_600`
+**História:** Grimório Sombrios #452 atua no North Blue (Guildas de Caçadores (Hunter x Hunter)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Sora Yuri..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
+**memberHistory 2 › detail:** Hector trocou o capitão após motim silencioso no convés.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":451,"id":"cr-452","code":"TR-452","name":"Grimório Sombrios #452","origin":"Original","captain":"Sora Yuri.","sea":"North Blue","culture":"Guildas de Caçadores (Hunter x Hunter)","tier":"B","power":50,"members":11,"bounty":125000000,"clock":2,"maxClock":5,"status":"Ativa no North Blue · Poder 50 (B).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Hector","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-458 — Lâminas do Vento #458
+`capitão: Talia Mire. · mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · tier: B · poder: 56 · membros: 5 · recompensa: 140000000 · coleção: LIVING_CREWS_600`
+**História:** Lâminas do Vento #458 atua no North Blue (Dojôs da Lâmina Espiritual (Bleach)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Talia Mire..
+**memberHistory 1 › detail:** Zara entrou na tripulação e recrutou um navegador fugitivo que conhecia correntes cegas.
+**memberHistory 2 › detail:** Sora resgatou náufragos que depois viraram vigias leais.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":457,"id":"cr-458","code":"TR-458","name":"Lâminas do Vento #458","origin":"Original","captain":"Talia Mire.","sea":"North Blue","culture":"Dojôs da Lâmina Espiritual (Bleach)","tier":"B","power":56,"members":5,"bounty":140000000,"clock":3,"maxClock":5,"status":"Ativa no North Blue · Poder 56 (B).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Sora","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-464 — Bando da Cinza #464
+`capitão: Nora Renz. · mar: North Blue · cultura: Reinos de Grimórios (Black Clover) · tier: D · poder: 20 · membros: 11 · recompensa: 50000000 · coleção: LIVING_CREWS_600`
+**História:** Bando da Cinza #464 atua no North Blue (Reinos de Grimórios (Black Clover)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Nora Renz..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e invadiu um depósito portuário para conseguir madeira de reparo.
+**memberHistory 2 › detail:** Haru escapou de uma patrulha da Marinha sob neblina pesada.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":463,"id":"cr-464","code":"TR-464","name":"Bando da Cinza #464","origin":"Original","captain":"Nora Renz.","sea":"North Blue","culture":"Reinos de Grimórios (Black Clover)","tier":"D","power":20,"members":11,"bounty":50000000,"clock":4,"maxClock":5,"status":"Ativa no North Blue · Poder 20 (D).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Haru","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-470 — Piratas do Norte #470
+`capitão: Hector Livi. · mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · tier: D · poder: 26 · membros: 5 · recompensa: 65000000 · coleção: LIVING_CREWS_600`
+**História:** Piratas do Norte #470 atua no North Blue (Dojôs da Lâmina Espiritual (Bleach)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Hector Livi..
+**memberHistory 1 › detail:** Zara entrou na tripulação e enfrentou bando rival pelo controle de uma rota de sal.
+**memberHistory 2 › detail:** Orlan perdeu o imediato após emboscada de caçadores independentes.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":469,"id":"cr-470","code":"TR-470","name":"Piratas do Norte #470","origin":"Mista / Inspirada","captain":"Hector Livi.","sea":"North Blue","culture":"Dojôs da Lâmina Espiritual (Bleach)","tier":"D","power":26,"members":5,"bounty":65000000,"clock":0,"maxClock":5,"status":"Ativa no North Blue · Poder 26 (D).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Orlan","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-476 — Matilha do Sino #476
+`capitão: Orlan Vesp. · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · tier: D · poder: 32 · membros: 11 · recompensa: 80000000 · coleção: LIVING_CREWS_600`
+**História:** Matilha do Sino #476 atua no North Blue (Fortalezas do Ferro Negro (Berserk)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Orlan Vesp..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
+**memberHistory 2 › detail:** Talia trocou o capitão após motim silencioso no convés.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":475,"id":"cr-476","code":"TR-476","name":"Matilha do Sino #476","origin":"Original","captain":"Orlan Vesp.","sea":"North Blue","culture":"Fortalezas do Ferro Negro (Berserk)","tier":"D","power":32,"members":11,"bounty":80000000,"clock":1,"maxClock":5,"status":"Ativa no North Blue · Poder 32 (D).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Talia","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-482 — Grimório de Sal #482
+`capitão: Dante Brut. · mar: North Blue · cultura: Corsários (One Piece) · tier: C · poder: 38 · membros: 5 · recompensa: 95000000 · coleção: LIVING_CREWS_600`
+**História:** Grimório de Sal #482 atua no North Blue (Corsários (One Piece)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Dante Brut..
+**memberHistory 1 › detail:** Zara entrou na tripulação e recrutou um navegador fugitivo que conhecia correntes cegas.
+**memberHistory 2 › detail:** Dario resgatou náufragos que depois viraram vigias leais.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":481,"id":"cr-482","code":"TR-482","name":"Grimório de Sal #482","origin":"Original","captain":"Dante Brut.","sea":"North Blue","culture":"Corsários (One Piece)","tier":"C","power":38,"members":5,"bounty":95000000,"clock":2,"maxClock":5,"status":"Ativa no North Blue · Poder 38 (C).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dario","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-488 — Lâminas da Névoa #488
+`capitão: Ayla Zara. · mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · tier: C · poder: 44 · membros: 11 · recompensa: 110000000 · coleção: LIVING_CREWS_600`
+**História:** Lâminas da Névoa #488 atua no North Blue (Dojôs da Lâmina Espiritual (Bleach)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Ayla Zara..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e invadiu um depósito portuário para conseguir madeira de reparo.
+**memberHistory 2 › detail:** Dante escapou de uma patrulha da Marinha sob neblina pesada.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":487,"id":"cr-488","code":"TR-488","name":"Lâminas da Névoa #488","origin":"Original","captain":"Ayla Zara.","sea":"North Blue","culture":"Dojôs da Lâmina Espiritual (Bleach)","tier":"C","power":44,"members":11,"bounty":110000000,"clock":3,"maxClock":5,"status":"Ativa no North Blue · Poder 44 (C).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dante","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-494 — Bando de Prata #494
+`capitão: Haru Gide. · mar: North Blue · cultura: Corsários (One Piece) · tier: B · poder: 50 · membros: 5 · recompensa: 125000000 · coleção: LIVING_CREWS_600`
+**História:** Bando de Prata #494 atua no North Blue (Corsários (One Piece)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Haru Gide..
+**memberHistory 1 › detail:** Zara entrou na tripulação e enfrentou bando rival pelo controle de uma rota de sal.
+**memberHistory 2 › detail:** Nora perdeu o imediato após emboscada de caçadores independentes.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":493,"id":"cr-494","code":"TR-494","name":"Bando de Prata #494","origin":"Original","captain":"Haru Gide.","sea":"North Blue","culture":"Corsários (One Piece)","tier":"B","power":50,"members":5,"bounty":125000000,"clock":4,"maxClock":5,"status":"Ativa no North Blue · Poder 50 (B).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Nora","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-500 — Piratas Sombrios #500
+`capitão: Dario Vane. · mar: North Blue · cultura: Clãs de Selos (Naruto) · tier: B · poder: 56 · membros: 11 · recompensa: 140000000 · coleção: LIVING_CREWS_600`
+**História:** Piratas Sombrios #500 atua no North Blue (Clãs de Selos (Naruto)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Dario Vane..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
+**memberHistory 2 › detail:** Kenji trocou o capitão após motim silencioso no convés.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":499,"id":"cr-500","code":"TR-500","name":"Piratas Sombrios #500","origin":"Mista / Inspirada","captain":"Dario Vane.","sea":"North Blue","culture":"Clãs de Selos (Naruto)","tier":"B","power":56,"members":11,"bounty":140000000,"clock":0,"maxClock":5,"status":"Ativa no North Blue · Poder 56 (B).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Kenji","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-506 — Matilha do Vento #506
+`capitão: Kenji Kael. · mar: North Blue · cultura: Corsários (One Piece) · tier: D · poder: 20 · membros: 5 · recompensa: 50000000 · coleção: LIVING_CREWS_600`
+**História:** Matilha do Vento #506 atua no North Blue (Corsários (One Piece)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Kenji Kael..
+**memberHistory 1 › detail:** Zara entrou na tripulação e recrutou um navegador fugitivo que conhecia correntes cegas.
+**memberHistory 2 › detail:** Ayla resgatou náufragos que depois viraram vigias leais.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":505,"id":"cr-506","code":"TR-506","name":"Matilha do Vento #506","origin":"Original","captain":"Kenji Kael.","sea":"North Blue","culture":"Corsários (One Piece)","tier":"D","power":20,"members":5,"bounty":50000000,"clock":1,"maxClock":5,"status":"Ativa no North Blue · Poder 20 (D).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Ayla","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-512 — Grimório da Cinza #512
+`capitão: Sora Yuri. · mar: North Blue · cultura: Clãs de Selos (Naruto) · tier: D · poder: 26 · membros: 11 · recompensa: 65000000 · coleção: LIVING_CREWS_600`
+**História:** Grimório da Cinza #512 atua no North Blue (Clãs de Selos (Naruto)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Sora Yuri..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e invadiu um depósito portuário para conseguir madeira de reparo.
+**memberHistory 2 › detail:** Hector escapou de uma patrulha da Marinha sob neblina pesada.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":511,"id":"cr-512","code":"TR-512","name":"Grimório da Cinza #512","origin":"Original","captain":"Sora Yuri.","sea":"North Blue","culture":"Clãs de Selos (Naruto)","tier":"D","power":26,"members":11,"bounty":65000000,"clock":2,"maxClock":5,"status":"Ativa no North Blue · Poder 26 (D).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Hector","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-518 — Lâminas do Norte #518
+`capitão: Talia Mire. · mar: North Blue · cultura: Corsários (One Piece) · tier: D · poder: 32 · membros: 5 · recompensa: 80000000 · coleção: LIVING_CREWS_600`
+**História:** Lâminas do Norte #518 atua no North Blue (Corsários (One Piece)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Talia Mire..
+**memberHistory 1 › detail:** Zara entrou na tripulação e enfrentou bando rival pelo controle de uma rota de sal.
+**memberHistory 2 › detail:** Sora perdeu o imediato após emboscada de caçadores independentes.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":517,"id":"cr-518","code":"TR-518","name":"Lâminas do Norte #518","origin":"Original","captain":"Talia Mire.","sea":"North Blue","culture":"Corsários (One Piece)","tier":"D","power":32,"members":5,"bounty":80000000,"clock":3,"maxClock":5,"status":"Ativa no North Blue · Poder 32 (D).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Sora","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-524 — Bando do Sino #524
+`capitão: Nora Renz. · mar: North Blue · cultura: Serras da Respiração (Demon Slayer) · tier: C · poder: 38 · membros: 11 · recompensa: 95000000 · coleção: LIVING_CREWS_600`
+**História:** Bando do Sino #524 atua no North Blue (Serras da Respiração (Demon Slayer)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Nora Renz..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
+**memberHistory 2 › detail:** Haru trocou o capitão após motim silencioso no convés.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":523,"id":"cr-524","code":"TR-524","name":"Bando do Sino #524","origin":"Original","captain":"Nora Renz.","sea":"North Blue","culture":"Serras da Respiração (Demon Slayer)","tier":"C","power":38,"members":11,"bounty":95000000,"clock":4,"maxClock":5,"status":"Ativa no North Blue · Poder 38 (C).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Haru","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-530 — Piratas de Sal #530
+`capitão: Hector Livi. · mar: North Blue · cultura: Clãs de Selos (Naruto) · tier: C · poder: 44 · membros: 5 · recompensa: 110000000 · coleção: LIVING_CREWS_600`
+**História:** Piratas de Sal #530 atua no North Blue (Clãs de Selos (Naruto)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Hector Livi..
+**memberHistory 1 › detail:** Zara entrou na tripulação e recrutou um navegador fugitivo que conhecia correntes cegas.
+**memberHistory 2 › detail:** Orlan resgatou náufragos que depois viraram vigias leais.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":529,"id":"cr-530","code":"TR-530","name":"Piratas de Sal #530","origin":"Mista / Inspirada","captain":"Hector Livi.","sea":"North Blue","culture":"Clãs de Selos (Naruto)","tier":"C","power":44,"members":5,"bounty":110000000,"clock":0,"maxClock":5,"status":"Ativa no North Blue · Poder 44 (C).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Orlan","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-536 — Matilha da Névoa #536
+`capitão: Orlan Vesp. · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · tier: B · poder: 50 · membros: 11 · recompensa: 125000000 · coleção: LIVING_CREWS_600`
+**História:** Matilha da Névoa #536 atua no North Blue (Fortalezas do Ferro Negro (Berserk)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Orlan Vesp..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e invadiu um depósito portuário para conseguir madeira de reparo.
+**memberHistory 2 › detail:** Talia escapou de uma patrulha da Marinha sob neblina pesada.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":535,"id":"cr-536","code":"TR-536","name":"Matilha da Névoa #536","origin":"Original","captain":"Orlan Vesp.","sea":"North Blue","culture":"Fortalezas do Ferro Negro (Berserk)","tier":"B","power":50,"members":11,"bounty":125000000,"clock":1,"maxClock":5,"status":"Ativa no North Blue · Poder 50 (B).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Talia","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-542 — Grimório de Prata #542
+`capitão: Dante Brut. · mar: North Blue · cultura: Clãs de Selos (Naruto) · tier: B · poder: 56 · membros: 5 · recompensa: 140000000 · coleção: LIVING_CREWS_600`
+**História:** Grimório de Prata #542 atua no North Blue (Clãs de Selos (Naruto)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Dante Brut..
+**memberHistory 1 › detail:** Zara entrou na tripulação e enfrentou bando rival pelo controle de uma rota de sal.
+**memberHistory 2 › detail:** Dario perdeu o imediato após emboscada de caçadores independentes.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":541,"id":"cr-542","code":"TR-542","name":"Grimório de Prata #542","origin":"Original","captain":"Dante Brut.","sea":"North Blue","culture":"Clãs de Selos (Naruto)","tier":"B","power":56,"members":5,"bounty":140000000,"clock":2,"maxClock":5,"status":"Ativa no North Blue · Poder 56 (B).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dario","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-548 — Lâminas Sombrios #548
+`capitão: Ayla Zara. · mar: North Blue · cultura: Corsários (One Piece) · tier: D · poder: 20 · membros: 11 · recompensa: 50000000 · coleção: LIVING_CREWS_600`
+**História:** Lâminas Sombrios #548 atua no North Blue (Corsários (One Piece)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Ayla Zara..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
+**memberHistory 2 › detail:** Dante trocou o capitão após motim silencioso no convés.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":547,"id":"cr-548","code":"TR-548","name":"Lâminas Sombrios #548","origin":"Original","captain":"Ayla Zara.","sea":"North Blue","culture":"Corsários (One Piece)","tier":"D","power":20,"members":11,"bounty":50000000,"clock":3,"maxClock":5,"status":"Ativa no North Blue · Poder 20 (D).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dante","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-554 — Bando do Vento #554
+`capitão: Haru Gide. · mar: North Blue · cultura: Serras da Respiração (Demon Slayer) · tier: D · poder: 26 · membros: 5 · recompensa: 65000000 · coleção: LIVING_CREWS_600`
+**História:** Bando do Vento #554 atua no North Blue (Serras da Respiração (Demon Slayer)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Haru Gide..
+**memberHistory 1 › detail:** Zara entrou na tripulação e recrutou um navegador fugitivo que conhecia correntes cegas.
+**memberHistory 2 › detail:** Nora resgatou náufragos que depois viraram vigias leais.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":553,"id":"cr-554","code":"TR-554","name":"Bando do Vento #554","origin":"Original","captain":"Haru Gide.","sea":"North Blue","culture":"Serras da Respiração (Demon Slayer)","tier":"D","power":26,"members":5,"bounty":65000000,"clock":4,"maxClock":5,"status":"Ativa no North Blue · Poder 26 (D).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Nora","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-560 — Piratas da Cinza #560
+`capitão: Dario Vane. · mar: North Blue · cultura: Corsários (One Piece) · tier: D · poder: 32 · membros: 11 · recompensa: 80000000 · coleção: LIVING_CREWS_600`
+**História:** Piratas da Cinza #560 atua no North Blue (Corsários (One Piece)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Dario Vane..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e invadiu um depósito portuário para conseguir madeira de reparo.
+**memberHistory 2 › detail:** Kenji escapou de uma patrulha da Marinha sob neblina pesada.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":559,"id":"cr-560","code":"TR-560","name":"Piratas da Cinza #560","origin":"Mista / Inspirada","captain":"Dario Vane.","sea":"North Blue","culture":"Corsários (One Piece)","tier":"D","power":32,"members":11,"bounty":80000000,"clock":0,"maxClock":5,"status":"Ativa no North Blue · Poder 32 (D).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Kenji","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-566 — Matilha do Norte #566
+`capitão: Kenji Kael. · mar: North Blue · cultura: Corsários (One Piece) · tier: C · poder: 38 · membros: 5 · recompensa: 95000000 · coleção: LIVING_CREWS_600`
+**História:** Matilha do Norte #566 atua no North Blue (Corsários (One Piece)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Kenji Kael..
+**memberHistory 1 › detail:** Zara entrou na tripulação e enfrentou bando rival pelo controle de uma rota de sal.
+**memberHistory 2 › detail:** Ayla perdeu o imediato após emboscada de caçadores independentes.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":565,"id":"cr-566","code":"TR-566","name":"Matilha do Norte #566","origin":"Original","captain":"Kenji Kael.","sea":"North Blue","culture":"Corsários (One Piece)","tier":"C","power":38,"members":5,"bounty":95000000,"clock":1,"maxClock":5,"status":"Ativa no North Blue · Poder 38 (C).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Ayla","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-572 — Grimório do Sino #572
+`capitão: Sora Yuri. · mar: North Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · tier: C · poder: 44 · membros: 11 · recompensa: 110000000 · coleção: LIVING_CREWS_600`
+**História:** Grimório do Sino #572 atua no North Blue (Ilhas-Templo de Ki (Dragon Ball)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Sora Yuri..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
+**memberHistory 2 › detail:** Hector trocou o capitão após motim silencioso no convés.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":571,"id":"cr-572","code":"TR-572","name":"Grimório do Sino #572","origin":"Original","captain":"Sora Yuri.","sea":"North Blue","culture":"Ilhas-Templo de Ki (Dragon Ball)","tier":"C","power":44,"members":11,"bounty":110000000,"clock":2,"maxClock":5,"status":"Ativa no North Blue · Poder 44 (C).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Hector","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-578 — Lâminas de Sal #578
+`capitão: Talia Mire. · mar: North Blue · cultura: Corsários (One Piece) · tier: B · poder: 50 · membros: 5 · recompensa: 125000000 · coleção: LIVING_CREWS_600`
+**História:** Lâminas de Sal #578 atua no North Blue (Corsários (One Piece)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Talia Mire..
+**memberHistory 1 › detail:** Zara entrou na tripulação e recrutou um navegador fugitivo que conhecia correntes cegas.
+**memberHistory 2 › detail:** Sora resgatou náufragos que depois viraram vigias leais.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":577,"id":"cr-578","code":"TR-578","name":"Lâminas de Sal #578","origin":"Original","captain":"Talia Mire.","sea":"North Blue","culture":"Corsários (One Piece)","tier":"B","power":50,"members":5,"bounty":125000000,"clock":3,"maxClock":5,"status":"Ativa no North Blue · Poder 50 (B).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Sora","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-584 — Bando da Névoa #584
+`capitão: Nora Renz. · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · tier: B · poder: 56 · membros: 11 · recompensa: 140000000 · coleção: LIVING_CREWS_600`
+**História:** Bando da Névoa #584 atua no North Blue (Fortalezas do Ferro Negro (Berserk)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Nora Renz..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e invadiu um depósito portuário para conseguir madeira de reparo.
+**memberHistory 2 › detail:** Haru escapou de uma patrulha da Marinha sob neblina pesada.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":583,"id":"cr-584","code":"TR-584","name":"Bando da Névoa #584","origin":"Original","captain":"Nora Renz.","sea":"North Blue","culture":"Fortalezas do Ferro Negro (Berserk)","tier":"B","power":56,"members":11,"bounty":140000000,"clock":4,"maxClock":5,"status":"Ativa no North Blue · Poder 56 (B).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Haru","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-590 — Piratas de Prata #590
+`capitão: Hector Livi. · mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · tier: D · poder: 20 · membros: 5 · recompensa: 50000000 · coleção: LIVING_CREWS_600`
+**História:** Piratas de Prata #590 atua no North Blue (Dojôs da Lâmina Espiritual (Bleach)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Hector Livi..
+**memberHistory 1 › detail:** Zara entrou na tripulação e enfrentou bando rival pelo controle de uma rota de sal.
+**memberHistory 2 › detail:** Orlan perdeu o imediato após emboscada de caçadores independentes.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":589,"id":"cr-590","code":"TR-590","name":"Piratas de Prata #590","origin":"Mista / Inspirada","captain":"Hector Livi.","sea":"North Blue","culture":"Dojôs da Lâmina Espiritual (Bleach)","tier":"D","power":20,"members":5,"bounty":50000000,"clock":0,"maxClock":5,"status":"Ativa no North Blue · Poder 20 (D).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Orlan","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
+
+## TR-596 — Matilha Sombrios #596
+`capitão: Orlan Vesp. · mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · tier: D · poder: 26 · membros: 11 · recompensa: 65000000 · coleção: LIVING_CREWS_600`
+**História:** Matilha Sombrios #596 atua no North Blue (Dojôs da Lâmina Espiritual (Bleach)). Criada por renegados que abandonaram uma base local sem olhar para trás. Liderada por Orlan Vesp..
+**memberHistory 1 › detail:** Mirella entrou na tripulação e quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
+**memberHistory 2 › detail:** Talia trocou o capitão após motim silencioso no convés.
+<!-- dados: {"_col":"LIVING_CREWS_600","_ord":595,"id":"cr-596","code":"TR-596","name":"Matilha Sombrios #596","origin":"Original","captain":"Orlan Vesp.","sea":"North Blue","culture":"Dojôs da Lâmina Espiritual (Bleach)","tier":"D","power":26,"members":11,"bounty":65000000,"clock":1,"maxClock":5,"status":"Ativa no North Blue · Poder 26 (D).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Talia","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "bastilha-de-escoria",
+    "nome": "Bastilha de Escória",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar tempestuoso aproximando-se de uma fortaleza cinzenta erguida com cascos de navios naufragados soldados uns sobre os outros. Guindastes altos de ferro enferrujado erguem correntes sobre docas manchadas de óleo escuro e fumaça densa. O céu pesa em nuvens chumbo-avermelhadas cortadas por chamas quentes de fornalhas abertas na muralha, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "ilha-da-fenix-azul",
+    "nome": "Ilha da Fênix Azul (Vale das Cinzas Quentes)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar em direção a paredões altos de basalto escuro que escondem colinas verdes e uma cachoeira clara caindo em vale protegido. Casas simples de madeira soltam fumaça mansa junto a lanternas baixas de pedra que acendem pequenas chamas azuladas. O entardecer tranquilo une céu azul-dourado e tons esmeralda da mata fechada, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "castelo-das-sombras-partidas",
+    "nome": "Castelo das Sombras Partidas",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar frio revelando torres góticas quebradas e ruínas altas de pedra negra emergindo de uma neblina baixa e constante. Escadarias úmidas descem do castelo arruinado entre galhos secos retorcidos até um cais deserto de pedra escura. O céu cinzento-violáceo de inverno mantém luz pálida sobre os arcos partidos e ondas espumantes, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "arquipelago-da-vila-do-sol-selado",
+    "nome": "Arquipélago da Vila do Sol Selado",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar entre três ilhas montanhosas verdes ligadas por pontes pênseis de cedro acima de canais estreitos e bruma leve. Telhados curvos escondem-se atrás de muros baixos de pedra marcados com tiras e traços escuros de tinta. A luz suave do amanhecer aquece as pontes contra o azul profundo da água entre as ilhas, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "porto-do-infinito-calado",
+    "nome": "Porto do Infinito Calado",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar agitado contrastando ondas violentas lá fora com uma enseada lisa protegida por uma cúpula translúcida quase invisível. Cais de pedra clara e canais calmos levam a templos altos decorados com longas bandeiras brancas de papel imóvel. A luz clara do meio-dia filtra-se suave sobre a água espelhada e telhados claros, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "fortaleza-das-mil-petalas-e-da-arena-de-ferro",
+    "nome": "Fortaleza das Mil Pétalas e da Arena de Ferro",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar mostrando muralhas brancas altas cercadas por cerejeiras rosadas curvadas sob o vento forte do oceano. No centro aberto desponta uma grande arena circular de ferro gasto com arquibancadas de pedra escura. Pétalas claras voam contra um céu azul-chumbo carregado e o reflexo avermelhado do sol de fim de tarde, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "montanha-murada-dos-cinco-portoes",
+    "nome": "Montanha Murada dos Cinco Portões",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar diante de uma montanha vulcânica extinta coberta por floresta fechada e cintada por muralhas grossas de pedra cinzenta. Na base do caminho íngreme ergue-se um portão monumental composto por camadas espessas de ferro escuro entre árvores altas. A neblina fria corta o pico azulado enquanto ondas escuras batem na costa rochosa, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "templo-da-noite-sem-sol",
+    "nome": "Templo da Noite Sem Sol",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar revelando cedros altíssimos e cortinas densas de glicínias roxas em volta de uma escadaria longa de pedra úmida. No topo da encosta brilham braseiros laranjas alinhados diante de um templo de madeira escura. A atmosfera de crepúsculo eterno mistura céu azul-noite fechado com vapor claro descendo das grutas rochosas, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "atol-do-ferro-vivo",
+    "nome": "Atol do Ferro Vivo",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar aproximando-se de um anel metálico de recifes escuros que cerca uma lagoa cinzenta de águas revoltas. Pontes compridas de aço se curvam sobre o canal sem nenhum pilar de apoio abaixo do arco. Raios alaranjados do pôr do sol brilham no metal frio contra nuvens baixas azul-ferrugem, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "cratera-do-punho-do-ceu",
+    "nome": "Cratera do Punho do Céu",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar em direção a uma ilha rochosa escarpada que se abre numa cratera vasta de arenito avermelhado e poeira suspensa. Apenas um cais curto de pedra bruta e barracas baixas presas por cordas grossas ocupam a borda seca. O sol alto de tarde ilumina os paredões ocre sob céu azul limpo e vento forte, sem pessoas em destaque.",
+    "arquivo": null
+  }
+]

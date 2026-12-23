@@ -16,12 +16,15 @@ Texto fixo, que abre todo pedido de imagem. Não mude de uma imagem para outra:
 
 > Ilustração original em estilo anime de aventura marítima, cartunesca e expressiva.
 > Contorno de tinta marrom-escura com espessura variável, cor chapada com duas camadas
-> de sombra, formas exageradas e silhueta fácil de reconhecer. Luz quente de lamparina
-> contra mar azul-escuro, detalhes em latão gasto e pergaminho. Sem texto, sem letras,
-> sem moldura, sem marca-d'água.
+> de sombra, formas exageradas e silhueta fácil de reconhecer. Cores quentes contra azul
+> profundo, com a luz do lugar e da hora. Sem texto, sem letras, sem moldura, sem
+> marca-d'água.
 
 - Não peça "no estilo de" um artista, estúdio ou obra.
 - Não use fotorrealismo, 3D nem pintura a óleo.
+- Lamparina, cais de madeira e mar ao fundo só entram quando a ficha pede. O fundo muda de
+  pessoa para pessoa: a oficina, a rua, a cozinha, o convés, o campo onde ela vive.
+- Amostras de referência do traço: as 8 primeiras imagens de `public/assets/img/` (PR 50).
 - A paleta da marca está em `design/art/brand/tokens.css`. A região muda a luz e o fundo.
 
 ## 2. A ficha visual
@@ -33,7 +36,7 @@ Antes da imagem vem a ficha. Ela garante que o mesmo personagem saia igual da pr
 | `id` | Nome em `kebab-case`, sem acento, igual ao nome do arquivo |
 | `nome` | Nome exato do documento de origem |
 | `tipo` | `personagem`, `pessoa`, `ilha` ou `item` |
-| `fonte` | Arquivo de onde veio (exemplo: `docs/lore/textos/pessoas-culturas/corsarios.md`) |
+| `fonte` | Arquivo de onde veio (exemplo: `docs/lore/codex/personagens/corsarios.md`) |
 | `aparencia` | 40 a 70 palavras com o que se vê, sem nome próprio, rank nem história |
 | `arquivo` | Caminho da imagem a partir de `public/`, ou `null` se ainda não saiu |
 

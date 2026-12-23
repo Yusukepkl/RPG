@@ -1,0 +1,66 @@
+[
+  {
+    "id": "heber-dias",
+    "nome": "Heber Dias",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Idoso alto e ainda ereto de setenta e cinco anos, pele negra grisalha, bigode branco espesso, cabeça careca brilhante e sorriso orgulhoso. Veste regata branca larga, calça folgada escura presa por faixa simples e sandálias de palha. Segura uma vassoura de cabo comprido apoiada no centro do peito, postura digna. Fundo ensolarado de pátio de pedra com linhas brancas e bandeirinhas.",
+    "arquivo": null
+  },
+  {
+    "id": "kika-monteiro",
+    "nome": "Kika Monteiro",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Mulher robusta de trinta e quatro anos, pele morena clara, bochechas coradas do calor e cabelo castanho grosso preso com bandana laranja. Sorriso largo e mãos ágeis. Veste camiseta clara, avental manchado de molho e pulseira simples de tecido. Segura uma tigela bem cheia de arroz com espetinhos assados fumegantes e abanador de palha. Fundo vibrante de barraca de rua com fumaça cheirosa de brasa.",
+    "arquivo": null
+  },
+  {
+    "id": "saulo-vieira",
+    "nome": "Saulo Vieira",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Homem enxuto de quarenta e dois anos, pele dourada de altitude, cabelos castanhos desgrenhados pelo vento e óculos de aviador empurrados na testa. Expressão alerta e calma. Veste jaqueta acolchoada marrom, cachecol amarelo claro e luvas gastas de couro. Toca com a palma aberta a lona creme de um grande cesto suspenso por cordas. Fundo luminoso de nuvens douradas altas sob céu azul intenso.",
+    "arquivo": null
+  },
+  {
+    "id": "dulce-pacheco",
+    "nome": "Dulce Pacheco",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Mulher miúda de cinquenta e um anos, pele clara cheia de linhas de riso, cabelos grisalhos presos em rabo lateral e óculos de lente grossa pendurados no pescoço. Veste camisa xadrez arregaçada, calça com muitos bolsos e avental de lona cheio de chaves finas. Segura uma pequena esfera metálica de cápsula com uma chave de rosca delicada. Fundo de bancada iluminada perto de janela de praia.",
+    "arquivo": null
+  },
+  {
+    "id": "vitorino-gama",
+    "nome": "Vitorino Gama",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Homem atarracado de quarenta e seis anos, pele morena queimada de sol, peito largo, barba curta preta e chapéu de palha torto. Olhar calmo e bem-humorado. Veste camisa clara aberta sobre o peito, bermuda azul-escura e cordão simples no pulso. Bate o punho fechado na palma aberta em cumprimento franco antes do trabalho. Fundo ensolarado de trapiche de madeira clara sobre água rasa.",
+    "arquivo": null
+  },
+  {
+    "id": "yara-fonseca",
+    "nome": "Yara Fonseca",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Adolescente de dezesseis anos, ágil e esbelta, pele parda dourada, cabelo preto preso em coque alto com fita branca e expressão determinada. Veste quimono simples bege claro de treino com faixa azul e tiras brancas enroladas nos tornozelos. Equilibra dois baldes de madeira cheios de água numa vara sobre os ombros, postura cotidiana e firme. Fundo de escadaria de pedra cercada por nuvens claras.",
+    "arquivo": null
+  },
+  {
+    "id": "natan-oliveira",
+    "nome": "Natan Oliveira",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Menino de dez anos, baixo e cheio de energia, pele negra clara, cabelo bem curtinho e sorriso largo. Veste camiseta clara larga presa na cintura por corda fina e calção simples de algodão. Carrega dois cantis de água pendurados no ombro e faz pose séria e divertida diante de uma bica de pedra. Fundo claro de pátio ensolarado de torneio com fonte de água.",
+    "arquivo": null
+  },
+  {
+    "id": "dalva-marques",
+    "nome": "Dalva Marques",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Mulher firme de trinta e oito anos, pele morena clara, cabelo castanho liso em trança grossa e olhar concentrado de artesã. Veste camisa de algodão clara arregaçada, calça prática cinza e fita métrica enrolada no pescoço. Puxa uma tira de lona branca espessa com as duas mãos esticadas para testar a resistência. Fundo de ateliê rústico empoeirado de vermelho com pilhas de tecido dobrado.",
+    "arquivo": null
+  }
+]

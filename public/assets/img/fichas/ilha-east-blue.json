@@ -1,0 +1,82 @@
+[
+  {
+    "id": "enseada-da-bruma-serena",
+    "nome": "Enseada da Bruma Serena",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar em direção a uma enseada tranquila protegida por quebra-mar de pedra cinzenta que segura o vento da tarde. Barcos pequenos de pesca balançam encostados uns nos outros na maré baixa diante de casas simples com varandas estreitas e panos secando ao sol. Acima da água calma, céu azul claro com névoa fina de fim de tarde, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "ilha-de-sal-frio",
+    "nome": "Ilha de Sal-Frio",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar mostrando extensos tabuleiros brancos de sal que cortam toda a encosta clara sob sol forte e céu limpo azul-pálido. Um cais comprido de tábuas desgastadas avança na água rasa junto a carroças carregadas de barris e sacos amarrados. Ao fundo, moinhos baixos de madeira giram devagar contra o horizonte salgado e ofuscante, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "baia-dos-cascos-mortos",
+    "nome": "Baía dos Cascos Mortos",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar entrando numa baía de água turva onde dezenas de cascos partidos furam a superfície como costelas de madeira escura. Barracos de chapa enferrujada e passarelas de corda ligam os restos de navios ao redor de uma pequena doca oculta. Acima, nuvens baixas cinzentas e fumaça rala de óleo queimado escurecem o entardecer, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "vila-do-laranjal",
+    "nome": "Vila do Laranjal (Costa do Circo Vermelho)",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar revelando casas de telhado vermelho subindo um morro atrás de pomares carregados de laranjas alaranjadas. Metade das fachadas mostra manchas escuras de fuligem e tábuas pregadas às pressas ao redor de uma praça central vazia. Como marco alto, um mastro ergue bandeira listrada com nariz redondo pintado contra céu claro de tarde, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "encosta-de-syrup",
+    "nome": "Encosta de Syrup",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar diante de uma praia quieta de onde duas ladeiras estreitas de pedra branca sobem até cercas baixas e telhados claros. No alto da encosta verdejante de capim dourado, destaca-se uma mansão grande de janelas altas cercada por grade escura. O céu tem nuvens brancas leves e brisa mansa de manhã, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "ilhota-do-casco-de-tartaruga",
+    "nome": "Ilhota do Casco de Tartaruga",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar mostrando um rochedo redondo de areia muito clara cercado por água transparente que deixa ver o fundo arenoso e peixes pequenos. Um trapiche curto de madeira leva a cerca de vinte casas de palha agrupadas sob coqueiros inclinados. No centro, um pequeno pátio de pedra rachada recebe sol direto de meio-dia azulado, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "porto-do-sino-dourado",
+    "nome": "Porto do Sino Dourado",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar apontando para um cais enfeitado com bandeirinhas coloridas que se abre numa avenida larga de pedra batida. No fim da rua ergue-se uma arena circular de madeira clara e bronze, coroada por um grande gongo dourado visível do quebra-mar. Ao fundo, tendas de lona e fumaça leve de brasa sob céu ensolarado de verão, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "atol-da-mare-rasa",
+    "nome": "Atol da Maré Rasa",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar sobre três línguas estreitas de areia clara abraçando uma lagoa baixa cheia de palafitas pintadas de azul desbotado. Redes de pesca cruzam de uma varanda a outra sobre a água calma espelhada. Muitas janelas de madeira aparecem fechadas sob um céu aberto azul-turquesa com nuvens ralas no horizonte distante, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "ilha-das-lanternas-molhadas",
+    "nome": "Ilha das Lanternas Molhadas",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar revelando uma encosta de pinheiros retorcidos cortada por escadarias de pedra escura que sobem até um cemitério à beira do penhasco. Dezenas de lanternas de papel alaranjado brilham entre lápides úmidas acima de uma rua estreita de lojas apertadas rente à água. A noite úmida colore o céu azul-marinho e reflete pontos dourados na maré, sem pessoas em destaque.",
+    "arquivo": null
+  },
+  {
+    "id": "ilha-da-balanca-torta",
+    "nome": "Ilha da Balança Torta",
+    "tipo": "ilha",
+    "fonte": "docs/lore/codex/ilhas/",
+    "aparencia": "Vista aberta do mar diante de três trapiches compridos de madeira preta avançando sobre água rasa cheia de barcos de bandeiras raspadas. Entre galpões de couro e forjas baratas, destaca-se no meio do mercado um grande mural inclinado de tábuas coberto por folhas pregadas em camadas. O fim de tarde nublado tinge o céu de âmbar turvo e azul-acinzentado, sem pessoas em destaque.",
+    "arquivo": null
+  }
+]

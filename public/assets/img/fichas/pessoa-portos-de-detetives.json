@@ -1,0 +1,66 @@
+[
+  {
+    "id": "edson-barcellos",
+    "nome": "Edson Barcellos",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Idoso esguio de sessenta e oito anos, pele clara, bigode grisalho bem cheio, cabelo branco sob boina escura e olhar cuidadoso. Veste colete cinza abotoado sobre camisa de manga comprida, apito de latão pendurado no bolso e calça escura. Apoia a vara longa de acender postes no ombro com a mão firme. Fundo de rua úmida de paralelepípedos com poste de gás aceso ao anoitecer.",
+    "arquivo": null
+  },
+  {
+    "id": "neusa-pecanha",
+    "nome": "Neusa Peçanha",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Mulher firme de quarenta e três anos, ombros fortes, pele negra média, cabelo curto crespo sob gorro impermeável amarelo-escuro e expressão prática. Veste capa pesada azul-marinho sobre blusa listrada e cachecol de lã. Segura uma pequena buzina de latão dupla numa mão e a alavanca do leme na outra. Fundo de cais cinzento sob garoa e neblina baixa.",
+    "arquivo": null
+  },
+  {
+    "id": "mario-reis",
+    "nome": "Mário Reis",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Menino de dez anos, baixo e vivo, pele clara sardenta, cabelo castanho espetado sob boina simples de pano e sorriso aberto. Veste camisa clara arregaçada, suspensório escuro, bermuda comprida e avental pequeno de couro. Segura uma caixinha de madeira com escova de engraxate num braço e dois jornais dobrados sob o outro. Fundo de esquina de praça úmida com vitrines claras.",
+    "arquivo": null
+  },
+  {
+    "id": "norma-seixas",
+    "nome": "Norma Seixas",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Idosa bem baixa de setenta e quatro anos, pele clara enrugada, óculos redondos pequenos, cabelo prateado preso sob touca simples e expressão gentil e firme. Veste vestido longo marrom, xale de lã verde e avental escuro cheio de linhas. Segura uma capa de chuva cinza-escura brilhante de cera, ajustando a costura do ombro. Fundo de loja acolhedora cheia de rolos de lona encerada.",
+    "arquivo": null
+  },
+  {
+    "id": "agenor-novaes",
+    "nome": "Agenor Novaes",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Homem magro e atento de trinta e sete anos, pele morena clara, cabelo preto brilhante bem penteado para trás e rosto barbeado com olhar discreto. Veste camisa branca engomada, colete preto de garçom, gravata fina e sapato social gasto. Equilibra uma bandeja redonda com dois copos limpos junto ao peito. Fundo interno quente de salão de madeira com mesas e luz baixa.",
+    "arquivo": null
+  },
+  {
+    "id": "carmen-lobato",
+    "nome": "Cármen Lobato",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Adolescente de dezesseis anos, baixa e rápida, pele clara com sardas leves, cabelo preto curto com presilha simples e olhar esperto e sério. Veste casaco jeans escuro de mangas dobradas, camiseta clara e avental de couro cheio de chaves de latão. Segura uma lima fina e uma chave recém-cortada perto da luz. Fundo claro de pequena bancada de chaveiro cheia de fechaduras.",
+    "arquivo": null
+  },
+  {
+    "id": "walter-prado",
+    "nome": "Wálter Prado",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Homem robusto de cinquenta e dois anos, pele parda curtida, barba grisalha densa e cabelos escuros com fios brancos atrás das orelhas. Olhar calmo e vigilante. Veste capa pesada cor de ferrugem, cachecol escuro e botas altas gastas de sal. Segura um remo grosso cuja borda traz pingos secos de cera branca. Fundo de farol de pedra envolto em névoa âmbar fria.",
+    "arquivo": null
+  },
+  {
+    "id": "zuleica-matos",
+    "nome": "Zuleica Matos",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/portos-de-detetives.md",
+    "aparencia": "Mulher jovem de vinte e cinco anos, alta e esguia, pele negra retinta, tranças longas presas num coque baixo elegante e expressão concentrada. Veste blazer cinza-escuro de lapela limpa sobre blusa creme, saia longa prática e bolsa de couro estruturada. Segura uma pasta de papel pardo e examina um lacre vermelho contra a luz. Fundo de escritório portuário com arquivos de madeira.",
+    "arquivo": null
+  }
+]

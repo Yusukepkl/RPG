@@ -1,0 +1,115 @@
+# Códex de Poder: Guildas de Caçadores & Contratos (Nen)
+
+## Resumo
+- Cultura de guildas de caçadores, leilões e contratos em portos neutros (**West Blue**, **Grand Line** e **Novo Mundo**).
+- **Aura** é a energia vital que escapa dos poros de todo ser vivo; **Nen** é a arte mantida em segredo de controlar esse fluxo.
+- Abrir os poros acontece por meditação lenta ou pelo **Batismo** (ataque de aura), atalho perigoso que mutila ou mata despreparados.
+- Quatro princípios regem tudo: **Ten** (reter), **Zetsu** (fechar), **Ren** (ampliar) e **Hatsu** (expressar numa habilidade pessoal).
+- Técnicas avançadas combinam a base: **Gyo** (olhos), **In** (ocultar), **En** (campo), **Shu** (objetos), **Ko** (ponto único), **Ken** e **Ryu**.
+- Cada pessoa nasce com afinidade principal entre **seis categorias**: Reforço, Transmutação, Emissão, Conjuração, Manipulação ou Especialização.
+- **Condições, votos e limitações** multiplicam o poder conforme o risco assumido; quebrar um voto desliga ou pune o próprio usuário.
+- Natureza **Vital**: afeta corpos e objetos com aura; contra maldições, alcança apenas em parte ou via habilidades de exorcismo.
+- Emoções extremas moldam o fluxo, e rancor ou lealdade absolutos podem manter um **Nen pós-morte** ainda mais forte e difícil de remover.
+- Talento é congênito e raro (prodígios como Gon e Killua surgem em um a cada dez milhões), mas treino errado trava até gênios.
+
+## Visão geral — Aura, Poros e Despertar
+Todo ser vivo produz **aura**, energia vital ligada ao vigor que vaza lentamente pelos poros do corpo (*Shōkō*). Quem não abriu os poros dos olhos não a vê, embora pessoas sensíveis sintam sua presença. Aura não treinada escapa como vapor de chaleira; se todos os poros se abrem sem controle, a exaustão derruba o corpo em minutos.
+
+Existem duas vias para despertar: **meditação gradual** (como os exercícios mentais do *Nen da Chama*, seguros e lentos) ou **Iniciação / Batismo**, em que um usuário projeta aura no corpo do aprendiz para forçar os poros. O batismo é tabu entre mestres: sem preparo, causa sequelas permanentes ou morte. A aura também carrega emoções, crenças e sede de sangue — intenção hostil sem defesa paralisa ou fere quem não domina Nen.
+
+**Na prosa:** fluido morno ao redor do corpo em repouso, sensação de agulhas na pele perto de aura refinada e parede invisível de malícia no corredor.
+
+## Visão geral — Seis Categorias, Votos e Pós-Morte
+A **Adivinhação da Água** (uma folha boiando num copo enquanto se aplica Ren) revela a categoria natural: a água transborda (Reforço), muda de gosto (Transmutação), muda de cor (Emissão), gera impurezas (Conjuração), move a folha (Manipulação) ou causa outro fenômeno (Especialização). Cada usuário rende melhor na própria categoria e nas vizinhas; insistir na categoria oposta desperdiça anos.
+
+O **Hatsu** nasce da personalidade e ganha potência por **Votos e Limitações**: quanto mais dura a regra ou o risco de morte ao quebrá-la, maior a força. Quando um usuário morre tomado por ódio ou devoção extrema, pode surgir **Nen pós-morte**, que se agarra ao alvo ou ao corpo e quase nenhum exorcista no mundo consegue remover.
+
+`[adaptação]` **Neste oceano:** as guildas guardam o Nen como ofício de licença; a Marinha tolera caçadores nos portos neutros porque precisa deles.
+
+## Técnicas — Quatro Princípios e Avançadas
+`[adaptação]` Ranks de **E a SSS** alinhados ao mapa; a Hunterpedia classifica a maestria em Hábil, Excelente, Natural e Extremo.
+
+| Técnica | O que faz | Custo e limite | Rank `[adaptação]` |
+|---|---|---|---|
+| **Ten** | Retém a aura em manto rente ao corpo; protege de ataques e retarda o envelhecimento. | Cai se o usuário perde a consciência ou a calma. | E–C |
+| **Zetsu** | Fecha os poros, oculta a presença e acelera o descanso. | Deixa o corpo **sem defesa de aura** contra golpes. | D–B |
+| **Ren** | Amplia de golpe o volume e a pressão da aura emitida. | Consome vigor rápido; sustentar por muito tempo exige treino duro. | D–S |
+| **Gyo / In** | Concentra aura nos olhos para ver aura oculta; ou esconde o próprio Hatsu com **In**. | Gyo enfraquece a defesa do resto do corpo; In falha contra Gyo atento. | C–S |
+| **Shu / En** | Envolve uma arma ou ferramenta com aura; ou estende a aura em esfera de detecção (**En**). | En exige esforço constante e raio amplo é raridade de mestres. | C–SS |
+| **Ko / Ken / Ryu** | **Ko** junta toda a aura num ponto; **Ken** mantém defesa alta global; **Ryu** varia ataque e defesa em tempo real. | **Ko** deixa o resto do corpo nu; **Ryu** cobra leitura instantânea. | B–SSS |
+
+## Técnicas — Seis Categorias de Hatsu
+`[adaptação]` Ranks refletem o alcance típico de combate; a força real depende do voto e do treino.
+
+| Categoria | O que faz | Custo e limite | Rank `[adaptação]` |
+|---|---|---|---|
+| **Reforço (`Enhancement`)** | Aumenta força, resistência e cura natural do corpo ou de objetos. | Direta e equilibrada; pouca versatilidade fora do físico. | D–SS |
+| **Transmutação (`Transmutation`)** | Dá à aura propriedades de outra substância (eletricidade, goma, calor). | Exige familiaridade íntima com a propriedade imitada. | D–SS |
+| **Emissão (`Emission`)** | Separa e dispara aura à distância, incluindo projéteis e deslocamentos curtos. | Perde potência longe do corpo se o controle falhar. | C–SS |
+| **Conjuração (`Conjuration`)** | Materializa objetos reais de aura com regras próprias (correntes, livros, espaços). | Objeto comum perde para aço real; poder real pede condições estritas. | C–SSS |
+| **Manipulação (`Manipulation`)** | Controla pessoas, animais ou objetos injetando aura neles. | Exige gatilho de contato ou condição clara; trava contra quem já está sob controle. | B–SSS |
+| **Especialização (`Specialization`)** | Efeitos únicos fora das outras cinco (roubar técnicas, prever o futuro). | Raríssima; impossível de aprender só por treino comum. | A–SSS |
+
+## Evolução — Estágios, tempo e treino
+Segue os **5 estágios** do [guia das 12 culturas](/docs/lore/codex/mundo/doze-universos-e-tripulacao.md) `[adaptação]`:
+
+| Estágio | Nome `[adaptação]` | O que domina | Tempo e treino necessários |
+|---|---|---|---|
+| **1** | Desperto | Poros abertos, **Ten** estável e **Zetsu** básico. | Meses de meditação (ou dias via Batismo, com risco de sequela grave). |
+| **2** | Treinado | **Ren** firme, **Gyo** nos olhos e início de **Shu**. | Meses a anos sob instrutor de guilda. |
+| **3** | Veterano | **Ko**, **Ken**, **En** curto e esboço do primeiro **Hatsu**. | Anos de treino específico na categoria natural e contratos reais. |
+| **4** | Mestre | **Hatsu** próprio com votos bem calibrados, **Ryu** fluido e **En** amplo. | Longos anos de disciplina extrema (como o treino de Biscuit) e lutas mortais. |
+| **5** | Lendário *(topo)* | Habilidade de patamar **Extremo**, capaz de virar combates inteiros. | Vida inteira de prática somada a talento raro ou voto gravíssimo. |
+
+`[adaptação]` **Ritmo na narração:** sem salto de anos; o Hatsu só nasce em cena após escolha de regra e preço real.
+
+## Raridade real
+- **Conhecimento oculto:** o Nen é mantido fora do olhar comum; a licença de caçador só abre a porta para o exame secreto.
+- **Potencial congênito:** a taxa de aprendizado e o teto máximo nascem com a pessoa. Prodígios como **Gon e Killua** representam um em dez milhões; casos de talento mais modesto ainda levam anos para o básico.
+- **Risco do Batismo:** despertar à força aleija ou mata quem não tem físico e talento incomuns.
+- **Especialização:** surge quase só por herança ou circunstância extrema de vida; não se treina do zero.
+- **Exorcistas de Nen:** menos de dez no mundo inteiro conseguem remover uma maldição de **Nen pós-morte**.
+- **Ferimentos graves** (mutilações severas) interrompem o fluxo de aura na região afetada.
+
+## Quem afeta quem — Vital e Contratos
+Alinhado ao [guia das 12 culturas](/docs/lore/codex/mundo/doze-universos-e-tripulacao.md#3-quem-afeta-quem-naturezas-de-energia) `[adaptação]` e à Hunterpedia:
+
+- **Vital (`Nen`):** fere corpos físicos e matéria com grande precisão. Contra **maldições e entidades amaldiçoadas**, alcança **apenas em parte** `[adaptação]` — golpes concentrados em **Ko** ou habilidades voltadas a exorcismo têm resultado melhor.
+- **Contra Espírito (`Haki` / `Reiatsu`):** vontade de topo atravessa ou pressiona a aura; contra Logia, Nen comum não garante toque sólido como Haki `[adaptação]`.
+- **Contra Chakra, Mana e Ki:** disputam em leitura, volume e condição; um voto bem amarrado vira vantagem contra adversário mais bruto.
+- **Anulações próprias:** **Zetsu** desliga a defesa de aura do próprio corpo; **voto quebrado** apaga ou pune a habilidade; **Ko** deixa o resto do corpo desprotegido.
+- **Outras anulações `[adaptação]`:** **Kairouseki** não desliga Nen; **Anti-Magia** só corta Mana; **Selo Shinobi** não afeta Nen (ele só sela chakra e maldição).
+
+## Personagens — West Blue e Grand Line
+Alinhado a [`personagens-das-obras.md`](/docs/lore/codex/personagens/_catalogo-das-obras.md#26-hunter-x-hunter-guildas-de-caçadores--contratos) (fora da região-base, só por boato ou evento raro):
+
+| Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
+|---|---|---|---|---|---|
+| Leorio Paradinight | Médico/Combatente | Nen (est. 2) | C | West Blue | Quer ser médico de graça para quem não pode pagar. |
+| Wing | Especialista/Professor | Nen (est. 3) | B | West Blue | Mestre de Nen que ensina com paciência e severidade. |
+| Gon Freecss | Combatente/Lutador | Nen (est. 3) | B | Grand Line | Garoto de ilha procurando o pai caçador. |
+| Killua Zoldyck | Vigia/Infiltrador | Nen (est. 4, raio) | A | Grand Line | Herdeiro fugido de uma família de assassinos. |
+| Kurapika | Especialista/Caçador | Nen (est. 4, correntes) | A | Grand Line | Último de um clã; caça quem roubou os olhos do seu povo. |
+| Feitan Portor | Combatente/Lutador | Nen (est. 4) | A | Grand Line | Torturador da Trupe Fantasma; quanto mais apanha, pior fica. |
+| Biscuit Krueger | Especialista/Professor | Nen (est. 4) | S | Grand Line | Mestra que parece criança; caçadora de joias. |
+| Hisoka Morow | Combatente/Duelista | Nen (est. 4) | S | Grand Line | Mágico que caça lutadores fortes por diversão. |
+
+## Personagens — Novo Mundo
+Figuras de topo das guildas e famílias do Novo Mundo:
+
+| Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
+|---|---|---|---|---|---|
+| Silva Zoldyck | Vigia/Assassino | Nen (est. 5) | SS | Novo Mundo | Chefe da família de assassinos, numa montanha murada. |
+| Chrollo Lucilfer | Capitão/Ladrão | Nen (est. 5, livro) | SS | Novo Mundo | Líder da Trupe Fantasma; rouba habilidades. |
+| Ging Freecss | Especialista/Arqueólogo | Nen (est. 5) | SS | Novo Mundo | Caçador de renome que some quando é procurado. |
+| Isaac Netero | Especialista/Mestre | Nen (est. 5) | SSS | Novo Mundo | Velho presidente das guildas, mais rápido que a oração. |
+
+## Fontes
+Textos em paráfrase própria, baseados nas páginas oficiais da Hunterpedia:
+- Hunterpedia — [Nen](https://hunterxhunter.fandom.com/wiki/Nen)
+- Hunterpedia — [Ten](https://hunterxhunter.fandom.com/wiki/Ten)
+- Hunterpedia — [Zetsu](https://hunterxhunter.fandom.com/wiki/Zetsu)
+- Hunterpedia — [Ren](https://hunterxhunter.fandom.com/wiki/Ren)
+- Hunterpedia — [Hatsu](https://hunterxhunter.fandom.com/wiki/Hatsu)
+- Hunterpedia — [Ken](https://hunterxhunter.fandom.com/wiki/Ken)
+- Hunterpedia — [Vows and Limitations](https://hunterxhunter.fandom.com/wiki/Vows_and_Limitations)

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "cajado-de-latao-de-vigia",
+    "nome": "Cajado de Latão de Vigia",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/reinos-de-grimorios.md",
+    "aparencia": "Haste longa de madeira clara bem lixada vista inteira na diagonal, com ponteira cônica de latão trabalhado e pequeno gancho recurvado logo abaixo para suspender lanterna. Parte central escurecida pelo toque constante de mãos. Repousa sozinho sobre tábuas escuras de madeira sob luz morna lateral, sem letras nem gravuras.",
+    "arquivo": null
+  },
+  {
+    "id": "adaga-de-ferro-fosco-de-biblioteca",
+    "nome": "Adaga de Ferro Fosco de Biblioteca",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/reinos-de-grimorios.md",
+    "aparencia": "Adaga curta e grossa de metal negro-acinzentado áspero que quase não reflete brilho, vista inteira em diagonal. Guarda reta simples de ferro opaco e cabo envolto firmemente em couro cru claro amarrado sem nó solto. Sem runas nem texto. Repousa sozinha sobre pergaminho envelhecido e madeira escura sob luz lateral suave.",
+    "arquivo": null
+  },
+  {
+    "id": "prendedor-de-lombada-de-odair",
+    "nome": "Prendedor de Lombada de Odair",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/reinos-de-grimorios.md",
+    "aparencia": "Grampo largo de encadernação feito de duas barras pesadas de madeira escura unidas por hastes e borboletas de latão gastas pelo uso. Pequenos vestígios secos de cola clara nas frestas internas. Objeto inteiro visto em três quartos sobre madeira escura de bancada, acompanhado por folhas limpas presas, sem qualquer escrita.",
+    "arquivo": null
+  },
+  {
+    "id": "compasso-de-pendulo-de-ponte",
+    "nome": "Compasso de Pêndulo de Ponte",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/reinos-de-grimorios.md",
+    "aparencia": "Arco semicircular de latão polido com pequenos riscos de medição sem números visíveis, preso a um prumo estreito de chumbo em forma de gota por cordão fino. Cantos suavemente desgastados pelo bolso. Objeto inteiro e sozinho sobre pergaminho amarelado e madeira escura sob luz clara lateral, sem letras nem marcações legíveis.",
+    "arquivo": null
+  },
+  {
+    "id": "mel-de-trigo-e-canela-de-forno",
+    "nome": "Mel de Trigo e Canela de Forno",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/reinos-de-grimorios.md",
+    "aparencia": "Pote bojudo de vidro grosso transparente com tampa de madeira encaixada e barbante amarrado no gargalo. Interior cheio de mel âmbar escuro brilhante com dois paus inteiros de canela visíveis em suspensão. Sem rótulo nem escrita. Repousa sozinho sobre pergaminho claro e tábua escura iluminado por luz morna acolhedora.",
+    "arquivo": null
+  },
+  {
+    "id": "infusao-de-trevo-seco",
+    "nome": "Infusão de Trevo Seco",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/reinos-de-grimorios.md",
+    "aparencia": "Latinha baixa de estanho cinza escovado com tampa redonda apoiada aberta ao lado, repleta de folhas secas verde-escuras bem prensadas em pequenos discos. Superfície simples sem adesivos, letras nem marcas gravadas. Objeto centralizado inteiro sobre pergaminho envelhecido e madeira escura, iluminado suavemente por luz quente lateral.",
+    "arquivo": null
+  },
+  {
+    "id": "balsa-de-velas-pintadas",
+    "nome": "Balsa de Velas Pintadas",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/reinos-de-grimorios.md",
+    "aparencia": "Jogo dobrado de velas leves de linho fino parcialmente estendido na diagonal, pintado em faixas largas limpas de azul-claro e dourado fosco. Bordas costuradas com cabos finos e ilhós pequenos de latão opaco, sem brasões nem letras. Objeto inteiro sobre madeira escura de cais sob iluminação clara de dia.",
+    "arquivo": null
+  },
+  {
+    "id": "marcador-de-pagina-em-metal-escuro",
+    "nome": "Marcador de Página em Metal Escuro",
+    "tipo": "item",
+    "fonte": "docs/lore/codex/itens/culturas/reinos-de-grimorios.md",
+    "aparencia": "Tira estreita, fina e retangular de metal negro áspero sem brilho, com pequeno furo na ponta superior atravessado por um cordão curto de tecido cinza desfiado. Textura levemente porosa e arestas gastas, sem letras nem símbolos gravados. Repousa sozinho na diagonal sobre pergaminho aberto limpo e madeira escura.",
+    "arquivo": null
+  }
+]

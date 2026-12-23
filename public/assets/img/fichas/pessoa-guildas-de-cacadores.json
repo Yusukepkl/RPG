@@ -1,0 +1,66 @@
+[
+  {
+    "id": "celio-furtado",
+    "nome": "Célio Furtado",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Idoso baixo e de tronco firme, pele clara manchada de sol, bigode branco espesso, cabelo grisalho penteado para trás e expressão desconfiada bem-humorada. Veste camisa clara de colarinho aberto, colete marrom de alfaiate e óculos de aro fino. Segura uma pequena balança de latão e uma moeda polida pronta para testar numa pedra. Fundo claro de banca de mercado com tecidos e pesos de latão.",
+    "arquivo": null
+  },
+  {
+    "id": "monica-braga",
+    "nome": "Mônica Braga",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Mulher de trinta e seis anos, alta e de postura rígida, pele morena, cabelo castanho-escuro preso num rabo apertado e olhar atento que mede quem entra. Veste blazer curto vinho sobre blusa branca, calça preta e avental pequeno de bilheteria com bolsa de moedas. Apoia as duas mãos sobre um maço de bilhetes impressos num balcão de madeira. Fundo de entrada de arena clara sob sol diurno.",
+    "arquivo": null
+  },
+  {
+    "id": "pietro-lemos",
+    "nome": "Pietro Lemos",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Menino de onze anos, magro e esperto, pele parda clara, cabelo castanho encaracolado e sorriso largo cheio de energia. Veste camiseta cinza simples, bermuda larga azul, tênis gastos e bolsa pequena de pano a tiracolo. Segura uma vassoura leve de cabo curto num braço e uma ficha redonda de lata entre os dedos. Fundo iluminado de arquibancada de pedra vazia com bandeirinhas coloridas.",
+    "arquivo": null
+  },
+  {
+    "id": "zilda-tavares",
+    "nome": "Zilda Tavares",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Mulher de cinquenta e nove anos, magra e elegante na simplicidade, pele clara, cabelos grisalhos longos presos com grampo de metal e olhar preciso. Veste blusa verde-escura de mangas arregaçadas, avental preto de couro fino e lupa de latão pendurada no pescoço por cordão. Segura um paninho de linho limpando a lente perto de uma pedra bruta. Fundo de oficina de joalheria com vitrine iluminada.",
+    "arquivo": null
+  },
+  {
+    "id": "hugo-paiva",
+    "nome": "Hugo Paiva",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Homem atlético de trinta e dois anos, pele negra clara, cabelo raspado curto, sobrancelhas grossas e expressão séria e prática. Veste camiseta branca justa, calça escura leve e jaleco curto sem mangas manchado de iodo. Segura uma lata seca com rolo de faixas limpas e um frasco de álcool de limpeza. Fundo de pequena sala de enfermaria simples com maca de madeira e janela clara.",
+    "arquivo": null
+  },
+  {
+    "id": "raissa-melo",
+    "nome": "Raíssa Melo",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Adolescente de dezesseis anos, corpo ágil e ombros fortes de remar, pele morena-escura, tranças finas presas para trás e olhar decidido. Veste camisa clara de algodão dobrada nos cotovelos, colete impermeável amarelo-desbotado e bermuda escura. Carrega um tubo de bambu vedado a cera preso nas costas e segura um remo leve de madeira. Fundo claro de trapiche pequeno com botes amarrados.",
+    "arquivo": null
+  },
+  {
+    "id": "evandro-cordeiro",
+    "nome": "Evandro Cordeiro",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Homem atarracado de quarenta e oito anos, pele clara queimada de mar, barba grisalha curta e boné de lã escura gasto sobre olhos espertos. Veste camisa listrada desbotada, colete cinza grosso e calça dobrada na canela. Apoia uma mão no cabo do remo e faz gesto discreto com a outra indicando o assento. Fundo de doca de pedra antiga com corrente grossa e luz de tarde.",
+    "arquivo": null
+  },
+  {
+    "id": "marli-guedes",
+    "nome": "Marli Guedes",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/guildas-de-cacadores.md",
+    "aparencia": "Mulher firme de quarenta e cinco anos, corpo largo e postura inabalável, pele clara avermelhada, cabelo ruivo-escuro preso com lenço e olhar direto sem paciência para briga. Veste blusa clara de algodão, colete escuro abotoado e avental comprido de linho. Segura um pano limpo e encosta a mão numa placa lisa de latão na entrada. Fundo de salão aconchegante de estalagem de madeira com mesas arrumadas.",
+    "arquivo": null
+  }
+]

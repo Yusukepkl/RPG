@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Mapa de One Piece e dificuldade por região (REGION_DIFFICULTY, módulo 01).
-// Confere as faixas de rank de cada região, as ilhas das 12 tradições (docs/lore/mapa-e-ilhas.md),
+// Confere as faixas de rank de cada região, as ilhas das 12 tradições (docs/lore/codex/ilhas/mapa-e-ilhas.md),
 // a Ilha dos Homens-Peixe e o Inferno como lugares, as rotas novas e a migração dos nomes antigos de cultura.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -163,7 +163,7 @@ t('MAP-08 saves antigos: nomes das 7 culturas viram as 12 tradições', () => {
 });
 
 t('MAP-09 outros bandos ficam no rank da região onde atuam', () => {
-  const out = run(sb, `(typeof OTHER_CREWS_CATALOG !== 'undefined' ? OTHER_CREWS_CATALOG : generateOtherCrewsCatalog()).filter(c => {
+  const out = run(sb, `(typeof OTHER_CREWS_CATALOG !== 'undefined' ? OTHER_CREWS_CATALOG : LIVING_CREWS_600).filter(c => {
     const r = regionRankRange(c.sea); const i = RANK_TIERS.indexOf(c.tier);
     return i < RANK_TIERS.indexOf(r.min) || i > RANK_TIERS.indexOf(r.max);
   }).map(c => c.id + ':' + c.sea + ':' + c.tier)`);

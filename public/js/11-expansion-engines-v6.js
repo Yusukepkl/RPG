@@ -2888,10 +2888,10 @@
   }
 
   function fruitPoolByType(type) {
-    const src = type === 'Logia' ? (typeof _MYTHIC_LOGIA_65 !== 'undefined' ? _MYTHIC_LOGIA_65 : [])
-      : type === 'Zoan' ? (typeof _MYTHIC_ZOAN_70 !== 'undefined' ? _MYTHIC_ZOAN_70 : [])
-        : (typeof _MYTHIC_PARAMECIA_65 !== 'undefined' ? _MYTHIC_PARAMECIA_65 : []);
-    return src.map(([name, desc]) => ({ name, desc, type }));
+    // Frutas míticas do códex único (MYTHIC_FRUITS_200), sem a linha de custo que o catálogo acrescenta.
+    const tipo = type === 'Logia' ? 'Logia Mítica' : (type === 'Zoan' ? 'Zoan Mítica' : 'Paramecia Mítica');
+    const src = typeof MYTHIC_FRUITS_200 !== 'undefined' ? MYTHIC_FRUITS_200 : [];
+    return src.filter(f => f.type === tipo).map(f => ({ name: f.name, desc: String(f.desc || '').replace(/\s*Custo: [^]*$/, ''), type }));
   }
 
   /**
@@ -7666,7 +7666,7 @@
   // ---------------------------------------------------------------------------
   // ARCOS 2 A 5, CATÁSTROFE E SUPERNOVAS (UVP_ARCS) — Pacote A5
   // ---------------------------------------------------------------------------
-  // docs/lore/arcos-2-a-5-e-a-catastrofe.md; dados e contas puras no módulo 02 (ARC_*). Os arcos 2 a 4
+  // docs/lore/codex/mundo/arcos-2-a-5-e-a-catastrofe.md; dados e contas puras no módulo 02 (ARC_*). Os arcos 2 a 4
   // são livres: o diretor planta sementes e nunca trava nem empurra. O arco 5 é fixo no que acontece
   // (C1 a C8) e livre em onde, quando e como: quem sai do caminho não é puxado de volta, o mundo segue
   // sem ele e a notícia o alcança. A forma das sementes e dos marcos vem da fama do bando (ARC_PATHS). Estado em enginesV6.arcs. Escrita só em transação;

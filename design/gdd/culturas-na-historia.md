@@ -53,12 +53,14 @@ Ajudar também soma 1 com as culturas aliadas e tira 1 das que têm rixa.
 96 civis (8 por cultura), com idade, ofício e rotina. Aparecem no porto, nunca em boato.
 
 ## Formato dos dados
-- Marco: `[cultura, número, título, região, figuras, textos]`. Textos: `at` (ilha fixa, opcional), `boato`, `sinal`,
+Moram no códex único (`docs/lore/codex/README.md`) e chegam ao jogo por `npm run codex`: coleções `CULTURE_MILESTONES`
+(`culturas/<cultura>/marcos-no-jogo.md`), `CULTURE_EVENTS` (`eventos-no-jogo.md`) e `WORLD_FOLK` (`personagens/`).
+- Marco: `{ key, culture, n, title, region, figures, t }`. Textos em `t`: `at` (ilha fixa, opcional), `boato`, `sinal`,
   `antes: [se o anterior acabou melhor, se acabou pior]`, `padrao`/`melhor`/`pior: [texto, efeitos]`,
   `ajudar`/`atrapalhar: [rótulo, risco, preço, prosa, extra]`, `lucrar: [rótulo, risco, prosa]`, `assistir: [rótulo, prosa]`.
-- Evento: `[cultura, alcance, título, regiões, figuras ou anfitrião, textos]`. Textos: `sinal` e `a`/`b`/`c: [rótulo, risco, preço, prosa, laço, efeitos]`.
+- Evento e festa: `{ id, culture, scope, title, regions, figures, t }`. Textos em `t`: `sinal` e `a`/`b`/`c: [rótulo, risco, preço, prosa, laço, efeitos]`.
 - No texto, `{ilha}` é o lugar e `{1}` a primeira figura. "de {1}" contrai sozinho.
-- Efeitos: `shock:tipo:força`, `heat:facção:n`, `people:facção:n`, `pact:facção|facção`, `fora:figura`, `ferido:figura` (30 dias), `paz`, `paga`, `alegria`.
+- Efeitos, em lista: `shock:tipo:força`, `heat:facção:n`, `people:facção:n`, `pact:facção|facção`, `fora:figura`, `ferido:figura` (30 dias), `paz`, `paga`, `alegria`.
 - `cultureDataIntegrity()` confere tudo.
 
 ## Casos de borda

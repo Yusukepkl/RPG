@@ -1,0 +1,82 @@
+[
+  {
+    "id": "godot",
+    "nome": "Godot",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Homem idoso robusto de pele queimada pelo calor da forja, cabelo grisalho ralo preso em lenço escuro, barba curta manchada de cinza e braços muito fortes. Veste camisa pesada arregaçada sob avental de couro grosso chamuscado, segurando um martelo largo sobre a bigorna de ferro. Ao fundo, o interior quente de uma mina abandonada iluminada pelo brilho laranja da brasa.",
+    "arquivo": null
+  },
+  {
+    "id": "rickert",
+    "nome": "Rickert",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Adolescente magro de pele clara, cabelo loiro curto desalinhado e olhos castanhos vivos de engenheiro. Veste camisa clara arregaçada, suspensórios de couro e calça de oficina manchada de óleo escuro, limpando graxa da testa com o dorso da mão enquanto segura uma chave metálica. Ao fundo, uma oficina cheia de molas, tábuas desenhadas e ferramentas presas na parede de pedra.",
+    "arquivo": null
+  },
+  {
+    "id": "pippin",
+    "nome": "Pippin",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Homem imenso e extremamente largo de pele morena clara, rosto redondo sereno, olhos quase fechados e cabelo preto curto espesso. Veste armadura simples de placas gastas sobre casaco acolchoado escuro e capa de couro, cruzando os braços grossos com um aceno silencioso de cabeça. Ao fundo, o pátio de lama congelada diante de muralhas cinzentas sob fumaça de fogueira.",
+    "arquivo": null
+  },
+  {
+    "id": "judeau",
+    "nome": "Judeau",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Jovem ágil e esguio de pele clara, cabelo castanho-avermelhado preso numa mecha curta atrás, sorriso calmo e olhar atento. Veste colete leve de couro marrom sobre camisa clara e calça de viagem com bolsa lateral cheia de pequenas facas lisas, girando uma delas entre os dedos sem olhar. Ao fundo, uma tenda mercenária de pano escuro com lanternas acesas sob neve fina.",
+    "arquivo": null
+  },
+  {
+    "id": "casca",
+    "nome": "Casca",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Jovem mulher atlética de pele morena dourada, cabelo preto muito curto desfiado e olhos castanhos firmes. Veste armadura simples de aço escuro sobre túnica vinho com capa vermelha nos ombros, apoiando a mão no cabo da espada presa à cintura de queixo erguido. Ao fundo, o alto de uma muralha de pedra cinzenta batida pelo vento frio da tarde.",
+    "arquivo": null
+  },
+  {
+    "id": "serpico",
+    "nome": "Serpico",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Homem jovem alto e magro de pele clara, cabelo loiro claro liso em franja longa e sorriso irônico de olhos quase sempre semicerrados. Veste túnica verde-oliva leve com capa esverdeada esvoaçante presa nos ombros e espada fina de esgrima na cintura, ajeitando o manto com leveza. Ao fundo, uma encosta de rochas úmidas onde o vento levanta folhas claras sob sol pálido.",
+    "arquivo": null
+  },
+  {
+    "id": "griffith",
+    "nome": "Griffith",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Jovem adulto muito esguio de pele alva, cabelos prateados longos e ondulados caindo sobre os ombros e olhos azul-claros muito calmos. Veste armadura branca ornamentada sem texto sobre capa azulada longa de viagem, afastando uma mecha clara do rosto com expressão serena. Ao fundo, a sacada de pedra clara de um castelo mirando torres e céu aberto ao entardecer.",
+    "arquivo": null
+  },
+  {
+    "id": "guts",
+    "nome": "Guts",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Homem adulto muito alto e extremamente musculoso de pele bronzeada, cabelo preto muito curto com mecha branca discreta, maxilar quadrado e olho direito fechado por cicatriz antiga. Veste capa escura gasta sobre armadura negra de placas com um antebraço esquerdo inteiramente metálico, apoiando um espadão enorme de ferro bruto no ombro. Ao fundo, uma encosta nevada com lâminas enferrujadas fincadas no chão.",
+    "arquivo": null
+  },
+  {
+    "id": "nosferatu-zodd",
+    "nome": "Nosferatu Zodd",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Figura descomunal e musculosa de pele morena cinzenta, olhos amarelos ferozes, cabelo preto eriçado e dois longos chifres curvos saindo da testa sob grandes asas dobradas escuras. Veste tanga rústica de couro grosso e faixas escuras nos punhos, cruzando os braços enormes com expressão pesada de desafio. Ao fundo, um desfiladeiro de basalto negro coberto por névoa vermelha fria.",
+    "arquivo": null
+  },
+  {
+    "id": "cavaleiro-da-caveira",
+    "nome": "Cavaleiro da Caveira",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/fortalezas-ferro-negro.md",
+    "aparencia": "Armadura antiga completa de placas cinza-escuras modelada em forma de crânio e ossos articulados, capa esfarrapada escura ao vento e coroa simples de espinhos metálicos. Montado sobre um cavalo negro revestido de metal escuro, mantém o corpo perfeitamente imóvel com a espada longa apoiada na sela. Ao fundo, uma planície de cinzas sob halo vermelho opaco sem lua.",
+    "arquivo": null
+  }
+]

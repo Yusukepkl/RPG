@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Textos fixos do narrador (sem IA) seguem docs/lore/narrador-tom-e-falas.md: a prosa do
+// Textos fixos do narrador (sem IA) seguem docs/lore/codex/guias/narrador-tom-e-falas.md: a prosa do
 // Narrador não traz número (fora de aspas), porcentagem, nós, hPa, código interno (NPC-001, EVT-001, GL-013),
 // nem palavra de sistema ("cena", "arco", "motor", "nível", "rank", "Iniciativa própria").
 // O resultado mecânico da ação (dano, pista, reputação) fica no registro da cena.

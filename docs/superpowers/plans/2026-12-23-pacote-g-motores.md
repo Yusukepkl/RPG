@@ -6,7 +6,7 @@ Execução nativa, em etapas, na branch `jhonatan/project-thread-ve0z96` (saída
 
 **Arquitetura:** nada de motor novo em paralelo: cada recurso volta para o dono da fatia (NPC, mundo vivo, poder, oficina, procedural) e entra no jogo pela cena (07) ou pela tela da área (08). O áudio ganha um contexto único com ganhos reais, em 06, e só escuta o barramento.
 
-**Spec:** pedido do Jhon de 2026-12-20 (memória do projeto e PR 7: "G | Verificar os 79 motores um a um e reconstruir os que não funcionam"); `docs/audio/trilha-e-efeitos-sonoros.md`, seções 3, 8, 9, 11 e 14; `docs/lore/personagens-das-obras.md`, seções 3 e 4.
+**Spec:** pedido do Jhon de 2026-12-20 (memória do projeto e PR 7: "G | Verificar os 79 motores um a um e reconstruir os que não funcionam"); `docs/audio/trilha-e-efeitos-sonoros.md`, seções 3, 8, 9, 11 e 14; `docs/lore/codex/personagens/_catalogo-das-obras.md`, seções 3 e 4.
 
 ## Como foi verificado
 Cada global `UVP_*` foi ligada numa campanha nova em VM; a função principal foi chamada e comparado o que devolve com o que muda no estado. Depois, cada função pública foi procurada no código do jogo. Resultado: 83 globais, 807 funções públicas, 347 sem uso no jogo, quase todas nos blocos antigos do módulo 03.

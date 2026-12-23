@@ -6,9 +6,9 @@ Execução nativa, em etapas, na branch `jhonatan/project-thread-nxwcge` (saída
 
 **Meta:** as 12 culturas passam a ter história própria que anda sozinha: marcos no relógio do mundo, eventos no porto, personagens que aparecem, lembram e ajudam nos arcos, notícia, narrador e códex.
 
-**Arquitetura:** dados e contas puras no fim de `02`; motor `UVP_CULTURE_ENGINE` em `11`, com fatia `enginesV6.cultures`; opções e sinais em `07`; painel do Mundo em `08`; capítulo do códex em `09`. Nenhum arquivo JS novo, nenhuma dependência nova.
+**Arquitetura:** textos no códex único (`docs/lore/codex`), regras e contas puras no fim de `02`; motor `UVP_CULTURE_ENGINE` em `11`, com fatia `enginesV6.cultures`; opções e sinais em `07`; painel do Mundo em `08`; capítulo do códex em `09`. Nenhum arquivo JS novo, nenhuma dependência nova.
 
-**Spec:** regra 3 do Jhon (2026-12-20); `docs/lore/textos/marcos-culturas/`, `eventos-culturas/`, `festas-culturas/`, `pessoas-culturas/`, `lacos-culturas.md`; `docs/lore/narrador-tom-e-falas.md`; ADR-0003 e ADR-0008.
+**Spec:** regra 3 do Jhon (2026-12-20); `docs/lore/codex/culturas/` (marcos, eventos, festas, laços) e `docs/lore/codex/personagens/`; `docs/lore/narrador-tom-e-falas.md`; ADR-0003 e ADR-0008.
 
 ## Decisões
 - **One Piece** já tem os 24 marcos do Chapéu de Palha. Ganha só os 6 eventos. As outras 11 culturas ganham 6 marcos e 6 eventos cada.
@@ -27,7 +27,7 @@ Execução nativa, em etapas, na branch `jhonatan/project-thread-nxwcge` (saída
 - Escrita só em transação; ação passa por `playerGate`; sorteio só pela semente; prosa sem número, rank ou código.
 - Save antigo sem a fatia abre igual; marcos com dia já passado são resolvidos em silêncio, sem enchente de manchetes.
 - IA só escreve prosa.
-- Não editar `docs/lore/textos/`.
+- Texto de mundo só no códex único; no código, regras e números.
 
 ## Interfaces
 - 02: `CULTURE_TUNING`, `CULTURE_COSTS`, `CULTURE_SHORT_NAMES`, `CULTURE_MILESTONES`, `CULTURE_EVENTS`, `cultureSchedule(seedKey)`, `cultureOutcomeWeights({prev, act, absent})`, `cultureText(text, vars)`, `cultureDataIntegrity()`.

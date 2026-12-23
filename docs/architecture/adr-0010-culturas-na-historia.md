@@ -8,7 +8,7 @@
 ## Contexto
 
 Só o bando do Chapéu de Palha tinha marcos no relógio do mundo. As outras 11 culturas eram etiqueta de ilha e de
-personagem. Os textos de `docs/lore/textos/` dão tema, elenco e lugar, mas vários marcos seguiam de perto arcos
+personagem. Os textos de `docs/lore/codex/` dão tema, elenco e lugar, mas vários marcos seguiam de perto arcos
 famosos e supunham sempre o mesmo fim do marco anterior.
 
 ## Decisão
@@ -23,7 +23,9 @@ famosos e supunham sempre o mesmo fim do marco anterior.
 6. **Eventos e festas pelo passo da cena**, com folga e sem repetir evento. Festa tem calendário.
 7. **Pessoas comuns no mesmo banco de NPCs** (`common: true`), fora dos boatos e das aparições raras. Pessoa comum que
    tem poder nos textos entra sem poder até o pacote de poderes.
-8. **Um motor, `UVP_CULTURE_ENGINE` (11), dono de `enginesV6.cultures`.** Telas leem só `view()`, que mostra apenas o que
+8. **O texto mora no códex único.** Marcos, eventos, festas e pessoas são coleções do códex, só do mestre no caso dos
+   marcos e eventos, para o narrador e a tela não contarem o fim antes. No código ficam regras, preços e pesos.
+9. **Um motor, `UVP_CULTURE_ENGINE` (11), dono de `enginesV6.cultures`.** Telas leem só `view()`, que mostra apenas o que
    já chegou ao navio.
 
 ## Alternativas recusadas

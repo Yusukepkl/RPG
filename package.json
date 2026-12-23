@@ -10,6 +10,7 @@
     "preview": "vite preview",
     "clean": "rm -rf dist server.js",
     "lint": "tsc --noEmit",
+    "codex": "node scripts/codex/gerar-codex-json.mjs",
     "test": "node scripts/run-all-tests.mjs"
   },
   "dependencies": {

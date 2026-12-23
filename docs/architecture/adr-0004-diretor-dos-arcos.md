@@ -1,7 +1,7 @@
 # ADR-0004: Um diretor para os arcos 2 a 5 e um códex que cresce na partida
 
 - **Status:** Accepted (2026-12-22)
-- **Contexto:** auditoria técnica, Pacote A5. Desenho em `docs/lore/arcos-2-a-5-e-a-catastrofe.md`;
+- **Contexto:** auditoria técnica, Pacote A5. Desenho em `docs/lore/codex/mundo/arcos-2-a-5-e-a-catastrofe.md`;
   plano em `docs/superpowers/plans/2026-12-22-pacote-a5-arcos-2-a-5.md`.
 
 ## Contexto
