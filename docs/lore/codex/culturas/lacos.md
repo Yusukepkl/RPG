@@ -466,6 +466,7 @@
 **Troca:** Templos compram correntes grossas para o Mirante e carne defumada; fortalezas compram cápsulas de carga e bálsamo.
 **Pelas costas:** "Mercenário do norte só luta por prata e ainda chama treino honesto de brincadeira."
 **Cena de porto:** Na Cratera do Punho do Céu, uma costureira de quimonos reforça o casaco de um veterano do norte que torce o nariz para a poeira vermelha.
+**História do laço:** Pouca conversa, porém admiração pela teimosia física que aguenta golpe bruto.
 
 ## Ilhas-Templo de Ki × Oficinas da Troca
 **Tom:** aliança
@@ -473,6 +474,7 @@
 **Troca:** Templos compram molas de aço, engrenagens e balanças; oficinas compram seda celeste e cápsulas para transporte leve.
 **Pelas costas:** "Pessoal das oficinas passa o dia curvado na bancada e precisa aprender a esticar a coluna."
 **Cena de porto:** Na Ilhota do Casco de Tartaruga, uma consertadora de cápsulas testa um lote de molas trazido por uma barqueira do Porto das Próteses.
+**História do laço:** Engenheiros da Capital do Oeste trocam peças e cálculos com mestres de latão.
 
 ## Ilhas-Templo de Ki × Atóis dos Despertos
 **Tom:** aliança
@@ -480,6 +482,7 @@
 **Troca:** Templos compram peixe fresco, redes e barcos sem metal; atóis compram arroz farto, cápsulas usadas e seda celeste.
 **Pelas costas:** "No Sino Dourado ninguém pergunta o que você tem no sangue — só se aguenta ficar de pé no tablado."
 **Cena de porto:** No Porto do Sino Dourado, um ajudante de água entrega um cantil gelado a um menino do Atol da Maré Rasa assistindo ao treino.
+**História do laço:** Acolhida otimista e falta de preconceito criam boas parcerias nos portos.
 
 ## Ilhas-Templo de Ki × Portos de Detetives
 **Tom:** comércio
@@ -487,6 +490,7 @@
 **Troca:** Templos compram tinta de impressão, apitos de juiz e café forte; portos compram cápsulas de carga e espetinhos temperados.
 **Pelas costas:** "Repórter do Porto de Cobre sempre tenta inventar escândalo onde só houve soco bem dado."
 **Cena de porto:** Na Ilha do Gasômetro, um engraxate vende edições extras sobre a final do torneio para marujos recém-chegados do leste.
+**História do laço:** Cientistas e detetives comparam pistas sobre sobras do antigo Laço Vermelho.
 
 ## Fortalezas do Ferro Negro × Oficinas da Troca
 **Tom:** comércio
@@ -592,3 +596,12 @@
 **Pelas costas:** "Os soldados de lá falam alto nas rondas, mas seguram a linha até o sol nascer."
 **Cena de porto:** Ao lado de lanternas roxas no cais, um espadachim de haori xadrez divide pêssego seco com uma patrulheira de Ionia.
 **História do laço:** Uma defesa conjunta contra feras da noite salvou duas vilas pesqueiras na mesma madrugada.
+
+## TKI-LAC-runeterra — Ilhas-Templo de Ki × Runeterra
+`cultura: Ilhas-Templo de Ki (Dragon Ball) · par: Runeterra · coleção: KI_LACOS`
+**Tom:** respeito
+**Motivo:** Lutadores de Ionia e da Capital do Oeste admiram a coragem aberta e o treino incessante dos templos de Ki.
+**Troca:** Intercâmbio de ligas leves, cartas náuticas altas, técnicas de equilíbrio e receitas fartas de porto.
+**Pelas costas:** "Os mestres de lá comem por três, mas levantam de qualquer queda sorrindo."
+**Cena de porto:** Num pátio aberto sob sol firme, um aluno de quimono laranja cumpre saudações diante de um viajante de Ionia.
+**História do laço:** Um torneio amistoso num verão calmo selou laço de admiração sincera entre os dois povos.

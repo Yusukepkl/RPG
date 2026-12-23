@@ -21,7 +21,7 @@ Lista de conferência: `docs/lore/codex/guias/_culturas-inventario.md` (`2.040` 
 | 5 | Dojôs da Lâmina Espiritual (`dojos-lamina-espiritual` / `DOJ`) | 170 / 170 | 90 / 90 | Concluído |
 | 6 | Guildas de Caçadores (`guildas-de-cacadores` / `CAC`) | 170 / 170 | 90 / 90 | Concluído |
 | 7 | Serras da Respiração (`serras-da-respiracao` / `SER`) | 170 / 170 | 90 / 90 | Concluído |
-| 8 | Ilhas-Templo de Ki (`ilhas-templo-ki` / `TKI`) | 0 / 170 | 0 / 90 | Pendente |
+| 8 | Ilhas-Templo de Ki (`ilhas-templo-ki` / `TKI`) | 170 / 170 | 90 / 90 | Concluído |
 | 9 | Fortalezas do Ferro Negro (`fortalezas-ferro-negro` / `FER`) | 0 / 170 | 0 / 90 | Pendente |
 | 10 | Oficinas da Troca (`oficinas-da-troca` / `OFI`) | 0 / 170 | 0 / 90 | Pendente |
 | 11 | Atóis dos Despertos (`atois-dos-despertos` / `ATO`) | 0 / 170 | 0 / 90 | Pendente |
@@ -42,10 +42,11 @@ Lista de conferência: `docs/lore/codex/guias/_culturas-inventario.md` (`2.040` 
   - *Dojôs da Lâmina Espiritual:* **Reiatsu** toca o imaterial (fere maldições e Logia), dano permanente em **Bankai** quebrado, **Kidō** com tempo de encantamento, **Fullbring** ligado ao objeto afetivo e zonas perigosas (`DOJ-ZNP-las-noches-dunas`, `DOJ-ZNP-garganta-entre-mares`, `DOJ-ZNP-portoes-do-inferno-almas`).
   - *Guildas de Caçadores:* **Voto quebrado** desliga o próprio Hatsu, **Zetsu** desliga apenas a própria aura (não a do inimigo), **Selo Shinobi** nunca afeta Nen, **En** como rede de percepção espacial e zonas perigosas (`CAC-ZNP-litoral-do-continente-proibido`, `CAC-ZNP-palacio-das-formigas`, `CAC-ZNP-ninho-da-calamidade-bruma`).
   - *Serras da Respiração:* `respiracao` puramente física/pulmonar (sem magia elemental real), espada **Nichirin** / areia solar, veneno de **glicínia**, **Marca Solar** com custo corporal severo e zonas perigosas (`SER-ZNP-castelo-infinito-dobras`, `SER-ZNP-pantano-das-luas-altas`, `SER-ZNP-caverna-da-glicinia-negra`).
+  - *Ilhas-Templo de Ki:* **Selo Shinobi** nunca afeta `ki`, detecção de presença não lê máquinas nem civis sem treino, **Semente Verde** rara de recuperação e zonas perigosas (`TKI-ZNP-sala-do-tempo-branco`, `TKI-ZNP-vale-dos-imperadores-ki`, `TKI-ZNP-atol-da-celula-arena`).
 
-## Testes rodados (último lote: Lote 7 — Serras da Respiração)
+## Testes rodados (último lote: Lote 8 — Ilhas-Templo de Ki)
 
-- `npm run codex`: `9.987` entradas, hash `ede7751fac9b7a1d`.
+- `npm run codex`: `10.166` entradas, hash `b12bde084c3091b8`.
 - `node scripts/test-codex-unico.mjs`: `8/8 APROVADOS`.
 - `node scripts/test-culturas.mjs`: `27/27 testes passaram`.
-- `audit_culturas12.py --lote serras-da-respiracao`: `inv=170 faltando=0 fichas_exp=90`, `0 erros`.
+- `audit_culturas12.py --lote ilhas-templo-ki`: `inv=170 faltando=0 fichas_exp=90`, `0 erros`.

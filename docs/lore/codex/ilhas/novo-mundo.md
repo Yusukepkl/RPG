@@ -3707,6 +3707,10 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 **Marca visível:** As paredes vermelhas da cratera ainda guardam marcas redondas de impactos antigos e vento cortante.
 **Discordância:** Os estudiosos discutem se o peso do chão vem do minério sob a ilha ou de algum golpe antigo que abriu a cratera.
 **Ditado local:** "Quem aguenta ficar de pé na Cratera já ganhou metade da luta."
+**Subcultura:** Clãs Guerreiros das Encostas do Leste
+**Clima:** Vento seco levantando poeira clara sobre bordas de pedra vitrificada
+**Vizinhos e rotas:** Trecho temido do Novo Mundo evitado por barcos de carga lenta
+**Rivalidades:** Guerreiros locais desafiam qualquer capitão forte que ancora perto
 
 ## COR-ILH-pais-de-wano-porto-kuri — Porto Kuri (Costas Fechadas de Wano)
 `mar: Novo Mundo · cultura: Corsários (One Piece) · subcultura: Reino Samurai de Wano · tier: S–SS · tipo: ilha · coleção: CORSARIOS_ILHAS`
@@ -3847,3 +3851,13 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 **Clima e vizinhos:** Ar frio imóvel e céu limpo de estrelas frias.
 **Rivalidades:** Inimiga jurada das patrulhas de glicínia e dos Pilares.
 **Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Doma
+
+## TKI-ILH-pico-dos-guerreiros-sul — Pico dos Guerreiros do Sul
+`mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · subcultura: Clãs Guerreiros das Encostas do Leste · tier: S–SSS · tipo: ilha · coleção: KI_ILHAS`
+**Autoridade:** Guerreiros veteranos e chefes de clã
+**Economia:** Aço bruto, peles fortes e treinos pesados
+**Conflito atual:** Orgulho inflamado provoca duelos frequentes por quase nada.
+**História:** Cadeia de rochas avermelhadas erguidas acima de nuvens baixas e enseada dura.
+**Clima e vizinhos:** Vento forte seco durante o dia e noites frias estreladas.
+**Rivalidades:** Atrito recorrente com a frota do imperador frio.
+**Fonte:** adaptacao/ilhas-templo-ki

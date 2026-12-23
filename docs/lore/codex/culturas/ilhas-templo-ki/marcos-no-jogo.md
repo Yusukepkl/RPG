@@ -92,3 +92,67 @@
 [mestre] **Lucrar 3:** O morro lota. Ninguém lá em cima conversa.
 [mestre] **Assistir 2:** Navios velhos, uma cidade, uma estrada. Depois a água volta e guarda tudo.
 <!-- dados: {"_col":"CULTURE_MILESTONES","_ord":41,"key":"7-6","culture":7,"n":6,"title":"O dia em que o mar prendeu o ar","region":"Novo Mundo","figures":["CAN-GOKU","CAN-VEGETA","CAN-MR-SATAN","CAN-PICCOLO"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["paz"]],"melhor":["§Fim melhor 1",["paz"]],"pior":["§Fim pior 1",["shock:ataque:9","ferido:CAN-PICCOLO"]],"ajudar":["Dar a mão e respirar com todo mundo","Dá um cansaço que não é do corpo","dia","§Ajudar 4"],"atrapalhar":["Espalhar que é golpe dos templos","O mar não lê panfleto","nome","§Atrapalhar 4","paga"],"lucrar":["Vender lugar no morro mais alto","Do morro se vê quem ficou embaixo","§Lucrar 3"],"assistir":["Subir no mastro e olhar o fundo do mar","§Assistir 2"]}} -->
+
+## TKI-MAR-01 — A Entrega de Leite da Ilha Kame
+`cultura: Ilhas-Templo de Ki (Dragon Ball) · região: East Blue · figuras: TKI-CAN-yajirobe, TKI-ORG-02 · coleção: KI_MARCOS`
+[mestre] **Boato:** Contam que pescadores de {ilha} apostaram um barril inteiro se os novos aprendizes conseguem subir a trilha sem quebrar garrafa.
+[mestre] **Sinal:** Caixas pesadas alinham-se na areia de {ilha}; {1} resmunga comendo arroz enquanto {2} amarra alças nos cascos.
+[mestre] **Fim padrão 1:** Os alunos entregam metade intacta em {ilha} e riem juntos tomando sopa quente.
+[mestre] **Fim melhor 1:** {1} resolve ajudar no fim da subida em {ilha}, e todas as casas bebem leite fresco.
+[mestre] **Fim pior 1:** Um tropeço derruba a carga em {ilha}, obrigando todos a limpar as pedras cedo.
+[mestre] **Ajudar 1:** Carregar duas caixas pesadas até a parte alta da ladeira
+[mestre] **Ajudar 4:** As pernas tremem depois mas a risada geral recompensa o suor.
+[mestre] **Atrapalhar 1:** Trocar uma placa de trilha mandando pelo caminho mais longo
+[mestre] **Atrapalhar 4:** A pegadinha cansa todo mundo e arranca bronca justa do velho.
+[mestre] **Lucrar 1:** Cobrar aposta entre os pescadores curiosos do cais
+[mestre] **Lucrar 3:** O ganho fecha limpo mas irrita quem perdeu moedas na praia.
+[mestre] **Assistir 1:** Sentar na sombra do coqueiro vendo a subida
+[mestre] **Assistir 2:** Dá para ver que até treino bobo molda base firme.
+
+## TKI-MAR-02 — A Feira de Cápsulas da Capital
+`cultura: Ilhas-Templo de Ki (Dragon Ball) · região: Grand Line · figuras: TKI-CAN-androide-18, TKI-ORG-12 · coleção: KI_MARCOS`
+[mestre] **Boato:** Mercadores anunciaram amostra aberta de novos propulsores leves no cais de {ilha}.
+[mestre] **Sinal:** Tendas claras ocupam o píer de {ilha}; {1} cruza os braços avaliando preços enquanto {2} testa o motor.
+[mestre] **Fim padrão 1:** Os técnicos vendem metade das peças em {ilha} encerrando o dia sem briga.
+[mestre] **Fim melhor 1:** {1} barra um sabotador discreto em {ilha}, garantindo feira limpa e elogios.
+[mestre] **Fim pior 1:** Uma peça mal apertada solta fumaça em {ilha}, assustando os visitantes.
+[mestre] **Ajudar 1:** Apoiar o alinhamento dos barcos na doca de teste
+[mestre] **Ajudar 4:** O trabalho rápido ganha peças extras úteis para bordo.
+[mestre] **Atrapalhar 1:** Mexer nas chaves antes da hora só por curiosidade
+[mestre] **Atrapalhar 4:** O apito alto para o evento e irrita os engenheiros.
+[mestre] **Lucrar 1:** Revender combustível limpo para quem ficou na fila
+[mestre] **Lucrar 3:** O lucro sai fácil enquanto a praça esvazia devagar.
+[mestre] **Assistir 1:** Observar o brilho das hélices encostado no muro
+[mestre] **Assistir 2:** Mostra como engenho civil ajuda tanto quanto força pura.
+
+## TKI-MAR-03 — O Replantio do Arquipélago Verde
+`cultura: Ilhas-Templo de Ki (Dragon Ball) · região: Grand Line · figuras: TKI-CAN-dende, TKI-ORG-17 · coleção: KI_MARCOS`
+[mestre] **Boato:** Viajantes trazem notícia de que as vilas de {ilha} convocaram mutirão para plantar brotos jovens.
+[mestre] **Sinal:** Cestos cheios de mudas aguardam na praia de {ilha}; {1} abençoa a terra úmida enquanto {2} abre covas certas.
+[mestre] **Fim padrão 1:** Metade do campo brota firme em {ilha} apesar da chuva passageira.
+[mestre] **Fim melhor 1:** {1} salva as nascentes antigas em {ilha}, devolvendo cor clara às lagoas.
+[mestre] **Fim pior 1:** Saqueadores assustam o grupo em {ilha}, atrasando o plantio inteiro.
+[mestre] **Ajudar 1:** Trazer água limpa dos poços altos para regar as mudas
+[mestre] **Ajudar 4:** O ombro pesa bastante mas o sorriso calmo dos anciões paga tudo.
+[mestre] **Atrapalhar 1:** Passar correndo com carga pesada pisando nas bordas
+[mestre] **Atrapalhar 4:** O descuido fecha o porto para embarques futuros.
+[mestre] **Lucrar 1:** Cobrar caro por sementes trazidas de longe
+[mestre] **Lucrar 3:** A bolsa enche mas deixa clima frio na aldeia.
+[mestre] **Assistir 1:** Acompanhar em silêncio sentado junto ao lago
+[mestre] **Assistir 2:** Cada muda plantada mostra como a vila escolhe paz acima de raiva.
+
+## TKI-MAR-04 — O Desafio do Vale Seco
+`cultura: Ilhas-Templo de Ki (Dragon Ball) · região: Novo Mundo · figuras: TKI-CAN-trunks-do-norte, TKI-ORG-25 · coleção: KI_MARCOS`
+[mestre] **Boato:** Navegadores juram ver clarões breves riscando as nuvens acima dos paredões de {ilha}.
+[mestre] **Sinal:** Poeira quente sobe limpa em {ilha}; {1} ajusta a espada nas costas enquanto {2} alerta barcos lentos.
+[mestre] **Fim padrão 1:** O duelo termina em empate exausto em {ilha}, e ambos recuam em respeito.
+[mestre] **Fim melhor 1:** {1} afasta uma patrulha hostil em {ilha} salvando os batedores presos.
+[mestre] **Fim pior 1:** O estrondo solta pedras na encosta de {ilha}, fechando a enseada por dias.
+[mestre] **Ajudar 1:** Ajudar a afastar os botes leves da queda de pedras
+[mestre] **Ajudar 4:** A manobra limpa evita cascos rachados na praia.
+[mestre] **Atrapalhar 1:** Provocar ainda mais gritaria incentivando golpe pesado
+[mestre] **Atrapalhar 4:** A poeira fecha a vista forçando fuga sem rumo.
+[mestre] **Lucrar 1:** Cobrar passagem segura fora da linha do vento
+[mestre] **Lucrar 3:** O ganho fecha bem mas irrita os mais velhos do cais.
+[mestre] **Assistir 1:** Ficar firme na borda de pedra olhando o clarão
+[mestre] **Assistir 2:** Sente-se no peito o peso real de quem rompe limites ali.

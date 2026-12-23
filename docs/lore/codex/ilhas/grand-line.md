@@ -4196,3 +4196,33 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Clima e vizinhos:** Fumaça leve e vento firme quase o dia inteiro.
 **Rivalidades:** Disputa prática entre pressa comercial e segurança de passageiros.
 **Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Mugen_Train
+
+## TKI-ILH-capital-do-oeste-capsula — Capital do Oeste (Cais Cápsula)
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · subcultura: Patrulheiros e Oficinas da Capital do Oeste · tier: B–S · tipo: ilha · coleção: KI_ILHAS`
+**Autoridade:** Diretoria civil e engenheiros da Corporação Cápsula
+**Economia:** Barcos rápidos, oficinas, cápsulas e pesquisa
+**Conflito atual:** Competição industrial intensa e tentativas ocasionais de furtar projetos.
+**História:** Cais limpo cheio de prédios claros arredondados, hangares amplos e jardins.
+**Clima e vizinhos:** Clima temperado claro com ventos suaves vindos do canal.
+**Rivalidades:** Desconfiança permanente contra sobras do antigo Exército Laço Vermelho.
+**Fonte:** dragonball.fandom.com/wiki/West_City
+
+## TKI-ILH-arquipelago-namek-verde — Arquipélago Namek Verde
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · subcultura: Aldeias Verdes do Arquipélago Namek · tier: A–SS · tipo: ilha · coleção: KI_ILHAS`
+**Autoridade:** Patriarcas sábios das vilas
+**Economia:** Plantas aquáticas, resinas curativas e água limpa
+**Conflito atual:** Medo antigo de frotas gananciosas tentando tomar suas relíquias.
+**História:** Ilhotas gramadas de tom verde-água com casas brancas arredondadas e lagoas claras.
+**Clima e vizinhos:** Brisa quente serena e águas límpidas quase imóveis.
+**Rivalidades:** Recusa violência sem motivo mas defende vizinhos com coragem calma.
+**Fonte:** dragonball.fandom.com/wiki/Namek
+
+## TKI-ILH-ilha-dos-androides-ferro — Ilha dos Androides de Ferro
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · subcultura: Patrulheiros e Oficinas da Capital do Oeste · tier: A–SS · tipo: ilha · coleção: KI_ILHAS`
+**Autoridade:** Guardas florestais calmos e técnicos aposentados
+**Economia:** Reservas naturais e oficinas de manutenção
+**Conflito atual:** Caçadores furtivos tentam invadir o refúgio de animais raros.
+**História:** Ilha verde de mata intacta com velhos armazéns de metal cobertos de hera.
+**Clima e vizinhos:** Chuva leve frequente e dias frescos agradáveis.
+**Rivalidades:** Protegida firmemente contra contrabandistas de bichos e sucatas.
+**Fonte:** dragonball.fandom.com/wiki/Monster_Island

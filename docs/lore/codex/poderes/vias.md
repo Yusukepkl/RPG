@@ -771,3 +771,45 @@
 **Limite:** Exige porte robusto e domínio absoluto de ritmo respiratório contínuo.
 **Quem usa:** Gyomei Himejima.
 **Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Stone_Breathing
+
+## TKI-VIA-escola-kame-ondas — Escola Kame de Ondas
+`sistema: ki · cultura: Ilhas-Templo de Ki (Dragon Ball) · raridade: comum · coleção: KI_VIAS`
+**Resumo:** Reúne o próprio Ki nas palmas e o libera em rajadas lineares de impacto limpo.
+**Limite:** Cansa os pulmões se disparado sem ritmo calmo de postura.
+**Quem usa:** Goku, Mestre Kame, Kuririn e Gohan.
+**Fonte:** dragonball.fandom.com/wiki/Turtle_School
+
+## TKI-VIA-escola-garca-ar — Escola Garça do Ar
+`sistema: ki · cultura: Ilhas-Templo de Ki (Dragon Ball) · raridade: incomum · coleção: KI_VIAS`
+**Resumo:** Prioriza leveza aérea, disparos finos de precisão e leitura fria de fraquezas.
+**Limite:** Exige concentração firme sob vento forte em campo aberto.
+**Quem usa:** Tenshinhan e antigos alunos.
+**Fonte:** dragonball.fandom.com/wiki/Crane_School
+
+## TKI-VIA-estilo-namek-regenerar — Estilo Namek de Vigor e Cura
+`sistema: ki · cultura: Ilhas-Templo de Ki (Dragon Ball) · raridade: rara · coleção: KI_VIAS`
+**Resumo:** Canaliza reservas internas para alongar alcance, estancar feridas leves e resistir.
+**Limite:** Recuperar membros machucados drena quase toda a energia de uma vez.
+**Quem usa:** Piccolo, Dende e Kami-Sama.
+**Fonte:** dragonball.fandom.com/wiki/Namekians
+
+## TKI-VIA-controle-de-ki-oculto — Controle de Ki Oculto
+`sistema: ki · cultura: Ilhas-Templo de Ki (Dragon Ball) · raridade: incomum · coleção: KI_VIAS`
+**Resumo:** Reduz ou esconde a própria assinatura vital para evitar ser sentido de longe.
+**Limite:** Exige disciplina constante; raiva súbita denuncia a posição na hora.
+**Quem usa:** Trunks do Norte, Piccolo e Kuririn.
+**Fonte:** dragonball.fandom.com/wiki/Ki_Control
+
+## TKI-VIA-artes-do-bastao — Artes do Bastão e Luta Livre
+`sistema: ki · cultura: Ilhas-Templo de Ki (Dragon Ball) · raridade: comum · coleção: KI_VIAS`
+**Resumo:** Combina acrobacias, esquiva ágil e uso preciso de bastão de madeira reforçada.
+**Limite:** Alcance depende do equipamento e sofre contra rajadas pesadas.
+**Quem usa:** Goku jovem, Yajirobe e Videl.
+**Fonte:** dragonball.fandom.com/wiki/Power_Pole
+
+## TKI-VIA-combate-por-gravidade — Treino de Carga e Gravidade
+`sistema: ki · cultura: Ilhas-Templo de Ki (Dragon Ball) · raridade: rara · coleção: KI_VIAS`
+**Resumo:** Endurece ossos e reflexos usando pesos extremos até romper limites físicos antigos.
+**Limite:** Sem descanso e comida farta, causa lesão grave antes do resultado.
+**Quem usa:** Vegeta, Goku e Bardock.
+**Fonte:** dragonball.fandom.com/wiki/Gravity_Training

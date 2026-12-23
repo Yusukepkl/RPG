@@ -624,6 +624,10 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, os guerreiros das ruí
 **Marca visível:** Os azulejos rachados na beira do pátio redondo ainda lembram o impacto daquela luta antiga.
 **Discordância:** Lá embaixo juram que o templo guarda segredos do começo do mundo; os guardiões dizem que só guarda silêncio e treino duro.
 **Ditado local:** "Quem sobe a Torre levando orgulho desce sem fôlego."
+**Subcultura:** Templo da Torre e Santuário Celeste
+**Clima:** Ar fino fresco acima das nuvens com luz dourada quase constante
+**Vizinhos e rotas:** Acesso vertical raro nas Ilhas do Céu ligado à Base de Korin
+**Rivalidades:** Guardas barram quem sobe sem calma ou buscando apenas vantagem fácil
 
 ## atlas-ilha-nuvem-da-tormenta-de-vento-atelie-dos-dials — Ilha-Nuvem da Tormenta de Vento (Ateliê dos Dials)
 `mar: Ilhas do Céu · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -686,6 +690,10 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, os guerreiros das ruí
 **Marca visível:** Os elos novos de ferro brilhando no meio das correntes enferrujadas mostram onde a laje foi presa de volta.
 **Discordância:** Alguns acham que as pedras flutuam por causa do minério escuro; os aprendizes acreditam que é o próprio vento circular que as segura.
 **Ditado local:** "Olha onde pisa: aqui o chão acaba antes do passo."
+**Subcultura:** Templo da Torre e Santuário Celeste
+**Clima:** Céu muito aberto com rajadas firmes limpando a poeira das lajes
+**Vizinhos e rotas:** Ponto elevado das Ilhas do Céu usado para meditação silenciosa
+**Rivalidades:** Debate antigo entre monges solitários e navegadores curiosos
 
 ## atlas-ilha-cais-do-balao-de-seda-mercado-dos-descidos — Ilha-Cais do Balão de Seda (Mercado dos Descidos)
 `mar: Ilhas do Céu · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -748,6 +756,10 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, os guerreiros das ruí
 **Marca visível:** Os mastros de ferro derretidos nas pontas ainda cercam o abrigo para puxar os raios silenciosos para longe do telhado.
 **Discordância:** Os sentinelas juram que o silêncio dos raios é sinal de ar raro; marinheiros que passam longe acham que há algo vivo dormindo na nuvem.
 **Ditado local:** "Raio que não faz barulho é o que pega distraído."
+**Subcultura:** Patrulheiros e Oficinas da Capital do Oeste
+**Clima:** Nuvens escuras paradas soltando faíscas mudas sem trovão alto
+**Vizinhos e rotas:** Faixa perigosa nas rotas altas exigindo casco leve e atenção firme
+**Rivalidades:** Pilotos disputam quem cruza o trecho mais rápido sem perder a bússola
 
 ## atlas-forte-das-correntes-frias-anel-de-quarentena-norte — Forte das Correntes Frias (Anel de Quarentena Norte)
 `mar: Portal do Inferno · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -1531,3 +1543,30 @@ Códex: `MYS-001`, `EVT-006`
 **História:** Gruta profunda onde crescem espécies raras de glicínia escura usadas em antídotos.
 **Fonte:** adaptacao/serras-da-respiracao
 [mestre] **Segredo:** As flores negras perdem veneno se colhidas apenas depois do orvalho secar.
+
+## TKI-ZNP-sala-do-tempo-branco — Sala do Tempo Branco
+`mar: Ilhas do Céu · cultura: Ilhas-Templo de Ki (Dragon Ball) · zona: Zona Perigosa · tier: S · coleção: KI_ZONAS`
+**Autoridade:** Vigiada pelos guardiões do Templo Celeste.
+**Perigo ambiental:** Planície branca quase infinita de neblina parada onde o cansaço físico pesa dobrado e o calor varia brusco.
+**Criaturas e eventos:** Criaturas envolvidas: Condor da Torre. Eventos: perda de orientação, exaustão de treino e teste de disciplina.
+**História:** Câmara ritual antiga no alto das nuvens reservada apenas a quem busca preparo intenso.
+**Fonte:** dragonball.fandom.com/wiki/Hyperbolic_Time_Chamber
+[mestre] **Segredo:** Ficar além do limite sem suprimentos leva à perda total do senso de distância da porta.
+
+## TKI-ZNP-vale-dos-imperadores-ki — Vale dos Imperadores de Ki
+`mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · zona: Zona Perigosa · tier: SSS · coleção: KI_ZONAS`
+**Autoridade:** Sem bandeira firme; cobrado por tropas renegadas.
+**Perigo ambiental:** Crateras profundas marcadas por pressão bruta, tempestades secas e vento carregando faíscas.
+**Criaturas e eventos:** Criaturas envolvidas: Saibaiman Verde e Macaco Gigante da Lua. Eventos: desafio de elite, queda de pedra e resgate.
+**História:** Antigo campo de batalha que jamais recuperou vegetação completa.
+**Fonte:** adaptacao/ilhas-templo-ki
+[mestre] **Segredo:** A lua cheia amplifica instintos perigosos nas tribos solitárias do fundo do vale.
+
+## TKI-ZNP-atol-da-celula-arena — Atol da Arena Fechada
+`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · zona: Zona Perigosa · tier: SS · coleção: KI_ZONAS`
+**Autoridade:** Interditado apenas por boias de aviso antigas.
+**Perigo ambiental:** Anel de pedra lisa cercado por correntes violentas onde golpes passados deixaram rachaduras fundas.
+**Criaturas e eventos:** Criaturas envolvidas: Tubarão de Torneio e Serpente da Estrada. Eventos: duelo clandestino, vento súbito e resgate.
+**História:** Cenário árido onde ocorreu um dos confrontos mais temidos da geração atual.
+**Fonte:** dragonball.fandom.com/wiki/Cell_Games_Arena
+[mestre] **Segredo:** As fundações de pedra guardam restos metálicos que ainda atraem curiosos da antiga milícia.

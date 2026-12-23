@@ -219,3 +219,21 @@
 **Virada do quinto estágio:** A marca final eleva cada forma além do limite comum, cobrando preço duro no corpo.
 **Sinal do dom:** O ar da noite clareia com vapor fino saindo quente dos ombros e da boca.
 **Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Demon_Slayer_Mark
+
+## TKI-EST-romper-do-limite — Rito do Limite Quebrado
+`sistema: ki · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_ESTAGIOS`
+**Estágios:** Fôlego Comum → Base Pesada → Salto do Casco → Aura Firme → Romper do Limite
+**Virada do terceiro estágio:** Carregar peso real sem atalho constrói força que não desaba no meio da batalha.
+**Virada do quarto estágio:** Falta segurar calma diante de adversário muito mais rápido sem perder o ritmo.
+**Virada do quinto estágio:** O quinto estágio exige coragem serena para proteger amigos mesmo exausto.
+**Sinal do dom:** O ar vibra leve e a poeira salta calma ao redor dos pés do lutador.
+**Fonte:** dragonball.fandom.com/wiki/Ki
+
+## TKI-EST-despertar-da-aura — Caminho da Aura Elevada
+`sistema: ki · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_ESTAGIOS`
+**Estágios:** Faísca Rasa → Controle Fino → Voo Estável → Rajada Plena → Aura Dourada
+**Virada do terceiro estágio:** Controlar a pressão antes de disparar evita esgotar energia no primeiro minuto.
+**Virada do quarto estágio:** Falta transformar emoção forte em foco claro sem cegar a visão.
+**Virada do quinto estágio:** No topo, a própria postura acalma tempestades curtas e inspira aliados cansados.
+**Sinal do dom:** O cabelo e as mangas balançam para cima mesmo sem brisa forte no pátio.
+**Fonte:** dragonball.fandom.com/wiki/Super_Saiyan

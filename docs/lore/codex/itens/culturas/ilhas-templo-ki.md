@@ -75,3 +75,237 @@
 **Falsificação:** Cópias de latão soam agudas e curtas, sem a vibração baixa que se sente no peito.
 **Quem procura:** Os juízes veteranos da Cratera e escolas de artes marciais do Novo Mundo.
 **Descrição:** "Um sino pequeno de ferro escurecido com cabo envolto em pano branco gasto. Um toque basta para o ar em volta parecer quieto por um segundo."
+
+## TKI-ITM-01 — Bastão Vermelho de Madeira
+`tipo: arma · sistema: ki · rank: A · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_ITENS`
+**Tipo:** arma
+**Sistema:** ki
+**Origem:** Montanha Paozu (Vales Verdes)
+**Quem usa:** Guerreiros acrobáticos.
+**Feito por:** Artesãos antigos
+**Efeito:** Bastão leve e resistente capaz de aguentar saltos e golpes pesados sem trincar.
+**Custo e limite:** Não dispara energia própria; depende do braço do dono.
+**Falsificação:** Madeira pintada comum racha na primeira queda forte.
+**Aparência:** Haste comprida reta laqueada em vermelho fosco com marcas suaves de uso na empunhadura.
+**Fonte:** dragonball.fandom.com/wiki/Power_Pole
+
+## TKI-ITM-02 — Semente Verde de Korin
+`tipo: consumivel · sistema: ki · rank: S · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_ITENS`
+**Tipo:** consumivel
+**Sistema:** ki
+**Origem:** Base de Korin (Pilar Alto)
+**Quem usa:** Guardiões e heróis.
+**Feito por:** Cultivo do templo
+**Efeito:** Devolve vigor e fecha cansaço extremo em instantes em caso de crise.
+**Custo e limite:** Raríssima; não substitui treino nem cura mal antigo.
+**Falsificação:** Feijão seco comum não cheira a seiva doce fresca.
+**Aparência:** Pequeno grão arredondado verde liso guardado dentro de bolsinha simples de tecido claro.
+**Fonte:** dragonball.fandom.com/wiki/Senzu_Bean
+
+## TKI-ITM-03 — Estojo Simples de Cápsulas
+`tipo: ferramenta · sistema: ki · rank: A · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_ITENS`
+**Tipo:** ferramenta
+**Sistema:** ki
+**Origem:** Capital do Oeste (Cais Cápsula)
+**Quem usa:** Exploradores e pilotos.
+**Feito por:** Corporação Cápsula
+**Efeito:** Acomoda caixas compactas de viagem com comida seca, tenda ou peças leves.
+**Custo e limite:** Umidade salgada pode travar a mola de abertura.
+**Falsificação:** Estojos baratos não têm trava metálica precisa.
+**Aparência:** Caixinha prateada arredondada com divisórias internas claras e fecho simples de botão.
+**Fonte:** dragonball.fandom.com/wiki/Capsule
+
+## TKI-ITM-04 — Radar Redondo de Pulso
+`tipo: ferramenta · sistema: ki · rank: B · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_ITENS`
+**Tipo:** ferramenta
+**Sistema:** ki
+**Origem:** Capital do Oeste (Cais Cápsula)
+**Quem usa:** Aventureiros e navegadores.
+**Feito por:** Engenheiros civis
+**Efeito:** Detecta sinais discretos de relíquias antigas ou boias emissoras próximas.
+**Custo e limite:** Interferência forte na nuvem tempestuosa distorce a agulha.
+**Falsificação:** Vidro simples sem ponteiro luminoso não mostra direção.
+**Aparência:** Mostrador redondo branco com aro fino de metal e botão superior simples de latão.
+**Fonte:** dragonball.fandom.com/wiki/Dragon_Radar
+
+## TKI-ITM-05 — Quimono Laranja de Treino
+`tipo: comum · sistema: ki · rank: D · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_ITENS`
+**Tipo:** comum
+**Sistema:** ki
+**Origem:** Ilha Kame do Coqueiro
+**Quem usa:** Discípulos da Tartaruga.
+**Feito por:** Costureiros locais
+**Efeito:** Leve e durável para longas sessões de corrida, entrega e luta aberta.
+**Custo e limite:** Não protege contra armas cortantes ou fogo intenso.
+**Falsificação:** Pano ralo desbota logo na primeira lavagem salgada.
+**Aparência:** Uniforme laranja forte dobrado limpo com faixa larga azul escura e punhos simples.
+**Fonte:** dragonball.fandom.com/wiki/Turtle_School
+
+## TKI-ITM-06 — Casco Pesado de Treino
+`tipo: ferramenta · sistema: ki · rank: C · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_ITENS`
+**Tipo:** ferramenta
+**Sistema:** ki
+**Origem:** Ilhota do Casco de Tartaruga
+**Quem usa:** Alunos iniciantes.
+**Feito por:** Mestres da praia
+**Efeito:** Peso amarrado às costas para fortalecer pernas e postura em caminhadas diárias.
+**Custo e limite:** Atrasa qualquer movimento rápido enquanto vestido.
+**Falsificação:** Casco pintado de papelão pesa quase nada ao levantar.
+**Aparência:** Grande casco curvo marrom escuro com alças grossas gastas de corda trançada.
+**Fonte:** dragonball.fandom.com/wiki/Turtle_Shell
+
+## TKI-ITM-07 — Botas Flexíveis de Luta
+`tipo: comum · sistema: ki · rank: D · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_ITENS`
+**Tipo:** comum
+**Sistema:** ki
+**Origem:** Porto do Sino Dourado
+**Quem usa:** Lutadores de torneio.
+**Feito por:** Sapateiros locais
+**Efeito:** Sola aderente excelente para equilibrar saltos sobre estacas e pisos lisos.
+**Custo e limite:** Gasta rápido em rochas vulcânicas quentes.
+**Falsificação:** Couro duro demais impede dobrar o pé.
+**Aparência:** Par de botas baixas escuras com amarração firme amarela e sola fina flexível.
+**Fonte:** adaptacao/ilhas-templo-ki
+
+## TKI-ITM-08 — Espada Larga de Caçador
+`tipo: arma · sistema: ki · rank: B · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_ITENS`
+**Tipo:** arma
+**Sistema:** ki
+**Origem:** Montanha Paozu (Vales Verdes)
+**Quem usa:** Viajantes e guardas.
+**Feito por:** Ferreiros rurais
+**Efeito:** Lâmina pesada prática para abrir trilhas em mata fechada e caça pesada.
+**Custo e limite:** Cansa braços destreinados após poucos minutos.
+**Falsificação:** Aço mole entorta ao bater em tronco duro.
+**Aparência:** Espada média robusta de lâmina larga polida, guarda simples e cabo forrado em couro marrom.
+**Fonte:** adaptacao/ilhas-templo-ki
+
+## TKI-ITM-09 — Faixa Branca de Peso
+`tipo: ferramenta · sistema: ki · rank: C · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_ITENS`
+**Tipo:** ferramenta
+**Sistema:** ki
+**Origem:** Pico dos Guerreiros do Sul
+**Quem usa:** Guerreiros veteranos.
+**Feito por:** Artesãos do leste
+**Efeito:** Tiras pesadas de pulso usadas para acostumar braços a movimentos velozes.
+**Custo e limite:** Sem tirar antes de nadar, puxa para baixo com força.
+**Falsificação:** Algodão puro comum não carrega lastro interno firme.
+**Aparência:** Par de munhequeiras grossas azuis escuras com costuras firmes e borda gasta.
+**Fonte:** adaptacao/ilhas-templo-ki
+
+## TKI-ITM-10 — Bolinho de Arroz de Viagem
+`tipo: consumivel · sistema: ki · rank: E · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_ITENS`
+**Tipo:** consumivel
+**Sistema:** ki
+**Origem:** Arena do Torneio Mundial
+**Quem usa:** Todo competidor.
+**Feito por:** Cozinhas de feira
+**Efeito:** Refeição rápida querida por lutadores entre uma luta e outra.
+**Custo e limite:** Seca depressa fora de folha úmida.
+**Falsificação:** Cheiro azedo denuncia arroz dormido.
+**Aparência:** Porção simples de bolinhos brancos triangulares com tira fina de alga escura.
+**Fonte:** adaptacao/ilhas-templo-ki
+
+## TKI-ITM-11 — Peixe Defumado da Praia
+`tipo: consumivel · sistema: ki · rank: E · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_ITENS`
+**Tipo:** consumivel
+**Sistema:** ki
+**Origem:** Ilha Kame do Coqueiro
+**Quem usa:** Marujos e discípulos.
+**Feito por:** Pescadores locais
+**Efeito:** Sustenta facilmente longas travessias ou manhãs inteiras de treino.
+**Custo e limite:** Salgado demais sem boa reserva de água.
+**Falsificação:** Cheiro rançoso denuncia conserva mal fechada.
+**Aparência:** Posta grossa de peixe dourado amarrada em papel oleado claro com barbante.
+**Fonte:** adaptacao/ilhas-templo-ki
+
+## TKI-ITM-12 — Nuvem Amarela de Fita
+`tipo: reliquia · sistema: ki · rank: A · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_ITENS`
+**Tipo:** reliquia
+**Sistema:** ki
+**Origem:** Torre do Vazio e do Templo Celeste
+**Quem usa:** Monges e jovens puros.
+**Feito por:** Lenda antiga
+**Efeito:** Símbolo raro de pureza lembrado em histórias de mensageiros velozes.
+**Custo e limite:** Recusa-se a ajudar quem carrega intenção egoísta.
+**Falsificação:** Algodão pintado não sustenta peso nem flutua.
+**Aparência:** Pequeno tufo sedoso dourado amarrado numa fita simples branca como lembrança ritual.
+**Fonte:** dragonball.fandom.com/wiki/Flying_Nimbus
+
+## TKI-ITM-13 — Esfera Âmbar de Lenda
+`tipo: reliquia · sistema: ki · rank: S · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_ITENS`
+**Tipo:** reliquia
+**Sistema:** ki
+**Origem:** Arquipélago Namek Verde
+**Quem usa:** Patriarcas e colecionadores.
+**Feito por:** Origem antiga
+**Efeito:** Peça rara cercada por cantos antigos que muitos reinos disputam.
+**Custo e limite:** Sozinha apenas brilha morno perto de outras; gera cobiça perigosa.
+**Falsificação:** Vidro alaranjado comum pesa leve demais e não aquece.
+**Aparência:** Esfera lisa âmbar translúcida do tamanho de uma maçã trazendo quatro estrelas discretas.
+**Fonte:** dragonball.fandom.com/wiki/Dragon_Ball
+
+## TKI-ITM-14 — Escudo Leve de Alumínio
+`tipo: peca_navio · sistema: ki · rank: B · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_ITENS`
+**Tipo:** peca_navio
+**Sistema:** ki
+**Origem:** Capital do Oeste (Cais Cápsula)
+**Quem usa:** Lanchas rápidas.
+**Feito por:** Engenheiros civis
+**Efeito:** Placa fina leve que reduz arrasto de vento e protege proa contra respingo.
+**Custo e limite:** Amassa fácil sob impacto de canhão pesado.
+**Falsificação:** Lata barata dobra só de apoiar o peso.
+**Aparência:** Chapa curva clara polida com rebites simples nas bordas e apoio traseiro.
+**Fonte:** adaptacao/ilhas-templo-ki
+
+## TKI-ITM-15 — Propulsor Compacto de Ar
+`tipo: peca_navio · sistema: ki · rank: A · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_ITENS`
+**Tipo:** peca_navio
+**Sistema:** ki
+**Origem:** Ilha dos Androides de Ferro
+**Quem usa:** Barcos de patrulha.
+**Feito por:** Técnicos civis
+**Efeito:** Auxilia manobras rápidas em enseadas apertadas sem poluir a água limpa.
+**Custo e limite:** Precisa limpeza mensal contra areia e sal.
+**Falsificação:** Caixa vazia não gira nem mesmo ao puxar a alavanca.
+**Aparência:** Cilindro curto de metal cinza claro com hélices protegidas e alça firme.
+**Fonte:** adaptacao/ilhas-templo-ki
+
+## TKI-ITM-16 — Óculos de Proteção de Piloto
+`tipo: ferramenta · sistema: ki · rank: D · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_ITENS`
+**Tipo:** ferramenta
+**Sistema:** ki
+**Origem:** Capital do Oeste (Cais Cápsula)
+**Quem usa:** Pilotos e mecânicos.
+**Feito por:** Oficina local
+**Efeito:** Protege olhos contra poeira, vento de proa e fumaça leve.
+**Custo e limite:** Lente riscada reduz visão noturna.
+**Falsificação:** Aro frágil solta no primeiro aperto.
+**Aparência:** Óculos redondos de aro escuro com lentes claras limpas e tira grossa marrom.
+**Fonte:** adaptacao/ilhas-templo-ki
+
+## TKI-ITM-17 — Sino Pequeno de Garça
+`tipo: ferramenta · sistema: ki · rank: C · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_ITENS`
+**Tipo:** ferramenta
+**Sistema:** ki
+**Origem:** Porto do Sino Dourado
+**Quem usa:** Mestres e instrutores.
+**Feito por:** Artesãos da montanha
+**Efeito:** Marca pausas de respiração e início de treinos coletivos no pátio.
+**Custo e limite:** Apenas sinal sonoro; não intimida monstros grandes.
+**Falsificação:** Latão fino soa opaco e racha fácil.
+**Aparência:** Pequeno sino dourado fosco com alça curva escura e badalo polido simples.
+**Fonte:** adaptacao/ilhas-templo-ki
+
+## TKI-ITM-18 — Garrafa Térmica de Campo
+`tipo: comum · sistema: ki · rank: E · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_ITENS`
+**Tipo:** comum
+**Sistema:** ki
+**Origem:** Vila Jingle (Encostas de Neve)
+**Quem usa:** Viajantes do frio.
+**Feito por:** Oficina do norte
+**Efeito:** Mantém caldo e chá quentes durante vigílias inteiras sob neve fina.
+**Custo e limite:** Tampa frouxa derrama líquido na mochila.
+**Falsificação:** Lata fina esfria em poucos minutos.
+**Aparência:** Garrafa metálica azulada fosca com tampa rosqueável que serve também de caneca.
+**Fonte:** adaptacao/ilhas-templo-ki

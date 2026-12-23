@@ -1,0 +1,386 @@
+[
+  {
+    "id": "TKI-CAN-trunks-do-norte",
+    "nome": "Trunks do Norte",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Jovem atlético de pele clara, cabelos lilases curtos repartidos ao meio, olhos azuis atentos, jaqueta azul curta com brasão simples no ombro sobre camisa escura e grande espada reta embainhada nas costas. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-CAN-chichi",
+    "nome": "Chi-Chi",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Mulher esguia de pele clara e postura determinada, cabelos pretos compridos presos em coque alto firme, vestido claro simples fechado até o pescoço com faixa vermelha e sapatos práticos. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-CAN-pual-e-oolong",
+    "nome": "Pual e Oolong",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Pequena dupla cômica de viajantes de praia reunindo um bichinho azul claro flutuante de orelhas compridas ao lado de um porquinho robusto de boné simples e camisa prática clara. Plano de meio-corpo limpo, foco claro nos detalhes da vestimenta, olhar atento para frente e ambiente discreto ao fundo.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-CAN-yajirobe",
+    "nome": "Yajirobe",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Homem baixo e robusto de pele clara, cabelos pretos longos bagunçados com faixa simples, túnica laranja gasta com listra escura, espada embainhada na cintura e bolsa de sementes verdes. Enquadramento frontal em meio-corpo, iluminação natural do horário local valorizando tecidos gastos, mãos e expressão calma.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-CAN-korin",
+    "nome": "Korin",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Pequeno felino branco robusto de bigodes compridos e olhos sábios serenos, apoiado em bastão fino de madeira clara diante de pilares altos e nuvens brancas calmas. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-CAN-dende",
+    "nome": "Dende",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Jovem de pele verde clara e pequenas antenas curvas na testa, orelhas pontudas atentas, túnica branca longa de gola alta com faixa vermelha e capa leve azulada sobre os ombros. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-CAN-kami-sama",
+    "nome": "Kami-Sama",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Ancião alto de pele verde enrugada, antenas finas na testa, túnica branca ampla com capa clara pesada e cajado curvo de madeira escura sob luz dourada limpa. Plano de meio-corpo limpo, foco claro nos detalhes da vestimenta, olhar atento para frente e ambiente discreto ao fundo.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-CAN-androide-18",
+    "nome": "Androide 18",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Mulher esguia de pele clara e expressão calma, cabelos loiros lisos na altura dos ombros, olhos azuis serenos, jaqueta jeans curta sobre camisa listrada e calça escura prática. Enquadramento frontal em meio-corpo, iluminação natural do horário local valorizando tecidos gastos, mãos e expressão calma.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-CAN-androide-17",
+    "nome": "Androide 17",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Homem esguio de pele clara e postura relaxada, cabelos pretos lisos na altura dos ombros repartidos ao meio, lenço alaranjado no pescoço, camisa escura de mangas compridas e cinto simples. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-CAN-androide-16",
+    "nome": "Androide 16",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Homem muito alto e largo de pele clara, cabelo ruivo curto em corte reto, olhos claros tranquilos, colete verde pesado sobre camisa preta e braçadeiras metálicas discretas. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-CAN-freeza-imperador",
+    "nome": "Freeza, o Imperador",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Figura esguia baixa de pele branca lisa com placas roxas brilhantes na cabeça e ombros, olhos vermelhos frios e longa cauda clara curva atrás diante de deck escuro metálico. Plano de meio-corpo limpo, foco claro nos detalhes da vestimenta, olhar atento para frente e ambiente discreto ao fundo.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-CAN-cell",
+    "nome": "Cell",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Figura alta e esguia de pele verde manchada em preto com duas asas escuras recolhidas nas costas, elmo angular alto na cabeça e postura arrogante diante de lajes claras rachadas. Enquadramento frontal em meio-corpo, iluminação natural do horário local valorizando tecidos gastos, mãos e expressão calma.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-CAN-majin-buu",
+    "nome": "Majin Buu",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Figura grande arredondada de pele rosada lisa, capa roxa escura esvoaçante, colete preto curto aberto e calças largas brancas com faixa dourada sob sol aberto de praça. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-CAN-nappa",
+    "nome": "Nappa",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Homem muito alto e musculoso de cabeça raspada, bigode preto espesso bem marcado, expressão irritadiça, armadura leve escura e clara de ombro aberto com faixa marrom na cintura. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-CAN-raditz",
+    "nome": "Raditz",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Homem alto e forte de cabelos pretos muito longos e espetados até a cintura, armadura leve marrom e escura sem mangas, botas práticas e visor fino transparente sobre um olho. Plano de meio-corpo limpo, foco claro nos detalhes da vestimenta, olhar atento para frente e ambiente discreto ao fundo.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-CAN-bardock",
+    "nome": "Bardock",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Homem atlético de pele curtida pelo sol, cabelos pretos espetados para os lados, cicatriz fina em cruz na bochecha, faixa vermelha gasta na testa e armadura leve escura. Enquadramento frontal em meio-corpo, iluminação natural do horário local valorizando tecidos gastos, mãos e expressão calma.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-CAN-goten",
+    "nome": "Goten",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Menino alegre de pele clara e olhos escuros vivos, cabelos pretos espetados bagunçados, quimono laranja simples bem coberto com faixa azul escura e botas baixas de pano em pátio verde. Enquadramento de meio-corpo firme, olhando quase de frente, com luz natural destacando rosto, mãos e roupa de serviço.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-CAN-broly",
+    "nome": "Broly",
+    "tipo": "personagem",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Homem imenso e muito musculoso de pele clara, cabelos pretos espetados desalinhados, cicatriz fina na bochecha, faixa verde-escura presa na cintura sobre calças escuras simples em encosta árida. Retrato em meio-corpo equilibrado, expressão natural sem exagero, postura relaxada e fundo simples do lugar onde atua.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ORG-01",
+    "nome": "Zeca Pescador",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Homem robusto de pele bronzeada, barba curta castanha, camisa clara aberta arregaçada e chapéu largo de palha gasto, segurando rede úmida junto a balde cheio na praia ensolarada de águas calmas. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ORG-02",
+    "nome": "Nilda Leiteira",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Mulher alegre de pele parda, cabelos pretos em rabo curto, avental claro limpo sobre blusa azul e mãos fortes apoiando grade de madeira cheia de garrafas na areia clara. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ORG-03",
+    "nome": "Geraldo Juiz",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Homem esguio de pele clara, óculos redondos finos, bigode aparado, terno claro simples bem passado com gravata escura e microfone de mão diante de arquibancada aberta e céu azul. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ORG-04",
+    "nome": "Cláudia Feirante",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Mulher de meia-idade de pele clara sardenta, cabelos castanhos presos em lenço verde, avental escuro e braços cheios segurando cesto largo de maçãs e peras silvestres sob toldo simples. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ORG-05",
+    "nome": "Edson Barqueiro",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Homem maduro de pele queimada pelo sal, cabelo grisalho curto, camisa cinza desbotada e boné azul gasto, segurando cabo grosso de amarração no trapiche ensolarado sobre mar manso. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ORG-06",
+    "nome": "Patrícia Cozinheira",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Jovem simpática de pele morena clara, cabelos cacheados presos sob lenço branco, avental laranja limpo sobre blusa clara, equilibrando bandeja de madeira fumegante sob toldo festivo colorido. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ORG-07",
+    "nome": "Arlindo Monge",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Homem magro de pele oliva, cabeça raspada, sobrancelhas grossas sérias, túnica verde-escura limpa com faixa preta e bastão curto apoiado junto a degraus largos de pedra clara. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ORG-08",
+    "nome": "Ivone Sapateira",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Senhora calma de pele clara, cabelos brancos presos em coque firme, óculos pequenos no nariz e avental marrom com ferramentas de couro diante de mesa clara de oficina. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ORG-09",
+    "nome": "Sérgio Caçador",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Homem alto de pele bronzeada, barba escura curta, colete de couro marrom sobre camisa clara e olhar atento, apoiando bastão simples no ombro junto a riacho limpo na mata. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ORG-10",
+    "nome": "Lílian Aprendiz",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Jovem atlética de pele retinta, cabelos crespos curtos em duas maria-chiquinhas, quimono laranja simples com faixa azul escura e sorriso cansado sob sol aberto da praia clara. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ORG-11",
+    "nome": "Márcio Técnico",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Rapaz esguio de pele clara, cabelos castanhos curtos com óculos redondos de proteção na testa, macacão azul claro manchado e chave metálica presa ao cinto em oficina limpa. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ORG-12",
+    "nome": "Simone Engenheira",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Mulher ágil de pele parda, cabelos pretos em coque alto com lápis preso, camisa branca sob colete cinza técnico e prancheta aberta diante de bancada metálica polida. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ORG-13",
+    "nome": "Rodolfo Piloto",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Homem maduro de pele queimada pelo vento, bigode grisalho aparado, jaqueta de aviador marrom fechada sobre camisa bege e óculos de aro escuro no pescoço sob céu cinzento. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ORG-14",
+    "nome": "Cíntia Guardiã",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Mulher forte de pele clara, cabelos castanho-avermelhados em trança longa, camisa verde-oliva prática com cinturão de ferramentas e botas altas de trilha diante de mata fechada úmida. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ORG-15",
+    "nome": "Humberto Mecânico",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Homem robusto de pele morena, cabelo preto curto com entradas, macacão cinza gasto com luvas grossas e lata pequena de óleo diante de galpão verde coberto de folhagens. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ORG-16",
+    "nome": "Talita Repórter",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Mulher jovem de pele clara, cabelos curtos escuros com chapéu leve creme, blusa azul clara sob jaqueta bege aberta e caderno pequeno com lápis no cais claro. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ORG-17",
+    "nome": "Noro Plantador",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Figura alta calma de pele verde clara, antenas finas curvas, túnica branca simples sem enfeites e pá leve de madeira apoiada no chão junto a lagoa cristalina. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ORG-18",
+    "nome": "Velo Curador",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Ancião sereno de pele verde enrugada, pequenas antenas finas na testa, capa clara leve sobre ombros estreitos e mãos longas segurando vaso branco simples diante de árvore jovem. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ORG-19",
+    "nome": "Kleberson Vigia",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Homem forte de pele retinta, cabeça raspada brilhante, colete azul escuro sobre camiseta clara e binóculo preso ao pescoço junto a paredão cinzento rachado sob céu claro. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ORG-20",
+    "nome": "Joice Monja",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Mulher serena de pele clara, cabelos pretos em coque liso, túnica branca longa com faixa dourada discreta e rolo fino de corda em mãos sobre laje clara. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ORG-21",
+    "nome": "Everaldo Guideiro",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Homem magro de pele bronzeada, barba branca rala, turbante claro simples sobre túnica bege larga e bastão liso apoiado diante de nuvens brancas baixas e horizonte limpo. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ORG-22",
+    "nome": "Marilda Botânica",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Senhora gentil de pele clara rosada, cabelos grisalhos em trança lateral, avental claro sobre túnica verde suave e regador de cobre apoiado em varanda alta ensolarada sobre nuvens. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ORG-23",
+    "nome": "Ítalo Lenhador",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Homem largo de pele rosada pelo frio, barba castanha cheia, casaco pesado marrom com gorro escuro de lã e machado simples apoiado junto a cabana baixa nevada. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ORG-24",
+    "nome": "Sueli Costureira",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Mulher madura de pele clara, cabelos castanhos presos em lenço vermelho grosso, casaco de lã cinza fechado e cachecol largo dobrado sobre banco simples diante de parede nevada. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ORG-25",
+    "nome": "Gael Guerreiro",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Homem alto musculoso de pele bronzeada, cabelos pretos curtos espetados, armadura leve escura de ombro aberto com faixa vermelha e luvas gastas diante de rocha avermelhada. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ORG-26",
+    "nome": "Rômulo Desertor",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Homem forte de pele oliva, cicatriz fina sobre sobrancelha, cabelo escuro comprido preso atrás e camisa cinza simples gasta apoiado junto a bote e rocha avermelhada. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ORG-27",
+    "nome": "Brenda Batedora",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Mulher atlética de pele parda, cabelos pretos curtos sob lenço areia, capa leve marrom e cantil grosso preso ao cinto diante de céu claro seco sobre crateras. Retrato de meio-corpo no ambiente cotidiano de trabalho, postura franca, expressão natural e iluminação suave da região.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ORG-28",
+    "nome": "Clodoaldo Sentinela",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Homem maduro de pele curtida pelo sol, bigode grosso escuro, casaco reforçado cáqui com gola alta e pano cinza no pescoço junto a paredão seco poeirento. Enquadramento de meio-corpo limpo, rosto e mãos bem visíveis, com fundo simples coerente com o clima local.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ORG-29",
+    "nome": "Fabiana Mensageira",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Jovem ágil de pele clara, cabelos loiro-escuros em rabo sob gorro azul grosso, jaqueta acolchoada escura e mochila impermeável diante de pinheiros e trilha branca nevada. Plano de meio-corpo cotidiano, luz diurna natural valorizando tecidos gastos, avental ou ferramentas simples da profissão.",
+    "arquivo": null
+  },
+  {
+    "id": "TKI-ORG-30",
+    "nome": "Ademar Ferreiro",
+    "tipo": "pessoa",
+    "fonte": "docs/lore/codex/personagens/ilhas-templo-ki.md",
+    "aparencia": "Homem forte de pele retinta, braços largos brilhando de suor, avental escuro grosso gasto e tenaz metálica apoiada junto a pequeno sino de latão em pátio claro. Enquadramento de meio-corpo descontraído, olhar atento para frente, postura habitual e fundo discreto do porto local.",
+    "arquivo": null
+  }
+]

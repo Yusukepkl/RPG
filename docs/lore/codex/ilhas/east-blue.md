@@ -3154,6 +3154,10 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Kuro manda pela mansã
 **Marca visível:** A rachadura funda no centro do pátio de pedra continua lá, usada como linha de partida nos treinos.
 **Discordância:** Os moradores brigam se a ilha tem forma de casco de tartaruga de verdade ou se o nome veio da teimosia de quem mora nela.
 **Ditado local:** "Pedra pequena não faz barulho, mas derruba gigante distraído."
+**Subcultura:** Escola da Tartaruga e Ilhas de Praia
+**Clima:** Sol forte quase o ano inteiro com brisa mansa de mar morno
+**Vizinhos e rotas:** Ponto alegre no East Blue ligado à Ilha Kame e ao Porto do Sino Dourado
+**Rivalidades:** Discípulos novos apostam corridas contra alunos da Escola da Garça
 
 ## atlas-porto-do-sino-dourado — Porto do Sino Dourado
 `mar: East Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3183,6 +3187,10 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Kuro manda pela mansã
 **Marca visível:** Dois amassados largos na borda do gongo de bronze lembram a noite em que tentaram derrubá-lo.
 **Discordância:** Alguns juram que o sino já foi banhado a ouro de verdade; os ferreiros riem e dizem que é bronze bem polido.
 **Ditado local:** "Quando o sino bate, até o mar para para olhar."
+**Subcultura:** Escola da Garça e Cumes Secos
+**Clima:** Brisa fresca seca sacudindo flâmulas sobre degraus de pedra clara
+**Vizinhos e rotas:** Porto animado do East Blue frequente em rotas para o torneio
+**Rivalidades:** Atrito bem-marcado entre mestres formais e pescadores sem etiqueta
 
 ## atlas-atol-da-mare-rasa — Atol da Maré Rasa
 `mar: East Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3338,3 +3346,33 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Kuro manda pela mansã
 **Clima e vizinhos:** Estações suaves e ventos mansos propícios para pesca costeira.
 **Rivalidades:** Paz calma, mas rixa leve com cobradores de imposto de passagem.
 **Fonte:** hunterxhunter.fandom.com/wiki/Whale_Island
+
+## TKI-ILH-ilha-kame-coqueiro — Ilha Kame do Coqueiro
+`mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · subcultura: Escola da Tartaruga e Ilhas de Praia · tier: E–C · tipo: ilha · coleção: KI_ILHAS`
+**Autoridade:** Mestre velho da casa cor-de-rosa
+**Economia:** Peixe fresco, cocos e pousada simples de treino
+**Conflito atual:** Discípulos bagunceiros atrapalham a sesta tranquila da praia.
+**História:** Pequena faixa de areia dourada com uma única casa rosada e coqueiros inclinados.
+**Clima e vizinhos:** Sol aberto quase sempre e água rasa calma.
+**Rivalidades:** Zomba amigavelmente da rigidez da Escola da Garça.
+**Fonte:** dragonball.fandom.com/wiki/Kame_House
+
+## TKI-ILH-arena-do-torneio-mundial — Arena do Torneio Mundial
+`mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · subcultura: Arenas e Feiras do Torneio Mundial · tier: D–S · tipo: ilha · coleção: KI_ILHAS`
+**Autoridade:** Comissão de juízes e apresentadores
+**Economia:** Ingressos, barracas de comida e apostas limpas
+**Conflito atual:** Todo ano lutadores vaidosos tentam burlar limites da quadra aberta.
+**História:** Ilha murada cheia de arquibancadas claras, pavilhões coloridos e ringue central largo.
+**Clima e vizinhos:** Dias claros com brisa suave de verão.
+**Rivalidades:** Palco favorito de rivalidades barulhentas e amizades súbitas.
+**Fonte:** dragonball.fandom.com/wiki/World_Martial_Arts_Tournament
+
+## TKI-ILH-montanha-paozu-floresta — Montanha Paozu (Vales Verdes)
+`mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · subcultura: Clãs Guerreiros das Encostas do Leste · tier: E–C · tipo: ilha · coleção: KI_ILHAS`
+**Autoridade:** Famílias rurais e caçadores tranquilos
+**Economia:** Madeira, caça de bosque, peixe de rio e horta
+**Conflito atual:** Animais enormes do mato às vezes assustam mercadores de fora.
+**História:** Picos arredondados verdes, rios claros rápidos e casas baixas de madeira.
+**Clima e vizinhos:** Quatro estações amenas boas para plantar e treinar.
+**Rivalidades:** Quase sem intrigas políticas; paz quebrada só por visitas barulhentas.
+**Fonte:** dragonball.fandom.com/wiki/Mount_Paozu

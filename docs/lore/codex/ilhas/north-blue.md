@@ -3326,3 +3326,13 @@ Códex: `MYS-004`, `ITEM-018`
 **Clima e vizinhos:** Frio limpo cortante com céu azul claro quase metálico.
 **Rivalidades:** Inimizade antiga declarada contra Seireitei e desconfiança contra forasteiros.
 **Fonte:** bleach.fandom.com/wiki/Wahrwelt
+
+## TKI-ILH-vila-jingle-neve — Vila Jingle (Encostas de Neve)
+`mar: North Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · subcultura: Escola da Tartaruga e Ilhas de Praia · tier: D–B · tipo: ilha · coleção: KI_ILHAS`
+**Autoridade:** Prefeito simples e famílias unidas
+**Economia:** Peles grossas, peixe salgado e lenha de pinho
+**Conflito atual:** Cicatrizes antigas deixadas por ocupações armadas na torre vizinha.
+**História:** Casinhas baixas de telhado redondo cobertas de neve limpa ao lado de pinheiros.
+**Clima e vizinhos:** Frio intenso quase todo o ano com sol claro no inverno.
+**Rivalidades:** Ótima acolhida para viajantes honestos e rejeição imediata a milícias.
+**Fonte:** dragonball.fandom.com/wiki/Jingle_Village
