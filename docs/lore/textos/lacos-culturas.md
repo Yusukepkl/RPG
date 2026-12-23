@@ -242,3 +242,80 @@
 **Troca:** Torres compram carvão limpo, pêssego seco e sachês de glicínia; serras compram farinha, mel de forno e livros de botica.
 **Pelas costas:** "Pessoal das torres passa o dia discutindo título enquanto o sol já está sumindo no pico."
 **Cena de porto:** Na Baía do Forno Doce, uma barqueira de trigo carrega sacos de farinha na barcaça de minério vinda da Forja Salgada.
+
+## Reinos de Grimórios × Ilhas-Templo de Ki
+**Tom:** respeito
+**Motivo:** A disciplina dos templos e a de lutadores sem mana das torres criaram admiração mútua após treinos conjuntos na Grand Line.
+**Troca:** Torres compram seda celeste e bálsamo de nuvem; templos compram livros de anatomia, mapas e pão doce de viagem.
+**Pelas costas:** "Mago de grimório lê dez livros para fazer um vento que um bom soco resolve de graça."
+**Cena de porto:** No Porto do Sino Dourado, uma pintora de bandeiras da Escarpa negocia tinta amarela para as faixas do próximo torneio.
+
+## Reinos de Grimórios × Fortalezas do Ferro Negro
+**Tom:** rixa
+**Motivo:** Mercenários das fortalezas desprezam nobres magos, e a Torre do Trevo Rachado já entrou em atrito com barões do norte sobre taxas.
+**Troca:** Torres compram ferro de muralha e carne salgada; fortalezas compram mapas náuticos e farinha do South Blue.
+**Pelas costas:** "Nobre de torre nunca aguentou uma noite de inverno sem aquecer a cama com feitiço."
+**Cena de porto:** Na Fortaleza do Falcão de Gelo, um emissário das Duas Torres reclama da lama enquanto o seleiro cobra o dobro por uma correia.
+
+## Reinos de Grimórios × Oficinas da Troca
+**Tom:** rixa
+**Motivo:** Alquimistas estatais e nobres de grimório disputam contratos de engenharia e patentes de construção no South Blue e no West Blue.
+**Troca:** Plebeus das torres compram próteses e compassos; oficinas compram papel grosso, couro e tinta fina de biblioteca.
+**Pelas costas:** "Mago jura que tudo vem do berço, mas corre na oficina quando o relógio da torre quebra."
+**Cena de porto:** No Porto das Próteses de Latão, um estudante sem grimório compra um compasso de precisão escondido de um fiscal nobre.
+
+## Reinos de Grimórios × Atóis dos Despertos
+**Tom:** rixa
+**Motivo:** Nobres das torres apoiam leis de registro contra gente sem berço, enquanto plebeus e professores de abrigo ajudam jovens a fugir.
+**Troca:** Encadernadores livres mandam livros didáticos aos refúgios; atóis trocam frutas, peixe e rotas de fuga na Grand Line.
+**Pelas costas:** "Torre alta só sabe medir gente pelo selo na capa do livro."
+**Cena de porto:** Na Escarpa das Três Bibliotecas, um velho encadernador esconde livros infantis num saco de trigo destinado ao Refúgio de Raiz-Dura.
+
+## Reinos de Grimórios × Portos de Detetives
+**Tom:** desconfiança
+**Motivo:** Cartéis do West Blue subornam juízes das Duas Torres, enquanto detetives desconfiam de decretos escritos atrás de portões de mármore.
+**Troca:** Torres contratam seguros na Balança de Prata e compram capas de chuva; portos compram livros de lei e mapas.
+**Pelas costas:** "Nobre das Duas Torres assina decreto de manhã e janta no clube do cartel à noite."
+**Cena de porto:** No Porto de Cobre, uma arquivista de seguros confere uma apólice assinada por um barão mago procurando rasura na cera.
+
+## Dojôs da Lâmina Espiritual × Guildas de Caçadores
+**Tom:** respeito
+**Motivo:** Caçadores contratam escoltas de espada para rotas perigosas e nunca desrespeitam os ritos funerários nos cais dos dojôs.
+**Troca:** Dojôs compram lupas, suturas e entregas rápidas de correio; guildas compram lâminas frias e faixas bem trançadas.
+**Pelas costas:** "Caçador só faz contrato se der lucro, mas quando assina o papel, não foge da briga."
+**Cena de porto:** Na Ilha da Forja Silenciosa, um enfermeiro da Arena Branca troca linhas de sutura por um jogo de facas bem afiadas.
+
+## Dojôs da Lâmina Espiritual × Serras da Respiração
+**Tom:** aliança
+**Motivo:** Compartilham o culto à lâmina limpa, ao respeito pelo aço e à vigília contra ameaças noturnas no Portal do Inferno.
+**Troca:** Dojôs compram carvão limpo, glicínia seca e antídotos; serras compram pedras de amolar frias e faixas de algodão índigo.
+**Pelas costas:** "Pessoal das serras respira tão alto antes de golpear que parece fole de forja, mas o corte é limpo."
+**Cena de porto:** Na Cidadela da Forja Salgada, uma tecelã do norte ajusta o trançado do cabo de um caçador da serra antes do pôr do sol.
+
+## Dojôs da Lâmina Espiritual × Ilhas-Templo de Ki
+**Tom:** respeito
+**Motivo:** Mestres de espada e mestres de punho dividem o East Blue e o Novo Mundo sem disputar território, trocando duelos amistosos.
+**Troca:** Dojôs compram arroz farto, seda celeste e bálsamo muscular; templos compram lanternas de água e lâminas cerimoniais.
+**Pelas costas:** "Espadachim passa uma hora limpando o aço antes de almoçar; se esperasse mais, a comida esfriava."
+**Cena de porto:** No Porto do Sino Dourado, uma cozinheira de espetinhos serve tigela dupla a dois viajantes da Ilha das Lanternas Molhadas.
+
+## Dojôs da Lâmina Espiritual × Fortalezas do Ferro Negro
+**Tom:** desconfiança
+**Motivo:** Dividem o North Blue e GL-013, mas ferreiros de têmpera fria desprezam o uso bruto de aço salgado e mercenários acham os dojôs cheios de cerimônia.
+**Troca:** Dojôs compram minério bruto da Mina do Velho Ferro; fortalezas compram pedras de amolar e óleo de lâmina.
+**Pelas costas:** "Mercenário do ferro trata espada boa igual enxada de quebrar gelo."
+**Cena de porto:** Na Rocha do Sino de Cinza, uma timoneira das Mil Pétalas descarrega incenso enquanto um operador de guincho do ferro checa os cabos.
+
+## Dojôs da Lâmina Espiritual × Oficinas da Troca
+**Tom:** comércio
+**Motivo:** Mecânicos do South Blue fornecem dobradiças de bronze para sinos e lemes, enquanto dojôs vendem aço fino para brocas e cinzéis.
+**Troca:** Dojôs compram óleo anticongelante e peças de leme; oficinas compram pedras de acabamento e carvão limpo.
+**Pelas costas:** "Alquimista tenta consertar lâmina quebrada num estalo e nunca entende por que o fio perde a alma."
+**Cena de porto:** No Porto das Próteses de Latão, um ferreiro do norte escolhe limas finas na banca de um velho torneiro.
+
+## Dojôs da Lâmina Espiritual × Atóis dos Despertos
+**Tom:** respeito
+**Motivo:** A Ilha das Lanternas Molhadas e o Atol da Maré Rasa são vizinhos no East Blue e já se ajudaram em tempestades e resgates.
+**Troca:** Dojôs compram peixe fresco, redes e botes de madeira pura; atóis compram lanternas de papel, facas de pesca e chá.
+**Pelas costas:** "Espadachim do morro fala sério demais, mas nunca deixou um pescador se afogar na rebentação."
+**Cena de porto:** Na Ilha das Lanternas Molhadas, uma avó do Atol da Maré Rasa compra papel branco fino para a neta dobrar barquinhos.
