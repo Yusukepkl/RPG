@@ -1,0 +1,202 @@
+[
+  {
+    "id": "buggy",
+    "nome": "Buggy",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/corsarios.md",
+    "aparencia": "Homem esguio de pele clara com maquiagem de palhaço, nariz redondo vermelho e duas longas mechas azuis saindo sob um bicorne gasto de pena branca. Veste casaco listrado largo com faixa amarela na cintura e luvas brancas gastas, apontando um indicador trêmulo enquanto abre sorriso espalhafatoso. Ao fundo, uma praça de casas com telhado vermelho marcada por fuligem sob sol claro de tarde.",
+    "arquivo": null
+  },
+  {
+    "id": "kuro",
+    "nome": "Kuro",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/corsarios.md",
+    "aparencia": "Homem alto e magro de pele clara, cabelo preto liso penteado para trás e óculos redondos de aro fino apoiados no rosto frio. Veste casaco preto impecável de mordomo com gola alta branca sobre camisa engomada, empurrando os óculos para cima com a palma aberta da mão. Ao fundo, o jardim de uma mansão branca com cerca alta em manhã tranquila.",
+    "arquivo": null
+  },
+  {
+    "id": "don-krieg",
+    "nome": "Don Krieg",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/corsarios.md",
+    "aparencia": "Homem enorme e musculoso de pele bronzeada, rosto quadrado com costeletas escuras curtas e olhar arrogante sob sobrancelhas grossas. Veste armadura pesada de placas douradas arranhadas cobrindo peito e ombros largos, com capa escura presa por fivelas e manoplas grossas batendo uma na outra. Ao fundo, o convés lotado de barris e fumaça num dia quente de mar agitado.",
+    "arquivo": null
+  },
+  {
+    "id": "arlong",
+    "nome": "Arlong",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/corsarios.md",
+    "aparencia": "Homem-peixe alto de ombros largos, pele azul-acinzentada, nariz longo e serrilhado, barbatanas dorsais discretas atrás da nuca e sorriso largo cheio de dentes afiados. Veste camisa clara aberta de gola larga com estampa geométrica e cordão grosso escuro, passando a língua pelos dentes antes de sorrir. Ao fundo, o pátio murado de pedra molhada sob céu ensolarado tropical.",
+    "arquivo": null
+  },
+  {
+    "id": "tashigi",
+    "nome": "Tashigi",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/corsarios.md",
+    "aparencia": "Jovem adulta esguia de pele clara, olhos escuros atentos, cabelo azul-escuro curto preso atrás da orelha e óculos de armação clara escorregando no nariz. Veste jaqueta azul de oficial sobre camisa lisa branca, empurrando os óculos com o dedo enquanto aperta o cabo de uma espada curva na cintura. Ao fundo, uma rua comercial portuária com fachadas de pedra sob luz limpa da manhã.",
+    "arquivo": null
+  },
+  {
+    "id": "smoker",
+    "nome": "Smoker",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/corsarios.md",
+    "aparencia": "Homem robusto de pele bronzeada, cabelo grisalho curto e raspado nas laterais, olhos sérios e dois charutos grossos acesos presos no canto da boca. Veste casaco branco pesado aberto sobre camiseta escura e luvas sem dedos, apoiando um bastão longo de ponta cinzenta no ombro. Ao fundo, uma praça de pedra sob céu nublado com relâmpagos claros bem distantes.",
+    "arquivo": null
+  },
+  {
+    "id": "crocodile",
+    "nome": "Crocodile",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/corsarios.md",
+    "aparencia": "Homem alto de ombros largos e pele clara, cabelo escuro penteado para trás, cicatriz horizontal cruzando o rosto e sorriso calculado com charuto fino aceso. Veste casaco comprido de pele escura sobre terno escuro de listras e ostenta um gancho dourado liso no antebraço esquerdo. Ao fundo, o terraço ensolarado de um pátio de barro cozido sob céu ocre de deserto.",
+    "arquivo": null
+  },
+  {
+    "id": "enel",
+    "nome": "Enel",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/corsarios.md",
+    "aparencia": "Homem alto e atlético de pele clara, cabelo claro curto coberto por lenço branco amarrado na cabeça, lóbulos compridos com argolas douradas e olhar entediado. Veste calça larga estampada com faixa roxa na cintura, carregando atrás dos ombros um arco circular de pequenos tambores claros enquanto morde uma maçã. Ao fundo, um templo aberto acima de nuvens brancas densas sob sol forte.",
+    "arquivo": null
+  },
+  {
+    "id": "jinbe",
+    "nome": "Jinbe",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/corsarios.md",
+    "aparencia": "Homem-peixe corpulento de pele azul-acinzentada, cabelo preto preso em coque alto com costeletas grossas encaracoladas, presas inferiores discretas e expressão calma. Veste quimono aberto de tecido alaranjado com faixa escura na cintura, cruzando os braços largos numa leve inclinação respeitosa de cabeça. Ao fundo, um cais de coral polido sob luz azul-turquesa filtrada de bolha submarina.",
+    "arquivo": null
+  },
+  {
+    "id": "bartholomew-kuma",
+    "nome": "Bartholomew Kuma",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/corsarios.md",
+    "aparencia": "Homem gigantesco de ombros imensos, pele clara, maxilar largo, óculos redondos brancos e boné escuro liso sobre o cabelo castanho ondulado. Veste jaqueta preta pesada de gola alta e segura um livro grosso fechado contra o peito enquanto retira uma luva escura devagar. Ao fundo, uma floresta nebulosa de mangues altos com bolhas translúcidas subindo entre troncos.",
+    "arquivo": null
+  },
+  {
+    "id": "trafalgar-law",
+    "nome": "Trafalgar Law",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/corsarios.md",
+    "aparencia": "Homem jovem magro e alto de pele clara, olheiras suaves, cavanhaque fino e chapéu felpudo claro manchado de preto sobre o cabelo escuro curto. Veste jaqueta amarela e preta de gola alta, apoiando uma espada longa curva de guarda peluda no ombro enquanto gira os dedos marcados com traços escuros. Ao fundo, um convés metálico molhado de garoa sob céu cinza-azulado.",
+    "arquivo": null
+  },
+  {
+    "id": "eustass-kid",
+    "nome": "Eustass Kid",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/corsarios.md",
+    "aparencia": "Homem alto e musculoso de pele clara, cabelo vermelho-vivo espetado como labaredas, cicatrizes finas no rosto e olhar desafiador sem sobrancelhas. Veste casaco peludo escuro aberto nos ombros, calça clara e ostenta um braço esquerdo articulado de sucata metálica puxando pequenos pregos soltos. Ao fundo, uma oficina barulhenta de estaleiro com faíscas laranjas sob céu entardecido.",
+    "arquivo": null
+  },
+  {
+    "id": "marco",
+    "nome": "Marco",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/corsarios.md",
+    "aparencia": "Homem alto de porte relaxado e pele bronzeada, cabelo loiro curto cortado em pontas para cima, olhos sonolentos e bigode muito ralo. Veste camisa roxa aberta no colarinho com faixa amarela na cintura, enfiando as mãos nos bolsos enquanto uma chama azul pequena e fria brilha no ombro. Ao fundo, uma vila verdejante de casas de madeira junto a uma cachoeira ao entardecer.",
+    "arquivo": null
+  },
+  {
+    "id": "dracule-mihawk",
+    "nome": "Dracule Mihawk",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/corsarios.md",
+    "aparencia": "Homem alto e esguio de pele clara, olhos amarelos agudos, cavanhaque fino perfeitamente aparado e cabelo preto curto sob chapéu preto de aba larga com pluma branca. Veste casaco longo escuro aberto com bordados claros e mantém uma mão firme no punho de uma espada negra descomunal presa às costas. Ao fundo, um corredor de pedra gótica úmida iluminado por névoa fria.",
+    "arquivo": null
+  },
+  {
+    "id": "monkey-d-garp",
+    "nome": "Monkey D. Garp",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/corsarios.md",
+    "aparencia": "Homem idoso alto de peito muito largo e pele bronzeada, cabelo grisalho curto, barba cheia aparada e cicatriz fina ao lado do olho esquerdo. Veste terno claro sob casaco branco jogado nos ombros com dragonas douradas simples, mastigando um biscoito de arroz enquanto estala os dedos grossos. Ao fundo, uma sacada de pedra clara sobre mar aberto em tarde ensolarada.",
+    "arquivo": null
+  },
+  {
+    "id": "shanks",
+    "nome": "Shanks",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/corsarios.md",
+    "aparencia": "Homem alto e firme de pele bronzeada, cabelo ruivo bagunçado na altura dos ombros, barba rala, três cicatrizes finas sobre o olho esquerdo e manga esquerda vazia dobrada junto ao corpo. Veste camisa branca simples sob capa longa preta, erguendo uma caneca de madeira com sorriso calmo. Ao fundo, o convés de um navio ao pôr do sol dourado e azul-marinho.",
+    "arquivo": null
+  },
+  {
+    "id": "monkey-d-luffy",
+    "nome": "Monkey D. Luffy",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/corsarios.md",
+    "aparencia": "Jovem esguio de pele bronzeada clara, sorriso muito aberto, cabelo preto bagunçado e pequena cicatriz abaixo do olho esquerdo. Veste colete vermelho aberto, calção azul simples e chapéu amarelo de palha com fita vermelha, segurando a aba enquanto olha animado para frente. Ao fundo, uma encosta verde com moinho de vento claro sob céu azul limpo de manhã.",
+    "arquivo": null
+  },
+  {
+    "id": "roronoa-zoro",
+    "nome": "Roronoa Zoro",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/corsarios.md",
+    "aparencia": "Jovem adulto musculoso de pele clara, cabelo verde curto e espetado, olhar firme e pequeno lenço escuro amarrado no braço. Veste camisa branca simples com faixa verde larga enrolada na cintura, três bainhas presas no flanco esquerdo e polegar apoiado na guarda da espada. Ao fundo, o pátio de terra batida de um posto de pedra sob sol seco da tarde.",
+    "arquivo": null
+  },
+  {
+    "id": "nami",
+    "nome": "Nami",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/corsarios.md",
+    "aparencia": "Jovem mulher esguia de pele clara, cabelo laranja na altura dos ombros e sorriso esperto de sobrancelha erguida. Veste blusa clara simples de trabalho com saia curta azul e leva um barômetro redondo de latão preso ao pulso, batendo o dedo no vidro do aparelho. Ao fundo, um pomar ensolarado de laranjeiras acima do telhado de uma casa costeira simples.",
+    "arquivo": null
+  },
+  {
+    "id": "usopp",
+    "nome": "Usopp",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/corsarios.md",
+    "aparencia": "Jovem magro de pele morena clara, nariz comprido característico, cabelo preto enrolado e bandana escura simples na testa com óculos de proteção erguidos. Veste macacão marrom gasto sobre camisa listrada e mochila de pano, ajustando um estilingue longo de madeira escura no ombro enquanto limpa a lente. Ao fundo, uma estrada de pedra branca com cerca baixa sob sol de manhã.",
+    "arquivo": null
+  },
+  {
+    "id": "sanji",
+    "nome": "Sanji",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/corsarios.md",
+    "aparencia": "Jovem adulto alto e esguio de pele clara, cabelo loiro liso cobrindo um dos olhos, sobrancelha enrolada visível e cigarro fino aceso entre os dedos. Veste terno preto impecável de cozinheiro com gravata estreita escura, protegendo a chama do isqueiro com a mão em concha. Ao fundo, uma cozinha de convés cheia de panelas de cobre brilhantes e vapor quente de fogão.",
+    "arquivo": null
+  },
+  {
+    "id": "tony-tony-chopper",
+    "nome": "Tony Tony Chopper",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/corsarios.md",
+    "aparencia": "Pequena rena bípede de pelagem marrom clara, focinho azul arredondado, pequenos chifres curtos e chapéu alto rosado com faixa clara. Veste calção escuro simples e olha desconfiado com olhos enormes e redondos, tentando esconder-se atrás de um barril de madeira mesmo deixando parte do corpo visível. Ao fundo, uma sala quente de enfermaria com prateleiras de frascos e neve na janela.",
+    "arquivo": null
+  },
+  {
+    "id": "nico-robin",
+    "nome": "Nico Robin",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/corsarios.md",
+    "aparencia": "Mulher alta e esguia de pele clara, cabelo preto liso e comprido partido de lado, olhos azuis serenos e sorriso discreto. Veste blusa escura de gola alta e chapéu largo de aba clara sobre os ombros, cruzando os dedos com calma no colo. Ao fundo, uma mesa de madeira cheia de livros antigos abertos num terraço ensolarado de pedra clara.",
+    "arquivo": null
+  },
+  {
+    "id": "franky",
+    "nome": "Franky",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/corsarios.md",
+    "aparencia": "Homem muito largo de tronco quadrado e pele bronzeada, cabelo azul-claro alto e espetado, óculos escuros e queixo marcado. Veste camisa floral aberta colorida sobre calção escuro e exibe antebraços enormes revestidos de chapas metálicas azuladas com rebites, batendo um no outro em pose animada. Ao fundo, um dique de madeira cheio de tábuas claras e serragem dourada ao sol.",
+    "arquivo": null
+  },
+  {
+    "id": "brook",
+    "nome": "Brook",
+    "tipo": "personagem",
+    "fonte": "docs/lore/textos/vozes-personagens/corsarios.md",
+    "aparencia": "Esqueleto muito alto e magro vestido como músico elegante, com cabeleira afro negra cheia, óculos escuros ovais e cartola preta inclinada na cabeça. Veste fraque preto estreito com lenço claro no pescoço e segura um violino de madeira escura, dedilhando uma corda com os dedos longos de osso. Ao fundo, o convés de um barco cercado por névoa fria azul-prateada.",
+    "arquivo": null
+  }
+]
