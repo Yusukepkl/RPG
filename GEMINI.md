@@ -7,9 +7,9 @@ português do Brasil.
 
 ## 1. Antes de começar
 
-1. Atualize a main e o seu branch: `git fetch origin`, vá para `antigravity/textos` e
+1. Atualize a main e o seu branch: `git fetch origin`, vá para `gemini/lore` e
    rode `git merge origin/main`. Se o branch não existir, crie com
-   `git switch -c antigravity/textos origin/main`.
+   `git switch -c gemini/lore origin/main`.
 2. Leia `docs/lore/narrador-tom-e-falas.md` (como escrever) e
    `docs/antigravity-status.md`, se existir (onde você parou).
 3. Leia `PROGRESSO.md` se ele já existir na main. Ele diz o que o Claude está fazendo.
@@ -22,7 +22,7 @@ português do Brasil.
 | Lugar | O que pode |
 |---|---|
 | `docs/lore/textos/` | Sua pasta. Todo texto novo nasce aqui: códex, descrições, boatos |
-| `docs/lore/falas-npcs.md` | Falas de NPCs, primeiro pedido do Jhon |
+| `docs/lore/falas-de-npcs.md` | Falas de NPCs e boatos de porto |
 | `docs/lore/atlas-100-ilhas.md` | Melhorar a prosa das ilhas |
 | `docs/lore/faccoes-e-bandos.md` | Melhorar a prosa das facções e dos bandos |
 | `docs/antigravity-status.md` | Seu diário. Só você escreve nele. Se não existir, crie com as partes: Fazendo agora, Pronto esperando revisão, Terminado, Pedidos ao Claude |
@@ -45,11 +45,11 @@ na parte "Pedidos ao Claude", e siga com outro texto.
 
 ## 3. Como entregar
 
-1. Trabalhe só no branch `antigravity/textos`. Nunca faça commit nem push na main.
+1. Trabalhe só no branch `gemini/lore`. Nunca faça commit nem push na main.
 2. Um Pull Request para a main por assunto (exemplo: "falas dos NPCs do East Blue").
    Ideal: até 10 ilhas, uma facção ou um grupo de falas por vez.
 3. Antes do próximo assunto, espere o PR anterior ser mesclado ou fechado.
-4. Não mescle PR nenhum. O Claude revisa e o Jhon dá o ok.
+4. Não mescle PR nenhum. Quem mescla é o Jhon. O Claude confere o conteúdo quando for levá-lo para o jogo.
 5. Nunca use `push --force`, nem apague ou renomeie arquivos e branches.
 6. Mensagem de commit: `docs(lore): o que mudou`.
 7. Atualize `docs/antigravity-status.md` no mesmo PR.
@@ -64,6 +64,8 @@ na parte "Pedidos ao Claude", e siga com outro texto.
 - Personagem das obras fica na região dele (`personagens-das-obras.md`). Fora dela, só
   como boato ou evento raro com motivo.
 - O **Chapéu de Palha** é neutro. O jogador nunca toma o lugar do Luffy.
+- **Anulação de poder:** só as da lista "Anulações nomeadas" de `doze-universos-e-tripulacao.md`
+  (seção 3). O Selo Shinobi, por exemplo, só sela chakra e maldição.
 - Nada de trilho: um texto não decide o que o capitão faz, sente ou promete.
 - Não entregue segredos dos arcos 2 a 5, como quem está por trás da catástrofe.
 - Não copie falas nem trechos das obras. Escreva tudo novo.
