@@ -17,14 +17,14 @@ Regra: nenhum arquivo de código do jogo é editado aqui; apenas `docs/lore/code
 | Lote 7 | 865 habilidades de campeões + 566 feitiços de LoR em `poderes/` | Concluído |
 | Lote 8 | 284 itens/equipamentos + 14 relíquias icônicas em `itens/` | Concluído |
 | Lote 9 | 24 facções (`faccoes/runeterra.md`) e 14 tripulações/frotas (`tripulacoes/runeterra.md`) | Concluído |
-| Lote 10 | 15 marcos históricos e 24 eventos/encontros/invasões do Vazio em `culturas/runeterra/` | Em andamento |
-| Lote 11 | 12 quadrinhos/novela e 15 mistérios/arcos de contos em `mundo/` e `misterios/` | Pendente |
+| Lote 10 | 15 marcos históricos e 24 eventos/encontros/invasões do Vazio em `culturas/runeterra/` | Concluído |
+| Lote 11 | 12 quadrinhos/novela e 15 mistérios/arcos de contos em `mundo/` e `misterios/` | Em andamento |
 | Lote 12 | Conferência final (inventário × códex = 0 lacunas) e PR para `main` | Pendente |
 
 ## Progresso do Inventário (`3.159` IDs `RUN-`)
 
-- Feitos até aqui: **3.093 / 3.159** (`+24 facções + 14 tripulações/frotas`)
-- Faltando no inventário: **66**
+- Feitos até aqui: **3.132 / 3.159** (`+15 marcos + 24 eventos/encontros/invasões do Vazio`)
+- Faltando no inventário: **27**
 
 ## Pendências de motor e regras para o Claude (não mexer no código)
 
