@@ -111,3 +111,21 @@
 **Virada do quinto estágio:** O último grau exige presença capaz de pacificar ilhas inteiras pelo simples anúncio do mastro no horizonte.
 **Sinal do dom:** Onde a bandeira sobe, tavernas baixam o volume e comerciantes recalculam dívidas sem ninguém mandar.
 **Fonte:** onepiece.fandom.com/wiki/Four_Emperors
+
+## SEL-EST-mestre-dos-selos — Caminho do Escriba de Contenção
+`sistema: chakra · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ESTAGIOS`
+**Estágios:** Tinta Borrada → Lacre Limpo → Tranca de Pergaminho → Guardião de Câmara → Mestre dos Selos
+**Virada do terceiro estágio:** Só fecha selo firme em combate quem manteve a mão imóvel sob tempestade ou ataque real.
+**Virada do quarto estágio:** Falta aprender a conter uma maldição ou reserva pesada sem rasgar o próprio braço.
+**Virada do quinto estágio:** O grau máximo ergue trancas que atravessam gerações mesmo depois de quem desenhou partir.
+**Sinal do dom:** Pincéis secos não escorrem perto dele, e papéis guardados em seu bolso nunca criam mofo.
+**Fonte:** naruto.fandom.com/wiki/F%C5%ABinjutsu
+
+## SEL-EST-sabio-da-mare — Caminho do Equilíbrio Natural
+`sistema: chakra · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ESTAGIOS`
+**Estágios:** Ouvido da Mata → Respiração Quieta → Mistura de Fluxo → Corpo Harmônico → Sábio da Maré
+**Virada do terceiro estágio:** É preciso escutar o ritmo do lugar parado por horas até distinguir chuva, pedra e passo humano.
+**Virada do quarto estágio:** Falta absorver energia natural enquanto luta sem deixar o próprio corpo virar estátua.
+**Virada do quinto estágio:** O último degrau une corpo, ambiente e intenção num golpe limpo quase impossível de prever.
+**Sinal do dom:** Gatos e pássaros do porto sentam sem medo perto dele mesmo durante tempestade.
+**Fonte:** naruto.fandom.com/wiki/Senjutsu

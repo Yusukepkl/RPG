@@ -3513,6 +3513,10 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 **Marca visível:** Os pilares antigos de madeira queimada ainda aparecem sob a ponte central quando a névoa abre.
 **Discordância:** Os anciãos dizem que o isolamento manteve os clãs vivos; os jovens escribas temem que o segredo esteja sufocando o comércio.
 **Ditado local:** "Três ilhas, duas pontes e nenhum caminho aberto para curioso."
+**Subcultura:** Sobreviventes do Redemoinho
+**Clima:** Ventos quentes cruzando paredões úmidos e trovoadas rápidas no verão
+**Vizinhos e rotas:** Escala vigiada no Novo Mundo ligada a corredores de fuga discretos
+**Rivalidades:** Guardiões mantêm distância de frotas gananciosas interessadas em pergaminhos antigos
 
 ## atlas-porto-do-infinito-calado — Porto do Infinito Calado
 `mar: Novo Mundo · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3707,3 +3711,33 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 **Clima e vizinhos:** Ventos gelados e dias claros muito longos no verão; rota temida no fundo do Novo Mundo.
 **Rivalidades:** Velha rivalidade contra bandos invasores e debates duros entre manter a paz ou retomar as grandes navegações.
 **Fonte:** onepiece.fandom.com/wiki/Elbaf
+
+## SEL-ILH-rochedo-da-nuvem-alta — Rochedo da Nuvem Alta (Penhasco do Trovão)
+`mar: Novo Mundo · cultura: Clãs de Selos (Naruto) · subcultura: Rochedos da Nuvem Alta · tier: S–SS · tipo: ilha · coleção: SELOS_ILHAS`
+**Autoridade:** Chefe marcial e conselho de oficiais de raio
+**Economia:** Cobre refinado, selos de peso, mapas de vento e escolta armada
+**Conflito atual:** Espiões tentam furtar registros de selos enquanto tempestades elétricas testam cada ancoragem.
+**História:** Cidadela branca encaixada entre nuvens densas e picos recortados com para-raios de bronze.
+**Clima e vizinhos:** Vento cortante, relâmpagos secos e frio claro; posição elevada no Novo Mundo.
+**Rivalidades:** Rivalidade acirrada contra a Fortaleza da Pedra Cinza por rotas de minério.
+**Fonte:** naruto.fandom.com/wiki/Kumogakure
+
+## SEL-ILH-fortaleza-da-pedra-cinza — Fortaleza da Pedra Cinza (Cumes de Basalto)
+`mar: Novo Mundo · cultura: Clãs de Selos (Naruto) · subcultura: Fortalezas da Pedra Cinza · tier: S–SS · tipo: ilha · coleção: SELOS_ILHAS`
+**Autoridade:** Anciões veteranos e engenheiros militares
+**Economia:** Argila fina, blocos de pedra trabalhada, ferro e correio blindado
+**Conflito atual:** Rixas com a Nuvem e desgaste nas galerias exigem mão de obra constante.
+**História:** Paredões avermelhados cheios de pontes de pedra e torres baixas resistentes a vento pesado.
+**Clima e vizinhos:** Seco e ventoso no verão, neve pesada sobre os desfiladeiros no inverno.
+**Rivalidades:** Atrito duradouro com batedores da Nuvem e desconfiança de navios desconhecidos.
+**Fonte:** naruto.fandom.com/wiki/Iwagakure
+
+## SEL-ILH-atalaia-do-redemoinho — Atalaia do Redemoinho (Ruína dos Espirais)
+`mar: Novo Mundo · cultura: Clãs de Selos (Naruto) · subcultura: Sobreviventes do Redemoinho · tier: S · tipo: ilha · coleção: SELOS_ILHAS`
+**Autoridade:** Pequenos grupos nômades de guardiões da memória
+**Economia:** Papel raro de selamento e relicários vazios de tinta antiga
+**Conflito atual:** Correntes fortes puxam cascos despreparados contra as pedras da antiga biblioteca.
+**História:** Arcos partidos de pedra clara emergindo de redemoinhos turquesa sob céu aberto e gaivotas.
+**Clima e vizinhos:** Mar revolto girando sem parar em torno das ruínas; acesso apenas na maré morta.
+**Rivalidades:** Rancor silencioso contra quem participou da destruição da velha ilha.
+**Fonte:** naruto.fandom.com/wiki/Uzushiogakure

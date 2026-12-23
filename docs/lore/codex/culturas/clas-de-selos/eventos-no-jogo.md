@@ -63,3 +63,83 @@
 [mestre] **Escolha A 4:** O caldo ferve, e a ponte inteira faz fila. {1} serve o bando primeiro e o dobro.
 [mestre] **Escolha B 4:** Ninguém a bordo sabia a letra. No último arco, sabem o refrão.
 <!-- dados: {"_col":"CULTURE_EVENTS","_ord":75,"id":"EVC-076","culture":1,"scope":"festa","title":"Noite das Pontes Iluminadas","regions":["North Blue"],"figures":["PESSOA-YOKO-HAYASHI"],"t":{"sinal":"§Sinal","a":["Trazer carvão seco do navio","O fogão do bando vai sentir falta","comida","§Escolha A 4",1],"b":["Atravessar a ponte cantando","Moeda na água perto das cordas dá multa","","§Escolha B 4",1,["alegria"]]}} -->
+
+## SEL-EV-01 — Tinta Derrubada na Escola da Folha
+`cultura: Clãs de Selos (Naruto) · região: North Blue · tipo: encontro · figuras: SEL-ORG-01 · coleção: SELOS_EVENTOS`
+[mestre] **Sinal:** Um aprendiz escorrega na ladeira de {ilha} e {1} corre atrás das folhas de papel voando antes da chuva.
+[mestre] **Escolha A 1:** Ajudar a recolher cada tira antes que borre
+[mestre] **Escolha A 4:** O gesto rápido salva o trabalho inteiro e rende um bom desconto na papelaria.
+[mestre] **Escolha B 1:** Emprestar pano seco do navio para secar o chão
+[mestre] **Escolha B 4:** O mestre agradece com chá quente e dicas sobre as trilhas frias.
+[mestre] **Escolha C 1:** Cobrar moedas pelo socorro rápido
+[mestre] **Escolha C 4:** Os pais pagam envergonhados mas fecham a cara quando o barco volta.
+
+## SEL-EV-02 — Barca Presa no Nevoeiro da Ponte
+`cultura: Clãs de Selos (Naruto) · região: North Blue · tipo: encontro · figuras: SEL-ORG-06 · coleção: SELOS_EVENTOS`
+[mestre] **Sinal:** A corrente vira forte perto de {ilha} e {1} chama por socorro segurando uma corda molhada na bruma.
+[mestre] **Escolha A 1:** Lançar cabo longo e rebocar a barca até a pedra
+[mestre] **Escolha A 4:** As mãos ardem do sal, mas todos desembarcam secos agradecendo.
+[mestre] **Escolha B 1:** Acender lanterna baixa para marcar o canal seguro
+[mestre] **Escolha B 4:** A balsa chega por conta própria guiada pela luz firme.
+[mestre] **Escolha C 1:** Exigir parte da carga para estender a corda
+[mestre] **Escolha C 4:** Paga-se caro na pressa, embora o boato corra todos os trapiches.
+
+## SEL-EV-03 — Duelo de Vento e Lâmina no Cais
+`cultura: Clãs de Selos (Naruto) · região: Grand Line · tipo: encontro · figuras: SEL-CAN-temari · coleção: SELOS_EVENTOS`
+[mestre] **Sinal:** O vento levanta poeira diante das barracas de {ilha} quando {1} segura o leque pronta para cobrar uma dívida antiga.
+[mestre] **Escolha A 1:** Pedir pausa para afastar as bancas de fruta da praça
+[mestre] **Escolha A 4:** O cuidado evita estrago e abre espaço para diálogo calmo.
+[mestre] **Escolha B 1:** Testar o equilíbrio diante da rajada curta
+[mestre] **Escolha B 4:** O respeito pela firmeza encerra a briga com sorriso curto.
+[mestre] **Escolha C 1:** Vender aposta sobre quem recua primeiro
+[mestre] **Escolha C 4:** As moedas tilintam bem até o guarda mandar fechar a banca.
+
+## SEL-EV-04 — Exame Médico Sob Chuva Forte
+`cultura: Clãs de Selos (Naruto) · região: Grand Line · tipo: encontro · figuras: SEL-CAN-sakura-haruno · coleção: SELOS_EVENTOS`
+[mestre] **Sinal:** Uma barraca improvável enche de pescadores feridos em {ilha} enquanto {1} pede água limpa e ataduras novas.
+[mestre] **Escolha A 1:** Trazer panos limpos e ferver água no fogão de bordo
+[mestre] **Escolha A 4:** A noite passa comprida, mas cada ferido sai inteiro e o porto lembra o favor.
+[mestre] **Escolha B 1:** Organizar a fila e segurar a lona contra o vento
+[mestre] **Escolha B 4:** A ordem salva tempo precioso e aproxima até estranhos.
+[mestre] **Escolha C 1:** Cobrar pelos frascos extras do estoque
+[mestre] **Escolha C 4:** O lucro fecha a conta mas deixa o clima pesado na saída.
+
+## SEL-EV-05 — Alarme nos Portões da Floresta Fechada
+`cultura: Clãs de Selos (Naruto) · região: North Blue · tipo: zona_perigosa · figuras: SEL-ORG-12 · coleção: SELOS_EVENTOS`
+[mestre] **Sinal:** O arame vibra nas árvores de {ilha} e {1} puxa o bando para longe antes que uma sombra deslize no capim.
+[mestre] **Escolha A 1:** Ajudar a fechar a cerca e conferir o sinal de alerta
+[mestre] **Escolha A 4:** O cuidado evita um estrago grande perto das casas baixas.
+[mestre] **Escolha B 1:** Entrar só o bastante para puxar o batedor ferido
+[mestre] **Escolha B 4:** O resgate custa arranhões sérios mas salva uma vida.
+[mestre] **Escolha C 1:** Aproveitar para recolher ervas raras perto da cerca
+[mestre] **Escolha C 4:** A sacola volta cheia com risco constante de cobra ou guarda.
+
+## SEL-EV-06 — Provação na Gruta das Escamas Frias
+`cultura: Clãs de Selos (Naruto) · região: Novo Mundo · tipo: zona_perigosa · figuras: SEL-CAN-kabuto-yakushi · coleção: SELOS_EVENTOS`
+[mestre] **Sinal:** O chão úmido ecoa nas fendas de {ilha} enquanto {1} explica que um passo apressado desperta o veneno antigo.
+[mestre] **Escolha A 1:** Manter o ritmo calmo e recusar atalho perigoso
+[mestre] **Escolha A 4:** A paciência garante retorno seguro e respeito dos guardiões.
+[mestre] **Escolha B 1:** Apoiar um aprendiz assustado a voltar ao barco
+[mestre] **Escolha B 4:** O rapaz escapa inteiro e entrega um guia velho de cavernas.
+[mestre] **Escolha C 1:** Levar amostra mineral sem pedir permissão
+[mestre] **Escolha C 4:** O ganho vale ouro nos becos mas deixa inimigos atentos no rastro.
+
+## SEL-EV-07 — Rachadura Quente na Cratera das Bestas
+`cultura: Clãs de Selos (Naruto) · região: Novo Mundo · tipo: zona_perigosa · figuras: SEL-ORG-21 · coleção: SELOS_EVENTOS`
+[mestre] **Sinal:** Um pilar de pedra treme em {ilha} e {1} manda afastar os cavalos antes que a fumaça chegue ao vale.
+[mestre] **Escolha A 1:** Reforçar as cordas externas junto à patrulha
+[mestre] **Escolha A 4:** Os braços cedem no calor, mas o selo aguenta firme até o amanhecer.
+[mestre] **Escolha B 1:** Guiar os moradores vizinhos para longe da cinza
+[mestre] **Escolha B 4:** A saída ordenada evita pânico e garante apoio sincero depois.
+[mestre] **Escolha C 1:** Recolher lascas quentes perto da fenda
+[mestre] **Escolha C 4:** A coragem rende material raro mas quase queima as mãos.
+
+## SEL-EV-08 — Rima Improvisada no Porto do Trovão
+`cultura: Clãs de Selos (Naruto) · região: Novo Mundo · tipo: encontro · figuras: SEL-CAN-killer-b · coleção: SELOS_EVENTOS`
+[mestre] **Sinal:** Tambor e canto ecoam forte no trapiche de {ilha}, onde {1} convida qualquer viajante a completar o verso no ritmo.
+[mestre] **Escolha A 1:** Entrar na roda e arriscar uma rima simples de mar
+[mestre] **Escolha A 4:** A gargalhada quebra o gelo e conquista um bom prato quente.
+[mestre] **Escolha B 1:** Acompanhar batendo palmas num caixote vazio
+[mestre] **Escolha B 4:** O ritmo firme agrada a doca inteira e anima a tripulação.
+[mestre] **Escolha C 1:** Passar o chapéu cobrando moeda da plateia
+[mestre] **Escolha C 4:** Poucos pagam e o anfitrião dá risada achando a ideia audaciosa.

@@ -1333,3 +1333,30 @@ Códex: `MYS-001`, `EVT-006`
 **História:** Portal natural da entrada do Novo Mundo que obriga qualquer tripulação a provar domínio de leme e vontade firme.
 **Fonte:** onepiece.fandom.com/wiki/Raijin_Island
 [mestre] **Segredo:** Velhos diários indicam uma corrente subterrânea calma abaixo do recife norte que permite atravessar sem expor o mastro ao céu.
+
+## SEL-ZNP-floresta-da-morte — Floresta da Morte (Bosque dos Selos Rotos)
+`mar: North Blue · cultura: Clãs de Selos (Naruto) · zona: Zona Perigosa · tier: S · coleção: SELOS_ZONAS`
+**Autoridade:** Vigiada por portões de arame e guardas externos da Folha Costeira.
+**Perigo ambiental:** Árvores colossais cujas raízes engolem trilhas, névoa venenosa baixa e feras gigantes que caçam qualquer ruído.
+**Criaturas e eventos:** Criaturas envolvidas: cobras de escamas negras, sanguessugas de lama e lobos de névoa. Eventos: aprendiz perdido, coleta de pergaminho falso e quebra de cerca externa.
+**História:** Usada antigamente para provas severas; hoje é zona interditada onde só entram batedores com autorização dupla.
+**Fonte:** naruto.fandom.com/wiki/Forest_of_Death
+[mestre] **Segredo:** No miolo da mata existe uma torre silenciosa contendo registros lacrados de antigos pactos de invocação.
+
+## SEL-ZNP-caverna-ryuchi — Caverna Ryuchi (Gruta das Escamas Frias)
+`mar: Novo Mundo · cultura: Clãs de Selos (Naruto) · zona: Zona Perigosa · tier: SS · coleção: SELOS_ZONAS`
+**Autoridade:** Sem governo humano; serpentes antigas testam quem ousa pisar no salão úmido.
+**Perigo ambiental:** Salões de pedra escorregadia iluminados por fungos frios onde o ar exige equilíbrio perfeito de energia natural.
+**Criaturas e eventos:** Criaturas envolvidas: cobras de escamas negras e guardiãs de veneno. Eventos: provação de pacto, perda de equilíbrio e fuga de aprendiz desesperado.
+**História:** Refúgio antigo de um tipo perigoso de senjutsu que castiga quem aceita o treino sem firmeza mental.
+**Fonte:** naruto.fandom.com/wiki/Ry%C5%ABchi_Cave
+[mestre] **Segredo:** Quem falha na provação não morre de ferimento comum — permanece quieto e petrificado como aviso na galeria.
+
+## SEL-ZNP-cratera-das-bestas — Cratera das Bestas (Bacia da Maré Roxa)
+`mar: Novo Mundo · cultura: Clãs de Selos (Naruto) · zona: Zona Perigosa · tier: SSS · coleção: SELOS_ZONAS`
+**Autoridade:** Patrulha conjunta das cinco vilas em anéis distantes de pedra.
+**Perigo ambiental:** Terreno rachado que ainda exala calor súbito e ressonância de chakra selvagem capaz de enlouquecer animais pequenos.
+**Criaturas e eventos:** Criaturas envolvidas: feras gigantes corrompidas e sombras de chakra puro. Eventos: vazamento de selo, choque entre facções renegadas e resgate de guarda ferido.
+**História:** Cicatriz de um combate lendário onde selos gigantes foram cravados para segurar bestas de poder descomunal.
+**Fonte:** naruto.fandom.com/wiki/Tailed_Beast
+[mestre] **Segredo:** Os pilares cravados no fundo não contêm apenas uma criatura — seguram uma falha de chakra que cresce se os cinco anéis se desalinham.

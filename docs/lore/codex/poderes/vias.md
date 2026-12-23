@@ -519,3 +519,45 @@
 **Limite:** Desgaste severo nas juntas; sem Haki real, cede a defesas intangíveis ou pressão de vontade superior.
 **Quem usa:** Oficiais treinados da Marinha e agentes do governo.
 **Fonte:** onepiece.fandom.com/wiki/Rokushiki
+
+## SEL-VIA-fuinjutsu-de-pergaminho — Fuinjutsu de Pergaminho e Maré
+`sistema: chakra · cultura: Clãs de Selos (Naruto) · raridade: incomum · coleção: SELOS_VIAS`
+**Resumo:** Escrita de selos em papel impermeável para guardar carga, bloquear chakra e conter maldições mediante preparo e contato.
+**Limite:** Exige pincel, tinta seca e tempo; **não** afeta Nen, Ki, Reiatsu nem Haki.
+**Quem usa:** Mestres do Redemoinho, Minato e escribas da Folha.
+**Fonte:** naruto.fandom.com/wiki/F%C5%ABinjutsu
+
+## SEL-VIA-genjutsu-de-espelho — Genjutsu de Névoa e Espelho
+`sistema: chakra · cultura: Clãs de Selos (Naruto) · raridade: incomum · coleção: SELOS_VIAS`
+**Resumo:** Ilusões sensoriais sutis que desviam visão, ouvido e noção de distância sem deixar rastro físico.
+**Limite:** Dor real, toque de aliado atento ou interrupção no fluxo desfazem a ilusão.
+**Quem usa:** Itachi, Kurenai e batedores de vigilância.
+**Fonte:** naruto.fandom.com/wiki/Genjutsu
+
+## SEL-VIA-kuchiyose-de-mar — Kuchiyose de Pacto e Sangue
+`sistema: chakra · cultura: Clãs de Selos (Naruto) · raridade: rara · coleção: SELOS_VIAS`
+**Resumo:** Contratos escritos com animais inteligentes que cruzam o oceano em socorro ao usuário quando chamados.
+**Limite:** Depende de pergaminho assinado e consome reserva pesada de chakra conforme o porte da fera.
+**Quem usa:** Jiraiya, Tsunade e Orochimaru.
+**Fonte:** naruto.fandom.com/wiki/Summoning_Technique
+
+## SEL-VIA-taijutsu-punho-suave — Punho Suave e Leitura de Fluxo
+`sistema: chakra · cultura: Clãs de Selos (Naruto) · raridade: incomum · coleção: SELOS_VIAS`
+**Resumo:** Golpes rápidos com a palma aberta voltados a travar pontos internos de chakra e desarmar oponentes sem sangue.
+**Limite:** Alcance curto; ineficaz contra inimigos sem sistema de chakra interno para bloquear.
+**Quem usa:** Neji, Hinata e linhagem Hyuga.
+**Fonte:** naruto.fandom.com/wiki/Gentle_Fist
+
+## SEL-VIA-senjutsu-do-monte — Senjutsu de Equilíbrio Natural
+`sistema: chakra · cultura: Clãs de Selos (Naruto) · raridade: lendaria · coleção: SELOS_VIAS`
+**Resumo:** Absorção paciente da energia do ambiente para ampliar força, reflexo e alcance de técnicas elementais.
+**Limite:** Desequilíbrio ao reunir energia demais transforma o corpo ou causa colapso físico.
+**Quem usa:** Jiraiya, Hashirama e Naruto.
+**Fonte:** naruto.fandom.com/wiki/Senjutsu
+
+## SEL-VIA-ninken-e-ferramentas — Tática de Ferramentas e Cães de Pista
+`sistema: chakra · cultura: Clãs de Selos (Naruto) · raridade: comum · coleção: SELOS_VIAS`
+**Resumo:** Coordenação entre faro adestrado, fios metálicos, kunais leves e papéis explosivos preparados com antecedência.
+**Limite:** Sofre quando chuva alaga o rastro ou quando o estoque de ferramentas acaba no meio da viagem.
+**Quem usa:** Kakashi, batedores e escoltas costeiras.
+**Fonte:** naruto.fandom.com/wiki/Ninken

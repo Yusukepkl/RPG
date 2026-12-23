@@ -106,6 +106,7 @@
 **Troca:** Clãs vendem papel resistente e tinta seca; conventos trocam sinos de vigília e avisos de surtos no West Blue.
 **Pelas costas:** "Eles gastam dez páginas de voto para fazer o que um selo limpo resolve em dois traços."
 **Cena de porto:** No Escolho dos Sete Selos, uma noviça de barreiras segura a lanterna enquanto um papeleiro de Névoa-Tinta troca uma tira rasgada pela ventania.
+**História do laço:** Quando maldições cercaram o Portal no passado, selos shinobi ajudaram a segurar as fendas enquanto freiras levantavam cortinas.
 
 ## Clãs de Selos × Reinos de Grimórios
 **Tom:** desconfiança
@@ -113,6 +114,7 @@
 **Troca:** Clãs compram couro de encadernação e cola fina; torres compram pincéis de areia das Dunas e tintas à prova de mar.
 **Pelas costas:** "Mago de torre coleciona segredo alheio como se fosse bicho em vidro."
 **Cena de porto:** Na Escarpa das Três Bibliotecas, um escriba do Sol Selado examina a lombada de um livro usado procurando marcas de clã antigo.
+**História do laço:** Uma venda de pergaminhos roubados em bibliotecas do sul ainda pesa nas conversas formais entre escribas e magos.
 
 ## Clãs de Selos × Dojôs da Lâmina Espiritual
 **Tom:** respeito
@@ -120,6 +122,7 @@
 **Troca:** Clãs compram lâminas curtas de têmpera fria; dojôs compram papel fino de lanternas e ervas da Folha Fria.
 **Pelas costas:** "Gente de selo some antes do chá esfriar, mas nunca quebra a palavra dada na neve."
 **Cena de porto:** Na Ponte da Geada Cinzenta, um barqueiro de selos e um afiador da Forja Silenciosa dividem caldo quente esperando a névoa levantar.
+**História do laço:** Séculos dividindo invernos gelados ensinaram as duas culturas a respeitar o silêncio antes de sacar lâmina.
 
 ## Clãs de Selos × Guildas de Caçadores
 **Tom:** desconfiança
@@ -127,6 +130,7 @@
 **Troca:** Clãs usam o correio neutro da Cruz de Sal para cartas seladas; guildas compram pílulas de vigília e tintas raras.
 **Pelas costas:** "Caçador vende até o mapa da casa da própria mãe se a balança pender."
 **Cena de porto:** No Porto da Cruz de Sal, uma mensageira da guilda entrega um tubo lacrado a um vigia da Folha Fria sem perguntar o nome dele.
+**História do laço:** Caçadores contratados por nobres já mapearam canais secretos do norte, deixando o trato cordial mas vigilante.
 
 ## Clãs de Selos × Serras da Respiração
 **Tom:** respeito
@@ -134,6 +138,7 @@
 **Troca:** Clãs compram sachês de glicínia e aço solar fino; serras compram pomadas de queimadura e papel resistente a umidade.
 **Pelas costas:** "Pessoal das serras treina até perder o fôlego, mas sabe guardar segredo de trilha."
 **Cena de porto:** Na Encosta da Chama e do Veneno, duas curandeiras comparam receitas de pomada enquanto secam raízes perto da fornalha.
+**História do laço:** Trocas antigas de ervas e tinta ajudaram ambos os lados a vigiar estradas noturnas contra pragas.
 
 ## Clãs de Selos × Ilhas-Templo de Ki
 **Tom:** comércio
@@ -141,6 +146,7 @@
 **Troca:** Clãs compram seda celeste para velas discretas; templos compram pincéis, ervas de inverno e papel de registro de torneio.
 **Pelas costas:** "Lutador de ki grita o nome do golpe antes de bater — ótimo para quem prefere ouvir de longe."
 **Cena de porto:** Em Nuvem-de-Âmbar, um mensageiro de selos amarra tubos de papel no cesto de um balão de carga antes da descida.
+**História do laço:** Mestres de ambos os povos gostam de testar equilíbrio e fôlego sem jamais misturar suas técnicas.
 
 ## Clãs de Selos × Fortalezas do Ferro Negro
 **Tom:** rixa
@@ -148,6 +154,7 @@
 **Troca:** Clãs compram ferro bruto da Mina do Velho Ferro; fortalezas compram remédios de queimadura e mapas de degelo.
 **Pelas costas:** "Mercenário do ferro acha que peso de armadura substitui olho aberto na névoa."
 **Cena de porto:** Na Ponte da Geada Cinzenta, dois vigias de selos encaram soldados do Falcão de Gelo enquanto a balsa encosta no gelo.
+**História do laço:** Um contrato antigo de escolta em ponte gelada gerou aliança prática diante de cercos pesados.
 
 ## Clãs de Selos × Oficinas da Troca
 **Tom:** comércio
@@ -155,6 +162,7 @@
 **Troca:** Clãs compram prensas de latão e engrenagens de balsa; oficinas compram papel de registro e ervas medicinais.
 **Pelas costas:** "Alquimista desenha bonito no chão, mas trava inteiro quando o vento apaga o giz."
 **Cena de porto:** No Oásis de Marfim, um piloto fluvial das Dunas negocia um lote de gesso seco em troca de sacos de pílulas de gengibre.
+**História do laço:** Trocadores de papel e engenheiros sempre negociam tintas minerais e próteses resistentes ao frio.
 
 ## Clãs de Selos × Atóis dos Despertos
 **Tom:** respeito
@@ -162,6 +170,7 @@
 **Troca:** Clãs compram redes fortes e peixe seco; atóis compram papel, tinta escolar e alertas de patrulhas navais.
 **Pelas costas:** "Morador de atol desconfia de todo mundo, mas nunca esquece quem abriu a porta na chuva."
 **Cena de porto:** No Refúgio de Raiz-Dura, uma professora recebe um pacote de cadernos costurados trazido por um barqueiro silencioso do norte.
+**História do laço:** Famílias perseguidas do sul acharam passagem silenciosa nas balsas de névoa sem deixar nome no livro.
 
 ## Clãs de Selos × Portos de Detetives
 **Tom:** rixa
@@ -169,6 +178,7 @@
 **Troca:** Clãs compram capas enceradas da Baía da Gárgula; portos compram tintas difíceis de falsificar para apólices de seguro.
 **Pelas costas:** "Detetive de porto passa a noite no telhado e ainda cai na primeira cortina de fumaça."
 **Cena de porto:** No Porto de Cobre, uma arquivista confere o selo de tinta de um mercador da Folha Fria sob a luz do lampião.
+**História do laço:** Um agente infiltrado roubou cópias de tratados no passado, alimentando desconfiança mútua nos portos do oeste.
 
 ## Conventos de Barreiras × Reinos de Grimórios
 **Tom:** desconfiança
@@ -493,3 +503,12 @@
 **Pelas costas:** "Capitão de Sentina jura paz no primeiro gole e vende a âncora no segundo."
 **Cena de porto:** Num trapiche de Loguetown, um artilheiro corsário compara pistolas de latão com uma piloto de Sentina sob chuva fina.
 **História do laço:** A primeira escuna a cruzar o canal até Sentina trouxe laranjas do East Blue e voltou com ferro pesado e histórias de serpentes.
+
+## SEL-LAC-runeterra — Clãs de Selos × Runeterra
+`cultura: Clãs de Selos (Naruto) · par: Runeterra · coleção: SELOS_LACOS`
+**Tom:** respeito
+**Motivo:** A disciplina silenciosa de Ionia e da Ordem Kinkou lembra diretamente o código antigo dos clãs de selos.
+**Troca:** Trocando papel impermeável, tinta fria e sinais de patrulha entre os arquipélagos da névoa e Weh'le.
+**Pelas costas:** "Os mestres de Ionia demoram demais ouvindo árvore, mas nunca furam palavra em ronda."
+**Cena de porto:** Num píer úmido do norte, um batedor shinobi testa a dobra de um papel de selo ao lado de um vigia Kinkou.
+**História do laço:** O primeiro pacto de troca nasceu quando um bote de Ionia salvou aprendizes perdidos no nevoeiro fechado.

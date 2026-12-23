@@ -75,3 +75,237 @@
 **Falsificação:** Cópias de latão esquentam demais e têm o traço central invertido.
 **Quem procura:** Escribas antigos do Sol Selado e colecionadores do Novo Mundo.
 **Descrição:** "Um sinete pesado de bronze escuro gravado com linhas fechadas e gastas pelo uso. Quando molhado em tinta fresca, o metal vibra de leve contra a palma."
+
+## SEL-ITM-01 — Kunai de Equilíbrio com Argola
+`tipo: arma · sistema: chakra · rank: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
+**Tipo:** arma
+**Sistema:** chakra
+**Origem:** Vila da Folha Oculta
+**Quem usa:** Aprendizes e veteranos.
+**Feito por:** Ferreiros de folha
+**Efeito:** Lâmina curta multifuncional para arremesso, amarração de fio ou trava de corda.
+**Custo e limite:** Alcance curto e pouca penetração contra couraça grossa.
+**Falsificação:** A cópia entorta ao cair no concreto e tem argola mal soldada.
+**Aparência:** Pequena adaga reta de ferro escuro com argola redonda no cabo envolvido em faixa branca simples.
+**Fonte:** naruto.fandom.com/wiki/Kunai
+
+## SEL-ITM-02 — Shuriken de Quatro Pontas
+`tipo: arma · sistema: chakra · rank: E · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
+**Tipo:** arma
+**Sistema:** chakra
+**Origem:** Arquipélago de Névoa-Tinta
+**Quem usa:** Todos os clãs shinobi.
+**Feito por:** Oficinas costeiras
+**Efeito:** Estrela chata usada para distrair ou cortar cabos leves à distância.
+**Custo e limite:** Leve demais para atravessar madeira dura ou vento forte.
+**Falsificação:** Versões ruins vibram torto no ar e perdem o centro.
+**Aparência:** Estrela metálica escura de quatro pontas com furo central limpo e fio gasto nas bordas.
+**Fonte:** naruto.fandom.com/wiki/Shuriken
+
+## SEL-ITM-03 — Pergaminho Impermeável de Selo
+`tipo: ferramenta · sistema: chakra · rank: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
+**Tipo:** ferramenta
+**Sistema:** chakra
+**Origem:** Atalaia do Redemoinho
+**Quem usa:** Escribas e mensageiros.
+**Feito por:** Tintureiros de sal
+**Efeito:** Guarda armas, remédios ou cartas secas sem estragar mesmo debaixo de tempestade.
+**Custo e limite:** Exige tinta firme e tempo calmo para lacrar direito.
+**Falsificação:** Papel comum borra só com vapor de água morna.
+**Aparência:** Rolo médio de papel espesso bege enrolado em bastões de madeira escura com fita vermelha fina.
+**Fonte:** naruto.fandom.com/wiki/Scroll
+
+## SEL-ITM-04 — Protetor de Testa em Aço Escovado
+`tipo: comum · sistema: chakra · rank: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
+**Tipo:** comum
+**Sistema:** chakra
+**Origem:** Vila da Folha Oculta
+**Quem usa:** Membros dos cinco portos.
+**Feito por:** Ferreiros de vila
+**Efeito:** Placa fina presa em faixa larga que identifica a vila e ampara raspões leves.
+**Custo e limite:** Pouca defesa real contra golpes diretos de lâmina pesada.
+**Falsificação:** A falsificação usa folha fina que amassa só com aperto dos dedos.
+**Aparência:** Faixa azul-escura de pano grosso segurando uma placa retangular de metal polido com quatro rebites.
+**Fonte:** naruto.fandom.com/wiki/Forehead_Protector
+
+## SEL-ITM-05 — Tinta Negra à Prova de Maresia
+`tipo: consumivel · sistema: chakra · rank: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
+**Tipo:** consumivel
+**Sistema:** chakra
+**Origem:** Arquipélago de Névoa-Tinta
+**Quem usa:** Fuinjutsukas e cartógrafos.
+**Feito por:** Mestres do papel
+**Efeito:** Mistura oleosa de carvão e resina usada para desenhar selos limpos em navios molhados.
+**Custo e limite:** Estraga se congelar no inverno sem agitar antes.
+**Falsificação:** Tinta barata escorre azulada assim que toca água salgada.
+**Aparência:** Frasco baixo de cerâmica escura com tampa de rolha lacrada e pequena etiqueta em papel seco.
+**Fonte:** adaptacao/clas-de-selos
+
+## SEL-ITM-06 — Bomba de Fumaça de Cedro
+`tipo: consumivel · sistema: chakra · rank: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
+**Tipo:** consumivel
+**Sistema:** chakra
+**Origem:** Ilha da Folha Fria
+**Quem usa:** Ninjas de campo e escoltas.
+**Feito por:** Batedores de vila
+**Efeito:** Levanta cortina cinza espessa que cobre fuga curta no cais ou beco.
+**Custo e limite:** Vento aberto dispersa tudo antes da curva fechar.
+**Falsificação:** Bolinhas falsas soltam pó ralo com cheiro forte de cinza velha.
+**Aparência:** Esfera pequena embrulhada em papel pardo amarrada com barbante seco e marca simples de giz.
+**Fonte:** naruto.fandom.com/wiki/Smoke_Bomb
+
+## SEL-ITM-07 — Pílula de Vigília de Gengibre
+`tipo: consumivel · sistema: chakra · rank: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
+**Tipo:** consumivel
+**Sistema:** chakra
+**Origem:** Bosque do Sapo Antigo
+**Quem usa:** Vigias, médicos e viajantes.
+**Feito por:** Ervanários
+**Efeito:** Sustenta atenção e aquece o corpo durante longas noites de guarda ou travessia fria.
+**Custo e limite:** Causa exaustão forte e dor de cabeça no dia seguinte.
+**Falsificação:** Mistura falsa tem gosto puramente açucarado sem ardência na língua.
+**Aparência:** Pequeno estojo de bambu fechado contendo bolinhas escuras secas com cheiro forte de erva e gengibre.
+**Fonte:** naruto.fandom.com/wiki/Military_Rations_Pill
+
+## SEL-ITM-08 — Espada Larga da Névoa (Réplica de Ofício)
+`tipo: arma · sistema: chakra · rank: A · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
+**Tipo:** arma
+**Sistema:** chakra
+**Origem:** Ilhas da Névoa Fria
+**Quem usa:** Espadachins do norte.
+**Feito por:** Ferreiros da bruma
+**Efeito:** Lâmina pesada de corte longo forjada para quebrar escudos e cordas grossas no nevoeiro.
+**Custo e limite:** Exige braços muito fortes e cansa em espaço estreito.
+**Falsificação:** A cópia comum perde equilíbrio perto da ponta e enferruja nas bordas.
+**Aparência:** Espada comprida e larga de aço fosco, enrolada parcialmente em tiras de pano branco gasto no cabo.
+**Fonte:** naruto.fandom.com/wiki/Seven_Ninja_Swordsmen_of_the_Mist
+
+## SEL-ITM-09 — Selo de Contenção em Placa de Cobre
+`tipo: reliquia · sistema: chakra · rank: S · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
+**Tipo:** reliquia
+**Sistema:** chakra
+**Origem:** Atalaia do Redemoinho
+**Quem usa:** Mestres guardiões de portos e criptas.
+**Feito por:** Antigos mestres Uzumaki
+**Efeito:** Quando pregado com preparo e contato, fortalece o Selo Shinobi contra reservas grandes de chakra e maldições.
+**Custo e limite:** Não afeta Nen, Ki, Reiatsu ou Haki; uso descuidado aquece e racha a placa.
+**Falsificação:** Cobre pintado não ressoa em silêncio perto de pergaminho selado.
+**Aparência:** Placa fina de cobre avermelhado gravada com espirais profundos e dois furos para amarrar cordão escuro.
+**Fonte:** adaptacao/clas-de-selos
+
+## SEL-ITM-10 — Carretel de Fio de Aço Fino
+`tipo: ferramenta · sistema: chakra · rank: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
+**Tipo:** ferramenta
+**Sistema:** chakra
+**Origem:** Vila da Folha Oculta
+**Quem usa:** Batedores e guardas.
+**Feito por:** Artífices locais
+**Efeito:** Permite armar avisos de porta, recolher armas ou desviar projéteis leves.
+**Custo e limite:** Corta os dedos de quem puxa sem luva fina.
+**Falsificação:** Arame comum dá nó permanente na primeira curva apertada.
+**Aparência:** Carretel compacto de madeira escura envolto em fio metálico quase invisível sob luz baixa.
+**Fonte:** naruto.fandom.com/wiki/Wire_String
+
+## SEL-ITM-11 — Leque Dobrável de Vento
+`tipo: arma · sistema: chakra · rank: B · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
+**Tipo:** arma
+**Sistema:** chakra
+**Origem:** Porto da Areia Seca
+**Quem usa:** Guerreiros da areia como Temari.
+**Feito por:** Artesãos das dunas
+**Efeito:** Amplia cortes de vento para empurrar fumaça, afastar flechas e balançar velas inimigas.
+**Custo e limite:** Incomoda muito em corredores fechados e pesa em chuva densa.
+**Falsificação:** Papel simples rasga na primeira batida forte contra ar seco.
+**Aparência:** Grande leque dobrável de madeira escura e tecido creme reforçado com varetas de ferro leve.
+**Fonte:** naruto.fandom.com/wiki/Giant_Folding_Fan
+
+## SEL-ITM-12 — Estojo Médico de Ervas da Folha
+`tipo: ferramenta · sistema: chakra · rank: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
+**Tipo:** ferramenta
+**Sistema:** chakra
+**Origem:** Ilha da Folha Fria
+**Quem usa:** Médicos de bordo e aprendizes.
+**Feito por:** Clínicas ninja
+**Efeito:** Reúne agulhas finas, ataduras limpas e pomada de erva para cortes e torções.
+**Custo e limite:** Não cura doença rara nem substitui médico em ferida grave.
+**Falsificação:** Pano velho reutilizado solta cheiro de mofo ao abrir.
+**Aparência:** Bolsa quadrada de lona cinza com cruz discreta costurada e frascos curtos alinhados no interior.
+**Fonte:** adaptacao/clas-de-selos
+
+## SEL-ITM-13 — Máscara de Madeira dos Vigias
+`tipo: comum · sistema: chakra · rank: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
+**Tipo:** comum
+**Sistema:** chakra
+**Origem:** Ilhas da Névoa Fria
+**Quem usa:** Agentes ANBU e batedores.
+**Feito por:** Escultores locais
+**Efeito:** Cobre a expressão do rosto e ajuda batedores a manter anonimato em portos tensos.
+**Custo e limite:** Limita um pouco a visão lateral durante perseguição.
+**Falsificação:** Máscara de feira racha no primeiro impacto e não traz forro de pano.
+**Aparência:** Máscara branca leve esculpida com traços de raposa estilizada, cordão preto e pintura vermelha discreta.
+**Fonte:** naruto.fandom.com/wiki/Anbu
+
+## SEL-ITM-14 — Bola de Argila Selada
+`tipo: consumivel · sistema: chakra · rank: B · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
+**Tipo:** consumivel
+**Sistema:** chakra
+**Origem:** Fortaleza da Pedra Cinza
+**Quem usa:** Especialistas da pedra.
+**Feito por:** Artífices da pedra
+**Efeito:** Moldada à mão com chakra para estourar a distância contra travas e barricadas.
+**Custo e limite:** Sensível a umidade extrema e descarga elétrica.
+**Falsificação:** Argila comum não conserva calor interno nem solta faísca branca.
+**Aparência:** Pequena bolsa de couro escuro com duas bolas foscas de argila branca seca e lisa.
+**Fonte:** naruto.fandom.com/wiki/Explosive_Clay
+
+## SEL-ITM-15 — Quilha de Madeira de Cedro Antigo
+`tipo: peca_navio · sistema: chakra · rank: B · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
+**Tipo:** peca_navio
+**Sistema:** chakra
+**Origem:** Vila da Folha Oculta
+**Quem usa:** Barcos de escolta e batedores.
+**Feito por:** Carpinteiros de enseada
+**Efeito:** Reduz o ruído do casco contra ondas curtas, ideal para aproximações na neblina.
+**Custo e limite:** Mais leve que carvalho gigante, sofrendo contra abalroamento frontal.
+**Falsificação:** Madeira verde entorta fora da água e cheira a seiva fresca demais.
+**Aparência:** Viga longa e reta de cedro escuro liso com furos alinhados e marcas de óleo protetor.
+**Fonte:** adaptacao/clas-de-selos
+
+## SEL-ITM-16 — Vela Cinzenta Corta-Bruma
+`tipo: peca_navio · sistema: chakra · rank: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
+**Tipo:** peca_navio
+**Sistema:** chakra
+**Origem:** Ilhas da Névoa Fria
+**Quem usa:** Barcos de patrulha e contrabandistas.
+**Feito por:** Tecelões da baía
+**Efeito:** Mistura-se à neblina costeira e segura vento fraco sem estalar alto.
+**Custo e limite:** Sofre rasgo mais rápido sob tempestade aberta.
+**Falsificação:** Lona tingida comum brilha úmida ao sol e pesa dobrada.
+**Aparência:** Pano largo cinza-azulado de trama fechada com costuras duplas e ilhós de ferro fosco.
+**Fonte:** adaptacao/clas-de-selos
+
+## SEL-ITM-17 — Marionete de Escolta em Madeira Seca
+`tipo: artefato · sistema: chakra · rank: A · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
+**Tipo:** artefato
+**Sistema:** chakra
+**Origem:** Porto da Areia Seca
+**Quem usa:** Especialistas da areia.
+**Feito por:** Mestres marionetistas
+**Efeito:** Boneco articulado guiado por fios que bloqueia flechas e alcança alvos à distância.
+**Custo e limite:** Inútil se os fios partirem ou se a água salgada inchar as juntas.
+**Falsificação:** Brinquedo comum não esconde compartimentos internos nem travas leves.
+**Aparência:** Figura articulada de madeira clara envernizada coberta por manto simples cinza com dedos móveis.
+**Fonte:** naruto.fandom.com/wiki/Puppet_Technique
+
+## SEL-ITM-18 — Cabaça Seca de Areia Fina
+`tipo: ferramenta · sistema: chakra · rank: A · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
+**Tipo:** ferramenta
+**Sistema:** chakra
+**Origem:** Porto da Areia Seca
+**Quem usa:** Guardas das dunas e Gaara.
+**Feito por:** Artesãos das dunas
+**Efeito:** Reserva areia leve pronta para defesa ou sinalização em lugares úmidos.
+**Custo e limite:** Pesa bastante nos ombros de quem não domina o fluxo próprio.
+**Falsificação:** Areia comum de praia gruda molhada e não escorre limpa pelo gargalo.
+**Aparência:** Cabaça grande curvilínea cor de barro seco presa por corda grossa e faixa larga sobre o ombro.
+**Fonte:** naruto.fandom.com/wiki/Gaara%27s_Gourd

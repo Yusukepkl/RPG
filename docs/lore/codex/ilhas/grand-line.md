@@ -3764,6 +3764,10 @@ Chapéu de Palha: Marco 10 (o reino do deserto) acontece no reino vizinho. Depoi
 **Marca visível:** As comportas antigas de bronze no canal central ainda trazem riscos de faca marcando a maior seca já vista.
 **Discordância:** Uns dizem que a areia move sozinha por causa do vento; velhos pilotos juram que há ruínas enterradas desviando o rio lá embaixo.
 **Ditado local:** "Desviar água nas Dunas custa mais caro que roubar ouro."
+**Subcultura:** Portos da Areia Seca
+**Clima:** Sol seco intenso de dia, vento quente com poeira e madrugadas frias
+**Vizinhos e rotas:** Três marés da costa até Porto da Areia Seca e rotas longas de escuna no Paraíso
+**Rivalidades:** Disputa direitos de água limpa contra comerciantes oportunistas e torres rivais
 
 ## atlas-cidade-das-aguas-e-dos-estaleiros — Cidade das Águas e dos Estaleiros
 `mar: Grand Line · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3960,3 +3964,33 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Clima e vizinhos:** Frio severo com neve quase o ano todo; rota de inverno entre o início do Paraíso e Alubarna.
 **Rivalidades:** Memória amarga de nobres que fugiram levando médicos e deixaram vilas desamparadas.
 **Fonte:** onepiece.fandom.com/wiki/Drum_Island
+
+## SEL-ILH-porto-da-areia-seca — Porto da Areia Seca (Canal das Dunas)
+`mar: Grand Line · cultura: Clãs de Selos (Naruto) · subcultura: Portos da Areia Seca · tier: B–A · tipo: ilha · coleção: SELOS_ILHAS`
+**Autoridade:** Conselho das cisternas e guarda do vento
+**Economia:** Tecidos leves, vidro de areia, marionetes de ofício e água medida
+**Conflito atual:** Tempestades de poeira fecham o ancoradouro e encarecem madeira boa de reparo.
+**História:** Cais de barro cozido protegido por torres baixas que seguram o vento contra o deserto aberto.
+**Clima e vizinhos:** Calor intenso ao meio-dia e noites secas muito frias; vizinho do Reino das Dunas de Areia Viva.
+**Rivalidades:** Rivalidade comercial com oficinas do sul por acesso a madeiras fortes para reparo.
+**Fonte:** naruto.fandom.com/wiki/Sunagakure
+
+## SEL-ILH-vale-das-duas-estatuas — Vale das Duas Estátuas (Catarata do Fim)
+`mar: Grand Line · cultura: Clãs de Selos (Naruto) · subcultura: Linhagens dos Olhos Antigos · tier: A–S · tipo: ilha · coleção: SELOS_ILHAS`
+**Autoridade:** Neutro; vigiado apenas por patrulhas esporádicas de fronteira
+**Economia:** Nenhuma comercial; ponto de peregrinação e duelo de honra
+**Conflito atual:** Dois monumentos antigos lembram a velha rixa entre linhagens que ainda divide mestres atuais.
+**História:** Duas figuras gigantes esculpidas nos paredões de uma cachoeira alta dividindo águas claras e escuras.
+**Clima e vizinhos:** Neblina úmida e rugido constante da queda d'água; passagem perigosa para barcos sem prático.
+**Rivalidades:** Símbolo da rivalidade eterna entre ramos familiares que não conseguem esquecer velhos erros.
+**Fonte:** naruto.fandom.com/wiki/Valley_of_the_End
+
+## SEL-ILH-costa-da-chuva-eterna — Costa da Chuva Eterna (Torres de Chumbo)
+`mar: Grand Line · cultura: Clãs de Selos (Naruto) · subcultura: Sobreviventes do Redemoinho · tier: A–S · tipo: ilha · coleção: SELOS_ILHAS`
+**Autoridade:** Vigilantes mascarados sob comando reservado
+**Economia:** Tubulações de cobre, capas enceradas, informação discreta e ferragens
+**Conflito atual:** Pobreza persistente alimenta mágoa antiga contra as grandes vilas que lutaram sobre suas pontes.
+**História:** Torres metálicas escuras ligadas por canos altos sob chuva ininterrupta que reflete lanternas âmbar.
+**Clima e vizinhos:** Tempestade quase diária e vento encanado frio; escala tensa entre o Paraíso e o Novo Mundo.
+**Rivalidades:** Hostilidade fria contra fardas dos cinco grandes portos e refúgio discreto de mensageiros.
+**Fonte:** naruto.fandom.com/wiki/Amegakure

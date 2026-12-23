@@ -108,3 +108,67 @@
 [mestre] **Lucrar 3:** Cinco apertos de mão, cinco adiantamentos. O contramestre pergunta o que acontece se não houver pacto.
 [mestre] **Assistir 2:** Ninguém levanta a voz. É o silêncio mais barulhento do Novo Mundo.
 <!-- dados: {"_col":"CULTURE_MILESTONES","_ord":5,"key":"1-6","culture":1,"n":6,"title":"Cinco tintas numa mesa","region":"Novo Mundo","figures":["CAN-NARUTO-UZUMAKI","CAN-GAARA","CAN-KAKASHI-HATAKE"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["paz","pact:fac-shino|fac-mar"]],"melhor":["§Fim melhor 1",["paz","pact:fac-shino|fac-mar","pact:fac-shino|fac-gov","people:fac-shino:4"]],"pior":["§Fim pior 1",["shock:levante:5","heat:fac-shino:2"]],"ajudar":["§Ajudar 1","Vigília sem nome e sem prêmio","dia","§Ajudar 4"],"atrapalhar":["Contar a cada velho o que o outro disse","Todos eles têm netos com faca","nome","§Atrapalhar 4"],"lucrar":["§Lucrar 1","Se der errado, são cinco cobradores","§Lucrar 3"],"assistir":["Sentar no fundo e contar as canetas","§Assistir 2"]}} -->
+
+## SEL-MAR-01 — O Selo Partido da Biblioteca Submersa
+`cultura: Clãs de Selos (Naruto) · região: North Blue · figuras: SEL-CAN-sakura-haruno, SEL-ORG-04 · coleção: SELOS_MARCOS`
+[mestre] **Boato:** Barqueiros contam que folhas secas boiaram intactas fora da enseada de {ilha}, trazendo tinta fresca sem dono.
+[mestre] **Sinal:** Um cofre antigo aparece na maré baixa de {ilha}; {1} confere os lacres enquanto {2} segura a lanterna contra o vento.
+[mestre] **Fim padrão 1:** Os escribas de {ilha} resgatam metade dos pergaminhos e fecham o canal até reforçar a guarda.
+[mestre] **Fim melhor 1:** {1} e {2} salvam todo o arquivo em {ilha} e abrem cópias abertas para aprendizes médicos.
+[mestre] **Fim pior 1:** Um mercenário rouba o baú úmido em {ilha}, empurrando os clãs locais a dobrar a vigilância sobre estranhos.
+[mestre] **Ajudar 1:** Segurar as cordas do cofre enquanto os escribas limpam os selos
+[mestre] **Ajudar 4:** O trabalho duro na água gelada garante a confiança da vila e um rolo impermeável de presente.
+[mestre] **Atrapalhar 1:** Abrir uma brecha na neblina para atrair fiscais curiosos
+[mestre] **Atrapalhar 4:** A confusão deixa escapar papéis raros mas fecha os portões de cedro para o navio.
+[mestre] **Lucrar 1:** Vender tinta seca e capas enceradas aos batedores encharcados
+[mestre] **Lucrar 3:** O lucro sai fácil enquanto o porto conta quantos pergaminhos faltam.
+[mestre] **Assistir 1:** Observar o trabalho silencioso da muralha
+[mestre] **Assistir 2:** Dá para aprender rápido como um selo limpo aguenta água salgada sem borrar.
+
+## SEL-MAR-02 — A Trégua Seca do Canal das Dunas
+`cultura: Clãs de Selos (Naruto) · região: Grand Line · figuras: SEL-CAN-temari, SEL-ORG-09 · coleção: SELOS_MARCOS`
+[mestre] **Boato:** Dizem que a caravana da Areia em {ilha} vai suspender a troca de tecidos se a madeira de reparo continuar cara.
+[mestre] **Sinal:** Mercadores discutem de voz alta junto aos poços de {ilha}; {1} abre o leque para calar a poeira enquanto {2} confere o peso das vigas.
+[mestre] **Fim padrão 1:** As duas casas de {ilha} acertam entrega quinzenal de tábuas e sal, mantendo paz curta.
+[mestre] **Fim melhor 1:** {1} negocia água limpa e madeira boa em {ilha}, abrindo a primeira oficina de reparo acessível a todos.
+[mestre] **Fim pior 1:** A discussão rompe o acordo em {ilha}, deixando barcos pequenos sem material para enfrentar a areia.
+[mestre] **Ajudar 1:** Oferecer madeira reserva do navio para fechar a primeira cota
+[mestre] **Ajudar 4:** O casco fica mais leve, mas os engenheiros garantem desconto justo em qualquer visita futura.
+[mestre] **Atrapalhar 1:** Desviar um lote de tecidos para aumentar o preço da praça
+[mestre] **Atrapalhar 4:** A moeda rende bem na tarde, mas as sentinelas gravam o rosto do bando.
+[mestre] **Lucrar 1:** Cobrar frete extra para levar mensagens urgentes pelo vento
+[mestre] **Lucrar 3:** As bolsas enchem depressa embora a desconfiança cresça entre as barracas.
+[mestre] **Assistir 1:** Acompanhar o acerto tomando chá de hortelã na sombra
+[mestre] **Assistir 2:** Fica claro que ali quem manda mesmo é quem controla a chave do poço.
+
+## SEL-MAR-03 — A Travessia da Chuva Sem Luz
+`cultura: Clãs de Selos (Naruto) · região: Grand Line · figuras: SEL-CAN-konan, SEL-ORG-15 · coleção: SELOS_MARCOS`
+[mestre] **Boato:** Pescadores juram que as pontes de ferro em {ilha} só abrem quando alguém entrega um bilhete dobrado em papel seco.
+[mestre] **Sinal:** A chuva pesa sobre os canos escuros de {ilha}; {1} observa as torres de cima enquanto {2} distribui capas secas aos órfãos do cais.
+[mestre] **Fim padrão 1:** Os moradores de {ilha} recebem suprimento suficiente para atravessar a cheia, mas as torres voltam a fechar.
+[mestre] **Fim melhor 1:** {1} permite passagem livre a barcos médicos em {ilha}, trazendo o primeiro alívio em anos.
+[mestre] **Fim pior 1:** Uma ronda dura dispersa o comboio em {ilha}, deixando remédios presos do lado de fora.
+[mestre] **Ajudar 1:** Remar as caixas de comida e agasalho pelo canal debaixo da tormenta
+[mestre] **Ajudar 4:** A roupa encharca até o osso, mas o bairro guarda a bandeira do navio com gratidão.
+[mestre] **Atrapalhar 1:** Sinalizar a posição do comboio aos vigias rivais
+[mestre] **Atrapalhar 4:** O caos abre caminho livre pelo portão, mas fecha todas as portas da vila.
+[mestre] **Lucrar 1:** Vender remédios comuns pelo dobro aproveitando a chuva fechada
+[mestre] **Lucrar 3:** A prata entra limpa no bolso sob olhares silenciosos atrás das janelas.
+[mestre] **Assistir 1:** Esperar sob a marquise até o aguaceiro diminuir
+[mestre] **Assistir 2:** Vê-se bem como o ressentimento antigo sobrevive até na forma como as pessoas fecham a porta.
+
+## SEL-MAR-04 — O Conselho das Cinco Bandeiras no Norte
+`cultura: Clãs de Selos (Naruto) · região: Novo Mundo · figuras: SEL-CAN-killer-b, SEL-CAN-onoki · coleção: SELOS_MARCOS`
+[mestre] **Boato:** Navios de cinco cores estão rumando para {ilha} numa tentativa rara de acertar fronteiras sem briga.
+[mestre] **Sinal:** Guardas trocam cumprimentos rígidos no píer de {ilha}; {1} improvisa uma rima curta para quebrar o gelo enquanto {2} franze a testa.
+[mestre] **Fim padrão 1:** Os líderes assinam um pacto curto de patrulha conjunta perto de {ilha} antes de voltarem às próprias ilhas.
+[mestre] **Fim melhor 1:** {1} e {2} chegam a acordo real de comércio e escolta em {ilha}, aliviando o medo dos pescadores.
+[mestre] **Fim pior 1:** Velhos insultos encerram a reunião em {ilha} antes do jantar, voltando a fechar os canais.
+[mestre] **Ajudar 1:** Cuidar da logística de entrega e manter estranhos longe da sala
+[mestre] **Ajudar 4:** A vigília cansa os ombros, mas os representantes agradecem a paz garantida durante a noite.
+[mestre] **Atrapalhar 1:** Soltar boato falso de espionagem no salão vizinho
+[mestre] **Atrapalhar 4:** Todos sacam pergaminhos ao mesmo tempo, atrasando o tratado em meses.
+[mestre] **Lucrar 1:** Alugar espaço seguro no convés para reuniões paralelas
+[mestre] **Lucrar 3:** Os negócios paralelos pagam muito bem mas desperta a curiosidade dos espiões.
+[mestre] **Assistir 1:** Acompanhar os cantos de entrada do mastro
+[mestre] **Assistir 2:** A diferença entre as cinco culturas fica nítida já no modo como cada uma segura o pincel.

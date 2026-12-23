@@ -1,0 +1,98 @@
+[
+  {
+    "id": "sapo-mensageiro-das-encostas",
+    "nome": "Sapo Mensageiro das Encostas",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/clas-de-selos.md",
+    "aparencia": "Sapo grande alaranjado com marcas escuras e pequeno pergaminho nas costas ao lado de uma cuia de barro para escala. Corpo inteiro bem enquadrado em seu ambiente natural típico com iluminação limpa e duas camadas de sombra, contorno de tinta marrom-escura expressivo, cores quentes contra azul profundo, sem texto e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "cobra-de-escamas-negras",
+    "nome": "Cobra de Escamas Negras",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/clas-de-selos.md",
+    "aparencia": "Cobra colossal negra de olhos amarelos enrolada sobre galho úmido diante de uma lanterna de mão pequena para escala. Corpo inteiro bem enquadrado em seu ambiente natural típico com iluminação limpa e duas camadas de sombra, contorno de tinta marrom-escura expressivo, cores quentes contra azul profundo, sem texto e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "lesma-translucida-da-nevoa",
+    "nome": "Lesma Translúcida da Névoa",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/clas-de-selos.md",
+    "aparencia": "Lesma grande branca com faixas azul-claras sobre pedra molhada perto de um pequeno cesto de ervas para escala. Corpo inteiro bem enquadrado em seu ambiente natural típico com iluminação limpa e duas camadas de sombra, contorno de tinta marrom-escura expressivo, cores quentes contra azul profundo, sem texto e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "cao-farejador-de-costa",
+    "nome": "Cão Farejador de Costa",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/clas-de-selos.md",
+    "aparencia": "Cão ágil de pelo marrom-claro e faixa simples de pano no pescoço ao lado de uma mochila de viagem para escala. Corpo inteiro bem enquadrado em seu ambiente natural típico com iluminação limpa e duas camadas de sombra, contorno de tinta marrom-escura expressivo, cores quentes contra azul profundo, sem texto e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "corvo-de-pena-brilhante",
+    "nome": "Corvo de Pena Brilhante",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/clas-de-selos.md",
+    "aparencia": "Corvo negro lustroso de olhar atento pousado em corda de navio ao lado de uma chave pequena para escala. Corpo inteiro bem enquadrado em seu ambiente natural típico com iluminação limpa e duas camadas de sombra, contorno de tinta marrom-escura expressivo, cores quentes contra azul profundo, sem texto e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "tubarao-cacador-da-bruma",
+    "nome": "Tubarão Caçador da Bruma",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/clas-de-selos.md",
+    "aparencia": "Tubarão azulado de dorso largo e cicatrizes brancas junto a uma boia de madeira pequena para escala. Corpo inteiro bem enquadrado em seu ambiente natural típico com iluminação limpa e duas camadas de sombra, contorno de tinta marrom-escura expressivo, cores quentes contra azul profundo, sem texto e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "enxame-de-besouros-de-tinta",
+    "nome": "Enxame de Besouros de Tinta",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/clas-de-selos.md",
+    "aparencia": "Pequeno enxame de besouros escuros brilhantes pousados sobre galho grosso junto a uma kunai pequena para escala. Corpo inteiro bem enquadrado em seu ambiente natural típico com iluminação limpa e duas camadas de sombra, contorno de tinta marrom-escura expressivo, cores quentes contra azul profundo, sem texto e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "falcao-correio-das-nuvens",
+    "nome": "Falcão Correio das Nuvens",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/clas-de-selos.md",
+    "aparencia": "Falcão elegante marrom e cinza com pequeno tubo no pé pousado numa estaca junto a uma luva para escala. Corpo inteiro bem enquadrado em seu ambiente natural típico com iluminação limpa e duas camadas de sombra, contorno de tinta marrom-escura expressivo, cores quentes contra azul profundo, sem texto e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "tartaruga-bastiao-de-basalto",
+    "nome": "Tartaruga-Bastião de Basalto",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/clas-de-selos.md",
+    "aparencia": "Tartaruga colossal de casco rochoso coberto de musgo diante de uma barraca de campanha pequena para escala. Corpo inteiro bem enquadrado em seu ambiente natural típico com iluminação limpa e duas camadas de sombra, contorno de tinta marrom-escura expressivo, cores quentes contra azul profundo, sem texto e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "lobo-cinzento-da-bruma",
+    "nome": "Lobo Cinzento da Bruma",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/clas-de-selos.md",
+    "aparencia": "Lobo esguio de pelagem cinzenta clara e olhos dourados na neve ao lado de uma bota comum para escala. Corpo inteiro bem enquadrado em seu ambiente natural típico com iluminação limpa e duas camadas de sombra, contorno de tinta marrom-escura expressivo, cores quentes contra azul profundo, sem texto e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "escorpiao-dourado-das-dunas",
+    "nome": "Escorpião Dourado das Dunas",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/clas-de-selos.md",
+    "aparencia": "Escorpião grande de carapaça amarela escura e pinças fortes junto a um cantil de couro para escala. Corpo inteiro bem enquadrado em seu ambiente natural típico com iluminação limpa e duas camadas de sombra, contorno de tinta marrom-escura expressivo, cores quentes contra azul profundo, sem texto e sem marca-d'água.",
+    "arquivo": null
+  },
+  {
+    "id": "eco-da-raposa-das-caudas-seladas",
+    "nome": "Eco da Raposa das Caudas Seladas",
+    "tipo": "criatura",
+    "fonte": "docs/lore/codex/bestiario/clas-de-selos.md",
+    "aparencia": "Raposa gigante de pelo laranja ardente e nove caudas erguidas sobre rochas escuras ao lado de um pequeno farol para escala. Corpo inteiro bem enquadrado em seu ambiente natural típico com iluminação limpa e duas camadas de sombra, contorno de tinta marrom-escura expressivo, cores quentes contra azul profundo, sem texto e sem marca-d'água.",
+    "arquivo": null
+  }
+]

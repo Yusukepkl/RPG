@@ -3027,6 +3027,10 @@ Códex: `NPC-003`, `ANT-04`, `EVT-003`, `LOC-003`, `MYS-004`, `ITEM-018`, `sn-02
 **Marca visível:** Os arcos inacabados de pedra e madeira podre ainda avançam sobre a água gelada sem chegar ao outro lado.
 **Discordância:** Uns juram que a ponte caiu por erro de engenharia; outros garantem que foi sabotada pelos donos das balsas.
 **Ditado local:** "Ponte parada enche o bolso de quem rema."
+**Subcultura:** Ilhas da Névoa Fria e Espadachins
+**Clima:** Nevoeiro denso constante, garoa congelante e vento agudo atravessando os pilares
+**Vizinhos e rotas:** Ligação obrigatória entre a Ilha da Folha Fria e os canais da Névoa
+**Rivalidades:** Barqueiros livres brigam com cobradores de pedágio ligados a mercenários do norte
 
 ## atlas-ilha-da-folha-fria — Ilha da Folha Fria
 `mar: North Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3056,6 +3060,10 @@ Códex: `NPC-003`, `ANT-04`, `EVT-003`, `LOC-003`, `MYS-004`, `ITEM-018`, `sn-02
 **Marca visível:** Os troncos mais antigos do muro ainda mostram marcas de machado da primeira paliçada.
 **Discordância:** Os professores acham que a academia mantém a ilha segura; os pescadores temem que ela chame atenção indesejada da Marinha.
 **Ditado local:** "Pinheiro torto aguenta o vento que quebra o mastro reto."
+**Subcultura:** Vilas da Folha Costeira
+**Clima:** Outono longo e fresco com manhãs limpas e chuvas rápidas no fim da tarde
+**Vizinhos e rotas:** Acesso regular ao Arquipélago de Névoa-Tinta e às rotas de cedro do norte
+**Rivalidades:** Atrito silencioso entre conselho velho e aprendizes que querem abrir escolas ao mar
 
 ## atlas-rocha-da-mina-do-velho-ferro — Rocha da Mina do Velho Ferro
 `mar: North Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3270,3 +3278,33 @@ Códex: `MYS-004`, `ITEM-018`
 **Vizinhos e rotas:** Rota curta de lenha até a Baía das Espadas Enterradas e patrulhas do North Blue
 **Rivalidades:** Capitanias de pesca discutem passagem segura com mercenários do norte
 
+
+## SEL-ILH-vila-da-folha-oculta — Vila da Folha Oculta (Enseada dos Cedros)
+`mar: North Blue · cultura: Clãs de Selos (Naruto) · subcultura: Vilas da Folha Costeira · tier: C–B · tipo: ilha · coleção: SELOS_ILHAS`
+**Autoridade:** Conselho de anciões e chefe protetor
+**Economia:** Pergaminhos impermeáveis, tinta seca, remédios herbais e escolta naval
+**Conflito atual:** Desertores rondam a costa tentando vender mapas de canais e técnicas de selo.
+**História:** Casas de telhado curvo escondidas entre cedros altos acima de um porto discreto protegido por pedra.
+**Clima e vizinhos:** Clima temperado úmido com névoa matinal; vizinha direta da Ilha da Folha Fria.
+**Rivalidades:** Mantém comércio cauteloso com a Areia e rivalidade antiga com emissários da Névoa.
+**Fonte:** naruto.fandom.com/wiki/Konohagakure
+
+## SEL-ILH-ilhas-da-nevoa-fria — Ilhas da Névoa Fria (Baía do Silêncio)
+`mar: North Blue · cultura: Clãs de Selos (Naruto) · subcultura: Ilhas da Névoa Fria e Espadachins · tier: B · tipo: ilha · coleção: SELOS_ILHAS`
+**Autoridade:** Capitães da Névoa e conselho reservado
+**Economia:** Aço de têmpera fria, peixe defumado e guias de navegação cega
+**Conflito atual:** Linhagens antigas fogem da fiscalização rígida enquanto espadachins renegados cobram pedágio.
+**História:** Arquipélago de paredões cinzas ligados por passarelas de madeira sumindo dentro da bruma espessa.
+**Clima e vizinhos:** Umidade alta e frio constante durante quase todas as estações; rota curta até a Ponte da Geada.
+**Rivalidades:** Desconfiança permanente contra navios da Folha e da Nuvem que se aproximam sem aviso.
+**Fonte:** naruto.fandom.com/wiki/Kirigakure
+
+## SEL-ILH-bosque-do-sapo-antigo — Bosque do Sapo Antigo (Encosta do Orvalho)
+`mar: North Blue · cultura: Clãs de Selos (Naruto) · subcultura: Vilas da Folha Costeira · tier: B · tipo: ilha · coleção: SELOS_ILHAS`
+**Autoridade:** Monges reclusos e guardiões de pacto natural
+**Economia:** Chás amargos, óleos de treino e papel grosso de montanha
+**Conflito atual:** Forasteiros apressados costumam se perder tentando roubar segredos de treino sem paciência.
+**História:** Terraços úmidos cobertos por musgo espesso, fontes mornas e estátuas antigas de pedra coberta de verde.
+**Clima e vizinhos:** Chuva fina frequente e ar cheirando a folha molhada; isolada atrás das falésias do norte.
+**Rivalidades:** Recusa negócios com mercenários armados e só aceita visitantes trazidos por carta de mestre.
+**Fonte:** naruto.fandom.com/wiki/Mount_My%C5%8Dboku
