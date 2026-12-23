@@ -319,3 +319,80 @@
 **Troca:** Dojôs compram peixe fresco, redes e botes de madeira pura; atóis compram lanternas de papel, facas de pesca e chá.
 **Pelas costas:** "Espadachim do morro fala sério demais, mas nunca deixou um pescador se afogar na rebentação."
 **Cena de porto:** Na Ilha das Lanternas Molhadas, uma avó do Atol da Maré Rasa compra papel branco fino para a neta dobrar barquinhos.
+
+## Dojôs da Lâmina Espiritual × Portos de Detetives
+**Tom:** comércio
+**Motivo:** Barqueiros de neblina do West Blue e vigias do Portal trocam óleo de lanterna, cera e capas enceradas contra chuva fria.
+**Troca:** Dojôs compram capas de chuva e café torrado para vigílias; portos compram sinos pequenos e aço fino para chaveiros.
+**Pelas costas:** "Gente do Porto de Cobre enxerga golpe até em enterro de pescador."
+**Cena de porto:** Na Ilha do Farol de Sal e Cera, um sineiro de GL-013 compra dois rolos de pavio duplo de um barqueiro de lanterna.
+
+## Guildas de Caçadores × Serras da Respiração
+**Tom:** comércio
+**Motivo:** Caçadores neutros vendem informações sobre rastros noturnos e entregam frascos de vidro e álcool limpo às boticas serranas.
+**Troca:** Guildas compram antídotos, pêssego seco e carvão limpo; serras compram mapas de rota e correio rápido entre ilhas.
+**Pelas costas:** "Caçador de contrato só caça à noite se o pagamento vier dobrado antes do escuro."
+**Cena de porto:** Na Encosta da Chama e do Veneno, uma mensageira da Cruz de Sal entrega um tubo lacrado na botica antes das cinco da tarde.
+
+## Guildas de Caçadores × Ilhas-Templo de Ki
+**Tom:** comércio
+**Motivo:** A Arena Branca e o Porto do Sino Dourado trocam lutadores, juízes de ringue e receitas de comida de plateia.
+**Troca:** Guildas compram cápsulas de carga e seda celeste; templos compram balanças aferidas, ingressos impressos e suturas de ringue.
+**Pelas costas:** "No Sino Dourado eles brigam por honra; na Arena Branca a gente briga por moeda na mesa."
+**Cena de porto:** Na Ilha da Arena Branca, uma vendedora de espetinhos do East Blue negocia espaço de barraca com a bilheteira antes da final.
+
+## Guildas de Caçadores × Fortalezas do Ferro Negro
+**Tom:** rixa
+**Motivo:** Companhias mercenárias do norte acusam a Guilda de roubar contratos de escolta e jogar o preço do soldo para baixo.
+**Troca:** Guildas compram carne defumada e correntes; fortalezas compram lupas, mapas e cartas pelo correio neutro.
+**Pelas costas:** "Caçador de licença foge quando o contrato pede segurar muralha no gelo."
+**Cena de porto:** Na Bastilha de Escória, dois mercenários do Falcão de Gelo encaram um caçador no salão até a estalajadeira bater a placa de latão.
+
+## Guildas de Caçadores × Oficinas da Troca
+**Tom:** comércio
+**Motivo:** Caçadores que perdem membros em missões viram fregueses fixos das oficinas de próteses do South Blue.
+**Troca:** Guildas trazem ligas raras e pedras de leilão; oficinas fornecem próteses leves, balanças de precisão e engrenagens.
+**Pelas costas:** "Oficina do sul cobra cada parafuso separado, mas o braço aguenta puxar âncora."
+**Cena de porto:** No Porto das Próteses de Latão, uma lapidadora da Cruz de Sal troca pó abrasivo fino por duas limas de precisão.
+
+## Guildas de Caçadores × Atóis dos Despertos
+**Tom:** rixa
+**Motivo:** Caçadores sem escrúpulo aceitam contratos de captura contra jovens despertos, mantendo os atóis em alerta constante contra qualquer licença.
+**Troca:** Estalagens neutras ainda abrigam viajantes de atol que pagam em moeda; atóis compram livros e remédios por intermediários.
+**Pelas costas:** "Licença de guilda no bolso não transforma caçador de gente em trabalhador honesto."
+**Cena de porto:** Na Ilha da Balança Torta, um pescador de atol pesa peixe seco depressa e sai do trapiche assim que vê dois caçadores descendo.
+
+## Guildas de Caçadores × Portos de Detetives
+**Tom:** desconfiança
+**Motivo:** Dividem o West Blue: os cartéis usam a Arena Branca para lavar apostas, enquanto vigias urbanos desconfiam da neutralidade fria da Guilda.
+**Troca:** Guildas usam seguros da Balança de Prata e cafeterias do cais; portos contratam avaliadores de joias e correio neutro.
+**Pelas costas:** "A Guilda chama de neutralidade o jeito bonito de fechar o olho para cartel."
+**Cena de porto:** No Porto da Cruz de Sal, uma arquivista do Porto de Cobre confere com uma lapidadora se um anel de seguro foi roubado.
+
+## Serras da Respiração × Ilhas-Templo de Ki
+**Tom:** aliança
+**Motivo:** Ambos treinam corpo e fôlego sem depender de armas de fogo ou nobreza, trocando técnicas de respiração e resistência em altitude.
+**Troca:** Serras compram seda celeste, bálsamo de nuvem e cápsulas de carga; templos compram carvão limpo, pêssego seco e pomadas.
+**Pelas costas:** "Povo de templo grita demais no treino, mas sobe ladeira carregando pedra sem perder o passo."
+**Cena de porto:** No Mirante das Pedras Flutuantes, um ajudante de botica da serra testa o fôlego na escadaria ao lado de uma aprendiz celeste.
+
+## Serras da Respiração × Fortalezas do Ferro Negro
+**Tom:** respeito
+**Motivo:** Seguram juntas o peso físico de GL-013 — umas com fogo solar e glicínia, outras com sal grosso e ferro negro.
+**Troca:** Serras compram ferro bruto e carne salgada de inverno; fortalezas compram antídotos, carvão limpo e óleo solar.
+**Pelas costas:** "Soldado do norte não sabe respirar direito, mas segura a linha até o último prego."
+**Cena de porto:** Na Plataforma do Ferro Consagrado, uma ajudante de salmoura entrega minério a um barqueiro da Fornalha Solar antes da neblina.
+
+## Serras da Respiração × Oficinas da Troca
+**Tom:** comércio
+**Motivo:** São vizinhas no South Blue e dependem uma da outra: carvão e aço das serras alimentam tornos e caldeiras das oficinas.
+**Troca:** Serras compram válvulas de vapor, carrinhos de carga e próteses para caçadores feridos; oficinas compram carvão limpo e minério.
+**Pelas costas:** "Pessoal das oficinas confia tanto na engrenagem que esquece de trancar a porta depois das seis."
+**Cena de porto:** No Porto das Próteses de Latão, uma barqueira de minério descarrega areia solar em troca de tábuas reforçadas e óleo leve.
+
+## Serras da Respiração × Atóis dos Despertos
+**Tom:** aliança
+**Motivo:** Famílias de pescadores de atol e jardineiras de glicínia já trocaram abrigo e remédios sem exigir papéis oficiais.
+**Troca:** Serras compram redes, peixe fresco e botes leves; atóis compram pêssego seco, sachês de glicínia e antídotos.
+**Pelas costas:** "Gente das serras tranca tudo cedo demais, mas divide o último pão com quem bate na porta de dia."
+**Cena de porto:** Na Serra da Névoa de Glicínia, uma jardineira troca mudas roxas por um rolo de linha resistente trazido do Atol da Maré Rasa.
