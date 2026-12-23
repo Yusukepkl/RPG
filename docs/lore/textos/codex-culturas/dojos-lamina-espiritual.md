@@ -79,7 +79,7 @@ Alinhado ao [guia das 12 culturas](../../doze-universos-e-tripulacao.md#3-quem-a
 - **Choque espiritual:** contra outro usuário de Reiatsu ou Haki, prevalece a vontade e a pressão mais densa; diferenças extremas anulam efeitos secundários de um oponente muito mais fraco.
 - **Contra Chakra, Nen, Ki e Mana:** pressão bruta intimida e pesa sobre a mente, mas golpes reais ainda dependem de alcance, corte e controle; **Kidō** fere matéria e maldição, sem desligar feitiços de Mana alheios.
 - **Contra Físico (`Ferro Negro`) e Biológico (`Fator Mutante`):** corta carne e aço com eficiência, mas não desliga o gene mutante nem anula peso puro sem esgrima real.
-- **Anulações nomeadas `[adaptação]`:** **Kairouseki e água do mar** não afetam Reiatsu; **Anti-Magia** não corta Reiatsu nem Zanpakutō; **Selo Shinobi** pode conter temporariamente uma lâmina selada.
+- **Anulações nomeadas `[adaptação]`:** **Kairouseki e água do mar** não afetam Reiatsu; **Anti-Magia** não corta Reiatsu nem Zanpakutō; **Selo Shinobi** não afeta Reiatsu nem Zanpakutō (ele só sela chakra e maldição).
 
 ## Personagens — Grand Line
 Alinhado a [`personagens-das-obras.md`](../../personagens-das-obras.md#25-bleach-dojôs-da-lâmina-espiritual) (fora da região-base, só por boato ou evento raro):

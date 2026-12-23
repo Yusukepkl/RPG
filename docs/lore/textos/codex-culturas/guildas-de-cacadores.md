@@ -78,7 +78,7 @@ Alinhado ao [guia das 12 culturas](../../doze-universos-e-tripulacao.md#3-quem-a
 - **Contra Espírito (`Haki` / `Reiatsu`):** vontade de topo atravessa ou pressiona a aura; contra Logia, Nen comum não garante toque sólido como Haki `[adaptação]`.
 - **Contra Chakra, Mana e Ki:** disputam em leitura, volume e condição; um voto bem amarrado vira vantagem contra adversário mais bruto.
 - **Anulações próprias:** **Zetsu** desliga a defesa de aura do próprio corpo; **voto quebrado** apaga ou pune a habilidade; **Ko** deixa o resto do corpo desprotegido.
-- **Outras anulações `[adaptação]`:** **Kairouseki** não desliga Nen; **Anti-Magia** só corta Mana; **Selo Shinobi** pode travar fluxo de aura por tempo curto.
+- **Outras anulações `[adaptação]`:** **Kairouseki** não desliga Nen; **Anti-Magia** só corta Mana; **Selo Shinobi** não afeta Nen (ele só sela chakra e maldição).
 
 ## Personagens — West Blue e Grand Line
 Alinhado a [`personagens-das-obras.md`](../../personagens-das-obras.md#26-hunter-x-hunter-guildas-de-caçadores--contratos) (fora da região-base, só por boato ou evento raro):
