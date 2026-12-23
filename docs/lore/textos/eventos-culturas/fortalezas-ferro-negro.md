@@ -57,7 +57,7 @@
 ## Regional 1 — Febre da cinza na Fenda Rubra
 **Escopo:** Regional · **Região:** Portal do Inferno (Cidadela da Fenda Rubra, `LOC-007`, e Plataforma do Ferro Consagrado) · **Faixa de rank:** S–SS.
 
-**Envolvidos:** Uma tosse de fuligem derrubou metade da guarnição da **Ordem dos Guardiões da Cinza** (`ORG-004`, liderada por **Íris Monteiro**, `NPC-012`, rank S). Sem braços extras para puxar os guinchos de ferro consagrado e revezar a guarda noturna, a borda do Portal corre risco de invasão silenciosa.
+**Envolvidos:** Uma tosse de fuligem derrubou metade da guarnição da **Ordem dos Guardiões da Cinza** (`ORG-004`, liderada por **Íris Monteiro**, `NPC-012`, rank A). Sem braços extras para puxar os guinchos de ferro consagrado e revezar a guarda noturna, a borda do Portal corre risco de invasão silenciosa.
 
 **Como chega ao capitão:** Aviso urgente nos portos próximos a GL-013: a Ordem oferece pagamento alto e aço consagrado para qualquer tripulação firme que traga remédios e cubra dois turnos no muro.
 
