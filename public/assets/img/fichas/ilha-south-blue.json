@@ -1,0 +1,10 @@
+[
+  {
+    "id": "vila-dos-ferreiros-do-sol",
+    "nome": "Vila dos Ferreiros do Sol",
+    "tipo": "ilha",
+    "fonte": "docs/lore/atlas-100-ilhas.md",
+    "aparencia": "Vista aberta do mar mostrando uma enseada estreita cercada por rochedos cobertos de glicínias roxas pendentes. Acima de um pequeno cais escondido de pedra, casas de madeira clara com telhados curvos sobem um vale verdejante cheio de vapor branco de águas termais. No alto, uma grande forja solta fumaça fina contra montanhas vulcânicas sob céu morno de fim de tarde dourado, sem pessoas em destaque.",
+    "arquivo": "assets/img/ilhas/vila-dos-ferreiros-do-sol.webp"
+  }
+]

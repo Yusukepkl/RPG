@@ -4,31 +4,20 @@ Branch oficial: `gemini/lore` (conforme `GEMINI.md`).
 
 ## Fazendo agora
 
-- Sequência de 5 blocos solicitada pelo Jhon concluída na branch `gemini/lore`; aguardando revisão do Claude e aprovação/merge do Jhon no PR #46 (blocos 2 a 5; bloco 1 já mesclado no PR #45).
+- 8 imagens de amostra no estilo anime de aventura (`public/assets/img/`) e suas fichas visuais prontas aguardando aprovação de estilo do Jhon. Nenhuma outra imagem será gerada até ele aprovar.
 
 ## Pronto esperando revisão
 
-- **Bloco 5 — Poder em cena das 12 culturas (`docs/lore/textos/poder-em-cena/`):** um commit por cultura, cada arquivo com `## Resumo` de 10 linhas + blocos `##` de até 250 palavras (`Primeiro sinal`, os 5 estágios do códex `Desperto`/`Treinado`/`Veterano`/`Mestre`/`Lendário`, `Quando falha` com 4 falhas, `Quem ensina` com 3 mestres, `Como o povo reage` com civil/criança/marinheiro/rival e `Frases de narração` com 10 frases no presente de até 25 palavras), puramente sensorial e fiel aos códex:
-  - `corsarios.md`, `clas-de-selos.md`, `conventos-de-barreiras.md`, `reinos-de-grimorios.md`, `dojos-lamina-espiritual.md`, `guildas-de-cacadores.md`, `serras-da-respiracao.md`, `ilhas-templo-ki.md`, `fortalezas-ferro-negro.md`, `oficinas-da-troca.md`, `atois-dos-despertos.md`, `portos-de-detetives.md`
-- **Bloco 4 — Laços entre as 12 culturas (`docs/lore/textos/lacos-culturas.md` — 66 pares):** seis commits de 11 pares, `## Resumo` de 10 linhas + 66 blocos `##` de até 110 palavras (máximo 101 palavras), equilibrando tons (`comércio`: 17, `desconfiança`: 14, `respeito`: 14, `aliança`: 12, `rixa`: 9), com motivo concreto, troca, fala pelas costas e cena de porto, alinhado a `faccoes-e-bandos.md` e às anulações oficiais.
-- **Bloco 3 — Passado das 100 ilhas (`docs/lore/textos/historia-ilhas/` — 10 arquivos por região):** um commit por região, cada arquivo com `## Resumo` de 10 linhas + 10 blocos `##` de até 150 palavras na ordem e com os nomes exatos de `atlas-100-ilhas.md` (origem, dois casos antigos sem ano numérico, marca visível, discordância e ditado local), sem revelar segredos dos arcos 2 a 5:
-  - `east-blue.md`, `west-blue.md`, `north-blue.md`, `south-blue.md`, `grand-line.md`, `ilha-dos-homens-peixe.md`, `ilhas-do-ceu.md`, `novo-mundo.md`, `portal-do-inferno.md`, `inferno.md`
-- **Bloco 2 — Itens e relíquias das 12 culturas (`docs/lore/textos/itens-culturas/` — 96 objetos originais):** um commit por cultura, cada arquivo com `## Resumo` de 10 linhas (sem frases duplicadas) + 8 objetos (até 150 palavras cada: 2 armas, 2 ferramentas de ofício, 2 remédios/consumíveis, 1 peça de navio e 1 relíquia), respeitando faixa de rank da região (no máximo 1 item S+ por cultura), ilhas do atlas, anulações nomeadas, sinais de falsificação, quem procura e descrição de 2 frases sem rank nem números de jogo:
-  - `corsarios.md`
-  - `clas-de-selos.md`
-  - `conventos-de-barreiras.md`
-  - `reinos-de-grimorios.md`
-  - `dojos-lamina-espiritual.md`
-  - `guildas-de-cacadores.md`
-  - `serras-da-respiracao.md`
-  - `ilhas-templo-ki.md`
-  - `fortalezas-ferro-negro.md`
-  - `oficinas-da-troca.md`
-  - `atois-dos-despertos.md`
-  - `portos-de-detetives.md`
+- **8 amostras de ilustrações e fichas visuais (`public/assets/img/`):** seguindo `GEMINI.md` seção 7 e `design/art/guia-ilustracoes.md` (texto fixo da seção 1 sem alterações, fichas em `public/assets/img/fichas/`, WebP `512×512` até 60 KB para pessoas/personagens/itens e `1024×576` até 120 KB para ilhas, conferência visual da seção 5 concluída; nenhuma imagem recusada):
+  - Pessoas: `pessoas/dora-barreto.webp` (53,8 KB) e `pessoas/caua-silveira.webp` (59,4 KB)
+  - Personagens: `personagens/rukia-kuchiki.webp` (49,4 KB, refeita na v2 para corrigir mão/manga) e `personagens/jim-gordon.webp` (59,4 KB)
+  - Ilhas: `ilhas/vila-dos-ferreiros-do-sol.webp` (106,8 KB) e `ilhas/porto-de-cobre.webp` (102,2 KB)
+  - Itens: `itens/sabre-de-tres-ranhuras.webp` (54,2 KB) e `itens/lanterna-de-oleo-solar-da-fornalha.webp` (51,0 KB)
+  - Fichas: `pessoa-corsarios.json`, `pessoa-serras-da-respiracao.json`, `personagem-dojos-lamina-espiritual.json`, `personagem-portos-de-detetives.json`, `ilha-south-blue.json`, `ilha-west-blue.json`, `item-corsarios.json`, `item-serras-da-respiracao.json`
 
 ## Terminado
 
+- **PR #46 (mesclado na `main`):** Blocos 2 a 5 de lore — `itens-culturas/` (12 arquivos, 96 objetos), `historia-ilhas/` (10 regiões, 100 ilhas), `lacos-culturas.md` (66 pares) e `poder-em-cena/` (12 arquivos).
 - **PR #45 (mesclado na `main`):** Bloco 1 — Festas e costumes das 12 culturas em `docs/lore/textos/festas-culturas/`.
 - **PR #44 (mesclado na `main`):** Pessoas comuns das 12 culturas em `docs/lore/textos/pessoas-culturas/` (96 personagens originais).
 - **PR #42 (mesclado na `main`):** Marcos das 11 culturas em `docs/lore/textos/marcos-culturas/` (todas menos `corsarios`, que já tem os marcos do Chapéu de Palha).
