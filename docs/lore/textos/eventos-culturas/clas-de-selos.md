@@ -29,9 +29,9 @@
 ## Local 2 — Pedágio na Ponte da Geada
 **Escopo:** Local · **Região:** North Blue (Ponte da Geada Cinzenta) · **Faixa de rank:** D–B.
 
-**Envolvidos:** **Konohamaru Sarutobi** (rank E) e barqueiros locais querem quebrar o bloqueio de correntes erguido no vão sul por um bando pirata de cais (rank C) que cobra taxa dobrada de quem cruza o canal. Do alto da neblina, **Haku** (rank C) observa sem intervir até confirmar se o cliente dele atravessa inteiro.
+**Envolvidos:** **Taichi Morita** (`ID: a definir`, aprendiz da Ordem dos Selos Ocultos, rank D) e barqueiros locais querem quebrar o bloqueio de correntes erguido no vão sul por um bando pirata de cais (rank C) que cobra taxa dobrada de quem cruza o canal. Do alto da neblina, **Haku** (rank C) observa sem intervir até confirmar se o cliente dele atravessa inteiro.
 
-**Como chega ao capitão:** Boato quente na estalagem da doca: barqueiros reclamam que o gelo nas cordas já estragou duas cargas de madeira enquanto o aprendiz barulhento provoca os piratas sem plano.
+**Como chega ao capitão:** Boato quente na estalagem da doca: barqueiros reclamam que o gelo nas cordas já estragou duas cargas de madeira enquanto o aprendiz teimoso provoca os piratas sem plano.
 
 **Três caminhos:**
 - **Abrir o canal ao lado dos barqueiros:** risco de briga em piso escorregadio com risco de Haku interferir se o alvo dele correr perigo; preço em dano leve no casco e munição gasta.
