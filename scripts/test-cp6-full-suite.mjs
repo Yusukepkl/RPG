@@ -199,7 +199,7 @@ runCase(suite.integrationTests, 'CP6-E2E-01', 'Renderização completa das 10 ab
   return '10/10 abas renderizadas · 0 leaks';
 });
 
-runCase(suite.integrationTests, 'CP6-E2E-02', 'Codex Hub (10 categorias) e Mesa Mestre (5 sub-abas incluindo Atualizações)', () => {
+runCase(suite.integrationTests, 'CP6-E2E-02', 'Codex Hub (12 categorias) e Mesa Mestre (5 sub-abas incluindo Atualizações)', () => {
   const res = vm.runInContext(`(() => {
     function collectHtml(el) {
       if (!el) return '';
@@ -225,7 +225,7 @@ runCase(suite.integrationTests, 'CP6-E2E-02', 'Codex Hub (10 categorias) e Mesa 
     });
     return { catCount: catResults.length, allCatsClean: catResults.every(c => c.len > 50 && c.clean), mesaResults };
   })()`, boot.sandbox);
-  assert.equal(res.catCount, 10);
+  assert.equal(res.catCount, 12);
   assert.equal(res.allCatsClean, true);
   assert.equal(res.mesaResults.every(m => m.len > 50), true);
   return '10/10 categorias Codex + 5/5 sub-abas Mesa OK';

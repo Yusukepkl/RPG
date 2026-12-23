@@ -546,8 +546,6 @@ function itemsCatalogIntegrity() {
   if (gauntlets.length !== 1) problems.push(`Manopla única: ${gauntlets.length}`);
   return { ok: problems.length === 0, count: list.length, expected, problems: problems.slice(0, 12) };
 }
-let itemsFilter = { kind: 'Todos', tier: 'Todos', method: 'Todos', q: '', page: 1 };
-
 
 const FRUITS_CATALOG = [
   // Canônicas existentes (algumas com usuários originais, outras sem usuário/em evento)
@@ -1217,7 +1215,9 @@ function enrichIslandMetadata(isl) {
   const gov = isl.government || ATLAS_GOVERNMENTS[(h >>> 5) % ATLAS_GOVERNMENTS.length];
   const posture = visited ? ATLAS_POSTURES[(h >>> 7) % 5] : 'Neutra';
   const marineStance = ATLAS_MARINE_STANCES[(h >>> 9) % ATLAS_MARINE_STANCES.length];
-  const statusTag = visited ? 'Visitadas' : (revealed ? 'Conhecidas' : (h % 5 === 0 ? 'Rumores' : (h % 3 === 0 ? 'No horizonte' : 'Bloqueadas')));
+  // "Rumores" é a ilha de que o bando já ouviu falar (boato entregue com o código dela), não um sorteio.
+  const heard = !revealed && (state.rumors || []).some(r => r && r.islandCode === isl.code && (Number(r.deliveryDay) || 0) <= (Number(state.worldDay) || 1));
+  const statusTag = visited ? 'Visitadas' : revealed ? 'Conhecidas' : heard ? 'Rumores' : (h % 3 === 0 ? 'No horizonte' : 'Bloqueadas');
   const corrTier = corruption < 35 ? 'baixa' : corruption < 65 ? 'media' : 'alta';
   const prospTier = prosperity < 40 ? 'pobres' : prosperity < 65 ? 'remediadas' : 'prosperas';
   const defaultPlaces = Array.isArray(isl.places) && isl.places.length
@@ -1364,24 +1364,12 @@ function visitNextPlaceOnIsland(m) {
   return next;
 }
 
-function visitPlaceByNameFromStory(m, placeName) {
-  const info = ensureDiscoveredPlacesForIsland(m);
-  const target = info.all.find(p => p.name.toLowerCase() === String(placeName || '').toLowerCase()) || info.all.find(p => !info.visitedPlaces.some(v => v.id === p.id));
-  if (!target) return null;
-  const existing = state.discoveredPlacesByIsland[info.code].find(d => d.placeId === target.id);
-  if (existing) { existing.visits = (existing.visits || 1) + 1; return target; }
-  state.discoveredPlacesByIsland[info.code].push({ placeId: target.id, visitedDay: state.worldDay || 1, visits: 1, source: 'História' });
-  if (typeof addLedger === 'function') addLedger('LUGAR', `Descoberto pela história em ${m.name}: ${target.name}.`);
-  if (typeof saveState === 'function') saveState();
-  return target;
-}
-
 
 let tripSubTab = 'fichas';
 let tripSearchQ = '';
 let tripRelFilterPerson = 'todas';
 let tripVidaCat = 'Todos';
-let tripConvCat = 'Todos';
+
 let tripInvOnlyInUse = false;
 let tripShipSub = 'estado';
 let selectedCrewSheetName = null;
@@ -1699,8 +1687,8 @@ const MYTHIC_FRUITS_200 = [
   }))
 ];
 
-let mythicInitFilter = 'todas';
-let mythicInitQuery = '';
+
+
 let mythicInitSeed = 0;
 
 function ensureMythicFruits200() {
@@ -1722,21 +1710,6 @@ function ensureMythicFruits200() {
       }
     });
   }
-}
-
-function getStarterMythicTrio() {
-  const z = _MYTHIC_ZOAN_70;
-  const p = _MYTHIC_PARAMECIA_65;
-  const l = _MYTHIC_LOGIA_65;
-  const pick3 = (arr, offset, catLabel) => [0, 1, 2].map(k => {
-    const idx = (offset + k * 7) % arr.length;
-    return { id: `${catLabel[0]}-${idx}`, name: arr[idx][0], desc: `${catLabel} · ${arr[idx][1]}` };
-  });
-  return {
-    Zoan: pick3(z, mythicInitSeed, 'Zoan Mítica'),
-    Paramecia: pick3(p, mythicInitSeed, 'Paramecia Mítica'),
-    Logia: pick3(l, mythicInitSeed, 'Logia Mítica')
-  };
 }
 
 
@@ -2217,13 +2190,6 @@ function buildJutsusCatalog3000() {
 }
 
 const JUTSUS_CATALOG_3000 = buildJutsusCatalog3000();
-let jutsuCodexFilter = { q: '', category: 'Todas', rank: 'Todos', origin: 'Todas', page: 1 };
-
-function getJutsuCategoryCounts() {
-  const counts = {};
-  JUTSUS_CATALOG_3000.forEach(j => { counts[j.category] = (counts[j.category] || 0) + 1; });
-  return counts;
-}
 
 
 function capturePrisonerFromStory(info) {
@@ -2866,12 +2832,6 @@ const JUJUTSU_CATALOG = (() => {
   return out;
 })();
 
-let jjkFilter = { q: '', category: 'Todas', grade: 'Todos', origin: 'Todas', page: 1 };
-function getJujutsuCategoryCounts() {
-  const c = {};
-  JUJUTSU_CATALOG.forEach(j => { c[j.category] = (c[j.category] || 0) + 1; });
-  return c;
-}
 
 
 // ============================================================================
@@ -2948,12 +2908,6 @@ const UNIVERSAL_POWERS_4 = [
   { id: 'KI-15', system: 'Ki', sub: 'Ápice Divino', stage: 'Ultra Ego (Hakai)', rank: 'Destruição', cost: 'Converte dano recebido em crescimento — risco real de colapso.', limit: 'Exige mentalidade pura de destruição e tolerância à dor extrema.', desc: 'Quanto mais luta e apanha, mais elevado fica o poder de destruição do usuário.' }
 ];
 
-let up4Filter = { system: 'Todos', q: '', page: 1 };
-function getUniversalPowerCounts() {
-  const c = {};
-  UNIVERSAL_POWERS_4.forEach(p => { c[p.system] = (c[p.system] || 0) + 1; });
-  return c;
-}
 
 
 // ============================================================================
@@ -3743,18 +3697,7 @@ const AppEventBus = (() => {
   });
 })();
 function formatBerries(v) { return `${Number(v || 0).toLocaleString('pt-BR')} B$`; }
-function deepFreezeSafe(obj, seen = new WeakSet()) {
-  if (!obj || typeof obj !== 'object' || seen.has(obj)) return obj;
-  seen.add(obj);
-  try { Object.freeze(obj); } catch (e) { if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('caught', e); }
-  return obj;
-}
-function createUnifiedPaginator(arr, page, pageSize) {
-  const ps = Math.max(1, Number(pageSize || 12));
-  const pages = Math.max(1, Math.ceil((arr || []).length / ps));
-  const cur = Math.max(1, Math.min(pages, Number(page || 1)));
-  return { page: cur, pages, pageSize: ps, slice: (arr || []).slice((cur - 1) * ps, cur * ps), total: (arr || []).length };
-}
+
 const PRO_PACK_50_REGISTRY = {
   pro50CreateBackupSlot, pro50ComputeStateChecksum, pro50ExportSanitizedJson, pro50DryRunRestore, pro50CheckStorageHealth,
   pro50VerifyChronology, pro50GetOpenHooks, pro50TrackNpcSecret, pro50DetectRepeatedScenes, pro50CheckSpatialCoherence,
@@ -3796,15 +3739,6 @@ function exportLedgerCsv() {
   (state.ledger || []).forEach(l => rows.push([l.hash || '', l.type || l.kind || '', String(l.text || l.msg || '').replace(/"/g, '""')]));
   return rows.map(r => r.map(c => `"${c}"`).join(',')).join('\n');
 }
-function repairDatabaseSafe() {
-  if (!Array.isArray(state.crew)) state.crew = [];
-  if (!Array.isArray(state.prisonersList)) state.prisonersList = [];
-  if (!Array.isArray(state.sceneArchive)) state.sceneArchive = [];
-  if (!Array.isArray(state.ledger)) state.ledger = [];
-  if (!Array.isArray(state.promises)) state.promises = [];
-  if (!Array.isArray(state.moralDebts)) state.moralDebts = [];
-  return { ok: true, repairedAtDay: state.worldDay || 1 };
-}
 
 // Bloco 3: Narrativa & Continuidade (Promessas, Dívidas Morais, Coerência de Viagem, Recap)
 function addNarrativePromise(targetNpc, summary, dueDay) {
@@ -3819,9 +3753,7 @@ function addMoralDebt(npc, note, direction) {
   state.moralDebts.unshift({ npc, note, direction: direction || 'devemos', day: state.worldDay || 1 });
   return true;
 }
-function checkTravelCoherence(daysSpent, minDaysRequired) {
-  return { ok: Number(daysSpent || 0) >= Number(minDaysRequired || 1), delta: Number(daysSpent || 0) - Number(minDaysRequired || 1) };
-}
+
 function getPreviousEpisodeRecap() {
   const arch = state.sceneArchive || [];
   if (!arch.length) return 'Nenhuma cena arquivada ainda — campanha pronta para começar no Dia 1.';
@@ -3849,27 +3781,14 @@ function getLocalTimePhase(hour) {
   if (h < 18) return 'Tarde';
   return 'Noite';
 }
-function recordIslandVisit(code) {
-  if (!state.islandVisits) state.islandVisits = {};
-  state.islandVisits[code] = (state.islandVisits[code] || 0) + 1;
-  return state.islandVisits[code];
-}
-function estimatePortFee(sizeClass, bounty) {
-  const base = { bote: 200, caravela: 1500, brigue: 3200, galeao: 6500 }[sizeClass] || 1500;
-  const risk = Number(bounty || 0) >= 50000000 ? 1.8 : 1.0;
-  return Math.round(base * risk);
-}
+
 
 // Bloco 5: Tripulação, NPCs & Navio (Capacidade, Enfermaria, Munição, Saúde do Bando)
 function checkShipCrewCapacity() {
   const used = (state.crew || []).length + (state.prisonersList || []).length;
   return { used, max: APP_CONFIG.shipMaxCapacity, overloaded: used > APP_CONFIG.shipMaxCapacity };
 }
-function getAmmoInventorySummary() {
-  const inv = state.shipInventory || [];
-  const count = (kw) => inv.filter(i => String(i.item || i.name || '').toLowerCase().includes(kw)).length;
-  return { cannonballs: count('bal'), powder: count('pólv') + count('polv'), medkits: count('reméd') + count('kit') };
-}
+
 function getCrewHealthSummary() {
   const cap = checkShipCrewCapacity();
   const supply = typeof pro50CalcDailySupplyBurn === 'function' ? pro50CalcDailySupplyBurn() : { dailyUnits: cap.used };
@@ -3910,12 +3829,7 @@ function checkSevenDayRunway(dailyCost) {
   const have = Number((state.meta && state.meta.berries) || 0);
   return { ok: have >= need, need, have, deficit: Math.max(0, need - have) };
 }
-function addWishlistItem(name, note) {
-  if (!Array.isArray(state.wishlist)) state.wishlist = [];
-  if (!name) return false;
-  state.wishlist.unshift({ name, note: note || '', day: state.worldDay || 1 });
-  return true;
-}
+
 function getSeaEconomySummary() {
   const sea = (state.meta && state.meta.sea) || 'East Blue';
   const inf = typeof pro50SeaInflationIndex === 'function' ? pro50SeaInflationIndex(sea) : 1.0;
@@ -3923,21 +3837,7 @@ function getSeaEconomySummary() {
   return { sea, inflation: inf, runway, wishlistCount: (state.wishlist || []).length };
 }
 
-// Bloco 7: Busca Global de Poderes, Validação 100% Custo/Limite & Efeitos Ativos
-function searchAllPowersGlobal(query) {
-  const q = typeof pro50NormalizeText === 'function' ? pro50NormalizeText(query) : String(query || '').toLowerCase();
-  if (!q) return [];
-  const hits = [];
-  const scan = (arr, kind) => (arr || []).forEach(x => {
-    const hay = typeof pro50NormalizeText === 'function' ? pro50NormalizeText(`${x.name || x.stage || ''} ${x.category || x.sub || x.system || ''} ${x.cost || ''} ${x.limit || ''}`) : '';
-    if (hay.includes(q) && hits.length < 40) hits.push({ kind, name: x.name || x.stage, cost: x.cost || '', limit: x.limit || '' });
-  });
-  scan(typeof FRUITS_CATALOG !== 'undefined' ? FRUITS_CATALOG : [], 'Akuma no Mi');
-  scan(typeof JUTSUS_CATALOG_3000 !== 'undefined' ? JUTSUS_CATALOG_3000 : [], 'Jutsu');
-  scan(typeof JUJUTSU_CATALOG !== 'undefined' ? JUJUTSU_CATALOG : [], 'Jujutsu Kaisen');
-  scan(typeof UNIVERSAL_POWERS_4 !== 'undefined' ? UNIVERSAL_POWERS_4 : [], 'Sistema Universal');
-  return hits;
-}
+
 function validateAllPowerCostsAndLimits() {
   const check = (arr) => (arr || []).filter(x => !x.cost || !x.limit).length;
   const missing = {
@@ -3947,16 +3847,7 @@ function validateAllPowerCostsAndLimits() {
   };
   return { ...missing, totalMissing: missing.jutsus + missing.jujutsu + missing.powers4, ok: (missing.jutsus + missing.jujutsu + missing.powers4) === 0 };
 }
-function addActiveSceneEffect(label, turnsLeft) {
-  if (!Array.isArray(state.activeSceneEffects)) state.activeSceneEffects = [];
-  state.activeSceneEffects.push({ label, turnsLeft: Math.max(1, Number(turnsLeft || 1)) });
-  return state.activeSceneEffects.length;
-}
-function tickActiveSceneEffects() {
-  if (!Array.isArray(state.activeSceneEffects)) return 0;
-  state.activeSceneEffects = state.activeSceneEffects.map(e => ({ ...e, turnsLeft: e.turnsLeft - 1 })).filter(e => e.turnsLeft > 0);
-  return state.activeSceneEffects.length;
-}
+
 
 // Bloco 8: Modo Jogador Limpo vs. Modo Mestre + Modal de Atalhos (?)
 let playerCleanMode = false;
@@ -3981,6 +3872,10 @@ function openShortcutsModal() {
     <div class="space-y-1 text-slate-300">
       <div><strong>Cmd/Ctrl + K:</strong> Abrir Busca Rápida</div>
       <div><strong>Alt + 1..9:</strong> Trocar entre as abas principais</div>
+      <div><strong>Alt + 0:</strong> Abrir a Banco</div>
+      <div><strong>Alt + M:</strong> Calar ou devolver todo o som</div>
+      <div><strong>[ e ]:</strong> Diminuir ou aumentar a fonte</div>
+      <div><strong>F:</strong> Leitura cinematográfica</div>
       <div><strong>?:</strong> Abrir esta lista de atalhos</div>
       <div><strong>Escape:</strong> Fechar modais abertos</div>
     </div>
@@ -4012,31 +3907,6 @@ function splitTtsChunks(text, maxLen) {
   if (cur) parts.push(cur);
   return parts;
 }
-let _ambientAudioState = { on: false, ctx: null, src: null };
-function toggleAmbientSeaSound(forceVal) {
-  const target = typeof forceVal === 'boolean' ? forceVal : !_ambientAudioState.on;
-  if (!target) {
-    try { if (_ambientAudioState.src) _ambientAudioState.src.stop(); if (_ambientAudioState.ctx) _ambientAudioState.ctx.close(); } catch (e) { if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('caught', e); }
-    _ambientAudioState = { on: false, ctx: null, src: null };
-    return false;
-  }
-  _ambientAudioState.on = true;
-  if (typeof window !== 'undefined' && (window.AudioContext || window.webkitAudioContext)) {
-    try {
-      const AC = window.AudioContext || window.webkitAudioContext;
-      const ctx = new AC();
-      const buf = ctx.createBuffer(1, ctx.sampleRate * 2, ctx.sampleRate);
-      const data = buf.getChannelData(0);
-      for (let i = 0; i < data.length; i++) data[i] = (Math.random() * 2 - 1) * 0.04;
-      const src = ctx.createBufferSource(); src.buffer = buf; src.loop = true;
-      const gain = ctx.createGain(); gain.gain.value = 0.08;
-      src.connect(gain); gain.connect(ctx.destination); src.start();
-      _ambientAudioState = { on: true, ctx, src };
-    } catch (e) { if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('caught', e); }
-  }
-  return true;
-}
-
 // Bloco 10: QA Final & Roadmap Vivo (10/10 Blocos · 500 Melhorias)
 const BLOCKS_6_TO_10 = {
   b6: { name: 'Economia, Mercado, Itens & Facções', status: 'implementado', items: 50 },

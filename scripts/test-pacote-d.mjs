@@ -178,7 +178,7 @@ await test('D1-02', 'Salvar slot grava só uvp_slot_N (envelope com checksum), n
   assert.equal(env1.__uvpSlotEnvelope, true);
   assert.equal(env1.slot, 1);
   assert.equal(env1.payload.meta.crewName, 'Formato Único');
-  assert.equal(env.run('UVP_SEC_EXT.getSlotStorageKey(1)'), 'uvp_slot_1');
+  assert.equal(env.run('UVP_SAVE_KEYS.slot(1)'), 'uvp_slot_1');
   assert.equal(env.run('UVP.storage.keys.main'), STORAGE_KEY);
 });
 

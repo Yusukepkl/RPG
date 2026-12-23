@@ -5510,7 +5510,7 @@
     } else {
       if (!Array.isArray(state.rumors)) state.rumors = [];
       const hops = delay >= 9 ? 3 : delay >= 3 ? 2 : 1;
-      state.rumors.unshift({ day, source: actorName0, trueVersion: text, spreadVersion: pro50DistortRumor(text, hops), state: hops > 1 ? 'distorcido' : 'fresco', region: plan.regiao, deliveryDay: day + delay });
+      state.rumors.unshift({ day, source: actorName0, trueVersion: text, spreadVersion: pro50DistortRumor(text, hops), state: hops > 1 ? 'distorcido' : 'fresco', region: plan.regiao, islandCode: plan.code || null, deliveryDay: day + delay });
       if (state.rumors.length > 30) state.rumors.length = 30;
     }
   }

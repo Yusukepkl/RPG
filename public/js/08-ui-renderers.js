@@ -504,15 +504,13 @@ function renderJogar() {
   document.getElementById('btn-voice-pause').onclick = () => {
     speechSynthState.paused = true;
     if (typeof sceneAudioQueueState !== 'undefined') sceneAudioQueueState.paused = true;
-    try { if (typeof activeAudioState !== 'undefined' && activeAudioState.ctx && activeAudioState.ctx.state === 'running') activeAudioState.ctx.suspend(); } catch (e) { if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('audio:suspend', e); }
-    try { window.speechSynthesis && window.speechSynthesis.pause(); } catch (e) { if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('caught', e); }
+    pauseVoicePlayback();
     const st = document.getElementById('voice-status'); if (st) st.textContent = 'Pausado';
   };
   document.getElementById('btn-voice-resume').onclick = () => {
     speechSynthState.paused = false;
     if (typeof sceneAudioQueueState !== 'undefined') sceneAudioQueueState.paused = false;
-    try { if (typeof activeAudioState !== 'undefined' && activeAudioState.ctx && activeAudioState.ctx.state === 'suspended') activeAudioState.ctx.resume(); } catch (e) { if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('audio:resume', e); }
-    try { window.speechSynthesis && window.speechSynthesis.resume(); } catch (e) { if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('caught', e); }
+    if (resumeVoicePlayback()) return;
     if (typeof sceneAudioQueueState !== 'undefined' && sceneAudioQueueState.playing) playNextSceneQueueItem();
     else speakNextChunk();
   };
@@ -1393,509 +1391,6 @@ function renderCodex() {
     if (window.UVP_MEGA_UPGRADE && typeof window.UVP_MEGA_UPGRADE.bindCodexSpoilerGuard === 'function') window.UVP_MEGA_UPGRADE.bindCodexSpoilerGuard(el);
     return;
   }
-  const sea = codexFilter.sea, cult = codexFilter.culture, kind = codexFilter.kind, tierF = codexFilter.tier, q = codexFilter.q.trim().toLowerCase();
-  const filtered = ALL_ISLANDS.filter(i =>
-    (sea === 'Todas' || i.sea === sea) &&
-    (cult === 'Todas' || i.culture === cult) &&
-    (kind === 'Todas' || i.islandType === kind) &&
-    (tierF === 'Todos' || i.tier === tierF) &&
-    (!q || i.name.toLowerCase().includes(q) || i.culture.toLowerCase().includes(q) || i.code.toLowerCase().includes(q) || i.background.toLowerCase().includes(q) || i.authority.toLowerCase().includes(q) || i.economy.toLowerCase().includes(q))
-  );
-  const pageSize = 24, pages = Math.max(1, Math.ceil(filtered.length / pageSize));
-  if (codexFilter.page > pages) codexFilter.page = pages;
-  const slice = filtered.slice((codexFilter.page - 1) * pageSize, codexFilter.page * pageSize);
-
-  el.innerHTML = `
-    <div class="card p-4 space-y-3">
-      <div class="flex flex-wrap items-center justify-between gap-2">
-        <div>
-          <h2 class="font-display text-lg font-bold text-amber-200">Códex de ${ALL_ISLANDS.length.toLocaleString('pt-BR')} Ilhas (Mesmo Mundo)</h2>
-          <p class="text-xs text-slate-400">Ilhas das 12 tradições do mundo único, com rank preso à faixa da região. Só Ilhas Secretas e Lendárias ficam como rumor até a visita.</p>
-        </div>
-        <div class="flex flex-wrap gap-2">
-          <select id="codex-sea" class="px-2 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-xs text-slate-100">
-            <option ${sea === 'Todas' ? 'selected' : ''}>Todas</option>
-            ${SEA_QUOTAS.map(sq => `<option ${sea === sq.sea ? 'selected' : ''}>${sq.sea}</option>`).join('')}
-          </select>
-          <select id="codex-tier" class="px-2 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-xs text-slate-100">
-            <option ${tierF === 'Todos' ? 'selected' : ''}>Todos</option>
-            ${RANK_TIERS.map(t => `<option ${tierF === t ? 'selected' : ''}>${t}</option>`).join('')}
-          </select>
-          <select id="codex-kind" class="px-2 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-xs text-slate-100">
-            <option ${kind === 'Todas' ? 'selected' : ''}>Todas</option>
-            ${ISLAND_TYPES.map(t => `<option value="${t.key}" ${kind === t.key ? 'selected' : ''}>${esc(t.label)}</option>`).join('')}
-          </select>
-          <select id="codex-cult" class="px-2 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-xs text-slate-100">
-            <option ${cult === 'Todas' ? 'selected' : ''}>Todas</option>
-            ${CULTURES.map(c => `<option ${cult === c ? 'selected' : ''}>${esc(c)}</option>`).join('')}
-          </select>
-          <input id="codex-q" type="text" value="${esc(codexFilter.q)}" placeholder="Buscar ilha..." class="px-2.5 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-xs text-slate-100">
-        </div>
-      </div>
-      <div class="flex flex-wrap gap-1.5">
-        ${ISLAND_TYPES.map(t => {
-          const n = ALL_ISLANDS.filter(x => x.islandType === t.key).length;
-          return `<span class="pill ${t.badge}">${esc(t.label)}: ${n}</span>`;
-        }).join('')}
-      </div>
-      <div class="text-[11px] text-slate-400 flex justify-between">
-        <span>Mostrando ${slice.length} de ${filtered.length.toLocaleString('pt-BR')} ilhas</span>
-        <div class="flex gap-2"><button id="codex-prev" class="px-2 py-0.5 rounded bg-slate-800">Anterior</button><span>Pág. ${codexFilter.page}/${pages}</span><button id="codex-next" class="px-2 py-0.5 rounded bg-slate-800">Próxima</button></div>
-      </div>
-      <div class="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2.5">
-        ${slice.map(i => `
-          <div data-isl="${i.code}" class="codex-isl-card p-2.5 rounded-lg bg-slate-900/90 border border-slate-800 hover:border-amber-400/60 cursor-pointer text-xs space-y-0.5" title="Clique para definir como Ilha Atual">
-            <div class="flex justify-between"><span class="font-mono text-[10px] text-amber-300">${i.code}</span><span class="flex items-center gap-1"><span class="pill !py-0 !px-1 !text-[9px] ${getTierBadge(i.tier)}">${i.tier}</span></span></div>
-            <div class="font-bold text-slate-100 truncate">${esc(i.name)}</div>
-            <div class="text-[10px] ${i.specialZone && i.specialZone !== 'Superfície' ? 'text-rose-300 font-semibold' : i.rumorOnly ? 'text-violet-300' : 'text-slate-400'} truncate">${esc(i.specialZone && i.specialZone !== 'Superfície' ? i.specialZone + ' · ' : '')}${esc(i.culture)}</div>
-            <div class="pt-0.5 flex items-center justify-between gap-1"><span class="pill !py-0 !px-1.5 !text-[9px] ${getIslandTypeMeta(i.islandType).badge}">${esc(getIslandTypeMeta(i.islandType).label)}</span><span class="text-[10px] text-slate-400">P${i.danger}</span></div>
-          </div>
-        `).join('')}
-      </div>
-    </div>
-    <div class="card p-4 space-y-3">
-      <div class="flex flex-wrap items-center justify-between gap-2">
-        <div>
-          <h3 class="font-display text-base font-bold text-violet-200">Akuma no Mi em circulação (${(state.fruits || []).length})</h3>
-          <p class="text-xs text-slate-400">Todas entram como rumor ou dono desconhecido e mudam de mar conforme o Mundo Vivo pulsa.</p>
-        </div>
-      </div>
-      <div class="p-2 rounded-lg bg-slate-950/80 border border-violet-500/30 text-[11px] text-violet-200"><strong>Somente Leitura:</strong> não é possível adicionar frutas manualmente. As Akuma no Mi são raras, muito mais raras em eventos, e absurdamente caras no Mercado Negro (250M a 5B B$).</div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-2.5">
-        ${(state.fruits || []).map(fr => `
-          <div class="p-3 rounded-lg bg-slate-900/90 border border-slate-800 text-xs space-y-1">
-            <div class="flex items-center justify-between gap-1">
-              <span class="pill ${getTierBadge(fr.tier || 'C')}">${esc(fr.tier || 'C')}</span><span class="pill bg-violet-500/20 text-violet-200">${esc(fr.type)}</span>
-              <span class="pill ${fr.status === 'em circulação' ? 'bg-amber-500/20 text-amber-200' : 'bg-slate-800 text-slate-300'}">${esc(fr.status)}</span>
-            </div>
-            <div class="font-bold text-slate-100">${esc(fr.name)}</div>
-            <div class="text-[11px] text-sky-300">Mar: ${esc(fr.sea)} · Dono: ${esc(fr.owner)}</div>
-            <div class="text-[10px] text-rose-300">Custo: ${esc(fr.cost)}</div>
-            <div class="text-[10px] text-slate-400">${esc(fr.rumorNote)}</div>
-          </div>
-        `).join('')}
-      </div>
-    </div>
-  `;
-    // btn-add-fruit removido: frutas não podem ser adicionadas manualmente.
-  el.querySelectorAll('.codex-isl-card').forEach(c => c.addEventListener('click', () => {
-    const found = ALL_ISLANDS.find(x => x.code === c.dataset.isl);
-    if (!found) return;
-    openModal(`${found.code} — ${found.name}`, `
-      <div class="space-y-3 text-xs">
-        <div class="flex flex-wrap gap-1.5">
-          <span class="pill ${getIslandTypeMeta(found.islandType).badge}">${esc(getIslandTypeMeta(found.islandType).label)}</span>
-          <span class="pill bg-sky-500/20 text-sky-200">${esc(found.sea)}</span>
-          <span class="pill bg-violet-500/20 text-violet-200">${esc(found.culture)}</span>
-          <span class="pill bg-amber-500/20 text-amber-200">Perigo ${found.danger}/10</span>
-          <span class="pill bg-slate-800 text-slate-300">Postura: ${esc(found.stance)}</span>
-        </div>
-        <div class="p-3 rounded-lg bg-slate-900 border border-slate-800 leading-relaxed text-slate-200">${esc(found.background)}</div>
-        <div class="grid sm:grid-cols-2 gap-2">
-          <div class="p-2.5 rounded bg-slate-900 border border-slate-800"><span class="text-slate-400 block text-[10px]">Autoridade</span>${esc(found.authority)}</div>
-          <div class="p-2.5 rounded bg-slate-900 border border-slate-800"><span class="text-slate-400 block text-[10px]">Economia local</span>${esc(found.economy)}</div>
-        </div>
-        <div class="p-2.5 rounded bg-rose-950/30 border border-rose-500/30 text-rose-200"><strong class="block text-[10px] uppercase">Problema atual (sem o capitão)</strong>${esc(found.currentConflict)}</div>
-        <div class="p-2.5 rounded bg-violet-950/30 border border-violet-500/30 text-violet-200"><strong class="block text-[10px] uppercase">Gancho de rumor</strong>${esc(found.rumorHook)}</div>
-        <div class="p-2.5 rounded-lg bg-slate-950/90 border border-slate-800 text-[11px] space-y-1">
-          <div class="font-semibold text-amber-200">Locais caracterizados na ficha da ilha:</div>
-          <div class="text-slate-300">Cais principal · Praça central · Templo / Igreja local · Taverna · Mercado · Oficina / Estaleiro (atualizáveis pela história).</div>
-        </div>
-        <div class="w-full py-2 text-center rounded-lg bg-slate-900 border border-amber-400/35 text-amber-200 font-semibold text-xs">Somente Leitura — atracagem segue a ordem da narração e do seu mar</div>
-      </div>
-    `);
-  }));
-  document.getElementById('codex-sea').onchange = e => { codexFilter.sea = e.target.value; codexFilter.page = 1; renderCodex(); };
-  document.getElementById('codex-tier').onchange = e => { codexFilter.tier = e.target.value; codexFilter.page = 1; renderCodex(); };
-  document.getElementById('codex-kind').onchange = e => { codexFilter.kind = e.target.value; codexFilter.page = 1; renderCodex(); };
-  document.getElementById('codex-cult').onchange = e => { codexFilter.culture = e.target.value; codexFilter.page = 1; renderCodex(); };
-  document.getElementById('codex-q').oninput = e => { codexFilter.q = e.target.value; codexFilter.page = 1; renderCodex(); };
-  document.getElementById('codex-prev').onclick = () => { if (codexFilter.page > 1) { codexFilter.page--; renderCodex(); } };
-  document.getElementById('codex-next').onclick = () => { if (codexFilter.page < pages) { codexFilter.page++; renderCodex(); } };
-
-  // Catálogo de armas, artefatos e equipamentos (12 tradições + curados) dentro do Códex
-  const itQ = itemsFilter.q.trim().toLowerCase();
-  ensureItemsCatalog();
-  const itFiltered = ITEMS_CATALOG.filter(it => {
-    if (itemsFilter.kind !== 'Todos' && it.kind !== itemsFilter.kind) return false;
-    if (itemsFilter.tier !== 'Todos' && it.tier !== itemsFilter.tier) return false;
-    if (itemsFilter.method !== 'Todos' && !it.method.toLowerCase().includes(itemsFilter.method.toLowerCase())) return false;
-    if (!itQ) return true;
-    return `${it.name} ${it.kind} ${it.origin} ${it.method} ${it.owner} ${it.islandName} ${it.background}`.toLowerCase().includes(itQ);
-  });
-  const itPageSize = 18;
-  const itPages = Math.max(1, Math.ceil(itFiltered.length / itPageSize));
-  if (itemsFilter.page > itPages) itemsFilter.page = itPages;
-  const itSlice = itFiltered.slice((itemsFilter.page - 1) * itPageSize, itemsFilter.page * itPageSize);
-
-  const itWrap = document.createElement('div');
-  itWrap.className = 'card p-4 sm:p-5 space-y-3 border-amber-500/35 mt-4';
-  itWrap.innerHTML = `
-    <div class="flex flex-wrap items-center justify-between gap-2">
-      <div>
-        <h2 class="font-display text-base font-bold text-amber-200">Códex de Armas & Itens (${ITEMS_CATALOG.length.toLocaleString('pt-BR')} registros)</h2>
-        <p class="text-[11px] text-slate-400">Armas, defesas, acessórios e consumíveis das 12 tradições do mundo, mais as peças curadas (lendárias, da Marinha, do Mercado Negro e <strong>itens Meme</strong>). Cada item tem rank E–SSS, eixo de combate e ilha de origem dentro da faixa da região.</p>
-      </div>
-      <span class="pill bg-amber-500/20 text-amber-200 tabular-nums">${itFiltered.length.toLocaleString('pt-BR')} encontrados</span>
-    </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-2 text-xs">
-      <input id="it-q" type="text" value="${esc(itemsFilter.q)}" placeholder="Buscar arma, dono, origem, ilha..." class="px-2.5 py-1.5 rounded bg-slate-950 border border-slate-700 text-slate-100">
-      <select id="it-kind" class="px-2.5 py-1.5 rounded bg-slate-950 border border-slate-700 text-slate-100">
-        ${['Todos', 'Espada', 'Katana', 'Machado', 'Adaga', 'Lança', 'Arco', 'Pistola', 'Rifle', 'Manopla', 'Martelo', 'Escudo', 'Grimório', 'Item Meme'].map(k => `<option ${itemsFilter.kind === k ? 'selected' : ''}>${k}</option>`).join('')}
-      </select>
-      <select id="it-tier" class="px-2.5 py-1.5 rounded bg-slate-950 border border-slate-700 text-slate-100">
-        ${['Todos', 'E', 'D', 'C', 'B', 'A', 'S', 'SS', 'SSS'].map(t => `<option ${itemsFilter.tier === t ? 'selected' : ''}>${t}</option>`).join('')}
-      </select>
-      <select id="it-method" class="px-2.5 py-1.5 rounded bg-slate-950 border border-slate-700 text-slate-100">
-        ${['Todos', 'Rumor', 'evento', 'dono', 'competição', 'blackjack', 'Mercado Negro', 'mercador', 'Marinha', 'Lendária', 'Recompensa heroica'].map(m => `<option ${itemsFilter.method === m ? 'selected' : ''}>${m}</option>`).join('')}
-      </select>
-    </div>
-    <div class="flex items-center justify-end gap-2 text-[11px]">
-      <button id="it-prev" class="px-2 py-0.5 rounded bg-slate-800 border border-slate-700">Anterior</button>
-      <span class="tabular-nums text-slate-300">Pág. ${itemsFilter.page}/${itPages}</span>
-      <button id="it-next" class="px-2 py-0.5 rounded bg-slate-800 border border-slate-700">Próxima</button>
-    </div>
-    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-2.5 text-xs">
-      ${itSlice.map(it => {
-        const wbg = (window.UVP_BACKGROUND_ENGINE && typeof window.UVP_BACKGROUND_ENGINE.enrichEntity === 'function')
-          ? window.UVP_BACKGROUND_ENGINE.enrichEntity('weapon', it, { forGm: false })
-          : null;
-        return `
-        <div class="dossier-card p-3 space-y-1">
-          <div class="flex items-start justify-between gap-1.5">
-            <div class="min-w-0">
-              <strong class="text-slate-100 text-xs block truncate">${esc(it.name)}</strong>
-              <span class="text-[10px] text-slate-400">${esc(it.kind)} · ${esc(it.origin)} · ${esc(it.islandCode)}</span>
-            </div>
-            <div class="flex items-center gap-1 shrink-0">
-              ${it.isMeme ? '<span class="pill py-0 px-1 text-[9px] bg-pink-500/25 text-pink-200 border-pink-400/40">MEME</span>' : ''}
-              <span class="pill py-0 px-1 text-[9px] ${getTierBadge(it.tier)}">${it.tier}</span>
-            </div>
-          </div>
-          <div class="text-[10px] text-amber-300"><strong>Obtenção:</strong> ${esc(it.method)}</div>
-          <div class="text-[10px] text-sky-200"><strong>Dono / Origem:</strong> ${esc(it.owner)}</div>
-          <div class="text-[10px] text-slate-300 leading-snug">${esc(it.background)}</div>
-          ${wbg ? `<div class="pt-1 border-t border-slate-800/70 space-y-0.5 text-[10px]"><div class="text-violet-300"><strong>Linhagem:</strong> ${esc(wbg.popInspiration)}</div><div class="text-slate-400"><strong>Gancho:</strong> ${esc(wbg.hook)}</div></div>` : ''}
-        </div>
-      `; }).join('')}
-    </div>
-  `;
-  el.appendChild(itWrap);
-
-  document.getElementById('it-q').oninput = e => { itemsFilter.q = e.target.value; itemsFilter.page = 1; renderCodex(); };
-  document.getElementById('it-kind').onchange = e => { itemsFilter.kind = e.target.value; itemsFilter.page = 1; renderCodex(); };
-  document.getElementById('it-tier').onchange = e => { itemsFilter.tier = e.target.value; itemsFilter.page = 1; renderCodex(); };
-  document.getElementById('it-method').onchange = e => { itemsFilter.method = e.target.value; itemsFilter.page = 1; renderCodex(); };
-  document.getElementById('it-prev').onclick = () => { if (itemsFilter.page > 1) { itemsFilter.page--; renderCodex(); } };
-  document.getElementById('it-next').onclick = () => { if (itemsFilter.page < itPages) { itemsFilter.page++; renderCodex(); } };
-
-  // Append Full Akuma no Mi Catalog (Canon + Original, Read-Only, Absurd Black Market Prices)
-  const frWrap = document.createElement('div');
-  frWrap.className = 'card p-4 sm:p-5 space-y-3 border-violet-500/35 mt-4';
-  frWrap.innerHTML = `
-    <div class="flex flex-wrap items-center justify-between gap-2">
-      <div>
-        <h2 class="font-display text-base font-bold text-violet-200">Catálogo de Akuma no Mi — Canônicas & Originais (${FRUITS_CATALOG.length})</h2>
-        <p class="text-[11px] text-slate-400">Raras de encontrar, ainda mais raras em eventos, e <strong>absurdamente caras no Mercado Negro (260M a 5B B$)</strong>. Proibido adicionar frutas manualmente. <strong>Sem personalidade.</strong></p>
-      </div>
-      <span class="pill bg-violet-500/20 text-violet-200">Somente Leitura</span>
-    </div>
-    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-2 text-xs max-h-[380px] overflow-y-auto scroll-thin pr-1">
-      ${FRUITS_CATALOG.map(f => `
-        <div class="dossier-card p-3 space-y-1">
-          <div class="flex items-start justify-between gap-1.5">
-            <strong class="text-slate-100 leading-snug">${esc(f.name)}</strong>
-            <div class="flex gap-1 shrink-0">
-              <span class="pill !py-0 !px-1 !text-[9px] ${f.origin === 'Canônica' ? 'bg-violet-500/25 text-violet-200' : 'bg-sky-500/20 text-sky-200'}">${esc(f.origin)}</span>
-              <span class="pill !py-0 !px-1 !text-[9px] ${getTierBadge(f.tier)}">${f.tier}</span>
-            </div>
-          </div>
-          <div class="text-[10px] text-slate-400">${esc(f.type)} · ${esc(f.rarity)}</div>
-          <div class="text-[10px] text-emerald-200"><strong>Posse:</strong> ${esc(f.owner)}</div>
-          <div class="text-[10px] text-amber-300 tabular-nums"><strong>Mercado Negro:</strong> ${fmtBerries(f.bmPrice)}</div>
-        </div>
-      `).join('')}
-    </div>
-  `;
-  el.appendChild(frWrap);
-
-  // Append Complete Scene Archive ('Cenas') inside Códex
-  const scenesList = Array.isArray(state.sceneArchive) ? state.sceneArchive : [];
-  const scWrap = document.createElement('div');
-  scWrap.className = 'card p-4 sm:p-5 space-y-3 border-emerald-500/35 mt-4';
-  scWrap.innerHTML = `
-    <div class="flex flex-wrap items-center justify-between gap-2">
-      <div>
-        <h2 class="font-display text-base font-bold text-emerald-200">Códex de Cenas — Arquivo Completo & Escolhas (${scenesList.length})</h2>
-        <p class="text-[11px] text-slate-400">Toda cena jogada fica gravada aqui na íntegra com título, premissa, dia, local, clima, opções disponíveis, <strong>escolha feita</strong> e desfecho. Interligado com <strong>Jogar</strong>, <strong>Missões</strong> e <strong>Mesa Mestre</strong>.</p>
-      </div>
-      <span class="pill bg-emerald-500/20 text-emerald-200 tabular-nums">${scenesList.length} gravadas</span>
-    </div>
-    <div class="space-y-2.5 text-xs max-h-[420px] overflow-y-auto scroll-thin pr-1">
-      ${scenesList.length ? scenesList.map(sc => `
-        <div class="dossier-card p-3.5 space-y-1.5">
-          <div class="flex flex-wrap items-center justify-between gap-2">
-            <strong class="text-slate-100 text-sm">${esc(sc.id)} · ${esc(sc.title)}</strong>
-            <span class="pill !py-0 !px-2 !text-[9px] bg-slate-800 text-amber-200">Dia ${sc.day} · ${esc(sc.location)} · ${esc(sc.weather)}</span>
-          </div>
-          <div class="text-[11px] text-slate-300"><strong>Premissa:</strong> ${esc(sc.premise)}</div>
-          ${(sc.optionsAvailable || []).length ? `<div class="text-[10px] text-slate-400"><strong>Opções apresentadas:</strong> ${sc.optionsAvailable.map(o => esc(o)).join(' · ')}</div>` : ''}
-          <div class="text-[11px] text-emerald-300"><strong>Escolha feita:</strong> ${esc(sc.chosenOption)}</div>
-          <div class="text-[11px] text-amber-200/90"><strong>Desfecho:</strong> ${esc(sc.outcome)}</div>
-        </div>
-      `).join('') : '<div class="text-slate-400">Nenhuma cena arquivada ainda. Ao jogar na aba <strong>Jogar</strong>, cada cena completa será salva automaticamente aqui.</div>'}
-    </div>
-  `;
-  el.appendChild(scWrap);
-
-  // Painel de Jutsus (3.000+ técnicas Naruto / Boruto + Originais)
-  const jWrap = document.createElement('div');
-  jWrap.className = 'card p-4 space-y-3 mt-4 border-amber-500/30';
-  const jCounts = getJutsuCategoryCounts();
-  const jq = (jutsuCodexFilter.q || '').trim().toLowerCase();
-  const jFiltered = JUTSUS_CATALOG_3000.filter(j =>
-    (jutsuCodexFilter.category === 'Todas' || j.category === jutsuCodexFilter.category) &&
-    (jutsuCodexFilter.rank === 'Todos' || j.rank === jutsuCodexFilter.rank) &&
-    (jutsuCodexFilter.origin === 'Todas' || j.origin.includes(jutsuCodexFilter.origin)) &&
-    (!jq || j.name.toLowerCase().includes(jq) || j.nature.toLowerCase().includes(jq) || j.category.toLowerCase().includes(jq) || j.desc.toLowerCase().includes(jq))
-  );
-  const jPageSize = 18;
-  const jPages = Math.max(1, Math.ceil(jFiltered.length / jPageSize));
-  if (jutsuCodexFilter.page > jPages) jutsuCodexFilter.page = jPages;
-  if (jutsuCodexFilter.page < 1) jutsuCodexFilter.page = 1;
-  const jSlice = jFiltered.slice((jutsuCodexFilter.page - 1) * jPageSize, jutsuCodexFilter.page * jPageSize);
-  const canonCount = JUTSUS_CATALOG_3000.filter(j => j.origin.startsWith('Canônico')).length;
-  const origCount = JUTSUS_CATALOG_3000.length - canonCount;
-
-  jWrap.innerHTML = `
-    <div class="flex flex-wrap items-center justify-between gap-2">
-      <div>
-        <h3 class="font-bold text-amber-300 text-base">Acervo de Jutsus (${JUTSUS_CATALOG_3000.length.toLocaleString('pt-BR')} técnicas únicas)</h3>
-        <p class="text-[11px] text-slate-400">${canonCount.toLocaleString('pt-BR')} canônicas/adaptadas (Naruto, Shippūden &amp; Boruto) + ${origCount.toLocaleString('pt-BR')} originais das Ilhas Shinobi. <strong>Somente leitura</strong> (trava East Blue: sem adição manual).</p>
-      </div>
-      <div class="flex flex-wrap gap-1.5 text-[10px]">
-        <span class="pill bg-amber-900/40 text-amber-200">Shinjutsu: ${jCounts['Shinjutsu'] || 0}</span>
-        <span class="pill bg-indigo-900/40 text-indigo-200">Dōjutsu: ${jCounts['Dōjutsu'] || 0}</span>
-        <span class="pill bg-emerald-900/40 text-emerald-200">Fūinjutsu: ${jCounts['Fūinjutsu'] || 0}</span>
-        <span class="pill bg-rose-900/40 text-rose-200">Kinjutsu: ${jCounts['Kinjutsu'] || 0}</span>
-      </div>
-    </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-2 text-xs">
-      <input id="jutsu-q" value="${esc(jutsuCodexFilter.q)}" placeholder="Buscar jutsu, elemento ou estilo..." class="px-2.5 py-1.5 rounded bg-slate-900 border border-slate-700 text-slate-100">
-      <select id="jutsu-cat" class="px-2.5 py-1.5 rounded bg-slate-900 border border-slate-700 text-slate-100">
-        <option value="Todas"${jutsuCodexFilter.category === 'Todas' ? ' selected' : ''}>Todas as categorias (${JUTSUS_CATALOG_3000.length})</option>
-        ${JUTSU_CATEGORIES.map(c => `<option value="${esc(c)}"${jutsuCodexFilter.category === c ? ' selected' : ''}>${esc(c)} (${jCounts[c] || 0})</option>`).join('')}
-      </select>
-      <select id="jutsu-rank" class="px-2.5 py-1.5 rounded bg-slate-900 border border-slate-700 text-slate-100">
-        <option value="Todos"${jutsuCodexFilter.rank === 'Todos' ? ' selected' : ''}>Todos os ranks</option>
-        ${JUTSU_RANKS.map(r => `<option value="${r}"${jutsuCodexFilter.rank === r ? ' selected' : ''}>Rank ${r}</option>`).join('')}
-      </select>
-      <select id="jutsu-origin" class="px-2.5 py-1.5 rounded bg-slate-900 border border-slate-700 text-slate-100">
-        <option value="Todas"${jutsuCodexFilter.origin === 'Todas' ? ' selected' : ''}>Todas as origens</option>
-        <option value="Canônico"${jutsuCodexFilter.origin === 'Canônico' ? ' selected' : ''}>Somente Canônicas</option>
-        <option value="Boruto"${jutsuCodexFilter.origin === 'Boruto' ? ' selected' : ''}>Boruto</option>
-        <option value="Original"${jutsuCodexFilter.origin === 'Original' ? ' selected' : ''}>Originais (Ilhas Shinobi)</option>
-      </select>
-    </div>
-    <div class="text-[11px] text-slate-400 flex flex-wrap items-center justify-between gap-2">
-      <span>Mostrando ${jSlice.length} de ${jFiltered.length.toLocaleString('pt-BR')} jutsus</span>
-      <div class="flex items-center gap-2">
-        <button id="jutsu-prev" class="px-2 py-0.5 rounded bg-slate-800 hover:bg-slate-700">Anterior</button>
-        <span>Pág. ${jutsuCodexFilter.page}/${jPages}</span>
-        <button id="jutsu-next" class="px-2 py-0.5 rounded bg-slate-800 hover:bg-slate-700">Próxima</button>
-      </div>
-    </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
-      ${jSlice.map(j => `
-        <div class="p-2.5 rounded-lg bg-slate-900/90 border border-slate-800 text-xs space-y-1">
-          <div class="flex items-start justify-between gap-1.5">
-            <strong class="text-slate-100 leading-tight">${esc(j.name)}</strong>
-            <span class="pill !py-0 !px-1.5 !text-[9px] ${getTierBadge(j.tier || j.rank)}">Rank ${esc(j.tier || j.rank)}</span>
-          </div>
-          <div class="flex flex-wrap gap-1 text-[10px] text-amber-200/90">
-            <span>${esc(j.category)}</span> · <span>${esc(j.nature)}</span> · <span class="text-slate-400">${esc(j.origin)}</span>
-          </div>
-          <div class="text-[11px] text-slate-300 leading-snug">${esc(j.desc)}</div>
-          <div class="text-[10px] text-rose-300/90"><strong>Custo:</strong> ${esc(j.cost)}</div>
-          <div class="text-[10px] text-emerald-300/90"><strong>Limite:</strong> ${esc(j.limit)}</div>
-        </div>
-      `).join('')}
-    </div>
-  `;
-  el.appendChild(jWrap);
-
-  const jqEl = jWrap.querySelector('#jutsu-q');
-  const jcEl = jWrap.querySelector('#jutsu-cat');
-  const jrEl = jWrap.querySelector('#jutsu-rank');
-  const joEl = jWrap.querySelector('#jutsu-origin');
-  const jpEl = jWrap.querySelector('#jutsu-prev');
-  const jnEl = jWrap.querySelector('#jutsu-next');
-  if (jqEl) jqEl.addEventListener('change', e => { jutsuCodexFilter.q = e.target.value; jutsuCodexFilter.page = 1; renderCodex(); });
-  if (jcEl) jcEl.addEventListener('change', e => { jutsuCodexFilter.category = e.target.value; jutsuCodexFilter.page = 1; renderCodex(); });
-  if (jrEl) jrEl.addEventListener('change', e => { jutsuCodexFilter.rank = e.target.value; jutsuCodexFilter.page = 1; renderCodex(); });
-  if (joEl) joEl.addEventListener('change', e => { jutsuCodexFilter.origin = e.target.value; jutsuCodexFilter.page = 1; renderCodex(); });
-  if (jpEl) jpEl.onclick = () => { if (jutsuCodexFilter.page > 1) { jutsuCodexFilter.page--; renderCodex(); } };
-  if (jnEl) jnEl.onclick = () => { if (jutsuCodexFilter.page < jPages) { jutsuCodexFilter.page++; renderCodex(); } };
-
-  // Painel de Jujutsu Kaisen (Técnicas Inatas, Expansões de Domínio & Domínios Simples)
-  const jjkWrap = document.createElement('div');
-  jjkWrap.className = 'card p-4 space-y-3 mt-4 border-rose-500/35';
-  const jjkCounts = getJujutsuCategoryCounts();
-  const jjkQ = pro50NormalizeText ? pro50NormalizeText(jjkFilter.q) : (jjkFilter.q || '').toLowerCase();
-  const jjkFiltered = JUJUTSU_CATALOG.filter(j =>
-    (jjkFilter.category === 'Todas' || j.category === jjkFilter.category) &&
-    (jjkFilter.grade === 'Todos' || j.grade === jjkFilter.grade) &&
-    (jjkFilter.origin === 'Todas' || j.origin.includes(jjkFilter.origin)) &&
-    (!jjkQ || (pro50NormalizeText ? pro50NormalizeText(j.name + ' ' + j.category + ' ' + j.desc) : (j.name + ' ' + j.category + ' ' + j.desc).toLowerCase()).includes(jjkQ))
-  );
-  const jjkPageSize = 12;
-  const jjkPages = Math.max(1, Math.ceil(jjkFiltered.length / jjkPageSize));
-  if (jjkFilter.page > jjkPages) jjkFilter.page = jjkPages;
-  if (jjkFilter.page < 1) jjkFilter.page = 1;
-  const jjkSlice = jjkFiltered.slice((jjkFilter.page - 1) * jjkPageSize, jjkFilter.page * jjkPageSize);
-  const jjkCanon = JUJUTSU_CATALOG.filter(j => j.origin.startsWith('Canônico')).length;
-
-  jjkWrap.innerHTML = `
-    <div class="flex flex-wrap items-center justify-between gap-2">
-      <div>
-        <h3 class="font-bold text-rose-300 text-base">Sistema de Jujutsu Kaisen (${JUJUTSU_CATALOG.length} técnicas únicas)</h3>
-        <p class="text-[11px] text-slate-400">${jjkCanon} canônicas + ${JUJUTSU_CATALOG.length - jjkCanon} originais · <strong>Somente leitura</strong> (sem adição manual).</p>
-      </div>
-      <div class="flex flex-wrap gap-1.5 text-[10px]">
-        <span class="pill bg-rose-900/50 text-rose-200">Inatas: ${jjkCounts['Técnica Inata'] || 0}</span>
-        <span class="pill bg-purple-900/50 text-purple-200">Domínios: ${jjkCounts['Expansão de Domínio'] || 0}</span>
-        <span class="pill bg-sky-900/50 text-sky-200">Domínio Simples: ${jjkCounts['Domínio Simples / Anti-Domínio'] || 0}</span>
-      </div>
-    </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-2 text-xs">
-      <input id="jjk-q" value="${esc(jjkFilter.q)}" placeholder="Buscar técnica, domínio ou anti-domínio..." class="px-2.5 py-1.5 rounded bg-slate-900 border border-slate-700 text-slate-100">
-      <select id="jjk-cat" class="px-2.5 py-1.5 rounded bg-slate-900 border border-slate-700 text-slate-100">
-        <option value="Todas"${jjkFilter.category === 'Todas' ? ' selected' : ''}>Todas as categorias (${JUJUTSU_CATALOG.length})</option>
-        ${JUJUTSU_CATEGORIES.map(c => `<option value="${esc(c)}"${jjkFilter.category === c ? ' selected' : ''}>${esc(c)} (${jjkCounts[c] || 0})</option>`).join('')}
-      </select>
-      <select id="jjk-grade" class="px-2.5 py-1.5 rounded bg-slate-900 border border-slate-700 text-slate-100">
-        <option value="Todos"${jjkFilter.grade === 'Todos' ? ' selected' : ''}>Todos os graus</option>
-        ${JUJUTSU_GRADES.map(g => `<option value="${g}"${jjkFilter.grade === g ? ' selected' : ''}>${g}</option>`).join('')}
-      </select>
-      <select id="jjk-origin" class="px-2.5 py-1.5 rounded bg-slate-900 border border-slate-700 text-slate-100">
-        <option value="Todas"${jjkFilter.origin === 'Todas' ? ' selected' : ''}>Todas as origens</option>
-        <option value="Canônico"${jjkFilter.origin === 'Canônico' ? ' selected' : ''}>Somente Canônicas</option>
-        <option value="Original"${jjkFilter.origin === 'Original' ? ' selected' : ''}>Originais (Grand Line)</option>
-      </select>
-    </div>
-    <div class="text-[11px] text-slate-400 flex flex-wrap items-center justify-between gap-2">
-      <span>Mostrando ${jjkSlice.length} de ${jjkFiltered.length} técnicas de Jujutsu</span>
-      <div class="flex items-center gap-2">
-        <button id="jjk-prev" class="px-2 py-0.5 rounded bg-slate-800 hover:bg-slate-700">Anterior</button>
-        <span>Pág. ${jjkFilter.page}/${jjkPages}</span>
-        <button id="jjk-next" class="px-2 py-0.5 rounded bg-slate-800 hover:bg-slate-700">Próxima</button>
-      </div>
-    </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
-      ${jjkSlice.map(j => `
-        <div class="p-2.5 rounded-lg bg-slate-900/90 border border-slate-800 text-xs space-y-1">
-          <div class="flex items-start justify-between gap-1.5">
-            <strong class="text-slate-100 leading-tight">${esc(j.name)}</strong>
-            <span class="flex items-center gap-1"><span class="text-[9px] text-amber-200">${esc(j.grade)}</span><span class="pill !py-0 !px-1.5 !text-[9px] ${getTierBadge(j.tier)}">Rank ${esc(j.tier)}</span></span>
-          </div>
-          <div class="flex flex-wrap gap-1 text-[10px] text-rose-200/90">
-            <span>${esc(j.category)}</span> · <span class="text-slate-400">${esc(j.origin)}</span>
-          </div>
-          <div class="text-[11px] text-slate-300 leading-snug">${esc(j.desc)}</div>
-          <div class="text-[10px] text-sky-300/90"><strong>Acerto garantido:</strong> ${esc(j.sureHit)}</div>
-          <div class="text-[10px] text-amber-300/90"><strong>Custo:</strong> ${esc(j.cost)}</div>
-          <div class="text-[10px] text-emerald-300/90"><strong>Limite:</strong> ${esc(j.limit)}</div>
-        </div>
-      `).join('')}
-    </div>
-  `;
-  el.appendChild(jjkWrap);
-
-  const jq2 = jjkWrap.querySelector('#jjk-q');
-  const jc2 = jjkWrap.querySelector('#jjk-cat');
-  const jg2 = jjkWrap.querySelector('#jjk-grade');
-  const jo2 = jjkWrap.querySelector('#jjk-origin');
-  const jp2 = jjkWrap.querySelector('#jjk-prev');
-  const jn2 = jjkWrap.querySelector('#jjk-next');
-  if (jq2) jq2.addEventListener('change', e => { jjkFilter.q = e.target.value; jjkFilter.page = 1; renderCodex(); });
-  if (jc2) jc2.addEventListener('change', e => { jjkFilter.category = e.target.value; jjkFilter.page = 1; renderCodex(); });
-  if (jg2) jg2.addEventListener('change', e => { jjkFilter.grade = e.target.value; jjkFilter.page = 1; renderCodex(); });
-  if (jo2) jo2.addEventListener('change', e => { jjkFilter.origin = e.target.value; jjkFilter.page = 1; renderCodex(); });
-  if (jp2) jp2.onclick = () => { if (jjkFilter.page > 1) { jjkFilter.page--; renderCodex(); } };
-  if (jn2) jn2.onclick = () => { if (jjkFilter.page < jjkPages) { jjkFilter.page++; renderCodex(); } };
-
-  // Painel unificado: Haki (Estágios), Respiração, Nen & Ki
-  const upWrap = document.createElement('div');
-  upWrap.className = 'card p-4 space-y-3 mt-4 border-sky-500/35';
-  const upCounts = getUniversalPowerCounts();
-  const upQ = pro50NormalizeText ? pro50NormalizeText(up4Filter.q) : (up4Filter.q || '').toLowerCase();
-  const upFiltered = UNIVERSAL_POWERS_4.filter(p =>
-    (up4Filter.system === 'Todos' || p.system === up4Filter.system) &&
-    (!upQ || (pro50NormalizeText ? pro50NormalizeText(p.sub + ' ' + p.stage + ' ' + p.desc + ' ' + p.system) : (p.sub + ' ' + p.stage + ' ' + p.desc).toLowerCase()).includes(upQ))
-  );
-  const upPageSize = 12;
-  const upPages = Math.max(1, Math.ceil(upFiltered.length / upPageSize));
-  if (up4Filter.page > upPages) up4Filter.page = upPages;
-  if (up4Filter.page < 1) up4Filter.page = 1;
-  const upSlice = upFiltered.slice((up4Filter.page - 1) * upPageSize, up4Filter.page * upPageSize);
-
-  upWrap.innerHTML = `
-    <div class="flex flex-wrap items-center justify-between gap-2">
-      <div>
-        <h3 class="font-bold text-sky-300 text-base">Sistemas Universais: Haki · Respiração · Nen · Ki (${UNIVERSAL_POWERS_4.length} entradas)</h3>
-        <p class="text-[11px] text-slate-400">Progressão em estágios com custo e limite rígidos · <strong>Somente leitura</strong> (liberado por arco na história).</p>
-      </div>
-      <div class="flex flex-wrap gap-1.5 text-[10px]">
-        <span class="pill bg-amber-900/50 text-amber-200">Haki: ${upCounts['Haki'] || 0}</span>
-        <span class="pill bg-emerald-900/50 text-emerald-200">Respiração: ${upCounts['Respiração'] || 0}</span>
-        <span class="pill bg-purple-900/50 text-purple-200">Nen: ${upCounts['Nen'] || 0}</span>
-        <span class="pill bg-sky-900/50 text-sky-200">Ki: ${upCounts['Ki'] || 0}</span>
-      </div>
-    </div>
-    <div class="grid sm:grid-cols-2 gap-2 text-xs">
-      <input id="up4-q" value="${esc(up4Filter.q)}" placeholder="Buscar estágio, estilo, Hatsu ou técnica..." class="px-2.5 py-1.5 rounded bg-slate-900 border border-slate-700 text-slate-100">
-      <select id="up4-sys" class="px-2.5 py-1.5 rounded bg-slate-900 border border-slate-700 text-slate-100">
-        <option value="Todos"${up4Filter.system === 'Todos' ? ' selected' : ''}>Todos os sistemas (${UNIVERSAL_POWERS_4.length})</option>
-        <option value="Haki"${up4Filter.system === 'Haki' ? ' selected' : ''}>Haki em Estágios (${upCounts['Haki'] || 0})</option>
-        <option value="Respiração"${up4Filter.system === 'Respiração' ? ' selected' : ''}>Respiração — Demon Slayer (${upCounts['Respiração'] || 0})</option>
-        <option value="Nen"${up4Filter.system === 'Nen' ? ' selected' : ''}>Nen — Hunter x Hunter (${upCounts['Nen'] || 0})</option>
-        <option value="Ki"${up4Filter.system === 'Ki' ? ' selected' : ''}>Ki — Dragon Ball (${upCounts['Ki'] || 0})</option>
-      </select>
-    </div>
-    <div class="text-[11px] text-slate-400 flex flex-wrap items-center justify-between gap-2">
-      <span>Mostrando ${upSlice.length} de ${upFiltered.length} entradas</span>
-      <div class="flex items-center gap-2">
-        <button id="up4-prev" class="px-2 py-0.5 rounded bg-slate-800 hover:bg-slate-700">Anterior</button>
-        <span>Pág. ${up4Filter.page}/${upPages}</span>
-        <button id="up4-next" class="px-2 py-0.5 rounded bg-slate-800 hover:bg-slate-700">Próxima</button>
-      </div>
-    </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
-      ${upSlice.map(p => `
-        <div class="p-2.5 rounded-lg bg-slate-900/90 border border-slate-800 text-xs space-y-1">
-          <div class="flex items-start justify-between gap-1.5">
-            <strong class="text-slate-100 leading-tight">${esc(p.stage)}</strong>
-            <span class="flex items-center gap-1"><span class="pill !py-0 !px-1.5 !text-[9px] bg-slate-800 text-sky-200">${esc(p.system)}</span><span class="pill !py-0 !px-1.5 !text-[9px] ${getTierBadge(p.tier)}">Rank ${esc(p.tier)}</span></span>
-          </div>
-          <div class="text-[10px] text-amber-200/90">${esc(p.sub)} · <span class="text-slate-400">${esc(p.rank)}</span></div>
-          <div class="text-[11px] text-slate-300 leading-snug">${esc(p.desc)}</div>
-          <div class="text-[10px] text-rose-300/90"><strong>Custo:</strong> ${esc(p.cost)}</div>
-          <div class="text-[10px] text-emerald-300/90"><strong>Limite:</strong> ${esc(p.limit)}</div>
-        </div>
-      `).join('')}
-    </div>
-  `;
-  el.appendChild(upWrap);
-
-  const uq = upWrap.querySelector('#up4-q');
-  const us = upWrap.querySelector('#up4-sys');
-  const up = upWrap.querySelector('#up4-prev');
-  const un = upWrap.querySelector('#up4-next');
-  if (uq) uq.addEventListener('change', e => { up4Filter.q = e.target.value; up4Filter.page = 1; renderCodex(); });
-  if (us) us.addEventListener('change', e => { up4Filter.system = e.target.value; up4Filter.page = 1; renderCodex(); });
-  if (up) up.onclick = () => { if (up4Filter.page > 1) { up4Filter.page--; renderCodex(); } };
-  if (un) un.onclick = () => { if (up4Filter.page < upPages) { up4Filter.page++; renderCodex(); } };
-  renderPowerEngine50(el);
 }
 
 function renderBanco() {
@@ -2061,7 +1556,6 @@ function renderBanco() {
     btn.addEventListener('click', () => { state.meta.voiceStage = btn.dataset.vstage; saveState(); renderBanco(); });
   });
   wireVoiceAndRulesEvents(el);
-  pro50InitKeyboardNav();
   renderPro50Card(el);
   renderAppDb50Card(el);
   renderMobileProCard(el);
@@ -2148,8 +1642,15 @@ function renderMesa() {
       </div>
       <div class="card p-4 space-y-2">
         <h3 class="font-bold uppercase text-emerald-300">Backups (3 Slots #47) & Livro (#49)</h3>
-        <div class="flex flex-wrap gap-1.5">
-          ${[1,2,3].map(sl => `<button data-bsave="${sl}" class="bsave-btn px-2 py-1 rounded bg-slate-800 border border-slate-700 hover:bg-slate-700 text-[10px]">Salvar S${sl}</button><button data-bload="${sl}" class="bload-btn px-2 py-1 rounded bg-sky-500/20 border border-sky-400/40 text-sky-200 text-[10px]">Carregar S${sl}</button>`).join('')}
+        <div class="space-y-1.5">
+          ${listSaveSlots().map(({ slot: sl, occupied, info }) => `
+            <div class="flex flex-wrap items-center gap-1.5">
+              <input data-bname="${sl}" value="${esc(window.UVP_STORE.getSlotMeta(sl).name)}" maxlength="40" aria-label="Nome do slot ${sl}" class="bname-in flex-1 min-w-[110px] px-2 py-1 rounded bg-slate-900 border border-slate-700 text-[11px] text-slate-100">
+              <button data-bsave="${sl}" class="bsave-btn px-2 py-1 rounded bg-slate-800 border border-slate-700 hover:bg-slate-700 text-[10px]">Salvar S${sl}</button>
+              ${occupied ? `<button data-bload="${sl}" class="bload-btn px-2 py-1 rounded bg-sky-500/20 border border-sky-400/40 text-sky-200 text-[10px]">Carregar S${sl}</button>
+              ${[1, 2, 3].filter(to => to !== sl).map(to => `<button data-bcopy="${sl}" data-bto="${to}" class="bcopy-btn px-2 py-1 rounded bg-slate-900 border border-slate-700 text-slate-300 text-[10px]">Copiar para S${to}</button>`).join('')}
+              <span class="text-[10px] text-slate-400 w-full">Dia ${info.day} · cena ${info.scene} · ${info.kb} KB</span>` : '<span class="text-[10px] text-slate-500">Vazio</span>'}
+            </div>`).join('')}
         </div>
         <button id="btn-export-md" class="w-full py-1.5 rounded bg-emerald-500/20 border border-emerald-400/40 text-emerald-200 font-semibold text-[11px]">Exportar Diário em Livro (.md)</button>
       </div>
@@ -2263,9 +1764,29 @@ function renderMesa() {
       : saveToCampaignSlot(slotNum);
     if (res && res.ok) {
       showToast(`Backup salvo no Slot ${slotNum} (${res.kb} KB · ${res.checksum || 'OK'})!`, 'ok');
+      renderMesa();
     } else {
       showToast('Erro ao salvar slot: ' + ((res && res.error) || 'falha de armazenamento'), 'err');
     }
+  }));
+  el.querySelectorAll('.bname-in').forEach(inp => inp.addEventListener('change', () => {
+    const slotNum = Number(inp.dataset.bname);
+    window.UVP_STORE.setSlotMeta(slotNum, { name: inp.value.trim() || `Slot ${slotNum}` });
+    showToast(`Nome do Slot ${slotNum} guardado.`, 'ok');
+  }));
+  el.querySelectorAll('.bcopy-btn').forEach(b => b.addEventListener('click', async () => {
+    const from = Number(b.dataset.bcopy);
+    const to = Number(b.dataset.bto);
+    const busy = listSaveSlots().find(x => x.slot === to);
+    // Copiar por cima de um slot ocupado apaga o que está nele: pede um segundo clique.
+    if (busy && busy.occupied && b.dataset.armed !== '1') {
+      b.dataset.armed = '1';
+      b.textContent = `Trocar o S${to}? Clique de novo`;
+      return;
+    }
+    const r = await window.UVP_STORE.duplicateSlot(from, to);
+    showToast(r.ok ? `Slot ${from} copiado para o Slot ${to}.` : 'Não deu para copiar o slot.', r.ok ? 'ok' : 'err');
+    renderMesa();
   }));
   el.querySelectorAll('.bload-btn').forEach(b => b.addEventListener('click', async () => {
     const slotNum = Number(b.dataset.bload || 1);
@@ -3211,7 +2732,8 @@ function renderMundoAtlasSection() {
 
   const enriched = islands.map(enrichIslandMetadata);
   const filtered = enriched.filter(m => {
-    if (atlasFilter.status !== 'todas' && m.statusTag !== atlasFilter.status) return false;
+    if (atlasFilter.status === 'Marcadas') { if (!window.UVP_ATLAS.getMarker(m.code)) return false; }
+    else if (atlasFilter.status !== 'todas' && m.statusTag !== atlasFilter.status) return false;
     if (atlasFilter.region !== 'todas' && m.sea !== atlasFilter.region) return false;
     if (atlasFilter.danger !== 'todos' && m.danger !== Number(atlasFilter.danger)) return false;
     if (atlasFilter.posture !== 'todas' && m.posture !== atlasFilter.posture) return false;
@@ -3247,7 +2769,7 @@ function renderMundoAtlasSection() {
       </div>
       <input id="atlas-search-q" type="text" value="${esc(atlasFilter.q)}" placeholder="Buscar nome, cultura, quem manda, ilha..." class="w-full px-3 py-1.5 rounded-lg bg-slate-950 border border-slate-700 text-xs text-slate-100">
       <div class="space-y-1.5">
-        <div class="flex flex-wrap gap-1">${['todas','Visitadas','Conhecidas','Rumores','No horizonte','Bloqueadas'].map(v => chip('status', v, v === 'todas' ? 'Todas' : v)).join('')}</div>
+        <div class="flex flex-wrap gap-1">${['todas','Visitadas','Conhecidas','Rumores','No horizonte','Bloqueadas','Marcadas'].map(v => chip('status', v, v === 'todas' ? 'Todas' : v)).join('')}</div>
         <div class="flex flex-wrap gap-1">${['todas', ...seas].map(v => chip('region', v, v === 'todas' ? 'Todas as regiões' : v)).join('')}</div>
         <div class="flex flex-wrap gap-1">${['todos','1','2','3','4','5'].map(v => chip('danger', v, v === 'todos' ? 'Qualquer perigo' : `Perigo ${v}`)).join('')}</div>
         <div class="flex flex-wrap gap-1">${['todas', ...ATLAS_POSTURES].map(v => chip('posture', v, v === 'todas' ? 'Postura: todas' : v)).join('')}</div>
@@ -3269,7 +2791,7 @@ function renderMundoAtlasSection() {
                 <span class="pill !py-0 !px-1.5 bg-slate-800 text-sky-200">Rank ${esc(m.tier || 'E')}</span>
                 <span class="pill !py-0 !px-1.5 bg-sky-500/15 text-sky-200">${esc(m.posture)}</span>
               </div>
-              <div class="font-bold text-slate-100 text-sm">${esc(m.name)}</div>
+              <div class="font-bold text-slate-100 text-sm">${islandMarkerHtml(m.code)}${esc(m.name)}</div>
               <div class="text-[11px] text-slate-400">${esc(m.sea)} · ${esc(m.culture || 'Cultura própria')} · corrupção ${m.corruption} · prosperidade ${m.prosperity}</div>
             </summary>
             ${renderIslandDeepBackgroundHtml(m)}
@@ -3283,6 +2805,12 @@ function renderMundoAtlasSection() {
       </div>
     </div>
   `;
+}
+
+/** Desenho do marcador da ilha antes do nome, ou nada. */
+function islandMarkerHtml(code) {
+  const mk = window.UVP_ATLAS.getMarker(code);
+  return mk ? `<span class="text-amber-300" title="${esc(mk.label)}" aria-label="Marcada: ${esc(mk.label)}">${mk.icon}</span> ` : '';
 }
 
 function wireMundoAtlasEvents(el) {
@@ -3472,6 +3000,12 @@ function renderLocalV2() {
           <div class="text-[10px] text-amber-200/85"><strong>Sensório da cena:</strong> ${esc(composeSensoryOpening(m, state.weather || 'Céu aberto', 14))}</div>
           <div class="text-[10px] text-slate-400"><strong>Descoberto:</strong> Dia ${activeSub.visitedDay || state.worldDay || 1} (${esc(activeSub.source || 'Chegada')}) · <strong>Visitas:</strong> ${activeSub.visits || 1} · <strong>Atmosfera:</strong> ${esc(activeSub.atmosphere || m.culture || 'Costeira')}</div>
           <div class="flex flex-wrap items-center gap-2 pt-1">
+            <div class="flex flex-wrap gap-1" role="group" aria-label="Etiqueta de ${esc(activeSub.name)}">
+              ${Object.entries(window.UVP_LOCAL.placeTags).map(([id, label]) => {
+                const on = window.UVP_LOCAL.getPlaceTag(activeSub.id) === id;
+                return `<button data-ptag="${id}" aria-pressed="${on}" class="loc-tag-btn px-2 py-0.5 rounded border text-[10px] ${on ? 'bg-amber-500/25 border-amber-400 text-amber-200' : 'bg-slate-900 border-slate-700 text-slate-300'}">${esc(label)}</button>`;
+              }).join('')}
+            </div>
             <button id="loc-speak-bg" class="px-2 py-0.5 rounded bg-sky-900/50 border border-sky-400/40 text-sky-200 text-[10px]">🔊 Ouvir background</button>
             <input id="loc-place-note" value="${esc((state.placeNotes && state.placeNotes[activeSub.id]) || '')}" placeholder="Anotação pessoal sobre este lugar..." class="flex-1 min-w-[160px] px-2 py-0.5 rounded bg-slate-900 border border-slate-700 text-slate-100 text-[10px]">
           </div>
@@ -3504,6 +3038,11 @@ function renderLocalV2() {
 
   el.querySelectorAll('.loc-subp-btn').forEach(b => b.addEventListener('click', () => {
     activeSubPlaceIdx = Number(b.dataset.subp || 0);
+    renderLocalV2();
+  }));
+  el.querySelectorAll('.loc-tag-btn').forEach(b => b.addEventListener('click', () => {
+    const tag = b.dataset.ptag;
+    window.UVP_LOCAL.setPlaceTag(discInfo.code, activeSub.id, window.UVP_LOCAL.getPlaceTag(activeSub.id) === tag ? null : tag);
     renderLocalV2();
   }));
   const expBtn = el.querySelector('#loc-explore-next');
@@ -4180,80 +3719,6 @@ function renderPro50Card(container) {
 
 
 
-function renderPowerEngine50(container) {
-  if (!container) return;
-  const groups = ['Todos', ...new Set(POWER_ENGINE_50.map(p => p.group))];
-  const q = pro50NormalizeText ? pro50NormalizeText(pe50State.q) : (pe50State.q || '').toLowerCase();
-  const filtered = POWER_ENGINE_50.filter(p =>
-    (pe50State.group === 'Todos' || p.group === pe50State.group) &&
-    (!q || (pro50NormalizeText ? pro50NormalizeText(p.name + ' ' + p.desc + ' ' + p.group) : (p.name + ' ' + p.desc).toLowerCase()).includes(q))
-  );
-  const eff = pe50NenEfficiency(pe50State.nenNat, pe50State.nenTgt);
-  const wrap = document.createElement('div');
-  wrap.className = 'card p-4 space-y-3 mt-4 border-amber-500/40';
-  wrap.innerHTML = `
-    <div class="flex flex-wrap items-center justify-between gap-2">
-      <div>
-        <h3 class="font-bold text-amber-300 text-base">Motor de Poderes 50/50 (${POWER_ENGINE_50.length} regras integradas)</h3>
-        <p class="text-[11px] text-slate-400">Compatibilidade, simulador sem salvar, hexágono Nen e trava <strong>noManualPowerUnlock</strong> ativa.</p>
-      </div>
-      <span class="pill bg-emerald-900/50 text-emerald-200 text-[10px]">Despertados em cena: ${pe50GetAwakenedPowers().length}</span>
-    </div>
-    <div class="grid md:grid-cols-2 gap-3 text-xs">
-      <div class="p-3 rounded bg-slate-900/90 border border-slate-800 space-y-2">
-        <div class="font-semibold text-sky-300">Simulador Rápido de Confronto (não salva no jogo)</div>
-        <select id="pe50-sim" class="w-full px-2 py-1.5 rounded bg-slate-950 border border-slate-700 text-slate-100">
-          <option value="dom-vs-simple"${pe50State.sim === 'dom-vs-simple' ? ' selected' : ''}>Expansão de Domínio vs. Domínio Simples</option>
-          <option value="katon-vs-suiton"${pe50State.sim === 'katon-vs-suiton' ? ' selected' : ''}>Katon vs. Suiton (Elemental)</option>
-          <option value="ryuo-vs-logia"${pe50State.sim === 'ryuo-vs-logia' ? ' selected' : ''}>Haki Ryuo vs. Akuma no Mi Logia</option>
-          <option value="ui-vs-ue"${pe50State.sim === 'ui-vs-ue' ? ' selected' : ''}>Instinto Superior vs. Ultra Ego</option>
-          <option value="gyo-vs-in"${pe50State.sim === 'gyo-vs-in' ? ' selected' : ''}>Gyo vs. In (Detecção Nen)</option>
-        </select>
-        <div class="text-[11px] text-slate-300 leading-snug">${esc(pe50SimulateMatchup(pe50State.sim))}</div>
-      </div>
-      <div class="p-3 rounded bg-slate-900/90 border border-slate-800 space-y-2">
-        <div class="font-semibold text-purple-300">Hexágono de Eficiência Nen</div>
-        <div class="grid grid-cols-2 gap-2">
-          <select id="pe50-nn-a" class="px-2 py-1 rounded bg-slate-950 border border-slate-700 text-slate-100">
-            ${['Reforço','Transmutação','Conjuração','Especialização','Manipulação','Emissão'].map(c => `<option value="${c}"${pe50State.nenNat === c ? ' selected' : ''}>Nato: ${c}</option>`).join('')}
-          </select>
-          <select id="pe50-nn-b" class="px-2 py-1 rounded bg-slate-950 border border-slate-700 text-slate-100">
-            ${['Reforço','Transmutação','Conjuração','Especialização','Manipulação','Emissão'].map(c => `<option value="${c}"${pe50State.nenTgt === c ? ' selected' : ''}>Alvo: ${c}</option>`).join('')}
-          </select>
-        </div>
-        <div class="text-[11px] text-amber-200">Eficiência calculada: <strong>${eff}%</strong></div>
-      </div>
-    </div>
-    <div class="grid sm:grid-cols-2 gap-2 text-xs">
-      <input id="pe50-q" value="${esc(pe50State.q)}" placeholder="Buscar regra do motor (sem acento)..." class="px-2.5 py-1.5 rounded bg-slate-900 border border-slate-700 text-slate-100">
-      <select id="pe50-grp" class="px-2.5 py-1.5 rounded bg-slate-900 border border-slate-700 text-slate-100">
-        ${groups.map(g => `<option value="${esc(g)}"${pe50State.group === g ? ' selected' : ''}>${esc(g)}</option>`).join('')}
-      </select>
-    </div>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2 max-h-[300px] overflow-y-auto scroll-thin">
-      ${filtered.map(p => `
-        <div class="p-2 rounded bg-slate-900/90 border border-slate-800 text-[11px] space-y-0.5">
-          <div class="flex items-center justify-between gap-1"><strong class="text-slate-100">${p.id}. ${esc(p.name)}</strong><span class="pill !py-0 !px-1 !text-[9px] bg-emerald-900/60 text-emerald-200">OK</span></div>
-          <div class="text-[10px] text-amber-200/80">${esc(p.group)}</div>
-          <div class="text-[10px] text-slate-400 leading-snug">${esc(p.desc)}</div>
-        </div>
-      `).join('')}
-    </div>
-  `;
-  container.appendChild(wrap);
-
-  const sEl = wrap.querySelector('#pe50-sim');
-  const naEl = wrap.querySelector('#pe50-nn-a');
-  const nbEl = wrap.querySelector('#pe50-nn-b');
-  const qEl = wrap.querySelector('#pe50-q');
-  const gEl = wrap.querySelector('#pe50-grp');
-  if (sEl) sEl.addEventListener('change', e => { pe50State.sim = e.target.value; renderCodex(); });
-  if (naEl) naEl.addEventListener('change', e => { pe50State.nenNat = e.target.value; renderCodex(); });
-  if (nbEl) nbEl.addEventListener('change', e => { pe50State.nenTgt = e.target.value; renderCodex(); });
-  if (qEl) qEl.addEventListener('change', e => { pe50State.q = e.target.value; renderCodex(); });
-  if (gEl) gEl.addEventListener('change', e => { pe50State.group = e.target.value; renderCodex(); });
-}
-
 
 // ============================================================================
 // APP_DB_50 — 50 MELHORIAS PROFISSIONAIS DE APLICATIVO & BANCO DE DADOS
@@ -4409,7 +3874,6 @@ function renderRoadmap500Card(container) {
       </div>
       <div class="flex flex-wrap gap-1.5 text-[11px]">
         <button id="b8-clean-mode" class="px-2.5 py-1 rounded bg-amber-900/50 border border-amber-400/50 text-amber-200">${playerCleanMode ? 'Mostrar Painéis Técnicos' : 'Modo Jogador Limpo'}</button>
-        <button id="b9-ambient-sea" class="px-2.5 py-1 rounded bg-sky-900/50 border border-sky-400/50 text-sky-200">Som do Mar: ${_ambientAudioState.on ? 'ON' : 'OFF'}</button>
         <button id="b8-shortcuts" class="px-2.5 py-1 rounded bg-slate-800 border border-slate-600 text-slate-200">Atalhos (?)</button>
         <button id="b2-save-slot1" class="px-2.5 py-1 rounded bg-emerald-900/50 border border-emerald-400/50 text-emerald-200">Salvar Slot 1</button>
       </div>
@@ -4427,11 +3891,9 @@ function renderRoadmap500Card(container) {
   container.appendChild(card);
 
   const cm = card.querySelector('#b8-clean-mode');
-  const am = card.querySelector('#b9-ambient-sea');
   const sc = card.querySelector('#b8-shortcuts');
   const s1 = card.querySelector('#b2-save-slot1');
-  if (cm) cm.onclick = () => { togglePlayerCleanMode(); renderBanco(); };
-  if (am) am.onclick = () => { toggleAmbientSeaSound(); renderBanco(); };
+  if (cm) cm.onclick = () => UVP.actions.dispatch('ui:toggleCleanPlayer');
   if (sc) sc.onclick = () => openShortcutsModal();
   if (s1) s1.onclick = () => {
     const r = saveToCampaignSlot(1);
@@ -4708,7 +4170,7 @@ function renderAtlasInteractiveSvgMap(container) {
           return `<g class="atlas-pin cursor-pointer" data-pcode="${esc(p.code)}">
             <circle cx="${p.coords.x}" cy="${p.coords.y}" r="${isSel ? 12 : 8}" fill="${isCur ? '#f59e0b' : '#38bdf8'}" fill-opacity="0.24"/>
             <circle cx="${p.coords.x}" cy="${p.coords.y}" r="${isSel ? 6 : 4.5}" fill="${isCur ? '#fbbf24' : '#38bdf8'}" stroke="#0b0e14" stroke-width="1.5"/>
-            <text x="${p.coords.x + 10}" y="${p.coords.y + 4}" fill="#fde68a" font-size="10.5" font-weight="bold">${esc(p.name)}</text>
+            <text x="${p.coords.x + 10}" y="${p.coords.y + 4}" fill="#fde68a" font-size="10.5" font-weight="bold">${esc(((window.UVP_ATLAS.getMarker(p.code) || {}).icon || '') + ' ' + p.name).trim()}</text>
           </g>`;
         }).join('')}
       </svg>
@@ -4719,7 +4181,13 @@ function renderAtlasInteractiveSvgMap(container) {
           <div class="font-bold text-amber-200">${esc(selMeta.name)} <span class="text-[10px] text-slate-400 font-normal">(${esc(selMeta.sea)})</span></div>
           <div class="text-[11px] text-slate-300">Governo: ${esc(selMeta.authority || 'Conselho local')} · Economia: ${esc(selMeta.economy || 'Comércio')}${discInfo ? ` · Locais visitados: <strong>${discInfo.visitedPlaces.length}/${discInfo.all.length}</strong>` : ''}</div>
         </div>
-        <button id="map-go-local" class="px-2.5 py-1 rounded bg-sky-900/50 border border-sky-400/50 text-sky-200 text-[11px]">Ir para aba Local</button>
+        <div class="flex flex-wrap items-center gap-1" role="group" aria-label="Marcar ${esc(selMeta.name)}">
+          ${Object.entries(window.UVP_ATLAS.markers).map(([id, mk]) => {
+            const on = (window.UVP_ATLAS.getMarker(selMeta.code) || {}).id === id;
+            return `<button data-mapmark="${id}" aria-pressed="${on}" class="px-2 py-1 rounded border text-[11px] ${on ? 'bg-amber-500/25 border-amber-400 text-amber-200' : 'bg-slate-900 border-slate-700 text-slate-300'}">${mk.icon} ${esc(mk.label)}</button>`;
+          }).join('')}
+          <button id="map-go-local" class="px-2.5 py-1 rounded bg-sky-900/50 border border-sky-400/50 text-sky-200 text-[11px]">Ir para aba Local</button>
+        </div>
       </div>
     ` : '<div class="text-xs text-slate-400">Nenhuma ilha revelada neste filtro de mar ainda.</div>'}
   `;
@@ -4734,6 +4202,11 @@ function renderAtlasInteractiveSvgMap(container) {
   card.querySelectorAll('.atlas-pin').forEach(pin => pin.addEventListener('click', () => {
     atlasSvgState.selectedCode = pin.dataset.pcode;
     renderAtlasInteractiveSvgMap(container);
+  }));
+  card.querySelectorAll('[data-mapmark]').forEach(b => b.addEventListener('click', () => {
+    const cur = window.UVP_ATLAS.getMarker(selMeta.code);
+    window.UVP_ATLAS.setMarker(selMeta.code, cur && cur.id === b.dataset.mapmark ? null : b.dataset.mapmark);
+    renderMundo();
   }));
   const zi = card.querySelector('#map-zoom-in');
   const zo = card.querySelector('#map-zoom-out');
@@ -4810,5 +4283,6 @@ function _uvpActivateTab(tab) {
     window.UVP_ARCH_CORE.syncPillarNav(safeTab);
   }
   if (window.UVP_VISUAL_DIRECTOR_V3) window.UVP_VISUAL_DIRECTOR_V3.syncAtmosphere();
+  if (window.UVP) window.UVP.bus.emit('ui:tabChanged', { tabId: safeTab });
   if (window.lucide) lucide.createIcons();
 }

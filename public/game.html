@@ -432,7 +432,7 @@ html body.cine-reading-mode {
 body.cine-reading-mode #cine-progress-bar { display: block; }
 html body.cine-reading-mode .eng-panel-hideable { display: none; }
 body.cine-reading-mode #tab-jogar {
-  max-width: 72ch;
+  max-width: var(--uvp-reading-width);
   margin-left: auto;
   margin-right: auto;
 }
@@ -487,6 +487,8 @@ html body.cine-reading-mode #tab-jogar .card {
   contain-intrinsic-size: auto 240px;
 }
 html body.uvp-econ-mode, html body.uvp-econ-mode * {
+  animation-duration: 0.01ms;
+  transition-duration: 0.01ms;
   backdrop-filter: none;
   box-shadow: none;
   text-shadow: none;
@@ -498,34 +500,28 @@ html body.uvp-econ-mode, html body.uvp-econ-mode * {
   --uvp-font-sans: var(--uvp-font-ui);
   --uvp-reading-width: 72ch;
 }
-body.uvp-theme-sepia {
-  background-color: #f4ecd8;
+/* Conforto de leitura (UVP_STORE.applyPrefs, módulo 03). A largura vale para a prosa da cena. */
+html:has(body.mob-font-p) { font-size: 93.75%; }
+html:has(body.mob-font-g) { font-size: 115%; }
+.prose-narrative { max-width: var(--uvp-reading-width); }
+/* Sépia: papel antigo só na prosa; o painel em volta segue escuro e legível. */
+body.uvp-theme-sepia .prose-narrative {
+  background: #f1e6cd;
   color: #2c2416;
+  padding: 0.6rem 0.8rem;
+  border-radius: var(--uvp-radius-paper, 4px);
 }
-body.uvp-theme-sepia .cine-reading-mode,
-body.uvp-theme-sepia main {
-  background-color: #f4ecd8;
-  color: #2c2416;
-}
-body.uvp-theme-high-contrast {
-  background-color: #000000;
-  color: #ffffff;
-}
-body.uvp-theme-high-contrast a,
-body.uvp-theme-high-contrast button {
-  border-color: #facc15;
-}
-body.uvp-dyslexia-font {
+html body.uvp-theme-high-contrast { background: #000; color: #fff; }
+html body.uvp-theme-high-contrast .card,
+html body.uvp-theme-high-contrast .uvp-card,
+html body.uvp-theme-high-contrast .uvp-hub-card { background: #000; border-color: #facc15; }
+body.uvp-theme-high-contrast :is([class*="text-slate-"], .uvp-narration, .uvp-line, .uvp-hub-meta) { color: #fff; }
+body.uvp-theme-high-contrast button { border-color: #facc15; }
+body.uvp-dyslexia-font,
+body.uvp-dyslexia-font :is(p, li, .uvp-line, .leading-relaxed, .leading-snug) {
   letter-spacing: 0.04em;
   word-spacing: 0.12em;
   line-height: 1.75;
-}
-body.uvp-wide-spacing {
-  letter-spacing: 0.03em;
-}
-.cine-reading-mode article,
-.cine-reading-mode .prose-narrative {
-  max-width: var(--uvp-reading-width);
 }
 
 /* UVP_BLOCKS_07_08_CSS */
@@ -561,9 +557,9 @@ h1, h2 { text-wrap: balance; }
   transition: transform var(--uvp-dur-fast) ease, background-color var(--uvp-dur-fast) ease;
 }
 .uvp-btn:active { transform: scale(0.98); }
-body.uvp-density-compact .uvp-card { padding: 0.65rem; }
-body.uvp-density-comfortable .uvp-card { padding: 1.25rem; }
-body.uvp-left-handed #btn-scroll-top { left: 1rem; right: auto; }
+html body.uvp-density-compact :is(.card, .uvp-card) { padding: 0.6rem; }
+html body.uvp-density-comfortable :is(.card, .uvp-card) { padding: 1.4rem; }
+html body.uvp-left-handed #adb50-top-btn { left: 18px; right: auto; }
 @media (max-width: 380px) {
   body { font-size: 14px; }
   .uvp-hide-xs { display: none; }
@@ -584,8 +580,15 @@ body.uvp-left-handed #btn-scroll-top { left: 1rem; right: auto; }
   input, select, textarea { font-size: 16px; }
 }
 /* === UVP_BLOCK06_A11Y_CSS === */
-.uvp-colorblind { --uvp-rar-common: #93c5fd; --uvp-rar-rare: #fbbf24; --uvp-rar-epic: #c084fc; --uvp-rar-danger: #f97316; }
-html body.uvp-focus-audit :focus-visible { outline: 3px dashed #38bdf8; outline-offset: 2px; }
+/* Daltonismo: o par verde/vermelho dos painéis vira azul/laranja. */
+.uvp-colorblind :is([class^="text-emerald-"], [class*=" text-emerald-"], [class^="text-green-"], [class*=" text-green-"]) { color: #8fc7f5; }
+.uvp-colorblind :is([class^="text-rose-"], [class*=" text-rose-"], [class^="text-red-"], [class*=" text-red-"]) { color: #ffb072; }
+.uvp-colorblind :is([class^="border-emerald-"], [class*=" border-emerald-"]) { border-color: rgba(90, 169, 230, 0.6); }
+.uvp-colorblind :is([class^="border-rose-"], [class*=" border-rose-"], [class^="border-red-"], [class*=" border-red-"]) { border-color: rgba(240, 138, 60, 0.6); }
+.uvp-colorblind :is(.bg-emerald-400, .bg-emerald-500) { background-color: #5aa9e6; }
+.uvp-colorblind :is(.bg-rose-400, .bg-rose-500, .bg-red-500) { background-color: #f08a3c; }
+.uvp-colorblind :is([class^="bg-emerald-"], [class*=" bg-emerald-"])[class*="/"]:not(.bg-emerald-400):not(.bg-emerald-500) { background-color: rgba(90, 169, 230, 0.24); }
+.uvp-colorblind :is([class^="bg-rose-"], [class*=" bg-rose-"])[class*="/"]:not(.bg-rose-400):not(.bg-rose-500) { background-color: rgba(240, 138, 60, 0.24); }
 .uvp-reading-highlight { background: rgba(212, 162, 76, 0.14); border-left: 3px solid var(--uvp-brass); padding-left: 0.6rem; border-radius: 4px; }
 @media (max-width: 768px) {
   .uvp-touch-target, button.uvp-btn { min-height: 44px; min-width: 44px; }
@@ -600,14 +603,6 @@ html body.uvp-focus-audit :focus-visible { outline: 3px dashed #38bdf8; outline-
   --radius-pill: 9999px;
   --uvp-hairline-brass: rgba(212, 162, 76, 0.28);
   --uvp-season-accent: var(--uvp-brass);
-}
-/* B07-I011: Tema alternativo Marfim & Latão (Claro Confortável) */
-html.theme-ivory {
-  background: #f6f1e4;
-  color: #1f2430;
-  --uvp-bg-base: #f6f1e4;
-  --uvp-bg-surface: #fffaf0;
-  --uvp-brass: #9a6b1d;
 }
 /* B07-I008: 4 variantes padronizadas de botão */
 .btn-primary-brass { background: var(--uvp-brass); color: #0a0d14; border-radius: var(--radius-sm); font-weight: 600; padding: 0.45rem 0.9rem; }
@@ -693,8 +688,6 @@ html, body { max-width: 100vw; overflow-x: clip; }
 @media (min-width: 768px) and (max-width: 1180px) {
   .cine-reading-mode.uvp-tablet-2col .prose-narrative { column-count: 2; column-gap: 2rem; }
 }
-/* B08-I049: Modo Bateria Baixa */
-html.uvp-low-battery body, html.uvp-low-battery body * { animation-duration: 0.01ms; transition-duration: 0.01ms; backdrop-filter: none; }
 /* B08-I050: Barra fina de progresso de leitura no rodapé mobile */
 .uvp-read-progress { position: fixed; left: 0; bottom: 0; height: 2px; background: var(--uvp-brass); z-index: 45; transition: width 100ms linear; }
 /* === /UVP_BLOCK08_MOBILE_CSS === */
@@ -830,9 +823,7 @@ html.uvp-low-battery body, html.uvp-low-battery body * { animation-duration: 0.0
   body #uvp-dynamic-backdrop .uvp-rain-layer,
   body #uvp-dynamic-backdrop[data-rain="1"] .uvp-rain-layer { animation: none; }
 }
-body.uvp-low-battery #uvp-dynamic-backdrop[data-rain="1"] .uvp-rain-layer,
 body.uvp-econ-mode #uvp-dynamic-backdrop[data-rain="1"] .uvp-rain-layer,
-body.uvp-low-battery #uvp-dynamic-backdrop .uvp-rain-layer,
 body.uvp-econ-mode #uvp-dynamic-backdrop .uvp-rain-layer {
   animation: none;
   opacity: 0.1;
@@ -860,7 +851,6 @@ body.uvp-econ-mode #uvp-dynamic-backdrop .uvp-rain-layer {
   opacity: 0.92;
   transition: opacity 0.6s ease;
 }
-.uvp-low-battery #uvp-atmos-canvas,
 .uvp-econ-mode #uvp-atmos-canvas {
   opacity: 0.35;
 }
@@ -1147,6 +1137,8 @@ html, body {
 }
 .uvp-pillar-nav { justify-content: safe center; }
 
+.uvp-sound-btn { flex-shrink: 0; min-height: 34px; padding: 0 10px; border-radius: 8px; border: 1px solid rgba(100, 116, 139, 0.5); background: rgba(15, 23, 42, 0.8); color: #cbd5e1; font-size: 12px; white-space: nowrap; }
+.uvp-sound-btn[aria-pressed="false"] { color: #94a3b8; border-style: dashed; }
 .uvp-cta-primary {
   display: inline-flex;
   align-items: center;
@@ -1332,6 +1324,7 @@ html body #uvp-legacy-tab-proxies { display: none; }
         <input id="global-search" type="text" placeholder="Buscar no mundo..."
           class="w-full pl-8 pr-2.5 py-1.5 rounded-lg bg-slate-900/90 border border-slate-700/70 text-xs text-slate-100 placeholder-slate-500 focus:outline-none focus:border-amber-400/70">
       </div>
+      <button type="button" id="btn-sound-top" aria-pressed="true" title="Ligar ou desligar o som (Alt+M)" class="uvp-sound-btn">Som ligado</button>
       <button type="button" id="btn-top-qf" class="uvp-cta-primary" title="Busca Rápida Global (Ctrl/Cmd+K)">Busca rápida</button>
     </div>
   </div>

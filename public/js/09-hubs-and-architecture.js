@@ -927,13 +927,6 @@
       }
     }
 
-    // Wire UVP_ATLAS fog rumor when event occurs on an unrevealed island
-    if (ev && ev.island && window.UVP_ATLAS && typeof window.UVP_ATLAS.addFogRumor === 'function') {
-      const isl = (typeof ALL_ISLANDS !== 'undefined') ? ALL_ISLANDS.find(i => i.name === ev.island) : null;
-      if (isl && typeof isIslandRevealed === 'function' && !isIslandRevealed(isl.code)) {
-        try { window.UVP_ATLAS.addFogRumor(isl.code, `[Dia ${day}] ${ev.title || 'Rumor no mar'}`); } catch (e) { if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('atlas:rumor', e); }
-      }
-    }
   }
 
   /**
@@ -1070,7 +1063,7 @@
 
   function isMotionReduced() {
     if (typeof window === 'undefined') return true;
-    if (document.body && (document.body.classList.contains('uvp-low-battery') || document.body.classList.contains('uvp-econ-mode'))) return true;
+    if (document.body && document.body.classList.contains('uvp-econ-mode')) return true;
     try { return window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) { return false; }
   }
 
@@ -2713,6 +2706,7 @@
   }
 
   // ---------- MODAL SEGURA ANTI-SPOILER ----------
+  const favLabel = (id) => (window.UVP_CODEX.isFavorite(id) ? '★ Favorita' : '☆ Favoritar');
   function closeModal() {
     const old = document.getElementById('uvp-exp-modal-root');
     if (old) old.remove();
@@ -2788,7 +2782,10 @@
             '<div class="uvp-exp-meta">' + esc(subtitle) + '</div>' +
             '<h3 class="font-display text-lg font-bold text-slate-100 mt-0.5">' + esc(title) + '</h3>' +
           '</div>' +
-          '<button id="uvp-exp-modal-close" class="uvp-exp-subtab shrink-0">Fechar</button>' +
+          '<div class="flex gap-1.5 shrink-0">' +
+            '<button id="uvp-exp-modal-fav" class="uvp-exp-subtab" aria-pressed="' + window.UVP_CODEX.isFavorite(ent.id) + '">' + favLabel(ent.id) + '</button>' +
+            '<button id="uvp-exp-modal-close" class="uvp-exp-subtab">Fechar</button>' +
+          '</div>' +
         '</div>' +
         bodyHtml +
       '</div>';
@@ -2796,6 +2793,14 @@
     document.body.appendChild(wrap);
     const btn = document.getElementById('uvp-exp-modal-close');
     if (btn) btn.addEventListener('click', closeModal);
+    const fav = document.getElementById('uvp-exp-modal-fav');
+    if (fav) fav.addEventListener('click', () => {
+      window.UVP_CODEX.toggleFavorite(ent.id);
+      fav.textContent = favLabel(ent.id);
+      fav.setAttribute('aria-pressed', String(window.UVP_CODEX.isFavorite(ent.id)));
+      const codexEl = document.getElementById('tab-codex');
+      if (codexEl && !codexEl.classList.contains('hidden')) window.UVP_CODEX_HUB.renderUnifiedCodex(codexEl);
+    });
   }
 
   // ---------- INTERFACE: CÓDEX (EXPANSÃO COLOSSAL) ----------
@@ -3222,6 +3227,8 @@
     islandKind: 'Todas',
     islandTier: 'Todos',
     islandCult: 'Todas',
+    sceneQ: '',
+    sceneMarked: false,
     mundoTab: 'memorias',
     dossieTab: 'orgs',
     mesaTab: 'agentes'
@@ -3292,7 +3299,9 @@
       { id: 'items',     label: 'Itens e Relíquias',   count: relCount },
       { id: 'mysteries', label: 'Mistérios e Segredos',count: mysCount },
       { id: 'moments',   label: 'Momentos e Drama',    count: db.events.length + db.antagonists.length },
-      { id: 'lore',      label: 'Era Única e Glossário', count: glCount }
+      { id: 'lore',      label: 'Era Única e Glossário', count: glCount },
+      { id: 'scenes',    label: 'Cenas vividas',       count: window.UVP_JOGAR.searchSceneArchive().length },
+      { id: 'favorites', label: 'Favoritos',           count: window.UVP_CODEX.listFavorites().length }
     ];
   }
 
@@ -3689,6 +3698,44 @@
         '</div>';
     }
 
+    if (ui.cat === 'scenes') {
+      const list = window.UVP_JOGAR.searchSceneArchive(ui.sceneQ, ui.sceneMarked);
+      return '<div class="flex flex-wrap items-center gap-2 mb-3">' +
+          '<input id="hub-scene-q" type="text" value="' + esc(ui.sceneQ) + '" placeholder="Buscar nas cenas vividas..." class="flex-1 min-w-[180px] px-2.5 py-1.5 rounded-md bg-slate-950 border border-slate-700 text-xs text-slate-100">' +
+          '<button id="hub-scene-marked" class="uvp-hub-btn ' + (ui.sceneMarked ? 'active' : '') + '" aria-pressed="' + ui.sceneMarked + '">Só as marcadas</button>' +
+        '</div>' +
+        (list.length
+          ? '<div class="space-y-2.5">' + list.slice(0, 60).map(sc => {
+              const on = window.UVP_JOGAR.isSceneMarked(sc.id);
+              return '<div class="uvp-hub-card space-y-1">' +
+                '<div class="flex flex-wrap items-center justify-between gap-2">' +
+                  '<div class="uvp-hub-meta">' + esc(sc.id) + ' · Dia ' + esc(sc.day) + ' · ' + esc(sc.location) + ' · ' + esc(sc.weather) + '</div>' +
+                  '<button data-hub-scene="' + esc(sc.id) + '" class="uvp-hub-btn ' + (on ? 'active' : '') + '" aria-pressed="' + on + '">' + (on ? '★ Marcada' : '☆ Marcar') + '</button>' +
+                '</div>' +
+                '<div class="text-xs font-bold text-slate-100">' + esc(sc.title) + '</div>' +
+                '<div class="text-[11px] text-slate-300">' + esc(sc.premise) + '</div>' +
+                '<div class="text-[11px] text-emerald-300"><strong>Escolha:</strong> ' + esc(sc.chosenOption) + '</div>' +
+                '<div class="text-[11px] text-amber-200"><strong>Desfecho:</strong> ' + esc(sc.outcome) + '</div>' +
+              '</div>';
+            }).join('') + '</div>' + (list.length > 60 ? '<p class="uvp-hub-meta mt-3">Mostrando as 60 mais recentes de ' + list.length + '. Use a busca para achar as outras.</p>' : '')
+          : '<div class="py-8 text-center text-xs text-slate-400">' + (ui.sceneQ || ui.sceneMarked ? 'Nenhuma cena com esse filtro.' : 'Nenhuma cena vivida ainda. Cada cena da aba Jogar fica guardada aqui.') + '</div>');
+    }
+
+    if (ui.cat === 'favorites') {
+      const all = exp ? exp.getAllEntities() : [];
+      const cards = window.UVP_CODEX.listFavorites()
+        .map(id => all.find(x => x.id === id) || (window.UVP_WORLD_CODEX ? window.UVP_WORLD_CODEX.getEntry(id) : null))
+        .filter(Boolean);
+      return cards.length
+        ? '<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5">' + cards.map(c =>
+            '<div class="uvp-hub-card space-y-1">' +
+              '<div class="uvp-hub-meta">★ ' + esc(c.id) + '</div>' +
+              '<div class="text-xs font-bold text-slate-100">' + esc(c.name || c.title || c.question || c.id) + '</div>' +
+              '<button data-hub-open="' + esc(c.id) + '" class="uvp-hub-btn mt-1">Abrir ficha</button>' +
+            '</div>').join('') + '</div>'
+        : '<div class="py-8 text-center text-xs text-slate-400">Nenhuma ficha favorita. Abra uma ficha do Códex e toque em Favoritar.</div>';
+    }
+
     if (ui.cat === 'moments') {
       const evts = db.events.filter(e => seaOk(e.sea));
       return '<div class="uvp-hub-meta mb-3">Os momentos acontecem naturalmente conforme o mundo avança (você também pode ativar ou pausar qualquer um).</div>' +
@@ -3758,7 +3805,7 @@
       '<div class="card p-4 border-slate-700 flex flex-wrap items-center justify-between gap-3">' +
         '<div>' +
           '<h2 class="font-display text-lg font-bold text-slate-100">Códex Unificado</h2>' +
-          '<p class="uvp-hub-meta">10 categorias organizadas · zero duplicatas · Era Única sem datas · anti-spoiler ativo</p>' +
+          '<p class="uvp-hub-meta">Tudo o que o bando sabe, por categoria · Era Única sem datas · anti-spoiler ativo</p>' +
         '</div>' +
         '<div class="flex flex-wrap gap-2 flex-1 max-w-xl justify-end">' +
           '<input id="hub-global-q" type="text" value="' + esc(ui.q) + '" placeholder="Buscar em todo o Códex (nome, ID ou tema)..." class="flex-1 min-w-[200px] px-3 py-1.5 rounded-md bg-slate-950 border border-slate-700 text-xs text-slate-100">' +
@@ -3810,6 +3857,15 @@
     if (gs) gs.addEventListener('change', () => { ui.sea = gs.value; ui.islandPage = 1; renderUnifiedCodex(el); });
     const gc = root.querySelector('#hub-global-clear');
     if (gc) gc.addEventListener('click', () => { ui.q = ''; renderUnifiedCodex(el); });
+
+    const sq = root.querySelector('#hub-scene-q');
+    if (sq) sq.addEventListener('change', () => { ui.sceneQ = sq.value; renderUnifiedCodex(el); });
+    const sm = root.querySelector('#hub-scene-marked');
+    if (sm) sm.addEventListener('click', () => { ui.sceneMarked = !ui.sceneMarked; renderUnifiedCodex(el); });
+    root.querySelectorAll('[data-hub-scene]').forEach(b => b.addEventListener('click', () => {
+      window.UVP_JOGAR.toggleSceneMark(b.getAttribute('data-hub-scene'));
+      renderUnifiedCodex(el);
+    }));
 
     const itier = root.querySelector('#hub-isl-tier');
     if (itier) itier.addEventListener('change', () => { ui.islandTier = itier.value; ui.islandPage = 1; renderUnifiedCodex(el); });

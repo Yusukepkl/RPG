@@ -7,7 +7,7 @@
 
     // 1. Unlock Web Audio on first user gesture (zero audio blocking)
     const unlockOnce = () => {
-      if (typeof unlockAudioContext === 'function') unlockAudioContext();
+      window.UVP_AUDIO.unlock();
     };
     ['pointerdown', 'keydown'].forEach(ev => {
       document.addEventListener(ev, unlockOnce, { once: true, passive: true });
@@ -93,16 +93,13 @@
     };
     
 
-    // 5. Atalhos globais de teclado (F = modo cinema, Esc = fechar modal)
+    // 5. Atalhos globais de teclado: ?, F e Alt+1 a 9 em pro50InitKeyboardNav (02); aqui, Esc fecha o modal
+    pro50InitKeyboardNav();
+    window.UVP_AUDIO.listen();
     document.addEventListener('keydown', (ev) => {
-      const tag = (ev.target && ev.target.tagName) ? ev.target.tagName.toLowerCase() : '';
       if (ev.key === 'Escape') {
         const mo = document.getElementById('modal-overlay');
         if (mo && !mo.classList.contains('hidden')) mo.classList.add('hidden');
-        return;
-      }
-      if ((ev.key === 'f' || ev.key === 'F') && tag !== 'input' && tag !== 'textarea' && tag !== 'select') {
-        if (typeof toggleCinematicReadingMode === 'function') toggleCinematicReadingMode();
       }
     });
   }
@@ -132,6 +129,7 @@
       if (window.UVP_TRANSACTION_ENGINE && typeof window.UVP_TRANSACTION_ENGINE.getStats === 'function') {
         window.UVP_TRANSACTION_ENGINE.getStats();
       }
+      window.UVP_STORE.applyPrefs();
       bindUiBootstrapEvents();
       if (typeof updateHeader === 'function') updateHeader();
       if (typeof renderAll === 'function') renderAll();
