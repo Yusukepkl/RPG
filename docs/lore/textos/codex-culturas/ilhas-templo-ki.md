@@ -1,0 +1,108 @@
+# Códex de Poder: Ilhas-Templo de Disciplina & Ki (Ki)
+
+## Resumo
+- Cultura de ilhas-templo de eremitas e torneios marciais que atraem marinheiros, caçadores e piratas (**East Blue**, **Grand Line**, **Ilhas do Céu** e **Novo Mundo**).
+- **Ki** é a energia interior presente em todo ser vivo, composta por três pilares: **Genki** (vigor), **Yūki** (coragem) e **Shōki** (mente serena).
+- Artistas marciais sentem o ki à distância, reforçam o corpo, voam, disparam rajadas e feixes carregados e erguem barreiras de aura.
+- Controlar o ki importa tanto quanto acumulá-lo: elevar demais sem equilíbrio gera desgaste rápido e denuncia a posição a quilômetros.
+- Técnicas de escola incluem o **feixe carregado** (*Kamehameha*), o **disco cortante**, a **imagem residual** e a **multiplicação do punho** (*Kaio-ken*).
+- A **esfera coletiva** (*Genki Dama*) reúne ki emprestado de seres e natureza ao redor, mas é lenta e pede coração limpo.
+- `[adaptação]` **Sem espaço sideral nem raças alienígenas:** saiyajins são uma linhagem rara de uma ilha extinta; namekuseijins são um povo verde de uma ilha isolada.
+- Natureza **Vital**: altíssima potência contra corpo e matéria; contra maldições, alcança apenas em parte.
+- Multiplicar o ki além do limite rasga músculos e cobra dias de recuperação; ferimentos sérios derrubam a reserva pela metade ou mais.
+- Vencer um torneio nas ilhas-templo traz fama imediata — e rivais querendo testar o campeão.
+
+## Visão geral — Ki, Pilares e Aura
+**Ki** (energia vital interior) existe em todo ser vivo, concentrado no centro do corpo. Pela Dragon Ball Wiki, reúne três elementos inseparáveis: **Genki** (vigor físico), **Yūki** (coragem) e **Shōki** (lucidez). Por isso, estado emocional e equilíbrio entre corpo e mente afetam diretamente quanto poder o lutador consegue projetar.
+
+Em repouso o ki é invisível, mas em alta concentração irradia como **aura** colorida que levanta poeira, desloca objetos e faz o chão tremer. Para absorver um golpe direto sem dano, o defensor precisa de grande superioridade de ki ou guarda ativa; ferimentos graves drenam boa parte da reserva de uma vez. Quem projeta intenção assassina libera *Sakki*, percebido de longe por lutadores treinados.
+
+**Na prosa:** ar quente vibrando acima dos ombros, pedrinhas soltando do convés e clarão branco ou dourado juntando nas palmas.
+
+## Visão geral — Escolas, Torneios e Povos do Mapa
+Nas ilhas-templo, a base do Ki é treino físico implacável — carregar peso, nadar contra a maré, meditar e encarar rivais mais fortes em torneios abertos. Sem treino, a reserva humana permanece mínima; com disciplina de anos, o corpo ultrapassa limites comuns.
+
+`[adaptação]` **Neste oceano não há viagem espacial nem transformações alienígenas:** o Ki é disciplina marcial dos povos do mar. Os **saiyajins** são descendentes raros de uma ilha extinta, de cabelo espetado, cauda e apetite incansável por duelo; os **namekuseijins** são um povo verde de uma ilha isolada (muitos vivendo nas Ilhas do Céu) capaz de regenerar membros ao custo de forte gasto de ki.
+
+## Técnicas — Fundamentos de Ki
+`[adaptação]` Ranks de **E a SSS** alinhados ao mapa; a Dragon Ball Wiki mede força por números de poder que não entram na narração.
+
+| Técnica | O que faz | Custo e limite | Rank `[adaptação]` |
+|---|---|---|---|
+| **Leitura de Ki (`Ki Sense`)** | Detecta presença, direção e força aproximada de seres vivos à distância. | Falha contra quem domina supressão ou contra máquinas sem vida. | E–A |
+| **Supressão de Ki** | Abaixa a aura até parecer um civil comum, evitando ser rastreado. | Reduz a guarda ativa; golpe surpresa enquanto suprimido fere fundo. | D–A |
+| **Rajada da Palma e Guarda** | Dispara esferas curtas de energia ou ergue aura defensiva contra impacto. | Drena fôlego em disparos seguidos; guarda cede ante poder muito maior. | E–S |
+| **Voo (`Bukūjutsu`)** | Sustenta e impulsiona o corpo no ar expelindo ki sob controle. | Gasta energia contínua em longas travessias sobre o mar. | D–S |
+| **Imagem Residual (`Zanzōken`)** | Arrancada curta que deixa uma miragem visual para enganar o golpe. | Dura instantes; adversários que leem ki notam o truque rápido. | C–S |
+
+## Técnicas — Feixes, Multiplicação e Esfera Coletiva
+`[adaptação]` Ranks alinhados ao teto das regiões do mapa; nomes de escola mantêm o risco físico da obra.
+
+| Técnica | O que faz | Custo e limite | Rank `[adaptação]` |
+|---|---|---|---|
+| **Feixe Carregado (`Kamehameha`)** | Concentra grande volume de ki nas mãos e dispara em linha reta. | Pede tempo de carga; seca boa parte da reserva de um golpe. | C–SSS |
+| **Disco Cortante (`Kienzan`)** | Achata o ki em lâmina circular afiada capaz de fatiar alvos mais resistentes. | Difícil de guiar em curva; erro de mira passa reto. | B–SS |
+| **Explosão de Aura** | Descarrega ki em todas as direções para repelir cercos e projéteis. | Altíssimo gasto imediato; deixa o lutador ofegante logo depois. | B–SS |
+| **Multiplicação do Punho (`Kaio-ken`)** | Multiplica força, velocidade e ki por segundos além do teto do corpo. | Rasga músculos e cobra **ferimento de vários dias** `[adaptação]`. | A–SSS |
+| **Esfera Coletiva (`Genki Dama`)** | Pede e reúne parcelas de ki de pessoas, mares e plantas numa esfera imensa. | Lentíssima para formar, deixa o usuário vulnerável e exige mente sem malícia. | S–SSS |
+
+## Evolução — Estágios, tempo e treino
+Segue os **5 estágios** do [guia das 12 culturas](../../doze-universos-e-tripulacao.md) `[adaptação]`:
+
+| Estágio | Nome `[adaptação]` | O que domina | Tempo e treino necessários |
+|---|---|---|---|
+| **1** | Desperto | Sentir ki próximo e disparar rajada curta da palma. | Meses de condicionamento duro e meditação em ilha-templo. |
+| **2** | Treinado | Voo curto, supressão básica e feixe carregado inicial. | Anos de treino com peso e sparring sob mestre eremita. |
+| **3** | Veterano | Disco cortante, explosão de aura e leitura fina em combate. | Anos de torneios e duelos reais na Grand Line. |
+| **4** | Mestre | **Multiplicação do punho**, imagem residual refinada e controle econômico. | Longos anos sob grandes mestres e provações no limite do corpo. |
+| **5** | Lendário *(topo)* | **Esfera coletiva**, feixes extremos e controle quase instantâneo de aura. | Vida inteira dedicada às artes marciais; reservado ao topo do Novo Mundo. |
+
+`[adaptação]` **Ritmo na narração:** sem salto de anos; multiplicar o ki cobra dias de recuperação em cena, sem atalho de transformação espacial.
+
+## Raridade real
+- **Ki acessível a todos:** todo ser vivo tem ki, mas poucos suportam a rotina física dos templos para tirar a energia do corpo.
+- **Campeão de torneio vs. mestre real:** a maioria dos lutadores famosos de porto (como Mr. Satan) brilha sem nunca dominar ki de verdade.
+- **Linhagens raras `[adaptação]`:** restam pouquíssimos descendentes dos **saiyajins** (ilha extinta) e dos **namekuseijins** (ilha isolada).
+- **Multiplicação e Esfera Coletiva:** técnicas de escolas reclusas; forçar o corpo sem base destrói tendões e vasos sanguíneos.
+- **Eremitas de topo:** mestres antigos (como Roshi) costumam viver aposentados e raramente entram em brigas comuns.
+
+## Quem afeta quem — Vital de Alta Potência
+Alinhado ao [guia das 12 culturas](../../doze-universos-e-tripulacao.md#3-quem-afeta-quem-naturezas-de-energia) `[adaptação]` e à Dragon Ball Wiki:
+
+- **Vital (`Ki`):** enorme poder destrutivo contra corpos físicos, navios e matéria. Contra **maldições e entidades amaldiçoadas**, alcança **apenas em parte** `[adaptação]` — feixes de topo empurram ou desgastam, mas não exorcizam com a facilidade de Haki ou Reiatsu.
+- **Contra Espírito (`Haki` / `Reiatsu`):** vontade superior pode impor pressão e tocar Logias melhor que ki comum; em força bruta de impacto, Ki de alto estágio rivaliza de frente.
+- **Contra Chakra, Mana e Nen:** disputam em potência e controle; ki aparente entrega a posição a qualquer leitor de energia.
+- **Contra Biológico (`Fator Mutante`) e Físico (`Ferro Negro`):** decide na força, velocidade e guarda de aura; disco cortante supera armaduras pesadas se acertar limpo.
+- **Anulações nomeadas `[adaptação]`:** **Kairouseki** e **Anti-Magia** não cortam Ki; **Selo Shinobi** só restringe se aplicado em contato direto.
+
+## Personagens — East Blue e Grand Line
+Alinhado a [`personagens-das-obras.md`](../../personagens-das-obras.md#28-dragon-ball-ilhas-templo-de-disciplina--ki) (fora da região-base, só por boato ou evento raro):
+
+| Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
+|---|---|---|---|---|---|
+| Mr. Satan | Civil (lutador de palco) | — | — | East Blue | Campeão de torneio famoso que nunca enfrentou ninguém forte. |
+| Bulma | Civil (Inventora) | — | — | East Blue | Gênia de engenhocas de uma família rica. |
+| Yamcha | Combatente/Lutador | Ki (est. 2) | C | East Blue | Ex-bandido do deserto; luta bem, perde na hora errada. |
+| Videl | Combatente/Lutador | Ki (est. 2) | C | East Blue | Filha do campeão; justiceira de cidade. |
+| Mestre Kame (Roshi) | Especialista/Mestre | Ki (est. 5) | S | East Blue (aposentado) | Eremita velho numa ilhota; só luta se o mundo pedir. |
+| Kuririn | Combatente/Lutador | Ki (est. 4) | A | Grand Line | Monge baixinho e leal, cheio de truques. |
+| Tenshinhan | Combatente/Lutador | Ki (est. 4) | A | Grand Line | Disciplina rígida e terceiro olho. |
+
+## Personagens — Ilhas do Céu e Novo Mundo
+Mestres de topo nas regiões mais altas do mapa:
+
+| Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
+|---|---|---|---|---|---|
+| Piccolo | Especialista/Mestre | Ki (est. 5) | SS | Ilhas do Céu | Do povo verde; regenera membros e treina guerreiros. |
+| Gohan | Combatente/Lutador | Ki (est. 5) | SS | Novo Mundo | Prefere estudar; poder enorme quando os seus correm perigo. |
+| Vegeta | Capitão/Lutador | Ki (est. 5) | SSS | Novo Mundo | Príncipe da linhagem extinta; orgulho maior que o mar. |
+| Goku | Combatente/Lutador | Ki (est. 5) | SSS | Novo Mundo | Lutador ingênuo que vive para achar alguém mais forte. |
+
+## Fontes
+Textos em paráfrase própria, baseados nas páginas oficiais da Dragon Ball Wiki:
+- Dragon Ball Wiki — [Ki](https://dragonball.fandom.com/wiki/Ki)
+- Dragon Ball Wiki — [Kamehameha](https://dragonball.fandom.com/wiki/Kamehameha)
+- Dragon Ball Wiki — [Flight](https://dragonball.fandom.com/wiki/Flight)
+- Dragon Ball Wiki — [Ki Sense](https://dragonball.fandom.com/wiki/Ki_Sense)
+- Dragon Ball Wiki — [Kaio-ken](https://dragonball.fandom.com/wiki/Kaio-ken)
+- Dragon Ball Wiki — [Spirit Bomb](https://dragonball.fandom.com/wiki/Spirit_Bomb)
