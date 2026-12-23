@@ -378,21 +378,23 @@ t('ARCS-14: bando de menos de três espera, chama gente e não trava nada', () =
   assert.ok(r.notes.some(n => /cabe gente no navio/.test(n)));
 });
 
-t('ARCS-15: sair antes da crise adia; o próximo porto que serve vira o palco', () => {
+t('ARCS-15: sair antes da crise não leva a tragédia junto; o cerco alcança o bando pelo jornal', () => {
   const r = run(bootArcs(), `(() => {
     H.start('t15'); H.go('GL-230'); H.scene(); H.go('GL-385'); H.scene(); const type = H.A().typeId; const p0 = H.A().phase;
-    const v = UVP_VOYAGE_ENGINE.startVoyage('GL-385', 'GL-390'); const mid = [H.A().phase, H.A().arcs.arc5.status]; H.days(1); const sea = H.A().phase;
-    H.go('GL-390'); H.scene();
-    return { p0, sail: v.ok, msg: v.msg, mid, sea, now: H.A().phase, st: H.A().stage.code, same: H.A().typeId === type, c1: H.A().milestones.C1 || null };
+    const v = UVP_VOYAGE_ENGINE.startVoyage('GL-385', 'GL-390'); const mid = [H.A().phase, H.A().arcs.arc5.status]; H.days(1); const sea = [H.A().phase, H.A().milestones.C1 || null];
+    H.go('GL-390'); H.days(ARC_TUNING.farDelayDays); const c1 = Boolean(H.A().milestones.C1); H.days(1);
+    return { p0, sail: v.ok, msg: v.msg, mid, sea, c1, now: H.A().phase, st: H.A().stage.code, siege: (H.A().siege || {}).code, same: H.A().typeId === type };
   })()`);
   assert.equal(r.sail, true, r.msg);
-  assert.deepEqual([r.p0, r.mid, r.sea, r.now, r.st, r.same, r.c1], ['chegada', [null, 'esperando'], null, 'chegada', 'GL-390', true, null]);
+  assert.deepEqual([r.p0, r.mid, r.sea, r.c1], ['chegada', ['longe', 'ativo'], ['longe', null], true]);
+  assert.deepEqual([r.now, r.st, r.siege, r.same], ['crise', 'GL-385', 'GL-390', true]);
 });
 
 t('ARCS-16: a catástrofe não cai na ilha do marco 15 naqueles dias', () => {
   const r = run(bootArcs(), `(() => {
     H.start('t16'); const m = strawHatSchedule(state.meta.campaignSeed).find(x => x.n === 15);
-    H.days(m.day - state.worldDay); H.go(m.code); H.scene(); H.scene(); const near = [state.worldDay === m.day, isPassageIsland(islandByRef(m.code)), H.A().phase];
+    // O arco 1 só termina no dia do marco: assim nenhum prazo de fora do caminho corre antes.
+    const a1 = state.enginesV6.arc1; a1.status = 'ativo'; H.days(m.day - state.worldDay); a1.status = 'concluido'; H.go(m.code); H.scene(); H.scene(); const near = [state.worldDay === m.day, isPassageIsland(islandByRef(m.code)), H.A().phase];
     H.days(ARC_TUNING.strawHatGuardDays); const edge = H.A().phase; H.days(1); return { near, edge, after: H.A().phase, region: m.region };
     function islandByRef(c) { return ALL_ISLANDS.find(i => i.code === c); }
   })()`);
@@ -641,7 +643,7 @@ const STORY = `['arc_climax', 'arc_third', 'arc_escape', 'arc_rescue', 'arc_cont
   assert.ok(heat.length >= 2);
   heat.forEach(l => {
     assert.equal(l.arcs.length, l.total, l.n + ': opção de fora da crise');
-    assert.ok(l.total >= 2 && l.total <= 6);
+    assert.ok(l.total >= 2 && l.total <= 7);
     assert.doesNotMatch(l.paragraphs.join(' '), /gazeta|feira|Os velhos de|rua do mercado/);
   });
   // Texto das escolhas dos arcos sem número nem código (o valor do serviço fica só na prioridade).
@@ -665,7 +667,7 @@ t('ARCS-32: convites são opcionais: ignorar, recusar e escrever ação livre nu
   })()`);
   assert.equal(free.ok, true);
   assert.deepEqual([free.phase, free.act], ['crise', null]);
-  assert.ok(free.acts.length >= 4 && free.acts.every(x => x === 'arc_climax'));
+  assert.ok(free.acts.filter(x => x === 'arc_climax').length >= 4 && free.acts.filter(x => x === 'arc_hold').length === 1 && free.acts.every(x => x === 'arc_climax' || x === 'arc_hold'));
 });
 
 t('ARCS-33: o narrador recebe o arco em uma linha curta, sem número e sem a verdade', () => {

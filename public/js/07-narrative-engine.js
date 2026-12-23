@@ -679,7 +679,44 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
         engineAction: { type: 'combat', defenderId: beats.confront.npcId, defenderName: beats.confront.name, techniqueId: 'TEC-001' }
       });
     }
-    if (beats.treasure) {
+    if (beats.rally) {
+      const last = beats.rally.step + 1 >= beats.rally.steps;
+      out.push({
+        id: `opt-${sceneNumber}-arc-porto`,
+        label: last ? `Levar o porto inteiro ao cais e mandar ${beats.rally.name} embora` : beats.rally.step ? `Continuar juntando gente contra ${beats.rally.name}` : `Procurar quem está cansado de ${beats.rally.name} e juntar o porto`,
+        rumo: 'O porto contra ele',
+        prioridade: 'Que a ilha se livre dele com as próprias mãos',
+        risco: 'Alguém pode contar antes da hora',
+        preco: 'Horas de conversa e portas fechadas na cara',
+        outcome: `${cap} deixa a arma no navio e vai conversar.`,
+        engineAction: { type: 'arc_antagonist', way: 'povo' }
+      });
+    }
+    if (beats.bribe) {
+      out.push({
+        id: `opt-${sceneNumber}-arc-acordo`,
+        label: `Pagar para ${beats.bribe.name} ir embora`,
+        rumo: 'Acordo',
+        prioridade: 'Acabar com isso hoje, sem sangue',
+        risco: 'Quem paga uma vez fica conhecido por pagar',
+        preco: `${Number(beats.bribe.price).toLocaleString('pt-BR')} B$`,
+        outcome: `${cap} põe um saco de moedas na mesa e não senta.`,
+        engineAction: { type: 'arc_antagonist', way: 'acordo' }
+      });
+    }
+    if (beats.treasure && beats.treasure.holder) {
+      const enemy = beats.treasure.estado === 'inimiga';
+      out.push({
+        id: `opt-${sceneNumber}-arc-tesouro`,
+        label: enemy ? `Tomar de ${beats.treasure.holder} o cofre que era de ${beats.treasure.owner}` : `Pedir a ${beats.treasure.holder} o que havia no cofre de ${beats.treasure.owner}`,
+        rumo: 'Tesouro',
+        prioridade: 'O que ele escondia do porto',
+        risco: enemy ? 'Ele vai querer de volta' : 'Ficar devendo a um rival',
+        preco: enemy ? 'Uma noite sem dormir' : 'Ouvir a história inteira, contada por ele',
+        outcome: enemy ? `${cap} entra no navio de ${beats.treasure.holder} de madrugada e sai com o cofre debaixo do braço.` : `${beats.treasure.holder} empurra o cofre com o pé. "Não serve em ninguém daqui. E você demorou."`,
+        engineAction: { type: 'arc_treasure' }
+      });
+    } else if (beats.treasure) {
       out.push({
         id: `opt-${sceneNumber}-arc-tesouro`,
         label: `Abrir o cofre que ${beats.treasure.owner} guardava`,
@@ -726,6 +763,14 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       crew: 'Conta quem falta e grita os nomes no meio da fumaça.',
       place: 'Soldados fecham as ruas que dão no cais, uma por uma.'
     },
+    // A mesma crise quando a tragédia foi longe e o jornal alcançou o bando neste porto.
+    cerco: {
+      emotion: 'A notícia',
+      images: ['O jornal passa de mão em mão, e cada mão que solta o papel aponta para o navio.', 'Uma mãe puxa o filho para dentro sem tirar o olho do bando.', 'A venda da esquina fecha no meio do dia. Depois a outra.'],
+      captain: ['Nenhum de nós estava lá. Vamos ver a quem isso importa.', 'Deixa eles lerem até o fim. Depois a gente fala.', 'Todo mundo junto. Ninguém anda só neste porto hoje.'],
+      crew: 'Lê a notícia duas vezes e dobra o papel bem pequeno.',
+      place: 'Soldados descem do navio branco e ficam entre o bando e o mar.'
+    },
     fuga: {
       emotion: 'A caçada',
       images: ['Os cartazes ainda estão molhados de cola, e o rosto no papel é conhecido.', 'Lanternas descem o morro em fila, sem pressa de quem já fechou a saída.', 'Do mar vem o som de corrente correndo: estão fechando a barra.'],
@@ -742,6 +787,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     'destruir-prova': ['Fogo não escolhe papel, e o prédio está cercado', 'Parecer culpado para sempre', 'Que ninguém mais seja preso com papel falso'],
     'gritar-verdade': ['Quem escuta pode não acreditar', 'O capitão vira alvo no ponto mais alto da ilha', 'Que alguém saiba o que aconteceu de verdade'],
     'furar-cerco': ['A corrente do bloqueio já partiu navios maiores', 'O casco', 'Abrir caminho para todo barco que quiser sair'],
+    'silencio': ['Quem cala também é procurado', 'O nome do bando', 'Os seus, antes do resto'],
     'fuga-custodia': ['A palavra do Governo pode não valer nada', 'As mãos do capitão nas algemas', 'O bando inteiro fora do porto']
   };
 
@@ -757,8 +803,13 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       const st = ARC_ACT_STAKES[x.id];
       add('ato-' + x.id, x.label, 'O ato do capitão', st[2], st[0], st[1], `${cap} olha a ilha uma vez só e escolhe.`, { type: 'arc_climax', actId: x.id });
     });
+    if (beats.hold) {
+      const st = ARC_ACT_STAKES.silencio;
+      add('calar', beats.hold.standing ? 'Continuar calado, de pé, diante da ordem de rendição' : 'Não responder a ninguém e cuidar do próprio bando', beats.hold.standing ? 'O ato do capitão' : 'Silêncio', st[2], beats.hold.standing ? st[0] : 'A ordem de rendição ainda vem', st[1], beats.hold.standing ? `${cap} não abaixa os olhos.` : `${cap} ouve a acusação até o fim.`, { type: 'arc_hold' });
+    }
     (beats.third || []).forEach(m => add('terceiro-' + m.id, `Pôr ${m.name} ao lado do capitão na foto do cartaz`, 'O terceiro nome', 'Quem o mundo vai caçar junto', 'Cartaz não se devolve', `O sossego de ${m.name}`, 'O fotógrafo do Governo levanta a câmera no meio da confusão.', { type: 'arc_third', memberId: m.id }));
     (beats.escape || []).forEach(d => add('fuga-' + d.code, `Fugir pelo mar até ${d.name}`, 'Fuga', 'Tirar o bando vivo daqui', 'O bloqueio atira antes de perguntar', 'O casco, e talvez alguém', `${cap} aponta a proa e não espera a maré.`, { type: 'arc_escape', toCode: d.code }));
+    if (beats.hide) add('esconder', 'Esconder o bando na ilha e esperar o cerco afrouxar', 'Esconderijo', 'Sair com o navio inteiro', 'Cada dia aqui é mais gente que viu', 'Fome, e a confiança em quem abriu a porta', `${cap} manda apagar as lanternas e largar o cais em silêncio.`, { type: 'arc_hide' });
     if (beats.contractOffer) {
       const c = beats.contractOffer;
       add('contrato-sim', `Aceitar o serviço: ${c.title.toLowerCase()} até ${c.toName}`, 'Serviço', `${Number(c.payout).toLocaleString('pt-BR')} B$ na entrega`, 'Quem paga bem demais costuma esconder alguma coisa', 'A palavra do capitão', `${cap} escuta a proposta até o fim e estende a mão.`, { type: 'arc_contract', choice: 'aceitar' });
@@ -854,7 +905,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     // Arcos 2 a 5: na crise e na fuga a cena inteira é aquilo; fora delas, o diretor só acrescenta convites.
     const arcsBeats = (typeof window !== 'undefined' && window.UVP_ARCS && !voyageActive) ? window.UVP_ARCS.beats(sceneNumber) : null;
     const arcMoment = arcsBeats && arcsBeats.replace ? arcsBeats.phase : null;
-    const moment = arcMoment ? ARC_MOMENTS[arcMoment] : null;
+    const moment = arcMoment ? ARC_MOMENTS[arcMoment === 'crise' && arcsBeats.far ? 'cerco' : arcMoment] : null;
 
     const lbl = (label || '').toLowerCase();
     let tone = 'bold';
@@ -1128,7 +1179,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       });
     }
 
-    // Arco 1 (resultado fixo): o diretor diz o que a cena precisa oferecer agora.
+    // Arco 1: o diretor diz o que está ao alcance do capitão agora.
     const arcBeats = (typeof window !== 'undefined' && window.UVP_ARC1) ? window.UVP_ARC1.beats(sceneNumber) : null;
     const arcOptions = arcBeats && !voyageActive ? buildArc1Options(arcBeats, { cap, loc, sceneNumber }) : [];
 
@@ -1192,7 +1243,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     if (people) options.push(...buildCraftOptions({ needsRespiro }, { cap, loc, sceneNumber }));
     if (people) options.push(...buildPeopleOptions({ rare, hatHere, hatAhead, friend: people.mentorCandidateHere(), word: people.wordHere() }, { cap, loc, sceneNumber }));
 
-    // As escolhas do arco vêm na frente: são os marcos que a história ainda deve.
+    // As escolhas do arco vêm na frente porque são as que somem se o capitão deixar para lá; nenhuma é obrigatória.
     if (arcOptions.length) options.unshift(...arcOptions);
 
     // Arcos 2 a 5: convites no fim da lista; na crise e na fuga, só o que a hora permite.
@@ -1224,7 +1275,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
 
     const titlePrefixes = ['O Confronto em', 'Os Segredos de', 'A Névoa Sobre', 'Maré Agitada em', 'Passos Firmes em', 'Entre o Aço e a Salmoura em'];
     const pfx = titlePrefixes[sceneNumber % titlePrefixes.length];
-    const derivedTitle = arcMoment === 'crise' ? `A queda de ${loc}` : arcMoment === 'fuga' ? `Fora de ${loc}` : `${pfx} ${loc.split(' ')[0] || 'Docas'}`;
+    const derivedTitle = arcMoment === 'crise' ? (arcsBeats.far ? `O jornal chega a ${loc}` : `A queda de ${loc}`) : arcMoment === 'fuga' ? `Fora de ${loc}` : `${pfx} ${loc.split(' ')[0] || 'Docas'}`;
 
     return {
       id: sceneNumber,
@@ -1384,6 +1435,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
 
 /** Ações de cena com gente do mundo (UVP_NPC_ENGINE). Todas devolvem {ok, prose, note, msg}. */
 const WORLD_SCENE_ACTIONS = {
+  arc_antagonist: (ea) => window.UVP_ARC1.dealWithAntagonist(ea.way),
   rare_meet: () => window.UVP_NPC_ENGINE.actOnRare(),
   straw_hat: (ea) => window.UVP_NPC_ENGINE.actWithStrawHat(ea.choice),
   mentor_civil: (ea) => window.UVP_NPC_ENGINE.mentorCivil(ea.npcId),
@@ -1417,6 +1469,8 @@ const ARCS_SCENE_ACTIONS = {
   arc_member_deed: (A, ea) => A.memberDeed(ea.memberId),
   arc_prep: (A, ea) => A.prepare(ea.prepId),
   arc_climax: (A, ea) => A.climax(ea.actId),
+  arc_hold: (A) => A.holdStill(),
+  arc_hide: (A) => A.hide(),
   arc_third: (A, ea) => A.chooseThird(ea.memberId),
   arc_escape: (A, ea) => A.escape(ea.toCode),
   arc_rescue: (A) => A.rescue(),

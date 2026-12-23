@@ -620,6 +620,7 @@ const ACTION_RULES = Object.freeze(Object.fromEntries(Object.entries({
   claim_treasure: { label: 'Tomar o tesouro' },
   wait_tide: { label: 'Esperar a maré' },
   arc_depart: { label: 'Zarpar do mar inicial' },
+  antagonist_deal: { label: 'Lidar com quem manda no cais', port: true },
   arc_act: { label: 'Agir no arco' },
   // Procedural
   procedural_place: { label: 'Procurar gente e serviço na ilha', island: true },
@@ -634,6 +635,7 @@ const SCENE_ACTION_RULES = Object.freeze({
   arc_voyage: 'arc_act', arc_contract: 'arc_act', arc_member_deed: 'arc_act', arc_prep: 'arc_act', arc_climax: 'arc_act',
   train_power: 'train_power', collect_material: 'collect_material', scout_place: 'procedural_place',
   give_word: 'give_word', mentor_civil: 'mentor_civil', rare_meet: 'rare_meet', straw_hat: 'straw_hat', warlord_pact: 'warlord_pact',
+  arc_antagonist: 'antagonist_deal', arc_hold: 'arc_act', arc_hide: 'arc_act',
   arc_third: 'arc_act', arc_escape: 'arc_act', arc_rescue: 'arc_act', arc_truth: 'arc_act'
 });
 
@@ -4874,21 +4876,18 @@ const ARC1_RULES = Object.freeze({
     Object.freeze({ id: 'rival', label: 'Cruzar com a tripulação rival' }),
     Object.freeze({ id: 'bracoDireito', label: 'Primeiro companheiro: um Combatente, o braço direito' }),
     Object.freeze({ id: 'navegador', label: 'Um(a) Navegador(a) a bordo' }),
-    Object.freeze({ id: 'antagonista', label: 'Vencer o antagonista local' }),
-    Object.freeze({ id: 'tesouro', label: 'O tesouro guardado pelo antagonista' }),
-    Object.freeze({ id: 'gancho', label: 'Zarpar na maré cheia, para fora do mar inicial' })
+    Object.freeze({ id: 'antagonista', label: 'O fim de quem mandava no cais' }),
+    Object.freeze({ id: 'tesouro', label: 'O tesouro que ele guardava' }),
+    Object.freeze({ id: 'gancho', label: 'Deixar o mar inicial' })
   ]),
-  /**
-   * Com o arco 1 ativo, a viagem fica no mar inicial: sair dele é o marco 'gancho' (zarpar na maré
-   * cheia, UVP_ARC1.depart). Navegar entre ilhas do mesmo mar continua livre.
-   */
-  voyageLockedToStartSea: true,
   /** Ritmo em número de cenas: quando o diretor garante que a oportunidade aparece. */
   pacing: Object.freeze({
     rivalLatestScene: 3,        // a rival aparece no máximo na 3ª cena
     antagonistFromScene: 2,     // o antagonista é apresentado a partir da 2ª cena
     companionEveryScenes: 2,    // sem o companheiro do marco, alguém da classe aparece a cada 2 cenas
-    confrontMinScene: 4         // o confronto final é oferecido a partir da 4ª cena
+    confrontMinScene: 4,        // o confronto final é oferecido a partir da 4ª cena
+    ignoreScenes: 12,           // o capitão deixou para lá: a rival resolve e fica com o cofre
+    pursueScenes: 3             // o bando mudou de ilha: o antagonista chega atrás
   }),
   antagonist: Object.freeze({
     // Abaixo dos capitães de bando jovem (rank C): o East Blue é calmo e o primeiro chefe
@@ -4897,6 +4896,17 @@ const ARC1_RULES = Object.freeze({
     rankMax: 'D',
     relationScore: -4,
     role: 'Antagonista local',
+    /** Jeitos de tirá-lo do cais além da luta: unir o porto em passos ou pagar para ele ir embora. */
+    ways: Object.freeze({
+      povo: Object.freeze({ steps: 3, prose: Object.freeze([
+        'Dois pescadores escutam até o fim. Um deles diz que conhece mais quem está cansado.',
+        'À noite, a oficina das redes enche de gente que finge estar consertando rede.',
+        'De manhã o cais inteiro está de pé, calado, com remo na mão. Ele olha para um lado, olha para o outro e desce para o bote.'
+      ]) }),
+      acordo: Object.freeze({ price: 6000, prose: 'Ele conta o dinheiro duas vezes, joga a chave do cofre na mesa e vai embora assobiando. O porto viu quem pagou.' })
+    }),
+    /** Como o fim dele aparece no cartão do arco. */
+    howLabels: Object.freeze({ abatido: 'morto em combate', derrotado: 'vencido em combate', povo: 'expulso pelo porto', acordo: 'pago para ir embora', rival: 'posto para correr pela rival', outro: 'morto por outra mão' }),
     villainies: Object.freeze([
       Object.freeze({ id: 'pedagio', text: 'cobra pedágio dos pescadores no cais e afunda o bote de quem não paga' }),
       Object.freeze({ id: 'armazem', text: 'tomou o armazém do porto e decide quem come quando o peixe some' }),
@@ -4935,8 +4945,8 @@ const ARC1_RULES = Object.freeze({
   /** Horas que cada tipo de ação gasta no relógio (o dia vira à meia-noite pelo relógio único). */
   hoursByAction: Object.freeze({
     default: 3, combat: 1, recruit: 1, social: 2, clue: 3, seek_companion: 3,
-    rest_respiro: 8, voyage_day: 24, arc_rival: 2, arc_treasure: 2, arc_depart: 1, faction_step: 2,
-    arc_voyage: 1, arc_contract: 2, arc_member_deed: 4, arc_prep: 3, arc_climax: 2, arc_escape: 1, arc_rescue: 4, arc_truth: 3,
+    rest_respiro: 8, voyage_day: 24, arc_rival: 2, arc_antagonist: 4, arc_treasure: 2, arc_depart: 1, faction_step: 2,
+    arc_voyage: 1, arc_contract: 2, arc_member_deed: 4, arc_prep: 3, arc_climax: 2, arc_hold: 1, arc_hide: 24, arc_escape: 1, arc_rescue: 4, arc_truth: 3,
     train_power: 4, collect_material: 3, scout_place: 4,
     mentor_civil: 4, rare_meet: 1, straw_hat: 4, warlord_pact: 3, give_word: 1
   }),
@@ -7352,8 +7362,72 @@ const ARC_TUNING = freezeDeep({
   memberDeedPct: { base: 75, perRank: 15, min: 35, max: 95 },
   rescuePct: { base: 60, perMember: 5, min: 60, max: 90 },
   truthCluesNeeded: 4,
-  witnessClueWeight: 2
+  witnessClueWeight: 2,
+  /** Peso mínimo dos atos para o bando ter fama; abaixo disso ele é discreto. */
+  pathMinScore: 2,
+  /** Quem foi embora: dias até a tragédia acontecer sem o bando. */
+  farDelayDays: 3,
+  /** Fora do caminho (dias): só nos Blues, de volta neles depois do arco 2, longe de qualquer palco no arco 5. */
+  offPathDays: { arc2: 120, back: 45, waiting: 45 },
+  /** Bando com menos de três: dias até a história seguir com quem houver, e teto de convites. */
+  shortCrewDays: 30,
+  recruitInvites: 3,
+  /** Crise: na segunda vez sem responder, ficar de pé já é o ato. */
+  holdsToAct: 2,
+  /** Esconder-se antes da fuga: cada dia poupa casco e sobe o risco de captura. */
+  hide: { max: 3, hullSaved: 4, capturePct: 15 },
+  /** Muitas cenas na mesma ilha: o convite de viagem fica raro. */
+  voyageHintPatience: 6,
+  voyageHintRareEvery: 6
 });
+
+/**
+ * Fama do bando: o que ele fez até aqui, visto de fora. Não é escolha de menu nem alinhamento; sai dos
+ * atos (ARC_PATH_WEIGHTS) e dá a forma das sementes e dos marcos.
+ * approach: como o conspirador aparece; promote: por que ele sobe de posto; contracts: serviços que
+ * chegam a este bando; greet: o encontro no palco; reaction e rep: como o mundo responde aos cartazes.
+ */
+const ARC_PATHS = freezeDeep([
+  { id: 'defensor', label: 'Gente que defende o porto dos outros', side: 'governo', contracts: ['remedio', 'pessoa'], motto: 'O povo abre a porta; o Governo tranca o porto.',
+    approach: 'Quer saber por que a ilha agradece a um pirata e não à farda.', promote: 'O aviso fala em devolver ao povo a confiança na farda.',
+    greet: 'agradece ao capitão, alto demais, por tudo o que o bando fez pelos portos', reaction: 'A Marinha fecha o mar, e em alguns portos alguém arranca o cartaz antes de a cola secar.', rep: { 'fac-rev': 8 } },
+  { id: 'temido', label: 'Gente que ninguém quer no mesmo cais', side: 'marinha', contracts: ['cobranca', 'carga'], motto: 'Quem bateu primeiro foi a farda.',
+    approach: 'Conta as marcas de briga no casco e pergunta por cada uma.', promote: 'O aviso promete mão pesada contra quem levanta a mão para a Marinha.',
+    greet: 'deixa a escolta toda à vista e cumprimenta o capitão pelo nome', reaction: 'A Marinha fecha o mar, e os caçadores já discutem quem fica com a cabeça de quem.', rep: { 'fac-hun': -8 } },
+  { id: 'negociante', label: 'Gente que sempre tem um preço', side: 'governo', contracts: ['carga', 'mapa'], motto: 'Pagaram o serviço e cobraram a culpa.',
+    approach: 'Folheia recibos e pergunta de onde vem o dinheiro do bando.', promote: 'O aviso promete contas limpas em todo porto do Paraíso.',
+    greet: 'pergunta ao capitão, sorrindo, como andam os negócios', reaction: 'A Marinha fecha o mar, e quem devia ao bando esquece o nome dele de um dia para o outro.', rep: { 'fac-mn': 8 } },
+  { id: 'colaborador', label: 'Gente que ajuda a farda', side: 'marinha', contracts: ['oficio', 'pessoa'], motto: 'Serviram a farda até ela precisar de um culpado.',
+    approach: 'Aperta a mão do capitão, agradece a ajuda e anota o rumo do navio.', promote: 'O aviso agradece a ajuda de cidadãos do mar, sem dizer o nome de nenhum.',
+    greet: 'abraça o capitão como quem abraça um velho amigo, bem na frente do fotógrafo', reaction: 'A Marinha fecha o mar com mais raiva: para ela, isso foi traição.', rep: { 'fac-mar': -10, 'fac-rev': 5 } },
+  { id: 'discreto', label: 'Gente de quem pouco se sabe', side: null, contracts: ['mapa', 'pessoa'], motto: 'Ninguém conhecia o bando até precisar de um culpado.',
+    approach: null, promote: 'O aviso promete ordem nas rotas.',
+    greet: 'passa com escolta e cumprimenta o capitão pelo nome', reaction: 'A Marinha fecha o mar e os caçadores põem preço na rota.', rep: {} }
+]);
+
+/** Quanto cada ato pesa na fama. Atos de DEED_TYPES, o fim do arco 1 (arc1:*) e o serviço oferecido. */
+const ARC_PATH_WEIGHTS = freezeDeep({
+  'salvamento': { defensor: 3 }, 'libertar-ilha': { defensor: 3 }, 'feito-tripulante': { defensor: 1 }, 'avisar-procurado': { defensor: 2 }, 'arc1:povo': { defensor: 2 },
+  'vitoria-marinha': { temido: 2 }, 'afundar-navio-marinha': { temido: 3 }, 'base-atacada': { temido: 3 }, 'fuga-prisao': { temido: 2 }, 'ataque-civis': { temido: 3 }, 'briga': { temido: 1 }, 'arc1:abatido': { temido: 2 },
+  'mercado-negro': { negociante: 2 }, 'contrato-cacador': { negociante: 1, colaborador: 1 }, 'arc1:acordo': { negociante: 2 }, 'servico-aceito': { negociante: 1 }, 'servico-entregue': { negociante: 1 },
+  'entregar-procurado': { colaborador: 3 }, 'delatar-lacre': { colaborador: 3 }
+});
+
+/**
+ * Fama do bando a partir da contagem de atos (função pura). Empate: a ordem de ARC_PATHS.
+ * @param {Object<string, number>} tally quantas vezes cada chave de ARC_PATH_WEIGHTS aconteceu
+ * @returns {string} id de ARC_PATHS
+ */
+function arcPathOf(tally) {
+  const score = {};
+  Object.keys(tally || {}).forEach(k => {
+    const w = ARC_PATH_WEIGHTS[k];
+    const n = Math.max(0, Number(tally[k]) || 0);
+    if (w) Object.keys(w).forEach(p => { score[p] = (score[p] || 0) + w[p] * n; });
+  });
+  const best = ARC_PATHS.reduce((b, p) => ((score[p.id] || 0) > (b ? score[b.id] : 0) ? p : b), null);
+  return best && score[best.id] >= ARC_TUNING.pathMinScore ? best.id : 'discreto';
+}
 
 /** Os arcos do diretor (seção 8.2). `fixed` só no arco 5: os outros nunca travam nem forçam. */
 const ARC_DEFS = freezeDeep([
@@ -7374,7 +7448,7 @@ const ARC_DEFS = freezeDeep([
 /** Marcos do arco 5 (seção 5.1). */
 const ARC5_MILESTONES = freezeDeep([
   { id: 'C1', label: 'A catástrofe' }, { id: 'C2', label: 'O jornal culpa o bando' }, { id: 'C3', label: 'O ato do capitão contra o Governo' },
-  { id: 'C4', label: 'Três cartazes novos' }, { id: 'C5', label: 'O bando na Pior Geração' }, { id: 'C6', label: 'O mundo reage' },
+  { id: 'C4', label: 'Cartazes novos' }, { id: 'C5', label: 'O bando na Pior Geração' }, { id: 'C6', label: 'O mundo reage' },
   { id: 'C7', label: 'A fuga' }, { id: 'C8', label: 'A verdade escondida' }
 ]);
 
@@ -7385,28 +7459,28 @@ const ARC5_MILESTONES = freezeDeep([
  */
 const CATASTROPHE_TYPES = freezeDeep([
   { id: 'navio-arsenal', label: 'Navio-arsenal', structure: 'um navio-arsenal do Governo ancorado no porto', links: ['MYS-005'],
-    weights: { contrato: 3, artilheiro: 2, inventor: 2 },
+    weights: { contrato: 3, artilheiro: 2, inventor: 2, negociante: 2 },
     peace: 'Um navio-arsenal do Governo recebe visitas no porto de {ilha}, com bandeirinhas nos canhões e fila de criança.',
     signs: ['À noite, barris descem do navio-arsenal sem lanterna e sem registro.', 'A guarda do navio-arsenal muda antes da hora, e os novos não conhecem o porto.', 'Alguém pintou de novo o lacre dos paióis. A tinta ainda está fresca.'],
     event: 'O navio-arsenal explode no porto. O clarão chega antes do som, e o som leva os telhados da orla.',
     official: 'TRAGÉDIA EM {ilha}: navio-arsenal explode, e {bando} é apontado como culpado', crime: 'Explodiu o navio-arsenal de {ilha}.',
     mystery: 'Quem explodiu o navio-arsenal de {ilha}?', truth: 'mandou esvaziar os paióis à noite e acendeu o resto', debris: 'a orla em chamas' },
   { id: 'selo-rompido', label: 'Selo rompido', structure: 'um selo antigo sob a praça', links: ['MYS-001'],
-    weights: { energia_amaldicoada: 3, seladorOuExorcista: 3 },
+    weights: { energia_amaldicoada: 3, seladorOuExorcista: 3, discreto: 1 },
     peace: 'Em {ilha}, a festa do selo enche a praça: todo ano o povo põe flores na pedra antiga que ninguém pode mover.',
     signs: ['As flores em volta da pedra antiga secam numa noite só.', 'Homens de luva branca medem a pedra da praça de madrugada.', 'Uma rachadura nova corta a pedra, e o gado da ilha não dorme mais.'],
     event: 'A pedra da praça se parte ao meio. O que estava embaixo sobe em silêncio e toma a rua inteira.',
     official: 'HORROR EM {ilha}: selo antigo é rompido, e {bando} é apontado como culpado', crime: 'Rompeu o selo antigo de {ilha}.',
     mystery: 'Quem rompeu o selo de {ilha}?', truth: 'mandou quebrar a pedra por baixo, pelo túnel velho', debris: 'a praça tomada por sombras' },
   { id: 'emissario-morto', label: 'Emissário morto', structure: 'um palanque montado para um emissário do Conselho Mundial', links: ['NPC-004'],
-    weights: { choque: 3, atirador: 3 },
+    weights: { choque: 3, atirador: 3, temido: 2 },
     peace: '{ilha} pinta as fachadas: um emissário do Conselho Mundial vem assinar uma trégua no palanque da praça.',
     signs: ['Um telhado com vista para o palanque foi alugado por alguém sem nome.', 'A escolta do emissário recebe ordem de olhar para o lado errado.', 'O palanque foi virado de noite, de frente para as janelas altas.'],
     event: 'No meio do discurso, o emissário cai do palanque. A praça corre, os portões fecham, e as ruas esmagam quem não achou saída.',
     official: 'LUTO EM {ilha}: emissário do Conselho é morto, e {bando} é apontado como culpado', crime: 'Matou o emissário do Conselho Mundial em {ilha}.',
     mystery: 'Quem matou o emissário em {ilha}?', truth: 'alugou o telhado e pagou o atirador', debris: 'a praça pisoteada' },
   { id: 'ilha-que-cai', label: 'Ilha que cai', destroysIsland: true, structure: 'os pilares velhos que seguram metade da ilha', links: ['EVT-008', 'MYS-002'],
-    weights: { carpinteiro: 3, inventor: 2, ruina: 2 },
+    weights: { carpinteiro: 3, inventor: 2, ruina: 2, defensor: 2 },
     peace: 'Metade de {ilha} fica de pé sobre pilares velhos, e o povo se orgulha disso: tem mercado, escola e varal lá em cima.',
     signs: ['Pó de pedra cai dos pilares nas horas em que ninguém deveria estar lá.', 'Os homens da manutenção foram dispensados, com pagamento adiantado.', 'Um dos pilares tem marca nova de broca, coberta com cal.'],
     event: 'Um pilar cede, depois outro. A parte alta da cidade inclina devagar e escorrega para o mar.',
@@ -7420,7 +7494,7 @@ const CATASTROPHE_TYPES = freezeDeep([
     official: 'TERROR EM {ilha}: prisão é arrombada, e {bando} é apontado como culpado', crime: 'Abriu a prisão de {ilha} e soltou os presos sobre a cidade.',
     mystery: 'Quem abriu a prisão de {ilha}?', truth: 'recolheu as chaves e deu folga aos guardas', debris: 'as ruas saqueadas' },
   { id: 'arma-de-teste', label: 'Arma de teste', structure: 'um laboratório do Governo no morro', links: ['MYS-008'],
-    weights: { alquimia: 3, inventor: 3 },
+    weights: { alquimia: 3, inventor: 3, colaborador: 2 },
     peace: 'Em {ilha}, o laboratório do Governo no morro dá emprego para metade da vila. Ninguém pergunta o que ele faz.',
     signs: ['O laboratório manda embora os ajudantes e fica com as luzes acesas.', 'Os bichos do morro descem para a praia, todos no mesmo dia.', 'Um zumbido baixo sai do morro e faz tremer a água dos copos.'],
     event: 'Uma linha de luz sai do morro e passa pela vila. Onde ela passou não há mais vila.',
@@ -7431,6 +7505,10 @@ const CATASTROPHE_TYPES = freezeDeep([
 /** O que o conspirador faz com cada fato real do bando (seção 6.6). {fato} é a verdade. */
 const EVIDENCE_TWISTS = freezeDeep({
   contrato: 'O serviço que o bando aceitou para {lugar} aparece no inquérito como parte do crime.',
+  sumico: 'A carga que o bando levava para {lugar} e nunca entregou aparece na lista do que sumiu antes do crime.',
+  recusa: 'O bando recusou um serviço em {lugar}, e o inquérito pergunta como ele sabia que era perigoso.',
+  acordo: 'O dinheiro que o bando deu a um bandido em {lugar} vira "pagamento a cúmplice".',
+  omissao: 'O bando viu {lugar} apanhar e não se mexeu. No inquérito, isso vira "vigia do crime".',
   choque: 'O choque com a Marinha em {lugar} vira "ensaio" do ataque.',
   morte: 'A morte de quem investigava o bando em {lugar} vira "queima de arquivo".',
   feito: 'O que o bando fez em {lugar} vira prova de que "essa gente resolve tudo na força".',
@@ -7441,8 +7519,19 @@ const EVIDENCE_TWISTS = freezeDeep({
 const ARC_CONTRACTS = freezeDeep([
   { id: 'carga', title: 'Escolta de carga selada', offer: 'Um despachante de fala mansa oferece um serviço: levar caixotes lacrados até {destino}. Ele paga bem e não gosta de pergunta.', done: 'Em {destino}, os caixotes descem calados. Quem recebe confere o lacre, não o conteúdo.' },
   { id: 'mapa', title: 'Entrega de plantas antigas', offer: 'Uma escrivã sem crachá pede que um tubo de plantas chegue a {destino}. Diz que é papel velho, e segura o tubo com as duas mãos.', done: 'Em {destino}, o tubo troca de mão dentro de uma capela vazia. Ninguém pede recibo.' },
-  { id: 'pessoa', title: 'Passagem para um engenheiro', offer: 'Um homem de mala pesada quer passagem até {destino}. Alguém já pagou por ele, e ele não sabe dizer quem.', done: 'Em {destino}, o engenheiro desce sem se despedir. Há uma carroça do Governo esperando.' }
+  { id: 'pessoa', title: 'Passagem para um engenheiro', offer: 'Um homem de mala pesada quer passagem até {destino}. Alguém já pagou por ele, e ele não sabe dizer quem.', done: 'Em {destino}, o engenheiro desce sem se despedir. Há uma carroça do Governo esperando.' },
+  { id: 'remedio', title: 'Caixas de remédio sem dono', offer: 'Um enfermeiro cansado pede que caixas de remédio cheguem a {destino}. Diz que ouviu falar do bando, e que por isso veio.', done: 'Em {destino}, ninguém está doente. Quem recebe as caixas não abre nenhuma.' },
+  { id: 'cobranca', title: 'Cobrança de uma dívida', offer: 'Um agiota de luvas quer um cofre buscado e levado a {destino}. Procura alguém que o devedor tenha medo de ver.', done: 'Em {destino}, o cofre muda de carroça sem ninguém conferir a dívida.' },
+  { id: 'oficio', title: 'Malote com selo oficial', offer: 'Um escrivão do posto pede, por favor, que um malote selado chegue a {destino}. Diz que confia mais no bando do que no correio.', done: 'Em {destino}, o malote é recebido sem carimbo. O escrivão de lá nunca ouviu falar do de cá.' }
 ]);
+
+/** O jeito como a testemunha aparece muda com a resposta do bando ao serviço (S3-b). */
+const WITNESS_ENTRANCES = Object.freeze({
+  aceito: '{nome} ajuda a amarrar o navio, vê o lacre na carga do bando e solta a corda como se queimasse.',
+  entregue: '{nome} pergunta se foi este navio que fez aquela entrega. Vê uma farda na esquina e muda de assunto.',
+  recusado: '{nome} aperta a mão do capitão por ter dito não àquele serviço. Quando pedem o motivo, já está longe.',
+  outro: '{nome} começa a contar uma coisa, vê uma farda na esquina e muda de assunto.'
+});
 
 /** O que a testemunha viu (S3-b). Fica só no estado e na verdade do códex até o bando perguntar. */
 const WITNESS_SIGHTS = Object.freeze([
@@ -7487,7 +7576,22 @@ const ARC_CLIMAX_ACTS = freezeDeep([
     nouns: { luta: 'Fura-Cerco', mar: 'Vira-Bloqueio', oficio: 'Rompe-Corrente', cuidado: 'Some-na-Barra' } },
   { id: 'fuga-custodia', label: 'Entregar-se para o bando sair', types: null, custody: true, deed: 'quebrou a custódia do Governo e saiu andando',
     prose: 'O capitão estende os pulsos, e as algemas fecham. No meio do cais, ele entende que ninguém ia soltar o bando. As algemas não chegam ao navio-prisão.',
-    nouns: { luta: 'Sem Algema', mar: 'Escorrega-Grade', oficio: 'Lima-Corrente', cuidado: 'Cela Vazia' } }
+    nouns: { luta: 'Sem Algema', mar: 'Escorrega-Grade', oficio: 'Lima-Corrente', cuidado: 'Cela Vazia' } },
+  { id: 'silencio', label: 'Não responder a ninguém e cuidar do próprio bando', types: null, hold: true, deed: 'ouviu a ordem de rendição do Governo e continuou de pé',
+    prose: 'O oficial manda o capitão se ajoelhar. O capitão termina de enfaixar um dos seus, levanta e fica de pé. No cais, ninguém respira.',
+    nouns: { luta: 'Joelho Duro', mar: 'Âncora Funda', oficio: 'Ferro Calado', cuidado: 'Boca Fechada' } }
+]);
+
+/** As mesmas saídas quando a tragédia foi longe e o cerco veio até o porto do bando. */
+const ARC_FAR_ACTS = freezeDeep({
+  'tirar-civis': { label: 'Esconder no navio os sobreviventes que o Governo quer calar', deed: 'escondeu no navio quem o Governo queria calar', prose: 'Num barco de pesca, no fundo do cais, há gente que viveu e não devia contar. O capitão manda baixar a prancha.' },
+  'gritar-verdade': { label: 'Subir no lugar mais alto e dizer que o bando nem estava lá', deed: 'desmentiu o Governo do alto da torre, para o porto inteiro ouvir', prose: 'O capitão sobe até o sino e grita onde o bando estava naquela noite. Metade do porto sabe que é verdade, e olha para o chão.' }
+});
+
+/** Bilhetes do mundo para quem saiu do caminho: um só, na metade do prazo. */
+const ARC_OFFPATH_SIGNS = Object.freeze([
+  'Um marinheiro que veio de longe para diante do navio, lê o nome no casco e pergunta se é deste bando que uns homens de farda andam falando.',
+  'No fundo da taverna, um viajante conta que alguém paga por notícia deste bando. Paga bem, e nem pergunta pelo rosto.'
 ]);
 
 /** Jeito de cada classe na alcunha e o complemento pela afinidade do capitão. */
@@ -7563,7 +7667,7 @@ function generateCatastrophe(seed, facts) {
  * @param {Array<{id: string, kind: string, text: string, place: string, causeId?: string}>} facts
  */
 function forgeEvidence(facts, seed, count) {
-  const order = ['contrato', 'morte', 'choque', 'feito', 'chegada'];
+  const order = ['contrato', 'morte', 'sumico', 'choque', 'acordo', 'recusa', 'feito', 'omissao', 'chegada'];
   const n = Math.max(1, Math.min(3, Number(count) || ARC_TUNING.EVIDENCE_COUNT));
   return (facts || []).slice()
     .sort((a, b) => order.indexOf(a.kind) - order.indexOf(b.kind) || npcHash32(seed + '|prova|' + a.id) - npcHash32(seed + '|prova|' + b.id) || String(a.id).localeCompare(String(b.id)))
@@ -7619,7 +7723,7 @@ function climaxNickname(actId, classId, affinityId) {
   return ep ? noun + ' ' + ep : noun;
 }
 
-/** Saídas do clímax que cabem neste tipo de catástrofe. */
+/** Saídas do clímax que cabem neste tipo de catástrofe (não responder é outra opção: `hold`). */
 function climaxActsFor(typeId) {
-  return ARC_CLIMAX_ACTS.filter(a => !a.types || a.types.includes(typeId));
+  return ARC_CLIMAX_ACTS.filter(a => !a.hold && (!a.types || a.types.includes(typeId)));
 }

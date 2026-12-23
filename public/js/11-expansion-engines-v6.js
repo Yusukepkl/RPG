@@ -1999,11 +1999,6 @@
     if (!asked || !here || asked.code !== here.code) {
       return { ok: false, code: 'NOT_HERE', msg: 'O navio está em ' + (here ? here.name : 'lugar desconhecido') + '; a viagem parte daqui.' };
     }
-    // Arco 1 ativo: sair do mar inicial é o próprio fim do arco (UVP_ARC1.depart na maré cheia).
-    const R1 = typeof ARC1_RULES !== 'undefined' ? ARC1_RULES : null;
-    if (R1 && R1.voyageLockedToStartSea && v.arc1 && v.arc1.status === 'ativo' && dest && here && regionOfPlace(dest) !== regionOfPlace(here)) {
-      return { ok: false, code: 'ARC1_ACTIVE', msg: 'O bando ainda não deixa ' + regionOfPlace(here) + ': o arco 1 termina quando ele zarpa na maré cheia, com os marcos cumpridos.' };
-    }
     // Frente extrema fecha o porto de saída enquanto durar (o mundo decide o tempo, Pacote V).
     const wOut = weatherIn(regionOfPlace(here));
     if (wOut.closesPort && !arcsRunsStorm()) {
@@ -4856,10 +4851,10 @@
 
   // ---------------------------------------------------------------------------
   // ARCO 1 COM RESULTADO FIXO (UVP_ARC1) — Pacote A1
-  // O caminho, as pessoas e as escolhas variam; os marcos de ARC1_RULES (módulo 02) sempre
-  // acontecem. O diretor não muda número nenhum por conta própria: ele confere os marcos no estado,
-  // garante que a oportunidade apareça na cena e chama os motores de sempre (tripulação, combate,
-  // ficha de poder, itens, relógio). Estado em enginesV6.arc1; a rival fica em state.rivalCrew
+  // Os marcos de ARC1_RULES (módulo 02) são os mesmos em toda partida; o caminho, as pessoas, a ordem e
+  // a forma de cada um saem das escolhas. Nada prende o bando: quem vai embora leva o arco consigo, e
+  // quem deixa o antagonista para lá vê a rival resolver. O diretor confere os marcos no estado,
+  // oferece a cena e chama os motores de sempre (tripulação, combate, ficha de poder, itens, relógio). Estado em enginesV6.arc1; a rival fica em state.rivalCrew
   // (vale depois do arco, faccoes-e-bandos.md 15.2).
   // ---------------------------------------------------------------------------
   function arc1Rules() {
@@ -4888,6 +4883,9 @@
     if (!Array.isArray(state.journal)) state.journal = [];
     state.journal.unshift({ day: arc1Day(), scene: arc1Scene(), text });
   }
+
+  /** Mar onde a história começou (meta.startingSea é o mar atual). Save de antes do campo: está na semente. */
+  function arc1HomeSea(a) { return a.homeSea || String(a.seedKey || '').split('|').slice(-2)[0] || 'East Blue'; }
 
   /** Marca um marco (uma vez). Só o diretor chama, depois de conferir o fato no estado. */
   function arc1Mark(a, id, data, tx) {
@@ -4928,7 +4926,7 @@
     const vil = R.antagonist.villainies;
     const villainy = vil[Math.floor(detHash('arc1-vilania|' + seedKey) * vil.length) % vil.length];
     v.arc1 = {
-      version: 1, status: 'ativo', startedDay: day, startedScene: arc1Scene(), seedKey,
+      version: 1, status: 'ativo', startedDay: day, startedScene: arc1Scene(), seedKey, homeSea: sea,
       villainyId: villainy.id, antagonist: null, lastCompanionScene: 0, completedDay: null,
       milestones: { rival: null, bracoDireito: null, navegador: null, antagonista: null, tesouro: null, gancho: null },
       log: [{ day, scene: arc1Scene(), text: 'Começo da jornada.' }]
@@ -4984,8 +4982,109 @@
     const a = arc1State();
     if (!a || !a.antagonist || a.milestones.antagonista) return;
     if (String(defenderId || '').toUpperCase() !== String(a.antagonist.npcId).toUpperCase()) return;
-    arc1Mark(a, 'antagonista', { npcId: a.antagonist.npcId, name: a.antagonist.name, how: lethal ? 'abatido' : 'derrotado', text: a.antagonist.name }, tx);
+    arc1AntagonistFalls(a, lethal ? 'abatido' : 'derrotado', tx);
     arc1Journal(a.antagonist.name + ' caiu. O porto respira, e o que ele guardava ficou sem dono.');
+  }
+
+  /** O antagonista saiu de cena, de qualquer jeito (ARC1_RULES.antagonist.howLabels). */
+  function arc1AntagonistFalls(a, how, tx) {
+    const ant = a.antagonist;
+    ant.how = how;
+    arc1Mark(a, 'antagonista', { npcId: ant.npcId, name: ant.name, how, text: ant.name + ', ' + arc1Rules().antagonist.howLabels[how] }, tx);
+  }
+
+  /** Quem foi expulso, pago ou posto para correr continua vivo, em outro porto do mesmo mar. */
+  function arc1AntagonistLeaves(a, text) {
+    const npc = findKnownNpc(a.antagonist.npcId);
+    if (!npc || npcIsDead(npc.id)) return;
+    const from = a.antagonist.islandCode;
+    const isl = islandByCode(from);
+    const pool = isl ? islandsOfRegion(regionOfPlace(isl)).filter(i => !i.rumorOnly && i.code !== from) : [];
+    const to = pool.length ? pool[Math.floor(detHash('arc1-antagonista-destino|' + a.seedKey) * pool.length) % pool.length] : null;
+    if (to) { npc.island = to.name; npc.islandCode = to.code; }
+    npc.memoryNote = text;
+    npcHistory(npc, arc1Day(), text);
+  }
+
+  /** Ele está nesta ilha e ainda manda? */
+  function arc1AntagonistHere(a) {
+    return Boolean(a.antagonist && !a.milestones.antagonista && !npcIsDead(a.antagonist.npcId) && a.antagonist.islandCode === arc1Here().islandCode && !ensureState().voyage.active);
+  }
+
+  /**
+   * Tirar o antagonista do cais sem luta: 'povo' (unir o porto, em passos) ou 'acordo' (pagar).
+   * A luta continua sendo a ação de combate de sempre.
+   */
+  function arc1DealWithAntagonist(way) {
+    const a = arc1State();
+    const ways = arc1Rules().antagonist.ways;
+    if (!a || a.status !== 'ativo') return { ok: false, msg: 'O arco 1 não está em andamento.' };
+    if (!Object.prototype.hasOwnProperty.call(ways, way)) return { ok: false, msg: 'Jeito desconhecido: ' + way };
+    if (!arc1AntagonistHere(a)) return { ok: false, msg: 'Quem mandava no cais não está aqui.' };
+    const blocked = playerGate('antagonist_deal');
+    if (blocked) return blocked;
+    const ant = a.antagonist;
+    if (way === 'acordo' && (Number(state.meta.berries) || 0) < ways.acordo.price) return { ok: false, code: 'NO_MONEY', msg: 'Ele quer ' + formatBerries(ways.acordo.price) + ', e o bando não tem.' };
+    return runTx('Arco 1: antagonista (' + way + ')', ['UVP_ARC1', 'UVP_NPC_ENGINE', 'UVP_LIVING_WORLD'], (tx) => {
+      if (way === 'acordo') {
+        state.meta.berries -= ways.acordo.price;
+        safeLedger('ACORDO', 'Saída de ' + ant.name + ': -' + formatBerries(ways.acordo.price) + '.');
+        arc1AntagonistFalls(a, 'acordo', tx);
+        arc1AntagonistLeaves(a, 'Foi embora com o dinheiro do bando.');
+        arc1Journal('O bando pagou, e ' + ant.name + ' foi embora. O porto viu quem pagou.');
+        return { ok: true, done: true, prose: ways.acordo.prose, note: 'Acordo com ' + ant.name + ': -' + formatBerries(ways.acordo.price) + '.' };
+      }
+      ant.rally = (Number(ant.rally) || 0) + 1;
+      const done = ant.rally >= ways.povo.steps;
+      if (done) {
+        arc1AntagonistFalls(a, 'povo', tx);
+        arc1AntagonistLeaves(a, 'O porto inteiro o pôs para fora.');
+        recordDeedBody({ kind: 'salvamento', key: 'arc1-povo', verdade: 'O porto de ' + ant.island + ' se levantou contra ' + ant.name + ', com o bando de ' + captainDisplayName() + ' na frente.' }, tx);
+        arc1Journal('O porto se levantou, e ' + ant.name + ' foi embora de bote.');
+      }
+      return { ok: true, done, prose: ways.povo.prose[ant.rally - 1], note: 'Porto unido contra ' + ant.name + ': ' + ant.rally + ' de ' + ways.povo.steps + '.' };
+    });
+  }
+
+  /**
+   * O mundo não espera pelo antagonista: se o bando mudou de ilha, ele chega atrás; se o capitão deixou
+   * para lá por muitas cenas, a rival resolve e fica com o cofre. Devolve a frase da cena ou null.
+   */
+  function arc1WorldMoves(a, sceneNumber, tx) {
+    const ant = a.antagonist;
+    const P = arc1Rules().pacing;
+    if (!ant || a.milestones.antagonista) return null;
+    if (npcIsDead(ant.npcId)) { arc1AntagonistFalls(a, 'outro', tx); return 'A notícia corre o cais antes do sol: ' + ant.name + ' morreu, e ninguém do bando estava lá. O cofre dele ficou.'; }
+    if (ensureState().voyage.active) return null;
+    const here = arc1Here();
+    if (ant.islandCode !== here.islandCode) {
+      if (ant.awayCode !== here.islandCode) { ant.awayCode = here.islandCode; ant.awayScene = sceneNumber; return null; }
+      if (sceneNumber - ant.awayScene < P.pursueScenes) return null;
+      const from = ant.island;
+      ant.island = here.island;
+      ant.islandCode = here.islandCode;
+      ant.pursued = true;
+      ant.rally = 0;
+      ant.touchedScene = sceneNumber;
+      delete ant.awayCode;
+      const npc = findKnownNpc(ant.npcId);
+      if (npc) { npc.island = here.island; npc.islandCode = here.islandCode; npcHistory(npc, arc1Day(), 'Veio atrás do bando.'); }
+      return 'Um barco conhecido atraca torto: ' + ant.name + ' veio de ' + from + ' atrás do bando, com o cofre amarrado no convés para ninguém mexer nele.';
+    }
+    delete ant.awayCode;
+    // Quem está lutando ou juntando gente não deixou para lá.
+    const vit = ensureState().combat.actorVitals && ensureState().combat.actorVitals[ant.npcId];
+    const progress = (Number(ant.rally) || 0) + '|' + (vit ? vit.hp : 'inteiro');
+    if (ant.progress !== progress) { ant.progress = progress; ant.touchedScene = sceneNumber; }
+    const rc = state.rivalCrew;
+    if (sceneNumber - (Number(ant.touchedScene) || sceneNumber) < P.ignoreScenes || !rc || !rc.met) return null;
+    arc1AntagonistFalls(a, 'rival', tx);
+    arc1AntagonistLeaves(a, rc.name + ' o pôs para correr.');
+    ant.holder = rc.captainName;
+    rc.history.unshift({ day: arc1Day(), text: 'Tirou ' + ant.name + ' do cais e ficou com o cofre.' });
+    if (rc.history.length > 20) rc.history.length = 20;
+    arc1Journal(rc.name + ' fez o que o bando não fez: ' + ant.name + ' foi embora.');
+    return 'De manhã, o cais amanhece leve. ' + rc.name + ' pôs ' + ant.name + ' para correr durante a noite, e ' + rc.captainName + ' desce a rua com o cofre dele no ombro.';
   }
 
   /**
@@ -5107,7 +5206,7 @@
     if (!a.milestones.antagonista) return { ok: false, msg: 'O tesouro está com o antagonista: vença-o antes.' };
     const ps = ensurePowerSheet();
     const cc = state.captainCanon || {};
-    const owner = a.antagonist ? a.antagonist.name : 'o antagonista';
+    const owner = a.antagonist ? (a.antagonist.holder || a.antagonist.name) : 'o antagonista';
     const blocked = playerGate('claim_treasure');
     if (blocked) return blocked;
     return runTx('Arco 1: tesouro', ['UVP_ARC1', 'UVP_POWER_ENGINE', 'UVP_EQUIPMENT_ENGINE'], (tx) => {
@@ -5126,6 +5225,7 @@
         arc1Journal('No cofre de ' + owner + ', ' + item.name + '. A peça parece feita para a mão do capitão.');
       }
       arc1Mark(a, 'tesouro', data, tx);
+      arc1CloseIfDone(a, tx);
       return Object.assign({ ok: true }, data);
     });
   }
@@ -5178,6 +5278,16 @@
     });
   }
 
+  /** Quem deixou o mar inicial antes da hora fecha o arco onde o último marco se cumprir. */
+  function arc1CloseIfDone(a, tx) {
+    if (a.status !== 'ativo' || !a.milestones.gancho || arc1Missing(a).length) return false;
+    a.status = 'concluido';
+    a.completedDay = arc1Day();
+    recordDeedBody({ kind: 'arco1-fim' }, tx);
+    if (tx) tx.queueEvent('ARC1_COMPLETED', { day: a.completedDay, destination: a.milestones.gancho.text || '' }, { sourceEngine: 'UVP_ARC1' });
+    return true;
+  }
+
   /** Candidato já conhecido, aqui, da classe que o marco pede. */
   function arc1CandidateHere(classId) {
     return candidatesHere().find(c => c && c.classId === classId) || null;
@@ -5196,6 +5306,15 @@
     if (!R || !a || a.status !== 'ativo') return [];
     const notes = [];
     const rc = state.rivalCrew;
+    // Fora do mar inicial, o marco da partida já aconteceu: o bando só foi antes da hora.
+    const port = !ensureState().voyage.active && state.islandCode ? islandByCode(state.islandCode) : null;
+    if (port && !a.milestones.gancho && regionOfPlace(port) !== arc1HomeSea(a)) {
+      arc1Mark(a, 'gancho', { destination: port.name, early: true, text: 'antes da hora, até ' + port.name }, tx);
+    }
+    const moved = arc1WorldMoves(a, sceneNumber, tx);
+    if (moved) notes.push(moved);
+    if (arc1CloseIfDone(a, tx)) return notes;
+    if (port === null) return notes;
     if (rc && !rc.met && sceneNumber >= R.pacing.rivalLatestScene) {
       const r = arc1MeetRival(tx);
       if (r && r.ok && !r.existing) notes.push('Um navio de bandeira nova atraca no cais: é ' + rc.name + ', e o capitão deles, ' + rc.captainName + ', mede o porto como quem já se acha dono.');
@@ -5228,7 +5347,8 @@
     const a = arc1State();
     if (!R || !a || a.status !== 'ativo') return null;
     const rc = state.rivalCrew;
-    const antagonistAlive = a.antagonist && !npcIsDead(a.antagonist.npcId) && !a.milestones.antagonista;
+    const antagonistAlive = arc1AntagonistHere(a);
+    const ways = R.antagonist.ways;
     let rivalAct = null;
     if (rc && rc.met) {
       if (antagonistAlive && rc.estado !== 'inimiga' && !rc.pactDone) rivalAct = 'cumprirPacto';
@@ -5242,9 +5362,11 @@
     return {
       rival: rc ? { met: Boolean(rc.met), name: rc.name, captainName: rc.captainName, estado: rc.estado, act: rivalAct, actLabel: rivalAct ? R.rivalActs[rivalAct].label : '' } : null,
       confront: antagonistAlive && sceneNumber >= R.pacing.confrontMinScene ? { npcId: a.antagonist.npcId, name: a.antagonist.name, villainy: a.antagonist.villainy } : null,
+      rally: antagonistAlive ? { name: a.antagonist.name, step: Number(a.antagonist.rally) || 0, steps: ways.povo.steps } : null,
+      bribe: antagonistAlive && (Number(state.meta.berries) || 0) >= ways.acordo.price ? { name: a.antagonist.name, price: ways.acordo.price } : null,
       antagonist: a.antagonist ? { name: a.antagonist.name, villainy: a.antagonist.villainy, beaten: Boolean(a.milestones.antagonista) } : null,
-      treasure: a.milestones.antagonista && !a.milestones.tesouro ? { owner: a.antagonist ? a.antagonist.name : '' } : null,
-      depart: a.milestones.tesouro ? { missing: arc1Missing(a), tide: currentTide() } : null,
+      treasure: a.milestones.antagonista && !a.milestones.tesouro ? { owner: a.antagonist ? a.antagonist.name : '', holder: (a.antagonist && a.antagonist.holder) || null, estado: rc ? rc.estado : null } : null,
+      depart: a.milestones.tesouro && !a.milestones.gancho ? { missing: arc1Missing(a), tide: currentTide() } : null,
       companionId: companion ? companion.id : null
     };
   }
@@ -5258,7 +5380,7 @@
     return {
       status: a.status,
       milestones: R.milestones.map(m => ({ id: m.id, label: m.label, done: Boolean(a.milestones[m.id]), day: a.milestones[m.id] ? a.milestones[m.id].day : null, text: a.milestones[m.id] ? (a.milestones[m.id].text || '') : '' })),
-      antagonist: a.antagonist ? Object.assign({}, a.antagonist, { beaten: Boolean(a.milestones.antagonista) }) : null,
+      antagonist: a.antagonist ? Object.assign({}, a.antagonist, { beaten: Boolean(a.milestones.antagonista), howLabel: a.milestones.antagonista ? (R.antagonist.howLabels[a.milestones.antagonista.how] || 'vencido') : '' }) : null,
       rival: rc ? { id: rc.id, name: rc.name, captainName: rc.captainName, estado: rc.estado, nota: rc.nota, met: Boolean(rc.met), history: (rc.history || []).slice(0, 5) } : null,
       hour: UVP_CLOCK.formatMinute(UVP_CLOCK.getMinute()),
       day: arc1Day(),
@@ -5274,7 +5396,7 @@
     return {
       status: s.status,
       pending: s.milestones.filter(m => !m.done).map(m => m.label),
-      antagonist: s.antagonist ? s.antagonist.name + ' (' + (s.antagonist.beaten ? 'vencido' : s.antagonist.villainy) + ')' : '',
+      antagonist: s.antagonist ? s.antagonist.name + ' (' + (s.antagonist.beaten ? s.antagonist.howLabel : s.antagonist.villainy) + ')' : '',
       rival: s.rival && s.rival.met ? s.rival.name + ' (' + s.rival.estado + ')' : ''
     };
   }
@@ -5289,6 +5411,7 @@
     meetRival: () => runTx('Arco 1: bando rival', ['UVP_ARC1', 'UVP_NPC_ENGINE'], (tx) => arc1MeetRival(tx)),
     rivalAct: arc1RivalAct,
     introduceAntagonist: () => runTx('Arco 1: antagonista', ['UVP_ARC1', 'UVP_NPC_ENGINE', 'UVP_PROCEDURAL_ENGINE'], (tx) => arc1IntroduceAntagonist(tx)),
+    dealWithAntagonist: arc1DealWithAntagonist,
     claimTreasure: arc1ClaimTreasure,
     waitTide: arc1WaitTide,
     depart: arc1Depart,
@@ -7227,7 +7350,8 @@
   // ---------------------------------------------------------------------------
   // docs/lore/arcos-2-a-5-e-a-catastrofe.md; dados e contas puras no módulo 02 (ARC_*). Os arcos 2 a 4
   // são livres: o diretor planta sementes e nunca trava nem empurra. O arco 5 é fixo no que acontece
-  // (C1 a C8) e livre em como o capitão responde. Estado em enginesV6.arcs. Escrita só em transação;
+  // (C1 a C8) e livre em onde, quando e como: quem sai do caminho não é puxado de volta, o mundo segue
+  // sem ele e a notícia o alcança. A forma das sementes e dos marcos vem da fama do bando (ARC_PATHS). Estado em enginesV6.arcs. Escrita só em transação;
   // tudo sai da semente da partida e do que ela viveu.
 
   const ARCS_ENGINES = ['UVP_ARCS', 'UVP_LIVING_WORLD', 'UVP_NPC_ENGINE', 'UVP_WORLD_CODEX', 'UVP_CAUSALITY_ENGINE'];
@@ -7240,6 +7364,26 @@
   function arcDef(id) { return ARC_DEFS.find(d => d.id === id) || null; }
   function arcsSeed(a, salt) { return 'arcos|' + a.seedKey + '|' + salt; }
   function arcsRoll(a, salt) { return npcRng(arcsSeed(a, salt))(); }
+  /** Onde o bando é cercado: o palco, ou o porto onde a notícia o alcançou. */
+  function arcsPlace(a) { return a.siege || a.stage; }
+  /** O jornal chega a esta ilha? */
+  function arcsHasPress(isl) { return Boolean(isl && !isl.rumorOnly && !(JOURNAL_MODELS.regioes[regionOfPlace(isl)] || {}).semJornal); }
+
+  /** Fama do bando (ARC_PATHS): sai do que ele fez. Depois da catástrofe fica como o mundo a viu. */
+  function arcsPath(a) {
+    if (a.pathId) return ARC_PATHS.find(p => p.id === a.pathId);
+    const tally = {};
+    const add = (k) => { tally[k] = (tally[k] || 0) + 1; };
+    // Só conta o que alguém viu: fama é o que se diz do bando.
+    ensureLiving().deeds.forEach(d => { if (d.knownDay !== null && d.key.split('|').pop() !== 'arc1-povo') add(d.kind); });
+    const arc1 = arc1State();
+    if (arc1 && arc1.milestones.antagonista) add('arc1:' + arc1.milestones.antagonista.how);
+    const c = a.contract && a.contract.status;
+    if (c === 'aceito' || c === 'entregue') add('servico-aceito');
+    if (c === 'entregue') add('servico-entregue');
+    const id = arcPathOf(tally);
+    return ARC_PATHS.find(p => p.id === id);
+  }
   function arcsScene() { return Number(state.meta && state.meta.sceneNumber) || 1; }
   /** Ilha onde o navio está ancorado (null no mar). */
   function arcsHere() {
@@ -7313,7 +7457,8 @@
   function arcsPlant(a, seedId, tx) {
     if (a.seeds[seedId]) return;
     const day = livingDay();
-    a.seeds[seedId] = { day, scene: arcsScene(), arc: a.current };
+    // A forma da semente é a fama do bando no dia em que ela nasceu.
+    a.seeds[seedId] = { day, scene: arcsScene(), arc: a.current, form: arcsPath(a).id };
     a.lastSeedScene = arcsScene();
     if (tx) tx.queueEvent('ARC_SEED_PLANTED', { seed: seedId, arcId: a.current, day }, { sourceEngine: 'UVP_ARCS' });
   }
@@ -7341,11 +7486,18 @@
       phase: null, phaseDay: null, phaseScene: null, signsShown: 0, prep: [], milestones: {}, rootCauseId: null,
       victims: 0, saved: 0, lost: 0, savedIds: [], proofs: [], act: null, nickname: null, pendingThird: null, supernovas: null,
       captured: null, escape: null, mysteryId: null, catastropheEntryId: null, truth: { score: 0, used: {}, done: false },
+      siege: null, far: false, farDay: null, pathId: null, holds: 0, hidden: 0, shortSince: null, offSince: null, offSign: false, invites: 0,
       converged: [], ports: [], lastSeedScene: 0, lastRecruitScene: 0, notes: [], log: []
     };
     v.arcs = a;
     // Save que já tinha história: os atos conhecidos viram feitos e fatos, do mais velho ao mais novo.
     (ensureLiving().deeds || []).slice().reverse().forEach(d => { if (d.knownDay !== null && DEED_TYPES[d.kind]) arcsOnDeed(d, DEED_TYPES[d.kind]); });
+    // O jeito como o arco 1 acabou também é lembrado: quem pagou e quem deixou para lá.
+    const arc1 = arc1State();
+    const how = arc1 && arc1.milestones.antagonista ? arc1.milestones.antagonista.how : null;
+    const ant = arc1 && arc1.antagonist;
+    if (ant && how === 'acordo') arcsAddFact(a, 'acordo', 'O bando pagou para ' + ant.name + ' deixar ' + ant.island + '.', ant.island, { id: 'FATO-ARCO1' });
+    if (ant && how === 'rival') arcsAddFact(a, 'omissao', 'O bando viu ' + ant.name + ' mandar em ' + ant.island + ' e não se mexeu.', ant.island, { id: 'FATO-ARCO1' });
     return a;
   }
 
@@ -7400,6 +7552,8 @@
       const deep = region === 'Grand Line' && islandPosition(isl.code) > ARC_TUNING.paradiseHalfPos;
       if (beyond || deep || day - a.arcs.arc3.startedDay >= ARC_TUNING.ARC3_MAX_DAYS) { arcsComplete(a, 'arc3', tx); arcsOpen(a, 'arc4', tx, beyond); }
     }
+    arcsContractLeft(a, isl);
+    arcsOffPath(a, isl, region, day, tx);
     if (a.current === 'arc4') {
       arcsConvergeOne(a, tx);
       const kind = arcsStageKind(a, isl, day);
@@ -7407,6 +7561,68 @@
     }
     if (a.current === 'arc5') arcs5Step(a, isl, day, tx);
     arcsConspiratorCheck(a, tx);
+  }
+
+  /** Quem não respondeu ao serviço e foi embora respondeu do jeito dele: outro barco leva a carga. */
+  function arcsContractLeft(a, isl) {
+    const c = a.contract;
+    if (c && c.status === 'oferecido' && isl && isl.code !== c.fromCode) c.status = 'ignorado';
+  }
+
+  /**
+   * Fora do caminho: o bando ficou nos Blues, voltou para eles ou não pisa onde a tragédia caberia.
+   * O diretor não puxa ninguém de volta. Na metade do prazo a cena dá um sinal; no fim, o que ia
+   * acontecer acontece longe (arcsGoFar).
+   */
+  function arcsOffPath(a, isl, region, day, tx) {
+    if (a.phase || a.milestones.C1 || !a.current || !isl) return;
+    const O = ARC_TUNING.offPathDays;
+    let limit = null;
+    if (a.current === 'arc2') limit = O.arc2;
+    else if (a.current === 'arc5') limit = arcsStageKind(a, isl, day) || clashesWithStrawHat(isl.code, day, livingSeed()) ? null : O.waiting;
+    else if (!arcDef('arc4').regions.includes(region)) limit = O.back;
+    if (limit === null) { a.offSince = null; return; }
+    // Save de antes desta regra (offSince ausente): o prazo começa hoje, não no dia em que o arco abriu.
+    if (!a.offSince) a.offSince = a.current === 'arc2' && a.offSince !== undefined ? a.arcs.arc2.startedDay : day;
+    const gone = day - a.offSince;
+    if (gone * 2 >= limit && !a.offSign) {
+      a.offSign = true;
+      a.notes.push(ARC_OFFPATH_SIGNS[npcHash32(arcsSeed(a, 'sinal')) % ARC_OFFPATH_SIGNS.length]);
+    }
+    if (gone < limit || !arcsCrewReady(a, day)) return;
+    // Os arcos que o bando pulou passam sem ele.
+    ['arc2', 'arc3', 'arc4'].forEach((id, i) => {
+      if (a.current !== id) return;
+      arcsComplete(a, id, tx);
+      arcsOpen(a, 'arc' + (i + 3), tx, true);
+    });
+    arcsFillForClimax(a, arcsFarStage(a, isl), tx);
+    a.arcs.arc5.status = 'ativo';
+    arcsGoFar(a, day);
+  }
+
+  /** Palco de uma tragédia sem o bando: o lugar já anunciado, ou outro da passagem. Nunca onde o bando está. */
+  function arcsFarStage(a, here) {
+    const gone = (i) => window.UVP_WORLD_SYNC.isLocationDestroyed(i);
+    const planned = a.stage ? islandByCode(a.stage.code) : pickPassageStage(a.seedKey);
+    if (planned && planned.code !== here.code && !gone(planned)) return planned;
+    const pool = islandsOfRegion('Grand Line').filter(i => isPassageIsland(i) && i.code !== here.code && !gone(i));
+    return pool[npcHash32(arcsSeed(a, 'palco-longe')) % pool.length];
+  }
+
+  /** O bando não está lá, e a data não muda por isso (só desvia do marco do Chapéu de Palha). */
+  function arcsGoFar(a, day) {
+    a.far = true;
+    a.farDay = day + ARC_TUNING.farDelayDays;
+    while (clashesWithStrawHat(a.stage.code, a.farDay, livingSeed())) a.farDay += 1;
+    arcsSetPhase(a, 'longe');
+  }
+
+  /** Três nomes a bordo, ou tempo demais esperando por eles: a história segue com quem houver. */
+  function arcsCrewReady(a, day) {
+    if (arcsFreeCrew().length + 1 >= ARC_TUNING.minCrewAlive) { a.shortSince = null; return true; }
+    if (!a.shortSince) a.shortSince = day;
+    return day - a.shortSince >= ARC_TUNING.shortCrewDays;
   }
 
   /** Um bando jovem por dia chega ao Paraíso com o cartaz que o jornal vai contar (arco 4). */
@@ -7441,14 +7657,16 @@
     const motive = pickOne(CONSPIRATOR_DATA.motives, rnd);
     const isl = arcsHere() || islandByCode(state.islandCode);
     const at = { island: isl ? isl.name : '', islandCode: isl ? isl.code : '', sea: isl ? isl.sea : 'Grand Line', subPlaceName: 'Cais Principal' };
-    const bank = CONSPIRATOR_DATA.bank.find(b => b.motives.includes(motive.id) && npcBankById(b.id) && !npcIsDead(b.id) && !(a.usedConspirators || []).includes(b.id));
+    const path = arcsPath(a);
+    // Quem manda atrás do bando depende da fama dele: a farda caça quem bate, o Governo conta papel.
+    const bank = path.side === 'governo' ? null : CONSPIRATOR_DATA.bank.find(b => b.motives.includes(motive.id) && npcBankById(b.id) && !npcIsDead(b.id) && !(a.usedConspirators || []).includes(b.id));
     let ladder;
     let met;
     if (bank) {
       ladder = bank.ladder.slice();
       met = meetNpc(bank.id, at);
     } else {
-      const side = pickOne(CONSPIRATOR_DATA.sides, rnd);
+      const side = CONSPIRATOR_DATA.sides.find(x => x.id === path.side) || pickOne(CONSPIRATOR_DATA.sides, rnd);
       const profile = rollProceduralNpc(rnd, { place: 'Grand Line', forceKind: 'combatente', classId: pickOne(side.classes, rnd), rankMin: 'A', rankMax: 'S' });
       ladder = side.ladder.map(r => arcsFeminine(r, profile.gender));
       met = meetNpc(profile, Object.assign({ id: 'PROC-NPC-ARCO-' + (n + 1) }, at));
@@ -7485,7 +7703,8 @@
     const pool = islandsOfRegion('Grand Line').filter(i => !i.rumorOnly && i.code !== here.code && Math.abs(islandPosition(i.code) - pos) >= 10 && Math.abs(islandPosition(i.code) - pos) <= 60 && islandPosition(i.code) < ARC_TUNING.passagePos[0]);
     const rnd = npcRng(arcsSeed(a, 'contrato'));
     const dest = pickOne(pool, rnd);
-    const model = pickOne(ARC_CONTRACTS, rnd);
+    const modelId = pickOne(arcsPath(a).contracts, rnd);
+    const model = ARC_CONTRACTS.find(m => m.id === modelId);
     if (!dest) return null;
     a.contract = { id: 'ARC-QST-' + model.id, modelId: model.id, title: model.title, status: 'oferecido', payout: Math.round((12000 + rnd() * 14000) * getSeaMult(here.sea) / 100) * 100, fromCode: here.code, fromName: here.name, toCode: dest.code, toName: dest.name, day: livingDay() };
     return arcText(model.offer, { destino: dest.name });
@@ -7509,7 +7728,7 @@
     const npc = findKnownNpc(c.npcId);
     if (npc) { npc.role = c.ladder[c.idx]; npcHistory(npc, livingDay(), 'Subiu de posto: ' + npc.role + '.'); }
     arcsCodex({ kind: 'NPC', id: c.entryId, name: c.name, summary: c.ladder[c.idx] + '. Já cruzou o caminho do bando antes.' });
-    publishNews({ tipo: 'marinha-comando', region: 'Grand Line', headline: c.name + ' assume novo posto no Paraíso', subtitulo: c.ladder[c.idx] + ' promete ordem nas rotas.', severity: 5, fama: 3, envolvidos: [c.npcId], verdade: c.name + ' foi promovido.' });
+    publishNews({ tipo: 'marinha-comando', region: 'Grand Line', headline: c.name + ' assume novo posto no Paraíso', subtitulo: c.ladder[c.idx] + '. ' + arcsPath(a).promote, severity: 5, fama: 3, envolvidos: [c.npcId], verdade: c.name + ' foi promovido.' });
   }
 
   /** Fatos da partida que pesam no tipo da catástrofe (chaves de CATASTROPHE_TYPES[].weights). */
@@ -7525,6 +7744,7 @@
       artilheiro: cls('artilheiro'), inventor: cls('inventor'), carpinteiro: cls('carpinteiro'),
       atirador: sub(/atirador/i), seladorOuExorcista: sub(/selador|exorcista/i),
       energia_amaldicoada: aff.includes('energia_amaldicoada'), alquimia: aff.includes('alquimia') || sub(/alquimista/i),
+      [arcsPath(a).id]: true,
       choque: a.facts.some(f => f.kind === 'choque'), soltou: deeds.some(d => ['fuga-prisao', 'libertar-ilha'].includes(d.kind)),
       ruina: Object.values(ensureState().mysteries || {}).some(m => m && (m.discoveredClues || []).length > 0)
     };
@@ -7557,16 +7777,16 @@
     let line = null;
     if (next === 'S2-a') {
       const c = arcsMakeConspirator(a, tx);
-      line = c.name + ' desce de um barco oficial no cais. ' + CONSPIRATOR_DATA.first[npcHash32(arcsSeed(a, 'primeira')) % CONSPIRATOR_DATA.first.length];
+      line = c.name + ' desce de um barco oficial no cais. ' + (arcsPath(a).approach || CONSPIRATOR_DATA.first[npcHash32(arcsSeed(a, 'primeira')) % CONSPIRATOR_DATA.first.length]);
     } else if (next === 'S3-a') {
       if (regionOfPlace(here) !== 'Grand Line') return null;
       line = arcsOfferContract(a, tx);
     } else if (next === 'S3-b') {
       const w = arcsMakeWitness(a, tx);
-      line = w ? w.name + ' começa a contar uma coisa, vê uma farda na esquina e muda de assunto.' : null;
+      line = w ? arcText(WITNESS_ENTRANCES[a.contract && a.contract.status] || WITNESS_ENTRANCES.outro, { nome: w.name }) : null;
     } else if (next === 'S4-a') {
       arcsPromote(a, tx);
-      line = 'No mural do porto, um aviso novo do Governo: ' + a.conspirator.name + ' subiu de posto.';
+      line = 'No mural do porto, um aviso novo do Governo: ' + a.conspirator.name + ' subiu de posto. ' + arcsPath(a).promote;
     } else if (next === 'S4-b') {
       arcsPickStage(a);
       arcsStageNews(a);
@@ -7596,7 +7816,7 @@
     if (arc.status === 'concluido') return;
     if (!a.phase) {
       // Espera gente a bordo e uma ilha onde o mundo inteiro leia o jornal depois.
-      if (!isl || !arcsStageKind(a, isl, day) || arcsFreeCrew().length + 1 < ARC_TUNING.minCrewAlive) return;
+      if (!isl || !arcsStageKind(a, isl, day) || !arcsCrewReady(a, day)) return;
       arcsFillForClimax(a, isl, tx);
       arc.status = 'ativo';
       a.signsShown = 0;
@@ -7604,9 +7824,10 @@
       arcsSetPhase(a, 'chegada');
       return;
     }
-    const left = Boolean(isl && a.stage && isl.code !== a.stage.code);
+    if (a.phase === 'longe') { arcsFarStep(a, isl, day, tx); return; }
+    const left = Boolean(isl && a.stage && isl.code !== arcsPlace(a).code);
     if (a.phase === 'chegada' || a.phase === 'escalada') {
-      if (left) { arcsPostpone(a); arcs5Step(a, isl, day, tx); return; }
+      if (left) { arcsLeaveEarly(a, day); arcsFarStep(a, isl, day, tx); return; }
       const slow = day - a.phaseDay >= ARC_TUNING.escalationMaxDays;
       if (slow || (a.phase === 'escalada' && a.signsShown >= ARC_TUNING.escalationScenes && arcsScene() > a.phaseScene)) arcsCatastrophe(a, tx);
       return;
@@ -7616,13 +7837,42 @@
     if (a.phase === 'eco' && day - a.phaseDay >= ARC_TUNING.echoAfterDays) arcsEcho(a, tx);
   }
 
-  /** O bando foi embora antes: a catástrofe espera a próxima ilha que sirva de palco. */
+  /** O bando foi embora antes: a tragédia não vai atrás dele. Acontece onde ia acontecer, sem ele. */
+  function arcsLeaveEarly(a, day) {
+    arcsLog(a, day, 'O bando deixou ' + a.stage.name + ' antes de qualquer coisa acontecer.');
+    arcsGoFar(a, day);
+  }
+
+  /** A tragédia que o bando não viu: ela acontece no dia dela, e o cerco espera o próximo porto com jornal. */
+  function arcsFarStep(a, isl, day, tx) {
+    if (!a.milestones.C1) {
+      if (isl && isl.code === a.stage.code && day < a.farDay) { a.far = false; a.farDay = null; arcsSetPhase(a, 'escalada'); return; }
+      if (day >= a.farDay) arcsCatastrophe(a, tx);
+      return;
+    }
+    if (day > a.phaseDay && arcsHasPress(isl) && !clashesWithStrawHat(isl.code, day, livingSeed())) arcsSiege(a, isl, tx);
+  }
+
+  /** O jornal e a farda chegam juntos ao porto onde o bando está. */
+  function arcsSiege(a, isl, tx) {
+    const c = a.conspirator;
+    a.siege = { code: isl.code, name: isl.name, region: regionOfPlace(isl) };
+    const npc = findKnownNpc(c.npcId);
+    if (npc && !npcIsDead(c.npcId)) { npc.island = isl.name; npc.islandCode = isl.code; }
+    arcsSetPhase(a, 'crise');
+    if (state.meta) state.meta.objective = 'Sair vivo de um porto que acredita no jornal.';
+    const text = 'O barco do correio chega antes da hora. ' + arcText(arcsType(a).event, arcsFields(a)) + ' Foi em ' + a.stage.name + ', e a primeira página diz que foi o bando.';
+    arcsJournal(livingDay(), text);
+    a.notes.push(text, 'Atrás do correio vem um navio branco. ' + c.name + ' desce com um papel na mão, e o porto abre espaço em volta do bando.');
+  }
+
+  /** O lugar não serve hoje (o marco do Chapéu de Palha, gente de menos): a catástrofe espera. */
   function arcsPostpone(a) {
     a.arcs.arc5.status = 'esperando';
     a.phase = null;
     a.signsShown = 0;
     a.prep = [];
-    arcsLog(a, livingDay(), 'O bando deixou ' + a.stage.name + ' antes de qualquer coisa acontecer.');
+    arcsLog(a, livingDay(), a.stage.name + ' segue em paz por mais uns dias.');
   }
 
   /** O que a cena mostra no arco 5: gente em paz, um sinal por cena, ou a espera por tripulantes. */
@@ -7630,11 +7880,13 @@
     const t = arcsType(a);
     if (!a.phase) {
       if (a.arcs.arc5.status !== 'esperando' || !arcsHere() || arcsFreeCrew().length + 1 >= ARC_TUNING.minCrewAlive) return;
+      if ((a.invites || 0) >= ARC_TUNING.recruitInvites) return; // o capitão já respondeu com o silêncio
       if (candidatesHere().length || sceneNumber - a.lastRecruitScene < ARC_TUNING.recruitEveryScenes) return;
       a.lastRecruitScene = sceneNumber;
       const P = window.UVP_PROCEDURAL_ENGINE;
       let g = P.generateCrewCandidate({ classId: 'combatente', free: true, salt: 'arcos-' + sceneNumber });
       if (!g || !g.ok) g = P.generateCrewCandidate({ free: true, salt: 'arcos-b-' + sceneNumber });
+      if (g && g.ok && g.candidate) a.invites = (a.invites || 0) + 1;
       if (g && g.ok && g.candidate) a.notes.push(g.candidate.name + ' leu o cartaz do capitão no mural e pergunta, sem rodeio, se ainda cabe gente no navio.');
       return;
     }
@@ -7645,7 +7897,7 @@
         [1, 2].forEach(n => P.generateLocalNpc({ forceKind: 'civil', salt: 'arcos-palco-' + n, allowAtSea: true }));
         const npc = findKnownNpc(a.conspirator.npcId);
         if (npc) { npc.island = a.stage.name; npc.islandCode = a.stage.code; }
-        a.notes.push(arcText(t.peace, arcsFields(a)), 'No meio da festa, ' + a.conspirator.name + ' passa com escolta e cumprimenta o capitão pelo nome.');
+        a.notes.push(arcText(t.peace, arcsFields(a)), 'No meio da festa, ' + a.conspirator.name + ' ' + arcsPath(a).greet + '.');
         a.phaseScene = sceneNumber;
         return;
       }
@@ -7670,15 +7922,19 @@
     });
   }
 
-  /** C1, C2 e C8: acontece, o jornal culpa o bando, e a verdade fica guardada como mistério. */
+  /** C1, C2 e C8: acontece (com o bando lá ou longe), o jornal culpa o bando, e a verdade fica guardada como mistério. */
   function arcsCatastrophe(a, tx) {
     const day = livingDay();
-    if (arcsFreeCrew().length + 1 < ARC_TUNING.minCrewAlive || clashesWithStrawHat(a.stage.code, day, livingSeed())) { arcsPostpone(a); return; }
+    if (!a.far && (!arcsCrewReady(a, day) || clashesWithStrawHat(a.stage.code, day, livingSeed()))) { arcsPostpone(a); return; }
     const t = arcsType(a);
     const f = arcsFields(a);
     const c = a.conspirator;
     const st = a.stage;
     const T = ARC_TUNING;
+    if (a.contract && a.contract.status === 'aceito') arcsAddFact(a, 'sumico', 'O bando não entregou o serviço prometido em ' + a.contract.toName + '.', a.contract.toName, { id: 'FATO-SUMICO' });
+    a.pathId = arcsPath(a).id;
+    a.holds = 0;
+    a.hidden = 0;
     a.proofs = forgeEvidence(a.facts, a.seedKey, T.EVIDENCE_COUNT);
     a.victims = T.victims[0] + Math.floor(arcsRoll(a, 'vitimas') * (T.victims[1] - T.victims[0] + 1));
     a.saved = Math.round(a.victims * Math.min(0.9, a.prep.length * T.savedPctPerPrep));
@@ -7709,23 +7965,32 @@
     const m = window.UVP_MYSTERY_ENGINE.openMystery({ question: arcText(t.mystery, f), publicKnowledge: 'O Governo diz que foi o bando. Quem estava lá não tem tanta certeza.', authorTruth: c.name + ' ' + t.truth + ', para ' + CONSPIRATOR_DATA.motives.find(x => x.id === c.motiveId).text + '.', links: [a.catastropheEntryId, c.entryId], sea: st.region });
     a.mysteryId = m.mysId;
     arcsMark(a, 'C8', 'Alguém sabe quem fez isso.', tx, a.rootCauseId);
+    if (a.far) {
+      // Longe do bando: a ilha cai de uma vez, e a notícia ainda vai achar o navio.
+      if (t.destroysIsland) arcsIslandFalls(a);
+      arcsSetPhase(a, 'longe');
+      return;
+    }
     arcsSetPhase(a, 'crise');
     if (state.meta) state.meta.objective = arcDef('arc5').objective;
     arcsJournal(day, arcText(t.event, f));
     a.notes.push(arcText(t.event, f), 'Antes de a poeira baixar, ' + c.name + ' já aponta para o navio do bando. As pranchas do Governo sobem, e muita gente fica no cais.');
   }
 
+  /** O texto do ato: longe do palco, algumas saídas são outras. */
+  function arcsActText(a, act) { return a.siege ? Object.assign({}, act, ARC_FAR_ACTS[act.id] || {}) : act; }
+
   /** Saídas do clímax que valem agora. */
   function arcsActsNow(a) {
     const f = arcsFields(a);
-    return climaxActsFor(a.typeId).filter(x => x.id !== 'enfrentar' || !npcIsDead(a.conspirator.npcId)).map(x => ({ id: x.id, label: arcText(x.label, f) }));
+    return climaxActsFor(a.typeId).filter(x => x.id !== 'enfrentar' || !npcIsDead(a.conspirator.npcId)).map(x => ({ id: x.id, label: arcText(arcsActText(a, x).label, f) }));
   }
 
   /** C3: o que o capitão escolheu. Qualquer saída é um ato contra o Governo; muda qual. */
   function arcsDoAct(a, actId, tx) {
-    const act = ARC_CLIMAX_ACTS.find(x => x.id === actId);
+    const act = arcsActText(a, ARC_CLIMAX_ACTS.find(x => x.id === actId));
     const f = arcsFields(a);
-    const st = a.stage;
+    const st = arcsPlace(a);
     a.act = act.id;
     if (act.custody) a.custody = true;
     const deed = recordDeedBody({ kind: 'ato-contra-governo', code: st.code, region: st.region, island: st.name, rank: 'S', key: 'arco5', verdade: 'O capitão ' + captainDisplayName() + ' ' + arcText(act.deed, f) + '.' }, tx);
@@ -7739,6 +8004,22 @@
     a.pendingThird = r.tied.length ? r.tied.map(m => m.id) : null;
     if (!a.pendingThird) arcsDeclare(a, tx);
     return arcText(act.prose, f);
+  }
+
+  /** Com um nome só no cartaz, a frase muda. */
+  function arcsPostersLine(n) { return n === 1 ? 'o cartaz' : n === 2 ? 'os dois cartazes' : 'os três cartazes'; }
+
+  /**
+   * Não responder: a crise espera, e o capitão cuida dos seus. Se ele continua calado quando a ordem de
+   * rendição chega, ficar de pé já é o ato. Ninguém escolhe por ele: ação livre não conta aqui.
+   */
+  function arcsHoldStill() {
+    return arcsAct('não responder', (a) => (a.phase === 'crise' ? null : 'Ninguém está cobrando resposta agora.'), (a, tx) => {
+      a.holds = (Number(a.holds) || 0) + 1;
+      if (a.holds < ARC_TUNING.holdsToAct) return { ok: true, acted: false, prose: 'O capitão vira as costas para o oficial e vai ver quem do bando está machucado. O oficial manda chamar mais gente.', note: 'O bando não respondeu ao Governo.' };
+      const prose = arcsDoAct(a, 'silencio', tx);
+      return { ok: true, acted: true, prose: prose + (a.pendingThird ? '' : ' ' + arcsDeclaredLine(a)), note: 'Ato contra o Governo Mundial: desobedeceu à ordem de rendição.' };
+    });
   }
 
   function arcsClimax(actId) {
@@ -7777,7 +8058,7 @@
     const a = arcsState();
     const day = livingDay();
     let p = posterList(L).find(x => x.alvo === alvo);
-    if (!p) p = issuePoster(alvo, name, valor, rank, a.stage.region, day, tx);
+    if (!p) p = issuePoster(alvo, name, valor, rank, arcsPlace(a).region, day, tx);
     else if (valor > p.valor) {
       p.valorAntigo = p.valor;
       p.valor = valor;
@@ -7796,7 +8077,8 @@
   function arcsDeclare(a, tx) {
     const L = ensureLiving();
     const day = livingDay();
-    const st = a.stage;
+    const st = arcsPlace(a);
+    const path = arcsPath(a);
     const crime = arcText(arcsType(a).crime, arcsFields(a));
     const crew = state.crew || [];
     const byId = (id) => crew.find(m => m && m.id === id) || null;
@@ -7815,7 +8097,7 @@
     cp.alcunha = a.nickname;
     if (right) arcsWritePoster('crew:' + right.id, right.name, b.rightHand, arcsMemberRank(right), crime, tx);
     if (third) arcsWritePoster('crew:' + third.id, third.name, b.third, arcsMemberRank(third), crime, tx);
-    b.others.forEach(o => arcsWritePoster('crew:' + o.id, byId(o.id).name, o.bounty, arcsMemberRank(byId(o.id)), 'Navega com o bando procurado por ' + st.name + '.', tx));
+    b.others.forEach(o => arcsWritePoster('crew:' + o.id, byId(o.id).name, o.bounty, arcsMemberRank(byId(o.id)), 'Navega com o bando procurado por ' + a.stage.name + '.', tx));
     const c4 = arcsMark(a, 'C4', 'O capitão agora é ' + a.nickname + '.', tx, a.milestones.C3.causeId);
     publishNews({ tipo: 'alcunha-nova', code: st.code, aboutPlayer: true, rank: 'S', cartazes: a.supernovas.map(s => (posterList(L).find(p => p.alvo === s.alvo) || {}).id).filter(Boolean), envolvidos: a.supernovas.map(s => s.alvo), headline: 'Governo dá nome ao culpado: ' + a.nickname, valor: cp.valor, fields: playerNewsFields(st.region, st.name), verdade: a.milestones.C3.text });
 
@@ -7827,9 +8109,10 @@
     const tier = pro50BountyResponseTier(playerTotalBounty());
     HUNTING_FACTIONS.forEach(fac => L.hunts.push({ id: 'cacada-arco5-' + fac, fac, target: 'crew:PLAYER', region: st.region, fromDay: day, untilDay: day + ARC_TUNING.huntDays - 1, tier }));
     L.blockades.push({ id: 'bloqueio-arco5', fac: 'fac-mar', region: st.region, fromDay: day, untilDay: day + ARC_TUNING.blockadeDays - 1 });
-    adjustFactionHeat('fac-mar', 2, 'caça ao bando de ' + st.name);
+    adjustFactionHeat('fac-mar', 2, 'caça ao bando de ' + a.stage.name);
     addRegionHeat('fac-mar', st.region, 2);
-    arcsMark(a, 'C6', 'A Marinha fecha o mar e os caçadores põem preço na rota.', tx, c4);
+    Object.keys(path.rep).forEach(fac => changePlayerRep(fac, path.rep[fac], 'os cartazes de ' + a.stage.name));
+    arcsMark(a, 'C6', path.reaction, tx, c4);
   }
 
   /** O bando do capitão na lista da Pior Geração; os cartazes são os donos do valor. */
@@ -7838,7 +8121,7 @@
     if (!Array.isArray(state.supernovaCrews)) state.supernovaCrews = [];
     let rec = state.supernovaCrews.find(c => c && c.player);
     if (!rec) {
-      rec = { id: 'sn-player', player: true, ship: (state.meta && state.meta.shipName) || 'Navio do bando', motto: 'Culpados pelo que não fizeram, procurados pelo que fizeram.', background: 'Entrou na Pior Geração depois da tragédia de ' + a.stage.name + '.', progressPct: 60, evolutionStage: 'Procurados pelo Governo', historyLog: [{ day: livingDay(), text: 'O Governo publicou os três cartazes.' }] };
+      rec = { id: 'sn-player', player: true, ship: (state.meta && state.meta.shipName) || 'Navio do bando', motto: arcsPath(a).motto, background: 'Entrou na Pior Geração depois da tragédia de ' + a.stage.name + '.', progressPct: 60, evolutionStage: 'Procurados pelo Governo', historyLog: [{ day: livingDay(), text: 'O Governo publicou ' + arcsPostersLine(a.supernovas.length) + '.' }] };
       state.supernovaCrews.push(rec);
     }
     const isl = islandByCode(state.islandCode);
@@ -7855,14 +8138,14 @@
   /** Neste momento o bando sai mesmo com o porto fechado pelo tempo (paga no casco). */
   function arcsRunsStorm() {
     const a = arcsState();
-    return Boolean(a && a.stage && (a.phase === 'crise' || a.phase === 'fuga') && a.stage.code === state.islandCode);
+    return Boolean(a && a.stage && (a.phase === 'crise' || a.phase === 'fuga') && arcsPlace(a).code === state.islandCode);
   }
 
-  /** Gancho da partida: sair do palco é a fuga; sair antes adia a catástrofe. */
+  /** Gancho da partida: sair do cerco é a fuga; sair antes deixa a tragédia acontecer sem o bando. */
   function arcsOnDepart(toCode, tx) {
     const a = arcsState();
-    if (!a || !a.stage || a.stage.code !== state.islandCode) return;
-    if (a.phase === 'chegada' || a.phase === 'escalada') arcsPostpone(a);
+    if (!a || !a.stage || arcsPlace(a).code !== state.islandCode) return;
+    if (a.phase === 'chegada' || a.phase === 'escalada') arcsLeaveEarly(a, livingDay());
     else if (a.phase === 'crise' || a.phase === 'fuga') arcsLeaveStage(a, toCode, tx);
   }
 
@@ -7877,38 +8160,57 @@
     const T = ARC_TUNING.escape;
     const rival = state.rivalCrew && state.rivalCrew.met && !(a.usedConspirators || []).includes(state.rivalCrew.captainNpcId) ? state.rivalCrew : null;
     const rel = rival && T.hullWear[rival.estado] !== undefined ? rival.estado : 'rival';
-    const storm = weatherIn(a.stage.region).closesPort;
-    const wear = T.hullWear[rel] + (storm ? T.stormExtraWear : 0);
+    const storm = weatherIn(arcsPlace(a).region).closesPort;
+    // Quem se escondeu espera o cerco afrouxar, mas alguém acaba vendo: casco melhor, captura mais provável.
+    const hid = Number(a.hidden) || 0;
+    const wear = Math.max(0, T.hullWear[rel] - hid * ARC_TUNING.hide.hullSaved) + (storm ? T.stormExtraWear : 0);
     window.UVP_CRAFT_ENGINE.applyWear('hull', wear);
     const free = arcsFreeCrew();
     const rnd = npcRng(arcsSeed(a, 'fuga'));
     const hurt = pickOne([{ name: 'Capitão' }].concat(free), rnd);
     addInjury(hurt.name, 'Queimadura da fuga', { days: T.injuryDays[0] + Math.floor(rnd() * (T.injuryDays[1] - T.injuryDays[0] + 1)), part: 'braço', severity: 'moderada', cause: 'ARC5_ESCAPE' });
     const pool = free.filter(m => !a.supernovas.some(s => s.id === m.id));
-    if (free.length + 1 >= T.captureMinCrew && pool.length && rnd() * 100 < T.capturePct[rel]) arcsCapture(a, pickOne(pool, rnd), tx);
+    if (free.length + 1 >= T.captureMinCrew && pool.length && rnd() * 100 < T.capturePct[rel] + hid * ARC_TUNING.hide.capturePct) arcsCapture(a, pickOne(pool, rnd), tx);
     a.escape = { day: livingDay(), toCode: toCode || null, relation: rel, wear, hurt: hurt.name, storm: Boolean(storm) };
     const helped = rival && rel === 'aliada' ? rival.name + ' abriu caminho com fogo de cobertura. ' : rival && rel === 'inimiga' ? rival.name + ' mostrou à Marinha por onde o bando ia passar. ' : '';
     const name = hurt.name === 'Capitão' ? captainDisplayName() : hurt.name;
-    const text = helped + 'O casco abriu, e ' + name + ' saiu com o braço queimado.' + (a.captured ? ' ' + a.captured.name + ' ficou para trás, na mão da Marinha.' : '');
+    const text = helped + (hid ? 'O bando saiu do esconderijo no escuro. ' : '') + 'O casco abriu, e ' + name + ' saiu com o braço queimado.' + (a.captured ? ' ' + a.captured.name + ' ficou para trás, na mão da Marinha.' : '');
     arcsMark(a, 'C7', text, tx, a.milestones.C6.causeId);
     arcsJournal(livingDay(), text);
     a.notes.push(text);
     // A ilha que cai termina de cair com o bando já longe: ninguém volta, e quem viveu vai para outro porto.
     const type = arcsType(a);
-    if (type && type.destroysIsland) {
-      const fall = window.UVP_CAUSALITY_ENGINE.executeIslandDestruction({ locId: placeKey(atlasIsland(a.stage.code)), causeText: type.label, worldDay: livingDay(), headline: false });
-      if (!fall.ok) throw new Error(fall.error || 'A ilha não caiu.');
+    if (type && type.destroysIsland && !a.far) {
+      arcsIslandFalls(a);
       a.notes.push('Na popa, o resto de ' + a.stage.name + ' desce para o mar sem pressa, telhado por telhado.');
     }
     arcsSetPhase(a, 'eco');
   }
 
+  function arcsIslandFalls(a) {
+    const fall = window.UVP_CAUSALITY_ENGINE.executeIslandDestruction({ locId: placeKey(atlasIsland(a.stage.code)), causeText: arcsType(a).label, worldDay: livingDay(), headline: false });
+    if (!fall.ok) throw new Error(fall.error || 'A ilha não caiu.');
+  }
+
+  /** Esperar o cerco afrouxar dentro da ilha, em vez de sair já (C7). */
+  function arcsHide() {
+    return arcsAct('esconder', (a) => {
+      if (a.phase !== 'fuga') return 'Não há de que se esconder agora.';
+      if (a.pendingThird) return 'O fotógrafo do Governo ainda está no cais.';
+      return (Number(a.hidden) || 0) >= ARC_TUNING.hide.max ? 'Já revistaram todas as casas; não há mais onde ficar.' : null;
+    }, (a) => {
+      a.hidden = (Number(a.hidden) || 0) + 1;
+      return { ok: true, prose: ['Uma velha abre o porão e não pergunta nada. Lá em cima, botas passam a noite inteira.', 'O bando troca de telhado antes do sol. Um dos navios do bloqueio desiste e vai procurar em outra baía.', 'A comida acaba, e um cachorro late na hora errada. Mais uma noite aqui e alguém entrega o bando.'][a.hidden - 1], note: 'Escondidos: ' + a.hidden + ' de ' + ARC_TUNING.hide.max + '. O bloqueio afrouxa, e o risco de captura sobe.' };
+    });
+  }
+
   /** Alguém fica preso: continua no bando e guarda a função até o resgate. */
   function arcsCapture(a, m, tx) {
     const seed = arcsSeed(a, 'prisao');
-    const from = islandPosition(a.stage.code);
-    const inRegion = (r) => islandsOfRegion(r).filter(i => !i.rumorOnly && i.code !== a.stage.code && controllerOf(i.code).fac === 'fac-mar');
-    let pool = inRegion(a.stage.region);
+    const at = arcsPlace(a);
+    const from = islandPosition(at.code);
+    const inRegion = (r) => islandsOfRegion(r).filter(i => !i.rumorOnly && i.code !== a.stage.code && i.code !== at.code && controllerOf(i.code).fac === 'fac-mar');
+    let pool = inRegion(at.region);
     if (!pool.length) pool = inRegion('Grand Line');
     if (!pool.length) return;
     const near = pool.slice().sort((x, y) => Math.abs(islandPosition(x.code) - from) - Math.abs(islandPosition(y.code) - from)).slice(0, 5);
@@ -7931,11 +8233,11 @@
     return { ok: true, voyage: r.voyage, prose: 'O bando corta as amarras a facão. A proa aponta para ' + r.voyage.toName + ', com o céu vermelho na popa.', note: 'Fuga: casco -' + a.escape.wear + ', ferimento em ' + a.escape.hurt + '.' + (a.captured ? ' ' + a.captured.name + ' preso em ' + a.captured.place + '.' : '') };
   }
 
-  /** Dias depois: o jornal conta três cartazes, e alguém distribui um papel com outra versão. */
+  /** Dias depois: o jornal conta os cartazes, e alguém distribui um papel com outra versão. */
   function arcsEcho(a, tx) {
     const st = a.stage;
     const base = { code: st.code, aboutPlayer: true, fields: playerNewsFields(st.region, st.name), envolvidos: ['crew:capitao'] };
-    publishNews(Object.assign({}, base, { tipo: 'catastrofe-eco', rank: 'S', verdade: 'O bando entrou na Pior Geração.' }));
+    publishNews(Object.assign({}, base, a.supernovas.length === 3 ? {} : { headline: 'A Pior Geração tem mais um nome: ' + a.nickname, subtitulo: arcsPostersLine(a.supernovas.length) + (a.supernovas.length === 1 ? ' novo já está' : ' novos já estão') + ' nos murais de todos os mares.' }, { tipo: 'catastrofe-eco', rank: 'S', verdade: 'O bando entrou na Pior Geração.' }));
     publishNews(Object.assign({}, base, { tipo: 'catastrofe-panfleto', rank: 'B', verdade: 'Alguém em ' + st.name + ' não acredita no Governo.' }));
     arcsSetPhase(a, null);
     arcsComplete(a, 'arc5', tx);
@@ -7975,7 +8277,7 @@
 
   /** De onde pode vir uma pista nesta ilha (uma vez por fonte). */
   function arcsTruthSource(a, here) {
-    if (!here || !a.mysteryId || a.truth.done || a.phase === 'crise' || a.phase === 'fuga') return null;
+    if (!here || !a.mysteryId || a.truth.done || a.phase === 'crise' || a.phase === 'fuga' || a.phase === 'longe') return null;
     const w = a.witness;
     const wn = w ? findKnownNpc(w.npcId) : null;
     if (wn && npcLives(wn) && (wn.islandCode || w.code) === here.code && !a.truth.used.testemunha) return { source: 'testemunha', label: 'Perguntar a ' + w.name + ' o que viu naquela noite' };
@@ -8046,6 +8348,9 @@
     const a = arcsState() || (arcsReady() ? arcsCreate() : null);
     if (!a) return [];
     arcsEvaluate(a, tx);
+    // Desde quando o bando está neste porto: quem fica muito tempo não quer ser empurrado.
+    const berth = arcsHere();
+    if (berth && (!a.harbor || a.harbor.code !== berth.code)) a.harbor = { code: berth.code, scene: sceneNumber };
     if (a.current === 'arc5') arcs5Scene(a, sceneNumber, tx);
     else {
       const line = arcsPlantNext(a, sceneNumber, tx);
@@ -8076,17 +8381,19 @@
     const a = arcsState();
     if (!a || !a.current) return null;
     const here = arcsHere();
-    const out = { arc: a.current, phase: a.phase, replace: false, conspirator: a.conspirator ? a.conspirator.name : null };
+    const out = { arc: a.current, phase: a.phase, far: Boolean(a.siege), replace: false, conspirator: a.conspirator ? a.conspirator.name : null };
     if (!here) return out;
     if (a.phase === 'crise') {
       out.replace = true;
       out.acts = arcsActsNow(a);
+      out.hold = { standing: (Number(a.holds) || 0) + 1 >= ARC_TUNING.holdsToAct };
       return out;
     }
     if (a.phase === 'fuga') {
       out.replace = true;
       if (a.pendingThird) out.third = a.pendingThird.map(id => ({ id, name: ((state.crew || []).find(m => m.id === id) || {}).name || id }));
       else out.escape = suggestDestinations(8).filter(d => d.code !== here.code).slice(0, 3).map(d => ({ code: d.code, name: d.name }));
+      if (!a.pendingThird && (Number(a.hidden) || 0) < ARC_TUNING.hide.max) out.hide = true;
       return out;
     }
     const c = a.contract;
@@ -8097,7 +8404,8 @@
       const n = Number(sceneNumber) || 0;
       if (a.arcs.arc5 && a.arcs.arc5.status === 'ativo') { /* eco: só as pistas e o resgate */ }
       else {
-        const dest = n % ARC_TUNING.voyageHintEveryScenes === 0 && !weatherHere().closesPort ? arcsNextDestination(a) : null;
+        const stay = a.harbor && a.harbor.code === here.code && n - a.harbor.scene > ARC_TUNING.voyageHintPatience;
+        const dest = n % (stay ? ARC_TUNING.voyageHintRareEvery : ARC_TUNING.voyageHintEveryScenes) === 0 && !weatherHere().closesPort ? arcsNextDestination(a) : null;
         if (dest) out.voyage = { code: dest.code, name: dest.name };
         if (n % ARC_TUNING.memberDeedEveryScenes === 1) {
           const free = arcsFreeCrew().filter(m => (memberClass(m) || {}).classId === 'combatente' || m.combatant);
@@ -8143,6 +8451,7 @@
       const day = livingDay();
       if (choice === 'recusar') {
         c.status = 'recusado';
+        arcsAddFact(a, 'recusa', 'O bando recusou um serviço em ' + c.fromName + ' (' + model.title.toLowerCase() + ').', c.fromName, { id: 'FATO-RECUSA' });
         return { ok: true, status: c.status, prose: 'A proposta volta para o bolso de quem trouxe. No fim do dia, outro barco aceita.', note: 'Serviço recusado: ' + c.title + '.' };
       }
       if (choice === 'aceitar') {
@@ -8204,16 +8513,19 @@
     const a = arcsEnsure();
     if (!a) return null;
     const def = arcDef(a.current);
-    const c1 = Boolean(a.milestones.C1);
+    // Longe do palco, o bando só sabe quando o jornal chega.
+    const c1 = Boolean(a.milestones.C1) && !(a.phase === 'longe');
+    const path = arcsPath(a);
     return {
       current: a.current, name: def ? def.name : '', question: def ? def.question : '', objective: def && !(def.fixed && !c1) ? def.objective : '',
-      phase: a.phase, waiting: Boolean(a.arcs.arc5 && a.arcs.arc5.status === 'esperando'),
+      path: { id: path.id, label: path.label }, far: Boolean(a.siege), place: a.siege ? a.siege.name : (a.stage ? a.stage.name : ''),
+      phase: a.phase === 'longe' ? null : a.phase, waiting: Boolean(a.arcs.arc5 && a.arcs.arc5.status === 'esperando'),
       arcs: ARC_DEFS.filter(d => a.arcs[d.id]).map(d => Object.assign({ id: d.id, name: d.name }, a.arcs[d.id])),
       contract: a.contract ? { title: a.contract.title, status: a.contract.status, toName: a.contract.toName, payout: a.contract.payout } : null,
       stage: a.stage && (a.seeds['S4-b'] || c1) ? Object.assign({}, a.stage) : null,
       milestones: c1 ? ARC5_MILESTONES.map(m => ({ id: m.id, label: m.label, done: Boolean(a.milestones[m.id]), day: a.milestones[m.id] ? a.milestones[m.id].day : null, text: a.milestones[m.id] ? a.milestones[m.id].text : '' })) : [],
-      proofs: a.proofs.map(p => p.proof), nickname: a.nickname, supernovas: a.supernovas ? a.supernovas.map(s => Object.assign({}, s, { bounty: arcsPosterValue(s.alvo) })) : [],
-      captured: a.captured ? Object.assign({}, a.captured) : null, truth: { done: a.truth.done, clues: a.truth.score, needed: ARC_TUNING.truthCluesNeeded, mysteryId: a.mysteryId },
+      proofs: c1 ? a.proofs.map(p => p.proof) : [], nickname: a.nickname, supernovas: a.supernovas ? a.supernovas.map(s => Object.assign({}, s, { bounty: arcsPosterValue(s.alvo) })) : [],
+      captured: a.captured ? Object.assign({}, a.captured) : null, truth: { done: a.truth.done, clues: a.truth.score, needed: ARC_TUNING.truthCluesNeeded, mysteryId: c1 ? a.mysteryId : null },
       feats: Object.assign({}, a.feats), log: a.log.slice(0, 8)
     };
   }
@@ -8223,10 +8535,11 @@
     const a = arcsState();
     if (!a || !a.current) return '';
     const def = arcDef(a.current);
+    if (a.phase === 'crise' && a.siege) return 'Em ' + a.siege.name + ', o jornal culpa o bando por uma tragédia em ' + a.stage.name + ', onde ele nem estava.';
     if (a.phase === 'crise') return 'A ilha de ' + a.stage.name + ' vive uma tragédia, e o Governo culpa o bando: ' + arcsType(a).debris + '.';
-    if (a.phase === 'fuga') return 'O bando é caçado em ' + a.stage.name + ' pela tragédia que não causou e precisa sair.';
+    if (a.phase === 'fuga') return 'O bando é caçado em ' + arcsPlace(a).name + ' pela tragédia que não causou e precisa sair.';
     if (a.nickname) return 'O Governo chama o capitão de ' + a.nickname + '; o bando está na Pior Geração.';
-    if (a.current === 'arc5') return a.phase ? 'Em ' + a.stage.name + ', a vida segue em paz, mas há gente fardada demais.' : 'O bando navega com o jornal de olho nele.';
+    if (a.current === 'arc5') return a.phase && a.phase !== 'longe' ? 'Em ' + a.stage.name + ', a vida segue em paz, mas há gente fardada demais.' : 'O bando navega com o jornal de olho nele.';
     return def.summary;
   }
 
@@ -8243,6 +8556,8 @@
     voyage: arcsVoyage,
     prepare: arcsPrepare,
     climax: arcsClimax,
+    holdStill: arcsHoldStill,
+    hide: arcsHide,
     chooseThird: arcsChooseThird,
     escape: arcsEscape,
     rescue: arcsRescue,

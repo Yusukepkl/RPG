@@ -65,7 +65,7 @@ function renderArc1Card() {
         ${st.milestones.map(m => `<li class="${m.done ? 'text-emerald-200' : 'text-slate-400'}">${m.done ? '✓' : '○'} ${esc(m.label)}${m.done && m.text ? ` <span class="text-slate-500">· ${esc(m.text)}</span>` : ''}</li>`).join('')}
       </ul>
       <div class="flex flex-wrap gap-x-4 gap-y-1 border-t border-slate-800/80 pt-1.5 text-[11px]">
-        ${st.antagonist ? `<span><strong class="text-rose-300">Quem manda no cais:</strong> ${esc(st.antagonist.name)}${st.antagonist.beaten ? ' (vencido)' : ''}</span>` : '<span class="text-slate-500">Ninguém mostrou a cara ainda no cais.</span>'}
+        ${st.antagonist ? `<span><strong class="text-rose-300">Quem manda no cais:</strong> ${esc(st.antagonist.name)}${st.antagonist.beaten ? ` (${esc(st.antagonist.howLabel)})` : ''}</span>` : '<span class="text-slate-500">Ninguém mostrou a cara ainda no cais.</span>'}
         ${st.rival && st.rival.met ? `<span><strong class="text-amber-300">${esc(st.rival.name)}:</strong> ${esc(rivalLabel)}</span>` : '<span class="text-slate-500">O bando rival ainda não apareceu.</span>'}
       </div>
     </div>`;
@@ -73,7 +73,7 @@ function renderArc1Card() {
 
 /**
  * Cartão dos arcos 2 a 5 na aba Jogar: a pergunta do arco, o rumo, o serviço em aberto, quem está
- * preso e, depois da catástrofe, os marcos, a alcunha e os três cartazes. Só leitura (UVP_ARCS.status).
+ * preso e, depois da catástrofe, os marcos, a alcunha e os cartazes. A fama do bando sai do que ele fez. Só leitura (UVP_ARCS.status).
  */
 function renderArcsCard() {
   const A = (typeof window !== 'undefined') ? window.UVP_ARCS : null;
@@ -82,10 +82,10 @@ function renderArcsCard() {
   const num = { arc2: '2', arc3: '3', arc4: '4', arc5: '5' }[st.current] || '';
   const ended = st.arcs.some(a => a.id === 'arc5' && a.status === 'concluido');
   const alarm = st.phase === 'crise' || st.phase === 'fuga';
-  const phaseLabel = { chegada: 'Algo está calmo demais', escalada: 'Sinais estranhos', crise: 'A ilha está caindo', fuga: 'O bando é caçado', eco: 'O jornal ainda não parou' }[st.phase] || '';
-  const contractLabel = { oferecido: 'proposta na mesa', aceito: 'a caminho', entregue: 'entregue', recusado: 'recusado' };
+  const phaseLabel = st.far && st.phase === 'crise' ? 'O jornal culpa o bando' : { chegada: 'Algo está calmo demais', escalada: 'Sinais estranhos', crise: 'A ilha está caindo', fuga: 'O bando é caçado', eco: 'O jornal ainda não parou' }[st.phase] || '';
+  const contractLabel = { oferecido: 'proposta na mesa', aceito: 'a caminho', entregue: 'entregue', recusado: 'recusado', ignorado: 'ficou sem resposta' };
   const done = st.milestones.filter(m => m.done).length;
-  const facts = [];
+  const facts = [`<span><strong class="text-amber-300">Fama do bando:</strong> ${esc(st.path.label)}</span>`];
   if (st.contract) facts.push(`<span><strong class="text-amber-300">Serviço:</strong> ${esc(st.contract.title)} (${esc(contractLabel[st.contract.status] || st.contract.status)}${st.contract.status === 'aceito' ? ', entrega em ' + esc(st.contract.toName) : ''})</span>`);
   if (st.captured && st.captured.status === 'preso') facts.push(`<span><strong class="text-rose-300">Preso:</strong> ${esc(st.captured.name)}, em ${esc(st.captured.place)}</span>`);
   if (st.truth.done) facts.push('<span><strong class="text-emerald-300">A verdade:</strong> provada pelo bando</span>');
@@ -163,7 +163,7 @@ function renderWorstGenerationCard() {
       <div class="flex flex-wrap items-center justify-between gap-2">
         <div class="min-w-0">
           <h3 class="font-display text-base font-bold text-amber-200">A Pior Geração</h3>
-          <p class="text-[11px] text-slate-300">${wg.player ? 'O Governo pôs três nomes do seu bando nesta lista.' : 'Ninguém começa aqui. Um bando entra pelo que faz contra o Governo Mundial.'}</p>
+          <p class="text-[11px] text-slate-300">${wg.player ? 'O Governo pôs o seu bando nesta lista.' : 'Ninguém começa aqui. Um bando entra pelo que faz contra o Governo Mundial.'}</p>
         </div>
         <span class="pill bg-amber-500/20 text-amber-200">${total} tripulações</span>
       </div>
