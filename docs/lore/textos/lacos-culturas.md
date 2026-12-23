@@ -88,3 +88,80 @@
 **Troca:** Corsários compram capas enceradas, café forte e seguros na Balança de Prata; portos recebem carga de outros mares.
 **Pelas costas:** "No Porto de Cobre, metade quer te prender e a outra metade quer cobrar seguro do roubo."
 **Cena de porto:** Na garoa da Baía da Gárgula, um capitão corsário compra três capas enceradas enquanto um engraxate avisa que a guarda vem dobrando a esquina.
+
+## Clãs de Selos × Conventos de Barreiras
+**Tom:** aliança
+**Motivo:** O Selo Shinobi contém maldições com preparo e contato, o que levou clãs e conventos a trocarem técnicas de contenção no Portal.
+**Troca:** Clãs vendem papel resistente e tinta seca; conventos trocam sinos de vigília e avisos de surtos no West Blue.
+**Pelas costas:** "Eles gastam dez páginas de voto para fazer o que um selo limpo resolve em dois traços."
+**Cena de porto:** No Escolho dos Sete Selos, uma noviça de barreiras segura a lanterna enquanto um papeleiro de Névoa-Tinta troca uma tira rasgada pela ventania.
+
+## Clãs de Selos × Reinos de Grimórios
+**Tom:** desconfiança
+**Motivo:** Bibliotecas da Grand Line compraram pergaminhos roubados de clãs do norte sem checar a procedência.
+**Troca:** Clãs compram couro de encadernação e cola fina; torres compram pincéis de areia das Dunas e tintas à prova de mar.
+**Pelas costas:** "Mago de torre coleciona segredo alheio como se fosse bicho em vidro."
+**Cena de porto:** Na Escarpa das Três Bibliotecas, um escriba do Sol Selado examina a lombada de um livro usado procurando marcas de clã antigo.
+
+## Clãs de Selos × Dojôs da Lâmina Espiritual
+**Tom:** respeito
+**Motivo:** Dividem o frio do North Blue há gerações e respeitam o silêncio um do outro nas travessias de neblina.
+**Troca:** Clãs compram lâminas curtas de têmpera fria; dojôs compram papel fino de lanternas e ervas da Folha Fria.
+**Pelas costas:** "Gente de selo some antes do chá esfriar, mas nunca quebra a palavra dada na neve."
+**Cena de porto:** Na Ponte da Geada Cinzenta, um barqueiro de selos e um afiador da Forja Silenciosa dividem caldo quente esperando a névoa levantar.
+
+## Clãs de Selos × Guildas de Caçadores
+**Tom:** desconfiança
+**Motivo:** Caçadores de contrato já aceitaram serviço de nobres para mapear canais escondidos do Arquipélago de Névoa-Tinta.
+**Troca:** Clãs usam o correio neutro da Cruz de Sal para cartas seladas; guildas compram pílulas de vigília e tintas raras.
+**Pelas costas:** "Caçador vende até o mapa da casa da própria mãe se a balança pender."
+**Cena de porto:** No Porto da Cruz de Sal, uma mensageira da guilda entrega um tubo lacrado a um vigia da Folha Fria sem perguntar o nome dele.
+
+## Clãs de Selos × Serras da Respiração
+**Tom:** respeito
+**Motivo:** Um casamento antigo entre uma curandeira da Folha Fria e um ferreiro do sul abriu troca direta de ervas e carvão.
+**Troca:** Clãs compram sachês de glicínia e aço solar fino; serras compram pomadas de queimadura e papel resistente a umidade.
+**Pelas costas:** "Pessoal das serras treina até perder o fôlego, mas sabe guardar segredo de trilha."
+**Cena de porto:** Na Encosta da Chama e do Veneno, duas curandeiras comparam receitas de pomada enquanto secam raízes perto da fornalha.
+
+## Clãs de Selos × Ilhas-Templo de Ki
+**Tom:** comércio
+**Motivo:** Rotas entre o North Blue e as Ilhas do Céu trouxeram troca regular de seda leve e papel fino.
+**Troca:** Clãs compram seda celeste para velas discretas; templos compram pincéis, ervas de inverno e papel de registro de torneio.
+**Pelas costas:** "Lutador de ki grita o nome do golpe antes de bater — ótimo para quem prefere ouvir de longe."
+**Cena de porto:** Em Nuvem-de-Âmbar, um mensageiro de selos amarra tubos de papel no cesto de um balão de carga antes da descida.
+
+## Clãs de Selos × Fortalezas do Ferro Negro
+**Tom:** rixa
+**Motivo:** Companhias mercenárias do North Blue já invadiram a Ponte da Geada Cinzenta cobrando pedágio de balsas civis.
+**Troca:** Clãs compram ferro bruto da Mina do Velho Ferro; fortalezas compram remédios de queimadura e mapas de degelo.
+**Pelas costas:** "Mercenário do ferro acha que peso de armadura substitui olho aberto na névoa."
+**Cena de porto:** Na Ponte da Geada Cinzenta, dois vigias de selos encaram soldados do Falcão de Gelo enquanto a balsa encosta no gelo.
+
+## Clãs de Selos × Oficinas da Troca
+**Tom:** comércio
+**Motivo:** Alquimistas livres do Oásis de Marfim e escribas das Dunas trocam técnicas de tinta mineral e conservação de água.
+**Troca:** Clãs compram prensas de latão e engrenagens de balsa; oficinas compram papel de registro e ervas medicinais.
+**Pelas costas:** "Alquimista desenha bonito no chão, mas trava inteiro quando o vento apaga o giz."
+**Cena de porto:** No Oásis de Marfim, um piloto fluvial das Dunas negocia um lote de gesso seco em troca de sacos de pílulas de gengibre.
+
+## Clãs de Selos × Atóis dos Despertos
+**Tom:** respeito
+**Motivo:** Batedores de Névoa-Tinta já esconderam famílias de jovens despertos nos canais fechados quando navios de caçadores passaram pelo norte.
+**Troca:** Clãs compram redes fortes e peixe seco; atóis compram papel, tinta escolar e alertas de patrulhas navais.
+**Pelas costas:** "Morador de atol desconfia de todo mundo, mas nunca esquece quem abriu a porta na chuva."
+**Cena de porto:** No Refúgio de Raiz-Dura, uma professora recebe um pacote de cadernos costurados trazido por um barqueiro silencioso do norte.
+
+## Clãs de Selos × Portos de Detetives
+**Tom:** rixa
+**Motivo:** Cartéis do West Blue tentaram falsificar selos de carga de Névoa-Tinta, e vigias urbanos ainda confundem batedores com espiões.
+**Troca:** Clãs compram capas enceradas da Baía da Gárgula; portos compram tintas difíceis de falsificar para apólices de seguro.
+**Pelas costas:** "Detetive de porto passa a noite no telhado e ainda cai na primeira cortina de fumaça."
+**Cena de porto:** No Porto de Cobre, uma arquivista confere o selo de tinta de um mercador da Folha Fria sob a luz do lampião.
+
+## Conventos de Barreiras × Reinos de Grimórios
+**Tom:** desconfiança
+**Motivo:** Nobres magos da Grand Line já compraram objetos amaldiçoados como troféu de salão, obrigando conventos a limpar o estrago depois.
+**Troca:** Conventos compram pergaminho grosso e encadernação de registros; torres compram sinos de vigília e chá calmante.
+**Pelas costas:** "Mago de torre abre livro velho sem checar o lacre e depois corre chamar freira."
+**Cena de porto:** Na Escarpa das Três Bibliotecas, uma enviada do Cais Branco inspeciona um baú recém-chegado antes de liberar a entrada na torre.
