@@ -954,6 +954,8 @@
     const locId = String(p.locId || 'LOC-002').toUpperCase();
     const day = typeof p.worldDay === 'number' ? p.worldDay : currentDay();
 
+    const blocked = playerGate('naval_attack', { defenderId: p.defenderId || 'NPC-004' });
+    if (blocked) return blocked;
     return runTransaction({
       name: 'Ataque Naval contra ' + orgId,
       idempotencyKey: p.idempotencyKey || null,
@@ -1731,8 +1733,7 @@
     const v6 = s && s.enginesV6 ? s.enginesV6 : getV6Safe();
     const voyage = v6 && v6.voyage ? v6.voyage : null;
     const activeVoyage = Boolean(voyage && voyage.active && typeof voyage.active === 'object');
-    const mode = (s && s.meta && s.meta.mode) ? String(s.meta.mode) : 'docked';
-    const isAtSea = mode === 'sea' || activeVoyage;
+    const isAtSea = activeVoyage;
 
     const fallbackIsl = (typeof ALL_ISLANDS !== 'undefined' && Array.isArray(ALL_ISLANDS) && ALL_ISLANDS[0])
       ? ALL_ISLANDS[0]
@@ -2748,7 +2749,7 @@
     const islandTier = String(isl.tier || 'E');
     const islandCulture = String(isl.culture || 'Corsários (One Piece)');
     const v6 = (s && s.enginesV6) || {};
-    const isAtSea = Boolean((s && s.meta && s.meta.mode === 'sea') || (v6.voyage && v6.voyage.active));
+    const isAtSea = Boolean(v6.voyage && v6.voyage.active);
     const worldDay = Number((s && s.worldDay) || 1);
     const sceneNumber = Number((s && s.meta && s.meta.sceneNumber) || 0);
     const weather = String((s && s.meta && s.meta.weather) || 'Brisa salgada');
@@ -2867,6 +2868,8 @@
    */
   function generateCrewCandidate(opts) {
     const o = opts || {};
+    const blocked = playerGate('procedural_place');
+    if (blocked) return blocked;
     const ctx = getProceduralContextSnapshot(Object.assign({}, o, { kind: 'crew' }));
     const pw = ensureProceduralState();
     const rng = makePrng(ctx.contextSeed);
@@ -3031,6 +3034,8 @@
 
   function generateLocalNpc(opts) {
     const o = opts || {};
+    const blocked = playerGate('procedural_place');
+    if (blocked) return blocked;
     const ctx = getProceduralContextSnapshot(Object.assign({}, o, { kind: 'npc' }));
     if (ctx.isAtSea && !o.allowAtSea) {
       return { ok: false, reason: 'Em mar aberto não é possível gerar moradores de ilha — use generateEncounter().' };
@@ -3116,6 +3121,8 @@
 
   function generateEncounter(opts) {
     const o = opts || {};
+    const blocked = playerGate('procedural_event');
+    if (blocked) return blocked;
     const ctx = getProceduralContextSnapshot(Object.assign({}, o, { kind: 'encounter' }));
     const pw = ensureProceduralState();
     const rng = makePrng(ctx.contextSeed);
@@ -3227,6 +3234,8 @@
 
   function generateContract(opts) {
     const o = opts || {};
+    const blocked = playerGate('procedural_place');
+    if (blocked) return blocked;
     const ctx = getProceduralContextSnapshot(Object.assign({}, o, { kind: 'contract' }));
     const pw = ensureProceduralState();
     const rng = makePrng(ctx.contextSeed);
@@ -3283,6 +3292,8 @@
 
   function generateProceduralItem(opts) {
     const o = opts || {};
+    const blocked = playerGate('procedural_event');
+    if (blocked) return blocked;
     const ctx = getProceduralContextSnapshot(Object.assign({}, o, { kind: 'item' }));
     const pw = ensureProceduralState();
     const rng = makePrng(ctx.contextSeed);
@@ -3367,6 +3378,8 @@
 
   function generateIslandHook(opts) {
     const o = opts || {};
+    const blocked = playerGate('procedural_place');
+    if (blocked) return blocked;
     const ctx = getProceduralContextSnapshot(Object.assign({}, o, { kind: 'hook' }));
     const pw = ensureProceduralState();
     const rng = makePrng(ctx.contextSeed);
@@ -4026,21 +4039,7 @@
     return docs;
   }
 
-  /**
-   * Grava o resumo do índice (state.vectorMemoryMeta) como estado derivado: dentro de
-   * transação (junta-se à do chamador, se houver), sem subir a versão do save, porque
-   * o índice é refeito a partir do próprio estado ao recarregar.
-   */
-  function writeVecMetaDerived(fn) {
-    if (typeof state === 'undefined' || !state) return;
-    const eng = window.UVP_TRANSACTION_ENGINE;
-    if (eng && typeof eng.run === 'function') {
-      eng.run({ name: 'Memória vetorial: resumo do índice', engines: ['UVP_VECTOR_MEMORY'], derived: true, persist: false, execute: () => { fn(); return true; } });
-    } else {
-      fn();
-    }
-  }
-
+  // O índice é cache refeito a partir do estado: os números dele ficam em _vecStore, nunca no save.
   function finalizeIndexVectors(docs) {
     const t0 = (typeof performance !== 'undefined' && performance.now) ? performance.now() : Date.now();
     const df = Object.create(null);
@@ -4080,20 +4079,6 @@
     _vecStore.rebuildCount += 1;
     _vecStore.lastBuildMs = Number((((typeof performance !== 'undefined' && performance.now) ? performance.now() : Date.now()) - t0).toFixed(2));
     _vecStore.lastStateSig = computeVecStateSignature();
-
-    writeVecMetaDerived(() => {
-      state.vectorMemoryMeta = {
-        version: '7.0.0',
-        docCount: prepared.length,
-        publicCount: prepared.filter(d => d.visibility === 'public').length,
-        gmOnlyCount: prepared.filter(d => d.visibility === 'gm_only').length,
-        vocabSize: Object.keys(df).length,
-        rebuildCount: _vecStore.rebuildCount,
-        incrementalUpserts: _vecStore.incrementalUpserts,
-        lastBuildMs: _vecStore.lastBuildMs,
-        lastSyncReason: _vecStore.lastSyncReason
-      };
-    });
     return prepared.length;
   }
 
@@ -4150,11 +4135,6 @@
     else _vecStore.docs.push(entry);
     _vecStore.byId.set(entry.id, entry);
     _vecStore.incrementalUpserts += 1;
-    writeVecMetaDerived(() => {
-      if (!state.vectorMemoryMeta) return;
-      state.vectorMemoryMeta.docCount = _vecStore.docs.length;
-      state.vectorMemoryMeta.incrementalUpserts = _vecStore.incrementalUpserts;
-    });
     return true;
   }
 

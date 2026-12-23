@@ -613,6 +613,97 @@ const POWER_INTERACTION_MATRIX = [
 ];
 
 
+/**
+ * Regra de cada ação do jogador (Pacote E). A autoridade de regras (03) confere antes de o motor
+ * mexer no estado; ação fora da tabela é barrada.
+ *  port: navio atracado em ilha inteira; island: se atracado, a ilha está inteira;
+ *  blackMarket: exige porto sem lei; minSupplies: mantimentos mínimos;
+ *  once: 'dia' (uma vez por dia) ou 'sempre' (uma vez só). O alvo de `once` vem de quem pergunta.
+ * @type {Readonly<Record<string, Readonly<{label: string, port?: boolean, island?: boolean, blackMarket?: boolean, minSupplies?: number, once?: 'dia'|'sempre'}>>>}
+ */
+const ACTION_RULES = Object.freeze(Object.fromEntries(Object.entries({
+  // Porto: comércio, oficina e Marinha
+  buy_provisions: { label: 'Abastecer o navio', port: true },
+  buy_insurance: { label: 'Contratar seguro de carga', port: true },
+  naval_inspection: { label: 'Passar pela inspeção do porto', port: true },
+  repair_ship: { label: 'Reparar o navio', port: true },
+  buy_item: { label: 'Comprar equipamento', port: true },
+  sell_item: { label: 'Vender equipamento', port: true },
+  repair_item: { label: 'Reparar equipamento', port: true },
+  forge_upgrade: { label: 'Forjar equipamento', port: true },
+  bribe_patrol: { label: 'Subornar contato do porto', port: true },
+  deliver_prisoner: { label: 'Entregar preso à Marinha', port: true },
+  faction_step: { label: 'Entrar no meio do passo de uma facção', port: true },
+  black_market_buy: { label: 'Comprar no Mercado Negro', port: true, blackMarket: true },
+  clandestine_loan: { label: 'Pegar empréstimo clandestino', port: true, blackMarket: true },
+  // Diplomacia, presos e patrulha
+  faction_truce: { label: 'Negociar trégua', once: 'dia' },
+  hide_flag: { label: 'Esconder a bandeira', minSupplies: 4 },
+  interrogate_prisoner: { label: 'Interrogar preso', once: 'sempre' },
+  free_prisoner: { label: 'Libertar preso' },
+  // Capitão, equipamento e bando
+  combat_turn: { label: 'Lutar' },
+  rest: { label: 'Descansar' },
+  train_power: { label: 'Treinar poder' },
+  eat_fruit: { label: 'Comer a Akuma no Mi' },
+  equip_item: { label: 'Equipar peça' },
+  unequip_item: { label: 'Guardar peça' },
+  use_consumable: { label: 'Usar consumível' },
+  recruit_member: { label: 'Chamar para o bando' },
+  set_member_class: { label: 'Trocar a função de um tripulante' },
+  crew_activity: { label: 'Dar tarefa a um tripulante' },
+  // Investigação, convívio e oficina de bordo
+  social_act: { label: 'Conversar e fazer favores' },
+  collect_clue: { label: 'Investigar uma pista' },
+  cross_clues: { label: 'Cruzar pistas' },
+  confirm_mystery: { label: 'Provar um mistério' },
+  authenticate_item: { label: 'Autenticar uma peça' },
+  collect_material: { label: 'Recolher material' },
+  craft_gauntlet: { label: 'Forjar a manopla' },
+  evolve_gauntlet: { label: 'Evoluir a manopla' },
+  // Mar e história
+  voyage_day: { label: 'Seguir viagem' },
+  naval_maneuver: { label: 'Manobrar o navio' },
+  naval_attack: { label: 'Atacar um navio' },
+  rival_act: { label: 'Lidar com o bando rival' },
+  claim_treasure: { label: 'Tomar o tesouro' },
+  wait_tide: { label: 'Esperar a maré' },
+  arc_depart: { label: 'Zarpar do mar inicial' },
+  arc_act: { label: 'Agir no arco' },
+  // Procedural
+  procedural_place: { label: 'Procurar gente e serviço na ilha', island: true },
+  procedural_event: { label: 'Provocar um encontro ou achado' }
+}).map(([id, rule]) => [id, Object.freeze(rule)])));
+
+/** Tipo da ação de cena (engineAction.type) → regra em ACTION_RULES. */
+const SCENE_ACTION_RULES = Object.freeze({
+  combat: 'combat_turn', recruit: 'recruit_member', social: 'social_act', clue: 'collect_clue', rest_respiro: 'rest',
+  voyage_day: 'voyage_day', seek_companion: 'procedural_place', faction_step: 'faction_step',
+  arc_rival_act: 'rival_act', arc_treasure: 'claim_treasure', arc_wait_tide: 'wait_tide', arc_depart: 'arc_depart',
+  arc_voyage: 'arc_act', arc_contract: 'arc_act', arc_member_deed: 'arc_act', arc_prep: 'arc_act', arc_climax: 'arc_act',
+  arc_third: 'arc_act', arc_escape: 'arc_act', arc_rescue: 'arc_act', arc_truth: 'arc_act'
+});
+
+/**
+ * Confere uma ação contra ACTION_RULES. Conta pura: recebe os fatos, não lê nem escreve estado.
+ * @param {string} actionId
+ * @param {{atSea?: boolean, destroyed?: boolean, blackMarket?: boolean, supplies?: number, day?: number, lastDay?: number|null, done?: boolean}} facts
+ * @returns {Array<{code: string, msg: string}>} violações (vazio = pode)
+ */
+function checkActionRule(actionId, facts) {
+  const rule = Object.prototype.hasOwnProperty.call(ACTION_RULES, actionId) ? ACTION_RULES[actionId] : null;
+  if (!rule) return [{ code: 'ACTION_UNKNOWN', msg: 'Ação sem regra cadastrada: ' + String(actionId) + '.' }];
+  const f = facts || {};
+  if (rule.port && f.atSea) return [{ code: 'NEEDS_PORT', msg: rule.label + ' só com o navio no porto.' }];
+  if ((rule.port || rule.island) && !f.atSea && f.destroyed) return [{ code: 'CAUSALITY-LOC-DESTROYED', msg: rule.label + ': não sobrou nada de pé nesta ilha.' }];
+  const out = [];
+  if (rule.blackMarket && !f.blackMarket) out.push({ code: 'LOCK-BLACK-MARKET', msg: rule.label + ' só num porto sem lei.' });
+  if (rule.minSupplies && !(Number(f.supplies) >= rule.minSupplies)) out.push({ code: 'COST-SUPPLIES', msg: rule.label + ' gasta ' + rule.minSupplies + '% dos mantimentos, e o porão tem ' + (Number(f.supplies) || 0) + '%.' });
+  if (rule.once === 'dia' && Number.isFinite(f.lastDay) && f.lastDay === f.day) out.push({ code: 'ALREADY_TODAY', msg: rule.label + ': hoje já foi feito. Amanhã dá para tentar de novo.' });
+  if (rule.once === 'sempre' && f.done) out.push({ code: 'ALREADY_DONE', msg: rule.label + ': isso já foi feito.' });
+  return out;
+}
+
 function isAtBlackMarket() {
   if (state.atBlackMarket === true) return true;
   const loc = String(state.meta.location || '').toLowerCase();
@@ -729,71 +820,6 @@ function hydrateAllProfiles() {
   (state.shipInventory || []).forEach(it => ensureItemProfile(it, it.item, 'Inventário do Navio'));
   (state.blackMarketLots || []).forEach(lot => ensureItemProfile(lot, lot.item, lot.kind || 'Mercado Negro'));
   (state.fruits || []).forEach(fr => ensureItemProfile(fr, fr.name, `Akuma no Mi (${fr.type || 'Rara'})`));
-  if (!Array.isArray(state.savedTestScenes)) state.savedTestScenes = [];
-}
-
-function appendEntityEvent(kind, name, note) {
-  const day = state.worldDay || 1;
-  const buckets = {
-    npc: state.npcs,
-    crew: state.crew,
-    prisoner: state.prisonersList,
-    bounty: state.bountyBoard,
-    item: state.shipInventory,
-    lot: state.blackMarketLots,
-    fruit: state.fruits,
-    bestiary: state.bestiary
-  };
-  const list = buckets[kind] || [];
-  const found = list.find(x => (x.name || x.item || x.target) === name);
-  if (found) {
-    if (!Array.isArray(found.historyLog)) found.historyLog = [];
-    found.historyLog.unshift({ day, text: note });
-    return true;
-  }
-  return false;
-}
-
-function createLivingNpcWithProfile(name, role, sea, customNote) {
-  const cleanName = (name || '').trim();
-  if (!cleanName) return null;
-  const existing = state.npcs.find(n => n.name.toLowerCase() === cleanName.toLowerCase());
-  if (existing) {
-    appendEntityEvent('npc', existing.name, customNote || 'Reapareceu com novos desdobramentos.');
-    return existing;
-  }
-  const npc = ensureLivingProfile({
-    id: uvpMakeId('npc'),
-    name: cleanName,
-    role: role || 'Viajante / Contato',
-    sea: sea || 'East Blue',
-    tier: 'C',
-    relationScore: 0,
-    relation: 'neutro',
-    alive: true,
-    voiceActor: `Voz Única (${cleanName})`,
-    memory: customNote || 'Registrado recentemente no Dossiê do Mundo.'
-  }, cleanName, role, sea);
-  if (customNote) npc.historyLog.unshift({ day: state.worldDay || 1, text: customNote });
-  state.npcs.unshift(npc);
-  addLedger('DOSSIÊ', `Novo NPC criado com background e personalidade: ${cleanName}.`);
-  return npc;
-}
-
-function createItemWithProfile(name, kind, note) {
-  const cleanName = (name || '').trim();
-  if (!cleanName) return null;
-  const item = ensureItemProfile({
-    id: uvpMakeId('inv'),
-    item: cleanName,
-    kind: kind || 'Equipamento',
-    qty: 1,
-    note: note || 'Adicionado ao inventário com procedência viva.'
-  }, cleanName, kind);
-  if (note) item.historyLog.unshift({ day: state.worldDay || 1, text: note });
-  state.shipInventory.unshift(item);
-  addLedger('DOSSIÊ', `Novo item criado com background e características (sem personalidade): ${cleanName}.`);
-  return item;
 }
 
 let dossiePage = 1;
@@ -967,10 +993,40 @@ function hydrateCanonRulesAndSupernovas() {
   applySupernovaLoreClasses(state.supernovaCrews);
   applySupernovaCrewLore(state.supernovaCrews);
   if (Array.isArray(state.fruits)) applyRankScaleToCatalogs([state.fruits]);
+  removeLegacyTestScenes(state);
+  delete state.vectorMemoryMeta; // resumo do índice de busca, que saves antigos guardavam à toa
   migrateLegacyCultures(state);
   migrateRetiredCrewClasses(state);
   migrateNpcsToBank(state);
   if (!Array.isArray(state.quests)) state.quests = [];
+}
+
+/**
+ * Tira do save o que o antigo botão "Testar 2 Cenas" da Mesa gravava na campanha (Pacote E).
+ * Só mexe no que é daquele teste: dia, cena, dinheiro e o resto da partida ficam.
+ * @param {object} st estado do jogo
+ * @returns {number} quantos registros saíram
+ */
+function removeLegacyTestScenes(st) {
+  let removed = 0;
+  const drop = (key, isTest) => {
+    if (!Array.isArray(st[key])) return;
+    const kept = st[key].filter(x => !(x && isTest(x)));
+    if (kept.length === st[key].length) return;
+    removed += st[key].length - kept.length;
+    st[key] = kept;
+  };
+  drop('sceneArchive', x => x.id === 'CENA-TESTE-01');
+  drop('journal', x => /^\[(SALVA|SEQUÊNCIA)\] Cena Teste [12]/.test(String(x.text || '')));
+  drop('npcs', x => x.name === 'Varnak de Ferro');
+  drop('shipInventory', x => x.item === 'Bússola de Sombra do Sul');
+  drop('prisonersList', x => /^pr-test-\d/.test(String(x.id || '')));
+  drop('debts', x => x.title === 'Empréstimo Teste (Cais da Névoa)');
+  drop('quests', x => x.id === 'q-story-c1');
+  drop('rumors', x => x.source === 'Interrogatório Teste C1');
+  delete st.savedTestScenes;
+  delete st.lastStressReport;
+  return removed;
 }
 
 /**
@@ -3666,12 +3722,25 @@ const APP_CONFIG = Object.freeze({
 });
 
 // Bloco 1: EventBus, SemVer, Formatadores & DeepFreeze
+/**
+ * Apelido do barramento único de domínio (UVP_EVENT_BUS, 12): quem ouve recebe só o conteúdo.
+ * Antes da carga do 12 a inscrição espera na fila UVP_BUS_PENDING_SUBSCRIPTIONS.
+ */
 const AppEventBus = (() => {
-  const listeners = {};
-  return {
-    on(ev, fn) { if (!listeners[ev]) listeners[ev] = []; listeners[ev].push(fn); },
-    emit(ev, payload) { (listeners[ev] || []).forEach(fn => { try { fn(payload); } catch (e) { if (typeof window !== 'undefined' && window.UVP && window.UVP.diag) window.UVP.diag.log('caught', e); } }); }
+  const withBus = (fn) => {
+    if (window.UVP_EVENT_BUS) fn(window.UVP_EVENT_BUS);
+    else (window.UVP_BUS_PENDING_SUBSCRIPTIONS = window.UVP_BUS_PENDING_SUBSCRIPTIONS || []).push(fn);
   };
+  return Object.freeze({
+    /** @returns {() => void} cancela a inscrição */
+    on(type, fn) {
+      let off = null;
+      let cancelled = false;
+      withBus(bus => { if (!cancelled) off = bus.on(type, evt => fn(evt ? evt.payload : undefined), { engine: 'AppEventBus' }); });
+      return () => { cancelled = true; if (off) off(); };
+    },
+    emit(type, payload) { withBus(bus => { bus.emit(type, payload, { sourceEngine: 'AppEventBus' }); }); }
+  });
 })();
 function formatBerries(v) { return `${Number(v || 0).toLocaleString('pt-BR')} B$`; }
 function deepFreezeSafe(obj, seen = new WeakSet()) {

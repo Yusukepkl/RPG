@@ -369,6 +369,10 @@ body.pro-high-contrast p, body.pro-high-contrast span, body.pro-high-contrast di
 }
 
 #adb50-top-btn { position: fixed; bottom: 18px; right: 18px; z-index: 60; }
+/* Recados ficam acima do botão Topo e, com a barra do polegar na tela, acima dela também. */
+#toast-box { bottom: 62px; z-index: 75; }
+body.mob-thumb-on #toast-box { bottom: calc(122px + env(safe-area-inset-bottom, 0px)); }
+@media (min-width: 1024px) { body:not(.mob-force-bar) #toast-box { bottom: 62px; } }
 
 
 /* === MOBILE_PRO_100 CSS === */

@@ -1985,30 +1985,14 @@ function renderBanco() {
     <div class="card p-4 space-y-3 border-sky-500/40">
       <div class="flex flex-wrap items-center justify-between gap-2">
         <div>
-          <h3 class="font-display text-base font-bold text-sky-200">Bateria de Testes (a cada 10 cenas) & Limpeza de Testes</h3>
-          <p class="text-[11px] text-slate-400">Exige Dossiês (NPC+Item), Combate Naval, Mercado/Dívida, Prisioneiro, Cartaz, Marinha, Moral, Clima e Auditoria.</p>
+          <h3 class="font-display text-base font-bold text-sky-200">Bateria de continuidade (a cada 10 cenas)</h3>
+          <p class="text-[11px] text-slate-400">Confere catálogos, travas, saves e auditoria, sem mexer na história.</p>
         </div>
         <div class="flex flex-wrap gap-1.5">
           <button id="btn-run-battery10" class="px-3 py-1.5 rounded-lg bg-emerald-500 text-slate-950 font-bold text-xs">Rodar Bateria Agora</button>
-          <button id="btn-run-2scenes" class="px-3 py-1.5 rounded-lg bg-sky-500/25 border border-sky-400/50 text-sky-100 font-semibold text-xs">Testar 2 Cenas</button>
-          <button id="btn-purge-tests" class="px-3 py-1.5 rounded-lg bg-rose-500/20 border border-rose-400/50 text-rose-200 font-semibold text-xs">Limpar Testes</button>
         </div>
       </div>
-      ${(state.savedTestScenes || []).length ? state.savedTestScenes.map(sc => `
-        <div class="p-3 rounded-lg bg-slate-900 border border-emerald-500/35 text-xs space-y-1.5">
-          <div class="flex flex-wrap items-center justify-between gap-2">
-            <strong class="text-emerald-200">${esc(sc.title)}</strong>
-            <span class="pill !py-0 !px-1.5 !text-[9px] bg-emerald-500/20 text-emerald-200">Salva · Dia ${sc.day} · Cena ${sc.sceneNumber}</span>
-          </div>
-          <p class="text-slate-300 text-[11px]">${esc(sc.premise)}</p>
-          <p class="text-amber-200/90 text-[11px]">${esc(sc.outcome)}</p>
-          <div class="flex flex-wrap gap-1 pt-1">
-            ${(sc.systemsChecked || []).map(tag => `<span class="pill !py-0 !px-1.5 !text-[9px] bg-slate-800 text-slate-200">${esc(tag)}</span>`).join('')}
-          </div>
-        </div>
-      `).join('') : '<div class="text-xs text-slate-400">Nenhuma cena de teste salva ainda. Clique no botão para rodar as 2 cenas em sequência e salvar a Cena 1.</div>'}
-      ${state.lastStressReport ? `<div class="p-2.5 rounded bg-slate-950 border border-slate-800 text-[11px] space-y-0.5 text-slate-300"><div class="text-sky-300 font-semibold">Relatório (${esc(state.lastStressReport.when)}):</div>${state.lastStressReport.lines.map(l => `<div>• ${esc(l)}</div>`).join('')}</div>` : ''}
-      ${(state.auditBatteryLogs || []).length ? `<div class="p-2.5 rounded-lg bg-slate-950/90 border border-emerald-500/35 text-[11px] space-y-1"><div class="flex justify-between"><strong class="text-emerald-300">Última Bateria (10 cenas): ${esc(state.auditBatteryLogs[0].when)}</strong><span class="text-amber-200 font-bold">${state.auditBatteryLogs[0].passed}/${state.auditBatteryLogs[0].total} OK</span></div><div class="grid sm:grid-cols-3 gap-1">${state.auditBatteryLogs[0].checks.map(ck => `<div class="${ck.ok ? 'text-emerald-200' : 'text-rose-300'}">${ck.ok ? '✓' : '✗'} ${esc(ck.name)}</div>`).join('')}</div></div>` : '<div class="text-[11px] text-slate-400">Nenhuma cena fictícia de teste salva. A bateria roda automaticamente a cada 10 cenas (ou clique em <strong>Rodar Bateria Agora</strong>).</div>'}
+      ${(state.auditBatteryLogs || []).length ? `<div class="p-2.5 rounded-lg bg-slate-950/90 border border-emerald-500/35 text-[11px] space-y-1"><div class="flex justify-between"><strong class="text-emerald-300">Última Bateria (10 cenas): ${esc(state.auditBatteryLogs[0].when)}</strong><span class="text-amber-200 font-bold">${state.auditBatteryLogs[0].passed}/${state.auditBatteryLogs[0].total} OK</span></div><div class="grid sm:grid-cols-3 gap-1">${state.auditBatteryLogs[0].checks.map(ck => `<div class="${ck.ok ? 'text-emerald-200' : 'text-rose-300'}">${ck.ok ? '✓' : '✗'} ${esc(ck.name)}</div>`).join('')}</div></div>` : '<div class="text-[11px] text-slate-400">Nenhuma bateria ainda. Ela roda automaticamente a cada 10 cenas (ou clique em <strong>Rodar Bateria Agora</strong>).</div>'}
     </div>
     <div class="card p-4 space-y-2.5 border-amber-500/30">
       <div class="flex flex-wrap items-center justify-between gap-2">
@@ -2085,100 +2069,6 @@ function renderBanco() {
   renderChronicle500Card(el);
   adb50EnsureTopButton();
   if (window.UVP_HUB && typeof window.UVP_HUB.renderUvpHub === 'function') window.UVP_HUB.renderUvpHub();
-}
-
-function renderLocal() {
-  const el = document.getElementById('tab-local');
-  const isl = getCurrentIslandInfo();
-  const locName = isl ? isl.name : '';
-  const linkedQuests = state.quests.filter(q => !q.island || q.island === locName || q.island === 'Geral');
-  const legacyPresence = (window.UVP_LOCATION_PRESENCE_ENGINE && typeof window.UVP_LOCATION_PRESENCE_ENGINE.getPresenceSnapshot === 'function')
-    ? window.UVP_LOCATION_PRESENCE_ENGINE.getPresenceSnapshot({ island: isl, includeRumors: false })
-    : null;
-  const linkedNpcs = legacyPresence
-    ? (legacyPresence.context.isAtSea ? legacyPresence.seaEncounters : legacyPresence.presentOnIsland)
-    : state.npcs.filter(n => n && n.alive !== false && n.status !== 'rumor' && n.island && n.island !== 'Geral' && n.island === locName);
-  const linkedFacs = isl ? state.factions.filter(f => f.culture === isl.culture || f.region.toLowerCase().includes('todos')) : state.factions;
-  const linkedFruits = isl ? (state.fruits || []).filter(fr => fr.sea === isl.sea) : [];
-  const linkedEvents = (state.rareEvents || []).filter(ev => !ev.island || ev.island === locName || ev.island === 'Mar aberto');
-
-  el.innerHTML = `
-    <div class="card p-4 space-y-3 border-amber-500/35">
-      <div class="flex flex-wrap items-center justify-between gap-2">
-        <div>
-          <span class="pill bg-amber-500/20 text-amber-200 border-amber-400/40 mb-1">Hub da Ilha Atual</span> ${isl && isl.islandType ? `<span class="pill ml-1 mb-1 ${getIslandTypeMeta(isl.islandType).badge}">${esc(getIslandTypeMeta(isl.islandType).label)}</span>` : ''}
-          <h2 class="font-display text-lg font-bold text-white">${esc(isl ? isl.name : 'Nenhuma ilha definida')}</h2>
-          <p class="text-xs text-slate-400">${isl ? `${esc(isl.sea)} · ${esc(isl.culture)} · Perigo ${isl.danger}/10 · Postura: ${esc(isl.stance)}` : 'Escolha uma ilha abaixo ou inicie a campanha em Jogar.'}</p>
-        </div>
-        <div class="flex flex-wrap items-center gap-2">
-          <select id="local-mode-toggle" class="px-2.5 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-xs text-slate-100">
-            <option value="docked" ${state.meta.mode === 'docked' ? 'selected' : ''}>Atracado na ilha</option>
-            <option value="sea" ${state.meta.mode === 'sea' ? 'selected' : ''}>Em mar aberto</option>
-          </select>
-          <select id="local-pick-island" class="max-w-[210px] px-2.5 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-xs text-slate-100">
-            <option value="">${state.enginesV6 && state.enginesV6.voyage && state.enginesV6.voyage.active ? 'Navio em viagem' : 'Zarpar para...'}</option>
-            ${(window.UVP_VOYAGE_ENGINE && typeof window.UVP_VOYAGE_ENGINE.suggestDestinations === 'function' ? window.UVP_VOYAGE_ENGINE.suggestDestinations() : []).map(d => `<option value="${esc(d.code)}">${esc(d.name)} · ${esc(d.region)} (${d.days}d)</option>`).join('')}
-          </select>
-        </div>
-      </div>
-
-      ${isl && isl.background ? `
-      <div class="p-3 rounded-xl bg-slate-900/90 border border-slate-800 space-y-2 text-xs">
-        <div class="text-slate-200 leading-relaxed">${esc(isl.background)}</div>
-        <div class="grid sm:grid-cols-3 gap-2 pt-1">
-          <div class="p-2 rounded bg-slate-950 border border-slate-800"><span class="text-[10px] text-slate-400 block">Autoridade</span>${esc(isl.authority || 'Local')}</div>
-          <div class="p-2 rounded bg-slate-950 border border-slate-800"><span class="text-[10px] text-slate-400 block">Economia</span>${esc(isl.economy || 'Comércio local')}</div>
-          <div class="p-2 rounded bg-rose-950/30 border border-rose-500/30 text-rose-200"><span class="text-[10px] block font-bold">Problema atual</span>${esc(isl.currentConflict || 'Nenhum confirmado')}</div>
-        </div>
-        ${isl.rumorHook ? `<div class="text-[11px] text-violet-300">${esc(isl.rumorHook)}</div>` : ''}
-      </div>` : ''}
-
-      <div class="grid sm:grid-cols-4 gap-2 text-xs">
-        <div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Clima</div><div class="font-semibold text-slate-100">${esc(state.meta.weather)}</div></div>
-        <div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Mar</div><div class="font-semibold text-slate-100">${esc(state.meta.seaCondition)}</div></div>
-        <div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Reputação no mar</div><div class="font-semibold text-sky-300">${esc((state.regionReputations.find(r => r.region === (isl ? isl.sea : state.meta.startingSea)) || { stance: 'Desconhecido' }).stance)}</div></div>
-        <div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Tempo</div><div class="font-semibold text-amber-300">Dia Mundial ${state.worldDay}</div></div>
-      </div>
-    </div>
-
-    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
-      <div class="card p-3.5 space-y-2">
-        <h3 class="font-bold uppercase tracking-wider text-amber-300">Missões ligadas (${linkedQuests.length})</h3>
-        ${linkedQuests.length ? linkedQuests.map(q => `<div class="p-2 rounded bg-slate-900 border border-slate-800"><strong>${esc(q.title)}</strong><div class="text-[10px] text-emerald-300">${esc(q.nextStep)}</div></div>`).join('') : '<div class="text-slate-400">Nenhuma missão nesta ilha.</div>'}
-      </div>
-      <div class="card p-3.5 space-y-2">
-        <h3 class="font-bold uppercase tracking-wider text-emerald-300">NPCs / Aliados (${linkedNpcs.length})</h3>
-        ${linkedNpcs.length ? linkedNpcs.map(n => `<div class="p-2 rounded bg-slate-900 border border-slate-800"><strong>${esc(n.name)}</strong> · ${esc(n.role)}</div>`).join('') : '<div class="text-slate-400">Nenhum NPC nesta ilha ainda.</div>'}
-      </div>
-      <div class="card p-3.5 space-y-2">
-        <h3 class="font-bold uppercase tracking-wider text-rose-300">Facções na área (${linkedFacs.length})</h3>
-        ${linkedFacs.map(f => `<div class="p-2 rounded bg-slate-900 border border-slate-800"><strong>${esc(f.name)}</strong><div class="text-[10px] text-slate-400">Relógio ${f.clock}/${f.maxClock} · Calor ${f.heat}/5</div></div>`).join('')}
-      </div>
-      <div class="card p-3.5 space-y-2">
-        <h3 class="font-bold uppercase tracking-wider text-violet-300">Frutas no mar (${linkedFruits.length})</h3>
-        ${linkedFruits.length ? linkedFruits.map(fr => `<div class="p-2 rounded bg-slate-900 border border-slate-800"><strong>${esc(fr.name)}</strong><div class="text-[10px] text-violet-200">${esc(fr.status)}</div></div>`).join('') : '<div class="text-slate-400">Nenhum rumor de fruta neste mar.</div>'}
-      </div>
-    </div>
-
-    <div class="card p-4 space-y-2 text-xs">
-      <h3 class="font-bold uppercase tracking-wider text-sky-300">Eventos ligados à ilha atual (${linkedEvents.length})</h3>
-      ${linkedEvents.length ? `<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2">${linkedEvents.slice(0, 6).map(ev => `<div class="p-2 rounded bg-slate-900 border border-slate-800"><strong>${esc(ev.title)}</strong><div class="text-[10px] text-amber-300">${esc(ev.result || '')}</div></div>`).join('')}</div>` : '<div class="text-slate-400">Nenhum evento registrado nesta ilha ainda.</div>'}
-    </div>
-  `;
-
-  document.getElementById('local-mode-toggle').onchange = e => {
-    state.meta.mode = e.target.value;
-    addLedger('LOCAL', `Situação alterada para ${state.meta.mode === 'docked' ? 'atracado na ilha' : 'em mar aberto'}.`);
-    saveState(); (typeof renderLocalV2 === 'function' ? renderLocalV2() : renderLocal());
-  };
-  document.getElementById('local-pick-island').onchange = e => {
-    // Mapa único: escolher ilha zarpa de verdade (dias, água, comida e risco); não teleporta.
-    const code = e.target.value;
-    if (!code || !window.UVP_VOYAGE_ENGINE) return;
-    const r = window.UVP_VOYAGE_ENGINE.startVoyage(null, code, false);
-    if (typeof showToast === 'function') showToast(r.ok ? `Zarpando para ${r.voyage.toName} (${r.voyage.daysRemaining} dia(s) de mar).` : (r.msg || 'Viagem recusada.'), r.ok ? 'ok' : 'err');
-    (typeof renderLocalV2 === 'function' ? renderLocalV2() : renderLocal());
-  };
 }
 
 function renderMesa() {
@@ -2407,10 +2297,6 @@ function renderMesa() {
   };
   const btnBat = document.getElementById('btn-run-battery10');
   if (btnBat) btnBat.onclick = () => { const r = run10SceneAuditBattery('manual'); saveState(); renderMesa(); showToast(`Bateria concluída: ${r.passed}/${r.total} OK!`, 'ok'); };
-  const btnPurge = document.getElementById('btn-purge-tests');
-  if (btnPurge) btnPurge.onclick = () => purgeFictionalTestScenes();
-  const btn2s = document.getElementById('btn-run-2scenes');
-  if (btn2s) btn2s.onclick = () => runTwoSceneStressTest();
   document.getElementById('btn-vec-search').onclick = () => {
     const q = document.getElementById('vec-query').value.trim();
     const res = vectorSearch(q, { includeHiddenTruth: true });
@@ -2666,15 +2552,19 @@ function renderMecanicas() {
     return spec.execute(null);
   };
 
+  /** Pergunta à autoridade de regras e avisa o jogador; true = barrada. */
+  const uiGate = (actionId, meta) => {
+    const blocked = playerGate(actionId, meta);
+    if (blocked) showToast(blocked.msg, 'err');
+    return Boolean(blocked);
+  };
+
   // Wire Black Market (only active when physically at a Black Market & enough Berries)
   el.querySelectorAll('.bm-buy-btn').forEach(b => b.addEventListener('click', () => {
     const lotId = b.dataset.lot;
     const lotPreview = (state.blackMarketLots || []).find(x => x.id === lotId);
     if (!lotPreview) return;
-    if (typeof window !== 'undefined' && window.UVP_RULES_AUTHORITY && typeof window.UVP_RULES_AUTHORITY.validateAction === 'function') {
-      const gate = window.UVP_RULES_AUTHORITY.validateAction('Comprar no Mercado Negro: ' + lotPreview.item, { berriesDelta: -lotPreview.price, strictCost: true });
-      if (gate && gate.allowed === false) return showToast(gate.reason || 'Compra bloqueada pelas regras.', 'err');
-    }
+    if (uiGate('black_market_buy', { berriesDelta: -lotPreview.price, strictCost: true })) return;
     const res = runUiTx({
       name: 'Compra Mercado Negro (' + lotPreview.item + ')',
       idempotencyKey: 'bm-buy-' + lotId,
@@ -2710,6 +2600,7 @@ function renderMecanicas() {
 
   const loanBtn = document.getElementById('btn-take-loan');
   if (loanBtn) loanBtn.onclick = () => {
+    if (uiGate('clandestine_loan')) return;
     const res = runUiTx({
       name: 'Empréstimo clandestino (20.000 B$)',
       engines: ['UVP_ECON_ENGINE', 'UVP_SOCIAL_MEMORY'],
@@ -2738,6 +2629,10 @@ function renderMecanicas() {
   el.querySelectorAll('.pr-btn').forEach(b => b.addEventListener('click', () => {
     const prId = b.dataset.pr;
     const act = b.dataset.act;
+    const held = state.prisonersList.find(x => x.id === prId);
+    // Preso de save antigo só tem o texto do status.
+    const talked = Boolean(held && (held.interrogated || /^Interrogado/.test(String(held.status || ''))));
+    if (act === 'interrogar' ? uiGate('interrogate_prisoner', { actorId: prId, done: talked }) : uiGate('free_prisoner', { actorId: prId })) return;
     const res = runUiTx({
       name: 'Ação de prisioneiro (' + act + ')',
       engines: ['UVP_SOCIAL_MEMORY', 'UVP_WORLD_SYNC'],
@@ -2749,6 +2644,7 @@ function renderMecanicas() {
         if (act === 'interrogar') {
           state.rumors.unshift({ day: state.worldDay, source: `Interrogatório (${pr.name})`, trueVersion: 'Rota secreta de patrulha revelada sob pressão.', spreadVersion: 'Boato diz que houve tortura no cais.', state: 'novo' });
           state.reputationAxes.infamy += 1;
+          pr.interrogated = true;
           pr.status = 'Interrogado (pista gerada)';
           addLedger('INTERROGATÓRIO', `${pr.name} revelou pista (+1 Infâmia).`);
         } else {
@@ -2787,10 +2683,7 @@ function renderMecanicas() {
     mh.patrolAlert = ['Nulo', 'Baixo', 'Moderado', 'Alto', 'Crítico', 'Máximo'][mh.level];
   };
   document.getElementById('btn-mh-bribe').onclick = () => {
-    if (typeof window !== 'undefined' && window.UVP_RULES_AUTHORITY && typeof window.UVP_RULES_AUTHORITY.validateAction === 'function') {
-      const gate = window.UVP_RULES_AUTHORITY.validateAction('Subornar contato portuário', { berriesDelta: -5000, strictCost: true });
-      if (gate && gate.allowed === false) return showToast(gate.reason || 'Berries insuficientes!', 'err');
-    }
+    if (uiGate('bribe_patrol', { berriesDelta: -5000, strictCost: true })) return;
     const res = runUiTx({
       name: 'Suborno de patrulha da Marinha (-5.000 B$)',
       engines: ['UVP_ECON_ENGINE', 'UVP_SOCIAL_MEMORY'],
@@ -2814,12 +2707,13 @@ function renderMecanicas() {
     updateHeader(); renderMecanicas();
   };
   document.getElementById('btn-mh-hide').onclick = () => {
+    if (uiGate('hide_flag')) return;
     const res = runUiTx({
       name: 'Evasão discreta da Marinha',
       engines: ['UVP_SYSTEMIC_ENGINES', 'UVP_SOCIAL_MEMORY'],
       resources: ['marine:heat'],
       execute: (tx) => {
-        state.meta.supplies = Math.max(0, state.meta.supplies - 4);
+        state.meta.supplies = Math.max(0, state.meta.supplies - ACTION_RULES.hide_flag.minSupplies);
         mh.level = Math.max(0, mh.level - 1);
         syncHeat();
         mh.log.unshift(`Dia ${state.worldDay}: Bandeira ocultada em enseada (-4% suprimentos, -1★).`);
@@ -2845,10 +2739,7 @@ function renderMecanicas() {
     const bad = quotes.find(q => !q.ok);
     if (bad) return showToast(bad.msg, 'err');
     const cost = quotes.reduce((a, q) => a + q.cost, 0);
-    if (typeof window !== 'undefined' && window.UVP_RULES_AUTHORITY && typeof window.UVP_RULES_AUTHORITY.validateAction === 'function') {
-      const gate = window.UVP_RULES_AUTHORITY.validateAction('Reabastecimento completo no porto', { berriesDelta: -cost, strictCost: true });
-      if (gate && gate.allowed === false) return showToast(gate.reason || 'Berries insuficientes!', 'err');
-    }
+    if (uiGate('buy_provisions', { berriesDelta: -cost, strictCost: true })) return;
     const res = runUiTx({
       name: 'Reabastecimento completo no porto',
       engines: ['UVP_ECON_ENGINE', 'UVP_SYSTEMIC_ENGINES'],

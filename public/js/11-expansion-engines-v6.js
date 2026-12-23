@@ -358,11 +358,6 @@
       director: {
         recentBeats: ['exploracao'],
         tension: 28,
-        lastRecommendation: {
-          beat: 'exploracao',
-          reason: 'Abertura realista no East Blue com tensão controlada.',
-          respectInjuries: false
-        },
         sceneCountSynced: 0
       }
     };
@@ -1036,6 +1031,16 @@
     });
   }
 
+  /** Descanso pedido pelo capitão fora da cena: as mesmas 8 horas da cena passam no relógio único. */
+  function takeRest() {
+    const blocked = playerGate('rest');
+    if (blocked) return blocked;
+    return runTx('Descanso no convés', ['UVP_COMBAT_RESOLVER', 'UVP_WORLD_SIM'], () => {
+      restPlayer();
+      return advanceHours(ARC1_RULES.hoursByAction.rest_respiro, 'Descanso do bando');
+    });
+  }
+
   window.UVP_COMBAT_RESOLVER = Object.freeze({
     version: '6.0.0',
     priority: 'P0',
@@ -1045,6 +1050,7 @@
     getInterference,
     resolveTurn,
     restPlayer,
+    takeRest,
     getHistory: () => { const v = ensureState(); return v ? v.combat.history.slice() : []; }
   });
 
@@ -1093,6 +1099,8 @@
     if (!ms || !/^MYS-D/.test(String(mysId))) return { ok: false, msg: 'Só um mistério da partida pode ser provado pelo bando.' };
     if (ms.status === 'Confirmado') return { ok: true, already: true };
     if (!ms.crossReferenced) return { ok: false, msg: 'As pistas ainda não foram cruzadas.' };
+    const blocked = playerGate('confirm_mystery');
+    if (blocked) return blocked;
     return runTx('Mistério provado (' + mysId + ')', ['UVP_MYSTERY_ENGINE'], (tx) => {
       ms.status = 'Confirmado';
       const exp = getExp();
@@ -1118,6 +1126,8 @@
   function collectClue(mysId, clueText, source) {
     const v = ensureState();
     if (!v || !v.mysteries[mysId]) return { ok: false, msg: 'Mistério inválido: ' + mysId };
+    const blocked = playerGate('collect_clue');
+    if (blocked) return blocked;
     return runTx('Coleta de pista (' + mysId + ')', ['UVP_MYSTERY_ENGINE'], (tx) => {
       const ms = v.mysteries[mysId];
       const clean = String(clueText || '').trim();
@@ -1145,6 +1155,8 @@
   function crossReference(mysId) {
     const v = ensureState();
     if (!v || !v.mysteries[mysId]) return { ok: false, msg: 'Mistério inválido.' };
+    const blocked = playerGate('cross_clues');
+    if (blocked) return blocked;
     return runTx('Cruzamento epistêmico (' + mysId + ')', ['UVP_MYSTERY_ENGINE'], (tx) => {
       const ms = v.mysteries[mysId];
       if (ms.discoveredClues.length < 2) {
@@ -1571,6 +1583,8 @@
   function buyProvisions(kinds, full) {
     const list = (Array.isArray(kinds) ? kinds : [kinds]).filter(k => ECONOMY_TUNING.provisions[k]);
     if (!list.length) return { ok: false, msg: 'Nada para comprar.' };
+    const blocked = playerGate('buy_provisions');
+    if (blocked) return blocked;
     return runTx('Abastecimento no porto (' + list.join(' e ') + ')', ['UVP_ECON_ENGINE', 'UVP_SYSTEMIC_ENGINES'], (tx) => {
       const quotes = list.map(k => provisionQuote(k, full));
       const bad = quotes.find(q => !q.ok);
@@ -1637,6 +1651,8 @@
   function buyInsuranceOrg001(locId, cargoValueBerries) {
     const v = ensureState();
     if (!v) return { ok: false, msg: 'Estado indisponível.' };
+    const blocked = playerGate('buy_insurance');
+    if (blocked) return blocked;
     return runTx('Seguro marítimo ORG-001', ['UVP_ECON_ENGINE'], (tx) => {
       const econ = getIslandEconomy(locId);
       if (!econ) return { ok: false, msg: 'Porto inválido.' };
@@ -1668,6 +1684,8 @@
   function runNavalInspection(locId, manifestDeclared) {
     const v = ensureState();
     if (!v) return { ok: false, msg: 'Estado indisponível.' };
+    const blocked = playerGate('naval_inspection');
+    if (blocked) return blocked;
     return runTx('Inspeção naval portuária', ['UVP_ECON_ENGINE'], (tx) => {
       const econ = getIslandEconomy(locId);
       if (!econ) return { ok: false, msg: 'Porto inválido.' };
@@ -1693,6 +1711,8 @@
   function inspectItemForCounterfeit(itemId, useExpert) {
     const v = ensureState();
     if (!v) return { ok: false, msg: 'Estado indisponível.' };
+    const blocked = playerGate('authenticate_item');
+    if (blocked) return blocked;
     return runTx('Perícia de falsificação', ['UVP_ECON_ENGINE', 'UVP_MYSTERY_ENGINE'], (tx) => {
       const key = String(itemId || 'ITEM-015').toUpperCase();
       const isFake = key === 'ITEM-015';
@@ -1756,6 +1776,8 @@
   function repairPart(part) {
     const v = ensureState();
     if (!v) return { ok: false, msg: 'Estado indisponível.' };
+    const blocked = playerGate('repair_ship');
+    if (blocked) return blocked;
     return runTx('Reparo de ' + String(part || 'hull'), ['UVP_CRAFT_ENGINE', 'UVP_ECON_ENGINE'], (tx) => {
       const key = ['hull', 'weapons', 'rigging'].includes(part) ? part : 'hull';
       const econ = window.UVP_ECON_ENGINE.getIslandEconomy(v.voyage.currentLocId);
@@ -1777,6 +1799,8 @@
   function craftMulticulturalGauntletRecipe() {
     const v = ensureState();
     if (!v) return { ok: false, msg: 'Estado indisponível.' };
+    const blocked = playerGate('craft_gauntlet');
+    if (blocked) return blocked;
     return runTx('Forja multicultural da Manopla 1/1', ['UVP_CRAFT_ENGINE'], (tx) => {
       const inv = v.craft.inventory;
       const has7 = (inv['ITEM-007'] || 0) >= 1;
@@ -1805,6 +1829,8 @@
   function evolveGauntlet1of1(targetStage) {
     const v = ensureState();
     if (!v) return { ok: false, msg: 'Estado indisponível.' };
+    const blocked = playerGate('evolve_gauntlet');
+    if (blocked) return blocked;
     return runTx('Evolução da Manopla 1/1', ['UVP_CRAFT_ENGINE'], (tx) => {
       const g = v.craft.gauntlet;
       // Enforce absolute 1/1 canon lock
@@ -1840,6 +1866,8 @@
   function collectMaterial(matId) {
     const v = ensureState();
     if (!v) return { ok: false };
+    const blocked = playerGate('collect_material');
+    if (blocked) return blocked;
     return runTx('Coleta de material (' + matId + ')', ['UVP_CRAFT_ENGINE'], (tx) => {
       const allowed = ['ITEM-007', 'ITEM-008', 'RESINA-LOC-003'];
       if (!allowed.includes(matId)) return { ok: false, msg: 'Material inválido.' };
@@ -1993,6 +2021,11 @@
       }
       const plan = planVoyage(fromRef, toRef);
       if (!plan.ok) return plan;
+      // O seguro é pago no porto, antes de soltar as amarras.
+      if (withInsurance) {
+        const insRes = window.UVP_ECON_ENGINE.buyInsuranceOrg001(plan.fromLocId, 120000);
+        if (insRes && insRes.ok === false) return insRes;
+      }
       arcsOnDepart(plan.toCode, tx);
       v.voyage.active = {
         fromLocId: plan.fromLocId,
@@ -2012,10 +2045,6 @@
         incidents: [],
         startedDay: v.worldSim.day
       };
-      if (withInsurance) {
-        const insRes = window.UVP_ECON_ENGINE.buyInsuranceOrg001(plan.fromLocId, 120000);
-        if (insRes && insRes.ok === false) return insRes;
-      }
       safeLedger('VIAGEM-V6', `Partida: ${plan.fromName} → ${plan.toName} (${plan.days} dias · risco clima ${plan.weatherRiskPct}%).`);
       recordCauseSafe('VOYAGE_DEPARTED', `Partida ${plan.fromName} → ${plan.toName}`, v.worldSim.day, [plan.fromLocId, plan.toLocId], ['UVP_VOYAGE_ENGINE', 'UVP_ECON_ENGINE']);
       if (tx) tx.queueEvent('VOYAGE_DEPARTED', { fromLocId: plan.fromLocId, toLocId: plan.toLocId, fromCode: plan.fromCode, toCode: plan.toCode, days: plan.days }, { sourceEngine: 'UVP_VOYAGE_ENGINE' });
@@ -2159,6 +2188,7 @@
     recommendNextBeat();
   }
 
+  /** Próximo ritmo sugerido pelo diretor. Só lê: a cena, a tela e o pedido da IA consultam à vontade. */
   function recommendNextBeat() {
     const v = ensureState();
     if (!v) return null;
@@ -2196,7 +2226,6 @@
       injuriesCount: v.combat.permanentInjuries.length,
       reason
     };
-    v.director.lastRecommendation = rec;
     return rec;
   }
 
@@ -2271,8 +2300,8 @@
     const bStart = host.querySelector('#v6-voy-start');
     const bStep = host.querySelector('#v6-voy-step');
     if (bIns) bIns.onclick = () => { const r = buyInsuranceOrg001(econ.locId, 120000); safeToast(r.ok ? ('Seguro ' + r.policy.id + ' ativo (' + r.policy.ratePct + '%).') : r.msg, r.ok ? 'ok' : 'err'); renderLocalV6Panel(container); };
-    if (bInsp) bInsp.onclick = () => { const r = runNavalInspection(econ.locId, true); safeToast('Inspeção: ' + (r.result.caught ? 'multa aplicada.' : 'carga liberada.'), r.result.caught ? 'err' : 'ok'); renderLocalV6Panel(container); };
-    if (bFake) bFake.onclick = () => { const r = inspectItemForCounterfeit('ITEM-015', true); safeToast(r.result.msg, r.result.detected ? 'ok' : 'info'); renderLocalV6Panel(container); };
+    if (bInsp) bInsp.onclick = () => { const r = runNavalInspection(econ.locId, true); safeToast(r.ok ? 'Inspeção: ' + (r.result.caught ? 'multa aplicada.' : 'carga liberada.') : r.msg, r.ok && !r.result.caught ? 'ok' : 'err'); renderLocalV6Panel(container); };
+    if (bFake) bFake.onclick = () => { const r = inspectItemForCounterfeit('ITEM-015', true); safeToast(r.ok ? r.result.msg : r.msg, r.ok && r.result.detected ? 'ok' : 'info'); renderLocalV6Panel(container); };
     if (bStart) bStart.onclick = () => {
       const sel = host.querySelector('#v6-voy-dest');
       if (!sel || !sel.value) return;
@@ -2355,10 +2384,10 @@
     const bCross = host.querySelector('#v6-mys-cross');
     if (bRun) bRun.onclick = () => {
       const r = resolveTurn({ attackerId: 'PLAYER', defenderId: 'NPC-004', techniqueId: 'TEC-001', attackerSystem: 'SYS-005', defenderSystem: 'SYS-001', cancelPower: true });
-      safeToast('Turno ' + r.result.turn + ': físico ' + r.result.physicalDamageApplied + ' preservado mesmo com fluxo cancelado.', 'ok');
+      safeToast(r.ok ? 'Turno ' + r.result.turn + ': físico ' + r.result.physicalDamageApplied + ' preservado mesmo com fluxo cancelado.' : r.msg, r.ok ? 'ok' : 'err');
       renderMecanicasV6Panel(container);
     };
-    if (bRest) bRest.onclick = () => { restPlayer(); safeToast('Fadiga reduzida; ferimentos permanentes permanecem.', 'info'); renderMecanicasV6Panel(container); };
+    if (bRest) bRest.onclick = () => { const r = takeRest(); safeToast(r.ok ? 'O bando descansou até as ' + r.hour + '. Ferimentos permanentes continuam.' : r.msg, r.ok ? 'info' : 'err'); renderMecanicasV6Panel(container); };
     if (bRep) bRep.onclick = () => { const r = repairPart('hull'); safeToast(r.ok ? ('Casco reparado para ' + r.value + '%.') : r.msg, r.ok ? 'ok' : 'err'); renderMecanicasV6Panel(container); };
     if (bRec) bRec.onclick = () => { const r = craftMulticulturalGauntletRecipe(); safeToast(r.msg, r.ok ? 'ok' : 'err'); renderMecanicasV6Panel(container); };
     if (bEvo) bEvo.onclick = () => { const r = evolveGauntlet1of1(); safeToast(r.ok ? ('Evoluído: ' + r.label) : r.msg, r.ok ? 'ok' : 'err'); renderMecanicasV6Panel(container); };
@@ -2612,6 +2641,8 @@
     if (!ps.pendingFruit) return { ok: false, msg: 'Nenhuma fruta escolhida na criação.' };
     const why = String(reason || '').trim();
     if (!why) return { ok: false, msg: 'Comer a fruta precisa de um motivo na história.' };
+    const blocked = playerGate('eat_fruit');
+    if (blocked) return blocked;
     return sheetWrite('Ficha de poder: Akuma no Mi', (tx) => {
       ps.fruit = ps.pendingFruit;
       ps.pendingFruit = null;
@@ -2873,6 +2904,8 @@
     const ps = ensurePowerSheet();
     const id = String(sysId || (ps && ps.affinityId) || '').toLowerCase();
     if (!ps || !activeSystemIds(ps).includes(id)) return { ok: false, msg: 'O capitão não tem esse poder.' };
+    const blocked = playerGate('train_power');
+    if (blocked) return blocked;
     return runTx('Treino de poder (' + id + ')', ['UVP_POWER_ENGINE'], (tx) => {
       const stage = gainMastery(ps, id, powerData().tuning.xpPerTrainingScene, tx);
       if (tx) tx.queueEvent('POWER_TRAINED', { systemId: id, stage, reason: String(reason || 'Treino') }, { sourceEngine: 'UVP_POWER_ENGINE' });
@@ -3375,6 +3408,8 @@
       const fit = crewCompositionCheck(crewRoster().filter(r => String(r.id) !== String(m.id)), { classId: cls.id, subclass: sub });
       if (!fit.ok) return { ok: false, msg: fit.reason, blockedByRule: fit.code };
     }
+    const blocked = playerGate('set_member_class', { actorId: m.id });
+    if (blocked) return blocked;
     return runTx('Classe de ' + m.name, ['UVP_CREW_ENGINE'], (tx) => {
       const before = crewClassText(m);
       m.classId = cls.id;
@@ -3580,6 +3615,8 @@
     const item = inst ? catalogItem(inst.itemId) : null;
     if (!inst || !item) return { ok: false, msg: 'Peça não está no baú.' };
     if (item.slot === 'consumivel') return { ok: false, msg: 'Consumível não se equipa: use-o.' };
+    const blocked = playerGate('equip_item');
+    if (blocked) return blocked;
     return runTx('Equipar ' + item.name, ['UVP_EQUIPMENT_ENGINE'], (tx) => {
       const g = ensureGear();
       const previous = g.equipped[item.slot];
@@ -3595,6 +3632,8 @@
     const g0 = ensureGear();
     if (!g0 || !(slot in g0.equipped)) return { ok: false, msg: 'Slot inválido.' };
     if (!g0.equipped[slot]) return { ok: false, msg: 'Nada equipado em ' + slot + '.' };
+    const blocked = playerGate('unequip_item');
+    if (blocked) return blocked;
     return runTx('Desequipar ' + slot, ['UVP_EQUIPMENT_ENGINE'], (tx) => {
       const g = ensureGear();
       const instId = g.equipped[slot];
@@ -3614,6 +3653,8 @@
     const item = inst ? catalogItem(inst.itemId) : null;
     if (!inst || !item) return { ok: false, msg: 'Peça não está no baú.' };
     if (item.slot !== 'consumivel') return { ok: false, msg: item.name + ' não é consumível.' };
+    const blocked = playerGate('use_consumable');
+    if (blocked) return blocked;
     return runTx('Usar ' + item.name, ['UVP_EQUIPMENT_ENGINE', 'UVP_COMBAT_RESOLVER', 'UVP_POWER_ENGINE'], (tx) => {
       const g = ensureGear();
       const v = ensureState();
@@ -3733,6 +3774,8 @@
 
   /** Compra uma peça da loja do porto onde o navio está. */
   function buyItem(itemId) {
+    const blocked = playerGate('buy_item');
+    if (blocked) return blocked;
     const loc = currentLocId();
     const offer = shopStock(loc).items.find(i => i.itemId === itemId);
     if (!offer) return { ok: false, msg: 'Essa peça não está à venda neste porto.' };
@@ -3762,6 +3805,8 @@
 
   /** Vende uma peça do baú no porto atual (se estiver equipada, sai do slot). */
   function sellItem(instId) {
+    const blocked = playerGate('sell_item');
+    if (blocked) return blocked;
     const g0 = ensureGear();
     const inst = g0 && g0.items[instId];
     const item = inst ? catalogItem(inst.itemId) : null;
@@ -3797,6 +3842,8 @@
 
   /** Repara uma peça até a durabilidade máxima, pagando no porto atual. */
   function repairItem(instId) {
+    const blocked = playerGate('repair_item');
+    if (blocked) return blocked;
     const g0 = ensureGear();
     const inst = g0 && g0.items[instId];
     const item = inst ? catalogItem(inst.itemId) : null;
@@ -3850,6 +3897,8 @@
 
   /** Forja a peça no grau seguinte: gasta berries e aço do porto, mantém a proporção de durabilidade. */
   function forgeUpgrade(instId) {
+    const blocked = playerGate('forge_upgrade');
+    if (blocked) return blocked;
     const plan = forgePlan(instId);
     if (!plan.ok) return plan;
     return runTx('Forja de ' + plan.next.name, ['UVP_EQUIPMENT_ENGINE', 'UVP_ECON_ENGINE', 'UVP_CRAFT_ENGINE'], (tx) => {
@@ -4814,6 +4863,8 @@
     const step = rivalRelationStep({ state: rc.estado, score: rc.nota }, actId);
     if (!step.ok) return step;
     const act = R.rivalActs[actId];
+    const blocked = playerGate('rival_act');
+    if (blocked) return blocked;
     return runTx('Relação com o bando rival', ['UVP_ARC1', 'UVP_NPC_ENGINE', 'UVP_WORLD_SIM'], (tx) => {
       const day = arc1Day();
       rc.estado = step.state;
@@ -4855,6 +4906,8 @@
     const ps = ensurePowerSheet();
     const cc = state.captainCanon || {};
     const owner = a.antagonist ? a.antagonist.name : 'o antagonista';
+    const blocked = playerGate('claim_treasure');
+    if (blocked) return blocked;
     return runTx('Arco 1: tesouro', ['UVP_ARC1', 'UVP_POWER_ENGINE', 'UVP_EQUIPMENT_ENGINE'], (tx) => {
       let data = null;
       if (ps && ps.pendingFruit) {
@@ -4879,6 +4932,8 @@
   function arc1WaitTide() {
     const tide = currentTide();
     if (tide.full) return { ok: true, already: true, tide };
+    const blocked = playerGate('wait_tide');
+    if (blocked) return blocked;
     const res = advanceHours(tide.minutesToFull / 60, 'Esperar a maré cheia');
     return res && res.ok ? { ok: true, waitedMinutes: tide.minutesToFull, tide: currentTide(), hour: res.hour, day: res.day } : (res || { ok: false, msg: 'O relógio não andou.' });
   }
@@ -4889,6 +4944,8 @@
    */
   function arc1Depart() {
     const R = arc1Rules();
+    const blocked = playerGate('arc_depart');
+    if (blocked) return blocked;
     const a = arc1State();
     if (!a) return { ok: false, msg: 'Arco 1 não começou.' };
     if (a.status !== 'ativo') return { ok: false, msg: 'O arco 1 já terminou.' };
@@ -6464,6 +6521,8 @@
   function interveneInStep(actorId, choice) {
     const def = FACTION_INTERVENTION[choice];
     if (!def) return { ok: false, msg: 'Escolha desconhecida: ' + choice };
+    const blocked = playerGate('faction_step');
+    if (blocked) return blocked;
     return runTx('Cena 14.5 (' + choice + '): ' + actorId, ['UVP_LIVING_WORLD', 'UVP_ECON_ENGINE'], (tx) => {
       ensureLivingWorld();
       const actor = actorById(actorId);
@@ -6534,6 +6593,8 @@
    * @param {string} prisonerId id em state.prisonersList
    */
   function deliverPrisoner(prisonerId) {
+    const blocked = playerGate('deliver_prisoner');
+    if (blocked) return blocked;
     return runTx('Entregar preso à Marinha: ' + prisonerId, ['UVP_LIVING_WORLD', 'UVP_ECON_ENGINE', 'UVP_SOCIAL_MEMORY'], (tx) => {
       ensureLivingWorld();
       const list = Array.isArray(state.prisonersList) ? state.prisonersList : [];
@@ -7588,6 +7649,8 @@
   // ---- Ações do capitão nos arcos livres ----
 
   function arcsAct(name, check, fn) {
+    const blocked = playerGate('arc_act');
+    if (blocked) return blocked;
     const a = arcsEnsure();
     if (!a) return { ok: false, msg: 'Os arcos ainda não começaram.' };
     const bad = check(a);

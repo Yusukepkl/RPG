@@ -269,10 +269,10 @@
 
     if (bRun) bRun.onclick = () => {
       const r = window.UVP_COMBAT_RESOLVER.resolveTurn({ attackerId: 'PLAYER', defenderId: 'NPC-004', techniqueId: 'TEC-001', attackerSystem: 'SYS-005', defenderSystem: 'SYS-001', cancelPower: true });
-      safeToast('Turno ' + r.result.turn + ': físico ' + r.result.physicalDamageApplied + ' preservado mesmo com fluxo cancelado.', 'ok');
+      safeToast(r.ok ? 'Turno ' + r.result.turn + ': físico ' + r.result.physicalDamageApplied + ' preservado mesmo com fluxo cancelado.' : r.msg, r.ok ? 'ok' : 'err');
       renderUnifiedMecanicas(container);
     };
-    if (bRest) bRest.onclick = () => { window.UVP_COMBAT_RESOLVER.restPlayer(); safeToast('Fadiga reduzida; ferimentos permanentes preservados.', 'info'); renderUnifiedMecanicas(container); };
+    if (bRest) bRest.onclick = () => { const r = window.UVP_COMBAT_RESOLVER.takeRest(); safeToast(r.ok ? 'O bando descansou até as ' + r.hour + '. Ferimentos permanentes continuam.' : r.msg, r.ok ? 'info' : 'err'); renderUnifiedMecanicas(container); };
     if (bHull) bHull.onclick = () => { const r = window.UVP_CRAFT_ENGINE.repairPart('hull'); safeToast(r.ok ? ('Casco reparado para ' + r.value + '%.') : r.msg, r.ok ? 'ok' : 'err'); renderUnifiedMecanicas(container); };
     if (bWep) bWep.onclick = () => { const r = window.UVP_CRAFT_ENGINE.repairPart('weapons'); safeToast(r.ok ? ('Armas reparadas para ' + r.value + '%.') : r.msg, r.ok ? 'ok' : 'err'); renderUnifiedMecanicas(container); };
     if (bRec) bRec.onclick = () => { const r = window.UVP_CRAFT_ENGINE.craftMulticulturalGauntletRecipe(); safeToast(r.msg, r.ok ? 'ok' : 'err'); renderUnifiedMecanicas(container); };

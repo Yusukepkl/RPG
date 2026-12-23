@@ -449,7 +449,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     };
 
     let liveNpcs = [];
-    let presenceMode = (s.meta && s.meta.mode === 'sea') || Boolean(voyage && voyage.active) ? 'sea' : 'docked';
+    let presenceMode = voyage && voyage.active ? 'sea' : 'docked';
     if (w.UVP_LOCATION_PRESENCE_ENGINE && typeof w.UVP_LOCATION_PRESENCE_ENGINE.getPresenceSnapshot === 'function') {
       const pres = w.UVP_LOCATION_PRESENCE_ENGINE.getPresenceSnapshot({ state: s, includeRumors: false });
       presenceMode = pres.context.mode;
@@ -1175,6 +1175,44 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     };
   }
 
+  /** Tamanho máximo de cada texto da IA (os mesmos limites do servidor, src/server/narrativeService.ts). */
+  const AI_PROSE_MAX = Object.freeze({ atmosphericParagraph: 520, captainLine: 260, worldHook: 280 });
+
+  /** Texto da IA limpo e cortado; o que não for texto vira vazio. */
+  function aiProse(raw, max) {
+    return typeof raw === 'string' ? sanitizeNarrativeOutput(raw).slice(0, max).trim() : '';
+  }
+
+  /** Identidade da cena atual: muda quando a cena avança ou quando outra partida é carregada. */
+  function sceneKey() {
+    const m = (state && state.meta) || {};
+    return [m.campaignSeed || '', m.captainName || '', m.sceneNumber, state && state.currentScene ? state.currentScene.id : ''].join('|');
+  }
+
+  /**
+   * Único ponto em que a resposta da IA toca o jogo: troca textos de scene.paragraphs e marca
+   * scene._aiEnriched. Transação derivada: não conta como jogada.
+   */
+  function writeAiProse(scene, prose, captainName) {
+    const apply = () => {
+      const ps = Array.isArray(scene.paragraphs) ? scene.paragraphs : (scene.paragraphs = []);
+      if (prose.atmosphericParagraph && ps.length > 0) ps[0] = { speaker: 'Narrador', emotion: 'Prosa Literária Enriquecida', text: prose.atmosphericParagraph };
+      if (prose.captainLine && ps.length > 1) ps[1] = { speaker: ps[1].speaker || captainName, emotion: 'Firme e determinado', text: `"${prose.captainLine}"` };
+      if (prose.worldHook) {
+        const hook = { speaker: 'Narrador', emotion: 'Gancho Vivo', text: prose.worldHook };
+        const idx = ps.findIndex(p => p && p.emotion === 'Gancho Vivo');
+        if (idx >= 0) ps[idx] = hook;
+        else ps.push(hook);
+      }
+      scene._aiEnriched = true;
+      return { ok: true };
+    };
+    const txEng = typeof window !== 'undefined' ? window.UVP_TRANSACTION_ENGINE : null;
+    if (!txEng || typeof txEng.run !== 'function') return apply();
+    const res = txEng.run({ name: 'Prosa da IA', engines: ['UVP_NARRATOR'], derived: true, execute: apply });
+    return res.ok ? { ok: true } : { ok: false, code: 'WRITE_FAILED', error: res.error || 'A prosa não pôde ser gravada.' };
+  }
+
   async function requestAiEnrichment(sceneObj, opts) {
     const target = sceneObj || (typeof state !== 'undefined' && state ? state.currentScene : null);
     if (!target || typeof fetch !== 'function') {
@@ -1182,6 +1220,8 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     }
     const liveCtx = buildLiveNarrativeContext(typeof state !== 'undefined' ? state : null);
     if (!liveCtx) return { ok: false, code: 'NO_STATE', error: 'Estado da campanha indisponível.' };
+    const fromCampaign = target === state.currentScene;
+    const askedFor = sceneKey();
 
     const payload = {
       captainName: liveCtx.captain.name,
@@ -1232,34 +1272,22 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
           error: (data && data.error) || 'Não foi possível enriquecer a prosa via IA.'
         };
       }
-      const atmospheric = sanitizeNarrativeOutput(data.narration.atmosphericParagraph || '');
-      const capLine = sanitizeNarrativeOutput(data.narration.captainLine || '');
-      const hook = sanitizeNarrativeOutput(data.narration.worldHook || '');
-
-      // Aplica SOMENTE prosa literária na cena atual — NUNCA altera berries, HP, mortes, travas ou inventário
-      if (Array.isArray(target.paragraphs) && target.paragraphs.length > 0 && atmospheric) {
-        target.paragraphs[0] = {
-          speaker: 'Narrador',
-          emotion: 'Prosa Literária Enriquecida',
-          text: atmospheric
-        };
+      // Só estes três textos são lidos da resposta; qualquer outra chave é ignorada.
+      const prose = {
+        atmosphericParagraph: aiProse(data.narration.atmosphericParagraph, AI_PROSE_MAX.atmosphericParagraph),
+        captainLine: aiProse(data.narration.captainLine, AI_PROSE_MAX.captainLine).replace(/^["“]+|["”]+$/g, ''),
+        worldHook: aiProse(data.narration.worldHook, AI_PROSE_MAX.worldHook)
+      };
+      if (!prose.atmosphericParagraph && !prose.captainLine && !prose.worldHook) {
+        return { ok: false, code: 'EMPTY_PROSE', error: 'A IA não devolveu texto para esta cena.' };
       }
-      if (Array.isArray(target.paragraphs) && target.paragraphs.length > 1 && capLine) {
-        const cleanCap = capLine.replace(/^["“]+|["”]+$/g, '');
-        target.paragraphs[1] = {
-          speaker: target.paragraphs[1].speaker || liveCtx.captain.name,
-          emotion: 'Firme e determinado',
-          text: `"${cleanCap}"`
-        };
+      // O jogador pode ter seguido em frente enquanto a IA escrevia: prosa atrasada não entra em outra cena.
+      if (fromCampaign && sceneKey() !== askedFor) {
+        return { ok: false, code: 'STALE_SCENE', error: 'A cena já mudou; a prosa que chegou atrasada foi descartada.' };
       }
-      if (hook && Array.isArray(target.paragraphs)) {
-        const idx = target.paragraphs.findIndex(p => p && p.emotion === 'Gancho Vivo');
-        const hookObj = { speaker: 'Narrador', emotion: 'Gancho Vivo', text: hook };
-        if (idx >= 0) target.paragraphs[idx] = hookObj;
-        else target.paragraphs.push(hookObj);
-      }
-      target._aiEnriched = true;
-      return { ok: true, model: data.model || 'gemini-helium', narration: { atmosphericParagraph: atmospheric, captainLine: capLine, worldHook: hook } };
+      const written = writeAiProse(fromCampaign ? state.currentScene : target, prose, liveCtx.captain.name);
+      if (!written.ok) return written;
+      return { ok: true, model: data.model || 'gemini-helium', narration: prose };
     } catch (err) {
       return { ok: false, code: 'NETWORK_ERROR', error: (err && err.message) ? err.message : 'Falha de rede ao consultar /api/narrate.' };
     }
@@ -1678,6 +1706,8 @@ function advanceScene(label, outcome, meta = {}) {
       }
     }
 
+    // Quem entrou na cena já sai dela com voz própria, sem repetir a de ninguém.
+    if (typeof ensureVoicePriorityCasting === 'function') ensureVoicePriorityCasting(false);
     if (typeof enforceLockedAges === 'function') enforceLockedAges();
 
     if (tx) {
