@@ -1,0 +1,66 @@
+[
+  {
+    "id": "katana-de-tempera-fria",
+    "nome": "Katana de Têmpera Fria",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/dojos-lamina-espiritual.md",
+    "aparencia": "Espada longa curva em aço pálido e fosco, vista inteira em diagonal fora da bainha escura simples apoiada atrás. Guarda circular lisa de ferro cinza e cabo firmemente trançado em algodão azul-índigo gasto nos relevos. Linha de têmpera suave ondulada junto ao fio, sem letras. Objeto sozinho sobre madeira escura sob luz fria lateral.",
+    "arquivo": null
+  },
+  {
+    "id": "bastao-de-bronze-de-campanario",
+    "nome": "Bastão de Bronze de Campanário",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/dojos-lamina-espiritual.md",
+    "aparencia": "Barra maciça e reta de bronze escuro envelhecido vista inteira na diagonal, apresentando anéis e ranhuras fundas no trecho central para firmeza das mãos. Extremidades ligeiramente chanfradas e gastas de impacto, sem inscrições. Repousa sozinho sobre tábuas escuras de madeira iluminadas lateralmente por luz quente suave.",
+    "arquivo": null
+  },
+  {
+    "id": "pedra-de-amolar-de-agua-turva",
+    "nome": "Pedra de Amolar de Água Turva",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/dojos-lamina-espiritual.md",
+    "aparencia": "Bloco retangular grosso de pedra cinza-azulada lisa, suavemente rebaixado no centro pelo desgaste contínuo. Superfície úmida com fino rastro claro de lama de polimento e poucas gotas d’água em volta. Repousa inteira e sozinha sobre tábua de madeira escura de oficina sob iluminação fria suave, sem inscrições nem marcas.",
+    "arquivo": null
+  },
+  {
+    "id": "tesoura-de-trancado-de-punho",
+    "nome": "Tesoura de Trançado de Punho",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/dojos-lamina-espiritual.md",
+    "aparencia": "Tesoura curta e robusta de aço escuro fosco com lâminas grossas e argolas largas arredondadas. Um pequeno fio vermelho gasto aparece enrolado num dos anéis do cabo. Sem letras ou gravuras. Repousa fechada e inteira na diagonal sobre pergaminho amarelado e madeira escura sob luz lateral quente.",
+    "arquivo": null
+  },
+  {
+    "id": "cha-amargo-de-vigilia",
+    "nome": "Chá Amargo de Vigília",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/dojos-lamina-espiritual.md",
+    "aparencia": "Pacote quadrado bem dobrado em papel pardo simples amarrado com barbante escuro, parcialmente desfeito para revelar folhas escuras secas e enroladas firmemente. Nenhum carimbo ou texto visível no embrulho. Objeto inteiro centralizado sobre madeira escura de bancada sob luz suave e quente de fim de tarde.",
+    "arquivo": null
+  },
+  {
+    "id": "incenso-de-petala-e-sal",
+    "nome": "Incenso de Pétala e Sal",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/dojos-lamina-espiritual.md",
+    "aparencia": "Maço amarrado de varetas finas cor de cinza claro sobre pequeno suporte raso de barro escuro, com uma única vareta emitindo fino fio reto de fumaça branca calma. Cheiro visual de simplicidade e quietude, sem letras nem rótulo. Repousa sozinho sobre madeira escura sob luz baixa lateral.",
+    "arquivo": null
+  },
+  {
+    "id": "leme-de-cedro-com-saquinho-de-vigilia",
+    "nome": "Leme de Cedro com Saquinho de Vigília",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/dojos-lamina-espiritual.md",
+    "aparencia": "Leme naval maciço de cedro escuro bem encerado com ferragens limpas de bronze polido nas junções e pequeno gancho metálico onde pende um saquinho branco fechado de tecido cru. Entalhes simples sem palavras nem emblemas. Objeto inteiro apoiado inclinado sobre pranchas escuras sob iluminação quente lateral.",
+    "arquivo": null
+  },
+  {
+    "id": "lanterna-de-bronze-do-sino-de-cinza",
+    "nome": "Lanterna de Bronze do Sino de Cinza",
+    "tipo": "item",
+    "fonte": "docs/lore/textos/itens-culturas/dojos-lamina-espiritual.md",
+    "aparencia": "Lanterna pesada e robusta de bronze gasto em estilo antigo com tampa ventilada, grade fina escura e vidro espesso translúcido. No interior arde uma chama pálida branca-azulada suave sem fumaça preta. Argola superior íntegra e nenhuma letra na base. Repousa sozinha sobre pergaminho envelhecido e madeira escura.",
+    "arquivo": null
+  }
+]
