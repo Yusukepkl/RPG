@@ -3546,6 +3546,10 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 **Marca visível:** Os marcos de pedra clara fincados na água ainda mostram o limite exato onde o vento forte morre de repente.
 **Discordância:** Os monges afirmam que a cúpula protege a todos; capitães mercantes reclamam que ninguém sabe o que o convento guarda nos porões.
 **Ditado local:** "No Infinito Calado, a tempestade grita lá fora e a conta chega aqui dentro."
+**Subcultura:** Clero das Tumbas e Guardiões
+**Clima:** Frio limpo e seco no alto dos degraus, com bruma branca subindo ao anoitecer
+**Vizinhos e rotas:** Ponto mais guardado no Novo Mundo ligado às rotas de inspeção da Grand Line
+**Rivalidades:** Frieza diplomática com conselheiros conservadores e alerta permanente contra ladrões de relíquia
 
 ## atlas-fortaleza-das-mil-petalas-e-da-arena-de-ferro — Fortaleza das Mil Pétalas e da Arena de Ferro
 `mar: Novo Mundo · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3741,3 +3745,23 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 **Clima e vizinhos:** Mar revolto girando sem parar em torno das ruínas; acesso apenas na maré morta.
 **Rivalidades:** Rancor silencioso contra quem participou da destruição da velha ilha.
 **Fonte:** naruto.fandom.com/wiki/Uzushiogakure
+
+## CON-ILH-colonia-do-abismo-sul — Colônia do Abismo Sul
+`mar: Novo Mundo · cultura: Conventos de Barreiras (Jujutsu) · subcultura: Mercenários do Véu · tier: S–SS · tipo: ilha · coleção: CONVENTOS_ILHAS`
+**Autoridade:** Sem governo fixo; pequenos pactos de rua entre sobreviventes
+**Economia:** Troca clandestina de amuletos, comida enlatada e informação cara
+**Conflito atual:** Forças presas sob cortina velha cobram tributo de quem entra para buscar peças raras.
+**História:** Ruínas portuárias cercadas por postes tortos e tiras rasgadas balançando no ar parado.
+**Clima e vizinhos:** Ar abafado com relâmpagos mudos longe da costa.
+**Rivalidades:** Rixas sangrentas entre mercenários rivais e caçadores de fora.
+**Fonte:** adaptacao/conventos-de-barreiras
+
+## CON-ILH-cais-dos-amuletos-rotos — Cais dos Amuletos Rotos
+`mar: Novo Mundo · cultura: Conventos de Barreiras (Jujutsu) · subcultura: Mercenários do Véu · tier: A–S · tipo: ilha · coleção: CONVENTOS_ILHAS`
+**Autoridade:** Corretores de submundo sob acordo de silêncio
+**Economia:** Mercado negro de talismãs, sinos usados e remédios fortes
+**Conflito atual:** Venda de falsificações perigosas costuma desencadear surtos noturnos nos galpões.
+**História:** Trapiches velhos iluminados por lanternas vermelhas sob nevoeiro grosso quase todas as noites.
+**Clima e vizinhos:** Chuva morna pesada e cheiro forte de ferro molhado.
+**Rivalidades:** Desconfiança total contra fardas dos conventos e oficiais da Marinha.
+**Fonte:** adaptacao/conventos-de-barreiras

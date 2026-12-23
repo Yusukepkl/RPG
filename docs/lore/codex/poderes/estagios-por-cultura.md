@@ -129,3 +129,21 @@
 **Virada do quinto estágio:** O último degrau une corpo, ambiente e intenção num golpe limpo quase impossível de prever.
 **Sinal do dom:** Gatos e pássaros do porto sentam sem medo perto dele mesmo durante tempestade.
 **Fonte:** naruto.fandom.com/wiki/Senjutsu
+
+## CON-EST-grau-de-barreira — Disciplina do Arquiteto de Cortinas
+`sistema: energia_amaldicoada · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_ESTAGIOS`
+**Estágios:** Giz Torto → Véu Simples → Cortina Dupla → Domínio Simples → Domínio Aberto
+**Virada do terceiro estágio:** A barreira só para de tremer quando levantada no escuro enquanto uma maldição bate do outro lado.
+**Virada do quarto estágio:** Falta segurar a casca por dentro e por fora ao mesmo tempo sem sangrar o nariz.
+**Virada do quinto estágio:** O último grau dobra regras locais sem precisar sequer de paredes visíveis.
+**Sinal do dom:** Vozes agitadas ficam abafadas perto dele e velas param de piscar em sua sala.
+**Fonte:** jujutsu-kaisen.fandom.com/wiki/Barrier_Techniques
+
+## CON-EST-caminho-do-voto — Caminho do Voto Vinculante
+`sistema: energia_amaldicoada · cultura: Conventos de Barreiras (Jujutsu) · coleção: CONVENTOS_ESTAGIOS`
+**Estágios:** Promessa Leve → Juramento Seco → Limite Aceito → Voto de Risco → Peso Absoluto
+**Virada do terceiro estágio:** Só entende voto quem já aceitou uma regra dura e sentiu o custo no meio da briga.
+**Virada do quarto estágio:** Falta calibrar a troca sem deixar uma brecha que quebre o juramento na pior hora.
+**Virada do quinto estágio:** Quem cumpre votos extremos carrega presença que assusta até espíritos antigos.
+**Sinal do dom:** Quebrar até promessa pequena deixa dor gelada na nuca de quem pisa esse caminho.
+**Fonte:** jujutsu-kaisen.fandom.com/wiki/Binding_Vow

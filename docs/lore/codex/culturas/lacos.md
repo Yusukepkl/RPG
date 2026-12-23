@@ -186,6 +186,7 @@
 **Troca:** Conventos compram pergaminho grosso e encadernação de registros; torres compram sinos de vigília e chá calmante.
 **Pelas costas:** "Mago de torre abre livro velho sem checar o lacre e depois corre chamar freira."
 **Cena de porto:** Na Escarpa das Três Bibliotecas, uma enviada do Cais Branco inspeciona um baú recém-chegado antes de liberar a entrada na torre.
+**História do laço:** A disputa sobre se magia arcana ajuda ou piora maldições mantém conversas tensas entre torres e claustros.
 
 ## Conventos de Barreiras × Dojôs da Lâmina Espiritual
 **Tom:** aliança
@@ -193,6 +194,7 @@
 **Troca:** Conventos compram aço frio e incenso de pétala; dojôs compram velas de sal e sinos fundidos no West Blue.
 **Pelas costas:** "Espadachim de dojô resolve tudo no fio, mas pelo menos sabe guardar silêncio num funeral."
 **Cena de porto:** No Cais dos Afogados Brancos, um barqueiro funerário e uma remadora do Atol de Cinza-Branca trocam óleo de cedro sem erguer a voz.
+**História do laço:** Ambos lidam com almas presas e morte, mas divergem no jeito silencioso de encerrar cada ritual.
 
 ## Conventos de Barreiras × Guildas de Caçadores
 **Tom:** desconfiança
@@ -200,6 +202,7 @@
 **Troca:** Conventos compram lupas de conferência e suturas limpas; caçadores compram tiras de sal e chá contra pressão pesada.
 **Pelas costas:** "Na guilda, se uma maldição couber numa caixa bonita, alguém dá lance."
 **Cena de porto:** Na Ilha da Arena Branca, uma noviça exige ver o selo de origem de um sino de bronze exposto na banca de leilão.
+**História do laço:** Negociações frias sobre leilões de amuletos criaram regras de aviso prévio em portos neutros.
 
 ## Conventos de Barreiras × Serras da Respiração
 **Tom:** aliança
@@ -207,6 +210,7 @@
 **Troca:** Conventos compram sachês de glicínia e antídotos da Encosta; serras compram velas sem fumaça e sinos de alerta.
 **Pelas costas:** "Caçador de serra não usa barreira, mas segura a porta até o sol nascer."
 **Cena de porto:** Na Ilhota da Fornalha Solar, um monge do Escolho dos Sete Selos ajuda a empilhar carvão limpo antes da virada da maré.
+**História do laço:** Glicínias e ervas da serra ajudam os conventos a segurar pragas noturnas perto das matas.
 
 ## Conventos de Barreiras × Ilhas-Templo de Ki
 **Tom:** respeito
@@ -214,6 +218,7 @@
 **Troca:** Conventos compram seda leve para toldos e bálsamo de nuvem; templos compram bronze afinado para gongos e sinos.
 **Pelas costas:** "Pessoal dos templos faz barulho demais no treino, mas tem coração limpo."
 **Cena de porto:** No Porto do Sino Dourado, um fundidor do Porto das Tiras testa o som do gongo principal batendo um diapasão na borda.
+**História do laço:** Freiras acham os torneios barulhentos demais, mas respeitam a energia limpa de quem treina no alto.
 
 ## Conventos de Barreiras × Fortalezas do Ferro Negro
 **Tom:** respeito
@@ -221,6 +226,7 @@
 **Troca:** Conventos compram carne defumada e correntes de ferro; fortalezas compram velas de sal grosso e tiras de curativo.
 **Pelas costas:** "Soldado do ferro não acredita em voto nenhum, mas nunca corre quando a névoa fecha."
 **Cena de porto:** Na Cidadela da Fenda Rubra, uma enfermeira do norte e um monge de barreira dividem o mesmo lampião cuidando de vigias feridos.
+**História do laço:** Trabalham lado a lado há gerações nos anéis de quarentena vigiando a Fenda Rubra.
 
 ## Conventos de Barreiras × Oficinas da Troca
 **Tom:** desconfiança
@@ -228,6 +234,7 @@
 **Troca:** Conventos compram moldes de estanho e gesso fino; oficinas compram cera limpa e sal grosso para testes.
 **Pelas costas:** "Alquimista tenta medir tudo na balança e sempre esquece o que a pedra devolve."
 **Cena de porto:** No Recife da Troca Proibida, um piloto de sucata mostra as mãos limpas a um vigia de barreira para provar que não riscou giz no chão.
+**História do laço:** Mestres de latão fabricam sinos, caixas e fechaduras seguras usadas nos depósitos dos mosteiros.
 
 ## Conventos de Barreiras × Atóis dos Despertos
 **Tom:** comércio
@@ -235,6 +242,7 @@
 **Troca:** Conventos compram redes, peixe fresco e madeira dura; atóis compram velas de sal, chá calmante e cera de vedação.
 **Pelas costas:** "Convento tem regra demais para meu gosto, mas nunca fechou a porta na cara de criança."
 **Cena de porto:** No Atol de Cinza-Branca, uma barqueira de refúgio troca duas caixas de fruta por um pacote de velas sem fumaça.
+**História do laço:** Santuários discretos trocam informação contra caçadores abusivos sem interferir na vida dos atóis.
 
 ## Conventos de Barreiras × Portos de Detetives
 **Tom:** aliança
@@ -242,6 +250,7 @@
 **Troca:** Conventos compram capas enceradas, café forte e chaves seguras; vigias urbanos compram tiras de alerta e sal abençoado.
 **Pelas costas:** "Vigília de telhado dorme pouco e desconfia da própria sombra, igual a nós."
 **Cena de porto:** No Porto das Tiras de Papel, um acendedor de lampiões do Gasômetro entrega um pacote apreendido na porta do convento sob garoa fina.
+**História do laço:** Ocultistas de beco trocam dicas com freiras quando algo pior que crime comum surge na neblina.
 
 ## Reinos de Grimórios × Dojôs da Lâmina Espiritual
 **Tom:** respeito
@@ -512,3 +521,12 @@
 **Pelas costas:** "Os mestres de Ionia demoram demais ouvindo árvore, mas nunca furam palavra em ronda."
 **Cena de porto:** Num píer úmido do norte, um batedor shinobi testa a dobra de um papel de selo ao lado de um vigia Kinkou.
 **História do laço:** O primeiro pacto de troca nasceu quando um bote de Ionia salvou aprendizes perdidos no nevoeiro fechado.
+
+## CON-LAC-runeterra — Conventos de Barreiras × Runeterra
+`cultura: Conventos de Barreiras (Jujutsu) · par: Runeterra · coleção: CONVENTOS_LACOS`
+**Tom:** aliança
+**Motivo:** Os Sentinelas da Luz e os conventos unem forças sempre que a Névoa Negra encosta perto de um porto vivo.
+**Troca:** Conventos fornecem sinos de contenção e talismãs; os Sentinelas entregam lanternas claras e rondas em alto-mar.
+**Pelas costas:** "Sentinelas chegam depois do estrago, mas pelo menos nunca viram as costas na hora da bruma."
+**Cena de porto:** Num píer frio ao entardecer, uma priora entrega duas caixas de sal benzido a uma dupla de Sentinelas antes da saída.
+**História do laço:** A aliança começou quando uma neblina negra subiu ao West Blue e só recuou com cortina e lanterna juntas.

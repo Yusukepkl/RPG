@@ -561,3 +561,45 @@
 **Limite:** Sofre quando chuva alaga o rastro ou quando o estoque de ferramentas acaba no meio da viagem.
 **Quem usa:** Kakashi, batedores e escoltas costeiras.
 **Fonte:** naruto.fandom.com/wiki/Ninken
+
+## CON-VIA-cortinas-e-dominios — Cortinas, Véus e Domínios
+`sistema: energia_amaldicoada · cultura: Conventos de Barreiras (Jujutsu) · raridade: rara · coleção: CONVENTOS_VIAS`
+**Resumo:** Construção de barreiras geométricas que ocultam combates, prendem maldições e no auge impõem território próprio.
+**Limite:** Cortina mal calculada deixa brecha fácil; quem perde o duelo dentro do domínio paga exaustão mental severa.
+**Quem usa:** Satoru Gojo, Tengen e mestres de barreira.
+**Fonte:** jujutsu-kaisen.fandom.com/wiki/Barrier_Techniques
+
+## CON-VIA-sangue-manipulado — Arte do Sangue Manipulado
+`sistema: energia_amaldicoada · cultura: Conventos de Barreiras (Jujutsu) · raridade: incomum · coleção: CONVENTOS_VIAS`
+**Resumo:** Controle preciso da própria circulação e de frascos selados para disparos, reforços internos e cortes finos.
+**Limite:** Risco grave de tontura e anemia se perder sangue demais fora de reserva.
+**Quem usa:** Choso e clã Kamo.
+**Fonte:** jujutsu-kaisen.fandom.com/wiki/Blood_Manipulation
+
+## CON-VIA-fala-amaldicoada — Fala Amaldiçoada
+`sistema: energia_amaldicoada · cultura: Conventos de Barreiras (Jujutsu) · raridade: rara · coleção: CONVENTOS_VIAS`
+**Resumo:** Palavras curtas carregadas de energia que ordenam parada, recuo ou choque imediato a quem ouve.
+**Limite:** Desgasta rapidamente a garganta; inimigos fortes devolvem o peso sobre a voz do próprio usuário.
+**Quem usa:** Toge Inumaki.
+**Fonte:** jujutsu-kaisen.fandom.com/wiki/Cursed_Speech
+
+## CON-VIA-shikigami-de-sombra — Invocação de Shikigami de Sombra
+`sistema: energia_amaldicoada · cultura: Conventos de Barreiras (Jujutsu) · raridade: incomum · coleção: CONVENTOS_VIAS`
+**Resumo:** Conjuração de aliados moldados em sombra ou papel para rastrear, cercar e dividir atenção do alvo.
+**Limite:** Se um shikigami cair, consome foco extra e enfraquece a rede de cobertura.
+**Quem usa:** Megumi Fushiguro e Geto.
+**Fonte:** jujutsu-kaisen.fandom.com/wiki/Shikigami
+
+## CON-VIA-tecnica-reversa-pura — Energia Positiva e Cura Reversa
+`sistema: energia_amaldicoada · cultura: Conventos de Barreiras (Jujutsu) · raridade: lendaria · coleção: CONVENTOS_VIAS`
+**Resumo:** Multiplica emoção negativa para gerar cura limpa capaz de fechar cortes profundos e purgar maldições.
+**Limite:** Custa o dobro da reserva comum e exige calma rara sob dor intensa.
+**Quem usa:** Shoko Ieiri, Yuta e Gojo.
+**Fonte:** jujutsu-kaisen.fandom.com/wiki/Reverse_Cursed_Technique
+
+## CON-VIA-restricao-celeste — Restrição Celeste do Corpo
+`sistema: energia_amaldicoada · cultura: Conventos de Barreiras (Jujutsu) · raridade: lendaria · coleção: CONVENTOS_VIAS`
+**Resumo:** Troca absoluta que elimina energia amaldiçoada em favor de força física, reflexo e sentidos aguçados.
+**Limite:** Sem ferramenta amaldiçoada especial não consegue ferir diretamente o corpo intangível de maldições.
+**Quem usa:** Toji Fushiguro e Maki Zenin.
+**Fonte:** jujutsu-kaisen.fandom.com/wiki/Heavenly_Restriction

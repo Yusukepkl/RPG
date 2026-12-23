@@ -810,6 +810,10 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, os guerreiros das ruí
 **Marca visível:** As cordas trançadas de papel consagrado ainda estalam sem parar ao vento entre os sete pilares.
 **Discordância:** Os monges afirmam que um pilar caído abriria passagem ruim; os marinheiros de fora duvidam se o papel segura mesmo ou só acalma quem vigia.
 **Ditado local:** "Dentro dos sete pilares, reza; fora deles, defende o pescoço."
+**Subcultura:** Clero das Tumbas e Guardiões
+**Clima:** Vento úmido cortante e ondas pesadas chocando contra sete pilares negros
+**Vizinhos e rotas:** Anel de contenção vizinho ao Portal do Inferno e às balsas do norte
+**Rivalidades:** Atrito ocasional com guardiões do Ferro Negro sobre prioridade de quarentena
 
 ## atlas-ilhota-da-fornalha-solar-bastiao-das-glicinias-negras — Ilhota da Fornalha Solar (Bastião das Glicínias Negras)
 `mar: Portal do Inferno · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -1073,6 +1077,10 @@ Códex: `ORG-004`
 **Marca visível:** Os talismãs largos cravados nos pilares de osso ainda vibram sem vento sobre a água vermelha.
 **Discordância:** Os estudiosos de cima discutem se o altar foi construído para prender algo ou se já estava ali antes dos primeiros selos.
 **Ditado local:** "Água vermelha quieta no altar não significa sono fundo."
+**Subcultura:** Mercenários do Véu
+**Clima:** Ar abafado cheirando a cinza antiga e trovões surdos sob céu fechado
+**Vizinhos e rotas:** Área vigiada próxima às passagens sombrias ligadas ao Inferno
+**Rivalidades:** Cultistas furtivos desafiam as rondas de freiras e exorcistas toda lua nova
 
 ## atlas-prisao-da-cadeira-negra-muken-das-profundezas — Prisão da Cadeira Negra (Muken das Profundezas)
 `mar: Inferno · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -1360,3 +1368,30 @@ Códex: `MYS-001`, `EVT-006`
 **História:** Cicatriz de um combate lendário onde selos gigantes foram cravados para segurar bestas de poder descomunal.
 **Fonte:** naruto.fandom.com/wiki/Tailed_Beast
 [mestre] **Segredo:** Os pilares cravados no fundo não contêm apenas uma criatura — seguram uma falha de chakra que cresce se os cinco anéis se desalinham.
+
+## CON-ZNP-cratera-de-shibuya — Cratera de Shibuya (Véu de Ferro)
+`mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · zona: Zona Perigosa · tier: SS · coleção: CONVENTOS_ZONAS`
+**Autoridade:** Cercada por cortinas externas erguidas pelos conventos e guardas portuários.
+**Perigo ambiental:** Ar pesado cheirando a cinza e metal, ruas afundadas em silêncio e maldições que brotam das rachaduras.
+**Criaturas e eventos:** Criaturas envolvidas: espíritos de vulcão, cadáveres costurados e moscas amaldiçoadas. Eventos: falha de cortina, resgate de sobreviventes e caçada a objeto roubado.
+**História:** Cicatriz deixada por um grande cerco urbano onde civis ficaram presos sob barreiras duplas.
+**Fonte:** jujutsu-kaisen.fandom.com/wiki/Shibuya_Incident
+[mestre] **Segredo:** No fundo da estação alagada ainda restam resíduos concentrados que multiplicam maldições pequenas a cada lua cheia.
+
+## CON-ZNP-tumbas-da-estrela-caida — Tumbas da Estrela Caída (Câmara Funda)
+`mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · zona: Zona Perigosa · tier: SS–SSS · coleção: CONVENTOS_ZONAS`
+**Autoridade:** Seladas por votos antigos do clero e vigiadas apenas em turnos curtos.
+**Perigo ambiental:** Escadarias escuras que parecem nunca acabar e corredores onde qualquer emoção forte ressoa como trovão.
+**Criaturas e eventos:** Criaturas envolvidas: sombras guardiãs e dragões malditos. Eventos: invasão de usurpador, voto quebrado e silêncio que apaga lamparinas.
+**História:** Subsolo sagrado construído para sustentar barreiras protetoras de todo o oceano.
+**Fonte:** jujutsu-kaisen.fandom.com/wiki/Tombs_of_the_Star
+[mestre] **Segredo:** Se a câmara central for profanada, o próprio equilíbrio das cortinas costeiras em três mares entra em colapso.
+
+## CON-ZNP-colonia-dos-jogos-sombrios — Colônia dos Jogos Sombrios
+`mar: Novo Mundo · cultura: Conventos de Barreiras (Jujutsu) · zona: Zona Perigosa · tier: SSS · coleção: CONVENTOS_ZONAS`
+**Autoridade:** Nenhuma lei civil; apenas regras gravadas nas cortinas que impedem saída fácil.
+**Perigo ambiental:** Bairro portuário envolto em cúpula translúcida onde conflitos forçados criam ondas densas de energia negativa.
+**Criaturas e eventos:** Criaturas envolvidas: espíritos antigos de alto grau e feras amaldiçoadas. Eventos: duelo imposto, quebra de regra e fuga de grupos pequenos.
+**História:** Terreno isolado usado por usurpadores para testar votos extremos e antigos feiticeiros despertados.
+**Fonte:** jujutsu-kaisen.fandom.com/wiki/Culling_Game
+[mestre] **Segredo:** As regras de entrada escondem brechas escritas em contratos velhos que podem libertar civis presos sem precisar derramar sangue.

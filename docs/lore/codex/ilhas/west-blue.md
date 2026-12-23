@@ -3153,6 +3153,10 @@ Códex: `LOC-011`, `MYS-003`, `ITEM-005`
 **Marca visível:** Os batentes de pedra das vielas mais antigas têm camadas sobrepostas de cola seca de gerações de tiras.
 **Discordância:** Os pescadores reclamam que o toque de recolher espanta comércio; as noviças lembram que sem ele ninguém dormiria inteiro.
 **Ditado local:** "Tira inteira na porta, sono inteiro na rede."
+**Subcultura:** Mosteiro Costeiro de Tókio
+**Clima:** Garoa morna no fim de tarde, ruas úmidas e céu cinza-claro quase constante
+**Vizinhos e rotas:** Meia travessia do Porto de Cobre até o Cais do Boneco de Pedra
+**Rivalidades:** Rixas silenciosas entre mercadores barulhentos e sacerdotisas que exigem silêncio
 
 ## atlas-cais-do-boneco-de-pedra — Cais do Boneco de Pedra
 `mar: West Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3182,6 +3186,10 @@ Códex: `LOC-011`, `MYS-003`, `ITEM-005`
 **Marca visível:** Dezenas de bonecos de pedra gastos pela maresia ainda vigiam as escadas das casas de banho.
 **Discordância:** Uns acreditam que os bonecos guardam o porto; os artesãos mais novos dizem que servem mesmo é para segurar o barranco.
 **Ditado local:** "Pedra bem talhada aguenta mais que promessa de capitão."
+**Subcultura:** Mosteiro Costeiro de Tókio
+**Clima:** Vento constante limpando os telhados de ardósia entre pancadas rápidas de chuva
+**Vizinhos e rotas:** Rota costeira ligada ao Porto das Tiras de Papel e à Ilha da Arena Branca
+**Rivalidades:** Moradores temem que o crescimento das docas atraia mais maldições do que a guarda aguenta
 
 ## atlas-ilha-da-arena-branca — Ilha da Arena Branca
 `mar: West Blue · fonte: lore nova (atlas, fora do catálogo do jogo)`
@@ -3303,3 +3311,43 @@ Códex: `LOC-011`, `MYS-003`, `ITEM-005`
 **Vizinhos e rotas:** Caminho comum de fuga entre o Porto de Cobre e os canais do West Blue
 **Rivalidades:** Velhos corsários disputam ancoradouros protegidos contra patrulhas corruptas do oeste
 
+
+## CON-ILH-mosteiro-do-veu-branco — Mosteiro do Véu Branco (Terraço Alto)
+`mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · subcultura: Mosteiro Costeiro de Tókio · tier: B–A · tipo: ilha · coleção: CONVENTOS_ILHAS`
+**Autoridade:** Reitoria escolar e professores de campo
+**Economia:** Talismãs, papel ritual, exorcismos pagos e formação de aprendizes
+**Conflito atual:** Falta de gente para atender todos os portos deixa alunos jovens encarando riscos grandes.
+**História:** Construções tradicionais de madeira clara escondidas entre pinheiros acima de um cais protegido por portões.
+**Clima e vizinhos:** Clima fresco úmido com neblina fina de manhã; acesso rápido ao Porto das Tiras de Papel.
+**Rivalidades:** Divergências recorrentes com o Alto Conselho e competição esportiva com a escola irmã.
+**Fonte:** jujutsu-kaisen.fandom.com/wiki/Tokyo_Jujutsu_High
+
+## CON-ILH-capela-das-escadas-de-ferro — Capela das Escadas de Ferro
+`mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · subcultura: Convento da Irmandade de Quioto · tier: B · tipo: ilha · coleção: CONVENTOS_ILHAS`
+**Autoridade:** Conselho tradicional e mestras da irmandade
+**Economia:** Sinos de bronze, incensos secos e escolta cerimonial
+**Conflito atual:** Conservadores resistem a reformas enquanto maldições menores testam os portões velhos.
+**História:** Longa escadaria cinza cercada por lanternas simples subindo até pátios silenciosos de telha escura.
+**Clima e vizinhos:** Outono frio ventoso quase todo o ano; ligada às docas do West Blue por balsa pequena.
+**Rivalidades:** Orgulho antigo contra os modos soltos da escola rival.
+**Fonte:** jujutsu-kaisen.fandom.com/wiki/Kyoto_Jujutsu_High
+
+## CON-ILH-porto-de-shibuya-velha — Porto de Shibuya Velha (Bairro Fechado)
+`mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · subcultura: Mosteiro Costeiro de Tókio · tier: A · tipo: ilha · coleção: CONVENTOS_ILHAS`
+**Autoridade:** Patrulhas provisórias e agentes de contenção
+**Economia:** Quase nenhum comércio aberto; pequenos abrigos civis nos subúrbios
+**Conflito atual:** O bairro ainda teme sair à noite após o trauma recente perto da antiga estação.
+**História:** Galpões escuros, vielas estreitas cheias de cartazes molhados e cordões isolando a praça central.
+**Clima e vizinhos:** Chuva fina frequente e luzes amareladas piscando sob céu nublado.
+**Rivalidades:** Tensão aberta entre moradores cansados de bloqueio e guardas tentando evitar novos surtos.
+**Fonte:** jujutsu-kaisen.fandom.com/wiki/Shibuya
+
+## CON-ILH-santuario-de-kamo — Santuário de Kamo (Claustro Carmesim)
+`mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · subcultura: Casa Kamo do Sangue Antigo · tier: B–A · tipo: ilha · coleção: CONVENTOS_ILHAS`
+**Autoridade:** Anciões da casa e conselheiros religiosos
+**Economia:** Tecidos vermelhos, tintas rituais e registros de linhagem
+**Conflito atual:** Disputas sucessórias dividem velhos e jovens sobre o futuro da família.
+**História:** Muros brancos com detalhes vermelhos escuros em volta de pátio limpo e silencioso.
+**Clima e vizinhos:** Tempo úmido moderado e noites quietas sem trânsito de barcos.
+**Rivalidades:** Rivalidade histórica com as demais grandes casas do códex.
+**Fonte:** jujutsu-kaisen.fandom.com/wiki/Kamo_Clan

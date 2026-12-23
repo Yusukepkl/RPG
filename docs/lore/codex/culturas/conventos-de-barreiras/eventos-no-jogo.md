@@ -69,3 +69,83 @@
 [mestre] **Escolha A 4:** Vinte velas a mais. {1} pergunta ao capitão se quer acender uma por alguém.
 [mestre] **Escolha B 4:** A última apaga com o sol. O bando volta ao navio em silêncio, e é um silêncio bom.
 <!-- dados: {"_col":"CULTURE_EVENTS","_ord":77,"id":"EVC-078","culture":2,"scope":"festa","title":"Vigília das Cem Velas","regions":["West Blue"],"figures":["PESSOA-ODETE-VASCONCELOS"],"t":{"sinal":"§Sinal","a":["Trançar pavio com a corda do navio","Corda boa vai fazer falta no casco","casco","§Escolha A 4",1],"b":["Ficar até a última vela","Ninguém fala alto nem acende cachimbo","","§Escolha B 4",1,["alegria"]]}} -->
+
+## CON-EV-01 — Tiras Soltas na Porta da Padaria
+`cultura: Conventos de Barreiras (Jujutsu) · região: West Blue · tipo: encontro · figuras: CON-ORG-01 · coleção: CONVENTOS_EVENTOS`
+[mestre] **Sinal:** A chuva molha as tiras brancas da porta em {ilha} enquanto {1} procura quem saiba refazer o nó simples.
+[mestre] **Escolha A 1:** Ajudar a prender tiras novas debaixo do toldo seco
+[mestre] **Escolha A 4:** A padaria abre mais cedo e recompensa o bando com pão quente.
+[mestre] **Escolha B 1:** Emprestar cera do navio para selar o papel contra o vento
+[mestre] **Escolha B 4:** O truque funciona e vira costume nas casas vizinhas.
+[mestre] **Escolha C 1:** Cobrar pela cera e sair sem esperar o chá
+[mestre] **Escolha C 4:** As moedas entram limpas, embora o cumprimento na volta fique frio.
+
+## CON-EV-02 — Voz Calada na Esquina da Escola
+`cultura: Conventos de Barreiras (Jujutsu) · região: West Blue · tipo: encontro · figuras: CON-CAN-toge-inumaki · coleção: CONVENTOS_EVENTOS`
+[mestre] **Sinal:** Perto do mercado de {ilha}, {1} aponta o pescoço coberto procurando xarope morno antes do turno da noite.
+[mestre] **Escolha A 1:** Trazer chá quente e mel do estoque de bordo
+[mestre] **Escolha A 4:** Um aceno agradecido e um frasco de incenso selam amizade curta.
+[mestre] **Escolha B 1:** Acompanhar até o boticário em silêncio sem fazer perguntas
+[mestre] **Escolha B 4:** A companhia calma espanta curiosos e evita confusão.
+[mestre] **Escolha C 1:** Tentar negociar um recado pago usando a voz forte dele
+[mestre] **Escolha C 4:** O olhar sério encerra a proposta antes mesmo da resposta.
+
+## CON-EV-03 — Consulta Rígida na Clínica do Cais
+`cultura: Conventos de Barreiras (Jujutsu) · região: West Blue · tipo: encontro · figuras: CON-CAN-shoko-ieiri · coleção: CONVENTOS_EVENTOS`
+[mestre] **Sinal:** Cheiro forte de erva e café enche a sala em {ilha} onde {1} atende pescadores exaustos sem parar.
+[mestre] **Escolha A 1:** Ajudar a ferver panos e organizar os frascos limpos
+[mestre] **Escolha A 4:** O trabalho alivia a fila e garante curativo certo em emergência.
+[mestre] **Escolha B 1:** Trazer água limpa do convés e ficar calado na porta
+[mestre] **Escolha B 4:** O respeito prático evita bronca e rende boas dicas médicas.
+[mestre] **Escolha C 1:** Tentar trocar ervas comuns por poção rara
+[mestre] **Escolha C 4:** O pedido recebe recusa curta e riso seco.
+
+## CON-EV-04 — Duelo de Aposta na Doca Fechada
+`cultura: Conventos de Barreiras (Jujutsu) · região: Grand Line · tipo: encontro · figuras: CON-CAN-hakari-kinji · coleção: CONVENTOS_EVENTOS`
+[mestre] **Sinal:** Música animada ecoa atrás do galpão de {ilha}, onde {1} chama qualquer corajoso para testar a sorte.
+[mestre] **Escolha A 1:** Entrar na aposta com regras justas diante da plateia
+[mestre] **Escolha A 4:** A noite vira festa barulhenta e aproxima o bando dos estivadores.
+[mestre] **Escolha B 1:** Apoiar o árbitro para impedir trapaça no canto
+[mestre] **Escolha B 4:** A honestidade ganha respeito imediato e um brinde quente.
+[mestre] **Escolha C 1:** Apostar contra os favoritos sem mostrar moeda
+[mestre] **Escolha C 4:** O sorriso some rápido e a saída fica estreita demais.
+
+## CON-EV-05 — Garoa Fria na Cratera de Shibuya
+`cultura: Conventos de Barreiras (Jujutsu) · região: West Blue · tipo: zona_perigosa · figuras: CON-ORG-08 · coleção: CONVENTOS_EVENTOS`
+[mestre] **Sinal:** A cortina treme na entrada de {ilha}, e {1} manda apagar as vozes antes de cruzar a rua afundada.
+[mestre] **Escolha A 1:** Segurar a corda de guia para ajudar o vigia a voltar inteiro
+[mestre] **Escolha A 4:** Todos retornam ao lado seguro agradecendo a mão firme.
+[mestre] **Escolha B 1:** Deixar lanterna acesa na borda marcando a saída certa
+[mestre] **Escolha B 4:** Outros dois batedores acham o rumo guiados pela luz.
+[mestre] **Escolha C 1:** Entrar fundo atrás de objeto perdido no entulho
+[mestre] **Escolha C 4:** A busca acha peças caras mas quase prende a equipe lá dentro.
+
+## CON-EV-06 — Passos Longos nas Tumbas Antigas
+`cultura: Conventos de Barreiras (Jujutsu) · região: Grand Line · tipo: zona_perigosa · figuras: CON-ORG-15 · coleção: CONVENTOS_EVENTOS`
+[mestre] **Sinal:** As velas diminuem juntas nas escadas de {ilha}; {1} avisa que alguém quebrou uma regra velha no salão.
+[mestre] **Escolha A 1:** Ajudar os monges a refazer o risco branco no chão
+[mestre] **Escolha A 4:** O ar volta a ficar limpo e todos respiram aliviados.
+[mestre] **Escolha B 1:** Escoltá-los com lanternas até o cais mais próximo
+[mestre] **Escolha B 4:** A calma evita pânico e garante proteção na saída.
+[mestre] **Escolha C 1:** Guardar um pedaço de pedra solta da parede antiga
+[mestre] **Escolha C 4:** O peso frio na mochila atrai olhares estranhos no próximo porto.
+
+## CON-EV-07 — Cúpula Fechada nos Jogos Sombrios
+`cultura: Conventos de Barreiras (Jujutsu) · região: Novo Mundo · tipo: zona_perigosa · figuras: CON-CAN-hiromi-higuruma · coleção: CONVENTOS_EVENTOS`
+[mestre] **Sinal:** Uma película escura corta a saída do cais em {ilha}, e {1} estuda calmamente as regras escritas no mural.
+[mestre] **Escolha A 1:** Proteger os civis presos até acharem a brecha certa
+[mestre] **Escolha A 4:** A paciência salva o grupo sem precisar ferir ninguém.
+[mestre] **Escolha B 1:** Trocar informações de saída com outros viajantes
+[mestre] **Escolha B 4:** Juntos conseguem mapear o ponto fraco da borda.
+[mestre] **Escolha C 1:** Cobrar guia para levar apressados até o portão lateral
+[mestre] **Escolha C 4:** As moedas enchem o bolso sob ameaça de duelo aberto.
+
+## CON-EV-08 — Encontro Seco no Cais da Chuva
+`cultura: Conventos de Barreiras (Jujutsu) · região: Novo Mundo · tipo: encontro · figuras: CON-CAN-choso · coleção: CONVENTOS_EVENTOS`
+[mestre] **Sinal:** No canto escuro da taverna em {ilha}, {1} olha em silêncio o movimento da rua protegendo uma carta velha.
+[mestre] **Escolha A 1:** Sentar sem incomodar e dividir um prato simples quente
+[mestre] **Escolha A 4:** O gesto honesto rende uma promessa calma de ajuda futura.
+[mestre] **Escolha B 1:** Avisar que agentes rondam a ponte próxima
+[mestre] **Escolha B 4:** Ele agradece em poucas palavras e some antes da chuva apertar.
+[mestre] **Escolha C 1:** Tentar comprar a carta fechada na mesa
+[mestre] **Escolha C 4:** A frieza no olhar encerra o papo sem levantar a voz.

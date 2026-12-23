@@ -3994,3 +3994,33 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 **Clima e vizinhos:** Tempestade quase diária e vento encanado frio; escala tensa entre o Paraíso e o Novo Mundo.
 **Rivalidades:** Hostilidade fria contra fardas dos cinco grandes portos e refúgio discreto de mensageiros.
 **Fonte:** naruto.fandom.com/wiki/Amegakure
+
+## CON-ILH-ilhota-das-tumbas-tengen — Ilhota das Tumbas Tengen
+`mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · subcultura: Clero das Tumbas e Guardiões · tier: S–SS · tipo: ilha · coleção: CONVENTOS_ILHAS`
+**Autoridade:** Monges reclusos sob vigilância rigorosa
+**Economia:** Nenhuma feira comum; apenas entrega silenciosa de alimentos
+**Conflito atual:** A barreira principal sente o peso das crises e atrai invasores atrás do coração do santuário.
+**História:** Pequena ilha de pedra cinza com árvore branca enorme sobre túneis fundos que descem ao subsolo.
+**Clima e vizinhos:** Silêncio absoluto e vento fino frio durante o dia todo.
+**Rivalidades:** Guarda feroz contra qualquer visitante sem selo duplo de entrada.
+**Fonte:** jujutsu-kaisen.fandom.com/wiki/Tombs_of_the_Star
+
+## CON-ILH-mirante-dos-sinos-mudos — Mirante dos Sinos Mudos
+`mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · subcultura: Casa Gojo da Vigília Clara · tier: S · tipo: ilha · coleção: CONVENTOS_ILHAS`
+**Autoridade:** Escribas e vigias das grandes casas
+**Economia:** Mensagens cifradas, relíquias raras e arquivos antigos
+**Conflito atual:** O equilíbrio da ilha balança toda vez que os líderes se ausentam para grandes crises.
+**História:** Terraço alto de pedra limpa com três sinos antigos sem badalo pendurados diante do mar aberto.
+**Clima e vizinhos:** Vento constante seco e manhãs claras iluminando a costa inteira.
+**Rivalidades:** Cobranças constantes vindas dos tribunais tradicionais.
+**Fonte:** adaptacao/conventos-de-barreiras
+
+## CON-ILH-encosta-do-sangue-seco — Encosta do Sangue Seco (Bastião Zenin)
+`mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · subcultura: Casa Zenin dos Portos Armados · tier: S · tipo: ilha · coleção: CONVENTOS_ILHAS`
+**Autoridade:** Conselho patriarcal da casa
+**Economia:** Forja de ferramentas amaldiçoadas e cofres de armas antigas
+**Conflito atual:** Tensões familiares internas ameaçam partir o paiol de armas ao meio.
+**História:** Paredões escuros e corredores de madeira polida vigiados por homens de quimono fechado.
+**Clima e vizinhos:** Clima seco e frio à noite; afastada das rotas civis.
+**Rivalidades:** Inimizade antiga com desertores e com a Casa Gojo.
+**Fonte:** jujutsu-kaisen.fandom.com/wiki/Zenin_Clan

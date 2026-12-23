@@ -16,7 +16,7 @@ Lista de conferência: `docs/lore/codex/guias/_culturas-inventario.md` (`2.040` 
 | 0 | Setup, inventário (`_culturas-inventario.md`) e auditor | 0 / 0 | 0 | Concluído |
 | 1 | Corsários (`corsarios` / `COR`) | 170 / 170 | 90 / 90 | Concluído |
 | 2 | Clãs de Selos (`clas-de-selos` / `SEL`) | 170 / 170 | 90 / 90 | Concluído |
-| 3 | Conventos de Barreiras (`conventos-de-barreiras` / `CON`) | 0 / 170 | 0 / 90 | Pendente |
+| 3 | Conventos de Barreiras (`conventos-de-barreiras` / `CON`) | 170 / 170 | 90 / 90 | Concluído |
 | 4 | Reinos de Grimórios (`reinos-de-grimorios` / `GRI`) | 0 / 170 | 0 / 90 | Pendente |
 | 5 | Dojôs da Lâmina Espiritual (`dojos-lamina-espiritual` / `DOJ`) | 0 / 170 | 0 / 90 | Pendente |
 | 6 | Guildas de Caçadores (`guildas-de-cacadores` / `CAC`) | 0 / 170 | 0 / 90 | Pendente |
@@ -37,10 +37,11 @@ Lista de conferência: `docs/lore/codex/guias/_culturas-inventario.md` (`2.040` 
 - **Mecânicas de técnicas especiais:**
   - *Corsários:* recarga atmosférica das **Conchas Dials** (vento/impacto/luz), limite de **Kairouseki** só para frutas (não Haki puro) e três zonas perigosas (`COR-ZNP-triangulo-florian`, `COR-ZNP-impel-down-fossa`, `COR-ZNP-ilha-dos-raios-eternos`).
   - *Clãs de Selos:* **Selo Shinobi** restrito a chakra e maldição (com preparo/contato), **Senjutsu** por equilíbrio natural e zonas perigosas (`SEL-ZNP-floresta-da-morte`, `SEL-ZNP-caverna-ryuchi`, `SEL-ZNP-cratera-das-bestas`).
+  - *Conventos de Barreiras:* **Cortinas/Domínios**, **Energia Reversa** (custo dobrado), **Voto Vinculante** (quebra desliga a técnica), **Restrição Celeste** (invisível a barreiras mas depende de ferramenta especial contra maldições) e zonas perigosas (`CON-ZNP-cratera-de-shibuya`, `CON-ZNP-tumbas-da-estrela-caida`, `CON-ZNP-colonia-dos-jogos-sombrios`).
 
-## Testes rodados (último lote: Lote 2 — Clãs de Selos)
+## Testes rodados (último lote: Lote 3 — Conventos de Barreiras)
 
-- `npm run codex`: `9.092` entradas, hash `47b170cafb2caf95`.
+- `npm run codex`: `9.271` entradas, hash `b713b6fb1af9501d`.
 - `node scripts/test-codex-unico.mjs`: `8/8 APROVADOS`.
 - `node scripts/test-culturas.mjs`: `27/27 testes passaram`.
-- `audit_culturas12.py --lote clas-de-selos`: `inv=170 faltando=0 fichas_exp=90`, `0 erros`.
+- `audit_culturas12.py --lote conventos-de-barreiras`: `inv=170 faltando=0 fichas_exp=90`, `0 erros`.
