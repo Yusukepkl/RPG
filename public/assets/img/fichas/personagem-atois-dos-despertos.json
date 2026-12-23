@@ -5,7 +5,7 @@
     "tipo": "personagem",
     "fonte": "docs/lore/textos/vozes-personagens/atois-dos-despertos.md",
     "aparencia": "Adolescente ágil de pele clara e traços orientais, cabelo preto curto bagunçado e sorriso travesso enquanto masca chiclete. Veste jaqueta amarela larga aberta sobre camiseta escura e calção simples com luvas curtas rosadas, soltando pequenas faíscas coloridas entre os dedos. Ao fundo, uma esquina ensolarada de porto movimentado cheia de barracas e roupas no varal.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/jubileu.webp"
   },
   {
     "id": "kitty-pryde",
@@ -21,7 +21,7 @@
     "tipo": "personagem",
     "fonte": "docs/lore/textos/vozes-personagens/atois-dos-despertos.md",
     "aparencia": "Jovem atlético de pele clara, cabelo castanho curto espetado e sorriso bem-humorado de sobrancelha erguida. Veste camiseta clara simples sob jaqueta azul-escura aberta e calça leve, girando uma pequena bola branca de neve na palma da mão mesmo sob calor forte. Ao fundo, um trapiche ensolarado de praia clara sob céu azul aberto de verão.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/homem-de-gelo.webp"
   },
   {
     "id": "ciclope",
@@ -37,7 +37,7 @@
     "tipo": "personagem",
     "fonte": "docs/lore/textos/vozes-personagens/atois-dos-despertos.md",
     "aparencia": "Jovem mulher esguia de pele clara, olhos verdes firmes e cabelo castanho volumoso marcado por uma grossa mecha branca na testa. Veste jaqueta curta marrom sobre blusa verde-escura, calça prática e longas luvas amarelas de couro, ajustando um punho enquanto mantém as mãos afastadas do corpo. Ao fundo, uma varanda arborizada de madeira pintada em manhã calma.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/vampira.webp"
   },
   {
     "id": "noturno",
