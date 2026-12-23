@@ -1,0 +1,253 @@
+# Histórico de atualizações: Uma Vida de Pirata
+
+Este arquivo conta o que entrou e o que saiu do jogo em cada versão, da mais nova para a mais antiga.
+
+## Como contamos as versões
+
+- **A versão é a do app inteiro**, desde o primeiro app. O jogo ainda não está pronto para ser jogado, por isso
+  todas as versões ficam abaixo da **1.0.0**. A 1.0.0 fica guardada para quando o jogo puder ser jogado de ponta
+  a ponta.
+- A forma é `0.MENOR.PATCH`.
+  - Sobe o número do meio quando o jogo ganha um passo: sistema novo, tela nova, regra nova ou base nova.
+  - Sobe o último número quando é só correção ou ajuste pequeno.
+- **Nem toda PR vira versão.** Uma versão junta as PRs de um mesmo passo do jogo. As PRs de lore, arte,
+  ferramentas e limpeza que entram no meio aparecem como **pequenos updates** da versão em que chegaram.
+- O primeiro app usava outra contagem (3.1.0 a 5.0.0). Ela aparece entre parênteses ao lado de cada versão
+  daquela época, porque ainda está em `updates/registry.json`, nos módulos e no teste `test-cp6-full-suite`, que
+  confere esse número. Esses números do código ficam como estão.
+- O PlayDrop também tem uma numeração própria, só para os envios de teste. Ela não é a versão do jogo.
+
+## Como atualizar este arquivo
+
+1. A cada PR juntada à `main`, acrescente uma linha em **Ainda sem versão**, no bloco certo (Entrou, Saiu ou
+   Pequenos updates), com o número da PR.
+2. Quando o bloco formar um passo do jogo, troque o título pelo número novo e pela data.
+3. Mude `version` no `package.json` para o mesmo número.
+
+---
+
+## Ainda sem versão (vai ser a 0.12.0)
+
+Já está na `main`.
+
+**Entrou**
+- O universo de Runeterra no códex único: 3.159 entradas novas, com a cultura e suas 14 subculturas, 74 ilhas,
+  34 vias de poder e 899 personagens, entre outras (PR 60). As entradas ainda não estão ligadas aos motores do jogo.
+- As 12 culturas enriquecidas no códex: 2.040 entradas novas e 90 fichas visuais por cultura (PRs 61 e 62).
+- Este histórico de atualizações.
+
+**Saiu**
+- Nada.
+
+---
+
+## 0.11.1, 23 de dezembro de 2026
+
+Correção pequena do botão de imagem no celular.
+
+**Entrou**
+- O botão "Gerar imagem" no alto da narração, na primeira tela de Jogar. Ele vira "Ver imagem" quando a imagem
+  fica pronta (PR 59).
+- O selo "Gerar" aparece sempre, em dourado. Ele some só com "Não gerar" ou quando a cota do mês acaba (PR 59).
+
+**Saiu**
+- O selo pequeno no fim da narração, que só surgia depois da resposta do servidor e não aparecia no iPhone (PR 59).
+
+---
+
+## 0.11.0, 23 de dezembro de 2026: imagens, culturas e poder
+
+**Entrou**
+- **Imagens em estilo anime** (PR 56). Pessoas, ilhas, itens, cenas, criaturas, poderes, navios e bandeiras podem
+  ganhar imagem com um toque. No celular, um servidor no Supabase gera a imagem.
+- **História das 12 culturas** (PR 57). 66 marcos que andam sozinhos no relógio do mundo, 72 eventos, 24 festas,
+  96 pessoas comuns e o laço do bando com cada cultura.
+- **Poder por cultura** (PR 58). 67 caminhos de poder, talento raro sorteado na campanha, viradas de estágio por
+  feito, segundo caminho e pacto.
+
+**Saiu**
+- Os gestos, recusas e golpes que o narrador repetia, e o parêntese solto na frase de ferimento (PR 58).
+
+---
+
+## 0.10.0, 23 de dezembro de 2026: códex único
+
+**Entrou**
+- **Códex único** (PRs 54 e 55). Toda a lore do jogo mora em `docs/lore/codex`, e o jogo lê tudo dela. Reescrever
+  uma ilha no códex muda a ilha no jogo. Sete coleções que viviam soltas no código entraram no códex.
+
+**Saiu**
+- Os geradores de ilhas, tripulações, itens, jutsus e NPCs escritos no código, e as listas fixas de frutas,
+  feitiçaria, bestiário, lendas, relíquias, glossário, mistérios e eras. Tudo isso agora sai do códex (PR 55).
+- A pasta `public/lore/codex` (161 arquivos), trocada pelo `public/js/00-codex-dados.js` gerado do códex (PR 55).
+- Os textos soltos de vozes, pessoas comuns e história das ilhas, que viraram entradas do códex (PR 54).
+
+**Pequenos updates no caminho**
+- Arte: estilo anime e área de imagens (PR 49), 8 imagens de amostra (PR 50), variar fundo e luz (PR 51), fichas
+  visuais de 454 entradas (PR 52), primeiros retratos do acervo (PR 53).
+
+---
+
+## 0.9.0, 23 de dezembro de 2026: um mundo que reage ao bando
+
+**Entrou**
+- **Arcos sem trilho** (PR 43). A fama do bando nasce do que ele fez. Dá para sair do mar inicial, não responder ao
+  Governo e se esconder. A tragédia acontece mesmo sem o bando, e o jornal leva a culpa até ele.
+- **Tripulação viva** (PR 47). A tripulação age por conta própria (14 atos). Peças têm procedência, e cada ilha
+  lembra o que o bando fez ali.
+- **Passada geral do app** (PR 48). Salvar ficou mais rápido e mais seguro, a tela Jogar começa pela cena, as letras
+  ficaram maiores, o narrador repete muito menos e o Ctrl/Cmd+K funciona.
+
+**Saiu**
+- A trava `ARC1_ACTIVE`, que prendia o jogador no arco 1, e a tragédia que perseguia o bando (PR 43).
+- Os atributos FOR/DES e a vida 10/10 da ficha do tripulante, que nenhuma regra usava (PR 47).
+- O "Consolidar provisões…" que aparecia em quase toda cena (PR 48).
+
+**Pequenos updates no caminho**
+- Lore: 96 pessoas comuns (PR 44), festas e costumes (PR 45), itens, passado das 100 ilhas, laços e poder em cena
+  (PR 46).
+
+---
+
+## 0.8.0, 23 de dezembro de 2026: telas que só desenham e jogo sem internet
+
+**Entrou**
+- **Pacote F** (PR 41). Abrir uma tela não muda mais a partida. Estilo, ícones e letras vêm do próprio jogo. A
+  ficha de cada tripulante aceita quatro tarefas, todas com efeito. No celular, a tela sobe para a cena nova
+  depois de cada escolha.
+
+**Saiu**
+- A tela antiga da Tripulação e 11 painéis que o estilo escondia (PR 41).
+- Os cartões que anunciavam o que não existia: as listas de "50, 100 e 500 melhorias", FAISS e Chroma (PR 41).
+- Os pedidos de estilo, ícones e letras a sites de fora (CDN) (PR 41).
+- Os pontos de restauração antigos de `updates/backups` (PR 40).
+
+**Pequenos updates no caminho**
+- Lore: vozes dos 162 personagens (PR 39), marcos de 11 culturas (PR 42).
+
+---
+
+## 0.7.0, 22 de dezembro de 2026: regras em toda ação e motores ligados
+
+**Entrou**
+- **Regras em toda ação** do jogador, um só canal de eventos e a IA presa à prosa (Pacote E, PR 33).
+- **Motores verificados e ligados** (Pacote G, PR 38): som ambiente por clima, mar, lugar e hora; conforto que
+  volta ao abrir; marcas no save; boato, aparição rara e palavra dada com prazo; ilha destruída no arco 5;
+  convite para Corsário.
+
+**Saiu**
+- Os botões "Testar 2 Cenas" e "Limpar Testes", que mexiam na campanha (PR 33).
+- 363 funções e constantes que repetiam um motor que já funcionava, como `POWER_ENGINE_50`, `UVP_CAUSAL_BUS` e
+  `UVP_PROG` (PR 38).
+
+**Pequenos updates no caminho**
+- Lore: códex das 12 culturas em formato para a IA (PR 34), correções e eventos das culturas (PRs 36 e 37).
+- Regras de trabalho do Antigravity atualizadas (PR 35).
+
+---
+
+## 0.6.0, 22 de dezembro de 2026: a auditoria técnica
+
+A auditoria ficou dias aberta na PR 7 e recebeu as PRs 8, 9, 25, 26 e 32 antes de entrar na `main`.
+
+**Entrou**
+- **Poderes dos 12 universos** e a regra de quem afeta quem, com Akuma no Mi no combate (pacote B).
+- **Criação rápida de personagem** e lesões temporárias (pacote C).
+- **Classes e subclasses da tripulação** (pacote C2).
+- **Rank único de E a SSS** para itens, técnicas, habilidades e frutas (pacote R).
+- **Itens dos 12 universos** ligados a combate, forja e economia, e equipamento do capitão (pacote I).
+- **NPCs prontos e gerados na hora**, com civis e barcos comuns (pacote N).
+- **Primeiro arco** com resultado fixo e caminho livre (pacote A1).
+- **Uma fonte só para o estado do jogo**, com um relógio que conta minutos (pacote D).
+- **Mundo vivo**: rotinas por hora, boatos, recompensa, jornal, economia, clima e facções (pacote V).
+- **Combate, economia e viagem por transação**, que podem ser desfeitas sem estragar o save (PR 8).
+- **Arcos 2 a 5**, a catástrofe e os Supernovas (PR 32).
+- Identidade visual: luz por região, verde e roxo da marca e cabeçalho do celular (PR 25).
+
+**Saiu**
+- 511 funções mortas do módulo `03` (lotes `*_EXT`). O arquivo caiu de 9.927 para 5.648 linhas (PR 9).
+- O segundo console da Mesa Mestre. Ficou um só, com 9 abas (PR 9).
+- As travas de história antigas dos saves e o rank "S+", que estava fora da escala (PR 7).
+- As listas `CHARACTERS_2000` e `CANON_CORE_CHARACTERS` e a lista paralela de NPCs locais (PR 7).
+- A maré dentro do relógio (PR 7).
+
+**Pequenos updates no caminho**
+- Lore: códex Corsários, Clãs de Selos, Conventos de Barreiras e Reinos de Grimórios (PRs 28 a 31).
+- Regras de trabalho do Antigravity (PR 27).
+- Ferramentas: skills de gamedev web (PR 26).
+
+---
+
+## 0.5.1, 20 de dezembro de 2026: narrador e identidade visual
+
+**Entrou**
+- Tom, voz e falas do narrador (PRs 17 e 19).
+- Identidade visual "Diário de Bordo": marca, cores e letras aplicadas ao jogo (PR 18).
+
+**Saiu**
+- As fontes Plus Jakarta Sans e JetBrains Mono. Ficaram Cinzel, Inter e Source Serif 4 (PR 18).
+- Os backups revertidos e restos de staging em `updates/` (PR 20).
+
+**Pequenos updates no caminho**
+- Ferramentas: skills e plugins de gamedev, Game Studios, narração viva e efeitos sonoros (PRs 1 a 4, 11 e 12).
+- Documentos: game brief (PR 5), registro do projeto Vite e plano de adoção (PR 6), lore dos 12 universos e
+  classes (PR 10), NPCs prontos (PR 13), personagens, mapa e ilhas (PR 14), revisão da lore (PR 15), arcos 2 a 5
+  (PR 16), trilha e efeitos sonoros (PR 21), jornal e cartazes de procurado (PR 22), facções (PR 23), atlas das
+  100 ilhas (PR 24).
+
+---
+
+## 0.5.0, 19 de dezembro de 2026: o app em módulos (era 5.0.0)
+
+O código foi dividido em módulos. É deste ponto que o repositório começa.
+
+---
+
+## 0.4.0, 18 de dezembro de 2026: motor narrativo (era 4.1.0)
+
+**Entrou**
+- 2.200 nomes de lugar naturais, começando na Enseada da Bruma Serena.
+- Motor narrativo com vozes próprias do capitão e da tripulação, e escolhas dramáticas com apostas reais.
+
+**Saiu**
+- Os nomes de lugar genéricos com números.
+- A metalinguagem e as quebras da quarta parede nos diálogos e objetivos.
+
+---
+
+## 0.3.0, 18 de dezembro de 2026: nova arquitetura (era 4.0.0)
+
+**Entrou**
+- Navegação em 7 pilares, com as 10 rotas antigas ainda funcionando.
+- Registro de poderes com 5 fontes independentes e a matriz de relações.
+- Visual "Atlas Náutico Editorial Sombrio".
+
+---
+
+## 0.2.0, 18 de dezembro de 2026: vozes (era 3.2.0)
+
+**Entrou**
+- 1.054 vozes em português, narrador masculino épico e vozes prioritárias de Jhon e Hiro.
+- Escolha automática de voz por idade, gênero e personalidade, direto na ficha.
+
+---
+
+## 0.1.1, 18 de dezembro de 2026: correções (era 3.1.1)
+
+**Entrou**
+- Importar save com segurança, idades travadas para rivais e Supernovas, busca sem spoiler, zerar em duas etapas
+  com cópia antes e estilo que funciona sem internet.
+- Foi desfeita uma vez e aplicada de novo.
+
+---
+
+## 0.1.0: a base do app (era 3.1.0)
+
+O ponto de partida do app que deu origem ao jogo.
+
+**Saiu antes da 0.5.0**
+- O calendário com datas (Calendário Marítimo, ano 1522). Ficou uma era única, sem datas.
+- Os saltos de tempo forçados e os prazos fixos de semana e mês nos eventos.
+- O envelhecimento automático dos personagens.
+- A verdade do autor à mostra fora da Mesa Mestre.
+- Os painéis repetidos do códex.
