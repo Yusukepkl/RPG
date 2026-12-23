@@ -1242,13 +1242,13 @@ function run10SceneAuditBattery(reason = 'manual') {
     const undo = window.UVP_STORE.readPreReset();
     const snd = window.UVP_AUDIO.getSettings();
 
-    const btn = (label, action, payload = '', active = false) => {
+    const btn = (label, action, payload = '', active = false, name = '') => {
       const cls = active
         ? 'border-amber-400 bg-amber-500/20 text-amber-100'
         : 'border-slate-700 bg-slate-800/60 text-slate-300 hover:border-amber-500/40';
-      return `<button type="button" data-action="${eh(action)}" data-payload="${eh(payload)}" aria-pressed="${active ? 'true' : 'false'}" class="uvp-btn px-2.5 py-1 rounded-md text-xs border ${cls}">${eh(label)}</button>`;
+      return `<button type="button" data-action="${eh(action)}" data-payload="${eh(payload)}" aria-pressed="${active ? 'true' : 'false'}"${name ? ` aria-label="${eh(name)}"` : ''} class="uvp-btn px-2.5 py-1 rounded-md text-xs border ${cls}">${eh(label)}</button>`;
     };
-    const volume = (label, bus) => `<span class="self-center w-16 text-slate-300">${eh(label)}</span>` + btn(`${label}: menos`, 'ui:volume', bus + ':-1') + `<span class="self-center w-10 text-center tabular-nums text-slate-200">${Math.round(snd[bus] * 100)}%</span>` + btn(`${label}: mais`, 'ui:volume', bus + ':1');
+    const volume = (label, bus) => `<span class="self-center w-16 text-slate-300">${eh(label)}</span>` + btn('−', 'ui:volume', bus + ':-1', false, `${label}: menos`) + `<span class="self-center w-10 text-center tabular-nums text-slate-200">${Math.round(snd[bus] * 100)}%</span>` + btn('+', 'ui:volume', bus + ':1', false, `${label}: mais`);
     const badge = (text, ok) => `<span class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] border ${ok ? 'border-emerald-500/40 text-emerald-200 bg-emerald-500/10' : 'border-rose-500/40 text-rose-200 bg-rose-500/10'}">${eh(text)}</span>`;
     const group = (title, ...rows) => `<div class="space-y-1.5"><div class="text-[11px] uppercase tracking-wider text-slate-400">${eh(title)}</div>${rows.map(r => `<div class="flex flex-wrap gap-1.5">${r}</div>`).join('')}</div>`;
 

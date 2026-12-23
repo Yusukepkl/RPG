@@ -43,17 +43,17 @@ Cada global `UVP_*` foi ligada numa campanha nova em VM; a função principal fo
 5. Ilha destruída com o capitão nela ou com viagem marcada para ela: ele não fica preso.
 
 ## Etapas (teste primeiro, em `scripts/test-pacote-g.mjs`, `G_ONLY=ID`)
-### 1. Faxina e conforto de leitura (02, 03, 08, 10)
+### 1. Faxina e conforto de leitura (02, 03, 08, 10) (feita)
 - UI-01 `tab:switch` e Alt+0 trocam a aba de verdade, inclusive `poderes`; UI-02 preferências salvas voltam ao abrir; UI-03 `[` e `]` mudam a fonte real; UI-04 "Jogador Limpo" usa o mesmo modo da aba Jogar; UI-05 daltonismo, canhoto e econômico têm botão e persistem.
 - CLEAN-01 as funções da tabela saíram e as usadas ficaram.
-### 2. Marcas do jogador (01, 03, 08, 09)
+### 2. Marcas do jogador (01, 03, 08, 09) (feita)
 - MARK-01 a 04 cada marca liga, desliga e viaja no save; MARK-05 campanha nova começa sem marcas; MARK-06 marcar não vaza ilha escondida.
-### 3. Som de verdade (02, 03, 06, 08, 10)
+### 3. Som de verdade (02, 03, 06, 08, 10) (feita)
 - SND-01 clima, mar e hora → preset; SND-02 mudo zera todos os barramentos, voz junto; SND-03 ducking de -6 dB no ambiente e volta depois da fala; SND-04 um contexto só; SND-05 som ligado por padrão e escolha lembrada; SND-06 sem `AudioContext` nada quebra; SND-07 evento do mundo troca o ambiente e o estado não muda.
-### 4. Pessoas (02, 07, 08, 11)
+### 4. Pessoas (02, 07, 08, 11) (feita)
 - NPC-01 favor e luta mudam a relação; NPC-02 quem recebe favor conta de alguém da região; NPC-03 aparição rara: no máximo uma por arco, na região certa, dura até três cenas; NPC-04 bando do Chapéu de Palha: ajudar aproxima, entregar ao Governo faz inimigo, aliado recebe convite; NPC-05 amigo civil vira combatente depois de treinar; NPC-06 ato escondido pode ser descoberto; NPC-07 trocar função na tela da Tripulação.
-### 5. Poder, oficina, achados e ilha que cai (02, 07, 08, 11, 12)
+### 5. Poder, oficina, achados e ilha que cai (02, 07, 08, 11, 12) (feita)
 - PWR-01 treinar pela cena dá domínio e gasta horas; CRF-01 cada material só na sua ilha, e a receita fecha; PROC-01 achado sai do catálogo e vai para o baú; PROC-02 explorar gera gancho; WTH-01 a tela mostra os dias que o navegador enxerga; SEC-01 pista entra na corrente de causas; ISL-01 a ilha que cai no arco 5 fica destruída depois da fuga.
-### 6. Prova por motor e fechamento
+### 6. Prova por motor e fechamento (feita)
 - ENG-xx uma prova por global; ORF-01 nenhuma função pública sem uso fora da lista de consulta, com motivo.
 - ADR 0006, evidência com capturas, adendo da auditoria, `npm test`, `tsc`, `vite build`, `PROGRESSO.md`, memória e PR.

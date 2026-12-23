@@ -842,7 +842,7 @@ function playerSeatHtml() {
   const days = (n) => n === 0 ? 'hoje' : `${n} dia${n === 1 ? '' : 's'}`;
   let text = '';
   if (s.emperorSeat) text = 'O capitão é um dos quatro Imperadores.';
-  else if (s.status === 'convite') text = `O Governo ofereceu o assento ${s.seat}. A carta espera resposta em qualquer porto (${days(s.offerDays)}).`;
+  else if (s.status === 'convite') text = `O Governo ofereceu o assento ${s.seat}. A carta espera resposta em qualquer porto do Governo (${days(s.offerDays)}).`;
   else if (s.status === 'pacto') text = s.order ? `Ordem do Governo: caçar ${s.order.name}, ${s.order.region} (${days(s.order.days)}).` : 'Pacto em vigor. Os cartazes do bando estão suspensos, e nenhuma ordem chegou.';
   else if (s.burned) text = 'O pacto com o Governo acabou, e ele não oferece duas vezes.';
   return text ? `<div id="mundo-assento-do-capitao" class="p-2 rounded bg-sky-950/40 border border-sky-500/35 text-[11px] text-sky-100">${esc(text)}</div>` : '';
@@ -1066,11 +1066,11 @@ function renderMundo() {
     </div>
     <div class="grid lg:grid-cols-3 gap-4">
       <div class="card p-4 space-y-2 lg:col-span-2">
-        <div class="flex items-center justify-between">
-          <div class="p-2 rounded bg-slate-950/80 border border-amber-500/30 text-[10px] text-slate-300 mb-1"><strong class="text-amber-200">Cargo não se pega à distância.</strong> O trono de um <strong>Yonkou</strong> muda para quem o vence de perto. O assento de <strong>Shichibukai</strong> vem por <strong>convite do Governo</strong>, para quem tem feitos, fama e poder depois do arco 5.</div>
+        <div class="flex flex-wrap items-center justify-between gap-x-3">
           <h3 class="text-xs font-bold uppercase tracking-wider text-amber-300">Shichibukai (7 assentos)</h3>
           <span class="text-[10px] text-amber-300/90">Cargos mudam sozinhos · aviso via Jornal ou proximidade</span>
         </div>
+        <div class="p-2 rounded bg-slate-950/80 border border-amber-500/30 text-[10px] text-slate-300"><strong class="text-amber-200">Cargo não se pega à distância.</strong> O trono de um <strong>Yonkou</strong> muda para quem o vence de perto. O assento de <strong>Shichibukai</strong> vem por <strong>convite do Governo</strong>, para quem tem feitos, fama e poder depois do arco 5.</div>
         ${playerSeatHtml()}
         <div class="grid sm:grid-cols-2 gap-2 text-xs">
           ${(state.shichibukai || []).map(sh => `
@@ -1686,7 +1686,7 @@ function renderMesa() {
     </div>
     <div class="grid lg:grid-cols-3 gap-4 text-xs">
       <div class="card p-4 space-y-2 lg:col-span-2">
-        <h3 class="font-bold uppercase text-amber-300">Estatísticas da Campanha (#50)</h3>
+        <h3 class="font-bold uppercase text-amber-300">Estatísticas da campanha</h3>
         <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-center">
           <div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Dia Mundial</div><div class="font-bold text-sky-200">${state.worldDay}</div></div>
           <div class="p-2 rounded bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Cenas</div><div class="font-bold text-amber-200">${state.meta.sceneNumber}</div></div>
@@ -1695,7 +1695,7 @@ function renderMesa() {
         </div>
       </div>
       <div class="card p-4 space-y-2">
-        <h3 class="font-bold uppercase text-emerald-300">Backups (3 Slots #47) & Livro (#49)</h3>
+        <h3 class="font-bold uppercase text-emerald-300">Campanhas salvas e livro</h3>
         <div class="space-y-1.5">
           ${listSaveSlots().map(({ slot: sl, occupied, info }) => `
             <div class="flex flex-wrap items-center gap-1.5">

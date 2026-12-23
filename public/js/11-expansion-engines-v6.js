@@ -2810,7 +2810,7 @@
         system: sys.label + ' (' + sys.universe + ')',
         nature: d.natures[nat] ? d.natures[nat].label : nat,
         affects: affects.map(n => d.natures[n].label).join(', '),
-        doesNotAffect: blocked.length ? blocked.map(n => d.natures[n].label).join(', ') : 'nada fica imune por natureza',
+        doesNotAffect: blocked.length ? blocked.map(n => d.natures[n].label).join(', ') : 'nada, alcança todas as naturezas',
         weakness: sys.weakness
       };
     });
@@ -2825,7 +2825,7 @@
           system: ak.label + ', ' + type + ' (' + ak.universe + ')',
           nature: d.natures[nat].label,
           affects: names(v => v > 0),
-          doesNotAffect: names(v => v === 0) || 'nada fica imune por natureza',
+          doesNotAffect: names(v => v === 0) || 'nada, alcança todas as naturezas',
           weakness: ak.weakness
         });
       });
