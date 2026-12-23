@@ -388,20 +388,16 @@ function applyCrewActivity(memberId, activityId) {
   return out;
 }
 
-function advanceCrewStaminaAndFreeWill() {
+/**
+ * Vira a cena para a tripulação: quem não recebeu tarefa age por conta própria (UVP_CREW_ENGINE) e
+ * todos recuperam o fôlego. Roda na transação de advanceScene.
+ * @param {number} scene número da cena que começa
+ */
+function advanceCrewStaminaAndFreeWill(scene) {
+  if (window.UVP_CREW_ENGINE) window.UVP_CREW_ENGINE.runFreeWill(scene);
   (state.crew || []).forEach(m => {
     if (typeof m.stamina !== 'number') m.stamina = 100;
-    const choseSomething = !!m.lastActivity;
-    if (!choseSomething && !m.restedThisScene) {
-      const pool = CREW_ACTIVITIES.filter(a => a.id !== 'descansar' && a.cost <= m.stamina);
-      if (pool.length) {
-        const pick = pool[Math.floor(uvpRand('crew-fw-' + (m.name || '')) * pool.length)];
-        m.stamina = Math.max(0, m.stamina - pick.cost);
-        if (!Array.isArray(m.historyLog)) m.historyLog = [];
-        m.historyLog.unshift({ day: state.worldDay || 1, text: `[Livre arbítrio] Escolheu sozinho: ${pick.label} (guiado por personalidade e sonhos).` });
-      }
-    }
-    if (!m.restedThisScene) m.stamina = Math.min(100, m.stamina + 15);
+    if (!m.restedThisScene) m.stamina = Math.min(100, m.stamina + CREW_ACT_TUNING.staminaPerScene);
     m.restedThisScene = false;
     m.lastActivity = '';
   });

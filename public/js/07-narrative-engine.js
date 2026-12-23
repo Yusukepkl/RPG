@@ -105,6 +105,21 @@ function restoreOpeningScene() {
 }
 
 /**
+ * O que a tripulação fez por conta própria numa cena, no formato do cartão da cena (só leitura do
+ * UVP_CREW_ENGINE: ninguém age aqui, e custo e resultado são os que o motor cobrou).
+ */
+function crewActsForScene(sceneNumber) {
+  return window.UVP_CREW_ENGINE.actsOfScene(sceneNumber).map(a => ({
+    who: a.who, role: a.role, mark: a.mark, action: a.action, why: a.why, result: a.result, cost: a.cost, defies: a.defies, link: 'Tripulação/Navio'
+  }));
+}
+
+/** A mesma coisa numa frase, para a voz do narrador ('' se ninguém agiu). */
+function crewActionLine(sceneNumber) {
+  return crewActsForScene(sceneNumber).map(a => a.who + ': ' + a.action).join(' ');
+}
+
+/**
  * Cena 1 neutra: o capitão no cais da ilha inicial, sem bando, navio ou recruta pré-definidos.
  * As opções são caminhos abertos (ouvir o porto, procurar trabalho ou companhia, sentir o próprio poder);
  * quem entra na tripulação e o que acontece depois vem das escolhas e da narração.
@@ -136,8 +151,8 @@ function buildOpeningScene1(cap, chosenFruit, chosenAffinity, profile) {
       { speaker: 'Narrador', emotion: 'Tensão crescente', text: `Patrulhas da guarda costeira revistam barcos pequenos e as tavernas fervem de boatos. ${powerLine}` }
     ],
     autonomousActions: [
-      { who: 'Cais de ' + islName, role: 'Mundo Vivo', action: 'Estivadores apressam o descarregamento com medo de apreensões da guarda costeira.', cost: 'Vigilância redobrada nas tavernas.' },
-      { who: 'Guarnição Costeira', role: 'Facção', action: 'Dois guardas inspecionam saveiros atrás de armas sem registro e forasteiros sem salvo-conduto.', cost: 'Risco de abordagem caso haja tumulto.' }
+      { who: 'Cais de ' + islName, role: 'Mundo Vivo', action: 'Estivadores apressam o descarregamento com medo de apreensões da guarda costeira.', cost: 'Vigilância redobrada nas tavernas.', link: 'Mundo Vivo' },
+      { who: 'Guarnição Costeira', role: 'Facção', action: 'Dois guardas inspecionam saveiros atrás de armas sem registro e forasteiros sem salvo-conduto.', cost: 'Risco de abordagem caso haja tumulto.', link: 'Mundo Vivo' }
     ],
     options: [
       {
@@ -1345,20 +1360,13 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       { who: sideCrew ? sideCrew.name : cap, role: sideCrew ? sideCrew.role : 'Capitão', action: moment.crew, cost: 'Ninguém dorme hoje.', link: 'Tripulação/Navio' },
       { who: 'Marinha', role: 'no cerco', action: moment.place, cost: 'A saída fica mais estreita.', link: 'Mundo Vivo' }
     ] : [
-      {
-        who: sideCrew ? sideCrew.name : cap,
-        role: sideCrew ? sideCrew.role : 'Capitão',
-        action: `Revisou o casco e bateu nos barris de provisão, um por um${Number(state.meta.supplies) < 30 ? ', e não gostou do som' : ''}.`,
-        cost: 'Vigília sem trégua contra contrabandistas.',
-        link: 'Tripulação/Navio'
-      },
+      ...crewActsForScene(sceneNumber),
       {
         who: leadNpc ? leadNpc.name : (topFac ? topFac.name : 'Movimento Marítimo'),
         role: leadNpc ? ((window.UVP_NPC_ENGINE && window.UVP_NPC_ENGINE.presenceLabel(leadNpc.id)) || leadNpc.faction || 'gente do lugar') : (topFac ? topFac.culture : 'o mar'),
         action: leadNpc
           ? `Segue a própria vida em ${loc}.`
           : (topFac ? topFac.lastAction : 'Saveiros pesqueiros e lanchas de ronda manobram na foz da enseada.'),
-        cost: 'Preços oscilam no mercado e patrulhas intensificam revistas.',
         link: 'Mundo Vivo'
       }
     ];
@@ -1375,6 +1383,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       premise: sanitizeNarrativeOutput(outcome),
       paragraphs,
       autonomousActions,
+      crewAction: moment ? '' : crewActionLine(sceneNumber),
       options,
       readSnapshot: snap,
       directorBeat,
@@ -1785,7 +1794,7 @@ function advanceScene(label, outcome, meta = {}) {
       state.survivalState.water = Math.max(0, (state.survivalState.water || 85) - 3);
       state.survivalState.rations = Math.max(0, (state.survivalState.rations || 80) - 3);
     }
-    advanceCrewStaminaAndFreeWill();
+    advanceCrewStaminaAndFreeWill(nextScene);
     if (state.crewMorale) {
       state.crewMorale.fatigue = Math.min(100, (state.crewMorale.fatigue || 15) + 3);
       state.crewMorale.mutinyRisk = (state.crewMorale.morale < 30 || state.crewMorale.loyalty < 30) ? 'Crítico' : (state.crewMorale.morale < 50 || state.crewMorale.fatigue > 75) ? 'Alto' : (state.crewMorale.morale < 70 || state.crewMorale.fatigue > 45) ? 'Moderado' : 'Baixo';
@@ -1865,9 +1874,8 @@ function advanceScene(label, outcome, meta = {}) {
         premise: resolvedOutcome,
         paragraphs,
         mechanicalNotes: mechNotes.slice(0, 8),
-        autonomousActions: [
-          { who: sideCrew ? sideCrew.name : cap, role: sideCrew ? sideCrew.role : 'Capitão', action: 'Inspecionou o convés e conferiu os mantimentos.', cost: 'Vigília contínua.' }
-        ],
+        autonomousActions: crewActsForScene(nextScene),
+        crewAction: crewActionLine(nextScene),
         options,
         readSnapshot: snap,
         combatState: actionCombatState || ((state.currentScene && state.currentScene.combatState) ? state.currentScene.combatState : { active: false, enemy: 'Nenhum', position: 'Livre', cover: 'Nenhuma', bodyCost: 'Nenhum', escapePrice: 'N/A' })

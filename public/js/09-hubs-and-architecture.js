@@ -171,6 +171,9 @@
       window.UVP_NPC_ENGINE.hearOfEvent({ code: ev.code || null, island: islandName, title, severity });
     }
 
+    // A ilha guarda o que aconteceu nela (histórico do UVP_LIVING_WORLD).
+    if (ev.code && !ev.regionWide && window.UVP_LIVING_WORLD) window.UVP_LIVING_WORLD.noteIsland(ev.code, { text: title, ref: ev.step || null });
+
     // 5. Preço na ilha do evento (economia viva, Pacote V): choque com prazo no porto onde aconteceu.
     // Evento de região inteira (bloqueio, propaganda) não mexe numa ilha só: o bloqueio já pesa no preço.
     if (!ev.regionWide && window.UVP_ECON_ENGINE && typeof window.UVP_ECON_ENGINE.applyEventShock === 'function') {
@@ -363,18 +366,6 @@
       const owed = window.UVP_NARRATIVE_ENGINE.freshLine(brief.overduePromises.map(p => ({ key: 'promessa|' + p, text: `Uma promessa em aberto pesa no ambiente: ${p}.` })), s.id);
       if (owed) s.paragraphs.push({ speaker: 'Narrador', emotion: 'Dívida de Palavra', text: owed });
     }
-    // Ensure crew autonomy entries respect stamina
-    safeArray(state.crew).slice(0, 2).forEach(m => {
-      if (m && !s.autonomousActions.some(a => a.who === m.name)) {
-        const low = (typeof m.stamina === 'number') && m.stamina < 30;
-        s.autonomousActions.push({
-          who: m.name,
-          role: m.role || 'Tripulante',
-          action: low ? 'Exausto — exige pausa ou apoio antes de novo esforço.' : 'Avalia as rotas de saída e observa quem se aproxima da doca.',
-          cost: low ? 'Estamina crítica.' : 'Atenção redobrada.'
-        });
-      }
-    });
     // Ensure 4 tactical situational choices anchored to tracked quest / island war state
     // Na crise e na fuga valem só as saídas que o diretor dos arcos deu.
     if (s.options.length < 4 && !s.arcMoment && !(s.liveContext && s.liveContext.voyageActive)) {
@@ -857,10 +848,8 @@
           text: `Passagem em ${curIslName || 'mar aberto'} (clima: ${state.weather || 'Céu Aberto'}).`
         });
         if (state.crewDiaries[member.name].length > 20) state.crewDiaries[member.name].length = 20;
-        const pairKey = [capName, member.name].sort().join('::');
-        const prev = Number(state.crewRelations[pairKey] || 0);
-        // Never regresses on neutral/shared survival scenes
-        if (prev < 100) state.crewRelations[pairKey] = Math.min(100, prev + 1);
+        // Convivência com o capitão: a afinidade só sobe (relationNeverRegresses).
+        touchCrewRelation(capName, member.name, { affinity: 1 });
       }
     }
 

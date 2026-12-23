@@ -340,6 +340,7 @@
         }
       },
       gear: emptyGearState(),
+      crewLife: { acts: [], training: {}, watchUntilScene: 0 },
       npcWorld: { strawHat: { relation: 'neutro', history: [] }, rareAppearances: [] },
       voyage: {
         // currentLocId é leitura do local atual (state.islandCode, UVP_SLICES); não mora aqui.
@@ -362,7 +363,7 @@
     }
     const v = state.enginesV6;
     const def = buildDefaultV6State();
-    ['worldSim', 'combat', 'mysteries', 'npcs', 'npcWorld', 'social', 'econ', 'craft', 'gear', 'voyage', 'director'].forEach(k => {
+    ['worldSim', 'combat', 'mysteries', 'npcs', 'npcWorld', 'social', 'econ', 'craft', 'gear', 'crewLife', 'voyage', 'director'].forEach(k => {
       if (!v[k] || typeof v[k] !== 'object') v[k] = def[k];
     });
     if (!v.econ.islands || !Object.keys(v.econ.islands).length) v.econ.islands = def.econ.islands;
@@ -3117,7 +3118,8 @@
     const injuries = (typeof state !== 'undefined' && state && Array.isArray(state.injuries)) ? state.injuries : [];
     const who = m.isCaptain ? ['Capitão', String(m.name || '')] : [String(m.name || '')];
     const bad = injuries.some(inj => inj && who.includes(String(inj.target || '')) && (inj.severity === 'grave' || inj.permanent));
-    return bad ? tuning.badlyInjuredWeight : 1;
+    const trained = m.isCaptain ? 1 : trainingOf(m.id).mult;
+    return (bad ? tuning.badlyInjuredWeight : 1) * trained;
   }
 
   /** O capitão como membro do bando, pela classe escolhida na criação (null em save sem classe). */
@@ -3312,8 +3314,202 @@
     };
   }
 
+  // ---- Vontade própria: quem não recebeu tarefa age sozinho (CREW_FREE_ACTS, módulo 02) ----
+  // Estado em enginesV6.crewLife: acts (o que cada um fez, com custo e resultado reais), training
+  // (treinos por tripulante) e watchUntilScene (até quando a vigia protege o navio da ronda).
+
+  function crewLifeState() {
+    const v = ensureState();
+    return v ? v.crewLife : null;
+  }
+
+  /** Treino de um tripulante: quantos fez, o nível e quanto a função dele rende. */
+  function trainingOf(memberId) {
+    const cl = crewLifeState();
+    return crewTrainingLevel(cl && cl.training[String(memberId)]);
+  }
+
+  /** Quem pode agir por conta própria agora: vivo, livre, sem tarefa pedida e sem ter descansado. */
+  function freeMembers() {
+    return (state.crew || []).filter(m => m && memberWeight(m) > 0 && !m.lastActivity && !m.restedThisScene);
+  }
+
+  /** Ferimento temporário de alguém a bordo que ainda tem o que encurtar. */
+  function curableInjury() {
+    const aboard = new Set(['Capitão'].concat((state.crew || []).filter(m => memberWeight(m) > 0).map(m => m.name)));
+    return (state.injuries || []).find(i => i && !i.permanent && Number(i.daysRemaining) > 1 && aboard.has(String(i.target))) || null;
+  }
+
+  /** O marco do arco 5 está no auge: ninguém sai para pescar. */
+  function crewHeldByArc() {
+    const a = arcsState();
+    return Boolean(a && (a.phase === 'crise' || a.phase === 'fuga'));
+  }
+
+  function pickWeighted(list, roll) {
+    let x = roll * list.reduce((s, e) => s + e.weight, 0);
+    for (const e of list) { x -= e.weight; if (x < 0) return e.act; }
+    return list[list.length - 1].act;
+  }
+
+  /** Aplica o ganho e o custo de um ato. Devolve o que mudou em texto de registro. */
+  function applyCrewAct(member, act, ctx, roll) {
+    const g = act.gain;
+    const got = [];
+    const paid = [];
+    const names = { ferido: '', peca: '' };
+    const move = (cur, delta, set) => { const to = clamp(cur + delta, 0, 100); set(to); return to - cur; };
+    const note = (n, what) => { if (n > 0) got.push('+' + n + ' ' + what); else if (n < 0) paid.push(-n + ' ' + what); };
+    if (g.hull) note(move(Number(state.meta.hull) || 0, g.hull, x => { state.meta.hull = x; }), 'de casco');
+    if (g.supplies) note(move(Number(state.meta.supplies) || 0, g.supplies, x => { state.meta.supplies = x; }), 'de mantimentos');
+    if (g.morale && state.crewMorale) note(move(Number(state.crewMorale.morale) || 0, g.morale, x => { state.crewMorale.morale = x; }), 'de moral');
+    if (g.fatigue && state.crewMorale) { const d = move(Number(state.crewMorale.fatigue) || 0, g.fatigue, x => { state.crewMorale.fatigue = x; }); if (d) got.push(d + ' de cansaço do bando'); }
+    if (g.heal) {
+      const inj = curableInjury();
+      inj.daysRemaining -= g.heal;
+      names.ferido = inj.target === 'Capitão' ? ((state.meta && state.meta.captainName) || 'quem comanda') : inj.target;
+      got.push('ferimento de ' + names.ferido + ' sara um dia antes');
+    }
+    if (g.watch) { crewLifeState().watchUntilScene = ctx.scene + 1; got.push('a ronda perde a pista do navio até a próxima cena'); }
+    if (g.training) {
+      const cl = crewLifeState();
+      const key = String(member.id);
+      const before = trainingOf(key);
+      cl.training[key] = before.points + g.training;
+      const after = trainingOf(key);
+      got.push(after.level > before.level ? 'função sobe para ' + after.label : 'treino ' + after.points + (after.next ? '/' + after.next : ''));
+      state.crewTrainings.unshift({ day: livingDay(), scene: ctx.scene, who: member.name, memberId: member.id, text: after.level > before.level ? 'Chegou ao nível ' + after.label + ' na função.' : 'Treinou por conta própria.', level: after.label, points: after.points });
+      if (state.crewTrainings.length > CREW_ACT_TUNING.listKept) state.crewTrainings.length = CREW_ACT_TUNING.listKept;
+    }
+    if (g.study) {
+      const piece = unknownPiece();
+      const done = confirmProvenance(piece.instId, member.name);
+      names.peca = done.name;
+      got.push('procedência de ' + done.name + ' confirmada');
+    }
+    if (g.rumor) {
+      const region = hereRegion();
+      const pool = NPC_BANK.filter(e => e.regionBase === region && !e.strawHat && !findKnownNpc(e.id) && !npcIsDead(e.id));
+      const pick = pool.length ? pool[Math.floor(roll * pool.length)] : null;
+      const heard = pick ? hearRumor(pick.id, member.name + ' ouviu esse nome numa taverna no dia ' + livingDay() + '.') : null;
+      got.push(heard && heard.ok ? 'um nome novo no dossiê: ' + heard.npc.name : 'nenhum nome novo');
+    }
+    if (g.rep) {
+      noteIslandStanding(state.islandCode, g.rep, member.name + (act.id === 'dar_comida' ? ' repartiu comida do navio no cais.' : ' ajudou moradores perto do cais.'));
+      got.push('a ilha vê o bando com olhos melhores');
+    }
+    if (g.berries) {
+      const value = g.berries === 'bet' ? ctx.bet : ctx.tip;
+      const won = g.berries === 'bet' && roll * 100 < CREW_ACT_TUNING.betWinPct;
+      state.meta.berries = Math.max(0, (Number(state.meta.berries) || 0) + (won ? value : -value));
+      if (won) got.push('+' + formatBerries(value)); else paid.push(formatBerries(value));
+      safeLedger('TRIPULAÇÃO', member.name + (g.berries === 'bet' ? (won ? ' ganhou ' : ' perdeu ') + 'nos dados: ' : ' gastou na taverna: ') + formatBerries(value) + '.');
+    }
+    return { got, paid, names };
+  }
+
+  /**
+   * A tripulação age por conta própria nesta cena: até CREW_ACT_TUNING.actsPerScene pessoas, quem está
+   * há mais tempo sem agir primeiro. Quem está no fim das forças descansa. Roda na transação da cena.
+   * @param {number} scene número da cena que começa
+   * @returns {object[]} atos feitos (os mesmos que a cena e o Local mostram)
+   */
+  function runFreeWill(scene) {
+    const cl = crewLifeState();
+    if (!cl || cl.acts.some(a => a.scene === scene)) return [];
+    return runTx('Vontade própria da tripulação', ['UVP_CREW_ENGINE', 'UVP_NPC_ENGINE', 'UVP_SOCIAL_MEMORY'], (tx) => {
+      const T = CREW_ACT_TUNING;
+      const capName = (state.meta && state.meta.captainName) || 'Capitão';
+      (state.crew || []).forEach(m => { const r = crewRelationOf(capName, m.name); if (r.tension > 0) touchCrewRelation(capName, m.name, { tension: -T.tensionCalm }); });
+      if (crewHeldByArc()) return { ok: true, acts: [] };
+      const atSea = !state.islandCode || Boolean(ensureState().voyage.active);
+      const free = freeMembers();
+      const lastOf = (m) => cl.acts.find(a => a.memberId === m.id) || null;
+      const order = free.slice().sort((a, b) => ((lastOf(a) || { scene: -1 }).scene - (lastOf(b) || { scene: -1 }).scene)
+        || npcHash32(livingSeed() + '|vez|' + a.id + '|' + scene) - npcHash32(livingSeed() + '|vez|' + b.id + '|' + scene));
+      const region = atSea ? null : hereRegion();
+      const made = [];
+      for (const m of order) {
+        if (made.length >= T.actsPerScene) break;
+        const rnd = npcRng(livingSeed() + '|vontade|' + m.id + '|' + scene);
+        const cls = memberClass(m);
+        const sub = findCrewClass(cls.subclass);
+        const temperament = crewTemperament(m);
+        const stamina = Number.isFinite(Number(m.stamina)) ? Number(m.stamina) : 100;
+        const base = { scene, day: livingDay(), memberId: m.id, who: m.name, role: crewClassText(m) || m.role || 'Tripulante', code: atSea ? null : state.islandCode };
+        if (stamina < T.restBelow) {
+          m.stamina = Math.min(100, stamina + T.restGain);
+          m.restedThisScene = true;
+          made.push(Object.assign(base, { actId: 'descansar', mark: 'Descanso', defies: false, action: 'Largou o serviço e dormiu até perder a hora.', why: 'O corpo decidiu primeiro.', result: '+' + (m.stamina - stamina) + '% de estamina', cost: 'fora do serviço nesta cena' }));
+          continue;
+        }
+        const ctx = {
+          scene, hull: Number(state.meta.hull) || 0, supplies: Number(state.meta.supplies) || 0, berries: Number(state.meta.berries) || 0,
+          morale: state.crewMorale ? Number(state.crewMorale.morale) || 0 : 100, fatigue: state.crewMorale ? Number(state.crewMorale.fatigue) || 0 : 0,
+          heat: region ? presenceIn(region).reduce((s, p) => s + p.heat, 0) : 0,
+          tip: getScaledPrice(T.tipBerries), bet: getScaledPrice(T.betBerries),
+          hurt: Boolean(curableInjury()), trained: trainingOf(m.id).next === null, unknownPiece: Boolean(unknownPiece()),
+          tension: crewRelationOf(capName, m.name).tension
+        };
+        const last = lastOf(m);
+        const options = crewFreeActWeights({ classId: cls.classId, subClassId: sub ? sub.id : null, temperament, lastAct: last ? last.actId : null, atSea, stamina, taken: made.map(x => x.actId) }, ctx);
+        if (!options.length) continue;
+        const act = pickWeighted(options, rnd());
+        const out = applyCrewAct(m, act, ctx, rnd());
+        const spent = crewActStamina(act);
+        m.stamina = Math.max(0, stamina - spent);
+        if (act.gain.calm) (state.crew || []).forEach(x => { if (x !== m && crewRelationOf(capName, x.name).tension > 0) touchCrewRelation(capName, x.name, { tension: -act.gain.calm }); });
+        if (act.defies) touchCrewRelation(capName, m.name, { tension: T.tensionPerDefiance, note: temperament.disagree });
+        const fill = (t) => t.replace('{ferido}', out.names.ferido).replace('{peca}', out.names.peca);
+        const cost = (spent ? [spent + '% de estamina'] : []).concat(out.paid, act.defies ? ['mais tensão com o capitão'] : []);
+        const rec = Object.assign(base, { actId: act.id, mark: act.mark, defies: act.defies, action: fill(act.action[Math.floor(rnd() * act.action.length)]), why: act.why, result: out.got.join('; ') || (act.id === 'reclamar' ? 'o convés inteiro ouviu' : 'nada ganho'), cost: cost.join(', ') });
+        made.push(rec);
+        if (!Array.isArray(m.historyLog)) m.historyLog = [];
+        m.historyLog.unshift({ day: rec.day, text: 'Por conta própria: ' + rec.action });
+        if (m.historyLog.length > 20) m.historyLog.length = 20;
+        if (tx) tx.queueEvent('CREW_ACTED_ALONE', { memberId: m.id, actId: act.id, scene, defies: act.defies }, { sourceEngine: 'UVP_CREW_ENGINE' });
+      }
+      cl.acts.unshift(...made);
+      if (cl.acts.length > T.actsKept) cl.acts.length = T.actsKept;
+      crewLifeMoment(scene);
+      return { ok: true, acts: made };
+    }).acts || [];
+  }
+
+  /** Convívio: de vez em quando duas pessoas livres dividem um momento, e a relação delas muda. */
+  function crewLifeMoment(scene) {
+    const T = CREW_ACT_TUNING;
+    const free = freeMembers();
+    const rnd = npcRng(livingSeed() + '|convivio|' + scene);
+    if (free.length < 2 || rnd() * 100 >= T.lifePct) return null;
+    const a = free[Math.floor(rnd() * free.length)];
+    const others = free.filter(m => m !== a);
+    const b = others[Math.floor(rnd() * others.length)];
+    const rel = crewRelationOf(a.name, b.name);
+    const morale = state.crewMorale ? Number(state.crewMorale.morale) || 0 : 100;
+    const pool = CREW_LIFE_SCENES.filter(s => rel.affinity >= (s.minAffinity || 0) && morale <= (s.maxMorale || 100));
+    const pick = pool[Math.floor(rnd() * pool.length)];
+    const text = pick.text[Math.floor(rnd() * pick.text.length)].split('{a}').join(a.name).split('{b}').join(b.name);
+    touchCrewRelation(a.name, b.name, { affinity: pick.affinity, tension: pick.tension, note: text });
+    state.crewLifeEvents.unshift({ day: livingDay(), scene, pair: a.name + ' e ' + b.name, cat: pick.cat, text });
+    if (state.crewLifeEvents.length > T.listKept) state.crewLifeEvents.length = T.listKept;
+    return pick.cat;
+  }
+
+  /** O que a tripulação fez por conta própria numa cena. Só leitura. */
+  function actsOfScene(scene) {
+    const cl = crewLifeState();
+    return cl ? cl.acts.filter(a => a.scene === scene) : [];
+  }
+
+  /** A vigia de alguém do bando ainda cobre o navio nesta cena? */
+  function watchActive() {
+    const cl = crewLifeState();
+    return Boolean(cl && cl.watchUntilScene && Number(state.meta && state.meta.sceneNumber) <= cl.watchUntilScene);
+  }
+
   window.UVP_CREW_ENGINE = Object.freeze({
-    version: '1.0.0',
+    version: '1.1.0',
     listClasses: () => crewClassData().classes.map(c => ({ id: c.id, label: c.label, duty: c.duty, subclasses: c.subclasses.slice(), affinities: c.affinities.slice(), effects: Object.assign({}, c.effects), captainOnly: Boolean(c.captainOnly) })),
     findClass: findCrewClass,
     classifyRole,
@@ -3327,7 +3523,11 @@
     setMemberClass,
     openSlots: openClassSlotsFor,
     candidatesHere,
-    describeForNarration
+    describeForNarration,
+    runFreeWill,
+    actsOfScene,
+    trainingOf,
+    memberWeight
   });
 
   // ---------------------------------------------------------------------------
@@ -3367,6 +3567,45 @@
     const v = ensureState();
     g.log.unshift({ day: v ? v.worldSim.day : 1, text });
     if (g.log.length > 30) g.log.length = 30;
+  }
+
+  /** Linha no registro da peça (procedência): as mais novas primeiro. */
+  function gearRegister(inst, text) {
+    if (!Array.isArray(inst.registro)) inst.registro = [];
+    inst.registro.unshift({ day: livingDay(), text });
+    if (inst.registro.length > PROVENANCE_RULES.registryKept) inst.registro.length = PROVENANCE_RULES.registryKept;
+  }
+
+  /** Primeira peça do baú cuja origem ninguém provou ainda (consumível não conta). Só leitura. */
+  function unknownPiece() {
+    const v = ensureState();
+    return Object.values((v && v.gear && v.gear.items) || {}).find(inst => {
+      const item = catalogItem(inst.itemId);
+      return item && item.slot !== 'consumivel' && !itemProvenance(item, inst).confirmed;
+    }) || null;
+  }
+
+  /** Alguém do bando prova de onde a peça veio: a ficha deixa de ser boato e o mercador para de descontar. */
+  function confirmProvenance(instId, who) {
+    const inst = ensureGear().items[instId];
+    const item = catalogItem(inst.itemId);
+    inst.provado = { day: livingDay(), who };
+    gearRegister(inst, who + ' leu as marcas e confirmou a origem.');
+    return item;
+  }
+
+  /** O capitão está com uma peça procurada à mostra (equipada)? */
+  function huntedPieceInView() {
+    const v = ensureState();
+    const g = v && v.gear;
+    if (!g || !g.equipped) return null;
+    return Object.values(g.equipped).map(id => (id ? g.items[id] : null)).find(inst => inst && itemHunter(catalogItem(inst.itemId))) || null;
+  }
+
+  /** Nome de quem perdeu a peça, nunca o código. */
+  function gearLoserName(id) {
+    const ent = findKnownNpc(id) || getEntityReadOnly(id);
+    return (ent && (ent.name || ent.title)) || 'um derrotado';
   }
 
   /** Estágio de domínio que vale para o item: o do sistema dele, se o capitão o usa; senão o mais alto. */
@@ -3470,8 +3709,11 @@
         durability: item.maxDurability,
         maxDurability: item.maxDurability,
         acquiredDay: v.worldSim.day,
-        source: String(o.source || 'achado')
+        source: String(o.source || 'achado'),
+        origem: { day: v.worldSim.day, code: state.islandCode && !v.voyage.active ? state.islandCode : null },
+        registro: []
       };
+      gearRegister(g.items[instId], provenanceFromSource(o.source).text);
       gearLog(g, item.name + ' (' + item.tier + ') entrou no baú: ' + String(o.source || 'achado') + '.');
       if (tx) tx.queueEvent('GEAR_ACQUIRED', { instId, itemId: item.id, rank: item.tier, source: String(o.source || 'achado') }, { sourceEngine: 'UVP_EQUIPMENT_ENGINE' });
       return { ok: true, instId, itemId: item.id, name: item.name, rank: item.tier };
@@ -3565,6 +3807,7 @@
       if (before > 0 && inst.durability === 0) {
         const item = catalogItem(inst.itemId);
         gearLog(g, (item ? item.name : inst.itemId) + ' quebrou em combate.');
+        gearRegister(inst, 'Quebrou em combate.');
       }
       return { ok: true, instId: inst.instId, durability: inst.durability, maxDurability: inst.maxDurability };
     }, { persist: false });
@@ -3670,7 +3913,8 @@
     const item = inst ? catalogItem(inst.itemId) : null;
     if (!inst || !item) return 0;
     const ratio = item.slot === 'consumivel' ? 1 : Math.max(0, inst.durability) / Math.max(1, inst.maxDurability);
-    return Math.round(item.price * t.sellRatio * ratio * localPriceMult(locId || currentLocId()));
+    const proven = item.slot === 'consumivel' || itemProvenance(item, inst).confirmed ? 1 : PROVENANCE_RULES.unprovenSellMult;
+    return Math.round(item.price * t.sellRatio * ratio * proven * localPriceMult(locId || currentLocId()));
   }
 
   /** Vende uma peça do baú no porto atual (se estiver equipada, sai do slot). */
@@ -3726,6 +3970,7 @@
       const g = ensureGear();
       state.meta.berries -= cost;
       g.items[instId].durability = g.items[instId].maxDurability;
+      gearRegister(g.items[instId], 'Reparada no porto' + (state.islandCode && islandByCode(state.islandCode) ? ' de ' + islandByCode(state.islandCode).name : '') + '.');
       gearLog(g, item.name + ' reparado por ' + cost.toLocaleString('pt-BR') + ' B$.');
       safeLedger('FORJA', 'Reparo de ' + item.name + ' (' + cost.toLocaleString('pt-BR') + ' B$).');
       if (tx) tx.queueEvent('GEAR_REPAIRED', { instId, itemId: item.id, cost }, { sourceEngine: 'UVP_EQUIPMENT_ENGINE' });
@@ -3785,6 +4030,7 @@
       inst.rank = plan.next.tier;
       inst.maxDurability = plan.next.maxDurability;
       inst.durability = Math.max(1, Math.round(plan.next.maxDurability * ratio));
+      gearRegister(inst, 'Forjada de novo: agora é ' + plan.next.name + '.');
       gearLog(g, 'Forjado: ' + plan.next.name + ' (' + plan.next.tier + ').');
       safeLedger('FORJA', 'Forja: ' + plan.next.name + ' (' + plan.next.tier + ') por ' + plan.cost.toLocaleString('pt-BR') + ' B$ em ' + plan.locId + '.');
       recordCauseSafe('GEAR_FORGED', 'Forja de ' + plan.next.name + ' em ' + plan.locId, v.worldSim.day, [plan.locId, plan.next.id], ['UVP_EQUIPMENT_ENGINE', 'UVP_ECON_ENGINE']);
@@ -3817,7 +4063,7 @@
   function lootFrom(defenderId, defenderRank, salt) {
     const item = lootPick(defenderId, defenderRank, salt);
     if (!item) return null;
-    const got = acquireItem(item.id, { source: 'saque de ' + defenderId });
+    const got = acquireItem(item.id, { source: 'saque de ' + gearLoserName(defenderId) });
     return got && got.ok ? { instId: got.instId, itemId: item.id, name: item.name, rank: item.tier } : null;
   }
 
@@ -5510,7 +5756,7 @@
   // recrutada, pausas, notoriedade dos bandos, marcos do Chapéu de Palha e registro de movimentos).
 
   const LIVING_LISTS = ['blockades', 'uprisings', 'auctions', 'hunts', 'moves'];
-  const LIVING_MAPS = ['relations', 'islandControl', 'regionHeat', 'people', 'pauses', 'notoriety', 'hq', 'crews600'];
+  const LIVING_MAPS = ['relations', 'islandControl', 'regionHeat', 'people', 'pauses', 'notoriety', 'hq', 'crews600', 'islandLog'];
   const MOVE_LOG_MAX = 120;
   const _islandByCode = new Map();
 
@@ -5529,13 +5775,71 @@
   function ensureLivingSlice(v) {
     if (!v.living || typeof v.living !== 'object') v.living = { version: 1 };
     const L = v.living;
+    const oldLog = !L.islandLog;
     LIVING_LISTS.forEach(k => { if (!Array.isArray(L[k])) L[k] = []; });
     LIVING_MAPS.forEach(k => { if (!L[k] || typeof L[k] !== 'object' || Array.isArray(L[k])) L[k] = {}; });
     if (!L.strawHat || typeof L.strawHat !== 'object') L.strawHat = { done: 0, log: [] };
     if (!Array.isArray(L.strawHat.log)) L.strawHat.log = [];
     if (!L.warlord || typeof L.warlord !== 'object') L.warlord = { status: 'nenhum', seat: null, untilDay: 0, nextOfferDay: 0, sinceDay: null, order: null, nextOrderDay: 0, orderSeq: 0, burned: false };
     ensurePressSlice(L);
+    if (oldLog) backfillIslandLog(L);
     return L;
+  }
+
+  /** Linha no histórico de uma ilha. Mesma linha no mesmo dia não repete. */
+  function writeIslandNote(L, code, entry) {
+    const list = L.islandLog[code] || (L.islandLog[code] = []);
+    if (list.some(e => e.day === entry.day && e.text === entry.text)) return false;
+    list.unshift({ day: entry.day, text: String(entry.text), ref: entry.ref || null, by: entry.by || 'mundo' });
+    if (list.length > ISLAND_LOG_RULES.kept) list.length = ISLAND_LOG_RULES.kept;
+    return true;
+  }
+
+  /** Save de antes do histórico: refaz a memória das ilhas com o que já estava gravado e era público. */
+  function backfillIslandLog(L) {
+    const rows = [];
+    const places = state.discoveredPlacesByIsland || {};
+    Object.keys(places).forEach(code => { const p = Array.isArray(places[code]) && places[code][0]; if (p && islandByCode(code)) rows.push({ code, day: Number(p.visitedDay) || 1, text: 'O bando pisou aqui pela primeira vez.', ref: 'chegada', by: 'bando' }); });
+    L.moves.forEach(m => { if (m && m.publico && m.code) rows.push({ code: m.code, day: m.day, text: m.texto, ref: m.tipo }); });
+    L.deeds.forEach(d => { if (d && d.code && d.knownDay !== null && DEED_TYPES[d.kind] && !DEED_TYPES[d.kind].discreto) rows.push({ code: d.code, day: d.knownDay, text: d.verdade, ref: d.kind, by: 'bando' }); });
+    rows.sort((a, b) => a.day - b.day).forEach(r => writeIslandNote(L, r.code, r));
+  }
+
+  /** Reputação do bando numa ilha: a memória social guarda pelo código do atlas ou pelo local do Códex. */
+  function islandReputation(code) {
+    const v = ensureState();
+    const isl = islandByCode(code);
+    const rep = v.social.localReputation || {};
+    const keys = [code].concat(isl && isl.locId && isl.locId !== code ? [isl.locId] : []);
+    return clamp(keys.reduce((s, k) => s + (Number(rep[k]) || 0), 0), -100, 100);
+  }
+
+  /** Ato do bando que mexe com o povo de uma ilha: reputação local e linha no histórico. */
+  function noteIslandStanding(code, weight, text) {
+    if (!code) return;
+    logSocialEvent({ kind: weight > 0 ? 'favor' : 'traicao', actorId: 'PLAYER', locationId: code, witnessed: true, weight, note: text });
+    writeIslandNote(ensureLiving(), code, { day: livingDay(), text, ref: 'ajuda', by: 'bando' });
+  }
+
+  /**
+   * A ilha como o bando a conhece: postura e por quê, o que aconteceu lá, quem sofreu, quem ganhou, o
+   * que melhora e o que piora. Só leitura; consequência que ainda viaja aparece sem dizer qual é.
+   * @param {string} code código do atlas
+   */
+  function islandHistory(code) {
+    const L = ensureLiving();
+    const step = islandPosture(islandReputation(code));
+    const entries = L.islandLog[code] || [];
+    const last = entries.find(e => ISLAND_IMPACT[e.ref]);
+    const impact = last ? ISLAND_IMPACT[last.ref] : ['Ninguém que o bando saiba.', 'Ninguém que o bando saiba.'];
+    const advice = ISLAND_ADVICE[step.posture];
+    const travelling = L.deedEffects.some(e => { const d = L.deeds.find(x => x.id === e.deedId); return d && d.code === code; });
+    return {
+      posture: step.posture, why: step.why,
+      entries: entries.slice(0, ISLAND_LOG_RULES.shown).map(e => ({ day: e.day, text: e.text, by: e.by })),
+      suffered: impact[0], gained: impact[1], better: advice[0], worse: advice[1],
+      pending: travelling ? 'O que o bando fez aqui ainda está chegando a quem não estava.' : ''
+    };
   }
 
   function sheetOf(id) { return FACTION_SHEETS.find(s => s.id === id) || null; }
@@ -5829,7 +6133,7 @@
       const newsTipo = MOVE_NEWS_TIPO[plan.tipo || 'MARCO'] || 'bando-famoso';
       const mega = window.UVP_MEGA_UPGRADE;
       if (mega && typeof mega.propagateWorldEvent === 'function') {
-        mega.propagateWorldEvent({ island: plan.islandName || (islandsOfRegion(plan.regiao)[0] || {}).name || plan.regiao, code: plan.code || null, regionWide: !plan.code, sea: plan.regiao, kind: kind || 'faccao', severity: severity || 3, faction: actorName0, title: text, skipDelayed: true, newsTipo, fama });
+        mega.propagateWorldEvent({ island: plan.islandName || (islandsOfRegion(plan.regiao)[0] || {}).name || plan.regiao, code: plan.code || null, regionWide: !plan.code, sea: plan.regiao, kind: kind || 'faccao', severity: severity || 3, faction: actorName0, title: text, step: plan.tipo || null, skipDelayed: true, newsTipo, fama });
       } else {
         publishNews({ day, tipo: newsTipo, code: plan.code || null, region: plan.regiao, island: plan.islandName || null, headline: text, severity: severity || 3, fama });
       }
@@ -6696,6 +7000,7 @@
       state.rumors.unshift({ day, source: 'Cais de ' + deed.island, trueVersion: deed.verdade, spreadVersion: pro50DistortRumor(deed.verdade, 1), state: 'fresco', region: deed.region, deliveryDay: day, deedId: deed.id });
       if (state.rumors.length > 30) state.rumors.length = 30;
       deed.witnesses = npcWitnessDeed(deed, def, day);
+      if (deed.code) writeIslandNote(L, deed.code, { day, text: deed.verdade, ref: deed.kind, by: 'bando' });
     }
     Object.keys(def.rep).forEach(fac => {
       if (sheetOf(fac)) L.deedEffects.push({ deedId: deed.id, type: 'rep', fac, delta: def.rep[fac], dueDay: day + factionLearnDelay(fac, deed.region) });
@@ -6938,6 +7243,7 @@
         text = 'O bando lucrou com a confusão enquanto ' + name + ' tentava ' + what + '.';
         if (facId) rep = changePlayerRep(facId, def.rep, 'lucrou com a confusão');
       }
+      writeIslandNote(ensureLiving(), code, { day, text, ref: choice === 'ajudar' ? tipo : null, by: 'bando' });
       if (tx) tx.queueEvent('FACTION_STEP_INTERVENED', { actor: actorId, choice, tipo, code, day }, { sourceEngine: 'UVP_LIVING_WORLD' });
       return { ok: true, choice, actor: actorId, name, tipo, text, profit, rep };
     });
@@ -6953,7 +7259,10 @@
     const day = livingDay();
     const region = weatherHere().region;
     const heat = {};
-    presenceIn(region).forEach(p => { if (p.heat > 0) heat[p.id] = p.heat; });
+    // Vigia de alguém do bando tira um ponto do calor de quem procura; peça caçada à mostra soma um aos caçadores.
+    const watch = watchActive() ? CREW_ACT_TUNING.watchHeat : 0;
+    presenceIn(region).forEach(p => { if (p.heat - watch > 0) heat[p.id] = p.heat - watch; });
+    if (huntedPieceInView()) heat['fac-hun'] = (heat['fac-hun'] || 0) + PROVENANCE_RULES.huntedHeat;
     const h = L.hunts.find(x => x.target === 'crew:PLAYER' && x.region === region && x.fromDay <= day && x.untilDay >= day) || null;
     return { region, heat, hunt: h ? { fac: h.fac, untilDay: h.untilDay } : null };
   }
@@ -7245,6 +7554,8 @@
     else if (seats.status === 'pacto') lines.push('O capitão é Corsário do Governo: não é caçado, mas recebe ordens' + (seats.order ? '; agora mandaram caçar ' + seats.order.name : '') + '.');
     const bl = blockadeOn(region, day);
     if (bl) lines.push('Há bloqueio em ' + region + ' (' + (sheetOf(bl.fac) ? sheetOf(bl.fac).nome : 'uma facção') + ').');
+    const alone = window.UVP_CREW_ENGINE.actsOfScene(Number(state.meta.sceneNumber) || 1).filter(a => a.actId !== 'descansar')[0];
+    if (alone) lines.push('Por conta própria, ' + alone.who + ': ' + alone.action);
     const heard = (state.rumors || []).filter(r => r && r.spreadVersion && (r.deliveryDay === undefined || r.deliveryDay <= day) && (r.islandCode ? r.islandCode === code : r.region === region)).slice(0, 2).map(r => r.spreadVersion);
     heard.forEach(h => lines.push('Boato no cais: ' + h));
     return { lines: lines.slice(0, NARRATOR_LINES_MAX).map(summaryLine), text: lines.slice(0, NARRATOR_LINES_MAX).map(summaryLine).join('\n') };
@@ -7339,6 +7650,8 @@
     newsNameOf,
     interveneInStep,
     encounterPressureHere,
+    islandHistory,
+    noteIsland: (code, entry) => runTx('Histórico da ilha ' + code, ['UVP_LIVING_WORLD'], () => ({ ok: true, added: Boolean(islandByCode(code)) && writeIslandNote(ensureLiving(), code, Object.assign({ day: livingDay() }, entry)) }), { persist: false }),
     deliverPrisoner,
     warlordHere,
     answerWarlord,

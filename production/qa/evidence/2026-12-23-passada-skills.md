@@ -28,3 +28,9 @@ Não testado: aparelho físico e leitor de tela de verdade. O celular aqui é a 
 
 Imagens: `2026-12-23-passada-skills-antes-depois-celular.png`, `…-jogar-celular.png`, `…-jogar-deitado.png`,
 `…-jogar-computador.png`. O contorno dourado no título é o foco do teclado; com toque ele não aparece.
+
+## Junção com o PR 47 (ideias do jogo anterior)
+
+- Jogar: a ordem desta passada ficou (cena, narração, decisão, apoio) e o cartão "A tripulação agiu por conta própria" do PR 47 entrou no lugar do antigo cartão de autonomia. Captura: `2026-12-23-ps-jogar-com-tripulacao-computador.png`.
+- Local: ficaram os cartões clicáveis do PR 47, com texto alternativo nas imagens.
+- Depois da junção: 41 de 41 suítes, tsc e vite build sem erro.

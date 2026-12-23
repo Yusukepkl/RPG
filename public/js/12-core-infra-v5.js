@@ -182,6 +182,7 @@
     PROCEDURAL_ENTITY_CREATED: ev('UVP_PROCEDURAL_ENGINE', ['id', 'kind', 'name', 'title', 'islandCode', 'mode', 'civil', 'fromBank'], ['UVP_VECTOR_MEMORY'], 'Motor procedural criou NPC, item ou encontro.'),
     CREW_RECRUITED: ev('UVP_CREW_ENGINE', ['id', 'name', 'role', 'classId', 'subclass', 'cost'], ['UVP_VECTOR_MEMORY'], 'Alguém entrou para o bando.'),
     CREW_CLASS_CHANGED: ev('UVP_CREW_ENGINE', ['id', 'from', 'to'], [], 'Tripulante trocou de Classe/Subclasse.'),
+    CREW_ACTED_ALONE: ev('UVP_CREW_ENGINE', ['memberId', 'actId', 'scene', 'defies'], [], 'Tripulante agiu por conta própria (custo e efeito reais).'),
     CREW_ACTIVITY_DONE: ev('UVP_SYSTEMIC_ENGINES', ['memberId', 'activityId'], [], 'Tripulante fez uma atividade de bordo.'),
     COMBAT_TURN_RESOLVED: ev('UVP_COMBAT_RESOLVER', ['turn', 'attackerId', 'defenderId', 'physicalDamageApplied', 'defenderHpAfter', 'defenderDefeated', 'sourceCancelled'], [], 'Um turno de combate foi resolvido.'),
     PLAYER_RESTED: ev('UVP_COMBAT_RESOLVER', ['fatigue', 'stamina'], ['UVP_POWER_ENGINE'], 'O capitão descansou.'),
