@@ -460,7 +460,7 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-052 — Planalto dos Naufragados Negro
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 2 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** O conselho mercante do planalto cobra taxa de salvados e faz vista grossa quando o envelope chega antes do fiscal.
+**Autoridade:** No planalto negro, os salvadores de casco elegem um capataz por maré, e o envelope do fiscal só muda quem sobe primeiro na pilha de tábua.
 **Conflito atual:** A patrulha passou a marcar cada tábua de salvado do planalto, e o grupo do alto ameaça queimar o estoque de quem esconde madeira sem marca.
 **História:** O Planalto dos Naufragados Negro é um topo de pedra escura onde o vento empilha resto de casco como cerca. O povo do alto ficou na pedra porque o vento empurrava casco demais para a encosta e o salvado virava cerca e casa. As casas usam madeira de navio, e o chão do mercado é feito de tábuas com nomes raspados.
 **Boato:** Uma tábua com um nome ainda fresco aparece no planalto sempre que um navio some, mesmo sem tempestade naquela semana.
@@ -574,16 +574,16 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-066 — Baía do Trovão Misteriosa
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 1 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** Caçadores e contrabandistas disputam a baía misteriosa; o posto mais próximo fica longe demais para impor ordem.
-**Economia:** A baía vende madeira de lei, pregos forjados e reparo de casco feito de madrugada, quando o trovão dá trégua.
+**Autoridade:** Na baía do trovão, o martelo mais antigo escolhe quem usa a caverna seca, e o posto da Marinha fica longe demais para ouvir a briga.
+**Economia:** As cavernas da baía vendem canto seco para calafetar, prego ainda quente da forja e reparo de fundo só quando o trovão dá trégua.
 **Conflito atual:** As oficinas das cavernas pararam quando o carimbo da tábua ficou mais caro que o prego, e o trovão seco cobre o martelo parado.
-**História:** A Baía do Trovão Misteriosa ecoa trovão mesmo em céu limpo, porque as paredes devolvem cada som. Os calafates escolheram as cavernas porque o eco escondia o martelo de quem cobrava o reparo na costa aberta. As oficinas ficam em cavernas rasas, e o céu da noite fica claro de relâmpago seco.
+**História:** A Baía do Trovão Misteriosa guarda o estrondo nas paredes mesmo quando o céu está limpo, e cada martelada volta maior do que saiu. Os calafates escolheram as cavernas porque o eco escondia o martelo de quem cobrava o reparo na costa aberta. As oficinas ficam em cavernas rasas, e o céu da noite fica claro de relâmpago seco.
 **Boato:** Um trovão sem nuvem soa sempre no mesmo ponto da baía, e os calafates dizem que ali o fundo guarda um casco que ainda não apodreceu.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":65,"id":66,"code":"EB-066","name":"Baía do Trovão Misteriosa","sea":"East Blue","culture":"Corsários (One Piece)","danger":1,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-067 — Pontal da Serpente Soberano
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 2 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** O pontal soberano obedece a um chefe de serpenteiros armados que trata forasteiro como ameaça e manda embora quem não traz notícia útil.
+**Autoridade:** No pontal das escamas, o chefe dos serpenteiros só deixa atracar quem traz notícia da costa vizinha, e o arpão fica na mão até a conversa acabar.
 **Conflito atual:** As paliçadas do pontal comeram a última madeira boa, e os barcos furados esperam na ponta enquanto o calafeto fica para depois da cerca.
 **História:** O Pontal da Serpente Soberano avança no mar como um corpo longo, com pedras que parecem escamas. Os serpenteiros fincaram casa na ponta porque o dízimo da costa vizinha comia a pesca, e a ponta dava vista de qualquer vela. Vela estranha é recebida com arpão na mão, e a conversa vem depois.
 **Boato:** Na maré baixa, um rastro de escamas aparece na areia do pontal e some na água, sem deixar bicho à vista.
@@ -623,8 +623,8 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-072 — Santuário da Bruma Velho
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 2 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** O conselho mercante do santuário velho cobra taxa de carta e deixa o fiscal embolsar o troco.
-**Economia:** O santuário vende tinta especial, papel selado e cartografia simples desenhada na bruma.
+**Autoridade:** No santuário da bruma, o arquivista do casco largado libera carta só depois de conferir a tinta, e o fiscal molhado cobra o selo na porta do templo.
+**Economia:** O santuário vende tinta que não borra na bruma, papel encerado e carta desenhada de candeia, porque o sol quase nunca seca a mesa.
 **Conflito atual:** O arquivo de cartas do santuário passou a exigir selo úmido em cada folha, e quem desenha rota sem o selo encontra o papel confiscado na bruma.
 **História:** O Santuário da Bruma Velho fica numa enseada onde a névoa não levanta, e o templo de pedra parece sempre molhado. Os cartógrafos guardaram as cartas num casco largado porque a bruma estragava o papel nas casas abertas. Os cartógrafos trabalham de candeia acesa, e o papel enruga com a umidade.
 **Boato:** Um mapa do arquivo mostra a bruma como se fosse terra, e quem segue o risco some da enseada por um dia inteiro.
@@ -681,7 +681,7 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-079 — Costa do Temporal Esquecida
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** A costa esquecida obedece a um bando de temporal que trata pirata forasteiro como presa e não aceita bandeira de fora.
+**Autoridade:** Na costa do temporal, o bando do paredão só abre a enseada para barco que chega com rede cheia, e vela estranha espera no vento até a ressaca passar.
 **Conflito atual:** Os cascos da costa esquecida racharam na última ressaca, e a pesca brava não sai enquanto o paredão não soltar tábua seca para o fundo dos barcos.
 **História:** A Costa do Temporal Esquecida é uma faixa de pedra batida onde o vento não dá trégua e as casas se agacham atrás do paredão. Os feridos de um temporal ficaram ali porque o paredão cortava o vento e o caminho de volta tinha sumido na ressaca. A gente vive de pesca brava e desconfia de vela que chega inteira.
 **Boato:** Depois de cada temporal, aparece na costa uma âncora sem corrente, sempre no mesmo buraco da pedra.
@@ -689,16 +689,16 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-080 — Estreito do Vulcão Solitário
 `mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 5 · tier: C · região: East Blue · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** O conselho mercante do estreito cobra a inscrição do torneio no vulcão e deixa o fiscal ficar com o troco da chave da arena.
-**Conflito atual:** O torneio do vulcão foi comprado por um bando de fora, e os discípulos ameaçam abandonar o ringue se o mestre não recuperar a chave da arena.
+**Autoridade:** No estreito do vulcão, o conselho da trilha quente guarda a chave da arena numa caixa de pedra, e o fiscal cobra a inscrição antes do peregrino subir.
+**Conflito atual:** Um bando de fora levou a chave da arena do vulcão, e os discípulos recusam o ringue enquanto o mestre não trouxer a caixa de pedra de volta.
 **História:** O Estreito do Vulcão Solitário corta a água entre um cone apagado e um paredão, e o templo fica no ombro do vulcão. Os peregrinos usaram um casco largado como arquibancada porque a pedra quente do ombro não segurava banco de madeira. Peregrinos sobem a trilha quente, e as apostas correm no cais de baixo.
 **Boato:** O vulcão solta um anel de fumaça no dia do torneio, e os velhos leem o anel como sinal de quem vai cair primeiro.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":79,"id":80,"code":"EB-080","name":"Estreito do Vulcão Solitário","sea":"East Blue","culture":"Ilhas-Templo de Ki (Dragon Ball)","danger":5,"tier":"C","region":"East Blue","specialZone":"Superfície","tradition":"ki","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"§Autoridade","economy":"Treino, peregrinos e apostas do torneio","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-081 — Canal da Névoa Antigo
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 1 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** A base da Marinha no canal antigo mantém patrulha constante e revista cada bote que sai da névoa.
-**Economia:** O canal vende ervas medicinais, chá amargo e conservas de viagem para os navios da patrulha.
+**Autoridade:** No canal antigo, a patrulha da boca revista o bote antes da névoa fechar, e o sargento decide quem sobe a trilha da erva e quem volta ao mar.
+**Economia:** As margens do canal vendem folha amarga seca na névoa, chá escuro em pote de barro e conserva de viagem temperada com a maresia do corredor.
 **Conflito atual:** A névoa azedou o chá das margens, e a base só libera folha seca a quem aceita a revista na boca do canal.
 **História:** O Canal da Névoa Antigo é um corredor de água quieta onde a névoa guarda o cheiro de chá e maresia. Os herbanários se espalharam em trilhas separadas depois que uma margem passou a dar folha mais amarga que a outra. A Marinha plantou o posto na boca do canal, e a revista começa antes do desembarque.
 **Boato:** Uma erva azul só nasce na névoa do canal quando um navio de guerra está para chegar, e os herbanários já avisam o mercado.
@@ -730,8 +730,8 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-085 — Porto do Ouro Velho Gelado
 `mar: East Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 5 · tier: C · região: East Blue · zona: Superfície · tradição: nen · tipo de ilha: hostil · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** O porto gelado obedece a um bando de caçadores que recebe forasteiro com lâmina no gelo e cobra o desembarque antes de mostrar o mural.
-**Economia:** O porto vive de recompensas afixadas no gelo, leilões de achados e venda de informação cochichada atrás do balcão.
+**Autoridade:** No porto gelado, o bando do mural só mostra o cartaz depois de cobrar o desembarque no gelo, e forasteiro sem lâmina espera na rampa até a geada ceder.
+**Economia:** O porto gelado vende cartaz endurecido pelo frio, achado de porão leiloado na pedra alta e cochicho de rota pago em pepita que o gelo devolve.
 **Conflito atual:** Os cascos do porto gelado racharam na geada, e a caçada não sai enquanto o mural endurecido não liberar cartaz e o cais não achar fibra seca.
 **História:** O Porto do Ouro Velho Gelado tem cais coberto de geada e um mural de papéis que o frio endurece. A guilda escolheu o alto da pedra porque o mural precisava de parede seca e o gelo de baixo estragava o cartaz. Os caçadores dormem no gelo com a mão no cartaz endurecido, e o ouro do nome vem das pepitas que o frio às vezes devolve.
 **Boato:** Um cartaz no mural gelado não desgruda nem com fogo, e o retrato muda de cara cada vez que alguém tenta arrancá-lo.
@@ -755,7 +755,7 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-088 — Garganta do Coral Nebulosa
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 3 · tier: D · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Autoridade:** O conselho mercante da garganta cobra pedágio de quem cruza o coral e deixa o fiscal embolsar a diferença.
+**Autoridade:** Na garganta de coral, o piloto local cobra o guia em peixe ou moeda, e o fiscal da névoa fica com a diferença quando o barco raspa a pedra viva.
 **Conflito atual:** A garganta de coral passou a cobrar pedágio nas duas marés, e quem tenta cruzar de noite encontra o corte fechado por cabo no coral.
 **História:** A Garganta do Coral Nebulosa é um corte de coral vivo onde a névoa segura a cor da pedra. O pedágio nasceu quando um piloto local passou a guiar barco pelo coral e cobrou o serviço em peixe ou moeda. Os barcos passam devagar para não rasgar o casco, e o coral range quando a maré muda.
 **Boato:** O coral da garganta muda de cor quando um barco passa com carga escondida, e os vigias já leem a cor como denúncia.
@@ -771,8 +771,8 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-090 — Cais do Naufrágio Soberano
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 5 · tier: B · região: East Blue · zona: Ilha Secreta · tradição: haki · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
-**Autoridade:** Caçadores de salvados e contrabandistas de madeira disputam o cais soberano; ninguém segura o porto por uma estação inteira.
-**Economia:** O cais vende madeira de lei, pregos forjados e reparo de casco feito com tábua de naufrágio bem escolhida.
+**Autoridade:** No cais soberano, o calafate mais velho escolhe quem pega a tábua da maré, e o contrabandista de madeira só entra quando a névoa esconde o porto.
+**Economia:** O cais soberano vende tábua de naufrágio escolhida a dedo, prego tirado de casco velho e reparo feito com madeira que a maré ainda não comeu.
 **Conflito atual:** Cada tábua de salvado do cais soberano passou a ficar retida até a revista acabar, e quem vive do que o mar devolve esconde a madeira boa debaixo de lona molhada.
 **História:** O Cais do Naufrágio Soberano é um porto largo onde cascos encalhados viram oficina e depósito. Os calafates ficaram no porto porque a maré trazia casco demais e o reparo pagava melhor que a pesca. A gente vive do reparo e do que a maré traz, e o mercado cheira a piche e madeira molhada.
 **Boato:** Viajantes juram que o cais soberano some das cartas quando a névoa fecha, e só reaparece para quem já esteve lá uma vez.
@@ -788,8 +788,8 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-092 — Cabo do Vento Feroz
 `mar: East Blue · cultura: Clãs de Selos (Naruto) · perigo: 2 · tier: E · região: East Blue · zona: Superfície · tradição: chakra · tipo de ilha: sem_lei · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** No cabo feroz não há Marinha: o clã do paredão fecha o portão quando quer, e os capangas da ponta cobram a travessia de quem não mostra selo.
-**Economia:** O cabo vende pergaminhos selados, armas de arremesso e escolta armada para quem precisa cruzar o vento.
+**Autoridade:** No cabo feroz, o clã do paredão abre o portão só com vento a favor, e o capanga da ponta cobra a travessia de quem chega sem selo no pulso.
+**Economia:** O cabo vende pergaminho de travessia lacrado no vento, lâmina curta de arremesso e guia armado que só anda com o portão aberto.
 **Conflito atual:** O baú lacrado do cabo amanheceu sem os pergaminhos de escolta, e os anciões fecharam a ponta enquanto o vento espalha caçador em cada trilha.
 **História:** O Cabo do Vento Feroz é uma ponta onde o vento não dá trégua e a vila se esconde atrás de um paredão. O clã ficou atrás do paredão porque o vento escondia o treino e o portão via qualquer vela antes dela atracar. Quem chega de fora sente o olhar do portão desde o primeiro passo, e os pergaminhos ficam em baú lacrado.
 **Boato:** Um pergaminho sem selo aparece no cabo sempre que o vento vira de vez, e ninguém consegue abrir o lacre sem cortar o dedo.
@@ -820,8 +820,8 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-096 — Baía das Estrelas Velha
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 1 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Autoridade:** O conselho mercante da baía velha cobra taxa de carta náutica e deixa o fiscal embolsar o troco.
-**Economia:** A baía vende tinta especial, papel selado e cartografia simples desenhada à luz das estrelas.
+**Autoridade:** Na baía das estrelas, o cartógrafo-chefe libera a mesa só depois do céu fechar, e o fiscal da noite cobra o selo da carta antes da tinta secar.
+**Economia:** A baía vende tinta que só aparece no escuro, papel seco de arquivo e carta desenhada quando o céu se copia inteiro na água.
 **Conflito atual:** Os cartógrafos da baía velha passaram a vender só carta com selo da patrulha, e quem desenha rota por conta própria encontra o papel rasgado ao amanhecer.
 **História:** A Baía das Estrelas Velha tem água escura onde o céu se copia inteiro, e os cartógrafos trabalham de noite. Um casco encalhado virou arquivo, e as cartas velhas ainda cheiram a maresia e tinta. As estrelas guiam os barcos até a boca da baía, e o mercado abre quando o céu fecha.
 **Boato:** Uma estrela a mais aparece no reflexo da baía quando um mapa novo é desenhado errado, e os cartógrafos já conferem o céu antes de vender.
@@ -837,8 +837,8 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-098 — Farol do Segredo Branco
 `mar: East Blue · cultura: Clãs de Selos (Naruto) · perigo: 3 · tier: D · região: East Blue · zona: Superfície · tradição: chakra · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Autoridade:** No farol branco, caçadores de pergaminho e contrabandistas de névoa disputam a base; os anciões do clã quase não descem, e o faroleiro cobra o óleo à parte.
-**Economia:** O farol vende pergaminhos selados, armas de arremesso e escolta armada para quem precisa cruzar a névoa branca.
+**Autoridade:** No farol branco, o ancião do clã desce só quando a luz aponta para terra, e o faroleiro cobra o óleo à parte de quem pede abrigo na névoa da base.
+**Economia:** O farol vende pergaminho de névoa com lacre branco, lâmina curta de vigia e escolta que só sai quando a luz aponta para o mar.
 **Conflito atual:** Um pergaminho sem lacre sumiu do arquivo do farol, e os vigias fecharam a trilha branca enquanto a névoa esconde revista em cada barco.
 **História:** O Farol do Segredo Branco tem torre clara e uma vila escondida na névoa da base. O clã ficou na base porque a luz da torre denunciava vela nova e a névoa escondia o arquivo de pergaminhos. Quem chega de fora sente o olhar da névoa desde o primeiro passo, e a luz do farol às vezes aponta para terra em vez de mar.
 **Boato:** A luz do farol branco às vezes desenha um selo na névoa, e os vigias leem o selo como aviso de visita que não pediu licença.
