@@ -305,7 +305,7 @@
 ## NB-036 — Refúgio do Crepúsculo Solitário
 `mar: North Blue · cultura: Clãs de Selos (Naruto) · perigo: 6 · tier: B · região: North Blue · zona: Superfície · tradição: chakra · tipo de ilha: sem_lei · postura: desconfiada · coleção: ALL_ISLANDS`
 **Autoridade:** Sem Marinha no refúgio, o crepúsculo entrega o cais a quem tiver mais gente armada naquela hora.
-**Economia:** A vila mística guarda cereal em tulha úmida, coa água de degelo e troca saco fechado por corda e notícia.
+**Economia:** O refúgio do crepúsculo guarda cereal em tulha úmida, coa água de degelo e troca saco fechado por corda e notícia.
 **Conflito atual:** Um fugitivo do clã se escondeu entre os sacos de cereal, e os bandos do cais já discutem o preço da entrega.
 **História:** O refúgio fica numa enseada onde o sol some cedo atrás do penhasco e a névoa toma o lugar da luz. A vila aguentou cercos trocando informação e farinha. O clã se esconde nas casas altas, e o forasteiro é medido antes de pisar em terra.
 **Boato:** No crepúsculo, uma sombra sem dono atravessa o cais e deixa cheiro de pergaminho queimado.
