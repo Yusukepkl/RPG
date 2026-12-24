@@ -234,7 +234,7 @@
 ## TR-202 — Grimório do Vento #202
 `capitão: Dante Brut. · mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · tier: S · poder: 80 · membros: 13 · recompensa: 200000000 · coleção: LIVING_CREWS_600`
 **História:** Dante Brut acolheu noviças de barreira e um ferreiro depois que o convento lacrou a forja por fabricar âncora sem bênção. O grupo numeroso forja no convés mesmo assim. Querem âncora honesta que segure casco, com reza ou sem ela.
-**memberHistory 1 › detail:** Zara tirou a bigorna pela janela da forja lacrada, porque sem ela o bando não endireitaria o ferro torto do leme.
+**memberHistory 1 › detail:** Zara misturou o carvão da bênção com cinza comum, porque o ferreiro precisava acender a forja do convés sem o selo do convento.
 **memberHistory 2 › detail:** Dario ergueu barreira em volta da bigorna enquanto o reparo corria, já que a guarda do convento rondava o molhe atrás da peça.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":201,"id":"cr-202","code":"TR-202","name":"Grimório do Vento #202","origin":"Original","captain":"Dante Brut.","sea":"Grand Line","culture":"Conventos de Barreiras (Jujutsu)","tier":"S","power":80,"members":13,"bounty":200000000,"clock":2,"maxClock":5,"status":"Ativa no Grand Line · Poder 80 (S).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dario","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
@@ -283,8 +283,8 @@
 ## TR-244 — Bando Sombrios #244
 `capitão: Nora Renz. · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · tier: B · poder: 54 · membros: 7 · recompensa: 135000000 · coleção: LIVING_CREWS_600`
 **História:** Nora Renz reuniu copistas de grimório e um piloto depois que o reino fechou a biblioteca e queimou os volumes de eco. O bando é médio e esconde as folhas salvas em lata vedada. Querem um arquivo reaberto em que qualquer leitor possa entrar.
-**memberHistory 1 › detail:** Mirella salvou os cadernos de eco da fogueira do pátio, porque eram os únicos que ensinavam a ler o vento nas cavernas.
-**memberHistory 2 › detail:** Haru segurou a porta da biblioteca enquanto os copistas saíam com as caixas, já que a guarda do reino já subia a escada com tochas.
+**memberHistory 1 › detail:** Mirella ditou de memória o índice dos volumes de eco, porque a fogueira já tinha comido as capas e o piloto ainda precisava da lista.
+**memberHistory 2 › detail:** Haru desviou a carroça da cinza para o cais, já que os cadernos restantes ainda estavam amarrados no fundo do carro.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":243,"id":"cr-244","code":"TR-244","name":"Bando Sombrios #244","origin":"Original","captain":"Nora Renz.","sea":"Grand Line","culture":"Reinos de Grimórios (Black Clover)","tier":"B","power":54,"members":7,"bounty":135000000,"clock":4,"maxClock":5,"status":"Ativa no Grand Line · Poder 54 (B).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Haru","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-250 — Piratas do Vento #250
@@ -424,7 +424,7 @@
 `capitão: Nora Renz. · mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · tier: A · poder: 72 · membros: 7 · recompensa: 180000000 · coleção: LIVING_CREWS_600`
 **História:** Nora Renz deixou um dojo de lâmina espiritual com discípulos depois que o mestre passou a vender o direito de treinar por temporada. O bando é médio e treina no convés sem cobrar aula. Querem o corte ensinado a quem tem pulso, não a quem tem bolsa.
 **memberHistory 1 › detail:** Mirella levou as espadas de madeira do dojo, porque sem elas os alunos treinariam com pau torto.
-**memberHistory 2 › detail:** Haru enfrentou o porteiro do dojo para tirar os alunos sem bolsa, já que sem essa briga eles ficariam do lado de fora.
+**memberHistory 2 › detail:** Haru pagou a saída dos alunos com o próprio soldo de convés, porque o porteiro só abria o portão a quem mostrava o recibo da temporada.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":363,"id":"cr-364","code":"TR-364","name":"Bando do Sino #364","origin":"Original","captain":"Nora Renz.","sea":"Grand Line","culture":"Dojôs da Lâmina Espiritual (Bleach)","tier":"A","power":72,"members":7,"bounty":180000000,"clock":4,"maxClock":5,"status":"Ativa no Grand Line · Poder 72 (A).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Haru","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-370 — Piratas de Sal #370
@@ -466,14 +466,14 @@
 `capitão: Dario Vane. · mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · tier: S · poder: 74 · membros: 7 · recompensa: 185000000 · coleção: LIVING_CREWS_600`
 **História:** Dario Vane deixou um dojo de lâmina espiritual depois que o mestre mandou os alunos duelar até a morte por uma faixa. O bando é médio e troca a faixa por um corte de treino. Querem a faixa no braço de quem aprende, não no túmulo de quem perde.
 **memberHistory 1 › detail:** Mirella escondeu as faixas no baú de velas, porque o mestre já tinha separado os pares do duelo mortal.
-**memberHistory 2 › detail:** Kenji desarmou o campeão do dojo sem lhe tirar a vida, já que matá-lo confirmaria a regra que o bando tinha recusado.
+**memberHistory 2 › detail:** Kenji amarrou o campeão ao mastro de treino e tirou a faixa do braço dele, já que o duelo só pararia com um aluno no chão.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":399,"id":"cr-400","code":"TR-400","name":"Piratas da Cinza #400","origin":"Mista / Inspirada","captain":"Dario Vane.","sea":"Grand Line","culture":"Dojôs da Lâmina Espiritual (Bleach)","tier":"S","power":74,"members":7,"bounty":185000000,"clock":0,"maxClock":5,"status":"Ativa no Grand Line · Poder 74 (S).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Kenji","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-406 — Matilha do Norte #406
 `capitão: Kenji Kael. · mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · tier: S · poder: 80 · membros: 13 · recompensa: 200000000 · coleção: LIVING_CREWS_600`
 **História:** Kenji Kael juntou investigadores de porto depois que o arquivo passou a vender cópia de depoimento a quem pagasse. O grupo numeroso fecha o original em lata vedada. Querem o depoimento fora do balcão de quem compra silêncio.
-**memberHistory 1 › detail:** Zara trocou as latas do arquivo na véspera da venda, porque o comprador levaria o original se ninguém agisse.
-**memberHistory 2 › detail:** Ayla levou a lata verdadeira ao juiz, motivo pelo qual a cópia vendida chegou vazia às mãos do comprador.
+**memberHistory 1 › detail:** Zara gravou o depoimento original numa placa de cera escondida atrás do arquivo, porque a cópia do balcão já estava sendo adulterada.
+**memberHistory 2 › detail:** Ayla confrontou o comprador no cais com a placa de cera, motivo pelo qual o juiz recusou a versão vendida.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":405,"id":"cr-406","code":"TR-406","name":"Matilha do Norte #406","origin":"Original","captain":"Kenji Kael.","sea":"Grand Line","culture":"Portos de Detetives (DC / Vertigo)","tier":"S","power":80,"members":13,"bounty":200000000,"clock":1,"maxClock":5,"status":"Ativa no Grand Line · Poder 80 (S).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Ayla","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-412 — Grimório do Sino #412
@@ -493,8 +493,8 @@
 ## TR-424 — Bando da Névoa #424
 `capitão: Nora Renz. · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · tier: A · poder: 64 · membros: 7 · recompensa: 160000000 · coleção: LIVING_CREWS_600`
 **História:** Nora Renz saiu de um reino de grimórios com copistas depois que a corte passou a queimar livro de cura popular. O bando é médio e guarda as receitas em caderno de bordo. Querem a cura de volta à cozinha da aldeia, não à fogueira da corte.
-**memberHistory 1 › detail:** Mirella salvou os cadernos de cura da fogueira do pátio, porque eram os únicos que ensinavam a baixar febre de criança.
-**memberHistory 2 › detail:** Haru segurou a porta da biblioteca enquanto os copistas saíam com os cadernos, já que a guarda já subia a escada com tochas.
+**memberHistory 1 › detail:** Mirella ditou as receitas de febre às mães do cais, porque o papel queimado não voltaria e a aldeia ainda precisava da dose.
+**memberHistory 2 › detail:** Haru trocou o cadeado da despensa da aldeia, já que as curandeiras precisavam de um canto seco para as folhas que ainda restavam.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":423,"id":"cr-424","code":"TR-424","name":"Bando da Névoa #424","origin":"Original","captain":"Nora Renz.","sea":"Grand Line","culture":"Reinos de Grimórios (Black Clover)","tier":"A","power":64,"members":7,"bounty":160000000,"clock":4,"maxClock":5,"status":"Ativa no Grand Line · Poder 64 (A).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Haru","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-430 — Piratas de Prata #430
@@ -570,8 +570,8 @@
 ## TR-490 — Piratas do Vento #490
 `capitão: Hector Livi. · mar: Grand Line · cultura: Corsários (One Piece) · tier: A · poder: 62 · membros: 13 · recompensa: 155000000 · coleção: LIVING_CREWS_600`
 **História:** Hector Livi juntou práticos depois que o porto passou a cobrar o rumo da barra em dias de trabalho no cais. O grupo numeroso guia de graça quem chega perdido. Querem o rumo da barra fora do livro de dívida.
-**memberHistory 1 › detail:** Zara redesenhou a carta da barra de memória, porque o original tinha sido trancado até o pagamento.
-**memberHistory 2 › detail:** Orlan guiou um comboio miúdo pela entrada sem cobrar dia de trabalho, motivo pelo qual os pescadores passaram a pedir o nome dele.
+**memberHistory 1 › detail:** Zara fincou boias de cortiça no canal que a praticagem escondia, porque o original da carta tinha sido retido até o pagamento.
+**memberHistory 2 › detail:** Orlan acendeu um facho no recife da entrada e gritou o rumo aos barcos perdidos, motivo pelo qual a dívida de dias de cais deixou de prender quem chegava.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":489,"id":"cr-490","code":"TR-490","name":"Piratas do Vento #490","origin":"Mista / Inspirada","captain":"Hector Livi.","sea":"Grand Line","culture":"Corsários (One Piece)","tier":"A","power":62,"members":13,"bounty":155000000,"clock":0,"maxClock":5,"status":"Ativa no Grand Line · Poder 62 (A).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Orlan","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-496 — Matilha da Cinza #496
@@ -613,7 +613,7 @@
 `capitão: Kenji Kael. · mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · tier: A · poder: 64 · membros: 13 · recompensa: 160000000 · coleção: LIVING_CREWS_600`
 **História:** Kenji Kael acolheu noviças de barreira depois que o convento passou a cobrar o lacre de casa em dias de jejum. O grupo numeroso lacra porta de graça para quem teme ladrão. Querem o lacre de volta ao serviço da casa, não ao jejum forçado.
 **memberHistory 1 › detail:** Zara copiou o traço do lacre de porta antes da fuga, porque sem ele as casas ficariam abertas.
-**memberHistory 2 › detail:** Ayla lacrou as portas da aldeia na mesma noite, motivo pelo qual o convento não pôde cobrar o jejum atrasado.
+**memberHistory 2 › detail:** Ayla desfez o lacre cobrado na porta da padaria e refez o traço sem jejum, motivo pelo qual as famílias recusaram a cobrança atrasada.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":525,"id":"cr-526","code":"TR-526","name":"Matilha de Prata #526","origin":"Original","captain":"Kenji Kael.","sea":"Grand Line","culture":"Conventos de Barreiras (Jujutsu)","tier":"A","power":64,"members":13,"bounty":160000000,"clock":1,"maxClock":5,"status":"Ativa no Grand Line · Poder 64 (A).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Ayla","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-532 — Grimório Sombrios #532
@@ -647,7 +647,7 @@
 ## TR-556 — Matilha do Sino #556
 `capitão: Orlan Vesp. · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · tier: A · poder: 60 · membros: 7 · recompensa: 150000000 · coleção: LIVING_CREWS_600`
 **História:** Orlan Vesp saiu de um reino de grimórios depois que a corte passou a cobrar a leitura em voz alta com um dente do leitor. O bando é médio e lê no convés sem mutilar ninguém. Querem a leitura livre, sem pedágio de dente.
-**memberHistory 1 › detail:** Mirella escondeu os leitores marcados para a cobrança, porque a corte já tinha separado a cadeira do corte.
+**memberHistory 1 › detail:** Mirella levou os leitores pela adega da corte até o barco, porque a guarda já conferia bocas no pátio.
 **memberHistory 2 › detail:** Talia enfrentou o guarda da sala de leitura e levou os livros, já que sem os livros o bando não teria o que ler.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":555,"id":"cr-556","code":"TR-556","name":"Matilha do Sino #556","origin":"Original","captain":"Orlan Vesp.","sea":"Grand Line","culture":"Reinos de Grimórios (Black Clover)","tier":"A","power":60,"members":7,"bounty":150000000,"clock":1,"maxClock":5,"status":"Ativa no Grand Line · Poder 60 (A).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Talia","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
@@ -655,7 +655,7 @@
 `capitão: Dante Brut. · mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · tier: A · poder: 66 · membros: 13 · recompensa: 165000000 · coleção: LIVING_CREWS_600`
 **História:** Dante Brut deixou um dojo de lâmina espiritual depois que o mestre passou a cobrar a faixa em cicatriz no braço do aluno. O grupo numeroso entrega a faixa sem corte. Querem a faixa no braço inteiro, não no braço marcado.
 **memberHistory 1 › detail:** Zara escondeu os alunos marcados para a cicatriz, porque o mestre já tinha separado a lâmina do rito.
-**memberHistory 2 › detail:** Dario enfrentou o instrutor que tentava reconduzir os alunos ao rito, motivo pelo qual o grupo chegou inteiro ao navio.
+**memberHistory 2 › detail:** Dario quebrou a lâmina do rito no parapeito do dojo, porque sem ela o mestre não poderia marcar o braço dos alunos.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":561,"id":"cr-562","code":"TR-562","name":"Grimório de Sal #562","origin":"Original","captain":"Dante Brut.","sea":"Grand Line","culture":"Dojôs da Lâmina Espiritual (Bleach)","tier":"A","power":66,"members":13,"bounty":165000000,"clock":2,"maxClock":5,"status":"Ativa no Grand Line · Poder 66 (A).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Dario","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-568 — Lâminas da Névoa #568
@@ -669,13 +669,13 @@
 `capitão: Haru Gide. · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · tier: S · poder: 78 · membros: 13 · recompensa: 195000000 · coleção: LIVING_CREWS_600`
 **História:** Haru Gide deixou uma serra de respiração depois que os mestres passaram a cobrar o treino em noite de caça sem lua. O grupo numeroso treina o fôlego de dia, no convés. Querem a aula fora da caçada noturna da serra.
 **memberHistory 1 › detail:** Zara tirou os alunos da lista de caça noturna, porque os mestres já tinham separado as presas daquela noite.
-**memberHistory 2 › detail:** Nora enfrentou o caçador que tentava reconduzir os alunos à mata, já que sem essa briga eles voltariam à caçada.
+**memberHistory 2 › detail:** Nora apagou as tochas da trilha de caça e guiou os alunos pela encosta baixa, já que a mata escura era o preço cobrado pelo treino.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":573,"id":"cr-574","code":"TR-574","name":"Bando de Prata #574","origin":"Original","captain":"Haru Gide.","sea":"Grand Line","culture":"Serras da Respiração (Demon Slayer)","tier":"S","power":78,"members":13,"bounty":195000000,"clock":4,"maxClock":5,"status":"Ativa no Grand Line · Poder 78 (S).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Nora","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-580 — Piratas Sombrios #580
 `capitão: Dario Vane. · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · tier: B · poder: 50 · membros: 7 · recompensa: 125000000 · coleção: LIVING_CREWS_600`
 **História:** Dario Vane saiu de um reino de grimórios depois que a corte passou a cobrar o silêncio do leitor com a língua. O bando é médio e lê em voz alta no convés. Querem a leitura falada, sem medo de perder a fala.
-**memberHistory 1 › detail:** Mirella escondeu os leitores marcados para o corte, porque a corte já tinha separado a mesa.
+**memberHistory 1 › detail:** Mirella passou tinta nas gargantas dos leitores para fingir o corte, porque a ronda da corte conferia quem ainda falava.
 **memberHistory 2 › detail:** Kenji enfrentou o guarda da sala e levou os livros, motivo pelo qual o bando ainda tinha o que ler em voz alta.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":579,"id":"cr-580","code":"TR-580","name":"Piratas Sombrios #580","origin":"Mista / Inspirada","captain":"Dario Vane.","sea":"Grand Line","culture":"Reinos de Grimórios (Black Clover)","tier":"B","power":50,"members":7,"bounty":125000000,"clock":0,"maxClock":5,"status":"Ativa no Grand Line · Poder 50 (B).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Kenji","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
@@ -683,14 +683,14 @@
 `capitão: Kenji Kael. · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · tier: B · poder: 56 · membros: 13 · recompensa: 140000000 · coleção: LIVING_CREWS_600`
 **História:** Kenji Kael saiu de um templo de ki depois que os mestres passaram a cobrar o treino em jejum de vários dias. O grupo numeroso treina alimentado, no convés. Querem o fôlego forte sem fome imposta.
 **memberHistory 1 › detail:** Zara levou comida escondida aos alunos em jejum, porque o templo já tinha trancado a despensa.
-**memberHistory 2 › detail:** Ayla enfrentou o porteiro do templo para tirar os alunos famintos, já que sem essa briga eles ficariam no jejum.
+**memberHistory 2 › detail:** Ayla abriu a despensa do templo pelo ferrolho enferrujado e distribuiu o arroz do jejum, já que os alunos não aguentariam outro dia sem comer.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":585,"id":"cr-586","code":"TR-586","name":"Matilha do Vento #586","origin":"Original","captain":"Kenji Kael.","sea":"Grand Line","culture":"Ilhas-Templo de Ki (Dragon Ball)","tier":"B","power":56,"members":13,"bounty":140000000,"clock":1,"maxClock":5,"status":"Ativa no Grand Line · Poder 56 (B).","background":"§História","memberHistory":[{"day":1,"who":"Zara","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Ayla","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-592 — Grimório da Cinza #592
 `capitão: Sora Yuri. · mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · tier: A · poder: 62 · membros: 7 · recompensa: 155000000 · coleção: LIVING_CREWS_600`
 **História:** Sora Yuri acolheu despertos de um atol depois que a milícia passou a cobrar o silêncio da marca com a voz. O bando é médio e deixa os despertos falar no convés. Querem a voz de volta, sem pedágio de silêncio.
-**memberHistory 1 › detail:** Mirella escondeu os despertos marcados para o corte da voz, porque a milícia já tinha separado a mesa.
-**memberHistory 2 › detail:** Hector levou os despertos até o casco, motivo pelo qual a milícia achou as casas vazias.
+**memberHistory 1 › detail:** Mirella ensinou os despertos a responder com assobio combinado, porque a milícia prendia quem falava a marca em voz alta.
+**memberHistory 2 › detail:** Hector espalhou cinza molhada nas pegadas do atol, já que a milícia seguia rastro até a praia.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":591,"id":"cr-592","code":"TR-592","name":"Grimório da Cinza #592","origin":"Original","captain":"Sora Yuri.","sea":"Grand Line","culture":"Atóis dos Despertos (X-Men / Marvel)","tier":"A","power":62,"members":7,"bounty":155000000,"clock":2,"maxClock":5,"status":"Ativa no Grand Line · Poder 62 (A).","background":"§História","memberHistory":[{"day":1,"who":"Mirella","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Hector","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-598 — Lâminas do Norte #598
