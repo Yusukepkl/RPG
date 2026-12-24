@@ -51,7 +51,7 @@ Códex: `ANT-01`, `MYS-005`
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 2 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
 **Autoridade:** Ninguém segura o cabo por muito tempo: arpoadores velhos cobram pedágio de um lado e contrabandistas do outro, e o acordo muda conforme o vento.
 **Conflito atual:** Os barris de óleo saíram da enseada sem carimbo molhado, e a ronda da noite passou a furar o bote de quem recusa mostrar o selo.
-**História:** O Cabo da Baleia Velho é uma língua de pedra escura com o esqueleto de um cetáceo antigo servindo de arco na boca da enseada. Os primeiros moradores eram arpoadores que se recusaram a entregar o óleo às frotas do continente. Hoje as casas se apoiam nas costelas daquele animal, e o cheiro de gordura queimada marca o vento da tarde.
+**História:** O Cabo da Baleia Velho é uma língua de pedra escura com o esqueleto de um cetáceo antigo servindo de arco na boca da enseada. Os arpoadores do cabo ficaram na enseada depois de recusar o óleo às frotas do continente. Hoje as casas se apoiam nas costelas daquele animal, e o cheiro de gordura queimada marca o vento da tarde.
 **Boato:** Nas noites sem lua o osso da baleia range como se o bicho ainda respirasse debaixo da areia, e quem encosta a orelha jura ouvir o mar de outro tempo.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1,"id":2,"code":"EB-002","name":"Cabo da Baleia Velho","sea":"East Blue","culture":"Corsários (One Piece)","danger":2,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -333,7 +333,7 @@ Códex: `ANT-01`, `MYS-005`
 **Economia:** A baía vive de grãos secos em tulha baixa, água filtrada em cisterna de pedra e fardos de suprimento naval.
 **Conflito atual:** A patrulha distante inventou cobrança sobre cada saco de grão, e quem quer comprar no cais agora paga o selo e ainda a escolta.
 **História:** A Baía do Dragão Silenciosa tem água parada e um rochedo na entrada com feitio de cabeça de dragão. Os tulheiros cresceram vendendo grão seco a quem não queria atracar no porto barulhento da costa vizinha. Ninguém grita no cais, porque o eco volta alto demais e denuncia quem chegou.
-**Boato:** Quando o vento entra pela boca do dragão de pedra, ouve-se um sopro longo, e os velhos dizem que o bicho ainda escolhe quem pode atracar.
+**Boato:** Quando o vento entra pela boca do dragão de pedra, ouve-se um sopro longo, e o tulheiro da baía trata o sopro como escolha de quem pode atracar.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":35,"id":36,"code":"EB-036","name":"Baía do Dragão Silenciosa","sea":"East Blue","culture":"Corsários (One Piece)","danger":1,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"sem_lei","stance":"desconfiada","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-037 — Pontal das Conchas Fértil
@@ -463,7 +463,7 @@ Códex: `ANT-01`, `MYS-005`
 **Autoridade:** No planalto negro, os salvadores de casco elegem um capataz por maré, e o envelope do fiscal só muda quem sobe primeiro na pilha de tábua.
 **Conflito atual:** A patrulha passou a marcar cada tábua de salvado do planalto, e o grupo do alto ameaça queimar o estoque de quem esconde madeira sem marca.
 **História:** O Planalto dos Naufragados Negro é um topo de pedra escura onde o vento empilha resto de casco como cerca. O povo do alto ficou na pedra porque o vento empurrava casco demais para a encosta e o salvado virava cerca e casa. As paredes do alto são tábua de naufrágio, e o chão do mercado é feito de tábuas com nomes raspados.
-**Boato:** Uma tábua com um nome ainda fresco aparece no planalto sempre que um navio some, mesmo sem tempestade naquela semana.
+**Boato:** Uma tábua com um nome ainda fresco aparece no planalto depois de uma semana sem tempestade, e a tinta some se alguém tenta ler o nome em voz alta.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":51,"id":52,"code":"EB-052","name":"Planalto dos Naufragados Negro","sea":"East Blue","culture":"Corsários (One Piece)","danger":2,"tier":"E","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"neutra","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-053 — Monte dos Golfinhos Perdido
