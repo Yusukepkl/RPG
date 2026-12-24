@@ -257,252 +257,252 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 
 ## RUN-BST-poro-audacioso — Poro Audacioso
 `família: Poros · mar: West Blue · bioma: portuaria · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Marinheiros em West Blue contam que Poro Audacioso rouba biscoito do convés e aquece o colo em noite de geada.
-**Lore confirmada:** Criatura de Piltover (Poros), pequeno e ágil: move-se em silêncio por alto ou sob neblina.
-**Ecologia:** Adaptação ao clima de West Blue em ambiente de portuaria.
-**Sinais de alerta:** Pegadas miúdas redondas e tufo macio de pelo preso em cordas.
-**Fraqueza:** Não costuma atacar; basta comida simples ou distância calma.
-**Espólio e risco:** Não se abate por honra de cais; vale mais vivo como mascote de viagem.
+**Rumor:** Estivadores do West Blue juram ter visto um poro de óculos de aviador pulando de telhado em telhado com um pequeno foguete de lata amarrado nas costas.
+**Lore confirmada:** Poro elétrico e barulhento adotado por aprendizes de oficina, sempre de óculos tortos e pelo chamuscado de faíscas.
+**Ecologia:** Corre pelos cais e oficinas do West Blue roubando parafusos brilhantes e pegando carona em carrinhos de carga.
+**Sinais de alerta:** Um assobio fino de vapor baixo e um tufo branco disparando entre os barris do porto.
+**Fraqueza:** Desvia de qualquer corrida se alguém balançar uma chave brilhante ou jogar um biscoito no chão.
+**Espólio e risco:** Nenhum espólio digno de caça; o maior perigo é derrubar ferramentas da bancada ou queimar a barra da calça com o foguetinho.
 **Fonte:** lor/set1/01PZ020
 
 ## RUN-BST-espectro-da-nevoa — Espectro da Névoa
 `família: Fauna de Runeterra · mar: Grand Line · bioma: pantano · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Nos cais de Grand Line, caçadores falam de Espectro da Névoa aparecendo perto de pantano ao cair da tarde.
-**Lore confirmada:** Criatura de Ilhas das Sombras (Fauna de Runeterra), pequeno e ágil: territorial perto da própria toca ou rota de caça.
-**Ecologia:** Adaptação ao clima de Grand Line em ambiente de pantano.
-**Sinais de alerta:** Rastros frescos em terreno de pantano e pássaros mudando de rumo.
-**Fraqueza:** Armadilha bem armada, fogo controlado ou mira nas articulações.
-**Espólio e risco:** Couro, erva associada ou pena útil em oficina, com risco real de ferida.
+**Rumor:** Barqueiros da Grand Line dizem que nunca se deve responder a um chamado vindo do meio do brejo quando a neblina está parada sem vento.
+**Lore confirmada:** Aparição esguia moldada pela Névoa Negra, com torso pálido translúcido, braços alongados e toque que rouba o calor do corpo.
+**Ecologia:** Flutua sobre pântanos arruinados e canais mortos da Grand Line, atraído pelo som de remos e luz de lampiões solitários.
+**Sinais de alerta:** A chama da lanterna encolhendo de repente e o cheiro frio de água parada misturado a sal podre.
+**Fraqueza:** Fogo vivo com sal grosso, armas de luz clara e ferro bem aquecido desfazem sua forma por horas.
+**Espólio e risco:** Deixa apenas cinza úmida sem uso comum; ficar cercado por dois ou mais no pântano paralisa os braços de frio.
 **Fonte:** lor/set1/01SI014
 
 ## RUN-BST-poro-sinistro — Poro Sinistro
 `família: Poros · mar: Grand Line · bioma: pantano · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Marinheiros em Grand Line contam que Poro Sinistro rouba biscoito do convés e aquece o colo em noite de geada.
-**Lore confirmada:** Criatura de Ilhas das Sombras (Poros), pequeno e ágil: dócil se alimentada e evitada em fúria.
-**Ecologia:** Adaptação ao clima de Grand Line em ambiente de pantano.
-**Sinais de alerta:** Pegadas miúdas redondas e tufo macio de pelo preso em cordas.
-**Fraqueza:** Não costuma atacar; basta comida simples ou distância calma.
-**Espólio e risco:** Não se abate por honra de cais; vale mais vivo como mascote de viagem.
+**Rumor:** Marinheiros supersticiosos contam que até nos pântanos da Névoa existe um poro escuro que ri fino e assusta ratos grandes no cais.
+**Lore confirmada:** Poro pequeno de pelo roxo-acinzentado arrepiado e olhos brilhando em verde pálido, mais travesso do que realmente perigoso.
+**Ecologia:** Vive entre raízes podres e tábuas quebradas nos pântanos da Grand Line, comendo cogumelos úmidos e sobras de acampamento.
+**Sinais de alerta:** Dois pontinhos verdes piscando debaixo de um bote virado e passinhos rápidos na lama.
+**Fraqueza:** Comida quente ou luz clara de vela acalmam sua pose assustadora na hora.
+**Espólio e risco:** Não vale o esforço de caçar; no máximo dá um susto noturno e mordisca cadarços de quem senta no chão.
 **Fonte:** lor/set1/01SI037
 
 ## RUN-BST-terror-aracnideo — Terror Aracnídeo
 `família: Aranhas das Sombras · mar: Grand Line · bioma: pantano · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Nos cais de Grand Line, caçadores falam de Terror Aracnídeo aparecendo perto de pantano ao cair da tarde.
-**Lore confirmada:** Criatura de Ilhas das Sombras (Aranhas das Sombras), pequeno e ágil: territorial perto da própria toca ou rota de caça.
-**Ecologia:** Adaptação ao clima de Grand Line em ambiente de pantano.
-**Sinais de alerta:** Rastros frescos em terreno de pantano e pássaros mudando de rumo.
-**Fraqueza:** Armadilha bem armada, fogo controlado ou mira nas articulações.
-**Espólio e risco:** Couro, erva associada ou pena útil em oficina, com risco real de ferida.
+**Rumor:** Batedores que cruzam pântanos da Grand Line marcam com tinta branca as árvores onde o chiado das aranhas grandes corta o canto dos sapos.
+**Lore confirmada:** Aranha magra de pernas compridas escuras e olhos brilhantes em verde fosco, rápida o bastante para correr sobre água parada.
+**Ecologia:** Caça à noite nas lagoas turvas de pântano, escondendo-se sob raízes retorcidas para saltar sobre presas desatentas.
+**Sinais de alerta:** Círculos rápidos na água parada sem peixe saltando e fios úmidos grudando no rosto.
+**Fraqueza:** Tochas baixas espantam suas investidas e golpes firmes nas pernas longas derrubam seu equilíbrio na lama.
+**Espólio e risco:** Glândula de veneno procurada por boticários; sua mordida provoca calafrios fortes e tontura rápida.
 **Fonte:** lor/set1/01SI039
 
 ## RUN-BST-predadora-desenfreada — Predadora Desenfreada
 `família: Aranhas das Sombras · mar: Grand Line · bioma: pantano · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Nos cais de Grand Line, caçadores falam de Predadora Desenfreada aparecendo perto de pantano ao cair da tarde.
-**Lore confirmada:** Criatura de Ilhas das Sombras (Aranhas das Sombras), de porte médio: territorial perto da própria toca ou rota de caça.
-**Ecologia:** Adaptação ao clima de Grand Line em ambiente de pantano.
-**Sinais de alerta:** Rastros frescos em terreno de pantano e pássaros mudando de rumo.
-**Fraqueza:** Armadilha bem armada, fogo controlado ou mira nas articulações.
-**Espólio e risco:** Couro, erva associada ou pena útil em oficina, com risco real de ferida.
+**Rumor:** Sobreviventes dos pântanos contam que quando essa aranha enorme escolhe um alvo, ela ignora feridas e persegue até derrubar a porta do abrigo.
+**Lore confirmada:** Aranha corpulenta do tamanho de um cavalo magro, de carapaça espinhosa escura e mandíbulas capazes de rasgar couro grosso.
+**Ecologia:** Domina trechos fundos de pântano na Grand Line, rondando trilhas elevadas de madeira onde viajantes não têm para onde desviar.
+**Sinais de alerta:** Tábuas estalando atrás da fila e um assobio grave acompanhado pelo som rápido de oito patas pesadas.
+**Fraqueza:** Fogo de óleo lançado direto na carapaça e lanças pesadas fincadas no solo seguram seu avanço cego.
+**Espólio e risco:** Quitina escura excelente para reforço de ombreiras e seda espessa; deixar que feche a distância quase sempre rasga membros.
 **Fonte:** lor/set1/01SI056
 
 ## RUN-BST-crocolito-ancestral — Crocólito Ancestral
 `família: Fauna de Runeterra · mar: Grand Line · bioma: pantano · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Nos cais de Grand Line, caçadores falam de Crocólito Ancestral aparecendo perto de pantano ao cair da tarde.
-**Lore confirmada:** Criatura de Ilhas das Sombras (Fauna de Runeterra), enorme e pesado: territorial perto da própria toca ou rota de caça.
-**Ecologia:** Adaptação ao clima de Grand Line em ambiente de pantano.
-**Sinais de alerta:** Rastros frescos em terreno de pantano e pássaros mudando de rumo.
-**Fraqueza:** Armadilha bem armada, fogo controlado ou mira nas articulações.
-**Espólio e risco:** Couro, erva associada ou pena útil em oficina, com risco real de ferida.
+**Rumor:** Pescadores de pântano avisam para nunca pisar num tronco coberto de musgo que tenha duas fileiras retas de escamas no meio da lama.
+**Lore confirmada:** Crocodilo enorme de dorso duro como pedra lascada e mandíbula pesada, capaz de ficar horas imóvel esperando uma presa beber água.
+**Ecologia:** Vive enterrado nas margens barrentas de pântanos da Grand Line, atacando bois desgarrados, botes rasos e caçadores distraídos.
+**Sinais de alerta:** A água subitamente turva perto do barranco e bolhas lentas subindo ao lado de um monte de lodo imóvel.
+**Fraqueza:** Fica lento fora da água; golpes perfurantes nos flancos macios e cordas grossas amarrando o focinho neutralizam sua força.
+**Espólio e risco:** Couro escamoso muito valorizado por seleiros e dentes grandes; ser puxado para o fundo do brejo quase não dá chance de escape.
 **Fonte:** lor/set1/01SI057
 
 ## RUN-BST-poro-saqueador — Poro Saqueador
 `família: Poros · mar: East Blue · bioma: oceano · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Marinheiros em East Blue contam que Poro Saqueador rouba biscoito do convés e aquece o colo em noite de geada.
-**Lore confirmada:** Criatura de Águas de Sentina (Poros), pequeno e ágil: dócil se alimentada e evitada em fúria.
-**Ecologia:** Adaptação ao clima de East Blue em ambiente de oceano.
-**Sinais de alerta:** Pegadas miúdas redondas e tufo macio de pelo preso em cordas.
-**Fraqueza:** Não costuma atacar; basta comida simples ou distância calma.
-**Espólio e risco:** Não se abate por honra de cais; vale mais vivo como mascote de viagem.
+**Rumor:** Marujos do East Blue juram que um poro de tapa-olho já roubou o queijo inteiro da mesa do capitão e fugiu descendo pela corda da âncora.
+**Lore confirmada:** Poro gorducho de pelo salgado, lenço vermelho amarrado no pescoço e hábito incorrigível de surrupiar comida de convés.
+**Ecologia:** Viaja clandestino em porões de navios do East Blue, pulando de barco em barco sempre que atraca num cais movimentado.
+**Sinais de alerta:** Migalhas de biscoito marcando uma trilha até o barril de provisões e um espirro abafado atrás das velas enroladas.
+**Fraqueza:** Basta oferecer uma sardinha seca ou um pedaço de pão para ele devolver qualquer objeto brilhante que pegou.
+**Espólio e risco:** Ninguém mata um mascote de convés por esporte; o risco único é ficar sem o lanche do turno da noite.
 **Fonte:** lor/set2/02BW010
 
 ## RUN-BST-colecionadora-de-naufragios — Colecionadora de Naufrágios
 `família: Colossos do Mar · mar: East Blue · bioma: oceano · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** A quilha treme em East Blue quando Colecionadora de Naufrágios sobe do fundo atrás de navios barulhentos.
-**Lore confirmada:** Criatura de Águas de Sentina (Colossos do Mar), enorme e pesado: fica ainda mais perigoso no fundo ou em mar agitado.
-**Ecologia:** Adaptação ao clima de East Blue em ambiente de oceano.
-**Sinais de alerta:** Água fervendo em círculos largos e corda de âncora esticando sozinha.
-**Fraqueza:** Arpão pesado nas junções moles ou silêncio completo no leme.
-**Espólio e risco:** Óleo denso e dentes raros, ao preço de casco rachado.
+**Rumor:** Velhos timoneiros do East Blue falam de uma ilha flutuante de cascos podres que afunda de repente quando alguém tenta remar até ela.
+**Lore confirmada:** Colosso marinho encouraçado de carapaça imensa que carrega restos de navios, âncoras e correntes incrustados nas próprias costas.
+**Ecologia:** Percorre rotas de tempestade no oceano do East Blue engolindo destroços inteiros e arrastando embarcações lentas para o fundo.
+**Sinais de alerta:** Um banco de neblina cheirando a madeira podre e o som metálico de dezenas de âncoras raspando sob o casco do navio.
+**Fraqueza:** Canhões pesados mirando as juntas sob a mandíbula e manobras rápidas em águas rasas onde seu corpo enorme encalha.
+**Espólio e risco:** Metais raros e cofres presos à carapaça valem uma fortuna, mas enfrentar esse colosso sem navio armado termina em naufrágio certo.
 **Fonte:** lor/set2/02BW030
 
 ## RUN-BST-estatua-de-macaco — Estátua de Macaco
 `família: Fauna de Runeterra · mar: East Blue · bioma: oceano · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Nos cais de East Blue, caçadores falam de Estátua de Macaco aparecendo perto de oceano ao cair da tarde.
-**Lore confirmada:** Criatura de Águas de Sentina (Fauna de Runeterra), de porte médio: territorial perto da própria toca ou rota de caça.
-**Ecologia:** Adaptação ao clima de East Blue em ambiente de oceano.
-**Sinais de alerta:** Rastros frescos em terreno de oceano e pássaros mudando de rumo.
-**Fraqueza:** Armadilha bem armada, fogo controlado ou mira nas articulações.
-**Espólio e risco:** Couro, erva associada ou pena útil em oficina, com risco real de ferida.
+**Rumor:** Contrabandistas do East Blue dizem para nunca chutar um ídolo de madeira sorridente esquecido no cais porque o bicho costuma devolver o chute em pólvora.
+**Lore confirmada:** Autômato tosco de madeira pintada e pólvora montado por piratas de Sentina, que salta em direção ao alvo antes de estourar.
+**Ecologia:** Aparece em docas, botes abandonados e esconderijos costeiros do East Blue como armadilha barata deixada por bandos rivais.
+**Sinais de alerta:** O cheiro acre de pavio aceso e o barulho seco de patas de madeira pulando sobre o convés.
+**Fraqueza:** Água jogada sobre o pavio ou um tiro certeiro de longe o detona antes de chegar perto da tripulação.
+**Espólio e risco:** Se desarmado a tempo, rende pólvora boa e madeira seca; explodindo de perto rasga velas e queima braços.
 **Fonte:** lor/set2/02BW034
 
 ## RUN-BST-olho-abissal — Olho Abissal
 `família: Colossos do Mar · mar: East Blue · bioma: oceano · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** A quilha treme em East Blue quando Olho Abissal sobe do fundo atrás de navios barulhentos.
-**Lore confirmada:** Criatura de Águas de Sentina (Colossos do Mar), enorme e pesado: move-se em silêncio por alto ou sob neblina; fica ainda mais perigoso no fundo ou em mar agitado.
-**Ecologia:** Adaptação ao clima de East Blue em ambiente de oceano.
-**Sinais de alerta:** Água fervendo em círculos largos e corda de âncora esticando sozinha.
-**Fraqueza:** Arpão pesado nas junções moles ou silêncio completo no leme.
-**Espólio e risco:** Óleo denso e dentes raros, ao preço de casco rachado.
+**Rumor:** Pescadores de alto-mar no East Blue recolhem as redes na hora quando veem um clarão redondo amarelo subindo devagar sob a espuma.
+**Lore confirmada:** Monstro marinho gigante em forma de peixe-serpente com um único olho luminoso enorme usado para cegar e hipnotizar presas no escuro.
+**Ecologia:** Sobe das fossas oceânicas do East Blue em noites sem lua para engolir cardumes inteiros e atacar barcos de pesca isolados.
+**Sinais de alerta:** A água abaixo do casco iluminando-se em amarelo turvo e os peixes saltando desesperados para fora do mar.
+**Fraqueza:** Espelhos ou clarões fortes devolvidos contra o olho sensível o fazem mergulhar, expondo o dorso a arpões pesados.
+**Espólio e risco:** Óleo luminoso raro de altíssimo valor para faróis; encarar sua investida num bote pequeno vira a embarcação num segundo.
 **Fonte:** lor/set2/02BW037
 
 ## RUN-BST-a-fera-submarina — A Fera Submarina
 `família: Colossos do Mar · mar: East Blue · bioma: oceano · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** A quilha treme em East Blue quando A Fera Submarina sobe do fundo atrás de navios barulhentos.
-**Lore confirmada:** Criatura de Águas de Sentina (Colossos do Mar), enorme e pesado: fica ainda mais perigoso no fundo ou em mar agitado.
-**Ecologia:** Adaptação ao clima de East Blue em ambiente de oceano.
-**Sinais de alerta:** Água fervendo em círculos largos e corda de âncora esticando sozinha.
-**Fraqueza:** Arpão pesado nas junções moles ou silêncio completo no leme.
-**Espólio e risco:** Óleo denso e dentes raros, ao preço de casco rachado.
+**Rumor:** Mergulhadores de salvamento do East Blue contam que às vezes o fundo arenoso respira, abre duas nadadeiras largas e engole o sino de mergulho.
+**Lore confirmada:** Predador marinho robusto de couro grosso cinzento e mandíbula larga cheia de fileiras de dentes, veloz em água funda.
+**Ecologia:** Patrulha canais portuários e recifes do East Blue seguindo barcos que jogam restos de peixe ao mar.
+**Sinais de alerta:** Uma barbatana escura cortando a superfície em círculos fechados e o cheiro forte de sangue na corrente.
+**Fraqueza:** Arpões com boias impedem que mergulhe fundo, e golpes nas guelras enfraquecem sua mordida depressa.
+**Espólio e risco:** Dentes afiados, carne fibrosa e óleo de fígado bem pago; um bote sem reforço racha ao meio na primeira pancada.
 **Fonte:** lor/set2/02BW041
 
 ## RUN-BST-devorador-das-profundezas — Devorador das Profundezas
 `família: Colossos do Mar · mar: East Blue · bioma: oceano · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** A quilha treme em East Blue quando Devorador das Profundezas sobe do fundo atrás de navios barulhentos.
-**Lore confirmada:** Criatura de Águas de Sentina (Colossos do Mar), enorme e pesado: fica ainda mais perigoso no fundo ou em mar agitado.
-**Ecologia:** Adaptação ao clima de East Blue em ambiente de oceano.
-**Sinais de alerta:** Água fervendo em círculos largos e corda de âncora esticando sozinha.
-**Fraqueza:** Arpão pesado nas junções moles ou silêncio completo no leme.
-**Espólio e risco:** Óleo denso e dentes raros, ao preço de casco rachado.
+**Rumor:** Capitães mercantes do East Blue pagam escolta dobrada na passagem funda porque dizem que uma boca maior que uma chalupa sobe sem avisar.
+**Lore confirmada:** Colosso aquático de corpo alongado e bocarra elástica capaz de engolir botes inteiros junto com remadores e carga.
+**Ecologia:** Habita trincheiras profundas do East Blue, subindo à tona durante marés vivas atrás de grandes cardumes e navios solitários.
+**Sinais de alerta:** Um redemoinho súbito puxando a água para baixo e o silêncio completo das gaivotas sobre o canal.
+**Fraqueza:** Barril de pólvora lançado dentro da bocarra aberta ou disparos concentrados sob o queixo o obrigam a recuar.
+**Espólio e risco:** Barbas resistentes, âmbar marinho e dentes colossais caríssimos; errar o tempo da fuga significa desaparecer de uma vez.
 **Fonte:** lor/set2/02BW056
 
 ## RUN-BST-submiaurino — Submiaurino
 `família: Fauna de Runeterra · mar: West Blue · bioma: portuaria · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Nos cais de West Blue, caçadores falam de Submiaurino aparecendo perto de portuaria ao cair da tarde.
-**Lore confirmada:** Criatura de Piltover (Fauna de Runeterra), de porte médio: move-se em silêncio por alto ou sob neblina.
-**Ecologia:** Adaptação ao clima de West Blue em ambiente de portuaria.
-**Sinais de alerta:** Rastros frescos em terreno de portuaria e pássaros mudando de rumo.
-**Fraqueza:** Armadilha bem armada, fogo controlado ou mira nas articulações.
-**Espólio e risco:** Couro, erva associada ou pena útil em oficina, com risco real de ferida.
+**Rumor:** Marinheiros do West Blue juram ter visto um gato de chapéu espiando pelo periscópio de um bote de ferro antes de disparar torpedos de espuma.
+**Lore confirmada:** Embarcação submersível compacta pilotada por felinos espertos de oficina, armada com garras mecânicas e cargas de pressão.
+**Ecologia:** Ronda docas e canais portuários do West Blue caçando peixes graúdos e pregando peças em patrulhas navais lentas.
+**Sinais de alerta:** Um periscópio de latão cortando a água calma e miados abafados ecoando dentro do casco metálico.
+**Fraqueza:** Redes de ferro pesadas travam a hélice traseira e pancadas fortes no vidro do visor obrigam o piloto a subir.
+**Espólio e risco:** Válvulas de pressão, engrenagens de cobre e luneta intacta; um torpedo de perto abre rombo sério em barcos pequenos.
 **Fonte:** lor/set2/02PZ001
 
 ## RUN-BST-terror-das-mares — Terror das Marés
 `família: Colossos do Mar · mar: Grand Line · bioma: pantano · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** A quilha treme em Grand Line quando Terror das Marés sobe do fundo atrás de navios barulhentos.
-**Lore confirmada:** Criatura de Ilhas das Sombras (Colossos do Mar), enorme e pesado: fica ainda mais perigoso no fundo ou em mar agitado.
-**Ecologia:** Adaptação ao clima de Grand Line em ambiente de pantano.
-**Sinais de alerta:** Água fervendo em círculos largos e corda de âncora esticando sozinha.
-**Fraqueza:** Arpão pesado nas junções moles ou silêncio completo no leme.
-**Espólio e risco:** Óleo denso e dentes raros, ao preço de casco rachado.
+**Rumor:** Sentinelas da costa arruinada dizem que quando o mar recua seco demais num pântano da Grand Line, uma serpente morta está pronta para saltar.
+**Lore confirmada:** Colosso marinho corrompido pela Névoa Negra, de costelas expostas, escamas podres e jatos de água gelada que apagam fogueiras.
+**Ecologia:** Vive nos estuários sombreados por neblina na Grand Line, arrastando navios encalhados e patrulhas costeiras para a água funda.
+**Sinais de alerta:** Ondas escuras subindo contra a direção do vento e o cheiro penetrante de alga podre misturado a gelo.
+**Fraqueza:** Armas de luz clara, fogo de óleo contínuo e disparos pesados no crânio exposto rompem sua carapaça.
+**Espólio e risco:** Ossos densos usados por artesãos da Névoa e óleo negro; sem navio preparado ou sentinelas, dizima tripulações inteiras.
 **Fonte:** lor/set2/02SI003
 
 ## RUN-BST-fera-da-casca — Fera da Casca
 `família: Fauna de Runeterra · mar: Grand Line · bioma: pantano · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Nos cais de Grand Line, caçadores falam de Fera da Casca aparecendo perto de pantano ao cair da tarde.
-**Lore confirmada:** Criatura de Ilhas das Sombras (Fauna de Runeterra), pequeno e ágil: territorial perto da própria toca ou rota de caça.
-**Ecologia:** Adaptação ao clima de Grand Line em ambiente de pantano.
-**Sinais de alerta:** Rastros frescos em terreno de pantano e pássaros mudando de rumo.
-**Fraqueza:** Armadilha bem armada, fogo controlado ou mira nas articulações.
-**Espólio e risco:** Couro, erva associada ou pena útil em oficina, com risco real de ferida.
+**Rumor:** Lenhadores da Grand Line avisam para bater no tronco antes de cortar porque alguns galhos secos têm pernas e mordem duro.
+**Lore confirmada:** Criatura pequena parecida com um cão feito de casca podre, musgo úmido e gravetos pontudos animados pela Névoa.
+**Ecologia:** Esconde-se imóvel em raízes e troncos caídos nos pântanos da Grand Line, pulando em quem encosta para descansar.
+**Sinais de alerta:** Um estalo de madeira seca onde não há vento e cheiro forte de mofo recém-revirado.
+**Fraqueza:** Fogo comum queima seu corpo seco em instantes e um golpe de machado parte as patas de galho.
+**Espólio e risco:** Sobra apenas madeira seca e resina escura de baixo valor; causa arranhões sujos que inflamam se não forem lavados.
 **Fonte:** lor/set2/02SI006
 
 ## RUN-BST-sapo-espinhoso — Sapo Espinhoso
 `família: Fauna de Runeterra · mar: Grand Line · bioma: pantano · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Nos cais de Grand Line, caçadores falam de Sapo Espinhoso aparecendo perto de pantano ao cair da tarde.
-**Lore confirmada:** Criatura de Ilhas das Sombras (Fauna de Runeterra), pequeno e ágil: territorial perto da própria toca ou rota de caça.
-**Ecologia:** Adaptação ao clima de Grand Line em ambiente de pantano.
-**Sinais de alerta:** Rastros frescos em terreno de pantano e pássaros mudando de rumo.
-**Fraqueza:** Armadilha bem armada, fogo controlado ou mira nas articulações.
-**Espólio e risco:** Couro, erva associada ou pena útil em oficina, com risco real de ferida.
+**Rumor:** Batedores de pântano da Grand Line não deixam ninguém sentar em pedras verdes escorregadias porque o bicho infla e solta espinhos na perna.
+**Lore confirmada:** Anfíbio gordo do tamanho de um barril pequeno, coberto por espinhos rígidos e pele escorregadia impregnada de secreção ardida.
+**Ecologia:** Passa o dia meio submerso nas poças de pântano da Grand Line, caçando aves baixas e insetos gigantes com a língua pegajosa.
+**Sinais de alerta:** Um coaxar grave que faz a água da poça vibrar e o cheiro azedo de secreção no ar úmido.
+**Fraqueza:** Lanças compridas evitam o contato com os espinhos, e sal grosso jogado no dorso o faz recuar na hora.
+**Espólio e risco:** Muco irritante útil em oficinas de alquimia e couro duro; pisar num desses deixa feridas ardidas que infeccionam rápido.
 **Fonte:** lor/set2/02SI007
 
 ## RUN-BST-lagarto-boemio — Lagarto Boêmio
 `família: Fauna de Runeterra · mar: East Blue · bioma: oceano · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Nos cais de East Blue, caçadores falam de Lagarto Boêmio aparecendo perto de oceano ao cair da tarde.
-**Lore confirmada:** Criatura de Águas de Sentina (Fauna de Runeterra), de porte médio: move-se em silêncio por alto ou sob neblina.
-**Ecologia:** Adaptação ao clima de East Blue em ambiente de oceano.
-**Sinais de alerta:** Rastros frescos em terreno de oceano e pássaros mudando de rumo.
-**Fraqueza:** Armadilha bem armada, fogo controlado ou mira nas articulações.
-**Espólio e risco:** Couro, erva associada ou pena útil em oficina, com risco real de ferida.
+**Rumor:** Frequentadores dos cais do East Blue contam que um lagarto grande de lenço colorido bebe restos de rum nos barris e briga com quem derruba o copo.
+**Lore confirmada:** Réptil bípede robusto e mal-humorado, acostumado à vida nos portos e praias, forte o bastante para virar mesas pesadas.
+**Ecologia:** Ronda trapiches, mercados de peixe e praias do East Blue aproveitando sobras de comida e brigas de marinheiros.
+**Sinais de alerta:** O arrastar de escamas nas tábuas do píer e um assobio rouco perto dos barris abertos.
+**Fraqueza:** É lento depois de comer demais; redes pesadas e golpes rápidos nos joelhos derrubam seu equilíbrio.
+**Espólio e risco:** Escamas resistentes e bolsas de rum roubadas que carrega junto; uma mordida ou rabanada quebra dedos sem esforço.
 **Fonte:** lor/set3/03BW002
 
 ## RUN-BST-polvo-boxeador — Polvo Boxeador
 `família: Fauna de Runeterra · mar: East Blue · bioma: oceano · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Nos cais de East Blue, caçadores falam de Polvo Boxeador aparecendo perto de oceano ao cair da tarde.
-**Lore confirmada:** Criatura de Águas de Sentina (Fauna de Runeterra), de porte médio: territorial perto da própria toca ou rota de caça.
-**Ecologia:** Adaptação ao clima de East Blue em ambiente de oceano.
-**Sinais de alerta:** Rastros frescos em terreno de oceano e pássaros mudando de rumo.
-**Fraqueza:** Armadilha bem armada, fogo controlado ou mira nas articulações.
-**Espólio e risco:** Couro, erva associada ou pena útil em oficina, com risco real de ferida.
+**Rumor:** Estivadores do East Blue evitam apostar queda de braço com o polvo vermelho que sobe no píer porque ele usa os outros sete tentáculos ao mesmo tempo.
+**Lore confirmada:** Cefalópode musculoso do tamanho de um homem agachado, acostumado a sair da água por minutos curtos e golpear com tentáculos pesados.
+**Ecologia:** Vive em grutas rasas sob os cais do East Blue, subindo à superfície na maré alta atrás de caranguejos e peixes de balde.
+**Sinais de alerta:** Ventosas estalando na madeira molhada e dois tentáculos vermelhos surgindo de repente pela borda do trapiche.
+**Fraqueza:** Fica fraco longe da água salgada; areia seca jogada nos olhos e cortes nos tentáculos o fazem mergulhar de volta.
+**Espólio e risco:** Tinta escura de excelente qualidade e carne firme bem paga em tavernas; um soco direto derruba marujo distraído na água.
 **Fonte:** lor/set3/03BW007
 
 ## RUN-BST-dragao-furioso — Dragão Furioso
 `família: Dragões e Serpes · mar: West Blue · bioma: planicie · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** O céu sobre West Blue fecha de fumaça quando Dragão Furioso risca as nuvens baixas.
-**Lore confirmada:** Criatura de Demacia (Dragões e Serpes), enorme e pesado: cresce em agressividade depois de abater a primeira presa.
-**Ecologia:** Adaptação ao clima de West Blue em ambiente de planicie.
-**Sinais de alerta:** Cinza morna na vela e cheiro de enxofre antes da chuva.
-**Fraqueza:** Ataque rápido nos flancos antes do sopro ou abrigo em pedra grossa.
-**Espólio e risco:** Escamas e ossos procurados por ferreiros veteranos; risco extremo.
+**Rumor:** Aldeões das planícies do West Blue apagam todas as fogueiras quando o céu esquenta de noite e um rugido longo estremece as janelas.
+**Lore confirmada:** Dragão adulto massivo de escamas avermelhadas, asas largas como velas de galeão e sopro de fogo capaz de derreter ferro comum.
+**Ecologia:** Faz toca em picos vulcânicos e desfiladeiros secos acima das planícies de Demacia, descendo para caçar grandes rebanhos.
+**Sinais de alerta:** Gado em debandada sem predador à vista, cheiro forte de enxofre no vento e cinzas quentes caindo do céu limpo.
+**Fraqueza:** Escudos revestidos de petricita ou metal refrigerado, balistas pesadas nas asas e ataques coordenados enquanto recarrega o fôlego.
+**Espólio e risco:** Escamas de altíssimo valor para armaduras e glândula ígnea raríssima; enfrentar um desses sem guarnição preparada vira cinza em minutos.
 **Fonte:** lor/set3/03DE006
 
 ## RUN-BST-kadregrin-o-infernal — Kadregrin, o Infernal
 `família: Dragões e Serpes · mar: West Blue · bioma: planicie · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** O céu sobre West Blue fecha de fumaça quando Kadregrin, o Infernal risca as nuvens baixas.
-**Lore confirmada:** Criatura de Demacia (Dragões e Serpes), enorme e pesado: cresce em agressividade depois de abater a primeira presa.
-**Ecologia:** Adaptação ao clima de West Blue em ambiente de planicie.
-**Sinais de alerta:** Cinza morna na vela e cheiro de enxofre antes da chuva.
-**Fraqueza:** Ataque rápido nos flancos antes do sopro ou abrigo em pedra grossa.
-**Espólio e risco:** Escamas e ossos procurados por ferreiros veteranos; risco extremo.
+**Rumor:** Veteranos da Dracoguarda baixam a voz ao falar de Kadregrin, o dragão vermelho que incendiou três postos avançados numa única noite sem sofrer um arranhão.
+**Lore confirmada:** Dragão ancião colossal de chifres negros encurvados, couraça marcada por dezenas de batalhas e chamas tão densas que grudam na pedra.
+**Ecologia:** Reina sozinho sobre serras altas que cercam as planícies do West Blue, obrigando dragões menores a caçar longe de seu território.
+**Sinais de alerta:** O horizonte avermelhado antes do amanhecer, vento quente secando os lábios e o bater lento de asas gigantes acima das nuvens.
+**Fraqueza:** Exige cerco combinado com balistas de corrente, terreno cheio de água funda e mira precisa nas cicatrizes antigas sob o peito.
+**Espólio e risco:** Placas de escama quase indestrutíveis e cinza ígnea de valor incalculável; o risco é a perda total do grupo ou da vila próxima.
 **Fonte:** lor/set3/03DE007
 
 ## RUN-BST-matriarca-vigilante — Matriarca Vigilante
 `família: Dragões e Serpes · mar: West Blue · bioma: planicie · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** O céu sobre West Blue fecha de fumaça quando Matriarca Vigilante risca as nuvens baixas.
-**Lore confirmada:** Criatura de Demacia (Dragões e Serpes), enorme e pesado: cresce em agressividade depois de abater a primeira presa.
-**Ecologia:** Adaptação ao clima de West Blue em ambiente de planicie.
-**Sinais de alerta:** Cinza morna na vela e cheiro de enxofre antes da chuva.
-**Fraqueza:** Ataque rápido nos flancos antes do sopro ou abrigo em pedra grossa.
-**Espólio e risco:** Escamas e ossos procurados por ferreiros veteranos; risco extremo.
+**Rumor:** Caçadores do West Blue avisam que roubar um ovo de dragão nas escarpas é o jeito mais rápido de ver a mãe rasgar o telhado da própria casa.
+**Lore confirmada:** Dragoa adulta larga e feroz de escamas cor de bronze, incansável na defesa da ninhada e extremamente territorial.
+**Ecologia:** Aninha em cavernas elevadas voltadas para as planícies de Demacia, caçando em raio curto para nunca deixar o ninho desprotegido.
+**Sinais de alerta:** Cascas queimadas no pé do penhasco e um grito agudo contínuo assim que alguém cruza a linha das pedras altas.
+**Fraqueza:** Não abandona o ninho por perseguições longas; ataques de flanco enquanto ela protege a entrada abrem brechas na guarda.
+**Espólio e risco:** Escamas de bronze resistentes ao fogo e garras fortes; quem se aproxima da ninhada enfrenta fúria implacável até a morte.
 **Fonte:** lor/set3/03DE013
 
 ## RUN-BST-florzinha-de-estimacao — Florzinha de Estimação
 `família: Espíritos Feéricos · mar: Grand Line · bioma: floresta · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Nos cais de Grand Line, caçadores falam de Florzinha de Estimação aparecendo perto de floresta ao cair da tarde.
-**Lore confirmada:** Criatura de Ionia (Espíritos Feéricos), pequeno e ágil: territorial perto da própria toca ou rota de caça.
-**Ecologia:** Adaptação ao clima de Grand Line em ambiente de floresta.
-**Sinais de alerta:** Rastros frescos em terreno de floresta e pássaros mudando de rumo.
-**Fraqueza:** Armadilha bem armada, fogo controlado ou mira nas articulações.
-**Espólio e risco:** Couro, erva associada ou pena útil em oficina, com risco real de ferida.
+**Rumor:** Viajantes das matas da Grand Line juram que uma flor azul saiu andando do canteiro atrás de um menino que assobiava afinado.
+**Lore confirmada:** Pequeno espírito vegetal do tamanho de um vaso, com pétalas vibrantes que se abrem ao sol e raízes curtas que andam devagar.
+**Ecologia:** Habita clareiras úmidas e bosques claros da Grand Line, alimentando-se de orvalho matinal e luz filtrada pelas folhas.
+**Sinais de alerta:** Perfume doce fora de época e o farfalhar baixinho de folhas andando sobre o musgo.
+**Fraqueza:** Sol escaldante prolongado e fumaça seca a fazem fechar as pétalas e recuar para a sombra.
+**Espólio e risco:** Pólen aromático usado em chás calmantes se colhido sem feri-la; é dócil e não oferece perigo algum.
 **Fonte:** lor/set3/03IO001
 
 ## RUN-BST-silfo-saboroso — Silfo Saboroso
 `família: Espíritos Feéricos · mar: Grand Line · bioma: floresta · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Nos cais de Grand Line, caçadores falam de Silfo Saboroso aparecendo perto de floresta ao cair da tarde.
-**Lore confirmada:** Criatura de Ionia (Espíritos Feéricos), pequeno e ágil: territorial perto da própria toca ou rota de caça.
-**Ecologia:** Adaptação ao clima de Grand Line em ambiente de floresta.
-**Sinais de alerta:** Rastros frescos em terreno de floresta e pássaros mudando de rumo.
-**Fraqueza:** Armadilha bem armada, fogo controlado ou mira nas articulações.
-**Espólio e risco:** Couro, erva associada ou pena útil em oficina, com risco real de ferida.
+**Rumor:** Cozinheiros das vilas florestais contam que esse espírito pequeno cheira a bolo recém-assado e atrai feras famintas para armadilhas naturais na mata.
+**Lore confirmada:** Espírito feérico ágil de asas translúcidas e aura adocicada que se alimenta de néctar e prega peças em predadores maiores.
+**Ecologia:** Voa entre pomares e clareiras fechadas da Grand Line, escolhendo frutas maduras e fugindo de redes com manobras bruscas.
+**Sinais de alerta:** Cheiro repentino de mel quente no meio da mata fechada e risadinhas finas vindas dos galhos altos.
+**Fraqueza:** Fumaça amarga corta seu cheiro doce e redes de malha fina enroscam suas asas rápidas.
+**Espólio e risco:** Essência adocicada procurada por confeiteiros e boticários; persegui-lo sem olhar o chão costuma levar direto a buracos e espinheiros.
 **Fonte:** lor/set3/03IO009
 
 ## RUN-BST-esquilo-bombado — Esquilo Bombado
 `família: Espíritos Feéricos · mar: Grand Line · bioma: floresta · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Nos cais de Grand Line, caçadores falam de Esquilo Bombado aparecendo perto de floresta ao cair da tarde.
-**Lore confirmada:** Criatura de Ionia (Espíritos Feéricos), de porte médio: territorial perto da própria toca ou rota de caça.
-**Ecologia:** Adaptação ao clima de Grand Line em ambiente de floresta.
-**Sinais de alerta:** Rastros frescos em terreno de floresta e pássaros mudando de rumo.
-**Fraqueza:** Armadilha bem armada, fogo controlado ou mira nas articulações.
-**Espólio e risco:** Couro, erva associada ou pena útil em oficina, com risco real de ferida.
+**Rumor:** Lenhadores da Grand Line não riem mais de esquilos desde que um bicho peludo do tamanho de um cão derrubou dois homens para recuperar sua pilha de nozes.
+**Lore confirmada:** Roedor feérico anormalmente musculoso, de braços largos, cauda espessa e temperamento briguento quando mexem na sua árvore.
+**Ecologia:** Vive em carvalhos antigos nas florestas da Grand Line, acumulando nozes enormes e expulsando aves e invasores a socos.
+**Sinais de alerta:** Cascas grossas caindo rápido do alto da copa e batidas fortes de peito vindas de um galho baixo.
+**Fraqueza:** É teimoso e investe em linha reta; oferecer frutas grandes ou desviar do salto o deixa exposto no chão.
+**Espólio e risco:** Nozes raras e nutritivas guardadas na toca; uma pancada curta no queixo derruba desavisados na hora.
 **Fonte:** lor/set3/03IO011
 
 ## RUN-BST-pix — Pix!
 `família: Espíritos Feéricos · mar: Grand Line · bioma: floresta · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Nos cais de Grand Line, caçadores falam de Pix! aparecendo perto de floresta ao cair da tarde.
-**Lore confirmada:** Criatura de Ionia (Espíritos Feéricos), pequeno e ágil: territorial perto da própria toca ou rota de caça.
-**Ecologia:** Adaptação ao clima de Grand Line em ambiente de floresta.
-**Sinais de alerta:** Rastros frescos em terreno de floresta e pássaros mudando de rumo.
-**Fraqueza:** Armadilha bem armada, fogo controlado ou mira nas articulações.
-**Espólio e risco:** Couro, erva associada ou pena útil em oficina, com risco real de ferida.
+**Rumor:** Moradores das clareiras dizem que se uma luzinha roxa começar a girar na frente do seu nariz, é melhor conferir se suas botas ainda estão amarradas.
+**Lore confirmada:** Fadinha minúscula e hiperativa de asas brilhantes, curiosa demais e cheia de pequenos truques de brilho e distração.
+**Ecologia:** Acompanha viajantes feéricos e passeia pelos bosques floridos da Grand Line atrás de objetos coloridos e risadas.
+**Sinais de alerta:** Um zumbido agudo musical e faíscas roxas dançando ao redor de chapéus e bolsas.
+**Fraqueza:** Ignorar suas provocações a entedia rápido, e um pano leve abafa seus clarões inofensivos.
+**Espólio e risco:** Pó luminoso que some em poucos minutos; não machuca ninguém, mas pode desviar a atenção bem na hora errada.
 **Fonte:** lor/set3/03IO017
 
 ## RUN-BST-inviolus-vox — Inviolus Vox
