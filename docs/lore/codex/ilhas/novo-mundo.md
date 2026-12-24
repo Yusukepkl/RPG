@@ -202,7 +202,7 @@
 
 ## NM-024 — Pico do Ouro Velho Misterioso
 `mar: Novo Mundo · cultura: Dojôs da Lâmina Espiritual (Bleach) · perigo: 10 · tier: SSS · região: Novo Mundo · zona: Superfície · tradição: reiatsu · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** O conselho mercante manda no pico, e a corrupção dos fiscais já é conversa de taverna.
+**Autoridade:** A abadessa do mosteiro do pico guarda a chave do cemitério de afogados e só libera o cais depois da oração da lâmina.
 **Economia:** O pico vive de tinta especial, papel selado e cartografia simples vendida a quem ainda confia em mapa.
 **Conflito atual:** O papel selado do pico acabou, e os cartógrafos passaram a desenhar mapa em pano de vela.
 **História:** O pico sobe em pedra molhada, com o mosteiro de espada ao lado do cemitério de afogados. Um casco morto ainda aponta a quilha para o cemitério, como se esperasse ordem. O ouro velho das pedras brilha mesmo com o céu fechado.
@@ -426,7 +426,7 @@
 
 ## NM-051 — Canal do Vento Cinzento
 `mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 9 · tier: SS · região: Novo Mundo · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
-**Economia:** O canal vive de peixe seco no varal, sal grosso e cordame torcido para casco que ainda quer subir o vento.
+**Economia:** O canal vende faixa de treino, sandália de palha e cantil de barro para quem sobe o vento até o templo.
 **Conflito atual:** O vento cinzento rasgou as velas do canal, e o templo passou a cobrar treino para quem quer pano novo.
 **História:** O canal sobe contra o vento cinzento que empurra a névoa contra o templo no alto. Os ranchos nasceram de gente que recusava ceder o vento do canal. Peregrinos sobem a escada com o ki preso no peito e descem com a perna tremendo.
 **Boato:** O vento do canal assobia um nome quando um lutador mente a idade na inscrição do torneio, e o mestre já cancelou luta por isso.
@@ -516,7 +516,7 @@
 
 ## NM-062 — Cabo da Bruma Antigo
 `mar: Novo Mundo · cultura: Corsários (One Piece) · perigo: 8 · tier: S · região: Novo Mundo · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Autoridade:** Caçadores e contrabandistas revezam o cabo, e ninguém segura a bruma por mais de uma maré.
+**Autoridade:** O sineiro do cabo antigo toca a corda de aviso quando a bruma fecha e cobra a passagem de quem chega sem nome de navio.
 **Conflito atual:** O cabo ficou sem guia da bruma depois que o prático velho sumiu, e os navios passaram a bater na pedra antes do meio-dia.
 **História:** O cabo some na bruma antiga que cobre o cais quase o dia todo. Sem guia da bruma, o leme costuma bater na pedra antes do meio-dia. A bruma do cabo molha a corda antes da amarração.
 **Boato:** Na bruma do cabo, um prático velho cobra caro para molhar um mapa de pedra que só aparece quando a névoa pinga.
@@ -821,7 +821,7 @@
 
 ## NM-099 — Rocha do Horizonte Luminosa
 `mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 9 · tier: SS · região: Novo Mundo · zona: Superfície · tradição: ki · tipo de ilha: sem_lei · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Os mestres de torneio da rocha luminosa decidem quem pisa na areia do poente, e o dono de cais só amarra depois da luta.
+**Autoridade:** A zeladora da cisterna da rocha luminosa guarda o pano de sombra e só libera a escada depois que o peregrino bebe água.
 **Economia:** A rocha luminosa vende pano de sombra, água de coco e sandália de palha para quem sobe a escada com o olho ardendo.
 **Conflito atual:** O horizonte luminoso da rocha cegou o juiz do torneio, e a luta passou a ser marcada só depois que o poente baixa.
 **História:** A rocha do horizonte luminosa cega quem olha demais para o poente. Os primeiros ranchos nasceram em volta de uma cisterna coberta de pano. Peregrinos sobem a escada do templo com o ki preso no peito.
@@ -830,7 +830,7 @@
 
 ## NM-100 — Vila da Calmaria Velha
 `mar: Novo Mundo · cultura: Corsários (One Piece) · perigo: 10 · tier: SSS · região: Novo Mundo · zona: Superfície · tradição: haki · tipo de ilha: aliada · postura: aliada · coleção: ALL_ISLANDS`
-**Autoridade:** A anciã da calmaria velha recebe quem chega sem alarde e guarda o nome do hóspede longe do cais.
+**Autoridade:** A mestra da feira da calmaria velha guarda a chave do cais e decide quem pode armar toldo depois da maré.
 **Conflito atual:** A liderança da calmaria passou a reter a rede dos pescadores, e o cais velho ficou sem peixe na feira da manhã.
 **História:** A vila vive numa calmaria velha que engana quem chega achando o mar manso. Quem atraca espera o vigia reconhecer a vela. A água lisa da calmaria esconde a corrente de fundo.
 **Boato:** Na calmaria velha, um vigia jura que a vela de um navio conhecido aparece no horizonte um dia antes do casco.
