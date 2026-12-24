@@ -352,177 +352,177 @@
 
 ## TR-301 — Frota de Ferro #301
 `capitão: Renzo Dant. · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · tier: D · poder: 25 · membros: 4 · recompensa: 62500000 · coleção: LIVING_CREWS_600`
-**História:** Frota de Ferro #301 atua no West Blue (Portos de Detetives (DC / Vertigo)). Nasceu após sobreviventes de um naufrágio jurarem navegar juntos. Liderada por Renzo Dant..
-**memberHistory 1 › detail:** Talia entrou na tripulação e resgatou náufragos que depois viraram vigias leais.
-**memberHistory 2 › detail:** Zara invadiu um depósito portuário para conseguir madeira de reparo.
+**História:** Renzo Dant deixou uma mesa de investigadores com um ferreiro e dois copistas depois que o chefe vendeu o arquivo de um caso de ferro adulterado. O bando é pequeno e segue o rastro do metal até o forno. Querem o laudo original antes que o lote ruim mate gente no mar.
+**memberHistory 1 › detail:** Talia recolheu as limalhas do cais onde o ferro falso tinha sido descarregado, porque sem essa prova o laudo novo não se sustentaria.
+**memberHistory 2 › detail:** Zara enfrentou o ferreiro cúmplice na oficina e tomou o caderno de ligas, já que ali estava a receita do metal que partia no primeiro temporal.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":300,"id":"cr-301","code":"TR-301","name":"Frota de Ferro #301","origin":"Original","captain":"Renzo Dant.","sea":"West Blue","culture":"Portos de Detetives (DC / Vertigo)","tier":"D","power":25,"members":4,"bounty":62500000,"clock":1,"maxClock":5,"status":"Ativa no West Blue · Poder 25 (D).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Zara","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-307 — Corsários da Fenda #307
 `capitão: Kael Dari. · mar: West Blue · cultura: Corsários (One Piece) · tier: D · poder: 31 · membros: 10 · recompensa: 77500000 · coleção: LIVING_CREWS_600`
-**História:** Corsários da Fenda #307 atua no West Blue (Corsários (One Piece)). Nasceu após sobreviventes de um naufrágio jurarem navegar juntos. Liderada por Kael Dari..
-**memberHistory 1 › detail:** Ayla entrou na tripulação e escapou de uma patrulha da Marinha sob neblina pesada.
-**memberHistory 2 › detail:** Brutus enfrentou bando rival pelo controle de uma rota de sal.
+**História:** Kael Dari juntou pilotos de fenda e um carpinteiro de cavernas depois que o desabamento fechou a única saída da aldeia baixa. O grupo numeroso abre caminho por dentro da pedra. Querem a aldeia ligada de novo ao mar antes da próxima cheia.
+**memberHistory 1 › detail:** Ayla achou o vão antigo que os velhos ainda lembravam, porque o caminho novo tinha sido o que desmoronou.
+**memberHistory 2 › detail:** Brutus escorou o teto da passagem com vigas do próprio navio, motivo pelo qual a aldeia pôde sair carregando os feridos.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":306,"id":"cr-307","code":"TR-307","name":"Corsários da Fenda #307","origin":"Original","captain":"Kael Dari.","sea":"West Blue","culture":"Corsários (One Piece)","tier":"D","power":31,"members":10,"bounty":77500000,"clock":2,"maxClock":5,"status":"Ativa no West Blue · Poder 31 (D).","background":"§História","memberHistory":[{"day":1,"who":"Ayla","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Brutus","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-313 — Veleiros do Eclipse #313
 `capitão: Zara Tali. · mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · tier: C · poder: 37 · membros: 4 · recompensa: 92500000 · coleção: LIVING_CREWS_600`
-**História:** Veleiros do Eclipse #313 atua no West Blue (Conventos de Barreiras (Jujutsu)). Nasceu após sobreviventes de um naufrágio jurarem navegar juntos. Liderada por Zara Tali..
-**memberHistory 1 › detail:** Talia entrou na tripulação e perdeu o imediato após emboscada de caçadores independentes.
-**memberHistory 2 › detail:** Vespera quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
+**História:** Zara Tali acolheu noviças de barreira e um piloto de eclipse depois que o convento selou o porto durante o escurecer da lua. O bando é pequeno e desfaz lacre sem alarde. Querem um porto que não tranque quem chega no escuro.
+**memberHistory 1 › detail:** Talia desfez o selo da corrente enquanto a lua sumia, porque naquele intervalo as irmãs não viam o traço se apagar.
+**memberHistory 2 › detail:** Vespera guiou os barcos de fora para dentro antes da lua voltar, já que com a luz o convento renovaria o lacre.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":312,"id":"cr-313","code":"TR-313","name":"Veleiros do Eclipse #313","origin":"Original","captain":"Zara Tali.","sea":"West Blue","culture":"Conventos de Barreiras (Jujutsu)","tier":"C","power":37,"members":4,"bounty":92500000,"clock":3,"maxClock":5,"status":"Ativa no West Blue · Poder 37 (C).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Vespera","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-319 — Irmandade da Lua #319
 `capitão: Livia Orla. · mar: West Blue · cultura: Corsários (One Piece) · tier: C · poder: 43 · membros: 10 · recompensa: 107500000 · coleção: LIVING_CREWS_600`
-**História:** Irmandade da Lua #319 atua no West Blue (Corsários (One Piece)). Nasceu após sobreviventes de um naufrágio jurarem navegar juntos. Liderada por Livia Orla..
-**memberHistory 1 › detail:** Ayla entrou na tripulação e trocou o capitão após motim silencioso no convés.
-**memberHistory 2 › detail:** Livia recrutou um navegador fugitivo que conhecia correntes cegas.
+**História:** Livia Orla reuniu pescadores de lua e um imediato calado depois que o monopólio passou a comprar o peixe da noite pela metade. O grupo numeroso vende direto às aldeias da costa. Querem um preço justo para quem sai quando o resto do porto dorme.
+**memberHistory 1 › detail:** Ayla combinou com as peixeiras o ponto de troca longe do cais oficial, porque ali o fiscal não alcançava a balança.
+**memberHistory 2 › detail:** Livia enfrentou o comprador do monopólio no mercado e mostrou a balança viciada, motivo pelo qual as aldeias passaram a negociar com o bando.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":318,"id":"cr-319","code":"TR-319","name":"Irmandade da Lua #319","origin":"Original","captain":"Livia Orla.","sea":"West Blue","culture":"Corsários (One Piece)","tier":"C","power":43,"members":10,"bounty":107500000,"clock":4,"maxClock":5,"status":"Ativa no West Blue · Poder 43 (C).","background":"§História","memberHistory":[{"day":1,"who":"Ayla","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Livia","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-325 — Selo do Corvo #325
 `capitão: Yuri Haru. · mar: West Blue · cultura: Corsários (One Piece) · tier: B · poder: 49 · membros: 4 · recompensa: 122500000 · coleção: LIVING_CREWS_600`
-**História:** Selo do Corvo #325 atua no West Blue (Corsários (One Piece)). Nasceu após sobreviventes de um naufrágio jurarem navegar juntos. Liderada por Yuri Haru..
-**memberHistory 1 › detail:** Talia entrou na tripulação e resgatou náufragos que depois viraram vigias leais.
-**memberHistory 2 › detail:** Renzo invadiu um depósito portuário para conseguir madeira de reparo.
+**História:** Yuri Haru juntou falcoeiros e um carpinteiro depois que o porto mandou abater os corvos que denunciavam contrabando. O bando é pequeno e protege as aves que ainda avisam tempestade. Querem um céu em que o aviso não seja tratado como crime.
+**memberHistory 1 › detail:** Talia escondeu os ninhos no alto do mastro, porque a ronda já subia aos telhados com rede e bodoque.
+**memberHistory 2 › detail:** Renzo enfrentou o caçador de aves no campanário e lhe tomou o bodoque, já que sem essa arma os corvos voltariam a pousar no porto.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":324,"id":"cr-325","code":"TR-325","name":"Selo do Corvo #325","origin":"Original","captain":"Yuri Haru.","sea":"West Blue","culture":"Corsários (One Piece)","tier":"B","power":49,"members":4,"bounty":122500000,"clock":0,"maxClock":5,"status":"Ativa no West Blue · Poder 49 (B).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Renzo","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-331 — Frota do Eco #331
 `capitão: Gideon Sora. · mar: West Blue · cultura: Corsários (One Piece) · tier: B · poder: 55 · membros: 10 · recompensa: 137500000 · coleção: LIVING_CREWS_600`
-**História:** Frota do Eco #331 atua no West Blue (Corsários (One Piece)). Nasceu após sobreviventes de um naufrágio jurarem navegar juntos. Liderada por Gideon Sora..
-**memberHistory 1 › detail:** Ayla entrou na tripulação e escapou de uma patrulha da Marinha sob neblina pesada.
-**memberHistory 2 › detail:** Mirella enfrentou bando rival pelo controle de uma rota de sal.
+**História:** Gideon Sora reuniu pilotos de eco e um sineiro depois que a frota rival passou a imitar o sinal da enseada para atrair barcos. O grupo numeroso aprendeu um eco novo que o inimigo ainda não copia. Querem um aviso que só os aliados reconheçam.
+**memberHistory 1 › detail:** Ayla treinou os vigias no eco novo durante a neblina, porque o sinal antigo já tinha levado um barco amigo à emboscada.
+**memberHistory 2 › detail:** Mirella desmascarou o imitador no cabo sul e lhe tomou o berrante, motivo pelo qual o falso chamado parou naquela noite.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":330,"id":"cr-331","code":"TR-331","name":"Frota do Eco #331","origin":"Original","captain":"Gideon Sora.","sea":"West Blue","culture":"Corsários (One Piece)","tier":"B","power":55,"members":10,"bounty":137500000,"clock":1,"maxClock":5,"status":"Ativa no West Blue · Poder 55 (B).","background":"§História","memberHistory":[{"day":1,"who":"Ayla","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Mirella","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-337 — Corsários Rubros #337
 `capitão: Vespera Hect. · mar: West Blue · cultura: Corsários (One Piece) · tier: E · poder: 19 · membros: 4 · recompensa: 47500000 · coleção: LIVING_CREWS_600`
-**História:** Corsários Rubros #337 atua no West Blue (Corsários (One Piece)). Nasceu após sobreviventes de um naufrágio jurarem navegar juntos. Liderada por Vespera Hect..
-**memberHistory 1 › detail:** Talia entrou na tripulação e perdeu o imediato após emboscada de caçadores independentes.
-**memberHistory 2 › detail:** Yuri quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
+**História:** Vespera Hect juntou tintureiros fugidos e um piloto depois que o cartel marcou de vermelho as velas de quem atrasava a taxa. O bando é pequeno e navega de lona crua. Querem um mar em que atraso de pagamento não vire caçada.
+**memberHistory 1 › detail:** Talia esfregou as velas com cinza e limão até o vermelho ceder, porque o próximo porto já tinha ordem de prender pano marcado.
+**memberHistory 2 › detail:** Yuri trocou o pano restante na calada do estaleiro, já que de manhã o cartel viria conferir quem ainda ostentava a dívida.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":336,"id":"cr-337","code":"TR-337","name":"Corsários Rubros #337","origin":"Original","captain":"Vespera Hect.","sea":"West Blue","culture":"Corsários (One Piece)","tier":"E","power":19,"members":4,"bounty":47500000,"clock":2,"maxClock":5,"status":"Ativa no West Blue · Poder 19 (E).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Yuri","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-343 — Veleiros da Maré #343
 `capitão: Mirella Ayla. · mar: West Blue · cultura: Corsários (One Piece) · tier: D · poder: 25 · membros: 10 · recompensa: 62500000 · coleção: LIVING_CREWS_600`
-**História:** Veleiros da Maré #343 atua no West Blue (Corsários (One Piece)). Nasceu após sobreviventes de um naufrágio jurarem navegar juntos. Liderada por Mirella Ayla..
-**memberHistory 1 › detail:** Ayla entrou na tripulação e trocou o capitão após motim silencioso no convés.
-**memberHistory 2 › detail:** Kael recrutou um navegador fugitivo que conhecia correntes cegas.
+**História:** Mirella Ayla reuniu barqueiros de maré e um médico depois que o dique novo prendeu a frota miúda dentro da lagoa. O grupo numeroso espera a cheia certa para saltar o banco de areia. Querem a lagoa aberta de novo ao mar.
+**memberHistory 1 › detail:** Ayla mediu o banco de areia na maré mais alta, porque só nesse palmo os cascos miúdos passariam sem encalhar.
+**memberHistory 2 › detail:** Kael abriu um sulco no banco com a pá e a maré, motivo pelo qual a frota miúda saiu antes da vazante fechar o vão.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":342,"id":"cr-343","code":"TR-343","name":"Veleiros da Maré #343","origin":"Original","captain":"Mirella Ayla.","sea":"West Blue","culture":"Corsários (One Piece)","tier":"D","power":25,"members":10,"bounty":62500000,"clock":3,"maxClock":5,"status":"Ativa no West Blue · Poder 25 (D).","background":"§História","memberHistory":[{"day":1,"who":"Ayla","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Kael","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-349 — Irmandade de Ferro #349
 `capitão: Vane Kenj. · mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · tier: D · poder: 31 · membros: 4 · recompensa: 77500000 · coleção: LIVING_CREWS_600`
-**História:** Irmandade de Ferro #349 atua no West Blue (Conventos de Barreiras (Jujutsu)). Nasceu após sobreviventes de um naufrágio jurarem navegar juntos. Liderada por Vane Kenj..
-**memberHistory 1 › detail:** Talia entrou na tripulação e resgatou náufragos que depois viraram vigias leais.
-**memberHistory 2 › detail:** Vane invadiu um depósito portuário para conseguir madeira de reparo.
+**História:** Vane Kenj acolheu noviças de barreira e um ferreiro depois que o convento lacrou a forja por fabricar âncora sem bênção. O bando é pequeno e forja no convés mesmo assim. Querem âncora honesta que segure casco, com ou sem reza.
+**memberHistory 1 › detail:** Talia tirou a bigorna pela janela da forja lacrada, porque sem ela o bando não endireitaria o ferro torto do leme.
+**memberHistory 2 › detail:** Vane ergueu barreira em volta da bigorna enquanto o reparo corria, já que a guarda do convento rondava o molhe atrás da peça.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":348,"id":"cr-349","code":"TR-349","name":"Irmandade de Ferro #349","origin":"Original","captain":"Vane Kenj.","sea":"West Blue","culture":"Conventos de Barreiras (Jujutsu)","tier":"D","power":31,"members":4,"bounty":77500000,"clock":4,"maxClock":5,"status":"Ativa no West Blue · Poder 31 (D).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Vane","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-355 — Selo da Fenda #355
 `capitão: Brutus Nora. · mar: West Blue · cultura: Corsários (One Piece) · tier: C · poder: 37 · membros: 10 · recompensa: 92500000 · coleção: LIVING_CREWS_600`
-**História:** Selo da Fenda #355 atua no West Blue (Corsários (One Piece)). Nasceu após sobreviventes de um naufrágio jurarem navegar juntos. Liderada por Brutus Nora..
-**memberHistory 1 › detail:** Ayla entrou na tripulação e escapou de uma patrulha da Marinha sob neblina pesada.
-**memberHistory 2 › detail:** Gideon enfrentou bando rival pelo controle de uma rota de sal.
+**História:** Brutus Nora juntou mergulhadores de fenda e um médico de bordo depois que a mina submarina desabou e prendeu os trabalhadores. O grupo numeroso desce em turnos e sobe com quem ainda respira. Querem a mina fechada até haver escora decente.
+**memberHistory 1 › detail:** Ayla desceu primeiro e amarrou a corda nos presos, porque ela conhecia o labirinto da mina desde o tempo de aprendiz.
+**memberHistory 2 › detail:** Gideon enfrentou o capataz que queria dinamitar o vão para esconder o desabamento, motivo pelo qual o resgate pôde continuar.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":354,"id":"cr-355","code":"TR-355","name":"Selo da Fenda #355","origin":"Original","captain":"Brutus Nora.","sea":"West Blue","culture":"Corsários (One Piece)","tier":"C","power":37,"members":10,"bounty":92500000,"clock":0,"maxClock":5,"status":"Ativa no West Blue · Poder 37 (C).","background":"§História","memberHistory":[{"day":1,"who":"Ayla","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Gideon","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-361 — Frota do Eclipse #361
 `capitão: Renzo Dant. · mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · tier: C · poder: 43 · membros: 4 · recompensa: 107500000 · coleção: LIVING_CREWS_600`
-**História:** Frota do Eclipse #361 atua no West Blue (Conventos de Barreiras (Jujutsu)). Nasceu após sobreviventes de um naufrágio jurarem navegar juntos. Liderada por Renzo Dant..
-**memberHistory 1 › detail:** Talia entrou na tripulação e perdeu o imediato após emboscada de caçadores independentes.
-**memberHistory 2 › detail:** Zara quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
+**História:** Renzo Dant acolheu noviças e um piloto de eclipse depois que o convento usou o escurecer para expulsar as que questionavam a madre. O bando é pequeno e navega quando a lua some. Querem um claustro em que perguntar não seja crime.
+**memberHistory 1 › detail:** Talia abriu a porta lateral no instante do eclipse, porque as irmãs vigiavam o portão principal com lanternas.
+**memberHistory 2 › detail:** Zara guiou as expulsas até o barco pela trilha da horta, já que a ronda já descia a escadaria do claustro.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":360,"id":"cr-361","code":"TR-361","name":"Frota do Eclipse #361","origin":"Original","captain":"Renzo Dant.","sea":"West Blue","culture":"Conventos de Barreiras (Jujutsu)","tier":"C","power":43,"members":4,"bounty":107500000,"clock":1,"maxClock":5,"status":"Ativa no West Blue · Poder 43 (C).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Zara","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-367 — Corsários da Lua #367
 `capitão: Kael Dari. · mar: West Blue · cultura: Corsários (One Piece) · tier: B · poder: 49 · membros: 10 · recompensa: 122500000 · coleção: LIVING_CREWS_600`
-**História:** Corsários da Lua #367 atua no West Blue (Corsários (One Piece)). Nasceu após sobreviventes de um naufrágio jurarem navegar juntos. Liderada por Kael Dari..
-**memberHistory 1 › detail:** Ayla entrou na tripulação e trocou o capitão após motim silencioso no convés.
-**memberHistory 2 › detail:** Brutus recrutou um navegador fugitivo que conhecia correntes cegas.
+**História:** Kael Dari reuniu pescadores de lua e fuzileiros cansados depois que a frota rival passou a cobrar a pesca noturna com canhão. O grupo numeroso escolta os barcos miúdos até a rede voltar cheia. Querem a noite livre de pedágio armado.
+**memberHistory 1 › detail:** Ayla combinou o sinal de lanterna entre os barcos de pesca, porque sem aviso comum a escolta não saberia quem estava em perigo.
+**memberHistory 2 › detail:** Brutus afastou o navio cobrador com tiros de aviso no costado, motivo pelo qual a frota miúda voltou sem perder a rede.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":366,"id":"cr-367","code":"TR-367","name":"Corsários da Lua #367","origin":"Original","captain":"Kael Dari.","sea":"West Blue","culture":"Corsários (One Piece)","tier":"B","power":49,"members":10,"bounty":122500000,"clock":2,"maxClock":5,"status":"Ativa no West Blue · Poder 49 (B).","background":"§História","memberHistory":[{"day":1,"who":"Ayla","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Brutus","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-373 — Veleiros do Corvo #373
 `capitão: Zara Tali. · mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · tier: B · poder: 55 · membros: 4 · recompensa: 137500000 · coleção: LIVING_CREWS_600`
-**História:** Veleiros do Corvo #373 atua no West Blue (Guildas de Caçadores (Hunter x Hunter)). Nasceu após sobreviventes de um naufrágio jurarem navegar juntos. Liderada por Zara Tali..
-**memberHistory 1 › detail:** Talia entrou na tripulação e resgatou náufragos que depois viraram vigias leais.
-**memberHistory 2 › detail:** Vespera invadiu um depósito portuário para conseguir madeira de reparo.
+**História:** Zara Tali saiu de uma guilda de caçadores com um falcoeiro e dois rastreadores depois que o mural passou a premiar corvo de recado. O bando é pequeno e escolta as aves entre ilhas. Querem o ofício de caça longe da guerra de cartas.
+**memberHistory 1 › detail:** Talia soltou as aves presas no viveiro da guilda, porque cada corvo levava notícia que família nenhuma receberia de outro jeito.
+**memberHistory 2 › detail:** Vespera enfrentou o caçador do mural no telhado do correio, já que ele já tinha a mira nas aves soltas.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":372,"id":"cr-373","code":"TR-373","name":"Veleiros do Corvo #373","origin":"Original","captain":"Zara Tali.","sea":"West Blue","culture":"Guildas de Caçadores (Hunter x Hunter)","tier":"B","power":55,"members":4,"bounty":137500000,"clock":3,"maxClock":5,"status":"Ativa no West Blue · Poder 55 (B).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Vespera","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-379 — Irmandade do Eco #379
 `capitão: Livia Orla. · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · tier: E · poder: 19 · membros: 10 · recompensa: 47500000 · coleção: LIVING_CREWS_600`
-**História:** Irmandade do Eco #379 atua no West Blue (Portos de Detetives (DC / Vertigo)). Nasceu após sobreviventes de um naufrágio jurarem navegar juntos. Liderada por Livia Orla..
-**memberHistory 1 › detail:** Ayla entrou na tripulação e escapou de uma patrulha da Marinha sob neblina pesada.
-**memberHistory 2 › detail:** Livia enfrentou bando rival pelo controle de uma rota de sal.
+**História:** Livia Orla deixou uma mesa de investigadores com copistas e um piloto depois que o eco de um depoimento foi adulterado no arquivo. O grupo numeroso reconstitui a fala original sílaba a sílaba. Querem o depoimento verdadeiro antes do julgamento no cais.
+**memberHistory 1 › detail:** Ayla achou a fita de cera com a voz original no fundo do arquivo, porque o falsário tinha esquecido a cópia de segurança.
+**memberHistory 2 › detail:** Livia levou a fita ao juiz do porto antes da sentença, motivo pelo qual o inocente não foi embarcado como culpado.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":378,"id":"cr-379","code":"TR-379","name":"Irmandade do Eco #379","origin":"Original","captain":"Livia Orla.","sea":"West Blue","culture":"Portos de Detetives (DC / Vertigo)","tier":"E","power":19,"members":10,"bounty":47500000,"clock":4,"maxClock":5,"status":"Ativa no West Blue · Poder 19 (E).","background":"§História","memberHistory":[{"day":1,"who":"Ayla","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Livia","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-385 — Selo Rubros #385
 `capitão: Yuri Haru. · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · tier: D · poder: 25 · membros: 4 · recompensa: 62500000 · coleção: LIVING_CREWS_600`
-**História:** Selo Rubros #385 atua no West Blue (Portos de Detetives (DC / Vertigo)). Nasceu após sobreviventes de um naufrágio jurarem navegar juntos. Liderada por Yuri Haru..
-**memberHistory 1 › detail:** Talia entrou na tripulação e perdeu o imediato após emboscada de caçadores independentes.
-**memberHistory 2 › detail:** Renzo quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
+**História:** Yuri Haru juntou investigadores de porto e um tintureiro depois que um caso foi encerrado com pano vermelho sobre a porta do acusado. O bando é pequeno e recusa marca pública sem prova. Querem o processo reaberto sem a mancha na porta.
+**memberHistory 1 › detail:** Talia raspou o vermelho da porta e guardou a tinta como prova, porque a marca tinha sido posta antes de qualquer depoimento.
+**memberHistory 2 › detail:** Renzo achou o pote da mesma tinta no escritório do acusador, já que a cor batia com a da porta e denunciava a armação.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":384,"id":"cr-385","code":"TR-385","name":"Selo Rubros #385","origin":"Original","captain":"Yuri Haru.","sea":"West Blue","culture":"Portos de Detetives (DC / Vertigo)","tier":"D","power":25,"members":4,"bounty":62500000,"clock":0,"maxClock":5,"status":"Ativa no West Blue · Poder 25 (D).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Renzo","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-391 — Frota da Maré #391
 `capitão: Gideon Sora. · mar: West Blue · cultura: Corsários (One Piece) · tier: D · poder: 31 · membros: 10 · recompensa: 77500000 · coleção: LIVING_CREWS_600`
-**História:** Frota da Maré #391 atua no West Blue (Corsários (One Piece)). Nasceu após sobreviventes de um naufrágio jurarem navegar juntos. Liderada por Gideon Sora..
-**memberHistory 1 › detail:** Ayla entrou na tripulação e trocou o capitão após motim silencioso no convés.
-**memberHistory 2 › detail:** Mirella recrutou um navegador fugitivo que conhecia correntes cegas.
+**História:** Gideon Sora reuniu barqueiros de maré e um imediato teimoso depois que o porto fechou a barra na vazante e prendeu a frota miúda. O grupo numeroso conhece o palmo de água que ainda resta. Querem a barra aberta a quem não tem casco fundo.
+**memberHistory 1 › detail:** Ayla sondou a barra com o prumo na hora mais rasa, porque só assim o bando saberia quem ainda podia sair.
+**memberHistory 2 › detail:** Mirella negociou com o prático a abertura de uma hora na vazante, motivo pelo qual os barcos miúdos cruzaram sem encalhar.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":390,"id":"cr-391","code":"TR-391","name":"Frota da Maré #391","origin":"Original","captain":"Gideon Sora.","sea":"West Blue","culture":"Corsários (One Piece)","tier":"D","power":31,"members":10,"bounty":77500000,"clock":1,"maxClock":5,"status":"Ativa no West Blue · Poder 31 (D).","background":"§História","memberHistory":[{"day":1,"who":"Ayla","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Mirella","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-397 — Corsários de Ferro #397
 `capitão: Vespera Hect. · mar: West Blue · cultura: Fortalezas do Ferro Negro (Berserk) · tier: C · poder: 37 · membros: 4 · recompensa: 92500000 · coleção: LIVING_CREWS_600`
-**História:** Corsários de Ferro #397 atua no West Blue (Fortalezas do Ferro Negro (Berserk)). Nasceu após sobreviventes de um naufrágio jurarem navegar juntos. Liderada por Vespera Hect..
-**memberHistory 1 › detail:** Talia entrou na tripulação e resgatou náufragos que depois viraram vigias leais.
-**memberHistory 2 › detail:** Yuri invadiu um depósito portuário para conseguir madeira de reparo.
+**História:** Vespera Hect deixou uma fortaleza de ferro negro com um ferreiro e dois escudeiros depois que o senhor mandou a guarnição caçar aldeia, não inimigo. O bando é pequeno e veste placa escura sem brasão. Querem um ferro que defenda gente, não que cobre medo.
+**memberHistory 1 › detail:** Talia tirou as placas do arsenal antes da revista, porque sem armadura os fugitivos não aguentariam a primeira abordagem.
+**memberHistory 2 › detail:** Yuri segurou o portão da fortaleza enquanto os outros embarcavam, já que a guarnição já descia a rampa com lanças.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":396,"id":"cr-397","code":"TR-397","name":"Corsários de Ferro #397","origin":"Original","captain":"Vespera Hect.","sea":"West Blue","culture":"Fortalezas do Ferro Negro (Berserk)","tier":"C","power":37,"members":4,"bounty":92500000,"clock":2,"maxClock":5,"status":"Ativa no West Blue · Poder 37 (C).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Yuri","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-403 — Veleiros da Fenda #403
 `capitão: Mirella Ayla. · mar: West Blue · cultura: Corsários (One Piece) · tier: C · poder: 43 · membros: 10 · recompensa: 107500000 · coleção: LIVING_CREWS_600`
-**História:** Veleiros da Fenda #403 atua no West Blue (Corsários (One Piece)). Nasceu após sobreviventes de um naufrágio jurarem navegar juntos. Liderada por Mirella Ayla..
-**memberHistory 1 › detail:** Ayla entrou na tripulação e escapou de uma patrulha da Marinha sob neblina pesada.
-**memberHistory 2 › detail:** Kael enfrentou bando rival pelo controle de uma rota de sal.
+**História:** Mirella Ayla juntou pilotos de fenda e um carpinteiro depois que o tremor abriu um vão no casco da ilha e ameaçou o porto. O grupo numeroso escora a pedra antes de pensar em lucro. Querem o cais de pé quando a próxima maré bater.
+**memberHistory 1 › detail:** Ayla desceu ao vão e mediu a rachadura com o braço, porque nenhum engenheiro do porto tinha coragem de chegar perto.
+**memberHistory 2 › detail:** Kael fincou as vigas que o bando trouxe do navio, motivo pelo qual o cais aguentou a maré daquela noite.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":402,"id":"cr-403","code":"TR-403","name":"Veleiros da Fenda #403","origin":"Original","captain":"Mirella Ayla.","sea":"West Blue","culture":"Corsários (One Piece)","tier":"C","power":43,"members":10,"bounty":107500000,"clock":3,"maxClock":5,"status":"Ativa no West Blue · Poder 43 (C).","background":"§História","memberHistory":[{"day":1,"who":"Ayla","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Kael","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-409 — Irmandade do Eclipse #409
 `capitão: Vane Kenj. · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · tier: B · poder: 49 · membros: 4 · recompensa: 122500000 · coleção: LIVING_CREWS_600`
-**História:** Irmandade do Eclipse #409 atua no West Blue (Portos de Detetives (DC / Vertigo)). Nasceu após sobreviventes de um naufrágio jurarem navegar juntos. Liderada por Vane Kenj..
-**memberHistory 1 › detail:** Talia entrou na tripulação e perdeu o imediato após emboscada de caçadores independentes.
-**memberHistory 2 › detail:** Vane quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
+**História:** Vane Kenj deixou uma mesa de investigadores quando o eclipse foi usado para trocar um preso por um sósia. O bando é pequeno e segue pista mesmo no escuro. Querem o preso verdadeiro de volta antes que o sósia seja enforcado no lugar dele.
+**memberHistory 1 › detail:** Talia comparou as cicatrizes do sósia com o retrato do arquivo, porque a troca tinha sido feita às pressas e o rosto não batia.
+**memberHistory 2 › detail:** Vane seguiu o carro da escolta até o armazém onde o preso verdadeiro estava, já que o enforcamento estava marcado para o amanhecer.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":408,"id":"cr-409","code":"TR-409","name":"Irmandade do Eclipse #409","origin":"Original","captain":"Vane Kenj.","sea":"West Blue","culture":"Portos de Detetives (DC / Vertigo)","tier":"B","power":49,"members":4,"bounty":122500000,"clock":4,"maxClock":5,"status":"Ativa no West Blue · Poder 49 (B).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Vane","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-415 — Selo da Lua #415
 `capitão: Brutus Nora. · mar: West Blue · cultura: Corsários (One Piece) · tier: B · poder: 55 · membros: 10 · recompensa: 137500000 · coleção: LIVING_CREWS_600`
-**História:** Selo da Lua #415 atua no West Blue (Corsários (One Piece)). Nasceu após sobreviventes de um naufrágio jurarem navegar juntos. Liderada por Brutus Nora..
-**memberHistory 1 › detail:** Ayla entrou na tripulação e trocou o capitão após motim silencioso no convés.
-**memberHistory 2 › detail:** Gideon recrutou um navegador fugitivo que conhecia correntes cegas.
+**História:** Brutus Nora reuniu pescadores de lua e um imediato calado depois que o farol passou a apagar de propósito para cobrar resgate de quem se perdia. O grupo numeroso conhece a costa de memória. Querem a luz de volta sem preço de sangue.
+**memberHistory 1 › detail:** Ayla subiu ao farol e achou o pavio cortado, porque o apagão não tinha sido falha, e sim ordem.
+**memberHistory 2 › detail:** Gideon enfrentou o faroleiro cúmplice e reacendeu a luz, motivo pelo qual os barcos perdidos acharam a boca da enseada.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":414,"id":"cr-415","code":"TR-415","name":"Selo da Lua #415","origin":"Original","captain":"Brutus Nora.","sea":"West Blue","culture":"Corsários (One Piece)","tier":"B","power":55,"members":10,"bounty":137500000,"clock":0,"maxClock":5,"status":"Ativa no West Blue · Poder 55 (B).","background":"§História","memberHistory":[{"day":1,"who":"Ayla","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Gideon","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-421 — Frota do Corvo #421
 `capitão: Renzo Dant. · mar: West Blue · cultura: Fortalezas do Ferro Negro (Berserk) · tier: E · poder: 19 · membros: 4 · recompensa: 47500000 · coleção: LIVING_CREWS_600`
-**História:** Frota do Corvo #421 atua no West Blue (Fortalezas do Ferro Negro (Berserk)). Nasceu após sobreviventes de um naufrágio jurarem navegar juntos. Liderada por Renzo Dant..
-**memberHistory 1 › detail:** Talia entrou na tripulação e resgatou náufragos que depois viraram vigias leais.
-**memberHistory 2 › detail:** Zara invadiu um depósito portuário para conseguir madeira de reparo.
+**História:** Renzo Dant deixou uma fortaleza de ferro negro com um falcoeiro e dois recrutas depois que o senhor mandou abater os corvos que avisavam ataque. O bando é pequeno e trata as aves como vigias. Querem um céu que ainda possa gritar perigo.
+**memberHistory 1 › detail:** Talia soltou os corvos do viveiro da fortaleza, porque sem eles a aldeia abaixo não teria aviso da próxima marcha.
+**memberHistory 2 › detail:** Zara enfrentou o besteiro da muralha que atirava nas aves, já que deixar o besteiro vivo calaria o aviso para sempre.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":420,"id":"cr-421","code":"TR-421","name":"Frota do Corvo #421","origin":"Original","captain":"Renzo Dant.","sea":"West Blue","culture":"Fortalezas do Ferro Negro (Berserk)","tier":"E","power":19,"members":4,"bounty":47500000,"clock":1,"maxClock":5,"status":"Ativa no West Blue · Poder 19 (E).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Zara","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-427 — Corsários do Eco #427
 `capitão: Kael Dari. · mar: West Blue · cultura: Corsários (One Piece) · tier: D · poder: 25 · membros: 10 · recompensa: 62500000 · coleção: LIVING_CREWS_600`
-**História:** Corsários do Eco #427 atua no West Blue (Corsários (One Piece)). Nasceu após sobreviventes de um naufrágio jurarem navegar juntos. Liderada por Kael Dari..
-**memberHistory 1 › detail:** Ayla entrou na tripulação e escapou de uma patrulha da Marinha sob neblina pesada.
-**memberHistory 2 › detail:** Brutus enfrentou bando rival pelo controle de uma rota de sal.
+**História:** Kael Dari juntou pilotos de eco e um cartógrafo depois que a frota rival passou a usar o eco falso para encalhar comboios. O grupo numeroso mapeia o som verdadeiro de cada cabo. Querem cartas em que o ouvido não traia o leme.
+**memberHistory 1 › detail:** Ayla gravou o eco verdadeiro de cada ponta de pedra, porque o mapa antigo já não bastava contra o imitador.
+**memberHistory 2 › detail:** Brutus desmascarou o barco imitador atrás do cabo e lhe tomou o berrante, motivo pelo qual o comboio seguinte passou sem encalhar.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":426,"id":"cr-427","code":"TR-427","name":"Corsários do Eco #427","origin":"Original","captain":"Kael Dari.","sea":"West Blue","culture":"Corsários (One Piece)","tier":"D","power":25,"members":10,"bounty":62500000,"clock":2,"maxClock":5,"status":"Ativa no West Blue · Poder 25 (D).","background":"§História","memberHistory":[{"day":1,"who":"Ayla","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Brutus","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-433 — Veleiros Rubros #433
 `capitão: Zara Tali. · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · tier: D · poder: 31 · membros: 4 · recompensa: 77500000 · coleção: LIVING_CREWS_600`
-**História:** Veleiros Rubros #433 atua no West Blue (Portos de Detetives (DC / Vertigo)). Nasceu após sobreviventes de um naufrágio jurarem navegar juntos. Liderada por Zara Tali..
-**memberHistory 1 › detail:** Talia entrou na tripulação e perdeu o imediato após emboscada de caçadores independentes.
-**memberHistory 2 › detail:** Vespera quebrou uma dívida de taverna e deixou o porto com cartaz mais alto.
+**História:** Zara Tali deixou uma mesa de investigadores com um tintureiro e dois copistas depois que um inocente foi marcado de vermelho na porta. O bando é pequeno e raspa marca antes de rasgar processo. Querem o nome limpo antes que o porto esqueça o rosto.
+**memberHistory 1 › detail:** Talia guardou lascas da tinta da porta, porque a cor batia com um lote vendido só ao escritório do acusador.
+**memberHistory 2 › detail:** Vespera levou as lascas e o recibo da tinta ao juiz, já que sem essa prova a marca continuaria valendo como culpa.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":432,"id":"cr-433","code":"TR-433","name":"Veleiros Rubros #433","origin":"Original","captain":"Zara Tali.","sea":"West Blue","culture":"Portos de Detetives (DC / Vertigo)","tier":"D","power":31,"members":4,"bounty":77500000,"clock":3,"maxClock":5,"status":"Ativa no West Blue · Poder 31 (D).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Vespera","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-439 — Irmandade da Maré #439
 `capitão: Livia Orla. · mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · tier: C · poder: 37 · membros: 10 · recompensa: 92500000 · coleção: LIVING_CREWS_600`
-**História:** Irmandade da Maré #439 atua no West Blue (Reinos de Grimórios (Black Clover)). Nasceu após sobreviventes de um naufrágio jurarem navegar juntos. Liderada por Livia Orla..
-**memberHistory 1 › detail:** Ayla entrou na tripulação e trocou o capitão após motim silencioso no convés.
-**memberHistory 2 › detail:** Livia recrutou um navegador fugitivo que conhecia correntes cegas.
+**História:** Livia Orla reuniu copistas de grimório e barqueiros de maré depois que o reino fechou a biblioteca na vazante e deixou os volumes no porão úmido. O grupo numeroso seca página por página no convés. Querem os livros de volta ao alto, longe da maresia.
+**memberHistory 1 › detail:** Ayla tirou os grimórios do porão antes da próxima cheia, porque a água já lambia a última prateleira.
+**memberHistory 2 › detail:** Livia negociou com o bibliotecário uma sala alta no navio, motivo pelo qual os volumes secaram sem perder a tinta.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":438,"id":"cr-439","code":"TR-439","name":"Irmandade da Maré #439","origin":"Original","captain":"Livia Orla.","sea":"West Blue","culture":"Reinos de Grimórios (Black Clover)","tier":"C","power":37,"members":10,"bounty":92500000,"clock":4,"maxClock":5,"status":"Ativa no West Blue · Poder 37 (C).","background":"§História","memberHistory":[{"day":1,"who":"Ayla","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Livia","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-445 — Selo de Ferro #445
 `capitão: Yuri Haru. · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · tier: C · poder: 43 · membros: 4 · recompensa: 107500000 · coleção: LIVING_CREWS_600`
-**História:** Selo de Ferro #445 atua no West Blue (Portos de Detetives (DC / Vertigo)). Nasceu após sobreviventes de um naufrágio jurarem navegar juntos. Liderada por Yuri Haru..
-**memberHistory 1 › detail:** Talia entrou na tripulação e resgatou náufragos que depois viraram vigias leais.
-**memberHistory 2 › detail:** Renzo invadiu um depósito portuário para conseguir madeira de reparo.
+**História:** Yuri Haru deixou uma mesa de investigadores com um ferreiro e dois copistas depois que o laudo de um naufrágio foi trocado por ferro bom. O bando é pequeno e segue o metal até o estaleiro. Querem o laudo verdadeiro antes que outro casco parta no temporal.
+**memberHistory 1 › detail:** Talia recolheu rebites partidos do casco naufragado, porque o ferro ruim ainda estava preso na madeira.
+**memberHistory 2 › detail:** Renzo achou o lote gêmeo no depósito do estaleiro, já que o mesmo ferro tinha sido vendido como se fosse de primeira.
 <!-- dados: {"_col":"LIVING_CREWS_600","_ord":444,"id":"cr-445","code":"TR-445","name":"Selo de Ferro #445","origin":"Original","captain":"Yuri Haru.","sea":"West Blue","culture":"Portos de Detetives (DC / Vertigo)","tier":"C","power":43,"members":4,"bounty":107500000,"clock":0,"maxClock":5,"status":"Ativa no West Blue · Poder 43 (C).","background":"§História","memberHistory":[{"day":1,"who":"Talia","event":"Entrada","detail":"§memberHistory 1 › detail"},{"day":1,"who":"Renzo","event":"Feito","detail":"§memberHistory 2 › detail"}]} -->
 
 ## TR-451 — Frota da Fenda #451
