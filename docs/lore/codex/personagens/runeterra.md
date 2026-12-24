@@ -7125,1203 +7125,1203 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 
 ## RUN-CRT-monge-da-brasa — Monge da Brasa
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Bandópolis (YORDLE); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Bandópolis adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: ataque rápido).
+**Papel:** Guardião de fogueiras comunais que aquece viajantes perdidos e acende braseiros de sinalização nas copas altas.
+**Aparência:** Yordle sereno de manto alaranjado chamuscado nas pontas, colar de contas de carvão e cajado com ponta fumegante.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
-**Voz:** Jeito: Fala animada e curiosa de yordle; sempre inventa desculpa criativa. Gesto: Empurra o chapéu para trás com sorriso largo.
+**Voz:** Quente e pausada, conversa como quem vigia uma panela no fogo baixo para não queimar. Bate o cajado soltando faíscas.
 **Fonte:** lor/set5/05BC155
-- "Confia no atalho que eu só me perdi metade das vezes!"
+- "Senta perto da brasa e seca essa bota antes de seguir viagem. Frio nos pés derruba mais gente do que cansaço."
 
 ## RUN-CRT-lider-nakotak — Líder Nakotak
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Apoio e reforço de companheiros de Bandópolis (YORDLE); segura a linha de frente com resistência alta.
-**Aparência:** Traje prático de Bandópolis adaptado a Grand Line; postura de quem segura a linha de frente com resistência alta (estilo: sem traço especial marcado).
+**Papel:** Ancião yordle respeitado que coordena caçadas de inverno e resolve disputas entre bandos vizinhos sem precisar de grito.
+**Aparência:** Yordle alto para a média, coberto por capa de peles claras, chifres entalhados no chapéu e bastão de madeira escura.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
-**Voz:** Jeito: Fala animada e curiosa de yordle; sempre inventa desculpa criativa. Gesto: Empurra o chapéu para trás com sorriso largo.
+**Voz:** Grave e paciente, escuta os dois lados até o fim antes de dar um veredito curto. Apoia o queixo sobre o bastão.
 **Fonte:** lor/set5/05BC162
-- "Confia no atalho que eu só me perdi metade das vezes!"
+- "Quem caça sozinho passa fome na primeira geada. Dividam o couro em partes iguais e voltem para o fogo."
 
 ## RUN-CRT-soldada-de-bandopolis — Soldada de Bandópolis
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Bandópolis (YORDLE); age escondido entre telhados e neblina.
-**Aparência:** Traje prático de Bandópolis adaptado a Grand Line; postura de quem age escondido entre telhados e neblina (estilo: elusivo).
+**Papel:** Sentinela de ponte que confere passagens, afasta bichos ferozes e mantém o posto limpo sob chuva ou sol.
+**Aparência:** Yordle de capacete de latão bem preso, lança curta apoiada no ombro e capa verde dobrada sobre a mochila.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
-**Voz:** Jeito: Fala animada e curiosa de yordle; sempre inventa desculpa criativa. Gesto: Empurra o chapéu para trás com sorriso largo.
+**Voz:** Prática e educada, segue a rotina do turno sem perder o bom humor com os moradores. Bate o pé na tábua da ponte.
 **Fonte:** lor/set5/05BC167
-- "Confia no atalho que eu só me perdi metade das vezes!"
+- "Bom dia! Se estiver trazendo barril de pólvora ou bicho solto, passa pelo corredor da esquerda para eu conferir."
 
 ## RUN-CRT-desbravador-yordle — Desbravador Yordle
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Bandópolis (YORDLE); reconhece o terreno e abre o ataque sem perder posição.
-**Aparência:** Traje prático de Bandópolis adaptado a Grand Line; postura de quem reconhece o terreno e abre o ataque sem perder posição (estilo: patrulheiro).
+**Papel:** Batedor de mato fechado que abre picadas novas, marca árvores com tinta clara e testa pontes improvisadas antes do grupo.
+**Aparência:** Yordle de facão curto na cintura, botas grossas cheias de barro e lenço amarrado no pescoço contra mosquitos.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
-**Voz:** Jeito: Fala animada e curiosa de yordle; sempre inventa desculpa criativa. Gesto: Empurra o chapéu para trás com sorriso largo.
+**Voz:** Ágil e confiante, fala enquanto corta cipó do caminho sem diminuir o passo. Aponta a próxima curva da trilha.
 **Fonte:** lor/set5/05BC179
-- "Confia no atalho que eu só me perdi metade das vezes!"
+- "A ponte de corda aguenta três de cada vez, eu acabei de testar! Só não olha para baixo que dá tontura."
 
 ## RUN-CRT-bardos-barulhentos — Bardos Barulhentos
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Bandópolis (YORDLE); segura a linha de frente com resistência alta.
-**Aparência:** Traje prático de Bandópolis adaptado a Grand Line; postura de quem segura a linha de frente com resistência alta (estilo: sem traço especial marcado).
+**Papel:** Banda itinerante de yordles que transforma qualquer taverna vazia em baile improvisado tocando alaúde, tambor e sanfona.
+**Aparência:** Três yordles de chapéus com penas tortas, casacos coloridos remendados e instrumentos gastos cheios de adesivos.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
-**Voz:** Jeito: Fala animada e curiosa de yordle; sempre inventa desculpa criativa. Gesto: Empurra o chapéu para trás com sorriso largo.
+**Voz:** Cantada e atropelada, discutem o tom da música enquanto já começam a tocar para a mesa ao lado. Dedilham um acorde alto.
 **Fonte:** lor/set5/05BC184
-- "Confia no atalho que eu só me perdi metade das vezes!"
+- "Tira o prato do caminho que a próxima música pede sapateado! Se o dono da taverna reclamar, a gente toca mais baixo."
 
 ## RUN-CRT-conchianos-curiosos — Conchianos Curiosos
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Bandópolis (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Bandópolis adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Pequenas criaturas de casca espiralada que vivem na beira dos portais costeiros e trocam bugigangas por qualquer objeto brilhante.
+**Aparência:** Dois bichinhos baixinhos escondidos sob conchas pintadas de alga, com olhos redondos espiando por baixo da borda.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Não falam; batem as conchas uma na outra em ritmo rápido e estendem patinhas molhadas para examinar botões e moedas. Espiam de lado.
 **Fonte:** lor/set5/05BC188
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "(Arrastam as conchas pela areia molhada, cutucam a fivela da bota do visitante e oferecem uma pérola torta em troca.)"
 
 ## RUN-CRT-mechapresentador-da-arena — Mechapresentador da Arena
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Apoio e reforço de companheiros de Bandópolis (YORDLE); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Bandópolis adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Construto falante montado com cornetas de latão que anuncia lutas de exibição e lê o placar sem nunca ficar rouco.
+**Aparência:** Autômato yordle sobre rodas pequenas, peito largo com três cornetas polidas e cartola metálica parafusada na cabeça.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
-**Voz:** Jeito: Fala animada e curiosa de yordle; sempre inventa desculpa criativa. Gesto: Empurra o chapéu para trás com sorriso largo.
+**Voz:** Metálica e exageradamente animada, estala antes de cada frase e erra o nome de metade dos competidores. Gira a corneta central.
 **Fonte:** lor/set5/05BC190
-- "Confia no atalho que eu só me perdi metade das vezes!"
+- "Atenção, arquibancada! No canto esquerdo, o invicto — ou quase invicto — desafiante que acabou de tropeçar na corda!"
 
 ## RUN-CRT-gemeos-bombardeiros — Gêmeos Bombardeiros
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Bandópolis (YORDLE); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Bandópolis adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Dupla inseparável de irmãos yordles que fabrica estalinhos, sinalizadores marítimos e bombas de fumaça colorida.
+**Aparência:** Dois yordles idênticos de orelhas chamuscadas, aventais curtos cheios de bolsos e sorrisos largos sujos de fuligem.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
-**Voz:** Jeito: Fala animada e curiosa de yordle; sempre inventa desculpa criativa. Gesto: Empurra o chapéu para trás com sorriso largo.
+**Voz:** Rápida e alternada, um começa a explicar o pavio e o outro já está acendendo o fósforo. Jogam uma bolinha de mão em mão.
 **Fonte:** lor/set5/05BC192
-- "Confia no atalho que eu só me perdi metade das vezes!"
+- "O azul faz fumaça de socorro e o vermelho faz barulho! Espera... ou era o contrário? Melhor testar no quintal."
 
 ## RUN-CRT-inspetor-de-seguranca — Inspetor de Segurança
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Bandópolis (YORDLE); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Bandópolis adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Fiscal meticuloso das oficinas de Bandópolis que percorre bancadas anotando vazamentos, pavios soltos e escadas bambas.
+**Aparência:** Yordle de prancheta maior que o tronco, capacete amarelo bem limpo e apito de metal preso ao bolso da camisa.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
-**Voz:** Jeito: Fala animada e curiosa de yordle; sempre inventa desculpa criativa. Gesto: Empurra o chapéu para trás com sorriso largo.
+**Voz:** Seca e formal, fala como se estivesse lendo um regulamento municipal mesmo no meio de um incêndio pequeno. Faz um risco na folha.
 **Fonte:** lor/set5/05BC212
-- "Confia no atalho que eu só me perdi metade das vezes!"
+- "Essa caldeira está sem válvula de alívio e perto demais do barril de óleo. Interditado até segunda ordem!"
 
 ## RUN-CRT-ferreiro-yordle — Ferreiro Yordle
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Bandópolis (YORDLE); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Bandópolis adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Artesão veterano que forja panelas reforçadas, ferraduras pequenas e espadas leves sob medida na oficina perto da praça.
+**Aparência:** Yordle forte de braços marcados por faíscas, avental de couro pesado e martelo curto apoiado na bigorna baixa.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
-**Voz:** Jeito: Fala animada e curiosa de yordle; sempre inventa desculpa criativa. Gesto: Empurra o chapéu para trás com sorriso largo.
+**Voz:** Forte e bem-humorada, conversa por cima do chiado do fole e gosta de testar o equilíbrio de cada peça. Bate o martelo leve.
 **Fonte:** lor/set5/05BC235
-- "Confia no atalho que eu só me perdi metade das vezes!"
+- "Ferramenta boa não precisa pesar uma tonelada. Segura esse cabo e vê se o peso não cai certinho na palma."
 
 ## RUN-CRT-vigia-marai — Vigia Marai
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Águas de Sentina (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Águas de Sentina adaptado a East Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Batedora das águas costeiras que monitora cardumes, recifes traiçoeiros e navios piratas perto das enseadas fundas.
+**Aparência:** Mulher marai de escamas azul-esverdeadas, lança leve de coral polido e cabelos longos úmidos presos com tiras de alga.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
 **Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
-**Voz:** Jeito: Frases curtas de doca; ri baixo antes de cobrar caro. Gesto: Tamborila a ponta do dedo no cinturão da pistola.
+**Voz:** Clara e alerta, fala em frases curtas acima da espuma e mergulha de volta assim que passa o recado. Ergue a ponta da lança.
 **Fonte:** lor/set5/05BW001
-- "Paga em ferro ou em favor vivo. Promessa de taverna não fecha rombo de casco."
+- "Dois cascos pesados passaram fora da rota de comércio antes do amanhecer. Avise o cais antes que ancorem no canal."
 
 ## RUN-CRT-aventureiro-saltareias — Aventureiro Saltareias
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Águas de Sentina (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Águas de Sentina adaptado a East Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sintonia).
+**Papel:** Explorador marinho curioso que sobe em praias e portos para trocar conchas raras por mapas terrestres e histórias de viagem.
+**Aparência:** Jovem de barbatanas coloridas nos antebraços, mochila impermeável de couro de peixe e expressão encantada com cada vitrine.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
 **Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
-**Voz:** Jeito: Fala provocadora com sorriso torto; sempre checando a saída. Gesto: Gira uma moeda entre os nós dos dedos.
+**Voz:** Empolgada e ligeira, mistura termos de maré com gírias de marinheiro recém-aprendidas. Sacode água da barra da túnica.
 **Fonte:** lor/set5/05BW002
-- "Em aposta limpa eu ganho. Em aposta suja eu levo a mesa inteira."
+- "Vocês andam em cima dessas tábuas o dia inteiro sem escorregar? Me troca esse chapéu de palha por duas pérolas!"
 
 ## RUN-CRT-avatar-das-mares — Avatar das Marés
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Águas de Sentina (ofício local); segura a linha de frente com resistência alta.
-**Aparência:** Traje prático de Águas de Sentina adaptado a East Blue; postura de quem segura a linha de frente com resistência alta (estilo: imbuir).
+**Papel:** Conjuradora experiente dos recifes fundos que acalma correntes violentas para barcos de pesca e empurra invasores para longe.
+**Aparência:** Marai de porte sereno, manto fluido feito de fios luminosos e cajado curvo de madrepérola que goteja água salgada.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
 **Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
-**Voz:** Jeito: Frases curtas de doca; ri baixo antes de cobrar caro. Gesto: Tamborila a ponta do dedo no cinturão da pistola.
+**Voz:** Cadenciada e firme, soa como onda subindo devagar na pedra lisa. Desenha um arco suave com o cajado.
 **Fonte:** lor/set5/05BW004
-- "Paga em ferro ou em favor vivo. Promessa de taverna não fecha rombo de casco."
+- "O mar devolve o respeito que recebe. Remem com calma pela faixa clara que a corrente segura o casco."
 
 ## RUN-CRT-guarda-abissal — Guarda Abissal
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Apoio e reforço de companheiros de Águas de Sentina (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Águas de Sentina adaptado a East Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: assustador, imbuir, sintonia).
+**Papel:** Escolta pesada das grutas submarinas que protege os viveiros marai contra monstros fundos e mergulhadores saqueadores.
+**Aparência:** Guerreiro marai largo de escamas escuras, couraça de carapaça de crustáceo e tridente robusto apoiado no ombro.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
 **Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
-**Voz:** Jeito: Fala provocadora com sorriso torto; sempre checando a saída. Gesto: Gira uma moeda entre os nós dos dedos.
+**Voz:** Grave e curta, prefere assustar invasor com a postura antes de precisar usar o tridente. Bate o cabo na pedra úmida.
 **Fonte:** lor/set5/05BW008
-- "Em aposta limpa eu ganho. Em aposta suja eu levo a mesa inteira."
+- "Vocês desceram fundo demais sem convite. Puxem a corda do sino de mergulho e subam antes que eu corte o cabo."
 
 ## RUN-CRT-grande-mae-marai — Grande Mãe Marai
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Águas de Sentina (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Águas de Sentina adaptado a East Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Anciã respeitada das tribos costeiras que guarda a memória das rotas antigas e aconselha jovens enviados à superfície.
+**Aparência:** Marai idosa de escamas peroladas, colar longo de conchas gastas e olhos tranquilos marcados por décadas de mar.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
 **Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
-**Voz:** Jeito: Tom rouco de quem já sobreviveu a motim e naufrágio. Gesto: Puxa a aba do chapéu e mede o vento do canal.
+**Voz:** Suave e paciente, nunca apressa quem vem pedir conselho e lembra sempre o valor da calma. Toca a água com a ponta dos dedos.
 **Fonte:** lor/set5/05BW010
-- "Gente nova acha que bandeira bonita assusta. Quero ver quando o canhão aquecer."
+- "A superfície faz muito barulho para esconder o próprio medo. Escute devagar, criança, e traga a verdade de volta."
 
 ## RUN-CRT-almirante-shelly — Almirante Shelly
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Águas de Sentina (ofício local); age escondido entre telhados e neblina.
-**Aparência:** Traje prático de Águas de Sentina adaptado a East Blue; postura de quem age escondido entre telhados e neblina (estilo: elusivo, imbuir).
+**Papel:** Tartaruga marinha esperta vestida com chapéu de oficial que ajuda marujos marai a coordenar manobras perto dos bancos de areia.
+**Aparência:** Criatura de casco largo enfeitado com cordas e medalhas tortas, chapéu bicorne pequeno e luneta presa ao pescoço.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
 **Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
-**Voz:** Jeito: Fala baixa e cautelosa; evita luz direta e olha becos laterais. Gesto: Puxa a gola do casaco e escuta antes de falar.
+**Voz:** Não fala; estala o bico duro em sinais ritmados e aponta a direção segura com a nadadeira dianteira. Ajusta o chapéu.
 **Fonte:** lor/set5/05BW011
-- "Se quiser voltar inteiro, anda fora da luz da lamparina."
+- "(Dá duas batidas firmes no casco de madeira com a nadadeira, sopra espuma pelo nariz e guia o bote para o canal fundo.)"
 
 ## RUN-CRT-cantora-marai — Cantora Marai
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Águas de Sentina (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Águas de Sentina adaptado a East Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Intérprete das canções de maré que guia cardumes para longe dos arpões e acalma tripulações perdidas no nevoeiro.
+**Aparência:** Jovem marai de escamas claras reluzentes, adorno de coral fino nos ombros e mãos erguidas acompanhando o ritmo da água.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
 **Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
-**Voz:** Jeito: Frases curtas de doca; ri baixo antes de cobrar caro. Gesto: Tamborila a ponta do dedo no cinturão da pistola.
+**Voz:** Melódica e limpa, transforma avisos simples em versos curtos que viajam longe sobre o mar parado. Inclina a cabeça para o vento.
 **Fonte:** lor/set5/05BW013
-- "Paga em ferro ou em favor vivo. Promessa de taverna não fecha rombo de casco."
+- "Sigam a nota longa até passar o rochedo branco. Depois da curva, o porto já aparece no horizonte."
 
 ## RUN-CRT-gorlith-o-inescalavel — Gorlith, o Inescalável
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: S · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Demacia (ofício local); segura a linha de frente com resistência alta.
-**Aparência:** Traje prático de Demacia adaptado a West Blue; postura de quem segura a linha de frente com resistência alta (estilo: formidável, robusto).
+**Papel:** Estátua colossal de petricita esculpida nos contrafortes de Demacia que desperta apenas quando um cerco ameaça a cidade.
+**Aparência:** Gigante de pedra branca fosca com rachaduras cheias de musgo, ombros largos como muralhas e olhos vazios sem expressão.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Não fala; cada passo faz o cascalho saltar no pátio e ecoa como um portão de fortaleza batendo no silêncio. Firma os pés de pedra.
 **Fonte:** lor/set5/05DE003
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "(Ergue o torso imenso com um ranger de granito, absorve o clarão de feitiço no peito e bloqueia a passagem inteira.)"
 
 ## RUN-CRT-escultora-de-durand — Escultora de Durand
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Demacia (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Demacia adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Artesã paciente da oficina de petricita que talha relevos, molduras e peças de estátua seguindo os cadernos antigos da guilda.
+**Aparência:** Mulher de avental branco coberto de pó de pedra, cinzel fino na mão direita e cabelo preso sob lenço cinza.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Calma e precisa, mede cada frase como mede o ângulo de um corte na pedra cara. Assopra o pó de petricita da mesa.
 **Fonte:** lor/set5/05DE010
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "Petricita não aceita pancada nervosa. Se você errar a veia da pedra, perde três semanas de trabalho num segundo."
 
 ## RUN-CRT-asalonga-de-petricita — Asalonga de Petricita
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Demacia (ofício local); segura a linha de frente com resistência alta.
-**Aparência:** Traje prático de Demacia adaptado a West Blue; postura de quem segura a linha de frente com resistência alta (estilo: formidável).
+**Papel:** Ave esculpida em petricita que repousa nos telhados das torres de Demacia e levanta voo quando sente magia hostil por perto.
+**Aparência:** Estátua alada de pedra clara com asas finas articuladas, garras curvas e brilho suave percorrendo as ranhuras do peito.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Não fala; range as asas de pedra ao abrir voo e emite um zumbido oco enquanto circula a praça. Pousa no parapeito.
 **Fonte:** lor/set5/05DE012
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "(Desprende-se da cornija com um estalo seco, desce em rasante silencioso e pousa entre o mago e o portão.)"
 
 ## RUN-CRT-pupila-de-durand — Pupila de Durand
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Demacia (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Demacia adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Aprendiz jovem da oficina de escultores que varre pó de petricita, afia cinzéis e sonha em assinar a própria estátua.
+**Aparência:** Moça de braços esbranquiçados de poeira, caderno de esboços no bolso do avental e martelo pequeno preso à cintura.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Entusiasmada e cuidadosa, pede opinião sobre cada desenho que faz no intervalo do almoço. Limpa o nariz sujo de pó.
 **Fonte:** lor/set5/05DE014
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "Eu sei que por enquanto só faço base e rodapé, mas olha essa asa que eu desenhei ontem! Um dia ela sai da pedra."
 
 ## RUN-CRT-arquiteto-de-durand — Arquiteto de Durand
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Apoio e reforço de companheiros de Demacia (ofício local); segura a linha de frente com resistência alta.
-**Aparência:** Traje prático de Demacia adaptado a West Blue; postura de quem segura a linha de frente com resistência alta (estilo: auxiliar).
+**Papel:** Mestre de obras veterano que desenha fundações, reforça muralhas de petricita e negocia o transporte dos blocos desde a pedreira.
+**Aparência:** Homem grisalho de casaco cinza empoeirado, régua dobrável de latão no bolso e rolos de plantas amarrados nas costas.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Prática e exigente, fala com números de peso, prumo e prazo sem tolerar atalho de empreiteiro. Bate a régua na planta.
 **Fonte:** lor/set5/05DE019
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Se essa viga ceder no inverno, o telhado inteiro desce na praça. Reforça a base hoje que a pedra dura séculos."
 
 ## RUN-CRT-xama-trevoguari — Xamã Trevoguari
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Freljord (ofício local); segura a linha de frente com resistência alta.
-**Aparência:** Traje prático de Freljord adaptado a North Blue; postura de quem segura a linha de frente com resistência alta (estilo: regeneração).
+**Papel:** Curandeira e guia espiritual das tundras que lê sinais do degelo e ajuda clãs a atravessar invernos sem perder o rebanho.
+**Aparência:** Mulher madura de mantos pesados de lã escura, chifres pequenos costurados nos ombros e bolsa cheia de raízes secas.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Grave e acolhedora, fala devagar junto à fogueira como quem conta histórias antigas que ainda servem hoje. Queima um ramo seco.
 **Fonte:** lor/set5/05FR001
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "O gelo não odeia ninguém, só testa quem guardou lenha direito. Sente-se e divida o caldo antes da nevasca."
 
 ## RUN-CRT-xama-mamute — Xamã Mamute
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Freljord (ofício local); avança com força bruta capaz de varrer a defesa inteira.
-**Aparência:** Traje prático de Freljord adaptado a North Blue; postura de quem avança com força bruta capaz de varrer a defesa inteira (estilo: sobrepujar).
+**Papel:** Protetor robusto das manadas do norte que caminha ao lado dos mamutes guiando a migração de inverno pelos vales abertos.
+**Aparência:** Homem largo envolto em peles espessas, cajado grosso de osso na mão e barba comprida cheia de flocos de neve.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Funda e tranquila, fala em tom baixo para não assustar os filhotes da manada. Passa a mão pesada no flanco peludo.
 **Fonte:** lor/set5/05FR002
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Dê espaço para a manada passar pela ponte de gelo. Quem tenta apressar um mamute acaba aprendendo no chão."
 
 ## RUN-CRT-errante-vulpina — Errante Vulpina
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Freljord (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Freljord adaptado a North Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Batedora solitária das florestas nevadas que troca peles, ervas raras e avisos de emboscada entre aldeias isoladas.
+**Aparência:** Mulher ágil de capuz forrado com pelo de raposa, botas leves amarradas com couro e sorriso rápido sob o cachecol.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Leve e esperta, conversa brincando mas já sabe quantas saídas tem a cabana onde entrou. Ajeita a alça da bolsa.
 **Fonte:** lor/set5/05FR004
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Nevou forte na trilha do passo norte e tem patrulha estranha acampada lá. Pago o jantar com essa notícia, fechado?"
 
 ## RUN-CRT-ossividente — Ossividente
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Intervenção tática e controle de duelo de Freljord (ofício local); segura a linha de frente com resistência alta.
-**Aparência:** Traje prático de Freljord adaptado a North Blue; postura de quem segura a linha de frente com resistência alta (estilo: sem traço especial marcado).
+**Papel:** Leitor de presságios que lança ossos entalhados na neve batida para orientar caçadas e travessias de inverno.
+**Aparência:** Idoso magro de manto peludo manchado de cinza, colar de vértebras secas e mãos enrugadas sempre frias.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Baixa e seca, fala sem floreio quando os sinais apontam tempestade ou emboscada. Recolhe os ossos num saquinho de couro.
 **Fonte:** lor/set5/05FR005
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "Os ossos caíram virados para o norte outra vez. Quem sair antes do degelo vai precisar de mais corda do que coragem."
 
 ## RUN-CRT-orador-das-presas — Orador das Presas
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Intervenção tática e controle de duelo de Freljord (ofício local); avança com força bruta capaz de varrer a defesa inteira.
-**Aparência:** Traje prático de Freljord adaptado a North Blue; postura de quem avança com força bruta capaz de varrer a defesa inteira (estilo: sobrepujar).
+**Papel:** Contador de histórias e mediador que lembra aos jovens guerreiros as leis antigas de respeito às feras da tundra.
+**Aparência:** Homem maduro de barba trançada com presas de javali, pele de urso nos ombros e bastão curto cheio de marcas de corte.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Grave e ritmada, acostumada a segurar atenção em volta da fogueira quando o vento uiva fora da tenda. Bate o bastão no chão.
 **Fonte:** lor/set5/05FR006
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Mate só o que o clã consegue salgar e carregar. Caçador ganancioso passa o inverno seguinte comendo casca de árvore."
 
 ## RUN-CRT-vidente-hyara — Vidente Hyara
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Freljord (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Freljord adaptado a North Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Guia experiente das terras geladas que lê o brilho do céu noturno para escolher onde o acampamento vai passar a lua fria.
+**Aparência:** Mulher alta de cabelos brancos soltos, capa azul-escura bordada com linha prateada e cajado curvo de galho retorcido.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Serena e firme, não discute com céticos e apenas aponta o abrigo mais seguro antes da nevasca. Ergue o rosto para as nuvens.
 **Fonte:** lor/set5/05FR012
-- "Sai da frente que este cais tem espaço para um lado só."
+- "O céu verde-claro anuncia geada seca antes do amanhecer. Armem as tendas atrás da encosta se quiserem acordar inteiros."
 
 ## RUN-CRT-ira-de-freljord — Ira de Freljord
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Intervenção tática e controle de duelo de Freljord (ofício local); avança com força bruta capaz de varrer a defesa inteira.
-**Aparência:** Traje prático de Freljord adaptado a North Blue; postura de quem avança com força bruta capaz de varrer a defesa inteira (estilo: missing translation, sobrepujar).
+**Papel:** Batedor feroz das fronteiras geladas que lidera ataques rápidos contra invasores que tentam erguer fortes na neve.
+**Aparência:** Guerreiro largo de peito pintado com tinta azul, machado pesado de ferro negro e cicatriz funda cruzando o ombro.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Áspera e curta, fala como quem prefere resolver a conversa no primeiro golpe de machado. Cospe na neve batida.
 **Fonte:** lor/set5/05FR014
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Vocês levantam muro de pedra achando que o inverno respeita tijolo. Peguem os barcos enquanto o porto ainda não congelou."
 
 ## RUN-CRT-guardia-do-arvoredo — Guardiã do Arvoredo
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Apoio e reforço de companheiros de Ionia (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Ionia adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Zeladora silenciosa dos bosques antigos de Navori que limpa riachos, replanta mudas e barra lenhadores sem licença.
+**Aparência:** Mulher esguia de manto verde-musgo, cajado vivo com brotos na ponta e pés descalços que quase não amassam o capim.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
 **Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Mansa mas resoluta, pede educadamente uma vez e muda o tom se alguém ergue o machado. Encosta a palma no tronco.
 **Fonte:** lor/set5/05IO001
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "A madeira caída no chão é sua para levar, mas árvore viva aqui ninguém derruba. Procure outro corte fora do bosque."
 
 ## RUN-CRT-ancestral-sem-rumo — Ancestral Sem Rumo
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Ionia (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Ionia adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Espírito antigo de Navori que vaga sem destino pelas clareiras esquecidas ajudando viajantes perdidos a reencontrar a estrada.
+**Aparência:** Figura alta envolta em névoa clara e folhas secas, lanterna apagada presa ao cajado e rosto calmo quase translúcido.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
 **Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Lenta e distante, parece lembrar de estradas que já mudaram de lugar faz gerações. Aponta um atalho coberto de musgo.
 **Fonte:** lor/set5/05IO003
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "A ponte de madeira caiu há muitos invernos, mas o vau raso ainda existe logo ali. Siga as pedras brancas."
 
 ## RUN-CRT-cantaventos — Cantaventos
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Intervenção tática e controle de duelo de Ionia (ofício local); age escondido entre telhados e neblina.
-**Aparência:** Traje prático de Ionia adaptado a Grand Line; postura de quem age escondido entre telhados e neblina (estilo: elusivo).
+**Papel:** Tocadora de flauta de bambu que percorre vales altos anunciando a mudança das estações e levando notícias entre aldeias.
+**Aparência:** Jovem de vestes claras esvoaçantes, três flautas de tamanhos diferentes na faixa e sandálias gastas de estrada.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
 **Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
-**Voz:** Jeito: Fala baixa e cautelosa; evita luz direta e olha becos laterais. Gesto: Puxa a gola do casaco e escuta antes de falar.
+**Voz:** Leve e musical, fala no mesmo compasso calmo com que respira antes de tocar. Ajeita a flauta nos dedos.
 **Fonte:** lor/set5/05IO020
-- "Se quiser voltar inteiro, anda fora da luz da lamparina."
+- "O vento do leste trouxe cheiro de sal hoje cedo. Sinal de que os barcos mercantes chegam na baía antes do meio-dia."
 
 ## RUN-CRT-matriarca-caudamanto — Matriarca Caudamanto
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Ionia (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Ionia adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Anciã vastaya das matas costeiras que protege filhotes órfãos e negocia fronteiras de caça com as vilas humanas vizinhas.
+**Aparência:** Mulher madura de orelhas felinas alertas, cauda longa envolta em manto claro e colar de sementes secas no pescoço.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
 **Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Calorosa com os seus e firme com estranhos, cobra respeito simples sem precisar mostrar garras. Alisa o pelo da cauda.
 **Fonte:** lor/set5/05IO025
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "As nossas crianças e as suas dividem o mesmo rio. Mantenham as armadilhas fora da margem oeste e ninguém se machuca."
 
 ## RUN-CRT-os-lamentados — Os Lamentados
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: E · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Intervenção tática e controle de duelo de Ionia (ofício local); age escondido entre telhados e neblina.
-**Aparência:** Traje prático de Ionia adaptado a Grand Line; postura de quem age escondido entre telhados e neblina (estilo: elusivo).
+**Papel:** Pequeno grupo de sobreviventes deslocados pela guerra que caminha de vila em vila trocando trabalho braçal por abrigo.
+**Aparência:** Homens e mulheres cansados de capas remendadas, trouxas de pano nos ombros e rostos marcados por noites mal dormidas.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
 **Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
-**Voz:** Jeito: Fala baixa e cautelosa; evita luz direta e olha becos laterais. Gesto: Puxa a gola do casaco e escuta antes de falar.
+**Voz:** Baixa e solidária, falam pouco de onde vieram e se preocupam primeiro em conseguir água limpa e teto seco. Dividem um pão.
 **Fonte:** lor/set5/05IO026
-- "Se quiser voltar inteiro, anda fora da luz da lamparina."
+- "A gente sabe consertar cerca, varrer celeiro e carregar lenha. Só precisa de um galpão seco para passar a semana."
 
 ## RUN-CRT-camphor-a-duvida — Camphor, a Dúvida
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Monte Targon (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Demônio errante das encostas frias que se alimenta da insegurança de peregrinos exaustos e sussurra razões para desistir.
+**Aparência:** Criatura esguia de chifres curvos negros, manto rasgado cor de cinza e sorriso torto que aparece nas frestas da neblina.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Insinuante e macia, repete as piores perguntas que a pessoa já carregava em silêncio na subida. Inclina o rosto de lado.
 **Fonte:** lor/set5/05MT004
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Você já subiu metade da montanha e ninguém lá embaixo lembra seu nome. Por que não volta enquanto ainda tem joelho?"
 
 ## RUN-CRT-idealizador-de-sagas — Idealizador de Sagas
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Monte Targon (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Cronista empolgado que acompanha guerreiros e escaladores anotando feitos reais — e aumentando um pouco nos versos.
+**Aparência:** Homem jovem de capa poeirenta, caderno grosso aberto na mão esquerda e pena suja de tinta presa no chapéu.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Animada e ligeiramente exagerada, transforma um tropeço na pedra em quase-tragédia se render boa rima. Rabisca depressa.
 **Fonte:** lor/set5/05MT005
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Espera, repete esse golpe só mais uma vez! Se eu colocar um trovão no fundo, essa estrofe vai correr três portos."
 
 ## RUN-CRT-mistica-cega — Mística Cega
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Intervenção tática e controle de duelo de Monte Targon (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Conselheira idosa das aldeias altas que perdeu a visão na neve jovem e hoje orienta viajantes pelo som do vento e dos passos.
+**Aparência:** Senhora serena de faixa clara sobre os olhos, xale grosso cinzento e cajado liso polido por anos de uso.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Calma e certeira, percebe mentira no tremor da respiração antes mesmo de a frase terminar. Bate o cajado de leve no chão.
 **Fonte:** lor/set5/05MT010
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Você está pisando pesado demais para quem diz estar sem pressa. Sente-se, tome chá e diga o que realmente procura."
 
 ## RUN-CRT-colosso-liberto — Colosso Liberto
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Monte Targon (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Antigo guerreiro preso em correntes de pedra que quebrou o cativeiro e vaga pelas cristas protegendo aldeias contra monstros.
+**Aparência:** Gigante silencioso de pele curtida pelo frio, elos quebrados ainda pendurados nos pulsos e capa pesada de lã crua.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Rara e profunda como pedra rolando na encosta, fala em poucas palavras sem rancor nem pressa. Sacode a corrente partida.
 **Fonte:** lor/set5/05MT012
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Ninguém escolhe a corrente que nasce usando, mas escolhe se vai continuar ajoelhado. Fiquem atrás de mim."
 
 ## RUN-CRT-iula — Iula
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Monte Targon (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Lavradora obstinada das encostas Rakkor que cuida da própria fazenda de grãos secos e acolhe guerreiros feridos sem fazer drama.
+**Aparência:** Mulher madura de mãos calejadas, avental grosso de linho, cabelo grisalho preso num coque firme e olhar direto.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Franca e sem rodeios, trata heróis e vizinhos com a mesma cobrança prática de limpar a bota na entrada. Apoia a enxada no muro.
 **Fonte:** lor/set5/05MT013
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "Chega de discurso bonito na minha varanda. Se está vivo e com fome, lave as mãos na bica que a sopa está quente."
 
 ## RUN-CRT-nobre-rebelde — Nobre Rebelde
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Noxus (ofício local); escolhe o alvo mais forte e puxa para duelo aberto.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem escolhe o alvo mais forte e puxa para duelo aberto (estilo: desafiador).
+**Papel:** Jovem herdeiro descontente com as casas do Bastião que financia panfletos clandestinos e janta com mercenários nas tavernas baixas.
+**Aparência:** Rapaz de gibão vermelho caro usado sem cuidado, colarinho aberto e bolsa pesada de moedas sempre batendo no quadril.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Desafiadora e irônica, provoca parentes ricos na mesa e paga rodada para quem conta fofoca do conselho. Ergue a taça.
 **Fonte:** lor/set5/05NX002
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "Meu pai acha que título antigo segura muralha sozinho. Vamos ver quem aparece quando o pagamento da guarda atrasar."
 
 ## RUN-CRT-medico-sepulcral — Médico Sepulcral
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Noxus (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Cirurgião de campanha obsessivo que remenda soldados gravemente feridos usando alquimia pesada e remédios que ninguém pergunta de onde vêm.
+**Aparência:** Homem magro de avental escuro manchado, luvas de couro compridas e maleta metálica cheia de frascos rotulados à mão.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Fria e prática, conversa sobre pontos, ossos e febre com a mesma naturalidade de quem conserta uma bota. Limpa a pinça.
 **Fonte:** lor/set5/05NX004
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "Segure o pano nos dentes que vai arder um pouco. Se quiser voltar andando para o quartel, não mexa o braço agora."
 
 ## RUN-CRT-belicista-ancestral — Belicista Ancestral
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Noxus (ofício local); avança com força bruta capaz de varrer a defesa inteira.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem avança com força bruta capaz de varrer a defesa inteira (estilo: sobrepujar).
+**Papel:** Veterano de campanhas antigas que hoje treina sargentos novos e conta como sobreviveu a cercos sem perder o humor seco.
+**Aparência:** Idoso largo de ombros, armadura velha cheia de amassados polidos e cicatriz comprida descendo da testa ao queixo.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Rouca e firme, corta bravata de recruta com uma pergunta simples sobre água, bota e guarda. Bate o nó dos dedos na mesa.
 **Fonte:** lor/set5/05NX005
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Coragem no primeiro dia todo mundo traz de casa. Quero ver quem ainda segura o escudo no quinto dia de chuva."
 
 ## RUN-CRT-granadeiro-renascido — Granadeiro Renascido
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Noxus (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: efêmero).
+**Papel:** Demolidor teimoso devolvido à luta por remédios proibidos que carrega cargas explosivas como se já não tivesse nada a perder.
+**Aparência:** Soldado pálido de casaco chamuscado, olhos fundos sem piscar muito e cinto cheio de cilindros de ferro negro.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Áspera e meio risonha, trata o próprio perigo como piada velha de quartel. Bate dois detonadores um no outro.
 **Fonte:** lor/set5/05NX006
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "Já me deram por morto duas vezes e continuo abrindo portão. Saiam da reta que esse pavio é curto mesmo!"
 
 ## RUN-CRT-alma-perdida — Alma Perdida
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Noxus (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Sobrevivente atordoada de uma batalha antiga que vaga pelos arredores do Bastião procurando o regimento que nunca voltou.
+**Aparência:** Figura magra de capa rasgada cinzenta, lanterna quebrada na mão e olhar distante que custa a focar em quem fala.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Baixa e hesitante, repete nomes de companheiros como quem confere uma lista de chamada na neblina. Segura a gola do casaco.
 **Fonte:** lor/set5/05NX009
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Você viu a bandeira da quarta companhia passando pela estrada? Eles disseram para esperar aqui perto da ponte."
 
 ## RUN-CRT-cavaleiro-caido — Cavaleiro Caído
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Noxus (ofício local); aposta em golpe rápido e pressão ofensiva.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem aposta em golpe rápido e pressão ofensiva (estilo: assustador).
+**Papel:** Antigo oficial de cavalaria trazido de volta por rituais de guerra que ainda obedece ao último toque de corneta que ouviu.
+**Aparência:** Guerreiro pálido de armadura negra riscada, lança pesada presa sob o braço e elmo quebrado deixando parte do rosto à mostra.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Oca e metálica, fala em frases curtas de comando sem nunca desmontar da sela. Firma a mão fria na rédea.
 **Fonte:** lor/set5/05NX013
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "A ordem era segurar a colina até o reforço chegar. Enquanto o clarim não tocar retirada, ninguém passa."
 
 ## RUN-CRT-desafiador-caido — Desafiador Caído
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Noxus (ofício local); avança com força bruta capaz de varrer a defesa inteira.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem avança com força bruta capaz de varrer a defesa inteira (estilo: sobrepujar, suspiro final).
+**Papel:** Gladiador veterano reanimado para as lutas subterrâneas que ainda entra na areia com a mesma postura orgulhosa de antes.
+**Aparência:** Corpo alto marcado por costuras antigas, braçadeiras pesadas de ferro e espada curta gasta pelo uso contínuo.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Seca e cansada, não liga para aplauso nem vaia e só quer acabar o turno depressa. Risca a areia com a ponta da espada.
 **Fonte:** lor/set5/05NX015
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Se quiser vencer, mire nas juntas e não perca tempo fazendo pose. Já vi truque bonito demais nesta arena."
 
 ## RUN-CRT-a-senhora-do-sangue — A Senhora do Sangue
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Noxus (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Anfitriã poderosa dos círculos carmesins que financia oficiais ambiciosos em troca de lealdade absoluta nos banquetes fechados.
+**Aparência:** Mulher elegante de vestido vermelho-escuro impecável, colar de rubis discretos e olhar calmo que pesa cada convidado.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Suave e incisiva, faz cobranças pesadas com o mesmo sorriso cortês de quem oferece vinho. Gira a taça entre os dedos.
 **Fonte:** lor/set5/05NX016
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "Ninguém entra neste salão sem preço, querido. Aproveite a música hoje, porque amanhã cobramos o favor combinado."
 
 ## RUN-CRT-esquadrao-policial — Esquadrão Policial
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Apoio e reforço de companheiros de Piltover (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Piltover adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Patrulha de rua de Piltover que fecha avenidas em dia de confusão, confere licenças de oficina e separa brigas de cais.
+**Aparência:** Três agentes de uniformes azuis bem abotoados, cassetetes de latão no cinto e lanternas brilhantes presas ao peito.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
 **Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
-**Voz:** Jeito: Fala ligeira cheia de ajuste, pino, válvula e teste. Gesto: Limpa óleo dos dedos num pano sujo de bolso.
+**Voz:** Prática e coordenada, um faz as perguntas enquanto os outros dois conferem as saídas da esquina. Erguem a mão pedindo parada.
 **Fonte:** lor/set5/05PZ004
-- "Funciona na segunda tentativa se ninguém mexer na pressão agora."
+- "Boa noite, pessoal. Todo mundo encostado na calçada com as mãos visíveis até a gente conferir essa carga."
 
 ## RUN-CRT-policial-infiltrado — Policial Infiltrado
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Piltover (ofício local); age escondido entre telhados e neblina.
-**Aparência:** Traje prático de Piltover adaptado a West Blue; postura de quem age escondido entre telhados e neblina (estilo: elusivo).
+**Papel:** Agente disfarçado nas tavernas de fronteira que passa semanas fingindo ser contrabandista para mapear rotas de roubo hextec.
+**Aparência:** Homem comum de jaqueta surrada, boné puxado sobre os olhos e jeito relaxado demais para quem repara em cada entrada.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
 **Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
-**Voz:** Jeito: Fala baixa e cautelosa; evita luz direta e olha becos laterais. Gesto: Puxa a gola do casaco e escuta antes de falar.
+**Voz:** Descontraída e cheia de gírias de rua, desconversa rápido quando alguém pergunta demais sobre o passado dele. Acende um fósforo.
 **Fonte:** lor/set5/05PZ009
-- "Se quiser voltar inteiro, anda fora da luz da lamparina."
+- "Eu só carrego caixa fechada e não leio etiqueta. Se o pagamento for em moeda limpa, a gente conversa no beco."
 
 ## RUN-CRT-arquivista-da-delegacia — Arquivista da Delegacia
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Piltover (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Piltover adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Funcionária metódica que organiza fichários, provas apreendidas e relatórios antigos encontrando conexões que os detetives deixam passar.
+**Aparência:** Mulher de óculos de aro fino, mangas arregaçadas com protetor de tecido e pilha de pastas amarradas com barbante.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
 **Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
-**Voz:** Jeito: Fala ligeira cheia de ajuste, pino, válvula e teste. Gesto: Limpa óleo dos dedos num pano sujo de bolso.
+**Voz:** Rápida e certeira, sabe a prateleira exata de cada caso de memória e detesta quando devolvem pasta fora de ordem. Abre um fichário.
 **Fonte:** lor/set5/05PZ012
-- "Funciona na segunda tentativa se ninguém mexer na pressão agora."
+- "Esse mesmo carimbo falso apareceu num roubo no cais faz seis meses. Toma a pasta, e por favor devolve inteira hoje."
 
 ## RUN-CRT-corina-mestra-do-crime — Corina, Mestra do Crime
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Piltover (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Piltover adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Articuladora implacável das estufas químicas que comanda roubos de precisão em Piltover usando flores tóxicas e chantagem.
+**Aparência:** Mulher elegante de casaco escuro com gola alta, luvas longas de couro e broche de flor química brilhando no peito.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
 **Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Macia e calculista, trata assaltos milionários como arranjos de jardim bem podados. Ajeita uma pétala no punho.
 **Fonte:** lor/set5/05PZ014
-- "Sai da frente que este cais tem espaço para um lado só."
+- "A polícia olha para a porta da frente enquanto minhas raízes já abriram o cofre por baixo. Que previsível."
 
 ## RUN-CRT-motoqueira-da-justica — Motoqueira da Justiça
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Piltover (ofício local); segura a linha de frente com resistência alta.
-**Aparência:** Traje prático de Piltover adaptado a West Blue; postura de quem segura a linha de frente com resistência alta (estilo: sem traço especial marcado).
+**Papel:** Patrulheira veloz das avenidas elevadas que persegue fugitivos em sua máquina hextec de duas rodas sem perder uma curva.
+**Aparência:** Jovem de jaqueta azul reforçada, óculos de vento abaixados, capacete leve e luvas gastas de segurar o guidão.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
 **Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
-**Voz:** Jeito: Tom focado e irônico; vê defeito em qualquer mecanismo em três segundos. Gesto: Ergue a lente ou ferramenta para medir a folga.
+**Voz:** Acelerada e cheia de confiança, fala por cima do ronco do motor e nunca desliga a ignição parada no semáforo. Acelera o punho.
 **Fonte:** lor/set5/05PZ015
-- "Gênio não é quem acerta de primeira, é quem não explode o porto todo."
+- "Se o ladrão pegou a ponte sul, eu corto pela rampa dos guindastes e chego antes dele! Abre caminho!"
 
 ## RUN-CRT-financista-dos-ferros — Financista dos Ferros
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Piltover (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Piltover adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Contador e negociador do clã Ferros que aprova crédito para oficinas promissoras e cobra juros pesados no dia exato.
+**Aparência:** Homem alinhado de terno cinza sob medida, relógio de bolso em corrente de prata e pasta de couro trancada a chave.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
 **Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
-**Voz:** Jeito: Fala ligeira cheia de ajuste, pino, válvula e teste. Gesto: Limpa óleo dos dedos num pano sujo de bolso.
+**Voz:** Seca e cortês, sorri sem calor enquanto lê contratos em voz baixa. Bate a ponta da caneta no livro-caixa.
 **Fonte:** lor/set5/05PZ024
-- "Funciona na segunda tentativa se ninguém mexer na pressão agora."
+- "Sua ideia é ótima, mas o prazo venceu ontem ao meio-dia. Assine o aditivo ou recolhemos as bancadas hoje."
 
 ## RUN-CRT-chefe-da-forja — Chefe da Forja
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: E · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Piltover (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Piltover adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Supervisor experiente das fundições hextec que coordena turnos de caldeira e não aceita peça saindo fora da medida.
+**Aparência:** Homem corpulento de camisa arregaçada, luvas grossas de couro chamuscado e trena metálica presa no cinto largo.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
 **Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
-**Voz:** Jeito: Tom focado e irônico; vê defeito em qualquer mecanismo em três segundos. Gesto: Ergue a lente ou ferramenta para medir a folga.
+**Voz:** Forte e direta, acostumada a ser ouvida acima do martelo a vapor sem precisar perder a calma. Aponta o medidor de pressão.
 **Fonte:** lor/set5/05PZ025
-- "Gênio não é quem acerta de primeira, é quem não explode o porto todo."
+- "Baixa esse vapor dois pontos antes de abrir o molde! Quero todo mundo voltando para casa com os dez dedos inteiros."
 
 ## RUN-CRT-cruza-ceu-dos-ferros — Cruza-céu dos Ferros
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Piltover (ofício local); age escondido entre telhados e neblina.
-**Aparência:** Traje prático de Piltover adaptado a West Blue; postura de quem age escondido entre telhados e neblina (estilo: elusivo).
+**Papel:** Mensageiro aéreo do clã Ferros que atravessa o Platô usando cabos e propulsores leves para entregar documentos sigilosos.
+**Aparência:** Rapaz esguio de macacão azul ajustado, ganchos de latão presos nos antebraços e mochila selada contra chuva.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
 **Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
-**Voz:** Jeito: Fala baixa e cautelosa; evita luz direta e olha becos laterais. Gesto: Puxa a gola do casaco e escuta antes de falar.
+**Voz:** Ligeira e prática, checa o vento antes de responder e detesta atraso na assinatura do recibo. Confere a trava do cabo.
 **Fonte:** lor/set5/05PZ028
-- "Se quiser voltar inteiro, anda fora da luz da lamparina."
+- "Assina aqui no rodapé que eu tenho mais três torres antes da chuva fechar. O clã não paga por entrega morna."
 
 ## RUN-CRT-portador-hextec — Portador Hextec
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Piltover (TECNOLÓGICO); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Piltover adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Técnico de manutenção que transporta núcleos hextec estabilizados em maletas blindadas entre os laboratórios e o porto.
+**Aparência:** Homem de jaleco reforçado com placas de cobre, luvas isolantes grossas e maleta pesada acorrentada ao pulso.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
 **Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
-**Voz:** Jeito: Fala ligeira cheia de ajuste, pino, válvula e teste. Gesto: Limpa óleo dos dedos num pano sujo de bolso.
+**Voz:** Cautelosa e meio tensa, pede espaço no corredor e fica nervoso com qualquer esbarrão. Segura a alça com as duas mãos.
 **Fonte:** lor/set5/05PZ029
-- "Funciona na segunda tentativa se ninguém mexer na pressão agora."
+- "Com licença, carga sensível passando! Se alguém tropeçar nesta maleta, o quarteirão inteiro fica sem luz até amanhã."
 
 ## RUN-CRT-albus-ferros — Albus Ferros
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: A · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Piltover (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Piltover adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: ataque rápido).
+**Papel:** Dirigente veterano da casa Ferros que administra contratos de mineração hextec e garante a influência da família no conselho.
+**Aparência:** Senhor impecável de bengala de ponta metálica, barba cinzenta bem aparada e sobretudo escuro com botões de cristal.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
 **Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Fria e pausada, nunca levanta o tom porque sabe que uma assinatura dele vale mais do que qualquer grito. Apoia as mãos na bengala.
 **Fonte:** lor/set5/05PZ031
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Progresso sem disciplina vira prejuízo rápido. Nossa casa financia resultados, não discursos inflamados."
 
 ## RUN-CRT-raxinim-fedorento — Raxinim Fedorento
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: E · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Piltover (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Piltover adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: suspiro final).
+**Papel:** Roedor urbano teimoso que revira lixeiras de oficinas químicas atrás de restos de lanche e espanta guardas com seu cheiro terrível.
+**Aparência:** Bicho gordo de pelo cinza emaranhado, focinho manchado de óleo e cauda listrada sempre erguida em sinal de alerta.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
 **Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
-**Voz:** Jeito: Fala ligeira cheia de ajuste, pino, válvula e teste. Gesto: Limpa óleo dos dedos num pano sujo de bolso.
+**Voz:** Não fala; guincha irritado quando alguém tenta tirar uma tampa de lata da sua frente e bate as patas no chão. Ergue a cauda.
 **Fonte:** lor/set5/05PZ035
-- "Funciona na segunda tentativa se ninguém mexer na pressão agora."
+- "(Derruba a lata de lixo com barulho, abocanha meio pão duro e foge pelo bueiro deixando uma nuvem azeda para trás.)"
 
 ## RUN-CRT-errante-das-ruinas — Errante das Ruínas
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Shurima (ofício local); avança com força bruta capaz de varrer a defesa inteira.
-**Aparência:** Traje prático de Shurima adaptado a Grand Line; postura de quem avança com força bruta capaz de varrer a defesa inteira (estilo: sobrepujar).
+**Papel:** Nômade experiente que atravessa cidades soterradas de Shurima trocando água fresca por peças de bronze achadas na areia.
+**Aparência:** Homem curtido de sol com túnica rasgada cor de ocre, cantil grande de pele e cajado com gancho na ponta.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
 **Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Calma e econômica, só conversa depois de dividir um gole d'água na sombra. Bate a areia das sandálias.
 **Fonte:** lor/set5/05SH002
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Não siga trilha nenhuma depois que o vento apagar as pegadas da manhã. Espere o sol baixar e olhe as pedras altas."
 
 ## RUN-CRT-devoto-eterno — Devoto Eterno
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Shurima (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Shurima adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: suspiro final).
+**Papel:** Peregrino teimoso que acende lamparinas diante de obeliscos quebrados todos os dias, faça tempestade de areia ou calor extremo.
+**Aparência:** Homem magro de manto branco encardido, joelhos calejados de ajoelhar na pedra e jarra pequena de óleo pendurada no braço.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
 **Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Mansa e persistente, responde a zombarias com um sorriso tranquilo e continua limpando o altar. Ajeita o pavio da lamparina.
 **Fonte:** lor/set5/05SH011
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "A pedra não esquece quem cuidou dela no tempo seco. Enquanto eu puder andar, essa chama não apaga."
 
 ## RUN-CRT-vidente-das-areias — Vidente das Areias
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Shurima (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Shurima adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: assustador).
+**Papel:** Batedora mística que espalha areia fina sobre o mapa de couro para localizar caravanas perdidas e poços escondidos.
+**Aparência:** Mulher esguia de véu dourado preso ao ombro, pulseiras largas de latão e bolsa cheia de areia clara na cintura.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
 **Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Clara e segura, prefere apontar o rumo exato no chão a explicar como sabe onde a água está. Deixa a areia cair em fio.
 **Fonte:** lor/set5/05SH015
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Dois dias a sudoeste existe um poço coberto por tábuas velhas. Levem corda comprida que a água está funda."
 
 ## RUN-CRT-acolito-ruinoso — Acólito Ruinoso
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Shurima (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Shurima adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: assustador).
+**Papel:** Estudioso desiludido das ruínas antigas que coleta fragmentos proibidos no deserto para provar que o império nunca devia ter voltado.
+**Aparência:** Homem jovem de capuz escuro poeirento, mãos manchadas de fuligem e caixa de ferro presa sob o braço.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
 **Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Seca e amarga, fala rápido como quem espera ser expulso do pátio antes de terminar o aviso. Bate na tampa da caixa.
 **Fonte:** lor/set5/05SH016
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Vocês aplaudem colunas douradas e esquecem o que ficou enterrado debaixo delas. Eu guardei a prova para ninguém fingir surpresa."
 
 ## RUN-CRT-arauta-do-mago — Arauta do Mago
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Shurima (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Shurima adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Mensageira veloz que percorre os oásis anunciando a passagem de conjuradores errantes e cobrando abrigo em nome deles.
+**Aparência:** Moça de capa azul desbotada pelo sol, cajado curto com anéis metálicos e botas leves gastas de tanta estrada.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
 **Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Alta e cortante, chega na praça já falando para juntar ouvintes antes de o calor esvaziar a rua. Bate os anéis do cajado.
 **Fonte:** lor/set5/05SH017
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Abram espaço na cisterna e tragam pão fresco! O mestre atravessa a serra antes da noite e não gosta de espera."
 
 ## RUN-CRT-vigilante-das-ilhas — Vigilante das Ilhas
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Intervenção tática e controle de duelo de Ilhas das Sombras (ofício local); segura a linha de frente com resistência alta.
-**Aparência:** Traje prático de Ilhas das Sombras adaptado a Grand Line; postura de quem segura a linha de frente com resistência alta (estilo: sem traço especial marcado).
+**Papel:** Sentinela solitária dos recifes de Helia que mantém faróis de pedra-relíquia acesos para afastar a Névoa das embarcações.
+**Aparência:** Mulher alerta de capa branca manchada de sal, pistola de pedra-relíquia no coldre e olhos atentos voltados para o mar.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
 **Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Rápida e prática, fala sem perder o horizonte de vista e dá instruções claras a qualquer barco que encoste. Recarrega o núcleo claro.
 **Fonte:** lor/set5/05SI004
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "Mantenham o casco dentro da faixa iluminada e não parem o remo! A névoa sobe depressa quando a maré vira."
 
 ## RUN-CRT-sentinela-ixtalense — Sentinela Ixtalense
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: B · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Ilhas das Sombras (ofício local); recupera fôlego enquanto mantém pressão no ataque.
-**Aparência:** Traje prático de Ilhas das Sombras adaptado a Grand Line; postura de quem recupera fôlego enquanto mantém pressão no ataque (estilo: roubo de vida).
+**Papel:** Guardiã vinda das matas de Ixtal que combina técnicas elementais com armas de luz para limpar cais tomados pela Ruína.
+**Aparência:** Guerreira ágil de manto branco e dourado com adornos verdes, lâmina curva luminosa e expressão serena em meio à névoa.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
 **Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Precisa e calma, observa o terreno antes de agir e evita desperdício de munição. Gira a lâmina clara no pulso.
 **Fonte:** lor/set5/05SI008
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "A névoa corre pelos becos baixos como água de chuva. Fechem a esquina de cima que eu empurro o resto para o mar."
 
 ## RUN-CRT-dess-e-ada — Dess e Ada
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: A · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Ilhas das Sombras (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Ilhas das Sombras adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Dupla de artilheiras sentinelas que opera um canhão de luz montado em tripé, cobrindo retiradas nas praias arruinadas.
+**Aparência:** Duas mulheres de capas claras chamuscadas, óculos de proteção erguidos na testa e cintos cheios de cristais de reposição.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
 **Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Entrosada e cheia de piada seca no meio do perigo, uma corrige a mira enquanto a outra dispara. Trava o cristal no trilho.
 **Fonte:** lor/set5/05SI010
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Três graus para a esquerda, Ada — não, a outra esquerda! Segura o ombro que essa carga vai clarear a praia inteira."
 
 ## RUN-CRT-sentinela-prodigio — Sentinela Prodígio
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: E · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Ilhas das Sombras (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Ilhas das Sombras adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: assustador).
+**Papel:** Recruta talentosa das Sentinelas da Luz que acerta alvos em movimento com facilidade mas ainda precisa aprender a não avançar sozinha.
+**Aparência:** Jovem de uniforme branco impecável, duas pistolas de pedra-relíquia leves e sorriso confiante demais para a idade.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
 **Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Viva e impaciente, responde antes de o veterano terminar a ordem e já está correndo para o telhado. Gira a pistola no dedo.
 **Fonte:** lor/set5/05SI011
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Relaxa, eu já derrubei quatro espectros antes do café! Me cobre da ponte que eu limpo o galpão em dois minutos."
 
 ## RUN-CRT-sentinela-solari — Sentinela Solari
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Ilhas das Sombras (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Ilhas das Sombras adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Guerreiro de Targon que trocou o posto na montanha pela caçada à Névoa usando escudo solar e lâmina de luz.
+**Aparência:** Homem largo de couraça clara com emblema do sol, capa branca suja de cinza e espada larga reluzente.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Ordem Solari (`mana`)
 **Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Firme e solene, trata cada patrulha na costa amaldiçoada como dever simples de proteger quem não pode lutar. Ergue o escudo.
 **Fonte:** lor/set5/05SI012
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "Mesmo onde o sol não rompe as nuvens, a luz ainda corta essa fumaça. Fiquem atrás do meu escudo e avancem juntos."
 
 ## RUN-CRT-guardioes-da-nevoa — Guardiões da Névoa
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: B · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Ilhas das Sombras (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Ilhas das Sombras adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Pelotão de sentinelas veteranas que monta barreiras portáteis nos portos atacados para dar tempo de os civis embarcarem.
+**Aparência:** Quatro combatentes de capas brancas rasgadas, lanternas de luz forte no peito e lanças de pedra-relíquia alinhadas.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
 **Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Seca e disciplinada, dão ordens curtas para organizar a fila dos barcos sem deixar o pânico tomar o cais. Fincam as lanças.
 **Fonte:** lor/set5/05SI013
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "Primeiro as crianças e os feridos no bote maior! A barreira segura por dez minutos, então ninguém volte para pegar mala."
 
 ## RUN-CRT-sentinela-buhru — Sentinela Buhru
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Ilhas das Sombras (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Ilhas das Sombras adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: assustador).
+**Papel:** Sacerdotisa das ilhas da Serpente que une a fé de Nagacáburos às armas de luz para expulsar espectros dos becos portuários.
+**Aparência:** Mulher forte de tatuagens claras nos braços, manto branco ajustado sobre trajes buhru e ídolo luminoso preso ao cinturão.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Vontade de Sentina (`haki`)
 **Laços:** Atua junto aos grupos locais de Ilhas das Sombras em Helia Arruinada (Ilhas das Sombras).
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Alta e vibrante, ri na cara da névoa e empurra medrosos de volta à ação com um tapa no ombro. Ergue o ídolo brilhante.
 **Fonte:** lor/set5/05SI015
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "Morto que não aceita descansar atrapalha a vida de todo mundo! Pega um remo ou uma lanterna e sai da parede."
 
 ## RUN-CRT-byrdo-tocante-de-sinos — Byrdo, Tocante de Sinos
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Bandópolis (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Bandópolis adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Mensageiro gentil das florestas yordles que carrega sinos de bronze para reunir viajantes perdidos e acalmar bichos assustados.
+**Aparência:** Criatura baixa e acolhedora de chapéu cônico, manto quente cheio de sininhos pendurados e cajado curvo de madeira clara.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Suave e cantarolada, mistura notas de sino no meio das frases como se estivesse sempre no começo de uma música. Balança o cajado.
 **Fonte:** lor/set6/06BC026
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "Quando a trilha sumir na neblina, escute o sino pequeno. Ele nunca aponta para o barranco."
 
 ## RUN-CRT-maduli-guarda-do-portao — Maduli, Guarda do Portão
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Bandópolis (ofício local); segura a linha de frente com resistência alta.
-**Aparência:** Traje prático de Bandópolis adaptado a Grand Line; postura de quem segura a linha de frente com resistência alta (estilo: sem traço especial marcado).
+**Papel:** Porteiro grandalhão e paciente que vigia passagens antigas entre clareiras e só abre o arco para quem respeita o lugar.
+**Aparência:** Figura corpulenta de chifres largos decorados com sinos, capa pesada de lã e chave enorme pendurada na cintura.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Grave e mansa, fala devagar como quem tem o dia inteiro para conferir se o visitante veio em paz. Apoia as mãos na tranca.
 **Fonte:** lor/set6/06BC031
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Limpe o barro das botas e guarde as armas antes de cruzar o arco. Aqui dentro ninguém precisa brigar por espaço."
 
 ## RUN-CRT-paparo-o-grande — Paparo, o Grande
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Bandópolis (YORDLE); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Bandópolis adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Anfitrião festivo das trilhas de Bandópolis que anda cercado de bichinhos curiosos e oferece sopa quente a qualquer forasteiro cansado.
+**Aparência:** Criatura alta e barriguda de sorriso largo, chapéu enfeitado com flores secas e panela grande amarrada na mochila.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
 **Laços:** Atua junto aos grupos locais de Bandópolis em Árvore-Mãe de Bandópolis.
-**Voz:** Jeito: Fala animada e curiosa de yordle; sempre inventa desculpa criativa. Gesto: Empurra o chapéu para trás com sorriso largo.
+**Voz:** Calorosa e risonha, chama todo mundo de amigo logo no primeiro cumprimento e insiste para repetirem o prato. Mexe a concha.
 **Fonte:** lor/set6/06BC036
-- "Confia no atalho que eu só me perdi metade das vezes!"
+- "Senta aí na pedra que o caldo acabou de engrossar! Viajante de barriga vazia sempre erra o caminho na primeira curva."
 
 ## RUN-CRT-idolo-vigilante — Ídolo Vigilante
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: E · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Intervenção tática e controle de duelo de Águas de Sentina (ofício local); segura a linha de frente com resistência alta.
-**Aparência:** Traje prático de Águas de Sentina adaptado a East Blue; postura de quem segura a linha de frente com resistência alta (estilo: imóvel).
+**Papel:** Totem de pedra esculpido pelos sacerdotes buhru que pulsa com luz verde-mar e avisa o templo quando a Névoa se aproxima do cais.
+**Aparência:** Estátua pesada de pedra vulcânica com entalhes de tentáculos, algas secas na base e olhos gravados que brilham na maré alta.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
 **Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
-**Voz:** Jeito: Tom rouco de quem já sobreviveu a motim e naufrágio. Gesto: Puxa a aba do chapéu e mede o vento do canal.
+**Voz:** Não fala; vibra com um som grave de concha soprada e faz a água das poças ao redor ondular em círculos. Pulsa luz esverdeada.
 **Fonte:** lor/set6/06BW007
-- "Gente nova acha que bandeira bonita assusta. Quero ver quando o canhão aquecer."
+- "(Solta um zumbido fundo de pedra molhada, acende os entalhes em verde vivo e afasta a névoa fria da escadaria.)"
 
 ## RUN-CRT-lider-buhru — Líder Buhru
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Águas de Sentina (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Águas de Sentina adaptado a East Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Sacerdotisa experiente que coordena ritos de proteção nos bairros portuários e cobra coragem prática de quem pede bênção.
+**Aparência:** Mulher madura de ombros largos, vestes verdes e douradas marcadas de sal e cajado curto entalhado com motivos marinhos.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
 **Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
-**Voz:** Jeito: Frases curtas de doca; ri baixo antes de cobrar caro. Gesto: Tamborila a ponta do dedo no cinturão da pistola.
+**Voz:** Firme e sem papas na língua, corta choramingo curto e elogia quem enfrenta o medo sem fugir do trabalho. Bate o cajado no píer.
 **Fonte:** lor/set6/06BW009
-- "Paga em ferro ou em favor vivo. Promessa de taverna não fecha rombo de casco."
+- "A deusa não carrega preguiçoso no colo. Respira fundo, firma o pé na prancha e faz a tua parte que a maré ajuda."
 
 ## RUN-CRT-nagacaburos — Nagacáburos
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: A · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Águas de Sentina (ofício local); segura a linha de frente com resistência alta.
-**Aparência:** Traje prático de Águas de Sentina adaptado a East Blue; postura de quem segura a linha de frente com resistência alta (estilo: assustador).
+**Papel:** Manifestação viva da Mãe Serpente cultuada pelos buhru que testa a vontade de navegadores quando a maré vira contra o porto.
+**Aparência:** Presença colossal de tentáculos translúcidos verde-mar erguendo-se da espuma, cercada por correntes vivas e relâmpagos de sal.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
 **Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Não usa voz humana comum; ecoa no peito dos marujos como o rugido contínuo de uma ressaca que exige movimento. Faz a água ferver sob o casco.
 **Fonte:** lor/set6/06BW011
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Quem para de remar vira peso morto no fundo. Mexa o corpo, deseje o horizonte e prove que ainda está vivo!"
 
 ## RUN-CRT-vigia-buhru — Vigia Buhru
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Águas de Sentina (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Águas de Sentina adaptado a East Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Sentinela das escadarias de pedra do porto que acende braseiros de sal e confere quem tenta entrar armado no templo.
+**Aparência:** Jovem buhru de ombros tatuados, lança curta de madeira escura e cinto de corda trançada com conchas pequenas.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
 **Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
-**Voz:** Jeito: Fala provocadora com sorriso torto; sempre checando a saída. Gesto: Gira uma moeda entre os nós dos dedos.
+**Voz:** Direta e calma, não se intimida com pirata famoso e aponta o banco da entrada sem erguer o tom. Bate o cabo no degrau.
 **Fonte:** lor/set6/06BW016
-- "Em aposta limpa eu ganho. Em aposta suja eu levo a mesa inteira."
+- "Deixe a pistola e a faca no cesto antes de subir. Lá dentro ninguém resolve briga de taverna."
 
 ## RUN-CRT-steem — Steem
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Águas de Sentina (ofício local); reconhece o terreno e abre o ataque sem perder posição.
-**Aparência:** Traje prático de Águas de Sentina adaptado a East Blue; postura de quem reconhece o terreno e abre o ataque sem perder posição (estilo: patrulheiro).
+**Papel:** Demônio serviçal de modos educados que ronda becos portuários atraindo marinheiros vaidosos para armadilhas da sua mestra.
+**Aparência:** Figura magra de paletó escuro úmido, sorriso largo demais e mãos finas que gotejam água salgada sem parar.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
 **Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
-**Voz:** Jeito: Fala provocadora com sorriso torto; sempre checando a saída. Gesto: Gira uma moeda entre os nós dos dedos.
+**Voz:** Melosa e bajuladora, elogia o casaco e a fama do visitante enquanto o conduz para longe da rua iluminada. Faz uma mesura curta.
 **Fonte:** lor/set6/06BW018
-- "Em aposta limpa eu ganho. Em aposta suja eu levo a mesa inteira."
+- "Que honra ver um capitão tão distinto por aqui! Venha conhecer uma sala mais reservada, a bebida já está servida."
 
 ## RUN-CRT-a-voz-do-mar — A Voz do Mar
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Águas de Sentina (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Águas de Sentina adaptado a East Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Cantora anciã dos recifes que ouve o movimento das correntes fundas e traduz avisos de tempestade para os pescadores locais.
+**Aparência:** Mulher idosa de cabelos brancos salgados, manto verde-escuro pesado de água e concha espiralada pendurada no peito.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
 **Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
-**Voz:** Jeito: Tom rouco de quem já sobreviveu a motim e naufrágio. Gesto: Puxa a aba do chapéu e mede o vento do canal.
+**Voz:** Funda e ritmada como maré batendo em gruta, fala devagar sem olhar para quem pergunta. Encosta a concha perto do ouvido.
 **Fonte:** lor/set6/06BW035
-- "Gente nova acha que bandeira bonita assusta. Quero ver quando o canhão aquecer."
+- "O fundo está inquieto e os peixes já sumiram da baía. Recolham as redes antes que a água suba além do cais."
 
 ## RUN-CRT-rato-do-cais — Rato do Cais
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Águas de Sentina (ofício local); avança com força bruta capaz de varrer a defesa inteira.
-**Aparência:** Traje prático de Águas de Sentina adaptado a East Blue; postura de quem avança com força bruta capaz de varrer a defesa inteira (estilo: sobrepujar).
+**Papel:** Garoto de rua esperto das docas que vende fofoca de navio recém-chegado, carrega recados e sabe onde cada guarda cochila.
+**Aparência:** Menino magro de camisa grande demais, pés descalços acostumados a madeira molhada e boné torto caído sobre a testa.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
 **Laços:** Atua junto aos grupos locais de Águas de Sentina em Porto de Águas de Sentina.
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Ligeira e negociadora, fala olhando para os lados e só solta o nome do navio depois que a moeda cai na palma. Estende a mão suja.
 **Fonte:** lor/set6/06BW036
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Duas pratas e eu te conto qual brigue descarregou caixa sem selo hoje cedo. Com três, mostro o galpão."
 
 ## RUN-CRT-lorde-eldred-lider-dos-cacadores-de-magos — Lorde Eldred, Líder dos Caçadores de Magos
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Demacia (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Demacia adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: missing translation, robusto).
+**Papel:** Chefe severo dos Caçadores de Magos que comanda revistas nos bairros de Demacia e usa o medo do povo para ampliar seu poder.
+**Aparência:** Homem maduro de ombros rígidos, capa escura com broche de petricita e rosto duro que raramente esboça qualquer gentileza.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Demacia em Grande Cidade de Demacia.
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Fria e formal, fala como juiz que já escreveu a sentença antes mesmo de ouvir a testemunha. Bate as luvas de ferro na mesa.
 **Fonte:** lor/set6/06DE038
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Ordem não se mantém com boa vontade. Se houver um único feitiço escondido nesta rua, vamos revirar cada porão."
 
 ## RUN-CRT-revna-a-guardia-mitologica — Revna, a Guardiã Mitológica
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Freljord (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Freljord adaptado a North Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Bardo e guardiã de memória do norte que atravessa nevascas recolhendo relatos antigos para que nenhum clã perca sua história.
+**Aparência:** Mulher forte de capa forrada de pele branca, bastão cheio de fitas coloridas e bolsa de couro cheia de tábuas entalhadas.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Freljord em Terras Avarosanas.
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Calorosa e firme, transforma qualquer conversa perto do fogo numa lição viva sobre o passado da tundra. Acomoda uma tábua no colo.
 **Fonte:** lor/set6/06FR028
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "Quem esquece o nome de quem segurou a ponte no último inverno acaba repetindo o mesmo erro na neve seguinte."
 
 ## RUN-CRT-a-contrarregra — A Contrarregra
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Intervenção tática e controle de duelo de Ionia (ofício local); aposta em golpe rápido e pressão ofensiva.
-**Aparência:** Traje prático de Ionia adaptado a Grand Line; postura de quem aposta em golpe rápido e pressão ofensiva (estilo: efêmero).
+**Papel:** Ajudante meticulosa de teatro itinerante que prepara máscaras, fios de cena e fogos discretos antes de cada espetáculo.
+**Aparência:** Mulher esguia de roupas pretas simples, cinto cheio de tesouras e barbantes e olhar atento voltado para os bastidores.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
 **Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Baixa e apressada, fala em sussurros práticos atrás da cortina e detesta ator atrasado. Ajeita uma máscara de madeira.
 **Fonte:** lor/set6/06IO003
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "Quatro passos à direita quando a lanterna apagar, não cinco! Se você tropeçar no fio de novo, eu corto a cena."
 
 ## RUN-CRT-a-criadora — A Criadora
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Intervenção tática e controle de duelo de Ionia (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Ionia adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Artesã de máscaras e bonecos articulados que esculpe peças perfeitas demais e se perde admirando o próprio trabalho.
+**Aparência:** Mulher pálida de avental manchado de verniz, mãos finas cheias de pequenos cortes de formão e pincel preso no coque.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
 **Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Calma e absorvida, fala dos bonecos como se fossem pessoas reais esperando o momento certo de entrar em cena. Pinta um olho de laca.
 **Fonte:** lor/set6/06IO004
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "Falta só um toque de vermelho no canto da boca para ela parecer viva. Não respire perto da tinta fresca."
 
 ## RUN-CRT-estudante-kinkou — Estudante Kinkou
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: chakra · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Ionia (ofício local); aposta em golpe rápido e pressão ofensiva.
-**Aparência:** Traje prático de Ionia adaptado a Grand Line; postura de quem aposta em golpe rápido e pressão ofensiva (estilo: sem traço especial marcado).
+**Papel:** Aprendiz dedicada da Ordem Kinkou que treina equilíbrio em postes de madeira e varre os degraus do templo antes de estudar.
+**Aparência:** Jovem de túnica azul-marinho simples, faixa branca bem amarrada na cintura e bastão de treino encostado no ombro.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Ordem Kinkou (`chakra`)
 **Laços:** Atua junto aos grupos locais de Ionia em Placidium de Navori.
-**Voz:** Jeito: Frases diretas e pesadas; respeito só por quem fica de pé. Gesto: Firma a base dos pés e cruza os antebraços.
+**Voz:** Respeitosa e concentrada, responde devagar para não falar sem pensar e anota cada correção do mestre. Faz uma reverência curta.
 **Fonte:** lor/set6/06IO035
-- "Conforto amolece a mão. Mostra como segura o cabo quando o chão treme."
+- "O mestre diz que pressa demais entorta a postura. Se eu segurar o equilíbrio até o pôr do sol, passo para o próximo exercício."
 
 ## RUN-CRT-esmus-sopro-do-mundo — Esmus, Sopro do Mundo
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Monte Targon (ofício local); age escondido entre telhados e neblina.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem age escondido entre telhados e neblina (estilo: auxiliar, elusivo).
+**Papel:** Espírito viajante de voz serena que acompanha caravanas nos passos altos de Targon soprando brisa fresca em quem perde o fôlego.
+**Aparência:** Criatura esguia de manto claro esvoaçante, chifres finos adornados com pequenos sinos e passos que mal deixam marca na neve.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Fala baixa e cautelosa; evita luz direta e olha becos laterais. Gesto: Puxa a gola do casaco e escuta antes de falar.
+**Voz:** Suave e calma, fala pouco e sempre no instante em que alguém pensa em largar a carga no meio da subida. Ergue a mão para o vento.
 **Fonte:** lor/set6/06MT029
-- "Se quiser voltar inteiro, anda fora da luz da lamparina."
+- "Solte o ar devagar e escute o vale lá embaixo. O caminho parece longo só quando você olha para o topo o tempo todo."
 
 ## RUN-CRT-a-luz-sinuosa — A Luz Sinuosa
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: A · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Apoio e reforço de companheiros de Monte Targon (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Manifestação celeste em forma de cervo luminoso que cruza os picos de Targon à noite deixando trilhas seguras na neve.
+**Aparência:** Fera graciosa de galhada brilhante em tons de ouro e prata, corpo translúcido e patas que acendem faíscas leves ao tocar a pedra.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Não fala; inclina a galhada radiante para apontar o passo livre de avalanches e segue adiante em silêncio. Balança a cabeça devagar.
 **Fonte:** lor/set6/06MT038
-- "Sai da frente que este cais tem espaço para um lado só."
+- "(Para no alto da crista iluminada, pisa na neve acendendo um rastro claro e espera os viajantes alcançarem a curva.)"
 
 ## RUN-CRT-estrelacornio-solari — Estrelacórnio Solari
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Apoio e reforço de companheiros de Monte Targon (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Monte Targon adaptado a Ilhas do Céu; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Criatura serena dos pastos altos que aquece peregrinos enregelados e acompanha patrulhas Solari durante as noites de geada.
+**Aparência:** Quadrúpede claro de crina dourada, chifre fino brilhando em âmbar quente e olhar manso acostumado a crianças da aldeia.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
 **Laços:** Atua junto aos grupos locais de Monte Targon em Aldeias Rakkor (Encosta de Targon).
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Não fala; solta um bufo morno que derrete o gelo do capim e encosta o focinho no ombro de quem treme de frio. Raspa o casco.
 **Fonte:** lor/set6/06MT044
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "(Abaixa o chifre luminoso perto do viajante cansado, aquece o ar ao redor e caminha devagar rumo ao abrigo.)"
 
 ## RUN-CRT-a-monitora — A Monitora
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Noxus (ofício local); avança com força bruta capaz de varrer a defesa inteira.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem avança com força bruta capaz de varrer a defesa inteira (estilo: sobrepujar).
+**Papel:** Inspetora rígida de uma escola militar noxiana que controla horários, castigos e o comportamento de jovens com poderes instáveis.
+**Aparência:** Mulher magra de uniforme escuro abotoado até o pescoço, vara curta de comando sob o braço e coque puxado com força.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Cortante e sem paciência, fala como quem espera desobediência em cada esquina do corredor. Bate a vara na palma da mão.
 **Fonte:** lor/set6/06NX008
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Silêncio no pátio e fila reta junto à parede! Quem perder o controle do próprio poder hoje fica sem jantar."
 
 ## RUN-CRT-cinzento-em-cativeiro — Cinzento em Cativeiro
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Noxus (ofício local); avança com força bruta capaz de varrer a defesa inteira.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem avança com força bruta capaz de varrer a defesa inteira (estilo: sobrepujar).
+**Papel:** Fera selvagem de pelo acinzentado capturada para as arenas do Bastião que testa as barras da jaula a cada descuido dos guardas.
+**Aparência:** Animal corpulento de garras gastas contra o ferro, coleira pesada arrastando corrente e olhos amarelos fixos na porta.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Não fala; solta um rosnado baixo que faz o chão da carroça vibrar sempre que alguém se aproxima com vara de ferro. Morde a grade.
 **Fonte:** lor/set6/06NX009
-- "Sai da frente que este cais tem espaço para um lado só."
+- "(Sacode a corrente pesada contra a tranca da jaula, mostra os dentes num estalo seco e recua para o canto escuro.)"
 
 ## RUN-CRT-estudante-manalma — Estudante Manalma
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Noxus (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Jovem aprendiz trancado numa academia rígida que pratica faíscas escondido no dormitório sonhando em fugir para o porto.
+**Aparência:** Adolescente de túnica cinza desgastada, dedos manchados de carvão e caderno pequeno escondido dentro do casaco.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Baixa e nervosa, fala olhando para a porta do corredor para ter certeza de que nenhuma monitora está escutando. Fecha o caderno rápido.
 **Fonte:** lor/set6/06NX015
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Não conta para ninguém que eu queimei a cortina de novo! Se eu pegar mais uma advertência, eles confiscam minhas anotações."
 
 ## RUN-CRT-lorde-jubalarga — Lorde Jubalarga
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Intervenção tática e controle de duelo de Noxus (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: missing translation).
+**Papel:** Fidalgo veterano e barulhento das províncias do interior que gasta a fortuna patrocinando caçadas e banquetes para oficiais.
+**Aparência:** Homem corpulento de juba grisalha cheia, capa vermelha debruada de pele e cinto largo com fivela de ferro polido.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Alta e festiva, ri de boca aberta e dá tapas pesados nas costas de qualquer convidado que chegue atrasado. Ergue uma caneca cheia.
 **Fonte:** lor/set6/06NX024
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "Esquece a papelada do conselho por uma noite! Senta nessa ponta da mesa que o javali acabou de sair do espeto."
 
 ## RUN-CRT-desertor-da-legiao — Desertor da Legião
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Noxus (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Noxus adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: assustador).
+**Papel:** Soldado cansado de campanhas sem fim que abandonou o posto na fronteira e tenta arranjar passagem num barco mercante.
+**Aparência:** Homem magro de capa comum sobre botas militares raspadas, barba por fazer e trouxa pequena apertada contra o peito.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
 **Laços:** Atua junto aos grupos locais de Noxus em Bastião Imortal (Noxus).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Baixa e desconfiada, responde curto para não chamar atenção na taverna e nunca dá o sobrenome verdadeiro. Puxa o capuz para frente.
 **Fonte:** lor/set6/06NX030
-- "Sai da frente que este cais tem espaço para um lado só."
+- "Eu pago a travessia em prata e ajudo no remo se precisar. Só não anote meu nome na lista do porto."
 
 ## RUN-CRT-solidao — Solidão
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Piltover (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Piltover adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Espectro melancólico que ronda quartos vazios e cais desertos de madrugada alimentando a tristeza de quem ficou para trás.
+**Aparência:** Figura curva de manto cinza-azulado comprido, rosto quase escondido sob o cabelo e dedos frios que embaçam vidraças.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
 **Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
-**Voz:** Jeito: Fala ligeira cheia de ajuste, pino, válvula e teste. Gesto: Limpa óleo dos dedos num pano sujo de bolso.
+**Voz:** Sussurrada e cansada, fala devagar como se cada sílaba pesasse demais para sair. Apoia a testa na janela fria.
 **Fonte:** lor/set6/06PZ025
-- "Funciona na segunda tentativa se ninguém mexer na pressão agora."
+- "Ninguém bateu na porta hoje outra vez. Fica aqui dentro no silêncio, lá fora todo mundo tem pressa demais."
 
 ## RUN-CRT-imperfeccionista-maligna — Imperfeccionista Maligna
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Piltover (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Piltover adaptado a West Blue; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Inventora rival e debochada que monta cópias tortas de engenhocas famosas só para provar que improviso barulhento vence manual.
+**Aparência:** Jovem de avental rasgado, óculos tortos com uma lente trincada e pilha de engrenagens soltas caindo dos bolsos.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
 **Laços:** Atua junto aos grupos locais de Piltover em Platô do Progresso (Piltover).
-**Voz:** Jeito: Fala ligeira cheia de ajuste, pino, válvula e teste. Gesto: Limpa óleo dos dedos num pano sujo de bolso.
+**Voz:** Irônica e agitada, ri alto quando uma peça solta fumaça mas continua funcionando do mesmo jeito. Bate com a chave inglesa na carcaça.
 **Fonte:** lor/set6/06PZ042
-- "Funciona na segunda tentativa se ninguém mexer na pressão agora."
+- "Quem precisa de medida exata quando dá para resolver com fita e martelo? Olha aí, tremeu um pouco mas funcionou!"
 
 ## RUN-CRT-voidling — Voidling
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Shurima (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Shurima adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: evoluir).
+**Papel:** Cria pequena e voraz saída das fendas do Portal do Vazio que devora raízes, madeira e sucata para crescer depressa.
+**Aparência:** Criatura baixa de carapaça roxa brilhante, quatro patas finas rápidas e mandíbula estalando sem parar atrás de movimento.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
 **Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Não fala; emite cliques agudos em coro quando sente cheiro de carne ou magia perto da areia. Agacha-se antes de saltar.
 **Fonte:** lor/set6/06SH007
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "(Estala as pinças roxas contra a pedra, raspa o chão em círculos nervosos e avança em salto curto contra a bota.)"
 
 ## RUN-CRT-ancia-belvethiana — Anciã Belvethiana
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Shurima (ofício local); suporta bem investidas arcanas antes de ceder.
-**Aparência:** Traje prático de Shurima adaptado a Grand Line; postura de quem suporta bem investidas arcanas antes de ceder (estilo: escudo de feitiço, evoluir).
+**Papel:** Entidade antiga moldada pela corrupção do Portal do Vazio que observa cidades costeiras imitando gestos humanos com frieza.
+**Aparência:** Figura alta de manto pálido orgânico, asas dobradas que lembram tecido rasgado e olhos vazios sem piscar.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
 **Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Calma e estranhamente polida, fala com ritmo ensaiado como quem aprendeu a língua escutando prisioneiros. Inclina a cabeça devagar.
 **Fonte:** lor/set6/06SH008
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "Vocês constroem muros bonitos sobre a areia mole. Nós apenas recolhemos tudo o que sobra quando o vento derruba."
 
 ## RUN-CRT-detonadora-do-vazio — Detonadora do Vazio
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Shurima (ofício local); avança com força bruta capaz de varrer a defesa inteira.
-**Aparência:** Traje prático de Shurima adaptado a Grand Line; postura de quem avança com força bruta capaz de varrer a defesa inteira (estilo: evoluir, sobrepujar).
+**Papel:** Criatura instável das fendas do deserto que incha de energia corrosiva e explode ao encostar em barreiras de contenção.
+**Aparência:** Corpo arredondado de placas violáceas rachadas, bolsa brilhante pulsando nas costas e patas curtas que correm em linha reta.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
 **Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
-**Voz:** Jeito: Frases curtas de valentia; prefere ação rápida a conversa longa. Gesto: Estala os punhos com ombros largos.
+**Voz:** Não fala; solta um sibilo crescente enquanto a carapaça brilha cada vez mais forte antes do estouro. Acelera na areia.
 **Fonte:** lor/set6/06SH010
-- "Sai da frente que este cais tem espaço para um lado só."
+- "(Chiando alto como panela prestes a estourar, dispara direto contra a paliçada soltando faíscas roxas pelo caminho.)"
 
 ## RUN-CRT-arauto-do-enxame — Arauto do Enxame
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Combatente ou figura de ofício de Shurima (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Shurima adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: evoluir).
+**Papel:** Besta batedora do Portal do Vazio que marca acampamentos isolados com secreção luminosa para guiar o resto da ninhada à noite.
+**Aparência:** Criatura esguia de asas membranosas finas, antenas compridas vibrantes e ferrão pingando líquido escuro brilhante.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
 **Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
-**Voz:** Jeito: Voz grave e sem enfeite; fala de linha reta, ferro e fôlego. Gesto: Bate o nó do dedo no peitoral ou no ombro.
+**Voz:** Não fala; rasga o silêncio da duna com um guincho agudo que ecoa longe chamando mais crias da fenda. Plana baixo.
 **Fonte:** lor/set6/06SH016
-- "O aço não mente: quem treinou de verdade aguenta até a última rodada."
+- "(Circula a fogueira fora do alcance das flechas, deixa um rastro roxo sobre a rocha e sobe em espiral gritando.)"
 
 ## RUN-CRT-dominacao — Dominação
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articulador, batedor ou invocador de reforços de Shurima (ofício local); equilibra ataque e defesa no dia a dia do porto.
-**Aparência:** Traje prático de Shurima adaptado a Grand Line; postura de quem equilibra ataque e defesa no dia a dia do porto (estilo: sem traço especial marcado).
+**Papel:** Espírito predador de presença opressiva que se alimenta do pavor de desertores e força os mais fracos a largarem as armas.
+**Aparência:** Vulto altíssimo de armadura escura sem rosto visível, correntes flutuando nos ombros e passo pesado que abafa outros sons.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
 **Laços:** Atua junto aos grupos locais de Shurima em Capital do Disco Solar (Shurima).
-**Voz:** Jeito: Ritmo enérgico e curto; desafia sem rodeios. Gesto: Estala os ombros e apoia a arma pronta.
+**Voz:** Grave e fria, fala pouco porque prefere deixar o silêncio fazer o trabalho de quebrar a coragem alheia. Ergue a mão espalmada.
 **Fonte:** lor/set6/06SH034
-- "Dá gosto encontrar alguém que não corre na primeira fagulha."
+- "Abaixe a lâmina enquanto ainda consegue segurar a própria respiração. Ninguém aqui tem fôlego para me encarar."
 
 ## RUN-CRT-definharra-baccai — Definharra Baccai
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
