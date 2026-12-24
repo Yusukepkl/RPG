@@ -3,6 +3,8 @@
 // seguindo docs/agentes/reescrita-de-molde.md. Uso:
 //   GEMINI_API_KEY=... node scripts/codex/reescrever-molde.mjs --tarefa 1 [--modelo gemini-flash-latest] [--commit] [--seco]
 //   node scripts/codex/reescrever-molde.mjs --arquivo ilhas/east-blue.md --de EB-102 --ate EB-201
+//   node scripts/codex/reescrever-molde.mjs --tarefa 4 --exportar /tmp/t4.json   (lista as entradas para quem escreve à mão)
+//   node scripts/codex/reescrever-molde.mjs --tarefa 4 --de-json /tmp/t4-novo.json [--commit]  (aplica texto escrito fora, com a mesma conferência)
 // --seco só lista as entradas que seriam reescritas. --commit faz um commit a cada grupo de 25.
 // Só muda o texto depois dos rótulos que já existem; título, linha entre crases e comentário de dados ficam iguais.
 import fs from 'node:fs';
@@ -148,7 +150,7 @@ async function main() {
   const o = args();
   let [arq, de, ate] = o.tarefa ? TAREFAS[Number(o.tarefa) - 1] || [] : [o.arquivo, o.de, o.ate];
   if (!arq) throw new Error('Diga --tarefa 1..22 ou --arquivo, --de e --ate.');
-  const modelo = o.modelo || 'gemini-flash-latest';
+  const modelo = o['de-json'] ? 'texto escrito fora' : (o.modelo || 'gemini-flash-latest');
   const caminho = path.join(CODEX, arq);
   const blocos = dividir(fs.readFileSync(caminho, 'utf8'));
   const ids = blocos.filter(b => b.id).map(b => b.id);
@@ -157,6 +159,12 @@ async function main() {
   const alvo = blocos.filter(b => b.id && ids.indexOf(b.id) >= i0 && ids.indexOf(b.id) <= i1 && ehMolde(b));
   console.log(`${arq}: ${alvo.length} entradas de modelo entre ${ids[i0]} e ${ids[i1]}.`);
   if (o.seco || !alvo.length) return;
+  if (o.exportar) {
+    const lista = alvo.map(e => ({ id: e.id, titulo: e.texto.split('\n')[0], linha: e.texto.split('\n')[1], campos: Object.fromEntries(campos(e).map(c => [c.rotulo, c.texto])) }));
+    fs.writeFileSync(o.exportar, JSON.stringify(lista, null, 1));
+    console.log(`Exportadas ${lista.length} entradas para ${o.exportar}.`);
+    return;
+  }
 
   const usadas = new Set();
   for (const b of blocos) if (b.id && !alvo.includes(b)) for (const c of campos(b)) frases(c.texto).forEach(f => usadas.add(f));
@@ -167,7 +175,8 @@ async function main() {
   for (let g = 0; g < alvo.length; g += GRUPO) {
     let pendentes = alvo.slice(g, g + GRUPO); let feedback = '';
     for (let rodada = 1; rodada <= 4 && pendentes.length; rodada++) {
-      const resp = await gemini(pedido(pendentes, exemplos, feedback), modelo);
+      if (o['de-json'] && rodada > 1) break;
+      const resp = o['de-json'] ? JSON.parse(fs.readFileSync(o['de-json'], 'utf8')) : await gemini(pedido(pendentes, exemplos, feedback), modelo);
       const porId = new Map((Array.isArray(resp) ? resp : []).map(x => [x && x.id, x && x.campos]));
       const falhas = [];
       for (const e of pendentes) {
