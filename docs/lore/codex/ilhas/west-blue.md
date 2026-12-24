@@ -2915,9 +2915,9 @@
 ## WB-351 — Porto de Cobre
 `mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · perigo: 5 · tier: C · região: West Blue · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: neutra · postura: neutra · local: LOC-002 · coleção: ALL_ISLANDS`
 **Autoridade:** Alta tesouraria do porto e guarda portuária
-**Conflito atual:** Uma divergência nas contas do cofre do porto atrai investigadores e bandos de crime.
-**História:** Porto de Cobre (West Blue): Anfiteatro de morros vermelhos cercado por cais em anéis. Dinheiro, contratos e segredos mudam de mão a cada maré. Tradição Portos de Detetives (DC / Vertigo): Cidade de neblina, becos, mansões e cartéis.
-**Boato:** Conversa de cais em Porto de Cobre (West Blue): Uma divergência nas contas do cofre do porto atrai investigadores e bandos de crime.
+**Conflito atual:** As contas do cofre do porto não fecham, e investigadores e bandos disputam quem descobre primeiro para onde foi o dinheiro.
+**História:** Morros vermelhos formam um anfiteatro em volta de cais em anéis, onde contratos e segredos mudam de mão a cada maré. A neblina da tarde esconde becos, mansões e cartéis que dividem a cidade sem dizer o nome. A guarda portuária cobra caro para olhar para o outro lado.
+**Boato:** Um tesoureiro sumiu na semana passada, e dizem que deixou numa casa de penhores um caderno com o nome de quem esvaziou o cofre.
 **Atlas (lore nova):**
 **West Blue** · faixa E–B · tradição: Portos de Detetives & Cartéis Sombrios (DC / Vertigo)  
 Códex: `ORG-001`, `NPC-002`, `NPC-006`, `ANT-06`, `LOC-002`, `EVT-002`, `EVT-009`, `ITEM-015`, `MYS-005`, `MYS-007`, `ANT-01`  
@@ -2952,9 +2952,9 @@ Códex: `ORG-001`, `NPC-002`, `NPC-006`, `ANT-06`, `LOC-002`, `EVT-002`, `EVT-00
 ## WB-352 — Oásis de Marfim
 `mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 5 · tier: C · região: West Blue · zona: Superfície · tradição: alquimia · tipo de ilha: aliada · postura: aliada · local: LOC-011 · coleção: ALL_ISLANDS`
 **Economia:** Água doce da travessia oeste e vidro óptico
-**Conflito atual:** A seca aperta e quem controla o lago controla a travessia.
-**História:** Oásis de Marfim (West Blue): Um lago fundo alimentado por lençol freático, cercado por muralhas de adobe polido. Única aguada da travessia oeste. Tradição Oficinas da Troca (Fullmetal Alchemist): Mina e oficina; círculos riscados no chão das casas.
-**Boato:** Conversa de cais em Oásis de Marfim (West Blue): A seca aperta e quem controla o lago controla a travessia.
+**Conflito atual:** A seca aperta o lago, e quem controla as comportas passou a cobrar pedágio de cada caravana da travessia.
+**História:** Muralhas de adobe polido cercam um lago fundo alimentado por água de baixo da terra, única aguada da travessia oeste. Nas oficinas em volta, círculos riscados no chão transformam areia em vidro óptico e consertam cisternas rachadas. Quem chega de boa-fé recebe água; quem chega com arma recebe a muralha.
+**Boato:** Os vidreiros juram que no fundo do lago há um círculo de transmutação inteiro, desenhado antes da primeira muralha, que ninguém tem coragem de ativar.
 **Atlas (lore nova):**
 **West Blue** · faixa E–B · tradição: Oficinas da Troca Equivalente (Fullmetal Alchemist)  
 Códex: `LOC-011`, `MYS-003`, `ITEM-005`  

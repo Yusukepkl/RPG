@@ -3372,9 +3372,9 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 ## GL-401 — Escarpa das Três Bibliotecas
 `mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: mana · tipo de ilha: neutra · postura: desconhecida · local: LOC-005 · coleção: ALL_ISLANDS`
 **Economia:** Mapas restaurados, encadernação e grimórios
-**Conflito atual:** Ordens de censura ameaçam os arquivos das bibliotecas.
-**História:** Escarpa das Três Bibliotecas (Grand Line): Cidade vertical em três níveis ligados por elevadores de contrapeso. Daqui partem a descida submarina e a corrente para o céu. Tradição Reinos de Grimórios (Black Clover): Torres e castelo; o grimório decide quem é alguém nesta ilha.
-**Boato:** Conversa de cais em Escarpa das Três Bibliotecas (Grand Line): Ordens de censura ameaçam os arquivos das bibliotecas.
+**Conflito atual:** Uma ordem de censura chegou pela corrente, e os guardiões ameaçam queimar tomos antes de entregá-los.
+**História:** A cidade sobe o paredão em andares ligados por elevadores de contrapeso, cada um com sua torre de livros. É daqui que partem os barcos para a descida submarina e para a corrente que leva ao céu. Nas salas de pedra, o grimório que alguém carrega diz quanto valem a palavra e o voto dele.
+**Boato:** Os barqueiros contam que existe uma sala sem porta atrás da torre mais alta, e que os livros dela só se abrem para quem nunca leu nenhum.
 **Atlas (lore nova):**
 **Grand Line (Paraíso)** · faixa B–S · tradição: Reinos de Grimórios & Torres (Black Clover)  
 Códex: `ORG-002`, `NPC-007`, `LOC-005`, `EVT-005`, `MYS-002`, `ITEM-009`  
@@ -3408,9 +3408,9 @@ Códex: `ORG-002`, `NPC-007`, `LOC-005`, `EVT-005`, `MYS-002`, `ITEM-009`
 
 ## GL-402 — Atol de Cinza-Branca
 `mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: neutra · postura: hostil · local: LOC-006 · coleção: ALL_ISLANDS`
-**Conflito atual:** Os rituais noturnos mal seguram as maldições que sobem da água rasa.
-**História:** Atol de Cinza-Branca (Grand Line): Areia branca com cinza vulcânica, toriis de pedra quebrados e palafitas. Última escala antes da quarentena da Fenda Rubra. Tradição Conventos de Barreiras (Jujutsu): Barreiras nos becos e toque de recolher quando a maldição cresce.
-**Boato:** Conversa de cais em Atol de Cinza-Branca (Grand Line): Os rituais noturnos mal seguram as maldições que sobem da água rasa.
+**Conflito atual:** Os rituais da noite mal seguram as maldições que sobem da água rasa, e o convento já recusa barcos depois do pôr do sol.
+**História:** Areia branca misturada com cinza vulcânica cobre o atol, entre portais de pedra quebrados e palafitas tortas. É a última escala antes da quarentena da Fenda Rubra, e todo barco passa por uma benção forçada no trapiche. Barreiras riscadas nos becos e o toque de recolher marcam o ritmo da vida.
+**Boato:** Os pescadores juram ouvir à noite um sino tocando debaixo do coral, num templo que afundou antes de o convento existir.
 **Atlas (lore nova):**
 **Grand Line (Paraíso)** · faixa B–S · tradição: Conventos de Barreiras & Votos (Jujutsu Kaisen)  
 Códex: `ORG-007`, `NPC-009`, `ANT-05`, `LOC-006`, `EVT-006`, `MYS-001`, `ITEM-003`  
@@ -3445,9 +3445,9 @@ Códex: `ORG-007`, `NPC-009`, `ANT-05`, `LOC-006`, `EVT-006`, `MYS-001`, `ITEM-0
 ## GL-403 — Refúgio de Raiz-Dura
 `mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: fator_mutante · tipo de ilha: aliada · postura: aliada · local: LOC-008 · coleção: ALL_ISLANDS`
 **Economia:** Autossuficiência e trocas com barcos de confiança
-**Conflito atual:** Caçadores de despertos rondam a costa atrás do refúgio.
-**História:** Refúgio de Raiz-Dura (Grand Line): Floresta gigante sobre raízes entrelaçadas e lagos de água filtrada. Esconderijo de quem nasceu desperto. Tradição Atóis dos Despertos (X-Men / Marvel): Atol isolado ou bairro escondido; olhar desconfiado para qualquer farda.
-**Boato:** Conversa de cais em Refúgio de Raiz-Dura (Grand Line): Caçadores de despertos rondam a costa atrás do refúgio.
+**Conflito atual:** Barcos de caçadores de despertos rondam a costa, e o refúgio já dobrou a vigia nas raízes da praia.
+**História:** Árvores gigantes erguem a ilha sobre raízes entrelaçadas que filtram a água dos lagos internos. Quem nasceu desperto e não tem para onde ir encontra ali casa, escola e silêncio. Qualquer farda que aparece na praia é recebida com olhar duro e porta fechada.
+**Boato:** Uma menina recém-chegada contou que as raízes mais antigas se mexem quando um caçador pisa na areia, como se avisassem a vila.
 **Atlas (lore nova):**
 **Grand Line (Paraíso)** · faixa B–S · tradição: Atóis dos Despertos & Linhagem Rara (X-Men / Marvel)  
 Códex: `ORG-006`, `NPC-013`, `ANT-03`, `LOC-008`, `EVT-007`  
@@ -3482,9 +3482,9 @@ Códex: `ORG-006`, `NPC-013`, `ANT-03`, `LOC-008`, `EVT-007`
 ## GL-404 — Nuvem-de-Âmbar
 `mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 7 · tier: A · região: Ilhas do Céu · zona: Ilha do Céu · tradição: ki · tipo de ilha: neutra · postura: desconfiada · local: LOC-009 · coleção: ALL_ISLANDS`
 **Economia:** Lentes leves e instrumentos de navegação aérea
-**Conflito atual:** Contrabandistas querem os cristais de carga que mantêm a ilha no alto.
-**História:** Nuvem-de-Âmbar (Grand Line): Bancos de nuvem compacta sobre rochas de âmbar leve. Só se chega por uma corrente vertical rara. Tradição Ilhas-Templo de Ki (Dragon Ball): Templo no alto e torneio anual no porto.
-**Boato:** Conversa de cais em Nuvem-de-Âmbar (Grand Line): Contrabandistas querem os cristais de carga que mantêm a ilha no alto.
+**Conflito atual:** Contrabandistas cercam a corrente de subida atrás dos cristais de carga que seguram a ilha no alto.
+**História:** Bancos de nuvem compacta repousam sobre rochas de âmbar leve que brilham ao entardecer. Só se chega por uma corrente vertical rara, que os guardiões vigiam do templo no topo. No porto, o torneio de todo ano decide quem tem voz no conselho da nuvem.
+**Boato:** Os artesãos sussurram que um cristal do tamanho de uma casa dorme no centro da nuvem, e que tirá-lo derrubaria a ilha no mar.
 **Atlas (lore nova):**
 **Ilhas do Céu** · faixa B–SS · tradição: Ilhas-Templo de Disciplina & Ki (Dragon Ball)  
 Códex: `ITEM-008`, `NPC-014`, `LOC-009`, `EVT-008`, `ITEM-012`  
