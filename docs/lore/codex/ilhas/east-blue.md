@@ -346,7 +346,7 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-038 — Farol do Horizonte Gelado
 `mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 3 · tier: D · região: East Blue · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
-**Autoridade:** No farol gelado, caçadores de torneio e contrabandistas de óleo disputam o cais; o mestre do templo quase não desce, e o faroleiro cobra o óleo à parte.
+**Autoridade:** No farol gelado, o faroleiro libera o cais só depois de cobrar o óleo da torre, e o mestre do templo manda recado pelo ringue de pedra sem descer a escada.
 **Conflito atual:** O prêmio do torneio gelado foi parar na mão de um nobre, e os peregrinos recusam o ringue enquanto a taça não voltar ao templo atrás do farol.
 **História:** O Farol do Horizonte Gelado fica numa ponta onde o vento corta e a maresia vira crosta branca na torre. O templo se instalou atrás do farol porque o frio endurecia o ringue e afastava quem só vinha apostar. O templo fica atrás do farol, e o ringue de pedra racha com o frio da madrugada.
 **Boato:** A luz do farol às vezes aponta para o mar aberto sem ninguém mexer no mecanismo, e os pescadores seguem o facho até achar cardume.
@@ -379,7 +379,7 @@ Códex: `ANT-01`, `MYS-005`
 ## EB-042 — Santuário do Tubarão Eterno
 `mar: East Blue · cultura: Portos de Detetives (DC / Vertigo) · perigo: 2 · tier: E · região: East Blue · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
 **Autoridade:** Caçadores e contrabandistas disputam o santuário; a polícia do porto aceita envelope e some quando o cartel chama.
-**Economia:** O santuário vende madeira de lei, pregos forjados e reparo de casco feito nos fundos dos clubes.
+**Economia:** O santuário vende envelope de clube, ficha de banco molhada de neblina e carga de porão que só sai pelos fundos depois do sino da orla.
 **Conflito atual:** Os cartéis brigam pelo cais, e um vigilante mascarado aparece nos becos sem que ninguém consiga prendê-lo nem comprá-lo.
 **História:** O Santuário do Tubarão Eterno é uma cidade baixa de neblina, com mansões no alto e becos que cheiram a peixe e pólvora. Enricou numa rota antiga que as cartas oficiais apagaram. O santuário de pedra no centro guarda um dente enorme, e os clubes da orla nunca fecham a porta de verdade.
 **Boato:** O dente do santuário some do altar em noites de acerto de contas e volta de manhã com uma mancha escura que ninguém consegue lavar.
@@ -395,7 +395,7 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-044 — Península das Almas Sagrada
 `mar: East Blue · cultura: Portos de Detetives (DC / Vertigo) · perigo: 4 · tier: D · região: East Blue · zona: Superfície · tradição: arsenal_vigilante · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** O conselho mercante da península cobra pedágio nos clubes e deixa os fiscais ficarem com a diferença.
+**Autoridade:** Na península das almas, o banqueiro do istmo libera o clube só com nome no livro molhado, e a polícia do porto some quando o sino do cemitério toca sem vento.
 **Conflito atual:** A guerra dos cartéis fechou dois becos, e o vigilante que ninguém controla passou a deixar recado pregado nas portas dos bancos.
 **História:** A Península das Almas Sagrada tem cemitério de marinheiro na ponta e mansões de pedra no istmo. Os clubes do istmo nasceram quando um banqueiro comprou o silêncio do cemitério e passou a receber carga de noite. A neblina sobe do mar ao entardecer, e os sinos do cemitério tocam sem vento.
 **Boato:** No cemitério da ponta, uma lápide sem nome amanhece com flores frescas sempre que um cartel perde um homem no cais.
@@ -525,7 +525,7 @@ Códex: `ANT-01`, `MYS-005`
 ## EB-060 — Cais das Sombras Vibrante
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 5 · tier: C · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
 **Autoridade:** No cais das sombras, o tendeiro mais antigo escolhe quem abre lona primeiro, e o cobrador da sombra só aparece quando o sol do meio-dia some atrás do toldo.
-**Economia:** O cais vive de grãos secos, água filtrada em cisterna e fardos de suprimento naval empilhados atrás das tendas.
+**Economia:** O cais das sombras vende grão torrado debaixo da lona, água de pote tampado e fardo de viagem que só sai quando a sombra cobre o meio-dia.
 **Conflito atual:** Cada saco de grão passou a pagar selo no cais, e os carregadores agora exigem escolta paga para atravessar as tendas.
 **História:** O Cais das Sombras Vibrante tem toldos escuros e um mercado que não para nem no calor. Os tendeiros escolheram o cais porque a sombra das lonas segura o grão seco mesmo no sol do meio-dia. As sombras das tendas dançam no chão, e o cais cheira a grão torrado e maresia.
 **Boato:** Uma sombra no cais anda contra o sol do meio-dia, e os mercadores juram que ela só aparece quando alguém esconde saco de grão.
@@ -558,7 +558,7 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-064 — Ilha do Faroleiro Distante
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 4 · tier: D · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: aliada · postura: aliada · coleção: ALL_ISLANDS`
-**Autoridade:** A liderança da ilha distante aceita acordo e abrigo discreto, desde que o visitante respeite o farol e não minta no cais.
+**Autoridade:** Na ilha distante, o faroleiro recebe quem chega com a luz acesa e manda embora quem mente sobre a vela, sem pedir arma nem senha no cais.
 **Conflito atual:** O óleo do farol passou a sair mais caro, e quem volta de noite já não sabe se a luz vai estar acesa.
 **História:** A Ilha do Faroleiro Distante fica longe das rotas cheias, com a torre no alto e poucas casas em volta. Um casco largado virou depósito de óleo, e a gente da ilha passou a viver da luz e da pesca miúda. A luz do farol é a única coisa que se vê de longe, e o faroleiro conhece cada vela pelo jeito de chegar.
 **Boato:** Quando o faroleiro apaga a luz de propósito, os moradores sabem que um navio amigo está chegando sem querer ser visto.
@@ -566,7 +566,7 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-065 — Atol do Ouro Velho Nebuloso
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 5 · tier: C · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** A base da Marinha no atol nebuloso mantém patrulha constante e revista cada saco que sai da terra fértil.
+**Autoridade:** No atol nebuloso, o sargento do anel de coral segura cada saco na névoa até a palheta aparecer, e a revista começa na praia antes do barco encostar.
 **Conflito atual:** Cada saco da lagoa passou a ficar retido no anel de coral até a revista acabar, e o ouro velho some das praias enquanto os civis esperam na fila.
 **História:** O Atol do Ouro Velho Nebuloso tem lagoa rasa e névoa que segura o ouro no fundo como se fosse areia. Os peneiradores se partiram quando uma praia passou a render palheta e a outra só areia, e cada lado ficou com a sua. A Marinha plantou o posto no anel de coral, e a revista começa antes do desembarque.
 **Boato:** Na névoa da lagoa, palhetas de ouro sobem à tona sozinhas e afundam de novo se alguém da farda se aproxima.
@@ -706,7 +706,7 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-082 — Planalto do Falcão Oculto
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 2 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: aliada · postura: aliada · coleção: ALL_ISLANDS`
-**Autoridade:** A liderança do planalto oculto aceita acordo e abrigo discreto, desde que o visitante não assuste os falcões nem puxe arma no alto.
+**Autoridade:** No planalto oculto, o mercador dos ninhos recebe quem traz notícia verdadeira e fecha a trilha quando o falcão avisa vela estranha no horizonte.
 **Conflito atual:** Cada ninho de carga no planalto passou a pagar selo, e quem sobe a trilha já não sabe se desce com a carga inteira.
 **História:** O Planalto do Falcão Oculto fica acima da névoa, com ninhos nas pedras e um mercado que só se vê de perto. Os mercadores subiram o alto porque os falcões avisavam a chegada de vela antes de qualquer vigia no cais de baixo. As casas são baixas, e os falcões avisam quando uma vela nova aparece no horizonte.
 **Boato:** Um falcão do planalto só desce ao cais quando o visitante traz notícia verdadeira, e os mercadores já leem o voo como resposta.
@@ -747,7 +747,7 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-087 — Praia da Serpente Rochosa
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 2 · tier: E · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: neutra · coleção: ALL_ISLANDS`
-**Economia:** A praia rochosa vende minério bruto, lâminas comuns e serviço de ferraria pesada até o cair da noite.
+**Economia:** A praia rochosa vende ferro que a maré deixa nas fendas, lâmina ainda morna da forja da cobra e reparo de arpão feito antes do cair da noite.
 **Conflito atual:** Os foles da praia rochosa racharam no vento, e o ferro da maré esfria na bigorna sem virar lâmina para o cais.
 **História:** A Praia da Serpente Rochosa tem pedras longas como corpo de cobra e oficinas encaixadas nas fendas. Os feridos de um temporal ficaram na praia e aprenderam a martelar o ferro que a maré deixava nas fendas. O mercado cheira a limalha e maresia, e as lâminas saem ainda mornas para o cais.
 **Boato:** Uma pedra em feitio de cabeça de serpente na praia esquenta quando uma lâmina mal temperada sai da forja.
@@ -756,14 +756,14 @@ Códex: `ANT-01`, `MYS-005`
 ## EB-088 — Garganta do Coral Nebulosa
 `mar: East Blue · cultura: Corsários (One Piece) · perigo: 3 · tier: D · região: East Blue · zona: Superfície · tradição: haki · tipo de ilha: neutra · postura: desconhecida · coleção: ALL_ISLANDS`
 **Autoridade:** Na garganta de coral, o piloto local cobra o guia em peixe ou moeda, e o fiscal da névoa fica com a diferença quando o barco raspa a pedra viva.
-**Conflito atual:** A garganta de coral passou a cobrar pedágio nas duas marés, e quem tenta cruzar de noite encontra o corte fechado por cabo no coral.
+**Conflito atual:** O coral da garganta fechou o corte depois que um barco raspou a pedra viva, e o piloto local só guia quem espera a névoa mudar de cor.
 **História:** A Garganta do Coral Nebulosa é um corte de coral vivo onde a névoa segura a cor da pedra. O pedágio nasceu quando um piloto local passou a guiar barco pelo coral e cobrou o serviço em peixe ou moeda. Os barcos passam devagar para não rasgar o casco, e o coral range quando a maré muda.
 **Boato:** O coral da garganta muda de cor quando um barco passa com carga escondida, e os vigias já leem a cor como denúncia.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":87,"id":88,"code":"EB-088","name":"Garganta do Coral Nebulosa","sea":"East Blue","culture":"Corsários (One Piece)","danger":3,"tier":"D","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconhecida","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-089 — Escarpada do Luar Eterna
 `mar: East Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · perigo: 4 · tier: D · região: East Blue · zona: Superfície · tradição: alquimia · tipo de ilha: marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** A base da Marinha na escarpada eterna mantém patrulha constante, e os alquimistas do quartel ainda assim fecham a oficina quando a farda sobe.
+**Autoridade:** Na escarpada eterna, o sargento do cais de baixo revista o minério na rampa, e o alquimista do patamar só abre a oficina quando o círculo do chão apaga.
 **Conflito atual:** O recrutamento de alquimistas apertou na escarpa, e as oficinas fecham o círculo quando o tambor da guarda sobe os patamares.
 **História:** A Escarpada do Luar Eterna clareia de noite como se a pedra guardasse a lua, e as oficinas ficam em patamares. Duas casas de minério brigaram pelo veio mais claro da escarpa, e a vila ainda compra de um lado ou do outro. A patrulha ficou no cais de baixo, e os círculos riscados no chão das casas denunciam quem trabalha com troca.
 **Boato:** No luar mais forte, um círculo no chão da escarpa acende sozinho e só apaga quando alguém completa o risco que falta.
@@ -858,7 +858,7 @@ Códex: `ANT-01`, `MYS-005`
 **Autoridade:** A liderança da vila perdida recebe quem respeita a cascata, oferece teto atrás da queda e manda embora quem puxa arma no cais escondido.
 **Conflito atual:** Cada rede da cascata passou a pagar selo no cais escondido, e quem pesca de madrugada agora escolhe entre o selo e a rede vazia.
 **História:** A Vila da Cascata Perdida fica atrás de um véu d'água que esconde o cais de quem passa longe. As casas subiram para trás da queda quando a água doce da pedra bastou para encher os potes sem descer ao mar aberto. O mercado abre atrás da queda, e o barulho da água cobre a conversa.
-**Boato:** Atrás da cascata perdida há uma porta de pedra que só aparece quando a vila fica em silêncio, e some se alguém gritar.
+**Boato:** Atrás da cascata perdida, um pote de barro aparece cheio de água doce mesmo quando o mercado fecha, e some se alguém tentar levá-lo para o mar aberto.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":99,"id":100,"code":"EB-100","name":"Vila da Cascata Perdida","sea":"East Blue","culture":"Corsários (One Piece)","danger":5,"tier":"C","region":"East Blue","specialZone":"Superfície","tradition":"haki","rumorOnly":false,"islandType":"aliada","stance":"aliada","authority":"§Autoridade","economy":"Peixe, sal, cordame e reparo de casco","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
 ## EB-101 — Forte das Gaivotas Profundo
